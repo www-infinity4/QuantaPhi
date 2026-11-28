@@ -3,12 +3,117 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-28T22:31:06.844124Z",
+  "checked_at": "2026-11-28T23:01:18.719558Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "san diego st vs washington st",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-28T22:40:00Z",
+      "related_news_urls": [
+        "https://www.seattletimes.com/sports/wsu-cougar-football/why-wsu-football-will-have-some-extra-motivation-vs-san-diego-state/",
+        "https://247sports.com/college/washington-state/article/washington-state-football-how-to-watch-vs-san-diego-state-293371402/",
+        "https://www.lmtribune.com/sports/cougars-to-celebrate-seniors-ahead-of-final-game-against-san-diego-state-1dd80630"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNADdvEX5W3HNRkc0D5tGzI3hTwbymy5tOsnVia-6nFpCvTfz6viSptuXv_6c",
+      "image_credit": "The Seattle Times",
+      "news": [
+        {
+          "url": "https://www.seattletimes.com/sports/wsu-cougar-football/why-wsu-football-will-have-some-extra-motivation-vs-san-diego-state/",
+          "title": "Why WSU football will have some extra motivation vs. San Diego State",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNADdvEX5W3HNRkc0D5tGzI3hTwbymy5tOsnVia-6nFpCvTfz6viSptuXv_6c"
+        },
+        {
+          "url": "https://247sports.com/college/washington-state/article/washington-state-football-how-to-watch-vs-san-diego-state-293371402/",
+          "title": "How to watch: Washington State vs. San Diego State",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3WhjbAQ5loB6__tzoE1whH6Qu8_Vyy1jQFngkhYaqObN13mNB1mfCViPWIhE"
+        },
+        {
+          "url": "https://www.lmtribune.com/sports/cougars-to-celebrate-seniors-ahead-of-final-game-against-san-diego-state-1dd80630",
+          "title": "Cougars to celebrate seniors ahead of final game against San Diego State",
+          "publisher": "The Lewiston Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3ml6ExTRwxsah5WEZxr1mVaD81GP6EPVYqbv1B4eWk0alUx8W_KioRwn2m1w"
+        }
+      ]
+    },
+    {
+      "query": "kansas vs oklahoma st",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-28T22:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/kansas-oklahoma-state-open-game-220300872.html",
+        "https://pistolsfiringblog.com/daily-bullets-nov-28-well-cross-kus-goal-and-then-well-sing-oklahoma-state/",
+        "https://www.si.com/college/kansas/football/live-game-thread-updates-for-kansas-football-vs-oklahoma-state-regular-season-finale"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9xU5KN6FTk0fMBZfANQezv9HRKpnXXnZYimnDk1cRKbGCbXBjw4TIR-EvXXE",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/kansas-oklahoma-state-open-game-220300872.html",
+          "title": "Kansas at Oklahoma State: Open Game Thread",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9xU5KN6FTk0fMBZfANQezv9HRKpnXXnZYimnDk1cRKbGCbXBjw4TIR-EvXXE"
+        },
+        {
+          "url": "https://pistolsfiringblog.com/daily-bullets-nov-28-well-cross-kus-goal-and-then-well-sing-oklahoma-state/",
+          "title": "Daily Bullets (Nov. 28): We’ll Cross KU’s Goal and Then We’ll Sing “Oklahoma State”",
+          "publisher": "Pistols Firing",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOSCguHpv6I7MvB7q6Gva7VxCoaG2NnpY8qFLVbrPjlrpyIkZg8dLpLAc-LRU"
+        },
+        {
+          "url": "https://www.si.com/college/kansas/football/live-game-thread-updates-for-kansas-football-vs-oklahoma-state-regular-season-finale",
+          "title": "Live Game Thread & Updates for Kansas Football vs. Oklahoma State in Regular-Season Finale",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwS6FFW6edK5eBPgzELELePxhlaNXW-3Ut3yG14MTh-6oDLqVi_ZWQ4iDjX68"
+        }
+      ]
+    },
+    {
+      "query": "alex vesia",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-28T22:10:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/alex-vesia-mets-contract",
+        "https://www.mlbtraderumors.com/2026/11/mets-to-sign-alex-vesia.html",
+        "https://sports.yahoo.com/mlb/articles/dodgers-lose-another-free-agent-222713477.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHh4ik0O9aICLdUQsEzTwA34PgQACAWGj2MqujNBL7915ic-GylTq0dGIxZqU",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/alex-vesia-mets-contract",
+          "title": "Mets adding lefty reliever Vesia on 3-year deal (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHh4ik0O9aICLdUQsEzTwA34PgQACAWGj2MqujNBL7915ic-GylTq0dGIxZqU"
+        },
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-alex-vesia.html",
+          "title": "Mets To Sign Alex Vesia",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGpd3trpJgEWcAF-LFgpKLz0-aTiXrvkKKAyuphfn_15hgg5A7M_oDFnSfR40"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/dodgers-lose-another-free-agent-222713477.html",
+          "title": "Dodgers lose another free agent pitcher to Mets on $39 million contract",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0pcj_WQCm7jXEovlpDGclLJ9V4CG1CKRaFMUIOrHgyZ_Ek9QwsYO_4YQxtWI"
+        }
+      ]
+    },
+    {
       "query": "boise state vs co state",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-11-28T22:10:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/id/50592934/pac-12-flex-schedule-boise-state-cfp",
@@ -43,12 +148,12 @@
     },
     {
       "query": "nets vs hornets",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-11-28T22:10:00Z",
       "related_news_urls": [
         "https://sportsbook.fanduel.com/basketball/nba/brooklyn-nets-@-charlotte-hornets-36361510",
-        "https://www.si.com/nba/hornets/onsi/score-predictions-for-charlotte-hornets-vs-brooklyn-nets-11-28-26",
-        "https://www.nytimes.com/athletic/7818989/2026/11/28/nets-vs-hornets-stream-how-to-watch-nov-28/"
+        "https://www.cbssports.com/nba/news/hornets-look-to-snap-six-game-skid-against-nets/",
+        "https://www.si.com/nba/hornets/onsi/score-predictions-for-charlotte-hornets-vs-brooklyn-nets-11-28-26"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7X_4_e83VtR3pPs1dly9lYxwkkgRITVSZ39G-PH33Fi1qiXXKgp9TTX8bAkc",
       "image_credit": "FanDuel Sportsbook",
@@ -61,53 +166,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7X_4_e83VtR3pPs1dly9lYxwkkgRITVSZ39G-PH33Fi1qiXXKgp9TTX8bAkc"
         },
         {
+          "url": "https://www.cbssports.com/nba/news/hornets-look-to-snap-six-game-skid-against-nets/",
+          "title": "Hornets look to snap six-game skid against Nets",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
+        },
+        {
           "url": "https://www.si.com/nba/hornets/onsi/score-predictions-for-charlotte-hornets-vs-brooklyn-nets-11-28-26",
           "title": "Score Predictions for Charlotte Hornets vs. Brooklyn Nets",
           "publisher": "Sports Illustrated",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT4hs0756MYwEYjmr74yompEN4NQxmJ5-zU9RsCYk_2PBCpsR-qyhiNDZN4m4"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7818989/2026/11/28/nets-vs-hornets-stream-how-to-watch-nov-28/",
-          "title": "How to watch Nets vs. Hornets: TV channel and streaming options for November 28",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo2bwRI5iIV7y9jANINMmnFaS_UQ4Z_1pBWFOftTgXzCK2KIstckiqiyBokEU"
         }
       ]
     },
     {
-      "query": "alex vesia",
-      "approx_searches": "500+",
+      "query": "agit kabayel",
+      "approx_searches": "1000+",
       "published_at": "2026-11-28T22:10:00Z",
       "related_news_urls": [
-        "https://www.truebluela.com/los-angeles-dodgers-news-notes/128262/dodgers-alex-vesia-yankees-shohei-ohtani-royce-lewis-charlie-barnes-braves-matt-sauer-astros",
-        "https://www.nytimes.com/athletic/7812492/2026/11/25/yankees-adrian-morejon-alex-vesia/",
-        "https://www.mlbtraderumors.com/2026/11/yankees-have-shown-interest-in-alex-vesia.html"
+        "https://bleacherreport.com/liveblogs/25537988-dazn-boxing-agit-kabayel-vs-nelson-hysa-live-updates-highlights-and-results",
+        "https://sports.yahoo.com/boxing/live/agit-kabayel-vs-nelson-hysa-live-results-round-by-round-updates-ring-walks-for-todays-wbc-title-fight-120000525.html",
+        "https://www.boxingscene.com/articles/agit-kabayel-nelson-hysa-weigh-in-results-for-title-matchup"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpRrmcATkmzWyc-RsbCy664TxFejPq8LNVvNiMXUQJXqeOC9WV8-NkotcRWWA",
-      "image_credit": "True Blue LA",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2BfsK0Vv6PKfwIVm2jc6KGm6oiIVAZjOtp4noM-JaL0zPvBV7PMKbD5ZfvJI",
+      "image_credit": "Bleacher Report",
       "news": [
         {
-          "url": "https://www.truebluela.com/los-angeles-dodgers-news-notes/128262/dodgers-alex-vesia-yankees-shohei-ohtani-royce-lewis-charlie-barnes-braves-matt-sauer-astros",
-          "title": "Dodgers notes: Alex Vesia, Shohei Ohtani, Royce Lewis",
-          "publisher": "True Blue LA",
+          "url": "https://bleacherreport.com/liveblogs/25537988-dazn-boxing-agit-kabayel-vs-nelson-hysa-live-updates-highlights-and-results",
+          "title": "DAZN Boxing Agit Kabayel vs. Nelson Hysa Live Updates, Highlights and Results",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpRrmcATkmzWyc-RsbCy664TxFejPq8LNVvNiMXUQJXqeOC9WV8-NkotcRWWA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2BfsK0Vv6PKfwIVm2jc6KGm6oiIVAZjOtp4noM-JaL0zPvBV7PMKbD5ZfvJI"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7812492/2026/11/25/yankees-adrian-morejon-alex-vesia/",
-          "title": "Yankees, eyeing reliever Adrian Morejon, are also interested in Alex Vesia: Sources - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://sports.yahoo.com/boxing/live/agit-kabayel-vs-nelson-hysa-live-results-round-by-round-updates-ring-walks-for-todays-wbc-title-fight-120000525.html",
+          "title": "Agit Kabayel retains WBC heavyweight title after Nelson Hysa's apparent injury spoils stadium showcase",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmJ-P4t97MInerJfn_ARL2N0Io2a9i7jlV1fW31U0PPfWrqwk6wcWD33Pk_AM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQP-CthGKzBSeWw7gJ3rqTFBxdQrMmJTPLX-9v4kF437TYRpxggU4XU0dXODlc"
         },
         {
-          "url": "https://www.mlbtraderumors.com/2026/11/yankees-have-shown-interest-in-alex-vesia.html",
-          "title": "Yankees Have Shown Interest In Alex Vesia",
-          "publisher": "MLB Trade Rumors",
+          "url": "https://www.boxingscene.com/articles/agit-kabayel-nelson-hysa-weigh-in-results-for-title-matchup",
+          "title": "Agit Kabayel-Nelson Hysa weigh-in results for title matchup",
+          "publisher": "BoxingScene",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVrsEjlaSoaw-MI3vwLv2npFFQnKjphFmQatVIhkeOaz4jH452LAdM51sRvBw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPUCAp_a1Z_QloOV1rllzSlBgmZ8B519OaNNSxc7D2XPceTSmqLLxrhZRyoXY"
         }
       ]
     },
@@ -147,83 +252,48 @@
       ]
     },
     {
-      "query": "agit kabayel",
-      "approx_searches": "200+",
-      "published_at": "2026-11-28T22:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/boxing/live/agit-kabayel-vs-nelson-hysa-live-results-round-by-round-updates-ring-walks-for-todays-wbc-title-fight-120000525.html",
-        "https://digg.com/sports/y573082h",
-        "https://danrafael.substack.com/p/notebook-kabayel-dreamed-of-usyk"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQP-CthGKzBSeWw7gJ3rqTFBxdQrMmJTPLX-9v4kF437TYRpxggU4XU0dXODlc",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/boxing/live/agit-kabayel-vs-nelson-hysa-live-results-round-by-round-updates-ring-walks-for-todays-wbc-title-fight-120000525.html",
-          "title": "Agit Kabayel vs. Nelson Hysa live results, round-by-round updates, ring walks for today's WBC title fight",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQP-CthGKzBSeWw7gJ3rqTFBxdQrMmJTPLX-9v4kF437TYRpxggU4XU0dXODlc"
-        },
-        {
-          "url": "https://digg.com/sports/y573082h",
-          "title": "Agit Kabayel wants more belts. First, there’s unbeaten Nelson Hysa.",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzDRU6eeol6dUL346gtPo2cFWsZJWiTJ2wa4LssgmlzpWfWu9HiQOk3lUJlx4"
-        },
-        {
-          "url": "https://danrafael.substack.com/p/notebook-kabayel-dreamed-of-usyk",
-          "title": "Notebook: Kabayel dreamed of Usyk fight, but defends vs. Hysa",
-          "publisher": "Fight Freaks Unite | Dan Rafael",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRAUIMR8zPr5DyZ46lsDEZnKeRAOA6VdEGfXSI5VsCiZGSewykrD8JluDJo78"
-        }
-      ]
-    },
-    {
       "query": "tristan smith clemson",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-11-28T22:00:00Z",
       "related_news_urls": [
-        "https://www.greenvilleonline.com/story/sports/college/clemson/2026/11/28/clemson-football-south-carolina-tv-channel-today-time/92926668007/",
-        "https://sports.yahoo.com/betting/articles/clemson-pull-off-another-upset-203300096.html",
-        "https://247sports.com/college/clemson/article/clemson-vs-south-carolina-staff-score-predictions-analysis-for-rivalry-game-293376460/"
+        "https://www.espn.com/college-football/story/_/id/50625818/clemson-wr-tristan-smith-exits-third-quarter-injury",
+        "https://www.thestate.com/sports/college/acc/clemson-university/article318296716.html",
+        "https://www.usatoday.com/story/sports/ncaaf/acc/2026/11/28/tristan-smith-injury-update-neck-clemson-football/92998128007/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQKsq7h240VSqMxGxyQ6urhnDCrbWrTxU3ssDK-t_Uh6Lg3bc_n9cYPRwuKrc",
-      "image_credit": "Greenville Online",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqO_28Ti2foOZZb7U10TorF-6Lmvu61UnGcjQ8_YxgFzKd0yixbXGgDXTx_rY",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.greenvilleonline.com/story/sports/college/clemson/2026/11/28/clemson-football-south-carolina-tv-channel-today-time/92926668007/",
-          "title": "What channel is Clemson football vs South Carolina on today? Time, TV schedule",
-          "publisher": "Greenville Online",
+          "url": "https://www.espn.com/college-football/story/_/id/50625818/clemson-wr-tristan-smith-exits-third-quarter-injury",
+          "title": "Clemson WR Tristan Smith carted off in third quarter against South Carolina",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQKsq7h240VSqMxGxyQ6urhnDCrbWrTxU3ssDK-t_Uh6Lg3bc_n9cYPRwuKrc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqO_28Ti2foOZZb7U10TorF-6Lmvu61UnGcjQ8_YxgFzKd0yixbXGgDXTx_rY"
         },
         {
-          "url": "https://sports.yahoo.com/betting/articles/clemson-pull-off-another-upset-203300096.html",
-          "title": "Can Clemson Pull Off Another Upset? Betting Lines for Tigers and Gamecocks",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.thestate.com/sports/college/acc/clemson-university/article318296716.html",
+          "title": "Clemson football player carted off with injury in South Carolina game. The latest",
+          "publisher": "The State",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvw9LB26OIUTBRntQWbYFKK6TyYWmIacK2Y0NcHHHsol4Pt_eV_CMYoCUNVk8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHOktGawxLLBdoD7mtWI7RDxevdLLtA0TdNAg4h7tKEk4tEfkNx3QqYzq_KZc"
         },
         {
-          "url": "https://247sports.com/college/clemson/article/clemson-vs-south-carolina-staff-score-predictions-analysis-for-rivalry-game-293376460/",
-          "title": "Clemson vs. South Carolina: Staff score predictions, analysis for rivalry game",
-          "publisher": "247Sports",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/acc/2026/11/28/tristan-smith-injury-update-neck-clemson-football/92998128007/",
+          "title": "Tristan Smith injury update: Clemson WR suffers scary neck injury vs South Carolina",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWtjjF-AAZYj3G3mUGus0wHgbk2HHQbKZLEfW1njyiYAJcQUuKAP0exVr0chM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7o6FjIPMVRVVL5hVdgzsFu5rLIRHRAZcuKMderxk4yrRysbZpcFdtPs4EnNE"
         }
       ]
     },
     {
       "query": "lightning vs panthers",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-11-28T22:00:00Z",
       "related_news_urls": [
         "https://www.nhl.com/news/florida-panthers-building-momentum-with-aleksander-barkov-brad-marchand-back",
-        "https://sports.yahoo.com/nhl/articles/panthers-gameday-v-lightning-watch-171940192.html",
-        "https://www.cbssports.com/nhl/news/panthers-renew-rivalry-with-reeling-lightning/"
+        "https://sports.yahoo.com/general/videos/lightning-face-panthers-battle-florida-220949141.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-florida-panthers-prediction-odds-2026-11-28/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGsiGGg2VHZSmo2hzqUekY5bzBODlWWJUfIpALTs30C-86qqq2TafDY9pCcnY",
       "image_credit": "NHL.com",
@@ -236,18 +306,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGsiGGg2VHZSmo2hzqUekY5bzBODlWWJUfIpALTs30C-86qqq2TafDY9pCcnY"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/articles/panthers-gameday-v-lightning-watch-171940192.html",
-          "title": "Panthers GameDay v Lightning: How to Watch/Stream; Lines, Goalies, Odds",
+          "url": "https://sports.yahoo.com/general/videos/lightning-face-panthers-battle-florida-220949141.html",
+          "title": "Lightning Navigate Injuries Ahead of Panthers Matchup",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbfx7dhWWQEo8X4-eVRgJD9qtVP9XYN0G-YW6wX7xkQjgoj3_pbDbqHpZvflg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXa4SfKRDjrnIrTHvaL_Epsvfferntf0pw1zyNO9TXVBsCet_jTfRlM1W0pNg"
         },
         {
-          "url": "https://www.cbssports.com/nhl/news/panthers-renew-rivalry-with-reeling-lightning/",
-          "title": "Panthers renew rivalry with reeling Lightning",
-          "publisher": "CBS Sports",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-florida-panthers-prediction-odds-2026-11-28/",
+          "title": "Tampa Bay Lightning vs Florida Panthers Prediction, Picks & Odds | 28 Nov 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlUH2mdeYAqjfy7h04LQyMn5lyYjGT8ici7L1Rj87_EJhOE96do4h6aPk69Rw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAwQZkjE87ApqJpcinTi7W2IdqlxNudnkPDWIWvHzoiZK6gcuRCwnUYUZyUGg"
         }
       ]
     },
@@ -256,19 +326,19 @@
       "approx_searches": "2000+",
       "published_at": "2026-11-28T22:00:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/",
+        "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/11/28/iowa-hawkeyes-football-big-ten-championship-game-scenarios/92991131007/",
         "https://www.nytimes.com/athletic/7817857/2026/11/28/iowa-football-college-football-playoff-resume-nebraska/",
-        "https://www.kcci.com/article/iowa-football-big-ten-championship-game-scenarios-tiebreakers/74554430"
+        "https://sports.yahoo.com/college-football/articles/live-updates-tracking-iowa-footballs-200032771.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGhqDSPvBZRSXimSgcUHPMmi8vWsyBqLxs0MtBW4jKTsRW27sC28LClcKnqiw",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTL9DEBAC3GO9Dl0VOzdUhxnkWtuFTe4bhXC5id3NOwOIy-eZt3TtZMxRKWoA",
+      "image_credit": "Hawk Central",
       "news": [
         {
-          "url": "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/",
-          "title": "Big Ten Championship Game scenarios: Iowa's win over Nebraska eliminates Ohio State, USC; Indiana path narrows",
-          "publisher": "CBS Sports",
+          "url": "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/11/28/iowa-hawkeyes-football-big-ten-championship-game-scenarios/92991131007/",
+          "title": "How Iowa Hawkeyes football can reach Big Ten Championship Game",
+          "publisher": "Hawk Central",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGhqDSPvBZRSXimSgcUHPMmi8vWsyBqLxs0MtBW4jKTsRW27sC28LClcKnqiw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTL9DEBAC3GO9Dl0VOzdUhxnkWtuFTe4bhXC5id3NOwOIy-eZt3TtZMxRKWoA"
         },
         {
           "url": "https://www.nytimes.com/athletic/7817857/2026/11/28/iowa-football-college-football-playoff-resume-nebraska/",
@@ -278,81 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNAq_nNegzgbqEUsX_8FW0QE3AJfNF9F5ipEt-YDdbc_368I4urVe7Ht2kx5g"
         },
         {
-          "url": "https://www.kcci.com/article/iowa-football-big-ten-championship-game-scenarios-tiebreakers/74554430",
-          "title": "Iowa football: A guide to Big Ten Championship Game scenarios",
-          "publisher": "KCCI",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEFGPW5_aW1dn1jtLO9JKJ8mBcIgYv8kUZ6ugkgYi8Ko8TduDAKwjrxN3F8Ug"
-        }
-      ]
-    },
-    {
-      "query": "adrian morejon",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-28T21:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract",
-        "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
-        "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-adrian-morejon-cardinals-diamondbacks-orioles-kona-takahashi/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS5kP6wR9WPtc8rsVz1rqRydIS0vw5US_4T6K__gWXA9O1xglHQ_fIEGQsZ4Y",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mlb/story/_/id/50625426/sources-adrian-morejon-blue-jays-reach-115m-contract",
-          "title": "Sources - Adrian Morejon, Blue Jays reach $115M contract",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS5kP6wR9WPtc8rsVz1rqRydIS0vw5US_4T6K__gWXA9O1xglHQ_fIEGQsZ4Y"
-        },
-        {
-          "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-28",
-          "title": "Hot Stove Rumors: Morejon, Yankees, Blue Jays, Suzuki, Braves",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfDApsK1wZ2lN2ULDFju1K1NFBaRWfDUsRtqv5KUiiv2mGNeiVatdSs_wfJkQ"
-        },
-        {
-          "url": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-adrian-morejon-cardinals-diamondbacks-orioles-kona-takahashi/",
-          "title": "MLB rumors: Yankees prioritizing Adrian Morejon, plus latest on White Sox, Cardinals, D-backs, Orioles",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfpIImXiV4VyBFFaObQnTjNTaefBUV5lncGFACTM-Ae-U4dW28s8q62W4VS3w"
-        }
-      ]
-    },
-    {
-      "query": "kylian mbappé",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-28T21:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7808834/2026/11/25/ethan-mbappe-lille-kylian-brothers-real-madrid-champions-league/",
-        "https://onefootball.com/en/video/davide-ancelotti-respalda-a-ethan-mbappe-estamos-aqui-para-acompanarle-y-ayudarle-43834139",
-        "https://sports.yahoo.com/soccer/articles/official-ethan-mbapp-extends-lille-094800537.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdLIcrixPyM5brh6JQFdpoRt0DciVb1V_rWm1WrmgsXXbJ1v8SiMrLmY3wyA4",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7808834/2026/11/25/ethan-mbappe-lille-kylian-brothers-real-madrid-champions-league/",
-          "title": "Liberated in Lille: How Ethan Mbappe has emerged from Kylian’s shadow",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdLIcrixPyM5brh6JQFdpoRt0DciVb1V_rWm1WrmgsXXbJ1v8SiMrLmY3wyA4"
-        },
-        {
-          "url": "https://onefootball.com/en/video/davide-ancelotti-respalda-a-ethan-mbappe-estamos-aqui-para-acompanarle-y-ayudarle-43834139",
-          "title": "Davide Ancelotti respalda a Ethan Mbappé: \"Estamos aquí para acompañarle y ayudarle\"",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDqEc25bLp3klFA-Yj2qZLbIAx5ueRG9bBHniLQv1K0SY0JTdABOKKGNa3ZjI"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/official-ethan-mbapp-extends-lille-094800537.html",
-          "title": "Official | Ethan Mbappé extends Lille contract",
+          "url": "https://sports.yahoo.com/college-football/articles/live-updates-tracking-iowa-footballs-200032771.html",
+          "title": "Live Updates | Tracking Iowa Football's Big Ten And CFP Chances",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8r0rFMCoskY9fbUUuCwCb7oUL8VlHAkH4SRue-Ouc-7_Rg0KX6E4BhJ2RUtI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8JAvMWu2WXK_7D_gRv7CVRWxSV5NtDInMvtl4tUL794kfaAkgOwaoR134Z6U"
         }
       ]
     }
