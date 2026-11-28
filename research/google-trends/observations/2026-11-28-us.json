@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-28T20:30:56.400977Z",
+  "checked_at": "2026-11-28T21:01:02.114052Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ligue 1",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-28T20:10:00Z",
+      "query": "ohio state college football standings",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-28T20:40:00Z",
       "related_news_urls": [
-        "https://www.lequipe.fr/Football/Actualites/Grace-a-un-surprenant-quintuple-d-abdallah-sima-lens-se-rassure-a-angers/1746987",
-        "https://www.france24.com/fr/info-en-continu/20261128-ligue-1-l-ouragan-sima-puissance-5-balaye-angers-avec-lens",
-        "https://www.footmercato.net/a7314704886106661188-angers-le-gros-coup-de-gueule-dharis-belkebla"
+        "https://sports.yahoo.com/college-football/articles/iowa-big-ten-title-spot-200753525.html",
+        "https://www.dispatch.com/story/sports/college/football/2026/11/27/ohio-state-football-eliminated-from-big-ten-title-game-contention/92982801007/",
+        "https://suaragarut.id/en/iowa-win-ends-ohio-state-hopes"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRN-nQaX3dkxoEbwCdoNOIZsmHbPFPTV-im_3VaEgMYs_7Oi6xGl4JJrarkC_c",
-      "image_credit": "L'Équipe",
-      "news": [
-        {
-          "url": "https://www.lequipe.fr/Football/Actualites/Grace-a-un-surprenant-quintuple-d-abdallah-sima-lens-se-rassure-a-angers/1746987",
-          "title": "Grâce à un surprenant quintuplé d'Abdallah Sima, Lens se rassure à Angers",
-          "publisher": "L'Équipe",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRN-nQaX3dkxoEbwCdoNOIZsmHbPFPTV-im_3VaEgMYs_7Oi6xGl4JJrarkC_c"
-        },
-        {
-          "url": "https://www.france24.com/fr/info-en-continu/20261128-ligue-1-l-ouragan-sima-puissance-5-balaye-angers-avec-lens",
-          "title": "Ligue 1: l'ouragan Sima, puissance 5, balaye Angers avec Lens",
-          "publisher": "France 24",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZ1I1LUAC93W5ACX7HxrUIqDKIjrbYwoj3bkuX-a-k9gqQlVgRfvTXlvJm41Y"
-        },
-        {
-          "url": "https://www.footmercato.net/a7314704886106661188-angers-le-gros-coup-de-gueule-dharis-belkebla",
-          "title": "Angers : le gros coup de gueule d’Haris Belkebla",
-          "publisher": "Foot Mercato",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnQnr5Tb5GUqbimIt-MCNmij2KOQn7NXBi9aaggzHQrBG-5OV90L8qWQc0mmc"
-        }
-      ]
-    },
-    {
-      "query": "uab vs north texas",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T20:10:00Z",
-      "related_news_urls": [
-        "https://www.al.com/sports/2026/11/scouting-report-what-you-need-to-know-for-uabs-game-at-north-texas.html",
-        "https://dentonrc.com/tayven-out-for-uab-jpg/image_484992ac-475c-40f4-bd56-bb1c21f6dcad.html",
-        "https://og.com/learn/blazers-vs-mean-green-11-28-26-prediction"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjH2ST6WtJyzcAMf3hkuQ08rkE55Whohf8OwifflG_LmEVfP47Wa4J9LRzR6s",
-      "image_credit": "AL.com",
-      "news": [
-        {
-          "url": "https://www.al.com/sports/2026/11/scouting-report-what-you-need-to-know-for-uabs-game-at-north-texas.html",
-          "title": "Scouting report: What you need to know for UAB’s game at North Texas",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjH2ST6WtJyzcAMf3hkuQ08rkE55Whohf8OwifflG_LmEVfP47Wa4J9LRzR6s"
-        },
-        {
-          "url": "https://dentonrc.com/tayven-out-for-uab-jpg/image_484992ac-475c-40f4-bd56-bb1c21f6dcad.html",
-          "title": "Tayven out for UAB.jpg",
-          "publisher": "Denton Record-Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdgqqG8Hhvbg5n-x6ci5Y4N__Y7GgnNZCFt6WbMAA8Cfg5jDLnDejjaWz6EHQ"
-        },
-        {
-          "url": "https://og.com/learn/blazers-vs-mean-green-11-28-26-prediction",
-          "title": "Blazers vs Mean Green Prediction & Odds (Nov. 28, 2026)",
-          "publisher": "OG Prediction Markets",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDd7swHLm8gZWDqh0T8H8loxrH5BM60eWADitB_My9gPhJcLB2bRHmKm0bTQU"
-        }
-      ]
-    },
-    {
-      "query": "real madrid vs",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-28T20:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7818691/2026/11/28/deportivo-alaves-vs-real-madrid-stream-how-to-watch-la-liga-nov-28/",
-        "https://sports.yahoo.com/soccer/articles/real-madrid-alav-xis-vinicius-184500147.html",
-        "https://www.si.com/soccer/real-madrid-vs-deportivo-alaves-predictions-11-28-26"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwdG3Gc-sfzukArvQNgZze8wjH9nS-T20hG2ac8Mie30O-UTJF-NHKWELezUU",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7818691/2026/11/28/deportivo-alaves-vs-real-madrid-stream-how-to-watch-la-liga-nov-28/",
-          "title": "How to watch Deportivo Alaves vs. Real Madrid in the U.S.: TV channel and streaming options for November 28",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwdG3Gc-sfzukArvQNgZze8wjH9nS-T20hG2ac8Mie30O-UTJF-NHKWELezUU"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/real-madrid-alav-xis-vinicius-184500147.html",
-          "title": "🚨 Real Madrid-Alavés XIs: Vinicius and Brahim return to the line-up!",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4pz47jLwM5qLwBuCuVAR6rnbe5YNmmnz_l74R-3t5TtOFhsz988X1YaJK6mo"
-        },
-        {
-          "url": "https://www.si.com/soccer/real-madrid-vs-deportivo-alaves-predictions-11-28-26",
-          "title": "Real Madrid vs. Deportivo Alaves Predictions: Los Blancos Out to Extend Superb Winning Run",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0TnJ72k1REODNECRI2YKEreaLDZy3pNgmFpzPGLS0A7HpjVxqRqbAb00kNSA"
-        }
-      ]
-    },
-    {
-      "query": "heisman trophy",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T20:00:00Z",
-      "related_news_urls": [
-        "https://www.sltrib.com/sports/utah-utes/2026/11/27/devon-dampiers-heisman-trophy/",
-        "https://www.nytimes.com/athletic/7807427/2026/11/24/heisman-trophy-race-candidates-devon-dampier-jeremiah-smith-week-12/",
-        "https://www.foxsports.com/watch-vertical/fmc-uvdbo5s9vm3o0lqa"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO3SBcfcutp6qcnKyzMLiHndwbP3EOygY2btzem3mRPx4bPGtUMgaDzjTaDHU",
-      "image_credit": "The Salt Lake Tribune",
-      "news": [
-        {
-          "url": "https://www.sltrib.com/sports/utah-utes/2026/11/27/devon-dampiers-heisman-trophy/",
-          "title": "What needs to happen for Devon Dampier to win the Heisman?",
-          "publisher": "The Salt Lake Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO3SBcfcutp6qcnKyzMLiHndwbP3EOygY2btzem3mRPx4bPGtUMgaDzjTaDHU"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7807427/2026/11/24/heisman-trophy-race-candidates-devon-dampier-jeremiah-smith-week-12/",
-          "title": "Who’s winning Heisman Trophy? Devon Dampier moves up, Jeremiah Smith runaway after Week 12",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4yBOTWacYJyfCSoD3HeBT4dIn1_KWm-0v7iL8cBzO9f8juFvre75qDvbxyNI"
-        },
-        {
-          "url": "https://www.foxsports.com/watch-vertical/fmc-uvdbo5s9vm3o0lqa",
-          "title": "Devon “Spider-Man” Dampier leads Utah Football to its 11th win of the season",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSePPFxCV-_EnzuukPiG5xg9Ymuoeh6oUKalQmroKmtSjm94AOxge26FU3CBwE"
-        }
-      ]
-    },
-    {
-      "query": "mauricio dubon",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T19:50:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/news/mauricio-dubon-contract-braves",
-        "https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html",
-        "https://www.nytimes.com/athletic/7751180/2026/11/28/braves-mauricio-dubon-free-agent-contract/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-C0796f9IYklzMsRLRXGM0CcZ6X3ciGkVFPq_kc9T1a5I3uvhAUgaDi3uKlw",
-      "image_credit": "MLB.com",
-      "news": [
-        {
-          "url": "https://www.mlb.com/news/mauricio-dubon-contract-braves",
-          "title": "Dubón inks 3-year, $30 million deal to stay in Atlanta",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-C0796f9IYklzMsRLRXGM0CcZ6X3ciGkVFPq_kc9T1a5I3uvhAUgaDi3uKlw"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html",
-          "title": "Braves Re-Sign Mauricio Dubon",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcOz7NqEhob1WMuYxcp3L6ukLQElnPSTkZnbu_QL_W0cnBqeWdT1xH-opqoYM"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7751180/2026/11/28/braves-mauricio-dubon-free-agent-contract/",
-          "title": "Braves re-sign Mauricio Dubón for 3 years, $30 million",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-DOZSItnAhcG-64aC_-WjcscJ5jNAVCoFdpRAWE7AEArwVcuXc3uJpQtf5v4"
-        }
-      ]
-    },
-    {
-      "query": "super el nino 2026",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T19:50:00Z",
-      "related_news_urls": [
-        "https://www.onlyinyourstate.com/washington/super-el-nino-winter-wa",
-        "https://www.ktvb.com/video/news/regional/super-el-nio-could-reshape-washington-coast-this-winter/277-7644ec2e-feb5-4802-983c-288de34bb3d0",
-        "https://www.newsweek.com/what-super-el-nino-means-for-americas-great-lakes-12774539"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzMTiauUf76CjSi0EDybWrcppLb6fIIeXqvS_9T3l5idrbUQ2NBXpnT1v36zw",
-      "image_credit": "Only In Your State",
-      "news": [
-        {
-          "url": "https://www.onlyinyourstate.com/washington/super-el-nino-winter-wa",
-          "title": "Washington Got Over 400 Inches of Snow the Last Time El Niño Was Strong",
-          "publisher": "Only In Your State",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzMTiauUf76CjSi0EDybWrcppLb6fIIeXqvS_9T3l5idrbUQ2NBXpnT1v36zw"
-        },
-        {
-          "url": "https://www.ktvb.com/video/news/regional/super-el-nio-could-reshape-washington-coast-this-winter/277-7644ec2e-feb5-4802-983c-288de34bb3d0",
-          "title": "Super El Niño could reshape Washington coast this winter",
-          "publisher": "KTVB",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmS3tmR2VmEM7iRqFF7uT2-_uRlTGYyrvmkJcbnEberZ8EnQaW7UxFCyPi_-c"
-        },
-        {
-          "url": "https://www.newsweek.com/what-super-el-nino-means-for-americas-great-lakes-12774539",
-          "title": "What Super El Niño Means for America’s Great Lakes",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwgOmytCxoHmxy1ZqhgMseRGOLG6cpfCdZLqdzILP1EdxFaHFrnDxAlTaTM-A"
-        }
-      ]
-    },
-    {
-      "query": "nice vs troyes",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T19:50:00Z",
-      "related_news_urls": [
-        "https://www.fubo.tv/news/soccer/ogc-nice-vs-estac-troyes-where-to-watch-stream-info-tv-channel-and-live-updates-november-28-2026/",
-        "https://sports.yahoo.com/soccer/articles/ogc-nice-predicted-xi-v-100800346.html",
-        "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261128-nice-vs-troyes-lineups-prediction-betting-picks-odds"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTXyIa-6lcXiCnlQHnqByBX6WpINRrBLtCaYA92rrQywwG_EDH-y2JlROdbTo",
-      "image_credit": "Fubo",
-      "news": [
-        {
-          "url": "https://www.fubo.tv/news/soccer/ogc-nice-vs-estac-troyes-where-to-watch-stream-info-tv-channel-and-live-updates-november-28-2026/",
-          "title": "OGC Nice vs ESTAC Troyes - Where to Watch, Stream Info, TV Channel, and Live Updates (November 28, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTXyIa-6lcXiCnlQHnqByBX6WpINRrBLtCaYA92rrQywwG_EDH-y2JlROdbTo"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/ogc-nice-predicted-xi-v-100800346.html",
-          "title": "OGC Nice predicted XI v Troyes: Mohamed Abdelmonem to return, Xavier Mandza dropped?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCofn6ZmBpFDeoO7bRrZ5rnI250j3b5bXsEnxEnPZplusJA2XZAzS2mEoWfU"
-        },
-        {
-          "url": "https://www.oddschecker.com/us/picks-parlays/soccer/cng201-20261128-nice-vs-troyes-lineups-prediction-betting-picks-odds",
-          "title": "Nice vs Troyes Lineups, Prediction, Betting Picks & Odds",
-          "publisher": "Oddschecker",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQclz0chaAZtQc-mRlmsU3hkoiXncGwT06n5xAm2TNq5gGJTaHmgYQZR-evhmE"
-        }
-      ]
-    },
-    {
-      "query": "tn state vs south carolina",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-28T19:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/womens-college-basketball/story/_/id/50589389/tessa-johnson-career-high-32-spark-south-carolina-uconn",
-        "https://www.nytimes.com/athletic/7811256/2026/11/25/uconn-geno-auriemma-crisis-losses-south-carolina/",
-        "https://www.ctinsider.com/sports/uconn-womens-basketball/article/bad-struggles-leadership-geno-auriemma-sarah-stron-22549794.php"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSF1Zld4_5kjmEEYlS8i38945XqbXcHv3N1TL1rCvyDTE7jibOBr6TzMu_4vd0",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50589389/tessa-johnson-career-high-32-spark-south-carolina-uconn",
-          "title": "South Carolina topples UConn behind Tessa Johnson's career-high 32",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSF1Zld4_5kjmEEYlS8i38945XqbXcHv3N1TL1rCvyDTE7jibOBr6TzMu_4vd0"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7811256/2026/11/25/uconn-geno-auriemma-crisis-losses-south-carolina/",
-          "title": "A crisis at UConn? Geno Auriemma exasperated by 3 early losses, but it’s on him to fix it",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrbzMxUmYK3USNYhO3sBS_VAOvTDS_xwmcdbP7RMz0Kb_wC3XCk39ZzpKuEiY"
-        },
-        {
-          "url": "https://www.ctinsider.com/sports/uconn-womens-basketball/article/bad-struggles-leadership-geno-auriemma-sarah-stron-22549794.php",
-          "title": "Why UConn women's basketball is struggling: Offense, leadership and more",
-          "publisher": "CT Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTamms3V93WM1pZbgp41WjNe7nO2GsuDESXXXqDp6c8PKBQNvSXWzSZ2O-e9Wk"
-        }
-      ]
-    },
-    {
-      "query": "smu vs stanford",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-28T19:40:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/ncaaf/southern-methodist-mustangs-vs-stanford-cardinal-prediction-odds-2026-11-28/",
-        "https://www.on3.com/teams/smu-mustangs/news/smu-qb-ty-hawkins-ruled-out-vs-stanford-updates-on-pair-of-key-mustangs/",
-        "https://www.santacruzsentinel.com/2026/11/28/stanford-smu-preview-key-stats-acc-football/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaihh4t96vv6mD9z7mF4G0L2AJemPvCmPjlhWnHzkjVgGxJe0Q9rDSSURFqWg",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ncaaf/southern-methodist-mustangs-vs-stanford-cardinal-prediction-odds-2026-11-28/",
-          "title": "SMU vs Stanford Prediction, Picks & Odds | 28 Nov 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaihh4t96vv6mD9z7mF4G0L2AJemPvCmPjlhWnHzkjVgGxJe0Q9rDSSURFqWg"
-        },
-        {
-          "url": "https://www.on3.com/teams/smu-mustangs/news/smu-qb-ty-hawkins-ruled-out-vs-stanford-updates-on-pair-of-key-mustangs/",
-          "title": "SMU QB Ty Hawkins ruled out vs. Stanford, updates on pair of key Mustangs",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSWKTf83Wtf4kmoFxM3fyrGlUQoSwUgHXz_yYu0YmRsqjcRXX8UDJtvml_DXY"
-        },
-        {
-          "url": "https://www.santacruzsentinel.com/2026/11/28/stanford-smu-preview-key-stats-acc-football/",
-          "title": "What to know before Stanford kicks off against SMU",
-          "publisher": "Santa Cruz Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmXA4sqWtBuT2Ud_q_RKJzr4GNphQi9_n5ePoR88cwiKFRTzYg5r4hZGXR98A"
-        }
-      ]
-    },
-    {
-      "query": "tulane vs south florida",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-28T19:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/watch-tulane-vs-south-florida-193000376.html",
-        "https://gousfbulls.com/news/2026/11/28/football-keys-to-the-game-bulls-vs-green-wave",
-        "https://www.nola.com/sports/tulane/guerry-smith-predicts-the-score-of-tulane-south-florida-game/article_9735a207-7efb-40cb-a2c2-1cd977ecefc5.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQQgcYFRDOUd8VGRT-hwLKqCcwvKAHOTp_AUdsykwesD7WsJoqY8TOlR0s8GM",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReQj9XbDrHEf-zEu9g9TBD7ywuhFOA8hkK2Ebsw5DNWq5qEBZlhR3kHndGz3o",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/watch-tulane-vs-south-florida-193000376.html",
-          "title": "How to watch Tulane vs South Florida: Live stream NCAA College Football, TV channel",
+          "url": "https://sports.yahoo.com/college-football/articles/iowa-big-ten-title-spot-200753525.html",
+          "title": "Iowa’s Big Ten Title Spot Cranks Up Heat on Ohio State’s Ryan Day",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQQgcYFRDOUd8VGRT-hwLKqCcwvKAHOTp_AUdsykwesD7WsJoqY8TOlR0s8GM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReQj9XbDrHEf-zEu9g9TBD7ywuhFOA8hkK2Ebsw5DNWq5qEBZlhR3kHndGz3o"
         },
         {
-          "url": "https://gousfbulls.com/news/2026/11/28/football-keys-to-the-game-bulls-vs-green-wave",
-          "title": "Keys to the Game: Bulls vs. Green Wave",
-          "publisher": "USF Athletics",
+          "url": "https://www.dispatch.com/story/sports/college/football/2026/11/27/ohio-state-football-eliminated-from-big-ten-title-game-contention/92982801007/",
+          "title": "Ohio State football officially eliminated from Big Ten title game contention",
+          "publisher": "The Columbus Dispatch",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8l5n85fQdJz4NCPc71T6hcWL2g270ajjKZTCj_SuG_Ht3CJEwRt2SVhAUDiI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5Rf9RmbluHebtfJpe85CPo9sZiQUifss_ly-IBqh4SrQR0_JR57dT3T8xquo"
         },
         {
-          "url": "https://www.nola.com/sports/tulane/guerry-smith-predicts-the-score-of-tulane-south-florida-game/article_9735a207-7efb-40cb-a2c2-1cd977ecefc5.html",
-          "title": "Guerry Smith predicts the outcome of Tulane's regular-season finale at South Florida",
-          "publisher": "NOLA.com",
+          "url": "https://suaragarut.id/en/iowa-win-ends-ohio-state-hopes",
+          "title": "Iowa Win Ends Ohio State Big Ten Championship Hopes",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIuZfEQ8KIntn-ziybdYrTlFupb_RvOlipwWtOf-51DYlAemkaxk0bY-HGpKU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnG70SipIOCIMfa7FtZCuikoMHE-5DzzjSI7UhMtNzYi0R1JjbcYfWnsWS3c0"
+        }
+      ]
+    },
+    {
+      "query": "nick martinez",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-28T20:40:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-28/white-sox-signing-nick-martinez-for-2-yrs-44m",
+        "https://www.kcentv.com/video/sports/locked-on/lo-new-york/mets-show/what-do-the-new-york-mets-have-to-address-pre-lockout-setting-free-agent-priorities/535-3dc22f12-5942-4ec5-883e-0eaa749e86af"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIcBl3he2Z-NnYq7yqptMPHmJPDHe4Im4Sxs5cGorkaCPiigmqyp0QMZguGzM",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
+          "title": "White Sox Sign Nick Martinez",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIcBl3he2Z-NnYq7yqptMPHmJPDHe4Im4Sxs5cGorkaCPiigmqyp0QMZguGzM"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-28/white-sox-signing-nick-martinez-for-2-yrs-44m",
+          "title": "White Sox signing Nick Martinez for 2-yrs, $44M",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
+        },
+        {
+          "url": "https://www.kcentv.com/video/sports/locked-on/lo-new-york/mets-show/what-do-the-new-york-mets-have-to-address-pre-lockout-setting-free-agent-priorities/535-3dc22f12-5942-4ec5-883e-0eaa749e86af",
+          "title": "What Do the New York Mets HAVE to ADDRESS Pre-LOCKOUT?! | Setting Free Agent Priorities",
+          "publisher": "kcentv.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHQCC8wRsIQx3rwfGfcdhKMsYAmFxr6ZonQSo-AzymbPJAh7V2LkTeAC8rX6g"
+        }
+      ]
+    },
+    {
+      "query": "kelly osbourne",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-28T20:40:00Z",
+      "related_news_urls": [
+        "https://people.com/kelly-osbourne-reveals-why-she-split-from-sid-wilson-rare-relationship-comment-12284803",
+        "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/",
+        "https://parade.com/celebrities/kelly-osbourne-speaks-out-sid-wilson-engagement"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTveFiLx7m3ocvgc6BEE7eTYOdvOQ8bDC2l9K_xTQJOZWA2vIZnABj0wtwuYY4",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/kelly-osbourne-reveals-why-she-split-from-sid-wilson-rare-relationship-comment-12284803",
+          "title": "Kelly Osbourne Makes Rare Comment About Why She and Sid Wilson Split, Says the Relationship ‘Wasn’t Healthy’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTveFiLx7m3ocvgc6BEE7eTYOdvOQ8bDC2l9K_xTQJOZWA2vIZnABj0wtwuYY4"
+        },
+        {
+          "url": "https://www.billboard.com/music/music-news/kelly-osbourne-sid-wilson-engagement-split-interview-1236390531/",
+          "title": "Kelly Osbourne Reveals Why She Called Off Engagement to Sid Wilson",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSef76wWAAMCjkdWOQVNG93DsxZJDAilmi7K0WF6PA5b71HzU01VmkFt2K3TnM"
+        },
+        {
+          "url": "https://parade.com/celebrities/kelly-osbourne-speaks-out-sid-wilson-engagement",
+          "title": "Kelly Osbourne Speaks Out About Ending Her Engagement to Sid Wilson",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT95hGQyFhqiQL0-_tTridgiJh_KW0WVLGeYRE7GbfuSaH54kiPRgzonGf9UGc"
+        }
+      ]
+    },
+    {
+      "query": "ferris state football score",
+      "approx_searches": "500+",
+      "published_at": "2026-11-28T20:40:00Z",
+      "related_news_urls": [
+        "https://www.flofootball.com/articles/16469742-ferris-state-football-score-vs-findlay-live-updates",
+        "https://fsutorch.com/2026/11/27/bulldogs-to-take-on-former-gliac-foe/",
+        "https://gliac.org/news/2026/11/28/gliac-football-gameday-ferris-state-michigan-tech-and-grand-valley-state-continue-postseason-runs-in-second-round-of-ncaa-division-ii-championship.aspx"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqVMBCsVJk_HwFM8aEiW8PhuWgko1g4xP6pPxjf4MgvUfmE-o5vLk9pZaLV2Q",
+      "image_credit": "FloFootball",
+      "news": [
+        {
+          "url": "https://www.flofootball.com/articles/16469742-ferris-state-football-score-vs-findlay-live-updates",
+          "title": "Ferris State Vs. Findlay Football Live Score, Updates: Bulldogs Chase 43rd Straight Win",
+          "publisher": "FloFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqVMBCsVJk_HwFM8aEiW8PhuWgko1g4xP6pPxjf4MgvUfmE-o5vLk9pZaLV2Q"
+        },
+        {
+          "url": "https://fsutorch.com/2026/11/27/bulldogs-to-take-on-former-gliac-foe/",
+          "title": "Bulldogs to take on former GLIAC foe",
+          "publisher": "Ferris State Torch",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJr5pTSEM42ynGTCnZjMoQs71bsfNTgiih1BsfYxW_8zyxfS5RHVhm35103ME"
+        },
+        {
+          "url": "https://gliac.org/news/2026/11/28/gliac-football-gameday-ferris-state-michigan-tech-and-grand-valley-state-continue-postseason-runs-in-second-round-of-ncaa-division-ii-championship.aspx",
+          "title": "GLIAC Football Gameday: Ferris State, Michigan Tech and Grand Valley State continue title chase in second round of NCAA Division II Championship",
+          "publisher": "Great Lakes Intercollegiate Athletic Conference",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5AqiOY5RNHksBFxltq6KCY16sAd7nbgWjdO0E3DxiKzpLZGUMfaLM2yZukyI"
+        }
+      ]
+    },
+    {
+      "query": "jayden maiava",
+      "approx_searches": "500+",
+      "published_at": "2026-11-28T20:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/quarterback-jayden-maiava-chases-historic-190017181.html",
+        "https://madison.com/image_feb074ba-c88b-41cc-83ff-36afd9a85d4d.html",
+        "https://trojanswire.usatoday.com/story/sports/college/trojans/football/2026/11/26/usc-football-qb-jayden-maiava-looks-make-history-against-ucla/92971737007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4wAItVxsXESp7YGmzcnvVWQQopGIYhiwxgiaJ7HZSiK8GJddu43A-aF2AgkU",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/quarterback-jayden-maiava-chases-historic-190017181.html",
+          "title": "Quarterback Jayden Maiava Chases Historic USC Milestone Ahead of UCLA",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4wAItVxsXESp7YGmzcnvVWQQopGIYhiwxgiaJ7HZSiK8GJddu43A-aF2AgkU"
+        },
+        {
+          "url": "https://madison.com/image_feb074ba-c88b-41cc-83ff-36afd9a85d4d.html",
+          "title": "USC Trojans quarterback Jayden Maiava (14) stiff arms UCLA Bruins linebacker Carson Schwesinger (49) during the second quarter at Rose Bowl.",
+          "publisher": "Wisconsin State Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvvmFo9hAVTwKHL2QGWF5rIjk1w0vei0sy5m55RJZER2yl7AxceDuK0pZF-5M"
+        },
+        {
+          "url": "https://trojanswire.usatoday.com/story/sports/college/trojans/football/2026/11/26/usc-football-qb-jayden-maiava-looks-make-history-against-ucla/92971737007/",
+          "title": "Jayden Maiava looking to put his name in the USC-UCLA history books",
+          "publisher": "Trojans Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSurn1Vgr7nChG3Z3-ArRLOpygMSeEmW3pawe8bx7HZQcOeLH1cQAOl1J8laoI"
+        }
+      ]
+    },
+    {
+      "query": "ucla qb",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-28T20:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50621401/sources-ucla-qb-ty-dieffenbach-likely-available-vs-usc",
+        "https://sports.yahoo.com/college-football/articles/uclas-qb-injury-woes-bring-182124989.html",
+        "https://www.latimes.com/sports/ucla/story/2026-11-24/ucla-drops-to-no-9-in-latest-college-football-playoff-rankings"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiVS7s_HxIufOTV4ozYwHwDShMoayOcmxTG1QP7h57tleuMugX8Ppo1IR8whw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50621401/sources-ucla-qb-ty-dieffenbach-likely-available-vs-usc",
+          "title": "Sources - UCLA QB Ty Dieffenbach likely available vs. USC",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiVS7s_HxIufOTV4ozYwHwDShMoayOcmxTG1QP7h57tleuMugX8Ppo1IR8whw"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/uclas-qb-injury-woes-bring-182124989.html",
+          "title": "UCLA's QB injury woes bring about late optimism before USC clash",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrXM99USCEnPdAClln3mPqvnAcg_evuhFgDd2mZiPFMljtSBS4LcfAm5jr1Bw"
+        },
+        {
+          "url": "https://www.latimes.com/sports/ucla/story/2026-11-24/ucla-drops-to-no-9-in-latest-college-football-playoff-rankings",
+          "title": "UCLA drops to No. 9 in latest College Football Playoff rankings",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkOyyWymmdFRV9ml1rmYkx_OLzHeENNPEJyNOFpxGmS1hkFsPUC3gT7Nhvy8g"
+        }
+      ]
+    },
+    {
+      "query": "aiden flora",
+      "approx_searches": "500+",
+      "published_at": "2026-11-28T20:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/video/clip/_/id/50624537/aiden-flora-breaks-53-yard-rushing-touchdown",
+        "https://www.nytimes.com/athletic/7811612/2026/11/26/iowa-state-aiden-flora-commit-heisman/",
+        "https://cyclonefanatic.com/podcasts/williams-blum-iowa-states-basketball-breakthrough-aiden-flora-returns-farmageddon-preview/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5l8AojfIKbSKb4HaDjkZlU54vZe2ChEc9dBLETCUkEGD-5vJQ-5BIJodVdC8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50624537/aiden-flora-breaks-53-yard-rushing-touchdown",
+          "title": "Aiden Flora breaks off 53-yard rushing touchdown",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5l8AojfIKbSKb4HaDjkZlU54vZe2ChEc9dBLETCUkEGD-5vJQ-5BIJodVdC8"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7811612/2026/11/26/iowa-state-aiden-flora-commit-heisman/",
+          "title": "Iowa State’s Aiden Flora is not just a Heisman candidate. He’s the Cyclone who stayed - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVko4idb6nJHkKIpw7EP_n5WTSzFr3sa6JZ50pqge6w3hU9UabwY6DHMKOSGw"
+        },
+        {
+          "url": "https://cyclonefanatic.com/podcasts/williams-blum-iowa-states-basketball-breakthrough-aiden-flora-returns-farmageddon-preview/",
+          "title": "Williams & Blum: Iowa State's Basketball Breakthrough, Aiden Flora Returns & Farmageddon Preview",
+          "publisher": "Cyclone Fanatic",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6n7VjHYDxo-Qj9Kdo-VpsA2Sq_NoblhwaxxkJKdoa_627DlYA_KkSsDcFpA8"
+        }
+      ]
+    },
+    {
+      "query": "heisman finalists",
+      "approx_searches": "500+",
+      "published_at": "2026-11-28T20:30:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25537904-ranking-top-heisman-favorites-watch-2026-race-entering-week-13",
+        "https://blog.rallyfuel.com/heisman-trophy-ceremony-2026/",
+        "https://www.heisman.com/were-talking-heisman-buzz/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaU7pqHN-eifvOd1aPKMu-nH--APJEud3KyS1trd5Pa1pxWv5MXoMy47rUasI",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25537904-ranking-top-heisman-favorites-watch-2026-race-entering-week-13",
+          "title": "Ranking Top Heisman Favorites to Watch in the 2026 Race Entering Week 13",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaU7pqHN-eifvOd1aPKMu-nH--APJEud3KyS1trd5Pa1pxWv5MXoMy47rUasI"
+        },
+        {
+          "url": "https://blog.rallyfuel.com/heisman-trophy-ceremony-2026/",
+          "title": "Heisman Trophy Ceremony 2026: Date, Finalists Reveal and How Voting Works",
+          "publisher": "RallyFuel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS04OAkZBEig1Yb9fuiNk4Piq1V8FdQGaRkObOvFgzih8UugCxo_6MYTRKx_zE"
+        },
+        {
+          "url": "https://www.heisman.com/were-talking-heisman-buzz/",
+          "title": "We’re Talking Heisman Buzz",
+          "publisher": "Heisman",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKt0t6cucD4CnSl1KnxohquQFGbkdzr6lpk9oIzcpyyNMgP3-RuocMLmSxOtk"
+        }
+      ]
+    },
+    {
+      "query": "is ohio state out of the playoffs",
+      "approx_searches": "500+",
+      "published_at": "2026-11-28T20:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/ohio-state-still-college-football-100001591.html",
+        "https://thecourier.com/news/1671553/osu-has-been-tough-to-predict-all-season/",
+        "https://www.landgrantholyland.com/college-football-odds-lines/126861/money-cash-joes-ohio-state-buckeyes-college-football-spread-picks-gambling-week-13-texas-michigan-alabama-oregon"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTURPtJ520OQ74M43yGCbKDR2qCzpfONJG4cJYVTAFEc4574zY-aKYHAhWp0VE",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/ohio-state-still-college-football-100001591.html",
+          "title": "How Ohio State can still make College Football Playoff: The 8-step scenario that would keep Buckeyes alive",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTURPtJ520OQ74M43yGCbKDR2qCzpfONJG4cJYVTAFEc4574zY-aKYHAhWp0VE"
+        },
+        {
+          "url": "https://thecourier.com/news/1671553/osu-has-been-tough-to-predict-all-season/",
+          "title": "OSU has been tough to predict all season",
+          "publisher": "Findlay News | The Courier",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqhA6B8OqRlYa8A44y3n-sZ7CcBDbZz8ewRO99lAp9ASNZf58FWNqLGA-Az4o"
+        },
+        {
+          "url": "https://www.landgrantholyland.com/college-football-odds-lines/126861/money-cash-joes-ohio-state-buckeyes-college-football-spread-picks-gambling-week-13-texas-michigan-alabama-oregon",
+          "title": "MC&J: Week 13 has Ohio State trying to finish the regular season on a high note",
+          "publisher": "Land-Grant Holy Land",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQqU29nj86D2XJUURIMnOGHDLT0ql0zCjHEDoNDkZl4MVKoHxBvTRCOzhQnoA"
+        }
+      ]
+    },
+    {
+      "query": "ricky martin",
+      "approx_searches": "500+",
+      "published_at": "2026-11-28T20:30:00Z",
+      "related_news_urls": [
+        "https://www.primerahora.com/entretenimiento/farandula/notas/valentino-hijo-de-ricky-martin-posa-junto-a-su-novia-en-accion-de-gracias/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuqaYAztpOWQSi0LsA5rpsGKP1dhust87UGXaTlXD4tHbaqVxWScjGQGQe8Tk",
+      "image_credit": "Primera Hora",
+      "news": [
+        {
+          "url": "https://www.primerahora.com/entretenimiento/farandula/notas/valentino-hijo-de-ricky-martin-posa-junto-a-su-novia-en-accion-de-gracias/",
+          "title": "Valentino, hijo de Ricky Martin, posa junto a su novia en Acción de Gracias",
+          "publisher": "Primera Hora",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuqaYAztpOWQSi0LsA5rpsGKP1dhust87UGXaTlXD4tHbaqVxWScjGQGQe8Tk"
         }
       ]
     }
