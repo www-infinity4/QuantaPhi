@@ -256,3 +256,51 @@ Next executable action: independently verify this source and exact-head CI,
 then inspect its immutable zero-traffic staging result. Actual production
 adoption requires the existing owner release/engineering-acceptance gates;
 the precise current claim exception and live owner execution remain unverified.
+
+## Continuation · idle writer stops historical preview replay · 2026-11-29 UTC
+
+One continued idle-writer source session on branch
+`fix/brain-idle-writer-1907-20261128`, baseline
+`ecc0c98f2a4751cb033e1ad87c1313d17359eb39`. Reuses #1907/#2110; overall
+completion and sessions remaining remain unknown. No production engineering
+lease/fence/task-session identity/expiry obtained; all remain null.
+
+Authoritative live outcomes from the preceding session are recorded in #1907:
+owner approved activation/testing of staged b73b9ff5-de9c-4389-87e8-741d175e26b2.
+Moltnook46207249946 attempt2/job141183932162 failed at the remote claim with503.
+Original cfedca71-b704-429d-8c00-0f0075022454 was restored at100% through
+deployment0ced862b-7f99-4b57-80b5-bf847f8e6280. Same signed check attempt3/
+job141185073618 passed with an honest idle receipt: three dependency blocks and
+one repository-lease block. No job implementation or PR merge occurred. The
+backend candidate remains staged/held; this client repair does not resolve or
+authorize another promotion of its native claim failure.
+
+Separate proven narrow-writer failure: QuantaPhi46210461620/job141182785924
+printed `No eligible brain-interface job` at01:18:01Z, then
+`blocked runner_operation_unavailable` at01:18:04Z. Its idle branch searched for
+an old bot commit, rebuilt a before/after preview and published it without a
+new lease. This produced avoidable render/remote-storage work and could turn
+a valid idle response into a failed run.
+
+The idle branch now records idle and only a known bounded idle reason, without
+historical preview reconstruction/publication. Existing local preview evidence
+is preserved. The leased build/review/test/draft/preview/result path is unchanged;
+failed claims remain blocked rather than being relabelled idle. No workflow
+permission, trigger, installation step, model, credential or server changed.
+
+Regression-first: two full-script tests failed against the original idle branch
+when its historical renderer rejected the replay. Tests spawn the actual writer
+in a temporary real Git repository with a matching historical bot commit and
+preserved preview evidence. Synthetic OIDC/claim transport and an instrumented
+renderer prove only the two required identity/claim requests occur; unknown
+upstream reasons are not copied; an actual503 still fails closed. No live request
+or inference is performed by these tests. Focused writer/publication22/22 and
+the existing full autopilot/Brain selection160/160 pass locally.
+
+Next: independent source review, exact-head CI and permitted routine merge;
+verify the automatically triggered existing writer against the restored Brain.
+An honest live idle result is not repository implementation or full Bubbles
+acceptance. No Worker version/traffic change, record deletion, index build,
+private export/drain, owner grant renewal, subscription, duplicate installation
+or recovery cart is part of this source repair. Preserve #2162/#2164, every
+existing job and the unresolved dependency/lease gates.

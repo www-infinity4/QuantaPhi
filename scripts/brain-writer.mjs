@@ -45,13 +45,10 @@ try{
  if(claimed.claimObservations)report.claimObservations=claimed.claimObservations;
  if(!lease){
   report.status='idle';console.log('No eligible brain-interface job.');
-  const last=git('log','-1','--author=infinity-brain','--grep=^Repair .* after GPT review and tests$','--format=%H');
-  if(/^[a-f0-9]{40}$/.test(last)){
-   const baseSha=git('rev-parse',last+'^'),paths=git('diff-tree','--no-commit-id','--name-only','-r',last).split('\n').filter(Boolean);
-   const pair=await capturePair({baseSha,commitSha:last,paths,summary:git('show','-s','--format=%s',last)});
-   await fs.writeFile('brain-receipts/work-preview.json',JSON.stringify(pair));
-   await call('preview',{preview:pair,verificationToken:process.env.GITHUB_TOKEN});report.previewCommit=last;
-  }
+  // An idle claim authorizes no new repair or historical preview publication.
+  // Preserve prior evidence; reconciliation belongs to its existing agent.
+  if(['owner_queue_empty','admission_deferred','no_matching_runner_adapter','eligible_but_not_claimed','runner_attempt_already_claimed'].includes(claimed.idle?.code))
+   report.idleCode=claimed.idle.code;
  }
  else{
   report.jobId=lease.ticketId+'/'+lease.jobId;report.baseSha=git('rev-parse','HEAD');
