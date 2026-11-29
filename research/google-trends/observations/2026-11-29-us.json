@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T10:31:05.597862Z",
+  "checked_at": "2026-11-29T11:01:06.522187Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "michigan lottery",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T10:40:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/news/lottery/2026/11/28/powerball-numbers-saturday-november-28-2026-results/92761673007/",
+        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-31-million-jackpot-wednesday-november-25-ohio-lottery-winners/95-317184b0-1f90-4851-a5ad-e501c24d0602",
+        "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-saturday-043646758.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqPPpabSxlTtMMR_P8BjtPOdlK2mZsN7e3qrJXyWTGa9YbVf3nYBmYKh2t7Q",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/news/lottery/2026/11/28/powerball-numbers-saturday-november-28-2026-results/92761673007/",
+          "title": "Powerball winning numbers, results for Saturday, Nov. 28, 2026",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqPPpabSxlTtMMR_P8BjtPOdlK2mZsN7e3qrJXyWTGa9YbVf3nYBmYKh2t7Q"
+        },
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-31-million-jackpot-wednesday-november-25-ohio-lottery-winners/95-317184b0-1f90-4851-a5ad-e501c24d0602",
+          "title": "Winning Powerball numbers for the $31 million jackpot on Nov. 25, 2026: See all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGLdUDv5gexZeDImgkfZ5cVrr2RtRIVkcgtgig82UUe3AvHEYFpEum03kzwfI"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-saturday-043646758.html",
+          "title": "Powerball: See the winning numbers in Saturday’s $48 million drawing",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUDc5vHlm7qez_n5cskiaWKh_I6nsF-6STrUXlPX_xXXFOeoUz0PkwW86sIg"
+        }
+      ]
+    },
+    {
+      "query": "pakistan a vs sri lanka a",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T10:30:00Z",
+      "related_news_urls": [
+        "https://www.cricbuzz.com/live-cricket-scores/177218/sla-vs-paka-final-acc-mens-asia-cup-rising-stars-2026",
+        "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final",
+        "https://www.cricinfo.com/series/asia-cup-rising-stars-50-overs-2026-27-1562333/bangladesh-a-vs-pakistan-a-2nd-semi-final-1562355/match-report"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsdvF8XB2fMpRDmkcVoFua6UYcFpqnrWLNOLs_zIKzI6HhvQFd23ZPuf4VI5Q",
+      "image_credit": "Cricbuzz",
+      "news": [
+        {
+          "url": "https://www.cricbuzz.com/live-cricket-scores/177218/sla-vs-paka-final-acc-mens-asia-cup-rising-stars-2026",
+          "title": "Sri Lanka A vs Pakistan A, Final, ACC Men's Asia Cup Rising Stars 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsdvF8XB2fMpRDmkcVoFua6UYcFpqnrWLNOLs_zIKzI6HhvQFd23ZPuf4VI5Q"
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final",
+          "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZnUjDyQob3FRNZZUvTKfP9Cwmy-mzV8waTwsrPBeAzmipI4fnPl4rVOn2698"
+        },
+        {
+          "url": "https://www.cricinfo.com/series/asia-cup-rising-stars-50-overs-2026-27-1562333/bangladesh-a-vs-pakistan-a-2nd-semi-final-1562355/match-report",
+          "title": "Nawaz's all-round show, Moqim's three-for lead Pakistan A to final",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmzAQZ_jImq2kptbKXSnBYTwevuP3XASvBsIdVBUS1uXLMpJdmvOgewur9vCI"
+        }
+      ]
+    },
     {
       "query": "beach hazards statement",
       "approx_searches": "100+",
@@ -38,6 +108,41 @@
           "publisher": "News Channel 3-12",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmpTwXMX9hIrkUJtuRv1vn4jmDlhnHfcRdqfXqs-jWSVgQigIm89ph1w5KK98"
+        }
+      ]
+    },
+    {
+      "query": "spain election",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T09:40:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world",
+        "https://www.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down",
+        "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjRbuZPfwDuIysqo6r1cgGkwOXLJYyFRWDl6MEX3aNUI1doW-i26dINDK0dZA",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world",
+          "title": "Spain’s bellwether election will have big repercussions – for Europe and the world",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjRbuZPfwDuIysqo6r1cgGkwOXLJYyFRWDl6MEX3aNUI1doW-i26dINDK0dZA"
+        },
+        {
+          "url": "https://www.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down",
+          "title": "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkUDRH1Nktzp6_X4HSef3UXhFGgfZu8jRjGFlZpIrc_iQrAlg_Ou9pEilHQY0"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+          "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6jTYAvVvwTyh6mgXdJVBfMIiZHRXyIKjX73XuCj-4PIKOnd-o2EBxqc98Nj0"
         }
       ]
     },
@@ -82,8 +187,8 @@
       "published_at": "2026-11-29T09:30:00Z",
       "related_news_urls": [
         "https://www.bengals.com/news/game-preview-2026-week-12-bengals-saints",
-        "https://www.wlwt.com/article/wet-and-windy-weather-sunday-in-cincinnati/74555374",
-        "https://local12.com/sports/bengals/well-play-the-game-however-we-need-to-bengals-prepare-for-saints-wet-conditions-preview-cincinnati-rain-weather"
+        "https://www.nytimes.com/athletic/7820332/2026/11/29/saints-vs-bengals-stream-how-to-watch-nov-29/",
+        "https://www.wlwt.com/article/wet-and-windy-weather-sunday-in-cincinnati/74555374"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2zMPZicmSTH9Fq4bwOge5oRLV09Zlu-1ziVvcQwzN9zscm-BQc4MKEQagjZE",
       "image_credit": "Cincinnati Bengals",
@@ -96,18 +201,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2zMPZicmSTH9Fq4bwOge5oRLV09Zlu-1ziVvcQwzN9zscm-BQc4MKEQagjZE"
         },
         {
+          "url": "https://www.nytimes.com/athletic/7820332/2026/11/29/saints-vs-bengals-stream-how-to-watch-nov-29/",
+          "title": "How to watch Saints vs. Bengals: TV channel and streaming options for November 29",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4URCMOpwihDCndHHksN8XAMxHlekqTOZRA2f2W4RWnLlNswZKaw2Gp8fmgYA"
+        },
+        {
           "url": "https://www.wlwt.com/article/wet-and-windy-weather-sunday-in-cincinnati/74555374",
           "title": "Wet and windy weather Sunday in Cincinnati",
           "publisher": "WLWT",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6DgaUAplvQC91LWLrRMVsE44FxHW7ur8uzaoRw9peFYSjFBfTM27zJFwEyY4"
-        },
-        {
-          "url": "https://local12.com/sports/bengals/well-play-the-game-however-we-need-to-bengals-prepare-for-saints-wet-conditions-preview-cincinnati-rain-weather",
-          "title": "Rain, wind forecast could shape Bengals-Saints matchup Sunday at Paycor Stadium",
-          "publisher": "WKRC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS57zkKhsLEnkUXCeuNF0Etf7SjVqWfWc-KvjopKyAL10sdb8cNPZrAvqG4sCk"
         }
       ]
     },
@@ -117,8 +222,8 @@
       "published_at": "2026-11-29T09:10:00Z",
       "related_news_urls": [
         "https://www.kvue.com/article/weather/forecast/wind-advisory-issued-sunday-gusts-over-40-mph-possible/269-3e04cb08-5dc3-4ab2-9809-034e2efd6e28",
-        "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php",
-        "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php"
+        "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
+        "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcPZiUfZUFSNHD9xsGSzlqPZ1_AuFgMfPQe0ri-Tl6nx_Fd6yR4jnTHgpGEV8",
       "image_credit": "KVUE",
@@ -131,18 +236,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcPZiUfZUFSNHD9xsGSzlqPZ1_AuFgMfPQe0ri-Tl6nx_Fd6yR4jnTHgpGEV8"
         },
         {
-          "url": "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php",
-          "title": "High winds could cause power outages in South Texas on Sunday",
-          "publisher": "San Antonio Express-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNL8ZzJhZM5oidB0HZlOiaGSEIUY7UM2Ic47tdXtIyc_dMVtPepiqnRoqAsUw"
-        },
-        {
           "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
           "title": "Weekend cold front coming to Houston. Here’s when it’ll arrive",
           "publisher": "Houston Chronicle",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzselX57ZMoCAMQGH2O00xwHkPLo2sxjkNx0-Vmsq6O5ergr4Wsj-FDzCGB04"
+        },
+        {
+          "url": "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php",
+          "title": "High winds could cause power outages in South Texas on Sunday",
+          "publisher": "San Antonio Express-News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNL8ZzJhZM5oidB0HZlOiaGSEIUY7UM2Ic47tdXtIyc_dMVtPepiqnRoqAsUw"
         }
       ]
     },
@@ -183,20 +288,20 @@
     },
     {
       "query": "eng vs aus",
-      "approx_searches": "2000+",
+      "approx_searches": "500+",
       "published_at": "2026-11-29T08:40:00Z",
       "related_news_urls": [
-        "https://www.tallahatchienews.ms/node/490248"
+        "https://www.tallahatchienews.ms/node/490274"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEmp758xSAY7V9rIRa6jJ-CvLNjbRo6YaV5CHyVWfcA2qCtLN702ZYhrtMPco",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTViAuz74yecJjjjZ_96jnvxu0nQSSourWGeRNkYQNOdEM8OifAzVnEZUNJ-mk",
       "image_credit": "tallahatchienews.ms",
       "news": [
         {
-          "url": "https://www.tallahatchienews.ms/node/490248",
-          "title": "++[ TODAY] International cricket viewing guide: Australia vs. England Live Stream and broadcasters Ｏｎｌｉｎｅ (29 November 2026)",
+          "url": "https://www.tallahatchienews.ms/node/490274",
+          "title": "++[TV NOW] 𝐇𝐨𝐰 𝐭𝐨 𝐖𝐚𝐭𝐜𝐡 Australia vs. England Live Streams and TV Channels 𝐒𝐭𝐫𝐞𝐚𝐦𝐬 Ｏｎｌｉｎｅ",
           "publisher": "tallahatchienews.ms",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEmp758xSAY7V9rIRa6jJ-CvLNjbRo6YaV5CHyVWfcA2qCtLN702ZYhrtMPco"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTViAuz74yecJjjjZ_96jnvxu0nQSSourWGeRNkYQNOdEM8OifAzVnEZUNJ-mk"
         }
       ]
     },
@@ -232,111 +337,6 @@
           "publisher": "TechPowerUp",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQubIIrHtxBYME34poqFpQRXK4tgjJ3reoUeI5pHrRy0QJ00KnwsoSTsWtIxE0"
-        }
-      ]
-    },
-    {
-      "query": "italy",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T08:30:00Z",
-      "related_news_urls": [
-        "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
-        "https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/",
-        "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGPFa821oQOO6QOrxYNpmBuo740LPdvY_p34-0OEHkMq_6cx1caWK7dOkv_UA",
-      "image_credit": "Al Jazeera",
-      "news": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
-          "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGPFa821oQOO6QOrxYNpmBuo740LPdvY_p34-0OEHkMq_6cx1caWK7dOkv_UA"
-        },
-        {
-          "url": "https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/",
-          "title": "EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD5MbktAwAutaLEQQcYsX-dhaMorXE7RYpqYGqgw4NdusnOIwuds45s4Mvdk0"
-        },
-        {
-          "url": "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434",
-          "title": "Keep Russia-Ukraine war out of the Mediterranean, Italy's Giorgia Meloni tells Volodymyr Zelenskyy",
-          "publisher": "Sky News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPNfGZMzXJTTPkdbQZ7P6Prr8yB8UqrERvJ8qfVyMqCqv9-eqBIDvFsckRwk"
-        }
-      ]
-    },
-    {
-      "query": "el niño",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-29T08:00:00Z",
-      "related_news_urls": [
-        "https://www.wdsu.com/article/gulf-winter-outlook-el-nino-rain-snow-severe-weather-forecast/74535562",
-        "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
-        "https://www.wvtf.org/2026-11-27/the-2026-2027-winter-outlook-el-nino-and-its-impacts-on-virginia"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEMN-JB6mLBDwBT4kE9eMnWOl4Ovh1u9Z792HkoP9pkgNSw_FKTA7w7S_8YGA",
-      "image_credit": "WDSU",
-      "news": [
-        {
-          "url": "https://www.wdsu.com/article/gulf-winter-outlook-el-nino-rain-snow-severe-weather-forecast/74535562",
-          "title": "Gulf Coast Winter Outlook: What a Strong El Niño Could Mean for Rain, Snow and Severe Weather",
-          "publisher": "WDSU",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEMN-JB6mLBDwBT4kE9eMnWOl4Ovh1u9Z792HkoP9pkgNSw_FKTA7w7S_8YGA"
-        },
-        {
-          "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
-          "title": "Super El Niño fuels cross-country December storm threatening more than 30 million",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6JFY23NEIuAkmm3umVFvNepHoI5V-ahrgwQqfQldkhQr55ZkSaeO_4Dd4sH8"
-        },
-        {
-          "url": "https://www.wvtf.org/2026-11-27/the-2026-2027-winter-outlook-el-nino-and-its-impacts-on-virginia",
-          "title": "The 2026-2027 Winter Outlook: El Nino and its impacts on Virginia",
-          "publisher": "WVTF",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUv4P7siSN60s7AeKWEvsON0G8FPxPr3waTPwbEHJxApug74A-w8-NXcPV-_M"
-        }
-      ]
-    },
-    {
-      "query": "ufc 335 fight card changes",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T08:00:00Z",
-      "related_news_urls": [
-        "https://www.si.com/fannation/mma/news/ufc-335-loses-main-card-fight-injury-2-weeks-last-ufc-event",
-        "https://sports.yahoo.com/mma/articles/baisangur-susurkaev-withdraws-damian-pinas-235534516.html",
-        "https://twaslnews1.twaslnews.com/8468352/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLskExsoWCFRJrt7YfwcMJT2QB-tbxyPN-dxOP78uGOwQb7k7ctXqx4s7jzT0",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/fannation/mma/news/ufc-335-loses-main-card-fight-injury-2-weeks-last-ufc-event",
-          "title": "UFC 335 Loses Main Card Fight to Injury 2 Weeks Before the Year's Last UFC Event",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLskExsoWCFRJrt7YfwcMJT2QB-tbxyPN-dxOP78uGOwQb7k7ctXqx4s7jzT0"
-        },
-        {
-          "url": "https://sports.yahoo.com/mma/articles/baisangur-susurkaev-withdraws-damian-pinas-235534516.html",
-          "title": "Baisangur Susurkaev Withdraws From Damian Pinas Fight After Breaking Foot",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW9NQecVb52jHPlsLs_HSV1n7HzN6OUSPUV5wV3uYgVkjEyBq7Hf23KeaYnKo"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/8468352/",
-          "title": "UFC 335 Main Card Suffers Setback as Fighter Pulls Out Due to Injury",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSJ5y9c0NV4Fg5ou5aszIZONTzyolbDUwzqfyHh6DcTVSsaQv4B_KcMgu0X38"
         }
       ]
     }
