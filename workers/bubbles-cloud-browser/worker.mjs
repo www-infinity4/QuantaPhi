@@ -3,6 +3,7 @@ import {routeEyeCapture} from './eye-capture.mjs';
 import {processChatGPTJob,completeChatGPTMessage} from './chatgpt-bridge.mjs';
 import {authenticateBridge,runnerMessage} from './runner-bridge.mjs';
 import {serverAssist} from './server-assist.mjs';
+import {selectSignedAssistDb} from './signed-assist-storage.mjs';
 import {signedBrowserCheck,browserCheckPage,CHECK_PATH} from './browser-check.mjs';
 export {BrowserConsentStore} from './consent.mjs';
 const origins=new Set(['https://quantaphi.org','https://www.quantaphi.org','https://www-infinity4.github.io']);
@@ -40,7 +41,7 @@ export default {
     const result=body.operation==='browser_check'
      ?await signedBrowserCheck({claims,body,db:env.BRIDGE_DB,store:consentStore(env),env})
      :['assist','result'].includes(body.operation)
-     ?await serverAssist({claims,body,db:env.BRIDGE_DB,store:consentStore(env),fetcher:(url,options)=>{
+     ?await serverAssist({claims,body,db:selectSignedAssistDb(env,claims),store:consentStore(env),fetcher:(url,options)=>{
        if(!env.TOOLS?.fetch)throw Error('bubbles_tools_binding_missing');
        return env.TOOLS.fetch(url,options);
       }})

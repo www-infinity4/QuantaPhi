@@ -21,7 +21,15 @@ export async function serverAssist({claims,body,db,store,fetcher=fetch,now=Date.
  const text=body.text.trim(),payload=JSON.stringify({text});
  // A separate action and non-queued state prevent browser consumers from
  // claiming this server-owned operation. A retry cannot duplicate execution.
+ try {
  await db.prepare("INSERT OR IGNORE INTO bubbles_chatgpt_bridge(id,action,payload,status,created_ms,updated_ms,expires_ms) VALUES(?,'server_assist',?,'server_pending',?,?,?)").bind(id,payload,now,now,now+240000).run();
+ } catch(error) {
+  // No executor starts without the original durable insert. Never expose raw
+  // provider messages or retry an ambiguous write under another identity.
+  const message=typeof error?.message==='string'?error.message:'';
+  const capacity=/exceeded\s+maximum\s+(?:db|database)\s+size|maximum\s+(?:total\s+)?account\s+storage|account\s+storage\s+(?:limit|quota|capacity)(?:\s+(?:has been|is))?\s+(?:exceeded|reached|exhausted)/i.test(message);
+  return {...denied(capacity?'bridge_storage_capacity_exhausted':'bridge_transport_unavailable',503),phase:'assist_insert'};
+ }
  const row=await db.prepare('SELECT payload,status,expires_ms FROM bubbles_chatgpt_bridge WHERE id=?').bind(id).first();
  if(!row)return denied('assist_not_stored',503);
  if(row.payload!==payload)return denied('assist_turn_conflict',409);

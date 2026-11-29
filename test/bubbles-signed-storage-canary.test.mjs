@@ -1,0 +1,24 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {selectSignedAssistDb} from '../workers/bubbles-cloud-browser/signed-assist-storage.mjs';
+const READ='SELECT status,result,expires_ms FROM bubbles_chatgpt_bridge WHERE id=?';
+const INSERT="INSERT OR IGNORE INTO bubbles_chatgpt_bridge(id,action,payload,status,created_ms,updated_ms,expires_ms) VALUES(?,'server_assist',?,'server_pending',?,?,?)";
+const CLAIM="UPDATE bubbles_chatgpt_bridge SET status='working' WHERE id=? AND action='server_assist' AND status='server_pending'";
+const DONE="UPDATE bubbles_chatgpt_bridge SET status=?,result=?,updated_ms=? WHERE id=? AND action='server_assist' AND status='working'";
+const config={SIGNED_ASSIST_CANARY_RUN:'123',SIGNED_ASSIST_CANARY_ACCOUNT:'a'.repeat(32),SIGNED_ASSIST_CANARY_DATABASE:'12345678-1234-1234-1234-123456789abc',SIGNED_ASSIST_CANARY_TOKEN:'fixture-token'};
+const id='chatgpt_assist_123_0';
+function setup(){
+ const sql=new DatabaseSync(':memory:'); sql.exec('CREATE TABLE bubbles_chatgpt_bridge(id TEXT PRIMARY KEY,action TEXT,payload TEXT,status TEXT,created_ms INTEGER,updated_ms INTEGER,expires_ms INTEGER,result TEXT)');
+ const calls=[], oldCalls=[];
+ const original={prepare(q){return {bind(k){return {async first(){oldCalls.push([q,k]);return k.startsWith('chatgpt_browser_')?{status:'complete',result:'{}',expires_ms:100}:null;}}}}}};
+ const env={...config,BRIDGE_DB:original};
+ const fetcher=async(url,opts)=>{calls.push({url,opts}); const {sql:q,params}=JSON.parse(opts.body); assert.ok(params.every(p=>typeof p==='string')); const stmt=sql.prepare(q);const read=q.startsWith('SELECT');return Response.json({success:true,result:[{success:true,results:read?stmt.all(...params):[],meta:{changes:read?0:Number(stmt.run(...params).changes)}}]});};
+ return {sql,calls,oldCalls,original,env,fetcher};
+}
+test('default and unrelated runs keep original storage without network',()=>{const f=setup();try{assert.equal(selectSignedAssistDb({BRIDGE_DB:f.original},{run_id:'123'},f.fetcher),f.original);assert.equal(selectSignedAssistDb(f.env,{run_id:'124'},f.fetcher),f.original);assert.equal(f.calls.length,0)}finally{f.sql.close()}});
+test('selected run persists and deduplicates actual SQLite rows with original browser receipt read',async()=>{const f=setup();try{const d=selectSignedAssistDb(f.env,{run_id:'123'},f.fetcher);assert.equal((await d.prepare(INSERT).bind(id,'{"text":"fixture"}',1,1,240001).run()).meta.changes,1);assert.equal((await d.prepare(INSERT).bind(id,'{"text":"fixture"}',1,1,240001).run()).meta.changes,0);assert.equal((await d.prepare(CLAIM).bind(id).run()).meta.changes,1);assert.equal((await d.prepare(CLAIM).bind(id).run()).meta.changes,0);assert.equal((await d.prepare(DONE).bind('complete','{"ok":true}',2,id).run()).meta.changes,1);assert.equal((await d.prepare(READ).bind(id).first()).status,'complete');assert.equal((await d.prepare(READ).bind('chatgpt_browser_123').first()).status,'complete');assert.ok(f.calls.every(c=>c.url==='https://api.cloudflare.com/client/v4/accounts/'+config.SIGNED_ASSIST_CANARY_ACCOUNT+'/d1/database/'+config.SIGNED_ASSIST_CANARY_DATABASE+'/query'&&c.opts.redirect==='error'));assert.equal(f.oldCalls.filter(c=>c[1]===id).length,2)}finally{f.sql.close()}});
+test('cross-run IDs, arbitrary SQL and wrong method fail before network',async()=>{const f=setup();try{const d=selectSignedAssistDb(f.env,{run_id:'123'},f.fetcher);await assert.rejects(async()=>d.prepare(READ).bind('chatgpt_assist_124_0').first());await assert.rejects(async()=>d.prepare('DELETE FROM bubbles_chatgpt_bridge').bind(id).run());await assert.rejects(async()=>d.prepare(READ).bind(id).run());assert.equal(f.calls.length,0)}finally{f.sql.close()}});
+test('original active or expired historical row blocks canary insert, without fallback',async()=>{const f=setup();try{f.env.BRIDGE_DB={prepare(){return {bind(){return {first:async()=>({status:'complete'})}}}}};const d=selectSignedAssistDb(f.env,{run_id:'123'},f.fetcher);await assert.rejects(d.prepare(INSERT).bind(id,'{}',1,1,240001).run(),/signed_storage_original_row_exists/);assert.equal(f.calls.length,0)}finally{f.sql.close()}});
+test('provider failure is sanitized and is never retried or sent to original',async()=>{const f=setup();try{let calls=0;const d=selectSignedAssistDb(f.env,{run_id:'123'},async()=>{calls++;return Response.json({success:false,errors:[{message:'secret fixture'}]},{status:400})});await assert.rejects(d.prepare(READ).bind(id).first(),{message:'signed_storage_unavailable'});assert.equal(calls,1);assert.equal(f.oldCalls.length,0)}finally{f.sql.close()}});
+test('misconfigured selected canary fails closed',()=>{const f=setup();try{assert.throws(()=>selectSignedAssistDb({...f.env,SIGNED_ASSIST_CANARY_TOKEN:''},{run_id:'123'},f.fetcher),/signed_storage_configuration_invalid/)}finally{f.sql.close()}});
