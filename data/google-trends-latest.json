@@ -3,12 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T15:31:08.407733Z",
+  "checked_at": "2026-11-29T16:01:22.730089Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "pierre-emerick aubameyang",
+      "query": "rocket launch today",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T15:40:00Z",
+      "related_news_urls": [
+        "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+        "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+        "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMfPFTpBsaAsUPbJNFP76g5PaTErXvjczOU6U-S8jd4apJZUZDjlFtHZCzrs0",
+      "image_credit": "NASA (.gov)",
+      "news": [
+        {
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival/",
+          "title": "NASA Rolls Toward Northrop Grumman CRS-25 Launch with Pad Arrival",
+          "publisher": "NASA (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMfPFTpBsaAsUPbJNFP76g5PaTErXvjczOU6U-S8jd4apJZUZDjlFtHZCzrs0"
+        },
+        {
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+          "title": "SpaceX Falcon 9 rocket launching private Cygnus XL cargo craft to the ISS today: Watch it live",
+          "publisher": "Space",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXvdfdzTR-fnbCMTpmv7grptFFOdpn1KUjHUx06Uyu3R9WwW7FYCVsI1rBvSo"
+        },
+        {
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+          "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+          "publisher": "Spaceflight Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5bAN5TXbZNySmKNQAJ4mVu1fvmzgpOC32VOcur8FIjXPI-ZnzU0GGWsc0qPc"
+        }
+      ]
+    },
+    {
+      "query": "jeff bezos",
       "approx_searches": "200+",
+      "published_at": "2026-11-29T15:40:00Z",
+      "related_news_urls": [
+        "https://fortune.com/2026/11/28/fortune-500-amazon-jeff-bezos-30-years-company/",
+        "https://www.tokenpost.com/news/business/64126",
+        "https://www.livemint.com/companies/news/amazon-now-tops-fortune-500-but-jeff-bezos-once-predicted-its-downfall-this-former-no-1-giant-actually-went-bankrupt-11795948178523.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGRHlCVNKkR8NsSBfero5dMMxUCo7evhT_Ilh62jiG6IKYuiqFqNXs8FQTOY4",
+      "image_credit": "Fortune",
+      "news": [
+        {
+          "url": "https://fortune.com/2026/11/28/fortune-500-amazon-jeff-bezos-30-years-company/",
+          "title": "Jeff Bezos predicted Amazon would go bankrupt one day. Only one Fortune 500 No. 1 ever has",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGRHlCVNKkR8NsSBfero5dMMxUCo7evhT_Ilh62jiG6IKYuiqFqNXs8FQTOY4"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/business/64126",
+          "title": "Amazon Reaches No. 1 on 2026 Fortune 500 After 32 Years",
+          "publisher": "TOKENPOST",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrx5GQctWHIaQIQWCsUXGj2qOwyUgR5ATk2XWnsyT6EH_Q5Cpbet5vJRBcYXg"
+        },
+        {
+          "url": "https://www.livemint.com/companies/news/amazon-now-tops-fortune-500-but-jeff-bezos-once-predicted-its-downfall-this-former-no-1-giant-actually-went-bankrupt-11795948178523.html",
+          "title": "Amazon now tops Fortune 500, but Jeff Bezos once predicted its downfall — This former No. 1 giant actually went bankrupt",
+          "publisher": "Livemint",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJAQeTOFHlQ8agR_KTAeCyI12i6CH42TKRDHSg3kXoc6j0fAXWPs4CZDFr40o"
+        }
+      ]
+    },
+    {
+      "query": "today wordle hints",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T15:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/28/crosswords/connections-companion-1267.html",
+        "https://mashable.com/entertainment/nyt-connections-hint-answer-today-november-29-2026",
+        "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-november-29-1267/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMVFg5UObsOTSlZRgv1Eyc3xp-h7Dr5n3H_95AxKU76abrlmDeiK5PSBcd-nQ",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/28/crosswords/connections-companion-1267.html",
+          "title": "NYT Connections Answers for November 29, 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMVFg5UObsOTSlZRgv1Eyc3xp-h7Dr5n3H_95AxKU76abrlmDeiK5PSBcd-nQ"
+        },
+        {
+          "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-november-29-2026",
+          "title": "NYT Connections hints and answers for November 29, Tips to solve 'Connections' #1267.",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTu6v8u0uFatzU_rF2hk9A1VMTM-IOJDLQ9vqzYUE4cYplfwXcbUF7Lt2vX0YE"
+        },
+        {
+          "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-november-29-1267/",
+          "title": "Today’s NYT Connections Hints and Answers for Sunday, Nov. 29, #1267",
+          "publisher": "CNET",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5B2QPFmAtPFZ6dnv4KpH5_nPJZtIDzn1O1_Cv02WPuQdaV8r20pDOMUo0v-M"
+        }
+      ]
+    },
+    {
+      "query": "fenerbahçe - erzurumspor",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T15:30:00Z",
+      "related_news_urls": [
+        "https://www.hurriyet.com.tr/sporarena/fenerbahcede-ake-ve-oosterwolde-sevinci-43394644",
+        "https://www.gazetepusula.net/kadikoy-de-ilk-11-ler-belli-oldu-orhan-kadroda/400176/",
+        "https://www.ntvspor.net/futbol/galeri-kadikoyde-ilk-sinavina-cikacak-emre-belozoglundan-taraftara-mesaj-433872"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzoPoLnL6L6E1tUnJ9BkuoZ9eF2XPOK866Tx2JieUWzrQDtgbYCdNlLYaUf3o",
+      "image_credit": "Hürriyet",
+      "news": [
+        {
+          "url": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-ake-ve-oosterwolde-sevinci-43394644",
+          "title": "Fenerbahçe'de Ake ve Oosterwolde sevinci!",
+          "publisher": "Hürriyet",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzoPoLnL6L6E1tUnJ9BkuoZ9eF2XPOK866Tx2JieUWzrQDtgbYCdNlLYaUf3o"
+        },
+        {
+          "url": "https://www.gazetepusula.net/kadikoy-de-ilk-11-ler-belli-oldu-orhan-kadroda/400176/",
+          "title": "Kadıköy'de ilk 11'ler belli oldu! Orhan kadroda!",
+          "publisher": "Erzurum Pusula Gazetesi",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZV8aXoUF2z9mZc23y3XtPiDLWm2w7AW299a71cEDYslDplPCwHznfvZjrteQ"
+        },
+        {
+          "url": "https://www.ntvspor.net/futbol/galeri-kadikoyde-ilk-sinavina-cikacak-emre-belozoglundan-taraftara-mesaj-433872",
+          "title": "Kadıköy'de ilk sınavına çıkacak Emre Belözoğlu'ndan taraftara mesaj",
+          "publisher": "NTVSpor",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRCX7apizEhBtZ2uuaGqR0IBnk9xCFn-MCC36FitbtpvOZiM7cbVfrH8Du2iQ"
+        }
+      ]
+    },
+    {
+      "query": "luke raley",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T15:30:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/luke-raley-rangers-contract",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-29/rangers-bring-in-luke-raley-on-one-year-contract",
+        "https://www.dallasnews.com/sports/rangers/article/texas-rangers-luke-raley-free-agency-pursuit-mlb-22554224.php"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs-ZsdYWYmjWfM_bK6ylcthZVkliMxuxaSIVu35rzSpjm3bdHd29w9nL7pihk",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/luke-raley-rangers-contract",
+          "title": "OF Luke Raley heading to Rangers on 1-year deal (report)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs-ZsdYWYmjWfM_bK6ylcthZVkliMxuxaSIVu35rzSpjm3bdHd29w9nL7pihk"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-29/rangers-bring-in-luke-raley-on-one-year-contract",
+          "title": "Rangers bring in Luke Raley on one-year contract",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQcvDGUtdLgy97WfGSx3OQsj7FpsOwj4yaxSqw7ITzDD50eZGz8iJAVaU0LNo"
+        },
+        {
+          "url": "https://www.dallasnews.com/sports/rangers/article/texas-rangers-luke-raley-free-agency-pursuit-mlb-22554224.php",
+          "title": "Texas Rangers aggressively pursuing ex-Mariners outfielder amid search for new DH",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDx-N3-QN5i7w66RtvY3XDa95Aw_RqRXHzQmUJ9jnstX-qfL7NNCFOH6J0uuM"
+        }
+      ]
+    },
+    {
+      "query": "fenerbahçe vs erzurumspor",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T15:20:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/football/fenerbahce-vs-erzurumspor-prediction-lineups-odds-2026-11-29/",
+        "https://en.haberler.com/the-starting-xis-for-the-fenerbahce-erzurumspor-fk-2347313/",
+        "https://robinhood.com/us/en/prediction-markets/soccer/events/fenerbahce-vs-erzurum-nov-29-2026/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTAGeDHk4zypg0a86rC4xeUapubTgTaMb6ryJynxsz8A5WgeBVuoQQ85CIzeI",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/football/fenerbahce-vs-erzurumspor-prediction-lineups-odds-2026-11-29/",
+          "title": "Fenerbahce vs Erzurumspor Prediction, Betting Tips, Lineups & Odds | 29 Nov 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTAGeDHk4zypg0a86rC4xeUapubTgTaMb6ryJynxsz8A5WgeBVuoQQ85CIzeI"
+        },
+        {
+          "url": "https://en.haberler.com/the-starting-xis-for-the-fenerbahce-erzurumspor-fk-2347313/",
+          "title": "The starting XIs for the Fenerbahçe-Erzurumspor FK match have been announced.",
+          "publisher": "Haberler.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNzvCtMEsWHJ7Xj3qQFR0myeMnEmWjJ7zDOc4wHLk23ezszmYBDGoMOrXgRVw"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/fenerbahce-vs-erzurum-nov-29-2026/",
+          "title": "November 29, 2026: Fenerbahce vs Erzurum Soccer Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-CDmIqW7rcB1k-VyBvLv7uS2TiO6-F8JMrhIGEa7WQa23_UzLPqC2jWBp3g4"
+        }
+      ]
+    },
+    {
+      "query": "wes moore",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T15:20:00Z",
+      "related_news_urls": [
+        "https://foxbaltimore.com/news/local/youre-done-army-officer-recalls-pulling-wes-moore-from-live-fire-exercise",
+        "https://abc45.com/news/nation-world/moore-pressed-for-evidence-of-firefight-claim-as-ex-supervisors-dispute-his-combat-account-spotlight-on-maryland-military",
+        "https://www.themarylandwire.com/p/and-the-gov-says-meep-meep"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbfDAPrYafkXF0KJuL27KyEdCLQciaevevntOaldb3PdaMugGxBLZQisiWJfs",
+      "image_credit": "WBFF",
+      "news": [
+        {
+          "url": "https://foxbaltimore.com/news/local/youre-done-army-officer-recalls-pulling-wes-moore-from-live-fire-exercise",
+          "title": "'You’re done’: Army officer recalls pulling Wes Moore from live-fire exercise",
+          "publisher": "WBFF",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbfDAPrYafkXF0KJuL27KyEdCLQciaevevntOaldb3PdaMugGxBLZQisiWJfs"
+        },
+        {
+          "url": "https://abc45.com/news/nation-world/moore-pressed-for-evidence-of-firefight-claim-as-ex-supervisors-dispute-his-combat-account-spotlight-on-maryland-military",
+          "title": "Retired Army officers challenge Maryland Gov. Wes Moore’s claims of combat in Afghanistan",
+          "publisher": "WXLV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJNNhm29kRBZ-JqprvFbWvlGsyZmnqBtsrXV_qBhha8tyyB44Ko_PA3i35cxs"
+        },
+        {
+          "url": "https://www.themarylandwire.com/p/and-the-gov-says-meep-meep",
+          "title": "And the Gov says: “Meep! Meep!”",
+          "publisher": "The Maryland Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtLtTemuJTYzSFxxlAu0BQ48AKkbOmeGX60G0--ASmrKFZPSYNTHG3LL_8iCw"
+        }
+      ]
+    },
+    {
+      "query": "pierre-emerick aubameyang",
+      "approx_searches": "2000+",
       "published_at": "2026-11-29T15:10:00Z",
       "related_news_urls": [
         "https://www.thesun.co.uk/sport/41162658/pierre-emerick-aubameyang-car-crash-deportivo-training-barcelona/",
@@ -42,317 +287,72 @@
       ]
     },
     {
-      "query": "marsha blackburn",
-      "approx_searches": "500+",
+      "query": "declan rice",
+      "approx_searches": "1000+",
       "published_at": "2026-11-29T15:10:00Z",
       "related_news_urls": [
-        "https://www.nbcnews.com/politics/2026-elections/minnesota-house-results",
-        "https://www.nbcnews.com/politics/2026-elections/louisiana-house-results",
-        "https://www.nbcnews.com/politics/2026-elections/california-governor-results"
+        "https://www.espn.com/soccer/story/_/id/50632983/david-raya-arsenal-declan-rice-manchester-city",
+        "https://www.nbcsports.com/soccer/news/declan-rice-injury-news-latest-update-mikel-arteta-gives-update-on-arsenal-star-out-vs-manchester-city",
+        "https://www.usatoday.com/story/sports/soccer/epl/2026/11/29/arsenal-lineup-man-city-premier-league/92993926007/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG8YRmHCbkxN7yq9eV7Ex7ep_DOKaGKdH85_dbbBoDhw4EAnCriV10uHuX5Bg",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/minnesota-house-results",
-          "title": "Minnesota U.S. House Midterm Election 2026: Live Results",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQG8YRmHCbkxN7yq9eV7Ex7ep_DOKaGKdH85_dbbBoDhw4EAnCriV10uHuX5Bg"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/louisiana-house-results",
-          "title": "Louisiana U.S. House Midterm Election 2026: Live Results",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyG38jlEgKxsiMi9N7bkcF3xxzabEN5pJpRT3maI7kU1P_6Wq0mLvE_8dXLKg"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/california-governor-results",
-          "title": "California Governor Election 2026 Live Results: Xavier Becerra Wins",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt45yC-UL0QZLf9WIrjWtMFiDoCohaQjtwSgrPX5YQmp9rJO2AJRvMQsnaHRc"
-        }
-      ]
-    },
-    {
-      "query": "sarah paulson",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T15:00:00Z",
-      "related_news_urls": [
-        "https://shopping.yahoo.com/style/accessories/articles/sarah-paulson-minimalist-purse-easy-033054696.html",
-        "https://www.yahoo.com/entertainment/celebrity/articles/famed-hollywood-star-goes-incognito-213720726.html",
-        "https://pagesix.com/2026/11/27/celebrity-news/a-list-marvel-actress-goes-undercover-on-thanksgiving-to-feed-las-homeless/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNc7XntHGcpu6EOks0w1neQXrqTkq2-TtIwuWwCq7USlZBAFCbEixMxEKQgsw",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://shopping.yahoo.com/style/accessories/articles/sarah-paulson-minimalist-purse-easy-033054696.html",
-          "title": "Sarah Paulson’s Minimalist Purse Is the Easy Accessory That Makes Every Outfit Look Chic",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNc7XntHGcpu6EOks0w1neQXrqTkq2-TtIwuWwCq7USlZBAFCbEixMxEKQgsw"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/famed-hollywood-star-goes-incognito-213720726.html",
-          "title": "Hollywood star goes incognito at homeless Thanksgiving handout in LA",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR35IzJHmnV2TPt60dbcjXOiHdzRsKJ41pYI87xb57-3YvwXwVotGKVIpYhSzw"
-        },
-        {
-          "url": "https://pagesix.com/2026/11/27/celebrity-news/a-list-marvel-actress-goes-undercover-on-thanksgiving-to-feed-las-homeless/",
-          "title": "A-list Marvel actress goes undercover on Thanksgiving to feed LA’s homeless",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfrlXgOQhhPTPrdP8beM_l06uO07Aqe81NNSlj8A7nl4j1WWMN-sWgjOf8hGc"
-        }
-      ]
-    },
-    {
-      "query": "behemoth movie",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T15:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
-        "https://www.cbsnews.com/news/behemoth-star-pedro-pascal-on-the-people-who-believed-in-him/",
-        "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnsB3a_bnQxd3cadCbaIAfIsYKXPBgB2S2AscPQRJyz1k60plzCu7xdI-62_Q",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
-          "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnsB3a_bnQxd3cadCbaIAfIsYKXPBgB2S2AscPQRJyz1k60plzCu7xdI-62_Q"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/behemoth-star-pedro-pascal-on-the-people-who-believed-in-him/",
-          "title": "\"Behemoth!\" star Pedro Pascal on the people who believed in him",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQt0SAXtOKJuJiFuKbx02h5fuk0HGEvjpIFZPGe7zW1---7ZRVdGWdzOswYzs0"
-        },
-        {
-          "url": "https://www.newyorker.com/culture/the-new-yorker-interview/how-tony-gilroy-wrote-behemoth",
-          "title": "How Tony Gilroy Wrote “Behemoth!”",
-          "publisher": "The New Yorker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-bqsmGaFvpMGupl31hfU7DXqGClivdAJIdB3fzgbQbFHUv5Qj4qAIaWedYaY"
-        }
-      ]
-    },
-    {
-      "query": "is brock bowers playing this week",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T15:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50615482/raiders-brock-bowers-questionable-snf-vs-browns-ankle-injury",
-        "https://sports.yahoo.com/nfl/articles/brock-bowers-status-versus-browns-135322360.html",
-        "https://www.usatoday.com/story/sports/nfl/raiders/2026/11/29/brock-bowers-injury-update-for-raiders-sunday-night-football-game/92997660007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6TpRMaY-b81ob3X1SQ3ONmXnLMUze5qMmd_zxcEBQEt3252ahDqikHEOW3tk",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbq59jNAWmemgDLTlgIfVc7PbZf8B3IY7oTsBymAFdZW-oOO8dEN5xRKjetg4",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50615482/raiders-brock-bowers-questionable-snf-vs-browns-ankle-injury",
-          "title": "Raiders TE Brock Bowers (ankle) doesn't practice Friday, questionable vs. Browns",
+          "url": "https://www.espn.com/soccer/story/_/id/50632983/david-raya-arsenal-declan-rice-manchester-city",
+          "title": "Declan Rice out of Arsenal vs. Man City, David Raya starts",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6TpRMaY-b81ob3X1SQ3ONmXnLMUze5qMmd_zxcEBQEt3252ahDqikHEOW3tk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbq59jNAWmemgDLTlgIfVc7PbZf8B3IY7oTsBymAFdZW-oOO8dEN5xRKjetg4"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/brock-bowers-status-versus-browns-135322360.html",
-          "title": "Brock Bowers status versus the Browns? Raiders move, new report indicates if star TE plays",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nbcsports.com/soccer/news/declan-rice-injury-news-latest-update-mikel-arteta-gives-update-on-arsenal-star-out-vs-manchester-city",
+          "title": "Declan Rice injury news, latest update: Mikel Arteta gives update on Arsenal star out vs Manchester City",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQn9uXL_wUu_xcH0OKWidqF1PYnFXL0R940RGNf0LtUgbDp-GdVyEst_mqdbhk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpDoWrlH-kz6w2LRORfE91nrAkO1oUOWrREfMSIXu-2qM306qM-IMgEih-AtQ"
         },
         {
-          "url": "https://www.usatoday.com/story/sports/nfl/raiders/2026/11/29/brock-bowers-injury-update-for-raiders-sunday-night-football-game/92997660007/",
-          "title": "Is Brock Bowers playing tonight? Injury update for Raiders TE",
+          "url": "https://www.usatoday.com/story/sports/soccer/epl/2026/11/29/arsenal-lineup-man-city-premier-league/92993926007/",
+          "title": "Arsenal lineup vs. Manchester City: Why no Declan Rice? Raya returns",
           "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKhynw_dGdr9dnIOIuggMLL0XO5bSyamE_ZxZ3Vd2fC4HQDMuVccCv95JbQiI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgpbOv-SrqzorYwhT33A1-EKjoQ7AWrcxNVJkmsLlud_QcM5Ay7OZMI5JzXDU"
         }
       ]
     },
     {
-      "query": "do the chiefs play today",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T15:00:00Z",
+      "query": "marc casadó",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T15:10:00Z",
       "related_news_urls": [
-        "https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-vs-chiefs-thanksgiving-game",
-        "https://www.chiefs.com/video/full-game-highlights-from-week-12-chiefs-vs-bills",
-        "https://www.nytimes.com/athletic/7815846/2026/11/27/bills-josh-allen-chiefs-thanksgiving-rain/"
+        "https://elpais.com/deportes/futbol/2026-11-29/el-reencuentro-de-marc-casado-con-el-barcelona-en-riazor.html",
+        "https://www.marca.com/futbol/barcelona/2026/11/29/partido-dificil-casado.html",
+        "https://as.com/futbol/morbo-con-rodri-y-casado-f202611-n/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ75Xf-uVjY8CwmzkhvE3M9moZ8A1E57j70loq0UCYRLya-CMAZn2ZOUAng7bA",
-      "image_credit": "Buffalo Bills",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvxSkJEHEm-ezFClUepcEmhPZMe7HC9UgsDdh0Hp07C7UxOkd4k4NJK0W0EAA",
+      "image_credit": "EL PAÍS",
       "news": [
         {
-          "url": "https://www.buffalobills.com/news/top-3-things-we-learned-from-bills-vs-chiefs-thanksgiving-game",
-          "title": "Top 3 things we learned from Bills vs. Chiefs | Thanksgiving Game",
-          "publisher": "Buffalo Bills",
+          "url": "https://elpais.com/deportes/futbol/2026-11-29/el-reencuentro-de-marc-casado-con-el-barcelona-en-riazor.html",
+          "title": "El reencuentro de Marc Casadó con el Barcelona en Riazor",
+          "publisher": "EL PAÍS",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ75Xf-uVjY8CwmzkhvE3M9moZ8A1E57j70loq0UCYRLya-CMAZn2ZOUAng7bA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvxSkJEHEm-ezFClUepcEmhPZMe7HC9UgsDdh0Hp07C7UxOkd4k4NJK0W0EAA"
         },
         {
-          "url": "https://www.chiefs.com/video/full-game-highlights-from-week-12-chiefs-vs-bills",
-          "title": "Full Game Highlights From Week 12 | Chiefs vs. Bills",
-          "publisher": "Kansas City Chiefs",
+          "url": "https://www.marca.com/futbol/barcelona/2026/11/29/partido-dificil-casado.html",
+          "title": "El partido más 'difícil' de Casadó",
+          "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBfExeXAMdF4VNXK-FdC0Hy_sW5UlZEnQUfrxvWwD5mKtGvNQc9bynX8gjqFI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA-AxEuVGvLUCJMaeNUMVH_ebtIZbG_pDE_EYu5Bbtz7HvsdcrtKicdJ5OgH8"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7815846/2026/11/27/bills-josh-allen-chiefs-thanksgiving-rain/",
-          "title": "The Bills are 10-1, but teammates bailed Josh Allen out. ‘I have to be better’ - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://as.com/futbol/morbo-con-rodri-y-casado-f202611-n/",
+          "title": "Morbo con Rodri y Casadó",
+          "publisher": "Diario AS",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSugpg8n4nOCXUgvGuvqDjtT8syq67GaXz66T35242B-Ucb0oOG6ExMnJZGI_c"
-        }
-      ]
-    },
-    {
-      "query": "john tuggle",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-29T14:50:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/mr-irrelevant-david-corenswet-on-playing-a-real-life-superman/",
-        "https://www.cbsnews.com/video/mr-irrelevant-david-corenswet-on-playing-a-real-life-superman/",
-        "https://www.audacy.com/1057thefan/contests/win-tickets-to-an-advanced-screening-of-mr-irrelevant-at-cinemark-egyptian-theater-in-arundel-mills-mall"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS69mvWrPENqgEtNoBhN5XKZt8f_smZ4AEpcqwLN0Or4L3Gnekh63xHp5O1a9w",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/mr-irrelevant-david-corenswet-on-playing-a-real-life-superman/",
-          "title": "\"Mr. Irrelevant\": David Corenswet on playing a real-life superman",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS69mvWrPENqgEtNoBhN5XKZt8f_smZ4AEpcqwLN0Or4L3Gnekh63xHp5O1a9w"
-        },
-        {
-          "url": "https://www.cbsnews.com/video/mr-irrelevant-david-corenswet-on-playing-a-real-life-superman/",
-          "title": "\"Mr. Irrelevant\": David Corenswet on playing a real-life superman",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvzUmTjHpUP6fctWJfes-UUVakBBDnCPjwRq2o4QyxvYohUKSg35aNRuH6cg0"
-        },
-        {
-          "url": "https://www.audacy.com/1057thefan/contests/win-tickets-to-an-advanced-screening-of-mr-irrelevant-at-cinemark-egyptian-theater-in-arundel-mills-mall",
-          "title": "Win Tickets to an Advanced Screening of Mr. Irrelevant at Cinemark Egyptian Theater in Arundel Mills Mall",
-          "publisher": "Audacy",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr_XmhPj5pLSMZ_8HxEMfHeyQrP7ncHGDziV-efBgxy8O1DAeVzzdJT6nRqjo"
-        }
-      ]
-    },
-    {
-      "query": "samsung galaxy s27 ultra design video",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T14:50:00Z",
-      "related_news_urls": [
-        "https://www.phonearena.com/news/video-shows-off-new-samsung-galaxy-s27-ultra-design_id185219",
-        "https://www.forbes.com/sites/jaymcgregor/2026/11/25/samsung-galaxy-s27-ultra-camera-autofocus-removed--release-date-price/",
-        "https://www.digitaltrends.com/phones/the-galaxy-s27-ultras-night-photography-may-be-the-upgrade-worth-waiting-for/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvRpk5-ruN6RYDsbOGlf2zoPTXGcg63dxXr7Lu-2sdyUcFv_XKmFNt4EzSBXg",
-      "image_credit": "PhoneArena",
-      "news": [
-        {
-          "url": "https://www.phonearena.com/news/video-shows-off-new-samsung-galaxy-s27-ultra-design_id185219",
-          "title": "Video shows off Samsung Galaxy S27 Ultra’s new design",
-          "publisher": "PhoneArena",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvRpk5-ruN6RYDsbOGlf2zoPTXGcg63dxXr7Lu-2sdyUcFv_XKmFNt4EzSBXg"
-        },
-        {
-          "url": "https://www.forbes.com/sites/jaymcgregor/2026/11/25/samsung-galaxy-s27-ultra-camera-autofocus-removed--release-date-price/",
-          "title": "Galaxy S27 Ultra Release Date: Samsung To Swap Camera Hardware For AI",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTycRk5MivmjHVEHRpaPMlkXhQWMQgBWnZ6DF7fjB5xJMXnhtTHKZUd55TckNA"
-        },
-        {
-          "url": "https://www.digitaltrends.com/phones/the-galaxy-s27-ultras-night-photography-may-be-the-upgrade-worth-waiting-for/",
-          "title": "The Galaxy S27 Ultra’s night photography may be the upgrade worth waiting for",
-          "publisher": "Digital Trends",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYt6tR6cKbVLKSykKVcpK0aOtp8K8H8HlLQ0C3U9XlUYLRPQsJ-UuTgS7hoFo"
-        }
-      ]
-    },
-    {
-      "query": "who plays football today",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T14:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/live-blogs/broncos-vs-steelers-live-score-updates-nfl-black-friday-result/7LGdh6S0bhMN/",
-        "https://sports.yahoo.com/nfl/article/denver-broncos-vs-pittsburgh-steelers-how-to-watch-the-2026-black-friday-nfl-game-today-162727965.html",
-        "https://www.democratandchronicle.com/story/sports/football/nfl/2026/11/27/nfl-games-today-black-friday-football-schedule-tv-channel/92978816007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQip4UQb7e12CxNCVb4XUVJCKGpP8koJtrsgJmTRojp2GWyoFZLi0ymWv5uUVk",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/live-blogs/broncos-vs-steelers-live-score-updates-nfl-black-friday-result/7LGdh6S0bhMN/",
-          "title": "Broncos vs. Steelers score, live updates: Latest from NFL Black Friday game - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQip4UQb7e12CxNCVb4XUVJCKGpP8koJtrsgJmTRojp2GWyoFZLi0ymWv5uUVk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/article/denver-broncos-vs-pittsburgh-steelers-how-to-watch-the-2026-black-friday-nfl-game-today-162727965.html",
-          "title": "Denver Broncos vs. Pittsburgh Steelers: How to watch the 2026 Black Friday NFL game today",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnXbwC6sOJPmeUf7VAPSTYek_ZJeF9nQkErYjIJxRLqXrEoPKlFbw3e7oKvko"
-        },
-        {
-          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/2026/11/27/nfl-games-today-black-friday-football-schedule-tv-channel/92978816007/",
-          "title": "Is there an NFL game today? Black Friday football schedule, TV channel",
-          "publisher": "Democrat and Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJfpgBwjNZAVZZu_uA9rCUl7KFTHLzLpUuCdT8TtfycisaTRKrm3L5ipDxPnA"
-        }
-      ]
-    },
-    {
-      "query": "jets vs dolphins",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T14:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/betting/articles/nfl-predictions-jets-vs-dolphins-150454360.html",
-        "https://sports.yahoo.com/nfl/articles/york-jets-vs-miami-dolphins-143000319.html",
-        "https://www.newyorkjets.com/news/garrett-wilson-geno-smith-seek-new-miami-memories-11-25-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7IWaEMpX-77CYaFtcUVQggSyvAlF2Jp29gufxYtB57vm17DRA07FAEJpeC6A",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/betting/articles/nfl-predictions-jets-vs-dolphins-150454360.html",
-          "title": "NFL predictions: Jets vs. Dolphins odds update, prop bets",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7IWaEMpX-77CYaFtcUVQggSyvAlF2Jp29gufxYtB57vm17DRA07FAEJpeC6A"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/york-jets-vs-miami-dolphins-143000319.html",
-          "title": "New York Jets vs Miami Dolphins Pre-Game Ball",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqugxC0U0LMZ9gg17piSzVynwO88wIWrVVU8F8JeW1vea1U4yQgc7zwtdNT78"
-        },
-        {
-          "url": "https://www.newyorkjets.com/news/garrett-wilson-geno-smith-seek-new-miami-memories-11-25-2026",
-          "title": "Garrett Wilson Seeks to Collaborate with Geno Smith and Teammates on New Miami Memories",
-          "publisher": "New York Jets",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBy3_DmLWBE0x3kB0SQLuZW83n1oO0grKarH_tBUJLDntsgmsOGCXr9Gjqd0g"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpRXl1A8lHFMykD2ZSDMEGlXwC5AhQrFsVzBIWuRnx0VU9iXMIsR8CsZPTXEo"
         }
       ]
     }
