@@ -3,266 +3,133 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-28T23:31:04.641548Z",
+  "checked_at": "2026-11-29T00:01:44.150098Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "predators vs red wings",
+      "query": "pittsburgh vs california",
       "approx_searches": "1000+",
-      "published_at": "2026-11-28T23:10:00Z",
+      "published_at": "2026-11-28T23:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nhl/articles/predators-set-face-red-wings-211401145.html",
-        "https://www.nhl.com/news/nashville-predators-detroit-red-wings-game-preview-november-28-2026",
-        "https://www.si.com/nhl/red-wings/onsi/news/red-wings-chase-season-first-vs-predators-projected-lines-how-to-watch"
+        "https://triblive.com/sports/pitt-wraps-regular-season-against-cal-squad-facing-quarterback-uncertainties-of-its-own/",
+        "https://www.si.com/college/cal/football/cal-pitt-thread-can-bears-salvage-a-victory-in-season-finale-01m8hrdwy1db",
+        "https://sports.yahoo.com/college-football/articles/preview-pitt-vs-cal-gameday-192547328.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmHkkSIXVtwOBSYgZEyAT8AsKfRmg_k0lG3xZtpnQitqLDP2N-rxzIg7uvGdA",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmC5aUL_WlZFhJVqGE0pUWTn-o5n699mgu9gqh8GWBIUxvlitTWpjI-UI7bAo",
+      "image_credit": "TribLIVE.com",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nhl/articles/predators-set-face-red-wings-211401145.html",
-          "title": "Predators Set to Face Red Wings For the First Time in Post-Larkin Era",
-          "publisher": "Yahoo Sports",
+          "url": "https://triblive.com/sports/pitt-wraps-regular-season-against-cal-squad-facing-quarterback-uncertainties-of-its-own/",
+          "title": "Pitt wraps regular season against Cal squad facing quarterback uncertainties of its own",
+          "publisher": "TribLIVE.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmHkkSIXVtwOBSYgZEyAT8AsKfRmg_k0lG3xZtpnQitqLDP2N-rxzIg7uvGdA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmC5aUL_WlZFhJVqGE0pUWTn-o5n699mgu9gqh8GWBIUxvlitTWpjI-UI7bAo"
         },
         {
-          "url": "https://www.nhl.com/news/nashville-predators-detroit-red-wings-game-preview-november-28-2026",
-          "title": "Predators at Red Wings projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://www.si.com/nhl/red-wings/onsi/news/red-wings-chase-season-first-vs-predators-projected-lines-how-to-watch",
-          "title": "Red Wings Chase Season First vs. Predators With Projected Lines and How to Watch",
+          "url": "https://www.si.com/college/cal/football/cal-pitt-thread-can-bears-salvage-a-victory-in-season-finale-01m8hrdwy1db",
+          "title": "Cal-Pitt Thread: Can Bears Salvage a Victory in Season Finale?",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR2piQ_5w4JFwPtCIKsRjwvUsk3xvSWmQZE1Y-3gqXHYGpC_ZQJZZsGc_YOsU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtXnNY0K5V6exN9VS-w1adXr0k2QOFksk_eQfNVsKOhkF_V7G4IPwUkpGPWNU"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/preview-pitt-vs-cal-gameday-192547328.html",
+          "title": "PREVIEW: Pitt vs. Cal Gameday",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqom0S-FvzqRbhC0CXztPSXb2nPxiCsmTHuGSCupfhWL9C9Mw8D_5MbOBt2Eo"
         }
       ]
     },
     {
-      "query": "senators vs hurricanes",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T23:10:00Z",
+      "query": "islanders vs flyers",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-28T23:40:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/hurricanes/news/projected-lineup-november-28-vs-ottawa",
-        "https://www.canescountry.com/carolina-hurricanes-game-day-previews/54759/hot-hurricanes-host-first-place-senators-preview-how-to-watch-game-thread",
-        "https://sports.yahoo.com/general/videos/bad-blood-senators-hurricanes-unfinished-160407569.html"
+        "https://www.nhl.com/islanders/news/game-preview-islanders-at-flyers-nov-28-2026",
+        "https://www.lighthousehockey.com/islanders-news-headlines/45601/islanders-gameday-back-to-back-flyers",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/new-york-islanders-vs-philadelphia-flyers-prediction-odds-2026-11-28/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdd42Wtb28jTFI0Zh-KF3YDF70f2P_7DnkPboDPajUG9HOJYBwA2rt4I_qIa8",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRavMdfv92C281nz-A60KwG6I3S4J3YpdcPsdQn6m7S1mjsZAoDUJQ2zpw9HKo",
       "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-november-28-vs-ottawa",
-          "title": "Projected Lineup: November 28 vs. Ottawa",
+          "url": "https://www.nhl.com/islanders/news/game-preview-islanders-at-flyers-nov-28-2026",
+          "title": "Game Preview: Islanders at Flyers",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdd42Wtb28jTFI0Zh-KF3YDF70f2P_7DnkPboDPajUG9HOJYBwA2rt4I_qIa8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRavMdfv92C281nz-A60KwG6I3S4J3YpdcPsdQn6m7S1mjsZAoDUJQ2zpw9HKo"
         },
         {
-          "url": "https://www.canescountry.com/carolina-hurricanes-game-day-previews/54759/hot-hurricanes-host-first-place-senators-preview-how-to-watch-game-thread",
-          "title": "Hot Hurricanes host First Place Senators: Preview, How to Watch, Game Thread",
-          "publisher": "Canes Country",
+          "url": "https://www.lighthousehockey.com/islanders-news-headlines/45601/islanders-gameday-back-to-back-flyers",
+          "title": "Islanders Gameday: Rebound in Philly",
+          "publisher": "Lighthouse Hockey",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrXx05DirhFIAD38l3cA45E-SI8yCbxsSMzxh0XIav3dGYjaUzCSkQd0X8iyw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvYR_obBCqpICPXGqQWdhHKllZqN9rLSlJM06JoRS71UpWXbhlwOAxahr3vkw"
         },
         {
-          "url": "https://sports.yahoo.com/general/videos/bad-blood-senators-hurricanes-unfinished-160407569.html",
-          "title": "Bad Blood: Senators And Hurricanes Have Some Unfinished Business",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmxcoEpuWd3ZZSd9As67WcuOcDvttAPmbgZeDVAxcYNmWiZ0k8yoo33Iq6X78"
-        }
-      ]
-    },
-    {
-      "query": "capitals vs blues",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T23:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/capitals/news/stevenson-gets-start-in-st-louis",
-        "https://www.nhl.com/blues/news/projected-lineup-nov-28-vs-washington",
-        "https://sports.yahoo.com/nhl/articles/11-28-26-capitals-blues-174741043.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBDR2Is3W6kO4ahNPQV8Wh4LO20oTEpI8R_Dj31Eu5yXGI0CJDw-BCi3heZlg",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/capitals/news/stevenson-gets-start-in-st-louis",
-          "title": "Stevenson Gets Start in St. Louis",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBDR2Is3W6kO4ahNPQV8Wh4LO20oTEpI8R_Dj31Eu5yXGI0CJDw-BCi3heZlg"
-        },
-        {
-          "url": "https://www.nhl.com/blues/news/projected-lineup-nov-28-vs-washington",
-          "title": "Projected Lineup: Nov. 28 vs. Washington",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3W_bFfInztv7B_37RMcelFKBd0yXY1iJG6zVrJXVHXelVWjY9uqX_5GI_cJU"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/11-28-26-capitals-blues-174741043.html",
-          "title": "(11-28-26) Capitals-Blues Gameday Lineup",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB2o4KCogsSv27PaNXyGE1jiOrOiDQgdX8A-AktMh-JpCkuNN7cw5fCs_oVw8"
-        }
-      ]
-    },
-    {
-      "query": "maple leafs vs penguins",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-28T23:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/penguins/news/game-preview-11-28-26-vs-toronto-maple-leafs",
-        "https://sports.yahoo.com/nhl/articles/kids-growing-penguins-game-26-155827767.html",
-        "https://www.nytimes.com/athletic/7819022/2026/11/28/maple-leafs-vs-penguins-stream-how-to-watch-nov-28/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT6gUHh4RpIKZf1qSJfhgRLPs5_TE_HrEXCptu9914sSd-Z5297mTtAQEWLO0",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/penguins/news/game-preview-11-28-26-vs-toronto-maple-leafs",
-          "title": "Game Preview: 11.28.26 vs. Toronto Maple Leafs | Pittsburgh Penguins",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT6gUHh4RpIKZf1qSJfhgRLPs5_TE_HrEXCptu9914sSd-Z5297mTtAQEWLO0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/kids-growing-penguins-game-26-155827767.html",
-          "title": "The Kids are Growing: Penguins Game 26 vs. Maple Leafs",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQvZhYt_p5xxyjqtmxTaBwNMZIyYQOGKahmkFtf_Vf9fkSxHEzFnqSiUXyuBw"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7819022/2026/11/28/maple-leafs-vs-penguins-stream-how-to-watch-nov-28/",
-          "title": "How to watch Maple Leafs vs. Penguins: TV channel and streaming options for November 28",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUEgHoE3a_OVB0iUb4FX2qPmu9vsCcbEsPCKLTpl8q-JLMpunYxUHU9sRnVco"
-        }
-      ]
-    },
-    {
-      "query": "flames vs rangers",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T23:10:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-new-york-rangers-prediction-odds-2026-11-28/",
-        "https://www.cbssports.com/nhl/gametracker/NHL_20261128_CGY@NYR/",
-        "https://www.nytimes.com/athletic/7819025/2026/11/28/flames-vs-rangers-stream-how-to-watch-nov-28/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1O7IJOvBkn72GTIioAfv4_RpCT73yMf5H3BnjbdYH19LcVAtbKZPOPQ_VJFU",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-new-york-rangers-prediction-odds-2026-11-28/",
-          "title": "Calgary Flames vs New York Rangers Prediction, Picks & Odds | 28 Nov 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/new-york-islanders-vs-philadelphia-flyers-prediction-odds-2026-11-28/",
+          "title": "New York Islanders vs Philadelphia Flyers Prediction, Picks & Odds | 28 Nov 2026",
           "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1O7IJOvBkn72GTIioAfv4_RpCT73yMf5H3BnjbdYH19LcVAtbKZPOPQ_VJFU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPLdvV_9KRHrOo4DousU32vrAvsxClWp48yaVdCiqO6KtwYq9NngqzSAon2pY"
+        }
+      ]
+    },
+    {
+      "query": "peter porte",
+      "approx_searches": "200+",
+      "published_at": "2026-11-28T23:40:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/de/news/ni66132137/?ref_=nwc_art_perm",
+        "https://www.newsbreak.com/just-jared-291401107/5035647902878-is-peter-porte-single-or-married-meet-the-hallmark-actor-s-husband-longtime-love",
+        "https://www.imdb.com/es/news/ni66132136/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMJGz-Bb6UPqhJwxj_qb508DZ9Yoruycp9ke3QjWsco7I2rnK0tT405aMOPpc",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/de/news/ni66132137/?ref_=nwc_art_perm",
+          "title": "Is Peter Porte Single or Married? Meet the Hallmark Actor’s Husband & Longtime Love!",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMJGz-Bb6UPqhJwxj_qb508DZ9Yoruycp9ke3QjWsco7I2rnK0tT405aMOPpc"
         },
         {
-          "url": "https://www.cbssports.com/nhl/gametracker/NHL_20261128_CGY@NYR/",
-          "title": "Calgary Flames vs. New York Rangers - NHL Game Preview - November 28, 2026",
+          "url": "https://www.newsbreak.com/just-jared-291401107/5035647902878-is-peter-porte-single-or-married-meet-the-hallmark-actor-s-husband-longtime-love",
+          "title": "Is Peter Porte Single or Married? Meet the Hallmark Actor’s Husband & Longtime Love!",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrlLFX7wX17L8sVhzWQYwkqzWML4aq430EAFcwduwGt8NOLeiGROtBopS2Aho"
+        },
+        {
+          "url": "https://www.imdb.com/es/news/ni66132136/?ref_=nwc_art_perm",
+          "title": "‘The Most Wonderful Secret’ Cast, Plot, Filming Locations & How to Watch the Tammin Sursok & Peter Porte Holiday Movie",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvfY2hKvwItDAI6fJhI96NkiiaOC6N8zKqccAGXYaX4f5lmoSN6XpY42lQy2M"
+        }
+      ]
+    },
+    {
+      "query": "is moussa diabate playing tonight",
+      "approx_searches": "500+",
+      "published_at": "2026-11-28T23:30:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/basketball/news/hornets-moussa-diabate-now-questionable-saturday/",
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/moussa-diabate-illness-is-questionable-to/92998769007/",
+        "https://www.rotowire.com/basketball/headlines/moussa-diabate-injury-now-questionable-saturday-541373"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/hornets-moussa-diabate-now-questionable-saturday/",
+          "title": "Hornets' Moussa Diabate: Now questionable Saturday",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQUatvKswfvavLl57N-Hq-tQJ7gvHmHCNatArtRwE1DlfmUYd-i9H0lN3tSO8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
         },
-        {
-          "url": "https://www.nytimes.com/athletic/7819025/2026/11/28/flames-vs-rangers-stream-how-to-watch-nov-28/",
-          "title": "How to watch Flames vs. Rangers: TV channel and streaming options for November 28",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1vfpAa0aLF3fPWqFu0gX0jOFG7VywrECnVplDd2YLHJ1MkbrY4S67v07VJA8"
-        }
-      ]
-    },
-    {
-      "query": "starlink",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-28T23:10:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-        "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-used-musks-starlink-system-in-attacks-on-us-forces/",
-        "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-          "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w"
-        },
-        {
-          "url": "https://www.timesofisrael.com/liveblog_entry/iran-reportedly-used-musks-starlink-system-in-attacks-on-us-forces/",
-          "title": "Iran reportedly used Musk’s Starlink system in attacks on US forces",
-          "publisher": "The Times of Israel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRh9Z_77vbQ29kqy7UGw-wn_PVJMLq7KRylVxkEQ7zYTmhIxngzlEgI42gEmWk"
-        },
-        {
-          "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-          "title": "Iran reportedly used Starlink in military operations against U.S.",
-          "publisher": "TechCrunch",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBqq1qtb2Urs62x4_kB-AT0kg-NSmbCwdwyb0UoqIn9scrQ1fvlshlp2S7jjc"
-        }
-      ]
-    },
-    {
-      "query": "charlotte flair",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T23:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/wrestling/articles/charlotte-flair-opens-john-cena-210000926.html",
-        "https://nypost.com/2026/11/27/sports/charlotte-flair-on-wwe-john-cena-classic-possibility-shes-not-ready-for/",
-        "https://www.si.com/fannation/wrestling/wwe/becky-lynch-still-prefers-to-face-fresh-opponents-and-one-woman-has-caught-her-eye"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwTrBnDlvDX0pX46w13doMXuwxgYi2Q7ZDoUjzduVj1PSYUUaO14jO5JF-OVE",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/wrestling/articles/charlotte-flair-opens-john-cena-210000926.html",
-          "title": "Charlotte Flair opens up on John Cena Classic possibility she’s not ready for: ‘I’d be blown away’",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwTrBnDlvDX0pX46w13doMXuwxgYi2Q7ZDoUjzduVj1PSYUUaO14jO5JF-OVE"
-        },
-        {
-          "url": "https://nypost.com/2026/11/27/sports/charlotte-flair-on-wwe-john-cena-classic-possibility-shes-not-ready-for/",
-          "title": "Charlotte Flair opens up on John Cena Classic possibility she’s not ready for: ‘I’d be blown away’",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRY6ezxwCSqPfgxi7h5NBqe4dJBtaD_X62CTZI0GbY-213CZqYfxRCCd05lsFQ"
-        },
-        {
-          "url": "https://www.si.com/fannation/wrestling/wwe/becky-lynch-still-prefers-to-face-fresh-opponents-and-one-woman-has-caught-her-eye",
-          "title": "Becky Lynch Still Prefers to Face Fresh Opponents and One Woman Has Caught Her Eye",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuzvSDEQLs-dWNQX6pdvfC1HN31qLvzywGp34C6Nj0qnxZWpTH8LEDkf0qI7s"
-        }
-      ]
-    },
-    {
-      "query": "moussa diabate",
-      "approx_searches": "500+",
-      "published_at": "2026-11-28T23:10:00Z",
-      "related_news_urls": [
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/moussa-diabate-illness-is-questionable-to/92998769007/",
-        "https://uk.sports.yahoo.com/news/moussa-diabate-illness-questionable-225158906.html",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/jordan-clarkson-foot-questionable-sunday-vs-atl"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTq0nErO129LNXBtEvMfKFlulf-sJ_Fqu3dR2HpDOqBCLcQ-O5feEsUcygPb84",
-      "image_credit": "HoopsHype",
-      "news": [
         {
           "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/moussa-diabate-illness-is-questionable-to/92998769007/",
           "title": "Moussa Diabate (illness) is questionable to …",
@@ -271,88 +138,221 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTq0nErO129LNXBtEvMfKFlulf-sJ_Fqu3dR2HpDOqBCLcQ-O5feEsUcygPb84"
         },
         {
-          "url": "https://uk.sports.yahoo.com/news/moussa-diabate-illness-questionable-225158906.html",
-          "title": "Moussa Diabate (illness) is questionable to …",
+          "url": "https://www.rotowire.com/basketball/headlines/moussa-diabate-injury-now-questionable-saturday-541373",
+          "title": "Moussa Diabate Injury: Now questionable Saturday",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjpcyVq6cQ0rY-Ohk4AUOUJ-FfZ507Lg350-vapyaffjHuHY7ygZeDoqLFBvA"
+        }
+      ]
+    },
+    {
+      "query": "jade cargill",
+      "approx_searches": "500+",
+      "published_at": "2026-11-28T23:30:00Z",
+      "related_news_urls": [
+        "https://www.cagesideseats.com/wwe/488783/jade-cargill-wont-do-thumbtacks-spot-first-time-ladder-match-tables-weapons-pain-moves-wwe",
+        "https://www.wrestlinginc.com/2323641/wwe-jade-cargill-cm-punk-best-advice-given/",
+        "https://sports.ndtv.com/us/wwe/jade-cargill-gives-charlotte-flair-and-bayley-credit-ahead-of-survivor-series-12382193"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRY_1-dQcm8Eyrq58U-_Id5i14bRQIKLN5T5cTRJpmSnQX9dsjEaKDm63ktwK4",
+      "image_credit": "Cageside Seats",
+      "news": [
+        {
+          "url": "https://www.cagesideseats.com/wwe/488783/jade-cargill-wont-do-thumbtacks-spot-first-time-ladder-match-tables-weapons-pain-moves-wwe",
+          "title": "Jade Cargill names the one and only wrestling spot that she’ll never do in WWE",
+          "publisher": "Cageside Seats",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRY_1-dQcm8Eyrq58U-_Id5i14bRQIKLN5T5cTRJpmSnQX9dsjEaKDm63ktwK4"
+        },
+        {
+          "url": "https://www.wrestlinginc.com/2323641/wwe-jade-cargill-cm-punk-best-advice-given/",
+          "title": "Jade Cargill Reveals Who Has Given Her The Best Advice In WWE",
+          "publisher": "Wrestling Inc.",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6osaTvFgqUmm5XQ3Bo0GY5MMKZyJpAwbt25Ov3uBjBjSpUP9ZJjQcoB8Q-GU"
+        },
+        {
+          "url": "https://sports.ndtv.com/us/wwe/jade-cargill-gives-charlotte-flair-and-bayley-credit-ahead-of-survivor-series-12382193",
+          "title": "Jade Cargill Gives Charlotte Flair And Bayley Credit Ahead Of Survivor Series",
+          "publisher": "NDTV Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRg6LRjYH5-nU8bzlb8wClszG9m76ZGa4Z-8l2Cx4LE4Cnhsro82kSvbnshO5k"
+        }
+      ]
+    },
+    {
+      "query": "atlas vs toluca",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-28T23:30:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17572225/toluca-vs-atlas-historial-liga-mx-remontadas-liguilla",
+        "https://www.lavozarizona.com/story/deportes/futbol/2026/11/27/atlas-vs-toluca-liguilla-liga-mx-hora-canal-donde-ver-en-vivo/92982356007/",
+        "https://www.univision.com/noticias/donde-y-a-que-hora-ver-en-vivo-atlas-vs-toluca-y-america-vs-monterrey-de-la-liga-mx-video"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0glXhe2pckkR666AmNyd9x9CDXEZZGvRNKH8ewlLzpmlmutMZkusT15oY46I",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17572225/toluca-vs-atlas-historial-liga-mx-remontadas-liguilla",
+          "title": "Atlas, contra la historia por una remontada en Liguilla",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0glXhe2pckkR666AmNyd9x9CDXEZZGvRNKH8ewlLzpmlmutMZkusT15oY46I"
+        },
+        {
+          "url": "https://www.lavozarizona.com/story/deportes/futbol/2026/11/27/atlas-vs-toluca-liguilla-liga-mx-hora-canal-donde-ver-en-vivo/92982356007/",
+          "title": "¿Dónde ver en vivo Atlas vs Toluca? Semifinales de la Liga MX",
+          "publisher": "azcentral.com and The Arizona Republic",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGGNfKmxOkTxroJZsysacZkgawxOl_dtcBO1XG5mV-uM2eocnveYwQ_mvj4Ss"
+        },
+        {
+          "url": "https://www.univision.com/noticias/donde-y-a-que-hora-ver-en-vivo-atlas-vs-toluca-y-america-vs-monterrey-de-la-liga-mx-video",
+          "title": "¿Dónde y a qué hora ver en vivo el juego Atlas vs. Toluca de la Liga MX?",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkQSxjtlWCyFjlFEzhj8a74hzym5EXap-ogvXukCHHs85gCw-Y6mxlMeyGBGw"
+        }
+      ]
+    },
+    {
+      "query": "ric flair",
+      "approx_searches": "200+",
+      "published_at": "2026-11-28T23:30:00Z",
+      "related_news_urls": [
+        "https://www.menshealth.com/uk/building-muscle/a74548606/ric-flair-500-squat-workout/",
+        "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
+        "https://www.wwe.com/playlist/survivor-series-wargames-2026-highlights"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpaoBM1C-c6TyktZCTQQRT1zKl8Ivu6vE6NV1-c_TVZzrROHquMiBF_av1On0",
+      "image_credit": "Men's Health",
+      "news": [
+        {
+          "url": "https://www.menshealth.com/uk/building-muscle/a74548606/ric-flair-500-squat-workout/",
+          "title": "At 73, Ric Flair Said He Could Do 500 Squats in 12 Minutes – Try His Deck-of-Cards Bodyweight Method",
+          "publisher": "Men's Health",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpaoBM1C-c6TyktZCTQQRT1zKl8Ivu6vE6NV1-c_TVZzrROHquMiBF_av1On0"
+        },
+        {
+          "url": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
+          "title": "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQH8ct0X-51isRlSYryCaoc0TrN8jG5zeQdUdbMo16uy0H67FV5uES43sNolc"
+        },
+        {
+          "url": "https://www.wwe.com/playlist/survivor-series-wargames-2026-highlights",
+          "title": "Survivor Series: WarGames 2026 highlights",
+          "publisher": "WWE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0Y1Iv1xbDqFB50QfRv-NjpkiJswZHrADV-a28iw--0OkFCPFwsJQM8TfEr1c"
+        }
+      ]
+    },
+    {
+      "query": "kendall jenner",
+      "approx_searches": "500+",
+      "published_at": "2026-11-28T23:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-kylie-jenner-join-hailey-111332534.html",
+        "https://www.news18.com/lifestyle/fashion/om-is-not-just-a-motif-why-kendall-jenners-sarong-has-reopened-the-cultural-appropriation-debate-10441860.html",
+        "https://www.bhaskarenglish.in/entertainment/news/kendall-jenner-trip-photos-om-trishul-beachwear-controversial-criticism-kylie-jenner-139815051.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-lK2fAYU8AwkeEQQ6-GWMNIdhT9TvqDbB11B8cyKz0mlNwy26D3d4r62Bu54",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-kylie-jenner-join-hailey-111332534.html",
+          "title": "Kendall & Kylie Jenner Join Hailey Bieber for 30th Birthday in the Bahamas",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXCFvc7konN0hi9MCt8EqDLt9UM81yffKNktL0hEjC1QHuHzaabjtWl3EJqPc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-lK2fAYU8AwkeEQQ6-GWMNIdhT9TvqDbB11B8cyKz0mlNwy26D3d4r62Bu54"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/jordan-clarkson-foot-questionable-sunday-vs-atl",
-          "title": "Jordan Clarkson (foot) questionable Sunday vs. ATL",
-          "publisher": "NBC Sports",
+          "url": "https://www.news18.com/lifestyle/fashion/om-is-not-just-a-motif-why-kendall-jenners-sarong-has-reopened-the-cultural-appropriation-debate-10441860.html",
+          "title": "Om Is Not Just A Motif: Why Kendall Jenner's Sarong Has Reopened The Cultural Appropriation Debate",
+          "publisher": "News18",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgj0cFVHmimVQULrgs0jqzxtxZptVu1yNMFkVr84cXDq6ck1o6ruiP3zcT2Y8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFYeg9-Wvh_tPq74GGfh_faoCfNoFYl29paZlZmCORKaNCIcRN2P18QF7xvDs"
+        },
+        {
+          "url": "https://www.bhaskarenglish.in/entertainment/news/kendall-jenner-trip-photos-om-trishul-beachwear-controversial-criticism-kylie-jenner-139815051.html",
+          "title": "Kendall Jenner faces backlash over 'Om-Trishul' printed beachwear: Kylie's holiday photos spark controversy...",
+          "publisher": "Bhaskar English",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwchPfc_s8NkALCwfgtP13aR9jAqwgD5wctEEaf1MgqX65FXXbApvbqEsCC-k"
         }
       ]
     },
     {
-      "query": "jacy jayne",
-      "approx_searches": "200+",
-      "published_at": "2026-11-28T23:10:00Z",
+      "query": "alexa bliss",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-28T23:20:00Z",
       "related_news_urls": [
-        "https://demokratis.co.id/en/jacy-jayne-wwe-main-roster",
-        "https://www.fightful.com/wrestling/jacy-jayne-i-have-a-master-plan-for-wargames-its-going-to-turn-out-perfectly/",
-        "https://411mania.com/wrestling/jacy-jayne-teases-a-master-plan-for-tonights-wargames-match/"
+        "https://www.wwe.com/shows/smackdown/2026-11-27",
+        "https://bleacherreport.com/articles/25538072-wwe-smackdown-winners-live-grades-reaction-and-highlights-survivor-series-wargames-2026",
+        "https://sports.yahoo.com/wrestling/articles/wwe-smackdown-tonight-pre-taped-153120262.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3VwQ4mIkUv3ePMFYE-AxyzyYTTk3cz8nLoGpW-omhmx28zmrGNjwQHN3vozo",
-      "image_credit": "Demokratis.co.id",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmvp4beKDjc2pMWWmCTeF5PEvD55HG58XozX_fCyPIz7NRMwK5LlJoP-0AGNU",
+      "image_credit": "WWE",
       "news": [
         {
-          "url": "https://demokratis.co.id/en/jacy-jayne-wwe-main-roster",
-          "title": "Jacy Jayne Says WWE Main Roster Feels Easier Than NXT",
-          "publisher": "Demokratis.co.id",
+          "url": "https://www.wwe.com/shows/smackdown/2026-11-27",
+          "title": "SmackDown results: Nov. 27, 2026: Gunther & Zayn defeat Owens & Bálor on the SmackDown before Survivor Series",
+          "publisher": "WWE",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3VwQ4mIkUv3ePMFYE-AxyzyYTTk3cz8nLoGpW-omhmx28zmrGNjwQHN3vozo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmvp4beKDjc2pMWWmCTeF5PEvD55HG58XozX_fCyPIz7NRMwK5LlJoP-0AGNU"
         },
         {
-          "url": "https://www.fightful.com/wrestling/jacy-jayne-i-have-a-master-plan-for-wargames-its-going-to-turn-out-perfectly/",
-          "title": "Jacy Jayne: I Have A Master Plan For WarGames, It’s Going To Turn Out Perfectly",
-          "publisher": "Fightful",
+          "url": "https://bleacherreport.com/articles/25538072-wwe-smackdown-winners-live-grades-reaction-and-highlights-survivor-series-wargames-2026",
+          "title": "WWE SmackDown Winners, Live Grades, Reaction and Highlights Before Survivor Series WarGames 2026",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz7qS5dCRnKRLSpymNjeIVsVICxEskvT-5iqVOujeaaxWQvUaVDiiLHqrbWKk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6bmSygCkVyiIonqgU-ekTIEUiAJ1ujIrdj8uaiw1IKhjAZ_DNN9Mji4MCxPk"
         },
         {
-          "url": "https://411mania.com/wrestling/jacy-jayne-teases-a-master-plan-for-tonights-wargames-match/",
-          "title": "Jacy Jayne Teases a Master Plan for Tonight’s WarGames Match",
-          "publisher": "411Mania.",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1cGsQskAkDAwJ1Im4P5RTC2hccJLxFWdqb3QHenIRT2ly3vaxa1yTVe45HIE"
-        }
-      ]
-    },
-    {
-      "query": "jets vs devils",
-      "approx_searches": "200+",
-      "published_at": "2026-11-28T23:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-27-jersey-223000040.html",
-        "https://www.allaboutthejersey.com/devils-game-previews/75708/game-preview-27-winnipeg-jets-new-jersey-devils",
-        "https://www.sportsnet.ca/nhl/article/devils-connor-hellebuyck-to-start-vs-jets-on-saturday/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsyBgYrQpK0BEsEardZx9zmFK-kJLlRPf4cYcihDf2ULLg9kwv7CYCUgC4w8w",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-27-jersey-223000040.html",
-          "title": "2026-27 Gamethread #27: New Jersey Devils vs. Winnipeg Jets",
+          "url": "https://sports.yahoo.com/wrestling/articles/wwe-smackdown-tonight-pre-taped-153120262.html",
+          "title": "WWE SmackDown Tonight Is Pre-Taped — Here Are the Spoilers",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsyBgYrQpK0BEsEardZx9zmFK-kJLlRPf4cYcihDf2ULLg9kwv7CYCUgC4w8w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLPUKiFcRKD9jwyqAtIL26OVAKTCUzTq8vWjHGgLIN_9ek80n-MryEArPW-jU"
+        }
+      ]
+    },
+    {
+      "query": "frankie montas",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-28T23:20:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
+        "https://www.si.com/mlb/reds/onsi/cincinnati-reds-sign-familiar-face-to-one-year-deal-01m8j7n0vsa2",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-28/report-frankie-montas-signs-with-reds"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs6YQq2hk4AmXUyYuVRjCIunMTzZAX1JPBLjSEzY5M57eFbMOmdJipe3vWAOE",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
+          "title": "Reds To Sign Frankie Montas",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs6YQq2hk4AmXUyYuVRjCIunMTzZAX1JPBLjSEzY5M57eFbMOmdJipe3vWAOE"
         },
         {
-          "url": "https://www.allaboutthejersey.com/devils-game-previews/75708/game-preview-27-winnipeg-jets-new-jersey-devils",
-          "title": "Game Preview #27: Winnipeg Jets @ New Jersey Devils",
-          "publisher": "All About The Jersey",
+          "url": "https://www.si.com/mlb/reds/onsi/cincinnati-reds-sign-familiar-face-to-one-year-deal-01m8j7n0vsa2",
+          "title": "Cincinnati Reds Sign Familiar Face to One-Year Deal",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSu4CF0Jld1TsioUcc00xM11g_e4tSlo8t8ktxRhtz1wa4Ix-z5GN6BUPp7oM"
         },
         {
-          "url": "https://www.sportsnet.ca/nhl/article/devils-connor-hellebuyck-to-start-vs-jets-on-saturday/",
-          "title": "Devils' Connor Hellebuyck to start against Jets",
-          "publisher": "Sportsnet.ca",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-28/report-frankie-montas-signs-with-reds",
+          "title": "Report: Frankie Montas signs with Reds",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTM52ySTmwMIF5PT42OI9S3O-UiAxnTa7CO6UnFAabl7z7ZBWphKtCR5D2Qug4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
         }
       ]
     }
