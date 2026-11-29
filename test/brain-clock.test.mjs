@@ -1,5 +1,6 @@
 import test from 'node:test';
 import './brain-clock-github-redirect.test.mjs';
+import '../workers/infinity-brain-clock/runner-queue-index.test.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {DatabaseSync} from 'node:sqlite';

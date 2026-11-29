@@ -241,7 +241,10 @@ query preserves owner scope, record count and the existing eligibility policy.
 This is source repair of a reproduced failure mode, not proof that it caused
 the latest live503.
 
-Local final autopilot/writer/Brain plus index/alarm selection157/157; private
+The existing BrainClock test entry point imports the index/alarm suite so its
+regression runs in the existing Brain CI selections, without changing workflow
+permissions, triggers or required checks. Local final autopilot/writer/Brain
+selection including the imported index/alarm suite157/157; private
 SQLite host/runtime/import/listener and direct/receipt/catalog selection71/71;
 staging/auth/queue/source-boundary selection87/87. These are fixture/source
 tests without live inference, GitHub dispatch or ticket mutation. Independent
