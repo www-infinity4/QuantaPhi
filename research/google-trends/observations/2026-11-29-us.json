@@ -3,12 +3,82 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T06:37:06.846359Z",
+  "checked_at": "2026-11-29T07:01:10.693668Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "powerball lottery",
+      "query": "arsenal vs man city",
       "approx_searches": "200+",
+      "published_at": "2026-11-29T06:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/articles/ck9q8yj9893do",
+        "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case",
+        "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOIKRygGQzPA5RasGHZUwMK-0oLsGAgqq4gkYUJsmjseKitXCIuEH1_JDD9w",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/articles/ck9q8yj9893do",
+          "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOIKRygGQzPA5RasGHZUwMK-0oLsGAgqq4gkYUJsmjseKitXCIuEH1_JDD9w"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case",
+          "title": "Arteta: Arsenal vs. Man City shouldn't be overshadowed by Premier League case",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM0fFk_RdbtIg1ZCNbbkSnHokHCVNrVDM3FZ2gqivVdqrzkO2tEnxBY6Jnd48"
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups",
+          "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYOHy8wlV1uAhWbdhS-x6ieQko0EpX7TrZtK6j8M0D8PxiW-13FFC-i4cbNNU"
+        }
+      ]
+    },
+    {
+      "query": "symbols",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T06:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
+        "https://www.cbc.ca/news/canada/montreal/st-pierre-plamondon-slams-manitoba-premier-bill-21-as-legislative-racism-9.7440421",
+        "https://www.ewtnnews.com/world/us/canadian-bishops-deeply-concerned-after-high-court-rules-in-favor-of-religious-symbol-ban"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSENXTS6pYkzsMrvBY5fQEwqmuxM_gq7WoZD1mIcr5Zg10_FEJoSRCddSiORDQ",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
+          "title": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSENXTS6pYkzsMrvBY5fQEwqmuxM_gq7WoZD1mIcr5Zg10_FEJoSRCddSiORDQ"
+        },
+        {
+          "url": "https://www.cbc.ca/news/canada/montreal/st-pierre-plamondon-slams-manitoba-premier-bill-21-as-legislative-racism-9.7440421",
+          "title": "St-Pierre Plamondon slams Manitoba premier's description of Bill 21 as 'legislative racism'",
+          "publisher": "CBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAEF-aLJPY2XR29xjJeJHkMtPeqdwOc9nq9riwLBKr0817YtnQ4IqKCJbEuh0"
+        },
+        {
+          "url": "https://www.ewtnnews.com/world/us/canadian-bishops-deeply-concerned-after-high-court-rules-in-favor-of-religious-symbol-ban",
+          "title": "Canadian bishops ‘deeply concerned’ after high court rules in favor of religious symbol ban",
+          "publisher": "EWTN News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-E_EQjRgHRnFg6UhC-BrInXE6XrNaBiwupDgr70YxjWPRf0jB9Zk6S9HbrgY"
+        }
+      ]
+    },
+    {
+      "query": "powerball lottery",
+      "approx_searches": "500+",
       "published_at": "2026-11-29T06:20:00Z",
       "related_news_urls": [
         "https://www.cincinnati.com/story/news/local/2026/11/28/ohio-lottery-results-saturday-november-28-2026/93003511007/",
@@ -47,8 +117,8 @@
       "published_at": "2026-11-29T06:20:00Z",
       "related_news_urls": [
         "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-        "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
-        "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/"
+        "https://www.telegraph.co.uk/us/news/2026/11/29/iran-used-starlink-in-deadly-attack-on-us-soldiers-war/",
+        "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w",
       "image_credit": "The Washington Post",
@@ -61,53 +131,37 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w"
         },
         {
+          "url": "https://www.telegraph.co.uk/us/news/2026/11/29/iran-used-starlink-in-deadly-attack-on-us-soldiers-war/",
+          "title": "Iran ‘used Musk’s Starlink in deadly attack on US soldiers’",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAYdmZD0r8PgWev4cg1_3E71o7ytXUPfvSIWidGCgKqdDmTFNpp7k4Sgw8iSk"
+        },
+        {
           "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
           "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
           "publisher": "Reuters",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS93VqG9RyVzqfeX5v_yiz8U-uCWfCR7cJbjJZeefkrYA5MsB8tZR-J2247Ktk"
-        },
-        {
-          "url": "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
-          "title": "Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV9Ua5I-WCsBmJFDzRM0Rmp7QmPDTLvpTEjGP5FD5Agpwf_e7App2oT45Vo5I"
         }
       ]
     },
     {
-      "query": "basket",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-29T06:10:00Z",
+      "query": "qantas boeing 787",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T06:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/womens-college-basketball/recap/_/gameId/401911741",
-        "https://www.foxsports.com/watch/fmc-zllfa7aatwghtkdh",
-        "https://www.ctinsider.com/sports/uconn-womens-basketball/article/boston-uconn-vs-duke-3-keys-to-the-game-22545539.php"
+        "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx57SKJMCTEpw4HYKclhygrh1rgXbZKXUfM2M46VrSQZ1v9Vo8LEBHJsueBtM",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI",
+      "image_credit": "airlive",
       "news": [
         {
-          "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401911741",
-          "title": "UConn 65-48 Duke (Nov 28, 2026) Game Recap",
-          "publisher": "ESPN",
+          "url": "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
+          "title": "Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery",
+          "publisher": "airlive",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx57SKJMCTEpw4HYKclhygrh1rgXbZKXUfM2M46VrSQZ1v9Vo8LEBHJsueBtM"
-        },
-        {
-          "url": "https://www.foxsports.com/watch/fmc-zllfa7aatwghtkdh",
-          "title": "No. 5 Duke Blue Devils vs No. 7 UConn Huskies | Womens College Basketball",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTT5bJejoE-yUTrcPeDRESFqTvTZGq5pT3UNic1gR1QmFAwZ7z9y7G_9qNhE0"
-        },
-        {
-          "url": "https://www.ctinsider.com/sports/uconn-womens-basketball/article/boston-uconn-vs-duke-3-keys-to-the-game-22545539.php",
-          "title": "3 keys to the game: No. 7 UConn women's basketball team vs. No. 5 Duke",
-          "publisher": "CT Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRH3OBLyEHxQyjKrBWMrqy3y6oJi8bLlNI263_xZBRcphtk-vlAko6GCgomMII"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI"
         }
       ]
     },
@@ -147,37 +201,72 @@
       ]
     },
     {
+      "query": "basket",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T06:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401920543",
+        "https://247sports.com/college/miami/article/familiar-problems-plague-alabama-in-loss-to-miami-to-close-las-vegas-tournament-293423915/",
+        "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/87295/alabama-basketball-vs-miami-3-keys-how-to-watch"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVEukJ9_mfW9YJ4XokVfoFeNixPlRetM7YZ2cKX5gEX3sfdJHMpods5mv9x94",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401920543",
+          "title": "Miami 87-81 Alabama (Nov 27, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVEukJ9_mfW9YJ4XokVfoFeNixPlRetM7YZ2cKX5gEX3sfdJHMpods5mv9x94"
+        },
+        {
+          "url": "https://247sports.com/college/miami/article/familiar-problems-plague-alabama-in-loss-to-miami-to-close-las-vegas-tournament-293423915/",
+          "title": "Familiar problems plague Alabama in loss to Miami to close Las Vegas tournament",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMBFyeAmwucW8f__xykMDYfj4AE8PlWwLmkUaqj5pDyThRtVefJfAcQfJ4XGs"
+        },
+        {
+          "url": "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/87295/alabama-basketball-vs-miami-3-keys-how-to-watch",
+          "title": "Alabama Basketball vs Miami: 3 Keys, How to Watch",
+          "publisher": "Roll 'Bama Roll",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdIbFJ_M1p_ZVAy1QV5HmQsK9uaciDaiW3S2Jpcem6gGxBN8w5_Um7eTVjT6Q"
+        }
+      ]
+    },
+    {
       "query": "ticket",
       "approx_searches": "200+",
       "published_at": "2026-11-29T06:10:00Z",
       "related_news_urls": [
-        "https://www.thatericalper.com/2026/11/28/the-ticket-price-illusion-why-your-band-needs-to-know-what-fans-really-pay/",
-        "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-673-million-jackpot-friday-nov-27-ohio-lottery-winners/95-a5d4d175-d9aa-44c8-a676-b0d0d058f552",
-        "https://www.freep.com/story/news/lottery/2026/11/27/mega-millions-numbers-friday-november-27-2026-results/92662585007/"
+        "https://www.hotnewhiphop.com/1017244-j-cole-ticket-prices-vivid-seats-baltimore",
+        "https://www.iqmagazine.com/2026/11/baltimore-sues-vivid-seats-amid-wave-of-us-action-on-resale-sector/",
+        "https://www.vice.com/en/article/j-cole-ticket-price-jumps-from-156-to-238-in-lawsuit-against-major-ticket-reseller/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxGxtAsaYUvRbLUwPtmHUG-iJe68SAbGB0EUP5cXDj3YPGmBiWfn_1_G-7xWw",
-      "image_credit": "That Eric Alper",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpCx71Nu2ByLwn29NPzvwMqcVFLOTuBS-Vme3BHOI5UNEEqCsGVZY_-sGo0qg",
+      "image_credit": "HotNewHipHop",
       "news": [
         {
-          "url": "https://www.thatericalper.com/2026/11/28/the-ticket-price-illusion-why-your-band-needs-to-know-what-fans-really-pay/",
-          "title": "The Ticket Price Illusion: Why Your Band Needs To Know What Fans Really Pay",
-          "publisher": "That Eric Alper",
+          "url": "https://www.hotnewhiphop.com/1017244-j-cole-ticket-prices-vivid-seats-baltimore",
+          "title": "J. Cole Ticket Prices Take Center Stage Amid Baltimore's Legal War With Vivid Seats",
+          "publisher": "HotNewHipHop",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxGxtAsaYUvRbLUwPtmHUG-iJe68SAbGB0EUP5cXDj3YPGmBiWfn_1_G-7xWw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpCx71Nu2ByLwn29NPzvwMqcVFLOTuBS-Vme3BHOI5UNEEqCsGVZY_-sGo0qg"
         },
         {
-          "url": "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-673-million-jackpot-friday-nov-27-ohio-lottery-winners/95-a5d4d175-d9aa-44c8-a676-b0d0d058f552",
-          "title": "Winning Mega Millions numbers for the $673 million jackpot on Friday, Nov. 27, 2026: See all the prizes hit in Ohio",
-          "publisher": "WKYC",
+          "url": "https://www.iqmagazine.com/2026/11/baltimore-sues-vivid-seats-amid-wave-of-us-action-on-resale-sector/",
+          "title": "Baltimore sues Vivid Seats amid wave of US action on resale sector",
+          "publisher": "IQ Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mZdNw6_9yuXwKL357bdgmA1SkVSbUjGd-XtnjObq_5IrxhATZg43bGGIC-I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF9GgK3JpVB3QIC2cQmvk1URfYhAgBCglfAgSg-TGL8T6M5hbwGkScFybQHeo"
         },
         {
-          "url": "https://www.freep.com/story/news/lottery/2026/11/27/mega-millions-numbers-friday-november-27-2026-results/92662585007/",
-          "title": "Mega Millions winning numbers for Friday, Nov. 27, 2026",
-          "publisher": "Detroit Free Press",
+          "url": "https://www.vice.com/en/article/j-cole-ticket-price-jumps-from-156-to-238-in-lawsuit-against-major-ticket-reseller/",
+          "title": "J. Cole Ticket Price Jumps From $156 to $238 in Lawsuit Against Major Ticket Reseller",
+          "publisher": "VICE",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXHqMIOjFDaagXhUNbfGpgzWHntDfsk9dH1zQxwV76ivmqrwYHmUERhUglC1I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrZ_FzD1e_kSQjmnc-Zesi1mLE6wXbWI-SNmqIVGDqXoHfsJsEaHVSNWZlK_E"
         }
       ]
     },
@@ -221,20 +310,13 @@
       "approx_searches": "200+",
       "published_at": "2026-11-29T06:00:00Z",
       "related_news_urls": [
-        "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/steelers-legends-ben-roethlisberger-antonio-brown-reunite/GZZWEISCBRHTTGRJAYBMLQ47GA/",
         "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/178767/ben-roethlisberger-antonio-brown-reunite-after-steelers-win-over-broncos",
+        "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/steelers-legends-ben-roethlisberger-antonio-brown-reunite/GZZWEISCBRHTTGRJAYBMLQ47GA/",
         "https://cwibc.co.id/en/brown-roethlisberger-reunion-steelers"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXoVC_VQjTwL3Ds_LyNScw2md4xFrYjkzArINqmtG2Y-_MozPZ2Zqu3fdMMfo",
-      "image_credit": "WPXI",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwQt6YjqWauEZzesZQvohznqTWdV5RD8TTvOQQW1Yu04NQMLtFRDHD0qYwZc",
+      "image_credit": "Behind the Steel Curtain",
       "news": [
-        {
-          "url": "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/steelers-legends-ben-roethlisberger-antonio-brown-reunite/GZZWEISCBRHTTGRJAYBMLQ47GA/",
-          "title": "Steelers legends Ben Roethlisberger, Antonio Brown reunite",
-          "publisher": "WPXI",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXoVC_VQjTwL3Ds_LyNScw2md4xFrYjkzArINqmtG2Y-_MozPZ2Zqu3fdMMfo"
-        },
         {
           "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/178767/ben-roethlisberger-antonio-brown-reunite-after-steelers-win-over-broncos",
           "title": "Ben Roethlisberger, Antonio Brown reunite after Steelers win over Broncos",
@@ -243,116 +325,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwQt6YjqWauEZzesZQvohznqTWdV5RD8TTvOQQW1Yu04NQMLtFRDHD0qYwZc"
         },
         {
+          "url": "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/steelers-legends-ben-roethlisberger-antonio-brown-reunite/GZZWEISCBRHTTGRJAYBMLQ47GA/",
+          "title": "Steelers legends Ben Roethlisberger, Antonio Brown reunite",
+          "publisher": "WPXI",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXoVC_VQjTwL3Ds_LyNScw2md4xFrYjkzArINqmtG2Y-_MozPZ2Zqu3fdMMfo"
+        },
+        {
           "url": "https://cwibc.co.id/en/brown-roethlisberger-reunion-steelers",
           "title": "Brown and Roethlisberger Reunite After Steelers Beat Broncos",
           "publisher": "cwibc.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv81ntIWNLKP9MQr22MVdD5_bKnoChJ67q57ArzkF_bjXC5-hDkC2Ec7_FQGQ"
-        }
-      ]
-    },
-    {
-      "query": "qatar grand prix",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T06:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/f1/story/_/id/50603974/kimi-antonelli-mercedes-george-russell-qatar-grand-prix-formula-1",
-        "https://sports.yahoo.com/f1/articles/watch-f1-qatar-grand-prix-171500047.html",
-        "https://www.roadandtrack.com/news/a74554677/george-russell-pole-mercedes-1-2-qatar-gp-qualifying/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTps2-_ahz7v_qpIHuhNL8f4ZeZf1RrsRmD0-z3RDzOjBMcmkMGi9rmLoLFbl4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/f1/story/_/id/50603974/kimi-antonelli-mercedes-george-russell-qatar-grand-prix-formula-1",
-          "title": "Kimi Antonelli pushes Qatar GP qualifying review after Q3 request not granted",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTps2-_ahz7v_qpIHuhNL8f4ZeZf1RrsRmD0-z3RDzOjBMcmkMGi9rmLoLFbl4"
-        },
-        {
-          "url": "https://sports.yahoo.com/f1/articles/watch-f1-qatar-grand-prix-171500047.html",
-          "title": "How to Watch F1 Qatar Grand Prix Qualifying: Start Times, Live Streaming and TV Channels",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnNsb1encltPsj3zwsOGIMmSlIBYbLtvScXql1jVb-oGdqGfIbSalmuR3tz-8"
-        },
-        {
-          "url": "https://www.roadandtrack.com/news/a74554677/george-russell-pole-mercedes-1-2-qatar-gp-qualifying/",
-          "title": "George Russell Leads Mercedes 1-2 Qualifying Effort in Qatar",
-          "publisher": "Road & Track",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBc854RI3ZcTw-JPIzRlCvgeFLUP7YtPxAhgqAv08Gf4T9HAiE9d1lWiw1wyc"
-        }
-      ]
-    },
-    {
-      "query": "49ers news",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T05:50:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-lynch-on-troy-aikmans-hypothetical-plan-to-hire-kyle-shanahan-you-cant-have-him",
-        "https://sports.yahoo.com/nfl/articles/49ers-gm-blunt-message-troy-032840988.html",
-        "https://sports.yahoo.com/nfl/articles/wouldn-t-want-john-lynch-203806826.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBVVu3vXFS4A_mI1AiFmOYVo5Urj0f8D0AHa31jHziBGf-I8vKj1Ha0b0C_8",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-lynch-on-troy-aikmans-hypothetical-plan-to-hire-kyle-shanahan-you-cant-have-him",
-          "title": "John Lynch on Troy Aikman’s hypothetical plan to hire Kyle Shanahan: “You can’t have him”",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBVVu3vXFS4A_mI1AiFmOYVo5Urj0f8D0AHa31jHziBGf-I8vKj1Ha0b0C_8"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/49ers-gm-blunt-message-troy-032840988.html",
-          "title": "49ers GM Has Blunt Message for Troy Aikman After His Statement on Kyle Shanahan",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7kcgqFiVi3VVPHKmcYG4TyQZIBZUw6jxTGQsNKY4ozLj4MalHHxF7ZyfWXIw"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/wouldn-t-want-john-lynch-203806826.html",
-          "title": "‘I Wouldn’t Want That’ — John Lynch Shuts Down Idea of Being 49ers GM Without Kyle Shanahan as Head Coach",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE12qhc14fUGLzbq9-Lrz2dx353Q5foiCrDg_3mQAyAgw0KHl1w6TFi73h7BY"
-        }
-      ]
-    },
-    {
-      "query": "hill",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T05:40:00Z",
-      "related_news_urls": [
-        "https://puck.news/washington/2026/11/why-jd-vance-may-struggle-in-south-carolina-in-2028",
-        "https://www.thebulwark.com/p/jd-vance-will-hate-these-focus-groups",
-        "https://thehill.com/homenews/media/6245312-portnoy-says-vance-done-as-2028-presidential-contender/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49VzaoXshU81ZcdufkMwcB3yaNomxk-BcxLWHbk-lje7yZGGkmdifrxipzA0",
-      "image_credit": "Puck",
-      "news": [
-        {
-          "url": "https://puck.news/washington/2026/11/why-jd-vance-may-struggle-in-south-carolina-in-2028",
-          "title": "Why JD Vance May Struggle in South Carolina in 2028",
-          "publisher": "Puck",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49VzaoXshU81ZcdufkMwcB3yaNomxk-BcxLWHbk-lje7yZGGkmdifrxipzA0"
-        },
-        {
-          "url": "https://www.thebulwark.com/p/jd-vance-will-hate-these-focus-groups",
-          "title": "JD Vance Will Hate These Focus Groups - by Sarah Longwell",
-          "publisher": "The Bulwark",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLXZZykaBLrc13v-Sd5LNi9LT8SGDAhRVPzTion2iekc-1am1Ctzqjt6M7qXM"
-        },
-        {
-          "url": "https://thehill.com/homenews/media/6245312-portnoy-says-vance-done-as-2028-presidential-contender/",
-          "title": "Portnoy says Vance ‘done’ as 2028 presidential contender",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7FqxoyqMY7UKgXjeLzSHlDnMG8yQQRixFVfwz8sgVRE-XZfUAoKnKT6wPDbA"
         }
       ]
     }
