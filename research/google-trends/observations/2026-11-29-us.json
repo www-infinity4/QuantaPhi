@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T03:01:11.203865Z",
+  "checked_at": "2026-11-29T03:31:37.546991Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "pascal siakam",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T02:40:00Z",
+      "query": "baylor football",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T03:10:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/fantasy/basketball/news/pacers-pascal-siakam-struggles-mightily-in-blowout-loss/",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/pascal-siakam-struggles-in-loss-to-76ers",
-        "https://www.rotowire.com/basketball/headlines/pascal-siakam-news-struggles-mightily-in-blowout-loss-541330"
+        "https://www.espn.com/college-football/story/_/id/50617811/baylor-expected-hire-utsa-coach-jeff-traylor",
+        "https://www.expressnews.com/sports/colleges/utsa/article/roadrunners-football-coach-candidates-list-22553879.php",
+        "https://www.usatoday.com/story/sports/high-school/football/2026/11/27/jeff-traylor-baylor-football-gilmer-texas-high-school-football/92988866007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvsMslYYYX3CrAuCiUndi7La-KWglbgE7Ya3-lqmuLCrRlOKDhsT3xX9EiW90",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/pacers-pascal-siakam-struggles-mightily-in-blowout-loss/",
-          "title": "Pacers' Pascal Siakam: Struggles mightily in blowout loss",
+          "url": "https://www.espn.com/college-football/story/_/id/50617811/baylor-expected-hire-utsa-coach-jeff-traylor",
+          "title": "Baylor expected to hire UTSA's Jeff Traylor as Bears' next coach, sources say",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvsMslYYYX3CrAuCiUndi7La-KWglbgE7Ya3-lqmuLCrRlOKDhsT3xX9EiW90"
+        },
+        {
+          "url": "https://www.expressnews.com/sports/colleges/utsa/article/roadrunners-football-coach-candidates-list-22553879.php",
+          "title": "Top candidates for UTSA’s next coach as Roadrunners search for deep Texas ties",
+          "publisher": "San Antonio Express-News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFdpUpQFQ_wIvs7Vy6izmIkNkrf6Ew5xQR0uzypvuDVms-0PD1b-PMxt9T24o"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/11/27/jeff-traylor-baylor-football-gilmer-texas-high-school-football/92988866007/",
+          "title": "Baylor target Jeff Traylor was once a Texas high school football legend",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2sugFp74DhUlXK7zBDPLsUg6IUW_5OFsyGVftRI9oZ44DWsu0PlzDNQHudjg"
+        }
+      ]
+    },
+    {
+      "query": "sacramento st vs hawaii",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T03:10:00Z",
+      "related_news_urls": [
+        "https://hawaiiathletics.com/news/2026/11/23/football-rainbow-warriors-play-host-to-sacramento-state-on-senior-night.aspx",
+        "https://www.staradvertiser.com/2026/11/28/sports/everlasting-friendship-defines-uhs-senior-group-in-season-finale/",
+        "https://alohastatedaily.com/2026/11/27/bjorn-jurgensen-prepares-for-his-shot-to-be-hawaiis-quarterback/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAfGZCZrBsI_aBE3opIio69-lIVmFt6iAt-JqeRzva3wpDlmuLRd4mhtJUJOk",
+      "image_credit": "Hawaii athletics",
+      "news": [
+        {
+          "url": "https://hawaiiathletics.com/news/2026/11/23/football-rainbow-warriors-play-host-to-sacramento-state-on-senior-night.aspx",
+          "title": "Rainbow Warriors Play Host To Sacramento State On Senior Night",
+          "publisher": "Hawaii athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAfGZCZrBsI_aBE3opIio69-lIVmFt6iAt-JqeRzva3wpDlmuLRd4mhtJUJOk"
+        },
+        {
+          "url": "https://www.staradvertiser.com/2026/11/28/sports/everlasting-friendship-defines-uhs-senior-group-in-season-finale/",
+          "title": "Everlasting friendship defines UH’s senior group in season finale",
+          "publisher": "Honolulu Star-Advertiser",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPwxmFSWadickhxazN3kzFfUvQWBaGU8X1LTn0u4thlpoP34OuEBiVv-9c54Q"
+        },
+        {
+          "url": "https://alohastatedaily.com/2026/11/27/bjorn-jurgensen-prepares-for-his-shot-to-be-hawaiis-quarterback/",
+          "title": "Bjorn Jurgensen prepares for his first collegiate start in UH season finale",
+          "publisher": "Aloha State Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYs0nSZvUyhgDOjNVaxLeYe5Ti16yNd7m_e4Yf5Vt6u0SlWAfioM_N6hp70l8"
+        }
+      ]
+    },
+    {
+      "query": "jared mccain",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T03:10:00Z",
+      "related_news_urls": [
+        "https://thunderousintentions.com/okc-thunder-are-fully-past-the-honeymoon-phase-with-jared-mccain",
+        "https://thunderousintentions.com/jared-mccain-extended-shooting-slump-should-have-no-bearing-on-his-thunder-future",
+        "https://www.cbssports.com/nba/news/thunder-look-to-snap-three-game-skid-against-bucks/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDh4jeIG-_zSEhSzByLGaVoZnggcOKWOWTqCF8Dt0Hu_51dUnDftk39vekVOo",
+      "image_credit": "Thunderous Intentions",
+      "news": [
+        {
+          "url": "https://thunderousintentions.com/okc-thunder-are-fully-past-the-honeymoon-phase-with-jared-mccain",
+          "title": "Thunder are fully past the honeymoon phase with Jared McCain",
+          "publisher": "Thunderous Intentions",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDh4jeIG-_zSEhSzByLGaVoZnggcOKWOWTqCF8Dt0Hu_51dUnDftk39vekVOo"
+        },
+        {
+          "url": "https://thunderousintentions.com/jared-mccain-extended-shooting-slump-should-have-no-bearing-on-his-thunder-future",
+          "title": "Jared McCain's extended shooting slump should have no bearing on his Thunder future",
+          "publisher": "Thunderous Intentions",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_SN3WIEQH-32qqSc0GhwzV7-8yD-LhFvsCqRDHGyERQ99bdSNDEU_9BU9x6U"
+        },
+        {
+          "url": "https://www.cbssports.com/nba/news/thunder-look-to-snap-three-game-skid-against-bucks/",
+          "title": "Thunder look to snap three-game skid against Bucks",
           "publisher": "CBS Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/pascal-siakam-struggles-in-loss-to-76ers",
-          "title": "Pascal Siakam struggles in loss to 76ers",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6fDfPZDcvxJubzPHtJ1g44lUxYZMn7guSTHXGaNSNsGGQQSEUkx2cm19qHsc"
-        },
-        {
-          "url": "https://www.rotowire.com/basketball/headlines/pascal-siakam-news-struggles-mightily-in-blowout-loss-541330",
-          "title": "Pascal Siakam News: Struggles mightily in blowout loss",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB2VATc2fv2BM5a3xv66310YfZ2HZQMOhvP9vFczxdZwNOtU3St2FvX_XhiGg"
         }
       ]
     },
     {
-      "query": "boise state broncos football standings",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T02:40:00Z",
+      "query": "royce keys",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T03:00:00Z",
       "related_news_urls": [
-        "https://www.idahostatesman.com/sports/college/mountain-west/boise-state-university/boise-state-football/article318257758.html",
-        "https://awfulannouncing.com/college-football/colin-cowherd-unaware-existence-texas-state.html",
-        "https://sports.yahoo.com/college-football/articles/mwcconnection-reacts-results-broncos-still-140000447.html"
+        "https://www.fightful.com/wrestling/roman-reigns-vs-royce-keys-for-wwe-world-title-on-track-to-headline-major-event/",
+        "https://timesofindia.indiatimes.com/sports/wwe/top-stories/roman-reigns-is-one-match-away-from-accomplishing-something-no-wwe-superstar-has-ever-done/articleshow/136222906.cms",
+        "https://411mania.com/wrestling/royce-keys-roman-reigns-post-wwe-survivor-series-wargames-creative-plans-backstage-update/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXv9sThaRGqcebpFCE_uVh9fRX-Kb9krDDrqIj0Y-0yIkHdZZQdLC7hWvJHoU",
-      "image_credit": "Idaho Statesman",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa4HkijUA0PlHuBH2VjpKEhGxe_XNaKwyzjsyWUA7Rqp4LtuW6yfMc4-yvwQw",
+      "image_credit": "Fightful",
       "news": [
         {
-          "url": "https://www.idahostatesman.com/sports/college/mountain-west/boise-state-university/boise-state-football/article318257758.html",
-          "title": "Here’s how Boise State football stacks up to its challengers for a playoff spot",
-          "publisher": "Idaho Statesman",
+          "url": "https://www.fightful.com/wrestling/roman-reigns-vs-royce-keys-for-wwe-world-title-on-track-to-headline-major-event/",
+          "title": "Roman Reigns vs. Royce Keys For WWE World Title On Track To Headline Major Event",
+          "publisher": "Fightful",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXv9sThaRGqcebpFCE_uVh9fRX-Kb9krDDrqIj0Y-0yIkHdZZQdLC7hWvJHoU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa4HkijUA0PlHuBH2VjpKEhGxe_XNaKwyzjsyWUA7Rqp4LtuW6yfMc4-yvwQw"
         },
         {
-          "url": "https://awfulannouncing.com/college-football/colin-cowherd-unaware-existence-texas-state.html",
-          "title": "Colin Cowherd unaware of the existence of Texas State",
-          "publisher": "Awful Announcing",
+          "url": "https://timesofindia.indiatimes.com/sports/wwe/top-stories/roman-reigns-is-one-match-away-from-accomplishing-something-no-wwe-superstar-has-ever-done/articleshow/136222906.cms",
+          "title": "Roman Reigns is one match away from accomplishing something no WWE superstar has ever done",
+          "publisher": "The Times of India",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe-gYWiIk5LxRWcEaWqwAR3q6JJubPCNpjfPY6F9BrLbEprUU4qYxb3xsEcX4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXfiv331hC9aYBmBRwa4BlrxpDKnG_rFGMltA7UCLPyz0c4YXAnqHa5y5mvLc"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/mwcconnection-reacts-results-broncos-still-140000447.html",
-          "title": "MWCConnection Reacts Results: Broncos should still be ranked.",
+          "url": "https://411mania.com/wrestling/royce-keys-roman-reigns-post-wwe-survivor-series-wargames-creative-plans-backstage-update/",
+          "title": "Backstage Update on Creative Plans for Royce Keys & Roman Reigns Post-WWE Survivor Series: WarGames",
+          "publisher": "411Mania.",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4hZ_3pCJz1ovs13TuzgOyO8UbMood-nK5vwba4TtkCHEoPyUxnE9ONgbp4RM"
+        }
+      ]
+    },
+    {
+      "query": "dallas vs portland",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T03:00:00Z",
+      "related_news_urls": [
+        "https://www.oregonlive.com/tv/2026/11/how-to-watch-portland-timbers-vs-fc-dallas-for-free-today-mls-playoffs-game-2-live-stream-preview.html",
+        "https://www.beinsports.com/en-asia/football/mls/articles/bassett-urges-portland-to-set-the-tone-in-must-win-clash-with-dallas-2026-11-27",
+        "https://www.foxsports.com/articles/soccer/portland-timbers-host-dallas-in-western-conference-semifinals"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzKVWTJedmImlcptMaVKqt7ZFPuM2fQRellHiW9na-PBGeXMySh8BZwvaPIhI",
+      "image_credit": "OregonLive.com",
+      "news": [
+        {
+          "url": "https://www.oregonlive.com/tv/2026/11/how-to-watch-portland-timbers-vs-fc-dallas-for-free-today-mls-playoffs-game-2-live-stream-preview.html",
+          "title": "How to watch Portland Timbers vs. FC Dallas for free today: MLS Playoffs Game 2 live stream, preview",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzKVWTJedmImlcptMaVKqt7ZFPuM2fQRellHiW9na-PBGeXMySh8BZwvaPIhI"
+        },
+        {
+          "url": "https://www.beinsports.com/en-asia/football/mls/articles/bassett-urges-portland-to-set-the-tone-in-must-win-clash-with-dallas-2026-11-27",
+          "title": "Bassett urges Portland to 'set the tone' in must-win clash with Dallas",
+          "publisher": "beIN SPORTS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5I3UgsXrYLz4SgKEndXwdBImDyyki5hvJG4nEVgFaSixlomZiZG4jaLKZneU"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/soccer/portland-timbers-host-dallas-in-western-conference-semifinals",
+          "title": "Portland Timbers host Dallas in Western Conference semifinals",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+        }
+      ]
+    },
+    {
+      "query": "helinho",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T03:00:00Z",
+      "related_news_urls": [
+        "https://oglobo.globo.com/esportes/noticia/2026/11/26/ex-sao-paulo-abre-mao-de-hat-trick-protagoniza-lance-de-fair-play-e-e-aplaudido-em-estadio-no-mexico-video.ghtml",
+        "https://nacaotricolor.com/noticias-do-sao-paulo/helinho-faz-dois-gols/",
+        "https://jornalopiniao.net/ex-bragantino-helinho-abre-mao-de-hat-trick-por-fair-play-e-e-aplaudido-no-mexico/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcvxu_sXejo7ylQK8SGSINrvrzA4u4a2qfCDvi7SDIEdlgW2JFkmO74_ce7sk",
+      "image_credit": "O GLOBO",
+      "news": [
+        {
+          "url": "https://oglobo.globo.com/esportes/noticia/2026/11/26/ex-sao-paulo-abre-mao-de-hat-trick-protagoniza-lance-de-fair-play-e-e-aplaudido-em-estadio-no-mexico-video.ghtml",
+          "title": "Ex-São Paulo abre mão de hat-trick, protagoniza lance de fair play e é aplaudido em estádio no México; vídeo",
+          "publisher": "O GLOBO",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcvxu_sXejo7ylQK8SGSINrvrzA4u4a2qfCDvi7SDIEdlgW2JFkmO74_ce7sk"
+        },
+        {
+          "url": "https://nacaotricolor.com/noticias-do-sao-paulo/helinho-faz-dois-gols/",
+          "title": "São Paulo: Queria de volta? Helinho faz 2 gols no México e ganha elogios por atitude",
+          "publisher": "Nação Tricolor",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhwcNKnemiySEO36e0CrS0j42dcswG9upm4DD-B9zEZV3-07B0zhRatzDRmRQ"
+        },
+        {
+          "url": "https://jornalopiniao.net/ex-bragantino-helinho-abre-mao-de-hat-trick-por-fair-play-e-e-aplaudido-no-mexico/",
+          "title": "Ex-Bragantino, Helinho abre mão de hat-trick por fair play e é aplaudido no México",
+          "publisher": "Jornal Opinião",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ73ihUg74gOVUybLLqt7sgsM4V4nvJdDjpqXCBErgJfbjsRvHLC6ztXb_FdB8"
+        }
+      ]
+    },
+    {
+      "query": "moon tonight",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T03:00:00Z",
+      "related_news_urls": [
+        "https://www.space.com/stargazing/thanksgiving-night-sky-2026-what-to-look-for-after-dinner-tonight",
+        "https://www.astronomy.com/observing/the-sky-today-thursday-november-26-2026/",
+        "https://www.bakersfield.com/entertainment/nick-strobel-lots-to-see-in-the-night-sky/article_703380d8-5789-4b5b-bb78-ef164e6f31d3.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPvQOeS2ZH44NJhL5bJn2pyq6xGB2fqFysaH5WWxe_fqMZbdvXB0o4XFptRUc",
+      "image_credit": "Space",
+      "news": [
+        {
+          "url": "https://www.space.com/stargazing/thanksgiving-night-sky-2026-what-to-look-for-after-dinner-tonight",
+          "title": "Thanksgiving night sky 2026 — What to look for after dinner tonight",
+          "publisher": "Space",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPvQOeS2ZH44NJhL5bJn2pyq6xGB2fqFysaH5WWxe_fqMZbdvXB0o4XFptRUc"
+        },
+        {
+          "url": "https://www.astronomy.com/observing/the-sky-today-thursday-november-26-2026/",
+          "title": "The Sky Today on Thursday, November 26: Thanksgiving turkey in the sky",
+          "publisher": "Astronomy Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmo__Mo_7AO4RcklP-dARsd9ETL7_jSb4Mbqk9u2_eTpEa2M8bq1XB6z9jHiI"
+        },
+        {
+          "url": "https://www.bakersfield.com/entertainment/nick-strobel-lots-to-see-in-the-night-sky/article_703380d8-5789-4b5b-bb78-ef164e6f31d3.html",
+          "title": "NICK STROBEL: Lots to see in the night sky",
+          "publisher": "The Bakersfield Californian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1zg7q3wq-keC9BT_wul6hULimbLGfXtj6H9FuB4ncRuwPa11XkUKDPTQXQQ4"
+        }
+      ]
+    },
+    {
+      "query": "bulls game",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T03:00:00Z",
+      "related_news_urls": [
+        "https://www.chicagotribune.com/2026/11/28/chicago-bulls-nba-cup-consolation-games/",
+        "https://sports.yahoo.com/nba/articles/two-chicago-bulls-games-scheduled-172504706.html",
+        "https://www.bleachernation.com/bulls/2026/11/28/bulls-caleb-lonzo/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-2hld353phWwCaH44-kGYIvRv828jVfi9jRX2Af81o8FEqpp9Kb0cWyKr1c",
+      "image_credit": "Chicago Tribune",
+      "news": [
+        {
+          "url": "https://www.chicagotribune.com/2026/11/28/chicago-bulls-nba-cup-consolation-games/",
+          "title": "Chicago Bulls set for 2 NBA Cup consolation games after failing to advance for 4th consecutive year",
+          "publisher": "Chicago Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-2hld353phWwCaH44-kGYIvRv828jVfi9jRX2Af81o8FEqpp9Kb0cWyKr1c"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/two-chicago-bulls-games-scheduled-172504706.html",
+          "title": "Two Chicago Bulls Games Scheduled Following NBA Cup Elimination",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREpTZ5LJkrAejrXMvBM1JxKoFI4Gh_p16UiHbM_gUVSrz8QMvuJN68849DXEo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXrZjlj5gcY726DzdJ9i_ew1NUgullomF8cKMX-XlErruZB3qh6MVqbIXgdys"
+        },
+        {
+          "url": "https://www.bleachernation.com/bulls/2026/11/28/bulls-caleb-lonzo/",
+          "title": "Bulls Bullets: New Games Scheduled, Caleb, Lonzo",
+          "publisher": "Bleacher Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVqDykB5AlSBpLjh0UEVFuUYwHBLbOMa1aKMorXnnObUEGo8r8KQvkFdxsnQo"
         }
       ]
     },
     {
-      "query": "the rookie north",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T02:40:00Z",
-      "related_news_urls": [
-        "https://dailyhive.com/vancouver/the-rookie-north-filming-vancouver",
-        "https://screenrant.com/the-rookie-north-season-1-production-wrap-best-news/",
-        "https://www.flicks.com.au/trailer/the-rookie-north-season-1/50567/tv/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIFTxgLnqDGQXyp6vNSzeRaqkRNxfSv8BPH-5ZVqib-o_d248yqJBWRlg8p1o",
-      "image_credit": "Daily Hive",
-      "news": [
-        {
-          "url": "https://dailyhive.com/vancouver/the-rookie-north-filming-vancouver",
-          "title": "Hit TV show spinoff spotted filming in downtown Vancouver",
-          "publisher": "Daily Hive",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIFTxgLnqDGQXyp6vNSzeRaqkRNxfSv8BPH-5ZVqib-o_d248yqJBWRlg8p1o"
-        },
-        {
-          "url": "https://screenrant.com/the-rookie-north-season-1-production-wrap-best-news/",
-          "title": "The Rookie's Expansion Series Officially Caps Off 2026 With The Best News",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHO7Zsz4ck5f1lDFVl9PwDY4qGq1XJAhss0YykEvgs0ehK_cxCkXl9WUbp7JM"
-        },
-        {
-          "url": "https://www.flicks.com.au/trailer/the-rookie-north-season-1/50567/tv/",
-          "title": "The Rookie: North - Season 1 - Promo",
-          "publisher": "Flicks.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPDBpoEG6IwANKEdoH6ybp6QDEmPDKr7EpZ6-vkmz1OgPEh3kxmErkOTyITr4"
-        }
-      ]
-    },
-    {
-      "query": "946 wwe",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T02:40:00Z",
-      "related_news_urls": [
-        "https://athlonsports.com/wrestling/will-naomi-return-wwe-survivor-series-help-bloodline-946",
-        "https://bleacherreport.com/articles/25535848-jacob-fatu-becky-lynch-and-most-likely-heel-and-face-turns-wwe-survivor-series-wargames-2026",
-        "https://www.wwe.com/videos/the-946-vow-to-take-everything-from-the-bloodline-raw-highlights-nov-23-2026"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt0oYGus-ps7U6_bR9XzX-1jiXFUt2FTaWKZYPIuHNdk-l7J0gV4ifeiz0Ecc",
-      "image_credit": "Athlon Sports",
-      "news": [
-        {
-          "url": "https://athlonsports.com/wrestling/will-naomi-return-wwe-survivor-series-help-bloodline-946",
-          "title": "Will Naomi Return at WWE Survivor Series to Help The Bloodline Against 946?",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt0oYGus-ps7U6_bR9XzX-1jiXFUt2FTaWKZYPIuHNdk-l7J0gV4ifeiz0Ecc"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25535848-jacob-fatu-becky-lynch-and-most-likely-heel-and-face-turns-wwe-survivor-series-wargames-2026",
-          "title": "Jacob Fatu, Becky Lynch and Most Likely Heel and Face Turns at WWE Survivor Series: WarGames 2026",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKLJEHrMe7fB_b_d458tqJsTGQBuCvXcn20dExS0T1oOg1sz_efUPGaLMuxv4"
-        },
-        {
-          "url": "https://www.wwe.com/videos/the-946-vow-to-take-everything-from-the-bloodline-raw-highlights-nov-23-2026",
-          "title": "The 946 vow to take everything from The Bloodline: Raw highlights, Nov. 23, 2026",
-          "publisher": "WWE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS9__LZRR3SaldRIPbAvcZfsVc4yCRy_PIfEi2E25bDJQ48d8Da2KfYybD7Ys"
-        }
-      ]
-    },
-    {
-      "query": "jey uso",
+      "query": "atlético la paz - morelia",
       "approx_searches": "500+",
-      "published_at": "2026-11-29T02:30:00Z",
+      "published_at": "2026-11-29T03:00:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/articles/watch-jey-uso-jaida-parker-023827335.html",
-        "https://athlonsports.com/wrestling/are-jey-uso-jaida-parker-dating-heres-everything-you-need-to-know",
-        "https://www.aol.com/articles/jey-uso-defends-privacy-video-184417000.html"
+        "https://www.mediotiempo.com/futbol/liga-de-expansion-mx/atletico-la-paz-vs-atletico-morelia-a-que-hora-donde-ver-final-vuelta-hoy-liga-expansion-mx-2026",
+        "https://www.debate.com.mx/opinion/la-paz-va-por-la-gran-super-hazana-20261128-0158.html",
+        "https://michoacan.gob.mx/noticias/listo-el-estadio-morelos-para-el-jalo-con-los-canarios-bedolla/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3HbwxB4aY48RRaTOvkT3PP0kut9ccB2IsMVTaGFmtv4s_8GQxxHvXpLiyh9Q",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoUpXlDQfvcmy8_0BVgH2hLPfyG644vArWDTwHQ9rB-U26kMYNtFRNd1n2fZQ",
+      "image_credit": "Mediotiempo",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/articles/watch-jey-uso-jaida-parker-023827335.html",
-          "title": "WATCH: Jey Uso & Jaida Parker Spotted Kissing Before 946 vs. Bloodline at Survivor Series",
-          "publisher": "Yahoo",
+          "url": "https://www.mediotiempo.com/futbol/liga-de-expansion-mx/atletico-la-paz-vs-atletico-morelia-a-que-hora-donde-ver-final-vuelta-hoy-liga-expansion-mx-2026",
+          "title": "Atlético La Paz vs. Atlético Morelia. EN VIVO FINAL Vuelta de Liga Expansión MX HOY",
+          "publisher": "Mediotiempo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3HbwxB4aY48RRaTOvkT3PP0kut9ccB2IsMVTaGFmtv4s_8GQxxHvXpLiyh9Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoUpXlDQfvcmy8_0BVgH2hLPfyG644vArWDTwHQ9rB-U26kMYNtFRNd1n2fZQ"
         },
         {
-          "url": "https://athlonsports.com/wrestling/are-jey-uso-jaida-parker-dating-heres-everything-you-need-to-know",
-          "title": "Are Jey Uso & Jaida Parker Dating Each Other? Here's Everything You Need to Know Behind the Scenes",
-          "publisher": "Athlon Sports",
+          "url": "https://www.debate.com.mx/opinion/la-paz-va-por-la-gran-super-hazana-20261128-0158.html",
+          "title": "La Paz va por la gran super hazaña",
+          "publisher": "Debate",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgSYy6Ww5-B7BFzSKxt18KStOpiIq3Lr99jxGnOxI9Q_bTM3UYiFfdHD5rO0g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG9gPrD_LByiwyUMCUJKbLMggnYVKkD3PX0HWfohCBSDMrpJY1FY1S4KFRSLA"
         },
         {
-          "url": "https://www.aol.com/articles/jey-uso-defends-privacy-video-184417000.html",
-          "title": "Jey Uso Defends Privacy After Video of Him Kissing Jaida Parker Surfaces Online",
-          "publisher": "AOL.com",
+          "url": "https://michoacan.gob.mx/noticias/listo-el-estadio-morelos-para-el-jalo-con-los-canarios-bedolla/",
+          "title": "¡Listo el Estadio Morelos para el Jalo con los Canarios!: Bedolla",
+          "publisher": "Gobierno del Estado de Michoacán",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYPq7mEGfFtcOQ5GXI0GvUONZ5qbebrntDzGGFPolDd5zWHMWKb_uJVSGp0Vg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiFe6HUVvdLhMo1F-yxolqmkWBMAk-rTS0S8adb1zX4HAdDtyEXYreqSVkVTU"
         }
       ]
     },
     {
-      "query": "hunting wives season 3",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T02:30:00Z",
+      "query": "reed sheppard",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T03:00:00Z",
       "related_news_urls": [
-        "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-ending-explained",
-        "https://www.latimes.com/entertainment-arts/tv/story/2026-11-27/the-hunting-wives-season-2-malin-akerman-brittany-snow",
-        "https://time.com/article/2026/11/26/what-makes-the-hunting-wives-addictive-tv/"
+        "https://sports.yahoo.com/nba/articles/rockets-coach-sends-clear-message-163906698.html",
+        "https://www.espn.com/video/clip/_/id/50579075/reed-sheppard-elevates-big-block",
+        "https://roundtable.io/sports/nba/rockets/players/has-reed-sheppard-done-enough-to-earn-a-major-role-in-the-rockets-future-plans"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnLQa_fR8Bc-R9WC9mbNEDfX_c_xGd7XMyrr8ZX3DUzngn0ox52WN08HuB5Ao",
-      "image_credit": "Netflix",
-      "news": [
-        {
-          "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-ending-explained",
-          "title": "The Hunting Wives Season 2 Ending Explained: What Happens to Sophie and Margo?",
-          "publisher": "Netflix",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnLQa_fR8Bc-R9WC9mbNEDfX_c_xGd7XMyrr8ZX3DUzngn0ox52WN08HuB5Ao"
-        },
-        {
-          "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-11-27/the-hunting-wives-season-2-malin-akerman-brittany-snow",
-          "title": "‘The Hunting Wives’ star-crossed lovers return for murder, mayhem and twists in Season 2",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvcQyuoo11VGrmSMMAN_gh_2kJb88IGCm8dKw_jhxbu1LS63ga3b3bbMMxQG4"
-        },
-        {
-          "url": "https://time.com/article/2026/11/26/what-makes-the-hunting-wives-addictive-tv/",
-          "title": "What 'The Hunting Wives' Understands About How to Make Addictive TV",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROn-UPREFc7liPxwsw5NIzofPgVaQh08WrvZz--1ZnBINuWhdffZgxcSqCaPM"
-        }
-      ]
-    },
-    {
-      "query": "kevin durant",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-29T02:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/breaking-news/article/aaron-rodgers-clears-waivers-officially-a-free-agent-following-wednesdays-release-from-steelers-214545644.html",
-        "https://www.cbssports.com/nfl/news/aaron-rodgers-nfl-career-may-be-over-bitter-ending-steelers-tarnished-legacy/",
-        "https://arizonasports.com/nfl/arizona-cardinals/cardinals-mailbag-lets-have-the-aaron-rodgers-conversation"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROeTJMLKVVc4yfWDsHWypTM61eXdxyj7uYbpp8nOXhh4L_DINDuZ-7ygxlpz0",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6AWTqnV7ytEyxmB9bOYQw7tgbxvNJd-9gQ3iIkqFaX3gQYlAmTrbWXezCKRs",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/aaron-rodgers-clears-waivers-officially-a-free-agent-following-wednesdays-release-from-steelers-214545644.html",
-          "title": "Aaron Rodgers clears waivers, officially a free agent following Wednesday's release from Steelers",
+          "url": "https://sports.yahoo.com/nba/articles/rockets-coach-sends-clear-message-163906698.html",
+          "title": "Rockets Coach Sends Clear Message About Reed Sheppard's Role",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROeTJMLKVVc4yfWDsHWypTM61eXdxyj7uYbpp8nOXhh4L_DINDuZ-7ygxlpz0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6AWTqnV7ytEyxmB9bOYQw7tgbxvNJd-9gQ3iIkqFaX3gQYlAmTrbWXezCKRs"
         },
         {
-          "url": "https://www.cbssports.com/nfl/news/aaron-rodgers-nfl-career-may-be-over-bitter-ending-steelers-tarnished-legacy/",
-          "title": "Aaron Rodgers' NFL career may be over: Has bitter ending with Steelers tarnished QB's legacy?",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_3gzwG_vdXvmQke0fW-S2-3R3iRU7cMVnPPlB2HhyEU5E_LyTHZf0Mimk4bA"
-        },
-        {
-          "url": "https://arizonasports.com/nfl/arizona-cardinals/cardinals-mailbag-lets-have-the-aaron-rodgers-conversation",
-          "title": "Cardinals mailbag: Let’s have the Aaron Rodgers conversation",
-          "publisher": "Arizona Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQogdpZJa-AJQpdkVv8ZmlQ0K0PTA6dNXf96zhdQE8j8AWZKgQUWjCXrRFxMZo"
-        }
-      ]
-    },
-    {
-      "query": "laura rutledge",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T02:20:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/college-football/news/college-football-power-ratings-georgia-pulling-away/",
-        "https://dawgpost.com/s/8595/georgias-offensive-improvement-has-been-drastic-this-season---inside-the-numbers",
-        "https://www.newsbreak.com/essentially-sports-363861119/5026907740788-fans-push-back-as-laura-rutledge-makes-her-clear-no-1-choice-in-college-football-ahead-of-rivalry-week"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDKwyYpaiX5Zzf8Iht5coZNG_bIQN6JjE1DeefPikGxGTIi1VuuPjV__Lv-Rg",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/college-football/news/college-football-power-ratings-georgia-pulling-away/",
-          "title": "Tom Fornelli's College Football Power Ratings: Georgia leaving everyone else behind",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDKwyYpaiX5Zzf8Iht5coZNG_bIQN6JjE1DeefPikGxGTIi1VuuPjV__Lv-Rg"
-        },
-        {
-          "url": "https://dawgpost.com/s/8595/georgias-offensive-improvement-has-been-drastic-this-season---inside-the-numbers",
-          "title": "Georgia's Offensive Improvement has Been Drastic This Season - Inside the Numbers",
-          "publisher": "Dawg Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQR23ky4SrJfMAwA9BJDy37Y2epHFui2dwcAAItgu_XBf5NQo6wUIm0R4wTTvM"
-        },
-        {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5026907740788-fans-push-back-as-laura-rutledge-makes-her-clear-no-1-choice-in-college-football-ahead-of-rivalry-week",
-          "title": "Fans Push Back as Laura Rutledge Makes Her ‘Clear No. 1’ Choice in College Football Ahead of Rivalry Week",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRagZw6vuI_-fwsPOqRpi1SYLZyD7cagVAedNmJCP5sEJ458XrSGEqKskpZDBM"
-        }
-      ]
-    },
-    {
-      "query": "myles turner",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T02:20:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/myles-turner-knee-will-not-return-saturday",
-        "https://www.cbssports.com/fantasy/basketball/news/bucks-kyle-kuzma-cleared-from-injury-report/",
-        "https://www.rotoballer.com/player-news/myles-turner-ruled-out-against-portland-on-thursday/1998482"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-KwG03sKXXZ3yLPyHCwHn8CLGg0xEkxuMihxiuZAHKVQCJKisFoKRyZEPPxk",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/myles-turner-knee-will-not-return-saturday",
-          "title": "Myles Turner (knee) will not return Saturday",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-KwG03sKXXZ3yLPyHCwHn8CLGg0xEkxuMihxiuZAHKVQCJKisFoKRyZEPPxk"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/bucks-kyle-kuzma-cleared-from-injury-report/",
-          "title": "Bucks' Kyle Kuzma: Cleared from injury report",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
-        },
-        {
-          "url": "https://www.rotoballer.com/player-news/myles-turner-ruled-out-against-portland-on-thursday/1998482",
-          "title": "Myles Turner Ruled Out Against Portland on Thursday - NBA News | Fantasy Basketball",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY6YKA15amBEJEZDanAheza-5bRs50Z3r2lXZ5jta58Nafq5fEPu8LA55tC70"
-        }
-      ]
-    },
-    {
-      "query": "oilers vs kraken",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T02:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
-        "https://www.espn.com/nhl/recap/_/gameId/401892809",
-        "https://www.nytimes.com/athletic/7818244/2026/11/28/oilers-mcdavid-draisatl-jarry-kraken/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv4zbe4TR1V_T_oZzpeblDJVz3ytgiQcu6WCr4k0BE8zQyamnRIQtSg_ZYYcI",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/news/seattle-kraken-edmonton-oilers-game-recap-november-27-2026",
-          "title": "Kakko scores two in third, Kraken rally to hand Oilers fifth straight loss",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv4zbe4TR1V_T_oZzpeblDJVz3ytgiQcu6WCr4k0BE8zQyamnRIQtSg_ZYYcI"
-        },
-        {
-          "url": "https://www.espn.com/nhl/recap/_/gameId/401892809",
-          "title": "Kraken 4-2 Oilers (Nov 27, 2026) Game Recap",
+          "url": "https://www.espn.com/video/clip/_/id/50579075/reed-sheppard-elevates-big-block",
+          "title": "Reed Sheppard elevates for the big-time block",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTzkQu6rGDESiJxNnpiBRenRUXLRvnFiUkon_xnBsqLHn7fo_5Jv4vFG_ipRM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1tp6UY0WYTB6MpdExaZtCTOp-ej5gTFiBKBxpPItmkoKMiVDjrK8_RwXaxCI"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7818244/2026/11/28/oilers-mcdavid-draisatl-jarry-kraken/",
-          "title": "Oilers are out of excuses after late collapse vs. Kraken: ‘It was terrible’",
-          "publisher": "The New York Times",
+          "url": "https://roundtable.io/sports/nba/rockets/players/has-reed-sheppard-done-enough-to-earn-a-major-role-in-the-rockets-future-plans",
+          "title": "Has Reed Sheppard Done Enough to Earn a Major Role in the Rockets' Future Plans?",
+          "publisher": "roundtable.io",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCJF9mq_PzkrGET76oCPPEON9MmUHR440_A_gP_6SN0DAJ_5zI91cxXsGmHCc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNekj2YoAUSI7bL3qo0beWBOwF-8N7mYK2-8YR8R-YdH5w3-UePi6bji4zw54"
         }
       ]
     }
