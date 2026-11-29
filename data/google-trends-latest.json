@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T18:31:16.913226Z",
+  "checked_at": "2026-11-29T19:01:07.245979Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "vikings game",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-29T18:10:00Z",
+      "query": "bijan robinson",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T18:40:00Z",
       "related_news_urls": [
-        "https://bringmethenews.com/minnesota-sports/vikings-have-a-clear-path-to-nfc-north-crown-after-bears-stun-lions",
-        "https://www.vikings.com/news/nfl-power-rankings-fall-slightly-top-10-through-10-games",
-        "https://www.twincities.com/2026/11/26/where-do-vikings-stand-in-hotly-contested-nfc-north/"
+        "https://heavy.com/sports/nfl/atlanta-falcons/falcons-bijan-robinson-decision-revealed-my-cause-my-cleats/",
+        "https://www.vikings.com/news/how-to-watch-listen-to-stream-falcons-week-12",
+        "https://sports.yahoo.com/nfl/articles/kirk-cousins-td-t-j-182759431.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmZytYZVeeQTpB84mpZXNYRMSTzhgVMadKyf2vsQxTiGUQgEClvRn0rVdPn4Y",
-      "image_credit": "Bring Me The News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROe4Gsn3-kjL9tw2fOo_cvgEwG1AvWVr8wRAEWaIG-Y8F7US6JZTyc4WAF028",
+      "image_credit": "Heavy.com",
       "news": [
         {
-          "url": "https://bringmethenews.com/minnesota-sports/vikings-have-a-clear-path-to-nfc-north-crown-after-bears-stun-lions",
-          "title": "Vikings have a clear path to NFC North crown after Bears stun Lions",
-          "publisher": "Bring Me The News",
+          "url": "https://heavy.com/sports/nfl/atlanta-falcons/falcons-bijan-robinson-decision-revealed-my-cause-my-cleats/",
+          "title": "Falcons’ Bijan Robinson Decision Revealed for ‘My Cause, My Cleats’",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmZytYZVeeQTpB84mpZXNYRMSTzhgVMadKyf2vsQxTiGUQgEClvRn0rVdPn4Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROe4Gsn3-kjL9tw2fOo_cvgEwG1AvWVr8wRAEWaIG-Y8F7US6JZTyc4WAF028"
         },
         {
-          "url": "https://www.vikings.com/news/nfl-power-rankings-fall-slightly-top-10-through-10-games",
-          "title": "NFL Power Rankings: Vikings Fall Slightly Down But Still in Top 10 Through 10 Games",
+          "url": "https://www.vikings.com/news/how-to-watch-listen-to-stream-falcons-week-12",
+          "title": "How to Watch, Listen to & Stream Vikings Against Falcons in 2026 Week 12 Game",
           "publisher": "Vikings.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0raE_gEw_J4SQ9Vs6JlvXua2hrwL16nCDxt4azm2RFiBnrx7TMWWRkShflig"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd3sRPU_fZTUl8lfp3Zid6sB6iIrF-lRGBWTLCPzongphwh_NPL-aKqGChTsU"
         },
         {
-          "url": "https://www.twincities.com/2026/11/26/where-do-vikings-stand-in-hotly-contested-nfc-north/",
-          "title": "Where do Vikings stand in hotly contested NFC North?",
-          "publisher": "Pioneer Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThdC2rtPBdJQgqLTbrEX6gBrwsSvr8OFuvs9XQK_7ycd0wWUOYSmwIF4r3KGM"
-        }
-      ]
-    },
-    {
-      "query": "wild vs blackhawks",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T18:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nhl/story/_/id/50627324/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-        "https://www.nhl.com/wild/news/game-preview-wild-at-blackhawks-112926",
-        "https://sports.yahoo.com/nhl/articles/blackhawks-vs-wild-kaiser-returns-153332679.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5vQkfzIkRmL9mI0zu3-0qipaaZ_iB9Tn2CzbWBsCx_VTGQuzU1mAbEXYMSHY",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nhl/story/_/id/50627324/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-          "title": "NHL Tonight: What to watch in Wild-Blackhawks, Canucks-Bruins",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5vQkfzIkRmL9mI0zu3-0qipaaZ_iB9Tn2CzbWBsCx_VTGQuzU1mAbEXYMSHY"
-        },
-        {
-          "url": "https://www.nhl.com/wild/news/game-preview-wild-at-blackhawks-112926",
-          "title": "Game Preview: Wild at Blackhawks",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS34u8hJTTJX3KMr4UsJsqyb4xcykc2J1RFANzqAue4nW2fG6N81383WVO3-mA"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/blackhawks-vs-wild-kaiser-returns-153332679.html",
-          "title": "Blackhawks vs. Wild: Kaiser Returns, Preview, Lineups, & Watch Game 27",
+          "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-td-t-j-182759431.html",
+          "title": "Kirk Cousins TD to T.J. Hockenson gives Vikings 14-0 lead",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfx01qFzRiCtbMAljVAH-4XVWPxwFC_UvJ8rCLJYK450odWvS9s_aRjDSwwdo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYA4MpF1VlWFIjAydDtOP1kPzeeNhnxbMnneDo9bvuVkHbF1dzu8NFCzDKXfA"
         }
       ]
     },
     {
-      "query": "donnarumma",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T18:10:00Z",
-      "related_news_urls": [
-        "https://www.tribalfootball.com/article/soccer-premier-league-donnarumma-linked-with-manchester-city-exit-as-maresca-plots-goalkeeping-overhaul-be2f4564-37c8-4e49-a4f6-5c609e60a2be",
-        "https://the72.co.uk/2026/11/27/qpr-man-city-goalkeeper-update-pierce-charles-future/",
-        "https://sports.yahoo.com/soccer/articles/juventus-could-chance-sign-champions-134800333.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlcveuJG5DJPlBjjd4mKKUcMRxsT1WndRm467v_0sGhge9pTdUqIMdf1y2aQA",
-      "image_credit": "TribalFootball",
-      "news": [
-        {
-          "url": "https://www.tribalfootball.com/article/soccer-premier-league-donnarumma-linked-with-manchester-city-exit-as-maresca-plots-goalkeeping-overhaul-be2f4564-37c8-4e49-a4f6-5c609e60a2be",
-          "title": "Donnarumma linked with Manchester City exit as Maresca plots goalkeeping overhaul",
-          "publisher": "TribalFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlcveuJG5DJPlBjjd4mKKUcMRxsT1WndRm467v_0sGhge9pTdUqIMdf1y2aQA"
-        },
-        {
-          "url": "https://the72.co.uk/2026/11/27/qpr-man-city-goalkeeper-update-pierce-charles-future/",
-          "title": "Update emerges on future of Manchester City’s goalkeepers – it could impact QPR and Pierce Charles",
-          "publisher": "The72",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBywfJQ9_B4u3q0J8xdwzJcJZQrMJbthJENo8-mAMCsuorA9T837sEn9zzrUg"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/juventus-could-chance-sign-champions-134800333.html",
-          "title": "Juventus could get a chance to sign Champions League winner",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdXN8xWCzSlsOEfsJHzPchgdzPaqQMOIV-xrB-Tx82Wu1bPPtsC6958FAZiRI"
-        }
-      ]
-    },
-    {
-      "query": "coritiba vs flamengo",
+      "query": "giants score",
       "approx_searches": "1000+",
-      "published_at": "2026-11-29T18:10:00Z",
+      "published_at": "2026-11-29T18:40:00Z",
       "related_news_urls": [
-        "https://ge.globo.com/pr/futebol/brasileirao-serie-a/noticia/2026/11/29/coritiba-x-flamengo-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
-        "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/11/29/flamengo-enfrenta-o-coritiba-antes-do-jogo-da-festa-no-maracana.htm",
-        "https://www.terra.com.br/esportes/flamengo/leonardo-jardim-pode-superar-recorde-de-jorge-jesus-como-visitante-no-flamengo,78d6c6e6ac198bb8f11c05458b275cc22elpjzts.html"
+        "https://www.nfl.com/news/contenders-or-pretenders-judging-the-division-leading-bengals-giants-jaguars-and-panthers",
+        "https://www.cbssports.com/nfl/news/ranking-nfl-division-races-first-worst-nfc-north-nfc-south-entertaining/",
+        "https://www.tahlequahdailypress.com/sports/column-jakes-takes-looking-at-pretenders-contenders-with-fringe-playoff-teams/article_e8fb031e-e7ee-4c7c-a002-0ddbd9c5d3c3.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCmpG39s1YDzBOMefGq0LMVHfrS8isrfljJJcBLmqmp5iSUXtb7_3LzIIBRm0",
-      "image_credit": "ge",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpMyM0h3prgv_SCBcMmEcZhEZmoVSqfWhAQhdASWajZkPGnrKwx0DhReYl96Q",
+      "image_credit": "NFL.com",
       "news": [
         {
-          "url": "https://ge.globo.com/pr/futebol/brasileirao-serie-a/noticia/2026/11/29/coritiba-x-flamengo-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
-          "title": "Coritiba x Flamengo: onde assistir ao vivo, horário e escalações",
-          "publisher": "ge",
+          "url": "https://www.nfl.com/news/contenders-or-pretenders-judging-the-division-leading-bengals-giants-jaguars-and-panthers",
+          "title": "Contenders or pretenders? Judging the division-leading Bengals, Giants, Jaguars and Panthers",
+          "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCmpG39s1YDzBOMefGq0LMVHfrS8isrfljJJcBLmqmp5iSUXtb7_3LzIIBRm0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpMyM0h3prgv_SCBcMmEcZhEZmoVSqfWhAQhdASWajZkPGnrKwx0DhReYl96Q"
         },
         {
-          "url": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/11/29/flamengo-enfrenta-o-coritiba-antes-do-jogo-da-festa-no-maracana.htm",
-          "title": "Flamengo enfrenta o Coritiba antes do 'jogo da festa' no Maracanã",
-          "publisher": "UOL",
+          "url": "https://www.cbssports.com/nfl/news/ranking-nfl-division-races-first-worst-nfc-north-nfc-south-entertaining/",
+          "title": "Ranking NFL division races from first to worst: NFC North, NFC South entertaining for very different reasons",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlnzjVkE_0OpoHcxoKFOeZtaw1pPdlp6PgjYX0v0wqoXDCNHr74MO5Fh5-F_g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-AjgzgeBj4eZfRr9e8XJlYdemleRH8WcqoSuhpbWsrhC-Amt0cKgROg3xfII"
         },
         {
-          "url": "https://www.terra.com.br/esportes/flamengo/leonardo-jardim-pode-superar-recorde-de-jorge-jesus-como-visitante-no-flamengo,78d6c6e6ac198bb8f11c05458b275cc22elpjzts.html",
-          "title": "Leonardo Jardim pode superar recorde de Jorge Jesus como visitante no Flamengo",
-          "publisher": "Terra",
+          "url": "https://www.tahlequahdailypress.com/sports/column-jakes-takes-looking-at-pretenders-contenders-with-fringe-playoff-teams/article_e8fb031e-e7ee-4c7c-a002-0ddbd9c5d3c3.html",
+          "title": "COLUMN: Jake's takes: Looking at pretenders, contenders with fringe playoff teams",
+          "publisher": "Tahlequah Daily Press",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs6MWfrtUrmQWlmHGodzfWcJUV1vfjFMhGcKGbj7N8cBptqOsL7Hys6CnCo0U"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPPjMIKRW-vRasKacgJKt3_qlso4OjluRbiE3IupbRmqir_YfguEX0AFEliMA"
         }
       ]
     },
     {
-      "query": "malachi fields",
+      "query": "iowa state vs usc",
       "approx_searches": "500+",
-      "published_at": "2026-11-29T18:10:00Z",
+      "published_at": "2026-11-29T18:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/giants-j-j-mccarthy-heaps-135518515.html",
-        "https://giantswire.usatoday.com/story/sports/nfl/giants/2026/11/27/giants-jj-mccarthy-heaps-praise-cam-skattebo-malachi-fields/92976913007/",
-        "https://www.49ers.com/news/49ers-make-a-series-of-moves-ahead-of-seavssf"
+        "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-womens/2026/11/29/how-to-watch-iowa-state-womens-basketball-vs-usc-today/92944624007/",
+        "https://cyclones.com/news/2026/11/28/womens-basketball-primer-iowa-state-vs-no-4-usc",
+        "https://sportssd.iheart.com/content/2026-11-29-iowa-state-vs-usc-tv-stream-nov-29/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEfRcoXhW7UnMy-BH-nm2tLvCjxFTTSxtBINf9RS-e6JyoMXJEqN0w4BbmWPw",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeKML0UOgK64sG1q1HLqdRzv54SXu3rKwVTS5DdfcqrlOto2b1EUalReLeZiY",
+      "image_credit": "The Des Moines Register",
+      "news": [
+        {
+          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-womens/2026/11/29/how-to-watch-iowa-state-womens-basketball-vs-usc-today/92944624007/",
+          "title": "How to watch Iowa State women's basketball vs. USC on Sunday",
+          "publisher": "The Des Moines Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeKML0UOgK64sG1q1HLqdRzv54SXu3rKwVTS5DdfcqrlOto2b1EUalReLeZiY"
+        },
+        {
+          "url": "https://cyclones.com/news/2026/11/28/womens-basketball-primer-iowa-state-vs-no-4-usc",
+          "title": "PRIMER: Iowa State vs. No. 4 USC",
+          "publisher": "Iowa State Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk-x9VRCmMnX5UWzazvhjj4WoY1eWo4JQwFHkvF7oXrVngR-FB0eI7o_A0SXA"
+        },
+        {
+          "url": "https://sportssd.iheart.com/content/2026-11-29-iowa-state-vs-usc-tv-stream-nov-29/",
+          "title": "Iowa State vs. USC TV & Stream – Nov. 29",
+          "publisher": "San Diego Sports 760",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWntVoduocsfdbIw5_j8NCCcbDY2IJ4Y7a41n3r4HsrMBkIUci-UsVESITfqA"
+        }
+      ]
+    },
+    {
+      "query": "kellen moore",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T18:40:00Z",
+      "related_news_urls": [
+        "https://neworleans.football/article/how-many-more-sundays-like-this-do-the-saints-need-to-see",
+        "https://www.nola.com/sports/saints/new-orleans-saints-interceptions-fumbles-save-2026-season/article_0b644521-4eba-4157-a6f7-14637fa3edcf.html",
+        "https://www.audacy.com/wwl/local-sports/saints/kellen-moore-wwl-bears"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcYgUjj9JNONLhbrlSzJ_bAdRz83DP4H9zTHYuFMcR-DM9gzn9KGpWD7WWynM",
+      "image_credit": "NewOrleans.Football",
+      "news": [
+        {
+          "url": "https://neworleans.football/article/how-many-more-sundays-like-this-do-the-saints-need-to-see",
+          "title": "How many more Sundays like this do the Saints need to see?",
+          "publisher": "NewOrleans.Football",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcYgUjj9JNONLhbrlSzJ_bAdRz83DP4H9zTHYuFMcR-DM9gzn9KGpWD7WWynM"
+        },
+        {
+          "url": "https://www.nola.com/sports/saints/new-orleans-saints-interceptions-fumbles-save-2026-season/article_0b644521-4eba-4157-a6f7-14637fa3edcf.html",
+          "title": "Saints finally snapped their takeaway drought. They’ll need to keep it up to turn things around.",
+          "publisher": "NOLA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQds5hYvZ_CqPrb1szO8Qn8zOHRz0hiiOTFVfUJmX1_5d0xsOOhvlDRMg-kPGM"
+        },
+        {
+          "url": "https://www.audacy.com/wwl/local-sports/saints/kellen-moore-wwl-bears",
+          "title": "Kellen Moore on WWL: Saints can't keep digging early holes and expect to win",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3L7RiPv0I26j0xFn0FUymIHtdk_KUSyd78Gw4orZqr0cOZySVQHAxcN1gF9w"
+        }
+      ]
+    },
+    {
+      "query": "will anderson",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T18:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/anderson-jr-poses-major-test-193533666.html",
+        "https://ebonybird.com/baltimore-ravens-offensive-line-faces-an-impossible-will-anderson-jr-challenge-in-week-12",
+        "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/11/28/ravens-texans-will-anderson-jr-pass-rush-vega-ioane/92983099007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJWrH9-hXh2vmEpOOyu40ofPA0W3CBM6P8y6IDCRUjaa9ZCxKY6vXxDm_rcg0",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/giants-j-j-mccarthy-heaps-135518515.html",
-          "title": "Giants' J.J. McCarthy heaps praise on Cam Skattebo, Malachi Fields",
+          "url": "https://sports.yahoo.com/nfl/articles/anderson-jr-poses-major-test-193533666.html",
+          "title": "Will Anderson Jr. poses major test for Ravens’ depleted offensive line",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEfRcoXhW7UnMy-BH-nm2tLvCjxFTTSxtBINf9RS-e6JyoMXJEqN0w4BbmWPw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJWrH9-hXh2vmEpOOyu40ofPA0W3CBM6P8y6IDCRUjaa9ZCxKY6vXxDm_rcg0"
         },
         {
-          "url": "https://giantswire.usatoday.com/story/sports/nfl/giants/2026/11/27/giants-jj-mccarthy-heaps-praise-cam-skattebo-malachi-fields/92976913007/",
-          "title": "Giants' J.J. McCarthy heaps praise on Cam Skattebo, Malachi Fields",
-          "publisher": "Giants Wire",
+          "url": "https://ebonybird.com/baltimore-ravens-offensive-line-faces-an-impossible-will-anderson-jr-challenge-in-week-12",
+          "title": "Ravens' offensive line faces an impossible Will Anderson Jr. challenge in Week 12",
+          "publisher": "Ebony Bird",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiWtDIe1JwBrmnFfkQ6fISEucHvnwQje0dEDU5iHrrGOt4gGkjgZ1Byn4AzS8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjnG5OI8-AXFonNJ1ByNWuoGHpSJnBNAqxBETBmjIyNbtjsNWi3IT3v019Yts"
         },
         {
-          "url": "https://www.49ers.com/news/49ers-make-a-series-of-moves-ahead-of-seavssf",
-          "title": "49ers Make a Series of Moves Ahead of #SEAvsSF",
-          "publisher": "San Francisco 49ers",
+          "url": "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/11/28/ravens-texans-will-anderson-jr-pass-rush-vega-ioane/92983099007/",
+          "title": "Will Anderson Jr. poses major test for Ravens’ depleted offensive line",
+          "publisher": "Ravens Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKBowFEyp1ayefDglIKgRM-b0HdiEopbYoOfwb0emLRqnVmm03K9lHOuLZj1E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5CCCJAOFj4qN1LRbHLO_tyR1Px6cSsZSzR5QcWs_ymDHwYnwclHDsqrnGH4w"
         }
       ]
     },
     {
-      "query": "memphis vs dayton",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T18:10:00Z",
+      "query": "chris rodriguez jr.",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T18:30:00Z",
       "related_news_urls": [
-        "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/11/28/memphis-basketball-dayton-penny-hardaway-preview-prediction/92740879007/",
-        "https://dailymemphian.com/article/68971/memphis-tigers-basketball-dayton-preview",
-        "https://247sports.com/college/dayton/article/flyers-take-on-ranked-memphis-squad-293437289/"
+        "https://sports.yahoo.com/fantasy/articles/ollie-gordon-ii-start-sit-122500474.html",
+        "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-12-start-em-sit-em-chris-rodriguez-jr-vs-ollie-gordon-ii",
+        "https://www.fantasysp.com/start/nfl/879802/ollie-gordon-or-josh-cameron"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH7nqiPXxX-Ji9l-pLmR8O_sFE8WU-by8867G-4UbtdpAQWrGXDZSb1_GU2z4",
-      "image_credit": "The Commercial Appeal",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSetF3qdqf41tIyO6ZneSgq0tLTqSma3LB_8kDtq41leUt-9SnHxnLn_oAmyFs",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/11/28/memphis-basketball-dayton-penny-hardaway-preview-prediction/92740879007/",
-          "title": "Will Memphis basketball keep it rolling vs Dayton? Our prediction",
-          "publisher": "The Commercial Appeal",
+          "url": "https://sports.yahoo.com/fantasy/articles/ollie-gordon-ii-start-sit-122500474.html",
+          "title": "Ollie Gordon II Start or Sit Week 12: Fantasy Outlook vs. Jets",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH7nqiPXxX-Ji9l-pLmR8O_sFE8WU-by8867G-4UbtdpAQWrGXDZSb1_GU2z4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSetF3qdqf41tIyO6ZneSgq0tLTqSma3LB_8kDtq41leUt-9SnHxnLn_oAmyFs"
         },
         {
-          "url": "https://dailymemphian.com/article/68971/memphis-tigers-basketball-dayton-preview",
-          "title": "No. 24 Memphis vs. Dayton: What to know for Tigers’ third game in five days",
-          "publisher": "Daily Memphian",
+          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-12-start-em-sit-em-chris-rodriguez-jr-vs-ollie-gordon-ii",
+          "title": "Fantasy Football Week 12 Start ‘Em, Sit ‘Em: Chris Rodriguez Jr. vs. Ollie Gordon II",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwWoYkxHIdMPv1SRUbUex2dXtJVhZu_VICMtJdBQjr37ccod4BCr0yAftbf0o"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-fjQ3_Wckl5HRcB9Yn4t7gj_iLhf0Iwdyfkn5Zx0QVEblwCbEmdcoP1MDIe4"
         },
         {
-          "url": "https://247sports.com/college/dayton/article/flyers-take-on-ranked-memphis-squad-293437289/",
-          "title": "Flyers take on ranked Memphis squad",
-          "publisher": "247Sports",
+          "url": "https://www.fantasysp.com/start/nfl/879802/ollie-gordon-or-josh-cameron",
+          "title": "Ollie Gordon or Josh Cameron",
+          "publisher": "FantasySP",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn8w7rlqGFW_zTURgPTcrxdLD9jkY2uu3Xqigdjen5epmuemuJs4ySo_m-V_g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRiXjCcOHlEjPr9pMVYimnAXGDF5E7-9b7zS0-nLFlQd5MIlwwmxSP5sYzjJ0"
         }
       ]
     },
     {
-      "query": "blake fisher",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-29T18:10:00Z",
+      "query": "ameer abdullah",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T18:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation",
-        "https://www.nfl.com/news/texans-blake-fisher-inactive-ravens-altercation-video",
-        "https://www.cbssports.com/nfl/news/texans-blake-fisher-accused-of-assaulting-a-woman-in-viral-video/"
+        "https://sports.yahoo.com/nfl/articles/jaguars-rb-depth-chart-opening-141444932.html",
+        "https://www.fantasysp.com/start/nfl/879798/chris-rodriguez-or-jacoby-brissett",
+        "https://www.thefantasyfootballers.com/news/649293/chris-rodriguez-jr-handles-five-touches-in-defeat/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxvbBUYVmgcYqI8_kE-WhqYevphnsNKbYSv-_NiL3nlpdunIzt9s3FCRdVC_0",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAAeYX0xXpZJgozpkNg0I64UoIAz7xXIudUbX4y3Lp1U8E88cBCIXhedoAj10",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/jaguars-rb-depth-chart-opening-141444932.html",
+          "title": "Jaguars RB Depth Chart Has Opening After Bhayshul Tuten Injury",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAAeYX0xXpZJgozpkNg0I64UoIAz7xXIudUbX4y3Lp1U8E88cBCIXhedoAj10"
+        },
+        {
+          "url": "https://www.fantasysp.com/start/nfl/879798/chris-rodriguez-or-jacoby-brissett",
+          "title": "Chris Rodriguez or Jacoby Brissett",
+          "publisher": "FantasySP",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbkIXx46yYb1QNGQC-1aOzHEE31kMb47hy3W2EyoSewb05dKAHts7iR_oppzQ"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/649293/chris-rodriguez-jr-handles-five-touches-in-defeat/",
+          "title": "Chris Rodriguez Jr. Handles five touches in defeat",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjIKYN63eZa13A0lp-24lQ_nIasNLDq4XPmoik4YnbG0Osf8IyA8lOAEKWh6g"
+        }
+      ]
+    },
+    {
+      "query": "cam skattebo",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T18:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50612320/cam-skattebo-remains-giants-best-running-back",
+        "https://www.nj.com/giants/2026/11/fumble-prone-giants-star-strikes-defiant-tone-ill-be-here-for-a-long-time.html",
+        "https://gmenhq.com/new-york-giants-could-learn-what-they-were-missing-from-jonathan-taylor-himself"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs6o02QFmredx4Eh_584u5wMWcHIwBk1I0fEVYegRpUmaf3xNOHekcdSWcatI",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50634255/sources-texans-fisher-inactive-assault-accusation",
-          "title": "Sources: Texans' Fisher inactive due to assault accusation in video",
+          "url": "https://www.espn.com/nfl/story/_/id/50612320/cam-skattebo-remains-giants-best-running-back",
+          "title": "Cam Skattebo remains Giants' 'best back'",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxvbBUYVmgcYqI8_kE-WhqYevphnsNKbYSv-_NiL3nlpdunIzt9s3FCRdVC_0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs6o02QFmredx4Eh_584u5wMWcHIwBk1I0fEVYegRpUmaf3xNOHekcdSWcatI"
         },
         {
-          "url": "https://www.nfl.com/news/texans-blake-fisher-inactive-ravens-altercation-video",
-          "title": "Texans' Blake Fisher inactive vs. Ravens after video shows OT involved in altercation",
+          "url": "https://www.nj.com/giants/2026/11/fumble-prone-giants-star-strikes-defiant-tone-ill-be-here-for-a-long-time.html",
+          "title": "Fumble-prone Giants star strikes defiant tone: ‘I’ll be here for a long time’",
+          "publisher": "NJ.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh8VE-wIJG0IqU6q0HIh8QcjvVynyrR0j7bB4dMnNzLinnVQhuoCUppnAgmKY"
+        },
+        {
+          "url": "https://gmenhq.com/new-york-giants-could-learn-what-they-were-missing-from-jonathan-taylor-himself",
+          "title": "Giants could learn what they were missing from Jonathan Taylor himself",
+          "publisher": "GMEN HQ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3vLMpEbztLRvEf8AL3sR9vK7q4KrtQKVEE1No5GR1ahBZbT3KfxBSFHF6Tes"
+        }
+      ]
+    },
+    {
+      "query": "travis etienne",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T18:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/can-t-miss-play-travis-etienne-jr-off-to-the-races-for-46-yard-sideline-sprint-in-chicago",
+        "https://www.neworleanssaints.com/news/chicago-bears-vs-new-orleans-saints-2026-nfl-week-11-game-notes",
+        "https://www.rotoballer.com/player-news/travis-etienne-jr-still-searching-for-first-touchdown-in-black-and-gold/2006789"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwjNE5TEt9ymB0LWKBIBtXQnr1vwXqMld6iWs4zyVXdneUBc8IEHFvqlu3wT8",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/videos/can-t-miss-play-travis-etienne-jr-off-to-the-races-for-46-yard-sideline-sprint-in-chicago",
+          "title": "Can't-Miss Play: Travis Etienne Jr. off to the races for 46-yard sideline sprint in Chicago",
           "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqQs_GtCKrehyey8ZjPqV4I0lUmHvZ7hzlgSuK9SaaBaP0dZGtdNdBXOleEOw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwjNE5TEt9ymB0LWKBIBtXQnr1vwXqMld6iWs4zyVXdneUBc8IEHFvqlu3wT8"
         },
         {
-          "url": "https://www.cbssports.com/nfl/news/texans-blake-fisher-accused-of-assaulting-a-woman-in-viral-video/",
-          "title": "Texans' Blake Fisher accused of assaulting a woman in viral video, inactive for Week 12 game",
+          "url": "https://www.neworleanssaints.com/news/chicago-bears-vs-new-orleans-saints-2026-nfl-week-11-game-notes",
+          "title": "Game Notes: Chicago Bears vs. New Orleans Saints | 2026 NFL Week 11",
+          "publisher": "New Orleans Saints",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRWIYxxFelHgm-nHoHKzo2s5jlrtgi6o4RTJF6uqfOVfbn1x0LShy6oF3ybIk"
+        },
+        {
+          "url": "https://www.rotoballer.com/player-news/travis-etienne-jr-still-searching-for-first-touchdown-in-black-and-gold/2006789",
+          "title": "Travis Etienne Jr. Week 12 Outlook for Fantasy Football (2026)",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP4a3RV3S9fTdpEpoescQqqRbBvs-LAeHZb2fsygIaNo25wSfvAhrrwa9R2bI"
+        }
+      ]
+    },
+    {
+      "query": "jam miller",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T18:30:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/football/news/falcons-jam-miller-elevated-saturday/",
+        "https://heavy.com/sports/nfl/atlanta-falcons/who-jam-miller-why-falcons-rb-nickname-playing-time/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34LTh5Ksa6DFZxq5xdCqYZ_uPLWfFvJVVU7HvLvdGo0xRQnj6I_qAogiKhHg",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/falcons-jam-miller-elevated-saturday/",
+          "title": "Falcons' Jam Miller: Elevated Saturday",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7bCQ207YzgFjEAQwphM3gFp1fnT9tPdOT4r0KEUTawldL20hPsX5xCbIKPFc"
-        }
-      ]
-    },
-    {
-      "query": "vitória vs santos",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T18:10:00Z",
-      "related_news_urls": [
-        "https://ge.globo.com/ba/futebol/brasileirao-serie-a/noticia/2026/11/29/vitoria-x-santos-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
-        "https://www.instagram.com/p/DgVAFKFKpd3/",
-        "https://www.cartacapital.com.br/esporte/santos-visita-vitoria-no-barradao-em-busca-de-vaga-na-libertadores-2027/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREHqfEnV6xIWEep0wKNJ9kT-8KYh8by6YisA-OAu_fdKGoLWwBczG-B2hTWAk",
-      "image_credit": "ge",
-      "news": [
-        {
-          "url": "https://ge.globo.com/ba/futebol/brasileirao-serie-a/noticia/2026/11/29/vitoria-x-santos-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
-          "title": "Vitória x Santos: onde assistir ao vivo, horário e escalações",
-          "publisher": "ge",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREHqfEnV6xIWEep0wKNJ9kT-8KYh8by6YisA-OAu_fdKGoLWwBczG-B2hTWAk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34LTh5Ksa6DFZxq5xdCqYZ_uPLWfFvJVVU7HvLvdGo0xRQnj6I_qAogiKhHg"
         },
         {
-          "url": "https://www.instagram.com/p/DgVAFKFKpd3/",
-          "title": "O transporte público de Salvador contará com uma operação especial para atender os torcedores que vão até o Barradão assistir o Vitória jogar contra o Santos. De acordo com informa",
-          "publisher": "Instagram",
+          "url": "https://heavy.com/sports/nfl/atlanta-falcons/who-jam-miller-why-falcons-rb-nickname-playing-time/",
+          "title": "Who is Jam Miller? Why Falcons’ RB Has Nickname, Getting Playing Time",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLpuFF3qjr4S55buDGALeV8P7GumnpVB5Rmfxl12PpoTJOuBvm_R8G939VWTo"
-        },
-        {
-          "url": "https://www.cartacapital.com.br/esporte/santos-visita-vitoria-no-barradao-em-busca-de-vaga-na-libertadores-2027/",
-          "title": "Santos visita Vitória no Barradão em busca de vaga na Libertadores 2027",
-          "publisher": "CartaCapital",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZloWUc4SKxiAYE0XlFbf9N_8gafoRjc97nrxEyR7LZj9BtJymFrJRlxzs6pI"
-        }
-      ]
-    },
-    {
-      "query": "myles price",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-29T18:00:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-price-returns-opening-kickoff-for-99-yard-touchdown-vikings-lead-falcons-7-0",
-        "https://www.espn.com/fantasy/football/story/_/id/50572372/fantasy-playbook-projections-lineup-locks-week-12-shadow",
-        "https://sports.yahoo.com/video/fantasy-football-live---week-12-141941882.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn4qZVLraxmza1ufIETqbSudH0C-daZI78Uw55k1bkBsF88W--UPJEkq8RS3A",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-price-returns-opening-kickoff-for-99-yard-touchdown-vikings-lead-falcons-7-0",
-          "title": "Myles Price returns opening kickoff for 99-yard touchdown, Vikings lead Falcons 7-0",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn4qZVLraxmza1ufIETqbSudH0C-daZI78Uw55k1bkBsF88W--UPJEkq8RS3A"
-        },
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50572372/fantasy-playbook-projections-lineup-locks-week-12-shadow",
-          "title": "Fantasy playbook: Week 12 Shadow Reports, lineup locks and projected scores",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYSvgwjctYta2DXkoMp-pMRseaq9iad01i7bmvmVhYWNSjAOYoTA_XXOY7KV4"
-        },
-        {
-          "url": "https://sports.yahoo.com/video/fantasy-football-live---week-12-141941882.html",
-          "title": "Fantasy Football Live",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-t-fQVj-e1dxbLm4TOjZjozeGiwRkS4e07AEEUjcYcHybBbp9rP_CUgTM7gQ"
-        }
-      ]
-    },
-    {
-      "query": "andrei iosivas",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-29T18:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
-        "https://www.cbssports.com/fantasy/football/news/bengals-andrei-iosivas-back-in-action-sunday/",
-        "https://www.bengals.com/news/andrei-iosivas-activated-week-12-2026-roster-update"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSolWTKlwcQLyLnCHFzzVTIrNmO8rlq0Q00_oATaKvwjuxc4vQjhAaa4ISnXRs",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50626626/bengals-activate-wr-andrei-iosivas-ir-missing-8-games",
-          "title": "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSolWTKlwcQLyLnCHFzzVTIrNmO8rlq0Q00_oATaKvwjuxc4vQjhAaa4ISnXRs"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/bengals-andrei-iosivas-back-in-action-sunday/",
-          "title": "Bengals' Andrei Iosivas: Back in action Sunday",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhhs0qP0G8VT6yV3RpwonkDjuvSWB2pyJCumog1aNFlHZocECmzSCkBpAPGak"
-        },
-        {
-          "url": "https://www.bengals.com/news/andrei-iosivas-activated-week-12-2026-roster-update",
-          "title": "Bengals Activate WR Andrei Iosivas Ahead of Week 12 | BENGALS ROSTER UPDATE",
-          "publisher": "Cincinnati Bengals",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM93GncnGLfkJcdUsAdjCMLxf_0Bn4WExXwjKNF_aXZ1c3OfItCSudwFS2qpU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfOkdBhqStPHtViw3LCP3WZyUD_kULfTXUF-mARk4ONrv03Bk0sbvfuXO_yxQ"
         }
       ]
     }
