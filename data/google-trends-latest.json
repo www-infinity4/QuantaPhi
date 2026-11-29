@@ -3,41 +3,321 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T17:31:07.689096Z",
+  "checked_at": "2026-11-29T18:01:12.901066Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "lamine yamal",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T17:10:00Z",
+      "query": "sonny styles",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T17:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50633011/lamine-yamal-scores-goal-barcelona",
-        "https://www.goal.com/en-in/news/yamal-equals-mbappe-s-historic-record-and-breaking-it-is-only-a-matter-of-time/blt23b5ade2d416cd22",
-        "https://uk.sports.yahoo.com/football/laliga/barcelona-deportivo-13598083/"
+        "https://www.washingtonpost.com/sports/2026/11/27/how-commanders-rookie-sonny-styles-wields-his-football-iq-weapon/",
+        "https://www.nfl.com/videos/c-j-stroud-joins-peyton-and-eli-manningcast",
+        "https://bleacherreport.com/articles/25537148-cj-stroud-hypes-sonny-styles-peyton-eli-manning-video-during-commanders-win-vs-bengals"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZJks4jvlga2vqaWYStvO8Bw-35wc9lG1KFys9Tk3wmf1mXL7j7q98NOrARR0",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSo-jD11v29Mu43AhiQzeam5pM9JMH4Iw4Ksk71ku0mVALdJt36NEzgOr1TM6o",
+      "image_credit": "The Washington Post",
       "news": [
         {
-          "url": "https://www.espn.com/video/clip/_/id/50633011/lamine-yamal-scores-goal-barcelona",
-          "title": "Lamine Yamal scores goal for Barcelona",
-          "publisher": "ESPN",
+          "url": "https://www.washingtonpost.com/sports/2026/11/27/how-commanders-rookie-sonny-styles-wields-his-football-iq-weapon/",
+          "title": "How Commanders rookie Sonny Styles wields his football IQ as a weapon",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZJks4jvlga2vqaWYStvO8Bw-35wc9lG1KFys9Tk3wmf1mXL7j7q98NOrARR0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSo-jD11v29Mu43AhiQzeam5pM9JMH4Iw4Ksk71ku0mVALdJt36NEzgOr1TM6o"
         },
         {
-          "url": "https://www.goal.com/en-in/news/yamal-equals-mbappe-s-historic-record-and-breaking-it-is-only-a-matter-of-time/blt23b5ade2d416cd22",
-          "title": "Yamal equals Mbappe's historic record, and breaking it is only a matter of time",
-          "publisher": "Goal.com",
+          "url": "https://www.nfl.com/videos/c-j-stroud-joins-peyton-and-eli-manningcast",
+          "title": "Houston Texans C.J. Stroud joins Peyton and Eli Manning | 'ManningCast'",
+          "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX10tedtopyLjYsjNJA7Owe65VcLw15W3wmoqf6RWESzdHXyqQ3Zb2IH2WtHM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDncxo4noZ5_5k_pTM1rrn5c7Mqpy1wOmrpsfZz9QdpwY9Thxair58fFVUQZE"
         },
         {
-          "url": "https://uk.sports.yahoo.com/football/laliga/barcelona-deportivo-13598083/",
-          "title": "Deportivo 1 - Barcelona 3: 82",
+          "url": "https://bleacherreport.com/articles/25537148-cj-stroud-hypes-sonny-styles-peyton-eli-manning-video-during-commanders-win-vs-bengals",
+          "title": "C.J. Stroud Hypes Sonny Styles to Peyton, Eli Manning on Video During Commanders' Win vs. Bengals",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP5yslvoX93UY8Ml_PZnfSfsMUY__CneRdkCnDvvm59faEkeZ6s6R2qVQKysE"
+        }
+      ]
+    },
+    {
+      "query": "dortmund vs leverkusen",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T17:40:00Z",
+      "related_news_urls": [
+        "https://www.bayer04.de/en-us/news/bundesliga/matchday-news-attacking-flair-meets-defensive-bulwark",
+        "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-borussia-dortmund-bayer-leverkusen-hier-im-live-ticker-6b08331578855274ac4ab581",
+        "https://www.sport1.de/news/fussball/bundesliga/2026/11/bundesliga-heute-dortmund-leverkusen-live-im-tv-liveticker-livestream"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSCl8q9SFnkwwXPvhhpFswKd9XC7eoSdVJC7FVnPO_TUARz9oKtMQz7RAm86s",
+      "image_credit": "Bayer04.de",
+      "news": [
+        {
+          "url": "https://www.bayer04.de/en-us/news/bundesliga/matchday-news-attacking-flair-meets-defensive-bulwark",
+          "title": "Matchday news: Attacking flair meets defensive bulwark",
+          "publisher": "Bayer04.de",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSCl8q9SFnkwwXPvhhpFswKd9XC7eoSdVJC7FVnPO_TUARz9oKtMQz7RAm86s"
+        },
+        {
+          "url": "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-borussia-dortmund-bayer-leverkusen-hier-im-live-ticker-6b08331578855274ac4ab581",
+          "title": "Bundesliga heute: Borussia Dortmund – Bayer Leverkusen hier im Live-Ticker",
+          "publisher": "SPORT BILD",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToe-Ih5BdR9eiEbBXy4C8YSeUiO8X5DEl-uiRxpEFKtB1Rhz7u4wafxvaXC7k"
+        },
+        {
+          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/11/bundesliga-heute-dortmund-leverkusen-live-im-tv-liveticker-livestream",
+          "title": "Bundesliga heute: Dortmund - Leverkusen LIVE im TV, Liveticker & Livestream - Guirassy feiert Startelf-Rückkehr",
+          "publisher": "SPORT1",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ojqLOg7CCvFa1qk7_HPKOvxmh6_blTbMawJ6QW7aBKuh9EEV8LMyq6MP7ms"
+        }
+      ]
+    },
+    {
+      "query": "dylan dreyer",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T17:40:00Z",
+      "related_news_urls": [
+        "https://www.today.com/pets/dylan-dreyer-mourns-loss-dog-bosco-rcna611768",
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/todays-dylan-dreyer-mourns-family-030009498.html",
+        "https://parade.com/news/today-star-dylan-dreyer-mourns-family-loss-dog-bosco-silence-is-deafening"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE-eY0d4-BQWVLKyCFpAvvhsbGdebjFzr4RU8mMIGDDUd3tPfy5g3dWT9b_qQ",
+      "image_credit": "TODAY.com",
+      "news": [
+        {
+          "url": "https://www.today.com/pets/dylan-dreyer-mourns-loss-dog-bosco-rcna611768",
+          "title": "Dylan Dreyer Mourns Loss of Beloved Dog Bosco: ‘My Heart Is Breaking Every Second’",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE-eY0d4-BQWVLKyCFpAvvhsbGdebjFzr4RU8mMIGDDUd3tPfy5g3dWT9b_qQ"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/todays-dylan-dreyer-mourns-family-030009498.html",
+          "title": "‘Todays’ Dylan Dreyer Mourns Family Loss: ‘My Heart Is Breaking Every Second’",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8jNIbGo1iGdrHFv6l5fORi3kzZy3NEdRc5sPhb79OlaerXu5YHqoWrimeVH0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-B-IymNKZgBFYlevxehT8MWObI8NMT-iX3zgbDts5IjEn0loa698aLKQESWQ"
+        },
+        {
+          "url": "https://parade.com/news/today-star-dylan-dreyer-mourns-family-loss-dog-bosco-silence-is-deafening",
+          "title": "‘Today’ Star Dylan Dreyer Mourns Family Loss: ‘The Silence is Deafening’",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk-wA7XP9kfbnzqnz9DZftyLBTrL2jnJzW93mqgbuRE5XltpZ6xmOKFzQhk-Y"
+        }
+      ]
+    },
+    {
+      "query": "ayyoub bouaddi",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T17:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c3j4rne5ny5et",
+        "https://www.espn.com/soccer/report/_/gameId/401915379",
+        "https://www.nytimes.com/athletic/7803364/2026/11/24/manchester-city-2-napoli-2-cherki-doku-de-bruyne/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzBHQYe4YOS6Fcxv8XNKBaksg9eUvahTLHlpa6TSiyLOOlXmBmW_l7rx4KK1s",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c3j4rne5ny5et",
+          "title": "Man City 2-2 Napoli: Ayyoub Bouaddi and Rayan Cherki score for hosts",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzBHQYe4YOS6Fcxv8XNKBaksg9eUvahTLHlpa6TSiyLOOlXmBmW_l7rx4KK1s"
+        },
+        {
+          "url": "https://www.espn.com/soccer/report/_/gameId/401915379",
+          "title": "Man City 2-2 Napoli (Nov 24, 2026) Game Analysis",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgmVw8hLAA5-yHIyQDrM9WsbM3P-_VHL7_ttZKlZ4D12bW5l_uvkJJjgSSDWY"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7803364/2026/11/24/manchester-city-2-napoli-2-cherki-doku-de-bruyne/",
+          "title": "Manchester City 2 Napoli 2: Cherki and Doku provide a spark, but City still labour - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGZGrmCBBwOowGm0WKG1UXAPqMtYtsmfpvVTw2TOQcp5QW6_1-FALaPZxpIf4"
+        }
+      ]
+    },
+    {
+      "query": "nintendo switch cyber monday deals",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T17:30:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-cyber-monday-deals-2026-11-29",
+        "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
+        "https://www.ign.com/articles/nintendo-switch-2-black-friday-deals-2026"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5U5VoclHfvCeqhtFDoRo-i_koGX_jZ0Cens2N1IzB87dnWrkHBcZlP8TJeNI",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-cyber-monday-deals-2026-11-29",
+          "title": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5U5VoclHfvCeqhtFDoRo-i_koGX_jZ0Cens2N1IzB87dnWrkHBcZlP8TJeNI"
+        },
+        {
+          "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026/",
+          "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
+          "publisher": "WIRED",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWCDlrC2IrYCfXFn1TNzz2l-_-sT1MhAfQhdqys29c7r3e3uOmDiKFFJRoSms"
+        },
+        {
+          "url": "https://www.ign.com/articles/nintendo-switch-2-black-friday-deals-2026",
+          "title": "Nintendo Switch 2 Black Friday 2026 Sale: Best Deals on Consoles, Games and Memory Cards",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwckRCHu2sqxYMc3Hj7psF1SL-idRrSfizhv8uvY1BdRrGj1VwkQQs1nRyCxU"
+        }
+      ]
+    },
+    {
+      "query": "deportivo de la coruna vs fc barcelona standings",
+      "approx_searches": "20000+",
+      "published_at": "2026-11-29T17:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cm5y1p6pyxv0t",
+        "https://www.espn.com/video/clip/_/id/50634102/raphinha-scores-hat-trick-barcelona-win",
+        "https://www.si.com/soccer/deportivo-vs-barcelona-predictions-11-29-26"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFz8KBMdnOc2UV47SedkquC8iEeglMd1Ee1Qo2qjtZpQ_0IzNVETM_mdOpTS8",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cm5y1p6pyxv0t",
+          "title": "Deportivo de A Coruña vs Barcelona: Spanish La Liga stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFz8KBMdnOc2UV47SedkquC8iEeglMd1Ee1Qo2qjtZpQ_0IzNVETM_mdOpTS8"
+        },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50634102/raphinha-scores-hat-trick-barcelona-win",
+          "title": "Raphinha scores hat trick in Barcelona's win",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ8j9mxACYzEPNVvnB_gwKmaOrqUYTW7fxmUaUpuWhPl78MUyOyG_2RnDklfo"
+        },
+        {
+          "url": "https://www.si.com/soccer/deportivo-vs-barcelona-predictions-11-29-26",
+          "title": "Deportivo A Coruna vs. Barcelona Predictions: Goals in Store As Leaders Eye Big Win",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRG-r1Mmg3CvEbHTjNSD8uwOWZz68gYrDvRqZdW0JAxYaVaby4MR-HJ4h6TsCs"
+        }
+      ]
+    },
+    {
+      "query": "scott satterfield",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T17:20:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/college-football/news/cincinnati-fires-scott-satterfield-bearcats-head-coach/",
+        "https://sports.yahoo.com/college-football/articles/cincinnati-football-fires-scott-satterfield-172106159.html",
+        "https://www.nytimes.com/athletic/live-blogs/college-football-coaches-fired-live-updates-news-hiring-candidates/HPg2QIdg9ujl/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0p6knZE3pHB5LJW8WeOqSyOFLH2AmAENBREVF_MUqsQ6CCfBubfTEa2rnCkM",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/college-football/news/cincinnati-fires-scott-satterfield-bearcats-head-coach/",
+          "title": "Cincinnati fires Scott Satterfield: Bearcats part with coach after 6-6 finish in fourth season",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0p6knZE3pHB5LJW8WeOqSyOFLH2AmAENBREVF_MUqsQ6CCfBubfTEa2rnCkM"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/cincinnati-football-fires-scott-satterfield-172106159.html",
+          "title": "Cincinnati football fires Scott Satterfield after four seasons. What went wrong?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1CP27VahYoyq3tptl9LTZhYaxKTywbXnWXz75b405gYpr8sionhszYNDmBIY"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/live-blogs/college-football-coaches-fired-live-updates-news-hiring-candidates/HPg2QIdg9ujl/",
+          "title": "College football coaching carousel live updates: Cincinnati fires Scott Satterfield; Glenn Schumann introduced at Florida State - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsqheiH57LKFsQZxuEM3ZhMTc37Il84xa-oa9MNSYIYRaTYH2pEDWyRkmvPgM"
+        }
+      ]
+    },
+    {
+      "query": "ndiaye",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T17:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7811949/2026/11/25/liverpool-transfers-sidy-ndiaye/",
+        "https://www.liverpoolfc.com/news/liverpool-tee-up-deal-for-senegal-wonderkid-as-transfer-option-agreed",
+        "https://www.anfieldwatch.co.uk/liverpool-fc/news/fabrizio-romano-confirms-it-the-fastest-player-in-the-world-is-coming-to-liverpool/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4xqGTQFkaZ9lhoXjgS7euqEt40EEEpWQ15yRk8gB1g-lefcJwwDpI6mrcYKk",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7811949/2026/11/25/liverpool-transfers-sidy-ndiaye/",
+          "title": "Liverpool secure option to sign Sidy Barhama Ndiaye, 16, as winger impresses at U17 World Cup",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4xqGTQFkaZ9lhoXjgS7euqEt40EEEpWQ15yRk8gB1g-lefcJwwDpI6mrcYKk"
+        },
+        {
+          "url": "https://www.liverpoolfc.com/news/liverpool-tee-up-deal-for-senegal-wonderkid-as-transfer-option-agreed",
+          "title": "Liverpool tee up deal for Senegal wonderkid as transfer 'option' agreed",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzbjNi5-ExjjnzYHGrdltiEpcdENY5ZR9FOVNxr2Ela9dZJ9Vuq-atJR3R9Bc"
+        },
+        {
+          "url": "https://www.anfieldwatch.co.uk/liverpool-fc/news/fabrizio-romano-confirms-it-the-fastest-player-in-the-world-is-coming-to-liverpool/",
+          "title": "Fabrizio Romano confirms it, the fastest player in the world is coming to Liverpool",
+          "publisher": "Anfield Watch",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA1yH30xOROxJ2GlShvLhi1HZI2JzWnouMQNVXOV9SaCWWdDMvuX02VviJVww"
+        }
+      ]
+    },
+    {
+      "query": "denzel boston",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T17:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/nfl/cleveland-browns/article/browns-get-bad-injury-news-on-thanksgiving-before-raiders-game-293362453/",
+        "https://www.cleveland.com/browns/2026/11/denzel-bostons-chances-of-facing-the-raiders-a-defender-warrants-more-time-a-running-back-returns-browns-insider.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/boston-considered-a-long-shot-to-play-vs-raiders"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4hevoYVmWekNv8w1mv9ueRVxE2BdhRJihTlz2YaluI_GU3tJgi_NdaZF8cOU",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/nfl/cleveland-browns/article/browns-get-bad-injury-news-on-thanksgiving-before-raiders-game-293362453/",
+          "title": "Browns Get Bad Injury News on Thanksgiving Before Raiders Game",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4hevoYVmWekNv8w1mv9ueRVxE2BdhRJihTlz2YaluI_GU3tJgi_NdaZF8cOU"
+        },
+        {
+          "url": "https://www.cleveland.com/browns/2026/11/denzel-bostons-chances-of-facing-the-raiders-a-defender-warrants-more-time-a-running-back-returns-browns-insider.html",
+          "title": "Status of Denzel Boston and Raiders TE Brock Bowers for SNF; a Browns defender warrants more time; a running back returns: Insider",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQst6I2ZAJTIWJh4yOA3-ecRoW2LGYXdIlIs3cXam8FqKRVhTF1Rfb-i5Po2cY"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/boston-considered-a-long-shot-to-play-vs-raiders",
+          "title": "Boston considered a long shot to play vs. Raiders",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3dASL31yu4I-OsfwoRQXz4pXzaVV68iRqq-RFO6xQsbNdQjLgU32SjCtlDFU"
         }
       ]
     },
@@ -47,8 +327,8 @@
       "published_at": "2026-11-29T17:10:00Z",
       "related_news_urls": [
         "https://bleacherreport.com/articles/25538945-mike-tomlin-wouldnt-coach-jets-82b-says-jay-glazer-new-rumors-kevin-oconnell-addressed",
-        "https://jetsxfactor.com/2026/11/26/new-york-jets-should-consider-a-unique-breed-of-hc-candidates/",
-        "https://bvmsports.com/2026/11/19/bart-scott-and-chelsea-sherrod-on-who-will-be-jets-qb-in-la-and-can-defense-rebound/"
+        "https://sports.yahoo.com/nfl/articles/1-team-mike-tomlin-never-172848763.html",
+        "https://jetsxfactor.com/2026/11/26/new-york-jets-should-consider-a-unique-breed-of-hc-candidates/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ58q9iM4mP32QjcxD9bG2Gdizb-jfKNlpqX0a6zQJYBghEFREFTQFcOm7l7Lg",
       "image_credit": "Bleacher Report",
@@ -61,298 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ58q9iM4mP32QjcxD9bG2Gdizb-jfKNlpqX0a6zQJYBghEFREFTQFcOm7l7Lg"
         },
         {
+          "url": "https://sports.yahoo.com/nfl/articles/1-team-mike-tomlin-never-172848763.html",
+          "title": "1 team Mike Tomlin would never coach if NFL return is on table",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBwI2ZtLP6pGw7pyDLoOtNrnJrVUyoZ6a1eEAJDJlLuezByw7Zwe-1V0ZjKqI"
+        },
+        {
           "url": "https://jetsxfactor.com/2026/11/26/new-york-jets-should-consider-a-unique-breed-of-hc-candidates/",
           "title": "New York Jets should consider a unique breed of HC candidates",
           "publisher": "Jets X-Factor",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2E_EuDhXUs_7mRjZQt4e07QN06RerodoFNcIlaCrzvVMz3Wh7o4IO9Btc_DQ"
-        },
-        {
-          "url": "https://bvmsports.com/2026/11/19/bart-scott-and-chelsea-sherrod-on-who-will-be-jets-qb-in-la-and-can-defense-rebound/",
-          "title": "Bart Scott and Chelsea Sherrod on who will be Jets QB in LA and can defense rebound?",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRePrAD51RC1_xYvJPCxlEE_ohK3wVZ7tMDYIBxveNtIpoCVFY0_NhgIKplAlI"
-        }
-      ]
-    },
-    {
-      "query": "erling haaland",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T17:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7816498/2026/11/27/erling-haaland-manchester-city-form-maresca/",
-        "https://onefootball.com/en/video/maresca-on-haaland-three-weeks-ago-he-was-dancing-on-the-pitch-43852414",
-        "https://www.si.com/soccer/not-happy-enzo-maresca-responds-gloomy-erling-haaland-interview"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWCTOFnYFOEJnvE5SkjGsocOhs6ne5_wR-bu6pzHSrzj_O6pVy30i58WKBdrU",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7816498/2026/11/27/erling-haaland-manchester-city-form-maresca/",
-          "title": "Erling Haaland mood down to Manchester City form not Premier League judgment – Enzo Maresca",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWCTOFnYFOEJnvE5SkjGsocOhs6ne5_wR-bu6pzHSrzj_O6pVy30i58WKBdrU"
-        },
-        {
-          "url": "https://onefootball.com/en/video/maresca-on-haaland-three-weeks-ago-he-was-dancing-on-the-pitch-43852414",
-          "title": "Maresca on Haaland: 'Three weeks ago he was dancing on the pitch'",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdEP_2hbLAryzWE3b8V_F3OCWKbp3Kw1ILaRBqfdUG7R3t_Ex0mQwrQTh4blY"
-        },
-        {
-          "url": "https://www.si.com/soccer/not-happy-enzo-maresca-responds-gloomy-erling-haaland-interview",
-          "title": "‘He’s Upset, I’m Upset’—Enzo Maresca Responds to Gloomy Erling Haaland Interview",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOkZrvqyTgbpuEF_WbRAogRt6sOIVMRMKFHL2NPO6mEPeoB6HHchHIs95yKYw"
-        }
-      ]
-    },
-    {
-      "query": "la liga stats",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T17:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6reg91ewxqqt",
-        "https://www.tufutbolero.com/en/news/de-frutos-decides-at-la-cartuja-as-rayo-beat-betis-1-0-fc72dc",
-        "https://www.newsbreak.com/onefootball-soccer--389928526/5035389949265-pellegrini-makes-6-changes-lvaro-garc-a-returns-betis-rayo-line-ups"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6reg91ewxqqt",
-          "title": "Real Betis vs Rayo Vallecano: Spanish La Liga stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/de-frutos-decides-at-la-cartuja-as-rayo-beat-betis-1-0-fc72dc",
-          "title": "De Frutos decides at La Cartuja as Rayo beat Betis 1-0",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfG_LkEANPXawruWIB3L9z0STn5sjPUnqe8c3NwZhz0aDGmzjnRa2Dh3VAaGc"
-        },
-        {
-          "url": "https://www.newsbreak.com/onefootball-soccer--389928526/5035389949265-pellegrini-makes-6-changes-lvaro-garc-a-returns-betis-rayo-line-ups",
-          "title": "🚨 Pellegrini makes 6 changes; Álvaro García returns: Betis-Rayo line-ups",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6ugeLvVBCOyEmHUcePWjHt9g_pVf015HqHBecmWMTBYE47zDLvio27JsVjww"
-        }
-      ]
-    },
-    {
-      "query": "titans vs jaguars",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-29T17:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/titans-vs-jaguars-week-12-163421715.html",
-        "https://sports.yahoo.com/nfl/articles/jaguars-vs-titans-live-updates-165533069.html",
-        "https://www.cbssports.com/prediction/news/titans-vs-jaguars-odds-nfl-week-12-picks-predictions-kalshi-promo-code-cbssports55-55-bonus-sunday/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ60G_OwXz1BSWkqFLkugmEIgdbm6HgRGedq2EdAQJoI_gGW7RDRVzJsZblGzs",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/titans-vs-jaguars-week-12-163421715.html",
-          "title": "Titans vs. Jaguars Week 12 inactives: Who's in, out?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ60G_OwXz1BSWkqFLkugmEIgdbm6HgRGedq2EdAQJoI_gGW7RDRVzJsZblGzs"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/jaguars-vs-titans-live-updates-165533069.html",
-          "title": "Jaguars vs. Titans live updates: Score, highlights, predictions, analysis",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLnJ625AnF3wpUrygxuwg5nPXkfVuRAVrtgJyQg7Tp6eaN9NglGO-V0j-Sgac"
-        },
-        {
-          "url": "https://www.cbssports.com/prediction/news/titans-vs-jaguars-odds-nfl-week-12-picks-predictions-kalshi-promo-code-cbssports55-55-bonus-sunday/",
-          "title": "Titans vs. Jaguars odds, NFL Week 12 picks, predictions: Kalshi promo code CBSSPORTS55 for $55 bonus on Sunday",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF6h8g1_9OlOfDsKVm2kwXjmj1Xc1MZ7t-DLuC0rLZ3NCgRS0LMUcNgVqM430"
-        }
-      ]
-    },
-    {
-      "query": "jakobi meyers",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T17:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-12-start-143009777.html",
-        "https://patriotswire.usatoday.com/story/sports/nfl/patriots/2026/11/28/gimme-him-ladd-mcconkey-elevate-patriots-receiver-room/92949259007/",
-        "https://sportssd.iheart.com/content/2026-11-28-andrew-ladd-mcconkey-week-12-preview-vs-the-patriots/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKf4IstJH5a89wzwkMN-Akr2ZJnalqJlb3jKe1ctnQYHhsZJOevd0vKTFtIOY",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-12-start-143009777.html",
-          "title": "Fantasy Football Week 12 Start 'Em, Sit 'Em: Jakobi Meyers vs. Ladd McConkey",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKf4IstJH5a89wzwkMN-Akr2ZJnalqJlb3jKe1ctnQYHhsZJOevd0vKTFtIOY"
-        },
-        {
-          "url": "https://patriotswire.usatoday.com/story/sports/nfl/patriots/2026/11/28/gimme-him-ladd-mcconkey-elevate-patriots-receiver-room/92949259007/",
-          "title": "Gimme Him: Ladd McConkey would elevate Patriots WR room",
-          "publisher": "Patriots Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-ECEj3FMScIXjlQK9w7zQ9Jps3wXABZ7Hvu1S17lGcLXy51AmdX6fgDwWSTA"
-        },
-        {
-          "url": "https://sportssd.iheart.com/content/2026-11-28-andrew-ladd-mcconkey-week-12-preview-vs-the-patriots/",
-          "title": "Andrew Ladd McConkey Week 12 Preview vs. the Patriots",
-          "publisher": "San Diego Sports 760",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwSHiKh_KY5jDHfkfC2fAQyjVeVMMXhewlx5mJCQFMZ6bXe44lRvqgx5xFuAQ"
-        }
-      ]
-    },
-    {
-      "query": "rex ryan",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T16:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
-        "https://sports.yahoo.com/nfl/articles/steelers-rumors-jordan-schultz-gives-164413584.html",
-        "https://www.nfl.com/news/aaron-rodgers-no-suitors-free-agent-qb-steelers-exit"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc0_3iYOg76iDfDmLr5ITK7GFoaWCkedr04xR_V8818X1M_9KQXS4_ld7RcBU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
-          "title": "Aaron Rodgers has no suitors; sources detail QB's messy split with Steelers",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc0_3iYOg76iDfDmLr5ITK7GFoaWCkedr04xR_V8818X1M_9KQXS4_ld7RcBU"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/steelers-rumors-jordan-schultz-gives-164413584.html",
-          "title": "Steelers rumors: Jordan Schultz gives Aaron Rodgers vs. Mike McCarthy battle play-by-play based on 15 sources",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTujJkqvrn9hyAV7o6RNe9VzwTKGeM-N3rDRrGGXGyo6AdLrtDNkPmoLS2OzO0"
-        },
-        {
-          "url": "https://www.nfl.com/news/aaron-rodgers-no-suitors-free-agent-qb-steelers-exit",
-          "title": "NFL Network: No suitors currently for free-agent QB Aaron Rodgers after Steelers exit",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSocAyNoJs1RRtGMwjNhbMlbU_Om9NDxUhJJ4YBruOtzqulDXyEWJTnef0eWgo"
-        }
-      ]
-    },
-    {
-      "query": "kentucky wildcats football",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-29T16:50:00Z",
-      "related_news_urls": [
-        "https://www.courier-journal.com/story/sports/college/kentucky/2026/11/28/kentucky-football-mikkel-skinner-governors-cup-louisville-cardinals/92933325007/",
-        "https://247sports.com/college/kentucky/article/kentucky-wildcats-football-293535198/",
-        "https://www.kentucky.com/sports/college/kentucky-sports/uk-football/article318293121.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZrEu5bM98ScELa8Y3IsN5AbsQcM_Yon6SzIcvIMEOal05q2g4WyNHBR-ZEZ4",
-      "image_credit": "The Courier-Journal",
-      "news": [
-        {
-          "url": "https://www.courier-journal.com/story/sports/college/kentucky/2026/11/28/kentucky-football-mikkel-skinner-governors-cup-louisville-cardinals/92933325007/",
-          "title": "'Feed Mikkel': MVP Skinner leads Kentucky's Governor's Cup win over UofL",
-          "publisher": "The Courier-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZrEu5bM98ScELa8Y3IsN5AbsQcM_Yon6SzIcvIMEOal05q2g4WyNHBR-ZEZ4"
-        },
-        {
-          "url": "https://247sports.com/college/kentucky/article/kentucky-wildcats-football-293535198/",
-          "title": "Proud papa Stein celebrates Kentucky Governor's Cup victory",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWHY1vGf9FUaVW3BjprqOlt6hfmd7GNjzm5QGRLPmIilx4YNuQLVAAhrFVAQ"
-        },
-        {
-          "url": "https://www.kentucky.com/sports/college/kentucky-sports/uk-football/article318293121.html",
-          "title": "In rivalry win, Mikkel Skinner, Kentucky football showed why future is bright",
-          "publisher": "Lexington Herald Leader",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5eG8rMSKL-UMMkhKVquKlxT3VJffswdEn2HWNyANvf1Pjx4MpkIiaN6HicO4"
-        }
-      ]
-    },
-    {
-      "query": "charles woodson",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T16:50:00Z",
-      "related_news_urls": [
-        "https://www.detroitnews.com/story/sports/college/university-michigan/2026/11/28/charles-woodson-says-michigan-should-keep-warde-manuel-as-ad/92995021007/",
-        "https://www.usatoday.com/story/sports/ncaaf/2026/11/28/charles-woodson-warde-manuel-michigan-athletic-director-ad/92994118007/",
-        "https://www.foxsports.com/stories/college-football/charles-woodson-michigan-warde-manuel-trev-alberts"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIywSrKji-RWA8UHAbuheeaTSER7UdnkL7TXOp9Gx0ACjrAp2GVYlIuzBa0dk",
-      "image_credit": "The Detroit News",
-      "news": [
-        {
-          "url": "https://www.detroitnews.com/story/sports/college/university-michigan/2026/11/28/charles-woodson-says-michigan-should-keep-warde-manuel-as-ad/92995021007/",
-          "title": "Michigan legend Charles Woodson has a bold idea for school's next AD",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIywSrKji-RWA8UHAbuheeaTSER7UdnkL7TXOp9Gx0ACjrAp2GVYlIuzBa0dk"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/11/28/charles-woodson-warde-manuel-michigan-athletic-director-ad/92994118007/",
-          "title": "Charles Woodson has a surprising solution to Michigan’s AD mess: Bring Warde Manuel back",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJYwInXtr4-J3VcJcHBP93k_PGjWks5ELwA89pVxZZSc_dx-cigmzW58Z6gzQ"
-        },
-        {
-          "url": "https://www.foxsports.com/stories/college-football/charles-woodson-michigan-warde-manuel-trev-alberts",
-          "title": "Charles Woodson Makes Case For Michigan To Bring Back Warde Manuel",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-oB3YRXDC1WRf7gS3NO9heiwf7fSbPaC1InqLKZyRIYkVtWEKicMDJ4QTHgQ"
-        }
-      ]
-    },
-    {
-      "query": "raiders vs browns",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T16:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/espn/betting/story/_/id/50453172/nfl-week-12-odds-raiders-browns-betting-preview-props",
-        "https://www.cbssports.com/nfl/news/browns-vs-raiders-prediction-how-to-watch-odds-fernando-mendoza-snf-debut/",
-        "https://www.raiders.com/news/keys-to-the-game-ball-protection-essential-for-raiders-messy-night-in-cleveland-nfl-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzsxxtmUPji39964W0DoEvYBYjzaKFC8v3U5KOvkfITiXqUCg5RtGXPqPheOw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/espn/betting/story/_/id/50453172/nfl-week-12-odds-raiders-browns-betting-preview-props",
-          "title": "Betting Raiders-Browns: Tips, analysis and top prop plays",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzsxxtmUPji39964W0DoEvYBYjzaKFC8v3U5KOvkfITiXqUCg5RtGXPqPheOw"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/browns-vs-raiders-prediction-how-to-watch-odds-fernando-mendoza-snf-debut/",
-          "title": "Browns vs. Raiders prediction: Fernando Mendoza make his 'SNF' debut in Cleveland",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRShOHUti9PlkRdbcW_pjy9tmWhfrs9Uoz38QG_dduTTNUS3V3ug6jrHRSByPM"
-        },
-        {
-          "url": "https://www.raiders.com/news/keys-to-the-game-ball-protection-essential-for-raiders-messy-night-in-cleveland-nfl-2026",
-          "title": "Keys to the Game: Ball protection essential for Raiders on messy night in Cleveland",
-          "publisher": "Raiders.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH_w9El9G0FcdVexOe9MraiviyC9rv07yp37baFvudm3Tz1TOkzTg3WjBk0Sk"
         }
       ]
     }
