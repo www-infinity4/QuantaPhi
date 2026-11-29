@@ -40,7 +40,9 @@ async function browserCheck(){
 }
 try{
  await fs.mkdir('brain-receipts',{recursive:true});
- lease=(await call('claim',{})).lease;
+ const claimed=await call('claim',{});
+ lease=claimed.lease;
+ if(claimed.claimObservations)report.claimObservations=claimed.claimObservations;
  if(!lease){
   report.status='idle';console.log('No eligible brain-interface job.');
   const last=git('log','-1','--author=infinity-brain','--grep=^Repair .* after GPT review and tests$','--format=%H');

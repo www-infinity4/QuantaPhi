@@ -3,6 +3,11 @@
 const safeErrors=new Set(['runner_operation_unavailable','provider_quota_exhausted','runner_identity_required','runner_identity_rejected','runner_signature_rejected','runner_keys_unavailable','runner_key_unknown','runner_lease_expired','runner_lease_required','runner_lease_mismatch']);
 const record=value=>!!value&&typeof value==='object'&&!Array.isArray(value);
 const nonempty=value=>typeof value==='string'&&value.trim().length>0;
+function validClaimObservations(value){
+ if(!record(value))return false;
+ const keys=Object.keys(value);
+ return keys.length>0&&keys.every(key=>['activity','ownerSelection'].includes(key)&&value[key]==='unverified');
+}
 function validClaimLease(lease){
  return record(lease)&&record(lease.job)&&
   [lease.key,lease.leaseId,lease.ticketId,lease.jobId,lease.job.instructions].every(nonempty)&&
@@ -23,7 +28,8 @@ export async function readBrainRunnerResponse(response,operation){
   throw fail('');
  }
  if(!data||typeof data!=='object'||Array.isArray(data)||data.ok!==true||
-  op==='claim'&&(!Object.hasOwn(data,'lease')||data.lease!==null&&!validClaimLease(data.lease)))
+  op==='claim'&&(!Object.hasOwn(data,'lease')||data.lease!==null&&!validClaimLease(data.lease)||
+   Object.hasOwn(data,'claimObservations')&&(data.lease===null||!validClaimObservations(data.claimObservations))))
   throw fail('invalid_receipt_');
  return data;
 }

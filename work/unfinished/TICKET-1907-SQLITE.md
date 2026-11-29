@@ -190,3 +190,66 @@ then verify its immutable staging/source receipt and release gates. Actual
 owner job execution, original ticket claim, private authoritative export and
 common writer fence, paid-account resource access, approved inference host,
 and Android/offline-phone acceptance remain open.
+
+## Continuation · confirmed claim acknowledgement and legacy alarm · 2026-11-29 UTC
+
+One continued claim-repair source session, branch
+`fix/brain-claim-ack-1907-20261128`, baseline current main
+`563af62f476e5743f85a129e5a88d60ecf592db4`. Canonical #1907/#2110 remain open;
+overall roadmap progress and remaining sessions are unknown. No production
+coordinator lease/fence/task-session identity/expiry was obtained; all remain
+null. Existing #2162/#2164 migration/operator work is preserved.
+
+Actual Cloudflare readback still routes 100% to original version
+`cfedca71-b704-429d-8c00-0f0075022454`, annotated with source
+`8c3895d68bcd4629a6657872880e9f7d27888d90`. #2161 source is merged and its
+version `82a72706-c982-4bd2-b151-1fea2e4ff338` is verified at zero traffic
+(run46207342338); it is not the active production version. Real writer
+46207342399/job141172956953 still failed `runner_operation_unavailable`.
+
+Bounded original-owner diagnosis, with no record changes: 168 configured-owner
+tickets/170 total tickets. The exact guarded deployed queue read returned163
+candidate ticket rows/467 jobs in two pages,564 rows read,zero rows written,
+no malformed graphs or invalid cursors. The unchanged pure ordering/admission/
+source-review helpers also passed against that private data without a selected
+job override (four admitted candidates); this did not read actual DO leases or
+owner selection and is not an authenticated claim. The original legacy alarm
+SQL also succeeded on its bounded live read (100 rows,332 read,zero written).
+No current malformed-JSON alarm failure is claimed from that probe.
+
+The planned partial queue index is absent; EXPLAIN shows the existing owner
+index plus a temporary sort. Independent review passed its existing1/1 test
+and5/5 index challenges. No live DDL was performed: the missing index is not a
+demonstrated cause of the503, and a no-op write does not prove build headroom.
+Narrow non-persisted telemetry searches returned no underlying exception.
+
+Source reproduction then demonstrated a separate claim defect: after durable
+fences and an acknowledged D1 claim update, an activity-write or selection-
+cleanup exception returned503 and hid the real lease. Three actual BrainClock
+regressions failed first. The confirmed claim now returns its original lease
+with bounded `claimObservations` states for only those unverified side effects.
+The existing signed writer/parser now preserves and validates that metadata;
+unknown/raw observation values are rejected before entering its report. Five
+claim scenarios include lost acknowledgements after side effects commit,
+same-run replay denial and the retained repository lock. Existing failed and
+uncertain D1-update controls still return503 and retain their original fences.
+
+Integrated the existing `bubbles-alarm-query.patch` source with its actual SQL
+regression. Before the fix the in-memory legacy fixture failed `malformed
+JSON`; after the fix both index/alarm tests pass. The guarded stable-order
+query preserves owner scope, record count and the existing eligibility policy.
+This is source repair of a reproduced failure mode, not proof that it caused
+the latest live503.
+
+Local final autopilot/writer/Brain plus index/alarm selection157/157; private
+SQLite host/runtime/import/listener and direct/receipt/catalog selection71/71;
+staging/auth/queue/source-boundary selection87/87. These are fixture/source
+tests without live inference, GitHub dispatch or ticket mutation. Independent
+exact-source review, CI, eligible routine merge and immutable staging receipts
+follow on #1907. No new credential, owner grant, model/provider, subscription,
+device installation, database deletion, live index build or traffic promotion.
+
+Next executable action: independently verify this source and exact-head CI,
+then inspect its immutable zero-traffic staging result. Actual production
+adoption requires the existing owner release/engineering-acceptance gates;
+the precise current claim exception and live owner execution remain unverified.

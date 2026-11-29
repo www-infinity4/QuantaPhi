@@ -571,6 +571,7 @@ function continuityRunnerFixture(t, entries, env={}, beforeWrite=()=>{}) {
   method:'POST',body:JSON.stringify({runId,runnerRepository:'www-infinity4/Moltnook',...body})
  }));
  return {
+  get clock(){return clock;},
   memory,send,sqlite,
   claim:async runId=>(await send('/runner/claim',runId)).json(),
   job:(index,jobIndex=0)=>JSON.parse(sqlite.prepare('SELECT context_json FROM work_tickets WHERE id=?').get('ticket-'+index).context_json).color_jobs[jobIndex],
@@ -619,6 +620,52 @@ for(const committed of [false,true]){
   assert.equal(next.jobId,'DISJOINT','independent repository can proceed without dropping the ambiguous lock');
   assert.equal(fixture.job(1).status,'queued');
   assert.equal(fixture.memory.get('repository-lease:www-infinity4/quantaphi')?.leaseId,fence);
+ });
+}
+
+for(const failure of ['activity','ownerSelection','both','activity_lost_ack','ownerSelection_lost_ack']){
+ test('confirmed claim still returns its original lease when '+failure+' observation is unverified',async t=>{
+  const fixture=continuityRunnerFixture(t,[continuityJob('FIRST'),continuityJob('OVERLAP'),continuityJob('DISJOINT','www-infinity4/Moltnook')]);
+  const selected={ticketId:'ticket-0',jobId:'FIRST'};
+  fixture.memory.set('requested-next-job',selected);
+  const pending={};
+  if(failure.startsWith('activity')||failure==='both'){
+   pending.activity='unverified';
+   const emit=fixture.clock.emit.bind(fixture.clock);
+   fixture.clock.emit=async(...args)=>{
+    if(failure==='activity_lost_ack')await emit(...args);
+    throw Error('synthetic private activity storage failure');
+   };
+  }
+  if(failure.startsWith('ownerSelection')||failure==='both'){
+   pending.ownerSelection='unverified';
+   const storage=fixture.clock.ctx.storage,remove=storage.delete.bind(storage);
+   storage.delete=async key=>{
+    if(key==='requested-next-job'){
+     if(failure==='ownerSelection_lost_ack')await remove(key);
+     throw Error('synthetic private cleanup failure');
+    }
+    return remove(key);
+   };
+  }
+  const response=await fixture.send('/runner/claim','post-commit-1');
+  assert.equal(response.status,200,'already confirmed durable claim must not become an unavailable claim');
+  const {readBrainRunnerResponse}=await import('../scripts/brain-runner-response.mjs');
+  const receipt=await readBrainRunnerResponse(response,'claim'),lease=receipt.lease;
+  assert.equal(receipt.ok,true);assert.equal(lease.jobId,'FIRST');
+  assert.deepEqual(receipt.claimObservations,pending);
+  assert.equal(fixture.job(0).status,'working');
+  assert.equal(fixture.memory.get(lease.key).leaseId,lease.leaseId);
+  assert.equal(fixture.memory.get('runner-claim:www-infinity4/Moltnook:post-commit-1:1'),lease.leaseId);
+  assert.equal(fixture.memory.get('repository-lease:www-infinity4/quantaphi').leaseId,lease.leaseId);
+  assert.doesNotMatch(JSON.stringify(receipt),/synthetic private|storage failure|cleanup failure/);
+  if(failure==='activity_lost_ack')assert.equal(fixture.memory.get('events').length,1,'ambiguous notification is never retried');
+  if(failure==='ownerSelection_lost_ack')assert.equal(fixture.memory.has('requested-next-job'),false);
+  assert.equal((await fixture.claim('post-commit-1')).lease,null,'same attempt must not claim again');
+  const next=await fixture.claim('post-commit-2');
+  assert.equal(next.lease.jobId,'DISJOINT','the retained repository lock still excludes overlapping work');
+  assert.equal(fixture.job(1).status,'queued');
+  assert.equal(fixture.memory.get('repository-lease:www-infinity4/quantaphi').leaseId,lease.leaseId);
  });
 }
 
