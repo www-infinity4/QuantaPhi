@@ -3,41 +3,111 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T07:31:03.125590Z",
+  "checked_at": "2026-11-29T08:01:32.723619Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "alexandra daddario",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T07:40:00Z",
+      "related_news_urls": [
+        "https://people.com/alexandra-daddario-says-becoming-a-mom-helped-her-connect-with-infertility-storyline-in-hershey-exclusive-12276932",
+        "https://people.com/alexandra-daddario-and-finn-wittrock-recall-muddy-hershey-filming-exclusive-12274384",
+        "https://suaragarut.id/en/daddario-catherine-hershey-story"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqlc-0NvI6R86fQo8aDpDpCjrlG9OsIfC0bp_ET7UN6ARPvxziGw7ZxZvP3QQ",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/alexandra-daddario-says-becoming-a-mom-helped-her-connect-with-infertility-storyline-in-hershey-exclusive-12276932",
+          "title": "Alexandra Daddario Says Becoming a Mom Helped Her Connect with ‘Heartbreaking’ Infertility Storyline in Hershey (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqlc-0NvI6R86fQo8aDpDpCjrlG9OsIfC0bp_ET7UN6ARPvxziGw7ZxZvP3QQ"
+        },
+        {
+          "url": "https://people.com/alexandra-daddario-and-finn-wittrock-recall-muddy-hershey-filming-exclusive-12274384",
+          "title": "Alexandra Daddario and Finn Wittrock Recall Muddy ‘Hershey’ Filming (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Ql9VpjrItmlp0ed0GccYM-VTkFCWhQRbkzYtRtZPTt6PWMfliw1kLbOdHt0"
+        },
+        {
+          "url": "https://suaragarut.id/en/daddario-catherine-hershey-story",
+          "title": "Alexandra Daddario Discusses Catherine Hershey's Struggles",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5ysp6mTcrxJcQGM8tm_xdiSkbbx6yz1Q2vYHXzXZ55rpmZHVctaiM1InmGlU"
+        }
+      ]
+    },
     {
       "query": "blake lively",
       "approx_searches": "100+",
       "published_at": "2026-11-29T07:10:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/former-mtv-vj-claims-taylor-170400903.html",
-        "https://www.yahoo.com/entertainment/celebrity/articles/blake-lively-reveals-unexpected-perk-110555591.html",
-        "https://www.hollywoodreporter.com/business/business-news/ryan-reynolds-signs-kelly-bush-novak-idpr-blake-lively-1236763140/"
+        "https://sg.news.yahoo.com/blake-lively-shares-photos-her-200445556.html",
+        "https://littlethings.com/entertainment/blake-lively-date-night-selfie-ryan-reynolds-divorce-rumors",
+        "https://www.fashiontimes.co.uk/blake-lively-date-night-selfie-mirror-mystery-1768199"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8VHH-EnJCfPvFikZiD3lESd5oPKKkwDNqxvaUv0AtJviljEpgPMGsvi3PxGI",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST0Y5XqI2pKUlh6WPEgKX5wwlOFmjaH3CMoYCpBev0a4VWoOp5jqd8T7GzVPc",
+      "image_credit": "Yahoo News Singapore",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/former-mtv-vj-claims-taylor-170400903.html",
-          "title": "Former MTV VJ Claims Taylor Swift Is 'a Mean Girl' and Questions Blake Lively's Wedding Absence",
-          "publisher": "Yahoo",
+          "url": "https://sg.news.yahoo.com/blake-lively-shares-photos-her-200445556.html",
+          "title": "Blake Lively Shares Photos From Her Unexpected and Whimsical Date Night Activity",
+          "publisher": "Yahoo News Singapore",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8VHH-EnJCfPvFikZiD3lESd5oPKKkwDNqxvaUv0AtJviljEpgPMGsvi3PxGI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST0Y5XqI2pKUlh6WPEgKX5wwlOFmjaH3CMoYCpBev0a4VWoOp5jqd8T7GzVPc"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/blake-lively-reveals-unexpected-perk-110555591.html",
-          "title": "Blake Lively Reveals an Unexpected Perk of Being Married to Ryan Reynolds",
-          "publisher": "Yahoo",
+          "url": "https://littlethings.com/entertainment/blake-lively-date-night-selfie-ryan-reynolds-divorce-rumors",
+          "title": "Blake Lively's Latest 'Date Night' Post Has People Questioning Whether Ryan Reynolds Was Even There",
+          "publisher": "LittleThings.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZJPGE2Jw0PBdn8pkAV6QTYqJ5rmWWRxoWsZ3TkfyCSx608wJZ8loOZX50DHc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeJggoaaDCuPTvq_NvoM6zg1_oM_toNdV-CQS6sWsWo2VWMnCETT1gMzW6JPY"
         },
         {
-          "url": "https://www.hollywoodreporter.com/business/business-news/ryan-reynolds-signs-kelly-bush-novak-idpr-blake-lively-1236763140/",
-          "title": "Ryan Reynolds Signs With Power Publicist Kelly Bush Novak, Joining Blake Lively",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.fashiontimes.co.uk/blake-lively-date-night-selfie-mirror-mystery-1768199",
+          "title": "Blake Lively's Date Night Selfie Takes Bizarre Turn as Mysterious Figure Is Spotted Hiding in Mirror",
+          "publisher": "Fashion Times UK",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgTKxdgqKamnt3VNil_sSTiWGVS8kgRDxD8o4qHJKctbbTVUsGZpRr_ar1-YQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_GYQVPisTHKuMm-tKPLRVlxQX_8SlJ0sOFWdTJETOFPCyr6Z7ax9m-pklPP0"
+        }
+      ]
+    },
+    {
+      "query": "fortnite ending",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T07:00:00Z",
+      "related_news_urls": [
+        "https://www.vice.com/en/article/fortnite-out-of-time-live-event-start-time/",
+        "https://esports.gg/guides/fortnite/fortnite-special-treasure-hour/",
+        "https://bleedingcool.com/games/fortnites-out-of-time-chapter-finale-event-takes-place-december-5/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWt9fH_28iNeDGb4ddHZi-ZwhuH_8qyeoeC4LBiiaBa9UO9h7mowQ05XmqLjA",
+      "image_credit": "VICE",
+      "news": [
+        {
+          "url": "https://www.vice.com/en/article/fortnite-out-of-time-live-event-start-time/",
+          "title": "Fortnite Out of Time Live Event Start Time and Free Gold Skins Revealed",
+          "publisher": "VICE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWt9fH_28iNeDGb4ddHZi-ZwhuH_8qyeoeC4LBiiaBa9UO9h7mowQ05XmqLjA"
+        },
+        {
+          "url": "https://esports.gg/guides/fortnite/fortnite-special-treasure-hour/",
+          "title": "Fortnite announces ‘Special Treasure Hour’ on Dec. 5 before live event",
+          "publisher": "Esports.gg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuV1m4XpWynjEQ6qdyFsGr2WAQV2Y7Fnd-l3Hi6YTVP8yU6wMwuxIzc-drHSM"
+        },
+        {
+          "url": "https://bleedingcool.com/games/fortnites-out-of-time-chapter-finale-event-takes-place-december-5/",
+          "title": "Fortnite's Out of Time Chapter Finale Event Takes Place December 5",
+          "publisher": "Bleeding Cool News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5WhXYGnjkMBUuWcCrlaDSRIGS6BUlQ65WDgIVtgMnyIps4JAPfh-cigmZn4I"
         }
       ]
     },
@@ -46,13 +116,20 @@
       "approx_searches": "200+",
       "published_at": "2026-11-29T06:50:00Z",
       "related_news_urls": [
+        "https://demokratis.co.id/en/pratt-gunn-guardians-four-return",
         "https://screenrant.com/guardians-of-the-galaxy-4-mcu-james-gunn-return-possible/",
-        "https://thedirect.com/article/chris-pratt-star-lord-return-mcu-james-gunn-guardians-4",
-        "https://collider.com/chris-pratt-new-guardians-of-the-galaxy-movie-james-gunn-dc-departure/"
+        "https://foro3d.com/en/2026/noviembre/chris-pratt-quiere-una-cuarta-de-guardianes-tras-la-salida-de-gunn-de.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmaypUaJNgJgAqkUCvqmCqONSIOzAjVBHHbSlfqd8_8_SRZXUSmuo2Zd-VL28",
-      "image_credit": "ScreenRant",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMPER59PxJ0ZitPsDW60u7D9xkTO3GY-QgBH2m7Ns282Au0dZ3N4Fb_nCdNps",
+      "image_credit": "Demokratis.co.id",
       "news": [
+        {
+          "url": "https://demokratis.co.id/en/pratt-gunn-guardians-four-return",
+          "title": "Chris Pratt Backs James Gunn Return for Guardians 4",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMPER59PxJ0ZitPsDW60u7D9xkTO3GY-QgBH2m7Ns282Au0dZ3N4Fb_nCdNps"
+        },
         {
           "url": "https://screenrant.com/guardians-of-the-galaxy-4-mcu-james-gunn-return-possible/",
           "title": "Guardians Of The Galaxy 4 Is Now Possible In The MCU",
@@ -61,18 +138,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmaypUaJNgJgAqkUCvqmCqONSIOzAjVBHHbSlfqd8_8_SRZXUSmuo2Zd-VL28"
         },
         {
-          "url": "https://thedirect.com/article/chris-pratt-star-lord-return-mcu-james-gunn-guardians-4",
-          "title": "Chris Pratt Knows When Star-Lord Will Return To The MCU & Wants James Gunn To Return For Guardians 4",
-          "publisher": "The Direct",
+          "url": "https://foro3d.com/en/2026/noviembre/chris-pratt-quiere-una-cuarta-de-guardianes-tras-la-salida-de-gunn-de.html",
+          "title": "Chris Pratt wants a fourth Guardians after Gunn's departure from DC",
+          "publisher": "Foro3D",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1ETuAJyQnt7fs93jNUdgLcnqOYaoCABANub5RvTVCC-FGljnaFK_AKaffAkE"
-        },
-        {
-          "url": "https://collider.com/chris-pratt-new-guardians-of-the-galaxy-movie-james-gunn-dc-departure/",
-          "title": "‘Guardians of the Galaxy’ Star Wants James Gunn to Return to Marvel After DC Exit",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiMZ9ohkKWGUHyMzSKb6iBV6vFNjA2ptQ_YjlOKGgtbBAhAxkteEqqhNXA86s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaL2vIXNb_qWUBjXrsapCQ9XHwmh_3c9lbzxsHvsX7QPLJe6bFiDZwCLzNpa8"
         }
       ]
     },
@@ -112,48 +182,13 @@
       ]
     },
     {
-      "query": "chapter 3 missions gta 6",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T06:30:00Z",
-      "related_news_urls": [
-        "https://tech.yahoo.com/gaming/articles/randy-wishlist-car-locations-gta-083314767.html",
-        "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
-        "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScafWj9skMqsWlR4hizA2sm_ms0Iz8PtY9nJPof4qVwwg87XVIkQaiON6uNP4",
-      "image_credit": "Yahoo Tech",
-      "news": [
-        {
-          "url": "https://tech.yahoo.com/gaming/articles/randy-wishlist-car-locations-gta-083314767.html",
-          "title": "All Randy’s Wishlist car locations in GTA 6",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScafWj9skMqsWlR4hizA2sm_ms0Iz8PtY9nJPof4qVwwg87XVIkQaiON6uNP4"
-        },
-        {
-          "url": "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
-          "title": "Pegassi Toros GTA 6 Location – Where to Find Randy’s SUV",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHi3tJ7HYU-qvjntV_uZ6aR9fK8J5M9RycSKP6w4mCUfdjYJxnvRESATDzunY"
-        },
-        {
-          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/",
-          "title": "Where to Find All of Randy’s Wishlist Supercars in GTA 6—Car Locations & Tips",
-          "publisher": "Insider Gaming",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCKkyyQugbw078Lz92TrkLbaDIfTqSmFTr0cJ4-l3JC7wYcHOqWVbrda2qEJQ"
-        }
-      ]
-    },
-    {
       "query": "symbols",
       "approx_searches": "200+",
       "published_at": "2026-11-29T06:30:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
         "https://www.cbc.ca/news/canada/montreal/st-pierre-plamondon-slams-manitoba-premier-bill-21-as-legislative-racism-9.7440421",
-        "https://www.ewtnnews.com/world/us/canadian-bishops-deeply-concerned-after-high-court-rules-in-favor-of-religious-symbol-ban"
+        "https://www.osvnews.com/canadian-courts-rule-on-catholic-hospitals-refusal-of-medical-assistance-in-dying-wearing-of-religious-symbols-by-public-servants/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSENXTS6pYkzsMrvBY5fQEwqmuxM_gq7WoZD1mIcr5Zg10_FEJoSRCddSiORDQ",
       "image_credit": "The New York Times",
@@ -173,11 +208,46 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAEF-aLJPY2XR29xjJeJHkMtPeqdwOc9nq9riwLBKr0817YtnQ4IqKCJbEuh0"
         },
         {
-          "url": "https://www.ewtnnews.com/world/us/canadian-bishops-deeply-concerned-after-high-court-rules-in-favor-of-religious-symbol-ban",
-          "title": "Canadian bishops ‘deeply concerned’ after high court rules in favor of religious symbol ban",
-          "publisher": "EWTN News",
+          "url": "https://www.osvnews.com/canadian-courts-rule-on-catholic-hospitals-refusal-of-medical-assistance-in-dying-wearing-of-religious-symbols-by-public-servants/",
+          "title": "Canadian courts rule on MAID at faith-based hospital, religious symbols",
+          "publisher": "OSV News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-E_EQjRgHRnFg6UhC-BrInXE6XrNaBiwupDgr70YxjWPRf0jB9Zk6S9HbrgY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM_hTA-7C-6a7BhCQmUI0aBy_FB_cYi40nvE9EE5yyNOfhNTW0F2pqIGnLwek"
+        }
+      ]
+    },
+    {
+      "query": "elon musk starlink iran",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-29T06:20:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+        "https://www.telegraph.co.uk/us/news/2026/11/29/iran-used-starlink-in-deadly-attack-on-us-soldiers-war/",
+        "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
+          "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/us/news/2026/11/29/iran-used-starlink-in-deadly-attack-on-us-soldiers-war/",
+          "title": "Iran ‘used Musk’s Starlink in deadly attack on US soldiers’",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAYdmZD0r8PgWev4cg1_3E71o7ytXUPfvSIWidGCgKqdDmTFNpp7k4Sgw8iSk"
+        },
+        {
+          "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
+          "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS93VqG9RyVzqfeX5v_yiz8U-uCWfCR7cJbjJZeefkrYA5MsB8tZR-J2247Ktk"
         }
       ]
     },
@@ -217,37 +287,37 @@
       ]
     },
     {
-      "query": "elon musk starlink iran",
-      "approx_searches": "5000+",
+      "query": "qantas boeing 787",
+      "approx_searches": "2000+",
       "published_at": "2026-11-29T06:20:00Z",
       "related_news_urls": [
-        "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-        "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
-        "https://www.news.com.au/world/world-news-live-netanyahu-offers-to-share-israeli-premiership-with-eisenkot/live-coverage/5fecb5bb2411c07cbe91f36556e7bf48"
+        "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
+        "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
+        "https://demokratis.co.id/en/qantas-dreamliner-melbourne-return"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w",
-      "image_credit": "The Washington Post",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI",
+      "image_credit": "airlive",
       "news": [
         {
-          "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-          "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
-          "publisher": "The Washington Post",
+          "url": "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
+          "title": "Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery",
+          "publisher": "airlive",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI"
         },
         {
-          "url": "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
-          "title": "Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says",
-          "publisher": "Fortune",
+          "url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
+          "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff",
+          "publisher": "Simple Flying",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV9Ua5I-WCsBmJFDzRM0Rmp7QmPDTLvpTEjGP5FD5Agpwf_e7App2oT45Vo5I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOJgMhriCxZhln96R69B79XI_LB69sgWM47ZqTO8rlP8OLjfQIk6x1T15_38U"
         },
         {
-          "url": "https://www.news.com.au/world/world-news-live-netanyahu-offers-to-share-israeli-premiership-with-eisenkot/live-coverage/5fecb5bb2411c07cbe91f36556e7bf48",
-          "title": "Six US soldiers dead, Starlink link exposed",
-          "publisher": "News.com.au",
+          "url": "https://demokratis.co.id/en/qantas-dreamliner-melbourne-return",
+          "title": "Qantas Boeing 787 Returns to Melbourne After Debris Alert",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNms0-r1emzvU2mknbUMCL5vKA67v9opcdmpYM_3MhLyf1CpaiFBIztamH2aU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu66bpNW8zSan-F8RBK1xJYt0Ti4E6nbLbMpJgETmTcUUXpJuQ83wlWyAyYuI"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyqvJaZs_GwgErJnwaAaBeyBuMurudRwoPWSEe1Xw8EBUmCf8c5ADncUfOfIU"
-        }
-      ]
-    },
-    {
-      "query": "basket",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T06:10:00Z",
-      "related_news_urls": [
-        "https://goblackbears.com/news/2026/11/28/womens-basketball-sain-scores-24-points-in-loss-to-tulane",
-        "https://tulanegreenwave.com/news/2026/11/28/womens-basketball-wave-rolls-past-maine-to-sweep-daytona-beach-classic",
-        "https://www.pressherald.com/2026/11/28/maine-womens-basketball-falls-to-tulane/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzzPi-hucDCDGLmbCFjffkL3saf8X88padPSfmC9M7Kn7OhGpuEQLLk_3vi9c",
-      "image_credit": "University of Maine Athletics",
-      "news": [
-        {
-          "url": "https://goblackbears.com/news/2026/11/28/womens-basketball-sain-scores-24-points-in-loss-to-tulane",
-          "title": "Sain scores 24 points in loss to Tulane",
-          "publisher": "University of Maine Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzzPi-hucDCDGLmbCFjffkL3saf8X88padPSfmC9M7Kn7OhGpuEQLLk_3vi9c"
-        },
-        {
-          "url": "https://tulanegreenwave.com/news/2026/11/28/womens-basketball-wave-rolls-past-maine-to-sweep-daytona-beach-classic",
-          "title": "Wave Rolls Past Maine to Sweep Daytona Beach Classic",
-          "publisher": "Tulane University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaDpJBMMH9THmj9IQzfJcvHcbVXQ1-wjBmUALFRQMtmRk6Ueb2bGQkXRN4XTo"
-        },
-        {
-          "url": "https://www.pressherald.com/2026/11/28/maine-womens-basketball-falls-to-tulane/",
-          "title": "Maine women’s basketball falls to Tulane",
-          "publisher": "The Portland Press Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9sgD26mLR5eulj0j19NykTEI3Jg3whHqUZJfR7XUoHZCbI3d0eJuNsh06TO0"
-        }
-      ]
-    },
-    {
-      "query": "train",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T06:10:00Z",
-      "related_news_urls": [
-        "https://nypost.com/2026/11/28/us-news/dad-vows-to-never-ride-nyc-subway-again-after-surviving-being-shoved-into-moving-train/",
-        "https://abc7ny.com/post/nypd-seeks-suspect-train-attack-fort-hamilton-parkway/20095900/",
-        "https://nypost.com/2026/11/28/us-news/boy-12-charged-with-attempted-murder-in-brooklyn-subway-attack/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRijkG1Y2glFq4x03fFkLFEiaHXPKV7PQV--QSxjeuJIiczI8TUI9fEAvjozc",
-      "image_credit": "New York Post",
-      "news": [
-        {
-          "url": "https://nypost.com/2026/11/28/us-news/dad-vows-to-never-ride-nyc-subway-again-after-surviving-being-shoved-into-moving-train/",
-          "title": "Terrified dad shoved into moving train vows to never ride NYC subway again — and family decries surge in attacks",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRijkG1Y2glFq4x03fFkLFEiaHXPKV7PQV--QSxjeuJIiczI8TUI9fEAvjozc"
-        },
-        {
-          "url": "https://abc7ny.com/post/nypd-seeks-suspect-train-attack-fort-hamilton-parkway/20095900/",
-          "title": "12-year-old charged in Brooklyn D train attack",
-          "publisher": "ABC7 New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC4odmSBt3uERPcMheRV0-x7_QIbkV0Z3m_RgngZWvXSFeOLudZlJGWVvjgVM"
-        },
-        {
-          "url": "https://nypost.com/2026/11/28/us-news/boy-12-charged-with-attempted-murder-in-brooklyn-subway-attack/",
-          "title": "Boy, 12, charged with attempted murder in brutal, unprovoked NYC subway beatdown",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWX9GIK110MwWYJF_ZwjBnhlo-4CigjXorKhFyT56wBMNAvW_oXaLPHmDdWwY"
         }
       ]
     }
