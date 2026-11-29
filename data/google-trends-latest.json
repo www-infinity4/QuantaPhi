@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T13:30:59.458590Z",
+  "checked_at": "2026-11-29T14:01:08.872670Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "sunderland vs spurs",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T13:10:00Z",
+      "query": "fulham vs bournemouth",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T13:40:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm3egnvne1dyt",
-        "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland",
-        "https://rokerreport.sbnation.com/opinion/160722/score-predictions-spurs-after-europe-can-safc-bounce-back-again"
+        "https://www.bbc.com/sport/football/live/c623jg0g3nz7t",
+        "https://www.sportsgambler.com/betting-tips/football/fulham-vs-bournemouth-prediction-lineups-odds-2026-11-29/",
+        "https://www.skysports.com/football/live-blog/13610967/fulham-vs-bournemouth-live-premier-league-match-updates-free-highlights-news-and-score"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhVF7k6pe4So0WGjLgSvc4Z2zcc6vVdYevxL03RF2orFce470OlQEMyFAEJWM",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReUFMjlKLgXwvQCFHTV_Tc8dxh6w4pRnagY8YneXlcXeHl1VTozBj8EUAigDQ",
       "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cm3egnvne1dyt",
-          "title": "Sunderland vs Tottenham Hotspur: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c623jg0g3nz7t",
+          "title": "Fulham vs Bournemouth: Premier League preview, team news, stats & head-to-head",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhVF7k6pe4So0WGjLgSvc4Z2zcc6vVdYevxL03RF2orFce470OlQEMyFAEJWM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReUFMjlKLgXwvQCFHTV_Tc8dxh6w4pRnagY8YneXlcXeHl1VTozBj8EUAigDQ"
         },
         {
-          "url": "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland",
-          "title": "‘My Tottenham was born’: De Zerbi harks back to opening defeat for Sunderland return",
+          "url": "https://www.sportsgambler.com/betting-tips/football/fulham-vs-bournemouth-prediction-lineups-odds-2026-11-29/",
+          "title": "Fulham vs Bournemouth Prediction, Betting Tips, Lineups & Odds | 29 Nov 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkNjtdDHNe1STnLzIKPlw40TAS5y-PBJ3O-dA700Sx2iRvuGOFRnOwVcK9B18"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13610967/fulham-vs-bournemouth-live-premier-league-match-updates-free-highlights-news-and-score",
+          "title": "Fulham vs Bournemouth LIVE! Premier League match updates, free highlights, news and score",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjwPZM1J1PlAHJpZMRKBEpemPyPhZV9s2r67E7iKWHlmz-c2tXY3GMAFDkPPA"
+        }
+      ]
+    },
+    {
+      "query": "ben stiller",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-29T13:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/25/movies/focker-in-law-review.html",
+        "https://www.rogerebert.com/reviews/focker-in-law-ben-stiller-robert-de-niro-ariana-grande-movie-review-2026",
+        "https://www.cbc.ca/news/entertainment/focker-in-law-review-9.7438169"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsszstR530I47kgHXZLfXbEpU0KsVTAvASN8xQxqsEfaDyRBKZjvAECZt7Uo4",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/25/movies/focker-in-law-review.html",
+          "title": "‘Focker In-Law’ Review: Ariana Grande Steals the Show",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsszstR530I47kgHXZLfXbEpU0KsVTAvASN8xQxqsEfaDyRBKZjvAECZt7Uo4"
+        },
+        {
+          "url": "https://www.rogerebert.com/reviews/focker-in-law-ben-stiller-robert-de-niro-ariana-grande-movie-review-2026",
+          "title": "Focker-in-Law movie review & film summary",
+          "publisher": "Roger Ebert",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR19q58J3234cRPuPo4kVvk4sqtr2o3huTL6uTUVyT1Kb4L6oLwdcEBQIcXO50"
+        },
+        {
+          "url": "https://www.cbc.ca/news/entertainment/focker-in-law-review-9.7438169",
+          "title": "Focker-In-Law isn't terrible. It's just a sitcom",
+          "publisher": "CBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvAoSbPDnTRBWsHOUh_kyMx8UNtAYNgZ1hc5WSCOxa4u9k-G6pdqfY8frWQa8"
+        }
+      ]
+    },
+    {
+      "query": "brighton vs newcastle",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T13:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cmj4re5e481jt",
+        "https://www.newcastleunited.com/en/news/confirmed-line-up-three-changes-for-brighton-clash",
+        "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdf1klH_FQlVouSoeMMZVn44aKKcipal0XvloN7Fu7N_9xKfWw3YGMnCfoq2U",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cmj4re5e481jt",
+          "title": "Brighton & Hove Albion vs Newcastle United: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdf1klH_FQlVouSoeMMZVn44aKKcipal0XvloN7Fu7N_9xKfWw3YGMnCfoq2U"
+        },
+        {
+          "url": "https://www.newcastleunited.com/en/news/confirmed-line-up-three-changes-for-brighton-clash",
+          "title": "Latest. Confirmed line-up: Three changes for Brighton clash",
+          "publisher": "Newcastle United",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-cg3brk-cL046aqIAeTumSct1c76kvOlk_GfP4COFsVpvhQCl4TQD6HvX-4Q"
+        },
+        {
+          "url": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+          "title": "Brighton v Newcastle, Sunderland v Tottenham, and more: Premier League – live",
           "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCKqjsy-PMTke8YrSUrOdVf4WZdDwoB--l7VnJfiFz38K17H1sYCbukq7k0kU"
-        },
-        {
-          "url": "https://rokerreport.sbnation.com/opinion/160722/score-predictions-spurs-after-europe-can-safc-bounce-back-again",
-          "title": "Spurs (H) - Can We Resurge Again In The Prem Today?",
-          "publisher": "Roker Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcV5ukGNPePAIFyEEZl1IDpPKtqgkhBm4duzDFITeQCQ2jwWQtt_tr7YQun6k"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUIkzmDXfGSk51bLTn_y8xqFI-98b83CXXykRvGB0R6ZopGt0s9_ruYn3Ep48"
         }
       ]
     },
     {
-      "query": "sassuolo vs napoli",
+      "query": "severance",
       "approx_searches": "200+",
-      "published_at": "2026-11-29T13:10:00Z",
+      "published_at": "2026-11-29T13:30:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cq99e4p491d5t",
-        "https://www.gazzetta.it/en/football/teams/napoli/news/29-11-2026/napoli-allegri-s-line-up-choices-against-sassuolo-hojlund-on-the-attack-mctominay-kept-place.shtml",
-        "https://www.tufutbolero.com/en/news/d-aversa-on-berardi-i-ve-had-to-hold-him-back-myself-756e2e"
+        "https://www.yahoo.com/entertainment/tv/articles/ben-stiller-finally-breaks-silence-093754629.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRohUY6bGgIOMx12KnLvj4Kpj0CbPWMZGxWMlxZ5zaPaumC5KjFCki0cDOY2Uc",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZRzGqPSiGgkQ4TviWRZdpAnZdPFOaezlTBXMILs8-g9pT9zYqpAMFJsDDTTk",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cq99e4p491d5t",
-          "title": "Watch: Sassuolo v Napoli in Serie A",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRohUY6bGgIOMx12KnLvj4Kpj0CbPWMZGxWMlxZ5zaPaumC5KjFCki0cDOY2Uc"
-        },
-        {
-          "url": "https://www.gazzetta.it/en/football/teams/napoli/news/29-11-2026/napoli-allegri-s-line-up-choices-against-sassuolo-hojlund-on-the-attack-mctominay-kept-place.shtml",
-          "title": "Napoli, Allegri's line-up choices against Sassuolo: Hojlund on the attack, McTominay kept in place",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBG6WSqAI4zdojILQ4XoWL9qktC4Ky9CfaZlgPYbLFqZeLB_vaGRMbqAgxWO8"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/d-aversa-on-berardi-i-ve-had-to-hold-him-back-myself-756e2e",
-          "title": "D'Aversa on Berardi: “I’ve had to hold him back myself”",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqLeO8SjkDbExeS3VFETv3_ciZBkG_d9Dk25di6kMVe9U8sVZSYjuZll1LQMI"
-        }
-      ]
-    },
-    {
-      "query": "feyenoord vs ajax",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T13:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6rmgv3vmjgnt",
-        "https://www.livescore.com/en/news/football/eredivisie/ajax-fans-stoke-tensions-with-sickening-banner-a-day-before-klassieker-against-feyenoord-goal/",
-        "https://news.bet365.com/en-gb/article/football-feyenoord-ajax-prediction-and-tips/2026112712433432969"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8eN4SucRjz3lmLNcmh0FUnWf-xuKLbKhETKwNZNsJgUpdyq7sXowVtx-L898",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6rmgv3vmjgnt",
-          "title": "Feyenoord vs Ajax: Dutch Eredivisie stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8eN4SucRjz3lmLNcmh0FUnWf-xuKLbKhETKwNZNsJgUpdyq7sXowVtx-L898"
-        },
-        {
-          "url": "https://www.livescore.com/en/news/football/eredivisie/ajax-fans-stoke-tensions-with-sickening-banner-a-day-before-klassieker-against-feyenoord-goal/",
-          "title": "Ajax fans stoke tensions with sickening banner a day before Klassieker against Feyenoord",
-          "publisher": "LiveScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCS1LuZpT2csQivdIGCx9A-Y-awppwHewb8MLiGz5zNe43pCSX6lwNIOq2axQ"
-        },
-        {
-          "url": "https://news.bet365.com/en-gb/article/football-feyenoord-ajax-prediction-and-tips/2026112712433432969",
-          "title": "Feyenoord v Ajax Prediction: 9/5 visitors backed for Rotterdam upset",
-          "publisher": "news.bet365.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZJIRq0e28ZNaPHINOeYpH52_hSzQqybOqncmgwDod2RcH_35hbqF7pjMbL7o"
-        }
-      ]
-    },
-    {
-      "query": "ro khanna",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T13:10:00Z",
-      "related_news_urls": [
-        "https://thehill.com/homenews/campaign/6245451-cenk-uygur-ro-khanna-2028-election/",
-        "https://www.politico.com/news/2026/11/26/cenk-uygur-goes-all-in-on-ro-khanna-for-2028-01184321",
-        "https://www.newindiaabroad.com/hindi/news/cenk-uygur-endorses-ro-khanna-for-2028-us-presidential-race"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7YKLGUlfnNxqgcIWsz6tG53j9rN8bW8coARBs_UsNbop0PhWNYjzIeGXXMR8",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/homenews/campaign/6245451-cenk-uygur-ro-khanna-2028-election/",
-          "title": "Cenk Uygur backs Ro Khanna in 2028 race",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7YKLGUlfnNxqgcIWsz6tG53j9rN8bW8coARBs_UsNbop0PhWNYjzIeGXXMR8"
-        },
-        {
-          "url": "https://www.politico.com/news/2026/11/26/cenk-uygur-goes-all-in-on-ro-khanna-for-2028-01184321",
-          "title": "Cenk Uygur goes all in on Ro Khanna for 2028",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYV0oNIKhNpH7uGvOaU7l7GvDNoEM3jQIPJx-dPGe_KMpuAbvDjlHyp67hClc"
-        },
-        {
-          "url": "https://www.newindiaabroad.com/hindi/news/cenk-uygur-endorses-ro-khanna-for-2028-us-presidential-race",
-          "title": "Cenk Uygur endorses Ro Khanna for 2028 U.S. presidential race",
-          "publisher": "New India Abroad",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt6treohsVVbiV9dqBpsS0mVZRtdyyu4mPFA2z3Ol2Ca6whv9_D5BinOO5-ns"
-        }
-      ]
-    },
-    {
-      "query": "liga inglesa",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T13:10:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17574096/arsenal-vs-manchester-city-premier-importancia",
-        "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-arsenal-y-el-manchester-city",
-        "https://www.telemundo.com/deportes/premier-league/premier-league-jornada-12-arsenal-vs-manchester-city-y-los-partidos-cl-rcna611505"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRm4ZSaxaFenX1oVHxUL3b9XqmZeWwYG2svfTi6hc9vMSw5Zb0VwvS6ZCujYOI",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17574096/arsenal-vs-manchester-city-premier-importancia",
-          "title": "¿Arsenal vs Manchester City es el juego más importante de la temporada?",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRm4ZSaxaFenX1oVHxUL3b9XqmZeWwYG2svfTi6hc9vMSw5Zb0VwvS6ZCujYOI"
-        },
-        {
-          "url": "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-arsenal-y-el-manchester-city",
-          "title": "Las posibles alineaciones titulares del partido entre el Arsenal y el Manchester City",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5vM6qUcy3eF_SkSwauefFgKwKX7emgMj6z_lU-EoxlVDUfLAqZCWMd6JZbk4"
-        },
-        {
-          "url": "https://www.telemundo.com/deportes/premier-league/premier-league-jornada-12-arsenal-vs-manchester-city-y-los-partidos-cl-rcna611505",
-          "title": "Premier League Jornada 12: Arsenal vs. Manchester City y los partidos clave por el liderato y el descenso",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj9bsu7CKMYECLOK-2Wu3iqhQn_gDIVFp2kP7FSWDMNfAHAkUPvuKUJsGyDmU"
-        }
-      ]
-    },
-    {
-      "query": "old mount vernon road",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T13:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcwashington.com/news/local/northern-virginia/teen-dies-in-virginia-state-police-pursuit-in-fairfax-county/4188848/",
-        "https://wtop.com/virginia/2026/11/teen-dies-2-injured-in-crash-near-mount-vernon-following-police-pursuit/",
-        "https://www.wusa9.com/article/news/crime/16-year-old-dies-three-people-ejected-from-stolen-car-attempting-to-flee-police-old-mount-vernon-road/65-cdd6d791-665e-48b5-95dc-df3b8c2820f4"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpUIDLTV_Mz09-QEqVJa512nQkvTHtsK8AzkHXClAfHn1yzYbm6huukzH74vM",
-      "image_credit": "NBC4 Washington",
-      "news": [
-        {
-          "url": "https://www.nbcwashington.com/news/local/northern-virginia/teen-dies-in-virginia-state-police-pursuit-in-fairfax-county/4188848/",
-          "title": "Teen dies in Virginia State Police pursuit in Fairfax County",
-          "publisher": "NBC4 Washington",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpUIDLTV_Mz09-QEqVJa512nQkvTHtsK8AzkHXClAfHn1yzYbm6huukzH74vM"
-        },
-        {
-          "url": "https://wtop.com/virginia/2026/11/teen-dies-2-injured-in-crash-near-mount-vernon-following-police-pursuit/",
-          "title": "Teen dies, 2 injured in crash near Mount Vernon following police pursuit",
-          "publisher": "WTOP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVNZpHwUpPhJeJivPG-QKSvab-ai8qD6-YnUFrqH1UHuEW6-PXLzwrBGaO9-4"
-        },
-        {
-          "url": "https://www.wusa9.com/article/news/crime/16-year-old-dies-three-people-ejected-from-stolen-car-attempting-to-flee-police-old-mount-vernon-road/65-cdd6d791-665e-48b5-95dc-df3b8c2820f4",
-          "title": "16-year-old dies, three people ejected from stolen car attempting to flee police near Old Mount Vernon Road, police say",
-          "publisher": "WUSA9",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6ddD-FH06DGD9GYTc96Du6Mtr1KYTANvFP8aBSKVZ32vBe779PNlNzGpfZPM"
-        }
-      ]
-    },
-    {
-      "query": "cleveland weather",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T13:00:00Z",
-      "related_news_urls": [
-        "https://fox8.com/weather/forecast-rainy-weather-for-the-browns-game/",
-        "https://www.cleveland.com/news/2026/11/rain-and-gusty-winds-expected-sunday-into-monday.html",
-        "https://www.cleveland19.com/2026/11/27/northeast-ohio-weather-winter-mix-happening/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhvJvEbC00CtLct1tftb4-yBvuogmwIC2CFVRza85y6ZwM0liV0Va87jTUqAs",
-      "image_credit": "FOX 8 News",
-      "news": [
-        {
-          "url": "https://fox8.com/weather/forecast-rainy-weather-for-the-browns-game/",
-          "title": "FORECAST: Rainy weather for the Browns game",
-          "publisher": "FOX 8 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhvJvEbC00CtLct1tftb4-yBvuogmwIC2CFVRza85y6ZwM0liV0Va87jTUqAs"
-        },
-        {
-          "url": "https://www.cleveland.com/news/2026/11/rain-and-gusty-winds-expected-sunday-into-monday.html",
-          "title": "Rain and gusty winds expected Sunday into Monday",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm3Wv4hup3WtL9qvFfn1iZXBl9Mao854z-Hrt4ACnAJ50msF1iXBjtI1FrZ1c"
-        },
-        {
-          "url": "https://www.cleveland19.com/2026/11/27/northeast-ohio-weather-winter-mix-happening/",
-          "title": "Northeast Ohio Weather: Rain with some snow, better later on",
-          "publisher": "Cleveland 19 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzYQnlqDUi-S3dxGpenwV_LgMk_X3TWvxNJdP_vwpkfqmyDsIGq9IW33lVzUo"
-        }
-      ]
-    },
-    {
-      "query": "jack grealish",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T13:00:00Z",
-      "related_news_urls": [
-        "https://www.dailymail.com/sport/football/article-16316189/Jack-Grealish-returns-Everton.html",
-        "https://www.yardbarker.com/soccer/articles/alongside_grealish_moyes_must_unleash_evertons_new_steven_pienaar/s1_17897_44635104",
-        "https://www.liverpoolecho.co.uk/sport/football/football-news/jack-grealish-everton-vs-liverpool-34970179"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt76fbvd-i732MMz39k1Ybcu4PmfNMuewAQOGNz53W_IvJtVvtwcD2m6sNkDY",
-      "image_credit": "Daily Mail",
-      "news": [
-        {
-          "url": "https://www.dailymail.com/sport/football/article-16316189/Jack-Grealish-returns-Everton.html",
-          "title": "Jack Grealish returns to Everton's action after discipline axe",
-          "publisher": "Daily Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt76fbvd-i732MMz39k1Ybcu4PmfNMuewAQOGNz53W_IvJtVvtwcD2m6sNkDY"
-        },
-        {
-          "url": "https://www.yardbarker.com/soccer/articles/alongside_grealish_moyes_must_unleash_evertons_new_steven_pienaar/s1_17897_44635104",
-          "title": "Alongside Grealish: Moyes must unleash Everton's new Steven Pienaar",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS3Dmjocu6lK-tpKpFb0b9ExKUCLeHGE8JDDYQgIXft8PpI4-3UgCOP6rMISc"
-        },
-        {
-          "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/jack-grealish-everton-vs-liverpool-34970179",
-          "title": "Jack Grealish comment that enraged Liverpool, angry accusation and Wayne Rooney dinner meeting",
-          "publisher": "Liverpool Echo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuseexFlUUCMVd-RB0PWHbeh1wj2l6uL0Mg0rKb2c_j68DfX6HLEdxbNIdNv0"
-        }
-      ]
-    },
-    {
-      "query": "weather houston",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T13:00:00Z",
-      "related_news_urls": [
-        "https://www.click2houston.com/weather/2026/11/28/houston-weekend-weather-mid-70s-saturday-before-a-cold-front-brings-gusty-winds-sunday/",
-        "https://www.yahoo.com/news/weather-news/articles/houston-weather-warmer-sunday-start-000711434.html",
-        "https://www.fox26houston.com/video/fmc-e33vfllqfx81rgwt"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQc5tQrTlBNuawUs9ErLHyRamQ8QSmbrP1Cidu4b-euSEXgBXGeMYSIwJh5fs",
-      "image_credit": "Click2Houston",
-      "news": [
-        {
-          "url": "https://www.click2houston.com/weather/2026/11/28/houston-weekend-weather-mid-70s-saturday-before-a-cold-front-brings-gusty-winds-sunday/",
-          "title": "Houston Weather: cold front Sunday with a chance of storms returning late next week.",
-          "publisher": "Click2Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQc5tQrTlBNuawUs9ErLHyRamQ8QSmbrP1Cidu4b-euSEXgBXGeMYSIwJh5fs"
-        },
-        {
-          "url": "https://www.yahoo.com/news/weather-news/articles/houston-weather-warmer-sunday-start-000711434.html",
-          "title": "Houston weather: Warmer Sunday start before next cold front",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/ben-stiller-finally-breaks-silence-093754629.html",
+          "title": "Ben Stiller finally breaks silence on Severance's infamous Arsenal references",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWKhBcdL1yE5vnmgcSa_lXiDbxrl3EszVhL3DO0Rz2hEQAHPgxnzJQ3NVkPps"
-        },
-        {
-          "url": "https://www.fox26houston.com/video/fmc-e33vfllqfx81rgwt",
-          "title": "Houston weather: Nov. 28 morning forecast",
-          "publisher": "FOX 26 Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQmEYwpsy7l2NBuCkkNvDZ6gz707HwUk0aYGDS-cwFdj3Z0iMFy4sFPUuJ-wE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZRzGqPSiGgkQ4TviWRZdpAnZdPFOaezlTBXMILs8-g9pT9zYqpAMFJsDDTTk"
         }
       ]
     },
     {
-      "query": "elecciones españa 2026",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T13:00:00Z",
+      "query": "sassuolo - napoli",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T13:30:00Z",
       "related_news_urls": [
-        "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-        "https://www.elnuevodia.com/noticias/mundo/fotogalerias/espana-acude-a-las-urnas-asi-se-desarrolla-la-jornada-electoral/",
-        "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html"
+        "https://www.bbc.com/sport/football/live/cm8x0v8vx40gt",
+        "https://www.goal.com/en/news/zambrotta-juventus-it-s-a-shame-to-see-vlahovic-on-11-goals-he-plays-at-ease-at-besiktas/blt33052c1c71a12719",
+        "https://www.besoccer.com/new/fabregas-finds-turin-far-more-welcoming-than-milan-1444345"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CZPlqP1tOuC41p-hoxa-E_h-OTumSolVPBSJZw8arNzjYcO8avguebb7eak",
-      "image_credit": "EL PAÍS",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwKyBkzO5HLbJzk9C2gT1MCNgfFA4mG_vnuEnWI4_JZqzSLA4zyvlr-au2bjI",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-          "title": "Elecciones generales 29N, en directo | La participación a las 14.00 se sitúa en el 45,7%, cinco puntos más que en 2023",
-          "publisher": "EL PAÍS",
+          "url": "https://www.bbc.com/sport/football/live/cm8x0v8vx40gt",
+          "title": "Como vs Juventus: Italian Serie A stats & head-to-head",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CZPlqP1tOuC41p-hoxa-E_h-OTumSolVPBSJZw8arNzjYcO8avguebb7eak"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwKyBkzO5HLbJzk9C2gT1MCNgfFA4mG_vnuEnWI4_JZqzSLA4zyvlr-au2bjI"
         },
         {
-          "url": "https://www.elnuevodia.com/noticias/mundo/fotogalerias/espana-acude-a-las-urnas-asi-se-desarrolla-la-jornada-electoral/",
-          "title": "📷 España acude a las urnas: así se desarrolla la jornada electoral",
-          "publisher": "El Nuevo Día",
+          "url": "https://www.goal.com/en/news/zambrotta-juventus-it-s-a-shame-to-see-vlahovic-on-11-goals-he-plays-at-ease-at-besiktas/blt33052c1c71a12719",
+          "title": "Zambrotta: \"Juventus, it's a shame to see Vlahovic on 11 goals. He plays at ease at Besiktas\"",
+          "publisher": "Goal.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzrGo2_IDeLEBCwb5eRQFpO4_jOd95TOa6xmlpEc0cZvMnBL_zQvrPItcTFEE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh23Pg7OhVh2AoM2fp9_1REvpENKikVq9G_vfQl7iN1F3_2VEJi4fydkzOSiU"
         },
         {
-          "url": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
-          "title": "Elecciones generales en España, en directo: datos de participación, votaciones, jornada electoral 19N y últ...",
-          "publisher": "ABC",
+          "url": "https://www.besoccer.com/new/fabregas-finds-turin-far-more-welcoming-than-milan-1444345",
+          "title": "Fabregas finds Turin far more welcoming than Milan",
+          "publisher": "BeSoccer Livescore",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXPVXYbRCWCzo5qv2avc6_3MYxfgVzuqnz2FvZFWiCa3mB_s4U3HyEiq2w8H0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTdZqRVYIebzZtF60xbCPVXKR7ya-mG0Se4WeSL3vdfpo8tykraHlWkG38Wrc"
+        }
+      ]
+    },
+    {
+      "query": "lil wayne son football game georgia",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T13:30:00Z",
+      "related_news_urls": [
+        "https://www.complex.com/sports/a/markelibert/lil-wayne-son-dwayne-carter-gainesville-playoff",
+        "https://sports.yahoo.com/high-school-sports/articles/rapper-lil-wayne-arrives-georgia-030926159.html",
+        "https://www.usatoday.com/story/sports/high-school/football/2026/11/27/lil-wayne-gainesville-milton-high-school-football-son-dwayne-carter/92987024007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXrhBwJRqHNbhPwNJ8777Ym7V_5zz9PxaWKa3NQg8MPTphywvVDI8CGpfFTdk",
+      "image_credit": "Complex",
+      "news": [
+        {
+          "url": "https://www.complex.com/sports/a/markelibert/lil-wayne-son-dwayne-carter-gainesville-playoff",
+          "title": "Lil Wayne Shows Up to Support Son During Georgia High School Football Playoffs",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXrhBwJRqHNbhPwNJ8777Ym7V_5zz9PxaWKa3NQg8MPTphywvVDI8CGpfFTdk"
+        },
+        {
+          "url": "https://sports.yahoo.com/high-school-sports/articles/rapper-lil-wayne-arrives-georgia-030926159.html",
+          "title": "Rapper Lil Wayne Arrives to Georgia High School Football Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQt0g2F0A0giGy7OgyCXQ9yFR868XyiShIiccUcjuLkZn49_y55xxhAul3Y3s"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/11/27/lil-wayne-gainesville-milton-high-school-football-son-dwayne-carter/92987024007/",
+          "title": "Why Lil Wayne made a surprise appearance at a Georgia high school football game",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHT57mfZ1he4U90qevYGyNOCKiiMM7g81IbM3tTVEeWteWuxAZFJhraZl-znc"
+        }
+      ]
+    },
+    {
+      "query": "pat freiermuth",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T13:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fridays-game-gives-steelers-fans-a-chance-to-chime-in-on-recent-events",
+        "https://steelersnow.com/video/ucs0uaauji3m0",
+        "https://peradaban.id/en/freiermuth-watt-heyward-pregame-message"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHokwt4_oRpE5OCk1gZhJygpJ6uhJwX5HkKRRaQGhc4WtSTvN_jtxrj5ndj1g",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fridays-game-gives-steelers-fans-a-chance-to-chime-in-on-recent-events",
+          "title": "Friday’s game gives Steelers fans a chance to chime in on recent events",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHokwt4_oRpE5OCk1gZhJygpJ6uhJwX5HkKRRaQGhc4WtSTvN_jtxrj5ndj1g"
+        },
+        {
+          "url": "https://steelersnow.com/video/ucs0uaauji3m0",
+          "title": "Pat Freiermuth Reveals Major Motivation in Win Over Broncos",
+          "publisher": "Steelers Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRG7KLVD0RRsSMM_9_CFICjcl1u6K7mzexC67LQza7LjBy87jOOM8NEusJLsJI"
+        },
+        {
+          "url": "https://peradaban.id/en/freiermuth-watt-heyward-pregame-message",
+          "title": "Freiermuth Credits Watt and Heyward for Steelers Rally",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOaYCJJM_c_t3jW6cyKv1x25rwygDti9lDBUvSOqGIvHkPH71OwTpwdb30Kp4"
+        }
+      ]
+    },
+    {
+      "query": "cbs news sunday morning cbs news sunday morning",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T13:30:00Z",
+      "related_news_urls": [
+        "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
+        "https://www.kvue.com/article/weather/forecast/wind-advisory-issued-sunday-gusts-over-40-mph-possible/269-3e04cb08-5dc3-4ab2-9809-034e2efd6e28",
+        "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzselX57ZMoCAMQGH2O00xwHkPLo2sxjkNx0-Vmsq6O5ergr4Wsj-FDzCGB04",
+      "image_credit": "Houston Chronicle",
+      "news": [
+        {
+          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
+          "title": "Weekend cold front coming to Houston. Here’s when it’ll arrive",
+          "publisher": "Houston Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzselX57ZMoCAMQGH2O00xwHkPLo2sxjkNx0-Vmsq6O5ergr4Wsj-FDzCGB04"
+        },
+        {
+          "url": "https://www.kvue.com/article/weather/forecast/wind-advisory-issued-sunday-gusts-over-40-mph-possible/269-3e04cb08-5dc3-4ab2-9809-034e2efd6e28",
+          "title": "Wind Advisory issued for Sunday with gusts over 40 mph possible",
+          "publisher": "KVUE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcPZiUfZUFSNHD9xsGSzlqPZ1_AuFgMfPQe0ri-Tl6nx_Fd6yR4jnTHgpGEV8"
+        },
+        {
+          "url": "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php",
+          "title": "High winds could cause power outages in South Texas on Sunday",
+          "publisher": "San Antonio Express-News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNL8ZzJhZM5oidB0HZlOiaGSEIUY7UM2Ic47tdXtIyc_dMVtPepiqnRoqAsUw"
+        }
+      ]
+    },
+    {
+      "query": "palace vs hull",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T13:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c64gnd9dgzklt",
+        "https://www.reutersconnect.com/item/premier-league-crystal-palace-v-hull-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxMFJSMDY",
+        "https://www.snnewswatch.com/classifieds/announcements-and-events/volunteers-needed/2185242"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7G80itO-osbW5TANvtHfd6fnPDrrZ-YYflB2rjZg3mhVwg9fJrFLhannxc_I",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c64gnd9dgzklt",
+          "title": "Crystal Palace vs Hull City: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7G80itO-osbW5TANvtHfd6fnPDrrZ-YYflB2rjZg3mhVwg9fJrFLhannxc_I"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/premier-league-crystal-palace-v-hull-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQxMFJSMDY",
+          "title": "Licensable picture: Premier League - Crystal Palace v Hull City",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3nzD-MwUucduv7HOBaHju2G8zfy_2Brxb_g5C9ZQSkbR3Ng0FAxi6euA_O5w"
+        },
+        {
+          "url": "https://www.snnewswatch.com/classifieds/announcements-and-events/volunteers-needed/2185242",
+          "title": "Original SOCCER 𝐒treams Reddit SOCCER Hull City Vs Crystal Palace 𝘀treams SOCCER𝐒treams",
+          "publisher": "SNNewsWatch.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqLTrodp7AUB55gNgaUktMLtZ9zPRNCT7ZU7yDFpQ7kODMnn1WQlf-kEP1HPI"
+        }
+      ]
+    },
+    {
+      "query": "scotland vs argentina",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T13:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/rugby-union/articles/cwkgmdpdd25zo",
+        "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+        "https://www.scotsman.com/sport/rugby-union/scotland-braced-for-bizarre-argentina-atmosphere-amid-empty-seats-at-twickenham-9380074"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuzlJEb5rxQNDfM7xaZreb-IQI1IYvJMU61I06Sfrr8dhAyF3MDthUxbdciFY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/rugby-union/articles/cwkgmdpdd25zo",
+          "title": "Scotland v Argentina: Much-changed hosts picked to face Pumas in Nations Championship",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuzlJEb5rxQNDfM7xaZreb-IQI1IYvJMU61I06Sfrr8dhAyF3MDthUxbdciFY"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/scotland-v-argentina-nations-championship-rugby-union-live",
+          "title": "Scotland v Argentina: Nations Championship rugby union – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwmRfH_XpGGLik3_gJxEBqkzacMd-Oz4s-QtK8k1n6PbRHh6Hrh1fkQNiIJbg"
+        },
+        {
+          "url": "https://www.scotsman.com/sport/rugby-union/scotland-braced-for-bizarre-argentina-atmosphere-amid-empty-seats-at-twickenham-9380074",
+          "title": "Scotland braced for ‘bizarre’ Argentina atmosphere amid empty seats at Twickenham",
+          "publisher": "The Scotsman",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_uYSmQWh-V7xf5bhWCuiCNTn_tctosh0qXEjZbYAj9LHiAQA_DY73ROsTeTw"
         }
       ]
     }
