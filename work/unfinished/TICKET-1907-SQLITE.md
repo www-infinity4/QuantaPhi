@@ -304,3 +304,60 @@ acceptance. No Worker version/traffic change, record deletion, index build,
 private export/drain, owner grant renewal, subscription, duplicate installation
 or recovery cart is part of this source repair. Preserve #2162/#2164, every
 existing job and the unresolved dependency/lease gates.
+
+## Continuation · durable result acknowledgement and D1 projection · 2026-11-29 UTC
+
+One continued source session on `fix/brain-result-receipts-1907-20261129`,
+based on merged idle-writer `c5fe86880a77d634e1c37401da459ee337934ae3`.
+Blue source milestone: tested locally; independent review, exact-head CI and
+release evidence are separate gates. Overall progress and remaining sessions
+remain unknown. No production engineering lease/fence/task-session identity or
+expiry was obtained; each remains null.
+
+The actual old signed Moltnook run45091582238/job137422113098 failed
+`IW-20261122-F0E68B20/TASK-1` on provider4006. Its unchanged Actions artifact
+14780694455 independently records `commitSha:null`, no publication, and a
+second `receiptError` reporting D1's maximum account storage limit. Downloaded
+ZIP SHA256 is
+`64e3f62e32188dadb0e8eec5a4718815db0e81c7be8c4ba9f2ca901b399b1416`.
+This explains that historical result failure; it does not identify the current
+Durable Object repository lease or establish current D1 write capacity.
+
+The current result handler saves the fenced canonical receipt and required
+Quant records before projecting D1, but used to throw on the later D1 error.
+It could therefore hide an already-saved result behind an unavailable response;
+an attempted replay then correctly failed the now-ended lease. Four actual
+BrainClock regressions first failed: rejected D1 projection, lost acknowledgement
+after a real SQLite commit, three exhausted CAS conflicts, and activity failure.
+The canonical-transaction/replaced-fence negative control passed before repair.
+
+After the required original result/Quant writes, the handler now acknowledges
+the saved result with only bounded `resultObservations` for unverified ticket
+projection, activity or history. A failed D1 projection defers the optional
+episodic-memory write instead of adding database work. It neither retries an
+uncertain write nor fabricates an updated D1 ticket. The existing owner/run/
+revision-guarded reconciliation reprojects the same receipt after recovery.
+Exhausted conditional projection writes now fail explicitly instead of silently
+claiming to have returned from a successful projection. Source-only Pink result
+acceptance keeps its existing strict projection path.
+
+Canonical receipt/Quant write failures and replaced/expired fences still fail;
+no arbitrary exception text enters the acknowledgement. Required client Quant
+readback remains mandatory. No endpoint, identity, grant, lock release rule,
+payment policy, provider, database schema, retry authority or publication gate
+was changed. This does not clear dependencies or restore inference.
+
+Local validation: seven real BrainClock result-boundary cases; actual existing
+autopilot workflow command167/167; portable runtime/host/import24/24; staging,
+binding and Pink source-review contracts19/19; Worker syntax passed. An extra
+standalone legacy `brain-runner-connection.test.mjs` invocation fails on its
+pre-existing missing `describe` global; that file is unchanged and is not part
+of the passing autopilot command. These are synthetic SQLite/transport fixtures,
+not live D1 writes, production repairs or job completion receipts.
+
+Next: independent source review and exact-head CI, then eligible source merge
+and immutable zero-traffic staging. Preserve the previously failed backend
+candidate's production hold and current original deployment. Actual current
+ticket/dependency recovery, native signed job, model answer, PR and Android
+acceptance require fresh receipts. Existing #2174 storage canary and #2175
+partial direct-tool receipt display remain separate owner-published work.
