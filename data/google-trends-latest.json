@@ -3,28 +3,110 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T09:01:28.051265Z",
+  "checked_at": "2026-11-29T09:31:09.917163Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "gta6 pc",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T08:30:00Z",
+      "query": "dallas weather",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T09:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
-        "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
-        "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online"
+        "https://www.kvue.com/article/weather/forecast/wind-advisory-issued-sunday-gusts-over-40-mph-possible/269-3e04cb08-5dc3-4ab2-9809-034e2efd6e28",
+        "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
+        "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcPZiUfZUFSNHD9xsGSzlqPZ1_AuFgMfPQe0ri-Tl6nx_Fd6yR4jnTHgpGEV8",
+      "image_credit": "KVUE",
       "news": [
         {
-          "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
-          "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
-          "publisher": "BBC",
+          "url": "https://www.kvue.com/article/weather/forecast/wind-advisory-issued-sunday-gusts-over-40-mph-possible/269-3e04cb08-5dc3-4ab2-9809-034e2efd6e28",
+          "title": "Wind Advisory issued for Sunday with gusts over 40 mph possible",
+          "publisher": "KVUE",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcPZiUfZUFSNHD9xsGSzlqPZ1_AuFgMfPQe0ri-Tl6nx_Fd6yR4jnTHgpGEV8"
         },
+        {
+          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
+          "title": "Weekend cold front coming to Houston. Here’s when it’ll arrive",
+          "publisher": "Houston Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzselX57ZMoCAMQGH2O00xwHkPLo2sxjkNx0-Vmsq6O5ergr4Wsj-FDzCGB04"
+        },
+        {
+          "url": "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php",
+          "title": "High winds could cause power outages in South Texas on Sunday",
+          "publisher": "San Antonio Express-News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNL8ZzJhZM5oidB0HZlOiaGSEIUY7UM2Ic47tdXtIyc_dMVtPepiqnRoqAsUw"
+        }
+      ]
+    },
+    {
+      "query": "a24",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T08:50:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/features/club-kid-reggie-absolom-jordan-firstman-harry-potter-audition-1236941846/",
+        "https://pagesix.com/2026/11/28/entertainment/club-kid-child-actor-reggie-absolom-takes-swipe-at-jk-rowling-after-losing-harry-potter-role/",
+        "https://www.news24.com.au/lifestyle/celebrity-life/jk-rowling-is-a-no-14yearold-actor-throws-shade-after-losing-harry-potter-role/news-story/e2158d8583cf90ebcd519a2a501889c5"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1msZ5DUBx24AZ_VQMUflCqsdhI_UFnNoCS5jwzH31Bmshd5WjCko5AUr4z-U",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/features/club-kid-reggie-absolom-jordan-firstman-harry-potter-audition-1236941846/",
+          "title": "'Club Kid' Reggie Absolom on Jordan Firstman and Missing Harry Potter",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1msZ5DUBx24AZ_VQMUflCqsdhI_UFnNoCS5jwzH31Bmshd5WjCko5AUr4z-U"
+        },
+        {
+          "url": "https://pagesix.com/2026/11/28/entertainment/club-kid-child-actor-reggie-absolom-takes-swipe-at-jk-rowling-after-losing-harry-potter-role/",
+          "title": "'Club Kid' child actor Reggie Absolom takes swipe at JK Rowling after losing 'Harry Potter' role",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSj-NRRHQi0bWMLscdLZRPdcFj0mW7eUgE2_MFBNJxrGyetWxeHpNCjnbBdt1Q"
+        },
+        {
+          "url": "https://www.news24.com.au/lifestyle/celebrity-life/jk-rowling-is-a-no-14yearold-actor-throws-shade-after-losing-harry-potter-role/news-story/e2158d8583cf90ebcd519a2a501889c5",
+          "title": "‘J.K. Rowling is a no’: 14-year-old actor throws shade after losing Harry Potter role",
+          "publisher": "News24",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwDsobZOQWgyT1z1pOnoGilzWf3I3t0stBcXp-M54Ownm1GHTRJwIVrpOK0hw"
+        }
+      ]
+    },
+    {
+      "query": "eng vs aus",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T08:40:00Z",
+      "related_news_urls": [
+        "https://www.tallahatchienews.ms/node/490248"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEmp758xSAY7V9rIRa6jJ-CvLNjbRo6YaV5CHyVWfcA2qCtLN702ZYhrtMPco",
+      "image_credit": "tallahatchienews.ms",
+      "news": [
+        {
+          "url": "https://www.tallahatchienews.ms/node/490248",
+          "title": "++[ TODAY] International cricket viewing guide: Australia vs. England Live Stream and broadcasters Ｏｎｌｉｎｅ (29 November 2026)",
+          "publisher": "tallahatchienews.ms",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEmp758xSAY7V9rIRa6jJ-CvLNjbRo6YaV5CHyVWfcA2qCtLN702ZYhrtMPco"
+        }
+      ]
+    },
+    {
+      "query": "gta6 pc",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T08:30:00Z",
+      "related_news_urls": [
+        "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
+        "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online",
+        "https://www.tweaktown.com/news/114940/209gb-gta-6-pc-version-appears-on-russian-torrent-site/index.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFj4Cf1RKDcwTHEBzJJARyVJyJ77G0wHM2pNDlsJx3-t7ikaoQcNiDQ1KypOE",
+      "image_credit": "Mashable",
+      "news": [
         {
           "url": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
           "title": "Unofficial 'GTA 6' PC port makes rapid progress",
@@ -38,6 +120,13 @@
           "publisher": "TechPowerUp",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQubIIrHtxBYME34poqFpQRXK4tgjJ3reoUeI5pHrRy0QJ00KnwsoSTsWtIxE0"
+        },
+        {
+          "url": "https://www.tweaktown.com/news/114940/209gb-gta-6-pc-version-appears-on-russian-torrent-site/index.html",
+          "title": "209GB GTA 6 'PC version' appears on Russian torrent site",
+          "publisher": "TweakTown",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSJshQ0kVed78DSU_MEeYFiSEUPQTOFugjJeAFlFsaj8ahZwLvMMSXS8gvMpo"
         }
       ]
     },
@@ -46,55 +135,48 @@
       "approx_searches": "100+",
       "published_at": "2026-11-29T08:30:00Z",
       "related_news_urls": [
-        "https://www.reuters.com/sports/tennis/musetti-puts-italy-ahead-davis-cup-semi-final-2026-11-27/",
-        "https://www.atptour.com/en/news/italy-czechia-davis-cup-finals-2026-sf",
-        "https://www.daviscup.com/en/news/italy-semifinal-press-conference-musetti-vavassori"
+        "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
+        "https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/",
+        "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvrA49zyGDVCPt5eu0Ng2H_iBYQnnb_jI_xA_kVNcESkSiWBlZWZvXaA6X8Ak",
-      "image_credit": "Reuters",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGPFa821oQOO6QOrxYNpmBuo740LPdvY_p34-0OEHkMq_6cx1caWK7dOkv_UA",
+      "image_credit": "Al Jazeera",
       "news": [
         {
-          "url": "https://www.reuters.com/sports/tennis/musetti-puts-italy-ahead-davis-cup-semi-final-2026-11-27/",
-          "title": "Holders Italy edge out Czechs to reach Davis Cup final again",
+          "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
+          "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGPFa821oQOO6QOrxYNpmBuo740LPdvY_p34-0OEHkMq_6cx1caWK7dOkv_UA"
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/russian-military-flotilla-bound-libya-turns-around-after-warship-sunk-nov-22-2026-11-27/",
+          "title": "EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say",
           "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvrA49zyGDVCPt5eu0Ng2H_iBYQnnb_jI_xA_kVNcESkSiWBlZWZvXaA6X8Ak"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD5MbktAwAutaLEQQcYsX-dhaMorXE7RYpqYGqgw4NdusnOIwuds45s4Mvdk0"
         },
         {
-          "url": "https://www.atptour.com/en/news/italy-czechia-davis-cup-finals-2026-sf",
-          "title": "Musetti pulls off double duty, Italy claws into fourth straight Davis Cup final",
-          "publisher": "ATP Tour",
+          "url": "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434",
+          "title": "Keep Russia-Ukraine war out of the Mediterranean, Italy's Giorgia Meloni tells Volodymyr Zelenskyy",
+          "publisher": "Sky News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNLu4M2reyvG-RItWWgvgIqAzqhyzOoTTVz_sF0xP6q7whcxv3LHN8x0wFOl0"
-        },
-        {
-          "url": "https://www.daviscup.com/en/news/italy-semifinal-press-conference-musetti-vavassori",
-          "title": "Volandri: “We were ready to die” for Italy win",
-          "publisher": "Davis Cup",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOSzM5Wu2WKmP3Tz5Lip7t610QcEJgdc6ScNGpD95Ck890gbN2QHYycT6E4Hs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvPNfGZMzXJTTPkdbQZ7P6Prr8yB8UqrERvJ8qfVyMqCqv9-eqBIDvFsckRwk"
         }
       ]
     },
     {
       "query": "el niño",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-29T08:00:00Z",
       "related_news_urls": [
-        "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
         "https://www.wdsu.com/article/gulf-winter-outlook-el-nino-rain-snow-severe-weather-forecast/74535562",
+        "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
         "https://www.wvtf.org/2026-11-27/the-2026-2027-winter-outlook-el-nino-and-its-impacts-on-virginia"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6JFY23NEIuAkmm3umVFvNepHoI5V-ahrgwQqfQldkhQr55ZkSaeO_4Dd4sH8",
-      "image_credit": "FOX Weather",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEMN-JB6mLBDwBT4kE9eMnWOl4Ovh1u9Z792HkoP9pkgNSw_FKTA7w7S_8YGA",
+      "image_credit": "WDSU",
       "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
-          "title": "Super El Niño fuels cross-country December storm threatening more than 30 million",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6JFY23NEIuAkmm3umVFvNepHoI5V-ahrgwQqfQldkhQr55ZkSaeO_4Dd4sH8"
-        },
         {
           "url": "https://www.wdsu.com/article/gulf-winter-outlook-el-nino-rain-snow-severe-weather-forecast/74535562",
           "title": "Gulf Coast Winter Outlook: What a Strong El Niño Could Mean for Rain, Snow and Severe Weather",
@@ -103,30 +185,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEMN-JB6mLBDwBT4kE9eMnWOl4Ovh1u9Z792HkoP9pkgNSw_FKTA7w7S_8YGA"
         },
         {
+          "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
+          "title": "Super El Niño fuels cross-country December storm threatening more than 30 million",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6JFY23NEIuAkmm3umVFvNepHoI5V-ahrgwQqfQldkhQr55ZkSaeO_4Dd4sH8"
+        },
+        {
           "url": "https://www.wvtf.org/2026-11-27/the-2026-2027-winter-outlook-el-nino-and-its-impacts-on-virginia",
           "title": "The 2026-2027 Winter Outlook: El Nino and its impacts on Virginia",
           "publisher": "WVTF",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUv4P7siSN60s7AeKWEvsON0G8FPxPr3waTPwbEHJxApug74A-w8-NXcPV-_M"
-        }
-      ]
-    },
-    {
-      "query": "aus vs eng",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T08:00:00Z",
-      "related_news_urls": [
-        "https://www.tallahatchienews.ms/node/490248"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEmp758xSAY7V9rIRa6jJ-CvLNjbRo6YaV5CHyVWfcA2qCtLN702ZYhrtMPco",
-      "image_credit": "tallahatchienews.ms",
-      "news": [
-        {
-          "url": "https://www.tallahatchienews.ms/node/490248",
-          "title": "++[ TODAY] International cricket viewing guide: Australia vs. England Live Stream and broadcasters Ｏｎｌｉｎｅ (29 November 2026)",
-          "publisher": "tallahatchienews.ms",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEmp758xSAY7V9rIRa6jJ-CvLNjbRo6YaV5CHyVWfcA2qCtLN702ZYhrtMPco"
         }
       ]
     },
@@ -202,36 +272,36 @@
     },
     {
       "query": "weather winter storm warning",
-      "approx_searches": "5000+",
+      "approx_searches": "500+",
       "published_at": "2026-11-29T07:40:00Z",
       "related_news_urls": [
-        "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65",
-        "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
-        "https://www.cbsnews.com/colorado/news/winter-storm-brings-heavy-snow-to-colorado-mountains-snow-showers-possible-across-denver-metro/"
+        "https://newschannel9.com/weather/stormtrack-9-blog/weather-alert-winter-storm-warning-for-local-plateau-counties",
+        "https://buckrail.com/several-inches-of-snow-coming-to-tetons-yellowstone/",
+        "https://www.mensjournal.com/news/winter-storm-warning-issued-as-up-to-15-inches-of-snow-and-50-mph-winds-head-this-way"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8ExNdTaTscchKXQRdOyY_3FkdZjhLukfYaIDa7VKWiFa8ETD93jGrqLqMR8U",
-      "image_credit": "9News",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAxK8sob6DaP76DyMZh50BiEZ_YsLjX8YMinwV2xRKaXBbWuYNaUzh4Umb6eY",
+      "image_credit": "WTVC",
       "news": [
         {
-          "url": "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65",
-          "title": "'Powerful and dynamic' storm brings wind, cold and snow to Colorado",
-          "publisher": "9News",
+          "url": "https://newschannel9.com/weather/stormtrack-9-blog/weather-alert-winter-storm-warning-for-local-plateau-counties",
+          "title": "Weather Alert: Winter Storm Warning for local Plateau counties",
+          "publisher": "WTVC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8ExNdTaTscchKXQRdOyY_3FkdZjhLukfYaIDa7VKWiFa8ETD93jGrqLqMR8U"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAxK8sob6DaP76DyMZh50BiEZ_YsLjX8YMinwV2xRKaXBbWuYNaUzh4Umb6eY"
         },
         {
-          "url": "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
-          "title": "Thousands without power in Denver as winter storm brings winds, snow",
-          "publisher": "The Denver Post",
+          "url": "https://buckrail.com/several-inches-of-snow-coming-to-tetons-yellowstone/",
+          "title": "Several inches of snow coming to Tetons, Yellowstone",
+          "publisher": "Buckrail - Jackson Hole, news",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-U7cBghwrneJng95niRYLzsl0Gt6inZ_tk8LHyT5NNtAOPDEcSTQoIBLSujA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAUghznccciOkIRt18mlTC1Ze7UdcH69IUpUzr3EcM5KYSylr4bIhO2oDGNA"
         },
         {
-          "url": "https://www.cbsnews.com/colorado/news/winter-storm-brings-heavy-snow-to-colorado-mountains-snow-showers-possible-across-denver-metro/",
-          "title": "Winter storm brings heavy snow to Colorado mountains, snow showers possible across Denver metro",
-          "publisher": "CBS News",
+          "url": "https://www.mensjournal.com/news/winter-storm-warning-issued-as-up-to-15-inches-of-snow-and-50-mph-winds-head-this-way",
+          "title": "Winter Storm Warning Issued as Up to 15 Inches of Snow and 50 mph Winds Head This Way",
+          "publisher": "Men's Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTni7-HKKkMHywWKMTSZrUB-SDiEZvhSR0bGPJVJ4gC0pmw2H-8UafRQqGF7bU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCfOQtv2ZBEWuDAuHzgu6l8dgdrpdBgyEo-0zl8IWgcGf6HkBOA63NCJcTtj8"
         }
       ]
     },
@@ -240,26 +310,19 @@
       "approx_searches": "200+",
       "published_at": "2026-11-29T07:40:00Z",
       "related_news_urls": [
-        "https://www.snnewswatch.com/classifieds/announcements-and-events/volunteers-needed/2184799",
-        "https://www.kitv.com/sports/high-school/waipahu-vs-kapaa-in-d1-football-state-championship/video_8ae21bab-8ec6-5a1e-8859-9021cc3fcb07.html",
-        "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2185028"
+        "https://www.staradvertiser.com/2026/11/28/photo-gallery/prep-football-waipahu-vs-kapaa-11-28-26/",
+        "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2185028",
+        "https://www.khon2.com/cover2/built-ford-tough-match-up/built-ford-tough-matchup-division-i-championship-waipahu-vs-kapaa/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFxyz4TRvAM9OVfymuEOaUZ3-UBafV_AZbI67QnVaFLSD5tZGsFmMLTglW25g",
-      "image_credit": "SNNewsWatch.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3BWcAmUwLidFbSpge1JkkvCXVL0EeEC7O9p3yRaeotGgtstB6fguGBclTTzE",
+      "image_credit": "Honolulu Star-Advertiser",
       "news": [
         {
-          "url": "https://www.snnewswatch.com/classifieds/announcements-and-events/volunteers-needed/2184799",
-          "title": "Hawaii Division I Championship Live Online Waipahu vs Kapa'a Live",
-          "publisher": "SNNewsWatch.com",
+          "url": "https://www.staradvertiser.com/2026/11/28/photo-gallery/prep-football-waipahu-vs-kapaa-11-28-26/",
+          "title": "Prep football: Waipahu vs. Kapaa (11/28/26)",
+          "publisher": "Honolulu Star-Advertiser",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFxyz4TRvAM9OVfymuEOaUZ3-UBafV_AZbI67QnVaFLSD5tZGsFmMLTglW25g"
-        },
-        {
-          "url": "https://www.kitv.com/sports/high-school/waipahu-vs-kapaa-in-d1-football-state-championship/video_8ae21bab-8ec6-5a1e-8859-9021cc3fcb07.html",
-          "title": "Waipahu vs. Kapaa in D1 Football State Championship",
-          "publisher": "KITV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJMkOpC9fVo7acYB6earjGRi5hyVvAwlzcJArEmPX8qJtRBqJ1pq9KLjJxA4E"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3BWcAmUwLidFbSpge1JkkvCXVL0EeEC7O9p3yRaeotGgtstB6fguGBclTTzE"
         },
         {
           "url": "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2185028",
@@ -267,76 +330,13 @@
           "publisher": "Cochrane Eagle",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQot5mVGRg0uPbY3gplci9jKar-BTGXYQtlhjMrmu-Q9GjwOwchBKZjtpwVGH4"
-        }
-      ]
-    },
-    {
-      "query": "alexandra daddario",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T07:40:00Z",
-      "related_news_urls": [
-        "https://people.com/alexandra-daddario-says-becoming-a-mom-helped-her-connect-with-infertility-storyline-in-hershey-exclusive-12276932",
-        "https://people.com/alexandra-daddario-and-finn-wittrock-recall-muddy-hershey-filming-exclusive-12274384",
-        "https://suaragarut.id/en/daddario-catherine-hershey-story"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqlc-0NvI6R86fQo8aDpDpCjrlG9OsIfC0bp_ET7UN6ARPvxziGw7ZxZvP3QQ",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/alexandra-daddario-says-becoming-a-mom-helped-her-connect-with-infertility-storyline-in-hershey-exclusive-12276932",
-          "title": "Alexandra Daddario Says Becoming a Mom Helped Her Connect with ‘Heartbreaking’ Infertility Storyline in Hershey (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqlc-0NvI6R86fQo8aDpDpCjrlG9OsIfC0bp_ET7UN6ARPvxziGw7ZxZvP3QQ"
         },
         {
-          "url": "https://people.com/alexandra-daddario-and-finn-wittrock-recall-muddy-hershey-filming-exclusive-12274384",
-          "title": "Alexandra Daddario and Finn Wittrock Recall Muddy ‘Hershey’ Filming (Exclusive)",
-          "publisher": "People.com",
+          "url": "https://www.khon2.com/cover2/built-ford-tough-match-up/built-ford-tough-matchup-division-i-championship-waipahu-vs-kapaa/",
+          "title": "Built Ford Tough Matchup: Division I Championship – Waipahu vs. Kapaa",
+          "publisher": "KHON2",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9Ql9VpjrItmlp0ed0GccYM-VTkFCWhQRbkzYtRtZPTt6PWMfliw1kLbOdHt0"
-        },
-        {
-          "url": "https://suaragarut.id/en/daddario-catherine-hershey-story",
-          "title": "Alexandra Daddario Discusses Catherine Hershey's Struggles",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5ysp6mTcrxJcQGM8tm_xdiSkbbx6yz1Q2vYHXzXZ55rpmZHVctaiM1InmGlU"
-        }
-      ]
-    },
-    {
-      "query": "blake lively",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T07:10:00Z",
-      "related_news_urls": [
-        "https://sg.news.yahoo.com/blake-lively-shares-photos-her-200445556.html",
-        "https://littlethings.com/entertainment/blake-lively-date-night-selfie-ryan-reynolds-divorce-rumors",
-        "https://www.dailymail.com/tvshowbiz/article-16309365/Blake-Lively-alarming-date-night-selfie-Ryan-Reynolds.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST0Y5XqI2pKUlh6WPEgKX5wwlOFmjaH3CMoYCpBev0a4VWoOp5jqd8T7GzVPc",
-      "image_credit": "Yahoo News Singapore",
-      "news": [
-        {
-          "url": "https://sg.news.yahoo.com/blake-lively-shares-photos-her-200445556.html",
-          "title": "Blake Lively Shares Photos From Her Unexpected and Whimsical Date Night Activity",
-          "publisher": "Yahoo News Singapore",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST0Y5XqI2pKUlh6WPEgKX5wwlOFmjaH3CMoYCpBev0a4VWoOp5jqd8T7GzVPc"
-        },
-        {
-          "url": "https://littlethings.com/entertainment/blake-lively-date-night-selfie-ryan-reynolds-divorce-rumors",
-          "title": "Blake Lively's Latest 'Date Night' Post Has People Questioning Whether Ryan Reynolds Was Even There",
-          "publisher": "LittleThings.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeJggoaaDCuPTvq_NvoM6zg1_oM_toNdV-CQS6sWsWo2VWMnCETT1gMzW6JPY"
-        },
-        {
-          "url": "https://www.dailymail.com/tvshowbiz/article-16309365/Blake-Lively-alarming-date-night-selfie-Ryan-Reynolds.html",
-          "title": "Blake Lively fans spot alarming detail in her date night selfie with husband Ryan Reynolds: 'That is not him!'",
-          "publisher": "Daily Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgpa8Utcp82FFoA9lrGRWhKhcdjvVX1Rw0E1Xa48tfQRCAD8kbCjp4xhyszhc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT02P-vPU6RVxRKX6ZmBS8FQIb6o3QzRYOoEpsgxe-D2R3Fg6nrKT5r16MCyVY"
         }
       ]
     }
