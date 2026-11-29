@@ -161,13 +161,21 @@ direct work or establish recovery. New private-SQLite tests close/reopen the
 state, retain the original encrypted fixture record and marker deadline, and
 permit a new fenced fixture inference only after expiry.
 
-Local existing autopilot selection: 148/148; direct/timeout/routing and actual
+Local existing autopilot selection after the review fix: 149/149; direct/timeout/routing and actual
 SQLite runtime/host/import/listener selection: 71/71; additional owner/work/
 credential/receipt boundaries: 73/73. These use synthetic provider/GitHub
 fixtures; no live inference or GitHub workflow dispatch was made by tests.
 Nine added direct regressions cover cross-lane cooldown, admission/replay,
 non-model access, generic failures, partial submitted work, misleading
 checkpoint text, optional suggestions, stale fencing and SQLite restart.
+
+Independent Pink reproduced malformed legacy runner expiry passing the old
+comparison and creating a shared marker. A new regression failed first with
+`provider_quota_exhausted` instead of `writer_lease_rejected`. The existing
+transactional lease updater now also requires an integer expiry before any
+update, including the shared quota marker. Missing, malformed, non-finite and
+string timestamps are rejected without rewriting the original lease. This
+retains the intended valid-current-lease contract; it grants no new authority.
 
 State: source tested; independent exact-source review, updated-head CI,
 eligible routine source merge and guarded staging remain pending. One

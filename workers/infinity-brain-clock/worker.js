@@ -124,7 +124,7 @@ async function repositoryIsLocked(storage,repository,now){
 async function updateRunnerLease(storage,lease,update){
  return storage.transaction(async tx=>{
   const current=await tx.get(lease.key),now=Date.now();
-  if(current?.leaseId!==lease.leaseId||current.leaseUntil<=now)return null;
+  if(current?.leaseId!==lease.leaseId||!Number.isSafeInteger(current.leaseUntil)||current.leaseUntil<=now)return null;
   const lockKey=current.lockKey||legacyRepositoryLockKey(lease.repository);
   const lock=await tx.get(lockKey);
   if(current.lockKey&&lock?.leaseId!==lease.leaseId)return null;

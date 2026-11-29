@@ -172,6 +172,21 @@ test('a replaced lease cannot publish a shared provider marker after an in-fligh
  assert.deepEqual(memory.get(lease.key),replacement);assert.equal(memory.has('runner-provider-quota:cloudflare-workers-ai'),false);
 });
 
+test('malformed persisted runner expiry cannot publish or renew a shared provider cooldown',async()=>{
+ for(const leaseUntil of [undefined,'not-a-timestamp',String(Date.now()+60000),NaN,Infinity,null]){
+  const lease={key:'malformed-runner',leaseId:'original-fence',leaseUntil,repository:'www-infinity4/QuantaPhi'};
+  const memory=new Map([[lease.key,lease]]);
+  const clock=new BrainClock({storage:testStorage(memory)},{WRITER_AI:{async run(){
+   throw Error('4006: daily free allocation of neurons exhausted');
+  }}});
+  const error=await clock.runnerModel(lease,'original',{}).catch(error=>error.message);
+  assert.equal(error,'writer_lease_rejected');
+  assert.equal(memory.has('runner-provider-quota:cloudflare-workers-ai'),false);
+  assert.equal(memory.get(lease.key).providerQuota,undefined);
+  assert.deepEqual(memory.get(lease.key),lease);
+ }
+});
+
 const directQuotaKey='runner-provider-quota:cloudflare-workers-ai';
 function directQuotaFixture(run){
  const body={action:'assist',repository:'www-infinity4/QuantaPhi',requestId:crypto.randomUUID(),request:'Repair source',mode:'write'};
