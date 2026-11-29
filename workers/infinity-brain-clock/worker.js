@@ -426,6 +426,7 @@ export class BrainClock extends DurableObject{
     .bind(JSON.stringify(updated),ticketStatusFromJobs(updated.color_jobs),Date.now(),receipt.ticketId,owner,row.context_json).run();
    if(saved?.meta?.changes===1)return;
   }
+  throw Error('runner_result_projection_conflict');
  }
  async runner(request){
   const body=await request.json(),runId=body.runId;
@@ -842,19 +843,29 @@ export class BrainClock extends DurableObject{
   const quantIndex=await this.ctx.storage.get('job-quant-index')||[];
   await this.ctx.storage.put('job-quant-index',[{id:quant.id,repository:quant.repository,status:quant.status,updatedAt:quant.updatedAt},...quantIndex.filter(q=>q.id!==quant.id)].slice(0,200));
   try{await this.payWork(quant,body.verificationToken||'')}catch(e){await this.ctx.storage.put('bot-work-credit-error',{when:Date.now(),error:String(e.message).slice(0,200),quantId:quant.id})}
-  await this.projectRunnerResult(receipt);
-  try{
+  // The fenced result and required Quant readback records are already durable.
+  // A failed/uncertain D1 projection must not hide that acknowledgement or
+  // invite a second result mutation. Existing reconciliation reuses this
+  // receipt after storage recovers; it cannot bypass a changed job/run fence.
+  const resultObservations={};
+  try{await this.projectRunnerResult(receipt)}
+  catch{resultObservations.ticketProjection='unverified';}
+  if(resultObservations.ticketProjection)resultObservations.memory='deferred';
+  else try{
     const cooldown=activeRunnerProviderQuota(await this.ctx.storage.get(RUNNER_PROVIDER_QUOTA));
     const memory=await rememberOutcome(cooldown?{...this.env,WRITER_AI:undefined}:this.env,{ownerHash:this.env.WRITER_OWNER_HASH,
       repository:lease.repository,ticketId:lease.ticketId,jobId:lease.jobId,
       status:body.status,task:lease.job.instructions,summary:message,commitSha:receipt.commitSha,occurredAt:Date.now()});
     await this.ctx.storage.put('last-episodic-memory',{when:Date.now(),status:memory.vector,jobId:lease.jobId});
   }catch{
-    await this.ctx.storage.put('last-episodic-memory',{when:Date.now(),status:'blocked_schema_or_binding',jobId:lease.jobId});
+    resultObservations.memory='unverified';
+    try{await this.ctx.storage.put('last-episodic-memory',{when:Date.now(),status:'blocked_schema_or_binding',jobId:lease.jobId})}catch{}
   }
-  await this.emit('pink-panther','purple-pearl',body.status,message,receipt.commitSha?'https://github.com/'+lease.repository+'/commit/'+receipt.commitSha:runUrl);
-  await recordRedBrain(this.ctx.storage,{kind:'runner_receipt',state:body.status,ticketId:lease.ticketId,jobId:lease.jobId,runUrl,commitSha:receipt.commitSha,testsPassed:receipt.testsPassed,reason:message});
-  return Response.json({ok:true});
+  try{await this.emit('pink-panther','purple-pearl',body.status,message,receipt.commitSha?'https://github.com/'+lease.repository+'/commit/'+receipt.commitSha:runUrl)}
+  catch{resultObservations.activity='unverified';}
+  try{await recordRedBrain(this.ctx.storage,{kind:'runner_receipt',state:body.status,ticketId:lease.ticketId,jobId:lease.jobId,runUrl,commitSha:receipt.commitSha,testsPassed:receipt.testsPassed,reason:message})}
+  catch{resultObservations.history='unverified';}
+  return Response.json({ok:true,...(Object.keys(resultObservations).length?{resultObservations}:{})});
  }
  async generatedRepairHasPendingPink(ticketId,context,job,storage=this.ctx.storage){
   if(job.agent!=='greenbeans')return false;
