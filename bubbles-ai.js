@@ -19,6 +19,20 @@ const humanReplies=()=>({
    return 'GitHub rejected the existing Brain credential while checking its account identity. Recheck the linked GitHub credential.';
   if(result.error==='github_repository_creation_http_403')
    return 'GitHub verified the linked account but denied repository creation. Check that credential’s repository creation permission.';
+  // A stopped direct request may already have written source. Display only
+  // bounded receipts tied to the same owner repository and exact commit.
+  if(result.ok===false&&(result.status==='tool_limit_reached'||result.error==='direct_engineer_tool_limit_reached')){
+   const repository=typeof result.repository==='string'&&/^www-infinity4\/[A-Za-z0-9_.-]{1,80}$/.test(result.repository)?result.repository:'';
+   const receipts=repository&&Array.isArray(result.receipts)?result.receipts.slice(0,64).filter(r=>r?.ok===true&&r.repository===repository):[];
+   const commits=receipts.filter(r=>r.status==='committed_unverified'&&/^[a-f0-9]{40}$/.test(r.commitSha||'')&&r.url==='https://github.com/'+repository+'/commit/'+r.commitSha);
+   const commit=commits.at(-1);
+   const pr=commit&&receipts.find(r=>r.status==='pull_request_open'&&r.headSha===commit.commitSha&&Number.isSafeInteger(r.number)&&r.number>0&&r.url==='https://github.com/'+repository+'/pull/'+r.number);
+   return 'Bubbles reached its eight-step engineering limit. The requested build is unfinished.'+
+    (repository?'\nRepository: '+repository:'')+
+    (commit?'\nRecorded source commit: '+commit.url:'\nNo confirmed source commit in this receipt.')+
+    (pr?'\nRecorded pull request: '+pr.url:'\nNo matching pull request confirmed.')+
+    '\nReview saved work before continuing the same task. Tests, merge and deployment are not verified.';
+  }
   if(result.error||!result.ok)return 'GitHub work blocked or unverified: '+
    String(result.error||result.status||'No execution receipt returned').replace(/[\u0000-\u001f]/g,' ').slice(0,150)+
    '. This is the authenticated Brain result, not a successful build. No commit, tests or deployment is claimed.';
