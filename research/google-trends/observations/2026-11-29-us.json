@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T00:01:44.150098Z",
+  "checked_at": "2026-11-29T00:49:07.655668Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "pittsburgh vs california",
+      "query": "faizon brandon",
       "approx_searches": "1000+",
-      "published_at": "2026-11-28T23:40:00Z",
+      "published_at": "2026-11-29T00:30:00Z",
       "related_news_urls": [
-        "https://triblive.com/sports/pitt-wraps-regular-season-against-cal-squad-facing-quarterback-uncertainties-of-its-own/",
-        "https://www.si.com/college/cal/football/cal-pitt-thread-can-bears-salvage-a-victory-in-season-finale-01m8hrdwy1db",
-        "https://sports.yahoo.com/college-football/articles/preview-pitt-vs-cal-gameday-192547328.html"
+        "https://atozsports.com/nashville/volunteers/new-report-vols-suspicion-about-tennessee-plan-against-vanderbilt-regular-season-finale/",
+        "https://www.on3.com/news/tennessee-set-start-george-macintyre-qb-vs-vanderbilt-faizon-brandon-also-expected-play/",
+        "https://sports.yahoo.com/college-football/articles/josh-heupel-tennessee-bold-qb-145500018.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmC5aUL_WlZFhJVqGE0pUWTn-o5n699mgu9gqh8GWBIUxvlitTWpjI-UI7bAo",
-      "image_credit": "TribLIVE.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMt6HK3XYzk_Xq2GxO9WHcIPzVmQmy32Cm7oZn3N9U7nKh9a-AP-SOVLzETdE",
+      "image_credit": "A to Z Sports",
       "news": [
         {
-          "url": "https://triblive.com/sports/pitt-wraps-regular-season-against-cal-squad-facing-quarterback-uncertainties-of-its-own/",
-          "title": "Pitt wraps regular season against Cal squad facing quarterback uncertainties of its own",
-          "publisher": "TribLIVE.com",
+          "url": "https://atozsports.com/nashville/volunteers/new-report-vols-suspicion-about-tennessee-plan-against-vanderbilt-regular-season-finale/",
+          "title": "New report confirms suspicion about Tennessee's plan against Vanderbilt in regular season finale",
+          "publisher": "A to Z Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmC5aUL_WlZFhJVqGE0pUWTn-o5n699mgu9gqh8GWBIUxvlitTWpjI-UI7bAo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMt6HK3XYzk_Xq2GxO9WHcIPzVmQmy32Cm7oZn3N9U7nKh9a-AP-SOVLzETdE"
         },
         {
-          "url": "https://www.si.com/college/cal/football/cal-pitt-thread-can-bears-salvage-a-victory-in-season-finale-01m8hrdwy1db",
-          "title": "Cal-Pitt Thread: Can Bears Salvage a Victory in Season Finale?",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.on3.com/news/tennessee-set-start-george-macintyre-qb-vs-vanderbilt-faizon-brandon-also-expected-play/",
+          "title": "Tennessee set to start George MacIntyre at QB vs. Vanderbilt, Faizon Brandon also expected to play",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtXnNY0K5V6exN9VS-w1adXr0k2QOFksk_eQfNVsKOhkF_V7G4IPwUkpGPWNU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0L56WybKMJ_14BwI97uCorqSS4S_SC655HBhCBwl5ARmCKue_kfGOpDgtsNk"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/preview-pitt-vs-cal-gameday-192547328.html",
-          "title": "PREVIEW: Pitt vs. Cal Gameday",
+          "url": "https://sports.yahoo.com/college-football/articles/josh-heupel-tennessee-bold-qb-145500018.html",
+          "title": "Josh Heupel, Tennessee Make Bold QB Decision for Vanderbilt Game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqom0S-FvzqRbhC0CXztPSXb2nPxiCsmTHuGSCupfhWL9C9Mw8D_5MbOBt2Eo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG--rENSZ5NCvtpTxNwWTzqea9uIl19Mw0sHdZ343mEQFimRdclBjSUa08noM"
         }
       ]
     },
     {
-      "query": "islanders vs flyers",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-28T23:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/islanders/news/game-preview-islanders-at-flyers-nov-28-2026",
-        "https://www.lighthousehockey.com/islanders-news-headlines/45601/islanders-gameday-back-to-back-flyers",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/new-york-islanders-vs-philadelphia-flyers-prediction-odds-2026-11-28/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRavMdfv92C281nz-A60KwG6I3S4J3YpdcPsdQn6m7S1mjsZAoDUJQ2zpw9HKo",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/islanders/news/game-preview-islanders-at-flyers-nov-28-2026",
-          "title": "Game Preview: Islanders at Flyers",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRavMdfv92C281nz-A60KwG6I3S4J3YpdcPsdQn6m7S1mjsZAoDUJQ2zpw9HKo"
-        },
-        {
-          "url": "https://www.lighthousehockey.com/islanders-news-headlines/45601/islanders-gameday-back-to-back-flyers",
-          "title": "Islanders Gameday: Rebound in Philly",
-          "publisher": "Lighthouse Hockey",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvYR_obBCqpICPXGqQWdhHKllZqN9rLSlJM06JoRS71UpWXbhlwOAxahr3vkw"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/new-york-islanders-vs-philadelphia-flyers-prediction-odds-2026-11-28/",
-          "title": "New York Islanders vs Philadelphia Flyers Prediction, Picks & Odds | 28 Nov 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPLdvV_9KRHrOo4DousU32vrAvsxClWp48yaVdCiqO6KtwYq9NngqzSAon2pY"
-        }
-      ]
-    },
-    {
-      "query": "peter porte",
-      "approx_searches": "200+",
-      "published_at": "2026-11-28T23:40:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/de/news/ni66132137/?ref_=nwc_art_perm",
-        "https://www.newsbreak.com/just-jared-291401107/5035647902878-is-peter-porte-single-or-married-meet-the-hallmark-actor-s-husband-longtime-love",
-        "https://www.imdb.com/es/news/ni66132136/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMJGz-Bb6UPqhJwxj_qb508DZ9Yoruycp9ke3QjWsco7I2rnK0tT405aMOPpc",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/de/news/ni66132137/?ref_=nwc_art_perm",
-          "title": "Is Peter Porte Single or Married? Meet the Hallmark Actor’s Husband & Longtime Love!",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMJGz-Bb6UPqhJwxj_qb508DZ9Yoruycp9ke3QjWsco7I2rnK0tT405aMOPpc"
-        },
-        {
-          "url": "https://www.newsbreak.com/just-jared-291401107/5035647902878-is-peter-porte-single-or-married-meet-the-hallmark-actor-s-husband-longtime-love",
-          "title": "Is Peter Porte Single or Married? Meet the Hallmark Actor’s Husband & Longtime Love!",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrlLFX7wX17L8sVhzWQYwkqzWML4aq430EAFcwduwGt8NOLeiGROtBopS2Aho"
-        },
-        {
-          "url": "https://www.imdb.com/es/news/ni66132136/?ref_=nwc_art_perm",
-          "title": "‘The Most Wonderful Secret’ Cast, Plot, Filming Locations & How to Watch the Tammin Sursok & Peter Porte Holiday Movie",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvfY2hKvwItDAI6fJhI96NkiiaOC6N8zKqccAGXYaX4f5lmoSN6XpY42lQy2M"
-        }
-      ]
-    },
-    {
-      "query": "is moussa diabate playing tonight",
+      "query": "cm punk",
       "approx_searches": "500+",
-      "published_at": "2026-11-28T23:30:00Z",
+      "published_at": "2026-11-29T00:30:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/fantasy/basketball/news/hornets-moussa-diabate-now-questionable-saturday/",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/moussa-diabate-illness-is-questionable-to/92998769007/",
-        "https://www.rotowire.com/basketball/headlines/moussa-diabate-injury-now-questionable-saturday-541373"
+        "https://wreg.com/news/local/cm-punk-included-in-wwe-smackdown-return-to-memphis/",
+        "https://lindyssports.com/other-sports/wwe-survivor-series-2026-rock-roman-reigns-wrestlemania-43-setup",
+        "https://www.fightful.com/podcasts/the-rock-returns-bloodline-vs-946-wwe-survivor-series-wargames-full-show-review-highlights/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ02J7wcdMYaVl8O9Ibc1cMljEKQzWUzrva5d-UiNEyWm-HKNN5GxwUHQw0fD8",
+      "image_credit": "WREG.com",
       "news": [
         {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/hornets-moussa-diabate-now-questionable-saturday/",
-          "title": "Hornets' Moussa Diabate: Now questionable Saturday",
-          "publisher": "CBS Sports",
+          "url": "https://wreg.com/news/local/cm-punk-included-in-wwe-smackdown-return-to-memphis/",
+          "title": "CM Punk included in WWE Smackdown return to Memphis",
+          "publisher": "WREG.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ02J7wcdMYaVl8O9Ibc1cMljEKQzWUzrva5d-UiNEyWm-HKNN5GxwUHQw0fD8"
         },
         {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/moussa-diabate-illness-is-questionable-to/92998769007/",
-          "title": "Moussa Diabate (illness) is questionable to …",
-          "publisher": "HoopsHype",
+          "url": "https://lindyssports.com/other-sports/wwe-survivor-series-2026-rock-roman-reigns-wrestlemania-43-setup",
+          "title": "WWE Survivor Series 2026 must set up The Rock vs. Roman Reigns if WrestleMania 43 is the plan",
+          "publisher": "Lyndy's Sports Annuals",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTq0nErO129LNXBtEvMfKFlulf-sJ_Fqu3dR2HpDOqBCLcQ-O5feEsUcygPb84"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0RYnKEE2GC7g6xDTZOLuC0zhh4ra-pTiELdHS4mjblW_u-SGUo4FKeRgn6h8"
         },
         {
-          "url": "https://www.rotowire.com/basketball/headlines/moussa-diabate-injury-now-questionable-saturday-541373",
-          "title": "Moussa Diabate Injury: Now questionable Saturday",
-          "publisher": "RotoWire",
+          "url": "https://www.fightful.com/podcasts/the-rock-returns-bloodline-vs-946-wwe-survivor-series-wargames-full-show-review-highlights/",
+          "title": "The Rock Returns, Bloodline vs. 946 | WWE Survivor Series:: WarGames Full Show Review & Highlights",
+          "publisher": "Fightful",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjpcyVq6cQ0rY-Ohk4AUOUJ-FfZ507Lg350-vapyaffjHuHY7ygZeDoqLFBvA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY52A7eWe2RBhYl3xwp6ri2puMcEA11duKGTWxGsgvzt0PDpmfVptKsjgB1V8"
         }
       ]
     },
     {
-      "query": "jade cargill",
+      "query": "cody rhodes",
       "approx_searches": "500+",
-      "published_at": "2026-11-28T23:30:00Z",
+      "published_at": "2026-11-29T00:30:00Z",
       "related_news_urls": [
-        "https://www.cagesideseats.com/wwe/488783/jade-cargill-wont-do-thumbtacks-spot-first-time-ladder-match-tables-weapons-pain-moves-wwe",
-        "https://www.wrestlinginc.com/2323641/wwe-jade-cargill-cm-punk-best-advice-given/",
-        "https://sports.ndtv.com/us/wwe/jade-cargill-gives-charlotte-flair-and-bayley-credit-ahead-of-survivor-series-12382193"
+        "https://www.foxnews.com/outkick-sports/wwe-star-cody-rhodes-fires-back-criticism-supporting-trumps-presidential-fitness-campaign",
+        "https://www.fightful.com/wrestling/cody-rhodes-heres-my-political-high-horse-i-really-do-like-the-presidents-fitness-council/",
+        "https://bodyslam.net/cody-rhodes-defends-working-with-triple-h-and-the-white-house-for-the-pcsfn-how-ai-can-be-used-in-wrestling/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRY_1-dQcm8Eyrq58U-_Id5i14bRQIKLN5T5cTRJpmSnQX9dsjEaKDm63ktwK4",
-      "image_credit": "Cageside Seats",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJColGpHUYsk6NkHclLIWcZda5zPnDdcu5vQYb5hyAug1cmeX2DKxUbWe92JM",
+      "image_credit": "Fox News",
       "news": [
         {
-          "url": "https://www.cagesideseats.com/wwe/488783/jade-cargill-wont-do-thumbtacks-spot-first-time-ladder-match-tables-weapons-pain-moves-wwe",
-          "title": "Jade Cargill names the one and only wrestling spot that she’ll never do in WWE",
-          "publisher": "Cageside Seats",
+          "url": "https://www.foxnews.com/outkick-sports/wwe-star-cody-rhodes-fires-back-criticism-supporting-trumps-presidential-fitness-campaign",
+          "title": "WWE star Cody Rhodes fires back at criticism for supporting Trump's presidential fitness campaign",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRY_1-dQcm8Eyrq58U-_Id5i14bRQIKLN5T5cTRJpmSnQX9dsjEaKDm63ktwK4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJColGpHUYsk6NkHclLIWcZda5zPnDdcu5vQYb5hyAug1cmeX2DKxUbWe92JM"
         },
         {
-          "url": "https://www.wrestlinginc.com/2323641/wwe-jade-cargill-cm-punk-best-advice-given/",
-          "title": "Jade Cargill Reveals Who Has Given Her The Best Advice In WWE",
-          "publisher": "Wrestling Inc.",
+          "url": "https://www.fightful.com/wrestling/cody-rhodes-heres-my-political-high-horse-i-really-do-like-the-presidents-fitness-council/",
+          "title": "Cody Rhodes: Here’s My Political High Horse, I Really Do Like The President’s Fitness Council",
+          "publisher": "Fightful",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6osaTvFgqUmm5XQ3Bo0GY5MMKZyJpAwbt25Ov3uBjBjSpUP9ZJjQcoB8Q-GU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUyGr-yd_h6OMMWQjUCFB5SeLhzBMBNdUoCOzXrBT5o_W9f2qzp74Itcz6NAE"
         },
         {
-          "url": "https://sports.ndtv.com/us/wwe/jade-cargill-gives-charlotte-flair-and-bayley-credit-ahead-of-survivor-series-12382193",
-          "title": "Jade Cargill Gives Charlotte Flair And Bayley Credit Ahead Of Survivor Series",
-          "publisher": "NDTV Sports",
+          "url": "https://bodyslam.net/cody-rhodes-defends-working-with-triple-h-and-the-white-house-for-the-pcsfn-how-ai-can-be-used-in-wrestling/",
+          "title": "Cody Rhodes Defends Working With Triple H And The White House For The PCSFN, How AI Can Be Used In Wrestling",
+          "publisher": "BodySlam.net",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRg6LRjYH5-nU8bzlb8wClszG9m76ZGa4Z-8l2Cx4LE4Cnhsro82kSvbnshO5k"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZkl4ed1nKscIk9Ed53liJQfA5pOZHSHoP1lp7MPha7cY075t67M0orRdJQIo"
         }
       ]
     },
     {
-      "query": "atlas vs toluca",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-28T23:30:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17572225/toluca-vs-atlas-historial-liga-mx-remontadas-liguilla",
-        "https://www.lavozarizona.com/story/deportes/futbol/2026/11/27/atlas-vs-toluca-liguilla-liga-mx-hora-canal-donde-ver-en-vivo/92982356007/",
-        "https://www.univision.com/noticias/donde-y-a-que-hora-ver-en-vivo-atlas-vs-toluca-y-america-vs-monterrey-de-la-liga-mx-video"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0glXhe2pckkR666AmNyd9x9CDXEZZGvRNKH8ewlLzpmlmutMZkusT15oY46I",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17572225/toluca-vs-atlas-historial-liga-mx-remontadas-liguilla",
-          "title": "Atlas, contra la historia por una remontada en Liguilla",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0glXhe2pckkR666AmNyd9x9CDXEZZGvRNKH8ewlLzpmlmutMZkusT15oY46I"
-        },
-        {
-          "url": "https://www.lavozarizona.com/story/deportes/futbol/2026/11/27/atlas-vs-toluca-liguilla-liga-mx-hora-canal-donde-ver-en-vivo/92982356007/",
-          "title": "¿Dónde ver en vivo Atlas vs Toluca? Semifinales de la Liga MX",
-          "publisher": "azcentral.com and The Arizona Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGGNfKmxOkTxroJZsysacZkgawxOl_dtcBO1XG5mV-uM2eocnveYwQ_mvj4Ss"
-        },
-        {
-          "url": "https://www.univision.com/noticias/donde-y-a-que-hora-ver-en-vivo-atlas-vs-toluca-y-america-vs-monterrey-de-la-liga-mx-video",
-          "title": "¿Dónde y a qué hora ver en vivo el juego Atlas vs. Toluca de la Liga MX?",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkQSxjtlWCyFjlFEzhj8a74hzym5EXap-ogvXukCHHs85gCw-Y6mxlMeyGBGw"
-        }
-      ]
-    },
-    {
-      "query": "ric flair",
-      "approx_searches": "200+",
-      "published_at": "2026-11-28T23:30:00Z",
-      "related_news_urls": [
-        "https://www.menshealth.com/uk/building-muscle/a74548606/ric-flair-500-squat-workout/",
-        "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
-        "https://www.wwe.com/playlist/survivor-series-wargames-2026-highlights"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpaoBM1C-c6TyktZCTQQRT1zKl8Ivu6vE6NV1-c_TVZzrROHquMiBF_av1On0",
-      "image_credit": "Men's Health",
-      "news": [
-        {
-          "url": "https://www.menshealth.com/uk/building-muscle/a74548606/ric-flair-500-squat-workout/",
-          "title": "At 73, Ric Flair Said He Could Do 500 Squats in 12 Minutes – Try His Deck-of-Cards Bodyweight Method",
-          "publisher": "Men's Health",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpaoBM1C-c6TyktZCTQQRT1zKl8Ivu6vE6NV1-c_TVZzrROHquMiBF_av1On0"
-        },
-        {
-          "url": "https://www.espn.com/wwe/story/_/id/50617477/wwe-star-jermaine-haley-known-ring-bronson-reed-dies-38",
-          "title": "WWE star Jermaine Haley, known in ring as Bronson Reed, dies at 38",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQH8ct0X-51isRlSYryCaoc0TrN8jG5zeQdUdbMo16uy0H67FV5uES43sNolc"
-        },
-        {
-          "url": "https://www.wwe.com/playlist/survivor-series-wargames-2026-highlights",
-          "title": "Survivor Series: WarGames 2026 highlights",
-          "publisher": "WWE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0Y1Iv1xbDqFB50QfRv-NjpkiJswZHrADV-a28iw--0OkFCPFwsJQM8TfEr1c"
-        }
-      ]
-    },
-    {
-      "query": "kendall jenner",
+      "query": "seth rollins",
       "approx_searches": "500+",
-      "published_at": "2026-11-28T23:30:00Z",
+      "published_at": "2026-11-29T00:30:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-kylie-jenner-join-hailey-111332534.html",
-        "https://www.news18.com/lifestyle/fashion/om-is-not-just-a-motif-why-kendall-jenners-sarong-has-reopened-the-cultural-appropriation-debate-10441860.html",
-        "https://www.bhaskarenglish.in/entertainment/news/kendall-jenner-trip-photos-om-trishul-beachwear-controversial-criticism-kylie-jenner-139815051.html"
+        "https://bleacherreport.com/articles/25538143-cm-punk-shades-seth-rollins-comment-charlotte-flairs-photo-ahead-wwe-survivor-series",
+        "https://www.foxnews.com/outkick-sports/wwe-cm-punk-leaving-politics-ring-usa-vs-mexico-match-survivor-series-wargames",
+        "https://www.fightful.com/wrestling/cm-punk-reacts-to-team-charlotte-flairs-wargames-photoshoot-this-looks-cool-i-remember-when-my-team-had-no-bitches-on-it/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-lK2fAYU8AwkeEQQ6-GWMNIdhT9TvqDbB11B8cyKz0mlNwy26D3d4r62Bu54",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyF1waU2SfvHG-p0fk1AgyCiiQU6QC4rVQszbKCUNNviprkEVY7nDUwBxF9U4",
+      "image_credit": "Bleacher Report",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kendall-kylie-jenner-join-hailey-111332534.html",
-          "title": "Kendall & Kylie Jenner Join Hailey Bieber for 30th Birthday in the Bahamas",
-          "publisher": "Yahoo",
+          "url": "https://bleacherreport.com/articles/25538143-cm-punk-shades-seth-rollins-comment-charlotte-flairs-photo-ahead-wwe-survivor-series",
+          "title": "CM Punk Shades Seth Rollins in Comment on Charlotte Flair's Photo Ahead of WWE Survivor Series",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-lK2fAYU8AwkeEQQ6-GWMNIdhT9TvqDbB11B8cyKz0mlNwy26D3d4r62Bu54"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyF1waU2SfvHG-p0fk1AgyCiiQU6QC4rVQszbKCUNNviprkEVY7nDUwBxF9U4"
         },
         {
-          "url": "https://www.news18.com/lifestyle/fashion/om-is-not-just-a-motif-why-kendall-jenners-sarong-has-reopened-the-cultural-appropriation-debate-10441860.html",
-          "title": "Om Is Not Just A Motif: Why Kendall Jenner's Sarong Has Reopened The Cultural Appropriation Debate",
-          "publisher": "News18",
+          "url": "https://www.foxnews.com/outkick-sports/wwe-cm-punk-leaving-politics-ring-usa-vs-mexico-match-survivor-series-wargames",
+          "title": "WWE's CM Punk leaving politics out of the ring for USA vs Mexico match at Survivor Series: WarGames",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFYeg9-Wvh_tPq74GGfh_faoCfNoFYl29paZlZmCORKaNCIcRN2P18QF7xvDs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkqtTBV0UfztdOUatdTYi-DvxiW7Rld2QhW-PpCu1lrXsCuxcG0ksvAEKHPxY"
         },
         {
-          "url": "https://www.bhaskarenglish.in/entertainment/news/kendall-jenner-trip-photos-om-trishul-beachwear-controversial-criticism-kylie-jenner-139815051.html",
-          "title": "Kendall Jenner faces backlash over 'Om-Trishul' printed beachwear: Kylie's holiday photos spark controversy...",
-          "publisher": "Bhaskar English",
+          "url": "https://www.fightful.com/wrestling/cm-punk-reacts-to-team-charlotte-flairs-wargames-photoshoot-this-looks-cool-i-remember-when-my-team-had-no-bitches-on-it/",
+          "title": "CM Punk Reacts To Team Charlotte Flair’s WarGames Photoshoot: ‘This Looks Cool. I Remember When My Team Had No Bitches On It’",
+          "publisher": "Fightful",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwchPfc_s8NkALCwfgtP13aR9jAqwgD5wctEEaf1MgqX65FXXbApvbqEsCC-k"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1hVRtMLcr1pHx8KNVHg45KmUZy3WYEv45DXCotiBPdJUgR_n59_9ryBoSA58"
         }
       ]
     },
     {
-      "query": "alexa bliss",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-28T23:20:00Z",
+      "query": "kayd coffman",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T00:30:00Z",
       "related_news_urls": [
-        "https://www.wwe.com/shows/smackdown/2026-11-27",
-        "https://bleacherreport.com/articles/25538072-wwe-smackdown-winners-live-grades-reaction-and-highlights-survivor-series-wargames-2026",
-        "https://sports.yahoo.com/wrestling/articles/wwe-smackdown-tonight-pre-taped-153120262.html"
+        "https://sports.yahoo.com/college-football/articles/despite-couple-shaky-starts-dont-181213052.html",
+        "https://247sports.com/college/michigan-state/article/michigan-state-football-confidence-in-freshman-qb-kayd-coffman-growing-with-every-start-293281543/",
+        "https://statenews.com/article/2026/11/injuries-accelerate-development-of-msu-footballs-younger-players?ct=content_open&cv=cbox_latest"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmvp4beKDjc2pMWWmCTeF5PEvD55HG58XozX_fCyPIz7NRMwK5LlJoP-0AGNU",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWQF-oKJjwWI5MWDsIuHBdMgTuyTOVSFn7GTSwFYDffj5o9pvx64ody0gdUnc",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/despite-couple-shaky-starts-dont-181213052.html",
+          "title": "Despite a couple of shaky starts, don't give up on Kayd Coffman yet",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWQF-oKJjwWI5MWDsIuHBdMgTuyTOVSFn7GTSwFYDffj5o9pvx64ody0gdUnc"
+        },
+        {
+          "url": "https://247sports.com/college/michigan-state/article/michigan-state-football-confidence-in-freshman-qb-kayd-coffman-growing-with-every-start-293281543/",
+          "title": "Confidence in Michigan State freshman QB Kayd Coffman growing with every start",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVGYpGbhh6hrMG6JbZxaGAVt-3jwIWygSMoEI9WiQnrFQpHn4h0ng2P2Emeic"
+        },
+        {
+          "url": "https://statenews.com/article/2026/11/injuries-accelerate-development-of-msu-footballs-younger-players?ct=content_open&cv=cbox_latest",
+          "title": "Injuries accelerate development of MSU football's younger players",
+          "publisher": "The State News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1OvKc_-XpV3UTIqxyc9wxYZIbJgs20IlgvjVtyqFU7ztPwI_38G8cGb2Kfm0"
+        }
+      ]
+    },
+    {
+      "query": "rey mysterio",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T00:20:00Z",
+      "related_news_urls": [
+        "https://www.wwe.com/shows/survivor-series-wargames/2026/team-usa-vs-team-mexico",
+        "https://www.foxnews.com/outkick-sports/wwe-dragon-lee-keeping-guard-chemistry-survivor-series-opponents-comes-question",
+        "https://www.fightful.com/wrestling/dragon-lee-says-wwe-survivor-series-wargames-will-be-an-amazing-night-for-mexicans/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq6SH8WVP0sDh8FQkZ4j8qDfzGnlfVhXO9GK-jmUDTONgxzTy1OVf7b9J7U_I",
       "image_credit": "WWE",
       "news": [
         {
-          "url": "https://www.wwe.com/shows/smackdown/2026-11-27",
-          "title": "SmackDown results: Nov. 27, 2026: Gunther & Zayn defeat Owens & Bálor on the SmackDown before Survivor Series",
+          "url": "https://www.wwe.com/shows/survivor-series-wargames/2026/team-usa-vs-team-mexico",
+          "title": "Team USA vs. Team Mexico (Traditional 5-on-5 Elimination Tag Team Match)",
           "publisher": "WWE",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmvp4beKDjc2pMWWmCTeF5PEvD55HG58XozX_fCyPIz7NRMwK5LlJoP-0AGNU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq6SH8WVP0sDh8FQkZ4j8qDfzGnlfVhXO9GK-jmUDTONgxzTy1OVf7b9J7U_I"
         },
         {
-          "url": "https://bleacherreport.com/articles/25538072-wwe-smackdown-winners-live-grades-reaction-and-highlights-survivor-series-wargames-2026",
-          "title": "WWE SmackDown Winners, Live Grades, Reaction and Highlights Before Survivor Series WarGames 2026",
-          "publisher": "Bleacher Report",
+          "url": "https://www.foxnews.com/outkick-sports/wwe-dragon-lee-keeping-guard-chemistry-survivor-series-opponents-comes-question",
+          "title": "WWE's Dragon Lee keeping his guard up as chemistry between Survivor Series opponents comes into question",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6bmSygCkVyiIonqgU-ekTIEUiAJ1ujIrdj8uaiw1IKhjAZ_DNN9Mji4MCxPk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIVi5mGzQ3ypeeL0Bvhd1ssrTBBb5ltWUTEP-Jbjf0aaGrorW-dmPh18VSfXw"
         },
         {
-          "url": "https://sports.yahoo.com/wrestling/articles/wwe-smackdown-tonight-pre-taped-153120262.html",
-          "title": "WWE SmackDown Tonight Is Pre-Taped — Here Are the Spoilers",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.fightful.com/wrestling/dragon-lee-says-wwe-survivor-series-wargames-will-be-an-amazing-night-for-mexicans/",
+          "title": "Dragon Lee Says WWE Survivor Series: WarGames Will Be ‘An Amazing Night For Mexicans’",
+          "publisher": "Fightful",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLPUKiFcRKD9jwyqAtIL26OVAKTCUzTq8vWjHGgLIN_9ek80n-MryEArPW-jU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReZ2Fa0axOsV8Ao6kJkPzj_EjZ-kDkQ4NoSpuWD2thur36zMuJ7vhsdkxc6dg"
         }
       ]
     },
     {
-      "query": "frankie montas",
+      "query": "el grande americano",
       "approx_searches": "1000+",
-      "published_at": "2026-11-28T23:20:00Z",
+      "published_at": "2026-11-29T00:20:00Z",
       "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
-        "https://www.si.com/mlb/reds/onsi/cincinnati-reds-sign-familiar-face-to-one-year-deal-01m8j7n0vsa2",
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-28/report-frankie-montas-signs-with-reds"
+        "https://www.fightful.com/wrestling/chad-gable-on-a-potential-aaa-return-i-will-pick-and-choose-very-carefully-the-time-and-place-for-the-return-i-have-to-go-back/",
+        "https://www.f4wonline.com/uncategorized/chad-gable-says-he-owes-it-to-aaa-fans-to-return-sooner-than-later/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs6YQq2hk4AmXUyYuVRjCIunMTzZAX1JPBLjSEzY5M57eFbMOmdJipe3vWAOE",
-      "image_credit": "MLB Trade Rumors",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh-XRIfgqE1LiGjqNqTpLlOYzylqNwWAIP0VMAA8QoTrmaileW5-SBw0gKoLQ",
+      "image_credit": "Fightful",
       "news": [
         {
-          "url": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-frankie-montas-2.html",
-          "title": "Reds To Sign Frankie Montas",
-          "publisher": "MLB Trade Rumors",
+          "url": "https://www.fightful.com/wrestling/chad-gable-on-a-potential-aaa-return-i-will-pick-and-choose-very-carefully-the-time-and-place-for-the-return-i-have-to-go-back/",
+          "title": "Chad Gable On A Potential AAA Return: I Will Pick And Choose Very Carefully The Time And Place For The Return, I Have To Go Back",
+          "publisher": "Fightful",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs6YQq2hk4AmXUyYuVRjCIunMTzZAX1JPBLjSEzY5M57eFbMOmdJipe3vWAOE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh-XRIfgqE1LiGjqNqTpLlOYzylqNwWAIP0VMAA8QoTrmaileW5-SBw0gKoLQ"
         },
         {
-          "url": "https://www.si.com/mlb/reds/onsi/cincinnati-reds-sign-familiar-face-to-one-year-deal-01m8j7n0vsa2",
-          "title": "Cincinnati Reds Sign Familiar Face to One-Year Deal",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.f4wonline.com/uncategorized/chad-gable-says-he-owes-it-to-aaa-fans-to-return-sooner-than-later/",
+          "title": "Chad Gable says he owes it to AAA fans to return ‘sooner than later’",
+          "publisher": "F4W/WON",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSu4CF0Jld1TsioUcc00xM11g_e4tSlo8t8ktxRhtz1wa4Ix-z5GN6BUPp7oM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDMWoWD1Cmepr6t-UY2AfXXpWZUNi1YhLpdCJQ4ct5DacXgTmJXleDmNm671o"
+        }
+      ]
+    },
+    {
+      "query": "sec",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T00:20:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
+        "https://sports.yahoo.com/college-football/articles/alabama-tennessee-receive-crushing-sec-123555966.html",
+        "https://www.al.com/alabamafootball/2026/11/these-friday-results-eliminated-alabama-from-sec-championship-race.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqF76CpAHWYjc7xXoOWuCbGtOibqPJ8eSLjZ3edDGoP-gMqmEzN8PAe3efGLY",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/college-football/news/2026-sec-championship-game-texas-georgia/",
+          "title": "2026 SEC Championship Game: Texas gets one last shot at Georgia in contest's final edition",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqF76CpAHWYjc7xXoOWuCbGtOibqPJ8eSLjZ3edDGoP-gMqmEzN8PAe3efGLY"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-28/report-frankie-montas-signs-with-reds",
-          "title": "Report: Frankie Montas signs with Reds",
-          "publisher": "NBC Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/alabama-tennessee-receive-crushing-sec-123555966.html",
+          "title": "Alabama and Tennessee Receive Crushing SEC News Before Rivalry Games Even Begin",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStrD3_E64XAOxoOCmIbAPzWj974ZNJY3tYDDKhBkH2zM_nYBdvKlLhN7Fod58"
+        },
+        {
+          "url": "https://www.al.com/alabamafootball/2026/11/these-friday-results-eliminated-alabama-from-sec-championship-race.html",
+          "title": "These Friday results eliminated Alabama from SEC championship race",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEHOesdk8yqRT6QpK0BruYffj8_hv9SV1kW_ZvlaIJhCyJx9ZMqgQQeoT2kw4"
+        }
+      ]
+    },
+    {
+      "query": "thunder vs bucks",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-29T00:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/bucks-vs-thunder-milwaukees-rookies-230101872.html",
+        "https://www.sportsgambler.com/betting-tips/basketball/oklahoma-city-thunder-vs-milwaukee-bucks-prediction-odds-6019895/",
+        "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/11/28/thunder-vs-bucks-live-updates-highlights-for-saturdays-game/92996330007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLDTghavrKdjFCE9sjf8wqy35-TXQgspEGkTPYx6d7dOigUziAQ7UDqVT6HX4",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/bucks-vs-thunder-milwaukees-rookies-230101872.html",
+          "title": "Bucks vs. Thunder: Milwaukee's rookies in spotlight against MVP",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLDTghavrKdjFCE9sjf8wqy35-TXQgspEGkTPYx6d7dOigUziAQ7UDqVT6HX4"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/oklahoma-city-thunder-vs-milwaukee-bucks-prediction-odds-6019895/",
+          "title": "Oklahoma City Thunder vs Milwaukee Bucks Prediction, Picks & Odds | NBA Saturday",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHWdYI7MSRQXi0Lfm1_OpXdpl7D47EjQV3nIFeQQXB73mGYlBjsuDT7OtZppY"
+        },
+        {
+          "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/11/28/thunder-vs-bucks-live-updates-highlights-for-saturdays-game/92996330007/",
+          "title": "Thunder vs. Bucks: Live updates, highlights for Saturday's game",
+          "publisher": "OKC Thunder Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpe-1F2lOmenuWZzWDW92-hwm4KTOsrjGNcO26IsjMaNqjUqdw_ChTyfgZBB8"
+        }
+      ]
+    },
+    {
+      "query": "uiw vs montana",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T00:10:00Z",
+      "related_news_urls": [
+        "https://nbcmontana.com/sports/grizzlies/montana-opens-fcs-playoffs-against-surging-incarnate-word",
+        "https://www.covers.com/sport/basketball/ncaab/matchup/388378/picks",
+        "https://skylinesportsmt.com/griz-fifth-year-graduate-seniors-set-for-final-game-at-washington-grizzly-stadium/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSo5d32QiPwrPc5U1lWR1Dt6CQNiONiUl0DJD8Asj5YvJEVHjrddijB9KmmsaE",
+      "image_credit": "NBC Montana",
+      "news": [
+        {
+          "url": "https://nbcmontana.com/sports/grizzlies/montana-opens-fcs-playoffs-against-surging-incarnate-word",
+          "title": "Montana opens FCS playoffs against surging Incarnate Word",
+          "publisher": "NBC Montana",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSo5d32QiPwrPc5U1lWR1Dt6CQNiONiUl0DJD8Asj5YvJEVHjrddijB9KmmsaE"
+        },
+        {
+          "url": "https://www.covers.com/sport/basketball/ncaab/matchup/388378/picks",
+          "title": "Incarnate Word Cardinals vs Grand Canyon Lopes Picks, Prop Bets For November 29, 2026 - NCAAB Predictions",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnQDy83MgSUDCaBigEJlsWfNphjb9u-BvM0R-1bF650Pcs2KnRuG6cQksRoXc"
+        },
+        {
+          "url": "https://skylinesportsmt.com/griz-fifth-year-graduate-seniors-set-for-final-game-at-washington-grizzly-stadium/",
+          "title": "Griz fifth-year, graduate seniors set for final game at Washington-Grizzly Stadium",
+          "publisher": "Skyline Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiNPurC9F2IkPG8vzqTgGVRlI5Za-oSIxe0zhpkIISAbktkB97eGrLb5jQz5M"
         }
       ]
     }
