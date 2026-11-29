@@ -3,41 +3,286 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T11:01:06.522187Z",
+  "checked_at": "2026-11-29T11:30:44.456998Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "everton vs liverpool",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T11:10:00Z",
+      "related_news_urls": [
+        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
+        "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
+        "https://www.nytimes.com/athletic/7816568/2026/11/29/liverpool-everton-hill-dickinson/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaLbOf4-XC7StVOy9e8W29LqkHv65ao4Ai1r5PkyZpJxY-qoFm5qFXtqt8x34",
+      "image_credit": "Liverpool FC",
+      "news": [
+        {
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
+          "title": "Team news: Confirmed Liverpool line-up v Everton",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaLbOf4-XC7StVOy9e8W29LqkHv65ao4Ai1r5PkyZpJxY-qoFm5qFXtqt8x34"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/ckjwex22n6qvt",
+          "title": "Premier League LIVE: Build-up, team news, match stats, score updates & live text commentary from across the Premier League",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScm37OOHWjKyIfJQRNjV916zu17bQEjLKvTUM74Ks9SF9Ln4QM6VDVBYtV39c"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7816568/2026/11/29/liverpool-everton-hill-dickinson/",
+          "title": "Liverpool must stamp their dominance on Everton’s new home",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFGkr9fusjuO-duSyGAFEv-_swzRKMZ1aWaH0wnBUmBONOpf0eLgGNbz6tuiE"
+        }
+      ]
+    },
+    {
+      "query": "nvidia stock price prediction 2030",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T11:10:00Z",
+      "related_news_urls": [
+        "https://www.fool.com/investing/2026/11/29/prediction-this-is-what-nvidia-will-be-worth-in-2030/",
+        "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-is-still-paying-the-price-for-the-jensen-huang-ceo-drama-124902053.html",
+        "https://seekingalpha.com/article/4972568-nvidia-valuing-the-jensen-sized-void"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrhSherwdX6XKharIZpq2k7NJVCzINfhDcmSy95Mgmr3WvXA3o5daQzMd-Zkw",
+      "image_credit": "The Motley Fool",
+      "news": [
+        {
+          "url": "https://www.fool.com/investing/2026/11/29/prediction-this-is-what-nvidia-will-be-worth-in-2030/",
+          "title": "Prediction: This Is What Nvidia Will Be Worth in 2030",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrhSherwdX6XKharIZpq2k7NJVCzINfhDcmSy95Mgmr3WvXA3o5daQzMd-Zkw"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-is-still-paying-the-price-for-the-jensen-huang-ceo-drama-124902053.html",
+          "title": "Nvidia stock is still paying the price for the Jensen Huang CEO drama",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAHZCcNz__Vla9SOQxLE0xg7dOFcRLOULJ8nuzWI6njJ0vXalioD3gyz4SjRM"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4972568-nvidia-valuing-the-jensen-sized-void",
+          "title": "Nvidia: Valuing The Jensen-Sized Void (NASDAQ:NVDA)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLXS55L0vng3ohOJFs3icXjyQSVXIklXN86ZvlhAa0tkoxU0cFjDkYo7HmqBo"
+        }
+      ]
+    },
+    {
+      "query": "allegiant air new routes 2027",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T11:10:00Z",
+      "related_news_urls": [
+        "https://crankyflier.com/2026/11/24/allegiant-and-sun-country-show-off-their-network-synergies/",
+        "https://simpleflying.com/allegiant-air-launches-21-new-routes/",
+        "https://northernvirginiamag.com/things-to-do/travel/2026/11/23/budget-airline-announces-new-nonstop-flights-between-dulles-and-florida/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLpsZFc5-gC04OLtxT_2yK9izJGdfg9R52sR1Gyh4qiy8uApzsaVt3y45X5qk",
+      "image_credit": "Cranky Flier",
+      "news": [
+        {
+          "url": "https://crankyflier.com/2026/11/24/allegiant-and-sun-country-show-off-their-network-synergies/",
+          "title": "Allegiant and Sun Country Show Off Their Network Synergies",
+          "publisher": "Cranky Flier",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLpsZFc5-gC04OLtxT_2yK9izJGdfg9R52sR1Gyh4qiy8uApzsaVt3y45X5qk"
+        },
+        {
+          "url": "https://simpleflying.com/allegiant-air-launches-21-new-routes/",
+          "title": "Allegiant Air Launches 21 New Routes: See Full List Now",
+          "publisher": "Simple Flying",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvbxR6D4dW8D8eOn2UUwboWOxUUgrGZdKm7j038U60sPA6FW6mURBaKo_Sn4g"
+        },
+        {
+          "url": "https://northernvirginiamag.com/things-to-do/travel/2026/11/23/budget-airline-announces-new-nonstop-flights-between-dulles-and-florida/",
+          "title": "Budget Airline Announces New Nonstop Flights Between Dulles and Florida",
+          "publisher": "Northern Virginia Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn9XtiQOFFy4dD2Ecx-EiUzLz88XSrQQj_Ja_gyLFIakiRDFkk1qowJZzexrI"
+        }
+      ]
+    },
+    {
+      "query": "wind advisory",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T11:00:00Z",
+      "related_news_urls": [
+        "https://www.whas11.com/article/weather/weather-impact/robust-winds-kentuckiana-sunday-wind-advisory/417-a2dc16d5-0b6a-4e3f-a3fe-2835e3b36799",
+        "https://www.wkrn.com/weather-headlines/tn-forecast/november-28-2026/",
+        "https://www.wsmv.com/2026/11/28/first-alert-weather-rain-gusty-winds-could-impact-middle-tennessee-travel-this-weekend/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqKANQjymuUSeoBYkRfT0QaaoJonvq1HfDZvf0CSYEWjsrRLNEWoV-KYoGy_4",
+      "image_credit": "WHAS11",
+      "news": [
+        {
+          "url": "https://www.whas11.com/article/weather/weather-impact/robust-winds-kentuckiana-sunday-wind-advisory/417-a2dc16d5-0b6a-4e3f-a3fe-2835e3b36799",
+          "title": "Robust winds expected across Kentuckiana Sunday, Wind Advisory issued",
+          "publisher": "WHAS11",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqKANQjymuUSeoBYkRfT0QaaoJonvq1HfDZvf0CSYEWjsrRLNEWoV-KYoGy_4"
+        },
+        {
+          "url": "https://www.wkrn.com/weather-headlines/tn-forecast/november-28-2026/",
+          "title": "Gusty winds, rain and a few strong/severe storms possible Sunday",
+          "publisher": "WKRN News 2",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpZLWDzJRFIFjXDLC-h2oS9UFc0HyNsBTfl4Rqc188Z3ABqWwv0hW8ZBU37jQ"
+        },
+        {
+          "url": "https://www.wsmv.com/2026/11/28/first-alert-weather-rain-gusty-winds-could-impact-middle-tennessee-travel-this-weekend/",
+          "title": "First Alert Weather: Rain and gusty winds could impact Middle Tennessee travel this weekend",
+          "publisher": "WSMV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsLOZov-TDCV1Whz5LKPBM-47cZlkWJkiTIAJpuIkh2ly5NObGJT7PGK5Khh0"
+        }
+      ]
+    },
+    {
+      "query": "taylor sheridan",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T11:00:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/fr/news/ni66122236/",
+        "https://collider.com/the-diplomat-season-4-streaming-success-netflix-november-2026/",
+        "https://www.the-independent.com/arts-entertainment/tv/news/netflix-taylor-sheridan-tulsa-king-b3090316.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ42P3lHlPtiytrCRvJZg9QJQzIEwtiiRf-OXT23RBCmWZ7_7DKmowuyhGSp8",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/fr/news/ni66122236/",
+          "title": "Netflix’s 4-Part Thriller Officially Beats Taylor Sheridan’s Tulsa King With 545 Million Minutes Views",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ42P3lHlPtiytrCRvJZg9QJQzIEwtiiRf-OXT23RBCmWZ7_7DKmowuyhGSp8"
+        },
+        {
+          "url": "https://collider.com/the-diplomat-season-4-streaming-success-netflix-november-2026/",
+          "title": "Netflix’s 10/10 ‘House of Cards’ Replacement Is Officially Taking Over the World",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIJc7BhDppSlzlrCO549KvTxbW_tb8TF3SdB37wnxe-GC33ccqgO3jovVE_Aw"
+        },
+        {
+          "url": "https://www.the-independent.com/arts-entertainment/tv/news/netflix-taylor-sheridan-tulsa-king-b3090316.html",
+          "title": "Yellowstone creator Taylor Sheridan’s new series is bested by Netflix original",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSeo610XB_fwmyfAKcmb4hzQ3WKuSOsIHW6vI_CksRwDw51bR_ykrBf1wfk-0"
+        }
+      ]
+    },
+    {
+      "query": "immigration",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T11:00:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/politics/policy/immigration-crackdown-is-choking-off-the-white-collar-worker-pipeline-02627df8",
+        "https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/",
+        "https://cybernews.com/tech/ibm-stops-sponsoring-h1b-visas/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsVaEaRoqz5kDAHTEI7tBqby2KVyEgtQL-p-H1-6-j3XuLH0DgdGLAo1dgs9A",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/politics/policy/immigration-crackdown-is-choking-off-the-white-collar-worker-pipeline-02627df8",
+          "title": "Immigration Crackdown Is Choking Off the White-Collar Worker Pipeline",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsVaEaRoqz5kDAHTEI7tBqby2KVyEgtQL-p-H1-6-j3XuLH0DgdGLAo1dgs9A"
+        },
+        {
+          "url": "https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship/",
+          "title": "The catch in IBM’s offer to relocate its U.S.-based immigrant workers",
+          "publisher": "Rest of World",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM7nHu-sXQK2BuO0QYaSz5qKe5peEpmVj8JmEeRlo7Uu_E6E6lMF92gS03HCI"
+        },
+        {
+          "url": "https://cybernews.com/tech/ibm-stops-sponsoring-h1b-visas/",
+          "title": "IBM visa sponsorship cuts force relocation decisions",
+          "publisher": "Cybernews",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLgdjdsOeU_CHFMCL4XoufTGrK6Uedda5XSn7NSd-VUH2GMYMrtku-6mP-oXc"
+        }
+      ]
+    },
+    {
+      "query": "reacher neagley spin off series",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T10:40:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/neagley-stream-prime-november-2026/",
+        "https://www.polygon.com/alan-ritchson-reacher-prime-streaming-milestone/",
+        "https://www.imdb.com/it/news/ni66122920/?ref_=ttnw_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeNDcgEsasJKYZSecr4uYq0cr8rLsZOd76kplM-gHYo3oUCqYP-ppML1G_F0A",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/neagley-stream-prime-november-2026/",
+          "title": "Goodbye 'Reacher,' 8-Part Action Spin-Off Remains a Global Streaming Hit Ahead of New Season",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeNDcgEsasJKYZSecr4uYq0cr8rLsZOd76kplM-gHYo3oUCqYP-ppML1G_F0A"
+        },
+        {
+          "url": "https://www.polygon.com/alan-ritchson-reacher-prime-streaming-milestone/",
+          "title": "Alan Ritchson's Reacher Officially Hits Major Milestone Ahead of Season 5",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4Ddx_VH0NMYu55O3VHKmQsXXpnu0fZefjZWutnQcdV_0xOf1SRpvqlxbtdD8"
+        },
+        {
+          "url": "https://www.imdb.com/it/news/ni66122920/?ref_=ttnw_art_perm",
+          "title": "Prime Video Has Its Most-Watched Show of 2026, and It Has Alan Ritchson’s Fists",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIn-rO_CgXIvKM0JMBPeWMnfYZ8tP4O33PhcHl_Id-ifyKDeRBpKcc7h1Rs9Q"
+        }
+      ]
+    },
     {
       "query": "michigan lottery",
       "approx_searches": "200+",
       "published_at": "2026-11-29T10:40:00Z",
       "related_news_urls": [
-        "https://www.freep.com/story/news/lottery/2026/11/28/powerball-numbers-saturday-november-28-2026-results/92761673007/",
-        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-31-million-jackpot-wednesday-november-25-ohio-lottery-winners/95-317184b0-1f90-4851-a5ad-e501c24d0602",
-        "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-saturday-043646758.html"
+        "https://demokratis.co.id/en/michigan-lottery-results-november-28",
+        "https://www.yahoo.com/news/articles/michigan-lottery-daily-3-daily-040039960.html",
+        "https://people.com/man-can-instantly-retire-after-winning-6-million-lottery-prize-12265870"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqPPpabSxlTtMMR_P8BjtPOdlK2mZsN7e3qrJXyWTGa9YbVf3nYBmYKh2t7Q",
-      "image_credit": "Detroit Free Press",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_V0QN8SS4GDRqAox6mJ4Kt16JLhfZxwiL9BbB6YGXZF2LD35qCb-CNTnmmPA",
+      "image_credit": "Demokratis.co.id",
       "news": [
         {
-          "url": "https://www.freep.com/story/news/lottery/2026/11/28/powerball-numbers-saturday-november-28-2026-results/92761673007/",
-          "title": "Powerball winning numbers, results for Saturday, Nov. 28, 2026",
-          "publisher": "Detroit Free Press",
+          "url": "https://demokratis.co.id/en/michigan-lottery-results-november-28",
+          "title": "Michigan Lottery Releases Daily 3 and Daily 4 Results for November 28",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqPPpabSxlTtMMR_P8BjtPOdlK2mZsN7e3qrJXyWTGa9YbVf3nYBmYKh2t7Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_V0QN8SS4GDRqAox6mJ4Kt16JLhfZxwiL9BbB6YGXZF2LD35qCb-CNTnmmPA"
         },
         {
-          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-31-million-jackpot-wednesday-november-25-ohio-lottery-winners/95-317184b0-1f90-4851-a5ad-e501c24d0602",
-          "title": "Winning Powerball numbers for the $31 million jackpot on Nov. 25, 2026: See all the prizes hit in Ohio",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGLdUDv5gexZeDImgkfZ5cVrr2RtRIVkcgtgig82UUe3AvHEYFpEum03kzwfI"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/powerball-see-winning-numbers-saturday-043646758.html",
-          "title": "Powerball: See the winning numbers in Saturday’s $48 million drawing",
+          "url": "https://www.yahoo.com/news/articles/michigan-lottery-daily-3-daily-040039960.html",
+          "title": "Michigan Lottery Daily 3, Daily 4 results for Nov. 27, 2026",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUDc5vHlm7qez_n5cskiaWKh_I6nsF-6STrUXlPX_xXXFOeoUz0PkwW86sIg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvcGwTIMSTmzAsVz3gdxBytLRMTveFfk-nPswTMF5vRx6ShXlpH9T6YGLRD3I"
+        },
+        {
+          "url": "https://people.com/man-can-instantly-retire-after-winning-6-million-lottery-prize-12265870",
+          "title": "Man’s Grandma Always Hoped He’d Win the Lottery. Years After Her Death, He Won So Much He Could Instantly Retire",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-m8EoNJvAjc0NqtPR0xXaRodppi6TOD240DVeWCvzmjFddJlaRcsfSRz_6xU"
         }
       ]
     },
@@ -82,7 +327,7 @@
       "published_at": "2026-11-29T09:50:00Z",
       "related_news_urls": [
         "https://localnewsmatters.org/2026/11/29/weather-service-warns-of-hazardous-beach-conditions-through-monday/",
-        "https://www.fresnobee.com/news/weather-news/article318286437.html",
+        "https://www.modbee.com/news/weather-news/article318286437.html",
         "https://keyt.com/news/weather-news/2026/11/27/high-tides-make-a-splash-in-carpinteria/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSebLySyOoZVgGr87FfH6IoMs0upkb_egzQO-ajkHN_XjkkLRBaqKNjUVInVmg",
@@ -96,11 +341,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSebLySyOoZVgGr87FfH6IoMs0upkb_egzQO-ajkHN_XjkkLRBaqKNjUVInVmg"
         },
         {
-          "url": "https://www.fresnobee.com/news/weather-news/article318286437.html",
+          "url": "https://www.modbee.com/news/weather-news/article318286437.html",
           "title": "UPDATE: The high surf advisory for Malibu Coast and Los Angeles is anticipated to expire at 4 p.m.",
-          "publisher": "Fresno Bee",
+          "publisher": "Modesto Bee",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPxoSGDQeK-tKeZP_wO9P0PLu1_Yg2WV271k-UAUJcKaf4euLDFXb2mzVvfls"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSocZ4N-O5G1fSkYhGp36VF9tvfzBna6KHfn3ZRYXluxutPNhjI4K8UagKEdSE"
         },
         {
           "url": "https://keyt.com/news/weather-news/2026/11/27/high-tides-make-a-splash-in-carpinteria/",
@@ -108,235 +353,6 @@
           "publisher": "News Channel 3-12",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmpTwXMX9hIrkUJtuRv1vn4jmDlhnHfcRdqfXqs-jWSVgQigIm89ph1w5KK98"
-        }
-      ]
-    },
-    {
-      "query": "spain election",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T09:40:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world",
-        "https://www.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down",
-        "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjRbuZPfwDuIysqo6r1cgGkwOXLJYyFRWDl6MEX3aNUI1doW-i26dINDK0dZA",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/world/2026/nov/29/spain-bellwether-election-big-repercussions-europe-world",
-          "title": "Spain’s bellwether election will have big repercussions – for Europe and the world",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjRbuZPfwDuIysqo6r1cgGkwOXLJYyFRWDl6MEX3aNUI1doW-i26dINDK0dZA"
-        },
-        {
-          "url": "https://www.cnn.com/2026/11/27/world/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down",
-          "title": "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkUDRH1Nktzp6_X4HSef3UXhFGgfZu8jRjGFlZpIrc_iQrAlg_Ou9pEilHQY0"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-          "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6jTYAvVvwTyh6mgXdJVBfMIiZHRXyIKjX73XuCj-4PIKOnd-o2EBxqc98Nj0"
-        }
-      ]
-    },
-    {
-      "query": "al pacino",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T09:30:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/best-gangster-movies-no-pacino-de-niro/",
-        "https://demokratis.co.id/en/scarecrow-pacino-hackman-collaboration",
-        "https://faroutmagazine.co.uk/al-pacino-gene-hackman-only-movie-masterpiece-couldnt-stand-each-other/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU10bVFnJR02XrgKbINdhT0ElUuo4yLFeLFN-uuU5kTP07-nW4GiU8O9a5fhc",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/best-gangster-movies-no-pacino-de-niro/",
-          "title": "The 10 Best Gangster Movies That Don't Star Robert De Niro or Al Pacino (#2 Won the Grand Prix at Cannes)",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU10bVFnJR02XrgKbINdhT0ElUuo4yLFeLFN-uuU5kTP07-nW4GiU8O9a5fhc"
-        },
-        {
-          "url": "https://demokratis.co.id/en/scarecrow-pacino-hackman-collaboration",
-          "title": "Scarecrow Highlights Pacino and Hackman's Only Film Collaboration",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg0Q28X1QgC-YKXg7cmzAtoNvdzIY0QECO-mKQfwc8mhrk1iAAmTy6rLpLIqk"
-        },
-        {
-          "url": "https://faroutmagazine.co.uk/al-pacino-gene-hackman-only-movie-masterpiece-couldnt-stand-each-other/",
-          "title": "In 1972, Al Pacino and Gene Hackman worked together for the only time and made a masterpiece. They couldn’t stand each other",
-          "publisher": "Far Out Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyND21yW3CmCMhvcSuJRzIaIyLXL_k82m0QXPIzYi4KswcCq344HCovyBbZKI"
-        }
-      ]
-    },
-    {
-      "query": "cincinnati weather",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T09:30:00Z",
-      "related_news_urls": [
-        "https://www.bengals.com/news/game-preview-2026-week-12-bengals-saints",
-        "https://www.nytimes.com/athletic/7820332/2026/11/29/saints-vs-bengals-stream-how-to-watch-nov-29/",
-        "https://www.wlwt.com/article/wet-and-windy-weather-sunday-in-cincinnati/74555374"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2zMPZicmSTH9Fq4bwOge5oRLV09Zlu-1ziVvcQwzN9zscm-BQc4MKEQagjZE",
-      "image_credit": "Cincinnati Bengals",
-      "news": [
-        {
-          "url": "https://www.bengals.com/news/game-preview-2026-week-12-bengals-saints",
-          "title": "What To Watch For | Saints vs Bengals Week 12",
-          "publisher": "Cincinnati Bengals",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2zMPZicmSTH9Fq4bwOge5oRLV09Zlu-1ziVvcQwzN9zscm-BQc4MKEQagjZE"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7820332/2026/11/29/saints-vs-bengals-stream-how-to-watch-nov-29/",
-          "title": "How to watch Saints vs. Bengals: TV channel and streaming options for November 29",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4URCMOpwihDCndHHksN8XAMxHlekqTOZRA2f2W4RWnLlNswZKaw2Gp8fmgYA"
-        },
-        {
-          "url": "https://www.wlwt.com/article/wet-and-windy-weather-sunday-in-cincinnati/74555374",
-          "title": "Wet and windy weather Sunday in Cincinnati",
-          "publisher": "WLWT",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6DgaUAplvQC91LWLrRMVsE44FxHW7ur8uzaoRw9peFYSjFBfTM27zJFwEyY4"
-        }
-      ]
-    },
-    {
-      "query": "dallas weather",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T09:10:00Z",
-      "related_news_urls": [
-        "https://www.kvue.com/article/weather/forecast/wind-advisory-issued-sunday-gusts-over-40-mph-possible/269-3e04cb08-5dc3-4ab2-9809-034e2efd6e28",
-        "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
-        "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcPZiUfZUFSNHD9xsGSzlqPZ1_AuFgMfPQe0ri-Tl6nx_Fd6yR4jnTHgpGEV8",
-      "image_credit": "KVUE",
-      "news": [
-        {
-          "url": "https://www.kvue.com/article/weather/forecast/wind-advisory-issued-sunday-gusts-over-40-mph-possible/269-3e04cb08-5dc3-4ab2-9809-034e2efd6e28",
-          "title": "Wind Advisory issued for Sunday with gusts over 40 mph possible",
-          "publisher": "KVUE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcPZiUfZUFSNHD9xsGSzlqPZ1_AuFgMfPQe0ri-Tl6nx_Fd6yR4jnTHgpGEV8"
-        },
-        {
-          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
-          "title": "Weekend cold front coming to Houston. Here’s when it’ll arrive",
-          "publisher": "Houston Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzselX57ZMoCAMQGH2O00xwHkPLo2sxjkNx0-Vmsq6O5ergr4Wsj-FDzCGB04"
-        },
-        {
-          "url": "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php",
-          "title": "High winds could cause power outages in South Texas on Sunday",
-          "publisher": "San Antonio Express-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNL8ZzJhZM5oidB0HZlOiaGSEIUY7UM2Ic47tdXtIyc_dMVtPepiqnRoqAsUw"
-        }
-      ]
-    },
-    {
-      "query": "a24",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T08:50:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/features/club-kid-reggie-absolom-jordan-firstman-harry-potter-audition-1236941846/",
-        "https://pagesix.com/2026/11/28/entertainment/club-kid-child-actor-reggie-absolom-takes-swipe-at-jk-rowling-after-losing-harry-potter-role/",
-        "https://www.news24.com.au/lifestyle/celebrity-life/jk-rowling-is-a-no-14yearold-actor-throws-shade-after-losing-harry-potter-role/news-story/e2158d8583cf90ebcd519a2a501889c5"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1msZ5DUBx24AZ_VQMUflCqsdhI_UFnNoCS5jwzH31Bmshd5WjCko5AUr4z-U",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/features/club-kid-reggie-absolom-jordan-firstman-harry-potter-audition-1236941846/",
-          "title": "'Club Kid' Reggie Absolom on Jordan Firstman and Missing Harry Potter",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1msZ5DUBx24AZ_VQMUflCqsdhI_UFnNoCS5jwzH31Bmshd5WjCko5AUr4z-U"
-        },
-        {
-          "url": "https://pagesix.com/2026/11/28/entertainment/club-kid-child-actor-reggie-absolom-takes-swipe-at-jk-rowling-after-losing-harry-potter-role/",
-          "title": "'Club Kid' child actor Reggie Absolom takes swipe at JK Rowling after losing 'Harry Potter' role",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSj-NRRHQi0bWMLscdLZRPdcFj0mW7eUgE2_MFBNJxrGyetWxeHpNCjnbBdt1Q"
-        },
-        {
-          "url": "https://www.news24.com.au/lifestyle/celebrity-life/jk-rowling-is-a-no-14yearold-actor-throws-shade-after-losing-harry-potter-role/news-story/e2158d8583cf90ebcd519a2a501889c5",
-          "title": "‘J.K. Rowling is a no’: 14-year-old actor throws shade after losing Harry Potter role",
-          "publisher": "News24",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwDsobZOQWgyT1z1pOnoGilzWf3I3t0stBcXp-M54Ownm1GHTRJwIVrpOK0hw"
-        }
-      ]
-    },
-    {
-      "query": "eng vs aus",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T08:40:00Z",
-      "related_news_urls": [
-        "https://www.tallahatchienews.ms/node/490274"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTViAuz74yecJjjjZ_96jnvxu0nQSSourWGeRNkYQNOdEM8OifAzVnEZUNJ-mk",
-      "image_credit": "tallahatchienews.ms",
-      "news": [
-        {
-          "url": "https://www.tallahatchienews.ms/node/490274",
-          "title": "++[TV NOW] 𝐇𝐨𝐰 𝐭𝐨 𝐖𝐚𝐭𝐜𝐡 Australia vs. England Live Streams and TV Channels 𝐒𝐭𝐫𝐞𝐚𝐦𝐬 Ｏｎｌｉｎｅ",
-          "publisher": "tallahatchienews.ms",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTViAuz74yecJjjjZ_96jnvxu0nQSSourWGeRNkYQNOdEM8OifAzVnEZUNJ-mk"
-        }
-      ]
-    },
-    {
-      "query": "gta6 pc",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T08:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
-        "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
-        "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
-          "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M"
-        },
-        {
-          "url": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
-          "title": "Unofficial 'GTA 6' PC port makes rapid progress",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFj4Cf1RKDcwTHEBzJJARyVJyJ77G0wHM2pNDlsJx3-t7ikaoQcNiDQ1KypOE"
-        },
-        {
-          "url": "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online",
-          "title": "We Got GTA 6 Online Before GTA 6 Online",
-          "publisher": "TechPowerUp",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQubIIrHtxBYME34poqFpQRXK4tgjJ3reoUeI5pHrRy0QJ00KnwsoSTsWtIxE0"
         }
       ]
     }
