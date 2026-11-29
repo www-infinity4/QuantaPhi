@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T12:01:32.134859Z",
+  "checked_at": "2026-11-29T12:32:57.122929Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "southern california flooding",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T11:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html",
-        "https://weather.com/2026/11/29/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week",
-        "https://www.latimes.com/california/story/2026-11-27/storms-headed-for-southland-heaviest-rain-coming-tuesday-wednesday"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8jF7eTtBhs8MDXU-pchyOkF05UgQCTzMl4juvIbuknkCiNMto8u-qFVXrBg8",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html",
-          "title": "Powerful Storm Is Poised to Inundate Southern California Next Week",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8jF7eTtBhs8MDXU-pchyOkF05UgQCTzMl4juvIbuknkCiNMto8u-qFVXrBg8"
-        },
-        {
-          "url": "https://weather.com/2026/11/29/forecast/national/cross-country-storm-southern-california-monday-forecast-this-week",
-          "title": "Cross-country storm forecast this week: Here's your timing",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJMJ5bSdz3P6040fX4NqIPxIiA8Yv_q6X8w5cacqghk63phpxtmwscvikxnF0"
-        },
-        {
-          "url": "https://www.latimes.com/california/story/2026-11-27/storms-headed-for-southland-heaviest-rain-coming-tuesday-wednesday",
-          "title": "Series of storms headed for Southern California; heaviest rain coming Tuesday, Wednesday",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-myKfR8zKG9wRrpU8LKBUFFiM7Fw5eyNE9BqjLF31H7231DLv267AJtbElts"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 older gamers perspective",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T11:40:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
-        "https://www.thetimes.com/world/europe/article/french-pensioners-grand-theft-auto-six-dp98jx93b",
-        "https://www.kiplinger.com/retirement/happy-retirement/gta-retired-and-ready-to-game-join-the-grand-theft-auto-6-craze"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_FWKGV9diMp3-umFvQOOef2yf2EwA3N9eY8aofaHoNCAHJcbBgUjU3dODXK8",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/games/2026/nov/29/over-40s-gamers-struggling-to-enjoy-gta-vi-world-of-crime",
-          "title": "‘The human in me feels bad’: the over-40s gamers struggling to enjoy GTA VI’s world of crime",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_FWKGV9diMp3-umFvQOOef2yf2EwA3N9eY8aofaHoNCAHJcbBgUjU3dODXK8"
-        },
-        {
-          "url": "https://www.thetimes.com/world/europe/article/french-pensioners-grand-theft-auto-six-dp98jx93b",
-          "title": "Gran theft auto — pensioners trade knitting for robbing and killing",
-          "publisher": "The Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXeWqPh4kVWITSguwS2mUvm1Bz8Y_VfcxsqpyDvAzQpbNOeGCu89-NvinZSLk"
-        },
-        {
-          "url": "https://www.kiplinger.com/retirement/happy-retirement/gta-retired-and-ready-to-game-join-the-grand-theft-auto-6-craze",
-          "title": "Why Grand Theft Auto 6 Might Be the Ultimate Retirement Hobby You Never Expected",
-          "publisher": "Kiplinger",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZAdIOsOa69i7ULdylVA7W_w4bgpKvW4tGa8iXIzJqy6N-sNJu-I5fwgtJaCY"
-        }
-      ]
-    },
-    {
-      "query": "météo",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T11:40:00Z",
-      "related_news_urls": [
-        "https://actus.meteocity.com/previsions-meteo/gel-a-lyon-ce-dimanche-1-degc-le-matin-jusqua-9-degc-lapres-midi-15669",
-        "https://www.radioscoop.com/infos/jusqu-a-moins-3-degres-en-plaine-le-froid-revient-en-auvergne-rhone-alpes_368601",
-        "https://www.leprogres.fr/environnement/2026/11/26/froid-et-gelees-sont-annonces-l-hiver-pointe-son-nez-ce-week-end-dans-la-region"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_h5FWGW21H1RMB3wAWTXURFB_adUuHTdILxO_-Cwf5V1A7L1s-EwCfbzrB7Y",
-      "image_credit": "Météocity",
-      "news": [
-        {
-          "url": "https://actus.meteocity.com/previsions-meteo/gel-a-lyon-ce-dimanche-1-degc-le-matin-jusqua-9-degc-lapres-midi-15669",
-          "title": "Gel à Lyon ce dimanche : −1 °C le matin, jusqu’à 9 °C l’après-midi",
-          "publisher": "Météocity",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_h5FWGW21H1RMB3wAWTXURFB_adUuHTdILxO_-Cwf5V1A7L1s-EwCfbzrB7Y"
-        },
-        {
-          "url": "https://www.radioscoop.com/infos/jusqu-a-moins-3-degres-en-plaine-le-froid-revient-en-auvergne-rhone-alpes_368601",
-          "title": "Jusqu'à moins 3 degrés en plaine : le froid revient en Auvergne-Rhône-Alpes",
-          "publisher": "Radio SCOOP",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOonHaASkJhq5KnGckiBeuGkxVLZmjUW9kqLUMoUIVCBtMcfdBXa0zjYySNOY"
-        },
-        {
-          "url": "https://www.leprogres.fr/environnement/2026/11/26/froid-et-gelees-sont-annonces-l-hiver-pointe-son-nez-ce-week-end-dans-la-region",
-          "title": "Météo. Froid et gelées sont annoncés : l’hiver pointe son nez ce week-end dans la région",
-          "publisher": "Le Progrès",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtTceDHkQOAtxXaHxlpcC_2MoGdA632rPcoLEnR1HimILc1Pv6CAmzQNDO-jg"
-        }
-      ]
-    },
-    {
-      "query": "local weather",
+      "query": "warren buffett bear market advice",
       "approx_searches": "100+",
-      "published_at": "2026-11-29T11:40:00Z",
+      "published_at": "2026-11-29T12:10:00Z",
       "related_news_urls": [
-        "https://www.whas11.com/article/weather/weather-impact/robust-winds-kentuckiana-sunday-wind-advisory/417-a2dc16d5-0b6a-4e3f-a3fe-2835e3b36799",
-        "https://www.wkrn.com/weather-headlines/tn-forecast/november-28-2026/",
-        "https://www.wate.com/weather-news/a-rainy-and-windy-sunday-across-east-tn/"
+        "https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/",
+        "https://247wallst.com/investing/2026/11/26/if-the-ai-stock-crash-is-just-beginning-warren-buffett-says-this-is-the-warning-investors-should-remember/",
+        "https://www.heygotrade.com/en/news/sp-500-doubled-5-years-after-2000-2002-bear-market/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqKANQjymuUSeoBYkRfT0QaaoJonvq1HfDZvf0CSYEWjsrRLNEWoV-KYoGy_4",
-      "image_credit": "WHAS11",
-      "news": [
-        {
-          "url": "https://www.whas11.com/article/weather/weather-impact/robust-winds-kentuckiana-sunday-wind-advisory/417-a2dc16d5-0b6a-4e3f-a3fe-2835e3b36799",
-          "title": "Robust winds expected across Kentuckiana Sunday, Wind Advisory issued",
-          "publisher": "WHAS11",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqKANQjymuUSeoBYkRfT0QaaoJonvq1HfDZvf0CSYEWjsrRLNEWoV-KYoGy_4"
-        },
-        {
-          "url": "https://www.wkrn.com/weather-headlines/tn-forecast/november-28-2026/",
-          "title": "Gusty winds, rain and a few strong/severe storms possible Sunday",
-          "publisher": "WKRN News 2",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpZLWDzJRFIFjXDLC-h2oS9UFc0HyNsBTfl4Rqc188Z3ABqWwv0hW8ZBU37jQ"
-        },
-        {
-          "url": "https://www.wate.com/weather-news/a-rainy-and-windy-sunday-across-east-tn/",
-          "title": "A rainy and windy Sunday across East TN",
-          "publisher": "WATE 6 On Your Side",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE200Q8OJPWiHt0K7qyLmsMQMXGajy-szWz0Jmk0MWgD2CGmFnURqUC6bDvLM"
-        }
-      ]
-    },
-    {
-      "query": "udinese vs fiorentina",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T11:20:00Z",
-      "related_news_urls": [
-        "https://www.goal.com/en/news/udinese-zanetti-alaba-can-also-play-as-a-no-10-but-he-must-be-fit-we-must-not-lose-our-humility/blt3ba188438803ebb7",
-        "https://onefootball.com/en/news/fiorentina-no-room-for-error-the-whole-season-is-at-stake-in-udine-43862464",
-        "https://www.tufutbolero.com/en/news/udinese-fiorentina-udinese-arrive-with-three-absences-and-feb442"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh_cxxc8VTQoujuYpHPgMmoMmjMiLgCO3855Ifnp7-Rut9ijX0_vUP2ypsl6s",
-      "image_credit": "Goal.com",
-      "news": [
-        {
-          "url": "https://www.goal.com/en/news/udinese-zanetti-alaba-can-also-play-as-a-no-10-but-he-must-be-fit-we-must-not-lose-our-humility/blt3ba188438803ebb7",
-          "title": "Udinese, Zanetti: \"Alaba can also play as a No. 10, but he must be fit. We must not lose our humility\"",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh_cxxc8VTQoujuYpHPgMmoMmjMiLgCO3855Ifnp7-Rut9ijX0_vUP2ypsl6s"
-        },
-        {
-          "url": "https://onefootball.com/en/news/fiorentina-no-room-for-error-the-whole-season-is-at-stake-in-udine-43862464",
-          "title": "Fiorentina, no room for error: the whole season is at stake in Udine",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJpEIbo_nxiMJ7GhYBKJ1Lte9Ns30XDggpQoR9pcPWhUbnJlnrjojhrrwviIo"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/udinese-fiorentina-udinese-arrive-with-three-absences-and-feb442",
-          "title": "Udinese-Fiorentina: Udinese arrive with three absences and three defeats",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBT5unTGVbPqjomVp-VdKlnH3mJI-xlFd-6rJjtfT9lEx2sQHXwOeL5mXXdCM"
-        }
-      ]
-    },
-    {
-      "query": "j.j. mccarthy",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T11:20:00Z",
-      "related_news_urls": [
-        "https://www.bigblueview.com/new-york-giants-analysis/181537/jj-mccarthy-knows-team-cant-keep-missing-with-the-deep-ball",
-        "https://www.si.com/nfl/giants/onsi/jj-mccarthy-giants-deep-ball-touchdowns-work-in-progress-01m8deh3d472",
-        "https://horseshoeheroes.com/colts-cant-afford-ignore-what-jaguars-exposed-about-jj-mccarthy"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHnwEjcd2rHO7M7dc3uP7SDSg5DZ3-pEGHBrowXHZWwZYQeP2jBi4Y9C1RnZc",
-      "image_credit": "Big Blue View",
-      "news": [
-        {
-          "url": "https://www.bigblueview.com/new-york-giants-analysis/181537/jj-mccarthy-knows-team-cant-keep-missing-with-the-deep-ball",
-          "title": "NY Giants’ QB J.J. McCarthy knows team can’t keep missing with the deep ball",
-          "publisher": "Big Blue View",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHnwEjcd2rHO7M7dc3uP7SDSg5DZ3-pEGHBrowXHZWwZYQeP2jBi4Y9C1RnZc"
-        },
-        {
-          "url": "https://www.si.com/nfl/giants/onsi/jj-mccarthy-giants-deep-ball-touchdowns-work-in-progress-01m8deh3d472",
-          "title": "Two Areas J.J. McCarthy Must Clean Up for the Giants' Playoff Push",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCMzjotjUdz9hIxlDBVpW1Uym9GxFvNGYB-goHLkWP_arMckRrdrZldAXrE-E"
-        },
-        {
-          "url": "https://horseshoeheroes.com/colts-cant-afford-ignore-what-jaguars-exposed-about-jj-mccarthy",
-          "title": "Colts can't afford to ignore what Jaguars exposed about J.J. McCarthy",
-          "publisher": "Horseshoe Heroes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHHv5CXkWKHd315RdfhTiWzeyBmBVl2vV0s6x9XIfJ5easKmRUi-6rz551kSU"
-        }
-      ]
-    },
-    {
-      "query": "everton vs liverpool",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-29T11:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cwm25mem27lnt",
-        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
-        "https://www.skysports.com/football/live-blog/13610960/everton-vs-liverpool-live-premier-league-match-updates-news-and-score"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs5XdY86EgUvGodQjYnS97TP9iczaIMmX_VcXL1EQ9oP5cdRsGrMjvoNPA8Sk",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cwm25mem27lnt",
-          "title": "Everton vs Liverpool: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs5XdY86EgUvGodQjYnS97TP9iczaIMmX_VcXL1EQ9oP5cdRsGrMjvoNPA8Sk"
-        },
-        {
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-everton",
-          "title": "Team news: Confirmed Liverpool line-up v Everton",
-          "publisher": "Liverpool FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaLbOf4-XC7StVOy9e8W29LqkHv65ao4Ai1r5PkyZpJxY-qoFm5qFXtqt8x34"
-        },
-        {
-          "url": "https://www.skysports.com/football/live-blog/13610960/everton-vs-liverpool-live-premier-league-match-updates-news-and-score",
-          "title": "Everton vs Liverpool LIVE! Premier League match updates, news and score",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm-l4zcXdV2ExEN8X63yMLdLYSWjgMbJyzy5k45CaWTTWvKnn8tG0j1ALzmWE"
-        }
-      ]
-    },
-    {
-      "query": "nvidia stock price prediction 2030",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T11:10:00Z",
-      "related_news_urls": [
-        "https://www.fool.com/investing/2026/11/29/prediction-this-is-what-nvidia-will-be-worth-in-2030/",
-        "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-is-still-paying-the-price-for-the-jensen-huang-ceo-drama-124902053.html",
-        "https://seekingalpha.com/article/4972568-nvidia-valuing-the-jensen-sized-void"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrhSherwdX6XKharIZpq2k7NJVCzINfhDcmSy95Mgmr3WvXA3o5daQzMd-Zkw",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhXix-EvLgA15OpB62fYf9UJNIPZe2tYSn6fdAOrfIL11WRb65g1a-2TfQX2U",
       "image_credit": "The Motley Fool",
       "news": [
         {
-          "url": "https://www.fool.com/investing/2026/11/29/prediction-this-is-what-nvidia-will-be-worth-in-2030/",
-          "title": "Prediction: This Is What Nvidia Will Be Worth in 2030",
+          "url": "https://www.fool.com/investing/2026/11/28/a-bear-market-is-coming-eventually-warren-buffett-says-this-is-the-smartest-move-investors-can-make-right-now/",
+          "title": "A Bear Market Is Coming Eventually. Warren Buffett Says This Is the Smartest Move Investors Can Make Right Now.",
           "publisher": "The Motley Fool",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrhSherwdX6XKharIZpq2k7NJVCzINfhDcmSy95Mgmr3WvXA3o5daQzMd-Zkw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhXix-EvLgA15OpB62fYf9UJNIPZe2tYSn6fdAOrfIL11WRb65g1a-2TfQX2U"
         },
         {
-          "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-is-still-paying-the-price-for-the-jensen-huang-ceo-drama-124902053.html",
-          "title": "Nvidia stock is still paying the price for the Jensen Huang CEO drama",
+          "url": "https://247wallst.com/investing/2026/11/26/if-the-ai-stock-crash-is-just-beginning-warren-buffett-says-this-is-the-warning-investors-should-remember/",
+          "title": "If the AI Stock Crash Is Just Beginning, Warren Buffett Says This Is the Warning Investors Should Remember",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQP3azUHqlEuTLOKq1fv_aFX4-FKlVL7twWW8qTxCEiX9D_BmZZkY9bq-YR9ws"
+        },
+        {
+          "url": "https://www.heygotrade.com/en/news/sp-500-doubled-5-years-after-2000-2002-bear-market/",
+          "title": "S&P 500 Doubled in 5 Years After the 2000-2002 Bear Market",
+          "publisher": "Gotrade",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW9eH0qUePWiXVG4FYcq78rG_wpF9HyDjIEjxyzQUq5QTnzDctEu0ve13dGK0"
+        }
+      ]
+    },
+    {
+      "query": "motogp",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-29T12:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7816550/2026/11/27/marc-marquez-motogp-retirement/",
+        "https://www.motogp.com/en/news/2026/11/27/marc-marquez-announces-retirement-from-motogp/1268528",
+        "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHfrYLU6jZJ3N8sD09rAens-991WnbA4qSXHCgf_SJJf2rQ7DXn8ppg4ucq8",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7816550/2026/11/27/marc-marquez-motogp-retirement/",
+          "title": "Marc Marquez broke his arms, shoulders and feet becoming MotoGP’s GOAT. He kept coming back - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHfrYLU6jZJ3N8sD09rAens-991WnbA4qSXHCgf_SJJf2rQ7DXn8ppg4ucq8"
+        },
+        {
+          "url": "https://www.motogp.com/en/news/2026/11/27/marc-marquez-announces-retirement-from-motogp/1268528",
+          "title": "Marc Marquez announces retirement from MotoGP",
+          "publisher": "motogp.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHmMM8FdIsJZgHQzZYcALYbDZRPrLK7Fdiu8M0DRuLhVGBMbyqk-IBiSlyVM4"
+        },
+        {
+          "url": "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm",
+          "title": "'It is unbelievable what he has achieved' – F1 drivers pay tribute to retiring MotoGP legend Marc Marquez",
+          "publisher": "Formula 1",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJGYAGXwba78q6ct9OBv9grHFK43U5vShCaW5cSGpXQUr9Znnr1geg6l0N6Ko"
+        }
+      ]
+    },
+    {
+      "query": "american bitcoin reserve",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T12:10:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/video/why-the-strategic-bitcoin-reserve-bill-might-not-pass-the-house-floor-161350411.html",
+        "https://www.coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house",
+        "https://www.theblock.co/news/regulation/2026-11-25-house-committee-advances-strategic-bitcoin-reserve-bill-446778"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi2D1z-Q010zaD6GYuw9y4xQ8GwBHPgb3g31GVKIyOnEKWF7J94_tsIdfFr80",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/video/why-the-strategic-bitcoin-reserve-bill-might-not-pass-the-house-floor-161350411.html",
+          "title": "Why the Strategic Bitcoin Reserve bill might not pass the House floor",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAHZCcNz__Vla9SOQxLE0xg7dOFcRLOULJ8nuzWI6njJ0vXalioD3gyz4SjRM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSi2D1z-Q010zaD6GYuw9y4xQ8GwBHPgb3g31GVKIyOnEKWF7J94_tsIdfFr80"
         },
         {
-          "url": "https://seekingalpha.com/article/4972568-nvidia-valuing-the-jensen-sized-void",
-          "title": "Nvidia: Valuing The Jensen-Sized Void (NASDAQ:NVDA)",
-          "publisher": "Seeking Alpha",
+          "url": "https://www.coindesk.com/policy/2026/11/26/strategic-bitcoin-reserve-bill-to-lock-up-u-s-government-held-bitcoin-for-20-years-goes-to-full-house",
+          "title": "Bill to lock up U.S. government bitcoin for 20 years advances to full House",
+          "publisher": "CoinDesk",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLXS55L0vng3ohOJFs3icXjyQSVXIklXN86ZvlhAa0tkoxU0cFjDkYo7HmqBo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1dNyOY61v8Y_3m3mmtGsbkXUcI1rRvjmxAF7tCqJhKE862tVAoHDfXDSyZvw"
+        },
+        {
+          "url": "https://www.theblock.co/news/regulation/2026-11-25-house-committee-advances-strategic-bitcoin-reserve-bill-446778",
+          "title": "House Committee advances Strategic Bitcoin Reserve bill with narrow path to passage",
+          "publisher": "The Block",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX4rfdWQqxXAbquigI9Ht6J7e0BqJKZslg3p-ijrL9hVmga-7U2Qyi4UflQ4U"
         }
       ]
     },
     {
-      "query": "allegiant air new routes 2027",
+      "query": "rory mcilroy",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T12:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/golf/articles/rory-mcilroy-shares-personal-news-213034749.html",
+        "https://wlrfm.com/sport/ian-st-john-wins-disability-golfer-of-the-year-award-4539178/",
+        "https://www.irishgolfdesk.com/news-files/2026/11/26/rory-mcilroy-named-mens-professional-of-the-year-by-irish-golf-writers-association"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCd6b_4A444sZT6_LPNms8syJc0d92CiC0H5I1fxFtAXZfU-wXNQKm6a0GmpY",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-shares-personal-news-213034749.html",
+          "title": "Rory McIlroy Shares Personal News After Missing PGA Tour Award",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCd6b_4A444sZT6_LPNms8syJc0d92CiC0H5I1fxFtAXZfU-wXNQKm6a0GmpY"
+        },
+        {
+          "url": "https://wlrfm.com/sport/ian-st-john-wins-disability-golfer-of-the-year-award-4539178/",
+          "title": "Ian St John wins Disability Golfer of the Year Award",
+          "publisher": "wlrfm.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL0v5OaJ-XGxsf2ShEVOI6GbsTLhONSL4i55ZpAhXfTXca55JFWTLQeMY0Alk"
+        },
+        {
+          "url": "https://www.irishgolfdesk.com/news-files/2026/11/26/rory-mcilroy-named-mens-professional-of-the-year-by-irish-golf-writers-association",
+          "title": "Rory McIlroy named Men's Professional of the Year by Irish Golf Writers' Association",
+          "publisher": "Irish Golf Desk",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxl6LGXt7It1YsNSsoT7ofY9cTHUD6663CWibB75vxpIi4hBcs9PZ7olWWVk0"
+        }
+      ]
+    },
+    {
+      "query": "ryan day departure rumors ohio state",
       "approx_searches": "100+",
-      "published_at": "2026-11-29T11:10:00Z",
+      "published_at": "2026-11-29T12:00:00Z",
       "related_news_urls": [
-        "https://crankyflier.com/2026/11/24/allegiant-and-sun-country-show-off-their-network-synergies/",
-        "https://simpleflying.com/allegiant-air-launches-21-new-routes/",
-        "https://northernvirginiamag.com/things-to-do/travel/2026/11/23/budget-airline-announces-new-nonstop-flights-between-dulles-and-florida/"
+        "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/11/28/ryan-day-should-walk-away-ohio-state-football-urban-meyer-cfp/92996188007/",
+        "https://www.dispatch.com/story/sports/college/football/2026/11/24/urban-meyer-ryan-days-job-safe-osu-loses-michigan/92940814007/",
+        "https://247sports.com/college/ohio-state/article/ohio-state-buckeyes-football-analysis-nebraska-cornhuskers-michigan-wolverines-293274181/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLpsZFc5-gC04OLtxT_2yK9izJGdfg9R52sR1Gyh4qiy8uApzsaVt3y45X5qk",
-      "image_credit": "Cranky Flier",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6p9KylH5tSVpd9tstFTrqDvkzxLxXeZ4V4_lyOahjyPFUza4Nrlm-C_AyRPE",
+      "image_credit": "USA Today",
       "news": [
         {
-          "url": "https://crankyflier.com/2026/11/24/allegiant-and-sun-country-show-off-their-network-synergies/",
-          "title": "Allegiant and Sun Country Show Off Their Network Synergies",
-          "publisher": "Cranky Flier",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/11/28/ryan-day-should-walk-away-ohio-state-football-urban-meyer-cfp/92996188007/",
+          "title": "There's no better time for Ryan Day to walk away from Ohio State | Opinion",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLpsZFc5-gC04OLtxT_2yK9izJGdfg9R52sR1Gyh4qiy8uApzsaVt3y45X5qk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6p9KylH5tSVpd9tstFTrqDvkzxLxXeZ4V4_lyOahjyPFUza4Nrlm-C_AyRPE"
         },
         {
-          "url": "https://simpleflying.com/allegiant-air-launches-21-new-routes/",
-          "title": "Allegiant Air Launches 21 New Routes: See Full List Now",
-          "publisher": "Simple Flying",
+          "url": "https://www.dispatch.com/story/sports/college/football/2026/11/24/urban-meyer-ryan-days-job-safe-osu-loses-michigan/92940814007/",
+          "title": "Urban Meyer says there is 'no chance' Ryan Day will get fired if Michigan wins",
+          "publisher": "The Columbus Dispatch",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvbxR6D4dW8D8eOn2UUwboWOxUUgrGZdKm7j038U60sPA6FW6mURBaKo_Sn4g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqytiebCwuApzyaWfnwsh5DUCTLsXiGmR62LmzAR4gQtGtOkomxWCFVLbe40c"
         },
         {
-          "url": "https://northernvirginiamag.com/things-to-do/travel/2026/11/23/budget-airline-announces-new-nonstop-flights-between-dulles-and-florida/",
-          "title": "Budget Airline Announces New Nonstop Flights Between Dulles and Florida",
-          "publisher": "Northern Virginia Magazine",
+          "url": "https://247sports.com/college/ohio-state/article/ohio-state-buckeyes-football-analysis-nebraska-cornhuskers-michigan-wolverines-293274181/",
+          "title": "Ohio State Buckeyes Live: What went wrong at Nebraska; what to expect with Michigan",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn9XtiQOFFy4dD2Ecx-EiUzLz88XSrQQj_Ja_gyLFIakiRDFkk1qowJZzexrI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_jO_xyxiqV9cB7WgX4q1FBa3r7klv7wvUP8yGHip-PfHebSUPj3klKvixS_Q"
         }
       ]
     },
     {
-      "query": "wind advisory",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-29T11:00:00Z",
+      "query": "eli lilly $34 billion spending",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T12:00:00Z",
       "related_news_urls": [
-        "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
-        "https://www.kvue.com/article/weather/forecast/wind-advisory-issued-sunday-gusts-over-40-mph-possible/269-3e04cb08-5dc3-4ab2-9809-034e2efd6e28",
-        "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php"
+        "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+        "https://www.bloomberg.com/news/articles/2026-11-23/lilly-deals-chief-says-obesity-giant-is-going-all-in-on-cancer",
+        "https://www.fool.com/investing/2026/11/29/prediction-this-will-be-eli-lilly-s-next-growth-area/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzselX57ZMoCAMQGH2O00xwHkPLo2sxjkNx0-Vmsq6O5ergr4Wsj-FDzCGB04",
-      "image_credit": "Houston Chronicle",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2NC_iVy8s3_eVqQE-0LNOGzZkXsxwW8Cf8o0n0nYu3qgfgU0h1s8FASp4qNw",
+      "image_credit": "Financial Times",
       "news": [
         {
-          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/weekend-houston-cold-front-texas-wind-22552127.php",
-          "title": "Weekend cold front coming to Houston. Here’s when it’ll arrive",
-          "publisher": "Houston Chronicle",
+          "url": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+          "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+          "publisher": "Financial Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzselX57ZMoCAMQGH2O00xwHkPLo2sxjkNx0-Vmsq6O5ergr4Wsj-FDzCGB04"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2NC_iVy8s3_eVqQE-0LNOGzZkXsxwW8Cf8o0n0nYu3qgfgU0h1s8FASp4qNw"
         },
         {
-          "url": "https://www.kvue.com/article/weather/forecast/wind-advisory-issued-sunday-gusts-over-40-mph-possible/269-3e04cb08-5dc3-4ab2-9809-034e2efd6e28",
-          "title": "Wind Advisory issued for Sunday with gusts over 40 mph possible",
-          "publisher": "KVUE",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-23/lilly-deals-chief-says-obesity-giant-is-going-all-in-on-cancer",
+          "title": "Lilly Deals Chief Says Obesity Giant Is Going All In on Cancer",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcPZiUfZUFSNHD9xsGSzlqPZ1_AuFgMfPQe0ri-Tl6nx_Fd6yR4jnTHgpGEV8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl3zoVhr6lh6Y0CCNmsDNmTmZk9fk_QeE5iNqBqa1RYrIXdY78ckfheKXwokc"
         },
         {
-          "url": "https://www.expressnews.com/san-antonio-weather/forecast/article/weekend-weather-texas-cold-front-wind-22552504.php",
-          "title": "High winds could cause power outages in South Texas on Sunday",
-          "publisher": "San Antonio Express-News",
+          "url": "https://www.fool.com/investing/2026/11/29/prediction-this-will-be-eli-lilly-s-next-growth-area/",
+          "title": "Prediction: This Will Be Eli Lilly’s Next Growth Area",
+          "publisher": "The Motley Fool",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNL8ZzJhZM5oidB0HZlOiaGSEIUY7UM2Ic47tdXtIyc_dMVtPepiqnRoqAsUw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTSHOFeNAqToIjOUpapbmZYaPJki_LrFSIlWkJ0v_H6uQBDQ5z4gciBrCJtuU"
+        }
+      ]
+    },
+    {
+      "query": "jordon hudson bill belichick",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T12:00:00Z",
+      "related_news_urls": [
+        "https://people.com/jordon-hudson-attends-bill-belichicks-unc-game-after-breakup-news-12285153",
+        "https://pagesix.com/2026/11/28/celebrity-news/jordon-hudson-returns-to-the-sidelines-at-bill-belichicks-latest-unc-game/",
+        "https://www.usmagazine.com/sports/news/jordon-hudson-at-unc-game-with-new-man-after-belichick-split/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb5i9-o1CXMChBDGvhwLj56lxRyfUlNMkmXF9gMrlQosCwb8kDNQPWORTqH_g",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/jordon-hudson-attends-bill-belichicks-unc-game-after-breakup-news-12285153",
+          "title": "Jordon Hudson Attends Bill Belichick’s UNC Game Nearly One Month After Breakup News",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb5i9-o1CXMChBDGvhwLj56lxRyfUlNMkmXF9gMrlQosCwb8kDNQPWORTqH_g"
+        },
+        {
+          "url": "https://pagesix.com/2026/11/28/celebrity-news/jordon-hudson-returns-to-the-sidelines-at-bill-belichicks-latest-unc-game/",
+          "title": "Jordon Hudson returns to the sidelines at Bill Belichick’s latest UNC game — nearly 1 month after their split",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTJDIdVqwkwPz12O7ylmH68YXjyMVJ7oBk5azPiaVB0DtrGpr8kvzz-Kv1Vu0"
+        },
+        {
+          "url": "https://www.usmagazine.com/sports/news/jordon-hudson-at-unc-game-with-new-man-after-belichick-split/",
+          "title": "Jordon Hudson Seen Attending UNC Game With Mystery Man After Split From Head Coach Bill Belichick",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_5vPRJHB0yT2YKc-UC_uDpQvuEckx0eXznwlAuncHOBt9oTTfJSrshuWtCAI"
+        }
+      ]
+    },
+    {
+      "query": "udinese - fiorentina",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T11:50:00Z",
+      "related_news_urls": [
+        "https://www.acffiorentina.com/news/udinese-fiorentina-cronaca-tabellino-29-11-2026",
+        "https://www.udineseblog.it/udinese/rassegna-stampa/corriere-dello-sport-zaniolo-per-festeggiare-i-130-anni-del-club/",
+        "https://diariodelweb.it/sport/calcio/calciomercato/calciomercato-udinese-senza-davis-e-gueye-che-tipo-di-punta-serve-a-zanetti/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn5oUFltnwZ4hPvHVTeYp2VP0VbCEseoysY9ihJiN4wSKLcX8AKaLtajI7xDE",
+      "image_credit": "ACF Fiorentina",
+      "news": [
+        {
+          "url": "https://www.acffiorentina.com/news/udinese-fiorentina-cronaca-tabellino-29-11-2026",
+          "title": "Udinese-Fiorentina, la cronaca e il tabellino -",
+          "publisher": "ACF Fiorentina",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn5oUFltnwZ4hPvHVTeYp2VP0VbCEseoysY9ihJiN4wSKLcX8AKaLtajI7xDE"
+        },
+        {
+          "url": "https://www.udineseblog.it/udinese/rassegna-stampa/corriere-dello-sport-zaniolo-per-festeggiare-i-130-anni-del-club/",
+          "title": "Corriere dello sport: Zaniolo per festeggiare i 130 anni del club",
+          "publisher": "Udineseblog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWKHduEIQLT7sneB_k5casbgDA0jT6m7I55mHhYb2D8qEWHWzxqavzZl_Z4Io"
+        },
+        {
+          "url": "https://diariodelweb.it/sport/calcio/calciomercato/calciomercato-udinese-senza-davis-e-gueye-che-tipo-di-punta-serve-a-zanetti/",
+          "title": "Calciomercato Udinese, senza Davis e Gueye: che tipo di punta serve a Zanetti",
+          "publisher": "DiariodelWeb.it",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU_wS7ZnH7fZH_U3L-xm4UNPMGBHHdVxfdViX-tiGjauSytPS894Cf6AtK8qg"
+        }
+      ]
+    },
+    {
+      "query": "날씨",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T11:50:00Z",
+      "related_news_urls": [
+        "https://biz.chosun.com/topics/topics_social/2026/11/29/NWYDVHZALVGKXEHPSHSBZJK664/",
+        "https://www.donga.com/news/Society/article/all/20261127/135106460/2",
+        "https://news.jtbc.co.kr/article/NB12330175"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK5-EF_M0JXK5_XDBJR2u_UX_iDP_U6amyUfPCzMNW0rysoHT5hjigh5uvYDQ",
+      "image_credit": "Chosunbiz",
+      "news": [
+        {
+          "url": "https://biz.chosun.com/topics/topics_social/2026/11/29/NWYDVHZALVGKXEHPSHSBZJK664/",
+          "title": "주말 추위 물러가고 월요일 낮 최고 20도…강풍·일교차 주의",
+          "publisher": "Chosunbiz",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK5-EF_M0JXK5_XDBJR2u_UX_iDP_U6amyUfPCzMNW0rysoHT5hjigh5uvYDQ"
+        },
+        {
+          "url": "https://www.donga.com/news/Society/article/all/20261127/135106460/2",
+          "title": "어제 영상 22도, 내일 영하 6도… 엘니뇨에 ‘널뛰기 날씨’ 심해진다",
+          "publisher": "동아일보",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ52poEfQPZT-97pph6wSwN3nmskeAedWIqcw6G6I9FZA0XlfcHObLshYMgu-Y"
+        },
+        {
+          "url": "https://news.jtbc.co.kr/article/NB12330175",
+          "title": "오늘 낮기온 20도 안팎 올랐다가 일요일에 다시 영하권으로 뚝",
+          "publisher": "JTBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzuhuzP6cQsQ_eW3q4hMw_CDhCj2U0l1SxTYt-c9xYGl5T32Wz5du6Pn54hM4"
+        }
+      ]
+    },
+    {
+      "query": "gisele bündchen",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T11:50:00Z",
+      "related_news_urls": [
+        "https://www.hola.com/us/celebrities/20261126937556/gisele-bundchen-shares-rare-look-married-life-thanksgiving-photos/",
+        "https://people.com/gisele-buendchen-celebrates-thanksgiving-with-husband-joaquim-valente-and-3-kids-12282006",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/gisele-bundchen-takes-over-beach-161255787.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1GpMRtCrHbt-2WO49qnYXhcAx26UaWrqfwJ8F5pP-yLwNjux5Um2xLyNMTZU",
+      "image_credit": "HOLA",
+      "news": [
+        {
+          "url": "https://www.hola.com/us/celebrities/20261126937556/gisele-bundchen-shares-rare-look-married-life-thanksgiving-photos/",
+          "title": "Gisele Bündchen shares rare look at married life in Thanksgiving photos with Joaquim Valente and all three kids",
+          "publisher": "HOLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1GpMRtCrHbt-2WO49qnYXhcAx26UaWrqfwJ8F5pP-yLwNjux5Um2xLyNMTZU"
+        },
+        {
+          "url": "https://people.com/gisele-buendchen-celebrates-thanksgiving-with-husband-joaquim-valente-and-3-kids-12282006",
+          "title": "Gisele Bündchen Celebrates Thanksgiving with Husband Joaquim Valente and 3 Kids",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVhGIw-SZcayiaqso6FPn8JVtW8aWsigSKvcKDoSOEGxGIuCbAEhyF3ajyCH8"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/gisele-bundchen-takes-over-beach-161255787.html",
+          "title": "Gisele Bundchen Takes Over the Beach in Micro Shorts This Thanksgiving",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGmnT6vgS3qZruS1_zNFaR4q5pkUPbc9QB6uWbAi7vkAfmKuXge0Yd3YkVswg"
         }
       ]
     }
