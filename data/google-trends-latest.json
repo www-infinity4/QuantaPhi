@@ -3,9 +3,158 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T08:01:32.723619Z",
+  "checked_at": "2026-11-29T08:30:53.765453Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "aus vs eng",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T08:00:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
+    },
+    {
+      "query": "el niño",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T08:00:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
+        "https://www.wdsu.com/article/gulf-winter-outlook-el-nino-rain-snow-severe-weather-forecast/74535562",
+        "https://www.wvtf.org/2026-11-27/the-2026-2027-winter-outlook-el-nino-and-its-impacts-on-virginia"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6JFY23NEIuAkmm3umVFvNepHoI5V-ahrgwQqfQldkhQr55ZkSaeO_4Dd4sH8",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
+          "title": "Super El Niño fuels cross-country December storm threatening more than 30 million",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6JFY23NEIuAkmm3umVFvNepHoI5V-ahrgwQqfQldkhQr55ZkSaeO_4Dd4sH8"
+        },
+        {
+          "url": "https://www.wdsu.com/article/gulf-winter-outlook-el-nino-rain-snow-severe-weather-forecast/74535562",
+          "title": "Gulf Coast Winter Outlook: What a Strong El Niño Could Mean for Rain, Snow and Severe Weather",
+          "publisher": "WDSU",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEMN-JB6mLBDwBT4kE9eMnWOl4Ovh1u9Z792HkoP9pkgNSw_FKTA7w7S_8YGA"
+        },
+        {
+          "url": "https://www.wvtf.org/2026-11-27/the-2026-2027-winter-outlook-el-nino-and-its-impacts-on-virginia",
+          "title": "The 2026-2027 Winter Outlook: El Nino and its impacts on Virginia",
+          "publisher": "WVTF",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUv4P7siSN60s7AeKWEvsON0G8FPxPr3waTPwbEHJxApug74A-w8-NXcPV-_M"
+        }
+      ]
+    },
+    {
+      "query": "ufc 335 fight card changes",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T08:00:00Z",
+      "related_news_urls": [
+        "https://www.si.com/fannation/mma/news/ufc-335-loses-main-card-fight-injury-2-weeks-last-ufc-event",
+        "https://www.mmafighting.com/ufc/523775/baisangur-susurkaev-out-of-ufc-335-due-to-injury-damian-pinas-calls-him-a-pssy",
+        "https://sports.yahoo.com/mma/articles/baisangur-susurkaev-ufc-335-fight-024528215.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLskExsoWCFRJrt7YfwcMJT2QB-tbxyPN-dxOP78uGOwQb7k7ctXqx4s7jzT0",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/fannation/mma/news/ufc-335-loses-main-card-fight-injury-2-weeks-last-ufc-event",
+          "title": "UFC 335 Loses Main Card Fight to Injury 2 Weeks Before the Year's Last UFC Event",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLskExsoWCFRJrt7YfwcMJT2QB-tbxyPN-dxOP78uGOwQb7k7ctXqx4s7jzT0"
+        },
+        {
+          "url": "https://www.mmafighting.com/ufc/523775/baisangur-susurkaev-out-of-ufc-335-due-to-injury-damian-pinas-calls-him-a-pssy",
+          "title": "UFC 335 took a hit with top prospect out of his fight",
+          "publisher": "MMA Fighting",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQND1SrPaN3L6c4Y-wPhrviaGF-jJ_CavrpVtqKSTk1NF0D4adZbL7ZUr5X7YI"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/articles/baisangur-susurkaev-ufc-335-fight-024528215.html",
+          "title": "Baisangur Susurkaev Out of UFC 335 Fight",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHwCODGoM5foRGf5GxJpWr7271gbdeikgefs_i2d3xBc6SBsacZhx6P9c4pU0"
+        }
+      ]
+    },
+    {
+      "query": "la perle gta 6",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T07:50:00Z",
+      "related_news_urls": [
+        "https://www.polygon.com/gta-6-aunties-place-la-perle-location-code-grand-theft-auto/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
+        "https://traxion.gg/grand-theft-auto-vi-how-to-find-chapter-3s-free-pfister-growler/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXiee5J-GML1S74RPzo0ptxSinSzfwUQDLnamaNrfYhC3YnKXtV4UwdMj0uxk",
+      "image_credit": "Polygon.com",
+      "news": [
+        {
+          "url": "https://www.polygon.com/gta-6-aunties-place-la-perle-location-code-grand-theft-auto/",
+          "title": "Where to find Auntie's Place in La Perle in GTA 6",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXiee5J-GML1S74RPzo0ptxSinSzfwUQDLnamaNrfYhC3YnKXtV4UwdMj0uxk"
+        },
+        {
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
+          "title": "Here's how to get Vanessa's laptop password and find Auntie's Place in La Perle in GTA 6",
+          "publisher": "PC Gamer",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7ntP9gr7ljxiEIn0-D95ZgQ0E5z-xIqb2vt7fxv0pia5V_XpUirHR2IvbYZs"
+        },
+        {
+          "url": "https://traxion.gg/grand-theft-auto-vi-how-to-find-chapter-3s-free-pfister-growler/",
+          "title": "Grand Theft Auto 6: How to find Chapter 3’s free Pfister Growler",
+          "publisher": "Traxion.GG",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlyvWLZt61PkHvmEtAAOi5B-ieTOAIHYY3s6JiDzoLdUo_k8YgpAyfM_WCyQc"
+        }
+      ]
+    },
+    {
+      "query": "weather winter storm warning",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-29T07:40:00Z",
+      "related_news_urls": [
+        "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
+        "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65",
+        "https://www.cbsnews.com/colorado/news/winter-storm-brings-heavy-snow-to-colorado-mountains-snow-showers-possible-across-denver-metro/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-U7cBghwrneJng95niRYLzsl0Gt6inZ_tk8LHyT5NNtAOPDEcSTQoIBLSujA",
+      "image_credit": "The Denver Post",
+      "news": [
+        {
+          "url": "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
+          "title": "Thousands without power in Denver as winter storm brings winds, snow",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-U7cBghwrneJng95niRYLzsl0Gt6inZ_tk8LHyT5NNtAOPDEcSTQoIBLSujA"
+        },
+        {
+          "url": "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65",
+          "title": "'Powerful and dynamic' storm brings wind, cold and snow to Colorado",
+          "publisher": "9News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8ExNdTaTscchKXQRdOyY_3FkdZjhLukfYaIDa7VKWiFa8ETD93jGrqLqMR8U"
+        },
+        {
+          "url": "https://www.cbsnews.com/colorado/news/winter-storm-brings-heavy-snow-to-colorado-mountains-snow-showers-possible-across-denver-metro/",
+          "title": "Winter storm brings heavy snow to Colorado mountains, snow showers possible across Denver metro",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTni7-HKKkMHywWKMTSZrUB-SDiEZvhSR0bGPJVJ4gC0pmw2H-8UafRQqGF7bU"
+        }
+      ]
+    },
     {
       "query": "alexandra daddario",
       "approx_searches": "1000+",
@@ -78,12 +227,12 @@
     },
     {
       "query": "fortnite ending",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-29T07:00:00Z",
       "related_news_urls": [
         "https://www.vice.com/en/article/fortnite-out-of-time-live-event-start-time/",
         "https://esports.gg/guides/fortnite/fortnite-special-treasure-hour/",
-        "https://bleedingcool.com/games/fortnites-out-of-time-chapter-finale-event-takes-place-december-5/"
+        "https://www.hotspawn.com/fortnite/news/when-is-c8-next-fortnite-live-event"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWt9fH_28iNeDGb4ddHZi-ZwhuH_8qyeoeC4LBiiaBa9UO9h7mowQ05XmqLjA",
       "image_credit": "VICE",
@@ -103,11 +252,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuV1m4XpWynjEQ6qdyFsGr2WAQV2Y7Fnd-l3Hi6YTVP8yU6wMwuxIzc-drHSM"
         },
         {
-          "url": "https://bleedingcool.com/games/fortnites-out-of-time-chapter-finale-event-takes-place-december-5/",
-          "title": "Fortnite's Out of Time Chapter Finale Event Takes Place December 5",
-          "publisher": "Bleeding Cool News",
+          "url": "https://www.hotspawn.com/fortnite/news/when-is-c8-next-fortnite-live-event",
+          "title": "When Is The Next Fortnite Live Event? C8 Ending Event",
+          "publisher": "Hotspawn",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5WhXYGnjkMBUuWcCrlaDSRIGS6BUlQ65WDgIVtgMnyIps4JAPfh-cigmZn4I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnKH7m_YwIEJMBzI-lW81QpkPsQrDGzkG15CHiLFoBFm9gKeuquOU50kFOomY"
         }
       ]
     },
@@ -152,8 +301,8 @@
       "published_at": "2026-11-29T06:30:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/articles/ck9q8yj9893do",
-        "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case",
-        "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups"
+        "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
+        "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOIKRygGQzPA5RasGHZUwMK-0oLsGAgqq4gkYUJsmjseKitXCIuEH1_JDD9w",
       "image_credit": "BBC",
@@ -166,193 +315,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOIKRygGQzPA5RasGHZUwMK-0oLsGAgqq4gkYUJsmjseKitXCIuEH1_JDD9w"
         },
         {
+          "url": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
+          "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR77AggFYo3yeVGAi1rkutdcsE-uyYTZr3fUowifYzoY49sUbPRp3HjkFnj6aU"
+        },
+        {
           "url": "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case",
           "title": "Arteta: Arsenal vs. Man City shouldn't be overshadowed by Premier League case",
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM0fFk_RdbtIg1ZCNbbkSnHokHCVNrVDM3FZ2gqivVdqrzkO2tEnxBY6Jnd48"
-        },
-        {
-          "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups",
-          "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYOHy8wlV1uAhWbdhS-x6ieQko0EpX7TrZtK6j8M0D8PxiW-13FFC-i4cbNNU"
-        }
-      ]
-    },
-    {
-      "query": "symbols",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T06:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-        "https://www.cbc.ca/news/canada/montreal/st-pierre-plamondon-slams-manitoba-premier-bill-21-as-legislative-racism-9.7440421",
-        "https://www.osvnews.com/canadian-courts-rule-on-catholic-hospitals-refusal-of-medical-assistance-in-dying-wearing-of-religious-symbols-by-public-servants/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSENXTS6pYkzsMrvBY5fQEwqmuxM_gq7WoZD1mIcr5Zg10_FEJoSRCddSiORDQ",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html",
-          "title": "Quebec Can Keep Its Ban on Religious Symbols, Canada’s Top Court Rules",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSENXTS6pYkzsMrvBY5fQEwqmuxM_gq7WoZD1mIcr5Zg10_FEJoSRCddSiORDQ"
-        },
-        {
-          "url": "https://www.cbc.ca/news/canada/montreal/st-pierre-plamondon-slams-manitoba-premier-bill-21-as-legislative-racism-9.7440421",
-          "title": "St-Pierre Plamondon slams Manitoba premier's description of Bill 21 as 'legislative racism'",
-          "publisher": "CBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAEF-aLJPY2XR29xjJeJHkMtPeqdwOc9nq9riwLBKr0817YtnQ4IqKCJbEuh0"
-        },
-        {
-          "url": "https://www.osvnews.com/canadian-courts-rule-on-catholic-hospitals-refusal-of-medical-assistance-in-dying-wearing-of-religious-symbols-by-public-servants/",
-          "title": "Canadian courts rule on MAID at faith-based hospital, religious symbols",
-          "publisher": "OSV News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM_hTA-7C-6a7BhCQmUI0aBy_FB_cYi40nvE9EE5yyNOfhNTW0F2pqIGnLwek"
-        }
-      ]
-    },
-    {
-      "query": "elon musk starlink iran",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-29T06:20:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-        "https://www.telegraph.co.uk/us/news/2026/11/29/iran-used-starlink-in-deadly-attack-on-us-soldiers-war/",
-        "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-          "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w"
-        },
-        {
-          "url": "https://www.telegraph.co.uk/us/news/2026/11/29/iran-used-starlink-in-deadly-attack-on-us-soldiers-war/",
-          "title": "Iran ‘used Musk’s Starlink in deadly attack on US soldiers’",
-          "publisher": "The Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAYdmZD0r8PgWev4cg1_3E71o7ytXUPfvSIWidGCgKqdDmTFNpp7k4Sgw8iSk"
-        },
-        {
-          "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
-          "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS93VqG9RyVzqfeX5v_yiz8U-uCWfCR7cJbjJZeefkrYA5MsB8tZR-J2247Ktk"
-        }
-      ]
-    },
-    {
-      "query": "powerball lottery",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T06:20:00Z",
-      "related_news_urls": [
-        "https://www.cincinnati.com/story/news/local/2026/11/28/ohio-lottery-results-saturday-november-28-2026/93003511007/",
-        "https://www.dispatch.com/story/news/local/2026/11/27/ohio-lottery-results-friday-november-27-2026/92989803007/",
-        "https://www.aol.com/articles/ohio-lottery-powerball-pick-3-043022000.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTusEOVUYPc9oSltPZuIBXlYPhIEk-GLt5J6pCwXl6eu-qx-7sZSWd_HJGhokc",
-      "image_credit": "Cincinnati Enquirer",
-      "news": [
-        {
-          "url": "https://www.cincinnati.com/story/news/local/2026/11/28/ohio-lottery-results-saturday-november-28-2026/93003511007/",
-          "title": "Ohio Lottery Powerball, Pick 3 Midday winning numbers for Nov. 28, 2026",
-          "publisher": "Cincinnati Enquirer",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTusEOVUYPc9oSltPZuIBXlYPhIEk-GLt5J6pCwXl6eu-qx-7sZSWd_HJGhokc"
-        },
-        {
-          "url": "https://www.dispatch.com/story/news/local/2026/11/27/ohio-lottery-results-friday-november-27-2026/92989803007/",
-          "title": "Ohio Lottery Mega Millions, Pick 3 Midday winning numbers for Nov. 27, 2026",
-          "publisher": "The Columbus Dispatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc5AdmM7l_rEDebcNaP4NpSTYiw8SBuPIfZ-FASXfNP3RlfY-3FbuGjiAvwz0"
-        },
-        {
-          "url": "https://www.aol.com/articles/ohio-lottery-powerball-pick-3-043022000.html",
-          "title": "Ohio Lottery Powerball, Pick 3 Midday winning numbers for Nov. 23, 2026",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdf3iTXdnIYFwmG2_cHQhWksItr4BJ7zMM1VfIy2Y0FWG1y6_nuJlRg1XR_wQ"
-        }
-      ]
-    },
-    {
-      "query": "qantas boeing 787",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-29T06:20:00Z",
-      "related_news_urls": [
-        "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
-        "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
-        "https://demokratis.co.id/en/qantas-dreamliner-melbourne-return"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI",
-      "image_credit": "airlive",
-      "news": [
-        {
-          "url": "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
-          "title": "Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery",
-          "publisher": "airlive",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI"
-        },
-        {
-          "url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
-          "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff",
-          "publisher": "Simple Flying",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOJgMhriCxZhln96R69B79XI_LB69sgWM47ZqTO8rlP8OLjfQIk6x1T15_38U"
-        },
-        {
-          "url": "https://demokratis.co.id/en/qantas-dreamliner-melbourne-return",
-          "title": "Qantas Boeing 787 Returns to Melbourne After Debris Alert",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu66bpNW8zSan-F8RBK1xJYt0Ti4E6nbLbMpJgETmTcUUXpJuQ83wlWyAyYuI"
-        }
-      ]
-    },
-    {
-      "query": "chadwick boseman",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T06:10:00Z",
-      "related_news_urls": [
-        "https://people.com/chadwick-boseman-s-father-leroy-dies-after-brief-illness-at-82-12271746",
-        "https://www.foxcarolina.com/2026/11/21/family-says-leroy-boseman-father-actor-chadwick-boseman-has-died/",
-        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/chadwick-boseman-father-dies-82-190000227.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRblyEAsdNT_c7ku1g7MVGb1augERL-BtXmPCrnoHvBlaPxKU9fA2GyrqsGb1A",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/chadwick-boseman-s-father-leroy-dies-after-brief-illness-at-82-12271746",
-          "title": "Chadwick Boseman’s Father, Leroy, Dies After ‘Brief Illness’ at 82",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRblyEAsdNT_c7ku1g7MVGb1augERL-BtXmPCrnoHvBlaPxKU9fA2GyrqsGb1A"
-        },
-        {
-          "url": "https://www.foxcarolina.com/2026/11/21/family-says-leroy-boseman-father-actor-chadwick-boseman-has-died/",
-          "title": "Family says Leroy Boseman, father of actor Chadwick Boseman, has died",
-          "publisher": "FOX Carolina News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjd9JqlvTRawMi2dhmRy8cgUTrsFofsMYdv5EPpGRokJJ4GpE_dFjsuN-isi4"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/chadwick-boseman-father-dies-82-190000227.html",
-          "title": "Chadwick Boseman’s Father Dies At 82 Days Before Late Actor’s 50th Birthday",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyqvJaZs_GwgErJnwaAaBeyBuMurudRwoPWSEe1Xw8EBUmCf8c5ADncUfOfIU"
         }
       ]
     }
