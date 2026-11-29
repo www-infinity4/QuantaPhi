@@ -3,28 +3,336 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T20:31:06.379327Z",
+  "checked_at": "2026-11-29T21:01:08.579537Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "van ginkel",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T20:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/andrew-van-ginkel-vs-falcons-123500106.html",
+        "https://www.bignewsnetwork.com/news/279454276/uniquely-versatile-andrew-van-ginkel",
+        "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnNy0i8kZBeXU0Se6JBC5Gm5qT8WsMqxNz1HQdzsuQlyMMGq0OORC7XXDRWLM",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/andrew-van-ginkel-vs-falcons-123500106.html",
+          "title": "Andrew Van Ginkel vs. Falcons: 3 Expectations for Vikings Pass Rusher in Week 12",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnNy0i8kZBeXU0Se6JBC5Gm5qT8WsMqxNz1HQdzsuQlyMMGq0OORC7XXDRWLM"
+        },
+        {
+          "url": "https://www.bignewsnetwork.com/news/279454276/uniquely-versatile-andrew-van-ginkel",
+          "title": "Uniquely Versatile: Andrew Van Ginkel",
+          "publisher": "Big News Network.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZwH0uT6cWLci4X9g9mQvlA-waKdWbhkQS9eSjD0ASpZZ3H74b8nlxPSmv7jo"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/nov/29/nfl-week-12-falcons-v-vikings-ravens-v-texans-saints-v-bengals-and-more-live",
+          "title": "NFL week 12: Falcons v Vikings, Ravens v Texans, Saints v Bengals, and more – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy_NVZttSXarM3bxEcRTKvwC4ek0_c2FGKP7Zb19LEvDGMVORm-WgYBwH56JU"
+        }
+      ]
+    },
+    {
+      "query": "marvin harrison jr.",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T20:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/texans-without-four-key-players-013411601.html",
+        "https://www.houstontexans.com/news/texans-inactives-week-12-vs-baltimore-ravens",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/harrison-officially-active-for-texans-in-week-12"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiRpqd8I6rsLpDypabwGvj7bCDdyxxcaGc8gx0uS6QzaHM57jgrMvLmfRhUlM",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/texans-without-four-key-players-013411601.html",
+          "title": "Texans to Be Without Four Key Players Against Ravens",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiRpqd8I6rsLpDypabwGvj7bCDdyxxcaGc8gx0uS6QzaHM57jgrMvLmfRhUlM"
+        },
+        {
+          "url": "https://www.houstontexans.com/news/texans-inactives-week-12-vs-baltimore-ravens",
+          "title": "Texans Inactives: Week 12 vs Baltimore Ravens",
+          "publisher": "Houston Texans",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu-m44q7bwKN93ZtmttiMSVYtRh5qFgY9k7KcRkn67NjtvXdD9_cOhk7XjijA"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/harrison-officially-active-for-texans-in-week-12",
+          "title": "Harrison officially active for Texans in Week 12",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5Tsu3ctsX4LlUv_ErJtdzE8rCC_JqxGAzSwxRtBN8JYRW3txAsLo0YDaduPo"
+        }
+      ]
+    },
+    {
+      "query": "perine",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T20:40:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/samaje-perine-s-12-yard-run-gets-bengals-inside-the-5-against-saints",
+        "https://www.bengals.com/video/samaje-perine-s-12-yard-run-sets-up-bengals-for-score-2026-highlights",
+        "https://www.thefantasyfootballers.com/news/649626/samaje-perine-totals-97-yards-on-monday-night-football/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsLA6BEs8jgNWGY9Z-rpII7N6kkE8bHT7fSAP57TPMkDhAw-3YDw8DHLBz2Hk",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/videos/samaje-perine-s-12-yard-run-gets-bengals-inside-the-5-against-saints",
+          "title": "Samaje Perine's 12-yard run gets Bengals inside the 5 against Saints",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsLA6BEs8jgNWGY9Z-rpII7N6kkE8bHT7fSAP57TPMkDhAw-3YDw8DHLBz2Hk"
+        },
+        {
+          "url": "https://www.bengals.com/video/samaje-perine-s-12-yard-run-sets-up-bengals-for-score-2026-highlights",
+          "title": "Samaje Perine's 12-Yard Run Sets Up Bengals For Score | 2026 HIGHLIGHTS",
+          "publisher": "Cincinnati Bengals",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ8mX0z-yzgOdeTfEfXVHom2PGd1j3GGSBF-fStsbqj-28OPDyKmoxhiwV7Qs"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/649626/samaje-perine-totals-97-yards-on-monday-night-football/",
+          "title": "Samaje Perine Totals 97 yards on Monday Night Football",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdbv6OnzlWEez-0MRaMXbeTeVk70KkIorQPLC0OTymGKyL0QSkMAlZcH5f9Yc"
+        }
+      ]
+    },
+    {
+      "query": "giannis",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T20:40:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/Sports/wireStory/knicks-nba-cup-title-reign-short-after-eliminated-138492495",
+        "https://www.espn.com/nba/recap/_/gameId/401909326",
+        "https://www.hoopsrumors.com/2026/11/heat-notes-nba-cup-hardaway-fontecchio-gardner.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyVwPPgcgvgvJLm1XvrUBjDkemOU2aZhIm9hL87vy8V88TID6tsT_-7XjxYNY",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/Sports/wireStory/knicks-nba-cup-title-reign-short-after-eliminated-138492495",
+          "title": "Knicks' NBA Cup title reign is a short one after they are eliminated in the group stage",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyVwPPgcgvgvJLm1XvrUBjDkemOU2aZhIm9hL87vy8V88TID6tsT_-7XjxYNY"
+        },
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401909326",
+          "title": "Heat 108-105 Knicks (Nov 27, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdNf-JRBx3OrUsM6XbaZZM6SDfmoO4e3towXBPia3Jwl67KYuDStVuirWV2FY"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/11/heat-notes-nba-cup-hardaway-fontecchio-gardner.html",
+          "title": "Heat Notes: NBA Cup, Hardaway, Fontecchio, Gardner",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ743VOUPKXC-rl9zin1dr__IgaKTr-8nTSkRgYpVhVzRZ0MdrCQ8OXoLoUOCo"
+        }
+      ]
+    },
+    {
+      "query": "ollie gordon",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-29T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-rb-ollie-gordon-leaves-with-a-knee-injury",
+        "https://dolphinswire.usatoday.com/story/sports/nfl/dolphins/2026/11/29/ollie-gordon-ii-injury-dolphins-rb-exits-early-vs-jets/93009173007/",
+        "https://www.palmbeachpost.com/story/sports/nfl/dolphins/2026/11/29/ollie-gordon-injury-update-dolphins-jets/93007901007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8WrENJoDnQGJa7_Chqt_b6rueRmQ4QemII7Z9CnGANU_Grh4-iSaLDCJNCjg",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-rb-ollie-gordon-leaves-with-a-knee-injury",
+          "title": "Dolphins RB Ollie Gordon leaves with a knee injury",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8WrENJoDnQGJa7_Chqt_b6rueRmQ4QemII7Z9CnGANU_Grh4-iSaLDCJNCjg"
+        },
+        {
+          "url": "https://dolphinswire.usatoday.com/story/sports/nfl/dolphins/2026/11/29/ollie-gordon-ii-injury-dolphins-rb-exits-early-vs-jets/93009173007/",
+          "title": "Dolphins top RB suffers injury vs. Jets",
+          "publisher": "Dolphins Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm-71OA5HnNSc54VCoSLh6rgfPCSFDTMtAoI4XAdAaHjUjuvf32pHEzuJ6Xlc"
+        },
+        {
+          "url": "https://www.palmbeachpost.com/story/sports/nfl/dolphins/2026/11/29/ollie-gordon-injury-update-dolphins-jets/93007901007/",
+          "title": "Ollie Gordon injury update: Dolphins RB helped off field vs. Jets",
+          "publisher": "The Palm Beach Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2-T20DUCibWW17hpCkH8T41IViHHow1NoA1_l-d6iFvsgRS1qPD3fnXrSl7o"
+        }
+      ]
+    },
+    {
+      "query": "jameis winston",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T20:30:00Z",
+      "related_news_urls": [
+        "https://www.bigblueview.com/new-york-giants-discussion/181373/new-york-giants-mailbag-jameis-winston-j-j-mccarthy-playoffs-more",
+        "https://sports.yahoo.com/nfl/live/giants-colts-score-live-updates-inactives-highlights-stats-where-to-watch-week-12-172114508.html",
+        "https://www.giants.com/news/inside-the-numbers-key-stats-for-first-place-giants"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxY6g9eOC4gbzvlUKC4FOhv5-ygXtuV0AaV4WahpmKHAJFKnV1uI4WeMEkh2E",
+      "image_credit": "Big Blue View",
+      "news": [
+        {
+          "url": "https://www.bigblueview.com/new-york-giants-discussion/181373/new-york-giants-mailbag-jameis-winston-j-j-mccarthy-playoffs-more",
+          "title": "New York Giants mailbag: Jameis Winston, J.J. McCarthy, playoffs, more",
+          "publisher": "Big Blue View",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxY6g9eOC4gbzvlUKC4FOhv5-ygXtuV0AaV4WahpmKHAJFKnV1uI4WeMEkh2E"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/live/giants-colts-score-live-updates-inactives-highlights-stats-where-to-watch-week-12-172114508.html",
+          "title": "Giants vs. Colts live updates, score: Anthony Richardson makes first start since 2024 following release of Daniel Jones",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNTImEz4Fi-XxjuwW_S_OVdIxV2Ia6SM-9lQJklIS1gWEoD1reNBbqkB523no"
+        },
+        {
+          "url": "https://www.giants.com/news/inside-the-numbers-key-stats-for-first-place-giants",
+          "title": "Inside the Numbers: Key stats for first-place Giants",
+          "publisher": "Giants.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRshPhZQoSGhVkwy0Sy48l_MaGP4dLxCaGIqH7CiZS74TJjBDoJ_qP8A5Qx7Mw"
+        }
+      ]
+    },
+    {
+      "query": "noah fant",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T20:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50613922/saints-rule-te-johnson-vs-bengals-te-fant-questionable",
+        "https://www.cbssports.com/fantasy/football/news/saints-noah-fant-active-in-week-12/",
+        "https://www.cincinnati.com/story/sports/nfl/bengals/2026/11/28/saints-injury-report-vs-bengals-juwan-johnson-out/92991161007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUxicXVcRgvfZTcwUsyjh8YRzJf5kU9pOdD8dM-tqrZYnaLiTEpwg4-DCNLnM",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50613922/saints-rule-te-johnson-vs-bengals-te-fant-questionable",
+          "title": "Saints rule TE Juwan Johnson out vs. Bengals; TE Noah Fant questionable",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUxicXVcRgvfZTcwUsyjh8YRzJf5kU9pOdD8dM-tqrZYnaLiTEpwg4-DCNLnM"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/saints-noah-fant-active-in-week-12/",
+          "title": "Saints' Noah Fant: Active in Week 12",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhhs0qP0G8VT6yV3RpwonkDjuvSWB2pyJCumog1aNFlHZocECmzSCkBpAPGak"
+        },
+        {
+          "url": "https://www.cincinnati.com/story/sports/nfl/bengals/2026/11/28/saints-injury-report-vs-bengals-juwan-johnson-out/92991161007/",
+          "title": "Saints will be without key offensive starter vs Bengals",
+          "publisher": "Cincinnati Enquirer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLYM5OBuT0khOkw2XDvml7-K2qd-Bdlu2Y3dC5I7QbSS_WydKPdoOtQRJaFVE"
+        }
+      ]
+    },
+    {
+      "query": "utah state basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T20:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/no-18-usc-basketball-drops-its-first-game-of-the-season-in-upset-loss-to-unranked-utah-state-004408319.html",
+        "https://www.deseret.com/sports/2026/11/26/falslev-scores-27-points-to-lift-utah-state-past-no-18-in-palm-desert/",
+        "https://247sports.com/college/usc/article/recap-usc-trojans-utah-state-aggies-palm-desert-acrisure-series-293355529/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRimoZ5cmEg2-NYYIVK7gh0GVVo28dhsei7l9_Rvo_t2gSf9pALrs5bdCjVAPw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/no-18-usc-basketball-drops-its-first-game-of-the-season-in-upset-loss-to-unranked-utah-state-004408319.html",
+          "title": "No. 18 USC basketball drops its first game of the season in upset loss to unranked Utah State",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRimoZ5cmEg2-NYYIVK7gh0GVVo28dhsei7l9_Rvo_t2gSf9pALrs5bdCjVAPw"
+        },
+        {
+          "url": "https://www.deseret.com/sports/2026/11/26/falslev-scores-27-points-to-lift-utah-state-past-no-18-in-palm-desert/",
+          "title": "Falslev scores 27 points to lift undefeated Utah State past No. 18 USC in Palm Desert",
+          "publisher": "Deseret News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6IREuZ5GNAhEgVf7ShMGLtEtV8HxAnQwuXUQoGa5d-hOjXzGDixawZWFB-pA"
+        },
+        {
+          "url": "https://247sports.com/college/usc/article/recap-usc-trojans-utah-state-aggies-palm-desert-acrisure-series-293355529/",
+          "title": "Rapid Recap: No. 18 USC upset by undefeated Utah State, 78-74",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkk2svAq4TZxbEulHZvBSAr5qZrNIhM890Dr4drr3pA7hPqCb960n88gMRN5c"
+        }
+      ]
+    },
+    {
+      "query": "noaa la niña winter outlook",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T20:20:00Z",
+      "related_news_urls": [
+        "https://www.wpri.com/weather/winter-weather/whats-the-outlook-for-winter-2026-27/",
+        "https://kstp.com/kstp-news/weather-news/winter-weather-outlook-from-minnesotas-weather-authority/",
+        "https://www.autoblog.com/news/map-shows-which-states-could-face-heavy-snow-next-winter-as-la-nina-replaces-el-nino"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKY9SP1dv3V4B41YIYZ5bwnFC2sKvtliqszcoB2to3RapqwmyfPlzPg68gdZU",
+      "image_credit": "WPRI.com",
+      "news": [
+        {
+          "url": "https://www.wpri.com/weather/winter-weather/whats-the-outlook-for-winter-2026-27/",
+          "title": "What’s the outlook for winter 2026-27?",
+          "publisher": "WPRI.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKY9SP1dv3V4B41YIYZ5bwnFC2sKvtliqszcoB2to3RapqwmyfPlzPg68gdZU"
+        },
+        {
+          "url": "https://kstp.com/kstp-news/weather-news/winter-weather-outlook-from-minnesotas-weather-authority/",
+          "title": "Chris Reece’s Winter Outlook from Minnesota’s Weather Authority",
+          "publisher": "5 EYEWITNESS NEWS",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSujK8WPGU2Hk-LZ3CNCla4EHNIB7RGFJ-lsOicgatVnL6T0AY6uRkR88Ldo1A"
+        },
+        {
+          "url": "https://www.autoblog.com/news/map-shows-which-states-could-face-heavy-snow-next-winter-as-la-nina-replaces-el-nino",
+          "title": "Map Shows Which States Could Face Heavy Snow Next Winter as La Niña Replaces El Niño",
+          "publisher": "Autoblog",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXh_qwL2BTtFY8kxxIbna7Ybt_hj73Z9KnX1dis1f6Bd8XLnsHVEGNe7EswMo"
+        }
+      ]
+    },
     {
       "query": "chris johnson",
       "approx_searches": "500+",
       "published_at": "2026-11-29T20:10:00Z",
       "related_news_urls": [
-        "https://atozsports.com/nfl/tennessee-titans-news/derrick-henrys-new-tribute-chris-johnsons-als-fight-just-announced-uniting-2-legends-titans-running-back-mount-rushmore/",
         "https://sports.yahoo.com/nfl/articles/respect-pours-chris-johnson-more-113000165.html",
-        "https://www.newsbreak.com/essentially-sports-363861119/5036505551997-respect-pours-in-from-chris-johnson-more-for-derrick-henry-promoting-titans-legend-s-als-battle"
+        "https://demokratis.co.id/en/henry-johnson-als-tribute-cleats",
+        "https://cwibc.co.id/en/henry-johnson-als-tribute-cleats"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDuewFNUsFusizoMTQ8CXwjTmetG3fAzN2wbjPBq_QctBNgOBFnP7wfSclY4A",
-      "image_credit": "A to Z Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD66dnyb69xzlBGH7R4ZBMrcBBUwrymuP4WOKDxnPsmdCEwEt7Dn7HS2i9EHc",
+      "image_credit": "Yahoo Sports",
       "news": [
-        {
-          "url": "https://atozsports.com/nfl/tennessee-titans-news/derrick-henrys-new-tribute-chris-johnsons-als-fight-just-announced-uniting-2-legends-titans-running-back-mount-rushmore/",
-          "title": "Derrick Henry's new tribute to Chris Johnson's ALS fight just got announced, uniting 2 legends from Titans running back Mount Rushmore",
-          "publisher": "A to Z Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDuewFNUsFusizoMTQ8CXwjTmetG3fAzN2wbjPBq_QctBNgOBFnP7wfSclY4A"
-        },
         {
           "url": "https://sports.yahoo.com/nfl/articles/respect-pours-chris-johnson-more-113000165.html",
           "title": "Respect Pours In From Chris Johnson & More for Derrick Henry Promoting Titans Legend’s ALS Battle",
@@ -33,326 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD66dnyb69xzlBGH7R4ZBMrcBBUwrymuP4WOKDxnPsmdCEwEt7Dn7HS2i9EHc"
         },
         {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5036505551997-respect-pours-in-from-chris-johnson-more-for-derrick-henry-promoting-titans-legend-s-als-battle",
-          "title": "Respect Pours In From Chris Johnson & More for Derrick Henry Promoting Titans Legend’s ALS Battle",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://demokratis.co.id/en/henry-johnson-als-tribute-cleats",
+          "title": "Derrick Henry Honors Chris Johnson With ALS Tribute Cleats",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlevsmPzggGQTkgLMbpHVOu0edbqc1iXVos9rCNEqO6XI2aksSZwPPRqBJ2OY"
-        }
-      ]
-    },
-    {
-      "query": "byron murphy",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T20:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/seahawks-dt-byron-murphy-double-203108740.html",
-        "https://www.seattletimes.com/sports/seahawks/where-seahawks-sit-in-nfl-power-rankings-coming-of-their-bye-week/",
-        "https://12thmanrising.com/seattle-seahawks-trust-index-entering-week-12-byron-murphy-we-trust"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkJ0cNPRlaHF_id6kKrpz_JU5GyX21vlJwEQk8e2CEzcrLvS22ugOszYsRbnk",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/seahawks-dt-byron-murphy-double-203108740.html",
-          "title": "Seahawks DT Byron Murphy will double up sacks total after bye week",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkJ0cNPRlaHF_id6kKrpz_JU5GyX21vlJwEQk8e2CEzcrLvS22ugOszYsRbnk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb5fTGuDQmS9yLKSio-tJV9XVUihE_d52EBX0Hi6OX2YvfK4wej2pFyBaDYq8"
         },
         {
-          "url": "https://www.seattletimes.com/sports/seahawks/where-seahawks-sit-in-nfl-power-rankings-coming-of-their-bye-week/",
-          "title": "NFL power rankers agree on this when it comes to Seahawks",
-          "publisher": "The Seattle Times",
+          "url": "https://cwibc.co.id/en/henry-johnson-als-tribute-cleats",
+          "title": "Derrick Henry Honors Chris Johnson With ALS Tribute Cleats",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBPNtLW5g6kX7N7aOJ6jzOO3qKhwDmfs1ZNaR94iDTNaZO-GIz6t-xQ2bTr1M"
-        },
-        {
-          "url": "https://12thmanrising.com/seattle-seahawks-trust-index-entering-week-12-byron-murphy-we-trust",
-          "title": "Seahawks trust index entering Week 12: In Byron Murphy we trust",
-          "publisher": "12th Man Rising",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbfVjHoK623RFGzjt6ao51ka3epl5Dv_FawbAAy4WJWfcuKjdvwDdXQczMpW0"
-        }
-      ]
-    },
-    {
-      "query": "celtics vs spurs",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-29T20:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/watch-celtics-vs-spurs-nba-200000287.html",
-        "https://www.nba.com/celtics/news/gamepreview-20261129-bossas",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/keldon-johnson-knee-available-vs-boston"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN9gKF_eFSzVlIzwpof5-AnyBLZ7niaCkHE10uoN-7VekJ5k6nJC9jPHO1_Jw",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/watch-celtics-vs-spurs-nba-200000287.html",
-          "title": "How to watch Celtics vs Spurs: NBA, live stream, TV channel",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSN9gKF_eFSzVlIzwpof5-AnyBLZ7niaCkHE10uoN-7VekJ5k6nJC9jPHO1_Jw"
-        },
-        {
-          "url": "https://www.nba.com/celtics/news/gamepreview-20261129-bossas",
-          "title": "11/29 Game Preview: Celtics at Spurs",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG_JtTgtwbM6WQEaltQi0IhtnxV1EUqSuy4n4RW7AhdQEgpEeY7uch4aKcwCI"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/keldon-johnson-knee-available-vs-boston",
-          "title": "Keldon Johnson (knee) available vs. Boston",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR9DmkBUpHyvo57Z2Pkit99nrMWYUG636spexL7OfWMYCMGzVZ9eCSPkz8V18"
-        }
-      ]
-    },
-    {
-      "query": "lakers vs grizzlies",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-29T20:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/surging-grizzlies-return-home-matchup-180036885.html",
-        "https://sportsbook.fanduel.com/basketball/nba/los-angeles-lakers-@-memphis-grizzlies-36365386",
-        "https://www.silverscreenandroll.com/lakers-game-previews/129514/lakers-vs-grizzlies-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-austin-reaves"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaowjsICj_eut_bvDtBffCn49Rj0dYmGTMHKa-3vxsvQaF0-t8--ijVWwnhXc",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/surging-grizzlies-return-home-matchup-180036885.html",
-          "title": "Surging Grizzlies return home for matchup vs Luka Doncic, Lakers",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaowjsICj_eut_bvDtBffCn49Rj0dYmGTMHKa-3vxsvQaF0-t8--ijVWwnhXc"
-        },
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/los-angeles-lakers-@-memphis-grizzlies-36365386",
-          "title": "Los Angeles Lakers @ Memphis Grizzlies Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7X_4_e83VtR3pPs1dly9lYxwkkgRITVSZ39G-PH33Fi1qiXXKgp9TTX8bAkc"
-        },
-        {
-          "url": "https://www.silverscreenandroll.com/lakers-game-previews/129514/lakers-vs-grizzlies-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-austin-reaves",
-          "title": "Lakers vs. Grizzlies Preview: Learn and improve",
-          "publisher": "Silver Screen and Roll",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6KqxD64HhIzyETcIOaowDbFrqsw8jo1XNaVNbVg-rc4o3ejIx9wcWYflIUWE"
-        }
-      ]
-    },
-    {
-      "query": "doctor doom",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T20:00:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66132556/?ref_=ttnw_art_perm",
-        "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700/",
-        "https://sports.yahoo.com/wrestling/articles/doctor-doom-appears-wwe-survivor-033932918.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjDznZyNwXnP3Dc6SqWzfV2cIHlOVdvs2zEspcoJHzv2jDEE5NS9pAeZ1fomk",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66132556/?ref_=ttnw_art_perm",
-          "title": "Avengers: Doomsday: Doctor Doom Made His WWE Debut During Bizarre Survivor Series: WarGames Segment",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjDznZyNwXnP3Dc6SqWzfV2cIHlOVdvs2zEspcoJHzv2jDEE5NS9pAeZ1fomk"
-        },
-        {
-          "url": "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700/",
-          "title": "WWE x Marvel Signature Series Titles Available For $700",
-          "publisher": "Fightful",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbJf78-I7WvNgFFzAsyWUzlHzmOdIVUduy09x6JKwK6u0aa4TrdYIVmqBxkE0"
-        },
-        {
-          "url": "https://sports.yahoo.com/wrestling/articles/doctor-doom-appears-wwe-survivor-033932918.html",
-          "title": "Doctor Doom Appears at WWE Survivor Series Ahead of Avengers: Doomsday",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_ixSGWiHG92uX-J9gGYVY51RY6uIxz_7t_Vi8QU_PWvVth44Hrm19k5rMu8M"
-        }
-      ]
-    },
-    {
-      "query": "mike furrey",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T19:50:00Z",
-      "related_news_urls": [
-        "https://gwusports.com/news/2026/11/29/gardner-webb-announces-mike-furrey-as-new-head-football-coach",
-        "https://247sports.com/college/south-carolina/article/mike-furrey-south-carolina-gardner-webb--293575796/",
-        "https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-assistant-mike-furrey-leaving-head-coaching-job/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-QJLn3jE4sOT2iNqqAQVoJr0CLHzOL6mJr8QVY8Iwq6dljAqnSedmQE1D-Mg",
-      "image_credit": "Gardner-Webb University Athletics",
-      "news": [
-        {
-          "url": "https://gwusports.com/news/2026/11/29/gardner-webb-announces-mike-furrey-as-new-head-football-coach",
-          "title": "Gardner-Webb Announces Mike Furrey as New Head Football Coach",
-          "publisher": "Gardner-Webb University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-QJLn3jE4sOT2iNqqAQVoJr0CLHzOL6mJr8QVY8Iwq6dljAqnSedmQE1D-Mg"
-        },
-        {
-          "url": "https://247sports.com/college/south-carolina/article/mike-furrey-south-carolina-gardner-webb--293575796/",
-          "title": "Mike Furrey to Gardner-Webb",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1KePNKgiiU25yikzgeW3RICAfsRYHZWaa_TXLn7UWvjmBfYmA3UCYgANt0cA"
-        },
-        {
-          "url": "https://www.on3.com/teams/south-carolina-gamecocks/news/south-carolina-assistant-mike-furrey-leaving-head-coaching-job/",
-          "title": "South Carolina assistant leaving for head coaching position",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSR_AL-lzDx5kkAo7J0Q0yFkEvoXIRgPKjfZZ8Sf5p37NYKp6hBU9rEVNxc1c"
-        }
-      ]
-    },
-    {
-      "query": "el pais",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T19:50:00Z",
-      "related_news_urls": [
-        "https://elpais.com/espana/elecciones-generales/2026-11-29/la-vision-exterior-cuatro-corresponsales-de-medios-internacionales-analizan-el-clima-electoral-del-29-n.html",
-        "https://www.rtve.es/play/videos/telediario-fin-de-semana/nombre-protagonistas-elecciones-del-29n-principales-informativos-todo-mundo/17336182/",
-        "https://www.mundiario.com/politica/elecciones-espana-quien-apoya-pedro-sanchez-quien-respalda-feijoo-extranjero/20261128234536455563.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZqWWmh5KCNndT3i7BsS0awlbn7RhpiW-NIKKToPgq4z4Nkwzf1aeaAfgvZrs",
-      "image_credit": "EL PAÍS",
-      "news": [
-        {
-          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-vision-exterior-cuatro-corresponsales-de-medios-internacionales-analizan-el-clima-electoral-del-29-n.html",
-          "title": "La visión exterior: cuatro corresponsales de medios internacionales analizan el clima electoral del 29-N",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZqWWmh5KCNndT3i7BsS0awlbn7RhpiW-NIKKToPgq4z4Nkwzf1aeaAfgvZrs"
-        },
-        {
-          "url": "https://www.rtve.es/play/videos/telediario-fin-de-semana/nombre-protagonistas-elecciones-del-29n-principales-informativos-todo-mundo/17336182/",
-          "title": "Las elecciones del 29N, en los informativos de todo el mundo",
-          "publisher": "RTVE.es",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfVHunqkQ0suFWHvZPvUXEnoleB2fPq1TOibG139dhm0wtgNaH4ybM4kcje8M"
-        },
-        {
-          "url": "https://www.mundiario.com/politica/elecciones-espana-quien-apoya-pedro-sanchez-quien-respalda-feijoo-extranjero/20261128234536455563.html",
-          "title": "Elecciones en España: quién apoya a Pedro Sánchez y quién respalda a Feijóo desde el extranjero",
-          "publisher": "MUNDIARIO",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrjNTj2QJFqsKXN7gfuJKGLMlBzSQ9SjjhhH-m4J_cMINRyBAUO1Ddht5jrWE"
-        }
-      ]
-    },
-    {
-      "query": "sport huancayo - universitario",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-29T19:40:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/peru/nota/_/id/17566966/la-primera-semi-entre-sport-huancayo-vs-universitario-sera-solo-con-hinchada-local",
-        "https://www.facebook.com/Exitosanoticias/videos/exitosadeportes-el-panel-de-exitosa-deportes-analiz%C3%B3-a-los-nuevos-convocados-de/1182842594319035/",
-        "https://www.infobae.com/peru/deportes/2026/11/29/diego-rebagliati-advierte-a-universitario-en-liga-1-2026-sport-huancayo-lo-puede-definir-en-la-primera-semifinal/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWNzgk9pZXrM54n4TWCaOkXfr2Q15gdqkkjXfJ2mjr9urda2C0SjaYErltbHE",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/peru/nota/_/id/17566966/la-primera-semi-entre-sport-huancayo-vs-universitario-sera-solo-con-hinchada-local",
-          "title": "La primera semi entre Sport Huancayo vs Universitario será solo con hinchada local",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWNzgk9pZXrM54n4TWCaOkXfr2Q15gdqkkjXfJ2mjr9urda2C0SjaYErltbHE"
-        },
-        {
-          "url": "https://www.facebook.com/Exitosanoticias/videos/exitosadeportes-el-panel-de-exitosa-deportes-analiz%C3%B3-a-los-nuevos-convocados-de/1182842594319035/",
-          "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ | El panel de Exitosa Deportes analizó a los nuevos convocados de la selección peruana para enfrentar a Panamá el próximo miércoles, 9 de ",
-          "publisher": "Facebook",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL59FAQUbSDkh4P3bUDjlRHosWSfc8a0Offsv3Ed30aDrfmWVYXVlHclhosSE"
-        },
-        {
-          "url": "https://www.infobae.com/peru/deportes/2026/11/29/diego-rebagliati-advierte-a-universitario-en-liga-1-2026-sport-huancayo-lo-puede-definir-en-la-primera-semifinal/",
-          "title": "Diego Rebagliati advierte a Universitario en Liga 1 2026: “Sport Huancayo lo puede definir en la primera semifinal”",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPBhNJOiTNHbz-75XV_CwRVqctHr2FLirh_Fz9vPJbPC48yARCdyclwFApPzo"
-        }
-      ]
-    },
-    {
-      "query": "porto vs sporting",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T19:40:00Z",
-      "related_news_urls": [
-        "https://www.abola.pt/noticias/os-clubes-estrangeiros-que-vao-ver-o-fc-porto-sporting-no-dragao-2026112913115484482",
-        "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-fc-porto-sporting-na-cm-radio",
-        "https://sapo.pt/artigo/liverpool-espreita-o-fc-porto-e-at-madrid-reve-maxi-araujo-a-lista-de-observadores-no-classico-do-dragao-6b0c7a95c5870b6e089cb4fc"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMbItRLTwtSchf7UKPjRL5i52dbKAHE2Ve2qkvScQqqnJSGurzN89PtYe7e7c",
-      "image_credit": "A Bola",
-      "news": [
-        {
-          "url": "https://www.abola.pt/noticias/os-clubes-estrangeiros-que-vao-ver-o-fc-porto-sporting-no-dragao-2026112913115484482",
-          "title": "Os clubes estrangeiros que vão ver o FC Porto-Sporting no Dragão",
-          "publisher": "A Bola",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMbItRLTwtSchf7UKPjRL5i52dbKAHE2Ve2qkvScQqqnJSGurzN89PtYe7e7c"
-        },
-        {
-          "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-fc-porto-sporting-na-cm-radio",
-          "title": "Ouça o relato do FC Porto-Sporting na CM Rádio",
-          "publisher": "Record",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkpXq30GhCn5wqZ1EuZnYWAkVi4tX31dxbhdJXgK9YMkTsNoOOZx_G1q4oXtI"
-        },
-        {
-          "url": "https://sapo.pt/artigo/liverpool-espreita-o-fc-porto-e-at-madrid-reve-maxi-araujo-a-lista-de-observadores-no-classico-do-dragao-6b0c7a95c5870b6e089cb4fc",
-          "title": "Liverpool espreita o FC Porto e At. Madrid revê Maxi Araújo: a lista de observadores no clássico do Dragão",
-          "publisher": "SAPO",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgi9hZyZA4Wvgkoh_r5R3Wq76dFuPuemS-fv8S4uYpbhuzReOO1exWhNjLWcc"
-        }
-      ]
-    },
-    {
-      "query": "drew brees",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T19:40:00Z",
-      "related_news_urls": [
-        "https://www.bengals.com/news/game-within-the-game-joe-burrow-feels-a-drew-brees-as-he-challenges-nfl-record-ken-anderson",
-        "https://www.nola.com/sports/saints/the-new-orleans-saints-see-a-lot-of-drew-brees-in-joe-burrow/article_8662f3a6-ba10-4923-993f-595775de297a.html",
-        "https://www.cincyjungle.com/cincinnati-bengals-news/206839/bengals-news-joe-burrow-pushing-to-break-nfl-record"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeMl7tpndJRmp3XPbDVs_pWLojDlBYDgDaLQ2OmyzGzXatuDkts9Xuz8T5tfo",
-      "image_credit": "Cincinnati Bengals",
-      "news": [
-        {
-          "url": "https://www.bengals.com/news/game-within-the-game-joe-burrow-feels-a-drew-brees-as-he-challenges-nfl-record-ken-anderson",
-          "title": "Game Within The Game | Joe Burrow Feels A Brees As He Challenges NFL Record",
-          "publisher": "Cincinnati Bengals",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeMl7tpndJRmp3XPbDVs_pWLojDlBYDgDaLQ2OmyzGzXatuDkts9Xuz8T5tfo"
-        },
-        {
-          "url": "https://www.nola.com/sports/saints/the-new-orleans-saints-see-a-lot-of-drew-brees-in-joe-burrow/article_8662f3a6-ba10-4923-993f-595775de297a.html",
-          "title": "Jeff Duncan: Fine 9: The Saints see a lot of Drew Brees in Joe Burrow",
-          "publisher": "NOLA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLre5ZQz0Ofun95NwqtjHGetSJWoTIndPmOxdarNir80OYTQJjie6ZLrQITrw"
-        },
-        {
-          "url": "https://www.cincyjungle.com/cincinnati-bengals-news/206839/bengals-news-joe-burrow-pushing-to-break-nfl-record",
-          "title": "Bengals News: Joe Burrow Pushing to Break NFL Record",
-          "publisher": "Cincy Jungle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd2vSZ8hhdk-XGzeItcu0S4S1yjnOJhjWX2n-Nt4r73Maqa7cLZqdu5i-YmSQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb5fTGuDQmS9yLKSio-tJV9XVUihE_d52EBX0Hi6OX2YvfK4wej2pFyBaDYq8"
         }
       ]
     }
