@@ -3,17 +3,78 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T08:30:53.765453Z",
+  "checked_at": "2026-11-29T09:01:28.051265Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "aus vs eng",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T08:00:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
+      "query": "gta6 pc",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T08:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
+        "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
+        "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
+          "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M"
+        },
+        {
+          "url": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
+          "title": "Unofficial 'GTA 6' PC port makes rapid progress",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFj4Cf1RKDcwTHEBzJJARyVJyJ77G0wHM2pNDlsJx3-t7ikaoQcNiDQ1KypOE"
+        },
+        {
+          "url": "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online",
+          "title": "We Got GTA 6 Online Before GTA 6 Online",
+          "publisher": "TechPowerUp",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQubIIrHtxBYME34poqFpQRXK4tgjJ3reoUeI5pHrRy0QJ00KnwsoSTsWtIxE0"
+        }
+      ]
+    },
+    {
+      "query": "italy",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T08:30:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/sports/tennis/musetti-puts-italy-ahead-davis-cup-semi-final-2026-11-27/",
+        "https://www.atptour.com/en/news/italy-czechia-davis-cup-finals-2026-sf",
+        "https://www.daviscup.com/en/news/italy-semifinal-press-conference-musetti-vavassori"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvrA49zyGDVCPt5eu0Ng2H_iBYQnnb_jI_xA_kVNcESkSiWBlZWZvXaA6X8Ak",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/sports/tennis/musetti-puts-italy-ahead-davis-cup-semi-final-2026-11-27/",
+          "title": "Holders Italy edge out Czechs to reach Davis Cup final again",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvrA49zyGDVCPt5eu0Ng2H_iBYQnnb_jI_xA_kVNcESkSiWBlZWZvXaA6X8Ak"
+        },
+        {
+          "url": "https://www.atptour.com/en/news/italy-czechia-davis-cup-finals-2026-sf",
+          "title": "Musetti pulls off double duty, Italy claws into fourth straight Davis Cup final",
+          "publisher": "ATP Tour",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNLu4M2reyvG-RItWWgvgIqAzqhyzOoTTVz_sF0xP6q7whcxv3LHN8x0wFOl0"
+        },
+        {
+          "url": "https://www.daviscup.com/en/news/italy-semifinal-press-conference-musetti-vavassori",
+          "title": "Volandri: “We were ready to die” for Italy win",
+          "publisher": "Davis Cup",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOSzM5Wu2WKmP3Tz5Lip7t610QcEJgdc6ScNGpD95Ck890gbN2QHYycT6E4Hs"
+        }
+      ]
     },
     {
       "query": "el niño",
@@ -51,13 +112,32 @@
       ]
     },
     {
+      "query": "aus vs eng",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T08:00:00Z",
+      "related_news_urls": [
+        "https://www.tallahatchienews.ms/node/490248"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEmp758xSAY7V9rIRa6jJ-CvLNjbRo6YaV5CHyVWfcA2qCtLN702ZYhrtMPco",
+      "image_credit": "tallahatchienews.ms",
+      "news": [
+        {
+          "url": "https://www.tallahatchienews.ms/node/490248",
+          "title": "++[ TODAY] International cricket viewing guide: Australia vs. England Live Stream and broadcasters Ｏｎｌｉｎｅ (29 November 2026)",
+          "publisher": "tallahatchienews.ms",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEmp758xSAY7V9rIRa6jJ-CvLNjbRo6YaV5CHyVWfcA2qCtLN702ZYhrtMPco"
+        }
+      ]
+    },
+    {
       "query": "ufc 335 fight card changes",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-11-29T08:00:00Z",
       "related_news_urls": [
         "https://www.si.com/fannation/mma/news/ufc-335-loses-main-card-fight-injury-2-weeks-last-ufc-event",
-        "https://www.mmafighting.com/ufc/523775/baisangur-susurkaev-out-of-ufc-335-due-to-injury-damian-pinas-calls-him-a-pssy",
-        "https://sports.yahoo.com/mma/articles/baisangur-susurkaev-ufc-335-fight-024528215.html"
+        "https://sports.yahoo.com/mma/articles/baisangur-susurkaev-withdraws-damian-pinas-235534516.html",
+        "https://twaslnews1.twaslnews.com/8468352/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLskExsoWCFRJrt7YfwcMJT2QB-tbxyPN-dxOP78uGOwQb7k7ctXqx4s7jzT0",
       "image_credit": "Sports Illustrated",
@@ -70,18 +150,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLskExsoWCFRJrt7YfwcMJT2QB-tbxyPN-dxOP78uGOwQb7k7ctXqx4s7jzT0"
         },
         {
-          "url": "https://www.mmafighting.com/ufc/523775/baisangur-susurkaev-out-of-ufc-335-due-to-injury-damian-pinas-calls-him-a-pssy",
-          "title": "UFC 335 took a hit with top prospect out of his fight",
-          "publisher": "MMA Fighting",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQND1SrPaN3L6c4Y-wPhrviaGF-jJ_CavrpVtqKSTk1NF0D4adZbL7ZUr5X7YI"
-        },
-        {
-          "url": "https://sports.yahoo.com/mma/articles/baisangur-susurkaev-ufc-335-fight-024528215.html",
-          "title": "Baisangur Susurkaev Out of UFC 335 Fight",
+          "url": "https://sports.yahoo.com/mma/articles/baisangur-susurkaev-withdraws-damian-pinas-235534516.html",
+          "title": "Baisangur Susurkaev Withdraws From Damian Pinas Fight After Breaking Foot",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHwCODGoM5foRGf5GxJpWr7271gbdeikgefs_i2d3xBc6SBsacZhx6P9c4pU0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW9NQecVb52jHPlsLs_HSV1n7HzN6OUSPUV5wV3uYgVkjEyBq7Hf23KeaYnKo"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/8468352/",
+          "title": "UFC 335 Main Card Suffers Setback as Fighter Pulls Out Due to Injury",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSJ5y9c0NV4Fg5ou5aszIZONTzyolbDUwzqfyHh6DcTVSsaQv4B_KcMgu0X38"
         }
       ]
     },
@@ -91,8 +171,8 @@
       "published_at": "2026-11-29T07:50:00Z",
       "related_news_urls": [
         "https://www.polygon.com/gta-6-aunties-place-la-perle-location-code-grand-theft-auto/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
-        "https://traxion.gg/grand-theft-auto-vi-how-to-find-chapter-3s-free-pfister-growler/"
+        "https://traxion.gg/grand-theft-auto-vi-how-to-find-chapter-3s-free-pfister-growler/",
+        "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXiee5J-GML1S74RPzo0ptxSinSzfwUQDLnamaNrfYhC3YnKXtV4UwdMj0uxk",
       "image_credit": "Polygon.com",
@@ -105,18 +185,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXiee5J-GML1S74RPzo0ptxSinSzfwUQDLnamaNrfYhC3YnKXtV4UwdMj0uxk"
         },
         {
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
-          "title": "Here's how to get Vanessa's laptop password and find Auntie's Place in La Perle in GTA 6",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7ntP9gr7ljxiEIn0-D95ZgQ0E5z-xIqb2vt7fxv0pia5V_XpUirHR2IvbYZs"
-        },
-        {
           "url": "https://traxion.gg/grand-theft-auto-vi-how-to-find-chapter-3s-free-pfister-growler/",
           "title": "Grand Theft Auto 6: How to find Chapter 3’s free Pfister Growler",
           "publisher": "Traxion.GG",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlyvWLZt61PkHvmEtAAOi5B-ieTOAIHYY3s6JiDzoLdUo_k8YgpAyfM_WCyQc"
+        },
+        {
+          "url": "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/",
+          "title": "How to Get the Pink Porsche in GTA 6 – Chapter 3 Missable",
+          "publisher": "VICE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTPA2JPrWXg28ZwIwjRo-4DnRZ3624zKnl6tytbJkh5__ktQUXRTW0aeGVG-Y"
         }
       ]
     },
@@ -125,20 +205,13 @@
       "approx_searches": "5000+",
       "published_at": "2026-11-29T07:40:00Z",
       "related_news_urls": [
-        "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
         "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65",
+        "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
         "https://www.cbsnews.com/colorado/news/winter-storm-brings-heavy-snow-to-colorado-mountains-snow-showers-possible-across-denver-metro/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-U7cBghwrneJng95niRYLzsl0Gt6inZ_tk8LHyT5NNtAOPDEcSTQoIBLSujA",
-      "image_credit": "The Denver Post",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8ExNdTaTscchKXQRdOyY_3FkdZjhLukfYaIDa7VKWiFa8ETD93jGrqLqMR8U",
+      "image_credit": "9News",
       "news": [
-        {
-          "url": "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
-          "title": "Thousands without power in Denver as winter storm brings winds, snow",
-          "publisher": "The Denver Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-U7cBghwrneJng95niRYLzsl0Gt6inZ_tk8LHyT5NNtAOPDEcSTQoIBLSujA"
-        },
         {
           "url": "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65",
           "title": "'Powerful and dynamic' storm brings wind, cold and snow to Colorado",
@@ -147,11 +220,53 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8ExNdTaTscchKXQRdOyY_3FkdZjhLukfYaIDa7VKWiFa8ETD93jGrqLqMR8U"
         },
         {
+          "url": "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
+          "title": "Thousands without power in Denver as winter storm brings winds, snow",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-U7cBghwrneJng95niRYLzsl0Gt6inZ_tk8LHyT5NNtAOPDEcSTQoIBLSujA"
+        },
+        {
           "url": "https://www.cbsnews.com/colorado/news/winter-storm-brings-heavy-snow-to-colorado-mountains-snow-showers-possible-across-denver-metro/",
           "title": "Winter storm brings heavy snow to Colorado mountains, snow showers possible across Denver metro",
           "publisher": "CBS News",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTni7-HKKkMHywWKMTSZrUB-SDiEZvhSR0bGPJVJ4gC0pmw2H-8UafRQqGF7bU"
+        }
+      ]
+    },
+    {
+      "query": "waipahu vs kapaa",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T07:40:00Z",
+      "related_news_urls": [
+        "https://www.snnewswatch.com/classifieds/announcements-and-events/volunteers-needed/2184799",
+        "https://www.kitv.com/sports/high-school/waipahu-vs-kapaa-in-d1-football-state-championship/video_8ae21bab-8ec6-5a1e-8859-9021cc3fcb07.html",
+        "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2185028"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFxyz4TRvAM9OVfymuEOaUZ3-UBafV_AZbI67QnVaFLSD5tZGsFmMLTglW25g",
+      "image_credit": "SNNewsWatch.com",
+      "news": [
+        {
+          "url": "https://www.snnewswatch.com/classifieds/announcements-and-events/volunteers-needed/2184799",
+          "title": "Hawaii Division I Championship Live Online Waipahu vs Kapa'a Live",
+          "publisher": "SNNewsWatch.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFxyz4TRvAM9OVfymuEOaUZ3-UBafV_AZbI67QnVaFLSD5tZGsFmMLTglW25g"
+        },
+        {
+          "url": "https://www.kitv.com/sports/high-school/waipahu-vs-kapaa-in-d1-football-state-championship/video_8ae21bab-8ec6-5a1e-8859-9021cc3fcb07.html",
+          "title": "Waipahu vs. Kapaa in D1 Football State Championship",
+          "publisher": "KITV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJMkOpC9fVo7acYB6earjGRi5hyVvAwlzcJArEmPX8qJtRBqJ1pq9KLjJxA4E"
+        },
+        {
+          "url": "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2185028",
+          "title": "FOOTBALL~ Waipahu vs Kapa'a football live updates! Score, highlights, analysis",
+          "publisher": "Cochrane Eagle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQot5mVGRg0uPbY3gplci9jKar-BTGXYQtlhjMrmu-Q9GjwOwchBKZjtpwVGH4"
         }
       ]
     },
@@ -197,7 +312,7 @@
       "related_news_urls": [
         "https://sg.news.yahoo.com/blake-lively-shares-photos-her-200445556.html",
         "https://littlethings.com/entertainment/blake-lively-date-night-selfie-ryan-reynolds-divorce-rumors",
-        "https://www.fashiontimes.co.uk/blake-lively-date-night-selfie-mirror-mystery-1768199"
+        "https://www.dailymail.com/tvshowbiz/article-16309365/Blake-Lively-alarming-date-night-selfie-Ryan-Reynolds.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST0Y5XqI2pKUlh6WPEgKX5wwlOFmjaH3CMoYCpBev0a4VWoOp5jqd8T7GzVPc",
       "image_credit": "Yahoo News Singapore",
@@ -217,116 +332,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeJggoaaDCuPTvq_NvoM6zg1_oM_toNdV-CQS6sWsWo2VWMnCETT1gMzW6JPY"
         },
         {
-          "url": "https://www.fashiontimes.co.uk/blake-lively-date-night-selfie-mirror-mystery-1768199",
-          "title": "Blake Lively's Date Night Selfie Takes Bizarre Turn as Mysterious Figure Is Spotted Hiding in Mirror",
-          "publisher": "Fashion Times UK",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16309365/Blake-Lively-alarming-date-night-selfie-Ryan-Reynolds.html",
+          "title": "Blake Lively fans spot alarming detail in her date night selfie with husband Ryan Reynolds: 'That is not him!'",
+          "publisher": "Daily Mail",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_GYQVPisTHKuMm-tKPLRVlxQX_8SlJ0sOFWdTJETOFPCyr6Z7ax9m-pklPP0"
-        }
-      ]
-    },
-    {
-      "query": "fortnite ending",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-29T07:00:00Z",
-      "related_news_urls": [
-        "https://www.vice.com/en/article/fortnite-out-of-time-live-event-start-time/",
-        "https://esports.gg/guides/fortnite/fortnite-special-treasure-hour/",
-        "https://www.hotspawn.com/fortnite/news/when-is-c8-next-fortnite-live-event"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWt9fH_28iNeDGb4ddHZi-ZwhuH_8qyeoeC4LBiiaBa9UO9h7mowQ05XmqLjA",
-      "image_credit": "VICE",
-      "news": [
-        {
-          "url": "https://www.vice.com/en/article/fortnite-out-of-time-live-event-start-time/",
-          "title": "Fortnite Out of Time Live Event Start Time and Free Gold Skins Revealed",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWt9fH_28iNeDGb4ddHZi-ZwhuH_8qyeoeC4LBiiaBa9UO9h7mowQ05XmqLjA"
-        },
-        {
-          "url": "https://esports.gg/guides/fortnite/fortnite-special-treasure-hour/",
-          "title": "Fortnite announces ‘Special Treasure Hour’ on Dec. 5 before live event",
-          "publisher": "Esports.gg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuV1m4XpWynjEQ6qdyFsGr2WAQV2Y7Fnd-l3Hi6YTVP8yU6wMwuxIzc-drHSM"
-        },
-        {
-          "url": "https://www.hotspawn.com/fortnite/news/when-is-c8-next-fortnite-live-event",
-          "title": "When Is The Next Fortnite Live Event? C8 Ending Event",
-          "publisher": "Hotspawn",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnKH7m_YwIEJMBzI-lW81QpkPsQrDGzkG15CHiLFoBFm9gKeuquOU50kFOomY"
-        }
-      ]
-    },
-    {
-      "query": "guardians of the galaxy",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T06:50:00Z",
-      "related_news_urls": [
-        "https://demokratis.co.id/en/pratt-gunn-guardians-four-return",
-        "https://screenrant.com/guardians-of-the-galaxy-4-mcu-james-gunn-return-possible/",
-        "https://foro3d.com/en/2026/noviembre/chris-pratt-quiere-una-cuarta-de-guardianes-tras-la-salida-de-gunn-de.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMPER59PxJ0ZitPsDW60u7D9xkTO3GY-QgBH2m7Ns282Au0dZ3N4Fb_nCdNps",
-      "image_credit": "Demokratis.co.id",
-      "news": [
-        {
-          "url": "https://demokratis.co.id/en/pratt-gunn-guardians-four-return",
-          "title": "Chris Pratt Backs James Gunn Return for Guardians 4",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMPER59PxJ0ZitPsDW60u7D9xkTO3GY-QgBH2m7Ns282Au0dZ3N4Fb_nCdNps"
-        },
-        {
-          "url": "https://screenrant.com/guardians-of-the-galaxy-4-mcu-james-gunn-return-possible/",
-          "title": "Guardians Of The Galaxy 4 Is Now Possible In The MCU",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmaypUaJNgJgAqkUCvqmCqONSIOzAjVBHHbSlfqd8_8_SRZXUSmuo2Zd-VL28"
-        },
-        {
-          "url": "https://foro3d.com/en/2026/noviembre/chris-pratt-quiere-una-cuarta-de-guardianes-tras-la-salida-de-gunn-de.html",
-          "title": "Chris Pratt wants a fourth Guardians after Gunn's departure from DC",
-          "publisher": "Foro3D",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaL2vIXNb_qWUBjXrsapCQ9XHwmh_3c9lbzxsHvsX7QPLJe6bFiDZwCLzNpa8"
-        }
-      ]
-    },
-    {
-      "query": "arsenal vs man city",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T06:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/articles/ck9q8yj9893do",
-        "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
-        "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOIKRygGQzPA5RasGHZUwMK-0oLsGAgqq4gkYUJsmjseKitXCIuEH1_JDD9w",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/articles/ck9q8yj9893do",
-          "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOIKRygGQzPA5RasGHZUwMK-0oLsGAgqq4gkYUJsmjseKitXCIuEH1_JDD9w"
-        },
-        {
-          "url": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut",
-          "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR77AggFYo3yeVGAi1rkutdcsE-uyYTZr3fUowifYzoY49sUbPRp3HjkFnj6aU"
-        },
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case",
-          "title": "Arteta: Arsenal vs. Man City shouldn't be overshadowed by Premier League case",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM0fFk_RdbtIg1ZCNbbkSnHokHCVNrVDM3FZ2gqivVdqrzkO2tEnxBY6Jnd48"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgpa8Utcp82FFoA9lrGRWhKhcdjvVX1Rw0E1Xa48tfQRCAD8kbCjp4xhyszhc"
         }
       ]
     }
