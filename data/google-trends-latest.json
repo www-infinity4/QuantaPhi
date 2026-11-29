@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T07:01:10.693668Z",
+  "checked_at": "2026-11-29T07:31:03.125590Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "blake lively",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T07:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/former-mtv-vj-claims-taylor-170400903.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/blake-lively-reveals-unexpected-perk-110555591.html",
+        "https://www.hollywoodreporter.com/business/business-news/ryan-reynolds-signs-kelly-bush-novak-idpr-blake-lively-1236763140/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8VHH-EnJCfPvFikZiD3lESd5oPKKkwDNqxvaUv0AtJviljEpgPMGsvi3PxGI",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/former-mtv-vj-claims-taylor-170400903.html",
+          "title": "Former MTV VJ Claims Taylor Swift Is 'a Mean Girl' and Questions Blake Lively's Wedding Absence",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8VHH-EnJCfPvFikZiD3lESd5oPKKkwDNqxvaUv0AtJviljEpgPMGsvi3PxGI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/blake-lively-reveals-unexpected-perk-110555591.html",
+          "title": "Blake Lively Reveals an Unexpected Perk of Being Married to Ryan Reynolds",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZJPGE2Jw0PBdn8pkAV6QTYqJ5rmWWRxoWsZ3TkfyCSx608wJZ8loOZX50DHc"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/business/business-news/ryan-reynolds-signs-kelly-bush-novak-idpr-blake-lively-1236763140/",
+          "title": "Ryan Reynolds Signs With Power Publicist Kelly Bush Novak, Joining Blake Lively",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgTKxdgqKamnt3VNil_sSTiWGVS8kgRDxD8o4qHJKctbbTVUsGZpRr_ar1-YQ"
+        }
+      ]
+    },
+    {
+      "query": "guardians of the galaxy",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T06:50:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/guardians-of-the-galaxy-4-mcu-james-gunn-return-possible/",
+        "https://thedirect.com/article/chris-pratt-star-lord-return-mcu-james-gunn-guardians-4",
+        "https://collider.com/chris-pratt-new-guardians-of-the-galaxy-movie-james-gunn-dc-departure/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmaypUaJNgJgAqkUCvqmCqONSIOzAjVBHHbSlfqd8_8_SRZXUSmuo2Zd-VL28",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/guardians-of-the-galaxy-4-mcu-james-gunn-return-possible/",
+          "title": "Guardians Of The Galaxy 4 Is Now Possible In The MCU",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmaypUaJNgJgAqkUCvqmCqONSIOzAjVBHHbSlfqd8_8_SRZXUSmuo2Zd-VL28"
+        },
+        {
+          "url": "https://thedirect.com/article/chris-pratt-star-lord-return-mcu-james-gunn-guardians-4",
+          "title": "Chris Pratt Knows When Star-Lord Will Return To The MCU & Wants James Gunn To Return For Guardians 4",
+          "publisher": "The Direct",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1ETuAJyQnt7fs93jNUdgLcnqOYaoCABANub5RvTVCC-FGljnaFK_AKaffAkE"
+        },
+        {
+          "url": "https://collider.com/chris-pratt-new-guardians-of-the-galaxy-movie-james-gunn-dc-departure/",
+          "title": "‘Guardians of the Galaxy’ Star Wants James Gunn to Return to Marvel After DC Exit",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiMZ9ohkKWGUHyMzSKb6iBV6vFNjA2ptQ_YjlOKGgtbBAhAxkteEqqhNXA86s"
+        }
+      ]
+    },
     {
       "query": "arsenal vs man city",
       "approx_searches": "200+",
@@ -38,6 +108,41 @@
           "publisher": "Al Jazeera",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYOHy8wlV1uAhWbdhS-x6ieQko0EpX7TrZtK6j8M0D8PxiW-13FFC-i4cbNNU"
+        }
+      ]
+    },
+    {
+      "query": "chapter 3 missions gta 6",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T06:30:00Z",
+      "related_news_urls": [
+        "https://tech.yahoo.com/gaming/articles/randy-wishlist-car-locations-gta-083314767.html",
+        "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
+        "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScafWj9skMqsWlR4hizA2sm_ms0Iz8PtY9nJPof4qVwwg87XVIkQaiON6uNP4",
+      "image_credit": "Yahoo Tech",
+      "news": [
+        {
+          "url": "https://tech.yahoo.com/gaming/articles/randy-wishlist-car-locations-gta-083314767.html",
+          "title": "All Randy’s Wishlist car locations in GTA 6",
+          "publisher": "Yahoo Tech",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScafWj9skMqsWlR4hizA2sm_ms0Iz8PtY9nJPof4qVwwg87XVIkQaiON6uNP4"
+        },
+        {
+          "url": "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
+          "title": "Pegassi Toros GTA 6 Location – Where to Find Randy’s SUV",
+          "publisher": "VICE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHi3tJ7HYU-qvjntV_uZ6aR9fK8J5M9RycSKP6w4mCUfdjYJxnvRESATDzunY"
+        },
+        {
+          "url": "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/",
+          "title": "Where to Find All of Randy’s Wishlist Supercars in GTA 6—Car Locations & Tips",
+          "publisher": "Insider Gaming",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCKkyyQugbw078Lz92TrkLbaDIfTqSmFTr0cJ4-l3JC7wYcHOqWVbrda2qEJQ"
         }
       ]
     },
@@ -78,7 +183,7 @@
     },
     {
       "query": "powerball lottery",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-29T06:20:00Z",
       "related_news_urls": [
         "https://www.cincinnati.com/story/news/local/2026/11/28/ohio-lottery-results-saturday-november-28-2026/93003511007/",
@@ -117,8 +222,8 @@
       "published_at": "2026-11-29T06:20:00Z",
       "related_news_urls": [
         "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-        "https://www.telegraph.co.uk/us/news/2026/11/29/iran-used-starlink-in-deadly-attack-on-us-soldiers-war/",
-        "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/"
+        "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
+        "https://www.news.com.au/world/world-news-live-netanyahu-offers-to-share-israeli-premiership-with-eisenkot/live-coverage/5fecb5bb2411c07cbe91f36556e7bf48"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w",
       "image_credit": "The Washington Post",
@@ -131,43 +236,24 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w"
         },
         {
-          "url": "https://www.telegraph.co.uk/us/news/2026/11/29/iran-used-starlink-in-deadly-attack-on-us-soldiers-war/",
-          "title": "Iran ‘used Musk’s Starlink in deadly attack on US soldiers’",
-          "publisher": "The Telegraph",
+          "url": "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
+          "title": "Iran used SpaceX's Starlink to command its forces and oversee drone attacks, report says",
+          "publisher": "Fortune",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAYdmZD0r8PgWev4cg1_3E71o7ytXUPfvSIWidGCgKqdDmTFNpp7k4Sgw8iSk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV9Ua5I-WCsBmJFDzRM0Rmp7QmPDTLvpTEjGP5FD5Agpwf_e7App2oT45Vo5I"
         },
         {
-          "url": "https://www.reuters.com/business/media-telecom/iran-used-starlink-attacks-us-forces-washington-post-reports-2026-11-28/",
-          "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
-          "publisher": "Reuters",
+          "url": "https://www.news.com.au/world/world-news-live-netanyahu-offers-to-share-israeli-premiership-with-eisenkot/live-coverage/5fecb5bb2411c07cbe91f36556e7bf48",
+          "title": "Six US soldiers dead, Starlink link exposed",
+          "publisher": "News.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS93VqG9RyVzqfeX5v_yiz8U-uCWfCR7cJbjJZeefkrYA5MsB8tZR-J2247Ktk"
-        }
-      ]
-    },
-    {
-      "query": "qantas boeing 787",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T06:20:00Z",
-      "related_news_urls": [
-        "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI",
-      "image_credit": "airlive",
-      "news": [
-        {
-          "url": "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
-          "title": "Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery",
-          "publisher": "airlive",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNms0-r1emzvU2mknbUMCL5vKA67v9opcdmpYM_3MhLyf1CpaiFBIztamH2aU"
         }
       ]
     },
     {
       "query": "chadwick boseman",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-11-29T06:10:00Z",
       "related_news_urls": [
         "https://people.com/chadwick-boseman-s-father-leroy-dies-after-brief-illness-at-82-12271746",
@@ -205,68 +291,33 @@
       "approx_searches": "200+",
       "published_at": "2026-11-29T06:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401920543",
-        "https://247sports.com/college/miami/article/familiar-problems-plague-alabama-in-loss-to-miami-to-close-las-vegas-tournament-293423915/",
-        "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/87295/alabama-basketball-vs-miami-3-keys-how-to-watch"
+        "https://goblackbears.com/news/2026/11/28/womens-basketball-sain-scores-24-points-in-loss-to-tulane",
+        "https://tulanegreenwave.com/news/2026/11/28/womens-basketball-wave-rolls-past-maine-to-sweep-daytona-beach-classic",
+        "https://www.pressherald.com/2026/11/28/maine-womens-basketball-falls-to-tulane/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVEukJ9_mfW9YJ4XokVfoFeNixPlRetM7YZ2cKX5gEX3sfdJHMpods5mv9x94",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzzPi-hucDCDGLmbCFjffkL3saf8X88padPSfmC9M7Kn7OhGpuEQLLk_3vi9c",
+      "image_credit": "University of Maine Athletics",
       "news": [
         {
-          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401920543",
-          "title": "Miami 87-81 Alabama (Nov 27, 2026) Game Recap",
-          "publisher": "ESPN",
+          "url": "https://goblackbears.com/news/2026/11/28/womens-basketball-sain-scores-24-points-in-loss-to-tulane",
+          "title": "Sain scores 24 points in loss to Tulane",
+          "publisher": "University of Maine Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVEukJ9_mfW9YJ4XokVfoFeNixPlRetM7YZ2cKX5gEX3sfdJHMpods5mv9x94"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzzPi-hucDCDGLmbCFjffkL3saf8X88padPSfmC9M7Kn7OhGpuEQLLk_3vi9c"
         },
         {
-          "url": "https://247sports.com/college/miami/article/familiar-problems-plague-alabama-in-loss-to-miami-to-close-las-vegas-tournament-293423915/",
-          "title": "Familiar problems plague Alabama in loss to Miami to close Las Vegas tournament",
-          "publisher": "247Sports",
+          "url": "https://tulanegreenwave.com/news/2026/11/28/womens-basketball-wave-rolls-past-maine-to-sweep-daytona-beach-classic",
+          "title": "Wave Rolls Past Maine to Sweep Daytona Beach Classic",
+          "publisher": "Tulane University Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMBFyeAmwucW8f__xykMDYfj4AE8PlWwLmkUaqj5pDyThRtVefJfAcQfJ4XGs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaDpJBMMH9THmj9IQzfJcvHcbVXQ1-wjBmUALFRQMtmRk6Ueb2bGQkXRN4XTo"
         },
         {
-          "url": "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/87295/alabama-basketball-vs-miami-3-keys-how-to-watch",
-          "title": "Alabama Basketball vs Miami: 3 Keys, How to Watch",
-          "publisher": "Roll 'Bama Roll",
+          "url": "https://www.pressherald.com/2026/11/28/maine-womens-basketball-falls-to-tulane/",
+          "title": "Maine women’s basketball falls to Tulane",
+          "publisher": "The Portland Press Herald",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdIbFJ_M1p_ZVAy1QV5HmQsK9uaciDaiW3S2Jpcem6gGxBN8w5_Um7eTVjT6Q"
-        }
-      ]
-    },
-    {
-      "query": "ticket",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T06:10:00Z",
-      "related_news_urls": [
-        "https://www.hotnewhiphop.com/1017244-j-cole-ticket-prices-vivid-seats-baltimore",
-        "https://www.iqmagazine.com/2026/11/baltimore-sues-vivid-seats-amid-wave-of-us-action-on-resale-sector/",
-        "https://www.vice.com/en/article/j-cole-ticket-price-jumps-from-156-to-238-in-lawsuit-against-major-ticket-reseller/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpCx71Nu2ByLwn29NPzvwMqcVFLOTuBS-Vme3BHOI5UNEEqCsGVZY_-sGo0qg",
-      "image_credit": "HotNewHipHop",
-      "news": [
-        {
-          "url": "https://www.hotnewhiphop.com/1017244-j-cole-ticket-prices-vivid-seats-baltimore",
-          "title": "J. Cole Ticket Prices Take Center Stage Amid Baltimore's Legal War With Vivid Seats",
-          "publisher": "HotNewHipHop",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpCx71Nu2ByLwn29NPzvwMqcVFLOTuBS-Vme3BHOI5UNEEqCsGVZY_-sGo0qg"
-        },
-        {
-          "url": "https://www.iqmagazine.com/2026/11/baltimore-sues-vivid-seats-amid-wave-of-us-action-on-resale-sector/",
-          "title": "Baltimore sues Vivid Seats amid wave of US action on resale sector",
-          "publisher": "IQ Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF9GgK3JpVB3QIC2cQmvk1URfYhAgBCglfAgSg-TGL8T6M5hbwGkScFybQHeo"
-        },
-        {
-          "url": "https://www.vice.com/en/article/j-cole-ticket-price-jumps-from-156-to-238-in-lawsuit-against-major-ticket-reseller/",
-          "title": "J. Cole Ticket Price Jumps From $156 to $238 in Lawsuit Against Major Ticket Reseller",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrZ_FzD1e_kSQjmnc-Zesi1mLE6wXbWI-SNmqIVGDqXoHfsJsEaHVSNWZlK_E"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9sgD26mLR5eulj0j19NykTEI3Jg3whHqUZJfR7XUoHZCbI3d0eJuNsh06TO0"
         }
       ]
     },
@@ -302,41 +353,6 @@
           "publisher": "New York Post",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWX9GIK110MwWYJF_ZwjBnhlo-4CigjXorKhFyT56wBMNAvW_oXaLPHmDdWwY"
-        }
-      ]
-    },
-    {
-      "query": "antonio brown",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T06:00:00Z",
-      "related_news_urls": [
-        "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/178767/ben-roethlisberger-antonio-brown-reunite-after-steelers-win-over-broncos",
-        "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/steelers-legends-ben-roethlisberger-antonio-brown-reunite/GZZWEISCBRHTTGRJAYBMLQ47GA/",
-        "https://cwibc.co.id/en/brown-roethlisberger-reunion-steelers"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwQt6YjqWauEZzesZQvohznqTWdV5RD8TTvOQQW1Yu04NQMLtFRDHD0qYwZc",
-      "image_credit": "Behind the Steel Curtain",
-      "news": [
-        {
-          "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/178767/ben-roethlisberger-antonio-brown-reunite-after-steelers-win-over-broncos",
-          "title": "Ben Roethlisberger, Antonio Brown reunite after Steelers win over Broncos",
-          "publisher": "Behind the Steel Curtain",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjwQt6YjqWauEZzesZQvohznqTWdV5RD8TTvOQQW1Yu04NQMLtFRDHD0qYwZc"
-        },
-        {
-          "url": "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/steelers-legends-ben-roethlisberger-antonio-brown-reunite/GZZWEISCBRHTTGRJAYBMLQ47GA/",
-          "title": "Steelers legends Ben Roethlisberger, Antonio Brown reunite",
-          "publisher": "WPXI",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXoVC_VQjTwL3Ds_LyNScw2md4xFrYjkzArINqmtG2Y-_MozPZ2Zqu3fdMMfo"
-        },
-        {
-          "url": "https://cwibc.co.id/en/brown-roethlisberger-reunion-steelers",
-          "title": "Brown and Roethlisberger Reunite After Steelers Beat Broncos",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv81ntIWNLKP9MQr22MVdD5_bKnoChJ67q57ArzkF_bjXC5-hDkC2Ec7_FQGQ"
         }
       ]
     }
