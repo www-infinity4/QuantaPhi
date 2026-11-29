@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T09:31:09.917163Z",
+  "checked_at": "2026-11-29T10:01:24.397948Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "al pacino",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T09:30:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/best-gangster-movies-no-pacino-de-niro/",
+        "https://faroutmagazine.co.uk/al-pacino-gene-hackman-only-movie-masterpiece-couldnt-stand-each-other/",
+        "https://www.cbr.com/the-godfather-part-ii-coldest-quote-gangster-movies/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU10bVFnJR02XrgKbINdhT0ElUuo4yLFeLFN-uuU5kTP07-nW4GiU8O9a5fhc",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/best-gangster-movies-no-pacino-de-niro/",
+          "title": "The 10 Best Gangster Movies That Don't Star Robert De Niro or Al Pacino (#2 Won the Grand Prix at Cannes)",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU10bVFnJR02XrgKbINdhT0ElUuo4yLFeLFN-uuU5kTP07-nW4GiU8O9a5fhc"
+        },
+        {
+          "url": "https://faroutmagazine.co.uk/al-pacino-gene-hackman-only-movie-masterpiece-couldnt-stand-each-other/",
+          "title": "In 1972, Al Pacino and Gene Hackman worked together for the only time and made a masterpiece. They couldn’t stand each other",
+          "publisher": "Far Out Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyND21yW3CmCMhvcSuJRzIaIyLXL_k82m0QXPIzYi4KswcCq344HCovyBbZKI"
+        },
+        {
+          "url": "https://www.cbr.com/the-godfather-part-ii-coldest-quote-gangster-movies/",
+          "title": "The Godfather Part II's Best Line Is Still the Coldest 5 Words in Gangster Movie History",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe8KIZcR4Oq8PAMmZQnr2OAlCUIL9NKaITW9tg18qYhbLmWXEuJ45aHOfy2ks"
+        }
+      ]
+    },
+    {
+      "query": "cincinnati weather",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T09:30:00Z",
+      "related_news_urls": [
+        "https://www.bengals.com/news/game-preview-2026-week-12-bengals-saints",
+        "https://www.wlwt.com/article/wet-and-windy-weather-sunday-in-cincinnati/74555374",
+        "https://local12.com/sports/bengals/well-play-the-game-however-we-need-to-bengals-prepare-for-saints-wet-conditions-preview-cincinnati-rain-weather"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2zMPZicmSTH9Fq4bwOge5oRLV09Zlu-1ziVvcQwzN9zscm-BQc4MKEQagjZE",
+      "image_credit": "Cincinnati Bengals",
+      "news": [
+        {
+          "url": "https://www.bengals.com/news/game-preview-2026-week-12-bengals-saints",
+          "title": "What To Watch For | Saints vs Bengals Week 12",
+          "publisher": "Cincinnati Bengals",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2zMPZicmSTH9Fq4bwOge5oRLV09Zlu-1ziVvcQwzN9zscm-BQc4MKEQagjZE"
+        },
+        {
+          "url": "https://www.wlwt.com/article/wet-and-windy-weather-sunday-in-cincinnati/74555374",
+          "title": "Wet and windy weather Sunday in Cincinnati",
+          "publisher": "WLWT",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6DgaUAplvQC91LWLrRMVsE44FxHW7ur8uzaoRw9peFYSjFBfTM27zJFwEyY4"
+        },
+        {
+          "url": "https://local12.com/sports/bengals/well-play-the-game-however-we-need-to-bengals-prepare-for-saints-wet-conditions-preview-cincinnati-rain-weather",
+          "title": "Rain, wind forecast could shape Bengals-Saints matchup Sunday at Paycor Stadium",
+          "publisher": "WKRC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS57zkKhsLEnkUXCeuNF0Etf7SjVqWfWc-KvjopKyAL10sdb8cNPZrAvqG4sCk"
+        }
+      ]
+    },
     {
       "query": "dallas weather",
       "approx_searches": "100+",
@@ -38,6 +108,41 @@
           "publisher": "San Antonio Express-News",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNL8ZzJhZM5oidB0HZlOiaGSEIUY7UM2Ic47tdXtIyc_dMVtPepiqnRoqAsUw"
+        }
+      ]
+    },
+    {
+      "query": "kristi noem",
+      "approx_searches": "100+",
+      "published_at": "2026-11-29T09:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/brutal-kristi-noem-faces-backlash-140353994.html",
+        "https://www.newsbreak.com/radar-2283887/5025481068118-disgusting-behavior-kristi-noem-torched-after-posing-with-dead-animals-during-hunting-trip-despite-previous-backlash",
+        "https://www.aol.com/articles/disgusting-behavior-kristi-noem-torched-182000000.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzgG4iaP6QNrd6IhcZ6gJ0BEjIqACTEWu3FJV8_FJoZVQkh5BtrV1rDpoPXF4",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/brutal-kristi-noem-faces-backlash-140353994.html",
+          "title": "‘Brutal’ Kristi Noem Faces Backlash Over New Hunting Photos: ‘Stop Killing Animals!’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzgG4iaP6QNrd6IhcZ6gJ0BEjIqACTEWu3FJV8_FJoZVQkh5BtrV1rDpoPXF4"
+        },
+        {
+          "url": "https://www.newsbreak.com/radar-2283887/5025481068118-disgusting-behavior-kristi-noem-torched-after-posing-with-dead-animals-during-hunting-trip-despite-previous-backlash",
+          "title": "'Disgusting Behavior': Kristi Noem Torched After Posing With Dead Animals During Hunting Trip Despite Previous Backlash",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvWtSHn3gLMQ-1UQFwclxLfksMW0L7h2Hjpic9G7IQpy1nDGqjZqJDWQq8u6Y"
+        },
+        {
+          "url": "https://www.aol.com/articles/disgusting-behavior-kristi-noem-torched-182000000.html",
+          "title": "'Disgusting Behavior': Kristi Noem Torched After Posing With Dead Animals During Hunting Trip Despite Previous Backlash",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnHzu8LVglVvIZfe5Eg71qivhrITK7LMwIP_cxkuIKB0NlDzXuQCk6nwMi-MI"
         }
       ]
     },
@@ -97,16 +202,23 @@
     },
     {
       "query": "gta6 pc",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-11-29T08:30:00Z",
       "related_news_urls": [
+        "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
         "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
-        "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online",
-        "https://www.tweaktown.com/news/114940/209gb-gta-6-pc-version-appears-on-russian-torrent-site/index.html"
+        "https://www.techpowerup.com/355274/we-got-gta-6-online-before-gta-6-online"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFj4Cf1RKDcwTHEBzJJARyVJyJ77G0wHM2pNDlsJx3-t7ikaoQcNiDQ1KypOE",
-      "image_credit": "Mashable",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M",
+      "image_credit": "BBC",
       "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
+          "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M"
+        },
         {
           "url": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
           "title": "Unofficial 'GTA 6' PC port makes rapid progress",
@@ -120,13 +232,6 @@
           "publisher": "TechPowerUp",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQubIIrHtxBYME34poqFpQRXK4tgjJ3reoUeI5pHrRy0QJ00KnwsoSTsWtIxE0"
-        },
-        {
-          "url": "https://www.tweaktown.com/news/114940/209gb-gta-6-pc-version-appears-on-russian-torrent-site/index.html",
-          "title": "209GB GTA 6 'PC version' appears on Russian torrent site",
-          "publisher": "TweakTown",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSJshQ0kVed78DSU_MEeYFiSEUPQTOFugjJeAFlFsaj8ahZwLvMMSXS8gvMpo"
         }
       ]
     },
@@ -232,111 +337,6 @@
           "publisher": "شبكة تواصل الإخبارية",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSJ5y9c0NV4Fg5ou5aszIZONTzyolbDUwzqfyHh6DcTVSsaQv4B_KcMgu0X38"
-        }
-      ]
-    },
-    {
-      "query": "la perle gta 6",
-      "approx_searches": "100+",
-      "published_at": "2026-11-29T07:50:00Z",
-      "related_news_urls": [
-        "https://www.polygon.com/gta-6-aunties-place-la-perle-location-code-grand-theft-auto/",
-        "https://traxion.gg/grand-theft-auto-vi-how-to-find-chapter-3s-free-pfister-growler/",
-        "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXiee5J-GML1S74RPzo0ptxSinSzfwUQDLnamaNrfYhC3YnKXtV4UwdMj0uxk",
-      "image_credit": "Polygon.com",
-      "news": [
-        {
-          "url": "https://www.polygon.com/gta-6-aunties-place-la-perle-location-code-grand-theft-auto/",
-          "title": "Where to find Auntie's Place in La Perle in GTA 6",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXiee5J-GML1S74RPzo0ptxSinSzfwUQDLnamaNrfYhC3YnKXtV4UwdMj0uxk"
-        },
-        {
-          "url": "https://traxion.gg/grand-theft-auto-vi-how-to-find-chapter-3s-free-pfister-growler/",
-          "title": "Grand Theft Auto 6: How to find Chapter 3’s free Pfister Growler",
-          "publisher": "Traxion.GG",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlyvWLZt61PkHvmEtAAOi5B-ieTOAIHYY3s6JiDzoLdUo_k8YgpAyfM_WCyQc"
-        },
-        {
-          "url": "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/",
-          "title": "How to Get the Pink Porsche in GTA 6 – Chapter 3 Missable",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTPA2JPrWXg28ZwIwjRo-4DnRZ3624zKnl6tytbJkh5__ktQUXRTW0aeGVG-Y"
-        }
-      ]
-    },
-    {
-      "query": "weather winter storm warning",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T07:40:00Z",
-      "related_news_urls": [
-        "https://newschannel9.com/weather/stormtrack-9-blog/weather-alert-winter-storm-warning-for-local-plateau-counties",
-        "https://buckrail.com/several-inches-of-snow-coming-to-tetons-yellowstone/",
-        "https://www.mensjournal.com/news/winter-storm-warning-issued-as-up-to-15-inches-of-snow-and-50-mph-winds-head-this-way"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAxK8sob6DaP76DyMZh50BiEZ_YsLjX8YMinwV2xRKaXBbWuYNaUzh4Umb6eY",
-      "image_credit": "WTVC",
-      "news": [
-        {
-          "url": "https://newschannel9.com/weather/stormtrack-9-blog/weather-alert-winter-storm-warning-for-local-plateau-counties",
-          "title": "Weather Alert: Winter Storm Warning for local Plateau counties",
-          "publisher": "WTVC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAxK8sob6DaP76DyMZh50BiEZ_YsLjX8YMinwV2xRKaXBbWuYNaUzh4Umb6eY"
-        },
-        {
-          "url": "https://buckrail.com/several-inches-of-snow-coming-to-tetons-yellowstone/",
-          "title": "Several inches of snow coming to Tetons, Yellowstone",
-          "publisher": "Buckrail - Jackson Hole, news",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQAUghznccciOkIRt18mlTC1Ze7UdcH69IUpUzr3EcM5KYSylr4bIhO2oDGNA"
-        },
-        {
-          "url": "https://www.mensjournal.com/news/winter-storm-warning-issued-as-up-to-15-inches-of-snow-and-50-mph-winds-head-this-way",
-          "title": "Winter Storm Warning Issued as Up to 15 Inches of Snow and 50 mph Winds Head This Way",
-          "publisher": "Men's Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCfOQtv2ZBEWuDAuHzgu6l8dgdrpdBgyEo-0zl8IWgcGf6HkBOA63NCJcTtj8"
-        }
-      ]
-    },
-    {
-      "query": "waipahu vs kapaa",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T07:40:00Z",
-      "related_news_urls": [
-        "https://www.staradvertiser.com/2026/11/28/photo-gallery/prep-football-waipahu-vs-kapaa-11-28-26/",
-        "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2185028",
-        "https://www.khon2.com/cover2/built-ford-tough-match-up/built-ford-tough-matchup-division-i-championship-waipahu-vs-kapaa/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3BWcAmUwLidFbSpge1JkkvCXVL0EeEC7O9p3yRaeotGgtstB6fguGBclTTzE",
-      "image_credit": "Honolulu Star-Advertiser",
-      "news": [
-        {
-          "url": "https://www.staradvertiser.com/2026/11/28/photo-gallery/prep-football-waipahu-vs-kapaa-11-28-26/",
-          "title": "Prep football: Waipahu vs. Kapaa (11/28/26)",
-          "publisher": "Honolulu Star-Advertiser",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3BWcAmUwLidFbSpge1JkkvCXVL0EeEC7O9p3yRaeotGgtstB6fguGBclTTzE"
-        },
-        {
-          "url": "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2185028",
-          "title": "FOOTBALL~ Waipahu vs Kapa'a football live updates! Score, highlights, analysis",
-          "publisher": "Cochrane Eagle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQot5mVGRg0uPbY3gplci9jKar-BTGXYQtlhjMrmu-Q9GjwOwchBKZjtpwVGH4"
-        },
-        {
-          "url": "https://www.khon2.com/cover2/built-ford-tough-match-up/built-ford-tough-matchup-division-i-championship-waipahu-vs-kapaa/",
-          "title": "Built Ford Tough Matchup: Division I Championship – Waipahu vs. Kapaa",
-          "publisher": "KHON2",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT02P-vPU6RVxRKX6ZmBS8FQIb6o3QzRYOoEpsgxe-D2R3Fg6nrKT5r16MCyVY"
         }
       ]
     }
