@@ -3,41 +3,251 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-29T05:01:20.934383Z",
+  "checked_at": "2026-11-29T05:31:06.870504Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "college football standings oregon",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-29T04:40:00Z",
+      "query": "emma stone",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T05:10:00Z",
       "related_news_urls": [
-        "https://sportsnaut.com/college-football/week-14-college-football-rankings-2026",
-        "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/",
-        "https://bigten.org/news/2026/11/29/indiana-and-ucla-to-meet-in-16th-and-final-discover-big-ten-football-championship-game.aspx"
+        "https://allhiphop.com/?p=6164855",
+        "https://www.scmp.com/magazines/style/beauty/trends/article/3375988/11-celebrities-who-had-or-are-rumoured-have-had-blepharoplasty-jennifer-lawrence-emma-stone",
+        "https://www.eonline.com/news/1438381/jennifer-lawrence-jokes-over-upper-bleph-plastic-surgery-rumors-for-eyelid"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2kRXrwIiZZkqlSqmGMPrqILyWxX_-og5rcy7q0ASK3fqnuXucSOdTW3cF9Gg",
-      "image_credit": "Sportsnaut",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRDkD8aYbltNKBDKaLc2PCRcVRe5LM5ZvSUqVZhonGzgp35wwy8pEKkGHYJqc",
+      "image_credit": "AllHipHop",
       "news": [
         {
-          "url": "https://sportsnaut.com/college-football/week-14-college-football-rankings-2026",
-          "title": "Week 14 College Football Rankings: Alabama, Oregon Plummet in Top 25 After Regular Season",
-          "publisher": "Sportsnaut",
+          "url": "https://allhiphop.com/?p=6164855",
+          "title": "Druski Reveals Emma Stone’s Advice For His First Night Hosting SNL",
+          "publisher": "AllHipHop",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2kRXrwIiZZkqlSqmGMPrqILyWxX_-og5rcy7q0ASK3fqnuXucSOdTW3cF9Gg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRDkD8aYbltNKBDKaLc2PCRcVRe5LM5ZvSUqVZhonGzgp35wwy8pEKkGHYJqc"
         },
         {
-          "url": "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/",
-          "title": "Big Ten Championship Game scenarios: UCLA's loss to USC keeps four teams alive for Indy",
-          "publisher": "CBS Sports",
+          "url": "https://www.scmp.com/magazines/style/beauty/trends/article/3375988/11-celebrities-who-had-or-are-rumoured-have-had-blepharoplasty-jennifer-lawrence-emma-stone",
+          "title": "11 celebrities who had – or are rumoured to have had – blepharoplasty",
+          "publisher": "South China Morning Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPMx7kmG3jP1QjOVgGQJaIJtzcR1egzgy6kSpQ1lvLoDNZx3_SCARbRHd8Mhc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbz_1HNdd6Ls5yC28T4AE97MrHxOsufeqKf6Ofditt4Vy8yXVhB4HhwMngnJQ"
         },
         {
-          "url": "https://bigten.org/news/2026/11/29/indiana-and-ucla-to-meet-in-16th-and-final-discover-big-ten-football-championship-game.aspx",
-          "title": "Indiana and UCLA to Meet in 16th and Final Discover Big Ten Football Championship Game",
-          "publisher": "Big Ten Conference",
+          "url": "https://www.eonline.com/news/1438381/jennifer-lawrence-jokes-over-upper-bleph-plastic-surgery-rumors-for-eyelid",
+          "title": "Jennifer Lawrence Cheekily Pushes Back on Eyelid Plastic Surgery Rumors",
+          "publisher": "E! News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCcj3uHRnUGGQQOfoz7ibWCXuX3Ho8VniVzWqgVT6IXleZNaNLdx_yQ2JkB9o"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSf4yhdB79qrCjcfBTh0l5b_-GVg6jm6S84Ue4sHO8vXDiFIrW1v6iM48GaBCA"
+        }
+      ]
+    },
+    {
+      "query": "john wick",
+      "approx_searches": "500+",
+      "published_at": "2026-11-29T05:10:00Z",
+      "related_news_urls": [
+        "https://www.cbr.com/john-wick-confirms-new-timeline-for-sequel/",
+        "https://bsinews.id/en/lionsgate-john-wick-animated-prequel",
+        "https://opencritic.com/news/40072/john-wick-returning-in-new-prequel-game-set-years-before-the-impossible-task"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDReYF9NJ3JNQ0dgzqO5PAVHb90yJBiJhcqFBX_ltDb3t3OV1f6nj9y9zwXb0",
+      "image_credit": "Comic Book Resources",
+      "news": [
+        {
+          "url": "https://www.cbr.com/john-wick-confirms-new-timeline-for-sequel/",
+          "title": "John Wick Confirms Historic Timeline Shift for Its Brand-New Sequel",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDReYF9NJ3JNQ0dgzqO5PAVHb90yJBiJhcqFBX_ltDb3t3OV1f6nj9y9zwXb0"
+        },
+        {
+          "url": "https://bsinews.id/en/lionsgate-john-wick-animated-prequel",
+          "title": "Lionsgate Approves Animated John Wick Prequel Starring Keanu Reeves",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQq5hsZCcg53Pz2GOrZRb3o4qiDCtawJtNEQPUGAvUNrqbb1UMLC7Q8rJhkSQ4"
+        },
+        {
+          "url": "https://opencritic.com/news/40072/john-wick-returning-in-new-prequel-game-set-years-before-the-impossible-task",
+          "title": "John Wick Returning In New Prequel Game Set Years Before The Impossible Task",
+          "publisher": "OpenCritic",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvux571P0qcwnWEukk9vNZk7XAkpcFavC4LJjUtUofqDUbHxlHCFv9-DJzlzg"
+        }
+      ]
+    },
+    {
+      "query": "winter storm warning",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-29T05:00:00Z",
+      "related_news_urls": [
+        "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65",
+        "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
+        "https://www.cbsnews.com/colorado/news/winter-storm-brings-heavy-snow-to-colorado-mountains-snow-showers-possible-across-denver-metro/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzAiO7BJEovJpiMUPvpUAT0YjEVQ0gFvyS-c-rEykh_z06nJx05IHvTxcxLgY",
+      "image_credit": "9News",
+      "news": [
+        {
+          "url": "https://www.9news.com/article/weather/weather-impact/powerful-and-dynamic-storm-brings-wind-cold-and-snow-to-colorado/73-46df11c4-85c6-4540-9a3d-fb8ebf455e65",
+          "title": "'Powerful and dynamic' storm brings wind, cold and snow to Colorado",
+          "publisher": "9News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzAiO7BJEovJpiMUPvpUAT0YjEVQ0gFvyS-c-rEykh_z06nJx05IHvTxcxLgY"
+        },
+        {
+          "url": "https://www.denverpost.com/2026/11/28/denver-aurora-power-outage-xcel/",
+          "title": "Thousands without power in Denver as winter storm brings winds, snow",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-U7cBghwrneJng95niRYLzsl0Gt6inZ_tk8LHyT5NNtAOPDEcSTQoIBLSujA"
+        },
+        {
+          "url": "https://www.cbsnews.com/colorado/news/winter-storm-brings-heavy-snow-to-colorado-mountains-snow-showers-possible-across-denver-metro/",
+          "title": "Winter storm brings heavy snow to Colorado mountains, snow showers possible across Denver metro",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTni7-HKKkMHywWKMTSZrUB-SDiEZvhSR0bGPJVJ4gC0pmw2H-8UafRQqGF7bU"
+        }
+      ]
+    },
+    {
+      "query": "club america",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-29T04:50:00Z",
+      "related_news_urls": [
+        "https://www.reutersconnect.com/item/liga-mx-quarter-final-second-leg-america-v-monterrey/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQwRTY4UzA",
+        "https://en.as.com/soccer/america-has-two-ways-to-reach-the-semifinals-as-rayados-face-must-win-showdown-f202611-n/",
+        "https://onefootball.com/en/news/america-aim-to-end-poor-run-at-estadio-banorte-against-monterrey-43859990"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwWJIzboP7WC9EYV7dE3zmig9_6PK_VeC_hKopjYEmlFuq0c480rr5Ed5lz3E",
+      "image_credit": "Reuters Connect",
+      "news": [
+        {
+          "url": "https://www.reutersconnect.com/item/liga-mx-quarter-final-second-leg-america-v-monterrey/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQlQwRTY4UzA",
+          "title": "Licensable picture: Liga MX - Quarter Final - Second Leg - America v Monterrey",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwWJIzboP7WC9EYV7dE3zmig9_6PK_VeC_hKopjYEmlFuq0c480rr5Ed5lz3E"
+        },
+        {
+          "url": "https://en.as.com/soccer/america-has-two-ways-to-reach-the-semifinals-as-rayados-face-must-win-showdown-f202611-n/",
+          "title": "América has two ways to reach the semifinals as Rayados face must-win showdown",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZAPMzBdxfmTCXMNLGQtgU3zAA7M4-kMdto3FgpXLivjF0NZk9H14HbMDb3BE"
+        },
+        {
+          "url": "https://onefootball.com/en/news/america-aim-to-end-poor-run-at-estadio-banorte-against-monterrey-43859990",
+          "title": "América aim to end poor run at Estadio Banorte against Monterrey",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzKcWVx6nrYSJZ28iFA5xWhCb-UyGm3Z0QIFGXJqeXV8jfpvR2qS3XHNW-gAQ"
+        }
+      ]
+    },
+    {
+      "query": "druski",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-29T04:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/chris-rock-sees-huge-difference-162646204.html",
+        "https://ew.com/chris-rock-snl-host-druski-matched-eddie-murphy-confidence-12281226",
+        "https://www.theqgentleman.com/post/2026-11-chris-rock-gives-druski-his-flowers-and-reflects-on-the-next-generation-of-comedy/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdQWKhqegwVWd92PjQzbLV2k7zzwBUGlRpCVUiB0avC7gRHlXBHO26hQfN-8s",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/chris-rock-sees-huge-difference-162646204.html",
+          "title": "Chris Rock Sees A Huge Difference Between His Generation Of Comics And Younger Ones Like Druski",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdQWKhqegwVWd92PjQzbLV2k7zzwBUGlRpCVUiB0avC7gRHlXBHO26hQfN-8s"
+        },
+        {
+          "url": "https://ew.com/chris-rock-snl-host-druski-matched-eddie-murphy-confidence-12281226",
+          "title": "Chris Rock says this first-time SNL host is only comedian to match Eddie Murphy’s confidence",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFJLqiURSckHSpMEKSQYayI2JP6aCRx6CQqALSv1jFcjONfyj_bfK-T015Efc"
+        },
+        {
+          "url": "https://www.theqgentleman.com/post/2026-11-chris-rock-gives-druski-his-flowers-and-reflects-on-the-next-generation-of-comedy/",
+          "title": "Chris Rock Gives Druski His Flowers and Reflects on the Next Generation of Comedy",
+          "publisher": "The Quintessential Gentleman",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR01G7eg6rQrBq9wsgws2RM0XUFzao28jeJh-t3IaCtvA1pzDUARBcSG7KrsTs"
+        }
+      ]
+    },
+    {
+      "query": "jim mora",
+      "approx_searches": "200+",
+      "published_at": "2026-11-29T04:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7817678/2026/11/27/jim-mora-colorado-state-letter-concerns/",
+        "https://www.footballscoop.com/2026/11/28/colorado-state-evaluating-options-jim-mora",
+        "https://www.coloradoan.com/story/sports/csu/2026/11/26/ex-ad-jack-graham-former-players-want-colorado-state-address-football-coach-jim-mora-behavior/92967248007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9LCYVNoNAtju1cDANlVqUj4j5cndmPSvOqFpHvp9OMBXNhKLubylzdNBb0iM",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7817678/2026/11/27/jim-mora-colorado-state-letter-concerns/",
+          "title": "Former Colorado State football players pen letter of concern about Jim Mora’s program - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9LCYVNoNAtju1cDANlVqUj4j5cndmPSvOqFpHvp9OMBXNhKLubylzdNBb0iM"
+        },
+        {
+          "url": "https://www.footballscoop.com/2026/11/28/colorado-state-evaluating-options-jim-mora",
+          "title": "Colorado State evaluating options with Jim Mora",
+          "publisher": "FootballScoop.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkY2oRPCt94an8hgF6mnx3tVSlfA0DGeOFPF1YvYeMF0M5tgPeX1_55loxyCw"
+        },
+        {
+          "url": "https://www.coloradoan.com/story/sports/csu/2026/11/26/ex-ad-jack-graham-former-players-want-colorado-state-address-football-coach-jim-mora-behavior/92967248007/",
+          "title": "CSU football coach's actions draw ire of ex-AD, other former players",
+          "publisher": "The Coloradoan",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCY2SbI81xBNauYw0BQfupv2I67WB0Aqy53ICQizAXQHFGfGGmvjSc3Yu1WN0"
+        }
+      ]
+    },
+    {
+      "query": "college football standings oregon",
+      "approx_searches": "20000+",
+      "published_at": "2026-11-29T04:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/betting/article/week-13-college-football-odds-storylines-best-bets-for-michigan-ohio-state-and-the-weekends-other-big-games-151948923.html",
+        "https://sports.yahoo.com/college-football/articles/takeaways-college-football-week-13-034729651.html",
+        "https://www.nytimes.com/athletic/live-blogs/college-football-week-13-live-scores-and-updates-latest-news-highlights-and-analysis-from-todays-games/X0o0sFh9Dfbv/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNMykENKJii3KgG2R9YlQQoC-Z_DEomS8rmkTOx_819X6MywJUflqok7J-fZk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/betting/article/week-13-college-football-odds-storylines-best-bets-for-michigan-ohio-state-and-the-weekends-other-big-games-151948923.html",
+          "title": "Week 13 college football odds, storylines: Best bets for Michigan-Ohio State and the weekend's other big games",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNMykENKJii3KgG2R9YlQQoC-Z_DEomS8rmkTOx_819X6MywJUflqok7J-fZk"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/takeaways-college-football-week-13-034729651.html",
+          "title": "Takeaways from College Football Week 13: Rivalry games matter, Lincoln Riley gets last laugh",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSA1Gkc9I-XB2sGDFwKqhzSy7xd4ESbGxpmzjd7fy4Fi2cq9yXPDlr5bYH0iLE"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/live-blogs/college-football-week-13-live-scores-and-updates-latest-news-highlights-and-analysis-from-todays-games/X0o0sFh9Dfbv/",
+          "title": "College football Week 13 live scores and updates: Auburn upsets Alabama in Iron Bowl; Washington beats Oregon in OT - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-u-KXIj10RwwKuWvkwFf4gY6_SaWDTnTrftAh4EKiFgxwVyoDOsCOKlwRDcI"
         }
       ]
     },
@@ -78,12 +288,12 @@
     },
     {
       "query": "dj lagway",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-29T04:40:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/college-football/articles/ex-florida-qb-dj-lagway-210034499.html",
-        "https://www.oregonlive.com/betting/2026/11/polymarket-extends-new-25-referral-code-oregon-for-baylor-houston-college-football.html",
-        "https://sports.yahoo.com/college-football/articles/no-18-houston-vs-baylor-220823269.html"
+        "https://wacotrib.com/sports/college/baylor/article_8b6fd893-ac5a-424e-a85a-db8d7a5d7cd1.html",
+        "https://www.kcentv.com/video/sports/locked-on/lo-san-antonio/baylor-bears-show/alert-joe-klanderman-exposes-harsh-truth-about-dj-lagway-who-needs-to-step-up-for-houston-battle/535-36fe9d6d-6524-43db-a91e-f16468b4cfeb"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0eLGuWUqzHDAqFQnqB4xX-ZUqiLD1wj3ziHP8WybQximu7Er19KGTo1xSuf8",
       "image_credit": "Yahoo Sports",
@@ -96,263 +306,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0eLGuWUqzHDAqFQnqB4xX-ZUqiLD1wj3ziHP8WybQximu7Er19KGTo1xSuf8"
         },
         {
-          "url": "https://www.oregonlive.com/betting/2026/11/polymarket-extends-new-25-referral-code-oregon-for-baylor-houston-college-football.html",
-          "title": "Polymarket extends new $25 referral code “OREGON” for Baylor-Houston college football",
-          "publisher": "OregonLive.com",
+          "url": "https://wacotrib.com/sports/college/baylor/article_8b6fd893-ac5a-424e-a85a-db8d7a5d7cd1.html",
+          "title": "Quarterback DJ Lagway not ready to rule out return to Baylor next season",
+          "publisher": "Waco Tribune-Herald",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNTusSS3V6G7nuEEizuFXYGt8b3108Y_WUZZyqAk9jQ9-FHDLrBw1HnKr-qY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxqez7MT7s8JaqR_7HqQirNc0hZQTN8T9yElW_DlRb3ZJ8Jtntyhb7WnbeFGU"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/no-18-houston-vs-baylor-220823269.html",
-          "title": "No. 18 Houston vs Baylor Live In-Game Updates, Analysis, Highlights and Box Score",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.kcentv.com/video/sports/locked-on/lo-san-antonio/baylor-bears-show/alert-joe-klanderman-exposes-harsh-truth-about-dj-lagway-who-needs-to-step-up-for-houston-battle/535-36fe9d6d-6524-43db-a91e-f16468b4cfeb",
+          "title": "ALERT: Joe Klanderman Exposes HARSH TRUTH About DJ Lagway - Who NEEDS To Step Up For Houston Battle?",
+          "publisher": "kcentv.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2htjkyHCNnkD1Vy_oUVVasHjO5X-ag5Bloyju8va6kqebIB6N2pg_SdIPQAg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2B671xPLr4ASfev3MjSw4f9TpFt0OXpxc9Wu70G3-UWraeEi-mfA7wuzqHdw"
         }
       ]
     },
     {
-      "query": "reed harris",
-      "approx_searches": "200+",
+      "query": "kevin love",
+      "approx_searches": "500+",
       "published_at": "2026-11-29T04:40:00Z",
       "related_news_urls": [
-        "https://arizonasports.com/ncaa/arizona-state/asu-football/reed-harris-questionable-territorial-cup",
-        "https://www.kvue.com/video/sports/locked-on/lo-arizona/sun-devils-show/if-reed-harris-skips-the-territorial-cup-strike-him-from-the-record-books/535-be86ba91-8315-40c9-97dd-44a411fa7fc7",
-        "https://arizonasports.com/ncaa/arizona-state/asu-football/reed-harris-game-time-decision-territorial-cup"
+        "https://www.artnews.com/art-news/news/kevin-love-miami-home-artworks-rashid-johnson-ed-ruscha-1234808032/",
+        "https://demokratis.co.id/en/kevin-love-art-mental-health",
+        "https://www.artbasel.com/stories/nba-basketball-player-champion-kevin-love-art-collector-miami-ed-ruscha-george-condo-rashid-johnson?lang=en"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyr50hjztc-Q2fEoncyDwCCcZ4jkmr9bjUY4hk-yy6-vbHjYKyQwLrznHQX_4",
-      "image_credit": "Arizona Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJc645RK1LRZlqodKnkjkiRa0HJ7DGM1fVUDMSThH81UT0-BIwulKmM_hGl-I",
+      "image_credit": "ARTnews.com",
       "news": [
         {
-          "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/reed-harris-questionable-territorial-cup",
-          "title": "Reed Harris questionable for Territorial Cup with Omarion Miller already ruled out",
-          "publisher": "Arizona Sports",
+          "url": "https://www.artnews.com/art-news/news/kevin-love-miami-home-artworks-rashid-johnson-ed-ruscha-1234808032/",
+          "title": "Kevin Love’s Miami Home Features Work by Antony Gormley, Rashid Johnson, Ed Ruscha and Richard Prince",
+          "publisher": "ARTnews.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyr50hjztc-Q2fEoncyDwCCcZ4jkmr9bjUY4hk-yy6-vbHjYKyQwLrznHQX_4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJc645RK1LRZlqodKnkjkiRa0HJ7DGM1fVUDMSThH81UT0-BIwulKmM_hGl-I"
         },
         {
-          "url": "https://www.kvue.com/video/sports/locked-on/lo-arizona/sun-devils-show/if-reed-harris-skips-the-territorial-cup-strike-him-from-the-record-books/535-be86ba91-8315-40c9-97dd-44a411fa7fc7",
-          "title": "If Reed Harris Skips the Territorial Cup, Strike Him From the Record Books",
-          "publisher": "KVUE",
+          "url": "https://demokratis.co.id/en/kevin-love-art-mental-health",
+          "title": "Kevin Love Connects Art Collecting With Mental Health",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJg-_Ni53H2gjwymLUcrzYr59KVBBPc1Rb1nRlheP5lDYxE-7f3qBk_hdpI3U"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWgrxHECbaScfhq1_rUPKtrwc-dvRqh-nTFIwgzk6Fjry7z4tgHjcdNV916Dk"
         },
         {
-          "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/reed-harris-game-time-decision-territorial-cup",
-          "title": "Reed Harris a game-time decision for Territorial Cup with Omarion Miller already ruled out",
-          "publisher": "Arizona Sports",
+          "url": "https://www.artbasel.com/stories/nba-basketball-player-champion-kevin-love-art-collector-miami-ed-ruscha-george-condo-rashid-johnson?lang=en",
+          "title": "NBA star Kevin Love on George Condo, Rashid Johnson, and the art he lives with",
+          "publisher": "Art Basel",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyr50hjztc-Q2fEoncyDwCCcZ4jkmr9bjUY4hk-yy6-vbHjYKyQwLrznHQX_4"
-        }
-      ]
-    },
-    {
-      "query": "sec standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-29T04:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50619461/texas-not-perfect-finds-way-again-win-texas-am",
-        "https://texaslonghorns.com/news/2026/11/27/football-no-5-6-3-clinches-sec-championship-berth-with-16-6-win-at-texas-am",
-        "https://www.cbssports.com/college-football/gametracker/recap/NCAAF_20261127_TEXAS@TXAM/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6T8Qa95W8iKr-oMCCvHX6Mcmg5VuZRdhlPz3BiPyIB5fxUWhCf-Af_XwK0Pk",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50619461/texas-not-perfect-finds-way-again-win-texas-am",
-          "title": "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6T8Qa95W8iKr-oMCCvHX6Mcmg5VuZRdhlPz3BiPyIB5fxUWhCf-Af_XwK0Pk"
-        },
-        {
-          "url": "https://texaslonghorns.com/news/2026/11/27/football-no-5-6-3-clinches-sec-championship-berth-with-16-6-win-at-texas-am",
-          "title": "No. 5/6/3 Football clinches SEC Championship berth with 16-6 win at Texas A&M",
-          "publisher": "University of Texas Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWjioyV9mMn8BhLtYhe6jnvCNd79_kSEHXN7ZE7zoE7oNolt60OWhYGOmecaQ"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/gametracker/recap/NCAAF_20261127_TEXAS@TXAM/",
-          "title": "Texas Longhorns vs. Texas A&M Aggies Live Score and Stats - November 27, 2026 Gametracker",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaOFkY456jzTdH4FRtoF-Vbs-nqbRW3hyRSv8MfppNAtmP0Os7xMu8JtlDKxc"
-        }
-      ]
-    },
-    {
-      "query": "will iowa make the college football playoffs",
-      "approx_searches": "500+",
-      "published_at": "2026-11-29T04:30:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/college-football/news/college-football-winners-losers-ucla-iowa-surge/",
-        "https://www.espn.com/college-football/story/_/id/50585901/bottom-10-week-12-ucla",
-        "https://www.si.com/college-football/week-13-live-winners-losers-jeremiah-smith-makes-closing-heisman-statement"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqF76CpAHWYjc7xXoOWuCbGtOibqPJ8eSLjZ3edDGoP-gMqmEzN8PAe3efGLY",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/college-football/news/college-football-winners-losers-ucla-iowa-surge/",
-          "title": "College football winners, losers: Jeremiah Smith, Ohio State obliterate Michigan; UCLA melts down",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqF76CpAHWYjc7xXoOWuCbGtOibqPJ8eSLjZ3edDGoP-gMqmEzN8PAe3efGLY"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50585901/bottom-10-week-12-ucla",
-          "title": "Bottom 10 after Week 12: How the Bruins put the 'L' in UCLA",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFzqJqW3hnRHlnsS62BFOuB25pYmK4oM1QwSL_xPLVNbhQABqZL4ZqZj3rNko"
-        },
-        {
-          "url": "https://www.si.com/college-football/week-13-live-winners-losers-jeremiah-smith-makes-closing-heisman-statement",
-          "title": "College Football Week 13 Live Winners and Losers: UCLA’s CFP Chances Are Collapsing",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYG3Lk8t1nP_XfTdntboVOv2vWZ_tZ_dkkMuKJaxPmZhCtEvu3quXNBUk5DbA"
-        }
-      ]
-    },
-    {
-      "query": "mountain west championship game",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T04:30:00Z",
-      "related_news_urls": [
-        "https://www.krqe.com/sports/local-sports/lobos-make-history-beat-air-force-42-19-to-clinch-first-ever-mountain-west-championship-game/",
-        "https://www.abqjournal.com/news/bennett-eck-should-say-no-if-colorado-calls/3170344",
-        "https://www.espn.com/college-football/recap/_/gameId/401864546"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1w-AY5zz1B0U7w58QMUTIYLSDnftG6ovQM517yCywEr2JmyBZ4rhuLXTKjJE",
-      "image_credit": "KRQE",
-      "news": [
-        {
-          "url": "https://www.krqe.com/sports/local-sports/lobos-make-history-beat-air-force-42-19-to-clinch-first-ever-mountain-west-championship-game/",
-          "title": "Lobos Make History, Beat Air Force 42-19 to Clinch First-Ever Mountain West Championship Game",
-          "publisher": "KRQE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1w-AY5zz1B0U7w58QMUTIYLSDnftG6ovQM517yCywEr2JmyBZ4rhuLXTKjJE"
-        },
-        {
-          "url": "https://www.abqjournal.com/news/bennett-eck-should-say-no-if-colorado-calls/3170344",
-          "title": "Should UNM's Jason Eck consider Colorado?",
-          "publisher": "Albuquerque Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS_sSYxWj7Jv4GFshDvxf9BaGLl8D_N9aIulywkw7HwoETlmusqzyzjlFO0vM"
-        },
-        {
-          "url": "https://www.espn.com/college-football/recap/_/gameId/401864546",
-          "title": "New Mexico 42-19 Air Force (Nov 27, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHYL23TPnwn1wLnObnRqJC4vYrpOickmlHlrbJw9bUEtmKFTWazM9SkY6UC0w"
-        }
-      ]
-    },
-    {
-      "query": "cfp odds",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T04:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50596213/rivalry-week-live-cfp-takeaways",
-        "https://www.nytimes.com/athletic/7819917/2026/11/28/college-football-rivalry-week-brawls-fights/",
-        "https://www.kcra.com/article/brawls-and-blowouts-rivalry-week-college-football/74555194"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStNVMHVLtkbAID_Y6l1o8-91nQDou_2JsyaXVtowC8GdgemHY4GuR7AqpYL0U",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50596213/rivalry-week-live-cfp-takeaways",
-          "title": "Rivalry Week live: Top plays and playoff analysis",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStNVMHVLtkbAID_Y6l1o8-91nQDou_2JsyaXVtowC8GdgemHY4GuR7AqpYL0U"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7819917/2026/11/28/college-football-rivalry-week-brawls-fights/",
-          "title": "College football’s Rivalry Week gets feisty: Brawls, shoving matches and scuffles abound",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_CaO4Cih5atY3q6Y2txJxS3Ui4va85iTZE3kW_NDQLhfkkUqUn0HkL4UgyOo"
-        },
-        {
-          "url": "https://www.kcra.com/article/brawls-and-blowouts-rivalry-week-college-football/74555194",
-          "title": "Brawls and blowouts: Rivalry Week 2026 was filled with exciting matchups",
-          "publisher": "KCRA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM2Vk6X_d0uuZy8bQlp-Ljm7Y95PUYEXbMr9S1AogmJcYpXLhX-BplL5k7tTQ"
-        }
-      ]
-    },
-    {
-      "query": "current cfp rankings",
-      "approx_searches": "200+",
-      "published_at": "2026-11-29T04:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/cfp-selection-committee-still-wildly-190824261.html",
-        "https://www.si.com/fannation/college/cfb-hq/news/5-most-overrated-teams-college-football-playoff-rankings-week-12-miami-hurricanes-ucla-bruins-",
-        "https://lawlessrepublic.com/where-would-you-rank-byu-in-blind-resume-test-in-week-13"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPSnwNnaPqqeNpbbinXyLdbMaUjm98QvKuqla6-TRYywd74eTOo4so2XN0lUw",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/cfp-selection-committee-still-wildly-190824261.html",
-          "title": "The CFP selection committee is still wildly overrating these 4 teams' resumes",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPSnwNnaPqqeNpbbinXyLdbMaUjm98QvKuqla6-TRYywd74eTOo4so2XN0lUw"
-        },
-        {
-          "url": "https://www.si.com/fannation/college/cfb-hq/news/5-most-overrated-teams-college-football-playoff-rankings-week-12-miami-hurricanes-ucla-bruins-",
-          "title": "5 Most Overrated Teams In College Football Playoff Rankings After Week 12",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7WX5nVqxHBSv_bqii1fx0c33-FBFfA_etstGrCKVLL9rEiGedMttqe4_ePS8"
-        },
-        {
-          "url": "https://lawlessrepublic.com/where-would-you-rank-byu-in-blind-resume-test-in-week-13",
-          "title": "Where would you rank BYU in the blind resume test in week 13?",
-          "publisher": "Lawless Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbmpF1eZi2yS3Hwn4ssvPy7wN-53Eq4N9m52cGcRk4jX3Oqm9g5h-GoDKWe8E"
-        }
-      ]
-    },
-    {
-      "query": "cfp rankings",
-      "approx_searches": "50000+",
-      "published_at": "2026-11-29T04:20:00Z",
-      "related_news_urls": [
-        "https://www.ncaa.com/news/football/article/2026-11-24/college-football-playoff-bracket-based-current-committee-rankings",
-        "https://collegefootballplayoff.com/news/2026/11/24/rankings",
-        "https://www.espn.com/college-football/story/_/id/50564492/2026-week-12-college-football-playoff-bowl-projections"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSpm3cIGYfZ14I_5vuUD-9dU0eVnGBbcJO-I4Ak-1wG3zS6FC2VwKZ_KzmWxI",
-      "image_credit": "NCAA.com",
-      "news": [
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-11-24/college-football-playoff-bracket-based-current-committee-rankings",
-          "title": "College Football Playoff bracket, based on current committee rankings",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSpm3cIGYfZ14I_5vuUD-9dU0eVnGBbcJO-I4Ak-1wG3zS6FC2VwKZ_KzmWxI"
-        },
-        {
-          "url": "https://collegefootballplayoff.com/news/2026/11/24/rankings",
-          "title": "CFP Selection Committee Issues Fourth Rankings of 2026",
-          "publisher": "College Football Playoff",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ-JEeDi7Mv-vv2uIlSxMBZidh6Fc5HomjzBMs-wdEgdINp_K6SlL9s5v9Hjw"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50564492/2026-week-12-college-football-playoff-bowl-projections",
-          "title": "2026-27 Week 12 College Football Playoff, bowl projections",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkTEEJWzq1b44K8t2p5VWqLXX4UrPLfqFyPq1XxM2HTjfqHLQZpIbqnZqvS50"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjNKPe_NyZxSnrUlauVnRnCyIhcuphFXxIW7WO8JR8b9hIlUibdfhgHvTpQPU"
         }
       ]
     }
