@@ -321,3 +321,24 @@ The marker gates the signed repository runner and direct GitHub builder;
 it does not gate every Bubbles gateway or background model consumer.
 Full state export/fencing, an approved inference
 host, actual conversation and live engineering remain unresolved.
+
+## Confirmed claims and unverified observations
+
+The original claim still requires its durable run/repository fences and an
+acknowledged conditional work-ticket update. Failed or uncertain ticket writes
+retain their original fences and return unavailable; they never become a
+successful lease receipt. After both claim writes are confirmed, activity-feed
+and owner-selection-cleanup acknowledgement failures no longer hide that real
+lease. The signed response includes only the affected constant
+`claimObservations` fields (`activity` or `ownerSelection`, `unverified`).
+Neither side effect is automatically retried. An ambiguous activity write can
+already have committed, and a retained selection cannot bypass the original
+run/repository fences. The writer validates this bounded receipt and retains
+it in its existing report. A claimed lease is not a completed job.
+
+The legacy alarm read uses the queue's existing `json_valid`/`CASE` predicate
+and a stable `created_at,id` order. Invalid legacy JSON stays in storage and
+cannot prevent that read of other eligible owner records. This does not change
+admission, source-review, dependency, retry or owner authorization rules. The
+separate index migration remains a reviewed manual operation; no index build
+or live production activation follows from these source changes.

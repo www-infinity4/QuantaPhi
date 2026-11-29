@@ -68,3 +68,17 @@ test('Brain writer rejects incomplete or inconsistent active leases before execu
  assert.deepEqual(await readBrainRunnerResponse(Response.json({ok:true,lease}),'claim'),{ok:true,lease});
  assert.deepEqual(await readBrainRunnerResponse(Response.json({ok:true,lease:null}),'claim'),{ok:true,lease:null});
 });
+
+test('claim observation receipts preserve only bounded known unverified states for a real lease',async()=>{
+ const {readBrainRunnerResponse}=await import('../scripts/brain-runner-response.mjs');
+ const lease={key:'writer:WT-1:TASK-1:revision',leaseId:'fixture-lease',ticketId:'WT-1',jobId:'TASK-1',repository:'www-infinity4/QuantaPhi',status:'claimed',leaseUntil:2000000000000,job:{id:'TASK-1',repository:'www-infinity4/QuantaPhi',instructions:'Verify scoped source'}};
+ const claimObservations={activity:'unverified',ownerSelection:'unverified'};
+ const accepted=await readBrainRunnerResponse(Response.json({ok:true,lease,claimObservations}),'claim');
+ assert.deepEqual(accepted.claimObservations,claimObservations);
+ for(const value of [null,[],{},'unverified',{activity:'verified'},{activity:'private provider marker'},{private:'private provider marker'},{activity:'unverified',extra:'private provider marker'}]){
+  const message=await readBrainRunnerResponse(Response.json({ok:true,lease,claimObservations:value}),'claim').catch(error=>error.message);
+  assert.equal(message,'runner_claim_invalid_receipt_http_200');
+ }
+ const idle=await readBrainRunnerResponse(Response.json({ok:true,lease:null,claimObservations}),'claim').catch(error=>error.message);
+ assert.equal(idle,'runner_claim_invalid_receipt_http_200');
+});

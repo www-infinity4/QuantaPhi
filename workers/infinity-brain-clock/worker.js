@@ -621,9 +621,23 @@ export class BrainClock extends DurableObject{
       });
       continue;
      }
-     if(requested?.ticketId===ticket.id&&requested?.jobId===job.id)await storage.delete('requested-next-job');
-     await this.emit(sourceReview?'pink-panther':'greenbeans','pink-panther','writer claimed','Authenticated repository runner claimed '+ticket.id+'/'+job.id+(sourceReview?' for read-only source verification. No new code write is authorized.':'. It will inspect its credential, target repository and acceptance adapters before any write.'),runUrl);
-     return Response.json({ok:true,lease});
+     // Both the original durable fences and the conditional ticket update
+     // are confirmed. Optional observation/selection cleanup cannot turn
+     // that real claim into a lost lease. Never retry ambiguous side effects.
+     const claimObservations={};
+     if(requested?.ticketId===ticket.id&&requested?.jobId===job.id)try{
+      await storage.delete('requested-next-job');
+     }catch{
+      claimObservations.ownerSelection='unverified';
+      console.warn('brain_claim_selection_cleanup_unverified');
+     }
+     try{
+      await this.emit(sourceReview?'pink-panther':'greenbeans','pink-panther','writer claimed','Authenticated repository runner claimed '+ticket.id+'/'+job.id+(sourceReview?' for read-only source verification. No new code write is authorized.':'. It will inspect its credential, target repository and acceptance adapters before any write.'),runUrl);
+     }catch{
+      claimObservations.activity='unverified';
+      console.warn('brain_claim_activity_unverified');
+     }
+     return Response.json({ok:true,lease,...(Object.keys(claimObservations).length?{claimObservations}:{})});
     }
    }
    // A valid signed writer run with no lease is not a completed engineering
@@ -1500,7 +1514,7 @@ export class BrainClock extends DurableObject{
      {when:Date.now(),reason:String(error.message||error).slice(0,160)});}
    try{await this.retryPendingWork()}catch(error){await this.ctx.storage.put('alarm-dispatch-error',{when:Date.now(),reason:String(error.message||error).slice(0,160)});}
    const page=await read('https://quantaphi.org/',150000);
-   const rows=await this.env.WORK_DB.prepare("SELECT id,context_json,request FROM work_tickets WHERE owner_hash=? AND status IN ('ready','working','blocked') AND json_extract(context_json,'$.kind')='robot-directions' ORDER BY created_at ASC LIMIT 100").bind(this.env.WRITER_OWNER_HASH).all();
+   const rows=await this.env.WORK_DB.prepare("SELECT id,context_json,request FROM work_tickets WHERE owner_hash=? AND status IN ('ready','working','blocked') AND (CASE WHEN json_valid(context_json) THEN json_extract(context_json,'$.kind')='robot-directions' ELSE 0 END) ORDER BY created_at ASC,id ASC LIMIT 100").bind(this.env.WRITER_OWNER_HASH).all();
    let selected=null;
    for(const ticket of rows.results||[]){
     let context;try{context=JSON.parse(ticket.context_json);}catch{continue;}
