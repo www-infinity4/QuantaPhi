@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T10:31:10.599265Z",
+  "checked_at": "2026-11-30T11:01:27.112643Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "jacksonville weather",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T10:40:00Z",
+      "related_news_urls": [
+        "https://www.news4jax.com/weather/2026/11/25/coastal-flooding-likely-through-thanksgiving-alerts-in-effect/",
+        "https://hoodline.com/2026/11/clouds-today-wind-and-rain-tonight-as-flood-alerts-linger-in-jacksonville/",
+        "https://deeparrival.com/news/st-augustine-jacksonville-amelia-island-flagler-tides-warning-wednesday-november-25-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLGTtKwWPhp06Ofb6NOa_41XVntjbUpXxwXeC1_-oeOJZS6cE3SvyNM5XvrnM",
+      "image_credit": "News4JAX",
+      "news": [
+        {
+          "url": "https://www.news4jax.com/weather/2026/11/25/coastal-flooding-likely-through-thanksgiving-alerts-in-effect/",
+          "title": "Coastal flooding likely through Thanksgiving, alerts in effect",
+          "publisher": "News4JAX",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLGTtKwWPhp06Ofb6NOa_41XVntjbUpXxwXeC1_-oeOJZS6cE3SvyNM5XvrnM"
+        },
+        {
+          "url": "https://hoodline.com/2026/11/clouds-today-wind-and-rain-tonight-as-flood-alerts-linger-in-jacksonville/",
+          "title": "Jacksonville Weather Forecast Rain, Wind And Cooler Monday",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQwBCVWqJClwL3W-mSVXRO4o3p0_P57wtQhhZseBgvpIPkFmeR_zeeyC48NsM"
+        },
+        {
+          "url": "https://deeparrival.com/news/st-augustine-jacksonville-amelia-island-flagler-tides-warning-wednesday-november-25-2026/",
+          "title": "St. Augustine, Amelia Island Roads May Close Wednesday, Nov. 25",
+          "publisher": "deeparrival.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKXlguImUnazOdUPd0i9nC5Nxjkb4HmRUPkmxNeSY-O8iAko4VovrYReYeNgU"
+        }
+      ]
+    },
+    {
+      "query": "gta 6 update",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T10:30:00Z",
+      "related_news_urls": [
+        "https://insider-gaming.com/fix-weather-bug-gta-6-rain-storms/",
+        "https://gameinformer.com/2026/11/24/grand-theft-auto-vi-update-addresses-bugs-affecting-autosaving-weather-story-progression",
+        "https://mashable.com/entertainment/gta-grand-theft-auto-6-first-update-post-launch"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcJVMKKdTImQ2it57QVqJYrvtZHWpcVykqDBTBHUB77vI8twDHzIlFHKcR45Q",
+      "image_credit": "Insider Gaming",
+      "news": [
+        {
+          "url": "https://insider-gaming.com/fix-weather-bug-gta-6-rain-storms/",
+          "title": "How To Fix Weather Bug In GTA 6—Rain, Storms & More",
+          "publisher": "Insider Gaming",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcJVMKKdTImQ2it57QVqJYrvtZHWpcVykqDBTBHUB77vI8twDHzIlFHKcR45Q"
+        },
+        {
+          "url": "https://gameinformer.com/2026/11/24/grand-theft-auto-vi-update-addresses-bugs-affecting-autosaving-weather-story-progression",
+          "title": "Grand Theft Auto VI Update Addresses Bugs Affecting Autosaving, Weather, Story Progression, And More",
+          "publisher": "Game Informer",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOZOwcVi2aOcPv1u5TgDjPtJILJO6Gpzc0NshCU-xuUsRbI1K0uc4434-pXxI"
+        },
+        {
+          "url": "https://mashable.com/entertainment/gta-grand-theft-auto-6-first-update-post-launch",
+          "title": "The first 'GTA 6' patch is live: 7 fixes address fan complaints",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4nlLR7MX587WuKOWM98qYbfXlEmcJVyCaAvKvMEmpq7S8nEE03lXOqYDgX_c"
+        }
+      ]
+    },
     {
       "query": "cranston car dealership tire theft",
       "approx_searches": "100+",
@@ -13,7 +83,7 @@
       "related_news_urls": [
         "https://kutv.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
         "https://katu.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight?teaserSource=databricks",
-        "https://krcgtv.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight"
+        "https://local12.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4UZc5-ZCi64TvT-s_aLO0FEJYU7Crtujvu_ujAdh4L82t-4_UsbBYCQjvJU",
       "image_credit": "KUTV",
@@ -33,9 +103,9 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4UZc5-ZCi64TvT-s_aLO0FEJYU7Crtujvu_ujAdh4L82t-4_UsbBYCQjvJU"
         },
         {
-          "url": "https://krcgtv.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
+          "url": "https://local12.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
           "title": "$55,000 worth of tires and rims stolen from 9 vehicles at dealership lot",
-          "publisher": "KRCG",
+          "publisher": "WKRC",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4UZc5-ZCi64TvT-s_aLO0FEJYU7Crtujvu_ujAdh4L82t-4_UsbBYCQjvJU"
         }
@@ -77,13 +147,48 @@
       ]
     },
     {
+      "query": "camille lamb",
+      "approx_searches": "100+",
+      "published_at": "2026-11-30T10:00:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/11/former-below-deck-star-camille-lamb-allegations-harassment-1237235052/",
+        "https://www.thewrap.com/creative-content/tv-shows/former-below-deck-star-camille-lamb-alleges-workplace-abuse/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/below-deck-star-wants-fbi-084419541.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOxtAQU53jpXqeHfGBjcsEQedTUK9xLXyvXGe31OZY8etUEmqq3Ppai3gDVHE",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/11/former-below-deck-star-camille-lamb-allegations-harassment-1237235052/",
+          "title": "Former ‘Below Deck’ Star Alleges “Workplace Harassment” Following Exit",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOxtAQU53jpXqeHfGBjcsEQedTUK9xLXyvXGe31OZY8etUEmqq3Ppai3gDVHE"
+        },
+        {
+          "url": "https://www.thewrap.com/creative-content/tv-shows/former-below-deck-star-camille-lamb-alleges-workplace-abuse/",
+          "title": "Former ‘Below Deck’ Star Calls on Trump Administration to Investigate Bravo Over Alleged Workplace Abuse",
+          "publisher": "TheWrap",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_RkmDXuvIXvfBsO3jPMA8wYHFWyNebERY-doU__XuM7twxz6mIcKPze207rw"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/below-deck-star-wants-fbi-084419541.html",
+          "title": "Below Deck Star Wants FBI Investigation Into Bravo Over Alleged Abuse & Names Andy Cohen",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3wokhtbIkTrqr-uzEwVY61XOfzlPB_4pAzR2TfgPiOsTONwv52Q0xnMzCD70"
+        }
+      ]
+    },
+    {
       "query": "youth soccer",
       "approx_searches": "200+",
       "published_at": "2026-11-30T09:50:00Z",
       "related_news_urls": [
         "https://www.theexaminernews.com/pleasantville-honors-girls-soccer-state-champs-with-parade-ceremony/",
-        "https://cwibc.co.id/en/pleasantville-girls-soccer-championship",
-        "https://www.topdrawersoccer.com/club-soccer-articles/commitments:-okc-to-tulsa_aid56679"
+        "https://www.baltimoresun.com/2026/11/20/glenelg-girls-soccer-fallston-championship-match/",
+        "https://patch.com/maryland/havredegrace/fallston-girls-soccer-wins-state-championship-victory-over-glenelg"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-kMNL98q_ZC8nPCViT_jnYPmGpe7JoKkgkZpT419tIb4JRCogL8YxSfMEtDA",
       "image_credit": "The Examiner News",
@@ -96,18 +201,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-kMNL98q_ZC8nPCViT_jnYPmGpe7JoKkgkZpT419tIb4JRCogL8YxSfMEtDA"
         },
         {
-          "url": "https://cwibc.co.id/en/pleasantville-girls-soccer-championship",
-          "title": "Pleasantville Celebrates Girls Soccer Team After State Championship",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.baltimoresun.com/2026/11/20/glenelg-girls-soccer-fallston-championship-match/",
+          "title": "No. 3 Glenelg girls soccer falls short in state title loss to No. 14 Fallston",
+          "publisher": "Baltimore Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTk4oPt3b5GiOsdI9GXv412-AUVv5m_5w2pdHjqxnuvHAsh81yopKjMtougoo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtynLf8hPIh6_5kmgJHSIFzmhByYxM50TZcLOcjfGcEjsDKRbCxKKzd6RzekI"
         },
         {
-          "url": "https://www.topdrawersoccer.com/club-soccer-articles/commitments:-okc-to-tulsa_aid56679",
-          "title": "Commitments: OKC to Tulsa | Club Soccer | Youth Soccer",
-          "publisher": "Top Drawer Soccer",
+          "url": "https://patch.com/maryland/havredegrace/fallston-girls-soccer-wins-state-championship-victory-over-glenelg",
+          "title": "Fallston Girls Soccer Wins State Championship With Victory Over Glenelg",
+          "publisher": "Patch",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9-FvOYWBKa-2ygNd8Ez97VWD6Phawy79_yER1JQFBc4Y7k7aPc20yVyzJZBw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqbvYDoZ-6iDe5oMUoW6PzaQItG_EVamnAjSv0YS1L5zgN11HPuIUW9Pwp0PA"
         }
       ]
     },
@@ -116,33 +221,68 @@
       "approx_searches": "200+",
       "published_at": "2026-11-30T09:50:00Z",
       "related_news_urls": [
-        "https://www.dailybreeze.com/2026/11/29/lets-play-ball-youth-soccer-leagues-made-possible-by-local-ball-drive/",
-        "https://peradaban.id/en/youth-soccer-access-programs",
-        "https://www.wbng.com/2026/11/23/delhis-legion-park-soccer-field-see-needed-renovations/"
+        "https://cwibc.co.id/en/youth-soccer-access-expansion",
+        "https://riverheadlocal.com/2026/11/27/state-ny-kicks-grant-to-reopen-closed-soccer-field-in-calverton/",
+        "https://www.oneidadispatch.com/2026/11/28/hochul-helps-oneida-mexico-youth-soccer-as-part-of-statewide-initiative/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0KQIT6wF6h_ohzhaXxMdfMLLN1M3J63lW9IR9i3gk2FsieNOmoEDYMfS_kwA",
-      "image_credit": "Daily Breeze",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxMhsjYODnxMJzbeJld7AQOoZ2s-4_CtmjMRNMzoXYFVqf_E4SyA3aLQx1PbE",
+      "image_credit": "cwibc.co.id",
       "news": [
         {
-          "url": "https://www.dailybreeze.com/2026/11/29/lets-play-ball-youth-soccer-leagues-made-possible-by-local-ball-drive/",
-          "title": "Let’s Play Ball: Youth soccer leagues made possible by local ball drive",
-          "publisher": "Daily Breeze",
+          "url": "https://cwibc.co.id/en/youth-soccer-access-expansion",
+          "title": "Youth Soccer Programs Expand Access in Long Beach and New York",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0KQIT6wF6h_ohzhaXxMdfMLLN1M3J63lW9IR9i3gk2FsieNOmoEDYMfS_kwA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxMhsjYODnxMJzbeJld7AQOoZ2s-4_CtmjMRNMzoXYFVqf_E4SyA3aLQx1PbE"
         },
         {
-          "url": "https://peradaban.id/en/youth-soccer-access-programs",
-          "title": "New York and Long Beach Expand Youth Soccer Access",
-          "publisher": "Peradaban.id",
+          "url": "https://riverheadlocal.com/2026/11/27/state-ny-kicks-grant-to-reopen-closed-soccer-field-in-calverton/",
+          "title": "State NY Kicks grant to reopen closed soccer field in Calverton",
+          "publisher": "RiverheadLOCAL",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQMB5PEepunRjU29GK5X4RNL5uLkAOLvMHk1ixOZ4eyJGVJh2GnSxgqJ-fzKo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYXrLsltD-4ipiw5Mo8Yaq-dDqaliRlB9sWxOX2ZAzeznYmNdREMVQ-fqkexc"
         },
         {
-          "url": "https://www.wbng.com/2026/11/23/delhis-legion-park-soccer-field-see-needed-renovations/",
-          "title": "Delhi’s Legion Park soccer field to see needed renovations",
-          "publisher": "WBNG",
+          "url": "https://www.oneidadispatch.com/2026/11/28/hochul-helps-oneida-mexico-youth-soccer-as-part-of-statewide-initiative/",
+          "title": "Hochul helps Oneida, Mexico youth soccer as part of statewide initiative",
+          "publisher": "Oneida Dispatch",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2vKutGcyidBJGc4soACXk-3EURo-HllurCfS4gvByG8wkK66h0aFGMBf8c0M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr9P8JSUlD3JXewSIIiaS9yKwqTvK_ytdoaOUSO9zudwftLL0eZ68p5w8u4SE"
+        }
+      ]
+    },
+    {
+      "query": "gale warning",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T09:40:00Z",
+      "related_news_urls": [
+        "https://www.coasttv.com/weather/heavy-overnight-rain-gives-way-to-powerful-monday-winds/article_90ecb112-a5ea-478f-a286-8aaf3e3e52b8.html",
+        "https://www.yahoo.com/news/videos/more-sunshine-saturday-022127369.html",
+        "https://www.wfxg.com/news/timing-of-the-showers-sunday-night-monday-morning/video_9de092d7-addb-528a-aafd-3c56a6d24424.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2P6eS9FIFtaz0opgaY7vDPXWPJPOzat-LEAdmWU9wNInlkxhL_eoSz4V9cZk",
+      "image_credit": "CoastTV",
+      "news": [
+        {
+          "url": "https://www.coasttv.com/weather/heavy-overnight-rain-gives-way-to-powerful-monday-winds/article_90ecb112-a5ea-478f-a286-8aaf3e3e52b8.html",
+          "title": "Heavy Overnight Rain Gives Way to Powerful Monday Winds",
+          "publisher": "CoastTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2P6eS9FIFtaz0opgaY7vDPXWPJPOzat-LEAdmWU9wNInlkxhL_eoSz4V9cZk"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/more-sunshine-saturday-022127369.html",
+          "title": "More sunshine for Saturday",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgCPJouLx9fFty_oNUEZb77i4ziUcbeol4RMfi7j87kGvbvru5ZUgXi4TCkMs"
+        },
+        {
+          "url": "https://www.wfxg.com/news/timing-of-the-showers-sunday-night-monday-morning/video_9de092d7-addb-528a-aafd-3c56a6d24424.html",
+          "title": "Timing of the showers Sunday night-Monday morning",
+          "publisher": "WFXG",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXss1i-kJIfryWfj6Ab2i-ezTk_4Z__zvFIsvaulZfn8UUV5bVRhf0nqGcVvw"
         }
       ]
     },
@@ -153,7 +293,7 @@
       "related_news_urls": [
         "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/",
         "https://freeyork.org/architecture/recycled-plastic-shingles/",
-        "https://www.albanyadvertiser.com.au/news/albany-advertiser/shire-of-plantagenet-gives-the-nod-to-32m-swimming-pool-plan-at-sounness-park-needs-25m-in-government-cash-c-23221088"
+        "https://cwibc.co.id/en/dutch-swimming-center-recycled-shingles"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAD4L-vdHKEwdv9UMW5S9naeedrpwWKtJKJETgLPOeZ1kpLwxGtQ5gYQSxuOo",
       "image_credit": "Dezeen",
@@ -173,11 +313,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsRMBp26ShAgZqBc_4x7vIDwR15_qNxJKdrYHlguZ9ogPBsKvCEmgN2WBFAEU"
         },
         {
-          "url": "https://www.albanyadvertiser.com.au/news/albany-advertiser/shire-of-plantagenet-gives-the-nod-to-32m-swimming-pool-plan-at-sounness-park-needs-25m-in-government-cash-c-23221088",
-          "title": "Proposed new Mt Barker pool at Sounness Park will cost $32m",
-          "publisher": "The Albany Advertiser",
+          "url": "https://cwibc.co.id/en/dutch-swimming-center-recycled-shingles",
+          "title": "Dutch Swimming Center Adds 30000 Recycled Plastic Shingles",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHHvohZDzV7mFjljXtd0jYf8cvTITUd1bXBGeEYarB-pkZcMid6N1YsodwSE0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGkJ6Ew4LQ5EbWwtTWnOTdGShOG8CVieqvKLb2XHYY4OjTwWvIfITGmCdpGX4"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "Demokratis.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfWOreLlL_7DRM6fINfytH7AlDlGICcg_mJvyjJsQ2pUJLLMW9DDq4nv9127E"
-        }
-      ]
-    },
-    {
-      "query": "gale warning",
-      "approx_searches": "100+",
-      "published_at": "2026-11-30T09:40:00Z",
-      "related_news_urls": [
-        "https://www.coasttv.com/weather/heavy-overnight-rain-gives-way-to-powerful-monday-winds/article_90ecb112-a5ea-478f-a286-8aaf3e3e52b8.html",
-        "https://www.yahoo.com/news/videos/more-sunshine-saturday-022127369.html",
-        "https://www.wfxg.com/news/timing-of-the-showers-sunday-night-monday-morning/video_9de092d7-addb-528a-aafd-3c56a6d24424.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2P6eS9FIFtaz0opgaY7vDPXWPJPOzat-LEAdmWU9wNInlkxhL_eoSz4V9cZk",
-      "image_credit": "CoastTV",
-      "news": [
-        {
-          "url": "https://www.coasttv.com/weather/heavy-overnight-rain-gives-way-to-powerful-monday-winds/article_90ecb112-a5ea-478f-a286-8aaf3e3e52b8.html",
-          "title": "Heavy Overnight Rain Gives Way to Powerful Monday Winds",
-          "publisher": "CoastTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2P6eS9FIFtaz0opgaY7vDPXWPJPOzat-LEAdmWU9wNInlkxhL_eoSz4V9cZk"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/more-sunshine-saturday-022127369.html",
-          "title": "More sunshine for Saturday",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgCPJouLx9fFty_oNUEZb77i4ziUcbeol4RMfi7j87kGvbvru5ZUgXi4TCkMs"
-        },
-        {
-          "url": "https://www.wfxg.com/news/timing-of-the-showers-sunday-night-monday-morning/video_9de092d7-addb-528a-aafd-3c56a6d24424.html",
-          "title": "Timing of the showers Sunday night-Monday morning",
-          "publisher": "WFXG",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXss1i-kJIfryWfj6Ab2i-ezTk_4Z__zvFIsvaulZfn8UUV5bVRhf0nqGcVvw"
-        }
-      ]
-    },
-    {
-      "query": "weather forecast",
-      "approx_searches": "200000+",
-      "published_at": "2026-11-30T09:30:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/after-thanksgiving-storms-holiday-season-kicks-off",
-        "https://www.nbcnews.com/weather/storms/thanksgiving-travel-weekend-ends-foul-weather-forecast-rcna611936",
-        "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmBLqQGPd5JlrAqgAvcZHqYJhjXu_FkR-bqRZaEy5BxFr__hn3Nt3fCCucuhU",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/after-thanksgiving-storms-holiday-season-kicks-off",
-          "title": "New storm targets millions during Thanksgiving return rush, threatening delays on roads and at airports",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmBLqQGPd5JlrAqgAvcZHqYJhjXu_FkR-bqRZaEy5BxFr__hn3Nt3fCCucuhU"
-        },
-        {
-          "url": "https://www.nbcnews.com/weather/storms/thanksgiving-travel-weekend-ends-foul-weather-forecast-rcna611936",
-          "title": "Thanksgiving travel weekend ends with foul weather in the forecast",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1LFj1CmOtNWX993IQqDSDCAyRmYpdACOcIR1erJdtdWlq_MBoQXsEVt0aAfY"
-        },
-        {
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-          "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDfcs9w0w7tSXrtAwxNgIZJcfJCf-OWMm7jyAuDh39Kz6bl1nG3wLXuVBrNig"
-        }
-      ]
-    },
-    {
-      "query": "david potts dupre",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T09:20:00Z",
-      "related_news_urls": [
-        "https://www.nbcwashington.com/news/local/takoma-park-police-ask-for-communitys-help-finding-critically-missing-man/4188992/",
-        "https://mocoshow.com/2026/11/29/police-urge-residents-to-check-backyards-sheds-garages-and-vehicles-in-search-for-critically-missing-72-year-old/",
-        "https://demokratis.co.id/en/takoma-park-missing-man-found-safe"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWGpmKkkKPnye1zuKsbjrlActNjCFypaLsh6siCwfw0SrWSD_PPy9Zg9dskyM",
-      "image_credit": "NBC4 Washington",
-      "news": [
-        {
-          "url": "https://www.nbcwashington.com/news/local/takoma-park-police-ask-for-communitys-help-finding-critically-missing-man/4188992/",
-          "title": "Takoma Park police ask for community's help finding critically missing man",
-          "publisher": "NBC4 Washington",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWGpmKkkKPnye1zuKsbjrlActNjCFypaLsh6siCwfw0SrWSD_PPy9Zg9dskyM"
-        },
-        {
-          "url": "https://mocoshow.com/2026/11/29/police-urge-residents-to-check-backyards-sheds-garages-and-vehicles-in-search-for-critically-missing-72-year-old/",
-          "title": "Police Urge Residents to Check Backyards, Sheds, Garages, and Vehicles in Search for Critically Missing 72-Year-Old",
-          "publisher": "The MoCo Show -",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZT2sZjMxZ1UkiWntHpkP7ZukZK2EsyYkc6kA1X3aO53-lXmIJveDpWj-m8cM"
-        },
-        {
-          "url": "https://demokratis.co.id/en/takoma-park-missing-man-found-safe",
-          "title": "Takoma Park Police Find Missing 72-Year-Old Man Safe",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQ7_siVetoguig9eQzQ0v5J49fq3K_JamLQxjfVmomenCPr_EzXe3rXhmYCYU"
-        }
-      ]
-    },
-    {
-      "query": "blood donation",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T09:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cmq5v8zzywq9o",
-        "https://cwibc.co.id/en/manchester-blood-donor-arena-attack",
-        "https://www.yahoo.com/news/world/articles/donor-wanted-help-manchester-arena-063241802.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYoGACOsPEo2calT0VtGdDYdKDGotEu0ayeuPtExo2BdrG--eHhNMRwS6QtmY",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cmq5v8zzywq9o",
-          "title": "Blood donor 'wanted to help' after 2017 Manchester Arena bombing",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYoGACOsPEo2calT0VtGdDYdKDGotEu0ayeuPtExo2BdrG--eHhNMRwS6QtmY"
-        },
-        {
-          "url": "https://cwibc.co.id/en/manchester-blood-donor-arena-attack",
-          "title": "Blood Donors Support Manchester Patients After Arena Attack",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUT2zh8bn3ZCGgeIGnHgM8zd8rP4G-VYxP4iPwnBsdEBEPUf6My7kuPDyR7Mg"
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/donor-wanted-help-manchester-arena-063241802.html",
-          "title": "Donor 'wanted to help' after Manchester Arena bomb",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0vCwEc54c35C_l51u2sNMpTfUvB9ffhlgGjfvX2zwhcWik83KxTVAipQX0Pc"
         }
       ]
     }
