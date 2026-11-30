@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T06:49:45.317148Z",
+  "checked_at": "2026-11-30T07:04:08.504884Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "delimitation bill",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T06:50:00Z",
+      "related_news_urls": [
+        "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html",
+        "https://www.yahoo.com/news/politics/articles/india-parliament-overhaul-bill-sparks-060031054.html",
+        "https://www.oskaloosa.com/news/national_news/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_ffa1fb10-b6e4-5e83-9cba-ca0ba2fbe38d.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoE0UvBBt4IgHDSE8T1vrulNKP0YU1lgmUOwT7PWW9HREKZGcxm3ZaYSXeMNU",
+      "image_credit": "chronicleonline.com",
+      "news": [
+        {
+          "url": "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html",
+          "title": "A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India",
+          "publisher": "chronicleonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoE0UvBBt4IgHDSE8T1vrulNKP0YU1lgmUOwT7PWW9HREKZGcxm3ZaYSXeMNU"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/india-parliament-overhaul-bill-sparks-060031054.html",
+          "title": "India parliament overhaul bill sparks opposition alarm",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKZF3eCF9EiZ7WBievf3yohkfvyrMSqN-qn3R7LCm-F3UhPZ3CZPbCyKxgS2U"
+        },
+        {
+          "url": "https://www.oskaloosa.com/news/national_news/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_ffa1fb10-b6e4-5e83-9cba-ca0ba2fbe38d.html",
+          "title": "A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India",
+          "publisher": "Oskaloosa Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLC4RP7UlmG8W63yEYTxTalHg29xhUMYe1GMs4-SBdhZtZVGb1uA2M0jaKERo"
+        }
+      ]
+    },
     {
       "query": "sunday post thanksgiving flight status",
       "approx_searches": "1000+",
@@ -78,47 +113,47 @@
     },
     {
       "query": "iran news",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-11-30T05:40:00Z",
       "related_news_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
-        "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-        "https://www.jpost.com/middle-east/iran-news/article-916548"
+        "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+        "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces",
+        "https://www.thetimes.com/world/middle-east/article/elon-musk-iran-war-starlink-gnfxkfdd2"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEyKoss8AM7XfFSmd4-XLVC3kEVSy_kk2qhHgy-ro3s60Xa9PddNdH8IdaP9I",
-      "image_credit": "Al Jazeera",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfAcDXi3W8A4tvAUCyeyXZ7Ti-Zka71XDKvbmCBD15-LAjF7No_mzwrBX0Vpk",
+      "image_credit": "CBS News",
       "news": [
         {
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
-          "title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
+          "title": "Iran War Updates: SpaceX denies report that Iran used Starlink in attacks against U.S.",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfAcDXi3W8A4tvAUCyeyXZ7Ti-Zka71XDKvbmCBD15-LAjF7No_mzwrBX0Vpk"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces",
+          "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
           "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEyKoss8AM7XfFSmd4-XLVC3kEVSy_kk2qhHgy-ro3s60Xa9PddNdH8IdaP9I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAg3pjZS8L9FKH2P_Pl84fY7p-0xLwioxGC2djwe5ueSuPDAUYjHRlMS2xP04"
         },
         {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
-          "publisher": "U.S. Central Command (.mil)",
+          "url": "https://www.thetimes.com/world/middle-east/article/elon-musk-iran-war-starlink-gnfxkfdd2",
+          "title": "Elon Musk urged to testify over claim Iran used Starlink",
+          "publisher": "The Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7DnruWEw2nU5CrDhsUWjFW8D7i--mc1n01L4n3txgUXerS1_omCziKm4CumY"
-        },
-        {
-          "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
-          "title": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
-          "publisher": "The Jerusalem Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs6rW61LD7YBMl9qx2SyzUxXsu3VEb7QoEmBG81A6WgtIMmimD-xEUskgJXpA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhFfHfPXY0VDlOQGQ8MbJzRhyyQYhXOODxZ8EoRwlj4YyVTPjrIk6fGZoHciE"
         }
       ]
     },
     {
       "query": "kenley jansen",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T05:30:00Z",
       "related_news_urls": [
         "https://www.mlb.com/news/kenley-jansen-giants-contract",
-        "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
-        "https://sports.yahoo.com/mlb/articles/kenley-jansen-returns-national-league-053815676.html"
+        "https://www.detroitnews.com/story/sports/mlb/tigers/2026/11/30/kenley-jansen-signs-with-giants-after-up-and-down-2026-with-tigers/93014036007/",
+        "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS9TNArb5O4btmjdEBafIBLPBtQjoRu7Dg6Un8EPFviQO-HuQnDNEKXwCNbho",
       "image_credit": "MLB.com",
@@ -131,18 +166,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS9TNArb5O4btmjdEBafIBLPBtQjoRu7Dg6Un8EPFviQO-HuQnDNEKXwCNbho"
         },
         {
+          "url": "https://www.detroitnews.com/story/sports/mlb/tigers/2026/11/30/kenley-jansen-signs-with-giants-after-up-and-down-2026-with-tigers/93014036007/",
+          "title": "Ex-Tiger Kenley Jansen finds new home. What went wrong in Detroit?",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzNBNQM-VSZ78m51z-HHiqs-cQGFdrA3cHx0ytR2huzc7-vquZg7FxPujZ32k"
+        },
+        {
           "url": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
           "title": "Giants To Sign Kenley Jansen",
           "publisher": "MLB Trade Rumors",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuNPZP1ZpW-JMBrTV-HVXbSKqQnDoDbmsAe6AstKkCDWcyOTW1mKMdfOG8Fxg"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/kenley-jansen-returns-national-league-053815676.html",
-          "title": "Kenley Jansen returns to National League West, signs with Dodgers' longtime rivals",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQjaj1bGgUNTzyuJwpj1Cb32QGZ9wbzQNgNgLNZZGoxrWnyP1scNV_SA8pOdk"
         }
       ]
     },
@@ -257,8 +292,8 @@
       "published_at": "2026-11-30T05:10:00Z",
       "related_news_urls": [
         "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/",
-        "https://screenrant.com/pokemon-day-night-espeon-umbreon-new-designs-bundle/",
-        "https://www.kantopost.com/pokemon-tcg/pikachu-figures-japan/"
+        "https://opencritic.com/news/40562/pok-mon-day-night-officially-unveils-new-eeveelution-designs",
+        "https://screenrant.com/pokemon-tcg-pure-gold-cards-expensive/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww",
       "image_credit": "Comic Book Resources",
@@ -271,18 +306,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww"
         },
         {
-          "url": "https://screenrant.com/pokemon-day-night-espeon-umbreon-new-designs-bundle/",
+          "url": "https://opencritic.com/news/40562/pok-mon-day-night-officially-unveils-new-eeveelution-designs",
           "title": "Pokémon Day & Night Officially Unveils New Eeveelution Designs",
-          "publisher": "ScreenRant",
+          "publisher": "OpenCritic",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJMSZCr7sqyTdPfGd0X0vWl3Y07KRsGRjlI4lBTkZd1JJl994cTh9HXF7i7ds"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMGRHpdyi4GjDviRd8Ls__PgHhbeDKTpu0ihW7SbOGjI5mOweprj767_uYOEY"
         },
         {
-          "url": "https://www.kantopost.com/pokemon-tcg/pikachu-figures-japan/",
-          "title": "Pokémon TCG’s latest Pikachu figures borrow one of China’s best ideas",
-          "publisher": "Kanto Post",
+          "url": "https://screenrant.com/pokemon-tcg-pure-gold-cards-expensive/",
+          "title": "New Pokémon TCG Release Is Already The Most Valuable Of All Time",
+          "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaiFYFEkfpPlfBu_ILWUY8Iuw6ffRuAozXNRvsUZLK-ERmiHMCHRLjuVlCJoI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRioSVdNytMmmRoYnQm8UXx36_WknzdFsla_fX2xU7CrPnntI8A-hREVuY-ezs"
         }
       ]
     },
@@ -318,41 +353,6 @@
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn7RYhweBBmFn_zMuLxtoDEUMSeJoE60guIazbLoTlKPqTcUgRHdyHGPrNRrA"
-        }
-      ]
-    },
-    {
-      "query": "when is spotify wrapped coming out",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T05:00:00Z",
-      "related_news_urls": [
-        "https://mashable.com/life/spotify-wrapped-tracking-cutoff-date",
-        "https://greekcitytimes.com/2026/11/29/spotify-wrapped-2026-music-personality/",
-        "https://aroundprague.cz/en/news/technology/spotify-wrapped-2026-is-near-sound-town-ai-podcasts-and-other-past-twists"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI",
-      "image_credit": "Mashable",
-      "news": [
-        {
-          "url": "https://mashable.com/life/spotify-wrapped-tracking-cutoff-date",
-          "title": "Is Spotify still tracking your listening for Wrapped 2026? Here's what we know.",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI"
-        },
-        {
-          "url": "https://greekcitytimes.com/2026/11/29/spotify-wrapped-2026-music-personality/",
-          "title": "Spotify Wrapped 2026 Is Coming: What Can Your Music Say About You?",
-          "publisher": "Greek City Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMY2hwaSIn7d_m77LdBGDUEN5VCOF_fJjUOLlJGMg62OtX1XkUr_oE3Enz_Ko"
-        },
-        {
-          "url": "https://aroundprague.cz/en/news/technology/spotify-wrapped-2026-is-near-sound-town-ai-podcasts-and-other-past-twists",
-          "title": "Spotify Wrapped 2026 Is Near: Sound Town, AI Podcasts and Other Past Twists",
-          "publisher": "Around Prague",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaITNCE48Ze5v1xE2rLoJz5rBioBef7FSLisWTupMd1RGU6Yw56MrS4QksoAw"
         }
       ]
     }
