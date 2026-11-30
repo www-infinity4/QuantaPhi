@@ -3,12 +3,206 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T02:33:31.159857Z",
+  "checked_at": "2026-11-30T03:01:21.549152Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "4 earthquakes",
+      "query": "mendoza",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T02:40:00Z",
+      "related_news_urls": [
+        "https://delsurdiario.com/deportes/desamparados-y-pacifico-ya-pusieron-los-once-para-ir-por-la-corona-en-general-alvear",
+        "https://www.mendozapost.com/deportes/pacifico-alvear-a-la-final-vencio-desamparados-va-por-ascenso-federal-a/",
+        "https://telesoldiario.com/deportes/por-la-gloria-por-los-que-esperan-en-puyuta-y-por-los-que-se-fueron-desamparados-no-afloje-y-vaya-por-todo"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ujRCqX1R3Wr4d2WA0g5F9TuOauKyBUy7JYxhLZIQzrKAnGfZ9SBg4T3U-8I",
+      "image_credit": "Del Sur Diario",
+      "news": [
+        {
+          "url": "https://delsurdiario.com/deportes/desamparados-y-pacifico-ya-pusieron-los-once-para-ir-por-la-corona-en-general-alvear",
+          "title": "Desamparados y Pacífico ya pusieron los once para ir por la corona en General Alvear",
+          "publisher": "Del Sur Diario",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ujRCqX1R3Wr4d2WA0g5F9TuOauKyBUy7JYxhLZIQzrKAnGfZ9SBg4T3U-8I"
+        },
+        {
+          "url": "https://www.mendozapost.com/deportes/pacifico-alvear-a-la-final-vencio-desamparados-va-por-ascenso-federal-a/",
+          "title": "¡Pacífico a la final! El Lobo Alvearense quedó a un paso del ascenso al Federal A",
+          "publisher": "Mendoza Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJXuJ_wGCSABerT6MXpQbNc7Xa3J-J-ZYr9w5IaEJyiNNNrw9pU8d2tPRgJc0"
+        },
+        {
+          "url": "https://telesoldiario.com/deportes/por-la-gloria-por-los-que-esperan-en-puyuta-y-por-los-que-se-fueron-desamparados-no-afloje-y-vaya-por-todo",
+          "title": "Por la gloria, por los que esperan en Puyuta y por los que se fueron, Desamparados no afloje y vaya por todo",
+          "publisher": "TeleSol Diario",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJt6ThmaVeG1Ebis9AEwa87WXy6MA193gCIRrGIBB4y2yr7wb-1HCBi2x0wV8"
+        }
+      ]
+    },
+    {
+      "query": "c.d. guadalajara",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T02:40:00Z",
+      "related_news_urls": [
+        "https://www.tudn.com/futbol/liga-mx/chivas-presenta-jersey-alternativo-homenaje-seleccion-mexicana",
+        "https://www.excelsior.com.mx/deportes/chivas-estrena-jersey-verde-estadio-akron-pachuca-video",
+        "https://www.mediotiempo.com/futbol/liga-mx/chivas-de-verde-filtran-posible-jersey-especial-por-la-seleccion-mexicana"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL73MjR2lFLOVWqru347HWFqLJK7PMT-jSgtBohMilDPsWhZpbHBFGPjFewhg",
+      "image_credit": "TUDN",
+      "news": [
+        {
+          "url": "https://www.tudn.com/futbol/liga-mx/chivas-presenta-jersey-alternativo-homenaje-seleccion-mexicana",
+          "title": "¡Con los colores del Tri! Chivas presenta su nueva camiseta",
+          "publisher": "TUDN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL73MjR2lFLOVWqru347HWFqLJK7PMT-jSgtBohMilDPsWhZpbHBFGPjFewhg"
+        },
+        {
+          "url": "https://www.excelsior.com.mx/deportes/chivas-estrena-jersey-verde-estadio-akron-pachuca-video",
+          "title": "Chivas estrena su jersey verde en el Estadio Akron ante Pachuca (VIDEO)",
+          "publisher": "Excélsior",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVRd0wuvpsrnP-XaxvXsrnBNNgXwqVRqhu0MmiZqPl6B2FK88nYbvRACqXBpo"
+        },
+        {
+          "url": "https://www.mediotiempo.com/futbol/liga-mx/chivas-de-verde-filtran-posible-jersey-especial-por-la-seleccion-mexicana",
+          "title": "¿Chivas se vestiría de verde? Se filtra posible jersey especial del Rebaño Sagrado",
+          "publisher": "Mediotiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Ldq93gTw1Zh9g-CctVhbxXLMQoX9T7nkSYEHX3_YnWXbo_K6nmUQ02c4vRI"
+        }
+      ]
+    },
+    {
+      "query": "ty france",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T02:30:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
+        "https://www.mlb.com/video/ty-france-reportedly-re-signs-with-padres",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-29/report-cardinals-extend-alec-burleson-for-55mm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ09bsK5AUf5Y5B78GW1NfQZUBJNurhThYBPEYr9nCE5VMIUBfFy0EJMwKBjUQ",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
+          "title": "Padres Close To Agreement With Ty France",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ09bsK5AUf5Y5B78GW1NfQZUBJNurhThYBPEYr9nCE5VMIUBfFy0EJMwKBjUQ"
+        },
+        {
+          "url": "https://www.mlb.com/video/ty-france-reportedly-re-signs-with-padres",
+          "title": "Ty France reportedly re-signs with Padres",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCZAfLibKw8hZH0W_vOjPusxeU18HpVNsBFF-p8Jf8y-1iAHN8PwSPeGzGxnk"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-29/report-cardinals-extend-alec-burleson-for-55mm",
+          "title": "Report: Cardinals extend Alec Burleson for $55MM",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM6vLQK5UngXYx9-ZTJRlGCz10XceJHW4TsY797vTlA2rBv9HhAEOdQZ14nHQ"
+        }
+      ]
+    },
+    {
+      "query": "alec burleson",
       "approx_searches": "500+",
+      "published_at": "2026-11-30T02:30:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/11/cardinals-extend-alec-burleson.html",
+        "https://blogredmachine.com/alec-burleson-cardinals-extension-talks-could-set-tricky-benchmark-reds",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-22/cardinals-burleson-share-interest-in-extension"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXB6iLzhBRPpTji5akRGW5MQTHuBtN1ene8PoVpdMouQpdM2Zl4FvZUUqh90g",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/cardinals-extend-alec-burleson.html",
+          "title": "Cardinals Extend Alec Burleson",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXB6iLzhBRPpTji5akRGW5MQTHuBtN1ene8PoVpdMouQpdM2Zl4FvZUUqh90g"
+        },
+        {
+          "url": "https://blogredmachine.com/alec-burleson-cardinals-extension-talks-could-set-tricky-benchmark-reds",
+          "title": "Alec Burleson-Cardinals extension talks could set a tricky benchmark for the Reds",
+          "publisher": "Blog Red Machine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYGY3FjPN6-2kUV_p9IJWnvW8WFvXKYbrDl9_LuKR2fi0vz58O88esGej4-Ug"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-22/cardinals-burleson-share-interest-in-extension",
+          "title": "Cardinals, Burleson share interest in extension",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM6vLQK5UngXYx9-ZTJRlGCz10XceJHW4TsY797vTlA2rBv9HhAEOdQZ14nHQ"
+        }
+      ]
+    },
+    {
+      "query": "matt gay",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T02:30:00Z",
+      "related_news_urls": [
+        "https://www.profootballrumors.com/2026/11/raiders-work-out-younghoe-koo-2-other-kickers"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuHVrRb9RwTSWYTpLqm2EswJl3mtxc28hWYUUqe74BrpbvSjpqPjzhru5j_w8",
+      "image_credit": "NFL Rumors - ProFootballRumors.com",
+      "news": [
+        {
+          "url": "https://www.profootballrumors.com/2026/11/raiders-work-out-younghoe-koo-2-other-kickers",
+          "title": "Raiders Work Out Younghoe Koo, 2 Other Kickers",
+          "publisher": "NFL Rumors - ProFootballRumors.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuHVrRb9RwTSWYTpLqm2EswJl3mtxc28hWYUUqe74BrpbvSjpqPjzhru5j_w8"
+        }
+      ]
+    },
+    {
+      "query": "mlb free agents",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T02:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mlb/live/mlb-free-agency-news-live-updates-best-available-171409867.html",
+        "https://www.espn.com/mlb/story/_/id/50599090/sources-free-agent-kevin-gausman-tigers-reach-deal",
+        "https://www.nytimes.com/athletic/7813054/2026/11/25/kevin-gausman-signs-with-detroit-tigers-source/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB-73iSJzgCXT7h9zMQ5mTEbqWIeBL8qe0tsYyvJi5ORDzFMmQXKznrR6kUXs",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mlb/live/mlb-free-agency-news-live-updates-best-available-171409867.html",
+          "title": "MLB free agency news, live updates: Padres go on spending spree, sign Seiya Suzuki, Michael King, Bryan Abreu in flurry of moves Sunday",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB-73iSJzgCXT7h9zMQ5mTEbqWIeBL8qe0tsYyvJi5ORDzFMmQXKznrR6kUXs"
+        },
+        {
+          "url": "https://www.espn.com/mlb/story/_/id/50599090/sources-free-agent-kevin-gausman-tigers-reach-deal",
+          "title": "Sources: Free agent Kevin Gausman, Tigers reach 1-year, $25M deal",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk0smotzO1R6q6wOY9hA9FoYg1h2SdpN-7tZCxyMuSGnFbIGngI7MxPW5H5Lg"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7813054/2026/11/25/kevin-gausman-signs-with-detroit-tigers-source/",
+          "title": "Right-hander Kevin Gausman to sign with Detroit Tigers on 1-year, $25 million deal: Source - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQkPvnWe568r5RF6tdGMDMR1_Hqd_tn83O1f4Zb1UWPLK_dkUnZ7MX6ZpohV0"
+        }
+      ]
+    },
+    {
+      "query": "4 earthquakes",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T02:20:00Z",
       "related_news_urls": [
         "https://www.sciencealert.com/a-major-carbon-storage-project-has-been-linked-to-magnitude-4-earthquakes-35-kilometers-away",
@@ -42,43 +236,43 @@
       ]
     },
     {
-      "query": "simone biles",
-      "approx_searches": "500+",
+      "query": "dell trump accounts",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T02:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/simone-biles-stuns-custom-white-232636491.html",
-        "https://www.usmagazine.com/stylish/news/simone-biles-is-a-vision-in-white-for-husbands-colts-game/",
-        "https://www.newsbreak.com/essentially-sports-363861119/5036539570011-jonathan-owens-fails-to-please-simone-biles-fans-with-random-question-from-nfl-teammate"
+        "https://www.foxbusiness.com/politics/michael-dell-urges-parents-act-90-25m-trump-accounts-sit-unclaimed-we-can-do-better",
+        "https://finance.yahoo.com/small-business/articles/shockingly-few-americans-claimed-250-200838154.html",
+        "https://www.businessinsider.com/trump-accounts-unclaimed-michael-dell-2026-11"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgq97PreXL7iQPIQ_GsfaSkXYIfXPhTX-7V8W0MLwBsuqm6ev7PwJIIV65qPc",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJPTKCEX26GCYlE_x0-UKklfijDVBesXvwvnaNpxr994pFE1qlVPEx_uzGezA",
+      "image_credit": "Fox Business",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/simone-biles-stuns-custom-white-232636491.html",
-          "title": "Simone Biles stuns in custom all-white Colts fit, $1.74k Balenciaga bag",
-          "publisher": "Yahoo",
+          "url": "https://www.foxbusiness.com/politics/michael-dell-urges-parents-act-90-25m-trump-accounts-sit-unclaimed-we-can-do-better",
+          "title": "Michael Dell urges parents to act as 90% of 25M Trump Accounts sit unclaimed: 'We can do better'",
+          "publisher": "Fox Business",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgq97PreXL7iQPIQ_GsfaSkXYIfXPhTX-7V8W0MLwBsuqm6ev7PwJIIV65qPc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJPTKCEX26GCYlE_x0-UKklfijDVBesXvwvnaNpxr994pFE1qlVPEx_uzGezA"
         },
         {
-          "url": "https://www.usmagazine.com/stylish/news/simone-biles-is-a-vision-in-white-for-husbands-colts-game/",
-          "title": "Simone Biles Is a Vision in Winter White to Cheer on Husband Jonathan Owens’ Colts Game",
-          "publisher": "Us Weekly",
+          "url": "https://finance.yahoo.com/small-business/articles/shockingly-few-americans-claimed-250-200838154.html",
+          "title": "Shockingly few Americans have claimed $250 in Trump accounts for their kids, Michael Dell says",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnZ6GTP3VNLq3OJOqu6Zn9DJBHP5cKn3fb6KJbxzT94HMxasaGkTEiDOHEaF4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDlh0_nUGbyNYpJE4X0qEZYDZBqO4Bij0Tuw92i3jXBh0dJfXursfrUTMZU8k"
         },
         {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5036539570011-jonathan-owens-fails-to-please-simone-biles-fans-with-random-question-from-nfl-teammate",
-          "title": "Jonathan Owens Fails to Please Simone Biles Fans With Random Question from NFL Teammate",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.businessinsider.com/trump-accounts-unclaimed-michael-dell-2026-11",
+          "title": "Michael Dell says over 90% of the Trump Accounts he funded are still unclaimed",
+          "publisher": "Business Insider",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN8s-SG_wr_Y2FOaEisJiKbTbDp2jS6brsUaLUSurA5o7mYlG46FevCFMqV5A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzzZ6nkEmRDHnYJqiRnegX2a4oQ76GYNlEkvf9oIN3wFYr-KurqADsYn0F_as"
         }
       ]
     },
     {
       "query": "randy arozarena",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-11-30T02:20:00Z",
       "related_news_urls": [
         "https://www.si.com/mlb/randy-arozarena-riskiest-high-profile-free-agent",
@@ -112,247 +306,37 @@
       ]
     },
     {
-      "query": "seiya suzuki",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T02:10:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25538557-new-yankees-rumors-surprise-seiya-suzuki-pursuit-amid-padres-buzz-mlb-free-agency",
-        "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-25",
-        "https://sports.mynorthwest.com/mlb/seattle-mariners/the-latest-seiya-suzuki-seattle-mariners-free-agency"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrSMJJy7n_XaLMpakyXa4hVn63iOoB3I4skEYcM-p4sUx8L8Mp-FNKzVhPCsc",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25538557-new-yankees-rumors-surprise-seiya-suzuki-pursuit-amid-padres-buzz-mlb-free-agency",
-          "title": "New Yankees Rumors on Surprise Seiya Suzuki Pursuit amid Padres Buzz in MLB Free Agency",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrSMJJy7n_XaLMpakyXa4hVn63iOoB3I4skEYcM-p4sUx8L8Mp-FNKzVhPCsc"
-        },
-        {
-          "url": "https://www.mlb.com/news/mlb-rumors-and-2026-27-free-agent-news-november-25",
-          "title": "Hot Stove Rumors: Arozarena, Suzuki, Morejon, Blue Jays, Orioles",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoOdi-qNP4M74vzLQOn2h9MFm9Z6oMAxFSgEVeaxPRFAmTlYksYhZyJ7CfnJo"
-        },
-        {
-          "url": "https://sports.mynorthwest.com/mlb/seattle-mariners/the-latest-seiya-suzuki-seattle-mariners-free-agency",
-          "title": "The latest on reported Mariners free agent target Seiya Suzuki",
-          "publisher": "Seattle Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-aIJ45M5q_Sfr23n6tUiNSCny2jrAiB3RfptgfCy7i1oHcTCeu3eT_2IVXxo"
-        }
-      ]
-    },
-    {
-      "query": "bryan abreu",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T02:10:00Z",
-      "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/11/tigers-interested-in-bryan-abreu.html",
-        "https://motorcitybengals.com/how-bryan-abreu-can-revamp-tigers-bullpen-if-detroit-lands-him-in-free-agency",
-        "https://www.sportsmockery.com/chicago-white-sox/white-sox-free-agent-target-bryan-abreu/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_KuG5LRUDmNUn10dOel8lLnoC1akW4HghISD2-2frDnALruX0a7QY5Lp-wUg",
-      "image_credit": "MLB Trade Rumors",
-      "news": [
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/tigers-interested-in-bryan-abreu.html",
-          "title": "Tigers Interested In Bryan Abreu",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_KuG5LRUDmNUn10dOel8lLnoC1akW4HghISD2-2frDnALruX0a7QY5Lp-wUg"
-        },
-        {
-          "url": "https://motorcitybengals.com/how-bryan-abreu-can-revamp-tigers-bullpen-if-detroit-lands-him-in-free-agency",
-          "title": "How Bryan Abreu can revamp Tigers bullpen if Detroit lands him in free agency",
-          "publisher": "Motor City Bengals",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRCL50IXB4pfh2wFeacPbB9o6HWzxadN_wBBBkHPN3wckHN-8lo05OclqrP0g"
-        },
-        {
-          "url": "https://www.sportsmockery.com/chicago-white-sox/white-sox-free-agent-target-bryan-abreu/",
-          "title": "White Sox Free Agent Target: Bryan Abreu",
-          "publisher": "Sports Mockery",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQoBeSwer1D12o9Kg6Xy7uVfkSCClwpKrEwWmV3TEei8-qjcH8rWjuF6wmsHA"
-        }
-      ]
-    },
-    {
-      "query": "cruz azul vs leon",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T02:10:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17577762/cruz-azul-vs-leon-alineaciones-liguilla-lo-que-debes-saber",
-        "https://www.si.com/es-us/lesionados-y-suspendidos-de-cruz-azul-para-enfrentarse-a-leon-29-11-2026",
-        "https://www.eluniverso.com/deportes/futbol/te-metieron-cuatro-hincha-se-burla-de-javier-gandolfi-ex-director-tecnico-de-independiente-del-valle-tras-goleada-sufrida-en-el-futbol-mexicano-nota/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwkE_msi6yiXS9lYflbKQWECkGlnHC22QTGrSKrNIFGRPPAPANUt1Kno6T_ts",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17577762/cruz-azul-vs-leon-alineaciones-liguilla-lo-que-debes-saber",
-          "title": "Cruz Azul vs León: posibles alineaciones y lo que debes saber",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwkE_msi6yiXS9lYflbKQWECkGlnHC22QTGrSKrNIFGRPPAPANUt1Kno6T_ts"
-        },
-        {
-          "url": "https://www.si.com/es-us/lesionados-y-suspendidos-de-cruz-azul-para-enfrentarse-a-leon-29-11-2026",
-          "title": "Lesionados y suspendidos de Cruz Azul para enfrentarse a León",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmAXBnzf_OCgYa-NhSIUYH3MDn0bzwjo_-t59Q37aAGVcact3sdQtUXhi2JHU"
-        },
-        {
-          "url": "https://www.eluniverso.com/deportes/futbol/te-metieron-cuatro-hincha-se-burla-de-javier-gandolfi-ex-director-tecnico-de-independiente-del-valle-tras-goleada-sufrida-en-el-futbol-mexicano-nota/",
-          "title": "“¡Te metieron cuatro!“: hincha se burla de Javier Gandolfi, ex director técnico de Independiente del Valle, tras goleada sufrida en el fútbol mexicano",
-          "publisher": "El Universo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqXsLsuSzp9ba4tN8EC9WUIHJbuwpJHvgyvPxpVWN17rpeljOE49IrBsIRBtg"
-        }
-      ]
-    },
-    {
-      "query": "michael king",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T02:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mlb/articles/padres-worrying-free-agent-pursuit-173100363.html",
-        "https://nypost.com/2026/11/26/sports/two-starters-who-could-boost-mets-tarkik-skubal-led-rotation/",
-        "https://www.si.com/mlb/padres/onsi/padres-confirmed-targeting-these-4-players-free-agency"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoYB96ZvgwXnBgDEk_mpLwGngKDvyowzxRq0_0RoRWGCe8-6Td-frZUsNT4X4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/padres-worrying-free-agent-pursuit-173100363.html",
-          "title": "Padres get worrying update on free agent pursuit of Michael King",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoYB96ZvgwXnBgDEk_mpLwGngKDvyowzxRq0_0RoRWGCe8-6Td-frZUsNT4X4"
-        },
-        {
-          "url": "https://nypost.com/2026/11/26/sports/two-starters-who-could-boost-mets-tarkik-skubal-led-rotation/",
-          "title": "Two starters who could boost Mets’ Tarik Skubal-led rotation",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQECxbBMBxb4-4Q1WmugBJTlV1Oa0Lt4MD9j99vuPv6BkRPGlgsWfu7vKsyOCI"
-        },
-        {
-          "url": "https://www.si.com/mlb/padres/onsi/padres-confirmed-targeting-these-4-players-free-agency",
-          "title": "Padres Confirmed to Be Targeting These 4 Players in Free Agency as Options Dwindle",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIC5Xdiiqsb2tWs35H3VeIwIRn3o6ooHwSdy2bdUsCzWoFI9gX86epSvHmvHo"
-        }
-      ]
-    },
-    {
-      "query": "최불암",
+      "query": "simone biles",
       "approx_searches": "500+",
-      "published_at": "2026-11-30T02:10:00Z",
+      "published_at": "2026-11-30T02:20:00Z",
       "related_news_urls": [
-        "https://www.koreadaily.com/article/20261129072849280",
-        "https://www.chosun.com/entertainments/broadcast/2026/11/30/HEZWMNLFME2WGMJXGQZWEYZUMM/",
-        "https://www.wikitree.co.kr/articles/1178840"
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/simone-biles-stuns-custom-white-232636491.html",
+        "https://www.usmagazine.com/stylish/news/simone-biles-is-a-vision-in-white-for-husbands-colts-game/",
+        "https://peradaban.id/en/biles-owens-colts-game-support"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS12hVOQuhgrbgu-l_Qk4FEO84c7BLg9BvpEWp6icnWN9ID4hupzFm4d77Z6H8",
-      "image_credit": "미주중앙일보",
-      "news": [
-        {
-          "url": "https://www.koreadaily.com/article/20261129072849280",
-          "title": "故최불암 이어 故임지호까지..따뜻한 사람 김혜수가 작별하는 법 [핫피플]",
-          "publisher": "미주중앙일보",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS12hVOQuhgrbgu-l_Qk4FEO84c7BLg9BvpEWp6icnWN9ID4hupzFm4d77Z6H8"
-        },
-        {
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/30/HEZWMNLFME2WGMJXGQZWEYZUMM/",
-          "title": "김혜수, 마음도 여신…故 최불암 배웅하고 5년 전 떠난 임지호도 잊지 않았다",
-          "publisher": "조선일보",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.wikitree.co.kr/articles/1178840",
-          "title": "벌써 5년…배우 김혜수가 말없이 올린 묘소 사진 한 장, 먹먹하다",
-          "publisher": "위키트리",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMJjX-qhruuPjmDQP1ToiPL343lSXM79whOyz4WEVGhhVg35PNmS2CZnCzSlE"
-        }
-      ]
-    },
-    {
-      "query": "rui hachimura",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T02:10:00Z",
-      "related_news_urls": [
-        "https://clipperholics.com/rui-hachimura-improved-rebounding-helped-clippers-more-ways-one",
-        "https://www.fantasypros.com/nba/news/623094/rui-hachimura-knocks-down-four-shots-from-deep-friday.php",
-        "https://www.nba.com/clippers/videos/rui-hachimura-14-pts-12-reb-5-ast-vs-memphis-grizzlies-11-25-26"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtWkVocupzpxbp-_o4n-js3NJ4i_ZaPG1sVO5yn47gwO8m8_XQRzwmqdaA0PE",
-      "image_credit": "Clipperholics",
-      "news": [
-        {
-          "url": "https://clipperholics.com/rui-hachimura-improved-rebounding-helped-clippers-more-ways-one",
-          "title": "Rui Hachimura's improved rebounding has helped the Clippers in more ways than one",
-          "publisher": "Clipperholics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtWkVocupzpxbp-_o4n-js3NJ4i_ZaPG1sVO5yn47gwO8m8_XQRzwmqdaA0PE"
-        },
-        {
-          "url": "https://www.fantasypros.com/nba/news/623094/rui-hachimura-knocks-down-four-shots-from-deep-friday.php",
-          "title": "Rui Hachimura knocks down four shots from deep Friday",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlZusCiMwWlmEpviblwNKRdRR9ektXMi5r91HvGe3GaEivkF3mQrJMO7IsdI4"
-        },
-        {
-          "url": "https://www.nba.com/clippers/videos/rui-hachimura-14-pts-12-reb-5-ast-vs-memphis-grizzlies-11-25-26",
-          "title": "Rui Hachimura 14 Pts, 12 Reb, 5 Ast vs. Memphis Grizzlies (11.25.26)",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_abJktRN6Np8JLQCgSk4ee425UwSvawcKT1Lk_gibSKWJsPYagjD6Z95NkS8"
-        }
-      ]
-    },
-    {
-      "query": "kim matula",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T02:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/hunting-wives-star-kim-matula-210042664.html",
-        "https://guides.justwatch.com/us/the-hunting-wives-season-2-nadia-motive-explained",
-        "https://www.tvinsider.com/swooon/1313431/the-hunting-wives-callie-nadia-romance-season-2-kim-matula-interview/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTZmMaupgRK3VayTLth40ArSMwbBxqWJieS7RKCL3_bGOpdfiNCWeermnfJro",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgq97PreXL7iQPIQ_GsfaSkXYIfXPhTX-7V8W0MLwBsuqm6ev7PwJIIV65qPc",
       "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/hunting-wives-star-kim-matula-210042664.html",
-          "title": "‘Hunting Wives’ Star Kim Matula Breaks Silence on Nadia’s Shocking Revelation, Death and More",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/simone-biles-stuns-custom-white-232636491.html",
+          "title": "Simone Biles stuns in custom all-white Colts fit, $1.74k Balenciaga bag",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTZmMaupgRK3VayTLth40ArSMwbBxqWJieS7RKCL3_bGOpdfiNCWeermnfJro"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgq97PreXL7iQPIQ_GsfaSkXYIfXPhTX-7V8W0MLwBsuqm6ev7PwJIIV65qPc"
         },
         {
-          "url": "https://guides.justwatch.com/us/the-hunting-wives-season-2-nadia-motive-explained",
-          "title": "What Is The Producer's Real Motive? 'The Hunting Wives' Nadia, Explained",
-          "publisher": "JustWatch",
+          "url": "https://www.usmagazine.com/stylish/news/simone-biles-is-a-vision-in-white-for-husbands-colts-game/",
+          "title": "Simone Biles Is a Vision in Winter White to Cheer on Husband Jonathan Owens’ Colts Game",
+          "publisher": "Us Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTUBvGDPcPrmENQzXVDdUNbR7mGVXsX9-viP5DKjs-OrBWshVRM5Sn08kuT3I"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnZ6GTP3VNLq3OJOqu6Zn9DJBHP5cKn3fb6KJbxzT94HMxasaGkTEiDOHEaF4"
         },
         {
-          "url": "https://www.tvinsider.com/swooon/1313431/the-hunting-wives-callie-nadia-romance-season-2-kim-matula-interview/",
-          "title": "'Hunting Wives': Kim Matula Breaks Down Nadia & Callie’s Love Story",
-          "publisher": "TV Insider",
+          "url": "https://peradaban.id/en/biles-owens-colts-game-support",
+          "title": "Simone Biles Supports Jonathan Owens at Colts Giants Game",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu6Wasrd-xvzAmf0BtHu7GDNIMig_8jb4j-38JZ1cgKKbhcn66AyCViLcrcIQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuJxzYpg5ukWSHMIzvcTVvVlElydISSC0ILrOLwy3H_lqU1uIYvzCCwHwoKhQ"
         }
       ]
     }
