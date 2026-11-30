@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T23:01:20.763646Z",
+  "checked_at": "2026-11-30T23:31:18.030271Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "dólar estadounidense",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T22:40:00Z",
-      "related_news_urls": [
-        "https://www.dallasnews.com/espanol/al-dia/mexico/article/dolar-hoy-mexico-noviembre-lunes-30-cambio-22556122.php",
-        "https://es-us.noticias.yahoo.com/peso-mexicano-cierra-estable-frente-212025042.html",
-        "https://www.fxstreet.es/news/usd-mxn-el-peso-mexicano-cae-a-minimos-de-tres-jornadas-202611301851"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRvUjMU8YjWIKO07PvecKiv2LaeDT_cjI_fFSNb-zRC5CAyW8UzzoaHekCIM8",
-      "image_credit": "Dallas News",
-      "news": [
-        {
-          "url": "https://www.dallasnews.com/espanol/al-dia/mexico/article/dolar-hoy-mexico-noviembre-lunes-30-cambio-22556122.php",
-          "title": "Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRvUjMU8YjWIKO07PvecKiv2LaeDT_cjI_fFSNb-zRC5CAyW8UzzoaHekCIM8"
-        },
-        {
-          "url": "https://es-us.noticias.yahoo.com/peso-mexicano-cierra-estable-frente-212025042.html",
-          "title": "Peso mexicano cierra estable frente al dólar, pero pierde 86 centavos en noviembre",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlskb2xWH24T4X_ULHrww6Z1aYKnS7Sp9adMDb6lLpREQHy-c7Bud9xooXqPg"
-        },
-        {
-          "url": "https://www.fxstreet.es/news/usd-mxn-el-peso-mexicano-cae-a-minimos-de-tres-jornadas-202611301851",
-          "title": "USD/MXN: El Peso mexicano retoma la senda perdedora y alcanza mínimos de tres jornadas",
-          "publisher": "FXStreet",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtSPik3PeLdHe6VoswIpO6Cuu1QbjaHBTdbqxTupCsfWQH1GHoVv52UUmHAO0"
-        }
-      ]
-    },
-    {
-      "query": "data breach",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T22:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-        "https://www.myarklamiss.com/news/national-news/college-board-hacked-disables-access-to-financial-aid-service/",
-        "https://www.latimes.com/california/story/2026-11-30/college-board-a-i-hack-college-admissions-financial-aid-deadlines"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgkP8X7CVbCYTxJmJW-Q4l72vn6UwK78HSnt37T7P-BV_RwniXN2DmzZwBgyg",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-          "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgkP8X7CVbCYTxJmJW-Q4l72vn6UwK78HSnt37T7P-BV_RwniXN2DmzZwBgyg"
-        },
-        {
-          "url": "https://www.myarklamiss.com/news/national-news/college-board-hacked-disables-access-to-financial-aid-service/",
-          "title": "College Board hacked, disables access to financial aid service",
-          "publisher": "KTVE – myarklamiss.com – Your ArkLaMiss News Source",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-lL5woxj4rB25cL9E0vZa2Kp4UeR-tiuL1bDeb6QI-6Nhzc7fTeIiC_Q0agQ"
-        },
-        {
-          "url": "https://www.latimes.com/california/story/2026-11-30/college-board-a-i-hack-college-admissions-financial-aid-deadlines",
-          "title": "Locked out and stressed: College Board cyberattack hits students on the cusp of aid deadlines",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeqq9Dnb0mOQwUquMqPRZfVFXMvsaBhW4aCMzKzQ9UgERpVKxRe0dmbSz4NwQ"
-        }
-      ]
-    },
-    {
-      "query": "gleyber torres",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T22:30:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25442291-gleyber-torres-phillies-reportedly-agree-contract-mlb-free-agency-updated-payroll",
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/phillies-signing-gleyber-torres-for-1-yr-12m",
-        "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA7iRDBl1OroWC8NV8OOs85Sei01i8ljVZBlu7U8ujElGn0bguAbG7qaotu8Q",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25442291-gleyber-torres-phillies-reportedly-agree-contract-mlb-free-agency-updated-payroll",
-          "title": "Gleyber Torres, Phillies Reportedly Agree to Contract in MLB Free Agency, Updated Payroll",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA7iRDBl1OroWC8NV8OOs85Sei01i8ljVZBlu7U8ujElGn0bguAbG7qaotu8Q"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/phillies-signing-gleyber-torres-for-1-yr-12m",
-          "title": "Phillies signing Gleyber Torres for 1-yr, $12M",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7LNvVFT4_Y-5cBe9oQC5HJVFfq8qy2NkmEevHHEfcGuwsrnORjKLDqp9oxqA"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html",
-          "title": "Phillies To Sign Gleyber Torres",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSB5aMhQDSBfo-vfxoaqyJGW7izw42_A7k71cd7uE7VPmU56MRwdslmhq85xpc"
-        }
-      ]
-    },
-    {
-      "query": "mayor of kingstown",
+      "query": "blue jackets vs penguins",
       "approx_searches": "500+",
-      "published_at": "2026-11-30T22:30:00Z",
+      "published_at": "2026-11-30T23:10:00Z",
       "related_news_urls": [
-        "https://www.tvline.com/2331063/mayor-of-kingstown-supposed-end-season-4-netflix-deal/",
-        "https://screenrant.com/taylor-sheridan-mayor-of-kingstown-netflix-paramount-deal-cancellation-save/",
-        "https://www.imdb.com/de/news/ni66134067/?ref_=nwc_art_perm"
+        "https://sports.yahoo.com/betting/articles/blue-jackets-vs-penguins-prediction-182418618.html",
+        "https://www.nhl.com/bluejackets/news/game-preview-113026",
+        "https://www.pensburgh.com/penguins-lines-game-time-watch/83792/game-preview-columbus-blue-jackets-pittsburgh-penguins-11-30-2026"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYZfnIeOgvjWBWs_G5JNGbHWswV1FLrCqXdaXrReetum-zFUsXVCjfig3su2w",
-      "image_credit": "TVLine",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoC4PoSArxE5pEBwvp5LauqkX-C70NaFg3Q0v9gSua5EVEfYHxQGGJm34t_00",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.tvline.com/2331063/mayor-of-kingstown-supposed-end-season-4-netflix-deal/",
-          "title": "Mayor Of Kingstown Was Supposed To End With Season 4 — Here's What Changed",
-          "publisher": "TVLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYZfnIeOgvjWBWs_G5JNGbHWswV1FLrCqXdaXrReetum-zFUsXVCjfig3su2w"
-        },
-        {
-          "url": "https://screenrant.com/taylor-sheridan-mayor-of-kingstown-netflix-paramount-deal-cancellation-save/",
-          "title": "Taylor Sheridan’s Hit Crime Series Was Saved From Cancellation By Major Netflix-Paramount Deal",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRCn1neNbL3uZiGpmW8ZoFKWpbV8k-IP57d9pSTLG6sX1MEOzl-iYQ1X686RY"
-        },
-        {
-          "url": "https://www.imdb.com/de/news/ni66134067/?ref_=nwc_art_perm",
-          "title": "Mayor Of Kingstown Was Supposed To End With Season 4 — Here's What Changed",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKP_xzhyiRf5FSH6uJjfrV0aduT7vUzagyhwaYrGlGUZ5sNqG-HHrG8ZxcMxg"
-        }
-      ]
-    },
-    {
-      "query": "amazon prime ftc settlement eligibility rules",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T22:30:00Z",
-      "related_news_urls": [
-        "https://fortune.com/article/what-is-the-amazon-ftc-settlement-who-qualifies-how-to-get-paid/",
-        "https://www.knoe.com/2026/11/23/bbb-how-spot-fake-amazon-prime-refund-scams/",
-        "https://www.klax-tv.com/news/state/amazon-prime-refunds-going-out-bbb-warns-of-scams/article_904899a5-bce7-5d28-8f59-6b1110e932f6.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWs9o0a1TLQ-Wu_RHGX3Rgr4uS8Cy-hyx-JvTWEqZvyTpOg7M3zLcUvzMm1O8",
-      "image_credit": "Fortune",
-      "news": [
-        {
-          "url": "https://fortune.com/article/what-is-the-amazon-ftc-settlement-who-qualifies-how-to-get-paid/",
-          "title": "Amazon is cutting checks to millions of customers as part of a $2.5 billion FTC settlement. Here's who qualifies and how to get paid",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWs9o0a1TLQ-Wu_RHGX3Rgr4uS8Cy-hyx-JvTWEqZvyTpOg7M3zLcUvzMm1O8"
-        },
-        {
-          "url": "https://www.knoe.com/2026/11/23/bbb-how-spot-fake-amazon-prime-refund-scams/",
-          "title": "BBB: How to spot fake Amazon Prime refund scams",
-          "publisher": "KNOE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCuPmAXWSIvGff2xKy7kUUOPhXrT8xhSMYRdOm3tjLfUA4S5XqdoPpgl33TFk"
-        },
-        {
-          "url": "https://www.klax-tv.com/news/state/amazon-prime-refunds-going-out-bbb-warns-of-scams/article_904899a5-bce7-5d28-8f59-6b1110e932f6.html",
-          "title": "Amazon Prime refunds going out, BBB warns of scams",
-          "publisher": "klax-tv.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBro0Ub__X60MVfXJJR8SVMiH_65RNb16tTXNJWrFAVQS3rmA2GdNMJgbsU1A"
-        }
-      ]
-    },
-    {
-      "query": "jenna bush hager",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T22:30:00Z",
-      "related_news_urls": [
-        "https://people.com/jenna-bush-hager-shares-new-family-photo-grateful-to-spend-thanksgiving-with-them-12289579",
-        "https://www.aol.com/articles/jenna-bush-hager-admits-she-161821000.html",
-        "https://www.imdb.com/it/news/ni66132568/?ref_=nm_nwr_1"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6ZN_prraOL22cnd3BJYANhGzQ3hCJ_H-qVGrtJB3fLfQDkOecYhLZjTIT5L4",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/jenna-bush-hager-shares-new-family-photo-grateful-to-spend-thanksgiving-with-them-12289579",
-          "title": "Jenna Bush Hager Shares New Family Photos, Says She’s ‘Grateful’ for Them",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6ZN_prraOL22cnd3BJYANhGzQ3hCJ_H-qVGrtJB3fLfQDkOecYhLZjTIT5L4"
-        },
-        {
-          "url": "https://www.aol.com/articles/jenna-bush-hager-admits-she-161821000.html",
-          "title": "Jenna Bush Hager Admits She Once Spilled Red Wine on Savannah Guthrie's Pants: 'They Got It Out'",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6wScN4Q5lHV9cUo0XgUAFgbOgp5Mhxu0Mn-d90FyvFhuVvp9nxh6ZIygpARA"
-        },
-        {
-          "url": "https://www.imdb.com/it/news/ni66132568/?ref_=nm_nwr_1",
-          "title": "Marilyn Monroe lidera la lista de las 100 mayores estrellas de cine de todos los tiempos de ‘Variety’",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbgAvRe0ai8xShjKH-UxipCTfZ98m7yP1ZTtYOLgpr-VNrQ25axQ443H8uxm0"
-        }
-      ]
-    },
-    {
-      "query": "cody white",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T22:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
-        "https://sports.yahoo.com/nfl/articles/former-steelers-wide-receiver-lands-221410646.html",
-        "https://www.vikings.com/news/jauan-jennings-waived-cody-white-claimed-roster-moves-2026"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCtO7h3XQwFgzab5HMekQLzzhqY38q21NbnH-m8MHrTZjrObeccvDOHGJg6tQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50647954/vikings-waive-wr-jennings-weeks-trade-talks-49ers",
-          "title": "Vikings waive WR Jauan Jennings, claim WR Cody White",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCtO7h3XQwFgzab5HMekQLzzhqY38q21NbnH-m8MHrTZjrObeccvDOHGJg6tQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/former-steelers-wide-receiver-lands-221410646.html",
-          "title": "Former Steelers Wide Receiver Lands With NFC Contender",
+          "url": "https://sports.yahoo.com/betting/articles/blue-jackets-vs-penguins-prediction-182418618.html",
+          "title": "Blue Jackets vs Penguins Prediction, Pick, NHL Odds for Monday, November 30",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm5xNf4UAyV7eyYB0yTVbouGRMQXhYj4tJOUxKui7CrmsoGdBNi4SH08OySUE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoC4PoSArxE5pEBwvp5LauqkX-C70NaFg3Q0v9gSua5EVEfYHxQGGJm34t_00"
         },
         {
-          "url": "https://www.vikings.com/news/jauan-jennings-waived-cody-white-claimed-roster-moves-2026",
-          "title": "Vikings Claim Receiver Cody White & Waive Jauan Jennings",
-          "publisher": "Vikings.com",
+          "url": "https://www.nhl.com/bluejackets/news/game-preview-113026",
+          "title": "Game Preview: Battling in the Burgh",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZnXCJmZkBRLriX65e44b0TkZYQ_VaxqcYsmoMsZMmk0GDmBGfSoFuQqOSSrw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo9RArotZnZ2wFSoXsKk3lHvEKXcWlvXcjua0I3wZCzb4MwGxKsrVTI2P1zvI"
+        },
+        {
+          "url": "https://www.pensburgh.com/penguins-lines-game-time-watch/83792/game-preview-columbus-blue-jackets-pittsburgh-penguins-11-30-2026",
+          "title": "Game Preview: Columbus Blue Jackets @ Pittsburgh Penguins 11/30/2026",
+          "publisher": "PensBurgh",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSif76YD9-jFpCHIbbvgh0doP4bkAfgE7yetDWX8V6t3LFX1WQQpk4OjLGEB9I"
         }
       ]
     },
     {
-      "query": "jason witten",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T22:20:00Z",
+      "query": "rider vs uconn",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T23:10:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/college-football/news/oklahoma-jason-witten-offensive-coordinator-full-time/",
-        "https://sports.yahoo.com/college-football/articles/oklahoma-sooners-expected-name-jason-221800825.html",
-        "https://bleacherreport.com/articles/25539749-cowboys-legend-jason-witten-named-oklahomas-full-time-oc-brent-venables-staff"
+        "https://www.ctinsider.com/sports/uconn-mens-basketball/article/how-to-watch-uconn-vs-rider-time-tv-lineups-22554933.php",
+        "https://sports.yahoo.com/mens-college-basketball/articles/uconn-mens-basketball-vs-rider-213044902.html",
+        "https://www.cbssports.com/betting/news/uconn-rider-prediction-odds-start-time-2026-college-basketball-picks-november-30/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTd1RPuE4gYyjVvYxzDHIHprsX97kJgpQtcF6Kd8RHwFf4FubgaOwftomGxl-g",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCfwmEMVimhlG8LvDyDSNy4FbDZs3OY2U9yb8kcGHqeZL1AefjTHCFWeEpFEY",
+      "image_credit": "CT Insider",
       "news": [
         {
-          "url": "https://www.cbssports.com/college-football/news/oklahoma-jason-witten-offensive-coordinator-full-time/",
-          "title": "Oklahoma expected to name Jason Witten full-time OC after late-season turnaround",
+          "url": "https://www.ctinsider.com/sports/uconn-mens-basketball/article/how-to-watch-uconn-vs-rider-time-tv-lineups-22554933.php",
+          "title": "How to watch UConn men's basketball vs. Rider: Time, TV and more",
+          "publisher": "CT Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCfwmEMVimhlG8LvDyDSNy4FbDZs3OY2U9yb8kcGHqeZL1AefjTHCFWeEpFEY"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-mens-basketball-vs-rider-213044902.html",
+          "title": "UConn men's basketball vs Rider | Live updates",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5__sxh7d7ETCNbMtGEOoHBQgUUQY1jvVKYp2069Udn7_vCn5EWkaFvvGmvss"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/uconn-rider-prediction-odds-start-time-2026-college-basketball-picks-november-30/",
+          "title": "UConn vs. Rider prediction, odds, time: 2026 college basketball picks for Nov. 30 by proven model",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTd1RPuE4gYyjVvYxzDHIHprsX97kJgpQtcF6Kd8RHwFf4FubgaOwftomGxl-g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0M0nFJHMHZ1_d7RFfg4SDyBoXMmyIdVPGCs3XoLNhZ7xdSZWna_zXNIdfmyg"
+        }
+      ]
+    },
+    {
+      "query": "burger king snoopy meal",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T23:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/lifestyle/food-drink/articles/tried-burger-king-peanuts-menu-212452539.html",
+        "https://www.ocregister.com/2026/11/30/burger-king-and-peanuts-holiday-collaboration-welcomes-snoopy-the-gang/",
+        "https://sporked.com/article/burger-king-peanuts-pack-review/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8E7IB7BgryQNVSW1aXTgTsLRN48gfnACOsC3CwvOeHwoDwylN69eZ66MWvJo",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/tried-burger-king-peanuts-menu-212452539.html",
+          "title": "I Tried Burger King’s New Peanuts Menu—And It Deserves Its Own Holiday Special",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8E7IB7BgryQNVSW1aXTgTsLRN48gfnACOsC3CwvOeHwoDwylN69eZ66MWvJo"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/oklahoma-sooners-expected-name-jason-221800825.html",
-          "title": "Oklahoma Sooners expected to name Jason Witten offensive coordinator",
+          "url": "https://www.ocregister.com/2026/11/30/burger-king-and-peanuts-holiday-collaboration-welcomes-snoopy-the-gang/",
+          "title": "Burger King and ‘Peanuts’ holiday collaboration welcomes Snoopy & the gang",
+          "publisher": "Orange County Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxi7pFpLQPfth5stf7JZ-3UV47L3TJqpRWkzBfyKdDih0RymhpEKHmRqEGhxY"
+        },
+        {
+          "url": "https://sporked.com/article/burger-king-peanuts-pack-review/",
+          "title": "I Got an Early Preview of Burger King’s Peanut Pack – Here’s My Verdict",
+          "publisher": "Sporked",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVdAJmB30iN312YCyTzWjrBrp8HXtpoti3UVHzSCqA-xz4x27o4a18Hfzv79U"
+        }
+      ]
+    },
+    {
+      "query": "prison",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T23:10:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/national-security/2026/11/30/alabama-settles-with-doj-over-allegations-widespread-prison-abuse/",
+        "https://whnt.com/news/alabama-news/us-department-of-justice-reaches-settlement-with-alabama-department-of-corrections/",
+        "https://www.al.com/news/2026/11/long-awaited-showdown-over-alabamas-cruel-prisons-set-to-kick-off-in-federal-court.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh5hu_lOhUq8b2Uyqnoz9rvm1c4fpgUEbHxTQJXkUQHbTqq0lSwm7jxRmY3L0",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/national-security/2026/11/30/alabama-settles-with-doj-over-allegations-widespread-prison-abuse/",
+          "title": "Alabama settles with DOJ over allegations of widespread prison abuse",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh5hu_lOhUq8b2Uyqnoz9rvm1c4fpgUEbHxTQJXkUQHbTqq0lSwm7jxRmY3L0"
+        },
+        {
+          "url": "https://whnt.com/news/alabama-news/us-department-of-justice-reaches-settlement-with-alabama-department-of-corrections/",
+          "title": "U.S. Department of Justice reaches settlement with Alabama over prison conditions lawsuit",
+          "publisher": "WHNT.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1kTqfZ9YLtZe_jQMz8dxOphVlOA1b37trqJC5abRhh9UGZjuTw7fgit9LiyA"
+        },
+        {
+          "url": "https://www.al.com/news/2026/11/long-awaited-showdown-over-alabamas-cruel-prisons-set-to-kick-off-in-federal-court.html",
+          "title": "DOJ reaches settlement with Alabama as historic prison trial set to begin",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmm3FwJu8PGcVPbTl8ZiJZGd-PYgA5YZ-N2VatQ_sW-rKJ8tZ04owJiNSl5HM"
+        }
+      ]
+    },
+    {
+      "query": "airline",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T23:10:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/travel/budget-airline-unleashes-399-all-you-can-fly-pass-one-big-catch",
+        "https://www.thetravel.com/frontier-airlines-gowild-annual-pass-2027-black-friday-cyber-week-deal-launch/",
+        "https://www.newsbreak.com/hot-99-1-520587/5033886084314-frontier-s-2027-all-you-can-fly-pass-available-for-central-new-york-flyers"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFFI4lHdB-G6eqNkxeg_MVmSoJwmnprp2ZR-xtbLJ0BGVLEk2dtKoB8QPZSAA",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/travel/budget-airline-unleashes-399-all-you-can-fly-pass-one-big-catch",
+          "title": "Budget airline unleashes $399 ‘all-you-can-fly’ pass with one big catch",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFFI4lHdB-G6eqNkxeg_MVmSoJwmnprp2ZR-xtbLJ0BGVLEk2dtKoB8QPZSAA"
+        },
+        {
+          "url": "https://www.thetravel.com/frontier-airlines-gowild-annual-pass-2027-black-friday-cyber-week-deal-launch/",
+          "title": "Frontier Airlines Begins Black Friday With Head-Turning Deals On Its All-You-Can-Fly GoWild Pass",
+          "publisher": "TheTravel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR7APFww2GBySlVxS05z5Z8xHas1F_E6fMwQfmivBIGyIdlDdbSAL8a0rEQKg"
+        },
+        {
+          "url": "https://www.newsbreak.com/hot-99-1-520587/5033886084314-frontier-s-2027-all-you-can-fly-pass-available-for-central-new-york-flyers",
+          "title": "Frontier's 2027 All You Can Fly Pass Available For Central New York Flyers",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqpjm3QqLqpkFZ1pPWY1TOHUHmbVvT_7leM5kdPLtEddUffyaPAqLichQpc7k"
+        }
+      ]
+    },
+    {
+      "query": "wizards vs hornets",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T23:00:00Z",
+      "related_news_urls": [
+        "https://www.bulletsforever.com/washington-wizards-preview/74453/washington-wizards-charlotte-hornets-nba-game-preview",
+        "https://sports.yahoo.com/betting/articles/hornets-vs-wizards-prediction-pick-143244152.html",
+        "https://www.si.com/nba/hornets/onsi/hornets-look-to-snap-seven-game-losing-streak-during-matchup-with-washington-"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPB_rW_VwJ2BvDuHCoNw-8N7ry9U-dV1zV0Cj60hfgVP_hCh_gMvaTbKBjpgo",
+      "image_credit": "Bullets Forever",
+      "news": [
+        {
+          "url": "https://www.bulletsforever.com/washington-wizards-preview/74453/washington-wizards-charlotte-hornets-nba-game-preview",
+          "title": "Wizards at Hornets preview: Washington kicks off the Adam Caporn Era on Monday",
+          "publisher": "Bullets Forever",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPB_rW_VwJ2BvDuHCoNw-8N7ry9U-dV1zV0Cj60hfgVP_hCh_gMvaTbKBjpgo"
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/articles/hornets-vs-wizards-prediction-pick-143244152.html",
+          "title": "Hornets vs Wizards Prediction, Pick, NBA Odds for Monday, November 30",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrtBIcIZMqURwaQNkRw4CaWWMnlzrmrdPEOTWYPfmDu_xdLVcVJg7DLilyiIU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2_Vxt4H_iuxkJMFGWIRUeMTyJWywTKP1nguQRC0LOv1iqKNBq2lX68wPa7fw"
         },
         {
-          "url": "https://bleacherreport.com/articles/25539749-cowboys-legend-jason-witten-named-oklahomas-full-time-oc-brent-venables-staff",
-          "title": "Cowboys Legend Jason Witten Named Oklahoma's Full-Time OC on Brent Venables' Staff",
-          "publisher": "Bleacher Report",
+          "url": "https://www.si.com/nba/hornets/onsi/hornets-look-to-snap-seven-game-losing-streak-during-matchup-with-washington-",
+          "title": "Hornets Look to Snap Seven Game Losing Streak During Matchup With Washington",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ4DOEtu6y8dUpUWo6zCha_b9BVWmFbZOViY4yfAo3zPOqRwkboZqnUk9Aav0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbO3od8gTkM65es16GpTSF17ouD5LPxG4siO5ITjyOUgohCCx4yI4YNAPb8Og"
         }
       ]
     },
     {
-      "query": "justin bieber",
+      "query": "nuggets vs pistons",
       "approx_searches": "2000+",
-      "published_at": "2026-11-30T22:20:00Z",
+      "published_at": "2026-11-30T23:00:00Z",
       "related_news_urls": [
-        "https://people.com/justin-and-hailey-bieber-cant-keep-hands-off-each-other-sweet-photos-her-30th-birthday-the-bahamas-12288555",
-        "https://www.instagram.com/p/DgWBoOtjGbG/",
-        "https://www.whowhatwear.com/fashion/celebrity-style/metallic-bikini-trend-2027-hailey-bieber-bella-hadid"
+        "https://www.detroitbadboys.com/detroit-pistons-game-day/51626/pistons-vs-nuggets-preview",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/jamal-murray-knee-downgraded-to-out-monday",
+        "https://www.cbssports.com/betting/news/nuggets-pistons-prediction-odds-game-time-2026-nba-picks-bets-monday-november-30/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR59xbN6oLLhjxTHOsWLtzuljauQWjLxwycENXHtXB6OceLjscC7ODj14TySkI",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGuW-UK1j0ADPJeZyQdjIiF1Q2JCAg0JeLFwzVIko3YS_5VTcmiK23e3mBTrs",
+      "image_credit": "Detroit Bad Boys",
       "news": [
         {
-          "url": "https://people.com/justin-and-hailey-bieber-cant-keep-hands-off-each-other-sweet-photos-her-30th-birthday-the-bahamas-12288555",
-          "title": "Justin and Hailey Bieber Can’t Keep Their Hands off Each Other in Sweet Vacation Photos",
-          "publisher": "People.com",
+          "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51626/pistons-vs-nuggets-preview",
+          "title": "Pistons vs. Nuggets preview: Bounce back chance for both teams",
+          "publisher": "Detroit Bad Boys",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR59xbN6oLLhjxTHOsWLtzuljauQWjLxwycENXHtXB6OceLjscC7ODj14TySkI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGuW-UK1j0ADPJeZyQdjIiF1Q2JCAg0JeLFwzVIko3YS_5VTcmiK23e3mBTrs"
         },
         {
-          "url": "https://www.instagram.com/p/DgWBoOtjGbG/",
-          "title": "#TSRBaeWatch: #JustinBieber on the gram showing his wifey some loveeee 💗! ✍🏾: #TSRStaffST",
-          "publisher": "Instagram",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/jamal-murray-knee-downgraded-to-out-monday",
+          "title": "Jamal Murray (knee) downgraded to out Monday",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl-4C9Mbjj75uRCUdtYVpbcbItEtjvK8HRC7yuLZONQsEqT7Flu5BOq2aO7EM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAL8MDGaWIvqM4PsND74vYNAqfrwWpS6L9kv44mDFnOQ0StkRHZBMSQORP0VA"
         },
         {
-          "url": "https://www.whowhatwear.com/fashion/celebrity-style/metallic-bikini-trend-2027-hailey-bieber-bella-hadid",
-          "title": "From Bella to Hailey: The It Girl Bikini Trend That's Set to Dominate in 2027",
-          "publisher": "Who What Wear",
+          "url": "https://www.cbssports.com/betting/news/nuggets-pistons-prediction-odds-game-time-2026-nba-picks-bets-monday-november-30/",
+          "title": "Nuggets vs. Pistons prediction, odds, time: 2026 NBA picks for Monday, Nov. 30 from proven model",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_MFDgRKdG9uWnha-wOqzn8oYFZVQfoKzmj3agkNQrb_C9tgnAcRTfqN-P7SI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhMTVbCaKQ-dU3gUlCIShDTl9ndg5z2GKivQSQTu8eAo77wzQivuAhPUaOlFI"
         }
       ]
     },
     {
-      "query": "cboe volatility index",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T22:20:00Z",
+      "query": "george clooney",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T23:00:00Z",
       "related_news_urls": [
-        "https://seekingalpha.com/article/4973200-vix-falls-but-the-options-market-isnt-buying-the-rebound",
-        "https://en.bloomingbit.io/feed/news/125536",
-        "https://tradersunion.com/news/market-voices/show/4456210-vix-seventh-largest-drop/"
+        "https://graziamagazine.com/us/articles/george-clooney-64-im-only-two-years-older-than-brad-pitt-but-i-look-much-older/",
+        "https://faroutmagazine.co.uk/george-clooney-could-not-get-an-audition-for-two-lines-in-a-movie/",
+        "https://suaragarut.id/en/george-clooney-hollywood-legacy"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTt5AC7tKN0dF3do9QbqecNJ8772RC42Bceic0IPJ7uIzidrU28MEO4QE0EnfQ",
-      "image_credit": "Seeking Alpha",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLLiVgMpWs5lZKlESwTqlcLIiwppCwUNUiaEAPFlw6l_R1vBJ9XupScm0tuT0",
+      "image_credit": "Grazia",
       "news": [
         {
-          "url": "https://seekingalpha.com/article/4973200-vix-falls-but-the-options-market-isnt-buying-the-rebound",
-          "title": "VIX Falls, But The Options Market Isn't Buying The Rebound",
-          "publisher": "Seeking Alpha",
+          "url": "https://graziamagazine.com/us/articles/george-clooney-64-im-only-two-years-older-than-brad-pitt-but-i-look-much-older/",
+          "title": "George Clooney, 64: “I’m Only Two Years Older Than Brad Pitt, but I Look Much Older”",
+          "publisher": "Grazia",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTt5AC7tKN0dF3do9QbqecNJ8772RC42Bceic0IPJ7uIzidrU28MEO4QE0EnfQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLLiVgMpWs5lZKlESwTqlcLIiwppCwUNUiaEAPFlw6l_R1vBJ9XupScm0tuT0"
         },
         {
-          "url": "https://en.bloomingbit.io/feed/news/125536",
-          "title": "CBOE Volatility Index Falls to Lowest Level in a Week",
-          "publisher": "bloomingbit",
+          "url": "https://faroutmagazine.co.uk/george-clooney-could-not-get-an-audition-for-two-lines-in-a-movie/",
+          "title": "In 1994, George Clooney was making $40,000 a week and still “could not get an audition for two lines in a movie”",
+          "publisher": "Far Out Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNIZ7XPR-NoeQS4DDBsfhqR2QxoW6Pxc6_oJnez-eqgrSvuxmsviYETMgof7Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScA2-__2huyL0zQ5GxiCjupYJnndfkQaQM8U9y6cu8rDRp4DKRWfUQRZig1Go"
         },
         {
-          "url": "https://tradersunion.com/news/market-voices/show/4456210-vix-seventh-largest-drop/",
-          "title": "Charlie Bilello: VIX posts seventh largest weekly decline with 34% drop",
-          "publisher": "Traders Union",
+          "url": "https://suaragarut.id/en/george-clooney-hollywood-legacy",
+          "title": "George Clooney Reflects on Aging Career and Hollywood Legacy",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREHNaGMjAyGSFpLwvJDOe7BChkpb1v3dtTB9xSf7UKm9I5tiC-WtORQFEKRGc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXRriHYifJc9-URSultSoRNiz3T2fy4YX0_R0NGblTwhFwhbJFs1OvMqPq-R0"
+        }
+      ]
+    },
+    {
+      "query": "accident lawyer",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T23:00:00Z",
+      "related_news_urls": [
+        "https://ritzherald.com/car-accident-lawyers-in-denver-co-3-local-firms-to-know/",
+        "https://www.kitsapsun.com/press-release/story/831530/phillips-law-group-arizonas-most-highly-reviewed-rated-awarded-personal-injury-law-firm/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBQrP8xTcsiwfJf9rM5ocbeVFp4_20bOJ1SxwvVgZmM4H8VTIrMaQdbuz51KY",
+      "image_credit": "The Ritz Herald",
+      "news": [
+        {
+          "url": "https://ritzherald.com/car-accident-lawyers-in-denver-co-3-local-firms-to-know/",
+          "title": "Car Accident Lawyers in Denver, CO: 3 Local Firms to Know",
+          "publisher": "The Ritz Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBQrP8xTcsiwfJf9rM5ocbeVFp4_20bOJ1SxwvVgZmM4H8VTIrMaQdbuz51KY"
+        },
+        {
+          "url": "https://www.kitsapsun.com/press-release/story/831530/phillips-law-group-arizonas-most-highly-reviewed-rated-awarded-personal-injury-law-firm/",
+          "title": "Phillips Law Group: Arizona’s Most Highly Reviewed, Rated & Awarded Personal Injury Law Firm",
+          "publisher": "Kitsap Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJ1Oy-HRX1GqjIH7hC3xyewaTLRfWdZ55n6TcdQkjdDEYCHgrI1xZqkc81VBE"
+        }
+      ]
+    },
+    {
+      "query": "equifax settlement",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T23:00:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/money/2026/11/28/equifax-settlement-deadline-claim-payment/92829310007/",
+        "https://www.fox13news.com/news/deadline-nears-claim-payment-from-equifaxs-100m-credit-score-settlement",
+        "https://www.wfaa.com/article/news/nation-world/equifax-settlement-one-month-left/507-5653d73c-b5ca-43c0-8899-4cfdcc03c0f6"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNzsrVMZgQbdAXdZs_KS-pFxMFk6_meEJFGX0E0OfEHrx2trkZ_tj1d8XkPT0",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/money/2026/11/28/equifax-settlement-deadline-claim-payment/92829310007/",
+          "title": "Equifax settlement: How to claim up to $280",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNzsrVMZgQbdAXdZs_KS-pFxMFk6_meEJFGX0E0OfEHrx2trkZ_tj1d8XkPT0"
+        },
+        {
+          "url": "https://www.fox13news.com/news/deadline-nears-claim-payment-from-equifaxs-100m-credit-score-settlement",
+          "title": "Deadline nears to claim payment from Equifax's $100M credit score settlement",
+          "publisher": "FOX 13 Tampa Bay",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0DQuNPZza50aybsmsrapybCWxr_IK-5E4KDQu7u9M3uXWVUC0k4sdL19sqqM"
+        },
+        {
+          "url": "https://www.wfaa.com/article/news/nation-world/equifax-settlement-one-month-left/507-5653d73c-b5ca-43c0-8899-4cfdcc03c0f6",
+          "title": "Weeks left for 4 million Equifax users to join $100 million settlement",
+          "publisher": "WFAA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh_0bj14UCHCUe7mozFICeSTYJa4q3q1coo-iZhDpzlsDCIpTEMRrb9NXzAsA"
         }
       ]
     }
