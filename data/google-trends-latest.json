@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T07:33:59.415712Z",
+  "checked_at": "2026-11-30T08:01:21.368490Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "allison saul boulder city",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T07:40:00Z",
+      "related_news_urls": [
+        "https://news3lv.com/news/local/missing-woman-found-dead-in-az-after-officer-involved-shooting-in-boulder-city",
+        "https://www.8newsnow.com/crime/missing-boulder-city-woman-found-dead-family-identifies-suspect-as-ex-boyfriend/",
+        "https://www.12news.com/article/news/crime/missing-nevada-woman-found-dead-in-arizona/75-fac91238-2997-4a6f-9f9b-b12a29ae830c"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn9dwSC2zaGmA6r0GvJqC32hgribPwIH8OQMqd43MkkkaMw9PNI--X0S2g4QI",
+      "image_credit": "KSNV",
+      "news": [
+        {
+          "url": "https://news3lv.com/news/local/missing-woman-found-dead-in-az-after-officer-involved-shooting-in-boulder-city",
+          "title": "Missing woman found dead in AZ after officer-involved shooting in Boulder City",
+          "publisher": "KSNV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn9dwSC2zaGmA6r0GvJqC32hgribPwIH8OQMqd43MkkkaMw9PNI--X0S2g4QI"
+        },
+        {
+          "url": "https://www.8newsnow.com/crime/missing-boulder-city-woman-found-dead-family-identifies-suspect-as-ex-boyfriend/",
+          "title": "Missing Boulder City woman found dead, family identifies suspect as ‘ex-boyfriend’",
+          "publisher": "KLAS 8 News Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5bVhnNQvXE7THtn17wfB_FoxuOSofnxOcypasSI7pl4RW2Ae9D13ikvDokT0"
+        },
+        {
+          "url": "https://www.12news.com/article/news/crime/missing-nevada-woman-found-dead-in-arizona/75-fac91238-2997-4a6f-9f9b-b12a29ae830c",
+          "title": "Missing Nevada woman found dead in Arizona",
+          "publisher": "12News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLaGyxwzBHnqbpL0Ws04VfcwRtivNkO2FLKDZGfnpklH3ODlhHydBU476tDF8"
+        }
+      ]
+    },
     {
       "query": "boss",
       "approx_searches": "100+",
@@ -13,7 +48,7 @@
       "related_news_urls": [
         "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-khan-says-you-should-leave-the-show-with-dignity/articleshow/136273056.cms",
         "https://www.ndtv.com/entertainment/bigg-boss-20-salman-khan-accuses-scout-op-of-damaging-love-gills-reputation-12391840",
-        "https://www.mid-day.com/text-shots/navi-mumbai-comic-con-2026-here-are-some-of-the-major-highlights-from-the-first-edition-23661978"
+        "https://www.ndtvprofit.com/entertainment/main-kisi-ko-maaf-nahi-karungi-love-gills-final-words-after-bigg-boss-20-eviction-scout-op-breaks-down-watch-12395336"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHJBJCIklFi5hAIU0RuW4zAoHyv8IV-0Bxk7ubo5jdOQu8AwM38sbSa8YfgDU",
       "image_credit": "The Times of India",
@@ -33,11 +68,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWCYQBQUWB29mkgo8Eo_u1NkqoXqNvYTMKdeM_aR6OgZEj78QztDcWjKJ7UM"
         },
         {
-          "url": "https://www.mid-day.com/text-shots/navi-mumbai-comic-con-2026-here-are-some-of-the-major-highlights-from-the-first-edition-23661978",
-          "title": "Navi Mumbai Comic Con 2026: Here are some of the major highlights from the first edition",
-          "publisher": "Mid-Day",
+          "url": "https://www.ndtvprofit.com/entertainment/main-kisi-ko-maaf-nahi-karungi-love-gills-final-words-after-bigg-boss-20-eviction-scout-op-breaks-down-watch-12395336",
+          "title": "'Main Kisi Ko Maaf Nahi Karungi': Love Gill's Final Words After Bigg Boss 20 Eviction, Scout OP Breaks Down | Watch",
+          "publisher": "NDTV Profit",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJRcNAEBG7ZLHDfDeA-2vlz_T4H7eOEjgQq-KrAJ7rNmWoSuovmeyUWOLiVo0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEiFgHcCVGVAwugrAVWFRqKVifFLTV6-BpwGE-nss5bK3iXKYg9uyb7vESNOg"
         }
       ]
     },
@@ -152,8 +187,8 @@
       "published_at": "2026-11-30T05:40:00Z",
       "related_news_urls": [
         "https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/",
-        "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
-        "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces"
+        "https://www.forbes.com/sites/siladityaray/2026/11/30/trump-says-its-possible-iran-used-musks-starlink-during-war-after-spacexs-denial/",
+        "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfAcDXi3W8A4tvAUCyeyXZ7Ti-Zka71XDKvbmCBD15-LAjF7No_mzwrBX0Vpk",
       "image_credit": "CBS News",
@@ -166,18 +201,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfAcDXi3W8A4tvAUCyeyXZ7Ti-Zka71XDKvbmCBD15-LAjF7No_mzwrBX0Vpk"
         },
         {
+          "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/trump-says-its-possible-iran-used-musks-starlink-during-war-after-spacexs-denial/",
+          "title": "Trump Says ‘It’s Possible’ Iran Used Musk’s Starlink During War—After SpaceX’s Denial",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeu-K24HuFdcY-maLngG6zQkluufAhjBJoEzpmG28iPfyxsgKX5SJxyJqvSk8"
+        },
+        {
           "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/",
           "title": "Iran used Elon Musk’s Starlink to help wage attacks against U.S.",
           "publisher": "The Washington Post",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlXrkuBxZ_6kwwGfdSRFN5zzdLc4ZEtgJBL3H3R4cSbcgMREZir2y5s3tZo5w"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces",
-          "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAg3pjZS8L9FKH2P_Pl84fY7p-0xLwioxGC2djwe5ueSuPDAUYjHRlMS2xP04"
         }
       ]
     },
@@ -186,19 +221,19 @@
       "approx_searches": "2000+",
       "published_at": "2026-11-30T05:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/mlb/story/_/id/50642323/san-francisco-giants-kenley-jansen-reach-1-year-deal",
+        "https://www.mlb.com/news/kenley-jansen-giants-contract",
         "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
         "https://sports.yahoo.com/mlb/articles/kenley-jansen-returns-national-league-053815676.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt_tRSL03OL_A6dC5KX3kodEgQ23YTyPWjWAyMCYKcs5FGZPQ8EbomzJCcFiE",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS9TNArb5O4btmjdEBafIBLPBtQjoRu7Dg6Un8EPFviQO-HuQnDNEKXwCNbho",
+      "image_credit": "MLB.com",
       "news": [
         {
-          "url": "https://www.espn.com/mlb/story/_/id/50642323/san-francisco-giants-kenley-jansen-reach-1-year-deal",
-          "title": "Sources: Giants, veteran closer Kenley Jansen reach 1-year, $9 million deal",
-          "publisher": "ESPN",
+          "url": "https://www.mlb.com/news/kenley-jansen-giants-contract",
+          "title": "Giants adding closer Jansen on free-agent deal (source)",
+          "publisher": "MLB.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSt_tRSL03OL_A6dC5KX3kodEgQ23YTyPWjWAyMCYKcs5FGZPQ8EbomzJCcFiE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS9TNArb5O4btmjdEBafIBLPBtQjoRu7Dg6Un8EPFviQO-HuQnDNEKXwCNbho"
         },
         {
           "url": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
@@ -218,7 +253,7 @@
     },
     {
       "query": "russia news",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T05:30:00Z",
       "related_news_urls": [
         "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port",
@@ -292,8 +327,8 @@
       "published_at": "2026-11-30T05:20:00Z",
       "related_news_urls": [
         "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-        "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
-        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/"
+        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
+        "https://abc7.com/videoClip/20098149/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
       "image_credit": "NBC Los Angeles",
@@ -306,53 +341,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w"
         },
         {
-          "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
-          "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9vfEI8ZZ5yT1yCwn4f5h4dNf03-hdS6vHYnlhlZWsfSqTP8IGnXDp9sa-1c4"
-        },
-        {
           "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
           "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
           "publisher": "KTLA",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg"
-        }
-      ]
-    },
-    {
-      "query": "pokemon 30th anniversary",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T05:10:00Z",
-      "related_news_urls": [
-        "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/",
-        "https://screenrant.com/pokemon-day-night-espeon-umbreon-new-designs-bundle/",
-        "https://www.wargamer.com/pokemon-trading-card-game/gold-pikachus-30th-celebration-china"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww",
-      "image_credit": "Comic Book Resources",
-      "news": [
-        {
-          "url": "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/",
-          "title": "Pokémon Celebrates 30th Anniversary With 11 New Retro-Inspired Releases",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww"
         },
         {
-          "url": "https://screenrant.com/pokemon-day-night-espeon-umbreon-new-designs-bundle/",
-          "title": "Pokémon Day & Night Officially Unveils New Eeveelution Designs",
-          "publisher": "ScreenRant",
+          "url": "https://abc7.com/videoClip/20098149/",
+          "title": "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot",
+          "publisher": "ABC7 Los Angeles",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJMSZCr7sqyTdPfGd0X0vWl3Y07KRsGRjlI4lBTkZd1JJl994cTh9HXF7i7ds"
-        },
-        {
-          "url": "https://www.wargamer.com/pokemon-trading-card-game/gold-pikachus-30th-celebration-china",
-          "title": "Pokémon China made 30 solid gold Pikachu cards, and I bet they still cost less than Pikachu Illustrator",
-          "publisher": "Wargamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZNzzQ6nCFCuC7eZgx3TW_NHk3tZeGbLqGCT_3I4gAWmNRgULki77TkFu0Ovc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUOb93GVpXjsrtnFoSeP3G6XeMSQnm1c_S1cp9J_oRlY6z85za1BT1bd_9MkA"
         }
       ]
     }
