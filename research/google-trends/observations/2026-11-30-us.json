@@ -3,19 +3,299 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T19:31:12.429642Z",
+  "checked_at": "2026-11-30T20:01:21.488189Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cagliari vs milan",
+      "query": "benfica vs famalicão",
       "approx_searches": "500+",
+      "published_at": "2026-11-30T19:40:00Z",
+      "related_news_urls": [
+        "https://www.abola.pt/futebol/jogo/benfica-famalicao-11216356/liveblog",
+        "https://www.fpf.pt/pt/News/Todas-as-not%C3%ADcias/Not%C3%ADcia/news/58976",
+        "https://maisfutebol.iol.pt/jogo/aominuto/benfica/famalicao/13838236"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7yiIh3VNcOZeqmlkogl9cpJhWIGuli5fvfn72z7c7eTdA7u-yN7a713XUI-8",
+      "image_credit": "A Bola",
+      "news": [
+        {
+          "url": "https://www.abola.pt/futebol/jogo/benfica-famalicao-11216356/liveblog",
+          "title": "Benfica-Famalicão: siga aqui o jogo na Luz",
+          "publisher": "A Bola",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7yiIh3VNcOZeqmlkogl9cpJhWIGuli5fvfn72z7c7eTdA7u-yN7a713XUI-8"
+        },
+        {
+          "url": "https://www.fpf.pt/pt/News/Todas-as-not%C3%ADcias/Not%C3%ADcia/news/58976",
+          "title": "SL Benfica-FC Famalicão (1-1, a decorrer)",
+          "publisher": "FPF",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzBrfscXdGWChux1sLSc0X503ms0zGQn7W218ZNwNgyaHmArAOrfetLw8mX0s"
+        },
+        {
+          "url": "https://maisfutebol.iol.pt/jogo/aominuto/benfica/famalicao/13838236",
+          "title": "Benfica X Famalicão - AO MINUTO",
+          "publisher": "Maisfutebol",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPI6PL0IZQD-AZtmAuycalu-UE4vXim7Z3qYPDawTBjAdG2_ZErxAtufo2T0Y"
+        }
+      ]
+    },
+    {
+      "query": "dameon pierce",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T19:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/bears-sign-ex-eagles-texans-193743856.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/bears-expected-to-add-dameon-pierce",
+        "https://www.chicitysports.com/chicago-bears-add-running-back-for-playoff-push/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhUwXFxb_lsHUHGl-0UrCjm640iLDXlJ-Q-mY6NN5jayIIb1n2hjj5jnjZTt4",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/bears-sign-ex-eagles-texans-193743856.html",
+          "title": "Bears to sign ex-Eagles, Texans RB with 1,780 career rushing yards",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhUwXFxb_lsHUHGl-0UrCjm640iLDXlJ-Q-mY6NN5jayIIb1n2hjj5jnjZTt4"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/bears-expected-to-add-dameon-pierce",
+          "title": "Bears expected to add Dameon Pierce",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_KFmWWpS0No7UreATQN4p_5oU601bX4pC84o8cEIB2y9kJ4nDLou11XV-lwE"
+        },
+        {
+          "url": "https://www.chicitysports.com/chicago-bears-add-running-back-for-playoff-push/",
+          "title": "Chicago Bears add running back for playoff push",
+          "publisher": "ChiCitySports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRN1uCvc2BWuzPIkSsoYngoSpxEJfoFp8JNoW_pr3Q6WkCRYvJdRgAmvRA_rkI"
+        }
+      ]
+    },
+    {
+      "query": "hero world challenge",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T19:40:00Z",
+      "related_news_urls": [
+        "https://www.pgatour.com/article/news/the-first-look/2026/11/30/hero-world-challenge-storylines-preview-albany-tiger-woods-scottie-scheffler-field-tee-times-how-to-watch",
+        "https://www.skysports.com/golf/news/13617251/tiger-woods-ready-for-comeback-as-scottie-scheffler-rory-mcilroy-bryson-dechambeau-add-to-huge-week-of-golf",
+        "https://sports.yahoo.com/golf/articles/pga-tour-getting-everyone-excited-161130803.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSROyL-tPqcDwg8LNGA-1aI-SIFq_GJD--ETQLV3F97KKrw4fZpJ6XDGR3fIEQ",
+      "image_credit": "PGA Tour",
+      "news": [
+        {
+          "url": "https://www.pgatour.com/article/news/the-first-look/2026/11/30/hero-world-challenge-storylines-preview-albany-tiger-woods-scottie-scheffler-field-tee-times-how-to-watch",
+          "title": "The First Look: Tiger Woods' return to golf takes center stage at Hero World Challenge",
+          "publisher": "PGA Tour",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSROyL-tPqcDwg8LNGA-1aI-SIFq_GJD--ETQLV3F97KKrw4fZpJ6XDGR3fIEQ"
+        },
+        {
+          "url": "https://www.skysports.com/golf/news/13617251/tiger-woods-ready-for-comeback-as-scottie-scheffler-rory-mcilroy-bryson-dechambeau-add-to-huge-week-of-golf",
+          "title": "Tiger Woods ready for comeback as Scottie Scheffler, Rory McIlroy, Bryson DeChambeau add to huge week of golf",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQj92BSe8BJqrkid_V6TkbdoMvShI4DYiLQOdVQSBgsTxHe2wqPwBNNF5MiYY"
+        },
+        {
+          "url": "https://sports.yahoo.com/golf/articles/pga-tour-getting-everyone-excited-161130803.html",
+          "title": "The PGA Tour Is Getting Everyone Excited For Tiger Woods' Return This Week",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSogUMj8kKHF4dS6iVK839LmKqQLxHW7FoNdeoNKBfU2mCOX30yGQ8goC4YfGA"
+        }
+      ]
+    },
+    {
+      "query": "carolyn bessette kennedy",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T19:30:00Z",
+      "related_news_urls": [
+        "https://graziamagazine.com/us/articles/hailey-bieber-carolyn-bessette-kennedy-narciso-rodriguez-dress/",
+        "https://people.com/calvin-klein-model-michael-bergin-on-love-story-carolyn-bessette-support-how-he-almost-blew-underwear-gig-exclusive-12250586",
+        "https://parade.com/news/carolyn-bessette-kennedys-ex-reveals-she-quietly-helped-save-his-calvin-klein-modeling-career"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlDvpPshIibc9teW8rDABPUla7s9EgrNTAOQipS0xxOiu5kOR93FeCeNKXRSg",
+      "image_credit": "Grazia",
+      "news": [
+        {
+          "url": "https://graziamagazine.com/us/articles/hailey-bieber-carolyn-bessette-kennedy-narciso-rodriguez-dress/",
+          "title": "30 Years After Carolyn Bessette-Kennedy’s Wedding to JFK Jr., Hailey Bieber Steps Out in Her Iconic Rehearsal Dinner Dress",
+          "publisher": "Grazia",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlDvpPshIibc9teW8rDABPUla7s9EgrNTAOQipS0xxOiu5kOR93FeCeNKXRSg"
+        },
+        {
+          "url": "https://people.com/calvin-klein-model-michael-bergin-on-love-story-carolyn-bessette-support-how-he-almost-blew-underwear-gig-exclusive-12250586",
+          "title": "Model Michael Bergin on ‘Love Story,’ Carolyn Bessette’s Support and His Calvin Klein Era (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXQbocgDDRMjsNFhIySFukmSoA65IjQSYxYMs-L_IhIa9khjttwBFk9YZAW4U"
+        },
+        {
+          "url": "https://parade.com/news/carolyn-bessette-kennedys-ex-reveals-she-quietly-helped-save-his-calvin-klein-modeling-career",
+          "title": "Carolyn Bessette-Kennedy’s Ex Reveals She Quietly Helped Save His Calvin Klein Modeling Career",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq60jVNVWo5XSKxg9DNzX-ckP77KI1WMKHsnYvvpQGfOzezGnbi7I9N40ojtQ"
+        }
+      ]
+    },
+    {
+      "query": "rcd espanyol - getafe",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T19:20:00Z",
+      "related_news_urls": [
+        "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261130/1004257049/volver-disfrutar-rcde-stadium.html",
+        "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-getafe-en-laliga-ea-sports-f202611-n/",
+        "https://www.superdeporte.es/futbol/2026/11/30/ciclo-bordalas-vive-momento-delicado-getafe-valencia-cf-137016416.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp580i-S1qyllczh5ESAeYo3uROsDmXBkqnP_mYkFI6blVlE5gYbSZi-fhCW4",
+      "image_credit": "Mundo Deportivo",
+      "news": [
+        {
+          "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261130/1004257049/volver-disfrutar-rcde-stadium.html",
+          "title": "Volver a disfrutar en el RCDE Stadium",
+          "publisher": "Mundo Deportivo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp580i-S1qyllczh5ESAeYo3uROsDmXBkqnP_mYkFI6blVlE5gYbSZi-fhCW4"
+        },
+        {
+          "url": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-getafe-en-laliga-ea-sports-f202611-n/",
+          "title": "Alineación posible del Espanyol ante el Getafe en LaLiga EA Sports",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyBj8sdjJ4HcwQ_jCgAimtIWFCVYhBSbZcG8cl4QRrY3p8oc7j-dKl57JN6bE"
+        },
+        {
+          "url": "https://www.superdeporte.es/futbol/2026/11/30/ciclo-bordalas-vive-momento-delicado-getafe-valencia-cf-137016416.html",
+          "title": "¿Dimitir? Bordalás vive su momento más delicado desde que abandonó el Valencia CF",
+          "publisher": "Superdeporte",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlKtShnQs30Ab_C_njt9j0QZN7F5Gjb5g32yLDqg6EuGBYwWrS2abdlwFPyn0"
+        }
+      ]
+    },
+    {
+      "query": "cagliari - milan",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T19:20:00Z",
+      "related_news_urls": [
+        "https://video.gazzetta.it/calcio/video-cagliari-milan-probabili-formazioni-moreira-a-sinistra-e-hutchinson-a-destra/eb9d2fe0-0c82-4784-8a18-71720ebadxlk",
+        "https://sport.sky.it/calcio/serie-a/2026/11/30/cagliari-milan-dove-vedere-tv-streaming",
+        "https://www.tufutbolero.com/it/notizie/yerry-mina-out-in-cagliari-milan-lasciato-fuori-per-86cdc2"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY-E5thpUMsQZcOzr9WX0RlZ1lLFOP_k4jJZz6ZbK2Yz7RwjyQ9ZtL1IgBqcQ",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://video.gazzetta.it/calcio/video-cagliari-milan-probabili-formazioni-moreira-a-sinistra-e-hutchinson-a-destra/eb9d2fe0-0c82-4784-8a18-71720ebadxlk",
+          "title": "Milan, Moreira cambia fascia? Le mosse di Amorim il Cagliari",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY-E5thpUMsQZcOzr9WX0RlZ1lLFOP_k4jJZz6ZbK2Yz7RwjyQ9ZtL1IgBqcQ"
+        },
+        {
+          "url": "https://sport.sky.it/calcio/serie-a/2026/11/30/cagliari-milan-dove-vedere-tv-streaming",
+          "title": "Dove vedere Cagliari-Milan in tv",
+          "publisher": "Sky Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZe-cd2xUPNLaMJHn00mUDE7X9RuKXCqaQFFU4wdYIr2As5E8papLgdRFj__I"
+        },
+        {
+          "url": "https://www.tufutbolero.com/it/notizie/yerry-mina-out-in-cagliari-milan-lasciato-fuori-per-86cdc2",
+          "title": "Yerry Mina out in Cagliari-Milan: lasciato fuori per precauzione",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeTWC8l72APJzkRkOFd_phJSFApFIxpRoz77VlBUYR4LzpEsi6z2FSi7wc0KU"
+        }
+      ]
+    },
+    {
+      "query": "espanyol vs getafe",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T19:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cm930ke47vy7t",
+        "https://www.besoccer.com/new/europes-worst-away-side-1444661",
+        "https://www.rcdespanyol.com/en/new/sarabia-were-focusing-on-whats-within-our-control/21107"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cm930ke47vy7t",
+          "title": "Espanyol vs Getafe: Spanish La Liga stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://www.besoccer.com/new/europes-worst-away-side-1444661",
+          "title": "Europe's worst away side",
+          "publisher": "BeSoccer Livescore",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTxoeSDRPX41Jf1r5VaKlpVz2Eur8ZV2rikX1rwCX24DktyhQQ7ao1GZlGEAM"
+        },
+        {
+          "url": "https://www.rcdespanyol.com/en/new/sarabia-were-focusing-on-whats-within-our-control/21107",
+          "title": "Sarabia: \"We're focusing on what's within our control\"",
+          "publisher": "RCD Espanyol",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRrEpRV27d1DIEWDToJBkx9FsbM3-fL0UD70LCclUdqzWgR1HpEZvPS1izH4A"
+        }
+      ]
+    },
+    {
+      "query": "tax break",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T19:20:00Z",
+      "related_news_urls": [
+        "https://www.fastcompany.com/91648361/a-new-2000-tax-deduction-is-available-to-millions-of-americans-most-have-no-idea-it-exists",
+        "https://www.washingtonpost.com/business/2026/11/29/how-make-your-charitable-donations-go-further-this-holiday-season/",
+        "https://finance.yahoo.com/economy/policy/articles/check-charity-dec-31-cuts-130337240.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo-Cx118AFcaH05rFRdR_hwblShHP5ThORNpXTGkvJC_pPT2zJUEFdPzNklKQ",
+      "image_credit": "Fast Company",
+      "news": [
+        {
+          "url": "https://www.fastcompany.com/91648361/a-new-2000-tax-deduction-is-available-to-millions-of-americans-most-have-no-idea-it-exists",
+          "title": "A new $2,000 tax deduction is available to millions of Americans. Most have no idea it exists",
+          "publisher": "Fast Company",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo-Cx118AFcaH05rFRdR_hwblShHP5ThORNpXTGkvJC_pPT2zJUEFdPzNklKQ"
+        },
+        {
+          "url": "https://www.washingtonpost.com/business/2026/11/29/how-make-your-charitable-donations-go-further-this-holiday-season/",
+          "title": "How to give smarter this holiday season",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-EyOvRJ5xepzNdBDAio-R-7bpbIPHmiJQJBlkGgh5O1B9JbXIW6JgO712swU"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/check-charity-dec-31-cuts-130337240.html",
+          "title": "A Check to Charity by Dec. 31 Cuts a Retired Couple’s Tax Bill Even if They Take the Standard Deduction. The New $2,000 Write-Off Starts on 2026 Returns",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH0SU29-LzvkR4loTKhPU7Vzj9JGOmRYNW80CDLKNDO3pURHxs3b0WxHqeBaI"
+        }
+      ]
+    },
+    {
+      "query": "cagliari vs milan",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T19:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cx1l0j619815t",
-        "https://sports.yahoo.com/soccer/articles/cagliari-vs-ac-milan-official-182700873.html",
-        "https://sempremilan.com/why-amorim-rely-moreira-cagliari"
+        "https://twaslnews1.twaslnews.com/8565751/",
+        "https://www.beinsports.com/en-us/soccer/serie-a/articles/cagliari-boss-pisacane-accuses-amorim-of-mind-games-ahead-of-serie-a-clash-2026-11-29"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
       "image_credit": "BBC",
       "news": [
         {
@@ -23,336 +303,56 @@
           "title": "Cagliari vs AC Milan: Italian Serie A stats & head-to-head",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/cagliari-vs-ac-milan-official-182700873.html",
-          "title": "CAGLIARI vs. AC MILAN: THE OFFICIAL LINE-UPS",
-          "publisher": "Yahoo Sports",
+          "url": "https://twaslnews1.twaslnews.com/8565751/",
+          "title": "Cagliari Vs Milan: Milan need another win at Unipol Domus",
+          "publisher": "شبكة تواصل الإخبارية",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRfvy26dH3NsKP6ELMHtDeDL0edqU68usurZHAHh-nJTZiO7yVVUquU7usUXc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSK6X0xPj3YAURizR5j9xW3mB3S6fCZcJrqTJq2y9A8GkcGkzQ4W4NL7vGnmZE"
         },
         {
-          "url": "https://sempremilan.com/why-amorim-rely-moreira-cagliari",
-          "title": "GdS: Why Amorim will rely on Moreira to maintain ‘Champions League pace’ vs. Cagliari",
-          "publisher": "SempreMilan",
+          "url": "https://www.beinsports.com/en-us/soccer/serie-a/articles/cagliari-boss-pisacane-accuses-amorim-of-mind-games-ahead-of-serie-a-clash-2026-11-29",
+          "title": "Cagliari boss Pisacane accuses Amorim of 'mind games' ahead of Serie A clash",
+          "publisher": "beIN SPORTS",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJHpQ-UIKVDDk_89YZfoj-qxcDewiI702OO5DJq74NCn20CJ12ONVhpaGytZc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSR-xOyIaKQwlZmHlOcJkVeEW-Vpyeupnw-hh8tTl8dMaOebRMe15zZ8peLTvc"
         }
       ]
     },
     {
-      "query": "connor wong",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T18:50:00Z",
+      "query": "drew rasmussen",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T19:10:00Z",
       "related_news_urls": [
-        "https://www.mlb.com/news/pirates-insider-taking-a-closer-look-at-newest-additions-connor-wong-jp-sears",
-        "https://sports.yahoo.com/mlb/articles/pirates-sign-4-54-era-190845706.html",
-        "https://www.post-gazette.com/sports/pirates/pirates-sign-jp-sears-connor-wong-3RR6U3ANNJAEDK6KZQ5PJ7FWCY/"
+        "https://www.mlb.com/news/drew-rasmussen-rays-extension",
+        "https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html",
+        "https://www.cbssports.com/fantasy/baseball/news/rays-drew-rasmussen-signs-60-million-contract-extension/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3wQxEuidBQBrxrTZ9Ce4xfugCcrcNuxzEqAPTr9E9ssP6mAomPXFrthNjrEM",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQepORXXSTqA3YxRp449NonlR8FjhA5Tdgz9bYr9Yh-WZ7dzAZoze6688lTmMk",
       "image_credit": "MLB.com",
       "news": [
         {
-          "url": "https://www.mlb.com/news/pirates-insider-taking-a-closer-look-at-newest-additions-connor-wong-jp-sears",
-          "title": "Pirates Insider: Taking a closer look at newest additions Connor Wong, JP Sears",
+          "url": "https://www.mlb.com/news/drew-rasmussen-rays-extension",
+          "title": "Rays announce 3-year extension with ace Rasmussen",
           "publisher": "MLB.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3wQxEuidBQBrxrTZ9Ce4xfugCcrcNuxzEqAPTr9E9ssP6mAomPXFrthNjrEM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQepORXXSTqA3YxRp449NonlR8FjhA5Tdgz9bYr9Yh-WZ7dzAZoze6688lTmMk"
         },
         {
-          "url": "https://sports.yahoo.com/mlb/articles/pirates-sign-4-54-era-190845706.html",
-          "title": "Pirates sign 4.54 ERA starting pitcher who made MLB debut with Yankees",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html",
+          "title": "Rays, Drew Rasmussen Agree To Extension",
+          "publisher": "MLB Trade Rumors",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmULZ0Qk6fojMt8Y7aFzT4cqXieepVy789LGSrK9noBC7come9TUK3Z4TV6yE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKqMz7l_L9N4bwC8QiJQlbkr3S_1OtSt0yPhxvCBAjsAiUpYJAIYP2d1c6rkE"
         },
         {
-          "url": "https://www.post-gazette.com/sports/pirates/pirates-sign-jp-sears-connor-wong-3RR6U3ANNJAEDK6KZQ5PJ7FWCY/",
-          "title": "The Pirates make their first major league free agent signings, adding lefty JP Sears and catcher Connor Wong",
-          "publisher": "Pittsburgh Post-Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCgwgdwPlJvcl9eHoHVdAmaMv7XepM9f6dbZ9f9teG2ikJMUjJ--CmBKgWTI"
-        }
-      ]
-    },
-    {
-      "query": "jamar cain",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-30T18:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46",
-        "https://www.cbsnews.com/colorado/news/jamar-cain-dead-denver-broncos-defensive-line-coach/",
-        "https://www.denverpost.com/2026/11/30/broncos-jamar-cain-dead/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA13dZkB9_JhP70agu6VoEn-aW1GxhL2BKEtODr8HnN3-TbmbEXuUnE9XioM8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46",
-          "title": "Broncos defensive line coach Jamar Cain dies at 46",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA13dZkB9_JhP70agu6VoEn-aW1GxhL2BKEtODr8HnN3-TbmbEXuUnE9XioM8"
-        },
-        {
-          "url": "https://www.cbsnews.com/colorado/news/jamar-cain-dead-denver-broncos-defensive-line-coach/",
-          "title": "Jamar Cain, Denver Broncos defensive line coach, dies at 46",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTysVKjoF-XccIoJ7HYs18u-xsL2XEXstq1dLRAhcDEdpCe28uBhy-GUj7Avt4"
-        },
-        {
-          "url": "https://www.denverpost.com/2026/11/30/broncos-jamar-cain-dead/",
-          "title": "Broncos defensive line coach Jamar Cain dead at 46",
-          "publisher": "The Denver Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwD6GHjjRtSH1LY862GBCYVUYLXr7STRLIVlob3NZjsv51iGdRNVIWJx7Ti94"
-        }
-      ]
-    },
-    {
-      "query": "michael penix jr",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T18:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-have-given-no-thought-to-a-quarterback-change",
-        "https://www.nfl.com/news/falcons-face-critical-questions-at-quarterback-as-michael-penix-jr-s-slump-continues",
-        "https://www.cbssports.com/nfl/news/nfl-cover-32-falcons-michael-penix-plus-game-balls-biggest-gaffes-week-12/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA_GRi4kUCwaSIIcaZd5vncobsEQDsBx7i884LVRSCuj6bKB-kG4Ua7x8P3Lo",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-have-given-no-thought-to-a-quarterback-change",
-          "title": "Falcons have given no thought to a quarterback change",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA_GRi4kUCwaSIIcaZd5vncobsEQDsBx7i884LVRSCuj6bKB-kG4Ua7x8P3Lo"
-        },
-        {
-          "url": "https://www.nfl.com/news/falcons-face-critical-questions-at-quarterback-as-michael-penix-jr-s-slump-continues",
-          "title": "Falcons face critical questions at quarterback as Michael Penix Jr.'s slump continues",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Iv5XhvIrkFfdoFR8YBYiVNkja9DtJzGosEFIovPKKcAmGtygutio0yuE0CE"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-cover-32-falcons-michael-penix-plus-game-balls-biggest-gaffes-week-12/",
-          "title": "Cover 32: Add Falcons to 7 teams in QB market, plus game balls, biggest gaffes from Week 12",
+          "url": "https://www.cbssports.com/fantasy/baseball/news/rays-drew-rasmussen-signs-60-million-contract-extension/",
+          "title": "Rays' Drew Rasmussen: Signs $60 million contract extension",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIaIPUdX6zbFIyhbD6M6WEzaqRKNyOAR33whEbiLz1QpXfGFJ39UGiN83LuAM"
-        }
-      ]
-    },
-    {
-      "query": "new massachusetts license",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-30T18:30:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/11/30/metro/healey-new-drivers-license-design/",
-        "https://whdh.com/news/new-look-for-massachusetts-drivers-licenses-and-state-ids-released/",
-        "https://patch.com/massachusetts/across-ma/ma-unveils-new-state-drivers-licenses-id-card-designs-what-know"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpJC35oGc6Sp6pXBBz6OltQjzELUpnUr_D3Hfr7-M4xm8iYR3tH-qPagDWjtQ",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/11/30/metro/healey-new-drivers-license-design/",
-          "title": "Governor Healey rolls out new driver’s license and state ID designs",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpJC35oGc6Sp6pXBBz6OltQjzELUpnUr_D3Hfr7-M4xm8iYR3tH-qPagDWjtQ"
-        },
-        {
-          "url": "https://whdh.com/news/new-look-for-massachusetts-drivers-licenses-and-state-ids-released/",
-          "title": "New look for Massachusetts driver’s licenses and state IDs released",
-          "publisher": "WHDH",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwS_Hp-5XsRNhxjpQ3yVZCVF4Yb_YceJbdog74Kzq_ogi5ur2nekqtnnp3KXU"
-        },
-        {
-          "url": "https://patch.com/massachusetts/across-ma/ma-unveils-new-state-drivers-licenses-id-card-designs-what-know",
-          "title": "MA Unveils New State Driver's Licenses, ID Card Designs: What To Know",
-          "publisher": "Patch",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Cokyvgi45F2O56R8oSJbV_cn4QtuDxjZ0E6fiO9Gg5nt3irm3Brkhwme4uo"
-        }
-      ]
-    },
-    {
-      "query": "daniel jones falcons",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T18:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
-        "https://www.usatoday.com/story/sports/nfl/falcons/2026/11/30/daniel-jones-atlanta-falcons-quarterback/93014244007/",
-        "https://bleacherreport.com/articles/25539583-aaron-rodgers-updated-nfl-landing-spots-after-daniel-jones-signs-falcons-contract"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu-Km8y64QVE6Kcv0nJAxUGKkEbu01ajX0WLV65NOYftHfZl_3o_ZsEjQwmyM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
-          "title": "Former Colts QB Daniel Jones signing with Falcons, sources say",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu-Km8y64QVE6Kcv0nJAxUGKkEbu01ajX0WLV65NOYftHfZl_3o_ZsEjQwmyM"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/nfl/falcons/2026/11/30/daniel-jones-atlanta-falcons-quarterback/93014244007/",
-          "title": "Daniel Jones lands back in NFL, agrees to deal with Falcons",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5LNgkBJKXSaDpbS8XzjljAepmOnW8rrl8pBV_Robt8IuRsdCytbA4PYV9sfk"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25539583-aaron-rodgers-updated-nfl-landing-spots-after-daniel-jones-signs-falcons-contract",
-          "title": "Aaron Rodgers' Updated NFL Landing Spots After Daniel Jones Signs Falcons Contract",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs37e1daToVVzKToJU6FfnSyI1kcbawG5AvhmHYdDjIZ1c14eBZfSOF5EQcls"
-        }
-      ]
-    },
-    {
-      "query": "adam schefter",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T18:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/breaking-news/article/im-tired-of-your-bulls-report-details-what-happened-with-aaron-rodgers-and-mike-mccarthy-143521855.html",
-        "https://bleacherreport.com/articles/25539471-nfl-coach-says-itll-be-commonly-held-belief-aaron-rodgers-tried-do-it-right-way",
-        "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSI_X9Z0kjil70ET64j8SToBXEi4kZ99U4UtmbD4oKyIHimCsHVbjbiZom6azw",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/im-tired-of-your-bulls-report-details-what-happened-with-aaron-rodgers-and-mike-mccarthy-143521855.html",
-          "title": "'I'm tired of your bulls***': Report details what happened with Aaron Rodgers and Mike McCarthy",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSI_X9Z0kjil70ET64j8SToBXEi4kZ99U4UtmbD4oKyIHimCsHVbjbiZom6azw"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25539471-nfl-coach-says-itll-be-commonly-held-belief-aaron-rodgers-tried-do-it-right-way",
-          "title": "NFL Coach Says It'll Be 'A Commonly Held Belief' Aaron Rodgers 'Tried to Do it the Right Way'",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmEOfMSUQznR0znSpQJQSnlrT-PDOzCC_2FxCwH-Pq-DCI9xuPWm_ZW3j8924"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history",
-          "title": "Steelers' confidence in QB Mason Rudolph born from experience, history",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoszZC2rHkpWDUWofYdtdXKHEqO9SOITmYrQ5g2-BbCtPlFYGJhqTxognBtkE"
-        }
-      ]
-    },
-    {
-      "query": "grand theft auto online",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T18:20:00Z",
-      "related_news_urls": [
-        "https://taekim.substack.com/p/buy-take-two-stock-for-the-next-grand",
-        "https://mashable.com/entertainment/gta-6-online-when-coming-out-release-date",
-        "https://tech.yahoo.com/gaming/articles/gta-6-yet-unleash-biggest-181102138.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_7wffwqY-hygmblueQ9BHrrwR9Pg3Hvvz0PkHKCvAnTDY-_D-6s9ox2JWrtU",
-      "image_credit": "Key Context by Tae Kim",
-      "news": [
-        {
-          "url": "https://taekim.substack.com/p/buy-take-two-stock-for-the-next-grand",
-          "title": "Buy Take-Two Stock for the Next Grand Theft Auto Online",
-          "publisher": "Key Context by Tae Kim",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_7wffwqY-hygmblueQ9BHrrwR9Pg3Hvvz0PkHKCvAnTDY-_D-6s9ox2JWrtU"
-        },
-        {
-          "url": "https://mashable.com/entertainment/gta-6-online-when-coming-out-release-date",
-          "title": "'GTA 6' Online release update: What we know about when it comes out.",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUi4zq73BxfpkihC7AL7fKOz35lfuS-Zdy1P9Lfs-YyzCpSnXyupnxMJqRm3E"
-        },
-        {
-          "url": "https://tech.yahoo.com/gaming/articles/gta-6-yet-unleash-biggest-181102138.html",
-          "title": "GTA 6 Is Yet to Unleash Its Biggest Game-Changer, Hints Twitch CEO",
-          "publisher": "Yahoo Tech",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR97FjqQYsLzDnGbFcpQ4-MeBy_dTt-cC2GZeGSF3P23fEDM6ZNlLECLgO6xXQ"
-        }
-      ]
-    },
-    {
-      "query": "jason eck",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T18:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50323301/tcu-candidates-personnel-recruits",
-        "https://www.yahoo.com/news/articles/tcu-coaching-landman-deadly-wise-221017913.html",
-        "https://www.houstonchronicle.com/sports/college/article/sonny-dykes-fired-tcu-22544546.php"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2kXCxAfCZx1NfsCg6Y_Yu2cjwx8zrD-7oSSXsKd7Uaz9K8lIO0QhstZELj-s",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50323301/tcu-candidates-personnel-recruits",
-          "title": "Who are the candidates and what are the priorities after TCU fired Sonny Dykes?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2kXCxAfCZx1NfsCg6Y_Yu2cjwx8zrD-7oSSXsKd7Uaz9K8lIO0QhstZELj-s"
-        },
-        {
-          "url": "https://www.yahoo.com/news/articles/tcu-coaching-landman-deadly-wise-221017913.html",
-          "title": "TCU coaching, Landman & a deadly Wise County standoff. Today’s top stories",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa-OuSEdDEKo13j3XRAue6qSOXbMVocJc_tYH997UHhvWHOuNPBQTdUo0BoQo"
-        },
-        {
-          "url": "https://www.houstonchronicle.com/sports/college/article/sonny-dykes-fired-tcu-22544546.php",
-          "title": "TCU fires football coach Sonny Dykes with one game left in regular season",
-          "publisher": "Houston Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkAdERDrRiBJ3ccyfaFk9pT2_-bZMUeGAOZ3FqIJ5KcFOq55tiLdnKaOGEW38"
-        }
-      ]
-    },
-    {
-      "query": "ap top 25 basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T18:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/womens-college-basketball/story/_/id/50645562/texas-no-5-women-hoops-poll-south-carolina-no-1",
-        "https://www.nytimes.com/athletic/7824022/2026/11/30/womens-college-basketball-top-25-south-carolina-depth/",
-        "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-uconn-beats-duke-texas-top-five/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1qeP_FekRCGnzIcfh5JwtX80xr770hRECyqRtirmnsTMZhPlw0ReuGqDGR2M",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50645562/texas-no-5-women-hoops-poll-south-carolina-no-1",
-          "title": "Texas up to No. 5 in AP women's hoops poll; South Carolina still unanimous No. 1",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1qeP_FekRCGnzIcfh5JwtX80xr770hRECyqRtirmnsTMZhPlw0ReuGqDGR2M"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7824022/2026/11/30/womens-college-basketball-top-25-south-carolina-depth/",
-          "title": "Women’s college basketball top 25: South Carolina’s depth distances Gamecocks from the field",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx_-3ozuv6mtJPicSCgRe9Z9uMD4qyZXPDCP8-3GxOxG2e_vLz-L-dEZv04pM"
-        },
-        {
-          "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-uconn-beats-duke-texas-top-five/",
-          "title": "Women's college basketball rankings: UConn gets back on track with win over Duke, Texas enters top five",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhQCBneL6gd0VT9Il4YgeHutR2NLggySL0H_tmbaeXUcBZGYF6slW0TCLfjRA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0iNUZe3vMUHksUzV48_yojb9Rv3zaGY5kvvV1Q2bCQJ11VazacsLKdePbiPc"
         }
       ]
     }
