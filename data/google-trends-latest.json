@@ -3,27 +3,97 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T06:01:49.635739Z",
+  "checked_at": "2026-11-30T06:49:45.317148Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "iran news",
+      "query": "sunday post thanksgiving flight status",
       "approx_searches": "1000+",
+      "published_at": "2026-11-30T06:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/c6x29nl15n9po",
+        "https://www.newsweek.com/sean-duffy-reveals-whats-driving-thanksgiving-flight-delays-12775866",
+        "https://www.cnn.com/2026/11/27/us/video/us-thanksgiving-travel-disruptions-intldsk"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH7eT_6D44Q2YhWJO7A7n9bKYpMvLr8J2T8pcgKbotgaE_HGINteAM1tifuVk",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c6x29nl15n9po",
+          "title": "Flights delayed across US on one of busiest travel days of the year",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH7eT_6D44Q2YhWJO7A7n9bKYpMvLr8J2T8pcgKbotgaE_HGINteAM1tifuVk"
+        },
+        {
+          "url": "https://www.newsweek.com/sean-duffy-reveals-whats-driving-thanksgiving-flight-delays-12775866",
+          "title": "Sean Duffy Reveals What’s Driving Thanksgiving Flight Delays",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz6dKmeroVSAnvo-Kc_fcobq0n6tOAQRsJUUzMjGzmzlP2GlQClVIvO1RCPdQ"
+        },
+        {
+          "url": "https://www.cnn.com/2026/11/27/us/video/us-thanksgiving-travel-disruptions-intldsk",
+          "title": "Hundreds of flights delayed or cancelled as storms continue to batter US coasts",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTga9CgDBu-aktzzj1uErkjXB7WxCFJNX6H-MzVtLR_lzeh-oJuRRaCklTfa_s"
+        }
+      ]
+    },
+    {
+      "query": "paul walker",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T06:10:00Z",
+      "related_news_urls": [
+        "https://www.prestigeonline.com/hk/lifestyle/culture-plus-entertainment/how-to-find-paul-walkers-mitsubishi-eclipse-in-gta-vi/",
+        "https://www.imdb.com/news/ni66131436/?ref_=ttnw_art_perm",
+        "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-paul-walker-car"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0c_jP9bpY1lLr8jRAulwZ-vjsBKEYqM1ERMWu9zIYxp-twGQJXwgmnN3SWHk",
+      "image_credit": "Prestige Online - Singapore",
+      "news": [
+        {
+          "url": "https://www.prestigeonline.com/hk/lifestyle/culture-plus-entertainment/how-to-find-paul-walkers-mitsubishi-eclipse-in-gta-vi/",
+          "title": "How to find Paul Walker’s Mitsubishi Eclipse in GTA VI",
+          "publisher": "Prestige Online - Singapore",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0c_jP9bpY1lLr8jRAulwZ-vjsBKEYqM1ERMWu9zIYxp-twGQJXwgmnN3SWHk"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66131436/?ref_=ttnw_art_perm",
+          "title": "Where To Find Paul Walker's Car From Fast And Furious In GTA 6",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8a6RdEPtjdrXdx8Kj0C1D6fjIBKEDPWSuVXxUF0aR4kZI8tuU6oS7wqLv4WA"
+        },
+        {
+          "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-paul-walker-car",
+          "title": "How to Get Paul Walker's Green Mitsubishi Eclipse in GTA 6",
+          "publisher": "Mobalytics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTggwzKsh8kAAwTnfwbSzCSuYgxZthJucvKY-4-83aO6046ASnxyvIMZGk6OSU"
+        }
+      ]
+    },
+    {
+      "query": "iran news",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T05:40:00Z",
       "related_news_urls": [
         "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
         "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
         "https://www.jpost.com/middle-east/iran-news/article-916548"
       ],
-      "image_url": null,
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEyKoss8AM7XfFSmd4-XLVC3kEVSy_kk2qhHgy-ro3s60Xa9PddNdH8IdaP9I",
       "image_credit": "Al Jazeera",
       "news": [
         {
           "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
-          "title": "US says it destroyed an Iranian mine-laying vessel in the Strait of Hormuz",
+          "title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
           "publisher": "Al Jazeera",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEyKoss8AM7XfFSmd4-XLVC3kEVSy_kk2qhHgy-ro3s60Xa9PddNdH8IdaP9I"
         },
         {
           "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
@@ -43,16 +113,23 @@
     },
     {
       "query": "kenley jansen",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T05:30:00Z",
       "related_news_urls": [
+        "https://www.mlb.com/news/kenley-jansen-giants-contract",
         "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
-        "https://sports.yahoo.com/mlb/articles/kenley-jansen-returns-national-league-053815676.html",
-        "https://heavy.com/sports/mlb/san-francisco-giants/sign-4-time-all-star-closer/"
+        "https://sports.yahoo.com/mlb/articles/kenley-jansen-returns-national-league-053815676.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuNPZP1ZpW-JMBrTV-HVXbSKqQnDoDbmsAe6AstKkCDWcyOTW1mKMdfOG8Fxg",
-      "image_credit": "MLB Trade Rumors",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS9TNArb5O4btmjdEBafIBLPBtQjoRu7Dg6Un8EPFviQO-HuQnDNEKXwCNbho",
+      "image_credit": "MLB.com",
       "news": [
+        {
+          "url": "https://www.mlb.com/news/kenley-jansen-giants-contract",
+          "title": "Giants adding closer Jansen on free-agent deal (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS9TNArb5O4btmjdEBafIBLPBtQjoRu7Dg6Un8EPFviQO-HuQnDNEKXwCNbho"
+        },
         {
           "url": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
           "title": "Giants To Sign Kenley Jansen",
@@ -62,23 +139,16 @@
         },
         {
           "url": "https://sports.yahoo.com/mlb/articles/kenley-jansen-returns-national-league-053815676.html",
-          "title": "Kenley Jansen returns to National League West, signs with Dodgers’ longtime rivals",
+          "title": "Kenley Jansen returns to National League West, signs with Dodgers' longtime rivals",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQjaj1bGgUNTzyuJwpj1Cb32QGZ9wbzQNgNgLNZZGoxrWnyP1scNV_SA8pOdk"
-        },
-        {
-          "url": "https://heavy.com/sports/mlb/san-francisco-giants/sign-4-time-all-star-closer/",
-          "title": "BREAKING: San Francisco Giants Sign 4-Time All-Star Closer",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ThRpzGf6_lyu3x5Sa6uUDEf9b9bawGDmUUubIWAHbJgUSAYKQ7dZFBnSIBE"
         }
       ]
     },
     {
       "query": "russia news",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-11-30T05:30:00Z",
       "related_news_urls": [
         "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port",
@@ -112,13 +182,48 @@
       ]
     },
     {
+      "query": "christchurch weather",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T05:30:00Z",
+      "related_news_urls": [
+        "https://www.cricbuzz.com/live-cricket-stream/161296/nz-vs-ind-2nd-test-india-tour-of-new-zealand-2026",
+        "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-india-new-zealand-on-weather-watch-as-visitors-cling-on-in-hunt-for-test-series-victory/XJTHDFVSB5AUHKR4U7JGUBTRXA/",
+        "https://www.cricinfo.com/story/nz-vs-ind-2nd-test-india-bowl-in-christchurch-gurnoor-brar-debuts-in-place-of-prasidh-krishna-1564351"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7efb3ZCHe_z5x72-hXnEIagNOgOmXTlPb7RJ_PrgqCYjHOnvRxp24rpD3L6c",
+      "image_credit": "Cricbuzz",
+      "news": [
+        {
+          "url": "https://www.cricbuzz.com/live-cricket-stream/161296/nz-vs-ind-2nd-test-india-tour-of-new-zealand-2026",
+          "title": "NZ vs IND, 2nd Test, India tour of New Zealand 2026 - Live Stream",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7efb3ZCHe_z5x72-hXnEIagNOgOmXTlPb7RJ_PrgqCYjHOnvRxp24rpD3L6c"
+        },
+        {
+          "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/black-caps-v-india-new-zealand-on-weather-watch-as-visitors-cling-on-in-hunt-for-test-series-victory/XJTHDFVSB5AUHKR4U7JGUBTRXA/",
+          "title": "Black Caps on weather watch as India dig in to blunt NZ's chance at victory",
+          "publisher": "NZ Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4c0-s77oCnyX3gMZRJ0hqxdxSeXvwNOHJfKUeOIO5t5-kBhHa0O0wEailKHc"
+        },
+        {
+          "url": "https://www.cricinfo.com/story/nz-vs-ind-2nd-test-india-bowl-in-christchurch-gurnoor-brar-debuts-in-place-of-prasidh-krishna-1564351",
+          "title": "India bowl in Christchurch; Brar debuts in place of Prasidh",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6hxp2pKQfqp7ZYDDE-pnr_jProcZp1md2zfPt3ZVMhzh-J7HMLzSso-W9zX4"
+        }
+      ]
+    },
+    {
       "query": "aftershock",
       "approx_searches": "10000+",
       "published_at": "2026-11-30T05:20:00Z",
       "related_news_urls": [
         "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
-        "https://abc7.com/videoClip/20098149/"
+        "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
       "image_credit": "NBC Los Angeles",
@@ -131,18 +236,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w"
         },
         {
+          "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+          "title": "Aftershocks expected to continue following California's earthquakes, authorities say",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9vfEI8ZZ5yT1yCwn4f5h4dNf03-hdS6vHYnlhlZWsfSqTP8IGnXDp9sa-1c4"
+        },
+        {
           "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
           "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
           "publisher": "KTLA",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg"
-        },
-        {
-          "url": "https://abc7.com/videoClip/20098149/",
-          "title": "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUOb93GVpXjsrtnFoSeP3G6XeMSQnm1c_S1cp9J_oRlY6z85za1BT1bd_9MkA"
         }
       ]
     },
@@ -152,8 +257,8 @@
       "published_at": "2026-11-30T05:10:00Z",
       "related_news_urls": [
         "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/",
-        "https://www.imdb.com/news/ni66131539/?ref_=ttnw_art_perm",
-        "https://screenrant.com/pokemon-tcg-pure-gold-cards-expensive/"
+        "https://screenrant.com/pokemon-day-night-espeon-umbreon-new-designs-bundle/",
+        "https://www.kantopost.com/pokemon-tcg/pikachu-figures-japan/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww",
       "image_credit": "Comic Book Resources",
@@ -166,18 +271,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww"
         },
         {
-          "url": "https://www.imdb.com/news/ni66131539/?ref_=ttnw_art_perm",
-          "title": "Pokemon's Mew and Mewtwo Officially Get New Designs",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRziL9ysBKpcAcJdBxgLo7T_MW6RC_ek9zrPK77m6fReQujs0a22DsSYSGWHx4"
-        },
-        {
-          "url": "https://screenrant.com/pokemon-tcg-pure-gold-cards-expensive/",
-          "title": "New Pokémon TCG Release Is Already The Most Valuable Of All Time",
+          "url": "https://screenrant.com/pokemon-day-night-espeon-umbreon-new-designs-bundle/",
+          "title": "Pokémon Day & Night Officially Unveils New Eeveelution Designs",
           "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRioSVdNytMmmRoYnQm8UXx36_WknzdFsla_fX2xU7CrPnntI8A-hREVuY-ezs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJMSZCr7sqyTdPfGd0X0vWl3Y07KRsGRjlI4lBTkZd1JJl994cTh9HXF7i7ds"
+        },
+        {
+          "url": "https://www.kantopost.com/pokemon-tcg/pikachu-figures-japan/",
+          "title": "Pokémon TCG’s latest Pikachu figures borrow one of China’s best ideas",
+          "publisher": "Kanto Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaiFYFEkfpPlfBu_ILWUY8Iuw6ffRuAozXNRvsUZLK-ERmiHMCHRLjuVlCJoI"
         }
       ]
     },
@@ -187,8 +292,8 @@
       "published_at": "2026-11-30T05:00:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
-        "https://sports.yahoo.com/nfl/articles/fire-dude-beginning-end-nfl-052246680.html",
-        "https://www.nbcsports.com/fantasy/football/news/week-12-stock-up-stock-down-anthony-richardson-saves-taylor-and-warren"
+        "https://sports.yahoo.com/fantasy/article/booms-and-busts-colts-offense-shows-signs-of-fantasy-football-hope-in-week-12-002537516.html",
+        "https://www.nytimes.com/athletic/7823752/2026/11/29/colts-anthony-richardson-shane-steichen-daniel-jones/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYZ3uzE6YVBqe5wQB10fVHrt-cmHJZnNyhYHz3XtOKXEjniODX4058tgmoHes",
       "image_credit": "ESPN",
@@ -201,18 +306,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYZ3uzE6YVBqe5wQB10fVHrt-cmHJZnNyhYHz3XtOKXEjniODX4058tgmoHes"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/fire-dude-beginning-end-nfl-052246680.html",
-          "title": "‘Fire This Dude,’ ‘Beginning of the End’ — NFL Fans Call Out Shane Steichen for ‘Contradicting Himself’ Over Question on Daniel Jones",
+          "url": "https://sports.yahoo.com/fantasy/article/booms-and-busts-colts-offense-shows-signs-of-fantasy-football-hope-in-week-12-002537516.html",
+          "title": "Booms and Busts: Colts offense shows signs of fantasy football hope in Week 12",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfzYYL4WdD67EhAgnZT-yMTqesRSG7OerGMhiL8rq_V4LAo3M7ULOpUJuGzFI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-l06iXlvVY0P-boWV69n8KguXNCT0P5GU4lHkz3xBCQwVR59b4f14Ec0B2g"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/football/news/week-12-stock-up-stock-down-anthony-richardson-saves-taylor-and-warren",
-          "title": "Week 12 Stock Up, Stock Down: Anthony Richardson saves Taylor and Warren",
-          "publisher": "NBC Sports",
+          "url": "https://www.nytimes.com/athletic/7823752/2026/11/29/colts-anthony-richardson-shane-steichen-daniel-jones/",
+          "title": "Why Anthony Richardson’s productive return is an indictment of Colts coach Shane Steichen",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiAkcwlj2rZr-Ye4HICaL-IHRktZDblaTKMtLb0jYV8lpyvt6YgArEdDZbkuc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn7RYhweBBmFn_zMuLxtoDEUMSeJoE60guIazbLoTlKPqTcUgRHdyHGPrNRrA"
         }
       ]
     },
@@ -222,7 +327,7 @@
       "published_at": "2026-11-30T05:00:00Z",
       "related_news_urls": [
         "https://mashable.com/life/spotify-wrapped-tracking-cutoff-date",
-        "https://www.vanityteen.com/what-your-spotify-wrapped-2026-says-about-you/",
+        "https://greekcitytimes.com/2026/11/29/spotify-wrapped-2026-music-personality/",
         "https://aroundprague.cz/en/news/technology/spotify-wrapped-2026-is-near-sound-town-ai-podcasts-and-other-past-twists"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI",
@@ -236,11 +341,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI"
         },
         {
-          "url": "https://www.vanityteen.com/what-your-spotify-wrapped-2026-says-about-you/",
-          "title": "Spotify Wrapped 2026: The Ultimate Guide To Your Music Taste",
-          "publisher": "Vanity Teen",
+          "url": "https://greekcitytimes.com/2026/11/29/spotify-wrapped-2026-music-personality/",
+          "title": "Spotify Wrapped 2026 Is Coming: What Can Your Music Say About You?",
+          "publisher": "Greek City Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKcsD7IwejNCXJ0baIcsXgB7Gv3wZcmoUjlD1yICYISf680wHRyLo8Ck_x2OM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMY2hwaSIn7d_m77LdBGDUEN5VCOF_fJjUOLlJGMg62OtX1XkUr_oE3Enz_Ko"
         },
         {
           "url": "https://aroundprague.cz/en/news/technology/spotify-wrapped-2026-is-near-sound-town-ai-podcasts-and-other-past-twists",
@@ -248,111 +353,6 @@
           "publisher": "Around Prague",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaITNCE48Ze5v1xE2rLoJz5rBioBef7FSLisWTupMd1RGU6Yw56MrS4QksoAw"
-        }
-      ]
-    },
-    {
-      "query": "target cyber monday deals",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T05:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/wirecutter/money/target-cyber-monday-deals-2026/",
-        "https://bringmethenews.com/minnesota-lifestyle/the-best-cyber-monday-deals-on-gifts-and-experiences-at-twin-cities-businesses-in-2026",
-        "https://corporate.target.com/media/video/2026/11/digital-holiday-gifting-at-target"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUbNu5NMQAJsJ6VgHnHIAGMH-2T3ULpvuepYkvwuOB3vsQxzSxLiUKdPv4tbU",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/wirecutter/money/target-cyber-monday-deals-2026/",
-          "title": "All the Best Cyber Monday Discounts at Target",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUbNu5NMQAJsJ6VgHnHIAGMH-2T3ULpvuepYkvwuOB3vsQxzSxLiUKdPv4tbU"
-        },
-        {
-          "url": "https://bringmethenews.com/minnesota-lifestyle/the-best-cyber-monday-deals-on-gifts-and-experiences-at-twin-cities-businesses-in-2026",
-          "title": "The best Cyber Monday deals on gifts and experiences at Twin Cities businesses in 2026",
-          "publisher": "Bring Me The News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUtv4xhmxDOa-thg_okT7-ST3CXc1mH0l5tXd3gm022_4ChglbpS5Ioz63JG0"
-        },
-        {
-          "url": "https://corporate.target.com/media/video/2026/11/digital-holiday-gifting-at-target",
-          "title": "Video - Digital Holiday Gifting at Target",
-          "publisher": "Target Corporation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQna-yWITJqVsAzzUKmJWWkcPyz-5lmlEqhsYs62LFRMcnpQ71U_HE8DXimdEY"
-        }
-      ]
-    },
-    {
-      "query": "walmart pokemon cyber monday",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T04:50:00Z",
-      "related_news_urls": [
-        "https://comicbook.com/crate/pokemon-tcg-walmart-drawing/",
-        "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/",
-        "https://bsinews.id/en/walmart-pokemon-cyber-monday-drop"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLQ9epESpa8RaR9xhXJqjKnnHrFQ660_gDrwdGXJ4mwR6qgzojkJCd76_3-JM",
-      "image_credit": "ComicBook.com",
-      "news": [
-        {
-          "url": "https://comicbook.com/crate/pokemon-tcg-walmart-drawing/",
-          "title": "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration and Delta Reign at Walmart Today",
-          "publisher": "ComicBook.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLQ9epESpa8RaR9xhXJqjKnnHrFQ660_gDrwdGXJ4mwR6qgzojkJCd76_3-JM"
-        },
-        {
-          "url": "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/",
-          "title": "Walmart's Cyber Monday Pokemon Collection Drops Tonight",
-          "publisher": "Resell Calendar",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeHeOpPOos9_bD01iVfXTSE5j8l__iWR_Gt0iRs1mlFbVzsZ17GFkh6yyYQtA"
-        },
-        {
-          "url": "https://bsinews.id/en/walmart-pokemon-cyber-monday-drop",
-          "title": "Walmart Schedules Pokemon Cyber Monday Drop for November 30",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4rpDRIeBHMBPCyPv_7JFr3dkb_qBnf2gfmsW_-zx6j1ml24320khAmrHTdJ0"
-        }
-      ]
-    },
-    {
-      "query": "michael soroka",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T04:50:00Z",
-      "related_news_urls": [
-        "https://dodgersdigest.com/2026/11/29/dodgers-should-look-to-rhp-michael-soroka-to-fill-the-sp-rp-vacancy/",
-        "https://demokratis.co.id/en/dodgers-michael-soroka-pitching-depth",
-        "https://peradaban.id/en/dodgers-michael-soroka-pitching-option"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo",
-      "image_credit": "Dodgers Digest",
-      "news": [
-        {
-          "url": "https://dodgersdigest.com/2026/11/29/dodgers-should-look-to-rhp-michael-soroka-to-fill-the-sp-rp-vacancy/",
-          "title": "Dodgers should look to RHP Michael Soroka to fill SP/RP vacancy",
-          "publisher": "Dodgers Digest",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo"
-        },
-        {
-          "url": "https://demokratis.co.id/en/dodgers-michael-soroka-pitching-depth",
-          "title": "Dodgers Consider Michael Soroka for Rotation and Bullpen Depth",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo"
-        },
-        {
-          "url": "https://peradaban.id/en/dodgers-michael-soroka-pitching-option",
-          "title": "Dodgers Consider Michael Soroka for Starting and Relief Role",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo"
         }
       ]
     }
