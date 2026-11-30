@@ -3,12 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T21:31:07.474010Z",
+  "checked_at": "2026-11-30T22:01:36.484954Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "qantas boeing 787",
+      "query": "michigan",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T21:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7819579/2026/11/28/michigans-postgame-meal-fire-loss-ohio-state/",
+        "https://www.espn.com/radio/play/_/id/50646907",
+        "https://www.cbssports.com/college-football/news/michigan-fire-kyle-whittingham-hot-seat-ohio-state-blowout/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5tyTZIRnkdd_Bbzh0sPqwzQTO-vouU-Zl-Ikyn_pOlJW8ov_eHAFZZyDucIY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7819579/2026/11/28/michigans-postgame-meal-fire-loss-ohio-state/",
+          "title": "Michigan’s postgame meal catches fire after blowout loss to rival Ohio State - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5tyTZIRnkdd_Bbzh0sPqwzQTO-vouU-Zl-Ikyn_pOlJW8ov_eHAFZZyDucIY"
+        },
+        {
+          "url": "https://www.espn.com/radio/play/_/id/50646907",
+          "title": "The Rich Eisen Show - Hour 2: Michigan-Ohio State Reaction & Kyle Whittingham’s Future, plus ESPN’s Marcus Spears",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBEpUIIopn2GqXeN-fnZ2lhYqOVZexpUfVCHuL3gkM1pgsZ-d4tGtvodAI02E"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/michigan-fire-kyle-whittingham-hot-seat-ohio-state-blowout/",
+          "title": "Should Michigan fire Kyle Whittingham? Blowout loss to Ohio State provides more fuel to complicated situation",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSea4niVgX7lNmA1QErH_Tz7P--YaJHR_0ySabdFJfr1-KggOz8pp0wie0b_Ew"
+        }
+      ]
+    },
+    {
+      "query": "matthew boyd",
       "approx_searches": "500+",
+      "published_at": "2026-11-30T21:40:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
+        "https://sports.yahoo.com/mlb/articles/mlb-insider-reports-shocking-cubs-193613752.html",
+        "https://cubbiescrib.com/3-starting-pitchers-cubs-could-grab-before-the-mlb-lockout-freezes-everything"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsyTmEgd9xNKwX7xiB5tTbmowc9PzAwUnLcGiGb2opQ6IRkypvFtIGDgp_Ac8",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
+          "title": "Rays To Sign Matthew Boyd",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsyTmEgd9xNKwX7xiB5tTbmowc9PzAwUnLcGiGb2opQ6IRkypvFtIGDgp_Ac8"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/mlb-insider-reports-shocking-cubs-193613752.html",
+          "title": "MLB Insider Reports Shocking Update About Cubs Free Agent Target",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJpzugPm9bNWxUtoWgp5tmoC6oBGRAiyVO4hJ4ic3cZ4RylpVP9vQom0LcZok"
+        },
+        {
+          "url": "https://cubbiescrib.com/3-starting-pitchers-cubs-could-grab-before-the-mlb-lockout-freezes-everything",
+          "title": "3 starting pitchers Cubs could grab before the MLB lockout freezes everything",
+          "publisher": "Cubbies Crib",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrnzlYMr3qS8XNi3pAhZM_M9oSb-jqxDCYx6m8KrX0QB5dN3zU5b9hEgUZcO8"
+        }
+      ]
+    },
+    {
+      "query": "pavin smith",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T21:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/yankees-grab-philip-abner-off-waivers-from-nats",
+        "https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
+        "https://blogredmachine.com/reds-signing-former-diamondback-could-foreshadow-sal-stewart-switch"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSGCNdDnbE8_Zirc2uYAjS6ns_HoM7f6IwTfe7D31WicypnFAL5ULKiShGWtw",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/yankees-grab-philip-abner-off-waivers-from-nats",
+          "title": "Yankees grab Philip Abner off waivers from Nats",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSGCNdDnbE8_Zirc2uYAjS6ns_HoM7f6IwTfe7D31WicypnFAL5ULKiShGWtw"
+        },
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
+          "title": "Reds To Sign Pavin Smith To Minor League Deal",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWCCSMEanDD2TNVDT4Pnxc7A9JCGA0cSTn9kc1LMsiawMLmZ21dBALyb1x090"
+        },
+        {
+          "url": "https://blogredmachine.com/reds-signing-former-diamondback-could-foreshadow-sal-stewart-switch",
+          "title": "Reds' signing former Diamondback could foreshadow Sal Stewart switch",
+          "publisher": "Blog Red Machine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPvILk_DXfWn84UmhmpTcijPcnxxb1diEoilj_uvoQMb11XN0VHRxbNdzDMRY"
+        }
+      ]
+    },
+    {
+      "query": "ethan wayne",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T21:30:00Z",
+      "related_news_urls": [
+        "https://www.ocregister.com/2026/11/27/name-change-for-john-wayne-airport-to-be-discussed-tuesday-by-oc-board-of-supervisors/",
+        "https://www.cbsnews.com/losangeles/news/john-wayne-airport-name-change-vote-orange-county/",
+        "https://www.fodors.com/news/photos/outrage-is-brewing-over-plans-to-rename-a-major-u-s-airport"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEsEd-fwKrhyeQcryLnUi5VnNVtlDbXUWUz13iqcf9lWZ4f0RV7ggKPq0R1Uw",
+      "image_credit": "Orange County Register",
+      "news": [
+        {
+          "url": "https://www.ocregister.com/2026/11/27/name-change-for-john-wayne-airport-to-be-discussed-tuesday-by-oc-board-of-supervisors/",
+          "title": "Name change for John Wayne Airport to be discussed Tuesday by OC Board of Supervisors",
+          "publisher": "Orange County Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEsEd-fwKrhyeQcryLnUi5VnNVtlDbXUWUz13iqcf9lWZ4f0RV7ggKPq0R1Uw"
+        },
+        {
+          "url": "https://www.cbsnews.com/losangeles/news/john-wayne-airport-name-change-vote-orange-county/",
+          "title": "Orange County Board of Supervisors to consider changing John Wayne Airport name",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEm1N2LG0SGxPcL64LTB1MDja2Lz2BOlqUPBXa3vMv7JRW2Mnspoi74voGKfk"
+        },
+        {
+          "url": "https://www.fodors.com/news/photos/outrage-is-brewing-over-plans-to-rename-a-major-u-s-airport",
+          "title": "Outrage Is Brewing Over Plans to Rename a Major U.S. Airport",
+          "publisher": "Fodors Travel Guide",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqMBEXAGbgO0Xmms8Ybql3vGKJgM7kTfhLAHUCPyHEXlnCvFntdSSdZ5hCUj8"
+        }
+      ]
+    },
+    {
+      "query": "frente frío",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T21:30:00Z",
+      "related_news_urls": [
+        "https://lopezdoriga.com/nacional/clima-hoy-30-de-noviembre-de-2026-frio-intenso-en-el-norte-y-centro-del-pais-ademas-de-lluvias-fuertes-en-7-estados/",
+        "https://www.chihuahua.gob.mx/prensa/preve-cepc-viento-fuerte-y-heladas-en-la-zona-serrana-para-inicio-de-semana",
+        "https://www.gob.mx/sspc/prensa/cnpc-insta-a-la-poblacion-a-redoblar-medidas-de-autocuidado-ante-los-efectos-de-los-frentes-frios-9-y-10"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz4XVwsVPwaSNILA_IfViar97PCFv9j2XXhLGT6eo3QIqZOL7BbR-QarhpIYk",
+      "image_credit": "López-Dóriga Digital",
+      "news": [
+        {
+          "url": "https://lopezdoriga.com/nacional/clima-hoy-30-de-noviembre-de-2026-frio-intenso-en-el-norte-y-centro-del-pais-ademas-de-lluvias-fuertes-en-7-estados/",
+          "title": "Clima hoy 30 de noviembre de 2026: Frío intenso en el norte y centro del país, además de lluvias fuertes en 7 estados",
+          "publisher": "López-Dóriga Digital",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz4XVwsVPwaSNILA_IfViar97PCFv9j2XXhLGT6eo3QIqZOL7BbR-QarhpIYk"
+        },
+        {
+          "url": "https://www.chihuahua.gob.mx/prensa/preve-cepc-viento-fuerte-y-heladas-en-la-zona-serrana-para-inicio-de-semana",
+          "title": "Prevé CEPC viento fuerte y heladas en la zona serrana para inicio de semana",
+          "publisher": "| Portal Gubernamental del Estado de Chihuahua",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrmI-HmTbLqxXfSeo24eQlX2ts_6mP8ypADJt-ufeT2BE1jVDk4FTDa7pF2w4"
+        },
+        {
+          "url": "https://www.gob.mx/sspc/prensa/cnpc-insta-a-la-poblacion-a-redoblar-medidas-de-autocuidado-ante-los-efectos-de-los-frentes-frios-9-y-10",
+          "title": "CNPC INSTA A LA POBLACIÓN A REDOBLAR MEDIDAS DE AUTOCUIDADO ANTE LOS EFECTOS DE LOS FRENTES FRÍOS 9 Y 10",
+          "publisher": "Gob MX",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_8QV67bqCRvl-7OscMWnyA7KDvnPnQFaIj1rM4NDwA_Xlrr0xwAFUMBS84Dg"
+        }
+      ]
+    },
+    {
+      "query": "daulton varsho",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T21:20:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/phillies/video/daulton-varsho-phillies-agree-to-one-year-deal",
+        "https://www.nytimes.com/athletic/7730857/2026/11/30/phillies-agree-to-1-year-12-million-deal-with-outfielder-daulton-varsho-source/",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/phillies-signing-daulton-varsho-for-1-yr-12m"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxsbiTy3x3B-SlU41MKlG2aRbTGbI0EMQKtETrAXpKU2XfbKB7Teji_2ge7Mg",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/phillies/video/daulton-varsho-phillies-agree-to-one-year-deal",
+          "title": "Daulton Varsho, Phillies agree to one-year deal",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxsbiTy3x3B-SlU41MKlG2aRbTGbI0EMQKtETrAXpKU2XfbKB7Teji_2ge7Mg"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7730857/2026/11/30/phillies-agree-to-1-year-12-million-deal-with-outfielder-daulton-varsho-source/",
+          "title": "Phillies agree to 1-year, $12 million deal with outfielder Daulton Varsho: Source",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1LuN2nwmQ06bb_YyhmWIbPAzhKiLEhXhE1k3pZ6Uhy3T2xmMbyqG-FegU1YI"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/phillies-signing-daulton-varsho-for-1-yr-12m",
+          "title": "Phillies signing Daulton Varsho for 1-yr, $12M",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
+        }
+      ]
+    },
+    {
+      "query": "paul blackburn",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T21:20:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/paul-blackburn-yankees-free-agent-contract",
+        "https://sports.yahoo.com/mlb/articles/yankees-bring-back-key-reliever-214451833.html",
+        "https://www.nytimes.com/athletic/7730461/2026/11/30/yankees-paul-blackburn-mlb-free-agent-contract/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkCRieko_a_4hDmIRIfSym1H4N9f8ETU4Zf-I0_r-VzGfL5x5NzIxRthB4xFw",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/paul-blackburn-yankees-free-agent-contract",
+          "title": "Blackburn staying with Yanks, agrees to 2-year deal (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkCRieko_a_4hDmIRIfSym1H4N9f8ETU4Zf-I0_r-VzGfL5x5NzIxRthB4xFw"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/yankees-bring-back-key-reliever-214451833.html",
+          "title": "Yankees bring back key reliever Paul Blackburn on $12 million deal",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVWr4GTV1tCbE01bkkw1mpxGqTrK5EVYytxRVIswT25ynUEUBNz5Py-PmL7IE"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7730461/2026/11/30/yankees-paul-blackburn-mlb-free-agent-contract/",
+          "title": "Yankees bring back Paul Blackburn on 2-year deal, further solidifying bullpen: Sources",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReOBHX67UKLiQRYHvGqOQ5sb-qelQ6t-L-8kKSyrVZrLh7RA46-t0oubNutVU"
+        }
+      ]
+    },
+    {
+      "query": "qantas boeing 787",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T21:10:00Z",
       "related_news_urls": [
         "https://airlive.net/tracking/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
@@ -43,36 +288,36 @@
     },
     {
       "query": "clay holmes",
-      "approx_searches": "1000+",
+      "approx_searches": "5000+",
       "published_at": "2026-11-30T21:00:00Z",
       "related_news_urls": [
-        "https://www.mlb.com/video/clay-holmes-reportedly-signs-with-the-dodgers",
-        "https://bleacherreport.com/articles/25499876-clay-holmes-dodgers-reportedly-agree-contract-after-cubs-stint-updated-rotation-and-mlb-payroll",
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/dodgers-working-towards-deal-with-clay-holmes"
+        "https://www.mlb.com/news/clay-holmes-dodgers-contract",
+        "https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
+        "https://sports.yahoo.com/mlb/articles/dodgers-agree-contract-ex-cubs-211256549.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwl3lLGSmmH83KWmMjuq_Kf7xRJQZQRYQd8gbtir5e4W7ftJcg14_iRRJYJpE",
       "image_credit": "MLB.com",
       "news": [
         {
-          "url": "https://www.mlb.com/video/clay-holmes-reportedly-signs-with-the-dodgers",
-          "title": "Clay Holmes reportedly signs with the Dodgers",
+          "url": "https://www.mlb.com/news/clay-holmes-dodgers-contract",
+          "title": "Dodgers adding Holmes on 2-year, $34M deal (source)",
           "publisher": "MLB.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwl3lLGSmmH83KWmMjuq_Kf7xRJQZQRYQd8gbtir5e4W7ftJcg14_iRRJYJpE"
         },
         {
-          "url": "https://bleacherreport.com/articles/25499876-clay-holmes-dodgers-reportedly-agree-contract-after-cubs-stint-updated-rotation-and-mlb-payroll",
-          "title": "Clay Holmes, Dodgers Reportedly Agree to Contract After Cubs Stint, Updated Rotation and MLB Payroll",
-          "publisher": "Bleacher Report",
+          "url": "https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
+          "title": "Dodgers To Sign Clay Holmes",
+          "publisher": "MLB Trade Rumors",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsgt1M-RNRmSZkgvxW1ggfpt5WA5MlvlA6MzouhxHvkRhVjBJzDITKzuWe_CY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRioNn2Uums1lxTpG4CaCIzPGOcDKaBD-z_e3ZqPpVDPrHrEZv_2CItejhgkec"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/dodgers-working-towards-deal-with-clay-holmes",
-          "title": "Dodgers ‘working towards’ deal with Clay Holmes",
-          "publisher": "NBC Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/dodgers-agree-contract-ex-cubs-211256549.html",
+          "title": "Dodgers agree to contract with ex-Cubs, Mets free agent All-Star pitcher",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgoT1K_-Vn55xdmcOiGHJv-bNnSfbZx4kBgnpeWxLO_9kkfuL5m1xJDvzVhPI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPT-Yw52GwZHUW7Tm4LEpn8u0uSAMKRQASYBrv0L2-cSuOmBGyV7cVr5W2GRE"
         }
       ]
     },
@@ -81,278 +326,33 @@
       "approx_searches": "2000+",
       "published_at": "2026-11-30T21:00:00Z",
       "related_news_urls": [
-        "https://www.barrons.com/articles/bloom-energy-stock-buy-cf81a60f",
-        "https://www.barchart.com/story/news/9058682/how-to-play-bloom-energy-stock-after-its-nvidia-fueled-rally-gives-way-to-wild-swings",
-        "https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/"
+        "https://www.tradingview.com/news/seekingalpha:a1367d3b3094b:0-stocks-to-watch-after-hours-be-rbrk-and-nne/",
+        "https://seekingalpha.com/news/4677506-stocks-to-watch-after-hours-be-rbrk-and-nne",
+        "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-popped-182849904.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6ZC-UJ1xONGAgZPrrIexDEM6SRAigsLLu5t3yxGZ7F9jWpCylAZUU0xeFlAo",
-      "image_credit": "Barron's",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY",
+      "image_credit": "TradingView",
       "news": [
         {
-          "url": "https://www.barrons.com/articles/bloom-energy-stock-buy-cf81a60f",
-          "title": "Bloom Energy Stock Is on Sale After Its Plunge. Wall Street Is Ready to Pounce.",
-          "publisher": "Barron's",
+          "url": "https://www.tradingview.com/news/seekingalpha:a1367d3b3094b:0-stocks-to-watch-after-hours-be-rbrk-and-nne/",
+          "title": "Stocks to watch after hours: BE, RBRK, and NNE",
+          "publisher": "TradingView",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6ZC-UJ1xONGAgZPrrIexDEM6SRAigsLLu5t3yxGZ7F9jWpCylAZUU0xeFlAo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
         },
         {
-          "url": "https://www.barchart.com/story/news/9058682/how-to-play-bloom-energy-stock-after-its-nvidia-fueled-rally-gives-way-to-wild-swings",
-          "title": "How to Play Bloom Energy Stock After Its Nvidia-Fueled Rally Gives Way to Wild Swings",
-          "publisher": "Barchart.com",
+          "url": "https://seekingalpha.com/news/4677506-stocks-to-watch-after-hours-be-rbrk-and-nne",
+          "title": "Stocks to watch after hours: BE, RBRK, and NNE",
+          "publisher": "Seeking Alpha",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGahcjTIOMMYqg0647eXgexTtDAx-69ht5lojG0Lpu1GYe4NW5Si7N1W7EmU0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEFyv3pToPyG2njWmm0hhzYTwrfXmi9mBxdp8pFCoYcE2d2WC-PknY3GdJnAs"
         },
         {
-          "url": "https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/",
-          "title": "Meet the Industrial Stock That Soared 18% the Day Jensen Huang Returned",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvu9Ydk_Ys-fi_RhKnk2ltNnDZBoNHSaMobX64mBHeR10vU2mhcNELLaQE078"
-        }
-      ]
-    },
-    {
-      "query": "forbes 30 under 30",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T21:00:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/",
-        "https://thehill.com/media/6248184-bankman-fried-shkreli-forbes-hall-shame/",
-        "https://www.huffpost.com/entry/forbes-30-under-30-hall-of-shame_n_6b0da76be4b075a289b2aa61"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTuIn2JwnlTQRbAvLnMQ3ChI_61Ygn9bhAibrBrP7A5BnjvfwnujwUfEA5mZ0",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/",
-          "title": "30 Under 30 Hall Of Shame",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTuIn2JwnlTQRbAvLnMQ3ChI_61Ygn9bhAibrBrP7A5BnjvfwnujwUfEA5mZ0"
-        },
-        {
-          "url": "https://thehill.com/media/6248184-bankman-fried-shkreli-forbes-hall-shame/",
-          "title": "Bankman-Fried, Shkreli among Forbes ‘30 Under 30 Hall of Shame’ list",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXsztb75cRcX7mL4Q0gzwfaNssOZ9CfjYM3phuKcvzcMkf_uQH1mC-kwLtM7c"
-        },
-        {
-          "url": "https://www.huffpost.com/entry/forbes-30-under-30-hall-of-shame_n_6b0da76be4b075a289b2aa61",
-          "title": "Forbes Owns Up To ‘30 Under 30’ Fails With Ruthless New List",
-          "publisher": "HuffPost",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ48alQc623gd9CHmp2fQHqgje2CYGduCwHb9oQdwQnmu9SnX2ckQvoSyx1aQ"
-        }
-      ]
-    },
-    {
-      "query": "inspire brands",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T20:50:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/article/the-ceo-behind-dunkin-arbys-and-buffalo-wild-wings-is-walking-away-from-his-restaurant-empire-174711044.html",
-        "https://www.businesswire.com/news/home/20261130784781/en/Inspire-Brands-Announces-Scott-Murphy-as-Chief-Executive-Officer",
-        "https://www.bizjournals.com/atlanta/news/2026/11/30/inspire-brands-ceo-paul-brown-scott-murphy.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPHIcNT9_M60IG_VNH_r2FaSt991-GeMZzjw3Xibd2RMevCwW2iuu3bl_tVG0",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/article/the-ceo-behind-dunkin-arbys-and-buffalo-wild-wings-is-walking-away-from-his-restaurant-empire-174711044.html",
-          "title": "The CEO behind Dunkin', Arby's, and Buffalo Wild Wings is walking away from his restaurant empire",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-popped-182849904.html",
+          "title": "Why Bloom Energy Stock Popped Today",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPHIcNT9_M60IG_VNH_r2FaSt991-GeMZzjw3Xibd2RMevCwW2iuu3bl_tVG0"
-        },
-        {
-          "url": "https://www.businesswire.com/news/home/20261130784781/en/Inspire-Brands-Announces-Scott-Murphy-as-Chief-Executive-Officer",
-          "title": "Inspire Brands Announces Scott Murphy as Chief Executive Officer",
-          "publisher": "Business Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7v78tcONIFk6RDrC0JTZIiERfMgbEOKe-gosfpS416KNoHhelxQTP-jazNAc"
-        },
-        {
-          "url": "https://www.bizjournals.com/atlanta/news/2026/11/30/inspire-brands-ceo-paul-brown-scott-murphy.html",
-          "title": "Inspire Brands CEO Paul Brown steps down after medical leave of absence ahead of planned IPO",
-          "publisher": "The Business Journals",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMTgHwguSducdWBOyImBNAyuh5bnzsdB2V1LzPjI-R3GX0kNc6a_7lwtv07eM"
-        }
-      ]
-    },
-    {
-      "query": "lake tahoe earthquake",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T20:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html",
-        "https://www.kolotv.com/2026/11/30/486-earthquake-strikes-near-fallon/",
-        "https://www.carsonnow.org/11/30/2026/did-you-feel-it-4-8-magnitude-earthquake-near-silver-springs"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR03qPl92fhP_n8SKjJLDvIevtGFqCGkuwLA0c14FqvgO5aGYH3oJgZfUAJs-I",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html",
-          "title": "Map: 4.4-Magnitude Earthquake Shakes Nevada",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR03qPl92fhP_n8SKjJLDvIevtGFqCGkuwLA0c14FqvgO5aGYH3oJgZfUAJs-I"
-        },
-        {
-          "url": "https://www.kolotv.com/2026/11/30/486-earthquake-strikes-near-fallon/",
-          "title": "4.86 earthquake strikes near Fallon",
-          "publisher": "KOLO | 8 News Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkLtv2piqgiaDEz4WdLgdkij8ON6OBNDPRB1bmvfw3KdNubL1WhdsP5w3miKY"
-        },
-        {
-          "url": "https://www.carsonnow.org/11/30/2026/did-you-feel-it-4-8-magnitude-earthquake-near-silver-springs",
-          "title": "Did you feel it? 4.8 magnitude earthquake near Silver Springs",
-          "publisher": "Carson Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyT715clDTmgNl8C8AjkoklylS-v_Bgc5ZDZpkLRwCgJqLASD6WZ60pxdVhG4"
-        }
-      ]
-    },
-    {
-      "query": "original bearista glass cold cup",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T20:40:00Z",
-      "related_news_urls": [
-        "https://about.starbucks.com/stories/2026/starbucks-launches-snowcap-marshmallow-drink-collection-and-original-bearista-glass-cold-cup/",
-        "https://people.com/starbucks-snowcap-marshmallow-drinks-are-coming-this-week-and-we-tried-them-12280571",
-        "https://www.yahoo.com/lifestyle/food-drink/articles/marshmallow-cold-foam-starbucks-big-191439848.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQihPTQE2vDXmoKTU-bS0TFXrM50USpDEaUg67X6fsyOn_V5-ZbcvuOSplaX9M",
-      "image_credit": "Starbucks",
-      "news": [
-        {
-          "url": "https://about.starbucks.com/stories/2026/starbucks-launches-snowcap-marshmallow-drink-collection-and-original-bearista-glass-cold-cup/",
-          "title": "Starbucks launches Snowcap Marshmallow drink collection and Original Bearista Glass Cold Cup",
-          "publisher": "Starbucks",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQihPTQE2vDXmoKTU-bS0TFXrM50USpDEaUg67X6fsyOn_V5-ZbcvuOSplaX9M"
-        },
-        {
-          "url": "https://people.com/starbucks-snowcap-marshmallow-drinks-are-coming-this-week-and-we-tried-them-12280571",
-          "title": "Starbucks’ Snowcap Marshmallow Drinks Are Coming This Week — and We Tried Them",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPCL5VDZonqvcw0Ep5yfRbsfVTA6RjMzUxTiEkbvcCNucCoL6Loy7DjNs6-3o"
-        },
-        {
-          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/marshmallow-cold-foam-starbucks-big-191439848.html",
-          "title": "Marshmallow cold foam is Starbucks' big holiday move this year — here's what's new",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGFDKln_gO4MDWlCwIg3Y6uIg3DvyBr6rxYL21MhqHUP3aGea4D36PHYXzy3k"
-        }
-      ]
-    },
-    {
-      "query": "deportation",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T20:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
-        "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
-        "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
-          "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4"
-        },
-        {
-          "url": "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
-          "title": "The New York Times. . One mother’s sudden deportation to Sierra Leone, a country she had never been to, shattered an Iowa family. Her son, a 19-year-old named Esoumaila Diallo, dro",
-          "publisher": "Facebook",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc5CClZfjWLM6e88pzao2rxT_jkbXoSO1IkOTgh96jZWt4Zkw1k5VvK7ZgnDY"
-        },
-        {
-          "url": "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html",
-          "title": "Video: Their Mother Was Deported to Sierra Leone. She’d Never Been There.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKkk7UVkUKyPIaIh4x2KCgsjbXRFurjyh8N18ZhASmAg_RlxqG7RB-NGtPahY"
-        }
-      ]
-    },
-    {
-      "query": "steven okert",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T20:20:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/news/taj-bradley-extension-with-twins",
-        "https://sports.yahoo.com/mlb/articles/twins-lefty-reliever-signing-steven-204022788.html",
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/twins-sign-reliever-okert-to-a-one-year-deal"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSohKY49O_-kxzt8f3eJYvSSO92dBHgoY8jcRsAtCn7RuSs1xj8ZLDrkTASPZw",
-      "image_credit": "MLB.com",
-      "news": [
-        {
-          "url": "https://www.mlb.com/news/taj-bradley-extension-with-twins",
-          "title": "Breakout hurler Bradley, Twins agree on 5-year extension (report)",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSohKY49O_-kxzt8f3eJYvSSO92dBHgoY8jcRsAtCn7RuSs1xj8ZLDrkTASPZw"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/twins-lefty-reliever-signing-steven-204022788.html",
-          "title": "Twins get their lefty reliever by signing Steven Okert as spending continues",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgVWvUEPSaN6ePROOa2rGQWGQ_EsCtdUBZHy6XRHXVIkm5PRkppo9DOkZiYD4"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/twins-sign-reliever-okert-to-a-one-year-deal",
-          "title": "Twins sign reliever Okert to a one-year deal",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
-        }
-      ]
-    },
-    {
-      "query": "trader joe's tote bag",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T20:20:00Z",
-      "related_news_urls": [
-        "https://www.delish.com/food-news/a74554476/trader-joes-jewel-tone-mini-tote-bags-december-2026/",
-        "https://people.com/trader-joe-s-is-releasing-new-jewel-tone-mini-totes-for-the-holidays-what-to-know-12289329",
-        "https://www.rgj.com/story/news/money/business/2026/11/27/trader-joes-confirms-jewel-tone-large-mini-canvas-tote-bags/92985930007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSllfEVLYvIEdxzu7vy11cGnW3375bKR2uvFu1VjU9QwjJLYD6GnbGEJQi5Ebo",
-      "image_credit": "Delish",
-      "news": [
-        {
-          "url": "https://www.delish.com/food-news/a74554476/trader-joes-jewel-tone-mini-tote-bags-december-2026/",
-          "title": "Trader Joe’s Just Confirmed New $2.99 Mini Totes—But Shoppers Are Divided On The Colors",
-          "publisher": "Delish",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSllfEVLYvIEdxzu7vy11cGnW3375bKR2uvFu1VjU9QwjJLYD6GnbGEJQi5Ebo"
-        },
-        {
-          "url": "https://people.com/trader-joe-s-is-releasing-new-jewel-tone-mini-totes-for-the-holidays-what-to-know-12289329",
-          "title": "Trader Joe’s Is Releasing New ‘Jewel Tone’ Mini Totes for the Holidays: What to Know",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu6d3pXHhKdP9ZBe4GOApaMWB3OBmAZ-ikzxIHgT0lqpZraNCrTxYeefZa5D0"
-        },
-        {
-          "url": "https://www.rgj.com/story/news/money/business/2026/11/27/trader-joes-confirms-jewel-tone-large-mini-canvas-tote-bags/92985930007/",
-          "title": "Trader Joe's confirms new jewel tone canvas tote bags for December",
-          "publisher": "Reno Gazette Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-eo80D_5Uo69k7D45wKjAgkpngw5FkAHuwgArSEc038__XQb6Zm2R6D5iytw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlQ7Nkp8iRyc100rwBlcRQfA9qDC_qjLq75KKejSMQgo5GUWeZJ0ZMeD7JQCA"
         }
       ]
     }
