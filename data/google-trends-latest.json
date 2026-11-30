@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T18:33:39.353210Z",
+  "checked_at": "2026-11-30T19:01:18.608466Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "michael penix jr",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T18:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-have-given-no-thought-to-a-quarterback-change",
+        "https://www.ajc.com/sports/2026/11/ken-sugiura-michael-penix-jr-not-falcons-answer/",
+        "https://www.cbssports.com/nfl/news/nfl-cover-32-falcons-michael-penix-plus-game-balls-biggest-gaffes-week-12/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA_GRi4kUCwaSIIcaZd5vncobsEQDsBx7i884LVRSCuj6bKB-kG4Ua7x8P3Lo",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-have-given-no-thought-to-a-quarterback-change",
+          "title": "Falcons have given no thought to a quarterback change",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA_GRi4kUCwaSIIcaZd5vncobsEQDsBx7i884LVRSCuj6bKB-kG4Ua7x8P3Lo"
+        },
+        {
+          "url": "https://www.ajc.com/sports/2026/11/ken-sugiura-michael-penix-jr-not-falcons-answer/",
+          "title": "Ken Sugiura: Michael Penix Jr. looking little like the Falcons’ answer",
+          "publisher": "The Atlanta Journal-Constitution",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdX66Y7hoTw78Ag0kBpWehukFUZZF7IzI9wy-OHlsZ8ISXEAwRK9P6HsZ-q0M"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/nfl-cover-32-falcons-michael-penix-plus-game-balls-biggest-gaffes-week-12/",
+          "title": "Cover 32: Add Falcons to 7 teams in QB market, plus game balls, biggest gaffes from Week 12",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIaIPUdX6zbFIyhbD6M6WEzaqRKNyOAR33whEbiLz1QpXfGFJ39UGiN83LuAM"
+        }
+      ]
+    },
+    {
+      "query": "daniel jones falcons",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T18:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
+        "https://www.usatoday.com/story/sports/nfl/falcons/2026/11/30/daniel-jones-atlanta-falcons-quarterback/93014244007/",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/macdonald-everything-is-on-the-table-at-qb"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu-Km8y64QVE6Kcv0nJAxUGKkEbu01ajX0WLV65NOYftHfZl_3o_ZsEjQwmyM",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
+          "title": "Former Colts QB Daniel Jones signing with Falcons, sources say",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu-Km8y64QVE6Kcv0nJAxUGKkEbu01ajX0WLV65NOYftHfZl_3o_ZsEjQwmyM"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/falcons/2026/11/30/daniel-jones-atlanta-falcons-quarterback/93014244007/",
+          "title": "Daniel Jones lands back in NFL, agrees to deal with Falcons",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5LNgkBJKXSaDpbS8XzjljAepmOnW8rrl8pBV_Robt8IuRsdCytbA4PYV9sfk"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/macdonald-everything-is-on-the-table-at-qb",
+          "title": "Macdonald: ‘Everything is on the table’ at QB",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1xDxRKPXI-8H9qPK3LR4MX6ycgXp9YTD31YtW_b1pvyysGUHGpKTX4UuLWxU"
+        }
+      ]
+    },
+    {
+      "query": "adam schefter",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T18:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/aaron-rodgers-no-suitors-free-agent-qb-steelers-exit",
+        "https://bleacherreport.com/articles/25539471-nfl-coach-says-itll-be-commonly-held-belief-aaron-rodgers-tried-do-it-right-way",
+        "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSocAyNoJs1RRtGMwjNhbMlbU_Om9NDxUhJJ4YBruOtzqulDXyEWJTnef0eWgo",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/aaron-rodgers-no-suitors-free-agent-qb-steelers-exit",
+          "title": "NFL Network: No suitors currently for free-agent QB Aaron Rodgers after Steelers exit",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSocAyNoJs1RRtGMwjNhbMlbU_Om9NDxUhJJ4YBruOtzqulDXyEWJTnef0eWgo"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25539471-nfl-coach-says-itll-be-commonly-held-belief-aaron-rodgers-tried-do-it-right-way",
+          "title": "NFL Coach Says It'll Be 'A Commonly Held Belief' Aaron Rodgers 'Tried to Do it the Right Way'",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmEOfMSUQznR0znSpQJQSnlrT-PDOzCC_2FxCwH-Pq-DCI9xuPWm_ZW3j8924"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history",
+          "title": "Steelers' confidence in QB Mason Rudolph born from experience, history",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoszZC2rHkpWDUWofYdtdXKHEqO9SOITmYrQ5g2-BbCtPlFYGJhqTxognBtkE"
+        }
+      ]
+    },
+    {
+      "query": "grand theft auto online",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T18:20:00Z",
+      "related_news_urls": [
+        "https://www.complex.com/pop-culture/a/backwoodsaltar/gta-6-lucia-actor-thanksgiving",
+        "https://www.golocalprov.com/lifestyle/a-rhode-islander-has-a-starring-role-in-grand-theft-auto-6",
+        "https://www.scmp.com/magazines/style/people/icons-influencers/article/3375613/meet-voice-actors-behind-jason-and-lucia-grand-theft-auto-vi-dylan-rourke-and-manni-l-perez"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxtsajgQI8w1aa_f9TtTSXGK91-_6-7ggBqXQ3XX8QegRCn-u2daNJRer0A_Q",
+      "image_credit": "Complex",
+      "news": [
+        {
+          "url": "https://www.complex.com/pop-culture/a/backwoodsaltar/gta-6-lucia-actor-thanksgiving",
+          "title": "'GTA VI' Lucia Actor Manni L. Perez Shares Thanksgiving Message to Fans: 'I Am Beyond Grateful'",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxtsajgQI8w1aa_f9TtTSXGK91-_6-7ggBqXQ3XX8QegRCn-u2daNJRer0A_Q"
+        },
+        {
+          "url": "https://www.golocalprov.com/lifestyle/a-rhode-islander-has-a-starring-role-in-grand-theft-auto-6",
+          "title": "A Rhode Islander Has a Starring Role in Grand Theft Auto 6",
+          "publisher": "Go Local Prov",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3jD5chmM9Xc4y1j1y0R1RfzqjkmCb6vueQRJd1kxauWaEENVfYLZwl4IbZnk"
+        },
+        {
+          "url": "https://www.scmp.com/magazines/style/people/icons-influencers/article/3375613/meet-voice-actors-behind-jason-and-lucia-grand-theft-auto-vi-dylan-rourke-and-manni-l-perez",
+          "title": "Meet Dylan Rourke and Manni L. Perez aka Jason and Lucia in Grand Theft Auto VI",
+          "publisher": "South China Morning Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGRseIyykt7ZxXBsbfli4rADxx2FRXZEZeoiKQJAMG9fG3ega68t0Ft5zP53Y"
+        }
+      ]
+    },
     {
       "query": "göztepe vs trabzonspor standings",
       "approx_searches": "500+",
@@ -46,33 +186,33 @@
       "approx_searches": "1000+",
       "published_at": "2026-11-30T18:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50323301/tcu-candidates-personnel-recruits",
-        "https://www.yahoo.com/news/articles/tcu-coaching-landman-deadly-wise-221017913.html",
-        "https://www.houstonchronicle.com/sports/college/article/sonny-dykes-fired-tcu-22544546.php"
+        "https://247sports.com/college/maryland/article/maryland-football-down-to-three-candidates-and-pressing-for-a-decision-soon-per-report-293632831/",
+        "https://www.testudotimes.com/maryland-terps-news/96251/mm-11-30-coaching-landscape-clears-while-maryland-football-remains-in-search",
+        "https://www.newsbreak.com/essentially-sports-363861119/5031745019142-maryland-has-already-found-mike-locksley-s-replacement-and-it-s-not-brian-kelly-per-rumors"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2kXCxAfCZx1NfsCg6Y_Yu2cjwx8zrD-7oSSXsKd7Uaz9K8lIO0QhstZELj-s",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXxVTwYKGde5I3iHFP2V48zifB_RDvg6R7TIhHUjUQkNFGhDKhU6wc1JUEamA",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50323301/tcu-candidates-personnel-recruits",
-          "title": "Who are the candidates and what are the priorities after TCU fired Sonny Dykes?",
-          "publisher": "ESPN",
+          "url": "https://247sports.com/college/maryland/article/maryland-football-down-to-three-candidates-and-pressing-for-a-decision-soon-per-report-293632831/",
+          "title": "Maryland football down to three candidates and pressing for a decision soon, per report",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2kXCxAfCZx1NfsCg6Y_Yu2cjwx8zrD-7oSSXsKd7Uaz9K8lIO0QhstZELj-s"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXxVTwYKGde5I3iHFP2V48zifB_RDvg6R7TIhHUjUQkNFGhDKhU6wc1JUEamA"
         },
         {
-          "url": "https://www.yahoo.com/news/articles/tcu-coaching-landman-deadly-wise-221017913.html",
-          "title": "TCU coaching, Landman & a deadly Wise County standoff. Today’s top stories",
-          "publisher": "Yahoo",
+          "url": "https://www.testudotimes.com/maryland-terps-news/96251/mm-11-30-coaching-landscape-clears-while-maryland-football-remains-in-search",
+          "title": "MM 11.30: College football coaching landscape clears, but Maryland football remains without answer",
+          "publisher": "Testudo Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa-OuSEdDEKo13j3XRAue6qSOXbMVocJc_tYH997UHhvWHOuNPBQTdUo0BoQo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy825nGMIGb0f9z1hxgPt6XNOcTuf1HmUYB9vXTNYtNPfYeckOqh-DrB3YGzo"
         },
         {
-          "url": "https://www.houstonchronicle.com/sports/college/article/sonny-dykes-fired-tcu-22544546.php",
-          "title": "TCU fires football coach Sonny Dykes with one game left in regular season",
-          "publisher": "Houston Chronicle",
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5031745019142-maryland-has-already-found-mike-locksley-s-replacement-and-it-s-not-brian-kelly-per-rumors",
+          "title": "Maryland Has Already Found Mike Locksley’s Replacement, and It’s Not Brian Kelly, per Rumors",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkAdERDrRiBJ3ccyfaFk9pT2_-bZMUeGAOZ3FqIJ5KcFOq55tiLdnKaOGEW38"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdqtqNPz0ZodNNx5qplpkix4o_m-xnR-s88JDAqNTQ8JKMk53qAxAbIGAW0_Y"
         }
       ]
     },
@@ -112,41 +252,6 @@
       ]
     },
     {
-      "query": "visa bulletin",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T18:00:00Z",
-      "related_news_urls": [
-        "https://www.newsweek.com/green-card-update-shows-applicants-with-biggest-gains-full-list-of-changes-12776544",
-        "https://timesofindia.indiatimes.com/world/us/us-visa-bulletin-december-2026-six-month-jump-for-indians-in-sibling-green-card-queue-but-no-good-news-for-employment-based-applicants-as-eb-1-eb-2-eb-3-dates-remain-unchanged/articleshow/136294784.cms",
-        "https://yen.com.gh/world/us/316614-us-government-list-4-countries-facing-25-year-long-wait-green-card/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSp1fqGZJ-arrDei988JNvAfmc9Flju7yZUvdQzri1deysjRzIIJJ8Yjf95go",
-      "image_credit": "Newsweek",
-      "news": [
-        {
-          "url": "https://www.newsweek.com/green-card-update-shows-applicants-with-biggest-gains-full-list-of-changes-12776544",
-          "title": "Green Card Update Shows Applicants With Biggest Gains: Full List of Changes",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSp1fqGZJ-arrDei988JNvAfmc9Flju7yZUvdQzri1deysjRzIIJJ8Yjf95go"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/world/us/us-visa-bulletin-december-2026-six-month-jump-for-indians-in-sibling-green-card-queue-but-no-good-news-for-employment-based-applicants-as-eb-1-eb-2-eb-3-dates-remain-unchanged/articleshow/136294784.cms",
-          "title": "US Visa Bulletin December 2026: Six-month jump for Indians in sibling Green Card queue but no good news f",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoBFO3YyzQOgIAcGs6VfYodL7GfSeDZEmp8vMvV1n9RBZG3awJE5bryfQEiHM"
-        },
-        {
-          "url": "https://yen.com.gh/world/us/316614-us-government-list-4-countries-facing-25-year-long-wait-green-card/",
-          "title": "US government lists four countries facing up to 25-year long wait for green card",
-          "publisher": "Yen News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUL5p8fqrkvBiDGVWNf1miiTGhuIA9PtCFfSwftrPw7UM3mRAYJvTFe7Q7KkE"
-        }
-      ]
-    },
-    {
       "query": "süper lig",
       "approx_searches": "500+",
       "published_at": "2026-11-30T18:00:00Z",
@@ -182,6 +287,41 @@
       ]
     },
     {
+      "query": "visa bulletin",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T18:00:00Z",
+      "related_news_urls": [
+        "https://www.newsweek.com/green-card-update-shows-applicants-with-biggest-gains-full-list-of-changes-12776544",
+        "https://timesofindia.indiatimes.com/world/us/us-visa-bulletin-december-2026-six-month-jump-for-indians-in-sibling-green-card-queue-but-no-good-news-for-employment-based-applicants-as-eb-1-eb-2-eb-3-dates-remain-unchanged/articleshow/136294784.cms",
+        "https://yen.com.gh/world/us/316614-us-government-list-4-countries-facing-25-year-long-wait-green-card/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSp1fqGZJ-arrDei988JNvAfmc9Flju7yZUvdQzri1deysjRzIIJJ8Yjf95go",
+      "image_credit": "Newsweek",
+      "news": [
+        {
+          "url": "https://www.newsweek.com/green-card-update-shows-applicants-with-biggest-gains-full-list-of-changes-12776544",
+          "title": "Green Card Update Shows Applicants With Biggest Gains: Full List of Changes",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSp1fqGZJ-arrDei988JNvAfmc9Flju7yZUvdQzri1deysjRzIIJJ8Yjf95go"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/world/us/us-visa-bulletin-december-2026-six-month-jump-for-indians-in-sibling-green-card-queue-but-no-good-news-for-employment-based-applicants-as-eb-1-eb-2-eb-3-dates-remain-unchanged/articleshow/136294784.cms",
+          "title": "US Visa Bulletin December 2026: Six-month jump for Indians in sibling Green Card queue but no good news f",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoBFO3YyzQOgIAcGs6VfYodL7GfSeDZEmp8vMvV1n9RBZG3awJE5bryfQEiHM"
+        },
+        {
+          "url": "https://yen.com.gh/world/us/316614-us-government-list-4-countries-facing-25-year-long-wait-green-card/",
+          "title": "US government lists four countries facing up to 25-year long wait for green card",
+          "publisher": "Yen News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUL5p8fqrkvBiDGVWNf1miiTGhuIA9PtCFfSwftrPw7UM3mRAYJvTFe7Q7KkE"
+        }
+      ]
+    },
+    {
       "query": "ncaa division i football bowl subdivision",
       "approx_searches": "2000+",
       "published_at": "2026-11-30T17:50:00Z",
@@ -213,146 +353,6 @@
           "publisher": "Bleacher Report",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRons4RXXT5R21vT1b6smIvkZgiFHHtxGgquhF3kfsUz9rLqkvEfgageKDbVvA"
-        }
-      ]
-    },
-    {
-      "query": "nick pivetta",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T17:40:00Z",
-      "related_news_urls": [
-        "https://redbirdrants.com/bailey-ober-and-nick-pivetta-are-perfect-pitchers-for-busch-stadium-and-the-cardinals",
-        "https://www.si.com/mlb/brewers/onsi/brewers-in-serious-talks-to-sign-ex-padres-star-in-surprise-move-pat3",
-        "https://www.mlbtraderumors.com/2026/11/brewers-in-talks-with-nick-pivetta.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcDGnSZR0hPh9XiXOuCNd5mwjqgFwcTPuP4q4rBsf64VbDY8enutdnHoyIlnA",
-      "image_credit": "Redbird Rants",
-      "news": [
-        {
-          "url": "https://redbirdrants.com/bailey-ober-and-nick-pivetta-are-perfect-pitchers-for-busch-stadium-and-the-cardinals",
-          "title": "Bailey Ober and Nick Pivetta are perfect pitchers for Busch Stadium and the Cardinals",
-          "publisher": "Redbird Rants",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcDGnSZR0hPh9XiXOuCNd5mwjqgFwcTPuP4q4rBsf64VbDY8enutdnHoyIlnA"
-        },
-        {
-          "url": "https://www.si.com/mlb/brewers/onsi/brewers-in-serious-talks-to-sign-ex-padres-star-in-surprise-move-pat3",
-          "title": "Brewers in 'Serious Talks' to Sign Ex-Padres Star in Surprise Move",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLeUdm8p7WkYBYrzpVTx41MATjSbZTiws_4bu7E1d_UZfiQfU7ho7pBzoHp7U"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/brewers-in-talks-with-nick-pivetta.html",
-          "title": "Brewers In Talks With Nick Pivetta",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH56OIJ8YAHxCes7K-IRrStebaycO9D-64DfctTOuzwWv9mjYs8hbG0DYatuc"
-        }
-      ]
-    },
-    {
-      "query": "bearista glass cold cup",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T17:40:00Z",
-      "related_news_urls": [
-        "https://about.starbucks.com/stories/2026/starbucks-launches-snowcap-marshmallow-drink-collection-and-original-bearista-glass-cold-cup/",
-        "https://www.10tv.com/article/news/nation-world/starbucks-new-holiday-drinks-snowcap-marshmallow-collection-bearista-glass-cold-cup/507-c4abd044-4bef-47b6-ac84-97d089e3fd07",
-        "https://www.usatoday.com/story/food/beverages/coffee-tea/2026/11/30/starbucks-bearista-cold-cup-cupholder/92958603007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQihPTQE2vDXmoKTU-bS0TFXrM50USpDEaUg67X6fsyOn_V5-ZbcvuOSplaX9M",
-      "image_credit": "Starbucks",
-      "news": [
-        {
-          "url": "https://about.starbucks.com/stories/2026/starbucks-launches-snowcap-marshmallow-drink-collection-and-original-bearista-glass-cold-cup/",
-          "title": "Starbucks launches Snowcap Marshmallow drink collection and Original Bearista Glass Cold Cup",
-          "publisher": "Starbucks",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQihPTQE2vDXmoKTU-bS0TFXrM50USpDEaUg67X6fsyOn_V5-ZbcvuOSplaX9M"
-        },
-        {
-          "url": "https://www.10tv.com/article/news/nation-world/starbucks-new-holiday-drinks-snowcap-marshmallow-collection-bearista-glass-cold-cup/507-c4abd044-4bef-47b6-ac84-97d089e3fd07",
-          "title": "What to know about Starbucks' new holiday drinks arriving Tuesday",
-          "publisher": "10tv.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3pZ1Pl_j3a2EiCeoe_NtYl8K9poDyLWpWryCK1aPjaUberiIzHc4WCxCQ1A0"
-        },
-        {
-          "url": "https://www.usatoday.com/story/food/beverages/coffee-tea/2026/11/30/starbucks-bearista-cold-cup-cupholder/92958603007/",
-          "title": "Buckle up. Starbucks debuts seat belt cupholder for Bearista cold cups",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSddyk1_O6Tm9DQQVyO5uDwnABD4pawujq_F6i1IGIvKAZYzsDZG-DxsCGeR9o"
-        }
-      ]
-    },
-    {
-      "query": "beşiktaş vs galatasaray",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T17:30:00Z",
-      "related_news_urls": [
-        "https://www.hurriyet.com.tr/sporarena/live-besiktas-galatasaray-super-lig-derbi-maci-43395619",
-        "https://www.ntvspor.net/futbol/galeri-vincenzo-italiano-ndidi-ve-poku-hamlelelerini-acikladi-433936",
-        "https://www.aspor.com.tr/video/milli-takim/sergen-yalcin-dolmabahcede"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr8HuidB8nZLGB6L3viFb2qd7HIVlWjbSgVG8zqtAGyJJMqEti3R8ik7hT8eg",
-      "image_credit": "Hürriyet",
-      "news": [
-        {
-          "url": "https://www.hurriyet.com.tr/sporarena/live-besiktas-galatasaray-super-lig-derbi-maci-43395619",
-          "title": "🔴 CANLI | Beşiktaş Galatasaray (Süper Lig derbi maçı)",
-          "publisher": "Hürriyet",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr8HuidB8nZLGB6L3viFb2qd7HIVlWjbSgVG8zqtAGyJJMqEti3R8ik7hT8eg"
-        },
-        {
-          "url": "https://www.ntvspor.net/futbol/galeri-vincenzo-italiano-ndidi-ve-poku-hamlelelerini-acikladi-433936",
-          "title": "Vincenzo Italiano Ndidi ve Poku hamlelelerini açıkladı",
-          "publisher": "NTVSpor",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQztx87XHF0SCpnXJYq8XaZytMb1R9jUwo--YtQ-bqXa-YztX-kRYbQUZ00rFg"
-        },
-        {
-          "url": "https://www.aspor.com.tr/video/milli-takim/sergen-yalcin-dolmabahcede",
-          "title": "Sergen Yalçın Dolmabahçe’de! - A Spor",
-          "publisher": "A Spor",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUI0TEA1JMdoQFw-wZL5q4tG_yXSdcCyXnjBxOYmf8uS0W5i_agCocQuzxXeQ"
-        }
-      ]
-    },
-    {
-      "query": "drake lindsey",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T17:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50646195/minnesota-qb-drake-lindsey-planning-enter-transfer-portal",
-        "https://www.startribune.com/drake-lindsey-transfer-portal-minnesota-gophers-football-pj-fleck-nil-money-qb-depth-chart-roster/601928524",
-        "https://sports.yahoo.com/college-football/articles/minnesota-qb-drake-lindsey-plans-172124127.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOvfSXQ3rHO0bT3kl4WHYW5VEvEEefGbxyfi0j2oimjmD8c8src69mjCHSs3U",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50646195/minnesota-qb-drake-lindsey-planning-enter-transfer-portal",
-          "title": "Minnesota QB Drake Lindsey planning to enter transfer portal",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOvfSXQ3rHO0bT3kl4WHYW5VEvEEefGbxyfi0j2oimjmD8c8src69mjCHSs3U"
-        },
-        {
-          "url": "https://www.startribune.com/drake-lindsey-transfer-portal-minnesota-gophers-football-pj-fleck-nil-money-qb-depth-chart-roster/601928524",
-          "title": "Scoggins: Drake Lindsey’s transfer from Gophers goes deeper than dollars",
-          "publisher": "Star Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0Rh-O81qFrTybih0d_1j_-r2IFMuII4chNKyseQoqTTq4YCPtKMsStncwSdo"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/minnesota-qb-drake-lindsey-plans-172124127.html",
-          "title": "Minnesota QB Drake Lindsey plans to enter NCAA transfer portal",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmMbt_d7b_3uhtXaD_qX_ugrhzcJQWaR1RosYoz8ePg5wur0knegUz3Nnr62Y"
         }
       ]
     }
