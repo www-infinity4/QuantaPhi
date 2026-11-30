@@ -3,16 +3,121 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T19:01:18.608466Z",
+  "checked_at": "2026-11-30T19:31:12.429642Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "cagliari vs milan",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T19:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cx1l0j619815t",
+        "https://sports.yahoo.com/soccer/articles/cagliari-vs-ac-milan-official-182700873.html",
+        "https://sempremilan.com/why-amorim-rely-moreira-cagliari"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cx1l0j619815t",
+          "title": "Cagliari vs AC Milan: Italian Serie A stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/cagliari-vs-ac-milan-official-182700873.html",
+          "title": "CAGLIARI vs. AC MILAN: THE OFFICIAL LINE-UPS",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRfvy26dH3NsKP6ELMHtDeDL0edqU68usurZHAHh-nJTZiO7yVVUquU7usUXc"
+        },
+        {
+          "url": "https://sempremilan.com/why-amorim-rely-moreira-cagliari",
+          "title": "GdS: Why Amorim will rely on Moreira to maintain ‘Champions League pace’ vs. Cagliari",
+          "publisher": "SempreMilan",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJHpQ-UIKVDDk_89YZfoj-qxcDewiI702OO5DJq74NCn20CJ12ONVhpaGytZc"
+        }
+      ]
+    },
+    {
+      "query": "connor wong",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T18:50:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/pirates-insider-taking-a-closer-look-at-newest-additions-connor-wong-jp-sears",
+        "https://sports.yahoo.com/mlb/articles/pirates-sign-4-54-era-190845706.html",
+        "https://www.post-gazette.com/sports/pirates/pirates-sign-jp-sears-connor-wong-3RR6U3ANNJAEDK6KZQ5PJ7FWCY/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3wQxEuidBQBrxrTZ9Ce4xfugCcrcNuxzEqAPTr9E9ssP6mAomPXFrthNjrEM",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/pirates-insider-taking-a-closer-look-at-newest-additions-connor-wong-jp-sears",
+          "title": "Pirates Insider: Taking a closer look at newest additions Connor Wong, JP Sears",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3wQxEuidBQBrxrTZ9Ce4xfugCcrcNuxzEqAPTr9E9ssP6mAomPXFrthNjrEM"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/pirates-sign-4-54-era-190845706.html",
+          "title": "Pirates sign 4.54 ERA starting pitcher who made MLB debut with Yankees",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmULZ0Qk6fojMt8Y7aFzT4cqXieepVy789LGSrK9noBC7come9TUK3Z4TV6yE"
+        },
+        {
+          "url": "https://www.post-gazette.com/sports/pirates/pirates-sign-jp-sears-connor-wong-3RR6U3ANNJAEDK6KZQ5PJ7FWCY/",
+          "title": "The Pirates make their first major league free agent signings, adding lefty JP Sears and catcher Connor Wong",
+          "publisher": "Pittsburgh Post-Gazette",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKCgwgdwPlJvcl9eHoHVdAmaMv7XepM9f6dbZ9f9teG2ikJMUjJ--CmBKgWTI"
+        }
+      ]
+    },
+    {
+      "query": "jamar cain",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-30T18:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46",
+        "https://www.cbsnews.com/colorado/news/jamar-cain-dead-denver-broncos-defensive-line-coach/",
+        "https://www.denverpost.com/2026/11/30/broncos-jamar-cain-dead/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA13dZkB9_JhP70agu6VoEn-aW1GxhL2BKEtODr8HnN3-TbmbEXuUnE9XioM8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50646697/broncos-defensive-line-coach-jamar-cain-dies-46",
+          "title": "Broncos defensive line coach Jamar Cain dies at 46",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA13dZkB9_JhP70agu6VoEn-aW1GxhL2BKEtODr8HnN3-TbmbEXuUnE9XioM8"
+        },
+        {
+          "url": "https://www.cbsnews.com/colorado/news/jamar-cain-dead-denver-broncos-defensive-line-coach/",
+          "title": "Jamar Cain, Denver Broncos defensive line coach, dies at 46",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTysVKjoF-XccIoJ7HYs18u-xsL2XEXstq1dLRAhcDEdpCe28uBhy-GUj7Avt4"
+        },
+        {
+          "url": "https://www.denverpost.com/2026/11/30/broncos-jamar-cain-dead/",
+          "title": "Broncos defensive line coach Jamar Cain dead at 46",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwD6GHjjRtSH1LY862GBCYVUYLXr7STRLIVlob3NZjsv51iGdRNVIWJx7Ti94"
+        }
+      ]
+    },
     {
       "query": "michael penix jr",
       "approx_searches": "1000+",
       "published_at": "2026-11-30T18:40:00Z",
       "related_news_urls": [
         "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-have-given-no-thought-to-a-quarterback-change",
-        "https://www.ajc.com/sports/2026/11/ken-sugiura-michael-penix-jr-not-falcons-answer/",
+        "https://www.nfl.com/news/falcons-face-critical-questions-at-quarterback-as-michael-penix-jr-s-slump-continues",
         "https://www.cbssports.com/nfl/news/nfl-cover-32-falcons-michael-penix-plus-game-balls-biggest-gaffes-week-12/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA_GRi4kUCwaSIIcaZd5vncobsEQDsBx7i884LVRSCuj6bKB-kG4Ua7x8P3Lo",
@@ -26,11 +131,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA_GRi4kUCwaSIIcaZd5vncobsEQDsBx7i884LVRSCuj6bKB-kG4Ua7x8P3Lo"
         },
         {
-          "url": "https://www.ajc.com/sports/2026/11/ken-sugiura-michael-penix-jr-not-falcons-answer/",
-          "title": "Ken Sugiura: Michael Penix Jr. looking little like the Falcons’ answer",
-          "publisher": "The Atlanta Journal-Constitution",
+          "url": "https://www.nfl.com/news/falcons-face-critical-questions-at-quarterback-as-michael-penix-jr-s-slump-continues",
+          "title": "Falcons face critical questions at quarterback as Michael Penix Jr.'s slump continues",
+          "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdX66Y7hoTw78Ag0kBpWehukFUZZF7IzI9wy-OHlsZ8ISXEAwRK9P6HsZ-q0M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0Iv5XhvIrkFfdoFR8YBYiVNkja9DtJzGosEFIovPKKcAmGtygutio0yuE0CE"
         },
         {
           "url": "https://www.cbssports.com/nfl/news/nfl-cover-32-falcons-michael-penix-plus-game-balls-biggest-gaffes-week-12/",
@@ -42,13 +147,48 @@
       ]
     },
     {
+      "query": "new massachusetts license",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-30T18:30:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/11/30/metro/healey-new-drivers-license-design/",
+        "https://whdh.com/news/new-look-for-massachusetts-drivers-licenses-and-state-ids-released/",
+        "https://patch.com/massachusetts/across-ma/ma-unveils-new-state-drivers-licenses-id-card-designs-what-know"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpJC35oGc6Sp6pXBBz6OltQjzELUpnUr_D3Hfr7-M4xm8iYR3tH-qPagDWjtQ",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/11/30/metro/healey-new-drivers-license-design/",
+          "title": "Governor Healey rolls out new driver’s license and state ID designs",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpJC35oGc6Sp6pXBBz6OltQjzELUpnUr_D3Hfr7-M4xm8iYR3tH-qPagDWjtQ"
+        },
+        {
+          "url": "https://whdh.com/news/new-look-for-massachusetts-drivers-licenses-and-state-ids-released/",
+          "title": "New look for Massachusetts driver’s licenses and state IDs released",
+          "publisher": "WHDH",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwS_Hp-5XsRNhxjpQ3yVZCVF4Yb_YceJbdog74Kzq_ogi5ur2nekqtnnp3KXU"
+        },
+        {
+          "url": "https://patch.com/massachusetts/across-ma/ma-unveils-new-state-drivers-licenses-id-card-designs-what-know",
+          "title": "MA Unveils New State Driver's Licenses, ID Card Designs: What To Know",
+          "publisher": "Patch",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Cokyvgi45F2O56R8oSJbV_cn4QtuDxjZ0E6fiO9Gg5nt3irm3Brkhwme4uo"
+        }
+      ]
+    },
+    {
       "query": "daniel jones falcons",
       "approx_searches": "1000+",
       "published_at": "2026-11-30T18:30:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50646527/former-colts-qb-daniel-jones-signing-falcons-sources-say",
         "https://www.usatoday.com/story/sports/nfl/falcons/2026/11/30/daniel-jones-atlanta-falcons-quarterback/93014244007/",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/macdonald-everything-is-on-the-table-at-qb"
+        "https://bleacherreport.com/articles/25539583-aaron-rodgers-updated-nfl-landing-spots-after-daniel-jones-signs-falcons-contract"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu-Km8y64QVE6Kcv0nJAxUGKkEbu01ajX0WLV65NOYftHfZl_3o_ZsEjQwmyM",
       "image_credit": "ESPN",
@@ -68,11 +208,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5LNgkBJKXSaDpbS8XzjljAepmOnW8rrl8pBV_Robt8IuRsdCytbA4PYV9sfk"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/macdonald-everything-is-on-the-table-at-qb",
-          "title": "Macdonald: ‘Everything is on the table’ at QB",
-          "publisher": "NBC Sports",
+          "url": "https://bleacherreport.com/articles/25539583-aaron-rodgers-updated-nfl-landing-spots-after-daniel-jones-signs-falcons-contract",
+          "title": "Aaron Rodgers' Updated NFL Landing Spots After Daniel Jones Signs Falcons Contract",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1xDxRKPXI-8H9qPK3LR4MX6ycgXp9YTD31YtW_b1pvyysGUHGpKTX4UuLWxU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs37e1daToVVzKToJU6FfnSyI1kcbawG5AvhmHYdDjIZ1c14eBZfSOF5EQcls"
         }
       ]
     },
@@ -81,19 +221,19 @@
       "approx_searches": "500+",
       "published_at": "2026-11-30T18:30:00Z",
       "related_news_urls": [
-        "https://www.nfl.com/news/aaron-rodgers-no-suitors-free-agent-qb-steelers-exit",
+        "https://sports.yahoo.com/nfl/breaking-news/article/im-tired-of-your-bulls-report-details-what-happened-with-aaron-rodgers-and-mike-mccarthy-143521855.html",
         "https://bleacherreport.com/articles/25539471-nfl-coach-says-itll-be-commonly-held-belief-aaron-rodgers-tried-do-it-right-way",
         "https://www.espn.com/nfl/story/_/id/50639460/pittsburgh-steelers-confidence-qb-mason-rudolph-history"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSocAyNoJs1RRtGMwjNhbMlbU_Om9NDxUhJJ4YBruOtzqulDXyEWJTnef0eWgo",
-      "image_credit": "NFL.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSI_X9Z0kjil70ET64j8SToBXEi4kZ99U4UtmbD4oKyIHimCsHVbjbiZom6azw",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.nfl.com/news/aaron-rodgers-no-suitors-free-agent-qb-steelers-exit",
-          "title": "NFL Network: No suitors currently for free-agent QB Aaron Rodgers after Steelers exit",
-          "publisher": "NFL.com",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/im-tired-of-your-bulls-report-details-what-happened-with-aaron-rodgers-and-mike-mccarthy-143521855.html",
+          "title": "'I'm tired of your bulls***': Report details what happened with Aaron Rodgers and Mike McCarthy",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSocAyNoJs1RRtGMwjNhbMlbU_Om9NDxUhJJ4YBruOtzqulDXyEWJTnef0eWgo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSI_X9Z0kjil70ET64j8SToBXEi4kZ99U4UtmbD4oKyIHimCsHVbjbiZom6azw"
         },
         {
           "url": "https://bleacherreport.com/articles/25539471-nfl-coach-says-itll-be-commonly-held-belief-aaron-rodgers-tried-do-it-right-way",
@@ -116,103 +256,68 @@
       "approx_searches": "500+",
       "published_at": "2026-11-30T18:20:00Z",
       "related_news_urls": [
-        "https://www.complex.com/pop-culture/a/backwoodsaltar/gta-6-lucia-actor-thanksgiving",
-        "https://www.golocalprov.com/lifestyle/a-rhode-islander-has-a-starring-role-in-grand-theft-auto-6",
-        "https://www.scmp.com/magazines/style/people/icons-influencers/article/3375613/meet-voice-actors-behind-jason-and-lucia-grand-theft-auto-vi-dylan-rourke-and-manni-l-perez"
+        "https://taekim.substack.com/p/buy-take-two-stock-for-the-next-grand",
+        "https://mashable.com/entertainment/gta-6-online-when-coming-out-release-date",
+        "https://tech.yahoo.com/gaming/articles/gta-6-yet-unleash-biggest-181102138.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxtsajgQI8w1aa_f9TtTSXGK91-_6-7ggBqXQ3XX8QegRCn-u2daNJRer0A_Q",
-      "image_credit": "Complex",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_7wffwqY-hygmblueQ9BHrrwR9Pg3Hvvz0PkHKCvAnTDY-_D-6s9ox2JWrtU",
+      "image_credit": "Key Context by Tae Kim",
       "news": [
         {
-          "url": "https://www.complex.com/pop-culture/a/backwoodsaltar/gta-6-lucia-actor-thanksgiving",
-          "title": "'GTA VI' Lucia Actor Manni L. Perez Shares Thanksgiving Message to Fans: 'I Am Beyond Grateful'",
-          "publisher": "Complex",
+          "url": "https://taekim.substack.com/p/buy-take-two-stock-for-the-next-grand",
+          "title": "Buy Take-Two Stock for the Next Grand Theft Auto Online",
+          "publisher": "Key Context by Tae Kim",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxtsajgQI8w1aa_f9TtTSXGK91-_6-7ggBqXQ3XX8QegRCn-u2daNJRer0A_Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_7wffwqY-hygmblueQ9BHrrwR9Pg3Hvvz0PkHKCvAnTDY-_D-6s9ox2JWrtU"
         },
         {
-          "url": "https://www.golocalprov.com/lifestyle/a-rhode-islander-has-a-starring-role-in-grand-theft-auto-6",
-          "title": "A Rhode Islander Has a Starring Role in Grand Theft Auto 6",
-          "publisher": "Go Local Prov",
+          "url": "https://mashable.com/entertainment/gta-6-online-when-coming-out-release-date",
+          "title": "'GTA 6' Online release update: What we know about when it comes out.",
+          "publisher": "Mashable",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3jD5chmM9Xc4y1j1y0R1RfzqjkmCb6vueQRJd1kxauWaEENVfYLZwl4IbZnk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUi4zq73BxfpkihC7AL7fKOz35lfuS-Zdy1P9Lfs-YyzCpSnXyupnxMJqRm3E"
         },
         {
-          "url": "https://www.scmp.com/magazines/style/people/icons-influencers/article/3375613/meet-voice-actors-behind-jason-and-lucia-grand-theft-auto-vi-dylan-rourke-and-manni-l-perez",
-          "title": "Meet Dylan Rourke and Manni L. Perez aka Jason and Lucia in Grand Theft Auto VI",
-          "publisher": "South China Morning Post",
+          "url": "https://tech.yahoo.com/gaming/articles/gta-6-yet-unleash-biggest-181102138.html",
+          "title": "GTA 6 Is Yet to Unleash Its Biggest Game-Changer, Hints Twitch CEO",
+          "publisher": "Yahoo Tech",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGRseIyykt7ZxXBsbfli4rADxx2FRXZEZeoiKQJAMG9fG3ega68t0Ft5zP53Y"
-        }
-      ]
-    },
-    {
-      "query": "göztepe vs trabzonspor standings",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T18:20:00Z",
-      "related_news_urls": [
-        "https://www.fubo.tv/news/soccer/turkish-super-lig/goztepe-vs-trabzonspor-live-stream-how-to-watch-turkish-super-lig-nov-30-2026/",
-        "https://www.beinsports.com/en-us/soccer/sper-lig/articles/live-g-ztepe-vs-trabzonspor-s%C3%BCper-lig-2026-11-30",
-        "https://robinhood.com/us/en/prediction-markets/soccer/events/goztepe-izmir-vs-trabzonspor-nov-30-2026/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFyd9c11TvwobWPeGoiDwgvZ1ufSnwAd6pou-b76xGIyKi9sVbcN6I4VyDO_8",
-      "image_credit": "Fubo",
-      "news": [
-        {
-          "url": "https://www.fubo.tv/news/soccer/turkish-super-lig/goztepe-vs-trabzonspor-live-stream-how-to-watch-turkish-super-lig-nov-30-2026/",
-          "title": "Göztepe vs Trabzonspor Live Stream: How to Watch Turkish Super Lig (Nov. 30, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFyd9c11TvwobWPeGoiDwgvZ1ufSnwAd6pou-b76xGIyKi9sVbcN6I4VyDO_8"
-        },
-        {
-          "url": "https://www.beinsports.com/en-us/soccer/sper-lig/articles/live-g-ztepe-vs-trabzonspor-s%C3%BCper-lig-2026-11-30",
-          "title": "LIVE: Göztepe vs Trabzonspor | Süper Lig",
-          "publisher": "beIN SPORTS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQmhKnxrDpWzuQ-SBUEP1HDnVwiMmpor5UuoqfEJtSNeHgY81PJgEWFLIti4Y"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/soccer/events/goztepe-izmir-vs-trabzonspor-nov-30-2026/",
-          "title": "November 30, 2026: Goztepe Izmir vs Trabzonspor Soccer Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrKFaUnopx_4PMMI_vvUyCiAM2zkfXCo94ZVMdtjkOuFEQAFdoL1opkbOAAHM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR97FjqQYsLzDnGbFcpQ4-MeBy_dTt-cC2GZeGSF3P23fEDM6ZNlLECLgO6xXQ"
         }
       ]
     },
     {
       "query": "jason eck",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T18:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/maryland/article/maryland-football-down-to-three-candidates-and-pressing-for-a-decision-soon-per-report-293632831/",
-        "https://www.testudotimes.com/maryland-terps-news/96251/mm-11-30-coaching-landscape-clears-while-maryland-football-remains-in-search",
-        "https://www.newsbreak.com/essentially-sports-363861119/5031745019142-maryland-has-already-found-mike-locksley-s-replacement-and-it-s-not-brian-kelly-per-rumors"
+        "https://www.espn.com/college-football/story/_/id/50323301/tcu-candidates-personnel-recruits",
+        "https://www.yahoo.com/news/articles/tcu-coaching-landman-deadly-wise-221017913.html",
+        "https://www.houstonchronicle.com/sports/college/article/sonny-dykes-fired-tcu-22544546.php"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXxVTwYKGde5I3iHFP2V48zifB_RDvg6R7TIhHUjUQkNFGhDKhU6wc1JUEamA",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2kXCxAfCZx1NfsCg6Y_Yu2cjwx8zrD-7oSSXsKd7Uaz9K8lIO0QhstZELj-s",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://247sports.com/college/maryland/article/maryland-football-down-to-three-candidates-and-pressing-for-a-decision-soon-per-report-293632831/",
-          "title": "Maryland football down to three candidates and pressing for a decision soon, per report",
-          "publisher": "247Sports",
+          "url": "https://www.espn.com/college-football/story/_/id/50323301/tcu-candidates-personnel-recruits",
+          "title": "Who are the candidates and what are the priorities after TCU fired Sonny Dykes?",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXxVTwYKGde5I3iHFP2V48zifB_RDvg6R7TIhHUjUQkNFGhDKhU6wc1JUEamA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2kXCxAfCZx1NfsCg6Y_Yu2cjwx8zrD-7oSSXsKd7Uaz9K8lIO0QhstZELj-s"
         },
         {
-          "url": "https://www.testudotimes.com/maryland-terps-news/96251/mm-11-30-coaching-landscape-clears-while-maryland-football-remains-in-search",
-          "title": "MM 11.30: College football coaching landscape clears, but Maryland football remains without answer",
-          "publisher": "Testudo Times",
+          "url": "https://www.yahoo.com/news/articles/tcu-coaching-landman-deadly-wise-221017913.html",
+          "title": "TCU coaching, Landman & a deadly Wise County standoff. Today’s top stories",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy825nGMIGb0f9z1hxgPt6XNOcTuf1HmUYB9vXTNYtNPfYeckOqh-DrB3YGzo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSa-OuSEdDEKo13j3XRAue6qSOXbMVocJc_tYH997UHhvWHOuNPBQTdUo0BoQo"
         },
         {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5031745019142-maryland-has-already-found-mike-locksley-s-replacement-and-it-s-not-brian-kelly-per-rumors",
-          "title": "Maryland Has Already Found Mike Locksley’s Replacement, and It’s Not Brian Kelly, per Rumors",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.houstonchronicle.com/sports/college/article/sonny-dykes-fired-tcu-22544546.php",
+          "title": "TCU fires football coach Sonny Dykes with one game left in regular season",
+          "publisher": "Houston Chronicle",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdqtqNPz0ZodNNx5qplpkix4o_m-xnR-s88JDAqNTQ8JKMk53qAxAbIGAW0_Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkAdERDrRiBJ3ccyfaFk9pT2_-bZMUeGAOZ3FqIJ5KcFOq55tiLdnKaOGEW38"
         }
       ]
     },
@@ -223,7 +328,7 @@
       "related_news_urls": [
         "https://www.espn.com/womens-college-basketball/story/_/id/50645562/texas-no-5-women-hoops-poll-south-carolina-no-1",
         "https://www.nytimes.com/athletic/7824022/2026/11/30/womens-college-basketball-top-25-south-carolina-depth/",
-        "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-uconn-gets-back-on-track-with-win-over-duke-texas-enters-top-five/"
+        "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-uconn-beats-duke-texas-top-five/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1qeP_FekRCGnzIcfh5JwtX80xr770hRECyqRtirmnsTMZhPlw0ReuGqDGR2M",
       "image_credit": "ESPN",
@@ -243,116 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx_-3ozuv6mtJPicSCgRe9Z9uMD4qyZXPDCP8-3GxOxG2e_vLz-L-dEZv04pM"
         },
         {
-          "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-uconn-gets-back-on-track-with-win-over-duke-texas-enters-top-five/",
+          "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-uconn-beats-duke-texas-top-five/",
           "title": "Women's college basketball rankings: UConn gets back on track with win over Duke, Texas enters top five",
           "publisher": "CBS Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhQCBneL6gd0VT9Il4YgeHutR2NLggySL0H_tmbaeXUcBZGYF6slW0TCLfjRA"
-        }
-      ]
-    },
-    {
-      "query": "süper lig",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T18:00:00Z",
-      "related_news_urls": [
-        "https://www.sozcu.com.tr/canli-veya-turk-futbolunda-tarihi-yayin-ihalesi-rekor-bekleniyor-p385580",
-        "https://www.cumhuriyet.com.tr/spor/ihale-sona-erdi-super-lig-ve-1-lig-in-yayincisi-belli-oldu-2560702",
-        "https://www.hurriyet.com.tr/sporarena/canli-super-lig-ve-tff-1-lig-yayin-haklari-ihalesi-sonuclandi-bein-media-kazanan-taraf-oldu-43395976"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWFHp507wIyvOqapD1Jbp6TmyBQWijIHKgTNVEUukFAxZLXthrn4dA_9NG",
-      "image_credit": "Sözcü Gazetesi",
-      "news": [
-        {
-          "url": "https://www.sozcu.com.tr/canli-veya-turk-futbolunda-tarihi-yayin-ihalesi-rekor-bekleniyor-p385580",
-          "title": "Rekor beklenti ile girilen yayın ihalesinin sahibi belli oldu",
-          "publisher": "Sözcü Gazetesi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWFHp507wIyvOqapD1Jbp6TmyBQWijIHKgTNVEUukFAxZLXthrn4dA_9NG"
-        },
-        {
-          "url": "https://www.cumhuriyet.com.tr/spor/ihale-sona-erdi-super-lig-ve-1-lig-in-yayincisi-belli-oldu-2560702",
-          "title": "İhale sona erdi... Süper Lig ve 1. Lig'in yayıncısı belli oldu",
-          "publisher": "Cumhuriyet",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQalrsfXAWKpfNAAfJBvOKSzxH4888Tn0xQiuj1_VI25hx0Qe_6_yIx7RStNJU"
-        },
-        {
-          "url": "https://www.hurriyet.com.tr/sporarena/canli-super-lig-ve-tff-1-lig-yayin-haklari-ihalesi-sonuclandi-bein-media-kazanan-taraf-oldu-43395976",
-          "title": "Süper Lig ve TFF 1. Lig yayın hakları ihalesi sonuçlandı! BeIN Media kazanan taraf oldu",
-          "publisher": "Hürriyet",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4c1FFxKxSt7zN33zJqreDhfv8iWDvGwVjFXknBlgJtVxSniKit94NXFVcLIM"
-        }
-      ]
-    },
-    {
-      "query": "visa bulletin",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T18:00:00Z",
-      "related_news_urls": [
-        "https://www.newsweek.com/green-card-update-shows-applicants-with-biggest-gains-full-list-of-changes-12776544",
-        "https://timesofindia.indiatimes.com/world/us/us-visa-bulletin-december-2026-six-month-jump-for-indians-in-sibling-green-card-queue-but-no-good-news-for-employment-based-applicants-as-eb-1-eb-2-eb-3-dates-remain-unchanged/articleshow/136294784.cms",
-        "https://yen.com.gh/world/us/316614-us-government-list-4-countries-facing-25-year-long-wait-green-card/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSp1fqGZJ-arrDei988JNvAfmc9Flju7yZUvdQzri1deysjRzIIJJ8Yjf95go",
-      "image_credit": "Newsweek",
-      "news": [
-        {
-          "url": "https://www.newsweek.com/green-card-update-shows-applicants-with-biggest-gains-full-list-of-changes-12776544",
-          "title": "Green Card Update Shows Applicants With Biggest Gains: Full List of Changes",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSp1fqGZJ-arrDei988JNvAfmc9Flju7yZUvdQzri1deysjRzIIJJ8Yjf95go"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/world/us/us-visa-bulletin-december-2026-six-month-jump-for-indians-in-sibling-green-card-queue-but-no-good-news-for-employment-based-applicants-as-eb-1-eb-2-eb-3-dates-remain-unchanged/articleshow/136294784.cms",
-          "title": "US Visa Bulletin December 2026: Six-month jump for Indians in sibling Green Card queue but no good news f",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoBFO3YyzQOgIAcGs6VfYodL7GfSeDZEmp8vMvV1n9RBZG3awJE5bryfQEiHM"
-        },
-        {
-          "url": "https://yen.com.gh/world/us/316614-us-government-list-4-countries-facing-25-year-long-wait-green-card/",
-          "title": "US government lists four countries facing up to 25-year long wait for green card",
-          "publisher": "Yen News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUL5p8fqrkvBiDGVWNf1miiTGhuIA9PtCFfSwftrPw7UM3mRAYJvTFe7Q7KkE"
-        }
-      ]
-    },
-    {
-      "query": "ncaa division i football bowl subdivision",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T17:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50624214/projecting-2026-playoff-top-12-week-13-cfp",
-        "https://www.ncaa.com/news/football/article/2026-11-29/college-football-playoff-rankings-predictions-what-2026s-fifth-cfp-top-25-bracket",
-        "https://bleacherreport.com/articles/25538494-brs-2026-college-football-playoff-bracket-projections-and-predictions-after-week-13"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyeMXuvJccTrW-365Sb7Uo27Li2oQQJvySFZAG6WYNaMLgd9TjOuG2CCbGt7o",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50624214/projecting-2026-playoff-top-12-week-13-cfp",
-          "title": "College Football Playoff top 12 projection after Week 13",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyeMXuvJccTrW-365Sb7Uo27Li2oQQJvySFZAG6WYNaMLgd9TjOuG2CCbGt7o"
-        },
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-11-29/college-football-playoff-rankings-predictions-what-2026s-fifth-cfp-top-25-bracket",
-          "title": "College Football Playoff rankings predictions: Bracket, top 25 projections for Week 14 conference championship week",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSX0_TorgVH859toHokw3lnZ7nkBNmVv4Xrotl3XOtUKgs44s3Qo4Pe0fVSxgA"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25538494-brs-2026-college-football-playoff-bracket-projections-and-predictions-after-week-13",
-          "title": "B/R's 2026 College Football Playoff Bracket Projections and Predictions after Week 13",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRons4RXXT5R21vT1b6smIvkZgiFHHtxGgquhF3kfsUz9rLqkvEfgageKDbVvA"
         }
       ]
     }
