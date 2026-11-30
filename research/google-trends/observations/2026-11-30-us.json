@@ -3,52 +3,87 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T03:35:10.925613Z",
+  "checked_at": "2026-11-30T04:01:15.599171Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "justin bieber",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T03:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/justin-bieber-stands-hailey-she-183332928.html",
+        "https://artvoice.com/hailey-s-delusion-came-with-a-baldwin-a-bieber-and-50m-fans",
+        "https://www.theaustralian.com.au/commentary/hailey-hell-jim-surely-we-can-do-bieber-than-that-for-economic-advice/news-story/ac43f892c1daa3be7b9ffc600476ca88"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPPWQRJgpuWmVT0Cv29haN7mtOnK6zxUp-VQOM4bJJC876iJsphoGwyoG1k9I",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-bieber-stands-hailey-she-183332928.html",
+          "title": "Justin Bieber Stands by Hailey as She Faces Backlash Over Business Interview — Source",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPPWQRJgpuWmVT0Cv29haN7mtOnK6zxUp-VQOM4bJJC876iJsphoGwyoG1k9I"
+        },
+        {
+          "url": "https://artvoice.com/hailey-s-delusion-came-with-a-baldwin-a-bieber-and-50m-fans",
+          "title": "Hailey's 'Delusion' Came With a Baldwin, a Bieber and 50M Fans",
+          "publisher": "Artvoice",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgXfVwYqaW1X6QFmoxpjcVRDxUBrah0r-UvgMYem_VsSpZS9DT2f_ZFsbnTqc"
+        },
+        {
+          "url": "https://www.theaustralian.com.au/commentary/hailey-hell-jim-surely-we-can-do-bieber-than-that-for-economic-advice/news-story/ac43f892c1daa3be7b9ffc600476ca88",
+          "title": "Treasurer Jim Chalmers gets his economic advice from Hailey Bieber",
+          "publisher": "The Australian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5WV2vnWw8jmKJ3AHAQeQyAQN4E7UvbXhfKjtMQb4Y5N2vn7UlaH8SI4p1A5c"
+        }
+      ]
+    },
     {
       "query": "tsunami warning",
       "approx_searches": "10000+",
       "published_at": "2026-11-30T03:20:00Z",
       "related_news_urls": [
-        "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
-        "https://laist.com/news/climate-environment/earthquake-off-manhattan-beach"
+        "https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html",
+        "https://www.sfchronicle.com/california/article/earthquake-alaska-tsunami-22383804.php",
+        "https://aroundprague.cz/en/news/us/earthquake-today-magnitude-7-4-quake-strikes-off-alaska-s-aleutian-islands"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
-      "image_credit": "NBC Los Angeles",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMSJCQ7WnD6udCBg7pBj_1AtBL6AP8m_5lZTg1XmlNZnb76EdGzd0REBWvb64",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-          "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
-          "publisher": "NBC Los Angeles",
+          "url": "https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html",
+          "title": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Warning",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMSJCQ7WnD6udCBg7pBj_1AtBL6AP8m_5lZTg1XmlNZnb76EdGzd0REBWvb64"
         },
         {
-          "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
-          "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
-          "publisher": "KTLA",
+          "url": "https://www.sfchronicle.com/california/article/earthquake-alaska-tsunami-22383804.php",
+          "title": "7.4 magnitude earthquake strikes Alaska’s Aleutian Islands; no tsunami threat for California",
+          "publisher": "San Francisco Chronicle",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTvnbXcO8ST8XYYgXKXNMTxyN4wpqb4mPnuAkZUBek5LQxi8DEmXwofZEkvuw"
         },
         {
-          "url": "https://laist.com/news/climate-environment/earthquake-off-manhattan-beach",
-          "title": "Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks",
-          "publisher": "LAist",
+          "url": "https://aroundprague.cz/en/news/us/earthquake-today-magnitude-7-4-quake-strikes-off-alaska-s-aleutian-islands",
+          "title": "Earthquake Today: Magnitude 7.4 Quake Strikes Off Alaska's Aleutian Islands, Tsunami Flag Raised",
+          "publisher": "Around Prague",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS19hec913oEinoUDNZg7nm30D9TUWHrscgG8_h5dWepH9Z-NS1BICJvjdd4IM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTjmiZoLCu8ZVC_XoDcbdde_C5_erq0n0bxWtKaoLQNDGfllynlE7If46sr80"
         }
       ]
     },
     {
       "query": "bethesda fallout",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T03:20:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/entertainment/movies/articles/obsidian-works-fallout-again-bethesda-130255106.html",
         "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-        "https://insider-gaming.com/bethesda-not-forcing-volume/"
+        "https://twaslnews1.twaslnews.com/8515981/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcXmsi-6Np3Yi3-imAWP_8wNfaq453G8i_Bi18i43ytE9-k1PjdTITQJnAVNY",
       "image_credit": "Yahoo",
@@ -68,17 +103,17 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYxbM2dJ9vzzEcxTBr88kbs5SIgL6PYpL9I3VSy3b2G41Mxq1ccr2HiCIFLM4"
         },
         {
-          "url": "https://insider-gaming.com/bethesda-not-forcing-volume/",
-          "title": "Bethesda Exec Says Nobody Is Forced to Build What They Don’t Want to",
-          "publisher": "Insider Gaming",
+          "url": "https://twaslnews1.twaslnews.com/8515981/",
+          "title": "Bethesda Fallout: Jill Braff says no one is forced to build",
+          "publisher": "شبكة تواصل الإخبارية",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkRTnGp8xFP5FZpMuqTYekM6_h0Y_PO4qfwtGhAqyBDvMYc8ZsPyYUuYa4YLI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk4wgmaqTL-57n1s515Q56Inqy8Cv_VzkIEf49Y_fg4W_JYGYhyb1Tge3hggY"
         }
       ]
     },
     {
       "query": "airliner",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-11-30T03:20:00Z",
       "related_news_urls": [
         "https://simpleflying.com/why-airliners-stop-cruise/",
@@ -112,13 +147,83 @@
       ]
     },
     {
+      "query": "peyton lewis",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T03:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/virginia/article/virginia-running-back-peyton-lewis-intends-to-enter-the-ncaa-transfer-portal-293606967/",
+        "https://www.rockytopinsider.com/2026/11/29/former-tennessee-football-running-back-peyton-lewis-returns-to-transfer-portal-after-one-year-away-from-vols/",
+        "https://www.si.com/college/virginia/football/report-virginia-rb-peyton-lewis-intends-to-enter-the-transfer-portal-01m8ms8y9v1g"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt1soExNUUt6Q4a56tzUEQ0Qq0F-y2woPRT1A-gsM48sZKJPrfD2Iuk4ZDN1U",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/virginia/article/virginia-running-back-peyton-lewis-intends-to-enter-the-ncaa-transfer-portal-293606967/",
+          "title": "Virginia running back Peyton Lewis intends to enter the NCAA transfer portal",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt1soExNUUt6Q4a56tzUEQ0Qq0F-y2woPRT1A-gsM48sZKJPrfD2Iuk4ZDN1U"
+        },
+        {
+          "url": "https://www.rockytopinsider.com/2026/11/29/former-tennessee-football-running-back-peyton-lewis-returns-to-transfer-portal-after-one-year-away-from-vols/",
+          "title": "Former Tennessee Football Running Back Returns to Transfer Portal After One Year Away From Vols",
+          "publisher": "Rocky Top Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrG09t3au4aQioYFMo1qhRX0KrJEN8wpTXIujHi83q4uswx4zjeh_UcpoFumE"
+        },
+        {
+          "url": "https://www.si.com/college/virginia/football/report-virginia-rb-peyton-lewis-intends-to-enter-the-transfer-portal-01m8ms8y9v1g",
+          "title": "Report: Virginia RB Peyton Lewis Intends to Enter the Transfer Portal",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ1xENo-dxW9z3cnc96bBT-WsOpX5h-Q-72hBd9DyTsOLFyYcXvQiyPAl9JUQ"
+        }
+      ]
+    },
+    {
+      "query": "bill ackman",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T03:10:00Z",
+      "related_news_urls": [
+        "https://www.fool.com/investing/2026/11/29/billionaire-investor-bill-ackman-has-invested-32-of-pershing-square-s-usd20-5-billion-stock-portfolio-in-just-3-artificial-intelligence-ai-stocks/",
+        "https://seekingalpha.com/article/4972335-tracking-bill-ackmans-pershing-square-13f-portfolio-q3-2026-update",
+        "https://cwibc.co.id/en/pershing-square-ai-stock-investments"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6uKJFx28jKoIVBIcjeyqW2r6H20QHqvjSt4wiaVPJWndtt4muueKLmQpTPvc",
+      "image_credit": "The Motley Fool",
+      "news": [
+        {
+          "url": "https://www.fool.com/investing/2026/11/29/billionaire-investor-bill-ackman-has-invested-32-of-pershing-square-s-usd20-5-billion-stock-portfolio-in-just-3-artificial-intelligence-ai-stocks/",
+          "title": "Billionaire Investor Bill Ackman Has Invested 32% of Pershing Square's $20.5 Billion Stock Portfolio in Just 3 Artificial Intelligence (AI) Stocks",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6uKJFx28jKoIVBIcjeyqW2r6H20QHqvjSt4wiaVPJWndtt4muueKLmQpTPvc"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4972335-tracking-bill-ackmans-pershing-square-13f-portfolio-q3-2026-update",
+          "title": "Tracking Bill Ackman’s Pershing Square 13F Portfolio: Q3 2026 Update (NYSE:PS)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQlNi20IcDKVxFI0kX5xWAaJ38GASR6bWF5wfUdvvHBPW6l32frroGF7AlK-E"
+        },
+        {
+          "url": "https://cwibc.co.id/en/pershing-square-ai-stock-investments",
+          "title": "Pershing Square Concentrates 32% of Portfolio in Three AI Stocks",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU8Jndm0Be9rkfjCSDhdc-Va4qt4iRaVZ_QVa5BMfwkSk_X0lGy36xFklJYdU"
+        }
+      ]
+    },
+    {
       "query": "browns new stadium",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T03:10:00Z",
       "related_news_urls": [
         "https://chicagoyimby.com/2026/11/sister-cities-clevelands-new-football-stadium-leaves-empty-lakefront-site.html",
-        "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/",
-        "https://fox8.com/news/i-team/i-team-brook-park-officials-go-to-court-to-get-land-needed-for-new-browns-stadium-project/"
+        "https://twaslnews1.twaslnews.com/8515763/",
+        "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7w9sSrpfF3JMpwD_QjGi1MOsWAX1UKBzfDD742KtdcjCtaSUtGF9DnckU7OY",
       "image_credit": "Chicago YIMBY",
@@ -131,18 +236,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7w9sSrpfF3JMpwD_QjGi1MOsWAX1UKBzfDD742KtdcjCtaSUtGF9DnckU7OY"
         },
         {
+          "url": "https://twaslnews1.twaslnews.com/8515763/",
+          "title": "Browns New Stadium: Early 2026 groundbreaking after $100 million settlement",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1B7YqzCPpWWH8WzEO74PuQ_k9tx3wUx74leMKvujnr0aCiz8cDFUAISDavYs"
+        },
+        {
           "url": "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/",
           "title": "New Browns stadium digs deep",
           "publisher": "NEOtrans",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmFc4sp32NmfEU5eJeZJ7EeSaqvbAlBhg-c28MZg4gg25biXVeBUISzlvnAmw"
-        },
-        {
-          "url": "https://fox8.com/news/i-team/i-team-brook-park-officials-go-to-court-to-get-land-needed-for-new-browns-stadium-project/",
-          "title": "I-Team: Brook Park officials go to court to get land needed for new Browns stadium project",
-          "publisher": "FOX 8 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJiIw9tGZGwtBUoQpCnHPdDcYQrqgdiDPRH7pSoWPds2MZOq8R7dFQgjJ-NZk"
         }
       ]
     },
@@ -182,6 +287,41 @@
       ]
     },
     {
+      "query": "partidos de liga mx",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T03:10:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563896/liga-mx-semifinales-bracket-horarios-apertura-2026",
+        "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
+        "https://www.olympics.com/es/noticias/semifinales-liga-mx-apertura-2026-cuando-hora-llaves"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA3UyGtUjPIBp0YeI3mB_gfutNTFRgtN8ZHrCIgjrVZ50OrF0RA7kSfBN8adg",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563896/liga-mx-semifinales-bracket-horarios-apertura-2026",
+          "title": "Liga MX: Así se ven las Semifinales del Apertura 2026",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA3UyGtUjPIBp0YeI3mB_gfutNTFRgtN8ZHrCIgjrVZ50OrF0RA7kSfBN8adg"
+        },
+        {
+          "url": "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
+          "title": "Así son las posibles combinaciones para las Semifinales",
+          "publisher": "TUDN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPCPaKXk8bc1Vdk7sKBNwZMYkf74_SPO-hsW7Sd3ZjQdlfRrjQ-7snP1MAKxg"
+        },
+        {
+          "url": "https://www.olympics.com/es/noticias/semifinales-liga-mx-apertura-2026-cuando-hora-llaves",
+          "title": "Semifinales Liga MX Apertura 2026: Cuándo son, a qué hora, equipos clasificados, cuadro y llaves",
+          "publisher": "Olympics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTcdzyCP00cOCqmWKExt0CZN_a-fP9SPSxr5dMnETB1VxsipBjqOc_vx9cJM4"
+        }
+      ]
+    },
+    {
       "query": "sam elliott",
       "approx_searches": "200+",
       "published_at": "2026-11-30T03:10:00Z",
@@ -205,146 +345,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_vV9IHHKkSrMypKOG__tkvtgqXoRGA1Ot0rrvrVXpQeK_EMAiZWxvLRuL_KU"
-        }
-      ]
-    },
-    {
-      "query": "partidos de liga mx",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T03:10:00Z",
-      "related_news_urls": [
-        "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
-        "https://www.mediotiempo.com/futbol/liga-mx/semifinales-liga-mx-apertura-2026-clasificados-y-cruces-al-momento",
-        "https://www.si.com/es-us/las-posibles-semifinales-del-apertura-2026-dependiendo-del-chivas-vs-pachuca"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPCPaKXk8bc1Vdk7sKBNwZMYkf74_SPO-hsW7Sd3ZjQdlfRrjQ-7snP1MAKxg",
-      "image_credit": "TUDN",
-      "news": [
-        {
-          "url": "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
-          "title": "Así son las posibles combinaciones para las Semifinales",
-          "publisher": "TUDN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPCPaKXk8bc1Vdk7sKBNwZMYkf74_SPO-hsW7Sd3ZjQdlfRrjQ-7snP1MAKxg"
-        },
-        {
-          "url": "https://www.mediotiempo.com/futbol/liga-mx/semifinales-liga-mx-apertura-2026-clasificados-y-cruces-al-momento",
-          "title": "Semifinales Liga MX Apertura 2026: Equipos clasificados y cruces AL MOMENTO",
-          "publisher": "Mediotiempo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVQZccBzeLA4OpvRjAp7PjQMglFMfQ_SWHb1zfPJ-vGiOScx1Gc9IlQTJfqi0"
-        },
-        {
-          "url": "https://www.si.com/es-us/las-posibles-semifinales-del-apertura-2026-dependiendo-del-chivas-vs-pachuca",
-          "title": "Las posibles semifinales del Apertura 2026 dependiendo del Chivas vs Pachuca",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo0ogeB9QKvHZ8HBALbJ3sHbXanc2HMd2xaVRgQ653gRHv3Q6qUEmaofBNGfY"
-        }
-      ]
-    },
-    {
-      "query": "hugo camberos",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T03:00:00Z",
-      "related_news_urls": [
-        "https://chivaspasion.bolavip.com/noticias/noticias-de-chivas-hoy-28-de-noviembre-hugo-camberos-cade-cowell-oussama-idrissi-gabriel-milito-y-benjamin-mora-ad1ow9L59LOC",
-        "https://cronicadelpoder.com/2026/11/28/aficion-de-chivas-se-lanza-contra-milito-por-borrar-a-hugo-camberos/",
-        "https://www.record.com.mx/video/aficionados-de-chivas-piden-la-entrada-de-camberos-2026112702364462743"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSty3ATr9DpRBR7bGQ0v_5vWujpCKGsJrUcrNQj0d-hqCuGD7TVkTrsl8zGSLQ",
-      "image_credit": "Rebaño Pasión",
-      "news": [
-        {
-          "url": "https://chivaspasion.bolavip.com/noticias/noticias-de-chivas-hoy-28-de-noviembre-hugo-camberos-cade-cowell-oussama-idrissi-gabriel-milito-y-benjamin-mora-ad1ow9L59LOC",
-          "title": "Noticias de Chivas HOY: Hugo Camberos, Cade Cowell, Oussama Idrissi y Benjamín Mora",
-          "publisher": "Rebaño Pasión",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSty3ATr9DpRBR7bGQ0v_5vWujpCKGsJrUcrNQj0d-hqCuGD7TVkTrsl8zGSLQ"
-        },
-        {
-          "url": "https://cronicadelpoder.com/2026/11/28/aficion-de-chivas-se-lanza-contra-milito-por-borrar-a-hugo-camberos/",
-          "title": "Afición de Chivas se lanza contra Milito por borrar a Hugo Camberos",
-          "publisher": "Crónica del Poder",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq0Hl0-PYr6mNc1hSSVdYv0zfxx29Y3yejeEqmV1gtG9PmGXODFgVKPh0PFZE"
-        },
-        {
-          "url": "https://www.record.com.mx/video/aficionados-de-chivas-piden-la-entrada-de-camberos-2026112702364462743",
-          "title": "Aficionados de Chivas piden la entrada de Camberos",
-          "publisher": "Récord",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgFzZYk8WvEz86ulnbBMoIDTLN7J8YtWn6fEVlGMeBApGvHooA8im6AQBrufo"
-        }
-      ]
-    },
-    {
-      "query": "la mansion vip tabla",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T03:00:00Z",
-      "related_news_urls": [
-        "https://www.milenio.com/espectaculos/television/la-mansion-vip-tabla-posiciones-bellakath-cukis-final",
-        "https://www.debate.com.mx/tendencias/la-mansion-vip-2026-quienes-son-las-participantes-que-ya-tienen-su-lugar-en-la-gran-final-20261128-0146.html",
-        "https://www.razon.com.mx/entretenimiento/2026/11/29/como-van-las-votaciones-de-la-mansion-vip-hoy-29-de-noviembre-2026/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS15MqV3o_M7hevqc3hRHo63QvMIUzliZQyXr7pR7aj2opR6GyhcuKu4LpFCAw",
-      "image_credit": "Milenio",
-      "news": [
-        {
-          "url": "https://www.milenio.com/espectaculos/television/la-mansion-vip-tabla-posiciones-bellakath-cukis-final",
-          "title": "La Mansión VIP: así va la tabla de posiciones; Bellakath y La Cukis pasan a la final",
-          "publisher": "Milenio",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS15MqV3o_M7hevqc3hRHo63QvMIUzliZQyXr7pR7aj2opR6GyhcuKu4LpFCAw"
-        },
-        {
-          "url": "https://www.debate.com.mx/tendencias/la-mansion-vip-2026-quienes-son-las-participantes-que-ya-tienen-su-lugar-en-la-gran-final-20261128-0146.html",
-          "title": "La Mansión VIP 2026: ¿Quiénes son las participantes que ya tienen su lugar en la gran final?",
-          "publisher": "Debate",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlKB1Ino1uiuYNGqpQd1nd1k_PUg-_p8dGA2oC5C_cqtbYRBMS5Q6ph0mnvOQ"
-        },
-        {
-          "url": "https://www.razon.com.mx/entretenimiento/2026/11/29/como-van-las-votaciones-de-la-mansion-vip-hoy-29-de-noviembre-2026/",
-          "title": "¿Cómo van las votaciones de La Mansión VIP hoy 29 de noviembre 2026?",
-          "publisher": "La Razón de México",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrkw3m4MuXHM1Zxa5NBA7KVCH4ntmKAB3BfAF2ZyK3qp5iwIz9JpZ5mmDFPK0"
-        }
-      ]
-    },
-    {
-      "query": "shane bieber",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T02:50:00Z",
-      "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
-        "https://www.sportsnet.ca/mlb/article/report-former-blue-jay-shane-bieber-agrees-to-deal-with-padres/",
-        "https://www.mlb.com/video/shane-bieber-reportedly-signs-with-the-padres"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFB_owAIep4Mdps8eM2t6l6fkNA8eQvqBRnZWvEjz1RlroPySdhv5YVbaVKoI",
-      "image_credit": "MLB Trade Rumors",
-      "news": [
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
-          "title": "Padres To Sign Shane Bieber",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFB_owAIep4Mdps8eM2t6l6fkNA8eQvqBRnZWvEjz1RlroPySdhv5YVbaVKoI"
-        },
-        {
-          "url": "https://www.sportsnet.ca/mlb/article/report-former-blue-jay-shane-bieber-agrees-to-deal-with-padres/",
-          "title": "Report: Former Blue Jay Shane Bieber agrees to deal with Padres",
-          "publisher": "Sportsnet.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnfQ6xkMTQHgeSzYhQ59XrVVKuk_I28InQrNqEfksT2Fh8HxpcBdGPC_4Nv44"
-        },
-        {
-          "url": "https://www.mlb.com/video/shane-bieber-reportedly-signs-with-the-padres",
-          "title": "Shane Bieber reportedly signs with the Padres",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEJfOYKsIDS2-HAK5MdjDQUW-YshGvCNfDhCprJfH1MXXCjT-MiaESGO8ePJw"
         }
       ]
     }
