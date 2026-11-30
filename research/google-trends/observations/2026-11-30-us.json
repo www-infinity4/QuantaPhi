@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T05:01:31.164770Z",
+  "checked_at": "2026-11-30T05:32:18.742294Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "pokemon 30th anniversary",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T05:10:00Z",
+      "related_news_urls": [
+        "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/",
+        "https://www.imdb.com/news/ni66131539/?ref_=ttnw_art_perm",
+        "https://screenrant.com/pokemon-tcg-pure-gold-cards-expensive/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww",
+      "image_credit": "Comic Book Resources",
+      "news": [
+        {
+          "url": "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/",
+          "title": "Pokémon Celebrates 30th Anniversary With 11 New Retro-Inspired Releases",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbf0NnRv8XvUTA_c_l2_m_k4FdDDRAmE_M3nd-7jTl5aslxZ1bol4J7Sm4jww"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66131539/?ref_=ttnw_art_perm",
+          "title": "Pokemon's Mew and Mewtwo Officially Get New Designs",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRziL9ysBKpcAcJdBxgLo7T_MW6RC_ek9zrPK77m6fReQujs0a22DsSYSGWHx4"
+        },
+        {
+          "url": "https://screenrant.com/pokemon-tcg-pure-gold-cards-expensive/",
+          "title": "New Pokémon TCG Release Is Already The Most Valuable Of All Time",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRioSVdNytMmmRoYnQm8UXx36_WknzdFsla_fX2xU7CrPnntI8A-hREVuY-ezs"
+        }
+      ]
+    },
+    {
+      "query": "shane steichen",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T05:00:00Z",
+      "related_news_urls": [
+        "https://www.indystar.com/story/sports/nfl/colts/2026/11/29/what-colts-coach-shane-steichen-said-about-punting-on-fourth-and-1-vs-giants/93010955007/",
+        "https://horseshoeheroes.com/shane-steichen-deserves-be-fired-tomorrow-after-what-anthony-richardson-just-did",
+        "https://www.localmemphis.com/video/sports/locked-on/lo-indiana/colts-squad/colts-squad-show-colts-crumble-late-richardson-flashes-in-return-but-steichens-punt-call-costly/535-bfb5c596-e612-4a12-9e01-36004008caa7"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVW67Upfbs2OcRkVH4RXt2-HyIQyW7Y7mLW2khMWS8RpRgIQKNFQuA3h-Ie1A",
+      "image_credit": "IndyStar",
+      "news": [
+        {
+          "url": "https://www.indystar.com/story/sports/nfl/colts/2026/11/29/what-colts-coach-shane-steichen-said-about-punting-on-fourth-and-1-vs-giants/93010955007/",
+          "title": "Why Colts coach Shane Steichen punted on fourth-and-1 in fourth quarter vs Giants",
+          "publisher": "IndyStar",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVW67Upfbs2OcRkVH4RXt2-HyIQyW7Y7mLW2khMWS8RpRgIQKNFQuA3h-Ie1A"
+        },
+        {
+          "url": "https://horseshoeheroes.com/shane-steichen-deserves-be-fired-tomorrow-after-what-anthony-richardson-just-did",
+          "title": "Shane Steichen deserves to be fired tomorrow after what Anthony Richardson just did",
+          "publisher": "Horseshoe Heroes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMMsAhXmCon1adQ2cCtKmCir5ejAsmr3V4dzd3oov-U6i__9Z2aXa7UtvrmXs"
+        },
+        {
+          "url": "https://www.localmemphis.com/video/sports/locked-on/lo-indiana/colts-squad/colts-squad-show-colts-crumble-late-richardson-flashes-in-return-but-steichens-punt-call-costly/535-bfb5c596-e612-4a12-9e01-36004008caa7",
+          "title": "COLTS SQUAD SHOW: Colts CRUMBLE Late | Richardson Flashes in Return, But Steichen's Punt Call Costly",
+          "publisher": "localmemphis.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCC10YY-5gQR5RjYIx6p14jHzP8j8IweHBVdq5EF_pCohChwOuohQotWDjYe4"
+        }
+      ]
+    },
+    {
+      "query": "qantas",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-30T05:00:00Z",
+      "related_news_urls": [
+        "https://www.the-independent.com/news/world/australasia/qantas-boeing-787-dallas-melbourne-debris-runway-b3093442.html",
+        "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
+        "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5IP3xnwMK9Ajw0kiYCDEjqEKJoejqSaMUEkPnLWfQYotq8iulYZGOFpGcu2I",
+      "image_credit": "The Independent",
+      "news": [
+        {
+          "url": "https://www.the-independent.com/news/world/australasia/qantas-boeing-787-dallas-melbourne-debris-runway-b3093442.html",
+          "title": "Plane forced to return to airport four hours into flight after discovery on runway",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5IP3xnwMK9Ajw0kiYCDEjqEKJoejqSaMUEkPnLWfQYotq8iulYZGOFpGcu2I"
+        },
+        {
+          "url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
+          "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff",
+          "publisher": "Simple Flying",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOJgMhriCxZhln96R69B79XI_LB69sgWM47ZqTO8rlP8OLjfQIk6x1T15_38U"
+        },
+        {
+          "url": "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
+          "title": "Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery",
+          "publisher": "airlive",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI"
+        }
+      ]
+    },
+    {
+      "query": "when is spotify wrapped coming out",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T05:00:00Z",
+      "related_news_urls": [
+        "https://mashable.com/life/spotify-wrapped-tracking-cutoff-date",
+        "https://www.vanityteen.com/what-your-spotify-wrapped-2026-says-about-you/",
+        "https://aroundprague.cz/en/news/technology/spotify-wrapped-2026-is-near-sound-town-ai-podcasts-and-other-past-twists"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI",
+      "image_credit": "Mashable",
+      "news": [
+        {
+          "url": "https://mashable.com/life/spotify-wrapped-tracking-cutoff-date",
+          "title": "Is Spotify still tracking your listening for Wrapped 2026? Here's what we know.",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRnGKx89I3q-xZ-ILMtcAet4rZiwmfBvJym6_ZA4Z2e9JAYZPKZQEx4VngIfI"
+        },
+        {
+          "url": "https://www.vanityteen.com/what-your-spotify-wrapped-2026-says-about-you/",
+          "title": "Spotify Wrapped 2026: The Ultimate Guide To Your Music Taste",
+          "publisher": "Vanity Teen",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKcsD7IwejNCXJ0baIcsXgB7Gv3wZcmoUjlD1yICYISf680wHRyLo8Ck_x2OM"
+        },
+        {
+          "url": "https://aroundprague.cz/en/news/technology/spotify-wrapped-2026-is-near-sound-town-ai-podcasts-and-other-past-twists",
+          "title": "Spotify Wrapped 2026 Is Near: Sound Town, AI Podcasts and Other Past Twists",
+          "publisher": "Around Prague",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaITNCE48Ze5v1xE2rLoJz5rBioBef7FSLisWTupMd1RGU6Yw56MrS4QksoAw"
+        }
+      ]
+    },
+    {
+      "query": "california",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-30T04:50:00Z",
+      "related_news_urls": [
+        "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
+        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
+        "https://abc7.com/videoClip/20098149/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
+      "image_credit": "NBC Los Angeles",
+      "news": [
+        {
+          "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
+          "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
+          "publisher": "NBC Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w"
+        },
+        {
+          "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
+          "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg"
+        },
+        {
+          "url": "https://abc7.com/videoClip/20098149/",
+          "title": "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUOb93GVpXjsrtnFoSeP3G6XeMSQnm1c_S1cp9J_oRlY6z85za1BT1bd_9MkA"
+        }
+      ]
+    },
+    {
+      "query": "walmart pokemon cyber monday",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T04:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/lifestyle/videos/latest-hyperfixation-blind-boxes-pok-170000270.html",
+        "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/",
+        "https://www.gamereactor.eu/card-rips/where-to-buy-pokemon-cards/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRol3vBrNz7OxBL4DAI7ams7MVY_47l0xwzH9G75-d8GWTR2D9zzOvBeFsSyk",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/lifestyle/videos/latest-hyperfixation-blind-boxes-pok-170000270.html",
+          "title": "Our Latest Hyperfixation: Blind Boxes & Pokémon Cards!",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRol3vBrNz7OxBL4DAI7ams7MVY_47l0xwzH9G75-d8GWTR2D9zzOvBeFsSyk"
+        },
+        {
+          "url": "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/",
+          "title": "Walmart's Cyber Monday Pokemon Collection Drops Tonight",
+          "publisher": "Resell Calendar",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeHeOpPOos9_bD01iVfXTSE5j8l__iWR_Gt0iRs1mlFbVzsZ17GFkh6yyYQtA"
+        },
+        {
+          "url": "https://www.gamereactor.eu/card-rips/where-to-buy-pokemon-cards/",
+          "title": "Where to Buy Pokemon Cards 2026 - Pokemon Card Packs Online Guide",
+          "publisher": "Gamereactor UK",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkFxjKQm23HL5lP0smLPJi5_8eBkPyUxfh_j6zndPJHB1fw7bqEMa5nWYpYA"
+        }
+      ]
+    },
+    {
+      "query": "michael soroka",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T04:50:00Z",
+      "related_news_urls": [
+        "https://dodgersdigest.com/2026/11/29/dodgers-should-look-to-rhp-michael-soroka-to-fill-the-sp-rp-vacancy/",
+        "https://cwibc.co.id/en/dodgers-target-michael-soroka",
+        "https://peradaban.id/en/dodgers-michael-soroka-pitching-option"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo",
+      "image_credit": "Dodgers Digest",
+      "news": [
+        {
+          "url": "https://dodgersdigest.com/2026/11/29/dodgers-should-look-to-rhp-michael-soroka-to-fill-the-sp-rp-vacancy/",
+          "title": "Dodgers should look to RHP Michael Soroka to fill SP/RP vacancy",
+          "publisher": "Dodgers Digest",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo"
+        },
+        {
+          "url": "https://cwibc.co.id/en/dodgers-target-michael-soroka",
+          "title": "Dodgers Target Michael Soroka for Rotation and Bullpen Depth",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo"
+        },
+        {
+          "url": "https://peradaban.id/en/dodgers-michael-soroka-pitching-option",
+          "title": "Dodgers Consider Michael Soroka for Starting and Relief Role",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo"
+        }
+      ]
+    },
+    {
+      "query": "afc playoff standings",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T04:50:00Z",
+      "related_news_urls": [
+        "https://www.cleveland.com/browns/2026/11/browns-strange-loss-to-raiders-comes-with-even-bigger-concerns-ashley-bastock.html",
+        "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-probability-updated-042726978.html",
+        "https://247sports.com/nfl/cleveland-browns/article/vip-intel-where-browns-stand-after-bye-week-before-snf-293309463/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTky5JkXiwN25oxRsvHnD6NHod5O43fxM1-mYQFd19pUnaYynqIVgUE1UD80z0",
+      "image_credit": "Cleveland.com",
+      "news": [
+        {
+          "url": "https://www.cleveland.com/browns/2026/11/browns-strange-loss-to-raiders-comes-with-even-bigger-concerns-ashley-bastock.html",
+          "title": "Fumbles, penalties doom Browns in prime-time stumble",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTky5JkXiwN25oxRsvHnD6NHod5O43fxM1-mYQFd19pUnaYynqIVgUE1UD80z0"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-probability-updated-042726978.html",
+          "title": "AFC playoff picture, probability updated after Browns' loss to Raiders",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1U7jhmWD79AqLzBqBSCz28LcJzoUomr_1D6-XxefXhypNYcpMvcY8E3w_4Sw"
+        },
+        {
+          "url": "https://247sports.com/nfl/cleveland-browns/article/vip-intel-where-browns-stand-after-bye-week-before-snf-293309463/",
+          "title": "VIP Intel: Where Browns Stand After Bye Week, Before Sunday Night Football",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRThO9gIQOZxj-btoF05LdbKT1DmmbhQA0qEG6Lz7Lw1IWeMcAgvFRWwKh0y8o"
+        }
+      ]
+    },
+    {
+      "query": "cleveland weather forecast",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T04:40:00Z",
+      "related_news_urls": [
+        "https://www.wlwt.com/article/cold-and-gusty-showers-tonight-across-cincinnati/74558467",
+        "https://fox8.com/weather/forecast-rainy-weather-for-the-browns-game/",
+        "https://www.cleveland.com/metro/2026/11/rain-wind-gusts-up-to-40-mph-expected-in-northeast-ohio-through-monday.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUHlm4zTaSHw2-UcfTIG8TDh2nvrLhKn5xMVufzDMfIXQvNeKTBfVhnk5Qaug",
+      "image_credit": "WLWT",
+      "news": [
+        {
+          "url": "https://www.wlwt.com/article/cold-and-gusty-showers-tonight-across-cincinnati/74558467",
+          "title": "Cold and gusty showers tonight across Cincinnati",
+          "publisher": "WLWT",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUHlm4zTaSHw2-UcfTIG8TDh2nvrLhKn5xMVufzDMfIXQvNeKTBfVhnk5Qaug"
+        },
+        {
+          "url": "https://fox8.com/weather/forecast-rainy-weather-for-the-browns-game/",
+          "title": "FORECAST: Rainy weather for the Browns game",
+          "publisher": "FOX 8 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhvJvEbC00CtLct1tftb4-yBvuogmwIC2CFVRza85y6ZwM0liV0Va87jTUqAs"
+        },
+        {
+          "url": "https://www.cleveland.com/metro/2026/11/rain-wind-gusts-up-to-40-mph-expected-in-northeast-ohio-through-monday.html",
+          "title": "Rain, wind gusts up to 40 mph expected in Northeast Ohio through Monday",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9JbouYvRYwQxjfX_JYRJJJYdtDp65EIODtu32yYVuOkb4S2WIYlKJ2dVHanw"
+        }
+      ]
+    },
     {
       "query": "san diego weather",
       "approx_searches": "500+",
@@ -38,321 +353,6 @@
           "publisher": "San Diego Union-Tribune",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2QS-qxsfDUsKOsgjK_GcBHcWWONxJ-WcgApHX2X-OApxjb9tGirpRnZ8cF2c"
-        }
-      ]
-    },
-    {
-      "query": "raiders nfl standings",
-      "approx_searches": "100000+",
-      "published_at": "2026-11-30T04:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
-        "https://www.usatoday.com/story/sports/nfl/columnist/nate-davis/2026/11/29/nfl-week-12-takeaways-seahawks-49ers-backup-quarterbacks-aaron-rodgers/93009867007/",
-        "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCL4pnk01BEKyPnFNAf01MnlF9pL1YAuH9m7YCTOCHT_kSJrgQDrRZymivgJM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50633042/week-12-highlights-sunday-best-plays-touchdowns-2026",
-          "title": "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCL4pnk01BEKyPnFNAf01MnlF9pL1YAuH9m7YCTOCHT_kSJrgQDrRZymivgJM"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/nfl/columnist/nate-davis/2026/11/29/nfl-week-12-takeaways-seahawks-49ers-backup-quarterbacks-aaron-rodgers/93009867007/",
-          "title": "32 things we learned in NFL Week 12: A new batch of backup QBs rides to the rescue",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEtF5_SH720dVEI6_6hJPEvEgxotST23T2nKB5ew7Rrf6QtNvl-5HNQ0SjAfM"
-        },
-        {
-          "url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
-          "title": "2026 NFL season, Week 12: What We Learned from Sunday's games",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT7PGYIg09mK50-ZzfZxlxJdX8bZ5izfvQhw6KUPnKqP8sMCnSILjHQFPdvOg"
-        }
-      ]
-    },
-    {
-      "query": "browns nfl standings",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T04:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/could-cleveland-browns-playoff-hopes-044008772.html",
-        "https://www.cincinnati.com/story/sports/nfl/bengals/2026/11/29/afc-playoff-picture-probability-updated-after-browns-loss/93012940007/",
-        "https://247sports.com/nfl/cleveland-browns/article/vip-intel-where-browns-stand-after-bye-week-before-snf-293309463/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR--jJnSyF-8SHin6L1m5wKopZxSLaLLb5ITTFeySmsEB_oJzkjEqSdKCHPkY0",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/could-cleveland-browns-playoff-hopes-044008772.html",
-          "title": "Could the Cleveland Browns playoff hopes get hit in more than one way?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR--jJnSyF-8SHin6L1m5wKopZxSLaLLb5ITTFeySmsEB_oJzkjEqSdKCHPkY0"
-        },
-        {
-          "url": "https://www.cincinnati.com/story/sports/nfl/bengals/2026/11/29/afc-playoff-picture-probability-updated-after-browns-loss/93012940007/",
-          "title": "AFC playoff picture, probability updated after Browns' loss to Raiders",
-          "publisher": "Cincinnati Enquirer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQ-KgYoIeE3obhRLis85FXg0dLocp7VNgOWnvYJXtzInvadfdvG6nUvM0oxgU"
-        },
-        {
-          "url": "https://247sports.com/nfl/cleveland-browns/article/vip-intel-where-browns-stand-after-bye-week-before-snf-293309463/",
-          "title": "VIP Intel: Where Browns Stand After Bye Week, Before Sunday Night Football",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRThO9gIQOZxj-btoF05LdbKT1DmmbhQA0qEG6Lz7Lw1IWeMcAgvFRWwKh0y8o"
-        }
-      ]
-    },
-    {
-      "query": "the gilded age season 4 episode 5 recap",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T04:30:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/11/the-gilded-age-presidents-dinner-carrie-coon-interview-1237233799/",
-        "https://variety.com/2026/tv/news/carrie-coon-morgan-spector-gilded-age-dinner-1236960517/",
-        "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-5-hbo.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRgUEgBghYcjJGuZYRkrheuTIh6BrUbk3Euo4Zn63OrT-8PaPBTq1qEzQQPAo",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/11/the-gilded-age-presidents-dinner-carrie-coon-interview-1237233799/",
-          "title": "'The Gilded Age' Star Carrie Coon Breaks Down President's Dinner Defeat",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRgUEgBghYcjJGuZYRkrheuTIh6BrUbk3Euo4Zn63OrT-8PaPBTq1qEzQQPAo"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/carrie-coon-morgan-spector-gilded-age-dinner-1236960517/",
-          "title": "‘The Gilded Age’ Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: ‘It’s Devastating for Her’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyZTNSx6jFFHRZ7TlEMC3y9I7Uc1HVZpvZf5HH67vlE3tdZi6MdLOU9OxaZ4Y"
-        },
-        {
-          "url": "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-5-hbo.html",
-          "title": "The Gilded Age Recap: Guess Who’s Coming to Dinner?",
-          "publisher": "Vulture",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIwRUrB57oRcS1d3-R7DJaZ0FNsF1gzEX0j1VcQh8zUx3g9UqN6BksTDiYHUg"
-        }
-      ]
-    },
-    {
-      "query": "raiders standings",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T04:30:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/nfl-week-12-inactives-players-ruled-out-sunday-2026-season",
-        "https://www.cbssports.com/nfl/news/nfl-week-12-inactives-injury-tracker-latest-news-updates/live/",
-        "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50530832/fantasy-football-injuries-nfl-week-11-inactive-active"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc261jIS5978dpG4g6i6O9FXNT44geQm62i5q-_uNmPS9NFgcq2EhByHjmaM0",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/nfl-week-12-inactives-players-ruled-out-sunday-2026-season",
-          "title": "NFL Week 12 inactives: Players ruled out for Sunday's 10 games",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc261jIS5978dpG4g6i6O9FXNT44geQm62i5q-_uNmPS9NFgcq2EhByHjmaM0"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-12-inactives-injury-tracker-latest-news-updates/live/",
-          "title": "NFL Week 12 inactives, injury tracker: What is status for Bengals' Tee Higgins and Jags' Bhayshul Tuten?",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDMbZeGgX646X7A9mwyp-zkJuSvJSZUcEIJP_RTUI2o7Jjqwr3cZRKOuQRqio"
-        },
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50530832/fantasy-football-injuries-nfl-week-11-inactive-active",
-          "title": "Fantasy football Week 11 inactives: Who's in and who's out?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKD8rDdTOeEmNgiMA3BXzEcskKsrkSTncpvvWHbTFcBQQHVU3wApTzQRoWm6Q"
-        }
-      ]
-    },
-    {
-      "query": "kourtney kardashian",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T04:30:00Z",
-      "related_news_urls": [
-        "https://people.com/travis-barker-says-son-rocky-loves-matching-to-wear-matching-shoes-with-him-12279892",
-        "https://www.eonline.com/news/1438453/travis-barker-says-how-his-kourtney-kardashians-son-rocky-is-his-mini-me",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kourtney-kardashian-toddler-son-loves-090801826.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYR3_55qiUq2DZM1HE4MY4WTn1cixSPG542HhMw_-9q_8hfygjntVYVYxk060",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/travis-barker-says-son-rocky-loves-matching-to-wear-matching-shoes-with-him-12279892",
-          "title": "Travis Barker Says Son Rocky, 3, Loves to Wear Matching Shoes with Him",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYR3_55qiUq2DZM1HE4MY4WTn1cixSPG542HhMw_-9q_8hfygjntVYVYxk060"
-        },
-        {
-          "url": "https://www.eonline.com/news/1438453/travis-barker-says-how-his-kourtney-kardashians-son-rocky-is-his-mini-me",
-          "title": "Travis Barker Shares Sweet Way His, Kourtney Kardashian's Son Rocky, 3, is His Literal Mini-Me",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnPo4z9A_yz0ariLSuN_m0uRK9Izwqvd5klGhNf41XMCHFOLH8nfcHFY7cn3w"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kourtney-kardashian-toddler-son-loves-090801826.html",
-          "title": "Kourtney Kardashian’s Toddler Son Loves Matching Shoes With Dad Travis",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW1dHfxk4Q6RYX8kClmkR11CTKZ1Loxl7cluOXOTB8-XX5t9znMAj7QPeYJYQ"
-        }
-      ]
-    },
-    {
-      "query": "darius acuff jr.",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T04:20:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/news/kia-rookie-ladder-november-25-2026",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/25/just-kinda-the-modern-point-guard-deep-range-on-his/92966629007/",
-        "https://www.hitc.com/easy-to-see-steve-kerr-has-made-a-prediction-about-kings-rookie-darius-acuff-jr/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUPWjvDEh_opwi-w7U1z7Yy6u7eG-dW1dyUnlcJDkQnT58bs-EbnKoc_avOYs",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/news/kia-rookie-ladder-november-25-2026",
-          "title": "Kia Rookie Ladder: Darius Acuff Jr. rises to No. 1 spot",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUPWjvDEh_opwi-w7U1z7Yy6u7eG-dW1dyUnlcJDkQnT58bs-EbnKoc_avOYs"
-        },
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/25/just-kinda-the-modern-point-guard-deep-range-on-his/92966629007/",
-          "title": "“Just kinda the modern point guard. Deep range on his …",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwv6Yyi3bRgBjPe8SsTCvs7CfcdTiUL6x7MvH7Ok_4qC8dOV8-SmWcPLWy_ls"
-        },
-        {
-          "url": "https://www.hitc.com/easy-to-see-steve-kerr-has-made-a-prediction-about-kings-rookie-darius-acuff-jr/",
-          "title": "‘Easy to see’: Steve Kerr has made a prediction about Kings rookie Darius Acuff Jr.",
-          "publisher": "HITC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ3Lz29N0f_0qSG1bn5fXHHz8v-Zzx_2Cch_ZH6AUy76iVJ6lqa4Vntn-xFCk"
-        }
-      ]
-    },
-    {
-      "query": "panthers vs buccaneers",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T04:20:00Z",
-      "related_news_urls": [
-        "https://www.panthers.com/news/how-to-watch-listen-and-follow-panthers-at-buccaneers-in-week-12",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-buccaneers-monday-night-game-isnt-sold-out",
-        "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/11/29/panthers-david-tepper-mnf-matchup-buccaneers/93005766007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt1vT1jtOeHZZJYYr-QV7S5-HWRid6fBpv5bpzteaWkIEKQxA7eWc2wm29Ebw",
-      "image_credit": "Panthers.com",
-      "news": [
-        {
-          "url": "https://www.panthers.com/news/how-to-watch-listen-and-follow-panthers-at-buccaneers-in-week-12",
-          "title": "How to watch, listen and follow: Panthers at Buccaneers in Week 12",
-          "publisher": "Panthers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt1vT1jtOeHZZJYYr-QV7S5-HWRid6fBpv5bpzteaWkIEKQxA7eWc2wm29Ebw"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-buccaneers-monday-night-game-isnt-sold-out",
-          "title": "Panthers-Buccaneers Monday night game isn’t sold out",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlo5OaT1wkDvkL1Czo2Tv_pwmPFmfuMZPrzOJVH4WeocwSWhP7JQI_uW4ZU4Y"
-        },
-        {
-          "url": "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/11/29/panthers-david-tepper-mnf-matchup-buccaneers/93005766007/",
-          "title": "Panthers owner David Tepper 'laser-focused' on MNF matchup vs. Bucs",
-          "publisher": "Panthers Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsSA30GSwyHThdKBTCgvhEHV6MBBjBLT_lVnaomNl8yur7KtZNynPzkJgrPwY"
-        }
-      ]
-    },
-    {
-      "query": "tsunami warning california",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T04:20:00Z",
-      "related_news_urls": [
-        "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-        "https://www.cbsnews.com/losangeles/video/la-county-residents-still-experiencing-anxiety-following-5-0-magnitude-quake-dozens-of-aftershocks/",
-        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
-      "image_credit": "NBC Los Angeles",
-      "news": [
-        {
-          "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-          "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
-          "publisher": "NBC Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w"
-        },
-        {
-          "url": "https://www.cbsnews.com/losangeles/video/la-county-residents-still-experiencing-anxiety-following-5-0-magnitude-quake-dozens-of-aftershocks/",
-          "title": "LA County residents still experiencing anxiety following 5.0-magnitude quake, dozens of aftershocks",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz4LTCkOhXFGQ1LOi9gsskg5fannTZlCx6N-x98mz_DdoHXewWv7wOP3TsFfA"
-        },
-        {
-          "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
-          "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
-          "publisher": "KTLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg"
-        }
-      ]
-    },
-    {
-      "query": "jon gruden",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T04:20:00Z",
-      "related_news_urls": [
-        "https://frontofficesports.com/article/jon-gruden-nfl-lawsuit-setbacks/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-in-jon-grudens-case-against-nfl-believes-hes-being-gaslit-by-gruden",
-        "https://247sports.com/nfl/chicago-bears/article/chicago-bears-preaching-urgency-as-championship-caliber-offense-tries-to-develop--293258097/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgaaUprXx9qbJsk3hf0QQYq7CLxQ3VfRgNC2i7hZtAyqeLuXILEPzVh-KXajk",
-      "image_credit": "Front Office Sports",
-      "news": [
-        {
-          "url": "https://frontofficesports.com/article/jon-gruden-nfl-lawsuit-setbacks/",
-          "title": "Jon Gruden Suffers Several Setbacks in Lawsuit Against NFL",
-          "publisher": "Front Office Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgaaUprXx9qbJsk3hf0QQYq7CLxQ3VfRgNC2i7hZtAyqeLuXILEPzVh-KXajk"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-in-jon-grudens-case-against-nfl-believes-hes-being-gaslit-by-gruden",
-          "title": "Judge in Jon Gruden’s case against NFL believes he’s being “gaslit” by Gruden",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSh6m-EvJW10Km7ufDIO8SUXa8y48Wsqvg9LwyErfXXl5ZrA1p3aFW934GENDw"
-        },
-        {
-          "url": "https://247sports.com/nfl/chicago-bears/article/chicago-bears-preaching-urgency-as-championship-caliber-offense-tries-to-develop--293258097/",
-          "title": "Bears preaching urgency as championship caliber offense tries to develop",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRPixluEhmvUAsyoD3OtEMteE2jyRpTqI12V5hsYRiTwArNzxJ8PLw-NSbjh0"
         }
       ]
     }
