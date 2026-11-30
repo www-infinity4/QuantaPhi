@@ -3,21 +3,273 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T00:49:54.518030Z",
+  "checked_at": "2026-11-30T01:01:53.737382Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "clippers vs warriors",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T00:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/watch-warriors-vs-clippers-213504669.html",
+        "https://warriors.com/news/gameday-preview-20261129",
+        "https://www.si.com/betting/clippers-vs-warriors-prediction-odds-and-best-nba-prop-bets-for-sunday-nov-29-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREwf-7KnWx9RKUR8nVK9FIiNSM1U68pwoDvc6l3NRQ7FErxQq38VqwuUPz3QI",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/watch-warriors-vs-clippers-213504669.html",
+          "title": "How to watch Warriors vs. Clippers",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREwf-7KnWx9RKUR8nVK9FIiNSM1U68pwoDvc6l3NRQ7FErxQq38VqwuUPz3QI"
+        },
+        {
+          "url": "https://warriors.com/news/gameday-preview-20261129",
+          "title": "Game Preview: Warriors vs. Los Angeles Clippers - 11/29/26",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScwkUTK8z_PJkVnuMLRDCgko1Qs9mVKCjPWLHSS8fxIvBqKOPirWU531lFFQc"
+        },
+        {
+          "url": "https://www.si.com/betting/clippers-vs-warriors-prediction-odds-and-best-nba-prop-bets-for-sunday-nov-29-2026",
+          "title": "Clippers vs. Warriors Prediction, Odds and Best NBA Prop Bets for Sunday, Nov. 29",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRF0jgarNeQBMLYrspcZu5C68HhkoC0ZCy7L0g1tx23_lQyZJwcuxaI4uWSpE"
+        }
+      ]
+    },
+    {
+      "query": "seahawks schedule",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T00:40:00Z",
+      "related_news_urls": [
+        "https://www.seahawks.com/news/seahawks-at-49ers-week-12-inactives",
+        "https://sports.mynorthwest.com/nfl/seattle-seahawks/report-seahawks-believe-quenton-nelson-will-return-vs-cowboys",
+        "https://www.fieldgulls.com/seattle-seahawks-news/180952/seahawks-rb-emanuel-wilson-a-healthy-scratch-vs-49ers"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWF68_FCeBZGvmErJy3XcFkt8qlDcktbuIRe77-3khCBQbZYGRyltYRIpvYcQ",
+      "image_credit": "Seattle Seahawks",
+      "news": [
+        {
+          "url": "https://www.seahawks.com/news/seahawks-at-49ers-week-12-inactives",
+          "title": "Seahawks at 49ers Week 12 Inactives",
+          "publisher": "Seattle Seahawks",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWF68_FCeBZGvmErJy3XcFkt8qlDcktbuIRe77-3khCBQbZYGRyltYRIpvYcQ"
+        },
+        {
+          "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/report-seahawks-believe-quenton-nelson-will-return-vs-cowboys",
+          "title": "Report: Seahawks believe Quenton Nelson will return vs Cowboys",
+          "publisher": "Seattle Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBfPOsgZkkGn774O4HjviQfQheqWnePx1vX46N9lHTFK7DcoqMI9hPi9wfad4"
+        },
+        {
+          "url": "https://www.fieldgulls.com/seattle-seahawks-news/180952/seahawks-rb-emanuel-wilson-a-healthy-scratch-vs-49ers",
+          "title": "Seahawks RB Emanuel Wilson a healthy scratch vs 49ers",
+          "publisher": "Field Gulls",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfqUCHyAd9BMWBNcEMsGTfMkB_nfuM2Z9FKiWpdmeDwmVjijyDoPGCoPjStIQ"
+        }
+      ]
+    },
+    {
+      "query": "jack bech",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T00:40:00Z",
+      "related_news_urls": [
+        "https://www.fantasylife.com/articles/fantasy/the-pass-catching-pickup-to-target-in-fantasy-football",
+        "https://www.fantasysp.com/start/nfl/879929/jack-bech-or-ladd-mcconkey",
+        "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147211/raiders-wide-receivers-week-11-snap-production-review"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqcI8fRIWJXvnIUu7EYye1Xt-gyli9Iv-6Yqc4nXnVxJfVCICFhs6eXokID2I",
+      "image_credit": "FantasyLife",
+      "news": [
+        {
+          "url": "https://www.fantasylife.com/articles/fantasy/the-pass-catching-pickup-to-target-in-fantasy-football",
+          "title": "The Pass-Catching Pickup To Target In Fantasy Football",
+          "publisher": "FantasyLife",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqcI8fRIWJXvnIUu7EYye1Xt-gyli9Iv-6Yqc4nXnVxJfVCICFhs6eXokID2I"
+        },
+        {
+          "url": "https://www.fantasysp.com/start/nfl/879929/jack-bech-or-ladd-mcconkey",
+          "title": "Jack Bech or Ladd McConkey",
+          "publisher": "FantasySP",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXIyOhiG7TbNKnRm7s5rhyblWGq-aBdpH93HTb6T2kItZygiqAoDD05K7kh4M"
+        },
+        {
+          "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/147211/raiders-wide-receivers-week-11-snap-production-review",
+          "title": "Raiders’ wide receivers Week 11 snap and production review",
+          "publisher": "Silver And Black Pride",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGrB7NKFJa-9JG3vd7FmqeMxMarNZnvT9PJ00xYm1tb7PnySO3X0jGEnkY8ww"
+        }
+      ]
+    },
+    {
+      "query": "kc concepcion",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T00:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering",
+        "https://sports.yahoo.com/general/videos/kc-concepcion-browns-rookie-catch-182637687.html",
+        "https://www.nytimes.com/athletic/7810259/2026/11/25/kc-concepcion-speech-impediment-nfl-thankful/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfUpRmD4qzEqcxQ9OtdlSrk7PcHr8d5SyxVPvAs87TNgQ5uxOH-itm0twDrVk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50608001/cleveland-browns-kc-concepcion-message-stuttering",
+          "title": "A must-listen: KC Concepcion's powerful message on stuttering",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfUpRmD4qzEqcxQ9OtdlSrk7PcHr8d5SyxVPvAs87TNgQ5uxOH-itm0twDrVk"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/kc-concepcion-browns-rookie-catch-182637687.html",
+          "title": "KC Concepcion: Browns Rookie Catch Leader Turns His Stutter Into Advocacy",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrzwmGpUkRufC_Zh2J6KqEup_oKjXtDneVpdz6zkzOE4K61rDcNykmUuoyFL0"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7810259/2026/11/25/kc-concepcion-speech-impediment-nfl-thankful/",
+          "title": "Cleveland Browns rookie KC Concepcion has a speech impediment. He’s thankful for it",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFntmOTofw9dKTQZZ2jIvOODfavTCm5bOoNE2PhJh_oTSP26I2Lw3DcUaQdQE"
+        }
+      ]
+    },
+    {
+      "query": "tre tucker",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T00:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/general/videos/week-12-tre-tucker-fantasy-183910894.html",
+        "https://www.thefantasyfootballers.com/news/649301/tre-tucker-unable-to-capitalize-on-double-digit-targets/",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-22/tucker-sees-10-targets-does-little-in-week-11"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKC8ZBat_kDhmEflkkIdbX9X5-cDzALbXz8PS573yWfZx7VL3J9cNQzzlvZRc",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/general/videos/week-12-tre-tucker-fantasy-183910894.html",
+          "title": "Week 12 Tre Tucker Fantasy Start or Sit 2026",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKC8ZBat_kDhmEflkkIdbX9X5-cDzALbXz8PS573yWfZx7VL3J9cNQzzlvZRc"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/649301/tre-tucker-unable-to-capitalize-on-double-digit-targets/",
+          "title": "Tre Tucker Unable to capitalize on double-digit targets",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_B0rPv5YEyoOHOZwpepTWo9I8LI7yWAe92wZNtXDAKILDK7-6xdd5hJHax8o"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-22/tucker-sees-10-targets-does-little-in-week-11",
+          "title": "Tucker sees 10 targets, does little in Week 11",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKP93PbltrNMQfK0zmGB7KaOmrfaCYo77x8NQ-1bLoV9V_FO6d6q4A0oSDp6g"
+        }
+      ]
+    },
+    {
+      "query": "deni avdija injury",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T00:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/articles/trail-blazers-announce-deni-avdija-041451643.html",
+        "https://basketnews.com/news-260438-what-happened-to-deni-avdija-blazers-star-suffers-alarming-injury-vs-pelicans.html",
+        "https://www.oregonlive.com/blazers/2026/11/the-trail-blazers-arent-just-a-feel-good-story-theyre-13-6-and-heading-to-the-nba-cup.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdaOHSzYqnSaZvgKuS3ywlQOEwUeHWwSrwjE_CF1lvPA1X9QtFcycGoD9koSw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/articles/trail-blazers-announce-deni-avdija-041451643.html",
+          "title": "Trail Blazers Announce Deni Avdija’s Injury Status for Knicks Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdaOHSzYqnSaZvgKuS3ywlQOEwUeHWwSrwjE_CF1lvPA1X9QtFcycGoD9koSw"
+        },
+        {
+          "url": "https://basketnews.com/news-260438-what-happened-to-deni-avdija-blazers-star-suffers-alarming-injury-vs-pelicans.html",
+          "title": "What happened to Deni Avdija? Blazers star suffers alarming injury vs Pelicans",
+          "publisher": "BasketNews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_KbPqTIIQSLU39HhiQogh6BY6Isyh1x1AeInEzLR1Ym7FSHgNyvGxaFeMUm8"
+        },
+        {
+          "url": "https://www.oregonlive.com/blazers/2026/11/the-trail-blazers-arent-just-a-feel-good-story-theyre-13-6-and-heading-to-the-nba-cup.html",
+          "title": "The Trail Blazers aren’t just a feel-good story — they’re 13-6 and heading to the NBA Cup",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwKbwTBtJLQkq7xTr0wBKNrMzoJufMuzgwe7gkFMTTFf6J76-juIDCZhTmjbA"
+        }
+      ]
+    },
+    {
+      "query": "aaron wiggins",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T00:40:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/basketball/news/hawks-aaron-wiggins-chips-in-11-points-in-fridays-win/",
+        "https://knup.com/sports/nba/player-news/performance/aaron-wiggins-performance-11-27-2026-717747/",
+        "https://www.rotowire.com/basketball/headlines/aaron-wiggins-news-chips-in-11-points-in-fridays-win-541233"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7SctwXAU_JU39cN-nQsnwfYgHHo3Gt7kgiTImJy792y8ppvkgmCD7XuQVezU",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/hawks-aaron-wiggins-chips-in-11-points-in-fridays-win/",
+          "title": "Hawks' Aaron Wiggins: Chips in 11 points in Friday's win",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7SctwXAU_JU39cN-nQsnwfYgHHo3Gt7kgiTImJy792y8ppvkgmCD7XuQVezU"
+        },
+        {
+          "url": "https://knup.com/sports/nba/player-news/performance/aaron-wiggins-performance-11-27-2026-717747/",
+          "title": "Aaron Wiggins Scores 11 in Hawks' Win at Celtics on Friday",
+          "publisher": "knup.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUcrLL3It2Rkw01O-gBleJBIiPQSxow_EvClViC380w16OQb2gZv86k7KuXGk"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/aaron-wiggins-news-chips-in-11-points-in-fridays-win-541233",
+          "title": "Aaron Wiggins News: Chips in 11 points in Friday's win",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgqpdjgHDHdwGYht0RUaLHbe1kTA9Yiltd0OexixDEzNQ29vi37InfJat3jDo"
+        }
+      ]
+    },
     {
       "query": "nick bosa",
       "approx_searches": "2000+",
       "published_at": "2026-11-30T00:30:00Z",
       "related_news_urls": [
+        "https://www.nfl.com/videos/niners-ninth-sack-of-sam-darnold-forces-seahawks-to-use-their-final-timeout",
         "https://www.49ers.com/video/bosa-williams-sack-takes-down-seahawks-qb-sam-darnold",
-        "https://www.nfl.com/videos/osa-odighizuwa-notches-49ers-sixth-sack-of-day-against-sam-darnold",
         "https://sports.yahoo.com/nfl/articles/nick-bosa-finally-does-something-222100687.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzfyQHgfICP4ynX4zr1-nds9bqw4XUgg7fmEmIehX6nzAUcAD5TX1bXh__o-E",
-      "image_credit": "49ers.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKPwUkTauRI9EAGQmX6mYpTl4uQC2c7HH70Z2AnCrN7cP-XGFn5ndLPmNRIuk",
+      "image_credit": "NFL.com",
       "news": [
+        {
+          "url": "https://www.nfl.com/videos/niners-ninth-sack-of-sam-darnold-forces-seahawks-to-use-their-final-timeout",
+          "title": "Niners' NINTH sack of Sam Darnold forces Seahawks to use their final timeout",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKPwUkTauRI9EAGQmX6mYpTl4uQC2c7HH70Z2AnCrN7cP-XGFn5ndLPmNRIuk"
+        },
         {
           "url": "https://www.49ers.com/video/bosa-williams-sack-takes-down-seahawks-qb-sam-darnold",
           "title": "Bosa, Williams' Sack Takes Down Seahawks QB Sam Darnold",
@@ -26,88 +278,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzfyQHgfICP4ynX4zr1-nds9bqw4XUgg7fmEmIehX6nzAUcAD5TX1bXh__o-E"
         },
         {
-          "url": "https://www.nfl.com/videos/osa-odighizuwa-notches-49ers-sixth-sack-of-day-against-sam-darnold",
-          "title": "Osa Odighizuwa notches 49ers' sixth sack of day against Sam Darnold",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJFMaBPDhpNc19Dr3hirVJPjS7VB5UHYYz1wSUoJC8M8kYxl-mbMA55Z0qabc"
-        },
-        {
           "url": "https://sports.yahoo.com/nfl/articles/nick-bosa-finally-does-something-222100687.html",
           "title": "Nick Bosa finally does something in 2026, and it's a sack",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsWBTlOd3YzAiuNPHQGjldQw6Oc0CG3Mm2tutOO_jDpNWLeqlfxuXRtFNFx9A"
-        }
-      ]
-    },
-    {
-      "query": "nfc standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T00:30:00Z",
-      "related_news_urls": [
-        "https://www.detroitlions.com/news/twentyman-breaking-down-the-lions-remaining-games-gibbs",
-        "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/183133/lions-playoff-picture-nfc-wild-card-standings",
-        "https://www.miamiherald.com/sports/article318267702.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOe801l3pYZ8MtSoTHFIpEGRJCDWkZ2Zd8L9zlC8wU5bJpE5WJPgQWfAhaaHQ",
-      "image_credit": "Detroit Lions",
-      "news": [
-        {
-          "url": "https://www.detroitlions.com/news/twentyman-breaking-down-the-lions-remaining-games-gibbs",
-          "title": "TWENTYMAN: Breaking down the Lions' remaining games",
-          "publisher": "Detroit Lions",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOe801l3pYZ8MtSoTHFIpEGRJCDWkZ2Zd8L9zlC8wU5bJpE5WJPgQWfAhaaHQ"
-        },
-        {
-          "url": "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/183133/lions-playoff-picture-nfc-wild-card-standings",
-          "title": "Here is where the Lions fit in the NFC playoff picture after Sunday",
-          "publisher": "Pride Of Detroit",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbyQR_ZChU5E1GOEG_VOrzbdr1TDFAttSoUnpzUc8pIwWg3k2YeDTNFSNpY5k"
-        },
-        {
-          "url": "https://www.miamiherald.com/sports/article318267702.html",
-          "title": "ESPN Power Rankings: Where did the Vikings land for Week 12?",
-          "publisher": "Miami Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx1XZlpy3nUup-hrevBhSboPsNeEqwd_sCtjysawjjQdRNGTe8pjjp-TVOLlc"
-        }
-      ]
-    },
-    {
-      "query": "landman season 3",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-30T00:30:00Z",
-      "related_news_urls": [
-        "https://www.dallasnews.com/arts-entertainment/tv/article/landman-casts-scott-speedman-season-3-filming-22548349.php",
-        "https://screenrant.com/landman-angela-ainsley-comic-relief/",
-        "https://www.imdb.com/news/ni66125909/?ref_=ttnw_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN6h3Wzy09N-abgShaB1BjBZn1w6kT_uUZ1RTe6rFuh-vNedr7Cl1MksqGzR0",
-      "image_credit": "Dallas News",
-      "news": [
-        {
-          "url": "https://www.dallasnews.com/arts-entertainment/tv/article/landman-casts-scott-speedman-season-3-filming-22548349.php",
-          "title": "'Landman' casts Scott Speedman as Season 3 filming continues in North Texas",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN6h3Wzy09N-abgShaB1BjBZn1w6kT_uUZ1RTe6rFuh-vNedr7Cl1MksqGzR0"
-        },
-        {
-          "url": "https://screenrant.com/landman-angela-ainsley-comic-relief/",
-          "title": "Landman’s Most Divisive Characters Are More Important To Taylor Sheridan’s Show Than You Think",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgAE8zXzuZPsAhSJJpegpkwPFa2PEWK1DMK7cvJdC3IlTa2OiUb_zGJkv2FQ4"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66125909/?ref_=ttnw_art_perm",
-          "title": "Taylor Sheridan’s No. 1 Hit Series Officially Won’t Return Until 2027",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPyAnC9J2ajBZQI2RIqtYvDsbJ7VPgz5Eb4lbPZxDQB3kQ4osCqYfmNymK-TM"
         }
       ]
     },
@@ -147,196 +322,37 @@
       ]
     },
     {
-      "query": "san francisco",
-      "approx_searches": "500+",
+      "query": "landman season 3",
+      "approx_searches": "10000+",
       "published_at": "2026-11-30T00:30:00Z",
       "related_news_urls": [
-        "https://abc7news.com/post/san-francisco-crash-sigalert-issued-southbound-highway-101-cesar-chavez-st-following-multiple-vehicle-accident-chp/20099856/",
-        "https://www.sfchronicle.com/sf/article/highway-101-crash-22555271.php",
-        "https://www.kron4.com/news/bay-area/five-vehicles-involved-in-accident-on-101-south/"
+        "https://www.dallasnews.com/arts-entertainment/tv/article/landman-casts-scott-speedman-season-3-filming-22548349.php",
+        "https://screenrant.com/landman-ainsley-college-season-3-end-of-era/",
+        "https://www.imdb.com/news/ni66125909/?ref_=ttnw_art_perm"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWZHWKnTNjmL3uQ2eW4lLpeo7ozeUocb4GK_rfXE5gS_Sp5uzWCCy80MvfK3Y",
-      "image_credit": "ABC7 Bay Area",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN6h3Wzy09N-abgShaB1BjBZn1w6kT_uUZ1RTe6rFuh-vNedr7Cl1MksqGzR0",
+      "image_credit": "Dallas News",
       "news": [
         {
-          "url": "https://abc7news.com/post/san-francisco-crash-sigalert-issued-southbound-highway-101-cesar-chavez-st-following-multiple-vehicle-accident-chp/20099856/",
-          "title": "San Francisco crash: 6 hospitalized following multiple-vehicle rollover accident on Southbound Highway 101 near Cesar Chavez St.",
-          "publisher": "ABC7 Bay Area",
+          "url": "https://www.dallasnews.com/arts-entertainment/tv/article/landman-casts-scott-speedman-season-3-filming-22548349.php",
+          "title": "'Landman' casts Scott Speedman as Season 3 filming continues in North Texas",
+          "publisher": "Dallas News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWZHWKnTNjmL3uQ2eW4lLpeo7ozeUocb4GK_rfXE5gS_Sp5uzWCCy80MvfK3Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN6h3Wzy09N-abgShaB1BjBZn1w6kT_uUZ1RTe6rFuh-vNedr7Cl1MksqGzR0"
         },
         {
-          "url": "https://www.sfchronicle.com/sf/article/highway-101-crash-22555271.php",
-          "title": "7 injured in pileup near S.F. General Hospital — traffic jammed on Highway 101",
-          "publisher": "San Francisco Chronicle",
+          "url": "https://screenrant.com/landman-ainsley-college-season-3-end-of-era/",
+          "title": "Taylor Sheridan's Landman Confirms The End Of An Era In Season 3",
+          "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrjWCT0cheJhwTit822_v5kJF7AK7CAL4k4bc2U84p09wEDSbUP18_eWLR468"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_6rIHlXXTFhS4eSClhkkQy92deSm9Ri9DJwwgnzCQ3_K29dhRMy6pI1Z18ao"
         },
         {
-          "url": "https://www.kron4.com/news/bay-area/five-vehicles-involved-in-accident-on-101-south/",
-          "title": "Five vehicles involved in accident on 101 south",
-          "publisher": "KRON4",
+          "url": "https://www.imdb.com/news/ni66125909/?ref_=ttnw_art_perm",
+          "title": "Taylor Sheridan’s No. 1 Hit Series Officially Won’t Return Until 2027",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTmiuGpWuxM8qiYaBoYtbQ8uJ4Y3NWas-w6tq8DTY5EtEdp9P8xPKjiN8Xy0g"
-        }
-      ]
-    },
-    {
-      "query": "harold fannin jr",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T00:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/browns-injury-harold-fannin-jr-201415291.html",
-        "https://nfltraderumors.co/afc-notes-harold-fannin-jr-mason-rudolph-browns-ravens-steelers/",
-        "https://brownswire.usatoday.com/story/sports/nfl/browns/2026/11/27/should-you-start-harold-fannin-jr-in-fantasy-football-in-week-12/92980245007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlDEPARQTdWtfnoSUETgR6qWXZNFNt5coXoEmjyTLQJoPFIjdtbOldndTFG1Y",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/browns-injury-harold-fannin-jr-201415291.html",
-          "title": "Browns injury update: Is Harold Fannin Jr. playing in Week 12?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlDEPARQTdWtfnoSUETgR6qWXZNFNt5coXoEmjyTLQJoPFIjdtbOldndTFG1Y"
-        },
-        {
-          "url": "https://nfltraderumors.co/afc-notes-harold-fannin-jr-mason-rudolph-browns-ravens-steelers/",
-          "title": "AFC Notes: Harold Fannin Jr., Mason Rudolph, Browns, Ravens, Steelers",
-          "publisher": "NFLTradeRumors.co",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZ3FWk2_NnlnFQgm3PqbsXdfOJZOm0TVexiBxq8Ip_JEDeXCM2NV5EgjbnKIM"
-        },
-        {
-          "url": "https://brownswire.usatoday.com/story/sports/nfl/browns/2026/11/27/should-you-start-harold-fannin-jr-in-fantasy-football-in-week-12/92980245007/",
-          "title": "Fantasy Football: Should you start Harold Fannin Jr. in Week 12?",
-          "publisher": "Browns Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVpwtsJdgs2AZr38RcpDueuZzqECVfEFhXB-eUT5-p24x0aFZncDhk3YBBNTk"
-        }
-      ]
-    },
-    {
-      "query": "nfc",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T00:30:00Z",
-      "related_news_urls": [
-        "https://www.dallascowboys.com/news/nfc-east-outlook-cowboys-quickly-losing-ground-in-division-race",
-        "https://sports.yahoo.com/nfl/articles/dallas-cowboys-were-only-nfc-002005428.html",
-        "https://www.bloggingtheboys.com/dallas-cowboys-nfl-playoffs/228687/cowboys-playoff-picture-nfc-east-standings-after-sunday"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT1l0VgjkjcgRiDqNgqTd_n8dr0_fdHKhL5Tku5rpSY_71GNweNCPEssH8HE8",
-      "image_credit": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-      "news": [
-        {
-          "url": "https://www.dallascowboys.com/news/nfc-east-outlook-cowboys-quickly-losing-ground-in-division-race",
-          "title": "NFC East Outlook: Cowboys quickly losing ground in division race",
-          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT1l0VgjkjcgRiDqNgqTd_n8dr0_fdHKhL5Tku5rpSY_71GNweNCPEssH8HE8"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/dallas-cowboys-were-only-nfc-002005428.html",
-          "title": "Dallas Cowboys were only NFC East team to lose in Week 12",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQHuAXW5W9lrymqf18fKkT8H2oOjXWLMHH9dze-v1qZgvBYIJJ6sAPayxgcNA"
-        },
-        {
-          "url": "https://www.bloggingtheboys.com/dallas-cowboys-nfl-playoffs/228687/cowboys-playoff-picture-nfc-east-standings-after-sunday",
-          "title": "Here is where the Cowboys fit in the NFC East division race after Sunday",
-          "publisher": "Blogging The Boys",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNjHASfLRdlCjwT7uBgOQ8JyP-7A3ZqFDgHy1m7OlEueMq6bRVnc8V_G_fASk"
-        }
-      ]
-    },
-    {
-      "query": "rasul douglas",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T00:30:00Z",
-      "related_news_urls": [
-        "https://riggosrag.com/adam-peters-names-driving-force-washington-commanders-rasul-douglas-steal"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-23obndxYd1QQ6wdBuMMqAE7DoZIKcPv5bdHAEzUlLJKHKgOevl8dSgJmFI",
-      "image_credit": "Riggo's Rag",
-      "news": [
-        {
-          "url": "https://riggosrag.com/adam-peters-names-driving-force-washington-commanders-rasul-douglas-steal",
-          "title": "Adam Peters names the driving force behind Commanders’ Rasul Douglas steal",
-          "publisher": "Riggo's Rag",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7-23obndxYd1QQ6wdBuMMqAE7DoZIKcPv5bdHAEzUlLJKHKgOevl8dSgJmFI"
-        }
-      ]
-    },
-    {
-      "query": "bosa 49ers",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T00:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/general/videos/nick-bosa-believes-49ers-belong-170045400.html",
-        "https://bvmsports.com/2026/11/25/fred-warner-details-49ers-preparation-for-week-12-seahawks-game-nbc-sports-bay-area/",
-        "https://www.nbcsportsbayarea.com/video/nfl/san-francisco-49ers/nick-bosa-press-conference-watch/1983147/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwKVAvMeQkOXhXYxBpEuYsgumEr9SJSGQzIRopctqambhp927q12zU5J9nrGo",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/general/videos/nick-bosa-believes-49ers-belong-170045400.html",
-          "title": "Nick Bosa Believes These 49ers Belong Among His Best",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwKVAvMeQkOXhXYxBpEuYsgumEr9SJSGQzIRopctqambhp927q12zU5J9nrGo"
-        },
-        {
-          "url": "https://bvmsports.com/2026/11/25/fred-warner-details-49ers-preparation-for-week-12-seahawks-game-nbc-sports-bay-area/",
-          "title": "Fred Warner details 49ers’ preparation for Week 12 Seahawks game | NBC Sports Bay Area",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRw42Wb4S3C_mzSOw4YXF7Ru9RNeUr7D7XPP5oKfjNJHvNuulFB1Y7GHsYEN1A"
-        },
-        {
-          "url": "https://www.nbcsportsbayarea.com/video/nfl/san-francisco-49ers/nick-bosa-press-conference-watch/1983147/",
-          "title": "Nick Bosa previews 49ers' Week 12 matchup against ‘dangerous' Seahawks offense",
-          "publisher": "NBC Sports Bay Area & California",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBRkG8ha4dkvFJvQgt11FtVi8JubEg2dDrwVsNKzsSlAe4UrodBvD5qXavPdw"
-        }
-      ]
-    },
-    {
-      "query": "sam darnold",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T00:20:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-seahawks-have-no-intention-to-bench-sam-darnold-for-drew-lock",
-        "https://www.espn.com/nfl/story/_/id/50616624/seahawks-sam-darnold-return-vs-49ers-2-game-absence",
-        "https://www.seattletimes.com/sports/seahawks/what-to-know-as-sam-darnold-seahawks-face-49ers-minus-brock-purdy/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOIla4U5X3ry3tGMXItEjQfocBmR65CfNRksi3A3iN0Cobez51LYlWb8DFxVM",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-seahawks-have-no-intention-to-bench-sam-darnold-for-drew-lock",
-          "title": "Report: Seahawks have \"no intention\" to bench Sam Darnold for Drew Lock",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOIla4U5X3ry3tGMXItEjQfocBmR65CfNRksi3A3iN0Cobez51LYlWb8DFxVM"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50616624/seahawks-sam-darnold-return-vs-49ers-2-game-absence",
-          "title": "Sam Darnold 'ready to roll' vs. 49ers as Seahawks fight to stay in NFC West race",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRRX-GIFuPeDK-YVjOTb-XULicNHMHFsJTcRbatuZmf2NtHR4cNzdWRTmsvng"
-        },
-        {
-          "url": "https://www.seattletimes.com/sports/seahawks/what-to-know-as-sam-darnold-seahawks-face-49ers-minus-brock-purdy/",
-          "title": "What to know as Seahawks face 49ers, plus Bob Condotta's prediction",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQav-4Y_eFdwPViRMZ06kUfvRguavVOibnCYwlAXJoA5qjhcY41SiZ2Lz_yXC8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPyAnC9J2ajBZQI2RIqtYvDsbJ7VPgz5Eb4lbPZxDQB3kQ4osCqYfmNymK-TM"
         }
       ]
     }
