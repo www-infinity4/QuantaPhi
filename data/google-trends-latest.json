@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T20:01:21.488189Z",
+  "checked_at": "2026-11-30T20:31:07.283455Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "benfica vs famalicão",
+      "query": "ftc",
       "approx_searches": "500+",
+      "published_at": "2026-11-30T20:00:00Z",
+      "related_news_urls": [
+        "https://fortune.com/article/what-is-the-amazon-ftc-settlement-who-qualifies-how-to-get-paid/",
+        "https://www.knoe.com/2026/11/23/bbb-how-spot-fake-amazon-prime-refund-scams/",
+        "https://ua.news/en/dovkolo-svitu/u-ssha-maksimalne-vidshkoduvannia-amazon-prime-zbilshili-do-200-fortune"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWs9o0a1TLQ-Wu_RHGX3Rgr4uS8Cy-hyx-JvTWEqZvyTpOg7M3zLcUvzMm1O8",
+      "image_credit": "Fortune",
+      "news": [
+        {
+          "url": "https://fortune.com/article/what-is-the-amazon-ftc-settlement-who-qualifies-how-to-get-paid/",
+          "title": "Amazon is cutting checks to millions of customers as part of a $2.5 billion FTC settlement. Here's who qualifies and how to get paid",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWs9o0a1TLQ-Wu_RHGX3Rgr4uS8Cy-hyx-JvTWEqZvyTpOg7M3zLcUvzMm1O8"
+        },
+        {
+          "url": "https://www.knoe.com/2026/11/23/bbb-how-spot-fake-amazon-prime-refund-scams/",
+          "title": "BBB: How to spot fake Amazon Prime refund scams",
+          "publisher": "KNOE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCuPmAXWSIvGff2xKy7kUUOPhXrT8xhSMYRdOm3tjLfUA4S5XqdoPpgl33TFk"
+        },
+        {
+          "url": "https://ua.news/en/dovkolo-svitu/u-ssha-maksimalne-vidshkoduvannia-amazon-prime-zbilshili-do-200-fortune",
+          "title": "Maximum Amazon Prime refund in the US increased to $200 — Fortune",
+          "publisher": "UA.NEWS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB9F8nUC1oN2auK436Q-JMSuOlps-L37CdOCMDJKdVDdyzjBTx5LmhwE4v480"
+        }
+      ]
+    },
+    {
+      "query": "walker lyons",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T20:00:00Z",
+      "related_news_urls": [
+        "https://people.com/dancing-with-the-stars-rylee-arnold-confirms-split-walker-lyons-12289024",
+        "https://www.yahoo.com/entertainment/celebrity/articles/rylee-arnold-sparks-breakup-rumors-105759807.html",
+        "https://pagesix.com/2026/11/30/entertainment/dwts-pro-rylee-arnold-reveals-she-and-boyfriend-walker-lyons-have-broken-up-after-2-years-of-dating-shares-reason-for-split/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskEr_2ErCL4jciYpAcPAEtK9aTFxjbRglLKLX0vUjPGCRtigrccSpRn8MX0o",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/dancing-with-the-stars-rylee-arnold-confirms-split-walker-lyons-12289024",
+          "title": "‘Dancing with the Stars’ Rylee Arnold Confirms Split from Walker Lyons After 2 Years of Dating",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskEr_2ErCL4jciYpAcPAEtK9aTFxjbRglLKLX0vUjPGCRtigrccSpRn8MX0o"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/rylee-arnold-sparks-breakup-rumors-105759807.html",
+          "title": "Rylee Arnold Sparks Breakup Rumors with Walker Lyons After DWTS Finale",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1FqexMuWSG92Y6n7e-blYDEIIw2W7dbav2PFvlKY-_Yo86tOAsxZecwpS5PE"
+        },
+        {
+          "url": "https://pagesix.com/2026/11/30/entertainment/dwts-pro-rylee-arnold-reveals-she-and-boyfriend-walker-lyons-have-broken-up-after-2-years-of-dating-shares-reason-for-split/",
+          "title": "‘DWTS’ pro Rylee Arnold reveals she and boyfriend Walker Lyons have broken up after 2 years of dating, shares reason for split",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTM3DO0TZdX1P5kG3NFWPqKTaoOgkj60kGnHXBU4bueOfko5o4VAAASX7KHjs"
+        }
+      ]
+    },
+    {
+      "query": "rockstar gta 6 dlc expansion",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T20:00:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
+        "https://www.tweaktown.com/news/114964/rockstar-plans-sideways-expansion-for-gta-6-to-deliver-more-stuff-faster/index.html",
+        "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22CX_xgQ_eDhybFalynsoEZwWEuUU3tFqtaUXRyo68fap3n5MEM-b9uXTuSo",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
+          "title": "‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22CX_xgQ_eDhybFalynsoEZwWEuUU3tFqtaUXRyo68fap3n5MEM-b9uXTuSo"
+        },
+        {
+          "url": "https://www.tweaktown.com/news/114964/rockstar-plans-sideways-expansion-for-gta-6-to-deliver-more-stuff-faster/index.html",
+          "title": "Rockstar plans 'sideways expansion' for GTA 6 to deliver 'more stuff faster'",
+          "publisher": "TweakTown",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ3hVioZ9Y5KcJtNM40os7RA3289pvX6rc4nwwrRNItLE8zgpX5AZL1k4Oe_c"
+        },
+        {
+          "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
+          "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
+          "publisher": "Kotaku",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmhsWV2bO7PjTWFhrpThTtZpiwCl2MvphJLXpRK1VSjwuU7_FqMNikxFqwf-o"
+        }
+      ]
+    },
+    {
+      "query": "lausd",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T20:00:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+        "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+        "https://www.npr.org/2026/11/29/nx-s1-6055693/lausd-becomes-the-largest-school-district-to-join-the-fight-against-google-ai"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2Vf9gf5i-eV3CVXauc4srQBNlgnayEPDD7MajtqGg8P-gnwmovtGTI-n_nGk",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
+          "title": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2Vf9gf5i-eV3CVXauc4srQBNlgnayEPDD7MajtqGg8P-gnwmovtGTI-n_nGk"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
+          "title": "LAUSD blocks Google AI, despite tech giant’s move to pressure schools to go all in",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp6YXrvMunlltu4jm2-eK1Q1J3JOZHuvV_WS6YOGYqlg5GiRZ9x_uzLlmS0Uw"
+        },
+        {
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6055693/lausd-becomes-the-largest-school-district-to-join-the-fight-against-google-ai",
+          "title": "LAUSD becomes the largest school district to join the fight against Google AI",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "aeropuerto internacional de miami",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T19:50:00Z",
+      "related_news_urls": [
+        "https://www.local10.com/espanol/2026/11/30/viajeros-del-dia-de-accion-de-gracias-regresan-al-sur-de-florida/",
+        "https://www.infobae.com/estados-unidos/2026/11/30/caos-en-los-aeropuertos-de-miami-y-fort-lauderdale-mas-de-650-vuelos-sufren-demoras/",
+        "https://noticias.cubitanow.com/el-temor-a-redadas-migratorias-marca-el-pulso-en-el-aeropuerto-de-miami"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVQwtL5MdiWFWCmQBGa3Y38w0zL45S7ZxgBUMrtPiAtUr-uq6QYWomu5qo6XE",
+      "image_credit": "WPLG Local 10",
+      "news": [
+        {
+          "url": "https://www.local10.com/espanol/2026/11/30/viajeros-del-dia-de-accion-de-gracias-regresan-al-sur-de-florida/",
+          "title": "Viajeros del Día de Acción de Gracias regresan al sur de Florida",
+          "publisher": "WPLG Local 10",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVQwtL5MdiWFWCmQBGa3Y38w0zL45S7ZxgBUMrtPiAtUr-uq6QYWomu5qo6XE"
+        },
+        {
+          "url": "https://www.infobae.com/estados-unidos/2026/11/30/caos-en-los-aeropuertos-de-miami-y-fort-lauderdale-mas-de-650-vuelos-sufren-demoras/",
+          "title": "Caos en los aeropuertos de Miami y Fort Lauderdale: más de 650 vuelos sufrieron demoras",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF2pN-lBZcVVjzcRr29RldVLAoz972rX252Xli18CnJf7idqV7c_uIz_6JAAk"
+        },
+        {
+          "url": "https://noticias.cubitanow.com/el-temor-a-redadas-migratorias-marca-el-pulso-en-el-aeropuerto-de-miami",
+          "title": "El temor a redadas migratorias marca el pulso en el aeropuerto de Miami",
+          "publisher": "Cubita NOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvvgMebzbOaLdkristRx0jUtvL-uo6Wm4YW2vn2He_VSnf17RERruAfqrnhWE"
+        }
+      ]
+    },
+    {
+      "query": "benfica vs famalicão",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T19:40:00Z",
       "related_news_urls": [
         "https://www.abola.pt/futebol/jogo/benfica-famalicao-11216356/liveblog",
         "https://www.fpf.pt/pt/News/Todas-as-not%C3%ADcias/Not%C3%ADcia/news/58976",
-        "https://maisfutebol.iol.pt/jogo/aominuto/benfica/famalicao/13838236"
+        "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/enzo-barrenechea-volta-a-parar-medio-sofreu-traumatismo-no-joelho-esquerdo"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7yiIh3VNcOZeqmlkogl9cpJhWIGuli5fvfn72z7c7eTdA7u-yN7a713XUI-8",
       "image_credit": "A Bola",
@@ -33,11 +208,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzBrfscXdGWChux1sLSc0X503ms0zGQn7W218ZNwNgyaHmArAOrfetLw8mX0s"
         },
         {
-          "url": "https://maisfutebol.iol.pt/jogo/aominuto/benfica/famalicao/13838236",
-          "title": "Benfica X Famalicão - AO MINUTO",
-          "publisher": "Maisfutebol",
+          "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/enzo-barrenechea-volta-a-parar-medio-sofreu-traumatismo-no-joelho-esquerdo",
+          "title": "Enzo Barrenechea volta a parar: médio sofreu traumatismo no joelho esquerdo",
+          "publisher": "Record",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPI6PL0IZQD-AZtmAuycalu-UE4vXim7Z3qYPDawTBjAdG2_ZErxAtufo2T0Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8BakaUmW2KPMNSRMkHjIi2bgoVVDCA_9cgo9cVSXYg0YA-3qiKOfHOKI5UD0"
+        }
+      ]
+    },
+    {
+      "query": "massachusetts drivers license",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-30T19:40:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/11/30/metro/healey-new-drivers-license-design/",
+        "https://whdh.com/news/new-look-for-massachusetts-drivers-licenses-and-state-ids-released/",
+        "https://www.yahoo.com/news/politics/articles/mass-debut-driver-license-design-140808140.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpJC35oGc6Sp6pXBBz6OltQjzELUpnUr_D3Hfr7-M4xm8iYR3tH-qPagDWjtQ",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/11/30/metro/healey-new-drivers-license-design/",
+          "title": "Governor Healey rolls out new driver’s license and state ID designs",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpJC35oGc6Sp6pXBBz6OltQjzELUpnUr_D3Hfr7-M4xm8iYR3tH-qPagDWjtQ"
+        },
+        {
+          "url": "https://whdh.com/news/new-look-for-massachusetts-drivers-licenses-and-state-ids-released/",
+          "title": "New look for Massachusetts driver’s licenses and state IDs released",
+          "publisher": "WHDH",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwS_Hp-5XsRNhxjpQ3yVZCVF4Yb_YceJbdog74Kzq_ogi5ur2nekqtnnp3KXU"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/mass-debut-driver-license-design-140808140.html",
+          "title": "Mass. to debut new driver’s license design Monday morning",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYEMpiCqicnPDImDvOIt-3c83ZeYyy2WpJF57BzL65iqqXKpwNMivAKT5NTwo"
         }
       ]
     },
@@ -47,8 +257,8 @@
       "published_at": "2026-11-30T19:40:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/nfl/articles/bears-sign-ex-eagles-texans-193743856.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/bears-expected-to-add-dameon-pierce",
-        "https://www.chicitysports.com/chicago-bears-add-running-back-for-playoff-push/"
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/moore-saints-still-evaluating-shough-shoulder",
+        "https://247sports.com/nfl/chicago-bears/article/chicago-bears-adding-veteran-running-back-to-practice-squad-293652992/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhUwXFxb_lsHUHGl-0UrCjm640iLDXlJ-Q-mY6NN5jayIIb1n2hjj5jnjZTt4",
       "image_credit": "Yahoo Sports",
@@ -61,18 +271,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhUwXFxb_lsHUHGl-0UrCjm640iLDXlJ-Q-mY6NN5jayIIb1n2hjj5jnjZTt4"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/bears-expected-to-add-dameon-pierce",
-          "title": "Bears expected to add Dameon Pierce",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/moore-saints-still-evaluating-shough-shoulder",
+          "title": "Moore: Saints still evaluating Shough (shoulder)",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_KFmWWpS0No7UreATQN4p_5oU601bX4pC84o8cEIB2y9kJ4nDLou11XV-lwE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwIsTaDk9Sr098LUgqdGh5tuMdVBMHgckaj7j7YuSP9bK2J6GwetbJVhEn-Fo"
         },
         {
-          "url": "https://www.chicitysports.com/chicago-bears-add-running-back-for-playoff-push/",
-          "title": "Chicago Bears add running back for playoff push",
-          "publisher": "ChiCitySports",
+          "url": "https://247sports.com/nfl/chicago-bears/article/chicago-bears-adding-veteran-running-back-to-practice-squad-293652992/",
+          "title": "Chicago Bears adding veteran running back to practice squad",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRN1uCvc2BWuzPIkSsoYngoSpxEJfoFp8JNoW_pr3Q6WkCRYvJdRgAmvRA_rkI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdbFBVOvv5ltm8Tpoa97dLtxIAeQvDYwvnjbQ3FMZG-vkKUKPK_q68y8ju2WY"
         }
       ]
     },
@@ -81,13 +291,20 @@
       "approx_searches": "500+",
       "published_at": "2026-11-30T19:40:00Z",
       "related_news_urls": [
-        "https://www.pgatour.com/article/news/the-first-look/2026/11/30/hero-world-challenge-storylines-preview-albany-tiger-woods-scottie-scheffler-field-tee-times-how-to-watch",
         "https://www.skysports.com/golf/news/13617251/tiger-woods-ready-for-comeback-as-scottie-scheffler-rory-mcilroy-bryson-dechambeau-add-to-huge-week-of-golf",
-        "https://sports.yahoo.com/golf/articles/pga-tour-getting-everyone-excited-161130803.html"
+        "https://www.pgatour.com/article/news/the-first-look/2026/11/30/hero-world-challenge-storylines-preview-albany-tiger-woods-scottie-scheffler-field-tee-times-how-to-watch",
+        "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSROyL-tPqcDwg8LNGA-1aI-SIFq_GJD--ETQLV3F97KKrw4fZpJ6XDGR3fIEQ",
-      "image_credit": "PGA Tour",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdhdP5E-mBkH1DV12Kqaf2nVS0HwXGysVvdj2SmEj9GLnMwklaLR2QIyJ66zk",
+      "image_credit": "Sky Sports",
       "news": [
+        {
+          "url": "https://www.skysports.com/golf/news/13617251/tiger-woods-ready-for-comeback-as-scottie-scheffler-rory-mcilroy-bryson-dechambeau-add-to-huge-week-of-golf",
+          "title": "Tiger Woods ready for comeback as Scottie Scheffler, Rory McIlroy, Bryson DeChambeau add to huge week of golf",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdhdP5E-mBkH1DV12Kqaf2nVS0HwXGysVvdj2SmEj9GLnMwklaLR2QIyJ66zk"
+        },
         {
           "url": "https://www.pgatour.com/article/news/the-first-look/2026/11/30/hero-world-challenge-storylines-preview-albany-tiger-woods-scottie-scheffler-field-tee-times-how-to-watch",
           "title": "The First Look: Tiger Woods' return to golf takes center stage at Hero World Challenge",
@@ -96,18 +313,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSROyL-tPqcDwg8LNGA-1aI-SIFq_GJD--ETQLV3F97KKrw4fZpJ6XDGR3fIEQ"
         },
         {
-          "url": "https://www.skysports.com/golf/news/13617251/tiger-woods-ready-for-comeback-as-scottie-scheffler-rory-mcilroy-bryson-dechambeau-add-to-huge-week-of-golf",
-          "title": "Tiger Woods ready for comeback as Scottie Scheffler, Rory McIlroy, Bryson DeChambeau add to huge week of golf",
-          "publisher": "Sky Sports",
+          "url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge",
+          "title": "Tiger Woods odds: What chances oddsmakers are giving 15-major champ to win Hero World Challenge",
+          "publisher": "Golf Channel",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQj92BSe8BJqrkid_V6TkbdoMvShI4DYiLQOdVQSBgsTxHe2wqPwBNNF5MiYY"
-        },
-        {
-          "url": "https://sports.yahoo.com/golf/articles/pga-tour-getting-everyone-excited-161130803.html",
-          "title": "The PGA Tour Is Getting Everyone Excited For Tiger Woods' Return This Week",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSogUMj8kKHF4dS6iVK839LmKqQLxHW7FoNdeoNKBfU2mCOX30yGQ8goC4YfGA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTupANrtkdztdeGgN50jqDeXWMjHlwRpc-StOC6vLu2XR5WxfkWct8rs1Qi4jI"
         }
       ]
     },
@@ -117,8 +327,8 @@
       "published_at": "2026-11-30T19:30:00Z",
       "related_news_urls": [
         "https://graziamagazine.com/us/articles/hailey-bieber-carolyn-bessette-kennedy-narciso-rodriguez-dress/",
-        "https://people.com/calvin-klein-model-michael-bergin-on-love-story-carolyn-bessette-support-how-he-almost-blew-underwear-gig-exclusive-12250586",
-        "https://parade.com/news/carolyn-bessette-kennedys-ex-reveals-she-quietly-helped-save-his-calvin-klein-modeling-career"
+        "https://demokratis.co.id/en/hailey-bieber-vintage-dress",
+        "https://bsinews.id/en/hailey-bieber-vintage-dress-london"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlDvpPshIibc9teW8rDABPUla7s9EgrNTAOQipS0xxOiu5kOR93FeCeNKXRSg",
       "image_credit": "Grazia",
@@ -131,228 +341,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlDvpPshIibc9teW8rDABPUla7s9EgrNTAOQipS0xxOiu5kOR93FeCeNKXRSg"
         },
         {
-          "url": "https://people.com/calvin-klein-model-michael-bergin-on-love-story-carolyn-bessette-support-how-he-almost-blew-underwear-gig-exclusive-12250586",
-          "title": "Model Michael Bergin on ‘Love Story,’ Carolyn Bessette’s Support and His Calvin Klein Era (Exclusive)",
-          "publisher": "People.com",
+          "url": "https://demokratis.co.id/en/hailey-bieber-vintage-dress",
+          "title": "Hailey Bieber Wears Carolyn Bessette Kennedy Wedding Dress",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXQbocgDDRMjsNFhIySFukmSoA65IjQSYxYMs-L_IhIa9khjttwBFk9YZAW4U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQget5100yJtOBMTPVqS0kXZ-DDcwJZ1ooyAzcwaZCqQfErQPy31xvHshHhCSs"
         },
         {
-          "url": "https://parade.com/news/carolyn-bessette-kennedys-ex-reveals-she-quietly-helped-save-his-calvin-klein-modeling-career",
-          "title": "Carolyn Bessette-Kennedy’s Ex Reveals She Quietly Helped Save His Calvin Klein Modeling Career",
-          "publisher": "Parade Magazine",
+          "url": "https://bsinews.id/en/hailey-bieber-vintage-dress-london",
+          "title": "Hailey Bieber Wears Carolyn Bessette Kennedys 1996 Dress in London",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq60jVNVWo5XSKxg9DNzX-ckP77KI1WMKHsnYvvpQGfOzezGnbi7I9N40ojtQ"
-        }
-      ]
-    },
-    {
-      "query": "rcd espanyol - getafe",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T19:20:00Z",
-      "related_news_urls": [
-        "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261130/1004257049/volver-disfrutar-rcde-stadium.html",
-        "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-getafe-en-laliga-ea-sports-f202611-n/",
-        "https://www.superdeporte.es/futbol/2026/11/30/ciclo-bordalas-vive-momento-delicado-getafe-valencia-cf-137016416.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp580i-S1qyllczh5ESAeYo3uROsDmXBkqnP_mYkFI6blVlE5gYbSZi-fhCW4",
-      "image_credit": "Mundo Deportivo",
-      "news": [
-        {
-          "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261130/1004257049/volver-disfrutar-rcde-stadium.html",
-          "title": "Volver a disfrutar en el RCDE Stadium",
-          "publisher": "Mundo Deportivo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp580i-S1qyllczh5ESAeYo3uROsDmXBkqnP_mYkFI6blVlE5gYbSZi-fhCW4"
-        },
-        {
-          "url": "https://as.com/futbol/primera/alineacion-posible-del-espanyol-ante-el-getafe-en-laliga-ea-sports-f202611-n/",
-          "title": "Alineación posible del Espanyol ante el Getafe en LaLiga EA Sports",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyBj8sdjJ4HcwQ_jCgAimtIWFCVYhBSbZcG8cl4QRrY3p8oc7j-dKl57JN6bE"
-        },
-        {
-          "url": "https://www.superdeporte.es/futbol/2026/11/30/ciclo-bordalas-vive-momento-delicado-getafe-valencia-cf-137016416.html",
-          "title": "¿Dimitir? Bordalás vive su momento más delicado desde que abandonó el Valencia CF",
-          "publisher": "Superdeporte",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlKtShnQs30Ab_C_njt9j0QZN7F5Gjb5g32yLDqg6EuGBYwWrS2abdlwFPyn0"
-        }
-      ]
-    },
-    {
-      "query": "cagliari - milan",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T19:20:00Z",
-      "related_news_urls": [
-        "https://video.gazzetta.it/calcio/video-cagliari-milan-probabili-formazioni-moreira-a-sinistra-e-hutchinson-a-destra/eb9d2fe0-0c82-4784-8a18-71720ebadxlk",
-        "https://sport.sky.it/calcio/serie-a/2026/11/30/cagliari-milan-dove-vedere-tv-streaming",
-        "https://www.tufutbolero.com/it/notizie/yerry-mina-out-in-cagliari-milan-lasciato-fuori-per-86cdc2"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY-E5thpUMsQZcOzr9WX0RlZ1lLFOP_k4jJZz6ZbK2Yz7RwjyQ9ZtL1IgBqcQ",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://video.gazzetta.it/calcio/video-cagliari-milan-probabili-formazioni-moreira-a-sinistra-e-hutchinson-a-destra/eb9d2fe0-0c82-4784-8a18-71720ebadxlk",
-          "title": "Milan, Moreira cambia fascia? Le mosse di Amorim il Cagliari",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY-E5thpUMsQZcOzr9WX0RlZ1lLFOP_k4jJZz6ZbK2Yz7RwjyQ9ZtL1IgBqcQ"
-        },
-        {
-          "url": "https://sport.sky.it/calcio/serie-a/2026/11/30/cagliari-milan-dove-vedere-tv-streaming",
-          "title": "Dove vedere Cagliari-Milan in tv",
-          "publisher": "Sky Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZe-cd2xUPNLaMJHn00mUDE7X9RuKXCqaQFFU4wdYIr2As5E8papLgdRFj__I"
-        },
-        {
-          "url": "https://www.tufutbolero.com/it/notizie/yerry-mina-out-in-cagliari-milan-lasciato-fuori-per-86cdc2",
-          "title": "Yerry Mina out in Cagliari-Milan: lasciato fuori per precauzione",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeTWC8l72APJzkRkOFd_phJSFApFIxpRoz77VlBUYR4LzpEsi6z2FSi7wc0KU"
-        }
-      ]
-    },
-    {
-      "query": "espanyol vs getafe",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T19:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm930ke47vy7t",
-        "https://www.besoccer.com/new/europes-worst-away-side-1444661",
-        "https://www.rcdespanyol.com/en/new/sarabia-were-focusing-on-whats-within-our-control/21107"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cm930ke47vy7t",
-          "title": "Espanyol vs Getafe: Spanish La Liga stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://www.besoccer.com/new/europes-worst-away-side-1444661",
-          "title": "Europe's worst away side",
-          "publisher": "BeSoccer Livescore",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTxoeSDRPX41Jf1r5VaKlpVz2Eur8ZV2rikX1rwCX24DktyhQQ7ao1GZlGEAM"
-        },
-        {
-          "url": "https://www.rcdespanyol.com/en/new/sarabia-were-focusing-on-whats-within-our-control/21107",
-          "title": "Sarabia: \"We're focusing on what's within our control\"",
-          "publisher": "RCD Espanyol",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRrEpRV27d1DIEWDToJBkx9FsbM3-fL0UD70LCclUdqzWgR1HpEZvPS1izH4A"
-        }
-      ]
-    },
-    {
-      "query": "tax break",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T19:20:00Z",
-      "related_news_urls": [
-        "https://www.fastcompany.com/91648361/a-new-2000-tax-deduction-is-available-to-millions-of-americans-most-have-no-idea-it-exists",
-        "https://www.washingtonpost.com/business/2026/11/29/how-make-your-charitable-donations-go-further-this-holiday-season/",
-        "https://finance.yahoo.com/economy/policy/articles/check-charity-dec-31-cuts-130337240.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo-Cx118AFcaH05rFRdR_hwblShHP5ThORNpXTGkvJC_pPT2zJUEFdPzNklKQ",
-      "image_credit": "Fast Company",
-      "news": [
-        {
-          "url": "https://www.fastcompany.com/91648361/a-new-2000-tax-deduction-is-available-to-millions-of-americans-most-have-no-idea-it-exists",
-          "title": "A new $2,000 tax deduction is available to millions of Americans. Most have no idea it exists",
-          "publisher": "Fast Company",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo-Cx118AFcaH05rFRdR_hwblShHP5ThORNpXTGkvJC_pPT2zJUEFdPzNklKQ"
-        },
-        {
-          "url": "https://www.washingtonpost.com/business/2026/11/29/how-make-your-charitable-donations-go-further-this-holiday-season/",
-          "title": "How to give smarter this holiday season",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-EyOvRJ5xepzNdBDAio-R-7bpbIPHmiJQJBlkGgh5O1B9JbXIW6JgO712swU"
-        },
-        {
-          "url": "https://finance.yahoo.com/economy/policy/articles/check-charity-dec-31-cuts-130337240.html",
-          "title": "A Check to Charity by Dec. 31 Cuts a Retired Couple’s Tax Bill Even if They Take the Standard Deduction. The New $2,000 Write-Off Starts on 2026 Returns",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH0SU29-LzvkR4loTKhPU7Vzj9JGOmRYNW80CDLKNDO3pURHxs3b0WxHqeBaI"
-        }
-      ]
-    },
-    {
-      "query": "cagliari vs milan",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T19:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cx1l0j619815t",
-        "https://twaslnews1.twaslnews.com/8565751/",
-        "https://www.beinsports.com/en-us/soccer/serie-a/articles/cagliari-boss-pisacane-accuses-amorim-of-mind-games-ahead-of-serie-a-clash-2026-11-29"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cx1l0j619815t",
-          "title": "Cagliari vs AC Milan: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/8565751/",
-          "title": "Cagliari Vs Milan: Milan need another win at Unipol Domus",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSK6X0xPj3YAURizR5j9xW3mB3S6fCZcJrqTJq2y9A8GkcGkzQ4W4NL7vGnmZE"
-        },
-        {
-          "url": "https://www.beinsports.com/en-us/soccer/serie-a/articles/cagliari-boss-pisacane-accuses-amorim-of-mind-games-ahead-of-serie-a-clash-2026-11-29",
-          "title": "Cagliari boss Pisacane accuses Amorim of 'mind games' ahead of Serie A clash",
-          "publisher": "beIN SPORTS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSR-xOyIaKQwlZmHlOcJkVeEW-Vpyeupnw-hh8tTl8dMaOebRMe15zZ8peLTvc"
-        }
-      ]
-    },
-    {
-      "query": "drew rasmussen",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T19:10:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/news/drew-rasmussen-rays-extension",
-        "https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html",
-        "https://www.cbssports.com/fantasy/baseball/news/rays-drew-rasmussen-signs-60-million-contract-extension/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQepORXXSTqA3YxRp449NonlR8FjhA5Tdgz9bYr9Yh-WZ7dzAZoze6688lTmMk",
-      "image_credit": "MLB.com",
-      "news": [
-        {
-          "url": "https://www.mlb.com/news/drew-rasmussen-rays-extension",
-          "title": "Rays announce 3-year extension with ace Rasmussen",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQepORXXSTqA3YxRp449NonlR8FjhA5Tdgz9bYr9Yh-WZ7dzAZoze6688lTmMk"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html",
-          "title": "Rays, Drew Rasmussen Agree To Extension",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKqMz7l_L9N4bwC8QiJQlbkr3S_1OtSt0yPhxvCBAjsAiUpYJAIYP2d1c6rkE"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/baseball/news/rays-drew-rasmussen-signs-60-million-contract-extension/",
-          "title": "Rays' Drew Rasmussen: Signs $60 million contract extension",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0iNUZe3vMUHksUzV48_yojb9Rv3zaGY5kvvV1Q2bCQJ11VazacsLKdePbiPc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7HQU7vcVGP5lvDSzCapsmzm_9o0p9ayyMJFgt0ZApmkv7m0OEtEVUdeA7RMQ"
         }
       ]
     }
