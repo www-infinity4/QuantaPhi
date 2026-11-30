@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T08:34:28.905686Z",
+  "checked_at": "2026-11-30T09:01:29.802039Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "housing development",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T08:30:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/chicago/news/7-story-housing-development-clark-street-lincoln-park/",
+        "https://blockclubchicago.org/2026/11/19/neighbors-worry-proposed-7-story-building-could-overshadow-greystones/",
+        "https://businessnewswales.com/road-to-new-homes-key-infrastructure-progresses-at-plasdwr/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCyTzHs_Poz1put_B0wwR9qvjRff4l63cr1M75RN5HT5iT8y7PlwV89wrM8Ls",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/chicago/news/7-story-housing-development-clark-street-lincoln-park/",
+          "title": "Alderman's office takes feedback on proposal for 7-story housing development on Clark Street in Lincoln Park",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCyTzHs_Poz1put_B0wwR9qvjRff4l63cr1M75RN5HT5iT8y7PlwV89wrM8Ls"
+        },
+        {
+          "url": "https://blockclubchicago.org/2026/11/19/neighbors-worry-proposed-7-story-building-could-overshadow-greystones/",
+          "title": "Lincoln Park Neighbors Worry Proposed 7-Story Site Could Overshadow Greystones",
+          "publisher": "Block Club Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBX3r0o8ZSwJAbPxls3ViViXJbtuQh1m6_gIFLQsi3UeeAdNd89GCT4bb4t2o"
+        },
+        {
+          "url": "https://businessnewswales.com/road-to-new-homes-key-infrastructure-progresses-at-plasdwr/",
+          "title": "Road to New Homes: Key Infrastructure Progresses at Plasdŵr",
+          "publisher": "Business News Wales",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTel_r5z_E_MK0D87oJKFB6SivL5IWHXpAzuWb1JgJf5JIVagm25qL3YsMtSCQ"
+        }
+      ]
+    },
     {
       "query": "housing authority",
       "approx_searches": "200+",
@@ -35,12 +70,12 @@
     },
     {
       "query": "49ers seahawks game gabby williams",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-11-30T08:20:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/wnba/articles/mvp-gabby-williams-turns-heads-012739972.html",
-        "https://berkeleyhighjacket.com/2026/sports/valkyries-winning-the-championship",
-        "https://www.plaintalk.net/sports/article_ecdf8f01-2526-406a-ba9c-1d396cc75646.html"
+        "https://bsinews.id/en/valkyries-historic-championship-bay-area",
+        "https://www.plaintalk.net/local_news/article_b7daa73a-7775-4fef-8fb8-139b26abe21c.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSByEdFBn4jSpJAkvL8w4b49hebEJdyEloZiM3sFlhzjK2TYQCC7osldeFXc1U",
       "image_credit": "Yahoo Sports",
@@ -53,15 +88,15 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSByEdFBn4jSpJAkvL8w4b49hebEJdyEloZiM3sFlhzjK2TYQCC7osldeFXc1U"
         },
         {
-          "url": "https://berkeleyhighjacket.com/2026/sports/valkyries-winning-the-championship",
-          "title": "Valkyries mark a new era for the Bay Area and womens sports",
-          "publisher": "The Berkeley High Jacket",
+          "url": "https://bsinews.id/en/valkyries-historic-championship-bay-area",
+          "title": "Valkyries Celebrate Historic Title Across the Bay Area",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8PqrKh8h7wRsrjDjV-ZQo-BKNYzA1PYz8fgksvYWgvWLzGAl0cXCvMajk1rU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK-lnUwnL8N9gDs5ZTugPY-KYC7Dbi87u_AGw2Sen7CVn6fR6dtO-ElF6YWDE"
         },
         {
-          "url": "https://www.plaintalk.net/sports/article_ecdf8f01-2526-406a-ba9c-1d396cc75646.html",
-          "title": "USD Grad Gets A Taste Of Title Success With WNBA Champs",
+          "url": "https://www.plaintalk.net/local_news/article_b7daa73a-7775-4fef-8fb8-139b26abe21c.html",
+          "title": "‘Living The Dream’: USD Grad Gets A Taste Of Title Success With WNBA Champs",
           "publisher": "plaintalk.net",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTstBNz_dqtDjqDcxYkZFN9US5RcSqDmmVXiMUCLAb28YEFfHoV7tV5OG3dOT4"
@@ -74,8 +109,8 @@
       "published_at": "2026-11-30T08:20:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
-        "https://www.bhaskarenglish.in/international/news/iran-threatens-us-ai-data-centres-market-collapse-warning-139842134.html",
-        "https://www.modernghana.com/videonews/cnn/1/763072"
+        "https://gulfnews.com/world/mena/irans-stark-warning-to-us-ai-data-centres-could-be-targeted-if-war-resumes-1.500765748",
+        "https://www.aninews.in/news/world/middle-east/iranian-lawmaker-says-8216era-of-sanctions-and-blockades-is-over8217-amid-us-economic-curbs20261125050027"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO113YdOESdiNFvS8wrmycyjHhS1IdpfSKA8khGv2Ajs0lXZoHYRMECqJCIKk",
       "image_credit": "CNN",
@@ -88,18 +123,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO113YdOESdiNFvS8wrmycyjHhS1IdpfSKA8khGv2Ajs0lXZoHYRMECqJCIKk"
         },
         {
-          "url": "https://www.bhaskarenglish.in/international/news/iran-threatens-us-ai-data-centres-market-collapse-warning-139842134.html",
-          "title": "Iran warns of worst-ever recession if war resumes: Threatens to target AI data centres, claims US stock mar...",
-          "publisher": "Bhaskar English",
+          "url": "https://gulfnews.com/world/mena/irans-stark-warning-to-us-ai-data-centres-could-be-targeted-if-war-resumes-1.500765748",
+          "title": "Iran's stark warning to US: AI data centres could be targeted if war resumes",
+          "publisher": "Gulf News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiWrCEKN2g9QUQXK04RTk8rqAcRduywBXI5Gg0o_mP8ZIG_e3tT9KKnLAFdQ8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoiTNfSTYEnLjHWUyjAQqCYiRBi_XN34_lNUjUJkSzPiNwpHkHR_ESNJ_-EZo"
         },
         {
-          "url": "https://www.modernghana.com/videonews/cnn/1/763072",
-          "title": "Iranian national security chief calls US economic blockade 'a war'",
-          "publisher": "Modern Ghana",
+          "url": "https://www.aninews.in/news/world/middle-east/iranian-lawmaker-says-8216era-of-sanctions-and-blockades-is-over8217-amid-us-economic-curbs20261125050027",
+          "title": "Iranian lawmaker says ‘era of sanctions and blockades is over’ amid US economic curbs",
+          "publisher": "ANI News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkvoAKs64V1ThzOPjIMUHiLAlgcIt-UPUmiQxWdd7XKX1QA48-nQumG1zueec"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBinfoRF89-1Ic50BY7ifoHiBlMHNWEHqP9dvo5LKjVIItQMdZcYN5HSTvENk"
         }
       ]
     },
@@ -140,7 +175,7 @@
     },
     {
       "query": "allison saul boulder city",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T07:40:00Z",
       "related_news_urls": [
         "https://news3lv.com/news/local/missing-woman-found-dead-in-az-after-officer-involved-shooting-in-boulder-city",
@@ -162,7 +197,7 @@
           "title": "Missing woman found dead in Arizona in suspected homicide, Boulder City police say",
           "publisher": "Las Vegas Review-Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRq2pB2ky4q1WpNKxaMpMkqrvdDQe0OGIRWWtBlPkVhvmSi4VpnC1ymzJf1Qo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeiLIerPTR7OLHDurefdhidNDlqWDHELcJwYvZm74RqolAT8fcAAsJPVNbDrU"
         },
         {
           "url": "https://www.8newsnow.com/crime/missing-boulder-city-woman-found-dead-family-identifies-suspect-as-ex-boyfriend/",
@@ -180,7 +215,7 @@
       "related_news_urls": [
         "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-khan-says-you-should-leave-the-show-with-dignity/articleshow/136273056.cms",
         "https://www.ndtv.com/entertainment/bigg-boss-20-salman-khan-accuses-scout-op-of-damaging-love-gills-reputation-12391840",
-        "https://www.ndtvprofit.com/entertainment/main-kisi-ko-maaf-nahi-karungi-love-gills-final-words-after-bigg-boss-20-eviction-scout-op-breaks-down-watch-12395336"
+        "https://www.news18.com/movies/television/bigg-boss-20-love-gills-mother-seen-at-mumbai-airport-amid-reports-of-her-eviction-after-scoutop-row-ws-kl-10445447.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHJBJCIklFi5hAIU0RuW4zAoHyv8IV-0Bxk7ubo5jdOQu8AwM38sbSa8YfgDU",
       "image_credit": "The Times of India",
@@ -200,11 +235,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWCYQBQUWB29mkgo8Eo_u1NkqoXqNvYTMKdeM_aR6OgZEj78QztDcWjKJ7UM"
         },
         {
-          "url": "https://www.ndtvprofit.com/entertainment/main-kisi-ko-maaf-nahi-karungi-love-gills-final-words-after-bigg-boss-20-eviction-scout-op-breaks-down-watch-12395336",
-          "title": "'Main Kisi Ko Maaf Nahi Karungi': Love Gill's Final Words After Bigg Boss 20 Eviction, Scout OP Breaks Down | Watch",
-          "publisher": "NDTV Profit",
+          "url": "https://www.news18.com/movies/television/bigg-boss-20-love-gills-mother-seen-at-mumbai-airport-amid-reports-of-her-eviction-after-scoutop-row-ws-kl-10445447.html",
+          "title": "Bigg Boss 20: Love Gill's Mother Seen At Mumbai Airport Amid Reports Of Her Eviction After ScoutOP Row",
+          "publisher": "News18",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEiFgHcCVGVAwugrAVWFRqKVifFLTV6-BpwGE-nss5bK3iXKYg9uyb7vESNOg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq1_en0mk3epxcpSyqik_NWT-Ph9mpmbdSLssF6I0QBSvJLWoyJ-gX-FwBmZw"
         }
       ]
     },
@@ -213,19 +248,19 @@
       "approx_searches": "200+",
       "published_at": "2026-11-30T06:50:00Z",
       "related_news_urls": [
-        "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html",
+        "https://www.bignewsnetwork.com/news/279474302/ncp-sp-mp-amar-kale-says-party-stand-on-delimitation-bill-undecided-calls-hm-statement-on-support-hocking",
         "https://www.yahoo.com/news/politics/articles/india-parliament-overhaul-bill-sparks-060031054.html",
-        "https://www.oskaloosa.com/news/national_news/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_ffa1fb10-b6e4-5e83-9cba-ca0ba2fbe38d.html"
+        "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoE0UvBBt4IgHDSE8T1vrulNKP0YU1lgmUOwT7PWW9HREKZGcxm3ZaYSXeMNU",
-      "image_credit": "chronicleonline.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTS-rvhPOZE2xr3YtFu4BxjDsYoAFxrg4ngePg46U41Xp22FP1v7rEHQzA6Dw",
+      "image_credit": "Big News Network.com",
       "news": [
         {
-          "url": "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html",
-          "title": "A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India",
-          "publisher": "chronicleonline.com",
+          "url": "https://www.bignewsnetwork.com/news/279474302/ncp-sp-mp-amar-kale-says-party-stand-on-delimitation-bill-undecided-calls-hm-statement-on-support-hocking",
+          "title": "NCP (SP) MP Amar Kale says Party stand on Delimitation Bill undecided, calls HM statement on support 'shocking'",
+          "publisher": "Big News Network.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoE0UvBBt4IgHDSE8T1vrulNKP0YU1lgmUOwT7PWW9HREKZGcxm3ZaYSXeMNU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTS-rvhPOZE2xr3YtFu4BxjDsYoAFxrg4ngePg46U41Xp22FP1v7rEHQzA6Dw"
         },
         {
           "url": "https://www.yahoo.com/news/politics/articles/india-parliament-overhaul-bill-sparks-060031054.html",
@@ -235,9 +270,9 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKZF3eCF9EiZ7WBievf3yohkfvyrMSqN-qn3R7LCm-F3UhPZ3CZPbCyKxgS2U"
         },
         {
-          "url": "https://www.oskaloosa.com/news/national_news/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_ffa1fb10-b6e4-5e83-9cba-ca0ba2fbe38d.html",
+          "url": "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html",
           "title": "A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India",
-          "publisher": "Oskaloosa Herald",
+          "publisher": "chronicleonline.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLC4RP7UlmG8W63yEYTxTalHg29xhUMYe1GMs4-SBdhZtZVGb1uA2M0jaKERo"
         }
@@ -284,8 +319,8 @@
       "published_at": "2026-11-30T06:10:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/11/29/us/holiday-travel",
-        "https://www.yahoo.com/news/videos/millions-hit-skies-thanksgivings-final-052538745.html",
-        "https://abcnews.com/video/138483534/"
+        "https://abcnews.com/video/138483534/",
+        "https://www.cbsnews.com/newyork/video/post-thanksgiving-travel-on-sunday-a-test-of-patience/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8r9OjKDfF6zXnph76eg8i3OigJx1RT12GuKwaJi-3AZj7qWTKsOG6h62gukQ",
       "image_credit": "CNN",
@@ -298,53 +333,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8r9OjKDfF6zXnph76eg8i3OigJx1RT12GuKwaJi-3AZj7qWTKsOG6h62gukQ"
         },
         {
-          "url": "https://www.yahoo.com/news/videos/millions-hit-skies-thanksgivings-final-052538745.html",
-          "title": "Millions hit the skies for Thanksgiving's final travel day",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTk089EocIn8NQD4updB9NQazpjDCU3at4uVceKUFb3qEMASN9AWKCKtA7WfSg"
-        },
-        {
           "url": "https://abcnews.com/video/138483534/",
           "title": "Video Tens of millions prepare to head home from Thanksgiving holiday",
           "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7pUHQkhTrJjnumvHwW7jFjjrBTM0yh11FOz1ug1Yo2ckxN28wD7v56HeSRPU"
-        }
-      ]
-    },
-    {
-      "query": "iran news",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T05:40:00Z",
-      "related_news_urls": [
-        "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
-        "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-        "https://www.jpost.com/middle-east/iran-news/article-916548"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_2a8qC-ovQO-fhD2DlJqgdgWsqB7etf3SpyuISuOajiikKx-6jhah8y2QBtQ",
-      "image_credit": "Al Jazeera",
-      "news": [
-        {
-          "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
-          "title": "US says it destroyed an Iranian mine-laying vessel in the Strait of Hormuz",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_2a8qC-ovQO-fhD2DlJqgdgWsqB7etf3SpyuISuOajiikKx-6jhah8y2QBtQ"
         },
         {
-          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
-          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
-          "publisher": "U.S. Central Command (.mil)",
+          "url": "https://www.cbsnews.com/newyork/video/post-thanksgiving-travel-on-sunday-a-test-of-patience/",
+          "title": "Post-Thanksgiving travel on Sunday a test of patience",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVE073M1tbS4VBMgCVuIrhsymTz8_XRbTishLqhUiYP7zQCkJsGcPdm39Lqzk"
-        },
-        {
-          "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
-          "title": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
-          "publisher": "The Jerusalem Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs6rW61LD7YBMl9qx2SyzUxXsu3VEb7QoEmBG81A6WgtIMmimD-xEUskgJXpA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQq_H7Mg71HDXr62lni2ApYOyFkYcqLfB89DGxuXJEdFpER4WK7F1v7T7qetbQ"
         }
       ]
     }
