@@ -3,348 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T04:01:15.599171Z",
+  "checked_at": "2026-11-30T04:34:10.625815Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "justin bieber",
+      "query": "watson injury",
       "approx_searches": "500+",
-      "published_at": "2026-11-30T03:40:00Z",
+      "published_at": "2026-11-30T04:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/justin-bieber-stands-hailey-she-183332928.html",
-        "https://artvoice.com/hailey-s-delusion-came-with-a-baldwin-a-bieber-and-50m-fans",
-        "https://www.theaustralian.com.au/commentary/hailey-hell-jim-surely-we-can-do-bieber-than-that-for-economic-advice/news-story/ac43f892c1daa3be7b9ffc600476ca88"
+        "https://www.nfl.com/videos/rapoport-provides-prognosis-for-packers-wr-christian-watson-after-leaving-game-vs-rams-with-a-concussion-gmfb",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/watson-could-clear-concussion-protocol-before-w13",
+        "https://sports.yahoo.com/nfl/breaking-news/article/rams-db-kamren-kinchens-ejected-from-win-vs-packers-for-hit-on-wr-christian-watson-who-was-ruled-out-with-a-concussion-044614751.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPPWQRJgpuWmVT0Cv29haN7mtOnK6zxUp-VQOM4bJJC876iJsphoGwyoG1k9I",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0jC8tEFkNFPJPEmgh_fNy6KAsB93gwkhFpTtMUJ3CLIei4RAAW6fsFaBdM3o",
+      "image_credit": "NFL.com",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-bieber-stands-hailey-she-183332928.html",
-          "title": "Justin Bieber Stands by Hailey as She Faces Backlash Over Business Interview — Source",
-          "publisher": "Yahoo",
+          "url": "https://www.nfl.com/videos/rapoport-provides-prognosis-for-packers-wr-christian-watson-after-leaving-game-vs-rams-with-a-concussion-gmfb",
+          "title": "Rapoport provides prognosis for Packers WR Christian Watson after leaving game vs. Rams with a concussion | 'GMFB'",
+          "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPPWQRJgpuWmVT0Cv29haN7mtOnK6zxUp-VQOM4bJJC876iJsphoGwyoG1k9I"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0jC8tEFkNFPJPEmgh_fNy6KAsB93gwkhFpTtMUJ3CLIei4RAAW6fsFaBdM3o"
         },
         {
-          "url": "https://artvoice.com/hailey-s-delusion-came-with-a-baldwin-a-bieber-and-50m-fans",
-          "title": "Hailey's 'Delusion' Came With a Baldwin, a Bieber and 50M Fans",
-          "publisher": "Artvoice",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/watson-could-clear-concussion-protocol-before-w13",
+          "title": "Watson could clear concussion protocol before W13",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgXfVwYqaW1X6QFmoxpjcVRDxUBrah0r-UvgMYem_VsSpZS9DT2f_ZFsbnTqc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5VH-p2PypeqcMKNc6k5UWcd5jl9BRTz9zhZd7O-O5UgHaTK7F4FYsztwTlLU"
         },
         {
-          "url": "https://www.theaustralian.com.au/commentary/hailey-hell-jim-surely-we-can-do-bieber-than-that-for-economic-advice/news-story/ac43f892c1daa3be7b9ffc600476ca88",
-          "title": "Treasurer Jim Chalmers gets his economic advice from Hailey Bieber",
-          "publisher": "The Australian",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/rams-db-kamren-kinchens-ejected-from-win-vs-packers-for-hit-on-wr-christian-watson-who-was-ruled-out-with-a-concussion-044614751.html",
+          "title": "Rams DB Kamren Kinchens ejected from win vs. Packers for hit on WR Christian Watson, who was ruled out with a concussion",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5WV2vnWw8jmKJ3AHAQeQyAQN4E7UvbXhfKjtMQb4Y5N2vn7UlaH8SI4p1A5c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvk0k1mD_vj3Of4WTE8y-RMWyrpYYfsk1ynX9OcXQo9-ElN-VgrDoCvH97QIA"
         }
       ]
     },
     {
-      "query": "tsunami warning",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-30T03:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html",
-        "https://www.sfchronicle.com/california/article/earthquake-alaska-tsunami-22383804.php",
-        "https://aroundprague.cz/en/news/us/earthquake-today-magnitude-7-4-quake-strikes-off-alaska-s-aleutian-islands"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMSJCQ7WnD6udCBg7pBj_1AtBL6AP8m_5lZTg1XmlNZnb76EdGzd0REBWvb64",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/interactive/2026/11/29/us/earthquake-alaska-tsunami.html",
-          "title": "Map: 7.4-Magnitude Earthquake in Near Alaska Prompts Tsunami Warning",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMSJCQ7WnD6udCBg7pBj_1AtBL6AP8m_5lZTg1XmlNZnb76EdGzd0REBWvb64"
-        },
-        {
-          "url": "https://www.sfchronicle.com/california/article/earthquake-alaska-tsunami-22383804.php",
-          "title": "7.4 magnitude earthquake strikes Alaska’s Aleutian Islands; no tsunami threat for California",
-          "publisher": "San Francisco Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTvnbXcO8ST8XYYgXKXNMTxyN4wpqb4mPnuAkZUBek5LQxi8DEmXwofZEkvuw"
-        },
-        {
-          "url": "https://aroundprague.cz/en/news/us/earthquake-today-magnitude-7-4-quake-strikes-off-alaska-s-aleutian-islands",
-          "title": "Earthquake Today: Magnitude 7.4 Quake Strikes Off Alaska's Aleutian Islands, Tsunami Flag Raised",
-          "publisher": "Around Prague",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTjmiZoLCu8ZVC_XoDcbdde_C5_erq0n0bxWtKaoLQNDGfllynlE7If46sr80"
-        }
-      ]
-    },
-    {
-      "query": "bethesda fallout",
+      "query": "darius acuff jr.",
       "approx_searches": "1000+",
-      "published_at": "2026-11-30T03:20:00Z",
+      "published_at": "2026-11-30T04:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/obsidian-works-fallout-again-bethesda-130255106.html",
-        "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-        "https://twaslnews1.twaslnews.com/8515981/"
+        "https://www.nba.com/news/kia-rookie-ladder-november-25-2026",
+        "https://www.hitc.com/easy-to-see-steve-kerr-has-made-a-prediction-about-kings-rookie-darius-acuff-jr/",
+        "https://www.basketballnetwork.net/latest-news/steve-kerr-sees-something-special-beyond-darius-acuff-jr-s-scoring"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcXmsi-6Np3Yi3-imAWP_8wNfaq453G8i_Bi18i43ytE9-k1PjdTITQJnAVNY",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUPWjvDEh_opwi-w7U1z7Yy6u7eG-dW1dyUnlcJDkQnT58bs-EbnKoc_avOYs",
+      "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/obsidian-works-fallout-again-bethesda-130255106.html",
-          "title": "As Obsidian works on Fallout again, Bethesda boss says \"nobody's forcing anybody to build anything\"",
-          "publisher": "Yahoo",
+          "url": "https://www.nba.com/news/kia-rookie-ladder-november-25-2026",
+          "title": "Kia Rookie Ladder: Darius Acuff Jr. rises to No. 1 spot",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcXmsi-6Np3Yi3-imAWP_8wNfaq453G8i_Bi18i43ytE9-k1PjdTITQJnAVNY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUPWjvDEh_opwi-w7U1z7Yy6u7eG-dW1dyUnlcJDkQnT58bs-EbnKoc_avOYs"
         },
         {
-          "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
-          "title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
-          "publisher": "PC Gamer",
+          "url": "https://www.hitc.com/easy-to-see-steve-kerr-has-made-a-prediction-about-kings-rookie-darius-acuff-jr/",
+          "title": "‘Easy to see’: Steve Kerr has made a prediction about Kings rookie Darius Acuff Jr.",
+          "publisher": "HITC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYxbM2dJ9vzzEcxTBr88kbs5SIgL6PYpL9I3VSy3b2G41Mxq1ccr2HiCIFLM4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ3Lz29N0f_0qSG1bn5fXHHz8v-Zzx_2Cch_ZH6AUy76iVJ6lqa4Vntn-xFCk"
         },
         {
-          "url": "https://twaslnews1.twaslnews.com/8515981/",
-          "title": "Bethesda Fallout: Jill Braff says no one is forced to build",
-          "publisher": "شبكة تواصل الإخبارية",
+          "url": "https://www.basketballnetwork.net/latest-news/steve-kerr-sees-something-special-beyond-darius-acuff-jr-s-scoring",
+          "title": "“It's not just the shooting” – Steve Kerr sees something special beyond Darius Acuff Jr.'s scoring",
+          "publisher": "Basketball Network",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk4wgmaqTL-57n1s515Q56Inqy8Cv_VzkIEf49Y_fg4W_JYGYhyb1Tge3hggY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTq6kC5kTUQbXYC4zpgMGD4g2fuKqFE6tObYF6qdIWiuUocxN72DcaQM9mfKeo"
         }
       ]
     },
     {
-      "query": "airliner",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T03:20:00Z",
+      "query": "noaa",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T04:20:00Z",
       "related_news_urls": [
-        "https://simpleflying.com/why-airliners-stop-cruise/",
-        "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
-        "https://interestingengineering.com/military/china-stealth-fighter-airliner-display"
+        "https://www.autoblog.com/news/map-shows-which-states-could-face-heavy-snow-next-winter-as-la-nina-replaces-el-nino",
+        "https://demokratis.co.id/en/noaa-la-nina-winter-forecast",
+        "https://www.mensjournal.com/news/map-shows-how-next-winters-heavy-snow-odds-could-flip-as-el-nino-gives-way-to-la-nina"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqrHtbYo6f0KSPLAjjIOV7DbA0jpB97TBDcqvRl62C9BgU6ulDqqyQ7Ff6nCo",
-      "image_credit": "Simple Flying",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXh_qwL2BTtFY8kxxIbna7Ybt_hj73Z9KnX1dis1f6Bd8XLnsHVEGNe7EswMo",
+      "image_credit": "Autoblog",
       "news": [
         {
-          "url": "https://simpleflying.com/why-airliners-stop-cruise/",
-          "title": "Why Airliners Stop At About 560 MPH Instead Of Cruising Faster",
-          "publisher": "Simple Flying",
+          "url": "https://www.autoblog.com/news/map-shows-which-states-could-face-heavy-snow-next-winter-as-la-nina-replaces-el-nino",
+          "title": "Map Shows Which States Could Face Heavy Snow Next Winter as La Niña Replaces El Niño",
+          "publisher": "Autoblog",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqrHtbYo6f0KSPLAjjIOV7DbA0jpB97TBDcqvRl62C9BgU6ulDqqyQ7Ff6nCo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXh_qwL2BTtFY8kxxIbna7Ybt_hj73Z9KnX1dis1f6Bd8XLnsHVEGNe7EswMo"
         },
         {
-          "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
-          "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
-          "publisher": "South China Morning Post",
+          "url": "https://demokratis.co.id/en/noaa-la-nina-winter-forecast",
+          "title": "NOAA Projects La Niña Shift for Winter 2027 to 2028",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhZ54tq11r0LiM63KKSJnRen2jqc38F_3cRecA5X7TZMiQxpDdqVYifGrpaUw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTikWMUEjs1CVpDSEb7Z4nwWWpUVaRbpX_NUgN1BZe--GRJwwnD3SwSp-o904M"
         },
         {
-          "url": "https://interestingengineering.com/military/china-stealth-fighter-airliner-display",
-          "title": "China puts stealth fighter, regional airliner on display; showcases effort to build aircraft industry",
-          "publisher": "Interesting Engineering",
+          "url": "https://www.mensjournal.com/news/map-shows-how-next-winters-heavy-snow-odds-could-flip-as-el-nino-gives-way-to-la-nina",
+          "title": "Map Shows How Next Winter's Heavy Snow Odds Could Flip as El Niño Gives Way to La Niña",
+          "publisher": "Men's Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAbAGrTESujxW8HHYX0zml6hxeKW5mtlk2EZqzecj9RXacifQSSBrCknwy3Q4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTqof_cZ0gNVO8iYLRM6Gu3XD7TBsETyWLTb5ZcL5d39Bxn78rZNexAZ9HV6o"
         }
       ]
     },
     {
-      "query": "peyton lewis",
+      "query": "reddit nfl",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T04:20:00Z",
+      "related_news_urls": [
+        "https://www.baltimoreravens.com/news/how-to-watch-listen-live-stream-ravens-vs-texans-week-12",
+        "https://www.houstontexans.com/news/texans-vs-ravens-by-the-numbers-can-houston-finally-beat-baltimore-at-reliant-stadium",
+        "https://www.thebanner.com/sports/ravens-nfl/ravens-texans-jacoby-brissett-cj-stroud-playoffs-afc-north-L2ZNR7TNWBFZXITZX6V2P4V4TY/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM0CM5UgJfmrKTjhOdkQZvyEOh9NqUp-iIgc64LMcYogly6-VNMcW5BXMKbmk",
+      "image_credit": "Baltimore Ravens",
+      "news": [
+        {
+          "url": "https://www.baltimoreravens.com/news/how-to-watch-listen-live-stream-ravens-vs-texans-week-12",
+          "title": "How to Watch, Listen to, Live Stream Ravens vs. Texans, Week 12",
+          "publisher": "Baltimore Ravens",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM0CM5UgJfmrKTjhOdkQZvyEOh9NqUp-iIgc64LMcYogly6-VNMcW5BXMKbmk"
+        },
+        {
+          "url": "https://www.houstontexans.com/news/texans-vs-ravens-by-the-numbers-can-houston-finally-beat-baltimore-at-reliant-stadium",
+          "title": "Texans vs. Ravens By the Numbers: Can Houston Finally Beat Baltimore at Reliant Stadium?",
+          "publisher": "Houston Texans",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGfBmda5rJCtn735rd3s_VpCNBL2S3l1j2SmiavhKd88edzlMkrogIaZM_w4g"
+        },
+        {
+          "url": "https://www.thebanner.com/sports/ravens-nfl/ravens-texans-jacoby-brissett-cj-stroud-playoffs-afc-north-L2ZNR7TNWBFZXITZX6V2P4V4TY/",
+          "title": "Previewing Ravens vs. Texans: 5 things to watch in Week 12",
+          "publisher": "The Baltimore Banner",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpvJqUX5iO6S-jDoXo_SH2ByclO7TXIryefaQ2iyJFueBV4cRfbvzuTe3-eZg"
+        }
+      ]
+    },
+    {
+      "query": "panthers vs buccaneers",
       "approx_searches": "200+",
-      "published_at": "2026-11-30T03:20:00Z",
+      "published_at": "2026-11-30T04:20:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/virginia/article/virginia-running-back-peyton-lewis-intends-to-enter-the-ncaa-transfer-portal-293606967/",
-        "https://www.rockytopinsider.com/2026/11/29/former-tennessee-football-running-back-peyton-lewis-returns-to-transfer-portal-after-one-year-away-from-vols/",
-        "https://www.si.com/college/virginia/football/report-virginia-rb-peyton-lewis-intends-to-enter-the-transfer-portal-01m8ms8y9v1g"
+        "https://www.panthers.com/news/how-to-watch-listen-and-follow-panthers-at-buccaneers-in-week-12",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-buccaneers-monday-night-game-isnt-sold-out",
+        "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/11/29/panthers-david-tepper-mnf-matchup-buccaneers/93005766007/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt1soExNUUt6Q4a56tzUEQ0Qq0F-y2woPRT1A-gsM48sZKJPrfD2Iuk4ZDN1U",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt1vT1jtOeHZZJYYr-QV7S5-HWRid6fBpv5bpzteaWkIEKQxA7eWc2wm29Ebw",
+      "image_credit": "Panthers.com",
       "news": [
         {
-          "url": "https://247sports.com/college/virginia/article/virginia-running-back-peyton-lewis-intends-to-enter-the-ncaa-transfer-portal-293606967/",
-          "title": "Virginia running back Peyton Lewis intends to enter the NCAA transfer portal",
-          "publisher": "247Sports",
+          "url": "https://www.panthers.com/news/how-to-watch-listen-and-follow-panthers-at-buccaneers-in-week-12",
+          "title": "How to watch, listen and follow: Panthers at Buccaneers in Week 12",
+          "publisher": "Panthers.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt1soExNUUt6Q4a56tzUEQ0Qq0F-y2woPRT1A-gsM48sZKJPrfD2Iuk4ZDN1U"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt1vT1jtOeHZZJYYr-QV7S5-HWRid6fBpv5bpzteaWkIEKQxA7eWc2wm29Ebw"
         },
         {
-          "url": "https://www.rockytopinsider.com/2026/11/29/former-tennessee-football-running-back-peyton-lewis-returns-to-transfer-portal-after-one-year-away-from-vols/",
-          "title": "Former Tennessee Football Running Back Returns to Transfer Portal After One Year Away From Vols",
-          "publisher": "Rocky Top Insider",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-buccaneers-monday-night-game-isnt-sold-out",
+          "title": "Panthers-Buccaneers Monday night game isn’t sold out",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrG09t3au4aQioYFMo1qhRX0KrJEN8wpTXIujHi83q4uswx4zjeh_UcpoFumE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlo5OaT1wkDvkL1Czo2Tv_pwmPFmfuMZPrzOJVH4WeocwSWhP7JQI_uW4ZU4Y"
         },
         {
-          "url": "https://www.si.com/college/virginia/football/report-virginia-rb-peyton-lewis-intends-to-enter-the-transfer-portal-01m8ms8y9v1g",
-          "title": "Report: Virginia RB Peyton Lewis Intends to Enter the Transfer Portal",
+          "url": "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/11/29/panthers-david-tepper-mnf-matchup-buccaneers/93005766007/",
+          "title": "Panthers owner David Tepper 'laser-focused' on MNF matchup vs. Bucs",
+          "publisher": "Panthers Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsSA30GSwyHThdKBTCgvhEHV6MBBjBLT_lVnaomNl8yur7KtZNynPzkJgrPwY"
+        }
+      ]
+    },
+    {
+      "query": "bones hyland",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T04:20:00Z",
+      "related_news_urls": [
+        "https://www.si.com/nba/timberwolves/onsi/bones-hyland-s-success-could-force-timberwolves-rethink-potential-trade-plans-01m8md6v7hnf",
+        "https://dunkingwithwolves.com/bones-hyland-will-become-the-odd-man-out-of-a-fully-healthy-timberwolves-team"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxMSZFbE806aR_OukJCFMng20P9dvQvFJUt2N87VO15jWKNktcD9ccffeoDQk",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/nba/timberwolves/onsi/bones-hyland-s-success-could-force-timberwolves-rethink-potential-trade-plans-01m8md6v7hnf",
+          "title": "Bones Hyland's Success Could Force Timberwolves to Rethink Potential Trade Plans",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ1xENo-dxW9z3cnc96bBT-WsOpX5h-Q-72hBd9DyTsOLFyYcXvQiyPAl9JUQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxMSZFbE806aR_OukJCFMng20P9dvQvFJUt2N87VO15jWKNktcD9ccffeoDQk"
+        },
+        {
+          "url": "https://dunkingwithwolves.com/bones-hyland-will-become-the-odd-man-out-of-a-fully-healthy-timberwolves-team",
+          "title": "Bones Hyland will become the odd-man-out of a fully healthy Timberwolves team",
+          "publisher": "Dunking with Wolves",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo-X8J1-naT0nPG1-ySsYOUWFAL9I3dbEg9CPejIzLe2bIoMV7F8H0fr73jmY"
         }
       ]
     },
     {
-      "query": "bill ackman",
+      "query": "shedeur sanders",
       "approx_searches": "5000+",
-      "published_at": "2026-11-30T03:10:00Z",
+      "published_at": "2026-11-30T04:10:00Z",
       "related_news_urls": [
-        "https://www.fool.com/investing/2026/11/29/billionaire-investor-bill-ackman-has-invested-32-of-pershing-square-s-usd20-5-billion-stock-portfolio-in-just-3-artificial-intelligence-ai-stocks/",
-        "https://seekingalpha.com/article/4972335-tracking-bill-ackmans-pershing-square-13f-portfolio-q3-2026-update",
-        "https://cwibc.co.id/en/pershing-square-ai-stock-investments"
+        "https://sports.yahoo.com/nfl/articles/happened-shedeur-sanders-why-qb-011532255.html",
+        "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+        "https://www.news5cleveland.com/sports/browns/browns-qb-shedeur-sanders-surprises-shoppers-at-daves-market-in-cleveland-with-free-groceries"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6uKJFx28jKoIVBIcjeyqW2r6H20QHqvjSt4wiaVPJWndtt4muueKLmQpTPvc",
-      "image_credit": "The Motley Fool",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTotE6A6VnqVNJlojgORsDkBktm7RRwrVleAiyj9Fo37MARdotOfpvxZyWGR78",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.fool.com/investing/2026/11/29/billionaire-investor-bill-ackman-has-invested-32-of-pershing-square-s-usd20-5-billion-stock-portfolio-in-just-3-artificial-intelligence-ai-stocks/",
-          "title": "Billionaire Investor Bill Ackman Has Invested 32% of Pershing Square's $20.5 Billion Stock Portfolio in Just 3 Artificial Intelligence (AI) Stocks",
-          "publisher": "The Motley Fool",
+          "url": "https://sports.yahoo.com/nfl/articles/happened-shedeur-sanders-why-qb-011532255.html",
+          "title": "What Happened to Shedeur Sanders? Why QB Remains Browns’ Backup",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6uKJFx28jKoIVBIcjeyqW2r6H20QHqvjSt4wiaVPJWndtt4muueKLmQpTPvc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTotE6A6VnqVNJlojgORsDkBktm7RRwrVleAiyj9Fo37MARdotOfpvxZyWGR78"
         },
         {
-          "url": "https://seekingalpha.com/article/4972335-tracking-bill-ackmans-pershing-square-13f-portfolio-q3-2026-update",
-          "title": "Tracking Bill Ackman’s Pershing Square 13F Portfolio: Q3 2026 Update (NYSE:PS)",
-          "publisher": "Seeking Alpha",
+          "url": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+          "title": "Shedeur Sanders Pays for Everyone’s Groceries Waiting in Line at Cleveland Store for Thanksgiving (WATCH)",
+          "publisher": "Good News Network",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQlNi20IcDKVxFI0kX5xWAaJ38GASR6bWF5wfUdvvHBPW6l32frroGF7AlK-E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjabLiiCQ3IktQSqyHHEROjXoya8L8GtGiaGTfCuHYS6M6JuPxh_Pd9yvKp38"
         },
         {
-          "url": "https://cwibc.co.id/en/pershing-square-ai-stock-investments",
-          "title": "Pershing Square Concentrates 32% of Portfolio in Three AI Stocks",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.news5cleveland.com/sports/browns/browns-qb-shedeur-sanders-surprises-shoppers-at-daves-market-in-cleveland-with-free-groceries",
+          "title": "Browns QB Shedeur Sanders surprises shoppers at Dave's Market in Cleveland with free groceries",
+          "publisher": "News 5 Cleveland WEWS",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU8Jndm0Be9rkfjCSDhdc-Va4qt4iRaVZ_QVa5BMfwkSk_X0lGy36xFklJYdU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2exX4MP5bcnoi7GtKfCMjDU6reRjRAT6yFgyADar8q1gDggpmSm8R2kJDCB0"
         }
       ]
     },
     {
-      "query": "browns new stadium",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T03:10:00Z",
+      "query": "watson browns",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T04:10:00Z",
       "related_news_urls": [
-        "https://chicagoyimby.com/2026/11/sister-cities-clevelands-new-football-stadium-leaves-empty-lakefront-site.html",
-        "https://twaslnews1.twaslnews.com/8515763/",
-        "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/"
+        "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
+        "https://bleacherreport.com/articles/25330681-joe-burrow-injured-latest-update-after-bengals-qb-seen-limping-video-following-saints-win",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/deshaun-watson-carted-off-late-in-fourth-quarter"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7w9sSrpfF3JMpwD_QjGi1MOsWAX1UKBzfDD742KtdcjCtaSUtGF9DnckU7OY",
-      "image_credit": "Chicago YIMBY",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkVU4zOccuyD183h2GKnZNca78p5dA73bx7wCc_CJKt0VmO-n_wE01nvINdoY",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://chicagoyimby.com/2026/11/sister-cities-clevelands-new-football-stadium-leaves-empty-lakefront-site.html",
-          "title": "Sister Cities: Cleveland’s New Football Stadium Leaves Empty Lakefront Site",
-          "publisher": "Chicago YIMBY",
+          "url": "https://www.espn.com/nfl/story/_/id/50638023/bengals-joe-burrow-downplays-potential-ankle-injury-win",
+          "title": "Bengals' Joe Burrow downplays potential ankle injury after win over Saints",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7w9sSrpfF3JMpwD_QjGi1MOsWAX1UKBzfDD742KtdcjCtaSUtGF9DnckU7OY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkVU4zOccuyD183h2GKnZNca78p5dA73bx7wCc_CJKt0VmO-n_wE01nvINdoY"
         },
         {
-          "url": "https://twaslnews1.twaslnews.com/8515763/",
-          "title": "Browns New Stadium: Early 2026 groundbreaking after $100 million settlement",
-          "publisher": "شبكة تواصل الإخبارية",
+          "url": "https://bleacherreport.com/articles/25330681-joe-burrow-injured-latest-update-after-bengals-qb-seen-limping-video-following-saints-win",
+          "title": "Joe Burrow Injured, Latest Update After Bengals QB Seen Limping on Video Following Saints Win",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1B7YqzCPpWWH8WzEO74PuQ_k9tx3wUx74leMKvujnr0aCiz8cDFUAISDavYs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-QQXWkno5vpNGQgnjd-2AzteCrwfGYS7OwUUtD3IYBsltivPxtU_PKbhO1Zc"
         },
         {
-          "url": "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/",
-          "title": "New Browns stadium digs deep",
-          "publisher": "NEOtrans",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/deshaun-watson-carted-off-late-in-fourth-quarter",
+          "title": "Deshaun Watson carted off late in fourth quarter",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmFc4sp32NmfEU5eJeZJ7EeSaqvbAlBhg-c28MZg4gg25biXVeBUISzlvnAmw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3CxFPWUp7M6lNCcOeJonivl3g2WREvDGZ-dCXZi7j5-ubcuzkW_TdHgHs7g"
         }
       ]
     },
     {
-      "query": "robert wagner",
+      "query": "air travel",
       "approx_searches": "500+",
-      "published_at": "2026-11-30T03:10:00Z",
+      "published_at": "2026-11-30T04:10:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hart-hart-star-robert-wagner-011545430.html",
-        "https://people.com/robert-wagner-remembers-natalie-wood-on-45th-anniversary-of-her-death-12274718",
-        "https://ew.com/robert-wagner-remembers-natalie-wood-45th-anniversary-death-12287647"
+        "https://www.bbc.com/news/articles/c6x29nl15n9po",
+        "https://www.yahoo.com/news/weather-news/articles/thanksgiving-travel-hell-hits-california-214519444.html",
+        "https://www.newsweek.com/sean-duffy-reveals-whats-driving-thanksgiving-flight-delays-12775866"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlOJo9GAxEWE5Z-4jMTEXufUpWP6r9GdWKGvoniEwZ-_P_-9WMwLf-h9chc5g",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH7eT_6D44Q2YhWJO7A7n9bKYpMvLr8J2T8pcgKbotgaE_HGINteAM1tifuVk",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hart-hart-star-robert-wagner-011545430.html",
-          "title": "Hart to Hart star Robert Wagner, 96, makes emotional confession about late wife Natalie Wood 45 years after her tragic death",
+          "url": "https://www.bbc.com/news/articles/c6x29nl15n9po",
+          "title": "Flights delayed across US on one of busiest travel days of the year",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH7eT_6D44Q2YhWJO7A7n9bKYpMvLr8J2T8pcgKbotgaE_HGINteAM1tifuVk"
+        },
+        {
+          "url": "https://www.yahoo.com/news/weather-news/articles/thanksgiving-travel-hell-hits-california-214519444.html",
+          "title": "Thanksgiving travel hell hits California as state’s biggest airports see ground stop, mass delays",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlOJo9GAxEWE5Z-4jMTEXufUpWP6r9GdWKGvoniEwZ-_P_-9WMwLf-h9chc5g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy6K6-yOCdMqi8nSvKvhuiUBKyaltB0PkbA2fdWphwZKGEusthywuCaONhVPM"
         },
         {
-          "url": "https://people.com/robert-wagner-remembers-natalie-wood-on-45th-anniversary-of-her-death-12274718",
-          "title": "Robert Wagner Remembers Natalie Wood on the 45th Anniversary of Her Death",
-          "publisher": "People.com",
+          "url": "https://www.newsweek.com/sean-duffy-reveals-whats-driving-thanksgiving-flight-delays-12775866",
+          "title": "Sean Duffy Reveals What’s Driving Thanksgiving Flight Delays",
+          "publisher": "Newsweek",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3tQOz69C6SgDM6qtFuET5CvbdxJNSLWzaw_TzN-n0RKKoa45Sy1Vx2LAXmZ0"
-        },
-        {
-          "url": "https://ew.com/robert-wagner-remembers-natalie-wood-45th-anniversary-death-12287647",
-          "title": "Robert Wagner remembers wife Natalie Wood on 45th anniversary of her death",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOPfiYYesJSPUpWyFRdkKhqC79z_lIk_dhqvFAveCdmTnSrqNQNTVoVmRYfqA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXtghNc-ERC_4-YWTSptgaUrT5yuHH9G2aoQPkZBTJrM_X8J8cc2jE3t4fwEM"
         }
       ]
     },
     {
-      "query": "partidos de liga mx",
+      "query": "dillon gabriel",
       "approx_searches": "500+",
-      "published_at": "2026-11-30T03:10:00Z",
+      "published_at": "2026-11-30T04:10:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563896/liga-mx-semifinales-bracket-horarios-apertura-2026",
-        "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
-        "https://www.olympics.com/es/noticias/semifinales-liga-mx-apertura-2026-cuando-hora-llaves"
+        "https://www.cbssports.com/fantasy/football/news/browns-dillon-gabriel-emergency-qb3-against-raiders/",
+        "https://www.rotowire.com/football/headlines/dillon-gabriel-news-emergency-qb3-against-raiders-650583",
+        "https://www.profootballrumors.com/2026/11/browns-not-interested-in-qb-daniel-jones-did-not-receive-trade-calls-on-shedeur-sanders-dillon-gabriel"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA3UyGtUjPIBp0YeI3mB_gfutNTFRgtN8ZHrCIgjrVZ50OrF0RA7kSfBN8adg",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRlfW5CzQ5UKotljfhS7dRXFwY7NWxfZ3BnPj1B105mWPako2xu6ow06hxuq4",
+      "image_credit": "CBS Sports",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17563896/liga-mx-semifinales-bracket-horarios-apertura-2026",
-          "title": "Liga MX: Así se ven las Semifinales del Apertura 2026",
-          "publisher": "ESPN Deportes",
+          "url": "https://www.cbssports.com/fantasy/football/news/browns-dillon-gabriel-emergency-qb3-against-raiders/",
+          "title": "Browns' Dillon Gabriel: Emergency QB3 against Raiders",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA3UyGtUjPIBp0YeI3mB_gfutNTFRgtN8ZHrCIgjrVZ50OrF0RA7kSfBN8adg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRlfW5CzQ5UKotljfhS7dRXFwY7NWxfZ3BnPj1B105mWPako2xu6ow06hxuq4"
         },
         {
-          "url": "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
-          "title": "Así son las posibles combinaciones para las Semifinales",
-          "publisher": "TUDN",
+          "url": "https://www.rotowire.com/football/headlines/dillon-gabriel-news-emergency-qb3-against-raiders-650583",
+          "title": "Dillon Gabriel News: Emergency QB3 against Raiders",
+          "publisher": "RotoWire",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPCPaKXk8bc1Vdk7sKBNwZMYkf74_SPO-hsW7Sd3ZjQdlfRrjQ-7snP1MAKxg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpx_zpEyyk4y0SWdEZtQNfd2n7WZVhlFiNClZTTnFy9361vo7jb5ssGBiHI7k"
         },
         {
-          "url": "https://www.olympics.com/es/noticias/semifinales-liga-mx-apertura-2026-cuando-hora-llaves",
-          "title": "Semifinales Liga MX Apertura 2026: Cuándo son, a qué hora, equipos clasificados, cuadro y llaves",
-          "publisher": "Olympics",
+          "url": "https://www.profootballrumors.com/2026/11/browns-not-interested-in-qb-daniel-jones-did-not-receive-trade-calls-on-shedeur-sanders-dillon-gabriel",
+          "title": "Browns Not Interested In QB Daniel Jones, Did Not Receive Trade Calls On Shedeur Sanders, Dillon Gabriel",
+          "publisher": "NFL Rumors - ProFootballRumors.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTcdzyCP00cOCqmWKExt0CZN_a-fP9SPSxr5dMnETB1VxsipBjqOc_vx9cJM4"
-        }
-      ]
-    },
-    {
-      "query": "sam elliott",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T03:10:00Z",
-      "related_news_urls": [
-        "https://collider.com/most-bingeable-western-shows/",
-        "https://www.yahoo.com/entertainment/celebrity/articles/why-landman-star-sam-elliotts-165353610.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZOBXYRf1-pUUAqXiSQogh6S8sXsECv_9O8nVaRWKfcwBl-q4NNC56uUTeRg",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/most-bingeable-western-shows/",
-          "title": "The 6 Most Bingeable Western Series You Can Finish in a Weekend",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZOBXYRf1-pUUAqXiSQogh6S8sXsECv_9O8nVaRWKfcwBl-q4NNC56uUTeRg"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/why-landman-star-sam-elliotts-165353610.html",
-          "title": "Why Landman star Sam Elliott's wife once filed a restraining order against their only daughter",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_vV9IHHKkSrMypKOG__tkvtgqXoRGA1Ot0rrvrVXpQeK_EMAiZWxvLRuL_KU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEI2XmmINN2FlaqPmiHbGqlUh372avWWrYZEgPw9dx1hfi_lIsU7xCDtbfQKw"
         }
       ]
     }
