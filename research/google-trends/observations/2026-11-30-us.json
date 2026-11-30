@@ -3,41 +3,181 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T16:31:28.171497Z",
+  "checked_at": "2026-11-30T17:01:12.903708Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "u17 world cup",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T15:50:00Z",
+      "query": "cancer",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T16:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/olympics/articles/patetuci-hails-brazil-progress-mozambique-160400198.html",
-        "https://www.thestatszone.com/brazil-vs-mozambique-preview-prediction-2026-fifa-u-17-world-cup-round-of-32-243946",
-        "https://www.sofascore.com/news/brazil-u17-5-0-mozambique-u17-furquim-shines-as-brazil-score-five-after-the-break"
+        "https://finance.yahoo.com/markets/stocks/article/summit-therapeutics-stock-soars-on-lung-cancer-drug-trial-results-150545687.html",
+        "https://www.businesswire.com/news/home/20261130430288/en/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant-Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30-Improving-Median-PFS-by-4.0-Months",
+        "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKu3UKeLbrDxVz_kxx8VnLOSWbk2_o-MnvGlsLZw8M9FcckzI5KPSy23nXXZk",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-q2uqgL_HWX7IDE86blp8C-ivK_GdoBQwAK3aIrTFpBB12c_Bmjg-ZgEWRvo",
+      "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://sports.yahoo.com/olympics/articles/patetuci-hails-brazil-progress-mozambique-160400198.html",
-          "title": "Patetuci hails Brazil’s progress after Mozambique rout at U17 World Cup",
-          "publisher": "Yahoo Sports",
+          "url": "https://finance.yahoo.com/markets/stocks/article/summit-therapeutics-stock-soars-on-lung-cancer-drug-trial-results-150545687.html",
+          "title": "Summit Therapeutics stock soars on lung cancer drug trial results",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKu3UKeLbrDxVz_kxx8VnLOSWbk2_o-MnvGlsLZw8M9FcckzI5KPSy23nXXZk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-q2uqgL_HWX7IDE86blp8C-ivK_GdoBQwAK3aIrTFpBB12c_Bmjg-ZgEWRvo"
         },
         {
-          "url": "https://www.thestatszone.com/brazil-vs-mozambique-preview-prediction-2026-fifa-u-17-world-cup-round-of-32-243946",
-          "title": "Brazil vs Mozambique Preview & Prediction | 2026 FIFA U-17 World Cup | Round of 32",
-          "publisher": "The Stats Zone",
+          "url": "https://www.businesswire.com/news/home/20261130430288/en/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant-Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30-Improving-Median-PFS-by-4.0-Months",
+          "title": "Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Di",
+          "publisher": "Business Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC0KR7QvjxycLrUvnPO52vENWtK6nP2sfHzK9tqkygstokCdKZMZSsuI7XnEE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-UZZOenlvd5MiIuU6YaxBteKmL9hnY1FJR2yqd10aG8aI4Jlli_BScs8ChwY"
         },
         {
-          "url": "https://www.sofascore.com/news/brazil-u17-5-0-mozambique-u17-furquim-shines-as-brazil-score-five-after-the-break",
-          "title": "Brazil U17 5-0 Mozambique U17: Furquim shines as Brazil score five after the break",
-          "publisher": "Sofascore",
+          "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
+          "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+          "publisher": "STAT",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrt5NUWLOzgjVYPaiASMKSOvn9HMLukDdyik4xhTnt8Mrh0G67LfaiQ_3UrFc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReJZ9kJAvCU5DWmKqxpb-gnD3EDeuGhRB5l6GvbHg8ypVwaPSh0kz40RRnlGY"
+        }
+      ]
+    },
+    {
+      "query": "trabzonspor",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T16:30:00Z",
+      "related_news_urls": [
+        "https://www.sozcu.com.tr/canli-veya-goztepe-trabzonspor-maci-canli-anlatimi-super-lig-13-hafta-p385627",
+        "https://www.ntvspor.net/futbol/galeri-thomas-reis-goztepe-maci-icin-iddiali-bircok-planimiz-var-433927",
+        "https://www.haber61.net/trabzonspor/trabzonspor-da-sofya-sonrasi-cifte-donus-iki-yildiz-yeniden-formasina-kavustu/651049"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs-1p70sHwGGA34t7Uf5KSe9tl9evbraSJx5Q3KVFdsXeCI_9VLF1nUbcNr2o",
+      "image_credit": "Sözcü Gazetesi",
+      "news": [
+        {
+          "url": "https://www.sozcu.com.tr/canli-veya-goztepe-trabzonspor-maci-canli-anlatimi-super-lig-13-hafta-p385627",
+          "title": "Canlı | Göztepe-Trabzonspor maçı canlı anlatımı (Süper Lig 13. hafta)",
+          "publisher": "Sözcü Gazetesi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs-1p70sHwGGA34t7Uf5KSe9tl9evbraSJx5Q3KVFdsXeCI_9VLF1nUbcNr2o"
+        },
+        {
+          "url": "https://www.ntvspor.net/futbol/galeri-thomas-reis-goztepe-maci-icin-iddiali-bircok-planimiz-var-433927",
+          "title": "Thomas Reis, Göztepe maçı için iddialı: \"Birçok planımız var\"",
+          "publisher": "NTVSpor",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTllz1gNqRANyqPVqmL8eLVN28zrP0Hj_awpc_g_Wi5n3gmvngqUxLAcknhKPs"
+        },
+        {
+          "url": "https://www.haber61.net/trabzonspor/trabzonspor-da-sofya-sonrasi-cifte-donus-iki-yildiz-yeniden-formasina-kavustu/651049",
+          "title": "Trabzonspor'da Sofya sonrası çifte dönüş! İki yıldız yeniden formasına kavuştu",
+          "publisher": "Haber61",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSWtiwXLenoaNpwLh-Ed2XiYgtxNkH1DxZsgU8sYTtsVIy0KAeSHn9bBu8IdI"
+        }
+      ]
+    },
+    {
+      "query": "cook islands",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T16:20:00Z",
+      "related_news_urls": [
+        "https://www.nine.com.au/tv-shows/getaway/2026-livinia-nixon-aitutaki-lagoon-20261128-p61hxe.html",
+        "https://www.nine.com.au/tv-shows/getaway/videos/aitutaki-cook-islands/cmwwg98cb000s0gs3fcvdoqaw",
+        "https://www.cntraveller.com/article/the-spellbinding-allure-of-polynesias-cook-islands"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYzQQwcza7UYSnkcG6RV84RCq4vPPawsnCaUPFBcvgBDrpyUxqmKeST-NRO2U",
+      "image_credit": "Nine.com.au",
+      "news": [
+        {
+          "url": "https://www.nine.com.au/tv-shows/getaway/2026-livinia-nixon-aitutaki-lagoon-20261128-p61hxe.html",
+          "title": "Getaway 2026: Livinia Nixon cruises the world’s most beautiful lagoon in Aitutaki",
+          "publisher": "Nine.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYzQQwcza7UYSnkcG6RV84RCq4vPPawsnCaUPFBcvgBDrpyUxqmKeST-NRO2U"
+        },
+        {
+          "url": "https://www.nine.com.au/tv-shows/getaway/videos/aitutaki-cook-islands/cmwwg98cb000s0gs3fcvdoqaw",
+          "title": "Aitutaki, Cook Islands",
+          "publisher": "Nine.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8SKrx_zRZDgVDjjm9q-nlEIzLfr4c_98NTD-W5Y8AGSpBfayGJ6WGJk2nki0"
+        },
+        {
+          "url": "https://www.cntraveller.com/article/the-spellbinding-allure-of-polynesias-cook-islands",
+          "title": "The spellbinding allure of Polynesia's Cook Islands",
+          "publisher": "CN Traveller",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_dwKQr1ODVdYak19bKkk7c9jGE3jg1ZlNvz8_o7VV1GbCYYIPvr3y5Rt2zY"
+        }
+      ]
+    },
+    {
+      "query": "apple music replay 2026",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T16:20:00Z",
+      "related_news_urls": [
+        "https://pitchfork.com/story/best-songs-2026/",
+        "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+        "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/30/aps-top-songs-of-2026-choosin-texas-spend-dat-bby-wow-and-more"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkTHttgiDvic_V8HMbgrS-kEfnV9L6Di_-OrVvEGL4Ub1gDT7dKImGkpZ47pE",
+      "image_credit": "Pitchfork",
+      "news": [
+        {
+          "url": "https://pitchfork.com/story/best-songs-2026/",
+          "title": "The 100 Best Songs of 2026",
+          "publisher": "Pitchfork",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkTHttgiDvic_V8HMbgrS-kEfnV9L6Di_-OrVvEGL4Ub1gDT7dKImGkpZ47pE"
+        },
+        {
+          "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+          "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
+          "publisher": "Apple",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf6QGJn52KyBSgC5trRXe8BvyIPfounnbQLO3pF5acpUD-9BK4kza-PERqlzw"
+        },
+        {
+          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/30/aps-top-songs-of-2026-choosin-texas-spend-dat-bby-wow-and-more",
+          "title": "AP’s top songs of 2026: ‘Choosin' Texas,' 'Spend Dat,' 'Bby Wow' and more",
+          "publisher": "Spectrum News NY1",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSbR9WESV7PHpgMCTXhlTQgN2nt9VNmi_ZdxrDl_SfcJAm2ImJ4lVJlTGSRWs"
+        }
+      ]
+    },
+    {
+      "query": "nicolas sarkozy",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T16:10:00Z",
+      "related_news_urls": [
+        "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-dans-l-affaire-du-financement-libyen-il-n-y-a-pas-de-delai-contraint-mais-la-cour-de-cassation-pourrait-se-prononcer-dans-un-delai-d-un-an_6816615_3224.html",
+        "https://www.lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130",
+        "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtF1VZ2cgS69UmNZYFcHbCGmXXZQpdzvrWwrnQG9RrITjOr7sGzWq7zhLJq6g",
+      "image_credit": "Le Monde.fr",
+      "news": [
+        {
+          "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-dans-l-affaire-du-financement-libyen-il-n-y-a-pas-de-delai-contraint-mais-la-cour-de-cassation-pourrait-se-prononcer-dans-un-delai-d-un-an_6816615_3224.html",
+          "title": "EN DIRECT, Nicolas Sarkozy condamné en appel à cinq ans d’emprisonnement ferme dans l’affaire du financement libyen : « Il n’y a pas de délai contraint mais la Cour de cassation po",
+          "publisher": "Le Monde.fr",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtF1VZ2cgS69UmNZYFcHbCGmXXZQpdzvrWwrnQG9RrITjOr7sGzWq7zhLJq6g"
+        },
+        {
+          "url": "https://www.lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130",
+          "title": "EN DIRECT - Procès en appel de Nicolas Sarkozy dans l’affaire du «financement libyen» : l’ex-président, condamné à cinq ans de prison, se pourvoit en cassation",
+          "publisher": "Le Figaro",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHDbftVSL31cOltDlzuwogYZyJSN5aonScBDeb6on1s-AJAnJAKN58w4BVKDY"
+        },
+        {
+          "url": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/",
+          "title": "EN DIRECT – Soupçons de financement libyen : Nicolas Sarkozy écope d’une peine de prison de 5 ans ferme sans incarcération immédiate",
+          "publisher": "Libération",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUVgR7XRBHBaUDWWVCONaqzsx5j1YF_jbV60fqYAQTIJlQRMljBPelm-29048"
         }
       ]
     },
@@ -113,7 +253,7 @@
     },
     {
       "query": "ageing",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T15:30:00Z",
       "related_news_urls": [
         "https://www.hurriyetdailynews.com/china-zoo-stops-diet-for-its-ageing-leopard-230007",
@@ -182,177 +322,37 @@
       ]
     },
     {
-      "query": "warship",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T15:20:00Z",
-      "related_news_urls": [
-        "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/",
-        "https://meta-defense.fr/en/2026/11/28/second-chinese-xluuv-mothership-us-navy-strategy/",
-        "https://demokratis.co.id/en/chinese-trimaran-warship-shanghai"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8nsKChMJq7wgntdCf6PsdhX21xj2fCK2wvSvKl0zc5Cml2NAwmR7-FHwboTA",
-      "image_credit": "Naval News",
-      "news": [
-        {
-          "url": "https://www.navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard/",
-          "title": "Unusual Warship Spotted in Major Chinese Shipyard",
-          "publisher": "Naval News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8nsKChMJq7wgntdCf6PsdhX21xj2fCK2wvSvKl0zc5Cml2NAwmR7-FHwboTA"
-        },
-        {
-          "url": "https://meta-defense.fr/en/2026/11/28/second-chinese-xluuv-mothership-us-navy-strategy/",
-          "title": "The emergence of a second Chinese XLUUV mothership challenges US Navy strategy",
-          "publisher": "Meta-Defense",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSe7uJxapK2eZUYrxJ_msDr93r5eyT9oCRnTfvj-xZ_ngM8br_hhWFkNS66Zvo"
-        },
-        {
-          "url": "https://demokratis.co.id/en/chinese-trimaran-warship-shanghai",
-          "title": "Satellite Images Reveal Unusual Chinese Trimaran Warship",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf3ry8H2_E-SLjebQKlqkIJEFQSAIiS4ztC06q9u1JiN6a_pF1L3A9CDoDTt4"
-        }
-      ]
-    },
-    {
       "query": "the new york times",
       "approx_searches": "1000+",
       "published_at": "2026-11-30T14:50:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
-        "https://gothamist.com/news/early-addition-the-latest-gen-z-trend-applying-for-jobs-in-person",
-        "https://wowo.com/gen-z-job-seekers-return-to-in-person-hiring-amid-ai-frustrations/"
+        "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+        "https://www.benzinga.com/news/health-care/26/11/63689734/mark-cuban-warns-severe-consequences-rushed-health-care-overhaul-blames-big-insurers",
+        "https://www.tradingview.com/news/benzinga:530cb09df094b:0-mark-cuban-warns-healthcare-usage-could-explode-under-medicare-for-all-as-us-lacks-enough-doctors-nurses-plan-for-the-worst/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6T2S8ImjztlGw8SxaLlltvu2GhTXJsCWdE6cPNIXj0F4nLHBOa6V1eIK9K4c",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSRIHJUe0c3VZI5Ssc4xkXoS_k2Kcoq0xhzU5hlQDnhZZMXcjGYfTS__gOCyI",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
-          "title": "Gen Z New Yorkers Can’t Afford to Skip This Line",
+          "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+          "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6T2S8ImjztlGw8SxaLlltvu2GhTXJsCWdE6cPNIXj0F4nLHBOa6V1eIK9K4c"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSRIHJUe0c3VZI5Ssc4xkXoS_k2Kcoq0xhzU5hlQDnhZZMXcjGYfTS__gOCyI"
         },
         {
-          "url": "https://gothamist.com/news/early-addition-the-latest-gen-z-trend-applying-for-jobs-in-person",
-          "title": "Early Addition: The latest Gen Z trend? Applying for jobs in person.",
-          "publisher": "Gothamist",
+          "url": "https://www.benzinga.com/news/health-care/26/11/63689734/mark-cuban-warns-severe-consequences-rushed-health-care-overhaul-blames-big-insurers",
+          "title": "Mark Cuban Warns Against Overhauling US Health Care in 2-4 Years: 'Severe Consequences'",
+          "publisher": "Benzinga",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGWfeVD1F9VYI3SO1ckWZv-WkBYQi6ZX24SKMbU-YsynK07ZlOSjcGRh0zOyc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHae826gSZ_70VvWjeW26gsg52pbWMX6HYSq8efVhXdYEqDYAISp904YEZ4yc"
         },
         {
-          "url": "https://wowo.com/gen-z-job-seekers-return-to-in-person-hiring-amid-ai-frustrations/",
-          "title": "Gen Z Job Seekers Return to In-Person Hiring Amid AI Frustrations",
-          "publisher": "WOWO",
+          "url": "https://www.tradingview.com/news/benzinga:530cb09df094b:0-mark-cuban-warns-healthcare-usage-could-explode-under-medicare-for-all-as-us-lacks-enough-doctors-nurses-plan-for-the-worst/",
+          "title": "Mark Cuban Warns Healthcare Usage Could ‘Explode’ Under Medicare for All as US Lacks Enough Doctors, Nurses: ‘Plan for the Worst’",
+          "publisher": "TradingView",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm7fe941g6Etcn-OsShYZ72o5TwcXhh4oc5nhQeO_KfWeLuu3V30EP6i082EE"
-        }
-      ]
-    },
-    {
-      "query": "russian ukraine war",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T14:50:00Z",
-      "related_news_urls": [
-        "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html",
-        "https://www.theguardian.com/world/2026/nov/30/ukraine-war-briefing-russian-attacks-kill-five",
-        "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsAyDr0LK27RaXf8fuRw41KPxMA2TT3WPBWUAUsOdlJ0eXKH8oMJl0gBtE1-o",
-      "image_credit": "The Independent",
-      "news": [
-        {
-          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html",
-          "title": "Ukraine-Russia war live: Russian soldier confronts commander in intercepted recording",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsAyDr0LK27RaXf8fuRw41KPxMA2TT3WPBWUAUsOdlJ0eXKH8oMJl0gBtE1-o"
-        },
-        {
-          "url": "https://www.theguardian.com/world/2026/nov/30/ukraine-war-briefing-russian-attacks-kill-five",
-          "title": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlnqBZ1IxaBEBX7bNaHGzeiY7_DQGZyuEOWUZu6yRh-3Celsqpy0_RQLcqys0"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
-          "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThgexJ9vC7_jwHNJZzmmKMfHQ7N6XgSb3LZJZV0iZJBatR3MnV0GLN1uAcU1k"
-        }
-      ]
-    },
-    {
-      "query": "fortnite infinite",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T14:40:00Z",
-      "related_news_urls": [
-        "https://www.vice.com/en/article/fortnite-infinite-season-1-new-map/",
-        "https://bsinews.id/en/fortnite-infinite-season-one-revealed",
-        "https://www.gamingbible.com/news/fortnite-infinite-reboot-confirmed-map-teaser-126612-20261130"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyo3-RDnXA05dv54uAHnkUJSBFmJGGX4dVNmrEscqU2tUTwYFJ9Ry460K7wIo",
-      "image_credit": "VICE",
-      "news": [
-        {
-          "url": "https://www.vice.com/en/article/fortnite-infinite-season-1-new-map/",
-          "title": "Fortnite Infinite Season 1 Revealed – First Look at the New Map and Skins",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyo3-RDnXA05dv54uAHnkUJSBFmJGGX4dVNmrEscqU2tUTwYFJ9Ry460K7wIo"
-        },
-        {
-          "url": "https://bsinews.id/en/fortnite-infinite-season-one-revealed",
-          "title": "Epic Games Unveils Fortnite Infinite After Chapter 7",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMUJDReJfyktBZtmPdnTac-x9DbNkdvkROv6wZ0AXefzpJT5igDhX2JmydDUE"
-        },
-        {
-          "url": "https://www.gamingbible.com/news/fortnite-infinite-reboot-confirmed-map-teaser-126612-20261130",
-          "title": "Fortnite: Infinite to replace Chapter 8 as reboot officially confirmed in cryptic puzzle",
-          "publisher": "GAMINGbible",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjyMLdDH1h42df-ill64qydMIu12R0jVXCy2yke1XihRD6SI80H4bQNstzaqA"
-        }
-      ]
-    },
-    {
-      "query": "connor onion",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T14:40:00Z",
-      "related_news_urls": [
-        "https://www.axios.com/local/chicago/2026/11/30/white-sox-hire-connor-onion-as-new-tv-play-by-play-announcer",
-        "https://abc7chicago.com/post/chicago-white-sox-name-la-grange-native-connor-onion-new-tv-play-announcer/20102918/",
-        "https://chicago.suntimes.com/white-sox/2026/11/30/chicago-white-sox-connor-onion-tv-voice-john-schriffen"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEyLrStYs-OBs2DO8kMx-p6Zl9-GT7Ei8NJC_VvIur0ecCEjuEc5UYJQhdrFE",
-      "image_credit": "Axios",
-      "news": [
-        {
-          "url": "https://www.axios.com/local/chicago/2026/11/30/white-sox-hire-connor-onion-as-new-tv-play-by-play-announcer",
-          "title": "White Sox hire Connor Onion as new TV play-by-play announcer",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEyLrStYs-OBs2DO8kMx-p6Zl9-GT7Ei8NJC_VvIur0ecCEjuEc5UYJQhdrFE"
-        },
-        {
-          "url": "https://abc7chicago.com/post/chicago-white-sox-name-la-grange-native-connor-onion-new-tv-play-announcer/20102918/",
-          "title": "Chicago White Sox name La Grange native Connor Onion as new TV play-by-play announcer",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
-        },
-        {
-          "url": "https://chicago.suntimes.com/white-sox/2026/11/30/chicago-white-sox-connor-onion-tv-voice-john-schriffen",
-          "title": "White Sox hire La Grange native Connor Onion as their TV voice",
-          "publisher": "Chicago Sun-Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTirMshOPbi5q90XyLUj3TklKfK-QKFXZJdMs5NRENWpRtVYegmvVK9m6UYFIU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
         }
       ]
     }
