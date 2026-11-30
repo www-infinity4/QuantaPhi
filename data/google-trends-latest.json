@@ -3,34 +3,279 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T17:01:12.903708Z",
+  "checked_at": "2026-11-30T17:31:07.973904Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "cancer",
+      "query": "star wars starfighter",
       "approx_searches": "1000+",
-      "published_at": "2026-11-30T16:30:00Z",
+      "published_at": "2026-11-30T17:10:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/article/summit-therapeutics-stock-soars-on-lung-cancer-drug-trial-results-150545687.html",
-        "https://www.businesswire.com/news/home/20261130430288/en/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant-Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30-Improving-Median-PFS-by-4.0-Months",
-        "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/"
+        "https://www.starwars.com/news/star-wars-starfighter-trailer",
+        "https://www.hollywoodreporter.com/movies/movie-news/starfighter-trailer-star-wars-1236761374/",
+        "https://collider.com/star-wars-starfighter-release-date-may-2027-details/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-q2uqgL_HWX7IDE86blp8C-ivK_GdoBQwAK3aIrTFpBB12c_Bmjg-ZgEWRvo",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjwHIJc0On3UHlSkZEBbZMfXxOTrM5I8YOEW90r7KULrdFtLUh0EqiA5q-1Wc",
+      "image_credit": "StarWars.com",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/article/summit-therapeutics-stock-soars-on-lung-cancer-drug-trial-results-150545687.html",
-          "title": "Summit Therapeutics stock soars on lung cancer drug trial results",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.starwars.com/news/star-wars-starfighter-trailer",
+          "title": "Star Wars: Starfighter Teaser Trailer and Poster Art",
+          "publisher": "StarWars.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-q2uqgL_HWX7IDE86blp8C-ivK_GdoBQwAK3aIrTFpBB12c_Bmjg-ZgEWRvo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjwHIJc0On3UHlSkZEBbZMfXxOTrM5I8YOEW90r7KULrdFtLUh0EqiA5q-1Wc"
         },
         {
-          "url": "https://www.businesswire.com/news/home/20261130430288/en/Ivonescimab-Plus-Chemo-Demonstrates-Statistically-Significant-Clinically-Meaningful-PFS-Improvement-Compared-to-Pembrolizumab-Plus-Chemo-in-1L-Squamous-NSCLC-Reducing-Risk-of-Disease-Progression-or-Death-by-30-Improving-Median-PFS-by-4.0-Months",
-          "title": "Ivonescimab Plus Chemo Demonstrates Statistically Significant & Clinically Meaningful PFS Improvement Compared to Pembrolizumab Plus Chemo in 1L Squamous NSCLC, Reducing Risk of Di",
-          "publisher": "Business Wire",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/starfighter-trailer-star-wars-1236761374/",
+          "title": "‘Star Wars: Starfighter’ Trailer Shows Ryan Gosling in a Galaxy Far, Far Away",
+          "publisher": "The Hollywood Reporter",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-UZZOenlvd5MiIuU6YaxBteKmL9hnY1FJR2yqd10aG8aI4Jlli_BScs8ChwY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Opjs0yGudZpqnvBYGmSKG1X9Plcvjhhijzgdm3YtJqbWVikh9fn9TR6l0hM"
+        },
+        {
+          "url": "https://collider.com/star-wars-starfighter-release-date-may-2027-details/",
+          "title": "Star Wars Officially Returns to Theaters in 6 Months With New Release",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTPN-RieQU7S8LMYAEBrPg1k4vF2cEAdnxFJouJwFfPa3rqPyZO14yJZsg8OI"
+        }
+      ]
+    },
+    {
+      "query": "senators vs predators",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T17:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-30-2026",
+        "https://sports.yahoo.com/nhl/articles/nhl-predictions-ottawa-senators-vs-132740457.html",
+        "https://www.cbssports.com/betting/news/senators-vs-predators-nhl-picks-goals-may-be-tough-to-come-by-in-rare-monday-matinee-from-music-city/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPbAKqaKjvhKDdFR4JePHMw2NaOm8tju_VXuK3Sl_WeWZK_7fRF0-whM9c-C8",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-30-2026",
+          "title": "NHL On Tap: Senators-Predators first ‘Monday Night Hockey’ game in Europe",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPbAKqaKjvhKDdFR4JePHMw2NaOm8tju_VXuK3Sl_WeWZK_7fRF0-whM9c-C8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/nhl-predictions-ottawa-senators-vs-132740457.html",
+          "title": "NHL Predictions: Ottawa Senators vs Nashville Predators – November 30",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWYfqsGKPN8O9B_e9MI3gOSsJDvxTm1baAIAZujX_kQG1QzS-CaXZBq9fxNH8"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/senators-vs-predators-nhl-picks-goals-may-be-tough-to-come-by-in-rare-monday-matinee-from-music-city/",
+          "title": "Senators vs. Predators NHL picks: Goals may be tough to come by in rare Monday matinee from Music City",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST15Rx3S4EmGc6VPGWUO4zrgwR7jQrqG3aoaJtficdMwIUAJyT1J4PZ3rC128"
+        }
+      ]
+    },
+    {
+      "query": "pge power outage",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T17:00:00Z",
+      "related_news_urls": [
+        "https://www.sfchronicle.com/bayarea/article/pge-outage-sf-22555596.php",
+        "https://www.sfgate.com/news/bayarea/article/sf-large-power-outage-in-balboa-park-area-causes-22555652.php",
+        "https://www.nbcbayarea.com/news/local/bart-delays-san-francisco-power-outage-pge-customers/4183186/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs5blZABjHuMV98-rbQgX545e0oBVkRa60MRaI4qqj9x7aLqbveYQGXp-C1vw",
+      "image_credit": "San Francisco Chronicle",
+      "news": [
+        {
+          "url": "https://www.sfchronicle.com/bayarea/article/pge-outage-sf-22555596.php",
+          "title": "PG&E restores power to thousands in San Francisco after outage",
+          "publisher": "San Francisco Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs5blZABjHuMV98-rbQgX545e0oBVkRa60MRaI4qqj9x7aLqbveYQGXp-C1vw"
+        },
+        {
+          "url": "https://www.sfgate.com/news/bayarea/article/sf-large-power-outage-in-balboa-park-area-causes-22555652.php",
+          "title": "SF: Large Power Outage In Balboa Park Area Causes Major Bart Disruptions",
+          "publisher": "SFGATE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnsB4zxUbWNCHug2lNJHeGPteKAhlSqed2R1i-G-cc4E5XgLmgocmqqamYaXs"
+        },
+        {
+          "url": "https://www.nbcbayarea.com/news/local/bart-delays-san-francisco-power-outage-pge-customers/4183186/",
+          "title": "BART recovering from major San Francisco delays after power outage affects over 8,000 PG&E customers",
+          "publisher": "NBC Bay Area",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRgqGsuJ-K6Od_LqOp70jhJzJ-EJsh9mtUlK4-hx0nK1CoB8jSSKZiGHQbDY4"
+        }
+      ]
+    },
+    {
+      "query": "delta pilots fatigue",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T16:50:00Z",
+      "related_news_urls": [
+        "https://airlive.net/news/2026/11/29/three-delta-pilots-on-separate-flights-declared-themselves-unfit-to-fly-due-to-fatigue-in-the-same-afternoon/",
+        "https://finchannel.com/delta-pilot-fatigue-reports-conflict-with-albany-departure-record/143449/travel-biz/2026/11/",
+        "https://www.nacionale.com/en/articles/delta-pilots-fatigue-flight-delays-three-first-officers-november-23"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdhkELnFarzmnmG62T-wApRd_6yMkqKPhk2mS0t-eKtJZb50EXOFiDIZ3CNYQ",
+      "image_credit": "airlive",
+      "news": [
+        {
+          "url": "https://airlive.net/news/2026/11/29/three-delta-pilots-on-separate-flights-declared-themselves-unfit-to-fly-due-to-fatigue-in-the-same-afternoon/",
+          "title": "Three Delta pilots on separate flights declared themselves unfit to fly due to fatigue in the same afternoon",
+          "publisher": "airlive",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdhkELnFarzmnmG62T-wApRd_6yMkqKPhk2mS0t-eKtJZb50EXOFiDIZ3CNYQ"
+        },
+        {
+          "url": "https://finchannel.com/delta-pilot-fatigue-reports-conflict-with-albany-departure-record/143449/travel-biz/2026/11/",
+          "title": "Delta pilot fatigue reports conflict with Albany departure record",
+          "publisher": "finchannel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ6VUPa6wVIL1_NGbLqy-AsgI2LR4YuTYtZ4Y4Ue-N0SB9dtoVmuN-AXOWv0A"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/delta-pilots-fatigue-flight-delays-three-first-officers-november-23",
+          "title": "Are Delta pilot fatigue calls delaying flights? Three first officers stood down, but the flights still went",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqQnMwh4c-YVj4mf9vuzhb0qHM6xlQqbceuSOVeFvFY4Cv1xVE44c68BrQ3ds"
+        }
+      ]
+    },
+    {
+      "query": "lecce vs atalanta",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T16:50:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cm2l5e8qwzllt",
+        "https://sports.yahoo.com/soccer/articles/serie-liveblog-lecce-vs-atalanta-163500300.html",
+        "https://onefootball.com/en/news/lecce-atalanta-confirmed-xis-rowe-benched-t-gabriel-in-the-stands-43871473"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cm2l5e8qwzllt",
+          "title": "Lecce vs Atalanta: Italian Serie A stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/serie-liveblog-lecce-vs-atalanta-163500300.html",
+          "title": "Serie A Liveblog: Lecce vs. Atalanta and Cagliari vs. Milan",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXVR9uhnF8kNk19Cb_y02knJolHPxHoGIv8i2YSJ0_O65HyekZW5EKsjROjo0"
+        },
+        {
+          "url": "https://onefootball.com/en/news/lecce-atalanta-confirmed-xis-rowe-benched-t-gabriel-in-the-stands-43871473",
+          "title": "✅ Lecce-Atalanta confirmed XIs: Rowe benched! T Gabriel in the stands ❌",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZIpQ4MUkFDmmfwc_53MP3KiOXBYYMzQaeGnchVMpuUkZTRUVIMN2Qv3T7W8Y"
+        }
+      ]
+    },
+    {
+      "query": "lecce - atalanta",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T16:50:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/Calcio/Serie-A/Lecce/30-11-2026/lecce-atalanta-live-risultato-e-gol-in-diretta-serie-a.shtml",
+        "https://uslecce.it/i-giallorossi-convocati-per-lecce-atalanta/",
+        "https://www.lecceoggi.com/xiiia-giornata-girone-dandata-lecce-vs-atalanta-le-probabili-formazioni-in-campo/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoD4o3w_IUKwciSowHxIN3ekCuKUDIqNyiVPt8qv-0UFKGCH7VH6c7InadCnk",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lecce/30-11-2026/lecce-atalanta-live-risultato-e-gol-in-diretta-serie-a.shtml",
+          "title": "LIVE Alle 18.30 Lecce-Atalanta, le ufficiali: Sarri si affida a Krstovic, Di Francesco con Fatah",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoD4o3w_IUKwciSowHxIN3ekCuKUDIqNyiVPt8qv-0UFKGCH7VH6c7InadCnk"
+        },
+        {
+          "url": "https://uslecce.it/i-giallorossi-convocati-per-lecce-atalanta/",
+          "title": "I giallorossi convocati per Lecce – Atalanta",
+          "publisher": "US Lecce | Sito Ufficiale",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFWp9kIMF2MLOJfANFKglExr8qFp3YP2O67qJHXowxErLHSFNVLrKhvEtE_sI"
+        },
+        {
+          "url": "https://www.lecceoggi.com/xiiia-giornata-girone-dandata-lecce-vs-atalanta-le-probabili-formazioni-in-campo/",
+          "title": "XIIIª Giornata girone d’andata: LECCE vs ATALANTA – Le Probabili Formazioni in Campo",
+          "publisher": "LecceOggi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9oARPvCeXvcnXrDBpTzYFH9PvfG8gAs-rCHSnkxUi37_J-4RxqPSpgOrT57M"
+        }
+      ]
+    },
+    {
+      "query": "miikka muurinen",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T16:50:00Z",
+      "related_news_urls": [
+        "https://www.is.fi/koripallo/art-2000012446266.html",
+        "https://www.klangi.fi/uutiset/miikka-muurinen-vertailu-nba-kohu-ncaa/",
+        "https://www.suomikoris.com/2026/11/22/arkansas-kannattajat-kayvat-kuumana-miikka-muuriselle-puolustaminen-ei-maistunut/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX4wzdSthHElM2GRxa4m5j4lDp4ySb69IkPYVHtll7yQvpzOxQP6agGLiqDXU",
+      "image_credit": "Ilta-Sanomat",
+      "news": [
+        {
+          "url": "https://www.is.fi/koripallo/art-2000012446266.html",
+          "title": "Väitteet Miikka Muurisen käytöksestä kuohuttavat – Susijengin ikonilta suorat sanat: ”Kyllä sitäkin on koetettu”",
+          "publisher": "Ilta-Sanomat",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX4wzdSthHElM2GRxa4m5j4lDp4ySb69IkPYVHtll7yQvpzOxQP6agGLiqDXU"
+        },
+        {
+          "url": "https://www.klangi.fi/uutiset/miikka-muurinen-vertailu-nba-kohu-ncaa/",
+          "title": "Miikka Muurinen kerää vertailuja NBA:n supertähtiin – viime viikon kohu selittää miksi",
+          "publisher": "Klangi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5A-eiKp2Leb1W5A0Bq6MENPmC2_Ck4letnM9XkjYP1OthPiJ5pEytYIoDIB8"
+        },
+        {
+          "url": "https://www.suomikoris.com/2026/11/22/arkansas-kannattajat-kayvat-kuumana-miikka-muuriselle-puolustaminen-ei-maistunut/",
+          "title": "Arkansas-kannattajat käyvät kuumana Miikka Muuriselle – puolustaminen ei maistunut",
+          "publisher": "SuomiKoris",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6OmeXgMYf1YqIB5oqpstlozMbGeqKUooCvPniGsaysr3ic2jjFyFdB_rYIr8"
+        }
+      ]
+    },
+    {
+      "query": "cancer",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T16:30:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html",
+        "https://finance.yahoo.com/healthcare/articles/summit-reveals-squamous-nsclc-data-153909662.html",
+        "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC249TYTcyHmttbPqi40uYPcWeGPPTlzwK09YUTdwS91k1Xp1_36jP9VNI-aA",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html",
+          "title": "Summit shares soar more than 70% after lung cancer drug cuts risk of disease progression in late-stage trial",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC249TYTcyHmttbPqi40uYPcWeGPPTlzwK09YUTdwS91k1Xp1_36jP9VNI-aA"
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/summit-reveals-squamous-nsclc-data-153909662.html",
+          "title": "Summit reveals squamous NSCLC data for ivonescimab",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvz0e5Dflllh7cPXyF5oqiMMGOC4aEILNRnWLK1eAOwVTHqcdzJ1PqZYRHCcU"
         },
         {
           "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
@@ -81,26 +326,19 @@
       "approx_searches": "1000+",
       "published_at": "2026-11-30T16:20:00Z",
       "related_news_urls": [
-        "https://www.nine.com.au/tv-shows/getaway/2026-livinia-nixon-aitutaki-lagoon-20261128-p61hxe.html",
-        "https://www.nine.com.au/tv-shows/getaway/videos/aitutaki-cook-islands/cmwwg98cb000s0gs3fcvdoqaw",
-        "https://www.cntraveller.com/article/the-spellbinding-allure-of-polynesias-cook-islands"
+        "https://suaragarut.id/en/aitutaki-lagoon-polynesian-traditions",
+        "https://www.cntraveller.com/article/the-spellbinding-allure-of-polynesias-cook-islands",
+        "https://cwibc.co.id/en/aitutaki-lagoon-polynesian-traditions"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYzQQwcza7UYSnkcG6RV84RCq4vPPawsnCaUPFBcvgBDrpyUxqmKeST-NRO2U",
-      "image_credit": "Nine.com.au",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYgoZL1ZYNdKsXk6_oDy92C1I82Gsjze8HBr1k7kYS98UEL6cxIf6LOBjpMYY",
+      "image_credit": "SuaraGarut.ID",
       "news": [
         {
-          "url": "https://www.nine.com.au/tv-shows/getaway/2026-livinia-nixon-aitutaki-lagoon-20261128-p61hxe.html",
-          "title": "Getaway 2026: Livinia Nixon cruises the world’s most beautiful lagoon in Aitutaki",
-          "publisher": "Nine.com.au",
+          "url": "https://suaragarut.id/en/aitutaki-lagoon-polynesian-traditions",
+          "title": "Aitutaki Showcases Its Lagoon and Polynesian Island Traditions",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYzQQwcza7UYSnkcG6RV84RCq4vPPawsnCaUPFBcvgBDrpyUxqmKeST-NRO2U"
-        },
-        {
-          "url": "https://www.nine.com.au/tv-shows/getaway/videos/aitutaki-cook-islands/cmwwg98cb000s0gs3fcvdoqaw",
-          "title": "Aitutaki, Cook Islands",
-          "publisher": "Nine.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8SKrx_zRZDgVDjjm9q-nlEIzLfr4c_98NTD-W5Y8AGSpBfayGJ6WGJk2nki0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYgoZL1ZYNdKsXk6_oDy92C1I82Gsjze8HBr1k7kYS98UEL6cxIf6LOBjpMYY"
         },
         {
           "url": "https://www.cntraveller.com/article/the-spellbinding-allure-of-polynesias-cook-islands",
@@ -108,251 +346,13 @@
           "publisher": "CN Traveller",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_dwKQr1ODVdYak19bKkk7c9jGE3jg1ZlNvz8_o7VV1GbCYYIPvr3y5Rt2zY"
-        }
-      ]
-    },
-    {
-      "query": "apple music replay 2026",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T16:20:00Z",
-      "related_news_urls": [
-        "https://pitchfork.com/story/best-songs-2026/",
-        "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-        "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/30/aps-top-songs-of-2026-choosin-texas-spend-dat-bby-wow-and-more"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkTHttgiDvic_V8HMbgrS-kEfnV9L6Di_-OrVvEGL4Ub1gDT7dKImGkpZ47pE",
-      "image_credit": "Pitchfork",
-      "news": [
-        {
-          "url": "https://pitchfork.com/story/best-songs-2026/",
-          "title": "The 100 Best Songs of 2026",
-          "publisher": "Pitchfork",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkTHttgiDvic_V8HMbgrS-kEfnV9L6Di_-OrVvEGL4Ub1gDT7dKImGkpZ47pE"
         },
         {
-          "url": "https://www.apple.com/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
-          "title": "Apple Music Replay launches redesigned highlight reel and all-time view",
-          "publisher": "Apple",
+          "url": "https://cwibc.co.id/en/aitutaki-lagoon-polynesian-traditions",
+          "title": "Cook Islands Protect Aitutaki Lagoon and Polynesian Traditions",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf6QGJn52KyBSgC5trRXe8BvyIPfounnbQLO3pF5acpUD-9BK4kza-PERqlzw"
-        },
-        {
-          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/30/aps-top-songs-of-2026-choosin-texas-spend-dat-bby-wow-and-more",
-          "title": "AP’s top songs of 2026: ‘Choosin' Texas,' 'Spend Dat,' 'Bby Wow' and more",
-          "publisher": "Spectrum News NY1",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSbR9WESV7PHpgMCTXhlTQgN2nt9VNmi_ZdxrDl_SfcJAm2ImJ4lVJlTGSRWs"
-        }
-      ]
-    },
-    {
-      "query": "nicolas sarkozy",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T16:10:00Z",
-      "related_news_urls": [
-        "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-dans-l-affaire-du-financement-libyen-il-n-y-a-pas-de-delai-contraint-mais-la-cour-de-cassation-pourrait-se-prononcer-dans-un-delai-d-un-an_6816615_3224.html",
-        "https://www.lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130",
-        "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtF1VZ2cgS69UmNZYFcHbCGmXXZQpdzvrWwrnQG9RrITjOr7sGzWq7zhLJq6g",
-      "image_credit": "Le Monde.fr",
-      "news": [
-        {
-          "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-nicolas-sarkozy-condamne-en-appel-a-cinq-ans-d-emprisonnement-ferme-dans-l-affaire-du-financement-libyen-il-n-y-a-pas-de-delai-contraint-mais-la-cour-de-cassation-pourrait-se-prononcer-dans-un-delai-d-un-an_6816615_3224.html",
-          "title": "EN DIRECT, Nicolas Sarkozy condamné en appel à cinq ans d’emprisonnement ferme dans l’affaire du financement libyen : « Il n’y a pas de délai contraint mais la Cour de cassation po",
-          "publisher": "Le Monde.fr",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtF1VZ2cgS69UmNZYFcHbCGmXXZQpdzvrWwrnQG9RrITjOr7sGzWq7zhLJq6g"
-        },
-        {
-          "url": "https://www.lefigaro.fr/actualite-france/en-direct-proces-en-appel-du-financement-libyen-l-ex-president-nicolas-sarkozy-fixe-sur-son-sort-ce-lundi-20261130",
-          "title": "EN DIRECT - Procès en appel de Nicolas Sarkozy dans l’affaire du «financement libyen» : l’ex-président, condamné à cinq ans de prison, se pourvoit en cassation",
-          "publisher": "Le Figaro",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHDbftVSL31cOltDlzuwogYZyJSN5aonScBDeb6on1s-AJAnJAKN58w4BVKDY"
-        },
-        {
-          "url": "https://www.liberation.fr/societe/police-justice/en-direct-soupcons-de-financement-libyen-nicolas-sarkozy-saura-ce-lundi-sil-retourne-en-prison-20261130_KDHONKVQVVAGVBWACZAJCXP32U/",
-          "title": "EN DIRECT – Soupçons de financement libyen : Nicolas Sarkozy écope d’une peine de prison de 5 ans ferme sans incarcération immédiate",
-          "publisher": "Libération",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUVgR7XRBHBaUDWWVCONaqzsx5j1YF_jbV60fqYAQTIJlQRMljBPelm-29048"
-        }
-      ]
-    },
-    {
-      "query": "coach cyber monday",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T15:50:00Z",
-      "related_news_urls": [
-        "https://www.southernliving.com/coach-outlet-cyber-monday-deals-2026-12247603",
-        "https://people.com/what-to-buy-on-thanksgiving-black-friday-deals-2026-12187567",
-        "https://shopping.yahoo.com/deals/breaking-news/article/missed-it-coach-outlets-black-friday-sale-is-still-live-with-totes-and-wristlets-at-gift-worthy-prices-141834164.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJgjb0BC0yLh11Kxh0eyxEHfo7XnBUeqKyM5MmjG3YNz1LdZMRDvkR2zGSAF8",
-      "image_credit": "Southern Living",
-      "news": [
-        {
-          "url": "https://www.southernliving.com/coach-outlet-cyber-monday-deals-2026-12247603",
-          "title": "The Coach Bag You’ve Been Wanting Is Finally On Sale—Save Up To 59% In The Outlet For Cyber Monday",
-          "publisher": "Southern Living",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJgjb0BC0yLh11Kxh0eyxEHfo7XnBUeqKyM5MmjG3YNz1LdZMRDvkR2zGSAF8"
-        },
-        {
-          "url": "https://people.com/what-to-buy-on-thanksgiving-black-friday-deals-2026-12187567",
-          "title": "I Won’t Risk Waiting for Black Friday to Shop These 25 Deals on Coach Bags, Lululemon Jackets, and More — from $10",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT13DQCVrPNI37LEb3FEibDTeNDNmLusSZS7nLUdiHLhtuJ8C1cHnnavskyOTU"
-        },
-        {
-          "url": "https://shopping.yahoo.com/deals/breaking-news/article/missed-it-coach-outlets-black-friday-sale-is-still-live-with-totes-and-wristlets-at-gift-worthy-prices-141834164.html",
-          "title": "Missed it? Coach Outlet's Black Friday sale is still live with totes and wristlets at gift-worthy prices",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLdgpEx9-LOkE1UsdMkJxrFc6i2DZbOw5z5rFPHLDyjr1PHVpO6BqFxVsCguA"
-        }
-      ]
-    },
-    {
-      "query": "free coffee dunkin code",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-30T15:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/lifestyle/articles/dunkin-free-coffee-giveaway-code-135344944.html",
-        "https://parade.com/news/dunkin-donuts-giving-away-1-million-free-coffees-november-30-heres-how-claim-yours",
-        "https://www.northjersey.com/story/news/2026/11/30/dunkin-free-coffee-promo-code-today-2026/93015128007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLqn6psGnWxsQtinpEzAxIx-L5NbU5W9mCUrR7OuH8KS9rvvL7kXVUOxqIbsM",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/lifestyle/articles/dunkin-free-coffee-giveaway-code-135344944.html",
-          "title": "Is there a Dunkin' free coffee giveaway code coming on Monday, Nov. 30?",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLqn6psGnWxsQtinpEzAxIx-L5NbU5W9mCUrR7OuH8KS9rvvL7kXVUOxqIbsM"
-        },
-        {
-          "url": "https://parade.com/news/dunkin-donuts-giving-away-1-million-free-coffees-november-30-heres-how-claim-yours",
-          "title": "Dunkin’ Donuts Is Giving Away 1 Million Free Coffees on November 30—Here’s How to Claim Yours",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVKxkA5b0e30nbpw_ckm5Ofg7ikfj78ee4q1kTeoC7f0e_jolbrRmFF4Jj9zw"
-        },
-        {
-          "url": "https://www.northjersey.com/story/news/2026/11/30/dunkin-free-coffee-promo-code-today-2026/93015128007/",
-          "title": "Dunkin free coffee offer today: When will promo code drop?",
-          "publisher": "Bergen Record",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo8rZ8EiQZtIjyze3420fiAYG1VPtg0SG9fARmtS0HnoEL_wrr0CCb-1xkOA0"
-        }
-      ]
-    },
-    {
-      "query": "ageing",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T15:30:00Z",
-      "related_news_urls": [
-        "https://www.hurriyetdailynews.com/china-zoo-stops-diet-for-its-ageing-leopard-230007",
-        "https://www.globaltimes.cn/page/202611/1374894.shtml",
-        "https://nypost.com/2026/11/26/world-news/viral-body-positivity-leopard-pan-baobao-deemed-too-old-to-diet/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu0uqKQYBHvxNd4NOlpYi-1VMIVGnYV_soPzq1OrJpGSwmZm2DiJiyPhJOJeQ",
-      "image_credit": "Hürriyet Daily News",
-      "news": [
-        {
-          "url": "https://www.hurriyetdailynews.com/china-zoo-stops-diet-for-its-ageing-leopard-230007",
-          "title": "China zoo stops diet for its ageing leopard",
-          "publisher": "Hürriyet Daily News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu0uqKQYBHvxNd4NOlpYi-1VMIVGnYV_soPzq1OrJpGSwmZm2DiJiyPhJOJeQ"
-        },
-        {
-          "url": "https://www.globaltimes.cn/page/202611/1374894.shtml",
-          "title": "China's chubby 'Officer Clawhauser' goes viral, while zookeepers say no dieting for the aging big leopard",
-          "publisher": "Global Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb5MSBznKMW2aaQSf3KDUZegrXZ6-7jfqHeETzyxITofsyd2IlJCi3wu8Q3Ug"
-        },
-        {
-          "url": "https://nypost.com/2026/11/26/world-news/viral-body-positivity-leopard-pan-baobao-deemed-too-old-to-diet/",
-          "title": "Viral body-positivity lardy leopard ditches weight-loss program, deemed too old to diet",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqGY0OXG_0BmV1j7wNh1uWSWwXG8UiHWNyq3FkeQSnzff0J2fblQG3UxF7pmc"
-        }
-      ]
-    },
-    {
-      "query": "ann wilson",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T15:20:00Z",
-      "related_news_urls": [
-        "https://www.syracuse.com/entertainment/2026/11/rock-legend-cancels-remaining-2026-concerts-after-breaking-femur.html",
-        "https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909/",
-        "https://people.com/ann-wilson-cancels-2-concerts-after-breaking-femur-12288918"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSijK3VE20ShyT5w0g4ZDQexnCdxtYQG029DDGmBhJFS5fn4t9FbdwgLRdx8Cg",
-      "image_credit": "Syracuse.com",
-      "news": [
-        {
-          "url": "https://www.syracuse.com/entertainment/2026/11/rock-legend-cancels-remaining-2026-concerts-after-breaking-femur.html",
-          "title": "Rock legend cancels remaining 2026 concerts after breaking femur",
-          "publisher": "Syracuse.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSijK3VE20ShyT5w0g4ZDQexnCdxtYQG029DDGmBhJFS5fn4t9FbdwgLRdx8Cg"
-        },
-        {
-          "url": "https://www.rollingstone.com/music/music-news/ann-wilson-sydney-concert-cancellation-broken-leg-1235665909/",
-          "title": "Ann Wilson Cancels Sydney Concerts After Breaking Her Leg",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSW5EIpjEs4zgMOKbu-jsfANYmSVomuAEghVcT1z6E38fBuBCnREP8Mk-tOX4"
-        },
-        {
-          "url": "https://people.com/ann-wilson-cancels-2-concerts-after-breaking-femur-12288918",
-          "title": "Ann Wilson Cancels 2 Concerts After Suffering Freak Injury",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEGZHZQEkWv1iJcI3jZcd2DWJ6RW6EvLQ1sQDNRlVMHjngfvdlCocjR88rY20"
-        }
-      ]
-    },
-    {
-      "query": "the new york times",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T14:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
-        "https://www.benzinga.com/news/health-care/26/11/63689734/mark-cuban-warns-severe-consequences-rushed-health-care-overhaul-blames-big-insurers",
-        "https://www.tradingview.com/news/benzinga:530cb09df094b:0-mark-cuban-warns-healthcare-usage-could-explode-under-medicare-for-all-as-us-lacks-enough-doctors-nurses-plan-for-the-worst/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSRIHJUe0c3VZI5Ssc4xkXoS_k2Kcoq0xhzU5hlQDnhZZMXcjGYfTS__gOCyI",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
-          "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSRIHJUe0c3VZI5Ssc4xkXoS_k2Kcoq0xhzU5hlQDnhZZMXcjGYfTS__gOCyI"
-        },
-        {
-          "url": "https://www.benzinga.com/news/health-care/26/11/63689734/mark-cuban-warns-severe-consequences-rushed-health-care-overhaul-blames-big-insurers",
-          "title": "Mark Cuban Warns Against Overhauling US Health Care in 2-4 Years: 'Severe Consequences'",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHae826gSZ_70VvWjeW26gsg52pbWMX6HYSq8efVhXdYEqDYAISp904YEZ4yc"
-        },
-        {
-          "url": "https://www.tradingview.com/news/benzinga:530cb09df094b:0-mark-cuban-warns-healthcare-usage-could-explode-under-medicare-for-all-as-us-lacks-enough-doctors-nurses-plan-for-the-worst/",
-          "title": "Mark Cuban Warns Healthcare Usage Could ‘Explode’ Under Medicare for All as US Lacks Enough Doctors, Nurses: ‘Plan for the Worst’",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYgoZL1ZYNdKsXk6_oDy92C1I82Gsjze8HBr1k7kYS98UEL6cxIf6LOBjpMYY"
         }
       ]
     }
