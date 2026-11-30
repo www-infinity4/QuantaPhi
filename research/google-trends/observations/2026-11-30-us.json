@@ -3,34 +3,279 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T17:31:07.973904Z",
+  "checked_at": "2026-11-30T18:01:30.645758Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "star wars starfighter",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T17:10:00Z",
+      "query": "nick pivetta",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T17:40:00Z",
       "related_news_urls": [
-        "https://www.starwars.com/news/star-wars-starfighter-trailer",
-        "https://www.hollywoodreporter.com/movies/movie-news/starfighter-trailer-star-wars-1236761374/",
-        "https://collider.com/star-wars-starfighter-release-date-may-2027-details/"
+        "https://redbirdrants.com/bailey-ober-and-nick-pivetta-are-perfect-pitchers-for-busch-stadium-and-the-cardinals",
+        "https://sports.yahoo.com/mlb/articles/pivetta-makes-sense-giants-short-175955757.html",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-25/morosi-market-is-picking-up-for-nick-pivetta"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjwHIJc0On3UHlSkZEBbZMfXxOTrM5I8YOEW90r7KULrdFtLUh0EqiA5q-1Wc",
-      "image_credit": "StarWars.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcDGnSZR0hPh9XiXOuCNd5mwjqgFwcTPuP4q4rBsf64VbDY8enutdnHoyIlnA",
+      "image_credit": "Redbird Rants",
       "news": [
         {
-          "url": "https://www.starwars.com/news/star-wars-starfighter-trailer",
-          "title": "Star Wars: Starfighter Teaser Trailer and Poster Art",
-          "publisher": "StarWars.com",
+          "url": "https://redbirdrants.com/bailey-ober-and-nick-pivetta-are-perfect-pitchers-for-busch-stadium-and-the-cardinals",
+          "title": "Bailey Ober and Nick Pivetta are perfect pitchers for Busch Stadium and the Cardinals",
+          "publisher": "Redbird Rants",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjwHIJc0On3UHlSkZEBbZMfXxOTrM5I8YOEW90r7KULrdFtLUh0EqiA5q-1Wc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcDGnSZR0hPh9XiXOuCNd5mwjqgFwcTPuP4q4rBsf64VbDY8enutdnHoyIlnA"
         },
         {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/starfighter-trailer-star-wars-1236761374/",
-          "title": "‘Star Wars: Starfighter’ Trailer Shows Ryan Gosling in a Galaxy Far, Far Away",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://sports.yahoo.com/mlb/articles/pivetta-makes-sense-giants-short-175955757.html",
+          "title": "Pivetta Makes Sense for Giants as Short-Term Rotation Bet",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Opjs0yGudZpqnvBYGmSKG1X9Plcvjhhijzgdm3YtJqbWVikh9fn9TR6l0hM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnjcoWztNqVITCBsL-KjokW0vuPZmyV82w20HJy3urFEUKWQLHDRnX-_U8oNo"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-25/morosi-market-is-picking-up-for-nick-pivetta",
+          "title": "Morosi: Market is picking up for Nick Pivetta",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
+        }
+      ]
+    },
+    {
+      "query": "beşiktaş vs galatasaray",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T17:30:00Z",
+      "related_news_urls": [
+        "https://www.hurriyet.com.tr/sporarena/live-canli-mac-anlatimi-besiktas-galatasaray-derbisi-oncesi-son-dakika-gelismeleri-osimhen-oynayacak-mi-iste-besiktas-galatasaray-43395619",
+        "https://www.ntvspor.net/futbol/galeri-vincenzo-italiano-ndidi-ve-poku-hamlelelerini-acikladi-433936",
+        "https://www.aspor.com.tr/video/program/spor-gundemi/galatasaray-taraftarlari-besiktas-derbisi-icin-dolmabahceye-ulasti-super-ligde-derbi-zamani"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr8HuidB8nZLGB6L3viFb2qd7HIVlWjbSgVG8zqtAGyJJMqEti3R8ik7hT8eg",
+      "image_credit": "Hürriyet",
+      "news": [
+        {
+          "url": "https://www.hurriyet.com.tr/sporarena/live-canli-mac-anlatimi-besiktas-galatasaray-derbisi-oncesi-son-dakika-gelismeleri-osimhen-oynayacak-mi-iste-besiktas-galatasaray-43395619",
+          "title": "CANLI MAÇ ANLATIMI | Beşiktaş - Galatasaray derbisi öncesi son dakika gelişmeleri! Osimhen oynayacak mı? İşte Beşiktaş - Galatasaray derbisinin 11'leri",
+          "publisher": "Hürriyet",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr8HuidB8nZLGB6L3viFb2qd7HIVlWjbSgVG8zqtAGyJJMqEti3R8ik7hT8eg"
+        },
+        {
+          "url": "https://www.ntvspor.net/futbol/galeri-vincenzo-italiano-ndidi-ve-poku-hamlelelerini-acikladi-433936",
+          "title": "Vincenzo Italiano Ndidi ve Poku hamlelelerini açıkladı",
+          "publisher": "NTVSpor",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQztx87XHF0SCpnXJYq8XaZytMb1R9jUwo--YtQ-bqXa-YztX-kRYbQUZ00rFg"
+        },
+        {
+          "url": "https://www.aspor.com.tr/video/program/spor-gundemi/galatasaray-taraftarlari-besiktas-derbisi-icin-dolmabahceye-ulasti-super-ligde-derbi-zamani",
+          "title": "Galatasaray Taraftarları Beşiktaş Derbisi İçin Dolmabahçe’ye Ulaştı | Süper Lig’de Derbi Zamanı - A Spor",
+          "publisher": "A Spor",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSg7maPgJJyaHojQnhWlTU5_nRAnzz7ER8U5NaQfMjygZSo2KIys5ivh1M2mLU"
+        }
+      ]
+    },
+    {
+      "query": "drake lindsey",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T17:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/minnesota-qb-drake-lindsey-plans-172124127.html",
+        "https://www.startribune.com/minnesota-gophers-football-qb-drake-lindsey-transfer-portal-quarterbacks-2027-pj-fleck-recruiting/601925541",
+        "https://www.bestofarkansassports.com/arkansas-football-drake-lindsey-minnesota-razorback-legacy-made-up-his-mind/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmMbt_d7b_3uhtXaD_qX_ugrhzcJQWaR1RosYoz8ePg5wur0knegUz3Nnr62Y",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/minnesota-qb-drake-lindsey-plans-172124127.html",
+          "title": "Minnesota QB Drake Lindsey plans to enter NCAA transfer portal",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmMbt_d7b_3uhtXaD_qX_ugrhzcJQWaR1RosYoz8ePg5wur0knegUz3Nnr62Y"
+        },
+        {
+          "url": "https://www.startribune.com/minnesota-gophers-football-qb-drake-lindsey-transfer-portal-quarterbacks-2027-pj-fleck-recruiting/601925541",
+          "title": "With Drake Lindsey set to enter transfer portal, who could be Gophers’ next QB?",
+          "publisher": "Star Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS148d7cyiMNr1M6eWSJ_HEZkCJtLRPt2EayyzTnb9qqWmUaMe6gtHN9TTleeo"
+        },
+        {
+          "url": "https://www.bestofarkansassports.com/arkansas-football-drake-lindsey-minnesota-razorback-legacy-made-up-his-mind/",
+          "title": "Arkansas Insider Says Razorback Legacy (No) Recruit QB Has Made Up His Mind on Minnesota",
+          "publisher": "Best of Arkansas Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVWe7VrR0HSOIL410kVIzkpmxaZyjlZnhYL50eDopMnFX5CgvZdjkAPths8ik"
+        }
+      ]
+    },
+    {
+      "query": "memory",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T17:30:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/health/most-americans-mistake-two-major-dementia-warning-signs-normal-parts-aging",
+        "https://www.washingtonpost.com/health/2026/11/28/dementia-warning-signs-here-are-3-red-flags-you-should-look-out/",
+        "https://www.discovermagazine.com/difficulty-in-learning-new-information-could-be-an-early-sign-of-dementia-here-are-3-red-flags-50008"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxiuuihRgHgHS0PYA3xfKZXHwjKDUB_MUELzc0_EyNHPJdGziuqt5MkLm5fBE",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/health/most-americans-mistake-two-major-dementia-warning-signs-normal-parts-aging",
+          "title": "Most Americans mistake two major dementia warning signs for normal parts of aging",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxiuuihRgHgHS0PYA3xfKZXHwjKDUB_MUELzc0_EyNHPJdGziuqt5MkLm5fBE"
+        },
+        {
+          "url": "https://www.washingtonpost.com/health/2026/11/28/dementia-warning-signs-here-are-3-red-flags-you-should-look-out/",
+          "title": "3 memory changes experts warn you should never ignore as you’re aging",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtTMejynkWetjDcaKGb1hPgaXq26xcJi7QCJyXCPTJza4vsF07T305uDj_xbg"
+        },
+        {
+          "url": "https://www.discovermagazine.com/difficulty-in-learning-new-information-could-be-an-early-sign-of-dementia-here-are-3-red-flags-50008",
+          "title": "Difficulty in Learning New Information Could Be an Early Sign of Dementia — Here Are 3 Red Flags",
+          "publisher": "Discover Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9XlicWrrd_jRESr4sTRqDK43JOfg_FcnlGMbPL7C6wE83uAdwDS84Y0FovsE"
+        }
+      ]
+    },
+    {
+      "query": "sean brophy",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T17:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50640218/marcus-arroyo-arizona-state-offensive-coordinator",
+        "https://247sports.com/college/arizona-state/article/asu-football-marcus-arroyo-offensive-coordinator-oc-parting-ways-sun-devils-kenny-dillingham-293611480/",
+        "https://www.azfamily.com/2026/11/30/arizona-state-offensive-coordinator-marcus-arroyo-out-after-lopsided-loss-arizona/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk7YSCImlmrUkIFaI5d2rveNvuhji-hFNgTvn4_trfdWUj0o_hNmK2nbRNBs8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50640218/marcus-arroyo-arizona-state-offensive-coordinator",
+          "title": "Sources: Marcus Arroyo out as Arizona State offensive coordinator",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk7YSCImlmrUkIFaI5d2rveNvuhji-hFNgTvn4_trfdWUj0o_hNmK2nbRNBs8"
+        },
+        {
+          "url": "https://247sports.com/college/arizona-state/article/asu-football-marcus-arroyo-offensive-coordinator-oc-parting-ways-sun-devils-kenny-dillingham-293611480/",
+          "title": "ASU parts ways with OC Marcus Arroyo",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4p19GZ2K9sqkRNxMgicUReKIRbN-VyVBWUaL5K5gcqvD-H4A2pUelYOuv8mg"
+        },
+        {
+          "url": "https://www.azfamily.com/2026/11/30/arizona-state-offensive-coordinator-marcus-arroyo-out-after-lopsided-loss-arizona/",
+          "title": "Arizona State offensive coordinator Marcus Arroyo out after lopsided loss to Arizona",
+          "publisher": "AZ Family",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmLaeeUhVX4a4GqNJ5eNcHDmvSCeK9VMTw3GLQ2NVmcy_OQakdaBFY7CdzsAQ"
+        }
+      ]
+    },
+    {
+      "query": "gadi eisenkot",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T17:20:00Z",
+      "related_news_urls": [
+        "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-talks-with-likud-at-an-impasse-calls-on-bennett-to-rise-to-the-occasion/",
+        "https://www.thefp.com/p/benjamin-netanyahu-gadi-eisenkot-coalition",
+        "https://www.economist.com/the-world-in-brief/2026/11/29/8d7d9a76-0584-42ac-a7c3-dc10d5a3ffa3"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhnjIxJrHhPUR2Qnr1wQAnUb1Tm7AlQ6PUgyj6NJKGCFpBzP0gJy1CQ4D_sEI",
+      "image_credit": "The Times of Israel",
+      "news": [
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-talks-with-likud-at-an-impasse-calls-on-bennett-to-rise-to-the-occasion/",
+          "title": "Eisenkot says talks with Likud at ‘an impasse,’ calls on Bennett to ‘rise to the occasion’",
+          "publisher": "The Times of Israel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhnjIxJrHhPUR2Qnr1wQAnUb1Tm7AlQ6PUgyj6NJKGCFpBzP0gJy1CQ4D_sEI"
+        },
+        {
+          "url": "https://www.thefp.com/p/benjamin-netanyahu-gadi-eisenkot-coalition",
+          "title": "Is It Over for Bibi? Not So Fast.",
+          "publisher": "The Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv9hh6a7cjHZKrMELkoWT_FFzif6cL61aQG_qmZhd9GzBCmSZQBVXdw_cUnpk"
+        },
+        {
+          "url": "https://www.economist.com/the-world-in-brief/2026/11/29/8d7d9a76-0584-42ac-a7c3-dc10d5a3ffa3",
+          "title": "World in Brief: Netanyahu’s proposal to Eisenkot; Pakistan sends troops to Saudi Arabia",
+          "publisher": "The Economist",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ36d0UjamTUtXgY9-F2ditVwT08epoMBnmmYX9Egs8-hj4d75CulvQJfB_djA"
+        }
+      ]
+    },
+    {
+      "query": "malik washington",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T17:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/malik-washington-jets-game-171639058.html",
+        "https://sports.yahoo.com/general/videos/malik-washington-fantasy-injury-week-165516793.html",
+        "https://www.miamiherald.com/sports/nfl/miami-dolphins/article317946103.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxkEJDmWthdzJsjyC8b-4m7L-tzwAVkYgoigvxB0NxnXW_GxEhvTQfdttxdm0",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/malik-washington-jets-game-171639058.html",
+          "title": "Malik Washington out for year after Jets game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxkEJDmWthdzJsjyC8b-4m7L-tzwAVkYgoigvxB0NxnXW_GxEhvTQfdttxdm0"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/malik-washington-fantasy-injury-week-165516793.html",
+          "title": "Malik Washington Fantasy Injury Update Week 13",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkXi_oYk5rrdOF-aN-TyY8S_c_AlN4FBUTFyvAXVmTl7fjJwhmSHsbY9q1YMQ"
+        },
+        {
+          "url": "https://www.miamiherald.com/sports/nfl/miami-dolphins/article317946103.html",
+          "title": "Dolphins’ Washington out for the season with a torn ACL.",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8nctwddD_3EFvMmKjUJgp7SVxkH8j3SuXjrgmGzUtYaKEueAur5jg0ivvJOw"
+        }
+      ]
+    },
+    {
+      "query": "star wars starfighter",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T17:10:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/news/star-wars-starfighter-trailer-ryan-gosling-2-1236855139/",
+        "https://www.yahoo.com/entertainment/movies/trailers/articles/ryan-gosling-space-sold-already-171646437.html",
+        "https://collider.com/star-wars-starfighter-release-date-may-2027-details/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRheSUG-wVN_dUTGcfYcgk5Nakw6DIIqe63dbB1X8apiV84g9fIaiJ5ZahaBw8",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/news/star-wars-starfighter-trailer-ryan-gosling-2-1236855139/",
+          "title": "‘Star Wars: Starfighter’ Trailer: Ryan Gosling Is a Hotshot Pilot Racing Around the Galaxy",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRheSUG-wVN_dUTGcfYcgk5Nakw6DIIqe63dbB1X8apiV84g9fIaiJ5ZahaBw8"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/ryan-gosling-space-sold-already-171646437.html",
+          "title": "Ryan Gosling in space? I was sold already, but Star Wars: Starfighter is looking legit in its first trailer",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGkUxMzBOezKncLSmVbMEFGnksIuurN5wcrfOBQSgB4VQj94x2jWfi0AK9xdo"
         },
         {
           "url": "https://collider.com/star-wars-starfighter-release-date-may-2027-details/",
@@ -43,7 +288,7 @@
     },
     {
       "query": "senators vs predators",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T17:10:00Z",
       "related_news_urls": [
         "https://www.nhl.com/news/nhl-on-tap-news-and-notes-november-30-2026",
@@ -82,8 +327,8 @@
       "published_at": "2026-11-30T17:00:00Z",
       "related_news_urls": [
         "https://www.sfchronicle.com/bayarea/article/pge-outage-sf-22555596.php",
-        "https://www.sfgate.com/news/bayarea/article/sf-large-power-outage-in-balboa-park-area-causes-22555652.php",
-        "https://www.nbcbayarea.com/news/local/bart-delays-san-francisco-power-outage-pge-customers/4183186/"
+        "https://www.suaralandak.co.id/en/power-outages-perth-san-francisco",
+        "https://www.sfgate.com/news/bayarea/article/sf-large-power-outage-in-balboa-park-area-causes-22555652.php"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs5blZABjHuMV98-rbQgX545e0oBVkRa60MRaI4qqj9x7aLqbveYQGXp-C1vw",
       "image_credit": "San Francisco Chronicle",
@@ -96,263 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs5blZABjHuMV98-rbQgX545e0oBVkRa60MRaI4qqj9x7aLqbveYQGXp-C1vw"
         },
         {
+          "url": "https://www.suaralandak.co.id/en/power-outages-perth-san-francisco",
+          "title": "Power Outages Hit Perth and San Francisco, Disrupting Thousands",
+          "publisher": "www.suaralandak.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCqc6SjsGTTnGJnuPJA2mjXpGoOQjDxz_Rj_Wg6aCUmkjbaksr-M0bpsVHEZk"
+        },
+        {
           "url": "https://www.sfgate.com/news/bayarea/article/sf-large-power-outage-in-balboa-park-area-causes-22555652.php",
           "title": "SF: Large Power Outage In Balboa Park Area Causes Major Bart Disruptions",
           "publisher": "SFGATE",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnsB4zxUbWNCHug2lNJHeGPteKAhlSqed2R1i-G-cc4E5XgLmgocmqqamYaXs"
-        },
-        {
-          "url": "https://www.nbcbayarea.com/news/local/bart-delays-san-francisco-power-outage-pge-customers/4183186/",
-          "title": "BART recovering from major San Francisco delays after power outage affects over 8,000 PG&E customers",
-          "publisher": "NBC Bay Area",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRgqGsuJ-K6Od_LqOp70jhJzJ-EJsh9mtUlK4-hx0nK1CoB8jSSKZiGHQbDY4"
-        }
-      ]
-    },
-    {
-      "query": "delta pilots fatigue",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T16:50:00Z",
-      "related_news_urls": [
-        "https://airlive.net/news/2026/11/29/three-delta-pilots-on-separate-flights-declared-themselves-unfit-to-fly-due-to-fatigue-in-the-same-afternoon/",
-        "https://finchannel.com/delta-pilot-fatigue-reports-conflict-with-albany-departure-record/143449/travel-biz/2026/11/",
-        "https://www.nacionale.com/en/articles/delta-pilots-fatigue-flight-delays-three-first-officers-november-23"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdhkELnFarzmnmG62T-wApRd_6yMkqKPhk2mS0t-eKtJZb50EXOFiDIZ3CNYQ",
-      "image_credit": "airlive",
-      "news": [
-        {
-          "url": "https://airlive.net/news/2026/11/29/three-delta-pilots-on-separate-flights-declared-themselves-unfit-to-fly-due-to-fatigue-in-the-same-afternoon/",
-          "title": "Three Delta pilots on separate flights declared themselves unfit to fly due to fatigue in the same afternoon",
-          "publisher": "airlive",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdhkELnFarzmnmG62T-wApRd_6yMkqKPhk2mS0t-eKtJZb50EXOFiDIZ3CNYQ"
-        },
-        {
-          "url": "https://finchannel.com/delta-pilot-fatigue-reports-conflict-with-albany-departure-record/143449/travel-biz/2026/11/",
-          "title": "Delta pilot fatigue reports conflict with Albany departure record",
-          "publisher": "finchannel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ6VUPa6wVIL1_NGbLqy-AsgI2LR4YuTYtZ4Y4Ue-N0SB9dtoVmuN-AXOWv0A"
-        },
-        {
-          "url": "https://www.nacionale.com/en/articles/delta-pilots-fatigue-flight-delays-three-first-officers-november-23",
-          "title": "Are Delta pilot fatigue calls delaying flights? Three first officers stood down, but the flights still went",
-          "publisher": "Nacionale",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqQnMwh4c-YVj4mf9vuzhb0qHM6xlQqbceuSOVeFvFY4Cv1xVE44c68BrQ3ds"
-        }
-      ]
-    },
-    {
-      "query": "lecce vs atalanta",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T16:50:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm2l5e8qwzllt",
-        "https://sports.yahoo.com/soccer/articles/serie-liveblog-lecce-vs-atalanta-163500300.html",
-        "https://onefootball.com/en/news/lecce-atalanta-confirmed-xis-rowe-benched-t-gabriel-in-the-stands-43871473"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cm2l5e8qwzllt",
-          "title": "Lecce vs Atalanta: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/serie-liveblog-lecce-vs-atalanta-163500300.html",
-          "title": "Serie A Liveblog: Lecce vs. Atalanta and Cagliari vs. Milan",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXVR9uhnF8kNk19Cb_y02knJolHPxHoGIv8i2YSJ0_O65HyekZW5EKsjROjo0"
-        },
-        {
-          "url": "https://onefootball.com/en/news/lecce-atalanta-confirmed-xis-rowe-benched-t-gabriel-in-the-stands-43871473",
-          "title": "✅ Lecce-Atalanta confirmed XIs: Rowe benched! T Gabriel in the stands ❌",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZIpQ4MUkFDmmfwc_53MP3KiOXBYYMzQaeGnchVMpuUkZTRUVIMN2Qv3T7W8Y"
-        }
-      ]
-    },
-    {
-      "query": "lecce - atalanta",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T16:50:00Z",
-      "related_news_urls": [
-        "https://www.gazzetta.it/Calcio/Serie-A/Lecce/30-11-2026/lecce-atalanta-live-risultato-e-gol-in-diretta-serie-a.shtml",
-        "https://uslecce.it/i-giallorossi-convocati-per-lecce-atalanta/",
-        "https://www.lecceoggi.com/xiiia-giornata-girone-dandata-lecce-vs-atalanta-le-probabili-formazioni-in-campo/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoD4o3w_IUKwciSowHxIN3ekCuKUDIqNyiVPt8qv-0UFKGCH7VH6c7InadCnk",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lecce/30-11-2026/lecce-atalanta-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "title": "LIVE Alle 18.30 Lecce-Atalanta, le ufficiali: Sarri si affida a Krstovic, Di Francesco con Fatah",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoD4o3w_IUKwciSowHxIN3ekCuKUDIqNyiVPt8qv-0UFKGCH7VH6c7InadCnk"
-        },
-        {
-          "url": "https://uslecce.it/i-giallorossi-convocati-per-lecce-atalanta/",
-          "title": "I giallorossi convocati per Lecce – Atalanta",
-          "publisher": "US Lecce | Sito Ufficiale",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFWp9kIMF2MLOJfANFKglExr8qFp3YP2O67qJHXowxErLHSFNVLrKhvEtE_sI"
-        },
-        {
-          "url": "https://www.lecceoggi.com/xiiia-giornata-girone-dandata-lecce-vs-atalanta-le-probabili-formazioni-in-campo/",
-          "title": "XIIIª Giornata girone d’andata: LECCE vs ATALANTA – Le Probabili Formazioni in Campo",
-          "publisher": "LecceOggi",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9oARPvCeXvcnXrDBpTzYFH9PvfG8gAs-rCHSnkxUi37_J-4RxqPSpgOrT57M"
-        }
-      ]
-    },
-    {
-      "query": "miikka muurinen",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T16:50:00Z",
-      "related_news_urls": [
-        "https://www.is.fi/koripallo/art-2000012446266.html",
-        "https://www.klangi.fi/uutiset/miikka-muurinen-vertailu-nba-kohu-ncaa/",
-        "https://www.suomikoris.com/2026/11/22/arkansas-kannattajat-kayvat-kuumana-miikka-muuriselle-puolustaminen-ei-maistunut/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX4wzdSthHElM2GRxa4m5j4lDp4ySb69IkPYVHtll7yQvpzOxQP6agGLiqDXU",
-      "image_credit": "Ilta-Sanomat",
-      "news": [
-        {
-          "url": "https://www.is.fi/koripallo/art-2000012446266.html",
-          "title": "Väitteet Miikka Muurisen käytöksestä kuohuttavat – Susijengin ikonilta suorat sanat: ”Kyllä sitäkin on koetettu”",
-          "publisher": "Ilta-Sanomat",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX4wzdSthHElM2GRxa4m5j4lDp4ySb69IkPYVHtll7yQvpzOxQP6agGLiqDXU"
-        },
-        {
-          "url": "https://www.klangi.fi/uutiset/miikka-muurinen-vertailu-nba-kohu-ncaa/",
-          "title": "Miikka Muurinen kerää vertailuja NBA:n supertähtiin – viime viikon kohu selittää miksi",
-          "publisher": "Klangi",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5A-eiKp2Leb1W5A0Bq6MENPmC2_Ck4letnM9XkjYP1OthPiJ5pEytYIoDIB8"
-        },
-        {
-          "url": "https://www.suomikoris.com/2026/11/22/arkansas-kannattajat-kayvat-kuumana-miikka-muuriselle-puolustaminen-ei-maistunut/",
-          "title": "Arkansas-kannattajat käyvät kuumana Miikka Muuriselle – puolustaminen ei maistunut",
-          "publisher": "SuomiKoris",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6OmeXgMYf1YqIB5oqpstlozMbGeqKUooCvPniGsaysr3ic2jjFyFdB_rYIr8"
-        }
-      ]
-    },
-    {
-      "query": "cancer",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T16:30:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html",
-        "https://finance.yahoo.com/healthcare/articles/summit-reveals-squamous-nsclc-data-153909662.html",
-        "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC249TYTcyHmttbPqi40uYPcWeGPPTlzwK09YUTdwS91k1Xp1_36jP9VNI-aA",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/11/30/summits-lung-cancer-drug-cuts-risk-of-disease-progression.html",
-          "title": "Summit shares soar more than 70% after lung cancer drug cuts risk of disease progression in late-stage trial",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC249TYTcyHmttbPqi40uYPcWeGPPTlzwK09YUTdwS91k1Xp1_36jP9VNI-aA"
-        },
-        {
-          "url": "https://finance.yahoo.com/healthcare/articles/summit-reveals-squamous-nsclc-data-153909662.html",
-          "title": "Summit reveals squamous NSCLC data for ivonescimab",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvz0e5Dflllh7cPXyF5oqiMMGOC4aEILNRnWLK1eAOwVTHqcdzJ1PqZYRHCcU"
-        },
-        {
-          "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
-          "title": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-          "publisher": "STAT",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReJZ9kJAvCU5DWmKqxpb-gnD3EDeuGhRB5l6GvbHg8ypVwaPSh0kz40RRnlGY"
-        }
-      ]
-    },
-    {
-      "query": "trabzonspor",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T16:30:00Z",
-      "related_news_urls": [
-        "https://www.sozcu.com.tr/canli-veya-goztepe-trabzonspor-maci-canli-anlatimi-super-lig-13-hafta-p385627",
-        "https://www.ntvspor.net/futbol/galeri-thomas-reis-goztepe-maci-icin-iddiali-bircok-planimiz-var-433927",
-        "https://www.haber61.net/trabzonspor/trabzonspor-da-sofya-sonrasi-cifte-donus-iki-yildiz-yeniden-formasina-kavustu/651049"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs-1p70sHwGGA34t7Uf5KSe9tl9evbraSJx5Q3KVFdsXeCI_9VLF1nUbcNr2o",
-      "image_credit": "Sözcü Gazetesi",
-      "news": [
-        {
-          "url": "https://www.sozcu.com.tr/canli-veya-goztepe-trabzonspor-maci-canli-anlatimi-super-lig-13-hafta-p385627",
-          "title": "Canlı | Göztepe-Trabzonspor maçı canlı anlatımı (Süper Lig 13. hafta)",
-          "publisher": "Sözcü Gazetesi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRs-1p70sHwGGA34t7Uf5KSe9tl9evbraSJx5Q3KVFdsXeCI_9VLF1nUbcNr2o"
-        },
-        {
-          "url": "https://www.ntvspor.net/futbol/galeri-thomas-reis-goztepe-maci-icin-iddiali-bircok-planimiz-var-433927",
-          "title": "Thomas Reis, Göztepe maçı için iddialı: \"Birçok planımız var\"",
-          "publisher": "NTVSpor",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTllz1gNqRANyqPVqmL8eLVN28zrP0Hj_awpc_g_Wi5n3gmvngqUxLAcknhKPs"
-        },
-        {
-          "url": "https://www.haber61.net/trabzonspor/trabzonspor-da-sofya-sonrasi-cifte-donus-iki-yildiz-yeniden-formasina-kavustu/651049",
-          "title": "Trabzonspor'da Sofya sonrası çifte dönüş! İki yıldız yeniden formasına kavuştu",
-          "publisher": "Haber61",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSWtiwXLenoaNpwLh-Ed2XiYgtxNkH1DxZsgU8sYTtsVIy0KAeSHn9bBu8IdI"
-        }
-      ]
-    },
-    {
-      "query": "cook islands",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T16:20:00Z",
-      "related_news_urls": [
-        "https://suaragarut.id/en/aitutaki-lagoon-polynesian-traditions",
-        "https://www.cntraveller.com/article/the-spellbinding-allure-of-polynesias-cook-islands",
-        "https://cwibc.co.id/en/aitutaki-lagoon-polynesian-traditions"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYgoZL1ZYNdKsXk6_oDy92C1I82Gsjze8HBr1k7kYS98UEL6cxIf6LOBjpMYY",
-      "image_credit": "SuaraGarut.ID",
-      "news": [
-        {
-          "url": "https://suaragarut.id/en/aitutaki-lagoon-polynesian-traditions",
-          "title": "Aitutaki Showcases Its Lagoon and Polynesian Island Traditions",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYgoZL1ZYNdKsXk6_oDy92C1I82Gsjze8HBr1k7kYS98UEL6cxIf6LOBjpMYY"
-        },
-        {
-          "url": "https://www.cntraveller.com/article/the-spellbinding-allure-of-polynesias-cook-islands",
-          "title": "The spellbinding allure of Polynesia's Cook Islands",
-          "publisher": "CN Traveller",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU_dwKQr1ODVdYak19bKkk7c9jGE3jg1ZlNvz8_o7VV1GbCYYIPvr3y5Rt2zY"
-        },
-        {
-          "url": "https://cwibc.co.id/en/aitutaki-lagoon-polynesian-traditions",
-          "title": "Cook Islands Protect Aitutaki Lagoon and Polynesian Traditions",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYgoZL1ZYNdKsXk6_oDy92C1I82Gsjze8HBr1k7kYS98UEL6cxIf6LOBjpMYY"
         }
       ]
     }
