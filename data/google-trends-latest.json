@@ -3,12 +3,206 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T15:01:30.595441Z",
+  "checked_at": "2026-11-30T15:31:16.088145Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "pltr",
+      "query": "russian ukraine war",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T14:50:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/opinions/2026/11/30/nato-should-down-russian-missiles-over-ukraine-heading-poland/",
+        "https://www.pravda.com.ua/eng/news/2026/11/29/8065245/",
+        "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe3qqSMDC_Aqv4dw7Eiok4mCip8q4v0qCekIzNmfIeVqWYy5HfyzWERsxpOM4",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/opinions/2026/11/30/nato-should-down-russian-missiles-over-ukraine-heading-poland/",
+          "title": "Opinion | Russian missiles hit Poland. NATO should shoot down the next ones.",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe3qqSMDC_Aqv4dw7Eiok4mCip8q4v0qCekIzNmfIeVqWYy5HfyzWERsxpOM4"
+        },
+        {
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065245/",
+          "title": "Polish national security chief calls for end to restrictions on shooting down Russian missiles",
+          "publisher": "Українська правда",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMlwUhxnz1igZ8CTaT325d1TPFt19NYyb9KuX3PvwM-Si013iVXH8Gg4RaBy0"
+        },
+        {
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html",
+          "title": "Ukraine-Russia war latest: Polish airport suspends flights as jets scrambled in response to attacks near border",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsAyDr0LK27RaXf8fuRw41KPxMA2TT3WPBWUAUsOdlJ0eXKH8oMJl0gBtE1-o"
+        }
+      ]
+    },
+    {
+      "query": "the new york times",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T14:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+        "https://www.benzinga.com/news/health-care/26/11/63689734/mark-cuban-warns-severe-consequences-rushed-health-care-overhaul-blames-big-insurers",
+        "https://www.tradingview.com/news/benzinga:530cb09df094b:0-mark-cuban-warns-healthcare-usage-could-explode-under-medicare-for-all-as-us-lacks-enough-doctors-nurses-plan-for-the-worst/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSRIHJUe0c3VZI5Ssc4xkXoS_k2Kcoq0xhzU5hlQDnhZZMXcjGYfTS__gOCyI",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+          "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSRIHJUe0c3VZI5Ssc4xkXoS_k2Kcoq0xhzU5hlQDnhZZMXcjGYfTS__gOCyI"
+        },
+        {
+          "url": "https://www.benzinga.com/news/health-care/26/11/63689734/mark-cuban-warns-severe-consequences-rushed-health-care-overhaul-blames-big-insurers",
+          "title": "Mark Cuban Warns Against Overhauling US Health Care in 2-4 Years: 'Severe Consequences'",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHae826gSZ_70VvWjeW26gsg52pbWMX6HYSq8efVhXdYEqDYAISp904YEZ4yc"
+        },
+        {
+          "url": "https://www.tradingview.com/news/benzinga:530cb09df094b:0-mark-cuban-warns-healthcare-usage-could-explode-under-medicare-for-all-as-us-lacks-enough-doctors-nurses-plan-for-the-worst/",
+          "title": "Mark Cuban Warns Healthcare Usage Could ‘Explode’ Under Medicare for All as US Lacks Enough Doctors, Nurses: ‘Plan for the Worst’",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        }
+      ]
+    },
+    {
+      "query": "asts stock",
       "approx_searches": "200+",
+      "published_at": "2026-11-30T14:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stages-impressive-060124396.html",
+        "https://www.foreignpolicyjournal.com/2026/11/29/asts-nasdaq-asts-insider-just-bought-1m-of-shares-at-a-52-week-low-as-berenberg-slashes-its-price-target/",
+        "https://247wallst.com/investing/2026/11/25/ast-spacemobile-surges-9-erasing-early-losses-as-space-stocks-diverge-spacex-eases-rocket-lab-holds-steady/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-NXqG_9IqmbuApUyYnCpqJPFCRp-GkxgC3_Cwt_jxU-s5KijljR43wqGE6p4",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-stages-impressive-060124396.html",
+          "title": "AST SpaceMobile (ASTS) Stages Impressive Comeback From Record Low",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-NXqG_9IqmbuApUyYnCpqJPFCRp-GkxgC3_Cwt_jxU-s5KijljR43wqGE6p4"
+        },
+        {
+          "url": "https://www.foreignpolicyjournal.com/2026/11/29/asts-nasdaq-asts-insider-just-bought-1m-of-shares-at-a-52-week-low-as-berenberg-slashes-its-price-target/",
+          "title": "ASTS (NASDAQ: ASTS) Insider Just Bought $1M Of Shares At A 52-Week Low As Berenberg Slashes Its Price Target",
+          "publisher": "Foreign Policy Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRwPad4GkN-tf_G6mi0hJ_3SdwXcty9i3W9kHmWoE-rcAs0V4uN7adJHnLtWc"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/11/25/ast-spacemobile-surges-9-erasing-early-losses-as-space-stocks-diverge-spacex-eases-rocket-lab-holds-steady/",
+          "title": "AST SpaceMobile Surges 9%, Erasing Early Losses as Space Stocks Diverge; SpaceX Eases, Rocket Lab Holds Steady",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdtDtEBFCqXHHWKZn6eacqnDNMG4So4XkmxtbotR8Niwts2CnGMZlAE5inF4U"
+        }
+      ]
+    },
+    {
+      "query": "mstr",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T14:50:00Z",
+      "related_news_urls": [
+        "https://www.benzinga.com/crypto/cryptocurrency/26/11/63692550/michael-saylor-shares-cryptic-post-as-strategy-faces-msci-index-removal-with-risk-of-billions-in-potential-stock-outflows",
+        "https://www.theblock.co/news/markets/2026-11-26-jpmorgan-bitcoin-capitulation-strategy-low-nav-multiple-447007",
+        "https://thedefiant.io/converge/tradfi-and-fintech/msci-to-drop-strategy-from-key-indexes-at-monday-s-close"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZa4Ykgobex03uTMohNNwIF9cTBloaXBHoiQtJj4jtt1DI54wKoYMlTwezsdE",
+      "image_credit": "Benzinga",
+      "news": [
+        {
+          "url": "https://www.benzinga.com/crypto/cryptocurrency/26/11/63692550/michael-saylor-shares-cryptic-post-as-strategy-faces-msci-index-removal-with-risk-of-billions-in-potential-stock-outflows",
+          "title": "Michael Saylor Shares Cryptic Post as Strategy Faces MSCI Index Removal, With Risk of Billions in Potenti",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZa4Ykgobex03uTMohNNwIF9cTBloaXBHoiQtJj4jtt1DI54wKoYMlTwezsdE"
+        },
+        {
+          "url": "https://www.theblock.co/news/markets/2026-11-26-jpmorgan-bitcoin-capitulation-strategy-low-nav-multiple-447007",
+          "title": "JPMorgan says bitcoin 'capitulation' signaled by Strategy's record-low NAV multiple",
+          "publisher": "The Block",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNwLi78NiNRzyGavL6wAjQjfIF8Toty94Pq8onTi1GA6Z_B68h-xFjsN6-YUU"
+        },
+        {
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/msci-to-drop-strategy-from-key-indexes-at-monday-s-close",
+          "title": "MSCI to Drop Strategy From Key Indexes at Monday’s Close",
+          "publisher": "The Defiant",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_TmjHaEew4eIq8smG8ql2okZ_MDS7mDWIUlhoJZDlpfe7eTPfs5wuOaYAHyU"
+        }
+      ]
+    },
+    {
+      "query": "connor onion",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T14:40:00Z",
+      "related_news_urls": [
+        "https://chicago.suntimes.com/white-sox/2026/11/30/chicago-white-sox-connor-onion-tv-voice-john-schriffen",
+        "https://www.soxon35th.com/white-sox-name-connor-onion-new-play-by-play-announcer/",
+        "https://barrettmedia.com/2026/11/30/connor-onion-television-chicago-white-sox/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTirMshOPbi5q90XyLUj3TklKfK-QKFXZJdMs5NRENWpRtVYegmvVK9m6UYFIU",
+      "image_credit": "Chicago Sun-Times",
+      "news": [
+        {
+          "url": "https://chicago.suntimes.com/white-sox/2026/11/30/chicago-white-sox-connor-onion-tv-voice-john-schriffen",
+          "title": "White Sox hire La Grange native Connor Onion as their TV voice",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTirMshOPbi5q90XyLUj3TklKfK-QKFXZJdMs5NRENWpRtVYegmvVK9m6UYFIU"
+        },
+        {
+          "url": "https://www.soxon35th.com/white-sox-name-connor-onion-new-play-by-play-announcer/",
+          "title": "White Sox name Connor Onion new play-by-play announcer",
+          "publisher": "Sox On 35th",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTROK37KO7QVSfUX1JGxG6TOVmhlnXyvMuUfnIb5RsQF1axKT5wBeltxgmHxi8"
+        },
+        {
+          "url": "https://barrettmedia.com/2026/11/30/connor-onion-television-chicago-white-sox/",
+          "title": "Connor Onion Named New Television Play By Play Voice Of Chicago White Sox",
+          "publisher": "Barrett Media",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRotAnP1pghGJkxlRJhtN9WqPXfA7sn7_YCqJ2bEDu0vdLD7IH7u0zfDPUS_00"
+        }
+      ]
+    },
+    {
+      "query": "fortnite infinite",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T14:40:00Z",
+      "related_news_urls": [
+        "https://www.vice.com/en/article/fortnite-infinite-season-1-new-map/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyo3-RDnXA05dv54uAHnkUJSBFmJGGX4dVNmrEscqU2tUTwYFJ9Ry460K7wIo",
+      "image_credit": "VICE",
+      "news": [
+        {
+          "url": "https://www.vice.com/en/article/fortnite-infinite-season-1-new-map/",
+          "title": "Fortnite Infinite Season 1 Revealed – First Look at the New Map and Skins",
+          "publisher": "VICE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyo3-RDnXA05dv54uAHnkUJSBFmJGGX4dVNmrEscqU2tUTwYFJ9Ry460K7wIo"
+        }
+      ]
+    },
+    {
+      "query": "pltr",
+      "approx_searches": "500+",
       "published_at": "2026-11-30T14:40:00Z",
       "related_news_urls": [
         "https://www.fool.com/investing/2026/11/29/palantirs-sales-multiple-has-nearly-halved-this-year-revenue-not-the-stock-did-the-work/",
@@ -38,6 +232,76 @@
           "publisher": "www.tokenpost.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6mIYdfkfevWOMWUrkLe3U_zRjIBR7IbsqYjZZ9e8RfbYLrl3ZLop8MPpIJ0M"
+        }
+      ]
+    },
+    {
+      "query": "ildemaro vargas",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T14:40:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/ildemaro-vargas-deal-with-marlins",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/report-teams-hesitant-to-trade-for-expiring-players",
+        "https://www.mlbtraderumors.com/2026/11/marlins-sign-ildemaro-vargas.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzCAKl6h6L-Bwnbc-EmUVYs8BrHL7rSgGOAXA7vMsbv4Ynp8jxpE7gRVaMrgU",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/ildemaro-vargas-deal-with-marlins",
+          "title": "Marlins agree to 1-year deal with Ildemaro Vargas (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzCAKl6h6L-Bwnbc-EmUVYs8BrHL7rSgGOAXA7vMsbv4Ynp8jxpE7gRVaMrgU"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/report-teams-hesitant-to-trade-for-expiring-players",
+          "title": "Report: Teams hesitant to trade for expiring players",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYh6bPZ-hqDbApeYcUMrkRRg2xa4XwLunEvaqgfN230aX7Ep8Jt2Bz-lIOifQ"
+        },
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/marlins-sign-ildemaro-vargas.html",
+          "title": "Marlins To Sign Ildemaro Vargas",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGYwO6EIEHrz5UfxzbHa4KL2IDDm48raJpreGi_yumU4u3mo_a25HeRecmFUs"
+        }
+      ]
+    },
+    {
+      "query": "flash flooding",
+      "approx_searches": "200000+",
+      "published_at": "2026-11-30T14:30:00Z",
+      "related_news_urls": [
+        "https://www.latimes.com/california/story/2026-11-29/big-storm-to-hit-southern-california-monday-night-into-tuesday-what-you-need-to-know",
+        "https://www.bloomberg.com/news/articles/2026-11-30/los-angeles-faces-life-threatening-floods-in-6-inch-deluge",
+        "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0a1urOoEP14rRrMzJf1gqHzFG3C2f0LagbGPD7k-WZmB7bzlOXUNC-bNFY1Q",
+      "image_credit": "Los Angeles Times",
+      "news": [
+        {
+          "url": "https://www.latimes.com/california/story/2026-11-29/big-storm-to-hit-southern-california-monday-night-into-tuesday-what-you-need-to-know",
+          "title": "Bass encourages L.A. residents to work from home Tuesday amid potentially 'life threatening' storm",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0a1urOoEP14rRrMzJf1gqHzFG3C2f0LagbGPD7k-WZmB7bzlOXUNC-bNFY1Q"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-11-30/los-angeles-faces-life-threatening-floods-in-6-inch-deluge",
+          "title": "Los Angeles Faces ‘Life-Threatening’ Floods in 6-Inch Deluge",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX368K5P02dk0jXMex0dPNBZTYbE4-_NedOCKkrPHHEuA_AOtSJIZcm-K7S3A"
+        },
+        {
+          "url": "https://www.foxweather.com/weather-news/super-el-nino-cross-country-storm-southern-california-flash-flooding-december",
+          "title": "Rare Level 4 flash flood risk issued for Los Angeles as Super El Niño-fueled storm threatens 30+ million",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6JFY23NEIuAkmm3umVFvNepHoI5V-ahrgwQqfQldkhQr55ZkSaeO_4Dd4sH8"
         }
       ]
     },
@@ -73,286 +337,6 @@
           "publisher": "Bergen Record",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo8rZ8EiQZtIjyze3420fiAYG1VPtg0SG9fARmtS0HnoEL_wrr0CCb-1xkOA0"
-        }
-      ]
-    },
-    {
-      "query": "michelle yeoh",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T14:20:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/26/michelle-yeoh-hunter-schafer-blade-runner-2099/92846494007/",
-        "https://ca.news.yahoo.com/why-blade-runner-2099-needed-this-oscar-winner-theres-no-one-but-michelle-yeoh-044021670.html",
-        "https://www.reutersconnect.com/item/ridley-scotts-franchise-adds-female-led-blade-runner-2099-tv-series/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwQTk4NTQxOTExMjAyNlJQMQ"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb07TpKp7we3Q5_PwEwTrP_ZqZkT7DmX6nM7-_uzCPuECcX4kkHGSINv_ahV0",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/26/michelle-yeoh-hunter-schafer-blade-runner-2099/92846494007/",
-          "title": "How Michelle Yeoh overpowered Hunter Schafer in 'Blade Runner 2099'",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb07TpKp7we3Q5_PwEwTrP_ZqZkT7DmX6nM7-_uzCPuECcX4kkHGSINv_ahV0"
-        },
-        {
-          "url": "https://ca.news.yahoo.com/why-blade-runner-2099-needed-this-oscar-winner-theres-no-one-but-michelle-yeoh-044021670.html",
-          "title": "Why 'Blade Runner 2099' needed this Oscar winner: 'There's no one but Michelle Yeoh'",
-          "publisher": "Yahoo News Canada",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Pjaxay9OGeZGojIvsJCNFJ1DPmmplVWLzn3c28EmrXqCVS7Y_a2QbUDeyQY"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/ridley-scotts-franchise-adds-female-led-blade-runner-2099-tv-series/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwQTk4NTQxOTExMjAyNlJQMQ",
-          "title": "Licensable video: Ridley Scott's franchise adds female-led 'Blade Runner 2099' TV series",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROjqAgBzSdXFABbIrVndKuQn17vJHuNLmK9F-l-GqkvobJB6EMZsMpG1vbdqQ"
-        }
-      ]
-    },
-    {
-      "query": "mexico u-17 vs argentina u-17",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T14:10:00Z",
-      "related_news_urls": [
-        "https://www.vavel.com/en-us/soccer/2026/11/30/1281500-mexico-u17-vs-argentina-u17-live-latest-score-goals-and-fifa-u-17-world-cup-updates.html",
-        "https://m.dongqiudi.com/en/prediction/54658519",
-        "https://thepeninsulaqatar.com/article/30/11/2026/argentina-mexico-clash-headlines-knockouts"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXtCwWipfNuwrQQ0mhGJeHpezUoZtk9gl_jdzHw-nbETqsoJVNVc_X-MSqviE",
-      "image_credit": "VAVEL.com",
-      "news": [
-        {
-          "url": "https://www.vavel.com/en-us/soccer/2026/11/30/1281500-mexico-u17-vs-argentina-u17-live-latest-score-goals-and-fifa-u-17-world-cup-updates.html",
-          "title": "Mexico U17 vs Argentina U17 LIVE, Score and FIFA U-17 World Cup Updates",
-          "publisher": "VAVEL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXtCwWipfNuwrQQ0mhGJeHpezUoZtk9gl_jdzHw-nbETqsoJVNVc_X-MSqviE"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/prediction/54658519",
-          "title": "Mexico U17 vs Argentina U17 prediction: score prediction and win probability",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYz5eT3PpmN3Bma9BDjHATtp5qTD-ujeHqa2TrA59EFVD_tSQdmqbHwWLGK0A"
-        },
-        {
-          "url": "https://thepeninsulaqatar.com/article/30/11/2026/argentina-mexico-clash-headlines-knockouts",
-          "title": "Argentina-Mexico clash headlines knockouts",
-          "publisher": "The Peninsula Qatar",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNrOmzT0UGoy0fIFKuqcIQv4HzD7R6OJxaq0ExauVNTr9n7tfHc4rTOLmjhTg"
-        }
-      ]
-    },
-    {
-      "query": "méxico sub-17 - argentina sub-17",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T14:10:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17581846/mexico-vs-argentina-16avos-de-final-mundial-sub-17-equipo-fecha-hora-y-tv-en-vivo",
-        "https://www.si.com/mx/futbol/seleccion-mexicana-sub-17-pone-el-ejemplo-de-como-dominar-a-argentina-en-mundiales",
-        "https://www.telemundo.com/deportes/mas-deporte/mexico-se-enfrentara-a-argentina-en-16vos-de-final-del-mundial-tras-em-rcna611587"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_kh3Zv_JGWmcLciKWAiL5ys7YOT-7g85zgWxHjTzd8VcGxiNuqfXl1DV3LPc",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17581846/mexico-vs-argentina-16avos-de-final-mundial-sub-17-equipo-fecha-hora-y-tv-en-vivo",
-          "title": "¡EN VIVO! Argentina se enfrenta a México en los 16avos de final del Mundial Sub 17",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_kh3Zv_JGWmcLciKWAiL5ys7YOT-7g85zgWxHjTzd8VcGxiNuqfXl1DV3LPc"
-        },
-        {
-          "url": "https://www.si.com/mx/futbol/seleccion-mexicana-sub-17-pone-el-ejemplo-de-como-dominar-a-argentina-en-mundiales",
-          "title": "Selección Mexicana Sub-17 pone el ejemplo de cómo dominar a Argentina en Mundiales",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHtx60nQnoTU5giRHF2jFX8y3VN8L8yDe6yRPrZOEqelUQB9kpUHnJE7tRTI8"
-        },
-        {
-          "url": "https://www.telemundo.com/deportes/mas-deporte/mexico-se-enfrentara-a-argentina-en-16vos-de-final-del-mundial-tras-em-rcna611587",
-          "title": "México se enfrentará a Argentina en 16vos de final del Mundial tras empatar con Venezuela",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5c5mX6A11DGw70rZ2EssdSRT0wnemwlkiEYPfWIWigUv7Hw5AR5SUOsD-AIo"
-        }
-      ]
-    },
-    {
-      "query": "the summer i turned pretty movie",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T14:10:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/",
-        "https://www.cbr.com/the-summer-i-turned-pretty-the-movie-release-date/",
-        "https://www.imdb.com/it/news/ni66133744/?ref_=nwc_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrKsyJa6DQZEnB4mjhMM7-7mD6FXpk8LFSSgrBzZBSM9wvz3gfj4QB40sBfuA",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/",
-          "title": "‘The Summer I Turned Pretty’ Finale Movie Sets Title and 2027 Theatrical Release Date",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrKsyJa6DQZEnB4mjhMM7-7mD6FXpk8LFSSgrBzZBSM9wvz3gfj4QB40sBfuA"
-        },
-        {
-          "url": "https://www.cbr.com/the-summer-i-turned-pretty-the-movie-release-date/",
-          "title": "Prime Video's 3-Season Steamy Series Confirms June 2027 Return With a New Format",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKxuGZooZ48f9B9uO6IcvrHyK3eQbVQgGoGfzdmHIdXG4XosNaJB2XTHsq3zo"
-        },
-        {
-          "url": "https://www.imdb.com/it/news/ni66133744/?ref_=nwc_art_perm",
-          "title": "‘The Summer I Turned Pretty: The Movie’ to Release in Theaters in Summer 2027",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPESikadsVj25RWJWZYy_EKAcyQYLg3MBNBegRBJNJshO7zFM-M46Pve5DU5U"
-        }
-      ]
-    },
-    {
-      "query": "justin hartley tracker cast changes",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T14:00:00Z",
-      "related_news_urls": [
-        "https://collider.com/cbs-answer-to-reacher-makes-an-old-school-crime-tv-formula-feel-new-again/",
-        "https://twaslnews1.twaslnews.com/8548816/",
-        "https://foro3d.com/en/2026/noviembre/tracker-temporada-4-en-disney-plus-colter-shaw-vuelve-con-nuevos-casos.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIk_fJ1T0pZjPpQCNqxqBPaqmyuKxhhURq9g6hfdPpRfnmHQwvijv6GKLpHfY",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/cbs-answer-to-reacher-makes-an-old-school-crime-tv-formula-feel-new-again/",
-          "title": "CBS’ Answer to ‘Reacher’ Makes an Old-School Crime TV Formula Feel New Again",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIk_fJ1T0pZjPpQCNqxqBPaqmyuKxhhURq9g6hfdPpRfnmHQwvijv6GKLpHfY"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/8548816/",
-          "title": "Justin Hartley Tracker Cast Changes: born to play Colter Shaw",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThHPkjfMsXxwSt1BeU79m2QDgTYiAeDiGMaJiot2xlNBnWWgdKvRrWG7I-ZpE"
-        },
-        {
-          "url": "https://foro3d.com/en/2026/noviembre/tracker-temporada-4-en-disney-plus-colter-shaw-vuelve-con-nuevos-casos.html",
-          "title": "Tracker season 4 on Disney Plus: Colter Shaw returns with new cases",
-          "publisher": "Foro3D",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2I5p6SZM6kDueOU_noyEoTWO3UX3_MHGeGRKERnLYessUY7jrJ7NWRLo4O-M"
-        }
-      ]
-    },
-    {
-      "query": "rsa",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T13:50:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-        "https://www.forbes.com/sites/siladityaray/2026/11/30/fears-are-growing-ai-could-break-widely-used-encryption-heres-what-to-know/",
-        "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTltr61kfrsMWdvhbSiEWW6QHg-mYZEEc9Wk6fpOwSFJy-QJ9Ee1Df80Pq-lFo",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-          "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTltr61kfrsMWdvhbSiEWW6QHg-mYZEEc9Wk6fpOwSFJy-QJ9Ee1Df80Pq-lFo"
-        },
-        {
-          "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/fears-are-growing-ai-could-break-widely-used-encryption-heres-what-to-know/",
-          "title": "AI Encryption Fears Explained: Why Rapid Mathematical Advancement Is Fueling Concerns",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQxwFQJRp2Z3l9j80TsOmnhE8a4QWd_bhhxVSLWD_b-PpodYWSGsZ5EZ6AnWM"
-        },
-        {
-          "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
-          "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
-          "publisher": "CyberScoop",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMIlBvHl5aOBim9LYKuIoFKTRO06k4womJeN2Ksz9ASKsV9eyzGoq5OgCRKH4"
-        }
-      ]
-    },
-    {
-      "query": "today show steals and deals",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T13:50:00Z",
-      "related_news_urls": [
-        "https://www.today.com/shop/best-walmart-cyber-monday-deals-2026-rcna611670",
-        "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
-        "https://shopping.yahoo.com/deals/breaking-news/article/walmart-cyber-monday-deals-save-up-to-60-on-vacuums-slow-cookers-headphones-coffee-makers-and-more-095143280.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9sUTzYZ6pRFVULeNsiDEzdRMLwN-LUh4fvXVq8kaqQWMm7KGDuKxlzj_X3KI",
-      "image_credit": "TODAY.com",
-      "news": [
-        {
-          "url": "https://www.today.com/shop/best-walmart-cyber-monday-deals-2026-rcna611670",
-          "title": "Best Walmart Cyber Monday Deals: Up to 58% off Shark, Birdfy, More",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9sUTzYZ6pRFVULeNsiDEzdRMLwN-LUh4fvXVq8kaqQWMm7KGDuKxlzj_X3KI"
-        },
-        {
-          "url": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
-          "title": "The 83+ best Walmart deals for Cyber Monday",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYpi87VkOV1BWaeaBS9CooBgHx1oCDgozjCoAwJI9AssXfajti6k87Du4bXGY"
-        },
-        {
-          "url": "https://shopping.yahoo.com/deals/breaking-news/article/walmart-cyber-monday-deals-save-up-to-60-on-vacuums-slow-cookers-headphones-coffee-makers-and-more-095143280.html",
-          "title": "Walmart Cyber Monday deals: Save up to 60% on vacuums, slow cookers, headphones, coffee makers and more",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT2e9sv6To3gl3NO7iMHGJIvFsCydg_p5u_hErZ3MeiavS4o3qDAHzwYoM4CI"
-        }
-      ]
-    },
-    {
-      "query": "mexico earthquake",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T13:40:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl",
-        "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/",
-        "https://www.independent.co.uk/news/world/americas/mexico-earthquake-magnitude-california-aftershocks-b3093948.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl",
-          "title": "6.8-magnitude earthquake strikes southern Mexico",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs"
-        },
-        {
-          "url": "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/",
-          "title": "Strong quake hits southern Mexico, no immediate reports of damage",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4eqIrXxEJqOyzLbwxEnhxevx9D4x1vLmor8xKUmmfbw9kC2UKWbXVrm2wgRM"
-        },
-        {
-          "url": "https://www.independent.co.uk/news/world/americas/mexico-earthquake-magnitude-california-aftershocks-b3093948.html",
-          "title": "Powerful 6.8 earthquake strikes Mexico after big quakes in California and Alaska",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9InZfKKz9CWWkxL08uj8aBxJX1dmy2Rg2kZU-HMrzDKk7jVfLWk9tP77V-NA"
         }
       ]
     }
