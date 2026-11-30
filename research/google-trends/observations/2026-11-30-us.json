@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T22:01:36.484954Z",
+  "checked_at": "2026-11-30T22:30:59.170014Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "baaja",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T22:00:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+        "https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html",
+        "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo9ZQ4TMz4m1t6x20B8Nqcgs3R6TYA3w8kTyoddmxn18bja2MHtqYp8JX_iAY",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+          "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo9ZQ4TMz4m1t6x20B8Nqcgs3R6TYA3w8kTyoddmxn18bja2MHtqYp8JX_iAY"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html",
+          "title": "Permission to Build",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAmRgpXlQmXrVFgTu86J4fFmM-p8HCtTYOT8CJh4IEwHabRZ8cZVi1K-5FDwE"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/affordable-energy-projects-environment-gas-datacenters",
+          "title": "US energy projects are getting dirtier as House considers fast-track approvals",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7lXmkv7h1qg89xfveWyYjTcWiY4euleVsdlF0x7HimWk5D8ZGlw3_zx6znSQ"
+        }
+      ]
+    },
+    {
+      "query": "casa pia vs braga",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T22:00:00Z",
+      "related_news_urls": [
+        "https://www.abola.pt/futebol/jogo/casa-pia-sc-braga-11216348/liveblog",
+        "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/franclim-carvalho-temos-de-mudar-o-chip-e-arrepiar-caminho",
+        "https://www.correiodamanhacanada.com/filipe-coelho-ve-impacto-positivo-no-casa-pia-apos-eliminacao-da-taca/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbd4KLj1su7EfDusX1gtXes6TUhK__DxEwiRb5nuEZaSBbq6iUnL3EOhQH5ps",
+      "image_credit": "A Bola",
+      "news": [
+        {
+          "url": "https://www.abola.pt/futebol/jogo/casa-pia-sc-braga-11216348/liveblog",
+          "title": "Casa Pia-SC Braga: ansiosos por virar a dezena",
+          "publisher": "A Bola",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbd4KLj1su7EfDusX1gtXes6TUhK__DxEwiRb5nuEZaSBbq6iUnL3EOhQH5ps"
+        },
+        {
+          "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sp--braga/detalhe/franclim-carvalho-temos-de-mudar-o-chip-e-arrepiar-caminho",
+          "title": "Franclim Carvalho: «Temos de mudar o ‘chip’ e arrepiar caminho»",
+          "publisher": "Record",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa-W-Qwmie2b6jiaVCeJNcYvdCuBJdQbGqEfiH99I_uDss0cK7v4GXTeCj62U"
+        },
+        {
+          "url": "https://www.correiodamanhacanada.com/filipe-coelho-ve-impacto-positivo-no-casa-pia-apos-eliminacao-da-taca/",
+          "title": "Filipe Coelho vê impacto positivo no Casa Pia após eliminação da Taça",
+          "publisher": "Correio da Manhã Canadá",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfGxh5yaVYQiZwb9mteOnBQcJJoYvMmvsXJxdpFGgZ7o2keI89mdX4A3bRVOU"
+        }
+      ]
+    },
+    {
+      "query": "thomas noguchi",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T22:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html",
+        "https://www.the-independent.com/news/world/americas/thomas-noguchi-dead-la-coroner-marilyn-monroe-autopsies-b3094192.html",
+        "https://www.latimes.com/california/story/2026-11-30/thomas-noguchi-dead"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbHHfFzrXw0ClgUAr38UNIUSaTBciGwDTtseNUM56Mc0ngG_t-onOaGuz6ZDY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/30/us/thomas-noguchi-dead.html",
+          "title": "Thomas Noguchi, Hollywood’s ‘Coroner to the Stars,’ Dies at 99",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbHHfFzrXw0ClgUAr38UNIUSaTBciGwDTtseNUM56Mc0ngG_t-onOaGuz6ZDY"
+        },
+        {
+          "url": "https://www.the-independent.com/news/world/americas/thomas-noguchi-dead-la-coroner-marilyn-monroe-autopsies-b3094192.html",
+          "title": "LA’s controversial ‘coroner to the stars’ dies at age 99",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTl8y3M0W7M30zYLeWp97blVF4wKxTHqucjj0732Hf_hvjBxohPDOW_5OzXmAY"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-11-30/thomas-noguchi-dead",
+          "title": "Thomas Noguchi, L.A.’s controversial ‘coroner to the stars,’ dies",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6j_-nWa2klXgeLdjXltHESqmzYY9Tc4b4U5eTh9CBzwbNJ1JWUZxLLz7_IjY"
+        }
+      ]
+    },
+    {
+      "query": "adam silver",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T22:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend",
+        "https://www.nbcmiami.com/news/local/miami-heat-to-make-major-announcement-at-kaseya-center-with-nba-commissioner-adam-silver/3894027/",
+        "https://www.miamiherald.com/sports/nba/miami-heat/article318304300.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdTaPAdNeo9JVtuh4eloRaLUURt_e40jDBV5jc6mGJiw9Fl_ZsJAVHGoHo1Ig",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend",
+          "title": "Commissioner Adam Silver says Miami perfect host for 2028 All-Star weekend",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdTaPAdNeo9JVtuh4eloRaLUURt_e40jDBV5jc6mGJiw9Fl_ZsJAVHGoHo1Ig"
+        },
+        {
+          "url": "https://www.nbcmiami.com/news/local/miami-heat-to-make-major-announcement-at-kaseya-center-with-nba-commissioner-adam-silver/3894027/",
+          "title": "NBA names Miami as site of 2028 All-Star weekend for the 1st time since 1990",
+          "publisher": "NBC 6 South Florida",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG2rLm33YaN0NU0mnC3Y_1C839QqmQqL7m3xZIu8HMTe4LrQfx8zmfT7Qh2dY"
+        },
+        {
+          "url": "https://www.miamiherald.com/sports/nba/miami-heat/article318304300.html",
+          "title": "2028 NBA All-Star Weekend coming to Miami. Details on what to expect",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThaOq-Ep1CIV6TE6ZG_xu7NS3L8NwYk8m75IEgAwbuQjHqYL-0Hn5nu3UyqjE"
+        }
+      ]
+    },
+    {
+      "query": "roger waters",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T21:50:00Z",
+      "related_news_urls": [
+        "https://www.thetimes.com/culture/music/article/roger-waters-interview-pink-floyd-gzhr5pp7k",
+        "https://www.vulture.com/article/roger-waters-now-divorced-wants-all-the-pink-floyd-credit.html",
+        "https://www.guitarplayer.com/guitarists/roger-waters-has-a-dim-view-of-david-gilmours-comfortably-numb-solo-its-not-that-hard"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvpLbr5FK8vtP9NOkjjZAh2BrdlS5aO7f_nyWbN4bYhbKfmU_VuPu4J0mKLQE",
+      "image_credit": "The Times",
+      "news": [
+        {
+          "url": "https://www.thetimes.com/culture/music/article/roger-waters-interview-pink-floyd-gzhr5pp7k",
+          "title": "Roger Waters on Pink Floyd: ‘Dave Gilmour has never written a thing’",
+          "publisher": "The Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvpLbr5FK8vtP9NOkjjZAh2BrdlS5aO7f_nyWbN4bYhbKfmU_VuPu4J0mKLQE"
+        },
+        {
+          "url": "https://www.vulture.com/article/roger-waters-now-divorced-wants-all-the-pink-floyd-credit.html",
+          "title": "Roger Waters, Freshly Divorced, Wants All the Pink Floyd Credit",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5GnFm1HBf4AhiWABlfyYJAfjvWT2zrATekZccferZ_FxNmJHC5u5s63R71NA"
+        },
+        {
+          "url": "https://www.guitarplayer.com/guitarists/roger-waters-has-a-dim-view-of-david-gilmours-comfortably-numb-solo-its-not-that-hard",
+          "title": "Roger Waters has a dim view of David Gilmour’s “Comfortably Numb” solo: “It’s not that hard”",
+          "publisher": "GuitarPlayer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoNMvgR4KbhuudOhGqKCxOruM6SXiaSJ8FWDWg5Yd_bWIMTCrXvo7vsEqwJKU"
+        }
+      ]
+    },
+    {
+      "query": "mike norvell",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T21:40:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/sports/ncaaf/sec/2026/11/30/mike-norvell-hired-texas-am-offensive-coordinator-florida-state-firing-mike-elko/93024232007/",
+        "https://247sports.com/college/florida-state/article/mike-norvell-texas-am-offensive-coordinator-293659907/",
+        "https://bleacherreport.com/articles/25539740-mike-norvell-reportedly-expected-join-mike-elko-texas-am-oc-after-fsu-firing"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoawLhgY0WehT8BpgpGIN6qPOJbT0F2K6r3pm9lfkOdxypsAFPt9TdWlQSX4",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaaf/sec/2026/11/30/mike-norvell-hired-texas-am-offensive-coordinator-florida-state-firing-mike-elko/93024232007/",
+          "title": "Mike Norvell headed to Texas A&M as Mike Elko's new offensive coordinator",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoawLhgY0WehT8BpgpGIN6qPOJbT0F2K6r3pm9lfkOdxypsAFPt9TdWlQSX4"
+        },
+        {
+          "url": "https://247sports.com/college/florida-state/article/mike-norvell-texas-am-offensive-coordinator-293659907/",
+          "title": "Report: Former FSU coach Mike Norvell to become Texas A&M's offensive coordinator",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUgL0G14AUsOaf-MsohKd9t4jSlkIZE0ei93LLhz5J_qwxu05U6Uzne2zrR9M"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25539740-mike-norvell-reportedly-expected-join-mike-elko-texas-am-oc-after-fsu-firing",
+          "title": "Mike Norvell Reportedly Expected to Join Mike Elko, Texas A&M as OC After FSU Firing",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiX05be7lHjSHBiJe8FeQKnzndIxkcOzMnMr5t_bpsgCZIxKtHWxQrKcoGO3M"
+        }
+      ]
+    },
     {
       "query": "michigan",
       "approx_searches": "2000+",
@@ -43,16 +253,23 @@
     },
     {
       "query": "matthew boyd",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T21:40:00Z",
       "related_news_urls": [
+        "https://www.mlb.com/news/matthew-boyd-rays-contract",
         "https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
-        "https://sports.yahoo.com/mlb/articles/mlb-insider-reports-shocking-cubs-193613752.html",
-        "https://cubbiescrib.com/3-starting-pitchers-cubs-could-grab-before-the-mlb-lockout-freezes-everything"
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/passan-rays-bolster-rotation-with-matthew-boyd"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsyTmEgd9xNKwX7xiB5tTbmowc9PzAwUnLcGiGb2opQ6IRkypvFtIGDgp_Ac8",
-      "image_credit": "MLB Trade Rumors",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6ocLGGBRwG84wWhs7NkbvzWuhxFQPJeZs2XnnhxnJ-8WMR55VzlmyCski3mg",
+      "image_credit": "MLB.com",
       "news": [
+        {
+          "url": "https://www.mlb.com/news/matthew-boyd-rays-contract",
+          "title": "Boyd joining Rays rotation on 1-year, $13M deal (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6ocLGGBRwG84wWhs7NkbvzWuhxFQPJeZs2XnnhxnJ-8WMR55VzlmyCski3mg"
+        },
         {
           "url": "https://www.mlbtraderumors.com/2026/11/rays-to-sign-matthew-boyd.html",
           "title": "Rays To Sign Matthew Boyd",
@@ -61,298 +278,81 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsyTmEgd9xNKwX7xiB5tTbmowc9PzAwUnLcGiGb2opQ6IRkypvFtIGDgp_Ac8"
         },
         {
-          "url": "https://sports.yahoo.com/mlb/articles/mlb-insider-reports-shocking-cubs-193613752.html",
-          "title": "MLB Insider Reports Shocking Update About Cubs Free Agent Target",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/passan-rays-bolster-rotation-with-matthew-boyd",
+          "title": "Passan: Rays to sign Matthew Boyd for 1-yr, $13M",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJpzugPm9bNWxUtoWgp5tmoC6oBGRAiyVO4hJ4ic3cZ4RylpVP9vQom0LcZok"
-        },
-        {
-          "url": "https://cubbiescrib.com/3-starting-pitchers-cubs-could-grab-before-the-mlb-lockout-freezes-everything",
-          "title": "3 starting pitchers Cubs could grab before the MLB lockout freezes everything",
-          "publisher": "Cubbies Crib",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrnzlYMr3qS8XNi3pAhZM_M9oSb-jqxDCYx6m8KrX0QB5dN3zU5b9hEgUZcO8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStypZNx86QB8XIWzo_0X7uuYAmYYunY5kZK7VmJ-6yeeWwA8x1_yyprUZMouY"
         }
       ]
     },
     {
-      "query": "pavin smith",
+      "query": "elder scrolls 6",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T21:40:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/entertainment/video-games/2026/11/29/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi/",
+        "https://www.polygon.com/elder-scrolls-6-sentinel-update-todd-howard/",
+        "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShfkAYPFu7qemyKBx9si876J5XT6ZUKxEmABlf4dx-A8dGndpLo7Sg6UVM1Ug",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/entertainment/video-games/2026/11/29/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi/",
+          "title": "Inside the legendary studio working ‘every day’ on ‘Elder Scrolls VI’",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShfkAYPFu7qemyKBx9si876J5XT6ZUKxEmABlf4dx-A8dGndpLo7Sg6UVM1Ug"
+        },
+        {
+          "url": "https://www.polygon.com/elder-scrolls-6-sentinel-update-todd-howard/",
+          "title": "The Elder Scrolls 6 Officially Gets New Update From Bethesda",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQobzIel82Rte4kE1MEvrJQ0l8biytRutGBP3-QKHRsBObrNkDyXy6MGOTBcH4"
+        },
+        {
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+          "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
+          "publisher": "PC Gamer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiCje5g6UX4Il1G3geqQNpFtsNhJ-0uBjFmuD-MyNAs9bUI93TyStMhwJ2_8A"
+        }
+      ]
+    },
+    {
+      "query": "kosei hiroike",
       "approx_searches": "500+",
       "published_at": "2026-11-30T21:40:00Z",
       "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/yankees-grab-philip-abner-off-waivers-from-nats",
-        "https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
-        "https://blogredmachine.com/reds-signing-former-diamondback-could-foreshadow-sal-stewart-switch"
+        "https://www.mlb.com/news/kosei-hiroike-minor-league-contract-with-yankees",
+        "https://www.northjersey.com/story/sports/mlb/yankees/2026/11/30/kosei-hiroike-yankees-contract-college-japan-stats/93024029007/",
+        "https://yanksgoyard.com/yankees-news-japanese-prospect-signing-rangers-steal-international-prospect-playoff-shares"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSGCNdDnbE8_Zirc2uYAjS6ns_HoM7f6IwTfe7D31WicypnFAL5ULKiShGWtw",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/yankees-grab-philip-abner-off-waivers-from-nats",
-          "title": "Yankees grab Philip Abner off waivers from Nats",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSGCNdDnbE8_Zirc2uYAjS6ns_HoM7f6IwTfe7D31WicypnFAL5ULKiShGWtw"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-pavin-smith.html",
-          "title": "Reds To Sign Pavin Smith To Minor League Deal",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWCCSMEanDD2TNVDT4Pnxc7A9JCGA0cSTn9kc1LMsiawMLmZ21dBALyb1x090"
-        },
-        {
-          "url": "https://blogredmachine.com/reds-signing-former-diamondback-could-foreshadow-sal-stewart-switch",
-          "title": "Reds' signing former Diamondback could foreshadow Sal Stewart switch",
-          "publisher": "Blog Red Machine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPvILk_DXfWn84UmhmpTcijPcnxxb1diEoilj_uvoQMb11XN0VHRxbNdzDMRY"
-        }
-      ]
-    },
-    {
-      "query": "ethan wayne",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T21:30:00Z",
-      "related_news_urls": [
-        "https://www.ocregister.com/2026/11/27/name-change-for-john-wayne-airport-to-be-discussed-tuesday-by-oc-board-of-supervisors/",
-        "https://www.cbsnews.com/losangeles/news/john-wayne-airport-name-change-vote-orange-county/",
-        "https://www.fodors.com/news/photos/outrage-is-brewing-over-plans-to-rename-a-major-u-s-airport"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEsEd-fwKrhyeQcryLnUi5VnNVtlDbXUWUz13iqcf9lWZ4f0RV7ggKPq0R1Uw",
-      "image_credit": "Orange County Register",
-      "news": [
-        {
-          "url": "https://www.ocregister.com/2026/11/27/name-change-for-john-wayne-airport-to-be-discussed-tuesday-by-oc-board-of-supervisors/",
-          "title": "Name change for John Wayne Airport to be discussed Tuesday by OC Board of Supervisors",
-          "publisher": "Orange County Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEsEd-fwKrhyeQcryLnUi5VnNVtlDbXUWUz13iqcf9lWZ4f0RV7ggKPq0R1Uw"
-        },
-        {
-          "url": "https://www.cbsnews.com/losangeles/news/john-wayne-airport-name-change-vote-orange-county/",
-          "title": "Orange County Board of Supervisors to consider changing John Wayne Airport name",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEm1N2LG0SGxPcL64LTB1MDja2Lz2BOlqUPBXa3vMv7JRW2Mnspoi74voGKfk"
-        },
-        {
-          "url": "https://www.fodors.com/news/photos/outrage-is-brewing-over-plans-to-rename-a-major-u-s-airport",
-          "title": "Outrage Is Brewing Over Plans to Rename a Major U.S. Airport",
-          "publisher": "Fodors Travel Guide",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqMBEXAGbgO0Xmms8Ybql3vGKJgM7kTfhLAHUCPyHEXlnCvFntdSSdZ5hCUj8"
-        }
-      ]
-    },
-    {
-      "query": "frente frío",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T21:30:00Z",
-      "related_news_urls": [
-        "https://lopezdoriga.com/nacional/clima-hoy-30-de-noviembre-de-2026-frio-intenso-en-el-norte-y-centro-del-pais-ademas-de-lluvias-fuertes-en-7-estados/",
-        "https://www.chihuahua.gob.mx/prensa/preve-cepc-viento-fuerte-y-heladas-en-la-zona-serrana-para-inicio-de-semana",
-        "https://www.gob.mx/sspc/prensa/cnpc-insta-a-la-poblacion-a-redoblar-medidas-de-autocuidado-ante-los-efectos-de-los-frentes-frios-9-y-10"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz4XVwsVPwaSNILA_IfViar97PCFv9j2XXhLGT6eo3QIqZOL7BbR-QarhpIYk",
-      "image_credit": "López-Dóriga Digital",
-      "news": [
-        {
-          "url": "https://lopezdoriga.com/nacional/clima-hoy-30-de-noviembre-de-2026-frio-intenso-en-el-norte-y-centro-del-pais-ademas-de-lluvias-fuertes-en-7-estados/",
-          "title": "Clima hoy 30 de noviembre de 2026: Frío intenso en el norte y centro del país, además de lluvias fuertes en 7 estados",
-          "publisher": "López-Dóriga Digital",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRz4XVwsVPwaSNILA_IfViar97PCFv9j2XXhLGT6eo3QIqZOL7BbR-QarhpIYk"
-        },
-        {
-          "url": "https://www.chihuahua.gob.mx/prensa/preve-cepc-viento-fuerte-y-heladas-en-la-zona-serrana-para-inicio-de-semana",
-          "title": "Prevé CEPC viento fuerte y heladas en la zona serrana para inicio de semana",
-          "publisher": "| Portal Gubernamental del Estado de Chihuahua",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrmI-HmTbLqxXfSeo24eQlX2ts_6mP8ypADJt-ufeT2BE1jVDk4FTDa7pF2w4"
-        },
-        {
-          "url": "https://www.gob.mx/sspc/prensa/cnpc-insta-a-la-poblacion-a-redoblar-medidas-de-autocuidado-ante-los-efectos-de-los-frentes-frios-9-y-10",
-          "title": "CNPC INSTA A LA POBLACIÓN A REDOBLAR MEDIDAS DE AUTOCUIDADO ANTE LOS EFECTOS DE LOS FRENTES FRÍOS 9 Y 10",
-          "publisher": "Gob MX",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_8QV67bqCRvl-7OscMWnyA7KDvnPnQFaIj1rM4NDwA_Xlrr0xwAFUMBS84Dg"
-        }
-      ]
-    },
-    {
-      "query": "daulton varsho",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T21:20:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/phillies/video/daulton-varsho-phillies-agree-to-one-year-deal",
-        "https://www.nytimes.com/athletic/7730857/2026/11/30/phillies-agree-to-1-year-12-million-deal-with-outfielder-daulton-varsho-source/",
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/phillies-signing-daulton-varsho-for-1-yr-12m"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxsbiTy3x3B-SlU41MKlG2aRbTGbI0EMQKtETrAXpKU2XfbKB7Teji_2ge7Mg",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRkpzx6AFFr_Ix4o858i4mkcQoQCSvAWqDpx1yyl-xfgndD1fSQ3_OdvWX8zc",
       "image_credit": "MLB.com",
       "news": [
         {
-          "url": "https://www.mlb.com/phillies/video/daulton-varsho-phillies-agree-to-one-year-deal",
-          "title": "Daulton Varsho, Phillies agree to one-year deal",
+          "url": "https://www.mlb.com/news/kosei-hiroike-minor-league-contract-with-yankees",
+          "title": "Yankees land RHP Hiroike on landmark Minors deal",
           "publisher": "MLB.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxsbiTy3x3B-SlU41MKlG2aRbTGbI0EMQKtETrAXpKU2XfbKB7Teji_2ge7Mg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRkpzx6AFFr_Ix4o858i4mkcQoQCSvAWqDpx1yyl-xfgndD1fSQ3_OdvWX8zc"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7730857/2026/11/30/phillies-agree-to-1-year-12-million-deal-with-outfielder-daulton-varsho-source/",
-          "title": "Phillies agree to 1-year, $12 million deal with outfielder Daulton Varsho: Source",
-          "publisher": "The New York Times",
+          "url": "https://www.northjersey.com/story/sports/mlb/yankees/2026/11/30/kosei-hiroike-yankees-contract-college-japan-stats/93024029007/",
+          "title": "How Yankees made team history in signing Kosei Hiroike from Japan",
+          "publisher": "Bergen Record",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1LuN2nwmQ06bb_YyhmWIbPAzhKiLEhXhE1k3pZ6Uhy3T2xmMbyqG-FegU1YI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSo5gfXwq9zASqcgFVEzCYCQdiowI8Y1xQv1ZoMcfWnsVPng462R6ot3L3eNJY"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/phillies-signing-daulton-varsho-for-1-yr-12m",
-          "title": "Phillies signing Daulton Varsho for 1-yr, $12M",
-          "publisher": "NBC Sports",
+          "url": "https://yanksgoyard.com/yankees-news-japanese-prospect-signing-rangers-steal-international-prospect-playoff-shares",
+          "title": "Yankees News: Japanese prospect signing, Rangers steal international prospect, playoff shares",
+          "publisher": "Yanks Go Yard",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
-        }
-      ]
-    },
-    {
-      "query": "paul blackburn",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T21:20:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/news/paul-blackburn-yankees-free-agent-contract",
-        "https://sports.yahoo.com/mlb/articles/yankees-bring-back-key-reliever-214451833.html",
-        "https://www.nytimes.com/athletic/7730461/2026/11/30/yankees-paul-blackburn-mlb-free-agent-contract/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkCRieko_a_4hDmIRIfSym1H4N9f8ETU4Zf-I0_r-VzGfL5x5NzIxRthB4xFw",
-      "image_credit": "MLB.com",
-      "news": [
-        {
-          "url": "https://www.mlb.com/news/paul-blackburn-yankees-free-agent-contract",
-          "title": "Blackburn staying with Yanks, agrees to 2-year deal (source)",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkCRieko_a_4hDmIRIfSym1H4N9f8ETU4Zf-I0_r-VzGfL5x5NzIxRthB4xFw"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/yankees-bring-back-key-reliever-214451833.html",
-          "title": "Yankees bring back key reliever Paul Blackburn on $12 million deal",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVWr4GTV1tCbE01bkkw1mpxGqTrK5EVYytxRVIswT25ynUEUBNz5Py-PmL7IE"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7730461/2026/11/30/yankees-paul-blackburn-mlb-free-agent-contract/",
-          "title": "Yankees bring back Paul Blackburn on 2-year deal, further solidifying bullpen: Sources",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReOBHX67UKLiQRYHvGqOQ5sb-qelQ6t-L-8kKSyrVZrLh7RA46-t0oubNutVU"
-        }
-      ]
-    },
-    {
-      "query": "qantas boeing 787",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T21:10:00Z",
-      "related_news_urls": [
-        "https://airlive.net/tracking/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
-        "https://www.the-independent.com/news/world/australasia/qantas-boeing-787-dallas-melbourne-debris-runway-b3093442.html",
-        "https://www.paddleyourownkanoo.com/2026/11/29/passengers-on-qantas-flight-to-dallas-endured-8-hour-flight-to-nowhere-after-part-of-plane-fell-off/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI",
-      "image_credit": "airlive",
-      "news": [
-        {
-          "url": "https://airlive.net/tracking/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
-          "title": "Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery",
-          "publisher": "airlive",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI"
-        },
-        {
-          "url": "https://www.the-independent.com/news/world/australasia/qantas-boeing-787-dallas-melbourne-debris-runway-b3093442.html",
-          "title": "Plane forced to return to airport four hours into flight after discovery on runway",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5IP3xnwMK9Ajw0kiYCDEjqEKJoejqSaMUEkPnLWfQYotq8iulYZGOFpGcu2I"
-        },
-        {
-          "url": "https://www.paddleyourownkanoo.com/2026/11/29/passengers-on-qantas-flight-to-dallas-endured-8-hour-flight-to-nowhere-after-part-of-plane-fell-off/",
-          "title": "Passengers On Qantas Flight to Dallas Endured 8 Hour 'Flight to Nowhere' After Part of Plane 'Fell Off'",
-          "publisher": "PYOK",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRbi4VfokdBQdK5gab4hui2OeRU5oQderFw6qOfY3YWiDOldvGMR_RjzoPfCw"
-        }
-      ]
-    },
-    {
-      "query": "clay holmes",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T21:00:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/news/clay-holmes-dodgers-contract",
-        "https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
-        "https://sports.yahoo.com/mlb/articles/dodgers-agree-contract-ex-cubs-211256549.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwl3lLGSmmH83KWmMjuq_Kf7xRJQZQRYQd8gbtir5e4W7ftJcg14_iRRJYJpE",
-      "image_credit": "MLB.com",
-      "news": [
-        {
-          "url": "https://www.mlb.com/news/clay-holmes-dodgers-contract",
-          "title": "Dodgers adding Holmes on 2-year, $34M deal (source)",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwl3lLGSmmH83KWmMjuq_Kf7xRJQZQRYQd8gbtir5e4W7ftJcg14_iRRJYJpE"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/dodgers-sign-clay-holmes.html",
-          "title": "Dodgers To Sign Clay Holmes",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRioNn2Uums1lxTpG4CaCIzPGOcDKaBD-z_e3ZqPpVDPrHrEZv_2CItejhgkec"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/dodgers-agree-contract-ex-cubs-211256549.html",
-          "title": "Dodgers agree to contract with ex-Cubs, Mets free agent All-Star pitcher",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPT-Yw52GwZHUW7Tm4LEpn8u0uSAMKRQASYBrv0L2-cSuOmBGyV7cVr5W2GRE"
-        }
-      ]
-    },
-    {
-      "query": "be stock",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T21:00:00Z",
-      "related_news_urls": [
-        "https://www.tradingview.com/news/seekingalpha:a1367d3b3094b:0-stocks-to-watch-after-hours-be-rbrk-and-nne/",
-        "https://seekingalpha.com/news/4677506-stocks-to-watch-after-hours-be-rbrk-and-nne",
-        "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-popped-182849904.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY",
-      "image_credit": "TradingView",
-      "news": [
-        {
-          "url": "https://www.tradingview.com/news/seekingalpha:a1367d3b3094b:0-stocks-to-watch-after-hours-be-rbrk-and-nne/",
-          "title": "Stocks to watch after hours: BE, RBRK, and NNE",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
-        },
-        {
-          "url": "https://seekingalpha.com/news/4677506-stocks-to-watch-after-hours-be-rbrk-and-nne",
-          "title": "Stocks to watch after hours: BE, RBRK, and NNE",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEFyv3pToPyG2njWmm0hhzYTwrfXmi9mBxdp8pFCoYcE2d2WC-PknY3GdJnAs"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-popped-182849904.html",
-          "title": "Why Bloom Energy Stock Popped Today",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlQ7Nkp8iRyc100rwBlcRQfA9qDC_qjLq75KKejSMQgo5GUWeZJ0ZMeD7JQCA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVEwHdT7QhNAlQK1MDkOlTrKMDO8fkuOVHSswCH0fd_km2MEb2wI8d9MD8i7Y"
         }
       ]
     }
