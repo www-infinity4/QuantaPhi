@@ -3,12 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T21:01:24.069960Z",
+  "checked_at": "2026-11-30T21:31:07.474010Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "deportation",
+      "query": "qantas boeing 787",
       "approx_searches": "500+",
+      "published_at": "2026-11-30T21:10:00Z",
+      "related_news_urls": [
+        "https://airlive.net/tracking/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
+        "https://www.the-independent.com/news/world/australasia/qantas-boeing-787-dallas-melbourne-debris-runway-b3093442.html",
+        "https://www.paddleyourownkanoo.com/2026/11/29/passengers-on-qantas-flight-to-dallas-endured-8-hour-flight-to-nowhere-after-part-of-plane-fell-off/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI",
+      "image_credit": "airlive",
+      "news": [
+        {
+          "url": "https://airlive.net/tracking/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
+          "title": "Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery",
+          "publisher": "airlive",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI"
+        },
+        {
+          "url": "https://www.the-independent.com/news/world/australasia/qantas-boeing-787-dallas-melbourne-debris-runway-b3093442.html",
+          "title": "Plane forced to return to airport four hours into flight after discovery on runway",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5IP3xnwMK9Ajw0kiYCDEjqEKJoejqSaMUEkPnLWfQYotq8iulYZGOFpGcu2I"
+        },
+        {
+          "url": "https://www.paddleyourownkanoo.com/2026/11/29/passengers-on-qantas-flight-to-dallas-endured-8-hour-flight-to-nowhere-after-part-of-plane-fell-off/",
+          "title": "Passengers On Qantas Flight to Dallas Endured 8 Hour 'Flight to Nowhere' After Part of Plane 'Fell Off'",
+          "publisher": "PYOK",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRbi4VfokdBQdK5gab4hui2OeRU5oQderFw6qOfY3YWiDOldvGMR_RjzoPfCw"
+        }
+      ]
+    },
+    {
+      "query": "clay holmes",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T21:00:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/video/clay-holmes-reportedly-signs-with-the-dodgers",
+        "https://bleacherreport.com/articles/25499876-clay-holmes-dodgers-reportedly-agree-contract-after-cubs-stint-updated-rotation-and-mlb-payroll",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/dodgers-working-towards-deal-with-clay-holmes"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwl3lLGSmmH83KWmMjuq_Kf7xRJQZQRYQd8gbtir5e4W7ftJcg14_iRRJYJpE",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/video/clay-holmes-reportedly-signs-with-the-dodgers",
+          "title": "Clay Holmes reportedly signs with the Dodgers",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwl3lLGSmmH83KWmMjuq_Kf7xRJQZQRYQd8gbtir5e4W7ftJcg14_iRRJYJpE"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25499876-clay-holmes-dodgers-reportedly-agree-contract-after-cubs-stint-updated-rotation-and-mlb-payroll",
+          "title": "Clay Holmes, Dodgers Reportedly Agree to Contract After Cubs Stint, Updated Rotation and MLB Payroll",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsgt1M-RNRmSZkgvxW1ggfpt5WA5MlvlA6MzouhxHvkRhVjBJzDITKzuWe_CY"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/dodgers-working-towards-deal-with-clay-holmes",
+          "title": "Dodgers ‘working towards’ deal with Clay Holmes",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgoT1K_-Vn55xdmcOiGHJv-bNnSfbZx4kBgnpeWxLO_9kkfuL5m1xJDvzVhPI"
+        }
+      ]
+    },
+    {
+      "query": "be stock",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T21:00:00Z",
+      "related_news_urls": [
+        "https://www.barrons.com/articles/bloom-energy-stock-buy-cf81a60f",
+        "https://www.barchart.com/story/news/9058682/how-to-play-bloom-energy-stock-after-its-nvidia-fueled-rally-gives-way-to-wild-swings",
+        "https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6ZC-UJ1xONGAgZPrrIexDEM6SRAigsLLu5t3yxGZ7F9jWpCylAZUU0xeFlAo",
+      "image_credit": "Barron's",
+      "news": [
+        {
+          "url": "https://www.barrons.com/articles/bloom-energy-stock-buy-cf81a60f",
+          "title": "Bloom Energy Stock Is on Sale After Its Plunge. Wall Street Is Ready to Pounce.",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6ZC-UJ1xONGAgZPrrIexDEM6SRAigsLLu5t3yxGZ7F9jWpCylAZUU0xeFlAo"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/9058682/how-to-play-bloom-energy-stock-after-its-nvidia-fueled-rally-gives-way-to-wild-swings",
+          "title": "How to Play Bloom Energy Stock After Its Nvidia-Fueled Rally Gives Way to Wild Swings",
+          "publisher": "Barchart.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGahcjTIOMMYqg0647eXgexTtDAx-69ht5lojG0Lpu1GYe4NW5Si7N1W7EmU0"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/11/29/meet-the-industrial-stock-that-soared-18-the-day-jensen-huang-returned/",
+          "title": "Meet the Industrial Stock That Soared 18% the Day Jensen Huang Returned",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvu9Ydk_Ys-fi_RhKnk2ltNnDZBoNHSaMobX64mBHeR10vU2mhcNELLaQE078"
+        }
+      ]
+    },
+    {
+      "query": "forbes 30 under 30",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T21:00:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/",
+        "https://thehill.com/media/6248184-bankman-fried-shkreli-forbes-hall-shame/",
+        "https://www.huffpost.com/entry/forbes-30-under-30-hall-of-shame_n_6b0da76be4b075a289b2aa61"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTuIn2JwnlTQRbAvLnMQ3ChI_61Ygn9bhAibrBrP7A5BnjvfwnujwUfEA5mZ0",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/alexyork/2026/11/29/30-under-30-hall-of-shame/",
+          "title": "30 Under 30 Hall Of Shame",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTuIn2JwnlTQRbAvLnMQ3ChI_61Ygn9bhAibrBrP7A5BnjvfwnujwUfEA5mZ0"
+        },
+        {
+          "url": "https://thehill.com/media/6248184-bankman-fried-shkreli-forbes-hall-shame/",
+          "title": "Bankman-Fried, Shkreli among Forbes ‘30 Under 30 Hall of Shame’ list",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXsztb75cRcX7mL4Q0gzwfaNssOZ9CfjYM3phuKcvzcMkf_uQH1mC-kwLtM7c"
+        },
+        {
+          "url": "https://www.huffpost.com/entry/forbes-30-under-30-hall-of-shame_n_6b0da76be4b075a289b2aa61",
+          "title": "Forbes Owns Up To ‘30 Under 30’ Fails With Ruthless New List",
+          "publisher": "HuffPost",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ48alQc623gd9CHmp2fQHqgje2CYGduCwHb9oQdwQnmu9SnX2ckQvoSyx1aQ"
+        }
+      ]
+    },
+    {
+      "query": "inspire brands",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T20:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/article/the-ceo-behind-dunkin-arbys-and-buffalo-wild-wings-is-walking-away-from-his-restaurant-empire-174711044.html",
+        "https://www.businesswire.com/news/home/20261130784781/en/Inspire-Brands-Announces-Scott-Murphy-as-Chief-Executive-Officer",
+        "https://www.bizjournals.com/atlanta/news/2026/11/30/inspire-brands-ceo-paul-brown-scott-murphy.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPHIcNT9_M60IG_VNH_r2FaSt991-GeMZzjw3Xibd2RMevCwW2iuu3bl_tVG0",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/article/the-ceo-behind-dunkin-arbys-and-buffalo-wild-wings-is-walking-away-from-his-restaurant-empire-174711044.html",
+          "title": "The CEO behind Dunkin', Arby's, and Buffalo Wild Wings is walking away from his restaurant empire",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPHIcNT9_M60IG_VNH_r2FaSt991-GeMZzjw3Xibd2RMevCwW2iuu3bl_tVG0"
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20261130784781/en/Inspire-Brands-Announces-Scott-Murphy-as-Chief-Executive-Officer",
+          "title": "Inspire Brands Announces Scott Murphy as Chief Executive Officer",
+          "publisher": "Business Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7v78tcONIFk6RDrC0JTZIiERfMgbEOKe-gosfpS416KNoHhelxQTP-jazNAc"
+        },
+        {
+          "url": "https://www.bizjournals.com/atlanta/news/2026/11/30/inspire-brands-ceo-paul-brown-scott-murphy.html",
+          "title": "Inspire Brands CEO Paul Brown steps down after medical leave of absence ahead of planned IPO",
+          "publisher": "The Business Journals",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMTgHwguSducdWBOyImBNAyuh5bnzsdB2V1LzPjI-R3GX0kNc6a_7lwtv07eM"
+        }
+      ]
+    },
+    {
+      "query": "lake tahoe earthquake",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T20:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html",
+        "https://www.kolotv.com/2026/11/30/486-earthquake-strikes-near-fallon/",
+        "https://www.carsonnow.org/11/30/2026/did-you-feel-it-4-8-magnitude-earthquake-near-silver-springs"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR03qPl92fhP_n8SKjJLDvIevtGFqCGkuwLA0c14FqvgO5aGYH3oJgZfUAJs-I",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/interactive/2026/11/30/us/earthquake-nevada-reno.html",
+          "title": "Map: 4.4-Magnitude Earthquake Shakes Nevada",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR03qPl92fhP_n8SKjJLDvIevtGFqCGkuwLA0c14FqvgO5aGYH3oJgZfUAJs-I"
+        },
+        {
+          "url": "https://www.kolotv.com/2026/11/30/486-earthquake-strikes-near-fallon/",
+          "title": "4.86 earthquake strikes near Fallon",
+          "publisher": "KOLO | 8 News Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkLtv2piqgiaDEz4WdLgdkij8ON6OBNDPRB1bmvfw3KdNubL1WhdsP5w3miKY"
+        },
+        {
+          "url": "https://www.carsonnow.org/11/30/2026/did-you-feel-it-4-8-magnitude-earthquake-near-silver-springs",
+          "title": "Did you feel it? 4.8 magnitude earthquake near Silver Springs",
+          "publisher": "Carson Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyT715clDTmgNl8C8AjkoklylS-v_Bgc5ZDZpkLRwCgJqLASD6WZ60pxdVhG4"
+        }
+      ]
+    },
+    {
+      "query": "original bearista glass cold cup",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T20:40:00Z",
+      "related_news_urls": [
+        "https://about.starbucks.com/stories/2026/starbucks-launches-snowcap-marshmallow-drink-collection-and-original-bearista-glass-cold-cup/",
+        "https://people.com/starbucks-snowcap-marshmallow-drinks-are-coming-this-week-and-we-tried-them-12280571",
+        "https://www.yahoo.com/lifestyle/food-drink/articles/marshmallow-cold-foam-starbucks-big-191439848.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQihPTQE2vDXmoKTU-bS0TFXrM50USpDEaUg67X6fsyOn_V5-ZbcvuOSplaX9M",
+      "image_credit": "Starbucks",
+      "news": [
+        {
+          "url": "https://about.starbucks.com/stories/2026/starbucks-launches-snowcap-marshmallow-drink-collection-and-original-bearista-glass-cold-cup/",
+          "title": "Starbucks launches Snowcap Marshmallow drink collection and Original Bearista Glass Cold Cup",
+          "publisher": "Starbucks",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQihPTQE2vDXmoKTU-bS0TFXrM50USpDEaUg67X6fsyOn_V5-ZbcvuOSplaX9M"
+        },
+        {
+          "url": "https://people.com/starbucks-snowcap-marshmallow-drinks-are-coming-this-week-and-we-tried-them-12280571",
+          "title": "Starbucks’ Snowcap Marshmallow Drinks Are Coming This Week — and We Tried Them",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPCL5VDZonqvcw0Ep5yfRbsfVTA6RjMzUxTiEkbvcCNucCoL6Loy7DjNs6-3o"
+        },
+        {
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/marshmallow-cold-foam-starbucks-big-191439848.html",
+          "title": "Marshmallow cold foam is Starbucks' big holiday move this year — here's what's new",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGFDKln_gO4MDWlCwIg3Y6uIg3DvyBr6rxYL21MhqHUP3aGea4D36PHYXzy3k"
+        }
+      ]
+    },
+    {
+      "query": "deportation",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T20:20:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
@@ -46,33 +291,33 @@
       "approx_searches": "500+",
       "published_at": "2026-11-30T20:20:00Z",
       "related_news_urls": [
-        "https://www.mlb.com/news/steven-okert-contract-with-twins",
-        "https://www.nytimes.com/athletic/7819717/2026/11/30/twins-sign-steven-okert-mlb-contract-free-agency/",
-        "https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html"
+        "https://www.mlb.com/news/taj-bradley-extension-with-twins",
+        "https://sports.yahoo.com/mlb/articles/twins-lefty-reliever-signing-steven-204022788.html",
+        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/twins-sign-reliever-okert-to-a-one-year-deal"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVq96b-vYSguSAl0hj4yAeh6odMVxZ6uMnBjFv5MQozL-YPX6xPMI_J1sIdbM",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSohKY49O_-kxzt8f3eJYvSSO92dBHgoY8jcRsAtCn7RuSs1xj8ZLDrkTASPZw",
       "image_credit": "MLB.com",
       "news": [
         {
-          "url": "https://www.mlb.com/news/steven-okert-contract-with-twins",
-          "title": "LHP Okert agrees with Twins on one-year deal with club option (source)",
+          "url": "https://www.mlb.com/news/taj-bradley-extension-with-twins",
+          "title": "Breakout hurler Bradley, Twins agree on 5-year extension (report)",
           "publisher": "MLB.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVq96b-vYSguSAl0hj4yAeh6odMVxZ6uMnBjFv5MQozL-YPX6xPMI_J1sIdbM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSohKY49O_-kxzt8f3eJYvSSO92dBHgoY8jcRsAtCn7RuSs1xj8ZLDrkTASPZw"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7819717/2026/11/30/twins-sign-steven-okert-mlb-contract-free-agency/",
-          "title": "Twins’ bullpen gets stronger with addition of Steven Okert: Source",
-          "publisher": "The New York Times",
+          "url": "https://sports.yahoo.com/mlb/articles/twins-lefty-reliever-signing-steven-204022788.html",
+          "title": "Twins get their lefty reliever by signing Steven Okert as spending continues",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7sfOannc4oy-uyaTx5-c3THGhRQLZufjdwNUALNSXJvRvFaUiyhfhuE54eik"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgVWvUEPSaN6ePROOa2rGQWGQ_EsCtdUBZHy6XRHXVIkm5PRkppo9DOkZiYD4"
         },
         {
-          "url": "https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html",
-          "title": "Twins, Steven Okert Nearing Deal",
-          "publisher": "MLB Trade Rumors",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-30/twins-sign-reliever-okert-to-a-one-year-deal",
+          "title": "Twins sign reliever Okert to a one-year deal",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbRPb331X8TamZnZfuYtAskLYYyBpumFDv71aBxjLmq2cp2c9IEB-mnjhK7Rk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw3P1_ngq8Kf5qyNSVcJ0KJ-Qf99Hd4Ig7DVcB2m5Eo7uqIFfN14BnE_0Wu7w"
         }
       ]
     },
@@ -108,251 +353,6 @@
           "publisher": "Reno Gazette Journal",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-eo80D_5Uo69k7D45wKjAgkpngw5FkAHuwgArSEc038__XQb6Zm2R6D5iytw"
-        }
-      ]
-    },
-    {
-      "query": "ftc",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T20:00:00Z",
-      "related_news_urls": [
-        "https://fortune.com/article/what-is-the-amazon-ftc-settlement-who-qualifies-how-to-get-paid/",
-        "https://www.knoe.com/2026/11/23/bbb-how-spot-fake-amazon-prime-refund-scams/",
-        "https://ua.news/en/dovkolo-svitu/u-ssha-maksimalne-vidshkoduvannia-amazon-prime-zbilshili-do-200-fortune"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWs9o0a1TLQ-Wu_RHGX3Rgr4uS8Cy-hyx-JvTWEqZvyTpOg7M3zLcUvzMm1O8",
-      "image_credit": "Fortune",
-      "news": [
-        {
-          "url": "https://fortune.com/article/what-is-the-amazon-ftc-settlement-who-qualifies-how-to-get-paid/",
-          "title": "Amazon is cutting checks to millions of customers as part of a $2.5 billion FTC settlement. Here's who qualifies and how to get paid",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWs9o0a1TLQ-Wu_RHGX3Rgr4uS8Cy-hyx-JvTWEqZvyTpOg7M3zLcUvzMm1O8"
-        },
-        {
-          "url": "https://www.knoe.com/2026/11/23/bbb-how-spot-fake-amazon-prime-refund-scams/",
-          "title": "BBB: How to spot fake Amazon Prime refund scams",
-          "publisher": "KNOE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCuPmAXWSIvGff2xKy7kUUOPhXrT8xhSMYRdOm3tjLfUA4S5XqdoPpgl33TFk"
-        },
-        {
-          "url": "https://ua.news/en/dovkolo-svitu/u-ssha-maksimalne-vidshkoduvannia-amazon-prime-zbilshili-do-200-fortune",
-          "title": "Maximum Amazon Prime refund in the US increased to $200 — Fortune",
-          "publisher": "UA.NEWS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTB9F8nUC1oN2auK436Q-JMSuOlps-L37CdOCMDJKdVDdyzjBTx5LmhwE4v480"
-        }
-      ]
-    },
-    {
-      "query": "lausd",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T20:00:00Z",
-      "related_news_urls": [
-        "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
-        "https://www.npr.org/2026/11/29/nx-s1-6055693/lausd-becomes-the-largest-school-district-to-join-the-fight-against-google-ai",
-        "https://www.yahoo.com/news/us/articles/connecticut-schools-managing-students-access-100000548.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp6YXrvMunlltu4jm2-eK1Q1J3JOZHuvV_WS6YOGYqlg5GiRZ9x_uzLlmS0Uw",
-      "image_credit": "Los Angeles Times",
-      "news": [
-        {
-          "url": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
-          "title": "LAUSD blocks Google AI, despite tech giant’s move to pressure schools to go all in",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp6YXrvMunlltu4jm2-eK1Q1J3JOZHuvV_WS6YOGYqlg5GiRZ9x_uzLlmS0Uw"
-        },
-        {
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6055693/lausd-becomes-the-largest-school-district-to-join-the-fight-against-google-ai",
-          "title": "LAUSD becomes the largest school district to join the fight against Google AI",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/connecticut-schools-managing-students-access-100000548.html",
-          "title": "How Connecticut schools are managing students' access to AI as Google announces changes",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9bIw6F_9HWSQbEdimg7a8rHirVMi_PEI2L4zIBp-4kCjdLL7UwmvV_JRmRi8"
-        }
-      ]
-    },
-    {
-      "query": "walker lyons",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T20:00:00Z",
-      "related_news_urls": [
-        "https://people.com/dancing-with-the-stars-rylee-arnold-confirms-split-walker-lyons-12289024",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/30/dancing-with-the-stars-rylee-arnold-walker-lyons-break-up/93021809007/",
-        "https://www.yahoo.com/entertainment/tv/articles/dwts-rylee-arnold-shuts-down-193020457.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskEr_2ErCL4jciYpAcPAEtK9aTFxjbRglLKLX0vUjPGCRtigrccSpRn8MX0o",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/dancing-with-the-stars-rylee-arnold-confirms-split-walker-lyons-12289024",
-          "title": "‘Dancing with the Stars’ Rylee Arnold Confirms Split from Walker Lyons After 2 Years of Dating",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskEr_2ErCL4jciYpAcPAEtK9aTFxjbRglLKLX0vUjPGCRtigrccSpRn8MX0o"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/30/dancing-with-the-stars-rylee-arnold-walker-lyons-break-up/93021809007/",
-          "title": "'Dancing with the Stars' pro Rylee Arnold announces split from Walker Lyons",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnZZ5ckrWnpv9wqGrqMCCawipFe6kzyHcHoHCo_RiwKSYhNUGeCUt_CIxRy8A"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/dwts-rylee-arnold-shuts-down-193020457.html",
-          "title": "‘DWTS’: Rylee Arnold Shuts Down Connor Wood Romance Rumors",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiieCTC5qeMCgtfJZq1wrNdV_5laR7k68pxmMg206tgjtDukb6GhBFIGzQyjw"
-        }
-      ]
-    },
-    {
-      "query": "rockstar gta 6 dlc expansion",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T20:00:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
-        "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
-        "https://demokratis.co.id/en/rockstar-gta6-content-expansion"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22CX_xgQ_eDhybFalynsoEZwWEuUU3tFqtaUXRyo68fap3n5MEM-b9uXTuSo",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
-          "title": "‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22CX_xgQ_eDhybFalynsoEZwWEuUU3tFqtaUXRyo68fap3n5MEM-b9uXTuSo"
-        },
-        {
-          "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
-          "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
-          "publisher": "Kotaku",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmhsWV2bO7PjTWFhrpThTtZpiwCl2MvphJLXpRK1VSjwuU7_FqMNikxFqwf-o"
-        },
-        {
-          "url": "https://demokratis.co.id/en/rockstar-gta6-content-expansion",
-          "title": "Rockstar Plans Faster GTA 6 Content Expansion",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsIF4JxrktA7KAWdvUbCGAvOenplTtzxwTC9RXJ8g1Ha0V3a-ROSKA2OaRsog"
-        }
-      ]
-    },
-    {
-      "query": "aeropuerto internacional de miami",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T19:50:00Z",
-      "related_news_urls": [
-        "https://www.local10.com/espanol/2026/11/30/viajeros-del-dia-de-accion-de-gracias-regresan-al-sur-de-florida/",
-        "https://www.infobae.com/estados-unidos/2026/11/30/caos-en-los-aeropuertos-de-miami-y-fort-lauderdale-mas-de-650-vuelos-sufren-demoras/",
-        "https://www.cubaenmiami.com/54-vuelos-cancelados-y-674-retrasados-en-aeropuerto-de-miami-y-fort-lauderdale-en-el-regreso-de-accion-de-gracias/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVQwtL5MdiWFWCmQBGa3Y38w0zL45S7ZxgBUMrtPiAtUr-uq6QYWomu5qo6XE",
-      "image_credit": "WPLG Local 10",
-      "news": [
-        {
-          "url": "https://www.local10.com/espanol/2026/11/30/viajeros-del-dia-de-accion-de-gracias-regresan-al-sur-de-florida/",
-          "title": "Viajeros del Día de Acción de Gracias regresan al sur de Florida",
-          "publisher": "WPLG Local 10",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVQwtL5MdiWFWCmQBGa3Y38w0zL45S7ZxgBUMrtPiAtUr-uq6QYWomu5qo6XE"
-        },
-        {
-          "url": "https://www.infobae.com/estados-unidos/2026/11/30/caos-en-los-aeropuertos-de-miami-y-fort-lauderdale-mas-de-650-vuelos-sufren-demoras/",
-          "title": "Caos en los aeropuertos de Miami y Fort Lauderdale: más de 650 vuelos sufrieron demoras",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF2pN-lBZcVVjzcRr29RldVLAoz972rX252Xli18CnJf7idqV7c_uIz_6JAAk"
-        },
-        {
-          "url": "https://www.cubaenmiami.com/54-vuelos-cancelados-y-674-retrasados-en-aeropuerto-de-miami-y-fort-lauderdale-en-el-regreso-de-accion-de-gracias/",
-          "title": "54 vuelos cancelados y 674 retrasados en aeropuerto de Miami y Fort Lauderdale en el regreso de Acción de Gracias",
-          "publisher": "Cuba en Miami",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIz8-A4kUDgtWYlob2wrYe-sMea0CdRIKQtoPzrXVOMeJK7xcf-W5ZLbaAYnE"
-        }
-      ]
-    },
-    {
-      "query": "copa mundial de fútbol sub-17",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-30T19:50:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17571699/mexico-vs-argentina-cuando-y-donde-ver-mundial-sub17",
-        "https://es.concacaf.com/competitions/under-17-qualifiers/news/mexico-cayo-ante-argentina-en-los-dieciseisavos-de-final",
-        "https://www.tudn.com/futbol/mundial-sub-17/mexico-vs-argentina-en-vivo-por-la-copa-mundial-fifa-sub-17-minuto-a-minuto-partido"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-wu7RfI7XkJDh34yCSiGTkqUVnuPIgqyDPL71kesgla1QhcQp4P0T7NndeIc",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17571699/mexico-vs-argentina-cuando-y-donde-ver-mundial-sub17",
-          "title": "México vs Argentina: ¿Cuándo y cómo ver, Mundial Sub 17?",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-wu7RfI7XkJDh34yCSiGTkqUVnuPIgqyDPL71kesgla1QhcQp4P0T7NndeIc"
-        },
-        {
-          "url": "https://es.concacaf.com/competitions/under-17-qualifiers/news/mexico-cayo-ante-argentina-en-los-dieciseisavos-de-final",
-          "title": "México cayó ante Argentina en los dieciseisavos de final",
-          "publisher": "Concacaf | Official Website",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS62icTUEHuGyLFzEAQNO3bdeYv0HoRx9P009LdMULnLgiNXpOM17yfVxffQ-U"
-        },
-        {
-          "url": "https://www.tudn.com/futbol/mundial-sub-17/mexico-vs-argentina-en-vivo-por-la-copa-mundial-fifa-sub-17-minuto-a-minuto-partido",
-          "title": "¡Humillante! Argentina golea y elimina a México en Mundial Sub-17",
-          "publisher": "TUDN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGC5Y-O5lHF86dOi8MS6peWkEHhFrfpwt-eyko3XEGIoK05GSZaFpMawNOG5k"
-        }
-      ]
-    },
-    {
-      "query": "benfica vs famalicão",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T19:40:00Z",
-      "related_news_urls": [
-        "https://www.abola.pt/futebol/jogo/benfica-famalicao-11216356/liveblog",
-        "https://sapo.pt/artigo/diablito-a-solta-na-luz-ai-esta-o-tao-aguardado-golo-para-echeverri-video-6b0dddc251c078463fa115d6",
-        "https://maisfutebol.iol.pt/jogo/aominuto/benfica/famalicao/13838236"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVA1nNKMp2SsLYMuuoXODfr8lhJmgjDWwF46DIJXYb45MNZozv78d_x5TzPW4",
-      "image_credit": "A Bola",
-      "news": [
-        {
-          "url": "https://www.abola.pt/futebol/jogo/benfica-famalicao-11216356/liveblog",
-          "title": "Benfica-Famalicão: siga aqui o jogo na Luz",
-          "publisher": "A Bola",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVA1nNKMp2SsLYMuuoXODfr8lhJmgjDWwF46DIJXYb45MNZozv78d_x5TzPW4"
-        },
-        {
-          "url": "https://sapo.pt/artigo/diablito-a-solta-na-luz-ai-esta-o-tao-aguardado-golo-para-echeverri-video-6b0dddc251c078463fa115d6",
-          "title": "Diablito à solta na Luz: aí está o tão aguardado golo para Echeverri (vídeo)",
-          "publisher": "SAPO",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh3LvKzNxTIQkAcJfGCF9_jgUbCZZokaTYZmc-O7qEVyJMjrQ060yvG__QU78"
-        },
-        {
-          "url": "https://maisfutebol.iol.pt/jogo/aominuto/benfica/famalicao/13838236",
-          "title": "Benfica X Famalicão - AO MINUTO",
-          "publisher": "Maisfutebol",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcbRqo8id4kyQvsIQRcse54FBWuy9qh7iUMagrKrD1BhfsY3gU5WujdTh9NIM"
         }
       ]
     }
