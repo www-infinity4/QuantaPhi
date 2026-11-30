@@ -3,340 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T03:01:21.549152Z",
+  "checked_at": "2026-11-30T03:35:10.925613Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "mendoza",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T02:40:00Z",
+      "query": "tsunami warning",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-30T03:20:00Z",
       "related_news_urls": [
-        "https://delsurdiario.com/deportes/desamparados-y-pacifico-ya-pusieron-los-once-para-ir-por-la-corona-en-general-alvear",
-        "https://www.mendozapost.com/deportes/pacifico-alvear-a-la-final-vencio-desamparados-va-por-ascenso-federal-a/",
-        "https://telesoldiario.com/deportes/por-la-gloria-por-los-que-esperan-en-puyuta-y-por-los-que-se-fueron-desamparados-no-afloje-y-vaya-por-todo"
+        "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
+        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
+        "https://laist.com/news/climate-environment/earthquake-off-manhattan-beach"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ujRCqX1R3Wr4d2WA0g5F9TuOauKyBUy7JYxhLZIQzrKAnGfZ9SBg4T3U-8I",
-      "image_credit": "Del Sur Diario",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
+      "image_credit": "NBC Los Angeles",
       "news": [
         {
-          "url": "https://delsurdiario.com/deportes/desamparados-y-pacifico-ya-pusieron-los-once-para-ir-por-la-corona-en-general-alvear",
-          "title": "Desamparados y Pacífico ya pusieron los once para ir por la corona en General Alvear",
-          "publisher": "Del Sur Diario",
+          "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
+          "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
+          "publisher": "NBC Los Angeles",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ujRCqX1R3Wr4d2WA0g5F9TuOauKyBUy7JYxhLZIQzrKAnGfZ9SBg4T3U-8I"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w"
         },
         {
-          "url": "https://www.mendozapost.com/deportes/pacifico-alvear-a-la-final-vencio-desamparados-va-por-ascenso-federal-a/",
-          "title": "¡Pacífico a la final! El Lobo Alvearense quedó a un paso del ascenso al Federal A",
-          "publisher": "Mendoza Post",
+          "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
+          "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
+          "publisher": "KTLA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJXuJ_wGCSABerT6MXpQbNc7Xa3J-J-ZYr9w5IaEJyiNNNrw9pU8d2tPRgJc0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg"
         },
         {
-          "url": "https://telesoldiario.com/deportes/por-la-gloria-por-los-que-esperan-en-puyuta-y-por-los-que-se-fueron-desamparados-no-afloje-y-vaya-por-todo",
-          "title": "Por la gloria, por los que esperan en Puyuta y por los que se fueron, Desamparados no afloje y vaya por todo",
-          "publisher": "TeleSol Diario",
+          "url": "https://laist.com/news/climate-environment/earthquake-off-manhattan-beach",
+          "title": "Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks",
+          "publisher": "LAist",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJt6ThmaVeG1Ebis9AEwa87WXy6MA193gCIRrGIBB4y2yr7wb-1HCBi2x0wV8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS19hec913oEinoUDNZg7nm30D9TUWHrscgG8_h5dWepH9Z-NS1BICJvjdd4IM"
         }
       ]
     },
     {
-      "query": "c.d. guadalajara",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T02:40:00Z",
-      "related_news_urls": [
-        "https://www.tudn.com/futbol/liga-mx/chivas-presenta-jersey-alternativo-homenaje-seleccion-mexicana",
-        "https://www.excelsior.com.mx/deportes/chivas-estrena-jersey-verde-estadio-akron-pachuca-video",
-        "https://www.mediotiempo.com/futbol/liga-mx/chivas-de-verde-filtran-posible-jersey-especial-por-la-seleccion-mexicana"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL73MjR2lFLOVWqru347HWFqLJK7PMT-jSgtBohMilDPsWhZpbHBFGPjFewhg",
-      "image_credit": "TUDN",
-      "news": [
-        {
-          "url": "https://www.tudn.com/futbol/liga-mx/chivas-presenta-jersey-alternativo-homenaje-seleccion-mexicana",
-          "title": "¡Con los colores del Tri! Chivas presenta su nueva camiseta",
-          "publisher": "TUDN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL73MjR2lFLOVWqru347HWFqLJK7PMT-jSgtBohMilDPsWhZpbHBFGPjFewhg"
-        },
-        {
-          "url": "https://www.excelsior.com.mx/deportes/chivas-estrena-jersey-verde-estadio-akron-pachuca-video",
-          "title": "Chivas estrena su jersey verde en el Estadio Akron ante Pachuca (VIDEO)",
-          "publisher": "Excélsior",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVRd0wuvpsrnP-XaxvXsrnBNNgXwqVRqhu0MmiZqPl6B2FK88nYbvRACqXBpo"
-        },
-        {
-          "url": "https://www.mediotiempo.com/futbol/liga-mx/chivas-de-verde-filtran-posible-jersey-especial-por-la-seleccion-mexicana",
-          "title": "¿Chivas se vestiría de verde? Se filtra posible jersey especial del Rebaño Sagrado",
-          "publisher": "Mediotiempo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_Ldq93gTw1Zh9g-CctVhbxXLMQoX9T7nkSYEHX3_YnWXbo_K6nmUQ02c4vRI"
-        }
-      ]
-    },
-    {
-      "query": "ty france",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T02:30:00Z",
-      "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
-        "https://www.mlb.com/video/ty-france-reportedly-re-signs-with-padres",
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-29/report-cardinals-extend-alec-burleson-for-55mm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ09bsK5AUf5Y5B78GW1NfQZUBJNurhThYBPEYr9nCE5VMIUBfFy0EJMwKBjUQ",
-      "image_credit": "MLB Trade Rumors",
-      "news": [
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/padres-close-to-agreement-with-ty-france.html",
-          "title": "Padres Close To Agreement With Ty France",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ09bsK5AUf5Y5B78GW1NfQZUBJNurhThYBPEYr9nCE5VMIUBfFy0EJMwKBjUQ"
-        },
-        {
-          "url": "https://www.mlb.com/video/ty-france-reportedly-re-signs-with-padres",
-          "title": "Ty France reportedly re-signs with Padres",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCZAfLibKw8hZH0W_vOjPusxeU18HpVNsBFF-p8Jf8y-1iAHN8PwSPeGzGxnk"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-29/report-cardinals-extend-alec-burleson-for-55mm",
-          "title": "Report: Cardinals extend Alec Burleson for $55MM",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM6vLQK5UngXYx9-ZTJRlGCz10XceJHW4TsY797vTlA2rBv9HhAEOdQZ14nHQ"
-        }
-      ]
-    },
-    {
-      "query": "alec burleson",
+      "query": "bethesda fallout",
       "approx_searches": "500+",
-      "published_at": "2026-11-30T02:30:00Z",
+      "published_at": "2026-11-30T03:20:00Z",
       "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/11/cardinals-extend-alec-burleson.html",
-        "https://blogredmachine.com/alec-burleson-cardinals-extension-talks-could-set-tricky-benchmark-reds",
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-22/cardinals-burleson-share-interest-in-extension"
+        "https://www.yahoo.com/entertainment/movies/articles/obsidian-works-fallout-again-bethesda-130255106.html",
+        "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
+        "https://insider-gaming.com/bethesda-not-forcing-volume/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXB6iLzhBRPpTji5akRGW5MQTHuBtN1ene8PoVpdMouQpdM2Zl4FvZUUqh90g",
-      "image_credit": "MLB Trade Rumors",
-      "news": [
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/cardinals-extend-alec-burleson.html",
-          "title": "Cardinals Extend Alec Burleson",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXB6iLzhBRPpTji5akRGW5MQTHuBtN1ene8PoVpdMouQpdM2Zl4FvZUUqh90g"
-        },
-        {
-          "url": "https://blogredmachine.com/alec-burleson-cardinals-extension-talks-could-set-tricky-benchmark-reds",
-          "title": "Alec Burleson-Cardinals extension talks could set a tricky benchmark for the Reds",
-          "publisher": "Blog Red Machine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYGY3FjPN6-2kUV_p9IJWnvW8WFvXKYbrDl9_LuKR2fi0vz58O88esGej4-Ug"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-11-22/cardinals-burleson-share-interest-in-extension",
-          "title": "Cardinals, Burleson share interest in extension",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM6vLQK5UngXYx9-ZTJRlGCz10XceJHW4TsY797vTlA2rBv9HhAEOdQZ14nHQ"
-        }
-      ]
-    },
-    {
-      "query": "matt gay",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T02:30:00Z",
-      "related_news_urls": [
-        "https://www.profootballrumors.com/2026/11/raiders-work-out-younghoe-koo-2-other-kickers"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuHVrRb9RwTSWYTpLqm2EswJl3mtxc28hWYUUqe74BrpbvSjpqPjzhru5j_w8",
-      "image_credit": "NFL Rumors - ProFootballRumors.com",
-      "news": [
-        {
-          "url": "https://www.profootballrumors.com/2026/11/raiders-work-out-younghoe-koo-2-other-kickers",
-          "title": "Raiders Work Out Younghoe Koo, 2 Other Kickers",
-          "publisher": "NFL Rumors - ProFootballRumors.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuHVrRb9RwTSWYTpLqm2EswJl3mtxc28hWYUUqe74BrpbvSjpqPjzhru5j_w8"
-        }
-      ]
-    },
-    {
-      "query": "mlb free agents",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T02:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mlb/live/mlb-free-agency-news-live-updates-best-available-171409867.html",
-        "https://www.espn.com/mlb/story/_/id/50599090/sources-free-agent-kevin-gausman-tigers-reach-deal",
-        "https://www.nytimes.com/athletic/7813054/2026/11/25/kevin-gausman-signs-with-detroit-tigers-source/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB-73iSJzgCXT7h9zMQ5mTEbqWIeBL8qe0tsYyvJi5ORDzFMmQXKznrR6kUXs",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mlb/live/mlb-free-agency-news-live-updates-best-available-171409867.html",
-          "title": "MLB free agency news, live updates: Padres go on spending spree, sign Seiya Suzuki, Michael King, Bryan Abreu in flurry of moves Sunday",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB-73iSJzgCXT7h9zMQ5mTEbqWIeBL8qe0tsYyvJi5ORDzFMmQXKznrR6kUXs"
-        },
-        {
-          "url": "https://www.espn.com/mlb/story/_/id/50599090/sources-free-agent-kevin-gausman-tigers-reach-deal",
-          "title": "Sources: Free agent Kevin Gausman, Tigers reach 1-year, $25M deal",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk0smotzO1R6q6wOY9hA9FoYg1h2SdpN-7tZCxyMuSGnFbIGngI7MxPW5H5Lg"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7813054/2026/11/25/kevin-gausman-signs-with-detroit-tigers-source/",
-          "title": "Right-hander Kevin Gausman to sign with Detroit Tigers on 1-year, $25 million deal: Source - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQkPvnWe568r5RF6tdGMDMR1_Hqd_tn83O1f4Zb1UWPLK_dkUnZ7MX6ZpohV0"
-        }
-      ]
-    },
-    {
-      "query": "4 earthquakes",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T02:20:00Z",
-      "related_news_urls": [
-        "https://www.sciencealert.com/a-major-carbon-storage-project-has-been-linked-to-magnitude-4-earthquakes-35-kilometers-away",
-        "https://phys.org/news/2026-11-carbon-storage-wells-linked-earthquakes.html",
-        "https://ua.news/en/dovkolo-svitu/naukovtsi-poviazali-zakachuvannia-co2-v-kanadi-iz-zemletrusami-do-4-3-sciencealert"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT90xeaoafHEOEScm0Gj2kDenkYIKV272_HNlEmv2K8qFVx3KxJrbVCRiB946M",
-      "image_credit": "ScienceAlert",
-      "news": [
-        {
-          "url": "https://www.sciencealert.com/a-major-carbon-storage-project-has-been-linked-to-magnitude-4-earthquakes-35-kilometers-away",
-          "title": "A Major Carbon Storage Project Has Been Linked to Magnitude-4 Earthquakes 35 Kilometers Away",
-          "publisher": "ScienceAlert",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT90xeaoafHEOEScm0Gj2kDenkYIKV272_HNlEmv2K8qFVx3KxJrbVCRiB946M"
-        },
-        {
-          "url": "https://phys.org/news/2026-11-carbon-storage-wells-linked-earthquakes.html",
-          "title": "Carbon storage wells linked to earthquakes near Canadian city",
-          "publisher": "Phys.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRb7V5JB8OvCgkJ04X8Oafi2y-oQV1MJkmqOiwqfbZV5hG4lEBsdzVfudYcvzU"
-        },
-        {
-          "url": "https://ua.news/en/dovkolo-svitu/naukovtsi-poviazali-zakachuvannia-co2-v-kanadi-iz-zemletrusami-do-4-3-sciencealert",
-          "title": "Scientists link CO2 injection in Canada to earthquakes up to magnitude 4.3 — ScienceAlert",
-          "publisher": "UA.NEWS",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1Jikq72PIRmGiGtbUIGYBPxRCtegBCDHsFrNdGa01sNgiozXqId_GPGNT5jw"
-        }
-      ]
-    },
-    {
-      "query": "dell trump accounts",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T02:20:00Z",
-      "related_news_urls": [
-        "https://www.foxbusiness.com/politics/michael-dell-urges-parents-act-90-25m-trump-accounts-sit-unclaimed-we-can-do-better",
-        "https://finance.yahoo.com/small-business/articles/shockingly-few-americans-claimed-250-200838154.html",
-        "https://www.businessinsider.com/trump-accounts-unclaimed-michael-dell-2026-11"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJPTKCEX26GCYlE_x0-UKklfijDVBesXvwvnaNpxr994pFE1qlVPEx_uzGezA",
-      "image_credit": "Fox Business",
-      "news": [
-        {
-          "url": "https://www.foxbusiness.com/politics/michael-dell-urges-parents-act-90-25m-trump-accounts-sit-unclaimed-we-can-do-better",
-          "title": "Michael Dell urges parents to act as 90% of 25M Trump Accounts sit unclaimed: 'We can do better'",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJPTKCEX26GCYlE_x0-UKklfijDVBesXvwvnaNpxr994pFE1qlVPEx_uzGezA"
-        },
-        {
-          "url": "https://finance.yahoo.com/small-business/articles/shockingly-few-americans-claimed-250-200838154.html",
-          "title": "Shockingly few Americans have claimed $250 in Trump accounts for their kids, Michael Dell says",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDlh0_nUGbyNYpJE4X0qEZYDZBqO4Bij0Tuw92i3jXBh0dJfXursfrUTMZU8k"
-        },
-        {
-          "url": "https://www.businessinsider.com/trump-accounts-unclaimed-michael-dell-2026-11",
-          "title": "Michael Dell says over 90% of the Trump Accounts he funded are still unclaimed",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzzZ6nkEmRDHnYJqiRnegX2a4oQ76GYNlEkvf9oIN3wFYr-KurqADsYn0F_as"
-        }
-      ]
-    },
-    {
-      "query": "randy arozarena",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T02:20:00Z",
-      "related_news_urls": [
-        "https://www.si.com/mlb/randy-arozarena-riskiest-high-profile-free-agent",
-        "https://sodomojo.com/orioles-could-be-about-to-show-mariners-how-it-s-done-after-randy-arozarena-scoop",
-        "https://www.lonestarball.com/mlb-news/94726/free-agent-poll-randy-arozarena"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCH5Ky2UfIF6FGThbSrq4RVb8nHVEBXAaC_pxmufdKsbrxL1P5Zf8g5zZTlME",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/mlb/randy-arozarena-riskiest-high-profile-free-agent",
-          "title": "Why Randy Arozarena Is MLB’s Riskiest High-Profile Free Agent",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCH5Ky2UfIF6FGThbSrq4RVb8nHVEBXAaC_pxmufdKsbrxL1P5Zf8g5zZTlME"
-        },
-        {
-          "url": "https://sodomojo.com/orioles-could-be-about-to-show-mariners-how-it-s-done-after-randy-arozarena-scoop",
-          "title": "Orioles could be about to show Mariners how it’s done after Randy Arozarena scoop",
-          "publisher": "Sodo Mojo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm1rapcokJGpDclY4rL4vcpF4QoDzHuAtJ6pVn54lmuS4L9BrIaCo25wQavb4"
-        },
-        {
-          "url": "https://www.lonestarball.com/mlb-news/94726/free-agent-poll-randy-arozarena",
-          "title": "Free agent poll: Randy Arozarena",
-          "publisher": "Lone Star Ball",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEN6mz7fZerGhdh9y9wEur7RvwC0BrC2giucFarS5kf62lJ95qboaP45vRkiE"
-        }
-      ]
-    },
-    {
-      "query": "simone biles",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T02:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/simone-biles-stuns-custom-white-232636491.html",
-        "https://www.usmagazine.com/stylish/news/simone-biles-is-a-vision-in-white-for-husbands-colts-game/",
-        "https://peradaban.id/en/biles-owens-colts-game-support"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgq97PreXL7iQPIQ_GsfaSkXYIfXPhTX-7V8W0MLwBsuqm6ev7PwJIIV65qPc",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcXmsi-6Np3Yi3-imAWP_8wNfaq453G8i_Bi18i43ytE9-k1PjdTITQJnAVNY",
       "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/simone-biles-stuns-custom-white-232636491.html",
-          "title": "Simone Biles stuns in custom all-white Colts fit, $1.74k Balenciaga bag",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/obsidian-works-fallout-again-bethesda-130255106.html",
+          "title": "As Obsidian works on Fallout again, Bethesda boss says \"nobody's forcing anybody to build anything\"",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgq97PreXL7iQPIQ_GsfaSkXYIfXPhTX-7V8W0MLwBsuqm6ev7PwJIIV65qPc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcXmsi-6Np3Yi3-imAWP_8wNfaq453G8i_Bi18i43ytE9-k1PjdTITQJnAVNY"
         },
         {
-          "url": "https://www.usmagazine.com/stylish/news/simone-biles-is-a-vision-in-white-for-husbands-colts-game/",
-          "title": "Simone Biles Is a Vision in Winter White to Cheer on Husband Jonathan Owens’ Colts Game",
-          "publisher": "Us Weekly",
+          "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
+          "title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
+          "publisher": "PC Gamer",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnZ6GTP3VNLq3OJOqu6Zn9DJBHP5cKn3fb6KJbxzT94HMxasaGkTEiDOHEaF4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYxbM2dJ9vzzEcxTBr88kbs5SIgL6PYpL9I3VSy3b2G41Mxq1ccr2HiCIFLM4"
         },
         {
-          "url": "https://peradaban.id/en/biles-owens-colts-game-support",
-          "title": "Simone Biles Supports Jonathan Owens at Colts Giants Game",
-          "publisher": "Peradaban.id",
+          "url": "https://insider-gaming.com/bethesda-not-forcing-volume/",
+          "title": "Bethesda Exec Says Nobody Is Forced to Build What They Don’t Want to",
+          "publisher": "Insider Gaming",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuJxzYpg5ukWSHMIzvcTVvVlElydISSC0ILrOLwy3H_lqU1uIYvzCCwHwoKhQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkRTnGp8xFP5FZpMuqTYekM6_h0Y_PO4qfwtGhAqyBDvMYc8ZsPyYUuYa4YLI"
+        }
+      ]
+    },
+    {
+      "query": "airliner",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T03:20:00Z",
+      "related_news_urls": [
+        "https://simpleflying.com/why-airliners-stop-cruise/",
+        "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
+        "https://interestingengineering.com/military/china-stealth-fighter-airliner-display"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqrHtbYo6f0KSPLAjjIOV7DbA0jpB97TBDcqvRl62C9BgU6ulDqqyQ7Ff6nCo",
+      "image_credit": "Simple Flying",
+      "news": [
+        {
+          "url": "https://simpleflying.com/why-airliners-stop-cruise/",
+          "title": "Why Airliners Stop At About 560 MPH Instead Of Cruising Faster",
+          "publisher": "Simple Flying",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqrHtbYo6f0KSPLAjjIOV7DbA0jpB97TBDcqvRl62C9BgU6ulDqqyQ7Ff6nCo"
+        },
+        {
+          "url": "https://www.scmp.com/news/china/military/article/3376197/stealth-jets-warship-tours-what-watch-zhuhai-air-show",
+          "title": "From stealth jets to warship tours: what to watch at the Zhuhai air show",
+          "publisher": "South China Morning Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhZ54tq11r0LiM63KKSJnRen2jqc38F_3cRecA5X7TZMiQxpDdqVYifGrpaUw"
+        },
+        {
+          "url": "https://interestingengineering.com/military/china-stealth-fighter-airliner-display",
+          "title": "China puts stealth fighter, regional airliner on display; showcases effort to build aircraft industry",
+          "publisher": "Interesting Engineering",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAbAGrTESujxW8HHYX0zml6hxeKW5mtlk2EZqzecj9RXacifQSSBrCknwy3Q4"
+        }
+      ]
+    },
+    {
+      "query": "browns new stadium",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T03:10:00Z",
+      "related_news_urls": [
+        "https://chicagoyimby.com/2026/11/sister-cities-clevelands-new-football-stadium-leaves-empty-lakefront-site.html",
+        "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/",
+        "https://fox8.com/news/i-team/i-team-brook-park-officials-go-to-court-to-get-land-needed-for-new-browns-stadium-project/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7w9sSrpfF3JMpwD_QjGi1MOsWAX1UKBzfDD742KtdcjCtaSUtGF9DnckU7OY",
+      "image_credit": "Chicago YIMBY",
+      "news": [
+        {
+          "url": "https://chicagoyimby.com/2026/11/sister-cities-clevelands-new-football-stadium-leaves-empty-lakefront-site.html",
+          "title": "Sister Cities: Cleveland’s New Football Stadium Leaves Empty Lakefront Site",
+          "publisher": "Chicago YIMBY",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7w9sSrpfF3JMpwD_QjGi1MOsWAX1UKBzfDD742KtdcjCtaSUtGF9DnckU7OY"
+        },
+        {
+          "url": "https://neo-trans.blog/2026/11/27/new-browns-stadium-digs-deep/",
+          "title": "New Browns stadium digs deep",
+          "publisher": "NEOtrans",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmFc4sp32NmfEU5eJeZJ7EeSaqvbAlBhg-c28MZg4gg25biXVeBUISzlvnAmw"
+        },
+        {
+          "url": "https://fox8.com/news/i-team/i-team-brook-park-officials-go-to-court-to-get-land-needed-for-new-browns-stadium-project/",
+          "title": "I-Team: Brook Park officials go to court to get land needed for new Browns stadium project",
+          "publisher": "FOX 8 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJiIw9tGZGwtBUoQpCnHPdDcYQrqgdiDPRH7pSoWPds2MZOq8R7dFQgjJ-NZk"
+        }
+      ]
+    },
+    {
+      "query": "robert wagner",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T03:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hart-hart-star-robert-wagner-011545430.html",
+        "https://people.com/robert-wagner-remembers-natalie-wood-on-45th-anniversary-of-her-death-12274718",
+        "https://ew.com/robert-wagner-remembers-natalie-wood-45th-anniversary-death-12287647"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlOJo9GAxEWE5Z-4jMTEXufUpWP6r9GdWKGvoniEwZ-_P_-9WMwLf-h9chc5g",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hart-hart-star-robert-wagner-011545430.html",
+          "title": "Hart to Hart star Robert Wagner, 96, makes emotional confession about late wife Natalie Wood 45 years after her tragic death",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlOJo9GAxEWE5Z-4jMTEXufUpWP6r9GdWKGvoniEwZ-_P_-9WMwLf-h9chc5g"
+        },
+        {
+          "url": "https://people.com/robert-wagner-remembers-natalie-wood-on-45th-anniversary-of-her-death-12274718",
+          "title": "Robert Wagner Remembers Natalie Wood on the 45th Anniversary of Her Death",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3tQOz69C6SgDM6qtFuET5CvbdxJNSLWzaw_TzN-n0RKKoa45Sy1Vx2LAXmZ0"
+        },
+        {
+          "url": "https://ew.com/robert-wagner-remembers-natalie-wood-45th-anniversary-death-12287647",
+          "title": "Robert Wagner remembers wife Natalie Wood on 45th anniversary of her death",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOPfiYYesJSPUpWyFRdkKhqC79z_lIk_dhqvFAveCdmTnSrqNQNTVoVmRYfqA"
+        }
+      ]
+    },
+    {
+      "query": "sam elliott",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T03:10:00Z",
+      "related_news_urls": [
+        "https://collider.com/most-bingeable-western-shows/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/why-landman-star-sam-elliotts-165353610.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZOBXYRf1-pUUAqXiSQogh6S8sXsECv_9O8nVaRWKfcwBl-q4NNC56uUTeRg",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/most-bingeable-western-shows/",
+          "title": "The 6 Most Bingeable Western Series You Can Finish in a Weekend",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIZOBXYRf1-pUUAqXiSQogh6S8sXsECv_9O8nVaRWKfcwBl-q4NNC56uUTeRg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/why-landman-star-sam-elliotts-165353610.html",
+          "title": "Why Landman star Sam Elliott's wife once filed a restraining order against their only daughter",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_vV9IHHKkSrMypKOG__tkvtgqXoRGA1Ot0rrvrVXpQeK_EMAiZWxvLRuL_KU"
+        }
+      ]
+    },
+    {
+      "query": "partidos de liga mx",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T03:10:00Z",
+      "related_news_urls": [
+        "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
+        "https://www.mediotiempo.com/futbol/liga-mx/semifinales-liga-mx-apertura-2026-clasificados-y-cruces-al-momento",
+        "https://www.si.com/es-us/las-posibles-semifinales-del-apertura-2026-dependiendo-del-chivas-vs-pachuca"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPCPaKXk8bc1Vdk7sKBNwZMYkf74_SPO-hsW7Sd3ZjQdlfRrjQ-7snP1MAKxg",
+      "image_credit": "TUDN",
+      "news": [
+        {
+          "url": "https://www.tudn.com/futbol/liga-mx/liguilla-liga-mx-asi-son-las-posibles-combinaciones-para-los-partidos-de-semifinales",
+          "title": "Así son las posibles combinaciones para las Semifinales",
+          "publisher": "TUDN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPCPaKXk8bc1Vdk7sKBNwZMYkf74_SPO-hsW7Sd3ZjQdlfRrjQ-7snP1MAKxg"
+        },
+        {
+          "url": "https://www.mediotiempo.com/futbol/liga-mx/semifinales-liga-mx-apertura-2026-clasificados-y-cruces-al-momento",
+          "title": "Semifinales Liga MX Apertura 2026: Equipos clasificados y cruces AL MOMENTO",
+          "publisher": "Mediotiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVQZccBzeLA4OpvRjAp7PjQMglFMfQ_SWHb1zfPJ-vGiOScx1Gc9IlQTJfqi0"
+        },
+        {
+          "url": "https://www.si.com/es-us/las-posibles-semifinales-del-apertura-2026-dependiendo-del-chivas-vs-pachuca",
+          "title": "Las posibles semifinales del Apertura 2026 dependiendo del Chivas vs Pachuca",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo0ogeB9QKvHZ8HBALbJ3sHbXanc2HMd2xaVRgQ653gRHv3Q6qUEmaofBNGfY"
+        }
+      ]
+    },
+    {
+      "query": "hugo camberos",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T03:00:00Z",
+      "related_news_urls": [
+        "https://chivaspasion.bolavip.com/noticias/noticias-de-chivas-hoy-28-de-noviembre-hugo-camberos-cade-cowell-oussama-idrissi-gabriel-milito-y-benjamin-mora-ad1ow9L59LOC",
+        "https://cronicadelpoder.com/2026/11/28/aficion-de-chivas-se-lanza-contra-milito-por-borrar-a-hugo-camberos/",
+        "https://www.record.com.mx/video/aficionados-de-chivas-piden-la-entrada-de-camberos-2026112702364462743"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSty3ATr9DpRBR7bGQ0v_5vWujpCKGsJrUcrNQj0d-hqCuGD7TVkTrsl8zGSLQ",
+      "image_credit": "Rebaño Pasión",
+      "news": [
+        {
+          "url": "https://chivaspasion.bolavip.com/noticias/noticias-de-chivas-hoy-28-de-noviembre-hugo-camberos-cade-cowell-oussama-idrissi-gabriel-milito-y-benjamin-mora-ad1ow9L59LOC",
+          "title": "Noticias de Chivas HOY: Hugo Camberos, Cade Cowell, Oussama Idrissi y Benjamín Mora",
+          "publisher": "Rebaño Pasión",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSty3ATr9DpRBR7bGQ0v_5vWujpCKGsJrUcrNQj0d-hqCuGD7TVkTrsl8zGSLQ"
+        },
+        {
+          "url": "https://cronicadelpoder.com/2026/11/28/aficion-de-chivas-se-lanza-contra-milito-por-borrar-a-hugo-camberos/",
+          "title": "Afición de Chivas se lanza contra Milito por borrar a Hugo Camberos",
+          "publisher": "Crónica del Poder",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq0Hl0-PYr6mNc1hSSVdYv0zfxx29Y3yejeEqmV1gtG9PmGXODFgVKPh0PFZE"
+        },
+        {
+          "url": "https://www.record.com.mx/video/aficionados-de-chivas-piden-la-entrada-de-camberos-2026112702364462743",
+          "title": "Aficionados de Chivas piden la entrada de Camberos",
+          "publisher": "Récord",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgFzZYk8WvEz86ulnbBMoIDTLN7J8YtWn6fEVlGMeBApGvHooA8im6AQBrufo"
+        }
+      ]
+    },
+    {
+      "query": "la mansion vip tabla",
+      "approx_searches": "2000+",
+      "published_at": "2026-11-30T03:00:00Z",
+      "related_news_urls": [
+        "https://www.milenio.com/espectaculos/television/la-mansion-vip-tabla-posiciones-bellakath-cukis-final",
+        "https://www.debate.com.mx/tendencias/la-mansion-vip-2026-quienes-son-las-participantes-que-ya-tienen-su-lugar-en-la-gran-final-20261128-0146.html",
+        "https://www.razon.com.mx/entretenimiento/2026/11/29/como-van-las-votaciones-de-la-mansion-vip-hoy-29-de-noviembre-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS15MqV3o_M7hevqc3hRHo63QvMIUzliZQyXr7pR7aj2opR6GyhcuKu4LpFCAw",
+      "image_credit": "Milenio",
+      "news": [
+        {
+          "url": "https://www.milenio.com/espectaculos/television/la-mansion-vip-tabla-posiciones-bellakath-cukis-final",
+          "title": "La Mansión VIP: así va la tabla de posiciones; Bellakath y La Cukis pasan a la final",
+          "publisher": "Milenio",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS15MqV3o_M7hevqc3hRHo63QvMIUzliZQyXr7pR7aj2opR6GyhcuKu4LpFCAw"
+        },
+        {
+          "url": "https://www.debate.com.mx/tendencias/la-mansion-vip-2026-quienes-son-las-participantes-que-ya-tienen-su-lugar-en-la-gran-final-20261128-0146.html",
+          "title": "La Mansión VIP 2026: ¿Quiénes son las participantes que ya tienen su lugar en la gran final?",
+          "publisher": "Debate",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlKB1Ino1uiuYNGqpQd1nd1k_PUg-_p8dGA2oC5C_cqtbYRBMS5Q6ph0mnvOQ"
+        },
+        {
+          "url": "https://www.razon.com.mx/entretenimiento/2026/11/29/como-van-las-votaciones-de-la-mansion-vip-hoy-29-de-noviembre-2026/",
+          "title": "¿Cómo van las votaciones de La Mansión VIP hoy 29 de noviembre 2026?",
+          "publisher": "La Razón de México",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrkw3m4MuXHM1Zxa5NBA7KVCH4ntmKAB3BfAF2ZyK3qp5iwIz9JpZ5mmDFPK0"
+        }
+      ]
+    },
+    {
+      "query": "shane bieber",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T02:50:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
+        "https://www.sportsnet.ca/mlb/article/report-former-blue-jay-shane-bieber-agrees-to-deal-with-padres/",
+        "https://www.mlb.com/video/shane-bieber-reportedly-signs-with-the-padres"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFB_owAIep4Mdps8eM2t6l6fkNA8eQvqBRnZWvEjz1RlroPySdhv5YVbaVKoI",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-shane-bieber.html",
+          "title": "Padres To Sign Shane Bieber",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFB_owAIep4Mdps8eM2t6l6fkNA8eQvqBRnZWvEjz1RlroPySdhv5YVbaVKoI"
+        },
+        {
+          "url": "https://www.sportsnet.ca/mlb/article/report-former-blue-jay-shane-bieber-agrees-to-deal-with-padres/",
+          "title": "Report: Former Blue Jay Shane Bieber agrees to deal with Padres",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnfQ6xkMTQHgeSzYhQ59XrVVKuk_I28InQrNqEfksT2Fh8HxpcBdGPC_4Nv44"
+        },
+        {
+          "url": "https://www.mlb.com/video/shane-bieber-reportedly-signs-with-the-padres",
+          "title": "Shane Bieber reportedly signs with the Padres",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEJfOYKsIDS2-HAK5MdjDQUW-YshGvCNfDhCprJfH1MXXCjT-MiaESGO8ePJw"
         }
       ]
     }
