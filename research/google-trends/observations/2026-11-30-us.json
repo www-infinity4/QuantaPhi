@@ -3,41 +3,216 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T11:01:27.112643Z",
+  "checked_at": "2026-11-30T11:31:00.979791Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "nick frost hagrid harry potter series",
+      "approx_searches": "100+",
+      "published_at": "2026-11-30T11:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/hbo-harry-potter-tv-show-214456111.html",
+        "https://collider.com/hbo-harry-potter-severus-snape-forehead-scar-new-posters/",
+        "https://showsnob.com/first-look-crucial-harry-potter-macguffin-draws-immense-criticism"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXJVYNLBBBYAP6PFZFoD1FfeAodJGeQiRgvdVn6g_-f0M8fsxeV06hqLb08MA",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/hbo-harry-potter-tv-show-214456111.html",
+          "title": "HBO’s Harry Potter TV Show Has a Wild 10-Year Plan for 1 Iconic Book Location",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXJVYNLBBBYAP6PFZFoD1FfeAodJGeQiRgvdVn6g_-f0M8fsxeV06hqLb08MA"
+        },
+        {
+          "url": "https://collider.com/hbo-harry-potter-severus-snape-forehead-scar-new-posters/",
+          "title": "HBO Officially Makes Severus Snape the New Harry Potter",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPtEdzwR8HOLhordFmp2cI0BjuVo9kmtwvyEjQecZBUA9mDbjDd0pm2UwzhRU"
+        },
+        {
+          "url": "https://showsnob.com/first-look-crucial-harry-potter-macguffin-draws-immense-criticism",
+          "title": "First look at crucial Harry Potter MacGuffin draws immense criticism",
+          "publisher": "Show Snob",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT670_fFoYpN5e5Hwh-s5VD2tywgvm4waCLdHP_S17jK7toF41mvic97tG6eUQ"
+        }
+      ]
+    },
+    {
+      "query": "strands hint today",
+      "approx_searches": "100+",
+      "published_at": "2026-11-30T11:10:00Z",
+      "related_news_urls": [
+        "https://lifehacker.com/entertainment/strands-nyt-hint-today-breakfast-in-a-bowl-november-29-2026",
+        "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-november-29-1001/",
+        "https://demokratis.co.id/en/nyt-strands-muesli-answers-november-29"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmmYl0mzZRXnfchWDptwgB72TZzY9s2UWdrcKRvEhQowIdUM2yYBsUsLU1Y1k",
+      "image_credit": "Lifehacker",
+      "news": [
+        {
+          "url": "https://lifehacker.com/entertainment/strands-nyt-hint-today-breakfast-in-a-bowl-november-29-2026",
+          "title": "Today's NYT Strands Hints (and Answer) for Sunday, November 29, 2026",
+          "publisher": "Lifehacker",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmmYl0mzZRXnfchWDptwgB72TZzY9s2UWdrcKRvEhQowIdUM2yYBsUsLU1Y1k"
+        },
+        {
+          "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-november-29-1001/",
+          "title": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Nov. 29, #1001",
+          "publisher": "CNET",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE-JCWL-geJx4ZmEuJSL2MbatsaViOuWBrYsFoL_UcSGxPWQxX7f99YbDZYeQ"
+        },
+        {
+          "url": "https://demokratis.co.id/en/nyt-strands-muesli-answers-november-29",
+          "title": "NYT Strands Reveals Muesli Answers for November 29 Puzzle",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_rzMhg-dPWV8tQ53G01ltGPu4aSIK2i2R5PXbQ-aaRTE-qYP_rYxoo93oH6o"
+        }
+      ]
+    },
+    {
+      "query": "jwst amore6 pristine galaxy discovery",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T11:00:00Z",
+      "related_news_urls": [
+        "https://www.sciencealert.com/jwst-discovers-a-strange-time-capsule-galaxy-almost-untouched-by-the-evolution-of-the-universe",
+        "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+        "https://phys.org/news/2026-11-jwst-tiny-metal-poor-galaxy.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuD4DC6Xv1h9w7bpTFhMkFLxmeejgs0XH9MjeXctFsVsDy1MIaAQAa6SU7dAk",
+      "image_credit": "ScienceAlert",
+      "news": [
+        {
+          "url": "https://www.sciencealert.com/jwst-discovers-a-strange-time-capsule-galaxy-almost-untouched-by-the-evolution-of-the-universe",
+          "title": "Astronomers Discover a Strange Galaxy Almost Untouched by Evolution",
+          "publisher": "ScienceAlert",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuD4DC6Xv1h9w7bpTFhMkFLxmeejgs0XH9MjeXctFsVsDy1MIaAQAa6SU7dAk"
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/11/261126063322.htm",
+          "title": "James Webb discovers a nearly pristine galaxy from 13 billion years ago",
+          "publisher": "Science Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAlEDZeWJ6tEIcQxnJqkVI9EBeDsgMGQnJI88enJFJ6KeNP63BOynEsmv9phg"
+        },
+        {
+          "url": "https://phys.org/news/2026-11-jwst-tiny-metal-poor-galaxy.html",
+          "title": "JWST studies a tiny, metal-poor galaxy with just a fraction of the sun's oxygen abundance",
+          "publisher": "Phys.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm_94PnzyE7Aq-CIG0mVStzgAn7b98zTIU0lc-AEentYie_HccmZ3odb80jhU"
+        }
+      ]
+    },
+    {
+      "query": "dakota johnson",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T10:50:00Z",
+      "related_news_urls": [
+        "https://www.tmz.com/2026/11/29/dakota-johnson-meets-mgk-daughter-casie/",
+        "https://pagesix.com/2026/11/29/celebrity-news/mgk-and-dakota-johnson-reach-major-milestone-in-relationship-during-la-outing/",
+        "https://www.imdb.com/news/ni66132824/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6K7avWGZkWFxviu9Kv1slrYkTZ7xZFNAhv9sbrnXskKn4Ko9IH5WL6c_R6PI",
+      "image_credit": "TMZ",
+      "news": [
+        {
+          "url": "https://www.tmz.com/2026/11/29/dakota-johnson-meets-mgk-daughter-casie/",
+          "title": "Dakota Johnson & MGK Take Serious Step, Have Dinner With His Daughter Casie",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6K7avWGZkWFxviu9Kv1slrYkTZ7xZFNAhv9sbrnXskKn4Ko9IH5WL6c_R6PI"
+        },
+        {
+          "url": "https://pagesix.com/2026/11/29/celebrity-news/mgk-and-dakota-johnson-reach-major-milestone-in-relationship-during-la-outing/",
+          "title": "MGK and Dakota Johnson reach major milestone in relationship during LA outing",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa-8kkzFvJ-gWURExHktBNXO1B-39ra9ZTiLJnIrnCuqHIhjRZ0bqCoyWiyoI"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66132824/?ref_=nwc_art_perm",
+          "title": "Dakota Johnson & Machine Gun Kelly Dine with His Daughter Casie, 17",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJK--EzF-jgg0RHLjt8ZscvMAgljb_89vq1P8QXlQL7IzUXaqMnPH0MofFm7o"
+        }
+      ]
+    },
+    {
+      "query": "government shutdown",
+      "approx_searches": "100+",
+      "published_at": "2026-11-30T10:50:00Z",
+      "related_news_urls": [
+        "https://www.economist.com/the-world-in-brief/2026/11/30/db8326a0-4e8b-4ff6-a8f7-2fb2c5401ac7",
+        "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/",
+        "https://www.usatoday.com/story/news/politics/2026/11/30/congress-lame-duck-spending-shutdown-pentagon-farms/92945883007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRVF7jfK10Ht6aoBCGwFErqHjqHs9whRMlQQ2GbVoEbsEhVi68XHW8dXfsW7A",
+      "image_credit": "The Economist",
+      "news": [
+        {
+          "url": "https://www.economist.com/the-world-in-brief/2026/11/30/db8326a0-4e8b-4ff6-a8f7-2fb2c5401ac7",
+          "title": "A last legislative sprint for Congress",
+          "publisher": "The Economist",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRVF7jfK10Ht6aoBCGwFErqHjqHs9whRMlQQ2GbVoEbsEhVi68XHW8dXfsW7A"
+        },
+        {
+          "url": "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/",
+          "title": "This week on the Hill: Congress returns from break with shutdown deadline, Nvidia CEO in spotlight",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiIYclabLKd6IINSF6uKJ1bPnj4jbv_CO2NA_UbtZ8cw7YIcj_ONJ7-Af2Mrg"
+        },
+        {
+          "url": "https://www.usatoday.com/story/news/politics/2026/11/30/congress-lame-duck-spending-shutdown-pentagon-farms/92945883007/",
+          "title": "Congress returns to disputes over spending, Pentagon policy, food stamps",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVJf9Q98oGl8s1cN4gCP5TiMNr62Ki-8IjlzAN1V_7UgvY01nFCpKvKlPLIy8"
+        }
+      ]
+    },
     {
       "query": "jacksonville weather",
       "approx_searches": "1000+",
       "published_at": "2026-11-30T10:40:00Z",
       "related_news_urls": [
-        "https://www.news4jax.com/weather/2026/11/25/coastal-flooding-likely-through-thanksgiving-alerts-in-effect/",
-        "https://hoodline.com/2026/11/clouds-today-wind-and-rain-tonight-as-flood-alerts-linger-in-jacksonville/",
-        "https://deeparrival.com/news/st-augustine-jacksonville-amelia-island-flagler-tides-warning-wednesday-november-25-2026/"
+        "https://www.news4jax.com/news/local/2026/11/25/high-tide-flooding-closes-roads-in-downtown-fernandina-beach/",
+        "https://suaragarut.id/en/jacksonville-rain-wind-forecast",
+        "https://hoodline.com/2026/11/cool-breeze-killer-seas-rip-current-danger-off-tampa-bay-beaches/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLGTtKwWPhp06Ofb6NOa_41XVntjbUpXxwXeC1_-oeOJZS6cE3SvyNM5XvrnM",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4eED8LuRkgtin-asJ1zLw1z1SgNsJVOTDoRd-g_C1JnFA6a936ksA6Sfn5S4",
       "image_credit": "News4JAX",
       "news": [
         {
-          "url": "https://www.news4jax.com/weather/2026/11/25/coastal-flooding-likely-through-thanksgiving-alerts-in-effect/",
-          "title": "Coastal flooding likely through Thanksgiving, alerts in effect",
+          "url": "https://www.news4jax.com/news/local/2026/11/25/high-tide-flooding-closes-roads-in-downtown-fernandina-beach/",
+          "title": "High tide flooding closes roads in downtown Fernandina Beach",
           "publisher": "News4JAX",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLGTtKwWPhp06Ofb6NOa_41XVntjbUpXxwXeC1_-oeOJZS6cE3SvyNM5XvrnM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4eED8LuRkgtin-asJ1zLw1z1SgNsJVOTDoRd-g_C1JnFA6a936ksA6Sfn5S4"
         },
         {
-          "url": "https://hoodline.com/2026/11/clouds-today-wind-and-rain-tonight-as-flood-alerts-linger-in-jacksonville/",
-          "title": "Jacksonville Weather Forecast Rain, Wind And Cooler Monday",
+          "url": "https://suaragarut.id/en/jacksonville-rain-wind-forecast",
+          "title": "Jacksonville Forecast Brings Heavy Rain and Wind Into Monday",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdFzkPfBRd_2uJEGm7u44iRPSnSF_NoM-7zDKZlvvNUAUu0OQVaazN5ZkEq-U"
+        },
+        {
+          "url": "https://hoodline.com/2026/11/cool-breeze-killer-seas-rip-current-danger-off-tampa-bay-beaches/",
+          "title": "Tampa Weather Friday: Cool Skies And Dangerous Rip Currents",
           "publisher": "Hoodline",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQwBCVWqJClwL3W-mSVXRO4o3p0_P57wtQhhZseBgvpIPkFmeR_zeeyC48NsM"
-        },
-        {
-          "url": "https://deeparrival.com/news/st-augustine-jacksonville-amelia-island-flagler-tides-warning-wednesday-november-25-2026/",
-          "title": "St. Augustine, Amelia Island Roads May Close Wednesday, Nov. 25",
-          "publisher": "deeparrival.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKXlguImUnazOdUPd0i9nC5Nxjkb4HmRUPkmxNeSY-O8iAko4VovrYReYeNgU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu9ImLl33dkFhyxrNZqBcJaiWWvzLWW0SR61WLp3kKAJAFW0QLMyjhZY58grg"
         }
       ]
     },
@@ -46,13 +221,20 @@
       "approx_searches": "1000+",
       "published_at": "2026-11-30T10:30:00Z",
       "related_news_urls": [
+        "https://nordic.ign.com/grand-theft-auto-vi/116187/gta-6-update-01003000-rolling-out-now-no-patch-notes-yet",
         "https://insider-gaming.com/fix-weather-bug-gta-6-rain-storms/",
-        "https://gameinformer.com/2026/11/24/grand-theft-auto-vi-update-addresses-bugs-affecting-autosaving-weather-story-progression",
-        "https://mashable.com/entertainment/gta-grand-theft-auto-6-first-update-post-launch"
+        "https://gameinformer.com/2026/11/24/grand-theft-auto-vi-update-addresses-bugs-affecting-autosaving-weather-story-progression"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcJVMKKdTImQ2it57QVqJYrvtZHWpcVykqDBTBHUB77vI8twDHzIlFHKcR45Q",
-      "image_credit": "Insider Gaming",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7y5ssb71zgHwK7sUiJw-fFHo9QIWSonpQA7wP3PeNzxAXGlB_zo55EnEhyCU",
+      "image_credit": "IGN Nordic",
       "news": [
+        {
+          "url": "https://nordic.ign.com/grand-theft-auto-vi/116187/gta-6-update-01003000-rolling-out-now-no-patch-notes-yet",
+          "title": "GTA 6 Update 01.003.000 Rolling Out Now — No Patch Notes Yet",
+          "publisher": "IGN Nordic",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7y5ssb71zgHwK7sUiJw-fFHo9QIWSonpQA7wP3PeNzxAXGlB_zo55EnEhyCU"
+        },
         {
           "url": "https://insider-gaming.com/fix-weather-bug-gta-6-rain-storms/",
           "title": "How To Fix Weather Bug In GTA 6—Rain, Storms & More",
@@ -66,89 +248,82 @@
           "publisher": "Game Informer",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOZOwcVi2aOcPv1u5TgDjPtJILJO6Gpzc0NshCU-xuUsRbI1K0uc4434-pXxI"
+        }
+      ]
+    },
+    {
+      "query": "alex pereira",
+      "approx_searches": "100+",
+      "published_at": "2026-11-30T10:30:00Z",
+      "related_news_urls": [
+        "https://www.sherdog.com/news/news/Alex-Pereiras-first-coach-warns-hes-too-heavy-for-Sergei-Pavlovich-fight-at-UFC-335-203769",
+        "https://sports.yahoo.com/mma/articles/ufc-legend-predicts-alex-pereira-061645277.html",
+        "https://www.mensfitness.com/news/the-fitness-theory-that-may-explain-alex-pereiras-heavyweight-struggles"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQc8KdPUljhpth151VHuG3eAqv4BkkboQUXjINjOqXkr8DVKKAcVRhZ2nZIqiY",
+      "image_credit": "Sherdog",
+      "news": [
+        {
+          "url": "https://www.sherdog.com/news/news/Alex-Pereiras-first-coach-warns-hes-too-heavy-for-Sergei-Pavlovich-fight-at-UFC-335-203769",
+          "title": "Alex Pereira's first coach warns he's too heavy for Sergei Pavlovich fight at UFC 335",
+          "publisher": "Sherdog",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQc8KdPUljhpth151VHuG3eAqv4BkkboQUXjINjOqXkr8DVKKAcVRhZ2nZIqiY"
         },
         {
-          "url": "https://mashable.com/entertainment/gta-grand-theft-auto-6-first-update-post-launch",
-          "title": "The first 'GTA 6' patch is live: 7 fixes address fan complaints",
-          "publisher": "Mashable",
+          "url": "https://sports.yahoo.com/mma/articles/ufc-legend-predicts-alex-pereira-061645277.html",
+          "title": "UFC Legend Predicts Alex Pereira vs. Sergei Pavlovich",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4nlLR7MX587WuKOWM98qYbfXlEmcJVyCaAvKvMEmpq7S8nEE03lXOqYDgX_c"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMZiTvupFUL1IacWlrcRaJYV7SbpLcV4aEN16Ii01uGYWYY7eSYYHdR2tzYxc"
+        },
+        {
+          "url": "https://www.mensfitness.com/news/the-fitness-theory-that-may-explain-alex-pereiras-heavyweight-struggles",
+          "title": "The Fitness Theory That May Explain Alex Pereira’s Heavyweight Struggles",
+          "publisher": "Men's Fitness",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeK3Ym9QB8WH0n8sOVkOQ1qFi_nWoufXJuHc0nJ6-I9jRXOllnC_W2MadWSGI"
         }
       ]
     },
     {
       "query": "cranston car dealership tire theft",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-11-30T10:10:00Z",
       "related_news_urls": [
-        "https://kutv.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
-        "https://katu.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight?teaserSource=databricks",
-        "https://local12.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight"
+        "https://local12.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
+        "https://krcgtv.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
+        "https://mynbc15.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4UZc5-ZCi64TvT-s_aLO0FEJYU7Crtujvu_ujAdh4L82t-4_UsbBYCQjvJU",
-      "image_credit": "KUTV",
+      "image_credit": "WKRC",
       "news": [
-        {
-          "url": "https://kutv.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
-          "title": "$55,000 worth of tires and rims stolen from 9 vehicles at dealership lot",
-          "publisher": "KUTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4UZc5-ZCi64TvT-s_aLO0FEJYU7Crtujvu_ujAdh4L82t-4_UsbBYCQjvJU"
-        },
-        {
-          "url": "https://katu.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight?teaserSource=databricks",
-          "title": "$55,000 worth of tires and rims stolen from 9 vehicles at dealership lot",
-          "publisher": "KATU",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4UZc5-ZCi64TvT-s_aLO0FEJYU7Crtujvu_ujAdh4L82t-4_UsbBYCQjvJU"
-        },
         {
           "url": "https://local12.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
           "title": "$55,000 worth of tires and rims stolen from 9 vehicles at dealership lot",
           "publisher": "WKRC",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4UZc5-ZCi64TvT-s_aLO0FEJYU7Crtujvu_ujAdh4L82t-4_UsbBYCQjvJU"
-        }
-      ]
-    },
-    {
-      "query": "russia ukraine war",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T10:00:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/davedeptula/2026/11/29/nato-should-stop-russian-missiles-before-they-reach-allied-territory/",
-        "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html",
-        "https://www.pravda.com.ua/eng/news/2026/11/29/8065245/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZtMcETamdZr0y1TWxpy9PPPRHMrhAz7UcclJ-3XZuZQxZL9yqsWxv6kccwhQ",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/davedeptula/2026/11/29/nato-should-stop-russian-missiles-before-they-reach-allied-territory/",
-          "title": "NATO Should Stop Russian Missiles Before They Reach Allied Territory",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZtMcETamdZr0y1TWxpy9PPPRHMrhAz7UcclJ-3XZuZQxZL9yqsWxv6kccwhQ"
         },
         {
-          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html",
-          "title": "Ukraine-Russia war latest: Polish airport suspends flights as jets scrambled in response to attacks near border",
-          "publisher": "The Independent",
+          "url": "https://krcgtv.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
+          "title": "$55,000 worth of tires and rims stolen from 9 vehicles at dealership lot",
+          "publisher": "KRCG",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsAyDr0LK27RaXf8fuRw41KPxMA2TT3WPBWUAUsOdlJ0eXKH8oMJl0gBtE1-o"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH4UZc5-ZCi64TvT-s_aLO0FEJYU7Crtujvu_ujAdh4L82t-4_UsbBYCQjvJU"
         },
         {
-          "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065245/",
-          "title": "Polish national security chief calls for end to restrictions on shooting down Russian missiles",
-          "publisher": "Українська правда",
+          "url": "https://mynbc15.com/news/nation-world/55000-worth-of-tires-and-rims-stolen-from-9-vehicles-at-dealership-lot-investigating-overnight",
+          "title": "$55,000 worth of tires and rims stolen from 9 vehicles at dealership lot",
+          "publisher": "NBC 15 WPMI",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMlwUhxnz1igZ8CTaT325d1TPFt19NYyb9KuX3PvwM-Si013iVXH8Gg4RaBy0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn9dwSC2zaGmA6r0GvJqC32hgribPwIH8OQMqd43MkkkaMw9PNI--X0S2g4QI"
         }
       ]
     },
     {
       "query": "camille lamb",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-11-30T10:00:00Z",
       "related_news_urls": [
         "https://deadline.com/2026/11/former-below-deck-star-camille-lamb-allegations-harassment-1237235052/",
@@ -178,181 +353,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3wokhtbIkTrqr-uzEwVY61XOfzlPB_4pAzR2TfgPiOsTONwv52Q0xnMzCD70"
-        }
-      ]
-    },
-    {
-      "query": "youth soccer",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T09:50:00Z",
-      "related_news_urls": [
-        "https://www.theexaminernews.com/pleasantville-honors-girls-soccer-state-champs-with-parade-ceremony/",
-        "https://www.baltimoresun.com/2026/11/20/glenelg-girls-soccer-fallston-championship-match/",
-        "https://patch.com/maryland/havredegrace/fallston-girls-soccer-wins-state-championship-victory-over-glenelg"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-kMNL98q_ZC8nPCViT_jnYPmGpe7JoKkgkZpT419tIb4JRCogL8YxSfMEtDA",
-      "image_credit": "The Examiner News",
-      "news": [
-        {
-          "url": "https://www.theexaminernews.com/pleasantville-honors-girls-soccer-state-champs-with-parade-ceremony/",
-          "title": "Pleasantville Honors Girls’ Soccer State Champs with Parade, Ceremony",
-          "publisher": "The Examiner News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-kMNL98q_ZC8nPCViT_jnYPmGpe7JoKkgkZpT419tIb4JRCogL8YxSfMEtDA"
-        },
-        {
-          "url": "https://www.baltimoresun.com/2026/11/20/glenelg-girls-soccer-fallston-championship-match/",
-          "title": "No. 3 Glenelg girls soccer falls short in state title loss to No. 14 Fallston",
-          "publisher": "Baltimore Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtynLf8hPIh6_5kmgJHSIFzmhByYxM50TZcLOcjfGcEjsDKRbCxKKzd6RzekI"
-        },
-        {
-          "url": "https://patch.com/maryland/havredegrace/fallston-girls-soccer-wins-state-championship-victory-over-glenelg",
-          "title": "Fallston Girls Soccer Wins State Championship With Victory Over Glenelg",
-          "publisher": "Patch",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqbvYDoZ-6iDe5oMUoW6PzaQItG_EVamnAjSv0YS1L5zgN11HPuIUW9Pwp0PA"
-        }
-      ]
-    },
-    {
-      "query": "kids soccer",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T09:50:00Z",
-      "related_news_urls": [
-        "https://cwibc.co.id/en/youth-soccer-access-expansion",
-        "https://riverheadlocal.com/2026/11/27/state-ny-kicks-grant-to-reopen-closed-soccer-field-in-calverton/",
-        "https://www.oneidadispatch.com/2026/11/28/hochul-helps-oneida-mexico-youth-soccer-as-part-of-statewide-initiative/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxMhsjYODnxMJzbeJld7AQOoZ2s-4_CtmjMRNMzoXYFVqf_E4SyA3aLQx1PbE",
-      "image_credit": "cwibc.co.id",
-      "news": [
-        {
-          "url": "https://cwibc.co.id/en/youth-soccer-access-expansion",
-          "title": "Youth Soccer Programs Expand Access in Long Beach and New York",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxMhsjYODnxMJzbeJld7AQOoZ2s-4_CtmjMRNMzoXYFVqf_E4SyA3aLQx1PbE"
-        },
-        {
-          "url": "https://riverheadlocal.com/2026/11/27/state-ny-kicks-grant-to-reopen-closed-soccer-field-in-calverton/",
-          "title": "State NY Kicks grant to reopen closed soccer field in Calverton",
-          "publisher": "RiverheadLOCAL",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYXrLsltD-4ipiw5Mo8Yaq-dDqaliRlB9sWxOX2ZAzeznYmNdREMVQ-fqkexc"
-        },
-        {
-          "url": "https://www.oneidadispatch.com/2026/11/28/hochul-helps-oneida-mexico-youth-soccer-as-part-of-statewide-initiative/",
-          "title": "Hochul helps Oneida, Mexico youth soccer as part of statewide initiative",
-          "publisher": "Oneida Dispatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr9P8JSUlD3JXewSIIiaS9yKwqTvK_ytdoaOUSO9zudwftLL0eZ68p5w8u4SE"
-        }
-      ]
-    },
-    {
-      "query": "gale warning",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T09:40:00Z",
-      "related_news_urls": [
-        "https://www.coasttv.com/weather/heavy-overnight-rain-gives-way-to-powerful-monday-winds/article_90ecb112-a5ea-478f-a286-8aaf3e3e52b8.html",
-        "https://www.yahoo.com/news/videos/more-sunshine-saturday-022127369.html",
-        "https://www.wfxg.com/news/timing-of-the-showers-sunday-night-monday-morning/video_9de092d7-addb-528a-aafd-3c56a6d24424.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2P6eS9FIFtaz0opgaY7vDPXWPJPOzat-LEAdmWU9wNInlkxhL_eoSz4V9cZk",
-      "image_credit": "CoastTV",
-      "news": [
-        {
-          "url": "https://www.coasttv.com/weather/heavy-overnight-rain-gives-way-to-powerful-monday-winds/article_90ecb112-a5ea-478f-a286-8aaf3e3e52b8.html",
-          "title": "Heavy Overnight Rain Gives Way to Powerful Monday Winds",
-          "publisher": "CoastTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2P6eS9FIFtaz0opgaY7vDPXWPJPOzat-LEAdmWU9wNInlkxhL_eoSz4V9cZk"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/more-sunshine-saturday-022127369.html",
-          "title": "More sunshine for Saturday",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgCPJouLx9fFty_oNUEZb77i4ziUcbeol4RMfi7j87kGvbvru5ZUgXi4TCkMs"
-        },
-        {
-          "url": "https://www.wfxg.com/news/timing-of-the-showers-sunday-night-monday-morning/video_9de092d7-addb-528a-aafd-3c56a6d24424.html",
-          "title": "Timing of the showers Sunday night-Monday morning",
-          "publisher": "WFXG",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXss1i-kJIfryWfj6Ab2i-ezTk_4Z__zvFIsvaulZfn8UUV5bVRhf0nqGcVvw"
-        }
-      ]
-    },
-    {
-      "query": "swimming facility",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T09:40:00Z",
-      "related_news_urls": [
-        "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/",
-        "https://freeyork.org/architecture/recycled-plastic-shingles/",
-        "https://cwibc.co.id/en/dutch-swimming-center-recycled-shingles"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAD4L-vdHKEwdv9UMW5S9naeedrpwWKtJKJETgLPOeZ1kpLwxGtQ5gYQSxuOo",
-      "image_credit": "Dezeen",
-      "news": [
-        {
-          "url": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects/",
-          "title": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects",
-          "publisher": "Dezeen",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAD4L-vdHKEwdv9UMW5S9naeedrpwWKtJKJETgLPOeZ1kpLwxGtQ5gYQSxuOo"
-        },
-        {
-          "url": "https://freeyork.org/architecture/recycled-plastic-shingles/",
-          "title": "Eindhoven Swimming Centre Clads Its Facade in 30,000 Recycled Plastic Shingles",
-          "publisher": "freeyork",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsRMBp26ShAgZqBc_4x7vIDwR15_qNxJKdrYHlguZ9ogPBsKvCEmgN2WBFAEU"
-        },
-        {
-          "url": "https://cwibc.co.id/en/dutch-swimming-center-recycled-shingles",
-          "title": "Dutch Swimming Center Adds 30000 Recycled Plastic Shingles",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGkJ6Ew4LQ5EbWwtTWnOTdGShOG8CVieqvKLb2XHYY4OjTwWvIfITGmCdpGX4"
-        }
-      ]
-    },
-    {
-      "query": "swimming competition",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T09:40:00Z",
-      "related_news_urls": [
-        "https://swimswam.com/china-leads-all-nations-in-anti-doping-testing-ahead-of-short-course-worlds/",
-        "https://www.worldaquatics.com/news/4615596/aqiu-publishes-testing-statistics-for-world-aquatics-swimming-championships-25m-beijing-2026",
-        "https://demokratis.co.id/en/china-beijing-anti-doping-tests-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSucSh8z4sc8yZOKpYfmUjSF7y5qxrKCLAkX0_eMRsFB0q5j-gZ4YOYXeA1ZkE",
-      "image_credit": "SwimSwam",
-      "news": [
-        {
-          "url": "https://swimswam.com/china-leads-all-nations-in-anti-doping-testing-ahead-of-short-course-worlds/",
-          "title": "China Leads All Nations in Anti-Doping Testing Ahead of Short Course Worlds",
-          "publisher": "SwimSwam",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSucSh8z4sc8yZOKpYfmUjSF7y5qxrKCLAkX0_eMRsFB0q5j-gZ4YOYXeA1ZkE"
-        },
-        {
-          "url": "https://www.worldaquatics.com/news/4615596/aqiu-publishes-testing-statistics-for-world-aquatics-swimming-championships-25m-beijing-2026",
-          "title": "AQIU publishes testing statistics for World Aquatics Swimming Championships (25m) – Beijing 2026",
-          "publisher": "World Aquatics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7JCoGsp7G7ktgfViYVIBnXHuDyTrYpQNIWOPP47Qqo6HE5iOl-3pSjdIokUY"
-        },
-        {
-          "url": "https://demokratis.co.id/en/china-beijing-anti-doping-tests-2026",
-          "title": "China Tops Anti-Doping Tests Before Beijing Short Course Worlds",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfWOreLlL_7DRM6fINfytH7AlDlGICcg_mJvyjJsQ2pUJLLMW9DDq4nv9127E"
         }
       ]
     }
