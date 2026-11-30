@@ -3,12 +3,117 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T20:31:07.283455Z",
+  "checked_at": "2026-11-30T21:01:24.069960Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ftc",
+      "query": "deportation",
       "approx_searches": "500+",
+      "published_at": "2026-11-30T20:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+        "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
+        "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+          "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4"
+        },
+        {
+          "url": "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
+          "title": "The New York Times. . One mother’s sudden deportation to Sierra Leone, a country she had never been to, shattered an Iowa family. Her son, a 19-year-old named Esoumaila Diallo, dro",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc5CClZfjWLM6e88pzao2rxT_jkbXoSO1IkOTgh96jZWt4Zkw1k5VvK7ZgnDY"
+        },
+        {
+          "url": "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html",
+          "title": "Video: Their Mother Was Deported to Sierra Leone. She’d Never Been There.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKkk7UVkUKyPIaIh4x2KCgsjbXRFurjyh8N18ZhASmAg_RlxqG7RB-NGtPahY"
+        }
+      ]
+    },
+    {
+      "query": "steven okert",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T20:20:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/steven-okert-contract-with-twins",
+        "https://www.nytimes.com/athletic/7819717/2026/11/30/twins-sign-steven-okert-mlb-contract-free-agency/",
+        "https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVq96b-vYSguSAl0hj4yAeh6odMVxZ6uMnBjFv5MQozL-YPX6xPMI_J1sIdbM",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/steven-okert-contract-with-twins",
+          "title": "LHP Okert agrees with Twins on one-year deal with club option (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVq96b-vYSguSAl0hj4yAeh6odMVxZ6uMnBjFv5MQozL-YPX6xPMI_J1sIdbM"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7819717/2026/11/30/twins-sign-steven-okert-mlb-contract-free-agency/",
+          "title": "Twins’ bullpen gets stronger with addition of Steven Okert: Source",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7sfOannc4oy-uyaTx5-c3THGhRQLZufjdwNUALNSXJvRvFaUiyhfhuE54eik"
+        },
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html",
+          "title": "Twins, Steven Okert Nearing Deal",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbRPb331X8TamZnZfuYtAskLYYyBpumFDv71aBxjLmq2cp2c9IEB-mnjhK7Rk"
+        }
+      ]
+    },
+    {
+      "query": "trader joe's tote bag",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T20:20:00Z",
+      "related_news_urls": [
+        "https://www.delish.com/food-news/a74554476/trader-joes-jewel-tone-mini-tote-bags-december-2026/",
+        "https://people.com/trader-joe-s-is-releasing-new-jewel-tone-mini-totes-for-the-holidays-what-to-know-12289329",
+        "https://www.rgj.com/story/news/money/business/2026/11/27/trader-joes-confirms-jewel-tone-large-mini-canvas-tote-bags/92985930007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSllfEVLYvIEdxzu7vy11cGnW3375bKR2uvFu1VjU9QwjJLYD6GnbGEJQi5Ebo",
+      "image_credit": "Delish",
+      "news": [
+        {
+          "url": "https://www.delish.com/food-news/a74554476/trader-joes-jewel-tone-mini-tote-bags-december-2026/",
+          "title": "Trader Joe’s Just Confirmed New $2.99 Mini Totes—But Shoppers Are Divided On The Colors",
+          "publisher": "Delish",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSllfEVLYvIEdxzu7vy11cGnW3375bKR2uvFu1VjU9QwjJLYD6GnbGEJQi5Ebo"
+        },
+        {
+          "url": "https://people.com/trader-joe-s-is-releasing-new-jewel-tone-mini-totes-for-the-holidays-what-to-know-12289329",
+          "title": "Trader Joe’s Is Releasing New ‘Jewel Tone’ Mini Totes for the Holidays: What to Know",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu6d3pXHhKdP9ZBe4GOApaMWB3OBmAZ-ikzxIHgT0lqpZraNCrTxYeefZa5D0"
+        },
+        {
+          "url": "https://www.rgj.com/story/news/money/business/2026/11/27/trader-joes-confirms-jewel-tone-large-mini-canvas-tote-bags/92985930007/",
+          "title": "Trader Joe's confirms new jewel tone canvas tote bags for December",
+          "publisher": "Reno Gazette Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-eo80D_5Uo69k7D45wKjAgkpngw5FkAHuwgArSEc038__XQb6Zm2R6D5iytw"
+        }
+      ]
+    },
+    {
+      "query": "ftc",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T20:00:00Z",
       "related_news_urls": [
         "https://fortune.com/article/what-is-the-amazon-ftc-settlement-who-qualifies-how-to-get-paid/",
@@ -42,94 +147,17 @@
       ]
     },
     {
-      "query": "walker lyons",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T20:00:00Z",
-      "related_news_urls": [
-        "https://people.com/dancing-with-the-stars-rylee-arnold-confirms-split-walker-lyons-12289024",
-        "https://www.yahoo.com/entertainment/celebrity/articles/rylee-arnold-sparks-breakup-rumors-105759807.html",
-        "https://pagesix.com/2026/11/30/entertainment/dwts-pro-rylee-arnold-reveals-she-and-boyfriend-walker-lyons-have-broken-up-after-2-years-of-dating-shares-reason-for-split/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskEr_2ErCL4jciYpAcPAEtK9aTFxjbRglLKLX0vUjPGCRtigrccSpRn8MX0o",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/dancing-with-the-stars-rylee-arnold-confirms-split-walker-lyons-12289024",
-          "title": "‘Dancing with the Stars’ Rylee Arnold Confirms Split from Walker Lyons After 2 Years of Dating",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskEr_2ErCL4jciYpAcPAEtK9aTFxjbRglLKLX0vUjPGCRtigrccSpRn8MX0o"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/rylee-arnold-sparks-breakup-rumors-105759807.html",
-          "title": "Rylee Arnold Sparks Breakup Rumors with Walker Lyons After DWTS Finale",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1FqexMuWSG92Y6n7e-blYDEIIw2W7dbav2PFvlKY-_Yo86tOAsxZecwpS5PE"
-        },
-        {
-          "url": "https://pagesix.com/2026/11/30/entertainment/dwts-pro-rylee-arnold-reveals-she-and-boyfriend-walker-lyons-have-broken-up-after-2-years-of-dating-shares-reason-for-split/",
-          "title": "‘DWTS’ pro Rylee Arnold reveals she and boyfriend Walker Lyons have broken up after 2 years of dating, shares reason for split",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTM3DO0TZdX1P5kG3NFWPqKTaoOgkj60kGnHXBU4bueOfko5o4VAAASX7KHjs"
-        }
-      ]
-    },
-    {
-      "query": "rockstar gta 6 dlc expansion",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T20:00:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
-        "https://www.tweaktown.com/news/114964/rockstar-plans-sideways-expansion-for-gta-6-to-deliver-more-stuff-faster/index.html",
-        "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22CX_xgQ_eDhybFalynsoEZwWEuUU3tFqtaUXRyo68fap3n5MEM-b9uXTuSo",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
-          "title": "‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22CX_xgQ_eDhybFalynsoEZwWEuUU3tFqtaUXRyo68fap3n5MEM-b9uXTuSo"
-        },
-        {
-          "url": "https://www.tweaktown.com/news/114964/rockstar-plans-sideways-expansion-for-gta-6-to-deliver-more-stuff-faster/index.html",
-          "title": "Rockstar plans 'sideways expansion' for GTA 6 to deliver 'more stuff faster'",
-          "publisher": "TweakTown",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ3hVioZ9Y5KcJtNM40os7RA3289pvX6rc4nwwrRNItLE8zgpX5AZL1k4Oe_c"
-        },
-        {
-          "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
-          "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
-          "publisher": "Kotaku",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmhsWV2bO7PjTWFhrpThTtZpiwCl2MvphJLXpRK1VSjwuU7_FqMNikxFqwf-o"
-        }
-      ]
-    },
-    {
       "query": "lausd",
       "approx_searches": "500+",
       "published_at": "2026-11-30T20:00:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
         "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
-        "https://www.npr.org/2026/11/29/nx-s1-6055693/lausd-becomes-the-largest-school-district-to-join-the-fight-against-google-ai"
+        "https://www.npr.org/2026/11/29/nx-s1-6055693/lausd-becomes-the-largest-school-district-to-join-the-fight-against-google-ai",
+        "https://www.yahoo.com/news/us/articles/connecticut-schools-managing-students-access-100000548.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2Vf9gf5i-eV3CVXauc4srQBNlgnayEPDD7MajtqGg8P-gnwmovtGTI-n_nGk",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp6YXrvMunlltu4jm2-eK1Q1J3JOZHuvV_WS6YOGYqlg5GiRZ9x_uzLlmS0Uw",
+      "image_credit": "Los Angeles Times",
       "news": [
-        {
-          "url": "https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1",
-          "title": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2Vf9gf5i-eV3CVXauc4srQBNlgnayEPDD7MajtqGg8P-gnwmovtGTI-n_nGk"
-        },
         {
           "url": "https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search",
           "title": "LAUSD blocks Google AI, despite tech giant’s move to pressure schools to go all in",
@@ -143,6 +171,83 @@
           "publisher": "NPR",
           "description": "",
           "image_url": null
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/connecticut-schools-managing-students-access-100000548.html",
+          "title": "How Connecticut schools are managing students' access to AI as Google announces changes",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9bIw6F_9HWSQbEdimg7a8rHirVMi_PEI2L4zIBp-4kCjdLL7UwmvV_JRmRi8"
+        }
+      ]
+    },
+    {
+      "query": "walker lyons",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T20:00:00Z",
+      "related_news_urls": [
+        "https://people.com/dancing-with-the-stars-rylee-arnold-confirms-split-walker-lyons-12289024",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/30/dancing-with-the-stars-rylee-arnold-walker-lyons-break-up/93021809007/",
+        "https://www.yahoo.com/entertainment/tv/articles/dwts-rylee-arnold-shuts-down-193020457.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskEr_2ErCL4jciYpAcPAEtK9aTFxjbRglLKLX0vUjPGCRtigrccSpRn8MX0o",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/dancing-with-the-stars-rylee-arnold-confirms-split-walker-lyons-12289024",
+          "title": "‘Dancing with the Stars’ Rylee Arnold Confirms Split from Walker Lyons After 2 Years of Dating",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRskEr_2ErCL4jciYpAcPAEtK9aTFxjbRglLKLX0vUjPGCRtigrccSpRn8MX0o"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/30/dancing-with-the-stars-rylee-arnold-walker-lyons-break-up/93021809007/",
+          "title": "'Dancing with the Stars' pro Rylee Arnold announces split from Walker Lyons",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnZZ5ckrWnpv9wqGrqMCCawipFe6kzyHcHoHCo_RiwKSYhNUGeCUt_CIxRy8A"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/dwts-rylee-arnold-shuts-down-193020457.html",
+          "title": "‘DWTS’: Rylee Arnold Shuts Down Connor Wood Romance Rumors",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiieCTC5qeMCgtfJZq1wrNdV_5laR7k68pxmMg206tgjtDukb6GhBFIGzQyjw"
+        }
+      ]
+    },
+    {
+      "query": "rockstar gta 6 dlc expansion",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T20:00:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
+        "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
+        "https://demokratis.co.id/en/rockstar-gta6-content-expansion"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22CX_xgQ_eDhybFalynsoEZwWEuUU3tFqtaUXRyo68fap3n5MEM-b9uXTuSo",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/paultassi/2026/11/30/gta-6-will-have-sideways-expansion-not-just-gta-6-online/",
+          "title": "‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT22CX_xgQ_eDhybFalynsoEZwWEuUU3tFqtaUXRyo68fap3n5MEM-b9uXTuSo"
+        },
+        {
+          "url": "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934",
+          "title": "Grand Theft Auto 6 Is Likely To Only Get Bigger In The Future",
+          "publisher": "Kotaku",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmhsWV2bO7PjTWFhrpThTtZpiwCl2MvphJLXpRK1VSjwuU7_FqMNikxFqwf-o"
+        },
+        {
+          "url": "https://demokratis.co.id/en/rockstar-gta6-content-expansion",
+          "title": "Rockstar Plans Faster GTA 6 Content Expansion",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsIF4JxrktA7KAWdvUbCGAvOenplTtzxwTC9RXJ8g1Ha0V3a-ROSKA2OaRsog"
         }
       ]
     },
@@ -153,7 +258,7 @@
       "related_news_urls": [
         "https://www.local10.com/espanol/2026/11/30/viajeros-del-dia-de-accion-de-gracias-regresan-al-sur-de-florida/",
         "https://www.infobae.com/estados-unidos/2026/11/30/caos-en-los-aeropuertos-de-miami-y-fort-lauderdale-mas-de-650-vuelos-sufren-demoras/",
-        "https://noticias.cubitanow.com/el-temor-a-redadas-migratorias-marca-el-pulso-en-el-aeropuerto-de-miami"
+        "https://www.cubaenmiami.com/54-vuelos-cancelados-y-674-retrasados-en-aeropuerto-de-miami-y-fort-lauderdale-en-el-regreso-de-accion-de-gracias/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVQwtL5MdiWFWCmQBGa3Y38w0zL45S7ZxgBUMrtPiAtUr-uq6QYWomu5qo6XE",
       "image_credit": "WPLG Local 10",
@@ -173,24 +278,59 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTF2pN-lBZcVVjzcRr29RldVLAoz972rX252Xli18CnJf7idqV7c_uIz_6JAAk"
         },
         {
-          "url": "https://noticias.cubitanow.com/el-temor-a-redadas-migratorias-marca-el-pulso-en-el-aeropuerto-de-miami",
-          "title": "El temor a redadas migratorias marca el pulso en el aeropuerto de Miami",
-          "publisher": "Cubita NOW",
+          "url": "https://www.cubaenmiami.com/54-vuelos-cancelados-y-674-retrasados-en-aeropuerto-de-miami-y-fort-lauderdale-en-el-regreso-de-accion-de-gracias/",
+          "title": "54 vuelos cancelados y 674 retrasados en aeropuerto de Miami y Fort Lauderdale en el regreso de Acción de Gracias",
+          "publisher": "Cuba en Miami",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvvgMebzbOaLdkristRx0jUtvL-uo6Wm4YW2vn2He_VSnf17RERruAfqrnhWE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIz8-A4kUDgtWYlob2wrYe-sMea0CdRIKQtoPzrXVOMeJK7xcf-W5ZLbaAYnE"
+        }
+      ]
+    },
+    {
+      "query": "copa mundial de fútbol sub-17",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-30T19:50:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17571699/mexico-vs-argentina-cuando-y-donde-ver-mundial-sub17",
+        "https://es.concacaf.com/competitions/under-17-qualifiers/news/mexico-cayo-ante-argentina-en-los-dieciseisavos-de-final",
+        "https://www.tudn.com/futbol/mundial-sub-17/mexico-vs-argentina-en-vivo-por-la-copa-mundial-fifa-sub-17-minuto-a-minuto-partido"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-wu7RfI7XkJDh34yCSiGTkqUVnuPIgqyDPL71kesgla1QhcQp4P0T7NndeIc",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17571699/mexico-vs-argentina-cuando-y-donde-ver-mundial-sub17",
+          "title": "México vs Argentina: ¿Cuándo y cómo ver, Mundial Sub 17?",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-wu7RfI7XkJDh34yCSiGTkqUVnuPIgqyDPL71kesgla1QhcQp4P0T7NndeIc"
+        },
+        {
+          "url": "https://es.concacaf.com/competitions/under-17-qualifiers/news/mexico-cayo-ante-argentina-en-los-dieciseisavos-de-final",
+          "title": "México cayó ante Argentina en los dieciseisavos de final",
+          "publisher": "Concacaf | Official Website",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS62icTUEHuGyLFzEAQNO3bdeYv0HoRx9P009LdMULnLgiNXpOM17yfVxffQ-U"
+        },
+        {
+          "url": "https://www.tudn.com/futbol/mundial-sub-17/mexico-vs-argentina-en-vivo-por-la-copa-mundial-fifa-sub-17-minuto-a-minuto-partido",
+          "title": "¡Humillante! Argentina golea y elimina a México en Mundial Sub-17",
+          "publisher": "TUDN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGC5Y-O5lHF86dOi8MS6peWkEHhFrfpwt-eyko3XEGIoK05GSZaFpMawNOG5k"
         }
       ]
     },
     {
       "query": "benfica vs famalicão",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-11-30T19:40:00Z",
       "related_news_urls": [
         "https://www.abola.pt/futebol/jogo/benfica-famalicao-11216356/liveblog",
-        "https://www.fpf.pt/pt/News/Todas-as-not%C3%ADcias/Not%C3%ADcia/news/58976",
-        "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/enzo-barrenechea-volta-a-parar-medio-sofreu-traumatismo-no-joelho-esquerdo"
+        "https://sapo.pt/artigo/diablito-a-solta-na-luz-ai-esta-o-tao-aguardado-golo-para-echeverri-video-6b0dddc251c078463fa115d6",
+        "https://maisfutebol.iol.pt/jogo/aominuto/benfica/famalicao/13838236"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7yiIh3VNcOZeqmlkogl9cpJhWIGuli5fvfn72z7c7eTdA7u-yN7a713XUI-8",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVA1nNKMp2SsLYMuuoXODfr8lhJmgjDWwF46DIJXYb45MNZozv78d_x5TzPW4",
       "image_credit": "A Bola",
       "news": [
         {
@@ -198,161 +338,21 @@
           "title": "Benfica-Famalicão: siga aqui o jogo na Luz",
           "publisher": "A Bola",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7yiIh3VNcOZeqmlkogl9cpJhWIGuli5fvfn72z7c7eTdA7u-yN7a713XUI-8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVA1nNKMp2SsLYMuuoXODfr8lhJmgjDWwF46DIJXYb45MNZozv78d_x5TzPW4"
         },
         {
-          "url": "https://www.fpf.pt/pt/News/Todas-as-not%C3%ADcias/Not%C3%ADcia/news/58976",
-          "title": "SL Benfica-FC Famalicão (1-1, a decorrer)",
-          "publisher": "FPF",
+          "url": "https://sapo.pt/artigo/diablito-a-solta-na-luz-ai-esta-o-tao-aguardado-golo-para-echeverri-video-6b0dddc251c078463fa115d6",
+          "title": "Diablito à solta na Luz: aí está o tão aguardado golo para Echeverri (vídeo)",
+          "publisher": "SAPO",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzBrfscXdGWChux1sLSc0X503ms0zGQn7W218ZNwNgyaHmArAOrfetLw8mX0s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRh3LvKzNxTIQkAcJfGCF9_jgUbCZZokaTYZmc-O7qEVyJMjrQ060yvG__QU78"
         },
         {
-          "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/enzo-barrenechea-volta-a-parar-medio-sofreu-traumatismo-no-joelho-esquerdo",
-          "title": "Enzo Barrenechea volta a parar: médio sofreu traumatismo no joelho esquerdo",
-          "publisher": "Record",
+          "url": "https://maisfutebol.iol.pt/jogo/aominuto/benfica/famalicao/13838236",
+          "title": "Benfica X Famalicão - AO MINUTO",
+          "publisher": "Maisfutebol",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8BakaUmW2KPMNSRMkHjIi2bgoVVDCA_9cgo9cVSXYg0YA-3qiKOfHOKI5UD0"
-        }
-      ]
-    },
-    {
-      "query": "massachusetts drivers license",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-30T19:40:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/11/30/metro/healey-new-drivers-license-design/",
-        "https://whdh.com/news/new-look-for-massachusetts-drivers-licenses-and-state-ids-released/",
-        "https://www.yahoo.com/news/politics/articles/mass-debut-driver-license-design-140808140.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpJC35oGc6Sp6pXBBz6OltQjzELUpnUr_D3Hfr7-M4xm8iYR3tH-qPagDWjtQ",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/11/30/metro/healey-new-drivers-license-design/",
-          "title": "Governor Healey rolls out new driver’s license and state ID designs",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpJC35oGc6Sp6pXBBz6OltQjzELUpnUr_D3Hfr7-M4xm8iYR3tH-qPagDWjtQ"
-        },
-        {
-          "url": "https://whdh.com/news/new-look-for-massachusetts-drivers-licenses-and-state-ids-released/",
-          "title": "New look for Massachusetts driver’s licenses and state IDs released",
-          "publisher": "WHDH",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwS_Hp-5XsRNhxjpQ3yVZCVF4Yb_YceJbdog74Kzq_ogi5ur2nekqtnnp3KXU"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/mass-debut-driver-license-design-140808140.html",
-          "title": "Mass. to debut new driver’s license design Monday morning",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYEMpiCqicnPDImDvOIt-3c83ZeYyy2WpJF57BzL65iqqXKpwNMivAKT5NTwo"
-        }
-      ]
-    },
-    {
-      "query": "dameon pierce",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T19:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/bears-sign-ex-eagles-texans-193743856.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/moore-saints-still-evaluating-shough-shoulder",
-        "https://247sports.com/nfl/chicago-bears/article/chicago-bears-adding-veteran-running-back-to-practice-squad-293652992/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhUwXFxb_lsHUHGl-0UrCjm640iLDXlJ-Q-mY6NN5jayIIb1n2hjj5jnjZTt4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/bears-sign-ex-eagles-texans-193743856.html",
-          "title": "Bears to sign ex-Eagles, Texans RB with 1,780 career rushing yards",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhUwXFxb_lsHUHGl-0UrCjm640iLDXlJ-Q-mY6NN5jayIIb1n2hjj5jnjZTt4"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/moore-saints-still-evaluating-shough-shoulder",
-          "title": "Moore: Saints still evaluating Shough (shoulder)",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwIsTaDk9Sr098LUgqdGh5tuMdVBMHgckaj7j7YuSP9bK2J6GwetbJVhEn-Fo"
-        },
-        {
-          "url": "https://247sports.com/nfl/chicago-bears/article/chicago-bears-adding-veteran-running-back-to-practice-squad-293652992/",
-          "title": "Chicago Bears adding veteran running back to practice squad",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdbFBVOvv5ltm8Tpoa97dLtxIAeQvDYwvnjbQ3FMZG-vkKUKPK_q68y8ju2WY"
-        }
-      ]
-    },
-    {
-      "query": "hero world challenge",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T19:40:00Z",
-      "related_news_urls": [
-        "https://www.skysports.com/golf/news/13617251/tiger-woods-ready-for-comeback-as-scottie-scheffler-rory-mcilroy-bryson-dechambeau-add-to-huge-week-of-golf",
-        "https://www.pgatour.com/article/news/the-first-look/2026/11/30/hero-world-challenge-storylines-preview-albany-tiger-woods-scottie-scheffler-field-tee-times-how-to-watch",
-        "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdhdP5E-mBkH1DV12Kqaf2nVS0HwXGysVvdj2SmEj9GLnMwklaLR2QIyJ66zk",
-      "image_credit": "Sky Sports",
-      "news": [
-        {
-          "url": "https://www.skysports.com/golf/news/13617251/tiger-woods-ready-for-comeback-as-scottie-scheffler-rory-mcilroy-bryson-dechambeau-add-to-huge-week-of-golf",
-          "title": "Tiger Woods ready for comeback as Scottie Scheffler, Rory McIlroy, Bryson DeChambeau add to huge week of golf",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdhdP5E-mBkH1DV12Kqaf2nVS0HwXGysVvdj2SmEj9GLnMwklaLR2QIyJ66zk"
-        },
-        {
-          "url": "https://www.pgatour.com/article/news/the-first-look/2026/11/30/hero-world-challenge-storylines-preview-albany-tiger-woods-scottie-scheffler-field-tee-times-how-to-watch",
-          "title": "The First Look: Tiger Woods' return to golf takes center stage at Hero World Challenge",
-          "publisher": "PGA Tour",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSROyL-tPqcDwg8LNGA-1aI-SIFq_GJD--ETQLV3F97KKrw4fZpJ6XDGR3fIEQ"
-        },
-        {
-          "url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge",
-          "title": "Tiger Woods odds: What chances oddsmakers are giving 15-major champ to win Hero World Challenge",
-          "publisher": "Golf Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTupANrtkdztdeGgN50jqDeXWMjHlwRpc-StOC6vLu2XR5WxfkWct8rs1Qi4jI"
-        }
-      ]
-    },
-    {
-      "query": "carolyn bessette kennedy",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T19:30:00Z",
-      "related_news_urls": [
-        "https://graziamagazine.com/us/articles/hailey-bieber-carolyn-bessette-kennedy-narciso-rodriguez-dress/",
-        "https://demokratis.co.id/en/hailey-bieber-vintage-dress",
-        "https://bsinews.id/en/hailey-bieber-vintage-dress-london"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlDvpPshIibc9teW8rDABPUla7s9EgrNTAOQipS0xxOiu5kOR93FeCeNKXRSg",
-      "image_credit": "Grazia",
-      "news": [
-        {
-          "url": "https://graziamagazine.com/us/articles/hailey-bieber-carolyn-bessette-kennedy-narciso-rodriguez-dress/",
-          "title": "30 Years After Carolyn Bessette-Kennedy’s Wedding to JFK Jr., Hailey Bieber Steps Out in Her Iconic Rehearsal Dinner Dress",
-          "publisher": "Grazia",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlDvpPshIibc9teW8rDABPUla7s9EgrNTAOQipS0xxOiu5kOR93FeCeNKXRSg"
-        },
-        {
-          "url": "https://demokratis.co.id/en/hailey-bieber-vintage-dress",
-          "title": "Hailey Bieber Wears Carolyn Bessette Kennedy Wedding Dress",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQget5100yJtOBMTPVqS0kXZ-DDcwJZ1ooyAzcwaZCqQfErQPy31xvHshHhCSs"
-        },
-        {
-          "url": "https://bsinews.id/en/hailey-bieber-vintage-dress-london",
-          "title": "Hailey Bieber Wears Carolyn Bessette Kennedys 1996 Dress in London",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7HQU7vcVGP5lvDSzCapsmzm_9o0p9ayyMJFgt0ZApmkv7m0OEtEVUdeA7RMQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcbRqo8id4kyQvsIQRcse54FBWuy9qh7iUMagrKrD1BhfsY3gU5WujdTh9NIM"
         }
       ]
     }
