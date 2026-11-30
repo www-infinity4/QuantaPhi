@@ -3,12 +3,152 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T05:32:18.742294Z",
+  "checked_at": "2026-11-30T06:01:49.635739Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "pokemon 30th anniversary",
+      "query": "iran news",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T05:40:00Z",
+      "related_news_urls": [
+        "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+        "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+        "https://www.jpost.com/middle-east/iran-news/article-916548"
+      ],
+      "image_url": null,
+      "image_credit": "Al Jazeera",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+          "title": "US says it destroyed an Iranian mine-laying vessel in the Strait of Hormuz",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+          "publisher": "U.S. Central Command (.mil)",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7DnruWEw2nU5CrDhsUWjFW8D7i--mc1n01L4n3txgUXerS1_omCziKm4CumY"
+        },
+        {
+          "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
+          "title": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
+          "publisher": "The Jerusalem Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs6rW61LD7YBMl9qx2SyzUxXsu3VEb7QoEmBG81A6WgtIMmimD-xEUskgJXpA"
+        }
+      ]
+    },
+    {
+      "query": "kenley jansen",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T05:30:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
+        "https://sports.yahoo.com/mlb/articles/kenley-jansen-returns-national-league-053815676.html",
+        "https://heavy.com/sports/mlb/san-francisco-giants/sign-4-time-all-star-closer/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuNPZP1ZpW-JMBrTV-HVXbSKqQnDoDbmsAe6AstKkCDWcyOTW1mKMdfOG8Fxg",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/giants-sign-kenley-jansen.html",
+          "title": "Giants To Sign Kenley Jansen",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuNPZP1ZpW-JMBrTV-HVXbSKqQnDoDbmsAe6AstKkCDWcyOTW1mKMdfOG8Fxg"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/kenley-jansen-returns-national-league-053815676.html",
+          "title": "Kenley Jansen returns to National League West, signs with Dodgers’ longtime rivals",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQjaj1bGgUNTzyuJwpj1Cb32QGZ9wbzQNgNgLNZZGoxrWnyP1scNV_SA8pOdk"
+        },
+        {
+          "url": "https://heavy.com/sports/mlb/san-francisco-giants/sign-4-time-all-star-closer/",
+          "title": "BREAKING: San Francisco Giants Sign 4-Time All-Star Closer",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ThRpzGf6_lyu3x5Sa6uUDEf9b9bawGDmUUubIWAHbJgUSAYKQ7dZFBnSIBE"
+        }
+      ]
+    },
+    {
+      "query": "russia news",
       "approx_searches": "200+",
+      "published_at": "2026-11-30T05:30:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port",
+        "https://africa.businessinsider.com/local/markets/russia-accuses-ukraine-of-trying-to-spread-war-to-mediterranean-and-baltic-seas-after/04ewvw1",
+        "https://tvoneusa.com/tag/sindh-govt-suspends-deo-former-deputy-secretary-for-90-days-over-fake-teacher-recruitments/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmrGUWPz6s_Ve8KfTz65M54BUl60FEMIm66V1pma34uMnMreQKP0qsgMPN3r4",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/world/russia-warns-ukrainian-strike-nato-soil-convoy-reverses-libya-blockades-port",
+          "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmrGUWPz6s_Ve8KfTz65M54BUl60FEMIm66V1pma34uMnMreQKP0qsgMPN3r4"
+        },
+        {
+          "url": "https://africa.businessinsider.com/local/markets/russia-accuses-ukraine-of-trying-to-spread-war-to-mediterranean-and-baltic-seas-after/04ewvw1",
+          "title": "Russia accuses Ukraine of trying to spread war to Mediterranean and Baltic seas after attack on Russian ships in Libya",
+          "publisher": "Business Insider Africa",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJl72Mg8vtx7_PMJffFf1SHqn1mCNLYiB8xxOrJO9WjDDF7tYAV3iS7kbJsq0"
+        },
+        {
+          "url": "https://tvoneusa.com/tag/sindh-govt-suspends-deo-former-deputy-secretary-for-90-days-over-fake-teacher-recruitments/",
+          "title": "sindh-govt-suspends-deo-former-deputy-secretary-for-90-days-over-fake-teacher-recruitments Archives",
+          "publisher": "TV ONE USA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtvTFukyU-tHEdzgwyNLp4bvmgjUgHV4IMISr8gSj21p6DjHCi6flTNeHzQo8"
+        }
+      ]
+    },
+    {
+      "query": "aftershock",
+      "approx_searches": "10000+",
+      "published_at": "2026-11-30T05:20:00Z",
+      "related_news_urls": [
+        "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
+        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
+        "https://abc7.com/videoClip/20098149/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
+      "image_credit": "NBC Los Angeles",
+      "news": [
+        {
+          "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
+          "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
+          "publisher": "NBC Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w"
+        },
+        {
+          "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
+          "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg"
+        },
+        {
+          "url": "https://abc7.com/videoClip/20098149/",
+          "title": "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUOb93GVpXjsrtnFoSeP3G6XeMSQnm1c_S1cp9J_oRlY6z85za1BT1bd_9MkA"
+        }
+      ]
+    },
+    {
+      "query": "pokemon 30th anniversary",
+      "approx_searches": "500+",
       "published_at": "2026-11-30T05:10:00Z",
       "related_news_urls": [
         "https://www.cbr.com/pokemon-30th-anniversary-11-new-releases-this-december/",
@@ -43,77 +183,42 @@
     },
     {
       "query": "shane steichen",
-      "approx_searches": "200+",
+      "approx_searches": "20000+",
       "published_at": "2026-11-30T05:00:00Z",
       "related_news_urls": [
-        "https://www.indystar.com/story/sports/nfl/colts/2026/11/29/what-colts-coach-shane-steichen-said-about-punting-on-fourth-and-1-vs-giants/93010955007/",
-        "https://horseshoeheroes.com/shane-steichen-deserves-be-fired-tomorrow-after-what-anthony-richardson-just-did",
-        "https://www.localmemphis.com/video/sports/locked-on/lo-indiana/colts-squad/colts-squad-show-colts-crumble-late-richardson-flashes-in-return-but-steichens-punt-call-costly/535-bfb5c596-e612-4a12-9e01-36004008caa7"
+        "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
+        "https://sports.yahoo.com/nfl/articles/fire-dude-beginning-end-nfl-052246680.html",
+        "https://www.nbcsports.com/fantasy/football/news/week-12-stock-up-stock-down-anthony-richardson-saves-taylor-and-warren"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVW67Upfbs2OcRkVH4RXt2-HyIQyW7Y7mLW2khMWS8RpRgIQKNFQuA3h-Ie1A",
-      "image_credit": "IndyStar",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYZ3uzE6YVBqe5wQB10fVHrt-cmHJZnNyhYHz3XtOKXEjniODX4058tgmoHes",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.indystar.com/story/sports/nfl/colts/2026/11/29/what-colts-coach-shane-steichen-said-about-punting-on-fourth-and-1-vs-giants/93010955007/",
-          "title": "Why Colts coach Shane Steichen punted on fourth-and-1 in fourth quarter vs Giants",
-          "publisher": "IndyStar",
+          "url": "https://www.espn.com/nfl/story/_/id/50639599/despite-loss-anthony-richardson-sr-ignites-colts-offense",
+          "title": "Anthony Richardson Sr. makes most of starting nod, ignites Colts' offense in loss",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVW67Upfbs2OcRkVH4RXt2-HyIQyW7Y7mLW2khMWS8RpRgIQKNFQuA3h-Ie1A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYZ3uzE6YVBqe5wQB10fVHrt-cmHJZnNyhYHz3XtOKXEjniODX4058tgmoHes"
         },
         {
-          "url": "https://horseshoeheroes.com/shane-steichen-deserves-be-fired-tomorrow-after-what-anthony-richardson-just-did",
-          "title": "Shane Steichen deserves to be fired tomorrow after what Anthony Richardson just did",
-          "publisher": "Horseshoe Heroes",
+          "url": "https://sports.yahoo.com/nfl/articles/fire-dude-beginning-end-nfl-052246680.html",
+          "title": "‘Fire This Dude,’ ‘Beginning of the End’ — NFL Fans Call Out Shane Steichen for ‘Contradicting Himself’ Over Question on Daniel Jones",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMMsAhXmCon1adQ2cCtKmCir5ejAsmr3V4dzd3oov-U6i__9Z2aXa7UtvrmXs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfzYYL4WdD67EhAgnZT-yMTqesRSG7OerGMhiL8rq_V4LAo3M7ULOpUJuGzFI"
         },
         {
-          "url": "https://www.localmemphis.com/video/sports/locked-on/lo-indiana/colts-squad/colts-squad-show-colts-crumble-late-richardson-flashes-in-return-but-steichens-punt-call-costly/535-bfb5c596-e612-4a12-9e01-36004008caa7",
-          "title": "COLTS SQUAD SHOW: Colts CRUMBLE Late | Richardson Flashes in Return, But Steichen's Punt Call Costly",
-          "publisher": "localmemphis.com",
+          "url": "https://www.nbcsports.com/fantasy/football/news/week-12-stock-up-stock-down-anthony-richardson-saves-taylor-and-warren",
+          "title": "Week 12 Stock Up, Stock Down: Anthony Richardson saves Taylor and Warren",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCC10YY-5gQR5RjYIx6p14jHzP8j8IweHBVdq5EF_pCohChwOuohQotWDjYe4"
-        }
-      ]
-    },
-    {
-      "query": "qantas",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-30T05:00:00Z",
-      "related_news_urls": [
-        "https://www.the-independent.com/news/world/australasia/qantas-boeing-787-dallas-melbourne-debris-runway-b3093442.html",
-        "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
-        "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5IP3xnwMK9Ajw0kiYCDEjqEKJoejqSaMUEkPnLWfQYotq8iulYZGOFpGcu2I",
-      "image_credit": "The Independent",
-      "news": [
-        {
-          "url": "https://www.the-independent.com/news/world/australasia/qantas-boeing-787-dallas-melbourne-debris-runway-b3093442.html",
-          "title": "Plane forced to return to airport four hours into flight after discovery on runway",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5IP3xnwMK9Ajw0kiYCDEjqEKJoejqSaMUEkPnLWfQYotq8iulYZGOFpGcu2I"
-        },
-        {
-          "url": "https://simpleflying.com/qantas-boeing-787-dallas-flight-to-nowhere-shedding-runway-debris/",
-          "title": "Dallas-Bound Qantas Boeing 787 Flies 8.5 Hours To Nowhere After Shedding Debris On Takeoff",
-          "publisher": "Simple Flying",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOJgMhriCxZhln96R69B79XI_LB69sgWM47ZqTO8rlP8OLjfQIk6x1T15_38U"
-        },
-        {
-          "url": "https://airlive.net/exclusive/2026/11/28/qantas-boeing-787-returned-to-melbourne-after-8-5-hour-flight-to-nowhere-following-runway-debris-discovery/",
-          "title": "Qantas Boeing 787 returned to Melbourne after 8.5-hour flight to nowhere following runway debris discovery",
-          "publisher": "airlive",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY7K5JIaOg6kHLFIl8pOzA2mAxAB1OX9KnVN85nre2PwsIg_cxkCec3eAN3fI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiAkcwlj2rZr-Ye4HICaL-IHRktZDblaTKMtLb0jYV8lpyvt6YgArEdDZbkuc"
         }
       ]
     },
     {
       "query": "when is spotify wrapped coming out",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-11-30T05:00:00Z",
       "related_news_urls": [
         "https://mashable.com/life/spotify-wrapped-tracking-cutoff-date",
@@ -147,58 +252,58 @@
       ]
     },
     {
-      "query": "california",
-      "approx_searches": "10000+",
-      "published_at": "2026-11-30T04:50:00Z",
+      "query": "target cyber monday deals",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T05:00:00Z",
       "related_news_urls": [
-        "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-        "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
-        "https://abc7.com/videoClip/20098149/"
+        "https://www.nytimes.com/wirecutter/money/target-cyber-monday-deals-2026/",
+        "https://bringmethenews.com/minnesota-lifestyle/the-best-cyber-monday-deals-on-gifts-and-experiences-at-twin-cities-businesses-in-2026",
+        "https://corporate.target.com/media/video/2026/11/digital-holiday-gifting-at-target"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w",
-      "image_credit": "NBC Los Angeles",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUbNu5NMQAJsJ6VgHnHIAGMH-2T3ULpvuepYkvwuOB3vsQxzSxLiUKdPv4tbU",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/",
-          "title": "5.0-magnitude earthquake, aftershocks rattle SoCal: USGS",
-          "publisher": "NBC Los Angeles",
+          "url": "https://www.nytimes.com/wirecutter/money/target-cyber-monday-deals-2026/",
+          "title": "All the Best Cyber Monday Discounts at Target",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1VvFLKK_5dmlDDcRQcErANrOrqUwSSL6vDxlH5kps6F5JijWBPhBU9UPS8w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUbNu5NMQAJsJ6VgHnHIAGMH-2T3ULpvuepYkvwuOB3vsQxzSxLiUKdPv4tbU"
         },
         {
-          "url": "https://ktla.com/news/earthquakes/earthquakes-continue-to-shake-los-angeles-as-3-6-magnitude-quake-strikes-off-the-coast/",
-          "title": "Earthquakes continue to shake Los Angeles as 3.6-magnitude quake strikes off the coast",
-          "publisher": "KTLA",
+          "url": "https://bringmethenews.com/minnesota-lifestyle/the-best-cyber-monday-deals-on-gifts-and-experiences-at-twin-cities-businesses-in-2026",
+          "title": "The best Cyber Monday deals on gifts and experiences at Twin Cities businesses in 2026",
+          "publisher": "Bring Me The News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz-pUHR3ZqzAhCvLnKvNQ2UJeGJZvviSqhFh19Rsa-PTSyZewlzDIKp7w2PGg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUtv4xhmxDOa-thg_okT7-ST3CXc1mH0l5tXd3gm022_4ChglbpS5Ioz63JG0"
         },
         {
-          "url": "https://abc7.com/videoClip/20098149/",
-          "title": "Strong aftershock rattles LAX while ABC7 reporter gets ready for live shot",
-          "publisher": "ABC7 Los Angeles",
+          "url": "https://corporate.target.com/media/video/2026/11/digital-holiday-gifting-at-target",
+          "title": "Video - Digital Holiday Gifting at Target",
+          "publisher": "Target Corporation",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUOb93GVpXjsrtnFoSeP3G6XeMSQnm1c_S1cp9J_oRlY6z85za1BT1bd_9MkA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQna-yWITJqVsAzzUKmJWWkcPyz-5lmlEqhsYs62LFRMcnpQ71U_HE8DXimdEY"
         }
       ]
     },
     {
       "query": "walmart pokemon cyber monday",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T04:50:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/lifestyle/videos/latest-hyperfixation-blind-boxes-pok-170000270.html",
+        "https://comicbook.com/crate/pokemon-tcg-walmart-drawing/",
         "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/",
-        "https://www.gamereactor.eu/card-rips/where-to-buy-pokemon-cards/"
+        "https://bsinews.id/en/walmart-pokemon-cyber-monday-drop"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRol3vBrNz7OxBL4DAI7ams7MVY_47l0xwzH9G75-d8GWTR2D9zzOvBeFsSyk",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLQ9epESpa8RaR9xhXJqjKnnHrFQ660_gDrwdGXJ4mwR6qgzojkJCd76_3-JM",
+      "image_credit": "ComicBook.com",
       "news": [
         {
-          "url": "https://www.yahoo.com/lifestyle/videos/latest-hyperfixation-blind-boxes-pok-170000270.html",
-          "title": "Our Latest Hyperfixation: Blind Boxes & Pokémon Cards!",
-          "publisher": "Yahoo",
+          "url": "https://comicbook.com/crate/pokemon-tcg-walmart-drawing/",
+          "title": "Don't Miss Your Chance to Score Pokemon TCG: 30th Celebration and Delta Reign at Walmart Today",
+          "publisher": "ComicBook.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRol3vBrNz7OxBL4DAI7ams7MVY_47l0xwzH9G75-d8GWTR2D9zzOvBeFsSyk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLQ9epESpa8RaR9xhXJqjKnnHrFQ660_gDrwdGXJ4mwR6qgzojkJCd76_3-JM"
         },
         {
           "url": "https://resellcalendar.com/news/news/walmart-cyber-monday-pokemon-30th-anniversary-upc-price-details-msrp/",
@@ -208,21 +313,21 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeHeOpPOos9_bD01iVfXTSE5j8l__iWR_Gt0iRs1mlFbVzsZ17GFkh6yyYQtA"
         },
         {
-          "url": "https://www.gamereactor.eu/card-rips/where-to-buy-pokemon-cards/",
-          "title": "Where to Buy Pokemon Cards 2026 - Pokemon Card Packs Online Guide",
-          "publisher": "Gamereactor UK",
+          "url": "https://bsinews.id/en/walmart-pokemon-cyber-monday-drop",
+          "title": "Walmart Schedules Pokemon Cyber Monday Drop for November 30",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkFxjKQm23HL5lP0smLPJi5_8eBkPyUxfh_j6zndPJHB1fw7bqEMa5nWYpYA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4rpDRIeBHMBPCyPv_7JFr3dkb_qBnf2gfmsW_-zx6j1ml24320khAmrHTdJ0"
         }
       ]
     },
     {
       "query": "michael soroka",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-11-30T04:50:00Z",
       "related_news_urls": [
         "https://dodgersdigest.com/2026/11/29/dodgers-should-look-to-rhp-michael-soroka-to-fill-the-sp-rp-vacancy/",
-        "https://cwibc.co.id/en/dodgers-target-michael-soroka",
+        "https://demokratis.co.id/en/dodgers-michael-soroka-pitching-depth",
         "https://peradaban.id/en/dodgers-michael-soroka-pitching-option"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo",
@@ -236,9 +341,9 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_SMj9vzIu1cRvLW8nbi4SBfxUfVP1sRUySlWxi02ktAeRtnm1G0U5E8UY0mo"
         },
         {
-          "url": "https://cwibc.co.id/en/dodgers-target-michael-soroka",
-          "title": "Dodgers Target Michael Soroka for Rotation and Bullpen Depth",
-          "publisher": "cwibc.co.id",
+          "url": "https://demokratis.co.id/en/dodgers-michael-soroka-pitching-depth",
+          "title": "Dodgers Consider Michael Soroka for Rotation and Bullpen Depth",
+          "publisher": "Demokratis.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo"
         },
@@ -248,111 +353,6 @@
           "publisher": "Peradaban.id",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYFPfG6819OlPWHE32IBNsrBwCzoHWDPw2n4ccMmjHB6UZ7C0Aa4R4dftjXUo"
-        }
-      ]
-    },
-    {
-      "query": "afc playoff standings",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T04:50:00Z",
-      "related_news_urls": [
-        "https://www.cleveland.com/browns/2026/11/browns-strange-loss-to-raiders-comes-with-even-bigger-concerns-ashley-bastock.html",
-        "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-probability-updated-042726978.html",
-        "https://247sports.com/nfl/cleveland-browns/article/vip-intel-where-browns-stand-after-bye-week-before-snf-293309463/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTky5JkXiwN25oxRsvHnD6NHod5O43fxM1-mYQFd19pUnaYynqIVgUE1UD80z0",
-      "image_credit": "Cleveland.com",
-      "news": [
-        {
-          "url": "https://www.cleveland.com/browns/2026/11/browns-strange-loss-to-raiders-comes-with-even-bigger-concerns-ashley-bastock.html",
-          "title": "Fumbles, penalties doom Browns in prime-time stumble",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTky5JkXiwN25oxRsvHnD6NHod5O43fxM1-mYQFd19pUnaYynqIVgUE1UD80z0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/afc-playoff-picture-probability-updated-042726978.html",
-          "title": "AFC playoff picture, probability updated after Browns' loss to Raiders",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1U7jhmWD79AqLzBqBSCz28LcJzoUomr_1D6-XxefXhypNYcpMvcY8E3w_4Sw"
-        },
-        {
-          "url": "https://247sports.com/nfl/cleveland-browns/article/vip-intel-where-browns-stand-after-bye-week-before-snf-293309463/",
-          "title": "VIP Intel: Where Browns Stand After Bye Week, Before Sunday Night Football",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRThO9gIQOZxj-btoF05LdbKT1DmmbhQA0qEG6Lz7Lw1IWeMcAgvFRWwKh0y8o"
-        }
-      ]
-    },
-    {
-      "query": "cleveland weather forecast",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T04:40:00Z",
-      "related_news_urls": [
-        "https://www.wlwt.com/article/cold-and-gusty-showers-tonight-across-cincinnati/74558467",
-        "https://fox8.com/weather/forecast-rainy-weather-for-the-browns-game/",
-        "https://www.cleveland.com/metro/2026/11/rain-wind-gusts-up-to-40-mph-expected-in-northeast-ohio-through-monday.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUHlm4zTaSHw2-UcfTIG8TDh2nvrLhKn5xMVufzDMfIXQvNeKTBfVhnk5Qaug",
-      "image_credit": "WLWT",
-      "news": [
-        {
-          "url": "https://www.wlwt.com/article/cold-and-gusty-showers-tonight-across-cincinnati/74558467",
-          "title": "Cold and gusty showers tonight across Cincinnati",
-          "publisher": "WLWT",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUHlm4zTaSHw2-UcfTIG8TDh2nvrLhKn5xMVufzDMfIXQvNeKTBfVhnk5Qaug"
-        },
-        {
-          "url": "https://fox8.com/weather/forecast-rainy-weather-for-the-browns-game/",
-          "title": "FORECAST: Rainy weather for the Browns game",
-          "publisher": "FOX 8 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhvJvEbC00CtLct1tftb4-yBvuogmwIC2CFVRza85y6ZwM0liV0Va87jTUqAs"
-        },
-        {
-          "url": "https://www.cleveland.com/metro/2026/11/rain-wind-gusts-up-to-40-mph-expected-in-northeast-ohio-through-monday.html",
-          "title": "Rain, wind gusts up to 40 mph expected in Northeast Ohio through Monday",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9JbouYvRYwQxjfX_JYRJJJYdtDp65EIODtu32yYVuOkb4S2WIYlKJ2dVHanw"
-        }
-      ]
-    },
-    {
-      "query": "san diego weather",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T04:40:00Z",
-      "related_news_urls": [
-        "https://www.countynewscenter.com/san-diego-county-storms-to-bring-heavy-rain-wind-and-flood-risk/",
-        "https://www.10news.com/weather/san-diegos-weather-forecast-for-sunday-nov-29-last-dry-day-before-a-series-of-storms",
-        "https://www.sandiegouniontribune.com/2026/11/27/just-as-king-tides-subside-large-pacific-storm-appears-headed-for-san-diego-county/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVhIO-8QYUAPtwx3-RtaT-3gU6dVaDvXerHUmIiYCN-c06Owzh4_b5sVclan8",
-      "image_credit": "San Diego County News Center",
-      "news": [
-        {
-          "url": "https://www.countynewscenter.com/san-diego-county-storms-to-bring-heavy-rain-wind-and-flood-risk/",
-          "title": "San Diego County Storms to Bring Heavy Rain, Wind and Flood Risk",
-          "publisher": "San Diego County News Center",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVhIO-8QYUAPtwx3-RtaT-3gU6dVaDvXerHUmIiYCN-c06Owzh4_b5sVclan8"
-        },
-        {
-          "url": "https://www.10news.com/weather/san-diegos-weather-forecast-for-sunday-nov-29-last-dry-day-before-a-series-of-storms",
-          "title": "San Diego's Weather Forecast for Sunday, Nov 29: Last dry day before a series of storms",
-          "publisher": "10News.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlLN4RCXRRZKaaoVb-aMjqF9HfgZlaGhw_aoiAFRubHKDZu9OreLGjkgjDNww"
-        },
-        {
-          "url": "https://www.sandiegouniontribune.com/2026/11/27/just-as-king-tides-subside-large-pacific-storm-appears-headed-for-san-diego-county/",
-          "title": "Just as king tides subside, large Pacific storm appears headed for San Diego County",
-          "publisher": "San Diego Union-Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2QS-qxsfDUsKOsgjK_GcBHcWWONxJ-WcgApHX2X-OApxjb9tGirpRnZ8cF2c"
         }
       ]
     }
