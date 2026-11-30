@@ -3,12 +3,117 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T14:31:16.548521Z",
+  "checked_at": "2026-11-30T15:01:30.595441Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "mexico u-17 vs argentina u-17",
+      "query": "pltr",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T14:40:00Z",
+      "related_news_urls": [
+        "https://www.fool.com/investing/2026/11/29/palantirs-sales-multiple-has-nearly-halved-this-year-revenue-not-the-stock-did-the-work/",
+        "https://www.barchart.com/story/news/9031846/analysts-raise-palantir-technologies-revenue-fcf-and-stock-price-targets-is-pltr-too-cheap",
+        "https://www.tokenpost.com/news/investing/64859"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkRgy0QhlxChk4mRJX1NRoKndNZMSUTjWwoOLE3iJL0_njBVgrA4cT1ztLM4M",
+      "image_credit": "The Motley Fool",
+      "news": [
+        {
+          "url": "https://www.fool.com/investing/2026/11/29/palantirs-sales-multiple-has-nearly-halved-this-year-revenue-not-the-stock-did-the-work/",
+          "title": "Palantir's Sales Multiple Has Nearly Halved This Year. Revenue, Not the Stock, Did the Work.",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkRgy0QhlxChk4mRJX1NRoKndNZMSUTjWwoOLE3iJL0_njBVgrA4cT1ztLM4M"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/9031846/analysts-raise-palantir-technologies-revenue-fcf-and-stock-price-targets-is-pltr-too-cheap",
+          "title": "Analysts Raise Palantir's Revenue, FCF and Stock Price Targets - Is PLTR Too Cheap?",
+          "publisher": "Barchart.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4S_zS4SjumXAYTIpr8HvM_ZD4i3zjWI0ZrDp5iCoszFWMTSZyi-99rq-7PFc"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/investing/64859",
+          "title": "Palantir Shares Face Resistance After Third-Quarter Earnings Beat",
+          "publisher": "www.tokenpost.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6mIYdfkfevWOMWUrkLe3U_zRjIBR7IbsqYjZZ9e8RfbYLrl3ZLop8MPpIJ0M"
+        }
+      ]
+    },
+    {
+      "query": "dunkin donuts free coffee",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T14:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/lifestyle/articles/dunkin-free-coffee-giveaway-code-135344944.html",
+        "https://parade.com/news/dunkin-donuts-giving-away-1-million-free-coffees-november-30-heres-how-claim-yours",
+        "https://www.northjersey.com/story/news/2026/11/30/dunkin-free-coffee-promo-code-today-2026/93015128007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvTbIi3LqnUUbsOWt2JySRylEqRFx7UFvWTzbOFU3BWX0okI_C13jyFVHI_Uo",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/lifestyle/articles/dunkin-free-coffee-giveaway-code-135344944.html",
+          "title": "Is there a Dunkin' free coffee giveaway code coming on Monday, Nov. 30?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvTbIi3LqnUUbsOWt2JySRylEqRFx7UFvWTzbOFU3BWX0okI_C13jyFVHI_Uo"
+        },
+        {
+          "url": "https://parade.com/news/dunkin-donuts-giving-away-1-million-free-coffees-november-30-heres-how-claim-yours",
+          "title": "Dunkin’ Donuts Is Giving Away 1 Million Free Coffees on November 30—Here’s How to Claim Yours",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVKxkA5b0e30nbpw_ckm5Ofg7ikfj78ee4q1kTeoC7f0e_jolbrRmFF4Jj9zw"
+        },
+        {
+          "url": "https://www.northjersey.com/story/news/2026/11/30/dunkin-free-coffee-promo-code-today-2026/93015128007/",
+          "title": "Dunkin free coffee offer today: When will promo code drop?",
+          "publisher": "Bergen Record",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo8rZ8EiQZtIjyze3420fiAYG1VPtg0SG9fARmtS0HnoEL_wrr0CCb-1xkOA0"
+        }
+      ]
+    },
+    {
+      "query": "michelle yeoh",
       "approx_searches": "500+",
+      "published_at": "2026-11-30T14:20:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/26/michelle-yeoh-hunter-schafer-blade-runner-2099/92846494007/",
+        "https://ca.news.yahoo.com/why-blade-runner-2099-needed-this-oscar-winner-theres-no-one-but-michelle-yeoh-044021670.html",
+        "https://www.reutersconnect.com/item/ridley-scotts-franchise-adds-female-led-blade-runner-2099-tv-series/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwQTk4NTQxOTExMjAyNlJQMQ"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb07TpKp7we3Q5_PwEwTrP_ZqZkT7DmX6nM7-_uzCPuECcX4kkHGSINv_ahV0",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/26/michelle-yeoh-hunter-schafer-blade-runner-2099/92846494007/",
+          "title": "How Michelle Yeoh overpowered Hunter Schafer in 'Blade Runner 2099'",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb07TpKp7we3Q5_PwEwTrP_ZqZkT7DmX6nM7-_uzCPuECcX4kkHGSINv_ahV0"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/why-blade-runner-2099-needed-this-oscar-winner-theres-no-one-but-michelle-yeoh-044021670.html",
+          "title": "Why 'Blade Runner 2099' needed this Oscar winner: 'There's no one but Michelle Yeoh'",
+          "publisher": "Yahoo News Canada",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Pjaxay9OGeZGojIvsJCNFJ1DPmmplVWLzn3c28EmrXqCVS7Y_a2QbUDeyQY"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/ridley-scotts-franchise-adds-female-led-blade-runner-2099-tv-series/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwQTk4NTQxOTExMjAyNlJQMQ",
+          "title": "Licensable video: Ridley Scott's franchise adds female-led 'Blade Runner 2099' TV series",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROjqAgBzSdXFABbIrVndKuQn17vJHuNLmK9F-l-GqkvobJB6EMZsMpG1vbdqQ"
+        }
+      ]
+    },
+    {
+      "query": "mexico u-17 vs argentina u-17",
+      "approx_searches": "1000+",
       "published_at": "2026-11-30T14:10:00Z",
       "related_news_urls": [
         "https://www.vavel.com/en-us/soccer/2026/11/30/1281500-mexico-u17-vs-argentina-u17-live-latest-score-goals-and-fifa-u-17-world-cup-updates.html",
@@ -46,26 +151,19 @@
       "approx_searches": "2000+",
       "published_at": "2026-11-30T14:10:00Z",
       "related_news_urls": [
-        "https://www.olympics.com/es/noticias/mexico-argentina-mundial-sub-17-2026-cuando-juega-hora-alineaciones",
-        "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17569973/mexico-argentina-mundial-sub-17-dieciseisavos-de-final-seleccion-mexicana",
-        "https://www.si.com/mx/futbol/seleccion-mexicana-sub-17-pone-el-ejemplo-de-como-dominar-a-argentina-en-mundiales"
+        "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17581846/mexico-vs-argentina-16avos-de-final-mundial-sub-17-equipo-fecha-hora-y-tv-en-vivo",
+        "https://www.si.com/mx/futbol/seleccion-mexicana-sub-17-pone-el-ejemplo-de-como-dominar-a-argentina-en-mundiales",
+        "https://www.telemundo.com/deportes/mas-deporte/mexico-se-enfrentara-a-argentina-en-16vos-de-final-del-mundial-tras-em-rcna611587"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9FIjeC2nCavwEXj430zKiOV3oNS_chHVSWFgVdSNVYjPFe11Q8Qe1uXPJscE",
-      "image_credit": "Olympics",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_kh3Zv_JGWmcLciKWAiL5ys7YOT-7g85zgWxHjTzd8VcGxiNuqfXl1DV3LPc",
+      "image_credit": "ESPN Deportes",
       "news": [
         {
-          "url": "https://www.olympics.com/es/noticias/mexico-argentina-mundial-sub-17-2026-cuando-juega-hora-alineaciones",
-          "title": "México vs. Argentina por el Mundial masculino Sub 17 de fútbol 2026: Cuándo juega, a qué hora, dónde ver y alineaciones",
-          "publisher": "Olympics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9FIjeC2nCavwEXj430zKiOV3oNS_chHVSWFgVdSNVYjPFe11Q8Qe1uXPJscE"
-        },
-        {
-          "url": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17569973/mexico-argentina-mundial-sub-17-dieciseisavos-de-final-seleccion-mexicana",
-          "title": "Mundial Sub 17: México ante Argentina en dieciseisavos",
+          "url": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17581846/mexico-vs-argentina-16avos-de-final-mundial-sub-17-equipo-fecha-hora-y-tv-en-vivo",
+          "title": "¡EN VIVO! Argentina se enfrenta a México en los 16avos de final del Mundial Sub 17",
           "publisher": "ESPN Deportes",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNXd3SX4AMHJ-pZrEIJBIBT1PPzkAuoV90i2Zp3bRirP4C8qxG_klvc9Z8Kf4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_kh3Zv_JGWmcLciKWAiL5ys7YOT-7g85zgWxHjTzd8VcGxiNuqfXl1DV3LPc"
         },
         {
           "url": "https://www.si.com/mx/futbol/seleccion-mexicana-sub-17-pone-el-ejemplo-de-como-dominar-a-argentina-en-mundiales",
@@ -73,6 +171,48 @@
           "publisher": "Sports Illustrated",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHtx60nQnoTU5giRHF2jFX8y3VN8L8yDe6yRPrZOEqelUQB9kpUHnJE7tRTI8"
+        },
+        {
+          "url": "https://www.telemundo.com/deportes/mas-deporte/mexico-se-enfrentara-a-argentina-en-16vos-de-final-del-mundial-tras-em-rcna611587",
+          "title": "México se enfrentará a Argentina en 16vos de final del Mundial tras empatar con Venezuela",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5c5mX6A11DGw70rZ2EssdSRT0wnemwlkiEYPfWIWigUv7Hw5AR5SUOsD-AIo"
+        }
+      ]
+    },
+    {
+      "query": "the summer i turned pretty movie",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T14:10:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/",
+        "https://www.cbr.com/the-summer-i-turned-pretty-the-movie-release-date/",
+        "https://www.imdb.com/it/news/ni66133744/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrKsyJa6DQZEnB4mjhMM7-7mD6FXpk8LFSSgrBzZBSM9wvz3gfj4QB40sBfuA",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/",
+          "title": "‘The Summer I Turned Pretty’ Finale Movie Sets Title and 2027 Theatrical Release Date",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrKsyJa6DQZEnB4mjhMM7-7mD6FXpk8LFSSgrBzZBSM9wvz3gfj4QB40sBfuA"
+        },
+        {
+          "url": "https://www.cbr.com/the-summer-i-turned-pretty-the-movie-release-date/",
+          "title": "Prime Video's 3-Season Steamy Series Confirms June 2027 Return With a New Format",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKxuGZooZ48f9B9uO6IcvrHyK3eQbVQgGoGfzdmHIdXG4XosNaJB2XTHsq3zo"
+        },
+        {
+          "url": "https://www.imdb.com/it/news/ni66133744/?ref_=nwc_art_perm",
+          "title": "‘The Summer I Turned Pretty: The Movie’ to Release in Theaters in Summer 2027",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPESikadsVj25RWJWZYy_EKAcyQYLg3MBNBegRBJNJshO7zFM-M46Pve5DU5U"
         }
       ]
     },
@@ -82,8 +222,8 @@
       "published_at": "2026-11-30T14:00:00Z",
       "related_news_urls": [
         "https://collider.com/cbs-answer-to-reacher-makes-an-old-school-crime-tv-formula-feel-new-again/",
-        "https://foro3d.com/en/2026/noviembre/tracker-temporada-4-en-disney-plus-colter-shaw-vuelve-con-nuevos-casos.html",
-        "https://screenrant.com/tracker-season-4-episode-7-highest-imdb-rating-risk-payoff/"
+        "https://twaslnews1.twaslnews.com/8548816/",
+        "https://foro3d.com/en/2026/noviembre/tracker-temporada-4-en-disney-plus-colter-shaw-vuelve-con-nuevos-casos.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIk_fJ1T0pZjPpQCNqxqBPaqmyuKxhhURq9g6hfdPpRfnmHQwvijv6GKLpHfY",
       "image_credit": "Collider",
@@ -96,18 +236,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIk_fJ1T0pZjPpQCNqxqBPaqmyuKxhhURq9g6hfdPpRfnmHQwvijv6GKLpHfY"
         },
         {
+          "url": "https://twaslnews1.twaslnews.com/8548816/",
+          "title": "Justin Hartley Tracker Cast Changes: born to play Colter Shaw",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThHPkjfMsXxwSt1BeU79m2QDgTYiAeDiGMaJiot2xlNBnWWgdKvRrWG7I-ZpE"
+        },
+        {
           "url": "https://foro3d.com/en/2026/noviembre/tracker-temporada-4-en-disney-plus-colter-shaw-vuelve-con-nuevos-casos.html",
           "title": "Tracker season 4 on Disney Plus: Colter Shaw returns with new cases",
           "publisher": "Foro3D",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2I5p6SZM6kDueOU_noyEoTWO3UX3_MHGeGRKERnLYessUY7jrJ7NWRLo4O-M"
-        },
-        {
-          "url": "https://screenrant.com/tracker-season-4-episode-7-highest-imdb-rating-risk-payoff/",
-          "title": "Tracker's First Big 2026 Win Pays Off Justin Hartley's Season 4 Risk",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR83X1DbqMWsISe0r-T5mVu4M0eeaWgiIpgPWoUUuLQqHEJNcleky89nsSasNY"
         }
       ]
     },
@@ -147,13 +287,48 @@
       ]
     },
     {
+      "query": "today show steals and deals",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T13:50:00Z",
+      "related_news_urls": [
+        "https://www.today.com/shop/best-walmart-cyber-monday-deals-2026-rcna611670",
+        "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
+        "https://shopping.yahoo.com/deals/breaking-news/article/walmart-cyber-monday-deals-save-up-to-60-on-vacuums-slow-cookers-headphones-coffee-makers-and-more-095143280.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9sUTzYZ6pRFVULeNsiDEzdRMLwN-LUh4fvXVq8kaqQWMm7KGDuKxlzj_X3KI",
+      "image_credit": "TODAY.com",
+      "news": [
+        {
+          "url": "https://www.today.com/shop/best-walmart-cyber-monday-deals-2026-rcna611670",
+          "title": "Best Walmart Cyber Monday Deals: Up to 58% off Shark, Birdfy, More",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9sUTzYZ6pRFVULeNsiDEzdRMLwN-LUh4fvXVq8kaqQWMm7KGDuKxlzj_X3KI"
+        },
+        {
+          "url": "https://www.nbcnews.com/select/shopping/walmart-cyber-monday-deals-2026-rcna611864",
+          "title": "The 83+ best Walmart deals for Cyber Monday",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYpi87VkOV1BWaeaBS9CooBgHx1oCDgozjCoAwJI9AssXfajti6k87Du4bXGY"
+        },
+        {
+          "url": "https://shopping.yahoo.com/deals/breaking-news/article/walmart-cyber-monday-deals-save-up-to-60-on-vacuums-slow-cookers-headphones-coffee-makers-and-more-095143280.html",
+          "title": "Walmart Cyber Monday deals: Save up to 60% on vacuums, slow cookers, headphones, coffee makers and more",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT2e9sv6To3gl3NO7iMHGJIvFsCydg_p5u_hErZ3MeiavS4o3qDAHzwYoM4CI"
+        }
+      ]
+    },
+    {
       "query": "mexico earthquake",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-11-30T13:40:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl",
         "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/",
-        "https://abc7.com/post/powerful-68-magnitude-quake-rocks-chiapas-southern-mexico-us-geological-survey-says/20102673/"
+        "https://www.independent.co.uk/news/world/americas/mexico-earthquake-magnitude-california-aftershocks-b3093948.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs",
       "image_credit": "CNN",
@@ -167,192 +342,17 @@
         },
         {
           "url": "https://www.reuters.com/business/environment/magnitude-68-quake-hits-southern-mexico-triggering-seismic-alarm-capital-2026-11-30/",
-          "title": "Magnitude 6.8 quake hits southern Mexico, triggering seismic alarm in capital",
+          "title": "Strong quake hits southern Mexico, no immediate reports of damage",
           "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAilCnTV8GmQSzok6T10nU_2KDM1gSAShbU48M5_FQ9GuRyr-KHNZ8mMuxmvQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4eqIrXxEJqOyzLbwxEnhxevx9D4x1vLmor8xKUmmfbw9kC2UKWbXVrm2wgRM"
         },
         {
-          "url": "https://abc7.com/post/powerful-68-magnitude-quake-rocks-chiapas-southern-mexico-us-geological-survey-says/20102673/",
-          "title": "Powerful 6.8-magnitude earthquake rocks Chiapas in southern Mexico, US Geological Survey says",
-          "publisher": "ABC7 Los Angeles",
+          "url": "https://www.independent.co.uk/news/world/americas/mexico-earthquake-magnitude-california-aftershocks-b3093948.html",
+          "title": "Powerful 6.8 earthquake strikes Mexico after big quakes in California and Alaska",
+          "publisher": "The Independent",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuOcxiwy3tPA8NcAdG9E_j-6FleWah7pbzBcLd4EvPnXJ2k2a3BE4SykuGIR4"
-        }
-      ]
-    },
-    {
-      "query": "maura healey",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T13:30:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/11/30/metro/healey-waymo-labor-autonomous-vehicles-tech/",
-        "https://franklinobserver.town.news/g/franklin-town-ma/n/399401/people-power-and-politcs",
-        "https://massterlist.com/p/make-waymo-pay-mo"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRJ2Z_EFwUnlGm412fFlHnc39aljQ2EDkzP9GyZJyjBdNzsos6N3xevu4wzbE",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/11/30/metro/healey-waymo-labor-autonomous-vehicles-tech/",
-          "title": "Amid labor pushback, Mass. shelved a proposal to allow for driverless cars. It’s just the tip of a tech policy iceberg.",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRJ2Z_EFwUnlGm412fFlHnc39aljQ2EDkzP9GyZJyjBdNzsos6N3xevu4wzbE"
-        },
-        {
-          "url": "https://franklinobserver.town.news/g/franklin-town-ma/n/399401/people-power-and-politcs",
-          "title": "People, Power, and Politcs",
-          "publisher": "Franklin Observer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-gS8C6DpOKCcbExdDPF6skPTBJ1W7iIFnXiAQxngT33yNhK9tDS9cZQbY0i4"
-        },
-        {
-          "url": "https://massterlist.com/p/make-waymo-pay-mo",
-          "title": "Make Waymo pay mo'",
-          "publisher": "MASSterList",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDAAQ4L80ktMAyuvnu7lmfqc9Y8pP623HVdrY3NjBH0fcUFfDVFinIu7xOxJ8"
-        }
-      ]
-    },
-    {
-      "query": "donald trump iran war",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T13:30:00Z",
-      "related_news_urls": [
-        "https://thehill.com/opinion/congress-blog/6243714-trump-family-iran-war-conflicts/",
-        "https://www.thenation.com/article/economy/ai-baaja-donald-trump-jensen-huang/",
-        "https://www.newsweek.com/democrats-are-helping-push-through-gop-agenda-despite-historic-blue-wave-12765130"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnk-MXTzs0pxiIAGWuU9yz0dXWh-mgzcfDVAbHHD2UOzDVngZto-VzQVADVmQ",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/opinion/congress-blog/6243714-trump-family-iran-war-conflicts/",
-          "title": "Blood, oil, and drones: The next Congress must ask who is profiting from the Iran war",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnk-MXTzs0pxiIAGWuU9yz0dXWh-mgzcfDVAbHHD2UOzDVngZto-VzQVADVmQ"
-        },
-        {
-          "url": "https://www.thenation.com/article/economy/ai-baaja-donald-trump-jensen-huang/",
-          "title": "How Congress’s Permitting Bill Doubles as an AI Bailout",
-          "publisher": "The Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpMMfyNVqcZ4dToHKrfcXCb_sT86wdBnJJj5x74yfIFRbULfFfKRf6SiTSfWY"
-        },
-        {
-          "url": "https://www.newsweek.com/democrats-are-helping-push-through-gop-agenda-despite-historic-blue-wave-12765130",
-          "title": "Democrats Are Helping Push Through GOP Agenda Despite Historic Blue Wave",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtVXwms1Qul_MFLYtW8Zm6io3HraJZpqkdOCSiI-h8KRYFnEP6dDJINp-auv0"
-        }
-      ]
-    },
-    {
-      "query": "hunting wives netflix",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T13:30:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/style/2026/11/28/is-hunting-wives-sly-feminist-masterpiece-or-dumbest-show-tv/",
-        "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-malin-akerman-brittany-snow-interview",
-        "https://time.com/article/2026/11/26/what-makes-the-hunting-wives-addictive-tv/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSquJERON846BIMu-_De1VA0DtJvcTQTyqDj76OxuYe2V4ljIINfbCTCcbOZqI",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/style/2026/11/28/is-hunting-wives-sly-feminist-masterpiece-or-dumbest-show-tv/",
-          "title": "Column | Is ‘Hunting Wives’ a sly feminist masterpiece or the dumbest show on TV?",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSquJERON846BIMu-_De1VA0DtJvcTQTyqDj76OxuYe2V4ljIINfbCTCcbOZqI"
-        },
-        {
-          "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-malin-akerman-brittany-snow-interview",
-          "title": "Malin Akerman and Brittany Snow Take You Behind the Scenes of The Hunting Wives",
-          "publisher": "Netflix",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxeN8l1yR3qg_oSqCLRnXPzjtCJ8oJgzgPqGarNbd1Zi2smDBZdOuXueeYrsA"
-        },
-        {
-          "url": "https://time.com/article/2026/11/26/what-makes-the-hunting-wives-addictive-tv/",
-          "title": "What 'The Hunting Wives' Understands About How to Make Addictive TV",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROn-UPREFc7liPxwsw5NIzofPgVaQh08WrvZz--1ZnBINuWhdffZgxcSqCaPM"
-        }
-      ]
-    },
-    {
-      "query": "andrew boutros broadview six testimony",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T13:30:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/national-security/2026/11/30/his-case-against-anti-ice-protesters-imploded-now-prosecutor-faces-reckoning/",
-        "https://demokratis.co.id/en/chicago-prosecutor-misconduct-inquiry",
-        "https://www.rawstory.com/trump-boutros-court-date/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQENiuKGmVAjvpH2VvpGTY1sRIuEzf60rx_qz17lZlKMO7URKAjje-Qnhke17U",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/national-security/2026/11/30/his-case-against-anti-ice-protesters-imploded-now-prosecutor-faces-reckoning/",
-          "title": "His case against anti-ICE protesters imploded. Now a prosecutor faces a reckoning.",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQENiuKGmVAjvpH2VvpGTY1sRIuEzf60rx_qz17lZlKMO7URKAjje-Qnhke17U"
-        },
-        {
-          "url": "https://demokratis.co.id/en/chicago-prosecutor-misconduct-inquiry",
-          "title": "Chicago Judge Questions Trump Prosecutor Over Failed ICE Case",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeTXaiOThY02016N6zZr3umEWHSPA93VxB9uj1kBZ6kOi5dLKzPzDqWMUzrIk"
-        },
-        {
-          "url": "https://www.rawstory.com/trump-boutros-court-date/",
-          "title": "Trump prosecutor faces day of reckoning over collapsed case: 'Every man for himself'",
-          "publisher": "Raw Story",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI9QjPWVBxBObdX4vVOmopVtyySxO8p28eZreAYGC_3YxhCZtDptVXino6hj4"
-        }
-      ]
-    },
-    {
-      "query": "bowl projections 2026",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T13:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
-        "https://www.nytimes.com/athletic/7823894/2026/11/30/college-football-bowl-projections-cfp-schedule/",
-        "https://sports.yahoo.com/college-football/articles/college-football-chaos-89-teams-133704478.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
-          "title": "2026-27 Week 13 College Football Playoff, bowl projections",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7823894/2026/11/30/college-football-bowl-projections-cfp-schedule/",
-          "title": "College football bowl projections: LSU-USC in Vegas, Alabama-Ohio State in Orlando - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZm3-W3kCdwJCxVUaBuk6mraEx6iLGRhFghWJkbZCu4gtFKrs-bwrIUHK21o0"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/college-football-chaos-89-teams-133704478.html",
-          "title": "College Football Chaos: 89 Teams Eligible But Only 84 Spots",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTzRDnGGJCBiFVOmML-yvIRLnyGYJuQbqyIfyZtkPgyNkud_ubmYYHhxol1UY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9InZfKKz9CWWkxL08uj8aBxJX1dmy2Rg2kZU-HMrzDKk7jVfLWk9tP77V-NA"
         }
       ]
     }
