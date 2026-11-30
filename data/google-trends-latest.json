@@ -3,17 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T09:01:29.802039Z",
+  "checked_at": "2026-11-30T09:34:10.512752Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "david potts dupre",
+      "approx_searches": "100+",
+      "published_at": "2026-11-30T09:20:00Z",
+      "related_news_urls": [
+        "https://www.nbcwashington.com/news/local/takoma-park-police-ask-for-communitys-help-finding-critically-missing-man/4188992/",
+        "https://mocoshow.com/2026/11/29/police-urge-residents-to-check-backyards-sheds-garages-and-vehicles-in-search-for-critically-missing-72-year-old/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWGpmKkkKPnye1zuKsbjrlActNjCFypaLsh6siCwfw0SrWSD_PPy9Zg9dskyM",
+      "image_credit": "NBC4 Washington",
+      "news": [
+        {
+          "url": "https://www.nbcwashington.com/news/local/takoma-park-police-ask-for-communitys-help-finding-critically-missing-man/4188992/",
+          "title": "Takoma Park police ask for community's help finding critically missing man",
+          "publisher": "NBC4 Washington",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWGpmKkkKPnye1zuKsbjrlActNjCFypaLsh6siCwfw0SrWSD_PPy9Zg9dskyM"
+        },
+        {
+          "url": "https://mocoshow.com/2026/11/29/police-urge-residents-to-check-backyards-sheds-garages-and-vehicles-in-search-for-critically-missing-72-year-old/",
+          "title": "Police Urge Residents to Check Backyards, Sheds, Garages, and Vehicles in Search for Critically Missing 72-Year-Old",
+          "publisher": "The MoCo Show -",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZT2sZjMxZ1UkiWntHpkP7ZukZK2EsyYkc6kA1X3aO53-lXmIJveDpWj-m8cM"
+        }
+      ]
+    },
+    {
+      "query": "blood donation",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T09:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cmq5v8zzywq9o",
+        "https://www.yahoo.com/news/world/articles/donor-wanted-help-manchester-arena-063241802.html",
+        "https://www.bbc.co.uk/news/articles/cmq5v8zzywq9o"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYoGACOsPEo2calT0VtGdDYdKDGotEu0ayeuPtExo2BdrG--eHhNMRwS6QtmY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cmq5v8zzywq9o",
+          "title": "Blood donor 'wanted to help' after 2017 Manchester Arena bombing",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYoGACOsPEo2calT0VtGdDYdKDGotEu0ayeuPtExo2BdrG--eHhNMRwS6QtmY"
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/donor-wanted-help-manchester-arena-063241802.html",
+          "title": "Donor 'wanted to help' after Manchester Arena bomb",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0vCwEc54c35C_l51u2sNMpTfUvB9ffhlgGjfvX2zwhcWik83KxTVAipQX0Pc"
+        },
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmq5v8zzywq9o",
+          "title": "Donor 'wanted to help' after Manchester Arena bomb",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdxOFIeB0LoG4lMz34vk-d4MK8uyD0GhNZ5wyFJENiZ8aUGru7rT59yplPAwM"
+        }
+      ]
+    },
+    {
+      "query": "stylist",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T08:50:00Z",
+      "related_news_urls": [
+        "https://www.glamour.com/story/julianne-hough-dancing-with-the-stars-fashion",
+        "https://deadline.com/2026/11/julianne-hough-stylist-fan-backlash-dwts-wardrobe-1237234193/",
+        "https://www.cosmopolitan.com/entertainment/celebs/a74549213/julianne-hough-defends-dwts-style/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZLR7V5zWcPcSoAxm4LV33VM-jsw_dGHFpQzPO8ZCsSduLy_J9jErUj6Bp2y4",
+      "image_credit": "Glamour",
+      "news": [
+        {
+          "url": "https://www.glamour.com/story/julianne-hough-dancing-with-the-stars-fashion",
+          "title": "Julianne Hough Knows You’re Talking About Her ‘Dancing With the Stars’ Fashion",
+          "publisher": "Glamour",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZLR7V5zWcPcSoAxm4LV33VM-jsw_dGHFpQzPO8ZCsSduLy_J9jErUj6Bp2y4"
+        },
+        {
+          "url": "https://deadline.com/2026/11/julianne-hough-stylist-fan-backlash-dwts-wardrobe-1237234193/",
+          "title": "Julianne Hough’s Stylist Addresses Fan Backlash To Her ‘Dancing With the Stars’ Wardrobe This Season",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRE-t9Lx65DeQkadubo8cSEtlj5acqF6HgQK5qgZYZ4EMfKjQWkPoiFcqvqHo"
+        },
+        {
+          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74549213/julianne-hough-defends-dwts-style/",
+          "title": "Julianne Hough Defends Her Looks from ‘Dancing With the Stars’ Season 35",
+          "publisher": "Cosmopolitan",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqLe1kwApurXGZ89dAke4-fnD53CTE845te4hPP1IabA7lY43yALD73KisRps"
+        }
+      ]
+    },
     {
       "query": "housing development",
       "approx_searches": "200+",
       "published_at": "2026-11-30T08:30:00Z",
       "related_news_urls": [
         "https://www.cbsnews.com/chicago/news/7-story-housing-development-clark-street-lincoln-park/",
-        "https://blockclubchicago.org/2026/11/19/neighbors-worry-proposed-7-story-building-could-overshadow-greystones/",
-        "https://businessnewswales.com/road-to-new-homes-key-infrastructure-progresses-at-plasdwr/"
+        "https://suaragarut.id/en/chicago-cardiff-housing-developments",
+        "https://blockclubchicago.org/2026/11/19/neighbors-worry-proposed-7-story-building-could-overshadow-greystones/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCyTzHs_Poz1put_B0wwR9qvjRff4l63cr1M75RN5HT5iT8y7PlwV89wrM8Ls",
       "image_credit": "CBS News",
@@ -26,24 +123,24 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCyTzHs_Poz1put_B0wwR9qvjRff4l63cr1M75RN5HT5iT8y7PlwV89wrM8Ls"
         },
         {
+          "url": "https://suaragarut.id/en/chicago-cardiff-housing-developments",
+          "title": "Chicago Housing Plan Advances as Cardiff Infrastructure Work Progresses",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSv1RXUvhwU_nQjwCU9ugDX5UAc4_5fBw9KwTPSnE6ohnDshufXKxh7-dLm5xo"
+        },
+        {
           "url": "https://blockclubchicago.org/2026/11/19/neighbors-worry-proposed-7-story-building-could-overshadow-greystones/",
           "title": "Lincoln Park Neighbors Worry Proposed 7-Story Site Could Overshadow Greystones",
           "publisher": "Block Club Chicago",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBX3r0o8ZSwJAbPxls3ViViXJbtuQh1m6_gIFLQsi3UeeAdNd89GCT4bb4t2o"
-        },
-        {
-          "url": "https://businessnewswales.com/road-to-new-homes-key-infrastructure-progresses-at-plasdwr/",
-          "title": "Road to New Homes: Key Infrastructure Progresses at Plasdŵr",
-          "publisher": "Business News Wales",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTel_r5z_E_MK0D87oJKFB6SivL5IWHXpAzuWb1JgJf5JIVagm25qL3YsMtSCQ"
         }
       ]
     },
     {
       "query": "housing authority",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-11-30T08:20:00Z",
       "related_news_urls": [
         "https://mountainx.com/opinion/commentary/new-chapter-opens-for-ashevilles-housing-authority/",
@@ -74,8 +171,8 @@
       "published_at": "2026-11-30T08:20:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/wnba/articles/mvp-gabby-williams-turns-heads-012739972.html",
-        "https://bsinews.id/en/valkyries-historic-championship-bay-area",
-        "https://www.plaintalk.net/local_news/article_b7daa73a-7775-4fef-8fb8-139b26abe21c.html"
+        "https://www.plaintalk.net/local_news/article_b7daa73a-7775-4fef-8fb8-139b26abe21c.html",
+        "https://berkeleyhighjacket.com/2026/sports/valkyries-winning-the-championship"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSByEdFBn4jSpJAkvL8w4b49hebEJdyEloZiM3sFlhzjK2TYQCC7osldeFXc1U",
       "image_credit": "Yahoo Sports",
@@ -88,53 +185,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSByEdFBn4jSpJAkvL8w4b49hebEJdyEloZiM3sFlhzjK2TYQCC7osldeFXc1U"
         },
         {
-          "url": "https://bsinews.id/en/valkyries-historic-championship-bay-area",
-          "title": "Valkyries Celebrate Historic Title Across the Bay Area",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK-lnUwnL8N9gDs5ZTugPY-KYC7Dbi87u_AGw2Sen7CVn6fR6dtO-ElF6YWDE"
-        },
-        {
           "url": "https://www.plaintalk.net/local_news/article_b7daa73a-7775-4fef-8fb8-139b26abe21c.html",
           "title": "‘Living The Dream’: USD Grad Gets A Taste Of Title Success With WNBA Champs",
           "publisher": "plaintalk.net",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTstBNz_dqtDjqDcxYkZFN9US5RcSqDmmVXiMUCLAb28YEFfHoV7tV5OG3dOT4"
+        },
+        {
+          "url": "https://berkeleyhighjacket.com/2026/sports/valkyries-winning-the-championship",
+          "title": "Valkyries mark a new era for the Bay Area and womens sports",
+          "publisher": "The Berkeley High Jacket",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8PqrKh8h7wRsrjDjV-ZQo-BKNYzA1PYz8fgksvYWgvWLzGAl0cXCvMajk1rU"
         }
       ]
     },
     {
       "query": "mohsen rezaei",
-      "approx_searches": "100+",
+      "approx_searches": "500+",
       "published_at": "2026-11-30T08:20:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
-        "https://gulfnews.com/world/mena/irans-stark-warning-to-us-ai-data-centres-could-be-targeted-if-war-resumes-1.500765748",
-        "https://www.aninews.in/news/world/middle-east/iranian-lawmaker-says-8216era-of-sanctions-and-blockades-is-over8217-amid-us-economic-curbs20261125050027"
+        "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+        "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+        "https://www.jpost.com/middle-east/iran-news/article-916548"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO113YdOESdiNFvS8wrmycyjHhS1IdpfSKA8khGv2Ajs0lXZoHYRMECqJCIKk",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEyKoss8AM7XfFSmd4-XLVC3kEVSy_kk2qhHgy-ro3s60Xa9PddNdH8IdaP9I",
+      "image_credit": "Al Jazeera",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/11/29/middleeast/iran-us-mohsen-rezaei-intl-latam-hnk",
-          "title": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict",
-          "publisher": "CNN",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit",
+          "title": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
+          "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO113YdOESdiNFvS8wrmycyjHhS1IdpfSKA8khGv2Ajs0lXZoHYRMECqJCIKk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEyKoss8AM7XfFSmd4-XLVC3kEVSy_kk2qhHgy-ro3s60Xa9PddNdH8IdaP9I"
         },
         {
-          "url": "https://gulfnews.com/world/mena/irans-stark-warning-to-us-ai-data-centres-could-be-targeted-if-war-resumes-1.500765748",
-          "title": "Iran's stark warning to US: AI data centres could be targeted if war resumes",
-          "publisher": "Gulf News",
+          "url": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+          "publisher": "U.S. Central Command (.mil)",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoiTNfSTYEnLjHWUyjAQqCYiRBi_XN34_lNUjUJkSzPiNwpHkHR_ESNJ_-EZo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVE073M1tbS4VBMgCVuIrhsymTz8_XRbTishLqhUiYP7zQCkJsGcPdm39Lqzk"
         },
         {
-          "url": "https://www.aninews.in/news/world/middle-east/iranian-lawmaker-says-8216era-of-sanctions-and-blockades-is-over8217-amid-us-economic-curbs20261125050027",
-          "title": "Iranian lawmaker says ‘era of sanctions and blockades is over’ amid US economic curbs",
-          "publisher": "ANI News",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-916548",
+          "title": "US destroys Iranian unmanned vessel attempting to lay mines in Strait of Hormuz, CENTCOM says",
+          "publisher": "The Jerusalem Post",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBinfoRF89-1Ic50BY7ifoHiBlMHNWEHqP9dvo5LKjVIItQMdZcYN5HSTvENk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs6rW61LD7YBMl9qx2SyzUxXsu3VEb7QoEmBG81A6WgtIMmimD-xEUskgJXpA"
         }
       ]
     },
@@ -174,13 +271,48 @@
       ]
     },
     {
+      "query": "vanessa williams",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T07:50:00Z",
+      "related_news_urls": [
+        "https://www.telegraph.co.uk/music/concerts/vanessa-williams-interview/",
+        "https://people.com/vanessa-williams-conned-coerced-manipulated-early-career-12283779",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/vanessa-williams-shares-predators-exploited-012431789.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtaS2_CSaDS1881S-eH2hPYdNzXPLXx4Mn06iHxsJj6TltfDfzZ3Lwf0R9sWo",
+      "image_credit": "The Telegraph",
+      "news": [
+        {
+          "url": "https://www.telegraph.co.uk/music/concerts/vanessa-williams-interview/",
+          "title": "Vanessa Williams: ‘I was conned, coerced and manipulated, but I’m not a victim’",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtaS2_CSaDS1881S-eH2hPYdNzXPLXx4Mn06iHxsJj6TltfDfzZ3Lwf0R9sWo"
+        },
+        {
+          "url": "https://people.com/vanessa-williams-conned-coerced-manipulated-early-career-12283779",
+          "title": "Vanessa Williams Says She Was ‘Conned and Coerced and Manipulated’ by Predators Early in Her Career",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-V2e2s0iD-007UP05f1YZODihatULlqW0OGpeMRNQPWNmLGqTaI430ylPqqI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/vanessa-williams-shares-predators-exploited-012431789.html",
+          "title": "Vanessa Williams Shares How Predators Exploited Her Ambitions in Early Music Career",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoyduwR8NDEhIFyzZZW7vc27_nJTpz16CYwdh9o6NcFKM7ZWAM5UcCkU6Ygvg"
+        }
+      ]
+    },
+    {
       "query": "allison saul boulder city",
       "approx_searches": "1000+",
       "published_at": "2026-11-30T07:40:00Z",
       "related_news_urls": [
         "https://news3lv.com/news/local/missing-woman-found-dead-in-az-after-officer-involved-shooting-in-boulder-city",
-        "https://www.reviewjournal.com/crime/homicides/officer-involved-shooting-reported-in-boulder-city-police-say-3920291/",
-        "https://www.8newsnow.com/crime/missing-boulder-city-woman-found-dead-family-identifies-suspect-as-ex-boyfriend/"
+        "https://www.12news.com/article/news/crime/missing-nevada-woman-found-dead-in-arizona/75-fac91238-2997-4a6f-9f9b-b12a29ae830c",
+        "https://www.reviewjournal.com/crime/homicides/officer-involved-shooting-reported-in-boulder-city-police-say-3920291/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn9dwSC2zaGmA6r0GvJqC32hgribPwIH8OQMqd43MkkkaMw9PNI--X0S2g4QI",
       "image_credit": "KSNV",
@@ -193,158 +325,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn9dwSC2zaGmA6r0GvJqC32hgribPwIH8OQMqd43MkkkaMw9PNI--X0S2g4QI"
         },
         {
+          "url": "https://www.12news.com/article/news/crime/missing-nevada-woman-found-dead-in-arizona/75-fac91238-2997-4a6f-9f9b-b12a29ae830c",
+          "title": "Missing Nevada woman found dead in Arizona",
+          "publisher": "12News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLaGyxwzBHnqbpL0Ws04VfcwRtivNkO2FLKDZGfnpklH3ODlhHydBU476tDF8"
+        },
+        {
           "url": "https://www.reviewjournal.com/crime/homicides/officer-involved-shooting-reported-in-boulder-city-police-say-3920291/",
           "title": "Missing woman found dead in Arizona in suspected homicide, Boulder City police say",
           "publisher": "Las Vegas Review-Journal",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeiLIerPTR7OLHDurefdhidNDlqWDHELcJwYvZm74RqolAT8fcAAsJPVNbDrU"
-        },
-        {
-          "url": "https://www.8newsnow.com/crime/missing-boulder-city-woman-found-dead-family-identifies-suspect-as-ex-boyfriend/",
-          "title": "Missing Boulder City woman found dead, family identifies suspect as ‘ex-boyfriend’",
-          "publisher": "KLAS 8 News Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5bVhnNQvXE7THtn17wfB_FoxuOSofnxOcypasSI7pl4RW2Ae9D13ikvDokT0"
-        }
-      ]
-    },
-    {
-      "query": "boss",
-      "approx_searches": "100+",
-      "published_at": "2026-11-30T07:20:00Z",
-      "related_news_urls": [
-        "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-khan-says-you-should-leave-the-show-with-dignity/articleshow/136273056.cms",
-        "https://www.ndtv.com/entertainment/bigg-boss-20-salman-khan-accuses-scout-op-of-damaging-love-gills-reputation-12391840",
-        "https://www.news18.com/movies/television/bigg-boss-20-love-gills-mother-seen-at-mumbai-airport-amid-reports-of-her-eviction-after-scoutop-row-ws-kl-10445447.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHJBJCIklFi5hAIU0RuW4zAoHyv8IV-0Bxk7ubo5jdOQu8AwM38sbSa8YfgDU",
-      "image_credit": "The Times of India",
-      "news": [
-        {
-          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-love-gill-gets-evicted-from-the-reality-show-host-salman-khan-says-you-should-leave-the-show-with-dignity/articleshow/136273056.cms",
-          "title": "Bigg Boss 20: Love Gill gets evicted from the reality show; host Salman Khan says, 'You should leave the",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHJBJCIklFi5hAIU0RuW4zAoHyv8IV-0Bxk7ubo5jdOQu8AwM38sbSa8YfgDU"
-        },
-        {
-          "url": "https://www.ndtv.com/entertainment/bigg-boss-20-salman-khan-accuses-scout-op-of-damaging-love-gills-reputation-12391840",
-          "title": "Bigg Boss 20: Salman Khan Accuses Scout OP Of Damaging Love Gill's Reputation",
-          "publisher": "NDTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWCYQBQUWB29mkgo8Eo_u1NkqoXqNvYTMKdeM_aR6OgZEj78QztDcWjKJ7UM"
-        },
-        {
-          "url": "https://www.news18.com/movies/television/bigg-boss-20-love-gills-mother-seen-at-mumbai-airport-amid-reports-of-her-eviction-after-scoutop-row-ws-kl-10445447.html",
-          "title": "Bigg Boss 20: Love Gill's Mother Seen At Mumbai Airport Amid Reports Of Her Eviction After ScoutOP Row",
-          "publisher": "News18",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq1_en0mk3epxcpSyqik_NWT-Ph9mpmbdSLssF6I0QBSvJLWoyJ-gX-FwBmZw"
-        }
-      ]
-    },
-    {
-      "query": "delimitation bill",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T06:50:00Z",
-      "related_news_urls": [
-        "https://www.bignewsnetwork.com/news/279474302/ncp-sp-mp-amar-kale-says-party-stand-on-delimitation-bill-undecided-calls-hm-statement-on-support-hocking",
-        "https://www.yahoo.com/news/politics/articles/india-parliament-overhaul-bill-sparks-060031054.html",
-        "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTS-rvhPOZE2xr3YtFu4BxjDsYoAFxrg4ngePg46U41Xp22FP1v7rEHQzA6Dw",
-      "image_credit": "Big News Network.com",
-      "news": [
-        {
-          "url": "https://www.bignewsnetwork.com/news/279474302/ncp-sp-mp-amar-kale-says-party-stand-on-delimitation-bill-undecided-calls-hm-statement-on-support-hocking",
-          "title": "NCP (SP) MP Amar Kale says Party stand on Delimitation Bill undecided, calls HM statement on support 'shocking'",
-          "publisher": "Big News Network.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTS-rvhPOZE2xr3YtFu4BxjDsYoAFxrg4ngePg46U41Xp22FP1v7rEHQzA6Dw"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/india-parliament-overhaul-bill-sparks-060031054.html",
-          "title": "India parliament overhaul bill sparks opposition alarm",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKZF3eCF9EiZ7WBievf3yohkfvyrMSqN-qn3R7LCm-F3UhPZ3CZPbCyKxgS2U"
-        },
-        {
-          "url": "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html",
-          "title": "A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India",
-          "publisher": "chronicleonline.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLC4RP7UlmG8W63yEYTxTalHg29xhUMYe1GMs4-SBdhZtZVGb1uA2M0jaKERo"
-        }
-      ]
-    },
-    {
-      "query": "paul walker",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T06:10:00Z",
-      "related_news_urls": [
-        "https://www.prestigeonline.com/hk/lifestyle/culture-plus-entertainment/how-to-find-paul-walkers-mitsubishi-eclipse-in-gta-vi/",
-        "https://www.imdb.com/news/ni66131436/?ref_=ttnw_art_perm",
-        "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-paul-walker-car"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0c_jP9bpY1lLr8jRAulwZ-vjsBKEYqM1ERMWu9zIYxp-twGQJXwgmnN3SWHk",
-      "image_credit": "Prestige Online - Singapore",
-      "news": [
-        {
-          "url": "https://www.prestigeonline.com/hk/lifestyle/culture-plus-entertainment/how-to-find-paul-walkers-mitsubishi-eclipse-in-gta-vi/",
-          "title": "How to find Paul Walker’s Mitsubishi Eclipse in GTA VI",
-          "publisher": "Prestige Online - Singapore",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0c_jP9bpY1lLr8jRAulwZ-vjsBKEYqM1ERMWu9zIYxp-twGQJXwgmnN3SWHk"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66131436/?ref_=ttnw_art_perm",
-          "title": "Where To Find Paul Walker's Car From Fast And Furious In GTA 6",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8a6RdEPtjdrXdx8Kj0C1D6fjIBKEDPWSuVXxUF0aR4kZI8tuU6oS7wqLv4WA"
-        },
-        {
-          "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-paul-walker-car",
-          "title": "How to Get Paul Walker's Green Mitsubishi Eclipse in GTA 6",
-          "publisher": "Mobalytics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTggwzKsh8kAAwTnfwbSzCSuYgxZthJucvKY-4-83aO6046ASnxyvIMZGk6OSU"
-        }
-      ]
-    },
-    {
-      "query": "sunday post thanksgiving flight status",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T06:10:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/11/29/us/holiday-travel",
-        "https://abcnews.com/video/138483534/",
-        "https://www.cbsnews.com/newyork/video/post-thanksgiving-travel-on-sunday-a-test-of-patience/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8r9OjKDfF6zXnph76eg8i3OigJx1RT12GuKwaJi-3AZj7qWTKsOG6h62gukQ",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/11/29/us/holiday-travel",
-          "title": "Thanksgiving travelers head home by air and road on one of the year’s busiest travel days",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8r9OjKDfF6zXnph76eg8i3OigJx1RT12GuKwaJi-3AZj7qWTKsOG6h62gukQ"
-        },
-        {
-          "url": "https://abcnews.com/video/138483534/",
-          "title": "Video Tens of millions prepare to head home from Thanksgiving holiday",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7pUHQkhTrJjnumvHwW7jFjjrBTM0yh11FOz1ug1Yo2ckxN28wD7v56HeSRPU"
-        },
-        {
-          "url": "https://www.cbsnews.com/newyork/video/post-thanksgiving-travel-on-sunday-a-test-of-patience/",
-          "title": "Post-Thanksgiving travel on Sunday a test of patience",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQq_H7Mg71HDXr62lni2ApYOyFkYcqLfB89DGxuXJEdFpER4WK7F1v7T7qetbQ"
         }
       ]
     }
