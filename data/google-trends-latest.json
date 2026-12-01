@@ -3,27 +3,272 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T12:43:35.779689Z",
+  "checked_at": "2026-12-01T13:02:29.368150Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "nancy lacore",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T12:40:00Z",
+      "related_news_urls": [
+        "https://www.politico.com/news/2026/11/29/incoming-democratic-veterans-iran-hegseth-impeachment-01184625",
+        "https://www.iranintl.com/en/202611301719",
+        "https://www.ms.now/the-briefing-with-jen-psaki/watch/hegseth-high-on-blue-wave-veterans-list-of-trump-military-problems-to-fix-2522266179959"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIDmnvZmkf2rvRt_1PfqBXtLSzE_ZO4eyMbsn3AgEWKMabpNnWLINvbsjaECA",
+      "image_credit": "Politico",
+      "news": [
+        {
+          "url": "https://www.politico.com/news/2026/11/29/incoming-democratic-veterans-iran-hegseth-impeachment-01184625",
+          "title": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIDmnvZmkf2rvRt_1PfqBXtLSzE_ZO4eyMbsn3AgEWKMabpNnWLINvbsjaECA"
+        },
+        {
+          "url": "https://www.iranintl.com/en/202611301719",
+          "title": "Incoming US lawmakers urge Iran war diplomacy, back Hegseth impeachment",
+          "publisher": "Iran International",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXUnvl7qRE7EXd5QqUOQMjcLqNeOBwkukocKws5HqircB0grDTxFyHuqGvRmY"
+        },
+        {
+          "url": "https://www.ms.now/the-briefing-with-jen-psaki/watch/hegseth-high-on-blue-wave-veterans-list-of-trump-military-problems-to-fix-2522266179959",
+          "title": "Hegseth high on blue wave veterans’ list of Trump military problems to fix",
+          "publisher": "MS NOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7GW63JBjAyfEpvDrlMHQiMNKS9EPJ7CGVuim5dU02MJPP7LSS3qlQQCVf9Wo"
+        }
+      ]
+    },
+    {
+      "query": "united states immigration and customs enforcement",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T12:40:00Z",
+      "related_news_urls": [
+        "https://abc7.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
+        "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
+        "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc",
+      "image_credit": "ABC7 Los Angeles",
+      "news": [
+        {
+          "url": "https://abc7.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
+          "title": "ICE agents drag man from Lamont, California grocery store in viral video",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
+          "title": "‘As if he was a dog’: Video shows federal agent dragging man out of California grocery store",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwO6sizkQTtR2D1VXPyPCIqA8OtpPFxvoDf2MG76DyfcXYmM3KKqLPgxz-fw"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
+          "title": "Witness says he intervened in ICE arrest at California grocery store as man was being dragged \"like a dog\"",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "december calendar",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T12:40:00Z",
+      "related_news_urls": [
+        "https://iexaminer.org/december-2026-events-calendar/",
+        "https://www.tapinto.net/towns/ridgewood/sections/green/articles/ridgewood-sanitation-calendar-december",
+        "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzDoD3tYB3ZxfbKaNN3hwDKDe382f3KfK2vy2zF2aWlOOxAbkV_QrldePQiwY",
+      "image_credit": "International Examiner",
+      "news": [
+        {
+          "url": "https://iexaminer.org/december-2026-events-calendar/",
+          "title": "December 2026 Events Calendar",
+          "publisher": "International Examiner",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzDoD3tYB3ZxfbKaNN3hwDKDe382f3KfK2vy2zF2aWlOOxAbkV_QrldePQiwY"
+        },
+        {
+          "url": "https://www.tapinto.net/towns/ridgewood/sections/green/articles/ridgewood-sanitation-calendar-december",
+          "title": "Ridgewood Sanitation Calendar: December",
+          "publisher": "TAPinto",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReKrYX_wwkTYlc_TItjylWsrwR6iobS1dNz8-3XPUlewTVK_k3C1RObLo7LG8"
+        },
+        {
+          "url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge",
+          "title": "Tiger Woods odds: What chances oddsmakers are giving 15-time major champ to win Hero World Challenge",
+          "publisher": "Golf Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTupANrtkdztdeGgN50jqDeXWMjHlwRpc-StOC6vLu2XR5WxfkWct8rs1Qi4jI"
+        }
+      ]
+    },
+    {
+      "query": "adidas evo sl 2",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T12:40:00Z",
+      "related_news_urls": [
+        "https://www.gearpatrol.com/footwear/adidas-adizero-evo-sl-2-specs-price-info/",
+        "https://www.soleretriever.com/news/articles/adidas-evo-sl-2-debut-tech-specs",
+        "https://www.sneakerfreaker.com/performance/releases/adidas-adizero-evo-sl-2-price-release-date"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBf2RnyQDcfLn7vPh-u0IlfSmxBJyC2b6OZuG91TvShn7TaWXQTzN0UVwx368",
+      "image_credit": "Gear Patrol",
+      "news": [
+        {
+          "url": "https://www.gearpatrol.com/footwear/adidas-adizero-evo-sl-2-specs-price-info/",
+          "title": "Adidas’s Beloved $150 Everyday Trainer Now Looks Even More Like Its $500 Super Shoes",
+          "publisher": "Gear Patrol",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBf2RnyQDcfLn7vPh-u0IlfSmxBJyC2b6OZuG91TvShn7TaWXQTzN0UVwx368"
+        },
+        {
+          "url": "https://www.soleretriever.com/news/articles/adidas-evo-sl-2-debut-tech-specs",
+          "title": "Evo Evolution: The adidas Evo SL 2 is a Sequel to The Three Stripes Favorite",
+          "publisher": "Sole Retriever",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWk9_4sRkqVwCCK5ODKlrvOAy84SbvdQVe4k1RrobbDCLdFrdCzl4-yYV9Snc"
+        },
+        {
+          "url": "https://www.sneakerfreaker.com/performance/releases/adidas-adizero-evo-sl-2-price-release-date",
+          "title": "The People's Running Shoe Is Back: Meet the adidas Adizero Evo SL 2",
+          "publisher": "Sneaker Freaker",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1lNOheY0F5NAo-UN5uxb_TzSjO-wZkBjPVS3TOu_6kEvoq56vXq8ovBIyVYE"
+        }
+      ]
+    },
+    {
+      "query": "first citizens bank",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T12:30:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+        "https://finance.yahoo.com/markets/article/first-citizens-stock-jumps-after-scooping-up-assets-from-largest-bank-failure-since-2024-162417777.html",
+        "https://edition.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyu8SW6VkUkTh_UZzOWtRt0jI9spW-A2OjbUQ185HytSQMfJofiP00Y36seEg",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyu8SW6VkUkTh_UZzOWtRt0jI9spW-A2OjbUQ185HytSQMfJofiP00Y36seEg"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/article/first-citizens-stock-jumps-after-scooping-up-assets-from-largest-bank-failure-since-2024-162417777.html",
+          "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD5ijhHBN4Es58l-MmgHfRAoVnmESvALUPBkPUqcWk8UgzoCqvoBfrmGOR7zE"
+        },
+        {
+          "url": "https://edition.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
+          "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFHX8CG53I8Ncn8fCL8SelI7H7DxUwzL5KTug4Y7Fazc-JEtSBV_oclRA-lCY"
+        }
+      ]
+    },
+    {
+      "query": "sirius xm",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T12:30:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/3-3-yield-low-p-142702600.html",
+        "https://www.marketbeat.com/instant-alerts/consensus-sirius-xm-holdings-inc-nasdaq-siri-stock-has-average-price-target-of-3267-2026-11-29/",
+        "https://finance.yahoo.com/research/reports/ARGUS_6804_QuantitativeReport_1795564800000"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzGEipejU5ztdXxqoXSqxBh3lkjv8VOWN4XbBdlaOEJEtwSKacYniUOUbPdJ0",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-3-yield-low-p-142702600.html",
+          "title": "A 3.3% Yield and a Low P/E Make Sirius XM Worth a Look",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzGEipejU5ztdXxqoXSqxBh3lkjv8VOWN4XbBdlaOEJEtwSKacYniUOUbPdJ0"
+        },
+        {
+          "url": "https://www.marketbeat.com/instant-alerts/consensus-sirius-xm-holdings-inc-nasdaq-siri-stock-has-average-price-target-of-3267-2026-11-29/",
+          "title": "Sirius XM Holdings Inc. (NASDAQ:SIRI) Stock Has Average Price Target of $32.67",
+          "publisher": "MarketBeat",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQT0bB47paye0RtvzMLuEPb0Xzx4z_ZJzb4yayeuROxcKuADb8ssUHjsow824"
+        },
+        {
+          "url": "https://finance.yahoo.com/research/reports/ARGUS_6804_QuantitativeReport_1795564800000",
+          "title": "SiriusXM Holdings Inc. (SIRI) Stock Forecasts",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXYQwE3dUFsin5-rWuTRJ3JStM9OPAS5GO7TW21Fx2dabbXrMA86-Q4jXaMRM"
+        }
+      ]
+    },
+    {
+      "query": "sirius",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T12:30:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
+        "https://www.espn.com/soccer/story/_/id/50634100/ibrahimovic-owned-club-lose-swedish-league-title",
+        "https://www.bbc.com/sport/football/articles/c9p835mr6vrgo"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo85-Tq9-M-1fHix3bLw_4UAaYqH0PPpPbA0zjuNIKekIq3RGJV23zxn0yi6I",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
+          "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo85-Tq9-M-1fHix3bLw_4UAaYqH0PPpPbA0zjuNIKekIq3RGJV23zxn0yi6I"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50634100/ibrahimovic-owned-club-lose-swedish-league-title",
+          "title": "Sirius FC beat Zlatan Ibrahimovic part-owned Hammarby to Swedish title",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ75y2_iWuDEStizCW7gyBdtVSWk9M2HVzdd2K6x429VwzPJU95mbimpOhiQg"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/articles/c9p835mr6vrgo",
+          "title": "Allsvenskan: Sirius win Swedish top flight for the first time",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScKCHDvjqAZzszLvtcZDkqmCcnwn3pkLiuIpKfiNhTUC0Sidgy0r9AjVAa8gU"
+        }
+      ]
+    },
     {
       "query": "slopaganda",
       "approx_searches": "100+",
       "published_at": "2026-12-01T12:30:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli",
+        "https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html",
         "https://www.nbcnews.com/news/us-news/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-generated-con-rcna612152",
         "https://www.bbc.com/news/articles/c6rrgeevnw8lo"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7aVhAgpSaw7OW9gbDPa9e8ppEGwh9G8P31_ua3lshwyOFxVg19JEkkLu58Sg",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvwZQGff3axNlG228eExkH_POlEPfu_es4eEAR0gsTpGSVATAUUdRwYZNgnLM",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/01/world/slopaganda-oxford-word-year-intl-scli",
-          "title": "‘Slopaganda’ is Oxford’s Word of the Year",
-          "publisher": "CNN",
+          "url": "https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html",
+          "title": "Oxford’s 2026 Word of the Year Is ‘Slopaganda’",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7aVhAgpSaw7OW9gbDPa9e8ppEGwh9G8P31_ua3lshwyOFxVg19JEkkLu58Sg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvwZQGff3axNlG228eExkH_POlEPfu_es4eEAR0gsTpGSVATAUUdRwYZNgnLM"
         },
         {
           "url": "https://www.nbcnews.com/news/us-news/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-generated-con-rcna612152",
@@ -42,37 +287,37 @@
       ]
     },
     {
-      "query": "first citizens bank",
-      "approx_searches": "100+",
+      "query": "christmas countdown",
+      "approx_searches": "200+",
       "published_at": "2026-12-01T12:30:00Z",
       "related_news_urls": [
-        "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-        "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
-        "https://finance.yahoo.com/markets/article/first-citizens-stock-jumps-after-scooping-up-assets-from-largest-bank-failure-since-2024-162417777.html"
+        "https://shopping.yahoo.com/gift-ideas/articles/hobby-lobbys-christmas-countdown-calendars-000055274.html",
+        "https://www.womansworld.com/life/holidays/hobby-lobby-advent-calendars-5-christmas-countdown-finds-on-sale",
+        "https://www.image.ie/image-christmas-countdown-2026"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyu8SW6VkUkTh_UZzOWtRt0jI9spW-A2OjbUQ185HytSQMfJofiP00Y36seEg",
-      "image_credit": "NPR",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShqMD0zkBJDkPXZe6maMjZB04Ea3WJ9_SHSQO-6tZWQ5nx2BngX0pghK7PYBA",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-          "publisher": "NPR",
+          "url": "https://shopping.yahoo.com/gift-ideas/articles/hobby-lobbys-christmas-countdown-calendars-000055274.html",
+          "title": "Hobby Lobby's Christmas Countdown Calendars Are Festive and on Sale!",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyu8SW6VkUkTh_UZzOWtRt0jI9spW-A2OjbUQ185HytSQMfJofiP00Y36seEg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShqMD0zkBJDkPXZe6maMjZB04Ea3WJ9_SHSQO-6tZWQ5nx2BngX0pghK7PYBA"
         },
         {
-          "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
-          "title": "United Fidelity Bank shut in biggest U.S. bank failure in 2 years, First Citizens buys assets",
-          "publisher": "CNBC",
+          "url": "https://www.womansworld.com/life/holidays/hobby-lobby-advent-calendars-5-christmas-countdown-finds-on-sale",
+          "title": "Hobby Lobby's Christmas Countdown Calendars Are Festive and on Sale!",
+          "publisher": "Woman's World",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRls19VW89TeChtjWJxICOPA20leNb--SoVNmdcjhuUwgXptwhfxzjq2JzltOo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFp44qi84a2KyCR5wRhGwmRW0Xyj201K5MdqlOJALmwHL1K149tv8TefC0mg8"
         },
         {
-          "url": "https://finance.yahoo.com/markets/article/first-citizens-stock-jumps-after-scooping-up-assets-from-largest-bank-failure-since-2024-162417777.html",
-          "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.image.ie/image-christmas-countdown-2026",
+          "title": "IMAGE Christmas Countdown 2026",
+          "publisher": "IMAGE Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD5ijhHBN4Es58l-MmgHfRAoVnmESvALUPBkPUqcWk8UgzoCqvoBfrmGOR7zE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQobTVf0gTXBbx83mqAgJcL56mxI97brumnguziksFVGY0zKyUQ0RnVLzOAZls"
         }
       ]
     },
@@ -82,277 +327,32 @@
       "published_at": "2026-12-01T12:20:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/athletic/7622694/2026/12/01/jason-wilcox-manchester-united-leaves/",
-        "https://www.football365.com/news/feature-jason-wilcox-sack-man-utd-15-reasons",
-        "https://readmanutd.com/2026/11/29/fabrizio-romano-manchester-united-ineos-changes/"
+        "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism",
+        "https://www.bbc.com/sport/football/live/cm0rkppvwpzyt"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3_OnA-SqXrkEuMqpv8LSEJQoaED-CsvR_5LIEbNgUyXgpLIXWKl-v967j0k",
       "image_credit": "The New York Times",
       "news": [
         {
           "url": "https://www.nytimes.com/athletic/7622694/2026/12/01/jason-wilcox-manchester-united-leaves/",
-          "title": "Manchester United director of football Jason Wilcox leaves club",
+          "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic",
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3_OnA-SqXrkEuMqpv8LSEJQoaED-CsvR_5LIEbNgUyXgpLIXWKl-v967j0k"
         },
         {
-          "url": "https://www.football365.com/news/feature-jason-wilcox-sack-man-utd-15-reasons",
-          "title": "A full 15 reasons why Manchester United should sack Jason Wilcox",
-          "publisher": "Football365",
+          "url": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism",
+          "title": "Jason Wilcox leaves Manchester United after heavy criticism from fans",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHmZU4BofHfeGGetdwxNZSwfxUCFxWAUdhIaQxYfYIuYEuNmqOQWSibyvdkP8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjGtLJ01WYH66zsBU9Lj9eqaMMxQMuwCJrTigNRbtoaOjq13hXRGhiMd403dc"
         },
         {
-          "url": "https://readmanutd.com/2026/11/29/fabrizio-romano-manchester-united-ineos-changes/",
-          "title": "Major changes coming at Manchester United after another humiliating Brentford defeat",
-          "publisher": "Read Man Utd",
+          "url": "https://www.bbc.com/sport/football/live/cm0rkppvwpzyt",
+          "title": "Jason Wilcox: Man Utd director of football leaves post",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSumS7BIqcvAAzzoi6QxuDGTEWLaLDyMLaIWvIjyJSWI39hO0YrjIGcP0p6y4k"
-        }
-      ]
-    },
-    {
-      "query": "december 1",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T12:20:00Z",
-      "related_news_urls": [
-        "https://www.mercurynews.com/2026/12/01/horoscopes-december-1-2026-sarah-silverman-choose-your-battles-wisely/",
-        "https://www.baltimoresun.com/2026/12/01/your-daily-horoscope-december-1-2026/",
-        "https://www.thecut.com/article/daily-horoscopes-by-madame-clairevoyant-december-1-2026.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSFytvjqwADVpNTk2RcEIHdaGA_p-7zt5Vap1uQPRRb3y5_mzMzuOQbtZX-kw",
-      "image_credit": "The Mercury News",
-      "news": [
-        {
-          "url": "https://www.mercurynews.com/2026/12/01/horoscopes-december-1-2026-sarah-silverman-choose-your-battles-wisely/",
-          "title": "Horoscopes December 1, 2026: Sarah Silverman, choose your battles wisely",
-          "publisher": "The Mercury News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSFytvjqwADVpNTk2RcEIHdaGA_p-7zt5Vap1uQPRRb3y5_mzMzuOQbtZX-kw"
-        },
-        {
-          "url": "https://www.baltimoresun.com/2026/12/01/your-daily-horoscope-december-1-2026/",
-          "title": "Your Daily Horoscope: December 1, 2026",
-          "publisher": "Baltimore Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSb_FFvpCGLiqZ9vXjaeyX9Eq5qczjJIwgJNz6kZQJS0lLirZBU_E2PQ5fWUvA"
-        },
-        {
-          "url": "https://www.thecut.com/article/daily-horoscopes-by-madame-clairevoyant-december-1-2026.html",
-          "title": "Your Daily Horoscope by Madame Clairevoyant: December 1, 2026",
-          "publisher": "The Cut",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRQO4xv0B5Pvia8_Pv7eqZ4M5yScyY8h0g0G8nsGZMujZIGufF28UQ5B89UCw"
-        }
-      ]
-    },
-    {
-      "query": "college board cyber attack",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T12:20:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/education/2026/11/30/students-taking-sat-this-week-must-update-accounts-after-hack-college-board-says/",
-        "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-        "https://www.chronicle.com/article/what-we-know-about-the-ai-hack-thats-disrupting-college-admissions-deadlines"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPicGpPJFEa9TI9FaPCsejpcM47-2WUeh-hI-GMhf_WBNhTnK0W1PDCu4RAY0",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/education/2026/11/30/students-taking-sat-this-week-must-update-accounts-after-hack-college-board-says/",
-          "title": "Students taking SAT this week must update accounts after hack, College Board says",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPicGpPJFEa9TI9FaPCsejpcM47-2WUeh-hI-GMhf_WBNhTnK0W1PDCu4RAY0"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
-          "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgkP8X7CVbCYTxJmJW-Q4l72vn6UwK78HSnt37T7P-BV_RwniXN2DmzZwBgyg"
-        },
-        {
-          "url": "https://www.chronicle.com/article/what-we-know-about-the-ai-hack-thats-disrupting-college-admissions-deadlines",
-          "title": "What We Know About the Hack That’s Disrupting College-Admissions Deadlines",
-          "publisher": "The Chronicle of Higher Education",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRnRlVJnd632O-A7F77vqhNpBT5f0cLCro6x67sLZ6MdhhIph7auf09E5vkZc"
-        }
-      ]
-    },
-    {
-      "query": "delimitation bill 2026",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T12:20:00Z",
-      "related_news_urls": [
-        "https://www.wvnews.com/newsfeed/world/india-delimitation-bill/image_64acc205-d500-5b4c-9359-ef3962f2a5a9.html",
-        "https://www.union-bulletin.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_5cdda9d7-f13d-5b2d-b193-5de45208b3a9.html",
-        "https://www.yahoo.com/news/world/articles/indias-modi-pushes-parliament-expansion-104841161.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc3LA-5tPM4l-dnDTDyT_8dlutvtkkw-zx4b9OSPpxCESd29dSAuBKOJ_CTk8",
-      "image_credit": "WV News",
-      "news": [
-        {
-          "url": "https://www.wvnews.com/newsfeed/world/india-delimitation-bill/image_64acc205-d500-5b4c-9359-ef3962f2a5a9.html",
-          "title": "India Delimitation Bill",
-          "publisher": "WV News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc3LA-5tPM4l-dnDTDyT_8dlutvtkkw-zx4b9OSPpxCESd29dSAuBKOJ_CTk8"
-        },
-        {
-          "url": "https://www.union-bulletin.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_5cdda9d7-f13d-5b2d-b193-5de45208b3a9.html",
-          "title": "A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India",
-          "publisher": "Union-Bulletin",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAEgcAH_POGPpSR-Eir0UbO1mTJeU240RglcN5IGCYb1ZPnvPuBH4Zo3Y1gw8"
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/indias-modi-pushes-parliament-expansion-104841161.html",
-          "title": "India's Modi pushes parliament expansion, women's quota to counter opposition",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQeXlMHM1EMgkzOOGpUIxYn5Cn4_eG2uHFW95D8tYs2Mino0-7XFIdWh74KFU"
-        }
-      ]
-    },
-    {
-      "query": "nicole perlroth",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T12:10:00Z",
-      "related_news_urls": [
-        "https://www.businessinsider.com/cybersecurity-expert-shares-tips-for-protecting-your-digital-life-2026-12",
-        "https://www.fox8live.com/video/2026/11/30/cybersecurity-expert-offers-tips-you-can-use-prepare-outages-disruptions-technology/",
-        "https://www.cnbc.com/video/2026/11/23/dan-ives-this-is-just-the-start-of-a-golden-age-for-cybersecurity.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSElbTwlQRthqyBIjxolyqjmgVAlXsSSWYV7EyTjZWT_KvFFN8RGUdnEyIB7BQ",
-      "image_credit": "Business Insider",
-      "news": [
-        {
-          "url": "https://www.businessinsider.com/cybersecurity-expert-shares-tips-for-protecting-your-digital-life-2026-12",
-          "title": "Tips for protecting your digital life, according to a 'very paranoid' cybersecurity expert",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSElbTwlQRthqyBIjxolyqjmgVAlXsSSWYV7EyTjZWT_KvFFN8RGUdnEyIB7BQ"
-        },
-        {
-          "url": "https://www.fox8live.com/video/2026/11/30/cybersecurity-expert-offers-tips-you-can-use-prepare-outages-disruptions-technology/",
-          "title": "Cybersecurity expert offers tips you can use to prepare for outages, disruptions in technology",
-          "publisher": "www.fox8live.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2-SCBE5a85iUVHl6MEHlHqHXGAgGGHfidZo5vX3c9qElThQDHSfkpMJAZrvk"
-        },
-        {
-          "url": "https://www.cnbc.com/video/2026/11/23/dan-ives-this-is-just-the-start-of-a-golden-age-for-cybersecurity.html",
-          "title": "Dan Ives: This is just the start of a golden age for cybersecurity",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIrBmmIP_af3fa4vdigoJ1KjDtv_73p8b676P99dgavZkJOhncx6CsYjnS3O8"
-        }
-      ]
-    },
-    {
-      "query": "deportação",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T12:10:00Z",
-      "related_news_urls": [
-        "https://www.infomoney.com.br/mundo/juiz-de-imigracao-dos-eua-decide-que-academico-pro-palestino-pode-ser-deportado/",
-        "https://www.brasil247.com/mundo/juiz-de-imigracao-nos-eua-autoriza-deportacao-de-academico-critico-a-israel/",
-        "https://www.bra1.com.br/mundo/id-735861/estudante_indiano_que_criticou_guerra_em_gaza_pode_ser_deportado_dos_eua"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxe8fxQaaeckJ1Rb1ASYv1BJuWhW1RGT82V5x0xAxldR1zU1-UMV7LFXf6-IQ",
-      "image_credit": "InfoMoney",
-      "news": [
-        {
-          "url": "https://www.infomoney.com.br/mundo/juiz-de-imigracao-dos-eua-decide-que-academico-pro-palestino-pode-ser-deportado/",
-          "title": "Juiz de imigração dos EUA decide que acadêmico pró-palestino pode ser deportado",
-          "publisher": "InfoMoney",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxe8fxQaaeckJ1Rb1ASYv1BJuWhW1RGT82V5x0xAxldR1zU1-UMV7LFXf6-IQ"
-        },
-        {
-          "url": "https://www.brasil247.com/mundo/juiz-de-imigracao-nos-eua-autoriza-deportacao-de-academico-critico-a-israel/",
-          "title": "Juiz de imigração nos EUA autoriza deportação de acadêmico crítico a Israel",
-          "publisher": "Brasil 247",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9-HfDTOf7DiZ_fYCEswdJbHTp-KMdqu7xe2WNF7iLNkigJO02XqFWdd0anjU"
-        },
-        {
-          "url": "https://www.bra1.com.br/mundo/id-735861/estudante_indiano_que_criticou_guerra_em_gaza_pode_ser_deportado_dos_eua",
-          "title": "Estudante indiano que criticou guerra em Gaza pode ser deportado dos EUA",
-          "publisher": "bra1.com.br",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgYjIKErbujn9QIC7BXL7RxqU0qh-AOP1rFyVa5bkbCEJBZ7i7uaM7pKu1BaM"
-        }
-      ]
-    },
-    {
-      "query": "alabama fans viral video iron bowl",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T12:10:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/crying-alabama-fans-went-viral-iron-bowl-shut-down-rumors-new-jersey",
-        "https://www.espn.com/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn",
-        "https://www.al.com/alabamafootball/2026/11/casagrande-an-honest-look-at-kalen-deboers-future-at-alabama.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOAToyDeouzIulBmDwi1LRWtnmOrusypPKwjQBbqr9Hij-Al3jCSljCTYQ9KE",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/crying-alabama-fans-went-viral-iron-bowl-shut-down-rumors-new-jersey",
-          "title": "Crying Alabama fans who went viral during Iron Bowl shut down rumors they're from New Jersey | OutKick",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOAToyDeouzIulBmDwi1LRWtnmOrusypPKwjQBbqr9Hij-Al3jCSljCTYQ9KE"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50629482/alabama-cfp-hopes-peril-shocking-loss-auburn",
-          "title": "Alabama's CFP hopes in peril after shocking loss to Auburn",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr-2IJjA8sDeSFvPQFaTuXMoxhPgxDbiNUZCpMthyvYfaILBLHIHaHqmvsRG0"
-        },
-        {
-          "url": "https://www.al.com/alabamafootball/2026/11/casagrande-an-honest-look-at-kalen-deboers-future-at-alabama.html",
-          "title": "Casagrande: An honest look at Kalen DeBoer’s future at Alabama",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyk_Go5_ePjzcruVnMCdDJTUuvz7mfzRf_VjSlSX6ou3RnCmg3ztRpa7VoFYw"
-        }
-      ]
-    },
-    {
-      "query": "nyt connections hints today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T12:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/11/30/crosswords/connections-companion-1269.html",
-        "https://mashable.com/entertainment/nyt-connections-hints-meanings-november-27-2026",
-        "https://parade.com/living/nyt-connections-hints-answers-today-november-22-2026"
-      ],
-      "image_url": null,
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/11/30/crosswords/connections-companion-1269.html",
-          "title": "NYT Connections Answers for December 1, 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-november-27-2026",
-          "title": "NYT Connections hints today: Meanings for each word for Nov. 27, 2026",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY"
-        },
-        {
-          "url": "https://parade.com/living/nyt-connections-hints-answers-today-november-22-2026",
-          "title": "NYT ‘Connections’ Hints, Clues and Answers Today, Sunday, November 22, 2026",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJg-2Fsy0tJHdDc9s6EtFIBRgrHf8ZzHw-r9mLlRJOs6WBgyX7h33DckPPF3o"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa_YL5QLQK1G-6T0ZmHjEkoztBuFlENIeFb69ThjNyz_I6EB9LgrHnVqM0p20"
         }
       ]
     }
