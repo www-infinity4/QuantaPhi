@@ -3,87 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T14:01:53.845998Z",
+  "checked_at": "2026-12-01T14:34:17.678719Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "natalie portman",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T13:40:00Z",
-      "related_news_urls": [
-        "https://vogueadria.com/the-gallerist-natalie-portman-jenna-ortega-film/",
-        "https://news.artnet.com/art-world/the-gallerist-movie-portman-ortega-2841860",
-        "https://theholofiles.com/2026/11/29/brwc-review-the-gallerist/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTGok05KY-KeNW2fWsoFeu9J6VymR5fagUy9VewpNAeFdaU9P7YrZw1GjRxTw",
-      "image_credit": "Vogue Adria",
-      "news": [
-        {
-          "url": "https://vogueadria.com/the-gallerist-natalie-portman-jenna-ortega-film/",
-          "title": "Natalie Portman and Jenna Ortega’s new film asks: Who gets to decide what art is?",
-          "publisher": "Vogue Adria",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTGok05KY-KeNW2fWsoFeu9J6VymR5fagUy9VewpNAeFdaU9P7YrZw1GjRxTw"
-        },
-        {
-          "url": "https://news.artnet.com/art-world/the-gallerist-movie-portman-ortega-2841860",
-          "title": "The Real Gallerist Behind Natalie Portman Film ‘The Gallerist’",
-          "publisher": "Artnet News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJQbFl152GZLzoWJ7tUR5WjkeronNRp1Rx27rhL3AVG9m803GM-bc8f-rfBFo"
-        },
-        {
-          "url": "https://theholofiles.com/2026/11/29/brwc-review-the-gallerist/",
-          "title": "BRWC REVIEW: The Gallerist",
-          "publisher": "The HoloFiles",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQoZQRSl7KnnYNvp57tmofqdHTMYv1M7QV57193na3XsRtdO3dK8MSU1V6enk"
-        }
-      ]
-    },
-    {
-      "query": "carrie coon",
+      "query": "gemma chan",
       "approx_searches": "500+",
-      "published_at": "2026-12-01T13:40:00Z",
+      "published_at": "2026-12-01T14:20:00Z",
       "related_news_urls": [
-        "https://www.vulture.com/article/culturati-50-2026-carrie-coon-tracy-letts-interview-questionnaire.html",
-        "https://people.com/the-gilded-age-morgan-spector-on-that-disastrous-presidential-dinner-exclusive-12282409",
-        "https://www.imdb.com/news/ni66133644/?ref_=int_nwr_1"
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/gemma-chan-gives-ladylike-dressing-110943663.html",
+        "https://www.redcarpet-fashionawards.com/2026/12/01/claire-foy-embraces-a-darker-aesthetic-at-the-gotham-film-awards/",
+        "https://www.aol.com/articles/cara-delevingne-goes-boldly-braless-065937000.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSheZANM0OyPxmD86xnDcQbFnHJ7y6Fvl1GKFnxQ9SOfw96YbwXelUdxOiUB7c",
-      "image_credit": "Vulture",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfmaFL4mwprChlQUjDu4obmR2VrgcqtKG1zLzhDreW8JSwP_MPeaE1WVjZQO0",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.vulture.com/article/culturati-50-2026-carrie-coon-tracy-letts-interview-questionnaire.html",
-          "title": "What Carrie Coon and Tracy Letts Watched, Read, and Listened to in 2026",
-          "publisher": "Vulture",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/gemma-chan-gives-ladylike-dressing-110943663.html",
+          "title": "Gemma Chan Gives Ladylike Dressing an Edge at the Gotham Film Awards",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSheZANM0OyPxmD86xnDcQbFnHJ7y6Fvl1GKFnxQ9SOfw96YbwXelUdxOiUB7c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfmaFL4mwprChlQUjDu4obmR2VrgcqtKG1zLzhDreW8JSwP_MPeaE1WVjZQO0"
         },
         {
-          "url": "https://people.com/the-gilded-age-morgan-spector-on-that-disastrous-presidential-dinner-exclusive-12282409",
-          "title": "The Gilded Age’s Morgan Spector on That Disastrous Presidential Dinner (Exclusive)",
-          "publisher": "People.com",
+          "url": "https://www.redcarpet-fashionawards.com/2026/12/01/claire-foy-embraces-a-darker-aesthetic-at-the-gotham-film-awards/",
+          "title": "Claire Foy's Dark Glamour in Miu Miu at the Gotham Film Awards",
+          "publisher": "Red Carpet Fashion Awards",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR-OcXQSkkFMWYo_oI7ERxZ3knZhhMSyJ5O-aU-TsrLu1cQFhPj83RAi79zX8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSXK3COaNEVbTIYxkQyiNo8TXjDTykt33fzCRWWnJwXLuDmWPtVyuet9ydRmg"
         },
         {
-          "url": "https://www.imdb.com/news/ni66133644/?ref_=int_nwr_1",
-          "title": "‘The Gilded Age’ Season 4 Episode 5 Recap & Ending Explained: Is Russell Industries Dead?",
-          "publisher": "IMDb",
+          "url": "https://www.aol.com/articles/cara-delevingne-goes-boldly-braless-065937000.html",
+          "title": "Cara Delevingne Goes Boldly Braless Under Sharp Tom Ford Suit at Gothams",
+          "publisher": "AOL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWMrsQwYf6DcxMjkgqrcIT6RzAna7510GUMGKiLiqyY3Z8Si8iXFXV39aRsjk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0XvtjkTqUQHQ_SnWScdLqKGCct6CVoJTUKUKAYwFZehAtlHtS9Dzhy_SljS0"
         }
       ]
     },
     {
-      "query": "aaron rodgers steelers mike mccarthy meeting",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T13:40:00Z",
+      "query": "kirby and the world beyond",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T14:10:00Z",
+      "related_news_urls": [
+        "https://gonintendo.com/contents/67675-rumor-kirby-and-the-world-beyond-s-physical-switch-2-release-may-be-a-game-key-card",
+        "https://www.kitguru.net/gaming/mustafa-mahmoud/nintendo-may-begin-using-game-key-cards-for-some-of-its-1st-party-titles/",
+        "https://www.vooks.net/kirby-and-the-world-beyond-launches-april-3-alongside-kirby-edition-joy-con-2/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyfXMVzVUXnQgO36OvbgyI4S5m-Cg2ysE3ly9vobz4K_B8DCTPgIBQ73hSSW0",
+      "image_credit": "GoNintendo",
+      "news": [
+        {
+          "url": "https://gonintendo.com/contents/67675-rumor-kirby-and-the-world-beyond-s-physical-switch-2-release-may-be-a-game-key-card",
+          "title": "RUMOR: Kirby and the World Beyond's physical Switch 2 release may be a Game-Key Card",
+          "publisher": "GoNintendo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyfXMVzVUXnQgO36OvbgyI4S5m-Cg2ysE3ly9vobz4K_B8DCTPgIBQ73hSSW0"
+        },
+        {
+          "url": "https://www.kitguru.net/gaming/mustafa-mahmoud/nintendo-may-begin-using-game-key-cards-for-some-of-its-1st-party-titles/",
+          "title": "Nintendo may begin using Game-Key Cards for some of its 1st-party titles",
+          "publisher": "KitGuru",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkkJ26hjpxi60nmExSOpt-WeNJQOBrSf56y8b_0KBwsi_hKH1w9QwZban1x_s"
+        },
+        {
+          "url": "https://www.vooks.net/kirby-and-the-world-beyond-launches-april-3-alongside-kirby-edition-joy-con-2/",
+          "title": "Kirby and the World Beyond launches March 4th, alongside Kirby Edition Joy-Con 2",
+          "publisher": "Vooks",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdun22L2Rg4_P2nq4M90nQ_cXmRhcw0RONiQCznpCbqRXjvTUSSeziZwbkuQc"
+        }
+      ]
+    },
+    {
+      "query": "aaron civale",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T14:00:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/11/red-sox-looking-to-supplement-pitching-depth.html",
+        "https://firebrandal.com/2026/12/01/red-sox-civale-rotation-depth/",
+        "https://heavy.com/sports/mlb/boston-red-sox/sign-8-year-mlb-pitcher-lockout/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZJ_mOAM38U5SZm3JIuCcoix6b3LWe6qrPOK0bq9sjPqwMILaQe-mDoRXUjtw",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/red-sox-looking-to-supplement-pitching-depth.html",
+          "title": "Red Sox Looking To Supplement Pitching Depth",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZJ_mOAM38U5SZm3JIuCcoix6b3LWe6qrPOK0bq9sjPqwMILaQe-mDoRXUjtw"
+        },
+        {
+          "url": "https://firebrandal.com/2026/12/01/red-sox-civale-rotation-depth/",
+          "title": "Red Sox Rotation Depth Hunt: Aaron Civale Is on the Radar",
+          "publisher": "Fire Brand of the American League",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXAf3oQsIzScYVlHv-MhCUhSxzkoICfEptIOTsjxx307NdxbqdCwUa-7MtS0o"
+        },
+        {
+          "url": "https://heavy.com/sports/mlb/boston-red-sox/sign-8-year-mlb-pitcher-lockout/",
+          "title": "Boston Red Sox Sign 8-Year MLB Pitcher Before Lockout",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7V59h4MI5ia5pe2o9sbl-4_EdxbgnoH20G9Hwz5v9gipb7OnIsjjirtO_jD8"
+        }
+      ]
+    },
+    {
+      "query": "crime",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T14:00:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+        "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
+        "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhrPOcIHiWny3TNcscBvn6T4IgWvV0l148GufKXfBZakQhRuiSfsnRjD6WySE",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+          "title": "Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhrPOcIHiWny3TNcscBvn6T4IgWvV0l148GufKXfBZakQhRuiSfsnRjD6WySE"
+        },
+        {
+          "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
+          "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMZ0hu0Ngg3ZaCbF74WCYIJRApfQy7PKMX_L5RflYB48JZZMhw44PkHjBlMQ4"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+          "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz6hbKtvDYSUIMJcMTVYFLEmqSUFDiqSyeekHBmJMFUXVMTZ7Hw0VR30zrFdg"
+        }
+      ]
+    },
+    {
+      "query": "aaron rodgers coaching conversation fallout",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T13:50:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50624736/sources-aaron-rodgers-no-suitors-steelers-split",
         "https://nymag.com/intelligencer/article/the-aaron-rodgers-fiasco-is-the-perfect-end-to-his-career.html",
-        "https://www.nfl.com/news/aaron-rodgers-no-suitors-free-agent-qb-steelers-exit"
+        "https://www.wesanews.org/sports/2026-11-30/pittsburgh-steelers-quarterback-aaron-rodgers-benched-released"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSc0_3iYOg76iDfDmLr5ITK7GFoaWCkedr04xR_V8818X1M_9KQXS4_ld7RcBU",
       "image_credit": "ESPN",
@@ -103,230 +173,186 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYeMa1mtvcZMDcuLrBKH6zpyEI51o0jjcAven0O1AWxLAsr2BgbnpFi2iPTk4"
         },
         {
-          "url": "https://www.nfl.com/news/aaron-rodgers-no-suitors-free-agent-qb-steelers-exit",
-          "title": "NFL Network: No suitors currently for free-agent QB Aaron Rodgers after Steelers exit",
-          "publisher": "NFL.com",
+          "url": "https://www.wesanews.org/sports/2026-11-30/pittsburgh-steelers-quarterback-aaron-rodgers-benched-released",
+          "title": "Pittsburgh Steelers begin life without quarterback Aaron Rodgers",
+          "publisher": "90.5 WESA",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSocAyNoJs1RRtGMwjNhbMlbU_Om9NDxUhJJ4YBruOtzqulDXyEWJTnef0eWgo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtAuARQAFqsU4wTBIIS0HCsSxkdcFUs_SMerKX6D5_JPrpULFSLB2IdiePmss"
         }
       ]
     },
     {
-      "query": "the liberation",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T13:40:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
-    },
-    {
-      "query": "trump account for kids under 18",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T13:30:00Z",
+      "query": "renaissance",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T13:50:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/11/30/politics/democrats-trump-accounts-polis-newsom",
-        "https://finance.yahoo.com/economy/article/michael-dell-wants-parents-to-claim-their-childrens-trump-account-money--90-havent-135037098.html",
-        "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/"
+        "https://www.smithsonianmag.com/smart-news/these-five-objects-help-explain-how-a-medici-duke-turned-renaissance-art-into-the-ultimate-political-power-play-180989957/",
+        "https://www.mansionglobal.com/articles/a-restored-renaissance-residence-in-the-heart-of-lucca-c52a5799",
+        "https://www.artnews.com/art-news/market/fra-bartolommeo-christies-among-renaissance-master-priciest-1234807872/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjrIVsbrJy2zczW9iqC0tRFK0CqVv2fUBH_oB5KkdR2GG_nHhcUz852qLP1p0",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSypF7bob_dIhVneGhs8m_sKyIHIcujbBfa40k0bqP3byhHfgI3r7QlV6ZQndA",
+      "image_credit": "Smithsonian Magazine",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/11/30/politics/democrats-trump-accounts-polis-newsom",
-          "title": "Some Democrats embrace ‘Trump Accounts’ as many go unclaimed",
+          "url": "https://www.smithsonianmag.com/smart-news/these-five-objects-help-explain-how-a-medici-duke-turned-renaissance-art-into-the-ultimate-political-power-play-180989957/",
+          "title": "These Five Objects Help Explain How a Medici Duke Turned Renaissance Art Into the Ultimate Political Power Play",
+          "publisher": "Smithsonian Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSypF7bob_dIhVneGhs8m_sKyIHIcujbBfa40k0bqP3byhHfgI3r7QlV6ZQndA"
+        },
+        {
+          "url": "https://www.mansionglobal.com/articles/a-restored-renaissance-residence-in-the-heart-of-lucca-c52a5799",
+          "title": "A Restored Renaissance Residence in the Heart of Lucca",
+          "publisher": "Mansion Global",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCtI-9WbmdTc5GKZQ3ulWNUQbSUFdZowMdYoSlL_xJSWBaJ8HQRVxIPdTInb0"
+        },
+        {
+          "url": "https://www.artnews.com/art-news/market/fra-bartolommeo-christies-among-renaissance-master-priciest-1234807872/",
+          "title": "A Rare, Monumental Fra Bartolommeo Coming to Christie’s May Be Among the Renaissance Master’s Priciest Works",
+          "publisher": "ARTnews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQy0eMfeM3-30JmPqujfA7-OokaYoq7-wLuEYTjGcAeO49aTzOX-zOSQDrlv4"
+        }
+      ]
+    },
+    {
+      "query": "fpl",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T13:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7824421/2026/11/30/fantasy-premier-league-gameweek-13-tips-fpl/",
+        "https://www.premierleague.com/en/news/4777856/who-is-the-best-fpl-captain-for-gameweek-13",
+        "https://sports.yahoo.com/fantasy/articles/fpl-gw13-tips-midweek-captain-112819616.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw9qxn8Yj_Sd2ucbNs2O2EEs94OU5-4Vr3mKwvHUiKGD9WJF9hMUL5WVLJ2jU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7824421/2026/11/30/fantasy-premier-league-gameweek-13-tips-fpl/",
+          "title": "Fantasy Premier League players to target for the tight turnaround of Gameweek 13",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw9qxn8Yj_Sd2ucbNs2O2EEs94OU5-4Vr3mKwvHUiKGD9WJF9hMUL5WVLJ2jU"
+        },
+        {
+          "url": "https://www.premierleague.com/en/news/4777856/who-is-the-best-fpl-captain-for-gameweek-13",
+          "title": "Who is the best FPL captain for Gameweek 13?",
+          "publisher": "Premier League",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvfHaXB_pFGT2I5AePQuE87poaP1Tz0L5Lw-lQOEdYE3-6WqAM3kpBv7Zw4c"
+        },
+        {
+          "url": "https://sports.yahoo.com/fantasy/articles/fpl-gw13-tips-midweek-captain-112819616.html",
+          "title": "FPL GW13 Tips: Midweek Captain Picks, Transfers and Team News",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROUAlpskucAwFJwdAeGU54o7DI5a6y1ZUuQ-RGoTZ0IeaP2d4p6xB1gsEoiuE"
+        }
+      ]
+    },
+    {
+      "query": "senate majority leader vote",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T13:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+        "https://thehill.com/homenews/senate/6250368-chris-van-hollen-final-appeal-senate-democratic-leadership-battle/",
+        "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-senate-democrats-leadership-elections"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpHdXVLi3yojPupBLHX7f9rLzZICiT4eXaB65pDf7e594FJvMDTkOUV7cx3U",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+          "title": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpHdXVLi3yojPupBLHX7f9rLzZICiT4eXaB65pDf7e594FJvMDTkOUV7cx3U"
+        },
+        {
+          "url": "https://thehill.com/homenews/senate/6250368-chris-van-hollen-final-appeal-senate-democratic-leadership-battle/",
+          "title": "Van Hollen makes last-minute appeal before leadership election",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl4Ty2J7heU9mMr-aljfOAIC22ah9iINZtWXNal1Z6Kh1_M-NBoBFximVWq2g"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-senate-democrats-leadership-elections",
+          "title": "Schumer set to win reelection even as Democratic senators face calls from constituents to remove him",
           "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjrIVsbrJy2zczW9iqC0tRFK0CqVv2fUBH_oB5KkdR2GG_nHhcUz852qLP1p0"
-        },
-        {
-          "url": "https://finance.yahoo.com/economy/article/michael-dell-wants-parents-to-claim-their-childrens-trump-account-money--90-havent-135037098.html",
-          "title": "Michael Dell wants parents to claim their children's Trump account money — 90% haven't",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjGuTQ3eIYxkypE_oLsLlDQsQFEprXlG9NrzygGg39EXFJQ5YEZkO7x63YigU"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/trump-accounts-unclaimed-michael-dell/",
-          "title": "Michael Dell says over 90% of Trump Accounts he helped fund are unclaimed. Here's how to claim one.",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSREDMX3ZW7JLWTSq9pE8CIgjUAAgp7TiMt3AL-V-JROZuCo7lrCWeiQ3dB-tw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFLSnoBnotCAtnt5shBbyQeQzv7EpdluYxpbc9HiXOrKe03n_Fo5VBj4hGXW4"
         }
       ]
     },
     {
-      "query": "travel warning",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T13:20:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/travel/americans-warned-leave-volatile-nation-immediately-amid-terror-threats",
-        "https://www.yahoo.com/news/videos/americans-urgent-alert-avoid-country-220853715.html",
-        "https://timesofindia.indiatimes.com/videos/international/flee-now-big-war-coming-u-s-issues-highest-level-4-alert-for-americans-in-irans-backyard/videoshow/136328953.cms"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTEtz-hP3w4Se7f2w1AGey-sttohe3Rv0nKkHg9nmyuMoqSN8nRJPx2Vbc66c",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/travel/americans-warned-leave-volatile-nation-immediately-amid-terror-threats",
-          "title": "Americans warned to leave volatile nation 'immediately' amid terror threats",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTEtz-hP3w4Se7f2w1AGey-sttohe3Rv0nKkHg9nmyuMoqSN8nRJPx2Vbc66c"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/americans-urgent-alert-avoid-country-220853715.html",
-          "title": "Americans get urgent alert to avoid country after severe risks and missing embassy support",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2Q7hXG7lYvHMkoRGDpjUstIyz4EUf2quOBb6k7vT6sK5lcv_Lmutc1fktvqY"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/videos/international/flee-now-big-war-coming-u-s-issues-highest-level-4-alert-for-americans-in-irans-backyard/videoshow/136328953.cms",
-          "title": "'FLEE NOW!': Big War Coming? U.S. Issues Highest Level-4 Alert For Americans In Iran's Backyard",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbVYBgBFuu_Ob2mw7d7lgjMn2uGws8ngOfWs1gq0R7ayZmvcA6juEOQlMZm5s"
-        }
-      ]
-    },
-    {
-      "query": "julia montes",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T13:00:00Z",
-      "related_news_urls": [
-        "https://entertainment.inquirer.net/692416/coco-martin-proposes-to-julia-montes-as-they-introduce-their-kids-to-public",
-        "https://www.manilatimes.net/2026/12/01/entertainment-lifestyle/show-times/coco-martin-proposes-to-julia-montes-reveals-they-have-three-children/2480993",
-        "https://www.gmanetwork.com/news/lifestyle/familyandrelationships/1011351/julia-montes-coco-martin-get-engaged/story/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRayGuQdb5M7bDenTDI2hnUzB9EpYLYVrskpGtUe1zk0jOwq0inzh8t2Ymfejk",
-      "image_credit": "Inquirer.net",
-      "news": [
-        {
-          "url": "https://entertainment.inquirer.net/692416/coco-martin-proposes-to-julia-montes-as-they-introduce-their-kids-to-public",
-          "title": "Coco Martin proposes to Julia Montes as they introduce their kids to public",
-          "publisher": "Inquirer.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRayGuQdb5M7bDenTDI2hnUzB9EpYLYVrskpGtUe1zk0jOwq0inzh8t2Ymfejk"
-        },
-        {
-          "url": "https://www.manilatimes.net/2026/12/01/entertainment-lifestyle/show-times/coco-martin-proposes-to-julia-montes-reveals-they-have-three-children/2480993",
-          "title": "Coco Martin proposes to Julia Montes, reveals they have three children",
-          "publisher": "The Manila Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnjF446iseHH1Adtn668jN59IXeZyVgsIEOMslqvG6KnNUuDXAyiSspY-on48"
-        },
-        {
-          "url": "https://www.gmanetwork.com/news/lifestyle/familyandrelationships/1011351/julia-montes-coco-martin-get-engaged/story/",
-          "title": "Julia Montes, Coco Martin get engaged",
-          "publisher": "GMA Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI1K5lMBfaBovtBrUERjw8loeA9zv5rn6WmhnyUOa49KUlvhHaNKgCe8RFaeU"
-        }
-      ]
-    },
-    {
-      "query": "december 2026 calendar",
+      "query": "natalie portman",
       "approx_searches": "2000+",
-      "published_at": "2026-12-01T12:50:00Z",
+      "published_at": "2026-12-01T13:40:00Z",
       "related_news_urls": [
-        "https://iexaminer.org/december-2026-events-calendar/",
-        "https://www.limapagi.id/en/seattle-december-cultural-events",
-        "https://www.cascadiadaily.com/2026/nov/30/live-music-calendar-dec-4-13-2026/"
+        "https://www.today.com/video/natalie-portman-talks-the-gallerist-dispels-doomsday-rumors-274420293865",
+        "https://vogueadria.com/the-gallerist-natalie-portman-jenna-ortega-film/",
+        "https://news.artnet.com/art-world/the-gallerist-movie-portman-ortega-2841860"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzDoD3tYB3ZxfbKaNN3hwDKDe382f3KfK2vy2zF2aWlOOxAbkV_QrldePQiwY",
-      "image_credit": "International Examiner",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScqruJh0rxV35A1R2m780CmBB0cq3P0qfaDFkZEn9oqMi3jATD9Lhps6gtxgs",
+      "image_credit": "TODAY.com",
       "news": [
         {
-          "url": "https://iexaminer.org/december-2026-events-calendar/",
-          "title": "December 2026 Events Calendar",
-          "publisher": "International Examiner",
+          "url": "https://www.today.com/video/natalie-portman-talks-the-gallerist-dispels-doomsday-rumors-274420293865",
+          "title": "Natalie Portman Talks ‘The Gallerist,’ Dispels ‘Doomsday’ Rumors",
+          "publisher": "TODAY.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzDoD3tYB3ZxfbKaNN3hwDKDe382f3KfK2vy2zF2aWlOOxAbkV_QrldePQiwY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScqruJh0rxV35A1R2m780CmBB0cq3P0qfaDFkZEn9oqMi3jATD9Lhps6gtxgs"
         },
         {
-          "url": "https://www.limapagi.id/en/seattle-december-cultural-events",
-          "title": "Seattle Asian Communities Host December Cultural Events",
-          "publisher": "Limapagi",
+          "url": "https://vogueadria.com/the-gallerist-natalie-portman-jenna-ortega-film/",
+          "title": "Natalie Portman and Jenna Ortega’s new film asks: Who gets to decide what art is?",
+          "publisher": "Vogue Adria",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq1z9ePRUjQA69-TnQz6YCL1wEW8qHFERv7Aa3vjgaj-91cttD4ch9doApivY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTGok05KY-KeNW2fWsoFeu9J6VymR5fagUy9VewpNAeFdaU9P7YrZw1GjRxTw"
         },
         {
-          "url": "https://www.cascadiadaily.com/2026/nov/30/live-music-calendar-dec-4-13-2026/",
-          "title": "Live music calendar: Dec. 4–13, 2026",
-          "publisher": "Cascadia Daily News",
+          "url": "https://news.artnet.com/art-world/the-gallerist-movie-portman-ortega-2841860",
+          "title": "The Real Gallerist Behind Natalie Portman Film ‘The Gallerist’",
+          "publisher": "Artnet News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyE5d7xc5GoVf0tsRj9pBTK0U0uAHjkSVno8-vO7K4PvuWVhyQJm5FdeHzMOw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJQbFl152GZLzoWJ7tUR5WjkeronNRp1Rx27rhL3AVG9m803GM-bc8f-rfBFo"
         }
       ]
     },
     {
-      "query": "sean diddy combs early release 2028",
+      "query": "carrie coon",
       "approx_searches": "1000+",
-      "published_at": "2026-12-01T12:50:00Z",
+      "published_at": "2026-12-01T13:40:00Z",
       "related_news_urls": [
-        "https://ew.com/sean-diddy-combs-to-be-released-from-prison-3-weeks-early-12289235",
-        "https://www.usmagazine.com/celebrity-news/news/diddy-release-date-moved-up-again-amid-4-year-prison-sentence/",
-        "https://deadline.com/2026/11/diddy-release-date-moved-up-1237235514/"
+        "https://www.vulture.com/article/culturati-50-2026-carrie-coon-tracy-letts-interview-questionnaire.html",
+        "https://demokratis.co.id/en/coon-letts-culture-picks-2026",
+        "https://www.vulture.com/article/culturati-50-celebrity-interviews-favorite-best-of-2026-lists.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMkVO3rOhjtBmE43Dg_C22ikDtWxni4Tg9QY921H4Yndmc4efNS5umgRG_Zxk",
-      "image_credit": "Entertainment Weekly",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSheZANM0OyPxmD86xnDcQbFnHJ7y6Fvl1GKFnxQ9SOfw96YbwXelUdxOiUB7c",
+      "image_credit": "Vulture",
       "news": [
         {
-          "url": "https://ew.com/sean-diddy-combs-to-be-released-from-prison-3-weeks-early-12289235",
-          "title": "Sean ‘Diddy’ Combs’ prison release date moved up yet again",
-          "publisher": "Entertainment Weekly",
+          "url": "https://www.vulture.com/article/culturati-50-2026-carrie-coon-tracy-letts-interview-questionnaire.html",
+          "title": "What Carrie Coon and Tracy Letts Watched, Read, and Listened to in 2026",
+          "publisher": "Vulture",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMkVO3rOhjtBmE43Dg_C22ikDtWxni4Tg9QY921H4Yndmc4efNS5umgRG_Zxk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSheZANM0OyPxmD86xnDcQbFnHJ7y6Fvl1GKFnxQ9SOfw96YbwXelUdxOiUB7c"
         },
         {
-          "url": "https://www.usmagazine.com/celebrity-news/news/diddy-release-date-moved-up-again-amid-4-year-prison-sentence/",
-          "title": "Sean ‘Diddy’ Combs Could Be Released Earlier Than Expected as New Date Emerges After 4-Year Sentence",
-          "publisher": "Us Weekly",
+          "url": "https://demokratis.co.id/en/coon-letts-culture-picks-2026",
+          "title": "Carrie Coon and Tracy Letts Share Their Top Culture Picks for 2026",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxLdAjLiSenb98oPFNPvVIdvN7-4tIIZf10lpzJNdJlsqlV0un4itZc4QVOTc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgCCXMgM2kicLbbAz9wb7XIZLRDHvr8BkI0N2cL4dcEQhH91JwVofQMwOoASE"
         },
         {
-          "url": "https://deadline.com/2026/11/diddy-release-date-moved-up-1237235514/",
-          "title": "Diddy’s Prison Release Date Moved Up Again; Rep Says “Sean Has Been Keeping His Head Down”",
-          "publisher": "Deadline",
+          "url": "https://www.vulture.com/article/culturati-50-celebrity-interviews-favorite-best-of-2026-lists.html",
+          "title": "What the Culturati 50 Loved in 2026",
+          "publisher": "Vulture",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF9WKEqPCNiEZh4qMUrt2Xu4LEH5YS0YB6Es9bdi_6T2U-MJdirMCtZpDr7NA"
-        }
-      ]
-    },
-    {
-      "query": "man overboard",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T12:50:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/royal-caribbean-allure-of-the-seas-man-overboard-bahamas/",
-        "https://people.com/cruise-ship-returns-to-miami-after-passenger-went-overboard-during-thanksgiving-12289863",
-        "https://wsvn.com/news/local/miami-dade/royal-caribbean-ship-returns-to-port-miami-after-passenger-goes-overboard/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ23TLzr32yyuntGpsnXONRR5ehs352qG-wD1f9t6bRl7l-CdnDkqoIKjZHzx0",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/royal-caribbean-allure-of-the-seas-man-overboard-bahamas/",
-          "title": "Man on cruise ship goes overboard off Bahamas, search underway",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ23TLzr32yyuntGpsnXONRR5ehs352qG-wD1f9t6bRl7l-CdnDkqoIKjZHzx0"
-        },
-        {
-          "url": "https://people.com/cruise-ship-returns-to-miami-after-passenger-went-overboard-during-thanksgiving-12289863",
-          "title": "Cruise Ship Returns to Miami Following Search for Passenger Who Went Overboard During Thanksgiving Sailing",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-yhG9r58QDPtZGv5CwkxwRpw3V0Cp-qzPrnTncUn8hP5ub_hNs4T4-6vdEzQ"
-        },
-        {
-          "url": "https://wsvn.com/news/local/miami-dade/royal-caribbean-ship-returns-to-port-miami-after-passenger-goes-overboard/",
-          "title": "Royal Caribbean ship returns to Port Miami after passenger goes overboard",
-          "publisher": "WSVN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzYiklj161M0giaR342f5QOODfciaXOUFn5JVhkFuD6QEZHbIwuETu8hlgBRU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREHrZKQ5bRm-Yrq7nv6gmzGqo6r0ggHIiL4tzCedoKv0O4z5dvRwG62J3hR-0"
         }
       ]
     }
