@@ -3,17 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T11:01:51.194684Z",
+  "checked_at": "2026-12-01T11:34:08.056365Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "pentagon details record $1.5 trillion budget request",
+      "query": "videos",
       "approx_searches": "200+",
+      "published_at": "2026-12-01T11:20:00Z",
+      "related_news_urls": [
+        "https://abc7.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
+        "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
+        "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc",
+      "image_credit": "ABC7 Los Angeles",
+      "news": [
+        {
+          "url": "https://abc7.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
+          "title": "ICE agents drags man from Lamont, California grocery store in viral video",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
+          "title": "‘As if he was a dog’: Video shows federal agent dragging man out of California grocery store",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwO6sizkQTtR2D1VXPyPCIqA8OtpPFxvoDf2MG76DyfcXYmM3KKqLPgxz-fw"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html",
+          "title": "Video Shows Man Dragged From California Market During Immigration Raid",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7P_3ukPPkuXVIeS5SbXg9dTl19B6enBKfYPcEqMHmTZqeA8sGM1PLNudvmTs"
+        }
+      ]
+    },
+    {
+      "query": "jaleel mclaughlin",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T11:20:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-claim-rb-jaleel-mclaughlin-off-waivers-suspend-cb-isas-waxter",
+        "https://www.wkbn.com/sports/cleveland-browns/former-browns-ysu-running-back-claimed-off-waivers/",
+        "https://www.chargers.com/news/claim-running-back-jaleel-mclaughlin-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwfRiijcIjsXeogD9nKlyEL571aorhsSR7aa1jczoOjttkqH3TW47Idc1XkqI",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-claim-rb-jaleel-mclaughlin-off-waivers-suspend-cb-isas-waxter",
+          "title": "Chargers claim RB Jaleel McLaughlin off waivers, suspend CB Isas Waxter",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwfRiijcIjsXeogD9nKlyEL571aorhsSR7aa1jczoOjttkqH3TW47Idc1XkqI"
+        },
+        {
+          "url": "https://www.wkbn.com/sports/cleveland-browns/former-browns-ysu-running-back-claimed-off-waivers/",
+          "title": "Former Browns & YSU running back claimed off waivers",
+          "publisher": "WKBN.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeqz_PUI6cDIt7tSpM_yMA858F462JvZkNtwLbUf6uUQmZHxQh6HYD8ftgTuc"
+        },
+        {
+          "url": "https://www.chargers.com/news/claim-running-back-jaleel-mclaughlin-2026",
+          "title": "Los Angeles Chargers Claim Running Back Jaleel McLaughlin",
+          "publisher": "Los Angeles Chargers",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8q9wQ4LJ_mb6yrw2vCNBiLVtno6ZKEnZGF_ah8lu0aN7_0vzicexDKwnjspY"
+        }
+      ]
+    },
+    {
+      "query": "nifty 50",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T11:20:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/",
+        "https://www.tradingview.com/news/moodys:7a8e19a8204d8:0-nifty-sensex-open-lower-as-profit-booking-follows-november-rally/",
+        "https://hdfcsky.com/news/top-gainers-losers-december-1-2026-at-3-30-pm"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRspxAyf941a_vTiwynHHS4PW8dB5Yh5tbsuuZhuoW33SpPKIW7QCtEvjTFlHc",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/world/india/indian-shares-open-muted-after-november-rally-strong-gdp-growth-supports-2026-12-01/",
+          "title": "Indian shares drop after November rally; most Tata stocks rise",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRspxAyf941a_vTiwynHHS4PW8dB5Yh5tbsuuZhuoW33SpPKIW7QCtEvjTFlHc"
+        },
+        {
+          "url": "https://www.tradingview.com/news/moodys:7a8e19a8204d8:0-nifty-sensex-open-lower-as-profit-booking-follows-november-rally/",
+          "title": "Nifty, Sensex open lower as profit-booking follows November rally",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://hdfcsky.com/news/top-gainers-losers-december-1-2026-at-3-30-pm",
+          "title": "Top Gainers & Losers Today, December 1, 2026 at 3:30 PM IST",
+          "publisher": "HDFC Sky",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS89oT4ML5xuCIoLlzAQ3JJQ5Dsnynr5go5xCNwgJDV0PIbv8cwvZkzoJD_sRg"
+        }
+      ]
+    },
+    {
+      "query": "mrvl stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T11:10:00Z",
+      "related_news_urls": [
+        "https://www.barchart.com/story/news/9059458/mrvl-stock-prep-what-to-expect-from-marvells-q3-earnings",
+        "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-rally-ai-caution-nvidia-ceo-jensen-huang-congress/card/marvell-headlines-tuesday-s-earnings-slate-JFXDVXUZnGw4lpTYypqt?mod=mw_FV",
+        "https://www.benzinga.com/markets/options/26/11/63726082/marvell-could-swing-17-5-billion-after-earnings"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvO_aaWn_oe9mo0Xy72mzmhjOysku2HBK5Bk1ek0nBf0o5wuLG0t4OydtXxw",
+      "image_credit": "Barchart.com",
+      "news": [
+        {
+          "url": "https://www.barchart.com/story/news/9059458/mrvl-stock-prep-what-to-expect-from-marvells-q3-earnings",
+          "title": "MRVL Stock Prep: What to Expect From Marvell’s Q3 Earnings",
+          "publisher": "Barchart.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvO_aaWn_oe9mo0Xy72mzmhjOysku2HBK5Bk1ek0nBf0o5wuLG0t4OydtXxw"
+        },
+        {
+          "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-rally-ai-caution-nvidia-ceo-jensen-huang-congress/card/marvell-headlines-tuesday-s-earnings-slate-JFXDVXUZnGw4lpTYypqt?mod=mw_FV",
+          "title": "Marvell headlines Tuesday's earnings slate",
+          "publisher": "MarketWatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3xk7t-wtISyYF5mASE2ZH_tgkEGh7l9GH2d-vtnTO37WjrlvLMtDDxRc3M2k"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/options/26/11/63726082/marvell-could-swing-17-5-billion-after-earnings",
+          "title": "Marvell Could Swing $17.5 Billion After Earnings",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuuWS5ea74PojVCizIScPMgdYWs7yc7kvibK6P88fC3yhEj2MfjIUHngu8OS0"
+        }
+      ]
+    },
+    {
+      "query": "phoenix weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T11:10:00Z",
+      "related_news_urls": [
+        "https://ktar.com/arizona-weather-news/phoenix-thunderstorms-forecast-dec-1",
+        "https://www.azfamily.com/2026/11/30/strong-cold-front-bring-wind-storms-snow-arizona/",
+        "https://www.abc15.com/weather/most-accurate-forecast-mild-monday-ahead-of-strong-winds-soaking-rain-mid-week"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvteQrSpgQ5K2ygTz_5ltPA5BpY7lH8qlCAkEQXNK_0iAgxn-w0z3sqDvfZ8Q",
+      "image_credit": "KTAR News 92.3 FM",
+      "news": [
+        {
+          "url": "https://ktar.com/arizona-weather-news/phoenix-thunderstorms-forecast-dec-1",
+          "title": "Phoenix braces for thunderstorms, heavy rain and strong winds Tuesday",
+          "publisher": "KTAR News 92.3 FM",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvteQrSpgQ5K2ygTz_5ltPA5BpY7lH8qlCAkEQXNK_0iAgxn-w0z3sqDvfZ8Q"
+        },
+        {
+          "url": "https://www.azfamily.com/2026/11/30/strong-cold-front-bring-wind-storms-snow-arizona/",
+          "title": "Cold front to bring storms, gusty winds and mountain snow to Arizona",
+          "publisher": "AZ Family",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUTAGOhS3KRRBPJJgOe86-pKsu_xOWzsrouAuV9jJyJb_MCjGfjfUTzY11HN0"
+        },
+        {
+          "url": "https://www.abc15.com/weather/most-accurate-forecast-mild-monday-ahead-of-strong-winds-soaking-rain-mid-week",
+          "title": "MOST ACCURATE FORECAST: Major fall storm heading into Arizona with wind, rain and much cooler air",
+          "publisher": "ABC15 Arizona",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSlfhJJS-RjncVq8A-284jQXyloeAf9yxPNNUOWUNN6Ba5IV6YUQZSZFuBOF0"
+        }
+      ]
+    },
+    {
+      "query": "nyt connections hints",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T11:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/30/crosswords/connections-companion-1269.html",
+        "https://mashable.com/entertainment/nyt-connections-hints-meanings-november-27-2026",
+        "https://parade.com/living/nyt-connections-hints-answers-today-november-22-2026"
+      ],
+      "image_url": null,
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/30/crosswords/connections-companion-1269.html",
+          "title": "NYT Connections Answers for December 1, 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-november-27-2026",
+          "title": "NYT Connections hints today: Meanings for each word for Nov. 27, 2026",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY"
+        },
+        {
+          "url": "https://parade.com/living/nyt-connections-hints-answers-today-november-22-2026",
+          "title": "NYT ‘Connections’ Hints, Clues and Answers Today, Sunday, November 22, 2026",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJg-2Fsy0tJHdDc9s6EtFIBRgrHf8ZzHw-r9mLlRJOs6WBgyX7h33DckPPF3o"
+        }
+      ]
+    },
+    {
+      "query": "universal studios orlando",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T11:00:00Z",
+      "related_news_urls": [
+        "https://www.insideuniversal.net/2026/11/whats-happening-at-the-universal-parks-week-of-november-30-2026/",
+        "https://allears.net/2026/11/30/2-rides-will-be-closed-at-universal-orlando-in-december/",
+        "https://www.disneyfanatic.com/even-epic-universe-isnt-spared-from-universal-orlandos-refurbishment-schedule-bwb1/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQln6-3iSlQ3jr0exHDNsHqxr6GFAn3orXhCKxvNtxrYhxAyOQF-7y7veMy-1I",
+      "image_credit": "Inside Universal",
+      "news": [
+        {
+          "url": "https://www.insideuniversal.net/2026/11/whats-happening-at-the-universal-parks-week-of-november-30-2026/",
+          "title": "What’s Happening at the Universal Parks – Week of November 30, 2026",
+          "publisher": "Inside Universal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQln6-3iSlQ3jr0exHDNsHqxr6GFAn3orXhCKxvNtxrYhxAyOQF-7y7veMy-1I"
+        },
+        {
+          "url": "https://allears.net/2026/11/30/2-rides-will-be-closed-at-universal-orlando-in-december/",
+          "title": "2 Rides Will Be Closed at Universal Orlando in December",
+          "publisher": "AllEars.Net",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7Uv8KjbweKsYi0kDHLazSBVf5r9TeHcEQgr5FMd80cdwgNx6hNipyb1ttfes"
+        },
+        {
+          "url": "https://www.disneyfanatic.com/even-epic-universe-isnt-spared-from-universal-orlandos-refurbishment-schedule-bwb1/",
+          "title": "Even Epic Universe Isn’t Spared From Universal Orlando’s Refurbishment Schedule",
+          "publisher": "Disney Fanatic",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSP6pzCOsiTVQwzbV7Pp3aDlUp7szmWUPE4JTOiJGRAGVZdTYUEIFM32y7x0A"
+        }
+      ]
+    },
+    {
+      "query": "va",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T11:00:00Z",
+      "related_news_urls": [
+        "https://orangeslices.ai/gigatech-beats-out-three-to-win-va-visn4-coding-services-bpa/",
+        "https://www.military.com/texas-va-clinic-could-be-renamed-for-medal-of-honor-hero-roy-binavidez",
+        "https://dewittcountytoday.com/news/article_d5d3455c-109e-4c0c-8d09-5b71c3359be8.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN7m88gOxP5YF35WnM_LstrV-cvq84baqHiBkjyKzuY4lok0Wf3gKTPuu0UUY",
+      "image_credit": "OrangeSlices AI",
+      "news": [
+        {
+          "url": "https://orangeslices.ai/gigatech-beats-out-three-to-win-va-visn4-coding-services-bpa/",
+          "title": "GigaTECH beats out three to win VA VISN4 coding services BPA",
+          "publisher": "OrangeSlices AI",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN7m88gOxP5YF35WnM_LstrV-cvq84baqHiBkjyKzuY4lok0Wf3gKTPuu0UUY"
+        },
+        {
+          "url": "https://www.military.com/texas-va-clinic-could-be-renamed-for-medal-of-honor-hero-roy-binavidez",
+          "title": "Green Beret Medal of Honor Hero Roy Benavidez Could Get Texas VA Clinic Named for Him, if Congress Acts",
+          "publisher": "Military.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO420R4HzjWIXid9Ljmm9VHqNno3lW7TSJCF6diz6eI-idz3-VQrk9U1mwe-c"
+        },
+        {
+          "url": "https://dewittcountytoday.com/news/article_d5d3455c-109e-4c0c-8d09-5b71c3359be8.html",
+          "title": "Effort to honor DeWitt County war hero reaches Congress",
+          "publisher": "dewittcountytoday.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDbUe2Ho2kTEgcAQkDqqi41lJAkx7NRks__VXRyJfGrVdw0RnDGX_x6ZMgpiI"
+        }
+      ]
+    },
+    {
+      "query": "carey hart",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T10:50:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
+        "https://www.tmz.com/2026/11/30/carey-hart-seems-to-be-on-raya-dating-app/",
+        "https://hollywoodlife.com/feature/are-pink-carey-hart-still-together-5587167/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF42dqOfjAp6Ck7QVHtxW1jcGlWEGvjW9abkBS6y9p6UzN0aAAcadpobnH0zg",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
+          "title": "Exclusive | Pink’s husband Carey Hart spotted on private, members-only dating app months after divorce rumors",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF42dqOfjAp6Ck7QVHtxW1jcGlWEGvjW9abkBS6y9p6UzN0aAAcadpobnH0zg"
+        },
+        {
+          "url": "https://www.tmz.com/2026/11/30/carey-hart-seems-to-be-on-raya-dating-app/",
+          "title": "Pink's Husband Carey Hart Appears To Have Raya Dating App Profile",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS52jIjDXg1HAY5ixo4beelbYb3222mtPK0XUjA4wJs488-cAf7am76FdsqDnY"
+        },
+        {
+          "url": "https://hollywoodlife.com/feature/are-pink-carey-hart-still-together-5587167/",
+          "title": "Are Pink & Carey Hart Still Together? Raya Dating App Report & What She Said About Split Rumors",
+          "publisher": "Hollywood Life",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6GYzmMrZWrR8oapoQ7EQh3aUzWgBJC0hiDFno7zIh5OgdcIw2d0oRRfcASvo"
+        }
+      ]
+    },
+    {
+      "query": "pentagon details record $1.5 trillion budget request",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T10:30:00Z",
       "related_news_urls": [
         "https://www.militarytimes.com/news/pentagon-congress/2026/11/30/pentagon-comptroller-lacks-authority-to-enforce-fraud-prevention-policies-watchdog-finds/",
         "https://www.thenation.com/article/politics/trump-pentagon-enrichment/",
-        "https://www.slashgear.com/2315119/us-military-lost-85-million-dollars-fighter-jet-parts/"
+        "https://www.yahoo.com/news/politics/articles/trump-asking-1-5-trillion-140002797.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8fUCkJAiX_Pvub1lMD0PqBzEPM_PIxQe5cq77dB9gFDbaUUjDh_dZ4ujtWgM",
       "image_credit": "Military Times",
@@ -33,326 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB4Ou7bhl_7OF2M2dlZVEMXBJp7d33RMDDliU_9WbTWYGZ_kFud2EQ-bk6a_Y"
         },
         {
-          "url": "https://www.slashgear.com/2315119/us-military-lost-85-million-dollars-fighter-jet-parts/",
-          "title": "The US Military Can't Find $85M Worth Of Misplaced Fighter Jet Parts",
-          "publisher": "SlashGear",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-asking-1-5-trillion-140002797.html",
+          "title": "Trump Is Asking for a $1.5 Trillion Defense Budget, But the Pentagon Just Failed Its Audit for the 9th Year in a Row",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL4OrRRTovOW-zdas76fFuyC1DxKn7E1NZEFjMBAt57s8XPfMdWRmEMNIrij8"
-        }
-      ]
-    },
-    {
-      "query": "mlb",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T10:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mlb/story/_/id/50643757/most-mlb-fans-oppose-losing-season-salary-cap-dispute",
-        "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
-        "https://www.nytimes.com/athletic/7824163/2026/11/30/mlb-lockout-explainer-basic-arguments-issues/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdpng21cV0vsl4JTeJIwNENsVMgZpE9Xa6mqpilXVlErayuT_c19xPqcKEqS4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mlb/story/_/id/50643757/most-mlb-fans-oppose-losing-season-salary-cap-dispute",
-          "title": "Poll: Most MLB fans support salary cap for competitive balance but oppose lockout",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdpng21cV0vsl4JTeJIwNENsVMgZpE9Xa6mqpilXVlErayuT_c19xPqcKEqS4"
-        },
-        {
-          "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
-          "title": "Here's where CBA negotiations stand ahead of Dec. 1 deadline",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv7Gb0v-eoPbxbmVwcv-WPc0-MZRWBPQd3-If3WGtG05qhO-Fj3zugXVHYxfo"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7824163/2026/11/30/mlb-lockout-explainer-basic-arguments-issues/",
-          "title": "The procrastinator’s guide to the MLB lockout: Your crash course on baseball’s labor dispute",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsw3cL_nnSCLzkv_CJ7uGnA8LrrLoWZwKa8yHH7dzKsyF6a3OXZ3iHC3chG_o"
-        }
-      ]
-    },
-    {
-      "query": "wwe raw results",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T10:30:00Z",
-      "related_news_urls": [
-        "https://www.wwe.com/shows/raw/2026-11-30",
-        "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026",
-        "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQka8tlR_Joclg3lwx37q7J9VDBvsvrWx9IbVdnXu99-UkTYLFJyf-GrzmoQcc",
-      "image_credit": "WWE",
-      "news": [
-        {
-          "url": "https://www.wwe.com/shows/raw/2026-11-30",
-          "title": "Raw results, Nov. 30, 2026: The 946 destroy Roman Reigns in brutal fashion",
-          "publisher": "WWE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQka8tlR_Joclg3lwx37q7J9VDBvsvrWx9IbVdnXu99-UkTYLFJyf-GrzmoQcc"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026",
-          "title": "WWE Raw Winners, Live Grades, Reaction and Highlights After Survivor Series WarGames 2026",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZY2BoIDvoMQIzMeD-5dav5t9DknYSsKf6kVOl3-prPfJfY2Eunj4rH7uQkJQ"
-        },
-        {
-          "url": "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/",
-          "title": "WWE Raw Results (11/30/2026): Roman Reigns Appears, Iyo Sky vs. Sol Ruca, Penta, 946, Chad Gable, More",
-          "publisher": "Fightful",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRETQdIYnng9xV8tY3eajpvbc0vLJdf-i5m8hZivoxFtWaLhs_kN_OsQ8CX6xY"
-        }
-      ]
-    },
-    {
-      "query": "samira de stefano",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T10:20:00Z",
-      "related_news_urls": [
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/c5e2dfd6-478a-40ea-875f-61ac2b873422/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/3fbc099b-f21d-4e12-a38e-7e03a7e89fe2/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/aa167083-368a-476c-8dc3-d9a526a53dcc/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0RDSByaMPpgr2OYdItRQKSWR4UWX3df6LXN3EWpmLlhQ8RFK_UciNJwj9IqY",
-      "image_credit": "Robinhood",
-      "news": [
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/c5e2dfd6-478a-40ea-875f-61ac2b873422/",
-          "title": "December 1, 2026: Michael Vrbensky vs Mika Petkovic Tennis Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0RDSByaMPpgr2OYdItRQKSWR4UWX3df6LXN3EWpmLlhQ8RFK_UciNJwj9IqY"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/3fbc099b-f21d-4e12-a38e-7e03a7e89fe2/",
-          "title": "November 30, 2026: Jan Hrazdil vs Carlo Alberto Caniato Tennis Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBpMidXK9Ex526cynWT19AZT1O5NJ5F8xkW2ZkgmfecECnTu-_BSWwiBx5Uzo"
-        },
-        {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/aa167083-368a-476c-8dc3-d9a526a53dcc/",
-          "title": "December 1, 2026: Pierluigi Basile vs Nikita Mashtakov Tennis Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSk61RW9jrkK6WBUIyfE1UeP-s7BV2IcuN2PlmZou33rHNPjaGH91dl9WuTVTg"
-        }
-      ]
-    },
-    {
-      "query": "trump-xi summit",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T10:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/11/21/opinion/trump-xi-putin-summit-china-ai-democrats.html",
-        "https://www.theatlantic.com/ideas/2026/11/trump-xi-putin-summit/689503/",
-        "https://www.wsj.com/world/trump-xi-and-putin-convene-first-ever-summit-as-world-order-shifts-82e58aab"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI4rROm1Fcft99HjXifsF6vDqmHh1nDW1Lru0qZIkn-JoDxP8VBpyeGzjp79M",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/11/21/opinion/trump-xi-putin-summit-china-ai-democrats.html",
-          "title": "Opinion | Advice to Democrats: Impeach Trump’s Cabinet",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI4rROm1Fcft99HjXifsF6vDqmHh1nDW1Lru0qZIkn-JoDxP8VBpyeGzjp79M"
-        },
-        {
-          "url": "https://www.theatlantic.com/ideas/2026/11/trump-xi-putin-summit/689503/",
-          "title": "Trump’s Embarrassing, Inconsequential Summit",
-          "publisher": "The Atlantic",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZTpN2a9y55zuiHATET1tcpIkl58Lk6asTZv7i-HEVZppbDTdEBhLDyDL0LLk"
-        },
-        {
-          "url": "https://www.wsj.com/world/trump-xi-and-putin-convene-first-ever-summit-as-world-order-shifts-82e58aab",
-          "title": "Trump, Xi, Putin End Historic Summit With Denunciation of Nuclear War",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3GV-Uh3V8pD_7AOC4bBhLJmLQqtIRTaNb61JqeoETzI5jRGWHaaNTJri_Z5g"
-        }
-      ]
-    },
-    {
-      "query": "estonia",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T10:10:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-        "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
-        "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3qkEpIFagN5im_MDBa_6ohtkAvpBk9hfaXh9pd2Kdsacs_m3vWNNKlxUv9Yc",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-          "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3qkEpIFagN5im_MDBa_6ohtkAvpBk9hfaXh9pd2Kdsacs_m3vWNNKlxUv9Yc"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
-          "title": "Why is Estonia closing all border crossings with Russia?",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT08NJ5aVAMxbeVw4BKvItKTmopEx-8H0rraq4Vo8r0FlWLNerbClTi65TybMQ"
-        },
-        {
-          "url": "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057",
-          "title": "US and NATO need to 'push' Putin, Estonian foreign minister tells ABC News",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyAILWIzaCl0zoL7CPhVqv2yjiE3-ymBd2GQteS_N4X_A32iz1vPmw0NXKNfw"
-        }
-      ]
-    },
-    {
-      "query": "swimming",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T10:10:00Z",
-      "related_news_urls": [
-        "https://swimswam.com/2026-short-course-world-championships-day-1-prelims-live-recap/",
-        "https://www.worldaquatics.com/news/4616675/swimming-stars-look-forward-to-short-course-showcase-at-iconic-water-cube",
-        "https://www.reutersconnect.com/item/short-course-world-aquatics-swimming-championships-beijing-2026-swimming/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwUTJRU1M"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw9JKJC9kMg9D0JFwHshtE88-Ew1BToFvRRRQZeeNlVws9TsjA_fk2xnV5JII",
-      "image_credit": "SwimSwam",
-      "news": [
-        {
-          "url": "https://swimswam.com/2026-short-course-world-championships-day-1-prelims-live-recap/",
-          "title": "2026 Short Course World Championships: Day 1 Prelims Live Recap",
-          "publisher": "SwimSwam",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw9JKJC9kMg9D0JFwHshtE88-Ew1BToFvRRRQZeeNlVws9TsjA_fk2xnV5JII"
-        },
-        {
-          "url": "https://www.worldaquatics.com/news/4616675/swimming-stars-look-forward-to-short-course-showcase-at-iconic-water-cube",
-          "title": "Swimming stars look forward to short-course showcase at iconic Water Cube",
-          "publisher": "World Aquatics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTu-qxlDV0O-LLPvBXVbboEEuJdoIJfbL_a9kTBLEIrLLdgmIC4HcA-gzXmcWA"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/short-course-world-aquatics-swimming-championships-beijing-2026-swimming/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwUTJRU1M",
-          "title": "Licensable picture: Short Course World Aquatics Swimming Championships Beijing 2026, Swimming",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrmbdH6CYDWYQ2QeCjYT7pAkBXdWsWUUDIHyKyfXX9lu5K3o-GOBJqa_3tDyM"
-        }
-      ]
-    },
-    {
-      "query": "new $2000 charitable tax deduction 2026",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T10:00:00Z",
-      "related_news_urls": [
-        "https://theconversation.com/more-americans-who-give-to-charity-before-the-year-ends-can-trim-their-2026-tax-bills-296572",
-        "https://www.fastcompany.com/91648361/a-new-2000-tax-deduction-is-available-to-millions-of-americans-most-have-no-idea-it-exists",
-        "https://www.washingtonpost.com/business/2026/11/29/how-make-your-charitable-donations-go-further-this-holiday-season/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXix-WBL-P-A0W9PzApxEnEKmIJKP3xK3nv0Ru7jtuHBh2ILJa2Ecoq97xbFg",
-      "image_credit": "The Conversation",
-      "news": [
-        {
-          "url": "https://theconversation.com/more-americans-who-give-to-charity-before-the-year-ends-can-trim-their-2026-tax-bills-296572",
-          "title": "More Americans who give to charity before the year ends can trim their 2026 tax bills",
-          "publisher": "The Conversation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXix-WBL-P-A0W9PzApxEnEKmIJKP3xK3nv0Ru7jtuHBh2ILJa2Ecoq97xbFg"
-        },
-        {
-          "url": "https://www.fastcompany.com/91648361/a-new-2000-tax-deduction-is-available-to-millions-of-americans-most-have-no-idea-it-exists",
-          "title": "A new $2,000 tax deduction is available to millions of Americans. Most have no idea it exists",
-          "publisher": "Fast Company",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo-Cx118AFcaH05rFRdR_hwblShHP5ThORNpXTGkvJC_pPT2zJUEFdPzNklKQ"
-        },
-        {
-          "url": "https://www.washingtonpost.com/business/2026/11/29/how-make-your-charitable-donations-go-further-this-holiday-season/",
-          "title": "How to give smarter this holiday season",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-EyOvRJ5xepzNdBDAio-R-7bpbIPHmiJQJBlkGgh5O1B9JbXIW6JgO712swU"
-        }
-      ]
-    },
-    {
-      "query": "youth sports",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T09:50:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
-        "https://www.sfgate.com/sports/article/private-equity-youth-sports-22550288.php",
-        "https://www.wsj.com/pro/private-equity/california-probes-private-equitys-role-in-rising-cost-of-youth-sports-b0aede4e"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLRVUa0femdY_uuq2lRvQkcGHUqTSV7xMLcNIMs7C0imn89dOZQU70Vpc0tBk",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
-          "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLRVUa0femdY_uuq2lRvQkcGHUqTSV7xMLcNIMs7C0imn89dOZQU70Vpc0tBk"
-        },
-        {
-          "url": "https://www.sfgate.com/sports/article/private-equity-youth-sports-22550288.php",
-          "title": "California to investigate private equity's role in rising costs in youth sports",
-          "publisher": "SFGATE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoE3_WZQS_hozLTEO7_79icLWO73bWOyeSMFxEpCEW8j8XkrCFEreEZisAQ2o"
-        },
-        {
-          "url": "https://www.wsj.com/pro/private-equity/california-probes-private-equitys-role-in-rising-cost-of-youth-sports-b0aede4e",
-          "title": "California Probes Private Equity’s Role in Rising Cost of Youth Sports",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFkhShf-pHtIT7wwt9wBH43HC1Km6V-z02UbTMno-BT5HH23CQtWaJPAAm9z0"
-        }
-      ]
-    },
-    {
-      "query": "bet365",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T09:50:00Z",
-      "related_news_urls": [
-        "https://igamingbusiness.com/company-news/gaming-corps-extends-bet365-partnership-into-sweden-and-the-netherlands/",
-        "https://www.tradingview.com/news/modular_finance:9600a57c3371b:0-gaming-corps-extends-bet365-partnership-into-sweden-and-the-netherlands/",
-        "https://igamingfuture.com/bet365-gaming-corps/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeeHSsuFZW3f44hIFn8wZWupBQFJfY3aFH_EGAOXFc1u1Oeq-ACG1ybOOKW3A",
-      "image_credit": "iGaming Business",
-      "news": [
-        {
-          "url": "https://igamingbusiness.com/company-news/gaming-corps-extends-bet365-partnership-into-sweden-and-the-netherlands/",
-          "title": "Gaming Corps extends Bet365 partnership into Sweden and the Netherlands",
-          "publisher": "iGaming Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeeHSsuFZW3f44hIFn8wZWupBQFJfY3aFH_EGAOXFc1u1Oeq-ACG1ybOOKW3A"
-        },
-        {
-          "url": "https://www.tradingview.com/news/modular_finance:9600a57c3371b:0-gaming-corps-extends-bet365-partnership-into-sweden-and-the-netherlands/",
-          "title": "Gaming Corps extends bet365 partnership into Sweden and the Netherlands",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
-        },
-        {
-          "url": "https://igamingfuture.com/bet365-gaming-corps/",
-          "title": "bet365 Gaming Corps Deal Extends into Sweden, Netherlands",
-          "publisher": "iGamingFuture",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO0uBGMi7bGliTefyuAiZhqrqPWP-O9Byk0qEIHY4kGuZrRoviKtGnxbzO4uQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTusrbjVPNF3zsIIv5E_P2eU7CAtcPIsDGNm9C_dARl0Zq7nUDIyudbx0Sk5XE"
         }
       ]
     }
