@@ -3,41 +3,216 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T03:41:45.269692Z",
+  "checked_at": "2026-12-01T04:02:08.134400Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ryan rollins",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T03:10:00Z",
+      "query": "cher",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T03:40:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/recap/_/gameId/401910049",
-        "https://www.nba.com/watch/video/game-recap-bucks-119-thunder-111-nov-28",
-        "https://behindthebuckpass.com/bucks-finally-ryan-rollins-resurgence-banking"
+        "https://www.homesandgardens.com/celebrity-homes/cher-anti-minimalist-kitchen",
+        "https://www.unian.info/en/light/a-famous-singers-former-malibu-estate-is-setting-the-top-int-4487",
+        "https://www.foxnews.com/entertainment/christina-ricci-admits-cher-still-mad-me-decades-after-one-mistake-ended-mermaids-bond"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpUg7jOSavL45caC3l9JYTFe5gXWBCq9b6VT3c-Qq4UAzGOv4Ly63I9dGs1uk",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMUxs01uiifoJmuWZHgPOS3QRfHDRbyI8JaNixbCC8033qWzY3KSCLjaChJVU",
+      "image_credit": "Homes and Gardens",
       "news": [
         {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910049",
-          "title": "Bucks 119-111 Thunder (Nov 28, 2026) Game Recap",
-          "publisher": "ESPN",
+          "url": "https://www.homesandgardens.com/celebrity-homes/cher-anti-minimalist-kitchen",
+          "title": "Cher's Anti-Minimalist Kitchen is a Lesson in Pairing Textured Wood, Stone, and Antiques for a Characterful Elegance",
+          "publisher": "Homes and Gardens",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpUg7jOSavL45caC3l9JYTFe5gXWBCq9b6VT3c-Qq4UAzGOv4Ly63I9dGs1uk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMUxs01uiifoJmuWZHgPOS3QRfHDRbyI8JaNixbCC8033qWzY3KSCLjaChJVU"
         },
         {
-          "url": "https://www.nba.com/watch/video/game-recap-bucks-119-thunder-111-nov-28",
-          "title": "Game Recap: Bucks 119, Thunder 111 (Nov. 28)",
-          "publisher": "NBA.com",
+          "url": "https://www.unian.info/en/light/a-famous-singers-former-malibu-estate-is-setting-the-top-int-4487",
+          "title": "A famous singer's former Malibu estate is setting the top interior design trend for 2027",
+          "publisher": "www.unian.info",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjrNp-W-e0PZBgP3LtJmH7YqJUzkm7CFfDQdj-JI0fjsh5HS-3nWfBGAyoDDc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyArXgCuynj_G5nNlXVDwqHgBYXTmMrCqdp842Sg26BsISh9zb79fKqfOlsUc"
         },
         {
-          "url": "https://behindthebuckpass.com/bucks-finally-ryan-rollins-resurgence-banking",
-          "title": "Bucks finally get the Ryan Rollins resurgence they've been banking on",
-          "publisher": "Behind the Buck Pass",
+          "url": "https://www.foxnews.com/entertainment/christina-ricci-admits-cher-still-mad-me-decades-after-one-mistake-ended-mermaids-bond",
+          "title": "Christina Ricci admits Cher is 'still mad at me' decades after one mistake ended 'Mermaids' bond",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGplWJTC4AqBIqhVLMqOk_pY4juT7rX0GO_Cf7itJHgrLbvl2ErxHw-fBUXaw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyF3XYV1zs7t2iFuVXcmwPNYDmYk5OQv5Es9oP4f5Btmhhr1tCCuZaBwTJjbM"
+        }
+      ]
+    },
+    {
+      "query": "kel'el ware",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T03:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/mil-starts-rollins-herro-ament-kuzma-ware",
+        "https://www.si.com/nba/bucks/onsi/kel-el-ware-can-build-off-career-performance-due-to-wembanyama-s-status-01m6fe39gjdy",
+        "https://www.rotowire.com/basketball/headlines/kelel-ware-news-starting-monday-541792"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8TvI8giXLiDta2zEF9EZJMkSNKAWD6UrMdg8Py3LRYmzB63IGdsHA2iSpf8Q",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/mil-starts-rollins-herro-ament-kuzma-ware",
+          "title": "MIL starts Rollins, Herro, Ament, Kuzma, Ware",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8TvI8giXLiDta2zEF9EZJMkSNKAWD6UrMdg8Py3LRYmzB63IGdsHA2iSpf8Q"
+        },
+        {
+          "url": "https://www.si.com/nba/bucks/onsi/kel-el-ware-can-build-off-career-performance-due-to-wembanyama-s-status-01m6fe39gjdy",
+          "title": "Kel'el Ware has a chance to build off career performance as Wembanyama is OUT against the Bucks",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2uHMHtl3YouHDTq82ImAtqDMn34az9GQIAeg2H-UrzYD32aZCYwTbWOCCoyo"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/kelel-ware-news-starting-monday-541792",
+          "title": "Kel'el Ware News: Starting Monday",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBTCTeWW5CIE8OWbB-0q-zN46-oJqnNnAijKJOyUxUeAmjWtLVM3ltFxQv3o"
+        }
+      ]
+    },
+    {
+      "query": "hbo max black friday deal",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T03:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/select/shopping/cyber-monday-streaming-deals-2026-rcna611909",
+        "https://www.space.com/entertainment/space-movies-shows/prepare-for-avengers-doomsday-and-catch-the-entire-mcu-on-disney-now-only-4-99-month",
+        "https://www.theverge.com/gadgets/1046404/best-cyber-monday-streaming-deals-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOONaM6OsG-Ohp9izHetGH8qNsPBOnra9UwjCiWVA9Ti6cOwQhdbpwM_V1hvM",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/select/shopping/cyber-monday-streaming-deals-2026-rcna611909",
+          "title": "Streaming services are raising prices, but these 15+ are still on sale for Cyber Monday",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOONaM6OsG-Ohp9izHetGH8qNsPBOnra9UwjCiWVA9Ti6cOwQhdbpwM_V1hvM"
+        },
+        {
+          "url": "https://www.space.com/entertainment/space-movies-shows/prepare-for-avengers-doomsday-and-catch-the-entire-mcu-on-disney-now-only-4-99-month",
+          "title": "Prepare for Avengers: Doomsday and catch the entire MCU on Disney+ — now only $4.99/month",
+          "publisher": "Space",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0sz0LKq3OLf8SnJKL_iZDSF7DTiQDCgSfv-kyEGvjssdokkrKkYJD8WyhH68"
+        },
+        {
+          "url": "https://www.theverge.com/gadgets/1046404/best-cyber-monday-streaming-deals-2026",
+          "title": "Cyber Monday is your last chance to save big on Hulu, Disney Plus, and HBO Max",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8lklEw4TjILF9ovE0IlmvaASUTNwtSPtnHI3McG7hkSSsHEa_4bfpYTsjNIc"
+        }
+      ]
+    },
+    {
+      "query": "travis etienne",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T03:30:00Z",
+      "related_news_urls": [
+        "https://fantasyfootballcalculator.com/start/travis-etienne-jr.-or-tank-dell",
+        "https://www.fantasypros.com/nfl/news/623403/travis-etienne-jr-leads-saints-rushing-week-12.php",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/nice-etienne-has-69-yards-vs-bengals"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR6S_iOLjlE2BY2E_1oXEiQVmSI8JTCaJhw9hoRrnkW34q3mp-St8FQ3yOj18",
+      "image_credit": "Fantasy Football Calculator",
+      "news": [
+        {
+          "url": "https://fantasyfootballcalculator.com/start/travis-etienne-jr.-or-tank-dell",
+          "title": "Who Should I Start? Travis Etienne Jr. or Tank Dell",
+          "publisher": "Fantasy Football Calculator",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR6S_iOLjlE2BY2E_1oXEiQVmSI8JTCaJhw9hoRrnkW34q3mp-St8FQ3yOj18"
+        },
+        {
+          "url": "https://www.fantasypros.com/nfl/news/623403/travis-etienne-jr-leads-saints-rushing-week-12.php",
+          "title": "Travis Etienne Jr. leads Saints in rushing in Week 12",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRClGs79Lnaqk0wLu0w3sex_jO4AviZJm06D-Pxi033s5CC1B2bx67k7rFIktI"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/nice-etienne-has-69-yards-vs-bengals",
+          "title": "Nice: Etienne has 69 yards vs. Bengals",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqWzpzJi3WXJNVQP8UdNrLdTKVqK88-58vMECPa1S7zk1CQ1acgQVte6f3mnE"
+        }
+      ]
+    },
+    {
+      "query": "faa",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T03:30:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
+        "https://www.washingtonpost.com/transportation/2026/11/30/faa-contractor-says-routers-incompatibility-led-nationwide-ground-stop/",
+        "https://grist.org/transportation/the-surprising-climate-benefits-of-modernizing-air-traffic-control/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7Lb2k24-Ix_NZXF4ly7WhwN6kti9Uao0wu03i10QjfbbjkIWNOIhfIMZi02U",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
+          "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7Lb2k24-Ix_NZXF4ly7WhwN6kti9Uao0wu03i10QjfbbjkIWNOIhfIMZi02U"
+        },
+        {
+          "url": "https://www.washingtonpost.com/transportation/2026/11/30/faa-contractor-says-routers-incompatibility-led-nationwide-ground-stop/",
+          "title": "FAA contractor says routers’ ‘incompatibility’ led to nationwide ground stop",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW09vHtQuLDOaIksl4-MmFrrPt-e_mOi-0o1GNa_hBYIFXUYJGRxYQB_UtySY"
+        },
+        {
+          "url": "https://grist.org/transportation/the-surprising-climate-benefits-of-modernizing-air-traffic-control/",
+          "title": "The surprising climate benefits of modernizing air traffic control",
+          "publisher": "Grist",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw5Zh7qnOYlPR5e8ADGopkwC-FaaWUcx1aDDKsnXoUjysC-dkpOFdnZhj9Xh0"
+        }
+      ]
+    },
+    {
+      "query": "road rage",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T03:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/news/us-news/new-hampshire-road-rage-crash-officials-find-skeletal-remains-vehicle-rcna612110",
+        "https://www.wcax.com/2026/11/30/possible-human-remains-found-car-lebanon-road-rage-suspect/",
+        "https://www.wmur.com/article/lebanon-road-rage-human-remains/74567637"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTynXaOAPYinA-duxm5CwinCC1nYahUBn3O-4izFYl2-4smnvbtsK51Rshab7U",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/news/us-news/new-hampshire-road-rage-crash-officials-find-skeletal-remains-vehicle-rcna612110",
+          "title": "After New Hampshire road rage crash, officials find skeletal remains in vehicle",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTynXaOAPYinA-duxm5CwinCC1nYahUBn3O-4izFYl2-4smnvbtsK51Rshab7U"
+        },
+        {
+          "url": "https://www.wcax.com/2026/11/30/possible-human-remains-found-car-lebanon-road-rage-suspect/",
+          "title": "Human remains found in car of Lebanon road rage suspect",
+          "publisher": "WCAX",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLTJuNVirfkDZofkRrQsdyRP9Q-U2xdC8groozfI7l2TxaaFmQ-c53dDaHF-0"
+        },
+        {
+          "url": "https://www.wmur.com/article/lebanon-road-rage-human-remains/74567637",
+          "title": "Human skeletal remains discovered after alleged road rage incident in Lebanon",
+          "publisher": "WMUR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2SyIP7YsZRbq_EUIPLS_xOXBrnti_CkTakHJpYrLyhYU20sxpbRp1950mCfs"
         }
       ]
     },
@@ -77,78 +252,8 @@
       ]
     },
     {
-      "query": "julian champagnie",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T03:10:00Z",
-      "related_news_urls": [
-        "https://www.poundingtherock.com/spurs-analysis/110679/the-julian-champagnie-for-three-point-contest-campaign-begins-here",
-        "https://www.fantasypros.com/nba/news/622366/julian-champagnie-knocks-down-six-shots-from-deep-monday.php",
-        "https://www.nba.com/watch/video/3-pointer-by-julian-champagnie-9?plsrc=nba&game-highlights=0022600071"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDz2Mx-Q5XhIr9QLrKHLeXUsl3X52MjjMyCo6ceW5Jafbplt-J79e_l6Yjipg",
-      "image_credit": "Pounding The Rock",
-      "news": [
-        {
-          "url": "https://www.poundingtherock.com/spurs-analysis/110679/the-julian-champagnie-for-three-point-contest-campaign-begins-here",
-          "title": "The “Julian Champagnie for Three-Point Contest” campaign begins here",
-          "publisher": "Pounding The Rock",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDz2Mx-Q5XhIr9QLrKHLeXUsl3X52MjjMyCo6ceW5Jafbplt-J79e_l6Yjipg"
-        },
-        {
-          "url": "https://www.fantasypros.com/nba/news/622366/julian-champagnie-knocks-down-six-shots-from-deep-monday.php",
-          "title": "Julian Champagnie knocks down six shots from deep Monday",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYyXZPAY9OIPMb_R1OoEIemI3bI-pV20Y_UwkoaF0fKBp974s5WbJwLoeb6jc"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/3-pointer-by-julian-champagnie-9?plsrc=nba&game-highlights=0022600071",
-          "title": "3-pointer by Julian Champagnie",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7rGNcwVeQOKF-APHtejauSSrC8SVpEwdmy5cksOQjzuxlX3HCS9zb6QPuwv8"
-        }
-      ]
-    },
-    {
-      "query": "murray state basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T03:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/game/_/gameId/401915942/texas-tech-louisville",
-        "https://247sports.com/college/washington-state/article/washington-state-basketball-this-week-wsu-hoops-discipline-key-free-throw-merchants-await-cougs-293653557/",
-        "https://www.foxsports.com/articles/cbk/domon-and-murray-state-host-washington-state"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsxMpGP0Ed1cYCTDtQmufLp5pq_AloOV8RGefvx7X7UQY-3PzDnltinxQj0tQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401915942/texas-tech-louisville",
-          "title": "Louisville 72-64 Texas Tech (Nov 24, 2026) Final Score",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsxMpGP0Ed1cYCTDtQmufLp5pq_AloOV8RGefvx7X7UQY-3PzDnltinxQj0tQ"
-        },
-        {
-          "url": "https://247sports.com/college/washington-state/article/washington-state-basketball-this-week-wsu-hoops-discipline-key-free-throw-merchants-await-cougs-293653557/",
-          "title": "This week in WSU hoops: Discipline is key starting tonight as free throw merchants await Cougs",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD7Wvd4vGC9JaJ0OkXgLR7rFh_e7ZekALmnmdY0zrkYeXO_cA7Ob1avis-LY0"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/cbk/domon-and-murray-state-host-washington-state",
-          "title": "Domon and Murray State host Washington State",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
-        }
-      ]
-    },
-    {
       "query": "anzalone",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-01T03:10:00Z",
       "related_news_urls": [
         "https://www.buccaneers.com/news/alex-anzalone-maximizing-role-in-bucs-2026-defense",
@@ -182,177 +287,72 @@
       ]
     },
     {
-      "query": "amber alert",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T03:00:00Z",
+      "query": "ryan rollins",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T03:10:00Z",
       "related_news_urls": [
-        "https://www.tallahassee.com/story/news/breaking/2026/11/30/florida-amber-alert-issued-for-missing-tallahassee-teen-girl/93027623007/",
-        "https://fox49.tv/news/local/amber-alert-issued-for-13-year-old-irene-rodriguez-also-known-as-ava",
-        "https://bnonews.com/index.php/2026/11/florida-amber-alert-13-year-old-irene-rodriguez-missing-in-tallahassee/"
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/kyle-kuzma-tweaks-ankle-during-fourth-quarter",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/caleb-martin-ankle-downgraded-to-out-monday"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSthkGlrgY5JYU3cox8OSeitgIYiq19hJ8xfrw2sJLkKxV3Qj2SiKpL9I2uADU",
-      "image_credit": "Tallahassee Democrat",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-KwG03sKXXZ3yLPyHCwHn8CLGg0xEkxuMihxiuZAHKVQCJKisFoKRyZEPPxk",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://www.tallahassee.com/story/news/breaking/2026/11/30/florida-amber-alert-issued-for-missing-tallahassee-teen-girl/93027623007/",
-          "title": "Missing Tallahassee teen subject of Florida Amber Alert",
-          "publisher": "Tallahassee Democrat",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/myles-turner-knee-out-at-least-six-weeks",
+          "title": "Myles Turner (knee) out at least six weeks",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSthkGlrgY5JYU3cox8OSeitgIYiq19hJ8xfrw2sJLkKxV3Qj2SiKpL9I2uADU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-KwG03sKXXZ3yLPyHCwHn8CLGg0xEkxuMihxiuZAHKVQCJKisFoKRyZEPPxk"
         },
         {
-          "url": "https://fox49.tv/news/local/amber-alert-issued-for-13-year-old-irene-rodriguez-also-known-as-ava",
-          "title": "Amber Alert issued for 13-year-old Irene Rodriguez, also known as “Ava”",
-          "publisher": "wtwcfox",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/kyle-kuzma-tweaks-ankle-during-fourth-quarter",
+          "title": "Kyle Kuzma tweaks ankle during fourth quarter",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMpGTHA3zyeTgXOoXKDz_DEMpwKGiFBPAeeMQlNd6glLpBv6o_xqkXWAW9hUY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUkl-pbWtI5_2KdyLHdVU9KfUytCmxjyrcPy05u56lcspyRQof4orXc3VYxzM"
         },
         {
-          "url": "https://bnonews.com/index.php/2026/11/florida-amber-alert-13-year-old-irene-rodriguez-missing-in-tallahassee/",
-          "title": "Florida Amber Alert: 13-year-old Irene Rodriguez missing in Tallahassee",
-          "publisher": "BNO News",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/caleb-martin-ankle-downgraded-to-out-monday",
+          "title": "Caleb Martin (ankle) downgraded to out Monday",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuyQZid5EPllRZRjmOqZR5OGjIkWsgBbZDPc8Ak4akLHuSmrqm0G5klr3PBBw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFuBALgQQ-Bh9NR_ZdVQExaMBrDkdu4hYIHvN4W6FmeuJQVEbyGO5UaRQu3W4"
         }
       ]
     },
     {
-      "query": "kevin durant",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T03:00:00Z",
+      "query": "julian champagnie",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T03:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7813371/2026/11/28/lebron-james-kevin-durant-76ers-rockets-preview/",
-        "https://demokratis.co.id/en/durant-lebron-rockets-76ers-matchup",
-        "https://suaragarut.id/en/durant-lebron-rockets-76ers-matchup"
+        "https://www.cbssports.com/fantasy/basketball/news/spurs-julian-champagnie-posts-first-double-double-in-victory/",
+        "https://www.fantasypros.com/nba/news/622366/julian-champagnie-knocks-down-six-shots-from-deep-monday.php",
+        "https://www.nba.com/watch/video/3-pointer-by-julian-champagnie-9?plsrc=nba&game-highlights=0022600071"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReSMYkUOEbbl_hZNKhSwZzgBiUqlcpsKC6PnYR5HkCe1auJk0G3pxLjzAU3x0",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmCSM7JDB74pMLhwa_U-Y_4cXRX8LtSSpDyyLdN9fKOLra0Fi2m6R1scNq7Kk",
+      "image_credit": "CBS Sports",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7813371/2026/11/28/lebron-james-kevin-durant-76ers-rockets-preview/",
-          "title": "How LeBron James and Kevin Durant have turned into NBA title contenders again",
-          "publisher": "The New York Times",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-julian-champagnie-posts-first-double-double-in-victory/",
+          "title": "Spurs' Julian Champagnie: Posts first double-double in victory",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReSMYkUOEbbl_hZNKhSwZzgBiUqlcpsKC6PnYR5HkCe1auJk0G3pxLjzAU3x0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmCSM7JDB74pMLhwa_U-Y_4cXRX8LtSSpDyyLdN9fKOLra0Fi2m6R1scNq7Kk"
         },
         {
-          "url": "https://demokratis.co.id/en/durant-lebron-rockets-76ers-matchup",
-          "title": "Durant Faces LeBron as 76ers Visit Rockets on Sunday",
-          "publisher": "Demokratis.co.id",
+          "url": "https://www.fantasypros.com/nba/news/622366/julian-champagnie-knocks-down-six-shots-from-deep-monday.php",
+          "title": "Julian Champagnie knocks down six shots from deep Monday",
+          "publisher": "FantasyPros",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb1m-jN1VJsbhq10_Gl0pbKEKOUUOqS9q6tPkMLSMO4ViD6i3nExENKh1uGBY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYyXZPAY9OIPMb_R1OoEIemI3bI-pV20Y_UwkoaF0fKBp974s5WbJwLoeb6jc"
         },
         {
-          "url": "https://suaragarut.id/en/durant-lebron-rockets-76ers-matchup",
-          "title": "Durant Faces LeBron as 76ers Visit Rockets in NBA Matchup",
-          "publisher": "SuaraGarut.ID",
+          "url": "https://www.nba.com/watch/video/3-pointer-by-julian-champagnie-9?plsrc=nba&game-highlights=0022600071",
+          "title": "3-pointer by Julian Champagnie",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtu4nujKd9korxdi9VwnQUsXBERGQlxkWeeIiIWi0o3i8sZFqmZPQZUUyN78A"
-        }
-      ]
-    },
-    {
-      "query": "new zealand vs india",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-01T02:50:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-2nd-test-1539443/ball-by-ball-commentary",
-        "https://www.cricbuzz.com/cricket-news/141110/nz-vs-ind-2nd-test-rahul-padikkal-resolute-after-nz-set-india-418-run-target-cricbuzzcom",
-        "https://www.icc-cricket.com/tournaments/world-test-championship/news/india-keep-belief-alive-heading-into-day-5-in-christchurch"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5qoEUlLw3z_RwiVXYHNmmIHzatzSNuAg7gCpIE-TQNgO10zCXnDgQC5l-Hwk",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/india-in-new-zealand-2026-27-1539421/new-zealand-vs-india-2nd-test-1539443/ball-by-ball-commentary",
-          "title": "Ball by Ball Commentary & Live Score - NZ vs IND, 2nd Test",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5qoEUlLw3z_RwiVXYHNmmIHzatzSNuAg7gCpIE-TQNgO10zCXnDgQC5l-Hwk"
-        },
-        {
-          "url": "https://www.cricbuzz.com/cricket-news/141110/nz-vs-ind-2nd-test-rahul-padikkal-resolute-after-nz-set-india-418-run-target-cricbuzzcom",
-          "title": "NZ vs IND, 2nd Test: Rahul, Padikkal resolute after NZ set India 418-run target",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzKh7QVXsy5hIAsovOFl3b0tNM698EBRib0y6a9WSKvXdPsTLSBLtkzXwl3XU"
-        },
-        {
-          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/india-keep-belief-alive-heading-into-day-5-in-christchurch",
-          "title": "India keep belief alive heading into Day 5 in Christchurch",
-          "publisher": "ICC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8po3HJduDW_jxW2W-fl-6X1mJuTniZPPeqS3LOiZKXxtItaavc_TtJViiZQk"
-        }
-      ]
-    },
-    {
-      "query": "garett bolles",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T02:50:00Z",
-      "related_news_urls": [
-        "https://www.pff.com/news/nfl-offensive-line-spotlight-broncos-garett-bolles-within-touching-distance-of-pff-record",
-        "https://www.espn.com/video/clip/_/id/50645394/why-stephen-takeaway-steelers-misery-win-vs-broncos",
-        "https://www.steelers.com/photos/photos-best-of-week-12-vs-broncos"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3uNEBdPyrgMQUQ8FL_s8nEg9-gZOlKBWPnmVh0sQVoPRZ9FF9TSr8MqsEnrw",
-      "image_credit": "PFF",
-      "news": [
-        {
-          "url": "https://www.pff.com/news/nfl-offensive-line-spotlight-broncos-garett-bolles-within-touching-distance-of-pff-record",
-          "title": "Garett Bolles: 2026 Grades and Analysis",
-          "publisher": "PFF",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3uNEBdPyrgMQUQ8FL_s8nEg9-gZOlKBWPnmVh0sQVoPRZ9FF9TSr8MqsEnrw"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50645394/why-stephen-takeaway-steelers-misery-win-vs-broncos",
-          "title": "Why Stephen A.'s takeaway for Steelers is misery after win vs. Broncos",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf_uCjFZAbuUep-600mV4GS_GlMNbjkLh8chicRJND2anybAVMGs572I7XDH0"
-        },
-        {
-          "url": "https://www.steelers.com/photos/photos-best-of-week-12-vs-broncos",
-          "title": "PHOTOS: Best of Week 12 vs Broncos",
-          "publisher": "Steelers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvWr2SdgvCSKTfH3CQG8y58IMy2Ei5Xvmjz68ieIXcXqBoecUMM1XLVWifCNs"
-        }
-      ]
-    },
-    {
-      "query": "who killed abby in hunting wives",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T02:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/hunting-wives-creator-clarifies-show-124611419.html",
-        "https://thetab.com/filmshrine/2026/11/30/the-hunting-wives-season-2-did-jill-abuse-molest-brad-creator-addresses-scenes/",
-        "https://www.washingtonpost.com/style/2026/11/28/is-hunting-wives-sly-feminist-masterpiece-or-dumbest-show-tv/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvVoezSRYpIooCWbrAhIjAFaFjuSZSY3pXL4yDLfiRm8BejwU6rKDiGnMP8-4",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/hunting-wives-creator-clarifies-show-124611419.html",
-          "title": "‘Hunting Wives’ Creator Clarifies Show’s Emotional Incest, Sexual Abuse Revelation: ‘Very Tragic’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvVoezSRYpIooCWbrAhIjAFaFjuSZSY3pXL4yDLfiRm8BejwU6rKDiGnMP8-4"
-        },
-        {
-          "url": "https://thetab.com/filmshrine/2026/11/30/the-hunting-wives-season-2-did-jill-abuse-molest-brad-creator-addresses-scenes/",
-          "title": "Did Jill abuse Brad in The Hunting Wives? Creator addresses disturbing season 2 scenes",
-          "publisher": "The Tab",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLEAriEJiJ_VWI9kfCFD_tw4myQvkypT_kRViJi51y6kGh3Clqplp6BL0-K1c"
-        },
-        {
-          "url": "https://www.washingtonpost.com/style/2026/11/28/is-hunting-wives-sly-feminist-masterpiece-or-dumbest-show-tv/",
-          "title": "Column | Is ‘Hunting Wives’ a sly feminist masterpiece or the dumbest show on TV?",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSquJERON846BIMu-_De1VA0DtJvcTQTyqDj76OxuYe2V4ljIINfbCTCcbOZqI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7rGNcwVeQOKF-APHtejauSSrC8SVpEwdmy5cksOQjzuxlX3HCS9zb6QPuwv8"
         }
       ]
     }
