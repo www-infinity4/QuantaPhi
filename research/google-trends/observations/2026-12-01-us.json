@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T23:01:42.581832Z",
+  "checked_at": "2026-12-01T23:31:53.377053Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "servicio geológico colombiano",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T22:40:00Z",
+      "query": "southern california floods",
+      "approx_searches": "100000+",
+      "published_at": "2026-12-01T23:10:00Z",
       "related_news_urls": [
-        "https://www.eltiempo.com/colombia/otras-ciudades/fuerte-temblor-hoy-en-colombia-reportan-sismo-de-magnitud-mayor-a-4-durante-la-manana-de-este-martes-1-de-diciembre-epicentro-y-profundidad-3605896",
-        "https://www.pulzo.com/nacion/temblor-hoy-11226-santander-magnitud-23-epicentro-reporte-sgc-PP5369333",
-        "https://redmas.com.co/colombia/temblor-en-colombia-hoy--fuerte-sismo-sacude-a-pereira-armenia-manizales-medellin-y-mas-ciudades-hoy-martes-primero-de-diciembre-20261201-0009.html"
+        "https://www.bbc.com/news/live/cx62plj5rl7vt",
+        "https://www.latimes.com/business/story/2026-12-01/storm-pounds-los-angeles-businesses-scramble-to-adapt",
+        "https://ktla.com/news/california/december-storm-rain-totals/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2zSo0oPYpp3G5EDUsHR5K8C4M7uX6pCV1uvKHkqkbeVdxvIDg-scKRnA6u4s",
-      "image_credit": "El Tiempo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKADvB6M8DSeNP_GcNv6X5yc7crqSqsANIDhtxx2IgbAaTi_w-6voKyWNvi80",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.eltiempo.com/colombia/otras-ciudades/fuerte-temblor-hoy-en-colombia-reportan-sismo-de-magnitud-mayor-a-4-durante-la-manana-de-este-martes-1-de-diciembre-epicentro-y-profundidad-3605896",
-          "title": "Fuerte temblor en Colombia | Reportan sismo de magnitud mayor a 4 en la mañana de este martes 1.º de diciembre en Chocó: se sintió en varias ciudades",
-          "publisher": "El Tiempo",
+          "url": "https://www.bbc.com/news/live/cx62plj5rl7vt",
+          "title": "Los Angeles braces for flash flooding as torrential rainstorm hits",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2zSo0oPYpp3G5EDUsHR5K8C4M7uX6pCV1uvKHkqkbeVdxvIDg-scKRnA6u4s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKADvB6M8DSeNP_GcNv6X5yc7crqSqsANIDhtxx2IgbAaTi_w-6voKyWNvi80"
         },
         {
-          "url": "https://www.pulzo.com/nacion/temblor-hoy-11226-santander-magnitud-23-epicentro-reporte-sgc-PP5369333",
-          "title": "Temblor movió a Colombia hoy 1 de diciembre: se conoce dónde fue el epicentro y qué magnitud tuvo",
-          "publisher": "Pulzo",
+          "url": "https://www.latimes.com/business/story/2026-12-01/storm-pounds-los-angeles-businesses-scramble-to-adapt",
+          "title": "As storm pounds L.A., businesses scramble to adapt",
+          "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGo6q1JpT3TR-NKvI3oY4TBvWpy1CoiVbQX8Gb2BqAZ07zDYuZUq6lZo1MQCk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4iMpJtUq2Doir4SMGoxVnWcJr8gqokDw8pxnyKsljn5O4AUITthaRF_IYlps"
         },
         {
-          "url": "https://redmas.com.co/colombia/temblor-en-colombia-hoy--fuerte-sismo-sacude-a-pereira-armenia-manizales-medellin-y-mas-ciudades-hoy-martes-primero-de-diciembre-20261201-0009.html",
-          "title": "Temblor en Colombia HOY | Fuerte sismo sacude a Pereira, Armenia, Manizales, Medellín y más ciudades hoy martes primero de diciembre",
-          "publisher": "RED+ Noticias",
+          "url": "https://ktla.com/news/california/december-storm-rain-totals/",
+          "title": "Southern California rain totals surge past 9 inches in some areas: Here are the latest numbers",
+          "publisher": "KTLA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYroJNBDP33rgcED7aHHHnRKHPpz8quDqhCMm30LBUe0zDhwKyBBkQGYXs9R4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg8S2-jpVfDDs80o8d0W6qb-Zn--0brHg2TiGxdg3OOt9She5UuGeIK91W6H0"
         }
       ]
     },
     {
-      "query": "drew lock",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T22:30:00Z",
+      "query": "pacers vs cavaliers",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-01T23:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50657236/seahawks-put-qb-drew-lock-ir-due-lingering-elbow-injury",
-        "https://www.seattletimes.com/sports/seahawks/seahawks-place-qb-drew-lock-on-injured-reserve/",
-        "https://www.nfl.com/news/seahawks-place-backup-qb-drew-lock-elbow-on-injured-reserve"
+        "https://www.espn.com/fantasy/basketball/story/_/id/50654994/fantasy-basketball-tips-nba-betting-picks-today",
+        "https://sports.yahoo.com/nba/articles/pacers-vs-cavaliers-injury-report-195529974.html",
+        "https://www.nba.com/news/tyrese-haliburton-set-to-return-tuesday"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_as8Eh5qREEf3u5sHYVP0yWhU5mU5GBb2zvnsevpht1s_OJT-vOivrAzktxY",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9N9Qif8M_fWBkSZIrQFmm0D-WzyjxRk3A2-sqocbLNNFRdm9HTNKkdkjSxU0",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50657236/seahawks-put-qb-drew-lock-ir-due-lingering-elbow-injury",
-          "title": "Seahawks put QB Drew Lock on IR due to lingering elbow injury",
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50654994/fantasy-basketball-tips-nba-betting-picks-today",
+          "title": "Fantasy basketball adds and NBA bets: Pacers welcome back Haliburton vs. Cavs",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_as8Eh5qREEf3u5sHYVP0yWhU5mU5GBb2zvnsevpht1s_OJT-vOivrAzktxY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9N9Qif8M_fWBkSZIrQFmm0D-WzyjxRk3A2-sqocbLNNFRdm9HTNKkdkjSxU0"
         },
         {
-          "url": "https://www.seattletimes.com/sports/seahawks/seahawks-place-qb-drew-lock-on-injured-reserve/",
-          "title": "Seahawks place quarterback on injured reserve",
-          "publisher": "The Seattle Times",
+          "url": "https://sports.yahoo.com/nba/articles/pacers-vs-cavaliers-injury-report-195529974.html",
+          "title": "Pacers vs. Cavaliers Injury Report: 5 Players Ruled Out",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5pfZx6s0NbhHAx5Lx1VHKXLb9e3mIvBmrS88BTCCCWcA877CXjMa9Si66FEc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm3iyU_ydkLsC6FLF1h6sXBSrUutEEwi9Wk14JcaAVk7uX27hqy1l63f4Tv0U"
         },
         {
-          "url": "https://www.nfl.com/news/seahawks-place-backup-qb-drew-lock-elbow-on-injured-reserve",
-          "title": "Seahawks place backup QB Drew Lock (elbow) on injured reserve",
-          "publisher": "NFL.com",
+          "url": "https://www.nba.com/news/tyrese-haliburton-set-to-return-tuesday",
+          "title": "Tyrese Haliburton set to return on Tuesday against Cavaliers",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEQOX6XVgV3QD9dQcIB8AifKmUR4ZnUe7bsVXxQ8Ou_wZSAMCx14IQy3oF-Is"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNL8oc9LrQGXINWtJtaprAneXsrXsbA7oRybjCpZaznIo4gOn558e6SP2N4VA"
         }
       ]
     },
     {
-      "query": "victor robles",
+      "query": "flames vs red wings",
       "approx_searches": "1000+",
-      "published_at": "2026-12-01T22:30:00Z",
+      "published_at": "2026-12-01T23:10:00Z",
       "related_news_urls": [
-        "https://www.mlb.com/news/victor-robles-yankees-contract",
-        "https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html",
-        "https://heavy.com/sports/mlb/new-york-yankees/sign-10-year-mlb-outfielder-lockout/"
+        "https://www.nhl.com/redwings/news/preview-detroit-begins-december-slate-plays-host-to-calgary-on-tuesday",
+        "https://sports.yahoo.com/nhl/articles/3-bold-predictions-flames-vs-170202589.html",
+        "https://www.cbssports.com/nhl/gametracker/NHL_20261201_CGY@DET/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTqAiuSoMehe1PapcRwchkNCfTxfXxYHvunTPsxvM1q2RfKiOT48koXnGhAso",
-      "image_credit": "MLB.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7kqIgkHKvWHlBP33pEhvyTuHVyRnMlZh2OsA1wBtQ9vCuUulRLil1R-2L7lQ",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.mlb.com/news/victor-robles-yankees-contract",
-          "title": "Yankees bringing in Robles on Minor League deal (source)",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTqAiuSoMehe1PapcRwchkNCfTxfXxYHvunTPsxvM1q2RfKiOT48koXnGhAso"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html",
-          "title": "Yankees, Victor Robles Agree To Minor League Deal",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMWe0jUES1kZPC6iN_muYlpCSY5pZubw184z0RZI_sgszWSm7mcHkbtGWZDSQ"
-        },
-        {
-          "url": "https://heavy.com/sports/mlb/new-york-yankees/sign-10-year-mlb-outfielder-lockout/",
-          "title": "New York Yankees Quickly Sign 10-Year MLB Outfielder Before Lockout",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1IdjzmqKjVi2YDoatS2HM81z3XfwHPcSvu9voraR6QqixLLW9F0xrDcEOfDA"
-        }
-      ]
-    },
-    {
-      "query": "dwts holiday special",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T22:30:00Z",
-      "related_news_urls": [
-        "https://abc.com/news/d317ad73-8355-4c48-a84b-32f5e879d71e/category/1138628",
-        "https://www.yahoo.com/entertainment/tv/articles/dancing-stars-returns-tonight-holiday-163000704.html",
-        "https://www.democratandchronicle.com/story/news/2026/12/01/dancing-with-the-stars-holiday-special-time-channel-streaming/93033845007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSiRIowFVqXWXCEmgba2ynFN0hDo5xS4It8bWUoWFYO2rDGipwH6r-tkvxvxo",
-      "image_credit": "ABC Network",
-      "news": [
-        {
-          "url": "https://abc.com/news/d317ad73-8355-4c48-a84b-32f5e879d71e/category/1138628",
-          "title": "Watch 'Dancing with the Holidays' Tuesday 8/7c on ABC",
-          "publisher": "ABC Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSiRIowFVqXWXCEmgba2ynFN0hDo5xS4It8bWUoWFYO2rDGipwH6r-tkvxvxo"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/dancing-stars-returns-tonight-holiday-163000704.html",
-          "title": "'Dancing With the Stars' Returns Tonight With Holiday Special — See Which Pros and Special Guests Are Performing",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-JiWZNQSxEGCsITYmShRFICnzSInPmMk51ci95vtv34KfQfEq3cvXRLTfSRQ"
-        },
-        {
-          "url": "https://www.democratandchronicle.com/story/news/2026/12/01/dancing-with-the-stars-holiday-special-time-channel-streaming/93033845007/",
-          "title": "When is the 'Dancing with the Stars' holiday special? How to watch tonight",
-          "publisher": "Democrat and Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa-CFc4JGR6F5wGSTdPwQk9rv1sOOKpuc1wgwEwzk14WOjQeLWaPUhWoisiro"
-        }
-      ]
-    },
-    {
-      "query": "patrice bergeron",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T22:30:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/01/sports/bruins-avalanche-preview-bergeron-jersey-retirement/",
-        "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-avalanche-x3327",
-        "https://nesn.com/boston-bruins/news/watch-patrice-bergeron-number-retirement-channel-stream-ceremony/c929d02fb8ecbec998cbf33b"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnu5oxmHpoTXd8bwP0Kv2Czsz6S70wPxUDBkQBdHnv3UF70IIJrTNsmpMrXhI",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/01/sports/bruins-avalanche-preview-bergeron-jersey-retirement/",
-          "title": "Bruins vs. Avalanche preview: Puck drop set for 8 p.m. after Patrice Bergeron’s jersey retirement",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnu5oxmHpoTXd8bwP0Kv2Czsz6S70wPxUDBkQBdHnv3UF70IIJrTNsmpMrXhI"
-        },
-        {
-          "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-avalanche-x3327",
-          "title": "Need to Know: Bruins vs. Avalanche",
+          "url": "https://www.nhl.com/redwings/news/preview-detroit-begins-december-slate-plays-host-to-calgary-on-tuesday",
+          "title": "PREVIEW: Detroit begins December slate, plays host to Calgary on Tuesday",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-IhJlfVcqrpWB-n2J7_mXLrGDV5CMnWus_LA0K17fNUDN91NAiZtJ-NiZGMo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7kqIgkHKvWHlBP33pEhvyTuHVyRnMlZh2OsA1wBtQ9vCuUulRLil1R-2L7lQ"
         },
         {
-          "url": "https://nesn.com/boston-bruins/news/watch-patrice-bergeron-number-retirement-channel-stream-ceremony/c929d02fb8ecbec998cbf33b",
-          "title": "How to Watch Patrice Bergeron Number Retirement: Channel, Live Stream for 2026 Ceremony",
-          "publisher": "NESN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRghOEbv2LrqKsgAzVLntK-mAsKQDwL1eMZBjLeFqP7ZrAaqpLoASq3kTyAl-I"
-        }
-      ]
-    },
-    {
-      "query": "marcus stokes",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T22:20:00Z",
-      "related_news_urls": [
-        "https://www.on3.com/news/memphis-qb-marcus-stokes-plans-enter-ncaa-transfer-portal/",
-        "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/12/01/memphis-football-marcus-stokes-transfer-portal-tigers/93039487007/",
-        "https://dailymemphian.com/article/69091"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc38YvKciCpcxJCh3-qrQBlm6LXhLikG1V_EZxuiZmi5amtJV3I8sPsc6UtSI",
-      "image_credit": "On3",
-      "news": [
-        {
-          "url": "https://www.on3.com/news/memphis-qb-marcus-stokes-plans-enter-ncaa-transfer-portal/",
-          "title": "Memphis QB Marcus Stokes plans to enter NCAA transfer portal",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc38YvKciCpcxJCh3-qrQBlm6LXhLikG1V_EZxuiZmi5amtJV3I8sPsc6UtSI"
-        },
-        {
-          "url": "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/12/01/memphis-football-marcus-stokes-transfer-portal-tigers/93039487007/",
-          "title": "Memphis football QB Marcus Stokes plans to enter transfer portal, per report",
-          "publisher": "The Commercial Appeal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4ZRZA2L6JMyDfOTzZLf24sgKnQscUixyi_uVy9w6si-a80pvE5jewyUa75-s"
-        },
-        {
-          "url": "https://dailymemphian.com/article/69091",
-          "title": "Memphis’ Marcus Stokes intends to enter the transfer portal",
-          "publisher": "Daily Memphian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLYx006jB7gh-ZTqcIYvOEf4YPeC3Q0MrKMJN7f0Piq1GAdu4_Smjw6R9TAI4"
-        }
-      ]
-    },
-    {
-      "query": "wow forever patch notes",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T22:10:00Z",
-      "related_news_urls": [
-        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026",
-        "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-fixes-one-of-its-most-annoying-endgame-quests-the-literal-day-after-i-do-it/",
-        "https://maxroll.gg/wow-forever/news/november-25-hotfix-updates-balance-druid-talents"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo",
-      "image_credit": "Blizzard News",
-      "news": [
-        {
-          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026",
-          "title": "WoW: Forever Hotfixes - December 1, 2026 — World of Warcraft",
-          "publisher": "Blizzard News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo"
-        },
-        {
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-fixes-one-of-its-most-annoying-endgame-quests-the-literal-day-after-i-do-it/",
-          "title": "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbW_cesmWEpDE5qrhqdlW6e_RA1CCvAxNDpaAuKtqaQVrs-11BTZdNY48qN4s"
-        },
-        {
-          "url": "https://maxroll.gg/wow-forever/news/november-25-hotfix-updates-balance-druid-talents",
-          "title": "November 25 Hotfix Updates Balance Druid Talents for World of Warcraft: Forever",
-          "publisher": "Maxroll",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUOQThoVU6wsc2rT6nXm4Pqkrnn3yhQ9GbO8SBL9eDSGCgm-vAa760uiLdz_o"
-        }
-      ]
-    },
-    {
-      "query": "is giannis playing tonight",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T22:10:00Z",
-      "related_news_urls": [
-        "https://sportsbook.fanduel.com/basketball/nba/atlanta-hawks-@-miami-heat-36377755",
-        "https://sports.yahoo.com/nba/articles/miami-heat-atlanta-hawks-injury-210031298.html",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/robert-williams-illness-out-tuesday-vs-t-wolves"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM",
-      "image_credit": "FanDuel Sportsbook",
-      "news": [
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/atlanta-hawks-@-miami-heat-36377755",
-          "title": "Atlanta Hawks @ Miami Heat Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/miami-heat-atlanta-hawks-injury-210031298.html",
-          "title": "Miami Heat-Atlanta Hawks Injury Report: Heat Could Be Without Starter",
+          "url": "https://sports.yahoo.com/nhl/articles/3-bold-predictions-flames-vs-170202589.html",
+          "title": "3 Bold Predictions for Flames vs Red Wings Matchup",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3Ta_8zgF1Bfdb1c8Iq7CX90bfFGGdGEFNCeXxzoCJ0TySMh52uIEzuBUSE8Y"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX5pTtJj-mDuOKbUbnnnoTu8ogWAxTZP8aaVloQ1lez-DZHExMdIjh-4T6btY"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/robert-williams-illness-out-tuesday-vs-t-wolves",
-          "title": "Robert Williams (illness) out Tuesday vs. T-Wolves",
-          "publisher": "NBC Sports",
+          "url": "https://www.cbssports.com/nhl/gametracker/NHL_20261201_CGY@DET/",
+          "title": "Calgary Flames vs. Detroit Red Wings - NHL Game Preview - December 1, 2026",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMpjyHSXL_32UVrqsNSkCgr9EoTOLVdGRBtUeciPfuTJ92CYuFqmjZ8v2NYyU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSm8e7Doxn0YPvj8tXa2a4wmNTWPG2FxpSIR0PrOIpQNeDR7TXfBRe6RDmAmRQ"
         }
       ]
     },
     {
-      "query": "warren sapp",
+      "query": "panthers vs islanders",
       "approx_searches": "1000+",
-      "published_at": "2026-12-01T22:00:00Z",
+      "published_at": "2026-12-01T23:10:00Z",
       "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/warren-sapp-arrested-accused-of-battery-on-law-enforcement-officer",
-        "https://www.wfla.com/news/hillsborough-county/bucs-legend-warren-sapp-charged-with-battering-hcso-deputy/",
-        "https://www.wtsp.com/article/news/crime/warren-sapp-arrested-battery-hillsborough-county-sergeant-bodycam-video/67-70756db9-45a7-4240-86a4-a2502b3bca52"
+        "https://www.nhl.com/islanders/news/game-preview-islanders-vs-panthers-dec-1-2026",
+        "https://sports.yahoo.com/nhl/articles/panthers-vs-islanders-prediction-picks-153639270.html",
+        "https://www.nytimes.com/athletic/7828221/2026/12/01/panthers-vs-islanders-stream-how-to-watch-dec-1/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNyoEtc-85u_FOT-fbzJFy5ZHyX9HCKbFycDYRR6ZEf1rs6-29n0gDts2EN3Y",
-      "image_credit": "NBC Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6fZb6nGTDkmgRDyCH634ss6m4rE4Xh0pxFQb2igCdcincyg0HZq7cyiaBN2o",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/warren-sapp-arrested-accused-of-battery-on-law-enforcement-officer",
-          "title": "Warren Sapp arrested, accused of battery on law enforcement officer",
-          "publisher": "NBC Sports",
+          "url": "https://www.nhl.com/islanders/news/game-preview-islanders-vs-panthers-dec-1-2026",
+          "title": "Game Preview: Islanders vs Panthers",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNyoEtc-85u_FOT-fbzJFy5ZHyX9HCKbFycDYRR6ZEf1rs6-29n0gDts2EN3Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6fZb6nGTDkmgRDyCH634ss6m4rE4Xh0pxFQb2igCdcincyg0HZq7cyiaBN2o"
         },
         {
-          "url": "https://www.wfla.com/news/hillsborough-county/bucs-legend-warren-sapp-charged-with-battering-hcso-deputy/",
-          "title": "Bucs legend Warren Sapp charged with battering HCSO deputy",
-          "publisher": "WFLA",
+          "url": "https://sports.yahoo.com/nhl/articles/panthers-vs-islanders-prediction-picks-153639270.html",
+          "title": "Panthers vs Islanders Prediction, Picks, NHL Odds for Tuesday, December 1",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuVuDOKkHBifB1H-lTNep_9jLpMIfDOYdY-PbRQmeX_uq2O3SyqQFlvrr9pvc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4LVfEJGpveoXBo6Le9WeNXHbFzNmYRQA8tU8Q4zniV8Uyr1iX7xvNpjnhb-c"
         },
         {
-          "url": "https://www.wtsp.com/article/news/crime/warren-sapp-arrested-battery-hillsborough-county-sergeant-bodycam-video/67-70756db9-45a7-4240-86a4-a2502b3bca52",
-          "title": "Former Bucs player Warren Sapp arrested, accused of battering Hillsborough County sergeant",
-          "publisher": "wtsp.com",
+          "url": "https://www.nytimes.com/athletic/7828221/2026/12/01/panthers-vs-islanders-stream-how-to-watch-dec-1/",
+          "title": "How to watch Panthers vs. Islanders: TV channel and streaming options for December 1",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8nXlRf3s8rIVp-Y2aCdXzEitbIb1C-4rlbvPwwVh4SsgiY0nccnoZyiiKTCU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPEKaKHD27-H4bLf11voSE8VLJ7BHqR1oJ0W5_iavOdA6nt-ZPR5GHCPP0P3w"
         }
       ]
     },
     {
-      "query": "jason pinnock",
+      "query": "canucks vs capitals",
       "approx_searches": "500+",
-      "published_at": "2026-12-01T22:00:00Z",
+      "published_at": "2026-12-01T23:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
-        "https://sports.yahoo.com/nfl/articles/giants-sign-qb-jake-haener-215634020.html",
-        "https://www.bigblueview.com/new-york-giants-roster/182218/ny-giants-release-veteran-safety-in-second-tour-with-team"
+        "https://www.nhl.com/news/vancouver-canucks-washington-capitals-game-preview-december-1-2026",
+        "https://sports.yahoo.com/nhl/articles/lineup-notes-lankinen-starts-first-174521314.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/vancouver-canucks-vs-washington-capitals-prediction-odds-2026-12-01/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ60J5J5CSyJQlnC8RBh3FLX7TOLmQiGLtBwSwjADy5eFLDyXNj5tZrVNt1UnU",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
-          "title": "Giants waive safety Jason Pinnock after he was healthy scratch Sunday",
-          "publisher": "ESPN",
+          "url": "https://www.nhl.com/news/vancouver-canucks-washington-capitals-game-preview-december-1-2026",
+          "title": "Canucks at Capitals projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ60J5J5CSyJQlnC8RBh3FLX7TOLmQiGLtBwSwjADy5eFLDyXNj5tZrVNt1UnU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/giants-sign-qb-jake-haener-215634020.html",
-          "title": "Giants sign QB Jake Haener to their active roster",
+          "url": "https://sports.yahoo.com/nhl/articles/lineup-notes-lankinen-starts-first-174521314.html",
+          "title": "Lineup Notes: Lankinen Starts For The First Time In Almost A Month As Canucks Battle The Capitals",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgD5YuqUAsWFBaoe2yd-6z-YQrIVDdH4inWjNxJY3iRU8EzlWWN_KqcRhOuKc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTywJSUz5Pazp3CadwZLR_snxzsntcSawDOZajj3rsk6ik-gH43CXVRrBxI684"
         },
         {
-          "url": "https://www.bigblueview.com/new-york-giants-roster/182218/ny-giants-release-veteran-safety-in-second-tour-with-team",
-          "title": "Jason Pinnock released by Giants after being healthy scratch vs. Colts",
-          "publisher": "Big Blue View",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/vancouver-canucks-vs-washington-capitals-prediction-odds-2026-12-01/",
+          "title": "Vancouver Canucks vs Washington Capitals Prediction, Picks & Odds | 01 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq9DT023qbIFD3rk_EOjg5Zba3pjYc_W705yS6BCo-ks1PCjGWTj7Zah8L9Ts"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-FBPGZ88o6XTp9enIAsrsutM5E4b9zaN__44xn8Omej7KzF0UXS7yES7NwbA"
+        }
+      ]
+    },
+    {
+      "query": "warren buffett",
+      "approx_searches": "200000+",
+      "published_at": "2026-12-01T23:00:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+        "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+        "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPfliQ6q0QNChXqUSKqepAnB5EbdBVWZ21_dpPH5QuQ-zsIMG6kgjFjNf6R_c",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPfliQ6q0QNChXqUSKqepAnB5EbdBVWZ21_dpPH5QuQ-zsIMG6kgjFjNf6R_c"
+        },
+        {
+          "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+          "title": "Warren Buffett, legendary investor and the 'Oracle of Omaha,' dies at 96",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe_kBg9leuJYcm8Vba7KNxxtJeeZCHWsRcGVw9n_Mok4AHt2Fbk5BTTZjtbPM"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
+          "title": "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCFPd3ovuc3A05ibHKi0sekW9a_4h_mzurBytRhDNWkG5e31fbojXfw8BvCpI"
+        }
+      ]
+    },
+    {
+      "query": "grizzlies vs 76ers",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-01T23:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/watch-grizzlies-vs-76ers-live-230000649.html",
+        "https://sports.yahoo.com/nba/articles/grizzlies-vs-sixers-score-updates-210058642.html",
+        "https://www.libertyballers.com/76ers-game-previews/103104/philadelphia-76ers-sixers-welcome-returning-starters-memphis-grizzlies-arrives-philadelphia-nba"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRydgdf6PHzkkDz2XqFjCcnAiobVqk4zIqqSwUf20BSKO8YraDqA_SrgOvOT70",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/watch-grizzlies-vs-76ers-live-230000649.html",
+          "title": "How to watch Grizzlies vs 76ers: Live stream NBA, TV channel",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRydgdf6PHzkkDz2XqFjCcnAiobVqk4zIqqSwUf20BSKO8YraDqA_SrgOvOT70"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/grizzlies-vs-sixers-score-updates-210058642.html",
+          "title": "Grizzlies vs Sixers score updates, Ty Jerome, LeBron James highlights",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAJtc6_PIc0LRU9wrS69dzrxgLi00ATceoJV_0Qus9z2ZYAjcRBoiuMMoNiUQ"
+        },
+        {
+          "url": "https://www.libertyballers.com/76ers-game-previews/103104/philadelphia-76ers-sixers-welcome-returning-starters-memphis-grizzlies-arrives-philadelphia-nba",
+          "title": "Sixers welcome some returning starters as Memphis arrives in Philadelphia",
+          "publisher": "Liberty Ballers",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw0dWTO_Yw8GJx6zPp4UetUrIRgmb1-y4zlmmwXwJcNlCI7zc7b95DIdC7Kn0"
+        }
+      ]
+    },
+    {
+      "query": "berkshire hathaway",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-01T23:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-unwavering-conclusion-4-103800845.html",
+        "https://www.fool.com/investing/2026/12/01/if-stock-market-crash-coming-warren-buffett-says-move-every-investor-should-make-right-now/",
+        "https://seekingalpha.com/article/4971790-4-reasons-the-market-could-be-underestimating-chances-of-a-recovery-in-equities-wont-be-v-shaped"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsMELPOE7T0rIonCm4moev05zYwdSGYmjKyTM-1k_EVH7YBQVw1AV46N5RAqE",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffetts-unwavering-conclusion-4-103800845.html",
+          "title": "Warren Buffett's \"Unwavering Conclusion\" Is 4 Words Long. It's His Answer to Stock Market Scares.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsMELPOE7T0rIonCm4moev05zYwdSGYmjKyTM-1k_EVH7YBQVw1AV46N5RAqE"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/01/if-stock-market-crash-coming-warren-buffett-says-move-every-investor-should-make-right-now/",
+          "title": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the 1 Move Every Investor Should Make Right Now",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhh7QecLFRm_um2Mv1AQuRaIJeUgpFCweGXHAu_GA5dPUciDY4ZLDOlJynZLs"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4971790-4-reasons-the-market-could-be-underestimating-chances-of-a-recovery-in-equities-wont-be-v-shaped",
+          "title": "4 Reasons The Market Could Be Underestimating Chances Of A Recovery In Equities Won't Be V-Shaped",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_Co5Oa_oINuVvaBUePSRYvkCmwAXcTxyRVTyiqFwMgbK7NQXi_od-v_hKoB0"
+        }
+      ]
+    },
+    {
+      "query": "巴菲特",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T23:00:00Z",
+      "related_news_urls": [
+        "https://www.wenxuecity.com/news/2026/12/01/126851760.html",
+        "https://original.ifeng.com/c/8yWH3bqQjqS",
+        "https://www.chinapress.com.my/20261201/%E5%8F%B6%E6%AC%A2%E7%8E%B2%EF%BC%9A%E5%87%B6%E6%98%AF%E7%8E%8B%E9%81%93/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDBORXBeXxmTkPe_sTNNIf6_nyWSdzYVY1s0rn3Wx79gyr_9L58HdmMoem0cU",
+      "image_credit": "文学城",
+      "news": [
+        {
+          "url": "https://www.wenxuecity.com/news/2026/12/01/126851760.html",
+          "title": "96岁巴菲特再捐54.7亿美元 担忧子女年龄太大…",
+          "publisher": "文学城",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDBORXBeXxmTkPe_sTNNIf6_nyWSdzYVY1s0rn3Wx79gyr_9L58HdmMoem0cU"
+        },
+        {
+          "url": "https://original.ifeng.com/c/8yWH3bqQjqS",
+          "title": "伯克希尔宣布巴菲特去世享年96岁 公司称其安详离世",
+          "publisher": "凤凰网",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7gzZS9GEtbOVJDp503cvbgFy-_DMwXajAHNSO5N5Mx9I44nbNDnylnApMgDI"
+        },
+        {
+          "url": "https://www.chinapress.com.my/20261201/%E5%8F%B6%E6%AC%A2%E7%8E%B2%EF%BC%9A%E5%87%B6%E6%98%AF%E7%8E%8B%E9%81%93/",
+          "title": "叶欢玲：凶是王道",
+          "publisher": "China Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEnWXlthcCEZWmNLD4dwL_R6v_TYlJpi4N6ixPHJVOy56qNJytA1rnQd4MEAU"
+        }
+      ]
+    },
+    {
+      "query": "5g",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T23:00:00Z",
+      "related_news_urls": [
+        "https://www.engadget.com/2328391/what-different-5g-icons-mean-iphone/",
+        "https://shattered.io/bridgewater-nj-t-mobile-5g-241-3-mbps-vs-att-160-5-coveragemap-dec-1/",
+        "https://patch.com/california/livermore/livermore-upload-tests-give-t-mobile-edge-sharing-files-working-remotely"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC3XZxf5uQht09-ThZhBhCFmakLAe9lKQbzCMxwl88eUGWzziTglXgfMYRop0",
+      "image_credit": "Engadget",
+      "news": [
+        {
+          "url": "https://www.engadget.com/2328391/what-different-5g-icons-mean-iphone/",
+          "title": "What The Different 5G Icons Mean On Your iPhone",
+          "publisher": "Engadget",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSC3XZxf5uQht09-ThZhBhCFmakLAe9lKQbzCMxwl88eUGWzziTglXgfMYRop0"
+        },
+        {
+          "url": "https://shattered.io/bridgewater-nj-t-mobile-5g-241-3-mbps-vs-att-160-5-coveragemap-dec-1/",
+          "title": "Bridgewater T-Mobile 5G: 241.3 Mbps vs AT&T 160.5",
+          "publisher": "shattered.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgH2ElnXC7HlZMH00kYwHNwIRvc2pL-7q3gI2LTysNEhHu0kTYPSmUO5WpLtc"
+        },
+        {
+          "url": "https://patch.com/california/livermore/livermore-upload-tests-give-t-mobile-edge-sharing-files-working-remotely",
+          "title": "Livermore Upload Tests Give T-Mobile An Edge For Sharing Files And Working Remotely",
+          "publisher": "Patch",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOLxft3KTsVHS-05TnURusUzKpoxSZgvJor-Db38LrX93wKnwQkkNyB0t5ZIY"
         }
       ]
     }
