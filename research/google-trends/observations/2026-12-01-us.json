@@ -3,48 +3,238 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T22:33:24.871281Z",
+  "checked_at": "2026-12-01T23:01:42.581832Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "servicio geológico colombiano",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T22:40:00Z",
+      "related_news_urls": [
+        "https://www.eltiempo.com/colombia/otras-ciudades/fuerte-temblor-hoy-en-colombia-reportan-sismo-de-magnitud-mayor-a-4-durante-la-manana-de-este-martes-1-de-diciembre-epicentro-y-profundidad-3605896",
+        "https://www.pulzo.com/nacion/temblor-hoy-11226-santander-magnitud-23-epicentro-reporte-sgc-PP5369333",
+        "https://redmas.com.co/colombia/temblor-en-colombia-hoy--fuerte-sismo-sacude-a-pereira-armenia-manizales-medellin-y-mas-ciudades-hoy-martes-primero-de-diciembre-20261201-0009.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2zSo0oPYpp3G5EDUsHR5K8C4M7uX6pCV1uvKHkqkbeVdxvIDg-scKRnA6u4s",
+      "image_credit": "El Tiempo",
+      "news": [
+        {
+          "url": "https://www.eltiempo.com/colombia/otras-ciudades/fuerte-temblor-hoy-en-colombia-reportan-sismo-de-magnitud-mayor-a-4-durante-la-manana-de-este-martes-1-de-diciembre-epicentro-y-profundidad-3605896",
+          "title": "Fuerte temblor en Colombia | Reportan sismo de magnitud mayor a 4 en la mañana de este martes 1.º de diciembre en Chocó: se sintió en varias ciudades",
+          "publisher": "El Tiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2zSo0oPYpp3G5EDUsHR5K8C4M7uX6pCV1uvKHkqkbeVdxvIDg-scKRnA6u4s"
+        },
+        {
+          "url": "https://www.pulzo.com/nacion/temblor-hoy-11226-santander-magnitud-23-epicentro-reporte-sgc-PP5369333",
+          "title": "Temblor movió a Colombia hoy 1 de diciembre: se conoce dónde fue el epicentro y qué magnitud tuvo",
+          "publisher": "Pulzo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGo6q1JpT3TR-NKvI3oY4TBvWpy1CoiVbQX8Gb2BqAZ07zDYuZUq6lZo1MQCk"
+        },
+        {
+          "url": "https://redmas.com.co/colombia/temblor-en-colombia-hoy--fuerte-sismo-sacude-a-pereira-armenia-manizales-medellin-y-mas-ciudades-hoy-martes-primero-de-diciembre-20261201-0009.html",
+          "title": "Temblor en Colombia HOY | Fuerte sismo sacude a Pereira, Armenia, Manizales, Medellín y más ciudades hoy martes primero de diciembre",
+          "publisher": "RED+ Noticias",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYroJNBDP33rgcED7aHHHnRKHPpz8quDqhCMm30LBUe0zDhwKyBBkQGYXs9R4"
+        }
+      ]
+    },
+    {
+      "query": "drew lock",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T22:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50657236/seahawks-put-qb-drew-lock-ir-due-lingering-elbow-injury",
+        "https://www.seattletimes.com/sports/seahawks/seahawks-place-qb-drew-lock-on-injured-reserve/",
+        "https://www.nfl.com/news/seahawks-place-backup-qb-drew-lock-elbow-on-injured-reserve"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_as8Eh5qREEf3u5sHYVP0yWhU5mU5GBb2zvnsevpht1s_OJT-vOivrAzktxY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50657236/seahawks-put-qb-drew-lock-ir-due-lingering-elbow-injury",
+          "title": "Seahawks put QB Drew Lock on IR due to lingering elbow injury",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_as8Eh5qREEf3u5sHYVP0yWhU5mU5GBb2zvnsevpht1s_OJT-vOivrAzktxY"
+        },
+        {
+          "url": "https://www.seattletimes.com/sports/seahawks/seahawks-place-qb-drew-lock-on-injured-reserve/",
+          "title": "Seahawks place quarterback on injured reserve",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5pfZx6s0NbhHAx5Lx1VHKXLb9e3mIvBmrS88BTCCCWcA877CXjMa9Si66FEc"
+        },
+        {
+          "url": "https://www.nfl.com/news/seahawks-place-backup-qb-drew-lock-elbow-on-injured-reserve",
+          "title": "Seahawks place backup QB Drew Lock (elbow) on injured reserve",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEQOX6XVgV3QD9dQcIB8AifKmUR4ZnUe7bsVXxQ8Ou_wZSAMCx14IQy3oF-Is"
+        }
+      ]
+    },
+    {
+      "query": "victor robles",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T22:30:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/victor-robles-yankees-contract",
+        "https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html",
+        "https://heavy.com/sports/mlb/new-york-yankees/sign-10-year-mlb-outfielder-lockout/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTqAiuSoMehe1PapcRwchkNCfTxfXxYHvunTPsxvM1q2RfKiOT48koXnGhAso",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/victor-robles-yankees-contract",
+          "title": "Yankees bringing in Robles on Minor League deal (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTqAiuSoMehe1PapcRwchkNCfTxfXxYHvunTPsxvM1q2RfKiOT48koXnGhAso"
+        },
+        {
+          "url": "https://www.mlbtraderumors.com/2026/12/yankees-victor-robles-agree-to-minor-league-deal.html",
+          "title": "Yankees, Victor Robles Agree To Minor League Deal",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMWe0jUES1kZPC6iN_muYlpCSY5pZubw184z0RZI_sgszWSm7mcHkbtGWZDSQ"
+        },
+        {
+          "url": "https://heavy.com/sports/mlb/new-york-yankees/sign-10-year-mlb-outfielder-lockout/",
+          "title": "New York Yankees Quickly Sign 10-Year MLB Outfielder Before Lockout",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1IdjzmqKjVi2YDoatS2HM81z3XfwHPcSvu9voraR6QqixLLW9F0xrDcEOfDA"
+        }
+      ]
+    },
+    {
+      "query": "dwts holiday special",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T22:30:00Z",
+      "related_news_urls": [
+        "https://abc.com/news/d317ad73-8355-4c48-a84b-32f5e879d71e/category/1138628",
+        "https://www.yahoo.com/entertainment/tv/articles/dancing-stars-returns-tonight-holiday-163000704.html",
+        "https://www.democratandchronicle.com/story/news/2026/12/01/dancing-with-the-stars-holiday-special-time-channel-streaming/93033845007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSiRIowFVqXWXCEmgba2ynFN0hDo5xS4It8bWUoWFYO2rDGipwH6r-tkvxvxo",
+      "image_credit": "ABC Network",
+      "news": [
+        {
+          "url": "https://abc.com/news/d317ad73-8355-4c48-a84b-32f5e879d71e/category/1138628",
+          "title": "Watch 'Dancing with the Holidays' Tuesday 8/7c on ABC",
+          "publisher": "ABC Network",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSiRIowFVqXWXCEmgba2ynFN0hDo5xS4It8bWUoWFYO2rDGipwH6r-tkvxvxo"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/dancing-stars-returns-tonight-holiday-163000704.html",
+          "title": "'Dancing With the Stars' Returns Tonight With Holiday Special — See Which Pros and Special Guests Are Performing",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-JiWZNQSxEGCsITYmShRFICnzSInPmMk51ci95vtv34KfQfEq3cvXRLTfSRQ"
+        },
+        {
+          "url": "https://www.democratandchronicle.com/story/news/2026/12/01/dancing-with-the-stars-holiday-special-time-channel-streaming/93033845007/",
+          "title": "When is the 'Dancing with the Stars' holiday special? How to watch tonight",
+          "publisher": "Democrat and Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa-CFc4JGR6F5wGSTdPwQk9rv1sOOKpuc1wgwEwzk14WOjQeLWaPUhWoisiro"
+        }
+      ]
+    },
+    {
+      "query": "patrice bergeron",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T22:30:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/01/sports/bruins-avalanche-preview-bergeron-jersey-retirement/",
+        "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-avalanche-x3327",
+        "https://nesn.com/boston-bruins/news/watch-patrice-bergeron-number-retirement-channel-stream-ceremony/c929d02fb8ecbec998cbf33b"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnu5oxmHpoTXd8bwP0Kv2Czsz6S70wPxUDBkQBdHnv3UF70IIJrTNsmpMrXhI",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/01/sports/bruins-avalanche-preview-bergeron-jersey-retirement/",
+          "title": "Bruins vs. Avalanche preview: Puck drop set for 8 p.m. after Patrice Bergeron’s jersey retirement",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnu5oxmHpoTXd8bwP0Kv2Czsz6S70wPxUDBkQBdHnv3UF70IIJrTNsmpMrXhI"
+        },
+        {
+          "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-vs-avalanche-x3327",
+          "title": "Need to Know: Bruins vs. Avalanche",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-IhJlfVcqrpWB-n2J7_mXLrGDV5CMnWus_LA0K17fNUDN91NAiZtJ-NiZGMo"
+        },
+        {
+          "url": "https://nesn.com/boston-bruins/news/watch-patrice-bergeron-number-retirement-channel-stream-ceremony/c929d02fb8ecbec998cbf33b",
+          "title": "How to Watch Patrice Bergeron Number Retirement: Channel, Live Stream for 2026 Ceremony",
+          "publisher": "NESN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRghOEbv2LrqKsgAzVLntK-mAsKQDwL1eMZBjLeFqP7ZrAaqpLoASq3kTyAl-I"
+        }
+      ]
+    },
     {
       "query": "marcus stokes",
       "approx_searches": "500+",
       "published_at": "2026-12-01T22:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/memphis-qb-marcus-stokes-plans-221145463.html",
-        "https://heavy.com/sports/college-football/memphis-tigers-qb-marcus-stokes-transfer-decision/"
+        "https://www.on3.com/news/memphis-qb-marcus-stokes-plans-enter-ncaa-transfer-portal/",
+        "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/12/01/memphis-football-marcus-stokes-transfer-portal-tigers/93039487007/",
+        "https://dailymemphian.com/article/69091"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRywl-cRPpZY7hy2eStItR4O6TgNqW1hLj2xmEmjRYnEXo6pqkB1Ezabwt3yZk",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc38YvKciCpcxJCh3-qrQBlm6LXhLikG1V_EZxuiZmi5amtJV3I8sPsc6UtSI",
+      "image_credit": "On3",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/memphis-qb-marcus-stokes-plans-221145463.html",
+          "url": "https://www.on3.com/news/memphis-qb-marcus-stokes-plans-enter-ncaa-transfer-portal/",
           "title": "Memphis QB Marcus Stokes plans to enter NCAA transfer portal",
-          "publisher": "Yahoo Sports",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRywl-cRPpZY7hy2eStItR4O6TgNqW1hLj2xmEmjRYnEXo6pqkB1Ezabwt3yZk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc38YvKciCpcxJCh3-qrQBlm6LXhLikG1V_EZxuiZmi5amtJV3I8sPsc6UtSI"
         },
         {
-          "url": "https://heavy.com/sports/college-football/memphis-tigers-qb-marcus-stokes-transfer-decision/",
-          "title": "Memphis Tigers’ QB Makes Final Transfer Decision",
-          "publisher": "Heavy.com",
+          "url": "https://www.commercialappeal.com/story/sports/college/memphis-tigers/2026/12/01/memphis-football-marcus-stokes-transfer-portal-tigers/93039487007/",
+          "title": "Memphis football QB Marcus Stokes plans to enter transfer portal, per report",
+          "publisher": "The Commercial Appeal",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyHKHnLxYfp5UNFSukzG_91DM_sNcXQADmUaE6-OH4WFcbXie4Up490HrZe60"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4ZRZA2L6JMyDfOTzZLf24sgKnQscUixyi_uVy9w6si-a80pvE5jewyUa75-s"
+        },
+        {
+          "url": "https://dailymemphian.com/article/69091",
+          "title": "Memphis’ Marcus Stokes intends to enter the transfer portal",
+          "publisher": "Daily Memphian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLYx006jB7gh-ZTqcIYvOEf4YPeC3Q0MrKMJN7f0Piq1GAdu4_Smjw6R9TAI4"
         }
       ]
     },
     {
       "query": "wow forever patch notes",
-      "approx_searches": "1000+",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T22:10:00Z",
       "related_news_urls": [
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026",
         "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-fixes-one-of-its-most-annoying-endgame-quests-the-literal-day-after-i-do-it/",
-        "https://maxroll.gg/wow-forever/news/wow-forever-november-20-hotfix-cuts-dungeon-reset-limit-in-half",
-        "https://www.vice.com/en/article/world-of-warcraft-forever-latest-class-dungeon-and-quest-hotfixes/"
+        "https://maxroll.gg/wow-forever/news/november-25-hotfix-updates-balance-druid-talents"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbW_cesmWEpDE5qrhqdlW6e_RA1CCvAxNDpaAuKtqaQVrs-11BTZdNY48qN4s",
-      "image_credit": "PC Gamer",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo",
+      "image_credit": "Blizzard News",
       "news": [
+        {
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026",
+          "title": "WoW: Forever Hotfixes - December 1, 2026 — World of Warcraft",
+          "publisher": "Blizzard News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo"
+        },
         {
           "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-fixes-one-of-its-most-annoying-endgame-quests-the-literal-day-after-i-do-it/",
           "title": "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it",
@@ -53,40 +243,61 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbW_cesmWEpDE5qrhqdlW6e_RA1CCvAxNDpaAuKtqaQVrs-11BTZdNY48qN4s"
         },
         {
-          "url": "https://maxroll.gg/wow-forever/news/wow-forever-november-20-hotfix-cuts-dungeon-reset-limit-in-half",
-          "title": "November 20 Hotfix Cuts Dungeon Reset Limit in Half for World of Warcraft: Forever",
+          "url": "https://maxroll.gg/wow-forever/news/november-25-hotfix-updates-balance-druid-talents",
+          "title": "November 25 Hotfix Updates Balance Druid Talents for World of Warcraft: Forever",
           "publisher": "Maxroll",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwVzCd7gfm7ig2_ZLO4RFD_aL2kT986r2OYqGJlg18AueRfLCWam2UchH-kf8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUOQThoVU6wsc2rT6nXm4Pqkrnn3yhQ9GbO8SBL9eDSGCgm-vAa760uiLdz_o"
+        }
+      ]
+    },
+    {
+      "query": "is giannis playing tonight",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T22:10:00Z",
+      "related_news_urls": [
+        "https://sportsbook.fanduel.com/basketball/nba/atlanta-hawks-@-miami-heat-36377755",
+        "https://sports.yahoo.com/nba/articles/miami-heat-atlanta-hawks-injury-210031298.html",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/robert-williams-illness-out-tuesday-vs-t-wolves"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM",
+      "image_credit": "FanDuel Sportsbook",
+      "news": [
+        {
+          "url": "https://sportsbook.fanduel.com/basketball/nba/atlanta-hawks-@-miami-heat-36377755",
+          "title": "Atlanta Hawks @ Miami Heat Odds",
+          "publisher": "FanDuel Sportsbook",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
         },
         {
-          "url": "https://www.vice.com/en/article/world-of-warcraft-forever-latest-class-dungeon-and-quest-hotfixes/",
-          "title": "World of Warcraft Forever – Latest Class, Dungeon, and Quest Hotfixes",
-          "publisher": "VICE",
+          "url": "https://sports.yahoo.com/nba/articles/miami-heat-atlanta-hawks-injury-210031298.html",
+          "title": "Miami Heat-Atlanta Hawks Injury Report: Heat Could Be Without Starter",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7oWB3p3ETE7E_ZSE1UYWBMGNO2SjKV1FHtL9tBwCsX1Du0pVRuaoA6NoX25o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3Ta_8zgF1Bfdb1c8Iq7CX90bfFGGdGEFNCeXxzoCJ0TySMh52uIEzuBUSE8Y"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/robert-williams-illness-out-tuesday-vs-t-wolves",
+          "title": "Robert Williams (illness) out Tuesday vs. T-Wolves",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMpjyHSXL_32UVrqsNSkCgr9EoTOLVdGRBtUeciPfuTJ92CYuFqmjZ8v2NYyU"
         }
       ]
     },
     {
       "query": "warren sapp",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-01T22:00:00Z",
       "related_news_urls": [
-        "https://www.wfla.com/news/hillsborough-county/bucs-legend-warren-sapp-charged-with-battering-hcso-deputy/",
         "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/warren-sapp-arrested-accused-of-battery-on-law-enforcement-officer",
-        "https://www.fox13news.com/news/warren-sapp-arrested-pro-football-hall-famer-accused-pushing-hcso-sergeant"
+        "https://www.wfla.com/news/hillsborough-county/bucs-legend-warren-sapp-charged-with-battering-hcso-deputy/",
+        "https://www.wtsp.com/article/news/crime/warren-sapp-arrested-battery-hillsborough-county-sergeant-bodycam-video/67-70756db9-45a7-4240-86a4-a2502b3bca52"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdqt3c-hV474V9R0eNVhRl0KI7xyyKqaJtZo0nDokYh8rCA7TtlT7HpnYotrM",
-      "image_credit": "WFLA",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNyoEtc-85u_FOT-fbzJFy5ZHyX9HCKbFycDYRR6ZEf1rs6-29n0gDts2EN3Y",
+      "image_credit": "NBC Sports",
       "news": [
-        {
-          "url": "https://www.wfla.com/news/hillsborough-county/bucs-legend-warren-sapp-charged-with-battering-hcso-deputy/",
-          "title": "Bucs legend Warren Sapp charged with battering HCSO deputy",
-          "publisher": "WFLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdqt3c-hV474V9R0eNVhRl0KI7xyyKqaJtZo0nDokYh8rCA7TtlT7HpnYotrM"
-        },
         {
           "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/warren-sapp-arrested-accused-of-battery-on-law-enforcement-officer",
           "title": "Warren Sapp arrested, accused of battery on law enforcement officer",
@@ -95,22 +306,29 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNyoEtc-85u_FOT-fbzJFy5ZHyX9HCKbFycDYRR6ZEf1rs6-29n0gDts2EN3Y"
         },
         {
-          "url": "https://www.fox13news.com/news/warren-sapp-arrested-pro-football-hall-famer-accused-pushing-hcso-sergeant",
-          "title": "Warren Sapp arrested: Pro Football Hall of Famer accused of pushing HCSO sergeant",
-          "publisher": "FOX 13 Tampa Bay",
+          "url": "https://www.wfla.com/news/hillsborough-county/bucs-legend-warren-sapp-charged-with-battering-hcso-deputy/",
+          "title": "Bucs legend Warren Sapp charged with battering HCSO deputy",
+          "publisher": "WFLA",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSnsFZ8Ov7J43kxyilOnRxGjEth6RLsKCzzVBnS17hxC5X9qJx0uDHURO4WdU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuVuDOKkHBifB1H-lTNep_9jLpMIfDOYdY-PbRQmeX_uq2O3SyqQFlvrr9pvc"
+        },
+        {
+          "url": "https://www.wtsp.com/article/news/crime/warren-sapp-arrested-battery-hillsborough-county-sergeant-bodycam-video/67-70756db9-45a7-4240-86a4-a2502b3bca52",
+          "title": "Former Bucs player Warren Sapp arrested, accused of battering Hillsborough County sergeant",
+          "publisher": "wtsp.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8nXlRf3s8rIVp-Y2aCdXzEitbIb1C-4rlbvPwwVh4SsgiY0nccnoZyiiKTCU"
         }
       ]
     },
     {
       "query": "jason pinnock",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T22:00:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
-        "https://www.giants.com/news/giants-waive-jason-pinnock-sign-jake-haener-to-active-roster-lajohntay-wester-roster-moves-practice-squad",
-        "https://www.bleedinggreennation.com/news/192097/should-the-eagles-sign-jason-pinnock"
+        "https://sports.yahoo.com/nfl/articles/giants-sign-qb-jake-haener-215634020.html",
+        "https://www.bigblueview.com/new-york-giants-roster/182218/ny-giants-release-veteran-safety-in-second-tour-with-team"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ60J5J5CSyJQlnC8RBh3FLX7TOLmQiGLtBwSwjADy5eFLDyXNj5tZrVNt1UnU",
       "image_credit": "ESPN",
@@ -123,220 +341,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ60J5J5CSyJQlnC8RBh3FLX7TOLmQiGLtBwSwjADy5eFLDyXNj5tZrVNt1UnU"
         },
         {
-          "url": "https://www.giants.com/news/giants-waive-jason-pinnock-sign-jake-haener-to-active-roster-lajohntay-wester-roster-moves-practice-squad",
-          "title": "Giants waive S Jason Pinnock, sign QB Jake Haener to active roster",
-          "publisher": "Giants.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8-IZVjPNIsrQg63O3z13wlJ6eV68RqO4GXWfj3OwHKngzBEHxvfYyl_ml1hs"
-        },
-        {
-          "url": "https://www.bleedinggreennation.com/news/192097/should-the-eagles-sign-jason-pinnock",
-          "title": "Should the Eagles sign Jason Pinnock?",
-          "publisher": "Bleeding Green Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR85Yzd1RD45eJuHYMIej4YJ7YU3DQD8S_fyFeA_8UhO4NqSeeHo_0mG7uiskQ"
-        }
-      ]
-    },
-    {
-      "query": "boston college basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T21:50:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/betting/news/georgia-boston-college-prediction-odds-time-2026-sec-acc-challenge-college-basketball-picks-best-bets/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/gamethread-boston-college-men-basketball-213000229.html",
-        "https://www.si.com/college/bostoncollege/basketball/game-central-boston-college-georgia-acc-sec-challenge-live-updates"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRamC30KH_m1eA52UKfYZXaXWJ1mtV4qNuzGkNuXqGHS___NI3jCktQ_VsEmcI",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/betting/news/georgia-boston-college-prediction-odds-time-2026-sec-acc-challenge-college-basketball-picks-best-bets/",
-          "title": "Georgia vs. Boston College prediction, odds, time: 2026 SEC/ACC Challenge picks by proven model",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRamC30KH_m1eA52UKfYZXaXWJ1mtV4qNuzGkNuXqGHS___NI3jCktQ_VsEmcI"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/gamethread-boston-college-men-basketball-213000229.html",
-          "title": "Gamethread: Boston College Men’s Basketball at Georgia",
+          "url": "https://sports.yahoo.com/nfl/articles/giants-sign-qb-jake-haener-215634020.html",
+          "title": "Giants sign QB Jake Haener to their active roster",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8rJPGg035kBWwIyB8FKa6AZ1GOGRR58c1cny8UZ5qCxD6_gQmCKS2Qw0IcnY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgD5YuqUAsWFBaoe2yd-6z-YQrIVDdH4inWjNxJY3iRU8EzlWWN_KqcRhOuKc"
         },
         {
-          "url": "https://www.si.com/college/bostoncollege/basketball/game-central-boston-college-georgia-acc-sec-challenge-live-updates",
-          "title": "Game Central for Boston College vs. Georgia in ACC/SEC Challenge: Lineups, How to Watch, Live Updates",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.bigblueview.com/new-york-giants-roster/182218/ny-giants-release-veteran-safety-in-second-tour-with-team",
+          "title": "Jason Pinnock released by Giants after being healthy scratch vs. Colts",
+          "publisher": "Big Blue View",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXPFhhmYvVEuBnAANU4gpANh7BW688ga2ZqvhzW3bKzl1_4Osh2tAtH6WvX4s"
-        }
-      ]
-    },
-    {
-      "query": "jose chameleone",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T21:50:00Z",
-      "related_news_urls": [
-        "https://www.monitor.co.ug/uganda/news/national/ugandan-music-icon-jose-chameleone-dies-at-47-days-before-milestone-concert-5691458",
-        "https://ntv.co.ug/entertainment/celebrating-25-years-of-jose-chameleones-musical-journey",
-        "https://www.newvision.co.ug/category/entertainment/musician-jose-chameleone-dead-at-47-NV_245164_122026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbkk-zQUIq8g4rzl6l778386q-3qbPD3N_COG1ewcpG2jBOkce9dwh-7uZCY0",
-      "image_credit": "Daily Monitor",
-      "news": [
-        {
-          "url": "https://www.monitor.co.ug/uganda/news/national/ugandan-music-icon-jose-chameleone-dies-at-47-days-before-milestone-concert-5691458",
-          "title": "Ugandan music icon Jose Chameleone dies at 47, days before milestone concert",
-          "publisher": "Daily Monitor",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbkk-zQUIq8g4rzl6l778386q-3qbPD3N_COG1ewcpG2jBOkce9dwh-7uZCY0"
-        },
-        {
-          "url": "https://ntv.co.ug/entertainment/celebrating-25-years-of-jose-chameleones-musical-journey",
-          "title": "Celebrating 25 years of Jose Chameleone’s musical journey",
-          "publisher": "NTV Uganda",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbkk-zQUIq8g4rzl6l778386q-3qbPD3N_COG1ewcpG2jBOkce9dwh-7uZCY0"
-        },
-        {
-          "url": "https://www.newvision.co.ug/category/entertainment/musician-jose-chameleone-dead-at-47-NV_245164_122026",
-          "title": "Ent. & Lifestyle: Musician Jose Chameleone dead at 47",
-          "publisher": "New Vision online",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpb-m-6qGlXZ2qaV4kuFMj1ZtZt1DAqWAbDl462lYpLCY_cqvdfG8R6CayDFU"
-        }
-      ]
-    },
-    {
-      "query": "2011 nba finals",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T21:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7828275/2026/12/01/lebron-james-podcast-dirk-nowitzki-2011-nba-finals/",
-        "https://bleacherreport.com/articles/25539972-lebron-drops-surprising-quote-loss-dirk-mavs-2011-nba-finals-heat-new-video",
-        "https://www.si.com/nba/heat/onsi/lebron-james-reveals-what-went-wrong-with-miami-heat-in-2011-nba-finals-01m8sqc1nk4a"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEIw4L2pMUvHBVjFCLvl-jlUvU6jmfVccAidK20LmV2isvgpXaHLkZ554Unjw",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7828275/2026/12/01/lebron-james-podcast-dirk-nowitzki-2011-nba-finals/",
-          "title": "LeBron James admits he ‘wasn’t ready’ for 2011 NBA Finals: ‘I was happy to be there’ - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEIw4L2pMUvHBVjFCLvl-jlUvU6jmfVccAidK20LmV2isvgpXaHLkZ554Unjw"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25539972-lebron-drops-surprising-quote-loss-dirk-mavs-2011-nba-finals-heat-new-video",
-          "title": "LeBron Drops Surprising Quote on Loss to Dirk, Mavs in 2011 NBA Finals with Heat in New Video",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNMEgHCOrmPoz-XFQHXenvMELWvsx5jItTnHeGWem2WtMt0NrvJXo7vzBR91A"
-        },
-        {
-          "url": "https://www.si.com/nba/heat/onsi/lebron-james-reveals-what-went-wrong-with-miami-heat-in-2011-nba-finals-01m8sqc1nk4a",
-          "title": "LeBron James and Dirk Nowitzki discuss the 2011 Finals",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4bIFrt5xri44SySYHrypjMuMNAfyw8nf7oOsks-wEz_6CsB54MHuPHnLcBzs"
-        }
-      ]
-    },
-    {
-      "query": "bobby wagner",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T21:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-agent-lb-bobby-wagner-visiting-lions",
-        "https://bleacherreport.com/articles/25540181-bobby-wagners-potential-nfl-landing-spot-revealed-after-visit-amid-2026-playoff-race",
-        "https://sports.yahoo.com/nfl/articles/bobby-wagner-reportedly-visits-lions-220443838.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtAIGLo6j55qZpsGjL5FBTlfw2wwa0E5VvGrTWE72l73akfijQODr0AVO-Mcc",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-agent-lb-bobby-wagner-visiting-lions",
-          "title": "Free agent LB Bobby Wagner visiting Lions",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtAIGLo6j55qZpsGjL5FBTlfw2wwa0E5VvGrTWE72l73akfijQODr0AVO-Mcc"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25540181-bobby-wagners-potential-nfl-landing-spot-revealed-after-visit-amid-2026-playoff-race",
-          "title": "Bobby Wagner's Potential NFL Landing Spot Revealed After Visit Amid 2026 Playoff Race",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVR5YW6jRB68N7jAHQNsKVUQ9kTsBvs25uwIWLqjZR0YedeYnPm5tVOrosPeI"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/bobby-wagner-reportedly-visits-lions-220443838.html",
-          "title": "Bobby Wagner reportedly visits Lions, who are devastated with LB injuries",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXGssdfHbyLuGDaqUoo7y7dBfsIKiNKCsdp6D3HIVYjVMmtIETOLScr2NlpzM"
-        }
-      ]
-    },
-    {
-      "query": "prisoner of war",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T21:40:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/us-world-war-two-prisoner-of-war-identified-japan-dpaa-dwight-holmes/",
-        "https://www.thedesertreview.com/news/california-airman-accounted-for-from-world-war-ii/article_cbe0ec53-2507-42ff-bb18-694cb7c31a4f.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7h03WjIyjaqIhKca4r-EKF6eXUaYQcJu0olYf5TX4weYgWAT2jCX2c3IQ9KQ",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/us-world-war-two-prisoner-of-war-identified-japan-dpaa-dwight-holmes/",
-          "title": "U.S. identifies remains of World War II POW who died on Japanese ship sunk by American forces",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7h03WjIyjaqIhKca4r-EKF6eXUaYQcJu0olYf5TX4weYgWAT2jCX2c3IQ9KQ"
-        },
-        {
-          "url": "https://www.thedesertreview.com/news/california-airman-accounted-for-from-world-war-ii/article_cbe0ec53-2507-42ff-bb18-694cb7c31a4f.html",
-          "title": "California Airman accounted for from World War II",
-          "publisher": "The Desert Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXDXf_h89ilZjrTkSYehCIJM8-oFok-iH1po0sEG8Kq2zb6WduZ5TIP6XVGwg"
-        }
-      ]
-    },
-    {
-      "query": "jonathan roumie",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T21:40:00Z",
-      "related_news_urls": [
-        "https://www.deseret.com/entertainment/2026/11/29/the-chosen-cast-reflects-on-the-challenge-of-portraying-the-crucifixion/",
-        "https://www.yahoo.com/entertainment/tv/articles/chosen-actor-filming-jesus-crucifixion-155025235.html",
-        "https://www.foxnews.com/video/6409016007112"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd_Ow3MObR3593RJihTDfEEYzRCqJ16DR-YWaxf6LWfV_wqO1yQD40B7MfOy8",
-      "image_credit": "Deseret News",
-      "news": [
-        {
-          "url": "https://www.deseret.com/entertainment/2026/11/29/the-chosen-cast-reflects-on-the-challenge-of-portraying-the-crucifixion/",
-          "title": "The weight of portraying Jesus’ final hours in ‘The Chosen’",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd_Ow3MObR3593RJihTDfEEYzRCqJ16DR-YWaxf6LWfV_wqO1yQD40B7MfOy8"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/chosen-actor-filming-jesus-crucifixion-155025235.html",
-          "title": "‘The Chosen’ actor: Filming Jesus’ crucifixion was like ‘being at a funeral’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHAQw436etZDtyINoCn7-SDoagHt4bUR38IvWkypio2g272p_ThY6stfvwBfQ"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409016007112",
-          "title": "'The Chosen' star Jonathan Roumie opens up about filming the Crucifixion",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTugUi91pKBpPPzvvMADsXYbLIx6w1hEEY5yJBwFnZ91Gylyo9JrwU-VFB_i28"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq9DT023qbIFD3rk_EOjg5Zba3pjYc_W705yS6BCo-ks1PCjGWTj7Zah8L9Ts"
         }
       ]
     }
