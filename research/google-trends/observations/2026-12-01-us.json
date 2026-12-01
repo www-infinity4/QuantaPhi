@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T06:02:03.100753Z",
+  "checked_at": "2026-12-01T06:51:01.627694Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "canoga park accident",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T06:30:00Z",
+      "related_news_urls": [
+        "https://abc7.com/post/multiple-killed-3-vehicle-crash-canoga-park-lafd-says/20104347/",
+        "https://www.latimes.com/california/story/2026-11-30/multiple-fatalities-in-three-car-crash-in-canoga-park",
+        "https://www.foxla.com/news/canoga-park-car-crash-multiple-dead"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGpARHXH0AO_0R7OBUX04etCZRyojyYkhwd3RIOvfTFKVzh619jv_LYYK_Su4",
+      "image_credit": "ABC7 Los Angeles",
+      "news": [
+        {
+          "url": "https://abc7.com/post/multiple-killed-3-vehicle-crash-canoga-park-lafd-says/20104347/",
+          "title": "3 people killed, 1 hospitalized after multi-vehicle crash in Canoga Park, officials say",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGpARHXH0AO_0R7OBUX04etCZRyojyYkhwd3RIOvfTFKVzh619jv_LYYK_Su4"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-11-30/multiple-fatalities-in-three-car-crash-in-canoga-park",
+          "title": "Multiple fatalities in brutal three-car crash in Canoga Park",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHqc0f9nLOyVmBF8iL2E8J6EcUafMc7u0ehaJwkNFIxj2vTUZAm30htcgcM-k"
+        },
+        {
+          "url": "https://www.foxla.com/news/canoga-park-car-crash-multiple-dead",
+          "title": "Three dead following multi-vehicle crash in Canoga Park",
+          "publisher": "FOX 11 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYnPPPB3NmSXlCEAXCjIyqrFb_xhD3PIxiHfq_hkq9_WpbJkPClkpyNPUdQls"
+        }
+      ]
+    },
+    {
+      "query": "kate flannery",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T06:30:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/11/29/celebrity-news/the-office-star-kate-flannery-reveals-secret-fling-with-iconic-60s-musician/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/office-meredith-admitted-she-hooked-000100579.html",
+        "https://speaks.co.in/entertainment/kate-flannery-secret-romance-monkees-memoir/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9dQkJVd2LbIbyatV3xTuN1NR3FTqPJ_2El3DiXUVO-NTP2EsYyBvYFC2wlMc",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/11/29/celebrity-news/the-office-star-kate-flannery-reveals-secret-fling-with-iconic-60s-musician/",
+          "title": "‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9dQkJVd2LbIbyatV3xTuN1NR3FTqPJ_2El3DiXUVO-NTP2EsYyBvYFC2wlMc"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/office-meredith-admitted-she-hooked-000100579.html",
+          "title": "The Office’s Meredith Admitted She Hooked Up With One Of The Monkees, And Fans Have The Same Comment",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_DE2T9p7q4xqB352aNKOeK9SLZaOMe6Q2ocgQoO8pbB6gGJUARG39djM8gJY"
+        },
+        {
+          "url": "https://speaks.co.in/entertainment/kate-flannery-secret-romance-monkees-memoir/",
+          "title": "Kate Flannery Reveals Secret Romance With 1960s Music Star in New Memoir: ‘He Made Me Giddy’",
+          "publisher": "Speaks Media",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaFq1wi1mH3X1pk7Z4Vp_0I_Ly6MLdUZuOUPPPNO8Oy87yF6JohbouZ80Ewjk"
+        }
+      ]
+    },
+    {
+      "query": "la times",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T06:10:00Z",
+      "related_news_urls": [
+        "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-29-2026/pdf_349f1a10-e8e6-4e01-b00a-d6bdcf761e3a.html",
+        "https://www.yakimaherald.com/crosswords/la-times-crossword-nov-21-2026/pdf_2cba5357-4042-4d34-b95c-532d4b48fd46.html",
+        "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-22-2026/pdf_9bf74bb2-96ec-4e82-8520-279181833a6d.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-eMVWvwny5W0eUF8DZjTIWGGTX3lMRrxXfWookpaikROtM5UHxEyKwRxVwhY",
+      "image_credit": "Yakima Herald-Republic",
+      "news": [
+        {
+          "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-29-2026/pdf_349f1a10-e8e6-4e01-b00a-d6bdcf761e3a.html",
+          "title": "LA Times Crossword answers: Nov. 29, 2026",
+          "publisher": "Yakima Herald-Republic",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-eMVWvwny5W0eUF8DZjTIWGGTX3lMRrxXfWookpaikROtM5UHxEyKwRxVwhY"
+        },
+        {
+          "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-nov-21-2026/pdf_2cba5357-4042-4d34-b95c-532d4b48fd46.html",
+          "title": "LA Times Crossword: Nov. 21, 2026",
+          "publisher": "Yakima Herald-Republic",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIrfjmOGeBlpCvGIbbDug5PPTpXi_R5xx3Jk7XJSIzUWRBHE2a31wbbabkTqA"
+        },
+        {
+          "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-22-2026/pdf_9bf74bb2-96ec-4e82-8520-279181833a6d.html",
+          "title": "LA Times Crossword answers: Nov. 22, 2026",
+          "publisher": "Yakima Herald-Republic",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT38CzwtC2YXveBJd1LbgdKZAyEw-NNWP_jvx4N8l3qUohgTtYNpv_26a0N964"
+        }
+      ]
+    },
+    {
+      "query": "attack on titan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T06:10:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/attack-on-titan-3-demo-december-2026/",
+        "https://foro3d.com/en/2026/noviembre/aot-3-llega-el-10-de-diciembre-con-requisitos-de-pc-y-nuevo-video-de-g.html",
+        "https://nintendoeverything.com/attack-on-titan-3-getting-a-demo-on-nintendo-switch-2/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSusXqCN6KInSxuru9mQLh2QotJmlQfpDto4VdkyrB2qrPvZ_BdesAhMU2_JTY",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/attack-on-titan-3-demo-december-2026/",
+          "title": "Attack On Titan Is Officially Back This December",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSusXqCN6KInSxuru9mQLh2QotJmlQfpDto4VdkyrB2qrPvZ_BdesAhMU2_JTY"
+        },
+        {
+          "url": "https://foro3d.com/en/2026/noviembre/aot-3-llega-el-10-de-diciembre-con-requisitos-de-pc-y-nuevo-video-de-g.html",
+          "title": "A.O.T. 3 arrives on December 10 with PC requirements and new gameplay video",
+          "publisher": "Foro3D",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzZpL6HDBoPTwD8JSQwGcbroFooy0TZqW1CTswWrA8dL8WwkrN_NCBSHHvgCk"
+        },
+        {
+          "url": "https://nintendoeverything.com/attack-on-titan-3-getting-a-demo-on-nintendo-switch-2/",
+          "title": "Attack on Titan 3 getting a demo on Nintendo Switch 2",
+          "publisher": "Nintendo Everything",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoke5NcMmhFrQQep58kosGklhdFuglJwETsrdyxJyeEBJhpslDoSWeeuIkJt8"
+        }
+      ]
+    },
+    {
+      "query": "phony hulu",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T05:50:00Z",
+      "related_news_urls": [
+        "https://www.burlingtonfreepress.com/story/life/arts/2026/11/30/hulu-series-phony-by-vermont-native-evokes-images-of-his-home-state/92984251007/",
+        "https://www.imdb.com/news/ni66125966/?ref_=int_nwr_1",
+        "https://www.cbr.com/phony-mystery-series-hulu-success-november-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRqmbXvrGDITG67AlsuTn4LFlU6rqom_nabvC-JOIRgvTGhwOtbIiB3KSE6lQ",
+      "image_credit": "Burlington Free Press",
+      "news": [
+        {
+          "url": "https://www.burlingtonfreepress.com/story/life/arts/2026/11/30/hulu-series-phony-by-vermont-native-evokes-images-of-his-home-state/92984251007/",
+          "title": "Vermont native's Hulu show 'Phony' taps into vibe of his home state",
+          "publisher": "Burlington Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRqmbXvrGDITG67AlsuTn4LFlU6rqom_nabvC-JOIRgvTGhwOtbIiB3KSE6lQ"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66125966/?ref_=int_nwr_1",
+          "title": "‘Phony’ Episode 7 Recap & Ending Explained: Is Sonny Stuck in a Different Reality?",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT44dv3a8q082aKJHKRDQOWG7huqpWQjXHZD6UxJxIloAgFdWUW20iriyAk9ZE"
+        },
+        {
+          "url": "https://www.cbr.com/phony-mystery-series-hulu-success-november-2026/",
+          "title": "Hulu's New 8-Part Mystery Series With 94% RT Is 1 of the Most-Watched Shows",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk3cXKoU11_PzSupZcxrjFu3rWwVI4WVmrEhaTlpv2aUtRQJDbmX5fUyPpBNY"
+        }
+      ]
+    },
+    {
+      "query": "floyd mayweather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T05:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
+        "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
+        "https://www.badlefthook.com/boxing-news/120636/floyd-mayweather-accused-of-ordering-attack-faces-racketeering-lawsuit-boxing-news-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
+          "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI"
+        },
+        {
+          "url": "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
+          "title": "Floyd Mayweather Jr. accused of ordering brutal attack on ex-adviser in federal racketeering lawsuit",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVHVM393oQiG3bCAHBuJ8ILiQ6M1hW9U4p8Ej_CjwoZGigj4OWV_VZfgYuI3k"
+        },
+        {
+          "url": "https://www.badlefthook.com/boxing-news/120636/floyd-mayweather-accused-of-ordering-attack-faces-racketeering-lawsuit-boxing-news-2026",
+          "title": "Floyd Mayweather accused of ordering attack, faces racketeering lawsuit",
+          "publisher": "Bad Left Hook",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrRYEr8xA-SiDKFEF7hrSyL9DUa5fm-rFK5JO_Ewl3wAO6HOt5-6YQBP40ll4"
+        }
+      ]
+    },
     {
       "query": "salli newman",
       "approx_searches": "200+",
@@ -48,7 +258,7 @@
       "related_news_urls": [
         "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
         "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-        "https://rollcall.com/2026/11/30/supreme-court-ar-15-case-congress"
+        "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo6xypJ1DUs_OqrmnebPgWn_Ir4hAA-Z73C1vcg4pUMeD1q79U3B2Ix4xPn54",
       "image_credit": "Axios",
@@ -68,22 +278,22 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTudQFvW3D-Rm8ERxoQ-U-9BJWn3PvhRVn0uwK0hOJItPbZdLqVQ7hg0Zl9vuo"
         },
         {
-          "url": "https://rollcall.com/2026/11/30/supreme-court-ar-15-case-congress",
-          "title": "What the Supreme Court’s big AR-15 case could mean for Congress",
-          "publisher": "Roll Call",
+          "url": "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059",
+          "title": "Should AR-15s be banned? Debate rages in a big week for the Supreme Court.",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1djXCqAIxFKuj1PTUEMKCmuTVreF2o3RTn10jDAbmUAN1jP9RsI-LVajxdrU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkhViUr18SmOqT8hhEkbbo13UZZQV6qF5HODxVCCDLnvk34SfpboNg3EeZHV4"
         }
       ]
     },
     {
       "query": "disneyland",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-01T05:30:00Z",
       "related_news_urls": [
         "https://abc7.com/post/enter-chance-win-4-pack-disneyland-resort-1-day-park-tickets/20059694/",
-        "https://www.movin925.com/rewards/242192",
-        "https://www.audacy.com/kmle1079/contests/disneyland-text-contest-113026"
+        "https://www.audacy.com/kfrog/contests/the-holidays-begin-here-2678422251",
+        "https://www.movin925.com/rewards/242192"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlVAP_Rk48tJKWQPz-i4LUvHF2X50inAFSG8j7et8xnRjaTSKCQxRB25z3dWY",
       "image_credit": "ABC7 Los Angeles",
@@ -96,28 +306,28 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlVAP_Rk48tJKWQPz-i4LUvHF2X50inAFSG8j7et8xnRjaTSKCQxRB25z3dWY"
         },
         {
+          "url": "https://www.audacy.com/kfrog/contests/the-holidays-begin-here-2678422251",
+          "title": "The Holidays Begin Here",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNRxzcy1FRji0pTX9Zn1ImbXCyt1YZLH4PxdSELih2sPL_mcbg9M78Cck3ZMc"
+        },
+        {
           "url": "https://www.movin925.com/rewards/242192",
           "title": "Reward Details",
           "publisher": "MOViN 92.5",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvbHwAydt8ukCDAGkw6zv2ZaOO3JCdL9d2DXpD9__lDHwotawseyZU75gUAzM"
-        },
-        {
-          "url": "https://www.audacy.com/kmle1079/contests/disneyland-text-contest-113026",
-          "title": "Disneyland Text Contest 11.30.26 | KMLE Country 1079",
-          "publisher": "Audacy",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLQ-CzOeVbKoyG3b6TGHjYA3tO4BhhWs58bHwSc2X5E2OfXYDFUOjS9VJaCNs"
         }
       ]
     },
     {
       "query": "dc studios executive leadership change",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-01T05:30:00Z",
       "related_news_urls": [
         "https://www.imdb.com/news/ni66133933/?ref_=int_nwr_1",
-        "https://www.yahoo.com/entertainment/movies/articles/dc-fans-expecting-huge-batman-184436386.html",
+        "https://www.yahoo.com/entertainment/movies/articles/dc-fans-expecting-huge-batman-184539647.html",
         "https://www.ign.com/articles/james-gunn-and-peter-safrans-last-day-as-the-bosses-of-dc-studios-is-today-so-how-well-did-they-do-in-the-job"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT7Gg_qcz82r2a3f-csmFFj6oEYDDBtDdEZ-H8KCx8UBqY-OEPLWcuLNiZtgw",
@@ -131,7 +341,7 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT7Gg_qcz82r2a3f-csmFFj6oEYDDBtDdEZ-H8KCx8UBqY-OEPLWcuLNiZtgw"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/dc-fans-expecting-huge-batman-184436386.html",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/dc-fans-expecting-huge-batman-184539647.html",
           "title": "DC Fans Are Expecting Huge Batman & Wonder Woman Movie Updates Tomorrow, Here’s Why",
           "publisher": "Yahoo",
           "description": "",
@@ -143,216 +353,6 @@
           "publisher": "IGN",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREYk6EN_bTmNf0u7GgFyrje3YKVxIwxgcy_nSgjAxg0h1Cc76Znm08-tYe7Zs"
-        }
-      ]
-    },
-    {
-      "query": "dylan cardwell",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T05:20:00Z",
-      "related_news_urls": [
-        "https://aroyalpain.com/3-teams-that-would-benefit-from-adding-kings-dylan-cardwell",
-        "https://aroyalpain.com/kings-giving-up-on-dylan-cardwell-would-devastate-fans",
-        "https://www.dnronline.com/obituaries/linda-vance-breeden/article_fb07ea0d-9051-5e97-a56a-f61dcd692c28.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkUNlbFUyRSCvtV7eV-YWLiMTppeGjYlazj2h9J4EmB778gCctNgYvkaYExfA",
-      "image_credit": "A Royal Pain",
-      "news": [
-        {
-          "url": "https://aroyalpain.com/3-teams-that-would-benefit-from-adding-kings-dylan-cardwell",
-          "title": "3 teams that would benefit from adding the Kings' Dylan Cardwell",
-          "publisher": "A Royal Pain",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkUNlbFUyRSCvtV7eV-YWLiMTppeGjYlazj2h9J4EmB778gCctNgYvkaYExfA"
-        },
-        {
-          "url": "https://aroyalpain.com/kings-giving-up-on-dylan-cardwell-would-devastate-fans",
-          "title": "The Kings giving up on Dylan Cardwell would devastate the fans",
-          "publisher": "A Royal Pain",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj5M689hh0eWcwG8oL7sxAIHTUgen4ihVE6rwKOdEx4wX_26JYusO1tMpl0Mw"
-        },
-        {
-          "url": "https://www.dnronline.com/obituaries/linda-vance-breeden/article_fb07ea0d-9051-5e97-a56a-f61dcd692c28.html",
-          "title": "Linda Vance Breeden",
-          "publisher": "Daily News-Record",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUhH5Z81Y4n5a7c1l8Pe0zu52BO2JupJ0voYaseLz77lnB6_jx_XHaLvO0tA"
-        }
-      ]
-    },
-    {
-      "query": "cyber attack canada",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T05:10:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
-        "https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113",
-        "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRRXMXWGdomxj-B2yGOdaMHbiwIJFwhJUDrWj9jTL_uvN1n67--iifGtArOQg",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
-          "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRRXMXWGdomxj-B2yGOdaMHbiwIJFwhJUDrWj9jTL_uvN1n67--iifGtArOQg"
-        },
-        {
-          "url": "https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113",
-          "title": "Canadian government says its networks were hit by malicious actor using AI tools",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2TXDtyCPacb3m6o4tgd-_XM6HNyGWix7Gv5G67p_l0AAzbH5QKNhI2sCBCUk"
-        },
-        {
-          "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37",
-          "title": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAUDW_aLcPxLXbT2xbp98JcvOAoWL4UWR2ms80OEKQKi2s8vdHtTKrJnKF3X8"
-        }
-      ]
-    },
-    {
-      "query": "nme",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-01T05:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cjn50165p149o",
-        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/u2-bruce-springsteen-pay-tribute-010301164.html",
-        "https://www.rte.ie/entertainment/2026/1130/1601204-paul-mcguinnes/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwVB_dYzZuip1MLxKxHk6EcylVy8bLlsZc3SbSl9S1blcS7FSSCJ6JWxQwvIE",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cjn50165p149o",
-          "title": "Death of former manager Paul McGuinness an 'incalculable loss' - U2",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwVB_dYzZuip1MLxKxHk6EcylVy8bLlsZc3SbSl9S1blcS7FSSCJ6JWxQwvIE"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/u2-bruce-springsteen-pay-tribute-010301164.html",
-          "title": "U2 and Bruce Springsteen pay tribute to former U2 manager Paul McGuinness",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTW2WB3nxfhuy8seC5XaoELRp5DIsuJQN7y_1C0OxeBvTiM5T9JcQtkYwZiYNk"
-        },
-        {
-          "url": "https://www.rte.ie/entertainment/2026/1130/1601204-paul-mcguinnes/",
-          "title": "'Incalculable loss' - Ex-U2 manager Paul McGuinness dies",
-          "publisher": "RTE.ie",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfA_oNIdY3wXNnaepFP2enOjAY52j42Y14aHVdoa8WtmnVJSCN0JQBrTzd4tk"
-        }
-      ]
-    },
-    {
-      "query": "chi",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T05:00:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/vietnam-history-censorship-ho-chi-minh-ceb2c356a15ca43b27dab4c26ab6a638",
-        "https://www.bozemandailychronicle.com/wire/international/vietnam-jails-author-and-publishers-of-a-book-about-ho-chi-minh/article_fa0db767-9acf-5b58-82fb-fa3b9c38a1b6.html",
-        "https://www.yahoo.com/news/world/articles/vietnam-jails-author-publishers-book-102924859.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTebgpPNZ6QhY0VbT8MImMqCjaSTNIxH_qrwrRjUmQTbV7HCKe-4SwwmSnLC_g",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/vietnam-history-censorship-ho-chi-minh-ceb2c356a15ca43b27dab4c26ab6a638",
-          "title": "Vietnam jails author and publishers of a book about Ho Chi Minh",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTebgpPNZ6QhY0VbT8MImMqCjaSTNIxH_qrwrRjUmQTbV7HCKe-4SwwmSnLC_g"
-        },
-        {
-          "url": "https://www.bozemandailychronicle.com/wire/international/vietnam-jails-author-and-publishers-of-a-book-about-ho-chi-minh/article_fa0db767-9acf-5b58-82fb-fa3b9c38a1b6.html",
-          "title": "Vietnam jails author and publishers of a book about Ho Chi Minh",
-          "publisher": "Bozeman Daily Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQCQETs8UDa96ndMRPUepwPif1WnihL16ub-grgsWlrrPiZMWu-xG_6hNoGSg"
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/vietnam-jails-author-publishers-book-102924859.html",
-          "title": "Vietnam jails author, publishers of book about Ho Chi Minh",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTrEGscyo42apmtlzCkPt7T5cseD9Z9uzS29Qf314ChFZ5deVFlbm5flrajSg"
-        }
-      ]
-    },
-    {
-      "query": "gabe vincent",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T05:00:00Z",
-      "related_news_urls": [
-        "https://aroyalpain.com/adding-gabe-vincent-survival-move-kings-not-bad-thing",
-        "https://www.bballrumors.com/2026/11/free-agent-gabe-vincent-signs-deal-to.html",
-        "https://sports.yahoo.com/articles/kings-unexpected-move-help-darius-231028992.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRObXtkmqlTj5TNguioxIHNBqLEvQscQJ6MaQ4hx5A1dPa6Xc5qFQL6Hxyht4",
-      "image_credit": "A Royal Pain",
-      "news": [
-        {
-          "url": "https://aroyalpain.com/adding-gabe-vincent-survival-move-kings-not-bad-thing",
-          "title": "Adding Gabe Vincent is a survival move for the Kings (and that's not a bad thing)",
-          "publisher": "A Royal Pain",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRObXtkmqlTj5TNguioxIHNBqLEvQscQJ6MaQ4hx5A1dPa6Xc5qFQL6Hxyht4"
-        },
-        {
-          "url": "https://www.bballrumors.com/2026/11/free-agent-gabe-vincent-signs-deal-to.html",
-          "title": "Free Agent Gabe Vincent Signs Deal To Return to NBA",
-          "publisher": "NBA Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1UYuW8s4kPCP5qfVHiMMaI8outTrFoVjUuMqHm-2vKJ89x0-oufaVKvwRW2s"
-        },
-        {
-          "url": "https://sports.yahoo.com/articles/kings-unexpected-move-help-darius-231028992.html",
-          "title": "Kings Make Unexpected Move to Help Darius Acuff Jr.",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTayxvrAak3rwo-t7Y2dbT4nhR23it2Q3UuFPuszT6hoausaekRVYBedtn54dQ"
-        }
-      ]
-    },
-    {
-      "query": "timothee chalamet",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T04:50:00Z",
-      "related_news_urls": [
-        "https://people.com/timothee-chalamet-jacob-elordi-spent-thanksgiving-with-kardashian-jenner-family-exclusive-source-12290193",
-        "https://www.tmz.com/2026/11/30/timothee-chalamet-and-jacob-elordi-celebrated-thanksgiving-with-kardashians-family/",
-        "https://cwibc.co.id/en/chalamet-elordi-kardashian-thanksgiving"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzhTScsMjAhCR6agwy-ylol_CwqzYVNTerjLTUZo_fk93GCPRb86k93VVSWbM",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/timothee-chalamet-jacob-elordi-spent-thanksgiving-with-kardashian-jenner-family-exclusive-source-12290193",
-          "title": "Timothée Chalamet, Jacob Elordi Spent Thanksgiving with the Kardashians (Exclusive Source)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzhTScsMjAhCR6agwy-ylol_CwqzYVNTerjLTUZo_fk93GCPRb86k93VVSWbM"
-        },
-        {
-          "url": "https://www.tmz.com/2026/11/30/timothee-chalamet-and-jacob-elordi-celebrated-thanksgiving-with-kardashians-family/",
-          "title": "Timothée Chalamet and Jacob Elordi Spent Thanksgiving with The Kardashians",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbDu3_fXuLGp4eoE2i_G3oz9LgMEN_nHqpReO88eVWScS6zivAEyeMm44aqN0"
-        },
-        {
-          "url": "https://cwibc.co.id/en/chalamet-elordi-kardashian-thanksgiving",
-          "title": "Chalamet and Elordi Join Kardashian Jenner Thanksgiving",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaPGRDUgMVwA4GdJjrcTvuPJ6z2Kx5pRxoyIrKcWyxoGTWjAP6Cv0PB1fq7MU"
         }
       ]
     }
