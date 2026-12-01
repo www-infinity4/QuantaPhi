@@ -3,27 +3,132 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T08:02:15.342549Z",
+  "checked_at": "2026-12-01T08:40:02.399619Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "christina ricci",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T08:20:00Z",
+      "related_news_urls": [
+        "https://www.tmz.com/2026/11/30/christina-ricci-files-another-restraining-order-against-ex-husband/",
+        "https://people.com/christina-ricci-files-request-for-restraining-order-against-ex-james-heerdegen-nearly-4-years-after-finalizing-divorce-report-12288658",
+        "https://pagesix.com/2026/11/30/parents/christina-ricci-files-for-temporary-restraining-order-against-ex-husband-james-heerdegen/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUbUWviPlSlkClQx4XhSawhdhxh2uLuQmM9Wwx31DS1bEDFhQMNOKd7Qu4tO4",
+      "image_credit": "TMZ",
+      "news": [
+        {
+          "url": "https://www.tmz.com/2026/11/30/christina-ricci-files-another-restraining-order-against-ex-husband/",
+          "title": "Christina Ricci Files for Temporary Restraining Order Against Ex-Husband",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUbUWviPlSlkClQx4XhSawhdhxh2uLuQmM9Wwx31DS1bEDFhQMNOKd7Qu4tO4"
+        },
+        {
+          "url": "https://people.com/christina-ricci-files-request-for-restraining-order-against-ex-james-heerdegen-nearly-4-years-after-finalizing-divorce-report-12288658",
+          "title": "Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGc5Ncfmzny9IcnhZr3Djaw_PawuYov0mvAwvaUMTKkTRAlAt3vXvkechQV18"
+        },
+        {
+          "url": "https://pagesix.com/2026/11/30/parents/christina-ricci-files-for-temporary-restraining-order-against-ex-husband-james-heerdegen/",
+          "title": "Christina Ricci files for restraining order against ex-husband, claims their son is ‘scared’ of his father",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReja_LooztmbzMklouxF_UYFyqDRNERRfZdw7f6w7J0Ac6tbQMCAULfNqjEQc"
+        }
+      ]
+    },
+    {
+      "query": "delimitation bill",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T08:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/world/articles/indias-modi-pushes-parliament-expansion-104841161.html",
+        "https://www.union-bulletin.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_5cdda9d7-f13d-5b2d-b193-5de45208b3a9.html",
+        "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQeXlMHM1EMgkzOOGpUIxYn5Cn4_eG2uHFW95D8tYs2Mino0-7XFIdWh74KFU",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/world/articles/indias-modi-pushes-parliament-expansion-104841161.html",
+          "title": "India's Modi pushes parliament expansion, women's quota to counter opposition",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQeXlMHM1EMgkzOOGpUIxYn5Cn4_eG2uHFW95D8tYs2Mino0-7XFIdWh74KFU"
+        },
+        {
+          "url": "https://www.union-bulletin.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_5cdda9d7-f13d-5b2d-b193-5de45208b3a9.html",
+          "title": "A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India",
+          "publisher": "Union-Bulletin",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAEgcAH_POGPpSR-Eir0UbO1mTJeU240RglcN5IGCYb1ZPnvPuBH4Zo3Y1gw8"
+        },
+        {
+          "url": "https://www.chronicleonline.com/news/world/a-bigger-parliament-redrawn-voting-boundaries-what-modi-s-plan-could-mean-for-india/article_3552fe93-d8bc-5038-8f9d-a8376f0b031c.html",
+          "title": "A bigger Parliament, redrawn voting boundaries: What Modi’s plan could mean for India",
+          "publisher": "chronicleonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLC4RP7UlmG8W63yEYTxTalHg29xhUMYe1GMs4-SBdhZtZVGb1uA2M0jaKERo"
+        }
+      ]
+    },
+    {
+      "query": "concerts",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T08:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/c6174pld80rko",
+        "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+        "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbCIA2mlvq6FrkXES49GqlPMHc9WZyYcUDwzj8WhpXZoDDYXY29orvclsEVVM",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c6174pld80rko",
+          "title": "Harry Styles fan injured after falling from balcony at concert",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbCIA2mlvq6FrkXES49GqlPMHc9WZyYcUDwzj8WhpXZoDDYXY29orvclsEVVM"
+        },
+        {
+          "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+          "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtnGT-ZSRux6okEO5SK9ykzsqAen2FdZ4EZCDRtiA5BYhM2iSmMxM5TuxQla0"
+        },
+        {
+          "url": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/",
+          "title": "Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
+          "publisher": "Rolling Stone",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ttj8ucfi-s_6Fu6h1gOuA2U-qB9u8EXQAv5hprqVK7j3jKZIbe4mWE6MfPM"
+        }
+      ]
+    },
     {
       "query": "sacramento weather",
       "approx_searches": "100+",
       "published_at": "2026-12-01T07:50:00Z",
       "related_news_urls": [
-        "https://www.actionnewsnow.com/video/winds-will-move-into-the-area/video_dd94ed89-0d67-58ac-866d-9d3c0bf35528.html",
+        "https://kymkemp.com/2026/11/29/strong-winds-heavy-rain-to-sweep-across-the-north-coast-today/",
         "https://hoodline.com/2026/11/wet-start-windy-finish-sacramento-set-for-gusty-sunny-midweek-break/",
         "https://www.sacbee.com/news/weather-news/article318322873.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzNA8vlxmqv72tUNd9wzeVTDrygjI18BLtPq2E3bW4zPbRSioU80K_-5R3hcc",
-      "image_credit": "Action News Now",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSviOML3W91mA3Gw2hNgDLrpe6ljAB541E6ngwf_nFswZSRIi-pvmpBeAvFSFA",
+      "image_credit": "Redheaded Blackbelt",
       "news": [
         {
-          "url": "https://www.actionnewsnow.com/video/winds-will-move-into-the-area/video_dd94ed89-0d67-58ac-866d-9d3c0bf35528.html",
-          "title": "Winds will move into the area",
-          "publisher": "Action News Now",
+          "url": "https://kymkemp.com/2026/11/29/strong-winds-heavy-rain-to-sweep-across-the-north-coast-today/",
+          "title": "Strong Winds, Heavy Rain to Sweep Across the North Coast Today",
+          "publisher": "Redheaded Blackbelt",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzNA8vlxmqv72tUNd9wzeVTDrygjI18BLtPq2E3bW4zPbRSioU80K_-5R3hcc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSviOML3W91mA3Gw2hNgDLrpe6ljAB541E6ngwf_nFswZSRIi-pvmpBeAvFSFA"
         },
         {
           "url": "https://hoodline.com/2026/11/wet-start-windy-finish-sacramento-set-for-gusty-sunny-midweek-break/",
@@ -62,7 +167,7 @@
         },
         {
           "url": "https://www.fox5vegas.com/2026/11/30/stormy-week-ahead-las-vegas/",
-          "title": "Flood Watch issued for Las Vegas as rain, wind and t-storm chances ramp up Tuesday",
+          "title": "Flood Watch issued for Las Vegas as heavy rain moves in Tuesday evening",
           "publisher": "FOX5 Vegas",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUl1XIjUBLq7e8oXcADwDQuU5dLXHtgCAd-h9YLZ3VS3K80PJxykV8ylcFso"
@@ -72,7 +177,7 @@
           "title": "Flood watch issued as heavy rain heads for Las Vegas",
           "publisher": "Las Vegas Review-Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ6D3n-CJS09fIXuGfVXW9Qu5FxW8Gbjf3VtTAGmaGXRmW0dZ5upN-HRDXc7A"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJbQM-gNGVgJXHg5ioGB7NcGhCfjbkFWx00i1aFXAlXh5tcmgvMND2GdxVce0"
         }
       ]
     },
@@ -187,8 +292,8 @@
       "published_at": "2026-12-01T07:00:00Z",
       "related_news_urls": [
         "https://www.nbcnews.com/select/shopping/nintendo-switch-cyber-monday-deals-2026-rcna611861",
-        "https://www.ign.com/articles/digital-nintendo-switch-and-switch-2-games-are-30-for-black-friday",
-        "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-cyber-monday-deals-2026-11-29"
+        "https://mashable.com/tech/cyber-monday-best-nintendo-switch-live-deals-2026",
+        "https://www.ign.com/articles/nintendo-switch-2-black-friday-deals-2026"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7KO0oHqQYzdLP1HRZXX_hb2Ai-dYWhFcDpDsrrYCGedK90ktYY4S5WZYhDHo",
       "image_credit": "NBC News",
@@ -201,18 +306,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7KO0oHqQYzdLP1HRZXX_hb2Ai-dYWhFcDpDsrrYCGedK90ktYY4S5WZYhDHo"
         },
         {
-          "url": "https://www.ign.com/articles/digital-nintendo-switch-and-switch-2-games-are-30-for-black-friday",
-          "title": "Donkey Kong Bananza and More Digital Switch 2 Games Are $30 Right Now",
-          "publisher": "IGN",
+          "url": "https://mashable.com/tech/cyber-monday-best-nintendo-switch-live-deals-2026",
+          "title": "Cyber Monday Nintendo deals 2026: Switch 2 bundles, games",
+          "publisher": "Mashable",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpA146J06oi9WU_4uLv8tC53UeAMLTRzB1xaYkbDpTWaCJrdVaHm7JXkffTIE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4bYbzaE7inQbT9xttG0Et8PfTdNNkY6D6WMbmZmEt1eVspAyWTiqkqYExxe4"
         },
         {
-          "url": "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-cyber-monday-deals-2026-11-29",
-          "title": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours",
-          "publisher": "CNN",
+          "url": "https://www.ign.com/articles/nintendo-switch-2-black-friday-deals-2026",
+          "title": "Nintendo Switch 2 Black Friday 2026 Sale: Best Deals on Consoles, Games and Memory Cards",
+          "publisher": "IGN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5U5VoclHfvCeqhtFDoRo-i_koGX_jZ0Cens2N1IzB87dnWrkHBcZlP8TJeNI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwckRCHu2sqxYMc3Hj7psF1SL-idRrSfizhv8uvY1BdRrGj1VwkQQs1nRyCxU"
         }
       ]
     },
@@ -221,138 +326,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-01T06:50:00Z",
       "related_news_urls": [
-        "https://www.nbcnews.com/health/health-news/fda-glp-1-warning-patients-lost-eyesight-say-weight-loss-was-not-price-rcna608555",
-        "https://globalnews.ca/news/12167662/glp-1-vision-loss-naoin/",
-        "https://www.newser.com/story/400791/glp-1-drugs-will-come-with-warnings-about-blindness-risk.html"
+        "https://www.news-medical.net/news/20261130/How-semaglutide-and-tirzepatide-may-change-the-way-you-eat.aspx",
+        "https://www.medicaldaily.com/ozempic-zepbound-smaller-portions-protein-nutrition-481888",
+        "https://abcnews.com/Health/breast-cancer-patients-glp-1s-lower-cancer-recurrence/story?id=138530681"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTem-MVuDmlypnn65hI698rj8i12cadx4okmlJfH8z9KpuxxDSNgny-mYKYfwM",
-      "image_credit": "NBC News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtHMPUXinNrQK6ErJr2trpIeRtcxo7VEOXkHhzOFbP_wbTJ6DJZisgA1av9KE",
+      "image_credit": "News-Medical",
       "news": [
         {
-          "url": "https://www.nbcnews.com/health/health-news/fda-glp-1-warning-patients-lost-eyesight-say-weight-loss-was-not-price-rcna608555",
-          "title": "GLP-1 patients who lost eyesight say weight loss was not worth the price",
-          "publisher": "NBC News",
+          "url": "https://www.news-medical.net/news/20261130/How-semaglutide-and-tirzepatide-may-change-the-way-you-eat.aspx",
+          "title": "How semaglutide and tirzepatide may change the way you eat",
+          "publisher": "News-Medical",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTem-MVuDmlypnn65hI698rj8i12cadx4okmlJfH8z9KpuxxDSNgny-mYKYfwM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtHMPUXinNrQK6ErJr2trpIeRtcxo7VEOXkHhzOFbP_wbTJ6DJZisgA1av9KE"
         },
         {
-          "url": "https://globalnews.ca/news/12167662/glp-1-vision-loss-naoin/",
-          "title": "How rare is the ‘very rare’ risk of vision loss from GLP-1 drugs?",
-          "publisher": "Global News",
+          "url": "https://www.medicaldaily.com/ozempic-zepbound-smaller-portions-protein-nutrition-481888",
+          "title": "Starting Ozempic or Zepbound? Most Users in a Small Study Ate Smaller Portions, so Protein Intake Matters",
+          "publisher": "Medical Daily",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZvAReCIbWjKgvTL9fdFvVE_kZqkyU-YuU_VL_8R9YzIreKwRn-TGZlbbCxTY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQo7mN43uMdwFnHs-wcjKkt6jgXVSM01kH9sBu_mVLK4f1UBN7KtVOO2bqHYT8"
         },
         {
-          "url": "https://www.newser.com/story/400791/glp-1-drugs-will-come-with-warnings-about-blindness-risk.html",
-          "title": "GLP-1 Drugs Will Come With Warnings About Blindness Risk",
-          "publisher": "Newser",
+          "url": "https://abcnews.com/Health/breast-cancer-patients-glp-1s-lower-cancer-recurrence/story?id=138530681",
+          "title": "Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5G09d4RrpIdVxZznASLUN1SqDshsCYDBm8OwSc_Fxh_whsOiCEdfQFPw6bBE"
-        }
-      ]
-    },
-    {
-      "query": "home alone mcdonalds meal",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T06:40:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/food/dining/fast-food/2026/12/01/home-alone-meal-mcdonalds-socks/93020225007/",
-        "https://www.imdb.com/news/ni66133683/?ref_=nwc_art_perm",
-        "https://sporked.com/article/youre-invited-to-mcdonalds-home-alone-challenge/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64AI-8LfWx6DghmEUjoUm8UQ9pT004g3mv0V1bX8IIksDFTahimd5E76Jlb4",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/food/dining/fast-food/2026/12/01/home-alone-meal-mcdonalds-socks/93020225007/",
-          "title": "'Home Alone' Meal comes to McDonald's with collectible socks",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64AI-8LfWx6DghmEUjoUm8UQ9pT004g3mv0V1bX8IIksDFTahimd5E76Jlb4"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66133683/?ref_=nwc_art_perm",
-          "title": "Everything We Ate From McDonald's Ridiculous Home Alone Menu, Reviewed",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5eNfGhfoHfFLZAPs4pZd6UCXZUZt7RZ0gFAVwA3JUDyERfnn0QuMQMToRRzI"
-        },
-        {
-          "url": "https://sporked.com/article/youre-invited-to-mcdonalds-home-alone-challenge/",
-          "title": "You’re Invited To McDonald’s Home Alone Challenge",
-          "publisher": "Sporked",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTi_DttdViIxV2r1kOvc032A1596vzNveXCZ0gOrnNhipOusPPAzVvkJbtzwo4"
-        }
-      ]
-    },
-    {
-      "query": "grok build",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T06:40:00Z",
-      "related_news_urls": [
-        "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
-        "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build",
-        "https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYGa9nKgtkS2BYTpYK2SWhjh-0Ggtt938bJ-h1CzSbbMch5em2d_OZ06ctMf4",
-      "image_credit": "Business Insider",
-      "news": [
-        {
-          "url": "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
-          "title": "SpaceX Rebrands Cursor As Grok Build in Its Push to Own AI Coding",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYGa9nKgtkS2BYTpYK2SWhjh-0Ggtt938bJ-h1CzSbbMch5em2d_OZ06ctMf4"
-        },
-        {
-          "url": "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build",
-          "title": "SpaceX’s AI Coding Tool Cursor Rebrands to Grok Build",
-          "publisher": "The Information",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ2UFlCi_l47qHQGIYW5rETvyPVH5aFggXQQhr2XKyoVJ6X6P2RbWcxgLJq5s"
-        },
-        {
-          "url": "https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/",
-          "title": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window",
-          "publisher": "Unite.AI",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH8yk9NEl1of_SiW7VHcm9XItyQrpMYl5AnoFH0P_os3KD51PtQ4MBTYWnjtg"
-        }
-      ]
-    },
-    {
-      "query": "cricket",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T06:40:00Z",
-      "related_news_urls": [
-        "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/adulations-criticism-brickbats-gautam-gambhirs-post-after-intense-backlash-over-india-selections/articleshow/136314872.cms",
-        "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
-        "https://www.rediff.com/cricket/report/ind-vs-nz-2nd-test-their-opinions-have-no-value-furious-gambhir-slams-nri-commentators-over-siraj-snub/20261201.htm"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwC60E79D4RqghM7eDuyBBzy9EKEnPwnGMoxADj4kTy5lMHKfSdq6kzUderns",
-      "image_credit": "The Times of India",
-      "news": [
-        {
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/adulations-criticism-brickbats-gautam-gambhirs-post-after-intense-backlash-over-india-selections/articleshow/136314872.cms",
-          "title": "'Adulations, criticism, brickbats': Gautam Gambhir's post after intense backlash over India selections",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwC60E79D4RqghM7eDuyBBzy9EKEnPwnGMoxADj4kTy5lMHKfSdq6kzUderns"
-        },
-        {
-          "url": "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
-          "title": "'Don't value their opinions in the dressing room': Gautam Gambhir fires back at critics and commentators after Test series draw in New Zealand",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB1W5OQf0s_3nUENrWrN0lydj9WW6qak5q_QMj3Su3Q06VNm3kdaxz0Wyg4s"
-        },
-        {
-          "url": "https://www.rediff.com/cricket/report/ind-vs-nz-2nd-test-their-opinions-have-no-value-furious-gambhir-slams-nri-commentators-over-siraj-snub/20261201.htm",
-          "title": "'Their Opinions Have No Value': Furious Gambhir Slams 'NRI' Commentators Over Siraj Snub",
-          "publisher": "Rediff.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEC5A_9k7B5wT_hCVLIvRHUxOyw4JFlNdHoL3iozWD4y9pOx0QSM3n8TywQ64"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt4h_2hJvSGnuZZwOoElWJj72yrRxvW0R9BvG1D9icF0W4Ciek366EZHNj_g8"
         }
       ]
     }
