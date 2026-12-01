@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T22:02:08.088705Z",
+  "checked_at": "2026-12-01T22:33:24.871281Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "john wayne airport name change",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T21:30:00Z",
+      "query": "marcus stokes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T22:20:00Z",
       "related_news_urls": [
-        "https://ktla.com/news/orange-county/orange-county-vote-john-wayne-airport-name-change/",
-        "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html",
-        "https://www.cnn.com/2026/12/01/us/john-waynes-airport-name"
+        "https://sports.yahoo.com/college-football/articles/memphis-qb-marcus-stokes-plans-221145463.html",
+        "https://heavy.com/sports/college-football/memphis-tigers-qb-marcus-stokes-transfer-decision/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNBKceB0F3SKVn1g9UmX4-8fZOwQuc7KzPu8T_w0ENcSEKcbZ1gsHetW4lzDE",
-      "image_credit": "KTLA",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRywl-cRPpZY7hy2eStItR4O6TgNqW1hLj2xmEmjRYnEXo6pqkB1Ezabwt3yZk",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://ktla.com/news/orange-county/orange-county-vote-john-wayne-airport-name-change/",
-          "title": "John Wayne Airport faces vote to remove actor’s name",
-          "publisher": "KTLA",
+          "url": "https://sports.yahoo.com/college-football/articles/memphis-qb-marcus-stokes-plans-221145463.html",
+          "title": "Memphis QB Marcus Stokes plans to enter NCAA transfer portal",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNBKceB0F3SKVn1g9UmX4-8fZOwQuc7KzPu8T_w0ENcSEKcbZ1gsHetW4lzDE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRywl-cRPpZY7hy2eStItR4O6TgNqW1hLj2xmEmjRYnEXo6pqkB1Ezabwt3yZk"
         },
         {
-          "url": "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html",
-          "title": "John Wayne’s Name Is Removed From a Southern California Airport",
+          "url": "https://heavy.com/sports/college-football/memphis-tigers-qb-marcus-stokes-transfer-decision/",
+          "title": "Memphis Tigers’ QB Makes Final Transfer Decision",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyHKHnLxYfp5UNFSukzG_91DM_sNcXQADmUaE6-OH4WFcbXie4Up490HrZe60"
+        }
+      ]
+    },
+    {
+      "query": "wow forever patch notes",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T22:10:00Z",
+      "related_news_urls": [
+        "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-fixes-one-of-its-most-annoying-endgame-quests-the-literal-day-after-i-do-it/",
+        "https://maxroll.gg/wow-forever/news/wow-forever-november-20-hotfix-cuts-dungeon-reset-limit-in-half",
+        "https://www.vice.com/en/article/world-of-warcraft-forever-latest-class-dungeon-and-quest-hotfixes/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbW_cesmWEpDE5qrhqdlW6e_RA1CCvAxNDpaAuKtqaQVrs-11BTZdNY48qN4s",
+      "image_credit": "PC Gamer",
+      "news": [
+        {
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-fixes-one-of-its-most-annoying-endgame-quests-the-literal-day-after-i-do-it/",
+          "title": "WoW: Forever fixes one of its most annoying endgame quests the literal day after I do it",
+          "publisher": "PC Gamer",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbW_cesmWEpDE5qrhqdlW6e_RA1CCvAxNDpaAuKtqaQVrs-11BTZdNY48qN4s"
+        },
+        {
+          "url": "https://maxroll.gg/wow-forever/news/wow-forever-november-20-hotfix-cuts-dungeon-reset-limit-in-half",
+          "title": "November 20 Hotfix Cuts Dungeon Reset Limit in Half for World of Warcraft: Forever",
+          "publisher": "Maxroll",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwVzCd7gfm7ig2_ZLO4RFD_aL2kT986r2OYqGJlg18AueRfLCWam2UchH-kf8"
+        },
+        {
+          "url": "https://www.vice.com/en/article/world-of-warcraft-forever-latest-class-dungeon-and-quest-hotfixes/",
+          "title": "World of Warcraft Forever – Latest Class, Dungeon, and Quest Hotfixes",
+          "publisher": "VICE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7oWB3p3ETE7E_ZSE1UYWBMGNO2SjKV1FHtL9tBwCsX1Du0pVRuaoA6NoX25o"
+        }
+      ]
+    },
+    {
+      "query": "warren sapp",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T22:00:00Z",
+      "related_news_urls": [
+        "https://www.wfla.com/news/hillsborough-county/bucs-legend-warren-sapp-charged-with-battering-hcso-deputy/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/warren-sapp-arrested-accused-of-battery-on-law-enforcement-officer",
+        "https://www.fox13news.com/news/warren-sapp-arrested-pro-football-hall-famer-accused-pushing-hcso-sergeant"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdqt3c-hV474V9R0eNVhRl0KI7xyyKqaJtZo0nDokYh8rCA7TtlT7HpnYotrM",
+      "image_credit": "WFLA",
+      "news": [
+        {
+          "url": "https://www.wfla.com/news/hillsborough-county/bucs-legend-warren-sapp-charged-with-battering-hcso-deputy/",
+          "title": "Bucs legend Warren Sapp charged with battering HCSO deputy",
+          "publisher": "WFLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdqt3c-hV474V9R0eNVhRl0KI7xyyKqaJtZo0nDokYh8rCA7TtlT7HpnYotrM"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/warren-sapp-arrested-accused-of-battery-on-law-enforcement-officer",
+          "title": "Warren Sapp arrested, accused of battery on law enforcement officer",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNyoEtc-85u_FOT-fbzJFy5ZHyX9HCKbFycDYRR6ZEf1rs6-29n0gDts2EN3Y"
+        },
+        {
+          "url": "https://www.fox13news.com/news/warren-sapp-arrested-pro-football-hall-famer-accused-pushing-hcso-sergeant",
+          "title": "Warren Sapp arrested: Pro Football Hall of Famer accused of pushing HCSO sergeant",
+          "publisher": "FOX 13 Tampa Bay",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSnsFZ8Ov7J43kxyilOnRxGjEth6RLsKCzzVBnS17hxC5X9qJx0uDHURO4WdU"
+        }
+      ]
+    },
+    {
+      "query": "jason pinnock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T22:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
+        "https://www.giants.com/news/giants-waive-jason-pinnock-sign-jake-haener-to-active-roster-lajohntay-wester-roster-moves-practice-squad",
+        "https://www.bleedinggreennation.com/news/192097/should-the-eagles-sign-jason-pinnock"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ60J5J5CSyJQlnC8RBh3FLX7TOLmQiGLtBwSwjADy5eFLDyXNj5tZrVNt1UnU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
+          "title": "Giants waive safety Jason Pinnock after he was healthy scratch Sunday",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ60J5J5CSyJQlnC8RBh3FLX7TOLmQiGLtBwSwjADy5eFLDyXNj5tZrVNt1UnU"
+        },
+        {
+          "url": "https://www.giants.com/news/giants-waive-jason-pinnock-sign-jake-haener-to-active-roster-lajohntay-wester-roster-moves-practice-squad",
+          "title": "Giants waive S Jason Pinnock, sign QB Jake Haener to active roster",
+          "publisher": "Giants.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8-IZVjPNIsrQg63O3z13wlJ6eV68RqO4GXWfj3OwHKngzBEHxvfYyl_ml1hs"
+        },
+        {
+          "url": "https://www.bleedinggreennation.com/news/192097/should-the-eagles-sign-jason-pinnock",
+          "title": "Should the Eagles sign Jason Pinnock?",
+          "publisher": "Bleeding Green Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR85Yzd1RD45eJuHYMIej4YJ7YU3DQD8S_fyFeA_8UhO4NqSeeHo_0mG7uiskQ"
+        }
+      ]
+    },
+    {
+      "query": "boston college basketball",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T21:50:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/betting/news/georgia-boston-college-prediction-odds-time-2026-sec-acc-challenge-college-basketball-picks-best-bets/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/gamethread-boston-college-men-basketball-213000229.html",
+        "https://www.si.com/college/bostoncollege/basketball/game-central-boston-college-georgia-acc-sec-challenge-live-updates"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRamC30KH_m1eA52UKfYZXaXWJ1mtV4qNuzGkNuXqGHS___NI3jCktQ_VsEmcI",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/betting/news/georgia-boston-college-prediction-odds-time-2026-sec-acc-challenge-college-basketball-picks-best-bets/",
+          "title": "Georgia vs. Boston College prediction, odds, time: 2026 SEC/ACC Challenge picks by proven model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRamC30KH_m1eA52UKfYZXaXWJ1mtV4qNuzGkNuXqGHS___NI3jCktQ_VsEmcI"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/gamethread-boston-college-men-basketball-213000229.html",
+          "title": "Gamethread: Boston College Men’s Basketball at Georgia",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8rJPGg035kBWwIyB8FKa6AZ1GOGRR58c1cny8UZ5qCxD6_gQmCKS2Qw0IcnY"
+        },
+        {
+          "url": "https://www.si.com/college/bostoncollege/basketball/game-central-boston-college-georgia-acc-sec-challenge-live-updates",
+          "title": "Game Central for Boston College vs. Georgia in ACC/SEC Challenge: Lineups, How to Watch, Live Updates",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXPFhhmYvVEuBnAANU4gpANh7BW688ga2ZqvhzW3bKzl1_4Osh2tAtH6WvX4s"
+        }
+      ]
+    },
+    {
+      "query": "jose chameleone",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T21:50:00Z",
+      "related_news_urls": [
+        "https://www.monitor.co.ug/uganda/news/national/ugandan-music-icon-jose-chameleone-dies-at-47-days-before-milestone-concert-5691458",
+        "https://ntv.co.ug/entertainment/celebrating-25-years-of-jose-chameleones-musical-journey",
+        "https://www.newvision.co.ug/category/entertainment/musician-jose-chameleone-dead-at-47-NV_245164_122026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbkk-zQUIq8g4rzl6l778386q-3qbPD3N_COG1ewcpG2jBOkce9dwh-7uZCY0",
+      "image_credit": "Daily Monitor",
+      "news": [
+        {
+          "url": "https://www.monitor.co.ug/uganda/news/national/ugandan-music-icon-jose-chameleone-dies-at-47-days-before-milestone-concert-5691458",
+          "title": "Ugandan music icon Jose Chameleone dies at 47, days before milestone concert",
+          "publisher": "Daily Monitor",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbkk-zQUIq8g4rzl6l778386q-3qbPD3N_COG1ewcpG2jBOkce9dwh-7uZCY0"
+        },
+        {
+          "url": "https://ntv.co.ug/entertainment/celebrating-25-years-of-jose-chameleones-musical-journey",
+          "title": "Celebrating 25 years of Jose Chameleone’s musical journey",
+          "publisher": "NTV Uganda",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbkk-zQUIq8g4rzl6l778386q-3qbPD3N_COG1ewcpG2jBOkce9dwh-7uZCY0"
+        },
+        {
+          "url": "https://www.newvision.co.ug/category/entertainment/musician-jose-chameleone-dead-at-47-NV_245164_122026",
+          "title": "Ent. & Lifestyle: Musician Jose Chameleone dead at 47",
+          "publisher": "New Vision online",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpb-m-6qGlXZ2qaV4kuFMj1ZtZt1DAqWAbDl462lYpLCY_cqvdfG8R6CayDFU"
+        }
+      ]
+    },
+    {
+      "query": "2011 nba finals",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T21:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7828275/2026/12/01/lebron-james-podcast-dirk-nowitzki-2011-nba-finals/",
+        "https://bleacherreport.com/articles/25539972-lebron-drops-surprising-quote-loss-dirk-mavs-2011-nba-finals-heat-new-video",
+        "https://www.si.com/nba/heat/onsi/lebron-james-reveals-what-went-wrong-with-miami-heat-in-2011-nba-finals-01m8sqc1nk4a"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEIw4L2pMUvHBVjFCLvl-jlUvU6jmfVccAidK20LmV2isvgpXaHLkZ554Unjw",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7828275/2026/12/01/lebron-james-podcast-dirk-nowitzki-2011-nba-finals/",
+          "title": "LeBron James admits he ‘wasn’t ready’ for 2011 NBA Finals: ‘I was happy to be there’ - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOfAyNWlWwfGJczT9yo5t6H6DrGdwVfzrtAIgHBhTJbrC5c9LdT6UVtJKLTCE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEIw4L2pMUvHBVjFCLvl-jlUvU6jmfVccAidK20LmV2isvgpXaHLkZ554Unjw"
         },
         {
-          "url": "https://www.cnn.com/2026/12/01/us/john-waynes-airport-name",
-          "title": "Why John Wayne’s name may be stripped from an LA area airport",
-          "publisher": "CNN",
+          "url": "https://bleacherreport.com/articles/25539972-lebron-drops-surprising-quote-loss-dirk-mavs-2011-nba-finals-heat-new-video",
+          "title": "LeBron Drops Surprising Quote on Loss to Dirk, Mavs in 2011 NBA Finals with Heat in New Video",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgJlNCPx8SJ4Ue9SGM34nYnCDHowlD3FIBZyCq7EnPJYaljdYYI1bfpkZfeuM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNMEgHCOrmPoz-XFQHXenvMELWvsx5jItTnHeGWem2WtMt0NrvJXo7vzBR91A"
+        },
+        {
+          "url": "https://www.si.com/nba/heat/onsi/lebron-james-reveals-what-went-wrong-with-miami-heat-in-2011-nba-finals-01m8sqc1nk4a",
+          "title": "LeBron James and Dirk Nowitzki discuss the 2011 Finals",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4bIFrt5xri44SySYHrypjMuMNAfyw8nf7oOsks-wEz_6CsB54MHuPHnLcBzs"
         }
       ]
     },
     {
-      "query": "yoan moncada",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T21:30:00Z",
-      "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
-        "https://www.beisbolfr.com/p/sources-cubs-and-yoan-moncada-agree",
-        "https://www.rotowire.com/baseball/headlines/yoan-moncada-injury-inks-milb-deal-with-cubs-1028761"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQScoSHNAaSKV5hb8DC3wUevOf3-jvQZjVFiNeljdlf0Q4fl-lLVSSvmVGaVec",
-      "image_credit": "MLB Trade Rumors",
-      "news": [
-        {
-          "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
-          "title": "Cubs To Sign Yoan Moncada On Minor League Deal",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQScoSHNAaSKV5hb8DC3wUevOf3-jvQZjVFiNeljdlf0Q4fl-lLVSSvmVGaVec"
-        },
-        {
-          "url": "https://www.beisbolfr.com/p/sources-cubs-and-yoan-moncada-agree",
-          "title": "Sources: Cubs agree to minor league deal with Yoan Moncada",
-          "publisher": "Beisbol FR",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGRKRTcDHCBVL93peTSbFtacFCBSzUfaAApHnqc4P1kbU9qos1ajZvQfmZh7c"
-        },
-        {
-          "url": "https://www.rotowire.com/baseball/headlines/yoan-moncada-injury-inks-milb-deal-with-cubs-1028761",
-          "title": "Yoan Moncada Injury: Inks MiLB deal with Cubs",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpU5gEZWQzsHz8cNau0Qh5Fmw9S6lfV-WRDa6c_4iXKtsS4GtRBOSwAas46yw"
-        }
-      ]
-    },
-    {
-      "query": "canadá - méxico",
+      "query": "bobby wagner",
       "approx_searches": "2000+",
-      "published_at": "2026-12-01T21:20:00Z",
+      "published_at": "2026-12-01T21:40:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17584668/mexico-femenil-vs-canada-concacaf-w-mundial-minuto-a-minuto",
-        "https://es.concacaf.com/competitions/w-championship/news/sanchez-ovalle-y-shaw-encabezan-el-xi-ideal-de-los-cuartos-de-final-del-campeonato-w",
-        "https://www.lavozarizona.com/story/deportes/futbol/2026/11/30/mexico-vs-canada-femenil-semifinal-campeonato-concacaf-2026-hora-donde-ver/93025943007/"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-agent-lb-bobby-wagner-visiting-lions",
+        "https://bleacherreport.com/articles/25540181-bobby-wagners-potential-nfl-landing-spot-revealed-after-visit-amid-2026-playoff-race",
+        "https://sports.yahoo.com/nfl/articles/bobby-wagner-reportedly-visits-lions-220443838.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI4LihEQ9kTm0a8wq1wIbmIOIZ5DV8Rk1iSYuTN0LUKAXgPti3czoM4xlL0FU",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtAIGLo6j55qZpsGjL5FBTlfw2wwa0E5VvGrTWE72l73akfijQODr0AVO-Mcc",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17584668/mexico-femenil-vs-canada-concacaf-w-mundial-minuto-a-minuto",
-          "title": "En vivo: México enfrenta a Canadá en la semifinal de Concacaf W",
-          "publisher": "ESPN Deportes",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-agent-lb-bobby-wagner-visiting-lions",
+          "title": "Free agent LB Bobby Wagner visiting Lions",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI4LihEQ9kTm0a8wq1wIbmIOIZ5DV8Rk1iSYuTN0LUKAXgPti3czoM4xlL0FU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtAIGLo6j55qZpsGjL5FBTlfw2wwa0E5VvGrTWE72l73akfijQODr0AVO-Mcc"
         },
         {
-          "url": "https://es.concacaf.com/competitions/w-championship/news/sanchez-ovalle-y-shaw-encabezan-el-xi-ideal-de-los-cuartos-de-final-del-campeonato-w",
-          "title": "Sánchez, Ovalle y Shaw, encabezan el XI Ideal de los cuartos de final del Campeonato W",
-          "publisher": "Concacaf | Official Website",
+          "url": "https://bleacherreport.com/articles/25540181-bobby-wagners-potential-nfl-landing-spot-revealed-after-visit-amid-2026-playoff-race",
+          "title": "Bobby Wagner's Potential NFL Landing Spot Revealed After Visit Amid 2026 Playoff Race",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSl5M_0punxLH6PTKHvjTi0Ezea5RCzAKnDK4eRIx7LQOWLDVkUb4KCm4jd8hE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVR5YW6jRB68N7jAHQNsKVUQ9kTsBvs25uwIWLqjZR0YedeYnPm5tVOrosPeI"
         },
         {
-          "url": "https://www.lavozarizona.com/story/deportes/futbol/2026/11/30/mexico-vs-canada-femenil-semifinal-campeonato-concacaf-2026-hora-donde-ver/93025943007/",
-          "title": "México vs Canadá femenil, donde ver la semifinal del Campeonato Concacaf W 2026",
-          "publisher": "azcentral.com and The Arizona Republic",
+          "url": "https://sports.yahoo.com/nfl/articles/bobby-wagner-reportedly-visits-lions-220443838.html",
+          "title": "Bobby Wagner reportedly visits Lions, who are devastated with LB injuries",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp5MrzZciswdBlwz9L2YYftYNiRub9QX1emNo-YGTypEAipsTUIjr_7mdQOMU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXGssdfHbyLuGDaqUoo7y7dBfsIKiNKCsdp6D3HIVYjVMmtIETOLScr2NlpzM"
         }
       ]
     },
     {
-      "query": "guitarist",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T21:20:00Z",
-      "related_news_urls": [
-        "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
-        "https://www.wbbjtv.com/2026/12/01/killers-guitarist-dave-keuning-says-he-is-suffered-major-stroke/",
-        "https://www.syracuse.com/entertainment/2026/11/beloved-rock-guitarist-had-40-chance-of-survival-after-major-health-scare-what-to-know.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4e_wMTpyPWYUVCkI9a3Au34H8J-O6hJqahl1ZViJIJPaemX3pne-XbB2A1Vw",
-      "image_credit": "Pitchfork",
-      "news": [
-        {
-          "url": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
-          "title": "The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
-          "publisher": "Pitchfork",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4e_wMTpyPWYUVCkI9a3Au34H8J-O6hJqahl1ZViJIJPaemX3pne-XbB2A1Vw"
-        },
-        {
-          "url": "https://www.wbbjtv.com/2026/12/01/killers-guitarist-dave-keuning-says-he-is-suffered-major-stroke/",
-          "title": "The Killers guitarist Dave Keuning says he suffered a major stroke",
-          "publisher": "www.wbbjtv.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBId8RjChh5cd9FzIBqeK4B9ptBpchsimajk-xGzmdHbhLOD9T7MCJv3hNUg4"
-        },
-        {
-          "url": "https://www.syracuse.com/entertainment/2026/11/beloved-rock-guitarist-had-40-chance-of-survival-after-major-health-scare-what-to-know.html",
-          "title": "Beloved rock guitarist had 40% chance of survival after major health scare: What to know",
-          "publisher": "Syracuse.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbTJHdKx89VKCYlR9S9p9cYmu31fgI97iL3ARrdigkWT0zmCzxZplUPjOjM2Y"
-        }
-      ]
-    },
-    {
-      "query": "international criminal court",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T21:20:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
-        "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
-        "https://dawnmena.org/icc-prosecute-trump-and-rubio-for-aiding-israels-crimes-and-attacking-the-court/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_us1ZgXJqNth30e6EG17KYRXjCKaYHiQ0E2Rv5A6VNx1AbHMuL7ohfwHT4QM",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
-          "title": "ICC urged to prosecute Trump and Rubio for complicity in Israel’s crimes in Gaza",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_us1ZgXJqNth30e6EG17KYRXjCKaYHiQ0E2Rv5A6VNx1AbHMuL7ohfwHT4QM"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
-          "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3gWHawaGcKAv9n2agZY_ue87qtVhp8FPT3Cf10T81EE8fmELlD5-yNWyO8PE"
-        },
-        {
-          "url": "https://dawnmena.org/icc-prosecute-trump-and-rubio-for-aiding-israels-crimes-and-attacking-the-court/",
-          "title": "ICC: Prosecute Trump and Rubio for Aiding Israel’s Crimes and Attacking the Court",
-          "publisher": "Democracy for the Arab World Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoimodqlsDo96FUnPLYbcc9ryrQ6qmRDy4sfhlDpd4TMS3LeI7RrKzJ8Rkt5Q"
-        }
-      ]
-    },
-    {
-      "query": "amber alert",
+      "query": "prisoner of war",
       "approx_searches": "500+",
-      "published_at": "2026-12-01T21:20:00Z",
+      "published_at": "2026-12-01T21:40:00Z",
       "related_news_urls": [
-        "https://www.cbsnews.com/texas/news/plano-missing-teen-november-2026/",
-        "https://www.nbcdfw.com/news/local/amber-alert-missing-14-year-old-plano-girl/4112684/",
-        "https://www.wfaa.com/article/news/crime/amber-alert-issued-for-plano-teen/287-f0ce58b1-541b-4ff6-b89c-1c2c9ade8815"
+        "https://www.cbsnews.com/news/us-world-war-two-prisoner-of-war-identified-japan-dpaa-dwight-holmes/",
+        "https://www.thedesertreview.com/news/california-airman-accounted-for-from-world-war-ii/article_cbe0ec53-2507-42ff-bb18-694cb7c31a4f.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgDenmP1EoqFT18WS54IOh8LnHZ1P9JiQpNhn9Ymgd0a5ftmgwA5ZYO4hC0As",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7h03WjIyjaqIhKca4r-EKF6eXUaYQcJu0olYf5TX4weYgWAT2jCX2c3IQ9KQ",
       "image_credit": "CBS News",
       "news": [
         {
-          "url": "https://www.cbsnews.com/texas/news/plano-missing-teen-november-2026/",
-          "title": "Plano police searching for missing 14-year-old girl with medical condition",
+          "url": "https://www.cbsnews.com/news/us-world-war-two-prisoner-of-war-identified-japan-dpaa-dwight-holmes/",
+          "title": "U.S. identifies remains of World War II POW who died on Japanese ship sunk by American forces",
           "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgDenmP1EoqFT18WS54IOh8LnHZ1P9JiQpNhn9Ymgd0a5ftmgwA5ZYO4hC0As"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7h03WjIyjaqIhKca4r-EKF6eXUaYQcJu0olYf5TX4weYgWAT2jCX2c3IQ9KQ"
         },
         {
-          "url": "https://www.nbcdfw.com/news/local/amber-alert-missing-14-year-old-plano-girl/4112684/",
-          "title": "AMBER Alert issued for missing 14-year-old Plano girl with autoimmune condition",
-          "publisher": "NBC 5 Dallas-Fort Worth",
+          "url": "https://www.thedesertreview.com/news/california-airman-accounted-for-from-world-war-ii/article_cbe0ec53-2507-42ff-bb18-694cb7c31a4f.html",
+          "title": "California Airman accounted for from World War II",
+          "publisher": "The Desert Review",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk6mR1-qI_2BWNIXmc0qtYCoqqQCcqKob7uf38GWdqx3IHt_vH-BY5UcuE-2g"
-        },
-        {
-          "url": "https://www.wfaa.com/article/news/crime/amber-alert-issued-for-plano-teen/287-f0ce58b1-541b-4ff6-b89c-1c2c9ade8815",
-          "title": "Amber Alert issued for Plano teen girl",
-          "publisher": "WFAA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpSo6V0czf6mSgb_mKmzE5M-cClytWmkUnH59obUFpMUcB5SxnfNFWir8yTVo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXDXf_h89ilZjrTkSYehCIJM8-oFok-iH1po0sEG8Kq2zb6WduZ5TIP6XVGwg"
         }
       ]
     },
     {
-      "query": "canada vs mexico",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T21:10:00Z",
+      "query": "jonathan roumie",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T21:40:00Z",
       "related_news_urls": [
-        "https://www.clickorlando.com/gallery/sports/2026/11/28/canada-earns-a-spot-at-the-2027-womens-world-cup-with-a-4-0-qualifying-victory-over-panama/",
-        "https://www.starsandstripesfc.com/soccer/47311/2026-concacaf-w-championship-matchday-3-thread-and-discussion",
-        "https://www.oregonlive.com/tv/2026/12/theres-only-one-place-to-watch-mexcio-vs-canada-womens-semifinal-match-heres-how-to-stream-live.html"
+        "https://www.deseret.com/entertainment/2026/11/29/the-chosen-cast-reflects-on-the-challenge-of-portraying-the-crucifixion/",
+        "https://www.yahoo.com/entertainment/tv/articles/chosen-actor-filming-jesus-crucifixion-155025235.html",
+        "https://www.foxnews.com/video/6409016007112"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8gWe1ZDz9ho7Vh5B7SvKKmUrd_zhtmtVz5C5gi_y_3ehSLdZYky00jeGKUxw",
-      "image_credit": "WKMG",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd_Ow3MObR3593RJihTDfEEYzRCqJ16DR-YWaxf6LWfV_wqO1yQD40B7MfOy8",
+      "image_credit": "Deseret News",
       "news": [
         {
-          "url": "https://www.clickorlando.com/gallery/sports/2026/11/28/canada-earns-a-spot-at-the-2027-womens-world-cup-with-a-4-0-qualifying-victory-over-panama/",
-          "title": "Canada earns a spot at the 2027 Women's World Cup with a 4-0 qualifying victory over Panama",
-          "publisher": "WKMG",
+          "url": "https://www.deseret.com/entertainment/2026/11/29/the-chosen-cast-reflects-on-the-challenge-of-portraying-the-crucifixion/",
+          "title": "The weight of portraying Jesus’ final hours in ‘The Chosen’",
+          "publisher": "Deseret News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8gWe1ZDz9ho7Vh5B7SvKKmUrd_zhtmtVz5C5gi_y_3ehSLdZYky00jeGKUxw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd_Ow3MObR3593RJihTDfEEYzRCqJ16DR-YWaxf6LWfV_wqO1yQD40B7MfOy8"
         },
         {
-          "url": "https://www.starsandstripesfc.com/soccer/47311/2026-concacaf-w-championship-matchday-3-thread-and-discussion",
-          "title": "2026 Concacaf W Championship - Matchday 3 thread and discussion",
-          "publisher": "Stars and Stripes FC",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/chosen-actor-filming-jesus-crucifixion-155025235.html",
+          "title": "‘The Chosen’ actor: Filming Jesus’ crucifixion was like ‘being at a funeral’",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdm31eCoJzYrThgJj8eGoYawKDclvAy1uhxexy3S-fo81EsUkyZ1aBL9Vhdp4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHAQw436etZDtyINoCn7-SDoagHt4bUR38IvWkypio2g272p_ThY6stfvwBfQ"
         },
         {
-          "url": "https://www.oregonlive.com/tv/2026/12/theres-only-one-place-to-watch-mexcio-vs-canada-womens-semifinal-match-heres-how-to-stream-live.html",
-          "title": "There’s only one place to watch Mexcio vs. Canada Women’s semifinal match - Here’s how to stream live",
-          "publisher": "OregonLive.com",
+          "url": "https://www.foxnews.com/video/6409016007112",
+          "title": "'The Chosen' star Jonathan Roumie opens up about filming the Crucifixion",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfYvFfWfCCALoL1W3AqK6YSuWuPF8FwYiPKY-Nnu1kgahBUFkfBHrdogDoSM8"
-        }
-      ]
-    },
-    {
-      "query": "nolan hoffman",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T21:10:00Z",
-      "related_news_urls": [
-        "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates",
-        "https://www.mlb.com/news/nolan-hoffman-pirates-trade-with-royals",
-        "https://www.mlbtraderumors.com/2026/12/pirates-acquire-nolan-hoffman-from-royals-for-jack-brannigan.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDfZRH_e1PXSfyfy479X0gLpbPmobhw7AZVFMaDqJuN_3jMsEsPgJJ4B-7vhQ",
-      "image_credit": "Royals Review",
-      "news": [
-        {
-          "url": "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates",
-          "title": "Royals acquire infielder Jack Brannigan from the Pirates",
-          "publisher": "Royals Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDfZRH_e1PXSfyfy479X0gLpbPmobhw7AZVFMaDqJuN_3jMsEsPgJJ4B-7vhQ"
-        },
-        {
-          "url": "https://www.mlb.com/news/nolan-hoffman-pirates-trade-with-royals",
-          "title": "Pirates acquire reliever Hoffman in trade with Royals",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAEyTB4Bm-eijQk_wARNt0w7FPxgPQ2ov5JcqwO3SKHEobE-jk6tgEVd8oKCg"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-nolan-hoffman-from-royals-for-jack-brannigan.html",
-          "title": "Pirates Acquire Nolan Hoffman From Royals For Jack Brannigan",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP4ECfWdkx7NqYwqvITiZ6vZ0MWH6ps9Vh_lBEfjuYzAQMZce8M8hrotsm7bE"
-        }
-      ]
-    },
-    {
-      "query": "the voice",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-01T21:10:00Z",
-      "related_news_urls": [
-        "https://www.nbc.com/nbc-insider/the-voice-new-time-tonight-november-30-2026-details",
-        "https://www.tvinsider.com/1306344/the-voice-tiktok-night-performances-top-6-elimination-recap/",
-        "https://www.knoxnews.com/story/entertainment/music/2026/12/01/the-voice-dollywood-singers-ferryn-brinkley-wright-go-to-semifinals/93024140007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYIMLiakoXr1APH2J1B6DyNd79wHgqzstn6CwFsfrKsCVOGksVV-NrmHgrng0",
-      "image_credit": "NBC TV",
-      "news": [
-        {
-          "url": "https://www.nbc.com/nbc-insider/the-voice-new-time-tonight-november-30-2026-details",
-          "title": "The Voice Is Airing at a Special Time Tonight: About the November 30 Schedule Update",
-          "publisher": "NBC TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYIMLiakoXr1APH2J1B6DyNd79wHgqzstn6CwFsfrKsCVOGksVV-NrmHgrng0"
-        },
-        {
-          "url": "https://www.tvinsider.com/1306344/the-voice-tiktok-night-performances-top-6-elimination-recap/",
-          "title": "‘The Voice’ Recap: Who Made the Top 6 & Who Was Eliminated on TikTok Night?",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQloKu-Bo-2W8-BuPvG4nuSp8dg0EhTVswb3C4mkgI4AnEybscAIN42d4zJiIE"
-        },
-        {
-          "url": "https://www.knoxnews.com/story/entertainment/music/2026/12/01/the-voice-dollywood-singers-ferryn-brinkley-wright-go-to-semifinals/93024140007/",
-          "title": "What happened to Dollywood sisters on ‘The Voice’ during TikTok week?",
-          "publisher": "Knoxville News Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYzuIBvPT1S6YjbI1WL3rDfF7IzipmaowvrcEa2k3AnvfQFN5Y96Jeq51x2_4"
-        }
-      ]
-    },
-    {
-      "query": "mdb stock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T21:10:00Z",
-      "related_news_urls": [
-        "https://www.investors.com/news/technology/mongodb-stock-earnings-december-2026-mdb/",
-        "https://dynamicbusiness.com/ai-tools/mongodb-atlas-agent-engine-for-ai-agents.html",
-        "https://www.stocktitan.net/sec-filings/MDB/10-q-mongo-db-inc-quarterly-earnings-report-408f0995a32d.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYh4GmoErKubkfYHRTDTwBH1oj5CeD87xAf9Pj4xRJ93tCl98JzHjrvWB0hKU",
-      "image_credit": "Investor's Business Daily",
-      "news": [
-        {
-          "url": "https://www.investors.com/news/technology/mongodb-stock-earnings-december-2026-mdb/",
-          "title": "MongoDB Earnings Beat Estimates But Stock Falls Late",
-          "publisher": "Investor's Business Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYh4GmoErKubkfYHRTDTwBH1oj5CeD87xAf9Pj4xRJ93tCl98JzHjrvWB0hKU"
-        },
-        {
-          "url": "https://dynamicbusiness.com/ai-tools/mongodb-atlas-agent-engine-for-ai-agents.html",
-          "title": "MongoDB Atlas Agent Engine for AI agents",
-          "publisher": "Dynamic Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvk9869_iG_WJigltbtmnC3crutjyqD3KqLyKeQ9hrXVJUH29zF0-vBFEjeTs"
-        },
-        {
-          "url": "https://www.stocktitan.net/sec-filings/MDB/10-q-mongo-db-inc-quarterly-earnings-report-408f0995a32d.html",
-          "title": "Quarterly revenue climbed 24% as MongoDB (MDB) returned to a net profit.",
-          "publisher": "Stock Titan",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUsC9PQeqkKGfLtyUo2f8f-7lUaElehRarXdlHpowG8NN9AMgcSPvPmvhCqfM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTugUi91pKBpPPzvvMADsXYbLIx6w1hEEY5yJBwFnZ91Gylyo9JrwU-VFB_i28"
         }
       ]
     }
