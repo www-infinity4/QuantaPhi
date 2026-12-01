@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T00:01:58.784499Z",
+  "checked_at": "2026-12-01T01:03:52.201283Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "thunder vs nets",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T23:40:00Z",
+      "query": "pittsburgh penguins",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T00:50:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/okc-thunder-must-treat-nets-180003887.html",
-        "https://www.netsdaily.com/nets-game-previews/116844/brooklyn-nets-oklahoma-city-thunder-preview-shai-gilgeous-alexander-julius-randle",
-        "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/11/30/thunder-vs-nets-live-updates-highlights-for-mondays-game/93023141007/"
+        "https://www.espn.com/nhl/story/_/id/50647233/penguins-put-andrei-kuzmenko-waivers",
+        "https://sports.yahoo.com/nhl/articles/penguins-explain-harsh-andrei-kuzmenko-000003675.html",
+        "https://www.post-gazette.com/sports/penguins/bryan-rust-injury-update-OY4GEC2NKBGLBDI7XXCRONDTBE/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHylQXUi4QwavjuHxSKr3SHGpSZ-lVeCUH56y3GFEmWSeN9Mh8UXpIdppea9s",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3VEMbUdJEIgvF5XkZiG7tQQPaYFi_O6SM3L14DQ8Bc5gh3hcZ9mTZvasnv48",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/okc-thunder-must-treat-nets-180003887.html",
-          "title": "OKC Thunder Must Treat Nets Matchups as Must-Win Games",
+          "url": "https://www.espn.com/nhl/story/_/id/50647233/penguins-put-andrei-kuzmenko-waivers",
+          "title": "Penguins put Andrei Kuzmenko on waivers",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3VEMbUdJEIgvF5XkZiG7tQQPaYFi_O6SM3L14DQ8Bc5gh3hcZ9mTZvasnv48"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/penguins-explain-harsh-andrei-kuzmenko-000003675.html",
+          "title": "Penguins Explain Harsh Andrei Kuzmenko Decision After Heartbreaking Loss",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHylQXUi4QwavjuHxSKr3SHGpSZ-lVeCUH56y3GFEmWSeN9Mh8UXpIdppea9s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ISBFWE-u0s6CgvNmnShivz-FPP-Rg966tvgo-eoNwDW7wwi66FUpYnOi-5Y"
         },
         {
-          "url": "https://www.netsdaily.com/nets-game-previews/116844/brooklyn-nets-oklahoma-city-thunder-preview-shai-gilgeous-alexander-julius-randle",
-          "title": "Nets vs. Thunder preview: Brooklyn chases first winning streak against depleted OKC",
-          "publisher": "NetsDaily",
+          "url": "https://www.post-gazette.com/sports/penguins/bryan-rust-injury-update-OY4GEC2NKBGLBDI7XXCRONDTBE/",
+          "title": "Bryan Rust is set to return for the Penguins vs. Columbus; Andrei Kuzmenko is placed on waivers",
+          "publisher": "Pittsburgh Post-Gazette",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROGGG4UT7nj-G_svzuGfIP2QECTbQo3wyhsxwfchIzMMXZfTjpQvBld6UNIIs"
-        },
-        {
-          "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/11/30/thunder-vs-nets-live-updates-highlights-for-mondays-game/93023141007/",
-          "title": "Thunder vs. Nets: Live updates, highlights for Monday's game",
-          "publisher": "OKC Thunder Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSREXlFlqQeEK8gDkOHnKV9Arc6LRMhkw8Z8qCwy2BaznU9rjAxpnVsr58aAxI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7E9z_Xd4jR_hmH5Th7FRf4nG2M8RtImbH_WYa2RowtbwH9Wsk5GMZp6WCkk"
         }
       ]
     },
     {
-      "query": "supreme court",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T23:40:00Z",
-      "related_news_urls": [
-        "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-        "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059",
-        "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTudQFvW3D-Rm8ERxoQ-U-9BJWn3PvhRVn0uwK0hOJItPbZdLqVQ7hg0Zl9vuo",
-      "image_credit": "NPR",
-      "news": [
-        {
-          "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-          "title": "WATCH: The Supreme Court case that could change America’s gun laws",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTudQFvW3D-Rm8ERxoQ-U-9BJWn3PvhRVn0uwK0hOJItPbZdLqVQ7hg0Zl9vuo"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059",
-          "title": "Should AR-15s be banned? Debate rages in a big week for the Supreme Court.",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUe7FzPLE3hR271QHNio6sZPPgAWZM3h5OPMfZVeVamVxvxD1K9eC6543aOtE"
-        },
-        {
-          "url": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
-          "title": "What's at stake in the Supreme Court's review of AR-15 bans",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo6xypJ1DUs_OqrmnebPgWn_Ir4hAA-Z73C1vcg4pUMeD1q79U3B2Ix4xPn54"
-        }
-      ]
-    },
-    {
-      "query": "blackhawks vs jets",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T23:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/betting/articles/blackhawks-vs-jets-prediction-pick-183651545.html",
-        "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-november-30-2026",
-        "https://www.nytimes.com/athletic/7825286/2026/11/30/blackhawks-vs-jets-stream-how-to-watch-nov-30/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH7VsQeuGmAa6AbFqalGZnWWXYOmfkEr9yNfJo1-I67Dct5Os1OnMgpTVz25s",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/betting/articles/blackhawks-vs-jets-prediction-pick-183651545.html",
-          "title": "Blackhawks vs Jets Prediction, Pick, NHL Odds for Monday, November 30",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH7VsQeuGmAa6AbFqalGZnWWXYOmfkEr9yNfJo1-I67Dct5Os1OnMgpTVz25s"
-        },
-        {
-          "url": "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-november-30-2026",
-          "title": "Blackhawks at Jets projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7825286/2026/11/30/blackhawks-vs-jets-stream-how-to-watch-nov-30/",
-          "title": "How to watch Blackhawks vs. Jets: TV channel and streaming options for November 30 - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4EKovVQG3MKOBiMnn6a_xN6hmXwqr3dig3fIQyLsEbHhXq6jziH1UIDNN92U"
-        }
-      ]
-    },
-    {
-      "query": "flyers vs maple leafs",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T23:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/flyers/news/rav4-things-flyers-maple-leafs-x1159",
-        "https://sports.yahoo.com/betting/articles/flyers-vs-maple-leafs-prediction-124659134.html",
-        "https://www.nytimes.com/athletic/7825259/2026/11/30/flyers-vs-maple-leafs-stream-how-to-watch-nov-30/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm6gbXgQfKPDbhVQdZUL-dGjS8p37A72URfeP3276NN4EJnNzzThQoawTn4sA",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/flyers/news/rav4-things-flyers-maple-leafs-x1159",
-          "title": "RAV4 Things: Flyers @ Maple Leafs",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm6gbXgQfKPDbhVQdZUL-dGjS8p37A72URfeP3276NN4EJnNzzThQoawTn4sA"
-        },
-        {
-          "url": "https://sports.yahoo.com/betting/articles/flyers-vs-maple-leafs-prediction-124659134.html",
-          "title": "Flyers vs Maple Leafs Prediction, Pick, NHL Odds for Monday, November 30",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScrx53wKXcwTkfeIttlIXnu89Rc7egYIeaPpycDENNJsglm9M9aLqB3XGwc-M"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7825259/2026/11/30/flyers-vs-maple-leafs-stream-how-to-watch-nov-30/",
-          "title": "How to watch Flyers vs. Maple Leafs: TV channel and streaming options for November 30",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyPfcMqFXJLzbzMS4eraNFOnXgOWEcEpuhzQ8e1KliGMmD9FuC3sPQsZo4fc8"
-        }
-      ]
-    },
-    {
-      "query": "chicago",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T23:40:00Z",
-      "related_news_urls": [
-        "https://chicago.suntimes.com/music/2026/11/30/northerly-island-concert-venue-huntington-bank-pavilion-live-nation-contract-chicago-music",
-        "https://www.wbez.org/wbez-newsletter/2026/11/30/the-rundown-the-chicago-park-districts-live-nation-deal",
-        "https://chicago.suntimes.com/morning-edition/2026/11/30/huntington-bank-pavilion-northerly-island-paycheck-protection-program-chicago-public-schools"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO9_ujfwsPS4Bfwm5rYOzcYNsjZnTACYnF3dJZpuoMQqoHR4G8oED0h-1UwiY",
-      "image_credit": "Chicago Sun-Times",
-      "news": [
-        {
-          "url": "https://chicago.suntimes.com/music/2026/11/30/northerly-island-concert-venue-huntington-bank-pavilion-live-nation-contract-chicago-music",
-          "title": "Future of Northerly Island concert venue weighed after questions over Live Nation deal",
-          "publisher": "Chicago Sun-Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO9_ujfwsPS4Bfwm5rYOzcYNsjZnTACYnF3dJZpuoMQqoHR4G8oED0h-1UwiY"
-        },
-        {
-          "url": "https://www.wbez.org/wbez-newsletter/2026/11/30/the-rundown-the-chicago-park-districts-live-nation-deal",
-          "title": "The Rundown: The Chicago Park District’s Live Nation deal",
-          "publisher": "WBEZ Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD6cEdTxQjSWmPyCdtp2UIJKOpsLsJjqUYtC9mSoond02NMIKE8ACk9uRtguQ"
-        },
-        {
-          "url": "https://chicago.suntimes.com/morning-edition/2026/11/30/huntington-bank-pavilion-northerly-island-paycheck-protection-program-chicago-public-schools",
-          "title": "What's next for Northerly Island's concert venue?",
-          "publisher": "Chicago Sun-Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiN6MI1S99tl_bScjtcQoFFXag1JBhTtUhx_GnFHlpATVdSn1g__Fr-In-yWA"
-        }
-      ]
-    },
-    {
-      "query": "bryce young",
+      "query": "wheeloffortune",
       "approx_searches": "500+",
-      "published_at": "2026-11-30T23:40:00Z",
+      "published_at": "2026-12-01T00:50:00Z",
       "related_news_urls": [
-        "https://www.tvinsider.com/swooon/1315316/bryce-young-girlfriend-breanne-beatty-relationship-history/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-trevor-lawrence-jonathan-taylor-among-nominees-for-art-rooney-sportsmanship-award",
-        "https://sports.yahoo.com/nfl/articles/bills-announce-josh-allen-news-222444362.html"
+        "https://www.imdb.com/news/ni66134005/?ref_=nwc_art_perm",
+        "https://www.tvinsider.com/1306202/wheel-of-fortune-73k-loss-high-scoring-game/",
+        "https://www.cadillacnews.com/entertainment/wheel-of-fortune-ryan-seacrest-chuckles-as-contestant-loses-59-000/article_4e0e1b36-6eed-589a-be90-c88cd92e31f1.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwG3iWthouo37R4MWDTJ-e9m3UlR5BwNne3s2tkKsiXSVdPujkeKdy3gZR7As",
-      "image_credit": "TV Insider",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdhcbyAHk33ReYjn52L34ZIYAD8gugZbm0CzgQQcRzTPHW13i-wG1ho4JHJks",
+      "image_credit": "IMDb",
       "news": [
         {
-          "url": "https://www.tvinsider.com/swooon/1315316/bryce-young-girlfriend-breanne-beatty-relationship-history/",
-          "title": "Bryce Young's Girlfriend: Rumored Breanne Beatty Romance and Myra Gordon Split",
+          "url": "https://www.imdb.com/news/ni66134005/?ref_=nwc_art_perm",
+          "title": "‘Wheel of Fortune’: Ryan Seacrest Chuckles as Contestant Loses $59,000",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdhcbyAHk33ReYjn52L34ZIYAD8gugZbm0CzgQQcRzTPHW13i-wG1ho4JHJks"
+        },
+        {
+          "url": "https://www.tvinsider.com/1306202/wheel-of-fortune-73k-loss-high-scoring-game/",
+          "title": "‘Wheel of Fortune’ Contestant Sighs in Frustration After Agonizing $73,000 Loss",
           "publisher": "TV Insider",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwG3iWthouo37R4MWDTJ-e9m3UlR5BwNne3s2tkKsiXSVdPujkeKdy3gZR7As"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ92CJ4kVyX0D-tIr8XyGwM_012cuEv9NF-o5cw3azrERRoDrGdtE8G25EK41g"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-trevor-lawrence-jonathan-taylor-among-nominees-for-art-rooney-sportsmanship-award",
-          "title": "Josh Allen, Trevor Lawrence, Jonathan Taylor among nominees for Art Rooney Sportsmanship Award",
+          "url": "https://www.cadillacnews.com/entertainment/wheel-of-fortune-ryan-seacrest-chuckles-as-contestant-loses-59-000/article_4e0e1b36-6eed-589a-be90-c88cd92e31f1.html",
+          "title": "‘Wheel of Fortune’: Ryan Seacrest Chuckles as Contestant Loses $59,000",
+          "publisher": "Cadillac News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKwJ6CrdukfLkCgr3Ho9vewUxiN0Bsvx0ZUZVnMZdk75ZZ77FZDBMMm8acUGw"
+        }
+      ]
+    },
+    {
+      "query": "character.ai",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T00:50:00Z",
+      "related_news_urls": [
+        "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+        "https://www.businessinsider.com/state-attorneys-want-to-stop-characterai-from-selling-private-chat-2026-11",
+        "https://www.ag.state.mn.us/Office/Communications/2026/11/23_CharacterAI.asp"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnn4iAR6oxTLtfc84iZNVz4XegAhbs7utdjFh1TRZ55TD4FaHUruB-dAsQWVM",
+      "image_credit": "Fortune",
+      "news": [
+        {
+          "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+          "title": "Character.AI will auction chats from 2.1 million minors' accounts Tuesday, and 42 attorneys general are trying to stop it",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnn4iAR6oxTLtfc84iZNVz4XegAhbs7utdjFh1TRZ55TD4FaHUruB-dAsQWVM"
+        },
+        {
+          "url": "https://www.businessinsider.com/state-attorneys-want-to-stop-characterai-from-selling-private-chat-2026-11",
+          "title": "42 state attorneys want to stop Character.ai from auctioning private chat histories to the highest bidder",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7DJXenFSJ0WlZzpW3USYeuW08rzEf6eK-GBzwdcyig5POBkHLnLTvnmgbeBI"
+        },
+        {
+          "url": "https://www.ag.state.mn.us/Office/Communications/2026/11/23_CharacterAI.asp",
+          "title": "November 23, 2026 Press Release",
+          "publisher": "Minnesota Attorney General's Office",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoo9pRF141iaaNZtXSLFMX4EIAdNQb-TsHY6WQ6oL5B8fP1OCe_drynI2UaMU"
+        }
+      ]
+    },
+    {
+      "query": "charlie sheen",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T00:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/charlie-sheen-daughter-gets-candid-172050815.html",
+        "https://pagesix.com/2026/11/25/celebrity-news/sami-sheen-dreading-screaming-fights-on-thanksgiving-amid-tumultuous-family-relationships/",
+        "https://www.usmagazine.com/celebrity-news/news/sami-sheen-jokes-about-holiday-screaming-fights-with-family/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHSKJxoF7NxijmgXP7253h0GUJClk8RUugTtIVVDph2Xjh_50GWlLnL7XhBnU",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/charlie-sheen-daughter-gets-candid-172050815.html",
+          "title": "Charlie Sheen’s Daughter Gets Candid About Thanksgiving Chaos",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHSKJxoF7NxijmgXP7253h0GUJClk8RUugTtIVVDph2Xjh_50GWlLnL7XhBnU"
+        },
+        {
+          "url": "https://pagesix.com/2026/11/25/celebrity-news/sami-sheen-dreading-screaming-fights-on-thanksgiving-amid-tumultuous-family-relationships/",
+          "title": "Sami Sheen dreading ‘screaming fights’ on Thanksgiving amid tumultuous family relationships",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdYszay2tWpsGbQYzt8s15ue7iPkhlNO608Yr2dAw0tzm2SmwToAzHysyDEmg"
+        },
+        {
+          "url": "https://www.usmagazine.com/celebrity-news/news/sami-sheen-jokes-about-holiday-screaming-fights-with-family/",
+          "title": "Sami Sheen Jokes About ‘Screaming Fights’ With Family Members During Holiday Celebrations",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR0oLmZQ6v2TMA1CyMki38kWUTA11VjZjQa4spslLjIXGjvDOkfBlMVa09W9s"
+        }
+      ]
+    },
+    {
+      "query": "ted hurst",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T00:40:00Z",
+      "related_news_urls": [
+        "https://www.pewterreport.com/ted-hurst-iii-what-do-bucs-really-have/",
+        "https://sports.yahoo.com/fantasy/articles/ted-hurst-iii-start-sit-150000698.html",
+        "https://dynastyleaguefootball.com/2026/11/28/dynasty-rookie-report-card-ted-hurst-and-marlin-klein/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSooSV5DxqkiT0R8eUZMAfj7WA086yPK4iceuDgeniKBdOJaZ8dflbWtOcr2eI",
+      "image_credit": "Pewter Report",
+      "news": [
+        {
+          "url": "https://www.pewterreport.com/ted-hurst-iii-what-do-bucs-really-have/",
+          "title": "What Do The Bucs Really Have In Ted Hurst III?",
+          "publisher": "Pewter Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSooSV5DxqkiT0R8eUZMAfj7WA086yPK4iceuDgeniKBdOJaZ8dflbWtOcr2eI"
+        },
+        {
+          "url": "https://sports.yahoo.com/fantasy/articles/ted-hurst-iii-start-sit-150000698.html",
+          "title": "Ted Hurst III Start or Sit Verdict for Buccaneers vs. Panthers on Monday Night Football",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgxbQ6t-yxSi2wEW0dBGL-h8nNZ86IRJlhZP6iCHhdo4YcoHR-K_iM0kSA5VA"
+        },
+        {
+          "url": "https://dynastyleaguefootball.com/2026/11/28/dynasty-rookie-report-card-ted-hurst-and-marlin-klein/",
+          "title": "Dynasty Rookie Report Card: Ted Hurst And Marlin Klein - DLF",
+          "publisher": "Dynasty League Football",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDgMGiIIVtuYneYm3d_aNGeVzmS0YqaDLxtdHQcscto_CASgxHpp5OF0F4d4k"
+        }
+      ]
+    },
+    {
+      "query": "tetairoa mcmillan",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T00:40:00Z",
+      "related_news_urls": [
+        "https://www.panthers.com/news/four-takeaways-from-saturday-including-run-defense-mcmillan-status-and-more",
+        "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-28/tetairoa-mcmillan-foot-off-injury-report-vs-bucs"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEfyqSiYWEHMRZa7sNDD7lt7Lr-X7zGtbKaft9Pnq8bqUF16Le_6N77BuJDZo",
+      "image_credit": "Panthers.com",
+      "news": [
+        {
+          "url": "https://www.panthers.com/news/four-takeaways-from-saturday-including-run-defense-mcmillan-status-and-more",
+          "title": "Four takeaways from Saturday, including run defense, McMillan status, and more",
+          "publisher": "Panthers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEfyqSiYWEHMRZa7sNDD7lt7Lr-X7zGtbKaft9Pnq8bqUF16Le_6N77BuJDZo"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
+          "title": "Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpx35ETWlKmcpPoFExPHATNwc8p5rm1MVHNlzopI2zl-iifP-x2CThzEhFFoY"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-28/tetairoa-mcmillan-foot-off-injury-report-vs-bucs",
+          "title": "Tetairoa McMillan (foot) off injury report vs. Bucs",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReorp14-RNFqqqPCvD0OVriq9LUnToyxFOL-fqRsCx_FJaYnfmySQDYEn9fpU"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/bills-announce-josh-allen-news-222444362.html",
-          "title": "Bills Announce Josh Allen News Before Patriots Game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtRv6afAaUy_Pm-GWRahO5nSVROEcqMARqTjX0AZM9wnP0vYEMDqVFjaO4MYs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzGK5oZX9bKFgPP1jjwKwgW1pWJQpDH2OhLjzIcW5mcXqpGchsQ9oSa7nRzN0"
         }
       ]
     },
     {
-      "query": "hurricanes vs rangers",
-      "approx_searches": "5000+",
-      "published_at": "2026-11-30T23:30:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/hurricanes/news/projected-lineup-november-30-at-ny-rangers",
-        "https://sports.yahoo.com/betting/articles/hurricanes-vs-rangers-prediction-pick-122415761.html",
-        "https://www.nytimes.com/athletic/7825261/2026/11/30/hurricanes-vs-rangers-stream-how-to-watch-nov-30/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTAdfc7LnPlFv5gDOoyPTPS0Zg2Awzy-K4-pJxlIHuYt2B7xsifpAculDon5s",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-november-30-at-ny-rangers",
-          "title": "Projected Lineup: November 30 at NY Rangers",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTAdfc7LnPlFv5gDOoyPTPS0Zg2Awzy-K4-pJxlIHuYt2B7xsifpAculDon5s"
-        },
-        {
-          "url": "https://sports.yahoo.com/betting/articles/hurricanes-vs-rangers-prediction-pick-122415761.html",
-          "title": "Hurricanes vs Rangers Prediction, Pick, NHL Odds for Monday, November 30",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNCWbZR6ITXtk6qr-Xbuf8AAZFp2LYMQG3DelmUkSRCEgyK_EZoKi5WZAEIyk"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7825261/2026/11/30/hurricanes-vs-rangers-stream-how-to-watch-nov-30/",
-          "title": "How to watch Hurricanes vs. Rangers: TV channel and streaming options for November 30",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtYa6xRf6Gfr-ObfGqhVYpekCU6QszFxqeusmJJZvL0_9XogOKtkJoK81EJdQ"
-        }
-      ]
-    },
-    {
-      "query": "darren waller",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T23:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/panthers-could-unleash-two-underrated-190003100.html",
-        "https://www.thefantasyfootballers.com/news/650297/darren-waller-cleared-to-play-monday/",
-        "https://www.rotowire.com/football/headlines/darren-waller-injury-limited-listing-thursday-649965"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3tsxe1ANT_TE0guKXMTi7T4LdbfFANwmq6Htt-rnR9-DFE4Fx6IZL89wDewk",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/panthers-could-unleash-two-underrated-190003100.html",
-          "title": "Panthers Could Unleash Two Underrated Weapons Against Buccaneers",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3tsxe1ANT_TE0guKXMTi7T4LdbfFANwmq6Htt-rnR9-DFE4Fx6IZL89wDewk"
-        },
-        {
-          "url": "https://www.thefantasyfootballers.com/news/650297/darren-waller-cleared-to-play-monday/",
-          "title": "Darren Waller Cleared to play Monday",
-          "publisher": "Fantasy Footballers Podcast",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl2GNmSz_rhheeuvcZFGPOu2Qrhwfya_r2i45-DcqcQVq6Kdk-HKqV3pmMR24"
-        },
-        {
-          "url": "https://www.rotowire.com/football/headlines/darren-waller-injury-limited-listing-thursday-649965",
-          "title": "Darren Waller Injury: Limited listing Thursday",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrgQkBmf3h6hiacBxTqiI1wgQc4iPCy3kRBEfgupqqQZFdrnET1B2q0Ftf9G0"
-        }
-      ]
-    },
-    {
-      "query": "fatou traore deported",
+      "query": "jim mora",
       "approx_searches": "1000+",
-      "published_at": "2026-11-30T23:20:00Z",
+      "published_at": "2026-12-01T00:30:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
-        "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
-        "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html"
+        "https://www.coloradoan.com/story/sports/csu/football/2026/11/29/colorado-state-football-enters-question-filled-offseason/92979273007/",
+        "https://www.on3.com/news/colorado-state-places-first-year-head-coach-jim-mora-on-administrative-leave/",
+        "https://www.denverpost.com/2026/11/28/jim-mora-csu-rams-boise-state-football-score/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZGLjIIsBb6mZKmPF-FB6bEkaFCJBK8nBOQPP64z2qwPUgafkPxlPFDZAi3kU",
+      "image_credit": "The Coloradoan",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
-          "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
-          "publisher": "The New York Times",
+          "url": "https://www.coloradoan.com/story/sports/csu/football/2026/11/29/colorado-state-football-enters-question-filled-offseason/92979273007/",
+          "title": "Tumultuous CSU season gives way to question-filled offseason | Opinion",
+          "publisher": "The Coloradoan",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZGLjIIsBb6mZKmPF-FB6bEkaFCJBK8nBOQPP64z2qwPUgafkPxlPFDZAi3kU"
         },
         {
-          "url": "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
-          "title": "The New York Times. . One mother’s sudden deportation to Sierra Leone, a country she had never been to, shattered an Iowa family. Her son, a 19-year-old named Esoumaila Diallo, dro",
-          "publisher": "Facebook",
+          "url": "https://www.on3.com/news/colorado-state-places-first-year-head-coach-jim-mora-on-administrative-leave/",
+          "title": "Colorado State places first-year head coach Jim Mora on administrative leave",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc5CClZfjWLM6e88pzao2rxT_jkbXoSO1IkOTgh96jZWt4Zkw1k5VvK7ZgnDY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxQkbfDQQFyi2mbd_Ifs0Ot675NmfH2xWp_hH6-Y8NcDrDuv4fCsXtTQJENO4"
         },
         {
-          "url": "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html",
-          "title": "Video: Their Mother Was Deported to Sierra Leone. She’d Never Been There.",
-          "publisher": "The New York Times",
+          "url": "https://www.denverpost.com/2026/11/28/jim-mora-csu-rams-boise-state-football-score/",
+          "title": "Keeler: Jim Mora’s CSU Rams players rush to coach’s defense after Boise State blowout",
+          "publisher": "The Denver Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKkk7UVkUKyPIaIh4x2KCgsjbXRFurjyh8N18ZhASmAg_RlxqG7RB-NGtPahY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeyY9lU0GN0VyczjTz4MzClpJaBvtWkd5Fx-T-0vzmEonXoUcUmxsoycfE8vA"
         }
       ]
     },
     {
-      "query": "marcel reed",
-      "approx_searches": "1000+",
-      "published_at": "2026-11-30T23:20:00Z",
+      "query": "shane buechele",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T00:30:00Z",
       "related_news_urls": [
-        "https://www.al.com/sports/2026/11/texas-am-quarterback-expected-to-enter-transfer-portal.html",
-        "https://clutchpoints.com/ncaa-football/texas-am-football-news-marcel-reed-expected-enter-ncaa-transfer-portal",
-        "https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/11/26/transfer-qb-gunnar-hensley-should-be-an-option-for-texas-am/92968589007/"
+        "https://www.buffalobills.com/news/bills-sign-qb-clayton-tune-to-the-practice-squad",
+        "https://www.buffalorumblings.com/buffalo-bills-news/146685/buffalo-bills-sign-quarterback-to-practice-squad",
+        "https://sports.yahoo.com/nfl/articles/bills-add-qb-clayton-tune-215652272.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREYIsvqrtfkBh5TjmPLnpgcBl4aAUXmKYviwJnv-VC7ZbHrdlXyMGrLuztSDw",
-      "image_credit": "AL.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGUp-N6TR0BR9A5f4by8LHdCIJd8KTZrasEuxc8XDiJAqHk7tQ_Ah3tbXNrWA",
+      "image_credit": "Buffalo Bills",
       "news": [
         {
-          "url": "https://www.al.com/sports/2026/11/texas-am-quarterback-expected-to-enter-transfer-portal.html",
-          "title": "Texas A&M quarterback expected to enter transfer portal",
+          "url": "https://www.buffalobills.com/news/bills-sign-qb-clayton-tune-to-the-practice-squad",
+          "title": "Bills sign QB Clayton Tune to the practice squad",
+          "publisher": "Buffalo Bills",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGUp-N6TR0BR9A5f4by8LHdCIJd8KTZrasEuxc8XDiJAqHk7tQ_Ah3tbXNrWA"
+        },
+        {
+          "url": "https://www.buffalorumblings.com/buffalo-bills-news/146685/buffalo-bills-sign-quarterback-to-practice-squad",
+          "title": "Bills sign quarterback to practice squad to replace Shane Buechele",
+          "publisher": "Buffalo Rumblings",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbSb9LsV0E4V_b_Qhi3iG5to9XmV5pNtEGO9nO11Zs77-hekHuzrjygP1UuMw"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/bills-add-qb-clayton-tune-215652272.html",
+          "title": "Bills add QB Clayton Tune to practice squad",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnXK_JLEwmrOO-UZNzABUGfiw1p7hONwlbbiyS535nWm0ndALgWLP1a4x8kX0"
+        }
+      ]
+    },
+    {
+      "query": "nocturne show",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T00:30:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66131726/?ref_=int_nwr_2",
+        "https://collider.com/12-12-12-apple-tv-streaming-success-november-2026/",
+        "https://www.imdb.com/fr/news/ni66130696/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCFQLmtDRWBGiFAjppTO7AKpPTeGoFBAzN8ZWx_Uv8fHzowulPc4uLXm1tKJY",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66131726/?ref_=int_nwr_2",
+          "title": "12 12 12 (TV Series 2026) Episode 4 Recap and Ending Explained: Why Did The Russians Kill The Accountant?",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCFQLmtDRWBGiFAjppTO7AKpPTeGoFBAzN8ZWx_Uv8fHzowulPc4uLXm1tKJY"
+        },
+        {
+          "url": "https://collider.com/12-12-12-apple-tv-streaming-success-november-2026/",
+          "title": "Apple TV Officially Scores a Worldwide No. 1 With Its New Crime Thriller",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlpD443zaG4W52ta4k7bRtQPEnF8r8hTwfx6V3H9UdZQb97Bb5h10YLfEkgMo"
+        },
+        {
+          "url": "https://www.imdb.com/fr/news/ni66130696/?ref_=nwc_art_perm",
+          "title": "5 TV Shows To Watch If You Like 12 12 12",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9IY1rxh68nAQ-Yyw5DEIfAR2Hg4rnOkEHK-Nbr94zQqr3rLHvtiYBXxDWEKU"
+        }
+      ]
+    },
+    {
+      "query": "the challenge",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T00:30:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/11/30/celebrity-news/the-challenge-star-tyler-duckworths-mom-makes-heartbreaking-revelation-after-sons-cause-of-death-is-determined/",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/27/tyler-duckworth-cause-of-death-the-challenge/92983418007/",
+        "https://www.al.com/life/2026/11/reality-tv-show-star-44-dead-cause-of-death-revealed.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUDROro2mSKCu0gnqGI4rZkM2hNGgkAHB0GnNc-RLLVE70YMoJOM-nfyVJXTk",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/11/30/celebrity-news/the-challenge-star-tyler-duckworths-mom-makes-heartbreaking-revelation-after-sons-cause-of-death-is-determined/",
+          "title": "‘The Challenge’ star Tyler Duckworth’s mom makes heartbreaking revelation after son’s cause of death is determined",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUDROro2mSKCu0gnqGI4rZkM2hNGgkAHB0GnNc-RLLVE70YMoJOM-nfyVJXTk"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/27/tyler-duckworth-cause-of-death-the-challenge/92983418007/",
+          "title": "'The Challenge' alum Tyler Duckworth's cause of death revealed",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSktSXUCgHnnwTMXvVAZZ_t5xQfIrIUyP-v3okDuyvxMvCgwJO8ihgKYmTVCDU"
+        },
+        {
+          "url": "https://www.al.com/life/2026/11/reality-tv-show-star-44-dead-cause-of-death-revealed.html",
+          "title": "Reality TV show star, 44, dead; Cause of death revealed",
           "publisher": "AL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREYIsvqrtfkBh5TjmPLnpgcBl4aAUXmKYviwJnv-VC7ZbHrdlXyMGrLuztSDw"
-        },
-        {
-          "url": "https://clutchpoints.com/ncaa-football/texas-am-football-news-marcel-reed-expected-enter-ncaa-transfer-portal",
-          "title": "Texas A&M football news: Marcel Reed expected to enter NCAA transfer portal",
-          "publisher": "ClutchPoints",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVCoFL6wE66ceU9fmdmANHVAe_cFNl-TLRtTjTiFm6JmWbp7Pj8BKKjq-EsE"
-        },
-        {
-          "url": "https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/11/26/transfer-qb-gunnar-hensley-should-be-an-option-for-texas-am/92968589007/",
-          "title": "Another QB option for Texas A&M has entered the transfer portal",
-          "publisher": "Aggies Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5F3u2b-kYMAmCbcwqwxxPoaDD6FS4sSavEPLV9h-xSoHhjbLLALICydWjznU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuT6r0Il3bErudnuGeoaQknj6xuGEu9MlwsgrYD0X0p43BRUNQEx8MxLo2VfA"
         }
       ]
     }
