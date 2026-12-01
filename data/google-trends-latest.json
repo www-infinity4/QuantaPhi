@@ -3,16 +3,121 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T10:35:58.079460Z",
+  "checked_at": "2026-12-01T11:01:51.194684Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "samira de stefano",
+      "query": "pentagon details record $1.5 trillion budget request",
       "approx_searches": "200+",
+      "published_at": "2026-12-01T10:30:00Z",
+      "related_news_urls": [
+        "https://www.militarytimes.com/news/pentagon-congress/2026/11/30/pentagon-comptroller-lacks-authority-to-enforce-fraud-prevention-policies-watchdog-finds/",
+        "https://www.thenation.com/article/politics/trump-pentagon-enrichment/",
+        "https://www.slashgear.com/2315119/us-military-lost-85-million-dollars-fighter-jet-parts/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8fUCkJAiX_Pvub1lMD0PqBzEPM_PIxQe5cq77dB9gFDbaUUjDh_dZ4ujtWgM",
+      "image_credit": "Military Times",
+      "news": [
+        {
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/11/30/pentagon-comptroller-lacks-authority-to-enforce-fraud-prevention-policies-watchdog-finds/",
+          "title": "Pentagon comptroller lacks authority to enforce fraud-prevention policies, watchdog finds",
+          "publisher": "Military Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8fUCkJAiX_Pvub1lMD0PqBzEPM_PIxQe5cq77dB9gFDbaUUjDh_dZ4ujtWgM"
+        },
+        {
+          "url": "https://www.thenation.com/article/politics/trump-pentagon-enrichment/",
+          "title": "The Trumps Have Turned the Pentagon Into Their Piggy Bank",
+          "publisher": "The Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB4Ou7bhl_7OF2M2dlZVEMXBJp7d33RMDDliU_9WbTWYGZ_kFud2EQ-bk6a_Y"
+        },
+        {
+          "url": "https://www.slashgear.com/2315119/us-military-lost-85-million-dollars-fighter-jet-parts/",
+          "title": "The US Military Can't Find $85M Worth Of Misplaced Fighter Jet Parts",
+          "publisher": "SlashGear",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL4OrRRTovOW-zdas76fFuyC1DxKn7E1NZEFjMBAt57s8XPfMdWRmEMNIrij8"
+        }
+      ]
+    },
+    {
+      "query": "mlb",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T10:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mlb/story/_/id/50643757/most-mlb-fans-oppose-losing-season-salary-cap-dispute",
+        "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
+        "https://www.nytimes.com/athletic/7824163/2026/11/30/mlb-lockout-explainer-basic-arguments-issues/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdpng21cV0vsl4JTeJIwNENsVMgZpE9Xa6mqpilXVlErayuT_c19xPqcKEqS4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mlb/story/_/id/50643757/most-mlb-fans-oppose-losing-season-salary-cap-dispute",
+          "title": "Poll: Most MLB fans support salary cap for competitive balance but oppose lockout",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdpng21cV0vsl4JTeJIwNENsVMgZpE9Xa6mqpilXVlErayuT_c19xPqcKEqS4"
+        },
+        {
+          "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
+          "title": "Here's where CBA negotiations stand ahead of Dec. 1 deadline",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv7Gb0v-eoPbxbmVwcv-WPc0-MZRWBPQd3-If3WGtG05qhO-Fj3zugXVHYxfo"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7824163/2026/11/30/mlb-lockout-explainer-basic-arguments-issues/",
+          "title": "The procrastinator’s guide to the MLB lockout: Your crash course on baseball’s labor dispute",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsw3cL_nnSCLzkv_CJ7uGnA8LrrLoWZwKa8yHH7dzKsyF6a3OXZ3iHC3chG_o"
+        }
+      ]
+    },
+    {
+      "query": "wwe raw results",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T10:30:00Z",
+      "related_news_urls": [
+        "https://www.wwe.com/shows/raw/2026-11-30",
+        "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026",
+        "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQka8tlR_Joclg3lwx37q7J9VDBvsvrWx9IbVdnXu99-UkTYLFJyf-GrzmoQcc",
+      "image_credit": "WWE",
+      "news": [
+        {
+          "url": "https://www.wwe.com/shows/raw/2026-11-30",
+          "title": "Raw results, Nov. 30, 2026: The 946 destroy Roman Reigns in brutal fashion",
+          "publisher": "WWE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQka8tlR_Joclg3lwx37q7J9VDBvsvrWx9IbVdnXu99-UkTYLFJyf-GrzmoQcc"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026",
+          "title": "WWE Raw Winners, Live Grades, Reaction and Highlights After Survivor Series WarGames 2026",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZY2BoIDvoMQIzMeD-5dav5t9DknYSsKf6kVOl3-prPfJfY2Eunj4rH7uQkJQ"
+        },
+        {
+          "url": "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/",
+          "title": "WWE Raw Results (11/30/2026): Roman Reigns Appears, Iyo Sky vs. Sol Ruca, Penta, 946, Chad Gable, More",
+          "publisher": "Fightful",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRETQdIYnng9xV8tY3eajpvbc0vLJdf-i5m8hZivoxFtWaLhs_kN_OsQ8CX6xY"
+        }
+      ]
+    },
+    {
+      "query": "samira de stefano",
+      "approx_searches": "100+",
       "published_at": "2026-12-01T10:20:00Z",
       "related_news_urls": [
         "https://robinhood.com/us/en/prediction-markets/tennis/events/c5e2dfd6-478a-40ea-875f-61ac2b873422/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/4d720497-b678-4fac-80ed-5251b0ef4552/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/3fbc099b-f21d-4e12-a38e-7e03a7e89fe2/",
         "https://robinhood.com/us/en/prediction-markets/tennis/events/aa167083-368a-476c-8dc3-d9a526a53dcc/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0RDSByaMPpgr2OYdItRQKSWR4UWX3df6LXN3EWpmLlhQ8RFK_UciNJwj9IqY",
@@ -26,11 +131,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0RDSByaMPpgr2OYdItRQKSWR4UWX3df6LXN3EWpmLlhQ8RFK_UciNJwj9IqY"
         },
         {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/4d720497-b678-4fac-80ed-5251b0ef4552/",
-          "title": "November 30, 2026: Lorenzo Giustino vs Hazem Naw Tennis Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/3fbc099b-f21d-4e12-a38e-7e03a7e89fe2/",
+          "title": "November 30, 2026: Jan Hrazdil vs Carlo Alberto Caniato Tennis Prediction Market",
           "publisher": "Robinhood",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSURnckNcAGdYmjuBeJXebJ-ZOZxW244ogp3bfLnDfH6NpsqRJkcnqnOhdLdLo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBpMidXK9Ex526cynWT19AZT1O5NJ5F8xkW2ZkgmfecECnTu-_BSWwiBx5Uzo"
         },
         {
           "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/aa167083-368a-476c-8dc3-d9a526a53dcc/",
@@ -43,7 +148,7 @@
     },
     {
       "query": "trump-xi summit",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T10:10:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/11/21/opinion/trump-xi-putin-summit-china-ai-democrats.html",
@@ -81,19 +186,19 @@
       "approx_searches": "100+",
       "published_at": "2026-12-01T10:10:00Z",
       "related_news_urls": [
-        "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/",
+        "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
         "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
-        "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+        "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG8SmmNCVRXFlGLIR-83-kGWpYk-t7WVp9nQtn_tYUJOLdRS5GrgpJFMWTk6c",
-      "image_credit": "Reuters",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3qkEpIFagN5im_MDBa_6ohtkAvpBk9hfaXh9pd2Kdsacs_m3vWNNKlxUv9Yc",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://www.reuters.com/world/europe/families-divided-estonia-shuts-border-with-russia-2026-11-30/",
-          "title": "Families divided as Estonia shuts border with Russia",
-          "publisher": "Reuters",
+          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
+          "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG8SmmNCVRXFlGLIR-83-kGWpYk-t7WVp9nQtn_tYUJOLdRS5GrgpJFMWTk6c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3qkEpIFagN5im_MDBa_6ohtkAvpBk9hfaXh9pd2Kdsacs_m3vWNNKlxUv9Yc"
         },
         {
           "url": "https://www.aljazeera.com/news/2026/12/1/why-is-estonia-closing-all-border-crossings-with-russia",
@@ -103,11 +208,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT08NJ5aVAMxbeVw4BKvItKTmopEx-8H0rraq4Vo8r0FlWLNerbClTi65TybMQ"
         },
         {
-          "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-          "title": "Estonia closes land border with Russia; explosions reported in Kyiv – Europe live",
-          "publisher": "The Guardian",
+          "url": "https://abcnews.com/International/us-nato-push-putin-estonian-foreign-minister-tells/story?id=138514057",
+          "title": "US and NATO need to 'push' Putin, Estonian foreign minister tells ABC News",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3qkEpIFagN5im_MDBa_6ohtkAvpBk9hfaXh9pd2Kdsacs_m3vWNNKlxUv9Yc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyAILWIzaCl0zoL7CPhVqv2yjiE3-ymBd2GQteS_N4X_A32iz1vPmw0NXKNfw"
         }
       ]
     },
@@ -116,19 +221,19 @@
       "approx_searches": "100+",
       "published_at": "2026-12-01T10:10:00Z",
       "related_news_urls": [
-        "https://swimswam.com/how-to-watch-the-2026-short-course-world-championships/",
+        "https://swimswam.com/2026-short-course-world-championships-day-1-prelims-live-recap/",
         "https://www.worldaquatics.com/news/4616675/swimming-stars-look-forward-to-short-course-showcase-at-iconic-water-cube",
         "https://www.reutersconnect.com/item/short-course-world-aquatics-swimming-championships-beijing-2026-swimming/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwUTJRU1M"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5AkZhBnBan8p_w3KtzRgBeFSaa7pmn2FydSiTk_CSY17ml-wdtdMULRylkag",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw9JKJC9kMg9D0JFwHshtE88-Ew1BToFvRRRQZeeNlVws9TsjA_fk2xnV5JII",
       "image_credit": "SwimSwam",
       "news": [
         {
-          "url": "https://swimswam.com/how-to-watch-the-2026-short-course-world-championships/",
-          "title": "How To Watch The 2026 Short Course World Championships",
+          "url": "https://swimswam.com/2026-short-course-world-championships-day-1-prelims-live-recap/",
+          "title": "2026 Short Course World Championships: Day 1 Prelims Live Recap",
           "publisher": "SwimSwam",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5AkZhBnBan8p_w3KtzRgBeFSaa7pmn2FydSiTk_CSY17ml-wdtdMULRylkag"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw9JKJC9kMg9D0JFwHshtE88-Ew1BToFvRRRQZeeNlVws9TsjA_fk2xnV5JII"
         },
         {
           "url": "https://www.worldaquatics.com/news/4616675/swimming-stars-look-forward-to-short-course-showcase-at-iconic-water-cube",
@@ -147,43 +252,8 @@
       ]
     },
     {
-      "query": "mlb news",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T10:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mlb/story/_/id/50643757/most-mlb-fans-oppose-losing-season-salary-cap-dispute",
-        "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
-        "https://www.nytimes.com/athletic/7824163/2026/11/30/mlb-lockout-explainer-basic-arguments-issues/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdpng21cV0vsl4JTeJIwNENsVMgZpE9Xa6mqpilXVlErayuT_c19xPqcKEqS4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mlb/story/_/id/50643757/most-mlb-fans-oppose-losing-season-salary-cap-dispute",
-          "title": "Poll: Most MLB fans support salary cap for competitive balance but oppose lockout",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdpng21cV0vsl4JTeJIwNENsVMgZpE9Xa6mqpilXVlErayuT_c19xPqcKEqS4"
-        },
-        {
-          "url": "https://www.mlb.com/news/where-do-cba-negotiations-stand-entering-dec-1-2026-deadline",
-          "title": "Here's where CBA negotiations stand ahead of Dec. 1 deadline",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv7Gb0v-eoPbxbmVwcv-WPc0-MZRWBPQd3-If3WGtG05qhO-Fj3zugXVHYxfo"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7824163/2026/11/30/mlb-lockout-explainer-basic-arguments-issues/",
-          "title": "The procrastinator’s guide to the MLB lockout: Your crash course on baseball’s labor dispute",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsw3cL_nnSCLzkv_CJ7uGnA8LrrLoWZwKa8yHH7dzKsyF6a3OXZ3iHC3chG_o"
-        }
-      ]
-    },
-    {
       "query": "new $2000 charitable tax deduction 2026",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T10:00:00Z",
       "related_news_urls": [
         "https://theconversation.com/more-americans-who-give-to-charity-before-the-year-ends-can-trim-their-2026-tax-bills-296572",
@@ -218,7 +288,7 @@
     },
     {
       "query": "youth sports",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T09:50:00Z",
       "related_news_urls": [
         "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
@@ -283,76 +353,6 @@
           "publisher": "iGamingFuture",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO0uBGMi7bGliTefyuAiZhqrqPWP-O9Byk0qEIHY4kGuZrRoviKtGnxbzO4uQ"
-        }
-      ]
-    },
-    {
-      "query": "fitness",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T09:40:00Z",
-      "related_news_urls": [
-        "https://www.womenshealthmag.com/uk/fitness/strength-training/a74562757/strength-training-strava-year-in-sport-2026/",
-        "https://press.strava.com/articles/fads-out-future-proofing-in-stravas-13th-year-in-sport-trend-report-reveals-strength-training-is-booming-as-gen-z-focuses-on-long-term-health",
-        "https://www.runnersworld.com/uk/news/a74529010/strave-data-core-strength/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyEx1jO-Jn_gKwzyevwZVCidO6Gempg-CteRhHg2m4BP1fzf9Dl26pyctBos8",
-      "image_credit": "Women's Health",
-      "news": [
-        {
-          "url": "https://www.womenshealthmag.com/uk/fitness/strength-training/a74562757/strength-training-strava-year-in-sport-2026/",
-          "title": "Strength training is up 50%, according to Strava's yearly report – here's how to get started at any age",
-          "publisher": "Women's Health",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyEx1jO-Jn_gKwzyevwZVCidO6Gempg-CteRhHg2m4BP1fzf9Dl26pyctBos8"
-        },
-        {
-          "url": "https://press.strava.com/articles/fads-out-future-proofing-in-stravas-13th-year-in-sport-trend-report-reveals-strength-training-is-booming-as-gen-z-focuses-on-long-term-health",
-          "title": "Fads Out, Future-Proofing In: Strava’s 13th Year in Sport Trend Report Reveals Strength Training Is Booming as Gen Z Focuses on Long-Term Health",
-          "publisher": "Strava",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWTgHnllyfOFiZhuNsjn2Y8-G-1dCmPdVQvognmsWDCoV8IFpHKIQy5yogP_o"
-        },
-        {
-          "url": "https://www.runnersworld.com/uk/news/a74529010/strave-data-core-strength/",
-          "title": "Strava data reveals 41% of ‘Boomers’ want better core strength – achieve it in 6 simple moves",
-          "publisher": "Runner's World",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh1hjXm3XumjjvQCDq-ZZzzn5fFBsUqtSowpwpa5D9KHiR4tBXRlsv2b61fAg"
-        }
-      ]
-    },
-    {
-      "query": "jobs",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T09:40:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
-        "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
-        "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqHR-yncwbv3LJU0RRwvmawbOfohbyP5t-lRyIAgmN_PLF4QKHMVibjo2stZY",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
-          "title": "Treasury yields inch higher as investors await jobs data",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqHR-yncwbv3LJU0RRwvmawbOfohbyP5t-lRyIAgmN_PLF4QKHMVibjo2stZY"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-30/treasuries-fall-as-traders-look-ahead-to-jobs-data-fed-meeting",
-          "title": "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU_tPBpuiFJLa9lR_si1ng4ZHImqauLg8NqwVRNqYa8eD-kx4_26p7L9YWn7E"
-        },
-        {
-          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93",
-          "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate-Hike Expectations",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQasuiLRFf4zSA6rYH5i7EDScSQbtgasQLEbxB2y9lI0WWzFHKHKHDG_iyG35o"
         }
       ]
     }
