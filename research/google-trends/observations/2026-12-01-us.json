@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T08:40:02.399619Z",
+  "checked_at": "2026-12-01T09:01:46.416884Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "fundraiser",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T08:40:00Z",
+      "related_news_urls": [
+        "https://wamu.org/story/26/11/24/this-holiday-season-as-need-grows-so-do-opportunities-to-lend-a-hand/",
+        "https://www.bozemandailychronicle.com/wire/business/nonprofits-emphasize-small-gifts-value-as-year-end-fundraisers-collide-with-persistent-high-prices/article_3b51008e-5da2-50c7-998f-a6d70573bb55.html",
+        "https://www.gjsentinel.com/news/us/nonprofits-emphasize-small-gifts-value-as-year-end-fundraisers-collide-with-persistent-high-prices/article_d25ce40b-7d8f-5d0e-93a2-434b0f514d0c.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjqzNxjqxn9UW4CdqSuvOhs2O9qSmbxKkeH2JWOV329iEX42CtYo4zDo1bcF8",
+      "image_credit": "WAMU",
+      "news": [
+        {
+          "url": "https://wamu.org/story/26/11/24/this-holiday-season-as-need-grows-so-do-opportunities-to-lend-a-hand/",
+          "title": "This holiday season, as need grows, so do opportunities to lend a hand",
+          "publisher": "WAMU",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjqzNxjqxn9UW4CdqSuvOhs2O9qSmbxKkeH2JWOV329iEX42CtYo4zDo1bcF8"
+        },
+        {
+          "url": "https://www.bozemandailychronicle.com/wire/business/nonprofits-emphasize-small-gifts-value-as-year-end-fundraisers-collide-with-persistent-high-prices/article_3b51008e-5da2-50c7-998f-a6d70573bb55.html",
+          "title": "Nonprofits emphasize small gifts' value as year-end fundraisers collide with persistent high prices",
+          "publisher": "Bozeman Daily Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdK0yAlnZVlnikIFZVbCo6uCqxEOZVmzstQ-GR-4KOp9Ly7ML2zZ08tfhsBvI"
+        },
+        {
+          "url": "https://www.gjsentinel.com/news/us/nonprofits-emphasize-small-gifts-value-as-year-end-fundraisers-collide-with-persistent-high-prices/article_d25ce40b-7d8f-5d0e-93a2-434b0f514d0c.html",
+          "title": "Nonprofits emphasize small gifts' value as year-end fundraisers collide with persistent high prices",
+          "publisher": "The Grand Junction Daily Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJcRUMhIq61zzVibWSwaz80qWzkmFHd4f8XHnUPBYG0DgvxVzvXSf9qbcbee0"
+        }
+      ]
+    },
+    {
+      "query": "el nino",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T08:40:00Z",
+      "related_news_urls": [
+        "https://www.king5.com/article/tech/science/environment/strongest-el-nio-on-record-may-be-building-but-northwest-snow-outlook-remains-unclear/281-aa835a6b-474e-44b0-b4ab-09429693f0fa",
+        "https://www.seattletimes.com/seattle-news/climate-lab/how-el-nino-shapes-our-seasons-a-wa-meteorologists-view-from-the-galapagos/",
+        "https://www.uppermichiganssource.com/2026/11/30/tv6-first-alert-winter-outlook-warmer-drier-winter-ahead-upper-michigan/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv6AnPyTQCFLOs2S9As2ALstU8hL6nnlVviIebJaD-1ArkxvgXPLOsxgR86LM",
+      "image_credit": "KING5.com",
+      "news": [
+        {
+          "url": "https://www.king5.com/article/tech/science/environment/strongest-el-nio-on-record-may-be-building-but-northwest-snow-outlook-remains-unclear/281-aa835a6b-474e-44b0-b4ab-09429693f0fa",
+          "title": "Strongest El Niño on record may be building, but Northwest snow outlook remains unclear",
+          "publisher": "KING5.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv6AnPyTQCFLOs2S9As2ALstU8hL6nnlVviIebJaD-1ArkxvgXPLOsxgR86LM"
+        },
+        {
+          "url": "https://www.seattletimes.com/seattle-news/climate-lab/how-el-nino-shapes-our-seasons-a-wa-meteorologists-view-from-the-galapagos/",
+          "title": "WA meteorologist travels to the heart of where El Niño occurs",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL4j3B-779sds1Kw1wgp1DX9XG70AWxVLYV3tEA9yo8PWfDe96y1fBCjrQrGc"
+        },
+        {
+          "url": "https://www.uppermichiganssource.com/2026/11/30/tv6-first-alert-winter-outlook-warmer-drier-winter-ahead-upper-michigan/",
+          "title": "TV6 First Alert Winter Outlook: A warmer, drier winter ahead for Upper Michigan",
+          "publisher": "Upper Michigan's Source",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxMzig2skvcjSlI0BiBlsJh6fKBVr40r69NKsiKu54X0jl2btZ42yJFwsl0io"
+        }
+      ]
+    },
+    {
+      "query": "qatar airways",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T08:30:00Z",
+      "related_news_urls": [
+        "https://deeparrival.com/news/qatar-airways-black-friday-sale-november-29-2026/",
+        "https://www.rustourismnews.com/2026/11/30/qatar-airways-launches-cyber-sale-with-up-to-25-off-us-flights/",
+        "https://upgradedpoints.com/news/qatar-airways-black-friday-sale-2026/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyRXkPlrC3dm5v61tM0InPBriWNYcVUOGwzlOHiIpmAqvrQcXMNbjdTsyCyDo",
+      "image_credit": "https://deeparrival.com/",
+      "news": [
+        {
+          "url": "https://deeparrival.com/news/qatar-airways-black-friday-sale-november-29-2026/",
+          "title": "Qatar Airways Black Friday Sale Ends Nov. 29 With Up to 25% Off",
+          "publisher": "https://deeparrival.com/",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyRXkPlrC3dm5v61tM0InPBriWNYcVUOGwzlOHiIpmAqvrQcXMNbjdTsyCyDo"
+        },
+        {
+          "url": "https://www.rustourismnews.com/2026/11/30/qatar-airways-launches-cyber-sale-with-up-to-25-off-us-flights/",
+          "title": "Qatar Airways Launches Cyber Sale With Up to 25% Off US Flights",
+          "publisher": "Rus Tourism News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqzVOn-RIEdWLjwsgq-ND8HuapTBN-lTVJeodJ6fxgSVsyRl1UcHIdpaSNS0w"
+        },
+        {
+          "url": "https://upgradedpoints.com/news/qatar-airways-black-friday-sale-2026/",
+          "title": "[Expired] Qatar Airways Black Friday Sale: Up to 25% off Flights From the U.S. [Book by November 29]",
+          "publisher": "Upgraded Points",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmIkDX_bBYZp6gEt6ZvLT87oYGOebM9k6pQHoLOlKY4ltYnCL-BjqNxWIXTC0"
+        }
+      ]
+    },
     {
       "query": "christina ricci",
       "approx_searches": "200+",
@@ -82,8 +187,8 @@
       "published_at": "2026-12-01T08:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/news/articles/c6174pld80rko",
-        "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
-        "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/"
+        "https://7news.com.au/news/vic/harry-styles-fan-hospitalised-after-horror-fall-at-melbourne-concert-c-23227625",
+        "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbCIA2mlvq6FrkXES49GqlPMHc9WZyYcUDwzj8WhpXZoDDYXY29orvclsEVVM",
       "image_credit": "BBC",
@@ -96,18 +201,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbCIA2mlvq6FrkXES49GqlPMHc9WZyYcUDwzj8WhpXZoDDYXY29orvclsEVVM"
         },
         {
+          "url": "https://7news.com.au/news/vic/harry-styles-fan-hospitalised-after-horror-fall-at-melbourne-concert-c-23227625",
+          "title": "Harry Styles fan hospitalised after horror fall at Melbourne concert",
+          "publisher": "7NEWS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBlAsNKrN7iQjVnMTZm8o_kK7zlilASzPEffJ8amJTuL7sZJQfJtRV3px2B6g"
+        },
+        {
           "url": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
           "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtnGT-ZSRux6okEO5SK9ykzsqAen2FdZ4EZCDRtiA5BYhM2iSmMxM5TuxQla0"
-        },
-        {
-          "url": "https://www.rollingstone.com/music/music-news/woman-hospitalized-fall-from-balcony-harry-styles-concert-1235665796/",
-          "title": "Woman Hospitalized After Falling From Balcony at Harry Styles’ Melbourne Concert",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8ttj8ucfi-s_6Fu6h1gOuA2U-qB9u8EXQAv5hprqVK7j3jKZIbe4mWE6MfPM"
         }
       ]
     },
@@ -116,33 +221,68 @@
       "approx_searches": "100+",
       "published_at": "2026-12-01T07:50:00Z",
       "related_news_urls": [
-        "https://kymkemp.com/2026/11/29/strong-winds-heavy-rain-to-sweep-across-the-north-coast-today/",
-        "https://hoodline.com/2026/11/wet-start-windy-finish-sacramento-set-for-gusty-sunny-midweek-break/",
-        "https://www.sacbee.com/news/weather-news/article318322873.html"
+        "https://cwibc.co.id/en/sacramento-winds-midweek-sunshine",
+        "https://www.mercurynews.com/2026/11/30/wind-advisory-affecting-delta-tuesday-and-wednesday-wind-gusts-reaching-45-mph/",
+        "https://www.mercedsunstar.com/news/weather-news/article318322392.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSviOML3W91mA3Gw2hNgDLrpe6ljAB541E6ngwf_nFswZSRIi-pvmpBeAvFSFA",
-      "image_credit": "Redheaded Blackbelt",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC0ugcPqk1Dsv4N_SqTNHpZHUlyjcujZCEnezb8q5SgbmHK0n3OpYQ76sa88Y",
+      "image_credit": "cwibc.co.id",
       "news": [
         {
-          "url": "https://kymkemp.com/2026/11/29/strong-winds-heavy-rain-to-sweep-across-the-north-coast-today/",
-          "title": "Strong Winds, Heavy Rain to Sweep Across the North Coast Today",
-          "publisher": "Redheaded Blackbelt",
+          "url": "https://cwibc.co.id/en/sacramento-winds-midweek-sunshine",
+          "title": "Sacramento Forecast Brings Strong Winds and Midweek Sunshine",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSviOML3W91mA3Gw2hNgDLrpe6ljAB541E6ngwf_nFswZSRIi-pvmpBeAvFSFA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC0ugcPqk1Dsv4N_SqTNHpZHUlyjcujZCEnezb8q5SgbmHK0n3OpYQ76sa88Y"
         },
         {
-          "url": "https://hoodline.com/2026/11/wet-start-windy-finish-sacramento-set-for-gusty-sunny-midweek-break/",
-          "title": "Sacramento Weather: Rain, Wind And A Brief Sunny Break",
-          "publisher": "Hoodline",
+          "url": "https://www.mercurynews.com/2026/11/30/wind-advisory-affecting-delta-tuesday-and-wednesday-wind-gusts-reaching-45-mph/",
+          "title": "Wind advisory affecting Delta Tuesday and Wednesday – wind gusts reaching 45 mph",
+          "publisher": "The Mercury News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaNz3N51qSf2N7P5qzIXh_3YPnLmBF3lhOS_MEErh1vt19Y2RxXqFPf1P45VE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRER-dmG0SiXQAw718bW2RFGXYbgnEus8_MMPuIKH9Jsx82biNnpSISie86pdo"
         },
         {
-          "url": "https://www.sacbee.com/news/weather-news/article318322873.html",
-          "title": "High wind warning affecting Southern California Tuesday - gusts could peak at 60 mph",
-          "publisher": "Sacramento Bee",
+          "url": "https://www.mercedsunstar.com/news/weather-news/article318322392.html",
+          "title": "Wind advisory affecting Southern California Tuesday",
+          "publisher": "Merced Sun-Star",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXf_2M9Fj51YoW4JlTsjf5JaqUGOKFYUsuP9qSgxvn-XwNWlx-G8xS-6DRbQ0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBaFuzNSpx2yzxLTJeSZu5uk2hZFkNQlJprj2QAM5ag9qPWoIsVYw89vbh4Po"
+        }
+      ]
+    },
+    {
+      "query": "singapore airlines",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T07:40:00Z",
+      "related_news_urls": [
+        "https://www.afr.com/life-and-luxury/travel/the-business-class-that-made-overnight-flying-seem-like-a-smart-idea-20261201-p61hu2",
+        "https://vocal.media/journal/singapore-airlines-unveils-s2-billion-cabin-overhaul-to-reclaim-premium-travel-crown",
+        "https://milelion.com/2026/11/30/singapore-airlines-new-seats-all-the-charging-options/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9KVOPjo4FZfTxOz59--_yXuZfxWyxz6cIIuxzUlqcjJ6uKz_hfC73VQj8AYU",
+      "image_credit": "AFR",
+      "news": [
+        {
+          "url": "https://www.afr.com/life-and-luxury/travel/the-business-class-that-made-overnight-flying-seem-like-a-smart-idea-20261201-p61hu2",
+          "title": "The business class that made overnight flying seem like a smart idea",
+          "publisher": "AFR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9KVOPjo4FZfTxOz59--_yXuZfxWyxz6cIIuxzUlqcjJ6uKz_hfC73VQj8AYU"
+        },
+        {
+          "url": "https://vocal.media/journal/singapore-airlines-unveils-s2-billion-cabin-overhaul-to-reclaim-premium-travel-crown",
+          "title": "Singapore Airlines Unveils S$2 Billion Cabin Overhaul to Reclaim Premium Travel Crown",
+          "publisher": "Vocal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaSNgGI0y7GJBdOAkdH7F_WcU1pvinSemHsk4lWQZdRiBSbh7tFs2Xvtcd1Mg"
+        },
+        {
+          "url": "https://milelion.com/2026/11/30/singapore-airlines-new-seats-all-the-charging-options/",
+          "title": "Singapore Airlines’ new seats: All the charging options",
+          "publisher": "The MileLion",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbNrfhj8Eso5yWA7hlK1JNjvoyPAW-mYMpXZDYU0Sgb05G6HxV3KZk4K4zB2o"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "CultBox",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4UwrUrTAN92Mbqy4A53r7_T9WxhWB1jNFKromivbYRMTKAJusH2O0jfBbHkw"
-        }
-      ]
-    },
-    {
-      "query": "detroit lions pr announcement goff gibbs",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T07:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/lions-jared-goff-jahmyr-gibbs-220703333.html",
-        "https://sidelionreport.com/grading-jared-goff-performance-detroit-lions-collapse-late-against-bears",
-        "https://www.reutersconnect.com/item/detroit-lions-quarterback-jared-goff-16-gets-a-wound-looked-at-during-the-first-half-of-the-nfl-game-against-the-chicago-bears/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0NTMxNTQ"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrP_5moUs3pjUM25bnsNa3bNkE1vNQOHUvgusSQOUIm-dx_ZzTqv_spkvAZxI",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/lions-jared-goff-jahmyr-gibbs-220703333.html",
-          "title": "Lions make Jared Goff and Jahmyr Gibbs announcement after crushing loss to Bears",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrP_5moUs3pjUM25bnsNa3bNkE1vNQOHUvgusSQOUIm-dx_ZzTqv_spkvAZxI"
-        },
-        {
-          "url": "https://sidelionreport.com/grading-jared-goff-performance-detroit-lions-collapse-late-against-bears",
-          "title": "Grading Jared Goff's performance as Lions collapse late against Bears",
-          "publisher": "SideLion Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS1VDORufGmn6Okiw1sqmwRhgDEgsY7R-SxGzpIQU2h83nJolpizT6lekhqOw"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/detroit-lions-quarterback-jared-goff-16-gets-a-wound-looked-at-during-the-first-half-of-the-nfl-game-against-the-chicago-bears/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0NTMxNTQ",
-          "title": "Licensable picture: Detroit Lions quarterback Jared Goff (16) gets a wound looked at during the first half of the NFL game against the Chicago Bears",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWEFomYAIHI5lWi683xWsujjJ5xOvVrxNd1QJGXLivioLtGditWX3wb7kImoc"
-        }
-      ]
-    },
-    {
-      "query": "sa vs ban",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T07:20:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview",
-        "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom",
-        "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/litton-targets-cwc27-build-up-against-south-africa"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview",
-          "title": "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58"
-        },
-        {
-          "url": "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom",
-          "title": "ODI series ripe for Bangladesh to end losing streak",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpYJe0kJI21pAjjZtcATwS_Zd0GzUBdvMcDHL4YamGLWSCAZg8_9Q6K58n4JM"
-        },
-        {
-          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/litton-targets-cwc27-build-up-against-south-africa",
-          "title": "Litton targets CWC27 build-up against South Africa",
-          "publisher": "ICC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMhOcGQz3y7CLTE296C_vRmiFOVoRgvHVmnvdtygqMhs-xRfsOPx6ELQfhXlw"
-        }
-      ]
-    },
-    {
-      "query": "nintendo switch cyber monday",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T07:00:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/select/shopping/nintendo-switch-cyber-monday-deals-2026-rcna611861",
-        "https://mashable.com/tech/cyber-monday-best-nintendo-switch-live-deals-2026",
-        "https://www.ign.com/articles/nintendo-switch-2-black-friday-deals-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7KO0oHqQYzdLP1HRZXX_hb2Ai-dYWhFcDpDsrrYCGedK90ktYY4S5WZYhDHo",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/select/shopping/nintendo-switch-cyber-monday-deals-2026-rcna611861",
-          "title": "The limited-edition Nintendo Switch Black Friday bundle is still on sale — shop before it’s sold out",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7KO0oHqQYzdLP1HRZXX_hb2Ai-dYWhFcDpDsrrYCGedK90ktYY4S5WZYhDHo"
-        },
-        {
-          "url": "https://mashable.com/tech/cyber-monday-best-nintendo-switch-live-deals-2026",
-          "title": "Cyber Monday Nintendo deals 2026: Switch 2 bundles, games",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4bYbzaE7inQbT9xttG0Et8PfTdNNkY6D6WMbmZmEt1eVspAyWTiqkqYExxe4"
-        },
-        {
-          "url": "https://www.ign.com/articles/nintendo-switch-2-black-friday-deals-2026",
-          "title": "Nintendo Switch 2 Black Friday 2026 Sale: Best Deals on Consoles, Games and Memory Cards",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwckRCHu2sqxYMc3Hj7psF1SL-idRrSfizhv8uvY1BdRrGj1VwkQQs1nRyCxU"
-        }
-      ]
-    },
-    {
-      "query": "ozempic",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T06:50:00Z",
-      "related_news_urls": [
-        "https://www.news-medical.net/news/20261130/How-semaglutide-and-tirzepatide-may-change-the-way-you-eat.aspx",
-        "https://www.medicaldaily.com/ozempic-zepbound-smaller-portions-protein-nutrition-481888",
-        "https://abcnews.com/Health/breast-cancer-patients-glp-1s-lower-cancer-recurrence/story?id=138530681"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtHMPUXinNrQK6ErJr2trpIeRtcxo7VEOXkHhzOFbP_wbTJ6DJZisgA1av9KE",
-      "image_credit": "News-Medical",
-      "news": [
-        {
-          "url": "https://www.news-medical.net/news/20261130/How-semaglutide-and-tirzepatide-may-change-the-way-you-eat.aspx",
-          "title": "How semaglutide and tirzepatide may change the way you eat",
-          "publisher": "News-Medical",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtHMPUXinNrQK6ErJr2trpIeRtcxo7VEOXkHhzOFbP_wbTJ6DJZisgA1av9KE"
-        },
-        {
-          "url": "https://www.medicaldaily.com/ozempic-zepbound-smaller-portions-protein-nutrition-481888",
-          "title": "Starting Ozempic or Zepbound? Most Users in a Small Study Ate Smaller Portions, so Protein Intake Matters",
-          "publisher": "Medical Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQo7mN43uMdwFnHs-wcjKkt6jgXVSM01kH9sBu_mVLK4f1UBN7KtVOO2bqHYT8"
-        },
-        {
-          "url": "https://abcnews.com/Health/breast-cancer-patients-glp-1s-lower-cancer-recurrence/story?id=138530681",
-          "title": "Breast cancer patients on GLP-1s had lower cancer recurrence, less likely to die from any cause: Study",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt4h_2hJvSGnuZZwOoElWJj72yrRxvW0R9BvG1D9icF0W4Ciek366EZHNj_g8"
         }
       ]
     }
