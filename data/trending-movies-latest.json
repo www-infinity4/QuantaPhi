@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-01T15:37:43.062440Z",
+  "checked_at": "2026-12-01T16:06:18.659783Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -17,7 +17,7 @@
       "poster": "https://i.ytimg.com/vi/1BMRuNyx6FQ/hqdefault.jpg",
       "google_trending": true,
       "trend_query": "the take",
-      "trend_checked_at": "2026-12-01T15:35:32.409968Z",
+      "trend_checked_at": "2026-12-01T16:01:59.995322Z",
       "trend_published_at": "2026-12-01T15:10:00Z",
       "approx_searches": "200+"
     },
