@@ -3,41 +3,76 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T09:01:46.416884Z",
+  "checked_at": "2026-12-01T09:37:26.836149Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "beach hazards statement",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T08:50:00Z",
+      "related_news_urls": [
+        "https://www.smcgov.org/parks/news/high-surf-flooding-through-wednesday-dec-2",
+        "https://www.ocregister.com/2026/11/30/orange-county-coast-and-san-diego-county-coastal-areas-under-a-high-surf-advisory-tuesday-and-wednesday/",
+        "https://www.sacbee.com/news/weather-news/article318321330.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT48---my4hO_L1elukfxsJpSZ4ggMvegXv1nwfwxFM0daP56KH5xR0jNfq_1U",
+      "image_credit": "County of San Mateo, CA",
+      "news": [
+        {
+          "url": "https://www.smcgov.org/parks/news/high-surf-flooding-through-wednesday-dec-2",
+          "title": "High Surf & Flooding Through Wednesday, Dec. 2",
+          "publisher": "County of San Mateo, CA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT48---my4hO_L1elukfxsJpSZ4ggMvegXv1nwfwxFM0daP56KH5xR0jNfq_1U"
+        },
+        {
+          "url": "https://www.ocregister.com/2026/11/30/orange-county-coast-and-san-diego-county-coastal-areas-under-a-high-surf-advisory-tuesday-and-wednesday/",
+          "title": "Orange County Coast and San Diego County Coastal Areas under a high surf advisory Tuesday and Wednesday",
+          "publisher": "Orange County Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqf-n8N_EPtqdwlIDbZvdrRZ7o0EhghvxkwaUW-Cs3FbrjQJ6288ATv8OWiWk"
+        },
+        {
+          "url": "https://www.sacbee.com/news/weather-news/article318321330.html",
+          "title": "Beach hazards statement issued by the NWS until Wednesday night",
+          "publisher": "Sacramento Bee",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb9kQP-9giTfusxMWPhcpNVhQWyECOBOvSSnDqlTAa0_fOVvfuAVpsizkaQTs"
+        }
+      ]
+    },
     {
       "query": "fundraiser",
       "approx_searches": "500+",
       "published_at": "2026-12-01T08:40:00Z",
       "related_news_urls": [
-        "https://wamu.org/story/26/11/24/this-holiday-season-as-need-grows-so-do-opportunities-to-lend-a-hand/",
-        "https://www.bozemandailychronicle.com/wire/business/nonprofits-emphasize-small-gifts-value-as-year-end-fundraisers-collide-with-persistent-high-prices/article_3b51008e-5da2-50c7-998f-a6d70573bb55.html",
-        "https://www.gjsentinel.com/news/us/nonprofits-emphasize-small-gifts-value-as-year-end-fundraisers-collide-with-persistent-high-prices/article_d25ce40b-7d8f-5d0e-93a2-434b0f514d0c.html"
+        "https://www.wzzm13.com/article/news/local/grand-rapids-pride-center-stays-open-after-raising-130000-in-emergency-fundraiser/69-bc5a64ce-2563-434d-8500-798f2e6fd36f",
+        "https://www.woodtv.com/news/grand-rapids/community-took-care-of-community-grand-rapids-pride-center-announces-it-will-remain-open/",
+        "https://www.newsbreak.com/13-on-your-side-524574/5039407387205-grand-rapids-pride-center-stays-open-exec-director-says-130-000-raised-in-emergency-fundraiser"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjqzNxjqxn9UW4CdqSuvOhs2O9qSmbxKkeH2JWOV329iEX42CtYo4zDo1bcF8",
-      "image_credit": "WAMU",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYnkDuHMmxuItAXGZsRBL9SqueqmAiwhyMWpZt1vO6coEL0aYJTYQZ-TDneUU",
+      "image_credit": "WZZM13.com",
       "news": [
         {
-          "url": "https://wamu.org/story/26/11/24/this-holiday-season-as-need-grows-so-do-opportunities-to-lend-a-hand/",
-          "title": "This holiday season, as need grows, so do opportunities to lend a hand",
-          "publisher": "WAMU",
+          "url": "https://www.wzzm13.com/article/news/local/grand-rapids-pride-center-stays-open-after-raising-130000-in-emergency-fundraiser/69-bc5a64ce-2563-434d-8500-798f2e6fd36f",
+          "title": "Grand Rapids Pride Center stays open after raising $130,000 in emergency fundraiser",
+          "publisher": "WZZM13.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjqzNxjqxn9UW4CdqSuvOhs2O9qSmbxKkeH2JWOV329iEX42CtYo4zDo1bcF8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYnkDuHMmxuItAXGZsRBL9SqueqmAiwhyMWpZt1vO6coEL0aYJTYQZ-TDneUU"
         },
         {
-          "url": "https://www.bozemandailychronicle.com/wire/business/nonprofits-emphasize-small-gifts-value-as-year-end-fundraisers-collide-with-persistent-high-prices/article_3b51008e-5da2-50c7-998f-a6d70573bb55.html",
-          "title": "Nonprofits emphasize small gifts' value as year-end fundraisers collide with persistent high prices",
-          "publisher": "Bozeman Daily Chronicle",
+          "url": "https://www.woodtv.com/news/grand-rapids/community-took-care-of-community-grand-rapids-pride-center-announces-it-will-remain-open/",
+          "title": "‘Community took care of community’: Grand Rapids Pride Center announces it will remain open",
+          "publisher": "WOODTV.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdK0yAlnZVlnikIFZVbCo6uCqxEOZVmzstQ-GR-4KOp9Ly7ML2zZ08tfhsBvI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY7Y7pMNIg80wngqYDYNw1Y1oi54HInEbsjPdm18J_ntAsomJXVy-z51Z4O_Q"
         },
         {
-          "url": "https://www.gjsentinel.com/news/us/nonprofits-emphasize-small-gifts-value-as-year-end-fundraisers-collide-with-persistent-high-prices/article_d25ce40b-7d8f-5d0e-93a2-434b0f514d0c.html",
-          "title": "Nonprofits emphasize small gifts' value as year-end fundraisers collide with persistent high prices",
-          "publisher": "The Grand Junction Daily Sentinel",
+          "url": "https://www.newsbreak.com/13-on-your-side-524574/5039407387205-grand-rapids-pride-center-stays-open-exec-director-says-130-000-raised-in-emergency-fundraiser",
+          "title": "Grand Rapids Pride Center stays open, exec. director says $130,000 raised in emergency fundraiser",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJcRUMhIq61zzVibWSwaz80qWzkmFHd4f8XHnUPBYG0DgvxVzvXSf9qbcbee0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBTXm7qUe83vy5Pfa3ZKHbCGKb1iF3VfrkVXePBlMrmPbRRD940BJZC0A50GU"
         }
       ]
     },
@@ -47,8 +82,8 @@
       "published_at": "2026-12-01T08:40:00Z",
       "related_news_urls": [
         "https://www.king5.com/article/tech/science/environment/strongest-el-nio-on-record-may-be-building-but-northwest-snow-outlook-remains-unclear/281-aa835a6b-474e-44b0-b4ab-09429693f0fa",
-        "https://www.seattletimes.com/seattle-news/climate-lab/how-el-nino-shapes-our-seasons-a-wa-meteorologists-view-from-the-galapagos/",
-        "https://www.uppermichiganssource.com/2026/11/30/tv6-first-alert-winter-outlook-warmer-drier-winter-ahead-upper-michigan/"
+        "https://www.ksl.com/article/news/us/super-el-nio-is-getting-stronger-heres-how-it-will-affect-global-regions/51648661",
+        "https://www.seattletimes.com/seattle-news/climate-lab/how-el-nino-shapes-our-seasons-a-wa-meteorologists-view-from-the-galapagos/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv6AnPyTQCFLOs2S9As2ALstU8hL6nnlVviIebJaD-1ArkxvgXPLOsxgR86LM",
       "image_credit": "KING5.com",
@@ -61,18 +96,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv6AnPyTQCFLOs2S9As2ALstU8hL6nnlVviIebJaD-1ArkxvgXPLOsxgR86LM"
         },
         {
+          "url": "https://www.ksl.com/article/news/us/super-el-nio-is-getting-stronger-heres-how-it-will-affect-global-regions/51648661",
+          "title": "Super El Niño is getting stronger. Here's how it will affect global regions",
+          "publisher": "KSL",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6tK7NcWhKOzKYhEdcsAxlmJ8SktMbzniPZOqhC4N85g-nZTJ280bNY0oX-5Q"
+        },
+        {
           "url": "https://www.seattletimes.com/seattle-news/climate-lab/how-el-nino-shapes-our-seasons-a-wa-meteorologists-view-from-the-galapagos/",
           "title": "WA meteorologist travels to the heart of where El Niño occurs",
           "publisher": "The Seattle Times",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL4j3B-779sds1Kw1wgp1DX9XG70AWxVLYV3tEA9yo8PWfDe96y1fBCjrQrGc"
-        },
-        {
-          "url": "https://www.uppermichiganssource.com/2026/11/30/tv6-first-alert-winter-outlook-warmer-drier-winter-ahead-upper-michigan/",
-          "title": "TV6 First Alert Winter Outlook: A warmer, drier winter ahead for Upper Michigan",
-          "publisher": "Upper Michigan's Source",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxMzig2skvcjSlI0BiBlsJh6fKBVr40r69NKsiKu54X0jl2btZ42yJFwsl0io"
         }
       ]
     },
@@ -116,19 +151,19 @@
       "approx_searches": "200+",
       "published_at": "2026-12-01T08:20:00Z",
       "related_news_urls": [
-        "https://www.tmz.com/2026/11/30/christina-ricci-files-another-restraining-order-against-ex-husband/",
+        "https://pagesix.com/2026/11/30/parents/christina-ricci-files-for-temporary-restraining-order-against-ex-husband-james-heerdegen/",
         "https://people.com/christina-ricci-files-request-for-restraining-order-against-ex-james-heerdegen-nearly-4-years-after-finalizing-divorce-report-12288658",
-        "https://pagesix.com/2026/11/30/parents/christina-ricci-files-for-temporary-restraining-order-against-ex-husband-james-heerdegen/"
+        "https://www.usatoday.com/story/entertainment/movies/2026/11/30/christina-ricci-restraining-order-james-heerdegen-son/93019225007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUbUWviPlSlkClQx4XhSawhdhxh2uLuQmM9Wwx31DS1bEDFhQMNOKd7Qu4tO4",
-      "image_credit": "TMZ",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReja_LooztmbzMklouxF_UYFyqDRNERRfZdw7f6w7J0Ac6tbQMCAULfNqjEQc",
+      "image_credit": "Page Six",
       "news": [
         {
-          "url": "https://www.tmz.com/2026/11/30/christina-ricci-files-another-restraining-order-against-ex-husband/",
-          "title": "Christina Ricci Files for Temporary Restraining Order Against Ex-Husband",
-          "publisher": "TMZ",
+          "url": "https://pagesix.com/2026/11/30/parents/christina-ricci-files-for-temporary-restraining-order-against-ex-husband-james-heerdegen/",
+          "title": "Christina Ricci files for restraining order against ex-husband, claims their son is ‘scared’ of his father",
+          "publisher": "Page Six",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUbUWviPlSlkClQx4XhSawhdhxh2uLuQmM9Wwx31DS1bEDFhQMNOKd7Qu4tO4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReja_LooztmbzMklouxF_UYFyqDRNERRfZdw7f6w7J0Ac6tbQMCAULfNqjEQc"
         },
         {
           "url": "https://people.com/christina-ricci-files-request-for-restraining-order-against-ex-james-heerdegen-nearly-4-years-after-finalizing-divorce-report-12288658",
@@ -138,17 +173,17 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGc5Ncfmzny9IcnhZr3Djaw_PawuYov0mvAwvaUMTKkTRAlAt3vXvkechQV18"
         },
         {
-          "url": "https://pagesix.com/2026/11/30/parents/christina-ricci-files-for-temporary-restraining-order-against-ex-husband-james-heerdegen/",
-          "title": "Christina Ricci files for restraining order against ex-husband, claims their son is ‘scared’ of his father",
-          "publisher": "Page Six",
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/11/30/christina-ricci-restraining-order-james-heerdegen-son/93019225007/",
+          "title": "Christina Ricci files for restraining order against ex-husband, cites son's fear",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReja_LooztmbzMklouxF_UYFyqDRNERRfZdw7f6w7J0Ac6tbQMCAULfNqjEQc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR67lYh7yh8hMjbupmmshkJSm8BHjZsYce64GUftwNqAPWfkVViYpWTKOV8xdY"
         }
       ]
     },
     {
       "query": "delimitation bill",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-01T08:10:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/news/world/articles/indias-modi-pushes-parliament-expansion-104841161.html",
@@ -183,7 +218,7 @@
     },
     {
       "query": "concerts",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-01T08:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/news/articles/c6174pld80rko",
@@ -213,6 +248,41 @@
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtnGT-ZSRux6okEO5SK9ykzsqAen2FdZ4EZCDRtiA5BYhM2iSmMxM5TuxQla0"
+        }
+      ]
+    },
+    {
+      "query": "tyrese haliburton",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T08:00:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/news/tyrese-haliburton-set-to-return-tuesday",
+        "https://www.espn.com/nba/story/_/id/50646923/pacers-haliburton-hamstring-set-return-16-game-absence",
+        "https://bleacherreport.com/articles/25537671-tyrese-haliburtons-return-pacers-revealed-new-injury-update-rumors"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNL8oc9LrQGXINWtJtaprAneXsrXsbA7oRybjCpZaznIo4gOn558e6SP2N4VA",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/news/tyrese-haliburton-set-to-return-tuesday",
+          "title": "Tyrese Haliburton set to return on Tuesday against Cavaliers",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNL8oc9LrQGXINWtJtaprAneXsrXsbA7oRybjCpZaznIo4gOn558e6SP2N4VA"
+        },
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50646923/pacers-haliburton-hamstring-set-return-16-game-absence",
+          "title": "Pacers' Haliburton (hamstring) set to return after 16-game absence",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPzc5vBe8dkxw9FdWZDHvCvjGBFithtav7e9Vjxjsjnwu3BvTEut5aTL9z6Pg"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25537671-tyrese-haliburtons-return-pacers-revealed-new-injury-update-rumors",
+          "title": "Tyrese Haliburton's Return to Pacers Revealed in New Injury Update Rumors",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo0msuscJH1_kDsDxxlMFRbWak4ToJL6V15f7awHCyHp7ZgNsg2hIxCF9fobI"
         }
       ]
     },
@@ -252,48 +322,13 @@
       ]
     },
     {
-      "query": "singapore airlines",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T07:40:00Z",
-      "related_news_urls": [
-        "https://www.afr.com/life-and-luxury/travel/the-business-class-that-made-overnight-flying-seem-like-a-smart-idea-20261201-p61hu2",
-        "https://vocal.media/journal/singapore-airlines-unveils-s2-billion-cabin-overhaul-to-reclaim-premium-travel-crown",
-        "https://milelion.com/2026/11/30/singapore-airlines-new-seats-all-the-charging-options/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9KVOPjo4FZfTxOz59--_yXuZfxWyxz6cIIuxzUlqcjJ6uKz_hfC73VQj8AYU",
-      "image_credit": "AFR",
-      "news": [
-        {
-          "url": "https://www.afr.com/life-and-luxury/travel/the-business-class-that-made-overnight-flying-seem-like-a-smart-idea-20261201-p61hu2",
-          "title": "The business class that made overnight flying seem like a smart idea",
-          "publisher": "AFR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9KVOPjo4FZfTxOz59--_yXuZfxWyxz6cIIuxzUlqcjJ6uKz_hfC73VQj8AYU"
-        },
-        {
-          "url": "https://vocal.media/journal/singapore-airlines-unveils-s2-billion-cabin-overhaul-to-reclaim-premium-travel-crown",
-          "title": "Singapore Airlines Unveils S$2 Billion Cabin Overhaul to Reclaim Premium Travel Crown",
-          "publisher": "Vocal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaSNgGI0y7GJBdOAkdH7F_WcU1pvinSemHsk4lWQZdRiBSbh7tFs2Xvtcd1Mg"
-        },
-        {
-          "url": "https://milelion.com/2026/11/30/singapore-airlines-new-seats-all-the-charging-options/",
-          "title": "Singapore Airlines’ new seats: All the charging options",
-          "publisher": "The MileLion",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbNrfhj8Eso5yWA7hlK1JNjvoyPAW-mYMpXZDYU0Sgb05G6HxV3KZk4K4zB2o"
-        }
-      ]
-    },
-    {
       "query": "las vegas weather",
       "approx_searches": "200+",
       "published_at": "2026-12-01T07:40:00Z",
       "related_news_urls": [
         "https://lasvegassun.com/news/2026/nov/30/soaking-storm-to-hit-las-vegas-and-region-up-to-23/",
-        "https://www.fox5vegas.com/2026/11/30/stormy-week-ahead-las-vegas/",
-        "https://www.reviewjournal.com/local/weather/flood-watch-issued-as-heavy-rain-heads-for-las-vegas-3920853/"
+        "https://www.reviewjournal.com/local/weather/flood-watch-issued-as-heavy-rain-heads-for-las-vegas-3920853/",
+        "https://www.8newsnow.com/weather/heavy-rain-thunderstorms-expected-in-las-vegas/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-ZQH55zisvh6Kx0crDVpIL-LDIbwQ3HX6etEw-oDwY8Kznyg3-E7zWnQYyk",
       "image_credit": "Las Vegas Sun",
@@ -306,53 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-ZQH55zisvh6Kx0crDVpIL-LDIbwQ3HX6etEw-oDwY8Kznyg3-E7zWnQYyk"
         },
         {
-          "url": "https://www.fox5vegas.com/2026/11/30/stormy-week-ahead-las-vegas/",
-          "title": "Flood Watch issued for Las Vegas as heavy rain moves in Tuesday evening",
-          "publisher": "FOX5 Vegas",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUl1XIjUBLq7e8oXcADwDQuU5dLXHtgCAd-h9YLZ3VS3K80PJxykV8ylcFso"
-        },
-        {
           "url": "https://www.reviewjournal.com/local/weather/flood-watch-issued-as-heavy-rain-heads-for-las-vegas-3920853/",
           "title": "Flood watch issued as heavy rain heads for Las Vegas",
           "publisher": "Las Vegas Review-Journal",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJbQM-gNGVgJXHg5ioGB7NcGhCfjbkFWx00i1aFXAlXh5tcmgvMND2GdxVce0"
-        }
-      ]
-    },
-    {
-      "query": "a24",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T07:40:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/11/sara-boustany-joins-martha-and-muhammad-a24-1237235330/",
-        "https://www.facebook.com/deadline/posts/the-bodys-sara-boustany-is-among-three-new-additions-to-martha-muhammad-the-new-/1508352877831714/",
-        "https://cultbox.co.uk/news/martha-muhammed-set-cast"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvP9kzbxeX2iVek8uN6YvD74t6M1txd8vPmFUWE8563hEgDjzDiybqdk7h0uI",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/11/sara-boustany-joins-martha-and-muhammad-a24-1237235330/",
-          "title": "Sara Boustany, Babou Ceesay & Laith Nakli Latest To Join Ramy Youssef’s A24 Comedy ‘Martha & Muhammad’",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvP9kzbxeX2iVek8uN6YvD74t6M1txd8vPmFUWE8563hEgDjzDiybqdk7h0uI"
         },
         {
-          "url": "https://www.facebook.com/deadline/posts/the-bodys-sara-boustany-is-among-three-new-additions-to-martha-muhammad-the-new-/1508352877831714/",
-          "title": "'The Body's Sara Boustany is among three new additions to 'Martha & Muhammad,' the new A24 comedy from Ramy Youssef. Read more below.",
-          "publisher": "Facebook",
+          "url": "https://www.8newsnow.com/weather/heavy-rain-thunderstorms-expected-in-las-vegas/",
+          "title": "Heavy rain, thunderstorms expected in Las Vegas",
+          "publisher": "KLAS 8 News Now",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKN4woS4Ioim_-BlhghsDKGwyQicea4EmQU0EpAjcAakTTAbnsIrSsMPuN3wk"
-        },
-        {
-          "url": "https://cultbox.co.uk/news/martha-muhammed-set-cast",
-          "title": "Martha & Muhammed set cast",
-          "publisher": "CultBox",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4UwrUrTAN92Mbqy4A53r7_T9WxhWB1jNFKromivbYRMTKAJusH2O0jfBbHkw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8EpRfYepTbt_oDxGLUnVgfcajniVTuaaH-pKxhj7nMWjNh6nINvJVIcaMG1k"
         }
       ]
     }
