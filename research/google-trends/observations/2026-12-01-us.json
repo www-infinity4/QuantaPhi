@@ -3,27 +3,27 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T18:40:13.279737Z",
+  "checked_at": "2026-12-01T19:02:02.181247Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
       "query": "lance taylor",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-01T18:20:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/maryland/article/with-jason-eck-seemingly-off-the-board-maryland-reportedly-has-new-top-choice-and-will-meet-with-a-new-name-293654799/",
+        "https://www.espn.com/college-football/story/_/id/50655789/sources-maryland-targeting-western-michigan-taylor-coach",
         "https://www.cbssports.com/college-football/news/maryland-hires-lance-taylor-terrapins-football-coach/",
-        "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/11/30/lance-taylor-maryland-football-coaching-candidate-search-jason-candle/93021456007/"
+        "https://247sports.com/college/maryland/article/with-jason-eck-seemingly-off-the-board-maryland-reportedly-has-new-top-choice-and-will-meet-with-a-new-name-293654799/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr2kNWLiFmiuioAL12Y2AO3OsGrJ9eOzy60jVcAKd8gNvezzZgN-ahF-UL5AE",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAvt_O3JPk0sMbnicGF_5eEkJ1QNrDyg1W1SYr6HivGg2t5JodKvjzPWrbtSk",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://247sports.com/college/maryland/article/with-jason-eck-seemingly-off-the-board-maryland-reportedly-has-new-top-choice-and-will-meet-with-a-new-name-293654799/",
-          "title": "With Jason Eck seemingly off the board, Maryland reportedly has new top choice and will meet with a new name",
-          "publisher": "247Sports",
+          "url": "https://www.espn.com/college-football/story/_/id/50655789/sources-maryland-targeting-western-michigan-taylor-coach",
+          "title": "Sources -- Maryland targeting Western Michigan's Taylor as coach",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr2kNWLiFmiuioAL12Y2AO3OsGrJ9eOzy60jVcAKd8gNvezzZgN-ahF-UL5AE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAvt_O3JPk0sMbnicGF_5eEkJ1QNrDyg1W1SYr6HivGg2t5JodKvjzPWrbtSk"
         },
         {
           "url": "https://www.cbssports.com/college-football/news/maryland-hires-lance-taylor-terrapins-football-coach/",
@@ -33,11 +33,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0p6knZE3pHB5LJW8WeOqSyOFLH2AmAENBREVF_MUqsQ6CCfBubfTEa2rnCkM"
         },
         {
-          "url": "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/11/30/lance-taylor-maryland-football-coaching-candidate-search-jason-candle/93021456007/",
-          "title": "Jason Eck is out. Here’s who has emerged as Maryland’s top coaching candidate",
-          "publisher": "USA Today",
+          "url": "https://247sports.com/college/maryland/article/with-jason-eck-seemingly-off-the-board-maryland-reportedly-has-new-top-choice-and-will-meet-with-a-new-name-293654799/",
+          "title": "With Jason Eck seemingly off the board, Maryland reportedly has new top choice and will meet with a new name",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSunERK73QMtk9h4oYqncQirXz3wFPeI827JZLbPQSRO8m8WAB1K-j1dvi2BDw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr2kNWLiFmiuioAL12Y2AO3OsGrJ9eOzy60jVcAKd8gNvezzZgN-ahF-UL5AE"
+        }
+      ]
+    },
+    {
+      "query": "lil durk bond",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T18:20:00Z",
+      "related_news_urls": [
+        "https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839/",
+        "https://www.yahoo.com/entertainment/music/articles/lil-durk-lawyer-says-rapper-183637327.html",
+        "https://www.hotnewhiphop.com/1017411-lil-durk-granted-conditional-release-hip-hop-news"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTELt8Z3nxAGG7m3gYcAXZqt-B-lalkC_vxZ37JJPhzo-CUzP6mns01CY26U0s",
+      "image_credit": "Rolling Stone",
+      "news": [
+        {
+          "url": "https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839/",
+          "title": "Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest",
+          "publisher": "Rolling Stone",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTELt8Z3nxAGG7m3gYcAXZqt-B-lalkC_vxZ37JJPhzo-CUzP6mns01CY26U0s"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/articles/lil-durk-lawyer-says-rapper-183637327.html",
+          "title": "Lil Durk’s Lawyer Says Rapper Is ‘Very Aware of the Fight on His Behalf’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRftoYT5Deg2c-pfpPZvQISMcBKZ2D_ZwKIH7Bfqv3v2i3Q75Cy6gmS93LYdwk"
+        },
+        {
+          "url": "https://www.hotnewhiphop.com/1017411-lil-durk-granted-conditional-release-hip-hop-news",
+          "title": "Lil Durk's Bail Request Conditionally Granted, Judge Demands Revised Bond Package And Strict House Arrest Terms",
+          "publisher": "HotNewHipHop",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqanu6mrYKZ_FFzmHna7-V9jU9RBpLa7AinTD76o0oFRAHT2P9HKnxqPKSTwU"
         }
       ]
     },
@@ -153,9 +188,9 @@
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
         "https://www.ncaa.com/news/football/article/2026-11-29/college-football-playoff-rankings-predictions-what-2026s-fifth-cfp-top-25-bracket",
-        "https://www.nytimes.com/athletic/7825825/2026/12/01/college-football-playoff-bubble-iowa-alabama-usc/"
+        "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-prediction-top-25-week-14-2026-alabama-iowa/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr-2IJjA8sDeSFvPQFaTuXMoxhPgxDbiNUZCpMthyvYfaILBLHIHaHqmvsRG0",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaHz0MZWznnFX0eWmShCMaKlK46pryVFQp7RLQ5W95QygL2g68n9_XMysizA",
       "image_credit": "ESPN",
       "news": [
         {
@@ -163,7 +198,7 @@
           "title": "Who's on the College Football Playoff bubble ahead of committee's fifth ranking?",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr-2IJjA8sDeSFvPQFaTuXMoxhPgxDbiNUZCpMthyvYfaILBLHIHaHqmvsRG0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaHz0MZWznnFX0eWmShCMaKlK46pryVFQp7RLQ5W95QygL2g68n9_XMysizA"
         },
         {
           "url": "https://www.ncaa.com/news/football/article/2026-11-29/college-football-playoff-rankings-predictions-what-2026s-fifth-cfp-top-25-bracket",
@@ -173,11 +208,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSX0_TorgVH859toHokw3lnZ7nkBNmVv4Xrotl3XOtUKgs44s3Qo4Pe0fVSxgA"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7825825/2026/12/01/college-football-playoff-bubble-iowa-alabama-usc/",
-          "title": "Iowa, Alabama or USC? The cases for the last at-large bid: College Football Playoff Bubble Watch",
-          "publisher": "The New York Times",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-prediction-top-25-week-14-2026-alabama-iowa/",
+          "title": "College Football Playoff Rankings prediction: Alabama vs. Iowa debate at forefront of penultimate top 25",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA13brEy708Lf8XfgOaNsNB_PoYZQvP1jJUvrDU53RUqJMK8bG6wh6ulWVq4k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSASl2RrI_Ac2VFq9RAIT2xGw-J4YVhN92IQH3m4op04sCXJQnYwPW3JCQrm0c"
         }
       ]
     },
@@ -221,68 +256,68 @@
       "approx_searches": "500+",
       "published_at": "2026-12-01T17:40:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/iowa/longformarticle/iowa-football-college-football-playoff-projected-rankings-conference-championship-week-293688540/",
-        "https://www.kcci.com/article/iowa-knocked-out-of-big-ten-championship-after-washington-upends-oregon/74555897",
-        "https://sports.yahoo.com/college-football/articles/where-hawkeyes-land-tuesday-college-155501644.html"
+        "https://www.espn.com/watch/player/_/id/50655591",
+        "https://247sports.com/college/iowa/board/102334/contents/kirk-ferentz-on-pat-mcafee-show--293698811/",
+        "https://www.usatoday.com/story/sports/ncaaf/2026/12/01/college-football-most-underpaid-coaches-kirk-ferentz-morgan-scalley-jason-eck-salary/92877148007/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgBF3Z3-ukCFKU74Z3QQe1S59nHJE4BEu8s_ZfKaxGz84bIUwwuwUMOps4yHw",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA4OrE2QyR2pgII-90MdIfJAEN5aT4RJ5brrTXkt45arl6B00nd4Wna4RzwJQ",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://247sports.com/college/iowa/longformarticle/iowa-football-college-football-playoff-projected-rankings-conference-championship-week-293688540/",
-          "title": "Where Iowa Is Projected To Land In College Football Playoff Rankings Entering Conference Championship Week",
+          "url": "https://www.espn.com/watch/player/_/id/50655591",
+          "title": "Kirk Ferentz tell McAfee why he worries about the future of college football",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA4OrE2QyR2pgII-90MdIfJAEN5aT4RJ5brrTXkt45arl6B00nd4Wna4RzwJQ"
+        },
+        {
+          "url": "https://247sports.com/college/iowa/board/102334/contents/kirk-ferentz-on-pat-mcafee-show--293698811/",
+          "title": "Kirk Ferentz on Pat McAfee Show",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgBF3Z3-ukCFKU74Z3QQe1S59nHJE4BEu8s_ZfKaxGz84bIUwwuwUMOps4yHw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS64eE1nm4GgUlUsEDvKWkh6JGQWJ5IL9QKo9ySUzC97IqbR0gXRLNlCox8m7I"
         },
         {
-          "url": "https://www.kcci.com/article/iowa-knocked-out-of-big-ten-championship-after-washington-upends-oregon/74555897",
-          "title": "Iowa knocked out of Big Ten Championship after Washington upends Oregon",
-          "publisher": "KCCI",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/01/college-football-most-underpaid-coaches-kirk-ferentz-morgan-scalley-jason-eck-salary/92877148007/",
+          "title": "College football’s most underpaid coaches: 5 delivering massive bang for the buck",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRth3CBfJuPCCZoUe-x7ilNMfI0RahhJBqGcO-aIA3TvDOWXNFUs76YT-6fSO8"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/where-hawkeyes-land-tuesday-college-155501644.html",
-          "title": "Where Will the Hawkeyes Land in Tuesday’s College Football Playoff Rankings?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYwrECcHeAE8XruEi9pBpCumFvCA1Fzgpzs6XKseF_dmL2PXX8O6v1fy9HYuQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvxLvvky1lP_5Z8WgtDRFv8dxlUrvRvEMndWUODH8bwXEMFqpsRueEfFYsdWQ"
         }
       ]
     },
     {
       "query": "arrest",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-01T17:30:00Z",
       "related_news_urls": [
-        "https://abc7ny.com/post/javits-frimpong-murder-second-teen-arrested-bronx-student/20107011/",
-        "https://www.nydailynews.com/2026/12/01/second-arrest-made-in-shooting-death-of-javits-frimpong-15-ambushed-walking-to-bronx-school/",
-        "https://www.fox5ny.com/news/javits-frimpong-fatal-shooting-bronx-3-teens-charged"
+        "https://www.nbcnews.com/news/us-news/video-shows-ice-officer-dragging-man-california-grocery-store-others-c-rcna612176",
+        "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html",
+        "https://abc7.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHaiz21veMZCOGb-gw5FPGCR08diN3CA4va1ardQddrKeh4C8bV8Ld3EGTGQM",
-      "image_credit": "ABC7 New York",
+      "image_url": null,
+      "image_credit": "NBC News",
       "news": [
         {
-          "url": "https://abc7ny.com/post/javits-frimpong-murder-second-teen-arrested-bronx-student/20107011/",
-          "title": "Javits Frimpong killing: Two more teens charged with murder",
-          "publisher": "ABC7 New York",
+          "url": "https://www.nbcnews.com/news/us-news/video-shows-ice-officer-dragging-man-california-grocery-store-others-c-rcna612176",
+          "title": "Video shows ICE officer dragging man from California grocery store as others cling to his legs",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHaiz21veMZCOGb-gw5FPGCR08diN3CA4va1ardQddrKeh4C8bV8Ld3EGTGQM"
+          "image_url": null
         },
         {
-          "url": "https://www.nydailynews.com/2026/12/01/second-arrest-made-in-shooting-death-of-javits-frimpong-15-ambushed-walking-to-bronx-school/",
-          "title": "Final two suspects arrested in shooting death of Javits Frimpong, 15-year-old Bronx student",
-          "publisher": "New York Daily News",
+          "url": "https://www.nytimes.com/2026/11/30/us/ice-agent-california-grocery-store-raid.html",
+          "title": "Video Shows Man Dragged From California Market During Immigration Raid",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShZL7FiRo7m7J2d-coQ0z_lYZx_SbM1RWqp4DyAghjF2H_E5VyoERIN2eStcQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7P_3ukPPkuXVIeS5SbXg9dTl19B6enBKfYPcEqMHmTZqeA8sGM1PLNudvmTs"
         },
         {
-          "url": "https://www.fox5ny.com/news/javits-frimpong-fatal-shooting-bronx-3-teens-charged",
-          "title": "3 teens now charged in Bronx murder of Javits Frimpong, 15, NYPD says",
-          "publisher": "FOX 5 New York",
+          "url": "https://abc7.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
+          "title": "ICE agents drag man from Lamont, California grocery store in viral video",
+          "publisher": "ABC7 Los Angeles",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSijN6s61UWUJ1S70IEMbW3PIUJ2D49vxuD1_oLKx-BQJGtdG0T5-UDU-TnaQk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc"
         }
       ]
     },
@@ -318,41 +353,6 @@
           "publisher": "MLB.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUFJ-l4r0YfUSSdL2QXrkd7iBAs46BAf6vosGJ_ib_R79V3AjkpL8SywgvoGE"
-        }
-      ]
-    },
-    {
-      "query": "antequera vs levante",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T17:20:00Z",
-      "related_news_urls": [
-        "https://www.superdeporte.es/levante-ud/2026/12/01/once-elegidos-luis-castro-segunda-137069575.html",
-        "https://cadenaser.com/andalucia/2026/12/01/la-carta-viral-del-antequera-cf-para-pedir-permiso-en-el-trabajo-para-salir-antes-y-vivir-la-historica-cita-copera-ser-antequera/",
-        "https://www.levanteud.com/noticias/antequerano-y-levante-dos-caminos-que-se-cruzaron-en-segunda-b"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe2iLR2_iqAg-GWdmfSmySm4bIw0R2bUrNU5q7YZ1vTEyKx7cuBGq7Q7FC9Cs",
-      "image_credit": "Superdeporte",
-      "news": [
-        {
-          "url": "https://www.superdeporte.es/levante-ud/2026/12/01/once-elegidos-luis-castro-segunda-137069575.html",
-          "title": "Los once elegidos por Luís Castro para la segunda ronda de Copa del Rey",
-          "publisher": "Superdeporte",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe2iLR2_iqAg-GWdmfSmySm4bIw0R2bUrNU5q7YZ1vTEyKx7cuBGq7Q7FC9Cs"
-        },
-        {
-          "url": "https://cadenaser.com/andalucia/2026/12/01/la-carta-viral-del-antequera-cf-para-pedir-permiso-en-el-trabajo-para-salir-antes-y-vivir-la-historica-cita-copera-ser-antequera/",
-          "title": "La carta viral del Antequera CF para pedir permiso en el trabajo para salir antes y vivir la histórica cita copera",
-          "publisher": "Cadena SER",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSoCpPAr3NhOTiKLomEigAOLsDaXCH22juH2ftKlk0kitbGaMD5E72DVK4zrU"
-        },
-        {
-          "url": "https://www.levanteud.com/noticias/antequerano-y-levante-dos-caminos-que-se-cruzaron-en-segunda-b",
-          "title": "Antequerano y Levante, dos caminos que se cruzaron en Segunda B",
-          "publisher": "Levante UD | Web Oficial",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlvRW3xhxAbsvdJkA7rDNNrqM6zk40tqllNV6naAtWY8gRijYLxybQ8aYYiLw"
         }
       ]
     }
