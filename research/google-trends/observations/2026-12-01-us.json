@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-01T00:01:58.784499Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "thunder vs nets",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T23:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/okc-thunder-must-treat-nets-180003887.html",
+        "https://www.netsdaily.com/nets-game-previews/116844/brooklyn-nets-oklahoma-city-thunder-preview-shai-gilgeous-alexander-julius-randle",
+        "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/11/30/thunder-vs-nets-live-updates-highlights-for-mondays-game/93023141007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHylQXUi4QwavjuHxSKr3SHGpSZ-lVeCUH56y3GFEmWSeN9Mh8UXpIdppea9s",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/okc-thunder-must-treat-nets-180003887.html",
+          "title": "OKC Thunder Must Treat Nets Matchups as Must-Win Games",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHylQXUi4QwavjuHxSKr3SHGpSZ-lVeCUH56y3GFEmWSeN9Mh8UXpIdppea9s"
+        },
+        {
+          "url": "https://www.netsdaily.com/nets-game-previews/116844/brooklyn-nets-oklahoma-city-thunder-preview-shai-gilgeous-alexander-julius-randle",
+          "title": "Nets vs. Thunder preview: Brooklyn chases first winning streak against depleted OKC",
+          "publisher": "NetsDaily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROGGG4UT7nj-G_svzuGfIP2QECTbQo3wyhsxwfchIzMMXZfTjpQvBld6UNIIs"
+        },
+        {
+          "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/11/30/thunder-vs-nets-live-updates-highlights-for-mondays-game/93023141007/",
+          "title": "Thunder vs. Nets: Live updates, highlights for Monday's game",
+          "publisher": "OKC Thunder Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSREXlFlqQeEK8gDkOHnKV9Arc6LRMhkw8Z8qCwy2BaznU9rjAxpnVsr58aAxI"
+        }
+      ]
+    },
+    {
+      "query": "supreme court",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:40:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+        "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059",
+        "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTudQFvW3D-Rm8ERxoQ-U-9BJWn3PvhRVn0uwK0hOJItPbZdLqVQ7hg0Zl9vuo",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+          "title": "WATCH: The Supreme Court case that could change America’s gun laws",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTudQFvW3D-Rm8ERxoQ-U-9BJWn3PvhRVn0uwK0hOJItPbZdLqVQ7hg0Zl9vuo"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059",
+          "title": "Should AR-15s be banned? Debate rages in a big week for the Supreme Court.",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUe7FzPLE3hR271QHNio6sZPPgAWZM3h5OPMfZVeVamVxvxD1K9eC6543aOtE"
+        },
+        {
+          "url": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
+          "title": "What's at stake in the Supreme Court's review of AR-15 bans",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo6xypJ1DUs_OqrmnebPgWn_Ir4hAA-Z73C1vcg4pUMeD1q79U3B2Ix4xPn54"
+        }
+      ]
+    },
+    {
+      "query": "blackhawks vs jets",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/betting/articles/blackhawks-vs-jets-prediction-pick-183651545.html",
+        "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-november-30-2026",
+        "https://www.nytimes.com/athletic/7825286/2026/11/30/blackhawks-vs-jets-stream-how-to-watch-nov-30/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH7VsQeuGmAa6AbFqalGZnWWXYOmfkEr9yNfJo1-I67Dct5Os1OnMgpTVz25s",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/betting/articles/blackhawks-vs-jets-prediction-pick-183651545.html",
+          "title": "Blackhawks vs Jets Prediction, Pick, NHL Odds for Monday, November 30",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH7VsQeuGmAa6AbFqalGZnWWXYOmfkEr9yNfJo1-I67Dct5Os1OnMgpTVz25s"
+        },
+        {
+          "url": "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-november-30-2026",
+          "title": "Blackhawks at Jets projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7825286/2026/11/30/blackhawks-vs-jets-stream-how-to-watch-nov-30/",
+          "title": "How to watch Blackhawks vs. Jets: TV channel and streaming options for November 30 - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4EKovVQG3MKOBiMnn6a_xN6hmXwqr3dig3fIQyLsEbHhXq6jziH1UIDNN92U"
+        }
+      ]
+    },
+    {
+      "query": "flyers vs maple leafs",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/flyers/news/rav4-things-flyers-maple-leafs-x1159",
+        "https://sports.yahoo.com/betting/articles/flyers-vs-maple-leafs-prediction-124659134.html",
+        "https://www.nytimes.com/athletic/7825259/2026/11/30/flyers-vs-maple-leafs-stream-how-to-watch-nov-30/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm6gbXgQfKPDbhVQdZUL-dGjS8p37A72URfeP3276NN4EJnNzzThQoawTn4sA",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/flyers/news/rav4-things-flyers-maple-leafs-x1159",
+          "title": "RAV4 Things: Flyers @ Maple Leafs",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm6gbXgQfKPDbhVQdZUL-dGjS8p37A72URfeP3276NN4EJnNzzThQoawTn4sA"
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/articles/flyers-vs-maple-leafs-prediction-124659134.html",
+          "title": "Flyers vs Maple Leafs Prediction, Pick, NHL Odds for Monday, November 30",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScrx53wKXcwTkfeIttlIXnu89Rc7egYIeaPpycDENNJsglm9M9aLqB3XGwc-M"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7825259/2026/11/30/flyers-vs-maple-leafs-stream-how-to-watch-nov-30/",
+          "title": "How to watch Flyers vs. Maple Leafs: TV channel and streaming options for November 30",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyPfcMqFXJLzbzMS4eraNFOnXgOWEcEpuhzQ8e1KliGMmD9FuC3sPQsZo4fc8"
+        }
+      ]
+    },
+    {
+      "query": "chicago",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:40:00Z",
+      "related_news_urls": [
+        "https://chicago.suntimes.com/music/2026/11/30/northerly-island-concert-venue-huntington-bank-pavilion-live-nation-contract-chicago-music",
+        "https://www.wbez.org/wbez-newsletter/2026/11/30/the-rundown-the-chicago-park-districts-live-nation-deal",
+        "https://chicago.suntimes.com/morning-edition/2026/11/30/huntington-bank-pavilion-northerly-island-paycheck-protection-program-chicago-public-schools"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO9_ujfwsPS4Bfwm5rYOzcYNsjZnTACYnF3dJZpuoMQqoHR4G8oED0h-1UwiY",
+      "image_credit": "Chicago Sun-Times",
+      "news": [
+        {
+          "url": "https://chicago.suntimes.com/music/2026/11/30/northerly-island-concert-venue-huntington-bank-pavilion-live-nation-contract-chicago-music",
+          "title": "Future of Northerly Island concert venue weighed after questions over Live Nation deal",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO9_ujfwsPS4Bfwm5rYOzcYNsjZnTACYnF3dJZpuoMQqoHR4G8oED0h-1UwiY"
+        },
+        {
+          "url": "https://www.wbez.org/wbez-newsletter/2026/11/30/the-rundown-the-chicago-park-districts-live-nation-deal",
+          "title": "The Rundown: The Chicago Park District’s Live Nation deal",
+          "publisher": "WBEZ Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD6cEdTxQjSWmPyCdtp2UIJKOpsLsJjqUYtC9mSoond02NMIKE8ACk9uRtguQ"
+        },
+        {
+          "url": "https://chicago.suntimes.com/morning-edition/2026/11/30/huntington-bank-pavilion-northerly-island-paycheck-protection-program-chicago-public-schools",
+          "title": "What's next for Northerly Island's concert venue?",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiN6MI1S99tl_bScjtcQoFFXag1JBhTtUhx_GnFHlpATVdSn1g__Fr-In-yWA"
+        }
+      ]
+    },
+    {
+      "query": "bryce young",
+      "approx_searches": "500+",
+      "published_at": "2026-11-30T23:40:00Z",
+      "related_news_urls": [
+        "https://www.tvinsider.com/swooon/1315316/bryce-young-girlfriend-breanne-beatty-relationship-history/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-trevor-lawrence-jonathan-taylor-among-nominees-for-art-rooney-sportsmanship-award",
+        "https://sports.yahoo.com/nfl/articles/bills-announce-josh-allen-news-222444362.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwG3iWthouo37R4MWDTJ-e9m3UlR5BwNne3s2tkKsiXSVdPujkeKdy3gZR7As",
+      "image_credit": "TV Insider",
+      "news": [
+        {
+          "url": "https://www.tvinsider.com/swooon/1315316/bryce-young-girlfriend-breanne-beatty-relationship-history/",
+          "title": "Bryce Young's Girlfriend: Rumored Breanne Beatty Romance and Myra Gordon Split",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwG3iWthouo37R4MWDTJ-e9m3UlR5BwNne3s2tkKsiXSVdPujkeKdy3gZR7As"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-trevor-lawrence-jonathan-taylor-among-nominees-for-art-rooney-sportsmanship-award",
+          "title": "Josh Allen, Trevor Lawrence, Jonathan Taylor among nominees for Art Rooney Sportsmanship Award",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReorp14-RNFqqqPCvD0OVriq9LUnToyxFOL-fqRsCx_FJaYnfmySQDYEn9fpU"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/bills-announce-josh-allen-news-222444362.html",
+          "title": "Bills Announce Josh Allen News Before Patriots Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtRv6afAaUy_Pm-GWRahO5nSVROEcqMARqTjX0AZM9wnP0vYEMDqVFjaO4MYs"
+        }
+      ]
+    },
+    {
+      "query": "hurricanes vs rangers",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T23:30:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/hurricanes/news/projected-lineup-november-30-at-ny-rangers",
+        "https://sports.yahoo.com/betting/articles/hurricanes-vs-rangers-prediction-pick-122415761.html",
+        "https://www.nytimes.com/athletic/7825261/2026/11/30/hurricanes-vs-rangers-stream-how-to-watch-nov-30/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTAdfc7LnPlFv5gDOoyPTPS0Zg2Awzy-K4-pJxlIHuYt2B7xsifpAculDon5s",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-november-30-at-ny-rangers",
+          "title": "Projected Lineup: November 30 at NY Rangers",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTAdfc7LnPlFv5gDOoyPTPS0Zg2Awzy-K4-pJxlIHuYt2B7xsifpAculDon5s"
+        },
+        {
+          "url": "https://sports.yahoo.com/betting/articles/hurricanes-vs-rangers-prediction-pick-122415761.html",
+          "title": "Hurricanes vs Rangers Prediction, Pick, NHL Odds for Monday, November 30",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNCWbZR6ITXtk6qr-Xbuf8AAZFp2LYMQG3DelmUkSRCEgyK_EZoKi5WZAEIyk"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7825261/2026/11/30/hurricanes-vs-rangers-stream-how-to-watch-nov-30/",
+          "title": "How to watch Hurricanes vs. Rangers: TV channel and streaming options for November 30",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtYa6xRf6Gfr-ObfGqhVYpekCU6QszFxqeusmJJZvL0_9XogOKtkJoK81EJdQ"
+        }
+      ]
+    },
+    {
+      "query": "darren waller",
+      "approx_searches": "200+",
+      "published_at": "2026-11-30T23:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/panthers-could-unleash-two-underrated-190003100.html",
+        "https://www.thefantasyfootballers.com/news/650297/darren-waller-cleared-to-play-monday/",
+        "https://www.rotowire.com/football/headlines/darren-waller-injury-limited-listing-thursday-649965"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3tsxe1ANT_TE0guKXMTi7T4LdbfFANwmq6Htt-rnR9-DFE4Fx6IZL89wDewk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/panthers-could-unleash-two-underrated-190003100.html",
+          "title": "Panthers Could Unleash Two Underrated Weapons Against Buccaneers",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3tsxe1ANT_TE0guKXMTi7T4LdbfFANwmq6Htt-rnR9-DFE4Fx6IZL89wDewk"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/650297/darren-waller-cleared-to-play-monday/",
+          "title": "Darren Waller Cleared to play Monday",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl2GNmSz_rhheeuvcZFGPOu2Qrhwfya_r2i45-DcqcQVq6Kdk-HKqV3pmMR24"
+        },
+        {
+          "url": "https://www.rotowire.com/football/headlines/darren-waller-injury-limited-listing-thursday-649965",
+          "title": "Darren Waller Injury: Limited listing Thursday",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrgQkBmf3h6hiacBxTqiI1wgQc4iPCy3kRBEfgupqqQZFdrnET1B2q0Ftf9G0"
+        }
+      ]
+    },
+    {
+      "query": "fatou traore deported",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+        "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
+        "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+          "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4"
+        },
+        {
+          "url": "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
+          "title": "The New York Times. . One mother’s sudden deportation to Sierra Leone, a country she had never been to, shattered an Iowa family. Her son, a 19-year-old named Esoumaila Diallo, dro",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc5CClZfjWLM6e88pzao2rxT_jkbXoSO1IkOTgh96jZWt4Zkw1k5VvK7ZgnDY"
+        },
+        {
+          "url": "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html",
+          "title": "Video: Their Mother Was Deported to Sierra Leone. She’d Never Been There.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKkk7UVkUKyPIaIh4x2KCgsjbXRFurjyh8N18ZhASmAg_RlxqG7RB-NGtPahY"
+        }
+      ]
+    },
+    {
+      "query": "marcel reed",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:20:00Z",
+      "related_news_urls": [
+        "https://www.al.com/sports/2026/11/texas-am-quarterback-expected-to-enter-transfer-portal.html",
+        "https://clutchpoints.com/ncaa-football/texas-am-football-news-marcel-reed-expected-enter-ncaa-transfer-portal",
+        "https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/11/26/transfer-qb-gunnar-hensley-should-be-an-option-for-texas-am/92968589007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREYIsvqrtfkBh5TjmPLnpgcBl4aAUXmKYviwJnv-VC7ZbHrdlXyMGrLuztSDw",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/sports/2026/11/texas-am-quarterback-expected-to-enter-transfer-portal.html",
+          "title": "Texas A&M quarterback expected to enter transfer portal",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREYIsvqrtfkBh5TjmPLnpgcBl4aAUXmKYviwJnv-VC7ZbHrdlXyMGrLuztSDw"
+        },
+        {
+          "url": "https://clutchpoints.com/ncaa-football/texas-am-football-news-marcel-reed-expected-enter-ncaa-transfer-portal",
+          "title": "Texas A&M football news: Marcel Reed expected to enter NCAA transfer portal",
+          "publisher": "ClutchPoints",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVCoFL6wE66ceU9fmdmANHVAe_cFNl-TLRtTjTiFm6JmWbp7Pj8BKKjq-EsE"
+        },
+        {
+          "url": "https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/11/26/transfer-qb-gunnar-hensley-should-be-an-option-for-texas-am/92968589007/",
+          "title": "Another QB option for Texas A&M has entered the transfer portal",
+          "publisher": "Aggies Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5F3u2b-kYMAmCbcwqwxxPoaDD6FS4sSavEPLV9h-xSoHhjbLLALICydWjznU"
+        }
+      ]
+    }
+  ]
+}

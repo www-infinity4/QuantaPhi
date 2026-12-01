@@ -3,348 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-11-30T23:31:18.030271Z",
+  "checked_at": "2026-12-01T00:01:58.784499Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "blue jackets vs penguins",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T23:10:00Z",
+      "query": "thunder vs nets",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T23:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/betting/articles/blue-jackets-vs-penguins-prediction-182418618.html",
-        "https://www.nhl.com/bluejackets/news/game-preview-113026",
-        "https://www.pensburgh.com/penguins-lines-game-time-watch/83792/game-preview-columbus-blue-jackets-pittsburgh-penguins-11-30-2026"
+        "https://sports.yahoo.com/nba/articles/okc-thunder-must-treat-nets-180003887.html",
+        "https://www.netsdaily.com/nets-game-previews/116844/brooklyn-nets-oklahoma-city-thunder-preview-shai-gilgeous-alexander-julius-randle",
+        "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/11/30/thunder-vs-nets-live-updates-highlights-for-mondays-game/93023141007/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoC4PoSArxE5pEBwvp5LauqkX-C70NaFg3Q0v9gSua5EVEfYHxQGGJm34t_00",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHylQXUi4QwavjuHxSKr3SHGpSZ-lVeCUH56y3GFEmWSeN9Mh8UXpIdppea9s",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/betting/articles/blue-jackets-vs-penguins-prediction-182418618.html",
-          "title": "Blue Jackets vs Penguins Prediction, Pick, NHL Odds for Monday, November 30",
+          "url": "https://sports.yahoo.com/nba/articles/okc-thunder-must-treat-nets-180003887.html",
+          "title": "OKC Thunder Must Treat Nets Matchups as Must-Win Games",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoC4PoSArxE5pEBwvp5LauqkX-C70NaFg3Q0v9gSua5EVEfYHxQGGJm34t_00"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHylQXUi4QwavjuHxSKr3SHGpSZ-lVeCUH56y3GFEmWSeN9Mh8UXpIdppea9s"
         },
         {
-          "url": "https://www.nhl.com/bluejackets/news/game-preview-113026",
-          "title": "Game Preview: Battling in the Burgh",
+          "url": "https://www.netsdaily.com/nets-game-previews/116844/brooklyn-nets-oklahoma-city-thunder-preview-shai-gilgeous-alexander-julius-randle",
+          "title": "Nets vs. Thunder preview: Brooklyn chases first winning streak against depleted OKC",
+          "publisher": "NetsDaily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROGGG4UT7nj-G_svzuGfIP2QECTbQo3wyhsxwfchIzMMXZfTjpQvBld6UNIIs"
+        },
+        {
+          "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/11/30/thunder-vs-nets-live-updates-highlights-for-mondays-game/93023141007/",
+          "title": "Thunder vs. Nets: Live updates, highlights for Monday's game",
+          "publisher": "OKC Thunder Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSREXlFlqQeEK8gDkOHnKV9Arc6LRMhkw8Z8qCwy2BaznU9rjAxpnVsr58aAxI"
+        }
+      ]
+    },
+    {
+      "query": "supreme court",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:40:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+        "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059",
+        "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTudQFvW3D-Rm8ERxoQ-U-9BJWn3PvhRVn0uwK0hOJItPbZdLqVQ7hg0Zl9vuo",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+          "title": "WATCH: The Supreme Court case that could change America’s gun laws",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTudQFvW3D-Rm8ERxoQ-U-9BJWn3PvhRVn0uwK0hOJItPbZdLqVQ7hg0Zl9vuo"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059",
+          "title": "Should AR-15s be banned? Debate rages in a big week for the Supreme Court.",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUe7FzPLE3hR271QHNio6sZPPgAWZM3h5OPMfZVeVamVxvxD1K9eC6543aOtE"
+        },
+        {
+          "url": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
+          "title": "What's at stake in the Supreme Court's review of AR-15 bans",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo6xypJ1DUs_OqrmnebPgWn_Ir4hAA-Z73C1vcg4pUMeD1q79U3B2Ix4xPn54"
+        }
+      ]
+    },
+    {
+      "query": "blackhawks vs jets",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/betting/articles/blackhawks-vs-jets-prediction-pick-183651545.html",
+        "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-november-30-2026",
+        "https://www.nytimes.com/athletic/7825286/2026/11/30/blackhawks-vs-jets-stream-how-to-watch-nov-30/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH7VsQeuGmAa6AbFqalGZnWWXYOmfkEr9yNfJo1-I67Dct5Os1OnMgpTVz25s",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/betting/articles/blackhawks-vs-jets-prediction-pick-183651545.html",
+          "title": "Blackhawks vs Jets Prediction, Pick, NHL Odds for Monday, November 30",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH7VsQeuGmAa6AbFqalGZnWWXYOmfkEr9yNfJo1-I67Dct5Os1OnMgpTVz25s"
+        },
+        {
+          "url": "https://www.nhl.com/news/chicago-blackhawks-winnipeg-jets-game-preview-november-30-2026",
+          "title": "Blackhawks at Jets projected lineups",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo9RArotZnZ2wFSoXsKk3lHvEKXcWlvXcjua0I3wZCzb4MwGxKsrVTI2P1zvI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://www.pensburgh.com/penguins-lines-game-time-watch/83792/game-preview-columbus-blue-jackets-pittsburgh-penguins-11-30-2026",
-          "title": "Game Preview: Columbus Blue Jackets @ Pittsburgh Penguins 11/30/2026",
-          "publisher": "PensBurgh",
+          "url": "https://www.nytimes.com/athletic/7825286/2026/11/30/blackhawks-vs-jets-stream-how-to-watch-nov-30/",
+          "title": "How to watch Blackhawks vs. Jets: TV channel and streaming options for November 30 - The Athletic",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSif76YD9-jFpCHIbbvgh0doP4bkAfgE7yetDWX8V6t3LFX1WQQpk4OjLGEB9I"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4EKovVQG3MKOBiMnn6a_xN6hmXwqr3dig3fIQyLsEbHhXq6jziH1UIDNN92U"
         }
       ]
     },
     {
-      "query": "rider vs uconn",
-      "approx_searches": "500+",
-      "published_at": "2026-11-30T23:10:00Z",
+      "query": "flyers vs maple leafs",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:40:00Z",
       "related_news_urls": [
-        "https://www.ctinsider.com/sports/uconn-mens-basketball/article/how-to-watch-uconn-vs-rider-time-tv-lineups-22554933.php",
-        "https://sports.yahoo.com/mens-college-basketball/articles/uconn-mens-basketball-vs-rider-213044902.html",
-        "https://www.cbssports.com/betting/news/uconn-rider-prediction-odds-start-time-2026-college-basketball-picks-november-30/"
+        "https://www.nhl.com/flyers/news/rav4-things-flyers-maple-leafs-x1159",
+        "https://sports.yahoo.com/betting/articles/flyers-vs-maple-leafs-prediction-124659134.html",
+        "https://www.nytimes.com/athletic/7825259/2026/11/30/flyers-vs-maple-leafs-stream-how-to-watch-nov-30/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCfwmEMVimhlG8LvDyDSNy4FbDZs3OY2U9yb8kcGHqeZL1AefjTHCFWeEpFEY",
-      "image_credit": "CT Insider",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm6gbXgQfKPDbhVQdZUL-dGjS8p37A72URfeP3276NN4EJnNzzThQoawTn4sA",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.ctinsider.com/sports/uconn-mens-basketball/article/how-to-watch-uconn-vs-rider-time-tv-lineups-22554933.php",
-          "title": "How to watch UConn men's basketball vs. Rider: Time, TV and more",
-          "publisher": "CT Insider",
+          "url": "https://www.nhl.com/flyers/news/rav4-things-flyers-maple-leafs-x1159",
+          "title": "RAV4 Things: Flyers @ Maple Leafs",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCfwmEMVimhlG8LvDyDSNy4FbDZs3OY2U9yb8kcGHqeZL1AefjTHCFWeEpFEY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm6gbXgQfKPDbhVQdZUL-dGjS8p37A72URfeP3276NN4EJnNzzThQoawTn4sA"
         },
         {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/uconn-mens-basketball-vs-rider-213044902.html",
-          "title": "UConn men's basketball vs Rider | Live updates",
+          "url": "https://sports.yahoo.com/betting/articles/flyers-vs-maple-leafs-prediction-124659134.html",
+          "title": "Flyers vs Maple Leafs Prediction, Pick, NHL Odds for Monday, November 30",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5__sxh7d7ETCNbMtGEOoHBQgUUQY1jvVKYp2069Udn7_vCn5EWkaFvvGmvss"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScrx53wKXcwTkfeIttlIXnu89Rc7egYIeaPpycDENNJsglm9M9aLqB3XGwc-M"
         },
         {
-          "url": "https://www.cbssports.com/betting/news/uconn-rider-prediction-odds-start-time-2026-college-basketball-picks-november-30/",
-          "title": "UConn vs. Rider prediction, odds, time: 2026 college basketball picks for Nov. 30 by proven model",
-          "publisher": "CBS Sports",
+          "url": "https://www.nytimes.com/athletic/7825259/2026/11/30/flyers-vs-maple-leafs-stream-how-to-watch-nov-30/",
+          "title": "How to watch Flyers vs. Maple Leafs: TV channel and streaming options for November 30",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0M0nFJHMHZ1_d7RFfg4SDyBoXMmyIdVPGCs3XoLNhZ7xdSZWna_zXNIdfmyg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyPfcMqFXJLzbzMS4eraNFOnXgOWEcEpuhzQ8e1KliGMmD9FuC3sPQsZo4fc8"
         }
       ]
     },
     {
-      "query": "burger king snoopy meal",
+      "query": "chicago",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:40:00Z",
+      "related_news_urls": [
+        "https://chicago.suntimes.com/music/2026/11/30/northerly-island-concert-venue-huntington-bank-pavilion-live-nation-contract-chicago-music",
+        "https://www.wbez.org/wbez-newsletter/2026/11/30/the-rundown-the-chicago-park-districts-live-nation-deal",
+        "https://chicago.suntimes.com/morning-edition/2026/11/30/huntington-bank-pavilion-northerly-island-paycheck-protection-program-chicago-public-schools"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO9_ujfwsPS4Bfwm5rYOzcYNsjZnTACYnF3dJZpuoMQqoHR4G8oED0h-1UwiY",
+      "image_credit": "Chicago Sun-Times",
+      "news": [
+        {
+          "url": "https://chicago.suntimes.com/music/2026/11/30/northerly-island-concert-venue-huntington-bank-pavilion-live-nation-contract-chicago-music",
+          "title": "Future of Northerly Island concert venue weighed after questions over Live Nation deal",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO9_ujfwsPS4Bfwm5rYOzcYNsjZnTACYnF3dJZpuoMQqoHR4G8oED0h-1UwiY"
+        },
+        {
+          "url": "https://www.wbez.org/wbez-newsletter/2026/11/30/the-rundown-the-chicago-park-districts-live-nation-deal",
+          "title": "The Rundown: The Chicago Park District’s Live Nation deal",
+          "publisher": "WBEZ Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD6cEdTxQjSWmPyCdtp2UIJKOpsLsJjqUYtC9mSoond02NMIKE8ACk9uRtguQ"
+        },
+        {
+          "url": "https://chicago.suntimes.com/morning-edition/2026/11/30/huntington-bank-pavilion-northerly-island-paycheck-protection-program-chicago-public-schools",
+          "title": "What's next for Northerly Island's concert venue?",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiN6MI1S99tl_bScjtcQoFFXag1JBhTtUhx_GnFHlpATVdSn1g__Fr-In-yWA"
+        }
+      ]
+    },
+    {
+      "query": "bryce young",
       "approx_searches": "500+",
-      "published_at": "2026-11-30T23:10:00Z",
+      "published_at": "2026-11-30T23:40:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/lifestyle/food-drink/articles/tried-burger-king-peanuts-menu-212452539.html",
-        "https://www.ocregister.com/2026/11/30/burger-king-and-peanuts-holiday-collaboration-welcomes-snoopy-the-gang/",
-        "https://sporked.com/article/burger-king-peanuts-pack-review/"
+        "https://www.tvinsider.com/swooon/1315316/bryce-young-girlfriend-breanne-beatty-relationship-history/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-trevor-lawrence-jonathan-taylor-among-nominees-for-art-rooney-sportsmanship-award",
+        "https://sports.yahoo.com/nfl/articles/bills-announce-josh-allen-news-222444362.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8E7IB7BgryQNVSW1aXTgTsLRN48gfnACOsC3CwvOeHwoDwylN69eZ66MWvJo",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwG3iWthouo37R4MWDTJ-e9m3UlR5BwNne3s2tkKsiXSVdPujkeKdy3gZR7As",
+      "image_credit": "TV Insider",
       "news": [
         {
-          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/tried-burger-king-peanuts-menu-212452539.html",
-          "title": "I Tried Burger King’s New Peanuts Menu—And It Deserves Its Own Holiday Special",
-          "publisher": "Yahoo",
+          "url": "https://www.tvinsider.com/swooon/1315316/bryce-young-girlfriend-breanne-beatty-relationship-history/",
+          "title": "Bryce Young's Girlfriend: Rumored Breanne Beatty Romance and Myra Gordon Split",
+          "publisher": "TV Insider",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8E7IB7BgryQNVSW1aXTgTsLRN48gfnACOsC3CwvOeHwoDwylN69eZ66MWvJo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwG3iWthouo37R4MWDTJ-e9m3UlR5BwNne3s2tkKsiXSVdPujkeKdy3gZR7As"
         },
         {
-          "url": "https://www.ocregister.com/2026/11/30/burger-king-and-peanuts-holiday-collaboration-welcomes-snoopy-the-gang/",
-          "title": "Burger King and ‘Peanuts’ holiday collaboration welcomes Snoopy & the gang",
-          "publisher": "Orange County Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxi7pFpLQPfth5stf7JZ-3UV47L3TJqpRWkzBfyKdDih0RymhpEKHmRqEGhxY"
-        },
-        {
-          "url": "https://sporked.com/article/burger-king-peanuts-pack-review/",
-          "title": "I Got an Early Preview of Burger King’s Peanut Pack – Here’s My Verdict",
-          "publisher": "Sporked",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVdAJmB30iN312YCyTzWjrBrp8HXtpoti3UVHzSCqA-xz4x27o4a18Hfzv79U"
-        }
-      ]
-    },
-    {
-      "query": "prison",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T23:10:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/national-security/2026/11/30/alabama-settles-with-doj-over-allegations-widespread-prison-abuse/",
-        "https://whnt.com/news/alabama-news/us-department-of-justice-reaches-settlement-with-alabama-department-of-corrections/",
-        "https://www.al.com/news/2026/11/long-awaited-showdown-over-alabamas-cruel-prisons-set-to-kick-off-in-federal-court.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh5hu_lOhUq8b2Uyqnoz9rvm1c4fpgUEbHxTQJXkUQHbTqq0lSwm7jxRmY3L0",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/national-security/2026/11/30/alabama-settles-with-doj-over-allegations-widespread-prison-abuse/",
-          "title": "Alabama settles with DOJ over allegations of widespread prison abuse",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh5hu_lOhUq8b2Uyqnoz9rvm1c4fpgUEbHxTQJXkUQHbTqq0lSwm7jxRmY3L0"
-        },
-        {
-          "url": "https://whnt.com/news/alabama-news/us-department-of-justice-reaches-settlement-with-alabama-department-of-corrections/",
-          "title": "U.S. Department of Justice reaches settlement with Alabama over prison conditions lawsuit",
-          "publisher": "WHNT.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1kTqfZ9YLtZe_jQMz8dxOphVlOA1b37trqJC5abRhh9UGZjuTw7fgit9LiyA"
-        },
-        {
-          "url": "https://www.al.com/news/2026/11/long-awaited-showdown-over-alabamas-cruel-prisons-set-to-kick-off-in-federal-court.html",
-          "title": "DOJ reaches settlement with Alabama as historic prison trial set to begin",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmm3FwJu8PGcVPbTl8ZiJZGd-PYgA5YZ-N2VatQ_sW-rKJ8tZ04owJiNSl5HM"
-        }
-      ]
-    },
-    {
-      "query": "airline",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T23:10:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/travel/budget-airline-unleashes-399-all-you-can-fly-pass-one-big-catch",
-        "https://www.thetravel.com/frontier-airlines-gowild-annual-pass-2027-black-friday-cyber-week-deal-launch/",
-        "https://www.newsbreak.com/hot-99-1-520587/5033886084314-frontier-s-2027-all-you-can-fly-pass-available-for-central-new-york-flyers"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFFI4lHdB-G6eqNkxeg_MVmSoJwmnprp2ZR-xtbLJ0BGVLEk2dtKoB8QPZSAA",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/travel/budget-airline-unleashes-399-all-you-can-fly-pass-one-big-catch",
-          "title": "Budget airline unleashes $399 ‘all-you-can-fly’ pass with one big catch",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFFI4lHdB-G6eqNkxeg_MVmSoJwmnprp2ZR-xtbLJ0BGVLEk2dtKoB8QPZSAA"
-        },
-        {
-          "url": "https://www.thetravel.com/frontier-airlines-gowild-annual-pass-2027-black-friday-cyber-week-deal-launch/",
-          "title": "Frontier Airlines Begins Black Friday With Head-Turning Deals On Its All-You-Can-Fly GoWild Pass",
-          "publisher": "TheTravel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR7APFww2GBySlVxS05z5Z8xHas1F_E6fMwQfmivBIGyIdlDdbSAL8a0rEQKg"
-        },
-        {
-          "url": "https://www.newsbreak.com/hot-99-1-520587/5033886084314-frontier-s-2027-all-you-can-fly-pass-available-for-central-new-york-flyers",
-          "title": "Frontier's 2027 All You Can Fly Pass Available For Central New York Flyers",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqpjm3QqLqpkFZ1pPWY1TOHUHmbVvT_7leM5kdPLtEddUffyaPAqLichQpc7k"
-        }
-      ]
-    },
-    {
-      "query": "wizards vs hornets",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T23:00:00Z",
-      "related_news_urls": [
-        "https://www.bulletsforever.com/washington-wizards-preview/74453/washington-wizards-charlotte-hornets-nba-game-preview",
-        "https://sports.yahoo.com/betting/articles/hornets-vs-wizards-prediction-pick-143244152.html",
-        "https://www.si.com/nba/hornets/onsi/hornets-look-to-snap-seven-game-losing-streak-during-matchup-with-washington-"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPB_rW_VwJ2BvDuHCoNw-8N7ry9U-dV1zV0Cj60hfgVP_hCh_gMvaTbKBjpgo",
-      "image_credit": "Bullets Forever",
-      "news": [
-        {
-          "url": "https://www.bulletsforever.com/washington-wizards-preview/74453/washington-wizards-charlotte-hornets-nba-game-preview",
-          "title": "Wizards at Hornets preview: Washington kicks off the Adam Caporn Era on Monday",
-          "publisher": "Bullets Forever",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPB_rW_VwJ2BvDuHCoNw-8N7ry9U-dV1zV0Cj60hfgVP_hCh_gMvaTbKBjpgo"
-        },
-        {
-          "url": "https://sports.yahoo.com/betting/articles/hornets-vs-wizards-prediction-pick-143244152.html",
-          "title": "Hornets vs Wizards Prediction, Pick, NBA Odds for Monday, November 30",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2_Vxt4H_iuxkJMFGWIRUeMTyJWywTKP1nguQRC0LOv1iqKNBq2lX68wPa7fw"
-        },
-        {
-          "url": "https://www.si.com/nba/hornets/onsi/hornets-look-to-snap-seven-game-losing-streak-during-matchup-with-washington-",
-          "title": "Hornets Look to Snap Seven Game Losing Streak During Matchup With Washington",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbO3od8gTkM65es16GpTSF17ouD5LPxG4siO5ITjyOUgohCCx4yI4YNAPb8Og"
-        }
-      ]
-    },
-    {
-      "query": "nuggets vs pistons",
-      "approx_searches": "2000+",
-      "published_at": "2026-11-30T23:00:00Z",
-      "related_news_urls": [
-        "https://www.detroitbadboys.com/detroit-pistons-game-day/51626/pistons-vs-nuggets-preview",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/jamal-murray-knee-downgraded-to-out-monday",
-        "https://www.cbssports.com/betting/news/nuggets-pistons-prediction-odds-game-time-2026-nba-picks-bets-monday-november-30/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGuW-UK1j0ADPJeZyQdjIiF1Q2JCAg0JeLFwzVIko3YS_5VTcmiK23e3mBTrs",
-      "image_credit": "Detroit Bad Boys",
-      "news": [
-        {
-          "url": "https://www.detroitbadboys.com/detroit-pistons-game-day/51626/pistons-vs-nuggets-preview",
-          "title": "Pistons vs. Nuggets preview: Bounce back chance for both teams",
-          "publisher": "Detroit Bad Boys",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGuW-UK1j0ADPJeZyQdjIiF1Q2JCAg0JeLFwzVIko3YS_5VTcmiK23e3mBTrs"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/jamal-murray-knee-downgraded-to-out-monday",
-          "title": "Jamal Murray (knee) downgraded to out Monday",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-trevor-lawrence-jonathan-taylor-among-nominees-for-art-rooney-sportsmanship-award",
+          "title": "Josh Allen, Trevor Lawrence, Jonathan Taylor among nominees for Art Rooney Sportsmanship Award",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAL8MDGaWIvqM4PsND74vYNAqfrwWpS6L9kv44mDFnOQ0StkRHZBMSQORP0VA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReorp14-RNFqqqPCvD0OVriq9LUnToyxFOL-fqRsCx_FJaYnfmySQDYEn9fpU"
         },
         {
-          "url": "https://www.cbssports.com/betting/news/nuggets-pistons-prediction-odds-game-time-2026-nba-picks-bets-monday-november-30/",
-          "title": "Nuggets vs. Pistons prediction, odds, time: 2026 NBA picks for Monday, Nov. 30 from proven model",
-          "publisher": "CBS Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-announce-josh-allen-news-222444362.html",
+          "title": "Bills Announce Josh Allen News Before Patriots Game",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhMTVbCaKQ-dU3gUlCIShDTl9ndg5z2GKivQSQTu8eAo77wzQivuAhPUaOlFI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtRv6afAaUy_Pm-GWRahO5nSVROEcqMARqTjX0AZM9wnP0vYEMDqVFjaO4MYs"
         }
       ]
     },
     {
-      "query": "george clooney",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T23:00:00Z",
+      "query": "hurricanes vs rangers",
+      "approx_searches": "5000+",
+      "published_at": "2026-11-30T23:30:00Z",
       "related_news_urls": [
-        "https://graziamagazine.com/us/articles/george-clooney-64-im-only-two-years-older-than-brad-pitt-but-i-look-much-older/",
-        "https://faroutmagazine.co.uk/george-clooney-could-not-get-an-audition-for-two-lines-in-a-movie/",
-        "https://suaragarut.id/en/george-clooney-hollywood-legacy"
+        "https://www.nhl.com/hurricanes/news/projected-lineup-november-30-at-ny-rangers",
+        "https://sports.yahoo.com/betting/articles/hurricanes-vs-rangers-prediction-pick-122415761.html",
+        "https://www.nytimes.com/athletic/7825261/2026/11/30/hurricanes-vs-rangers-stream-how-to-watch-nov-30/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLLiVgMpWs5lZKlESwTqlcLIiwppCwUNUiaEAPFlw6l_R1vBJ9XupScm0tuT0",
-      "image_credit": "Grazia",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTAdfc7LnPlFv5gDOoyPTPS0Zg2Awzy-K4-pJxlIHuYt2B7xsifpAculDon5s",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://graziamagazine.com/us/articles/george-clooney-64-im-only-two-years-older-than-brad-pitt-but-i-look-much-older/",
-          "title": "George Clooney, 64: “I’m Only Two Years Older Than Brad Pitt, but I Look Much Older”",
-          "publisher": "Grazia",
+          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-november-30-at-ny-rangers",
+          "title": "Projected Lineup: November 30 at NY Rangers",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLLiVgMpWs5lZKlESwTqlcLIiwppCwUNUiaEAPFlw6l_R1vBJ9XupScm0tuT0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTAdfc7LnPlFv5gDOoyPTPS0Zg2Awzy-K4-pJxlIHuYt2B7xsifpAculDon5s"
         },
         {
-          "url": "https://faroutmagazine.co.uk/george-clooney-could-not-get-an-audition-for-two-lines-in-a-movie/",
-          "title": "In 1994, George Clooney was making $40,000 a week and still “could not get an audition for two lines in a movie”",
-          "publisher": "Far Out Magazine",
+          "url": "https://sports.yahoo.com/betting/articles/hurricanes-vs-rangers-prediction-pick-122415761.html",
+          "title": "Hurricanes vs Rangers Prediction, Pick, NHL Odds for Monday, November 30",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScA2-__2huyL0zQ5GxiCjupYJnndfkQaQM8U9y6cu8rDRp4DKRWfUQRZig1Go"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNCWbZR6ITXtk6qr-Xbuf8AAZFp2LYMQG3DelmUkSRCEgyK_EZoKi5WZAEIyk"
         },
         {
-          "url": "https://suaragarut.id/en/george-clooney-hollywood-legacy",
-          "title": "George Clooney Reflects on Aging Career and Hollywood Legacy",
-          "publisher": "SuaraGarut.ID",
+          "url": "https://www.nytimes.com/athletic/7825261/2026/11/30/hurricanes-vs-rangers-stream-how-to-watch-nov-30/",
+          "title": "How to watch Hurricanes vs. Rangers: TV channel and streaming options for November 30",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXRriHYifJc9-URSultSoRNiz3T2fy4YX0_R0NGblTwhFwhbJFs1OvMqPq-R0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtYa6xRf6Gfr-ObfGqhVYpekCU6QszFxqeusmJJZvL0_9XogOKtkJoK81EJdQ"
         }
       ]
     },
     {
-      "query": "accident lawyer",
+      "query": "darren waller",
       "approx_searches": "200+",
-      "published_at": "2026-11-30T23:00:00Z",
+      "published_at": "2026-11-30T23:30:00Z",
       "related_news_urls": [
-        "https://ritzherald.com/car-accident-lawyers-in-denver-co-3-local-firms-to-know/",
-        "https://www.kitsapsun.com/press-release/story/831530/phillips-law-group-arizonas-most-highly-reviewed-rated-awarded-personal-injury-law-firm/"
+        "https://sports.yahoo.com/nfl/articles/panthers-could-unleash-two-underrated-190003100.html",
+        "https://www.thefantasyfootballers.com/news/650297/darren-waller-cleared-to-play-monday/",
+        "https://www.rotowire.com/football/headlines/darren-waller-injury-limited-listing-thursday-649965"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBQrP8xTcsiwfJf9rM5ocbeVFp4_20bOJ1SxwvVgZmM4H8VTIrMaQdbuz51KY",
-      "image_credit": "The Ritz Herald",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3tsxe1ANT_TE0guKXMTi7T4LdbfFANwmq6Htt-rnR9-DFE4Fx6IZL89wDewk",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://ritzherald.com/car-accident-lawyers-in-denver-co-3-local-firms-to-know/",
-          "title": "Car Accident Lawyers in Denver, CO: 3 Local Firms to Know",
-          "publisher": "The Ritz Herald",
+          "url": "https://sports.yahoo.com/nfl/articles/panthers-could-unleash-two-underrated-190003100.html",
+          "title": "Panthers Could Unleash Two Underrated Weapons Against Buccaneers",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBQrP8xTcsiwfJf9rM5ocbeVFp4_20bOJ1SxwvVgZmM4H8VTIrMaQdbuz51KY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3tsxe1ANT_TE0guKXMTi7T4LdbfFANwmq6Htt-rnR9-DFE4Fx6IZL89wDewk"
         },
         {
-          "url": "https://www.kitsapsun.com/press-release/story/831530/phillips-law-group-arizonas-most-highly-reviewed-rated-awarded-personal-injury-law-firm/",
-          "title": "Phillips Law Group: Arizona’s Most Highly Reviewed, Rated & Awarded Personal Injury Law Firm",
-          "publisher": "Kitsap Sun",
+          "url": "https://www.thefantasyfootballers.com/news/650297/darren-waller-cleared-to-play-monday/",
+          "title": "Darren Waller Cleared to play Monday",
+          "publisher": "Fantasy Footballers Podcast",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJ1Oy-HRX1GqjIH7hC3xyewaTLRfWdZ55n6TcdQkjdDEYCHgrI1xZqkc81VBE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl2GNmSz_rhheeuvcZFGPOu2Qrhwfya_r2i45-DcqcQVq6Kdk-HKqV3pmMR24"
+        },
+        {
+          "url": "https://www.rotowire.com/football/headlines/darren-waller-injury-limited-listing-thursday-649965",
+          "title": "Darren Waller Injury: Limited listing Thursday",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrgQkBmf3h6hiacBxTqiI1wgQc4iPCy3kRBEfgupqqQZFdrnET1B2q0Ftf9G0"
         }
       ]
     },
     {
-      "query": "equifax settlement",
-      "approx_searches": "200+",
-      "published_at": "2026-11-30T23:00:00Z",
+      "query": "fatou traore deported",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:20:00Z",
       "related_news_urls": [
-        "https://www.usatoday.com/story/money/2026/11/28/equifax-settlement-deadline-claim-payment/92829310007/",
-        "https://www.fox13news.com/news/deadline-nears-claim-payment-from-equifaxs-100m-credit-score-settlement",
-        "https://www.wfaa.com/article/news/nation-world/equifax-settlement-one-month-left/507-5653d73c-b5ca-43c0-8899-4cfdcc03c0f6"
+        "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+        "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
+        "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNzsrVMZgQbdAXdZs_KS-pFxMFk6_meEJFGX0E0OfEHrx2trkZ_tj1d8XkPT0",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.usatoday.com/story/money/2026/11/28/equifax-settlement-deadline-claim-payment/92829310007/",
-          "title": "Equifax settlement: How to claim up to $280",
-          "publisher": "USA Today",
+          "url": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+          "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNzsrVMZgQbdAXdZs_KS-pFxMFk6_meEJFGX0E0OfEHrx2trkZ_tj1d8XkPT0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUPSClTYzmYzuOHnALIU1LewqKmkc5yamLzUwEBJ2VO1YBoyWo7Yt9uIpM1z4"
         },
         {
-          "url": "https://www.fox13news.com/news/deadline-nears-claim-payment-from-equifaxs-100m-credit-score-settlement",
-          "title": "Deadline nears to claim payment from Equifax's $100M credit score settlement",
-          "publisher": "FOX 13 Tampa Bay",
+          "url": "https://www.facebook.com/nytimes/videos/one-mothers-sudden-deportation-to-sierra-leone-a-country-she-had-never-been-to-s/2469184196823512/",
+          "title": "The New York Times. . One mother’s sudden deportation to Sierra Leone, a country she had never been to, shattered an Iowa family. Her son, a 19-year-old named Esoumaila Diallo, dro",
+          "publisher": "Facebook",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0DQuNPZza50aybsmsrapybCWxr_IK-5E4KDQu7u9M3uXWVUC0k4sdL19sqqM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc5CClZfjWLM6e88pzao2rxT_jkbXoSO1IkOTgh96jZWt4Zkw1k5VvK7ZgnDY"
         },
         {
-          "url": "https://www.wfaa.com/article/news/nation-world/equifax-settlement-one-month-left/507-5653d73c-b5ca-43c0-8899-4cfdcc03c0f6",
-          "title": "Weeks left for 4 million Equifax users to join $100 million settlement",
-          "publisher": "WFAA",
+          "url": "https://www.nytimes.com/video/us/100000011225134/iowa-mother-deported-sierra-leone.html",
+          "title": "Video: Their Mother Was Deported to Sierra Leone. She’d Never Been There.",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh_0bj14UCHCUe7mozFICeSTYJa4q3q1coo-iZhDpzlsDCIpTEMRrb9NXzAsA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKkk7UVkUKyPIaIh4x2KCgsjbXRFurjyh8N18ZhASmAg_RlxqG7RB-NGtPahY"
+        }
+      ]
+    },
+    {
+      "query": "marcel reed",
+      "approx_searches": "1000+",
+      "published_at": "2026-11-30T23:20:00Z",
+      "related_news_urls": [
+        "https://www.al.com/sports/2026/11/texas-am-quarterback-expected-to-enter-transfer-portal.html",
+        "https://clutchpoints.com/ncaa-football/texas-am-football-news-marcel-reed-expected-enter-ncaa-transfer-portal",
+        "https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/11/26/transfer-qb-gunnar-hensley-should-be-an-option-for-texas-am/92968589007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREYIsvqrtfkBh5TjmPLnpgcBl4aAUXmKYviwJnv-VC7ZbHrdlXyMGrLuztSDw",
+      "image_credit": "AL.com",
+      "news": [
+        {
+          "url": "https://www.al.com/sports/2026/11/texas-am-quarterback-expected-to-enter-transfer-portal.html",
+          "title": "Texas A&M quarterback expected to enter transfer portal",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREYIsvqrtfkBh5TjmPLnpgcBl4aAUXmKYviwJnv-VC7ZbHrdlXyMGrLuztSDw"
+        },
+        {
+          "url": "https://clutchpoints.com/ncaa-football/texas-am-football-news-marcel-reed-expected-enter-ncaa-transfer-portal",
+          "title": "Texas A&M football news: Marcel Reed expected to enter NCAA transfer portal",
+          "publisher": "ClutchPoints",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVCoFL6wE66ceU9fmdmANHVAe_cFNl-TLRtTjTiFm6JmWbp7Pj8BKKjq-EsE"
+        },
+        {
+          "url": "https://aggieswire.usatoday.com/story/sports/college/aggies/football/2026/11/26/transfer-qb-gunnar-hensley-should-be-an-option-for-texas-am/92968589007/",
+          "title": "Another QB option for Texas A&M has entered the transfer portal",
+          "publisher": "Aggies Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5F3u2b-kYMAmCbcwqwxxPoaDD6FS4sSavEPLV9h-xSoHhjbLLALICydWjznU"
         }
       ]
     }
