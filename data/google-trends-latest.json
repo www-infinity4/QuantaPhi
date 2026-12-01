@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T04:39:01.288273Z",
+  "checked_at": "2026-12-01T05:01:45.880007Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "nfl standings tampa bay",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-01T04:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/theres-very-interesting-reason-bucs-201500307.html",
+        "https://nflspinzone.com/nfl-power-rankings-week-12-updated-nfc-rankings-following-thanksgiving/2",
+        "https://www.si.com/nfl/buccaneers/onsi/the-buccaneers-2026-season-isnt-dead-yet-2026"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgEX9LcdCQrMloXxUyTp8t6wLmk8cSc0e-SYR7qGtPVscpGke0hVGdAd55NWk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/theres-very-interesting-reason-bucs-201500307.html",
+          "title": "There's a Very Interesting Reason for Bucs Fans to Be Optimistic",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgEX9LcdCQrMloXxUyTp8t6wLmk8cSc0e-SYR7qGtPVscpGke0hVGdAd55NWk"
+        },
+        {
+          "url": "https://nflspinzone.com/nfl-power-rankings-week-12-updated-nfc-rankings-following-thanksgiving/2",
+          "title": "NFL Power Rankings, Week 12: Updated NFC rankings following Thanksgiving",
+          "publisher": "NFL Spin Zone",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRG_L2vejUBHsDxhaoiMGwV2tp3LZwnv4yr0ycq-RxizOhqde_k-xhBrIo6IrI"
+        },
+        {
+          "url": "https://www.si.com/nfl/buccaneers/onsi/the-buccaneers-2026-season-isnt-dead-yet-2026",
+          "title": "The Buccaneers' 2026 Season Isn't Dead Yet",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSryov1MkiuTOMrQNv7hSX3p2OF8zZzLkNHoVdz7pUZFPyHDAmlISiSM1etEgc"
+        }
+      ]
+    },
+    {
+      "query": "pelicans",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T04:30:00Z",
+      "related_news_urls": [
+        "https://kingsherald.com/game-preview/kings-vs-pelicans-preview-alone-at-the-bottom/",
+        "https://www.nba.com/pelicans/photos/pelicans-vs-sacramento-kings-photos-game-action-11-30-2026",
+        "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-sacramento-210400655.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yweAfOlEsYKjCP8Z1pz_UvPEzGefsq_OqhB_HuRT7hcmrImogl-bYbT1bCo",
+      "image_credit": "The Kings Herald",
+      "news": [
+        {
+          "url": "https://kingsherald.com/game-preview/kings-vs-pelicans-preview-alone-at-the-bottom/",
+          "title": "Kings vs. Pelicans Preview: Alone at the bottom",
+          "publisher": "The Kings Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yweAfOlEsYKjCP8Z1pz_UvPEzGefsq_OqhB_HuRT7hcmrImogl-bYbT1bCo"
+        },
+        {
+          "url": "https://www.nba.com/pelicans/photos/pelicans-vs-sacramento-kings-photos-game-action-11-30-2026",
+          "title": "Photos: Pelicans vs. Kings | Game Action 11/30/26",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsEgZnqiYPj2bxdM0KoXnXu7CP1eJvkK0jqj3BYB9GME7gGw_0_tRlunKQaUI"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-sacramento-210400655.html",
+          "title": "Darius Acuff Jr. leads Sacramento Kings into pivotal clash with Pelicans",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqSwZ_8WWKg3bTf_JA30I6ToR3KleOdygbdG7vn5nuTSO_3-YmAUD_wAbmrE8"
+        }
+      ]
+    },
+    {
+      "query": "ava duvernay",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T04:30:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/ava-duvernay-14th-amendment-birthright-citizenship-film-ddb6db3c75c8b2741f28c61eee21421b",
+        "https://www.npr.org/2026/11/28/nx-s1-6053002/best-of-filmmaker-ava-duvernay-jefferson-airplane-guitarist-jorma-kaukonen",
+        "https://www.nbcwashington.com/video/news/local/howard-university-professor-featured-in-ava-duvernay-documentary/4188533/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6n3sLiG_CdLAIrfzY-VFUF3n28bmKmBtHJP4n9srrMjQ8o4Wrn_pzCAy_8",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/ava-duvernay-14th-amendment-birthright-citizenship-film-ddb6db3c75c8b2741f28c61eee21421b",
+          "title": "Ava DuVernay on the battle over birthright citizenship and her new documentary, ‘14th’",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6n3sLiG_CdLAIrfzY-VFUF3n28bmKmBtHJP4n9srrMjQ8o4Wrn_pzCAy_8"
+        },
+        {
+          "url": "https://www.npr.org/2026/11/28/nx-s1-6053002/best-of-filmmaker-ava-duvernay-jefferson-airplane-guitarist-jorma-kaukonen",
+          "title": "Best Of: Filmmaker Ava DuVernay / Jefferson Airplane guitarist Jorma Kaukonen : Fresh Air",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.nbcwashington.com/video/news/local/howard-university-professor-featured-in-ava-duvernay-documentary/4188533/",
+          "title": "Howard University professor featured in Ava DuVernay documentary",
+          "publisher": "NBC4 Washington",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAMF3Lz_Vx1PVKZTO450ixbm6RnMz7KNFfkkDSUYa6gitdv-BgruyOl8i-4MU"
+        }
+      ]
+    },
+    {
+      "query": "jordan poole",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T04:30:00Z",
+      "related_news_urls": [
+        "https://www.goldenstateofmind.com/general/113857/can-jordan-poole-help-the-pelicans-fly",
+        "https://www.fantasypros.com/nba/news/622362/jordan-poole-drops-28-points-monday.php",
+        "https://www.nba.com/watch/video/jordan-poole-knocks-it-down-from-deep-8?plsrc=nba&collection=jordan-poole"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTP2TBKSY08eAyhmqnx0SEjRXD6xiAwtUTmgxv_MZsF-W3sSQjsH46anWVlX3w",
+      "image_credit": "Golden State Of Mind",
+      "news": [
+        {
+          "url": "https://www.goldenstateofmind.com/general/113857/can-jordan-poole-help-the-pelicans-fly",
+          "title": "Can Jordan Poole help the Pelicans fly?",
+          "publisher": "Golden State Of Mind",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTP2TBKSY08eAyhmqnx0SEjRXD6xiAwtUTmgxv_MZsF-W3sSQjsH46anWVlX3w"
+        },
+        {
+          "url": "https://www.fantasypros.com/nba/news/622362/jordan-poole-drops-28-points-monday.php",
+          "title": "Jordan Poole drops 28 points Monday",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDgTm-bQlSWsq1R9iI7vB2Wd-bVr_CSAYY__hHRYkGVWTkvjicU5B241cL8MU"
+        },
+        {
+          "url": "https://www.nba.com/watch/video/jordan-poole-knocks-it-down-from-deep-8?plsrc=nba&collection=jordan-poole",
+          "title": "Jordan Poole knocks it down from deep",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLsr6VVXENuqX5Zivz3SVWvyTn81i88P_l99ByByw7WBcInuF2geifJsCfJqY"
+        }
+      ]
+    },
+    {
+      "query": "howie mandel",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T04:30:00Z",
+      "related_news_urls": [
+        "https://people.com/anna-faris-rare-photos-son-jack-pratt-12279723",
+        "https://www.cleveland.com/entertainment/2026/11/todays-famous-birthdays-list-for-november-29-2026-includes-celebrities-anna-faris-howie-mandel.html",
+        "https://cwibc.co.id/en/anna-faris-fitness-sobriety-journey"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX6dIpWq7FwWa-jNF4_It7-D78PhcLjV0EdY81M4cE2tZJlEsWfDopZLMYN50",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/anna-faris-rare-photos-son-jack-pratt-12279723",
+          "title": "Happy 50th Birthday, Anna Faris! See the Actress’s Rare Photos with Son Jack Pratt",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX6dIpWq7FwWa-jNF4_It7-D78PhcLjV0EdY81M4cE2tZJlEsWfDopZLMYN50"
+        },
+        {
+          "url": "https://www.cleveland.com/entertainment/2026/11/todays-famous-birthdays-list-for-november-29-2026-includes-celebrities-anna-faris-howie-mandel.html",
+          "title": "Today’s famous birthdays list for November 29, 2026 includes celebrities Anna Faris, Howie Mandel",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk1l2aQHleK2p6mNm7SpJtqEMSmxJa0dngp8h5jO9J9wpCUXTe-Z1JGW-NzGo"
+        },
+        {
+          "url": "https://cwibc.co.id/en/anna-faris-fitness-sobriety-journey",
+          "title": "Anna Faris Shares Fitness and Sobriety Journey at 50",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtbhUemscGBu40yqZ5UW2eCf9y0NZVXF1vVyoeemvcBw4GpkfpG-wpbiuKhBY"
+        }
+      ]
+    },
     {
       "query": "jenna ortega",
       "approx_searches": "200+",
       "published_at": "2026-12-01T04:20:00Z",
       "related_news_urls": [
         "https://movieweb.com/lily-may-b-adam-driver-cast/",
-        "https://www.imdb.com/it/news/ni66132801/?ref_=nm_nwr_1",
-        "https://punchdrunkcritics.com/2026/11/carax-69042/"
+        "https://screenrant.com/jenna-ortega-adam-driver-lily-may-b-movie-cast/",
+        "https://www.limapagi.id/en/adam-driver-joins-lily-may-b"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2MsoFdIdZZmT0rWz2TB-WM-8pLqI6GujlY8XObgPAQskhXbMGY2kzIt2YLZo",
       "image_credit": "MovieWeb",
@@ -26,53 +201,53 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2MsoFdIdZZmT0rWz2TB-WM-8pLqI6GujlY8XObgPAQskhXbMGY2kzIt2YLZo"
         },
         {
-          "url": "https://www.imdb.com/it/news/ni66132801/?ref_=nm_nwr_1",
+          "url": "https://screenrant.com/jenna-ortega-adam-driver-lily-may-b-movie-cast/",
           "title": "Jenna Ortega Starring In New Fantasy Movie With Star Wars Alum",
-          "publisher": "IMDb",
+          "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZZBH6sD7rCMvCXLxP6c4c5fvxJntS2V2FR6eeq3VJMoOkzYK3PFIVjq1nxsc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB4nx3x_NBGS86tfLO1hhATE5e9RtyrkswTMvJaYFspG8rpjespOi_R9hymc0"
         },
         {
-          "url": "https://punchdrunkcritics.com/2026/11/carax-69042/",
-          "title": "‘Lily May B’: Adam Driver Joins Jenna Ortega In Leos Carax’s Latest",
-          "publisher": "Punch Drunk Critics",
+          "url": "https://www.limapagi.id/en/adam-driver-joins-lily-may-b",
+          "title": "Adam Driver Joins Jenna Ortega in Leos Carax Film Lily May B",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2Skmn4xzlwi7bvn0xlJtKJMj485vxezbvixCoGedMEloc8rbe3Vr4A8WeJDg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDJq9AT0HOeVhiy772ABf_GYxpKY9WjKQqokAajuinauqGd5oFuEUqeIucx6Q"
         }
       ]
     },
     {
-      "query": "roman reigns",
-      "approx_searches": "1000+",
+      "query": "faa network router incompatibility issue",
+      "approx_searches": "5000+",
       "published_at": "2026-12-01T04:10:00Z",
       "related_news_urls": [
-        "https://www.wwe.com/shows/raw/2026-11-30",
-        "https://www.wwe.com/playlist/raw-highlights-nov-30-2026",
-        "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026"
+        "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
+        "https://www.washingtonpost.com/transportation/2026/11/30/faa-contractor-says-routers-incompatibility-led-nationwide-ground-stop/",
+        "https://grist.org/transportation/the-surprising-climate-benefits-of-modernizing-air-traffic-control/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYb1BjKMRONX978eYrlrSBZnI6KA1sc5MAtLpf5Bb-Qz4ufcoO-0ei86TIONo",
-      "image_credit": "WWE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7Lb2k24-Ix_NZXF4ly7WhwN6kti9Uao0wu03i10QjfbbjkIWNOIhfIMZi02U",
+      "image_credit": "CNN",
       "news": [
         {
-          "url": "https://www.wwe.com/shows/raw/2026-11-30",
-          "title": "Raw preview, Nov. 30, 2026: Will World Heavyweight Champion Roman Reigns continue the war alone?",
-          "publisher": "WWE",
+          "url": "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
+          "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYb1BjKMRONX978eYrlrSBZnI6KA1sc5MAtLpf5Bb-Qz4ufcoO-0ei86TIONo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7Lb2k24-Ix_NZXF4ly7WhwN6kti9Uao0wu03i10QjfbbjkIWNOIhfIMZi02U"
         },
         {
-          "url": "https://www.wwe.com/playlist/raw-highlights-nov-30-2026",
-          "title": "Raw highlights: Nov. 30, 2026",
-          "publisher": "WWE",
+          "url": "https://www.washingtonpost.com/transportation/2026/11/30/faa-contractor-says-routers-incompatibility-led-nationwide-ground-stop/",
+          "title": "FAA contractor says routers’ ‘incompatibility’ led to nationwide ground stop",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFEYwN49JfXGl81sOGwKu_KL4tjJ4UWX7pLhdhl1YZ8pv-Hq8MChGfCzASkx4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW09vHtQuLDOaIksl4-MmFrrPt-e_mOi-0o1GNa_hBYIFXUYJGRxYQB_UtySY"
         },
         {
-          "url": "https://bleacherreport.com/articles/25539761-wwe-raw-winners-live-grades-reaction-and-highlights-after-survivor-series-wargames-2026",
-          "title": "WWE Raw Winners, Live Grades, Reaction and Highlights After Survivor Series WarGames 2026",
-          "publisher": "Bleacher Report",
+          "url": "https://grist.org/transportation/the-surprising-climate-benefits-of-modernizing-air-traffic-control/",
+          "title": "The surprising climate benefits of modernizing air traffic control",
+          "publisher": "Grist",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZY2BoIDvoMQIzMeD-5dav5t9DknYSsKf6kVOl3-prPfJfY2Eunj4rH7uQkJQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw5Zh7qnOYlPR5e8ADGopkwC-FaaWUcx1aDDKsnXoUjysC-dkpOFdnZhj9Xh0"
         }
       ]
     },
@@ -83,7 +258,7 @@
       "related_news_urls": [
         "https://sports.yahoo.com/nfl/articles/does-bryce-young-panthers-qb-030659873.html",
         "https://www.nbcsports.com/fantasy/football/player-news/2026-11-24/wolfe-no-in-season-extension-for-bryce-young",
-        "https://www.si.com/nfl/panthers/onsi/bryce-young-pff-qb-ranking-extension-questions-bed"
+        "https://www.si.com/nfl/bryce-young-has-become-panthers-franchise-qb-worthy-of-contract-extension"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ks4dObabSgBHzIIBvMmiTC0-pyBvRHcd40qQ380gDSDvqMrrf3ffUiK0_dg",
       "image_credit": "Yahoo Sports",
@@ -103,22 +278,22 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_xCwh4JLNxHM4O78YczbzGLMNlEJir8yArQ_cq56-ugTEwMrm3zI7Gyro8eU"
         },
         {
-          "url": "https://www.si.com/nfl/panthers/onsi/bryce-young-pff-qb-ranking-extension-questions-bed",
-          "title": "Bryce Young’s PFF QB Ranking Puts All Extension Questions to Bed",
+          "url": "https://www.si.com/nfl/bryce-young-has-become-panthers-franchise-qb-worthy-of-contract-extension",
+          "title": "Bryce Young Has Become Carolina’s Franchise QB and Is Worthy of a Contract Extension",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6I1CzBXrBRAbe0Fb0hUkgkonbCQt0QdQvtNxzCx3ufRoySh8EOoKxjqozkm8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQObxVQJ_L0h0Y07qDt_lF1cSbxXm786CvtsuJ01V23pR6-FBhx2wHmiWlS-VU"
         }
       ]
     },
     {
       "query": "dan morgan",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-01T04:00:00Z",
       "related_news_urls": [
         "https://catcrave.com/6-carolina-panthers-free-agents-dan-morgan-should-already-want-bring-back-2027",
-        "https://catcrave.com/5-players-carolina-panthers-free-agency-wish-list-for-2027",
-        "https://catcrave.com/5-candidates-carolina-panthers-next-te1-dan-morgan-lets-darren-waller-walk"
+        "https://demokratis.co.id/en/panthers-legette-trade-cap-pressure",
+        "https://www.limapagi.id/en/panthers-tight-end-options-2027"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8-56Iy-JNTDjzoNyTM4y9-6xzB77XtdsyHyzNvZQMpDLiEj1eTKamRJfH3k8",
       "image_credit": "Cat Crave",
@@ -131,18 +306,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8-56Iy-JNTDjzoNyTM4y9-6xzB77XtdsyHyzNvZQMpDLiEj1eTKamRJfH3k8"
         },
         {
-          "url": "https://catcrave.com/5-players-carolina-panthers-free-agency-wish-list-for-2027",
-          "title": "5 players who should be on the Panthers’ free agency wish list for 2027",
-          "publisher": "Cat Crave",
+          "url": "https://demokratis.co.id/en/panthers-legette-trade-cap-pressure",
+          "title": "Panthers Weigh Legette Trade Amid 2027 Salary Cap Pressure",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR86abr1w8HoIZ0Vy4Q1tCuBjFdcTLBhsaTTk-woD8Trj00ziEY_7x-s3FbtF8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRG8LkMPSISS60zhWF9urT6y85dzPRcAjHLrO52qpL6wLxfAJ6VwaQGwHhuUw"
         },
         {
-          "url": "https://catcrave.com/5-candidates-carolina-panthers-next-te1-dan-morgan-lets-darren-waller-walk",
-          "title": "5 candidates to be Panthers' next TE1 if Dan Morgan lets Darren Waller walk",
-          "publisher": "Cat Crave",
+          "url": "https://www.limapagi.id/en/panthers-tight-end-options-2027",
+          "title": "Panthers Weigh Five Tight End Options After Darren Waller",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQH1_qx6rJPpwZ38cPCqqTZXEQG68ip0LXkyC0STUlkHUPcq3J_NJKKPJS8HQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTul1gx9eGP9-nOIR2XuboUEggSzdkt9jBPzlEvGb3vAwdBw5SX-D4KV_dnfzY"
         }
       ]
     },
@@ -151,26 +326,19 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-01T04:00:00Z",
       "related_news_urls": [
-        "https://cwibc.co.id/en/sabonis-19-rebounds-minnesota-loss",
-        "https://www.fantasypros.com/nba/news/623534/domantas-sabonis-grabs-19-rebounds-sunday.php",
-        "https://www.nbcsportsbayarea.com/video/nba/sacramento-kings/kings-highlights-watch-video-3/1982819/"
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/domantas-sabonis-matches-season-high-in-rebounds",
+        "https://www.nbcsportsbayarea.com/video/nba/sacramento-kings/kings-highlights-watch-video-3/1982819/",
+        "https://www.nba.com/watch/video/gsw-129-sac-110-domantas-sabonis-postgame-media-availability"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn6vl-XPHGaLm-VB9mD9QtHdL_IqFNG-8MT0M6KTnO5J5dDCp4bNsZJFLKGww",
-      "image_credit": "cwibc.co.id",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsDxs2KLhD9OfKRTFR4csvanfFpNxdTNGP1Iu7KNk2ID8LB1HRh9nxDTRcz3M",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://cwibc.co.id/en/sabonis-19-rebounds-minnesota-loss",
-          "title": "Domantas Sabonis Records 19 Rebounds in Loss to Minnesota",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/domantas-sabonis-matches-season-high-in-rebounds",
+          "title": "Domantas Sabonis matches season-high in rebounds",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn6vl-XPHGaLm-VB9mD9QtHdL_IqFNG-8MT0M6KTnO5J5dDCp4bNsZJFLKGww"
-        },
-        {
-          "url": "https://www.fantasypros.com/nba/news/623534/domantas-sabonis-grabs-19-rebounds-sunday.php",
-          "title": "Domantas Sabonis grabs 19 rebounds Sunday",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbcDLQ2WF-Wbc3c_P7jw3tSQbmXpxwUnyvJ0rD9wiYCF-iQoPKBWEpdwT5vw4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsDxs2KLhD9OfKRTFR4csvanfFpNxdTNGP1Iu7KNk2ID8LB1HRh9nxDTRcz3M"
         },
         {
           "url": "https://www.nbcsportsbayarea.com/video/nba/sacramento-kings/kings-highlights-watch-video-3/1982819/",
@@ -178,181 +346,13 @@
           "publisher": "NBC Sports Bay Area & California",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIJ120HKkLF3715NrIdRAmcHI2etL_jZf_LQ1vzZF1tdH7H_--boqMdggkH-o"
-        }
-      ]
-    },
-    {
-      "query": "israel reyes",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T04:00:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17584717/israel-reyes-doping-seleccion-mexicana-mundial-america",
-        "https://www.si.com/es-us/america-resultado-adverso-prueba-antidopaje-israel-reyes",
-        "https://es-us.noticias.yahoo.com/deportes/bombazo-hora-dopingo-positivo-am%C3%A9rica-040500012.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwTq5Im8QwX-K566LDMDWQTWYqP-alPBjX-J-pwVxRHB2MCVhvph4JO3X8cAY",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17584717/israel-reyes-doping-seleccion-mexicana-mundial-america",
-          "title": "Israel Reyes, bajo investigación por posible doping",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwTq5Im8QwX-K566LDMDWQTWYqP-alPBjX-J-pwVxRHB2MCVhvph4JO3X8cAY"
         },
         {
-          "url": "https://www.si.com/es-us/america-resultado-adverso-prueba-antidopaje-israel-reyes",
-          "title": "Última hora: jugador del América tiene resultado adverso en prueba antidopaje",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.nba.com/watch/video/gsw-129-sac-110-domantas-sabonis-postgame-media-availability",
+          "title": "GSW 129, SAC 110: Domantas Sabonis Postgame Media Availability",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhK3OJkjXzB6vNh_wghN6xKwifNpCjsOHfZuWDRVxmT1gNkSmTJ9UQtKUpD3A"
-        },
-        {
-          "url": "https://es-us.noticias.yahoo.com/deportes/bombazo-hora-dopingo-positivo-am%C3%A9rica-040500012.html",
-          "title": "🚨BOMBAZO de última hora: Dopingo POSITIVO en el América🚨",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo63flkp538JkzJ138yJWUGP_nIDa8dVbm-svlp7qXmDQMznJGo_hNqAfr__8"
-        }
-      ]
-    },
-    {
-      "query": "myles straw",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T03:50:00Z",
-      "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html",
-        "https://www.si.com/mlb/royals/onsi/royals-sign-myles-straw-as-outfield-needs-remain-ahead-of-mlb-lockout-brian3",
-        "https://heavy.com/sports/mlb/toronto-blue-jays/blue-jays-lose-fan-favorite-outfielder/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiMlSPSGPUYryhUnW3ma8r7S3FRQgIHHLd8BmkLer1tkufasnrFouU3GZ4tcI",
-      "image_credit": "MLB Trade Rumors",
-      "news": [
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html",
-          "title": "Royals To Sign Myles Straw",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiMlSPSGPUYryhUnW3ma8r7S3FRQgIHHLd8BmkLer1tkufasnrFouU3GZ4tcI"
-        },
-        {
-          "url": "https://www.si.com/mlb/royals/onsi/royals-sign-myles-straw-as-outfield-needs-remain-ahead-of-mlb-lockout-brian3",
-          "title": "Royals Sign Myles Straw as Outfield Needs Remain Ahead of MLB Lockout",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgS_QbAeV3CWlIV5rpXOEmme0_MYU6nisWdhwz6Dbdss8uu3vlMUziUXd6DuY"
-        },
-        {
-          "url": "https://heavy.com/sports/mlb/toronto-blue-jays/blue-jays-lose-fan-favorite-outfielder/",
-          "title": "Blue Jays Lose Fan Favorite Outfielder",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdPOFnBFlS2jHQgrhRqd_XmVMkewo84He_NNh-5uNJwVnJrvbQhZTUAd_aPXk"
-        }
-      ]
-    },
-    {
-      "query": "pokemon winds and waves starters",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T03:50:00Z",
-      "related_news_urls": [
-        "https://www.polygon.com/pokemon-winds-waves-starters-new-look-evergreen-music-video/",
-        "https://www.toy-people.com/en/?p=117173",
-        "https://virus.hr/en/news/japan-will-receive-exclusive-pokemon-plush-toys-from-winds-and-waves"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjR7TEl7Jy-JKCuhDUtWhvxgp0MnZUXyFf4U70KqasDIeRiJwB2OxQsQz5RkM",
-      "image_credit": "Polygon.com",
-      "news": [
-        {
-          "url": "https://www.polygon.com/pokemon-winds-waves-starters-new-look-evergreen-music-video/",
-          "title": "Pokémon Winds and Waves Officially Reveals New Look at Gen 10 Starters",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjR7TEl7Jy-JKCuhDUtWhvxgp0MnZUXyFf4U70KqasDIeRiJwB2OxQsQz5RkM"
-        },
-        {
-          "url": "https://www.toy-people.com/en/?p=117173",
-          "title": "Pokémon Center’s Final 30th-Anniversary \"Timeless Adventure\" Collection Unites Every Generation of Starters",
-          "publisher": "玩具人 TOY PEOPLE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPgCvNwNy5WuNVaawdLGaylRVzzeeCc1BtZ7lQfOsetWqnFF_C4FPHotysRaw"
-        },
-        {
-          "url": "https://virus.hr/en/news/japan-will-receive-exclusive-pokemon-plush-toys-from-winds-and-waves",
-          "title": "Japan is getting exclusive Pokémon plush toys.",
-          "publisher": "virus.hr",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmd0IYR4trp61J02W-AJdQ6cU3OX5LU_oRVXn9fwUFPmbFXdux9MVApKzLgpE"
-        }
-      ]
-    },
-    {
-      "query": "cher",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T03:40:00Z",
-      "related_news_urls": [
-        "https://www.homesandgardens.com/celebrity-homes/cher-anti-minimalist-kitchen",
-        "https://www.unian.info/en/light/a-famous-singers-former-malibu-estate-is-setting-the-top-int-4487",
-        "https://www.foxnews.com/entertainment/christina-ricci-admits-cher-still-mad-me-decades-after-one-mistake-ended-mermaids-bond"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMUxs01uiifoJmuWZHgPOS3QRfHDRbyI8JaNixbCC8033qWzY3KSCLjaChJVU",
-      "image_credit": "Homes and Gardens",
-      "news": [
-        {
-          "url": "https://www.homesandgardens.com/celebrity-homes/cher-anti-minimalist-kitchen",
-          "title": "Cher's Anti-Minimalist Kitchen is a Lesson in Pairing Textured Wood, Stone, and Antiques for a Characterful Elegance",
-          "publisher": "Homes and Gardens",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMUxs01uiifoJmuWZHgPOS3QRfHDRbyI8JaNixbCC8033qWzY3KSCLjaChJVU"
-        },
-        {
-          "url": "https://www.unian.info/en/light/a-famous-singers-former-malibu-estate-is-setting-the-top-int-4487",
-          "title": "A famous singer's former Malibu estate is setting the top interior design trend for 2027",
-          "publisher": "www.unian.info",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyArXgCuynj_G5nNlXVDwqHgBYXTmMrCqdp842Sg26BsISh9zb79fKqfOlsUc"
-        },
-        {
-          "url": "https://www.foxnews.com/entertainment/christina-ricci-admits-cher-still-mad-me-decades-after-one-mistake-ended-mermaids-bond",
-          "title": "Christina Ricci admits Cher is 'still mad at me' decades after one mistake ended 'Mermaids' bond",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyF3XYV1zs7t2iFuVXcmwPNYDmYk5OQv5Es9oP4f5Btmhhr1tCCuZaBwTJjbM"
-        }
-      ]
-    },
-    {
-      "query": "hbo max black friday deal",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T03:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/select/shopping/cyber-monday-streaming-deals-2026-rcna611909",
-        "https://www.space.com/entertainment/space-movies-shows/prepare-for-avengers-doomsday-and-catch-the-entire-mcu-on-disney-now-only-4-99-month",
-        "https://www.theverge.com/gadgets/1046404/best-cyber-monday-streaming-deals-2026"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOONaM6OsG-Ohp9izHetGH8qNsPBOnra9UwjCiWVA9Ti6cOwQhdbpwM_V1hvM",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/select/shopping/cyber-monday-streaming-deals-2026-rcna611909",
-          "title": "Streaming services are raising prices, but these 15+ are still on sale for Cyber Monday",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOONaM6OsG-Ohp9izHetGH8qNsPBOnra9UwjCiWVA9Ti6cOwQhdbpwM_V1hvM"
-        },
-        {
-          "url": "https://www.space.com/entertainment/space-movies-shows/prepare-for-avengers-doomsday-and-catch-the-entire-mcu-on-disney-now-only-4-99-month",
-          "title": "Prepare for Avengers: Doomsday and catch the entire MCU on Disney+ — now only $4.99/month",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0sz0LKq3OLf8SnJKL_iZDSF7DTiQDCgSfv-kyEGvjssdokkrKkYJD8WyhH68"
-        },
-        {
-          "url": "https://www.theverge.com/gadgets/1046404/best-cyber-monday-streaming-deals-2026",
-          "title": "Cyber Monday is your last chance to save big on Hulu, Disney Plus, and HBO Max",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8lklEw4TjILF9ovE0IlmvaASUTNwtSPtnHI3McG7hkSSsHEa_4bfpYTsjNIc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT24evx87ttjHm-xHn2RXVFFBKqiOsl0eDCPhNYE2sW6a2KwbwFPUx2UHx44Iw"
         }
       ]
     }
