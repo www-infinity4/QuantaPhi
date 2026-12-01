@@ -3,17 +3,122 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T07:08:35.096554Z",
+  "checked_at": "2026-12-01T07:40:18.937050Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "sa vs ban",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T07:20:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview",
+        "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom",
+        "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/litton-targets-cwc27-build-up-against-south-africa"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-1st-odi-1525664/match-preview",
+          "title": "SA vs BAN 2026/27, SA vs BAN 1st ODI Match Preview - Bangladesh look for repeat of 2022 to end winless streak",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58"
+        },
+        {
+          "url": "https://www.cricbuzz.com/cricket-news/141121/odi-series-ripe-for-bangladesh-to-end-losing-streak-cricbuzzcom",
+          "title": "ODI series ripe for Bangladesh to end losing streak",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpYJe0kJI21pAjjZtcATwS_Zd0GzUBdvMcDHL4YamGLWSCAZg8_9Q6K58n4JM"
+        },
+        {
+          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/litton-targets-cwc27-build-up-against-south-africa",
+          "title": "Litton targets CWC27 build-up against South Africa",
+          "publisher": "ICC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMhOcGQz3y7CLTE296C_vRmiFOVoRgvHVmnvdtygqMhs-xRfsOPx6ELQfhXlw"
+        }
+      ]
+    },
+    {
+      "query": "nintendo switch cyber monday",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T07:00:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/select/shopping/nintendo-switch-cyber-monday-deals-2026-rcna611861",
+        "https://www.ign.com/articles/digital-nintendo-switch-and-switch-2-games-are-30-for-black-friday",
+        "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-cyber-monday-deals-2026-11-29"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7KO0oHqQYzdLP1HRZXX_hb2Ai-dYWhFcDpDsrrYCGedK90ktYY4S5WZYhDHo",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/select/shopping/nintendo-switch-cyber-monday-deals-2026-rcna611861",
+          "title": "The limited-edition Nintendo Switch Black Friday bundle is still on sale — shop before it’s sold out",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7KO0oHqQYzdLP1HRZXX_hb2Ai-dYWhFcDpDsrrYCGedK90ktYY4S5WZYhDHo"
+        },
+        {
+          "url": "https://www.ign.com/articles/digital-nintendo-switch-and-switch-2-games-are-30-for-black-friday",
+          "title": "Donkey Kong Bananza and More Digital Switch 2 Games Are $30 Right Now",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpA146J06oi9WU_4uLv8tC53UeAMLTRzB1xaYkbDpTWaCJrdVaHm7JXkffTIE"
+        },
+        {
+          "url": "https://www.cnn.com/cnn-underscored/deals/nintendo-switch-cyber-monday-deals-2026-11-29",
+          "title": "I play Nintendo Switch 2 daily. Here are the 31 best Cyber Monday deals to snag for yours",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5U5VoclHfvCeqhtFDoRo-i_koGX_jZ0Cens2N1IzB87dnWrkHBcZlP8TJeNI"
+        }
+      ]
+    },
+    {
+      "query": "ozempic",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T06:50:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/health/health-news/fda-glp-1-warning-patients-lost-eyesight-say-weight-loss-was-not-price-rcna608555",
+        "https://globalnews.ca/news/12167662/glp-1-vision-loss-naoin/",
+        "https://www.newser.com/story/400791/glp-1-drugs-will-come-with-warnings-about-blindness-risk.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTem-MVuDmlypnn65hI698rj8i12cadx4okmlJfH8z9KpuxxDSNgny-mYKYfwM",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/health/health-news/fda-glp-1-warning-patients-lost-eyesight-say-weight-loss-was-not-price-rcna608555",
+          "title": "GLP-1 patients who lost eyesight say weight loss was not worth the price",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTem-MVuDmlypnn65hI698rj8i12cadx4okmlJfH8z9KpuxxDSNgny-mYKYfwM"
+        },
+        {
+          "url": "https://globalnews.ca/news/12167662/glp-1-vision-loss-naoin/",
+          "title": "How rare is the ‘very rare’ risk of vision loss from GLP-1 drugs?",
+          "publisher": "Global News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZvAReCIbWjKgvTL9fdFvVE_kZqkyU-YuU_VL_8R9YzIreKwRn-TGZlbbCxTY"
+        },
+        {
+          "url": "https://www.newser.com/story/400791/glp-1-drugs-will-come-with-warnings-about-blindness-risk.html",
+          "title": "GLP-1 Drugs Will Come With Warnings About Blindness Risk",
+          "publisher": "Newser",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5G09d4RrpIdVxZznASLUN1SqDshsCYDBm8OwSc_Fxh_whsOiCEdfQFPw6bBE"
+        }
+      ]
+    },
     {
       "query": "home alone mcdonalds meal",
       "approx_searches": "200+",
       "published_at": "2026-12-01T06:40:00Z",
       "related_news_urls": [
         "https://www.usatoday.com/story/food/dining/fast-food/2026/12/01/home-alone-meal-mcdonalds-socks/93020225007/",
-        "https://sporked.com/article/youre-invited-to-mcdonalds-home-alone-challenge/",
-        "https://qsrmedia.com.au/design/news/mcdonalds-redesigns-drive-thru-home-alone-tie"
+        "https://www.imdb.com/news/ni66133683/?ref_=nwc_art_perm",
+        "https://sporked.com/article/youre-invited-to-mcdonalds-home-alone-challenge/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64AI-8LfWx6DghmEUjoUm8UQ9pT004g3mv0V1bX8IIksDFTahimd5E76Jlb4",
       "image_credit": "USA Today",
@@ -26,53 +131,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64AI-8LfWx6DghmEUjoUm8UQ9pT004g3mv0V1bX8IIksDFTahimd5E76Jlb4"
         },
         {
+          "url": "https://www.imdb.com/news/ni66133683/?ref_=nwc_art_perm",
+          "title": "Everything We Ate From McDonald's Ridiculous Home Alone Menu, Reviewed",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5eNfGhfoHfFLZAPs4pZd6UCXZUZt7RZ0gFAVwA3JUDyERfnn0QuMQMToRRzI"
+        },
+        {
           "url": "https://sporked.com/article/youre-invited-to-mcdonalds-home-alone-challenge/",
           "title": "You’re Invited To McDonald’s Home Alone Challenge",
           "publisher": "Sporked",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTi_DttdViIxV2r1kOvc032A1596vzNveXCZ0gOrnNhipOusPPAzVvkJbtzwo4"
-        },
-        {
-          "url": "https://qsrmedia.com.au/design/news/mcdonalds-redesigns-drive-thru-home-alone-tie",
-          "title": "McDonald’s redesigns drive-thru for Home Alone tie-up",
-          "publisher": "QSR Media Australia",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvUbfi_rzHyr0_MtSiZyegYac9pzofl27nwmiTKdfCHDeEuG8IqSXr4ngSVns"
-        }
-      ]
-    },
-    {
-      "query": "cricket",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T06:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
-        "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/there-are-certain-things-we-wont-explain-india-coach-on-mohammed-sirajs-exclusion/articleshow/136288047.cms",
-        "https://www.thehindu.com/sport/cricket/question-my-decision-never-my-intention-gambhir-hits-back-at-detractors/article71763910.ece"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB1W5OQf0s_3nUENrWrN0lydj9WW6qak5q_QMj3Su3Q06VNm3kdaxz0Wyg4s",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
-          "title": "'Don't value their opinions in the dressing room': Gautam Gambhir fires back at critics and commentators after Test series draw in New Zealand",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB1W5OQf0s_3nUENrWrN0lydj9WW6qak5q_QMj3Su3Q06VNm3kdaxz0Wyg4s"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/there-are-certain-things-we-wont-explain-india-coach-on-mohammed-sirajs-exclusion/articleshow/136288047.cms",
-          "title": "'There are certain things we won't explain': India coach on Mohammed Siraj's exclusion",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKBYwM81iXjM9JH-udG00hOljyyP0aBSGJBckBnHbWwSrmvtwvP7u9WvZ-ZRg"
-        },
-        {
-          "url": "https://www.thehindu.com/sport/cricket/question-my-decision-never-my-intention-gambhir-hits-back-at-detractors/article71763910.ece",
-          "title": "Question my decision, never my intention: Gambhir hits back at detractors",
-          "publisher": "The Hindu",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-nNuiKDjWNpuTPUF4Jl1zEVnNzqJFL0odUjZ2uFPMjKdCr6PwSjPrRdJmFAs"
         }
       ]
     },
@@ -83,7 +153,7 @@
       "related_news_urls": [
         "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
         "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build",
-        "https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/"
+        "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYGa9nKgtkS2BYTpYK2SWhjh-0Ggtt938bJ-h1CzSbbMch5em2d_OZ06ctMf4",
       "image_credit": "Business Insider",
@@ -103,11 +173,46 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ2UFlCi_l47qHQGIYW5rETvyPVH5aFggXQQhr2XKyoVJ6X6P2RbWcxgLJq5s"
         },
         {
-          "url": "https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/",
-          "title": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window",
-          "publisher": "Unite.AI",
+          "url": "https://www.testingcatalog.com/cursor-becomes-grok-build-with-a-rewritten-agents-window/",
+          "title": "Cursor becomes Grok Build with a rewritten Agents Window",
+          "publisher": "TestingCatalog AI News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH8yk9NEl1of_SiW7VHcm9XItyQrpMYl5AnoFH0P_os3KD51PtQ4MBTYWnjtg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5WgbxPpZb2Bxli7DtzBVofyv2EbrF_giwcYfUN_uQ-vUiq94k2lRno-nGnFE"
+        }
+      ]
+    },
+    {
+      "query": "cricket",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T06:40:00Z",
+      "related_news_urls": [
+        "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/adulations-criticism-brickbats-gautam-gambhirs-post-after-intense-backlash-over-india-selections/articleshow/136314872.cms",
+        "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
+        "https://www.rediff.com/cricket/report/ind-vs-nz-2nd-test-their-opinions-have-no-value-furious-gambhir-slams-nri-commentators-over-siraj-snub/20261201.htm"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwC60E79D4RqghM7eDuyBBzy9EKEnPwnGMoxADj4kTy5lMHKfSdq6kzUderns",
+      "image_credit": "The Times of India",
+      "news": [
+        {
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/adulations-criticism-brickbats-gautam-gambhirs-post-after-intense-backlash-over-india-selections/articleshow/136314872.cms",
+          "title": "'Adulations, criticism, brickbats': Gautam Gambhir's post after intense backlash over India selections",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwC60E79D4RqghM7eDuyBBzy9EKEnPwnGMoxADj4kTy5lMHKfSdq6kzUderns"
+        },
+        {
+          "url": "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
+          "title": "'Don't value their opinions in the dressing room': Gautam Gambhir fires back at critics and commentators after Test series draw in New Zealand",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB1W5OQf0s_3nUENrWrN0lydj9WW6qak5q_QMj3Su3Q06VNm3kdaxz0Wyg4s"
+        },
+        {
+          "url": "https://www.rediff.com/cricket/report/ind-vs-nz-2nd-test-their-opinions-have-no-value-furious-gambhir-slams-nri-commentators-over-siraj-snub/20261201.htm",
+          "title": "'Their Opinions Have No Value': Furious Gambhir Slams 'NRI' Commentators Over Siraj Snub",
+          "publisher": "Rediff.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEC5A_9k7B5wT_hCVLIvRHUxOyw4JFlNdHoL3iozWD4y9pOx0QSM3n8TywQ64"
         }
       ]
     },
@@ -183,7 +288,7 @@
     },
     {
       "query": "attack on titan",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T06:10:00Z",
       "related_news_urls": [
         "https://screenrant.com/attack-on-titan-3-demo-december-2026/",
@@ -221,138 +326,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-01T06:10:00Z",
       "related_news_urls": [
-        "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
-        "https://www.status.news/p/apple-newsmax-siri-ai-partnership-deal",
-        "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers"
+        "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-29-2026/pdf_349f1a10-e8e6-4e01-b00a-d6bdcf761e3a.html",
+        "https://www.yakimaherald.com/crosswords/la-times-crossword-nov-21-2026/pdf_2cba5357-4042-4d34-b95c-532d4b48fd46.html",
+        "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-22-2026/pdf_9bf74bb2-96ec-4e82-8520-279181833a6d.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjP3HaeQz3nT794CDJF2HdGeIXlVTV81doK-kd6m-nU3vUfPair41R0gSeVA8",
-      "image_credit": "Reuters",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-eMVWvwny5W0eUF8DZjTIWGGTX3lMRrxXfWookpaikROtM5UHxEyKwRxVwhY",
+      "image_credit": "Yakima Herald-Republic",
       "news": [
         {
-          "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
-          "title": "Apple taps news publishers to power responses from Siri AI",
-          "publisher": "Reuters",
+          "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-29-2026/pdf_349f1a10-e8e6-4e01-b00a-d6bdcf761e3a.html",
+          "title": "LA Times Crossword answers: Nov. 29, 2026",
+          "publisher": "Yakima Herald-Republic",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjP3HaeQz3nT794CDJF2HdGeIXlVTV81doK-kd6m-nU3vUfPair41R0gSeVA8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-eMVWvwny5W0eUF8DZjTIWGGTX3lMRrxXfWookpaikROtM5UHxEyKwRxVwhY"
         },
         {
-          "url": "https://www.status.news/p/apple-newsmax-siri-ai-partnership-deal",
-          "title": "Apple’s Rotten Source",
-          "publisher": "Status",
+          "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-nov-21-2026/pdf_2cba5357-4042-4d34-b95c-532d4b48fd46.html",
+          "title": "LA Times Crossword: Nov. 21, 2026",
+          "publisher": "Yakima Herald-Republic",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLUv20gNL4jswCojqXawh_xA4vOPIVHicWBb6d7QpVhyd0wMxvGGOjeeKZVoI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIrfjmOGeBlpCvGIbbDug5PPTpXi_R5xx3Jk7XJSIzUWRBHE2a31wbbabkTqA"
         },
         {
-          "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
-          "title": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers",
-          "publisher": "The Information",
+          "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-22-2026/pdf_9bf74bb2-96ec-4e82-8520-279181833a6d.html",
+          "title": "LA Times Crossword answers: Nov. 22, 2026",
+          "publisher": "Yakima Herald-Republic",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ2UFlCi_l47qHQGIYW5rETvyPVH5aFggXQQhr2XKyoVJ6X6P2RbWcxgLJq5s"
-        }
-      ]
-    },
-    {
-      "query": "phony hulu",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T05:50:00Z",
-      "related_news_urls": [
-        "https://www.burlingtonfreepress.com/story/life/arts/2026/11/30/hulu-series-phony-by-vermont-native-evokes-images-of-his-home-state/92984251007/",
-        "https://www.imdb.com/news/ni66125966/?ref_=int_nwr_1",
-        "https://www.cbr.com/phony-mystery-series-hulu-success-november-2026/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRqmbXvrGDITG67AlsuTn4LFlU6rqom_nabvC-JOIRgvTGhwOtbIiB3KSE6lQ",
-      "image_credit": "Burlington Free Press",
-      "news": [
-        {
-          "url": "https://www.burlingtonfreepress.com/story/life/arts/2026/11/30/hulu-series-phony-by-vermont-native-evokes-images-of-his-home-state/92984251007/",
-          "title": "Vermont native's Hulu show 'Phony' taps into vibe of his home state",
-          "publisher": "Burlington Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRqmbXvrGDITG67AlsuTn4LFlU6rqom_nabvC-JOIRgvTGhwOtbIiB3KSE6lQ"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66125966/?ref_=int_nwr_1",
-          "title": "‘Phony’ Episode 7 Recap & Ending Explained: Is Sonny Stuck in a Different Reality?",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT44dv3a8q082aKJHKRDQOWG7huqpWQjXHZD6UxJxIloAgFdWUW20iriyAk9ZE"
-        },
-        {
-          "url": "https://www.cbr.com/phony-mystery-series-hulu-success-november-2026/",
-          "title": "Hulu's New 8-Part Mystery Series With 94% RT Is 1 of the Most-Watched Shows",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk3cXKoU11_PzSupZcxrjFu3rWwVI4WVmrEhaTlpv2aUtRQJDbmX5fUyPpBNY"
-        }
-      ]
-    },
-    {
-      "query": "floyd mayweather",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T05:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
-        "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
-        "https://www.badlefthook.com/boxing-news/120636/floyd-mayweather-accused-of-ordering-attack-faces-racketeering-lawsuit-boxing-news-2026"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
-          "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI"
-        },
-        {
-          "url": "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
-          "title": "Floyd Mayweather Jr. accused of ordering brutal attack on ex-adviser in federal racketeering lawsuit",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVHVM393oQiG3bCAHBuJ8ILiQ6M1hW9U4p8Ej_CjwoZGigj4OWV_VZfgYuI3k"
-        },
-        {
-          "url": "https://www.badlefthook.com/boxing-news/120636/floyd-mayweather-accused-of-ordering-attack-faces-racketeering-lawsuit-boxing-news-2026",
-          "title": "Floyd Mayweather accused of ordering attack, faces racketeering lawsuit",
-          "publisher": "Bad Left Hook",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrRYEr8xA-SiDKFEF7hrSyL9DUa5fm-rFK5JO_Ewl3wAO6HOt5-6YQBP40ll4"
-        }
-      ]
-    },
-    {
-      "query": "salli newman",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T05:40:00Z",
-      "related_news_urls": [
-        "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
-        "https://deadline.com/2026/11/salli-newman-hunting-wives-tribute-1237234359/",
-        "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
-          "title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew"
-        },
-        {
-          "url": "https://deadline.com/2026/11/salli-newman-hunting-wives-tribute-1237234359/",
-          "title": "‘The Hunting Wives’ Pays Tribute To Lionsgate Exec Salli Newman",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQsY020PGH-Z_iny3PaBdN5mZo_7qL_iyVEantb_rr731Q9MlF3jZM3ZAgOmY"
-        },
-        {
-          "url": "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead",
-          "title": "Netflix star dies mid-shoot as show pays devastating tribute",
-          "publisher": "Daily Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwNo5WD49sxTc4AxLP1crFUAIEdRr6BXSzEEZB1lFKnTnEcQ2QKzYBJy1j1yA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT38CzwtC2YXveBJd1LbgdKZAyEw-NNWP_jvx4N8l3qUohgTtYNpv_26a0N964"
         }
       ]
     }
