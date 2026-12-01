@@ -3,21 +3,343 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T13:02:29.368150Z",
+  "checked_at": "2026-12-01T13:36:30.002898Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "nancy lacore",
+      "query": "travel warning",
       "approx_searches": "200+",
+      "published_at": "2026-12-01T13:20:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/travel/americans-warned-leave-volatile-nation-immediately-amid-terror-threats",
+        "https://www.yahoo.com/news/videos/americans-urgent-alert-avoid-country-220853715.html",
+        "https://www.mensjournal.com/travel/u-s-issues-updated-do-not-travel-warning-ahead-of-thanksgiving-holiday"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTEtz-hP3w4Se7f2w1AGey-sttohe3Rv0nKkHg9nmyuMoqSN8nRJPx2Vbc66c",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/travel/americans-warned-leave-volatile-nation-immediately-amid-terror-threats",
+          "title": "Americans warned to leave volatile nation 'immediately' amid terror threats",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTEtz-hP3w4Se7f2w1AGey-sttohe3Rv0nKkHg9nmyuMoqSN8nRJPx2Vbc66c"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/americans-urgent-alert-avoid-country-220853715.html",
+          "title": "Americans get urgent alert to avoid country after severe risks and missing embassy support",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2Q7hXG7lYvHMkoRGDpjUstIyz4EUf2quOBb6k7vT6sK5lcv_Lmutc1fktvqY"
+        },
+        {
+          "url": "https://www.mensjournal.com/travel/u-s-issues-updated-do-not-travel-warning-ahead-of-thanksgiving-holiday",
+          "title": "U.S. Issues Updated ‘Do Not Travel’ Warning Ahead of Thanksgiving Holiday",
+          "publisher": "Men's Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4kEmk_pN26mu0xth67_pbDDge_6Naopfd6Zr3bn0Lh5_IhDuDIvQiNuQh3M0"
+        }
+      ]
+    },
+    {
+      "query": "kids trump account",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T13:20:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/11/30/politics/democrats-trump-accounts-polis-newsom",
+        "https://finance.yahoo.com/economy/article/michael-dell-wants-parents-to-claim-their-childrens-trump-account-money--90-havent-135037098.html",
+        "https://www.the-independent.com/news/world/americas/us-politics/jared-polis-trump-accounts-b3093497.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjrIVsbrJy2zczW9iqC0tRFK0CqVv2fUBH_oB5KkdR2GG_nHhcUz852qLP1p0",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/11/30/politics/democrats-trump-accounts-polis-newsom",
+          "title": "Some Democrats embrace ‘Trump Accounts’ as many go unclaimed",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjrIVsbrJy2zczW9iqC0tRFK0CqVv2fUBH_oB5KkdR2GG_nHhcUz852qLP1p0"
+        },
+        {
+          "url": "https://finance.yahoo.com/economy/article/michael-dell-wants-parents-to-claim-their-childrens-trump-account-money--90-havent-135037098.html",
+          "title": "Michael Dell wants parents to claim their children's Trump account money — 90% haven't",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjGuTQ3eIYxkypE_oLsLlDQsQFEprXlG9NrzygGg39EXFJQ5YEZkO7x63YigU"
+        },
+        {
+          "url": "https://www.the-independent.com/news/world/americas/us-politics/jared-polis-trump-accounts-b3093497.html",
+          "title": "Democratic Colorado governor praises Trump initiative: ‘He put his name on what is a very good idea’",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRempVyYNShT5oUhj43SipxobVgaNTQh5rPbv0TD10xFuMvrbtT8sFxeNIB99g"
+        }
+      ]
+    },
+    {
+      "query": "wordle — the new york times",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T13:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
+        "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
+        "https://apnews.com/article/notable-books-2026-18e82b8f61ab75c30a8bf68458d109fd"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQZO7vlU4uA_uXhXl4m8OxJmIO6otaFEoghco1Z1UjFrUUYjz_x9j65_jyAy0",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
+          "title": "The 10 Best Books of 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQZO7vlU4uA_uXhXl4m8OxJmIO6otaFEoghco1Z1UjFrUUYjz_x9j65_jyAy0"
+        },
+        {
+          "url": "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
+          "title": "The best history and politics books of 2026",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtUbx8ARPM5lA0cLTtovJJNpNwwPPASRep-G5gTrJj3pfPSkToIooMFXG1HZM"
+        },
+        {
+          "url": "https://apnews.com/article/notable-books-2026-18e82b8f61ab75c30a8bf68458d109fd",
+          "title": "2026’s notable books include ‘Yesteryear,’ ‘Regime Change’ and the centuries-old ‘Odyssey’",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzviECfXKrH87jxfLti7SCtWizHjzWlVhIHpIshfk6lohAkY_gU2qjvgXBidE"
+        }
+      ]
+    },
+    {
+      "query": "julia montes",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T13:00:00Z",
+      "related_news_urls": [
+        "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/1/coco-martin-proposes-to-julia-montes-at-abs-cbn-christmas-special-1930",
+        "https://www.facebook.com/sunstardavaonews/photos/coco-martin-proposes-to-julia-montes-actor-coco-martin-and-actress-julia-montes/1647250867443122/",
+        "https://www.philstar.com/entertainment/2026/12/01/2573945/coco-martin-proposes-julia-montes-reveals-they-have-3-children"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJ30kSzmjCvooc3YK6ftdW8CsIO6qT6bHY26_7xPDTAyjPfUnf-XFeINlv-2c",
+      "image_credit": "ABS-CBN",
+      "news": [
+        {
+          "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/1/coco-martin-proposes-to-julia-montes-at-abs-cbn-christmas-special-1930",
+          "title": "Coco Martin proposes to Julia Montes, reveals 3 kids at ABS-CBN Christmas Special",
+          "publisher": "ABS-CBN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJ30kSzmjCvooc3YK6ftdW8CsIO6qT6bHY26_7xPDTAyjPfUnf-XFeINlv-2c"
+        },
+        {
+          "url": "https://www.facebook.com/sunstardavaonews/photos/coco-martin-proposes-to-julia-montes-actor-coco-martin-and-actress-julia-montes/1647250867443122/",
+          "title": "COCO MARTIN PROPOSES TO JULIA MONTES Actor Coco Martin and actress Julia Montes revealed that they already have three children during the ABS-CBN Christmas Special held at the Aran",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRRYS-olHxkEr62XAcJC8mbFGsGbq4twG6r9GCm3NQEgR3BFCkz7wCneT99zo"
+        },
+        {
+          "url": "https://www.philstar.com/entertainment/2026/12/01/2573945/coco-martin-proposes-julia-montes-reveals-they-have-3-children",
+          "title": "Coco Martin proposes to Julia Montes, reveals they have 3 children",
+          "publisher": "Philstar.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBAgJ_jsZaBRLN6aSf3UH53zQfTbZBesa6fQ9iIu0ZIECF8k_xI1-KXxp2woU"
+        }
+      ]
+    },
+    {
+      "query": "december 2026 calendar",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T12:50:00Z",
+      "related_news_urls": [
+        "https://iexaminer.org/december-2026-events-calendar/",
+        "https://www.limapagi.id/en/seattle-december-cultural-events",
+        "https://www.cascadiadaily.com/2026/nov/30/live-music-calendar-dec-4-13-2026/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzDoD3tYB3ZxfbKaNN3hwDKDe382f3KfK2vy2zF2aWlOOxAbkV_QrldePQiwY",
+      "image_credit": "International Examiner",
+      "news": [
+        {
+          "url": "https://iexaminer.org/december-2026-events-calendar/",
+          "title": "December 2026 Events Calendar",
+          "publisher": "International Examiner",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzDoD3tYB3ZxfbKaNN3hwDKDe382f3KfK2vy2zF2aWlOOxAbkV_QrldePQiwY"
+        },
+        {
+          "url": "https://www.limapagi.id/en/seattle-december-cultural-events",
+          "title": "Seattle Asian Communities Host December Cultural Events",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq1z9ePRUjQA69-TnQz6YCL1wEW8qHFERv7Aa3vjgaj-91cttD4ch9doApivY"
+        },
+        {
+          "url": "https://www.cascadiadaily.com/2026/nov/30/live-music-calendar-dec-4-13-2026/",
+          "title": "Live music calendar: Dec. 4–13, 2026",
+          "publisher": "Cascadia Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyE5d7xc5GoVf0tsRj9pBTK0U0uAHjkSVno8-vO7K4PvuWVhyQJm5FdeHzMOw"
+        }
+      ]
+    },
+    {
+      "query": "man overboard",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T12:50:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/royal-caribbean-allure-of-the-seas-man-overboard-bahamas/",
+        "https://www.local10.com/news/local/2026/11/29/cruise-ship-returns-to-portmiami-following-reports-of-passenger-going-overboard/",
+        "https://wsvn.com/news/local/miami-dade/royal-caribbean-ship-returns-to-port-miami-after-passenger-goes-overboard/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ23TLzr32yyuntGpsnXONRR5ehs352qG-wD1f9t6bRl7l-CdnDkqoIKjZHzx0",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/royal-caribbean-allure-of-the-seas-man-overboard-bahamas/",
+          "title": "Man on cruise ship goes overboard off Bahamas, search underway",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ23TLzr32yyuntGpsnXONRR5ehs352qG-wD1f9t6bRl7l-CdnDkqoIKjZHzx0"
+        },
+        {
+          "url": "https://www.local10.com/news/local/2026/11/29/cruise-ship-returns-to-portmiami-following-reports-of-passenger-going-overboard/",
+          "title": "Cruise ship returns to PortMiami following reports of passenger going overboard",
+          "publisher": "WPLG Local 10",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1AMmrdBYi_hHJmGMaYoL2IVbKGtcjxD6KNiTZT902j9gNgRXUZpF3ayaPPes"
+        },
+        {
+          "url": "https://wsvn.com/news/local/miami-dade/royal-caribbean-ship-returns-to-port-miami-after-passenger-goes-overboard/",
+          "title": "Royal Caribbean ship returns to Port Miami after passenger goes overboard",
+          "publisher": "WSVN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzYiklj161M0giaR342f5QOODfciaXOUFn5JVhkFuD6QEZHbIwuETu8hlgBRU"
+        }
+      ]
+    },
+    {
+      "query": "sean diddy combs early release 2028",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T12:50:00Z",
+      "related_news_urls": [
+        "https://ew.com/sean-diddy-combs-to-be-released-from-prison-3-weeks-early-12289235",
+        "https://www.usmagazine.com/celebrity-news/news/diddy-release-date-moved-up-again-amid-4-year-prison-sentence/",
+        "https://deadline.com/2026/11/diddy-release-date-moved-up-1237235514/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMkVO3rOhjtBmE43Dg_C22ikDtWxni4Tg9QY921H4Yndmc4efNS5umgRG_Zxk",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/sean-diddy-combs-to-be-released-from-prison-3-weeks-early-12289235",
+          "title": "Sean ‘Diddy’ Combs’ prison release date moved up yet again",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMkVO3rOhjtBmE43Dg_C22ikDtWxni4Tg9QY921H4Yndmc4efNS5umgRG_Zxk"
+        },
+        {
+          "url": "https://www.usmagazine.com/celebrity-news/news/diddy-release-date-moved-up-again-amid-4-year-prison-sentence/",
+          "title": "Sean ‘Diddy’ Combs Could Be Released Earlier Than Expected as New Date Emerges After 4-Year Sentence",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxLdAjLiSenb98oPFNPvVIdvN7-4tIIZf10lpzJNdJlsqlV0un4itZc4QVOTc"
+        },
+        {
+          "url": "https://deadline.com/2026/11/diddy-release-date-moved-up-1237235514/",
+          "title": "Diddy’s Prison Release Date Moved Up Again; Rep Says “Sean Has Been Keeping His Head Down”",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF9WKEqPCNiEZh4qMUrt2Xu4LEH5YS0YB6Es9bdi_6T2U-MJdirMCtZpDr7NA"
+        }
+      ]
+    },
+    {
+      "query": "magic johnson",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T12:50:00Z",
+      "related_news_urls": [
+        "https://fortune.com/2026/11/29/magic-johnson-mark-walter-dodgers-owner-federal-investigation/",
+        "https://www.wsj.com/business/media/magic-johnson-mark-walter-federal-probe-a219fc08",
+        "https://peradaban.id/en/equitrust-mark-walter-investments"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpcrdMZzP6UigsXWnhgbNNNXBXmNb9Fr9ouo1RmLqCGsVY14wtF41MWIzggF0",
+      "image_credit": "Fortune",
+      "news": [
+        {
+          "url": "https://fortune.com/2026/11/29/magic-johnson-mark-walter-dodgers-owner-federal-investigation/",
+          "title": "Magic Johnson's former insurer put $12.3 billion into businesses tied to Dodgers owner Mark Walter, who is now under federal investigation",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpcrdMZzP6UigsXWnhgbNNNXBXmNb9Fr9ouo1RmLqCGsVY14wtF41MWIzggF0"
+        },
+        {
+          "url": "https://www.wsj.com/business/media/magic-johnson-mark-walter-federal-probe-a219fc08",
+          "title": "Basketball Made Magic Johnson Famous. Mark Walter Made Him a Billionaire.",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6_JDSaTZOYXR2VyNKfevHEIteomNRdEAixnX_rypHY-sIIru6LFxa3oa5LNA"
+        },
+        {
+          "url": "https://peradaban.id/en/equitrust-mark-walter-investments",
+          "title": "EquiTrust Invested $12.3 Billion in Mark Walter Linked Firms",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpOxp64__ypZXqmTefSlqjULLSP5S1TdB7SIqq3b4tQcKoBM6qUuTqjmkOCfQ"
+        }
+      ]
+    },
+    {
+      "query": "haitians",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T12:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
+        "https://www.yahoo.com/news/us/articles/ice-released-woman-schizophrenia-because-214208794.html",
+        "https://www.hindustantimes.com/world-news/us-news/haitian-immigrant-with-mental-health-issues-dies-days-after-ice-release-agency-responds-101796110936482.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhrgZC1cXYu-xODOKCehJ7zGVym5sHlR6PilwTKKAsXZTH8Qx57gL4PORapMg",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
+          "title": "ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhrgZC1cXYu-xODOKCehJ7zGVym5sHlR6PilwTKKAsXZTH8Qx57gL4PORapMg"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/ice-released-woman-schizophrenia-because-214208794.html",
+          "title": "ICE Released Woman with Schizophrenia Because She Would Be Too ‘Difficult’ to Keep. She Was Found Dead of Hypothermia 3 Days Later",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP-rthKYyiKOufjCf4l_-x3_rFFlTn_-b7mFXfNM5zREU_Ekr86fprMeL_kys"
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/us-news/haitian-immigrant-with-mental-health-issues-dies-days-after-ice-release-agency-responds-101796110936482.html",
+          "title": "Haitian immigrant with mental health issues dies days after ICE release; agency responds | Hindustan Times",
+          "publisher": "Hindustan Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQnc9KY0orEnBR9GjODueEzs2GLuCTWaK1kX4WorJJ8pvBspx7F6he6SZWW1Y"
+        }
+      ]
+    },
+    {
+      "query": "nancy lacore",
+      "approx_searches": "1000+",
       "published_at": "2026-12-01T12:40:00Z",
       "related_news_urls": [
+        "https://www.washingtonpost.com/nation/2026/12/01/hegseth-fired-her-an-admiral-congress-revenge-is-not-her-top-priority/",
         "https://www.politico.com/news/2026/11/29/incoming-democratic-veterans-iran-hegseth-impeachment-01184625",
-        "https://www.iranintl.com/en/202611301719",
-        "https://www.ms.now/the-briefing-with-jen-psaki/watch/hegseth-high-on-blue-wave-veterans-list-of-trump-military-problems-to-fix-2522266179959"
+        "https://www.iranintl.com/en/202611301719"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIDmnvZmkf2rvRt_1PfqBXtLSzE_ZO4eyMbsn3AgEWKMabpNnWLINvbsjaECA",
-      "image_credit": "Politico",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJerOsDprRAlVSExoBWZBNSmeSYIGRZapNu4KNhK5TrncvAwI7XIVuD4EsDdU",
+      "image_credit": "The Washington Post",
       "news": [
+        {
+          "url": "https://www.washingtonpost.com/nation/2026/12/01/hegseth-fired-her-an-admiral-congress-revenge-is-not-her-top-priority/",
+          "title": "Hegseth fired her from the Navy. She could have a hand in deciding his fate.",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJerOsDprRAlVSExoBWZBNSmeSYIGRZapNu4KNhK5TrncvAwI7XIVuD4EsDdU"
+        },
         {
           "url": "https://www.politico.com/news/2026/11/29/incoming-democratic-veterans-iran-hegseth-impeachment-01184625",
           "title": "Incoming Democratic veterans call for end to Iran war — and Hegseth’s tenure",
@@ -31,328 +353,6 @@
           "publisher": "Iran International",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXUnvl7qRE7EXd5QqUOQMjcLqNeOBwkukocKws5HqircB0grDTxFyHuqGvRmY"
-        },
-        {
-          "url": "https://www.ms.now/the-briefing-with-jen-psaki/watch/hegseth-high-on-blue-wave-veterans-list-of-trump-military-problems-to-fix-2522266179959",
-          "title": "Hegseth high on blue wave veterans’ list of Trump military problems to fix",
-          "publisher": "MS NOW",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7GW63JBjAyfEpvDrlMHQiMNKS9EPJ7CGVuim5dU02MJPP7LSS3qlQQCVf9Wo"
-        }
-      ]
-    },
-    {
-      "query": "united states immigration and customs enforcement",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T12:40:00Z",
-      "related_news_urls": [
-        "https://abc7.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
-        "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
-        "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc",
-      "image_credit": "ABC7 Los Angeles",
-      "news": [
-        {
-          "url": "https://abc7.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
-          "title": "ICE agents drag man from Lamont, California grocery store in viral video",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc"
-        },
-        {
-          "url": "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
-          "title": "‘As if he was a dog’: Video shows federal agent dragging man out of California grocery store",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwO6sizkQTtR2D1VXPyPCIqA8OtpPFxvoDf2MG76DyfcXYmM3KKqLPgxz-fw"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/ice-arrest-california-grocery-store-witness/",
-          "title": "Witness says he intervened in ICE arrest at California grocery store as man was being dragged \"like a dog\"",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "december calendar",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T12:40:00Z",
-      "related_news_urls": [
-        "https://iexaminer.org/december-2026-events-calendar/",
-        "https://www.tapinto.net/towns/ridgewood/sections/green/articles/ridgewood-sanitation-calendar-december",
-        "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzDoD3tYB3ZxfbKaNN3hwDKDe382f3KfK2vy2zF2aWlOOxAbkV_QrldePQiwY",
-      "image_credit": "International Examiner",
-      "news": [
-        {
-          "url": "https://iexaminer.org/december-2026-events-calendar/",
-          "title": "December 2026 Events Calendar",
-          "publisher": "International Examiner",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzDoD3tYB3ZxfbKaNN3hwDKDe382f3KfK2vy2zF2aWlOOxAbkV_QrldePQiwY"
-        },
-        {
-          "url": "https://www.tapinto.net/towns/ridgewood/sections/green/articles/ridgewood-sanitation-calendar-december",
-          "title": "Ridgewood Sanitation Calendar: December",
-          "publisher": "TAPinto",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReKrYX_wwkTYlc_TItjylWsrwR6iobS1dNz8-3XPUlewTVK_k3C1RObLo7LG8"
-        },
-        {
-          "url": "https://www.golfchannel.com/pga-tour/news/tiger-woods-odds-to-win-2026-hero-world-challenge",
-          "title": "Tiger Woods odds: What chances oddsmakers are giving 15-time major champ to win Hero World Challenge",
-          "publisher": "Golf Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTupANrtkdztdeGgN50jqDeXWMjHlwRpc-StOC6vLu2XR5WxfkWct8rs1Qi4jI"
-        }
-      ]
-    },
-    {
-      "query": "adidas evo sl 2",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T12:40:00Z",
-      "related_news_urls": [
-        "https://www.gearpatrol.com/footwear/adidas-adizero-evo-sl-2-specs-price-info/",
-        "https://www.soleretriever.com/news/articles/adidas-evo-sl-2-debut-tech-specs",
-        "https://www.sneakerfreaker.com/performance/releases/adidas-adizero-evo-sl-2-price-release-date"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBf2RnyQDcfLn7vPh-u0IlfSmxBJyC2b6OZuG91TvShn7TaWXQTzN0UVwx368",
-      "image_credit": "Gear Patrol",
-      "news": [
-        {
-          "url": "https://www.gearpatrol.com/footwear/adidas-adizero-evo-sl-2-specs-price-info/",
-          "title": "Adidas’s Beloved $150 Everyday Trainer Now Looks Even More Like Its $500 Super Shoes",
-          "publisher": "Gear Patrol",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBf2RnyQDcfLn7vPh-u0IlfSmxBJyC2b6OZuG91TvShn7TaWXQTzN0UVwx368"
-        },
-        {
-          "url": "https://www.soleretriever.com/news/articles/adidas-evo-sl-2-debut-tech-specs",
-          "title": "Evo Evolution: The adidas Evo SL 2 is a Sequel to The Three Stripes Favorite",
-          "publisher": "Sole Retriever",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWk9_4sRkqVwCCK5ODKlrvOAy84SbvdQVe4k1RrobbDCLdFrdCzl4-yYV9Snc"
-        },
-        {
-          "url": "https://www.sneakerfreaker.com/performance/releases/adidas-adizero-evo-sl-2-price-release-date",
-          "title": "The People's Running Shoe Is Back: Meet the adidas Adizero Evo SL 2",
-          "publisher": "Sneaker Freaker",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1lNOheY0F5NAo-UN5uxb_TzSjO-wZkBjPVS3TOu_6kEvoq56vXq8ovBIyVYE"
-        }
-      ]
-    },
-    {
-      "query": "first citizens bank",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T12:30:00Z",
-      "related_news_urls": [
-        "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-        "https://finance.yahoo.com/markets/article/first-citizens-stock-jumps-after-scooping-up-assets-from-largest-bank-failure-since-2024-162417777.html",
-        "https://edition.cnn.com/2026/11/27/business/united-fidelity-bank-fdic"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyu8SW6VkUkTh_UZzOWtRt0jI9spW-A2OjbUQ185HytSQMfJofiP00Y36seEg",
-      "image_credit": "NPR",
-      "news": [
-        {
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyu8SW6VkUkTh_UZzOWtRt0jI9spW-A2OjbUQ185HytSQMfJofiP00Y36seEg"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/article/first-citizens-stock-jumps-after-scooping-up-assets-from-largest-bank-failure-since-2024-162417777.html",
-          "title": "First Citizens stock jumps after scooping up assets from largest bank failure since 2024",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD5ijhHBN4Es58l-MmgHfRAoVnmESvALUPBkPUqcWk8UgzoCqvoBfrmGOR7zE"
-        },
-        {
-          "url": "https://edition.cnn.com/2026/11/27/business/united-fidelity-bank-fdic",
-          "title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFHX8CG53I8Ncn8fCL8SelI7H7DxUwzL5KTug4Y7Fazc-JEtSBV_oclRA-lCY"
-        }
-      ]
-    },
-    {
-      "query": "sirius xm",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T12:30:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/3-3-yield-low-p-142702600.html",
-        "https://www.marketbeat.com/instant-alerts/consensus-sirius-xm-holdings-inc-nasdaq-siri-stock-has-average-price-target-of-3267-2026-11-29/",
-        "https://finance.yahoo.com/research/reports/ARGUS_6804_QuantitativeReport_1795564800000"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzGEipejU5ztdXxqoXSqxBh3lkjv8VOWN4XbBdlaOEJEtwSKacYniUOUbPdJ0",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-3-yield-low-p-142702600.html",
-          "title": "A 3.3% Yield and a Low P/E Make Sirius XM Worth a Look",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzGEipejU5ztdXxqoXSqxBh3lkjv8VOWN4XbBdlaOEJEtwSKacYniUOUbPdJ0"
-        },
-        {
-          "url": "https://www.marketbeat.com/instant-alerts/consensus-sirius-xm-holdings-inc-nasdaq-siri-stock-has-average-price-target-of-3267-2026-11-29/",
-          "title": "Sirius XM Holdings Inc. (NASDAQ:SIRI) Stock Has Average Price Target of $32.67",
-          "publisher": "MarketBeat",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQT0bB47paye0RtvzMLuEPb0Xzx4z_ZJzb4yayeuROxcKuADb8ssUHjsow824"
-        },
-        {
-          "url": "https://finance.yahoo.com/research/reports/ARGUS_6804_QuantitativeReport_1795564800000",
-          "title": "SiriusXM Holdings Inc. (SIRI) Stock Forecasts",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXYQwE3dUFsin5-rWuTRJ3JStM9OPAS5GO7TW21Fx2dabbXrMA86-Q4jXaMRM"
-        }
-      ]
-    },
-    {
-      "query": "sirius",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T12:30:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
-        "https://www.espn.com/soccer/story/_/id/50634100/ibrahimovic-owned-club-lose-swedish-league-title",
-        "https://www.bbc.com/sport/football/articles/c9p835mr6vrgo"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo85-Tq9-M-1fHix3bLw_4UAaYqH0PPpPbA0zjuNIKekIq3RGJV23zxn0yi6I",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/football/2026/dec/01/ik-sirius-allsvenskan-title-triumph-goteborg-hammarby-vasteras-final-day",
-          "title": "How Sirius went from ultimate choke to last-gasp Swedish title triumph",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTo85-Tq9-M-1fHix3bLw_4UAaYqH0PPpPbA0zjuNIKekIq3RGJV23zxn0yi6I"
-        },
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50634100/ibrahimovic-owned-club-lose-swedish-league-title",
-          "title": "Sirius FC beat Zlatan Ibrahimovic part-owned Hammarby to Swedish title",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ75y2_iWuDEStizCW7gyBdtVSWk9M2HVzdd2K6x429VwzPJU95mbimpOhiQg"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/articles/c9p835mr6vrgo",
-          "title": "Allsvenskan: Sirius win Swedish top flight for the first time",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScKCHDvjqAZzszLvtcZDkqmCcnwn3pkLiuIpKfiNhTUC0Sidgy0r9AjVAa8gU"
-        }
-      ]
-    },
-    {
-      "query": "slopaganda",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T12:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html",
-        "https://www.nbcnews.com/news/us-news/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-generated-con-rcna612152",
-        "https://www.bbc.com/news/articles/c6rrgeevnw8lo"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvwZQGff3axNlG228eExkH_POlEPfu_es4eEAR0gsTpGSVATAUUdRwYZNgnLM",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/11/30/arts/oxford-word-of-the-year-slopaganda.html",
-          "title": "Oxford’s 2026 Word of the Year Is ‘Slopaganda’",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvwZQGff3axNlG228eExkH_POlEPfu_es4eEAR0gsTpGSVATAUUdRwYZNgnLM"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/slopaganda-oxfords-word-year-reflecting-concern-flood-ai-generated-con-rcna612152",
-          "title": "‘Slopaganda’ is Oxford’s word of the year, reflecting concern about flood of AI-generated content",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT677U6wixQQ-IraQOgzKpYa6ZaBCnkwb1S8RBy7Zn3MwE5n2HSKhawGtUEgis"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/c6rrgeevnw8lo",
-          "title": "'Slopaganda' named Oxford word of the year 2026",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7S8kihNfd9WbnClObaw95BT_tsYImjNLWqrfFJCzGiP-wjcp7-aFgKnBOs80"
-        }
-      ]
-    },
-    {
-      "query": "christmas countdown",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T12:30:00Z",
-      "related_news_urls": [
-        "https://shopping.yahoo.com/gift-ideas/articles/hobby-lobbys-christmas-countdown-calendars-000055274.html",
-        "https://www.womansworld.com/life/holidays/hobby-lobby-advent-calendars-5-christmas-countdown-finds-on-sale",
-        "https://www.image.ie/image-christmas-countdown-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShqMD0zkBJDkPXZe6maMjZB04Ea3WJ9_SHSQO-6tZWQ5nx2BngX0pghK7PYBA",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://shopping.yahoo.com/gift-ideas/articles/hobby-lobbys-christmas-countdown-calendars-000055274.html",
-          "title": "Hobby Lobby's Christmas Countdown Calendars Are Festive and on Sale!",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShqMD0zkBJDkPXZe6maMjZB04Ea3WJ9_SHSQO-6tZWQ5nx2BngX0pghK7PYBA"
-        },
-        {
-          "url": "https://www.womansworld.com/life/holidays/hobby-lobby-advent-calendars-5-christmas-countdown-finds-on-sale",
-          "title": "Hobby Lobby's Christmas Countdown Calendars Are Festive and on Sale!",
-          "publisher": "Woman's World",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFp44qi84a2KyCR5wRhGwmRW0Xyj201K5MdqlOJALmwHL1K149tv8TefC0mg8"
-        },
-        {
-          "url": "https://www.image.ie/image-christmas-countdown-2026",
-          "title": "IMAGE Christmas Countdown 2026",
-          "publisher": "IMAGE Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQobTVf0gTXBbx83mqAgJcL56mxI97brumnguziksFVGY0zKyUQ0RnVLzOAZls"
-        }
-      ]
-    },
-    {
-      "query": "jason wilcox",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T12:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7622694/2026/12/01/jason-wilcox-manchester-united-leaves/",
-        "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism",
-        "https://www.bbc.com/sport/football/live/cm0rkppvwpzyt"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3_OnA-SqXrkEuMqpv8LSEJQoaED-CsvR_5LIEbNgUyXgpLIXWKl-v967j0k",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7622694/2026/12/01/jason-wilcox-manchester-united-leaves/",
-          "title": "Manchester United director of football Jason Wilcox leaves club - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC3_OnA-SqXrkEuMqpv8LSEJQoaED-CsvR_5LIEbNgUyXgpLIXWKl-v967j0k"
-        },
-        {
-          "url": "https://www.theguardian.com/football/2026/dec/01/jason-wilcox-leaves-manchester-united-director-of-football-criticism",
-          "title": "Jason Wilcox leaves Manchester United after heavy criticism from fans",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjGtLJ01WYH66zsBU9Lj9eqaMMxQMuwCJrTigNRbtoaOjq13hXRGhiMd403dc"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/cm0rkppvwpzyt",
-          "title": "Jason Wilcox: Man Utd director of football leaves post",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa_YL5QLQK1G-6T0ZmHjEkoztBuFlENIeFb69ThjNyz_I6EB9LgrHnVqM0p20"
         }
       ]
     }
