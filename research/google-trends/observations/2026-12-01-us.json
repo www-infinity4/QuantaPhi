@@ -3,27 +3,349 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T05:01:45.880007Z",
+  "checked_at": "2026-12-01T05:37:37.802595Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "dylan cardwell",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T05:20:00Z",
+      "related_news_urls": [
+        "https://aroyalpain.com/3-teams-that-would-benefit-from-adding-kings-dylan-cardwell",
+        "https://aroyalpain.com/kings-giving-up-on-dylan-cardwell-would-devastate-fans",
+        "https://www.dnronline.com/obituaries/linda-vance-breeden/article_fb07ea0d-9051-5e97-a56a-f61dcd692c28.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkUNlbFUyRSCvtV7eV-YWLiMTppeGjYlazj2h9J4EmB778gCctNgYvkaYExfA",
+      "image_credit": "A Royal Pain",
+      "news": [
+        {
+          "url": "https://aroyalpain.com/3-teams-that-would-benefit-from-adding-kings-dylan-cardwell",
+          "title": "3 teams that would benefit from adding the Kings' Dylan Cardwell",
+          "publisher": "A Royal Pain",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkUNlbFUyRSCvtV7eV-YWLiMTppeGjYlazj2h9J4EmB778gCctNgYvkaYExfA"
+        },
+        {
+          "url": "https://aroyalpain.com/kings-giving-up-on-dylan-cardwell-would-devastate-fans",
+          "title": "The Kings giving up on Dylan Cardwell would devastate the fans",
+          "publisher": "A Royal Pain",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj5M689hh0eWcwG8oL7sxAIHTUgen4ihVE6rwKOdEx4wX_26JYusO1tMpl0Mw"
+        },
+        {
+          "url": "https://www.dnronline.com/obituaries/linda-vance-breeden/article_fb07ea0d-9051-5e97-a56a-f61dcd692c28.html",
+          "title": "Linda Vance Breeden",
+          "publisher": "Daily News-Record",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUhH5Z81Y4n5a7c1l8Pe0zu52BO2JupJ0voYaseLz77lnB6_jx_XHaLvO0tA"
+        }
+      ]
+    },
+    {
+      "query": "cyber attack canada",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T05:10:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+        "https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113",
+        "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRRXMXWGdomxj-B2yGOdaMHbiwIJFwhJUDrWj9jTL_uvN1n67--iifGtArOQg",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+          "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRRXMXWGdomxj-B2yGOdaMHbiwIJFwhJUDrWj9jTL_uvN1n67--iifGtArOQg"
+        },
+        {
+          "url": "https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113",
+          "title": "Canadian government says its networks were hit by malicious actor using AI tools",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2TXDtyCPacb3m6o4tgd-_XM6HNyGWix7Gv5G67p_l0AAzbH5QKNhI2sCBCUk"
+        },
+        {
+          "url": "https://apnews.com/article/canada-ai-cyberattack-6414f4539cba0da4da2fa724f6e36a37",
+          "title": "Canada detects a suspected AI-assisted cyberattack and warns some services may be taken offline",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAUDW_aLcPxLXbT2xbp98JcvOAoWL4UWR2ms80OEKQKi2s8vdHtTKrJnKF3X8"
+        }
+      ]
+    },
+    {
+      "query": "nme",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T05:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cjn50165p149o",
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/u2-bruce-springsteen-pay-tribute-010301164.html",
+        "https://www.irishtimes.com/culture/music/2026/11/30/former-u2-manager-paul-mcguinness-dies-aged-75/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwVB_dYzZuip1MLxKxHk6EcylVy8bLlsZc3SbSl9S1blcS7FSSCJ6JWxQwvIE",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cjn50165p149o",
+          "title": "Death of former manager Paul McGuinness an 'incalculable loss' - U2",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwVB_dYzZuip1MLxKxHk6EcylVy8bLlsZc3SbSl9S1blcS7FSSCJ6JWxQwvIE"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/u2-bruce-springsteen-pay-tribute-010301164.html",
+          "title": "U2 and Bruce Springsteen pay tribute to former U2 manager Paul McGuinness",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTW2WB3nxfhuy8seC5XaoELRp5DIsuJQN7y_1C0OxeBvTiM5T9JcQtkYwZiYNk"
+        },
+        {
+          "url": "https://www.irishtimes.com/culture/music/2026/11/30/former-u2-manager-paul-mcguinness-dies-aged-75/",
+          "title": "Former U2 manager Paul McGuinness dies aged 75",
+          "publisher": "The Irish Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpls5MGy2cjTdNVhCOv8LeZbrzYnTjigAvzUMP-dRUz7n7NYRJAZtbgSARQuU"
+        }
+      ]
+    },
+    {
+      "query": "chi",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T05:00:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/vietnam-history-censorship-ho-chi-minh-ceb2c356a15ca43b27dab4c26ab6a638",
+        "https://www.bozemandailychronicle.com/wire/international/vietnam-jails-author-and-publishers-of-a-book-about-ho-chi-minh/article_fa0db767-9acf-5b58-82fb-fa3b9c38a1b6.html",
+        "https://www.yahoo.com/news/world/articles/vietnam-jails-author-publishers-book-102924859.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTebgpPNZ6QhY0VbT8MImMqCjaSTNIxH_qrwrRjUmQTbV7HCKe-4SwwmSnLC_g",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/vietnam-history-censorship-ho-chi-minh-ceb2c356a15ca43b27dab4c26ab6a638",
+          "title": "Vietnam jails author and publishers of a book about Ho Chi Minh",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTebgpPNZ6QhY0VbT8MImMqCjaSTNIxH_qrwrRjUmQTbV7HCKe-4SwwmSnLC_g"
+        },
+        {
+          "url": "https://www.bozemandailychronicle.com/wire/international/vietnam-jails-author-and-publishers-of-a-book-about-ho-chi-minh/article_fa0db767-9acf-5b58-82fb-fa3b9c38a1b6.html",
+          "title": "Vietnam jails author and publishers of a book about Ho Chi Minh",
+          "publisher": "Bozeman Daily Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQCQETs8UDa96ndMRPUepwPif1WnihL16ub-grgsWlrrPiZMWu-xG_6hNoGSg"
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/vietnam-jails-author-publishers-book-102924859.html",
+          "title": "Vietnam jails author, publishers of book about Ho Chi Minh",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTrEGscyo42apmtlzCkPt7T5cseD9Z9uzS29Qf314ChFZ5deVFlbm5flrajSg"
+        }
+      ]
+    },
+    {
+      "query": "gabe vincent",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T05:00:00Z",
+      "related_news_urls": [
+        "https://aroyalpain.com/adding-gabe-vincent-survival-move-kings-not-bad-thing",
+        "https://www.bballrumors.com/2026/11/free-agent-gabe-vincent-signs-deal-to.html",
+        "https://sports.yahoo.com/articles/kings-unexpected-move-help-darius-231028992.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRObXtkmqlTj5TNguioxIHNBqLEvQscQJ6MaQ4hx5A1dPa6Xc5qFQL6Hxyht4",
+      "image_credit": "A Royal Pain",
+      "news": [
+        {
+          "url": "https://aroyalpain.com/adding-gabe-vincent-survival-move-kings-not-bad-thing",
+          "title": "Adding Gabe Vincent is a survival move for the Kings (and that's not a bad thing)",
+          "publisher": "A Royal Pain",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRObXtkmqlTj5TNguioxIHNBqLEvQscQJ6MaQ4hx5A1dPa6Xc5qFQL6Hxyht4"
+        },
+        {
+          "url": "https://www.bballrumors.com/2026/11/free-agent-gabe-vincent-signs-deal-to.html",
+          "title": "Free Agent Gabe Vincent Signs Deal To Return to NBA",
+          "publisher": "NBA Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1UYuW8s4kPCP5qfVHiMMaI8outTrFoVjUuMqHm-2vKJ89x0-oufaVKvwRW2s"
+        },
+        {
+          "url": "https://sports.yahoo.com/articles/kings-unexpected-move-help-darius-231028992.html",
+          "title": "Kings Make Unexpected Move to Help Darius Acuff Jr.",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTayxvrAak3rwo-t7Y2dbT4nhR23it2Q3UuFPuszT6hoausaekRVYBedtn54dQ"
+        }
+      ]
+    },
+    {
+      "query": "bryce mcgowens",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T05:00:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/basketball/news/pelicans-bryce-mcgowens-drawing-first-start-of-season/",
+        "https://www.rotowire.com/basketball/headlines/bryce-mcgowens-news-drawing-first-start-of-season-541804",
+        "https://sports.yahoo.com/nba/articles/orleans-pelicans-deploy-unexpected-starting-041353176.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVjGck0sgX95QWKo8aDhGX6KT72_uwuA6mkBBHBBQy0lkZfmCM3E3tX0Wz-Zk",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/pelicans-bryce-mcgowens-drawing-first-start-of-season/",
+          "title": "Pelicans' Bryce McGowens: Drawing first start of season",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVjGck0sgX95QWKo8aDhGX6KT72_uwuA6mkBBHBBQy0lkZfmCM3E3tX0Wz-Zk"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/bryce-mcgowens-news-drawing-first-start-of-season-541804",
+          "title": "Bryce McGowens News: Drawing first start of season",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXunCfWt7iTym6YWQDUg3KWBYVH-NKITeySJcQtAn1f9SiUyyyEU7seRV1XSg"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/orleans-pelicans-deploy-unexpected-starting-041353176.html",
+          "title": "New Orleans Pelicans Deploy Unexpected Starting Lineup Against Sacramento Kings",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPEDk8fMLRe_QFN1_2l785CjXES3ccsq149tnueAlaJJ7O9-yClfsbvRf34t8"
+        }
+      ]
+    },
+    {
+      "query": "timothee chalamet",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T04:50:00Z",
+      "related_news_urls": [
+        "https://people.com/timothee-chalamet-jacob-elordi-spent-thanksgiving-with-kardashian-jenner-family-exclusive-source-12290193",
+        "https://www.tmz.com/2026/11/30/timothee-chalamet-and-jacob-elordi-celebrated-thanksgiving-with-kardashians-family/",
+        "https://cwibc.co.id/en/chalamet-elordi-kardashian-thanksgiving"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzhTScsMjAhCR6agwy-ylol_CwqzYVNTerjLTUZo_fk93GCPRb86k93VVSWbM",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/timothee-chalamet-jacob-elordi-spent-thanksgiving-with-kardashian-jenner-family-exclusive-source-12290193",
+          "title": "Timothée Chalamet, Jacob Elordi Spent Thanksgiving with the Kardashians (Exclusive Source)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzhTScsMjAhCR6agwy-ylol_CwqzYVNTerjLTUZo_fk93GCPRb86k93VVSWbM"
+        },
+        {
+          "url": "https://www.tmz.com/2026/11/30/timothee-chalamet-and-jacob-elordi-celebrated-thanksgiving-with-kardashians-family/",
+          "title": "Timothée Chalamet and Jacob Elordi Spent Thanksgiving with The Kardashians",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbDu3_fXuLGp4eoE2i_G3oz9LgMEN_nHqpReO88eVWScS6zivAEyeMm44aqN0"
+        },
+        {
+          "url": "https://cwibc.co.id/en/chalamet-elordi-kardashian-thanksgiving",
+          "title": "Chalamet and Elordi Join Kardashian Jenner Thanksgiving",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaPGRDUgMVwA4GdJjrcTvuPJ6z2Kx5pRxoyIrKcWyxoGTWjAP6Cv0PB1fq7MU"
+        }
+      ]
+    },
+    {
+      "query": "내일 날씨",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T04:50:00Z",
+      "related_news_urls": [
+        "https://biz.chosun.com/topics/topics_social/2026/11/30/LAK733SE5NG3DGETVMFSHRIC5E/",
+        "https://dgmbc.com/NewsArticle/876290",
+        "https://www.yna.co.kr/view/AKR20261201006100034"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSAMJCQKu2cj1AxDQkIL8BcPynOHl6TfWi4B0BtnF3hKjqrzOGNXHafklK7Fg",
+      "image_credit": "Chosunbiz",
+      "news": [
+        {
+          "url": "https://biz.chosun.com/topics/topics_social/2026/11/30/LAK733SE5NG3DGETVMFSHRIC5E/",
+          "title": "12월 첫날 낮 최고기온 20도… 큰 일교차 유의해야",
+          "publisher": "Chosunbiz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSAMJCQKu2cj1AxDQkIL8BcPynOHl6TfWi4B0BtnF3hKjqrzOGNXHafklK7Fg"
+        },
+        {
+          "url": "https://dgmbc.com/NewsArticle/876290",
+          "title": "12월 첫날 맑고 포근…오후 한때 미세먼지 '나쁨'",
+          "publisher": "대구MBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReDexgkHUxq_Q1vN19sugJwFZYILPwUQyn1vs8B640leh3R3EsG5xVBKUVUus"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261201006100034",
+          "title": "전국 맑은 하늘…동해안 건조한 대기·강풍에 산불 조심",
+          "publisher": "연합뉴스",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq6YJUv9Zj2ZLwmnJDDcYi3Y0ogbePglLAhrUMYrY-VxqJacv0sA_Hp1PaHqo"
+        }
+      ]
+    },
+    {
+      "query": "universal studios hollywood",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T04:50:00Z",
+      "related_news_urls": [
+        "https://ktla.com/news/local-news/universal-studios-hollywood-to-close-tuesday-due-to-extreme-weather/",
+        "https://www.hollywoodreporter.com/business/business-news/nbcuniversal-closing-universal-studios-hollywood-la-storm-1236765476/",
+        "https://www.nbclosangeles.com/weather-news/closures-southern-california-rain/3976732/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrJZ0JbA6gOVD9VROZMa7F9WUFZHKYPsxiWaMRaeddWbuhxDcB25mxlVndeM0",
+      "image_credit": "KTLA",
+      "news": [
+        {
+          "url": "https://ktla.com/news/local-news/universal-studios-hollywood-to-close-tuesday-due-to-extreme-weather/",
+          "title": "Universal Studios Hollywood to close Tuesday due to ‘extreme weather’",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrJZ0JbA6gOVD9VROZMa7F9WUFZHKYPsxiWaMRaeddWbuhxDcB25mxlVndeM0"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/business/business-news/nbcuniversal-closing-universal-studios-hollywood-la-storm-1236765476/",
+          "title": "NBCUniversal Shutting Down Universal Studios Hollywood Tuesday as Storm Threatens L.A.",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFblbr8tdCp0bDwYDKcouly9fp4kweUHKpEHZRqJYxOzPYlug_inG-UokPMGQ"
+        },
+        {
+          "url": "https://www.nbclosangeles.com/weather-news/closures-southern-california-rain/3976732/",
+          "title": "Universal Studios, the Getty and other attractions to close Tuesday due to storm",
+          "publisher": "NBC Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuLzHjSrNXTaoB-aPFZd5DcJKso98xF1yLf4FHNKcMWVDm4Vmyu5MzTesO5BM"
+        }
+      ]
+    },
+    {
       "query": "nfl standings tampa bay",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-01T04:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/theres-very-interesting-reason-bucs-201500307.html",
-        "https://nflspinzone.com/nfl-power-rankings-week-12-updated-nfc-rankings-following-thanksgiving/2",
-        "https://www.si.com/nfl/buccaneers/onsi/the-buccaneers-2026-season-isnt-dead-yet-2026"
+        "https://sports.yahoo.com/nfl/articles/where-buccaneers-stand-now-nfc-042433128.html",
+        "https://www.si.com/nfl/buccaneers/onsi/theres-a-very-interesting-reason-for-bucs-fans-to-be-optimistic",
+        "https://nflspinzone.com/nfl-power-rankings-week-12-updated-nfc-rankings-following-thanksgiving/2"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgEX9LcdCQrMloXxUyTp8t6wLmk8cSc0e-SYR7qGtPVscpGke0hVGdAd55NWk",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ096X27JUdeQAhV6JB9elutAqk6L2QS1GMl5Zx_5jph127M5JMxERtQBfHJRo",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/theres-very-interesting-reason-bucs-201500307.html",
-          "title": "There's a Very Interesting Reason for Bucs Fans to Be Optimistic",
+          "url": "https://sports.yahoo.com/nfl/articles/where-buccaneers-stand-now-nfc-042433128.html",
+          "title": "Where the Buccaneers stand right now in the NFC South and overall playoff picture",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgEX9LcdCQrMloXxUyTp8t6wLmk8cSc0e-SYR7qGtPVscpGke0hVGdAd55NWk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ096X27JUdeQAhV6JB9elutAqk6L2QS1GMl5Zx_5jph127M5JMxERtQBfHJRo"
+        },
+        {
+          "url": "https://www.si.com/nfl/buccaneers/onsi/theres-a-very-interesting-reason-for-bucs-fans-to-be-optimistic",
+          "title": "There's a Very Interesting Reason for Bucs Fans to Be Optimistic",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3-Ayac6cTkaJzu8KccdOINISuJzzpGdYpCndlLixYuyDz4iEi_w4c8fgj6kg"
         },
         {
           "url": "https://nflspinzone.com/nfl-power-rankings-week-12-updated-nfc-rankings-following-thanksgiving/2",
@@ -31,328 +353,6 @@
           "publisher": "NFL Spin Zone",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRG_L2vejUBHsDxhaoiMGwV2tp3LZwnv4yr0ycq-RxizOhqde_k-xhBrIo6IrI"
-        },
-        {
-          "url": "https://www.si.com/nfl/buccaneers/onsi/the-buccaneers-2026-season-isnt-dead-yet-2026",
-          "title": "The Buccaneers' 2026 Season Isn't Dead Yet",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSryov1MkiuTOMrQNv7hSX3p2OF8zZzLkNHoVdz7pUZFPyHDAmlISiSM1etEgc"
-        }
-      ]
-    },
-    {
-      "query": "pelicans",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T04:30:00Z",
-      "related_news_urls": [
-        "https://kingsherald.com/game-preview/kings-vs-pelicans-preview-alone-at-the-bottom/",
-        "https://www.nba.com/pelicans/photos/pelicans-vs-sacramento-kings-photos-game-action-11-30-2026",
-        "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-sacramento-210400655.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yweAfOlEsYKjCP8Z1pz_UvPEzGefsq_OqhB_HuRT7hcmrImogl-bYbT1bCo",
-      "image_credit": "The Kings Herald",
-      "news": [
-        {
-          "url": "https://kingsherald.com/game-preview/kings-vs-pelicans-preview-alone-at-the-bottom/",
-          "title": "Kings vs. Pelicans Preview: Alone at the bottom",
-          "publisher": "The Kings Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yweAfOlEsYKjCP8Z1pz_UvPEzGefsq_OqhB_HuRT7hcmrImogl-bYbT1bCo"
-        },
-        {
-          "url": "https://www.nba.com/pelicans/photos/pelicans-vs-sacramento-kings-photos-game-action-11-30-2026",
-          "title": "Photos: Pelicans vs. Kings | Game Action 11/30/26",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsEgZnqiYPj2bxdM0KoXnXu7CP1eJvkK0jqj3BYB9GME7gGw_0_tRlunKQaUI"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-sacramento-210400655.html",
-          "title": "Darius Acuff Jr. leads Sacramento Kings into pivotal clash with Pelicans",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqSwZ_8WWKg3bTf_JA30I6ToR3KleOdygbdG7vn5nuTSO_3-YmAUD_wAbmrE8"
-        }
-      ]
-    },
-    {
-      "query": "ava duvernay",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T04:30:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/ava-duvernay-14th-amendment-birthright-citizenship-film-ddb6db3c75c8b2741f28c61eee21421b",
-        "https://www.npr.org/2026/11/28/nx-s1-6053002/best-of-filmmaker-ava-duvernay-jefferson-airplane-guitarist-jorma-kaukonen",
-        "https://www.nbcwashington.com/video/news/local/howard-university-professor-featured-in-ava-duvernay-documentary/4188533/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6n3sLiG_CdLAIrfzY-VFUF3n28bmKmBtHJP4n9srrMjQ8o4Wrn_pzCAy_8",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/ava-duvernay-14th-amendment-birthright-citizenship-film-ddb6db3c75c8b2741f28c61eee21421b",
-          "title": "Ava DuVernay on the battle over birthright citizenship and her new documentary, ‘14th’",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmr6n3sLiG_CdLAIrfzY-VFUF3n28bmKmBtHJP4n9srrMjQ8o4Wrn_pzCAy_8"
-        },
-        {
-          "url": "https://www.npr.org/2026/11/28/nx-s1-6053002/best-of-filmmaker-ava-duvernay-jefferson-airplane-guitarist-jorma-kaukonen",
-          "title": "Best Of: Filmmaker Ava DuVernay / Jefferson Airplane guitarist Jorma Kaukonen : Fresh Air",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.nbcwashington.com/video/news/local/howard-university-professor-featured-in-ava-duvernay-documentary/4188533/",
-          "title": "Howard University professor featured in Ava DuVernay documentary",
-          "publisher": "NBC4 Washington",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAMF3Lz_Vx1PVKZTO450ixbm6RnMz7KNFfkkDSUYa6gitdv-BgruyOl8i-4MU"
-        }
-      ]
-    },
-    {
-      "query": "jordan poole",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T04:30:00Z",
-      "related_news_urls": [
-        "https://www.goldenstateofmind.com/general/113857/can-jordan-poole-help-the-pelicans-fly",
-        "https://www.fantasypros.com/nba/news/622362/jordan-poole-drops-28-points-monday.php",
-        "https://www.nba.com/watch/video/jordan-poole-knocks-it-down-from-deep-8?plsrc=nba&collection=jordan-poole"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTP2TBKSY08eAyhmqnx0SEjRXD6xiAwtUTmgxv_MZsF-W3sSQjsH46anWVlX3w",
-      "image_credit": "Golden State Of Mind",
-      "news": [
-        {
-          "url": "https://www.goldenstateofmind.com/general/113857/can-jordan-poole-help-the-pelicans-fly",
-          "title": "Can Jordan Poole help the Pelicans fly?",
-          "publisher": "Golden State Of Mind",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTP2TBKSY08eAyhmqnx0SEjRXD6xiAwtUTmgxv_MZsF-W3sSQjsH46anWVlX3w"
-        },
-        {
-          "url": "https://www.fantasypros.com/nba/news/622362/jordan-poole-drops-28-points-monday.php",
-          "title": "Jordan Poole drops 28 points Monday",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDgTm-bQlSWsq1R9iI7vB2Wd-bVr_CSAYY__hHRYkGVWTkvjicU5B241cL8MU"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/jordan-poole-knocks-it-down-from-deep-8?plsrc=nba&collection=jordan-poole",
-          "title": "Jordan Poole knocks it down from deep",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLsr6VVXENuqX5Zivz3SVWvyTn81i88P_l99ByByw7WBcInuF2geifJsCfJqY"
-        }
-      ]
-    },
-    {
-      "query": "howie mandel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T04:30:00Z",
-      "related_news_urls": [
-        "https://people.com/anna-faris-rare-photos-son-jack-pratt-12279723",
-        "https://www.cleveland.com/entertainment/2026/11/todays-famous-birthdays-list-for-november-29-2026-includes-celebrities-anna-faris-howie-mandel.html",
-        "https://cwibc.co.id/en/anna-faris-fitness-sobriety-journey"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX6dIpWq7FwWa-jNF4_It7-D78PhcLjV0EdY81M4cE2tZJlEsWfDopZLMYN50",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/anna-faris-rare-photos-son-jack-pratt-12279723",
-          "title": "Happy 50th Birthday, Anna Faris! See the Actress’s Rare Photos with Son Jack Pratt",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX6dIpWq7FwWa-jNF4_It7-D78PhcLjV0EdY81M4cE2tZJlEsWfDopZLMYN50"
-        },
-        {
-          "url": "https://www.cleveland.com/entertainment/2026/11/todays-famous-birthdays-list-for-november-29-2026-includes-celebrities-anna-faris-howie-mandel.html",
-          "title": "Today’s famous birthdays list for November 29, 2026 includes celebrities Anna Faris, Howie Mandel",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk1l2aQHleK2p6mNm7SpJtqEMSmxJa0dngp8h5jO9J9wpCUXTe-Z1JGW-NzGo"
-        },
-        {
-          "url": "https://cwibc.co.id/en/anna-faris-fitness-sobriety-journey",
-          "title": "Anna Faris Shares Fitness and Sobriety Journey at 50",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtbhUemscGBu40yqZ5UW2eCf9y0NZVXF1vVyoeemvcBw4GpkfpG-wpbiuKhBY"
-        }
-      ]
-    },
-    {
-      "query": "jenna ortega",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T04:20:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/lily-may-b-adam-driver-cast/",
-        "https://screenrant.com/jenna-ortega-adam-driver-lily-may-b-movie-cast/",
-        "https://www.limapagi.id/en/adam-driver-joins-lily-may-b"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2MsoFdIdZZmT0rWz2TB-WM-8pLqI6GujlY8XObgPAQskhXbMGY2kzIt2YLZo",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/lily-may-b-adam-driver-cast/",
-          "title": "Jenna Ortega's New Post-Apocalyptic Sci-Fi Movie Gets Major Update Ahead of 2027 Filming",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2MsoFdIdZZmT0rWz2TB-WM-8pLqI6GujlY8XObgPAQskhXbMGY2kzIt2YLZo"
-        },
-        {
-          "url": "https://screenrant.com/jenna-ortega-adam-driver-lily-may-b-movie-cast/",
-          "title": "Jenna Ortega Starring In New Fantasy Movie With Star Wars Alum",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB4nx3x_NBGS86tfLO1hhATE5e9RtyrkswTMvJaYFspG8rpjespOi_R9hymc0"
-        },
-        {
-          "url": "https://www.limapagi.id/en/adam-driver-joins-lily-may-b",
-          "title": "Adam Driver Joins Jenna Ortega in Leos Carax Film Lily May B",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDJq9AT0HOeVhiy772ABf_GYxpKY9WjKQqokAajuinauqGd5oFuEUqeIucx6Q"
-        }
-      ]
-    },
-    {
-      "query": "faa network router incompatibility issue",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-01T04:10:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
-        "https://www.washingtonpost.com/transportation/2026/11/30/faa-contractor-says-routers-incompatibility-led-nationwide-ground-stop/",
-        "https://grist.org/transportation/the-surprising-climate-benefits-of-modernizing-air-traffic-control/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7Lb2k24-Ix_NZXF4ly7WhwN6kti9Uao0wu03i10QjfbbjkIWNOIhfIMZi02U",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
-          "title": "Cause of FAA systems failure that grounded flights nationwide identified, contractor says",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7Lb2k24-Ix_NZXF4ly7WhwN6kti9Uao0wu03i10QjfbbjkIWNOIhfIMZi02U"
-        },
-        {
-          "url": "https://www.washingtonpost.com/transportation/2026/11/30/faa-contractor-says-routers-incompatibility-led-nationwide-ground-stop/",
-          "title": "FAA contractor says routers’ ‘incompatibility’ led to nationwide ground stop",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRW09vHtQuLDOaIksl4-MmFrrPt-e_mOi-0o1GNa_hBYIFXUYJGRxYQB_UtySY"
-        },
-        {
-          "url": "https://grist.org/transportation/the-surprising-climate-benefits-of-modernizing-air-traffic-control/",
-          "title": "The surprising climate benefits of modernizing air traffic control",
-          "publisher": "Grist",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw5Zh7qnOYlPR5e8ADGopkwC-FaaWUcx1aDDKsnXoUjysC-dkpOFdnZhj9Xh0"
-        }
-      ]
-    },
-    {
-      "query": "bryce young contract",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T04:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/does-bryce-young-panthers-qb-030659873.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-24/wolfe-no-in-season-extension-for-bryce-young",
-        "https://www.si.com/nfl/bryce-young-has-become-panthers-franchise-qb-worthy-of-contract-extension"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ks4dObabSgBHzIIBvMmiTC0-pyBvRHcd40qQ380gDSDvqMrrf3ffUiK0_dg",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/does-bryce-young-panthers-qb-030659873.html",
-          "title": "What Does Bryce Young Make? Panthers QB Contract Details",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ks4dObabSgBHzIIBvMmiTC0-pyBvRHcd40qQ380gDSDvqMrrf3ffUiK0_dg"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-24/wolfe-no-in-season-extension-for-bryce-young",
-          "title": "Wolfe: No in-season extension for Bryce Young",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_xCwh4JLNxHM4O78YczbzGLMNlEJir8yArQ_cq56-ugTEwMrm3zI7Gyro8eU"
-        },
-        {
-          "url": "https://www.si.com/nfl/bryce-young-has-become-panthers-franchise-qb-worthy-of-contract-extension",
-          "title": "Bryce Young Has Become Carolina’s Franchise QB and Is Worthy of a Contract Extension",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQObxVQJ_L0h0Y07qDt_lF1cSbxXm786CvtsuJ01V23pR6-FBhx2wHmiWlS-VU"
-        }
-      ]
-    },
-    {
-      "query": "dan morgan",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T04:00:00Z",
-      "related_news_urls": [
-        "https://catcrave.com/6-carolina-panthers-free-agents-dan-morgan-should-already-want-bring-back-2027",
-        "https://demokratis.co.id/en/panthers-legette-trade-cap-pressure",
-        "https://www.limapagi.id/en/panthers-tight-end-options-2027"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8-56Iy-JNTDjzoNyTM4y9-6xzB77XtdsyHyzNvZQMpDLiEj1eTKamRJfH3k8",
-      "image_credit": "Cat Crave",
-      "news": [
-        {
-          "url": "https://catcrave.com/6-carolina-panthers-free-agents-dan-morgan-should-already-want-bring-back-2027",
-          "title": "6 Panthers free agents Dan Morgan should already want to bring back in 2027",
-          "publisher": "Cat Crave",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8-56Iy-JNTDjzoNyTM4y9-6xzB77XtdsyHyzNvZQMpDLiEj1eTKamRJfH3k8"
-        },
-        {
-          "url": "https://demokratis.co.id/en/panthers-legette-trade-cap-pressure",
-          "title": "Panthers Weigh Legette Trade Amid 2027 Salary Cap Pressure",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRG8LkMPSISS60zhWF9urT6y85dzPRcAjHLrO52qpL6wLxfAJ6VwaQGwHhuUw"
-        },
-        {
-          "url": "https://www.limapagi.id/en/panthers-tight-end-options-2027",
-          "title": "Panthers Weigh Five Tight End Options After Darren Waller",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTul1gx9eGP9-nOIR2XuboUEggSzdkt9jBPzlEvGb3vAwdBw5SX-D4KV_dnfzY"
-        }
-      ]
-    },
-    {
-      "query": "domantas sabonis",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T04:00:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/domantas-sabonis-matches-season-high-in-rebounds",
-        "https://www.nbcsportsbayarea.com/video/nba/sacramento-kings/kings-highlights-watch-video-3/1982819/",
-        "https://www.nba.com/watch/video/gsw-129-sac-110-domantas-sabonis-postgame-media-availability"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsDxs2KLhD9OfKRTFR4csvanfFpNxdTNGP1Iu7KNk2ID8LB1HRh9nxDTRcz3M",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/domantas-sabonis-matches-season-high-in-rebounds",
-          "title": "Domantas Sabonis matches season-high in rebounds",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsDxs2KLhD9OfKRTFR4csvanfFpNxdTNGP1Iu7KNk2ID8LB1HRh9nxDTRcz3M"
-        },
-        {
-          "url": "https://www.nbcsportsbayarea.com/video/nba/sacramento-kings/kings-highlights-watch-video-3/1982819/",
-          "title": "Sabonis, Murray combine for 23 points as Kings face halftime deficit vs. Spurs",
-          "publisher": "NBC Sports Bay Area & California",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIJ120HKkLF3715NrIdRAmcHI2etL_jZf_LQ1vzZF1tdH7H_--boqMdggkH-o"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/gsw-129-sac-110-domantas-sabonis-postgame-media-availability",
-          "title": "GSW 129, SAC 110: Domantas Sabonis Postgame Media Availability",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT24evx87ttjHm-xHn2RXVFFBKqiOsl0eDCPhNYE2sW6a2KwbwFPUx2UHx44Iw"
         }
       ]
     }
