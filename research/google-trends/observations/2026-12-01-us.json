@@ -3,41 +3,270 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T15:35:32.409968Z",
+  "checked_at": "2026-12-01T16:01:59.995322Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "kyle kennedy",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T15:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/us/articles/kyle-kennedy-cause-death-revealed-151705604.html",
+        "https://people.com/kyle-kennedy-cause-of-death-revealed-12184275",
+        "https://nypost.com/2026/12/01/us-news/kyle-kennedys-cause-of-death-revealed/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrvfo7huKp2TGcIZR93REIx04TyBLIgRrahIVMTTpcGk_iHK6aCE7hjawUpdc",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/us/articles/kyle-kennedy-cause-death-revealed-151705604.html",
+          "title": "Kyle Kennedy’s cause of death revealed",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrvfo7huKp2TGcIZR93REIx04TyBLIgRrahIVMTTpcGk_iHK6aCE7hjawUpdc"
+        },
+        {
+          "url": "https://people.com/kyle-kennedy-cause-of-death-revealed-12184275",
+          "title": "Kyle Kennedy’s Cause of Death Revealed: Reports",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh8QKHphCHAqCMYeMAhqYjzp56ggESzx4QsORwutglCqn0iR72U53WV9oGF6I"
+        },
+        {
+          "url": "https://nypost.com/2026/12/01/us-news/kyle-kennedys-cause-of-death-revealed/",
+          "title": "Kyle Kennedy bizarre cause of death revealed — and coroner’s report raises even more questions",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNZHSo0FhSbXXLHSEP-TkhsuV5exDUY_6-PmleWNc0rIMoa8PQ1xD1TgVmp9U"
+        }
+      ]
+    },
+    {
+      "query": "antavious lane",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T15:40:00Z",
+      "related_news_urls": [
+        "https://www.wpbf.com/article/former-dwyer-college-antavious-stick-lane-dies-crash/74566638",
+        "https://cbs12.com/news/local/former-oxbridge-academy-william-t-dwyer-football-standout-antavious-stick-lane-dies-at-26-georgia-state-north-carolina-defensive-player-",
+        "https://www.wsbtv.com/news/local/atlanta/former-georgia-state-football-player-killed-crash-days-after-thanksgiving/I2V3CXQOONHCXJ2RDKABV3GLGQ/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzdqM6Jm41EJ_6Be0flzH203tDvqvocwksomRvydEJxvrNBH3Ee4ryGkNgSg4",
+      "image_credit": "WPBF",
+      "news": [
+        {
+          "url": "https://www.wpbf.com/article/former-dwyer-college-antavious-stick-lane-dies-crash/74566638",
+          "title": "Former Dwyer, college football star Antavious 'Stick' Lane dies in crash",
+          "publisher": "WPBF",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzdqM6Jm41EJ_6Be0flzH203tDvqvocwksomRvydEJxvrNBH3Ee4ryGkNgSg4"
+        },
+        {
+          "url": "https://cbs12.com/news/local/former-oxbridge-academy-william-t-dwyer-football-standout-antavious-stick-lane-dies-at-26-georgia-state-north-carolina-defensive-player-",
+          "title": "Former Oxbridge, Dwyer football standout Antavious Lane dies at 26",
+          "publisher": "WPEC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQny_2FwRE0hs_3M821XQyQ0FGalYV2E75-IXIrC3dBvgxgBh7s0WuLvDJ0cOY"
+        },
+        {
+          "url": "https://www.wsbtv.com/news/local/atlanta/former-georgia-state-football-player-killed-crash-days-after-thanksgiving/I2V3CXQOONHCXJ2RDKABV3GLGQ/",
+          "title": "Former Georgia State football player killed in crash days after Thanksgiving",
+          "publisher": "WSB-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJArFIOVlhj2dpTkUhxAaOabx5WDStaBOo9w_vPTIM7oLsllsMFrZy-qlwFYg"
+        }
+      ]
+    },
+    {
+      "query": "netanyahu",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T15:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+        "https://www.cnn.com/2026/11/30/middleeast/netanyahu-eisenkot-backing-iran-attack-intl",
+        "https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDn93XGNpWhxKsr1Lg4Adbt7UMifS9P0Nk1qpTQvBhcxnjucsHMA8ptAlENvE",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+          "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDn93XGNpWhxKsr1Lg4Adbt7UMifS9P0Nk1qpTQvBhcxnjucsHMA8ptAlENvE"
+        },
+        {
+          "url": "https://www.cnn.com/2026/11/30/middleeast/netanyahu-eisenkot-backing-iran-attack-intl",
+          "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFYFnNlPbQnL2nqnx3tvVaw8BeJsVgxUDxWh5yjjBWCQv1aYw33Isu7bZACQc"
+        },
+        {
+          "url": "https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7",
+          "title": "Netanyahu backed off from striking Iran after failing to get US support, officials say",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzK8dhSdnJ7EwutvHMUtd0nmPucBL7e9Y4KixKtBmvlXvFGexrR6Rbi2RWqxo"
+        }
+      ]
+    },
+    {
+      "query": "christopher walken",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T15:40:00Z",
+      "related_news_urls": [
+        "https://graziamagazine.com/us/articles/in-1969-christopher-walken-married-the-dancer-he-met-on-a-west-side-story-tour-57-years-later-theyre-still-together-25497/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTihlGdW-qc1o8JGMYyYPnGRXttP61mDDoh5xesk_uiU8JOwdmB470urQCWiqI",
+      "image_credit": "Grazia",
+      "news": [
+        {
+          "url": "https://graziamagazine.com/us/articles/in-1969-christopher-walken-married-the-dancer-he-met-on-a-west-side-story-tour-57-years-later-theyre-still-together-25497/",
+          "title": "In 1969, Christopher Walken Married the Dancer He Met on a 'West Side Story' Tour. 57 Years Later, They're Still Together",
+          "publisher": "Grazia",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTihlGdW-qc1o8JGMYyYPnGRXttP61mDDoh5xesk_uiU8JOwdmB470urQCWiqI"
+        }
+      ]
+    },
+    {
+      "query": "gadi eisenkot",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-01T15:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+        "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
+        "https://www.timesofisrael.com/liveblog-december-1-2026/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwAoiUmZgiQYlZ9PIve5KSwy0wYDQVPMe3fyN310huBkI0Ed-vEGEP00gB5w",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwAoiUmZgiQYlZ9PIve5KSwy0wYDQVPMe3fyN310huBkI0Ed-vEGEP00gB5w"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
+          "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI16FOBN-oojNVgVn_dqQS2GYDj0wamVMSuUcGJCjmEE98cL5Tn1gWN75gtCo"
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
+          "title": "Eisenkot says he’s reached coalition agreement with Bennett’s B’Yachad, in significant step toward formation of a government",
+          "publisher": "The Times of Israel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-H0DnakgBjOEGq0aLHAJU1d3jLtR0zcMK1oN6RFR1nSxkywD9JM09qh4uTwg"
+        }
+      ]
+    },
+    {
+      "query": "west georgia basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T15:30:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/betting/news/southern-indiana-west-georgia-prediction-odds-time-2026-college-basketball-picks-tuesday-december-1/",
+        "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/southern-indiana-screaming-eagles-vs-west-georgia-wolves-prediction-12-1-2026-college-basketball-picks-best-bets-odds.html",
+        "https://www.accuscore.com/game/cmx3qmm15meyss001d1bhaa9d"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh1UoJ_wwqW689tWPWr3YYrRIn3lgbf7FmvZKZeL3D27gdbyLuDfhq_afZHBs",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/betting/news/southern-indiana-west-georgia-prediction-odds-time-2026-college-basketball-picks-tuesday-december-1/",
+          "title": "Southern Indiana vs. West Georgia prediction, odds, time: 2026 CBB picks for Tuesday, Dec. 1 by proven model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh1UoJ_wwqW689tWPWr3YYrRIn3lgbf7FmvZKZeL3D27gdbyLuDfhq_afZHBs"
+        },
+        {
+          "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/southern-indiana-screaming-eagles-vs-west-georgia-wolves-prediction-12-1-2026-college-basketball-picks-best-bets-odds.html",
+          "title": "Southern Indiana Screaming Eagles vs West Georgia Wolves Prediction, 12/1/2026 College Basketball Picks, Best Bets & Odds",
+          "publisher": "Doc's Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc0ker9P1bYHHnB9uOW9QZCXw6eb3iywY79T3ftLXnhHr4JW4FIh8C5jFIhXA"
+        },
+        {
+          "url": "https://www.accuscore.com/game/cmx3qmm15meyss001d1bhaa9d",
+          "title": "Southern Indiana vs West Georgia Prediction (Dec 1): West Georgia 60% — Odds & Live Score",
+          "publisher": "AccuScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrcraW3_zeOvUAzOQxOjgbRsCGF9kc3R1eyYAifwMd6sCCq4RnvkRowvHRT9E"
+        }
+      ]
+    },
+    {
+      "query": "railbird 2027",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T15:20:00Z",
+      "related_news_urls": [
+        "https://www.courier-journal.com/story/entertainment/music/2026/12/01/railbird-music-festival-2027-announces-lineup-dave-matthews-band-billy-strings-kacey-musgraves/93031617007/",
+        "https://www.wlky.com/article/railbird-festival-2027-lineup-dave-matthews-billy-strings-kacey-musgraves/74576985",
+        "https://www.hitsdailydouble.com/news/live/railbird-festival-lineup-2026-12-01"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTByQolR2wRw6R2rP3OS8xb0u0Z9fn6Sr8vGLPhnqJ7OdZT-fMLSmSZJkFgbt4",
+      "image_credit": "The Courier-Journal",
+      "news": [
+        {
+          "url": "https://www.courier-journal.com/story/entertainment/music/2026/12/01/railbird-music-festival-2027-announces-lineup-dave-matthews-band-billy-strings-kacey-musgraves/93031617007/",
+          "title": "Dave Matthews Band, Billy Strings to headline 2027 Railbird Music Festival lineup",
+          "publisher": "The Courier-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTByQolR2wRw6R2rP3OS8xb0u0Z9fn6Sr8vGLPhnqJ7OdZT-fMLSmSZJkFgbt4"
+        },
+        {
+          "url": "https://www.wlky.com/article/railbird-festival-2027-lineup-dave-matthews-billy-strings-kacey-musgraves/74576985",
+          "title": "Railbird Festival announces 2027 lineup: Dave Matthews, Billy Strings, Kacey Musgraves and more",
+          "publisher": "WLKY",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHQy0yJ4BrSipvdP8xVt_wtD4FrpcT6BTU-euS6eO8vnmEy6E8XUrsX01jxsA"
+        },
+        {
+          "url": "https://www.hitsdailydouble.com/news/live/railbird-festival-lineup-2026-12-01",
+          "title": "Railbird Ropes In Dave Matthews Band, Billy Strings",
+          "publisher": "Hits Daily Double",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkiSNN0glN8b2vOyq_O5yqH9ym6RO7hMpuPij5KxNjeNjSROdpLikLeruS3-E"
+        }
+      ]
+    },
     {
       "query": "mason miller",
       "approx_searches": "2000+",
       "published_at": "2026-12-01T15:10:00Z",
       "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
-        "https://www.aol.com/articles/mason-miller-padres-reportedly-agree-151407000.html",
-        "https://heavy.com/sports/mlb/san-diego-padres/breaking-extend-star-closer-mason-miller/"
+        "https://www.espn.com/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension",
+        "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+        "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqze7xthYffiP9VObDm1_cJY2l5Rpc8g-EVBOywicRfwjfzDaWgr8kKPFnxWs",
-      "image_credit": "MLB Trade Rumors",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCtmAgUMBCaOTImE2Ffscj6dQ9ZlC4YvIzjL5VTyIE7ccPANRNWN-DknGP0e4",
+      "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension",
+          "title": "Sources: Mason Miller, Padres reach 6-year, $83M contract extension",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCtmAgUMBCaOTImE2Ffscj6dQ9ZlC4YvIzjL5VTyIE7ccPANRNWN-DknGP0e4"
+        },
+        {
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "title": "Star closer Miller, Padres agree to long-term extension (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0G9hPgqCgi62-zwujmPA9FsR_2uXTDBjRBNIDcYpetKsmA-Fcg5oFW8AvTxo"
+        },
         {
           "url": "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
           "title": "Padres, Mason Miller Agree To Extension",
           "publisher": "MLB Trade Rumors",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqze7xthYffiP9VObDm1_cJY2l5Rpc8g-EVBOywicRfwjfzDaWgr8kKPFnxWs"
-        },
-        {
-          "url": "https://www.aol.com/articles/mason-miller-padres-reportedly-agree-151407000.html",
-          "title": "Mason Miller, Padres reportedly agree to 6-year, $83 million contract extension",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIUbJCX9LYmDRLOuVHJGUmhMTst9QfD5Vqo0iq2oXRo9f3bSK8gdzQx67Qzb4"
-        },
-        {
-          "url": "https://heavy.com/sports/mlb/san-diego-padres/breaking-extend-star-closer-mason-miller/",
-          "title": "BREAKING: San Diego Padres Extend Star Closer Mason Miller",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHygpyBJ5XaqDl16NYrZRarl9aBFGjqxrJnOqyZ5Ei13lkhuR8bafcLk7pwWE"
         }
       ]
     },
@@ -48,7 +277,7 @@
       "related_news_urls": [
         "https://variety.com/2026/film/news/the-take-trailer-robert-pattinson-daisy-edgar-jones-netflix-1236961682/",
         "https://www.yahoo.com/entertainment/movies/trailers/articles/ve-light-denzel-washington-movies-142959147.html",
-        "https://deadline.com/2026/12/the-take-trailer-robert-pattinson-netflix-1237236898/"
+        "https://www.rte.ie/entertainment/2026/1201/1601334-new-007-pattinson-stars-in-netflix-thriller-the-take/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQl9aFZ5D0_uPmkZHudto_UlSqVA_j4N1WF_dchz2rk3930DJ-ZADjd1oJvfPY",
       "image_credit": "Variety",
@@ -68,291 +297,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIv9vEGc5lJCkRINxNp27QDz2eTfln9g_5WmABsx-_onjPnNYJh4jbq5TZJdE"
         },
         {
-          "url": "https://deadline.com/2026/12/the-take-trailer-robert-pattinson-netflix-1237236898/",
-          "title": "‘The Take’ Trailer: Next James Bond Robert Pattinson Plays Ex-Army Officer Recruited For A Bank Heist In Netflix Thriller",
-          "publisher": "Deadline",
+          "url": "https://www.rte.ie/entertainment/2026/1201/1601334-new-007-pattinson-stars-in-netflix-thriller-the-take/",
+          "title": "New 007 Pattinson stars in Netflix thriller The Take",
+          "publisher": "RTE.ie",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ_RmeCDFfD70saBZUV8_w4Og8g2Unul1tE4CiW5x1BBWnqddcsgW8zwgCISI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhGnpgaWSKfvDuF8omfFK58cKyhecg6HMglFZ9_g2LAlPQXEayEyqwzMloJro"
         }
       ]
     },
     {
-      "query": "randal grichuk",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T14:40:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/news/randal-grichuk-deal-with-marlins",
-        "https://www.cbssports.com/fantasy/baseball/news/marlins-randal-grichuk-latches-on-with-miami/",
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/gomez-padres-in-serious-talks-to-acquire-devers"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKoQNCkzSd8sQZsKF3V_HTM6nu7p5KyXxkuhO5ZiyUJv1DyX0ubKeIdop6oZo",
-      "image_credit": "MLB.com",
-      "news": [
-        {
-          "url": "https://www.mlb.com/news/randal-grichuk-deal-with-marlins",
-          "title": "Grichuk agrees to 1-year deal with Marlins (source)",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKoQNCkzSd8sQZsKF3V_HTM6nu7p5KyXxkuhO5ZiyUJv1DyX0ubKeIdop6oZo"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/baseball/news/marlins-randal-grichuk-latches-on-with-miami/",
-          "title": "Marlins' Randal Grichuk: Latches on with Miami",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0iNUZe3vMUHksUzV48_yojb9Rv3zaGY5kvvV1Q2bCQJ11VazacsLKdePbiPc"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/gomez-padres-in-serious-talks-to-acquire-devers",
-          "title": "Gómez: Padres \"in serious talks\" to acquire Devers",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIQLjXxoH2RbZcZdJ43bLmfUxCi8CPxVttn6szRj0LciL8fCZK8N34mM6Qw0Y"
-        }
-      ]
-    },
-    {
-      "query": "act",
+      "query": "white castle the colony",
       "approx_searches": "200+",
-      "published_at": "2026-12-01T14:40:00Z",
+      "published_at": "2026-12-01T15:00:00Z",
       "related_news_urls": [
-        "https://www.espn.com/boxing/story/_/id/50648633/muhammad-ali-american-boxing-revival-act-passed-house",
-        "https://sports.yahoo.com/boxing/article/controversial-muhammad-ali-boxing-revival-act-clears-congress-awaits-signature-from-president-trump-230307280.html",
-        "https://www.foxnews.com/politics/americas-oldest-sports-faces-major-shake-up-landmark-bill-heads-trumps-desk"
+        "https://www.fox4news.com/news/white-castle-makes-texas-debut-colony-early-morning-crowds",
+        "https://www.star-telegram.com/news/local/article318322762.html",
+        "https://www.localprofile.com/food-drink/first-look-white-castle-slides-into-the-colony-13074422"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDjz0lhqyiq1haj0k_mffiVfpK15cYb-g4Jxw5pxbHL7qrnTBjj5LvlWMpl3c",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjmgooRaDGsVM_h8cE6ZtS-tvnmXpvRXg4N_DI-Wxdjwn33zOhFW3yVG3mLCM",
+      "image_credit": "FOX 4 News Dallas-Fort Worth",
       "news": [
         {
-          "url": "https://www.espn.com/boxing/story/_/id/50648633/muhammad-ali-american-boxing-revival-act-passed-house",
-          "title": "Muhammad Ali American Boxing Revival Act passed by House, off to President Trump",
-          "publisher": "ESPN",
+          "url": "https://www.fox4news.com/news/white-castle-makes-texas-debut-colony-early-morning-crowds",
+          "title": "White Castle makes Texas debut in The Colony with early-morning crowds",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDjz0lhqyiq1haj0k_mffiVfpK15cYb-g4Jxw5pxbHL7qrnTBjj5LvlWMpl3c"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjmgooRaDGsVM_h8cE6ZtS-tvnmXpvRXg4N_DI-Wxdjwn33zOhFW3yVG3mLCM"
         },
         {
-          "url": "https://sports.yahoo.com/boxing/article/controversial-muhammad-ali-boxing-revival-act-clears-congress-awaits-signature-from-president-trump-230307280.html",
-          "title": "Controversial Muhammad Ali Boxing Revival Act clears Congress, awaits signature from President Trump",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.star-telegram.com/news/local/article318322762.html",
+          "title": "White Castle opens first restaurant in Texas (Video)",
+          "publisher": "Fort Worth Star-Telegram",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRPlfkPuT6vXNpYYG18mo3owbjEc-wCJJFbIEhuRJB1Z1-p0Ust_m7LtuyDkU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0OGr7zFIyR2WTFsoqk9DcuZKhH8nMtlqepBmFaE8pg-JityudOVE2uA6OQbU"
         },
         {
-          "url": "https://www.foxnews.com/politics/americas-oldest-sports-faces-major-shake-up-landmark-bill-heads-trumps-desk",
-          "title": "One of America's oldest sports faces major shake-up as landmark bill heads to Trump's desk",
-          "publisher": "Fox News",
+          "url": "https://www.localprofile.com/food-drink/first-look-white-castle-slides-into-the-colony-13074422",
+          "title": "First Look: White Castle Slides Into The Colony",
+          "publisher": "Local Profile",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD0xu2185v62BCtZuR6cNCETcIkFxKqjFv9JYYSyg6DPKb8jDb2-iODfRXV3g"
-        }
-      ]
-    },
-    {
-      "query": "gemma chan",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T14:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/gemma-chan-gives-ladylike-dressing-110943663.html",
-        "https://www.redcarpet-fashionawards.com/2026/12/01/claire-foy-embraces-a-darker-aesthetic-at-the-gotham-film-awards/",
-        "https://www.aol.com/articles/cara-delevingne-goes-boldly-braless-065937000.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfmaFL4mwprChlQUjDu4obmR2VrgcqtKG1zLzhDreW8JSwP_MPeaE1WVjZQO0",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/gemma-chan-gives-ladylike-dressing-110943663.html",
-          "title": "Gemma Chan Gives Ladylike Dressing an Edge at the Gotham Film Awards",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfmaFL4mwprChlQUjDu4obmR2VrgcqtKG1zLzhDreW8JSwP_MPeaE1WVjZQO0"
-        },
-        {
-          "url": "https://www.redcarpet-fashionawards.com/2026/12/01/claire-foy-embraces-a-darker-aesthetic-at-the-gotham-film-awards/",
-          "title": "Claire Foy's Dark Glamour in Miu Miu at the Gotham Film Awards",
-          "publisher": "Red Carpet Fashion Awards",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSXK3COaNEVbTIYxkQyiNo8TXjDTykt33fzCRWWnJwXLuDmWPtVyuet9ydRmg"
-        },
-        {
-          "url": "https://www.aol.com/articles/cara-delevingne-goes-boldly-braless-065937000.html",
-          "title": "Cara Delevingne Goes Boldly Braless Under Sharp Tom Ford Suit at Gothams",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0XvtjkTqUQHQ_SnWScdLqKGCct6CVoJTUKUKAYwFZehAtlHtS9Dzhy_SljS0"
-        }
-      ]
-    },
-    {
-      "query": "kirby and the world beyond",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T14:10:00Z",
-      "related_news_urls": [
-        "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer",
-        "https://nintendoeverything.com/nintendo-switch-2-kirby-edition-joy-con-2-announced/",
-        "https://nintendosoup.com/rumor-taiwanese-distributor-lists-kirby-and-the-world-beyond-as-a-game-key-card/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0luPdoJjXvPBQeLDtgj_8eb5kLmW8CSI3kCcXvVxkFCt6wDq7WDASlLC3ojg",
-      "image_credit": "Nintendo Life",
-      "news": [
-        {
-          "url": "https://www.nintendolife.com/news/2026/12/kirby-and-the-world-beyond-release-date-revealed-in-stunning-new-trailer",
-          "title": "Kirby And The World Beyond Release Date Revealed In Stunning New Trailer",
-          "publisher": "Nintendo Life",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0luPdoJjXvPBQeLDtgj_8eb5kLmW8CSI3kCcXvVxkFCt6wDq7WDASlLC3ojg"
-        },
-        {
-          "url": "https://nintendoeverything.com/nintendo-switch-2-kirby-edition-joy-con-2-announced/",
-          "title": "Nintendo Switch 2 Kirby Edition Joy-Con 2 announced",
-          "publisher": "Nintendo Everything",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMmGuUFqUgPFIk8AY5CIASBI3JYM0O3J8xtXVnvHnq4UvAWjd0mntIf4jXcjY"
-        },
-        {
-          "url": "https://nintendosoup.com/rumor-taiwanese-distributor-lists-kirby-and-the-world-beyond-as-a-game-key-card/",
-          "title": "Rumor: Taiwanese Distributor Lists Kirby And The World Beyond As A Game-Key Card",
-          "publisher": "NintendoSoup",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUXvL1tQD0AlbnJuwdqH5lJLHKtWceq-0PQyTEasbSkV97o9Xt2y2nO-_iXRs"
-        }
-      ]
-    },
-    {
-      "query": "aaron civale",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T14:00:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/news/aaron-civale-red-sox-contract",
-        "https://sports.yahoo.com/mlb/articles/cubs-lose-veteran-pitcher-red-142738443.html",
-        "https://www.nytimes.com/athletic/7827768/2026/12/01/red-sox-sign-aaron-civale-mlb-free-agency-contract/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM8ROm-iAYqFe5IaI5DGhwwgES8eIliIha8U9y1AyBg-TrQbJvDrLcLREqjgA",
-      "image_credit": "MLB.com",
-      "news": [
-        {
-          "url": "https://www.mlb.com/news/aaron-civale-red-sox-contract",
-          "title": "Red Sox add veteran righty Civale on 1-year deal (source)",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM8ROm-iAYqFe5IaI5DGhwwgES8eIliIha8U9y1AyBg-TrQbJvDrLcLREqjgA"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/cubs-lose-veteran-pitcher-red-142738443.html",
-          "title": "Cubs lose veteran pitcher to Red Sox in free agency hours before MLB lockout",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9tjSll8j_PSxc8pxffCq9OwbCczIuR3DjC_lCkhnUTuFY_oQuGWgn46L5U_4"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7827768/2026/12/01/red-sox-sign-aaron-civale-mlb-free-agency-contract/",
-          "title": "Red Sox adding Aaron Civale to bolster pitching depth: Source",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBNc_lR4LmFfs1rbBIQR0NdxxnyELj6qboMhw8HNCZd_LIuwMWkgotwqi8xEk"
-        }
-      ]
-    },
-    {
-      "query": "crime",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T14:00:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-        "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
-        "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhrPOcIHiWny3TNcscBvn6T4IgWvV0l148GufKXfBZakQhRuiSfsnRjD6WySE",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
-          "title": "Iran War Updates: U.N. accuses Israel of war crimes in Lebanon as Houthis kill dozens of Yemeni soldiers",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhrPOcIHiWny3TNcscBvn6T4IgWvV0l148GufKXfBZakQhRuiSfsnRjD6WySE"
-        },
-        {
-          "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
-          "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMZ0hu0Ngg3ZaCbF74WCYIJRApfQy7PKMX_L5RflYB48JZZMhw44PkHjBlMQ4"
-        },
-        {
-          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
-          "title": "UN group accuses Israel of crimes against humanity in Lebanon",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz6hbKtvDYSUIMJcMTVYFLEmqSUFDiqSyeekHBmJMFUXVMTZ7Hw0VR30zrFdg"
-        }
-      ]
-    },
-    {
-      "query": "aaron rodgers coaching conversation fallout",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T13:50:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/aaron-rodgers-chosen-emissary-failed-diplomat-jack-campbell-update-not-nfl-journalisms-finest-hour",
-        "https://www.espn.com/video/clip/_/id/50653489",
-        "https://andscape.com/features/aaron-rodgers-mike-mccarthy-steelers-mike-tomlin-controversy/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5bskavvndfBZ5INYGKHnqsyE40d6JW-whV_xMZWovYs77vEZ9Ab2EDV_MheY",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/aaron-rodgers-chosen-emissary-failed-diplomat-jack-campbell-update-not-nfl-journalisms-finest-hour",
-          "title": "Aaron Rodgers chosen as emissary failed as diplomat; Jack Campbell update; not NFL journalism's finest hour",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5bskavvndfBZ5INYGKHnqsyE40d6JW-whV_xMZWovYs77vEZ9Ab2EDV_MheY"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50653489",
-          "title": "Does Aaron Rodgers deserve credit for calling out Mike McCarthy?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9BEhkpPBIzPPHHheyyOkyT8L4nmZPBp6R9Y3lRxtYNzPTRjbIcwNk86dN0jg"
-        },
-        {
-          "url": "https://andscape.com/features/aaron-rodgers-mike-mccarthy-steelers-mike-tomlin-controversy/",
-          "title": "Aaron Rodgers, Mike McCarthy and how Steve Harvey tried to warn the Steelers",
-          "publisher": "Andscape",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfdtTI05PkJ43nFREng4BM7BHDBQKX4ls3ICAB1EpRlfDsfFv1dy9ARRdymD4"
-        }
-      ]
-    },
-    {
-      "query": "senate majority leader vote",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T13:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
-        "https://time.com/article/2026/12/01/schumer-van-hollen-vote-for-senate-gavel/",
-        "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-senate-democrats-leadership-elections"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpHdXVLi3yojPupBLHX7f9rLzZICiT4eXaB65pDf7e594FJvMDTkOUV7cx3U",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
-          "title": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpHdXVLi3yojPupBLHX7f9rLzZICiT4eXaB65pDf7e594FJvMDTkOUV7cx3U"
-        },
-        {
-          "url": "https://time.com/article/2026/12/01/schumer-van-hollen-vote-for-senate-gavel/",
-          "title": "Senate Democrats Meet to Pick Between Schumer and Van Hollen",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_uQe53H_Kuxb9k1oHFg9OwfhwLKnzSkDmIxXnnPL8OXqgvm4tcocqp40yOqI"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-senate-democrats-leadership-elections",
-          "title": "Schumer set to win reelection even as Democratic senators face calls from constituents to remove him",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFLSnoBnotCAtnt5shBbyQeQzv7EpdluYxpbc9HiXOrKe03n_Fo5VBj4hGXW4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvhzyn7fgzb511r2YGtkuuf4jt-Nt627Ez9IQijZs9Ck30WUBQMYHfwR94f4g"
         }
       ]
     }
