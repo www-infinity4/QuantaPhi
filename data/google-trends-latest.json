@@ -3,51 +3,261 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T16:01:59.995322Z",
+  "checked_at": "2026-12-01T16:35:41.199264Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "kyle kennedy",
+      "query": "ukraine vs england",
       "approx_searches": "500+",
-      "published_at": "2026-12-01T15:40:00Z",
+      "published_at": "2026-12-01T16:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/news/us/articles/kyle-kennedy-cause-death-revealed-151705604.html",
-        "https://people.com/kyle-kennedy-cause-of-death-revealed-12184275",
-        "https://nypost.com/2026/12/01/us-news/kyle-kennedys-cause-of-death-revealed/"
+        "https://www.bbc.com/sport/football/articles/cq772z67r5kxo",
+        "https://www.skysports.com/football/news/13618501/lionesses-reporter-notebook-three-key-questions-ahead-of-pivotal-world-cup-playoff-with-ukraine",
+        "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrvfo7huKp2TGcIZR93REIx04TyBLIgRrahIVMTTpcGk_iHK6aCE7hjawUpdc",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLigtxSWE4E0nxPy0dfnGfZwRoMYWkUKl69Ganah9SaiPPX7ZJ8ftfMRCLa2M",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.yahoo.com/news/us/articles/kyle-kennedy-cause-death-revealed-151705604.html",
-          "title": "Kyle Kennedy’s cause of death revealed",
-          "publisher": "Yahoo",
+          "url": "https://www.bbc.com/sport/football/articles/cq772z67r5kxo",
+          "title": "'I have team-mates whose families are on the front line'",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrvfo7huKp2TGcIZR93REIx04TyBLIgRrahIVMTTpcGk_iHK6aCE7hjawUpdc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLigtxSWE4E0nxPy0dfnGfZwRoMYWkUKl69Ganah9SaiPPX7ZJ8ftfMRCLa2M"
         },
         {
-          "url": "https://people.com/kyle-kennedy-cause-of-death-revealed-12184275",
-          "title": "Kyle Kennedy’s Cause of Death Revealed: Reports",
-          "publisher": "People.com",
+          "url": "https://www.skysports.com/football/news/13618501/lionesses-reporter-notebook-three-key-questions-ahead-of-pivotal-world-cup-playoff-with-ukraine",
+          "title": "Lionesses reporter notebook: Three key questions ahead of pivotal World Cup playoff with Ukraine",
+          "publisher": "Sky Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh8QKHphCHAqCMYeMAhqYjzp56ggESzx4QsORwutglCqn0iR72U53WV9oGF6I"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRdgSrFFK-CC6GHQ-stl-XgZvqFIaXOOyFj2CvW0ssEOOUxFqEzdi2qyVQ2KM"
         },
         {
-          "url": "https://nypost.com/2026/12/01/us-news/kyle-kennedys-cause-of-death-revealed/",
-          "title": "Kyle Kennedy bizarre cause of death revealed — and coroner’s report raises even more questions",
-          "publisher": "New York Post",
+          "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
+          "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNZHSo0FhSbXXLHSEP-TkhsuV5exDUY_6-PmleWNc0rIMoa8PQ1xD1TgVmp9U"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvo7j_B8XyD8x7P9d5y8AaluAr6R6eG73D1dxf2fQxKQ_JYy8uEm5gLD_fnvU"
+        }
+      ]
+    },
+    {
+      "query": "azerbaijan",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T16:10:00Z",
+      "related_news_urls": [
+        "https://www.rferl.org/a/trump-deepens-us-ties-with-azerbaijan-raising-regional-stakes/33908948.html",
+        "https://www.reuters.com/world/trump-azerbaijan-leader-meet-white-house-deepen-ties-2026-12-01/",
+        "https://www.seattletimes.com/nation-world/nation/trump-is-ending-decades-old-restrictions-on-azerbaijan-over-its-long-conflict-with-armenia/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTspsJsneye8hb9MHVIVrk7W1_1Hcd1zDSzPckpS9BFVwHf72W789bkJK47RD4",
+      "image_credit": "Radio Free Europe/Radio Liberty",
+      "news": [
+        {
+          "url": "https://www.rferl.org/a/trump-deepens-us-ties-with-azerbaijan-raising-regional-stakes/33908948.html",
+          "title": "Trump Deepens US Ties With Azerbaijan, Raising Regional Stakes",
+          "publisher": "Radio Free Europe/Radio Liberty",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTspsJsneye8hb9MHVIVrk7W1_1Hcd1zDSzPckpS9BFVwHf72W789bkJK47RD4"
+        },
+        {
+          "url": "https://www.reuters.com/world/trump-azerbaijan-leader-meet-white-house-deepen-ties-2026-12-01/",
+          "title": "Trump and Azerbaijan leader meet at White House to deepen ties",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQSlm7S-TCTySodiUpRWW5zr66Yx5YtbOBVh34bvR76ovV2_ETuMnXgtfwVSw"
+        },
+        {
+          "url": "https://www.seattletimes.com/nation-world/nation/trump-is-ending-decades-old-restrictions-on-azerbaijan-over-its-long-conflict-with-armenia/",
+          "title": "Trump is ending decades-old restrictions on Azerbaijan over its long conflict with Armenia",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw8U2WeqvMA0dklSbBbSlB-bDpdZQPQewbHXfxYnhVJBTlzwLpn6jhLbDHxZs"
+        }
+      ]
+    },
+    {
+      "query": "wow forever world server is down",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T16:10:00Z",
+      "related_news_urls": [
+        "https://news.jkn.co.kr/editions/english/post/1132071",
+        "https://www.neowin.net/news/players-complain-world-of-warcraft-servers-still-down-even-after-maintenance/",
+        "https://twistedvoxel.com/world-of-warcraft-login-issues/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8HjRYqK7RnZQHmjz9pdtkA8lVdIWHshJAdrrXN7LPwJimXA4QkVFEcfo_qn0",
+      "image_credit": "재경일보",
+      "news": [
+        {
+          "url": "https://news.jkn.co.kr/editions/english/post/1132071",
+          "title": "Is World of Warcraft Down? Users Report Problems, According to Downdetector : 서비스 장애 : JKN",
+          "publisher": "재경일보",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8HjRYqK7RnZQHmjz9pdtkA8lVdIWHshJAdrrXN7LPwJimXA4QkVFEcfo_qn0"
+        },
+        {
+          "url": "https://www.neowin.net/news/players-complain-world-of-warcraft-servers-still-down-even-after-maintenance/",
+          "title": "Players complain World of Warcraft servers still down even after maintenance",
+          "publisher": "Neowin",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS64PKFv3X9DG0tg9Nes2k70-fjkbJ3RMEbHxBPw3WwGVl0jo1wKnMG4q5zqAU"
+        },
+        {
+          "url": "https://twistedvoxel.com/world-of-warcraft-login-issues/",
+          "title": "World of Warcraft Login Issues Cause Disconnects and Lag as Blizzard Investigates",
+          "publisher": "TwistedVoxel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwgDg26X_lw00mfn5vCooreMQIaNQuNGB81qFbSJ15hM3XhMAKnia9gRlwtB4"
+        }
+      ]
+    },
+    {
+      "query": "fútbol club barcelona",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T16:00:00Z",
+      "related_news_urls": [
+        "https://monesport.cat/es/fc-barcelona/fichajes/al-barca-los-goles-cuestan-diez-millones-menos-que-al-madrid-502047/",
+        "https://www.eldesmarque.com/futbol/liga-1a-division/20261201/mourinho-palo-inesperado-barcelona-sala-prensa_18_020865437.html",
+        "https://m.dongqiudi.com/es/news/289773"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlDzi7GBW8B7eF1YPHrHHKM7VtDyRaMlB5hN8gfH7sIeTzfL5k7OlMKSzc3Ng",
+      "image_credit": "Món Esport",
+      "news": [
+        {
+          "url": "https://monesport.cat/es/fc-barcelona/fichajes/al-barca-los-goles-cuestan-diez-millones-menos-que-al-madrid-502047/",
+          "title": "Al Barça los goles cuestan diez millones menos que al Madrid",
+          "publisher": "Món Esport",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlDzi7GBW8B7eF1YPHrHHKM7VtDyRaMlB5hN8gfH7sIeTzfL5k7OlMKSzc3Ng"
+        },
+        {
+          "url": "https://www.eldesmarque.com/futbol/liga-1a-division/20261201/mourinho-palo-inesperado-barcelona-sala-prensa_18_020865437.html",
+          "title": "José Mourinho da un palo inesperado al Barcelona en sala de prensa: \"Menos mal\"",
+          "publisher": "El Desmarque",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq4Ayn1ivyShlsvq70UQeHNBI1cK-nTvo06Yvac55litdd1BgSF0r7uRw-_pU"
+        },
+        {
+          "url": "https://m.dongqiudi.com/es/news/289773",
+          "title": "Barcelona, líder de LaLiga, recibe al Atlético de Madrid el miércoles 2 de diciembre",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7fTWbUwS6Af-54lHWbxyAXB8FTHH966JbOrk6nKJJYK70g-rTZdXTrZHmq6w"
+        }
+      ]
+    },
+    {
+      "query": "nintendo zelda ocarina of time",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T16:00:00Z",
+      "related_news_urls": [
+        "https://gonintendo.com/contents/67704-zelda-ocarina-of-time-updated-to-ver-1-1-3",
+        "https://nintendoeverything.com/zelda-ocarina-of-time-1-1-3-update-out-now-patch-notes/",
+        "https://www.limapagi.id/en/nintendo-ocarina-time-remake-update"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3s4pg4pyG57j0o9pQS55Qkh2uqDmUMuf3q_MA7c4AvELrrBKNR1Nt54epji4",
+      "image_credit": "GoNintendo",
+      "news": [
+        {
+          "url": "https://gonintendo.com/contents/67704-zelda-ocarina-of-time-updated-to-ver-1-1-3",
+          "title": "Zelda: Ocarina of Time updated to Ver. 1.1.3",
+          "publisher": "GoNintendo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3s4pg4pyG57j0o9pQS55Qkh2uqDmUMuf3q_MA7c4AvELrrBKNR1Nt54epji4"
+        },
+        {
+          "url": "https://nintendoeverything.com/zelda-ocarina-of-time-1-1-3-update-out-now-patch-notes/",
+          "title": "Zelda: Ocarina of Time 1.1.3 update out now, patch notes",
+          "publisher": "Nintendo Everything",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZZDxx09xO1zH0qF4ZSGZ0lLMVOg4aJfsvb93KfcaFI1UL44E9Egn4B-xj8MI"
+        },
+        {
+          "url": "https://www.limapagi.id/en/nintendo-ocarina-time-remake-update",
+          "title": "Nintendo Fixes Ocarina of Time Remake Event Bug",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRop8tf-m_pRDsvXFYXOKjxH6WU8NtEmUIDHmBzSsj1s7RvqWQJ-v1XU69Y3A"
+        }
+      ]
+    },
+    {
+      "query": "chuck schumer",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-01T15:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+        "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir",
+        "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-senate-democrats-leadership-elections"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpHdXVLi3yojPupBLHX7f9rLzZICiT4eXaB65pDf7e594FJvMDTkOUV7cx3U",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+          "title": "Schumer Faces Van Hollen in Fight for Senate Majority Leader",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDpHdXVLi3yojPupBLHX7f9rLzZICiT4eXaB65pDf7e594FJvMDTkOUV7cx3U"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6058092/senate-democrats-leadership-schumer-van-hollen-faiz-shakir",
+          "title": "Does Schumer 'see the writing on the wall'? Sanders adviser questions his agenda",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF1U8fpfizFnq2EoKczoJ8U6TPAv2vpkE7GmpMpmKr-Ltn0Bn1HptBJblqaK0"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/01/politics/schumer-van-hollen-senate-democrats-leadership-elections",
+          "title": "Chuck Schumer wins reelection to lead Senate Democrats despite calls for change",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFLSnoBnotCAtnt5shBbyQeQzv7EpdluYxpbc9HiXOrKe03n_Fo5VBj4hGXW4"
+        }
+      ]
+    },
+    {
+      "query": "inheritance",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T15:50:00Z",
+      "related_news_urls": [
+        "https://oanow.com/news/nation-world/business/article_1b62521e-494f-5dee-807f-425f03268a38.html",
+        "https://www.sewardindependent.com/premium/stacker/stories/the-case-for-an-early-inheritance-why-some-parents-are-transferring-wealth-sooner,218386",
+        "https://hickoryrecord.com/news/nation-world/business/economy/article_6d6e978f-04f8-5507-a53e-ea498ee83245.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS80-SipNWe58ptznCWfs_Z-ZhTVPfvM4PfX57sPh3cv2SPsjJ4DWOpg2atcVE",
+      "image_credit": "Opelika-Auburn News",
+      "news": [
+        {
+          "url": "https://oanow.com/news/nation-world/business/article_1b62521e-494f-5dee-807f-425f03268a38.html",
+          "title": "Everyone wants a piece of agentic shopping",
+          "publisher": "Opelika-Auburn News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS80-SipNWe58ptznCWfs_Z-ZhTVPfvM4PfX57sPh3cv2SPsjJ4DWOpg2atcVE"
+        },
+        {
+          "url": "https://www.sewardindependent.com/premium/stacker/stories/the-case-for-an-early-inheritance-why-some-parents-are-transferring-wealth-sooner,218386",
+          "title": "The case for an early inheritance: Why some parents are transferring wealth sooner",
+          "publisher": "Seward Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj5rRBhJQvI7aOIRRa67JUtWPYro7Nk5Qw4V-4xC9CeayaRkMQAcC8EuKBnBE"
+        },
+        {
+          "url": "https://hickoryrecord.com/news/nation-world/business/economy/article_6d6e978f-04f8-5507-a53e-ea498ee83245.html",
+          "title": "'Generationally strong El Niño' set to cause trillions in damage",
+          "publisher": "Hickory Daily Record",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwlJl41f7e-BhT3-H8DoYqmd-PadHj_dZmIQ5aSo_YerO-0csvuwrGACpz5MM"
         }
       ]
     },
     {
       "query": "antavious lane",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-01T15:40:00Z",
       "related_news_urls": [
         "https://www.wpbf.com/article/former-dwyer-college-antavious-stick-lane-dies-crash/74566638",
-        "https://cbs12.com/news/local/former-oxbridge-academy-william-t-dwyer-football-standout-antavious-stick-lane-dies-at-26-georgia-state-north-carolina-defensive-player-",
+        "https://cbs12.com/news/local/motorist-killed-after-speeding-jeep-slams-into-4-cars-at-red-light-in-palm-beach-gardens-florida-traffic-news-pga-boulevard-us-1",
         "https://www.wsbtv.com/news/local/atlanta/former-georgia-state-football-player-killed-crash-days-after-thanksgiving/I2V3CXQOONHCXJ2RDKABV3GLGQ/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzdqM6Jm41EJ_6Be0flzH203tDvqvocwksomRvydEJxvrNBH3Ee4ryGkNgSg4",
@@ -61,11 +271,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzdqM6Jm41EJ_6Be0flzH203tDvqvocwksomRvydEJxvrNBH3Ee4ryGkNgSg4"
         },
         {
-          "url": "https://cbs12.com/news/local/former-oxbridge-academy-william-t-dwyer-football-standout-antavious-stick-lane-dies-at-26-georgia-state-north-carolina-defensive-player-",
-          "title": "Former Oxbridge, Dwyer football standout Antavious Lane dies at 26",
+          "url": "https://cbs12.com/news/local/motorist-killed-after-speeding-jeep-slams-into-4-cars-at-red-light-in-palm-beach-gardens-florida-traffic-news-pga-boulevard-us-1",
+          "title": "Motorist killed after speeding Jeep slams into 4 cars at red light in Palm Beach Gardens",
           "publisher": "WPEC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQny_2FwRE0hs_3M821XQyQ0FGalYV2E75-IXIrC3dBvgxgBh7s0WuLvDJ0cOY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPx9v9e_MdFSw82j75qAnKnmNib1Phasu49nXKVIK7eGvf5lW0xCHM6e1_jME"
         },
         {
           "url": "https://www.wsbtv.com/news/local/atlanta/former-georgia-state-football-player-killed-crash-days-after-thanksgiving/I2V3CXQOONHCXJ2RDKABV3GLGQ/",
@@ -77,46 +287,48 @@
       ]
     },
     {
-      "query": "netanyahu",
+      "query": "kyle kennedy",
       "approx_searches": "2000+",
       "published_at": "2026-12-01T15:40:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
-        "https://www.cnn.com/2026/11/30/middleeast/netanyahu-eisenkot-backing-iran-attack-intl",
-        "https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7"
+        "https://www.usatoday.com/story/entertainment/celebrities/2026/12/01/kyle-kennedy-cause-of-death-rfk/92382885007/",
+        "https://www.hindustantimes.com/world-news/us-news/rfks-granddaughter-kyle-kennedy-died-of-complications-from-blunt-force-injuries-says-chief-medical-examiner-101796140404939.html",
+        "https://www.yahoo.com/news/us/articles/kyle-kennedy-cause-death-revealed-151705604.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDn93XGNpWhxKsr1Lg4Adbt7UMifS9P0Nk1qpTQvBhcxnjucsHMA8ptAlENvE",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeQVEWqqgJy6c-AKV_cMDahyWmq3Arpaycmhq5B0lUZDyBtwMafA4TAHHlsNs",
+      "image_credit": "USA Today",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
-          "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
-          "publisher": "The New York Times",
+          "url": "https://www.usatoday.com/story/entertainment/celebrities/2026/12/01/kyle-kennedy-cause-of-death-rfk/92382885007/",
+          "title": "Kyle Kennedy cause of death revealed",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDn93XGNpWhxKsr1Lg4Adbt7UMifS9P0Nk1qpTQvBhcxnjucsHMA8ptAlENvE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeQVEWqqgJy6c-AKV_cMDahyWmq3Arpaycmhq5B0lUZDyBtwMafA4TAHHlsNs"
         },
         {
-          "url": "https://www.cnn.com/2026/11/30/middleeast/netanyahu-eisenkot-backing-iran-attack-intl",
-          "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
-          "publisher": "CNN",
+          "url": "https://www.hindustantimes.com/world-news/us-news/rfks-granddaughter-kyle-kennedy-died-of-complications-from-blunt-force-injuries-says-chief-medical-examiner-101796140404939.html",
+          "title": "RFK's granddaughter Kyle Kennedy died of complications from blunt force injuries, says chief medical examiner | Hindustan Times",
+          "publisher": "Hindustan Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFYFnNlPbQnL2nqnx3tvVaw8BeJsVgxUDxWh5yjjBWCQv1aYw33Isu7bZACQc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5TSbv4Awid_K4tzWg_g4p4WFxSyyjGWNIpjrypn3Fob-wRDFx3-j_HtCWNZU"
         },
         {
-          "url": "https://apnews.com/article/israel-iran-us-netanyahu-trump-strike-war-28df857a8d51388d7fc00c06fbdd1bd7",
-          "title": "Netanyahu backed off from striking Iran after failing to get US support, officials say",
-          "publisher": "AP News",
+          "url": "https://www.yahoo.com/news/us/articles/kyle-kennedy-cause-death-revealed-151705604.html",
+          "title": "Kyle Kennedy’s cause of death revealed as results raise new questions",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzK8dhSdnJ7EwutvHMUtd0nmPucBL7e9Y4KixKtBmvlXvFGexrR6Rbi2RWqxo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrvfo7huKp2TGcIZR93REIx04TyBLIgRrahIVMTTpcGk_iHK6aCE7hjawUpdc"
         }
       ]
     },
     {
       "query": "christopher walken",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T15:40:00Z",
       "related_news_urls": [
-        "https://graziamagazine.com/us/articles/in-1969-christopher-walken-married-the-dancer-he-met-on-a-west-side-story-tour-57-years-later-theyre-still-together-25497/"
+        "https://graziamagazine.com/us/articles/in-1969-christopher-walken-married-the-dancer-he-met-on-a-west-side-story-tour-57-years-later-theyre-still-together-25497/",
+        "https://demokratis.co.id/en/walken-marriage-57-years",
+        "https://suaragarut.id/en/walken-georgianne-marriage"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTihlGdW-qc1o8JGMYyYPnGRXttP61mDDoh5xesk_uiU8JOwdmB470urQCWiqI",
       "image_credit": "Grazia",
@@ -127,216 +339,20 @@
           "publisher": "Grazia",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTihlGdW-qc1o8JGMYyYPnGRXttP61mDDoh5xesk_uiU8JOwdmB470urQCWiqI"
-        }
-      ]
-    },
-    {
-      "query": "gadi eisenkot",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-01T15:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-        "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
-        "https://www.timesofisrael.com/liveblog-december-1-2026/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwAoiUmZgiQYlZ9PIve5KSwy0wYDQVPMe3fyN310huBkI0Ed-vEGEP00gB5w",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwAoiUmZgiQYlZ9PIve5KSwy0wYDQVPMe3fyN310huBkI0Ed-vEGEP00gB5w"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now",
-          "title": "Eisenkot inks deal with Bennett: Can he form a government now?",
-          "publisher": "Al Jazeera",
+          "url": "https://demokratis.co.id/en/walken-marriage-57-years",
+          "title": "Christopher Walken Celebrates 57 Years of Marriage",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI16FOBN-oojNVgVn_dqQS2GYDj0wamVMSuUcGJCjmEE98cL5Tn1gWN75gtCo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUvR8f1pE6nqXqDb79s4ng82LiZCGxBHjlOClr9AJCLcifutwiwSXJVWBHHrg"
         },
         {
-          "url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
-          "title": "Eisenkot says he’s reached coalition agreement with Bennett’s B’Yachad, in significant step toward formation of a government",
-          "publisher": "The Times of Israel",
+          "url": "https://suaragarut.id/en/walken-georgianne-marriage",
+          "title": "Christopher Walken Remains Married to Georgianne After 57 Years",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-H0DnakgBjOEGq0aLHAJU1d3jLtR0zcMK1oN6RFR1nSxkywD9JM09qh4uTwg"
-        }
-      ]
-    },
-    {
-      "query": "west georgia basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T15:30:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/betting/news/southern-indiana-west-georgia-prediction-odds-time-2026-college-basketball-picks-tuesday-december-1/",
-        "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/southern-indiana-screaming-eagles-vs-west-georgia-wolves-prediction-12-1-2026-college-basketball-picks-best-bets-odds.html",
-        "https://www.accuscore.com/game/cmx3qmm15meyss001d1bhaa9d"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh1UoJ_wwqW689tWPWr3YYrRIn3lgbf7FmvZKZeL3D27gdbyLuDfhq_afZHBs",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/betting/news/southern-indiana-west-georgia-prediction-odds-time-2026-college-basketball-picks-tuesday-december-1/",
-          "title": "Southern Indiana vs. West Georgia prediction, odds, time: 2026 CBB picks for Tuesday, Dec. 1 by proven model",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh1UoJ_wwqW689tWPWr3YYrRIn3lgbf7FmvZKZeL3D27gdbyLuDfhq_afZHBs"
-        },
-        {
-          "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/southern-indiana-screaming-eagles-vs-west-georgia-wolves-prediction-12-1-2026-college-basketball-picks-best-bets-odds.html",
-          "title": "Southern Indiana Screaming Eagles vs West Georgia Wolves Prediction, 12/1/2026 College Basketball Picks, Best Bets & Odds",
-          "publisher": "Doc's Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc0ker9P1bYHHnB9uOW9QZCXw6eb3iywY79T3ftLXnhHr4JW4FIh8C5jFIhXA"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmx3qmm15meyss001d1bhaa9d",
-          "title": "Southern Indiana vs West Georgia Prediction (Dec 1): West Georgia 60% — Odds & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrcraW3_zeOvUAzOQxOjgbRsCGF9kc3R1eyYAifwMd6sCCq4RnvkRowvHRT9E"
-        }
-      ]
-    },
-    {
-      "query": "railbird 2027",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T15:20:00Z",
-      "related_news_urls": [
-        "https://www.courier-journal.com/story/entertainment/music/2026/12/01/railbird-music-festival-2027-announces-lineup-dave-matthews-band-billy-strings-kacey-musgraves/93031617007/",
-        "https://www.wlky.com/article/railbird-festival-2027-lineup-dave-matthews-billy-strings-kacey-musgraves/74576985",
-        "https://www.hitsdailydouble.com/news/live/railbird-festival-lineup-2026-12-01"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTByQolR2wRw6R2rP3OS8xb0u0Z9fn6Sr8vGLPhnqJ7OdZT-fMLSmSZJkFgbt4",
-      "image_credit": "The Courier-Journal",
-      "news": [
-        {
-          "url": "https://www.courier-journal.com/story/entertainment/music/2026/12/01/railbird-music-festival-2027-announces-lineup-dave-matthews-band-billy-strings-kacey-musgraves/93031617007/",
-          "title": "Dave Matthews Band, Billy Strings to headline 2027 Railbird Music Festival lineup",
-          "publisher": "The Courier-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTByQolR2wRw6R2rP3OS8xb0u0Z9fn6Sr8vGLPhnqJ7OdZT-fMLSmSZJkFgbt4"
-        },
-        {
-          "url": "https://www.wlky.com/article/railbird-festival-2027-lineup-dave-matthews-billy-strings-kacey-musgraves/74576985",
-          "title": "Railbird Festival announces 2027 lineup: Dave Matthews, Billy Strings, Kacey Musgraves and more",
-          "publisher": "WLKY",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHQy0yJ4BrSipvdP8xVt_wtD4FrpcT6BTU-euS6eO8vnmEy6E8XUrsX01jxsA"
-        },
-        {
-          "url": "https://www.hitsdailydouble.com/news/live/railbird-festival-lineup-2026-12-01",
-          "title": "Railbird Ropes In Dave Matthews Band, Billy Strings",
-          "publisher": "Hits Daily Double",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkiSNN0glN8b2vOyq_O5yqH9ym6RO7hMpuPij5KxNjeNjSROdpLikLeruS3-E"
-        }
-      ]
-    },
-    {
-      "query": "mason miller",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T15:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension",
-        "https://www.mlb.com/news/mason-miller-padres-contract-extension",
-        "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCtmAgUMBCaOTImE2Ffscj6dQ9ZlC4YvIzjL5VTyIE7ccPANRNWN-DknGP0e4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mlb/story/_/id/50654232/sources-mason-miller-padres-reach-long-term-extension",
-          "title": "Sources: Mason Miller, Padres reach 6-year, $83M contract extension",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCtmAgUMBCaOTImE2Ffscj6dQ9ZlC4YvIzjL5VTyIE7ccPANRNWN-DknGP0e4"
-        },
-        {
-          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
-          "title": "Star closer Miller, Padres agree to long-term extension (source)",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0G9hPgqCgi62-zwujmPA9FsR_2uXTDBjRBNIDcYpetKsmA-Fcg5oFW8AvTxo"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
-          "title": "Padres, Mason Miller Agree To Extension",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqze7xthYffiP9VObDm1_cJY2l5Rpc8g-EVBOywicRfwjfzDaWgr8kKPFnxWs"
-        }
-      ]
-    },
-    {
-      "query": "the take",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T15:10:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/the-take-trailer-robert-pattinson-daisy-edgar-jones-netflix-1236961682/",
-        "https://www.yahoo.com/entertainment/movies/trailers/articles/ve-light-denzel-washington-movies-142959147.html",
-        "https://www.rte.ie/entertainment/2026/1201/1601334-new-007-pattinson-stars-in-netflix-thriller-the-take/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQl9aFZ5D0_uPmkZHudto_UlSqVA_j4N1WF_dchz2rk3930DJ-ZADjd1oJvfPY",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/the-take-trailer-robert-pattinson-daisy-edgar-jones-netflix-1236961682/",
-          "title": "'The Take' Trailer: Robert Pattinson, Daisy Edgar-Jones Star",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQl9aFZ5D0_uPmkZHudto_UlSqVA_j4N1WF_dchz2rk3930DJ-ZADjd1oJvfPY"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/ve-light-denzel-washington-movies-142959147.html",
-          "title": "We’ve Been Light On Denzel Washington Movies This Year, But See His Netflix Trailer With Robert Pattinson (Who’s In Everything Now)",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIv9vEGc5lJCkRINxNp27QDz2eTfln9g_5WmABsx-_onjPnNYJh4jbq5TZJdE"
-        },
-        {
-          "url": "https://www.rte.ie/entertainment/2026/1201/1601334-new-007-pattinson-stars-in-netflix-thriller-the-take/",
-          "title": "New 007 Pattinson stars in Netflix thriller The Take",
-          "publisher": "RTE.ie",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhGnpgaWSKfvDuF8omfFK58cKyhecg6HMglFZ9_g2LAlPQXEayEyqwzMloJro"
-        }
-      ]
-    },
-    {
-      "query": "white castle the colony",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T15:00:00Z",
-      "related_news_urls": [
-        "https://www.fox4news.com/news/white-castle-makes-texas-debut-colony-early-morning-crowds",
-        "https://www.star-telegram.com/news/local/article318322762.html",
-        "https://www.localprofile.com/food-drink/first-look-white-castle-slides-into-the-colony-13074422"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjmgooRaDGsVM_h8cE6ZtS-tvnmXpvRXg4N_DI-Wxdjwn33zOhFW3yVG3mLCM",
-      "image_credit": "FOX 4 News Dallas-Fort Worth",
-      "news": [
-        {
-          "url": "https://www.fox4news.com/news/white-castle-makes-texas-debut-colony-early-morning-crowds",
-          "title": "White Castle makes Texas debut in The Colony with early-morning crowds",
-          "publisher": "FOX 4 News Dallas-Fort Worth",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjmgooRaDGsVM_h8cE6ZtS-tvnmXpvRXg4N_DI-Wxdjwn33zOhFW3yVG3mLCM"
-        },
-        {
-          "url": "https://www.star-telegram.com/news/local/article318322762.html",
-          "title": "White Castle opens first restaurant in Texas (Video)",
-          "publisher": "Fort Worth Star-Telegram",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0OGr7zFIyR2WTFsoqk9DcuZKhH8nMtlqepBmFaE8pg-JityudOVE2uA6OQbU"
-        },
-        {
-          "url": "https://www.localprofile.com/food-drink/first-look-white-castle-slides-into-the-colony-13074422",
-          "title": "First Look: White Castle Slides Into The Colony",
-          "publisher": "Local Profile",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvhzyn7fgzb511r2YGtkuuf4jt-Nt627Ez9IQijZs9Ck30WUBQMYHfwR94f4g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUvR8f1pE6nqXqDb79s4ng82LiZCGxBHjlOClr9AJCLcifutwiwSXJVWBHHrg"
         }
       ]
     }
