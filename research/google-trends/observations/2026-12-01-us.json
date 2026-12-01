@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T20:36:47.312269Z",
+  "checked_at": "2026-12-01T21:01:47.952729Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "boat",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T20:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
+        "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
+        "https://www.democracynow.org/2026/12/1/headlines"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkYqaBSR48HlA1atJX89WbJeED9hXIlYaRzVEjJXnt0qO5fu5RKyI0AlU0AaE",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/01/world/americas/us-boat-strikes-conquista-2-ecuador.html",
+          "title": "The U.S. Sank Their Boat. Here’s Their Story.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkYqaBSR48HlA1atJX89WbJeED9hXIlYaRzVEjJXnt0qO5fu5RKyI0AlU0AaE"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
+          "title": "US military kills six people in latest strike on boat in Caribbean",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSQGMLTUVi8MwPUFm2vA88cc9hbaQEoDJ9ddJA92yAxfaGRcR0VgJ-HS7jOvo"
+        },
+        {
+          "url": "https://www.democracynow.org/2026/12/1/headlines",
+          "title": "Headlines for December 01, 2026",
+          "publisher": "Democracy Now!",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvK3U0hLUbDbprN86dTIid043TNFOs3RFhoy_bLw53LjpckfN1eRQyJ2WQvYY"
+        }
+      ]
+    },
+    {
+      "query": "ketel marte",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7826360/2026/11/30/ketel-marte-diamondbacks-trade-lockout/",
+        "https://arizonasports.com/mlb/arizona-diamondbacks/ketel-marte-mlb-lockout",
+        "https://nesn.com/boston-red-sox/news/red-sox-could-benefit-latest-ketel-marte-trade-rumor/e79a31cd9aff6bb94c81a2d3"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnW7JhD0VNO675RIDLAmlTPrdbkymcP8vpMJTgtjM1OtgowUUtR1Ufe4BqNL0",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7826360/2026/11/30/ketel-marte-diamondbacks-trade-lockout/",
+          "title": "Lockout complicates possible Ketel Marte trade for Diamondbacks: Sources",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnW7JhD0VNO675RIDLAmlTPrdbkymcP8vpMJTgtjM1OtgowUUtR1Ufe4BqNL0"
+        },
+        {
+          "url": "https://arizonasports.com/mlb/arizona-diamondbacks/ketel-marte-mlb-lockout",
+          "title": "Report: Ketel Marte will only approve a trade from Diamondbacks if it occurs before lockout",
+          "publisher": "Arizona Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWQlRmrIYbncGg7CW_EgQbwXIehNJ6tBLcsZDANgbR5rvzbkAtqh_6IstqswM"
+        },
+        {
+          "url": "https://nesn.com/boston-red-sox/news/red-sox-could-benefit-latest-ketel-marte-trade-rumor/e79a31cd9aff6bb94c81a2d3",
+          "title": "Red Sox Could Benefit From Latest Ketel Marte Trade Rumor",
+          "publisher": "NESN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxol5e8UMd7Se1NIhK8XOUnlwHjlAOAEKf2T5pJUsxMldUEBDrxpOl4mmYfMY"
+        }
+      ]
+    },
     {
       "query": "bayern munich",
       "approx_searches": "2000+",
@@ -46,19 +116,19 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-01T20:10:00Z",
       "related_news_urls": [
-        "https://www.politico.com/live-updates/2026/12/01/congress/house-republicans-tee-up-permitting-bill-for-final-vote-with-help-from-a-democrat-01186506",
+        "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
         "https://www.axios.com/2026/12/01/house-democrats-permitting-baaja-rule-vote-house",
-        "https://thehill.com/policy/energy-environment/6249675-democratic-party-unity-test/"
+        "https://www.politico.com/live-updates/2026/12/01/congress/house-republicans-tee-up-permitting-bill-for-final-vote-with-help-from-a-democrat-01186506"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWtq24KJzpAxQnS35FWUyUw5GB3mb4ICBMiiWiul2VDkgt4XThTO74oNCfZps",
-      "image_credit": "Politico",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiiWs2rjsvHwyLU3E6n66Re7t63f0-qw2HUIpkEOhrP1gAA5HLmB9H_KI_T3s",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://www.politico.com/live-updates/2026/12/01/congress/house-republicans-tee-up-permitting-bill-for-final-vote-with-help-from-a-democrat-01186506",
-          "title": "House Republicans tee up permitting bill for final vote, with help from a Democrat",
-          "publisher": "Politico",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
+          "title": "US House advances Trump-backed energy permitting bill",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWtq24KJzpAxQnS35FWUyUw5GB3mb4ICBMiiWiul2VDkgt4XThTO74oNCfZps"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiiWs2rjsvHwyLU3E6n66Re7t63f0-qw2HUIpkEOhrP1gAA5HLmB9H_KI_T3s"
         },
         {
           "url": "https://www.axios.com/2026/12/01/house-democrats-permitting-baaja-rule-vote-house",
@@ -68,11 +138,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvvlcL_KNLqBxNxEMrBrnQb6iiFlgOdcWW4ACjj7pTejO5ZlgsIMgeybHjZYo"
         },
         {
-          "url": "https://thehill.com/policy/energy-environment/6249675-democratic-party-unity-test/",
-          "title": "Democratic defections could decide fate of permitting reform",
-          "publisher": "The Hill",
+          "url": "https://www.politico.com/live-updates/2026/12/01/congress/house-republicans-tee-up-permitting-bill-for-final-vote-with-help-from-a-democrat-01186506",
+          "title": "House Republicans tee up permitting bill for final vote, with help from a Democrat",
+          "publisher": "Politico",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR00P0naNHlvZ2hNBtEcDU27LvkBfjep8EMubcm6Tjjr3Rqu4NxELk0P8-xEM0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWtq24KJzpAxQnS35FWUyUw5GB3mb4ICBMiiWiul2VDkgt4XThTO74oNCfZps"
         }
       ]
     },
@@ -81,39 +151,39 @@
       "approx_searches": "500+",
       "published_at": "2026-12-01T20:10:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/patty-hearst-family-makes-emergency-193841719.html",
-        "https://pagesix.com/2026/11/22/society/patty-hearsts-friends-and-family-fear-socialite-beau-is-taking-advantage-of-her-and-her-fortune/",
-        "https://cwibc.co.id/en/patricia-hearst-jamie-figg-concerns"
+        "https://www.tmz.com/2026/12/01/patty-hearsts-family-files-guardianship-petition/",
+        "https://www.nydailynews.com/2026/12/01/patty-hearst-family-guardianship-boyfriend/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/patty-hearst-family-makes-emergency-193841719.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSL9BOaIMGajo4y1sX03enc6x3xILwK7z-Ub4F-usfTzmX2xfCLa6GCmbca10s",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKr770Sm-3Gkf85wZZLvEJ6JflUAbx9W7At3XOJUONfuarWwjdEre8PO3EfzU",
+      "image_credit": "TMZ",
       "news": [
+        {
+          "url": "https://www.tmz.com/2026/12/01/patty-hearsts-family-files-guardianship-petition/",
+          "title": "Patty Hearst's Family Gets Order Prohibiting Boyfriend From Controlling Health, Assets",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKr770Sm-3Gkf85wZZLvEJ6JflUAbx9W7At3XOJUONfuarWwjdEre8PO3EfzU"
+        },
+        {
+          "url": "https://www.nydailynews.com/2026/12/01/patty-hearst-family-guardianship-boyfriend/",
+          "title": "Patty Hearst family gains guardianship amid concerns about boyfriend",
+          "publisher": "New York Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFuSzC6q66L7OPzWvi7qNcSvSChdvGtT0bm2-Zvmc9_NE-5feXWrZ-diJqdNc"
+        },
         {
           "url": "https://www.yahoo.com/entertainment/celebrity/articles/patty-hearst-family-makes-emergency-193841719.html",
           "title": "Patty Hearst’s family makes ‘emergency’ move to stop heiress’ socialite boyfriend from controlling her life and fortune",
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSL9BOaIMGajo4y1sX03enc6x3xILwK7z-Ub4F-usfTzmX2xfCLa6GCmbca10s"
-        },
-        {
-          "url": "https://pagesix.com/2026/11/22/society/patty-hearsts-friends-and-family-fear-socialite-beau-is-taking-advantage-of-her-and-her-fortune/",
-          "title": "Patty Hearst’s family and friends share ‘great concerns’ that ‘socialite’ boyfriend is taking advantage of her fortune",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRF64fxwTGGwJxyqIoMQaw2-ND1Ruq-HCxMiIe0bkhbRVW_zrb3A9Nv0FY-qiA"
-        },
-        {
-          "url": "https://cwibc.co.id/en/patricia-hearst-jamie-figg-concerns",
-          "title": "Friends Question Jamie Figg's Influence Over Patricia Hearst",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXAagaAqD7uTfG_vOJ4GnLZjRG092drEXu1-ujQCf8LsGyMHx40L4iEJ_7KEc"
         }
       ]
     },
     {
       "query": "singer",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-01T20:00:00Z",
       "related_news_urls": [
         "https://www.espn.com/nhl/story/_/id/50649395/singer-erred-o-canada-lyrics-aces-anthem-toronto",
@@ -148,12 +218,12 @@
     },
     {
       "query": "cartagena - elche c. f.",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-01T20:00:00Z",
       "related_news_urls": [
         "https://as.com/futbol/anselmi-hay-que-ser-inteligentes-y-saber-rotar-y-dosificar-f202611-n/",
         "https://teleelx.es/2026/12/01/cartagena-elche-la-copa-para-ahogar-las-penas/",
-        "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-aparca-las-urgencias-pero-no-las-obligaciones"
+        "https://plazadeportiva.valenciaplaza.com/plazadeportiva/futbol/el-elche-cf-aparca-las-urgencias-pero-no-las-obligaciones"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfGhoT5OW7ffurnjDPaVegzoMGET5t68fdv-JUuL43ET3h3_QB4kf8mzyX3F0",
       "image_credit": "Diario AS",
@@ -173,9 +243,9 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX3jRsTZQPRhbospCk_R9H6ajMSkrKfaUzsZM4YulC_mnDSfebsjIYA_WxRCA"
         },
         {
-          "url": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-aparca-las-urgencias-pero-no-las-obligaciones",
+          "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/futbol/el-elche-cf-aparca-las-urgencias-pero-no-las-obligaciones",
           "title": "El Elche CF aparca las urgencias, pero no las obligaciones",
-          "publisher": "Alicante Plaza",
+          "publisher": "Plaza Deportiva",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzt8ohJ6jAQlNpFOM-X4VIhpWI_MBJxzIoMiHASUqnq63pGyyNxPhQizVBG-Y"
         }
@@ -186,19 +256,19 @@
       "approx_searches": "500+",
       "published_at": "2026-12-01T20:00:00Z",
       "related_news_urls": [
-        "https://as.com/futbol/copa_del_rey/europa-rayo-vallecano-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
+        "https://www.marca.com/futbol/copa-del-rey/europa-rayo/2026/12/01/01_0105_20261201_2503_184-directo.html",
         "https://www.lavanguardia.com/opinion/20261201/11697455/hoy-futbol-antifascista.html",
         "https://www.rayovallecano.es/noticias/benat-san-jose-afrontamos-la-copa-con-ganas-e-ilusion"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb7OFoJjK-9ezmc5Yl8z4xYThFLWriJR7cEi-vAg-Ze5kC-BMohbRrvHu8ZTc",
-      "image_credit": "Diario AS",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFEmDgsTyCWVRm5JDnmJA7Kq-BVsbyxPiWgEbFYM32yR9hU7MWaUuvRP48AbA",
+      "image_credit": "MARCA",
       "news": [
         {
-          "url": "https://as.com/futbol/copa_del_rey/europa-rayo-vallecano-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-          "title": "Europa - Rayo Vallecano en directo: Copa del Rey hoy, en vivo",
-          "publisher": "Diario AS",
+          "url": "https://www.marca.com/futbol/copa-del-rey/europa-rayo/2026/12/01/01_0105_20261201_2503_184-directo.html",
+          "title": "Europa - Rayo en directo | Última hora de Copa del Rey en vivo hoy",
+          "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb7OFoJjK-9ezmc5Yl8z4xYThFLWriJR7cEi-vAg-Ze5kC-BMohbRrvHu8ZTc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFEmDgsTyCWVRm5JDnmJA7Kq-BVsbyxPiWgEbFYM32yR9hU7MWaUuvRP48AbA"
         },
         {
           "url": "https://www.lavanguardia.com/opinion/20261201/11697455/hoy-futbol-antifascista.html",
@@ -222,8 +292,8 @@
       "published_at": "2026-12-01T19:50:00Z",
       "related_news_urls": [
         "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261201/1004257504/terzic-reconoce-athletic-le-falta-consistencia-juego.html",
-        "https://www.elcorreo.com/athletic/historias-numantinas-20261130170052-nt.html",
-        "https://cdnumancia.com/es-un-partido-ilusionante-y-lo-vamos-a-intentar/"
+        "https://radiopopular.com/2026/12/proxima-parada-los-pajaritos",
+        "https://www.dazn.com/es-ES/news/futbol/numancia-vs-athletic-club-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/y6fk9s4oz8a31d1kgwbspg7s4"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZy2rPba5xutbVolq73zsC1tvCR7Tz09JIt4pWgWOdJQMfKSfxDAS5663JHaw",
       "image_credit": "Mundo Deportivo",
@@ -236,18 +306,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZy2rPba5xutbVolq73zsC1tvCR7Tz09JIt4pWgWOdJQMfKSfxDAS5663JHaw"
         },
         {
-          "url": "https://www.elcorreo.com/athletic/historias-numantinas-20261130170052-nt.html",
-          "title": "Historias numantinas",
-          "publisher": "El Correo",
+          "url": "https://radiopopular.com/2026/12/proxima-parada-los-pajaritos",
+          "title": "Próxima parada, Los Pajaritos",
+          "publisher": "Radio Popular de Bilbao",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvm10idyL54ZyvEC2lWQCZFAunUDdpEdd2kbJdQfItxphlwDvhemHXjFzNusM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRP93w_oh59HqZuYfNSnhOkupWHHXQiRRXY79cD8WCH4ckFzgAJ6cj3cz5h7yY"
         },
         {
-          "url": "https://cdnumancia.com/es-un-partido-ilusionante-y-lo-vamos-a-intentar/",
-          "title": "“Es un partido ilusionante y lo vamos a intentar”",
-          "publisher": "C.D. Numancia",
+          "url": "https://www.dazn.com/es-ES/news/futbol/numancia-vs-athletic-club-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/y6fk9s4oz8a31d1kgwbspg7s4",
+          "title": "Numancia vs Athletic Club de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
+          "publisher": "DAZN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1wJOmYxVq-k4COevhiwxnOUhPjnU5-vvHsU8-AI8SG1z02T_KKFKmW4dU80M"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTd76llWhuMHwy3fHCgMnAdIh2v1FmL2PrBpe70IiYzoGrPBhCKHxTJIBmoCOk"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "Los Angeles Times",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM5uLZGZhZ9wIHwGb9Ayh7l1PlPOYEUNBnwx2P3Oxivqfap2wlPhnCJTAjnAc"
-        }
-      ]
-    },
-    {
-      "query": "extremadura - real betis",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-01T19:40:00Z",
-      "related_news_urls": [
-        "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/reencuentro-manchon-angel-ortiz-extremadura-betis-hermano-20261201111407-nts.html",
-        "https://www.mundodeportivo.com/futbol/betis/20261201/1004257831/elevados-precios-entradas-frenan-desplazamiento-betico-almendralejo.html",
-        "https://www.relevo.com/futbol/extremadura-betis-europa-rayo-numancia-athletic-copa-del-rey.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYrTq1S6Bz9TWKnsU56R86whgDl9HY2Flywant_7jKuSAg8JkXDka27Vv4ixI",
-      "image_credit": "ABC",
-      "news": [
-        {
-          "url": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/reencuentro-manchon-angel-ortiz-extremadura-betis-hermano-20261201111407-nts.html",
-          "title": "El reencuentro de Manchón con Ángel Ortiz en el Extremadura - Betis: «Es como un hermano de toda la vida»",
-          "publisher": "ABC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYrTq1S6Bz9TWKnsU56R86whgDl9HY2Flywant_7jKuSAg8JkXDka27Vv4ixI"
-        },
-        {
-          "url": "https://www.mundodeportivo.com/futbol/betis/20261201/1004257831/elevados-precios-entradas-frenan-desplazamiento-betico-almendralejo.html",
-          "title": "Los elevados precios de las entradas frenan el desplazamiento bético a Almendralejo",
-          "publisher": "Mundo Deportivo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTVWZMRvODIoXZaiWiZdjSMbwwMGOqelRzls1Y522Z7HKZozA95dTkJCj8oAE"
-        },
-        {
-          "url": "https://www.relevo.com/futbol/extremadura-betis-europa-rayo-numancia-athletic-copa-del-rey.html",
-          "title": "Extremadura-Betis, Europa-Rayo y Numancia-Athletic en la Copa",
-          "publisher": "Relevo Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuRHb93dsq-l5q5ApEOQl8xY81n7ixVqFCN4WqUBbYr6c2A_xzCo7W0TexaTk"
-        }
-      ]
-    },
-    {
-      "query": "inter vs genoa",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-01T19:20:00Z",
-      "related_news_urls": [
-        "https://www.juvefc.com/thurams-nine-game-home-run-lifts-inter-11-points-clear-of-juventus/",
-        "https://www.tufutbolero.com/en/news/inter-genoa-in-the-coppa-italia-stankovic-starts-pio-with-b2f50d",
-        "https://m.dongqiudi.com/en/news/289259"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMFoLeb2ZrBzqb1hdj6LTB69BbD6e0FMhY1kwZ_OnKcRf_Xs94_ut4KRFZvyw",
-      "image_credit": "Juvefc.com",
-      "news": [
-        {
-          "url": "https://www.juvefc.com/thurams-nine-game-home-run-lifts-inter-11-points-clear-of-juventus/",
-          "title": "Thuram's nine-game home run lifts Inter 11 points clear of Juventus -",
-          "publisher": "Juvefc.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMFoLeb2ZrBzqb1hdj6LTB69BbD6e0FMhY1kwZ_OnKcRf_Xs94_ut4KRFZvyw"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/inter-genoa-in-the-coppa-italia-stankovic-starts-pio-with-b2f50d",
-          "title": "Inter-Genoa in the Coppa Italia: Stankovic starts, Pio with Thuram",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRw6OKJgAS0vPGzeQRZOaJLD_Tt2stW3Uqnu8AJ3DopyYAvxdJwsp99p324ydw"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/289259",
-          "title": "Chivu gives entire Inter squad a day off after 4-0 win over Genoa",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYF863yOa6HUrleHP0TvBuSvF9soVTWgaUTwP1uNDyPksqlYPJzB7EEYAPkrA"
         }
       ]
     }
