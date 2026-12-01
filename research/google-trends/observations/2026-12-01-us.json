@@ -3,41 +3,76 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T17:35:00.874650Z",
+  "checked_at": "2026-12-01T18:01:55.395369Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "tmz",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T17:20:00Z",
+      "query": "kirk ferentz",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T17:40:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/tmz-streaming-live-come-newsroom-183013327.html",
-        "https://www.livenowfox.com/video/fmc-4v1udr6m09fqenmy",
-        "https://news.lavx.hu/article/ai-hands-tinkerers-a-skeleton-key-to-break-tech-lock-in"
+        "https://247sports.com/college/iowa/longformarticle/iowa-football-college-football-playoff-projected-rankings-conference-championship-week-293688540/",
+        "https://sports.yahoo.com/college-football/articles/where-hawkeyes-land-tuesday-college-155501644.html",
+        "https://www.kcci.com/article/iowa-knocked-out-of-big-ten-championship-after-washington-upends-oregon/74555897"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj0-E8UIAqPk_j8bybs5thhPLccoFrZRtbmff1qXsy6NJIyhsXlVp8bpSdjLk",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgBF3Z3-ukCFKU74Z3QQe1S59nHJE4BEu8s_ZfKaxGz84bIUwwuwUMOps4yHw",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/tmz-streaming-live-come-newsroom-183013327.html",
-          "title": "TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!",
-          "publisher": "Yahoo",
+          "url": "https://247sports.com/college/iowa/longformarticle/iowa-football-college-football-playoff-projected-rankings-conference-championship-week-293688540/",
+          "title": "Where Iowa Is Projected To Land In College Football Playoff Rankings Entering Conference Championship Week",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj0-E8UIAqPk_j8bybs5thhPLccoFrZRtbmff1qXsy6NJIyhsXlVp8bpSdjLk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgBF3Z3-ukCFKU74Z3QQe1S59nHJE4BEu8s_ZfKaxGz84bIUwwuwUMOps4yHw"
         },
         {
-          "url": "https://www.livenowfox.com/video/fmc-4v1udr6m09fqenmy",
-          "title": "AI Could Break the Internet’s Biggest Lock",
-          "publisher": "LiveNOW from FOX",
+          "url": "https://sports.yahoo.com/college-football/articles/where-hawkeyes-land-tuesday-college-155501644.html",
+          "title": "Where Will the Hawkeyes Land in Tuesday’s College Football Playoff Rankings?",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8JheqY3xD1BIwbMg74rmtad1akZ4x4c1RVNnBvkTUhQH06RCLatBei8gpNWE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYwrECcHeAE8XruEi9pBpCumFvCA1Fzgpzs6XKseF_dmL2PXX8O6v1fy9HYuQ"
         },
         {
-          "url": "https://news.lavx.hu/article/ai-hands-tinkerers-a-skeleton-key-to-break-tech-lock-in",
-          "title": "AI Hands Tinkerers a Skeleton Key to Break Tech Lock-In",
-          "publisher": "news.lavx.hu",
+          "url": "https://www.kcci.com/article/iowa-knocked-out-of-big-ten-championship-after-washington-upends-oregon/74555897",
+          "title": "Iowa knocked out of Big Ten Championship after Washington upends Oregon",
+          "publisher": "KCCI",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTi1Vix2vVKTHEDPYx87855KQEYRTGkCiXgvcgkllT1ir5wwD_Za5Lu-CSjQf0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRth3CBfJuPCCZoUe-x7ilNMfI0RahhJBqGcO-aIA3TvDOWXNFUs76YT-6fSO8"
+        }
+      ]
+    },
+    {
+      "query": "arrest",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T17:30:00Z",
+      "related_news_urls": [
+        "https://abc7chicago.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
+        "https://www.nbcnews.com/news/us-news/video-shows-ice-officer-dragging-man-california-grocery-store-others-c-rcna612176",
+        "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc",
+      "image_credit": "ABC7 Chicago",
+      "news": [
+        {
+          "url": "https://abc7chicago.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
+          "title": "ICE agents drag man from California grocery store in viral video",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/video-shows-ice-officer-dragging-man-california-grocery-store-others-c-rcna612176",
+          "title": "Video shows ICE officer dragging man from California grocery store as others cling to his legs",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
+          "title": "‘As if he was a dog’: Video shows federal agent dragging man out of California grocery store",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwO6sizkQTtR2D1VXPyPCIqA8OtpPFxvoDf2MG76DyfcXYmM3KKqLPgxz-fw"
         }
       ]
     },
@@ -77,30 +112,58 @@
       ]
     },
     {
+      "query": "tmz",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T17:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/tmz-streaming-live-come-newsroom-183013327.html",
+        "https://www.limapagi.id/en/tmz-newsroom-weekday-live-streams",
+        "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj0-E8UIAqPk_j8bybs5thhPLccoFrZRtbmff1qXsy6NJIyhsXlVp8bpSdjLk",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/tmz-streaming-live-come-newsroom-183013327.html",
+          "title": "TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj0-E8UIAqPk_j8bybs5thhPLccoFrZRtbmff1qXsy6NJIyhsXlVp8bpSdjLk"
+        },
+        {
+          "url": "https://www.limapagi.id/en/tmz-newsroom-weekday-live-streams",
+          "title": "TMZ Opens Newsroom to Viewers Through Weekday Live Streams",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjgqzFEkgyNkgkz4BIDweVDULWGVOCgvnAaQS0h6HABeRKg7sSOBlET20gJnw"
+        },
+        {
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+          "title": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ & Batman Franchise Was 93",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys"
+        }
+      ]
+    },
+    {
       "query": "antequera vs levante",
       "approx_searches": "500+",
       "published_at": "2026-12-01T17:20:00Z",
       "related_news_urls": [
-        "https://www.dazn.com/es-ES/news/futbol/antequera-vs-levante-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/1xs7figovxlt41ik5nl813tavh",
-        "https://www.levanteud.com/noticias/antequerano-y-levante-dos-caminos-que-se-cruzaron-en-segunda-b",
-        "https://cadenaser.com/andalucia/2026/12/01/la-carta-viral-del-antequera-cf-para-pedir-permiso-en-el-trabajo-para-salir-antes-y-vivir-la-historica-cita-copera-ser-antequera/"
+        "https://www.superdeporte.es/levante-ud/2026/12/01/once-elegidos-luis-castro-segunda-137069575.html",
+        "https://cadenaser.com/andalucia/2026/12/01/la-carta-viral-del-antequera-cf-para-pedir-permiso-en-el-trabajo-para-salir-antes-y-vivir-la-historica-cita-copera-ser-antequera/",
+        "https://www.levanteud.com/noticias/antequerano-y-levante-dos-caminos-que-se-cruzaron-en-segunda-b"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_JLaBFAuala885VYOPFLGVlbvWUirvIRrYLMzW57ZToUW463v--21TN3zGeM",
-      "image_credit": "DAZN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe2iLR2_iqAg-GWdmfSmySm4bIw0R2bUrNU5q7YZ1vTEyKx7cuBGq7Q7FC9Cs",
+      "image_credit": "Superdeporte",
       "news": [
         {
-          "url": "https://www.dazn.com/es-ES/news/futbol/antequera-vs-levante-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/1xs7figovxlt41ik5nl813tavh",
-          "title": "Antequera vs Levante de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
-          "publisher": "DAZN",
+          "url": "https://www.superdeporte.es/levante-ud/2026/12/01/once-elegidos-luis-castro-segunda-137069575.html",
+          "title": "Los once elegidos por Luís Castro para la segunda ronda de Copa del Rey",
+          "publisher": "Superdeporte",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_JLaBFAuala885VYOPFLGVlbvWUirvIRrYLMzW57ZToUW463v--21TN3zGeM"
-        },
-        {
-          "url": "https://www.levanteud.com/noticias/antequerano-y-levante-dos-caminos-que-se-cruzaron-en-segunda-b",
-          "title": "Antequerano y Levante, dos caminos que se cruzaron en Segunda B",
-          "publisher": "Levante UD | Web Oficial",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlvRW3xhxAbsvdJkA7rDNNrqM6zk40tqllNV6naAtWY8gRijYLxybQ8aYYiLw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe2iLR2_iqAg-GWdmfSmySm4bIw0R2bUrNU5q7YZ1vTEyKx7cuBGq7Q7FC9Cs"
         },
         {
           "url": "https://cadenaser.com/andalucia/2026/12/01/la-carta-viral-del-antequera-cf-para-pedir-permiso-en-el-trabajo-para-salir-antes-y-vivir-la-historica-cita-copera-ser-antequera/",
@@ -108,41 +171,83 @@
           "publisher": "Cadena SER",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSoCpPAr3NhOTiKLomEigAOLsDaXCH22juH2ftKlk0kitbGaMD5E72DVK4zrU"
+        },
+        {
+          "url": "https://www.levanteud.com/noticias/antequerano-y-levante-dos-caminos-que-se-cruzaron-en-segunda-b",
+          "title": "Antequerano y Levante, dos caminos que se cruzaron en Segunda B",
+          "publisher": "Levante UD | Web Oficial",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlvRW3xhxAbsvdJkA7rDNNrqM6zk40tqllNV6naAtWY8gRijYLxybQ8aYYiLw"
+        }
+      ]
+    },
+    {
+      "query": "norfolk state vs iowa state",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T17:20:00Z",
+      "related_news_urls": [
+        "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-womens/2026/12/01/iowa-state-vs-norfolk-state-womens-basketball-how-to-watch-tv-channel/93018447007/",
+        "https://www.fubo.tv/news/womens-college-basketball/iowa-state-vs-norfolk-state-where-to-watch-stream-info-tv-channel-and-live-updates-december-01-2026/",
+        "https://cyclones.com/news/2026/11/30/womens-basketball-primer-iowa-state-vs-norfolk-state"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp7pja_Azc-0Jh1Wl1uZ5-CBHkMZ_0ysl5ujGHrtSnjo_qqkls5UDsmVYtaRQ",
+      "image_credit": "The Des Moines Register",
+      "news": [
+        {
+          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-womens/2026/12/01/iowa-state-vs-norfolk-state-womens-basketball-how-to-watch-tv-channel/93018447007/",
+          "title": "How to watch Iowa State women's basketball vs. Norfolk State Tuesday",
+          "publisher": "The Des Moines Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp7pja_Azc-0Jh1Wl1uZ5-CBHkMZ_0ysl5ujGHrtSnjo_qqkls5UDsmVYtaRQ"
+        },
+        {
+          "url": "https://www.fubo.tv/news/womens-college-basketball/iowa-state-vs-norfolk-state-where-to-watch-stream-info-tv-channel-and-live-updates-december-01-2026/",
+          "title": "Iowa State vs Norfolk State - Where to Watch, Stream Info, TV Channel, and Live Updates (December 01, 2026)",
+          "publisher": "Fubo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx2VeDojQR0rEjnj_djNop8LEO5U4GzzP_xkhGGrhlTS658ZX7yj0t2qpE3Ok"
+        },
+        {
+          "url": "https://cyclones.com/news/2026/11/30/womens-basketball-primer-iowa-state-vs-norfolk-state",
+          "title": "PRIMER: Iowa State vs. Norfolk State",
+          "publisher": "Iowa State Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8zTVDDV6YWvfztkzHzZNihatr8GFGcwU77lkyqwY4JozxilnSZfnCXzMWT0s"
         }
       ]
     },
     {
       "query": "alfred",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-01T17:10:00Z",
       "related_news_urls": [
-        "https://www.alfred.edu/blog/blog-posts/how-jj-johnsons-dream-of-acting-led-him-to-alfred.cfm",
-        "https://obits.postandcourier.com/us/obituaries/charleston/name/alfred-al-craig-jr-vaughan-obituary?id=63090707",
-        "https://www.mentalfloss.com/entertainment/movies/best-alfred-hitchcock-movies-ranked-metacritic"
+        "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+        "https://www.theoldhamtimes.co.uk/news/26778105.alfred-enoch-star-world-premiere-shooters/",
+        "https://aboutmanchester.co.uk/alfred-enoch-to-star-in-world-premiere-of-shooters-in-royal-exchange-theatre-companys-first-production-of-2027/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9UHlhoUHtBac3r6NtCgK1uyaeo3dK2iu7Upn4RThYltDDIEmeF6mCotkkvMw",
-      "image_credit": "Alfred University",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqClXk804sbZyoBe_AlILU7CtrfjkpaGVg27SufN58ZGFco78yyjviYBX3RVw",
+      "image_credit": "WhatsOnStage",
       "news": [
         {
-          "url": "https://www.alfred.edu/blog/blog-posts/how-jj-johnsons-dream-of-acting-led-him-to-alfred.cfm",
-          "title": "How JJ Johnson’s Dream of Acting Led Him to Alfred",
-          "publisher": "Alfred University",
+          "url": "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
+          "title": "Alfred Enoch to play famed photographer Gordon Parks in new Royal Exchange show",
+          "publisher": "WhatsOnStage",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9UHlhoUHtBac3r6NtCgK1uyaeo3dK2iu7Upn4RThYltDDIEmeF6mCotkkvMw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqClXk804sbZyoBe_AlILU7CtrfjkpaGVg27SufN58ZGFco78yyjviYBX3RVw"
         },
         {
-          "url": "https://obits.postandcourier.com/us/obituaries/charleston/name/alfred-al-craig-jr-vaughan-obituary?id=63090707",
-          "title": "Alfred \"Al\" Craig, Jr. Vaughan",
-          "publisher": "Post and Courier",
+          "url": "https://www.theoldhamtimes.co.uk/news/26778105.alfred-enoch-star-world-premiere-shooters/",
+          "title": "Alfred Enoch to star in Shooters at Manchester’s Royal Exchange",
+          "publisher": "Oldham Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhYR18WDDmGyJFF0Xn_1k3QtnJ6vlzlZ8MePs99_TWI508L4ittKg_bB_BYv4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOjUIEdCzpIn6q0P_T96sRfAWKWQuTK_wRirkuI0gXOVd4BvEh8V8eUYpGFCY"
         },
         {
-          "url": "https://www.mentalfloss.com/entertainment/movies/best-alfred-hitchcock-movies-ranked-metacritic",
-          "title": "The 10 Best Alfred Hitchcock Movies, Ranked by Metacritic",
-          "publisher": "Mental Floss",
+          "url": "https://aboutmanchester.co.uk/alfred-enoch-to-star-in-world-premiere-of-shooters-in-royal-exchange-theatre-companys-first-production-of-2027/",
+          "title": "Alfred Enoch to star in world premiere of Shooters in Royal Exchange Theatre Company's first production of 2027",
+          "publisher": "About Manchester",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBHcuAzRKzTq-dOTzqzRzdAsnJhBVqjtIh-P7iyS_gx5RS_fexzNetQPruCyE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxznzurzUrrDk3EzG2EH0Rpuf5wmNIEN3HfKWrT3CeyZeesyko9Ap17BnWMII"
         }
       ]
     },
@@ -151,68 +256,68 @@
       "approx_searches": "500+",
       "published_at": "2026-12-01T17:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/article/depaul-guard-brandon-maclin-awaits-monday-hearing-in-fight-for-fifth-year-of-eligibility-depaul-blue-demons-basketball--293111274/",
-        "https://www.rockytopinsider.com/2026/12/01/jalen-washington-reportedly-eligible-for-tennessee-basketball-after-recent-court-decision/",
-        "https://www.reviewjournal.com/sports/unlv/unlv-basketball/decision-on-eligibility-for-unlvs-aj-storr-could-come-monday-3920175/"
+        "https://www.knoxnews.com/story/sports/college/university-of-tennessee/mens-basketball/2026/12/01/tennessee-basketball-jalen-washington-eligibility-hearing-indiana/92878378007/",
+        "https://www.si.com/college/tennessee/men-s-basketball/tennessee-basketball-big-man-jalen-washington-has-been-granted-eligibility-01m8sa1bt02n",
+        "https://www.on3.com/teams/tennessee-volunteers/news/jalen-washington-lawsuit-hearing-ruling-update-tennessee-vols-basketball/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSNxdtolxJVwKYKYRcmLH7pxzkWkhEc7PfFAhmWzuIgrqRdcQMj61qdD03zbY",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR60NKIz50v6A0T62ceaqkrPuqhA9i6GMuDEYERvVunc7FeyEeIR93CQL-KpCI",
+      "image_credit": "Knoxville News Sentinel",
       "news": [
         {
-          "url": "https://247sports.com/article/depaul-guard-brandon-maclin-awaits-monday-hearing-in-fight-for-fifth-year-of-eligibility-depaul-blue-demons-basketball--293111274/",
-          "title": "DePaul Guard Brandon Maclin Awaits Monday Hearing in Fight for Fifth Year of Eligibility",
-          "publisher": "247Sports",
+          "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/mens-basketball/2026/12/01/tennessee-basketball-jalen-washington-eligibility-hearing-indiana/92878378007/",
+          "title": "Jalen Washington ruled eligible for Tennessee basketball in Indiana court",
+          "publisher": "Knoxville News Sentinel",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSNxdtolxJVwKYKYRcmLH7pxzkWkhEc7PfFAhmWzuIgrqRdcQMj61qdD03zbY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR60NKIz50v6A0T62ceaqkrPuqhA9i6GMuDEYERvVunc7FeyEeIR93CQL-KpCI"
         },
         {
-          "url": "https://www.rockytopinsider.com/2026/12/01/jalen-washington-reportedly-eligible-for-tennessee-basketball-after-recent-court-decision/",
-          "title": "Jalen Washington Reportedly Eligible For Tennessee Basketball After Recent Court Decision",
-          "publisher": "Rocky Top Insider",
+          "url": "https://www.si.com/college/tennessee/men-s-basketball/tennessee-basketball-big-man-jalen-washington-has-been-granted-eligibility-01m8sa1bt02n",
+          "title": "Tennessee Basketball Big Man Jalen Washington Has Been Granted Eligibility",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiRrT0bKziOPFlBN1gitD1jBOSyT8Qz07960QXZLWEpCbkwub4QgJJcHP2RP4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg30dvSDVtuTynvb9-_W-mejfvZCGzXmbwQCo5lA70wn_E7XKFuNXjy6ByFww"
         },
         {
-          "url": "https://www.reviewjournal.com/sports/unlv/unlv-basketball/decision-on-eligibility-for-unlvs-aj-storr-could-come-monday-3920175/",
-          "title": "Decision on eligibility for UNLV’s AJ Storr could come Monday",
-          "publisher": "Las Vegas Review-Journal",
+          "url": "https://www.on3.com/teams/tennessee-volunteers/news/jalen-washington-lawsuit-hearing-ruling-update-tennessee-vols-basketball/",
+          "title": "Rick Barnes updates timeline on Tennessee forward Jalen Washington's lawsuit vs. NCAA",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQByU5UWyw5DO8zNjTr82McSTm5iNLwpyjg9bRzABs4BDhdktoEC6hx0NNKlR0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR57Qmp1ojVZCG6VUzZuv2_7LRdCqtosbZONoz88VauknQi7ABvRb1SANHxqlQ"
         }
       ]
     },
     {
       "query": "michael caine",
-      "approx_searches": "200000+",
+      "approx_searches": "500000+",
       "published_at": "2026-12-01T16:50:00Z",
       "related_news_urls": [
         "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-        "https://www.watson.ch/leben/tv/911161234-schauspieler-michael-caine-mit-93-gestorben",
-        "https://www.focus.de/kultur/schauspieler-michael-caine-im-alter-von-93-jahren-gestorben_208bd6ec-e0af-4453-aaff-c5bca094547b.html"
+        "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
+        "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys",
       "image_credit": "Deadline",
       "news": [
         {
           "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "title": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ And Batman Franchise Was 93.",
+          "title": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ & Batman Franchise Was 93",
           "publisher": "Deadline",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys"
         },
         {
-          "url": "https://www.watson.ch/leben/tv/911161234-schauspieler-michael-caine-mit-93-gestorben",
-          "title": "Schauspieler Michael Caine mit 93 gestorben",
-          "publisher": "Watson",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
+          "title": "Michael Caine, Oscar-winning star beloved for roguish charm, dies at 93",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx2K9vVCDLnUlKHN4HsEwPTn2n6HCAuYaT24CCM_bmc0A4_X1q9B0eHkmWHkQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLuxagDsMjmuno4cvboqxa4_CClusjp6jalxkLB0lQpX4bWZnt0K0gKjeucgs"
         },
         {
-          "url": "https://www.focus.de/kultur/schauspieler-michael-caine-im-alter-von-93-jahren-gestorben_208bd6ec-e0af-4453-aaff-c5bca094547b.html",
-          "title": "Schauspieler Michael Caine im Alter von 93 Jahren gestorben",
-          "publisher": "FOCUS online",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/",
+          "title": "Michael Caine, British Star in a Class All His Own, Dies at 93",
+          "publisher": "The Hollywood Reporter",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdesutUVnw7GR3K8aLa7i5JZEIgARwKadVeuCl0zhw45T033F2k6Cn29fnNVg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzDRFHPD3dfzl4vJ_dtaXPHNNwehfrWW-nIkTMnThSsYdjrCPlPgbQ2sQyXsA"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "The Washington Post",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTU-JZBVSuFeqQO3qqMFzyXLXoF7QrgycwfNJVcxjquXO7KYVFfVhxhIWxEh0"
-        }
-      ]
-    },
-    {
-      "query": "michelle yeoh",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T16:40:00Z",
-      "related_news_urls": [
-        "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
-        "https://www.interviewmagazine.com/film/hunter-schafer-michelle-yeoh-blade-runner-2099",
-        "https://www.gadgetmatch.com/michelle-yeoh-brings-blade-runner-2099-to-manila-ahead-of-prime-video-premiere/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRgP72mQacB6611FNEqT_Mi_4z9uScjg21F0Z2x-4efZd3Q22u5RFzTh7YCOs",
-      "image_credit": "WIRED",
-      "news": [
-        {
-          "url": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
-          "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
-          "publisher": "WIRED",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRgP72mQacB6611FNEqT_Mi_4z9uScjg21F0Z2x-4efZd3Q22u5RFzTh7YCOs"
-        },
-        {
-          "url": "https://www.interviewmagazine.com/film/hunter-schafer-michelle-yeoh-blade-runner-2099",
-          "title": "Hunter Schafer and Michelle Yeoh Hydrate Before They Cry",
-          "publisher": "Interview Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEoxXC9Wf242nGndCdEmfQQmSM7z6fVpvcdsBs6NfagMytuFE7bzYGFvFoikg"
-        },
-        {
-          "url": "https://www.gadgetmatch.com/michelle-yeoh-brings-blade-runner-2099-to-manila-ahead-of-prime-video-premiere/",
-          "title": "Michelle Yeoh brings Blade Runner 2099 to Manila ahead of Prime Video premiere",
-          "publisher": "GadgetMatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuodau8_9CFF4kGkrMEdrizbcTAIEhp-HdO4BcLEJcjzfyzdmr4BWUYMXvVtE"
-        }
-      ]
-    },
-    {
-      "query": "brendan sorsby",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T16:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/forgotten-top-nfl-draft-qb-163706641.html",
-        "https://bleacherreport.com/articles/25540036-brendan-sorsby-accepts-2027-senior-bowl-invite-ahead-nfl-draft-after-sitting-out-cfb-season",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brendan-sorbsy-has-accepted-an-invitation-to-the-senior-bowl"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm6TCpWyNR8PIql_-uYz8oskJcJ0RKIu0DVKErX3bUURMz0DDzO2F2W0u18mY",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/forgotten-top-nfl-draft-qb-163706641.html",
-          "title": "Forgotten top NFL Draft QB prospect Brendan Sorsby gets major redemption opportunity",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm6TCpWyNR8PIql_-uYz8oskJcJ0RKIu0DVKErX3bUURMz0DDzO2F2W0u18mY"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25540036-brendan-sorsby-accepts-2027-senior-bowl-invite-ahead-nfl-draft-after-sitting-out-cfb-season",
-          "title": "Brendan Sorsby Accepts 2027 Senior Bowl Invite Ahead of NFL Draft After Sitting Out CFB Season",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZrYJBGzPmA50yx3qAyJkwzFcpDo7liz6eRUPjNK_Fq_e31F1XdOo17-OBFj4"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brendan-sorbsy-has-accepted-an-invitation-to-the-senior-bowl",
-          "title": "Brendan Sorbsy has accepted an invitation to the Senior Bowl",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHdc96fQpBjflQ2j1_70drIUVqDEcIRHza3RAmvYriG5f9x936VaUWbpxuSMA"
-        }
-      ]
-    },
-    {
-      "query": "the view",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T16:40:00Z",
-      "related_news_urls": [
-        "https://www.tvinsider.com/1306450/the-view-alyssa-farah-griffin-advice-abdul-el-sayed-trump/",
-        "https://www.foxnews.com/outkick-sports/view-host-reacts-steelers-drama-calls-aaron-rodgers-anti-vaxxer-could-have-killed-teammates",
-        "https://www.si.com/nfl/steelers/randy-moss-blasted-aaron-rodgers-one-important-question-legacy"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE6i80_rNkvlJmzwXyjZuKUGUheKHJgHG-p072loiQ9gdQe8BBhZTZrupRve4",
-      "image_credit": "TV Insider",
-      "news": [
-        {
-          "url": "https://www.tvinsider.com/1306450/the-view-alyssa-farah-griffin-advice-abdul-el-sayed-trump/",
-          "title": "‘The View’: Alyssa Farah Griffin Reveals Secret Advice She Gave Abdul El-Sayed About Dealing With Trump",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE6i80_rNkvlJmzwXyjZuKUGUheKHJgHG-p072loiQ9gdQe8BBhZTZrupRve4"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/view-host-reacts-steelers-drama-calls-aaron-rodgers-anti-vaxxer-could-have-killed-teammates",
-          "title": "'The View' host reacts to Steelers drama, calls Aaron Rodgers anti-vaxxer who 'could have killed' teammates",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCTmXXiKRsJd8HEjpZF3nLf_1Mx9Sdf9GMvMG4YdJzyb8SRfgL4TGG5hwMO-s"
-        },
-        {
-          "url": "https://www.si.com/nfl/steelers/randy-moss-blasted-aaron-rodgers-one-important-question-legacy",
-          "title": "Randy Moss Blasted Aaron Rodgers and Asked One Important Question About the QB’s Legacy",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxXo4nMsLZVqgVqAIUpQSuQNw0nsgf9VAe9_AG4hf_fSzBAklVO_sckVDxnlw"
         }
       ]
     }
