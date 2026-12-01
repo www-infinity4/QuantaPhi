@@ -3,21 +3,133 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T06:51:01.627694Z",
+  "checked_at": "2026-12-01T07:08:35.096554Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "home alone mcdonalds meal",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T06:40:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/food/dining/fast-food/2026/12/01/home-alone-meal-mcdonalds-socks/93020225007/",
+        "https://sporked.com/article/youre-invited-to-mcdonalds-home-alone-challenge/",
+        "https://qsrmedia.com.au/design/news/mcdonalds-redesigns-drive-thru-home-alone-tie"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64AI-8LfWx6DghmEUjoUm8UQ9pT004g3mv0V1bX8IIksDFTahimd5E76Jlb4",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/food/dining/fast-food/2026/12/01/home-alone-meal-mcdonalds-socks/93020225007/",
+          "title": "'Home Alone' Meal comes to McDonald's with collectible socks",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64AI-8LfWx6DghmEUjoUm8UQ9pT004g3mv0V1bX8IIksDFTahimd5E76Jlb4"
+        },
+        {
+          "url": "https://sporked.com/article/youre-invited-to-mcdonalds-home-alone-challenge/",
+          "title": "You’re Invited To McDonald’s Home Alone Challenge",
+          "publisher": "Sporked",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTi_DttdViIxV2r1kOvc032A1596vzNveXCZ0gOrnNhipOusPPAzVvkJbtzwo4"
+        },
+        {
+          "url": "https://qsrmedia.com.au/design/news/mcdonalds-redesigns-drive-thru-home-alone-tie",
+          "title": "McDonald’s redesigns drive-thru for Home Alone tie-up",
+          "publisher": "QSR Media Australia",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvUbfi_rzHyr0_MtSiZyegYac9pzofl27nwmiTKdfCHDeEuG8IqSXr4ngSVns"
+        }
+      ]
+    },
+    {
+      "query": "cricket",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T06:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
+        "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/there-are-certain-things-we-wont-explain-india-coach-on-mohammed-sirajs-exclusion/articleshow/136288047.cms",
+        "https://www.thehindu.com/sport/cricket/question-my-decision-never-my-intention-gambhir-hits-back-at-detractors/article71763910.ece"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB1W5OQf0s_3nUENrWrN0lydj9WW6qak5q_QMj3Su3Q06VNm3kdaxz0Wyg4s",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/cricket/articles/dont-value-opinions-dressing-room-042307654.html",
+          "title": "'Don't value their opinions in the dressing room': Gautam Gambhir fires back at critics and commentators after Test series draw in New Zealand",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB1W5OQf0s_3nUENrWrN0lydj9WW6qak5q_QMj3Su3Q06VNm3kdaxz0Wyg4s"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-new-zealand/there-are-certain-things-we-wont-explain-india-coach-on-mohammed-sirajs-exclusion/articleshow/136288047.cms",
+          "title": "'There are certain things we won't explain': India coach on Mohammed Siraj's exclusion",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKBYwM81iXjM9JH-udG00hOljyyP0aBSGJBckBnHbWwSrmvtwvP7u9WvZ-ZRg"
+        },
+        {
+          "url": "https://www.thehindu.com/sport/cricket/question-my-decision-never-my-intention-gambhir-hits-back-at-detractors/article71763910.ece",
+          "title": "Question my decision, never my intention: Gambhir hits back at detractors",
+          "publisher": "The Hindu",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-nNuiKDjWNpuTPUF4Jl1zEVnNzqJFL0odUjZ2uFPMjKdCr6PwSjPrRdJmFAs"
+        }
+      ]
+    },
+    {
+      "query": "grok build",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T06:40:00Z",
+      "related_news_urls": [
+        "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
+        "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build",
+        "https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYGa9nKgtkS2BYTpYK2SWhjh-0Ggtt938bJ-h1CzSbbMch5em2d_OZ06ctMf4",
+      "image_credit": "Business Insider",
+      "news": [
+        {
+          "url": "https://www.businessinsider.com/spacex-rebrands-cursor-as-grokbuild-push-to-own-ai-coding-2026-11",
+          "title": "SpaceX Rebrands Cursor As Grok Build in Its Push to Own AI Coding",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYGa9nKgtkS2BYTpYK2SWhjh-0Ggtt938bJ-h1CzSbbMch5em2d_OZ06ctMf4"
+        },
+        {
+          "url": "https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build",
+          "title": "SpaceX’s AI Coding Tool Cursor Rebrands to Grok Build",
+          "publisher": "The Information",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ2UFlCi_l47qHQGIYW5rETvyPVH5aFggXQQhr2XKyoVJ6X6P2RbWcxgLJq5s"
+        },
+        {
+          "url": "https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/",
+          "title": "SpaceXSI Unifies Cursor and Grok Build Around a New Agents Window",
+          "publisher": "Unite.AI",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH8yk9NEl1of_SiW7VHcm9XItyQrpMYl5AnoFH0P_os3KD51PtQ4MBTYWnjtg"
+        }
+      ]
+    },
     {
       "query": "canoga park accident",
       "approx_searches": "200+",
       "published_at": "2026-12-01T06:30:00Z",
       "related_news_urls": [
+        "https://ktla.com/news/local-news/speeding-jeep-three-killed-canoga-park-dashcam/",
         "https://abc7.com/post/multiple-killed-3-vehicle-crash-canoga-park-lafd-says/20104347/",
-        "https://www.latimes.com/california/story/2026-11-30/multiple-fatalities-in-three-car-crash-in-canoga-park",
-        "https://www.foxla.com/news/canoga-park-car-crash-multiple-dead"
+        "https://www.latimes.com/california/story/2026-11-30/multiple-fatalities-in-three-car-crash-in-canoga-park"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGpARHXH0AO_0R7OBUX04etCZRyojyYkhwd3RIOvfTFKVzh619jv_LYYK_Su4",
-      "image_credit": "ABC7 Los Angeles",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqmzb-B6axQMU-KwgESCh17U0edH6ADuYzhf_vxGbyt1BEfz3hkxQuuPziEJg",
+      "image_credit": "KTLA",
       "news": [
+        {
+          "url": "https://ktla.com/news/local-news/speeding-jeep-three-killed-canoga-park-dashcam/",
+          "title": "Details emerge in deadly high-speed crash that killed at least 3 in Canoga Park",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqmzb-B6axQMU-KwgESCh17U0edH6ADuYzhf_vxGbyt1BEfz3hkxQuuPziEJg"
+        },
         {
           "url": "https://abc7.com/post/multiple-killed-3-vehicle-crash-canoga-park-lafd-says/20104347/",
           "title": "3 people killed, 1 hospitalized after multi-vehicle crash in Canoga Park, officials say",
@@ -31,13 +143,6 @@
           "publisher": "Los Angeles Times",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHqc0f9nLOyVmBF8iL2E8J6EcUafMc7u0ehaJwkNFIxj2vTUZAm30htcgcM-k"
-        },
-        {
-          "url": "https://www.foxla.com/news/canoga-park-car-crash-multiple-dead",
-          "title": "Three dead following multi-vehicle crash in Canoga Park",
-          "publisher": "FOX 11 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYnPPPB3NmSXlCEAXCjIyqrFb_xhD3PIxiHfq_hkq9_WpbJkPClkpyNPUdQls"
         }
       ]
     },
@@ -77,48 +182,13 @@
       ]
     },
     {
-      "query": "la times",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T06:10:00Z",
-      "related_news_urls": [
-        "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-29-2026/pdf_349f1a10-e8e6-4e01-b00a-d6bdcf761e3a.html",
-        "https://www.yakimaherald.com/crosswords/la-times-crossword-nov-21-2026/pdf_2cba5357-4042-4d34-b95c-532d4b48fd46.html",
-        "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-22-2026/pdf_9bf74bb2-96ec-4e82-8520-279181833a6d.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-eMVWvwny5W0eUF8DZjTIWGGTX3lMRrxXfWookpaikROtM5UHxEyKwRxVwhY",
-      "image_credit": "Yakima Herald-Republic",
-      "news": [
-        {
-          "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-29-2026/pdf_349f1a10-e8e6-4e01-b00a-d6bdcf761e3a.html",
-          "title": "LA Times Crossword answers: Nov. 29, 2026",
-          "publisher": "Yakima Herald-Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-eMVWvwny5W0eUF8DZjTIWGGTX3lMRrxXfWookpaikROtM5UHxEyKwRxVwhY"
-        },
-        {
-          "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-nov-21-2026/pdf_2cba5357-4042-4d34-b95c-532d4b48fd46.html",
-          "title": "LA Times Crossword: Nov. 21, 2026",
-          "publisher": "Yakima Herald-Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIrfjmOGeBlpCvGIbbDug5PPTpXi_R5xx3Jk7XJSIzUWRBHE2a31wbbabkTqA"
-        },
-        {
-          "url": "https://www.yakimaherald.com/crosswords/la-times-crossword-answers-nov-22-2026/pdf_9bf74bb2-96ec-4e82-8520-279181833a6d.html",
-          "title": "LA Times Crossword answers: Nov. 22, 2026",
-          "publisher": "Yakima Herald-Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT38CzwtC2YXveBJd1LbgdKZAyEw-NNWP_jvx4N8l3qUohgTtYNpv_26a0N964"
-        }
-      ]
-    },
-    {
       "query": "attack on titan",
       "approx_searches": "200+",
       "published_at": "2026-12-01T06:10:00Z",
       "related_news_urls": [
         "https://screenrant.com/attack-on-titan-3-demo-december-2026/",
-        "https://foro3d.com/en/2026/noviembre/aot-3-llega-el-10-de-diciembre-con-requisitos-de-pc-y-nuevo-video-de-g.html",
-        "https://nintendoeverything.com/attack-on-titan-3-getting-a-demo-on-nintendo-switch-2/"
+        "https://nintendoeverything.com/attack-on-titan-3-getting-a-demo-on-nintendo-switch-2/",
+        "https://digg.com/gaming/djkopxa2"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSusXqCN6KInSxuru9mQLh2QotJmlQfpDto4VdkyrB2qrPvZ_BdesAhMU2_JTY",
       "image_credit": "ScreenRant",
@@ -131,18 +201,53 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSusXqCN6KInSxuru9mQLh2QotJmlQfpDto4VdkyrB2qrPvZ_BdesAhMU2_JTY"
         },
         {
-          "url": "https://foro3d.com/en/2026/noviembre/aot-3-llega-el-10-de-diciembre-con-requisitos-de-pc-y-nuevo-video-de-g.html",
-          "title": "A.O.T. 3 arrives on December 10 with PC requirements and new gameplay video",
-          "publisher": "Foro3D",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzZpL6HDBoPTwD8JSQwGcbroFooy0TZqW1CTswWrA8dL8WwkrN_NCBSHHvgCk"
-        },
-        {
           "url": "https://nintendoeverything.com/attack-on-titan-3-getting-a-demo-on-nintendo-switch-2/",
           "title": "Attack on Titan 3 getting a demo on Nintendo Switch 2",
           "publisher": "Nintendo Everything",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoke5NcMmhFrQQep58kosGklhdFuglJwETsrdyxJyeEBJhpslDoSWeeuIkJt8"
+        },
+        {
+          "url": "https://digg.com/gaming/djkopxa2",
+          "title": "Attack on Titan 3 demo launches December 1, Gematsu reports",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyjr7dJYOkNJ2TaqW5g_pZIwzh94mJhSERnoDgZ5uN1hlZW_AlJnInLdC_E9M"
+        }
+      ]
+    },
+    {
+      "query": "la times",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T06:10:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
+        "https://www.status.news/p/apple-newsmax-siri-ai-partnership-deal",
+        "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjP3HaeQz3nT794CDJF2HdGeIXlVTV81doK-kd6m-nU3vUfPair41R0gSeVA8",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
+          "title": "Apple taps news publishers to power responses from Siri AI",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjP3HaeQz3nT794CDJF2HdGeIXlVTV81doK-kd6m-nU3vUfPair41R0gSeVA8"
+        },
+        {
+          "url": "https://www.status.news/p/apple-newsmax-siri-ai-partnership-deal",
+          "title": "Apple’s Rotten Source",
+          "publisher": "Status",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLUv20gNL4jswCojqXawh_xA4vOPIVHicWBb6d7QpVhyd0wMxvGGOjeeKZVoI"
+        },
+        {
+          "url": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+          "title": "Apple Pays Publishers From a Revenue Pool to Improve its Siri AI News Answers",
+          "publisher": "The Information",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJ2UFlCi_l47qHQGIYW5rETvyPVH5aFggXQQhr2XKyoVJ6X6P2RbWcxgLJq5s"
         }
       ]
     },
@@ -183,7 +288,7 @@
     },
     {
       "query": "floyd mayweather",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T05:40:00Z",
       "related_news_urls": [
         "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
@@ -248,111 +353,6 @@
           "publisher": "Daily Express",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwNo5WD49sxTc4AxLP1crFUAIEdRr6BXSzEEZB1lFKnTnEcQ2QKzYBJy1j1yA"
-        }
-      ]
-    },
-    {
-      "query": "supreme court assault weapons ban",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T05:30:00Z",
-      "related_news_urls": [
-        "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
-        "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-        "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo6xypJ1DUs_OqrmnebPgWn_Ir4hAA-Z73C1vcg4pUMeD1q79U3B2Ix4xPn54",
-      "image_credit": "Axios",
-      "news": [
-        {
-          "url": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
-          "title": "What's at stake in the Supreme Court's review of AR-15 bans",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo6xypJ1DUs_OqrmnebPgWn_Ir4hAA-Z73C1vcg4pUMeD1q79U3B2Ix4xPn54"
-        },
-        {
-          "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-          "title": "WATCH: The Supreme Court case that could change America’s gun laws",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTudQFvW3D-Rm8ERxoQ-U-9BJWn3PvhRVn0uwK0hOJItPbZdLqVQ7hg0Zl9vuo"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/supreme-court/ar-15s-banned-debate-rages-big-week-supreme-court-rcna612059",
-          "title": "Should AR-15s be banned? Debate rages in a big week for the Supreme Court.",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkhViUr18SmOqT8hhEkbbo13UZZQV6qF5HODxVCCDLnvk34SfpboNg3EeZHV4"
-        }
-      ]
-    },
-    {
-      "query": "disneyland",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T05:30:00Z",
-      "related_news_urls": [
-        "https://abc7.com/post/enter-chance-win-4-pack-disneyland-resort-1-day-park-tickets/20059694/",
-        "https://www.audacy.com/kfrog/contests/the-holidays-begin-here-2678422251",
-        "https://www.movin925.com/rewards/242192"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlVAP_Rk48tJKWQPz-i4LUvHF2X50inAFSG8j7et8xnRjaTSKCQxRB25z3dWY",
-      "image_credit": "ABC7 Los Angeles",
-      "news": [
-        {
-          "url": "https://abc7.com/post/enter-chance-win-4-pack-disneyland-resort-1-day-park-tickets/20059694/",
-          "title": "Enter for your chance to win a 4-pack of DISNEYLAND® Resort 1-Day, 1-Park tickets!",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlVAP_Rk48tJKWQPz-i4LUvHF2X50inAFSG8j7et8xnRjaTSKCQxRB25z3dWY"
-        },
-        {
-          "url": "https://www.audacy.com/kfrog/contests/the-holidays-begin-here-2678422251",
-          "title": "The Holidays Begin Here",
-          "publisher": "Audacy",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNRxzcy1FRji0pTX9Zn1ImbXCyt1YZLH4PxdSELih2sPL_mcbg9M78Cck3ZMc"
-        },
-        {
-          "url": "https://www.movin925.com/rewards/242192",
-          "title": "Reward Details",
-          "publisher": "MOViN 92.5",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvbHwAydt8ukCDAGkw6zv2ZaOO3JCdL9d2DXpD9__lDHwotawseyZU75gUAzM"
-        }
-      ]
-    },
-    {
-      "query": "dc studios executive leadership change",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T05:30:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66133933/?ref_=int_nwr_1",
-        "https://www.yahoo.com/entertainment/movies/articles/dc-fans-expecting-huge-batman-184539647.html",
-        "https://www.ign.com/articles/james-gunn-and-peter-safrans-last-day-as-the-bosses-of-dc-studios-is-today-so-how-well-did-they-do-in-the-job"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT7Gg_qcz82r2a3f-csmFFj6oEYDDBtDdEZ-H8KCx8UBqY-OEPLWcuLNiZtgw",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66133933/?ref_=int_nwr_1",
-          "title": "Jeremy Latcham Becomes DC Studios CEO Tomorrow: These Are The 5 Announcements He Must Make",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTT7Gg_qcz82r2a3f-csmFFj6oEYDDBtDdEZ-H8KCx8UBqY-OEPLWcuLNiZtgw"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/dc-fans-expecting-huge-batman-184539647.html",
-          "title": "DC Fans Are Expecting Huge Batman & Wonder Woman Movie Updates Tomorrow, Here’s Why",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa6OdmyGKjRlKiIc_vhn041_u25TL7fkgRBTELdKDXLwx5UrqXsdYD0Bj3eQo"
-        },
-        {
-          "url": "https://www.ign.com/articles/james-gunn-and-peter-safrans-last-day-as-the-bosses-of-dc-studios-is-today-so-how-well-did-they-do-in-the-job",
-          "title": "James Gunn and Peter Safran's Last Day as the Bosses of DC Studios Is Today, So How Well Did They Do in the Job?",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREYk6EN_bTmNf0u7GgFyrje3YKVxIwxgcy_nSgjAxg0h1Cc76Znm08-tYe7Zs"
         }
       ]
     }
