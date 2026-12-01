@@ -3,16 +3,210 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T02:39:50.579745Z",
+  "checked_at": "2026-12-01T03:01:47.318694Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "lisa salters",
+      "query": "laura rutledge",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T02:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/29-must-see-photos-laura-153000333.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTM3zQ6oI5hi_2_jBft78vYD_UhgrSAAWB7x4ffHxSQ0nOdQC_U97G2OQKQAw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/29-must-see-photos-laura-153000333.html",
+          "title": "29 Must-See Photos From Laura Rutledge's Rise From Miss Florida to ESPN Star",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTM3zQ6oI5hi_2_jBft78vYD_UhgrSAAWB7x4ffHxSQ0nOdQC_U97G2OQKQAw"
+        }
+      ]
+    },
+    {
+      "query": "sol ruca",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T02:40:00Z",
+      "related_news_urls": [
+        "https://www.wwe.com/shows/raw/2026-11-30",
+        "https://bleacherreport.com/liveblogs/25539387-wwe-raw-live-updates-results-and-highlights-after-survivor-series-wargames-2026",
+        "https://sports.yahoo.com/wrestling/live/wwe-raw-live-results-nov-30-updates-grades-for-tonights-raw-after-survivor-series-211500782.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYb1BjKMRONX978eYrlrSBZnI6KA1sc5MAtLpf5Bb-Qz4ufcoO-0ei86TIONo",
+      "image_credit": "WWE",
+      "news": [
+        {
+          "url": "https://www.wwe.com/shows/raw/2026-11-30",
+          "title": "Raw preview, Nov. 30, 2026: Will World Heavyweight Champion Roman Reigns continue the war alone?",
+          "publisher": "WWE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYb1BjKMRONX978eYrlrSBZnI6KA1sc5MAtLpf5Bb-Qz4ufcoO-0ei86TIONo"
+        },
+        {
+          "url": "https://bleacherreport.com/liveblogs/25539387-wwe-raw-live-updates-results-and-highlights-after-survivor-series-wargames-2026",
+          "title": "WWE Raw Live Updates, Results and Highlights After Survivor Series WarGames 2026",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAzKtVNqE0shNiB86scofi4n8lD5HsZ0NI4GFwZ06zhUvTSSgeAYkkeGDVaxk"
+        },
+        {
+          "url": "https://sports.yahoo.com/wrestling/live/wwe-raw-live-results-nov-30-updates-grades-for-tonights-raw-after-survivor-series-211500782.html",
+          "title": "WWE Raw live results (Nov. 30): Updates, grades for tonight's Raw after Survivor Series",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWj3rjfxlHAPPRI1lAe5Nz-S0MlWIb1bICUbXV6ywcVRRWQqnIYmWBoQXqTz4"
+        }
+      ]
+    },
+    {
+      "query": "apple pay down",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T02:30:00Z",
+      "related_news_urls": [
+        "https://gvwire.com/2026/11/30/apple-pay-goes-down-for-thousands-downdetector-shows/",
+        "https://www.technobezz.com/news/apple-service-incident-37e0dd04",
+        "https://foro3d.com/en/2026/noviembre/apple-sufre-un-fallo-multihora-en-icloud-app-store-y-apple-pay-el-17-d.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOYMvDJXCN2BVxoBAMProRkKu9TM4qJAxe-VuMvGNCUxGYeuiyclyW_dMPo6M",
+      "image_credit": "GV Wire",
+      "news": [
+        {
+          "url": "https://gvwire.com/2026/11/30/apple-pay-goes-down-for-thousands-downdetector-shows/",
+          "title": "Apple Pay Goes Down for Thousands, Downdetector Shows",
+          "publisher": "GV Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOYMvDJXCN2BVxoBAMProRkKu9TM4qJAxe-VuMvGNCUxGYeuiyclyW_dMPo6M"
+        },
+        {
+          "url": "https://www.technobezz.com/news/apple-service-incident-37e0dd04",
+          "title": "Apple Reports Apple Cash Issue",
+          "publisher": "Technobezz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK_aYnfLnFnuayYsI7MJbmUKOJlVBgCH5BhxiCmerXfbv5g8tIt4tZt6WbjZ0"
+        },
+        {
+          "url": "https://foro3d.com/en/2026/noviembre/apple-sufre-un-fallo-multihora-en-icloud-app-store-y-apple-pay-el-17-d.html",
+          "title": "Apple suffers a multi-hour outage on iCloud, App Store and Apple Pay on November 17",
+          "publisher": "Foro3D",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxNVJlZ791Vc8FHbWnhKYq-g3Sb_2sbrCh-wrpQJ89e9J_t1rZXqKJlIxyHxA"
+        }
+      ]
+    },
+    {
+      "query": "baylor scheierman",
       "approx_searches": "500+",
+      "published_at": "2026-12-01T02:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/bos-starts-white-baylor-walsh-tatum-queta",
+        "https://www.rotowire.com/basketball/headlines/baylor-scheierman-news-entering-starting-five-541796",
+        "https://www.cbssports.com/fantasy/basketball/news/celtics-jordan-walsh-starting-monday/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnLe_4-fKycRXtKydUfnxLDF2PDk3wHivU4u8BRVaTsSuSM-xwGPOpjl7gDTg",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/bos-starts-white-baylor-walsh-tatum-queta",
+          "title": "BOS starts White, Baylor, Walsh, Tatum, Queta",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnLe_4-fKycRXtKydUfnxLDF2PDk3wHivU4u8BRVaTsSuSM-xwGPOpjl7gDTg"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/baylor-scheierman-news-entering-starting-five-541796",
+          "title": "Baylor Scheierman News: Entering starting five",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxGiapxoEgYAV3EWNGdlNyODq2YtFbrpHOcfYZJ0Kb6Hx_E83EVliLb-uSJ6k"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/celtics-jordan-walsh-starting-monday/",
+          "title": "Celtics' Jordan Walsh: Starting Monday",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVjGck0sgX95QWKo8aDhGX6KT72_uwuA6mkBBHBBQy0lkZfmCM3E3tX0Wz-Zk"
+        }
+      ]
+    },
+    {
+      "query": "m. night shyamalan",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T02:30:00Z",
+      "related_news_urls": [
+        "https://collider.com/m-night-shyamalan-after-earth-streaming-prime-video-november-2026/",
+        "https://www.imdb.com/news/ni66132734/?ref_=nmnw_art_perm",
+        "https://fandomwire.com/m-night-shyamalan-remain-trailer-10-million-views-youtube/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ150BVGb1glBasmjMWjUaqOq8VDp3Nb9NSNUj4pKinIWrBYv1IYMFHxBCXWrA",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/m-night-shyamalan-after-earth-streaming-prime-video-november-2026/",
+          "title": "M. Night Shyamalan’s Post-Apocalyptic Sci-Fi Adventure Officially Lands on Prime Video",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ150BVGb1glBasmjMWjUaqOq8VDp3Nb9NSNUj4pKinIWrBYv1IYMFHxBCXWrA"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66132734/?ref_=nmnw_art_perm",
+          "title": "M. Night Shyamalan’s ‘The Sixth Sense’ Successor Quietly Hits 10 Million Views",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQZ08pm5zdfwItPksXh7IjNFgK84RNoeaMwfbN7fURsmTIrmPWtQOmXLIw1p8"
+        },
+        {
+          "url": "https://fandomwire.com/m-night-shyamalan-remain-trailer-10-million-views-youtube/",
+          "title": "M. Night Shyamalan’s ‘The Sixth Sense’ Successor Quietly Hits 10 Million Views",
+          "publisher": "FandomWire",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "mitchell evans",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-01T02:20:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/bucky-irving-s-spinning-36-yard-run-places-the-bucs-inside-carolina-territory",
+        "https://sports.yahoo.com/nfl/article/mvp-brock-purdy-49ers-next-super-bowl-champions-its-all-on-the-table-now-for-san-francisco-061109556.html",
+        "https://www.si.com/nfl/week-11-nfl-takeaways-49ers-best-team-kyle-shanahan-era"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmy6g2hodWcbRwMXDIElWy5vBONyct-2yJ6SRPo4s69adRQxULmchmI6rvAZg",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/videos/bucky-irving-s-spinning-36-yard-run-places-the-bucs-inside-carolina-territory",
+          "title": "Tampa Bay Buccaneers running back Bucky Irving’s spinning 36-yard run places the Bucs inside Carolina territory",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmy6g2hodWcbRwMXDIElWy5vBONyct-2yJ6SRPo4s69adRQxULmchmI6rvAZg"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/article/mvp-brock-purdy-49ers-next-super-bowl-champions-its-all-on-the-table-now-for-san-francisco-061109556.html",
+          "title": "MVP Brock Purdy? 49ers next Super Bowl champions? It's all on the table now for San Francisco",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOaTN-8L27Eg256M7tUj5aqSSQQWgm3OgMpD3jDNC4tm2rvMUndZRJfJv8Lh8"
+        },
+        {
+          "url": "https://www.si.com/nfl/week-11-nfl-takeaways-49ers-best-team-kyle-shanahan-era",
+          "title": "Week 11 NFL Takeaways: 49ers Could Have Their Best Team of the Kyle Shanahan Era",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7tajzBN9IgdT1pyCMGF0oWXBPl3ofbhWPBuIY0NDtLTNSRL_xziCWhewDStA"
+        }
+      ]
+    },
+    {
+      "query": "lisa salters",
+      "approx_searches": "1000+",
       "published_at": "2026-12-01T02:20:00Z",
       "related_news_urls": [
         "https://www.usatoday.com/story/sports/media/2026/11/30/lisa-salters-barefoot-monday-night-football-week-12/93024462007/",
-        "https://www.newsbreak.com/the-mirror-us-1900780/5039538712087-espn-s-lisa-salters-goes-barefoot-on-mnf-in-support-of-very-noble-initiative",
+        "https://suaragarut.id/en/salters-barefoot-child-homelessness",
         "https://www.themirror.com/sport/american-football/lisa-salters-barefoot-mnf-charity-2125597"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9zVQjKeuqSyAxq5O2ZgbmZjA34E14dHFWp1dPpQJI-G8YYo5ybH-eahMF4tU",
@@ -26,11 +220,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9zVQjKeuqSyAxq5O2ZgbmZjA34E14dHFWp1dPpQJI-G8YYo5ybH-eahMF4tU"
         },
         {
-          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5039538712087-espn-s-lisa-salters-goes-barefoot-on-mnf-in-support-of-very-noble-initiative",
-          "title": "ESPN's Lisa Salters goes barefoot on MNF in support of very noble initiative",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://suaragarut.id/en/salters-barefoot-child-homelessness",
+          "title": "Lisa Salters Goes Barefoot on ESPN to Highlight Child Homelessness",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcPGVg9SCKvzhJsxQkLmcWdcajnRBq6ZStLXJzCDj_XvPAvc4rnwnqMhnLkAo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEO4zVklTi3MDH3vuBmvkVqnpgVIVe5QwYaz4gMDaAnzMXhv-BpZdnn2ezUn0"
         },
         {
           "url": "https://www.themirror.com/sport/american-football/lisa-salters-barefoot-mnf-charity-2125597",
@@ -42,8 +236,43 @@
       ]
     },
     {
+      "query": "nicole eggert",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T02:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/baywatch-nicole-eggert-offers-health-134753598.html",
+        "https://www.newsbreak.com/ok-magazine-561398/5038825039491-baywatch-alum-nicole-eggert-says-her-cancer-is-a-forever-thing-despite-clear-scans-years-after-diagnosis-i-have-good-days-and-bad-days",
+        "https://www.mandatory.com/celebrities/1903325-nicole-eggert-heartbreaking-truth-breast-cancer-battle"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCHbMaZBYg38vbs5jiaLUAzB73OXEfWSgs97JF5ltiQNqJsYFlvErSyOYLDV8",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/baywatch-nicole-eggert-offers-health-134753598.html",
+          "title": "Baywatch’s Nicole Eggert Offers Health Update Amid Breast Cancer Battle: ‘It’s a Forever Thing’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCHbMaZBYg38vbs5jiaLUAzB73OXEfWSgs97JF5ltiQNqJsYFlvErSyOYLDV8"
+        },
+        {
+          "url": "https://www.newsbreak.com/ok-magazine-561398/5038825039491-baywatch-alum-nicole-eggert-says-her-cancer-is-a-forever-thing-despite-clear-scans-years-after-diagnosis-i-have-good-days-and-bad-days",
+          "title": "‘Baywatch’ Alum Nicole Eggert Says Her Cancer Is a ‘Forever Thing’ Despite Clear Scans Years After Diagnosis: ‘I Have Good Days and Bad Days’",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqX0U8FSUt33_gIAog-KBceqBAo9EBpmFmhgopG2spraEyciwVA0rXW49dyu0"
+        },
+        {
+          "url": "https://www.mandatory.com/celebrities/1903325-nicole-eggert-heartbreaking-truth-breast-cancer-battle",
+          "title": "Baywatch Star Nicole Eggert Doesn’t Sugarcoat Life With Breast Cancer",
+          "publisher": "Crave Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoKtreZBFD3Lah3DBkK5_aonX6P-awYJ9I5SwyZPqJ69NIWPB9QaU20vys714"
+        }
+      ]
+    },
+    {
       "query": "insurer",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-01T02:20:00Z",
       "related_news_urls": [
         "https://fortune.com/2026/11/29/magic-johnson-mark-walter-dodgers-owner-federal-investigation/",
@@ -82,8 +311,8 @@
       "published_at": "2026-12-01T02:20:00Z",
       "related_news_urls": [
         "https://pippenainteasy.com/bulls-should-buy-low-reed-sheppard-give-caleb-wilson-co-star-needs",
-        "https://spacecityscoop.com/if-rockets-turn-reed-sheppard-into-ty-jerome-should-say-yes-right-away",
-        "https://www.espn.com/nba/recap/_/gameId/401910037"
+        "https://www.espn.com/nba/recap/_/gameId/401910037",
+        "https://www.inquirer.com/sixers/sixers-joel-embiid-backup-center-blazers-20261124.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZyCT2CD99-nbDu5i7wVZmlEWHcB3y0cnlwqepL34xPYOWPT3TD-mgZNmMiWc",
       "image_credit": "Pippen Ain't Easy",
@@ -96,255 +325,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZyCT2CD99-nbDu5i7wVZmlEWHcB3y0cnlwqepL34xPYOWPT3TD-mgZNmMiWc"
         },
         {
-          "url": "https://spacecityscoop.com/if-rockets-turn-reed-sheppard-into-ty-jerome-should-say-yes-right-away",
-          "title": "If Rockets can turn Reed Sheppard into Ty Jerome they should say yes right away",
-          "publisher": "Space City Scoop",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9aTVR18swf_xJduQsuA6qbQj2Rhi_PvmZ5dNxgc0gUMuMuG8iJGWTy-JMspw"
-        },
-        {
           "url": "https://www.espn.com/nba/recap/_/gameId/401910037",
           "title": "Trail Blazers 128-111 76ers (Nov 23, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrORrXrSY-eQyycSi5CRCZ9KEpJW643aSsBo9ynr5CIv1Eif7WpwkXUAo65No"
-        }
-      ]
-    },
-    {
-      "query": "pelicans vs kings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T02:10:00Z",
-      "related_news_urls": [
-        "https://kingsherald.com/game-preview/kings-vs-pelicans-preview-alone-at-the-bottom/",
-        "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-sacramento-210400655.html",
-        "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-sacramento-kings-prediction-odds-6019876/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yweAfOlEsYKjCP8Z1pz_UvPEzGefsq_OqhB_HuRT7hcmrImogl-bYbT1bCo",
-      "image_credit": "The Kings Herald",
-      "news": [
-        {
-          "url": "https://kingsherald.com/game-preview/kings-vs-pelicans-preview-alone-at-the-bottom/",
-          "title": "Kings vs. Pelicans Preview: Alone at the bottom",
-          "publisher": "The Kings Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yweAfOlEsYKjCP8Z1pz_UvPEzGefsq_OqhB_HuRT7hcmrImogl-bYbT1bCo"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-sacramento-210400655.html",
-          "title": "Darius Acuff Jr. leads Sacramento Kings into pivotal clash with Pelicans",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.inquirer.com/sixers/sixers-joel-embiid-backup-center-blazers-20261124.html",
+          "title": "Sixers have a backup center problem. They need to solve it at whatever the cost. | David Murphy",
+          "publisher": "Inquirer.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqSwZ_8WWKg3bTf_JA30I6ToR3KleOdygbdG7vn5nuTSO_3-YmAUD_wAbmrE8"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-sacramento-kings-prediction-odds-6019876/",
-          "title": "New Orleans Pelicans vs Sacramento Kings Prediction, Picks & Odds | NBA Monday",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Iq8AHhZvo-PWHfexHj_azAOq9pNt__daHgKOhtxx8G0qx7geQ7OJWcBJYrI"
-        }
-      ]
-    },
-    {
-      "query": "malin akerman",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T02:10:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/style/2026/11/28/is-hunting-wives-sly-feminist-masterpiece-or-dumbest-show-tv/",
-        "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-malin-akerman-brittany-snow-interview",
-        "https://www.forbes.com/sites/paultassi/2026/11/30/netflixs-best-returning-show-has-a-90-rotten-tomatoes-score/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSquJERON846BIMu-_De1VA0DtJvcTQTyqDj76OxuYe2V4ljIINfbCTCcbOZqI",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/style/2026/11/28/is-hunting-wives-sly-feminist-masterpiece-or-dumbest-show-tv/",
-          "title": "Column | Is ‘Hunting Wives’ a sly feminist masterpiece or the dumbest show on TV?",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSquJERON846BIMu-_De1VA0DtJvcTQTyqDj76OxuYe2V4ljIINfbCTCcbOZqI"
-        },
-        {
-          "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-malin-akerman-brittany-snow-interview",
-          "title": "Malin Akerman and Brittany Snow Take You Behind the Scenes of The Hunting Wives",
-          "publisher": "Netflix",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxeN8l1yR3qg_oSqCLRnXPzjtCJ8oJgzgPqGarNbd1Zi2smDBZdOuXueeYrsA"
-        },
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/11/30/netflixs-best-returning-show-has-a-90-rotten-tomatoes-score/",
-          "title": "Netflix’s Best Returning Show Has A 90% Rotten Tomatoes Score",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfykbQPMQGNo-SQPnOWofzFx1sXAHLocBloRd11Rua_KQQJKDi9vQMJLT-_IE"
-        }
-      ]
-    },
-    {
-      "query": "isaiah joe",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T02:10:00Z",
-      "related_news_urls": [
-        "https://pistonpowered.com/pistons-got-steal-offseason-isaiah-joe",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/isaiah-joe-has-23-points-four-threes-in-loss",
-        "https://ca.sports.yahoo.com/news/detroit-pistons-isaiah-joe-provides-120054412.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhhoT65KyybzsIIsBePPuDFP_Fd1OTB3aaD9OiJEZXcJOXKa9Obe63_xrNLnM",
-      "image_credit": "PistonPowered",
-      "news": [
-        {
-          "url": "https://pistonpowered.com/pistons-got-steal-offseason-isaiah-joe",
-          "title": "Pistons got the steal of the offseason with Isaiah Joe",
-          "publisher": "PistonPowered",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhhoT65KyybzsIIsBePPuDFP_Fd1OTB3aaD9OiJEZXcJOXKa9Obe63_xrNLnM"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/isaiah-joe-has-23-points-four-threes-in-loss",
-          "title": "Isaiah Joe has 23 points, four threes in loss",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTofIqe1JdAQZAbrq92tjI3BFVQ0zKI_VuV4gqXWMcnoWsTdSg8GMH711kViqQ"
-        },
-        {
-          "url": "https://ca.sports.yahoo.com/news/detroit-pistons-isaiah-joe-provides-120054412.html",
-          "title": "Detroit Pistons: Isaiah Joe Provides Spark Vs. Magic With 23 Points Off The Bench",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHqviXGaCn0Jr5AHGNvZrL02Xl9zMuaFGHgcSt433A95DZKl5ktHfXuHsPw2g"
-        }
-      ]
-    },
-    {
-      "query": "chad gable",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T02:10:00Z",
-      "related_news_urls": [
-        "https://www.fightful.com/wrestling/chad-gable-on-a-potential-aaa-return-i-will-pick-and-choose-very-carefully-the-time-and-place-for-the-return-i-have-to-go-back/",
-        "https://411mania.com/wrestling/chad-gable-change-fortunes-2026-meant-work-out-this-way/",
-        "https://www.f4wonline.com/news/wwe/chad-gable-says-he-owes-it-to-aaa-fans-to-return-sooner-than-later/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh-XRIfgqE1LiGjqNqTpLlOYzylqNwWAIP0VMAA8QoTrmaileW5-SBw0gKoLQ",
-      "image_credit": "Fightful",
-      "news": [
-        {
-          "url": "https://www.fightful.com/wrestling/chad-gable-on-a-potential-aaa-return-i-will-pick-and-choose-very-carefully-the-time-and-place-for-the-return-i-have-to-go-back/",
-          "title": "Chad Gable On A Potential AAA Return: I Will Pick And Choose Very Carefully The Time And Place For The Return, I Have To Go Back",
-          "publisher": "Fightful",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh-XRIfgqE1LiGjqNqTpLlOYzylqNwWAIP0VMAA8QoTrmaileW5-SBw0gKoLQ"
-        },
-        {
-          "url": "https://411mania.com/wrestling/chad-gable-change-fortunes-2026-meant-work-out-this-way/",
-          "title": "Chad Gable Looks Back At His Change Of Fortunes In 2026: ‘It Was Meant To Work Out This Way’",
-          "publisher": "411Mania.",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRln93iEyPSpkMITOtkKiVmp4b2i-XM_tKB9fwaZN6MLYcZHA0yiQ7YEpnFnLM"
-        },
-        {
-          "url": "https://www.f4wonline.com/news/wwe/chad-gable-says-he-owes-it-to-aaa-fans-to-return-sooner-than-later/",
-          "title": "Chad Gable says he owes it to AAA fans to return ‘sooner than later’",
-          "publisher": "F4W/WON",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDMWoWD1Cmepr6t-UY2AfXXpWZUNi1YhLpdCJQ4ct5DacXgTmJXleDmNm671o"
-        }
-      ]
-    },
-    {
-      "query": "genie bouchard",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T02:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/genie-bouchard-catches-attention-virgin-002917474.html",
-        "https://www.yahoo.com/entertainment/celebrity/articles/mason-rudolph-girlfriend-steelers-qb-194700019.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqn0gOZpJdPpCSDop4FTWiPUAXoQgpwtrxiNGTk8P1nuosI-tNA6E-In569Ao",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/genie-bouchard-catches-attention-virgin-002917474.html",
-          "title": "Genie Bouchard catches attention in Virgin Islands vacation swimsuit photos",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqn0gOZpJdPpCSDop4FTWiPUAXoQgpwtrxiNGTk8P1nuosI-tNA6E-In569Ao"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/mason-rudolph-girlfriend-steelers-qb-194700019.html",
-          "title": "Mason Rudolph Girlfriend: Steelers QB’s Full Dating History Includes Genie Bouchard",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSguJrQkpS7xfLpTXSGkV8BWgbMnKbQ_Bvfvft0q32sRHGzLPOPSLPlrHSj2TM"
-        }
-      ]
-    },
-    {
-      "query": "pharmaceutical",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T02:10:00Z",
-      "related_news_urls": [
-        "https://whatnow.com/philadelphia/real-estate/a-500-million-pharmaceutical-project-is-bringing-500-jobs-to-the-philadelphia-area/",
-        "https://www.delawarebusinessnow.com/archives/middletown-pharma-plant-removed-from-pentagon-blacklist/article_8a02e5af-bacf-4c55-8cf8-996fc88b69ff.html",
-        "https://megaproject.com/news/factory/wuxi-apptec-begins-operations-at-500m-delaware-facility"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPI_9X4e5QKaX2PFzyvIboY9gQK5-8lytcRbCFrgrOhaevupWzg-9ofX63_Rs",
-      "image_credit": "WhatNow",
-      "news": [
-        {
-          "url": "https://whatnow.com/philadelphia/real-estate/a-500-million-pharmaceutical-project-is-bringing-500-jobs-to-the-philadelphia-area/",
-          "title": "A $500 Million Pharmaceutical Project Is Bringing 500 Jobs to the Philadelphia Area",
-          "publisher": "WhatNow",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPI_9X4e5QKaX2PFzyvIboY9gQK5-8lytcRbCFrgrOhaevupWzg-9ofX63_Rs"
-        },
-        {
-          "url": "https://www.delawarebusinessnow.com/archives/middletown-pharma-plant-removed-from-pentagon-blacklist/article_8a02e5af-bacf-4c55-8cf8-996fc88b69ff.html",
-          "title": "Middletown pharma plant removed from Pentagon blacklist",
-          "publisher": "Delaware Business Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn0dAOEWxT5Y2xJXFcmk5V_Q0_xqm5ixDr0lc-rs4xod5G_DNRmcK0ZIllSQ8"
-        },
-        {
-          "url": "https://megaproject.com/news/factory/wuxi-apptec-begins-operations-at-500m-delaware-facility",
-          "title": "WuXi AppTec begins operations at $500M Delaware facility",
-          "publisher": "megaproject.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcq1OqIwF950rKnMy0dYMTVVTgDDRNY1MgBgNo1DvQkL8DuQiO73mYazVIk2I"
-        }
-      ]
-    },
-    {
-      "query": "jose caballero",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T02:00:00Z",
-      "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/11/mariners-to-reacquire-jose-caballero-from-yankees.html",
-        "https://heavy.com/sports/mlb/new-york-yankees/trade-jose-caballero-mariners-2-pitchers/",
-        "https://ahoramismo.com/deportes/mlb/new-york-yankees/new-york-yankees-cambian-a-jose-caballero-por-2-lanzadores/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQziVj0kKQOcnUD_Ob9zoco2RCIeLGF1jTOBODadmJgJAmNDsl9_wF48WP4sws",
-      "image_credit": "MLB Trade Rumors",
-      "news": [
-        {
-          "url": "https://www.mlbtraderumors.com/2026/11/mariners-to-reacquire-jose-caballero-from-yankees.html",
-          "title": "Mariners To Reacquire José Caballero From Yankees",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQziVj0kKQOcnUD_Ob9zoco2RCIeLGF1jTOBODadmJgJAmNDsl9_wF48WP4sws"
-        },
-        {
-          "url": "https://heavy.com/sports/mlb/new-york-yankees/trade-jose-caballero-mariners-2-pitchers/",
-          "title": "MLB TRADE: New York Yankees Sending José Caballero to Mariners For 2 Pitchers",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD1Vu6WozgnP-bj_WObuTQupYfzhPuzAkPh2xGH9cIuLDx99AOe9-xwuOjgyo"
-        },
-        {
-          "url": "https://ahoramismo.com/deportes/mlb/new-york-yankees/new-york-yankees-cambian-a-jose-caballero-por-2-lanzadores/",
-          "title": "New York Yankees cambian a José Caballero por 2 lanzadores",
-          "publisher": "AhoraMismo.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRimB9-a8b3TOg_AsMzMCHkP8YzGIvksB81wWl7hz65_MPPJHTYvO89DNQgvlM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeV_5ExaZ8Y-VQ9B0qwHS9vkrzXdsMv3S7Fri-izn6tdO627pkUljVAtO56EE"
         }
       ]
     }
