@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T02:02:02.257770Z",
+  "checked_at": "2026-12-01T02:39:50.579745Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jaelan phillips",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T01:40:00Z",
+      "query": "lisa salters",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T02:20:00Z",
       "related_news_urls": [
-        "https://www.panthers.com/news/small-changes-in-jaelan-phillips-routine-are-making-a-big-difference-for-panthers-blueprint",
-        "https://sports.yahoo.com/nfl/articles/jaelan-phillips-reveals-routine-2026-024204046.html",
-        "https://www.panthers.com/video/panthers-blueprint-7-days-with-jaelan-phillips-s4e3-x6324"
+        "https://www.usatoday.com/story/sports/media/2026/11/30/lisa-salters-barefoot-monday-night-football-week-12/93024462007/",
+        "https://www.newsbreak.com/the-mirror-us-1900780/5039538712087-espn-s-lisa-salters-goes-barefoot-on-mnf-in-support-of-very-noble-initiative",
+        "https://www.themirror.com/sport/american-football/lisa-salters-barefoot-mnf-charity-2125597"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQote_fAx2uUpIIT0sEtIzLD3xQCywN6aOEHqfhXhQA17hTjfaicZ3ssQSTg5U",
-      "image_credit": "Panthers.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9zVQjKeuqSyAxq5O2ZgbmZjA34E14dHFWp1dPpQJI-G8YYo5ybH-eahMF4tU",
+      "image_credit": "USA Today",
       "news": [
         {
-          "url": "https://www.panthers.com/news/small-changes-in-jaelan-phillips-routine-are-making-a-big-difference-for-panthers-blueprint",
-          "title": "Small changes in Jaelan Phillips routine are making a big difference for Panthers",
-          "publisher": "Panthers.com",
+          "url": "https://www.usatoday.com/story/sports/media/2026/11/30/lisa-salters-barefoot-monday-night-football-week-12/93024462007/",
+          "title": "Why ESPN's Lisa Salters is barefoot for 'Monday Night Football' Week 12",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQote_fAx2uUpIIT0sEtIzLD3xQCywN6aOEHqfhXhQA17hTjfaicZ3ssQSTg5U"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9zVQjKeuqSyAxq5O2ZgbmZjA34E14dHFWp1dPpQJI-G8YYo5ybH-eahMF4tU"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/jaelan-phillips-reveals-routine-2026-024204046.html",
-          "title": "Jaelan Phillips Reveals New Routine for 2026 NFL Season",
+          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5039538712087-espn-s-lisa-salters-goes-barefoot-on-mnf-in-support-of-very-noble-initiative",
+          "title": "ESPN's Lisa Salters goes barefoot on MNF in support of very noble initiative",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcPGVg9SCKvzhJsxQkLmcWdcajnRBq6ZStLXJzCDj_XvPAvc4rnwnqMhnLkAo"
+        },
+        {
+          "url": "https://www.themirror.com/sport/american-football/lisa-salters-barefoot-mnf-charity-2125597",
+          "title": "ESPN's Lisa Salters goes barefoot on MNF in support of very noble initiative",
+          "publisher": "The Mirror US - News, Sports, Celebrities and Showbiz",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtrYzMfPUDz7TTRirnSC1HneWxAVHQajwtppSSQCv8Pn7D4d_HHhOwtMWLgUs"
+        }
+      ]
+    },
+    {
+      "query": "insurer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T02:20:00Z",
+      "related_news_urls": [
+        "https://fortune.com/2026/11/29/magic-johnson-mark-walter-dodgers-owner-federal-investigation/",
+        "https://www.wsj.com/business/media/magic-johnson-mark-walter-federal-probe-a219fc08",
+        "https://mlq.ai/news/magic-johnsons-former-insurer-put-123-billion-into-mark-walter-firms/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpcrdMZzP6UigsXWnhgbNNNXBXmNb9Fr9ouo1RmLqCGsVY14wtF41MWIzggF0",
+      "image_credit": "Fortune",
+      "news": [
+        {
+          "url": "https://fortune.com/2026/11/29/magic-johnson-mark-walter-dodgers-owner-federal-investigation/",
+          "title": "Magic Johnson's former insurer put $12.3 billion into businesses tied to Dodgers owner Mark Walter, who is now under federal investigation",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpcrdMZzP6UigsXWnhgbNNNXBXmNb9Fr9ouo1RmLqCGsVY14wtF41MWIzggF0"
+        },
+        {
+          "url": "https://www.wsj.com/business/media/magic-johnson-mark-walter-federal-probe-a219fc08",
+          "title": "Basketball Made Magic Johnson Famous. Mark Walter Made Him a Billionaire.",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6_JDSaTZOYXR2VyNKfevHEIteomNRdEAixnX_rypHY-sIIru6LFxa3oa5LNA"
+        },
+        {
+          "url": "https://mlq.ai/news/magic-johnsons-former-insurer-put-123-billion-into-mark-walter-firms/",
+          "title": "Magic Johnson's former insurer put $12.3 billion into Mark Walter firms",
+          "publisher": "MLQ.ai",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpPslx4ywmuOaT_5ozVChmsITHOzjX_frzj0uEhf_kFxQCPMzEWMhMBbk9x5I"
+        }
+      ]
+    },
+    {
+      "query": "reed sheppard",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T02:20:00Z",
+      "related_news_urls": [
+        "https://pippenainteasy.com/bulls-should-buy-low-reed-sheppard-give-caleb-wilson-co-star-needs",
+        "https://spacecityscoop.com/if-rockets-turn-reed-sheppard-into-ty-jerome-should-say-yes-right-away",
+        "https://www.espn.com/nba/recap/_/gameId/401910037"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZyCT2CD99-nbDu5i7wVZmlEWHcB3y0cnlwqepL34xPYOWPT3TD-mgZNmMiWc",
+      "image_credit": "Pippen Ain't Easy",
+      "news": [
+        {
+          "url": "https://pippenainteasy.com/bulls-should-buy-low-reed-sheppard-give-caleb-wilson-co-star-needs",
+          "title": "Bulls should buy low on Reed Sheppard to give Caleb Wilson the co-star he needs",
+          "publisher": "Pippen Ain't Easy",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZyCT2CD99-nbDu5i7wVZmlEWHcB3y0cnlwqepL34xPYOWPT3TD-mgZNmMiWc"
+        },
+        {
+          "url": "https://spacecityscoop.com/if-rockets-turn-reed-sheppard-into-ty-jerome-should-say-yes-right-away",
+          "title": "If Rockets can turn Reed Sheppard into Ty Jerome they should say yes right away",
+          "publisher": "Space City Scoop",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9aTVR18swf_xJduQsuA6qbQj2Rhi_PvmZ5dNxgc0gUMuMuG8iJGWTy-JMspw"
+        },
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910037",
+          "title": "Trail Blazers 128-111 76ers (Nov 23, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrORrXrSY-eQyycSi5CRCZ9KEpJW643aSsBo9ynr5CIv1Eif7WpwkXUAo65No"
+        }
+      ]
+    },
+    {
+      "query": "pelicans vs kings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T02:10:00Z",
+      "related_news_urls": [
+        "https://kingsherald.com/game-preview/kings-vs-pelicans-preview-alone-at-the-bottom/",
+        "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-sacramento-210400655.html",
+        "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-sacramento-kings-prediction-odds-6019876/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yweAfOlEsYKjCP8Z1pz_UvPEzGefsq_OqhB_HuRT7hcmrImogl-bYbT1bCo",
+      "image_credit": "The Kings Herald",
+      "news": [
+        {
+          "url": "https://kingsherald.com/game-preview/kings-vs-pelicans-preview-alone-at-the-bottom/",
+          "title": "Kings vs. Pelicans Preview: Alone at the bottom",
+          "publisher": "The Kings Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yweAfOlEsYKjCP8Z1pz_UvPEzGefsq_OqhB_HuRT7hcmrImogl-bYbT1bCo"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/darius-acuff-jr-leads-sacramento-210400655.html",
+          "title": "Darius Acuff Jr. leads Sacramento Kings into pivotal clash with Pelicans",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6IToQivS5TS5_y24h48NVb-5LbTlZkQQJ5gz6FMtBcb_rWryXWJrD0V3PbxE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqSwZ_8WWKg3bTf_JA30I6ToR3KleOdygbdG7vn5nuTSO_3-YmAUD_wAbmrE8"
         },
         {
-          "url": "https://www.panthers.com/video/panthers-blueprint-7-days-with-jaelan-phillips-s4e3-x6324",
-          "title": "Panthers Blueprint: 7 Days With Jaelan Phillips | S4E3",
-          "publisher": "Panthers.com",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-sacramento-kings-prediction-odds-6019876/",
+          "title": "New Orleans Pelicans vs Sacramento Kings Prediction, Picks & Odds | NBA Monday",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSORwEYCeSExv82XgLzf4qb2CCwzsTaT4YqSqcmUdBm9NAPuYxorN9V7l2FQ8g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Iq8AHhZvo-PWHfexHj_azAOq9pNt__daHgKOhtxx8G0qx7geQ7OJWcBJYrI"
         }
       ]
     },
     {
-      "query": "sandro mamukelashvili",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T01:40:00Z",
+      "query": "malin akerman",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T02:10:00Z",
       "related_news_urls": [
-        "https://www.silverscreenandroll.com/lakers-news/129424/lakers-news-sandro-mamukelashvili-flava-flav",
-        "https://lakersnation.com/sandro-mamukelashvili-channeling-kobe-bryant-to-get-out-of-shooting-slump/",
-        "https://lakeshowlife.com/sandro-mamukelashvili-must-snap-slump-before-lakers-regret-talk-grows"
+        "https://www.washingtonpost.com/style/2026/11/28/is-hunting-wives-sly-feminist-masterpiece-or-dumbest-show-tv/",
+        "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-malin-akerman-brittany-snow-interview",
+        "https://www.forbes.com/sites/paultassi/2026/11/30/netflixs-best-returning-show-has-a-90-rotten-tomatoes-score/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtEVZiXo6pJ5TuvSlGfO2mI6CUUlg2c6BXFohZ0i5YGIvtUmgcd40RvBJh7dA",
-      "image_credit": "Silver Screen and Roll",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSquJERON846BIMu-_De1VA0DtJvcTQTyqDj76OxuYe2V4ljIINfbCTCcbOZqI",
+      "image_credit": "The Washington Post",
       "news": [
         {
-          "url": "https://www.silverscreenandroll.com/lakers-news/129424/lakers-news-sandro-mamukelashvili-flava-flav",
-          "title": "Sandro Mamukelashvili was in the gym with Flava Flav trying to break out of his slump",
-          "publisher": "Silver Screen and Roll",
+          "url": "https://www.washingtonpost.com/style/2026/11/28/is-hunting-wives-sly-feminist-masterpiece-or-dumbest-show-tv/",
+          "title": "Column | Is ‘Hunting Wives’ a sly feminist masterpiece or the dumbest show on TV?",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtEVZiXo6pJ5TuvSlGfO2mI6CUUlg2c6BXFohZ0i5YGIvtUmgcd40RvBJh7dA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSquJERON846BIMu-_De1VA0DtJvcTQTyqDj76OxuYe2V4ljIINfbCTCcbOZqI"
         },
         {
-          "url": "https://lakersnation.com/sandro-mamukelashvili-channeling-kobe-bryant-to-get-out-of-shooting-slump/",
-          "title": "Sandro Mamukelashvili Channeling Kobe Bryant To Get Out Of Shooting Slump",
-          "publisher": "Lakers Nation",
+          "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-malin-akerman-brittany-snow-interview",
+          "title": "Malin Akerman and Brittany Snow Take You Behind the Scenes of The Hunting Wives",
+          "publisher": "Netflix",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIvgzd-Rd52L419sPZ3B0z1jF6Op_GO--ie7HHkbSSp1IHQfMgo9nYXBbGDao"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxeN8l1yR3qg_oSqCLRnXPzjtCJ8oJgzgPqGarNbd1Zi2smDBZdOuXueeYrsA"
         },
         {
-          "url": "https://lakeshowlife.com/sandro-mamukelashvili-must-snap-slump-before-lakers-regret-talk-grows",
-          "title": "Sandro Mamukelashvili must snap out of his slump before Lakers regret talk grows",
-          "publisher": "Lake Show Life",
+          "url": "https://www.forbes.com/sites/paultassi/2026/11/30/netflixs-best-returning-show-has-a-90-rotten-tomatoes-score/",
+          "title": "Netflix’s Best Returning Show Has A 90% Rotten Tomatoes Score",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG8cTqAXjFnAqqokCyLZwgaSjM1Os5pt7XUnoCjwsyAkO6WVJcwezxjVHw1I4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfykbQPMQGNo-SQPnOWofzFx1sXAHLocBloRd11Rua_KQQJKDi9vQMJLT-_IE"
         }
       ]
     },
     {
-      "query": "elijah simmons",
+      "query": "isaiah joe",
       "approx_searches": "500+",
-      "published_at": "2026-12-01T01:40:00Z",
+      "published_at": "2026-12-01T02:10:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/fantasy/football/news/buccaneers-elijah-simmons-set-for-mnf/",
-        "https://www.fantasypros.com/nfl/news/622167/elijah-simmons-concussion-nfl-concussion-protocol.php",
-        "https://www.rotowire.com/football/headlines/elijah-simmons-news-set-for-mnf-650724"
+        "https://pistonpowered.com/pistons-got-steal-offseason-isaiah-joe",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/isaiah-joe-has-23-points-four-threes-in-loss",
+        "https://ca.sports.yahoo.com/news/detroit-pistons-isaiah-joe-provides-120054412.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRlfW5CzQ5UKotljfhS7dRXFwY7NWxfZ3BnPj1B105mWPako2xu6ow06hxuq4",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhhoT65KyybzsIIsBePPuDFP_Fd1OTB3aaD9OiJEZXcJOXKa9Obe63_xrNLnM",
+      "image_credit": "PistonPowered",
       "news": [
         {
-          "url": "https://www.cbssports.com/fantasy/football/news/buccaneers-elijah-simmons-set-for-mnf/",
-          "title": "Buccaneers' Elijah Simmons: Set for MNF",
-          "publisher": "CBS Sports",
+          "url": "https://pistonpowered.com/pistons-got-steal-offseason-isaiah-joe",
+          "title": "Pistons got the steal of the offseason with Isaiah Joe",
+          "publisher": "PistonPowered",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRlfW5CzQ5UKotljfhS7dRXFwY7NWxfZ3BnPj1B105mWPako2xu6ow06hxuq4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhhoT65KyybzsIIsBePPuDFP_Fd1OTB3aaD9OiJEZXcJOXKa9Obe63_xrNLnM"
         },
         {
-          "url": "https://www.fantasypros.com/nfl/news/622167/elijah-simmons-concussion-nfl-concussion-protocol.php",
-          "title": "Elijah Simmons (concussion) in NFL concussion protocol",
-          "publisher": "FantasyPros",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/isaiah-joe-has-23-points-four-threes-in-loss",
+          "title": "Isaiah Joe has 23 points, four threes in loss",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcXbhvQO23puiuvP3EiXo0eZYYTxZuoCvagzwsG0ZUDc0PTOZWah-gFPEyZ2U"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTofIqe1JdAQZAbrq92tjI3BFVQ0zKI_VuV4gqXWMcnoWsTdSg8GMH711kViqQ"
         },
         {
-          "url": "https://www.rotowire.com/football/headlines/elijah-simmons-news-set-for-mnf-650724",
-          "title": "Elijah Simmons News: Set for MNF",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREd6sv7j3AuWA9CdZi9Eu8rlHfEkpY2MXYV1mJdvwBySXXApuXRfPIL3754e8"
-        }
-      ]
-    },
-    {
-      "query": "xavier legette",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T01:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/panthers-first-round-pick-put-165218516.html",
-        "https://catcrave.com/6-carolina-panthers-free-agents-dan-morgan-should-already-want-bring-back-2027",
-        "https://sports.yahoo.com/nfl/articles/panthers-must-move-four-players-210004228.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIobYQSfG3pwHqTfv09QBnnCdkb4gjukDB33FV9zs6TYqJNUsrMC2MWhpJcFk",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/panthers-first-round-pick-put-165218516.html",
-          "title": "Panthers’ First-Round Pick Put on Notice Before Week 12",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIobYQSfG3pwHqTfv09QBnnCdkb4gjukDB33FV9zs6TYqJNUsrMC2MWhpJcFk"
-        },
-        {
-          "url": "https://catcrave.com/6-carolina-panthers-free-agents-dan-morgan-should-already-want-bring-back-2027",
-          "title": "6 Panthers free agents Dan Morgan should already want to bring back in 2027",
-          "publisher": "Cat Crave",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8-56Iy-JNTDjzoNyTM4y9-6xzB77XtdsyHyzNvZQMpDLiEj1eTKamRJfH3k8"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/panthers-must-move-four-players-210004228.html",
-          "title": "Panthers Must Move Four Players To Fix 2027 Cap Crunch",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLrmUsxxjPodl5HB4_szUVijZi--6DqV_yFrbErLXeZqK8ngf0Qw67Orlg3xI"
-        }
-      ]
-    },
-    {
-      "query": "canadiens vs mammoth",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T01:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/news/montreal-canadiens-utah-mammoth-game-preview-november-30-2026",
-        "https://www.habseyesontheprize.com/canadiens-mammoth-2026-11-30-game-preview-start-time-tale-of-the-tape-and-how-to-watch-tv-listings/",
-        "https://sports.yahoo.com/nhl/articles/canadiens-vs-mammoth-prediction-pick-130120722.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/news/montreal-canadiens-utah-mammoth-game-preview-november-30-2026",
-          "title": "Canadiens at Mammoth projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://www.habseyesontheprize.com/canadiens-mammoth-2026-11-30-game-preview-start-time-tale-of-the-tape-and-how-to-watch-tv-listings/",
-          "title": "Canadiens @ Mammoth: Game preview, start time, Tale of the Tape, and how to watch",
-          "publisher": "Habs Eyes on the Prize",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXCVf9k0TWJjRCPWwJ_VFdZNuCA5EUTuYzZNdCrbpcs3qdcn2jBTXIJtnoIyM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/canadiens-vs-mammoth-prediction-pick-130120722.html",
-          "title": "Canadiens vs Mammoth Prediction, Pick, NHL Odds for Monday, November 30",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkef_ksqM76gfLuFq-Im5uy5YWWyfaBnFoEOAafKEfliguWWGq7Q56hQ4-OUg"
-        }
-      ]
-    },
-    {
-      "query": "fire tv",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T01:40:00Z",
-      "related_news_urls": [
-        "https://www.gadgetreview.com/streaming-devices-better-than-amazon-fire-tv-stick",
-        "https://www.tomsguide.com/entertainment/streaming-devices/the-best-streaming-devices",
-        "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8r6Wy5bYE8HE6CjZLuTlDszUBg9kV-oV5Oz4lnhTl-vb6Tp0b8UdmXt2DX7c",
-      "image_credit": "Gadget Review",
-      "news": [
-        {
-          "url": "https://www.gadgetreview.com/streaming-devices-better-than-amazon-fire-tv-stick",
-          "title": "5 Streaming Devices Better Than Amazon Fire TV Stick",
-          "publisher": "Gadget Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8r6Wy5bYE8HE6CjZLuTlDszUBg9kV-oV5Oz4lnhTl-vb6Tp0b8UdmXt2DX7c"
-        },
-        {
-          "url": "https://www.tomsguide.com/entertainment/streaming-devices/the-best-streaming-devices",
-          "title": "These are the 4 best streaming devices we've tested to upgrade your TV",
-          "publisher": "Tom's Guide",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKCAqI698q6fcZr0VQsZd8TmBwqyTh1mqvksUooIpLG-6X80c_J8o-bMaFMGs"
-        },
-        {
-          "url": "https://www.engadget.com/2326927/amazon-fire-tv-stick-what-to-know-before-buying/",
-          "title": "Here's What You Need To Know Before Buying An Amazon Fire TV Stick",
-          "publisher": "Engadget",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiGFaFGNeTpPtNaCNvrHyUCX5EFNdHKbP8QoIGFL81TprkBqxOHOstytxxgdw"
-        }
-      ]
-    },
-    {
-      "query": "tormenta",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-01T01:30:00Z",
-      "related_news_urls": [
-        "https://www.latimes.com/espanol/california/story/2026-11-29/big-storm-to-hit-southern-california-monday-night-into-tuesday-what-you-need-to-know",
-        "https://www.univision.com/local/los-angeles-kmex/comunidades-del-sur-de-california-estan-en-alerta-por-alto-riesgo-de-deslaves-que-hacer-para-prepararse-video",
-        "https://www.kpbs.org/news/lluvias-intensas-y-riesgo-de-inundaciones-amenazan-al-condado-de-san-diego"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0a1urOoEP14rRrMzJf1gqHzFG3C2f0LagbGPD7k-WZmB7bzlOXUNC-bNFY1Q",
-      "image_credit": "Los Angeles Times",
-      "news": [
-        {
-          "url": "https://www.latimes.com/espanol/california/story/2026-11-29/big-storm-to-hit-southern-california-monday-night-into-tuesday-what-you-need-to-know",
-          "title": "Gran tormenta azotará el sur de California entre la noche del lunes y el martes. Lo que necesitas saber",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0a1urOoEP14rRrMzJf1gqHzFG3C2f0LagbGPD7k-WZmB7bzlOXUNC-bNFY1Q"
-        },
-        {
-          "url": "https://www.univision.com/local/los-angeles-kmex/comunidades-del-sur-de-california-estan-en-alerta-por-alto-riesgo-de-deslaves-que-hacer-para-prepararse-video",
-          "title": "Comunidades del sur de California están en alerta por alto riesgo de deslaves: qué hacer para prepararse",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrWYhW_5oR67jzQgZhjIg2PjIAiv3TG7iclR_0nE_NEqzdifkQOo07ZHt8mCU"
-        },
-        {
-          "url": "https://www.kpbs.org/news/lluvias-intensas-y-riesgo-de-inundaciones-amenazan-al-condado-de-san-diego",
-          "title": "Lluvias intensas y riesgo de inundaciones amenazan al condado de San Diego",
-          "publisher": "KPBS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMcAx0aZsGn5Yot4zwPfcV7ShsizqFN38k359EXwgaxhyQzmqnJuwJEG1atiY"
-        }
-      ]
-    },
-    {
-      "query": "anthony ramos",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T01:30:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/it/news/ni66132740/?ref_=nm_nwr_1",
-        "https://www.broadwayworld.com/article/Anthony-Ramos-Releases-Bilingual-Christmas-Song-En-Las-Alturas-In-The-Highest-20261129",
-        "https://www.vulture.com/article/broadway-musicals-macys-thanksgiving-day-parade.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEqANoEgWPrvzzZKEQDY8NLjko7E4R03kIF439egIFSuZUSjRhxfV_YHJNnI4",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/it/news/ni66132740/?ref_=nm_nwr_1",
-          "title": "Anthony Ramos Releases Bilingual Christmas Song 'En Las Alturas / In The Highest'",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEqANoEgWPrvzzZKEQDY8NLjko7E4R03kIF439egIFSuZUSjRhxfV_YHJNnI4"
-        },
-        {
-          "url": "https://www.broadwayworld.com/article/Anthony-Ramos-Releases-Bilingual-Christmas-Song-En-Las-Alturas-In-The-Highest-20261129",
-          "title": "Anthony Ramos Releases Bilingual Christmas Song 'En Las Alturas / In The Highest'",
-          "publisher": "BroadwayWorld",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgNNBNUjLZKblz_aZoKaG_MlQFasQEwlhifmm8xTIJJFpxgxbuzcZEW8qdK1M"
-        },
-        {
-          "url": "https://www.vulture.com/article/broadway-musicals-macys-thanksgiving-day-parade.html",
-          "title": "Another Death Knell for the American Musical",
-          "publisher": "Vulture",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFDyjuh6p-bNhOFWt3nm5Trk0h13tfWUlHkGvgNaNiLzBcqaChOQ1Gio6F3Aw"
-        }
-      ]
-    },
-    {
-      "query": "quentin tarantino",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T01:30:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/",
-        "https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
-        "https://www.yahoo.com/entertainment/movies/articles/quentin-tarantino-backtracks-retirement-plan-205300990.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsOP7xlc8FVpa6ip6Zh_XjiMHbpXQBjN4-Ap9ZmqPd7FkVxBNuERLWQ1K32jk",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/",
-          "title": "Quentin Tarantino Admits His \"Last Film\" Might Not Be His Last Film",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsOP7xlc8FVpa6ip6Zh_XjiMHbpXQBjN4-Ap9ZmqPd7FkVxBNuERLWQ1K32jk"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/quentin-tarantino-reconsiders-retiring-after-10th-film-1236961348/",
-          "title": "Quentin Tarantino Reconsiders Retiring After Directing 10th Film: Making ‘Old Man Movies’ ‘Doesn’t Sound Like Such a Bad Idea’ Anymore",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStw_Fp43bc9PTUKpCW3KrgLjvkR3vZoM7saItf73mGbvk-s1Fm-gzlImVKN2o"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/quentin-tarantino-backtracks-retirement-plan-205300990.html",
-          "title": "Quentin Tarantino Backtracks on Retirement Plan After 10 Movies: ‘Doesn’t Sound So Bad’",
+          "url": "https://ca.sports.yahoo.com/news/detroit-pistons-isaiah-joe-provides-120054412.html",
+          "title": "Detroit Pistons: Isaiah Joe Provides Spark Vs. Magic With 23 Points Off The Bench",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ87q3bc_QfkKobksXK1BKtMcudA1CV9MvItBx9Ovel7YUc37DITtjCfKgpgM4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHqviXGaCn0Jr5AHGNvZrL02Xl9zMuaFGHgcSt433A95DZKl5ktHfXuHsPw2g"
         }
       ]
     },
     {
-      "query": "game of thrones",
+      "query": "chad gable",
       "approx_searches": "500+",
-      "published_at": "2026-12-01T01:30:00Z",
+      "published_at": "2026-12-01T02:10:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66131963/?ref_=ttnw_art_perm",
-        "https://www.polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo/",
-        "https://winteriscoming.net/dream-game-of-thrones-project-probably-never-get"
+        "https://www.fightful.com/wrestling/chad-gable-on-a-potential-aaa-return-i-will-pick-and-choose-very-carefully-the-time-and-place-for-the-return-i-have-to-go-back/",
+        "https://411mania.com/wrestling/chad-gable-change-fortunes-2026-meant-work-out-this-way/",
+        "https://www.f4wonline.com/news/wwe/chad-gable-says-he-owes-it-to-aaa-fans-to-return-sooner-than-later/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvZcPuOSDbNiIXVhBP0VUh2NEwYln-umGneLXbrVF40S_P5KkQYFmwojGuKMs",
-      "image_credit": "IMDb",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh-XRIfgqE1LiGjqNqTpLlOYzylqNwWAIP0VMAA8QoTrmaileW5-SBw0gKoLQ",
+      "image_credit": "Fightful",
       "news": [
         {
-          "url": "https://www.imdb.com/news/ni66131963/?ref_=ttnw_art_perm",
-          "title": "Why the Game of Thrones franchise still matters as we look ahead to 2027",
-          "publisher": "IMDb",
+          "url": "https://www.fightful.com/wrestling/chad-gable-on-a-potential-aaa-return-i-will-pick-and-choose-very-carefully-the-time-and-place-for-the-return-i-have-to-go-back/",
+          "title": "Chad Gable On A Potential AAA Return: I Will Pick And Choose Very Carefully The Time And Place For The Return, I Have To Go Back",
+          "publisher": "Fightful",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvZcPuOSDbNiIXVhBP0VUh2NEwYln-umGneLXbrVF40S_P5KkQYFmwojGuKMs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh-XRIfgqE1LiGjqNqTpLlOYzylqNwWAIP0VMAA8QoTrmaileW5-SBw0gKoLQ"
         },
         {
-          "url": "https://www.polygon.com/game-of-thrones-knight-of-seven-kingdoms-season-2-date-hbo/",
-          "title": "Game of Thrones sets official return for 2027",
-          "publisher": "Polygon.com",
+          "url": "https://411mania.com/wrestling/chad-gable-change-fortunes-2026-meant-work-out-this-way/",
+          "title": "Chad Gable Looks Back At His Change Of Fortunes In 2026: ‘It Was Meant To Work Out This Way’",
+          "publisher": "411Mania.",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCIjyYDI5mojR9fN4VXNEYcgyshTcsDTw-8HF4fMklOFnrrbb17K-BAJCtySw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRln93iEyPSpkMITOtkKiVmp4b2i-XM_tKB9fwaZN6MLYcZHA0yiQ7YEpnFnLM"
         },
         {
-          "url": "https://winteriscoming.net/dream-game-of-thrones-project-probably-never-get",
-          "title": "This is the dream Game of Thrones project we'll probably never get",
-          "publisher": "Winter is Coming",
+          "url": "https://www.f4wonline.com/news/wwe/chad-gable-says-he-owes-it-to-aaa-fans-to-return-sooner-than-later/",
+          "title": "Chad Gable says he owes it to AAA fans to return ‘sooner than later’",
+          "publisher": "F4W/WON",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9LJI5yUQMnEbgPT2985xwZvFh-yXt8LTJNOIvcipErukGlCY0lkr-7vGj3QA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDMWoWD1Cmepr6t-UY2AfXXpWZUNi1YhLpdCJQ4ct5DacXgTmJXleDmNm671o"
+        }
+      ]
+    },
+    {
+      "query": "genie bouchard",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T02:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/genie-bouchard-catches-attention-virgin-002917474.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/mason-rudolph-girlfriend-steelers-qb-194700019.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqn0gOZpJdPpCSDop4FTWiPUAXoQgpwtrxiNGTk8P1nuosI-tNA6E-In569Ao",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/genie-bouchard-catches-attention-virgin-002917474.html",
+          "title": "Genie Bouchard catches attention in Virgin Islands vacation swimsuit photos",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqn0gOZpJdPpCSDop4FTWiPUAXoQgpwtrxiNGTk8P1nuosI-tNA6E-In569Ao"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/mason-rudolph-girlfriend-steelers-qb-194700019.html",
+          "title": "Mason Rudolph Girlfriend: Steelers QB’s Full Dating History Includes Genie Bouchard",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSguJrQkpS7xfLpTXSGkV8BWgbMnKbQ_Bvfvft0q32sRHGzLPOPSLPlrHSj2TM"
+        }
+      ]
+    },
+    {
+      "query": "pharmaceutical",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T02:10:00Z",
+      "related_news_urls": [
+        "https://whatnow.com/philadelphia/real-estate/a-500-million-pharmaceutical-project-is-bringing-500-jobs-to-the-philadelphia-area/",
+        "https://www.delawarebusinessnow.com/archives/middletown-pharma-plant-removed-from-pentagon-blacklist/article_8a02e5af-bacf-4c55-8cf8-996fc88b69ff.html",
+        "https://megaproject.com/news/factory/wuxi-apptec-begins-operations-at-500m-delaware-facility"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPI_9X4e5QKaX2PFzyvIboY9gQK5-8lytcRbCFrgrOhaevupWzg-9ofX63_Rs",
+      "image_credit": "WhatNow",
+      "news": [
+        {
+          "url": "https://whatnow.com/philadelphia/real-estate/a-500-million-pharmaceutical-project-is-bringing-500-jobs-to-the-philadelphia-area/",
+          "title": "A $500 Million Pharmaceutical Project Is Bringing 500 Jobs to the Philadelphia Area",
+          "publisher": "WhatNow",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPI_9X4e5QKaX2PFzyvIboY9gQK5-8lytcRbCFrgrOhaevupWzg-9ofX63_Rs"
+        },
+        {
+          "url": "https://www.delawarebusinessnow.com/archives/middletown-pharma-plant-removed-from-pentagon-blacklist/article_8a02e5af-bacf-4c55-8cf8-996fc88b69ff.html",
+          "title": "Middletown pharma plant removed from Pentagon blacklist",
+          "publisher": "Delaware Business Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn0dAOEWxT5Y2xJXFcmk5V_Q0_xqm5ixDr0lc-rs4xod5G_DNRmcK0ZIllSQ8"
+        },
+        {
+          "url": "https://megaproject.com/news/factory/wuxi-apptec-begins-operations-at-500m-delaware-facility",
+          "title": "WuXi AppTec begins operations at $500M Delaware facility",
+          "publisher": "megaproject.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcq1OqIwF950rKnMy0dYMTVVTgDDRNY1MgBgNo1DvQkL8DuQiO73mYazVIk2I"
+        }
+      ]
+    },
+    {
+      "query": "jose caballero",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T02:00:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/11/mariners-to-reacquire-jose-caballero-from-yankees.html",
+        "https://heavy.com/sports/mlb/new-york-yankees/trade-jose-caballero-mariners-2-pitchers/",
+        "https://ahoramismo.com/deportes/mlb/new-york-yankees/new-york-yankees-cambian-a-jose-caballero-por-2-lanzadores/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQziVj0kKQOcnUD_Ob9zoco2RCIeLGF1jTOBODadmJgJAmNDsl9_wF48WP4sws",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/11/mariners-to-reacquire-jose-caballero-from-yankees.html",
+          "title": "Mariners To Reacquire José Caballero From Yankees",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQziVj0kKQOcnUD_Ob9zoco2RCIeLGF1jTOBODadmJgJAmNDsl9_wF48WP4sws"
+        },
+        {
+          "url": "https://heavy.com/sports/mlb/new-york-yankees/trade-jose-caballero-mariners-2-pitchers/",
+          "title": "MLB TRADE: New York Yankees Sending José Caballero to Mariners For 2 Pitchers",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD1Vu6WozgnP-bj_WObuTQupYfzhPuzAkPh2xGH9cIuLDx99AOe9-xwuOjgyo"
+        },
+        {
+          "url": "https://ahoramismo.com/deportes/mlb/new-york-yankees/new-york-yankees-cambian-a-jose-caballero-por-2-lanzadores/",
+          "title": "New York Yankees cambian a José Caballero por 2 lanzadores",
+          "publisher": "AhoraMismo.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRimB9-a8b3TOg_AsMzMCHkP8YzGIvksB81wWl7hz65_MPPJHTYvO89DNQgvlM"
         }
       ]
     }
