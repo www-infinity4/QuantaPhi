@@ -3,21 +3,63 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T09:37:26.836149Z",
+  "checked_at": "2026-12-01T10:02:00.608346Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "covid symptoms",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T09:30:00Z",
+      "related_news_urls": [
+        "https://www.prnewswire.com/news-releases/post-covid-depression-anxiety-linked-to-higher-white-matter-volume-302950863.html",
+        "https://www.medicaldaily.com/long-covid-7-tesla-mri-brain-fluid-channels-481897",
+        "https://www.auntminnie.com/home/article/16542576/rsna-7t-mri-reveals-brain-changes-in-long-covid"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQCOIsM5uLM4092CM49dSE3pnfTzIawEbhVik2LEGUMGeMNcAlk5fxmUPUPko",
+      "image_credit": "PR Newswire",
+      "news": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/post-covid-depression-anxiety-linked-to-higher-white-matter-volume-302950863.html",
+          "title": "Post-COVID Depression, Anxiety Linked to Higher White Matter Volume",
+          "publisher": "PR Newswire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQCOIsM5uLM4092CM49dSE3pnfTzIawEbhVik2LEGUMGeMNcAlk5fxmUPUPko"
+        },
+        {
+          "url": "https://www.medicaldaily.com/long-covid-7-tesla-mri-brain-fluid-channels-481897",
+          "title": "A small study using ultra-high-resolution MRI links more visible brain fluid channels to slower thinking in people with long COVID",
+          "publisher": "Medical Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRytApUv1PIAUFA8P5WHz0vSik6tuKJpbZpNhSaWTnYCzTyoSB6znfs8I2sT1I"
+        },
+        {
+          "url": "https://www.auntminnie.com/home/article/16542576/rsna-7t-mri-reveals-brain-changes-in-long-covid",
+          "title": "RSNA: 7T MRI reveals brain changes in long COVID",
+          "publisher": "AuntMinnie",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqALucYx7lGvN5wNJEz2xvY0d0JZCP9KDa83CkaxELyJWmeIVG17a15tufdcQ"
+        }
+      ]
+    },
     {
       "query": "beach hazards statement",
       "approx_searches": "100+",
       "published_at": "2026-12-01T08:50:00Z",
       "related_news_urls": [
+        "https://www.nbcbayarea.com/news/local/bay-area-weather-hazardous-waves-strong-winds-rain/4183463/",
         "https://www.smcgov.org/parks/news/high-surf-flooding-through-wednesday-dec-2",
-        "https://www.ocregister.com/2026/11/30/orange-county-coast-and-san-diego-county-coastal-areas-under-a-high-surf-advisory-tuesday-and-wednesday/",
-        "https://www.sacbee.com/news/weather-news/article318321330.html"
+        "https://www.ocregister.com/2026/11/30/orange-county-coast-and-san-diego-county-coastal-areas-under-a-high-surf-advisory-tuesday-and-wednesday/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT48---my4hO_L1elukfxsJpSZ4ggMvegXv1nwfwxFM0daP56KH5xR0jNfq_1U",
-      "image_credit": "County of San Mateo, CA",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgNzADH2QULmQSRAA0Kcxxffek81kvIT8plf6KLgQmrKKxaqQPhOU6_8KdQgs",
+      "image_credit": "NBC Bay Area",
       "news": [
+        {
+          "url": "https://www.nbcbayarea.com/news/local/bay-area-weather-hazardous-waves-strong-winds-rain/4183463/",
+          "title": "Hazardous waves, strong winds and rain expected across the Bay Area this week",
+          "publisher": "NBC Bay Area",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgNzADH2QULmQSRAA0Kcxxffek81kvIT8plf6KLgQmrKKxaqQPhOU6_8KdQgs"
+        },
         {
           "url": "https://www.smcgov.org/parks/news/high-surf-flooding-through-wednesday-dec-2",
           "title": "High Surf & Flooding Through Wednesday, Dec. 2",
@@ -31,13 +73,6 @@
           "publisher": "Orange County Register",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqf-n8N_EPtqdwlIDbZvdrRZ7o0EhghvxkwaUW-Cs3FbrjQJ6288ATv8OWiWk"
-        },
-        {
-          "url": "https://www.sacbee.com/news/weather-news/article318321330.html",
-          "title": "Beach hazards statement issued by the NWS until Wednesday night",
-          "publisher": "Sacramento Bee",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb9kQP-9giTfusxMWPhcpNVhQWyECOBOvSSnDqlTAa0_fOVvfuAVpsizkaQTs"
         }
       ]
     },
@@ -108,6 +143,41 @@
           "publisher": "The Seattle Times",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL4j3B-779sds1Kw1wgp1DX9XG70AWxVLYV3tEA9yo8PWfDe96y1fBCjrQrGc"
+        }
+      ]
+    },
+    {
+      "query": "atacama giant",
+      "approx_searches": "100+",
+      "published_at": "2026-12-01T08:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cwe9kdjzex99o",
+        "https://www.cnn.com/2026/11/30/travel/french-runners-detained-chile-tarapaca-latam-intl",
+        "https://www.nytimes.com/athletic/7824624/2026/11/30/chile-atacama-arrests-runners-france/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRchpTnDrRrbx-ULdfqdYSw4enq368MyA7snhjRygwhzkZeeGXXUTJvU6Xcj_8",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cwe9kdjzex99o",
+          "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRchpTnDrRrbx-ULdfqdYSw4enq368MyA7snhjRygwhzkZeeGXXUTJvU6Xcj_8"
+        },
+        {
+          "url": "https://www.cnn.com/2026/11/30/travel/french-runners-detained-chile-tarapaca-latam-intl",
+          "title": "14 French runners detained in Chile for allegedly trespassing on Tarapaca Giant archaeological site",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQg42-GJ1Hnc6f8OTXVlvSNtvJ8qevZqLSJIu429gdWrWzV7ZAkomHWMrAtwqQ"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7824624/2026/11/30/chile-atacama-arrests-runners-france/",
+          "title": "Chilean police arrest 14 French runners for allegedly trespassing on protected archaeological site - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXnSbhUShVT7TJc9-4Olj6Wy4Q9pqpSBDpiOV1-2of-vqsEMzC5hLp7YOyJ40"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "Bleacher Report",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo0msuscJH1_kDsDxxlMFRbWak4ToJL6V15f7awHCyHp7ZgNsg2hIxCF9fobI"
-        }
-      ]
-    },
-    {
-      "query": "sacramento weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-01T07:50:00Z",
-      "related_news_urls": [
-        "https://cwibc.co.id/en/sacramento-winds-midweek-sunshine",
-        "https://www.mercurynews.com/2026/11/30/wind-advisory-affecting-delta-tuesday-and-wednesday-wind-gusts-reaching-45-mph/",
-        "https://www.mercedsunstar.com/news/weather-news/article318322392.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC0ugcPqk1Dsv4N_SqTNHpZHUlyjcujZCEnezb8q5SgbmHK0n3OpYQ76sa88Y",
-      "image_credit": "cwibc.co.id",
-      "news": [
-        {
-          "url": "https://cwibc.co.id/en/sacramento-winds-midweek-sunshine",
-          "title": "Sacramento Forecast Brings Strong Winds and Midweek Sunshine",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC0ugcPqk1Dsv4N_SqTNHpZHUlyjcujZCEnezb8q5SgbmHK0n3OpYQ76sa88Y"
-        },
-        {
-          "url": "https://www.mercurynews.com/2026/11/30/wind-advisory-affecting-delta-tuesday-and-wednesday-wind-gusts-reaching-45-mph/",
-          "title": "Wind advisory affecting Delta Tuesday and Wednesday – wind gusts reaching 45 mph",
-          "publisher": "The Mercury News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRER-dmG0SiXQAw718bW2RFGXYbgnEus8_MMPuIKH9Jsx82biNnpSISie86pdo"
-        },
-        {
-          "url": "https://www.mercedsunstar.com/news/weather-news/article318322392.html",
-          "title": "Wind advisory affecting Southern California Tuesday",
-          "publisher": "Merced Sun-Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBaFuzNSpx2yzxLTJeSZu5uk2hZFkNQlJprj2QAM5ag9qPWoIsVYw89vbh4Po"
-        }
-      ]
-    },
-    {
-      "query": "las vegas weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T07:40:00Z",
-      "related_news_urls": [
-        "https://lasvegassun.com/news/2026/nov/30/soaking-storm-to-hit-las-vegas-and-region-up-to-23/",
-        "https://www.reviewjournal.com/local/weather/flood-watch-issued-as-heavy-rain-heads-for-las-vegas-3920853/",
-        "https://www.8newsnow.com/weather/heavy-rain-thunderstorms-expected-in-las-vegas/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-ZQH55zisvh6Kx0crDVpIL-LDIbwQ3HX6etEw-oDwY8Kznyg3-E7zWnQYyk",
-      "image_credit": "Las Vegas Sun",
-      "news": [
-        {
-          "url": "https://lasvegassun.com/news/2026/nov/30/soaking-storm-to-hit-las-vegas-and-region-up-to-23/",
-          "title": "Soaking storm to hit Las Vegas: Up to 2.3 inches of rain, flash flood risk and mountain snow",
-          "publisher": "Las Vegas Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz-ZQH55zisvh6Kx0crDVpIL-LDIbwQ3HX6etEw-oDwY8Kznyg3-E7zWnQYyk"
-        },
-        {
-          "url": "https://www.reviewjournal.com/local/weather/flood-watch-issued-as-heavy-rain-heads-for-las-vegas-3920853/",
-          "title": "Flood watch issued as heavy rain heads for Las Vegas",
-          "publisher": "Las Vegas Review-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJbQM-gNGVgJXHg5ioGB7NcGhCfjbkFWx00i1aFXAlXh5tcmgvMND2GdxVce0"
-        },
-        {
-          "url": "https://www.8newsnow.com/weather/heavy-rain-thunderstorms-expected-in-las-vegas/",
-          "title": "Heavy rain, thunderstorms expected in Las Vegas",
-          "publisher": "KLAS 8 News Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8EpRfYepTbt_oDxGLUnVgfcajniVTuaaH-pKxhj7nMWjNh6nINvJVIcaMG1k"
         }
       ]
     }
