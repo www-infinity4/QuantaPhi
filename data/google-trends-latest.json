@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T01:03:52.201283Z",
+  "checked_at": "2026-12-01T01:41:06.444420Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "pittsburgh penguins",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T00:50:00Z",
+      "query": "shai gilgeous-alexander",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T01:20:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nhl/story/_/id/50647233/penguins-put-andrei-kuzmenko-waivers",
-        "https://sports.yahoo.com/nhl/articles/penguins-explain-harsh-andrei-kuzmenko-000003675.html",
-        "https://www.post-gazette.com/sports/penguins/bryan-rust-injury-update-OY4GEC2NKBGLBDI7XXCRONDTBE/"
+        "https://thunderousintentions.com/okc-thunder-the-math-isnt-mathing-for-shai-gilgeous-alexander-lack-of-foul-calls",
+        "https://www.espn.com/fantasy/basketball/story/_/id/50645813/fantasy-basketball-tips-nba-betting-picks-today",
+        "https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3VEMbUdJEIgvF5XkZiG7tQQPaYFi_O6SM3L14DQ8Bc5gh3hcZ9mTZvasnv48",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfRxLoIKX8yBl3KIeJiFsAbJIMcpDlfSATo8zRdUiAcxSkSHx_bRpVhRomMzA",
+      "image_credit": "Thunderous Intentions",
+      "news": [
+        {
+          "url": "https://thunderousintentions.com/okc-thunder-the-math-isnt-mathing-for-shai-gilgeous-alexander-lack-of-foul-calls",
+          "title": "The math isn't mathing for Shai Gilgeous-Alexander's lack of foul calls",
+          "publisher": "Thunderous Intentions",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfRxLoIKX8yBl3KIeJiFsAbJIMcpDlfSATo8zRdUiAcxSkSHx_bRpVhRomMzA"
+        },
+        {
+          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50645813/fantasy-basketball-tips-nba-betting-picks-today",
+          "title": "Fantasy adds, NBA bets to make for Monday: Bounce-back game coming for Jokic?",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLFD_n3UtwEltvdFyeCP8oPi3yXEypaxgj976dM584yFrXzrg4WYNfcLPN1BE"
+        },
+        {
+          "url": "https://www.fanduel.com/research/nba-props-today-player-prop-bets-monday-nov-30",
+          "title": "NBA Props Today: 5 Best NBA Player Prop Bets for Monday, Nov. 30",
+          "publisher": "FanDuel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdDCfk63LZAAzzA71O424Yu4XdR1LIrBuo-gJ-ALLEO1HCihXdfeLOSRJxiJs"
+        }
+      ]
+    },
+    {
+      "query": "chicago fire",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T01:20:00Z",
+      "related_news_urls": [
+        "https://people.com/chicago-fire-actor-anthony-ferraris-recalls-moment-he-almost-died-battling-real-life-blaze-12285157",
+        "https://www.foxnews.com/entertainment/chicago-fire-star-anthony-ferraris-nearly-killed-battling-blaze-real-life",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/chicago-fires-anthony-ferraris-shares-135129879.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk3UoXoyWqtL9OasH0W7tAhtWMjqDt1PVT5aX-264LCSs6ZgeklR0xB2CFmoE",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/chicago-fire-actor-anthony-ferraris-recalls-moment-he-almost-died-battling-real-life-blaze-12285157",
+          "title": "‘Chicago Fire’ Actor Anthony Ferraris Recalls Moment He Almost Died in Real-Life Blaze",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk3UoXoyWqtL9OasH0W7tAhtWMjqDt1PVT5aX-264LCSs6ZgeklR0xB2CFmoE"
+        },
+        {
+          "url": "https://www.foxnews.com/entertainment/chicago-fire-star-anthony-ferraris-nearly-killed-battling-blaze-real-life",
+          "title": "‘Chicago Fire’ star Anthony Ferraris was nearly killed battling a blaze in real life",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJu23ZdRxmOSnVbfa690w8I0-p55tmeSDdQ2lY05mXylIKDNyZ0eGdr1-B-g4"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/chicago-fires-anthony-ferraris-shares-135129879.html",
+          "title": "Chicago Fire's Anthony Ferraris Shares Near-Death Experience as a Real Firefighter",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-mfq1iNe5MNPdl-zrfDvbVcELXbaTmbO4i3y6JUCH6WVla8JNPDRytogvQ5s"
+        }
+      ]
+    },
+    {
+      "query": "dave canales",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T01:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver",
+        "https://sports.yahoo.com/nfl/articles/panthers-among-elite-teams-clutch-003431705.html",
+        "https://www.panthers.com/news/late-game-or-in-close-games-panthers-have-shown-consistency-when-it-s-close-monday-night-football-panthers-buccaneers-nfc-south"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5A3f5kR2TxQqZAm8tfhW33gHSdc4BkMpPrhAo68g3UyjQ-joPLPmTrPBzx3Y",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nhl/story/_/id/50647233/penguins-put-andrei-kuzmenko-waivers",
-          "title": "Penguins put Andrei Kuzmenko on waivers",
+          "url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver",
+          "title": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3VEMbUdJEIgvF5XkZiG7tQQPaYFi_O6SM3L14DQ8Bc5gh3hcZ9mTZvasnv48"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5A3f5kR2TxQqZAm8tfhW33gHSdc4BkMpPrhAo68g3UyjQ-joPLPmTrPBzx3Y"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/articles/penguins-explain-harsh-andrei-kuzmenko-000003675.html",
-          "title": "Penguins Explain Harsh Andrei Kuzmenko Decision After Heartbreaking Loss",
+          "url": "https://sports.yahoo.com/nfl/articles/panthers-among-elite-teams-clutch-003431705.html",
+          "title": "The Panthers Are Among the Elite Teams in the Clutch",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ISBFWE-u0s6CgvNmnShivz-FPP-Rg966tvgo-eoNwDW7wwi66FUpYnOi-5Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU8W4lQOEMU2LPGcTDD8uYyOGWPJZXFPdRtnAQppf6Pq6_kF1m_AmxQORVSfU"
         },
         {
-          "url": "https://www.post-gazette.com/sports/penguins/bryan-rust-injury-update-OY4GEC2NKBGLBDI7XXCRONDTBE/",
-          "title": "Bryan Rust is set to return for the Penguins vs. Columbus; Andrei Kuzmenko is placed on waivers",
-          "publisher": "Pittsburgh Post-Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7E9z_Xd4jR_hmH5Th7FRf4nG2M8RtImbH_WYa2RowtbwH9Wsk5GMZp6WCkk"
-        }
-      ]
-    },
-    {
-      "query": "wheeloffortune",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T00:50:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66134005/?ref_=nwc_art_perm",
-        "https://www.tvinsider.com/1306202/wheel-of-fortune-73k-loss-high-scoring-game/",
-        "https://www.cadillacnews.com/entertainment/wheel-of-fortune-ryan-seacrest-chuckles-as-contestant-loses-59-000/article_4e0e1b36-6eed-589a-be90-c88cd92e31f1.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdhcbyAHk33ReYjn52L34ZIYAD8gugZbm0CzgQQcRzTPHW13i-wG1ho4JHJks",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66134005/?ref_=nwc_art_perm",
-          "title": "‘Wheel of Fortune’: Ryan Seacrest Chuckles as Contestant Loses $59,000",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdhcbyAHk33ReYjn52L34ZIYAD8gugZbm0CzgQQcRzTPHW13i-wG1ho4JHJks"
-        },
-        {
-          "url": "https://www.tvinsider.com/1306202/wheel-of-fortune-73k-loss-high-scoring-game/",
-          "title": "‘Wheel of Fortune’ Contestant Sighs in Frustration After Agonizing $73,000 Loss",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ92CJ4kVyX0D-tIr8XyGwM_012cuEv9NF-o5cw3azrERRoDrGdtE8G25EK41g"
-        },
-        {
-          "url": "https://www.cadillacnews.com/entertainment/wheel-of-fortune-ryan-seacrest-chuckles-as-contestant-loses-59-000/article_4e0e1b36-6eed-589a-be90-c88cd92e31f1.html",
-          "title": "‘Wheel of Fortune’: Ryan Seacrest Chuckles as Contestant Loses $59,000",
-          "publisher": "Cadillac News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKwJ6CrdukfLkCgr3Ho9vewUxiN0Bsvx0ZUZVnMZdk75ZZ77FZDBMMm8acUGw"
-        }
-      ]
-    },
-    {
-      "query": "character.ai",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T00:50:00Z",
-      "related_news_urls": [
-        "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
-        "https://www.businessinsider.com/state-attorneys-want-to-stop-characterai-from-selling-private-chat-2026-11",
-        "https://www.ag.state.mn.us/Office/Communications/2026/11/23_CharacterAI.asp"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnn4iAR6oxTLtfc84iZNVz4XegAhbs7utdjFh1TRZ55TD4FaHUruB-dAsQWVM",
-      "image_credit": "Fortune",
-      "news": [
-        {
-          "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
-          "title": "Character.AI will auction chats from 2.1 million minors' accounts Tuesday, and 42 attorneys general are trying to stop it",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnn4iAR6oxTLtfc84iZNVz4XegAhbs7utdjFh1TRZ55TD4FaHUruB-dAsQWVM"
-        },
-        {
-          "url": "https://www.businessinsider.com/state-attorneys-want-to-stop-characterai-from-selling-private-chat-2026-11",
-          "title": "42 state attorneys want to stop Character.ai from auctioning private chat histories to the highest bidder",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7DJXenFSJ0WlZzpW3USYeuW08rzEf6eK-GBzwdcyig5POBkHLnLTvnmgbeBI"
-        },
-        {
-          "url": "https://www.ag.state.mn.us/Office/Communications/2026/11/23_CharacterAI.asp",
-          "title": "November 23, 2026 Press Release",
-          "publisher": "Minnesota Attorney General's Office",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoo9pRF141iaaNZtXSLFMX4EIAdNQb-TsHY6WQ6oL5B8fP1OCe_drynI2UaMU"
-        }
-      ]
-    },
-    {
-      "query": "charlie sheen",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T00:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/charlie-sheen-daughter-gets-candid-172050815.html",
-        "https://pagesix.com/2026/11/25/celebrity-news/sami-sheen-dreading-screaming-fights-on-thanksgiving-amid-tumultuous-family-relationships/",
-        "https://www.usmagazine.com/celebrity-news/news/sami-sheen-jokes-about-holiday-screaming-fights-with-family/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHSKJxoF7NxijmgXP7253h0GUJClk8RUugTtIVVDph2Xjh_50GWlLnL7XhBnU",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/charlie-sheen-daughter-gets-candid-172050815.html",
-          "title": "Charlie Sheen’s Daughter Gets Candid About Thanksgiving Chaos",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHSKJxoF7NxijmgXP7253h0GUJClk8RUugTtIVVDph2Xjh_50GWlLnL7XhBnU"
-        },
-        {
-          "url": "https://pagesix.com/2026/11/25/celebrity-news/sami-sheen-dreading-screaming-fights-on-thanksgiving-amid-tumultuous-family-relationships/",
-          "title": "Sami Sheen dreading ‘screaming fights’ on Thanksgiving amid tumultuous family relationships",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdYszay2tWpsGbQYzt8s15ue7iPkhlNO608Yr2dAw0tzm2SmwToAzHysyDEmg"
-        },
-        {
-          "url": "https://www.usmagazine.com/celebrity-news/news/sami-sheen-jokes-about-holiday-screaming-fights-with-family/",
-          "title": "Sami Sheen Jokes About ‘Screaming Fights’ With Family Members During Holiday Celebrations",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR0oLmZQ6v2TMA1CyMki38kWUTA11VjZjQa4spslLjIXGjvDOkfBlMVa09W9s"
-        }
-      ]
-    },
-    {
-      "query": "ted hurst",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T00:40:00Z",
-      "related_news_urls": [
-        "https://www.pewterreport.com/ted-hurst-iii-what-do-bucs-really-have/",
-        "https://sports.yahoo.com/fantasy/articles/ted-hurst-iii-start-sit-150000698.html",
-        "https://dynastyleaguefootball.com/2026/11/28/dynasty-rookie-report-card-ted-hurst-and-marlin-klein/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSooSV5DxqkiT0R8eUZMAfj7WA086yPK4iceuDgeniKBdOJaZ8dflbWtOcr2eI",
-      "image_credit": "Pewter Report",
-      "news": [
-        {
-          "url": "https://www.pewterreport.com/ted-hurst-iii-what-do-bucs-really-have/",
-          "title": "What Do The Bucs Really Have In Ted Hurst III?",
-          "publisher": "Pewter Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSooSV5DxqkiT0R8eUZMAfj7WA086yPK4iceuDgeniKBdOJaZ8dflbWtOcr2eI"
-        },
-        {
-          "url": "https://sports.yahoo.com/fantasy/articles/ted-hurst-iii-start-sit-150000698.html",
-          "title": "Ted Hurst III Start or Sit Verdict for Buccaneers vs. Panthers on Monday Night Football",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgxbQ6t-yxSi2wEW0dBGL-h8nNZ86IRJlhZP6iCHhdo4YcoHR-K_iM0kSA5VA"
-        },
-        {
-          "url": "https://dynastyleaguefootball.com/2026/11/28/dynasty-rookie-report-card-ted-hurst-and-marlin-klein/",
-          "title": "Dynasty Rookie Report Card: Ted Hurst And Marlin Klein - DLF",
-          "publisher": "Dynasty League Football",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDgMGiIIVtuYneYm3d_aNGeVzmS0YqaDLxtdHQcscto_CASgxHpp5OF0F4d4k"
-        }
-      ]
-    },
-    {
-      "query": "tetairoa mcmillan",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T00:40:00Z",
-      "related_news_urls": [
-        "https://www.panthers.com/news/four-takeaways-from-saturday-including-run-defense-mcmillan-status-and-more",
-        "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-11-28/tetairoa-mcmillan-foot-off-injury-report-vs-bucs"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEfyqSiYWEHMRZa7sNDD7lt7Lr-X7zGtbKaft9Pnq8bqUF16Le_6N77BuJDZo",
-      "image_credit": "Panthers.com",
-      "news": [
-        {
-          "url": "https://www.panthers.com/news/four-takeaways-from-saturday-including-run-defense-mcmillan-status-and-more",
-          "title": "Four takeaways from Saturday, including run defense, McMillan status, and more",
+          "url": "https://www.panthers.com/news/late-game-or-in-close-games-panthers-have-shown-consistency-when-it-s-close-monday-night-football-panthers-buccaneers-nfc-south",
+          "title": "Late-game or in close games, Panthers have shown consistency when it's close",
           "publisher": "Panthers.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEfyqSiYWEHMRZa7sNDD7lt7Lr-X7zGtbKaft9Pnq8bqUF16Le_6N77BuJDZo"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50623254/panthers-olb-patrick-jones-ii-ankle-vs-buccaneers",
-          "title": "Panthers OLB Patrick Jones II (ankle) out vs. Buccaneers",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpx35ETWlKmcpPoFExPHATNwc8p5rm1MVHNlzopI2zl-iifP-x2CThzEhFFoY"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-28/tetairoa-mcmillan-foot-off-injury-report-vs-bucs",
-          "title": "Tetairoa McMillan (foot) off injury report vs. Bucs",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzGK5oZX9bKFgPP1jjwKwgW1pWJQpDH2OhLjzIcW5mcXqpGchsQ9oSa7nRzN0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQPmhoOv0bqlLduSg70QE2O8imLdKST1W6OhA2wXDPjLu-RpCwQ9XzlHOWRI0"
         }
       ]
     },
     {
-      "query": "jim mora",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T00:30:00Z",
+      "query": "sga",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T01:20:00Z",
       "related_news_urls": [
-        "https://www.coloradoan.com/story/sports/csu/football/2026/11/29/colorado-state-football-enters-question-filled-offseason/92979273007/",
-        "https://www.on3.com/news/colorado-state-places-first-year-head-coach-jim-mora-on-administrative-leave/",
-        "https://www.denverpost.com/2026/11/28/jim-mora-csu-rams-boise-state-football-score/"
+        "https://sports.yahoo.com/nba/articles/why-thunder-players-spirits-always-232300994.html",
+        "https://bleacherreport.com/articles/25538943-sga-speaks-out-thunders-struggles-says-okc-not-good-recent-years-amid-injuries",
+        "https://www.espn.com/nba/story/_/id/50574093/shai-gilgeous-alexander-okc-thunder-injuries-mvp"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZGLjIIsBb6mZKmPF-FB6bEkaFCJBK8nBOQPP64z2qwPUgafkPxlPFDZAi3kU",
-      "image_credit": "The Coloradoan",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeM44PWo2kYgNP-9QdyOjOHh0c-rwvu5zXA0QsLB4JV6fbD4CZ3U-xQasLEBg",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.coloradoan.com/story/sports/csu/football/2026/11/29/colorado-state-football-enters-question-filled-offseason/92979273007/",
-          "title": "Tumultuous CSU season gives way to question-filled offseason | Opinion",
-          "publisher": "The Coloradoan",
+          "url": "https://sports.yahoo.com/nba/articles/why-thunder-players-spirits-always-232300994.html",
+          "title": "Why Thunder players’ ‘spirits are always high’ despite four-game skid",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZGLjIIsBb6mZKmPF-FB6bEkaFCJBK8nBOQPP64z2qwPUgafkPxlPFDZAi3kU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeM44PWo2kYgNP-9QdyOjOHh0c-rwvu5zXA0QsLB4JV6fbD4CZ3U-xQasLEBg"
         },
         {
-          "url": "https://www.on3.com/news/colorado-state-places-first-year-head-coach-jim-mora-on-administrative-leave/",
-          "title": "Colorado State places first-year head coach Jim Mora on administrative leave",
-          "publisher": "On3",
+          "url": "https://bleacherreport.com/articles/25538943-sga-speaks-out-thunders-struggles-says-okc-not-good-recent-years-amid-injuries",
+          "title": "SGA Speaks Out on Thunder's Struggles, Says OKC 'Not As Good' As Recent Years Amid Injuries",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxQkbfDQQFyi2mbd_Ifs0Ot675NmfH2xWp_hH6-Y8NcDrDuv4fCsXtTQJENO4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiTNw_AFlGaqaAj_KZlgBLxCalB_4B7d09KsmCRHE-ZvkWmgFg8m73g6i0uK0"
         },
         {
-          "url": "https://www.denverpost.com/2026/11/28/jim-mora-csu-rams-boise-state-football-score/",
-          "title": "Keeler: Jim Mora’s CSU Rams players rush to coach’s defense after Boise State blowout",
-          "publisher": "The Denver Post",
+          "url": "https://www.espn.com/nba/story/_/id/50574093/shai-gilgeous-alexander-okc-thunder-injuries-mvp",
+          "title": "SGA embraces adversity as Thunder face toughest challenge yet",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeyY9lU0GN0VyczjTz4MzClpJaBvtWkd5Fx-T-0vzmEonXoUcUmxsoycfE8vA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfnqOJic4WhcM9dYh_qsdBH174aBhR6t4rskHtS-6q13_OtdHatFdmH53Rfgc"
         }
       ]
     },
     {
-      "query": "shane buechele",
+      "query": "cam jordan",
       "approx_searches": "500+",
-      "published_at": "2026-12-01T00:30:00Z",
+      "published_at": "2026-12-01T01:20:00Z",
       "related_news_urls": [
-        "https://www.buffalobills.com/news/bills-sign-qb-clayton-tune-to-the-practice-squad",
-        "https://www.buffalorumblings.com/buffalo-bills-news/146685/buffalo-bills-sign-quarterback-to-practice-squad",
-        "https://sports.yahoo.com/nfl/articles/bills-add-qb-clayton-tune-215652272.html"
+        "https://www.buffalobills.com/news/qb-josh-allen-earns-third-consecutive-nomination-for-nfl-s-art-rooney-sportsmanship-award",
+        "https://www.seahawks.com/news/seahawks-te-aj-barner-nominated-for-2026-art-rooney-sportsmanship-award",
+        "https://sports.yahoo.com/nfl/articles/bills-announce-josh-allen-award-220215386.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGUp-N6TR0BR9A5f4by8LHdCIJd8KTZrasEuxc8XDiJAqHk7tQ_Ah3tbXNrWA",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVBy1t27kYeBCLPz8lkMntP31KCPvWm1_Cf2vS50veqh3wJoY4CqOjXPOvsvw",
       "image_credit": "Buffalo Bills",
       "news": [
         {
-          "url": "https://www.buffalobills.com/news/bills-sign-qb-clayton-tune-to-the-practice-squad",
-          "title": "Bills sign QB Clayton Tune to the practice squad",
+          "url": "https://www.buffalobills.com/news/qb-josh-allen-earns-third-consecutive-nomination-for-nfl-s-art-rooney-sportsmanship-award",
+          "title": "QB Josh Allen earns third consecutive nomination for NFL's Art Rooney Sportsmanship Award",
           "publisher": "Buffalo Bills",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGUp-N6TR0BR9A5f4by8LHdCIJd8KTZrasEuxc8XDiJAqHk7tQ_Ah3tbXNrWA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVBy1t27kYeBCLPz8lkMntP31KCPvWm1_Cf2vS50veqh3wJoY4CqOjXPOvsvw"
         },
         {
-          "url": "https://www.buffalorumblings.com/buffalo-bills-news/146685/buffalo-bills-sign-quarterback-to-practice-squad",
-          "title": "Bills sign quarterback to practice squad to replace Shane Buechele",
-          "publisher": "Buffalo Rumblings",
+          "url": "https://www.seahawks.com/news/seahawks-te-aj-barner-nominated-for-2026-art-rooney-sportsmanship-award",
+          "title": "Seahawks TE AJ Barner Nominated For 2026 Art Rooney Sportsmanship Award",
+          "publisher": "Seattle Seahawks",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbSb9LsV0E4V_b_Qhi3iG5to9XmV5pNtEGO9nO11Zs77-hekHuzrjygP1UuMw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn3-qk9JykQsaf-2YA7RCCWGqSqshUdsHGIb8vYb1y8msTBG_dxd-_6b14YuY"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/bills-add-qb-clayton-tune-215652272.html",
-          "title": "Bills add QB Clayton Tune to practice squad",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-announce-josh-allen-award-220215386.html",
+          "title": "Bills Announce Josh Allen Award Nomination Before Patriots Game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnXK_JLEwmrOO-UZNzABUGfiw1p7hONwlbbiyS535nWm0ndALgWLP1a4x8kX0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfMnT8hGRV0fMPsoz-J8gWL2IZZPJFkwNLwhR9gX6EfeXwZ0zn9HiM0-V3eSw"
         }
       ]
     },
     {
-      "query": "nocturne show",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T00:30:00Z",
+      "query": "fbi show",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T01:20:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66131726/?ref_=int_nwr_2",
-        "https://collider.com/12-12-12-apple-tv-streaming-success-november-2026/",
-        "https://www.imdb.com/fr/news/ni66130696/?ref_=nwc_art_perm"
+        "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+        "https://beinsure.com/news/fbi-launches-defenses-against-ai-cyberattacks/",
+        "https://thedefiant.io/frontier/ai/fbi-launches-campaign-against-ai-enabled-cyberattacks"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCFQLmtDRWBGiFAjppTO7AKpPTeGoFBAzN8ZWx_Uv8fHzowulPc4uLXm1tKJY",
-      "image_credit": "IMDb",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD3NFJwDxCj3v0XFWpEBLV_YhMfdFlJBMfGbPEvLxTr9RGiM6SoSFpj9yAiWI",
+      "image_credit": "Axios",
       "news": [
         {
-          "url": "https://www.imdb.com/news/ni66131726/?ref_=int_nwr_2",
-          "title": "12 12 12 (TV Series 2026) Episode 4 Recap and Ending Explained: Why Did The Russians Kill The Accountant?",
-          "publisher": "IMDb",
+          "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+          "title": "Exclusive: New FBI program targets AI cyberattacks",
+          "publisher": "Axios",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCFQLmtDRWBGiFAjppTO7AKpPTeGoFBAzN8ZWx_Uv8fHzowulPc4uLXm1tKJY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD3NFJwDxCj3v0XFWpEBLV_YhMfdFlJBMfGbPEvLxTr9RGiM6SoSFpj9yAiWI"
         },
         {
-          "url": "https://collider.com/12-12-12-apple-tv-streaming-success-november-2026/",
-          "title": "Apple TV Officially Scores a Worldwide No. 1 With Its New Crime Thriller",
-          "publisher": "Collider",
+          "url": "https://beinsure.com/news/fbi-launches-defenses-against-ai-cyberattacks/",
+          "title": "FBI launches Countershift to strengthen defenses against AI cyberattacks",
+          "publisher": "Beinsure",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlpD443zaG4W52ta4k7bRtQPEnF8r8hTwfx6V3H9UdZQb97Bb5h10YLfEkgMo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxJ03-CG_8n0Tm6MlXBeta4ahyWavYHZ9_sOdBWnvmdxIh5WW-8KOuL6f6H_E"
         },
         {
-          "url": "https://www.imdb.com/fr/news/ni66130696/?ref_=nwc_art_perm",
-          "title": "5 TV Shows To Watch If You Like 12 12 12",
-          "publisher": "IMDb",
+          "url": "https://thedefiant.io/frontier/ai/fbi-launches-campaign-against-ai-enabled-cyberattacks",
+          "title": "FBI Launches Campaign Against AI-Enabled Cyberattacks",
+          "publisher": "The Defiant",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9IY1rxh68nAQ-Yyw5DEIfAR2Hg4rnOkEHK-Nbr94zQqr3rLHvtiYBXxDWEKU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaFEEGZkxslvU8hG3dEDpDd9vwoDrEr3DFqeVtRwOejFY6lyRUswU_6C1sboY"
         }
       ]
     },
     {
-      "query": "the challenge",
+      "query": "penta",
       "approx_searches": "500+",
-      "published_at": "2026-12-01T00:30:00Z",
+      "published_at": "2026-12-01T01:10:00Z",
       "related_news_urls": [
-        "https://pagesix.com/2026/11/30/celebrity-news/the-challenge-star-tyler-duckworths-mom-makes-heartbreaking-revelation-after-sons-cause-of-death-is-determined/",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/27/tyler-duckworth-cause-of-death-the-challenge/92983418007/",
-        "https://www.al.com/life/2026/11/reality-tv-show-star-44-dead-cause-of-death-revealed.html"
+        "https://sports.yahoo.com/wrestling/articles/wwe-hall-famer-rey-mysterio-191502840.html",
+        "https://www.wwe.com/videos/team-usa-vs-team-mexico-traditional-survivor-series-match-survivor-series-wargames",
+        "https://www.wrestlingnewssource.com/news/101054/Penta-Pins-Rhodes-Punk-and-Rollins-to-Win-Survivor/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUDROro2mSKCu0gnqGI4rZkM2hNGgkAHB0GnNc-RLLVE70YMoJOM-nfyVJXTk",
-      "image_credit": "Page Six",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Pbu15LtUnum8Fhm3yH0-jWWiFsQS3cw9Pajmn7XWwgrbS61PERzw9K8KRYA",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://pagesix.com/2026/11/30/celebrity-news/the-challenge-star-tyler-duckworths-mom-makes-heartbreaking-revelation-after-sons-cause-of-death-is-determined/",
-          "title": "‘The Challenge’ star Tyler Duckworth’s mom makes heartbreaking revelation after son’s cause of death is determined",
-          "publisher": "Page Six",
+          "url": "https://sports.yahoo.com/wrestling/articles/wwe-hall-famer-rey-mysterio-191502840.html",
+          "title": "WWE Hall Of Famer Rey Mysterio Praises Survivor Series Partner Penta",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUDROro2mSKCu0gnqGI4rZkM2hNGgkAHB0GnNc-RLLVE70YMoJOM-nfyVJXTk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7Pbu15LtUnum8Fhm3yH0-jWWiFsQS3cw9Pajmn7XWwgrbS61PERzw9K8KRYA"
         },
         {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/27/tyler-duckworth-cause-of-death-the-challenge/92983418007/",
-          "title": "'The Challenge' alum Tyler Duckworth's cause of death revealed",
-          "publisher": "USA Today",
+          "url": "https://www.wwe.com/videos/team-usa-vs-team-mexico-traditional-survivor-series-match-survivor-series-wargames",
+          "title": "Team USA vs. Team Mexico | Traditional Survivor Series Match: Survivor Series: WarGames highlights",
+          "publisher": "WWE",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSktSXUCgHnnwTMXvVAZZ_t5xQfIrIUyP-v3okDuyvxMvCgwJO8ihgKYmTVCDU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdMSHzO4BOkkZcY7xWJbj61dUlmD4oVy3i58aOuhRKod6-89rFXcJAjlb5Trg"
         },
         {
-          "url": "https://www.al.com/life/2026/11/reality-tv-show-star-44-dead-cause-of-death-revealed.html",
-          "title": "Reality TV show star, 44, dead; Cause of death revealed",
-          "publisher": "AL.com",
+          "url": "https://www.wrestlingnewssource.com/news/101054/Penta-Pins-Rhodes-Punk-and-Rollins-to-Win-Survivor/",
+          "title": "Penta Pins Rhodes, Punk and Rollins to Win Survivor Series Match for Team Mexico",
+          "publisher": "Wrestling News Source",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuT6r0Il3bErudnuGeoaQknj6xuGEu9MlwsgrYD0X0p43BRUNQEx8MxLo2VfA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFw0CaDyqvFSgO426LWUFVbjCtUnHAdGrNV_nK-uYqk03dEOLu9JoQZ2-rQd8"
+        }
+      ]
+    },
+    {
+      "query": "police officer",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T01:10:00Z",
+      "related_news_urls": [
+        "https://www.wcnc.com/article/news/local/woman-says-she-was-ripped-out-of-home-arrested-after-flashing-headlights-to-warn-drivers-about-police/275-13ffe787-7212-4c0d-895b-3eadc955438f",
+        "https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged",
+        "https://abcnews.com/US/police-launch-force-investigation-after-video-shows-woman/story?id=138518423"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5SgF2s2kYNYLZ-3Ps8Gji1oVj1m7YjltZ7BaUjRwmrCXr4WPbKs6Ho9hCgto",
+      "image_credit": "WCNC",
+      "news": [
+        {
+          "url": "https://www.wcnc.com/article/news/local/woman-says-she-was-ripped-out-of-home-arrested-after-flashing-headlights-to-warn-drivers-about-police/275-13ffe787-7212-4c0d-895b-3eadc955438f",
+          "title": "Woman says she was ripped out of home, arrested after flashing headlights to warn drivers about police",
+          "publisher": "WCNC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5SgF2s2kYNYLZ-3Ps8Gji1oVj1m7YjltZ7BaUjRwmrCXr4WPbKs6Ho9hCgto"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged",
+          "title": "North Carolina police investigated after video shows woman dragged from home",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKFOkuQGdUYw9iOXjSXe2WS3p69sRvdTrneoed0DicNz-IijsXiGh2LvKsas8"
+        },
+        {
+          "url": "https://abcnews.com/US/police-launch-force-investigation-after-video-shows-woman/story?id=138518423",
+          "title": "Police launch use-of-force investigation after video shows woman dragged from home",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNip0zV0mK40mPWHYYfe0Q9T3lAwVslXokaJCeTrV5Wjw1y-0Vc9Sr9rvNEPk"
+        }
+      ]
+    },
+    {
+      "query": "marcus smart",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T01:10:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/11/30/sports/marcus-smart-gets-real-what-with-lakers-in-free-agency/",
+        "https://sports.yahoo.com/nba/articles/marcus-smart-hints-frustrating-lakers-211800212.html",
+        "https://www.silverscreenandroll.com/lakers-news/129567/marcus-smart-lakers-rockets-nba-free-agency-contract-offer-reaction"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvkk2dbbo8BfllkJFC7-UWC9ZRQ6YSHd5oks-32B3IBe5ihgW9m4Y3P13XMTc",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/11/30/sports/marcus-smart-gets-real-what-with-lakers-in-free-agency/",
+          "title": "Exclusive | Marcus Smart gets blunt, ‘disappointed’ with how Lakers handled free agency",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvkk2dbbo8BfllkJFC7-UWC9ZRQ6YSHd5oks-32B3IBe5ihgW9m4Y3P13XMTc"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/marcus-smart-hints-frustrating-lakers-211800212.html",
+          "title": "Marcus Smart Hints at Frustrating Lakers Experience During Free Agency",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBdVBndusXit3jUWhusqSiiG9LEmq5EAhBjASV9IyIIv2OSZ28Pwy6jHFEBLE"
+        },
+        {
+          "url": "https://www.silverscreenandroll.com/lakers-news/129567/marcus-smart-lakers-rockets-nba-free-agency-contract-offer-reaction",
+          "title": "Marcus Smart is still upset about not re-signing with the Lakers",
+          "publisher": "Silver Screen and Roll",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJtI1hC645cZtBz3OTLNQHLsM9PTAMcdGaczqShSKsqSeBHM2hTNRZvtn-Bec"
+        }
+      ]
+    },
+    {
+      "query": "josiah trotter",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T01:10:00Z",
+      "related_news_urls": [
+        "https://www.pewterreport.com/bucs-assessing-2026-draft-class-slivons-slant/",
+        "https://www.joebucsfan.com/2026/11/josiah-trotter-luke-kuechly/",
+        "https://www.yardbarker.com/nfl/articles/josiah_trotters_rookie_season_is_turning_heads_in_tampa_bay/s1_17135_44637039"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiR47_H8NNw8NpgMmpfA7cCEPjGaMadsKWKyaM2v9YFyGn1PGNpcjutRq7Bp0",
+      "image_credit": "Pewter Report",
+      "news": [
+        {
+          "url": "https://www.pewterreport.com/bucs-assessing-2026-draft-class-slivons-slant/",
+          "title": "Slivon’s Slant: Assessing Bucs’ 2026 Draft Class So Far",
+          "publisher": "Pewter Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiR47_H8NNw8NpgMmpfA7cCEPjGaMadsKWKyaM2v9YFyGn1PGNpcjutRq7Bp0"
+        },
+        {
+          "url": "https://www.joebucsfan.com/2026/11/josiah-trotter-luke-kuechly/",
+          "title": "Josiah Trotter = Luke Kuechly",
+          "publisher": "JoeBucsFan.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEwbWtwpGtPLDdEk0jw1RLnmDQvUz5DVBPObSx_mAbCf4SDgbVD5UuFa4YnBw"
+        },
+        {
+          "url": "https://www.yardbarker.com/nfl/articles/josiah_trotters_rookie_season_is_turning_heads_in_tampa_bay/s1_17135_44637039",
+          "title": "Josiah Trotter’s Rookie Season Is Turning Heads in Tampa Bay",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiSXf7IyBZ6h0X7yrIp2IzAOjwgpMX_C6QED3IDXx0Cn0QXHKhejk_azjZYJc"
         }
       ]
     }
