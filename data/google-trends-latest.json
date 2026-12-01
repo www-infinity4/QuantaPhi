@@ -3,17 +3,227 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T18:01:55.395369Z",
+  "checked_at": "2026-12-01T18:40:13.279737Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "lance taylor",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T18:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/maryland/article/with-jason-eck-seemingly-off-the-board-maryland-reportedly-has-new-top-choice-and-will-meet-with-a-new-name-293654799/",
+        "https://www.cbssports.com/college-football/news/maryland-hires-lance-taylor-terrapins-football-coach/",
+        "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/11/30/lance-taylor-maryland-football-coaching-candidate-search-jason-candle/93021456007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr2kNWLiFmiuioAL12Y2AO3OsGrJ9eOzy60jVcAKd8gNvezzZgN-ahF-UL5AE",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/maryland/article/with-jason-eck-seemingly-off-the-board-maryland-reportedly-has-new-top-choice-and-will-meet-with-a-new-name-293654799/",
+          "title": "With Jason Eck seemingly off the board, Maryland reportedly has new top choice and will meet with a new name",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr2kNWLiFmiuioAL12Y2AO3OsGrJ9eOzy60jVcAKd8gNvezzZgN-ahF-UL5AE"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/maryland-hires-lance-taylor-terrapins-football-coach/",
+          "title": "Maryland targets Lance Taylor as next coach: Terps eyeing Western Michigan boss to replace Mike Locksley",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0p6knZE3pHB5LJW8WeOqSyOFLH2AmAENBREVF_MUqsQ6CCfBubfTEa2rnCkM"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/11/30/lance-taylor-maryland-football-coaching-candidate-search-jason-candle/93021456007/",
+          "title": "Jason Eck is out. Here’s who has emerged as Maryland’s top coaching candidate",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSunERK73QMtk9h4oYqncQirXz3wFPeI827JZLbPQSRO8m8WAB1K-j1dvi2BDw"
+        }
+      ]
+    },
+    {
+      "query": "christopher nolan",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-01T18:10:00Z",
+      "related_news_urls": [
+        "https://www.avclub.com/matt-johnson-didnt-see-the-odyssey",
+        "https://www.darkhorizons.com/tony-director-isnt-a-chris-nolan-film-fan/",
+        "https://www.pajiba.com/news/matt-johnson-takes-shots-at-christopher-nolans-cold-and-dead-films.php"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT3xS9bqzgQ_F_K7pQLtN1zIizzQbATfxMj1AsQLKrgeweYyjx_94GaPJzF2k",
+      "image_credit": "A.V. Club",
+      "news": [
+        {
+          "url": "https://www.avclub.com/matt-johnson-didnt-see-the-odyssey",
+          "title": "Matt Johnson hasn't seen The Odyssey but knows it's probably \"cold and dead\"",
+          "publisher": "A.V. Club",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT3xS9bqzgQ_F_K7pQLtN1zIizzQbATfxMj1AsQLKrgeweYyjx_94GaPJzF2k"
+        },
+        {
+          "url": "https://www.darkhorizons.com/tony-director-isnt-a-chris-nolan-film-fan/",
+          "title": "“Tony” Director Isn’t A Chris Nolan Film Fan",
+          "publisher": "Dark Horizons",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkfY9kUmNcWDtVcNtymA26x3aZ4Sg9jf8EzvwyKfUU8xW6JB7MTRuRLrVpA9w"
+        },
+        {
+          "url": "https://www.pajiba.com/news/matt-johnson-takes-shots-at-christopher-nolans-cold-and-dead-films.php",
+          "title": "Matt Johnson Takes Shots at Christopher Nolan’s ‘Cold and Dead’ Films",
+          "publisher": "Pajiba",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKQ6CWK-IIoxQWIKEejvJ8M206KvPF29qrxQ8Y4yZ6Pz_PaHiQOeVzWl4wkNA"
+        }
+      ]
+    },
+    {
+      "query": "pamela anderson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T18:00:00Z",
+      "related_news_urls": [
+        "https://wwd.com/pop-culture/celebrity-news/pamela-anderson-vivienne-westwood-dress-fashion-awards-1239470383/",
+        "https://www.harpersbazaar.com/beauty/hair/a74576499/pamela-anderson-bouncy-bob/",
+        "https://www.vogue.co.uk/article/pamela-anderson-fashion-awards-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXkeM7GB09-t3HgqY9stmNt7gMj4sUtxxeJD5S-CzGX3fb60-H4i85VzHFr28",
+      "image_credit": "WWD",
+      "news": [
+        {
+          "url": "https://wwd.com/pop-culture/celebrity-news/pamela-anderson-vivienne-westwood-dress-fashion-awards-1239470383/",
+          "title": "Pamela Anderson's Custom Couture Moment at the 2026 Fashion Awards",
+          "publisher": "WWD",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXkeM7GB09-t3HgqY9stmNt7gMj4sUtxxeJD5S-CzGX3fb60-H4i85VzHFr28"
+        },
+        {
+          "url": "https://www.harpersbazaar.com/beauty/hair/a74576499/pamela-anderson-bouncy-bob/",
+          "title": "Pamela Anderson’s “Italian Bob” Is the Perfect Hairstyle for Women Over 50. Here’s How to Recreate It",
+          "publisher": "Harper's BAZAAR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrLjfC1C0bIauKPqEtyks-3C6gDykdRwQcHCjKAEVAglo6Sdw13oWhw1uGFSU"
+        },
+        {
+          "url": "https://www.vogue.co.uk/article/pamela-anderson-fashion-awards-2026",
+          "title": "Pamela Anderson’s Fashion Awards Ice-Breaker? Pickles",
+          "publisher": "British Vogue",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg8eMFyHPBnmmQoHrmbuvzB_CYaX2qVZEvH2-KpBB2qfxUV0-bueUIHhydzqo"
+        }
+      ]
+    },
+    {
+      "query": "muse charm",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T17:50:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+        "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
+        "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2M8CNkxADcbOMLYCqaukLYJIPMRV6YgOh-YbXYMbdsbrk31FuXHf6kbcpick",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "title": "Meta is testing whether AI agents can sell hardware",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2M8CNkxADcbOMLYCqaukLYJIPMRV6YgOh-YbXYMbdsbrk31FuXHf6kbcpick"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
+          "title": "Meta’s Muse Charm Shows That AI Devices Are Poised to Rival Phones",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXErd9ZAT78-x4d3SrThGEXDV5i_I7ksQYqEpEWafoLd0pxt7npMsgKzU7ny8"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+          "title": "Muse Charm launches this week, and it goes on sale today",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQschW4Xp3VIMM6AjGnd-ir7G9QBg6GMYuhNBrSKXKIafc_x3gtIjj9EeNXo_I"
+        }
+      ]
+    },
+    {
+      "query": "heather dinich",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T17:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+        "https://www.ncaa.com/news/football/article/2026-11-29/college-football-playoff-rankings-predictions-what-2026s-fifth-cfp-top-25-bracket",
+        "https://www.nytimes.com/athletic/7825825/2026/12/01/college-football-playoff-bubble-iowa-alabama-usc/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr-2IJjA8sDeSFvPQFaTuXMoxhPgxDbiNUZCpMthyvYfaILBLHIHaHqmvsRG0",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50639024/cfp-playoff-2026-bubble-watch-week-fifth-ranking",
+          "title": "Who's on the College Football Playoff bubble ahead of committee's fifth ranking?",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr-2IJjA8sDeSFvPQFaTuXMoxhPgxDbiNUZCpMthyvYfaILBLHIHaHqmvsRG0"
+        },
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-11-29/college-football-playoff-rankings-predictions-what-2026s-fifth-cfp-top-25-bracket",
+          "title": "College Football Playoff rankings predictions: Bracket, top 25 projections for Week 14 conference championship week",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSX0_TorgVH859toHokw3lnZ7nkBNmVv4Xrotl3XOtUKgs44s3Qo4Pe0fVSxgA"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7825825/2026/12/01/college-football-playoff-bubble-iowa-alabama-usc/",
+          "title": "Iowa, Alabama or USC? The cases for the last at-large bid: College Football Playoff Bubble Watch",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA13brEy708Lf8XfgOaNsNB_PoYZQvP1jJUvrDU53RUqJMK8bG6wh6ulWVq4k"
+        }
+      ]
+    },
+    {
+      "query": "guyana",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T17:50:00Z",
+      "related_news_urls": [
+        "https://guyanachronicle.com/2026/12/01/gogec-to-lead-guyanese-business-delegation-to-gastech-2027-in-houston/",
+        "https://www.reuters.com/business/energy/exxon-mobil-says-guyana-output-top-1-million-bpd-within-weeks-2026-11-24/",
+        "https://energiesmedia.com/off-guyana-november-fifth-floating-vessel/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGeOiww7xYHFiB10g3KpASL6aJV1TlWoQl1gVz34S_Jn60yykWzC-Y6JeTJ6Y",
+      "image_credit": "Guyana Chronicle",
+      "news": [
+        {
+          "url": "https://guyanachronicle.com/2026/12/01/gogec-to-lead-guyanese-business-delegation-to-gastech-2027-in-houston/",
+          "title": "GOGEC to lead Guyanese business delegation to Gastech 2027 in Houston",
+          "publisher": "Guyana Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGeOiww7xYHFiB10g3KpASL6aJV1TlWoQl1gVz34S_Jn60yykWzC-Y6JeTJ6Y"
+        },
+        {
+          "url": "https://www.reuters.com/business/energy/exxon-mobil-says-guyana-output-top-1-million-bpd-within-weeks-2026-11-24/",
+          "title": "ExxonMobil says Guyana output to top 1 million bpd within weeks",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1yVgxPFEjtVDkb16GiLBaFH_3_mwqVKfbxtyYqWurqkz8RwU7gqHHwFUvm_Q"
+        },
+        {
+          "url": "https://energiesmedia.com/off-guyana-november-fifth-floating-vessel/",
+          "title": "Off Guyana on November 16, a fifth floating vessel began taking in oil at Uaru, and the country's offshore output capacity crossed 1.1 million barrels a day",
+          "publisher": "Energies Media",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeoVkS3SXW1bISdsHozkbP_xthLM1C25u-NNYge08GrRe-J2tgMyR3xUnficY"
+        }
+      ]
+    },
     {
       "query": "kirk ferentz",
       "approx_searches": "500+",
       "published_at": "2026-12-01T17:40:00Z",
       "related_news_urls": [
         "https://247sports.com/college/iowa/longformarticle/iowa-football-college-football-playoff-projected-rankings-conference-championship-week-293688540/",
-        "https://sports.yahoo.com/college-football/articles/where-hawkeyes-land-tuesday-college-155501644.html",
-        "https://www.kcci.com/article/iowa-knocked-out-of-big-ten-championship-after-washington-upends-oregon/74555897"
+        "https://www.kcci.com/article/iowa-knocked-out-of-big-ten-championship-after-washington-upends-oregon/74555897",
+        "https://sports.yahoo.com/college-football/articles/where-hawkeyes-land-tuesday-college-155501644.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgBF3Z3-ukCFKU74Z3QQe1S59nHJE4BEu8s_ZfKaxGz84bIUwwuwUMOps4yHw",
       "image_credit": "247Sports",
@@ -26,18 +236,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgBF3Z3-ukCFKU74Z3QQe1S59nHJE4BEu8s_ZfKaxGz84bIUwwuwUMOps4yHw"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/where-hawkeyes-land-tuesday-college-155501644.html",
-          "title": "Where Will the Hawkeyes Land in Tuesday’s College Football Playoff Rankings?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYwrECcHeAE8XruEi9pBpCumFvCA1Fzgpzs6XKseF_dmL2PXX8O6v1fy9HYuQ"
-        },
-        {
           "url": "https://www.kcci.com/article/iowa-knocked-out-of-big-ten-championship-after-washington-upends-oregon/74555897",
           "title": "Iowa knocked out of Big Ten Championship after Washington upends Oregon",
           "publisher": "KCCI",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRth3CBfJuPCCZoUe-x7ilNMfI0RahhJBqGcO-aIA3TvDOWXNFUs76YT-6fSO8"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/where-hawkeyes-land-tuesday-college-155501644.html",
+          "title": "Where Will the Hawkeyes Land in Tuesday’s College Football Playoff Rankings?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYwrECcHeAE8XruEi9pBpCumFvCA1Fzgpzs6XKseF_dmL2PXX8O6v1fy9HYuQ"
         }
       ]
     },
@@ -46,44 +256,44 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-01T17:30:00Z",
       "related_news_urls": [
-        "https://abc7chicago.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
-        "https://www.nbcnews.com/news/us-news/video-shows-ice-officer-dragging-man-california-grocery-store-others-c-rcna612176",
-        "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store"
+        "https://abc7ny.com/post/javits-frimpong-murder-second-teen-arrested-bronx-student/20107011/",
+        "https://www.nydailynews.com/2026/12/01/second-arrest-made-in-shooting-death-of-javits-frimpong-15-ambushed-walking-to-bronx-school/",
+        "https://www.fox5ny.com/news/javits-frimpong-fatal-shooting-bronx-3-teens-charged"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc",
-      "image_credit": "ABC7 Chicago",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHaiz21veMZCOGb-gw5FPGCR08diN3CA4va1ardQddrKeh4C8bV8Ld3EGTGQM",
+      "image_credit": "ABC7 New York",
       "news": [
         {
-          "url": "https://abc7chicago.com/story/viral-video-shows-ice-agents-dragging-man-lamont-grocery-store/20103701/",
-          "title": "ICE agents drag man from California grocery store in viral video",
-          "publisher": "ABC7 Chicago",
+          "url": "https://abc7ny.com/post/javits-frimpong-murder-second-teen-arrested-bronx-student/20107011/",
+          "title": "Javits Frimpong killing: Two more teens charged with murder",
+          "publisher": "ABC7 New York",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrgFHJvN7_tlkgRPsr29BdnuInOQtmdQYUP1Uew1-ZeUvNC1zZMFiAkROD2qc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHaiz21veMZCOGb-gw5FPGCR08diN3CA4va1ardQddrKeh4C8bV8Ld3EGTGQM"
         },
         {
-          "url": "https://www.nbcnews.com/news/us-news/video-shows-ice-officer-dragging-man-california-grocery-store-others-c-rcna612176",
-          "title": "Video shows ICE officer dragging man from California grocery store as others cling to his legs",
-          "publisher": "NBC News",
+          "url": "https://www.nydailynews.com/2026/12/01/second-arrest-made-in-shooting-death-of-javits-frimpong-15-ambushed-walking-to-bronx-school/",
+          "title": "Final two suspects arrested in shooting death of Javits Frimpong, 15-year-old Bronx student",
+          "publisher": "New York Daily News",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShZL7FiRo7m7J2d-coQ0z_lYZx_SbM1RWqp4DyAghjF2H_E5VyoERIN2eStcQ"
         },
         {
-          "url": "https://www.latimes.com/california/story/2026-11-29/video-shows-federal-agent-violently-dragging-worker-out-of-california-grocery-store",
-          "title": "‘As if he was a dog’: Video shows federal agent dragging man out of California grocery store",
-          "publisher": "Los Angeles Times",
+          "url": "https://www.fox5ny.com/news/javits-frimpong-fatal-shooting-bronx-3-teens-charged",
+          "title": "3 teens now charged in Bronx murder of Javits Frimpong, 15, NYPD says",
+          "publisher": "FOX 5 New York",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuwO6sizkQTtR2D1VXPyPCIqA8OtpPFxvoDf2MG76DyfcXYmM3KKqLPgxz-fw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSijN6s61UWUJ1S70IEMbW3PIUJ2D49vxuD1_oLKx-BQJGtdG0T5-UDU-TnaQk"
         }
       ]
     },
     {
       "query": "michael king",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-01T17:20:00Z",
       "related_news_urls": [
         "https://www.espn.com/mlb/story/_/id/50641289/padres-sign-suzuki-bieber-abreu-king-france-flurry",
-        "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
-        "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/"
+        "https://www.mlbtraderumors.com/2026/12/padres-to-sign-shane-bieber.html",
+        "https://www.mlb.com/news/michael-king-padres-free-agent-contract"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCbNDs1cG2COfjmy1ps5ckipJ9ef_1G5PISfVDtECLRVqOKrPQuRPCgBymo_o",
       "image_credit": "ESPN",
@@ -96,59 +306,24 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCbNDs1cG2COfjmy1ps5ckipJ9ef_1G5PISfVDtECLRVqOKrPQuRPCgBymo_o"
         },
         {
-          "url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
-          "title": "Padres go from quiet spectators to free agency bombshells in just an hour",
+          "url": "https://www.mlbtraderumors.com/2026/12/padres-to-sign-shane-bieber.html",
+          "title": "Padres To Sign Shane Bieber",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxvCV0Prlpwv2Co5TtnCONqbef7JG5XFJw-L4EXKQSzpHErcobiM9NmbuyKyo"
+        },
+        {
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "title": "King returning to Padres on four-year, $108M deal (sources)",
           "publisher": "MLB.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUgyFtCFy_s3ifgZkbWjtY1NE4eK9HmG2xYGSdqe7MqgaP5iEkY-T0T_KiglE"
-        },
-        {
-          "url": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/",
-          "title": "Padres revamp roster with Seiya Suzuki, Michael King, Ty France, Shane Bieber and Bryan Abreu, per reports",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfpIImXiV4VyBFFaObQnTjNTaefBUV5lncGFACTM-Ae-U4dW28s8q62W4VS3w"
-        }
-      ]
-    },
-    {
-      "query": "tmz",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T17:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/tmz-streaming-live-come-newsroom-183013327.html",
-        "https://www.limapagi.id/en/tmz-newsroom-weekday-live-streams",
-        "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj0-E8UIAqPk_j8bybs5thhPLccoFrZRtbmff1qXsy6NJIyhsXlVp8bpSdjLk",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/tmz-streaming-live-come-newsroom-183013327.html",
-          "title": "TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj0-E8UIAqPk_j8bybs5thhPLccoFrZRtbmff1qXsy6NJIyhsXlVp8bpSdjLk"
-        },
-        {
-          "url": "https://www.limapagi.id/en/tmz-newsroom-weekday-live-streams",
-          "title": "TMZ Opens Newsroom to Viewers Through Weekday Live Streams",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjgqzFEkgyNkgkz4BIDweVDULWGVOCgvnAaQS0h6HABeRKg7sSOBlET20gJnw"
-        },
-        {
-          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "title": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ & Batman Franchise Was 93",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUFJ-l4r0YfUSSdL2QXrkd7iBAs46BAf6vosGJ_ib_R79V3AjkpL8SywgvoGE"
         }
       ]
     },
     {
       "query": "antequera vs levante",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-01T17:20:00Z",
       "related_news_urls": [
         "https://www.superdeporte.es/levante-ud/2026/12/01/once-elegidos-luis-castro-segunda-137069575.html",
@@ -178,181 +353,6 @@
           "publisher": "Levante UD | Web Oficial",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlvRW3xhxAbsvdJkA7rDNNrqM6zk40tqllNV6naAtWY8gRijYLxybQ8aYYiLw"
-        }
-      ]
-    },
-    {
-      "query": "norfolk state vs iowa state",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T17:20:00Z",
-      "related_news_urls": [
-        "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-womens/2026/12/01/iowa-state-vs-norfolk-state-womens-basketball-how-to-watch-tv-channel/93018447007/",
-        "https://www.fubo.tv/news/womens-college-basketball/iowa-state-vs-norfolk-state-where-to-watch-stream-info-tv-channel-and-live-updates-december-01-2026/",
-        "https://cyclones.com/news/2026/11/30/womens-basketball-primer-iowa-state-vs-norfolk-state"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp7pja_Azc-0Jh1Wl1uZ5-CBHkMZ_0ysl5ujGHrtSnjo_qqkls5UDsmVYtaRQ",
-      "image_credit": "The Des Moines Register",
-      "news": [
-        {
-          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-womens/2026/12/01/iowa-state-vs-norfolk-state-womens-basketball-how-to-watch-tv-channel/93018447007/",
-          "title": "How to watch Iowa State women's basketball vs. Norfolk State Tuesday",
-          "publisher": "The Des Moines Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRp7pja_Azc-0Jh1Wl1uZ5-CBHkMZ_0ysl5ujGHrtSnjo_qqkls5UDsmVYtaRQ"
-        },
-        {
-          "url": "https://www.fubo.tv/news/womens-college-basketball/iowa-state-vs-norfolk-state-where-to-watch-stream-info-tv-channel-and-live-updates-december-01-2026/",
-          "title": "Iowa State vs Norfolk State - Where to Watch, Stream Info, TV Channel, and Live Updates (December 01, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx2VeDojQR0rEjnj_djNop8LEO5U4GzzP_xkhGGrhlTS658ZX7yj0t2qpE3Ok"
-        },
-        {
-          "url": "https://cyclones.com/news/2026/11/30/womens-basketball-primer-iowa-state-vs-norfolk-state",
-          "title": "PRIMER: Iowa State vs. Norfolk State",
-          "publisher": "Iowa State Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8zTVDDV6YWvfztkzHzZNihatr8GFGcwU77lkyqwY4JozxilnSZfnCXzMWT0s"
-        }
-      ]
-    },
-    {
-      "query": "alfred",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T17:10:00Z",
-      "related_news_urls": [
-        "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
-        "https://www.theoldhamtimes.co.uk/news/26778105.alfred-enoch-star-world-premiere-shooters/",
-        "https://aboutmanchester.co.uk/alfred-enoch-to-star-in-world-premiere-of-shooters-in-royal-exchange-theatre-companys-first-production-of-2027/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqClXk804sbZyoBe_AlILU7CtrfjkpaGVg27SufN58ZGFco78yyjviYBX3RVw",
-      "image_credit": "WhatsOnStage",
-      "news": [
-        {
-          "url": "https://www.whatsonstage.com/news/alfred-enoch-to-play-famed-photographer-gordon-parks-in-new-royal-exchange-show_1738747/",
-          "title": "Alfred Enoch to play famed photographer Gordon Parks in new Royal Exchange show",
-          "publisher": "WhatsOnStage",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqClXk804sbZyoBe_AlILU7CtrfjkpaGVg27SufN58ZGFco78yyjviYBX3RVw"
-        },
-        {
-          "url": "https://www.theoldhamtimes.co.uk/news/26778105.alfred-enoch-star-world-premiere-shooters/",
-          "title": "Alfred Enoch to star in Shooters at Manchester’s Royal Exchange",
-          "publisher": "Oldham Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOjUIEdCzpIn6q0P_T96sRfAWKWQuTK_wRirkuI0gXOVd4BvEh8V8eUYpGFCY"
-        },
-        {
-          "url": "https://aboutmanchester.co.uk/alfred-enoch-to-star-in-world-premiere-of-shooters-in-royal-exchange-theatre-companys-first-production-of-2027/",
-          "title": "Alfred Enoch to star in world premiere of Shooters in Royal Exchange Theatre Company's first production of 2027",
-          "publisher": "About Manchester",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxznzurzUrrDk3EzG2EH0Rpuf5wmNIEN3HfKWrT3CeyZeesyko9Ap17BnWMII"
-        }
-      ]
-    },
-    {
-      "query": "jalen washington",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T17:10:00Z",
-      "related_news_urls": [
-        "https://www.knoxnews.com/story/sports/college/university-of-tennessee/mens-basketball/2026/12/01/tennessee-basketball-jalen-washington-eligibility-hearing-indiana/92878378007/",
-        "https://www.si.com/college/tennessee/men-s-basketball/tennessee-basketball-big-man-jalen-washington-has-been-granted-eligibility-01m8sa1bt02n",
-        "https://www.on3.com/teams/tennessee-volunteers/news/jalen-washington-lawsuit-hearing-ruling-update-tennessee-vols-basketball/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR60NKIz50v6A0T62ceaqkrPuqhA9i6GMuDEYERvVunc7FeyEeIR93CQL-KpCI",
-      "image_credit": "Knoxville News Sentinel",
-      "news": [
-        {
-          "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/mens-basketball/2026/12/01/tennessee-basketball-jalen-washington-eligibility-hearing-indiana/92878378007/",
-          "title": "Jalen Washington ruled eligible for Tennessee basketball in Indiana court",
-          "publisher": "Knoxville News Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR60NKIz50v6A0T62ceaqkrPuqhA9i6GMuDEYERvVunc7FeyEeIR93CQL-KpCI"
-        },
-        {
-          "url": "https://www.si.com/college/tennessee/men-s-basketball/tennessee-basketball-big-man-jalen-washington-has-been-granted-eligibility-01m8sa1bt02n",
-          "title": "Tennessee Basketball Big Man Jalen Washington Has Been Granted Eligibility",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg30dvSDVtuTynvb9-_W-mejfvZCGzXmbwQCo5lA70wn_E7XKFuNXjy6ByFww"
-        },
-        {
-          "url": "https://www.on3.com/teams/tennessee-volunteers/news/jalen-washington-lawsuit-hearing-ruling-update-tennessee-vols-basketball/",
-          "title": "Rick Barnes updates timeline on Tennessee forward Jalen Washington's lawsuit vs. NCAA",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR57Qmp1ojVZCG6VUzZuv2_7LRdCqtosbZONoz88VauknQi7ABvRb1SANHxqlQ"
-        }
-      ]
-    },
-    {
-      "query": "michael caine",
-      "approx_searches": "500000+",
-      "published_at": "2026-12-01T16:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-        "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
-        "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "title": "Michael Caine Dies: Oscar-Winning Star Of ‘Hannah And Her Sisters’, ‘Alfie’ & Batman Franchise Was 93",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys"
-        },
-        {
-          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
-          "title": "Michael Caine, Oscar-winning star beloved for roguish charm, dies at 93",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLuxagDsMjmuno4cvboqxa4_CClusjp6jalxkLB0lQpX4bWZnt0K0gKjeucgs"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-caine-dead-ipcress-file-alfie-hannah-sisters-batman-1236765878/",
-          "title": "Michael Caine, British Star in a Class All His Own, Dies at 93",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzDRFHPD3dfzl4vJ_dtaXPHNNwehfrWW-nIkTMnThSsYdjrCPlPgbQ2sQyXsA"
-        }
-      ]
-    },
-    {
-      "query": "clarence thomas",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-01T16:50:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/politics/clarence-thomas-dismantles-lawyers-sweeping-asylum-claim-biting-courtroom-analogy",
-        "https://www.scotusblog.com/2026/11/justices-appear-likely-to-find-that-termination-of-asylum-blocks-green-card-access/",
-        "https://www.washingtonpost.com/opinions/2026/11/23/supreme-court-bucked-trump-tariffs-asylum-ban-case-will-be-harder/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-Qy_oPEMaMJ6PCkFxzIb_mFZuecIl2hVEBgexWdpmnESnMNFtcdEFjTX_5uA",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/politics/clarence-thomas-dismantles-lawyers-sweeping-asylum-claim-biting-courtroom-analogy",
-          "title": "Clarence Thomas dismantles lawyer’s sweeping asylum claim with biting courtroom analogy",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-Qy_oPEMaMJ6PCkFxzIb_mFZuecIl2hVEBgexWdpmnESnMNFtcdEFjTX_5uA"
-        },
-        {
-          "url": "https://www.scotusblog.com/2026/11/justices-appear-likely-to-find-that-termination-of-asylum-blocks-green-card-access/",
-          "title": "Justices appear likely to find that termination of asylum blocks green card access",
-          "publisher": "SCOTUSblog",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAUnWoJBSbyXxmKS39aPi2rrAa4kJ0XaOq7SC-DVM4aobp54Vo1YnSA1WkLXU"
-        },
-        {
-          "url": "https://www.washingtonpost.com/opinions/2026/11/23/supreme-court-bucked-trump-tariffs-asylum-ban-case-will-be-harder/",
-          "title": "Opinion | The Supreme Court might cross more than Trump at the border",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTU-JZBVSuFeqQO3qqMFzyXLXoF7QrgycwfNJVcxjquXO7KYVFfVhxhIWxEh0"
         }
       ]
     }
