@@ -3,27 +3,97 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-01T21:34:20.822812Z",
+  "checked_at": "2026-12-01T22:02:08.088705Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "john wayne airport name change",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-01T21:30:00Z",
+      "related_news_urls": [
+        "https://ktla.com/news/orange-county/orange-county-vote-john-wayne-airport-name-change/",
+        "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html",
+        "https://www.cnn.com/2026/12/01/us/john-waynes-airport-name"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNBKceB0F3SKVn1g9UmX4-8fZOwQuc7KzPu8T_w0ENcSEKcbZ1gsHetW4lzDE",
+      "image_credit": "KTLA",
+      "news": [
+        {
+          "url": "https://ktla.com/news/orange-county/orange-county-vote-john-wayne-airport-name-change/",
+          "title": "John Wayne Airport faces vote to remove actor’s name",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNBKceB0F3SKVn1g9UmX4-8fZOwQuc7KzPu8T_w0ENcSEKcbZ1gsHetW4lzDE"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/01/us/john-wayne-airport-name.html",
+          "title": "John Wayne’s Name Is Removed From a Southern California Airport",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOfAyNWlWwfGJczT9yo5t6H6DrGdwVfzrtAIgHBhTJbrC5c9LdT6UVtJKLTCE"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/01/us/john-waynes-airport-name",
+          "title": "Why John Wayne’s name may be stripped from an LA area airport",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgJlNCPx8SJ4Ue9SGM34nYnCDHowlD3FIBZyCq7EnPJYaljdYYI1bfpkZfeuM"
+        }
+      ]
+    },
+    {
+      "query": "yoan moncada",
+      "approx_searches": "500+",
+      "published_at": "2026-12-01T21:30:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+        "https://www.beisbolfr.com/p/sources-cubs-and-yoan-moncada-agree",
+        "https://www.rotowire.com/baseball/headlines/yoan-moncada-injury-inks-milb-deal-with-cubs-1028761"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQScoSHNAaSKV5hb8DC3wUevOf3-jvQZjVFiNeljdlf0Q4fl-lLVSSvmVGaVec",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+          "title": "Cubs To Sign Yoan Moncada On Minor League Deal",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQScoSHNAaSKV5hb8DC3wUevOf3-jvQZjVFiNeljdlf0Q4fl-lLVSSvmVGaVec"
+        },
+        {
+          "url": "https://www.beisbolfr.com/p/sources-cubs-and-yoan-moncada-agree",
+          "title": "Sources: Cubs agree to minor league deal with Yoan Moncada",
+          "publisher": "Beisbol FR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGRKRTcDHCBVL93peTSbFtacFCBSzUfaAApHnqc4P1kbU9qos1ajZvQfmZh7c"
+        },
+        {
+          "url": "https://www.rotowire.com/baseball/headlines/yoan-moncada-injury-inks-milb-deal-with-cubs-1028761",
+          "title": "Yoan Moncada Injury: Inks MiLB deal with Cubs",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpU5gEZWQzsHz8cNau0Qh5Fmw9S6lfV-WRDa6c_4iXKtsS4GtRBOSwAas46yw"
+        }
+      ]
+    },
+    {
       "query": "canadá - méxico",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-01T21:20:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17584264/mexico-decreto-volver-mundial-femenil-kenti-robles",
+        "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17584668/mexico-femenil-vs-canada-concacaf-w-mundial-minuto-a-minuto",
         "https://es.concacaf.com/competitions/w-championship/news/sanchez-ovalle-y-shaw-encabezan-el-xi-ideal-de-los-cuartos-de-final-del-campeonato-w",
         "https://www.lavozarizona.com/story/deportes/futbol/2026/11/30/mexico-vs-canada-femenil-semifinal-campeonato-concacaf-2026-hora-donde-ver/93025943007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgT89FHInWxnnnNmELfMjikKKRLcYmbi4lqZdUenlWkGMcveu-7LMsbU4hXho",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI4LihEQ9kTm0a8wq1wIbmIOIZ5DV8Rk1iSYuTN0LUKAXgPti3czoM4xlL0FU",
       "image_credit": "ESPN Deportes",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17584264/mexico-decreto-volver-mundial-femenil-kenti-robles",
-          "title": "México 'decretó' no volver a ver un Mundial por TV: Ordoñez",
+          "url": "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/17584668/mexico-femenil-vs-canada-concacaf-w-mundial-minuto-a-minuto",
+          "title": "En vivo: México enfrenta a Canadá en la semifinal de Concacaf W",
           "publisher": "ESPN Deportes",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgT89FHInWxnnnNmELfMjikKKRLcYmbi4lqZdUenlWkGMcveu-7LMsbU4hXho"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI4LihEQ9kTm0a8wq1wIbmIOIZ5DV8Rk1iSYuTN0LUKAXgPti3czoM4xlL0FU"
         },
         {
           "url": "https://es.concacaf.com/competitions/w-championship/news/sanchez-ovalle-y-shaw-encabezan-el-xi-ideal-de-los-cuartos-de-final-del-campeonato-w",
@@ -42,30 +112,100 @@
       ]
     },
     {
+      "query": "guitarist",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T21:20:00Z",
+      "related_news_urls": [
+        "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
+        "https://www.wbbjtv.com/2026/12/01/killers-guitarist-dave-keuning-says-he-is-suffered-major-stroke/",
+        "https://www.syracuse.com/entertainment/2026/11/beloved-rock-guitarist-had-40-chance-of-survival-after-major-health-scare-what-to-know.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4e_wMTpyPWYUVCkI9a3Au34H8J-O6hJqahl1ZViJIJPaemX3pne-XbB2A1Vw",
+      "image_credit": "Pitchfork",
+      "news": [
+        {
+          "url": "https://pitchfork.com/story/the-killers-dave-keuning-survived-a-major-stroke-this-month/",
+          "title": "The Killers’ Dave Keuning Survived a “Major Stroke” This Month",
+          "publisher": "Pitchfork",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4e_wMTpyPWYUVCkI9a3Au34H8J-O6hJqahl1ZViJIJPaemX3pne-XbB2A1Vw"
+        },
+        {
+          "url": "https://www.wbbjtv.com/2026/12/01/killers-guitarist-dave-keuning-says-he-is-suffered-major-stroke/",
+          "title": "The Killers guitarist Dave Keuning says he suffered a major stroke",
+          "publisher": "www.wbbjtv.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBId8RjChh5cd9FzIBqeK4B9ptBpchsimajk-xGzmdHbhLOD9T7MCJv3hNUg4"
+        },
+        {
+          "url": "https://www.syracuse.com/entertainment/2026/11/beloved-rock-guitarist-had-40-chance-of-survival-after-major-health-scare-what-to-know.html",
+          "title": "Beloved rock guitarist had 40% chance of survival after major health scare: What to know",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbTJHdKx89VKCYlR9S9p9cYmu31fgI97iL3ARrdigkWT0zmCzxZplUPjOjM2Y"
+        }
+      ]
+    },
+    {
+      "query": "international criminal court",
+      "approx_searches": "200+",
+      "published_at": "2026-12-01T21:20:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
+        "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
+        "https://dawnmena.org/icc-prosecute-trump-and-rubio-for-aiding-israels-crimes-and-attacking-the-court/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_us1ZgXJqNth30e6EG17KYRXjCKaYHiQ0E2Rv5A6VNx1AbHMuL7ohfwHT4QM",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/icc-trump-rubio-investigation-israel-gaza",
+          "title": "ICC urged to prosecute Trump and Rubio for complicity in Israel’s crimes in Gaza",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_us1ZgXJqNth30e6EG17KYRXjCKaYHiQ0E2Rv5A6VNx1AbHMuL7ohfwHT4QM"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions",
+          "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3gWHawaGcKAv9n2agZY_ue87qtVhp8FPT3Cf10T81EE8fmELlD5-yNWyO8PE"
+        },
+        {
+          "url": "https://dawnmena.org/icc-prosecute-trump-and-rubio-for-aiding-israels-crimes-and-attacking-the-court/",
+          "title": "ICC: Prosecute Trump and Rubio for Aiding Israel’s Crimes and Attacking the Court",
+          "publisher": "Democracy for the Arab World Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoimodqlsDo96FUnPLYbcc9ryrQ6qmRDy4sfhlDpd4TMS3LeI7RrKzJ8Rkt5Q"
+        }
+      ]
+    },
+    {
       "query": "amber alert",
       "approx_searches": "500+",
       "published_at": "2026-12-01T21:20:00Z",
       "related_news_urls": [
-        "https://www.nbcdfw.com/news/local/amber-alert-missing-14-year-old-plano-girl/4112684/",
         "https://www.cbsnews.com/texas/news/plano-missing-teen-november-2026/",
+        "https://www.nbcdfw.com/news/local/amber-alert-missing-14-year-old-plano-girl/4112684/",
         "https://www.wfaa.com/article/news/crime/amber-alert-issued-for-plano-teen/287-f0ce58b1-541b-4ff6-b89c-1c2c9ade8815"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk6mR1-qI_2BWNIXmc0qtYCoqqQCcqKob7uf38GWdqx3IHt_vH-BY5UcuE-2g",
-      "image_credit": "NBC 5 Dallas-Fort Worth",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgDenmP1EoqFT18WS54IOh8LnHZ1P9JiQpNhn9Ymgd0a5ftmgwA5ZYO4hC0As",
+      "image_credit": "CBS News",
       "news": [
-        {
-          "url": "https://www.nbcdfw.com/news/local/amber-alert-missing-14-year-old-plano-girl/4112684/",
-          "title": "AMBER Alert issued for missing 14-year-old Plano girl with autoimmune condition",
-          "publisher": "NBC 5 Dallas-Fort Worth",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk6mR1-qI_2BWNIXmc0qtYCoqqQCcqKob7uf38GWdqx3IHt_vH-BY5UcuE-2g"
-        },
         {
           "url": "https://www.cbsnews.com/texas/news/plano-missing-teen-november-2026/",
           "title": "Plano police searching for missing 14-year-old girl with medical condition",
           "publisher": "CBS News",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgDenmP1EoqFT18WS54IOh8LnHZ1P9JiQpNhn9Ymgd0a5ftmgwA5ZYO4hC0As"
+        },
+        {
+          "url": "https://www.nbcdfw.com/news/local/amber-alert-missing-14-year-old-plano-girl/4112684/",
+          "title": "AMBER Alert issued for missing 14-year-old Plano girl with autoimmune condition",
+          "publisher": "NBC 5 Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk6mR1-qI_2BWNIXmc0qtYCoqqQCcqKob7uf38GWdqx3IHt_vH-BY5UcuE-2g"
         },
         {
           "url": "https://www.wfaa.com/article/news/crime/amber-alert-issued-for-plano-teen/287-f0ce58b1-541b-4ff6-b89c-1c2c9ade8815",
@@ -78,7 +218,7 @@
     },
     {
       "query": "canada vs mexico",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-01T21:10:00Z",
       "related_news_urls": [
         "https://www.clickorlando.com/gallery/sports/2026/11/28/canada-earns-a-spot-at-the-2027-womens-world-cup-with-a-4-0-qualifying-victory-over-panama/",
@@ -113,22 +253,29 @@
     },
     {
       "query": "nolan hoffman",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-01T21:10:00Z",
       "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/pirates-acquire-nolan-hoffman-from-royals",
-        "https://www.mlbtraderumors.com/2026/12/pirates-acquire-nolan-hoffman-from-royals-for-jack-brannigan.html",
-        "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates"
+        "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates",
+        "https://www.mlb.com/news/nolan-hoffman-pirates-trade-with-royals",
+        "https://www.mlbtraderumors.com/2026/12/pirates-acquire-nolan-hoffman-from-royals-for-jack-brannigan.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdOtoF9Sk3-BnbRsIj_mIhTmK6RfdwHZBx_EituqoOW47DDoWHjOv1WUg7q8Q",
-      "image_credit": "NBC Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDfZRH_e1PXSfyfy479X0gLpbPmobhw7AZVFMaDqJuN_3jMsEsPgJJ4B-7vhQ",
+      "image_credit": "Royals Review",
       "news": [
         {
-          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-01/pirates-acquire-nolan-hoffman-from-royals",
-          "title": "Pirates acquire Nolan Hoffman from Royals",
-          "publisher": "NBC Sports",
+          "url": "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates",
+          "title": "Royals acquire infielder Jack Brannigan from the Pirates",
+          "publisher": "Royals Review",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdOtoF9Sk3-BnbRsIj_mIhTmK6RfdwHZBx_EituqoOW47DDoWHjOv1WUg7q8Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDfZRH_e1PXSfyfy479X0gLpbPmobhw7AZVFMaDqJuN_3jMsEsPgJJ4B-7vhQ"
+        },
+        {
+          "url": "https://www.mlb.com/news/nolan-hoffman-pirates-trade-with-royals",
+          "title": "Pirates acquire reliever Hoffman in trade with Royals",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAEyTB4Bm-eijQk_wARNt0w7FPxgPQ2ov5JcqwO3SKHEobE-jk6tgEVd8oKCg"
         },
         {
           "url": "https://www.mlbtraderumors.com/2026/12/pirates-acquire-nolan-hoffman-from-royals-for-jack-brannigan.html",
@@ -136,13 +283,6 @@
           "publisher": "MLB Trade Rumors",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRP4ECfWdkx7NqYwqvITiZ6vZ0MWH6ps9Vh_lBEfjuYzAQMZce8M8hrotsm7bE"
-        },
-        {
-          "url": "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates",
-          "title": "Royals acquire infielder Jack Brannigan from the Pirates",
-          "publisher": "Royals Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDfZRH_e1PXSfyfy479X0gLpbPmobhw7AZVFMaDqJuN_3jMsEsPgJJ4B-7vhQ"
         }
       ]
     },
@@ -153,7 +293,7 @@
       "related_news_urls": [
         "https://www.nbc.com/nbc-insider/the-voice-new-time-tonight-november-30-2026-details",
         "https://www.tvinsider.com/1306344/the-voice-tiktok-night-performances-top-6-elimination-recap/",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/30/the-voice-2026-live-top-6/93022313007/"
+        "https://www.knoxnews.com/story/entertainment/music/2026/12/01/the-voice-dollywood-singers-ferryn-brinkley-wright-go-to-semifinals/93024140007/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYIMLiakoXr1APH2J1B6DyNd79wHgqzstn6CwFsfrKsCVOGksVV-NrmHgrng0",
       "image_credit": "NBC TV",
@@ -173,11 +313,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQloKu-Bo-2W8-BuPvG4nuSp8dg0EhTVswb3C4mkgI4AnEybscAIN42d4zJiIE"
         },
         {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/11/30/the-voice-2026-live-top-6/93022313007/",
-          "title": "'The Voice' Top 6 results are revealed. See who was sent home",
-          "publisher": "USA Today",
+          "url": "https://www.knoxnews.com/story/entertainment/music/2026/12/01/the-voice-dollywood-singers-ferryn-brinkley-wright-go-to-semifinals/93024140007/",
+          "title": "What happened to Dollywood sisters on ‘The Voice’ during TikTok week?",
+          "publisher": "Knoxville News Sentinel",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqzYdu3sX__t0PnsaqZeEGTkpKL_eIgLYEaxaK-gdpl_EaFWWC6PvBDYMQdDg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYzuIBvPT1S6YjbI1WL3rDfF7IzipmaowvrcEa2k3AnvfQFN5Y96Jeq51x2_4"
         }
       ]
     },
@@ -186,26 +326,26 @@
       "approx_searches": "500+",
       "published_at": "2026-12-01T21:10:00Z",
       "related_news_urls": [
-        "https://seekingalpha.com/news/4678309-stocks-to-watch-after-hours-okta-mdb-and-crdo",
-        "https://www.tokenpost.com/news/investing/66365",
+        "https://www.investors.com/news/technology/mongodb-stock-earnings-december-2026-mdb/",
+        "https://dynamicbusiness.com/ai-tools/mongodb-atlas-agent-engine-for-ai-agents.html",
         "https://www.stocktitan.net/sec-filings/MDB/10-q-mongo-db-inc-quarterly-earnings-report-408f0995a32d.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2uhZCSM-nnr-5Pa-Fge4PcfY3WV66a0iW1hKTj_vvz9dwQaLo1Lz6CYgvpbQ",
-      "image_credit": "Seeking Alpha",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYh4GmoErKubkfYHRTDTwBH1oj5CeD87xAf9Pj4xRJ93tCl98JzHjrvWB0hKU",
+      "image_credit": "Investor's Business Daily",
       "news": [
         {
-          "url": "https://seekingalpha.com/news/4678309-stocks-to-watch-after-hours-okta-mdb-and-crdo",
-          "title": "Stocks to watch after hours: OKTA, MDB, and CRDO",
-          "publisher": "Seeking Alpha",
+          "url": "https://www.investors.com/news/technology/mongodb-stock-earnings-december-2026-mdb/",
+          "title": "MongoDB Earnings Beat Estimates But Stock Falls Late",
+          "publisher": "Investor's Business Daily",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2uhZCSM-nnr-5Pa-Fge4PcfY3WV66a0iW1hKTj_vvz9dwQaLo1Lz6CYgvpbQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYh4GmoErKubkfYHRTDTwBH1oj5CeD87xAf9Pj4xRJ93tCl98JzHjrvWB0hKU"
         },
         {
-          "url": "https://www.tokenpost.com/news/investing/66365",
-          "title": "MDB and CRDO Fall in U.S. Stock Market Figures Published Dec. 1",
-          "publisher": "www.tokenpost.com",
+          "url": "https://dynamicbusiness.com/ai-tools/mongodb-atlas-agent-engine-for-ai-agents.html",
+          "title": "MongoDB Atlas Agent Engine for AI agents",
+          "publisher": "Dynamic Business",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNaFbgBjD8-3EeizWHHJ8wMP7xjsICkhEAJC7wyAprzrxDHwwWXDhY0zQ-hzA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvk9869_iG_WJigltbtmnC3crutjyqD3KqLyKeQ9hrXVJUH29zF0-vBFEjeTs"
         },
         {
           "url": "https://www.stocktitan.net/sec-filings/MDB/10-q-mongo-db-inc-quarterly-earnings-report-408f0995a32d.html",
@@ -213,146 +353,6 @@
           "publisher": "Stock Titan",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUsC9PQeqkKGfLtyUo2f8f-7lUaElehRarXdlHpowG8NN9AMgcSPvPmvhCqfM"
-        }
-      ]
-    },
-    {
-      "query": "tamera mowry",
-      "approx_searches": "200+",
-      "published_at": "2026-12-01T21:10:00Z",
-      "related_news_urls": [
-        "https://people.com/tamera-mowry-housleys-daughter-ariah-makes-movie-debut-alongside-her-12292135",
-        "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/tamera-mowry-housley-napa-farm-kids-responsibility",
-        "https://www.eewmagazineonline.com/movie-reviews/2026/11/30/tamera-mowry-housley-learning-to-rest"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOk2GdHiZukTJ_FMyV-CtVozJpntwtgRUPXo8-3vYvEE7F2awOoiJCEt2n-aQ",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/tamera-mowry-housleys-daughter-ariah-makes-movie-debut-alongside-her-12292135",
-          "title": "Tamera Mowry-Housley’s Daughter Ariah, 10, Makes Movie Debut Alongside Her Famous Mom",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOk2GdHiZukTJ_FMyV-CtVozJpntwtgRUPXo8-3vYvEE7F2awOoiJCEt2n-aQ"
-        },
-        {
-          "url": "https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/tamera-mowry-housley-napa-farm-kids-responsibility",
-          "title": "Tamera Mowry-Housley Says Living on a Farm Will Teach Her Kids ‘Responsibility’",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLIiT3rFRcCeugKOmEXMf-546jLQCdl0l-RxwKSW0KwtUvKK3DtU3K8l8-G1w"
-        },
-        {
-          "url": "https://www.eewmagazineonline.com/movie-reviews/2026/11/30/tamera-mowry-housley-learning-to-rest",
-          "title": "Tamera Mowry-Housley on Learning to Rest, Faith and Family",
-          "publisher": "EEW Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMMWtebQ6CPk-bFAM4IWz-JD9c5o7qXRqKmqluT-0Ko8fSr2fWkLy4jWzhUFg"
-        }
-      ]
-    },
-    {
-      "query": "scott boatwright",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T21:00:00Z",
-      "related_news_urls": [
-        "https://fortune.com/2026/12/01/chipotle-ceo-says-chicken-burrito-still-costs-less-than-10-raising-prices-to-match-inflation-is-wrong-approach/",
-        "https://finance.yahoo.com/video/chipotle-ceo-customers-still-ask-030013427.html",
-        "https://www.tokenpost.com/news/business/66275"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-VXpvTgxO3DeK15k_mVx60jTMj96Go2w829MBWTqy9N-C1bwr8um4uTskCCE",
-      "image_credit": "Fortune",
-      "news": [
-        {
-          "url": "https://fortune.com/2026/12/01/chipotle-ceo-says-chicken-burrito-still-costs-less-than-10-raising-prices-to-match-inflation-is-wrong-approach/",
-          "title": "Chipotle’s CEO says there’s an easy way to get more food in your burrito, and it costs nothing extra",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-VXpvTgxO3DeK15k_mVx60jTMj96Go2w829MBWTqy9N-C1bwr8um4uTskCCE"
-        },
-        {
-          "url": "https://finance.yahoo.com/video/chipotle-ceo-customers-still-ask-030013427.html",
-          "title": "Chipotle CEO: Customers can still ask for extra rice and beans at no charge",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtTmGmBGFhNH1_MVhMiHVpgYAJ65-A2b_wdsvFj3kbe8ZChE4jpDN-GckOuO8"
-        },
-        {
-          "url": "https://www.tokenpost.com/news/business/66275",
-          "title": "Chipotle Keeps Price Increases Below Inflation as Diners Seek Value",
-          "publisher": "www.tokenpost.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGevIbTlcOsUhyerhh7MPmf4XWaOAQ-jdnNFhnSiK1QUdnBZlMQU9rxkE9AB0"
-        }
-      ]
-    },
-    {
-      "query": "okta stock",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-01T21:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-        "https://www.investors.com/research/okta-stock-q3-earnings-tech-cybersecurity-markets-investing/",
-        "https://www.barrons.com/articles/okta-earnings-stock-price-fbecfb27"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLhqhMEs1XiAWEK-1VfBag5uDMpzMPPSS2PI7TGrSe9615OsZ1w0RvItjE5Hc",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
-          "title": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLhqhMEs1XiAWEK-1VfBag5uDMpzMPPSS2PI7TGrSe9615OsZ1w0RvItjE5Hc"
-        },
-        {
-          "url": "https://www.investors.com/research/okta-stock-q3-earnings-tech-cybersecurity-markets-investing/",
-          "title": "Cybersecurity Leader Okta Triggers Buy Signal, But Quarterly Earnings Imminent",
-          "publisher": "Investor's Business Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhP4TQAtNRyxlSBCg13wXsrZ2e6Vv-QBE1cMx3zffqxrsiv-CHunU5rDHOyoc"
-        },
-        {
-          "url": "https://www.barrons.com/articles/okta-earnings-stock-price-fbecfb27",
-          "title": "Okta Stock Is Up 147% in a Brutal Year for Software. Earnings Must Be Stellar.",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyxBnIYwsRobZw6oQce3HiDAnXXNxgWyLQIuP3KujQXATyvp_xe34AVQ8gA5k"
-        }
-      ]
-    },
-    {
-      "query": "crdo stock",
-      "approx_searches": "500+",
-      "published_at": "2026-12-01T21:00:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/technology/ai/articles/makes-credo-technology-group-holding-181226085.html",
-        "https://seekingalpha.com/article/4971394-credo-stock-buy-ahead-of-q2-earnings-preview",
-        "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63694891/credo-technology-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-2"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOXngnY41MrIYDiJvAO7_TRYlN8tz3l6HnawhXK7HNTyA_vCz_eZNRZ8mDO10",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/makes-credo-technology-group-holding-181226085.html",
-          "title": "What Makes Credo Technology Group Holding Ltd (CRDO) an AI Beneficiary",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOXngnY41MrIYDiJvAO7_TRYlN8tz3l6HnawhXK7HNTyA_vCz_eZNRZ8mDO10"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4971394-credo-stock-buy-ahead-of-q2-earnings-preview",
-          "title": "Credo: Buy Ahead Of Q2 Earnings (Earnings Preview)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMOAcEqQsZ7sF4g9RBLIUpa9KrPMp7-qmvEE2DejACqhraJQEq92Ed_M-9UGk"
-        },
-        {
-          "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63694891/credo-technology-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-2",
-          "title": "Credo Technology Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSl5N9wMuGSyq5SazozmjEKDL7011uu7KCZRBNxR23V2kIG70ZLgjoogG7FREU"
         }
       ]
     }
