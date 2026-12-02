@@ -72,7 +72,19 @@ async function populate(token,star,unified){
   line('Music Quants',b.MUSIC_QUANT)
  );
  const bitInfo=unified.bubbleBits;
- if(bitInfo?.available&&Number.isSafeInteger(bitInfo.credited))balances.append(line('Bubble Bits credited',bitInfo.credited));
+ if(bitInfo?.available&&Number.isSafeInteger(bitInfo.credited)&&bitInfo.credited>=0){
+  balances.append(line('Bubble Bits credited',bitInfo.credited));
+
+  for(const [key,label] of [
+    ['earned','Bubble Bits earned'],
+    ['spent','Bubble Bits spent'],
+    ['balance','Bubble Bits balance']
+  ]){
+    if(Number.isSafeInteger(bitInfo[key])&&bitInfo[key]>=0){
+      balances.append(line(label,bitInfo[key]));
+    }
+  }
+ }
  else {const unavailable=document.createElement('p');unavailable.textContent='Bubble Bit credit ledger unavailable';balances.append(unavailable);}
  balances.hidden=false;
  history.hidden=false;
