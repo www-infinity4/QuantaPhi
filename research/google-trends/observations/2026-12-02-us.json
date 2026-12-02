@@ -3,17 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T11:01:53.875564Z",
+  "checked_at": "2026-12-02T11:34:50.003603Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "rockstar games gta vi",
+      "query": "iran news",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T11:20:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+        "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
+        "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ieDoonW90qPe4ACyeMedjE4yA6IXwwfanF8Y7lZGvVYvbxXeqQHb1Ag2Nnw",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "title": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ieDoonW90qPe4ACyeMedjE4yA6IXwwfanF8Y7lZGvVYvbxXeqQHb1Ag2Nnw"
+        },
+        {
+          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
+          "title": "Trump Says U.S. Is Not Looking For Iran Peace Deal ‘In Any Way Shape Or Form’",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9OBypuaDYAzb9zpanRq5xtkR3hgNDpcRbLhRXOjz-MIb9BiuBqabg_LYZ_yo"
+        },
+        {
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+          "title": "Iran live updates: Trump says US 'not looking' for agreement with Iran 'in any way, shape, or form'",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKX2JqUUDLJHEuJYAKnaZU1141IKmK87485t6VLULJDmNOmeXZy4rTrKzfceM"
+        }
+      ]
+    },
+    {
+      "query": "selección de fútbol de jamaica",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T11:20:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/nota/_/id/17589002/jamaica-campanada-vence-estados-unidos-final",
+        "https://www.latimes.com/espanol/deportes/articulo/2026-12-01/campanazo-de-jamaica-vence-estados-unidos-y-va-por-el-titulo-de-la-concacaf-w-ante-canada",
+        "https://www.expressnews.com/sports/article/con-gol-de-olivia-smith-canad-vence-1-0-a-22559411.php"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTQ5EM4wp-FDUXd89k8ZiaPLVHeuEqOxcyAmUKogmXi_SFvzgawUAVOBVF6jQ",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/nota/_/id/17589002/jamaica-campanada-vence-estados-unidos-final",
+          "title": "Jamaica da la campanada y deja a Estados Unidos fuera de la final",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTQ5EM4wp-FDUXd89k8ZiaPLVHeuEqOxcyAmUKogmXi_SFvzgawUAVOBVF6jQ"
+        },
+        {
+          "url": "https://www.latimes.com/espanol/deportes/articulo/2026-12-01/campanazo-de-jamaica-vence-estados-unidos-y-va-por-el-titulo-de-la-concacaf-w-ante-canada",
+          "title": "Campanazo de Jamaica: vence a Estados Unidos y va por el Campeonato W de la Concacaf ante Canadá",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXhavhjBwN9gtQ-UMDKpD58K5I9HEDcwAsckr2lFW6lyBYLwnF8EQKJTyL2g4"
+        },
+        {
+          "url": "https://www.expressnews.com/sports/article/con-gol-de-olivia-smith-canad-vence-1-0-a-22559411.php",
+          "title": "Con gol de Olivia Smith, Canadá vence 1-0 a México avanza a final del Campeonato CONCAFAF",
+          "publisher": "San Antonio Express-News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJEUYS7FMzmz4F4F-FDuQgGMwUjvGikVtQmppHzDa-1Yp3zb9xjhL27L5_vUA"
+        }
+      ]
+    },
+    {
+      "query": "todays weather",
       "approx_searches": "200+",
+      "published_at": "2026-12-02T11:20:00Z",
+      "related_news_urls": [
+        "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13081025",
+        "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13059281",
+        "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13080051"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQvFQ_XjRxnNqgrZ8nYvhCNZN0kk7dJhowcnx3LGFasRuD2Wg8VC0Ddf45Lw",
+      "image_credit": "Barrie News",
+      "news": [
+        {
+          "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13081025",
+          "title": "Good morning, Barrie! Here's today's weather!",
+          "publisher": "Barrie News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQvFQ_XjRxnNqgrZ8nYvhCNZN0kk7dJhowcnx3LGFasRuD2Wg8VC0Ddf45Lw"
+        },
+        {
+          "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13059281",
+          "title": "Good morning, Midland! Here's today's weather!",
+          "publisher": "MidlandToday.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyr39LN7uswDIOMaIB7H3hTKqRat41oXumVmUOJ1tOF8tzmGb6vGuJIUMcno4"
+        },
+        {
+          "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13080051",
+          "title": "Good morning, Innisfil! Here's today's weather!",
+          "publisher": "InnisfilToday.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWSm2-qZo6UmGzwvaLgZUuLLqO5xDFXQdEtN4oJkp6UrKrEtD8nmJMczabB30"
+        }
+      ]
+    },
+    {
+      "query": "brittany mahomes",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T11:10:00Z",
+      "related_news_urls": [
+        "https://people.com/patrick-brittany-mahomes-celebrate-son-bronze-4th-birthday-with-football-themed-party-12288524",
+        "https://www.eonline.com/news/1438500/patrick-mahomes-brittany-mahomes-reveal-son-bronzes-4th-birthday-party",
+        "https://www.yahoo.com/entertainment/articles/brittany-mahomes-football-lover-son-094633835.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjHCu0_010LUclgy2FmxzwnhhrHwPlcZj-fLgN2gI0TFS1Tk2xjQqWxw6rGlc",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/patrick-brittany-mahomes-celebrate-son-bronze-4th-birthday-with-football-themed-party-12288524",
+          "title": "Patrick and Brittany Mahomes Throw Son Bronze a Football-Themed 4th Birthday Bash",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjHCu0_010LUclgy2FmxzwnhhrHwPlcZj-fLgN2gI0TFS1Tk2xjQqWxw6rGlc"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438500/patrick-mahomes-brittany-mahomes-reveal-son-bronzes-4th-birthday-party",
+          "title": "Pregnant Brittany Mahomes, Patrick Mahomes’ 4th Birthday Party for Son Bronze Is a Total Touchdown",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMooUb51xGpXRD6_0V99qyLfICgf83GIjGG_u8jSCIqS-legTFM8b3k-MVG2I"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/articles/brittany-mahomes-football-lover-son-094633835.html",
+          "title": "Brittany Mahomes’ Football Lover Son Bronze Is Dad Patrick’s ‘Lil Homie’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfczNzjVwlIdxg-8hnUejya8rglBTRyFhXKIt4wk_5a-Yu_R1tavVwSCgV4iU"
+        }
+      ]
+    },
+    {
+      "query": "nancy mace",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T11:10:00Z",
+      "related_news_urls": [
+        "https://slate.com/news-and-politics/2026/11/maga-women-marjorie-taylor-greene-lauren-boebert-nancy-mace-congress.html",
+        "https://www.9news.com/video/news/local/next/next-with-kyle-clark/outgoing-congresswoman-lauren-boebert-says-trump-made-decisions-that-hurt-coloradans/73-37985fce-2fc7-4a5b-ab36-a5ba512bc0c5",
+        "https://www.nytimes.com/2026/11/19/us/politics/maga-women-congress-greene-boebert-mace.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOBsH_17ZkfQITLEO8BfeAya-f_p6xVI5Fskh-aY7NV_rsgR2pT4n8IPIv7mk",
+      "image_credit": "Slate",
+      "news": [
+        {
+          "url": "https://slate.com/news-and-politics/2026/11/maga-women-marjorie-taylor-greene-lauren-boebert-nancy-mace-congress.html",
+          "title": "What Are the Women of MAGA to Do Now?",
+          "publisher": "Slate",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOBsH_17ZkfQITLEO8BfeAya-f_p6xVI5Fskh-aY7NV_rsgR2pT4n8IPIv7mk"
+        },
+        {
+          "url": "https://www.9news.com/video/news/local/next/next-with-kyle-clark/outgoing-congresswoman-lauren-boebert-says-trump-made-decisions-that-hurt-coloradans/73-37985fce-2fc7-4a5b-ab36-a5ba512bc0c5",
+          "title": "Outgoing Congresswoman Lauren Boebert says Trump made decisions that hurt Coloradans",
+          "publisher": "9NEWS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7x1dTxxJ445RIYn70SMsRs7m3JwGhpfYqCjXQ1HHKS9xJcz96wRO709GMkFs"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/11/19/us/politics/maga-women-congress-greene-boebert-mace.html",
+          "title": "Three MAGA Women Who Defined an Era in Congress Are Exiting",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx3xa-u-RbZIy4JNF7vVz4FxYGW8dJny2naxxz1gp8hYnpA70WY0iWXp97bcU"
+        }
+      ]
+    },
+    {
+      "query": "detroit tigers",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T11:10:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/kevin-gausman-tigers-deal",
+        "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/01/reliever-brenan-hanifee-designated-for-assignment-by-the-tigers/93033822007/",
+        "https://www.nytimes.com/athletic/7829556/2026/12/02/lockout-tigers-primer-activity/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6HXqtlgj4CUqDi2PA2DUGjTerJSF7ULiemszrFMV0i56bwL9pRwX8qU2XP6s",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/kevin-gausman-tigers-deal",
+          "title": "With deal official, Gausman ready to bring consistency, leadership to Tigers' staff",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6HXqtlgj4CUqDi2PA2DUGjTerJSF7ULiemszrFMV0i56bwL9pRwX8qU2XP6s"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/01/reliever-brenan-hanifee-designated-for-assignment-by-the-tigers/93033822007/",
+          "title": "Tigers DFA another player who was huge during 2024 run to playoffs",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdOXDdwXwYnInM5EdMQqGNT2K20-AfZyUmv6tV2N-Yp1sjh1loEbsEF_UvfQs"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7829556/2026/12/02/lockout-tigers-primer-activity/",
+          "title": "Tigers lockout primer: Did pre-lockout moves actually raise Detroit’s ceiling?",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3djyJEGx0vjR2Zz6M4lrmyZcfuUCVIwC6cdpTyIcLsF7Gk9fWUT4aeKG8lYI"
+        }
+      ]
+    },
+    {
+      "query": "barnegat police",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T11:00:00Z",
+      "related_news_urls": [
+        "https://6abc.com/post/officer-shot-killed-barnegat-township-ocean-county-suspect-custody-police/20109809/",
+        "https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/",
+        "https://abc7ny.com/post/officer-injured-cruiser-crashes-during-barnegat-shooting-investigation/20109726/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDVtBp-QQH8wJW366N-Aaf9Dr6Qk5UbiabNcWSGtxkTWwAvthLb_7tMHGmFXQ",
+      "image_credit": "6abc Philadelphia",
+      "news": [
+        {
+          "url": "https://6abc.com/post/officer-shot-killed-barnegat-township-ocean-county-suspect-custody-police/20109809/",
+          "title": "Suspect in custody after officer shot and killed, multiple other people injured in Barnegat Township, Ocean County: Sources",
+          "publisher": "6abc Philadelphia",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDVtBp-QQH8wJW366N-Aaf9Dr6Qk5UbiabNcWSGtxkTWwAvthLb_7tMHGmFXQ"
+        },
+        {
+          "url": "https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/",
+          "title": "Officer shot in Barnegat, New Jersey; suspect in custody, police sources say",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUyy3uXGzITq1H9CE4JpN2kgzKA0YWlEyKr39VQT1swaWFxe0dXJzTg41HHHY"
+        },
+        {
+          "url": "https://abc7ny.com/post/officer-injured-cruiser-crashes-during-barnegat-shooting-investigation/20109726/",
+          "title": "Multiple people, including officer, injured in shooting in Barnegat, New Jersey",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC4odmSBt3uERPcMheRV0-x7_QIbkV0Z3m_RgngZWvXSFeOLudZlJGWVvjgVM"
+        }
+      ]
+    },
+    {
+      "query": "sydney sweeney",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T11:00:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/entertainment/sydney-sweeney-stuns-red-lace-bridal-veil-sultry-holiday-lingerie-shoot",
+        "https://www.usatoday.com/story/entertainment/style/2026/11/27/sydney-sweeney-new-lingerie-corpse-bride/92984871007/",
+        "https://www.instyle.com/sydney-sweeney-red-lace-cutout-lingerie-syrn-veil-gothic-makeup-12284645"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzhg_sMmhCyvQ5YaqSduZg5TdfHWkhIBfnUrQja3Claa-guM2hkrmR279VrE0",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/entertainment/sydney-sweeney-stuns-red-lace-bridal-veil-sultry-holiday-lingerie-shoot",
+          "title": "Sydney Sweeney stuns in red lace and bridal veil for sultry holiday lingerie shoot",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzhg_sMmhCyvQ5YaqSduZg5TdfHWkhIBfnUrQja3Claa-guM2hkrmR279VrE0"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/style/2026/11/27/sydney-sweeney-new-lingerie-corpse-bride/92984871007/",
+          "title": "Sydney Sweeney gives 'Corpse Bride' in new lingerie ad",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpSxRaNaDa5m9QiLTo-5mJ1fKQ8N2Riz6uv3BZPc80S7NYN5w6APkV1CyRB_0"
+        },
+        {
+          "url": "https://www.instyle.com/sydney-sweeney-red-lace-cutout-lingerie-syrn-veil-gothic-makeup-12284645",
+          "title": "Sydney Sweeney Pairs Red-Hot Cutout Lingerie With Icy Gothic Makeup and Bridal Veil",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg5s5SA_a5xAGeqWZrN53I0gFn01Da4hchpPkCx0J0ZYQLzCvQHGLvCoCqsDY"
+        }
+      ]
+    },
+    {
+      "query": "israel news",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T11:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+        "https://www.bloomberg.com/news/articles/2026-12-02/who-will-be-israel-s-next-prime-minister-eisenkot-netanyahu-and-what-s-next",
+        "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwAoiUmZgiQYlZ9PIve5KSwy0wYDQVPMe3fyN310huBkI0Ed-vEGEP00gB5w",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwAoiUmZgiQYlZ9PIve5KSwy0wYDQVPMe3fyN310huBkI0Ed-vEGEP00gB5w"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/who-will-be-israel-s-next-prime-minister-eisenkot-netanyahu-and-what-s-next",
+          "title": "Who Will Be Israel’s Next Prime Minister? Eisenkot, Netanyahu and What’s Next",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw4_TKui8zZEzyTCKnpA3GMPdusZxZuYScXzG0dUPTxMvbK17_MSH_s3qc094"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
+          "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGAgcr3vXzQ3smzyb6kDkzV9fxzosyB1tsqBqguIshqUBtKw5lOKnmsT0YbMs"
+        }
+      ]
+    },
+    {
+      "query": "rockstar games gta vi",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T10:40:00Z",
       "related_news_urls": [
         "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
         "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
-        "https://www.cbs8.com/article/life/shopping/gta-6-success-creates-console-shortage-for-san-diego-holiday-shoppers/509-5aeffbc0-9553-4be3-92f8-0396eed84389"
+        "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMMasB9RRdBq5OWeGOip27sD6_X7234SZJjNXaBWEPNi5LES0HTpkCIVq-n5M",
       "image_credit": "The Verge",
@@ -33,326 +348,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfVBX_4Agtwy-wk55ZTu_sCusnHOViG3UWzPb1GXrHchPQEp8Lj1bCAThz4jI"
         },
         {
-          "url": "https://www.cbs8.com/article/life/shopping/gta-6-success-creates-console-shortage-for-san-diego-holiday-shoppers/509-5aeffbc0-9553-4be3-92f8-0396eed84389",
-          "title": "GTA 6's record-breaking success creates console shortage for San Diego holiday shoppers",
-          "publisher": "cbs8.com",
+          "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
+          "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+          "publisher": "GamesIndustry.biz",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8UFSf3Oq-TFZa9sKH_Jlc3q-rU0mA-EZEJG521YJrILm2s1XlWngeq1bpe-w"
-        }
-      ]
-    },
-    {
-      "query": "pittsburgh pirates",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T10:40:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/news/royals-jack-brannigan-trade-with-pirates",
-        "https://triblive.com/sports/pirates-trade-third-baseman-jack-brannigan-to-royals-for-right-handed-reliever-nolan-hoffman/",
-        "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqGhVi9D2MLA0OMbuXS0W862HsZTiqM2h-UEKnlMv48c0u8wVSiICRpNecri4",
-      "image_credit": "MLB.com",
-      "news": [
-        {
-          "url": "https://www.mlb.com/news/royals-jack-brannigan-trade-with-pirates",
-          "title": "Royals add infielder Brannigan in trade with Pirates",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqGhVi9D2MLA0OMbuXS0W862HsZTiqM2h-UEKnlMv48c0u8wVSiICRpNecri4"
-        },
-        {
-          "url": "https://triblive.com/sports/pirates-trade-third-baseman-jack-brannigan-to-royals-for-right-handed-reliever-nolan-hoffman/",
-          "title": "Pirates trade third baseman Jack Brannigan to Royals for right-handed reliever Nolan Hoffman",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWOZmvMHPbpIIYKtJscuLUhb5JlJTgJ1Qj6TNTyEBI5XbBaQdvZ_oB7XNyE38"
-        },
-        {
-          "url": "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates",
-          "title": "Royals acquire infielder Jack Brannigan from the Pirates",
-          "publisher": "Royals Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDfZRH_e1PXSfyfy479X0gLpbPmobhw7AZVFMaDqJuN_3jMsEsPgJJ4B-7vhQ"
-        }
-      ]
-    },
-    {
-      "query": "mega millions",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-02T10:20:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/money/lottery/2026/12/01/mega-millions-jackpot-december-1/93036316007/",
-        "https://www.newsday.com/long-island/nassau/mega-millions-2nd-prize-winner-t5gbxarx",
-        "https://www.sctimes.com/story/news/local/2026/12/01/minnesota-lottery-results-tuesday-december-1-2026/93045001007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzm5-cm7G5eRvvm_Ch4kKFesgEKVfKHHf9tD_-thM1P63Or4HmPl7fUYxlH5U",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/money/lottery/2026/12/01/mega-millions-jackpot-december-1/93036316007/",
-          "title": "Mega Millions numbers are in for $700 million jackpot",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzm5-cm7G5eRvvm_Ch4kKFesgEKVfKHHf9tD_-thM1P63Or4HmPl7fUYxlH5U"
-        },
-        {
-          "url": "https://www.newsday.com/long-island/nassau/mega-millions-2nd-prize-winner-t5gbxarx",
-          "title": "$3M Mega Millions winning ticket sold in Floral Park, state lottery says",
-          "publisher": "Newsday",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD49EzrhZhtFsi9BsWWrj7z7bV4EFv82t3FK5XlNC5P0XXjbCW00eNQvp-_Q0"
-        },
-        {
-          "url": "https://www.sctimes.com/story/news/local/2026/12/01/minnesota-lottery-results-tuesday-december-1-2026/93045001007/",
-          "title": "MN Lottery Results: Mega Millions, Pick 3 winning numbers for Dec. 1, 2026",
-          "publisher": "St. Cloud Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUKj_vT8iZ2jASVs6EFu53EruexGaDeUCWWNjNkQwRzTFVQbdA7QJ2C9g3gqA"
-        }
-      ]
-    },
-    {
-      "query": "fundraiser",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T10:20:00Z",
-      "related_news_urls": [
-        "https://www.orlandosentinel.com/2026/12/02/united-arts-fundraising-campaign-12-million/",
-        "https://www.bedfordgazette.com/news/local/annual-snowflake-social-fundraiser-on-deck/article_ca2407e8-4a7e-449d-8a72-f320085d103b.html",
-        "https://www.wric.com/news/local-news/hanover-county/ashland-drunk-raccoon-1-year-anniversary/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE2oba9ZUtEEyKwkLMF3oL_U9Bw59l0cilNPekYg3rM_KNDSc3hwtHyivCZ68",
-      "image_credit": "Orlando Sentinel",
-      "news": [
-        {
-          "url": "https://www.orlandosentinel.com/2026/12/02/united-arts-fundraising-campaign-12-million/",
-          "title": "United Arts sets $12 million fundraising goal, adds incentives",
-          "publisher": "Orlando Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE2oba9ZUtEEyKwkLMF3oL_U9Bw59l0cilNPekYg3rM_KNDSc3hwtHyivCZ68"
-        },
-        {
-          "url": "https://www.bedfordgazette.com/news/local/annual-snowflake-social-fundraiser-on-deck/article_ca2407e8-4a7e-449d-8a72-f320085d103b.html",
-          "title": "Annual Snowflake Social fundraiser on deck",
-          "publisher": "Bedford Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRefPcn88LqkXccK2sfylVoZzpEiwQ1yuG3DUM8LHWGbPQWOiV7hjuJZEkmF6c"
-        },
-        {
-          "url": "https://www.wric.com/news/local-news/hanover-county/ashland-drunk-raccoon-1-year-anniversary/",
-          "title": "Ashland’s drunk raccoon: The gift that keeps on giving, one year later",
-          "publisher": "WRIC ABC 8News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbZWGT0HJRxtAkUsNC6wX43P5bYsdVbhvB7f6E-9v9CeR4a-7rdzDNkNQPwc8"
-        }
-      ]
-    },
-    {
-      "query": "megyn kelly",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T09:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/talking-megyn-kelly-gets-slammed-085038086.html",
-        "https://www.mediaite.com/media/news/megyn-kelly-touts-her-own-legendary-booty-while-attacking-jennifer-lopez-for-showing-hers-off/",
-        "https://ew.com/the-view-sunny-hostin-megyn-kelly-butt-jennifer-lopez-12292322"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6dxjzGcCrluoFN-zzsF5yToivHajiPKOQxz6QTLnnQ0I95G9pESPlLsAuJYM",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/talking-megyn-kelly-gets-slammed-085038086.html",
-          "title": "‘Are You a Talking A—?’: Megyn Kelly Gets Slammed on The View After Jennifer Lopez ‘Booty’ Comment",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6dxjzGcCrluoFN-zzsF5yToivHajiPKOQxz6QTLnnQ0I95G9pESPlLsAuJYM"
-        },
-        {
-          "url": "https://www.mediaite.com/media/news/megyn-kelly-touts-her-own-legendary-booty-while-attacking-jennifer-lopez-for-showing-hers-off/",
-          "title": "Megyn Kelly Brags About Her 'Legendary Booty' in JLo Attack",
-          "publisher": "Mediaite",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFB-qNyLy7T9h1JnMQ1wlHtAyLf7JtKwuEIiUUR-2GeDaFJAXcCwl0TDu8ogw"
-        },
-        {
-          "url": "https://ew.com/the-view-sunny-hostin-megyn-kelly-butt-jennifer-lopez-12292322",
-          "title": "‘The View’ star Sunny Hostin criticizes Megyn Kelly’s body amid J.Lo remark: ‘Not a good butt’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWr6dRKXa35fZnBYFLZxnkTQLDKaHjcpi05ac9Vhv-dUAobqlB-WiprC7VYHo"
-        }
-      ]
-    },
-    {
-      "query": "flu symptoms 2026",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T09:50:00Z",
-      "related_news_urls": [
-        "https://theconversation.com/flu-cases-are-rising-sharply-in-the-uk-what-this-means-for-the-winter-ahead-297763",
-        "https://www.the-independent.com/news/health/uk-flu-2026-symptoms-vaccine-nhs-b3094611.html",
-        "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE43c1TvVlMrVSPpPxjuNjha0wuMy6spWDZZxnDuNCA5ze0YP0MCiGmFrKW94",
-      "image_credit": "The Conversation",
-      "news": [
-        {
-          "url": "https://theconversation.com/flu-cases-are-rising-sharply-in-the-uk-what-this-means-for-the-winter-ahead-297763",
-          "title": "Flu cases are rising sharply in the UK – what this means for the winter ahead",
-          "publisher": "The Conversation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE43c1TvVlMrVSPpPxjuNjha0wuMy6spWDZZxnDuNCA5ze0YP0MCiGmFrKW94"
-        },
-        {
-          "url": "https://www.the-independent.com/news/health/uk-flu-2026-symptoms-vaccine-nhs-b3094611.html",
-          "title": "The flu symptoms to watch out for as cases spike across the UK",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_mmP8Mm8f3YeZ2KH1nsb42T5Kxg_BZiXHEeFTMZ2hgVzxNq_j_o_n5EhQe04"
-        },
-        {
-          "url": "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england",
-          "title": "Parents urged to vaccinate children for flu as hospital cases surge in England",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnE0uy2gTNDfGTChJUAxbCYAngvZkgvm9CNxDYO9P6wwOwNeKgAin3Bg-RNU4"
-        }
-      ]
-    },
-    {
-      "query": "ana de armas",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T09:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/articles/ana-armas-nsfw-erotic-thriller-051459088.html",
-        "https://www.giantfreakinrobot.com/ent/keanu-reeves-knock-knock-eli-roth.html",
-        "https://www.limapagi.id/en/knock-knock-free-tubi-streaming"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSEvOw8t3nU6-ymc_eH7oSYyD2s5-5kRzLlAw8y1nhYhndOS-Ih155Rp17xjY",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/ana-armas-nsfw-erotic-thriller-051459088.html",
-          "title": "Ana de Armas’ NSFW Erotic Thriller Is Now Streaming for Free",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSEvOw8t3nU6-ymc_eH7oSYyD2s5-5kRzLlAw8y1nhYhndOS-Ih155Rp17xjY"
-        },
-        {
-          "url": "https://www.giantfreakinrobot.com/ent/keanu-reeves-knock-knock-eli-roth.html",
-          "title": "Keanu Reeves’ Overlooked Sexy Horror Film",
-          "publisher": "Giant Freakin Robot",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaju7qeQ4Bt2zf4PMv8xBHKKONuEb782CJSPEek2xSb6ow1mMA-NQqw3lU5VE"
-        },
-        {
-          "url": "https://www.limapagi.id/en/knock-knock-free-tubi-streaming",
-          "title": "Knock Knock Begins Free Streaming on Tubi in December 2026",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwpZVBkEV_4QB-kW-08EH89X2rbUzH9Pj8idCUm9NAELRoyuOtCeKX4WpK2VI"
-        }
-      ]
-    },
-    {
-      "query": "gas prices",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T09:30:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/legal/litigation/california-sues-berkshires-pilot-unit-allegedly-manipulating-gas-prices-2026-12-01/",
-        "https://www.kcra.com/article/california-gas-price-manipulation-lawsuit/74580360",
-        "https://abcnews.com/US/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584206"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJUj4yHULsVykFzXamjsqfnJdh-XBUJAuekrdCU-aUsMQmvPDriw4GDE0ebwE",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/legal/litigation/california-sues-berkshires-pilot-unit-allegedly-manipulating-gas-prices-2026-12-01/",
-          "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJUj4yHULsVykFzXamjsqfnJdh-XBUJAuekrdCU-aUsMQmvPDriw4GDE0ebwE"
-        },
-        {
-          "url": "https://www.kcra.com/article/california-gas-price-manipulation-lawsuit/74580360",
-          "title": "California lawsuit accuses Berkshire Hathaway-owned truck stop company of gas price manipulation",
-          "publisher": "KCRA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlENOjPCZBrL9t_T9Qylgs9_kpUgmdooZLIpDYCZ8R3bqVxPKZGFgY-J5xPZI"
-        },
-        {
-          "url": "https://abcnews.com/US/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584206",
-          "title": "Truck stop company Pilot drove up California gas prices, state says",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQShEhBDdeQ9t0ozDCAYQAEItvxALCKt15I7p8tWE3GTOcwYr7rD4AzmDtPyHg"
-        }
-      ]
-    },
-    {
-      "query": "book",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T09:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
-        "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
-        "https://www.latimes.com/entertainment-arts/books/list/best-nonfiction-books-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4KHgrH5xQdzmYiHmAMH-g0LWfukFYehh-5mN9ZF_c7FUmZ6l8vTQvyM_VdYY",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
-          "title": "The 10 Best Books of 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4KHgrH5xQdzmYiHmAMH-g0LWfukFYehh-5mN9ZF_c7FUmZ6l8vTQvyM_VdYY"
-        },
-        {
-          "url": "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
-          "title": "The best history and politics books of 2026",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtUbx8ARPM5lA0cLTtovJJNpNwwPPASRep-G5gTrJj3pfPSkToIooMFXG1HZM"
-        },
-        {
-          "url": "https://www.latimes.com/entertainment-arts/books/list/best-nonfiction-books-2026",
-          "title": "The 21 best nonfiction books of 2026",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeXYD8bkiEhKCGnJEWqSFMX6gIWdJ5373vUGRudGfdVD7J9bokQ1j3xnjEnEo"
-        }
-      ]
-    },
-    {
-      "query": "石油",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T09:20:00Z",
-      "related_news_urls": [
-        "https://cn.nytimes.com/obits/20261202/warren-buffett-dead/",
-        "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/simp",
-        "https://news.ifeng.com/c/8yWPbIVoR7h"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0wjkezY-5sx0zqjV5fbVLQIXvqTg5gBpGg6Gfmgo9VRNKFqOl_HuNVtF43j8",
-      "image_credit": "纽约时报中文网",
-      "news": [
-        {
-          "url": "https://cn.nytimes.com/obits/20261202/warren-buffett-dead/",
-          "title": "“股神”巴菲特逝世，享年96岁",
-          "publisher": "纽约时报中文网",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0wjkezY-5sx0zqjV5fbVLQIXvqTg5gBpGg6Gfmgo9VRNKFqOl_HuNVtF43j8"
-        },
-        {
-          "url": "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/simp",
-          "title": "股神巴菲特逝世：“世界上最伟大的投资者”承诺捐出自己的财富",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNpNVJ-1dHlofa5M9P6WoInVqiyrazhLhB9II6lXxNBxTx-M0I11aDyc9fnLo"
-        },
-        {
-          "url": "https://news.ifeng.com/c/8yWPbIVoR7h",
-          "title": "股神巴菲特去世，首位拍下与其共进午餐机会的华人段永平回应",
-          "publisher": "凤凰网",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN5W-xPgKi1_jxc6jyj2mw1uPyhC-12h1jjQYBVuvUiKuzj05rVNr7NmJFjC0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp_BAPuFFnBjpHyUeeGlk0RwqLlhxkoLU5Gavc7wAwDbSGYukIRVtK6-DHksU"
         }
       ]
     }
