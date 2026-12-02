@@ -3,27 +3,237 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T09:38:14.133656Z",
+  "checked_at": "2026-12-02T10:01:13.037138Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "ana de armas",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T09:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/articles/ana-armas-nsfw-erotic-thriller-051459088.html",
+        "https://www.giantfreakinrobot.com/ent/keanu-reeves-knock-knock-eli-roth.html",
+        "https://www.suaralandak.co.id/en/knock-knock-free-streaming-tubi"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSEvOw8t3nU6-ymc_eH7oSYyD2s5-5kRzLlAw8y1nhYhndOS-Ih155Rp17xjY",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/ana-armas-nsfw-erotic-thriller-051459088.html",
+          "title": "Ana de Armas’ NSFW Erotic Thriller Is Now Streaming for Free",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSEvOw8t3nU6-ymc_eH7oSYyD2s5-5kRzLlAw8y1nhYhndOS-Ih155Rp17xjY"
+        },
+        {
+          "url": "https://www.giantfreakinrobot.com/ent/keanu-reeves-knock-knock-eli-roth.html",
+          "title": "Keanu Reeves’ Overlooked Sexy Horror Film",
+          "publisher": "Giant Freakin Robot",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaju7qeQ4Bt2zf4PMv8xBHKKONuEb782CJSPEek2xSb6ow1mMA-NQqw3lU5VE"
+        },
+        {
+          "url": "https://www.suaralandak.co.id/en/knock-knock-free-streaming-tubi",
+          "title": "Knock Knock Moves From HBO Max to Free Streaming on Tubi",
+          "publisher": "www.suaralandak.co.id",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "gas prices",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T09:30:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/legal/litigation/california-sues-berkshires-pilot-unit-allegedly-manipulating-gas-prices-2026-12-01/",
+        "https://www.kcra.com/article/california-gas-price-manipulation-lawsuit/74580360",
+        "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJUj4yHULsVykFzXamjsqfnJdh-XBUJAuekrdCU-aUsMQmvPDriw4GDE0ebwE",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/legal/litigation/california-sues-berkshires-pilot-unit-allegedly-manipulating-gas-prices-2026-12-01/",
+          "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJUj4yHULsVykFzXamjsqfnJdh-XBUJAuekrdCU-aUsMQmvPDriw4GDE0ebwE"
+        },
+        {
+          "url": "https://www.kcra.com/article/california-gas-price-manipulation-lawsuit/74580360",
+          "title": "California lawsuit accuses Berkshire Hathaway-owned truck stop company of gas price manipulation",
+          "publisher": "KCRA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlENOjPCZBrL9t_T9Qylgs9_kpUgmdooZLIpDYCZ8R3bqVxPKZGFgY-J5xPZI"
+        },
+        {
+          "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/",
+          "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation",
+          "publisher": "California State Portal | CA.gov",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBgBNmd7jETrhSjdDuJeuIshlIXFSLcifapSgmVaNysiHtuIhdjLq392hIDn8"
+        }
+      ]
+    },
+    {
+      "query": "book",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T09:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
+        "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
+        "https://lithub.com/2026-was-the-year-of-the-classicist/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4KHgrH5xQdzmYiHmAMH-g0LWfukFYehh-5mN9ZF_c7FUmZ6l8vTQvyM_VdYY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
+          "title": "The 10 Best Books of 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4KHgrH5xQdzmYiHmAMH-g0LWfukFYehh-5mN9ZF_c7FUmZ6l8vTQvyM_VdYY"
+        },
+        {
+          "url": "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
+          "title": "The best history and politics books of 2026",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtUbx8ARPM5lA0cLTtovJJNpNwwPPASRep-G5gTrJj3pfPSkToIooMFXG1HZM"
+        },
+        {
+          "url": "https://lithub.com/2026-was-the-year-of-the-classicist/",
+          "title": "2026 was the Year of the Classicist",
+          "publisher": "Literary Hub",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Jf-L4zFTh2djQ-v5f8HX6uN15EVD2J_nnA1qkK691goEp0_MQYLId6eSdYw"
+        }
+      ]
+    },
+    {
+      "query": "tiger",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T09:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/golf/story/_/id/50654462/tiger-woods-good-side-recovery-ready-return",
+        "https://www.pgatour.com/article/news/expert-picks/2026/12/01/hero-world-challenge-expert-fantasy-advice-tips-picks-prop-bets-lineups-albany-gc",
+        "https://www.bbc.com/sport/golf/articles/ckz74nwdwjx9o"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVkaoaBBoMKiRXh0nbXT4by-QchUs8t7TOmGuqjaWwsPoKWCwnXTmG4F7xdjg",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/golf/story/_/id/50654462/tiger-woods-good-side-recovery-ready-return",
+          "title": "Tiger Woods on 'good side' of recovery, ready for Hero World Challenge",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVkaoaBBoMKiRXh0nbXT4by-QchUs8t7TOmGuqjaWwsPoKWCwnXTmG4F7xdjg"
+        },
+        {
+          "url": "https://www.pgatour.com/article/news/expert-picks/2026/12/01/hero-world-challenge-expert-fantasy-advice-tips-picks-prop-bets-lineups-albany-gc",
+          "title": "Expert Picks: Which bets jump out to experts at Hero World Challenge?",
+          "publisher": "PGA Tour",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTYajpzZEjV8EY0CnzUtTQbNhcJOUWHJb9jAQLXrRn5b-ia-SCqZpIbn4sSMg"
+        },
+        {
+          "url": "https://www.bbc.com/sport/golf/articles/ckz74nwdwjx9o",
+          "title": "Tiger Woods comeback: Golfer says he is on 'the good side' as return nears",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgHDKD63YVRhlwTe737zlsPMY658TiKksYVPSvIm6c1VlpMlwIWXMdQy0aXsE"
+        }
+      ]
+    },
+    {
+      "query": "duck",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T09:30:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/01/politics/jensen-huang-testimony-capitol-hill-nvidia",
+        "https://www.politico.com/news/2026/12/01/nvidia-huang-congress-01187369",
+        "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDQXmWjXyv8Xw8y3WMiXs69slV7XQeu5Gu1eBYyz5o7P_pFPDNYewNPdK3grI",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/01/politics/jensen-huang-testimony-capitol-hill-nvidia",
+          "title": "‘Willful blindness’: Lawmakers slam Jensen Huang for unsatisfying answers on Nvidia scandal, chip smuggling",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDQXmWjXyv8Xw8y3WMiXs69slV7XQeu5Gu1eBYyz5o7P_pFPDNYewNPdK3grI"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/01/nvidia-huang-congress-01187369",
+          "title": "Huang’s congressional ordeal only just begun",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVUcwOA7ZfEOoghlhY_xEmtMyig1TueSbT1r0MsE-BDLl45ndy5Gj9i2s02QQ"
+        },
+        {
+          "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+          "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpf3GVFp3cy-f1xW82XZIMbgrxonGL-S_x7fV-Oj2HMO415SerZ8lmrdruK7o"
+        }
+      ]
+    },
+    {
+      "query": "mirror",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T09:10:00Z",
+      "related_news_urls": [
+        "https://www.artbasel.com/stories/art-basel-2026-essential-guide-information-miami-beach",
+        "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/",
+        "https://www.miamiherald.com/entertainment/visual-arts/article318320561.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6H3lJF3Cdk3ZLUGwWDZ3mkI2yBZcM4Ff2O8VxwAkYcWAQtY5RSrpDEHZ4MKI",
+      "image_credit": "Art Basel",
+      "news": [
+        {
+          "url": "https://www.artbasel.com/stories/art-basel-2026-essential-guide-information-miami-beach",
+          "title": "Your essential guide to Art Basel Miami Beach 2026",
+          "publisher": "Art Basel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6H3lJF3Cdk3ZLUGwWDZ3mkI2yBZcM4Ff2O8VxwAkYcWAQtY5RSrpDEHZ4MKI"
+        },
+        {
+          "url": "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/",
+          "title": "7,000 flickering mirrors set a giant disco ball in motion on miami beach",
+          "publisher": "Designboom",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_5FodDyFvKD4i2Vt2YxJn8wEnqsAFPw6XRA7nyE_RfvHCOTdLczaK3HhoFpo"
+        },
+        {
+          "url": "https://www.miamiherald.com/entertainment/visual-arts/article318320561.html",
+          "title": "A 27-foot disco ball lights up the beach for Miami Art Week",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtLoNxJckbU9f-qC5IrtsQeI8I98qD-5EvZv4z2e4bIH7EOk0I7RX2PMwCdZQ"
+        }
+      ]
+    },
     {
       "query": "australia vs england",
       "approx_searches": "2000+",
       "published_at": "2026-12-02T08:30:00Z",
       "related_news_urls": [
-        "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live",
+        "https://www.bbc.co.uk/sport/cricket/live/cy8dmnem23yt",
         "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
         "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_4xyqh6r2yCAesEq9ihuBz6vx1lmoqZkKo0ix_ixbIlddh3_sDLacQPAtl0s",
-      "image_credit": "The Guardian",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUL0-61ylRDVrcE1TBNsNv1_qg5TUFibq47cjf0Sg_SW14c_I1QuMos1_TeCY",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live",
-          "title": "Australia v England: fifth and final men’s T20 cricket international – live",
-          "publisher": "The Guardian",
+          "url": "https://www.bbc.co.uk/sport/cricket/live/cy8dmnem23yt",
+          "title": "Australia vs England LIVE: Fifth T20, Manuka Oval, Canberra - cricket score, commentary & updates",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_4xyqh6r2yCAesEq9ihuBz6vx1lmoqZkKo0ix_ixbIlddh3_sDLacQPAtl0s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUL0-61ylRDVrcE1TBNsNv1_qg5TUFibq47cjf0Sg_SW14c_I1QuMos1_TeCY"
         },
         {
           "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
@@ -83,7 +293,7 @@
       "related_news_urls": [
         "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/",
         "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404/",
-        "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297/"
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/popular-hulu-spin-off-show-224023298.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmC2ho4IpU-LH8Bwx0z0NT3R6mGwBmDtzNdIKBuVuFSw6cQK81JGfMehRqc8w",
       "image_credit": "Deadline",
@@ -103,11 +313,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT53ilAtoDTNyNUCt68kJ18nW1vFYtDNUFpserx_jhy_5ZCMWLkYF5ogkXcrnw"
         },
         {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297/",
-          "title": "‘The Drop: A Snowfall Saga’ Renewed for Second Season at FX",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/popular-hulu-spin-off-show-224023298.html",
+          "title": "Popular Hulu Spin-off Show Scores Renewal, FX Boss Promises ‘Even Harder’ Season 2",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSj3Gof8XcpQvI_GLo09n8fofhBiJEmvjzJYGykhqC0pTD0iJNH3mfL9Le640"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD2S8wccfR-Qvu1ESFmFCN7X2ZveYBXWEoIeO4FsZ6KbjPSnd6GZAnbakKHx0"
         }
       ]
     },
@@ -143,216 +353,6 @@
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW53qlO-SfgTP5e0n6uIhpOnzu0PoMyCEzhLOmtD7SSxB26ax9tgA7d4fi-ls"
-        }
-      ]
-    },
-    {
-      "query": "britney spears",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T08:10:00Z",
-      "related_news_urls": [
-        "https://pagesix.com/2026/12/01/society/britney-spears-shares-sweet-moment-with-son-at-nyc-hot-spot-gwyneth-paltrow-grabs-posh-dinner-and-more-sightings/",
-        "https://www.tmz.com/2026/11/25/britney-spears-with-family-for-thanksgiving/",
-        "https://people.com/star-tracks-monday-november-30-2026-new-celebrity-photos-updated-daily-12287820"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVUmcISbm5l-LkZn4Ups-c_L_oXrZHvaexomWB6QI3JLy7Insu9vlOL3B3eVk",
-      "image_credit": "Page Six",
-      "news": [
-        {
-          "url": "https://pagesix.com/2026/12/01/society/britney-spears-shares-sweet-moment-with-son-at-nyc-hot-spot-gwyneth-paltrow-grabs-posh-dinner-and-more-sightings/",
-          "title": "Britney Spears shares sweet moment with son at NYC hot spot, Gwyneth Paltrow grabs posh dinner and more sightings",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVUmcISbm5l-LkZn4Ups-c_L_oXrZHvaexomWB6QI3JLy7Insu9vlOL3B3eVk"
-        },
-        {
-          "url": "https://www.tmz.com/2026/11/25/britney-spears-with-family-for-thanksgiving/",
-          "title": "Britney Spears Reunites With Family in Louisiana for Thanksgiving",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYAPaFslVOY-ZJkwzaj7qbiRyYl9qqKtXOFnU2cjtRbkI1gYspXtJYWkVQ258"
-        },
-        {
-          "url": "https://people.com/star-tracks-monday-november-30-2026-new-celebrity-photos-updated-daily-12287820",
-          "title": "Britney Spears Goes to Dinner with Son Sean Preston, 21, in N.Y.C., Plus Robert Pattinson and More",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjjwr4nfEVmSQZ4ElOzj-zuEWGTM24RJjdtg0-c-k1aEDSkhl6LZRx7GgU2OE"
-        }
-      ]
-    },
-    {
-      "query": "spotify wrapped 2026 release time",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T07:30:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/monicamercuri/2026/11/30/spotify-wrapped-2026-is-likely-dropping-this-week-heres-when/",
-        "https://time.com/partner-content/prediction-markets/spotify-wrapped-release-date-top-song-predictions/",
-        "https://www.imdb.com/news/ni66134851/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFOFK_F0yAd53eXtPzsUHKrtzsWqhkNC0kNWrHUoIjAC-diVUBwzuD-cSlijE",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/monicamercuri/2026/11/30/spotify-wrapped-2026-is-likely-dropping-this-week-heres-when/",
-          "title": "When Is Spotify Wrapped 2026 Coming Out? Here’s The Likely Release Date",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFOFK_F0yAd53eXtPzsUHKrtzsWqhkNC0kNWrHUoIjAC-diVUBwzuD-cSlijE"
-        },
-        {
-          "url": "https://time.com/partner-content/prediction-markets/spotify-wrapped-release-date-top-song-predictions/",
-          "title": "Spotify Wrapped 2026 Odds and Predictions: Top Artists, Songs, Release Date",
-          "publisher": "Time Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYd-cmVuVBXTQ4HPweF1ol7cdgfr-KwFTPxwaeBhBa5iev3gRNWaddIu9Crus"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66134851/",
-          "title": "Spotify Wrapped 2026 Release: When Is It Coming Out? Spotify Says It ‘Drops Soon’",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkIseDUQyZZYBsggScdEevGFElqd2b5abiiBCk0oA6x3RDMmBIhnzTRfEKGRQ"
-        }
-      ]
-    },
-    {
-      "query": "radio",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T07:30:00Z",
-      "related_news_urls": [
-        "https://people.com/meghan-markle-to-host-festive-radio-show-on-one-of-her-favorite-stations-12291365",
-        "https://www.usatoday.com/story/entertainment/royals/2026/12/01/meghan-radio-show-magic-fm-christmas-lilibet/93030168007/",
-        "https://www.instyle.com/meghan-markle-christmas-radio-show-princess-lilibet-confession-12291502"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-m278EGwIz_O2iE9OqvwbA-SXVh7BVDJ47JTz6Bprx68RKg0Nk4dpdmiNBw8",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/meghan-markle-to-host-festive-radio-show-on-one-of-her-favorite-stations-12291365",
-          "title": "Meghan Markle to Host Festive Radio Show After Revealing Station Was One of the Things She Missed Most About U.K.",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-m278EGwIz_O2iE9OqvwbA-SXVh7BVDJ47JTz6Bprx68RKg0Nk4dpdmiNBw8"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/royals/2026/12/01/meghan-radio-show-magic-fm-christmas-lilibet/93030168007/",
-          "title": "Duchess Meghan to host her first-ever radio show",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsMMYvKG8i2h7QOtMWP1pSXzKT8tsqU2TpVIZeGpih8cnXbb8F7xkxFFjkRRk"
-        },
-        {
-          "url": "https://www.instyle.com/meghan-markle-christmas-radio-show-princess-lilibet-confession-12291502",
-          "title": "Meghan Markle Makes a Surprising Confession About Princess Lilibet Amid New Career Move",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUXyzQ6zZdTH_lXwsBB5qyzbRqXeJ4rHOugccz8Zvjodv5wpWnZhue5-THyDo"
-        }
-      ]
-    },
-    {
-      "query": "seismic wave",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T07:20:00Z",
-      "related_news_urls": [
-        "https://scitechdaily.com/scientists-discover-how-tiny-tremors-may-trigger-earthquakes-thousands-of-miles-away/",
-        "https://www.thebrighterside.news/post/groundshaking-new-study-transforms-our-knowledge-of-remotely-triggered-earthquakes/",
-        "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl5dCoAldNetwPmuBKBQ0P87Id_4INRnwDh3nV0YQwUqD6BGNf2es8NBCoUH0",
-      "image_credit": "SciTechDaily",
-      "news": [
-        {
-          "url": "https://scitechdaily.com/scientists-discover-how-tiny-tremors-may-trigger-earthquakes-thousands-of-miles-away/",
-          "title": "Scientists Discover How Tiny Tremors May Trigger Earthquakes Thousands of Miles Away",
-          "publisher": "SciTechDaily",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl5dCoAldNetwPmuBKBQ0P87Id_4INRnwDh3nV0YQwUqD6BGNf2es8NBCoUH0"
-        },
-        {
-          "url": "https://www.thebrighterside.news/post/groundshaking-new-study-transforms-our-knowledge-of-remotely-triggered-earthquakes/",
-          "title": "‘Groundshaking’ new study transforms our knowledge of remotely triggered earthquakes",
-          "publisher": "The Brighter Side of News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQPL_AyMPObdJi15mz8jwm_-gE_OQ2ycfOeILbzi0-B43YMrQ6334accfZ18Q"
-        },
-        {
-          "url": "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl",
-          "title": "6.8-magnitude earthquake strikes southern Mexico",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWH8niA5ndmWSXszY_ad0OO3b052OLVpB6CuIFg_KvS36BCSl42ntSdi875E4"
-        }
-      ]
-    },
-    {
-      "query": "hunting wives season 3",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T07:20:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/dove-cameron-the-hunting-wives-season-3-cast-1237237270/",
-        "https://www.hollywoodreporter.com/tv/tv-news/the-hunting-wives-season-3-dove-cameron-1236766490/",
-        "https://www.tvline.com/2333094/the-hunting-wives-season-3-cast-dove-cameron-landman-david-chokachi/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6SWhiKHHXgsmar_2O2YxE4GvXhoG4jOc8jxlbQCbQA1V7wL1lW06Hv9iXGIM",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/dove-cameron-the-hunting-wives-season-3-cast-1237237270/",
-          "title": "Dove Cameron Joins ‘The Hunting Wives’ Season 3",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6SWhiKHHXgsmar_2O2YxE4GvXhoG4jOc8jxlbQCbQA1V7wL1lW06Hv9iXGIM"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-hunting-wives-season-3-dove-cameron-1236766490/",
-          "title": "‘The Hunting Wives’ Casts Dove Cameron for Season 3",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIkbM92HdJBFcSGzsgyV9xOQjmra-stP4F8AgfP6uMD_TITBzRDn4obdy1pCI"
-        },
-        {
-          "url": "https://www.tvline.com/2333094/the-hunting-wives-season-3-cast-dove-cameron-landman-david-chokachi/",
-          "title": "Casting News: The Hunting Wives Adds Dove Cameron, Baywatch Alum Visits Landman, And More",
-          "publisher": "TVLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNAJ31zwaEzOG-XWss9UJurFURFwqmyt5WZbNneu31x88We2G9SXZqAXdXceo"
-        }
-      ]
-    },
-    {
-      "query": "hltv",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T07:10:00Z",
-      "related_news_urls": [
-        "https://rg.org/news/esports/og-pause-cs2-division-hltv-reports-contracts-terminated",
-        "https://demokratis.co.id/en/og-terminates-cs2-contracts",
-        "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbe51R6bzmp3OLX9B6pjMAjS58gsNSwnw1466RwHiguHp95bVO2YS2a5ODxf4",
-      "image_credit": "RG.org",
-      "news": [
-        {
-          "url": "https://rg.org/news/esports/og-pause-cs2-division-hltv-reports-contracts-terminated",
-          "title": "OG Pause CS2 Division, HLTV Reports Citing Sources",
-          "publisher": "RG.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbe51R6bzmp3OLX9B6pjMAjS58gsNSwnw1466RwHiguHp95bVO2YS2a5ODxf4"
-        },
-        {
-          "url": "https://demokratis.co.id/en/og-terminates-cs2-contracts",
-          "title": "OG Terminates CS2 Contracts and Pauses Counter Strike Division",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTey0uAhWPbfm_vZDwoSwXWbYWqY0sTkKMmnvjzDFblw0OULqpOZBOE5mjPhWk"
-        },
-        {
-          "url": "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/",
-          "title": "OG terminate CS2 contracts, pause division, HLTV reports",
-          "publisher": "Pley.gg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzhul2KXdXZJKdLQs6Z3XomwCMJXB_rULyps705WO-uDpZvypX0zYa61hn_gk"
         }
       ]
     }
