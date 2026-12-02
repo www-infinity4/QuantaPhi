@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T14:37:57.894797Z",
+  "checked_at": "2026-12-02T15:02:14.000462Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "arnold schwarzenegger",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T14:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html",
+        "https://pagesix.com/2026/12/01/photos/the-man-with-the-bag-ny-premiere-red-carpet-arnold-schwarzenegger-alan-ritchson-georgina-rodriguez-and-more/",
+        "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQ3Cdbi4QKikIbUICDszlyc4n8MCMivkJEnJE2uICWOXWRe8aqv0B-utXUbc",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html",
+          "title": "Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQ3Cdbi4QKikIbUICDszlyc4n8MCMivkJEnJE2uICWOXWRe8aqv0B-utXUbc"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/01/photos/the-man-with-the-bag-ny-premiere-red-carpet-arnold-schwarzenegger-alan-ritchson-georgina-rodriguez-and-more/",
+          "title": "'The Man with the Bag' NY premiere red carpet: Arnold Schwarzenegger, Alan Ritchson, Georgina Rodríguez and more",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD069t3HvdPUm_ZJstovZQc0GfhjFMNj5vnfDDuTh_GhGR8Toma93CzP3R0Vg"
+        },
+        {
+          "url": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
+          "title": "The Man With the Bag Review",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYBSK0I0XuO59rseorzHa8LA-juKEX74Uo6-9gleFSyKQj1B1t4r0OWqZ8uN0"
+        }
+      ]
+    },
+    {
+      "query": "bound",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T14:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cqzr5k3mdm88o",
+        "https://www.the-independent.com/news/uk/crime/sarah-parker-jail-drunk-flight-flashing-birmingham-orlando-b3094708.html",
+        "https://www.foxnews.com/us/drunken-mom-disney-bound-flight-locked-up-pulling-down-pants-front-families-forcing-landing"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnBOU286oQKU9jQJxpBJkxK3YPr_F--J1QqM_e7Ohuyyp7N11CX1MKQhz0Zfk",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cqzr5k3mdm88o",
+          "title": "Halifax mum who exposed herself on Tui flight jailed for 10 months",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnBOU286oQKU9jQJxpBJkxK3YPr_F--J1QqM_e7Ohuyyp7N11CX1MKQhz0Zfk"
+        },
+        {
+          "url": "https://www.the-independent.com/news/uk/crime/sarah-parker-jail-drunk-flight-flashing-birmingham-orlando-b3094708.html",
+          "title": "Drunk mother-of-two jailed after exposing herself on packed transatlantic flight",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMoadEAvbRJVYJE3XNT8o_a-EML500k3fzkSiYsteziSeUIyNm39kcsxSc7xs"
+        },
+        {
+          "url": "https://www.foxnews.com/us/drunken-mom-disney-bound-flight-locked-up-pulling-down-pants-front-families-forcing-landing",
+          "title": "Drunken mom on Disney-bound flight locked up for pulling down pants in front of families, forcing landing",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGtCmBxay72Qv54FyovcWT--zJ8FzWTT0oGqJuVKEO7C6-MDBZZvgqqRBI5ZM"
+        }
+      ]
+    },
+    {
+      "query": "bari weiss",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T14:20:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
+        "https://www.wsj.com/business/media/60-minutes-tries-to-move-past-months-of-turmoil-50247817",
+        "https://www.yahoo.com/entertainment/tv/articles/ex-60-minutes-producer-doesn-182420173.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-xeTYpzEwVDUANFWVLp8BPiqYx5bQEar-IirtTkYgJkl_DFr4cP0HZxI5T1c",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
+          "title": "Bari Weiss radically overhauled 60 Minutes. So far, it hasn’t moved the needle with viewers",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-xeTYpzEwVDUANFWVLp8BPiqYx5bQEar-IirtTkYgJkl_DFr4cP0HZxI5T1c"
+        },
+        {
+          "url": "https://www.wsj.com/business/media/60-minutes-tries-to-move-past-months-of-turmoil-50247817",
+          "title": "‘60 Minutes’ Tries to Move Past Months of Turmoil",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS63Cb8OpN5nSueLqpGIqeBP9cw2yGikfzxR6IpIbUSQvVQEkBZkkzCCavvzXU"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/ex-60-minutes-producer-doesn-182420173.html",
+          "title": "Ex-60 Minutes Producer Doesn’t Hold Back About One Way Bari Weiss And Co. Have ‘Failed’ The Show",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsMQOOYvbdFneXPUny5vnWbl0BzHervQkdOT5QyG47J1CmzqTngXSrBS_OBJY"
+        }
+      ]
+    },
     {
       "query": "kate o'flynn",
       "approx_searches": "200+",
@@ -13,14 +118,14 @@
       "related_news_urls": [
         "https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html",
         "https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html",
-        "https://deadline.com/2026/12/tender-loving-care-script-mike-leigh-read-the-screenplay-1237236341/"
+        "https://www.today.com/video/kate-o-flynn-talks-widow-s-bay-and-tender-loving-care-274496581621"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv57ZupjBx4Lj6xtOaBnz2glFpl1UNBvSzswTgJltkZcaJOboQEZ-6dI9UGlY",
       "image_credit": "The New York Times",
       "news": [
         {
           "url": "https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html",
-          "title": "Admiration Society: Kate O’Flynn and Viv Albertine",
+          "title": "‘We Need to Fuse Our Brains Together and Create a Superhuman’",
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv57ZupjBx4Lj6xtOaBnz2glFpl1UNBvSzswTgJltkZcaJOboQEZ-6dI9UGlY"
@@ -33,26 +138,33 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLaZW3kamtqUxLlGroZuD3yXbuq8gZi3kCEQw-2qe67hTmqnOsxa-m_4-9m9o"
         },
         {
-          "url": "https://deadline.com/2026/12/tender-loving-care-script-mike-leigh-read-the-screenplay-1237236341/",
-          "title": "‘Tender Loving Care’: Read The Screenplay For Mike Leigh’s Meditation On Love And Aging In The Modern World",
-          "publisher": "Deadline",
+          "url": "https://www.today.com/video/kate-o-flynn-talks-widow-s-bay-and-tender-loving-care-274496581621",
+          "title": "Kate O’Flynn Talks ‘Widow’s Bay’ and ‘Tender Loving Care’",
+          "publisher": "TODAY.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGp4GS0t2WmFsiKYdFl4sFhRnf2XNLOYBFnazKCnRhxmQES72RZ9-ZAz3Y56w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqfO9_crbbb-l0fX77gCA2ymRTZxxkQIk3Rj8I-hX5iJ2cEOWkH8wbPOMU0Ko"
         }
       ]
     },
     {
       "query": "average monthly social security benefit",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T14:10:00Z",
       "related_news_urls": [
+        "https://www.fool.com/retirement/2026/12/01/average-social-security-benefit-at-ages-62-70/",
         "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
-        "https://financebuzz.com/average-social-security-78-year-olds-2",
-        "https://legis1.com/news/social-security-benefit-formula-replaces-more-pay"
+        "https://www.tikr.com/blog/if-you-have-fewer-than-35-years-of-work-a-15000-part-time-year-could-add-385-71-a-year-to-your-social-security"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS81xTNmNSusAUGxiihjEwaks-NzspZQn6CyfqqjutI_PxoOcLP0pIdRlbi9YM",
-      "image_credit": "El Cronista",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9fnu8X6g2HrNGV1dTye8Io0Tz5wgzrhbz3vs226aqXZquWNloVpNrFblN1Mg",
+      "image_credit": "The Motley Fool",
       "news": [
+        {
+          "url": "https://www.fool.com/retirement/2026/12/01/average-social-security-benefit-at-ages-62-70/",
+          "title": "Here's the Average Social Security Benefit at Ages 62 to 70",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9fnu8X6g2HrNGV1dTye8Io0Tz5wgzrhbz3vs226aqXZquWNloVpNrFblN1Mg"
+        },
         {
           "url": "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
           "title": "Confirmed payments | Retirees could receive up to $5,358 a month in 2027 if they meet this requirement",
@@ -61,29 +173,22 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS81xTNmNSusAUGxiihjEwaks-NzspZQn6CyfqqjutI_PxoOcLP0pIdRlbi9YM"
         },
         {
-          "url": "https://financebuzz.com/average-social-security-78-year-olds-2",
-          "title": "Here's the Average Social Security Benefit of 78-Year-Old Americans (How Do You Compare?)",
-          "publisher": "FinanceBuzz",
+          "url": "https://www.tikr.com/blog/if-you-have-fewer-than-35-years-of-work-a-15000-part-time-year-could-add-385-71-a-year-to-your-social-security",
+          "title": "If You Have Fewer Than 35 Years of Work, a $15,000 Part-Time Year Could Add $385.71 a Year to Your Social Security",
+          "publisher": "TIKR.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoZPixFRHiAP_qFbn_O0wFj5VFji6g0AaQyYHY8q9u1FakYvSx2vyA_mLHY0g"
-        },
-        {
-          "url": "https://legis1.com/news/social-security-benefit-formula-replaces-more-pay",
-          "title": "Social Security Benefit Formula Replaces More Wages for Low Earners",
-          "publisher": "Legis1",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWnjujO0dgbx8vn2WXnWQwD9NhdywsP62vlrOlSwsnMb1VTERZ6eYrCiftJ5M"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKmGQb9dYobKySIDQFV9K1pW06KD0uvzbLeM8EmZeUtF7lyNCoJUd4M4VSxbg"
         }
       ]
     },
     {
       "query": "renaissance",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T14:10:00Z",
       "related_news_urls": [
         "https://www.foxnews.com/video/6409133126112",
-        "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/stephen-baldwin-predicts-radical-move-of-the-holy-spirit-in-hollywood.html",
-        "https://style.news.am/eng/news/117371/stephen-baldwin-says-more-and-more-hollywood-stars-are-turning-to-christianity.html"
+        "https://www.crosswalk.com/headlines/contributors/amber-ginter/actor-david-henrie-reveals-how-losing-hunger-games-role-led-him-to-god.html",
+        "https://www.yahoo.com/news/videos/david-henrie-earn-christmas-010040528.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE1R2KPzhJuhBv2xl2k_pWg8HFM17VJDd-4zAjjxeiRY-pLV1kgUYpeAxxnu0",
       "image_credit": "Fox News",
@@ -96,18 +201,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE1R2KPzhJuhBv2xl2k_pWg8HFM17VJDd-4zAjjxeiRY-pLV1kgUYpeAxxnu0"
         },
         {
-          "url": "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/stephen-baldwin-predicts-radical-move-of-the-holy-spirit-in-hollywood.html",
-          "title": "Stephen Baldwin Predicts ‘Radical Move of the Holy Spirit’ in Hollywood",
+          "url": "https://www.crosswalk.com/headlines/contributors/amber-ginter/actor-david-henrie-reveals-how-losing-hunger-games-role-led-him-to-god.html",
+          "title": "Actor David Henrie Reveals How Losing 'The Hunger Games’ Role Led Him to God",
           "publisher": "Crosswalk.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7MJdHn3f_WRTmgDjqI3dg2puvSTUe0d_VjT3TT8wKEsORfUMqLyPbJek9tpc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUtXS5HmmIBnIdgm7NnjbYtaWC11QDC0CY56TGHdxTDpqNzh3gdcFVMrCMo-k"
         },
         {
-          "url": "https://style.news.am/eng/news/117371/stephen-baldwin-says-more-and-more-hollywood-stars-are-turning-to-christianity.html",
-          "title": "Stephen Baldwin Says More and More Hollywood Stars Are Turning to Christianity",
-          "publisher": "NEWS.am STYLE",
+          "url": "https://www.yahoo.com/news/videos/david-henrie-earn-christmas-010040528.html",
+          "title": "David Henrie on how to 'earn Christmas'",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRelKYSZpH9deT2z9nG3iyk66lLZVq0Bo3ZiRy79kobbNpmNH80vMJPbmK2aiI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQprI9cujQPzE34uTU3KqKYIxMb-QkK5df_Pv80xPU88cYenegitd7CdSdZS-I"
         }
       ]
     },
@@ -117,8 +222,8 @@
       "published_at": "2026-12-02T14:00:00Z",
       "related_news_urls": [
         "https://www.mercurynews.com/2026/11/30/with-new-contract-savannah-guthrie-is-reportedly-seeking-a-new-co-anchor/",
-        "https://www.irishstar.com/culture/entertainment/savanna-guthrie-today-co-anchor-37935419",
-        "https://www.cleveland.com/entertainment/2026/12/today-host-mourns-heartbreaking-loss-i-miss-you-with-all-my-heart.html"
+        "https://www.the-independent.com/arts-entertainment/tv/news/nbc-willie-geist-savannah-guthrie-schedule-b3089476.html",
+        "https://www.irishstar.com/culture/entertainment/savanna-guthrie-today-co-anchor-37935419"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGJLWOvaCWtf7xN6RdJK_9zdLhtan-iSYKLFF0KPt4IMV2aRBcP-mzzYCNZWQ",
       "image_credit": "The Mercury News",
@@ -131,18 +236,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGJLWOvaCWtf7xN6RdJK_9zdLhtan-iSYKLFF0KPt4IMV2aRBcP-mzzYCNZWQ"
         },
         {
+          "url": "https://www.the-independent.com/arts-entertainment/tv/news/nbc-willie-geist-savannah-guthrie-schedule-b3089476.html",
+          "title": "NBC announces changes affecting multiple beloved anchors",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ53agw14JP68vm6EQfeakyMYQJDEX65lwv8ePPrhjNetQdMw_aDipkvFuE6as"
+        },
+        {
           "url": "https://www.irishstar.com/culture/entertainment/savanna-guthrie-today-co-anchor-37935419",
           "title": "Savannah Guthrie is the 'driving force' behind Today Show co-anchor shakeup",
           "publisher": "Irish Star",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBeYdq4tWEF8t_979SxSaewgU66qfafhWszytMxmy_VaNP1wWsske-C0ihamE"
-        },
-        {
-          "url": "https://www.cleveland.com/entertainment/2026/12/today-host-mourns-heartbreaking-loss-i-miss-you-with-all-my-heart.html",
-          "title": "‘Today’ host mourns heartbreaking loss: ‘I miss you with all my heart’",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3FxeLtyWdhX7nuR-AwttSnLgTymSsm4lquvuXpBzJLAJ22Uwea5TKwhw57-M"
         }
       ]
     },
@@ -183,12 +288,12 @@
     },
     {
       "query": "aaron rodgers mike mccarthy steelers",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-02T13:40:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers",
-        "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh",
-        "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure"
+        "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
+        "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmpvhet9lRHbU9p4WEksozE2d-rPmGtDGBng6sTuhfuFG0g9mlwJZ1F4uWoY",
       "image_credit": "ESPN",
@@ -201,29 +306,29 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmpvhet9lRHbU9p4WEksozE2d-rPmGtDGBng6sTuhfuFG0g9mlwJZ1F4uWoY"
         },
         {
-          "url": "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh",
-          "title": "How things went sour between Rodgers and McCarthy",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRduhsP9KL6Uw_J1gXf_u1eh67OEzOyLn6AjLebTcYka8EIcsvwMJL6Ct0HXIo"
-        },
-        {
           "url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
           "title": "Inside Aaron Rodgers’ Unprecedented Ultimatum That Resulted In His Departure",
           "publisher": "FOX Sports",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5xWWZuzG7uySJLgs1Zy9yXMRg9MScypRBk-RSz4Yk8M93tfnSqyRXgzG23EA"
+        },
+        {
+          "url": "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh",
+          "title": "How things went sour between Rodgers and McCarthy",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRduhsP9KL6Uw_J1gXf_u1eh67OEzOyLn6AjLebTcYka8EIcsvwMJL6Ct0HXIo"
         }
       ]
     },
     {
       "query": "marcus fakatou",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T13:40:00Z",
       "related_news_urls": [
         "https://www.13wmaz.com/video/sports/locked-on/lo-columbus/ohio-state-buckeyes-show/alert-ryan-day-fights-off-notre-dame-georgia-for-marcus-fakatouinside-buckeyes-recruitment-war/535-7e198a67-4a2f-49cc-beda-121bb8997edb",
-        "https://www.onefootdown.com/notre-dame-fighting-irish-football/87831/national-signing-day-notre-dame-pushes-to-flip-two-5-star-defensive-players",
-        "https://sports.yahoo.com/college-football/articles/texas-still-unfinished-business-heading-160005556.html"
+        "https://www.on3.com/rivals/news/signing-day-eve-pm-update-the-buzz-regarding-5-star-dl-marcus-fakatou/",
+        "https://www.onefootdown.com/notre-dame-fighting-irish-football/87831/national-signing-day-notre-dame-pushes-to-flip-two-5-star-defensive-players"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc52K6ICXqPEAPM4u_y9AAiV9nQl1owkpPCHFNP9B1-JysGmgI8i4egobJuJI",
       "image_credit": "13WMAZ",
@@ -236,123 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc52K6ICXqPEAPM4u_y9AAiV9nQl1owkpPCHFNP9B1-JysGmgI8i4egobJuJI"
         },
         {
+          "url": "https://www.on3.com/rivals/news/signing-day-eve-pm-update-the-buzz-regarding-5-star-dl-marcus-fakatou/",
+          "title": "Signing Day Eve PM Update: The buzz regarding 5-star DL Marcus Fakatou",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfhzwuURdQm07rnuadtOthHt9hnwQy4vNXtF7-Xck4eD3HW1jDTOVi50Q2gLY"
+        },
+        {
           "url": "https://www.onefootdown.com/notre-dame-fighting-irish-football/87831/national-signing-day-notre-dame-pushes-to-flip-two-5-star-defensive-players",
           "title": "NATIONAL SIGNING DAY: Notre Dame pushes to flip two 5-Star defensive players",
           "publisher": "One Foot Down",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxHJeIzrOFAGv6fyQMvqonJ8M9-odcY1krE8LqYq_IYYSLzuVHuDiBILQDD6Q"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/texas-still-unfinished-business-heading-160005556.html",
-          "title": "Texas Still Has Unfinished Business Heading Into Early Signing Day",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX-ZdhqYa8kTlYFWSoLZVP4LtR5Lfw1tYnygugS4c7amsxkBWucVedNZ4OCwQ"
-        }
-      ]
-    },
-    {
-      "query": "trader joes tote bag",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T13:40:00Z",
-      "related_news_urls": [
-        "https://www.delish.com/food-news/a74554476/trader-joes-jewel-tone-mini-tote-bags-december-2026/",
-        "https://www.foxnews.com/food-drink/trader-joes-holiday-mini-tote-bags-spark-backlash-shoppers-slam-new-designs",
-        "https://www.usatoday.com/story/grocery/stores/2026/12/01/trader-joes-releasing-new-jewel-tone-tote-bags/92957855007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSllfEVLYvIEdxzu7vy11cGnW3375bKR2uvFu1VjU9QwjJLYD6GnbGEJQi5Ebo",
-      "image_credit": "Delish",
-      "news": [
-        {
-          "url": "https://www.delish.com/food-news/a74554476/trader-joes-jewel-tone-mini-tote-bags-december-2026/",
-          "title": "Trader Joe’s Just Confirmed New $2.99 Mini Totes—But Shoppers Are Divided On The Colors",
-          "publisher": "Delish",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSllfEVLYvIEdxzu7vy11cGnW3375bKR2uvFu1VjU9QwjJLYD6GnbGEJQi5Ebo"
-        },
-        {
-          "url": "https://www.foxnews.com/food-drink/trader-joes-holiday-mini-tote-bags-spark-backlash-shoppers-slam-new-designs",
-          "title": "Trader Joe’s holiday mini tote bags spark backlash as shoppers slam new designs",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpZVq0MOHf5GSR3BzN4x9v0EIAbOdb9UVZJeXgmlKY_aI6SDcSVxb_iE6aKo0"
-        },
-        {
-          "url": "https://www.usatoday.com/story/grocery/stores/2026/12/01/trader-joes-releasing-new-jewel-tone-tote-bags/92957855007/",
-          "title": "Trader Joe's is dropping new bags this week. See the merch",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O1r-c3dOeAQ3CwDLBiltoPKm35IyE6Ht3w-y61v17OZg3EwKmgTNMPsX9z8"
-        }
-      ]
-    },
-    {
-      "query": "tomorrowland",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T13:30:00Z",
-      "related_news_urls": [
-        "https://news.pollstar.com/2026/12/01/insomniac-tomorrowland-to-bring-unity-back-to-sphere-in-2027/",
-        "https://www.fox5vegas.com/2026/12/01/unity-returns-sphere-super-bowl-weekend-with-zhu-alok-maddix/",
-        "https://neon.reviewjournal.com/kats/production-powerhouses-returning-to-sphere-for-super-bowl-weekend-3347033/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHzBChmVxixrVHEmeGTy8XrFRLQhfSY7-rd7EDFGl5DKseRVRc8FZw6dbf1Wk",
-      "image_credit": "Pollstar News",
-      "news": [
-        {
-          "url": "https://news.pollstar.com/2026/12/01/insomniac-tomorrowland-to-bring-unity-back-to-sphere-in-2027/",
-          "title": "Insomniac, Tomorrowland To Bring UNITY Back To Sphere In 2027",
-          "publisher": "Pollstar News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHzBChmVxixrVHEmeGTy8XrFRLQhfSY7-rd7EDFGl5DKseRVRc8FZw6dbf1Wk"
-        },
-        {
-          "url": "https://www.fox5vegas.com/2026/12/01/unity-returns-sphere-super-bowl-weekend-with-zhu-alok-maddix/",
-          "title": "UNITY returns to Sphere for Super Bowl weekend with ZHU, Alok and Maddix",
-          "publisher": "FOX5 Vegas",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Q6rvQbwPSGSFh593eSeEi2w42haPLWEJYmW6OO83ML3HZCSetwAMLsbI7KA"
-        },
-        {
-          "url": "https://neon.reviewjournal.com/kats/production-powerhouses-returning-to-sphere-for-super-bowl-weekend-3347033/",
-          "title": "Production powerhouses returning to Sphere for Super Bowl weekend",
-          "publisher": "Las Vegas Review-Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_uk4femX6dqrUpVmI-fVpYVYmrYUB-GhUKu9leuY9nHxLzejAlTdH5jokTkU"
-        }
-      ]
-    },
-    {
-      "query": "rivals",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T13:30:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/rivals-season-2-ending-explained-season-3-david-tennant-1237233144/",
-        "https://www.telegraph.co.uk/tv/2026/12/02/rivals-series-2-episode-12-review/",
-        "https://collider.com/rivals-season-2-finale-spoiler-explained-alex-lamb/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTxqL5DfJVr_QTorasZJy-h7jeuSz1uOV4C2Xc6rE8K4_raxm7_0OirSdv7W8",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/rivals-season-2-ending-explained-season-3-david-tennant-1237233144/",
-          "title": "'Rivals': David Tennant & EP Break Down Season 2 Finale, Talk Season 3",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTxqL5DfJVr_QTorasZJy-h7jeuSz1uOV4C2Xc6rE8K4_raxm7_0OirSdv7W8"
-        },
-        {
-          "url": "https://www.telegraph.co.uk/tv/2026/12/02/rivals-series-2-episode-12-review/",
-          "title": "Rivals finally gave us the moment we’ve been waiting for – but it felt wrong",
-          "publisher": "The Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8NdVlGsVU4llb9Wc21u7op-MPYHOFywF06GgaxFGriMIhXcPm5ie-umufEIA"
-        },
-        {
-          "url": "https://collider.com/rivals-season-2-finale-spoiler-explained-alex-lamb/",
-          "title": "‘Rivals’ Boss Confirms Another Rupert and Taggie \"Love Triangle\" To Come After Season 2",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQT5E4Y1_-0DWA0dsSZUqV8Kz9uPK1cjYpYUggOUWo3zuk9ZgZJI4JmFYM1F0"
         }
       ]
     }
