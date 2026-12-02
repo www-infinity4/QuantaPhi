@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T20:34:49.734823Z",
+  "checked_at": "2026-12-02T21:01:53.062029Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "barca vs",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T20:40:00Z",
+      "related_news_urls": [
+        "https://www.si.com/es-us/diego-simeone-se-sincera-sobre-el-momento-de-julian-alvarez-antes-de-enfrentar-al-barcelona",
+        "https://www.marca.com/futbol/atletico/2026/12/02/simeone-barcelona-cuatro-puntuales.html",
+        "https://es-us.noticias.yahoo.com/deportes/pablo-barrios-novedad-lista-atleti-105100193.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXdnHgrsjO1zZHevk0RA61MMfYHwT1gMbJ9p696sVsmP067EvdN76kYGbUYsw",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/es-us/diego-simeone-se-sincera-sobre-el-momento-de-julian-alvarez-antes-de-enfrentar-al-barcelona",
+          "title": "Diego Simeone se sincera sobre el momento de Julián Álvarez antes de enfrentar al Barcelona",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXdnHgrsjO1zZHevk0RA61MMfYHwT1gMbJ9p696sVsmP067EvdN76kYGbUYsw"
+        },
+        {
+          "url": "https://www.marca.com/futbol/atletico/2026/12/02/simeone-barcelona-cuatro-puntuales.html",
+          "title": "Simeone, a Barcelona sin cuatro puntales",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8FfD0aMniIV2S_B5WeRoCRJyPbxGje-FMVJ-CFteeLqp3D6jKLWAG2h2PpVs"
+        },
+        {
+          "url": "https://es-us.noticias.yahoo.com/deportes/pablo-barrios-novedad-lista-atleti-105100193.html",
+          "title": "Pablo Barrios, la novedad. La lista del Atleti para el Camp Nou 📋",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCnUJlsGFJVCij_BSxNrZdwTI9HIIJRR3gm89zehVGuWG4IyX7HEcZYCN6kGs"
+        }
+      ]
+    },
+    {
+      "query": "como",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T20:40:00Z",
+      "related_news_urls": [
+        "https://es.rollingstone.com/critica-como-tener-amante-y-no-morir-en-el-intento/",
+        "https://www.bolivia.com/cine/como-tener-un-amante-y-no-morir-en-el-intento-12415",
+        "https://www.abc.es/cultura/arte/arte-hispano-acapara-miradas-comienzo-feria-art-20261202040920-nt.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU3Un4F_cIoA3FBjBdsmY7STrXTFGmHpVkfUnVBsgqrfHxrn2UVKhZ1PKtJhU",
+      "image_credit": "Rolling Stone en Español",
+      "news": [
+        {
+          "url": "https://es.rollingstone.com/critica-como-tener-amante-y-no-morir-en-el-intento/",
+          "title": "Crítica: ¿Cómo tener amante y no morir en el intento?",
+          "publisher": "Rolling Stone en Español",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU3Un4F_cIoA3FBjBdsmY7STrXTFGmHpVkfUnVBsgqrfHxrn2UVKhZ1PKtJhU"
+        },
+        {
+          "url": "https://www.bolivia.com/cine/como-tener-un-amante-y-no-morir-en-el-intento-12415",
+          "title": "Cómo Tener un Amante y no Morir en el Intento",
+          "publisher": "Bolivia.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoZ4zpEZqcGUPPMGWYs1xB9VAdWME-yUpHwmRXJk0pGxSm9feG7diNvftFoLk"
+        },
+        {
+          "url": "https://www.abc.es/cultura/arte/arte-hispano-acapara-miradas-comienzo-feria-art-20261202040920-nt.html",
+          "title": "El arte hispano acapara las miradas en el comienzo de la feria Art Miami en EE.UU.",
+          "publisher": "ABC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu_A4ddB0UjYJLXBY46cR5kVkOT7Doy57p2Z8HEmuHXKjHAi0mQwcvKDWtyCI"
+        }
+      ]
+    },
+    {
+      "query": "meghan mccain",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T20:40:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/02/meghan-mccain-savannah-guthrie-macys-thanksgiving-parade-citizen-mccain/93049844007/",
+        "https://thehill.com/blogs/in-the-know/6254235-meghan-mccain-savannah-guthrie-thanksgiving-parade-criticism/",
+        "https://pagesix.com/2026/12/02/entertainment/meghan-mccain-under-fire-for-hurtful-comments-about-savannah-guthries-weird-dancing-amid-mom-nancys-disappearance/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh9xvZSnXKIU1l5REUzd19V2Xmz0trzdqUQ88uBvyzAAJl5MD7ptyPn1PLbBg",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/02/meghan-mccain-savannah-guthrie-macys-thanksgiving-parade-citizen-mccain/93049844007/",
+          "title": "Meghan McCain criticizes Savannah Guthrie for Thanksgiving parade appearance",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh9xvZSnXKIU1l5REUzd19V2Xmz0trzdqUQ88uBvyzAAJl5MD7ptyPn1PLbBg"
+        },
+        {
+          "url": "https://thehill.com/blogs/in-the-know/6254235-meghan-mccain-savannah-guthrie-thanksgiving-parade-criticism/",
+          "title": "Meghan McCain takes aim at Savannah Guthrie for dancing at Thanksgiving parade",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgXpGd7tkJHu8vgUs3VnRx4thz8BAUjFMmXZufitSxOgNgOZ3FRX4sgRUAN8I"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/02/entertainment/meghan-mccain-under-fire-for-hurtful-comments-about-savannah-guthries-weird-dancing-amid-mom-nancys-disappearance/",
+          "title": "Meghan McCain slammed for 'cruel' comments about Savannah Guthrie’s ‘weird’ dancing amid mom Nancy's disappearance",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIATOVRYMCLth_EaD7EOsKsM_6LYNDUuJg1dNRRWvqMS1jbVmLl-lIfkjEWcM"
+        }
+      ]
+    },
+    {
+      "query": "epl",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-02T20:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/articles/cqm2jv435g2po",
+        "https://www.espn.com/soccer/story/_/id/50663028/leny-yoro-man-united-red-card-liverpool-kmi-refereeing",
+        "https://www.nytimes.com/athletic/7830496/2026/12/02/leny-yoro-red-card-manchester-united-liverpool/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfDzuZydV2VkAR-i9VEg5DMDvR4nKnX1oYjmDcso896jKmRyn7KPPxyP3E0h4",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/articles/cqm2jv435g2po",
+          "title": "Leny Yoro red card: Premier League Key Match Incidents Panel backs decision",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfDzuZydV2VkAR-i9VEg5DMDvR4nKnX1oYjmDcso896jKmRyn7KPPxyP3E0h4"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50663028/leny-yoro-man-united-red-card-liverpool-kmi-refereeing",
+          "title": "Leny Yoro red card against Liverpool was correct - Key Match Incidents panel",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLjf02mIVQk7IBOL2aQQJaRtpnUt3-6q-47qMp4-hSMun-h-W7mCyNEZTvZyA"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7830496/2026/12/02/leny-yoro-red-card-manchester-united-liverpool/",
+          "title": "Premier League panel backs Leny Yoro red card after FA overturn ban",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmFWFjhz6zGW5QlJA-26FdNkeCvo5y2BenfDKnChVqDhur-9dcxJBJQ1D9mko"
+        }
+      ]
+    },
     {
       "query": "barcelona schedule",
       "approx_searches": "1000+",
@@ -42,37 +182,72 @@
       ]
     },
     {
-      "query": "la liga",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-02T20:10:00Z",
+      "query": "jørgen watne frydnes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T20:20:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c62klnj3x7v1t",
-        "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-sociedad-real-madrid-primero-de-los-tres-partidos-seguidos-a-domicilio-02-12-2026",
-        "https://www.oregonlive.com/tv/2026/12/you-can-watch-real-madrid-vs-real-sociedad-streaming-live-for-free-today-heres-how.html"
+        "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+        "https://www.usnews.com/news/world/articles/2026-12-02/nobel-peace-prize-body-chief-will-not-get-new-term-norways-labour-party-says-days-before-ceremony",
+        "https://www.ndtv.com/world-news/nobel-peace-prize-panel-chief-jorgen-watne-frydnes-to-be-fired-he-once-drew-donald-trumps-wrath-12409356"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGIydC-FtcukOPLXzjRyQ7CYKvhWyB9uerQzuXVjG7tvoHqf5u2hr8it5NQpk",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1N7mvupSW7hpWJaBvbs9J1PaLsjp2eVCvVerVGRhtUu_MBKoNU0icugqFM6E",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t",
-          "title": "Real Sociedad 0-4 Real Madrid: Los Blancos cruise despite Jude Bellingham's absence",
-          "publisher": "BBC",
+          "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+          "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGIydC-FtcukOPLXzjRyQ7CYKvhWyB9uerQzuXVjG7tvoHqf5u2hr8it5NQpk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1N7mvupSW7hpWJaBvbs9J1PaLsjp2eVCvVerVGRhtUu_MBKoNU0icugqFM6E"
         },
         {
-          "url": "https://www.realmadrid.com/en-US/news/football/first-team/fixtures/real-sociedad-real-madrid-primero-de-los-tres-partidos-seguidos-a-domicilio-02-12-2026",
-          "title": "Real Sociedad-Real Madrid: aiming for victory at Anoeta",
-          "publisher": "Real Madrid CF | Web Oficial",
+          "url": "https://www.usnews.com/news/world/articles/2026-12-02/nobel-peace-prize-body-chief-will-not-get-new-term-norways-labour-party-says-days-before-ceremony",
+          "title": "Nobel Peace Prize Body Chief Will Not Get New Term, Norway's Labour Party Says Days Before Ceremony",
+          "publisher": "U.S. News & World Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX3IJzv4D0xfxjYeZemwZHrII7bwy7IlcA0GV4MkZ-_F6T9VjPKXXQwPgy0qg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwhmy-u8Ma_9VRg-x93C4CIM9N-RriIBKr4A_nJ2rT1F_ZPEgYZUdcHGq7org"
         },
         {
-          "url": "https://www.oregonlive.com/tv/2026/12/you-can-watch-real-madrid-vs-real-sociedad-streaming-live-for-free-today-heres-how.html",
-          "title": "You can watch Real Madrid vs. Real Sociedad streaming live for free today - Here’s how",
-          "publisher": "OregonLive.com",
+          "url": "https://www.ndtv.com/world-news/nobel-peace-prize-panel-chief-jorgen-watne-frydnes-to-be-fired-he-once-drew-donald-trumps-wrath-12409356",
+          "title": "Nobel Peace Prize Panel Chief To Be Fired. He Once Drew Trump's Wrath",
+          "publisher": "NDTV",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBP8zXaRxZ04XBbPsE0a2QUsSKOoWvtGn4XwTi3i8QPvZHSPt6vEsrjqIBVeQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-vW9dsu9NnXSvapx2LbkvSK4qi-hjGJ30jI1GFMcpGpuYXoCCR-7XqrkRWdc"
+        }
+      ]
+    },
+    {
+      "query": "pink and carey hart",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T20:20:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
+        "https://extratv.com/2026/12/02/pink-and-carey-hart-split-after-20-years-of-marriage-report/",
+        "https://people.com/pink-carey-hart-marriage-done-months-after-separation-source-exclusive-12295245"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF42dqOfjAp6Ck7QVHtxW1jcGlWEGvjW9abkBS6y9p6UzN0aAAcadpobnH0zg",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
+          "title": "Exclusive | Pink’s husband Carey Hart spotted on private, members-only dating app months after divorce rumors",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF42dqOfjAp6Ck7QVHtxW1jcGlWEGvjW9abkBS6y9p6UzN0aAAcadpobnH0zg"
+        },
+        {
+          "url": "https://extratv.com/2026/12/02/pink-and-carey-hart-split-after-20-years-of-marriage-report/",
+          "title": "Pink & Carey Hart Have Split, Divorce Is Already 'Basically Settled' (Report)",
+          "publisher": "Extra",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGGgUb_XTHYYbRumIuHqLct9myCXMnJbjPFypxAfGz-WduLXlEd30A77y7Ak8"
+        },
+        {
+          "url": "https://people.com/pink-carey-hart-marriage-done-months-after-separation-source-exclusive-12295245",
+          "title": "Pink and Carey Hart’s Marriage Is ‘Done’ 9 Months After Separation: Source (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNNrxWiCsHCnGXrrW2cYoltpy11uAYBPJgZUE-6PKPtThiU09-D9VpOA6N-RQ"
         }
       ]
     },
@@ -113,7 +288,7 @@
     },
     {
       "query": "st. charles football residency violation",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T20:10:00Z",
       "related_news_urls": [
         "https://www.wusa9.com/article/sports/high-school/st-charles-high-school-football-team-forfeits-state-championship-varsity-player-wasnt-eligible-to-compete/65-79f2adcb-3f42-422f-8235-9884ac9265f9",
@@ -151,19 +326,19 @@
       "approx_searches": "10000+",
       "published_at": "2026-12-02T20:00:00Z",
       "related_news_urls": [
-        "https://www.espn.com/soccer/team-stats/_/gameId/401879218/league/eng.1",
+        "https://www.espn.com/soccer/team-stats/_/gameId/401936398/league/esp.copa_del_rey",
         "https://www.espn.com/soccer/team-stats/_/gameId/401879217/league/eng.1",
-        "https://www.espn.com/soccer/team-stats/_/gameId/401936398/league/esp.copa_del_rey"
+        "https://www.espn.com/soccer/team-stats/_/gameId/401936416/league/esp.copa_del_rey"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvJnTYtr3uzTmIX6vfIZiysZL0dWclpg4l4TA6VZi3L-Jef3eNsLaC2KkUcXY",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ0WaOv0neGJSZ5_BAealSkaih-RmonSSvk_WnaDqHjXO13w87mxp2x58BgrM",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401879218/league/eng.1",
-          "title": "Man City vs. Leeds (Dec 2, 2026) Team Stats",
+          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401936398/league/esp.copa_del_rey",
+          "title": "Sestao vs. Villarreal (Dec 2, 2026) Team Stats",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvJnTYtr3uzTmIX6vfIZiysZL0dWclpg4l4TA6VZi3L-Jef3eNsLaC2KkUcXY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ0WaOv0neGJSZ5_BAealSkaih-RmonSSvk_WnaDqHjXO13w87mxp2x58BgrM"
         },
         {
           "url": "https://www.espn.com/soccer/team-stats/_/gameId/401879217/league/eng.1",
@@ -173,186 +348,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTP-gHAruiyTdYSzvQAEDikpulwRRV-UbTBvPBWdeUbHzBzRO3cMIK1o2Er1oM"
         },
         {
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401936398/league/esp.copa_del_rey",
-          "title": "Sestao vs. Villarreal (Dec 2, 2026) Team Stats",
+          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401936416/league/esp.copa_del_rey",
+          "title": "Arosa vs. Celta Vigo (Dec 2, 2026) Team Stats",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ0WaOv0neGJSZ5_BAealSkaih-RmonSSvk_WnaDqHjXO13w87mxp2x58BgrM"
-        }
-      ]
-    },
-    {
-      "query": "landman season 3 production delay",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-02T20:00:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-culture/landman-season-3-production-pause-through-rest-2026-filming-extending-2027",
-        "https://variety.com/2026/tv/news/landman-season-3-cast-david-chokachi-guest-star-1236960875/",
-        "https://collider.com/landman-season-3-taylor-sheridan-production-delay/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEzvCiKK3gQedPUWWHAWb2EZQrSucRYGp8XVhWoYUCmNK8iU3CnScqxoO3sUg",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-culture/landman-season-3-production-pause-through-rest-2026-filming-extending-2027",
-          "title": "'Landman' season 3 production set to pause through the rest of 2026 with filming extending into 2027",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEzvCiKK3gQedPUWWHAWb2EZQrSucRYGp8XVhWoYUCmNK8iU3CnScqxoO3sUg"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/landman-season-3-cast-david-chokachi-guest-star-1236960875/",
-          "title": "‘Landman’ Season 3 Adds ‘Baywatch’ Alum David Chokachi in Guest Star Role (EXCLUSIVE)",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeDS_b_yYtFJy8M2e4C6zmWcatdZ9Pnj1pR8gaNJQPc0-IRbzIfAUbIr1e6ns"
-        },
-        {
-          "url": "https://collider.com/landman-season-3-taylor-sheridan-production-delay/",
-          "title": "Taylor Sheridan’s ‘Landman’ Season 3 Officially Hit With Delay",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoBtdp7PJFfuRtQBauAna8298UC7r4f1LnOu3fbuxEm-AGVNXdaPR0TDYJq6A"
-        }
-      ]
-    },
-    {
-      "query": "kylian mbappé",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T20:00:00Z",
-      "related_news_urls": [
-        "https://www.goal.com/en/news/mbappe-breaks-his-own-rule-to-defend-girlfriend-ester-exposito-and-a-content-creator-hits-back-with-shocking-insults/bltbf1c136f186b4189",
-        "https://www.usatoday.com/story/sports/soccer/2026/12/02/kylian-mbappe-girlfriend-ester-exposito-streamer-xokas/93053806007/",
-        "https://www.yahoo.com/entertainment/celebrity/articles/kylian-mbapp-forced-publicly-defend-165056057.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQJPZhjTup9g6jW4kR5reZHaK8gQx9FfupF91qGRoTIMwoWkSbQjh7Ocms6zE",
-      "image_credit": "Goal.com",
-      "news": [
-        {
-          "url": "https://www.goal.com/en/news/mbappe-breaks-his-own-rule-to-defend-girlfriend-ester-exposito-and-a-content-creator-hits-back-with-shocking-insults/bltbf1c136f186b4189",
-          "title": "Mbappe breaks his own rule to defend girlfriend Ester Expósito, and a content creator hits back with shocking insults",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQJPZhjTup9g6jW4kR5reZHaK8gQx9FfupF91qGRoTIMwoWkSbQjh7Ocms6zE"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/soccer/2026/12/02/kylian-mbappe-girlfriend-ester-exposito-streamer-xokas/93053806007/",
-          "title": "Kylian Mbappe defends girlfriend Ester Expósito after streamer’s insults",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlxAtzMug2B3dRY8tAGkvmKW8WYPQ4ACF_hxSfFY9mVgrd8s8rLJcpFQqTlv8"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kylian-mbapp-forced-publicly-defend-165056057.html",
-          "title": "Kylian Mbappé forced to publicly defend model girlfriend after cruel trolling",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH0VzTrzNI5gJSMaLmLN5RcktWAX5IC_TFzSxWyIjHWLCBnJvb8AMfO2g__l0"
-        }
-      ]
-    },
-    {
-      "query": "arosa - celta de vigo",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T20:00:00Z",
-      "related_news_urls": [
-        "https://as.com/futbol/copa_del_rey/la-tanda-mas-larga-del-mundo-f202612-n/",
-        "https://onefootball.com/es/noticias/el-concello-de-vilagarcia-reduce-el-aforo-de-a-lomba-a-3800-personas-para-el-partido-ante-el-celta-43879398",
-        "https://www.cope.es/emisoras/galicia/pontevedra-provincia/podcast/episodios/15-30h-02-diciembre-2026-deportes-cope-provincia-pontevedra-20261202_3486899.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkc7__qLmZDzpLMvSWqyQ7B7bRZKZkydlNBDHEimXENXbraFNdTkCuVAw7lHc",
-      "image_credit": "Diario AS",
-      "news": [
-        {
-          "url": "https://as.com/futbol/copa_del_rey/la-tanda-mas-larga-del-mundo-f202612-n/",
-          "title": "La tanda más larga del mundo",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkc7__qLmZDzpLMvSWqyQ7B7bRZKZkydlNBDHEimXENXbraFNdTkCuVAw7lHc"
-        },
-        {
-          "url": "https://onefootball.com/es/noticias/el-concello-de-vilagarcia-reduce-el-aforo-de-a-lomba-a-3800-personas-para-el-partido-ante-el-celta-43879398",
-          "title": "El Concello de Vilagarcía reduce el aforo de A Lomba a 3.800 personas para el partido ante el Celta",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVpypwpDthXUpY-2X1ymrIDWepEVBKqBTfKNeO_AV5LkZlp94O9OVtuoP7PwY"
-        },
-        {
-          "url": "https://www.cope.es/emisoras/galicia/pontevedra-provincia/podcast/episodios/15-30h-02-diciembre-2026-deportes-cope-provincia-pontevedra-20261202_3486899.html",
-          "title": "15:30H | 02 DICIEMBRE 2026 | DEPORTES EN COPE EN LA PROVINCIA DE PONTEVEDRA",
-          "publisher": "COPE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNhjjlFhJNyvyFiJbD5i_VQ39k6_CZtRi3ksHJKOlxDb0Lv6CQZJoQv9RhPws"
-        }
-      ]
-    },
-    {
-      "query": "sam ngata",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T20:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
-        "https://bleacherreport.com/articles/25540508-haloti-ngatas-son-sam-pays-tribute-late-father-emotional-speech-while-signing-oregon",
-        "https://www.baltimoreravens.com/news/teammates-ravens-executives-pay-tribute-to-haloti-ngata"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3KSzS1UX53Ez7eLxaA09s2etkvB1wDxx4uamzWdJ9C4kdghvBVbm5fAlTZco",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
-          "title": "Ngata suffered medical emergency at home before his death",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3KSzS1UX53Ez7eLxaA09s2etkvB1wDxx4uamzWdJ9C4kdghvBVbm5fAlTZco"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25540508-haloti-ngatas-son-sam-pays-tribute-late-father-emotional-speech-while-signing-oregon",
-          "title": "Haloti Ngata's Son Sam Pays Tribute to Late Father in Emotional Speech While Signing With Oregon",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREQtedzK9udkpwVUHV5AwWDogCBLl-YI-VBTYPYnHZznrJlgJ2Yhdm7FcFG4M"
-        },
-        {
-          "url": "https://www.baltimoreravens.com/news/teammates-ravens-executives-pay-tribute-to-haloti-ngata",
-          "title": "Teammates and Ravens Executives Pay Tribute to Haloti Ngata",
-          "publisher": "Baltimore Ravens",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQupLHX2t-4fzNHAxMHI5hNnjJjV2FQyJGO6LO5snp694RyoPtSXJ9Pz5jY5ac"
-        }
-      ]
-    },
-    {
-      "query": "florian wirtz",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T20:00:00Z",
-      "related_news_urls": [
-        "https://sport.sky.de/fussball/artikel/kontroverser-wirtz-schlenzer-bleibt-trotz-var-bestehen/13619245/34348",
-        "https://de.nachrichten.yahoo.com/sport/%C3%BCberragende-aktion-florian-wirtz-begeistert-201026261.html",
-        "https://www.aol.de/articles/wirtz-f%C3%BChrt-starkem-merseyside-derby-122100000.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRthYWVZjyWuv31eTsOUdS4sckthWTrhhhBA0zbeoj_v8pk7HTNxWVvxlMa3PU",
-      "image_credit": "Sky.de",
-      "news": [
-        {
-          "url": "https://sport.sky.de/fussball/artikel/kontroverser-wirtz-schlenzer-bleibt-trotz-var-bestehen/13619245/34348",
-          "title": "Kontroverser Wirtz-Schlenzer bleibt trotz VAR bestehen",
-          "publisher": "Sky.de",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRthYWVZjyWuv31eTsOUdS4sckthWTrhhhBA0zbeoj_v8pk7HTNxWVvxlMa3PU"
-        },
-        {
-          "url": "https://de.nachrichten.yahoo.com/sport/%C3%BCberragende-aktion-florian-wirtz-begeistert-201026261.html",
-          "title": "Überragende Aktion! Florian Wirtz begeistert schon wieder für den FC Liverpool",
-          "publisher": "Yahoo Nachrichten",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWlO4QIJbpq8Uh2Kj9I8subDkD6PxgbUa9bw16nFfPEfXOzHHyBBjVZx9jSNo"
-        },
-        {
-          "url": "https://www.aol.de/articles/wirtz-f%C3%BChrt-starkem-merseyside-derby-122100000.html",
-          "title": "📈 Wirtz führt nach starkem Merseyside-Derby die PL-Rangliste an",
-          "publisher": "AOL.de",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Od3Un9dkF3lNtUBTEHzEITfHh1qC5xk-10KpmX5wekUxVlP9AHc8z2_MbxI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAzZarJzaKq9f7mMX03oP4uYulBKTPsyB0i1FPM-qFy4N4Xri3HuJlefNHFXE"
         }
       ]
     }
