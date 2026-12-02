@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T10:01:13.037138Z",
+  "checked_at": "2026-12-02T10:35:57.039003Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "mega millions",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-02T10:20:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/money/lottery/2026/12/01/mega-millions-jackpot-december-1/93036316007/",
+        "https://www.newsday.com/long-island/nassau/mega-millions-2nd-prize-winner-t5gbxarx",
+        "https://www.sctimes.com/story/news/local/2026/12/01/minnesota-lottery-results-tuesday-december-1-2026/93045001007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzm5-cm7G5eRvvm_Ch4kKFesgEKVfKHHf9tD_-thM1P63Or4HmPl7fUYxlH5U",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/money/lottery/2026/12/01/mega-millions-jackpot-december-1/93036316007/",
+          "title": "Mega Millions numbers are in for $700 million jackpot",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzm5-cm7G5eRvvm_Ch4kKFesgEKVfKHHf9tD_-thM1P63Or4HmPl7fUYxlH5U"
+        },
+        {
+          "url": "https://www.newsday.com/long-island/nassau/mega-millions-2nd-prize-winner-t5gbxarx",
+          "title": "$3M Mega Millions winning ticket sold in Floral Park, state lottery says",
+          "publisher": "Newsday",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD49EzrhZhtFsi9BsWWrj7z7bV4EFv82t3FK5XlNC5P0XXjbCW00eNQvp-_Q0"
+        },
+        {
+          "url": "https://www.sctimes.com/story/news/local/2026/12/01/minnesota-lottery-results-tuesday-december-1-2026/93045001007/",
+          "title": "MN Lottery Results: Mega Millions, Pick 3 winning numbers for Dec. 1, 2026",
+          "publisher": "St. Cloud Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUKj_vT8iZ2jASVs6EFu53EruexGaDeUCWWNjNkQwRzTFVQbdA7QJ2C9g3gqA"
+        }
+      ]
+    },
+    {
+      "query": "fundraiser",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T10:20:00Z",
+      "related_news_urls": [
+        "https://www.orlandosentinel.com/2026/12/02/united-arts-fundraising-campaign-12-million/",
+        "https://www.bedfordgazette.com/news/local/annual-snowflake-social-fundraiser-on-deck/article_ca2407e8-4a7e-449d-8a72-f320085d103b.html",
+        "https://www.wric.com/news/local-news/hanover-county/ashland-drunk-raccoon-1-year-anniversary/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE2oba9ZUtEEyKwkLMF3oL_U9Bw59l0cilNPekYg3rM_KNDSc3hwtHyivCZ68",
+      "image_credit": "Orlando Sentinel",
+      "news": [
+        {
+          "url": "https://www.orlandosentinel.com/2026/12/02/united-arts-fundraising-campaign-12-million/",
+          "title": "United Arts sets $12 million fundraising goal, adds incentives",
+          "publisher": "Orlando Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQE2oba9ZUtEEyKwkLMF3oL_U9Bw59l0cilNPekYg3rM_KNDSc3hwtHyivCZ68"
+        },
+        {
+          "url": "https://www.bedfordgazette.com/news/local/annual-snowflake-social-fundraiser-on-deck/article_ca2407e8-4a7e-449d-8a72-f320085d103b.html",
+          "title": "Annual Snowflake Social fundraiser on deck",
+          "publisher": "Bedford Gazette",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRefPcn88LqkXccK2sfylVoZzpEiwQ1yuG3DUM8LHWGbPQWOiV7hjuJZEkmF6c"
+        },
+        {
+          "url": "https://www.wric.com/news/local-news/hanover-county/ashland-drunk-raccoon-1-year-anniversary/",
+          "title": "Ashland’s drunk raccoon: The gift that keeps on giving, one year later",
+          "publisher": "WRIC ABC 8News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbZWGT0HJRxtAkUsNC6wX43P5bYsdVbhvB7f6E-9v9CeR4a-7rdzDNkNQPwc8"
+        }
+      ]
+    },
+    {
+      "query": "megyn kelly",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T09:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/talking-megyn-kelly-gets-slammed-085038086.html",
+        "https://www.mediaite.com/media/news/megyn-kelly-touts-her-own-legendary-booty-while-attacking-jennifer-lopez-for-showing-hers-off/",
+        "https://ew.com/the-view-sunny-hostin-megyn-kelly-butt-jennifer-lopez-12292322"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6dxjzGcCrluoFN-zzsF5yToivHajiPKOQxz6QTLnnQ0I95G9pESPlLsAuJYM",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/talking-megyn-kelly-gets-slammed-085038086.html",
+          "title": "‘Are You a Talking A—?’: Megyn Kelly Gets Slammed on The View After Jennifer Lopez ‘Booty’ Comment",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6dxjzGcCrluoFN-zzsF5yToivHajiPKOQxz6QTLnnQ0I95G9pESPlLsAuJYM"
+        },
+        {
+          "url": "https://www.mediaite.com/media/news/megyn-kelly-touts-her-own-legendary-booty-while-attacking-jennifer-lopez-for-showing-hers-off/",
+          "title": "Megyn Kelly Brags About Her 'Legendary Booty' in JLo Attack",
+          "publisher": "Mediaite",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFB-qNyLy7T9h1JnMQ1wlHtAyLf7JtKwuEIiUUR-2GeDaFJAXcCwl0TDu8ogw"
+        },
+        {
+          "url": "https://ew.com/the-view-sunny-hostin-megyn-kelly-butt-jennifer-lopez-12292322",
+          "title": "‘The View’ star Sunny Hostin criticizes Megyn Kelly’s body amid J.Lo remark: ‘Not a good butt’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWr6dRKXa35fZnBYFLZxnkTQLDKaHjcpi05ac9Vhv-dUAobqlB-WiprC7VYHo"
+        }
+      ]
+    },
+    {
+      "query": "flu symptoms 2026",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T09:50:00Z",
+      "related_news_urls": [
+        "https://theconversation.com/flu-cases-are-rising-sharply-in-the-uk-what-this-means-for-the-winter-ahead-297763",
+        "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england",
+        "https://www.the-independent.com/news/health/uk-flu-2026-symptoms-vaccine-nhs-b3094611.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE43c1TvVlMrVSPpPxjuNjha0wuMy6spWDZZxnDuNCA5ze0YP0MCiGmFrKW94",
+      "image_credit": "The Conversation",
+      "news": [
+        {
+          "url": "https://theconversation.com/flu-cases-are-rising-sharply-in-the-uk-what-this-means-for-the-winter-ahead-297763",
+          "title": "Flu cases are rising sharply in the UK – what this means for the winter ahead",
+          "publisher": "The Conversation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE43c1TvVlMrVSPpPxjuNjha0wuMy6spWDZZxnDuNCA5ze0YP0MCiGmFrKW94"
+        },
+        {
+          "url": "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england",
+          "title": "Parents urged to vaccinate children for flu as hospital cases surge in England",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnE0uy2gTNDfGTChJUAxbCYAngvZkgvm9CNxDYO9P6wwOwNeKgAin3Bg-RNU4"
+        },
+        {
+          "url": "https://www.the-independent.com/news/health/uk-flu-2026-symptoms-vaccine-nhs-b3094611.html",
+          "title": "The flu symptoms to watch out for as cases spike across the UK",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_mmP8Mm8f3YeZ2KH1nsb42T5Kxg_BZiXHEeFTMZ2hgVzxNq_j_o_n5EhQe04"
+        }
+      ]
+    },
     {
       "query": "ana de armas",
       "approx_searches": "100+",
@@ -13,7 +153,7 @@
       "related_news_urls": [
         "https://www.yahoo.com/entertainment/movies/articles/ana-armas-nsfw-erotic-thriller-051459088.html",
         "https://www.giantfreakinrobot.com/ent/keanu-reeves-knock-knock-eli-roth.html",
-        "https://www.suaralandak.co.id/en/knock-knock-free-streaming-tubi"
+        "https://peradaban.id/en/knock-knock-free-tubi-streaming"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSEvOw8t3nU6-ymc_eH7oSYyD2s5-5kRzLlAw8y1nhYhndOS-Ih155Rp17xjY",
       "image_credit": "Yahoo",
@@ -33,11 +173,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaju7qeQ4Bt2zf4PMv8xBHKKONuEb782CJSPEek2xSb6ow1mMA-NQqw3lU5VE"
         },
         {
-          "url": "https://www.suaralandak.co.id/en/knock-knock-free-streaming-tubi",
-          "title": "Knock Knock Moves From HBO Max to Free Streaming on Tubi",
-          "publisher": "www.suaralandak.co.id",
+          "url": "https://peradaban.id/en/knock-knock-free-tubi-streaming",
+          "title": "Knock Knock Begins Free Streaming on Tubi in December 2026",
+          "publisher": "Peradaban.id",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwpZVBkEV_4QB-kW-08EH89X2rbUzH9Pj8idCUm9NAELRoyuOtCeKX4WpK2VI"
         }
       ]
     },
@@ -48,7 +188,7 @@
       "related_news_urls": [
         "https://www.reuters.com/legal/litigation/california-sues-berkshires-pilot-unit-allegedly-manipulating-gas-prices-2026-12-01/",
         "https://www.kcra.com/article/california-gas-price-manipulation-lawsuit/74580360",
-        "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/"
+        "https://abcnews.com/US/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584206"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJUj4yHULsVykFzXamjsqfnJdh-XBUJAuekrdCU-aUsMQmvPDriw4GDE0ebwE",
       "image_credit": "Reuters",
@@ -68,46 +208,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlENOjPCZBrL9t_T9Qylgs9_kpUgmdooZLIpDYCZ8R3bqVxPKZGFgY-J5xPZI"
         },
         {
-          "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation/",
-          "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation",
-          "publisher": "California State Portal | CA.gov",
+          "url": "https://abcnews.com/US/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584206",
+          "title": "Truck stop company Pilot drove up California gas prices, state says",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBgBNmd7jETrhSjdDuJeuIshlIXFSLcifapSgmVaNysiHtuIhdjLq392hIDn8"
-        }
-      ]
-    },
-    {
-      "query": "book",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T09:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
-        "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
-        "https://lithub.com/2026-was-the-year-of-the-classicist/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4KHgrH5xQdzmYiHmAMH-g0LWfukFYehh-5mN9ZF_c7FUmZ6l8vTQvyM_VdYY",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
-          "title": "The 10 Best Books of 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4KHgrH5xQdzmYiHmAMH-g0LWfukFYehh-5mN9ZF_c7FUmZ6l8vTQvyM_VdYY"
-        },
-        {
-          "url": "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
-          "title": "The best history and politics books of 2026",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtUbx8ARPM5lA0cLTtovJJNpNwwPPASRep-G5gTrJj3pfPSkToIooMFXG1HZM"
-        },
-        {
-          "url": "https://lithub.com/2026-was-the-year-of-the-classicist/",
-          "title": "2026 was the Year of the Classicist",
-          "publisher": "Literary Hub",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Jf-L4zFTh2djQ-v5f8HX6uN15EVD2J_nnA1qkK691goEp0_MQYLId6eSdYw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQShEhBDdeQ9t0ozDCAYQAEItvxALCKt15I7p8tWE3GTOcwYr7rD4AzmDtPyHg"
         }
       ]
     },
@@ -135,7 +240,7 @@
           "title": "Expert Picks: Which bets jump out to experts at Hero World Challenge?",
           "publisher": "PGA Tour",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTYajpzZEjV8EY0CnzUtTQbNhcJOUWHJb9jAQLXrRn5b-ia-SCqZpIbn4sSMg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUuid8Sf-miyM_R5r6qANxJtRb_LTSWTZiP3zwR0aDZNBSGiKl8kbv-EE3dZM"
         },
         {
           "url": "https://www.bbc.com/sport/golf/articles/ckz74nwdwjx9o",
@@ -147,37 +252,72 @@
       ]
     },
     {
-      "query": "duck",
-      "approx_searches": "1000+",
+      "query": "book",
+      "approx_searches": "100+",
       "published_at": "2026-12-02T09:30:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/01/politics/jensen-huang-testimony-capitol-hill-nvidia",
-        "https://www.politico.com/news/2026/12/01/nvidia-huang-congress-01187369",
-        "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+        "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
+        "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
+        "https://www.latimes.com/entertainment-arts/books/list/best-nonfiction-books-2026"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDQXmWjXyv8Xw8y3WMiXs69slV7XQeu5Gu1eBYyz5o7P_pFPDNYewNPdK3grI",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4KHgrH5xQdzmYiHmAMH-g0LWfukFYehh-5mN9ZF_c7FUmZ6l8vTQvyM_VdYY",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/01/politics/jensen-huang-testimony-capitol-hill-nvidia",
-          "title": "‘Willful blindness’: Lawmakers slam Jensen Huang for unsatisfying answers on Nvidia scandal, chip smuggling",
-          "publisher": "CNN",
+          "url": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
+          "title": "The 10 Best Books of 2026",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDQXmWjXyv8Xw8y3WMiXs69slV7XQeu5Gu1eBYyz5o7P_pFPDNYewNPdK3grI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4KHgrH5xQdzmYiHmAMH-g0LWfukFYehh-5mN9ZF_c7FUmZ6l8vTQvyM_VdYY"
         },
         {
-          "url": "https://www.politico.com/news/2026/12/01/nvidia-huang-congress-01187369",
-          "title": "Huang’s congressional ordeal only just begun",
-          "publisher": "Politico",
+          "url": "https://www.theguardian.com/books/2026/dec/01/the-best-history-and-politics-books-of-2026",
+          "title": "The best history and politics books of 2026",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVUcwOA7ZfEOoghlhY_xEmtMyig1TueSbT1r0MsE-BDLl45ndy5Gj9i2s02QQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtUbx8ARPM5lA0cLTtovJJNpNwwPPASRep-G5gTrJj3pfPSkToIooMFXG1HZM"
         },
         {
-          "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
-          "title": "EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
-          "publisher": "Reuters",
+          "url": "https://www.latimes.com/entertainment-arts/books/list/best-nonfiction-books-2026",
+          "title": "The 21 best nonfiction books of 2026",
+          "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpf3GVFp3cy-f1xW82XZIMbgrxonGL-S_x7fV-Oj2HMO415SerZ8lmrdruK7o"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeXYD8bkiEhKCGnJEWqSFMX6gIWdJ5373vUGRudGfdVD7J9bokQ1j3xnjEnEo"
+        }
+      ]
+    },
+    {
+      "query": "covid symptoms",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T09:20:00Z",
+      "related_news_urls": [
+        "https://www.hrreporter.com/chrr-plus/employment-law/just-the-sniffles-court-rules-covid-symptoms-were-disability/395236",
+        "https://timesofindia.indiatimes.com/world/rest-of-world/a-canadian-cashier-lost-her-job-in-2020-after-a-doctor-told-her-to-isolate-for-10-days-she-later-won-c40000-in-compensation-and-a-british-columbia-judge-has-now-rejected-her-former-employers-challenge/articleshow/136333554.cms",
+        "https://hrlawcanada.com/2026/11/vancouver-island-farm-market-loses-bid-to-overturn-covid-19-disability-ruling/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFpLMu1GDtljHlHnvr3Sp5VI4DYN07LzOpHQHwKEuuLSvJeYjZ3ZIR5vKI2Es",
+      "image_credit": "Canadian HR Reporter",
+      "news": [
+        {
+          "url": "https://www.hrreporter.com/chrr-plus/employment-law/just-the-sniffles-court-rules-covid-symptoms-were-disability/395236",
+          "title": "'Just the sniffles'? Court rules COVID symptoms were disability",
+          "publisher": "Canadian HR Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFpLMu1GDtljHlHnvr3Sp5VI4DYN07LzOpHQHwKEuuLSvJeYjZ3ZIR5vKI2Es"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/a-canadian-cashier-lost-her-job-in-2020-after-a-doctor-told-her-to-isolate-for-10-days-she-later-won-c40000-in-compensation-and-a-british-columbia-judge-has-now-rejected-her-former-employers-challenge/articleshow/136333554.cms",
+          "title": "A Canadian cashier lost her job in 2020 after a doctor told her to isolate for 10 days; she later won C$4",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIJjBBnT8F6ei_AuVNRD3ZvUC4FrWzpDgErAaLh444e2WGZ8AvBW9i86fMmM"
+        },
+        {
+          "url": "https://hrlawcanada.com/2026/11/vancouver-island-farm-market-loses-bid-to-overturn-covid-19-disability-ruling/",
+          "title": "Vancouver Island farm market loses bid to overturn COVID-19 disability ruling",
+          "publisher": "HR Law Canada",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSg8u58AEt9NcAFCDRj-F0tkQAutejGt8vGvNNVM9cF2P-X6WSCAgjcB08jiE"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "Miami Herald",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtLoNxJckbU9f-qC5IrtsQeI8I98qD-5EvZv4z2e4bIH7EOk0I7RX2PMwCdZQ"
-        }
-      ]
-    },
-    {
-      "query": "australia vs england",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T08:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.co.uk/sport/cricket/live/cy8dmnem23yt",
-        "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
-        "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUL0-61ylRDVrcE1TBNsNv1_qg5TUFibq47cjf0Sg_SW14c_I1QuMos1_TeCY",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.co.uk/sport/cricket/live/cy8dmnem23yt",
-          "title": "Australia vs England LIVE: Fifth T20, Manuka Oval, Canberra - cricket score, commentary & updates",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUL0-61ylRDVrcE1TBNsNv1_qg5TUFibq47cjf0Sg_SW14c_I1QuMos1_TeCY"
-        },
-        {
-          "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
-          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPqLishvYgiI_7W4pkgo4yBfkbn3S-j7GSAERQzSq8WVieZ6rfWTfWFGbbeyw"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series",
-          "title": "Marsh wins toss, Australia bats 1st in Game 5 after England clinches T20 cricket series",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
-        }
-      ]
-    },
-    {
-      "query": "erin andrews tom brady",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T08:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/holding-child-erin-andrews-claps-220658439.html",
-        "https://people.com/erin-andrews-shuts-down-questions-about-tom-brady-touching-her-leg-during-thanksgiving-broadcast-12292991",
-        "https://ew.com/erin-andrews-addresses-viral-tom-brady-leg-touch-after-thanksgiving-nfl-game-12292828"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_dY1O30GSPKbd_avkz1gALusAu8MsS5QrM5DzgMPYP-7h8vwlPktUrlWV2c",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/holding-child-erin-andrews-claps-220658439.html",
-          "title": "“Holding My Child”: Erin Andrews Claps Back at Backlash Against Tom Brady Touching Her on Live TV",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_dY1O30GSPKbd_avkz1gALusAu8MsS5QrM5DzgMPYP-7h8vwlPktUrlWV2c"
-        },
-        {
-          "url": "https://people.com/erin-andrews-shuts-down-questions-about-tom-brady-touching-her-leg-during-thanksgiving-broadcast-12292991",
-          "title": "Erin Andrews Shuts Down Questions About Tom Brady Touching Her Leg During Thanksgiving Broadcast",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQnHgMknSLVJTyL0DvDon13O5O6pnL_DNwj4jDfC5Yegz3FQGsFT9xW6SQe1k"
-        },
-        {
-          "url": "https://ew.com/erin-andrews-addresses-viral-tom-brady-leg-touch-after-thanksgiving-nfl-game-12292828",
-          "title": "Erin Andrews addresses viral Tom Brady leg touch after Thanksgiving NFL game: ‘My brother’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVC0t8dMvE53RP0RV60f0hzEfMkLi6csvnUh6RdmsS5kpHw4Na2xSuuKMfce8"
-        }
-      ]
-    },
-    {
-      "query": "snowfall",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T08:20:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/",
-        "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404/",
-        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/popular-hulu-spin-off-show-224023298.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmC2ho4IpU-LH8Bwx0z0NT3R6mGwBmDtzNdIKBuVuFSw6cQK81JGfMehRqc8w",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/",
-          "title": "‘The Drop: A Snowfall Saga’ Renewed For Season 2 At FX",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmC2ho4IpU-LH8Bwx0z0NT3R6mGwBmDtzNdIKBuVuFSw6cQK81JGfMehRqc8w"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404/",
-          "title": "‘Snowfall’ Spinoff ‘The Drop’ Renewed for Season 2 at FX, Hulu",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT53ilAtoDTNyNUCt68kJ18nW1vFYtDNUFpserx_jhy_5ZCMWLkYF5ogkXcrnw"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/popular-hulu-spin-off-show-224023298.html",
-          "title": "Popular Hulu Spin-off Show Scores Renewal, FX Boss Promises ‘Even Harder’ Season 2",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD2S8wccfR-Qvu1ESFmFCN7X2ZveYBXWEoIeO4FsZ6KbjPSnd6GZAnbakKHx0"
-        }
-      ]
-    },
-    {
-      "query": "kevin porter jr",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T08:10:00Z",
-      "related_news_urls": [
-        "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html",
-        "https://www.khou.com/video/sports/locked-on/lo-orlando/magic-show/overlooked-orlando-magics-case-to-keep-wendell-carter-jr-kevin-porter-jrs-debut/535-bc54d501-b0ed-4ca3-94cd-7c0ce04027ad",
-        "https://sports.yahoo.com/nba/articles/indeterminate-timeline-magics-isaac-reflects-002457643.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCBqmPgsvvIwCnKyGw7v0sZJq1CvQ9uaC7qE2fVAHuOERuhvh2KAn-_i4vfTo",
-      "image_credit": "Hoops Rumors",
-      "news": [
-        {
-          "url": "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html",
-          "title": "Magic Notes: Isaac, Porter Jr., Rebounding",
-          "publisher": "Hoops Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCBqmPgsvvIwCnKyGw7v0sZJq1CvQ9uaC7qE2fVAHuOERuhvh2KAn-_i4vfTo"
-        },
-        {
-          "url": "https://www.khou.com/video/sports/locked-on/lo-orlando/magic-show/overlooked-orlando-magics-case-to-keep-wendell-carter-jr-kevin-porter-jrs-debut/535-bc54d501-b0ed-4ca3-94cd-7c0ce04027ad",
-          "title": "OVERLOOKED: Orlando Magic’s Case to KEEP Wendell Carter Jr. | Kevin Porter Jr.s' debut",
-          "publisher": "KHOU",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThoxHjfPStXSif8wa9lf4r2ywac_WWg5mH2o01Vfh-ggcO3AdfRZRr-75UUAI"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/indeterminate-timeline-magics-isaac-reflects-002457643.html",
-          "title": "Indeterminate Timeline for Magic's Isaac Reflects Poorly on Jeff Weltman",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW53qlO-SfgTP5e0n6uIhpOnzu0PoMyCEzhLOmtD7SSxB26ax9tgA7d4fi-ls"
         }
       ]
     }
