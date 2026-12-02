@@ -3,41 +3,216 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T17:01:45.748046Z",
+  "checked_at": "2026-12-02T17:33:11.238763Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "real sociedad - real madrid",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-02T17:00:00Z",
+      "related_news_urls": [
+        "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
+        "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-presidente-con-el-equipo-en-san-sebastian-02-12-2026",
+        "https://elpais.com/deportes/futbol/2026-12-02/real-sociedad-real-madrid-en-directo-el-partido-de-laliga-en-vivo.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzaudm14ucTIPKBqA6yOTKUpTVlBkP4k8aJIurUU2ViVz6o9PUXm_n5kO67xM",
+      "image_credit": "Diario AS",
+      "news": [
+        {
+          "url": "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
+          "title": "Real Sociedad - Real Madrid, en directo: última hora de LaLiga EA Sports",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzaudm14ucTIPKBqA6yOTKUpTVlBkP4k8aJIurUU2ViVz6o9PUXm_n5kO67xM"
+        },
+        {
+          "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-presidente-con-el-equipo-en-san-sebastian-02-12-2026",
+          "title": "El presidente, con el equipo en San Sebastián",
+          "publisher": "Real Madrid CF | Web Oficial",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbWUcayJcAacrPcSfZE8LR9VGVTqJMRN-ZcBpEEcGESgaMRDb8fSeZVhpKppY"
+        },
+        {
+          "url": "https://elpais.com/deportes/futbol/2026-12-02/real-sociedad-real-madrid-en-directo-el-partido-de-laliga-en-vivo.html",
+          "title": "Real Sociedad - Real Madrid, en directo, el partido de LaLiga en vivo",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8x8hz7MjtLMBFp1A1dc8Rb4THpSZ2F_enka9idFqCQyi43_DEbOHhud05Vb8"
+        }
+      ]
+    },
+    {
+      "query": "jackson state vs memphis",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T17:00:00Z",
+      "related_news_urls": [
+        "https://www.foxsports.com/articles/cbk/reid-and-memphis-host-jackson-state",
+        "https://www.cbssports.com/betting/news/memphis-jackson-state-prediction-odds-time-2026-college-basketball-picks-wednesday-december-2/",
+        "https://dailymemphian.com/article/69054/memphis-vs-jackson-state-what-to-know-for-tigers"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs",
+      "image_credit": "FOX Sports",
+      "news": [
+        {
+          "url": "https://www.foxsports.com/articles/cbk/reid-and-memphis-host-jackson-state",
+          "title": "Reid and Memphis host Jackson State",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/memphis-jackson-state-prediction-odds-time-2026-college-basketball-picks-wednesday-december-2/",
+          "title": "Memphis vs. Jackson State prediction, odds, time: 2026 CBB picks for Wednesday, Dec. 2 by proven model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVsqw6WHBrIoVul82hcYKJ9YW98zJMb6t7bshzuMfvMC8tI70wh_TS9t9-vY0"
+        },
+        {
+          "url": "https://dailymemphian.com/article/69054/memphis-vs-jackson-state-what-to-know-for-tigers",
+          "title": "Memphis vs. Jackson State: What to know for Tigers’ upcoming home game",
+          "publisher": "Daily Memphian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDtxQLyWi5lYZTQlfgbXYMc81-wKDH0NnEhEG5k_9UGjiypikUnIXy4D0K1mM"
+        }
+      ]
+    },
+    {
+      "query": "1. fck vs freiburg",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T17:00:00Z",
+      "related_news_urls": [
+        "https://www.tipico.de/wett-tipps/sportwetten-news/1-fc-kaiserslautern-vs-sc-freiburg-die-offiziellen-aufstellungen-sind-da",
+        "https://www.der-betze-brennt.de/artikel/4038-vorbericht-kategorie-bonusspiel.php",
+        "https://www.t-online.de/sport/live-ticker/fussball/dfb-pokal/sdc_fm-62886/dfb-pokal-heute-k-lautern-freiburg-im-liveticker.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD6lvDr4uAso_IYODBJlDIh_sVZ7LNYDvKc5U_rDUbJQm6nP36D7zbpq0GZ7s",
+      "image_credit": "Tipico",
+      "news": [
+        {
+          "url": "https://www.tipico.de/wett-tipps/sportwetten-news/1-fc-kaiserslautern-vs-sc-freiburg-die-offiziellen-aufstellungen-sind-da",
+          "title": "1. FC Kaiserslautern vs. SC Freiburg: Die offiziellen Aufstellungen sind da!",
+          "publisher": "Tipico",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD6lvDr4uAso_IYODBJlDIh_sVZ7LNYDvKc5U_rDUbJQm6nP36D7zbpq0GZ7s"
+        },
+        {
+          "url": "https://www.der-betze-brennt.de/artikel/4038-vorbericht-kategorie-bonusspiel.php",
+          "title": "Kategorie: Bonusspiel",
+          "publisher": "Der Betze brennt",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQCmlZigzF-aSlo2syT_N1S5Xi72_U87vxaXZNipGG5D7vPiJe2m5jny6bcts"
+        },
+        {
+          "url": "https://www.t-online.de/sport/live-ticker/fussball/dfb-pokal/sdc_fm-62886/dfb-pokal-heute-k-lautern-freiburg-im-liveticker.html",
+          "title": "DFB-Pokal heute: K´lautern - Freiburg im Liveticker",
+          "publisher": "T-Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMA6uOz_E0kexJqJW_SgAlKu2kKTtMHZeqv78dqQFcdu3a_dd5I9cFYrGprIw"
+        }
+      ]
+    },
+    {
+      "query": "the body season 2",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T16:50:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
+        "https://www.thetimes.com/us/news-today/article/the-body-petition-netflix-christianity-anti-christian-citizengo-npp00kdsf",
+        "https://www.tvinsider.com/swooon/1315463/the-body-anya-elise-relationship-explained-creators-interview/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTltEG0sugQwlixVLQo3_5UL7bQ62BsiITUmwDEivTq7h4qheeijUdMtjLKwNM",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
+          "title": "‘The Body’ Renewed For Season 2 At Netflix",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTltEG0sugQwlixVLQo3_5UL7bQ62BsiITUmwDEivTq7h4qheeijUdMtjLKwNM"
+        },
+        {
+          "url": "https://www.thetimes.com/us/news-today/article/the-body-petition-netflix-christianity-anti-christian-citizengo-npp00kdsf",
+          "title": "Petition to cancel ‘blasphemous’ Netflix show signed by 200,000",
+          "publisher": "The Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSClHvkO5BGlC9Mgq-XFwo9hV9qPO5cBm07ZuLNmzX1bXcJU0qUd0kNjBBwSXE"
+        },
+        {
+          "url": "https://www.tvinsider.com/swooon/1315463/the-body-anya-elise-relationship-explained-creators-interview/",
+          "title": "‘The Body': Inside the Genesis of Anya and Elise’s Love Story (Exclusive)",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSRUdTEMLXe2423fCgg6AwcoNVMgkx_IKUe1CuTKAig8zRp-95UzNyPOum1r0"
+        }
+      ]
+    },
+    {
+      "query": "kenneth jouppi alaska airplane forfeiture",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T16:40:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/",
+        "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture",
+        "https://www.washingtonpost.com/opinions/2026/12/01/excessive-fines-threaten-more-than-an-alaska-bush-pilot-livelihood/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr-Gypt_r4y037xajIm5TpHI_-BPjzvgOtlvCv5niJd1oZ6aKKjt7n5qdmu_A",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/supreme-court-alaska-pilot-plane-seized-beer-most-dangerous-six-pack-in-history/",
+          "title": "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\"",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr-Gypt_r4y037xajIm5TpHI_-BPjzvgOtlvCv5niJd1oZ6aKKjt7n5qdmu_A"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture",
+          "title": "Supreme Court may allow Alaskan bush pilot whose plane was confiscated over a six-pack to continue his fight",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyF1NngroBSM4GdMWXTatoRNzvW8KjGhbqjxMrRafgtg6qBAsoiKHfFqH3_kM"
+        },
+        {
+          "url": "https://www.washingtonpost.com/opinions/2026/12/01/excessive-fines-threaten-more-than-an-alaska-bush-pilot-livelihood/",
+          "title": "Opinion | The Supreme Court weighs ‘the most dangerous six-pack in history’",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNRcIAf3p0hMxPmB4_ckqFl7E2LbIPRYGpM__X1-wtvcG8y5PcJHoZ7a2-M54"
+        }
+      ]
+    },
     {
       "query": "marshals",
       "approx_searches": "2000+",
       "published_at": "2026-12-02T16:30:00Z",
       "related_news_urls": [
-        "https://www.cbr.com/marshals-season-2-kayce-andrea-new-love-interests/",
-        "https://www.tvline.com/2330341/marshals-season-2-episode-8-recap-yellowstone-train-station-explained/",
-        "https://www.yahoo.com/entertainment/tv/articles/marshals-season-2-adds-country-035305359.html"
+        "https://collider.com/cbs-mashals-yellowstone-reunion-cal-cancer-story/",
+        "https://screenrant.com/marshals-season-2-episode-8-jimmy-return-cal-sideline/",
+        "https://www.yahoo.com/entertainment/tv/articles/marshals-gives-kayce-dutton-love-202353923.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsrLPC6XWRwt-hAjROhiWqNvwg0ICbep6277coDH1hb1NSyyHLde9Psu9KihQ",
-      "image_credit": "Comic Book Resources",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKC0o7frYb77mczoWJ97KeYzSkplbU_TTEel75UtF5dooUxnEFoFBZQ39mnpg",
+      "image_credit": "Collider",
       "news": [
         {
-          "url": "https://www.cbr.com/marshals-season-2-kayce-andrea-new-love-interests/",
-          "title": "CBS Cancels Kayce Dutton's Marshals Story After Just 1 Year",
-          "publisher": "Comic Book Resources",
+          "url": "https://collider.com/cbs-mashals-yellowstone-reunion-cal-cancer-story/",
+          "title": "CBS' Big 'Yellowstone' Reunion Could Ruin What Makes 'Marshals' Work",
+          "publisher": "Collider",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsrLPC6XWRwt-hAjROhiWqNvwg0ICbep6277coDH1hb1NSyyHLde9Psu9KihQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKC0o7frYb77mczoWJ97KeYzSkplbU_TTEel75UtF5dooUxnEFoFBZQ39mnpg"
         },
         {
-          "url": "https://www.tvline.com/2330341/marshals-season-2-episode-8-recap-yellowstone-train-station-explained/",
-          "title": "Marshals Returns To Yellowstone's 'Train Station' In Season 2 — Plus, A New Office Romance Begins",
-          "publisher": "TVLine",
+          "url": "https://screenrant.com/marshals-season-2-episode-8-jimmy-return-cal-sideline/",
+          "title": "CBS Is Setting Up Its Yellowstone Reunion By Sidelining A Major Marshals Character",
+          "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoOa1IgO1CnKh96XRXeO7-mH079_Gifm6fLxg9mHAB4C3rPrwikxHGRFvT9RA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_VYiTfzyNHICtlr13USw1hqXGvDrQjYRFulNcL09DurvLHQMKLwWFezy_lLk"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/marshals-season-2-adds-country-035305359.html",
-          "title": "'Marshals' Season 2 Adds a Country Star With a Taylor Sheridan Connection",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/marshals-gives-kayce-dutton-love-202353923.html",
+          "title": "Marshals Gives Kayce Dutton A New Love Interest Courtesy Of Taylor Sheridan's Travis Wheatley",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQF42S87oFDxtnyPOhUCCfx-BW39fl_pMcbX3qSnxowr6Q_ete8Qy_fHkkVspc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIkpuu77-Zm4CeCmIQACOLIyA8IHn5OYHC1rtvAI81TA20pNzJ6rLc39h6dh8"
         }
       ]
     },
@@ -81,33 +256,33 @@
       "approx_searches": "500+",
       "published_at": "2026-12-02T16:20:00Z",
       "related_news_urls": [
-        "https://www.rte.ie/news/business/2026/1202/1601370-borrowing-fiscal-ireland/",
-        "https://www.thejournal.ie/ifac-j-7243673-Dec2026/",
-        "https://www.londondaily.news/irish-watchdog-warns-spending-rests-on-increasingly-concentrated-corporation-tax/"
+        "https://www.reutersconnect.com/item/kickoff-event-germany-2035-fiscal-policy-perspectives-for-a-strong-country/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBMWERCME0",
+        "https://valorinternational.globo.com/economy/news/2026/12/02/bradesco-economist-says-right-signals-can-ease-fiscal-concerns.ghtml",
+        "https://valorinternational.globo.com/markets/news/2026/11/25/fixing-brazils-macro-outlook-requires-political-will-bradesco-ceo-says.ghtml"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWCgi98eZJOBWtEKqW9v3xsYfIOBERlG48BsXhizw_vpfn_pL47uvV6ojkTJw",
-      "image_credit": "RTE.ie",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiISpCgU4b3xZmTPTTV09wSCzzQw8AgD3qlc4JIaaI5tPXXGSobHyv9rCXJ_8",
+      "image_credit": "Reuters Connect",
       "news": [
         {
-          "url": "https://www.rte.ie/news/business/2026/1202/1601370-borrowing-fiscal-ireland/",
-          "title": "Warning Govt's budgeting approach like 'game of Jenga'",
-          "publisher": "RTE.ie",
+          "url": "https://www.reutersconnect.com/item/kickoff-event-germany-2035-fiscal-policy-perspectives-for-a-strong-country/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBMWERCME0",
+          "title": "Licensable picture: Kickoff Event: ''Germany 2035-Fiscal Policy Perspectives For A Strong Country''",
+          "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWCgi98eZJOBWtEKqW9v3xsYfIOBERlG48BsXhizw_vpfn_pL47uvV6ojkTJw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiISpCgU4b3xZmTPTTV09wSCzzQw8AgD3qlc4JIaaI5tPXXGSobHyv9rCXJ_8"
         },
         {
-          "url": "https://www.thejournal.ie/ifac-j-7243673-Dec2026/",
-          "title": "It wouldn’t take much to wobble the country’s finances right now, warns spending watchdog",
-          "publisher": "The Journal",
+          "url": "https://valorinternational.globo.com/economy/news/2026/12/02/bradesco-economist-says-right-signals-can-ease-fiscal-concerns.ghtml",
+          "title": "Bradesco economist says right signals can ease fiscal concerns",
+          "publisher": "Valor International",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5X91CsNdDnzTEWaYb4iLla9HBu-PxNInCGgIBxYICXq_NohCYJJDa0JzJh6g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnL_VDPNK5hQpRRBtQ7KJTyBMFr_sXPELqML63Y67jbipqBfCWUbQdPwRo5wo"
         },
         {
-          "url": "https://www.londondaily.news/irish-watchdog-warns-spending-rests-on-increasingly-concentrated-corporation-tax/",
-          "title": "Ireland’s fiscal watchdog warns of growing reliance on corporation tax from multinationals",
-          "publisher": "London Daily News",
+          "url": "https://valorinternational.globo.com/markets/news/2026/11/25/fixing-brazils-macro-outlook-requires-political-will-bradesco-ceo-says.ghtml",
+          "title": "Fixing Brazil’s macro outlook requires political will, Bradesco CEO says",
+          "publisher": "Valor International",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvL-vX7zQhGg9iOCh5CmDrLr_a_Wg1NEF-4UV15S8AcIrfw5ZFp6640dvcU28"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHr7gj2je_7aXS0WEBqzfjm0q8oI7J47OiWutTDaxV6c1RdOzKJdoFpiyJWxA"
         }
       ]
     },
@@ -148,12 +323,12 @@
     },
     {
       "query": "barca vs atletico",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-02T16:10:00Z",
       "related_news_urls": [
         "https://espndeportes.espn.com/futbol/espana/nota/_/id/17586019/barcelona-vs-atletico-de-madrid-alineaciones-laliga",
         "https://elpais.com/deportes/futbol/2026-12-02/olor-a-polvora-en-el-camp-nou-el-liderato-de-la-liga-esta-en-juego.html",
-        "https://www.si.com/es-us/lesionados-y-sancionados-del-partido-entre-el-barcelona-y-el-atletico-de-madrid-2-12-2026"
+        "https://www.kktv.com/news/2026/12/02/barcelona-vs-atltico-de-madrid-cundo-y-dnde-ver-el-partido-de-la-jornada-adelantada-por-la-liga-2026"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUo64394As8mBdNxGgCgRQy-09yMhoTjrOe4NcO4AOZ6RkzTID7K0NGBccKYc",
       "image_credit": "ESPN Deportes",
@@ -173,186 +348,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFWwE-79A5WImrw2g01AV_hb-tbzeKIbMJgY3AYChdZk4NBb3yZkC-MNMTgNQ"
         },
         {
-          "url": "https://www.si.com/es-us/lesionados-y-sancionados-del-partido-entre-el-barcelona-y-el-atletico-de-madrid-2-12-2026",
-          "title": "Lesionados y sancionados del partido entre el Barcelona y el Atlético de Madrid",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.kktv.com/news/2026/12/02/barcelona-vs-atltico-de-madrid-cundo-y-dnde-ver-el-partido-de-la-jornada-adelantada-por-la-liga-2026",
+          "title": "Barcelona vs. Atlético de Madrid: ¿Cuándo y dónde ver el partido de la jornada adelantada por La Liga 2026?",
+          "publisher": "KKTV",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSD-xfTdhFBaCQTr20uJI-un-hp3RODrQjJ-lK6nNpUXV7UPSgEXmVzR6fvKRE"
-        }
-      ]
-    },
-    {
-      "query": "take-two gta 6 github dmca",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T16:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
-        "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
-        "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
-          "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M"
-        },
-        {
-          "url": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
-          "title": "Unofficial 'GTA 6' PC port makes rapid progress",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFj4Cf1RKDcwTHEBzJJARyVJyJ77G0wHM2pNDlsJx3-t7ikaoQcNiDQ1KypOE"
-        },
-        {
-          "url": "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
-          "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdGowqLbTSzh2-nEq_pRPKszx3PEMWmx6Orja0fNzMiwd7I4hTcKgV2P9QLx8"
-        }
-      ]
-    },
-    {
-      "query": "film",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T16:00:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/awards/spirit-awards-2027-nominations-your-mother-furious-1236961154/",
-        "https://deadline.com/2026/12/spirit-awards-nominations-2027-list-1237238317/",
-        "https://www.indiewire.com/awards/results/2027-film-independent-spirit-awards-nominations-1235232309/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ogpVJFVkkc3mehx_IvBkyo-y-IESWaDnilLgVzBtC4xsSmlNY9BHpgPHHfg",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/awards/spirit-awards-2027-nominations-your-mother-furious-1236961154/",
-          "title": "Spirit Awards 2027 Nominations: ‘Your Mother Your Mother Your Mother’ Leads With 7 Noms, ‘Furious’ Tops TV With 5",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ogpVJFVkkc3mehx_IvBkyo-y-IESWaDnilLgVzBtC4xsSmlNY9BHpgPHHfg"
-        },
-        {
-          "url": "https://deadline.com/2026/12/spirit-awards-nominations-2027-list-1237238317/",
-          "title": "Spirit Awards Nominations 2027: All Of The Film Independent Nominees",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAky7xnyhcPEC08wv38TwonLtywvwe47nbvnrBxyohb36i5lANu4ZjyxIDJl8"
-        },
-        {
-          "url": "https://www.indiewire.com/awards/results/2027-film-independent-spirit-awards-nominations-1235232309/",
-          "title": "2027 Film Independent Spirit Awards Nominations: See Full List (Updating)",
-          "publisher": "IndieWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcWqWIewq1siPeo52E7I48fXHqqJDNe24_dkz-h7-fqauCTmHt3IhLMRzU6A"
-        }
-      ]
-    },
-    {
-      "query": "fujifilm x t6 camera",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T15:40:00Z",
-      "related_news_urls": [
-        "https://www.businesswire.com/news/home/20261202048246/en/Where-Tradition-Moves-Forward-Fujifilm-Introduces-FUJIFILM-X-T6-Mirrorless-Digital-Camera",
-        "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
-        "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0sZctT7d6I4qWKor8sO_meecSOOO5fD0wuWVpvgFUI80nMO8bAy5LVjjfw4A",
-      "image_credit": "Business Wire",
-      "news": [
-        {
-          "url": "https://www.businesswire.com/news/home/20261202048246/en/Where-Tradition-Moves-Forward-Fujifilm-Introduces-FUJIFILM-X-T6-Mirrorless-Digital-Camera",
-          "title": "Where Tradition Moves Forward: Fujifilm Introduces FUJIFILM X-T6 Mirrorless Digital Camera",
-          "publisher": "Business Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0sZctT7d6I4qWKor8sO_meecSOOO5fD0wuWVpvgFUI80nMO8bAy5LVjjfw4A"
-        },
-        {
-          "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
-          "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmFlMVctZltjOXYeHq55TANaicRYHLW6sCylwFEhOpOMnlPg6yh-qeK0QDc4k"
-        },
-        {
-          "url": "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/",
-          "title": "Fujifilm X-T6 Review: Autofocus, Fujifilm’s Final Hurdle, Has Been Cleared",
-          "publisher": "PetaPixel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa7F_-7KaoVP7nzVJQIpZsK12JQ77SS-4Xclfn9eDqpZiYnJRRdtR1i4Ou3Cs"
-        }
-      ]
-    },
-    {
-      "query": "hollywood reporter taylor swift",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T15:40:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/",
-        "https://www.rollingstone.com/music/music-news/taylor-swift-on-ai-wedding-dress-criticism-1235667933/",
-        "https://people.com/taylor-swift-calls-out-double-standards-of-fans-demanding-to-see-her-wedding-dress-12294341"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBQsZPvKdJE5JGLzMODvcCP8Se0ZK3DLh44CDkvrrYdVmmmiIemay5pi9oboo",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/",
-          "title": "Taylor Swift Gets Personal With Julia Roberts: “I Can Love the Moment I’m in Without Anxiety”",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBQsZPvKdJE5JGLzMODvcCP8Se0ZK3DLh44CDkvrrYdVmmmiIemay5pi9oboo"
-        },
-        {
-          "url": "https://www.rollingstone.com/music/music-news/taylor-swift-on-ai-wedding-dress-criticism-1235667933/",
-          "title": "Taylor Swift on Playing ‘Whack-a-Mole’ Against AI: ‘We Need Guardrails and Gatekeeping’",
-          "publisher": "Rolling Stone",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjWq1ZYzrYd-xCVmXqvfzG5F0XRojd4mQNjoqe6tAtO1oQ6LUzQT6lBdtOL1o"
-        },
-        {
-          "url": "https://people.com/taylor-swift-calls-out-double-standards-of-fans-demanding-to-see-her-wedding-dress-12294341",
-          "title": "Taylor Swift Calls Out Double Standards of Fans Demanding to See Her Wedding Dress",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9mCkK5MSEch0Ies03xM-o7vxNCfOn07COgjWJBMeDJBM8qpeH8qT5DMHJiOQ"
-        }
-      ]
-    },
-    {
-      "query": "foo fighters tour 2027",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T15:40:00Z",
-      "related_news_urls": [
-        "https://consequence.net/2026/12/foo-fighters-2027-north-american-take-cover-tour-dates/",
-        "https://onmilwaukee.com/articles/foo-fighters-milwaukee-2027-tour-tease",
-        "https://nbcmontana.com/news/local/foo-fighters-announce-missoula-stop-on-aug-12-2027"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNo1Vi1kx1cG9BaY3Tv0nqz1Hi0tj1f576hJ5YZ5NjawLiV5eiOW5Vv70b8wU",
-      "image_credit": "Consequence of Sound",
-      "news": [
-        {
-          "url": "https://consequence.net/2026/12/foo-fighters-2027-north-american-take-cover-tour-dates/",
-          "title": "Foo Fighters Announce 2027 North American \"Take Cover\" Tour",
-          "publisher": "Consequence of Sound",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNo1Vi1kx1cG9BaY3Tv0nqz1Hi0tj1f576hJ5YZ5NjawLiV5eiOW5Vv70b8wU"
-        },
-        {
-          "url": "https://onmilwaukee.com/articles/foo-fighters-milwaukee-2027-tour-tease",
-          "title": "Foo Fighters are teasing a 2027 Milwaukee concert with a Giving Tuesday donation",
-          "publisher": "OnMilwaukee",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmNOVv4e-hOB8m6mQ4g8N9zAc2rHJHE2MrURRxV2d1HAXtI5YQa9u7Hh9EQOE"
-        },
-        {
-          "url": "https://nbcmontana.com/news/local/foo-fighters-announce-missoula-stop-on-aug-12-2027",
-          "title": "Foo Fighters announce Missoula stop on Aug. 12, 2027",
-          "publisher": "NBC Montana",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTEdmpD7T9PbDXrNm0XJ76u2eBCyPcJYW17zxBysmXc4LSeZDVj0LiqWIs5-k"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTddLC1YK8yhtmfhjVx_wWwh2tCvpIupep2JT5oey1y-F1V4Dm0-nonQt4ugDs"
         }
       ]
     }
