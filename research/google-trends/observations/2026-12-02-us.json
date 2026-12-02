@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T13:02:11.728726Z",
+  "checked_at": "2026-12-02T13:35:51.152685Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "country music",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T13:20:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/outkick-culture/choosin-texas-extends-billboard-hot-100-record-30-weeks-langley-domination-continues",
+        "https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-number-one-30-weeks/",
+        "https://www.yahoo.com/entertainment/music/new-albums/articles/country-star-ella-langley-sets-213200095.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBWBemTQWoO_OkcvYaMwS5AKRZVt3BYl3xcE31fEWpd6hz65VbdoVW3iw9u6c",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/outkick-culture/choosin-texas-extends-billboard-hot-100-record-30-weeks-langley-domination-continues",
+          "title": "'Choosin' Texas' extends Billboard Hot 100 record to 30 weeks as Langley domination continues",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBWBemTQWoO_OkcvYaMwS5AKRZVt3BYl3xcE31fEWpd6hz65VbdoVW3iw9u6c"
+        },
+        {
+          "url": "https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-number-one-30-weeks/",
+          "title": "Ella Langley’s ‘Choosin’ Texas’ Holds Off Holiday Hits for 30th Week Atop Hot 100",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmsT6Ki3Gera0mIamLv_cHvVRQkDzsV9OK8ORCQf1P4_V1Mni3j_bNrQEi8A0"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/country-star-ella-langley-sets-213200095.html",
+          "title": "Country Star Ella Langley Sets New No. 1 Record, Surpassing Carrie Underwood's 20-Year-Old Record",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2vigkeKTp0qXl5J3tAsx1IFVAplkdLyk1CwJqtW5yHmg6lXsPELCeoR5FKRM"
+        }
+      ]
+    },
+    {
+      "query": "working families tax cuts charitable deduction",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:00:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/giving-tuesday-charitable-tax-break-non-itemizers-dec-31/",
+        "https://www.cnbc.com/2026/12/01/charitable-deduction-nonitemizers-2026.html",
+        "https://theconversation.com/more-americans-who-give-to-charity-before-the-year-ends-can-trim-their-2026-tax-bills-296572"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4fsmPSkDHchcejyY6brQLYWiNfVLfJ8XIRIS2O_7tTzFUUFTdK2orNBhCW0k",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/giving-tuesday-charitable-tax-break-non-itemizers-dec-31/",
+          "title": "The $2,000 tax break you could lose if you don't act before Dec. 31",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4fsmPSkDHchcejyY6brQLYWiNfVLfJ8XIRIS2O_7tTzFUUFTdK2orNBhCW0k"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/01/charitable-deduction-nonitemizers-2026.html",
+          "title": "This charitable tax break could be a 'lost deduction' for 2026, advisor says — how to claim it",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2wDd6cb-YUSk7UMs6YzgYXQr00vjET-wG-qekp7vPk5WbYliEHZxcxKCaqbI"
+        },
+        {
+          "url": "https://theconversation.com/more-americans-who-give-to-charity-before-the-year-ends-can-trim-their-2026-tax-bills-296572",
+          "title": "More Americans who give to charity before the year ends can trim their 2026 tax bills",
+          "publisher": "The Conversation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXix-WBL-P-A0W9PzApxEnEKmIJKP3xK3nv0Ru7jtuHBh2ILJa2Ecoq97xbFg"
+        }
+      ]
+    },
+    {
+      "query": "ua22 flight diversion dublin airport",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:00:00Z",
+      "related_news_urls": [
+        "https://airlive.net/incident/2026/12/01/united-flight-ua22-to-newark-just-returned-to-dublin-police-requested-on-arrival/",
+        "https://twaslnews1.twaslnews.com/8681020/",
+        "https://theaviationhub.co.uk/united-airlines-777-to-new-york-diverts-to-dublin-police-requested/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1P2Q42NXTDnIT9DXhdnXDyqpHjDxhcukvwc4G6M_YUQtqGUJDqxhUdqLA28U",
+      "image_credit": "airlive",
+      "news": [
+        {
+          "url": "https://airlive.net/incident/2026/12/01/united-flight-ua22-to-newark-just-returned-to-dublin-police-requested-on-arrival/",
+          "title": "United flight UA22 to Newark just returned to Dublin, police requested on arrival",
+          "publisher": "airlive",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1P2Q42NXTDnIT9DXhdnXDyqpHjDxhcukvwc4G6M_YUQtqGUJDqxhUdqLA28U"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/8681020/",
+          "title": "Ua22 Flight Diversion At Dublin Airport: police requested on arrival",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrN27l6k_Qz2_SgiSwLXzIR3uJ4yP_C74DrU_ROp-VLbXrCTpA_yGZjCcYz1U"
+        },
+        {
+          "url": "https://theaviationhub.co.uk/united-airlines-777-to-new-york-diverts-to-dublin-police-requested/",
+          "title": "New York Bound United 777 Returns to Dublin, Police Called",
+          "publisher": "The Aviation Hub",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoVmyC2nO6YniRq3x_H28c83Rn2UNfCoi2JT0wbnrX3Iu9QW1A3tOzFXQRDVA"
+        }
+      ]
+    },
+    {
+      "query": "national signing day",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T12:50:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/02/michigan-football-recruiting-class-2027/93031106007/",
+        "https://www.mlive.com/highschoolsports/2026/12/early-signing-period-2026-where-are-michigans-top-high-school-football-recruits-going.html",
+        "https://sports.yahoo.com/college-football/articles/michigan-football-recruiting-ot-jakari-122937075.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGym_wtVgkCoGjVRicFqbTFDCXaRshj3mnocSoiEE-NiMBxr0mDNqxjIMW7sg",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/02/michigan-football-recruiting-class-2027/93031106007/",
+          "title": "Michigan football has top-15 recruiting class for 2027: Who are they?",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGym_wtVgkCoGjVRicFqbTFDCXaRshj3mnocSoiEE-NiMBxr0mDNqxjIMW7sg"
+        },
+        {
+          "url": "https://www.mlive.com/highschoolsports/2026/12/early-signing-period-2026-where-are-michigans-top-high-school-football-recruits-going.html",
+          "title": "Early signing period 2026: Where are Michigan’s top high school football recruits going?",
+          "publisher": "MLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe5whAnpcmpcRDO_dVWflt8F8Bj9lqrSl6cOt2A-jv571QOg9KqZGu9HKszms"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/michigan-football-recruiting-ot-jakari-122937075.html",
+          "title": "Michigan football recruiting: OT Jakari Lipsey signs with Wolverines",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdS2c0gHb8rqf2Ur4vyuQRd0hKJm3mkpuXKc3JUlUCfaz77B6m0lzvtSmYVAU"
+        }
+      ]
+    },
+    {
+      "query": "christmas music",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T12:50:00Z",
+      "related_news_urls": [
+        "https://music.newcity.com/2026/12/02/merry-merry-mixtape-how-i-assembled-a-20000-track-christmas-music-collection/",
+        "https://www.billboard.com/music/pop/lana-del-rey-teases-calico-christmas-first-holiday-song-1236391757/",
+        "https://www.pastemagazine.com/music/lana-del-rey/lana-del-rey-new-albums-finished"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg_GE3KXol0LC0izu7IYUh1pLuEKyKge-C_KC7mk1zBBrI9jQEstjy1A0WNz8",
+      "image_credit": "Newcity Music",
+      "news": [
+        {
+          "url": "https://music.newcity.com/2026/12/02/merry-merry-mixtape-how-i-assembled-a-20000-track-christmas-music-collection/",
+          "title": "Merry, Merry Mixtape: How I Assembled a 20,000-Track Christmas Music Collection",
+          "publisher": "Newcity Music",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg_GE3KXol0LC0izu7IYUh1pLuEKyKge-C_KC7mk1zBBrI9jQEstjy1A0WNz8"
+        },
+        {
+          "url": "https://www.billboard.com/music/pop/lana-del-rey-teases-calico-christmas-first-holiday-song-1236391757/",
+          "title": "Lana Del Rey Teases Debut Holiday Song ‘Calico Christmas’ Ahead of ‘Lots of Good News’ Coming This Week",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSK011yD8TMDdfMN5jRH-SE81xuP8aLm1MEJgRFz3C37MAKYqfhjkds3YyKrlk"
+        },
+        {
+          "url": "https://www.pastemagazine.com/music/lana-del-rey/lana-del-rey-new-albums-finished",
+          "title": "Lana Del Rey announces her awaited albums are finished and teases new holiday song",
+          "publisher": "Paste Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDN4z3enclF76UVDVN2YD_SGsxiHQ_NKVVDWT2n9IluqgM-ntcUTFcJXk4iHM"
+        }
+      ]
+    },
     {
       "query": "national signing day 2026",
       "approx_searches": "200+",
       "published_at": "2026-12-02T12:40:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/recruiting/story/_/id/50636649/early-signing-day-intel",
-        "https://www.cbssports.com/college-football/news/college-football-recruiting-rankings-2027-top-classes-national-signing-day/",
-        "https://247sports.com/article/maryland-terrapins-kenaz-sullivan-joshua-benka-coker-signing-day-2027-293739373/"
+        "https://www.cleveland.com/osu/2026/12/national-signing-day-2027-where-did-the-nations-top-recruits-sign.html",
+        "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSie2lG5j8PETj1nhQrSq5EsgVz05dmV3zqn6S1QnKAZTRoZvqoc-GRFg33Hb8",
       "image_credit": "ESPN",
@@ -26,18 +201,53 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSie2lG5j8PETj1nhQrSq5EsgVz05dmV3zqn6S1QnKAZTRoZvqoc-GRFg33Hb8"
         },
         {
-          "url": "https://www.cbssports.com/college-football/news/college-football-recruiting-rankings-2027-top-classes-national-signing-day/",
-          "title": "College football recruiting rankings 2027: Top classes emerge during National Signing Day 2026",
-          "publisher": "CBS Sports",
+          "url": "https://www.cleveland.com/osu/2026/12/national-signing-day-2027-where-did-the-nations-top-recruits-sign.html",
+          "title": "National Signing Day 2027: Where did the nation’s top recruits sign?",
+          "publisher": "Cleveland.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSLzZFdwS5Nr0ZnbnaKD2wqvWgnbraXAU4onadxR5p0sqkxmbXDEygNf62ffM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUbVnk_M3kj6JHbAsDPfuLX4_zfHRzbh2WaGZ9Y6xpgg9hXe3EoRun4mnEoxU"
         },
         {
-          "url": "https://247sports.com/article/maryland-terrapins-kenaz-sullivan-joshua-benka-coker-signing-day-2027-293739373/",
-          "title": "Signing Day Eve intel: Maryland and rev share, prospects not signing",
-          "publisher": "247Sports",
+          "url": "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/",
+          "title": "Miami and Notre Dame are No. 1 and No. 2 in college football recruiting. The gap is closer than it looks",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU1OfVPbrixFLRUkj3I6LvqtnWXZrbJOfxJFl5mjdf6yMeNt58ZZ-qnzmZ1-Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIQoSAtaw0veO6WSPN-YfWprV_goaLSMLOVq9Rz5LXziMwcEtLpw_HLDbIJD4"
+        }
+      ]
+    },
+    {
+      "query": "wordle — the new york times",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T12:40:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
+        "https://www.fox32chicago.com/video/fmc-o3inrffzb9dnc47g",
+        "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFLXgnHBGtHM1_epgykrCqeL2SiYDwUP8IbIIUALLsPDxfX0bmflOUXA7dKSk",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
+          "title": "The Supreme Court calls the AR-15 one of the most popular guns in the US. It could make them easier to buy",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFLXgnHBGtHM1_epgykrCqeL2SiYDwUP8IbIIUALLsPDxfX0bmflOUXA7dKSk"
+        },
+        {
+          "url": "https://www.fox32chicago.com/video/fmc-o3inrffzb9dnc47g",
+          "title": "Preview: Supreme Court to hear arguments over Cook County assault weapons ban",
+          "publisher": "FOX 32 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRieTnFfXdhtvCwL6mfMJGHfsedXOSP2Zrg5Kw-WpUE9WBAiNOm38AlHaYmB3s"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+          "title": "Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzF42rVuDHLFSstIbGkJg4D-0yPbEJPLu-RRzIhy3pF7eVaD0wqSG3-wpbyG4"
         }
       ]
     },
@@ -47,8 +257,8 @@
       "published_at": "2026-12-02T12:40:00Z",
       "related_news_urls": [
         "https://collider.com/psychological-thriller-miniseries-perfect-masterpieces/",
-        "https://www.polygon.com/near-perfect-thriller-miniseries-instant-hook/",
-        "https://collider.com/netflix-thriller-miniseries-near-perfect-watch-one-sitting/"
+        "https://demokratis.co.id/en/thriller-miniseries-psychological-suspense",
+        "https://www.polygon.com/near-perfect-thriller-miniseries-instant-hook/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLIA_s_a_FNL3VhLHZFwH81-1FuPpN4N-ARTCgfhy8dODGAiwSz87NlOuSuwg",
       "image_credit": "Collider",
@@ -61,53 +271,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLIA_s_a_FNL3VhLHZFwH81-1FuPpN4N-ARTCgfhy8dODGAiwSz87NlOuSuwg"
         },
         {
+          "url": "https://demokratis.co.id/en/thriller-miniseries-psychological-suspense",
+          "title": "Thriller Miniseries Explore Crime, Trauma and Psychological Suspense",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmYP--6KzpK-OlD2F690Q7l88FTBhZNwvB4htsY5Lua1OoG_dio9fGE3_VmGg"
+        },
+        {
           "url": "https://www.polygon.com/near-perfect-thriller-miniseries-instant-hook/",
           "title": "8 Near-Perfect Thriller Miniseries That Hook You In The First Episode",
           "publisher": "Polygon.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSUlkH_iWkx1pl9RR5sdUQlGFJK4mfNEja-MWSJ0IlCl4gphmPg3Ue8cGF9ns"
-        },
-        {
-          "url": "https://collider.com/netflix-thriller-miniseries-near-perfect-watch-one-sitting/",
-          "title": "5 Near-Perfect Netflix Thriller Miniseries You Can Watch in One Sitting",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRe2TesyPvVoMyDSWZXWCm1OcXD9haLMogOodXB4SmFfcoXG-QqVSbuUm7VZ4"
-        }
-      ]
-    },
-    {
-      "query": "wordle — the new york times",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T12:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276",
-        "https://www.wral.com/news/ap/698d2-the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
-        "https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMZvN_q_9Hdf4R0H3jp173bvp7xtGSbNeigJTfKPwqSGPpivK2GNEH3QK2UPk",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276",
-          "title": "Live updates: Supreme Court to hear arguments challenging states’ AR-15 bans",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMZvN_q_9Hdf4R0H3jp173bvp7xtGSbNeigJTfKPwqSGPpivK2GNEH3QK2UPk"
-        },
-        {
-          "url": "https://www.wral.com/news/ap/698d2-the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
-          "title": "The Latest: Supreme Court will hear assault weapons ban case",
-          "publisher": "WRAL",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf2cJSsr4PEOaUs_464K5q9VRoqmwh87GkZlrE6BYcCyNrTXpwxBjQbhvcF2U"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html",
-          "title": "Gun Fight",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_U_wBxO4WqtneM8z2tN2ZmviNbN2u9ef8MBf9FwZ7b7nO5aUpp8XikxRLAuE"
         }
       ]
     },
@@ -147,212 +322,37 @@
       ]
     },
     {
-      "query": "tim teter",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T12:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy",
-        "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290",
-        "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSl42m-BRlm8QqNWAxHN5LYFXXxAsjXcSYDe_uInxP1xNfyx2w6LBYz0r6CVyI",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy",
-          "title": "Nvidia’s top lawyer helped shape US chip policy. Now lawmakers want answers",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSl42m-BRlm8QqNWAxHN5LYFXXxAsjXcSYDe_uInxP1xNfyx2w6LBYz0r6CVyI"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290",
-          "title": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReqJZQZkWKYa_t4uMjYuI8M5PiDydadU9ZFfQfi8fl7PXQ6iCygYAndxlqjyI"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
-          "title": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBZex_Gd-lzqrw4b6qEUDZRualmQ9AXh7hAWnktMMSBEbJehwKvRr1MuD307c"
-        }
-      ]
-    },
-    {
-      "query": "weather houston",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T12:20:00Z",
-      "related_news_urls": [
-        "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
-        "https://spacecityweather.com/houston-faces-the-threat-of-storms-thursday-ahead-of-an-unusually-warm-weekend/",
-        "https://www.click2houston.com/weather/2026/12/01/houston-weather-outlook-sunshine-warmer-temperatures-and-a-stormy-thursday-ahead/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWeOCeGcx5I559f0htJUtgNPUuzAStFzydbwGY2puKv1sssCQAaxOv8O3mxRA",
-      "image_credit": "KHOU",
-      "news": [
-        {
-          "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
-          "title": "Weather Impact Alert: Heavy downpours could disrupt Houston-area commutes Thursday | What to expect",
-          "publisher": "KHOU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWeOCeGcx5I559f0htJUtgNPUuzAStFzydbwGY2puKv1sssCQAaxOv8O3mxRA"
-        },
-        {
-          "url": "https://spacecityweather.com/houston-faces-the-threat-of-storms-thursday-ahead-of-an-unusually-warm-weekend/",
-          "title": "Houston faces the threat of storms Thursday ahead of an unusually warm weekend",
-          "publisher": "Space City Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXQy6oMRpeQD-zCGKFQqXdLoaipn-Advd--7ifSVPNNs44yFZbuWbbFHswjV4"
-        },
-        {
-          "url": "https://www.click2houston.com/weather/2026/12/01/houston-weather-outlook-sunshine-warmer-temperatures-and-a-stormy-thursday-ahead/",
-          "title": "Houston weather: Temperatures climb ahead of Thursday’s severe storm threat",
-          "publisher": "Click2Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT12ppgR1MM8j1p4cVJv0Z_3noYG8k5UvQthaWhljRRt2EF4Vl8Slaq5DU74eQ"
-        }
-      ]
-    },
-    {
-      "query": "line of fire",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T12:20:00Z",
-      "related_news_urls": [
-        "https://www.tvline.com/2325769/line-of-fire-season-1-episode-9-joshua-safran-interview-thanksgiving/",
-        "https://decider.com/2026/11/30/line-of-fire-on-tonight-line-of-fire-return-date-nbc-episode-10-release-date/",
-        "https://www.tvinsider.com/1305311/line-of-fire-midseason-finale-ending-explained-jane-jack-russ-brandon-kiss/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt-dXBTWKbo1Zxmh9ohOWJXHN4H-6A-SjauUD52UyQNLm3Uz54OtGsDxnWZzI",
-      "image_credit": "TVLine",
-      "news": [
-        {
-          "url": "https://www.tvline.com/2325769/line-of-fire-season-1-episode-9-joshua-safran-interview-thanksgiving/",
-          "title": "Line Of Fire Reveals Major Family Secrets In Tell-All Thanksgiving Episode — EP Joshua Safran Teases The Fallout",
-          "publisher": "TVLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt-dXBTWKbo1Zxmh9ohOWJXHN4H-6A-SjauUD52UyQNLm3Uz54OtGsDxnWZzI"
-        },
-        {
-          "url": "https://decider.com/2026/11/30/line-of-fire-on-tonight-line-of-fire-return-date-nbc-episode-10-release-date/",
-          "title": "When does ‘Line of Fire’ return with new episodes on NBC? Episode 10 release date",
-          "publisher": "Decider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm_OqJnJAvTFJq9_sIG8lpJREwLSPace29q6kvjIWeDAIlZ8xXN-fUCsAF6nw"
-        },
-        {
-          "url": "https://www.tvinsider.com/1305311/line-of-fire-midseason-finale-ending-explained-jane-jack-russ-brandon-kiss/",
-          "title": "'Line of Fire' Boss Talks Jane & Jack's Midseason Finale Ending, Russ & Brandon's Kiss, and More",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNta8UlLCHvcWDVfxrUNsXGPkpscGJPO3uMgnntsrMsWk81XGywrbeYQbYEtY"
-        }
-      ]
-    },
-    {
-      "query": "沈晓明",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T12:10:00Z",
-      "related_news_urls": [
-        "https://news.ifeng.com/c/8yX9mxGlNV4",
-        "https://news.creaders.net/china/2026/12/01/3074490.html",
-        "https://www.secretchina.com/news/gb/2026/12/02/1108278.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEOnNc5Gbtx3HZOQwLm-XMiBVjKEmwefwQGapDl2KnK2hraKOxQbpazEO2Jc",
-      "image_credit": "凤凰网",
-      "news": [
-        {
-          "url": "https://news.ifeng.com/c/8yX9mxGlNV4",
-          "title": "湖南省委原书记沈晓明被查",
-          "publisher": "凤凰网",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEOnNc5Gbtx3HZOQwLm-XMiBVjKEmwefwQGapDl2KnK2hraKOxQbpazEO2Jc"
-        },
-        {
-          "url": "https://news.creaders.net/china/2026/12/01/3074490.html",
-          "title": "传沈晓明落马 蔡奇反击上海帮",
-          "publisher": "万维读者网",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNizrVfYOUIScVJith_cJeU_YVCPh4MHjg_sMnmC_lhslMyoJipqeQuDFJj10"
-        },
-        {
-          "url": "https://www.secretchina.com/news/gb/2026/12/02/1108278.html",
-          "title": "中纪委大刀向省委书记头上砍去 沈晓明步尘陈吉宁(组图) - 中南海 今涛拍暗 - (移动版)",
-          "publisher": "看中国网",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXf0QxdVHYw348GS9hVNkO5POtdFzLcXSBt7kRyOCs5kkaTmVPULKxjniaKdw"
-        }
-      ]
-    },
-    {
-      "query": "spider-man brand new day netflix",
+      "query": "bobby petrino arkansas state interview",
       "approx_searches": "200+",
-      "published_at": "2026-12-02T12:10:00Z",
+      "published_at": "2026-12-02T12:20:00Z",
       "related_news_urls": [
-        "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-us-release-date-december-2026/",
-        "https://www.polygon.com/spider-man-brand-new-day-streaming-netflix-release-date/",
-        "https://www.imdb.com/news/ni66122024/"
+        "https://www.bestofarkansassports.com/arkansas-football-bobby-petrino-north-carolina-bill-belichick-arkansas-state-interview/",
+        "https://keepingitheel.com/bobby-petrino-being-linked-to-a-head-coaching-vacancy-in-concerning-news-for-unc",
+        "https://www.kark.com/sports/report-bobby-petrino-interviewed-for-arkansas-state-head-coach-position/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM0AO1_boGaSkt3gFihQTO1w79xp96F1FsxMhBp1F3-rFTaAgeiV8BCNojO0I",
-      "image_credit": "What's on Netflix",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf2rtUgyXwxsTgSC58UQzoMllkkBkbJqJ8X9K9RXaRIER7KpU0mCCB5c9NNWM",
+      "image_credit": "Best of Arkansas Sports",
       "news": [
         {
-          "url": "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-us-release-date-december-2026/",
-          "title": "‘Spider-Man: Brand New Day’ Finally Sets Netflix US Release Date",
-          "publisher": "What's on Netflix",
+          "url": "https://www.bestofarkansassports.com/arkansas-football-bobby-petrino-north-carolina-bill-belichick-arkansas-state-interview/",
+          "title": "Petrino’s Interview For Head Coach Position Puts A Second Return To Arkansas Firmly On Table",
+          "publisher": "Best of Arkansas Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM0AO1_boGaSkt3gFihQTO1w79xp96F1FsxMhBp1F3-rFTaAgeiV8BCNojO0I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf2rtUgyXwxsTgSC58UQzoMllkkBkbJqJ8X9K9RXaRIER7KpU0mCCB5c9NNWM"
         },
         {
-          "url": "https://www.polygon.com/spider-man-brand-new-day-streaming-netflix-release-date/",
-          "title": "Spider-Man: Brand New Day Officially Sets Streaming Release Date",
-          "publisher": "Polygon.com",
+          "url": "https://keepingitheel.com/bobby-petrino-being-linked-to-a-head-coaching-vacancy-in-concerning-news-for-unc",
+          "title": "Bobby Petrino being linked to a head coaching vacancy in concerning news for UNC",
+          "publisher": "Keeping It Heel",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0hIaSfXrWxV4KNXVVjF7XHNevEUF0i-UAuRTBZ3bB6fw2IXkLacFkEVwCmRY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmRQBYMXp4fZ5jbQ67wmLy_HyuE2KT8p_MbpDMTGGkVbGJrCUPlA_aT_U3ouo"
         },
         {
-          "url": "https://www.imdb.com/news/ni66122024/",
-          "title": "When will Spider-Man: Brand New Day be on Disney+? Not until 2028",
-          "publisher": "IMDb",
+          "url": "https://www.kark.com/sports/report-bobby-petrino-interviewed-for-arkansas-state-head-coach-position/",
+          "title": "Report: Bobby Petrino interviewed for Arkansas State head coach position",
+          "publisher": "KARK",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwOIwIe4DAM8QUmUJ5HgNrwnGeH0r31Pvgz17LQ7KSZZgve_fD8-xMAZzyXs"
-        }
-      ]
-    },
-    {
-      "query": "laura rutledge",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T12:00:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-        "https://www.nba.com/news/commissioner-adam-silver-updates-all-star-format-expansion-europe-plans",
-        "https://www.nbcmiami.com/news/local/miami-heat-to-make-major-announcement-at-kaseya-center-with-nba-commissioner-adam-silver/3894027/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcFyhIwRA-ryM_j1rLjaOxGsnzbqrobsT0H4T3ZqLHRpFX-XwTXNRwrp5vU0",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcFyhIwRA-ryM_j1rLjaOxGsnzbqrobsT0H4T3ZqLHRpFX-XwTXNRwrp5vU0"
-        },
-        {
-          "url": "https://www.nba.com/news/commissioner-adam-silver-updates-all-star-format-expansion-europe-plans",
-          "title": "Commissioner Adam Silver updates All-Star format, expansion, Europe plans",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN9vdO7Px8hGD75vBjN_6-gr8V00UcihQdagGjMaLK29Hra6gpb6b6owoQyD8"
-        },
-        {
-          "url": "https://www.nbcmiami.com/news/local/miami-heat-to-make-major-announcement-at-kaseya-center-with-nba-commissioner-adam-silver/3894027/",
-          "title": "NBA names Miami as site of 2028 All-Star weekend for the 1st time since 1990",
-          "publisher": "NBC 6 South Florida",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG2rLm33YaN0NU0mnC3Y_1C839QqmQqL7m3xZIu8HMTe4LrQfx8zmfT7Qh2dY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHQIRTou2awUh7anZBZ4-q4CmPeIPU2DJpDRVw5nBXC4bRYQn8hit4ctkvwSw"
         }
       ]
     }
