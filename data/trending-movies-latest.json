@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-02T21:37:07.749855Z",
+  "checked_at": "2026-12-02T22:06:02.266311Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -52,6 +52,18 @@
       "trend_checked_at": "2026-11-19T11:31:09.776552Z",
       "trend_published_at": "2026-11-19T11:00:00Z",
       "approx_searches": "100+"
+    },
+    {
+      "id": "H-vwrx9PfFk",
+      "title": "Visitation",
+      "video_id": "H-vwrx9PfFk",
+      "video_title": "Visitation Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-02T21:40:16Z",
+      "source_url": "https://www.youtube.com/watch?v=H-vwrx9PfFk",
+      "poster": "https://i.ytimg.com/vi/H-vwrx9PfFk/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "iJpIAzIOjmI",
