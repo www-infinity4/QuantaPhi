@@ -3,258 +3,13 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T02:40:27.198172Z",
+  "checked_at": "2026-12-02T03:02:05.003227Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "marcus spears",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-02T02:20:00Z",
-      "related_news_urls": [
-        "https://www.barstoolsports.com/blog/3581914/youre-being-egregious-right-now-marcus-spears-could-not-contain-himself-on-as",
-        "https://sports.yahoo.com/nfl/articles/laura-rutledge-left-her-nfl-143939242.html",
-        "https://www.marca.com/en/nfl/2026/12/01/espn-reporter-laura-rutledge-s-comments-leads-to-an-awkward-moment-on-live-t-video.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTBScpfi8skzLLM4dXUZiOFUDfxiE1cVRPsFUcAmymGrWRLh1fpyI9NfBtoN4",
-      "image_credit": "Barstool Sports",
-      "news": [
-        {
-          "url": "https://www.barstoolsports.com/blog/3581914/youre-being-egregious-right-now-marcus-spears-could-not-contain-himself-on-as",
-          "title": "\"You're Being Egregious Right Now\" - Marcus Spears Could Not Contain Himself On The MNF Desk As Laura Rutledge Was Talking About Eating Meat",
-          "publisher": "Barstool Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTBScpfi8skzLLM4dXUZiOFUDfxiE1cVRPsFUcAmymGrWRLh1fpyI9NfBtoN4"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/laura-rutledge-left-her-nfl-143939242.html",
-          "title": "Laura Rutledge Left Her 'NFL Live' Coworkers Speechless On Monday",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlyeTCpGJnShrwntawSNjDuzRgGAxP_J8ErbB22mwWhD5y64OrC5seq6u31XU"
-        },
-        {
-          "url": "https://www.marca.com/en/nfl/2026/12/01/espn-reporter-laura-rutledge-s-comments-leads-to-an-awkward-moment-on-live-t-video.html",
-          "title": "ESPN reporter Laura Rutledge’s comments leads to an awkward moment on live TV",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWgx1rA9oQ9pAEhEviKm3OGcsE5iN69WT3lBdgP08z2V4KmZqQK-N1tmPG1kM"
-        }
-      ]
-    },
-    {
-      "query": "wild vs ducks",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T02:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/wild/news/game-preview-wild-at-ducks-120126",
-        "https://www.cbssports.com/nhl/news/wild-vs-ducks-nhl-odds-tuesday-picks-what-will-anaheim-star-cutter-gauthier-do-for-an-encore-in-december/",
-        "https://sports.yahoo.com/nhl/articles/game-29-ducks-vs-wild-215201091.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXTeBFHO0xiM3xap47CDbyupdXIfd4L_uGHjaz-IXQhP8H-eSwTYwXyCVVgRw",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/wild/news/game-preview-wild-at-ducks-120126",
-          "title": "Game Preview: Wild at Ducks",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXTeBFHO0xiM3xap47CDbyupdXIfd4L_uGHjaz-IXQhP8H-eSwTYwXyCVVgRw"
-        },
-        {
-          "url": "https://www.cbssports.com/nhl/news/wild-vs-ducks-nhl-odds-tuesday-picks-what-will-anaheim-star-cutter-gauthier-do-for-an-encore-in-december/",
-          "title": "Wild vs. Ducks NHL odds, Tuesday picks: What will Anaheim star Cutter Gauthier do for an encore in December?",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8DvsAoZv96uJncDkDrYZQhF2JNhpTPmN6ygWe7P9_ufF5rQbrCL2VaywiNuA"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/game-29-ducks-vs-wild-215201091.html",
-          "title": "Game #29: Ducks vs. Wild Gameday Preview (12/01/26)",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSshdukQWS66eawhTh8EUcQC_1SuJvHQPBFu2u5qkqU7aQskRT2zZa8Kk5xE3s"
-        }
-      ]
-    },
-    {
-      "query": "golden knights vs kings",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T02:10:00Z",
-      "related_news_urls": [
-        "https://lakingsinsider.com/2026/12/01/12-1-preview-kuemper-expected-laughton-in-laviolette-on-home-vs-road-splits-special-teams-improving-test-of-a-week/",
-        "https://www.nhl.com/kings/news/tune-in-kings-versus-vegas-december-1",
-        "https://sports.yahoo.com/nhl/articles/golden-knights-vs-kings-game-211154414.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgGg6aCWIHMkir9-u3xhZVZUy7iZgh9Da6JljgDqJ8xTLu4SM_KrDS-JN1OB8",
-      "image_credit": "LA Kings Insider",
-      "news": [
-        {
-          "url": "https://lakingsinsider.com/2026/12/01/12-1-preview-kuemper-expected-laughton-in-laviolette-on-home-vs-road-splits-special-teams-improving-test-of-a-week/",
-          "title": "12/1 Preview - Kuemper Expected, Laughton In + Laviolette on Home vs. Road Splits, Special Teams Improving, Test Of A Week",
-          "publisher": "LA Kings Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgGg6aCWIHMkir9-u3xhZVZUy7iZgh9Da6JljgDqJ8xTLu4SM_KrDS-JN1OB8"
-        },
-        {
-          "url": "https://www.nhl.com/kings/news/tune-in-kings-versus-vegas-december-1",
-          "title": "Game Preview - LAK vs. VGK",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXTrEVcjp3VA5rSw2LJ3UWcRJZ-QILzlQ11na2rv3IUiMDUdBdSH7jskKn93E"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/golden-knights-vs-kings-game-211154414.html",
-          "title": "Golden Knights vs Kings Game Preview: Kings Looking for Back to Back Wins",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMaAf94IgODSpFQpsQd09xR18Q3t-piYvNr1nGhdUtXxQNPt_ljpl-F6hu6YE"
-        }
-      ]
-    },
-    {
-      "query": "syracuse vs oklahoma",
+      "query": "ole miss basketball",
       "approx_searches": "2000+",
-      "published_at": "2026-12-02T02:10:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/syracuse/article/where-to-watch-syracuse-oklahoma-293679047/",
-        "https://www.syracuse.com/orangebasketball/2026/12/syracuse-basketball-at-oklahoma-live-score-updates.html",
-        "https://dailyorange.com/2026/11/syracuse-mens-basketball-beat-writers-prediction-oklahoma/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh4WqWq5zbq7hTl7eeE2r7WY-Z767JKlzBIBqOobIg2ZNAvLXhvbpXW4ndHIg",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/syracuse/article/where-to-watch-syracuse-oklahoma-293679047/",
-          "title": "Where to watch Syracuse at Oklahoma",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh4WqWq5zbq7hTl7eeE2r7WY-Z767JKlzBIBqOobIg2ZNAvLXhvbpXW4ndHIg"
-        },
-        {
-          "url": "https://www.syracuse.com/orangebasketball/2026/12/syracuse-basketball-at-oklahoma-live-score-updates.html",
-          "title": "Syracuse basketball at Oklahoma: Live score, updates",
-          "publisher": "Syracuse.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFNLgz5nRN6aRWZ9qzail1MfpfuTPpAJCV1dBM43f4sb_mOrVigz1OYN950M"
-        },
-        {
-          "url": "https://dailyorange.com/2026/11/syracuse-mens-basketball-beat-writers-prediction-oklahoma/",
-          "title": "Beat writers agree Syracuse will defeat Oklahoma in SEC/ACC Challenge",
-          "publisher": "The Daily Orange",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRDvxsMYP5XI8Ye3Q9xPKG6HnuIxklEUUYhOdUnOEOLXmbfnm-xF8Bd4_MJ_8"
-        }
-      ]
-    },
-    {
-      "query": "nick pivetta",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T02:10:00Z",
-      "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
-        "https://www.mlb.com/video/nick-pivetta-reportedly-signs-with-the-nationals",
-        "https://www.mlb.com/news/michael-soroka-brewers-contract"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnoUlWQKRyUvqkuXQMntgL6YQEFsDY81gv_xCUeTa3pndlp7WziRikhRXPEpU",
-      "image_credit": "MLB Trade Rumors",
-      "news": [
-        {
-          "url": "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
-          "title": "Nationals To Sign Nick Pivetta",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnoUlWQKRyUvqkuXQMntgL6YQEFsDY81gv_xCUeTa3pndlp7WziRikhRXPEpU"
-        },
-        {
-          "url": "https://www.mlb.com/video/nick-pivetta-reportedly-signs-with-the-nationals",
-          "title": "Nick Pivetta reportedly signs with the Nationals",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzJMk7lycJNKGRwYWLjr38A4LAWgeqwM-CGMtBZ4GtURRSJIiMBO0OG89ff2E"
-        },
-        {
-          "url": "https://www.mlb.com/news/michael-soroka-brewers-contract",
-          "title": "Banking on return to peak form, Brewers reach deal with Soroka (source)",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9oOOvFf-oXrjoT_Ig9HJl832ZRqZ1vlgKr6jYxl-JCgDG7bxJiaEpoBFRkmE"
-        }
-      ]
-    },
-    {
-      "query": "scott caan",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T02:10:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/ncis-new-york-scott-caan-danny-williams-scott-caan-recast-explainer/",
-        "https://screenrant.com/ncis-new-york-episode-7-sean-field-change-need/",
-        "https://www.telegraph.co.uk/films/0/david-fincher-interview-ai-cinema/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnRNunr3hqmlh3kil5mScPAORAeWLHqdP-qMi7s-hzXcqHnJ52DPhsYd5OgaA",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/ncis-new-york-scott-caan-danny-williams-scott-caan-recast-explainer/",
-          "title": "CBS Finally Explains Why Scott Caan's Danny Williams Was Recast In NCIS: New York",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnRNunr3hqmlh3kil5mScPAORAeWLHqdP-qMi7s-hzXcqHnJ52DPhsYd5OgaA"
-        },
-        {
-          "url": "https://screenrant.com/ncis-new-york-episode-7-sean-field-change-need/",
-          "title": "NCIS’s New York Office Change-Up Is Exactly What It Needs",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0JqsSDckCqQsTuLH7A7uQaJnloFUGLEWDjK2PsHCyYNvD3oF8Gd-cX-gfhpk"
-        },
-        {
-          "url": "https://www.telegraph.co.uk/films/0/david-fincher-interview-ai-cinema/",
-          "title": "David Fincher interview: ‘AI isn’t going to hurt cinema’",
-          "publisher": "The Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRdn7n8VxDlikQl0rXeT0v-K1GarK9lfiHv0DZaMOpvsaEq7iq7vefJ3CsJyo"
-        }
-      ]
-    },
-    {
-      "query": "priyanka chopra",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T02:10:00Z",
-      "related_news_urls": [
-        "https://people.com/priyanka-chopra-nick-jonas-rare-family-photos-daughter-malti-12292657",
-        "https://dpiff.in/news/priyanka-chopra-nick-jonas-relationship/",
-        "https://www.filmfare.com/photos/anniversary-special-a-look-at-priyanka-chopra-jonas-and-nick-jonas-journey-together-in-pictures-87476.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDUzXvu3QL5yQzJ6BHFnli3b-wsAuQtVaqIvTmpSmNKQ9_wZf9gyBtzOZrls",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/priyanka-chopra-nick-jonas-rare-family-photos-daughter-malti-12292657",
-          "title": "Priyanka Chopra and Nick Jonas’ Rare Family Photos with Daughter Malti",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDUzXvu3QL5yQzJ6BHFnli3b-wsAuQtVaqIvTmpSmNKQ9_wZf9gyBtzOZrls"
-        },
-        {
-          "url": "https://dpiff.in/news/priyanka-chopra-nick-jonas-relationship/",
-          "title": "Priyanka Chopra and Nick Jonas: A Relationship That Bridged Two Worlds",
-          "publisher": "Dadasaheb Phalke International Film Festival | DPIFF",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ48irOg-JXvv9wjHy89x9d8-M9dEBboGnpYfb2Z03Cc8tRxnL3BP5GskdTK8s"
-        },
-        {
-          "url": "https://www.filmfare.com/photos/anniversary-special-a-look-at-priyanka-chopra-jonas-and-nick-jonas-journey-together-in-pictures-87476.html",
-          "title": "Anniversary Special: A Look at Priyanka Chopra Jonas and Nick Jonas' Journey Together in Pictures | Filmfare.com",
-          "publisher": "Filmfare",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr2lu1LJ0pbFhkX50yOfaBSlhXjYhfdoXUF9dTcoYSb5wud3bXJA13zpY6Pww"
-        }
-      ]
-    },
-    {
-      "query": "virginia tech basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T02:10:00Z",
+      "published_at": "2026-12-02T02:40:00Z",
       "related_news_urls": [
         "https://247sports.com/college/virginia-tech/article/virginia-tech-ole-miss-acc-sec-challenge-basketball-preview-26-293697442/",
         "https://sports.yahoo.com/mens-college-basketball/articles/ole-miss-virginia-tech-open-015900517.html",
@@ -287,72 +42,317 @@
       ]
     },
     {
-      "query": "nebraska cornhuskers football",
+      "query": "michael malone",
       "approx_searches": "500+",
-      "published_at": "2026-12-02T02:10:00Z",
+      "published_at": "2026-12-02T02:40:00Z",
       "related_news_urls": [
-        "https://www.si.com/college/nebraska/football/nebraska-football-coaching-staff-tracker-offensive-coordinator-other-changes-for-2027",
-        "https://247sports.com/college/nebraska/article/husker-offensive-coordinator-search-joe-moorhead-christian-taylor-pete-sterbick-293694269/",
-        "https://omaha.com/sports/huskers/football/article_a1ef2aa9-ae8b-4914-8209-dc6835cd3bd4.html"
+        "https://dailytarheel.com/493786/sports/sports-mens-basketball-west-virginia-side-one-nov-2026/",
+        "https://www.on3.com/teams/north-carolina-tar-heels/news/michael-malone-faces-first-adversity-at-carolina-basketball/",
+        "https://www.ktvb.com/video/sports/locked-on/lo-charlotte/charlotte-tar-heels-show/what-should-michael-malones-unc-basketball-ideally-look-like-monmouth-preview/535-93fb4368-ad4a-47ec-9e56-e5771f495aae"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQnFw3hQxKYZB1D2e01xH6BForXBeuoHh4mH5szQL9j6dSV6rupXF-djDl00E",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsa1pmu4w9U07IahEGef9FbBSvARkjr5rl1-iGMk0yq7IVPHvqOMPIAzgTmEA",
+      "image_credit": "The Daily Tar Heel",
       "news": [
         {
-          "url": "https://www.si.com/college/nebraska/football/nebraska-football-coaching-staff-tracker-offensive-coordinator-other-changes-for-2027",
-          "title": "Nebraska Football Coaching Staff Tracker: Offensive Coordinator & Other Changes for 2027",
-          "publisher": "Sports Illustrated",
+          "url": "https://dailytarheel.com/493786/sports/sports-mens-basketball-west-virginia-side-one-nov-2026/",
+          "title": "UNC men’s basketball has a next-man-up mentality, but has struggled to fill the role",
+          "publisher": "The Daily Tar Heel",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQnFw3hQxKYZB1D2e01xH6BForXBeuoHh4mH5szQL9j6dSV6rupXF-djDl00E"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsa1pmu4w9U07IahEGef9FbBSvARkjr5rl1-iGMk0yq7IVPHvqOMPIAzgTmEA"
         },
         {
-          "url": "https://247sports.com/college/nebraska/article/husker-offensive-coordinator-search-joe-moorhead-christian-taylor-pete-sterbick-293694269/",
-          "title": "Names worth watching as Huskers continue search for the right OC hire",
-          "publisher": "247Sports",
+          "url": "https://www.on3.com/teams/north-carolina-tar-heels/news/michael-malone-faces-first-adversity-at-carolina-basketball/",
+          "title": "Michael Malone Faces First Adversity at Carolina",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAwsGfKeaKc3mV7vDCpL45XTDh4ZI5t49DZFpu_C87fki1bngs6Cc494U98-8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB0btbRAdfvJs4V3R-YazK2L21VKEJe3rNF0E6McRKIqcG8pZi_nSQYo-rIUg"
         },
         {
-          "url": "https://omaha.com/sports/huskers/football/article_a1ef2aa9-ae8b-4914-8209-dc6835cd3bd4.html",
-          "title": "As third name emerges, Nebraska still plans deep offensive coordinator search",
-          "publisher": "Omaha World-Herald",
+          "url": "https://www.ktvb.com/video/sports/locked-on/lo-charlotte/charlotte-tar-heels-show/what-should-michael-malones-unc-basketball-ideally-look-like-monmouth-preview/535-93fb4368-ad4a-47ec-9e56-e5771f495aae",
+          "title": "What Should Michael Malone's UNC Basketball IDEALLY Look Like? | Monmouth Preview",
+          "publisher": "KTVB",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn54XnJ7ihBMCHWW6qznD0bfqquihayhsFfQUsKe1B9fNtRWSb-d8X3OaSHEg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4zmvswASmp0p_-H4s9EJSyhKtO3gOaraPedjkiDoq05O9iRwmnx5hmO--n4k"
         }
       ]
     },
     {
-      "query": "jazz vs warriors",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-02T02:00:00Z",
+      "query": "jordan davis",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T02:40:00Z",
       "related_news_urls": [
-        "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-warriors",
-        "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-golden-state-warriors-36377763",
-        "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-get-up-to-200-in-bonus-cash-for-warriors-vs-jazz-picks-230000222.html"
+        "https://sports.yahoo.com/nfl/articles/2-eagles-reaping-rewards-jordan-213001178.html",
+        "https://gadget.qoo10.co.id/en/news/byron-young-eagles-role-two-sacks-jordan-davis-trade/",
+        "https://sports.yahoo.com/nfl/articles/just-impactful-jaguars-jordan-davis-185439220.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtabbHbZzihQt5uJAxk0Ui38MU9wo3CIMA9hHcMQKT0goRQZDl34G0MI9F88Q",
-      "image_credit": "NBA.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQVO3eWbUK_xxeQy-S7Bh7byQDDKxsM855sllPNbzhmoJ3RMTW_4_5SebJebg",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-warriors",
-          "title": "Preview: Utah Jazz Begin Road Trip Against Warriors",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtabbHbZzihQt5uJAxk0Ui38MU9wo3CIMA9hHcMQKT0goRQZDl34G0MI9F88Q"
-        },
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-golden-state-warriors-36377763",
-          "title": "Utah Jazz @ Golden State Warriors Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
-        },
-        {
-          "url": "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-get-up-to-200-in-bonus-cash-for-warriors-vs-jazz-picks-230000222.html",
-          "title": "Dabble Promo Code YAHOOBONUS: Get Up to $200 in Bonus Cash for Warriors vs. Jazz Picks",
+          "url": "https://sports.yahoo.com/nfl/articles/2-eagles-reaping-rewards-jordan-213001178.html",
+          "title": "2 Eagles Are Reaping the Rewards of Jordan Davis's Exit Nearly a Month After Trade",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVy62EA5d2M2tr_NrvFsXaa9KAh7L8ATzeaZT9z5tcpAq5UIyN2JWWoesgLNs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQVO3eWbUK_xxeQy-S7Bh7byQDDKxsM855sllPNbzhmoJ3RMTW_4_5SebJebg"
+        },
+        {
+          "url": "https://gadget.qoo10.co.id/en/news/byron-young-eagles-role-two-sacks-jordan-davis-trade/",
+          "title": "Byron Young Earns Bigger Eagles Role With Two Sacks After Jordan Davis Trade",
+          "publisher": "gadget.qoo10.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOmhzMjDIOX7Yh7zOUecydG_wTPW3NIx_r3QzMifCevvXFx8HHYjMNw6dzvn8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/just-impactful-jaguars-jordan-davis-185439220.html",
+          "title": "Just how impactful has Jaguars’ Jordan Davis been though two weeks?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyqKJMaEphPlTqf8-ZDftGOSo8knFIJIxeXb_JW_UyAcCAkRtVEz9Jq7B8Zt4"
+        }
+      ]
+    },
+    {
+      "query": "bruins score",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T02:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/elias-lindholm-injury-status-update-november-30-2026",
+        "https://www.boston.com/sports/boston-bruins/2026/11/29/boston-bruins-elias-lindholm-injury-nhl-hockey-david-pastrnak-marco-sturm/",
+        "https://www.nytimes.com/athletic/7825540/2026/11/30/bruins-lindholm-injury-poitras-center/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3jVhiYSinK9xfkFYgPa0Hx-D8wEdVPzqt9I-jSqY9HInfn435Yu9oOZrdz1g",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/elias-lindholm-injury-status-update-november-30-2026",
+          "title": "Elias Lindholm has wrist surgery, out at least four months for Bruins",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3jVhiYSinK9xfkFYgPa0Hx-D8wEdVPzqt9I-jSqY9HInfn435Yu9oOZrdz1g"
+        },
+        {
+          "url": "https://www.boston.com/sports/boston-bruins/2026/11/29/boston-bruins-elias-lindholm-injury-nhl-hockey-david-pastrnak-marco-sturm/",
+          "title": "Hits keep on coming for Bruins after another veteran suffers injury",
+          "publisher": "Boston.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRncFL05nGv-Q1tzX9NKIw5kpRnXtIoKM8Ge_bl82bdEnNwu1k_GXRBwR7NgRM"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7825540/2026/11/30/bruins-lindholm-injury-poitras-center/",
+          "title": "With Elias Lindholm injured ‘long term,’ Bruins’ Matt Poitras receives prime opportunity",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAYSCQ30i6R-DaEmcE7CwOPQT78oPVqAY9Ecw8Y6MO59bxo4X5ZQjvJrrfPd0"
+        }
+      ]
+    },
+    {
+      "query": "lincoln kienholz",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T02:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50659031/qb-lincoln-kienholz-re-signs-louisville-2027",
+        "https://www.courier-journal.com/story/sports/college/louisville/2026/12/01/louisville-uofl-cardinals-football-quarterback-lincoln-kienholz-2027-deal-negotiation-nil/93025387007/",
+        "https://sports.yahoo.com/college-football/articles/lincoln-kienholz-return-louisville-2027-020912674.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxaL_X2Ha3BCzIVJM3yZP5YctH9h7mMENVRsQeVcZ2rP6fJws2nlfqcw_cWUU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50659031/qb-lincoln-kienholz-re-signs-louisville-2027",
+          "title": "QB Lincoln Kienholz re-signs with Louisville for 2027 season, agents say",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxaL_X2Ha3BCzIVJM3yZP5YctH9h7mMENVRsQeVcZ2rP6fJws2nlfqcw_cWUU"
+        },
+        {
+          "url": "https://www.courier-journal.com/story/sports/college/louisville/2026/12/01/louisville-uofl-cardinals-football-quarterback-lincoln-kienholz-2027-deal-negotiation-nil/93025387007/",
+          "title": "Louisville football retains quarterback Lincoln Kienholz for 2027, per report",
+          "publisher": "The Courier-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ5PqHhPvC5KLwumn9YC2wgwOoRvD7MF2z9kovotJcg38hCv26EACDuSF6BPk"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/lincoln-kienholz-return-louisville-2027-020912674.html",
+          "title": "Lincoln Kienholz will return to Louisville for 2027 season",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdT7uloiam04NXh5spCQI39BWltwxFoKdhveS0nwkyaIrrQjftKTAUikclzAY"
+        }
+      ]
+    },
+    {
+      "query": "klay thompson",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T02:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/giannis-antetokounmpo-says-miami-heat-190000075.html",
+        "https://www.sun-sentinel.com/2026/11/30/heats-klay-thompson-not-gaming-the-system-but-3-for-all-has-him-on-heels-of-ray-allen/",
+        "https://www.mavsmoneyball.com/mavericks-features-profiles/64212/klay-thompson-resurgence-miami-heat-after-two-subpar-years-with-mavericks-giannis-antetokounmpo"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRArc8FN5a097wqOSSyKUH0rdtaKhFbbqdxm9sKdqSeFvm3R9pw69nvI4po_Fo",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/giannis-antetokounmpo-says-miami-heat-190000075.html",
+          "title": "Giannis Antetokounmpo says Miami Heat have a player who's playing 'with a chip on his shoulder’ right now",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRArc8FN5a097wqOSSyKUH0rdtaKhFbbqdxm9sKdqSeFvm3R9pw69nvI4po_Fo"
+        },
+        {
+          "url": "https://www.sun-sentinel.com/2026/11/30/heats-klay-thompson-not-gaming-the-system-but-3-for-all-has-him-on-heels-of-ray-allen/",
+          "title": "Heat’s Klay Thompson not gaming the system, but 3-for-all has him on heels of Ray Allen",
+          "publisher": "Sun Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoFDaV4kJVADk5eeZotMu9Cj2Ks-wVWebSF26pSqJvsARCMRyeITa6vPbiA34"
+        },
+        {
+          "url": "https://www.mavsmoneyball.com/mavericks-features-profiles/64212/klay-thompson-resurgence-miami-heat-after-two-subpar-years-with-mavericks-giannis-antetokounmpo",
+          "title": "What’s behind Klay Thompson’s resurgence in Miami after two down years with the Mavericks?",
+          "publisher": "Mavs Moneyball",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdIIFr1jQMYHH1fxuSJiKrToAQVwqeen4d9CnuTGQjaAiusHlbIRFx2S5kC5o"
+        }
+      ]
+    },
+    {
+      "query": "marcus spears jr",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T02:30:00Z",
+      "related_news_urls": [
+        "https://www.statesman.com/sports/longhorns/mens-basketball/article/texas-freshmen-report-marcus-spears-tournament-22545694.php",
+        "https://www.yahoo.com/news/videos/texas-basketball-freshmen-marcus-spears-063320426.html",
+        "https://247sports.com/college/texas/longformarticle/what-i-learned-about-no-7-texas-mens-basketball-as-the-longhorns-won-the-rady-childrens-invitational-293561139/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpbXx_EkCTyqGJzM-thDRINZz-JHJ9mi1ujyulb6n0I0c3dVZqupmIVejUgns",
+      "image_credit": "Austin American-Statesman",
+      "news": [
+        {
+          "url": "https://www.statesman.com/sports/longhorns/mens-basketball/article/texas-freshmen-report-marcus-spears-tournament-22545694.php",
+          "title": "Texas basketball freshmen update: Marcus Spears Jr. shines, then struggles in San Diego",
+          "publisher": "Austin American-Statesman",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpbXx_EkCTyqGJzM-thDRINZz-JHJ9mi1ujyulb6n0I0c3dVZqupmIVejUgns"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/texas-basketball-freshmen-marcus-spears-063320426.html",
+          "title": "Texas Basketball Freshmen: Marcus Spears Jr. Shines, Then Struggles in San Diego.",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE5IC9fBfZbwi7u1IPC9RtOMFQD-2eftR7yqcZZLNsutac5l5Mzl7o5ygtI0U"
+        },
+        {
+          "url": "https://247sports.com/college/texas/longformarticle/what-i-learned-about-no-7-texas-mens-basketball-as-the-longhorns-won-the-rady-childrens-invitational-293561139/",
+          "title": "What I learned about No. 7 Texas men's basketball as the Longhorns won the Rady Children's Invitational",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBGqzECgKR68hiTc4ijjRuavgrKyQvcxhD7m4Lg1TvL270QUacOYnozZEiF1A"
+        }
+      ]
+    },
+    {
+      "query": "wake forest vs lsu",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T02:30:00Z",
+      "related_news_urls": [
+        "https://lsusports.net/news/2026/11/30/no-17-lsu-basketball-tigers-host-wake-forest-tuesday-in-secacc-challenge",
+        "https://www.nola.com/sports/lsu/lsu-basketball-wake-forest-acc-sec-challenge-will-wade/article_2078ecd6-de08-4680-ac7f-0cbd9223ee50.html",
+        "https://www.sportsgambler.com/betting-tips/basketball/wake-forest-demon-deacons-vs-lsu-tigers-prediction-odds-2026-12-01/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPJFKbSTIHQSbAyXXN7gApHbF6kAxWBgQBH0JrNpqA2uIudMhzCP0RVNKrjr8",
+      "image_credit": "LSUsports.net",
+      "news": [
+        {
+          "url": "https://lsusports.net/news/2026/11/30/no-17-lsu-basketball-tigers-host-wake-forest-tuesday-in-secacc-challenge",
+          "title": "No. 17 LSU Basketball Tigers Host Wake Forest Tuesday in SEC/ACC Challenge",
+          "publisher": "LSUsports.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPJFKbSTIHQSbAyXXN7gApHbF6kAxWBgQBH0JrNpqA2uIudMhzCP0RVNKrjr8"
+        },
+        {
+          "url": "https://www.nola.com/sports/lsu/lsu-basketball-wake-forest-acc-sec-challenge-will-wade/article_2078ecd6-de08-4680-ac7f-0cbd9223ee50.html",
+          "title": "LSU will play 3rd straight high-major opponent. Inside its matchup against Wake Forest.",
+          "publisher": "NOLA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMAKu7-4fR3wogTy9m5s7Rq5oiZIJKVdp2QN6CvW-HsdT9T1U2g2LzgNfrYO0"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/wake-forest-demon-deacons-vs-lsu-tigers-prediction-odds-2026-12-01/",
+          "title": "Wake Forest vs LSU Prediction, Picks & Odds | 01 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBLB9elsi5eXEC7UXfVphPWgbAHIFTHx6GY4ldMBo1daSRScGXdRQTGodUSi0"
+        }
+      ]
+    },
+    {
+      "query": "alec baldwin",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T02:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/alec-baldwin-tells-hilaria-stop-132904195.html",
+        "https://www.aol.com/articles/alec-hilaria-baldwin-poke-fun-172632000.html",
+        "https://www.bollywoodshaadis.com/articles/alec-baldwin-hilaria-baldwin-at-gotham-awards-2026-87190"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUT6JSDiEagbOBonXloV-IiYsIA62LCFPx8ofsZov4qbdO_suOz5EPtLFplY4",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/alec-baldwin-tells-hilaria-stop-132904195.html",
+          "title": "Alec Baldwin Tells Hilaria to 'Stop Being Rude' at Gotham Awards: Lip-Reading Expert Reveals",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUT6JSDiEagbOBonXloV-IiYsIA62LCFPx8ofsZov4qbdO_suOz5EPtLFplY4"
+        },
+        {
+          "url": "https://www.aol.com/articles/alec-hilaria-baldwin-poke-fun-172632000.html",
+          "title": "Alec and Hilaria Baldwin Poke Fun at Her Viral 'When I'm Talking, You're Not Talking' Moment: Watch",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSafZvUdMMib82WcpxBL3FE9yKCUl6zgBYJmhKWr45k8SjEpcWI6A8iSTFHKJY"
+        },
+        {
+          "url": "https://www.bollywoodshaadis.com/articles/alec-baldwin-hilaria-baldwin-at-gotham-awards-2026-87190",
+          "title": "Alec Baldwin Told His 26 Years Younger Wife To 'Stop Being Rude' On Red Carpet In Front Of Paps",
+          "publisher": "BollywoodShaadis",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9wVdKyYLxm98tFDzqLbmuYLxDb8AKjqfTLb4niJRXJI-HYdGqn3mlUkA8qOE"
+        }
+      ]
+    },
+    {
+      "query": "ozark",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T02:30:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/ozark-best-netflix-series/",
+        "https://www.5newsonline.com/article/news/politics/elections/tyler-williams-ozark-mayoral-race/527-52eb0101-2c16-4380-aeb0-0525f1e57238",
+        "https://www.ky3.com/2026/12/01/second-arrest-made-ozark-county-fatal-hit-and-run-investigation/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLyXU3STp7kFCrsPOIcVZWUMgLl8xbl-wffJk_GS0wHTV3AVySBl8q8lwmWKA",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/ozark-best-netflix-series/",
+          "title": "9 Years Later, This 44-Episode Crime Thriller Masterpiece Is Netflix's Best Show, Period",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLyXU3STp7kFCrsPOIcVZWUMgLl8xbl-wffJk_GS0wHTV3AVySBl8q8lwmWKA"
+        },
+        {
+          "url": "https://www.5newsonline.com/article/news/politics/elections/tyler-williams-ozark-mayoral-race/527-52eb0101-2c16-4380-aeb0-0525f1e57238",
+          "title": "Tyler Williams wins Ozark mayoral race",
+          "publisher": "5newsonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4zbjS3zN_8ZNVXEhMUOmkw_FPYZsl_0BbKZHFOCl-4Ju38V7JqYzJdbyrj3M"
+        },
+        {
+          "url": "https://www.ky3.com/2026/12/01/second-arrest-made-ozark-county-fatal-hit-and-run-investigation/",
+          "title": "Second arrest made in Ozark County fatal hit-and-run investigation",
+          "publisher": "KY3",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLkH4t-Znmfz0LLzbgeHppws94HmfIgGq-znI20vpgEbwyr616RCoqOon_Hmc"
         }
       ]
     }
