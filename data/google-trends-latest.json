@@ -3,17 +3,87 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T01:25:38.313801Z",
+  "checked_at": "2026-12-02T01:41:44.121209Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "taylor sheridan landman season 3 delay",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T01:20:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/tv/news/landman-season-3-cast-david-chokachi-guest-star-1236960875/",
+        "https://www.dallasnews.com/arts-entertainment/tv/article/landman-casts-scott-speedman-season-3-filming-22548349.php",
+        "https://www.limapagi.id/en/landman-yellowstone-production-ranch"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeDS_b_yYtFJy8M2e4C6zmWcatdZ9Pnj1pR8gaNJQPc0-IRbzIfAUbIr1e6ns",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/tv/news/landman-season-3-cast-david-chokachi-guest-star-1236960875/",
+          "title": "‘Landman’ Season 3 Adds ‘Baywatch’ Alum David Chokachi in Guest Star Role (EXCLUSIVE)",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeDS_b_yYtFJy8M2e4C6zmWcatdZ9Pnj1pR8gaNJQPc0-IRbzIfAUbIr1e6ns"
+        },
+        {
+          "url": "https://www.dallasnews.com/arts-entertainment/tv/article/landman-casts-scott-speedman-season-3-filming-22548349.php",
+          "title": "'Landman' casts Scott Speedman as Season 3 filming continues in North Texas",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN6h3Wzy09N-abgShaB1BjBZn1w6kT_uUZ1RTe6rFuh-vNedr7Cl1MksqGzR0"
+        },
+        {
+          "url": "https://www.limapagi.id/en/landman-yellowstone-production-ranch",
+          "title": "Landman Season 3 Films at Yellowstone Production Ranch",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH2n6fbrLZYOCRqpbFHmhvJyJegT2fKlpi1mB1BDtOTkCCm8vy_Q4VGs9Gsz8"
+        }
+      ]
+    },
+    {
+      "query": "steve forbes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T01:20:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/steveforbes/2026/12/01/mortal-decisions-for-our-safety/",
+        "https://1819news.com/news/item/troy-carico-the-failure-of-trumps-foreign-policy",
+        "https://www.pilotonline.com/2026/11/26/letters-for-nov-27-us-only-fighting-iran-war-to-achieve-a-tie/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBHyhMXtPD8HhWo_JuQC6TB3dd55aeVNiMFdyRrjshqibtPhj0neh3dsPLsXQ",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/steveforbes/2026/12/01/mortal-decisions-for-our-safety/",
+          "title": "Mortal Decisions For Our Safety",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBHyhMXtPD8HhWo_JuQC6TB3dd55aeVNiMFdyRrjshqibtPhj0neh3dsPLsXQ"
+        },
+        {
+          "url": "https://1819news.com/news/item/troy-carico-the-failure-of-trumps-foreign-policy",
+          "title": "Troy Carico: The failure of Trump's foreign policy | Alabama News",
+          "publisher": "1819 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy-0TT_G3_w3i-8HQBqtfZuFzQ9-FHujxYd9OIKN_LwPHS5qHUsqc0AkVdHfk"
+        },
+        {
+          "url": "https://www.pilotonline.com/2026/11/26/letters-for-nov-27-us-only-fighting-iran-war-to-achieve-a-tie/",
+          "title": "Letters for Nov. 27: US only fighting Iran war to achieve a tie",
+          "publisher": "The Virginian-Pilot",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7wXhcFSsS-MsiN8MgnvRaQwYMNnl46ZPEmgpkBMqksCFN7Xt8CVXgU45HogM"
+        }
+      ]
+    },
     {
       "query": "michigan basketball",
       "approx_searches": "2000+",
       "published_at": "2026-12-02T01:10:00Z",
       "related_news_urls": [
         "https://mgoblue.com/news/2026/11/28/mens-basketball-wolverines-to-return-to-crisler-center-to-host-mississippi-valley-state",
-        "https://sports.yahoo.com/mens-college-basketball/articles/know-michigans-unique-opponent-mississippi-224506000.html",
-        "https://www.on3.com/teams/michigan-wolverines/news/preview-and-prediction-michigan-basketball-vs-mississippi-valley-state/"
+        "https://umhoops.com/2026/12/01/game-9-mississippi-valley-state-at-michigan-preview/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/know-michigans-unique-opponent-mississippi-224506000.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH7IMZa3LoVSYbClJMrXzoYQJmahWbGePtYhWYnaIwyEQWrITuK88WnMpKOSU",
       "image_credit": "University of Michigan Athletics",
@@ -26,18 +96,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH7IMZa3LoVSYbClJMrXzoYQJmahWbGePtYhWYnaIwyEQWrITuK88WnMpKOSU"
         },
         {
+          "url": "https://umhoops.com/2026/12/01/game-9-mississippi-valley-state-at-michigan-preview/",
+          "title": "Game 9: Mississippi Valley State at Michigan Preview",
+          "publisher": "UM Hoops.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFu50T8c0PS8dRyoVrIjg8AdySvtpJHXCOrHWMcM-mBvyIDGxJq5GgyPeZCY0"
+        },
+        {
           "url": "https://sports.yahoo.com/mens-college-basketball/articles/know-michigans-unique-opponent-mississippi-224506000.html",
           "title": "Get To Know Michigan's Unique Opponent: Mississippi Valley State",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQww9hHAqvOcqA8F_o2ztaDgHfwOn5YC4uOQ7X3lrbH009tVvXeWrb9f4JmA7Q"
+        }
+      ]
+    },
+    {
+      "query": "alcorn state vs iowa state",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T01:10:00Z",
+      "related_news_urls": [
+        "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-mens/2026/12/01/iowa-state-basketball-alcorn-state-live-game-updates-tv-channel-cyclones--live/93028901007/",
+        "https://www.accuscore.com/game/cmx43nuo3xdnyr001izwaprrt",
+        "https://www.foxsports.com/articles/cbk/thomas-leads-alcorn-state-against-iowa-state"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqxZpFIVPm8JVM8bCaIvjxAe8IZFBA8tURTg1qdS8gheMk--OP78kuW9mlEJQ",
+      "image_credit": "The Des Moines Register",
+      "news": [
+        {
+          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-mens/2026/12/01/iowa-state-basketball-alcorn-state-live-game-updates-tv-channel-cyclones--live/93028901007/",
+          "title": "Iowa State basketball vs. Alcorn State live game updates, TV channel",
+          "publisher": "The Des Moines Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqxZpFIVPm8JVM8bCaIvjxAe8IZFBA8tURTg1qdS8gheMk--OP78kuW9mlEJQ"
         },
         {
-          "url": "https://www.on3.com/teams/michigan-wolverines/news/preview-and-prediction-michigan-basketball-vs-mississippi-valley-state/",
-          "title": "Preview and prediction: Michigan basketball vs. Mississippi Valley State",
-          "publisher": "On3",
+          "url": "https://www.accuscore.com/game/cmx43nuo3xdnyr001izwaprrt",
+          "title": "Alcorn State vs Iowa State Prediction (Dec 1): Iowa State 100% — Odds & Live Score",
+          "publisher": "AccuScore",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGI4cvZO_A4VN2DXVT4gfWbdCjbaXVrfXToyA0pJg69D0cnYcf8nLKCOJLFzw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7xPilskSwZu0ArQHtUfsxIhZyLTbcLsOMBZf3Q-rUl5AGspwFpCkzzikMQA8"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/thomas-leads-alcorn-state-against-iowa-state",
+          "title": "Thomas leads Alcorn State against Iowa State",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
         }
       ]
     },
@@ -77,41 +182,6 @@
       ]
     },
     {
-      "query": "alcorn state vs iowa state",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T01:10:00Z",
-      "related_news_urls": [
-        "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-mens/2026/12/01/iowa-state-basketball-alcorn-state-live-game-updates-tv-channel-cyclones--live/93028901007/",
-        "https://www.covers.com/sport/basketball/ncaab/matchup/383730/picks",
-        "https://www.accuscore.com/game/cmx43nuo3xdnyr001izwaprrt"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqxZpFIVPm8JVM8bCaIvjxAe8IZFBA8tURTg1qdS8gheMk--OP78kuW9mlEJQ",
-      "image_credit": "The Des Moines Register",
-      "news": [
-        {
-          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/basketball-mens/2026/12/01/iowa-state-basketball-alcorn-state-live-game-updates-tv-channel-cyclones--live/93028901007/",
-          "title": "Iowa State basketball vs. Alcorn State live game updates, TV channel",
-          "publisher": "The Des Moines Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqxZpFIVPm8JVM8bCaIvjxAe8IZFBA8tURTg1qdS8gheMk--OP78kuW9mlEJQ"
-        },
-        {
-          "url": "https://www.covers.com/sport/basketball/ncaab/matchup/383730/picks",
-          "title": "Alcorn State Braves vs Iowa State Cyclones Picks, Prop Bets For December 01, 2026 - NCAAB Predictions",
-          "publisher": "Covers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJT9U9bStZMS6uk372VujUCejUihfvZsrb4fU77DhcMIMhdO0XggxjfqkZqwQ"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmx43nuo3xdnyr001izwaprrt",
-          "title": "Alcorn State vs Iowa State Prediction (Dec 1): Iowa State 100% — Odds & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7xPilskSwZu0ArQHtUfsxIhZyLTbcLsOMBZf3Q-rUl5AGspwFpCkzzikMQA8"
-        }
-      ]
-    },
-    {
       "query": "cillian murphy",
       "approx_searches": "500+",
       "published_at": "2026-12-02T01:10:00Z",
@@ -147,8 +217,78 @@
       ]
     },
     {
+      "query": "north carolina basketball coach",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T01:10:00Z",
+      "related_news_urls": [
+        "https://www.bestofarkansassports.com/arkansas-football-bobby-petrino-north-carolina-bill-belichick-arkansas-state-interview/",
+        "https://keepingitheel.com/bobby-petrino-being-linked-to-a-head-coaching-vacancy-in-concerning-news-for-unc",
+        "https://goheels.com/news/2026/11/30/mens-basketball-hosting-arkansas-tuesday-night-in-sec-acc-challenge"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf2rtUgyXwxsTgSC58UQzoMllkkBkbJqJ8X9K9RXaRIER7KpU0mCCB5c9NNWM",
+      "image_credit": "Best of Arkansas Sports",
+      "news": [
+        {
+          "url": "https://www.bestofarkansassports.com/arkansas-football-bobby-petrino-north-carolina-bill-belichick-arkansas-state-interview/",
+          "title": "Petrino’s Interview For Head Coach Position Puts A Second Return To Arkansas Firmly On Table",
+          "publisher": "Best of Arkansas Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf2rtUgyXwxsTgSC58UQzoMllkkBkbJqJ8X9K9RXaRIER7KpU0mCCB5c9NNWM"
+        },
+        {
+          "url": "https://keepingitheel.com/bobby-petrino-being-linked-to-a-head-coaching-vacancy-in-concerning-news-for-unc",
+          "title": "Bobby Petrino being linked to a head coaching vacancy in concerning news for UNC",
+          "publisher": "Keeping It Heel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmRQBYMXp4fZ5jbQ67wmLy_HyuE2KT8p_MbpDMTGGkVbGJrCUPlA_aT_U3ouo"
+        },
+        {
+          "url": "https://goheels.com/news/2026/11/30/mens-basketball-hosting-arkansas-tuesday-night-in-sec-acc-challenge",
+          "title": "Men's Basketball Hosting Arkansas Tuesday Night In SEC/ACC Challenge - University of North Carolina Athletics",
+          "publisher": "University of North Carolina Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHdU1kZ5XskPn1qGTHDRYQ88vtDYFAoZeLLgGndmsHuWPNJWXLNx4mJvltYC4"
+        }
+      ]
+    },
+    {
+      "query": "top 5 news",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T01:10:00Z",
+      "related_news_urls": [
+        "https://www.boxing247.com/boxing-news/devin-haney-names-himself-number-one-pound-for-pound-after-two-fights-in-two-years/311562",
+        "https://boxingnewsonline.net/news/devin-haney-top-5-p4p/",
+        "https://boxingnewsonline.net/news/haney-on-who-gives-him-competitive-fight/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcb4iiSDl9bJlToK0CDToDmlcEIB4QcF8RfOLiLAdjVWcR0UsLUXU4FD5ut_4",
+      "image_credit": "Boxing News 24/7",
+      "news": [
+        {
+          "url": "https://www.boxing247.com/boxing-news/devin-haney-names-himself-number-one-pound-for-pound-after-two-fights-in-two-years/311562",
+          "title": "Inactive Devin Haney Puts Himself Above Inoue And Bivol",
+          "publisher": "Boxing News 24/7",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcb4iiSDl9bJlToK0CDToDmlcEIB4QcF8RfOLiLAdjVWcR0UsLUXU4FD5ut_4"
+        },
+        {
+          "url": "https://boxingnewsonline.net/news/devin-haney-top-5-p4p/",
+          "title": "Devin Haney names his top 5 pound-for-pound fighters with no room for Shakur Stevenson",
+          "publisher": "Boxing News Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgjTtK2z0xDr8H7URUOnubYf-BlQuTbMSdTrGDVO8n5huTz4frN9j42Pvs8jI"
+        },
+        {
+          "url": "https://boxingnewsonline.net/news/haney-on-who-gives-him-competitive-fight/",
+          "title": "Devin Haney names the one fighter he believes can give him a competitive fight",
+          "publisher": "Boxing News Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXB4Dz2jVEBjGuCjgp5n2ppkKQy0LGRdCGsse-6slPbgQkCEVeRriIZzrYmAo"
+        }
+      ]
+    },
+    {
       "query": "clippers vs suns",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-02T01:00:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/nba/articles/game-preview-suns-chance-stop-210000067.html",
@@ -188,7 +328,7 @@
       "related_news_urls": [
         "https://www2.ljworld.com/sports/ku-mens-basketball/2026/nov/30/preview-ku-to-be-without-stokes-as-it-hosts-northern-iowa/",
         "https://247sports.com/college/kansas/article/kansas-basketball-press-conference-northern-iowa-293646620/",
-        "https://www.nytimes.com/athletic/7828550/2026/12/01/northern-iowa-vs-kansas-stream-how-to-watch-dec-1/"
+        "https://bvmsports.com/2026/11/30/uni-basketball-visits-no-9-kansas-in-first-meeting-since-2010/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6MH054Dm4_p0VpE-L9_YEyi6lPYsnR0EfdrpkM4nJSjVDfaCDaCuHrL6HKLQ",
       "image_credit": "Lawrence Journal-World",
@@ -208,151 +348,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkpJO_yyzZARbGlC2B0so2o2Z8SdXhtHBIr2lxthBDkFfF0Au25NQX9t_gJc8"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7828550/2026/12/01/northern-iowa-vs-kansas-stream-how-to-watch-dec-1/",
-          "title": "How to watch Northern Iowa vs. Kansas men’s basketball: TV channel and streaming options for December 1",
-          "publisher": "The New York Times",
+          "url": "https://bvmsports.com/2026/11/30/uni-basketball-visits-no-9-kansas-in-first-meeting-since-2010/",
+          "title": "UNI Basketball Visits No. 9 Kansas in First Meeting Since 2010",
+          "publisher": "BVM Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlxSTsrJn8nMzWonLkt8disP-DsTGhn2xhE7Co9wYfy1j9L6_yq68uBViEELY"
-        }
-      ]
-    },
-    {
-      "query": "rutgers vs indiana",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T01:00:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/indiana/longformarticle/scouting-report-preview-no-19-indiana-basketball-vs-rutgers-293684510/",
-        "https://www.thedailyhoosier.com/iu-basketball-gameday-essentials-hoosiers-host-rutgers-to-open-big-ten-play/",
-        "https://www.insidethehall.com/2026/11/30/game-9-iu-basketball-vs-rutgers-preview/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRefgakic9R_f6akWO59XCQTkRX6xiMKT0nA8ovNYZAox1R7o_5R5w4LK88a_A",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/indiana/longformarticle/scouting-report-preview-no-19-indiana-basketball-vs-rutgers-293684510/",
-          "title": "Scouting report & preview: No. 19 Indiana basketball vs. Rutgers",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRefgakic9R_f6akWO59XCQTkRX6xiMKT0nA8ovNYZAox1R7o_5R5w4LK88a_A"
-        },
-        {
-          "url": "https://www.thedailyhoosier.com/iu-basketball-gameday-essentials-hoosiers-host-rutgers-to-open-big-ten-play/",
-          "title": "IU basketball gameday essentials: Hoosiers host Rutgers to open Big Ten play",
-          "publisher": "The Daily Hoosier",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnyf6d4lthlWcZM8vjH3WHfeecjFhke37m-8Y5skbycX7GsMCG76buKlKVi_Y"
-        },
-        {
-          "url": "https://www.insidethehall.com/2026/11/30/game-9-iu-basketball-vs-rutgers-preview/",
-          "title": "Game 9: IU basketball vs. Rutgers preview",
-          "publisher": "Inside the Hall",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQII0PXxnaAtzXQewmQd9NuFnCFLCBu4Ep8S9UrsA1Rx6Mf2_vaYTf1k6AcdjM"
-        }
-      ]
-    },
-    {
-      "query": "ty jerome",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T01:00:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25540058-darryn-peterson-didnt-even-know-who-ty-jerome-was-45-point-game-grizzlies-vs-jazz",
-        "https://sports.yahoo.com/nba/articles/utah-jazz-rookie-darryn-peterson-210003029.html",
-        "https://www.yardbarker.com/nba/articles/darryn_peterson_reveals_his_welcome_to_the_nba_moment/s1_17615_44647580"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRECbUlxYXaBcXjJ2HzKC68NTXFh-MDKdw8v-R_Abpg6Y7PNR-i3jc6XcZ7YtE",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25540058-darryn-peterson-didnt-even-know-who-ty-jerome-was-45-point-game-grizzlies-vs-jazz",
-          "title": "Darryn Peterson 'Didn't Even Know' Who Ty Jerome Was Before 45-Point Game for Grizzlies vs. Jazz",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRECbUlxYXaBcXjJ2HzKC68NTXFh-MDKdw8v-R_Abpg6Y7PNR-i3jc6XcZ7YtE"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/utah-jazz-rookie-darryn-peterson-210003029.html",
-          "title": "Utah Jazz Rookie Darryn Peterson Had Hilarious Admission About NBA Debut",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAQh-HMSzJ0CTelix1EUy6auyOIP5vQCimlUDLh0rWByPyaru6RHwl0eEuu2c"
-        },
-        {
-          "url": "https://www.yardbarker.com/nba/articles/darryn_peterson_reveals_his_welcome_to_the_nba_moment/s1_17615_44647580",
-          "title": "Darryn Peterson Reveals His Welcome-to-the-NBA Moment",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLMlkGhlIr7_fVCc3tqpJOWM72TqL8UsFuEZk75PGO8UjI4JIao5eTBI1VBo"
-        }
-      ]
-    },
-    {
-      "query": "kelly osbourne sid wilson split",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T01:00:00Z",
-      "related_news_urls": [
-        "https://globalnews.ca/news/12171887/kelly-osbourne-reveals-why-ended-sid-wilson-engagement/",
-        "https://www.vice.com/en/article/kelly-osbourne-breaks-silence-on-split-from-former-slipknot-member-sid-wilson/",
-        "https://people.com/kelly-osbourne-reveals-why-she-split-from-sid-wilson-rare-relationship-comment-12284803"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUDuOVBPQ_qx4-eWEU1_7ekhMxRj45t-1L3bAlrcClrkmgzXCeBG5ihbZnuIs",
-      "image_credit": "Global News",
-      "news": [
-        {
-          "url": "https://globalnews.ca/news/12171887/kelly-osbourne-reveals-why-ended-sid-wilson-engagement/",
-          "title": "Kelly Osbourne reveals why she ended engagement with Sid Wilson",
-          "publisher": "Global News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUDuOVBPQ_qx4-eWEU1_7ekhMxRj45t-1L3bAlrcClrkmgzXCeBG5ihbZnuIs"
-        },
-        {
-          "url": "https://www.vice.com/en/article/kelly-osbourne-breaks-silence-on-split-from-former-slipknot-member-sid-wilson/",
-          "title": "Kelly Osbourne Breaks Silence on Split From Former Slipknot Member Sid Wilson",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb5oLGLJYv7im04gOfozOPaNTYwEdDS_DCBU1CH9yzDpVQvei7LOM8QQV7VtY"
-        },
-        {
-          "url": "https://people.com/kelly-osbourne-reveals-why-she-split-from-sid-wilson-rare-relationship-comment-12284803",
-          "title": "Kelly Osbourne Makes Rare Comment About Why She and Sid Wilson Split, Says the Relationship ‘Wasn’t Healthy’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTveFiLx7m3ocvgc6BEE7eTYOdvOQ8bDC2l9K_xTQJOZWA2vIZnABj0wtwuYY4"
-        }
-      ]
-    },
-    {
-      "query": "cedric coward",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T01:00:00Z",
-      "related_news_urls": [
-        "https://www.fanduel.com/research/nba/player-news/game-updates/dominick-barlow-and-76ers-play-grizzlies-on-december-1-2026",
-        "https://www.fubo.tv/news/nba/memphis-grizzlies-at-philadelphia-76ers-where-to-watch-stream-info-tv-channel-and-live-updates-december-01-2026/",
-        "https://www.delawareonline.com/story/sports/nba/76ers/2026/12/01/what-channel-are-sixers-on-tonight-what-time-are-sixers-tonight-will-lebron-play-tonight-grizzlies/93036307007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRY__0NE4AKL8cgD69htlKJHqxZELInKH8Y3712mnsWPFq2_PpN46bM0jL4rZ4",
-      "image_credit": "FanDuel",
-      "news": [
-        {
-          "url": "https://www.fanduel.com/research/nba/player-news/game-updates/dominick-barlow-and-76ers-play-grizzlies-on-december-1-2026",
-          "title": "Dominick Barlow And 76ers Take On Grizzlies On Dec. 1",
-          "publisher": "FanDuel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRY__0NE4AKL8cgD69htlKJHqxZELInKH8Y3712mnsWPFq2_PpN46bM0jL4rZ4"
-        },
-        {
-          "url": "https://www.fubo.tv/news/nba/memphis-grizzlies-at-philadelphia-76ers-where-to-watch-stream-info-tv-channel-and-live-updates-december-01-2026/",
-          "title": "Memphis Grizzlies at Philadelphia 76ers - Where to Watch, Stream Info, TV Channel, and Live Updates (December 01, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmP8XcQbOyJfBu8mka1bh6Nn9zoi0tHh4To3vn72algDxieuI-Td5lgDmMuEQ"
-        },
-        {
-          "url": "https://www.delawareonline.com/story/sports/nba/76ers/2026/12/01/what-channel-are-sixers-on-tonight-what-time-are-sixers-tonight-will-lebron-play-tonight-grizzlies/93036307007/",
-          "title": "What channel are Sixers on tonight? Will LeBron James play tonight?",
-          "publisher": "Delawareonline.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTquttO54-WyfBXZeUVUSZVAEZdj96xrXmbU4LWXLwOGCFUgiab2aNgg3nXIYs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5CaUiCZBuIfhxQk4GZBje3S1D4dq1tCfZA8_yjcT7Y2onChIqfcWJguBvyXg"
         }
       ]
     }
