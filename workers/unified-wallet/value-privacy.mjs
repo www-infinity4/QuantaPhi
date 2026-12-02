@@ -50,7 +50,9 @@ export function canTransfer(r) {
 }
 
 export function publicReceipt(r) {
-    const status = eligibility(r);
+    const status = ['GITS','BUBBLE_BIT'].includes(r?.asset)
+        ? eligibility(r)
+        : 'invalid';
 
     return {
         asset: ['GITS','BUBBLE_BIT'].includes(r?.asset)
