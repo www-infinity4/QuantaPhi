@@ -3,52 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T19:33:49.966247Z",
+  "checked_at": "2026-12-02T20:02:05.289209Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "como vs cremonese",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T19:10:00Z",
+      "query": "jk dobbins",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T19:40:00Z",
       "related_news_urls": [
-        "https://www.sportsmole.co.uk/football/como/coppa-italia/preview/como-vs-cremonese-prediction-team-news-lineups_610226.html",
-        "https://sport.quotidiano.net/en/calcio/cremonese/lultimo-incrocio-pecchia-ha-la-bbfc6ba9",
-        "https://m.dongqiudi.com/en/news/292470"
+        "https://www.9news.com/article/sports/nfl/denver-broncos/mike-klis/denver-broncos-jk-dobbins-suspension/73-a77cc08a-687d-4131-b39c-502a36714e66",
+        "https://sports.yahoo.com/nfl/articles/broncos-terminate-rb-contract-ahead-000126613.html",
+        "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/01/nfl-broncos-rb-decision-after-jk-dobbins-return/93000416007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNR7gW5rpwHGuQDh6IIaT4lez_zdA4SZiFGbpkXctGGBlnenBQ06uaFSIp6I0",
-      "image_credit": "Sports Mole",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkoFeXSCL4DkogvwMimBi-29U8obUcJ1bLh70pQjV-c_kdM_Sekjf7LzCTGUY",
+      "image_credit": "9News",
       "news": [
         {
-          "url": "https://www.sportsmole.co.uk/football/como/coppa-italia/preview/como-vs-cremonese-prediction-team-news-lineups_610226.html",
-          "title": "Preview: Como vs Cremonese - prediction, team news, lineups",
-          "publisher": "Sports Mole",
+          "url": "https://www.9news.com/article/sports/nfl/denver-broncos/mike-klis/denver-broncos-jk-dobbins-suspension/73-a77cc08a-687d-4131-b39c-502a36714e66",
+          "title": "Dobbins officially suspended without pay",
+          "publisher": "9News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNR7gW5rpwHGuQDh6IIaT4lez_zdA4SZiFGbpkXctGGBlnenBQ06uaFSIp6I0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkoFeXSCL4DkogvwMimBi-29U8obUcJ1bLh70pQjV-c_kdM_Sekjf7LzCTGUY"
         },
         {
-          "url": "https://sport.quotidiano.net/en/calcio/cremonese/lultimo-incrocio-pecchia-ha-la-bbfc6ba9",
-          "title": "THE LAST CROSSROADS. Pecchia's focus is on the championship, but he doesn't want to be a walk-on.",
-          "publisher": "QS Quotidiano Sportivo",
+          "url": "https://sports.yahoo.com/nfl/articles/broncos-terminate-rb-contract-ahead-000126613.html",
+          "title": "Broncos Terminate RB Contract Ahead of JK Dobbins' Return",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJr-8vsJ_QziCiMouIADdOkL5gC7iyszA24E_BDtcpnC_156sHhtDzUbCssF4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZdSUX8isaepscQaEGuZlkXjaR8sKuh7IGSQOm1T1qsdT1MilvLoyL6YAbvSk"
         },
         {
-          "url": "https://m.dongqiudi.com/en/news/292470",
-          "title": "Como vs Cremonese Asian Handicap & Odds Prediction: Como -2 line",
+          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/01/nfl-broncos-rb-decision-after-jk-dobbins-return/93000416007/",
+          "title": "Broncos have to make a decision at running back after reinstating J.K. Dobbins",
+          "publisher": "Broncos Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSG8i-Q8dfluXzSEsIu2aSy43vZYaittgg5cuhwUhYBFZIEmz5AVfTzBZoS4AU"
+        }
+      ]
+    },
+    {
+      "query": "premier league schedule",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T19:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt",
+        "https://www.premierleague.com/en/news/4777333/ten-key-questions-for-matchweek-13-fixtures-in-2026-27-premier-league-season",
+        "https://www.nytimes.com/athletic/7825004/2026/12/01/premier-league-predictions-gw13/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-R3TD0RB-8g--bSr9QYe_7JawLdPV6CWH2i1fW5jYL02eKNbhEWDzZgJ2378",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt",
+          "title": "Premier League: Eight matches with Chelsea, Arsenal, Man City & Man Utd in action",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-R3TD0RB-8g--bSr9QYe_7JawLdPV6CWH2i1fW5jYL02eKNbhEWDzZgJ2378"
+        },
+        {
+          "url": "https://www.premierleague.com/en/news/4777333/ten-key-questions-for-matchweek-13-fixtures-in-2026-27-premier-league-season",
+          "title": "Ten KEY questions for Matchweek 13's fixtures",
+          "publisher": "Premier League",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4nQ4mljBcdrEa9-y8RrufbRtINa6HVhYj4jaMzOPquJRf4dpz7_LAMxM9qKo"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7825004/2026/12/01/premier-league-predictions-gw13/",
+          "title": "Premier League predictions: Newcastle vs Man Utd, Liverpool vs Sunderland and the rest of GW13",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrkus635V8AA__UFov4CZxjLf7_NB342TJxMQmWGG1MEJbUH_OrIzQ20Aa-w8"
+        }
+      ]
+    },
+    {
+      "query": "arda güler",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T19:30:00Z",
+      "related_news_urls": [
+        "https://m.dongqiudi.com/tr/news/306168",
+        "https://www.hurriyet.com.tr/sporarena/canli-anlatim-real-sociedad-real-madrid-maci-arda-guler-ilk-11de-43398055",
+        "https://twaslnews1.twaslnews.com/8691651/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5TjHX_--J4SavP7EE68sXu49x8ten8iMyGEh---OcjRUlvFS6owDzxJjuVq8",
+      "image_credit": "懂球帝",
+      "news": [
+        {
+          "url": "https://m.dongqiudi.com/tr/news/306168",
+          "title": "Konaté, sağ baldırındaki zorlanma nedeniyle Real Sociedad deplasmanında yok",
           "publisher": "懂球帝",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxrOV_GgO3MDvfGg-b7jG7UZaIZ8vEpcCAnmQT1L3G0XKHFSruwgLG2C_gf0E"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5TjHX_--J4SavP7EE68sXu49x8ten8iMyGEh---OcjRUlvFS6owDzxJjuVq8"
+        },
+        {
+          "url": "https://www.hurriyet.com.tr/sporarena/canli-anlatim-real-sociedad-real-madrid-maci-arda-guler-ilk-11de-43398055",
+          "title": "Canlı anlatım: Real Sociedad - Real Madrid maçı (Arda Güler ilk 11'de!)",
+          "publisher": "Hürriyet",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhaPSJud_h5wBgIFRfWeZvK4DtXpbvwsWZcJ0-tehYSdMr0v7Ixs5FvJlknBc"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/8691651/",
+          "title": "6 galibiyet ve 7 gol: Mourinho ile Mbappe favori kurbanlarının peşinde",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7lxI5U4-16CIMTY8l_xRUzi1dC0mxfIitmDjaqOm19xQtSxuGCLn3SdI9j1Q"
+        }
+      ]
+    },
+    {
+      "query": "brock horner",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T19:30:00Z",
+      "related_news_urls": [
+        "https://www.gulfcoastnewsnow.com/article/brock-horner-guilty-peace-river-boat-confrontation/74591362",
+        "https://www.yahoo.com/news/us/articles/trial-begins-florida-captain-viral-022644740.html",
+        "https://www.winknews.com/news/charlotte/new-video-gives-punta-gorda-jury-another-view-of-brock-horner-boat-case/article_5dd48618-c756-4ea7-9472-a94be46a19c3.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgvhYtOW-7zQ9bJhVRbTSr6UJGdUDl2LWXrPDP6nc-R47OOub0LbilNsFY4mw",
+      "image_credit": "Gulf Coast News and Weather",
+      "news": [
+        {
+          "url": "https://www.gulfcoastnewsnow.com/article/brock-horner-guilty-peace-river-boat-confrontation/74591362",
+          "title": "Breaking News: Charter captain Brock Horner convicted of burglary, assault in viral Peace River boat confrontation",
+          "publisher": "Gulf Coast News and Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgvhYtOW-7zQ9bJhVRbTSr6UJGdUDl2LWXrPDP6nc-R47OOub0LbilNsFY4mw"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/trial-begins-florida-captain-viral-022644740.html",
+          "title": "Trial begins for Florida captain in viral confrontation with fisherman",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGE4g79fzGJfCpwNifj590rHYqvN80kQG9Rp3Fs-EN86I_ehJ-XiBQunerKx4"
+        },
+        {
+          "url": "https://www.winknews.com/news/charlotte/new-video-gives-punta-gorda-jury-another-view-of-brock-horner-boat-case/article_5dd48618-c756-4ea7-9472-a94be46a19c3.html",
+          "title": "New video gives Punta Gorda jury another view of Brock Horner boat case",
+          "publisher": "WINK News - Southwest Florida",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKfVnSlna_8tnb2eWCO6t0-m0AYioQJAKCOODZpHxLifnI4CP1gcxfda-eOEM"
+        }
+      ]
+    },
+    {
+      "query": "newcastle vs man utd",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-02T19:20:00Z",
+      "related_news_urls": [
+        "https://www.skysports.com/football/live-blog/13618457/newcastle-vs-man-utd-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+        "https://www.manutd.com/en/news/predictions-who-replaces-maguire-at-newcastle-dec-2026",
+        "https://www.espn.com/soccer/story/_/id/50665634/newcastle-man-united-live-premier-league-updates"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFhNgdG5ytpy_rKQ_-28Ge6y9MHO6-PSN_lRyjS48tdX0ZLMBm2ris59-1dzo",
+      "image_credit": "Sky Sports",
+      "news": [
+        {
+          "url": "https://www.skysports.com/football/live-blog/13618457/newcastle-vs-man-utd-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+          "title": "Newcastle vs Man Utd LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFhNgdG5ytpy_rKQ_-28Ge6y9MHO6-PSN_lRyjS48tdX0ZLMBm2ris59-1dzo"
+        },
+        {
+          "url": "https://www.manutd.com/en/news/predictions-who-replaces-maguire-at-newcastle-dec-2026",
+          "title": "Predictions: Who replaces Maguire at Newcastle?",
+          "publisher": "Manchester United",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrG4Se_ReTD12rlVyZwauJAtILh_rLaRGWaevOYpNmEW79K-3Rydl2u2YGDg"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50665634/newcastle-man-united-live-premier-league-updates",
+          "title": "Newcastle vs. Man United LIVE: Premier League score, updates and commentary",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCzQvqspONZIFyih9_RU68T9bNTiGW4RTQZLWVjcUE6UmW3PswkbD1N9k4J58"
+        }
+      ]
+    },
+    {
+      "query": "brentford vs arsenal",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-02T19:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t",
+        "https://www.arsenal.com/news/team-news-saliba-back-in-as-one-of-five-changes-avLkm6A5J4OX",
+        "https://www.skysports.com/football/live-blog/13618433/brentford-vs-arsenal-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjYlxkLAiSxNAkyFxcQffj6umM8ixjcwCpa1ejzekE9u7OS25hVGn-j_H7ggY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t",
+          "title": "Liverpool vs Sunderland: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjYlxkLAiSxNAkyFxcQffj6umM8ixjcwCpa1ejzekE9u7OS25hVGn-j_H7ggY"
+        },
+        {
+          "url": "https://www.arsenal.com/news/team-news-saliba-back-in-as-one-of-five-changes-avLkm6A5J4OX",
+          "title": "Team news: Saliba back in as one of five changes",
+          "publisher": "Arsenal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkVaqqbm1_OtoljFUNCyHeyf2rRJut-xDpEFlc3z9wtHekTppEmWYFQDefB94"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13618433/brentford-vs-arsenal-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+          "title": "Brentford vs Arsenal LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBgnuh0nPEtNfCObm2l0_vlpUzMUazIGHgwnR8QoOKjf1dE8lroIoY2A_YfzM"
+        }
+      ]
+    },
+    {
+      "query": "aston villa vs everton",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T19:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c34gnwqjxje2t",
+        "https://www.skysports.com/football/live-blog/13618426/aston-villa-vs-everton-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+        "https://sports.yahoo.com/articles/why-one-everton-star-open-120000060.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSiu8Qxcp8cnrD0eSdd6yYb8LQ2_XpVNcAdykzv2bB6wGAM0Bd0POnM7GacPY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c34gnwqjxje2t",
+          "title": "Aston Villa vs Everton: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSiu8Qxcp8cnrD0eSdd6yYb8LQ2_XpVNcAdykzv2bB6wGAM0Bd0POnM7GacPY"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13618426/aston-villa-vs-everton-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+          "title": "Aston Villa vs Everton LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUKlRbfIBrq5yxsOiyfV1kfxE59AM6-Vl41tKeGNcvgD4Eu4l8r4Zy2PifiBs"
+        },
+        {
+          "url": "https://sports.yahoo.com/articles/why-one-everton-star-open-120000060.html",
+          "title": "Why one Everton star will open floodgates for Aston Villa - David Moyes powerless to stop it",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM3AA9s4NTXiGyxwpVOg0HxKu_YsSg0Z4Xbu7V8BYI5ZTd5eTeF_2LpbZ3tQQ"
+        }
+      ]
+    },
+    {
+      "query": "bournemouth vs brighton",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T19:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c6x2wjl9m9y0t",
+        "https://www.skysports.com/football/live-blog/13618439/bournemouth-vs-brighton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+        "https://www.tufutbolero.com/en/news/bournemouth-brighton-bournemouth-arrive-with-four-absences-fe80d3"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyIsOUvxJfcMCSr1JbonwMPDuN7Tq2js3OMKDr3OZgzAFNYfv5lD3_LrebEQM",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c6x2wjl9m9y0t",
+          "title": "Bournemouth vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyIsOUvxJfcMCSr1JbonwMPDuN7Tq2js3OMKDr3OZgzAFNYfv5lD3_LrebEQM"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13618439/bournemouth-vs-brighton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "title": "Bournemouth vs Brighton LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR575rLZzlJieI8k6owdjNaa94u_jKWA8_2kwN28Fr3kQkYXzjgzUxzkvrqoSk"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/bournemouth-brighton-bournemouth-arrive-with-four-absences-fe80d3",
+          "title": "Bournemouth-Brighton: Bournemouth arrive with four absences",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQupYMJe7FwYj7O0JCqivZvF3JtmYjd1a_gMYMvpVfiDdm3FRqmOnUVJQcUWQI"
         }
       ]
     },
     {
       "query": "arnold schwarzenegger heather milligan nyc",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-02T19:10:00Z",
       "related_news_urls": [
         "https://www.eonline.com/news/1438551/arnold-schwarzenegger-has-rare-nyc-outing-with-heather-milligan",
         "https://www.hellomagazine.com/celebrities/938502/arnold-schwarzenegger-heather-milligan-rare-red-carpet-appearance/",
-        "https://www.dailymail.com/tvshowbiz/article-16336827/Arnold-Schwarzenegger-79-cozies-younger-girlfriend-Heather-Milligan-52-dinner-date-NYC.html"
+        "https://twaslnews1.twaslnews.com/8707888/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxZ6ggt2hfIMUQ6nQDh88nvYBE21aXBcwJomVHJ051pdvwjJZbq7MAsBo6SAY",
       "image_credit": "E! News",
@@ -68,291 +313,46 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGS8ZqvX17Aa4x83Fucuezc5gXrXNakGngsH3GStdZOx2S2qRbIDEUOtmv9aY"
         },
         {
-          "url": "https://www.dailymail.com/tvshowbiz/article-16336827/Arnold-Schwarzenegger-79-cozies-younger-girlfriend-Heather-Milligan-52-dinner-date-NYC.html",
-          "title": "Arnold Schwarzenegger, 79, cozies up with younger girlfriend Heather Milligan, 52, during dinner date in NYC",
-          "publisher": "Daily Mail",
+          "url": "https://twaslnews1.twaslnews.com/8707888/",
+          "title": "Arnold Schwarzenegger Heather Milligan Nyc: rare Dec. 1 premiere date",
+          "publisher": "شبكة تواصل الإخبارية",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKtXdlWwBoCsoTvbsVBcUv_LBAs29KRXmNseZJDoCeKW-feEbDjZ7EAV6H40s"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMU6u-RdZ3oQ3hZQwggnTGX0TAZnxQWfEGm1Z8GfrzSTpdXe9Cob_lCoV377g"
         }
       ]
     },
     {
-      "query": "doodle",
-      "approx_searches": "500+",
+      "query": "como vs cremonese",
+      "approx_searches": "1000+",
       "published_at": "2026-12-02T19:10:00Z",
       "related_news_urls": [
-        "https://www.fmprc.gov.cn/eng/xw/wjbxw/202612/t20261202_12071797.html",
-        "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-arab-emirates-national-day-2",
-        "https://www.globaltimes.cn/page/202612/1375503.shtml"
+        "https://sports.yahoo.com/soccer/articles/coppa-italia-round-16-liveblog-190500592.html",
+        "https://sport.quotidiano.net/en/calcio/cremonese/lultimo-incrocio-pecchia-ha-la-bbfc6ba9",
+        "https://m.dongqiudi.com/en/news/292470"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReN1eptqxwz4_v9z8UQ__8XZTmfcFNfWoYxBJO_bzXiVUox5kRN6M1AS4NAnQ",
-      "image_credit": "中华人民共和国外交部",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjXXA4UAykNmu7OeAM7ttq2Q1LZaF6Okl6kHEOdhTGJBF4exOGi10nVRrvlqA",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.fmprc.gov.cn/eng/xw/wjbxw/202612/t20261202_12071797.html",
-          "title": "Vice Foreign Minister Miao Deyu Attends the UAE’s National Day Reception",
-          "publisher": "中华人民共和国外交部",
+          "url": "https://sports.yahoo.com/soccer/articles/coppa-italia-round-16-liveblog-190500592.html",
+          "title": "Coppa Italia Round of 16 Liveblog: Como vs. Cremonese",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReN1eptqxwz4_v9z8UQ__8XZTmfcFNfWoYxBJO_bzXiVUox5kRN6M1AS4NAnQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjXXA4UAykNmu7OeAM7ttq2Q1LZaF6Okl6kHEOdhTGJBF4exOGi10nVRrvlqA"
         },
         {
-          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-arab-emirates-national-day-2",
-          "title": "United Arab Emirates National Day",
-          "publisher": "U.S. Department of State (.gov)",
+          "url": "https://sport.quotidiano.net/en/calcio/cremonese/lultimo-incrocio-pecchia-ha-la-bbfc6ba9",
+          "title": "THE LAST CROSSROADS. Pecchia's focus is on the championship, but he doesn't want to be a walk-on.",
+          "publisher": "QS Quotidiano Sportivo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKAjWbfxPJ7_im77huuw2T96wnkqNeq6F7alhrN2YAHRWtwKU4p1cIi1GdsNk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJr-8vsJ_QziCiMouIADdOkL5gC7iyszA24E_BDtcpnC_156sHhtDzUbCssF4"
         },
         {
-          "url": "https://www.globaltimes.cn/page/202612/1375503.shtml",
-          "title": "UAE: 55th Eid Al Etihad celebrated in Beijing, hailing bilateral ties",
-          "publisher": "Global Times",
+          "url": "https://m.dongqiudi.com/en/news/292470",
+          "title": "Como vs Cremonese Asian Handicap & Odds Prediction: Como -2 line",
+          "publisher": "懂球帝",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2hsXvM4f8-2OVYkARM2gLQ_MftxAy739VgocSlil-CTxhDfS9G_dQiMNY9HM"
-        }
-      ]
-    },
-    {
-      "query": "como - cremonese",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T19:10:00Z",
-      "related_news_urls": [
-        "https://www.gazzetta.it/Calcio/Serie-A/Como/02-12-2026/como-cremonese-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-        "https://www.ciaocomo.it/2026/12/02/terzo-obiettivo-della-stagione-azzurra-stasera-nel-gelo-del-sinigaglia-la-coppa-italiamassima-concentrazione/349407/",
-        "https://uscremonese.it/i-grigiorossi-convocati-per-como-cremonese-2/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB5p-PfqH1-_xCfOLHpgUtxGDsVFPQwostwhcw8I2b4hFfzIY3rY532B7IfvU",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Como/02-12-2026/como-cremonese-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-          "title": "LIVE Alle 21 Como-Cremonese, le ufficiali: Fabregas con Liberali, Addai e Diao",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB5p-PfqH1-_xCfOLHpgUtxGDsVFPQwostwhcw8I2b4hFfzIY3rY532B7IfvU"
-        },
-        {
-          "url": "https://www.ciaocomo.it/2026/12/02/terzo-obiettivo-della-stagione-azzurra-stasera-nel-gelo-del-sinigaglia-la-coppa-italiamassima-concentrazione/349407/",
-          "title": "Terzo obiettivo della stagione azzurra, stasera nel gelo del Sinigaglia la Coppa Italia:\"Massima concentrazione\"",
-          "publisher": "CiaoComo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYmkjwBCAsbzDQXOj5bVM8YeVBO-9D2-1atgkuS8vdcxnFg8BuxRbpJmy5620"
-        },
-        {
-          "url": "https://uscremonese.it/i-grigiorossi-convocati-per-como-cremonese-2/",
-          "title": "I grigiorossi convocati per Como-Cremonese",
-          "publisher": "US Cremonese",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8iW9BbxTBtdMzA94lTDJp85NeKMDgcRTwn1U3cj5PKW9gCDRWnt2KCiMu94E"
-        }
-      ]
-    },
-    {
-      "query": "eintracht frankfurt vs dortmund",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T19:00:00Z",
-      "related_news_urls": [
-        "https://www.kicker.de/ewige-dfb-pokal-tabelle-ueberholt-der-bvb-heute-die-eintracht-1277153/artikel",
-        "https://www.bild.de/sport/fussball/eintracht-frankfurt-droht-geldstrafe-bei-spiel-gegen-dortmund-6b0e9635741a4ef947855469",
-        "https://de.nachrichten.yahoo.com/sport/sport-h%C3%B6hepunkte-mittwoch-2-dezem-043130693.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLFfie4DVQAlsCMZrcxoKY-FAGJ1u27drw_X80MO57s318LlnbDcoyqQf2t38",
-      "image_credit": "Kicker",
-      "news": [
-        {
-          "url": "https://www.kicker.de/ewige-dfb-pokal-tabelle-ueberholt-der-bvb-heute-die-eintracht-1277153/artikel",
-          "title": "Ewige DFB-Pokal-Tabelle: Überholt der BVB heute die Eintracht?",
-          "publisher": "Kicker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLFfie4DVQAlsCMZrcxoKY-FAGJ1u27drw_X80MO57s318LlnbDcoyqQf2t38"
-        },
-        {
-          "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-droht-geldstrafe-bei-spiel-gegen-dortmund-6b0e9635741a4ef947855469",
-          "title": "Eintracht Frankfurt droht Geldstrafe bei Spiel gegen Dortmund",
-          "publisher": "BILD",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkLacJU5P-6ZPMP4NzFzSszJ-YLE_Kl6nniutYgiiDz3qNxrKKErtYUEbiY7E"
-        },
-        {
-          "url": "https://de.nachrichten.yahoo.com/sport/sport-h%C3%B6hepunkte-mittwoch-2-dezem-043130693.html",
-          "title": "Die Sport-Höhepunkte am Mittwoch, 2. Dezember",
-          "publisher": "Yahoo Nachrichten",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmwwIRsB65kJKbHcodpoHLq1-hmL30XkGg_yvH0CNiDzm_rcGPvPtTvadqtNQ"
-        }
-      ]
-    },
-    {
-      "query": "vikings jj mccarthy trade report",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T19:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50563331/week-11-most-gain-lose-2026-season-pickens-mccarthy",
-        "https://bringmethenews.com/minnesota-sports/new-report-makes-vikings-j-j-mccarthy-trade-look-even-worse",
-        "https://www.foxnews.com/outkick-sports/jj-mccarthy-rise-complicate-jaxson-dart-future-giants-boomer-esiason"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEykstw05qsyZGqKie32R7M2dNaat8Yl3nnRLip330ytjUAVkoGHsbvTGT83U",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50563331/week-11-most-gain-lose-2026-season-pickens-mccarthy",
-          "title": "NFL players with most at stake over rest of 2026: Pickens, McCarthy, Cousins",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEykstw05qsyZGqKie32R7M2dNaat8Yl3nnRLip330ytjUAVkoGHsbvTGT83U"
-        },
-        {
-          "url": "https://bringmethenews.com/minnesota-sports/new-report-makes-vikings-j-j-mccarthy-trade-look-even-worse",
-          "title": "New report makes Vikings’ J.J. McCarthy trade look even worse",
-          "publisher": "Bring Me The News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKRZknm1RvA5NtrArdUxAID91ICJDeGhHjALqC0XbdYpvKKERZw4nePQxYEUk"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/jj-mccarthy-rise-complicate-jaxson-dart-future-giants-boomer-esiason",
-          "title": "JJ McCarthy's rise could complicate Jaxson Dart's future with Giants, Boomer Esiason says",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnOyB2VTGNrzuEj_rO0KmBh28uvaJYJbZ7xXM3MuW8IRLvfskyDlU5L_weYIo"
-        }
-      ]
-    },
-    {
-      "query": "nolan wells",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T18:50:00Z",
-      "related_news_urls": [
-        "https://www.nbcwashington.com/video/news/national-international/nolan-wells-father-congress-investigate/4190551/",
-        "https://www.fox5dc.com/video/fmc-ghomv5ncpay2l34j",
-        "https://www.cjr.org/analysis/nolan-wells-blackout-wonsley-vossoughian-mainstream-black-press-nabj-mississippi.php"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjyaIqufZ23ZvJw-6j-LDgwgldUm_Zs8ZEsqi6HlextAupnPXahtLhUH_ePOw",
-      "image_credit": "NBC4 Washington",
-      "news": [
-        {
-          "url": "https://www.nbcwashington.com/video/news/national-international/nolan-wells-father-congress-investigate/4190551/",
-          "title": "Nolan Wells' father urges Congress to investigate 5 months after unexplained death",
-          "publisher": "NBC4 Washington",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjyaIqufZ23ZvJw-6j-LDgwgldUm_Zs8ZEsqi6HlextAupnPXahtLhUH_ePOw"
-        },
-        {
-          "url": "https://www.fox5dc.com/video/fmc-ghomv5ncpay2l34j",
-          "title": "Nolan Wells' family calls for death investigation from Congress",
-          "publisher": "FOX 5 DC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSznGPdOXIToziCI2KThFgOSEBAm8hZwQziaCSaWprUbrDvn95kAdUhJ9gxew"
-        },
-        {
-          "url": "https://www.cjr.org/analysis/nolan-wells-blackout-wonsley-vossoughian-mainstream-black-press-nabj-mississippi.php",
-          "title": "The Nolan Wells blackout.",
-          "publisher": "Columbia Journalism Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnsguZHT5DKTDCPh1N0rYND7L2RQQtu0GWzmPF9QxLq817h-3skOoiNrYdt_I"
-        }
-      ]
-    },
-    {
-      "query": "man city vs leeds",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-02T18:40:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c34gnwqjxje2t",
-        "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-team-news-63931825",
-        "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYaFPWxUfPXT8I6a6Pjr7y6_TZEd8Rd0fSlTaddBNI-cPSrssTG2tnAwztdBk",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c34gnwqjxje2t",
-          "title": "Aston Villa vs Everton: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYaFPWxUfPXT8I6a6Pjr7y6_TZEd8Rd0fSlTaddBNI-cPSrssTG2tnAwztdBk"
-        },
-        {
-          "url": "https://www.mancity.com/news/mens/manchester-city-leeds-united-202627-team-news-63931825",
-          "title": "City unchanged for Leeds clash - with Semenyo back in the matchday squad",
-          "publisher": "Manchester City FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFEDEP8U6b1SM04b_LPLPTIIaHOpzA10cuDJ00dRzPIAuX4U0fdXyr3Df0ERg"
-        },
-        {
-          "url": "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "title": "Man City vs Leeds LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHASM-E6Thpu58VFYlSYoRFCGS3VSIIAjfXcDlvOuF54bp-RLs7gM8JoC67r0"
-        }
-      ]
-    },
-    {
-      "query": "chelsea vs palace",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-02T18:40:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cqn0drl8yezzt",
-        "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-crystal-palace-021226",
-        "https://www.si.com/soccer/chelsea-vs-crystal-palace-predictions-12-2-26"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_HW8F2iNGrpqVsjvS8CwPmFnt_eJ901c5wWbVgkKNuUzVYJwy4MA2VanDLgA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cqn0drl8yezzt",
-          "title": "Chelsea vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_HW8F2iNGrpqVsjvS8CwPmFnt_eJ901c5wWbVgkKNuUzVYJwy4MA2VanDLgA"
-        },
-        {
-          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-crystal-palace-021226",
-          "title": "Confirmed Chelsea line up vs Crystal Palace | News | Official Site",
-          "publisher": "Chelsea Football Club",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYH_OVLCq2DJa24q5ayAFrYPjaiesprv0X8IegVNwBPm9VF7QOCyGoyQi4i98"
-        },
-        {
-          "url": "https://www.si.com/soccer/chelsea-vs-crystal-palace-predictions-12-2-26",
-          "title": "Chelsea vs. Crystal Palace Predictions: Alonso Under Pressure to Beat Bottom Side",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ9byG28Qs_Iq6ZgYp5FCQ7j4Cq44ns8W-f7Y1PHI09YxZNuunsT_6bxEYHSE"
-        }
-      ]
-    },
-    {
-      "query": "hull vs nottm forest",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T18:40:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6z0k87elgj3t",
-        "https://www.skysports.com/football/live-blog/13618408/hull-city-vs-nottm-forest-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
-        "https://www.flashscore.com/news/jakirovic-identifies-gibbs-white-as-big-threat-ahead-of-hull-s-clash-against-forest/pUiXuBr4/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtfOAuE3fgjhpZ_6qvPi86acNL1q4fGabg0jhxz-49o7L9tQjQDsej9UZbbas",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6z0k87elgj3t",
-          "title": "Hull City vs Nottingham Forest: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtfOAuE3fgjhpZ_6qvPi86acNL1q4fGabg0jhxz-49o7L9tQjQDsej9UZbbas"
-        },
-        {
-          "url": "https://www.skysports.com/football/live-blog/13618408/hull-city-vs-nottm-forest-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
-          "title": "Hull City vs Nottm Forest LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHhAkQhzFwR428J1oEka8rtR5F9_2rS9HsajtpKhGKMVScJ0W3bzDUSIBlm7w"
-        },
-        {
-          "url": "https://www.flashscore.com/news/jakirovic-identifies-gibbs-white-as-big-threat-ahead-of-hull-s-clash-against-forest/pUiXuBr4/",
-          "title": "Hull boss singles out Forest’s 'key player' ahead of clash",
-          "publisher": "Flashscore.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTf0OLclq-UoCsriyk8PwXcLZKfH4nHqyEve2GukYweAM_2jERljIuLmv9C7lU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxrOV_GgO3MDvfGg-b7jG7UZaIZ8vEpcCAnmQT1L3G0XKHFSruwgLG2C_gf0E"
         }
       ]
     }
