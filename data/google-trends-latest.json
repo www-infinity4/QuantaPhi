@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T12:02:05.139857Z",
+  "checked_at": "2026-12-02T12:43:33.459251Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "dallas weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T11:40:00Z",
-      "related_news_urls": [
-        "https://www.fox4news.com/news/dallas-snow-winter-weather-outlook-2026-2027",
-        "https://www.mysanantonio.com/news/weather/article/farmers-almanac-2026-texas-snow-22509946.php",
-        "https://www.kxan.com/weather/freeze-predictions-2026-27/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgEnqjT77G6qio5YC2IIHBP27hTMgvbOHJHpaNITQzL1yWEIqrKmd0rd4QZXw",
-      "image_credit": "FOX 4 News Dallas-Fort Worth",
-      "news": [
-        {
-          "url": "https://www.fox4news.com/news/dallas-snow-winter-weather-outlook-2026-2027",
-          "title": "Dallas Winter Weather Outlook 2026-2027: Will it snow in North Texas?",
-          "publisher": "FOX 4 News Dallas-Fort Worth",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgEnqjT77G6qio5YC2IIHBP27hTMgvbOHJHpaNITQzL1yWEIqrKmd0rd4QZXw"
-        },
-        {
-          "url": "https://www.mysanantonio.com/news/weather/article/farmers-almanac-2026-texas-snow-22509946.php",
-          "title": "Here are your odds of seeing a White Christmas in Texas",
-          "publisher": "MySA",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmlvAhza72CYapg5rvU5QM72zfSJ9kSAv6aZBA1fxsl8s1KuZ_un-KqGr2sBU"
-        },
-        {
-          "url": "https://www.kxan.com/weather/freeze-predictions-2026-27/",
-          "title": "How many freezes will Austin get this winter? Here’s what the First Warning Weather team predicts",
-          "publisher": "KXAN Austin",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl5Do3bVF-Z55DIeA-nqFmjALLUnKaepraRcXdVDKIEJSvOtIAWvDo6llkwq8"
-        }
-      ]
-    },
-    {
-      "query": "nfl football player haloti ngata",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T11:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/haloti-ngata-passing-followed-medical-emergency-at-his-utah-home",
-        "https://www.nytimes.com/athletic/7826556/2026/12/01/haloti-ngata-dies-ravens/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3KSzS1UX53Ez7eLxaA09s2etkvB1wDxx4uamzWdJ9C4kdghvBVbm5fAlTZco",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
-          "title": "Ngata suffered medical emergency at home before his death",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3KSzS1UX53Ez7eLxaA09s2etkvB1wDxx4uamzWdJ9C4kdghvBVbm5fAlTZco"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/haloti-ngata-passing-followed-medical-emergency-at-his-utah-home",
-          "title": "Haloti Ngata passing followed medical emergency at his Utah home",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQCzRNhVreiz7ouZtTKE0pcRqPvDHoub2k9edYZYi-RdD5ulMr-WSQ7pXYNwI"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7826556/2026/12/01/haloti-ngata-dies-ravens/",
-          "title": "Haloti Ngata, former Ravens star defensive tackle, dies at 42 - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKzOOjW22yrgx52q985mR6xxc-qiycJ2gLUwSWkpq95k2FgB-gjFlAzU90bOY"
-        }
-      ]
-    },
-    {
-      "query": "iran news",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T11:20:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-        "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
-        "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ieDoonW90qPe4ACyeMedjE4yA6IXwwfanF8Y7lZGvVYvbxXeqQHb1Ag2Nnw",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-          "title": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ieDoonW90qPe4ACyeMedjE4yA6IXwwfanF8Y7lZGvVYvbxXeqQHb1Ag2Nnw"
-        },
-        {
-          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
-          "title": "Trump Says U.S. Is Not Looking For Iran Peace Deal ‘In Any Way Shape Or Form’",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9OBypuaDYAzb9zpanRq5xtkR3hgNDpcRbLhRXOjz-MIb9BiuBqabg_LYZ_yo"
-        },
-        {
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
-          "title": "Iran live updates: Trump says US 'not looking' for agreement with Iran 'in any way, shape, or form'",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKX2JqUUDLJHEuJYAKnaZU1141IKmK87485t6VLULJDmNOmeXZy4rTrKzfceM"
-        }
-      ]
-    },
-    {
-      "query": "selección de fútbol de jamaica",
+      "query": "tim teter",
       "approx_searches": "1000+",
-      "published_at": "2026-12-02T11:20:00Z",
+      "published_at": "2026-12-02T12:20:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/nota/_/id/17589002/jamaica-campanada-vence-estados-unidos-final",
-        "https://www.latimes.com/espanol/deportes/articulo/2026-12-01/campanazo-de-jamaica-vence-estados-unidos-y-va-por-el-titulo-de-la-concacaf-w-ante-canada",
-        "https://www.expressnews.com/sports/article/con-gol-de-olivia-smith-canad-vence-1-0-a-22559411.php"
+        "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290",
+        "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html",
+        "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTQ5EM4wp-FDUXd89k8ZiaPLVHeuEqOxcyAmUKogmXi_SFvzgawUAVOBVF6jQ",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReqJZQZkWKYa_t4uMjYuI8M5PiDydadU9ZFfQfi8fl7PXQ6iCygYAndxlqjyI",
+      "image_credit": "NBC News",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/nota/_/id/17589002/jamaica-campanada-vence-estados-unidos-final",
-          "title": "Jamaica da la campanada y deja a Estados Unidos fuera de la final",
-          "publisher": "ESPN Deportes",
+          "url": "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290",
+          "title": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTQ5EM4wp-FDUXd89k8ZiaPLVHeuEqOxcyAmUKogmXi_SFvzgawUAVOBVF6jQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReqJZQZkWKYa_t4uMjYuI8M5PiDydadU9ZFfQfi8fl7PXQ6iCygYAndxlqjyI"
         },
         {
-          "url": "https://www.latimes.com/espanol/deportes/articulo/2026-12-01/campanazo-de-jamaica-vence-estados-unidos-y-va-por-el-titulo-de-la-concacaf-w-ante-canada",
-          "title": "Campanazo de Jamaica: vence a Estados Unidos y va por el Campeonato W de la Concacaf ante Canadá",
-          "publisher": "Los Angeles Times",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html",
+          "title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXhavhjBwN9gtQ-UMDKpD58K5I9HEDcwAsckr2lFW6lyBYLwnF8EQKJTyL2g4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVE5CHWrZ0hSFNnjOwp4IsOlC7hsMstfrImAl5cAbn06QyuX_4h7hekdbaqiw"
         },
         {
-          "url": "https://www.expressnews.com/sports/article/con-gol-de-olivia-smith-canad-vence-1-0-a-22559411.php",
-          "title": "Con gol de Olivia Smith, Canadá vence 1-0 a México avanza a final del Campeonato CONCAFAF",
-          "publisher": "San Antonio Express-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJEUYS7FMzmz4F4F-FDuQgGMwUjvGikVtQmppHzDa-1Yp3zb9xjhL27L5_vUA"
-        }
-      ]
-    },
-    {
-      "query": "todays weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T11:20:00Z",
-      "related_news_urls": [
-        "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13081025",
-        "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13059281",
-        "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13080051"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQvFQ_XjRxnNqgrZ8nYvhCNZN0kk7dJhowcnx3LGFasRuD2Wg8VC0Ddf45Lw",
-      "image_credit": "Barrie News",
-      "news": [
-        {
-          "url": "https://www.barrietoday.com/good-morning/good-morning-barrie-heres-todays-weather-13081025",
-          "title": "Good morning, Barrie! Here's today's weather!",
-          "publisher": "Barrie News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQvFQ_XjRxnNqgrZ8nYvhCNZN0kk7dJhowcnx3LGFasRuD2Wg8VC0Ddf45Lw"
-        },
-        {
-          "url": "https://www.midlandtoday.ca/good-morning/good-morning-midland-heres-todays-weather-13059281",
-          "title": "Good morning, Midland! Here's today's weather!",
-          "publisher": "MidlandToday.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyr39LN7uswDIOMaIB7H3hTKqRat41oXumVmUOJ1tOF8tzmGb6vGuJIUMcno4"
-        },
-        {
-          "url": "https://www.innisfiltoday.ca/good-morning/good-morning-innisfil-heres-todays-weather-13080051",
-          "title": "Good morning, Innisfil! Here's today's weather!",
-          "publisher": "InnisfilToday.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWSm2-qZo6UmGzwvaLgZUuLLqO5xDFXQdEtN4oJkp6UrKrEtD8nmJMczabB30"
-        }
-      ]
-    },
-    {
-      "query": "brittany mahomes",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T11:10:00Z",
-      "related_news_urls": [
-        "https://people.com/patrick-brittany-mahomes-celebrate-son-bronze-4th-birthday-with-football-themed-party-12288524",
-        "https://www.eonline.com/news/1438500/patrick-mahomes-brittany-mahomes-reveal-son-bronzes-4th-birthday-party",
-        "https://www.yahoo.com/entertainment/articles/brittany-mahomes-football-lover-son-094633835.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjHCu0_010LUclgy2FmxzwnhhrHwPlcZj-fLgN2gI0TFS1Tk2xjQqWxw6rGlc",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/patrick-brittany-mahomes-celebrate-son-bronze-4th-birthday-with-football-themed-party-12288524",
-          "title": "Patrick and Brittany Mahomes Throw Son Bronze a Football-Themed 4th Birthday Bash",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjHCu0_010LUclgy2FmxzwnhhrHwPlcZj-fLgN2gI0TFS1Tk2xjQqWxw6rGlc"
-        },
-        {
-          "url": "https://www.eonline.com/news/1438500/patrick-mahomes-brittany-mahomes-reveal-son-bronzes-4th-birthday-party",
-          "title": "Pregnant Brittany Mahomes, Patrick Mahomes’ 4th Birthday Party for Son Bronze Is a Total Touchdown",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMooUb51xGpXRD6_0V99qyLfICgf83GIjGG_u8jSCIqS-legTFM8b3k-MVG2I"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/articles/brittany-mahomes-football-lover-son-094633835.html",
-          "title": "Brittany Mahomes’ Football Lover Son Bronze Is Dad Patrick’s ‘Lil Homie’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfczNzjVwlIdxg-8hnUejya8rglBTRyFhXKIt4wk_5a-Yu_R1tavVwSCgV4iU"
-        }
-      ]
-    },
-    {
-      "query": "nancy mace",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T11:10:00Z",
-      "related_news_urls": [
-        "https://slate.com/news-and-politics/2026/11/maga-women-marjorie-taylor-greene-lauren-boebert-nancy-mace-congress.html",
-        "https://www.9news.com/video/news/local/next/next-with-kyle-clark/outgoing-congresswoman-lauren-boebert-says-trump-made-decisions-that-hurt-coloradans/73-37985fce-2fc7-4a5b-ab36-a5ba512bc0c5",
-        "https://www.nytimes.com/2026/11/19/us/politics/maga-women-congress-greene-boebert-mace.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOBsH_17ZkfQITLEO8BfeAya-f_p6xVI5Fskh-aY7NV_rsgR2pT4n8IPIv7mk",
-      "image_credit": "Slate",
-      "news": [
-        {
-          "url": "https://slate.com/news-and-politics/2026/11/maga-women-marjorie-taylor-greene-lauren-boebert-nancy-mace-congress.html",
-          "title": "What Are the Women of MAGA to Do Now?",
-          "publisher": "Slate",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOBsH_17ZkfQITLEO8BfeAya-f_p6xVI5Fskh-aY7NV_rsgR2pT4n8IPIv7mk"
-        },
-        {
-          "url": "https://www.9news.com/video/news/local/next/next-with-kyle-clark/outgoing-congresswoman-lauren-boebert-says-trump-made-decisions-that-hurt-coloradans/73-37985fce-2fc7-4a5b-ab36-a5ba512bc0c5",
-          "title": "Outgoing Congresswoman Lauren Boebert says Trump made decisions that hurt Coloradans",
-          "publisher": "9NEWS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7x1dTxxJ445RIYn70SMsRs7m3JwGhpfYqCjXQ1HHKS9xJcz96wRO709GMkFs"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/11/19/us/politics/maga-women-congress-greene-boebert-mace.html",
-          "title": "Three MAGA Women Who Defined an Era in Congress Are Exiting",
+          "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+          "title": "Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx3xa-u-RbZIy4JNF7vVz4FxYGW8dJny2naxxz1gp8hYnpA70WY0iWXp97bcU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgG23jiLX5wP6MROc3XPpugXwmVn1yYYuRb1p8pQjn5AAGaMQWRaLFndaleFA"
         }
       ]
     },
     {
-      "query": "new york red bulls",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T11:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/rising-teenage-red-bull-stars-133717770.html",
-        "https://www.frontrowsoccer.com/2026/12/01/he-had-a-hall-of-a-season-but-red-bulls-star-teen-striker-is-far-from-satisfied/",
-        "https://www.backheeled.com/julian-hall-transfer-europe-usmnt-red-bull-new-york-scouting-report/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMf3DC5LAeqMfTtATFF0j7toqOx92PWV_Z9l4ldrW-9RaPsxWR4kLWB1275T4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/rising-teenage-red-bull-stars-133717770.html",
-          "title": "Rising teenage Red Bull stars gaining international interest after breakout showings",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMf3DC5LAeqMfTtATFF0j7toqOx92PWV_Z9l4ldrW-9RaPsxWR4kLWB1275T4"
-        },
-        {
-          "url": "https://www.frontrowsoccer.com/2026/12/01/he-had-a-hall-of-a-season-but-red-bulls-star-teen-striker-is-far-from-satisfied/",
-          "title": "HE HAD A HALL OF A SEASON: But Red Bulls’ star teen striker is far from satisfied",
-          "publisher": "Front Row Soccer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiMSgFSXlXWxwCa6jZ8SbSLwTY3hzv6stX77oXK-lCarWOo6w2uSkaT6CGNvk"
-        },
-        {
-          "url": "https://www.backheeled.com/julian-hall-transfer-europe-usmnt-red-bull-new-york-scouting-report/",
-          "title": "Julian Hall can score goals. Can he make it at a top European club?",
-          "publisher": "Backheeled",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQu4YX581kM6jFAEBBbnbkQ779dehJKXDXo7eIo0Z6LBaoIu_HOu5KM5S-f0U"
-        }
-      ]
-    },
-    {
-      "query": "detroit tigers",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T11:10:00Z",
-      "related_news_urls": [
-        "https://www.mlb.com/news/kevin-gausman-tigers-deal",
-        "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/01/reliever-brenan-hanifee-designated-for-assignment-by-the-tigers/93033822007/",
-        "https://www.freep.com/story/sports/mlb/tigers/2026/12/01/detroit-tigers-kevin-gausman-mlb-lockout/93032979007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6HXqtlgj4CUqDi2PA2DUGjTerJSF7ULiemszrFMV0i56bwL9pRwX8qU2XP6s",
-      "image_credit": "MLB.com",
-      "news": [
-        {
-          "url": "https://www.mlb.com/news/kevin-gausman-tigers-deal",
-          "title": "With deal official, Gausman ready to bring consistency, leadership to Tigers' staff",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6HXqtlgj4CUqDi2PA2DUGjTerJSF7ULiemszrFMV0i56bwL9pRwX8qU2XP6s"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/01/reliever-brenan-hanifee-designated-for-assignment-by-the-tigers/93033822007/",
-          "title": "Tigers DFA another player who was huge during 2024 run to playoffs",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdOXDdwXwYnInM5EdMQqGNT2K20-AfZyUmv6tV2N-Yp1sjh1loEbsEF_UvfQs"
-        },
-        {
-          "url": "https://www.freep.com/story/sports/mlb/tigers/2026/12/01/detroit-tigers-kevin-gausman-mlb-lockout/93032979007/",
-          "title": "Why Kevin Gausman signed with Detroit Tigers before 2026 MLB lockout",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp93YX7KSe404dGuyZoAQmAfUZT-ztlgB2OsQQDUnNs7taPHp0D0MXEV_vj1Q"
-        }
-      ]
-    },
-    {
-      "query": "barnegat police",
+      "query": "weather houston",
       "approx_searches": "500+",
-      "published_at": "2026-12-02T11:00:00Z",
+      "published_at": "2026-12-02T12:20:00Z",
       "related_news_urls": [
-        "https://6abc.com/post/officer-shot-killed-barnegat-township-ocean-county-suspect-custody-police/20109809/",
-        "https://abc7ny.com/post/officer-injured-cruiser-crashes-during-barnegat-shooting-investigation/20109726/",
-        "https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/"
+        "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+        "https://spacecityweather.com/houston-faces-the-threat-of-storms-thursday-ahead-of-an-unusually-warm-weekend/",
+        "https://www.click2houston.com/weather/2026/12/01/houston-weather-outlook-sunshine-warmer-temperatures-and-a-stormy-thursday-ahead/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDVtBp-QQH8wJW366N-Aaf9Dr6Qk5UbiabNcWSGtxkTWwAvthLb_7tMHGmFXQ",
-      "image_credit": "6abc Philadelphia",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEfskZDuVXQwAxzeL7Locsiu4lG1KvFjak-7tx9XCdu0z9t1qXwCOioMr5n8Y",
+      "image_credit": "KHOU",
       "news": [
         {
-          "url": "https://6abc.com/post/officer-shot-killed-barnegat-township-ocean-county-suspect-custody-police/20109809/",
-          "title": "Suspect in custody after police officer shot and killed, multiple other people injured in Barnegat Township, Ocean County: Sources",
-          "publisher": "6abc Philadelphia",
+          "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+          "title": "Weather Impact Alert: Heavy downpours could disrupt Houston-area commutes Thursday | What to expect",
+          "publisher": "KHOU",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDVtBp-QQH8wJW366N-Aaf9Dr6Qk5UbiabNcWSGtxkTWwAvthLb_7tMHGmFXQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEfskZDuVXQwAxzeL7Locsiu4lG1KvFjak-7tx9XCdu0z9t1qXwCOioMr5n8Y"
         },
         {
-          "url": "https://abc7ny.com/post/officer-injured-cruiser-crashes-during-barnegat-shooting-investigation/20109726/",
-          "title": "Multiple people, including officer, injured in shooting in Barnegat, New Jersey",
-          "publisher": "ABC7 New York",
+          "url": "https://spacecityweather.com/houston-faces-the-threat-of-storms-thursday-ahead-of-an-unusually-warm-weekend/",
+          "title": "Houston faces the threat of storms Thursday ahead of an unusually warm weekend",
+          "publisher": "Space City Weather",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC4odmSBt3uERPcMheRV0-x7_QIbkV0Z3m_RgngZWvXSFeOLudZlJGWVvjgVM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXQy6oMRpeQD-zCGKFQqXdLoaipn-Advd--7ifSVPNNs44yFZbuWbbFHswjV4"
         },
         {
-          "url": "https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/",
-          "title": "Officer shot in Barnegat, New Jersey; suspect in custody, police sources say",
-          "publisher": "CBS News",
+          "url": "https://www.click2houston.com/weather/2026/12/01/houston-weather-outlook-sunshine-warmer-temperatures-and-a-stormy-thursday-ahead/",
+          "title": "Houston weather: Temperatures climb ahead of Thursday’s severe storm threat",
+          "publisher": "Click2Houston",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUyy3uXGzITq1H9CE4JpN2kgzKA0YWlEyKr39VQT1swaWFxe0dXJzTg41HHHY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT12ppgR1MM8j1p4cVJv0Z_3noYG8k5UvQthaWhljRRt2EF4Vl8Slaq5DU74eQ"
+        }
+      ]
+    },
+    {
+      "query": "line of fire",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T12:20:00Z",
+      "related_news_urls": [
+        "https://www.tvline.com/2325769/line-of-fire-season-1-episode-9-joshua-safran-interview-thanksgiving/",
+        "https://decider.com/2026/11/30/line-of-fire-on-tonight-line-of-fire-return-date-nbc-episode-10-release-date/",
+        "https://www.tvinsider.com/1305311/line-of-fire-midseason-finale-ending-explained-jane-jack-russ-brandon-kiss/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt-dXBTWKbo1Zxmh9ohOWJXHN4H-6A-SjauUD52UyQNLm3Uz54OtGsDxnWZzI",
+      "image_credit": "TVLine",
+      "news": [
+        {
+          "url": "https://www.tvline.com/2325769/line-of-fire-season-1-episode-9-joshua-safran-interview-thanksgiving/",
+          "title": "Line Of Fire Reveals Major Family Secrets In Tell-All Thanksgiving Episode — EP Joshua Safran Teases The Fallout",
+          "publisher": "TVLine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt-dXBTWKbo1Zxmh9ohOWJXHN4H-6A-SjauUD52UyQNLm3Uz54OtGsDxnWZzI"
+        },
+        {
+          "url": "https://decider.com/2026/11/30/line-of-fire-on-tonight-line-of-fire-return-date-nbc-episode-10-release-date/",
+          "title": "When does ‘Line of Fire’ return with new episodes on NBC? Episode 10 release date",
+          "publisher": "Decider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm_OqJnJAvTFJq9_sIG8lpJREwLSPace29q6kvjIWeDAIlZ8xXN-fUCsAF6nw"
+        },
+        {
+          "url": "https://www.tvinsider.com/1305311/line-of-fire-midseason-finale-ending-explained-jane-jack-russ-brandon-kiss/",
+          "title": "'Line of Fire' Boss Talks Jane & Jack's Midseason Finale Ending, Russ & Brandon's Kiss, and More",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNta8UlLCHvcWDVfxrUNsXGPkpscGJPO3uMgnntsrMsWk81XGywrbeYQbYEtY"
+        }
+      ]
+    },
+    {
+      "query": "沈晓明",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T12:10:00Z",
+      "related_news_urls": [
+        "https://news.ifeng.com/c/8yX9mxGlNV4",
+        "https://news.creaders.net/china/2026/12/01/3074490.html",
+        "https://www.stheadline.com/zh-hans/realtime-china/3643602/%E4%B8%AD%E5%A4%AE%E5%86%8D%E6%89%93%E8%99%8E-%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEOnNc5Gbtx3HZOQwLm-XMiBVjKEmwefwQGapDl2KnK2hraKOxQbpazEO2Jc",
+      "image_credit": "凤凰网",
+      "news": [
+        {
+          "url": "https://news.ifeng.com/c/8yX9mxGlNV4",
+          "title": "湖南省委原书记沈晓明被查",
+          "publisher": "凤凰网",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEOnNc5Gbtx3HZOQwLm-XMiBVjKEmwefwQGapDl2KnK2hraKOxQbpazEO2Jc"
+        },
+        {
+          "url": "https://news.creaders.net/china/2026/12/01/3074490.html",
+          "title": "传沈晓明落马 蔡奇反击上海帮",
+          "publisher": "万维读者网",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNizrVfYOUIScVJith_cJeU_YVCPh4MHjg_sMnmC_lhslMyoJipqeQuDFJj10"
+        },
+        {
+          "url": "https://www.stheadline.com/zh-hans/realtime-china/3643602/%E4%B8%AD%E5%A4%AE%E5%86%8D%E6%89%93%E8%99%8E-%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
+          "title": "中央再打虎 湖南省委原书记沈晓明被查",
+          "publisher": "星島頭條",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc_Kp9tfsDg7_nTgUzzZeFhYSOx0fWFdWp1Q8oEb5OlmrSnoNE3p26exSuQ8E"
+        }
+      ]
+    },
+    {
+      "query": "spider-man brand new day netflix",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T12:10:00Z",
+      "related_news_urls": [
+        "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-us-release-date-december-2026/",
+        "https://www.polygon.com/spider-man-brand-new-day-streaming-netflix-release-date/",
+        "https://www.imdb.com/news/ni66122024/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM0AO1_boGaSkt3gFihQTO1w79xp96F1FsxMhBp1F3-rFTaAgeiV8BCNojO0I",
+      "image_credit": "What's on Netflix",
+      "news": [
+        {
+          "url": "https://www.whats-on-netflix.com/news/spider-man-brand-new-day-netflix-us-release-date-december-2026/",
+          "title": "‘Spider-Man: Brand New Day’ Finally Sets Netflix US Release Date",
+          "publisher": "What's on Netflix",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM0AO1_boGaSkt3gFihQTO1w79xp96F1FsxMhBp1F3-rFTaAgeiV8BCNojO0I"
+        },
+        {
+          "url": "https://www.polygon.com/spider-man-brand-new-day-streaming-netflix-release-date/",
+          "title": "Spider-Man: Brand New Day Officially Sets Streaming Release Date",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0hIaSfXrWxV4KNXVVjF7XHNevEUF0i-UAuRTBZ3bB6fw2IXkLacFkEVwCmRY"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66122024/",
+          "title": "When will Spider-Man: Brand New Day be on Disney+? Not until 2028",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwOIwIe4DAM8QUmUJ5HgNrwnGeH0r31Pvgz17LQ7KSZZgve_fD8-xMAZzyXs"
+        }
+      ]
+    },
+    {
+      "query": "laura rutledge",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T12:00:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
+        "https://www.nba.com/news/looking-back-nba-all-star-1990-miami",
+        "https://www.nbcmiami.com/news/local/miami-heat-2028-all-star-site/3894027/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcFyhIwRA-ryM_j1rLjaOxGsnzbqrobsT0H4T3ZqLHRpFX-XwTXNRwrp5vU0",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
+          "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcFyhIwRA-ryM_j1rLjaOxGsnzbqrobsT0H4T3ZqLHRpFX-XwTXNRwrp5vU0"
+        },
+        {
+          "url": "https://www.nba.com/news/looking-back-nba-all-star-1990-miami",
+          "title": "Looking back at NBA All-Star 1990 in Miami",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7777e-O_UUUCK_mvW59ByUIlnw-BzRspY_ppAaYt-wXZBd33q8ludX5Ealig"
+        },
+        {
+          "url": "https://www.nbcmiami.com/news/local/miami-heat-2028-all-star-site/3894027/",
+          "title": "NBA names Miami as site of 2028 All-Star weekend for 1st time since 1990",
+          "publisher": "NBC 6 South Florida",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG2rLm33YaN0NU0mnC3Y_1C839QqmQqL7m3xZIu8HMTe4LrQfx8zmfT7Qh2dY"
+        }
+      ]
+    },
+    {
+      "query": "sirius xm",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T12:00:00Z",
+      "related_news_urls": [
+        "https://www.tradingview.com/news/tradingview:47c3ca26a6e5e:0-sirius-xm-director-sold-shares-worth-over-663k/",
+        "https://kalkine.com/news/announcements/david-zaslav-plans-to-sell-20166-sirius-xm-shares",
+        "https://www.marketbeat.com/instant-alerts/insider-insider-selling-sirius-xm-nasdaq-siri-director-sells-20166-shares-of-stock-2026-11-30/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY",
+      "image_credit": "TradingView",
+      "news": [
+        {
+          "url": "https://www.tradingview.com/news/tradingview:47c3ca26a6e5e:0-sirius-xm-director-sold-shares-worth-over-663k/",
+          "title": "Sirius XM Director Sold Shares Worth Over $663K",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://kalkine.com/news/announcements/david-zaslav-plans-to-sell-20166-sirius-xm-shares",
+          "title": "David Zaslav Plans to Sell 20,166 Sirius XM Shares",
+          "publisher": "kalkine.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVG8rfKs3b0MAuu3OpitILWyoVyRpH2dDY420N7A8Z4cxVpEw7J7Icco1zzvg"
+        },
+        {
+          "url": "https://www.marketbeat.com/instant-alerts/insider-insider-selling-sirius-xm-nasdaq-siri-director-sells-20166-shares-of-stock-2026-11-30/",
+          "title": "Insider Selling: Sirius XM (NASDAQ:SIRI) Director Sells 20,166 Shares of Stock",
+          "publisher": "MarketBeat",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQT0bB47paye0RtvzMLuEPb0Xzx4z_ZJzb4yayeuROxcKuADb8ssUHjsow824"
+        }
+      ]
+    },
+    {
+      "query": "chiefs bengals nfl schedule change",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T12:00:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/outkick-sports/nfl-moves-chiefs-bengals-1pm-gives-sunday-afternoon-fans-game-worth-planning-around",
+        "https://www.cbssports.com/nfl/news/nfl-week-14-schedule-change-chiefs-bengals-flex/",
+        "https://www.bengals.com/news/chiefs-bengals-week-14-2026-game-time-change"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbROJSpYzB8GQrsrmue6pdD4aIS_OXnPZDlRTzg7fI9m6aRdDCoiz4lpSAG-0",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/outkick-sports/nfl-moves-chiefs-bengals-1pm-gives-sunday-afternoon-fans-game-worth-planning-around",
+          "title": "The NFL moves Chiefs-Bengals to 1pm and gives Sunday afternoon fans a game worth planning around",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbROJSpYzB8GQrsrmue6pdD4aIS_OXnPZDlRTzg7fI9m6aRdDCoiz4lpSAG-0"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-schedule-change-chiefs-bengals-flex/",
+          "title": "NFL Week 14 schedule change: Chiefs-Bengals surprisingly flexed out of prime afternoon slot",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgc85dvobLzwYpISCE4Atr7_BR5HP-ykSfCFaeV6F69eS2IvuTMUkKz63NMNU"
+        },
+        {
+          "url": "https://www.bengals.com/news/chiefs-bengals-week-14-2026-game-time-change",
+          "title": "Chiefs vs. Bengals Week 14: New Game Time Announced",
+          "publisher": "Cincinnati Bengals",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcl7IUGJ0Z3_f4Mx_57VVlGY0UPzWd92yXrrx5zZuT9KllICTTRfbhv2SC0uc"
+        }
+      ]
+    },
+    {
+      "query": "fujifilm xt6",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T12:00:00Z",
+      "related_news_urls": [
+        "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+        "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/",
+        "https://gizmodo.com/fujifilm-x-t6-price-release-date-2000847691"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmFlMVctZltjOXYeHq55TANaicRYHLW6sCylwFEhOpOMnlPg6yh-qeK0QDc4k",
+      "image_credit": "The Verge",
+      "news": [
+        {
+          "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+          "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmFlMVctZltjOXYeHq55TANaicRYHLW6sCylwFEhOpOMnlPg6yh-qeK0QDc4k"
+        },
+        {
+          "url": "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/",
+          "title": "Fujifilm X-T6 Review: Autofocus, Fujifilm’s Final Hurdle, Has Been Cleared",
+          "publisher": "PetaPixel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa7F_-7KaoVP7nzVJQIpZsK12JQ77SS-4Xclfn9eDqpZiYnJRRdtR1i4Ou3Cs"
+        },
+        {
+          "url": "https://gizmodo.com/fujifilm-x-t6-price-release-date-2000847691",
+          "title": "Fujifilm X-T6 Mirrorless Camera Is Packed With Upgrades",
+          "publisher": "Gizmodo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTz9CHel7dQP7dYtf_59FtQd8CsZzzAoYkVRnsqKG7sXAf71D36DkRtSGB11PY"
+        }
+      ]
+    },
+    {
+      "query": "the rookie",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T12:00:00Z",
+      "related_news_urls": [
+        "https://collider.com/nathan-fillion-the-rookie-streaming-success-netflix-december-2026/",
+        "https://demokratis.co.id/en/rookie-netflix-top-ten-record",
+        "https://suaragarut.id/en/rookie-netflix-streaming-record"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVSysH-mxYEhOkpywzO8w_CePiupdke9I1xeeFrIsyNNLgFIjDCEQsX2eN6X8",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/nathan-fillion-the-rookie-streaming-success-netflix-december-2026/",
+          "title": "Nathan Fillion’s 9-Part Crime Series Is Officially a Netflix Sensation",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVSysH-mxYEhOkpywzO8w_CePiupdke9I1xeeFrIsyNNLgFIjDCEQsX2eN6X8"
+        },
+        {
+          "url": "https://demokratis.co.id/en/rookie-netflix-top-ten-record",
+          "title": "The Rookie Holds Netflix Top Ten for 201 Days",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJI6tPfblPSFcAegI0fq3i186mZvVz3_zk67j8tT4ihTmsNSkq1EWKLhefHuo"
+        },
+        {
+          "url": "https://suaragarut.id/en/rookie-netflix-streaming-record",
+          "title": "The Rookie Sets a Netflix Record With 201 Days in Top Ten",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJI6tPfblPSFcAegI0fq3i186mZvVz3_zk67j8tT4ihTmsNSkq1EWKLhefHuo"
         }
       ]
     }
