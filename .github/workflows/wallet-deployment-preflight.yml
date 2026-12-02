@@ -2,15 +2,13 @@ name: Unified wallet production preflight
 
 on:
   workflow_dispatch:
-  pull_request:
-    paths:
-      - '.github/workflows/wallet-deployment-preflight.yml'
 
 permissions:
   contents: read
 
 jobs:
   inspect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
@@ -43,6 +41,27 @@ jobs:
 
           r = x["result"]
           bindings = r.get("bindings", [])
+
+          required = {
+              "DB": "d1",
+              "IDENTITY_DB": "d1",
+              "BOT_WORK_SECRET": "secret_text",
+              "RECOVERY_ACCESS_AUD": "plain_text",
+              "RECOVERY_ACCESS_ISSUER": "plain_text",
+              "RECOVERY_OWNER_ACCOUNT_ID": "plain_text",
+              "RECOVERY_OWNER_EMAIL": "plain_text"
+          }
+
+          found = {
+              b.get("name"): b.get("type")
+              for b in bindings
+          }
+
+          for name, kind in required.items():
+              if found.get(name) != kind:
+                  raise RuntimeError(
+                      "Required binding missing or invalid: " + name
+                  )
 
           print("PRODUCTION WALLET FOUND")
 
