@@ -3,9 +3,141 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T07:07:18.458116Z",
+  "checked_at": "2026-12-02T07:39:45.144029Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "hunting wives season 3",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T07:20:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/dove-cameron-the-hunting-wives-season-3-cast-1237237270/",
+        "https://www.hollywoodreporter.com/tv/tv-news/the-hunting-wives-season-3-dove-cameron-1236766490/",
+        "https://www.yahoo.com/entertainment/tv/articles/dove-cameron-netflix-tv-show-233912215.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6SWhiKHHXgsmar_2O2YxE4GvXhoG4jOc8jxlbQCbQA1V7wL1lW06Hv9iXGIM",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/dove-cameron-the-hunting-wives-season-3-cast-1237237270/",
+          "title": "Dove Cameron Joins ‘The Hunting Wives’ Season 3",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6SWhiKHHXgsmar_2O2YxE4GvXhoG4jOc8jxlbQCbQA1V7wL1lW06Hv9iXGIM"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-hunting-wives-season-3-dove-cameron-1236766490/",
+          "title": "‘The Hunting Wives’ Casts Dove Cameron for Season 3",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIkbM92HdJBFcSGzsgyV9xOQjmra-stP4F8AgfP6uMD_TITBzRDn4obdy1pCI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/dove-cameron-netflix-tv-show-233912215.html",
+          "title": "Dove Cameron’s New Netflix TV Show Role Comes With an Erotic Twist",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgQ6RptDNcbWE4ZRESbqthfOOhvKGN5E4bCVUu4QEdY08rlImrKIb4ve7gxeA"
+        }
+      ]
+    },
+    {
+      "query": "seismic wave",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T07:20:00Z",
+      "related_news_urls": [
+        "https://scitechdaily.com/scientists-discover-how-tiny-tremors-may-trigger-earthquakes-thousands-of-miles-away/",
+        "https://www.thebrighterside.news/post/groundshaking-new-study-transforms-our-knowledge-of-remotely-triggered-earthquakes/",
+        "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl5dCoAldNetwPmuBKBQ0P87Id_4INRnwDh3nV0YQwUqD6BGNf2es8NBCoUH0",
+      "image_credit": "SciTechDaily",
+      "news": [
+        {
+          "url": "https://scitechdaily.com/scientists-discover-how-tiny-tremors-may-trigger-earthquakes-thousands-of-miles-away/",
+          "title": "Scientists Discover How Tiny Tremors May Trigger Earthquakes Thousands of Miles Away",
+          "publisher": "SciTechDaily",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl5dCoAldNetwPmuBKBQ0P87Id_4INRnwDh3nV0YQwUqD6BGNf2es8NBCoUH0"
+        },
+        {
+          "url": "https://www.thebrighterside.news/post/groundshaking-new-study-transforms-our-knowledge-of-remotely-triggered-earthquakes/",
+          "title": "‘Groundshaking’ new study transforms our knowledge of remotely triggered earthquakes",
+          "publisher": "The Brighter Side of News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQPL_AyMPObdJi15mz8jwm_-gE_OQ2ycfOeILbzi0-B43YMrQ6334accfZ18Q"
+        },
+        {
+          "url": "https://www.cnn.com/2026/11/30/americas/mexico-earthquake-chiapas-intl",
+          "title": "6.8-magnitude earthquake strikes southern Mexico",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWH8niA5ndmWSXszY_ad0OO3b052OLVpB6CuIFg_KvS36BCSl42ntSdi875E4"
+        }
+      ]
+    },
+    {
+      "query": "hltv",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T07:10:00Z",
+      "related_news_urls": [
+        "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/",
+        "https://rg.org/news/esports/og-pause-cs2-division-hltv-reports-contracts-terminated"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzhul2KXdXZJKdLQs6Z3XomwCMJXB_rULyps705WO-uDpZvypX0zYa61hn_gk",
+      "image_credit": "Pley.gg",
+      "news": [
+        {
+          "url": "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/",
+          "title": "OG terminate CS2 contracts, pause division, HLTV reports",
+          "publisher": "Pley.gg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzhul2KXdXZJKdLQs6Z3XomwCMJXB_rULyps705WO-uDpZvypX0zYa61hn_gk"
+        },
+        {
+          "url": "https://rg.org/news/esports/og-pause-cs2-division-hltv-reports-contracts-terminated",
+          "title": "OG Pause CS2 Division, HLTV Reports Citing Sources",
+          "publisher": "RG.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbe51R6bzmp3OLX9B6pjMAjS58gsNSwnw1466RwHiguHp95bVO2YS2a5ODxf4"
+        }
+      ]
+    },
+    {
+      "query": "floyd mayweather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T07:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
+        "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
+        "https://therealdeal.com/new-york/2026/12/01/rechnitz-allegedly-beat-with-bat-by-mayweather-associate/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
+          "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI"
+        },
+        {
+          "url": "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
+          "title": "Floyd Mayweather Jr. accused of ordering brutal attack on ex-adviser in federal racketeering lawsuit",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVHVM393oQiG3bCAHBuJ8ILiQ6M1hW9U4p8Ej_CjwoZGigj4OWV_VZfgYuI3k"
+        },
+        {
+          "url": "https://therealdeal.com/new-york/2026/12/01/rechnitz-allegedly-beat-with-bat-by-mayweather-associate/",
+          "title": "Jona Rechnitz accuses Floyd Mayweather of orchestrating violent assault",
+          "publisher": "The Real Deal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE3iofcgt5FHWvcf50j6G3IVtzRmXjBsOj5q2VIIxOiTVFIYyB_O3npcA_oVo"
+        }
+      ]
+    },
     {
       "query": "mortgage loan rates today",
       "approx_searches": "500+",
@@ -47,8 +179,8 @@
       "published_at": "2026-12-02T06:50:00Z",
       "related_news_urls": [
         "https://www.wsj.com/business/airlines/singapore-airlines-to-invest-up-to-940-7m-in-struggling-air-india-98921a2e",
-        "https://www.reuters.com/world/india/singapore-airlines-inject-up-936-million-into-air-india-maintain-stake-2026-12-01/",
-        "https://www.flightglobal.com/airlines/2026/12/sia-to-provide-further-financial-aid-to-air-india/"
+        "https://www.scmp.com/news/asia/southeast-asia/article/3376548/singapore-airlines-pumps-us93558-million-air-india-prop-carrier",
+        "https://www.reuters.com/world/india/singapore-airlines-inject-up-936-million-into-air-india-maintain-stake-2026-12-01/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKMUaJZ2Hjciu5ULGDMZRrJOgzmriDAvU6LnRfVKchqNy-_R56VpEaab-m6hk",
       "image_credit": "WSJ",
@@ -61,18 +193,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKMUaJZ2Hjciu5ULGDMZRrJOgzmriDAvU6LnRfVKchqNy-_R56VpEaab-m6hk"
         },
         {
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376548/singapore-airlines-pumps-us93558-million-air-india-prop-carrier",
+          "title": "Singapore Airlines pumps US$935.58 million into Air India to prop up carrier",
+          "publisher": "South China Morning Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRXF1R9YkYYR3tDtpXv_mWBwzPfcVw-Irvoz0E9IPUnzuo-2AMLVOtERkoX6Q"
+        },
+        {
           "url": "https://www.reuters.com/world/india/singapore-airlines-inject-up-936-million-into-air-india-maintain-stake-2026-12-01/",
           "title": "Singapore Airlines backs Air India with up to $936 million capital injection",
           "publisher": "Reuters",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa9GfJDMfvn7MSaXuiLG9rM9Wqo-wvhcwK1dVXk_Eo3-S2F3WMHTB9illj5h8"
+        }
+      ]
+    },
+    {
+      "query": "salli newman",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T06:50:00Z",
+      "related_news_urls": [
+        "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
+        "https://deadline.com/2026/11/salli-newman-hunting-wives-tribute-1237234359/",
+        "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
+          "title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew"
         },
         {
-          "url": "https://www.flightglobal.com/airlines/2026/12/sia-to-provide-further-financial-aid-to-air-india/",
-          "title": "SIA to provide further financial aid to Air India",
-          "publisher": "FlightGlobal",
+          "url": "https://deadline.com/2026/11/salli-newman-hunting-wives-tribute-1237234359/",
+          "title": "‘The Hunting Wives’ Pays Tribute To Lionsgate Exec Salli Newman",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSleEn4ysw0uzdXaY7nPlaQw2eGd8Kr-k4ntJtBH-aviL596Ahm8jd6cbj8oR8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQsY020PGH-Z_iny3PaBdN5mZo_7qL_iyVEantb_rr731Q9MlF3jZM3ZAgOmY"
+        },
+        {
+          "url": "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead",
+          "title": "Netflix star dies mid-shoot as show pays devastating tribute",
+          "publisher": "Daily Express",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwNo5WD49sxTc4AxLP1crFUAIEdRr6BXSzEEZB1lFKnTnEcQ2QKzYBJy1j1yA"
         }
       ]
     },
@@ -82,8 +249,8 @@
       "published_at": "2026-12-02T06:40:00Z",
       "related_news_urls": [
         "https://www.forbes.com/sites/monicamercuri/2026/11/30/spotify-wrapped-2026-is-likely-dropping-this-week-heres-when/",
-        "https://time.com/partner-content/prediction-markets/spotify-wrapped-release-date-top-song-predictions/",
-        "https://www.creativebloq.com/news/is-spotify-wrappeds-latest-teaser-enough-to-keep-up-the-hype"
+        "https://www.imdb.com/news/ni66134851/",
+        "https://time.com/partner-content/prediction-markets/spotify-wrapped-release-date-top-song-predictions/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFOFK_F0yAd53eXtPzsUHKrtzsWqhkNC0kNWrHUoIjAC-diVUBwzuD-cSlijE",
       "image_credit": "Forbes",
@@ -96,88 +263,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFOFK_F0yAd53eXtPzsUHKrtzsWqhkNC0kNWrHUoIjAC-diVUBwzuD-cSlijE"
         },
         {
+          "url": "https://www.imdb.com/news/ni66134851/",
+          "title": "Spotify Wrapped 2026 Release: When Is It Coming Out? Spotify Says It ‘Drops Soon’",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkIseDUQyZZYBsggScdEevGFElqd2b5abiiBCk0oA6x3RDMmBIhnzTRfEKGRQ"
+        },
+        {
           "url": "https://time.com/partner-content/prediction-markets/spotify-wrapped-release-date-top-song-predictions/",
           "title": "Spotify Wrapped 2026 Odds and Predictions: Top Artists, Songs, Release Date",
           "publisher": "Time Magazine",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYd-cmVuVBXTQ4HPweF1ol7cdgfr-KwFTPxwaeBhBa5iev3gRNWaddIu9Crus"
-        },
-        {
-          "url": "https://www.creativebloq.com/news/is-spotify-wrappeds-latest-teaser-enough-to-keep-up-the-hype",
-          "title": "Spotify drops cryptic teasers for Wrapped 2026",
-          "publisher": "Creative Bloq",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt2T0_KoG2ALx7CnVyId71DTzpklN7gkP2wRU20AwoWZWfZBDytIa_-eOj794"
-        }
-      ]
-    },
-    {
-      "query": "yaroslav amosov",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T06:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/ian-machado-garry-says-yaroslav-045131493.html",
-        "https://www.mmafighting.com/ufc/524067/ian-machado-garry-defends-himself-over-criticism-for-islam-makhachev-loss-i-can-respect-someone-and-break-their-face",
-        "https://www.sherdog.com/news/news/Ian-Garry-claims-UFC-didnt-want-him-to-ruin-Michael-Morales-stardom-203811"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqc7iCG9UtoBwVPsPAlksnupcChcL1eUWK5V_NAIThAAFFKhQrBJV4ZiUsAeo",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/ian-machado-garry-says-yaroslav-045131493.html",
-          "title": "Ian Machado Garry Says Yaroslav Amosov Has a Padded Record",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqc7iCG9UtoBwVPsPAlksnupcChcL1eUWK5V_NAIThAAFFKhQrBJV4ZiUsAeo"
-        },
-        {
-          "url": "https://www.mmafighting.com/ufc/524067/ian-machado-garry-defends-himself-over-criticism-for-islam-makhachev-loss-i-can-respect-someone-and-break-their-face",
-          "title": "Ian Machado Garry defends himself over criticism for Islam Makhachev loss: ‘I can respect someone and break their face’",
-          "publisher": "MMA Fighting",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRM5md4Hu3LyaCJ2Xakxjq7nQmp0SHiYTltFyESyrwCITQuDH29REh4ZXGgtGE"
-        },
-        {
-          "url": "https://www.sherdog.com/news/news/Ian-Garry-claims-UFC-didnt-want-him-to-ruin-Michael-Morales-stardom-203811",
-          "title": "Ian Garry claims UFC didn't want him to ruin Michael Morales' stardom",
-          "publisher": "Sherdog",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAABsHGnvs9gq3JGoG3Sdxyu5lhOwgAHpFPFXOnc4hFUJ2wExYmPQ_1ScFFLU"
-        }
-      ]
-    },
-    {
-      "query": "mel gibson",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T06:30:00Z",
-      "related_news_urls": [
-        "https://www.mensjournal.com/entertainment/r-rated-mel-gibson-classic-called-one-of-the-greatest-movies-ever-is-officially-being-removed-from-paramount",
-        "https://collider.com/jim-caviezel-ghost-soldier-action-movie-removed-from-1300-theaters-box-office/",
-        "https://screenrant.com/im-caviezel-ghost-soldier-box-office-theater-removal-week-3/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqeSddvN0Agv-1Q5xyBf55NGwXiZmvyYDeg7tAhKO_oVtjWk47JOr40EHcrDQ",
-      "image_credit": "Men's Journal",
-      "news": [
-        {
-          "url": "https://www.mensjournal.com/entertainment/r-rated-mel-gibson-classic-called-one-of-the-greatest-movies-ever-is-officially-being-removed-from-paramount",
-          "title": "R-Rated Mel Gibson Classic, Called 'One of the Greatest Movies Ever' is Officially Being Removed From Paramount+",
-          "publisher": "Men's Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqeSddvN0Agv-1Q5xyBf55NGwXiZmvyYDeg7tAhKO_oVtjWk47JOr40EHcrDQ"
-        },
-        {
-          "url": "https://collider.com/jim-caviezel-ghost-soldier-action-movie-removed-from-1300-theaters-box-office/",
-          "title": "Jim Caviezel’s Latest Action Flop Officially Removed From 1,300 Theaters",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIKyZwvi2K-jWMHy-xZAWIzmg9oGpHhMqhPSJx9hZz0HkeEhBNE_yfzPg1veQ"
-        },
-        {
-          "url": "https://screenrant.com/im-caviezel-ghost-soldier-box-office-theater-removal-week-3/",
-          "title": "Jim Caviezel Action Movie Officially Removed From 1300 Theaters",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgLgUVa1BmWyDK9mEbiPYQLJyaw8ELRMSlHI5elR67z3CfYU9WaM7udD6xc5s"
         }
       ]
     },
@@ -217,142 +314,37 @@
       ]
     },
     {
-      "query": "ayo dosunmu",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T06:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/recap/_/gameId/401910060",
-        "https://www.canishoopus.com/timberwolves-scores-results/72639/nba-final-game-recap-sacramento-kings-ayo-dosunmu-zyon-pullin",
-        "https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFJoapIy0ESs0QybmjwGSQeIFQP4w0KskBSCSIlHf8nbDKCI9wLHOQpubMs74",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910060",
-          "title": "Timberwolves 116-98 Kings (Nov 29, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFJoapIy0ESs0QybmjwGSQeIFQP4w0KskBSCSIlHf8nbDKCI9wLHOQpubMs74"
-        },
-        {
-          "url": "https://www.canishoopus.com/timberwolves-scores-results/72639/nba-final-game-recap-sacramento-kings-ayo-dosunmu-zyon-pullin",
-          "title": "Wolves 116, Kings 98: Share the Load",
-          "publisher": "Canis Hoopus",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4II5rCJpcbQbH9EDqATB_mN6IiAKNcfn17W4x1m1_6Bo-QMc53_U6kFndgd0"
-        },
-        {
-          "url": "https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125",
-          "title": "Wolves ride Ayo Dosunmu’s season high to road victory over struggling Sacramento",
-          "publisher": "Star Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN3DfJMCpkER5TWEafgXrIktEj5n-M1utskWnpKeM9St09iDoQ2HDBJFtggM0"
-        }
-      ]
-    },
-    {
-      "query": "las vegas weather",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T06:20:00Z",
-      "related_news_urls": [
-        "https://www.fox5vegas.com/2026/11/30/stormy-week-ahead-las-vegas/",
-        "https://www.ktnv.com/weather/justins-forecast-showers-and-wind-today-more-rain-after-dark",
-        "https://www.8newsnow.com/weather/las-vegas-storm-live-updates/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUl1XIjUBLq7e8oXcADwDQuU5dLXHtgCAd-h9YLZ3VS3K80PJxykV8ylcFso",
-      "image_credit": "FOX5 Vegas",
-      "news": [
-        {
-          "url": "https://www.fox5vegas.com/2026/11/30/stormy-week-ahead-las-vegas/",
-          "title": "Flood Watch issued for Las Vegas as heavy rain moves in Tuesday evening",
-          "publisher": "FOX5 Vegas",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNUl1XIjUBLq7e8oXcADwDQuU5dLXHtgCAd-h9YLZ3VS3K80PJxykV8ylcFso"
-        },
-        {
-          "url": "https://www.ktnv.com/weather/justins-forecast-showers-and-wind-today-more-rain-after-dark",
-          "title": "Justin's Forecast: Showers and Wind Today, More Rain After Dark",
-          "publisher": "KTNV Las Vegas",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWSn4RxamNGKlKFb9n-01ijOeEEkf49pe64FEH28vXesnkUuCt5l8CFbdM56w"
-        },
-        {
-          "url": "https://www.8newsnow.com/weather/las-vegas-storm-live-updates/",
-          "title": "Live updates: Storm brings rain, flood to Las Vegas valley",
-          "publisher": "KLAS 8 News Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRa_nUOuMAo0q7IuYXYe_AI-YjtQ9BkZ95hZY4iI54umeELaaJv6lHlsZ_OR8"
-        }
-      ]
-    },
-    {
-      "query": "aislinn derbez",
+      "query": "yaroslav amosov",
       "approx_searches": "200+",
-      "published_at": "2026-12-02T06:20:00Z",
+      "published_at": "2026-12-02T06:30:00Z",
       "related_news_urls": [
-        "https://www.univision.com/famosos/aislinn-derbez-mauricio-ochmann-nuevo-integrante-familia",
-        "https://www.lasestrellas.tv/famosos/aislinn-derbez-y-mauricio-ochmann-esperan-a-un-nuevo-integrante-de-la-familia-asi-fueron-captados",
-        "https://www.tvnotas.com.mx/espectaculos-mexico/aislinn-derbez-y-mauricio-ochmann-estan-dando-un-nuevo-paso-en-su-relacion-la-llegada-de-otro-bebe-los-reune"
+        "https://sports.yahoo.com/mma/articles/ian-machado-garry-says-yaroslav-045131493.html",
+        "https://www.mmafighting.com/ufc/524067/ian-machado-garry-defends-himself-over-criticism-for-islam-makhachev-loss-i-can-respect-someone-and-break-their-face",
+        "https://www.sherdog.com/news/news/Ian-Garry-claims-UFC-didnt-want-him-to-ruin-Michael-Morales-stardom-203811"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGG51GeF566IpClqtdtpuAgA4suSLE9d53S06cD0dOMLqBKqCn4k0M1pK64b4",
-      "image_credit": "Univision",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqc7iCG9UtoBwVPsPAlksnupcChcL1eUWK5V_NAIThAAFFKhQrBJV4ZiUsAeo",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.univision.com/famosos/aislinn-derbez-mauricio-ochmann-nuevo-integrante-familia",
-          "title": "Aislinn Derbez y Mauricio Ochmann celebran juntos la llegada de nuevo integrante a la familia",
-          "publisher": "Univision",
+          "url": "https://sports.yahoo.com/mma/articles/ian-machado-garry-says-yaroslav-045131493.html",
+          "title": "Ian Machado Garry Says Yaroslav Amosov Has a Padded Record",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGG51GeF566IpClqtdtpuAgA4suSLE9d53S06cD0dOMLqBKqCn4k0M1pK64b4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqc7iCG9UtoBwVPsPAlksnupcChcL1eUWK5V_NAIThAAFFKhQrBJV4ZiUsAeo"
         },
         {
-          "url": "https://www.lasestrellas.tv/famosos/aislinn-derbez-y-mauricio-ochmann-esperan-a-un-nuevo-integrante-de-la-familia-asi-fueron-captados",
-          "title": "¿Aislinn Derbez y Mauricio Ochmann esperan a un nuevo integrante de la familia? Así fueron captados",
-          "publisher": "Las Estrellas",
+          "url": "https://www.mmafighting.com/ufc/524067/ian-machado-garry-defends-himself-over-criticism-for-islam-makhachev-loss-i-can-respect-someone-and-break-their-face",
+          "title": "Ian Machado Garry defends himself over criticism for Islam Makhachev loss: ‘I can respect someone and break their face’",
+          "publisher": "MMA Fighting",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrh0Ny41tGbv7ofEKAZbEM8p05-CUBytJ6l1Lzuypr8yubpJJdeeM3EKYRCeQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRM5md4Hu3LyaCJ2Xakxjq7nQmp0SHiYTltFyESyrwCITQuDH29REh4ZXGgtGE"
         },
         {
-          "url": "https://www.tvnotas.com.mx/espectaculos-mexico/aislinn-derbez-y-mauricio-ochmann-estan-dando-un-nuevo-paso-en-su-relacion-la-llegada-de-otro-bebe-los-reune",
-          "title": "¿Aislinn Derbez y Mauricio Ochmann están dando un nuevo paso en su relación? La llegada de otro bebé los reún",
-          "publisher": "TVNotas",
+          "url": "https://www.sherdog.com/news/news/Ian-Garry-claims-UFC-didnt-want-him-to-ruin-Michael-Morales-stardom-203811",
+          "title": "Ian Garry claims UFC didn't want him to ruin Michael Morales' stardom",
+          "publisher": "Sherdog",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCsa2kiHgN2qAmULzjNkhWO1ngPIEVMG5EEt3sXcDZldVBYL_nmd2j2qCUdyw"
-        }
-      ]
-    },
-    {
-      "query": "joan beringer",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T06:20:00Z",
-      "related_news_urls": [
-        "https://www.newsbreak.com/sportsnaut-509592/5041693982485-rudy-gobert-s-timberwolves-prot-g-is-starting-to-figure-it-out",
-        "https://dunkingwithwolves.com/chris-finch-s-belief-in-joan-beringer-must-go-beyond-minutes",
-        "https://www.limapagi.id/en/gobert-beringer-timberwolves-development"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDwPLtHUPt2_x1HEYpz7jMKbzh9Q7Ctd7cZylZMAmAXmHRxbX7TDEBchLam14",
-      "image_credit": "NewsBreak: Local News & Alerts",
-      "news": [
-        {
-          "url": "https://www.newsbreak.com/sportsnaut-509592/5041693982485-rudy-gobert-s-timberwolves-prot-g-is-starting-to-figure-it-out",
-          "title": "Rudy Gobert’s Timberwolves Protégé Is Starting to Figure It Out",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDwPLtHUPt2_x1HEYpz7jMKbzh9Q7Ctd7cZylZMAmAXmHRxbX7TDEBchLam14"
-        },
-        {
-          "url": "https://dunkingwithwolves.com/chris-finch-s-belief-in-joan-beringer-must-go-beyond-minutes",
-          "title": "Chris Finch's belief in Joan Beringer must go beyond minutes",
-          "publisher": "Dunking with Wolves",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiE97tYMwmolTSq7NYey2mnYs8x1T7cEUuSqwcPvCUXj5YGGALs93EdAKteYk"
-        },
-        {
-          "url": "https://www.limapagi.id/en/gobert-beringer-timberwolves-development",
-          "title": "Gobert Sees Beringer Improve as Timberwolves Develop Young Center",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjLb6zCktOT6Sq_cwrQyCEJCW7VPLMgKf9BcYYZ1ZoOgrIHpgCHq_V46lIJQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAABsHGnvs9gq3JGoG3Sdxyu5lhOwgAHpFPFXOnc4hFUJ2wExYmPQ_1ScFFLU"
         }
       ]
     }
