@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-02T15:37:28.223504Z",
+  "checked_at": "2026-12-02T16:06:30.489554Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -52,6 +52,18 @@
       "trend_checked_at": "2026-11-19T11:31:09.776552Z",
       "trend_published_at": "2026-11-19T11:00:00Z",
       "approx_searches": "100+"
+    },
+    {
+      "id": "Q59KhQqKRqU",
+      "title": "Wife and Dog",
+      "video_id": "Q59KhQqKRqU",
+      "video_title": "Wife and Dog Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-02T15:32:32Z",
+      "source_url": "https://www.youtube.com/watch?v=Q59KhQqKRqU",
+      "poster": "https://i.ytimg.com/vi/Q59KhQqKRqU/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "Ma-tyVyq5uQ",
