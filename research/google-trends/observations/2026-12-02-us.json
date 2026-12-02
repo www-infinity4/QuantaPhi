@@ -3,27 +3,167 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T18:41:35.792322Z",
+  "checked_at": "2026-12-02T19:02:02.304016Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "real sociedad",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T18:10:00Z",
+      "query": "man city vs leeds",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-02T18:40:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c62klnj3x7v1t",
-        "https://www.oregonlive.com/tv/2026/12/you-can-watch-real-madrid-vs-real-sociedad-streaming-live-for-free-today-heres-how.html",
-        "https://www.si.com/soccer/real-sociedad-vs-real-madrid-predictions-12-2-26"
+        "https://www.bbc.com/sport/football/articles/cm3vgnznd6zqo",
+        "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+        "https://www.si.com/soccer/man-city-vs-leeds-predictions-12-2-26"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR49M8njGJZNFIwwAONfxUbz3WYhSszIs-9jRjNo1Cmchw1uY-76T5nxGFCZq8",
       "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t",
-          "title": "Real Sociedad vs Real Madrid: Spanish La Liga stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/articles/cm3vgnznd6zqo",
+          "title": "Did Man City make a mistake in selling Trafford to Leeds?",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR49M8njGJZNFIwwAONfxUbz3WYhSszIs-9jRjNo1Cmchw1uY-76T5nxGFCZq8"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "title": "Man City vs Leeds LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHASM-E6Thpu58VFYlSYoRFCGS3VSIIAjfXcDlvOuF54bp-RLs7gM8JoC67r0"
+        },
+        {
+          "url": "https://www.si.com/soccer/man-city-vs-leeds-predictions-12-2-26",
+          "title": "Man City vs. Leeds Predictions: Vengeful Cityzens Battle In-Form Whites",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4HNp4S-GXwG_hM6no70P_E4ZfSSGn6QiGMNDKzS9FHuPrFDT9usIBVyXt2oY"
+        }
+      ]
+    },
+    {
+      "query": "chelsea vs palace",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T18:40:00Z",
+      "related_news_urls": [
+        "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-crystal-palace-021226",
+        "https://www.skysports.com/football/live-blog/13618410/chelsea-vs-crystal-palace-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+        "https://www.si.com/soccer/chelsea-vs-crystal-palace-predictions-12-2-26"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYH_OVLCq2DJa24q5ayAFrYPjaiesprv0X8IegVNwBPm9VF7QOCyGoyQi4i98",
+      "image_credit": "Chelsea Football Club",
+      "news": [
+        {
+          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-crystal-palace-021226",
+          "title": "Confirmed Chelsea line up vs Crystal Palace | News | Official Site",
+          "publisher": "Chelsea Football Club",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYH_OVLCq2DJa24q5ayAFrYPjaiesprv0X8IegVNwBPm9VF7QOCyGoyQi4i98"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13618410/chelsea-vs-crystal-palace-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+          "title": "Chelsea vs Crystal Palace LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJJnCr-yyEtxd-P0MkkbngvijMCEPtALXS7LVmouoofPR5KLc1jmpU5LqJwCo"
+        },
+        {
+          "url": "https://www.si.com/soccer/chelsea-vs-crystal-palace-predictions-12-2-26",
+          "title": "Chelsea vs. Crystal Palace Predictions: Alonso Under Pressure to Beat Bottom Side",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ9byG28Qs_Iq6ZgYp5FCQ7j4Cq44ns8W-f7Y1PHI09YxZNuunsT_6bxEYHSE"
+        }
+      ]
+    },
+    {
+      "query": "hull vs nottm forest",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T18:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c6z0k87elgj3t",
+        "https://www.flashscore.com/news/jakirovic-identifies-gibbs-white-as-big-threat-ahead-of-hull-s-clash-against-forest/pUiXuBr4/",
+        "https://sports.yahoo.com/soccer/articles/jakirovic-coyles-fitness-squad-rotation-161531266.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEn4R8Av-yFEp1U8W2dMe5PwpeugDnmKTCYQbURCC73_DBzB5PzxJv3IAnUvQ",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c6z0k87elgj3t",
+          "title": "Hull City vs Nottingham Forest: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEn4R8Av-yFEp1U8W2dMe5PwpeugDnmKTCYQbURCC73_DBzB5PzxJv3IAnUvQ"
+        },
+        {
+          "url": "https://www.flashscore.com/news/jakirovic-identifies-gibbs-white-as-big-threat-ahead-of-hull-s-clash-against-forest/pUiXuBr4/",
+          "title": "Hull boss singles out Forest’s 'key player' ahead of clash",
+          "publisher": "Flashscore.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTf0OLclq-UoCsriyk8PwXcLZKfH4nHqyEve2GukYweAM_2jERljIuLmv9C7lU"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/jakirovic-coyles-fitness-squad-rotation-161531266.html",
+          "title": "Jakirovic on Coyle's fitness, squad rotation and McBurnie's scoring form",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDIMeeZxIU5gkZaneUAKECx98cT_T01P6EaYbaN6Euoi206qjJXC0DmbUeEZ4"
+        }
+      ]
+    },
+    {
+      "query": "liverpool vs sunderland",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T18:30:00Z",
+      "related_news_urls": [
+        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
+        "https://www.skysports.com/football/live-blog/13618447/liverpool-vs-sunderland-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+        "https://www.si.com/soccer/liverpool-vs-sunderland-predictions-12-2-26"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYoKCy1mUBsgKqm_iEoNlPjP5ibQNc-ELYm-rqXoCcpzzt1pJCF8qcacS-z-A",
+      "image_credit": "Liverpool FC",
+      "news": [
+        {
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
+          "title": "Team news: Confirmed Liverpool line-up v Sunderland",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYoKCy1mUBsgKqm_iEoNlPjP5ibQNc-ELYm-rqXoCcpzzt1pJCF8qcacS-z-A"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13618447/liverpool-vs-sunderland-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+          "title": "Liverpool vs Sunderland LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOJVPUjsE8ALBEQuA_fTNYk9u6JdOAA39qZDbRV0LsT38zFxzcgZ9Y5ptrD7Q"
+        },
+        {
+          "url": "https://www.si.com/soccer/liverpool-vs-sunderland-predictions-12-2-26",
+          "title": "Liverpool vs. Sunderland Predictions: Visitors Up Against It at Anfield",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSfKUh2Ga6Sz6Fa9kD-p3zCpPbGjXJAR8nBFKasfrKCIHXLtCyPtKizLYhon4"
+        }
+      ]
+    },
+    {
+      "query": "real sociedad",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T18:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/madrid-squad-face-real-sociedad-172900073.html",
+        "https://www.oregonlive.com/tv/2026/12/you-can-watch-real-madrid-vs-real-sociedad-streaming-live-for-free-today-heres-how.html",
+        "https://www.fubo.tv/news/soccer/real-sociedad-vs-real-madrid-where-to-watch-stream-info-tv-channel-and-live-updates-december-02-2026/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjaiJ8SPXlzMt7JF0txyqtmiUYlpNQhgV25DpZQ4QOW0y8nMEz5SGnlbCdVwM",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/madrid-squad-face-real-sociedad-172900073.html",
+          "title": "📋 Madrid squad to face Real Sociedad",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjaiJ8SPXlzMt7JF0txyqtmiUYlpNQhgV25DpZQ4QOW0y8nMEz5SGnlbCdVwM"
         },
         {
           "url": "https://www.oregonlive.com/tv/2026/12/you-can-watch-real-madrid-vs-real-sociedad-streaming-live-for-free-today-heres-how.html",
@@ -33,11 +173,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBP8zXaRxZ04XBbPsE0a2QUsSKOoWvtGn4XwTi3i8QPvZHSPt6vEsrjqIBVeQ"
         },
         {
-          "url": "https://www.si.com/soccer/real-sociedad-vs-real-madrid-predictions-12-2-26",
-          "title": "Real Sociedad vs. Real Madrid Predictions: Mourinho Looking for Bounce-Back Win",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.fubo.tv/news/soccer/real-sociedad-vs-real-madrid-where-to-watch-stream-info-tv-channel-and-live-updates-december-02-2026/",
+          "title": "Real Sociedad vs Real Madrid - Where to Watch, Stream Info, TV Channel, and Live Updates (December 02, 2026)",
+          "publisher": "Fubo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtPoGY7HAX23wuzvVhBrfcanzkTcX0MCoVKVKlYx4XvLeJB4Zq85L7id3vR2Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwSkek-VzPn3YRdJq18NaKqHQcvfuxngCrugBAwQjxSVeu9OA2wSSxo5sm-KU"
         }
       ]
     },
@@ -82,8 +222,8 @@
       "published_at": "2026-12-02T18:00:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/02/us/broadview-six-ice-protestors-andrew-boutros.html",
-        "https://abc7chicago.com/chicago-us-attorney-to-testify-on-broadview-6-case%0A/20110759/",
-        "https://apnews.com/article/chicago-illinois-immigration-enforcement-us-attorney-broadview-trump-administration-7b67861b622e4c6ef3ff661593056e8a"
+        "https://apnews.com/article/chicago-illinois-immigration-enforcement-us-attorney-broadview-trump-administration-7b67861b622e4c6ef3ff661593056e8a",
+        "https://news.wttw.com/2026/12/01/broadview-six-judge-calls-doj-bid-block-testimony-high-stakes-hearing-overbroad-warns"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD6rx1LtMBiqk2yhPImfbw6pinNHgEsGocAL2HQ1idTlZgVwkqPyB5UOaUmAQ",
       "image_credit": "The New York Times",
@@ -96,18 +236,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD6rx1LtMBiqk2yhPImfbw6pinNHgEsGocAL2HQ1idTlZgVwkqPyB5UOaUmAQ"
         },
         {
-          "url": "https://abc7chicago.com/chicago-us-attorney-to-testify-on-broadview-6-case%0A/20110759/",
-          "title": "Chicago U.S. attorney to testify on 'Broadview 6' case",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPEgUblxAnp0TYjswjZjvd0hZl3SZ0I5piglNN0-wrmcOfQOCUWieaiuJTb8o"
-        },
-        {
           "url": "https://apnews.com/article/chicago-illinois-immigration-enforcement-us-attorney-broadview-trump-administration-7b67861b622e4c6ef3ff661593056e8a",
           "title": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny",
           "publisher": "AP News",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGA2HoUOtX1JIXdkobcMI24h7VHsB1C8p4gp9WId4DNJNTYCcxBhWWSLJamTY"
+        },
+        {
+          "url": "https://news.wttw.com/2026/12/01/broadview-six-judge-calls-doj-bid-block-testimony-high-stakes-hearing-overbroad-warns",
+          "title": "‘Broadview Six’ Judge Calls DOJ Bid to Block Testimony in High-Stakes Hearing ‘Overbroad,’ Warns of Sanctions",
+          "publisher": "WTTW News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxkNlVw1HY0autmLMI0LPbkidttG9uOgPpqiK06TDJeb6ckEBRXZnipFnWC6s"
         }
       ]
     },
@@ -153,7 +293,7 @@
       "related_news_urls": [
         "https://www.forbes.com/sites/jamiecartereurope/2026/12/02/northern-lights-alert-12-states-may-see-aurora-thursday-and-friday/",
         "https://starlust.org/aurora-forecast-northern-lights-could-be-visible-from-michigan-maine-other-u-s-states-on-dec-3/",
-        "https://www.routesnorth.com/scandinavia/how-to-use-a-northern-lights-forecast/"
+        "https://www.vancouverisawesome.com/local-news/northern-lights-vancouver-weather-nov-2026-13056020"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjs8O7D-LXHJSfIINWrLVw3mldU8wTZ-BTojYgEHjt82ioxUdN_Ox8qWv3hTo",
       "image_credit": "Forbes",
@@ -173,11 +313,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOT3uQMmkCbi0_3aaBvdJ1M2f4ZGAP-s-ON4YSVVyQTBSjNZ2J8Blv8mo2YkU"
         },
         {
-          "url": "https://www.routesnorth.com/scandinavia/how-to-use-a-northern-lights-forecast/",
-          "title": "Northern Lights Forecast: How to Read It Right",
-          "publisher": "Routes North",
+          "url": "https://www.vancouverisawesome.com/local-news/northern-lights-vancouver-weather-nov-2026-13056020",
+          "title": "Geomagnetic storms may show northern lights in Metro Vancouver as storms clear",
+          "publisher": "Vancouver Is Awesome",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK2ebhDLk7cYOSu3zdngkQvbUWaVnj0mIWOoYdMStsoC7BPYmvgoCfjZ_XEHk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2wp8KFc3K5Pexh2DP7MlMWj8ruR9PlhTzTVDdPViUW7WMkb-8zVE8eFQye0o"
         }
       ]
     },
@@ -212,131 +352,7 @@
           "title": "All Elite Wrestling intriguingly sets date for Revolution pay-per-view at NFL stadium",
           "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNJ-fOedsTe3OWLf3oAGcqhKCvDq16BrYs9hvWMbO2dZAzaLZWpm8Or6_wuyw"
-        }
-      ]
-    },
-    {
-      "query": "espn fantasy",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T17:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50654288/week-13-buzz-fantasy-predictions-graziano-fowler-2026",
-        "https://www.footballguys.com/article/2026-dynasty-news-week13",
-        "https://bvmsports.com/2026/12/01/seahawks-stick-with-sam-darnold-browns-turn-to-shedeur-sanders-rotoworld-football-show-full/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTq_-kxsCAH7yumAcT5acK9K0L0rtZyWYAcP7_j6jkmU1eGXM1HBtDAtuAfFEM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50654288/week-13-buzz-fantasy-predictions-graziano-fowler-2026",
-          "title": "NFL Week 13 latest intel, buzz questions, news, fantasy tips: What we're hearing",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTq_-kxsCAH7yumAcT5acK9K0L0rtZyWYAcP7_j6jkmU1eGXM1HBtDAtuAfFEM"
-        },
-        {
-          "url": "https://www.footballguys.com/article/2026-dynasty-news-week13",
-          "title": "Dynasty News: Week 13",
-          "publisher": "Footballguys",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2LTAwGyIImmrXL4cvm0RJqV3-M7cxiJFTm9C8O9CWvGsDsjHa9l2P4qjGs6w"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/01/seahawks-stick-with-sam-darnold-browns-turn-to-shedeur-sanders-rotoworld-football-show-full/",
-          "title": "Seahawks stick with Sam Darnold, Browns turn to Shedeur Sanders | Rotoworld Football Show (FULL)",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZlatfRvsNXnz1dmDKHGAMVt7y_i4Sc9dR9oWKU8CLyrYKVfSyWen__NK_aQA"
-        }
-      ]
-    },
-    {
-      "query": "dan clancy",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T17:20:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/business/digital/twitch-ceo-dan-clancy-out-livestream-platform-1236767561/",
-        "https://www.bloomberg.com/news/articles/2026-12-02/twitch-s-dan-clancy-to-step-down-after-four-years-as-ceo",
-        "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmLU0O0xPc4KbMuH2_zDrY7Snck2Cq1T1P9jFPzo0DsqZamgMitwT386kPHM",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/business/digital/twitch-ceo-dan-clancy-out-livestream-platform-1236767561/",
-          "title": "Twitch CEO Dan Clancy to Exit Livestream Platform",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmLU0O0xPc4KbMuH2_zDrY7Snck2Cq1T1P9jFPzo0DsqZamgMitwT386kPHM"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/twitch-s-dan-clancy-to-step-down-after-four-years-as-ceo",
-          "title": "Twitch’s Dan Clancy to Step Down After Four Years as CEO",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdjZH6gND8McpZNTUfMxEJjef19Udf832btb68Kv1dDxU8EsrEIEt_Xc8zIMM"
-        },
-        {
-          "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
-          "title": "Twitch’s CEO is stepping down",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPtHKFS3Xqe5EDObuI9w1UATr9tjibuXPgMJw8LR4zO1tAOrjicd51bJq4MjE"
-        }
-      ]
-    },
-    {
-      "query": "roman kopylov",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T17:20:00Z",
-      "related_news_urls": [
-        "https://twsn.net/2026/12/02/israel-adesanya-will-knock-out-roman-kopylov"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlvEjghjneBL8Oe98FW3XFvqKhr-wCGLfEoHx9gaFUkqfMXipCZcFFXn9-2wE",
-      "image_credit": "TWSN",
-      "news": [
-        {
-          "url": "https://twsn.net/2026/12/02/israel-adesanya-will-knock-out-roman-kopylov",
-          "title": "Israel Adesanya Will Knock Out Roman Kopylov",
-          "publisher": "TWSN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlvEjghjneBL8Oe98FW3XFvqKhr-wCGLfEoHx9gaFUkqfMXipCZcFFXn9-2wE"
-        }
-      ]
-    },
-    {
-      "query": "fotmob",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T17:20:00Z",
-      "related_news_urls": [
-        "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad",
-        "https://www.si.com/soccer/real-madrid-injury-blow-treacherous-december-slate",
-        "https://www.besoccer.com/new/konate-to-miss-real-sociedad-clash-and-remains-a-doubt-for-athletic-trip-1444948"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZK_zJXEjrl0fHXZkuW1B1pGo5011PuXrrUgZ3kYNoz_6JwsUUj8T606aHZ1c",
-      "image_credit": "Managing Madrid",
-      "news": [
-        {
-          "url": "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad",
-          "title": "Madrid Daily: Konaté ruled out as Bellingham awaits appeal before Real Sociedad",
-          "publisher": "Managing Madrid",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZK_zJXEjrl0fHXZkuW1B1pGo5011PuXrrUgZ3kYNoz_6JwsUUj8T606aHZ1c"
-        },
-        {
-          "url": "https://www.si.com/soccer/real-madrid-injury-blow-treacherous-december-slate",
-          "title": "Real Madrid ‘Rocked’ by Brutal Injury Blow Ahead of Treacherous December Slate",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsyL6HkL9WYOK9EVARyz5hdwYPxgs5sedCCNcoQL4M7pTENFva6ZGLminnTK0"
-        },
-        {
-          "url": "https://www.besoccer.com/new/konate-to-miss-real-sociedad-clash-and-remains-a-doubt-for-athletic-trip-1444948",
-          "title": "Konate to miss Real Sociedad clash and remains a doubt for Athletic trip",
-          "publisher": "BeSoccer Livescore",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUa8cT-QQtMyOQ8Q3nIpaJUT82kB7dcvtLOK91CmDQsNkwoEgRFDDD2ks_alg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4RRdsHfRZaNpU85R_OeeQ0oAWBGlcmKTiphVAVimA0jA4CRjJS2sDR4u96YU"
         }
       ]
     }
