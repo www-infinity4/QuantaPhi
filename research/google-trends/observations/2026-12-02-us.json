@@ -3,17 +3,122 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T15:02:14.000462Z",
+  "checked_at": "2026-12-02T15:34:57.066087Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "italy",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T15:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/world/articles/lorenzo-medicis-artworks-reassembled-500-142046427.html",
+        "https://www.repubblica.it/en/culture/2026/12/02/news/the_magnificent_s_rediscovered_world_lorenzo_de__medici_s_universe_is_brought_back_to_life_at_palazzo_pitti-425765962/",
+        "https://www.chronicleonline.com/news/world/italy-il-magnifico-1492-exhibition/image_0a7f4ad8-58c3-5991-9720-a5d6620f3ddc.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuL9vE3hxt7TKx7TKRoz4IahzLFPURB8mrL8GRAsUvKs4aXdpv2en6oFcmmQQ",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/world/articles/lorenzo-medicis-artworks-reassembled-500-142046427.html",
+          "title": "Lorenzo de' Medici's artworks reassembled 500 years after death in Florence exhibition",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuL9vE3hxt7TKx7TKRoz4IahzLFPURB8mrL8GRAsUvKs4aXdpv2en6oFcmmQQ"
+        },
+        {
+          "url": "https://www.repubblica.it/en/culture/2026/12/02/news/the_magnificent_s_rediscovered_world_lorenzo_de__medici_s_universe_is_brought_back_to_life_at_palazzo_pitti-425765962/",
+          "title": "The Magnificent’s Rediscovered World: Lorenzo de’ Medici’s universe is brought back to life at Palazzo Pitti",
+          "publisher": "la Repubblica",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTekFKE0bZ-_TqZx209qlfnWcHzh9fTqaUi82b9PTMjNaKztvOSglEHFQD6r3Y"
+        },
+        {
+          "url": "https://www.chronicleonline.com/news/world/italy-il-magnifico-1492-exhibition/image_0a7f4ad8-58c3-5991-9720-a5d6620f3ddc.html",
+          "title": "Italy Il Magnifico 1492 Exhibition",
+          "publisher": "chronicleonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk_E6xxq3bAdkEZiceOshe2OomGPpAKc3uYw9RTEWFpI90PiHIzlAUOjcMfs0"
+        }
+      ]
+    },
+    {
+      "query": "airplane",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T14:50:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture",
+        "https://www.washingtonpost.com/opinions/2026/12/01/excessive-fines-threaten-more-than-an-alaska-bush-pilot-livelihood/",
+        "https://www.nbcnews.com/news/us-news/supreme-court-split-alaska-seizure-mans-plane-smuggled-beers-rcna612318"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyF1NngroBSM4GdMWXTatoRNzvW8KjGhbqjxMrRafgtg6qBAsoiKHfFqH3_kM",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture",
+          "title": "Supreme Court may allow Alaskan bush pilot whose plane was confiscated over a six-pack to continue his fight",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyF1NngroBSM4GdMWXTatoRNzvW8KjGhbqjxMrRafgtg6qBAsoiKHfFqH3_kM"
+        },
+        {
+          "url": "https://www.washingtonpost.com/opinions/2026/12/01/excessive-fines-threaten-more-than-an-alaska-bush-pilot-livelihood/",
+          "title": "Opinion | The Supreme Court weighs ‘the most dangerous six-pack in history’",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNRcIAf3p0hMxPmB4_ckqFl7E2LbIPRYGpM__X1-wtvcG8y5PcJHoZ7a2-M54"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/supreme-court-split-alaska-seizure-mans-plane-smuggled-beers-rcna612318",
+          "title": "Supreme Court split over Alaska’s seizure of man’s plane for smuggled beers",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbJCej66Z9GbCn0UPTtoZ_vywJEupImEwlmp9lTaRe5nEdIfLLsNmZeBGJXrE"
+        }
+      ]
+    },
+    {
+      "query": "jalen brewster",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T14:40:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/lsu/longformarticle/lsu-tigers-football-national-signing-day-hq-tracking-lane-kiffin-class-jalen-brewster-ahmad-hudson-293752507/",
+        "https://www.usatoday.com/story/sports/high-school/football/2026/12/02/jalen-brewster-signs-with-texas-tech-on-early-signing-day/93049025007/",
+        "https://www.nola.com/sports/lsu/lsu-football-2027-recruiting-class-lane-kiffin-commitments-flips/article_2e080589-7ebc-433c-9d31-382dfcf9b30f.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlX_-exx0K21sIoP1m4WMjPjP0bQtc4bnhwvA7KL4mRkroMrcA23_dgu2afqc",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/lsu/longformarticle/lsu-tigers-football-national-signing-day-hq-tracking-lane-kiffin-class-jalen-brewster-ahmad-hudson-293752507/",
+          "title": "National Signing Day HQ: Tracking LSU’s 2027 Recruiting Class on Signing Day",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlX_-exx0K21sIoP1m4WMjPjP0bQtc4bnhwvA7KL4mRkroMrcA23_dgu2afqc"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/02/jalen-brewster-signs-with-texas-tech-on-early-signing-day/93049025007/",
+          "title": "Jalen Brewster signing: Latest on nation's No. 1-ranked recruit",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBRPs1osvlWfp5CVQdodZ4zY9O7dedRJwZxsNAEQ89FKch9i3l1MS4wJdMWtg"
+        },
+        {
+          "url": "https://www.nola.com/sports/lsu/lsu-football-2027-recruiting-class-lane-kiffin-commitments-flips/article_2e080589-7ebc-433c-9d31-382dfcf9b30f.html",
+          "title": "What to know about LSU football’s 2027 recruiting class before the early-signing period begins",
+          "publisher": "NOLA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShdn-H_OKpjU-fl3d_8BCpTXPUJIa9q2ZvXzRawFoqLt5dOK4akxa_XmOeqzQ"
+        }
+      ]
+    },
     {
       "query": "arnold schwarzenegger",
       "approx_searches": "2000+",
       "published_at": "2026-12-02T14:30:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html",
-        "https://pagesix.com/2026/12/01/photos/the-man-with-the-bag-ny-premiere-red-carpet-arnold-schwarzenegger-alan-ritchson-georgina-rodriguez-and-more/",
-        "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger"
+        "https://www.rottentomatoes.com/m/the_man_with_the_bag/reviews",
+        "https://pagesix.com/2026/12/01/photos/the-man-with-the-bag-ny-premiere-red-carpet-arnold-schwarzenegger-alan-ritchson-georgina-rodriguez-and-more/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQ3Cdbi4QKikIbUICDszlyc4n8MCMivkJEnJE2uICWOXWRe8aqv0B-utXUbc",
       "image_credit": "The New York Times",
@@ -26,24 +131,24 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQ3Cdbi4QKikIbUICDszlyc4n8MCMivkJEnJE2uICWOXWRe8aqv0B-utXUbc"
         },
         {
+          "url": "https://www.rottentomatoes.com/m/the_man_with_the_bag/reviews",
+          "title": "The Man with the Bag | Audience Reviews",
+          "publisher": "Rotten Tomatoes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWK-F1llp4Q7vYGMFr8DPgLxkEmznUH4wDZSLR3LMHoT90VsyyJkUeX_ZeY6w"
+        },
+        {
           "url": "https://pagesix.com/2026/12/01/photos/the-man-with-the-bag-ny-premiere-red-carpet-arnold-schwarzenegger-alan-ritchson-georgina-rodriguez-and-more/",
           "title": "'The Man with the Bag' NY premiere red carpet: Arnold Schwarzenegger, Alan Ritchson, Georgina Rodríguez and more",
           "publisher": "Page Six",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD069t3HvdPUm_ZJstovZQc0GfhjFMNj5vnfDDuTh_GhGR8Toma93CzP3R0Vg"
-        },
-        {
-          "url": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
-          "title": "The Man With the Bag Review",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYBSK0I0XuO59rseorzHa8LA-juKEX74Uo6-9gleFSyKQj1B1t4r0OWqZ8uN0"
         }
       ]
     },
     {
       "query": "bound",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T14:30:00Z",
       "related_news_urls": [
         "https://www.bbc.com/news/articles/cqzr5k3mdm88o",
@@ -77,8 +182,43 @@
       ]
     },
     {
-      "query": "bari weiss",
+      "query": "nick lennear",
       "approx_searches": "200+",
+      "published_at": "2026-12-02T14:30:00Z",
+      "related_news_urls": [
+        "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318305817.html",
+        "https://247sports.com/college/miami/article/miami-flips-lb-grant-moser-signing-day-293694336/",
+        "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCfwGOrawSZtuatzp5y_6wUOxYon3CL4iCtYtUeObtCfr0zWWuZox2g7iDz30",
+      "image_credit": "Miami Herald",
+      "news": [
+        {
+          "url": "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318305817.html",
+          "title": "Hurricanes have locked in most of star-studded 2027 recruiting class. Meet the group",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCfwGOrawSZtuatzp5y_6wUOxYon3CL4iCtYtUeObtCfr0zWWuZox2g7iDz30"
+        },
+        {
+          "url": "https://247sports.com/college/miami/article/miami-flips-lb-grant-moser-signing-day-293694336/",
+          "title": "Miami flips West Coast LB Grant Moser ahead of National Signing Day",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY1oHPrdQU6ZvgdIgesli9BR_jkOu4us8OtRuUQNzD9BUYwoyfRtziJNE5iEw"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/",
+          "title": "Miami and Notre Dame are No. 1 and No. 2 in college football recruiting. The gap is closer than it looks",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIQoSAtaw0veO6WSPN-YfWprV_goaLSMLOVq9Rz5LXziMwcEtLpw_HLDbIJD4"
+        }
+      ]
+    },
+    {
+      "query": "bari weiss",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T14:20:00Z",
       "related_news_urls": [
         "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
@@ -116,13 +256,20 @@
       "approx_searches": "200+",
       "published_at": "2026-12-02T14:20:00Z",
       "related_news_urls": [
+        "https://www.moviejawn.com/home/2026/12/02/best-of-2026-casting-in-widows-bay-features-tvjawn",
         "https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html",
-        "https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html",
-        "https://www.today.com/video/kate-o-flynn-talks-widow-s-bay-and-tender-loving-care-274496581621"
+        "https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv57ZupjBx4Lj6xtOaBnz2glFpl1UNBvSzswTgJltkZcaJOboQEZ-6dI9UGlY",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXYPiLAA_ecSXMhr0wHAQaKTkf5o73SOHcDdVrOi7rceMVVweacy6hOqHOdMM",
+      "image_credit": "Moviejawn",
       "news": [
+        {
+          "url": "https://www.moviejawn.com/home/2026/12/02/best-of-2026-casting-in-widows-bay-features-tvjawn",
+          "title": "Best of 2026: Old Woman. Possibly Damp. Faster Than Old Woman Should Be!—Casting in WIDOW'S BAY",
+          "publisher": "Moviejawn",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXYPiLAA_ecSXMhr0wHAQaKTkf5o73SOHcDdVrOi7rceMVVweacy6hOqHOdMM"
+        },
         {
           "url": "https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html",
           "title": "‘We Need to Fuse Our Brains Together and Create a Superhuman’",
@@ -136,48 +283,6 @@
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLaZW3kamtqUxLlGroZuD3yXbuq8gZi3kCEQw-2qe67hTmqnOsxa-m_4-9m9o"
-        },
-        {
-          "url": "https://www.today.com/video/kate-o-flynn-talks-widow-s-bay-and-tender-loving-care-274496581621",
-          "title": "Kate O’Flynn Talks ‘Widow’s Bay’ and ‘Tender Loving Care’",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqfO9_crbbb-l0fX77gCA2ymRTZxxkQIk3Rj8I-hX5iJ2cEOWkH8wbPOMU0Ko"
-        }
-      ]
-    },
-    {
-      "query": "average monthly social security benefit",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T14:10:00Z",
-      "related_news_urls": [
-        "https://www.fool.com/retirement/2026/12/01/average-social-security-benefit-at-ages-62-70/",
-        "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
-        "https://www.tikr.com/blog/if-you-have-fewer-than-35-years-of-work-a-15000-part-time-year-could-add-385-71-a-year-to-your-social-security"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9fnu8X6g2HrNGV1dTye8Io0Tz5wgzrhbz3vs226aqXZquWNloVpNrFblN1Mg",
-      "image_credit": "The Motley Fool",
-      "news": [
-        {
-          "url": "https://www.fool.com/retirement/2026/12/01/average-social-security-benefit-at-ages-62-70/",
-          "title": "Here's the Average Social Security Benefit at Ages 62 to 70",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9fnu8X6g2HrNGV1dTye8Io0Tz5wgzrhbz3vs226aqXZquWNloVpNrFblN1Mg"
-        },
-        {
-          "url": "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
-          "title": "Confirmed payments | Retirees could receive up to $5,358 a month in 2027 if they meet this requirement",
-          "publisher": "El Cronista",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS81xTNmNSusAUGxiihjEwaks-NzspZQn6CyfqqjutI_PxoOcLP0pIdRlbi9YM"
-        },
-        {
-          "url": "https://www.tikr.com/blog/if-you-have-fewer-than-35-years-of-work-a-15000-part-time-year-could-add-385-71-a-year-to-your-social-security",
-          "title": "If You Have Fewer Than 35 Years of Work, a $15,000 Part-Time Year Could Add $385.71 a Year to Your Social Security",
-          "publisher": "TIKR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKmGQb9dYobKySIDQFV9K1pW06KD0uvzbLeM8EmZeUtF7lyNCoJUd4M4VSxbg"
         }
       ]
     },
@@ -217,142 +322,37 @@
       ]
     },
     {
-      "query": "today show",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T14:00:00Z",
-      "related_news_urls": [
-        "https://www.mercurynews.com/2026/11/30/with-new-contract-savannah-guthrie-is-reportedly-seeking-a-new-co-anchor/",
-        "https://www.the-independent.com/arts-entertainment/tv/news/nbc-willie-geist-savannah-guthrie-schedule-b3089476.html",
-        "https://www.irishstar.com/culture/entertainment/savanna-guthrie-today-co-anchor-37935419"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGJLWOvaCWtf7xN6RdJK_9zdLhtan-iSYKLFF0KPt4IMV2aRBcP-mzzYCNZWQ",
-      "image_credit": "The Mercury News",
-      "news": [
-        {
-          "url": "https://www.mercurynews.com/2026/11/30/with-new-contract-savannah-guthrie-is-reportedly-seeking-a-new-co-anchor/",
-          "title": "With new contract, Savannah Guthrie is reportedly seeking a new co-anchor",
-          "publisher": "The Mercury News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGJLWOvaCWtf7xN6RdJK_9zdLhtan-iSYKLFF0KPt4IMV2aRBcP-mzzYCNZWQ"
-        },
-        {
-          "url": "https://www.the-independent.com/arts-entertainment/tv/news/nbc-willie-geist-savannah-guthrie-schedule-b3089476.html",
-          "title": "NBC announces changes affecting multiple beloved anchors",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ53agw14JP68vm6EQfeakyMYQJDEX65lwv8ePPrhjNetQdMw_aDipkvFuE6as"
-        },
-        {
-          "url": "https://www.irishstar.com/culture/entertainment/savanna-guthrie-today-co-anchor-37935419",
-          "title": "Savannah Guthrie is the 'driving force' behind Today Show co-anchor shakeup",
-          "publisher": "Irish Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBeYdq4tWEF8t_979SxSaewgU66qfafhWszytMxmy_VaNP1wWsske-C0ihamE"
-        }
-      ]
-    },
-    {
-      "query": "miss rachel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T13:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ms-rachel-defends-idea-americans-215521045.html",
-        "https://www.foxnews.com/video/6409110200112",
-        "https://nypost.com/2026/12/02/us-news/ms-rachel-criticizes-insults-of-mamdani-and-el-sayed-suggesting-everyone-learn-arabic/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXn8BIeSoaLHDIHrhAF2c7s3DtA6uDU3odgSr5s3Vqxvh0NEjZt8f3YhRNwRQ",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ms-rachel-defends-idea-americans-215521045.html",
-          "title": "Ms. Rachel Defends the Idea of Americans Learning Arabic: ‘Why Are We So Racist?’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXn8BIeSoaLHDIHrhAF2c7s3DtA6uDU3odgSr5s3Vqxvh0NEjZt8f3YhRNwRQ"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409110200112",
-          "title": "Ms Rachel defends using F-bomb in social media comment about Israel",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHqXhpFDVVTl2iTo3R6gy3Hzjjslh8v3UwjUd9qoV-Ra-EXsP3JbOkr_S4Wbk"
-        },
-        {
-          "url": "https://nypost.com/2026/12/02/us-news/ms-rachel-criticizes-insults-of-mamdani-and-el-sayed-suggesting-everyone-learn-arabic/",
-          "title": "Ms. Rachel criticizes insults of Mamdani and El-Sayed, suggests everyone ‘learn Arabic’",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoM19jioZt6D-mlvFWtnCXD--_eRtA7jVpRL2SQRxirkdDZmzJv6cd44eRW5A"
-        }
-      ]
-    },
-    {
-      "query": "aaron rodgers mike mccarthy steelers",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T13:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers",
-        "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
-        "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmpvhet9lRHbU9p4WEksozE2d-rPmGtDGBng6sTuhfuFG0g9mlwJZ1F4uWoY",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers",
-          "title": "'Back to a dark place': How the Aaron Rodgers-Mike McCarthy reunion imploded again",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmpvhet9lRHbU9p4WEksozE2d-rPmGtDGBng6sTuhfuFG0g9mlwJZ1F4uWoY"
-        },
-        {
-          "url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
-          "title": "Inside Aaron Rodgers’ Unprecedented Ultimatum That Resulted In His Departure",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5xWWZuzG7uySJLgs1Zy9yXMRg9MScypRBk-RSz4Yk8M93tfnSqyRXgzG23EA"
-        },
-        {
-          "url": "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh",
-          "title": "How things went sour between Rodgers and McCarthy",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRduhsP9KL6Uw_J1gXf_u1eh67OEzOyLn6AjLebTcYka8EIcsvwMJL6Ct0HXIo"
-        }
-      ]
-    },
-    {
-      "query": "marcus fakatou",
+      "query": "average monthly social security benefit",
       "approx_searches": "500+",
-      "published_at": "2026-12-02T13:40:00Z",
+      "published_at": "2026-12-02T14:10:00Z",
       "related_news_urls": [
-        "https://www.13wmaz.com/video/sports/locked-on/lo-columbus/ohio-state-buckeyes-show/alert-ryan-day-fights-off-notre-dame-georgia-for-marcus-fakatouinside-buckeyes-recruitment-war/535-7e198a67-4a2f-49cc-beda-121bb8997edb",
-        "https://www.on3.com/rivals/news/signing-day-eve-pm-update-the-buzz-regarding-5-star-dl-marcus-fakatou/",
-        "https://www.onefootdown.com/notre-dame-fighting-irish-football/87831/national-signing-day-notre-dame-pushes-to-flip-two-5-star-defensive-players"
+        "https://www.fool.com/retirement/2026/12/01/average-social-security-benefit-at-ages-62-70/",
+        "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
+        "https://www.tikr.com/blog/if-you-have-fewer-than-35-years-of-work-a-15000-part-time-year-could-add-385-71-a-year-to-your-social-security"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc52K6ICXqPEAPM4u_y9AAiV9nQl1owkpPCHFNP9B1-JysGmgI8i4egobJuJI",
-      "image_credit": "13WMAZ",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9fnu8X6g2HrNGV1dTye8Io0Tz5wgzrhbz3vs226aqXZquWNloVpNrFblN1Mg",
+      "image_credit": "The Motley Fool",
       "news": [
         {
-          "url": "https://www.13wmaz.com/video/sports/locked-on/lo-columbus/ohio-state-buckeyes-show/alert-ryan-day-fights-off-notre-dame-georgia-for-marcus-fakatouinside-buckeyes-recruitment-war/535-7e198a67-4a2f-49cc-beda-121bb8997edb",
-          "title": "ALERT: Ryan Day FIGHTS Off Notre Dame & Georgia for Marcus Fakatou—INSIDE Buckeyes Recruitment War!",
-          "publisher": "13WMAZ",
+          "url": "https://www.fool.com/retirement/2026/12/01/average-social-security-benefit-at-ages-62-70/",
+          "title": "Here's the Average Social Security Benefit at Ages 62 to 70",
+          "publisher": "The Motley Fool",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc52K6ICXqPEAPM4u_y9AAiV9nQl1owkpPCHFNP9B1-JysGmgI8i4egobJuJI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9fnu8X6g2HrNGV1dTye8Io0Tz5wgzrhbz3vs226aqXZquWNloVpNrFblN1Mg"
         },
         {
-          "url": "https://www.on3.com/rivals/news/signing-day-eve-pm-update-the-buzz-regarding-5-star-dl-marcus-fakatou/",
-          "title": "Signing Day Eve PM Update: The buzz regarding 5-star DL Marcus Fakatou",
-          "publisher": "On3",
+          "url": "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
+          "title": "Confirmed payments | Retirees could receive up to $5,358 a month in 2027 if they meet this requirement",
+          "publisher": "El Cronista",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfhzwuURdQm07rnuadtOthHt9hnwQy4vNXtF7-Xck4eD3HW1jDTOVi50Q2gLY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS81xTNmNSusAUGxiihjEwaks-NzspZQn6CyfqqjutI_PxoOcLP0pIdRlbi9YM"
         },
         {
-          "url": "https://www.onefootdown.com/notre-dame-fighting-irish-football/87831/national-signing-day-notre-dame-pushes-to-flip-two-5-star-defensive-players",
-          "title": "NATIONAL SIGNING DAY: Notre Dame pushes to flip two 5-Star defensive players",
-          "publisher": "One Foot Down",
+          "url": "https://www.tikr.com/blog/if-you-have-fewer-than-35-years-of-work-a-15000-part-time-year-could-add-385-71-a-year-to-your-social-security",
+          "title": "If You Have Fewer Than 35 Years of Work, a $15,000 Part-Time Year Could Add $385.71 a Year to Your Social Security",
+          "publisher": "TIKR.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxHJeIzrOFAGv6fyQMvqonJ8M9-odcY1krE8LqYq_IYYSLzuVHuDiBILQDD6Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKmGQb9dYobKySIDQFV9K1pW06KD0uvzbLeM8EmZeUtF7lyNCoJUd4M4VSxbg"
         }
       ]
     }
