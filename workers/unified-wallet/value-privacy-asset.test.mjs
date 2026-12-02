@@ -29,3 +29,17 @@ test('Supported assets preserve valid value', () => {
         assert.equal(r.eligibility, 'valid');
     }
 });
+
+import {canTransfer} from './value-privacy.mjs';
+
+test('Transfer guard rejects unsupported assets', () => {
+    for (const asset of ['UNKNOWN', 'STARCOIN', null, undefined]) {
+        assert.equal(canTransfer({...base, asset}), false);
+    }
+});
+
+test('Transfer guard accepts eligible supported assets', () => {
+    for (const asset of ['GITS', 'BUBBLE_BIT']) {
+        assert.equal(canTransfer({...base, asset}), true);
+    }
+});

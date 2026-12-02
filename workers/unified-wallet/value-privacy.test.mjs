@@ -9,6 +9,7 @@ import {
 } from './value-privacy.mjs';
 
 const valid = {
+    asset: 'BUBBLE_BIT',
     verified: true,
     moderation: 'allowed',
     measurable: true,

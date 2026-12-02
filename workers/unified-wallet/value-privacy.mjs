@@ -46,7 +46,8 @@ export function eligibility(r) {
 }
 
 export function canTransfer(r) {
-    return eligibility(r) === 'valid';
+    return ['GITS','BUBBLE_BIT'].includes(r?.asset)
+        && eligibility(r) === 'valid';
 }
 
 export function publicReceipt(r) {
