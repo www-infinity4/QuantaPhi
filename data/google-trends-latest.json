@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T15:34:57.066087Z",
+  "checked_at": "2026-12-02T16:01:47.942479Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "hollywood reporter taylor swift",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T15:40:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/",
+        "https://www.yahoo.com/entertainment/music/concerts/articles/taylor-swift-fans-react-potential-185331261.html",
+        "https://www.usatoday.com/story/entertainment/music/2026/12/02/taylor-swift-tour-hollywood-reporter-wedding-photos/93048484007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBQsZPvKdJE5JGLzMODvcCP8Se0ZK3DLh44CDkvrrYdVmmmiIemay5pi9oboo",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/",
+          "title": "Taylor Swift Gets Personal With Julia Roberts: “I’ll Live or Die by Being in Control”",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBQsZPvKdJE5JGLzMODvcCP8Se0ZK3DLh44CDkvrrYdVmmmiIemay5pi9oboo"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/taylor-swift-fans-react-potential-185331261.html",
+          "title": "Taylor Swift Fans React to Potential 2028 Tour With Dramatic Declarations: ‘I’ll Sell My House’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPTaWiNSxtJfUBP2lubSiGsGYEEA6WqGlWAgBf2feQjqMWJ20m2S5uqsFPJnE"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/02/taylor-swift-tour-hollywood-reporter-wedding-photos/93048484007/",
+          "title": "Taylor Swift opens up about wedding photos, next tour and film plans",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ6qvCmmpVBqWOQPS8P5hLrU7A6ZjZXK4NecGKx6adpJs6NFAoveUatMvJXvA"
+        }
+      ]
+    },
+    {
+      "query": "foo fighters tour 2027",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T15:40:00Z",
+      "related_news_urls": [
+        "https://onmilwaukee.com/articles/foo-fighters-milwaukee-2027-tour-tease",
+        "https://pitchfork.com/story/foo-fighters-plot-2027-tour/",
+        "https://www.jsonline.com/story/entertainment/music/2026/12/02/foo-fighters-coming-to-american-family-field-in-milwaukee/93047671007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmNOVv4e-hOB8m6mQ4g8N9zAc2rHJHE2MrURRxV2d1HAXtI5YQa9u7Hh9EQOE",
+      "image_credit": "OnMilwaukee",
+      "news": [
+        {
+          "url": "https://onmilwaukee.com/articles/foo-fighters-milwaukee-2027-tour-tease",
+          "title": "Foo Fighters are teasing a 2027 Milwaukee concert with a Giving Tuesday donation",
+          "publisher": "OnMilwaukee",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmNOVv4e-hOB8m6mQ4g8N9zAc2rHJHE2MrURRxV2d1HAXtI5YQa9u7Hh9EQOE"
+        },
+        {
+          "url": "https://pitchfork.com/story/foo-fighters-plot-2027-tour/",
+          "title": "Foo Fighters Plot 2027 Tour",
+          "publisher": "Pitchfork",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaU4LFRPjyDQL2MxzNVTNRcbXSXFkfopxawH4-5929intqMQSaYiI9PQLtxRk"
+        },
+        {
+          "url": "https://www.jsonline.com/story/entertainment/music/2026/12/02/foo-fighters-coming-to-american-family-field-in-milwaukee/93047671007/",
+          "title": "Foo Fighters coming to American Family Field in Milwaukee",
+          "publisher": "Milwaukee Journal Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyIIVLPdO1-sKdIw_5nojY8YOsqps6gtLC10pIpYIRb2UdAdroQHPKP0PL_No"
+        }
+      ]
+    },
+    {
+      "query": "jatori williams",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T15:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/auburn/article/jatori-williams-flips-to-florida-state-from-auburn-tigers-football-recruiting-293764658/",
+        "https://www.tomahawknation.com/florida-state-football/142065/fsu-seminoles-blue-chip-offensive-lineman-jatori-williams-from-auburn",
+        "https://www.al.com/auburnfootball/2026/12/top-100-in-state-offensive-lineman-flips-from-auburn-on-national-signing-day.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0snCq3Voy4BgTdvNTreNCT3SHbP20o5gQNU13Qtf6hncIUx77vcI749tLftM",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/auburn/article/jatori-williams-flips-to-florida-state-from-auburn-tigers-football-recruiting-293764658/",
+          "title": "Auburn suffers big Signing Day loss, Top247 OL Jatori Williams flips to FSU",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0snCq3Voy4BgTdvNTreNCT3SHbP20o5gQNU13Qtf6hncIUx77vcI749tLftM"
+        },
+        {
+          "url": "https://www.tomahawknation.com/florida-state-football/142065/fsu-seminoles-blue-chip-offensive-lineman-jatori-williams-from-auburn",
+          "title": "FSU flips blue-chip offensive lineman Jatori Williams from Auburn",
+          "publisher": "Tomahawk Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgp9SB6fmopCdyCERIprJRMtnUyisTtfAO3dgyMLB9zfVfN7KMcaBoJ19Zaw4"
+        },
+        {
+          "url": "https://www.al.com/auburnfootball/2026/12/top-100-in-state-offensive-lineman-flips-from-auburn-on-national-signing-day.html",
+          "title": "Top 100 in-state offensive lineman flips from Auburn on National Signing Day",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkiWFbmcc2jy0m0K0VlpaIGG5IjkL_Cnyoaikc4waJWpsVMfieEh5I3mdN9oU"
+        }
+      ]
+    },
+    {
+      "query": "brysen wright",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T15:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/florida-state/longformarticle/fsu-football-signing-day-hq-293745269/",
+        "https://www.tallahassee.com/story/sports/college/fsu/football/2026/12/02/florida-state-football-recruiting-signing-day-glenn-schumann--live/93043291007/",
+        "https://www.tomahawknation.com/florida-state-football/141784/fsu-tribe-2027-early-signing-period-hub-recruiting-official-prospects"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT29GRcpCP2tz_QAUYKYiw62X72kjC5g2J9Rfv-JmVoyef59GWiRZ1Vm9qaEAA",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/florida-state/longformarticle/fsu-football-signing-day-hq-293745269/",
+          "title": "Noles247 National Signing Day HQ: QB Logan Flaherty has officially signed with FSU",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT29GRcpCP2tz_QAUYKYiw62X72kjC5g2J9Rfv-JmVoyef59GWiRZ1Vm9qaEAA"
+        },
+        {
+          "url": "https://www.tallahassee.com/story/sports/college/fsu/football/2026/12/02/florida-state-football-recruiting-signing-day-glenn-schumann--live/93043291007/",
+          "title": "FSU signing day: Live updates on Glenn Schumann's busy day",
+          "publisher": "Tallahassee Democrat",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVFe7xhyaiF4uTfAIxlbBMuTTzC-GC0wlJNIvy9C5Fe9VKl1U14uBX0P9XKDM"
+        },
+        {
+          "url": "https://www.tomahawknation.com/florida-state-football/141784/fsu-tribe-2027-early-signing-period-hub-recruiting-official-prospects",
+          "title": "Florida State’s Tribe 2027 Early Signing Period Hub",
+          "publisher": "Tomahawk Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfZD5WnMeYXvJqcJGE8Ml8KTm8cxBzepvNLes6us8lAIfVyhrJ_ReqciqaKQM"
+        }
+      ]
+    },
+    {
+      "query": "army basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T15:30:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/betting/news/umbc-army-prediction-odds-time-2026-college-basketball-picks-wednesday-december-2/",
+        "https://www.foxsports.com/articles/cbk/watt-leads-army-against-umbc-after-24point-showing",
+        "https://umbcretrievers.com/story.aspx?filename=mens-basketball-this-week-in-retrievernation-11-30-12-6&file_date=11/30/2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbtgB3b8jWS7qG4X_B_3v9FVElNf_tdSACvOmKxMSQhQkgQhSKdI5kfi6ba2c",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/betting/news/umbc-army-prediction-odds-time-2026-college-basketball-picks-wednesday-december-2/",
+          "title": "UMBC vs. Army prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 2 by proven model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbtgB3b8jWS7qG4X_B_3v9FVElNf_tdSACvOmKxMSQhQkgQhSKdI5kfi6ba2c"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/watt-leads-army-against-umbc-after-24point-showing",
+          "title": "Watt leads Army against UMBC after 24-point showing",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+        },
+        {
+          "url": "https://umbcretrievers.com/story.aspx?filename=mens-basketball-this-week-in-retrievernation-11-30-12-6&file_date=11/30/2026",
+          "title": "This Week in #RetrieverNation: 11/30-12/6",
+          "publisher": "UMBC Retrievers",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2WOJsVoIGvlWek6eued7vMWuVrYjPMp1vgAv1oKXJ-oQ93LWYM-2hI0TmuNg"
+        }
+      ]
+    },
     {
       "query": "italy",
       "approx_searches": "200+",
       "published_at": "2026-12-02T15:00:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/news/world/articles/lorenzo-medicis-artworks-reassembled-500-142046427.html",
-        "https://www.repubblica.it/en/culture/2026/12/02/news/the_magnificent_s_rediscovered_world_lorenzo_de__medici_s_universe_is_brought_back_to_life_at_palazzo_pitti-425765962/",
-        "https://www.chronicleonline.com/news/world/italy-il-magnifico-1492-exhibition/image_0a7f4ad8-58c3-5991-9720-a5d6620f3ddc.html"
+        "https://www.initaly.it/en/articolo/a-palazzo-pitti-la-mostra-magnifico-1492-racconta-il-collezionismo-mediceo-45566",
+        "https://suaragarut.id/en/lorenzo-medici-art-collection-florence"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuL9vE3hxt7TKx7TKRoz4IahzLFPURB8mrL8GRAsUvKs4aXdpv2en6oFcmmQQ",
       "image_credit": "Yahoo",
@@ -26,18 +201,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuL9vE3hxt7TKx7TKRoz4IahzLFPURB8mrL8GRAsUvKs4aXdpv2en6oFcmmQQ"
         },
         {
-          "url": "https://www.repubblica.it/en/culture/2026/12/02/news/the_magnificent_s_rediscovered_world_lorenzo_de__medici_s_universe_is_brought_back_to_life_at_palazzo_pitti-425765962/",
-          "title": "The Magnificent’s Rediscovered World: Lorenzo de’ Medici’s universe is brought back to life at Palazzo Pitti",
-          "publisher": "la Repubblica",
+          "url": "https://www.initaly.it/en/articolo/a-palazzo-pitti-la-mostra-magnifico-1492-racconta-il-collezionismo-mediceo-45566",
+          "title": "Palazzo Pitti presents “Magnifico 1492,” an exhibition on Medici collecting",
+          "publisher": "inITALY",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTekFKE0bZ-_TqZx209qlfnWcHzh9fTqaUi82b9PTMjNaKztvOSglEHFQD6r3Y"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEM8aUQz0H3O0RZLxQTTek2mS22suqPhSYi9NcLdzZa9UJqCMjpFheAlCGEcs"
         },
         {
-          "url": "https://www.chronicleonline.com/news/world/italy-il-magnifico-1492-exhibition/image_0a7f4ad8-58c3-5991-9720-a5d6620f3ddc.html",
-          "title": "Italy Il Magnifico 1492 Exhibition",
-          "publisher": "chronicleonline.com",
+          "url": "https://suaragarut.id/en/lorenzo-medici-art-collection-florence",
+          "title": "Florence Reassembles Lorenzo de Medici's Art Collection",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk_E6xxq3bAdkEZiceOshe2OomGPpAKc3uYw9RTEWFpI90PiHIzlAUOjcMfs0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBXbvRHrSFiYp189gz-D-mfdUUhqfMzqzXGRLNDvnFCq0aUmQLC9rYgeuWxeo"
         }
       ]
     },
@@ -81,19 +256,19 @@
       "approx_searches": "500+",
       "published_at": "2026-12-02T14:40:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/lsu/longformarticle/lsu-tigers-football-national-signing-day-hq-tracking-lane-kiffin-class-jalen-brewster-ahmad-hudson-293752507/",
+        "https://www.detroitnews.com/story/sports/college/2026/12/02/national-signing-day-live-updates--live/93037102007/",
         "https://www.usatoday.com/story/sports/high-school/football/2026/12/02/jalen-brewster-signs-with-texas-tech-on-early-signing-day/93049025007/",
-        "https://www.nola.com/sports/lsu/lsu-football-2027-recruiting-class-lane-kiffin-commitments-flips/article_2e080589-7ebc-433c-9d31-382dfcf9b30f.html"
+        "https://www.dallasnews.com/high-school-sports/football/article/texas-tech-joey-mcguire-early-signing-day-22557223.php"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlX_-exx0K21sIoP1m4WMjPjP0bQtc4bnhwvA7KL4mRkroMrcA23_dgu2afqc",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXOV-OOXQ1kjD_5K62lrtMNyTvGBiGEm4XJQGryx3e5wFV6ipp7zLqmiq-NLM",
+      "image_credit": "The Detroit News",
       "news": [
         {
-          "url": "https://247sports.com/college/lsu/longformarticle/lsu-tigers-football-national-signing-day-hq-tracking-lane-kiffin-class-jalen-brewster-ahmad-hudson-293752507/",
-          "title": "National Signing Day HQ: Tracking LSU’s 2027 Recruiting Class on Signing Day",
-          "publisher": "247Sports",
+          "url": "https://www.detroitnews.com/story/sports/college/2026/12/02/national-signing-day-live-updates--live/93037102007/",
+          "title": "Gideon Gash makes it official with Texas Tech: Signing-day updates",
+          "publisher": "The Detroit News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlX_-exx0K21sIoP1m4WMjPjP0bQtc4bnhwvA7KL4mRkroMrcA23_dgu2afqc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXOV-OOXQ1kjD_5K62lrtMNyTvGBiGEm4XJQGryx3e5wFV6ipp7zLqmiq-NLM"
         },
         {
           "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/02/jalen-brewster-signs-with-texas-tech-on-early-signing-day/93049025007/",
@@ -103,11 +278,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBRPs1osvlWfp5CVQdodZ4zY9O7dedRJwZxsNAEQ89FKch9i3l1MS4wJdMWtg"
         },
         {
-          "url": "https://www.nola.com/sports/lsu/lsu-football-2027-recruiting-class-lane-kiffin-commitments-flips/article_2e080589-7ebc-433c-9d31-382dfcf9b30f.html",
-          "title": "What to know about LSU football’s 2027 recruiting class before the early-signing period begins",
-          "publisher": "NOLA.com",
+          "url": "https://www.dallasnews.com/high-school-sports/football/article/texas-tech-joey-mcguire-early-signing-day-22557223.php",
+          "title": "Joey McGuire prioritized landing elite Texas recruits. Now, it’s paying off for Texas Tech",
+          "publisher": "Dallas News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShdn-H_OKpjU-fl3d_8BCpTXPUJIa9q2ZvXzRawFoqLt5dOK4akxa_XmOeqzQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpYBOpGlIFjBG1f1ZJ8DNXAXkaEgRz7Ml1pdAUwLXSWWD4obBAcL7HuP4eiaQ"
+        }
+      ]
+    },
+    {
+      "query": "bound",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T14:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cqzr5k3mdm88o",
+        "https://www.yahoo.com/news/us/articles/drunk-mom-jailed-exposing-herself-002854997.html",
+        "https://www.foxnews.com/us/drunken-mom-disney-bound-flight-locked-up-pulling-down-pants-front-families-forcing-landing"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnBOU286oQKU9jQJxpBJkxK3YPr_F--J1QqM_e7Ohuyyp7N11CX1MKQhz0Zfk",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cqzr5k3mdm88o",
+          "title": "Halifax mum who exposed herself on Tui flight jailed for 10 months",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnBOU286oQKU9jQJxpBJkxK3YPr_F--J1QqM_e7Ohuyyp7N11CX1MKQhz0Zfk"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/drunk-mom-jailed-exposing-herself-002854997.html",
+          "title": "Drunk Mom Jailed After Exposing Herself to Families on Packed Orlando Flight",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkUihSzecIuAF0irO6fg4v2rwMsUM25RrGOl5QGY2UxsmAax5sHrd5jwLAqtY"
+        },
+        {
+          "url": "https://www.foxnews.com/us/drunken-mom-disney-bound-flight-locked-up-pulling-down-pants-front-families-forcing-landing",
+          "title": "Drunken mom on Disney-bound flight locked up for pulling down pants in front of families, forcing landing",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGtCmBxay72Qv54FyovcWT--zJ8FzWTT0oGqJuVKEO7C6-MDBZZvgqqRBI5ZM"
         }
       ]
     },
@@ -143,216 +353,6 @@
           "publisher": "Page Six",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD069t3HvdPUm_ZJstovZQc0GfhjFMNj5vnfDDuTh_GhGR8Toma93CzP3R0Vg"
-        }
-      ]
-    },
-    {
-      "query": "bound",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T14:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cqzr5k3mdm88o",
-        "https://www.the-independent.com/news/uk/crime/sarah-parker-jail-drunk-flight-flashing-birmingham-orlando-b3094708.html",
-        "https://www.foxnews.com/us/drunken-mom-disney-bound-flight-locked-up-pulling-down-pants-front-families-forcing-landing"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnBOU286oQKU9jQJxpBJkxK3YPr_F--J1QqM_e7Ohuyyp7N11CX1MKQhz0Zfk",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cqzr5k3mdm88o",
-          "title": "Halifax mum who exposed herself on Tui flight jailed for 10 months",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnBOU286oQKU9jQJxpBJkxK3YPr_F--J1QqM_e7Ohuyyp7N11CX1MKQhz0Zfk"
-        },
-        {
-          "url": "https://www.the-independent.com/news/uk/crime/sarah-parker-jail-drunk-flight-flashing-birmingham-orlando-b3094708.html",
-          "title": "Drunk mother-of-two jailed after exposing herself on packed transatlantic flight",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMoadEAvbRJVYJE3XNT8o_a-EML500k3fzkSiYsteziSeUIyNm39kcsxSc7xs"
-        },
-        {
-          "url": "https://www.foxnews.com/us/drunken-mom-disney-bound-flight-locked-up-pulling-down-pants-front-families-forcing-landing",
-          "title": "Drunken mom on Disney-bound flight locked up for pulling down pants in front of families, forcing landing",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGtCmBxay72Qv54FyovcWT--zJ8FzWTT0oGqJuVKEO7C6-MDBZZvgqqRBI5ZM"
-        }
-      ]
-    },
-    {
-      "query": "nick lennear",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T14:30:00Z",
-      "related_news_urls": [
-        "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318305817.html",
-        "https://247sports.com/college/miami/article/miami-flips-lb-grant-moser-signing-day-293694336/",
-        "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCfwGOrawSZtuatzp5y_6wUOxYon3CL4iCtYtUeObtCfr0zWWuZox2g7iDz30",
-      "image_credit": "Miami Herald",
-      "news": [
-        {
-          "url": "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318305817.html",
-          "title": "Hurricanes have locked in most of star-studded 2027 recruiting class. Meet the group",
-          "publisher": "Miami Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCfwGOrawSZtuatzp5y_6wUOxYon3CL4iCtYtUeObtCfr0zWWuZox2g7iDz30"
-        },
-        {
-          "url": "https://247sports.com/college/miami/article/miami-flips-lb-grant-moser-signing-day-293694336/",
-          "title": "Miami flips West Coast LB Grant Moser ahead of National Signing Day",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY1oHPrdQU6ZvgdIgesli9BR_jkOu4us8OtRuUQNzD9BUYwoyfRtziJNE5iEw"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/",
-          "title": "Miami and Notre Dame are No. 1 and No. 2 in college football recruiting. The gap is closer than it looks",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIQoSAtaw0veO6WSPN-YfWprV_goaLSMLOVq9Rz5LXziMwcEtLpw_HLDbIJD4"
-        }
-      ]
-    },
-    {
-      "query": "bari weiss",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T14:20:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
-        "https://www.wsj.com/business/media/60-minutes-tries-to-move-past-months-of-turmoil-50247817",
-        "https://www.yahoo.com/entertainment/tv/articles/ex-60-minutes-producer-doesn-182420173.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-xeTYpzEwVDUANFWVLp8BPiqYx5bQEar-IirtTkYgJkl_DFr4cP0HZxI5T1c",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/media/2026/dec/02/bari-weiss-60-minutes-viewership",
-          "title": "Bari Weiss radically overhauled 60 Minutes. So far, it hasn’t moved the needle with viewers",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-xeTYpzEwVDUANFWVLp8BPiqYx5bQEar-IirtTkYgJkl_DFr4cP0HZxI5T1c"
-        },
-        {
-          "url": "https://www.wsj.com/business/media/60-minutes-tries-to-move-past-months-of-turmoil-50247817",
-          "title": "‘60 Minutes’ Tries to Move Past Months of Turmoil",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS63Cb8OpN5nSueLqpGIqeBP9cw2yGikfzxR6IpIbUSQvVQEkBZkkzCCavvzXU"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/ex-60-minutes-producer-doesn-182420173.html",
-          "title": "Ex-60 Minutes Producer Doesn’t Hold Back About One Way Bari Weiss And Co. Have ‘Failed’ The Show",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsMQOOYvbdFneXPUny5vnWbl0BzHervQkdOT5QyG47J1CmzqTngXSrBS_OBJY"
-        }
-      ]
-    },
-    {
-      "query": "kate o'flynn",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T14:20:00Z",
-      "related_news_urls": [
-        "https://www.moviejawn.com/home/2026/12/02/best-of-2026-casting-in-widows-bay-features-tvjawn",
-        "https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html",
-        "https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXYPiLAA_ecSXMhr0wHAQaKTkf5o73SOHcDdVrOi7rceMVVweacy6hOqHOdMM",
-      "image_credit": "Moviejawn",
-      "news": [
-        {
-          "url": "https://www.moviejawn.com/home/2026/12/02/best-of-2026-casting-in-widows-bay-features-tvjawn",
-          "title": "Best of 2026: Old Woman. Possibly Damp. Faster Than Old Woman Should Be!—Casting in WIDOW'S BAY",
-          "publisher": "Moviejawn",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXYPiLAA_ecSXMhr0wHAQaKTkf5o73SOHcDdVrOi7rceMVVweacy6hOqHOdMM"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html",
-          "title": "‘We Need to Fuse Our Brains Together and Create a Superhuman’",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv57ZupjBx4Lj6xtOaBnz2glFpl1UNBvSzswTgJltkZcaJOboQEZ-6dI9UGlY"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html",
-          "title": "Will This Be Mike Leigh’s Last Movie? Reluctantly, He Thinks So.",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLaZW3kamtqUxLlGroZuD3yXbuq8gZi3kCEQw-2qe67hTmqnOsxa-m_4-9m9o"
-        }
-      ]
-    },
-    {
-      "query": "renaissance",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T14:10:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/video/6409133126112",
-        "https://www.crosswalk.com/headlines/contributors/amber-ginter/actor-david-henrie-reveals-how-losing-hunger-games-role-led-him-to-god.html",
-        "https://www.yahoo.com/news/videos/david-henrie-earn-christmas-010040528.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE1R2KPzhJuhBv2xl2k_pWg8HFM17VJDd-4zAjjxeiRY-pLV1kgUYpeAxxnu0",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/video/6409133126112",
-          "title": "We’re in a renaissance of faith, actor says",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE1R2KPzhJuhBv2xl2k_pWg8HFM17VJDd-4zAjjxeiRY-pLV1kgUYpeAxxnu0"
-        },
-        {
-          "url": "https://www.crosswalk.com/headlines/contributors/amber-ginter/actor-david-henrie-reveals-how-losing-hunger-games-role-led-him-to-god.html",
-          "title": "Actor David Henrie Reveals How Losing 'The Hunger Games’ Role Led Him to God",
-          "publisher": "Crosswalk.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUtXS5HmmIBnIdgm7NnjbYtaWC11QDC0CY56TGHdxTDpqNzh3gdcFVMrCMo-k"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/david-henrie-earn-christmas-010040528.html",
-          "title": "David Henrie on how to 'earn Christmas'",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQprI9cujQPzE34uTU3KqKYIxMb-QkK5df_Pv80xPU88cYenegitd7CdSdZS-I"
-        }
-      ]
-    },
-    {
-      "query": "average monthly social security benefit",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T14:10:00Z",
-      "related_news_urls": [
-        "https://www.fool.com/retirement/2026/12/01/average-social-security-benefit-at-ages-62-70/",
-        "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
-        "https://www.tikr.com/blog/if-you-have-fewer-than-35-years-of-work-a-15000-part-time-year-could-add-385-71-a-year-to-your-social-security"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9fnu8X6g2HrNGV1dTye8Io0Tz5wgzrhbz3vs226aqXZquWNloVpNrFblN1Mg",
-      "image_credit": "The Motley Fool",
-      "news": [
-        {
-          "url": "https://www.fool.com/retirement/2026/12/01/average-social-security-benefit-at-ages-62-70/",
-          "title": "Here's the Average Social Security Benefit at Ages 62 to 70",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9fnu8X6g2HrNGV1dTye8Io0Tz5wgzrhbz3vs226aqXZquWNloVpNrFblN1Mg"
-        },
-        {
-          "url": "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
-          "title": "Confirmed payments | Retirees could receive up to $5,358 a month in 2027 if they meet this requirement",
-          "publisher": "El Cronista",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS81xTNmNSusAUGxiihjEwaks-NzspZQn6CyfqqjutI_PxoOcLP0pIdRlbi9YM"
-        },
-        {
-          "url": "https://www.tikr.com/blog/if-you-have-fewer-than-35-years-of-work-a-15000-part-time-year-could-add-385-71-a-year-to-your-social-security",
-          "title": "If You Have Fewer Than 35 Years of Work, a $15,000 Part-Time Year Could Add $385.71 a Year to Your Social Security",
-          "publisher": "TIKR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKmGQb9dYobKySIDQFV9K1pW06KD0uvzbLeM8EmZeUtF7lyNCoJUd4M4VSxbg"
         }
       ]
     }
