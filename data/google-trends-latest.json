@@ -3,47 +3,152 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T21:34:29.546430Z",
+  "checked_at": "2026-12-02T22:01:44.298178Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "liverpool vs",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T21:20:00Z",
+      "query": "estêvão willian",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T21:40:00Z",
       "related_news_urls": [
-        "https://www.skysports.com/football/live-blog/13618447/liverpool-vs-sunderland-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
-        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
-        "https://www.si.com/soccer/liverpool-vs-sunderland-predictions-12-2-26"
+        "https://sapo.pt/artigo/chelsea-estuda-troca-com-o-barcelona-por-fermin-lopez-e-estevao-6b0c5a8dc5870b6e089b1514",
+        "https://www.jornalcruzeiro.com.br/tendencias/chelsea-aceita-trocar-estevao-com-barcelona-rogerio-ceni-se-manifesta-sobre-volta-ao-flamengo/",
+        "https://bolanarede.pt/internacional/liga-inglesa/chelsea-xabi-alonso-propoe-troca-que-pode-marcar-o-mercado/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGOQvs6c7sSZx73Ooldr6Zq3fG7LbMwS6yMwbQY4IGL8DMqOdsRXssouYqqdA",
-      "image_credit": "Sky Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVfve49x16Je9mgcDZ8Jm8MCsHE0R5D7H9pG5csNJrAXmLfzC8GEmiRjQlSC0",
+      "image_credit": "SAPO",
       "news": [
         {
-          "url": "https://www.skysports.com/football/live-blog/13618447/liverpool-vs-sunderland-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
-          "title": "Liverpool vs Sunderland LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream",
-          "publisher": "Sky Sports",
+          "url": "https://sapo.pt/artigo/chelsea-estuda-troca-com-o-barcelona-por-fermin-lopez-e-estevao-6b0c5a8dc5870b6e089b1514",
+          "title": "Chelsea estuda troca com o Barcelona por Fermín López e Estêvão",
+          "publisher": "SAPO",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGOQvs6c7sSZx73Ooldr6Zq3fG7LbMwS6yMwbQY4IGL8DMqOdsRXssouYqqdA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVfve49x16Je9mgcDZ8Jm8MCsHE0R5D7H9pG5csNJrAXmLfzC8GEmiRjQlSC0"
         },
         {
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
-          "title": "Team news: Confirmed Liverpool line-up v Sunderland",
-          "publisher": "Liverpool FC",
+          "url": "https://www.jornalcruzeiro.com.br/tendencias/chelsea-aceita-trocar-estevao-com-barcelona-rogerio-ceni-se-manifesta-sobre-volta-ao-flamengo/",
+          "title": "Chelsea aceita trocar Estêvão com Barcelona; Rogério Ceni se manifesta sobre volta ao Flamengo",
+          "publisher": "www.jornalcruzeiro.com.br",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYoKCy1mUBsgKqm_iEoNlPjP5ibQNc-ELYm-rqXoCcpzzt1pJCF8qcacS-z-A"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjuLdtqO1QBP8ZSNtPW5o7sI-SL3WcM__aoUKcvngUvq_JZDRVc5qaswfG20Q"
         },
         {
-          "url": "https://www.si.com/soccer/liverpool-vs-sunderland-predictions-12-2-26",
-          "title": "Liverpool vs. Sunderland Predictions: Visitors Up Against It at Anfield",
-          "publisher": "Sports Illustrated",
+          "url": "https://bolanarede.pt/internacional/liga-inglesa/chelsea-xabi-alonso-propoe-troca-que-pode-marcar-o-mercado/",
+          "title": "Chelsea: Xabi Alonso propõe troca que pode marcar o mercado",
+          "publisher": "Bola na Rede",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSfKUh2Ga6Sz6Fa9kD-p3zCpPbGjXJAR8nBFKasfrKCIHXLtCyPtKizLYhon4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuWAsgdqXkrLCkooevJh5BX8VW339mi4Ml187Rws_qU_xTFpDblZGw8xnZym8"
+        }
+      ]
+    },
+    {
+      "query": "cruz azul vs toluca",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T21:30:00Z",
+      "related_news_urls": [
+        "https://www.tudn.com/futbol/liga-mx/toluca-vs-cruz-azul-a-que-hora-y-donde-ver-el-partido-de-semifinales-ida-de-la-liga-mx-apertura-2026",
+        "https://www.telemundo.com/deportes/liga-mx/toluca-es-favorito-en-liguilla-cuando-se-enfrenta-a-cruz-azul-asi-el-h-rcna612462",
+        "https://www.rayados.com/es/noticias/21716/listos-los-dias-y-horarios-de-rayados-en-la-semifinal"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJNz5FMVoApNwRRFalAIckSmx3Ox81TVD3nSQvT4-a3Av9lQh-uriPZApMDgM",
+      "image_credit": "TUDN",
+      "news": [
+        {
+          "url": "https://www.tudn.com/futbol/liga-mx/toluca-vs-cruz-azul-a-que-hora-y-donde-ver-el-partido-de-semifinales-ida-de-la-liga-mx-apertura-2026",
+          "title": "A qué hora y dónde ver el Toluca vs. Cruz Azul de Semifinales Ida",
+          "publisher": "TUDN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJNz5FMVoApNwRRFalAIckSmx3Ox81TVD3nSQvT4-a3Av9lQh-uriPZApMDgM"
+        },
+        {
+          "url": "https://www.telemundo.com/deportes/liga-mx/toluca-es-favorito-en-liguilla-cuando-se-enfrenta-a-cruz-azul-asi-el-h-rcna612462",
+          "title": "Toluca es favorito en Liguilla cuando se enfrenta a Cruz Azul; así el historial",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTi-Yi5yKq32wIbJdQ1vjolVV3_vpBgIXgKA3-m7JL7RbNLNyr4XHtIdWK6cwU"
+        },
+        {
+          "url": "https://www.rayados.com/es/noticias/21716/listos-los-dias-y-horarios-de-rayados-en-la-semifinal",
+          "title": "LISTOS LOS DÍAS Y HORARIOS DE RAYADOS EN LA SEMIFINAL",
+          "publisher": "Rayados",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzMcu3mRBE2OdD9Kc1FZQbs_7vHCPeFb_LnXkFd1WhV0IHmPg3SayVZFcQGYk"
+        }
+      ]
+    },
+    {
+      "query": "premier league table",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T21:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cxm2mv8j8173t",
+        "https://sports.yahoo.com/general/videos/pl-coventry-cruise-past-idle-211043037.html",
+        "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1vCblo6aok-DDAtIWQP505PPbqudgrP9hYf7bfw4k5nhrOZFyPPZm87XZTzg",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cxm2mv8j8173t",
+          "title": "Coventry City 2-0 Ipswich Town: Brandon Thomas-Asante double gives Sky Blues win",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1vCblo6aok-DDAtIWQP505PPbqudgrP9hYf7bfw4k5nhrOZFyPPZm87XZTzg"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/pl-coventry-cruise-past-idle-211043037.html",
+          "title": "PL Update: Coventry cruise past idle Ipswich",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL2Cfh3_Y26ICrOhIanbwXYAmK5hTRh_MpkZXPclew1j6ahNCzIZRzo-2n61Q"
+        },
+        {
+          "url": "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
+          "title": "Thomas-Asante keeps up Coventry’s home comforts against stalling Ipswich",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3E6dORmVbB0vBbF5I8advuUhRvhNgKtzXCNPTCIOuKVNtgWr4g1SX7_VXMy8"
+        }
+      ]
+    },
+    {
+      "query": "costco pokemon",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T21:20:00Z",
+      "related_news_urls": [
+        "https://uknip.co.uk/news/uk/uk-news/grown-men-exchange-blows-over-pokemon-cards-at-costco/",
+        "https://www.thesun.co.uk/news/41237118/shoppers-brawl-costco-pokemon-cards/",
+        "https://www.dailymail.com/video/news/video-3751813/Video-Violent-brawl-erupts-Costco-row-Pokemon-cards-queue.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQC6mg9w7ePshjynwh4sWGx7m3y2GNr_LAW-wD5Q9Z4hAkvGBh3RgzYnyO4K0M",
+      "image_credit": "UKNIP",
+      "news": [
+        {
+          "url": "https://uknip.co.uk/news/uk/uk-news/grown-men-exchange-blows-over-pokemon-cards-at-costco/",
+          "title": "STORE DISTURBANCE Fight breaks out at Costco in Hounslow amid reported row over Pokémon cards",
+          "publisher": "UKNIP",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQC6mg9w7ePshjynwh4sWGx7m3y2GNr_LAW-wD5Q9Z4hAkvGBh3RgzYnyO4K0M"
+        },
+        {
+          "url": "https://www.thesun.co.uk/news/41237118/shoppers-brawl-costco-pokemon-cards/",
+          "title": "Moment shoppers brawl in Costco chaos as cops called to mass punch-up over new Pokémon cards",
+          "publisher": "The Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2lQBmZMMcH9mpO7qWO6h1Kv9hcWWZ624ygllWVWdTwNn5B8sZBdeVlEV7giY"
+        },
+        {
+          "url": "https://www.dailymail.com/video/news/video-3751813/Video-Violent-brawl-erupts-Costco-row-Pokemon-cards-queue.html",
+          "title": "Video: Violent brawl erupts in Costco 'in row over Pokemon cards queue'",
+          "publisher": "Daily Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzQGwi_k-sQXECWQ_KWKUuGYbbnPLnjCdeg7qen_6h35fxtQRvoGHd5KN4bIY"
         }
       ]
     },
     {
       "query": "now stock",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T21:20:00Z",
       "related_news_urls": [
         "https://www.businesswire.com/news/home/20261201679729/en/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS",
@@ -73,6 +178,41 @@
           "publisher": "Seeking Alpha",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2YUnDNYIN0lOZ4bM7UHa_1tGXNg7g72E6Wa0TDU3dmBTZUFMfiFDlKcxvnyM"
+        }
+      ]
+    },
+    {
+      "query": "space exploration technologies corp",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T21:20:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e",
+        "https://www.bloomberg.com/news/videos/2026-12-02/investors-watch-for-tesla-spacex-merger-video",
+        "https://www.barrons.com/articles/tesla-stock-price-spacex-merger-41b3c6a0"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTZ8JXZJznk5XPRIHYlFL7X5uQxYGM0Jj-aD97OHuU_K8EYd60CofOb_lcxzs",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e",
+          "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTZ8JXZJznk5XPRIHYlFL7X5uQxYGM0Jj-aD97OHuU_K8EYd60CofOb_lcxzs"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/videos/2026-12-02/investors-watch-for-tesla-spacex-merger-video",
+          "title": "Watch Investors Watch For Tesla, SpaceX Merger",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUzxryyXnmnpMnJjs_ZP1PPJVixtzs69prVe1cL_XdFyqBpBijylbznarXFzI"
+        },
+        {
+          "url": "https://www.barrons.com/articles/tesla-stock-price-spacex-merger-41b3c6a0",
+          "title": "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2Ez559hWY-cpA7GqWRqYBZsT7sofYZmjcRRQO0hRHjCT6Vt0yetMFjHs3OAU"
         }
       ]
     },
@@ -113,12 +253,12 @@
     },
     {
       "query": "crm stock",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-02T21:00:00Z",
       "related_news_urls": [
         "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-        "https://www.barrons.com/articles/salesforce-earnings-stock-price-71e52a28",
-        "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise"
+        "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html",
+        "https://www.barrons.com/articles/salesforce-earnings-stock-price-71e52a28"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0D4TIWTgNdyXpOnVsCky3swB7_yZiDY8tEh7Wb1SbDCZ7nwLLLwiT4ur81Tg",
       "image_credit": "CNBC",
@@ -131,18 +271,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0D4TIWTgNdyXpOnVsCky3swB7_yZiDY8tEh7Wb1SbDCZ7nwLLLwiT4ur81Tg"
         },
         {
+          "url": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html",
+          "title": "Salesforce stock falls sharply after Q4 revenue, profit guidance miss estimates",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS60GM361W9Rxlme26qqVqxAaI6NSIAvC54YAwZoqbinGCAYFAC-41ltL2mfjw"
+        },
+        {
           "url": "https://www.barrons.com/articles/salesforce-earnings-stock-price-71e52a28",
           "title": "Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch",
           "publisher": "Barron's",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKifly4CY70qYsOkGbATemD3Rz3zD2m13Tqz2BgIXTwFaC-vYnKk6pLr-dKWI"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
-          "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5b7sYn7m1FFdXIOGV3yuZxDjvFaI9mAwACXfwk2MgsKJvIrtjJwVeuzlBzeI"
         }
       ]
     },
@@ -151,33 +291,33 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-02T21:00:00Z",
       "related_news_urls": [
-        "https://www.barrons.com/articles/snowflake-stock-earnings-breakout-69f87eef",
-        "https://www.cnbc.com/video/2026/12/02/options-action-snowflake-reports-after-bell.html",
-        "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983"
+        "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+        "https://finance.yahoo.com/markets/stocks/articles/snowflake-reports-financial-results-third-210500698.html",
+        "https://www.barrons.com/articles/snowflake-stock-earnings-breakout-69f87eef"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZixBy2NDrvoY7iOgwOJQG4ubpsI9eUTmD4eVxBURtzRR1Hj1zCAda6wvhdZ4",
-      "image_credit": "Barron's",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJRwuZ-rYDdH2RwD8fox9Whx-6F8988AN8Bin-qKLx0fNz4tBpmAc1Ut_-XTk",
+      "image_credit": "CNBC",
       "news": [
         {
+          "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+          "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJRwuZ-rYDdH2RwD8fox9Whx-6F8988AN8Bin-qKLx0fNz4tBpmAc1Ut_-XTk"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-reports-financial-results-third-210500698.html",
+          "title": "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT84dyosi6woLZpF4Z2dnoa-lKxvWHfhJS-ZhKxmHiPuDR_VfA-rFhJiqruRgM"
+        },
+        {
           "url": "https://www.barrons.com/articles/snowflake-stock-earnings-breakout-69f87eef",
-          "title": "Snowflake Stock Is Primed for a Breakout After Earnings, Analysts Say",
+          "title": "Snowflake Stock Surges After a Revenue Beat. Its Microsoft Deal Just Got Bigger.",
           "publisher": "Barron's",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZixBy2NDrvoY7iOgwOJQG4ubpsI9eUTmD4eVxBURtzRR1Hj1zCAda6wvhdZ4"
-        },
-        {
-          "url": "https://www.cnbc.com/video/2026/12/02/options-action-snowflake-reports-after-bell.html",
-          "title": "Options Action: Snowflake reports after bell",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ24Qv0RJNAAwaSKrjk36a2bhbhaUoBbuhlFnhERLRxA576TgYfJRlptf2tTuA"
-        },
-        {
-          "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983",
-          "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-          "publisher": "MarketWatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr7nuP7ZY7UtwWp1wexjrsAXISKz04IFH10gcIDePpDnkX77bFlD3XhqYGEcE"
         }
       ]
     },
@@ -186,19 +326,19 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-02T21:00:00Z",
       "related_news_urls": [
-        "https://www.elle.com/culture/celebrities/a74591210/taylor-swift-wedding-rings-bejeweled-minidress-la-event/",
+        "https://people.com/taylor-swift-accepts-sherry-lansing-leadership-award-12295091",
         "https://www.eonline.com/news/1438547/taylor-swift-steps-out-in-new-hairstyle-at-women-in-entertainment-gala-2026",
-        "https://www.hollywoodreporter.com/news/general-news/sherry-lansing-taylor-swift-thr-women-in-entertainment-gala-1236767778/"
+        "https://www.elle.com/culture/celebrities/a74591210/taylor-swift-wedding-rings-bejeweled-minidress-la-event/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRgRQBYifLdnaw2dbffgK8RTWmAPP0-WEbkSmYChgpWKVIkm6uH_828h5EidY",
-      "image_credit": "ELLE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.elle.com/culture/celebrities/a74591210/taylor-swift-wedding-rings-bejeweled-minidress-la-event/",
-          "title": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress at a Women in Entertainment Event in L.A.",
-          "publisher": "ELLE",
+          "url": "https://people.com/taylor-swift-accepts-sherry-lansing-leadership-award-12295091",
+          "title": "Taylor Swift Jokes Being a Leader Is Like a ‘Team Sport’ as She Accepts THR’s Leadership Award",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRgRQBYifLdnaw2dbffgK8RTWmAPP0-WEbkSmYChgpWKVIkm6uH_828h5EidY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg"
         },
         {
           "url": "https://www.eonline.com/news/1438547/taylor-swift-steps-out-in-new-hairstyle-at-women-in-entertainment-gala-2026",
@@ -208,151 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJa6bEryrzR_v5zW9oMpRirfzl_2TrTkbIqqSBejg8qT-MbQ5OyILHcFMasrU"
         },
         {
-          "url": "https://www.hollywoodreporter.com/news/general-news/sherry-lansing-taylor-swift-thr-women-in-entertainment-gala-1236767778/",
-          "title": "Sherry Lansing Recalls the Moment She Recognized Taylor Swift’s “Enormous Heart” at THR’s Women in Entertainment Gala",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.elle.com/culture/celebrities/a74591210/taylor-swift-wedding-rings-bejeweled-minidress-la-event/",
+          "title": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress at a Women in Entertainment Event in L.A.",
+          "publisher": "ELLE",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRkgy8YpcIQAqCo9TL2QINqW2NQtHrzVis-UWH1M6i0i7vXNhwGU2JBORvAuM"
-        }
-      ]
-    },
-    {
-      "query": "fcb",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T21:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/mr-lamine-yamal-brutally-mocks-095856246.html",
-        "https://www.goal.com/en/news/yamal-mocks-real-madrid-fans-with-a-provocative-question/blt315316ff3e631f31",
-        "https://m.dongqiudi.com/en/news/301506"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOKAF7BZkrVDptEw2Xb-XhixMp4-Vl4tW-l2LLqsPvjFY448gNbcnrBWRSqvw",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/mr-lamine-yamal-brutally-mocks-095856246.html",
-          "title": "'Mr Who?' - Lamine Yamal brutally mocks Real Madrid fans after inspiring Barcelona to dominant Deportivo victory",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOKAF7BZkrVDptEw2Xb-XhixMp4-Vl4tW-l2LLqsPvjFY448gNbcnrBWRSqvw"
-        },
-        {
-          "url": "https://www.goal.com/en/news/yamal-mocks-real-madrid-fans-with-a-provocative-question/blt315316ff3e631f31",
-          "title": "Yamal mocks Real Madrid fans with a provocative question",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYVxDGADaNvrVpZmnkftCJxqkcKKyFCslO-BY9sTnhl3oYP7wo8Y8wT1Drgpo"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/301506",
-          "title": "Lamine Yamal and Alavés post \"Mr. Who?\" to mock Real Madrid fans",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2yEzOCPR-CC1ff1kKp6N_k4UAcPIDIvN-JhN3vxVuxCR9uZAx9Aqv7DhJi2w"
-        }
-      ]
-    },
-    {
-      "query": "man u",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T20:50:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt",
-        "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t",
-        "https://www.bbc.com/sport/football/live/cmlyw1l747jgt"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ60FRhQpQ59dmuzWxdTHiULyenQAARPYZdLQOUTSBB9tqEQQ3LeVf836bAD_g",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt",
-          "title": "Premier League: Man City win, Man Utd trail Newcastle, Arsenal and Everton lead",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ60FRhQpQ59dmuzWxdTHiULyenQAARPYZdLQOUTSBB9tqEQQ3LeVf836bAD_g"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t",
-          "title": "Liverpool vs Sunderland: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRJg9y0ZeCH9ZOcoIX65z3X27R4sSsB2Sn0lHJ6MdUHuNfSzXJl5-5pzp5XIw"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/live/cmlyw1l747jgt",
-          "title": "Man City 2-0 Leeds: Enzo Fernandez and Erling Haaland score to end City's winless run",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVZk_mCEtZwq-S6lIL6ts1ogLJ9Zi0SST4yBYxtO56sGv--Ys_Ri8z1mOkM2w"
-        }
-      ]
-    },
-    {
-      "query": "barcelona vs",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-02T20:40:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/crp3ev58j54lt",
-        "https://www.nytimes.com/athletic/7828078/2026/12/02/barcelona-atletico-madrid-real-madrid-la-liga/",
-        "https://www.oregonlive.com/tv/2026/12/barcelona-vs-atletico-madrid-how-to-watch-la-liga-soccer-streaming-live-for-free-today.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/crp3ev58j54lt",
-          "title": "Barcelona vs Atlético Madrid: Spanish La Liga stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7828078/2026/12/02/barcelona-atletico-madrid-real-madrid-la-liga/",
-          "title": "Should Barcelona fear Atletico more than Real Madrid? - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuUd2PLDVGycp4IlfAfxzpndQw-9xhrXX_E7ePU_rJn03KHSNSxHt8tgGkhdM"
-        },
-        {
-          "url": "https://www.oregonlive.com/tv/2026/12/barcelona-vs-atletico-madrid-how-to-watch-la-liga-soccer-streaming-live-for-free-today.html",
-          "title": "Barcelona vs. Atlético Madrid: How to watch La Liga soccer streaming live for free today",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGx1WVgSCiw3LdFt4tCHYHgA8hsvgpO12Wl2m4CDlpRYNPi-QGv0-i6gkNkMI"
-        }
-      ]
-    },
-    {
-      "query": "barca vs",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T20:40:00Z",
-      "related_news_urls": [
-        "https://www.si.com/es-us/diego-simeone-se-sincera-sobre-el-momento-de-julian-alvarez-antes-de-enfrentar-al-barcelona",
-        "https://www.marca.com/futbol/atletico/2026/12/02/simeone-barcelona-cuatro-puntuales.html",
-        "https://es-us.noticias.yahoo.com/deportes/pablo-barrios-novedad-lista-atleti-105100193.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXdnHgrsjO1zZHevk0RA61MMfYHwT1gMbJ9p696sVsmP067EvdN76kYGbUYsw",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/es-us/diego-simeone-se-sincera-sobre-el-momento-de-julian-alvarez-antes-de-enfrentar-al-barcelona",
-          "title": "Diego Simeone se sincera sobre el momento de Julián Álvarez antes de enfrentar al Barcelona",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXdnHgrsjO1zZHevk0RA61MMfYHwT1gMbJ9p696sVsmP067EvdN76kYGbUYsw"
-        },
-        {
-          "url": "https://www.marca.com/futbol/atletico/2026/12/02/simeone-barcelona-cuatro-puntuales.html",
-          "title": "Simeone, a Barcelona sin cuatro puntales",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8FfD0aMniIV2S_B5WeRoCRJyPbxGje-FMVJ-CFteeLqp3D6jKLWAG2h2PpVs"
-        },
-        {
-          "url": "https://es-us.noticias.yahoo.com/deportes/pablo-barrios-novedad-lista-atleti-105100193.html",
-          "title": "Pablo Barrios, la novedad. La lista del Atleti para el Camp Nou 📋",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCnUJlsGFJVCij_BSxNrZdwTI9HIIJRR3gm89zehVGuWG4IyX7HEcZYCN6kGs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRgRQBYifLdnaw2dbffgK8RTWmAPP0-WEbkSmYChgpWKVIkm6uH_828h5EidY"
         }
       ]
     }
