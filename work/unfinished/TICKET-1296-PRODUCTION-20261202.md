@@ -37,3 +37,7 @@ Implemented source:
 Local evidence: 131 focused Node tests passed, then the new private-verifier regression passed; five Python deployment tests passed. Node and Bash syntax checks passed. Exact-head GitHub CI, independent final release approval, actual deployment and real two-account wallet readback remain separate requirements.
 
 Independent source review found and drove corrections for D1 query limits, saved-turn provenance, History retention, private-repository verification, duplicate credits across devices, outbox starvation/concurrent tab loss, timeout budgets and source gating. Production completion is not claimed.
+
+PR opened: https://github.com/www-infinity4/QuantaPhi/pull/2201 . First source head: `42db94a2f8ba802a796fa0873c8a1b7c87775600`.
+
+Exact-head CI identified an optional-browser-API compatibility regression in the new voucher retry registration. Guarded absent document/listener/timer APIs; the actual 93-test recovery/routing suite then passed. Corrected an Android source-shape assertion independently reproduced as stale at the base commit; it now checks the existing authenticated builder and team-ticket route. Added a sixth Python test verifying deliberate flag replacement while preserving database targets. Existing live jobs returned HTML HTTP 429 from the deployed Bubbles gateway; no source test or synthetic wallet receipt is substituted for that failed live acceptance. Promotion remains held; no live flags or balances changed.

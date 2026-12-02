@@ -199,9 +199,9 @@ async function retryBitVouchers(){
  }catch{/* Per-receipt keys survive storage and network outages without replacing other tabs' work. */}
  finally{bitDrainRunning=false}
 }
-global.addEventListener('online',()=>void retryBitVouchers());
-document.addEventListener('starquest:ledger-connected',()=>void retryBitVouchers());
-setInterval(()=>{if(document.visibilityState==='visible')void retryBitVouchers()},30000);
+global.addEventListener?.('online',()=>void retryBitVouchers());
+if(typeof document!=='undefined')document.addEventListener?.('starquest:ledger-connected',()=>void retryBitVouchers());
+if(typeof setInterval==='function'&&typeof document!=='undefined')setInterval(()=>{if(document.visibilityState==='visible')void retryBitVouchers()},30000);
 function recoverWallet(force=false){
  if(!PAID_ORIGINS.has(location.origin)||(!force&&findDeviceToken()&&hasAccountProfile()))return false;
  try{

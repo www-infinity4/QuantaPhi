@@ -47,6 +47,14 @@ class ProductionDeploymentTests(unittest.TestCase):
                 release.api("/accounts/" + release.ACCOUNT + "/workers/scripts/unified-wallet/settings")
             opener.assert_not_called()
 
+    def test_deliberate_enablement_preserves_every_other_binding_target(self):
+        before={"bindings":[{"name":"BUBBLE_BITS_ENABLED","type":"plain_text","text":"0"},{"name":"DB","type":"d1","id":"original"}]}
+        actual={"BUBBLE_BITS_ENABLED":{"name":"BUBBLE_BITS_ENABLED","type":"plain_text","text":"1"},"DB":{"name":"DB","type":"d1","database_id":"original"}}
+        release.verify_preserved_bindings(before,actual,{"BUBBLE_BITS_ENABLED":"1"})
+        actual["DB"]["database_id"]="another"
+        with self.assertRaisesRegex(RuntimeError,"Database target changed"):
+            release.verify_preserved_bindings(before,actual,{"BUBBLE_BITS_ENABLED":"1"})
+
 
 if __name__ == "__main__":
     unittest.main()

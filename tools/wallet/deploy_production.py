@@ -125,6 +125,22 @@ def bindings_by_name(settings):
     return {binding["name"]: binding for binding in settings["bindings"]}
 
 
+def verify_preserved_bindings(before, actual, replacements):
+    for name, binding in bindings_by_name(before).items():
+        if actual.get(name, {}).get("type") != binding["type"]:
+            raise RuntimeError("Binding preservation readback failed: " + name)
+        for key in ["text", "service", "environment", "entrypoint", "namespace_id", "class_name"]:
+            if key == "text" and name in replacements:
+                continue
+            if key in binding and actual[name].get(key) != binding[key]:
+                raise RuntimeError("Binding target changed: " + name)
+        if binding["type"] == "d1" and actual[name].get("database_id", actual[name].get("id")) != binding.get("database_id", binding.get("id")):
+            raise RuntimeError("Database target changed: " + name)
+    for name, value in replacements.items():
+        if actual.get(name, {}).get("type") != "plain_text" or actual[name].get("text") != value:
+            raise RuntimeError("Production variable readback failed: " + name)
+
+
 def require_approved_source():
     subprocess.run(["git", "fetch", "origin", "main"], cwd=ROOT, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     subprocess.run(["git", "merge-base", "--is-ancestor", "HEAD", "origin/main"], cwd=ROOT, check=True)
@@ -212,17 +228,11 @@ def main():
         save()
         proof = api(worker_path(name) + "/versions/" + version)
         actual = {binding["name"]: binding for binding in proof["resources"]["bindings"]}
-        for old_name, binding in bindings_by_name(snapshots[name][0]).items():
-            if actual.get(old_name, {}).get("type") != binding["type"]:
-                raise RuntimeError("Binding preservation readback failed: " + name + "/" + old_name)
-            for key in ["text", "service", "environment", "entrypoint", "namespace_id", "class_name"]:
-                if key in binding and actual[old_name].get(key) != binding[key]:
-                    raise RuntimeError("Binding target changed: " + name + "/" + old_name)
-            if binding["type"] == "d1" and actual[old_name].get("database_id", actual[old_name].get("id")) != binding.get("database_id", binding.get("id")):
-                raise RuntimeError("Database target changed: " + name + "/" + old_name)
-        for key, value in values.items():
-            if actual.get(key, {}).get("text") != value:
-                raise RuntimeError("Production variable readback failed: " + key)
+        verify_preserved_bindings(snapshots[name][0], actual, values)
+        if name == "unified-wallet":
+            verifier = actual.get("GITS_VERIFIER", {})
+            if verifier.get("type") != "service" or verifier.get("service") != "infinity-brain-clock" or verifier.get("entrypoint") or verifier.get("environment", "production") != "production":
+                raise RuntimeError("Private commit verifier target readback failed")
         print("CANDIDATE VERIFIED:", name, version)
     if args.stage:
         print("CANDIDATES UPLOADED. Production traffic and balances unchanged.")
