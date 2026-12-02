@@ -125,7 +125,7 @@
     if(!merged.length)return;
     const added=merged.filter(track=>!before.has(track.url)).length;
     tracks=merged;
-    if(playbackRequested&&selected){
+    if((playbackRequested||audio.getAttribute('src'))&&selected){
       trackIndex=Math.max(0,tracks.findIndex(track=>track.url===selected));
       if(added)newArrivalWaiting=true;
     }else if(added){trackIndex=0;}
@@ -172,6 +172,7 @@
     emitRadioState();
   }
   function setTrack() {
+    clearStall();
     audio.src = tracks[trackIndex].url;
     status.textContent = tracks[trackIndex].title+' · '+songCount();
   }
@@ -303,7 +304,7 @@
   }
 
   function recoverStall(){
-    clearStall();
+    if(stallTimer!==null)return;
     if(!playbackRequested || !tracks.length)return;
     const current=generation;
     const position=audio.currentTime;
