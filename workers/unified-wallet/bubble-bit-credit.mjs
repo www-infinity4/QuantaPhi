@@ -1,5 +1,6 @@
 // Only the existing authenticated Brain service may call creditBubbleBit.
 // Isolated append-only asset ledger; never edits Quants, Star Coins or Infinity.
+import {creditProductionGits} from './production-credit.mjs';
 const tools=new Set(['github.read_file','github.read_repository','github.search','github.commit','github.workflow_checks']);
 const id=x=>typeof x==='string'&&/^[A-Za-z0-9_-]{8,100}$/.test(x);
 const fail=code=>{throw Object.assign(new Error(code),{status:503})};
@@ -36,7 +37,10 @@ export async function creditBubbleBit(env,value){
  await env.DB.prepare(p.sql).bind(...p.params).run();
  const saved=await env.DB.prepare('SELECT user_id,packet_json FROM bubble_bit_credits WHERE receipt_id=?1').bind(input.receiptId).first();
  if(saved?.user_id!==input.userId||saved.packet_json!==JSON.stringify(input))fail('bit_receipt_conflict');
- return {ok:true,asset:'BUBBLE_BIT',receiptId:input.receiptId,creditId:input.receiptId,amount:1};
+ // A pending GIT verification leaves the Bit durable and the Brain outbox
+ // retryable. It never reruns the source tool or duplicates either credit.
+ const gits=input.tool==='github.commit'&&env.GITS_ENABLED==='1'?await creditProductionGits(env,input):null;
+ return {ok:true,asset:'BUBBLE_BIT',receiptId:input.receiptId,creditId:input.receiptId,amount:1,...(gits?{gits}:{})};
 }
 export async function readBubbleBits(env,userId){
  if(env.BUBBLE_BITS_ENABLED!=='1'||!env.DB)return {available:false,credited:null};

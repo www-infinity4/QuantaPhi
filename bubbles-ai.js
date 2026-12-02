@@ -117,6 +117,9 @@ async function bubblesFetch(url,options={},timeoutMs=15000){
   reject(Error('Bubbles request timed out; server completion is unverified.'));
  },timeoutMs);});
  try{return await Promise.race([deadline,(async()=>{
+  if(typeof AI==='string'&&url===AI&&typeof options.body==='string'&&window.QuantaCloudConnection){
+   try{const body=JSON.parse(options.body);if(!body.image){if(!body.requestId)body.requestId=crypto.randomUUID();const walletToken=await Promise.race([Promise.resolve(window.QuantaCloudConnection.resolveDeviceToken?.()),new Promise(resolve=>setTimeout(resolve,500))]);if(walletToken)options={...options,body:JSON.stringify({...body,walletToken})};}}catch{}
+  }
   const response=await fetch(url,{...options,signal:controller.signal});
   // Browser Response supplies arrayBuffer(). Test transports may implement only json().
   if(typeof response.arrayBuffer!=='function')return response;
@@ -124,6 +127,7 @@ async function bubblesFetch(url,options={},timeoutMs=15000){
   // Headers alone do not complete a request: keep the deadline while reading
   // the body so the caller's json() cannot leave Bubbles waiting forever.
   const bytes=await response.arrayBuffer();
+  if(typeof AI==='string'&&url===AI&&response.ok){try{const data=JSON.parse(new TextDecoder().decode(bytes));if(data.bitVoucher)void window.QuantaCloudConnection?.queueBitVoucher?.(data.bitVoucher);}catch{}}
   return new Response([204,205,304].includes(response.status)?null:bytes,{
    status:response.status,statusText:response.statusText,headers:response.headers
   });
@@ -421,16 +425,21 @@ function isWeatherTownReply(value){
  return /^(?:\d{5}(?:-\d{4})?|[a-z][a-z .’'-]*(?:,? +[a-z][a-z .’'-]*)?)$/i.test(text);
 }
 let currentBitContext=null;
+let currentSubmittedMessage=null;
 async function currentOwnerContext(query){
  currentBitContext=null;
  const empty={related:[],userInstructions:[],capabilities:[],state:'unavailable'};
  if(embedded||!ownerReady||!ownerHeaders)return empty;
  const headers=ownerHeaders,thread=activeThread;
  try{
-  const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:[],query,sessionId:thread,bitContext:true})},1300);
+  const submitted=typeof keepChat!=='undefined'&&keepChat?{id:crypto.randomUUID(),role:'user',text:String(query).slice(0,6000),at:Date.now(),sessionId:thread}:null;
+  currentSubmittedMessage=submitted;
+  let walletToken;
+  try{if(submitted)walletToken=await Promise.race([Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),new Promise(resolve=>setTimeout(resolve,500))]);}catch{}
+  const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:submitted?[submitted]:[],submittedMessageId:submitted?.id,query,sessionId:thread,bitContext:!!submitted,...(walletToken?{walletToken}:{})})},6500);
   const result=await response.json();
   if(!response.ok||!result.ok||ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
-  currentBitContext=result.bitContext?.sessionId===thread?result.bitContext:null;
+  if(submitted&&currentSubmittedMessage?.id===submitted.id)currentBitContext=result.bitContext?.sessionId===thread?result.bitContext:null;
   return {related:Array.isArray(result.related)?result.related:[],userInstructions:Array.isArray(result.userInstructions)?result.userInstructions:[],capabilities:Array.isArray(result.capabilities)?result.capabilities:[],state:'retrieved'};
  }catch{return empty}
 }
@@ -482,7 +491,10 @@ function saveThread(){
  return save(THREAD_INDEX,threadIndex.slice(0,150));
 }
 function persistChat(){
- for(const m of messages){if(!m.id)m.id=crypto.randomUUID();if(!m.at)m.at=Date.now();m.sessionId=activeThread;}
+ for(const m of messages){
+  if(!m.id&&m.role==='user'&&currentSubmittedMessage?.sessionId===activeThread&&m.text===currentSubmittedMessage.text&&!currentSubmittedMessage.claimed){m.id=currentSubmittedMessage.id;m.at=currentSubmittedMessage.at;currentSubmittedMessage.claimed=true;}
+  if(!m.id)m.id=crypto.randomUUID();if(!m.at)m.at=Date.now();m.sessionId=activeThread;
+ }
  if(!embedded&&keepChat){
   for(const m of messages)if(!memoryAck.has(m.id))
    memoryPending.set(m.id,{id:m.id,at:m.at,role:m.role,text:m.text.slice(0,6000),sessionId:m.sessionId});
@@ -4018,7 +4030,7 @@ async function directGithubOperation(operation,{quiet=false,showIteration=!quiet
  let result;
  try{
   const response=await bubblesFetch(BRAIN+'/work/github',{method:'POST',headers:{...headers,'Content-Type':'application/json'},
-   body:JSON.stringify({...operation,requestId,sessionId:receiptThread,...(typeof currentBitContext!=='undefined'&&currentBitContext?.sessionId===receiptThread?{bitContext:currentBitContext}:{})})},18000);
+   body:JSON.stringify({...operation,requestId,sessionId:receiptThread,...(typeof currentBitContext!=='undefined'&&currentBitContext?.sessionId===receiptThread?{bitContext:currentBitContext,submittedMessageId:typeof currentSubmittedMessage!=='undefined'?currentSubmittedMessage?.id:undefined}:{})})},18000);
   result=await response.json();
   if(showIteration&&typeof publishSavedGithubIterations==='function')publishSavedGithubIterations(result,receiptThread);
   if(!response.ok){
