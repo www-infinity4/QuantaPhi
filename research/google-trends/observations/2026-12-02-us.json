@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T14:02:09.293477Z",
+  "checked_at": "2026-12-02T14:37:57.894797Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "aaron rodgers mike mccarthy steelers",
+      "query": "kate o'flynn",
       "approx_searches": "200+",
+      "published_at": "2026-12-02T14:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html",
+        "https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html",
+        "https://deadline.com/2026/12/tender-loving-care-script-mike-leigh-read-the-screenplay-1237236341/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv57ZupjBx4Lj6xtOaBnz2glFpl1UNBvSzswTgJltkZcaJOboQEZ-6dI9UGlY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/30/t-magazine/kate-oflynn-viv-albertine-tender-loving-care.html",
+          "title": "Admiration Society: Kate O’Flynn and Viv Albertine",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv57ZupjBx4Lj6xtOaBnz2glFpl1UNBvSzswTgJltkZcaJOboQEZ-6dI9UGlY"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/01/movies/mike-leigh-tender-loving-care.html",
+          "title": "Will This Be Mike Leigh’s Last Movie? Reluctantly, He Thinks So.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLaZW3kamtqUxLlGroZuD3yXbuq8gZi3kCEQw-2qe67hTmqnOsxa-m_4-9m9o"
+        },
+        {
+          "url": "https://deadline.com/2026/12/tender-loving-care-script-mike-leigh-read-the-screenplay-1237236341/",
+          "title": "‘Tender Loving Care’: Read The Screenplay For Mike Leigh’s Meditation On Love And Aging In The Modern World",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGp4GS0t2WmFsiKYdFl4sFhRnf2XNLOYBFnazKCnRhxmQES72RZ9-ZAz3Y56w"
+        }
+      ]
+    },
+    {
+      "query": "average monthly social security benefit",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T14:10:00Z",
+      "related_news_urls": [
+        "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
+        "https://financebuzz.com/average-social-security-78-year-olds-2",
+        "https://legis1.com/news/social-security-benefit-formula-replaces-more-pay"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS81xTNmNSusAUGxiihjEwaks-NzspZQn6CyfqqjutI_PxoOcLP0pIdRlbi9YM",
+      "image_credit": "El Cronista",
+      "news": [
+        {
+          "url": "https://www.cronista.com/en/finance/confirmed-payments-retirees-could-receive-up-to-5358-a-month-in-2027-if-they-meet-this-requirement/",
+          "title": "Confirmed payments | Retirees could receive up to $5,358 a month in 2027 if they meet this requirement",
+          "publisher": "El Cronista",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS81xTNmNSusAUGxiihjEwaks-NzspZQn6CyfqqjutI_PxoOcLP0pIdRlbi9YM"
+        },
+        {
+          "url": "https://financebuzz.com/average-social-security-78-year-olds-2",
+          "title": "Here's the Average Social Security Benefit of 78-Year-Old Americans (How Do You Compare?)",
+          "publisher": "FinanceBuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoZPixFRHiAP_qFbn_O0wFj5VFji6g0AaQyYHY8q9u1FakYvSx2vyA_mLHY0g"
+        },
+        {
+          "url": "https://legis1.com/news/social-security-benefit-formula-replaces-more-pay",
+          "title": "Social Security Benefit Formula Replaces More Wages for Low Earners",
+          "publisher": "Legis1",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWnjujO0dgbx8vn2WXnWQwD9NhdywsP62vlrOlSwsnMb1VTERZ6eYrCiftJ5M"
+        }
+      ]
+    },
+    {
+      "query": "renaissance",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T14:10:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/video/6409133126112",
+        "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/stephen-baldwin-predicts-radical-move-of-the-holy-spirit-in-hollywood.html",
+        "https://style.news.am/eng/news/117371/stephen-baldwin-says-more-and-more-hollywood-stars-are-turning-to-christianity.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE1R2KPzhJuhBv2xl2k_pWg8HFM17VJDd-4zAjjxeiRY-pLV1kgUYpeAxxnu0",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/video/6409133126112",
+          "title": "We’re in a renaissance of faith, actor says",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRE1R2KPzhJuhBv2xl2k_pWg8HFM17VJDd-4zAjjxeiRY-pLV1kgUYpeAxxnu0"
+        },
+        {
+          "url": "https://www.crosswalk.com/headlines/contributors/milton-quintanilla/stephen-baldwin-predicts-radical-move-of-the-holy-spirit-in-hollywood.html",
+          "title": "Stephen Baldwin Predicts ‘Radical Move of the Holy Spirit’ in Hollywood",
+          "publisher": "Crosswalk.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7MJdHn3f_WRTmgDjqI3dg2puvSTUe0d_VjT3TT8wKEsORfUMqLyPbJek9tpc"
+        },
+        {
+          "url": "https://style.news.am/eng/news/117371/stephen-baldwin-says-more-and-more-hollywood-stars-are-turning-to-christianity.html",
+          "title": "Stephen Baldwin Says More and More Hollywood Stars Are Turning to Christianity",
+          "publisher": "NEWS.am STYLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRelKYSZpH9deT2z9nG3iyk66lLZVq0Bo3ZiRy79kobbNpmNH80vMJPbmK2aiI"
+        }
+      ]
+    },
+    {
+      "query": "today show",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T14:00:00Z",
+      "related_news_urls": [
+        "https://www.mercurynews.com/2026/11/30/with-new-contract-savannah-guthrie-is-reportedly-seeking-a-new-co-anchor/",
+        "https://www.irishstar.com/culture/entertainment/savanna-guthrie-today-co-anchor-37935419",
+        "https://www.cleveland.com/entertainment/2026/12/today-host-mourns-heartbreaking-loss-i-miss-you-with-all-my-heart.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGJLWOvaCWtf7xN6RdJK_9zdLhtan-iSYKLFF0KPt4IMV2aRBcP-mzzYCNZWQ",
+      "image_credit": "The Mercury News",
+      "news": [
+        {
+          "url": "https://www.mercurynews.com/2026/11/30/with-new-contract-savannah-guthrie-is-reportedly-seeking-a-new-co-anchor/",
+          "title": "With new contract, Savannah Guthrie is reportedly seeking a new co-anchor",
+          "publisher": "The Mercury News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGJLWOvaCWtf7xN6RdJK_9zdLhtan-iSYKLFF0KPt4IMV2aRBcP-mzzYCNZWQ"
+        },
+        {
+          "url": "https://www.irishstar.com/culture/entertainment/savanna-guthrie-today-co-anchor-37935419",
+          "title": "Savannah Guthrie is the 'driving force' behind Today Show co-anchor shakeup",
+          "publisher": "Irish Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBeYdq4tWEF8t_979SxSaewgU66qfafhWszytMxmy_VaNP1wWsske-C0ihamE"
+        },
+        {
+          "url": "https://www.cleveland.com/entertainment/2026/12/today-host-mourns-heartbreaking-loss-i-miss-you-with-all-my-heart.html",
+          "title": "‘Today’ host mourns heartbreaking loss: ‘I miss you with all my heart’",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3FxeLtyWdhX7nuR-AwttSnLgTymSsm4lquvuXpBzJLAJ22Uwea5TKwhw57-M"
+        }
+      ]
+    },
+    {
+      "query": "miss rachel",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ms-rachel-defends-idea-americans-215521045.html",
+        "https://www.foxnews.com/video/6409110200112",
+        "https://nypost.com/2026/12/02/us-news/ms-rachel-criticizes-insults-of-mamdani-and-el-sayed-suggesting-everyone-learn-arabic/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXn8BIeSoaLHDIHrhAF2c7s3DtA6uDU3odgSr5s3Vqxvh0NEjZt8f3YhRNwRQ",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ms-rachel-defends-idea-americans-215521045.html",
+          "title": "Ms. Rachel Defends the Idea of Americans Learning Arabic: ‘Why Are We So Racist?’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXn8BIeSoaLHDIHrhAF2c7s3DtA6uDU3odgSr5s3Vqxvh0NEjZt8f3YhRNwRQ"
+        },
+        {
+          "url": "https://www.foxnews.com/video/6409110200112",
+          "title": "Ms Rachel defends using F-bomb in social media comment about Israel",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHqXhpFDVVTl2iTo3R6gy3Hzjjslh8v3UwjUd9qoV-Ra-EXsP3JbOkr_S4Wbk"
+        },
+        {
+          "url": "https://nypost.com/2026/12/02/us-news/ms-rachel-criticizes-insults-of-mamdani-and-el-sayed-suggesting-everyone-learn-arabic/",
+          "title": "Ms. Rachel criticizes insults of Mamdani and El-Sayed, suggests everyone ‘learn Arabic’",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoM19jioZt6D-mlvFWtnCXD--_eRtA7jVpRL2SQRxirkdDZmzJv6cd44eRW5A"
+        }
+      ]
+    },
+    {
+      "query": "aaron rodgers mike mccarthy steelers",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T13:40:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers",
-        "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
-        "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh"
+        "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh",
+        "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmpvhet9lRHbU9p4WEksozE2d-rPmGtDGBng6sTuhfuFG0g9mlwJZ1F4uWoY",
       "image_credit": "ESPN",
@@ -26,18 +201,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmpvhet9lRHbU9p4WEksozE2d-rPmGtDGBng6sTuhfuFG0g9mlwJZ1F4uWoY"
         },
         {
-          "url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
-          "title": "Inside Aaron Rodgers’ Unprecedented Ultimatum That Resulted In His Departure",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5xWWZuzG7uySJLgs1Zy9yXMRg9MScypRBk-RSz4Yk8M93tfnSqyRXgzG23EA"
-        },
-        {
           "url": "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh",
           "title": "How things went sour between Rodgers and McCarthy",
           "publisher": "NBC Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRduhsP9KL6Uw_J1gXf_u1eh67OEzOyLn6AjLebTcYka8EIcsvwMJL6Ct0HXIo"
+        },
+        {
+          "url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
+          "title": "Inside Aaron Rodgers’ Unprecedented Ultimatum That Resulted In His Departure",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5xWWZuzG7uySJLgs1Zy9yXMRg9MScypRBk-RSz4Yk8M93tfnSqyRXgzG23EA"
         }
       ]
     },
@@ -46,13 +221,20 @@
       "approx_searches": "200+",
       "published_at": "2026-12-02T13:40:00Z",
       "related_news_urls": [
+        "https://www.13wmaz.com/video/sports/locked-on/lo-columbus/ohio-state-buckeyes-show/alert-ryan-day-fights-off-notre-dame-georgia-for-marcus-fakatouinside-buckeyes-recruitment-war/535-7e198a67-4a2f-49cc-beda-121bb8997edb",
         "https://www.onefootdown.com/notre-dame-fighting-irish-football/87831/national-signing-day-notre-dame-pushes-to-flip-two-5-star-defensive-players",
-        "https://www.on3.com/rivals/news/signing-day-eve-pm-update-the-buzz-regarding-5-star-dl-marcus-fakatou/",
-        "https://www.newsbreak.com/essentially-sports-363861119/5037089367715-nation-s-no-2-dl-breaks-silence-on-ohio-state-commitment-amid-notre-dame-flip-speculation"
+        "https://sports.yahoo.com/college-football/articles/texas-still-unfinished-business-heading-160005556.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxHJeIzrOFAGv6fyQMvqonJ8M9-odcY1krE8LqYq_IYYSLzuVHuDiBILQDD6Q",
-      "image_credit": "One Foot Down",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc52K6ICXqPEAPM4u_y9AAiV9nQl1owkpPCHFNP9B1-JysGmgI8i4egobJuJI",
+      "image_credit": "13WMAZ",
       "news": [
+        {
+          "url": "https://www.13wmaz.com/video/sports/locked-on/lo-columbus/ohio-state-buckeyes-show/alert-ryan-day-fights-off-notre-dame-georgia-for-marcus-fakatouinside-buckeyes-recruitment-war/535-7e198a67-4a2f-49cc-beda-121bb8997edb",
+          "title": "ALERT: Ryan Day FIGHTS Off Notre Dame & Georgia for Marcus Fakatou—INSIDE Buckeyes Recruitment War!",
+          "publisher": "13WMAZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc52K6ICXqPEAPM4u_y9AAiV9nQl1owkpPCHFNP9B1-JysGmgI8i4egobJuJI"
+        },
         {
           "url": "https://www.onefootdown.com/notre-dame-fighting-irish-football/87831/national-signing-day-notre-dame-pushes-to-flip-two-5-star-defensive-players",
           "title": "NATIONAL SIGNING DAY: Notre Dame pushes to flip two 5-Star defensive players",
@@ -61,24 +243,52 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxHJeIzrOFAGv6fyQMvqonJ8M9-odcY1krE8LqYq_IYYSLzuVHuDiBILQDD6Q"
         },
         {
-          "url": "https://www.on3.com/rivals/news/signing-day-eve-pm-update-the-buzz-regarding-5-star-dl-marcus-fakatou/",
-          "title": "Signing Day Eve PM Update: The buzz regarding 5-star DL Marcus Fakatou",
-          "publisher": "On3",
+          "url": "https://sports.yahoo.com/college-football/articles/texas-still-unfinished-business-heading-160005556.html",
+          "title": "Texas Still Has Unfinished Business Heading Into Early Signing Day",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfhzwuURdQm07rnuadtOthHt9hnwQy4vNXtF7-Xck4eD3HW1jDTOVi50Q2gLY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX-ZdhqYa8kTlYFWSoLZVP4LtR5Lfw1tYnygugS4c7amsxkBWucVedNZ4OCwQ"
+        }
+      ]
+    },
+    {
+      "query": "trader joes tote bag",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:40:00Z",
+      "related_news_urls": [
+        "https://www.delish.com/food-news/a74554476/trader-joes-jewel-tone-mini-tote-bags-december-2026/",
+        "https://www.foxnews.com/food-drink/trader-joes-holiday-mini-tote-bags-spark-backlash-shoppers-slam-new-designs",
+        "https://www.usatoday.com/story/grocery/stores/2026/12/01/trader-joes-releasing-new-jewel-tone-tote-bags/92957855007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSllfEVLYvIEdxzu7vy11cGnW3375bKR2uvFu1VjU9QwjJLYD6GnbGEJQi5Ebo",
+      "image_credit": "Delish",
+      "news": [
+        {
+          "url": "https://www.delish.com/food-news/a74554476/trader-joes-jewel-tone-mini-tote-bags-december-2026/",
+          "title": "Trader Joe’s Just Confirmed New $2.99 Mini Totes—But Shoppers Are Divided On The Colors",
+          "publisher": "Delish",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSllfEVLYvIEdxzu7vy11cGnW3375bKR2uvFu1VjU9QwjJLYD6GnbGEJQi5Ebo"
         },
         {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5037089367715-nation-s-no-2-dl-breaks-silence-on-ohio-state-commitment-amid-notre-dame-flip-speculation",
-          "title": "Nation's No. 2 DL Breaks Silence on Ohio State Commitment Amid Notre Dame Flip Speculation",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.foxnews.com/food-drink/trader-joes-holiday-mini-tote-bags-spark-backlash-shoppers-slam-new-designs",
+          "title": "Trader Joe’s holiday mini tote bags spark backlash as shoppers slam new designs",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP-qALRLG-LaKHQol7Q4coeNhioYCxJZqFBhvZqd2-uhjklCDbJLd32sGfswQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpZVq0MOHf5GSR3BzN4x9v0EIAbOdb9UVZJeXgmlKY_aI6SDcSVxb_iE6aKo0"
+        },
+        {
+          "url": "https://www.usatoday.com/story/grocery/stores/2026/12/01/trader-joes-releasing-new-jewel-tone-tote-bags/92957855007/",
+          "title": "Trader Joe's is dropping new bags this week. See the merch",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O1r-c3dOeAQ3CwDLBiltoPKm35IyE6Ht3w-y61v17OZg3EwKmgTNMPsX9z8"
         }
       ]
     },
     {
       "query": "tomorrowland",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T13:30:00Z",
       "related_news_urls": [
         "https://news.pollstar.com/2026/12/01/insomniac-tomorrowland-to-bring-unity-back-to-sphere-in-2027/",
@@ -112,48 +322,13 @@
       ]
     },
     {
-      "query": "scotland",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T13:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm702x1e1ky2t",
-        "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
-        "https://www.skysports.com/football/news/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvZoBinEgqhz0p865jVdThOCKnsvyZAaTQBk6bqKksIhczkxvEz6bTk5bnC0s",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cm702x1e1ky2t",
-          "title": "Scotland lose home leg against Sweden in World Cup play-off",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvZoBinEgqhz0p865jVdThOCKnsvyZAaTQBk6bqKksIhczkxvEz6bTk5bnC0s"
-        },
-        {
-          "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
-          "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt0wlfGqeWgpC-VVrWNE-ESkj7q5jetIIbTfFHPAhjl4saLgp2jWpFdJZA0Cw"
-        },
-        {
-          "url": "https://www.skysports.com/football/news/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
-          "title": "Women's World Cup qualifying play-offs: Wales and Scotland beaten but Republic of Ireland win in Poland",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrB0XOyAqdO8F_dWVVZfK2-q9Pk38eewljpU5-TCs0uMXTvARW0jzFRwBGsvk"
-        }
-      ]
-    },
-    {
       "query": "rivals",
       "approx_searches": "200+",
       "published_at": "2026-12-02T13:30:00Z",
       "related_news_urls": [
         "https://deadline.com/2026/12/rivals-season-2-ending-explained-season-3-david-tennant-1237233144/",
-        "https://collider.com/rivals-season-2-finale-spoiler-explained-alex-lamb/",
-        "https://www.independent.co.uk/bulletin/culture/rivals-season-2-finale-disney-plus-uk-b3095258.html"
+        "https://www.telegraph.co.uk/tv/2026/12/02/rivals-series-2-episode-12-review/",
+        "https://collider.com/rivals-season-2-finale-spoiler-explained-alex-lamb/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTxqL5DfJVr_QTorasZJy-h7jeuSz1uOV4C2Xc6rE8K4_raxm7_0OirSdv7W8",
       "image_credit": "Deadline",
@@ -166,193 +341,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTxqL5DfJVr_QTorasZJy-h7jeuSz1uOV4C2Xc6rE8K4_raxm7_0OirSdv7W8"
         },
         {
+          "url": "https://www.telegraph.co.uk/tv/2026/12/02/rivals-series-2-episode-12-review/",
+          "title": "Rivals finally gave us the moment we’ve been waiting for – but it felt wrong",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8NdVlGsVU4llb9Wc21u7op-MPYHOFywF06GgaxFGriMIhXcPm5ie-umufEIA"
+        },
+        {
           "url": "https://collider.com/rivals-season-2-finale-spoiler-explained-alex-lamb/",
           "title": "‘Rivals’ Boss Confirms Another Rupert and Taggie \"Love Triangle\" To Come After Season 2",
           "publisher": "Collider",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQT5E4Y1_-0DWA0dsSZUqV8Kz9uPK1cjYpYUggOUWo3zuk9ZgZJI4JmFYM1F0"
-        },
-        {
-          "url": "https://www.independent.co.uk/bulletin/culture/rivals-season-2-finale-disney-plus-uk-b3095258.html",
-          "title": "When will the Rivals season 2 finale be released on Disney+?",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5QmD-QzYRQgJJyX46s6-68RjhBHMfkET7E-Jj9DU79ESUhUx5Snw1jAsUu0A"
-        }
-      ]
-    },
-    {
-      "query": "ea sports fc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T13:30:00Z",
-      "related_news_urls": [
-        "https://www.ea.com/games/ea-sports-fc/fc-pro/news/fc-pro-open-md1-and-md2-viewership-rewards",
-        "https://www.hotspawn.com/ea-fc-27/news/ea-fc-pro-open-27-week-one",
-        "https://aftermath.site/ea-fc-john-motson-ai/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPT2P-HnT7O3PfwYZp3hs7pafjW78KXSgxGuhIGmZwvSWpp7TuAZdM6W2oGUs",
-      "image_credit": "EA",
-      "news": [
-        {
-          "url": "https://www.ea.com/games/ea-sports-fc/fc-pro/news/fc-pro-open-md1-and-md2-viewership-rewards",
-          "title": "FC Pro Open MD1 & MD2 Viewership Rewards",
-          "publisher": "EA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPT2P-HnT7O3PfwYZp3hs7pafjW78KXSgxGuhIGmZwvSWpp7TuAZdM6W2oGUs"
-        },
-        {
-          "url": "https://www.hotspawn.com/ea-fc-27/news/ea-fc-pro-open-27-week-one",
-          "title": "EA FC Pro Open 27: Vejrgang Goes Undefeated, Tekkz Takes Lead In His Group",
-          "publisher": "Hotspawn",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEqGks8rGw-_oy3ThPOgafZgW1XvHgjE9gDDRWyOLujVF6CGDKfLeGG-GefjQ"
-        },
-        {
-          "url": "https://aftermath.site/ea-fc-john-motson-ai/",
-          "title": "To Call EA's Plan To Bring A Dead Commentator's Voice Back To EA Sports FC Via AI 'Ghoulish' Would Be Selling It Short",
-          "publisher": "Aftermath",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0RONc2b6PwYMa8LiSd3kkrC-9y6wUPEUd_gJgOnSKT-dLv_eTOHcj-8gnWvQ"
-        }
-      ]
-    },
-    {
-      "query": "bowl projections 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T13:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
-        "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
-        "https://www.nytimes.com/athletic/7823894/2026/11/30/college-football-bowl-projections-cfp-schedule/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
-          "title": "2026-27 Week 13 College Football Playoff, bowl projections",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
-          "title": "Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzQQBwQ_7JO-9JG6p-pTuJV3cjWQoTegp-l7zfnbQZPENisFQL9MzzuSPa44A"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7823894/2026/11/30/college-football-bowl-projections-cfp-schedule/",
-          "title": "College football bowl projections: LSU-USC in Vegas, Alabama-Ohio State in Orlando - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZm3-W3kCdwJCxVUaBuk6mraEx6iLGRhFghWJkbZCu4gtFKrs-bwrIUHK21o0"
-        }
-      ]
-    },
-    {
-      "query": "country music",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T13:20:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-culture/choosin-texas-extends-billboard-hot-100-record-30-weeks-langley-domination-continues",
-        "https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-number-one-30-weeks/",
-        "https://www.yahoo.com/entertainment/music/new-albums/articles/country-star-ella-langley-sets-213200095.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBWBemTQWoO_OkcvYaMwS5AKRZVt3BYl3xcE31fEWpd6hz65VbdoVW3iw9u6c",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-culture/choosin-texas-extends-billboard-hot-100-record-30-weeks-langley-domination-continues",
-          "title": "'Choosin' Texas' extends Billboard Hot 100 record to 30 weeks as Langley domination continues",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBWBemTQWoO_OkcvYaMwS5AKRZVt3BYl3xcE31fEWpd6hz65VbdoVW3iw9u6c"
-        },
-        {
-          "url": "https://www.billboard.com/lists/ella-langley-choosin-texas-hot-100-number-one-30-weeks/",
-          "title": "Ella Langley’s ‘Choosin’ Texas’ Holds Off Holiday Hits for 30th Week Atop Hot 100",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmsT6Ki3Gera0mIamLv_cHvVRQkDzsV9OK8ORCQf1P4_V1Mni3j_bNrQEi8A0"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/country-star-ella-langley-sets-213200095.html",
-          "title": "Country Star Ella Langley Sets New No. 1 Record, Surpassing Carrie Underwood's 20-Year-Old Record",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2vigkeKTp0qXl5J3tAsx1IFVAplkdLyk1CwJqtW5yHmg6lXsPELCeoR5FKRM"
-        }
-      ]
-    },
-    {
-      "query": "working families tax cuts charitable deduction",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T13:00:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/giving-tuesday-charitable-tax-break-non-itemizers-dec-31/",
-        "https://www.cnbc.com/2026/12/01/charitable-deduction-nonitemizers-2026.html",
-        "https://theconversation.com/more-americans-who-give-to-charity-before-the-year-ends-can-trim-their-2026-tax-bills-296572"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4fsmPSkDHchcejyY6brQLYWiNfVLfJ8XIRIS2O_7tTzFUUFTdK2orNBhCW0k",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/giving-tuesday-charitable-tax-break-non-itemizers-dec-31/",
-          "title": "The $2,000 tax break you could lose if you don't act before Dec. 31",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4fsmPSkDHchcejyY6brQLYWiNfVLfJ8XIRIS2O_7tTzFUUFTdK2orNBhCW0k"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/01/charitable-deduction-nonitemizers-2026.html",
-          "title": "This charitable tax break could be a 'lost deduction' for 2026, advisor says — how to claim it",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2wDd6cb-YUSk7UMs6YzgYXQr00vjET-wG-qekp7vPk5WbYliEHZxcxKCaqbI"
-        },
-        {
-          "url": "https://theconversation.com/more-americans-who-give-to-charity-before-the-year-ends-can-trim-their-2026-tax-bills-296572",
-          "title": "More Americans who give to charity before the year ends can trim their 2026 tax bills",
-          "publisher": "The Conversation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXix-WBL-P-A0W9PzApxEnEKmIJKP3xK3nv0Ru7jtuHBh2ILJa2Ecoq97xbFg"
-        }
-      ]
-    },
-    {
-      "query": "supreme court ar 15",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T13:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
-        "https://www.seattletimes.com/business/the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
-        "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzF42rVuDHLFSstIbGkJg4D-0yPbEJPLu-RRzIhy3pF7eVaD0wqSG3-wpbyG4",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
-          "title": "Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzF42rVuDHLFSstIbGkJg4D-0yPbEJPLu-RRzIhy3pF7eVaD0wqSG3-wpbyG4"
-        },
-        {
-          "url": "https://www.seattletimes.com/business/the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
-          "title": "The Latest: Supreme Court will hear assault weapons ban case",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9CKvoU6JAsdLmH98y7eNlT2tPjo2PpHMn7yZ3KBhrEfsjViLjxpdWq9EAGdo"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
-          "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvpJKz4tz2BNhKwv_cnXZqclRfvK5ETyRKfy5KN5_jalM6prdmk2d_Jbg_7y0"
         }
       ]
     }
