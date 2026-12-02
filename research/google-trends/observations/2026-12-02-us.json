@@ -3,12 +3,257 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T13:35:51.152685Z",
+  "checked_at": "2026-12-02T14:02:09.293477Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "aaron rodgers mike mccarthy steelers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers",
+        "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
+        "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmpvhet9lRHbU9p4WEksozE2d-rPmGtDGBng6sTuhfuFG0g9mlwJZ1F4uWoY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers",
+          "title": "'Back to a dark place': How the Aaron Rodgers-Mike McCarthy reunion imploded again",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUmpvhet9lRHbU9p4WEksozE2d-rPmGtDGBng6sTuhfuFG0g9mlwJZ1F4uWoY"
+        },
+        {
+          "url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
+          "title": "Inside Aaron Rodgers’ Unprecedented Ultimatum That Resulted In His Departure",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5xWWZuzG7uySJLgs1Zy9yXMRg9MScypRBk-RSz4Yk8M93tfnSqyRXgzG23EA"
+        },
+        {
+          "url": "https://www.nbcsports.com/watch/nfl/profootballtalk/how-things-went-sour-between-aaron-rodgers-and-mike-mccarthy-in-pittsburgh",
+          "title": "How things went sour between Rodgers and McCarthy",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRduhsP9KL6Uw_J1gXf_u1eh67OEzOyLn6AjLebTcYka8EIcsvwMJL6Ct0HXIo"
+        }
+      ]
+    },
+    {
+      "query": "marcus fakatou",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:40:00Z",
+      "related_news_urls": [
+        "https://www.onefootdown.com/notre-dame-fighting-irish-football/87831/national-signing-day-notre-dame-pushes-to-flip-two-5-star-defensive-players",
+        "https://www.on3.com/rivals/news/signing-day-eve-pm-update-the-buzz-regarding-5-star-dl-marcus-fakatou/",
+        "https://www.newsbreak.com/essentially-sports-363861119/5037089367715-nation-s-no-2-dl-breaks-silence-on-ohio-state-commitment-amid-notre-dame-flip-speculation"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxHJeIzrOFAGv6fyQMvqonJ8M9-odcY1krE8LqYq_IYYSLzuVHuDiBILQDD6Q",
+      "image_credit": "One Foot Down",
+      "news": [
+        {
+          "url": "https://www.onefootdown.com/notre-dame-fighting-irish-football/87831/national-signing-day-notre-dame-pushes-to-flip-two-5-star-defensive-players",
+          "title": "NATIONAL SIGNING DAY: Notre Dame pushes to flip two 5-Star defensive players",
+          "publisher": "One Foot Down",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxHJeIzrOFAGv6fyQMvqonJ8M9-odcY1krE8LqYq_IYYSLzuVHuDiBILQDD6Q"
+        },
+        {
+          "url": "https://www.on3.com/rivals/news/signing-day-eve-pm-update-the-buzz-regarding-5-star-dl-marcus-fakatou/",
+          "title": "Signing Day Eve PM Update: The buzz regarding 5-star DL Marcus Fakatou",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfhzwuURdQm07rnuadtOthHt9hnwQy4vNXtF7-Xck4eD3HW1jDTOVi50Q2gLY"
+        },
+        {
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5037089367715-nation-s-no-2-dl-breaks-silence-on-ohio-state-commitment-amid-notre-dame-flip-speculation",
+          "title": "Nation's No. 2 DL Breaks Silence on Ohio State Commitment Amid Notre Dame Flip Speculation",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP-qALRLG-LaKHQol7Q4coeNhioYCxJZqFBhvZqd2-uhjklCDbJLd32sGfswQ"
+        }
+      ]
+    },
+    {
+      "query": "tomorrowland",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:30:00Z",
+      "related_news_urls": [
+        "https://news.pollstar.com/2026/12/01/insomniac-tomorrowland-to-bring-unity-back-to-sphere-in-2027/",
+        "https://www.fox5vegas.com/2026/12/01/unity-returns-sphere-super-bowl-weekend-with-zhu-alok-maddix/",
+        "https://neon.reviewjournal.com/kats/production-powerhouses-returning-to-sphere-for-super-bowl-weekend-3347033/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHzBChmVxixrVHEmeGTy8XrFRLQhfSY7-rd7EDFGl5DKseRVRc8FZw6dbf1Wk",
+      "image_credit": "Pollstar News",
+      "news": [
+        {
+          "url": "https://news.pollstar.com/2026/12/01/insomniac-tomorrowland-to-bring-unity-back-to-sphere-in-2027/",
+          "title": "Insomniac, Tomorrowland To Bring UNITY Back To Sphere In 2027",
+          "publisher": "Pollstar News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHzBChmVxixrVHEmeGTy8XrFRLQhfSY7-rd7EDFGl5DKseRVRc8FZw6dbf1Wk"
+        },
+        {
+          "url": "https://www.fox5vegas.com/2026/12/01/unity-returns-sphere-super-bowl-weekend-with-zhu-alok-maddix/",
+          "title": "UNITY returns to Sphere for Super Bowl weekend with ZHU, Alok and Maddix",
+          "publisher": "FOX5 Vegas",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Q6rvQbwPSGSFh593eSeEi2w42haPLWEJYmW6OO83ML3HZCSetwAMLsbI7KA"
+        },
+        {
+          "url": "https://neon.reviewjournal.com/kats/production-powerhouses-returning-to-sphere-for-super-bowl-weekend-3347033/",
+          "title": "Production powerhouses returning to Sphere for Super Bowl weekend",
+          "publisher": "Las Vegas Review-Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_uk4femX6dqrUpVmI-fVpYVYmrYUB-GhUKu9leuY9nHxLzejAlTdH5jokTkU"
+        }
+      ]
+    },
+    {
+      "query": "scotland",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cm702x1e1ky2t",
+        "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
+        "https://www.skysports.com/football/news/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvZoBinEgqhz0p865jVdThOCKnsvyZAaTQBk6bqKksIhczkxvEz6bTk5bnC0s",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cm702x1e1ky2t",
+          "title": "Scotland lose home leg against Sweden in World Cup play-off",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvZoBinEgqhz0p865jVdThOCKnsvyZAaTQBk6bqKksIhczkxvEz6bTk5bnC0s"
+        },
+        {
+          "url": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
+          "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt0wlfGqeWgpC-VVrWNE-ESkj7q5jetIIbTfFHPAhjl4saLgp2jWpFdJZA0Cw"
+        },
+        {
+          "url": "https://www.skysports.com/football/news/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
+          "title": "Women's World Cup qualifying play-offs: Wales and Scotland beaten but Republic of Ireland win in Poland",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrB0XOyAqdO8F_dWVVZfK2-q9Pk38eewljpU5-TCs0uMXTvARW0jzFRwBGsvk"
+        }
+      ]
+    },
+    {
+      "query": "rivals",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/rivals-season-2-ending-explained-season-3-david-tennant-1237233144/",
+        "https://collider.com/rivals-season-2-finale-spoiler-explained-alex-lamb/",
+        "https://www.independent.co.uk/bulletin/culture/rivals-season-2-finale-disney-plus-uk-b3095258.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTxqL5DfJVr_QTorasZJy-h7jeuSz1uOV4C2Xc6rE8K4_raxm7_0OirSdv7W8",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/rivals-season-2-ending-explained-season-3-david-tennant-1237233144/",
+          "title": "'Rivals': David Tennant & EP Break Down Season 2 Finale, Talk Season 3",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTxqL5DfJVr_QTorasZJy-h7jeuSz1uOV4C2Xc6rE8K4_raxm7_0OirSdv7W8"
+        },
+        {
+          "url": "https://collider.com/rivals-season-2-finale-spoiler-explained-alex-lamb/",
+          "title": "‘Rivals’ Boss Confirms Another Rupert and Taggie \"Love Triangle\" To Come After Season 2",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQT5E4Y1_-0DWA0dsSZUqV8Kz9uPK1cjYpYUggOUWo3zuk9ZgZJI4JmFYM1F0"
+        },
+        {
+          "url": "https://www.independent.co.uk/bulletin/culture/rivals-season-2-finale-disney-plus-uk-b3095258.html",
+          "title": "When will the Rivals season 2 finale be released on Disney+?",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5QmD-QzYRQgJJyX46s6-68RjhBHMfkET7E-Jj9DU79ESUhUx5Snw1jAsUu0A"
+        }
+      ]
+    },
+    {
+      "query": "ea sports fc",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:30:00Z",
+      "related_news_urls": [
+        "https://www.ea.com/games/ea-sports-fc/fc-pro/news/fc-pro-open-md1-and-md2-viewership-rewards",
+        "https://www.hotspawn.com/ea-fc-27/news/ea-fc-pro-open-27-week-one",
+        "https://aftermath.site/ea-fc-john-motson-ai/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPT2P-HnT7O3PfwYZp3hs7pafjW78KXSgxGuhIGmZwvSWpp7TuAZdM6W2oGUs",
+      "image_credit": "EA",
+      "news": [
+        {
+          "url": "https://www.ea.com/games/ea-sports-fc/fc-pro/news/fc-pro-open-md1-and-md2-viewership-rewards",
+          "title": "FC Pro Open MD1 & MD2 Viewership Rewards",
+          "publisher": "EA",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPT2P-HnT7O3PfwYZp3hs7pafjW78KXSgxGuhIGmZwvSWpp7TuAZdM6W2oGUs"
+        },
+        {
+          "url": "https://www.hotspawn.com/ea-fc-27/news/ea-fc-pro-open-27-week-one",
+          "title": "EA FC Pro Open 27: Vejrgang Goes Undefeated, Tekkz Takes Lead In His Group",
+          "publisher": "Hotspawn",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEqGks8rGw-_oy3ThPOgafZgW1XvHgjE9gDDRWyOLujVF6CGDKfLeGG-GefjQ"
+        },
+        {
+          "url": "https://aftermath.site/ea-fc-john-motson-ai/",
+          "title": "To Call EA's Plan To Bring A Dead Commentator's Voice Back To EA Sports FC Via AI 'Ghoulish' Would Be Selling It Short",
+          "publisher": "Aftermath",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0RONc2b6PwYMa8LiSd3kkrC-9y6wUPEUd_gJgOnSKT-dLv_eTOHcj-8gnWvQ"
+        }
+      ]
+    },
+    {
+      "query": "bowl projections 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T13:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
+        "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
+        "https://www.nytimes.com/athletic/7823894/2026/11/30/college-football-bowl-projections-cfp-schedule/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
+          "title": "2026-27 Week 13 College Football Playoff, bowl projections",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
+          "title": "Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzQQBwQ_7JO-9JG6p-pTuJV3cjWQoTegp-l7zfnbQZPENisFQL9MzzuSPa44A"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7823894/2026/11/30/college-football-bowl-projections-cfp-schedule/",
+          "title": "College football bowl projections: LSU-USC in Vegas, Alabama-Ohio State in Orlando - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZm3-W3kCdwJCxVUaBuk6mraEx6iLGRhFghWJkbZCu4gtFKrs-bwrIUHK21o0"
+        }
+      ]
+    },
+    {
       "query": "country music",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-02T13:20:00Z",
       "related_news_urls": [
         "https://www.foxnews.com/outkick-culture/choosin-texas-extends-billboard-hot-100-record-30-weeks-langley-domination-continues",
@@ -77,282 +322,37 @@
       ]
     },
     {
-      "query": "ua22 flight diversion dublin airport",
+      "query": "supreme court ar 15",
       "approx_searches": "200+",
       "published_at": "2026-12-02T13:00:00Z",
       "related_news_urls": [
-        "https://airlive.net/incident/2026/12/01/united-flight-ua22-to-newark-just-returned-to-dublin-police-requested-on-arrival/",
-        "https://twaslnews1.twaslnews.com/8681020/",
-        "https://theaviationhub.co.uk/united-airlines-777-to-new-york-diverts-to-dublin-police-requested/"
+        "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+        "https://www.seattletimes.com/business/the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
+        "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1P2Q42NXTDnIT9DXhdnXDyqpHjDxhcukvwc4G6M_YUQtqGUJDqxhUdqLA28U",
-      "image_credit": "airlive",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzF42rVuDHLFSstIbGkJg4D-0yPbEJPLu-RRzIhy3pF7eVaD0wqSG3-wpbyG4",
+      "image_credit": "The New York Times",
       "news": [
-        {
-          "url": "https://airlive.net/incident/2026/12/01/united-flight-ua22-to-newark-just-returned-to-dublin-police-requested-on-arrival/",
-          "title": "United flight UA22 to Newark just returned to Dublin, police requested on arrival",
-          "publisher": "airlive",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1P2Q42NXTDnIT9DXhdnXDyqpHjDxhcukvwc4G6M_YUQtqGUJDqxhUdqLA28U"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/8681020/",
-          "title": "Ua22 Flight Diversion At Dublin Airport: police requested on arrival",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrN27l6k_Qz2_SgiSwLXzIR3uJ4yP_C74DrU_ROp-VLbXrCTpA_yGZjCcYz1U"
-        },
-        {
-          "url": "https://theaviationhub.co.uk/united-airlines-777-to-new-york-diverts-to-dublin-police-requested/",
-          "title": "New York Bound United 777 Returns to Dublin, Police Called",
-          "publisher": "The Aviation Hub",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoVmyC2nO6YniRq3x_H28c83Rn2UNfCoi2JT0wbnrX3Iu9QW1A3tOzFXQRDVA"
-        }
-      ]
-    },
-    {
-      "query": "national signing day",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T12:50:00Z",
-      "related_news_urls": [
-        "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/02/michigan-football-recruiting-class-2027/93031106007/",
-        "https://www.mlive.com/highschoolsports/2026/12/early-signing-period-2026-where-are-michigans-top-high-school-football-recruits-going.html",
-        "https://sports.yahoo.com/college-football/articles/michigan-football-recruiting-ot-jakari-122937075.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGym_wtVgkCoGjVRicFqbTFDCXaRshj3mnocSoiEE-NiMBxr0mDNqxjIMW7sg",
-      "image_credit": "Detroit Free Press",
-      "news": [
-        {
-          "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/02/michigan-football-recruiting-class-2027/93031106007/",
-          "title": "Michigan football has top-15 recruiting class for 2027: Who are they?",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGym_wtVgkCoGjVRicFqbTFDCXaRshj3mnocSoiEE-NiMBxr0mDNqxjIMW7sg"
-        },
-        {
-          "url": "https://www.mlive.com/highschoolsports/2026/12/early-signing-period-2026-where-are-michigans-top-high-school-football-recruits-going.html",
-          "title": "Early signing period 2026: Where are Michigan’s top high school football recruits going?",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe5whAnpcmpcRDO_dVWflt8F8Bj9lqrSl6cOt2A-jv571QOg9KqZGu9HKszms"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/michigan-football-recruiting-ot-jakari-122937075.html",
-          "title": "Michigan football recruiting: OT Jakari Lipsey signs with Wolverines",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdS2c0gHb8rqf2Ur4vyuQRd0hKJm3mkpuXKc3JUlUCfaz77B6m0lzvtSmYVAU"
-        }
-      ]
-    },
-    {
-      "query": "christmas music",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T12:50:00Z",
-      "related_news_urls": [
-        "https://music.newcity.com/2026/12/02/merry-merry-mixtape-how-i-assembled-a-20000-track-christmas-music-collection/",
-        "https://www.billboard.com/music/pop/lana-del-rey-teases-calico-christmas-first-holiday-song-1236391757/",
-        "https://www.pastemagazine.com/music/lana-del-rey/lana-del-rey-new-albums-finished"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg_GE3KXol0LC0izu7IYUh1pLuEKyKge-C_KC7mk1zBBrI9jQEstjy1A0WNz8",
-      "image_credit": "Newcity Music",
-      "news": [
-        {
-          "url": "https://music.newcity.com/2026/12/02/merry-merry-mixtape-how-i-assembled-a-20000-track-christmas-music-collection/",
-          "title": "Merry, Merry Mixtape: How I Assembled a 20,000-Track Christmas Music Collection",
-          "publisher": "Newcity Music",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg_GE3KXol0LC0izu7IYUh1pLuEKyKge-C_KC7mk1zBBrI9jQEstjy1A0WNz8"
-        },
-        {
-          "url": "https://www.billboard.com/music/pop/lana-del-rey-teases-calico-christmas-first-holiday-song-1236391757/",
-          "title": "Lana Del Rey Teases Debut Holiday Song ‘Calico Christmas’ Ahead of ‘Lots of Good News’ Coming This Week",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSK011yD8TMDdfMN5jRH-SE81xuP8aLm1MEJgRFz3C37MAKYqfhjkds3YyKrlk"
-        },
-        {
-          "url": "https://www.pastemagazine.com/music/lana-del-rey/lana-del-rey-new-albums-finished",
-          "title": "Lana Del Rey announces her awaited albums are finished and teases new holiday song",
-          "publisher": "Paste Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDN4z3enclF76UVDVN2YD_SGsxiHQ_NKVVDWT2n9IluqgM-ntcUTFcJXk4iHM"
-        }
-      ]
-    },
-    {
-      "query": "national signing day 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T12:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/recruiting/story/_/id/50636649/early-signing-day-intel",
-        "https://www.cleveland.com/osu/2026/12/national-signing-day-2027-where-did-the-nations-top-recruits-sign.html",
-        "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSie2lG5j8PETj1nhQrSq5EsgVz05dmV3zqn6S1QnKAZTRoZvqoc-GRFg33Hb8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/recruiting/story/_/id/50636649/early-signing-day-intel",
-          "title": "What to watch for during recruiting's early signing period",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSie2lG5j8PETj1nhQrSq5EsgVz05dmV3zqn6S1QnKAZTRoZvqoc-GRFg33Hb8"
-        },
-        {
-          "url": "https://www.cleveland.com/osu/2026/12/national-signing-day-2027-where-did-the-nations-top-recruits-sign.html",
-          "title": "National Signing Day 2027: Where did the nation’s top recruits sign?",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUbVnk_M3kj6JHbAsDPfuLX4_zfHRzbh2WaGZ9Y6xpgg9hXe3EoRun4mnEoxU"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7825593/2026/12/01/college-football-recruiting-signing-day-updates-news-rumors/",
-          "title": "Miami and Notre Dame are No. 1 and No. 2 in college football recruiting. The gap is closer than it looks",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIQoSAtaw0veO6WSPN-YfWprV_goaLSMLOVq9Rz5LXziMwcEtLpw_HLDbIJD4"
-        }
-      ]
-    },
-    {
-      "query": "wordle — the new york times",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T12:40:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
-        "https://www.fox32chicago.com/video/fmc-o3inrffzb9dnc47g",
-        "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFLXgnHBGtHM1_epgykrCqeL2SiYDwUP8IbIIUALLsPDxfX0bmflOUXA7dKSk",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment",
-          "title": "The Supreme Court calls the AR-15 one of the most popular guns in the US. It could make them easier to buy",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFLXgnHBGtHM1_epgykrCqeL2SiYDwUP8IbIIUALLsPDxfX0bmflOUXA7dKSk"
-        },
-        {
-          "url": "https://www.fox32chicago.com/video/fmc-o3inrffzb9dnc47g",
-          "title": "Preview: Supreme Court to hear arguments over Cook County assault weapons ban",
-          "publisher": "FOX 32 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRieTnFfXdhtvCwL6mfMJGHfsedXOSP2Zrg5Kw-WpUE9WBAiNOm38AlHaYmB3s"
-        },
         {
           "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
           "title": "Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles",
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzF42rVuDHLFSstIbGkJg4D-0yPbEJPLu-RRzIhy3pF7eVaD0wqSG3-wpbyG4"
-        }
-      ]
-    },
-    {
-      "query": "miniseries",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T12:40:00Z",
-      "related_news_urls": [
-        "https://collider.com/psychological-thriller-miniseries-perfect-masterpieces/",
-        "https://demokratis.co.id/en/thriller-miniseries-psychological-suspense",
-        "https://www.polygon.com/near-perfect-thriller-miniseries-instant-hook/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLIA_s_a_FNL3VhLHZFwH81-1FuPpN4N-ARTCgfhy8dODGAiwSz87NlOuSuwg",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/psychological-thriller-miniseries-perfect-masterpieces/",
-          "title": "5 Psychological Thriller Miniseries That Are 10/10 Masterpieces",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLIA_s_a_FNL3VhLHZFwH81-1FuPpN4N-ARTCgfhy8dODGAiwSz87NlOuSuwg"
         },
         {
-          "url": "https://demokratis.co.id/en/thriller-miniseries-psychological-suspense",
-          "title": "Thriller Miniseries Explore Crime, Trauma and Psychological Suspense",
-          "publisher": "Demokratis.co.id",
+          "url": "https://www.seattletimes.com/business/the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
+          "title": "The Latest: Supreme Court will hear assault weapons ban case",
+          "publisher": "The Seattle Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmYP--6KzpK-OlD2F690Q7l88FTBhZNwvB4htsY5Lua1OoG_dio9fGE3_VmGg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9CKvoU6JAsdLmH98y7eNlT2tPjo2PpHMn7yZ3KBhrEfsjViLjxpdWq9EAGdo"
         },
         {
-          "url": "https://www.polygon.com/near-perfect-thriller-miniseries-instant-hook/",
-          "title": "8 Near-Perfect Thriller Miniseries That Hook You In The First Episode",
-          "publisher": "Polygon.com",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+          "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+          "publisher": "NPR",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSUlkH_iWkx1pl9RR5sdUQlGFJK4mfNEja-MWSJ0IlCl4gphmPg3Ue8cGF9ns"
-        }
-      ]
-    },
-    {
-      "query": "us-iran",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T12:20:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-        "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
-        "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ieDoonW90qPe4ACyeMedjE4yA6IXwwfanF8Y7lZGvVYvbxXeqQHb1Ag2Nnw",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-          "title": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ieDoonW90qPe4ACyeMedjE4yA6IXwwfanF8Y7lZGvVYvbxXeqQHb1Ag2Nnw"
-        },
-        {
-          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
-          "title": "Trump Says U.S. Is Not Looking For Iran Peace Deal ‘In Any Way Shape Or Form’",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9OBypuaDYAzb9zpanRq5xtkR3hgNDpcRbLhRXOjz-MIb9BiuBqabg_LYZ_yo"
-        },
-        {
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
-          "title": "Iran live updates: Trump says US 'not looking' for agreement with Iran 'in any way, shape, or form'",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKX2JqUUDLJHEuJYAKnaZU1141IKmK87485t6VLULJDmNOmeXZy4rTrKzfceM"
-        }
-      ]
-    },
-    {
-      "query": "bobby petrino arkansas state interview",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T12:20:00Z",
-      "related_news_urls": [
-        "https://www.bestofarkansassports.com/arkansas-football-bobby-petrino-north-carolina-bill-belichick-arkansas-state-interview/",
-        "https://keepingitheel.com/bobby-petrino-being-linked-to-a-head-coaching-vacancy-in-concerning-news-for-unc",
-        "https://www.kark.com/sports/report-bobby-petrino-interviewed-for-arkansas-state-head-coach-position/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf2rtUgyXwxsTgSC58UQzoMllkkBkbJqJ8X9K9RXaRIER7KpU0mCCB5c9NNWM",
-      "image_credit": "Best of Arkansas Sports",
-      "news": [
-        {
-          "url": "https://www.bestofarkansassports.com/arkansas-football-bobby-petrino-north-carolina-bill-belichick-arkansas-state-interview/",
-          "title": "Petrino’s Interview For Head Coach Position Puts A Second Return To Arkansas Firmly On Table",
-          "publisher": "Best of Arkansas Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf2rtUgyXwxsTgSC58UQzoMllkkBkbJqJ8X9K9RXaRIER7KpU0mCCB5c9NNWM"
-        },
-        {
-          "url": "https://keepingitheel.com/bobby-petrino-being-linked-to-a-head-coaching-vacancy-in-concerning-news-for-unc",
-          "title": "Bobby Petrino being linked to a head coaching vacancy in concerning news for UNC",
-          "publisher": "Keeping It Heel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmRQBYMXp4fZ5jbQ67wmLy_HyuE2KT8p_MbpDMTGGkVbGJrCUPlA_aT_U3ouo"
-        },
-        {
-          "url": "https://www.kark.com/sports/report-bobby-petrino-interviewed-for-arkansas-state-head-coach-position/",
-          "title": "Report: Bobby Petrino interviewed for Arkansas State head coach position",
-          "publisher": "KARK",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHQIRTou2awUh7anZBZ4-q4CmPeIPU2DJpDRVw5nBXC4bRYQn8hit4ctkvwSw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvpJKz4tz2BNhKwv_cnXZqclRfvK5ETyRKfy5KN5_jalM6prdmk2d_Jbg_7y0"
         }
       ]
     }
