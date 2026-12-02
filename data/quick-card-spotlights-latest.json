@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T22:23:26.160668Z",
+  "checked_at": "2026-12-02T23:23:24.292057Z",
   "cards": {
     "pepe-brooke": {
       "schema_version": 1,
@@ -786,17 +786,17 @@
     },
     "durable-knipex": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": []
     },
     "durable-wera": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": []
     },
     "durable-wiha": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.wihatools.com/collections/complete-tool-kits",
@@ -804,7 +804,7 @@
           "title": "Professional tool kits",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -813,7 +813,7 @@
           "title": "Tool storage systems",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -822,7 +822,7 @@
           "title": "Slimline insulated screwdrivers",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -831,7 +831,16 @@
           "title": "Drive-Loc bit holding screwdriver",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
+          "category": "Infrastructure & Physical Tools"
+        },
+        {
+          "url": "https://www.wihatools.com/account/login",
+          "image": "https://www.wihatools.com/cdn/shop/t/76/assets/ProRewards-white.png?v=163768641432451276291795448992",
+          "title": "Wiha Tools",
+          "kind": "website",
+          "description": "",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -840,7 +849,7 @@
           "title": "158 piece Overlanding Kit in Rolling Tool Box",
           "kind": "product",
           "description": "Introducing the 158 Piece Industrial MRO Rolling Case Kit; a masterclass in tool storage, protection, and versatility. This premium case is custom molded to perfection, featuring custom foam tray compartments for each tool, ensuring they are securely held in p",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools",
           "offer": null
         },
@@ -850,7 +859,7 @@
           "title": "61 Piece GoBox MaxxTor Impact Bit Set",
           "kind": "product",
           "description": "The Wiha 61-Piece MaxxTor® Red GoBox Impact Bit Set delivers professional-grade durability, precision, and portability for high-torque impact driving applications. Engineered with Wiha’s signature MaxxTor® red energy-absorbing torsion zone, these 29mm impact b",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools",
           "offer": {
             "price": "41.98",
@@ -859,15 +868,6 @@
             "availability": "https://schema.org/InStock",
             "valid_until": "2026-12-12T23:59:59+00:00"
           }
-        },
-        {
-          "url": "https://www.wihatools.com/account/login",
-          "image": "https://www.wihatools.com/cdn/shop/t/76/assets/ProRewards-white.png?v=163768641432451276291795448992",
-          "title": "Wiha Tools",
-          "kind": "website",
-          "description": "",
-          "checked_at": "2026-12-02T11:24:22.699340Z",
-          "category": "Infrastructure & Physical Tools"
         },
         {
           "url": "https://www.wihatools.com/products/benchtop-tool-chest-white",
@@ -889,7 +889,7 @@
     },
     "durable-pb-swiss-tools": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.pbswisstools.com/en/tools/quality-hand-tools/screwdrivers/product/pb-38240",
@@ -897,7 +897,7 @@
           "title": "PB 38240",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -906,7 +906,7 @@
           "title": "PB 175/0 LED",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -915,7 +915,7 @@
           "title": "PB 212 LH RB",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -924,7 +924,7 @@
           "title": "PB 6464",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -933,7 +933,7 @@
           "title": "PB 38240",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -942,7 +942,7 @@
           "title": "PB 38240",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -951,7 +951,7 @@
           "title": "PB 38240",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -960,14 +960,14 @@
           "title": "for slotted screws",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         }
       ]
     },
     "durable-snap-on": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.snapon.com/EN/Makers-and-Fixers",
@@ -975,14 +975,14 @@
           "title": "Snap-on Makers and Fixers",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         }
       ]
     },
     "durable-lie-nielsen": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.lie-nielsen.com/products/gifts-lie-nielsen-calendar",
@@ -990,7 +990,7 @@
           "title": "Lie-Nielsen 2027 Calendar",
           "kind": "website",
           "description": "Lie-Nielsen 2027 Calendar The Lie-Nielsen 2027 Calendar makes a great holiday gift and is perfect for your shop or studio. This year's calendar features images contributed by our woodworking customers from Singapore, Chile, Canada, Massachusetts, Indiana, Ariz",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -999,7 +999,7 @@
           "title": "1-Cal 2027 Front.jpg Thumbnail",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1008,7 +1008,7 @@
           "title": "1-Cal 2027 Back.jpg Thumbnail",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1017,7 +1017,7 @@
           "title": "1-GC-Print",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1026,7 +1026,7 @@
           "title": "Boggs Concave Spokeshave",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1035,7 +1035,7 @@
           "title": "1-SP-Boggs-Con.jpg Thumbnail",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1044,7 +1044,7 @@
           "title": "boggs-concave-2021-iso.jpg Thumbnail",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1053,14 +1053,14 @@
           "title": "concave-boggs-spokeshave-2019.jpg Thumbnail",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         }
       ]
     },
     "durable-starrett": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.starrett.com/",
@@ -1068,7 +1068,7 @@
           "title": "Premium Starrett micrometer resting on an American flag",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1077,7 +1077,7 @@
           "title": "W4900 Animated Gif",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1086,7 +1086,7 @@
           "title": "Starrett Carbide Tipped Reciprocating Saw Blade",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1095,7 +1095,7 @@
           "title": "Starrett and Roush Yates",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1104,7 +1104,7 @@
           "title": "Made In America",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1113,7 +1113,7 @@
           "title": "HG Electronic Height Gages and Accessories",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1122,7 +1122,7 @@
           "title": "Made In America",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1131,14 +1131,14 @@
           "title": "Made In America",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         }
       ]
     },
     "durable-mitutoyo": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.mitutoyo.com/services/calibration-repair/calibration-lab/",
@@ -1146,7 +1146,7 @@
           "title": "Mitutoyo Metrology Calibration Lab",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1155,7 +1155,7 @@
           "title": "precision measurement services",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1164,14 +1164,14 @@
           "title": "Coordinate Measuring Machines | Mitutoyo America Corporation",
           "kind": "website",
           "description": "Mitutoyo manufactures top-quality coordinate measuring machines (CMM) that lead the industry in precision. Find the perfect solution for you.",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         }
       ]
     },
     "durable-leatherman": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.leatherman.com/collections/bestsellers/products/skeletool-cx",
@@ -1258,7 +1258,7 @@
     },
     "durable-victorinox": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.victorinox.com/en-US/",
@@ -1266,7 +1266,7 @@
           "title": "Victorinox (USA) | Victorinox Homepage",
           "kind": "website",
           "description": "Victorinox ✚ Makers of the Original Swiss Army Knife ✚ High quality products ✚ Watches, Cutlery, Travel Gear and Fragrances ✚ Order online now!",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1275,7 +1275,7 @@
           "title": "Swiss Army Knife™ & Tools",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1284,7 +1284,7 @@
           "title": "CUTLERY",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1293,7 +1293,7 @@
           "title": "WATCHES",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1302,7 +1302,7 @@
           "title": "Swiss Army Knives / Pocket Knives from Victorinox | Victorinox (USA)",
           "kind": "website",
           "description": "Since 1897, the Swiss Army Knife has been a trusted tool of adventurers around the world. The Swiss Army Knife is the companion you can count on.",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1311,7 +1311,7 @@
           "title": "Everyday",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1320,7 +1320,7 @@
           "title": "Trades & Crafts",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         },
         {
@@ -1329,14 +1329,14 @@
           "title": "Accessories",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T17:22:55.807838Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Infrastructure & Physical Tools"
         }
       ]
     },
     "durable-stabila": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T17:22:55.807838Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": []
     },
     "durable-klein-tools": {
@@ -4718,7 +4718,7 @@
     },
     "durable-phil-wood": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://philwood.com/",
@@ -4726,7 +4726,7 @@
           "title": "Phil Wood and Company",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4735,7 +4735,7 @@
           "title": "Phil Wood and Company",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4744,7 +4744,7 @@
           "title": "Phil Wood and Company",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4753,7 +4753,7 @@
           "title": "Phil Wood and Company",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4762,7 +4762,7 @@
           "title": "Spoke Cutting and Threading Machine",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4771,7 +4771,7 @@
           "title": "Spoke Cutting and Threading Machine",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4780,7 +4780,7 @@
           "title": "Spoke Cutting and Threading Machine",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4789,14 +4789,14 @@
           "title": "Spoke Cutting and Threading Machine",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         }
       ]
     },
     "durable-ortlieb": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://de.ortlieb.com/collections/panniers-and-bike-bags",
@@ -4804,7 +4804,7 @@
           "title": "Fahrradtaschen",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4813,7 +4813,7 @@
           "title": "Bikepacking",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4822,7 +4822,7 @@
           "title": "Gepäckträger",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4831,7 +4831,7 @@
           "title": "Satteltaschen",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4840,7 +4840,7 @@
           "title": "BACK-ROLLER 20L Zip-Pocket - lavender / QL2.2",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "110.00",
@@ -4855,7 +4855,7 @@
           "title": "BACK-ROLLER 20L Zip-Pocket - black / QL2.2",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "110.00",
@@ -4870,7 +4870,7 @@
           "title": "DAYPACK 23L - dark-sand",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "140.00",
@@ -4885,7 +4885,7 @@
           "title": "DAYPACK 23L - black",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "140.00",
@@ -4898,7 +4898,7 @@
     },
     "durable-ram-mounts": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://rammount.com/",
@@ -4906,7 +4906,7 @@
           "title": "Flag of America",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4915,7 +4915,7 @@
           "title": "Image of a GDS Intelliskin H Series with an apple ipad mounted on a charging dock. There is a user interacting with the device looking at home automation cameras.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4924,7 +4924,7 @@
           "title": "Web banner with an in use on the right of a GDS Dock with a Nexa tablet in it and renders of Nexa and Sonim devices on the left",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4933,7 +4933,7 @@
           "title": "Web banner with an in use on the right of a RAM Tough Tray III with a laptop in it in a vehicle. The middle has text and the left is a render of a tough tray III attached to a lapt",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -4942,7 +4942,7 @@
           "title": "RAM® Powered Dock with USB-C for Zebra HC20 & HC50",
           "kind": "product",
           "description": "The RAM® Powered Dock with USB-C for Zebra HC20 & HC50 (RAM-HOL-ZE39-GRY) is a rugged, healthcare-grade docking solution purpose-built for demanding medical workflows. Designed with a form-fit cradle, this dock keeps all device buttons accessible and includes ",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "97.49",
@@ -4957,7 +4957,7 @@
           "title": "IntelliSkin® Next Gen for NEXA Rhino T80",
           "kind": "product",
           "description": "The IntelliSkin® Next Gen for NEXA Rhino T80 (RAM-GDS-SKIN-SOM3-NG) is an insert-molded design that combines a hard plastic shell with soft, shock-absorbing rubber and an integrated GDS® connector that upgrades the device's USB-C port to flat, ruggedized pogo ",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": null
         },
@@ -4967,7 +4967,7 @@
           "title": "IntelliSkin® Next Gen for NEXA Rhino T85",
           "kind": "product",
           "description": "The IntelliSkin® Next Gen for NEXA Rhino T85 (RAM-GDS-SKIN-SOM4-NG) is an insert-molded design that combines a hard plastic shell with soft, shock-absorbing rubber and an integrated GDS® connector that upgrades the device's USB-C port to flat, ruggedized pogo ",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "131.49",
@@ -4980,7 +4980,7 @@
     },
     "durable-maclaren": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://maclarenbaby.com/",
@@ -4988,14 +4988,14 @@
           "title": "Maclaren Baby",
           "kind": "website",
           "description": "A new chapter is about to begin. Maclaren is coming back. Stay tuned.",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         }
       ]
     },
     "durable-peak-design": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.peakdesign.com/",
@@ -5003,7 +5003,7 @@
           "title": "Group of people enjoying the view",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5012,7 +5012,7 @@
           "title": "Man taking photo of trees in an outdoor setting",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5021,7 +5021,7 @@
           "title": "Man riding a horse",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5030,7 +5030,7 @@
           "title": "The Climate Label Certified Certification",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5039,7 +5039,7 @@
           "title": "Roller Lite Carry-On",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "549.95",
@@ -5054,7 +5054,7 @@
           "title": "Gift Card",
           "kind": "product",
           "description": "Whether you're a last-minute shopper or you're stumped on what to buy you'll never go wrong with thoughtfully designed sustainably made guaranteed-for-l...",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": null
         },
@@ -5064,7 +5064,7 @@
           "title": "Roller Lite Carry-On",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "549.95",
@@ -5087,7 +5087,7 @@
     },
     "durable-anchor-hocking": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.anchorhocking.com/",
@@ -5095,7 +5095,7 @@
           "title": "Anchor Hocking Homepage",
           "kind": "website",
           "description": "We began in 1905 with a simple goal: make the glass that homes really need. Anchor Hocking glassware showcases the genius of utility.",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5104,7 +5104,7 @@
           "title": "Anchor Hocking Homepage",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5113,7 +5113,7 @@
           "title": "Anchor Hocking Homepage",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5122,14 +5122,14 @@
           "title": "Anchor Hocking Homepage",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         }
       ]
     },
     "durable-thule": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.thule.com/en-us/",
@@ -5137,7 +5137,7 @@
           "title": "Family enjoying a snowy mountain landscape beside a pickup truck fitted with a rooftop tent.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5146,7 +5146,7 @@
           "title": "Family enjoying a snowy mountain landscape beside a pickup truck fitted with a rooftop tent.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5155,7 +5155,7 @@
           "title": "Two people skiing behind a car fitted with a Thule roof box in a snowy mountain landscape.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5164,24 +5164,24 @@
           "title": "Two people skiing behind a car fitted with a Thule roof box in a snowy mountain landscape.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         }
       ]
     },
     "durable-patagonia": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": []
     },
     "durable-osprey": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": []
     },
     "durable-darn-tough": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://darntough.com/",
@@ -5189,7 +5189,7 @@
           "title": "Photos and letters of a couple loving and gifting their Darn Tough socks",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5198,7 +5198,7 @@
           "title": "Photos and letters of a couple loving and gifting their Darn Tough socks",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5207,28 +5207,28 @@
           "title": "Photos and letters of a couple loving and gifting their Darn Tough socks",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
           "url": "https://darntough.com/",
-          "image": "https://darntough.com/cdn/shop/files/6032_Black-EclipseVapor-2Pack.png?v=1773264795&width=1080",
-          "title": "Bundle Image of 2 pairs of the solid basic crew in Black/eclipsevapor",
+          "image": "https://darntough.com/cdn/shop/files/FW26-Oprah-PDP-2000x2000-1466-Denim2.png?v=1794503814&width=1080",
+          "title": "1466 Micro crew sock in heathered navy blue with bright red accents on heel/toe/cuff, A red ribbon banner over a knitted circular graphic reads 'OPRAH'S FAVORITE THINGS 2026.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
-          "url": "https://darntough.com/products/mens-solid-crew-lifestyle-2-pack",
-          "image": "https://darntough.com/cdn/shop/files/6032_Black-EclipseVapor-2Pack_1024x1024.png?v=1773264795",
-          "title": "Men's Solid Crew Lifestyle 2-Pack",
+          "url": "https://darntough.com/products/mens-merino-wool-hiker-micro-crew-cushioned-midweight-hiking-socks",
+          "image": "https://darntough.com/cdn/shop/files/FW26-Oprah-PDP-2000x2000-1466-Denim2_1024x1024.png?v=1794503814",
+          "title": "Men's Hiker Micro Crew Midweight Hiking Socks",
           "kind": "product",
-          "description": "These Lifestyle socks tell stories that go way beyond the cubicle. They may look formal but flip a switch and they’re ready for action. Made from moisture-wicking Merino Wool, this Solid Crew bundle is poised to keep your feet happy in office but also out of b",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "description": "Great taste runs in good company. This best-selling sock is featured on Oprah's Favorite Things 2026. From the AT to the Pacific Crest Trail, our \"1466\" Hiker raised the bar on what the ultimate hiking sock needs to deliver. Each year we hear from countless th",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
-            "price": "48.0",
+            "price": "26.0",
             "currency": "USD",
             "evidence": "jsonld-offer",
             "availability": "http://schema.org/InStock",
@@ -5236,45 +5236,45 @@
           }
         },
         {
-          "url": "https://darntough.com/collections/sock-gift-sets/products/mens-solid-crew-lifestyle-2-pack",
-          "image": "https://darntough.com/cdn/shop/files/6032_Black-EclipseVapor-2Pack.png?v=1773264795&width=480",
-          "title": "Men's Solid Crew Lifestyle 2-Pack",
+          "url": "https://darntough.com/collections/best-seller/products/mens-merino-wool-hiker-micro-crew-cushioned-midweight-hiking-socks",
+          "image": "https://darntough.com/cdn/shop/files/FW26-Oprah-PDP-2000x2000-1466-Denim2.png?v=1794503814&width=480",
+          "title": "Men's Hiker Micro Crew Midweight Hiking Socks",
           "kind": "product",
-          "description": "These Lifestyle socks tell stories that go way beyond the cubicle. They may look formal but flip a switch and they’re ready for action. Made from moisture-wicking Merino Wool, this Solid Crew bundle is poised to keep your feet happy in office but also out of b",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "description": "Great taste runs in good company. This best-selling sock is featured on Oprah's Favorite Things 2026. From the AT to the Pacific Crest Trail, our \"1466\" Hiker raised the bar on what the ultimate hiking sock needs to deliver. Each year we hear from countless th",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
-            "price": "48.0",
+            "price": "26.0",
             "currency": "USD",
             "evidence": "jsonld-offer",
             "availability": "https://schema.org/InStock"
           }
         },
         {
-          "url": "https://darntough.com/collections/sock-gift-sets/products/mens-solid-crew-lifestyle-2-pack?variant=45701358616762",
-          "image": "https://darntough.com/cdn/shop/files/6032_Black-EclipseVapor-2Pack.png?v=1773264795&width=480",
-          "title": "Men's Solid Crew Lifestyle 2-Pack",
+          "url": "https://darntough.com/collections/best-seller/products/mens-merino-wool-hiker-micro-crew-cushioned-midweight-hiking-socks?variant=37874207916218",
+          "image": "https://darntough.com/cdn/shop/files/FW26-Oprah-PDP-2000x2000-1466-Denim2.png?v=1794503814&width=480",
+          "title": "Men's Hiker Micro Crew Midweight Hiking Socks",
           "kind": "product",
-          "description": "These Lifestyle socks tell stories that go way beyond the cubicle. They may look formal but flip a switch and they’re ready for action. Made from moisture-wicking Merino Wool, this Solid Crew bundle is poised to keep your feet happy in office but also out of b",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "description": "Great taste runs in good company. This best-selling sock is featured on Oprah's Favorite Things 2026. From the AT to the Pacific Crest Trail, our \"1466\" Hiker raised the bar on what the ultimate hiking sock needs to deliver. Each year we hear from countless th",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
-            "price": "48.0",
+            "price": "26.0",
             "currency": "USD",
             "evidence": "jsonld-offer",
             "availability": "https://schema.org/InStock"
           }
         },
         {
-          "url": "https://darntough.com/collections/sock-gift-sets/products/mens-solid-crew-lifestyle-2-pack?variant=45701358420154",
-          "image": "https://darntough.com/cdn/shop/files/6032_Black-EclipseVapor-2Pack.png?v=1773264795&width=480",
-          "title": "Men's Solid Crew Lifestyle 2-Pack",
+          "url": "https://darntough.com/collections/best-seller/products/mens-merino-wool-hiker-micro-crew-cushioned-midweight-hiking-socks?variant=46658071855290",
+          "image": "https://darntough.com/cdn/shop/files/FW26-Oprah-PDP-2000x2000-1466-Denim2.png?v=1794503814&width=480",
+          "title": "Men's Hiker Micro Crew Midweight Hiking Socks",
           "kind": "product",
-          "description": "These Lifestyle socks tell stories that go way beyond the cubicle. They may look formal but flip a switch and they’re ready for action. Made from moisture-wicking Merino Wool, this Solid Crew bundle is poised to keep your feet happy in office but also out of b",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "description": "Great taste runs in good company. This best-selling sock is featured on Oprah's Favorite Things 2026. From the AT to the Pacific Crest Trail, our \"1466\" Hiker raised the bar on what the ultimate hiking sock needs to deliver. Each year we hear from countless th",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
-            "price": "48.0",
+            "price": "26.0",
             "currency": "USD",
             "evidence": "jsonld-offer",
             "availability": "https://schema.org/InStock"
@@ -5284,7 +5284,7 @@
     },
     "durable-filson": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.filson.com/collections/sale-mens",
@@ -5292,7 +5292,7 @@
           "title": "Filson - Better Outdoor Clothes, Bags, and Accessories",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5301,7 +5301,7 @@
           "title": "Filson - Better Outdoor Clothes, Bags, and Accessories",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5310,7 +5310,7 @@
           "title": "Filson - Better Outdoor Clothes, Bags, and Accessories",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5319,7 +5319,7 @@
           "title": "Filson - Better Outdoor Clothes, Bags, and Accessories",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5328,7 +5328,7 @@
           "title": "Electronic Gift Card",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "25.00",
@@ -5344,7 +5344,7 @@
           "title": "Electronic Gift Card - $25",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "25.00",
@@ -5359,7 +5359,7 @@
           "title": "Filson X Casström No. 8 Swedish Forest Knife - Black Maple",
           "kind": "product",
           "description": "The Filson × Casström Swedish Forest Knife is a fixed-blade workhorse built for hard use in the field. Its 3.25\" drop-point blade is made from CPM MagnaCut steel, cryogenically treated below −150°C for dependable edge retention and wear resistance. The optimiz",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "299.00",
@@ -5375,7 +5375,7 @@
           "title": "Filson X Casström No. 8 Swedish Forest Knife - Black Maple - Black Maple",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "299.00",
@@ -5388,7 +5388,7 @@
     },
     "durable-barbour": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://www.barbour.com/us/",
@@ -5396,7 +5396,7 @@
           "title": "Male Model in Knitwear and Tartan Scarf",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5405,7 +5405,7 @@
           "title": "Model Dressed in Tartan Knitwear & a Gilet",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5414,7 +5414,7 @@
           "title": "Tartan Gloves & Scarf Gift Set",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5423,14 +5423,14 @@
           "title": "Descriptive image",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         }
       ]
     },
     "durable-arc-teryx-alpha-beta-hard-shell-lines": {
       "schema_version": 1,
-      "attempted_at": "2026-12-02T16:26:59.455760Z",
+      "attempted_at": "2026-12-02T23:23:24.292057Z",
       "items": [
         {
           "url": "https://arcteryx.com/us/en",
@@ -5438,7 +5438,7 @@
           "title": "Silhouette of a skier with poles standing on a snowy mountain ridge against a deep blue and orange twilight sky.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5447,16 +5447,16 @@
           "title": "Black Arc'teryx technical jacket next to a close-up of its dark, patterned fabric.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
           "url": "https://arcteryx.com/us/en",
-          "image": "https://cdn.sanity.io/images/inkbj32c/production/faf5eb520614f49c14c0ba344a9b3de26184690a-3008x4014.jpg?rect=49,0,2911,3881&w=600&h=800&q=80&fit=crop&auto=format",
-          "title": "A woman wearing a pale green Arc'teryx ski jacket, beanie, black mittens, and a backpack against a neutral studio background.",
+          "image": "https://cdn.sanity.io/images/inkbj32c/production/0bdeb1ee75145b8902da64374d91de084053fef0-2400x1350.png?rect=281,0,1013,1350&w=600&h=800&q=80&fit=crop&auto=format",
+          "title": "High-angle view of a lone snowboarder carving a curving track across a vast, blue snow-covered mountain slope.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -5465,8 +5465,38 @@
           "title": "Person with short hair standing outdoors against a gray wall, wearing a monochrome dark taupe winter outfit with a long coat, zip-up jacket, ankle-length skirt, and black boots.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-02T16:26:59.455760Z",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
           "category": "Tactical, Environmental & Transport Systems"
+        },
+        {
+          "url": "https://arcteryx.com/us/en/shop/womens/sentinel-jacket-0454?intcmp=home_t6_shop_womens_sentinel-jacket-0454",
+          "image": "https://images.arcteryx.com/details/1350x1710/F26-X000010454-Sentinel-Jacket-Black-Women-s-Front-View.jpg",
+          "title": "Sentinel Jacket Women's, Black, Size S",
+          "kind": "product",
+          "description": "From lift lines to backcountry spines, the Sentinel Jacket remains a durable classic for deep-snow ambitions in rugged terrain. Built with the features you need to keep comfy while stepping out of your comfort zone like 3L GORE-TEX ePE that uses a tough 100d f",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
+          "category": "Tactical, Environmental & Transport Systems",
+          "offer": {
+            "price": "750",
+            "currency": "USD",
+            "evidence": "jsonld-offer",
+            "availability": "https://schema.org/InStock"
+          }
+        },
+        {
+          "url": "https://arcteryx.com/us/en/shop/womens/sentinel-jacket-0454?intcmp=home_t6_shop_womens_sentinel-jacket-0454",
+          "image": "https://images.arcteryx.com/details/1350x1710/F26-X000010454-Sentinel-Jacket-Shincha-Dark-Jade-Women-s-Front-View.jpg",
+          "title": "Sentinel Jacket Women's, Shincha / Dark Jade, Size XXL",
+          "kind": "product",
+          "description": "From lift lines to backcountry spines, the Sentinel Jacket remains a durable classic for deep-snow ambitions in rugged terrain. Built with the features you need to keep comfy while stepping out of your comfort zone like 3L GORE-TEX ePE that uses a tough 100d f",
+          "checked_at": "2026-12-02T23:23:24.292057Z",
+          "category": "Tactical, Environmental & Transport Systems",
+          "offer": {
+            "price": "750",
+            "currency": "USD",
+            "evidence": "jsonld-offer",
+            "availability": "https://schema.org/LimitedAvailability"
+          }
         },
         {
           "url": "https://arcteryx.com/us/en/shop/womens/sentinel-jacket-0454?intcmp=home_t4_shop_womens_sentinel-jacket-0454",
