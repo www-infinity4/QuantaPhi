@@ -34,7 +34,7 @@ jobs:
           persist-credentials: false
 
       - name: Release guard regression tests
-        run: python3 tools/wallet/test_canary_release.py
+        run: python3 -m unittest discover -s tools/wallet -p 'test_canary*.py' -v
 
       - name: Execute approved traffic operation
         env:
