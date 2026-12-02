@@ -235,7 +235,7 @@ test('live GitHub receipts appear even while Bubble Bit wallet issuance stays di
  assert.equal(receipt.bit.status,'context_unavailable');
  const source=readFileSync(new URL('../workers/infinity-brain-clock/worker.js',import.meta.url),'utf8');
  const marker=source.indexOf('const saveReceipt=async (receipt,operation=body)=>{');
- const end=source.indexOf('record.receipts.push(metadata);',marker);
+ const end=source.indexOf('const next={...record,receipts:[...record.receipts,metadata]};',marker);
  assert.ok(marker>0&&end>marker);
  assert.doesNotMatch(source.slice(marker,end),/if\(this\.env\.BUBBLE_BITS_ENABLED==='1'\)/,
   'Brain must record real tool receipts regardless of the credit flag');
