@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T08:39:50.606673Z",
+  "checked_at": "2026-12-02T09:01:41.721588Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "erin andrews tom brady",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T08:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/holding-child-erin-andrews-claps-220658439.html",
+        "https://people.com/erin-andrews-shuts-down-questions-about-tom-brady-touching-her-leg-during-thanksgiving-broadcast-12292991",
+        "https://ew.com/erin-andrews-addresses-viral-tom-brady-leg-touch-after-thanksgiving-nfl-game-12292828"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_dY1O30GSPKbd_avkz1gALusAu8MsS5QrM5DzgMPYP-7h8vwlPktUrlWV2c",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/holding-child-erin-andrews-claps-220658439.html",
+          "title": "“Holding My Child”: Erin Andrews Claps Back at Backlash Against Tom Brady Touching Her on Live TV",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv_dY1O30GSPKbd_avkz1gALusAu8MsS5QrM5DzgMPYP-7h8vwlPktUrlWV2c"
+        },
+        {
+          "url": "https://people.com/erin-andrews-shuts-down-questions-about-tom-brady-touching-her-leg-during-thanksgiving-broadcast-12292991",
+          "title": "Erin Andrews Shuts Down Questions About Tom Brady Touching Her Leg During Thanksgiving Broadcast",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQnHgMknSLVJTyL0DvDon13O5O6pnL_DNwj4jDfC5Yegz3FQGsFT9xW6SQe1k"
+        },
+        {
+          "url": "https://ew.com/erin-andrews-addresses-viral-tom-brady-leg-touch-after-thanksgiving-nfl-game-12292828",
+          "title": "Erin Andrews addresses viral Tom Brady leg touch after Thanksgiving NFL game: ‘My brother’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVC0t8dMvE53RP0RV60f0hzEfMkLi6csvnUh6RdmsS5kpHw4Na2xSuuKMfce8"
+        }
+      ]
+    },
     {
       "query": "snowfall",
       "approx_searches": "100+",
@@ -46,25 +81,33 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-02T08:10:00Z",
       "related_news_urls": [
-        "https://mymotherlode.com/sports/top-sports-general-news/11349778/england-clinches-t20-series-against-australia-by-winning-4th-match-despite-mitch-marshs-119.html",
-        "https://www.tallahatchienews.ms/node/490274"
+        "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live",
+        "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
+        "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvcAWdFCtwBsiEoCPXCmGimtgVc1PIBjPXc4AJBI8zOlbaaYXXU75OBaga4Ns",
-      "image_credit": "myMotherLode.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_4xyqh6r2yCAesEq9ihuBz6vx1lmoqZkKo0ix_ixbIlddh3_sDLacQPAtl0s",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://mymotherlode.com/sports/top-sports-general-news/11349778/england-clinches-t20-series-against-australia-by-winning-4th-match-despite-mitch-marshs-119.html",
-          "title": "England clinches T20 series against Australia by winning 4th match despite Mitch Marsh’s 119",
-          "publisher": "myMotherLode.com",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live",
+          "title": "Australia v England: fifth and final men’s T20 cricket international – live",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvcAWdFCtwBsiEoCPXCmGimtgVc1PIBjPXc4AJBI8zOlbaaYXXU75OBaga4Ns"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_4xyqh6r2yCAesEq9ihuBz6vx1lmoqZkKo0ix_ixbIlddh3_sDLacQPAtl0s"
         },
         {
-          "url": "https://www.tallahatchienews.ms/node/490274",
-          "title": "++[TV NOW] 𝐇𝐨𝐰 𝐭𝐨 𝐖𝐚𝐭𝐜𝐡 Australia vs. England Live Streams and TV Channels 𝐒𝐭𝐫𝐞𝐚𝐦𝐬 Ｏｎｌｉｎｅ",
-          "publisher": "tallahatchienews.ms",
+          "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
+          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
+          "publisher": "Cricinfo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTViAuz74yecJjjjZ_96jnvxu0nQSSourWGeRNkYQNOdEM8OifAzVnEZUNJ-mk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPqLishvYgiI_7W4pkgo4yBfkbn3S-j7GSAERQzSq8WVieZ6rfWTfWFGbbeyw"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series",
+          "title": "Marsh wins toss, Australia bats 1st in Game 5 after England clinches T20 cricket series",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
         }
       ]
     },
@@ -310,41 +353,6 @@
           "publisher": "Pley.gg",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzhul2KXdXZJKdLQs6Z3XomwCMJXB_rULyps705WO-uDpZvypX0zYa61hn_gk"
-        }
-      ]
-    },
-    {
-      "query": "floyd mayweather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T07:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
-        "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
-        "https://therealdeal.com/new-york/2026/12/01/rechnitz-allegedly-beat-with-bat-by-mayweather-associate/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/boxing/story/_/id/50647741/mayweather-ex-business-manager-lawsuits-ordered-attack",
-          "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIhN7azZM1uOJAMTLt3fn48T11zLEJewZk0a6SECvTcJYFbvqO1ZKdEexs8iI"
-        },
-        {
-          "url": "https://sports.yahoo.com/boxing/article/floyd-mayweather-accused-of-ordering-brutal-attack-on-ex-adviser-in-federal-racketeering-lawsuit-002817806.html",
-          "title": "Floyd Mayweather Jr. accused of ordering brutal attack on ex-adviser in federal racketeering lawsuit",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVHVM393oQiG3bCAHBuJ8ILiQ6M1hW9U4p8Ej_CjwoZGigj4OWV_VZfgYuI3k"
-        },
-        {
-          "url": "https://therealdeal.com/new-york/2026/12/01/rechnitz-allegedly-beat-with-bat-by-mayweather-associate/",
-          "title": "Jona Rechnitz accuses Floyd Mayweather of orchestrating violent assault",
-          "publisher": "The Real Deal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE3iofcgt5FHWvcf50j6G3IVtzRmXjBsOj5q2VIIxOiTVFIYyB_O3npcA_oVo"
         }
       ]
     }
