@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-02T16:06:30.489554Z",
+  "checked_at": "2026-12-02T16:40:07.688630Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -52,6 +52,18 @@
       "trend_checked_at": "2026-11-19T11:31:09.776552Z",
       "trend_published_at": "2026-11-19T11:00:00Z",
       "approx_searches": "100+"
+    },
+    {
+      "id": "iJpIAzIOjmI",
+      "title": "Godzilla Minus Zero/Minus Color",
+      "video_id": "iJpIAzIOjmI",
+      "video_title": "Godzilla Minus Zero/Minus Color Trailer #1 (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-02T15:58:52Z",
+      "source_url": "https://www.youtube.com/watch?v=iJpIAzIOjmI",
+      "poster": "https://i.ytimg.com/vi/iJpIAzIOjmI/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "Q59KhQqKRqU",
