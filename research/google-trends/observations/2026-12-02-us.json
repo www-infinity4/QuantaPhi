@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T02:02:48.685802Z",
+  "checked_at": "2026-12-02T02:40:27.198172Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "josh giddey",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T01:40:00Z",
+      "query": "marcus spears",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-02T02:20:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/knicks-chicago-11-assist-guard-184200049.html",
-        "https://www.si.com/nba/bulls/onsi/bulls-injury-report-josh-giddey-update-knicks-still-without-two-key-players-1",
-        "https://chicago.suntimes.com/bulls/2026/11/28/josh-giddey-chicago-bulls-caleb-wilson-norman-powell-nba-cup-schedule"
+        "https://www.barstoolsports.com/blog/3581914/youre-being-egregious-right-now-marcus-spears-could-not-contain-himself-on-as",
+        "https://sports.yahoo.com/nfl/articles/laura-rutledge-left-her-nfl-143939242.html",
+        "https://www.marca.com/en/nfl/2026/12/01/espn-reporter-laura-rutledge-s-comments-leads-to-an-awkward-moment-on-live-t-video.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ7J_OutvyxpGqwpyFqMtsehX6SRh6lyVfWOpVzVcKef9nDWzJYjlfFNUVo94",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTBScpfi8skzLLM4dXUZiOFUDfxiE1cVRPsFUcAmymGrWRLh1fpyI9NfBtoN4",
+      "image_credit": "Barstool Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/knicks-chicago-11-assist-guard-184200049.html",
-          "title": "The Knicks should make Chicago’s 11-assist guard a scorer",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.barstoolsports.com/blog/3581914/youre-being-egregious-right-now-marcus-spears-could-not-contain-himself-on-as",
+          "title": "\"You're Being Egregious Right Now\" - Marcus Spears Could Not Contain Himself On The MNF Desk As Laura Rutledge Was Talking About Eating Meat",
+          "publisher": "Barstool Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ7J_OutvyxpGqwpyFqMtsehX6SRh6lyVfWOpVzVcKef9nDWzJYjlfFNUVo94"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTBScpfi8skzLLM4dXUZiOFUDfxiE1cVRPsFUcAmymGrWRLh1fpyI9NfBtoN4"
         },
         {
-          "url": "https://www.si.com/nba/bulls/onsi/bulls-injury-report-josh-giddey-update-knicks-still-without-two-key-players-1",
-          "title": "Bulls Injury Report: Josh Giddey Update, Knicks Still Without Two Key Players, More",
+          "url": "https://sports.yahoo.com/nfl/articles/laura-rutledge-left-her-nfl-143939242.html",
+          "title": "Laura Rutledge Left Her 'NFL Live' Coworkers Speechless On Monday",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlyeTCpGJnShrwntawSNjDuzRgGAxP_J8ErbB22mwWhD5y64OrC5seq6u31XU"
+        },
+        {
+          "url": "https://www.marca.com/en/nfl/2026/12/01/espn-reporter-laura-rutledge-s-comments-leads-to-an-awkward-moment-on-live-t-video.html",
+          "title": "ESPN reporter Laura Rutledge’s comments leads to an awkward moment on live TV",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWgx1rA9oQ9pAEhEviKm3OGcsE5iN69WT3lBdgP08z2V4KmZqQK-N1tmPG1kM"
+        }
+      ]
+    },
+    {
+      "query": "wild vs ducks",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T02:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/wild/news/game-preview-wild-at-ducks-120126",
+        "https://www.cbssports.com/nhl/news/wild-vs-ducks-nhl-odds-tuesday-picks-what-will-anaheim-star-cutter-gauthier-do-for-an-encore-in-december/",
+        "https://sports.yahoo.com/nhl/articles/game-29-ducks-vs-wild-215201091.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXTeBFHO0xiM3xap47CDbyupdXIfd4L_uGHjaz-IXQhP8H-eSwTYwXyCVVgRw",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/wild/news/game-preview-wild-at-ducks-120126",
+          "title": "Game Preview: Wild at Ducks",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXTeBFHO0xiM3xap47CDbyupdXIfd4L_uGHjaz-IXQhP8H-eSwTYwXyCVVgRw"
+        },
+        {
+          "url": "https://www.cbssports.com/nhl/news/wild-vs-ducks-nhl-odds-tuesday-picks-what-will-anaheim-star-cutter-gauthier-do-for-an-encore-in-december/",
+          "title": "Wild vs. Ducks NHL odds, Tuesday picks: What will Anaheim star Cutter Gauthier do for an encore in December?",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8DvsAoZv96uJncDkDrYZQhF2JNhpTPmN6ygWe7P9_ufF5rQbrCL2VaywiNuA"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/game-29-ducks-vs-wild-215201091.html",
+          "title": "Game #29: Ducks vs. Wild Gameday Preview (12/01/26)",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSshdukQWS66eawhTh8EUcQC_1SuJvHQPBFu2u5qkqU7aQskRT2zZa8Kk5xE3s"
+        }
+      ]
+    },
+    {
+      "query": "golden knights vs kings",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T02:10:00Z",
+      "related_news_urls": [
+        "https://lakingsinsider.com/2026/12/01/12-1-preview-kuemper-expected-laughton-in-laviolette-on-home-vs-road-splits-special-teams-improving-test-of-a-week/",
+        "https://www.nhl.com/kings/news/tune-in-kings-versus-vegas-december-1",
+        "https://sports.yahoo.com/nhl/articles/golden-knights-vs-kings-game-211154414.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgGg6aCWIHMkir9-u3xhZVZUy7iZgh9Da6JljgDqJ8xTLu4SM_KrDS-JN1OB8",
+      "image_credit": "LA Kings Insider",
+      "news": [
+        {
+          "url": "https://lakingsinsider.com/2026/12/01/12-1-preview-kuemper-expected-laughton-in-laviolette-on-home-vs-road-splits-special-teams-improving-test-of-a-week/",
+          "title": "12/1 Preview - Kuemper Expected, Laughton In + Laviolette on Home vs. Road Splits, Special Teams Improving, Test Of A Week",
+          "publisher": "LA Kings Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgGg6aCWIHMkir9-u3xhZVZUy7iZgh9Da6JljgDqJ8xTLu4SM_KrDS-JN1OB8"
+        },
+        {
+          "url": "https://www.nhl.com/kings/news/tune-in-kings-versus-vegas-december-1",
+          "title": "Game Preview - LAK vs. VGK",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXTrEVcjp3VA5rSw2LJ3UWcRJZ-QILzlQ11na2rv3IUiMDUdBdSH7jskKn93E"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/golden-knights-vs-kings-game-211154414.html",
+          "title": "Golden Knights vs Kings Game Preview: Kings Looking for Back to Back Wins",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMaAf94IgODSpFQpsQd09xR18Q3t-piYvNr1nGhdUtXxQNPt_ljpl-F6hu6YE"
+        }
+      ]
+    },
+    {
+      "query": "syracuse vs oklahoma",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T02:10:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/syracuse/article/where-to-watch-syracuse-oklahoma-293679047/",
+        "https://www.syracuse.com/orangebasketball/2026/12/syracuse-basketball-at-oklahoma-live-score-updates.html",
+        "https://dailyorange.com/2026/11/syracuse-mens-basketball-beat-writers-prediction-oklahoma/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh4WqWq5zbq7hTl7eeE2r7WY-Z767JKlzBIBqOobIg2ZNAvLXhvbpXW4ndHIg",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/syracuse/article/where-to-watch-syracuse-oklahoma-293679047/",
+          "title": "Where to watch Syracuse at Oklahoma",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh4WqWq5zbq7hTl7eeE2r7WY-Z767JKlzBIBqOobIg2ZNAvLXhvbpXW4ndHIg"
+        },
+        {
+          "url": "https://www.syracuse.com/orangebasketball/2026/12/syracuse-basketball-at-oklahoma-live-score-updates.html",
+          "title": "Syracuse basketball at Oklahoma: Live score, updates",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFNLgz5nRN6aRWZ9qzail1MfpfuTPpAJCV1dBM43f4sb_mOrVigz1OYN950M"
+        },
+        {
+          "url": "https://dailyorange.com/2026/11/syracuse-mens-basketball-beat-writers-prediction-oklahoma/",
+          "title": "Beat writers agree Syracuse will defeat Oklahoma in SEC/ACC Challenge",
+          "publisher": "The Daily Orange",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRDvxsMYP5XI8Ye3Q9xPKG6HnuIxklEUUYhOdUnOEOLXmbfnm-xF8Bd4_MJ_8"
+        }
+      ]
+    },
+    {
+      "query": "nick pivetta",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T02:10:00Z",
+      "related_news_urls": [
+        "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
+        "https://www.mlb.com/video/nick-pivetta-reportedly-signs-with-the-nationals",
+        "https://www.mlb.com/news/michael-soroka-brewers-contract"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnoUlWQKRyUvqkuXQMntgL6YQEFsDY81gv_xCUeTa3pndlp7WziRikhRXPEpU",
+      "image_credit": "MLB Trade Rumors",
+      "news": [
+        {
+          "url": "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
+          "title": "Nationals To Sign Nick Pivetta",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnoUlWQKRyUvqkuXQMntgL6YQEFsDY81gv_xCUeTa3pndlp7WziRikhRXPEpU"
+        },
+        {
+          "url": "https://www.mlb.com/video/nick-pivetta-reportedly-signs-with-the-nationals",
+          "title": "Nick Pivetta reportedly signs with the Nationals",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzJMk7lycJNKGRwYWLjr38A4LAWgeqwM-CGMtBZ4GtURRSJIiMBO0OG89ff2E"
+        },
+        {
+          "url": "https://www.mlb.com/news/michael-soroka-brewers-contract",
+          "title": "Banking on return to peak form, Brewers reach deal with Soroka (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9oOOvFf-oXrjoT_Ig9HJl832ZRqZ1vlgKr6jYxl-JCgDG7bxJiaEpoBFRkmE"
+        }
+      ]
+    },
+    {
+      "query": "scott caan",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T02:10:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/ncis-new-york-scott-caan-danny-williams-scott-caan-recast-explainer/",
+        "https://screenrant.com/ncis-new-york-episode-7-sean-field-change-need/",
+        "https://www.telegraph.co.uk/films/0/david-fincher-interview-ai-cinema/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnRNunr3hqmlh3kil5mScPAORAeWLHqdP-qMi7s-hzXcqHnJ52DPhsYd5OgaA",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/ncis-new-york-scott-caan-danny-williams-scott-caan-recast-explainer/",
+          "title": "CBS Finally Explains Why Scott Caan's Danny Williams Was Recast In NCIS: New York",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnRNunr3hqmlh3kil5mScPAORAeWLHqdP-qMi7s-hzXcqHnJ52DPhsYd5OgaA"
+        },
+        {
+          "url": "https://screenrant.com/ncis-new-york-episode-7-sean-field-change-need/",
+          "title": "NCIS’s New York Office Change-Up Is Exactly What It Needs",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0JqsSDckCqQsTuLH7A7uQaJnloFUGLEWDjK2PsHCyYNvD3oF8Gd-cX-gfhpk"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/films/0/david-fincher-interview-ai-cinema/",
+          "title": "David Fincher interview: ‘AI isn’t going to hurt cinema’",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRdn7n8VxDlikQl0rXeT0v-K1GarK9lfiHv0DZaMOpvsaEq7iq7vefJ3CsJyo"
+        }
+      ]
+    },
+    {
+      "query": "priyanka chopra",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T02:10:00Z",
+      "related_news_urls": [
+        "https://people.com/priyanka-chopra-nick-jonas-rare-family-photos-daughter-malti-12292657",
+        "https://dpiff.in/news/priyanka-chopra-nick-jonas-relationship/",
+        "https://www.filmfare.com/photos/anniversary-special-a-look-at-priyanka-chopra-jonas-and-nick-jonas-journey-together-in-pictures-87476.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDUzXvu3QL5yQzJ6BHFnli3b-wsAuQtVaqIvTmpSmNKQ9_wZf9gyBtzOZrls",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/priyanka-chopra-nick-jonas-rare-family-photos-daughter-malti-12292657",
+          "title": "Priyanka Chopra and Nick Jonas’ Rare Family Photos with Daughter Malti",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWDUzXvu3QL5yQzJ6BHFnli3b-wsAuQtVaqIvTmpSmNKQ9_wZf9gyBtzOZrls"
+        },
+        {
+          "url": "https://dpiff.in/news/priyanka-chopra-nick-jonas-relationship/",
+          "title": "Priyanka Chopra and Nick Jonas: A Relationship That Bridged Two Worlds",
+          "publisher": "Dadasaheb Phalke International Film Festival | DPIFF",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ48irOg-JXvv9wjHy89x9d8-M9dEBboGnpYfb2Z03Cc8tRxnL3BP5GskdTK8s"
+        },
+        {
+          "url": "https://www.filmfare.com/photos/anniversary-special-a-look-at-priyanka-chopra-jonas-and-nick-jonas-journey-together-in-pictures-87476.html",
+          "title": "Anniversary Special: A Look at Priyanka Chopra Jonas and Nick Jonas' Journey Together in Pictures | Filmfare.com",
+          "publisher": "Filmfare",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr2lu1LJ0pbFhkX50yOfaBSlhXjYhfdoXUF9dTcoYSb5wud3bXJA13zpY6Pww"
+        }
+      ]
+    },
+    {
+      "query": "virginia tech basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T02:10:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/virginia-tech/article/virginia-tech-ole-miss-acc-sec-challenge-basketball-preview-26-293697442/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/ole-miss-virginia-tech-open-015900517.html",
+        "https://www.si.com/college/virginiatech/basketball/virginia-tech-basketball-vs-no-23-ole-miss-live-updates-score-and-analysis-01m8sns137jn"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHv1oyGKTjkPtOJ6qWOWygzNxVKO40FOuZirqpMBtuPjM3slIJ2gvtuKrByKs",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/virginia-tech/article/virginia-tech-ole-miss-acc-sec-challenge-basketball-preview-26-293697442/",
+          "title": "Game Preview: Virginia Tech hosts Ole Miss in the ACC/SEC Challenge",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHv1oyGKTjkPtOJ6qWOWygzNxVKO40FOuZirqpMBtuPjM3slIJ2gvtuKrByKs"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/ole-miss-virginia-tech-open-015900517.html",
+          "title": "Ole Miss – Virginia Tech OPEN THREAD",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYxpC1_nwmV4EnfZowUN0U74VuvyOEVp02H2xhMV_3HAGcO_gak6olpPL2mWY"
+        },
+        {
+          "url": "https://www.si.com/college/virginiatech/basketball/virginia-tech-basketball-vs-no-23-ole-miss-live-updates-score-and-analysis-01m8sns137jn",
+          "title": "Virginia Tech Basketball vs. No. 23 Ole Miss Live Updates: Score and Analysis",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9Wiwt14IAl9opFwuFhzF6q9MuhXxaNtRsEYKk_52-4MjTxqvxN1n-bf8YHXI"
-        },
-        {
-          "url": "https://chicago.suntimes.com/bulls/2026/11/28/josh-giddey-chicago-bulls-caleb-wilson-norman-powell-nba-cup-schedule",
-          "title": "Josh Giddey sits out Bulls' game vs. Pacers after waking up with sore ankle",
-          "publisher": "Chicago Sun-Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTa4vBEFzu2VmKKdZHFinfv6Ys2pKC_DUZ8lvj9Az3RtCvSzH8kPdo2Oufya4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR26LrISvCINkErScuFc6SFZ5Pzg2P_QTwo-Ge1yxn6GTKtHGOPm5Vh1O9_skU"
         }
       ]
     },
     {
-      "query": "cam spencer",
+      "query": "nebraska cornhuskers football",
       "approx_searches": "500+",
-      "published_at": "2026-12-02T01:40:00Z",
+      "published_at": "2026-12-02T02:10:00Z",
       "related_news_urls": [
-        "https://bvmsports.com/2026/12/01/7-early-miami-heat-trade-targets-to-watch-before-deadline/",
-        "https://hothothoops.com/2026/12/01/way-too-early-trade-candidates-monitor-miami-heat/",
-        "https://sports.yahoo.com/nba/articles/lebron-makes-first-visit-memphis-205416055.html"
+        "https://www.si.com/college/nebraska/football/nebraska-football-coaching-staff-tracker-offensive-coordinator-other-changes-for-2027",
+        "https://247sports.com/college/nebraska/article/husker-offensive-coordinator-search-joe-moorhead-christian-taylor-pete-sterbick-293694269/",
+        "https://omaha.com/sports/huskers/football/article_a1ef2aa9-ae8b-4914-8209-dc6835cd3bd4.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxT4P8nn9qlsuix-lLbzAlAmv-LaD6eyfjaNl9Lw4CU7X8kAKh98_51Ss_eW4",
-      "image_credit": "BVM Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQnFw3hQxKYZB1D2e01xH6BForXBeuoHh4mH5szQL9j6dSV6rupXF-djDl00E",
+      "image_credit": "Sports Illustrated",
       "news": [
         {
-          "url": "https://bvmsports.com/2026/12/01/7-early-miami-heat-trade-targets-to-watch-before-deadline/",
-          "title": "7 Early Miami Heat Trade Targets to Watch Before Deadline",
-          "publisher": "BVM Sports",
+          "url": "https://www.si.com/college/nebraska/football/nebraska-football-coaching-staff-tracker-offensive-coordinator-other-changes-for-2027",
+          "title": "Nebraska Football Coaching Staff Tracker: Offensive Coordinator & Other Changes for 2027",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxT4P8nn9qlsuix-lLbzAlAmv-LaD6eyfjaNl9Lw4CU7X8kAKh98_51Ss_eW4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQnFw3hQxKYZB1D2e01xH6BForXBeuoHh4mH5szQL9j6dSV6rupXF-djDl00E"
         },
         {
-          "url": "https://hothothoops.com/2026/12/01/way-too-early-trade-candidates-monitor-miami-heat/",
-          "title": "7 way-too-early trade candidates to monitor for Heat",
-          "publisher": "Hot Hot Hoops",
+          "url": "https://247sports.com/college/nebraska/article/husker-offensive-coordinator-search-joe-moorhead-christian-taylor-pete-sterbick-293694269/",
+          "title": "Names worth watching as Huskers continue search for the right OC hire",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyCfHvnerZiaxslrynqqeOILkdvwJ4n9gcgRXqSnh2o3eHjG2ocU3OeVNsmtY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAwsGfKeaKc3mV7vDCpL45XTDh4ZI5t49DZFpu_C87fki1bngs6Cc494U98-8"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/lebron-makes-first-visit-memphis-205416055.html",
-          "title": "LeBron makes first visit to Memphis with 76ers: Preview, Starters, Injuries, How to Watch",
-          "publisher": "Yahoo Sports",
+          "url": "https://omaha.com/sports/huskers/football/article_a1ef2aa9-ae8b-4914-8209-dc6835cd3bd4.html",
+          "title": "As third name emerges, Nebraska still plans deep offensive coordinator search",
+          "publisher": "Omaha World-Herald",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxOuNh_z6HGst4N7o3c7xPuYBAepACjOGalD7tgIyXC7BBtWl-0Au_CYcg6Y8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn54XnJ7ihBMCHWW6qznD0bfqquihayhsFfQUsKe1B9fNtRWSb-d8X3OaSHEg"
         }
       ]
     },
     {
-      "query": "jalen johnson",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T01:40:00Z",
+      "query": "jazz vs warriors",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-02T02:00:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/johnson-daniels-could-hawks-key-201500797.html",
-        "https://soaringdownsouth.com/daniels-worst-stat-typifies-shift-role",
-        "https://www.fantasypros.com/nba/news/623656/dyson-daniels-nets-17-points-win-over-knicks.php"
+        "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-warriors",
+        "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-golden-state-warriors-36377763",
+        "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-get-up-to-200-in-bonus-cash-for-warriors-vs-jazz-picks-230000222.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQunbtDJlk8flA3t7HqO-ebRTf372dTkCeW5Ztpowb70CGYEz1IYwpT_09F6ew",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/johnson-daniels-could-hawks-key-201500797.html",
-          "title": "Johnson and Daniels Could Be Hawks’ Key to Championship Run",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQunbtDJlk8flA3t7HqO-ebRTf372dTkCeW5Ztpowb70CGYEz1IYwpT_09F6ew"
-        },
-        {
-          "url": "https://soaringdownsouth.com/daniels-worst-stat-typifies-shift-role",
-          "title": "Dyson Daniels' league-worst stat typifies his shift to Rodman-like role",
-          "publisher": "Soaring Down South",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSex_1tqI5t5pDtTsQBamKLSCvdGUeoTkHT-Ac-oqfNN-HDInJNrHDCKIf9d6c"
-        },
-        {
-          "url": "https://www.fantasypros.com/nba/news/623656/dyson-daniels-nets-17-points-win-over-knicks.php",
-          "title": "Dyson Daniels nets 17 points in win over Knicks",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9TDk9mrBnW8qWxc2kabrmSQTO9REXR6XHmPSHJqhjGtKUsJRqFQrM9Or7CgM"
-        }
-      ]
-    },
-    {
-      "query": "nasa great lakes fireball report",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T01:40:00Z",
-      "related_news_urls": [
-        "https://www.cleveland.com/news/2026/12/what-was-that-bright-fireball-over-the-great-lakes-nasa-has-an-answer.html",
-        "https://weather.com/2026/11/28/science/nature/video/fireball-indiana-ohio-meteor-northern-taurids",
-        "https://www.wzzm13.com/article/tech/science/nasa-expert-confirms-flash-of-green-light-over-michigan-was-meteor/69-33baf421-88b4-4cfe-b989-f35042753651"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjEyATlPQR4FRZ9qlwkzr6rjLlCU8sBKQGYi7JwC4S2QyWyH3CyOVyJdyT3JE",
-      "image_credit": "Cleveland.com",
-      "news": [
-        {
-          "url": "https://www.cleveland.com/news/2026/12/what-was-that-bright-fireball-over-the-great-lakes-nasa-has-an-answer.html",
-          "title": "What was that bright fireball over the Great Lakes? NASA has an answer",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjEyATlPQR4FRZ9qlwkzr6rjLlCU8sBKQGYi7JwC4S2QyWyH3CyOVyJdyT3JE"
-        },
-        {
-          "url": "https://weather.com/2026/11/28/science/nature/video/fireball-indiana-ohio-meteor-northern-taurids",
-          "title": "Fireball streaks across Indiana and Ohio night sky",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWnfJZsd3Dts3TAZZPoubKqz1U558abNd2m6rU6j-Ibjct7NBFJtkfoeaAqDE"
-        },
-        {
-          "url": "https://www.wzzm13.com/article/tech/science/nasa-expert-confirms-flash-of-green-light-over-michigan-was-meteor/69-33baf421-88b4-4cfe-b989-f35042753651",
-          "title": "NASA expert confirms flash of green light over Michigan was a meteor",
-          "publisher": "WZZM13.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQorujSkJqv5WQV-DaETRO7HWswZZHMLiUdHPXlYMwk7MFbvorYSHeSzZDzQfI"
-        }
-      ]
-    },
-    {
-      "query": "jack ruby",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T01:40:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/jfk-files-report-house-task-force-congress-cia/",
-        "https://www.abc.net.au/news/2026-12-01/cia-accused-of-cover-up-over-jfk-assassination/107445924",
-        "https://www.cbc.ca/player/play/video/9.7442441"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEg2K_YlNYyD1G0ctSxgPcmyo2EoX8lLxazkp0nETmM3ELzpbMISUhj-5g134",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/jfk-files-report-house-task-force-congress-cia/",
-          "title": "House panel issues new report on JFK assassination files, recommends Congress rebuke CIA",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEg2K_YlNYyD1G0ctSxgPcmyo2EoX8lLxazkp0nETmM3ELzpbMISUhj-5g134"
-        },
-        {
-          "url": "https://www.abc.net.au/news/2026-12-01/cia-accused-of-cover-up-over-jfk-assassination/107445924",
-          "title": "CIA accused of cover-up over JFK assassination in congressional report",
-          "publisher": "ABC News & Headlines – Australian Broadcasting Corporation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSee7TCR-HKnF_P-YlmYpEmnQrhta39ORz0E9pJFzkheQp3-fXtUdYeWnkigB4"
-        },
-        {
-          "url": "https://www.cbc.ca/player/play/video/9.7442441",
-          "title": "CIA had intelligence on Lee Harvey Oswald before JFK assassination, new report alleges",
-          "publisher": "CBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRje5_3aUqIo5iJX8QTm-n01WYXg-AmupM-pJNAUhQncRIwJpuZvEeuoBtYBvM"
-        }
-      ]
-    },
-    {
-      "query": "matas buzelis",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T01:40:00Z",
-      "related_news_urls": [
-        "https://bulls.com/news/bulls-outlast-pacers-108-107-behind-tre-jones-and-matas-buzelis",
-        "https://www.espn.com/nba/recap/_/gameId/401910048",
-        "https://www.couriernews.com/sports/pacers-bulls-basketball/image_2102cf0a-c9c1-5b1d-8471-d461dd3c3099.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkhPPlM3lX8lxPU1ai_ZwYVJyVGR8FtCE8llf5Q1Z_z8lnmY86f_3R-YENJyU",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtabbHbZzihQt5uJAxk0Ui38MU9wo3CIMA9hHcMQKT0goRQZDl34G0MI9F88Q",
       "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://bulls.com/news/bulls-outlast-pacers-108-107-behind-tre-jones-and-matas-buzelis",
-          "title": "Bulls outlast Pacers 108-107 behind Tre Jones and Matas Buzelis",
+          "url": "https://www.nba.com/jazz/news/preview-utah-jazz-begin-road-trip-against-warriors",
+          "title": "Preview: Utah Jazz Begin Road Trip Against Warriors",
           "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkhPPlM3lX8lxPU1ai_ZwYVJyVGR8FtCE8llf5Q1Z_z8lnmY86f_3R-YENJyU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtabbHbZzihQt5uJAxk0Ui38MU9wo3CIMA9hHcMQKT0goRQZDl34G0MI9F88Q"
         },
         {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910048",
-          "title": "Bulls 108-107 Pacers (Nov 28, 2026) Game Recap",
-          "publisher": "ESPN",
+          "url": "https://sportsbook.fanduel.com/basketball/nba/utah-jazz-@-golden-state-warriors-36377763",
+          "title": "Utah Jazz @ Golden State Warriors Odds",
+          "publisher": "FanDuel Sportsbook",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvcIt4bkeMs_aQu-PTXzdmV31fRZxFUmX8y7sA-3EKxkwg1-T0eIJNUde4nFw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
         },
         {
-          "url": "https://www.couriernews.com/sports/pacers-bulls-basketball/image_2102cf0a-c9c1-5b1d-8471-d461dd3c3099.html",
-          "title": "Pacers Bulls Basketball",
-          "publisher": "couriernews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_vxIhWKwdQWvi-BeNOdcMVeF3cat47ejmvk8_yUdAcdpWJdmx6PbT8V7SoAk"
-        }
-      ]
-    },
-    {
-      "query": "philadelphia eagles news",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T01:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/could-eagles-roster-moves-signal-a-possible-return-from-ir/770931/",
-        "https://www.bleedinggreennation.com/news/192176/eagles-cut-3-players",
-        "https://www.cbssports.com/fantasy/football/news/elijah-mitchell-released-from-ps/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWDCAW27TFUe9DNoXiTbYFiOISNuEdDtdu-sgm_HF27Btda-LRkGX8ijKPMnY",
-      "image_credit": "NBC Sports Philadelphia",
-      "news": [
-        {
-          "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/could-eagles-roster-moves-signal-a-possible-return-from-ir/770931/",
-          "title": "Could Eagles roster moves signal a possible return from IR?",
-          "publisher": "NBC Sports Philadelphia",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWDCAW27TFUe9DNoXiTbYFiOISNuEdDtdu-sgm_HF27Btda-LRkGX8ijKPMnY"
-        },
-        {
-          "url": "https://www.bleedinggreennation.com/news/192176/eagles-cut-3-players",
-          "title": "Eagles cut 3 players",
-          "publisher": "Bleeding Green Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgQGKQ8C97j5g933jOoejpY52LLk8wpE5ngBzJ2cGgciIHicQzpzoUtD38FkE"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/elijah-mitchell-released-from-ps/",
-          "title": "Elijah Mitchell: Released from PS",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRlfW5CzQ5UKotljfhS7dRXFwY7NWxfZ3BnPj1B105mWPako2xu6ow06hxuq4"
-        }
-      ]
-    },
-    {
-      "query": "jalen smith",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T01:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/4-assets-76ers-could-jalen-120007254.html",
-        "https://basketnews.com/news-260476-76ers-jalen-smith-bulls-trade-lakers-dean-wade-rumors.html",
-        "https://sports.yahoo.com/general/videos/smith-preaches-growth-3-bulls-002542586.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXa3VFrYtijST8AT8YdwEEVovtLTaDCIVMhKdVYUCTe7jqYWaCaPdu4VeDqK4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/4-assets-76ers-could-jalen-120007254.html",
-          "title": "4 Assets 76ers Could Use to Make Jalen Smith Trade Happen",
+          "url": "https://sports.yahoo.com/betting/promos/article/dabble-promo-code-yahoobonus-get-up-to-200-in-bonus-cash-for-warriors-vs-jazz-picks-230000222.html",
+          "title": "Dabble Promo Code YAHOOBONUS: Get Up to $200 in Bonus Cash for Warriors vs. Jazz Picks",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXa3VFrYtijST8AT8YdwEEVovtLTaDCIVMhKdVYUCTe7jqYWaCaPdu4VeDqK4"
-        },
-        {
-          "url": "https://basketnews.com/news-260476-76ers-jalen-smith-bulls-trade-lakers-dean-wade-rumors.html",
-          "title": "Former Lakers trade candidate emerges as potential 76ers center target",
-          "publisher": "BasketNews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-N7BmtFgKRQhSVTudNvW0H8S95A2ljZrmEXqSeWNCRNtAtFqcOtZmzn4IysA"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/smith-preaches-growth-3-bulls-002542586.html",
-          "title": "Smith preaches growth in Year 3 with Bulls",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjUnmb84-mHxJXkr2krN4Z3KEw02J68XRDrQMk8x-90PTvAG6djLVzAFomqDc"
-        }
-      ]
-    },
-    {
-      "query": "anna paulina luna",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T01:30:00Z",
-      "related_news_urls": [
-        "https://nz.news.yahoo.com/rep-anna-paulina-luna-boasts-072256569.html",
-        "https://www.dailystar.co.uk/news/us-news/gun-toting-bikini-congresswoman-claims-37928874",
-        "https://www.nydailynews.com/2026/11/27/florida-rep-anna-paulina-luna/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHXYVh8sS9vdCjG5AzOhGFF_5JB3lLQue_2h9YtXrXr9FEkx8B5eIvcSJ4-Vg",
-      "image_credit": "Yahoo News New Zealand",
-      "news": [
-        {
-          "url": "https://nz.news.yahoo.com/rep-anna-paulina-luna-boasts-072256569.html",
-          "title": "Rep. Anna Paulina Luna Boasts About Inspiring Corrupt, Cocaine-Using 'GTA 6' Character",
-          "publisher": "Yahoo News New Zealand",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHXYVh8sS9vdCjG5AzOhGFF_5JB3lLQue_2h9YtXrXr9FEkx8B5eIvcSJ4-Vg"
-        },
-        {
-          "url": "https://www.dailystar.co.uk/news/us-news/gun-toting-bikini-congresswoman-claims-37928874",
-          "title": "Gun-toting bikini congresswoman claims she's in GTA 6 - 'don’t hate the player'",
-          "publisher": "Daily Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjxPMVPkikC6Gm7s1HyxcHelRe-5tKiMiXWwOiC4-TT9ta-p-WCvwEMTBPofE"
-        },
-        {
-          "url": "https://www.nydailynews.com/2026/11/27/florida-rep-anna-paulina-luna/",
-          "title": "Florida congresswoman compares herself to ‘Grand Theft Auto VI’ cokehead character",
-          "publisher": "New York Daily News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrlteePq1KN3qzKppRrtKp_acOipNzyjYFQce_2Tc_imkhyHyKdAQjW0RLErQ"
-        }
-      ]
-    },
-    {
-      "query": "tiago splitter",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T01:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/tiago-splitter-explains-philosophy-behind-011049799.html",
-        "https://chicago.suntimes.com/bulls/2026/12/01/bulls-have-plan-in-place-for-when-rookie-caleb-wilson-is-set-to-return",
-        "https://pippenainteasy.com/caleb-wilson-injury-just-what-bulls-needed-right-now"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9-FZ3jEoeWcdXu-yT6ND2lwUKQx_2p3KCc6r7nqw_lEUzt43fkgk4UXOA7Zg",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/tiago-splitter-explains-philosophy-behind-011049799.html",
-          "title": "Tiago Splitter explains philosophy behind Caleb Wilson’s return timeline",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9-FZ3jEoeWcdXu-yT6ND2lwUKQx_2p3KCc6r7nqw_lEUzt43fkgk4UXOA7Zg"
-        },
-        {
-          "url": "https://chicago.suntimes.com/bulls/2026/12/01/bulls-have-plan-in-place-for-when-rookie-caleb-wilson-is-set-to-return",
-          "title": "Bulls have plan in place for when rookie Caleb Wilson is set to return",
-          "publisher": "Chicago Sun-Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScPGqrKF3QMDsYumChVKEN3qELD_8W2NBTXqyQF9mKGCAOCbNoO4cVq5tFWJg"
-        },
-        {
-          "url": "https://pippenainteasy.com/caleb-wilson-injury-just-what-bulls-needed-right-now",
-          "title": "Caleb Wilson's injury may have been just what the Bulls needed right now",
-          "publisher": "Pippen Ain't Easy",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOhG7dceVYpD2Gh0U6FmI-amRNJB9AroZ8ifRNzPm3R3yaohRJHiajANOaxr0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVy62EA5d2M2tr_NrvFsXaa9KAh7L8ATzeaZT9z5tcpAq5UIyN2JWWoesgLNs"
         }
       ]
     }
