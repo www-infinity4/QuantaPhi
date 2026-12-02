@@ -3,9 +3,219 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T18:01:53.527051Z",
+  "checked_at": "2026-12-02T18:41:35.792322Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "real sociedad",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T18:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c62klnj3x7v1t",
+        "https://www.oregonlive.com/tv/2026/12/you-can-watch-real-madrid-vs-real-sociedad-streaming-live-for-free-today-heres-how.html",
+        "https://www.si.com/soccer/real-sociedad-vs-real-madrid-predictions-12-2-26"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t",
+          "title": "Real Sociedad vs Real Madrid: Spanish La Liga stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+        },
+        {
+          "url": "https://www.oregonlive.com/tv/2026/12/you-can-watch-real-madrid-vs-real-sociedad-streaming-live-for-free-today-heres-how.html",
+          "title": "You can watch Real Madrid vs. Real Sociedad streaming live for free today - Here’s how",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBP8zXaRxZ04XBbPsE0a2QUsSKOoWvtGn4XwTi3i8QPvZHSPt6vEsrjqIBVeQ"
+        },
+        {
+          "url": "https://www.si.com/soccer/real-sociedad-vs-real-madrid-predictions-12-2-26",
+          "title": "Real Sociedad vs. Real Madrid Predictions: Mourinho Looking for Bounce-Back Win",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtPoGY7HAX23wuzvVhBrfcanzkTcX0MCoVKVKlYx4XvLeJB4Zq85L7id3vR2Y"
+        }
+      ]
+    },
+    {
+      "query": "club portugalete vs deportivo",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T18:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba-g-league/game/_/gameId/401914636",
+        "https://www.dawgsbynature.com/post/bHPD8GieNQ5r",
+        "https://www.espn.com/soccer/report/_/gameId/401882789"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScodVhNQH2Byyy5HxVPskpVWFXFAYuQW-cLHiVYMCiuTtyZEjEZomXejk3D20",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba-g-league/game/_/gameId/401914636",
+          "title": "Charge vs. Herd (Dec 2, 2026) Live Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScodVhNQH2Byyy5HxVPskpVWFXFAYuQW-cLHiVYMCiuTtyZEjEZomXejk3D20"
+        },
+        {
+          "url": "https://www.dawgsbynature.com/post/bHPD8GieNQ5r",
+          "title": "Gift keeps on giving",
+          "publisher": "Dawgs By Nature",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-6MDfrvlK1bS0Rr-3_bvBA4IvN8QHi0EZuxbRIKjbITcOyaepsDmymKRrizs"
+        },
+        {
+          "url": "https://www.espn.com/soccer/report/_/gameId/401882789",
+          "title": "Real Madrid 1-2 Alavés (Nov 28, 2026) Game Analysis",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTinFqQwNGIPGttWcUKUrXsWXsHmO5pqVhCJL9Nja-2UtW1iie4Utb1qx87R6o"
+        }
+      ]
+    },
+    {
+      "query": "broadview six",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T18:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/02/us/broadview-six-ice-protestors-andrew-boutros.html",
+        "https://abc7chicago.com/chicago-us-attorney-to-testify-on-broadview-6-case%0A/20110759/",
+        "https://apnews.com/article/chicago-illinois-immigration-enforcement-us-attorney-broadview-trump-administration-7b67861b622e4c6ef3ff661593056e8a"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD6rx1LtMBiqk2yhPImfbw6pinNHgEsGocAL2HQ1idTlZgVwkqPyB5UOaUmAQ",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/02/us/broadview-six-ice-protestors-andrew-boutros.html",
+          "title": "U.S. Attorney Andrew Boutros to Face Misconduct Claims Over Failed ‘Broadview Six’ Case",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD6rx1LtMBiqk2yhPImfbw6pinNHgEsGocAL2HQ1idTlZgVwkqPyB5UOaUmAQ"
+        },
+        {
+          "url": "https://abc7chicago.com/chicago-us-attorney-to-testify-on-broadview-6-case%0A/20110759/",
+          "title": "Chicago U.S. attorney to testify on 'Broadview 6' case",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPEgUblxAnp0TYjswjZjvd0hZl3SZ0I5piglNN0-wrmcOfQOCUWieaiuJTb8o"
+        },
+        {
+          "url": "https://apnews.com/article/chicago-illinois-immigration-enforcement-us-attorney-broadview-trump-administration-7b67861b622e4c6ef3ff661593056e8a",
+          "title": "A failed case against ICE protesters puts Trump’s top Chicago prosecutor under scrutiny",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGA2HoUOtX1JIXdkobcMI24h7VHsB1C8p4gp9WId4DNJNTYCcxBhWWSLJamTY"
+        }
+      ]
+    },
+    {
+      "query": "portugalete - deportivo",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T17:50:00Z",
+      "related_news_urls": [
+        "https://www.marca.com/futbol/copa-del-rey/portugalete-deportivo/2026/12/02/01_0105_20261202_3089_180-directo.html",
+        "https://www.lavozdegalicia.es/noticia/torremarathon/2026/12/02/percebeiro-vuelve-salir-faena/0003_202612G2P38993.htm",
+        "https://www.rcdeportivo.es/es/noticias/antonio-hidalgo-advierte-de-la-dificultad-que-tiene-cualquier-partido-en-cualquier-competicion-y"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp_TDdPdFHU46oqmPV-NTMLdUZTfAblV1ngVlT0ibsDj9DHAs_A19F55rzL5g",
+      "image_credit": "MARCA",
+      "news": [
+        {
+          "url": "https://www.marca.com/futbol/copa-del-rey/portugalete-deportivo/2026/12/02/01_0105_20261202_3089_180-directo.html",
+          "title": "Portugalete - Deportivo en directo | Última hora de Copa del Rey en vivo hoy",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp_TDdPdFHU46oqmPV-NTMLdUZTfAblV1ngVlT0ibsDj9DHAs_A19F55rzL5g"
+        },
+        {
+          "url": "https://www.lavozdegalicia.es/noticia/torremarathon/2026/12/02/percebeiro-vuelve-salir-faena/0003_202612G2P38993.htm",
+          "title": "O Percebeiro vuelve a salir de faena",
+          "publisher": "La Voz de Galicia",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKLjsMqTgZeVe_--WZJQtD7wW4CWCzNX1AlQdgmiDuHq9hb8uwxaj-aWl0Bc8"
+        },
+        {
+          "url": "https://www.rcdeportivo.es/es/noticias/antonio-hidalgo-advierte-de-la-dificultad-que-tiene-cualquier-partido-en-cualquier-competicion-y",
+          "title": "Antonio Hidalgo advierte de \"la dificultad que tiene cualquier partido en cualquier competición, y vamos a ir con todo a Portugalete\"",
+          "publisher": "RC Deportivo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrfPESTDS_Z_lY1nPXJlAbWwdzNvuAaA0ysADwAdcpAEyzMEmAwtGnYjwtg78"
+        }
+      ]
+    },
+    {
+      "query": "aurora forecast thursday friday us",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T17:50:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/jamiecartereurope/2026/12/02/northern-lights-alert-12-states-may-see-aurora-thursday-and-friday/",
+        "https://starlust.org/aurora-forecast-northern-lights-could-be-visible-from-michigan-maine-other-u-s-states-on-dec-3/",
+        "https://www.routesnorth.com/scandinavia/how-to-use-a-northern-lights-forecast/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjs8O7D-LXHJSfIINWrLVw3mldU8wTZ-BTojYgEHjt82ioxUdN_Ox8qWv3hTo",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/02/northern-lights-alert-12-states-may-see-aurora-thursday-and-friday/",
+          "title": "Northern Lights Alert: 12 States May See Aurora Thursday And Friday",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjs8O7D-LXHJSfIINWrLVw3mldU8wTZ-BTojYgEHjt82ioxUdN_Ox8qWv3hTo"
+        },
+        {
+          "url": "https://starlust.org/aurora-forecast-northern-lights-could-be-visible-from-michigan-maine-other-u-s-states-on-dec-3/",
+          "title": "Aurora forecast: Northern lights could be visible from Michigan, Maine, other U.S. states on Dec 3",
+          "publisher": "Starlust.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOT3uQMmkCbi0_3aaBvdJ1M2f4ZGAP-s-ON4YSVVyQTBSjNZ2J8Blv8mo2YkU"
+        },
+        {
+          "url": "https://www.routesnorth.com/scandinavia/how-to-use-a-northern-lights-forecast/",
+          "title": "Northern Lights Forecast: How to Read It Right",
+          "publisher": "Routes North",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK2ebhDLk7cYOSu3zdngkQvbUWaVnj0mIWOoYdMStsoC7BPYmvgoCfjZ_XEHk"
+        }
+      ]
+    },
+    {
+      "query": "wrestlemania 43",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T17:40:00Z",
+      "related_news_urls": [
+        "https://www.allelitewrestling.com/news/sofi-stadium-in-los-angeles-to-host-aew-revolution-presented-by-upper-deck",
+        "https://www.si.com/fannation/wrestling/aew/aew-revolution-2027-heads-to-sofi-stadium-exclusive",
+        "https://www.foxnews.com/outkick-sports/all-elite-wrestling-sets-date-revolution-pay-per-view-nfl-stadium"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-OvDDc91bZmMUwxTI5m1IIV-Djxh2niPQQCPpLt2YyK6ziE1SXBZPk6WXg18",
+      "image_credit": "All Elite Wrestling",
+      "news": [
+        {
+          "url": "https://www.allelitewrestling.com/news/sofi-stadium-in-los-angeles-to-host-aew-revolution-presented-by-upper-deck",
+          "title": "SoFi Stadium In Los Angeles To Host AEW Revolution Presented By Upper Deck On Saturday, April 10",
+          "publisher": "All Elite Wrestling",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-OvDDc91bZmMUwxTI5m1IIV-Djxh2niPQQCPpLt2YyK6ziE1SXBZPk6WXg18"
+        },
+        {
+          "url": "https://www.si.com/fannation/wrestling/aew/aew-revolution-2027-heads-to-sofi-stadium-exclusive",
+          "title": "AEW Revolution 2027 Heads to SoFi Stadium on Rumored WWE WrestleMania 43 Weekend (Exclusive)",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE49nsklmVBGtZpEr8pCpgMEyjkvP-Y2EqcSrdBSba_Nl8-5Nz7Wcs36r39G0"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/all-elite-wrestling-sets-date-revolution-pay-per-view-nfl-stadium",
+          "title": "All Elite Wrestling intriguingly sets date for Revolution pay-per-view at NFL stadium",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNJ-fOedsTe3OWLf3oAGcqhKCvDq16BrYs9hvWMbO2dZAzaLZWpm8Or6_wuyw"
+        }
+      ]
+    },
     {
       "query": "espn fantasy",
       "approx_searches": "500+",
@@ -42,51 +252,71 @@
       ]
     },
     {
-      "query": "miss venezuela",
-      "approx_searches": "500+",
+      "query": "dan clancy",
+      "approx_searches": "2000+",
       "published_at": "2026-12-02T17:20:00Z",
       "related_news_urls": [
-        "https://www.hola.com/us/celebrities/20261127937716/designer-angel-sanchez-responds-to-criticism-of-miss-venezuelas-gown/",
-        "https://www.hola.com/us/celebrities/20261202938646/clara-vegas-goetz-miss-universe-gown-judges-controversy/"
+        "https://www.hollywoodreporter.com/business/digital/twitch-ceo-dan-clancy-out-livestream-platform-1236767561/",
+        "https://www.bloomberg.com/news/articles/2026-12-02/twitch-s-dan-clancy-to-step-down-after-four-years-as-ceo",
+        "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkMvC7FtIfS7-QtqIvvRd9ixQ0S9uyCd4nWpRf2X84bgdQbcCZi_km-oPNssY",
-      "image_credit": "HOLA",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmLU0O0xPc4KbMuH2_zDrY7Snck2Cq1T1P9jFPzo0DsqZamgMitwT386kPHM",
+      "image_credit": "The Hollywood Reporter",
       "news": [
         {
-          "url": "https://www.hola.com/us/celebrities/20261127937716/designer-angel-sanchez-responds-to-criticism-of-miss-venezuelas-gown/",
-          "title": "Designer Ángel Sánchez responds to criticism of Miss Venezuela’s gown and admits he had never worked with that fabric before",
-          "publisher": "HOLA",
+          "url": "https://www.hollywoodreporter.com/business/digital/twitch-ceo-dan-clancy-out-livestream-platform-1236767561/",
+          "title": "Twitch CEO Dan Clancy to Exit Livestream Platform",
+          "publisher": "The Hollywood Reporter",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkMvC7FtIfS7-QtqIvvRd9ixQ0S9uyCd4nWpRf2X84bgdQbcCZi_km-oPNssY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmLU0O0xPc4KbMuH2_zDrY7Snck2Cq1T1P9jFPzo0DsqZamgMitwT386kPHM"
         },
         {
-          "url": "https://www.hola.com/us/celebrities/20261202938646/clara-vegas-goetz-miss-universe-gown-judges-controversy/",
-          "title": "Miss Venezuela, Clara Vegas, fires back at critics of her Miss Universe gown",
-          "publisher": "HOLA",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/twitch-s-dan-clancy-to-step-down-after-four-years-as-ceo",
+          "title": "Twitch’s Dan Clancy to Step Down After Four Years as CEO",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUYUYtj2HCyFyMzcwrTsQX491HCAZZ_UhQsBmb_Iz0O4pfH_IzyKDMDFddVPw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdjZH6gND8McpZNTUfMxEJjef19Udf832btb68Kv1dDxU8EsrEIEt_Xc8zIMM"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048855/twitch-ceo-dan-clancy-stepping-down",
+          "title": "Twitch’s CEO is stepping down",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPtHKFS3Xqe5EDObuI9w1UATr9tjibuXPgMJw8LR4zO1tAOrjicd51bJq4MjE"
+        }
+      ]
+    },
+    {
+      "query": "roman kopylov",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T17:20:00Z",
+      "related_news_urls": [
+        "https://twsn.net/2026/12/02/israel-adesanya-will-knock-out-roman-kopylov"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlvEjghjneBL8Oe98FW3XFvqKhr-wCGLfEoHx9gaFUkqfMXipCZcFFXn9-2wE",
+      "image_credit": "TWSN",
+      "news": [
+        {
+          "url": "https://twsn.net/2026/12/02/israel-adesanya-will-knock-out-roman-kopylov",
+          "title": "Israel Adesanya Will Knock Out Roman Kopylov",
+          "publisher": "TWSN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlvEjghjneBL8Oe98FW3XFvqKhr-wCGLfEoHx9gaFUkqfMXipCZcFFXn9-2wE"
         }
       ]
     },
     {
       "query": "fotmob",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-02T17:20:00Z",
       "related_news_urls": [
-        "https://www.si.com/soccer/real-madrid-injury-blow-treacherous-december-slate",
         "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad",
+        "https://www.si.com/soccer/real-madrid-injury-blow-treacherous-december-slate",
         "https://www.besoccer.com/new/konate-to-miss-real-sociedad-clash-and-remains-a-doubt-for-athletic-trip-1444948"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsyL6HkL9WYOK9EVARyz5hdwYPxgs5sedCCNcoQL4M7pTENFva6ZGLminnTK0",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZK_zJXEjrl0fHXZkuW1B1pGo5011PuXrrUgZ3kYNoz_6JwsUUj8T606aHZ1c",
+      "image_credit": "Managing Madrid",
       "news": [
-        {
-          "url": "https://www.si.com/soccer/real-madrid-injury-blow-treacherous-december-slate",
-          "title": "Real Madrid ‘Rocked’ by Brutal Injury Blow Ahead of Treacherous December Slate",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsyL6HkL9WYOK9EVARyz5hdwYPxgs5sedCCNcoQL4M7pTENFva6ZGLminnTK0"
-        },
         {
           "url": "https://www.managingmadrid.com/latest-news/116148/madrid-daily-konate-ruled-out-as-bellingham-awaits-appeal-before-real-sociedad",
           "title": "Madrid Daily: Konaté ruled out as Bellingham awaits appeal before Real Sociedad",
@@ -95,256 +325,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZK_zJXEjrl0fHXZkuW1B1pGo5011PuXrrUgZ3kYNoz_6JwsUUj8T606aHZ1c"
         },
         {
+          "url": "https://www.si.com/soccer/real-madrid-injury-blow-treacherous-december-slate",
+          "title": "Real Madrid ‘Rocked’ by Brutal Injury Blow Ahead of Treacherous December Slate",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsyL6HkL9WYOK9EVARyz5hdwYPxgs5sedCCNcoQL4M7pTENFva6ZGLminnTK0"
+        },
+        {
           "url": "https://www.besoccer.com/new/konate-to-miss-real-sociedad-clash-and-remains-a-doubt-for-athletic-trip-1444948",
           "title": "Konate to miss Real Sociedad clash and remains a doubt for Athletic trip",
           "publisher": "BeSoccer Livescore",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUa8cT-QQtMyOQ8Q3nIpaJUT82kB7dcvtLOK91CmDQsNkwoEgRFDDD2ks_alg"
-        }
-      ]
-    },
-    {
-      "query": "college football bowl projections list",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T17:10:00Z",
-      "related_news_urls": [
-        "https://www.blackshoediaries.com/penn-state-football/93333/midweek-musings-desired-bowl-destination-bsd-penn-state-nittany-lions-football",
-        "https://www.on3.com/news/before-24-team-playoffs-bury-the-bowls-here-are-the-best-matchups-still-on-the-table/",
-        "https://247sports.com/college/penn-state/article/penn-state-bowl-news-lions-trending-to-debut-appearance-in-southern-locale-293744198/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1AtoX9jR62bmpX9nQZBsrOOtWnORort_0WRW8AxgIUdwzc6v5EseZKHZtSQA",
-      "image_credit": "Black Shoe Diaries",
-      "news": [
-        {
-          "url": "https://www.blackshoediaries.com/penn-state-football/93333/midweek-musings-desired-bowl-destination-bsd-penn-state-nittany-lions-football",
-          "title": "Midweek Musings - Desired Bowl Destination",
-          "publisher": "Black Shoe Diaries",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1AtoX9jR62bmpX9nQZBsrOOtWnORort_0WRW8AxgIUdwzc6v5EseZKHZtSQA"
-        },
-        {
-          "url": "https://www.on3.com/news/before-24-team-playoffs-bury-the-bowls-here-are-the-best-matchups-still-on-the-table/",
-          "title": "Before 24-team playoffs bury the bowls, here are the best matchups still on the table",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQd9KVpyI9gSC5hH3MTjDpMFHNZsn6k7fsptFU4S2xxt9E27CbcvrV4srq5bw"
-        },
-        {
-          "url": "https://247sports.com/college/penn-state/article/penn-state-bowl-news-lions-trending-to-debut-appearance-in-southern-locale-293744198/",
-          "title": "Penn State Bowl News: Lions trending to debut appearance in Southern locale",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFQAnuL7zH57iqNun5NC6I39QP_5M7qdXVUZIonwf2WKSd_uLt_dAKJ_CMm98"
-        }
-      ]
-    },
-    {
-      "query": "iron man game",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T17:10:00Z",
-      "related_news_urls": [
-        "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
-        "https://www.polygon.com/marvel-iron-man-game-ea-motive-first-teaser/",
-        "https://digg.com/gaming/vreqstqd"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNAv0ILBu5X_eaSVof9tZ8KmCLzt1nERoMIgoVdRHbf4rqMiZ2dpjc1nuexAI",
-      "image_credit": "IGN",
-      "news": [
-        {
-          "url": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
-          "title": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNAv0ILBu5X_eaSVof9tZ8KmCLzt1nERoMIgoVdRHbf4rqMiZ2dpjc1nuexAI"
-        },
-        {
-          "url": "https://www.polygon.com/marvel-iron-man-game-ea-motive-first-teaser/",
-          "title": "Marvel’s Iron Man Game Returns to the Spotlight in First Official Teaser",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IPwR8RHbkKUX0RQ5Jp22Jp8fhx5iRaBB6o_BMbRndcW9tuoBW5jJHDleKfk"
-        },
-        {
-          "url": "https://digg.com/gaming/vreqstqd",
-          "title": "Marvel’s Iron Man suits up for PS5, Xbox Series and PC, Gematsu reports",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRK-XesiMpQ0j8lLcFHt-TgZauk831bqbCm1Hs1jqD50jZebxb9kdvSWTY5aeQ"
-        }
-      ]
-    },
-    {
-      "query": "real sociedad vs real madrid",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-02T17:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/madrid-squad-face-real-sociedad-172900073.html",
-        "https://www.si.com/soccer/real-sociedad-vs-real-madrid-predictions-12-2-26",
-        "https://www.fubo.tv/news/soccer/real-sociedad-vs-real-madrid-where-to-watch-stream-info-tv-channel-and-live-updates-december-02-2026/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjaiJ8SPXlzMt7JF0txyqtmiUYlpNQhgV25DpZQ4QOW0y8nMEz5SGnlbCdVwM",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/madrid-squad-face-real-sociedad-172900073.html",
-          "title": "📋 Madrid squad to face Real Sociedad",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjaiJ8SPXlzMt7JF0txyqtmiUYlpNQhgV25DpZQ4QOW0y8nMEz5SGnlbCdVwM"
-        },
-        {
-          "url": "https://www.si.com/soccer/real-sociedad-vs-real-madrid-predictions-12-2-26",
-          "title": "Real Sociedad vs. Real Madrid Predictions: Mourinho Looking for Bounce-Back Win",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtPoGY7HAX23wuzvVhBrfcanzkTcX0MCoVKVKlYx4XvLeJB4Zq85L7id3vR2Y"
-        },
-        {
-          "url": "https://www.fubo.tv/news/soccer/real-sociedad-vs-real-madrid-where-to-watch-stream-info-tv-channel-and-live-updates-december-02-2026/",
-          "title": "Real Sociedad vs Real Madrid - Where to Watch, Stream Info, TV Channel, and Live Updates (December 02, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwSkek-VzPn3YRdJq18NaKqHQcvfuxngCrugBAwQjxSVeu9OA2wSSxo5sm-KU"
-        }
-      ]
-    },
-    {
-      "query": "real sociedad - real madrid",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-02T17:00:00Z",
-      "related_news_urls": [
-        "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
-        "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-presidente-con-el-equipo-en-san-sebastian-02-12-2026",
-        "https://www.si.com/es-us/a-que-hora-es-el-partido-real-sociedad-vs-real-madrid-y-como-verlo-en-tv-y-streaming-online-2-12-2026"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzaudm14ucTIPKBqA6yOTKUpTVlBkP4k8aJIurUU2ViVz6o9PUXm_n5kO67xM",
-      "image_credit": "Diario AS",
-      "news": [
-        {
-          "url": "https://as.com/futbol/primera/real-sociedad-real-madrid-alaves-en-directo-previa-y-ultima-hora-de-laliga-ea-sports-f202612-d/",
-          "title": "Real Sociedad - Real Madrid, en directo: última hora de LaLiga EA Sports",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzaudm14ucTIPKBqA6yOTKUpTVlBkP4k8aJIurUU2ViVz6o9PUXm_n5kO67xM"
-        },
-        {
-          "url": "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/el-presidente-con-el-equipo-en-san-sebastian-02-12-2026",
-          "title": "El presidente, con el equipo en San Sebastián",
-          "publisher": "Real Madrid CF | Web Oficial",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbWUcayJcAacrPcSfZE8LR9VGVTqJMRN-ZcBpEEcGESgaMRDb8fSeZVhpKppY"
-        },
-        {
-          "url": "https://www.si.com/es-us/a-que-hora-es-el-partido-real-sociedad-vs-real-madrid-y-como-verlo-en-tv-y-streaming-online-2-12-2026",
-          "title": "¿A qué hora es el partido Real Sociedad vs Real Madrid y cómo verlo en TV y streaming online?",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlj4GrirsX1HBGmW7Kjwd9WS_oGs7WIfifNkDkXiZCjiStk4u6xKOSsXZm_Po"
-        }
-      ]
-    },
-    {
-      "query": "jackson state vs memphis",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T17:00:00Z",
-      "related_news_urls": [
-        "https://www.foxsports.com/articles/cbk/reid-and-memphis-host-jackson-state",
-        "https://www.cbssports.com/betting/news/memphis-jackson-state-prediction-odds-time-2026-college-basketball-picks-wednesday-december-2/",
-        "https://dailymemphian.com/article/69054/memphis-vs-jackson-state-what-to-know-for-tigers"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs",
-      "image_credit": "FOX Sports",
-      "news": [
-        {
-          "url": "https://www.foxsports.com/articles/cbk/reid-and-memphis-host-jackson-state",
-          "title": "Reid and Memphis host Jackson State",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/memphis-jackson-state-prediction-odds-time-2026-college-basketball-picks-wednesday-december-2/",
-          "title": "Memphis vs. Jackson State prediction, odds, time: 2026 CBB picks for Wednesday, Dec. 2 by proven model",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVsqw6WHBrIoVul82hcYKJ9YW98zJMb6t7bshzuMfvMC8tI70wh_TS9t9-vY0"
-        },
-        {
-          "url": "https://dailymemphian.com/article/69054/memphis-vs-jackson-state-what-to-know-for-tigers",
-          "title": "Memphis vs. Jackson State: What to know for Tigers’ upcoming home game",
-          "publisher": "Daily Memphian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDtxQLyWi5lYZTQlfgbXYMc81-wKDH0NnEhEG5k_9UGjiypikUnIXy4D0K1mM"
-        }
-      ]
-    },
-    {
-      "query": "1. fck vs freiburg",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T17:00:00Z",
-      "related_news_urls": [
-        "https://www.1730live.de/2026/12/02/frankfurt-und-kaiserslautern-im-dfb-pokal/",
-        "https://www.scfreiburg.com/aktuell/nachrichten/profis/news/2026/27/im-liveticker-achtelfinale-auf-dem-betze/",
-        "https://www.badische-zeitung.de/sc-freiburg-unter-flutlicht-auf-dem-betzenberg-absolutes-highlight-spiel"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQppGau_pBjHZxqNmfJyLZdRfx8ay_ccwAwoNXVlEiJDwnJ5WCpHJEQcVZYI1g",
-      "image_credit": "https://www.1730live.de",
-      "news": [
-        {
-          "url": "https://www.1730live.de/2026/12/02/frankfurt-und-kaiserslautern-im-dfb-pokal/",
-          "title": "Frankfurt und Kaiserslautern im DFB-Pokal",
-          "publisher": "https://www.1730live.de",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQppGau_pBjHZxqNmfJyLZdRfx8ay_ccwAwoNXVlEiJDwnJ5WCpHJEQcVZYI1g"
-        },
-        {
-          "url": "https://www.scfreiburg.com/aktuell/nachrichten/profis/news/2026/27/im-liveticker-achtelfinale-auf-dem-betze/",
-          "title": "Im Liveticker: Achtelfinale auf dem Betze",
-          "publisher": "SC Freiburg",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQIVozZXn6rDrBLAvcxRamxPQCuBkXT4jF1UlzM7-VfS8ktchEuv6ibrd7BWM"
-        },
-        {
-          "url": "https://www.badische-zeitung.de/sc-freiburg-unter-flutlicht-auf-dem-betzenberg-absolutes-highlight-spiel",
-          "title": "SC Freiburg unter Flutlicht auf dem Betzenberg: \"Absolutes Highlight-Spiel\"",
-          "publisher": "Badische Zeitung",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScwsvOosz7_fKDbCCGE6EeVMnuxA3QrddDmQBaUDGLAPqwtWXvRhAr2zSy9-I"
-        }
-      ]
-    },
-    {
-      "query": "the body season 2",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T16:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
-        "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
-        "https://www.thetimes.com/us/news-today/article/the-body-petition-netflix-christianity-anti-christian-citizengo-npp00kdsf"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTltEG0sugQwlixVLQo3_5UL7bQ62BsiITUmwDEivTq7h4qheeijUdMtjLKwNM",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
-          "title": "‘The Body’ Renewed For Season 2 At Netflix",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTltEG0sugQwlixVLQo3_5UL7bQ62BsiITUmwDEivTq7h4qheeijUdMtjLKwNM"
-        },
-        {
-          "url": "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
-          "title": "The Body Has Been Renewed for Season 2",
-          "publisher": "Netflix",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXgZXLJy0VUrTzozqMwi07cnklAofUaLyUESLq8o2OxUsyy5gw-YfrzbShTU"
-        },
-        {
-          "url": "https://www.thetimes.com/us/news-today/article/the-body-petition-netflix-christianity-anti-christian-citizengo-npp00kdsf",
-          "title": "Petition to cancel ‘blasphemous’ Netflix show signed by 200,000",
-          "publisher": "The Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSClHvkO5BGlC9Mgq-XFwo9hV9qPO5cBm07ZuLNmzX1bXcJU0qUd0kNjBBwSXE"
         }
       ]
     }
