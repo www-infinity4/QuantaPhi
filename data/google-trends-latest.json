@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T10:35:57.039003Z",
+  "checked_at": "2026-12-02T11:01:53.875564Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "rockstar games gta vi",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T10:40:00Z",
+      "related_news_urls": [
+        "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
+        "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
+        "https://www.cbs8.com/article/life/shopping/gta-6-success-creates-console-shortage-for-san-diego-holiday-shoppers/509-5aeffbc0-9553-4be3-92f8-0396eed84389"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMMasB9RRdBq5OWeGOip27sD6_X7234SZJjNXaBWEPNi5LES0HTpkCIVq-n5M",
+      "image_credit": "The Verge",
+      "news": [
+        {
+          "url": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
+          "title": "GTA VI is so big that I keep discovering new things even after beating it",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMMasB9RRdBq5OWeGOip27sD6_X7234SZJjNXaBWEPNi5LES0HTpkCIVq-n5M"
+        },
+        {
+          "url": "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
+          "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfVBX_4Agtwy-wk55ZTu_sCusnHOViG3UWzPb1GXrHchPQEp8Lj1bCAThz4jI"
+        },
+        {
+          "url": "https://www.cbs8.com/article/life/shopping/gta-6-success-creates-console-shortage-for-san-diego-holiday-shoppers/509-5aeffbc0-9553-4be3-92f8-0396eed84389",
+          "title": "GTA 6's record-breaking success creates console shortage for San Diego holiday shoppers",
+          "publisher": "cbs8.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8UFSf3Oq-TFZa9sKH_Jlc3q-rU0mA-EZEJG521YJrILm2s1XlWngeq1bpe-w"
+        }
+      ]
+    },
+    {
+      "query": "pittsburgh pirates",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T10:40:00Z",
+      "related_news_urls": [
+        "https://www.mlb.com/news/royals-jack-brannigan-trade-with-pirates",
+        "https://triblive.com/sports/pirates-trade-third-baseman-jack-brannigan-to-royals-for-right-handed-reliever-nolan-hoffman/",
+        "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqGhVi9D2MLA0OMbuXS0W862HsZTiqM2h-UEKnlMv48c0u8wVSiICRpNecri4",
+      "image_credit": "MLB.com",
+      "news": [
+        {
+          "url": "https://www.mlb.com/news/royals-jack-brannigan-trade-with-pirates",
+          "title": "Royals add infielder Brannigan in trade with Pirates",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqGhVi9D2MLA0OMbuXS0W862HsZTiqM2h-UEKnlMv48c0u8wVSiICRpNecri4"
+        },
+        {
+          "url": "https://triblive.com/sports/pirates-trade-third-baseman-jack-brannigan-to-royals-for-right-handed-reliever-nolan-hoffman/",
+          "title": "Pirates trade third baseman Jack Brannigan to Royals for right-handed reliever Nolan Hoffman",
+          "publisher": "TribLIVE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWOZmvMHPbpIIYKtJscuLUhb5JlJTgJ1Qj6TNTyEBI5XbBaQdvZ_oB7XNyE38"
+        },
+        {
+          "url": "https://www.royalsreview.com/kansas-city-royals-news/108683/royals-acquire-infielder-jack-brannigan-from-the-pirates",
+          "title": "Royals acquire infielder Jack Brannigan from the Pirates",
+          "publisher": "Royals Review",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDfZRH_e1PXSfyfy479X0gLpbPmobhw7AZVFMaDqJuN_3jMsEsPgJJ4B-7vhQ"
+        }
+      ]
+    },
     {
       "query": "mega millions",
       "approx_searches": "5000+",
@@ -117,8 +187,8 @@
       "published_at": "2026-12-02T09:50:00Z",
       "related_news_urls": [
         "https://theconversation.com/flu-cases-are-rising-sharply-in-the-uk-what-this-means-for-the-winter-ahead-297763",
-        "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england",
-        "https://www.the-independent.com/news/health/uk-flu-2026-symptoms-vaccine-nhs-b3094611.html"
+        "https://www.the-independent.com/news/health/uk-flu-2026-symptoms-vaccine-nhs-b3094611.html",
+        "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE43c1TvVlMrVSPpPxjuNjha0wuMy6spWDZZxnDuNCA5ze0YP0MCiGmFrKW94",
       "image_credit": "The Conversation",
@@ -131,18 +201,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE43c1TvVlMrVSPpPxjuNjha0wuMy6spWDZZxnDuNCA5ze0YP0MCiGmFrKW94"
         },
         {
-          "url": "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england",
-          "title": "Parents urged to vaccinate children for flu as hospital cases surge in England",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnE0uy2gTNDfGTChJUAxbCYAngvZkgvm9CNxDYO9P6wwOwNeKgAin3Bg-RNU4"
-        },
-        {
           "url": "https://www.the-independent.com/news/health/uk-flu-2026-symptoms-vaccine-nhs-b3094611.html",
           "title": "The flu symptoms to watch out for as cases spike across the UK",
           "publisher": "The Independent",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_mmP8Mm8f3YeZ2KH1nsb42T5Kxg_BZiXHEeFTMZ2hgVzxNq_j_o_n5EhQe04"
+        },
+        {
+          "url": "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england",
+          "title": "Parents urged to vaccinate children for flu as hospital cases surge in England",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnE0uy2gTNDfGTChJUAxbCYAngvZkgvm9CNxDYO9P6wwOwNeKgAin3Bg-RNU4"
         }
       ]
     },
@@ -153,7 +223,7 @@
       "related_news_urls": [
         "https://www.yahoo.com/entertainment/movies/articles/ana-armas-nsfw-erotic-thriller-051459088.html",
         "https://www.giantfreakinrobot.com/ent/keanu-reeves-knock-knock-eli-roth.html",
-        "https://peradaban.id/en/knock-knock-free-tubi-streaming"
+        "https://www.limapagi.id/en/knock-knock-free-tubi-streaming"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSEvOw8t3nU6-ymc_eH7oSYyD2s5-5kRzLlAw8y1nhYhndOS-Ih155Rp17xjY",
       "image_credit": "Yahoo",
@@ -173,9 +243,9 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaju7qeQ4Bt2zf4PMv8xBHKKONuEb782CJSPEek2xSb6ow1mMA-NQqw3lU5VE"
         },
         {
-          "url": "https://peradaban.id/en/knock-knock-free-tubi-streaming",
+          "url": "https://www.limapagi.id/en/knock-knock-free-tubi-streaming",
           "title": "Knock Knock Begins Free Streaming on Tubi in December 2026",
-          "publisher": "Peradaban.id",
+          "publisher": "Limapagi",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwpZVBkEV_4QB-kW-08EH89X2rbUzH9Pj8idCUm9NAELRoyuOtCeKX4WpK2VI"
         }
@@ -183,7 +253,7 @@
     },
     {
       "query": "gas prices",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-02T09:30:00Z",
       "related_news_urls": [
         "https://www.reuters.com/legal/litigation/california-sues-berkshires-pilot-unit-allegedly-manipulating-gas-prices-2026-12-01/",
@@ -213,41 +283,6 @@
           "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQShEhBDdeQ9t0ozDCAYQAEItvxALCKt15I7p8tWE3GTOcwYr7rD4AzmDtPyHg"
-        }
-      ]
-    },
-    {
-      "query": "tiger",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T09:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/golf/story/_/id/50654462/tiger-woods-good-side-recovery-ready-return",
-        "https://www.pgatour.com/article/news/expert-picks/2026/12/01/hero-world-challenge-expert-fantasy-advice-tips-picks-prop-bets-lineups-albany-gc",
-        "https://www.bbc.com/sport/golf/articles/ckz74nwdwjx9o"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVkaoaBBoMKiRXh0nbXT4by-QchUs8t7TOmGuqjaWwsPoKWCwnXTmG4F7xdjg",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/golf/story/_/id/50654462/tiger-woods-good-side-recovery-ready-return",
-          "title": "Tiger Woods on 'good side' of recovery, ready for Hero World Challenge",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVkaoaBBoMKiRXh0nbXT4by-QchUs8t7TOmGuqjaWwsPoKWCwnXTmG4F7xdjg"
-        },
-        {
-          "url": "https://www.pgatour.com/article/news/expert-picks/2026/12/01/hero-world-challenge-expert-fantasy-advice-tips-picks-prop-bets-lineups-albany-gc",
-          "title": "Expert Picks: Which bets jump out to experts at Hero World Challenge?",
-          "publisher": "PGA Tour",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUuid8Sf-miyM_R5r6qANxJtRb_LTSWTZiP3zwR0aDZNBSGiKl8kbv-EE3dZM"
-        },
-        {
-          "url": "https://www.bbc.com/sport/golf/articles/ckz74nwdwjx9o",
-          "title": "Tiger Woods comeback: Golfer says he is on 'the good side' as return nears",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgHDKD63YVRhlwTe737zlsPMY658TiKksYVPSvIm6c1VlpMlwIWXMdQy0aXsE"
         }
       ]
     },
@@ -287,72 +322,37 @@
       ]
     },
     {
-      "query": "covid symptoms",
-      "approx_searches": "100+",
+      "query": "石油",
+      "approx_searches": "1000+",
       "published_at": "2026-12-02T09:20:00Z",
       "related_news_urls": [
-        "https://www.hrreporter.com/chrr-plus/employment-law/just-the-sniffles-court-rules-covid-symptoms-were-disability/395236",
-        "https://timesofindia.indiatimes.com/world/rest-of-world/a-canadian-cashier-lost-her-job-in-2020-after-a-doctor-told-her-to-isolate-for-10-days-she-later-won-c40000-in-compensation-and-a-british-columbia-judge-has-now-rejected-her-former-employers-challenge/articleshow/136333554.cms",
-        "https://hrlawcanada.com/2026/11/vancouver-island-farm-market-loses-bid-to-overturn-covid-19-disability-ruling/"
+        "https://cn.nytimes.com/obits/20261202/warren-buffett-dead/",
+        "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/simp",
+        "https://news.ifeng.com/c/8yWPbIVoR7h"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFpLMu1GDtljHlHnvr3Sp5VI4DYN07LzOpHQHwKEuuLSvJeYjZ3ZIR5vKI2Es",
-      "image_credit": "Canadian HR Reporter",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0wjkezY-5sx0zqjV5fbVLQIXvqTg5gBpGg6Gfmgo9VRNKFqOl_HuNVtF43j8",
+      "image_credit": "纽约时报中文网",
       "news": [
         {
-          "url": "https://www.hrreporter.com/chrr-plus/employment-law/just-the-sniffles-court-rules-covid-symptoms-were-disability/395236",
-          "title": "'Just the sniffles'? Court rules COVID symptoms were disability",
-          "publisher": "Canadian HR Reporter",
+          "url": "https://cn.nytimes.com/obits/20261202/warren-buffett-dead/",
+          "title": "“股神”巴菲特逝世，享年96岁",
+          "publisher": "纽约时报中文网",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFpLMu1GDtljHlHnvr3Sp5VI4DYN07LzOpHQHwKEuuLSvJeYjZ3ZIR5vKI2Es"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0wjkezY-5sx0zqjV5fbVLQIXvqTg5gBpGg6Gfmgo9VRNKFqOl_HuNVtF43j8"
         },
         {
-          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/a-canadian-cashier-lost-her-job-in-2020-after-a-doctor-told-her-to-isolate-for-10-days-she-later-won-c40000-in-compensation-and-a-british-columbia-judge-has-now-rejected-her-former-employers-challenge/articleshow/136333554.cms",
-          "title": "A Canadian cashier lost her job in 2020 after a doctor told her to isolate for 10 days; she later won C$4",
-          "publisher": "The Times of India",
+          "url": "https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/simp",
+          "title": "股神巴菲特逝世：“世界上最伟大的投资者”承诺捐出自己的财富",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIJjBBnT8F6ei_AuVNRD3ZvUC4FrWzpDgErAaLh444e2WGZ8AvBW9i86fMmM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNpNVJ-1dHlofa5M9P6WoInVqiyrazhLhB9II6lXxNBxTx-M0I11aDyc9fnLo"
         },
         {
-          "url": "https://hrlawcanada.com/2026/11/vancouver-island-farm-market-loses-bid-to-overturn-covid-19-disability-ruling/",
-          "title": "Vancouver Island farm market loses bid to overturn COVID-19 disability ruling",
-          "publisher": "HR Law Canada",
+          "url": "https://news.ifeng.com/c/8yWPbIVoR7h",
+          "title": "股神巴菲特去世，首位拍下与其共进午餐机会的华人段永平回应",
+          "publisher": "凤凰网",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSg8u58AEt9NcAFCDRj-F0tkQAutejGt8vGvNNVM9cF2P-X6WSCAgjcB08jiE"
-        }
-      ]
-    },
-    {
-      "query": "mirror",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T09:10:00Z",
-      "related_news_urls": [
-        "https://www.artbasel.com/stories/art-basel-2026-essential-guide-information-miami-beach",
-        "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/",
-        "https://www.miamiherald.com/entertainment/visual-arts/article318320561.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6H3lJF3Cdk3ZLUGwWDZ3mkI2yBZcM4Ff2O8VxwAkYcWAQtY5RSrpDEHZ4MKI",
-      "image_credit": "Art Basel",
-      "news": [
-        {
-          "url": "https://www.artbasel.com/stories/art-basel-2026-essential-guide-information-miami-beach",
-          "title": "Your essential guide to Art Basel Miami Beach 2026",
-          "publisher": "Art Basel",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6H3lJF3Cdk3ZLUGwWDZ3mkI2yBZcM4Ff2O8VxwAkYcWAQtY5RSrpDEHZ4MKI"
-        },
-        {
-          "url": "https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/",
-          "title": "7,000 flickering mirrors set a giant disco ball in motion on miami beach",
-          "publisher": "Designboom",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_5FodDyFvKD4i2Vt2YxJn8wEnqsAFPw6XRA7nyE_RfvHCOTdLczaK3HhoFpo"
-        },
-        {
-          "url": "https://www.miamiherald.com/entertainment/visual-arts/article318320561.html",
-          "title": "A 27-foot disco ball lights up the beach for Miami Art Week",
-          "publisher": "Miami Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtLoNxJckbU9f-qC5IrtsQeI8I98qD-5EvZv4z2e4bIH7EOk0I7RX2PMwCdZQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN5W-xPgKi1_jxc6jyj2mw1uPyhC-12h1jjQYBVuvUiKuzj05rVNr7NmJFjC0"
         }
       ]
     }
