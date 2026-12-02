@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T11:34:50.003603Z",
+  "checked_at": "2026-12-02T12:02:05.139857Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "dallas weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T11:40:00Z",
+      "related_news_urls": [
+        "https://www.fox4news.com/news/dallas-snow-winter-weather-outlook-2026-2027",
+        "https://www.mysanantonio.com/news/weather/article/farmers-almanac-2026-texas-snow-22509946.php",
+        "https://www.kxan.com/weather/freeze-predictions-2026-27/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgEnqjT77G6qio5YC2IIHBP27hTMgvbOHJHpaNITQzL1yWEIqrKmd0rd4QZXw",
+      "image_credit": "FOX 4 News Dallas-Fort Worth",
+      "news": [
+        {
+          "url": "https://www.fox4news.com/news/dallas-snow-winter-weather-outlook-2026-2027",
+          "title": "Dallas Winter Weather Outlook 2026-2027: Will it snow in North Texas?",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgEnqjT77G6qio5YC2IIHBP27hTMgvbOHJHpaNITQzL1yWEIqrKmd0rd4QZXw"
+        },
+        {
+          "url": "https://www.mysanantonio.com/news/weather/article/farmers-almanac-2026-texas-snow-22509946.php",
+          "title": "Here are your odds of seeing a White Christmas in Texas",
+          "publisher": "MySA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmlvAhza72CYapg5rvU5QM72zfSJ9kSAv6aZBA1fxsl8s1KuZ_un-KqGr2sBU"
+        },
+        {
+          "url": "https://www.kxan.com/weather/freeze-predictions-2026-27/",
+          "title": "How many freezes will Austin get this winter? Here’s what the First Warning Weather team predicts",
+          "publisher": "KXAN Austin",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl5Do3bVF-Z55DIeA-nqFmjALLUnKaepraRcXdVDKIEJSvOtIAWvDo6llkwq8"
+        }
+      ]
+    },
+    {
+      "query": "nfl football player haloti ngata",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T11:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/haloti-ngata-passing-followed-medical-emergency-at-his-utah-home",
+        "https://www.nytimes.com/athletic/7826556/2026/12/01/haloti-ngata-dies-ravens/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3KSzS1UX53Ez7eLxaA09s2etkvB1wDxx4uamzWdJ9C4kdghvBVbm5fAlTZco",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50656993/ngata-suffered-medical-emergency-home-prior-death",
+          "title": "Ngata suffered medical emergency at home before his death",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3KSzS1UX53Ez7eLxaA09s2etkvB1wDxx4uamzWdJ9C4kdghvBVbm5fAlTZco"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/haloti-ngata-passing-followed-medical-emergency-at-his-utah-home",
+          "title": "Haloti Ngata passing followed medical emergency at his Utah home",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQCzRNhVreiz7ouZtTKE0pcRqPvDHoub2k9edYZYi-RdD5ulMr-WSQ7pXYNwI"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7826556/2026/12/01/haloti-ngata-dies-ravens/",
+          "title": "Haloti Ngata, former Ravens star defensive tackle, dies at 42 - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKzOOjW22yrgx52q985mR6xxc-qiycJ2gLUwSWkpq95k2FgB-gjFlAzU90bOY"
+        }
+      ]
+    },
     {
       "query": "iran news",
       "approx_searches": "500+",
@@ -113,7 +183,7 @@
     },
     {
       "query": "brittany mahomes",
-      "approx_searches": "1000+",
+      "approx_searches": "200+",
       "published_at": "2026-12-02T11:10:00Z",
       "related_news_urls": [
         "https://people.com/patrick-brittany-mahomes-celebrate-son-bronze-4th-birthday-with-football-themed-party-12288524",
@@ -182,13 +252,48 @@
       ]
     },
     {
+      "query": "new york red bulls",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T11:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/rising-teenage-red-bull-stars-133717770.html",
+        "https://www.frontrowsoccer.com/2026/12/01/he-had-a-hall-of-a-season-but-red-bulls-star-teen-striker-is-far-from-satisfied/",
+        "https://www.backheeled.com/julian-hall-transfer-europe-usmnt-red-bull-new-york-scouting-report/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMf3DC5LAeqMfTtATFF0j7toqOx92PWV_Z9l4ldrW-9RaPsxWR4kLWB1275T4",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/rising-teenage-red-bull-stars-133717770.html",
+          "title": "Rising teenage Red Bull stars gaining international interest after breakout showings",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMf3DC5LAeqMfTtATFF0j7toqOx92PWV_Z9l4ldrW-9RaPsxWR4kLWB1275T4"
+        },
+        {
+          "url": "https://www.frontrowsoccer.com/2026/12/01/he-had-a-hall-of-a-season-but-red-bulls-star-teen-striker-is-far-from-satisfied/",
+          "title": "HE HAD A HALL OF A SEASON: But Red Bulls’ star teen striker is far from satisfied",
+          "publisher": "Front Row Soccer",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiMSgFSXlXWxwCa6jZ8SbSLwTY3hzv6stX77oXK-lCarWOo6w2uSkaT6CGNvk"
+        },
+        {
+          "url": "https://www.backheeled.com/julian-hall-transfer-europe-usmnt-red-bull-new-york-scouting-report/",
+          "title": "Julian Hall can score goals. Can he make it at a top European club?",
+          "publisher": "Backheeled",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQu4YX581kM6jFAEBBbnbkQ779dehJKXDXo7eIo0Z6LBaoIu_HOu5KM5S-f0U"
+        }
+      ]
+    },
+    {
       "query": "detroit tigers",
       "approx_searches": "100+",
       "published_at": "2026-12-02T11:10:00Z",
       "related_news_urls": [
         "https://www.mlb.com/news/kevin-gausman-tigers-deal",
         "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/01/reliever-brenan-hanifee-designated-for-assignment-by-the-tigers/93033822007/",
-        "https://www.nytimes.com/athletic/7829556/2026/12/02/lockout-tigers-primer-activity/"
+        "https://www.freep.com/story/sports/mlb/tigers/2026/12/01/detroit-tigers-kevin-gausman-mlb-lockout/93032979007/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6HXqtlgj4CUqDi2PA2DUGjTerJSF7ULiemszrFMV0i56bwL9pRwX8qU2XP6s",
       "image_credit": "MLB.com",
@@ -208,39 +313,32 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdOXDdwXwYnInM5EdMQqGNT2K20-AfZyUmv6tV2N-Yp1sjh1loEbsEF_UvfQs"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7829556/2026/12/02/lockout-tigers-primer-activity/",
-          "title": "Tigers lockout primer: Did pre-lockout moves actually raise Detroit’s ceiling?",
-          "publisher": "The New York Times",
+          "url": "https://www.freep.com/story/sports/mlb/tigers/2026/12/01/detroit-tigers-kevin-gausman-mlb-lockout/93032979007/",
+          "title": "Why Kevin Gausman signed with Detroit Tigers before 2026 MLB lockout",
+          "publisher": "Detroit Free Press",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3djyJEGx0vjR2Zz6M4lrmyZcfuUCVIwC6cdpTyIcLsF7Gk9fWUT4aeKG8lYI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp93YX7KSe404dGuyZoAQmAfUZT-ztlgB2OsQQDUnNs7taPHp0D0MXEV_vj1Q"
         }
       ]
     },
     {
       "query": "barnegat police",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T11:00:00Z",
       "related_news_urls": [
         "https://6abc.com/post/officer-shot-killed-barnegat-township-ocean-county-suspect-custody-police/20109809/",
-        "https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/",
-        "https://abc7ny.com/post/officer-injured-cruiser-crashes-during-barnegat-shooting-investigation/20109726/"
+        "https://abc7ny.com/post/officer-injured-cruiser-crashes-during-barnegat-shooting-investigation/20109726/",
+        "https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDVtBp-QQH8wJW366N-Aaf9Dr6Qk5UbiabNcWSGtxkTWwAvthLb_7tMHGmFXQ",
       "image_credit": "6abc Philadelphia",
       "news": [
         {
           "url": "https://6abc.com/post/officer-shot-killed-barnegat-township-ocean-county-suspect-custody-police/20109809/",
-          "title": "Suspect in custody after officer shot and killed, multiple other people injured in Barnegat Township, Ocean County: Sources",
+          "title": "Suspect in custody after police officer shot and killed, multiple other people injured in Barnegat Township, Ocean County: Sources",
           "publisher": "6abc Philadelphia",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDVtBp-QQH8wJW366N-Aaf9Dr6Qk5UbiabNcWSGtxkTWwAvthLb_7tMHGmFXQ"
-        },
-        {
-          "url": "https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/",
-          "title": "Officer shot in Barnegat, New Jersey; suspect in custody, police sources say",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUyy3uXGzITq1H9CE4JpN2kgzKA0YWlEyKr39VQT1swaWFxe0dXJzTg41HHHY"
         },
         {
           "url": "https://abc7ny.com/post/officer-injured-cruiser-crashes-during-barnegat-shooting-investigation/20109726/",
@@ -248,111 +346,13 @@
           "publisher": "ABC7 New York",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC4odmSBt3uERPcMheRV0-x7_QIbkV0Z3m_RgngZWvXSFeOLudZlJGWVvjgVM"
-        }
-      ]
-    },
-    {
-      "query": "sydney sweeney",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T11:00:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/sydney-sweeney-stuns-red-lace-bridal-veil-sultry-holiday-lingerie-shoot",
-        "https://www.usatoday.com/story/entertainment/style/2026/11/27/sydney-sweeney-new-lingerie-corpse-bride/92984871007/",
-        "https://www.instyle.com/sydney-sweeney-red-lace-cutout-lingerie-syrn-veil-gothic-makeup-12284645"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzhg_sMmhCyvQ5YaqSduZg5TdfHWkhIBfnUrQja3Claa-guM2hkrmR279VrE0",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/sydney-sweeney-stuns-red-lace-bridal-veil-sultry-holiday-lingerie-shoot",
-          "title": "Sydney Sweeney stuns in red lace and bridal veil for sultry holiday lingerie shoot",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzhg_sMmhCyvQ5YaqSduZg5TdfHWkhIBfnUrQja3Claa-guM2hkrmR279VrE0"
         },
         {
-          "url": "https://www.usatoday.com/story/entertainment/style/2026/11/27/sydney-sweeney-new-lingerie-corpse-bride/92984871007/",
-          "title": "Sydney Sweeney gives 'Corpse Bride' in new lingerie ad",
-          "publisher": "USA Today",
+          "url": "https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/",
+          "title": "Officer shot in Barnegat, New Jersey; suspect in custody, police sources say",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpSxRaNaDa5m9QiLTo-5mJ1fKQ8N2Riz6uv3BZPc80S7NYN5w6APkV1CyRB_0"
-        },
-        {
-          "url": "https://www.instyle.com/sydney-sweeney-red-lace-cutout-lingerie-syrn-veil-gothic-makeup-12284645",
-          "title": "Sydney Sweeney Pairs Red-Hot Cutout Lingerie With Icy Gothic Makeup and Bridal Veil",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg5s5SA_a5xAGeqWZrN53I0gFn01Da4hchpPkCx0J0ZYQLzCvQHGLvCoCqsDY"
-        }
-      ]
-    },
-    {
-      "query": "israel news",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T11:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-        "https://www.bloomberg.com/news/articles/2026-12-02/who-will-be-israel-s-next-prime-minister-eisenkot-netanyahu-and-what-s-next",
-        "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwAoiUmZgiQYlZ9PIve5KSwy0wYDQVPMe3fyN310huBkI0Ed-vEGEP00gB5w",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
-          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGwAoiUmZgiQYlZ9PIve5KSwy0wYDQVPMe3fyN310huBkI0Ed-vEGEP00gB5w"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/who-will-be-israel-s-next-prime-minister-eisenkot-netanyahu-and-what-s-next",
-          "title": "Who Will Be Israel’s Next Prime Minister? Eisenkot, Netanyahu and What’s Next",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw4_TKui8zZEzyTCKnpA3GMPdusZxZuYScXzG0dUPTxMvbK17_MSH_s3qc094"
-        },
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
-          "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGAgcr3vXzQ3smzyb6kDkzV9fxzosyB1tsqBqguIshqUBtKw5lOKnmsT0YbMs"
-        }
-      ]
-    },
-    {
-      "query": "rockstar games gta vi",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T10:40:00Z",
-      "related_news_urls": [
-        "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
-        "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
-        "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMMasB9RRdBq5OWeGOip27sD6_X7234SZJjNXaBWEPNi5LES0HTpkCIVq-n5M",
-      "image_credit": "The Verge",
-      "news": [
-        {
-          "url": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
-          "title": "GTA VI is so big that I keep discovering new things even after beating it",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMMasB9RRdBq5OWeGOip27sD6_X7234SZJjNXaBWEPNi5LES0HTpkCIVq-n5M"
-        },
-        {
-          "url": "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
-          "title": "GTA VI's $3.79 billion debut signals a stunning shift in America's entertainment industry",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfVBX_4Agtwy-wk55ZTu_sCusnHOViG3UWzPb1GXrHchPQEp8Lj1bCAThz4jI"
-        },
-        {
-          "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
-          "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
-          "publisher": "GamesIndustry.biz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp_BAPuFFnBjpHyUeeGlk0RwqLlhxkoLU5Gavc7wAwDbSGYukIRVtK6-DHksU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUyy3uXGzITq1H9CE4JpN2kgzKA0YWlEyKr39VQT1swaWFxe0dXJzTg41HHHY"
         }
       ]
     }
