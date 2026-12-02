@@ -3,17 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T16:01:47.942479Z",
+  "checked_at": "2026-12-02T16:37:27.556019Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "leverkusen vs rb leipzig",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T16:10:00Z",
+      "related_news_urls": [
+        "https://www.diefalsche9.de/kleinste-gaestekulisse-in-leverkusen-seit-knapp-zwei-jahren/",
+        "https://www.heute.at/s/live-ab-18-uhr-pokal-kracher-fuer-oefb-stars-120290778",
+        "https://sport.sky.de/fussball/artikel/castello-lukeba-vor-comeback-bei-rb-leipzig-blaswich-bei-bayer-im-tor/13619056/34836"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJ08zi4yja0-3pd2-yU5KVHpC-E4PWxWP5Gw8K4Z5RI9QEpvmuxxDqz7QRlnM",
+      "image_credit": "Die falsche 9",
+      "news": [
+        {
+          "url": "https://www.diefalsche9.de/kleinste-gaestekulisse-in-leverkusen-seit-knapp-zwei-jahren/",
+          "title": "Kleinste Gästekulisse in Leverkusen seit knapp zwei Jahren",
+          "publisher": "Die falsche 9",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJ08zi4yja0-3pd2-yU5KVHpC-E4PWxWP5Gw8K4Z5RI9QEpvmuxxDqz7QRlnM"
+        },
+        {
+          "url": "https://www.heute.at/s/live-ab-18-uhr-pokal-kracher-fuer-oefb-stars-120290778",
+          "title": "\"Heute\"-Ticker – Live ab 18 Uhr: Pokal-Kracher für ÖFB-Stars",
+          "publisher": "Heute",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJso6bkYLsi5Wg-eRDFz5-WSyssCke9BkpuidrmKiSpNHW9lamRQKfAkSu0PY"
+        },
+        {
+          "url": "https://sport.sky.de/fussball/artikel/castello-lukeba-vor-comeback-bei-rb-leipzig-blaswich-bei-bayer-im-tor/13619056/34836",
+          "title": "Castello Lukeba vor Comeback bei RB Leipzig - Blaswich bei Bayer im Tor",
+          "publisher": "Sky.de",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL2JdTRrpR12XXdbCXyYwAEDopW1ErSKFq4qyhMoYlKkJQ_ubKtNFUSjogdDw"
+        }
+      ]
+    },
+    {
+      "query": "take-two gta 6 github dmca",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T16:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
+        "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
+        "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
+          "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWKDpAOmYVQRrVpiBWexmOQjT1TDkzhQ6jB8mP1IbfwOXg89p_HSA5z_S9r6M"
+        },
+        {
+          "url": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update",
+          "title": "Unofficial 'GTA 6' PC port makes rapid progress",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFj4Cf1RKDcwTHEBzJJARyVJyJ77G0wHM2pNDlsJx3-t7ikaoQcNiDQ1KypOE"
+        },
+        {
+          "url": "https://www.ign.com/articles/gta-6-pc-port-purge-intensifies-as-take-two-forces-7900-github-repositories-offline",
+          "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdGowqLbTSzh2-nEq_pRPKszx3PEMWmx6Orja0fNzMiwd7I4hTcKgV2P9QLx8"
+        }
+      ]
+    },
+    {
+      "query": "senate democrats",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-02T15:50:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters",
+        "https://thehill.com/homenews/senate/6253643-fetterman-van-hollen-schumer-leadership-race-results-senate-democrats/",
+        "https://www.cnn.com/2026/12/02/politics/democrats-midterms-chuck-schumer"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx4ui7J0mKPT-rP-H8q9P7whSO0v3Fu72Qky5ahtd3DUAprAYdfp_6DKINs3E",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/chuck-schumer-democrats-young-voters",
+          "title": "Young people furious after Democrats pick Schumer as majority leader: ‘A vote for the status quo’",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx4ui7J0mKPT-rP-H8q9P7whSO0v3Fu72Qky5ahtd3DUAprAYdfp_6DKINs3E"
+        },
+        {
+          "url": "https://thehill.com/homenews/senate/6253643-fetterman-van-hollen-schumer-leadership-race-results-senate-democrats/",
+          "title": "Fetterman: Van Hollen ‘got his rear end shoved up sideways’",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9k0VhN0PHnracD_FLFk-VKliDtiuvi2SwHvWQPLYrxoAzne0XPaWy6U7o-4g"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/02/politics/democrats-midterms-chuck-schumer",
+          "title": "Washington hasn’t gotten the message from voters’ pleas for change",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEsleTKk0FyOllCcAp0Wnzi3XGqsJiBPnj5WomblnnIGEn3H1ZPs8eD0XktDg"
+        }
+      ]
+    },
+    {
+      "query": "fujifilm x t6 camera",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T15:40:00Z",
+      "related_news_urls": [
+        "https://www.businesswire.com/news/home/20261202048246/en/Where-Tradition-Moves-Forward-Fujifilm-Introduces-FUJIFILM-X-T6-Mirrorless-Digital-Camera",
+        "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+        "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0sZctT7d6I4qWKor8sO_meecSOOO5fD0wuWVpvgFUI80nMO8bAy5LVjjfw4A",
+      "image_credit": "Business Wire",
+      "news": [
+        {
+          "url": "https://www.businesswire.com/news/home/20261202048246/en/Where-Tradition-Moves-Forward-Fujifilm-Introduces-FUJIFILM-X-T6-Mirrorless-Digital-Camera",
+          "title": "Where Tradition Moves Forward: Fujifilm Introduces FUJIFILM X-T6 Mirrorless Digital Camera",
+          "publisher": "Business Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0sZctT7d6I4qWKor8sO_meecSOOO5fD0wuWVpvgFUI80nMO8bAy5LVjjfw4A"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
+          "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmFlMVctZltjOXYeHq55TANaicRYHLW6sCylwFEhOpOMnlPg6yh-qeK0QDc4k"
+        },
+        {
+          "url": "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/",
+          "title": "Fujifilm X-T6 Review: Autofocus, Fujifilm’s Final Hurdle, Has Been Cleared",
+          "publisher": "PetaPixel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa7F_-7KaoVP7nzVJQIpZsK12JQ77SS-4Xclfn9eDqpZiYnJRRdtR1i4Ou3Cs"
+        }
+      ]
+    },
+    {
+      "query": "foo fighters tour 2027",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T15:40:00Z",
+      "related_news_urls": [
+        "https://consequence.net/2026/12/foo-fighters-2027-north-american-take-cover-tour-dates/",
+        "https://onmilwaukee.com/articles/foo-fighters-milwaukee-2027-tour-tease",
+        "https://www.wtae.com/article/foo-fighters-tour-pittsburgh-pnc-park/74588433"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNo1Vi1kx1cG9BaY3Tv0nqz1Hi0tj1f576hJ5YZ5NjawLiV5eiOW5Vv70b8wU",
+      "image_credit": "Consequence of Sound",
+      "news": [
+        {
+          "url": "https://consequence.net/2026/12/foo-fighters-2027-north-american-take-cover-tour-dates/",
+          "title": "Foo Fighters Announce 2027 North American \"Take Cover\" Tour",
+          "publisher": "Consequence of Sound",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNo1Vi1kx1cG9BaY3Tv0nqz1Hi0tj1f576hJ5YZ5NjawLiV5eiOW5Vv70b8wU"
+        },
+        {
+          "url": "https://onmilwaukee.com/articles/foo-fighters-milwaukee-2027-tour-tease",
+          "title": "Foo Fighters are teasing a 2027 Milwaukee concert with a Giving Tuesday donation",
+          "publisher": "OnMilwaukee",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmNOVv4e-hOB8m6mQ4g8N9zAc2rHJHE2MrURRxV2d1HAXtI5YQa9u7Hh9EQOE"
+        },
+        {
+          "url": "https://www.wtae.com/article/foo-fighters-tour-pittsburgh-pnc-park/74588433",
+          "title": "Foo Fighters tour is coming to Pittsburgh's PNC Park",
+          "publisher": "WTAE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_472haxWYdmd3_5__6VRPXW7jYe6gulofnn9FN48_7fhBDRxxeiz6EEyFiS8"
+        }
+      ]
+    },
+    {
       "query": "hollywood reporter taylor swift",
-      "approx_searches": "2000+",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T15:40:00Z",
       "related_news_urls": [
         "https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/",
-        "https://www.yahoo.com/entertainment/music/concerts/articles/taylor-swift-fans-react-potential-185331261.html",
-        "https://www.usatoday.com/story/entertainment/music/2026/12/02/taylor-swift-tour-hollywood-reporter-wedding-photos/93048484007/"
+        "https://people.com/taylor-swift-speaks-out-about-her-wedding-to-travis-kelce-for-the-first-time-12294340",
+        "https://www.rollingstone.com/music/music-news/taylor-swift-on-ai-wedding-dress-criticism-1235667933/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBQsZPvKdJE5JGLzMODvcCP8Se0ZK3DLh44CDkvrrYdVmmmiIemay5pi9oboo",
       "image_credit": "The Hollywood Reporter",
@@ -26,129 +201,59 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBQsZPvKdJE5JGLzMODvcCP8Se0ZK3DLh44CDkvrrYdVmmmiIemay5pi9oboo"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/taylor-swift-fans-react-potential-185331261.html",
-          "title": "Taylor Swift Fans React to Potential 2028 Tour With Dramatic Declarations: ‘I’ll Sell My House’",
-          "publisher": "Yahoo",
+          "url": "https://people.com/taylor-swift-speaks-out-about-her-wedding-to-travis-kelce-for-the-first-time-12294340",
+          "title": "Taylor Swift Speaks Out About Her Wedding to Travis Kelce for the First Time, Slams ‘Weird’ AI Photos",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPTaWiNSxtJfUBP2lubSiGsGYEEA6WqGlWAgBf2feQjqMWJ20m2S5uqsFPJnE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-9rw0JK6A8Q1B86DvHrLVvnsqf_doVIp19pYb533jg1GSYXAgBwKMPDk7pdQ"
         },
         {
-          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/02/taylor-swift-tour-hollywood-reporter-wedding-photos/93048484007/",
-          "title": "Taylor Swift opens up about wedding photos, next tour and film plans",
-          "publisher": "USA Today",
+          "url": "https://www.rollingstone.com/music/music-news/taylor-swift-on-ai-wedding-dress-criticism-1235667933/",
+          "title": "Taylor Swift on Playing ‘Whack-a-Mole’ Against AI: ‘We Need Guardrails and Gatekeeping’",
+          "publisher": "Rolling Stone",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ6qvCmmpVBqWOQPS8P5hLrU7A6ZjZXK4NecGKx6adpJs6NFAoveUatMvJXvA"
-        }
-      ]
-    },
-    {
-      "query": "foo fighters tour 2027",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T15:40:00Z",
-      "related_news_urls": [
-        "https://onmilwaukee.com/articles/foo-fighters-milwaukee-2027-tour-tease",
-        "https://pitchfork.com/story/foo-fighters-plot-2027-tour/",
-        "https://www.jsonline.com/story/entertainment/music/2026/12/02/foo-fighters-coming-to-american-family-field-in-milwaukee/93047671007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmNOVv4e-hOB8m6mQ4g8N9zAc2rHJHE2MrURRxV2d1HAXtI5YQa9u7Hh9EQOE",
-      "image_credit": "OnMilwaukee",
-      "news": [
-        {
-          "url": "https://onmilwaukee.com/articles/foo-fighters-milwaukee-2027-tour-tease",
-          "title": "Foo Fighters are teasing a 2027 Milwaukee concert with a Giving Tuesday donation",
-          "publisher": "OnMilwaukee",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmNOVv4e-hOB8m6mQ4g8N9zAc2rHJHE2MrURRxV2d1HAXtI5YQa9u7Hh9EQOE"
-        },
-        {
-          "url": "https://pitchfork.com/story/foo-fighters-plot-2027-tour/",
-          "title": "Foo Fighters Plot 2027 Tour",
-          "publisher": "Pitchfork",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaU4LFRPjyDQL2MxzNVTNRcbXSXFkfopxawH4-5929intqMQSaYiI9PQLtxRk"
-        },
-        {
-          "url": "https://www.jsonline.com/story/entertainment/music/2026/12/02/foo-fighters-coming-to-american-family-field-in-milwaukee/93047671007/",
-          "title": "Foo Fighters coming to American Family Field in Milwaukee",
-          "publisher": "Milwaukee Journal Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyIIVLPdO1-sKdIw_5nojY8YOsqps6gtLC10pIpYIRb2UdAdroQHPKP0PL_No"
-        }
-      ]
-    },
-    {
-      "query": "jatori williams",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T15:30:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/auburn/article/jatori-williams-flips-to-florida-state-from-auburn-tigers-football-recruiting-293764658/",
-        "https://www.tomahawknation.com/florida-state-football/142065/fsu-seminoles-blue-chip-offensive-lineman-jatori-williams-from-auburn",
-        "https://www.al.com/auburnfootball/2026/12/top-100-in-state-offensive-lineman-flips-from-auburn-on-national-signing-day.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0snCq3Voy4BgTdvNTreNCT3SHbP20o5gQNU13Qtf6hncIUx77vcI749tLftM",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/auburn/article/jatori-williams-flips-to-florida-state-from-auburn-tigers-football-recruiting-293764658/",
-          "title": "Auburn suffers big Signing Day loss, Top247 OL Jatori Williams flips to FSU",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0snCq3Voy4BgTdvNTreNCT3SHbP20o5gQNU13Qtf6hncIUx77vcI749tLftM"
-        },
-        {
-          "url": "https://www.tomahawknation.com/florida-state-football/142065/fsu-seminoles-blue-chip-offensive-lineman-jatori-williams-from-auburn",
-          "title": "FSU flips blue-chip offensive lineman Jatori Williams from Auburn",
-          "publisher": "Tomahawk Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgp9SB6fmopCdyCERIprJRMtnUyisTtfAO3dgyMLB9zfVfN7KMcaBoJ19Zaw4"
-        },
-        {
-          "url": "https://www.al.com/auburnfootball/2026/12/top-100-in-state-offensive-lineman-flips-from-auburn-on-national-signing-day.html",
-          "title": "Top 100 in-state offensive lineman flips from Auburn on National Signing Day",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkiWFbmcc2jy0m0K0VlpaIGG5IjkL_Cnyoaikc4waJWpsVMfieEh5I3mdN9oU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjWq1ZYzrYd-xCVmXqvfzG5F0XRojd4mQNjoqe6tAtO1oQ6LUzQT6lBdtOL1o"
         }
       ]
     },
     {
       "query": "brysen wright",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-02T15:30:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/florida-state/longformarticle/fsu-football-signing-day-hq-293745269/",
-        "https://www.tallahassee.com/story/sports/college/fsu/football/2026/12/02/florida-state-football-recruiting-signing-day-glenn-schumann--live/93043291007/",
-        "https://www.tomahawknation.com/florida-state-football/141784/fsu-tribe-2027-early-signing-period-hub-recruiting-official-prospects"
+        "https://www.usatoday.com/story/sports/high-school/football/2026/12/02/brysen-wright-signing-with-miami-during-early-signing-period/93042212007/",
+        "https://sports.yahoo.com/college-football/articles/fsu-making-run-five-star-130052049.html",
+        "https://www.on3.com/teams/miami-hurricanes/news/the-very-latest-intel-on-five-star-miami-wr-commit-brysen-wright-as-florida-state-pushes"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT29GRcpCP2tz_QAUYKYiw62X72kjC5g2J9Rfv-JmVoyef59GWiRZ1Vm9qaEAA",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjAF-Z7P3buDYi9f1PWRfkr908CxcZFoJ64xwIz-mzPeR6ou2zgydz5m4TTCk",
+      "image_credit": "USA Today",
       "news": [
         {
-          "url": "https://247sports.com/college/florida-state/longformarticle/fsu-football-signing-day-hq-293745269/",
-          "title": "Noles247 National Signing Day HQ: QB Logan Flaherty has officially signed with FSU",
-          "publisher": "247Sports",
+          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/02/brysen-wright-signing-with-miami-during-early-signing-period/93042212007/",
+          "title": "Brysen Wright signing: 5-star Miami commit won't sign on national signing day",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT29GRcpCP2tz_QAUYKYiw62X72kjC5g2J9Rfv-JmVoyef59GWiRZ1Vm9qaEAA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjAF-Z7P3buDYi9f1PWRfkr908CxcZFoJ64xwIz-mzPeR6ou2zgydz5m4TTCk"
         },
         {
-          "url": "https://www.tallahassee.com/story/sports/college/fsu/football/2026/12/02/florida-state-football-recruiting-signing-day-glenn-schumann--live/93043291007/",
-          "title": "FSU signing day: Live updates on Glenn Schumann's busy day",
-          "publisher": "Tallahassee Democrat",
+          "url": "https://sports.yahoo.com/college-football/articles/fsu-making-run-five-star-130052049.html",
+          "title": "FSU making late run at five-star Miami commit on signing day",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVFe7xhyaiF4uTfAIxlbBMuTTzC-GC0wlJNIvy9C5Fe9VKl1U14uBX0P9XKDM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn239lzWOJrlQqFvS0w_iTlE6F1xdJOnugMovBUQn4GvrL5rigCajPfkuMOrQ"
         },
         {
-          "url": "https://www.tomahawknation.com/florida-state-football/141784/fsu-tribe-2027-early-signing-period-hub-recruiting-official-prospects",
-          "title": "Florida State’s Tribe 2027 Early Signing Period Hub",
-          "publisher": "Tomahawk Nation",
+          "url": "https://www.on3.com/teams/miami-hurricanes/news/the-very-latest-intel-on-five-star-miami-wr-commit-brysen-wright-as-florida-state-pushes",
+          "title": "The very latest intel on five-star Miami WR commit Brysen Wright as Florida State pushes",
+          "publisher": "On3",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfZD5WnMeYXvJqcJGE8Ml8KTm8cxBzepvNLes6us8lAIfVyhrJ_ReqciqaKQM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9HH7jQ4UcK2hYilob25ky-e02dDnqepSFxDp3lip-ogr8fl7lbNze3t22Q6M"
         }
       ]
     },
     {
       "query": "army basketball",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-02T15:30:00Z",
       "related_news_urls": [
         "https://www.cbssports.com/betting/news/umbc-army-prediction-odds-time-2026-college-basketball-picks-wednesday-december-2/",
@@ -182,13 +287,48 @@
       ]
     },
     {
+      "query": "jatori williams",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T15:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/auburn/article/jatori-williams-flips-to-florida-state-from-auburn-tigers-football-recruiting-293764658/",
+        "https://www.al.com/auburnfootball/2026/12/top-100-in-state-offensive-lineman-flips-from-auburn-on-national-signing-day.html",
+        "https://www.on3.com/teams/florida-state-seminoles/news/4-star-ol-jatori-williams-flips-from-auburn-to-florida-state/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0snCq3Voy4BgTdvNTreNCT3SHbP20o5gQNU13Qtf6hncIUx77vcI749tLftM",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/auburn/article/jatori-williams-flips-to-florida-state-from-auburn-tigers-football-recruiting-293764658/",
+          "title": "Auburn suffers big Signing Day loss, Top247 OL Jatori Williams flips to FSU",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0snCq3Voy4BgTdvNTreNCT3SHbP20o5gQNU13Qtf6hncIUx77vcI749tLftM"
+        },
+        {
+          "url": "https://www.al.com/auburnfootball/2026/12/top-100-in-state-offensive-lineman-flips-from-auburn-on-national-signing-day.html",
+          "title": "Top 100 in-state offensive lineman flips from Auburn on National Signing Day",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkiWFbmcc2jy0m0K0VlpaIGG5IjkL_Cnyoaikc4waJWpsVMfieEh5I3mdN9oU"
+        },
+        {
+          "url": "https://www.on3.com/teams/florida-state-seminoles/news/4-star-ol-jatori-williams-flips-from-auburn-to-florida-state/",
+          "title": "4-star OL Jatori Williams flips from Auburn to Florida State",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRf0yQ61VMLj0YD1REa2phP0aTzvDDQKf9PGQPDec96IScDG1HrOsntwT0dkzc"
+        }
+      ]
+    },
+    {
       "query": "italy",
       "approx_searches": "200+",
       "published_at": "2026-12-02T15:00:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/news/world/articles/lorenzo-medicis-artworks-reassembled-500-142046427.html",
-        "https://www.initaly.it/en/articolo/a-palazzo-pitti-la-mostra-magnifico-1492-racconta-il-collezionismo-mediceo-45566",
-        "https://suaragarut.id/en/lorenzo-medici-art-collection-florence"
+        "https://www.reutersconnect.com/item/exhibition-in-florence-showcases-lorenzo-de-medicis-private-art-collection/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk9aT0FSRDkzUA",
+        "https://www.chronicleonline.com/news/world/italy-il-magnifico-1492-exhibition/image_0a7f4ad8-58c3-5991-9720-a5d6620f3ddc.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuL9vE3hxt7TKx7TKRoz4IahzLFPURB8mrL8GRAsUvKs4aXdpv2en6oFcmmQQ",
       "image_credit": "Yahoo",
@@ -201,158 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuL9vE3hxt7TKx7TKRoz4IahzLFPURB8mrL8GRAsUvKs4aXdpv2en6oFcmmQQ"
         },
         {
-          "url": "https://www.initaly.it/en/articolo/a-palazzo-pitti-la-mostra-magnifico-1492-racconta-il-collezionismo-mediceo-45566",
-          "title": "Palazzo Pitti presents “Magnifico 1492,” an exhibition on Medici collecting",
-          "publisher": "inITALY",
+          "url": "https://www.reutersconnect.com/item/exhibition-in-florence-showcases-lorenzo-de-medicis-private-art-collection/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk9aT0FSRDkzUA",
+          "title": "Licensable picture: Exhibition in Florence showcases Lorenzo de' Medici's private art collection",
+          "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEM8aUQz0H3O0RZLxQTTek2mS22suqPhSYi9NcLdzZa9UJqCMjpFheAlCGEcs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-uwoTtT6hNXHoaA6tyTwgqCazZLNCfX45X8b2MQZNxdRbt-nDutkDJrGeGeg"
         },
         {
-          "url": "https://suaragarut.id/en/lorenzo-medici-art-collection-florence",
-          "title": "Florence Reassembles Lorenzo de Medici's Art Collection",
-          "publisher": "SuaraGarut.ID",
+          "url": "https://www.chronicleonline.com/news/world/italy-il-magnifico-1492-exhibition/image_0a7f4ad8-58c3-5991-9720-a5d6620f3ddc.html",
+          "title": "Italy Il Magnifico 1492 Exhibition",
+          "publisher": "chronicleonline.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBXbvRHrSFiYp189gz-D-mfdUUhqfMzqzXGRLNDvnFCq0aUmQLC9rYgeuWxeo"
-        }
-      ]
-    },
-    {
-      "query": "airplane",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T14:50:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture",
-        "https://www.washingtonpost.com/opinions/2026/12/01/excessive-fines-threaten-more-than-an-alaska-bush-pilot-livelihood/",
-        "https://www.nbcnews.com/news/us-news/supreme-court-split-alaska-seizure-mans-plane-smuggled-beers-rcna612318"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyF1NngroBSM4GdMWXTatoRNzvW8KjGhbqjxMrRafgtg6qBAsoiKHfFqH3_kM",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/01/politics/supreme-court-alaska-pilot-beer-civil-forfeiture",
-          "title": "Supreme Court may allow Alaskan bush pilot whose plane was confiscated over a six-pack to continue his fight",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyF1NngroBSM4GdMWXTatoRNzvW8KjGhbqjxMrRafgtg6qBAsoiKHfFqH3_kM"
-        },
-        {
-          "url": "https://www.washingtonpost.com/opinions/2026/12/01/excessive-fines-threaten-more-than-an-alaska-bush-pilot-livelihood/",
-          "title": "Opinion | The Supreme Court weighs ‘the most dangerous six-pack in history’",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNRcIAf3p0hMxPmB4_ckqFl7E2LbIPRYGpM__X1-wtvcG8y5PcJHoZ7a2-M54"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/supreme-court-split-alaska-seizure-mans-plane-smuggled-beers-rcna612318",
-          "title": "Supreme Court split over Alaska’s seizure of man’s plane for smuggled beers",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbJCej66Z9GbCn0UPTtoZ_vywJEupImEwlmp9lTaRe5nEdIfLLsNmZeBGJXrE"
-        }
-      ]
-    },
-    {
-      "query": "jalen brewster",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T14:40:00Z",
-      "related_news_urls": [
-        "https://www.detroitnews.com/story/sports/college/2026/12/02/national-signing-day-live-updates--live/93037102007/",
-        "https://www.usatoday.com/story/sports/high-school/football/2026/12/02/jalen-brewster-signs-with-texas-tech-on-early-signing-day/93049025007/",
-        "https://www.dallasnews.com/high-school-sports/football/article/texas-tech-joey-mcguire-early-signing-day-22557223.php"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXOV-OOXQ1kjD_5K62lrtMNyTvGBiGEm4XJQGryx3e5wFV6ipp7zLqmiq-NLM",
-      "image_credit": "The Detroit News",
-      "news": [
-        {
-          "url": "https://www.detroitnews.com/story/sports/college/2026/12/02/national-signing-day-live-updates--live/93037102007/",
-          "title": "Gideon Gash makes it official with Texas Tech: Signing-day updates",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXOV-OOXQ1kjD_5K62lrtMNyTvGBiGEm4XJQGryx3e5wFV6ipp7zLqmiq-NLM"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/02/jalen-brewster-signs-with-texas-tech-on-early-signing-day/93049025007/",
-          "title": "Jalen Brewster signing: Latest on nation's No. 1-ranked recruit",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBRPs1osvlWfp5CVQdodZ4zY9O7dedRJwZxsNAEQ89FKch9i3l1MS4wJdMWtg"
-        },
-        {
-          "url": "https://www.dallasnews.com/high-school-sports/football/article/texas-tech-joey-mcguire-early-signing-day-22557223.php",
-          "title": "Joey McGuire prioritized landing elite Texas recruits. Now, it’s paying off for Texas Tech",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpYBOpGlIFjBG1f1ZJ8DNXAXkaEgRz7Ml1pdAUwLXSWWD4obBAcL7HuP4eiaQ"
-        }
-      ]
-    },
-    {
-      "query": "bound",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T14:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cqzr5k3mdm88o",
-        "https://www.yahoo.com/news/us/articles/drunk-mom-jailed-exposing-herself-002854997.html",
-        "https://www.foxnews.com/us/drunken-mom-disney-bound-flight-locked-up-pulling-down-pants-front-families-forcing-landing"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnBOU286oQKU9jQJxpBJkxK3YPr_F--J1QqM_e7Ohuyyp7N11CX1MKQhz0Zfk",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cqzr5k3mdm88o",
-          "title": "Halifax mum who exposed herself on Tui flight jailed for 10 months",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnBOU286oQKU9jQJxpBJkxK3YPr_F--J1QqM_e7Ohuyyp7N11CX1MKQhz0Zfk"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/drunk-mom-jailed-exposing-herself-002854997.html",
-          "title": "Drunk Mom Jailed After Exposing Herself to Families on Packed Orlando Flight",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkUihSzecIuAF0irO6fg4v2rwMsUM25RrGOl5QGY2UxsmAax5sHrd5jwLAqtY"
-        },
-        {
-          "url": "https://www.foxnews.com/us/drunken-mom-disney-bound-flight-locked-up-pulling-down-pants-front-families-forcing-landing",
-          "title": "Drunken mom on Disney-bound flight locked up for pulling down pants in front of families, forcing landing",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGtCmBxay72Qv54FyovcWT--zJ8FzWTT0oGqJuVKEO7C6-MDBZZvgqqRBI5ZM"
-        }
-      ]
-    },
-    {
-      "query": "arnold schwarzenegger",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-02T14:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html",
-        "https://www.rottentomatoes.com/m/the_man_with_the_bag/reviews",
-        "https://pagesix.com/2026/12/01/photos/the-man-with-the-bag-ny-premiere-red-carpet-arnold-schwarzenegger-alan-ritchson-georgina-rodriguez-and-more/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQ3Cdbi4QKikIbUICDszlyc4n8MCMivkJEnJE2uICWOXWRe8aqv0B-utXUbc",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html",
-          "title": "Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQ3Cdbi4QKikIbUICDszlyc4n8MCMivkJEnJE2uICWOXWRe8aqv0B-utXUbc"
-        },
-        {
-          "url": "https://www.rottentomatoes.com/m/the_man_with_the_bag/reviews",
-          "title": "The Man with the Bag | Audience Reviews",
-          "publisher": "Rotten Tomatoes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWK-F1llp4Q7vYGMFr8DPgLxkEmznUH4wDZSLR3LMHoT90VsyyJkUeX_ZeY6w"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/01/photos/the-man-with-the-bag-ny-premiere-red-carpet-arnold-schwarzenegger-alan-ritchson-georgina-rodriguez-and-more/",
-          "title": "'The Man with the Bag' NY premiere red carpet: Arnold Schwarzenegger, Alan Ritchson, Georgina Rodríguez and more",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSD069t3HvdPUm_ZJstovZQc0GfhjFMNj5vnfDDuTh_GhGR8Toma93CzP3R0Vg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk_E6xxq3bAdkEZiceOshe2OomGPpAKc3uYw9RTEWFpI90PiHIzlAUOjcMfs0"
         }
       ]
     }
