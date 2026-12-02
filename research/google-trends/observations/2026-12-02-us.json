@@ -3,21 +3,168 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T12:43:33.459251Z",
+  "checked_at": "2026-12-02T13:02:11.728726Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "national signing day 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T12:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/recruiting/story/_/id/50636649/early-signing-day-intel",
+        "https://www.cbssports.com/college-football/news/college-football-recruiting-rankings-2027-top-classes-national-signing-day/",
+        "https://247sports.com/article/maryland-terrapins-kenaz-sullivan-joshua-benka-coker-signing-day-2027-293739373/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSie2lG5j8PETj1nhQrSq5EsgVz05dmV3zqn6S1QnKAZTRoZvqoc-GRFg33Hb8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/recruiting/story/_/id/50636649/early-signing-day-intel",
+          "title": "What to watch for during recruiting's early signing period",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSie2lG5j8PETj1nhQrSq5EsgVz05dmV3zqn6S1QnKAZTRoZvqoc-GRFg33Hb8"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/college-football-recruiting-rankings-2027-top-classes-national-signing-day/",
+          "title": "College football recruiting rankings 2027: Top classes emerge during National Signing Day 2026",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSLzZFdwS5Nr0ZnbnaKD2wqvWgnbraXAU4onadxR5p0sqkxmbXDEygNf62ffM"
+        },
+        {
+          "url": "https://247sports.com/article/maryland-terrapins-kenaz-sullivan-joshua-benka-coker-signing-day-2027-293739373/",
+          "title": "Signing Day Eve intel: Maryland and rev share, prospects not signing",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU1OfVPbrixFLRUkj3I6LvqtnWXZrbJOfxJFl5mjdf6yMeNt58ZZ-qnzmZ1-Q"
+        }
+      ]
+    },
+    {
+      "query": "miniseries",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T12:40:00Z",
+      "related_news_urls": [
+        "https://collider.com/psychological-thriller-miniseries-perfect-masterpieces/",
+        "https://www.polygon.com/near-perfect-thriller-miniseries-instant-hook/",
+        "https://collider.com/netflix-thriller-miniseries-near-perfect-watch-one-sitting/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLIA_s_a_FNL3VhLHZFwH81-1FuPpN4N-ARTCgfhy8dODGAiwSz87NlOuSuwg",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/psychological-thriller-miniseries-perfect-masterpieces/",
+          "title": "5 Psychological Thriller Miniseries That Are 10/10 Masterpieces",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLIA_s_a_FNL3VhLHZFwH81-1FuPpN4N-ARTCgfhy8dODGAiwSz87NlOuSuwg"
+        },
+        {
+          "url": "https://www.polygon.com/near-perfect-thriller-miniseries-instant-hook/",
+          "title": "8 Near-Perfect Thriller Miniseries That Hook You In The First Episode",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSUlkH_iWkx1pl9RR5sdUQlGFJK4mfNEja-MWSJ0IlCl4gphmPg3Ue8cGF9ns"
+        },
+        {
+          "url": "https://collider.com/netflix-thriller-miniseries-near-perfect-watch-one-sitting/",
+          "title": "5 Near-Perfect Netflix Thriller Miniseries You Can Watch in One Sitting",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRe2TesyPvVoMyDSWZXWCm1OcXD9haLMogOodXB4SmFfcoXG-QqVSbuUm7VZ4"
+        }
+      ]
+    },
+    {
+      "query": "wordle — the new york times",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T12:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276",
+        "https://www.wral.com/news/ap/698d2-the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
+        "https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMZvN_q_9Hdf4R0H3jp173bvp7xtGSbNeigJTfKPwqSGPpivK2GNEH3QK2UPk",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276",
+          "title": "Live updates: Supreme Court to hear arguments challenging states’ AR-15 bans",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMZvN_q_9Hdf4R0H3jp173bvp7xtGSbNeigJTfKPwqSGPpivK2GNEH3QK2UPk"
+        },
+        {
+          "url": "https://www.wral.com/news/ap/698d2-the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
+          "title": "The Latest: Supreme Court will hear assault weapons ban case",
+          "publisher": "WRAL",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf2cJSsr4PEOaUs_464K5q9VRoqmwh87GkZlrE6BYcCyNrTXpwxBjQbhvcF2U"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/02/briefing/supreme-court-gun-rights.html",
+          "title": "Gun Fight",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_U_wBxO4WqtneM8z2tN2ZmviNbN2u9ef8MBf9FwZ7b7nO5aUpp8XikxRLAuE"
+        }
+      ]
+    },
+    {
+      "query": "us-iran",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T12:20:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+        "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
+        "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ieDoonW90qPe4ACyeMedjE4yA6IXwwfanF8Y7lZGvVYvbxXeqQHb1Ag2Nnw",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+          "title": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-ieDoonW90qPe4ACyeMedjE4yA6IXwwfanF8Y7lZGvVYvbxXeqQHb1Ag2Nnw"
+        },
+        {
+          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/01/trump-says-us-no-longer-needs-iran-peace-deal-after-9-months-of-war/",
+          "title": "Trump Says U.S. Is Not Looking For Iran Peace Deal ‘In Any Way Shape Or Form’",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9OBypuaDYAzb9zpanRq5xtkR3hgNDpcRbLhRXOjz-MIb9BiuBqabg_LYZ_yo"
+        },
+        {
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+          "title": "Iran live updates: Trump says US 'not looking' for agreement with Iran 'in any way, shape, or form'",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKX2JqUUDLJHEuJYAKnaZU1141IKmK87485t6VLULJDmNOmeXZy4rTrKzfceM"
+        }
+      ]
+    },
     {
       "query": "tim teter",
       "approx_searches": "1000+",
       "published_at": "2026-12-02T12:20:00Z",
       "related_news_urls": [
+        "https://www.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy",
         "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290",
-        "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html",
-        "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
+        "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReqJZQZkWKYa_t4uMjYuI8M5PiDydadU9ZFfQfi8fl7PXQ6iCygYAndxlqjyI",
-      "image_credit": "NBC News",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSl42m-BRlm8QqNWAxHN5LYFXXxAsjXcSYDe_uInxP1xNfyx2w6LBYz0r6CVyI",
+      "image_credit": "CNN",
       "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy",
+          "title": "Nvidia’s top lawyer helped shape US chip policy. Now lawmakers want answers",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSl42m-BRlm8QqNWAxHN5LYFXXxAsjXcSYDe_uInxP1xNfyx2w6LBYz0r6CVyI"
+        },
         {
           "url": "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290",
           "title": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown",
@@ -26,18 +173,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReqJZQZkWKYa_t4uMjYuI8M5PiDydadU9ZFfQfi8fl7PXQ6iCygYAndxlqjyI"
         },
         {
-          "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html",
-          "title": "Jensen Huang Says Nvidia AI Chips Were Diverted to China",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+          "title": "Huang Says Nvidia Chips Were Diverted to China, Reversing Denials",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVE5CHWrZ0hSFNnjOwp4IsOlC7hsMstfrImAl5cAbn06QyuX_4h7hekdbaqiw"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
-          "title": "Nvidia’s Top Lawyer to Testify Before Congress Behind Closed Doors",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgG23jiLX5wP6MROc3XPpugXwmVn1yYYuRb1p8pQjn5AAGaMQWRaLFndaleFA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBZex_Gd-lzqrw4b6qEUDZRualmQ9AXh7hAWnktMMSBEbJehwKvRr1MuD307c"
         }
       ]
     },
@@ -50,7 +190,7 @@
         "https://spacecityweather.com/houston-faces-the-threat-of-storms-thursday-ahead-of-an-unusually-warm-weekend/",
         "https://www.click2houston.com/weather/2026/12/01/houston-weather-outlook-sunshine-warmer-temperatures-and-a-stormy-thursday-ahead/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEfskZDuVXQwAxzeL7Locsiu4lG1KvFjak-7tx9XCdu0z9t1qXwCOioMr5n8Y",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWeOCeGcx5I559f0htJUtgNPUuzAStFzydbwGY2puKv1sssCQAaxOv8O3mxRA",
       "image_credit": "KHOU",
       "news": [
         {
@@ -58,7 +198,7 @@
           "title": "Weather Impact Alert: Heavy downpours could disrupt Houston-area commutes Thursday | What to expect",
           "publisher": "KHOU",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEfskZDuVXQwAxzeL7Locsiu4lG1KvFjak-7tx9XCdu0z9t1qXwCOioMr5n8Y"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWeOCeGcx5I559f0htJUtgNPUuzAStFzydbwGY2puKv1sssCQAaxOv8O3mxRA"
         },
         {
           "url": "https://spacecityweather.com/houston-faces-the-threat-of-storms-thursday-ahead-of-an-unusually-warm-weekend/",
@@ -118,7 +258,7 @@
       "related_news_urls": [
         "https://news.ifeng.com/c/8yX9mxGlNV4",
         "https://news.creaders.net/china/2026/12/01/3074490.html",
-        "https://www.stheadline.com/zh-hans/realtime-china/3643602/%E4%B8%AD%E5%A4%AE%E5%86%8D%E6%89%93%E8%99%8E-%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5"
+        "https://www.secretchina.com/news/gb/2026/12/02/1108278.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlEOnNc5Gbtx3HZOQwLm-XMiBVjKEmwefwQGapDl2KnK2hraKOxQbpazEO2Jc",
       "image_credit": "凤凰网",
@@ -138,11 +278,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNizrVfYOUIScVJith_cJeU_YVCPh4MHjg_sMnmC_lhslMyoJipqeQuDFJj10"
         },
         {
-          "url": "https://www.stheadline.com/zh-hans/realtime-china/3643602/%E4%B8%AD%E5%A4%AE%E5%86%8D%E6%89%93%E8%99%8E-%E6%B9%96%E5%8D%97%E7%9C%81%E5%A7%94%E5%8E%9F%E4%B9%A6%E8%AE%B0%E6%B2%88%E6%99%93%E6%98%8E%E8%A2%AB%E6%9F%A5",
-          "title": "中央再打虎 湖南省委原书记沈晓明被查",
-          "publisher": "星島頭條",
+          "url": "https://www.secretchina.com/news/gb/2026/12/02/1108278.html",
+          "title": "中纪委大刀向省委书记头上砍去 沈晓明步尘陈吉宁(组图) - 中南海 今涛拍暗 - (移动版)",
+          "publisher": "看中国网",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc_Kp9tfsDg7_nTgUzzZeFhYSOx0fWFdWp1Q8oEb5OlmrSnoNE3p26exSuQ8E"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXf0QxdVHYw348GS9hVNkO5POtdFzLcXSBt7kRyOCs5kkaTmVPULKxjniaKdw"
         }
       ]
     },
@@ -187,8 +327,8 @@
       "published_at": "2026-12-02T12:00:00Z",
       "related_news_urls": [
         "https://www.foxnews.com/outkick-sports/laura-rutledge-wild-double-entendre-run-adam-silver-scared-pyro-background-christmas-movies",
-        "https://www.nba.com/news/looking-back-nba-all-star-1990-miami",
-        "https://www.nbcmiami.com/news/local/miami-heat-2028-all-star-site/3894027/"
+        "https://www.nba.com/news/commissioner-adam-silver-updates-all-star-format-expansion-europe-plans",
+        "https://www.nbcmiami.com/news/local/miami-heat-to-make-major-announcement-at-kaseya-center-with-nba-commissioner-adam-silver/3894027/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcFyhIwRA-ryM_j1rLjaOxGsnzbqrobsT0H4T3ZqLHRpFX-XwTXNRwrp5vU0",
       "image_credit": "Fox News",
@@ -201,158 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcFyhIwRA-ryM_j1rLjaOxGsnzbqrobsT0H4T3ZqLHRpFX-XwTXNRwrp5vU0"
         },
         {
-          "url": "https://www.nba.com/news/looking-back-nba-all-star-1990-miami",
-          "title": "Looking back at NBA All-Star 1990 in Miami",
+          "url": "https://www.nba.com/news/commissioner-adam-silver-updates-all-star-format-expansion-europe-plans",
+          "title": "Commissioner Adam Silver updates All-Star format, expansion, Europe plans",
           "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7777e-O_UUUCK_mvW59ByUIlnw-BzRspY_ppAaYt-wXZBd33q8ludX5Ealig"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN9vdO7Px8hGD75vBjN_6-gr8V00UcihQdagGjMaLK29Hra6gpb6b6owoQyD8"
         },
         {
-          "url": "https://www.nbcmiami.com/news/local/miami-heat-2028-all-star-site/3894027/",
-          "title": "NBA names Miami as site of 2028 All-Star weekend for 1st time since 1990",
+          "url": "https://www.nbcmiami.com/news/local/miami-heat-to-make-major-announcement-at-kaseya-center-with-nba-commissioner-adam-silver/3894027/",
+          "title": "NBA names Miami as site of 2028 All-Star weekend for the 1st time since 1990",
           "publisher": "NBC 6 South Florida",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG2rLm33YaN0NU0mnC3Y_1C839QqmQqL7m3xZIu8HMTe4LrQfx8zmfT7Qh2dY"
-        }
-      ]
-    },
-    {
-      "query": "sirius xm",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T12:00:00Z",
-      "related_news_urls": [
-        "https://www.tradingview.com/news/tradingview:47c3ca26a6e5e:0-sirius-xm-director-sold-shares-worth-over-663k/",
-        "https://kalkine.com/news/announcements/david-zaslav-plans-to-sell-20166-sirius-xm-shares",
-        "https://www.marketbeat.com/instant-alerts/insider-insider-selling-sirius-xm-nasdaq-siri-director-sells-20166-shares-of-stock-2026-11-30/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY",
-      "image_credit": "TradingView",
-      "news": [
-        {
-          "url": "https://www.tradingview.com/news/tradingview:47c3ca26a6e5e:0-sirius-xm-director-sold-shares-worth-over-663k/",
-          "title": "Sirius XM Director Sold Shares Worth Over $663K",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
-        },
-        {
-          "url": "https://kalkine.com/news/announcements/david-zaslav-plans-to-sell-20166-sirius-xm-shares",
-          "title": "David Zaslav Plans to Sell 20,166 Sirius XM Shares",
-          "publisher": "kalkine.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVG8rfKs3b0MAuu3OpitILWyoVyRpH2dDY420N7A8Z4cxVpEw7J7Icco1zzvg"
-        },
-        {
-          "url": "https://www.marketbeat.com/instant-alerts/insider-insider-selling-sirius-xm-nasdaq-siri-director-sells-20166-shares-of-stock-2026-11-30/",
-          "title": "Insider Selling: Sirius XM (NASDAQ:SIRI) Director Sells 20,166 Shares of Stock",
-          "publisher": "MarketBeat",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQT0bB47paye0RtvzMLuEPb0Xzx4z_ZJzb4yayeuROxcKuADb8ssUHjsow824"
-        }
-      ]
-    },
-    {
-      "query": "chiefs bengals nfl schedule change",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T12:00:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/nfl-moves-chiefs-bengals-1pm-gives-sunday-afternoon-fans-game-worth-planning-around",
-        "https://www.cbssports.com/nfl/news/nfl-week-14-schedule-change-chiefs-bengals-flex/",
-        "https://www.bengals.com/news/chiefs-bengals-week-14-2026-game-time-change"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbROJSpYzB8GQrsrmue6pdD4aIS_OXnPZDlRTzg7fI9m6aRdDCoiz4lpSAG-0",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/nfl-moves-chiefs-bengals-1pm-gives-sunday-afternoon-fans-game-worth-planning-around",
-          "title": "The NFL moves Chiefs-Bengals to 1pm and gives Sunday afternoon fans a game worth planning around",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbROJSpYzB8GQrsrmue6pdD4aIS_OXnPZDlRTzg7fI9m6aRdDCoiz4lpSAG-0"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-schedule-change-chiefs-bengals-flex/",
-          "title": "NFL Week 14 schedule change: Chiefs-Bengals surprisingly flexed out of prime afternoon slot",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgc85dvobLzwYpISCE4Atr7_BR5HP-ykSfCFaeV6F69eS2IvuTMUkKz63NMNU"
-        },
-        {
-          "url": "https://www.bengals.com/news/chiefs-bengals-week-14-2026-game-time-change",
-          "title": "Chiefs vs. Bengals Week 14: New Game Time Announced",
-          "publisher": "Cincinnati Bengals",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcl7IUGJ0Z3_f4Mx_57VVlGY0UPzWd92yXrrx5zZuT9KllICTTRfbhv2SC0uc"
-        }
-      ]
-    },
-    {
-      "query": "fujifilm xt6",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T12:00:00Z",
-      "related_news_urls": [
-        "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
-        "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/",
-        "https://gizmodo.com/fujifilm-x-t6-price-release-date-2000847691"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmFlMVctZltjOXYeHq55TANaicRYHLW6sCylwFEhOpOMnlPg6yh-qeK0QDc4k",
-      "image_credit": "The Verge",
-      "news": [
-        {
-          "url": "https://www.theverge.com/tech/1048338/fujifilm-xt6-mirrorless-camera-price-specs-features-white-pixel-sensor",
-          "title": "Fujifilm’s new X-T6 has an upgraded sensor with white pixels that improve autofocus",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmFlMVctZltjOXYeHq55TANaicRYHLW6sCylwFEhOpOMnlPg6yh-qeK0QDc4k"
-        },
-        {
-          "url": "https://petapixel.com/2026/12/02/fujifilm-x-t6-review-autofocus-fujifilms-final-hurdle-has-been-cleared/",
-          "title": "Fujifilm X-T6 Review: Autofocus, Fujifilm’s Final Hurdle, Has Been Cleared",
-          "publisher": "PetaPixel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa7F_-7KaoVP7nzVJQIpZsK12JQ77SS-4Xclfn9eDqpZiYnJRRdtR1i4Ou3Cs"
-        },
-        {
-          "url": "https://gizmodo.com/fujifilm-x-t6-price-release-date-2000847691",
-          "title": "Fujifilm X-T6 Mirrorless Camera Is Packed With Upgrades",
-          "publisher": "Gizmodo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTz9CHel7dQP7dYtf_59FtQd8CsZzzAoYkVRnsqKG7sXAf71D36DkRtSGB11PY"
-        }
-      ]
-    },
-    {
-      "query": "the rookie",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T12:00:00Z",
-      "related_news_urls": [
-        "https://collider.com/nathan-fillion-the-rookie-streaming-success-netflix-december-2026/",
-        "https://demokratis.co.id/en/rookie-netflix-top-ten-record",
-        "https://suaragarut.id/en/rookie-netflix-streaming-record"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVSysH-mxYEhOkpywzO8w_CePiupdke9I1xeeFrIsyNNLgFIjDCEQsX2eN6X8",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/nathan-fillion-the-rookie-streaming-success-netflix-december-2026/",
-          "title": "Nathan Fillion’s 9-Part Crime Series Is Officially a Netflix Sensation",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVSysH-mxYEhOkpywzO8w_CePiupdke9I1xeeFrIsyNNLgFIjDCEQsX2eN6X8"
-        },
-        {
-          "url": "https://demokratis.co.id/en/rookie-netflix-top-ten-record",
-          "title": "The Rookie Holds Netflix Top Ten for 201 Days",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJI6tPfblPSFcAegI0fq3i186mZvVz3_zk67j8tT4ihTmsNSkq1EWKLhefHuo"
-        },
-        {
-          "url": "https://suaragarut.id/en/rookie-netflix-streaming-record",
-          "title": "The Rookie Sets a Netflix Record With 201 Days in Top Ten",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJI6tPfblPSFcAegI0fq3i186mZvVz3_zk67j8tT4ihTmsNSkq1EWKLhefHuo"
         }
       ]
     }
