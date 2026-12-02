@@ -1,3 +1,4 @@
+import {maskedWalletId} from './value-privacy.mjs';
 import {payBotWork} from './bot-work-credit.mjs';
 import {creditBubbleBit,readBubbleBits} from './bubble-bit-credit.mjs';
 import {globalUserIdentity} from './device-number-core.mjs';
@@ -34,7 +35,16 @@ async function musicState(env,userId){
 async function state(env,account){
   const [wallet,quant,music,tokens,events]=await Promise.all([ensureState(env,account.id),quantState(env,account.id),musicState(env,account.id),env.DB.prepare('SELECT token_id,token_type,source,data_json,provenance_hash,created_at FROM unified_token_records WHERE user_id=?1 ORDER BY created_at DESC LIMIT 500').bind(account.id).all(),env.DB.prepare('SELECT event_id,asset_code,event_type,amount,balance_after,reference_id,metadata_json,created_at FROM unified_wallet_events WHERE user_id=?1 ORDER BY created_at DESC LIMIT 500').bind(account.id).all()]);
   const musicBalance=Math.max(Number(wallet.music_quant_balance||0),music);
-  const bubbleBits=await readBubbleBits(env,account.id);
+
+const bubbleBits=await readBubbleBits(env,account.id);
+
+bubbleBits.maskedWalletId = env.WALLET_MASK_SECRET
+    ? await maskedWalletId(
+        account.id,
+        env.WALLET_MASK_SECRET
+      ).catch(() => null)
+    : null;
+
   return {ok:true,user:{id:account.id,username:account.username,globalIdentity:await globalUserIdentity(account.id)},bubbleBits,balances:{...(bubbleBits.available?{BUBBLE_BIT:bubbleBits.credited}:{}),STARCOIN:Number(account.star_coins||0)+Number(account.pending_share_credits||0)/10,QUANT:quant.balance,MUSIC_QUANT:musicBalance,INFINITY:Number(wallet.infinity_balance||0)},tokens:tokens.results.map(x=>({...x,data:JSON.parse(x.data_json)})),history:events.results.map(x=>({...x,metadata:JSON.parse(x.metadata_json)})),updatedAt:Number(wallet.updated_at||Date.now())};
 }
 
