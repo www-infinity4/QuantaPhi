@@ -3,12 +3,144 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T08:01:58.387537Z",
+  "checked_at": "2026-12-02T08:39:50.606673Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "spotify wrapped 2026 release time",
+      "query": "snowfall",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T08:20:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/",
+        "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404/",
+        "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmC2ho4IpU-LH8Bwx0z0NT3R6mGwBmDtzNdIKBuVuFSw6cQK81JGfMehRqc8w",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/",
+          "title": "‘The Drop: A Snowfall Saga’ Renewed For Season 2 At FX",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmC2ho4IpU-LH8Bwx0z0NT3R6mGwBmDtzNdIKBuVuFSw6cQK81JGfMehRqc8w"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404/",
+          "title": "‘Snowfall’ Spinoff ‘The Drop’ Renewed for Season 2 at FX, Hulu",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT53ilAtoDTNyNUCt68kJ18nW1vFYtDNUFpserx_jhy_5ZCMWLkYF5ogkXcrnw"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297/",
+          "title": "‘The Drop: A Snowfall Saga’ Renewed for Second Season at FX",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSj3Gof8XcpQvI_GLo09n8fofhBiJEmvjzJYGykhqC0pTD0iJNH3mfL9Le640"
+        }
+      ]
+    },
+    {
+      "query": "aus vs eng",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T08:10:00Z",
+      "related_news_urls": [
+        "https://mymotherlode.com/sports/top-sports-general-news/11349778/england-clinches-t20-series-against-australia-by-winning-4th-match-despite-mitch-marshs-119.html",
+        "https://www.tallahatchienews.ms/node/490274"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvcAWdFCtwBsiEoCPXCmGimtgVc1PIBjPXc4AJBI8zOlbaaYXXU75OBaga4Ns",
+      "image_credit": "myMotherLode.com",
+      "news": [
+        {
+          "url": "https://mymotherlode.com/sports/top-sports-general-news/11349778/england-clinches-t20-series-against-australia-by-winning-4th-match-despite-mitch-marshs-119.html",
+          "title": "England clinches T20 series against Australia by winning 4th match despite Mitch Marsh’s 119",
+          "publisher": "myMotherLode.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvcAWdFCtwBsiEoCPXCmGimtgVc1PIBjPXc4AJBI8zOlbaaYXXU75OBaga4Ns"
+        },
+        {
+          "url": "https://www.tallahatchienews.ms/node/490274",
+          "title": "++[TV NOW] 𝐇𝐨𝐰 𝐭𝐨 𝐖𝐚𝐭𝐜𝐡 Australia vs. England Live Streams and TV Channels 𝐒𝐭𝐫𝐞𝐚𝐦𝐬 Ｏｎｌｉｎｅ",
+          "publisher": "tallahatchienews.ms",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTViAuz74yecJjjjZ_96jnvxu0nQSSourWGeRNkYQNOdEM8OifAzVnEZUNJ-mk"
+        }
+      ]
+    },
+    {
+      "query": "kevin porter jr",
+      "approx_searches": "100+",
+      "published_at": "2026-12-02T08:10:00Z",
+      "related_news_urls": [
+        "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html",
+        "https://www.khou.com/video/sports/locked-on/lo-orlando/magic-show/overlooked-orlando-magics-case-to-keep-wendell-carter-jr-kevin-porter-jrs-debut/535-bc54d501-b0ed-4ca3-94cd-7c0ce04027ad",
+        "https://sports.yahoo.com/nba/articles/indeterminate-timeline-magics-isaac-reflects-002457643.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCBqmPgsvvIwCnKyGw7v0sZJq1CvQ9uaC7qE2fVAHuOERuhvh2KAn-_i4vfTo",
+      "image_credit": "Hoops Rumors",
+      "news": [
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html",
+          "title": "Magic Notes: Isaac, Porter Jr., Rebounding",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCBqmPgsvvIwCnKyGw7v0sZJq1CvQ9uaC7qE2fVAHuOERuhvh2KAn-_i4vfTo"
+        },
+        {
+          "url": "https://www.khou.com/video/sports/locked-on/lo-orlando/magic-show/overlooked-orlando-magics-case-to-keep-wendell-carter-jr-kevin-porter-jrs-debut/535-bc54d501-b0ed-4ca3-94cd-7c0ce04027ad",
+          "title": "OVERLOOKED: Orlando Magic’s Case to KEEP Wendell Carter Jr. | Kevin Porter Jr.s' debut",
+          "publisher": "KHOU",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThoxHjfPStXSif8wa9lf4r2ywac_WWg5mH2o01Vfh-ggcO3AdfRZRr-75UUAI"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/indeterminate-timeline-magics-isaac-reflects-002457643.html",
+          "title": "Indeterminate Timeline for Magic's Isaac Reflects Poorly on Jeff Weltman",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW53qlO-SfgTP5e0n6uIhpOnzu0PoMyCEzhLOmtD7SSxB26ax9tgA7d4fi-ls"
+        }
+      ]
+    },
+    {
+      "query": "britney spears",
       "approx_searches": "200+",
+      "published_at": "2026-12-02T08:10:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/01/society/britney-spears-shares-sweet-moment-with-son-at-nyc-hot-spot-gwyneth-paltrow-grabs-posh-dinner-and-more-sightings/",
+        "https://www.tmz.com/2026/11/25/britney-spears-with-family-for-thanksgiving/",
+        "https://people.com/star-tracks-monday-november-30-2026-new-celebrity-photos-updated-daily-12287820"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVUmcISbm5l-LkZn4Ups-c_L_oXrZHvaexomWB6QI3JLy7Insu9vlOL3B3eVk",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/01/society/britney-spears-shares-sweet-moment-with-son-at-nyc-hot-spot-gwyneth-paltrow-grabs-posh-dinner-and-more-sightings/",
+          "title": "Britney Spears shares sweet moment with son at NYC hot spot, Gwyneth Paltrow grabs posh dinner and more sightings",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVUmcISbm5l-LkZn4Ups-c_L_oXrZHvaexomWB6QI3JLy7Insu9vlOL3B3eVk"
+        },
+        {
+          "url": "https://www.tmz.com/2026/11/25/britney-spears-with-family-for-thanksgiving/",
+          "title": "Britney Spears Reunites With Family in Louisiana for Thanksgiving",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYAPaFslVOY-ZJkwzaj7qbiRyYl9qqKtXOFnU2cjtRbkI1gYspXtJYWkVQ258"
+        },
+        {
+          "url": "https://people.com/star-tracks-monday-november-30-2026-new-celebrity-photos-updated-daily-12287820",
+          "title": "Britney Spears Goes to Dinner with Son Sean Preston, 21, in N.Y.C., Plus Robert Pattinson and More",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjjwr4nfEVmSQZ4ElOzj-zuEWGTM24RJjdtg0-c-k1aEDSkhl6LZRx7GgU2OE"
+        }
+      ]
+    },
+    {
+      "query": "spotify wrapped 2026 release time",
+      "approx_searches": "500+",
       "published_at": "2026-12-02T07:30:00Z",
       "related_news_urls": [
         "https://www.forbes.com/sites/monicamercuri/2026/11/30/spotify-wrapped-2026-is-likely-dropping-this-week-heres-when/",
@@ -47,8 +179,8 @@
       "published_at": "2026-12-02T07:30:00Z",
       "related_news_urls": [
         "https://people.com/meghan-markle-to-host-festive-radio-show-on-one-of-her-favorite-stations-12291365",
-        "https://www.theguardian.com/uk-news/2026/dec/01/meghan-host-magic-radio-show-favourite-festive-hits",
-        "https://www.bauermedia.co.uk/news/meghan-duchess-of-sussex-to-host-magic-radio-festive-show/"
+        "https://www.bauermedia.co.uk/news/meghan-duchess-of-sussex-to-host-magic-radio-festive-show/",
+        "https://www.usatoday.com/story/entertainment/royals/2026/12/01/meghan-radio-show-magic-fm-christmas-lilibet/93030168007/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-m278EGwIz_O2iE9OqvwbA-SXVh7BVDJ47JTz6Bprx68RKg0Nk4dpdmiNBw8",
       "image_credit": "People.com",
@@ -61,24 +193,24 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-m278EGwIz_O2iE9OqvwbA-SXVh7BVDJ47JTz6Bprx68RKg0Nk4dpdmiNBw8"
         },
         {
-          "url": "https://www.theguardian.com/uk-news/2026/dec/01/meghan-host-magic-radio-show-favourite-festive-hits",
-          "title": "Meghan to host Magic Radio show picking her favourite festive hits",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTs1AL-RTFV0LWb7JbLzzm6dAFqPA5xw4XeqiWItCML175VaKmeS6E-Mtm2KiI"
-        },
-        {
           "url": "https://www.bauermedia.co.uk/news/meghan-duchess-of-sussex-to-host-magic-radio-festive-show/",
           "title": "MEGHAN, DUCHESS OF SUSSEX TO HOST MAGIC RADIO FESTIVE SHOW",
           "publisher": "Bauer Media",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_FaJtRmrvDH99EWQBJ2wDxZYc1ONOITPNApn4okFmDdP9ZjQJJ2sAAmKQrno"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/royals/2026/12/01/meghan-radio-show-magic-fm-christmas-lilibet/93030168007/",
+          "title": "Duchess Meghan to host her first-ever radio show",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsMMYvKG8i2h7QOtMWP1pSXzKT8tsqU2TpVIZeGpih8cnXbb8F7xkxFFjkRRk"
         }
       ]
     },
     {
       "query": "seismic wave",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-02T07:20:00Z",
       "related_news_urls": [
         "https://scitechdaily.com/scientists-discover-how-tiny-tremors-may-trigger-earthquakes-thousands-of-miles-away/",
@@ -147,6 +279,41 @@
       ]
     },
     {
+      "query": "hltv",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T07:10:00Z",
+      "related_news_urls": [
+        "https://rg.org/news/esports/og-pause-cs2-division-hltv-reports-contracts-terminated",
+        "https://demokratis.co.id/en/og-terminates-cs2-contracts",
+        "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbe51R6bzmp3OLX9B6pjMAjS58gsNSwnw1466RwHiguHp95bVO2YS2a5ODxf4",
+      "image_credit": "RG.org",
+      "news": [
+        {
+          "url": "https://rg.org/news/esports/og-pause-cs2-division-hltv-reports-contracts-terminated",
+          "title": "OG Pause CS2 Division, HLTV Reports Citing Sources",
+          "publisher": "RG.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbe51R6bzmp3OLX9B6pjMAjS58gsNSwnw1466RwHiguHp95bVO2YS2a5ODxf4"
+        },
+        {
+          "url": "https://demokratis.co.id/en/og-terminates-cs2-contracts",
+          "title": "OG Terminates CS2 Contracts and Pauses Counter Strike Division",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTey0uAhWPbfm_vZDwoSwXWbYWqY0sTkKMmnvjzDFblw0OULqpOZBOE5mjPhWk"
+        },
+        {
+          "url": "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/",
+          "title": "OG terminate CS2 contracts, pause division, HLTV reports",
+          "publisher": "Pley.gg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzhul2KXdXZJKdLQs6Z3XomwCMJXB_rULyps705WO-uDpZvypX0zYa61hn_gk"
+        }
+      ]
+    },
+    {
       "query": "floyd mayweather",
       "approx_searches": "200+",
       "published_at": "2026-12-02T07:10:00Z",
@@ -178,181 +345,6 @@
           "publisher": "The Real Deal",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRE3iofcgt5FHWvcf50j6G3IVtzRmXjBsOj5q2VIIxOiTVFIYyB_O3npcA_oVo"
-        }
-      ]
-    },
-    {
-      "query": "hltv",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T07:10:00Z",
-      "related_news_urls": [
-        "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/",
-        "https://rg.org/news/esports/og-pause-cs2-division-hltv-reports-contracts-terminated",
-        "https://suaragarut.id/en/og-terminates-cs2-contracts"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzhul2KXdXZJKdLQs6Z3XomwCMJXB_rULyps705WO-uDpZvypX0zYa61hn_gk",
-      "image_credit": "Pley.gg",
-      "news": [
-        {
-          "url": "https://pley.gg/cs2/og-terminate-cs2-contracts-pause-division-hltv-reports/",
-          "title": "OG terminate CS2 contracts, pause division, HLTV reports",
-          "publisher": "Pley.gg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzhul2KXdXZJKdLQs6Z3XomwCMJXB_rULyps705WO-uDpZvypX0zYa61hn_gk"
-        },
-        {
-          "url": "https://rg.org/news/esports/og-pause-cs2-division-hltv-reports-contracts-terminated",
-          "title": "OG Pause CS2 Division, HLTV Reports Citing Sources",
-          "publisher": "RG.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbe51R6bzmp3OLX9B6pjMAjS58gsNSwnw1466RwHiguHp95bVO2YS2a5ODxf4"
-        },
-        {
-          "url": "https://suaragarut.id/en/og-terminates-cs2-contracts",
-          "title": "OG Terminates CS2 Contracts and Pauses Division",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTey0uAhWPbfm_vZDwoSwXWbYWqY0sTkKMmnvjzDFblw0OULqpOZBOE5mjPhWk"
-        }
-      ]
-    },
-    {
-      "query": "mortgage loan rates today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T06:50:00Z",
-      "related_news_urls": [
-        "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12012026",
-        "https://fortune.com/2026/11/28/housing-market-outlook-zillow-30-year-fixed-mortgage-rates-7-percent-mid-2027/",
-        "https://www.noradarealestate.com/blog/todays-mortgage-rates-december-1-2026-update/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmjtScukkrsD0TAovW7Xi6Xqhu7CXs_heEX5h2W-9jH3aM8NivfHkZgMFK2mY",
-      "image_credit": "Mortgage News Daily",
-      "news": [
-        {
-          "url": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12012026",
-          "title": "Mortgage Rates Jump Higher",
-          "publisher": "Mortgage News Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmjtScukkrsD0TAovW7Xi6Xqhu7CXs_heEX5h2W-9jH3aM8NivfHkZgMFK2mY"
-        },
-        {
-          "url": "https://fortune.com/2026/11/28/housing-market-outlook-zillow-30-year-fixed-mortgage-rates-7-percent-mid-2027/",
-          "title": "Housing market outlook: Zillow says mortgage rates will stay above 7% until at least mid-2027",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh2maXHhX9HoAm2QLA6ay7dJYOp4Xl1W512_wqJyWo_x37q3-96pPj5SDsNPA"
-        },
-        {
-          "url": "https://www.noradarealestate.com/blog/todays-mortgage-rates-december-1-2026-update/",
-          "title": "Today’s Mortgage Rates, December 1: 30-Year Rate Down 13 Basis Points",
-          "publisher": "Norada Real Estate Investments",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKoO5zsRILo1IGAeFrZc8K4oKoS36-7NLfuZ9Lvk_7mFoLqzPSUlHpcxBvPDM"
-        }
-      ]
-    },
-    {
-      "query": "singapore airlines",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T06:50:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/business/airlines/singapore-airlines-to-invest-up-to-940-7m-in-struggling-air-india-98921a2e",
-        "https://www.scmp.com/news/asia/southeast-asia/article/3376548/singapore-airlines-pumps-us93558-million-air-india-prop-carrier",
-        "https://www.reuters.com/world/india/singapore-airlines-inject-up-936-million-into-air-india-maintain-stake-2026-12-01/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKMUaJZ2Hjciu5ULGDMZRrJOgzmriDAvU6LnRfVKchqNy-_R56VpEaab-m6hk",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/business/airlines/singapore-airlines-to-invest-up-to-940-7m-in-struggling-air-india-98921a2e",
-          "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKMUaJZ2Hjciu5ULGDMZRrJOgzmriDAvU6LnRfVKchqNy-_R56VpEaab-m6hk"
-        },
-        {
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376548/singapore-airlines-pumps-us93558-million-air-india-prop-carrier",
-          "title": "Singapore Airlines pumps US$935.58 million into Air India to prop up carrier",
-          "publisher": "South China Morning Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRXF1R9YkYYR3tDtpXv_mWBwzPfcVw-Irvoz0E9IPUnzuo-2AMLVOtERkoX6Q"
-        },
-        {
-          "url": "https://www.reuters.com/world/india/singapore-airlines-inject-up-936-million-into-air-india-maintain-stake-2026-12-01/",
-          "title": "Singapore Airlines backs Air India with up to $936 million capital injection",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa9GfJDMfvn7MSaXuiLG9rM9Wqo-wvhcwK1dVXk_Eo3-S2F3WMHTB9illj5h8"
-        }
-      ]
-    },
-    {
-      "query": "salli newman",
-      "approx_searches": "100+",
-      "published_at": "2026-12-02T06:50:00Z",
-      "related_news_urls": [
-        "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
-        "https://deadline.com/2026/11/salli-newman-hunting-wives-tribute-1237234359/",
-        "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
-          "title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew"
-        },
-        {
-          "url": "https://deadline.com/2026/11/salli-newman-hunting-wives-tribute-1237234359/",
-          "title": "‘The Hunting Wives’ Pays Tribute To Lionsgate Exec Salli Newman",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQsY020PGH-Z_iny3PaBdN5mZo_7qL_iyVEantb_rr731Q9MlF3jZM3ZAgOmY"
-        },
-        {
-          "url": "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead",
-          "title": "Netflix star dies mid-shoot as show pays devastating tribute",
-          "publisher": "Daily Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwNo5WD49sxTc4AxLP1crFUAIEdRr6BXSzEEZB1lFKnTnEcQ2QKzYBJy1j1yA"
-        }
-      ]
-    },
-    {
-      "query": "yaroslav amosov",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T06:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/ian-machado-garry-says-yaroslav-045131493.html",
-        "https://www.mmafighting.com/ufc/524067/ian-machado-garry-defends-himself-over-criticism-for-islam-makhachev-loss-i-can-respect-someone-and-break-their-face",
-        "https://www.sherdog.com/news/news/Ian-Garry-claims-UFC-didnt-want-him-to-ruin-Michael-Morales-stardom-203811"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqc7iCG9UtoBwVPsPAlksnupcChcL1eUWK5V_NAIThAAFFKhQrBJV4ZiUsAeo",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/ian-machado-garry-says-yaroslav-045131493.html",
-          "title": "Ian Machado Garry Says Yaroslav Amosov Has a Padded Record",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqc7iCG9UtoBwVPsPAlksnupcChcL1eUWK5V_NAIThAAFFKhQrBJV4ZiUsAeo"
-        },
-        {
-          "url": "https://www.mmafighting.com/ufc/524067/ian-machado-garry-defends-himself-over-criticism-for-islam-makhachev-loss-i-can-respect-someone-and-break-their-face",
-          "title": "Ian Machado Garry defends himself over criticism for Islam Makhachev loss: ‘I can respect someone and break their face’",
-          "publisher": "MMA Fighting",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRM5md4Hu3LyaCJ2Xakxjq7nQmp0SHiYTltFyESyrwCITQuDH29REh4ZXGgtGE"
-        },
-        {
-          "url": "https://www.sherdog.com/news/news/Ian-Garry-claims-UFC-didnt-want-him-to-ruin-Michael-Morales-stardom-203811",
-          "title": "Ian Garry claims UFC didn't want him to ruin Michael Morales' stardom",
-          "publisher": "Sherdog",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAABsHGnvs9gq3JGoG3Sdxyu5lhOwgAHpFPFXOnc4hFUJ2wExYmPQ_1ScFFLU"
         }
       ]
     }
