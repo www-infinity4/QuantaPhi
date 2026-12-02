@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T21:01:53.062029Z",
+  "checked_at": "2026-12-02T21:34:29.546430Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "liverpool vs",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-02T21:20:00Z",
+      "related_news_urls": [
+        "https://www.skysports.com/football/live-blog/13618447/liverpool-vs-sunderland-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+        "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
+        "https://www.si.com/soccer/liverpool-vs-sunderland-predictions-12-2-26"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGOQvs6c7sSZx73Ooldr6Zq3fG7LbMwS6yMwbQY4IGL8DMqOdsRXssouYqqdA",
+      "image_credit": "Sky Sports",
+      "news": [
+        {
+          "url": "https://www.skysports.com/football/live-blog/13618447/liverpool-vs-sunderland-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+          "title": "Liverpool vs Sunderland LIVE! Premier League score updates, news, prediction, lineups and how to watch or stream",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGOQvs6c7sSZx73Ooldr6Zq3fG7LbMwS6yMwbQY4IGL8DMqOdsRXssouYqqdA"
+        },
+        {
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-sunderland",
+          "title": "Team news: Confirmed Liverpool line-up v Sunderland",
+          "publisher": "Liverpool FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYoKCy1mUBsgKqm_iEoNlPjP5ibQNc-ELYm-rqXoCcpzzt1pJCF8qcacS-z-A"
+        },
+        {
+          "url": "https://www.si.com/soccer/liverpool-vs-sunderland-predictions-12-2-26",
+          "title": "Liverpool vs. Sunderland Predictions: Visitors Up Against It at Anfield",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSfKUh2Ga6Sz6Fa9kD-p3zCpPbGjXJAR8nBFKasfrKCIHXLtCyPtKizLYhon4"
+        }
+      ]
+    },
+    {
+      "query": "now stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T21:20:00Z",
+      "related_news_urls": [
+        "https://www.businesswire.com/news/home/20261201679729/en/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS",
+        "https://www.forbes.com/sites/jonmarkman/2026/12/02/aws-gives-ai-agents-their-own-ids-to-get-them-out-of-the-pilot-stage/",
+        "https://seekingalpha.com/news/4678794-servicenow-seen-benefiting-from-aws-partnership-for-ai-agent-governance-jpmorgan"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbVbIsyC0AFsN4amAhhqp4aNKAEW27UUe_hSoLxA7phB1_fNvxTwg2bs0DWBA",
+      "image_credit": "Business Wire",
+      "news": [
+        {
+          "url": "https://www.businesswire.com/news/home/20261201679729/en/ServiceNow-brings-real-time-governance-and-management-to-AI-agents-built-on-AWS",
+          "title": "ServiceNow brings real-time governance and management to AI agents built on AWS",
+          "publisher": "Business Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbVbIsyC0AFsN4amAhhqp4aNKAEW27UUe_hSoLxA7phB1_fNvxTwg2bs0DWBA"
+        },
+        {
+          "url": "https://www.forbes.com/sites/jonmarkman/2026/12/02/aws-gives-ai-agents-their-own-ids-to-get-them-out-of-the-pilot-stage/",
+          "title": "AWS Gives AI Agents Their Own IDs To Get Them Out Of The Pilot Stage",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmn5XHhAbgH35rHERmltmrkYkdQHI7tN0_58EWJVC7YmZZJUeEuYk29tLWpH4"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4678794-servicenow-seen-benefiting-from-aws-partnership-for-ai-agent-governance-jpmorgan",
+          "title": "ServiceNow seen benefiting from AWS partnership for AI Agent governance: JPMorgan (NOW:NYSE)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2YUnDNYIN0lOZ4bM7UHa_1tGXNg7g72E6Wa0TDU3dmBTZUFMfiFDlKcxvnyM"
+        }
+      ]
+    },
+    {
+      "query": "raphinha",
+      "approx_searches": "500+",
+      "published_at": "2026-12-02T21:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50661968/barcelona-atletico-madrid-raphinha-julian-alvarez",
+        "https://www.goal.com/en/news/atletico-president-ahead-of-barcelona-clash-alvarez-matter-is-closed-and-var-officials-create-problems/blt6c928118680a531b",
+        "https://twaslnews1.twaslnews.com/8704675/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjxNJGbarS7osvNnwd788Zrgvbl_tHiWJRh_19O9GBBe6EUb1lXGODL1IhcC8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50661968/barcelona-atletico-madrid-raphinha-julian-alvarez",
+          "title": "How Raphinha made Barcelona fans forget about Atlético Madrid's Julián Álvarez",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjxNJGbarS7osvNnwd788Zrgvbl_tHiWJRh_19O9GBBe6EUb1lXGODL1IhcC8"
+        },
+        {
+          "url": "https://www.goal.com/en/news/atletico-president-ahead-of-barcelona-clash-alvarez-matter-is-closed-and-var-officials-create-problems/blt6c928118680a531b",
+          "title": "Atletico president ahead of Barcelona clash: Alvarez matter is closed and VAR officials create problems!",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1aBPbpC1TojJeCoNsQo0idbVcontTVrGT0HEtzHP8PW4iUeEiWI1hpaC3Mrw"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/8704675/",
+          "title": "“Even I didn’t expect that!”: Flick reveals the surprise that changed Barcelona’s plans",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3QJAAYwmlLuAAzkabQjKI5fZbUzarXijJ97LeIz0DEVUZL3-0h-RWdyvOxzM"
+        }
+      ]
+    },
+    {
+      "query": "crm stock",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T21:00:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+        "https://www.barrons.com/articles/salesforce-earnings-stock-price-71e52a28",
+        "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0D4TIWTgNdyXpOnVsCky3swB7_yZiDY8tEh7Wb1SbDCZ7nwLLLwiT4ur81Tg",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+          "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0D4TIWTgNdyXpOnVsCky3swB7_yZiDY8tEh7Wb1SbDCZ7nwLLLwiT4ur81Tg"
+        },
+        {
+          "url": "https://www.barrons.com/articles/salesforce-earnings-stock-price-71e52a28",
+          "title": "Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKifly4CY70qYsOkGbATemD3Rz3zD2m13Tqz2BgIXTwFaC-vYnKk6pLr-dKWI"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
+          "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5b7sYn7m1FFdXIOGV3yuZxDjvFaI9mAwACXfwk2MgsKJvIrtjJwVeuzlBzeI"
+        }
+      ]
+    },
+    {
+      "query": "snow stock",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T21:00:00Z",
+      "related_news_urls": [
+        "https://www.barrons.com/articles/snowflake-stock-earnings-breakout-69f87eef",
+        "https://www.cnbc.com/video/2026/12/02/options-action-snowflake-reports-after-bell.html",
+        "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZixBy2NDrvoY7iOgwOJQG4ubpsI9eUTmD4eVxBURtzRR1Hj1zCAda6wvhdZ4",
+      "image_credit": "Barron's",
+      "news": [
+        {
+          "url": "https://www.barrons.com/articles/snowflake-stock-earnings-breakout-69f87eef",
+          "title": "Snowflake Stock Is Primed for a Breakout After Earnings, Analysts Say",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZixBy2NDrvoY7iOgwOJQG4ubpsI9eUTmD4eVxBURtzRR1Hj1zCAda6wvhdZ4"
+        },
+        {
+          "url": "https://www.cnbc.com/video/2026/12/02/options-action-snowflake-reports-after-bell.html",
+          "title": "Options Action: Snowflake reports after bell",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ24Qv0RJNAAwaSKrjk36a2bhbhaUoBbuhlFnhERLRxA576TgYfJRlptf2tTuA"
+        },
+        {
+          "url": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983",
+          "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+          "publisher": "MarketWatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr7nuP7ZY7UtwWp1wexjrsAXISKz04IFH10gcIDePpDnkX77bFlD3XhqYGEcE"
+        }
+      ]
+    },
+    {
+      "query": "taylor swift sherry lansing leadership award",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T21:00:00Z",
+      "related_news_urls": [
+        "https://www.elle.com/culture/celebrities/a74591210/taylor-swift-wedding-rings-bejeweled-minidress-la-event/",
+        "https://www.eonline.com/news/1438547/taylor-swift-steps-out-in-new-hairstyle-at-women-in-entertainment-gala-2026",
+        "https://www.hollywoodreporter.com/news/general-news/sherry-lansing-taylor-swift-thr-women-in-entertainment-gala-1236767778/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRgRQBYifLdnaw2dbffgK8RTWmAPP0-WEbkSmYChgpWKVIkm6uH_828h5EidY",
+      "image_credit": "ELLE",
+      "news": [
+        {
+          "url": "https://www.elle.com/culture/celebrities/a74591210/taylor-swift-wedding-rings-bejeweled-minidress-la-event/",
+          "title": "Taylor Swift Shows Off Her Wedding Rings in a Bejeweled Minidress at a Women in Entertainment Event in L.A.",
+          "publisher": "ELLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRgRQBYifLdnaw2dbffgK8RTWmAPP0-WEbkSmYChgpWKVIkm6uH_828h5EidY"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438547/taylor-swift-steps-out-in-new-hairstyle-at-women-in-entertainment-gala-2026",
+          "title": "Taylor Swift Puts New Hairstyle on Display at Women in Entertainment Gala",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJa6bEryrzR_v5zW9oMpRirfzl_2TrTkbIqqSBejg8qT-MbQ5OyILHcFMasrU"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/news/general-news/sherry-lansing-taylor-swift-thr-women-in-entertainment-gala-1236767778/",
+          "title": "Sherry Lansing Recalls the Moment She Recognized Taylor Swift’s “Enormous Heart” at THR’s Women in Entertainment Gala",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRkgy8YpcIQAqCo9TL2QINqW2NQtHrzVis-UWH1M6i0i7vXNhwGU2JBORvAuM"
+        }
+      ]
+    },
+    {
+      "query": "fcb",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T21:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/mr-lamine-yamal-brutally-mocks-095856246.html",
+        "https://www.goal.com/en/news/yamal-mocks-real-madrid-fans-with-a-provocative-question/blt315316ff3e631f31",
+        "https://m.dongqiudi.com/en/news/301506"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOKAF7BZkrVDptEw2Xb-XhixMp4-Vl4tW-l2LLqsPvjFY448gNbcnrBWRSqvw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/mr-lamine-yamal-brutally-mocks-095856246.html",
+          "title": "'Mr Who?' - Lamine Yamal brutally mocks Real Madrid fans after inspiring Barcelona to dominant Deportivo victory",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOKAF7BZkrVDptEw2Xb-XhixMp4-Vl4tW-l2LLqsPvjFY448gNbcnrBWRSqvw"
+        },
+        {
+          "url": "https://www.goal.com/en/news/yamal-mocks-real-madrid-fans-with-a-provocative-question/blt315316ff3e631f31",
+          "title": "Yamal mocks Real Madrid fans with a provocative question",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYVxDGADaNvrVpZmnkftCJxqkcKKyFCslO-BY9sTnhl3oYP7wo8Y8wT1Drgpo"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/301506",
+          "title": "Lamine Yamal and Alavés post \"Mr. Who?\" to mock Real Madrid fans",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2yEzOCPR-CC1ff1kKp6N_k4UAcPIDIvN-JhN3vxVuxCR9uZAx9Aqv7DhJi2w"
+        }
+      ]
+    },
+    {
+      "query": "man u",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T20:50:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt",
+        "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t",
+        "https://www.bbc.com/sport/football/live/cmlyw1l747jgt"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ60FRhQpQ59dmuzWxdTHiULyenQAARPYZdLQOUTSBB9tqEQQ3LeVf836bAD_g",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt",
+          "title": "Premier League: Man City win, Man Utd trail Newcastle, Arsenal and Everton lead",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ60FRhQpQ59dmuzWxdTHiULyenQAARPYZdLQOUTSBB9tqEQQ3LeVf836bAD_g"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cxlyl9ndzdz9t",
+          "title": "Liverpool vs Sunderland: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRJg9y0ZeCH9ZOcoIX65z3X27R4sSsB2Sn0lHJ6MdUHuNfSzXJl5-5pzp5XIw"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cmlyw1l747jgt",
+          "title": "Man City 2-0 Leeds: Enzo Fernandez and Erling Haaland score to end City's winless run",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVZk_mCEtZwq-S6lIL6ts1ogLJ9Zi0SST4yBYxtO56sGv--Ys_Ri8z1mOkM2w"
+        }
+      ]
+    },
+    {
+      "query": "barcelona vs",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-02T20:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/crp3ev58j54lt",
+        "https://www.nytimes.com/athletic/7828078/2026/12/02/barcelona-atletico-madrid-real-madrid-la-liga/",
+        "https://www.oregonlive.com/tv/2026/12/barcelona-vs-atletico-madrid-how-to-watch-la-liga-soccer-streaming-live-for-free-today.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/crp3ev58j54lt",
+          "title": "Barcelona vs Atlético Madrid: Spanish La Liga stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7828078/2026/12/02/barcelona-atletico-madrid-real-madrid-la-liga/",
+          "title": "Should Barcelona fear Atletico more than Real Madrid? - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuUd2PLDVGycp4IlfAfxzpndQw-9xhrXX_E7ePU_rJn03KHSNSxHt8tgGkhdM"
+        },
+        {
+          "url": "https://www.oregonlive.com/tv/2026/12/barcelona-vs-atletico-madrid-how-to-watch-la-liga-soccer-streaming-live-for-free-today.html",
+          "title": "Barcelona vs. Atlético Madrid: How to watch La Liga soccer streaming live for free today",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGx1WVgSCiw3LdFt4tCHYHgA8hsvgpO12Wl2m4CDlpRYNPi-QGv0-i6gkNkMI"
+        }
+      ]
+    },
     {
       "query": "barca vs",
       "approx_searches": "2000+",
@@ -38,321 +353,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCnUJlsGFJVCij_BSxNrZdwTI9HIIJRR3gm89zehVGuWG4IyX7HEcZYCN6kGs"
-        }
-      ]
-    },
-    {
-      "query": "como",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T20:40:00Z",
-      "related_news_urls": [
-        "https://es.rollingstone.com/critica-como-tener-amante-y-no-morir-en-el-intento/",
-        "https://www.bolivia.com/cine/como-tener-un-amante-y-no-morir-en-el-intento-12415",
-        "https://www.abc.es/cultura/arte/arte-hispano-acapara-miradas-comienzo-feria-art-20261202040920-nt.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU3Un4F_cIoA3FBjBdsmY7STrXTFGmHpVkfUnVBsgqrfHxrn2UVKhZ1PKtJhU",
-      "image_credit": "Rolling Stone en Español",
-      "news": [
-        {
-          "url": "https://es.rollingstone.com/critica-como-tener-amante-y-no-morir-en-el-intento/",
-          "title": "Crítica: ¿Cómo tener amante y no morir en el intento?",
-          "publisher": "Rolling Stone en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU3Un4F_cIoA3FBjBdsmY7STrXTFGmHpVkfUnVBsgqrfHxrn2UVKhZ1PKtJhU"
-        },
-        {
-          "url": "https://www.bolivia.com/cine/como-tener-un-amante-y-no-morir-en-el-intento-12415",
-          "title": "Cómo Tener un Amante y no Morir en el Intento",
-          "publisher": "Bolivia.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoZ4zpEZqcGUPPMGWYs1xB9VAdWME-yUpHwmRXJk0pGxSm9feG7diNvftFoLk"
-        },
-        {
-          "url": "https://www.abc.es/cultura/arte/arte-hispano-acapara-miradas-comienzo-feria-art-20261202040920-nt.html",
-          "title": "El arte hispano acapara las miradas en el comienzo de la feria Art Miami en EE.UU.",
-          "publisher": "ABC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu_A4ddB0UjYJLXBY46cR5kVkOT7Doy57p2Z8HEmuHXKjHAi0mQwcvKDWtyCI"
-        }
-      ]
-    },
-    {
-      "query": "meghan mccain",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T20:40:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/02/meghan-mccain-savannah-guthrie-macys-thanksgiving-parade-citizen-mccain/93049844007/",
-        "https://thehill.com/blogs/in-the-know/6254235-meghan-mccain-savannah-guthrie-thanksgiving-parade-criticism/",
-        "https://pagesix.com/2026/12/02/entertainment/meghan-mccain-under-fire-for-hurtful-comments-about-savannah-guthries-weird-dancing-amid-mom-nancys-disappearance/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh9xvZSnXKIU1l5REUzd19V2Xmz0trzdqUQ88uBvyzAAJl5MD7ptyPn1PLbBg",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/02/meghan-mccain-savannah-guthrie-macys-thanksgiving-parade-citizen-mccain/93049844007/",
-          "title": "Meghan McCain criticizes Savannah Guthrie for Thanksgiving parade appearance",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh9xvZSnXKIU1l5REUzd19V2Xmz0trzdqUQ88uBvyzAAJl5MD7ptyPn1PLbBg"
-        },
-        {
-          "url": "https://thehill.com/blogs/in-the-know/6254235-meghan-mccain-savannah-guthrie-thanksgiving-parade-criticism/",
-          "title": "Meghan McCain takes aim at Savannah Guthrie for dancing at Thanksgiving parade",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgXpGd7tkJHu8vgUs3VnRx4thz8BAUjFMmXZufitSxOgNgOZ3FRX4sgRUAN8I"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/02/entertainment/meghan-mccain-under-fire-for-hurtful-comments-about-savannah-guthries-weird-dancing-amid-mom-nancys-disappearance/",
-          "title": "Meghan McCain slammed for 'cruel' comments about Savannah Guthrie’s ‘weird’ dancing amid mom Nancy's disappearance",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIATOVRYMCLth_EaD7EOsKsM_6LYNDUuJg1dNRRWvqMS1jbVmLl-lIfkjEWcM"
-        }
-      ]
-    },
-    {
-      "query": "epl",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-02T20:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/articles/cqm2jv435g2po",
-        "https://www.espn.com/soccer/story/_/id/50663028/leny-yoro-man-united-red-card-liverpool-kmi-refereeing",
-        "https://www.nytimes.com/athletic/7830496/2026/12/02/leny-yoro-red-card-manchester-united-liverpool/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfDzuZydV2VkAR-i9VEg5DMDvR4nKnX1oYjmDcso896jKmRyn7KPPxyP3E0h4",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/articles/cqm2jv435g2po",
-          "title": "Leny Yoro red card: Premier League Key Match Incidents Panel backs decision",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfDzuZydV2VkAR-i9VEg5DMDvR4nKnX1oYjmDcso896jKmRyn7KPPxyP3E0h4"
-        },
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50663028/leny-yoro-man-united-red-card-liverpool-kmi-refereeing",
-          "title": "Leny Yoro red card against Liverpool was correct - Key Match Incidents panel",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLjf02mIVQk7IBOL2aQQJaRtpnUt3-6q-47qMp4-hSMun-h-W7mCyNEZTvZyA"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7830496/2026/12/02/leny-yoro-red-card-manchester-united-liverpool/",
-          "title": "Premier League panel backs Leny Yoro red card after FA overturn ban",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmFWFjhz6zGW5QlJA-26FdNkeCvo5y2BenfDKnChVqDhur-9dcxJBJQ1D9mko"
-        }
-      ]
-    },
-    {
-      "query": "barcelona schedule",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T20:20:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/liveblogs/25540055-live-updates-scores-highlights-and-standings-europes-top-leagues-1202",
-        "https://www.voiceofemirates.com/en/sport/2026/12/02/todays-match-schedule-and-broadcast-channels-barcelona-clashes-with-atletico-madrid-and-real-madrid-faces-real-sociedad/",
-        "https://sport.news.am/eng/news/170628/matches-of-the-day.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjnHtr3VkvUDFWPlA61PlrG-6dXsBfuHIVlJ8yJKabWkNK4QRzrlJQlYewUtQ",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/liveblogs/25540055-live-updates-scores-highlights-and-standings-europes-top-leagues-1202",
-          "title": "Live Updates, Scores, Highlights and Standings From Europe's Top Leagues (12/02)",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjnHtr3VkvUDFWPlA61PlrG-6dXsBfuHIVlJ8yJKabWkNK4QRzrlJQlYewUtQ"
-        },
-        {
-          "url": "https://www.voiceofemirates.com/en/sport/2026/12/02/todays-match-schedule-and-broadcast-channels-barcelona-clashes-with-atletico-madrid-and-real-madrid-faces-real-sociedad/",
-          "title": "Today's match schedule and broadcast channels: Barcelona clashes with Atletico Madrid, and Real Madrid faces Real Sociedad",
-          "publisher": "صوت الإمارات",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5eHAGeBsKpQRHYtrEy3h8KBKES7_l72fX1nvpsHJpiejpxWFeSrkPJsaTsvE"
-        },
-        {
-          "url": "https://sport.news.am/eng/news/170628/matches-of-the-day.html",
-          "title": "Matches of the day",
-          "publisher": "NEWS.am Sport - Ամենը՝ սպորտի մասին",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUEAcS1BoK3Q_T4D9UTDAgAN9D_42_wWfYENX_lmAw25jUd5uxv7z8E2DFGVc"
-        }
-      ]
-    },
-    {
-      "query": "jørgen watne frydnes",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T20:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-        "https://www.usnews.com/news/world/articles/2026-12-02/nobel-peace-prize-body-chief-will-not-get-new-term-norways-labour-party-says-days-before-ceremony",
-        "https://www.ndtv.com/world-news/nobel-peace-prize-panel-chief-jorgen-watne-frydnes-to-be-fired-he-once-drew-donald-trumps-wrath-12409356"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1N7mvupSW7hpWJaBvbs9J1PaLsjp2eVCvVerVGRhtUu_MBKoNU0icugqFM6E",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-          "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1N7mvupSW7hpWJaBvbs9J1PaLsjp2eVCvVerVGRhtUu_MBKoNU0icugqFM6E"
-        },
-        {
-          "url": "https://www.usnews.com/news/world/articles/2026-12-02/nobel-peace-prize-body-chief-will-not-get-new-term-norways-labour-party-says-days-before-ceremony",
-          "title": "Nobel Peace Prize Body Chief Will Not Get New Term, Norway's Labour Party Says Days Before Ceremony",
-          "publisher": "U.S. News & World Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwhmy-u8Ma_9VRg-x93C4CIM9N-RriIBKr4A_nJ2rT1F_ZPEgYZUdcHGq7org"
-        },
-        {
-          "url": "https://www.ndtv.com/world-news/nobel-peace-prize-panel-chief-jorgen-watne-frydnes-to-be-fired-he-once-drew-donald-trumps-wrath-12409356",
-          "title": "Nobel Peace Prize Panel Chief To Be Fired. He Once Drew Trump's Wrath",
-          "publisher": "NDTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-vW9dsu9NnXSvapx2LbkvSK4qi-hjGJ30jI1GFMcpGpuYXoCCR-7XqrkRWdc"
-        }
-      ]
-    },
-    {
-      "query": "pink and carey hart",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T20:20:00Z",
-      "related_news_urls": [
-        "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
-        "https://extratv.com/2026/12/02/pink-and-carey-hart-split-after-20-years-of-marriage-report/",
-        "https://people.com/pink-carey-hart-marriage-done-months-after-separation-source-exclusive-12295245"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF42dqOfjAp6Ck7QVHtxW1jcGlWEGvjW9abkBS6y9p6UzN0aAAcadpobnH0zg",
-      "image_credit": "Page Six",
-      "news": [
-        {
-          "url": "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
-          "title": "Exclusive | Pink’s husband Carey Hart spotted on private, members-only dating app months after divorce rumors",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF42dqOfjAp6Ck7QVHtxW1jcGlWEGvjW9abkBS6y9p6UzN0aAAcadpobnH0zg"
-        },
-        {
-          "url": "https://extratv.com/2026/12/02/pink-and-carey-hart-split-after-20-years-of-marriage-report/",
-          "title": "Pink & Carey Hart Have Split, Divorce Is Already 'Basically Settled' (Report)",
-          "publisher": "Extra",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGGgUb_XTHYYbRumIuHqLct9myCXMnJbjPFypxAfGz-WduLXlEd30A77y7Ak8"
-        },
-        {
-          "url": "https://people.com/pink-carey-hart-marriage-done-months-after-separation-source-exclusive-12295245",
-          "title": "Pink and Carey Hart’s Marriage Is ‘Done’ 9 Months After Separation: Source (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNNrxWiCsHCnGXrrW2cYoltpy11uAYBPJgZUE-6PKPtThiU09-D9VpOA6N-RQ"
-        }
-      ]
-    },
-    {
-      "query": "pl",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T20:10:00Z",
-      "related_news_urls": [
-        "https://pwm.com.pl/pl/wypozyczenia/szczegoly/9000234%2Cpolska-muzyka-najnowsza-w-grudniu-premiery-w-bydgoszczy-lodzi-warszawie-i-chicago.html",
-        "https://e-teatr.pl/lodz-prawykonanie-utworu-na-ajaeng-zygmunta-krauzego-w-filharmonii-lodzkiej-74583",
-        "https://www.e-kalejdoskop.pl/muzyka-a212/improwizacja-na-ajaeng-r15274"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgjz7kP3QDkPjGCZ8lXFwEQMUfFurGlI3yp2oLyxaeo2jSO4qzwD-cjO5T1-0",
-      "image_credit": "PWM - Polskie Wydawnictwo Muzyczne",
-      "news": [
-        {
-          "url": "https://pwm.com.pl/pl/wypozyczenia/szczegoly/9000234%2Cpolska-muzyka-najnowsza-w-grudniu-premiery-w-bydgoszczy-lodzi-warszawie-i-chicago.html",
-          "title": "Polska Muzyka Najnowsza W Grudniu. Premiery W Bydgoszczy, Łodzi, Warszawie I Chicago.",
-          "publisher": "PWM - Polskie Wydawnictwo Muzyczne",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgjz7kP3QDkPjGCZ8lXFwEQMUfFurGlI3yp2oLyxaeo2jSO4qzwD-cjO5T1-0"
-        },
-        {
-          "url": "https://e-teatr.pl/lodz-prawykonanie-utworu-na-ajaeng-zygmunta-krauzego-w-filharmonii-lodzkiej-74583",
-          "title": "Łodź. Prawykonanie utworu na ajaeng Zygmunta Krauzego w Filharmonii Łódzkiej",
-          "publisher": "Teatr w Polsce",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR8U-bqCliumNkkRaA-M5RgH6zCmdhU0kfsKFXRU37k0fzc7ak270FsL-KDfw"
-        },
-        {
-          "url": "https://www.e-kalejdoskop.pl/muzyka-a212/improwizacja-na-ajaeng-r15274",
-          "title": "Improwizacja na ajaeng",
-          "publisher": "e-kalejdoskop",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSh6VdeZMn3U75HV8mpvbqppSqhvgkGmbtFGufyxDyZ_gxvNn3EXTViqqmnVrc"
-        }
-      ]
-    },
-    {
-      "query": "st. charles football residency violation",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T20:10:00Z",
-      "related_news_urls": [
-        "https://www.wusa9.com/article/sports/high-school/st-charles-high-school-football-team-forfeits-state-championship-varsity-player-wasnt-eligible-to-compete/65-79f2adcb-3f42-422f-8235-9884ac9265f9",
-        "https://www.fredericknewspost.com/sports/level/high_school/state-final-shocker-oakdale-vaults-into-3a-football-title-game-vs-linganore-st-charles-forfeits/article_fc96ee0a-4bda-5e2f-b790-497823de356e.html",
-        "https://www.baltimoresun.com/2026/12/02/st-charles-football-forfeits-maryland-class-3a-championship-game-oakdale-in/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvUp1Eur1nLla1MstE5Z52Y6kvMBtEh2Kf9lasE-2HdcYDkTcAusBGux4-2Is",
-      "image_credit": "WUSA9",
-      "news": [
-        {
-          "url": "https://www.wusa9.com/article/sports/high-school/st-charles-high-school-football-team-forfeits-state-championship-varsity-player-wasnt-eligible-to-compete/65-79f2adcb-3f42-422f-8235-9884ac9265f9",
-          "title": "St. Charles High School football team forfeits state championship after finding varsity player wasn't eligible to compete",
-          "publisher": "WUSA9",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvUp1Eur1nLla1MstE5Z52Y6kvMBtEh2Kf9lasE-2HdcYDkTcAusBGux4-2Is"
-        },
-        {
-          "url": "https://www.fredericknewspost.com/sports/level/high_school/state-final-shocker-oakdale-vaults-into-3a-football-title-game-vs-linganore-st-charles-forfeits/article_fc96ee0a-4bda-5e2f-b790-497823de356e.html",
-          "title": "State final shocker: Oakdale vaults into 3A football title game vs. Linganore; St. Charles forfeits spot due to ineligible player",
-          "publisher": "The Frederick News-Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0ql4QUVN56jFJxb4l9kDp2S-7Zuv0mfOIYjMzfxaVNkflY6jsPTczsveX8eM"
-        },
-        {
-          "url": "https://www.baltimoresun.com/2026/12/02/st-charles-football-forfeits-maryland-class-3a-championship-game-oakdale-in/",
-          "title": "St. Charles football forfeits spot in 3A state final; Oakdale to face Linganore",
-          "publisher": "Baltimore Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIFhtXGJJSi-1Vj_UcdDwgkK1NCl1jj2EkLmWG0W2aIuXPN5biKGfHwNtNjNc"
-        }
-      ]
-    },
-    {
-      "query": "real sociedad vs real madrid standings",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-02T20:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/team-stats/_/gameId/401936398/league/esp.copa_del_rey",
-        "https://www.espn.com/soccer/team-stats/_/gameId/401879217/league/eng.1",
-        "https://www.espn.com/soccer/team-stats/_/gameId/401936416/league/esp.copa_del_rey"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ0WaOv0neGJSZ5_BAealSkaih-RmonSSvk_WnaDqHjXO13w87mxp2x58BgrM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401936398/league/esp.copa_del_rey",
-          "title": "Sestao vs. Villarreal (Dec 2, 2026) Team Stats",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ0WaOv0neGJSZ5_BAealSkaih-RmonSSvk_WnaDqHjXO13w87mxp2x58BgrM"
-        },
-        {
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401879217/league/eng.1",
-          "title": "Newcastle vs. Man Utd (Dec 2, 2026) Team Stats",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTP-gHAruiyTdYSzvQAEDikpulwRRV-UbTBvPBWdeUbHzBzRO3cMIK1o2Er1oM"
-        },
-        {
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401936416/league/esp.copa_del_rey",
-          "title": "Arosa vs. Celta Vigo (Dec 2, 2026) Team Stats",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAzZarJzaKq9f7mMX03oP4uYulBKTPsyB0i1FPM-qFy4N4Xri3HuJlefNHFXE"
         }
       ]
     }
