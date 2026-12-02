@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T09:01:41.721588Z",
+  "checked_at": "2026-12-02T09:38:14.133656Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "australia vs england",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T08:30:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live",
+        "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
+        "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_4xyqh6r2yCAesEq9ihuBz6vx1lmoqZkKo0ix_ixbIlddh3_sDLacQPAtl0s",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live",
+          "title": "Australia v England: fifth and final men’s T20 cricket international – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_4xyqh6r2yCAesEq9ihuBz6vx1lmoqZkKo0ix_ixbIlddh3_sDLacQPAtl0s"
+        },
+        {
+          "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
+          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPqLishvYgiI_7W4pkgo4yBfkbn3S-j7GSAERQzSq8WVieZ6rfWTfWFGbbeyw"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series",
+          "title": "Marsh wins toss, Australia bats 1st in Game 5 after England clinches T20 cricket series",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+        }
+      ]
+    },
     {
       "query": "erin andrews tom brady",
       "approx_searches": "1000+",
@@ -77,43 +112,8 @@
       ]
     },
     {
-      "query": "aus vs eng",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T08:10:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live",
-        "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
-        "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_4xyqh6r2yCAesEq9ihuBz6vx1lmoqZkKo0ix_ixbIlddh3_sDLacQPAtl0s",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/sport/live/2026/dec/02/australia-v-england-fifth-and-final-mens-t20-cricket-international-live",
-          "title": "Australia v England: fifth and final men’s T20 cricket international – live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_4xyqh6r2yCAesEq9ihuBz6vx1lmoqZkKo0ix_ixbIlddh3_sDLacQPAtl0s"
-        },
-        {
-          "url": "https://www.cricinfo.com/story/sam-curran-hails-special-performance-after-henry-crocombe-final-over-heroics-1564686",
-          "title": "Curran hails 'special' performance after Crocombe final-over heroics",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPqLishvYgiI_7W4pkgo4yBfkbn3S-j7GSAERQzSq8WVieZ6rfWTfWFGbbeyw"
-        },
-        {
-          "url": "https://www.foxsports.com/articles/soccer/marsh-wins-toss-australia-bats-1st-in-game-5-after-england-clinches-t20-cricket-series",
-          "title": "Marsh wins toss, Australia bats 1st in Game 5 after England clinches T20 cricket series",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
-        }
-      ]
-    },
-    {
       "query": "kevin porter jr",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-02T08:10:00Z",
       "related_news_urls": [
         "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html",
@@ -187,8 +187,8 @@
       "published_at": "2026-12-02T07:30:00Z",
       "related_news_urls": [
         "https://www.forbes.com/sites/monicamercuri/2026/11/30/spotify-wrapped-2026-is-likely-dropping-this-week-heres-when/",
-        "https://www.imdb.com/news/ni66134851/",
-        "https://time.com/partner-content/prediction-markets/spotify-wrapped-release-date-top-song-predictions/"
+        "https://time.com/partner-content/prediction-markets/spotify-wrapped-release-date-top-song-predictions/",
+        "https://www.imdb.com/news/ni66134851/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFOFK_F0yAd53eXtPzsUHKrtzsWqhkNC0kNWrHUoIjAC-diVUBwzuD-cSlijE",
       "image_credit": "Forbes",
@@ -201,18 +201,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFOFK_F0yAd53eXtPzsUHKrtzsWqhkNC0kNWrHUoIjAC-diVUBwzuD-cSlijE"
         },
         {
-          "url": "https://www.imdb.com/news/ni66134851/",
-          "title": "Spotify Wrapped 2026 Release: When Is It Coming Out? Spotify Says It ‘Drops Soon’",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkIseDUQyZZYBsggScdEevGFElqd2b5abiiBCk0oA6x3RDMmBIhnzTRfEKGRQ"
-        },
-        {
           "url": "https://time.com/partner-content/prediction-markets/spotify-wrapped-release-date-top-song-predictions/",
           "title": "Spotify Wrapped 2026 Odds and Predictions: Top Artists, Songs, Release Date",
           "publisher": "Time Magazine",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYd-cmVuVBXTQ4HPweF1ol7cdgfr-KwFTPxwaeBhBa5iev3gRNWaddIu9Crus"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66134851/",
+          "title": "Spotify Wrapped 2026 Release: When Is It Coming Out? Spotify Says It ‘Drops Soon’",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkIseDUQyZZYBsggScdEevGFElqd2b5abiiBCk0oA6x3RDMmBIhnzTRfEKGRQ"
         }
       ]
     },
@@ -222,8 +222,8 @@
       "published_at": "2026-12-02T07:30:00Z",
       "related_news_urls": [
         "https://people.com/meghan-markle-to-host-festive-radio-show-on-one-of-her-favorite-stations-12291365",
-        "https://www.bauermedia.co.uk/news/meghan-duchess-of-sussex-to-host-magic-radio-festive-show/",
-        "https://www.usatoday.com/story/entertainment/royals/2026/12/01/meghan-radio-show-magic-fm-christmas-lilibet/93030168007/"
+        "https://www.usatoday.com/story/entertainment/royals/2026/12/01/meghan-radio-show-magic-fm-christmas-lilibet/93030168007/",
+        "https://www.instyle.com/meghan-markle-christmas-radio-show-princess-lilibet-confession-12291502"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-m278EGwIz_O2iE9OqvwbA-SXVh7BVDJ47JTz6Bprx68RKg0Nk4dpdmiNBw8",
       "image_credit": "People.com",
@@ -236,18 +236,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-m278EGwIz_O2iE9OqvwbA-SXVh7BVDJ47JTz6Bprx68RKg0Nk4dpdmiNBw8"
         },
         {
-          "url": "https://www.bauermedia.co.uk/news/meghan-duchess-of-sussex-to-host-magic-radio-festive-show/",
-          "title": "MEGHAN, DUCHESS OF SUSSEX TO HOST MAGIC RADIO FESTIVE SHOW",
-          "publisher": "Bauer Media",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_FaJtRmrvDH99EWQBJ2wDxZYc1ONOITPNApn4okFmDdP9ZjQJJ2sAAmKQrno"
-        },
-        {
           "url": "https://www.usatoday.com/story/entertainment/royals/2026/12/01/meghan-radio-show-magic-fm-christmas-lilibet/93030168007/",
           "title": "Duchess Meghan to host her first-ever radio show",
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsMMYvKG8i2h7QOtMWP1pSXzKT8tsqU2TpVIZeGpih8cnXbb8F7xkxFFjkRRk"
+        },
+        {
+          "url": "https://www.instyle.com/meghan-markle-christmas-radio-show-princess-lilibet-confession-12291502",
+          "title": "Meghan Markle Makes a Surprising Confession About Princess Lilibet Amid New Career Move",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUXyzQ6zZdTH_lXwsBB5qyzbRqXeJ4rHOugccz8Zvjodv5wpWnZhue5-THyDo"
         }
       ]
     },
@@ -293,7 +293,7 @@
       "related_news_urls": [
         "https://deadline.com/2026/12/dove-cameron-the-hunting-wives-season-3-cast-1237237270/",
         "https://www.hollywoodreporter.com/tv/tv-news/the-hunting-wives-season-3-dove-cameron-1236766490/",
-        "https://www.yahoo.com/entertainment/tv/articles/dove-cameron-netflix-tv-show-233912215.html"
+        "https://www.tvline.com/2333094/the-hunting-wives-season-3-cast-dove-cameron-landman-david-chokachi/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6SWhiKHHXgsmar_2O2YxE4GvXhoG4jOc8jxlbQCbQA1V7wL1lW06Hv9iXGIM",
       "image_credit": "Deadline",
@@ -313,11 +313,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIkbM92HdJBFcSGzsgyV9xOQjmra-stP4F8AgfP6uMD_TITBzRDn4obdy1pCI"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/dove-cameron-netflix-tv-show-233912215.html",
-          "title": "Dove Cameron’s New Netflix TV Show Role Comes With an Erotic Twist",
-          "publisher": "Yahoo",
+          "url": "https://www.tvline.com/2333094/the-hunting-wives-season-3-cast-dove-cameron-landman-david-chokachi/",
+          "title": "Casting News: The Hunting Wives Adds Dove Cameron, Baywatch Alum Visits Landman, And More",
+          "publisher": "TVLine",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgQ6RptDNcbWE4ZRESbqthfOOhvKGN5E4bCVUu4QEdY08rlImrKIb4ve7gxeA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNAJ31zwaEzOG-XWss9UJurFURFwqmyt5WZbNneu31x88We2G9SXZqAXdXceo"
         }
       ]
     },
