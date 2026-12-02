@@ -1215,13 +1215,14 @@ export class BrainClock extends DurableObject{
     metadata.criteriaKey=record.bitContext?.criteriaKey;
     if(this.env.BUBBLE_BITS_ENABLED==='1'&&iteration.credit)metadata.bitCredit=iteration.credit;
    }
-   record.receipts.push(metadata);
-   // Persist pending credit before making a wallet request. A network failure
-   // leaves the packet available for exactly-once delivery on receipt readback.
-   await this.ctx.storage.put(key,record);
+   const next={...record,receipts:[...record.receipts,metadata]};
+   // Persist the receipt and retry outbox in one atomic durable multi-put.
+   // Do not mutate the caller's record before success: its error handler
+   // must not resurrect an orphan pending credit if the multi-put fails.
    if(metadata.bitCredit){
     const retryKey='bit-credit-retry:0000000000000000:'+metadata.receipt.id;
-    await this.ctx.storage.put(retryKey,{recordKey:key,receiptId:metadata.receipt.id,retryAfter:0});
+    await this.ctx.storage.put({[key]:next,[retryKey]:{recordKey:key,receiptId:metadata.receipt.id,retryAfter:0}});
+    record.receipts=next.receipts;
     const {deliverBitCredit}=await import('./iteration-credit.mjs');
     metadata.bit=await deliverBitCredit(this.env,{receipt:metadata.receipt,credit:metadata.bitCredit});
     await this.ctx.storage.put(key,record);
@@ -1229,6 +1230,9 @@ export class BrainClock extends DurableObject{
      await this.ctx.storage.put('bit-credit-proof:'+metadata.receipt.id,metadata.bit);
      await this.ctx.storage.delete(retryKey);
     }
+   }else{
+    await this.ctx.storage.put(key,next);
+    record.receipts=next.receipts;
    }
    await this.emit('bubbles','purple-pearl','direct GitHub receipt',repository+' · '+(metadata.status||metadata.action||'source inspected'),metadata.url);
   };
