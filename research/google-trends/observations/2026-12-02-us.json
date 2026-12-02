@@ -3,83 +3,223 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-02T03:39:12.981527Z",
+  "checked_at": "2026-12-02T04:02:04.512733Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "oregon vs ucla",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-02T03:20:00Z",
+      "query": "jalen brunson",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-02T03:40:00Z",
       "related_news_urls": [
-        "https://uclabruins.com/news/2026/11/29/no-6-mens-basketball-to-host-oregon-on-tuesday",
-        "https://sports.yahoo.com/mens-college-basketball/articles/mbb-game-thread-14-ucla-023000234.html",
-        "https://www.foxsports.com/articles/cbk/meadow-leads-oregon-against-no-14-ucla-after-28point-game"
+        "https://www.theguardian.com/sport/2026/dec/01/knicks-nba-basketball-white-house-invitation",
+        "https://www.cbsnews.com/newyork/news/new-york-knicks-white-house-visit-president-trump/",
+        "https://www.forbes.com/sites/conormurray/2026/11/30/knicks-wont-visit-white-house-in-december-after-nba-championship-win-report-says/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfnU01TmMk9krJKecS2XvIMKBVvosPaAH40nA2Q-nnCv5V6BXHPSASUtYicHc",
-      "image_credit": "UCLA Bruins",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNSRLSFyOClkn_XgCznAkEBBCNUnz7gc4Y1JXVvZplJq8k5yeyKTWBP6XGsao",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://uclabruins.com/news/2026/11/29/no-6-mens-basketball-to-host-oregon-on-tuesday",
-          "title": "No. 6 Men's Basketball to Host Oregon on Tuesday Evening",
-          "publisher": "UCLA Bruins",
+          "url": "https://www.theguardian.com/sport/2026/dec/01/knicks-nba-basketball-white-house-invitation",
+          "title": "James Dolan’s willingness to take the Knicks to meet Trump was a disaster waiting to happen | Lee Escobedo",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfnU01TmMk9krJKecS2XvIMKBVvosPaAH40nA2Q-nnCv5V6BXHPSASUtYicHc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNSRLSFyOClkn_XgCznAkEBBCNUnz7gc4Y1JXVvZplJq8k5yeyKTWBP6XGsao"
         },
         {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/mbb-game-thread-14-ucla-023000234.html",
-          "title": "MBB Game Thread: #14 UCLA Bruins 12/1/26",
+          "url": "https://www.cbsnews.com/newyork/news/new-york-knicks-white-house-visit-president-trump/",
+          "title": "Brown declines to shed light on Knicks' reported decision to pass on White House visit",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZwlWffAalkKR1jN8EQTp4oJXiggrnlzXSMcHLn0WqVPGeP4QpwQeEDYEVbNw"
+        },
+        {
+          "url": "https://www.forbes.com/sites/conormurray/2026/11/30/knicks-wont-visit-white-house-in-december-after-nba-championship-win-report-says/",
+          "title": "Knicks Will Skip White House Celebration While In D.C. Next Month, Report Says",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR96PDBIX_7FGCiL_zfxGZFHRu3GW8tD7WDsxEdNII3tiNgBmFkN5a80Lk2uQc"
+        }
+      ]
+    },
+    {
+      "query": "colossal biosciences dire wolf",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T03:40:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/dbloom/2026/12/01/colossal-introduces-two-more-dire-wolf-pups-in-second-gene-line/",
+        "https://www.reuters.com/science/de-extinction-company-announces-birth-two-more-dire-wolves-2026-12-01/",
+        "https://time.com/article/2026/12/01/dire-wolf-puppies-colossal-biosciences/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRamLdpFstS-VpHoosNH1YPXveEcsqCYDu0Qsu7rtSEMXWqhzekghrD6zwhEjE",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/dbloom/2026/12/01/colossal-introduces-two-more-dire-wolf-pups-in-second-gene-line/",
+          "title": "Colossal Introduces Two More Dire Wolf Pups In Second Gene Line",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRamLdpFstS-VpHoosNH1YPXveEcsqCYDu0Qsu7rtSEMXWqhzekghrD6zwhEjE"
+        },
+        {
+          "url": "https://www.reuters.com/science/de-extinction-company-announces-birth-two-more-dire-wolves-2026-12-01/",
+          "title": "De-extinction company announces birth of two more dire wolves",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRh5GPXREF3uE3-_Dql-u_bZtr6_Hl48FiLmSqJ1v_xIpdwOCrMruP-jG381bY"
+        },
+        {
+          "url": "https://time.com/article/2026/12/01/dire-wolf-puppies-colossal-biosciences/",
+          "title": "There Are Two More Dire Wolf Puppies In the World",
+          "publisher": "Time Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Fdn_cpjcbWNnhpWdvWpHs6ZhlDMqlqLLdZdbCpEa0GWQtnwyfXqT9y-fj88"
+        }
+      ]
+    },
+    {
+      "query": "demi lovato",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T03:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/demi-lovato-reveals-her-childhood-001203032.html",
+        "https://people.com/demi-lovato-biggest-crush-ripped-man-who-played-barney-12292326",
+        "https://pagesix.com/2026/12/01/entertainment/demi-lovato-reveals-bizarre-crush-on-childhood-icon-really-good-looking/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrC89c1L7PGBNkb99VqN4y4owYrn7SnoL9iKdBXxy0vq-gnW6nQtTLzwDIwQ",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/demi-lovato-reveals-her-childhood-001203032.html",
+          "title": "Demi Lovato Reveals Her Childhood Crush on 'Barney' Actor",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWrC89c1L7PGBNkb99VqN4y4owYrn7SnoL9iKdBXxy0vq-gnW6nQtTLzwDIwQ"
+        },
+        {
+          "url": "https://people.com/demi-lovato-biggest-crush-ripped-man-who-played-barney-12292326",
+          "title": "Demi Lovato Reveals She Had the ‘Biggest Crush’ on the ‘Ripped’ Man Who Played Barney",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1jI1mNyNLWs3pMX5W1QFZIDXesg1nx1pfdADY8tYo8WNZAzctNV_GTQKgQiw"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/01/entertainment/demi-lovato-reveals-bizarre-crush-on-childhood-icon-really-good-looking/",
+          "title": "Demi Lovato reveals bizarre crush on childhood icon: ‘Really good looking’",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHuO6sGx75tao9jlXDwAr0Vhg3lzNuwylQKKQAMjnlZ0g9HxTHjxf1uhIfF3I"
+        }
+      ]
+    },
+    {
+      "query": "karl-anthony towns",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T03:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/knicks-emerge-big-time-winners-190039234.html",
+        "https://dailyknicks.com/karl-towns-mirrors-knicks-fans-path-championship",
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/22/i-love-kat-i-was-happy-for-him-to-get-to-the/92911795007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOlsOVnHp9Bsa0MuR0tP3zcXtT95i30hIVEfVjTWSskPcIe8E0k4p4IC3aUNw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/knicks-emerge-big-time-winners-190039234.html",
+          "title": "Knicks Emerge as ‘Big-Time Winners’ of Major NBA Trade for 41% 3-PT Big Man",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0j3PwrUOEFeMIlm4ecupGZZnfYVVTaAWTGfp30a4WtlVCwF1H_LzkKgiMV8Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOlsOVnHp9Bsa0MuR0tP3zcXtT95i30hIVEfVjTWSskPcIe8E0k4p4IC3aUNw"
         },
         {
-          "url": "https://www.foxsports.com/articles/cbk/meadow-leads-oregon-against-no-14-ucla-after-28point-game",
-          "title": "Meadow leads Oregon against No. 14 UCLA after 28-point game",
-          "publisher": "FOX Sports",
+          "url": "https://dailyknicks.com/karl-towns-mirrors-knicks-fans-path-championship",
+          "title": "Karl-Anthony Towns' NBA career mirrors Knicks fans' path to NBA Championship",
+          "publisher": "Daily Knicks",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4s4BZOkTNXN3YIPa9D2mGE41CMQSYHPibv39-9pCCL84ruNU6IK4Wzep74lk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcOy_1euYnp1JPWwgLAipYN0e0zCQ7gwWJtyuPEbGFyvZTfnsGrpWy8k5yIlA"
+        },
+        {
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/22/i-love-kat-i-was-happy-for-him-to-get-to-the/92911795007/",
+          "title": "I love KAT; I was happy for him to get to the …",
+          "publisher": "HoopsHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4Uhg4yL7G8QPiANmprgEpwj4ZUBgSYdbHj-vuyXdPNYS5Phib82O_Sq4PFrw"
         }
       ]
     },
     {
-      "query": "knicks score",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T03:20:00Z",
+      "query": "buzelis",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T03:40:00Z",
       "related_news_urls": [
-        "https://www.newsday.com/sports/columnists/steve-popper/knicks-losses-hx2p36h4",
-        "https://www.espn.com/nba/recap/_/gameId/401910056",
-        "https://www.peachtreehoops.com/recaps/73899/dyson-daniels-jalen-johnson-atlanta-hawks-dominate-knicks-132108-in-playoff-rematch"
+        "https://www.nba.com/bulls/videos/matas-buzelis-with-the-clutch-triple",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jordan-hawkins-records-18-4-3-2-line-vs-knicks",
+        "https://clutchpoints.com/nba/chicago-bulls/bulls-news-matas-buzelis-big-night-knicks-career-best-streak"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTsqC1aFX7lp75kSiGZTAI8R125LQldy22DX5_2Qj1hahhNZ9-_0EE5odjyv0",
-      "image_credit": "Newsday",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4hjRVZ7tJxa6tODeHeoNrs5-7Dl-EWSkUv0MByS9KTQ2VT4-QhYV_5bJcICI",
+      "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://www.newsday.com/sports/columnists/steve-popper/knicks-losses-hx2p36h4",
-          "title": "Steve Popper: The Knicks are 1-5 against East foes with winning records, but they're not worried",
-          "publisher": "Newsday",
+          "url": "https://www.nba.com/bulls/videos/matas-buzelis-with-the-clutch-triple",
+          "title": "Matas Buzelis with the clutch triple!",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTsqC1aFX7lp75kSiGZTAI8R125LQldy22DX5_2Qj1hahhNZ9-_0EE5odjyv0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4hjRVZ7tJxa6tODeHeoNrs5-7Dl-EWSkUv0MByS9KTQ2VT4-QhYV_5bJcICI"
         },
         {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910056",
-          "title": "Hawks 132-108 Knicks (Nov 29, 2026) Game Recap",
-          "publisher": "ESPN",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jordan-hawkins-records-18-4-3-2-line-vs-knicks",
+          "title": "Jordan Hawkins records 18/4/3/2 line vs. Knicks",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5eUyhvyU7poTEd8jkxAKeEsnjCEP9Eb-ftPkweErvw9kHZUrg7hFpXqkZ67w"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTptq_hnkIUFsrTqej7r-mSjp6nzTt-BgSrR2wPZjLY2-80PJ0nWdlvS5Y-9Tw"
         },
         {
-          "url": "https://www.peachtreehoops.com/recaps/73899/dyson-daniels-jalen-johnson-atlanta-hawks-dominate-knicks-132108-in-playoff-rematch",
-          "title": "Hawks dominate Knicks 132–108 in playoff rematch",
-          "publisher": "Peachtree Hoops",
+          "url": "https://clutchpoints.com/nba/chicago-bulls/bulls-news-matas-buzelis-big-night-knicks-career-best-streak",
+          "title": "Bulls news: Matas Buzelis' big night vs. Knicks matches career-best streak",
+          "publisher": "ClutchPoints",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK3l5wc7R07rpJZwQSczkv2ATLN7CUvW0skXo2_bIfacFtOIfD3uKD3xr6JdA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdEgasizDMtdXpqf1sUGfKzFKUQndXHwqTNSBK2bFmyb4m8MNGCIhXTRizKfQ"
         }
       ]
     },
     {
-      "query": "rockets game",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T03:20:00Z",
+      "query": "who killed abby in hunting wives",
+      "approx_searches": "200+",
+      "published_at": "2026-12-02T03:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/01/style/malin-akerman-hunting-wives-season-2.html",
+        "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-ending-explained",
+        "https://deadline.com/2026/12/the-hunting-wives-season-2-premiere-viewership-netflix-1237237527/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO2qBKGyMWr9Rd-JUCWdsn72pll45ZsBAza54MgDEqJ4acdcEKvbthVRpaSTU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/01/style/malin-akerman-hunting-wives-season-2.html",
+          "title": "Malin Akerman on ‘Hunting Wives’ Season 2 and Her Juiciest Role Yet",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO2qBKGyMWr9Rd-JUCWdsn72pll45ZsBAza54MgDEqJ4acdcEKvbthVRpaSTU"
+        },
+        {
+          "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-ending-explained",
+          "title": "The Hunting Wives Season 2 Ending Explained: What Happens to Sophie and Margo?",
+          "publisher": "Netflix",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnLQa_fR8Bc-R9WC9mbNEDfX_c_xGd7XMyrr8ZX3DUzngn0ox52WN08HuB5Ao"
+        },
+        {
+          "url": "https://deadline.com/2026/12/the-hunting-wives-season-2-premiere-viewership-netflix-1237237527/",
+          "title": "'The Hunting Wives' Makes Tepid Return To Netflix Over Thanksgiving",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFeG9fydDqMcXFIztypvtdkTBgXbCBc5j6mlFw_UMHwHbDdsT-SpWSlYt8A28"
+        }
+      ]
+    },
+    {
+      "query": "rockets",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-02T03:30:00Z",
       "related_news_urls": [
         "https://www.espn.com/nba/recap/_/gameId/401910064",
         "https://www.latimes.com/sports/lakers/story/2026-11-30/los-angeles-lakers-houston-rockets-nba-game-recap",
@@ -112,247 +252,107 @@
       ]
     },
     {
-      "query": "tom hanks",
+      "query": "inundaciones en tijuana",
       "approx_searches": "500+",
-      "published_at": "2026-12-02T03:20:00Z",
+      "published_at": "2026-12-02T03:30:00Z",
       "related_news_urls": [
-        "https://people.com/darius-rucker-was-furious-with-tom-hanks-for-snubbing-hootie-and-the-blowfish-12289105",
-        "https://parade.com/news/90s-rock-star-says-tom-hanks-left-his-band-out-of-a-cnn-series-purposefully",
-        "https://www.usmagazine.com/celebrity-news/news/darius-rucker-slams-tom-hanks-for-nineties-doc-exclusion/"
+        "https://www.kpbs.org/news/lluvias-daninas-derriban-techos-e-inundan-calles-en-tijuana",
+        "https://www.facebook.com/MilenioDiario/videos/un-veh%C3%ADculo-cay%C3%B3-desde-un-fraccionamiento-a-un-costado-de-colinas-de-california/2496989757378388/",
+        "https://www.sandiegored.com/mexico/baja-california/tijuana/autoridades-llaman-a-utilizar-de-forma-responsable-los-numeros-de-emergencias/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8qvgVjJvS-QIljWIZSkVYGMzwGRbWiaWHqlOJIED1af7L0W1iHGpx3iQJgCs",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTth2T9mD1tJyGKjhqtGW4fPWXbdaNdDbFUavp16zGnDJDPyZYE38W2qdyoJ44",
+      "image_credit": "KPBS",
       "news": [
         {
-          "url": "https://people.com/darius-rucker-was-furious-with-tom-hanks-for-snubbing-hootie-and-the-blowfish-12289105",
-          "title": "Darius Rucker Said ‘F--- Tom Hanks’ After This Hootie & the Blowfish Snub",
-          "publisher": "People.com",
+          "url": "https://www.kpbs.org/news/lluvias-daninas-derriban-techos-e-inundan-calles-en-tijuana",
+          "title": "Lluvias dañinas derriban techos e inundan calles en Tijuana",
+          "publisher": "KPBS",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8qvgVjJvS-QIljWIZSkVYGMzwGRbWiaWHqlOJIED1af7L0W1iHGpx3iQJgCs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTth2T9mD1tJyGKjhqtGW4fPWXbdaNdDbFUavp16zGnDJDPyZYE38W2qdyoJ44"
         },
         {
-          "url": "https://parade.com/news/90s-rock-star-says-tom-hanks-left-his-band-out-of-a-cnn-series-purposefully",
-          "title": "’90s Rock Star Says Tom Hanks Left His Band Out of a CNN Series ‘Purposefully’",
-          "publisher": "Parade Magazine",
+          "url": "https://www.facebook.com/MilenioDiario/videos/un-veh%C3%ADculo-cay%C3%B3-desde-un-fraccionamiento-a-un-costado-de-colinas-de-california/2496989757378388/",
+          "title": "MILENIO. . 🌧️ Un vehículo cayó desde un fraccionamiento, a un costado de Colinas de California, luego de ser arrastrado por una fuerte corriente de agua debido a las lluvias en Tij",
+          "publisher": "Facebook",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKz8AQr60hSQWRc77EwQCY56VtmlegB3oKLjcgP9UyBk1ChVtQESU6Y4erhgQ"
+          "image_url": null
         },
         {
-          "url": "https://www.usmagazine.com/celebrity-news/news/darius-rucker-slams-tom-hanks-for-nineties-doc-exclusion/",
-          "title": "Darius Rucker Slams Tom Hanks for Not Including Hootie and the Blowfish in ‘Nineties’ Doc",
-          "publisher": "Us Weekly",
+          "url": "https://www.sandiegored.com/mexico/baja-california/tijuana/autoridades-llaman-a-utilizar-de-forma-responsable-los-numeros-de-emergencias/",
+          "title": "Autoridades llaman a utilizar de forma responsable los números de emergencias",
+          "publisher": "SanDiegoRed",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSGq6YgmxIukPcdj4Yz3UpHZkX26ZvtRPX8Nd73ZzRwl9qs4JSuDgjUUurwSI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9vhABTs5SpcVmhljREP0b_VuvBuC7EwtaJEQK2RordNj772QNa56YSIhkYOA"
         }
       ]
     },
     {
-      "query": "mark harmon",
+      "query": "faa airbus a220 freezing weather ban",
       "approx_searches": "200+",
-      "published_at": "2026-12-02T03:20:00Z",
+      "published_at": "2026-12-02T03:30:00Z",
       "related_news_urls": [
-        "https://www.tvline.com/2327616/what-to-watch-december-1-2026-tv-shows-movies-streaming/",
-        "https://www.yahoo.com/entertainment/tv/articles/ncis-origins-mark-harmon-reunites-200213626.html",
-        "https://www.pressreader.com/usa/the-commercial-appeal/20261201/281775636245637"
+        "https://www.reuters.com/business/aerospace-defense/faa-says-airbus-a220s-cannot-take-off-freezing-fog-2026-11-30/",
+        "https://simpleflying.com/faa-airbus-a220-takeoff-ban-freezing-fog-engine-stall/",
+        "https://nypost.com/2026/12/01/business/faa-bans-airbus-a220-jets-flying-in-freezing-conditions-impacting-delta-jetblue-and-breeze-airways/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa9tQW-ZSPGmVGGnKaIMrELNVzKvz82lOFfT30kFl-7IcUnjcHoFrmNS6lEBA",
-      "image_credit": "TVLine",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSerAXQSICohUfCte5gFxlFpy_-xmOBKjXb4skxNnc7GhzKqEmKQxPGL4xmWl0",
+      "image_credit": "Reuters",
       "news": [
         {
-          "url": "https://www.tvline.com/2327616/what-to-watch-december-1-2026-tv-shows-movies-streaming/",
-          "title": "What To Watch Tuesday: NCIS: Origins Brings In Vera, DWTS Holiday Special, And More",
-          "publisher": "TVLine",
+          "url": "https://www.reuters.com/business/aerospace-defense/faa-says-airbus-a220s-cannot-take-off-freezing-fog-2026-11-30/",
+          "title": "FAA says Airbus A220 jets cannot take off in freezing fog",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa9tQW-ZSPGmVGGnKaIMrELNVzKvz82lOFfT30kFl-7IcUnjcHoFrmNS6lEBA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSerAXQSICohUfCte5gFxlFpy_-xmOBKjXb4skxNnc7GhzKqEmKQxPGL4xmWl0"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/ncis-origins-mark-harmon-reunites-200213626.html",
-          "title": "‘NCIS: Origins’: Mark Harmon Reunites With Roma Maffia as Vera Strickland Returns Tonight – Photos & Teaser Trailer!",
-          "publisher": "Yahoo",
+          "url": "https://simpleflying.com/faa-airbus-a220-takeoff-ban-freezing-fog-engine-stall/",
+          "title": "FAA Fast-Tracks Ban On Airbus A220 Takeoffs In Freezing Fog Over Engine Stall Risk",
+          "publisher": "Simple Flying",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS_iq_qn90u-ISufjcSQQ5KVQVH9GAI_jKxr_vGdtZSIEXbFg1iyw21DhVLDo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq0yyB0zlYEt8-nsm1jkk99QoAimirxdrUU5J8le_WFENz8ttNlUQENMK-HrI"
         },
         {
-          "url": "https://www.pressreader.com/usa/the-commercial-appeal/20261201/281775636245637",
-          "title": "WHAT TO WATCH | CONTENT BY TV WEEKLY",
-          "publisher": "PressReader",
+          "url": "https://nypost.com/2026/12/01/business/faa-bans-airbus-a220-jets-flying-in-freezing-conditions-impacting-delta-jetblue-and-breeze-airways/",
+          "title": "FAA bans Airbus A220 jets flying in freezing conditions, impacting Delta, JetBlue and Breeze",
+          "publisher": "New York Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJwgRvEG8QhV61ijKRa0iaPTydFqmD1F0_vTovTVpeOuV58JdHH8qsAPvBulE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDJgnUy95dm4cfjnzPEis_p03yUJhTr0KMMDFXdOv5jg8zkvppWJ3hJYaaW0w"
         }
       ]
     },
     {
-      "query": "jusuf nurkic",
+      "query": "toronto raptors vs houston rockets match player stats",
       "approx_searches": "200+",
-      "published_at": "2026-12-02T03:20:00Z",
+      "published_at": "2026-12-02T03:30:00Z",
       "related_news_urls": [
-        "https://utahjazz.com/news/jusuf-nurkic-makes-season-debut-in-utah-jazz-loss-to-nuggets-key-takeaways",
-        "https://thejnotes.com/jusuf-nurkic-looking-like-himself-return-good-sign-jazz",
-        "https://sports.yahoo.com/nba/articles/jusuf-nurkic-proving-jazzs-best-183321829.html"
+        "https://www.usatoday.com/sports/nba/event/2026/3018558/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1",
+        "https://sports.yahoo.com/nba/articles/watch-raptors-vs-rockets-free-003000288.html",
+        "https://sportsbook.fanduel.com/basketball/nba/toronto-raptors-@-houston-rockets-36377759"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTB1v_JQuL68XerecBJjYCrbQcR6MFLZRYYxekOpuWkN4fDnlEvk79RZEhgOc",
-      "image_credit": "NBA.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThxQk-TFMrcAEv7xsWsn_-otyozU38vhd6ptod-kLVUIt_pKgDudZzphiHR5U",
+      "image_credit": "USA Today",
       "news": [
         {
-          "url": "https://utahjazz.com/news/jusuf-nurkic-makes-season-debut-in-utah-jazz-loss-to-nuggets-key-takeaways",
-          "title": "Jusuf Nurkić Makes Season Debut in Utah Jazz Loss to Nuggets: Key Takeaways",
-          "publisher": "NBA.com",
+          "url": "https://www.usatoday.com/sports/nba/event/2026/3018558/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=1",
+          "title": "Toronto Raptors at Houston Rockets - NBA Game Summary - Dec 01, 2026",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTB1v_JQuL68XerecBJjYCrbQcR6MFLZRYYxekOpuWkN4fDnlEvk79RZEhgOc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThxQk-TFMrcAEv7xsWsn_-otyozU38vhd6ptod-kLVUIt_pKgDudZzphiHR5U"
         },
         {
-          "url": "https://thejnotes.com/jusuf-nurkic-looking-like-himself-return-good-sign-jazz",
-          "title": "Jusuf Nurkic looking like himself in return is good sign for the Jazz",
-          "publisher": "The J-Notes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWhHX9Tz6yF1h_TeNxObbWNKBIwsEyTqFTTtubNKoMmBrynNhT5_kfY84UVps"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/jusuf-nurkic-proving-jazzs-best-183321829.html",
-          "title": "Jusuf Nurkic Proving to Be Jazz's Best Creation Hub In Two Games Since Return",
+          "url": "https://sports.yahoo.com/nba/articles/watch-raptors-vs-rockets-free-003000288.html",
+          "title": "How to Watch Raptors vs. Rockets for Free: TV Channels, Live Stream Options",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl4H8FwR81Ch6n4mBzSxYc_b94EEixYWfkeKQezxgdIKMYoh37656evXRJZDM"
-        }
-      ]
-    },
-    {
-      "query": "timberwolves vs trail blazers",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-02T03:10:00Z",
-      "related_news_urls": [
-        "https://www.blazersedge.com/gameday-threads-2/119170/portland-trail-blazers-minnesota-timberwolves-discussion-time-tv-streaming-injury-report",
-        "https://www.cbssports.com/prediction/news/timberwolves-trail-blazers-odds-nba-picks-prediction-use-kalshi-promo-code-cbssports55-for-55-bonus/",
-        "https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-portland-trail-blazers-36377760"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtCWnh4OT91rG2NhqYc14AaYnwXoIEc7-cJjhmawlIXMA6dtaca1svrdwo7Bs",
-      "image_credit": "Blazer's Edge",
-      "news": [
-        {
-          "url": "https://www.blazersedge.com/gameday-threads-2/119170/portland-trail-blazers-minnesota-timberwolves-discussion-time-tv-streaming-injury-report",
-          "title": "Discuss Trail Blazers vs. Timberwolves Here!",
-          "publisher": "Blazer's Edge",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtCWnh4OT91rG2NhqYc14AaYnwXoIEc7-cJjhmawlIXMA6dtaca1svrdwo7Bs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9-VMur6hjRsm7yucvxaisnckyyl54DNzFg7Oaox-wiqdIUBIETRZE7LcaDgw"
         },
         {
-          "url": "https://www.cbssports.com/prediction/news/timberwolves-trail-blazers-odds-nba-picks-prediction-use-kalshi-promo-code-cbssports55-for-55-bonus/",
-          "title": "Timberwolves vs. Trail Blazers odds, NBA picks, prediction: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNF7v3FBsmTW1Y9b-578ahd0qnID3SiGdKKDZEBA2YxoIpjMDRtl0o6pKjjw"
-        },
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-portland-trail-blazers-36377760",
-          "title": "Minnesota Timberwolves @ Portland Trail Blazers Odds",
+          "url": "https://sportsbook.fanduel.com/basketball/nba/toronto-raptors-@-houston-rockets-36377759",
+          "title": "Toronto Raptors @ Houston Rockets Odds",
           "publisher": "FanDuel Sportsbook",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
-        }
-      ]
-    },
-    {
-      "query": "antonio brown",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T03:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/pittsburgh-steelers-wild-week-ends-142805074.html",
-        "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/steelers-legends-ben-roethlisberger-antonio-brown-reunite/GZZWEISCBRHTTGRJAYBMLQ47GA/",
-        "https://steelersdepot.com/2026/12/emotional-antonio-brown-admits-he-took-time-in-pittsburgh-for-granted/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ697JORHRAD37-c8CsGg8UDDe9Jrg0ny8q1UdAw4w-2SRaUTytfhcQBfnOEdg",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/pittsburgh-steelers-wild-week-ends-142805074.html",
-          "title": "Pittsburgh Steelers’ wild week ends with most unexpected reunion of all time",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ697JORHRAD37-c8CsGg8UDDe9Jrg0ny8q1UdAw4w-2SRaUTytfhcQBfnOEdg"
-        },
-        {
-          "url": "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/steelers-legends-ben-roethlisberger-antonio-brown-reunite/GZZWEISCBRHTTGRJAYBMLQ47GA/",
-          "title": "Steelers legends Ben Roethlisberger, Antonio Brown reunite",
-          "publisher": "WPXI",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxNK56VI0j9oGkoAvVl2_KQxZ3R-CjrYI4X8JEwnX_4S7-OLWbtXa6HPyqv58"
-        },
-        {
-          "url": "https://steelersdepot.com/2026/12/emotional-antonio-brown-admits-he-took-time-in-pittsburgh-for-granted/",
-          "title": "Emotional Antonio Brown Admits He Took Time In Pittsburgh ‘For Granted’",
-          "publisher": "Steelers Depot",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ71KY1zhBPinau4n7CIAIGE7ZCmXdQLhn99gaIkw7vzsm78XNjGOdNLgl-KFA"
-        }
-      ]
-    },
-    {
-      "query": "rui hachimura",
-      "approx_searches": "500+",
-      "published_at": "2026-12-02T03:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/lakers-52-million-newcomer-sounds-150322210.html",
-        "https://www.fantasypros.com/nba/news/623829/sandro-mamukelashvili-chips-17-points-monday.php",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/23/after-a-1-of-10-shooting-night-against-uta-dropped/92931286007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3ljD4AmOk9272BcahnHS6cW2FMvwQhI1I_Z3MZhwhtgY7G5ArUkGI8i4jOa8",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/lakers-52-million-newcomer-sounds-150322210.html",
-          "title": "Lakers’ $52 Million Newcomer Sounds off After Slump",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3ljD4AmOk9272BcahnHS6cW2FMvwQhI1I_Z3MZhwhtgY7G5ArUkGI8i4jOa8"
-        },
-        {
-          "url": "https://www.fantasypros.com/nba/news/623829/sandro-mamukelashvili-chips-17-points-monday.php",
-          "title": "Sandro Mamukelashvili chips in 17 points Monday",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE0poEOePRN3brVgrp6nTYVyWSRJAhjhr1xg56rvm89E7uJjK4qw2bKDDpf5Y"
-        },
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/23/after-a-1-of-10-shooting-night-against-uta-dropped/92931286007/",
-          "title": "After a 1-of-10 shooting night against UTA dropped …",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkvzZ1tkAyf_WUMXNnMcMuSd-rW8FqpWNxQlJvfQosWp7NWQBjK9TdzWw9Dc4"
-        }
-      ]
-    },
-    {
-      "query": "andrew wiggins",
-      "approx_searches": "200+",
-      "published_at": "2026-12-02T03:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/miami-heat-still-more-andrew-154736021.html",
-        "https://allucanheat.com/andrew-wiggins-is-playing-his-way-out-of-the-rotation-and-off-the-heat",
-        "https://www.hoopsrumors.com/2026/11/heat-notes-wiggins-lebron-jovic-defense.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq7z5KAovj49Vk-KzNwWLTi64Y1XNwGshfWyIBd4YyVuERVSrwmPd8xYgjrsU",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/miami-heat-still-more-andrew-154736021.html",
-          "title": "Do Miami Heat Still Need More From Andrew Wiggins?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQq7z5KAovj49Vk-KzNwWLTi64Y1XNwGshfWyIBd4YyVuERVSrwmPd8xYgjrsU"
-        },
-        {
-          "url": "https://allucanheat.com/andrew-wiggins-is-playing-his-way-out-of-the-rotation-and-off-the-heat",
-          "title": "Andrew Wiggins is playing his way out of the rotation (and off the Heat)",
-          "publisher": "All U Can Heat",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBT8bG1MgeMp94DDhnPvJhP_xOYuTcd9ow8mNY5aRpiYyfRyaQO9_EEhp_PUM"
-        },
-        {
-          "url": "https://www.hoopsrumors.com/2026/11/heat-notes-wiggins-lebron-jovic-defense.html",
-          "title": "Heat Notes: Wiggins, LeBron, Jovic, Defense",
-          "publisher": "Hoops Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlhHzYO30LpxwOyc8PNvuNWsyDzTTAmLcNHmllrVE4xgQq8_A33qtUR-XAXmw"
         }
       ]
     }
