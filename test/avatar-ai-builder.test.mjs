@@ -128,6 +128,28 @@ test('owner-scoped Avatar activity follows a bounded plan/act/check/decision loo
   assert.deepEqual(state.events,[]);
 });
 
+test('Avatar activity appends repeated ticket transitions and uses validated status-only step phases', async () => {
+  const {initialAvatarActivity,applyAvatarActivity}=await import('../avatar-ai-agent-loop-core.mjs');
+  const ticketId='IW-20261119-AABBCCDD',repository='www-infinity4/QuantaPhi';
+  let state=initialAvatarActivity();
+  for(const status of ['blocked','working','blocked']){
+    state=applyAvatarActivity(state,{type:'job',ticketId,repository,status});
+  }
+  assert.deepEqual(state.events.map(event=>event.status),['blocked','working','blocked']);
+  assert.equal(state.phase,'blocked');
+  assert.equal(state.speech,'The existing Brain reports a blocker. Inspect the recorded job before retrying.');
+  const unchanged=applyAvatarActivity(state,{type:'job',ticketId,repository,status:'blocked'});
+  assert.equal(unchanged.events.length,3,'unchanged status polls must not append transitions');
+
+  state=applyAvatarActivity(state,{type:'job_step',ticketId,repository,
+    source:'owner_ticket_snapshot',status:'blocked',stage:'Dependency blocked'});
+  assert.equal(state.events.at(-1).phase,'blocked');
+  assert.equal(state.speech,'The existing Brain reports a blocker. Inspect the recorded job before retrying.');
+  state=applyAvatarActivity(state,{type:'job_step',ticketId,repository,
+    source:'owner_ticket_snapshot',status:'complete',stage:'Ticket completed'});
+  assert.equal(state.events.at(-1).phase,'review');
+});
+
 test('Avatar activity rejects unsupported events, cross-ticket data, arbitrary links and private model thoughts', async () => {
   const {initialAvatarActivity,applyAvatarActivity}=await import('../avatar-ai-agent-loop-core.mjs');
   let state=initialAvatarActivity();
