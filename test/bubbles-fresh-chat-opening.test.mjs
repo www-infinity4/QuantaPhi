@@ -259,6 +259,42 @@ test('native recovery reports index persistence failures without mutating Histor
  assert.equal(successful.index.find(x=>x.id===id)?.updated,1000);
 });
 
+test('native recovery preserves complete local turns and bounds journal-only turns',()=>{
+ const begin=ui.indexOf('restoreNativeHistory:(backup)=>{');
+ const end=ui.indexOf('checkForSiteUpdate,',begin);
+ const id='chat_1234567890',long='local '+ 'x'.repeat(10000)+' END';
+ const local={id:'message_12345678',role:'user',text:long,at:1};
+ const saved=new Map();
+ const ctx={
+  nativeOverlay:true,keepChat:true,THREAD_PREFIX:'thread:',THREAD_INDEX:'threads',
+  SHARED_MAIN_THREAD:SHARED,activeThread:'different_chat',messages:[],threadIndex:[],
+  readThread:()=>[local],save:(key,value)=>{saved.set(key,value);return true},
+  renderConversationFolders:()=>{}
+ };
+ const restore=runMediaContext('({'+ui.slice(begin,end)+'}).restoreNativeHistory',ctx);
+ assert.equal(restore(JSON.stringify({thread:id,messages:[
+  {...local,text:long.slice(0,2200)},
+  {id:'message_87654321',role:'assistant',text:'y'.repeat(4000),at:2}
+ ]})),true);
+ assert.equal(saved.get('thread:'+id)[0].text,long);
+ assert.equal(saved.get('thread:'+id)[1].text.length,2200);
+});
+
+test('native crash snapshot fits the Android UTF-8 byte limit while retaining the latest turns',()=>{
+ const begin=ui.indexOf('nativeHistorySnapshot:()=>{');
+ const end=ui.indexOf('restoreNativeHistory:',begin);
+ const messages=Array.from({length:60},(_,i)=>({id:'message_'+String(i).padStart(8,'0'),role:'user',text:'界'.repeat(2200),at:i+1}));
+ const snapshot=runMediaContext('({'+ui.slice(begin,end)+'}).nativeHistorySnapshot()',{
+  nativeOverlay:true,keepChat:true,activeThread:'chat_1234567890',messages,TextEncoder
+ });
+ const data=JSON.parse(snapshot);
+ assert.ok(new TextEncoder().encode(snapshot).length<=160*1024);
+ assert.ok(data.messages.length<60);
+ assert.equal(data.messages.at(-1).id,messages.at(-1).id);
+ assert.equal(messages.length,60,'local turns are not deleted');
+ assert.equal(messages[0].text.length,2200);
+});
+
 test('History refresh discards stale cloud folder list after the verified owner changes',async()=>{
  const begin=ui.indexOf('async function refreshConversationFolders(){');
  const end=ui.indexOf('async function openConversation(',begin);
