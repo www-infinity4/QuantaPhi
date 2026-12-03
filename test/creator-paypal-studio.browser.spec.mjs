@@ -52,3 +52,33 @@ test('changing a draft invalidates export, and card form does not auto-create Pa
  await expect(page.locator('#creatorPayPalStatus')).toContainText('duplicate_card_id');
  await expect(page.locator('#creatorPayPalExport')).toBeDisabled();
 });
+
+test('Bubbles card workspace exports the local draft without granting other cards downloads',async({page})=>{
+ await page.goto(base+'/creator-paypal-studio.html',{waitUntil:'domcontentloaded'});
+ const result=await page.evaluate(async()=>{
+  const {CardWorkspace,cards}=await import('/bubbles-card-workspace.mjs');
+  const container=document.createElement('section');
+  document.body.append(container);
+  const workspace=new CardWorkspace(container);
+  window.testWorkspace=workspace;
+  return workspace.open(cards.find(card=>card.id==='creator-paypal-studio'),false);
+ });
+ expect(result.message).toContain('is open in chat');
+ const frame=page.frameLocator('iframe[title="Creator PayPal Studio"]');
+ await frame.locator('#creatorPayPalSlug').fill('fred');
+ await frame.locator('#creatorPayPalCardIds').fill('fred-a');
+ await frame.locator('#creatorPayPalPrice').fill('1.00');
+ await frame.locator('#creatorPayPalPreview').click();
+ const [download]=await Promise.all([
+  page.waitForEvent('download',{timeout:3000}),
+  frame.locator('#creatorPayPalExport').click()
+ ]);
+ const draft=JSON.parse(readFileSync(await download.path(),'utf8'));
+ expect(draft.cards[0].cardId).toBe('fred-a');
+ expect(draft.canStartCheckout).toBe(false);
+ await page.evaluate(async()=>{
+  const {cards}=await import('/bubbles-card-workspace.mjs');
+  await window.testWorkspace.open(cards.find(card=>card.id==='disability-housing'),false);
+ });
+ await expect(page.locator('iframe[title="Home Access · Disability Housing"]')).not.toHaveAttribute('sandbox',/allow-downloads/);
+});
