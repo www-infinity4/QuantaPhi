@@ -19,6 +19,7 @@ test('stop, cancel, page exit and recorder errors release recording resources',(
  for(const resource of ['clearInterval(tick)','clearTimeout(deadline)','track.stop()','oscillator?.stop()','closingContext?.close()','URL.revokeObjectURL(backingURL)'])assert.ok(cleanup.includes(resource));
  assert.match(studio,/cancelRecording[\s\S]*?recorder\.stop\(\)/);
  assert.match(studio,/recorder\.onerror=[\s\S]*?recordingError=[\s\S]*?recorder\.stop\(\)/);
+ assert.match(studio,/recorder\.onstop=async\(\)=>\{\s*\$\('stop'\)\.disabled=true;\$\('cancel'\)\.disabled=true;[\s\S]*?await cleanup\(\)/);
  assert.match(studio,/const blob=new Blob\(chunks,\{type:mime\}\),wasCancelled=cancelled/);
  assert.match(studio,/if\(wasCancelled\)\{[\s\S]*?No take was saved/);
  assert.match(studio,/pagehide',\(\)=>\{void cancelRecording\(\)\}/);

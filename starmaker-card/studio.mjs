@@ -74,6 +74,7 @@ $('record').onclick=async()=>{
   recorder.ondataavailable=event=>{if(event.data.size){chunks.push(event.data);bytes+=event.data.size;if(bytes>30*1024*1024&&recorder.state==='recording')recorder.stop()}};
   recorder.onerror=event=>{recordingError=event.error?.message||'Recorder failed';$('status').textContent='Recorder failed; recovering any available audio…';if(recorder?.state==='recording')recorder.stop()};
   recorder.onstop=async()=>{
+   $('stop').disabled=true;$('cancel').disabled=true;
    const blob=new Blob(chunks,{type:mime}),wasCancelled=cancelled,failure=recordingError;
    await cleanup();
    if(wasCancelled){$('status').textContent='Recording canceled. No take was saved.';return}
