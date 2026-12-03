@@ -66,11 +66,17 @@ export function mountNewsPhiCarousel(){
  previous.setAttribute('aria-label','Previous news story');next.setAttribute('aria-label','Next news story');
  const count=node('span','newsphi-count','0 stories');count.setAttribute('aria-live','off');
  controls.append(previous,next,count,refresh);
- const newsroom=node('a','newsphi-newsroom','Open News Phi newsroom');newsroom.href='/news-phi/';
+ const newsroom=node('a','newsphi-newsroom','Open News Phi newsroom');newsroom.href='/newsroom/index.html';
  root.append(kind,heading,description,label,select,state,article,controls,newsroom);
- let articles=[],position=0,loading=false;
+ let articles=[],position=0,loading=false,expiryTimer=null;
  function draw(){
+  const previousCount=articles.length;
+  articles=normalizeNewsArticles(articles);
+  if(articles.length!==previousCount)state.textContent=articles.length?articles.length+' recent source-linked reports · within 48 hours':'Reports have passed the 48-hour freshness window. Refresh to check for new stories.';
   const current=matchingNewsArticles(articles,select.value);
+  if(position>=current.length)position=Math.max(0,current.length-1);
+  if(expiryTimer)clearTimeout(expiryTimer);
+  expiryTimer=articles.length?setTimeout(draw,Math.max(1,Math.min(...articles.map(story=>Date.parse(story.publishedAt)+MAX_AGE-Date.now()+1)))):null;
   article.replaceChildren();
   previous.disabled=position<=0||!current.length;next.disabled=position>=current.length-1||!current.length;
   count.textContent=current.length?(position+1)+' / '+current.length:'0 stories';
@@ -102,6 +108,7 @@ export function mountNewsPhiCarousel(){
   }finally{loading=false;refresh.disabled=false;draw();}
  }
  refresh.addEventListener('click',load);
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)draw();});
  grid.append(root);draw();
  window.dispatchEvent(new CustomEvent('quantaphi:source-cards-ready',{detail:{source:'news-phi',count:1}}));
  void load();return true;
