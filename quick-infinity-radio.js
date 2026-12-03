@@ -30,7 +30,7 @@
   }
   const style = document.createElement('style');
   style.textContent = `
-    #infinityRadioQuick{box-sizing:border-box;display:flex;gap:10px;align-items:center;margin:9px 0 12px;padding:10px 12px;
+    #infinityRadioQuick{box-sizing:border-box;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:9px 0 12px;padding:10px 12px;
       border:1px solid #9fcecc;border-radius:16px;background:linear-gradient(115deg,#e8faf7,#fff);color:#163e4b;
       box-shadow:0 4px 15px #184e4d12}
     #irQuickPlay{flex:none;width:48px;height:48px;min-height:48px;border:0;border-radius:50%;padding:0;
@@ -39,6 +39,10 @@
     #infinityRadioQuick .ir-quick-copy{flex:1 1 auto;min-width:0}
     #infinityRadioQuick .ir-quick-title{display:block;font-weight:900;font-size:14px;line-height:1.3}
     #infinityRadioQuick .ir-quick-status{display:block;max-width:100%;color:#43646a;font-size:11px;line-height:1.3;overflow-wrap:anywhere}
+    #infinityRadioQuick .ir-quick-search{display:flex;gap:8px;flex:1 0 100%;min-width:0;margin:2px 0 0}
+    #irQuickQuery{flex:1 1 auto;min-width:0;min-height:44px;border:1px solid #b5d6d7;border-radius:11px;background:#fff;color:#163e4b;font-size:15px;padding:9px 11px}
+    #irQuickSearchButton{flex:none;min-height:44px;border:0;border-radius:11px;padding:8px 12px;background:#136a76;color:#fff;font-size:14px;font-weight:800;cursor:pointer}
+    #irQuickQuery:focus-visible,#irQuickSearchButton:focus-visible{outline:3px solid #9c5dd6;outline-offset:3px}
     #irQuickStation{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:5px 10px;
       border:1px solid #b5d6d7;border-radius:11px;color:#155164;background:#fff;font-size:12px;font-weight:850;text-decoration:none}
     @media(max-width:360px){#infinityRadioQuick{flex-wrap:wrap}#irQuickStation{margin-left:58px}}
@@ -73,8 +77,32 @@
   const next = document.createElement('button');
   next.id='irQuickNext';next.type='button';next.textContent='⏭';
   next.setAttribute('aria-label','Next Infinity Radio song');next.disabled=true;
-  bar.append(play,next,copy,open);
+  const searchForm=document.createElement('form');
+  searchForm.id='irQuickSearch';
+  searchForm.className='ir-quick-search';
+  searchForm.setAttribute('role','search');
+  searchForm.setAttribute('aria-label','Search and listen inside Infinity Radio');
+  const searchInput=document.createElement('input');
+  searchInput.id='irQuickQuery';
+  searchInput.type='search';
+  searchInput.autocomplete='off';
+  searchInput.maxLength=120;
+  searchInput.placeholder='Song or artist in Infinity Radio';
+  searchInput.setAttribute('aria-label','Song or artist');
+  const searchButton=document.createElement('button');
+  searchButton.id='irQuickSearchButton';
+  searchButton.type='submit';
+  searchButton.textContent='Search & Listen';
+  searchForm.append(searchInput,searchButton);
+  bar.append(play,next,copy,open,searchForm);
   anchor.insertAdjacentElement('afterend',bar);
+  // Attach source-backed local radio cards beside the existing Infinity Radio.
+  // The browser loads one small module rather than adding seven player iframes.
+  const liveRadioScript = document.createElement('script');
+  liveRadioScript.src = '/iowa-live-radio-cards.js?v=20261105-states-db1';
+  liveRadioScript.defer = true;
+  document.head.appendChild(liveRadioScript);
+
 
   const audio = document.createElement('audio');
   audio.preload = 'none';
@@ -97,12 +125,13 @@
     if(!merged.length)return;
     const added=merged.filter(track=>!before.has(track.url)).length;
     tracks=merged;
-    if(playbackRequested&&selected){
+    if((playbackRequested||audio.getAttribute('src'))&&selected){
       trackIndex=Math.max(0,tracks.findIndex(track=>track.url===selected));
       if(added)newArrivalWaiting=true;
     }else if(added){trackIndex=0;}
     play.disabled=false;next.disabled=false;
     if(!playbackRequested)status.textContent=(origin==='cache'?'Saved collection':'Ready')+' · '+songCount();
+    emitRadioState();
     try{localStorage.setItem(CACHE_KEY,JSON.stringify(tracks));}catch(_){}
   }
   async function refreshCatalog() {
@@ -113,6 +142,7 @@
       if(!Array.isArray(json.tracks))throw Error('missing_catalog_tracks');
       let valid=mergeTracks(json.tracks,[]);
       if(!valid.length)throw Error('empty_catalog');
+      applyCatalog(valid,'live');
       if(valid.length<274){
         // A verified additive snapshot fills the gap while GitHub's moving
         // main branch and the edge JSON cache are still propagating.
@@ -139,8 +169,10 @@
     play.textContent = playing ? 'Ⅱ' : '▶';
     play.setAttribute('aria-label',playing?'Pause Infinity Radio':'Play Infinity Radio');
     play.setAttribute('aria-pressed',String(playing));
+    emitRadioState();
   }
   function setTrack() {
+    clearStall();
     audio.src = tracks[trackIndex].url;
     status.textContent = tracks[trackIndex].title+' · '+songCount();
   }
@@ -195,6 +227,25 @@
     setTrack();
     start();
   }
+  searchForm.addEventListener('submit',event=>{
+    event.preventDefault();
+    const term=searchInput.value.trim().toLowerCase();
+    if(term.length<2){status.textContent='Enter at least two letters to search Infinity Radio.';return;}
+    const found=tracks.findIndex(track=>track.title.toLowerCase().includes(term));
+    if(found<0){
+      status.textContent='Not found in the verified radio collection. Try a different song or artist.';
+      return; // Never redirect to YouTube or play an unrelated recording.
+    }
+    // One actual audio player: switch its source only after an explicit gesture.
+    ++generation;
+    if(playbackRequested)audio.pause();
+    trackIndex=found;
+    newArrivalWaiting=false;
+    failures=0;
+    playbackRequested=true;
+    setTrack();
+    start();
+  });
   next.addEventListener('click',()=>{
     if(!tracks.length)return;
     if(playbackRequested){
@@ -203,18 +254,85 @@
       newArrivalWaiting=false;setTrack();start();
     }else{trackIndex=(trackIndex+1)%tracks.length;setTrack();}
   });
-  play.addEventListener('click',() => {
+  // Shared transport: both music Quick Cards control THIS existing Infinity
+  // Radio audio element, never a new iframe or a second audio element.
+  function getRadioState() {
+    return {
+      ready: tracks.length > 0,
+      playing: playbackRequested && !audio.paused,
+      requested: playbackRequested,
+      title: tracks[trackIndex]?.title || '',
+      status: status.textContent || ''
+    };
+  }
+  function emitRadioState() {
+    if (typeof window === 'undefined' || typeof CustomEvent !== 'function' || typeof window.dispatchEvent !== 'function') return;
+    window.dispatchEvent(new CustomEvent('quantaphi:infinity-radio-state', {detail:getRadioState()}));
+  }
+  function toggleRadio() {
     if (playbackRequested) {
-      playbackRequested = false; ++generation; audio.pause(); setPlaying(false); status.textContent = 'Paused · ' + tracks[trackIndex].title;
-    } else if(tracks.length) {
+      playbackRequested = false;
+      ++generation;
+      audio.pause();
+      setPlaying(false);
+      status.textContent = 'Paused · ' + (tracks[trackIndex]?.title || 'Infinity Radio');
+    } else if (tracks.length) {
       playbackRequested = true;
       failures = 0;
-      // A deliberate new Play gesture retries temporary network failures.
+      if (typeof window !== 'undefined' && typeof CustomEvent === 'function' && typeof window.dispatchEvent === 'function')
+        window.dispatchEvent(new CustomEvent('quantaphi:infinity-radio-play'));
       unavailableSources.clear();
-      skippedSinceSuccess=0;
+      skippedSinceSuccess = 0;
       start();
+    } else {
+      status.textContent = 'Infinity Radio is loading its song collection.';
     }
-  });
+    emitRadioState();
+    return getRadioState();
+  }
+  if (typeof window !== 'undefined') {
+    window.InfinityRadioQuick = Object.freeze({toggle: toggleRadio, getState: getRadioState});
+    emitRadioState();
+  }
+
+  // INFINITY_STALL_RECOVERY_V1
+  let stallTimer=null;
+
+  function clearStall(){
+    clearTimeout(stallTimer);
+    stallTimer=null;
+  }
+
+  function recoverStall(){
+    if(stallTimer!==null)return;
+    if(!playbackRequested || !tracks.length)return;
+    const current=generation;
+    const position=audio.currentTime;
+
+    stallTimer=setTimeout(()=>{
+      stallTimer=null;
+
+      if(!playbackRequested ||
+         current!==generation ||
+         audio.ended ||
+         audio.currentTime>position)return;
+
+      console.warn('Infinity Radio: stalled source',trackIndex);
+
+      unavailableSources.add(tracks[trackIndex].url);
+      skippedSinceSuccess++;
+      advance('unavailable');
+    },15000);
+  }
+
+  audio.addEventListener('waiting',recoverStall);
+  audio.addEventListener('stalled',recoverStall);
+  audio.addEventListener('playing',clearStall);
+  audio.addEventListener('ended',clearStall);
+  audio.addEventListener('error',clearStall);
+  audio.addEventListener('pause',clearStall);
+
+  play.addEventListener('click', toggleRadio);
   audio.addEventListener('ended',()=>advance('ended'));
   audio.addEventListener('error',() => {
     if (!playbackRequested || !audio.getAttribute('src') || audio.ended) return;
@@ -227,5 +345,20 @@
   audio.addEventListener('playing',() => {
     if (!playbackRequested) { audio.pause(); setPlaying(false); return; }
     setPlaying(true);
+  });
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function')
+  window.addEventListener('quantaphi:station-selected', () => {
+    if (!playbackRequested) return;
+    playbackRequested=false; ++generation; audio.pause(); setPlaying(false);
+    status.textContent='Paused for another live radio station.';
+  });
+  // Artist Quick Cards play provider-owned media. Never mix Infinity's catalog
+  // beneath a visible Steve Miller or Pink Floyd YouTube player.
+  if (typeof window !== 'undefined' && typeof window.addEventListener === 'function')
+  window.addEventListener('quantaphi:artist-radio-start', () => {
+    if (!playbackRequested) return;
+    playbackRequested=false; ++generation; audio.pause(); setPlaying(false);
+    status.textContent='Paused for artist music player.';
+    emitRadioState();
   });
 })();
