@@ -45,7 +45,7 @@ test('Zeus opens the existing same-origin Bubbles chat inside its card, without 
  await expect(page.locator('#zeusAssistantPanel')).toBeVisible();
  await expect(open).toHaveAttribute('aria-expanded','true');
  const frame=page.locator('#zeusAssistantPanel iframe');
- await expect(frame).toHaveAttribute('src',/\\/bubbles\\.html\\?embed=1/);
+ await expect(frame).toHaveAttribute('src',/\/bubbles\.html\?embed=1/);
  const after=await page.evaluate(()=>({wallet:localStorage.getItem('starquest_session'),quants:localStorage.getItem('quantaPhiTokens')}));
  expect(after).toEqual(before);
  await open.click();
