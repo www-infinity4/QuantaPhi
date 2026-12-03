@@ -5,18 +5,18 @@
  */
 export const COLOR_MODEL='@cf/openai/gpt-oss-120b';
 const SPECS={
- red:{layers:['red'],mission:'Macro architecture, system boundaries, constraints and source scope',
+ red:{layers:['red'],mission:'Bounded shared Red context and authoritative pinned source snapshot: understand the owner request, locate only relevant source sectors, receive accepted Blue destination readback and reconcile evidence without rescanning the entire ecosystem',
   appendages:['architecture-scan','repository-map']},
- yellow:{layers:['yellow'],mission:'Evidence extraction, sources, provenance and factual checking',
+ yellow:{layers:['yellow'],mission:'Discover, filter and extract permitted sources within the Red snapshot with immutable IDs, source URLs and provenance; Yellow can continue discovering a different candidate while Blue transports a previously approved one within a bounded job',
   appendages:['data-extraction','source-reading','research-search']},
- blue:{layers:['blue'],mission:'Dependency validation, routing, contracts and implementation decisions',
-  appendages:['schema-check','dependency-map','repository-selector']},
- orange:{layers:['red','yellow'],mission:'Question why, compare broad context with extracted evidence and expose contradictions',
-  appendages:['question-explorer','data-extraction','hypothesis-check']},
- purple:{layers:['purple','blue','red'],mission:'Orchestrate and explain, using broad architectural and dependency context',
+ blue:{layers:['blue'],mission:'Transport or import only authorized verified source data through existing scoped adapters; validate schema, provenance, source-version fence, idempotency and destination ownership; distinguish blue.import_requested from a provider-confirmed write and required Red destination readback',
+  appendages:['schema-check','dependency-map','repository-selector','source-adapter','data-normalization','provenance-record']}, 
+ orange:{layers:['red','yellow'],mission:'Resolve ambiguous source and destination targets from programmer intent, pinned Red context and Yellow provenance; choose a bounded action, freeze source version and explain the decision without expanding owner permissions or rerunning routine decisions',
+  appendages:['question-explorer','data-extraction','hypothesis-check','architecture-decision']}, 
+ purple:{layers:['purple','blue','red'],mission:'Verified Purple assimilation means Red accepted a provider-backed Blue destination readback under the same source fence. This is not code approval or release: preserve independent Pink review, authenticated Green writer and Black receipt gates; never infer purple.integrated from prose',
   appendages:['role-handoff','capability-discovery','owner-summary']},
  green:{layers:['green','yellow','blue','pink','red','white'],
-  mission:'Implement carefully, retain research, dependency choices, regression review, broad architecture and final safety',
+  mission:'Green represents combined or overlapping Yellow discovery and approved Blue transport on independent items, plus the authenticated engineer that builds actual source artifacts. No green.build_committed without a real scoped writer commit and applicable tests; colored progress dots are not execution receipts',
   appendages:['repository-source','code-editor','sandbox-tests','dependency-map','data-extraction']},
  pink:{layers:['pink'],mission:'Independent test and review; reject unsound, out-of-scope and duplicate-only patches',
   appendages:['test-receipts','diff-review','regression-check']},
@@ -70,4 +70,19 @@ export function validateColorThoughtResponse(value,profile){
  }
  if(value.toolRequests.some(x=>!profile.appendages.includes(x)))throw Error('color_model_requested_unlisted_appendage');
  return {finding:value.finding,nextAction:value.nextAction,blockers:value.blockers,toolRequests:value.toolRequests};
+}
+
+
+// Identity is supplied by the server-owned inference adapter, never the
+// model JSON or a caller-provided provider name. Explicit pairs prevent
+// recording Gemini inference as GPT. Role/tool privileges remain unchanged.
+export function colorInferenceReceipt(profile,value,identity){
+ const valid=(identity?.provider==='cloudflare-workers-ai'&&identity.model===COLOR_MODEL)||
+  (identity?.provider==='gemini'&&identity.model==='gemini-2.5-flash');
+ if(!valid)throw Error('color_provider_receipt_invalid');
+ const parsed=validateColorThoughtResponse(value,profile);
+ return {ok:true,status:'model_inference_completed',provider:identity.provider,
+  model:identity.model,color:profile.color,layers:profile.layers,
+  appendages:profile.appendages,toolRequestsAreNotExecution:true,
+  authorizedOperationsPerformed:false,...parsed};
 }

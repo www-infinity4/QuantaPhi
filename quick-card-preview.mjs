@@ -11,13 +11,16 @@ export function safeLocalCardUrl(input,base='https://quantaphi.org/'){
  try{
   const url=new URL(String(input||''),base),origin=new URL(base).origin;
   if(url.origin!==origin||url.username||url.password||!['https:','http:'].includes(url.protocol))return '';
-  if(!(/\/(?:cards\/[a-z0-9-]{5,91}|source-quick-card\.html|science-quick-card\.html|quanta-feed-card\.html|bubbles-card-host\.html|storybook\/|studio\/|resonance\.html|trending-now\.html|quick-card-wiring\.html|x-money\.html|levis-501\.html|integra-validation\.html)(?:$|[?#\/])/i.test(url.pathname+url.search)))return '';
+  if(!(/\/(?:cards\/[a-z0-9-]{5,91}|source-quick-card\.html|science-quick-card\.html|quanta-feed-card\.html|bubbles-card-host\.html|storybook\/|studio\/|resonance\.html|trending-now\.html|quick-card-wiring\.html|x-money\.html|levis-501\.html|integra-validation\.html|disability-housing\.html|housing-help\.html)(?:$|[?#\/])/i.test(url.pathname+url.search)))return '';
   return url.href;
  }catch{return ''}
 }
 export function safePreviewImage(input,base='https://quantaphi.org/'){
- try{const url=new URL(String(input||''),base);if(url.protocol!=='https:'||url.username||url.password||url.href.length>1600||url.pathname==='/preview.png')return '';
-  if(!/\.(?:png|jpg|jpeg|gif|webp)$/i.test(url.pathname)&&!(url.hostname==='lsco.scene7.com'&&url.pathname.startsWith('/is/image/')))return '';
+ try{const url=new URL(String(input||''),base);if(url.protocol!=='https:'||url.username||url.password||url.port||url.href.length>1600||url.pathname==='/preview.png'||/\.(?:svg|html|js)$/i.test(url.pathname))return '';
+  const sourceCDN=(['lsco.scene7.com','lscoglobal.scene7.com'].includes(url.hostname)&&url.pathname.startsWith('/is/image/'))||
+   (url.hostname==='img.guess.com'&&url.pathname.startsWith('/image/upload/'));
+  if(!/\.(?:png|jpg|jpeg|gif|webp)$/i.test(url.pathname)&&!sourceCDN)return '';
+  if(['localhost','127.0.0.1','0.0.0.0','[::1]'].includes(url.hostname)||url.hostname.endsWith('.local'))return '';
   return url.href;
  }catch{return ''}
 }
