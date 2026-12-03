@@ -1,9 +1,18 @@
 import {mountCardActions} from './quanta-card-actions.mjs';
+import {mountCardSourceImage,websiteFaviconUrl} from './card-source-images.mjs';
+import {mountIntegraXTour} from './quanta-integra-x-tour.mjs';
+import {mountIntegraAutomationGuide} from './integra-automation-router.mjs';
 import {showCardWebsiteResults} from './tinyfish-card-reader.mjs';
 import {tinyfishCard} from './tinyfish-card-catalog.mjs';
 import {liveSourceProfile,showLiveSourceResults} from './quanta-card-live-source.mjs';
+import {mountMarketplaceCarousel} from './quanta-marketplace-carousel.mjs?v=20261101-unified-market1';
 import {mountStarMakerQuickCard} from './starmaker-quick-card.mjs';
+import {mountMotorcycleQuickCard} from './motorcycle-quick-cards.mjs';
 import {mountKaraokeLab} from './quanta-karaoke-lab.mjs';
+import {mountCreatorPostCard} from './creator-post-cards.mjs';
+import {mountYouTubeCreatorCard} from './youtube-creator-cards.mjs';
+import {mountMixedCreatorCard} from './youtube-creator-mixed-card.mjs';
+import {mountFamilyParentingTvCard} from './family-parenting-tv-card.mjs';
 /* Infinity card experiences: real local controls, consented embeds, verified open APIs.
  * Never invent publisher feeds, balances, trending lists, streaming rights or provider sessions.
  */
@@ -46,7 +55,14 @@ export function createCardArtwork(card,small=false){
  const theme=/radio/.test(text)?'radio':/music|karaoke|starmaker/.test(text)?'music':/youtube|video|tiktok/.test(text)?'video':/news|cnn|fox/.test(text)?'news':/social|facebook|instagram|reddit|whatsapp|x \/ grok/.test(text)?'social':/coin|vam|silver|gold|mint|pcgs|ngc/.test(text)?'coin':/market|ebay|toy|antique/.test(text)?'market':/finance|invest|robinhood|chime/.test(text)?'finance':/science|knowledge|wikipedia/.test(text)?'research':'other';
  art.dataset.theme=variants.includes(theme)?theme:'other';
  art.dataset.brand=/^[a-z0-9-]{1,45}$/.test(card.id||'')?card.id:'other';
- if(card.id==='fox-one'||card.id==='fox-one-live-news'){
+ if(card.creatorId&&card.image){
+  art.classList.add('qcx-creator-art');
+  const portrait=node('img','qcx-creator-portrait');portrait.alt='Elena Cardone · X profile portrait';
+  portrait.src=card.image;portrait.loading='lazy';portrait.referrerPolicy='no-referrer';
+  portrait.addEventListener('error',()=>portrait.remove(),{once:true});
+  art.append(portrait,node('span','qcx-art-kicker','INFINITY 2026® · PUBLIC SOURCE'),
+   node('strong','qcx-brand-title',title),node('span','qcx-brand-caption',card.postId?'Source-linked post · independent summary':'Indexed posts · browse by topic'));
+ }else if(card.id==='fox-one'||card.id==='fox-one-live-news'){
   art.classList.add('qcx-fox-one');
   const foxWordmark=node('img','qcx-fox-one-logo');
   foxWordmark.alt='FOX One official wordmark';foxWordmark.loading='lazy';
@@ -63,6 +79,17 @@ export function createCardArtwork(card,small=false){
   logo.src='https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png';
   logo.addEventListener('error',()=>{logo.hidden=true;art.append(node('strong','qcx-google-backup','Google'))},{once:true});
   art.append(logo,node('span','qcx-brand-caption','Search Google from this QuantaPhi card'));
+ }else if(card.id==='pcla-picocela'){
+  // Original schematic, not a manufacturer photo or a stock-price chart.
+  art.classList.add('qcx-pcla-art');
+  const hero=node('div','qcx-pcla-hero');
+  hero.append(node('span','qcx-pcla-ticker','NASDAQ · PCLA'),node('strong','qcx-pcla-company','PicoCELA'));
+  const mesh=node('div','qcx-pcla-mesh');mesh.setAttribute('aria-hidden','true');
+  for(let n=0;n<6;n++)mesh.append(node('span','qcx-pcla-node qcx-pcla-node-'+(n+1)));
+  mesh.append(node('span','qcx-pcla-infinity','∞'));
+  hero.append(mesh,node('span','qcx-pcla-tech','PBE · MULTI-HOP NETWORKS'),
+    node('span','qcx-pcla-caption','Japan · Wireless infrastructure · Cloud management'));
+  art.append(hero);
  }else if(card.official){
   // Full-height source-owned icon, paired with real brand name and a
   // distinct branded composition; no arbitrary two-letter cover art.
@@ -81,10 +108,37 @@ export function createCardArtwork(card,small=false){
  }else{
   art.append(node('strong','qcx-art-mark',mark),node('span','qcx-art-name',title));
  }
+ // Every source/catalog card gets an authentic site image when available;
+ // unknown sources retain the genuine publisher/favicon identity rather than a blank.
+ if(!card.official){
+  const icon=websiteFaviconUrl(card);
+  const internal=typeof card.url==='string'&&card.url.startsWith('/')&&!card.url.startsWith('//');
+  if(icon||internal){
+   const badge=node('img','qcx-website-mark');
+   badge.alt=icon?title+' source website icon':'QuantaPhi original site artwork';
+   badge.loading='lazy';badge.decoding='async';
+   badge.src=icon||'/preview.png';
+   badge.addEventListener('error',()=>{badge.remove()},{once:true});
+   art.append(badge);
+  }
+ }
+ mountCardSourceImage(art,card,{small});
  art.setAttribute('aria-label',title+' '+category+' cover');
  return art;
 }
 function searchTool(root,card,options={}){
+ if(['ebay','vintage-toys','antique-collectibles'].includes(card.id)&&!options.singleProvider){
+  mountMarketplaceCarousel(root,card);
+  // Preserve the prior, separately verified TinyFish source reader for those
+  // who need eBay-only results. Closed by default: one visible primary search.
+  if(tinyfishCard(card.id)){
+   const advanced=node('details','qcx-ebay-direct');
+   advanced.append(node('summary','','Search '+(card.id==='ebay'?'eBay':'original eBay listings')+' only'));
+   searchTool(advanced,card,{singleProvider:true});
+   root.append(advanced);
+  }
+  return true;
+ }
  const spec=searchBase[card.id];if(!spec)return false;
  const direct=card.id==='google'||card.id==='bing';
  if(!direct&&!tinyfishCard(card.id))return false;
@@ -133,24 +187,69 @@ const youtubeId=value=>{
 const tiktokId=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||!['www.tiktok.com','tiktok.com'].includes(u.hostname))return null;const m=u.pathname.match(/\/video\/(\d{16,22})/);return m?m[1]:null;}catch{return null}};
 const spotifyEmbed=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.hostname!=='open.spotify.com')return null;const m=u.pathname.match(/^\/(?:intl-[a-z]{2}\/)?(track|album|playlist|episode|show)\/([A-Za-z0-9]{15,30})\/?$/);return m?'https://open.spotify.com/embed/'+m[1]+'/'+m[2]:null}catch{return null}};
 export const validMediaUrl=(provider,value)=>provider==='youtube'?Boolean(youtubeId(value)):provider==='tiktok'?Boolean(tiktokId(value)):provider==='spotify'?Boolean(spotifyEmbed(value)):false;
-function mediaPlayer(root,id){
- const panel=section(root,'PLAY · REAL PROVIDER MEDIA',id==='youtube'?'Your YouTube reel':id==='tiktok'?'Watch a TikTok':'Play a Spotify selection');
+let activeLinkMediaFrame=null,activeLinkMediaStop=null;
+if(typeof window!=='undefined')window.addEventListener('quantaphi:youtube-player-stop',()=>{
+ if(activeLinkMediaStop)activeLinkMediaStop();
+});
+function mediaPlayer(root,id,initialVideo=null){
+ const panel=section(root,'PLAY · REAL PROVIDER MEDIA',initialVideo?'Source-identified YouTube video':id==='youtube'?'Your YouTube reel':id==='tiktok'?'Watch a TikTok':'Play a Spotify selection');
+ if(initialVideo?.reviewedYouTubeVideoId&&id==='youtube'&&youtubeId(initialVideo.sourceUrl)===initialVideo.reviewedYouTubeVideoId){
+  const preview=node('img','qcx-thumb');preview.src=initialVideo.image;
+  preview.alt='Original YouTube thumbnail · '+initialVideo.name;preview.loading='lazy';
+  preview.style.maxWidth='100%';preview.style.height='auto';
+  preview.addEventListener('error',()=>preview.remove(),{once:true});
+  panel.append(preview,node('h4','',initialVideo.name),
+   node('p','qcx-note','Owner-submitted public video · publisher and exact publication date not independently verified · general media only'),
+   link('Original video on YouTube',initialVideo.sourceUrl));
+ }
  note(panel,'Paste a public '+(id==='youtube'?'YouTube video or Short':id==='tiktok'?'TikTok video':'Spotify track, album or playlist')+' URL. Nothing is loaded until you press Play.');
  const form=node('form','qcx-search-form');const field=input('Paste an original '+id+' URL','Public media URL');
+ if(initialVideo?.reviewedYouTubeVideoId&&youtubeId(initialVideo.sourceUrl)===initialVideo.reviewedYouTubeVideoId)field.value=initialVideo.sourceUrl;
  const button=node('button','qcx-button','Play in card');button.type='submit';form.append(field,button);
  const result=node('div','qcx-player');result.setAttribute('aria-live','polite');
+ const stop=node('button','qcx-button','Stop playback');stop.type='button';stop.hidden=true;
+ const clearPlayback=()=>{
+  if(activeLinkMediaFrame&&result.contains(activeLinkMediaFrame))activeLinkMediaFrame=null;
+  if(activeLinkMediaStop===clearPlayback)activeLinkMediaStop=null;
+  result.replaceChildren();stop.hidden=true;
+ };
+ stop.addEventListener('click',clearPlayback);
  form.addEventListener('submit',e=>{
   e.preventDefault();
   const src=id==='youtube'?(youtubeId(field.value)?'https://www.youtube-nocookie.com/embed/'+youtubeId(field.value):null):
    id==='tiktok'?(tiktokId(field.value)?'https://www.tiktok.com/player/v1/'+tiktokId(field.value):null):spotifyEmbed(field.value);
-  result.replaceChildren();
+  if(id==='youtube'&&typeof window!=='undefined')window.dispatchEvent(new Event('quantaphi:youtube-player-stop'));
+  if(activeLinkMediaStop)activeLinkMediaStop();
+  if(activeLinkMediaFrame)activeLinkMediaFrame.remove();activeLinkMediaFrame=null;
+  result.replaceChildren();stop.hidden=true;
   if(!src){note(result,'This is not a supported public '+id+' URL. Paste the original link.');return;}
   const frame=node('iframe','qcx-video');frame.src=src;frame.title=id+' player';
   frame.loading='lazy';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share';
   if(id!=='spotify')frame.allowFullscreen=true;
-  if(id==='spotify')frame.style.aspectRatio='4 / 2';result.append(frame);
+  if(id==='spotify')frame.style.aspectRatio='4 / 2';
+  result.append(frame);activeLinkMediaFrame=frame;activeLinkMediaStop=clearPlayback;stop.hidden=false;
  });
- panel.append(form,result);
+ panel.append(form,stop,result);
+ if(id==='youtube'&&initialVideo?.reviewedYouTubeVideoId){
+  const moreButton=node('button','qcx-button','View more videos');moreButton.type='button';
+  moreButton.style.minHeight='48px';moreButton.setAttribute('aria-expanded','false');
+  const moreRoot=node('div','qcx-owner-more-videos');moreRoot.hidden=true;
+  moreButton.addEventListener('click',()=>{
+   const show=moreRoot.hidden;
+   moreRoot.hidden=!show;
+   moreButton.textContent=show?'Hide more videos':'View more videos';
+   moreButton.setAttribute('aria-expanded',String(show));
+   if(show){
+    // Reuse the original paged creator viewer and its authenticated public
+    // RSS proxy. Unknown uploader identities are never invented.
+    mountMixedCreatorCard(moreRoot,{youtubeMixedFeed:true,initialCreatorChannel:'owner'});
+   }else{
+    if(typeof window!=='undefined')window.dispatchEvent(new Event('quantaphi:youtube-player-stop'));
+    moreRoot.replaceChildren();
+   }
+  });
+  panel.append(moreButton,moreRoot);
+ }
  return panel;
 }
 async function wikiSearch(root,query){
@@ -334,15 +433,59 @@ export function mountFoxOneSpot(root,card){
   }
  }
 }
+function mountPclaResearch(root,card){
+ const panel=section(root,'PCLA · SOURCE-BACKED RESEARCH','PicoCELA Mesh Networks');
+ note(panel,'PicoCELA is a Japanese wireless-networking company. Infinity is the QuantaPhi visual theme, not a verified commercial partnership.');
+ const list=node('ul','qcx-pcla-points');
+ for(const item of [
+  'PicoCELA Backhaul Engine: multi-hop wireless backhaul extends Wi-Fi coverage.',
+  'PicoManager: cloud management for connected mesh access points.',
+  'Review technology and independent market risks.'
+ ])list.append(node('li','',item));
+ panel.append(list);
+ const sources=node('div','qcx-pcla-links');
+ sources.append(link('Official PicoCELA',card.official),link('Market history',card.marketUrl));
+ panel.append(sources);
+ const close=typeof card.quoteCloseUsd==='number'?'USD '+card.quoteCloseUsd.toFixed(2):'unavailable';
+ note(panel,'Historical PCLA closing price: '+close+' on '+card.quoteDate+'. This is NOT a live quote.');
+ note(panel,'Corporate action: '+card.splitRatio+' reverse stock split in January 2026. Per-share price alone does not prove gains. Compare split-adjusted returns and share quantities. Not financial advice.');
+}
 export function mountCardTools(root,card){
  if(!root||!card)return;root.replaceChildren();
  root.classList.add('qcx-experience');root.append(node('p','qcx-eyebrow','INTERACTIVE CARD · '+String(card.category||card.kind||'Explore').toUpperCase()));
  const id=card.id;
+ if(card.reviewedYouTubeVideoId&&card.contentBoundary==='general-media'){
+  root.append(mediaPlayer(root,'youtube',card));
+  mountCardActions(root,card,{showSearch:false});return;
+ }
+ if(mountFamilyParentingTvCard(root,card)){
+  mountCardActions(root,card,{showSearch:false});return;
+ }
+ if(mountMixedCreatorCard(root,card)){
+  mountCardActions(root,card,{showSearch:false});return;
+ }
+ if(mountYouTubeCreatorCard(root,card)){
+  mountCardActions(root,card,{showSearch:false});return;
+ }
+ if(mountCreatorPostCard(root,card)){
+  mountCardActions(root,card,{showSearch:false});return;
+ }
+ if(id==='pcla-picocela'){
+  mountPclaResearch(root,card);
+  mountCardActions(root,card,{showSearch:false});
+  return;
+ }
+ if(id==='x')mountIntegraXTour(root);
+ if(id==='x')mountIntegraAutomationGuide(root);
  if(id==='chatgpt'){
   // This card is a real-website launch surface, not a fake site search,
   // local checklist or an imitation ChatGPT reply. The official viewer
   // mounts beside these original shared actions in source-quick-cards.mjs.
   root.append(node('p','qcx-note','Sign in and use the actual ChatGPT website with the official website controls below.'));
+  mountCardActions(root,card,{showSearch:false});
+  return;
+ }
+ if(mountMotorcycleQuickCard(root,card)){
   mountCardActions(root,card,{showSearch:false});
   return;
  }
