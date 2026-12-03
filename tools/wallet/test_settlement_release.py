@@ -68,5 +68,27 @@ class SettlementReleaseTests(unittest.TestCase):
         self.assertIn("external_writers_paused",workflow)
         self.assertIn("github.event_name == 'workflow_dispatch'",workflow)
 
+    def test_exact_stage_receipt_required(self):
+        good={"stageVersionVerified":True,"productionUnchanged":True,"stageUploadAttempted":True,
+              "githubSha":release.SOURCE["infinity-brain-clock"],"stagedVersionId":release.TARGETS["infinity-brain-clock"],
+              "previousActiveVersionId":next(iter(release.BASELINES["infinity-brain-clock"][1])),
+              "productionDeploymentId":release.BASELINES["infinity-brain-clock"][0],"canaryPromoted":False}
+        release.check_stage_receipt(good)
+        for field,value in [("stageVersionVerified",False),("productionUnchanged",False),("stageUploadAttempted",False),
+                            ("githubSha","wrong"),("stagedVersionId","wrong"),("previousActiveVersionId","wrong"),
+                            ("productionDeploymentId","wrong"),("canaryPromoted",True)]:
+            with self.subTest(field=field),self.assertRaises(RuntimeError):
+                release.check_stage_receipt({**good,field:value})
+        with self.assertRaises(RuntimeError):
+            release.check_stage_receipt({})
+
+    def test_coordination_merge_does_not_trigger_gateway_deploy(self):
+        workflow=(release.ROOT/".github/workflows/deploy-bubbles-semantic-tools.yml").read_text()
+        before,after=workflow.split("  push:",1)
+        push=after.split("  workflow_dispatch:",1)[0]
+        self.assertIn(".github/workflows/deploy-bubbles-semantic-tools.yml",before)
+        self.assertNotIn(".github/workflows/deploy-bubbles-semantic-tools.yml",push)
+        self.assertIn("workers/bubbles-tools/**",push)
+
 if __name__=="__main__":
     unittest.main()
