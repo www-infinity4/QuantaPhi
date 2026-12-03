@@ -55,11 +55,9 @@ export function filterSpecialists(items,{search='',category='',status='',sourceT
 }
 export function makeStarterPrompt(agent){
  if(!agent?.id||!agent?.description)return '';
- return ('Use the '+normalized(agent.name,90)+' specialist profile in Bubbles. Focus: '+normalized(agent.description,520)+
-  '. Source: '+normalized(agent.sourceName,120)+'. This is a profile, not a separate connected AI model. '+
-  'Before using external tools, verify the Bubbles adapter, account permission and actual tool receipt. '+
-  'If access is missing, say what is unavailable and help me plan safely without claiming execution. '+
-  'Ask me what I want to do with this specialty.').slice(0,2300);
+ return ('What is the '+normalized(agent.name,90)+' specialist profile? This is a profile, not a separate connected AI model. '+
+  'External tools require independent authorization; do not claim execution without an actual tool receipt. '+
+  'What information do you need from me to help with this specialty?');
 }
 export function safeDraft(existing,suggestion){
  if(normalized(existing,1))return {ok:false,reason:'draft_exists'};
@@ -82,12 +80,9 @@ export function prepareExistingBubblesComposer(agent){
  if(!input)return {ok:false,reason:'composer_unavailable'};
  const result=safeDraft(input.value,makeStarterPrompt(agent));
  if(!result.ok)return result;
- input.value=result.text;
- input.dispatchEvent(new Event('input',{bubbles:true}));
- // Opening the existing chat is not a send or permission grant.
- const panel=input.closest('.ba-panel');
- if(panel?.hidden){const launcher=document.querySelector('.ba-launcher');if(launcher)launcher.click();}
- input.focus();
+ const detail={version:1,sourceCardId:'ai-specialist',draft:result.text};
+ window.dispatchEvent(new CustomEvent('quantaphi:bubbles:card-context',{detail}));
+ if(!detail.handled)return {ok:false,reason:detail.blocked==='unsent'?'draft_exists':'composer_unavailable'};
  input.scrollIntoView?.({block:'nearest',behavior:'smooth'});
  return {ok:true};
 }

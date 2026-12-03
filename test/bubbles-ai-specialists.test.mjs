@@ -1,8 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { buildSpecialists, filterSpecialists, makeStarterPrompt, safeDraft, prepareExistingBubblesComposer } from '../bubbles-ai-specialists.mjs';
 
+const brainTools=createRequire(import.meta.url)('../bubbles-brain-actions.js');
 const skillCatalog=JSON.parse(readFileSync(new URL('../bubbles-skill-catalog.json',import.meta.url),'utf8'));
 const providerSources=JSON.parse(readFileSync(new URL('../bubbles-ai-plugin-sources.json',import.meta.url),'utf8'));
 const specialists=buildSpecialists(skillCatalog,providerSources);
@@ -34,12 +36,21 @@ test('search and readiness filters find relevant specialists without false match
 test('starter prompts require independent authorization and never silently send',()=>{
  const agent=specialists.find(x=>x.sourceType==='plugin_source');
  const prompt=makeStarterPrompt(agent);
- assert.match(prompt,/verify|check|confirm/i);
- assert.match(prompt,/permission|access|authorization/i);
+ assert.match(prompt,/authorization/i);
+ assert.match(prompt,/receipt/i);
  assert.ok(prompt.length<=2400);
  assert.deepEqual(safeDraft('Existing unsent message',prompt),{ok:false,reason:'draft_exists'});
  assert.equal(safeDraft('',prompt).ok,true);
  assert.ok(!safeDraft('', ' '.repeat(10)).ok);
+});
+
+test('every unmodified specialist prompt is a question, not an owner work request',()=>{
+ for(const agent of specialists){
+  const prompt=makeStarterPrompt(agent);
+  assert.match(prompt,/^What is the /);
+  assert.equal(brainTools.classify(prompt),'chat',agent.name);
+  assert.equal(brainTools.firstPartyRepairTarget(prompt),null,agent.name);
+ }
 });
 
 test('Bubbles page mounts specialist buttons beside the existing single composer',()=>{
@@ -53,26 +64,34 @@ test('Bubbles page mounts specialist buttons beside the existing single composer
 
 test('AI button prepares the existing composer but never overwrites or auto-submits a draft',()=>{
  const originalDocument=globalThis.document;
- const input={value:'Already writing a request',focusCount:0,inputEvents:0,
-  closest(){return {hidden:false};},
-  focus(){this.focusCount++;},
-  scrollIntoView(){},
-  dispatchEvent(event){assert.equal(event.type,'input');this.inputEvents++;}
- };
+ const originalWindow=globalThis.window;
+ const input={value:'Already writing a request',scrollIntoView(){}};
+ let handoffs=0;
  globalThis.document={querySelector(selector){return selector.includes('#bubblesAICard')?input:null;}};
+ globalThis.window={dispatchEvent(event){
+  assert.equal(event.type,'quantaphi:bubbles:card-context');
+  handoffs++;
+  input.value=event.detail.draft;
+  event.detail.handled=true;
+ }};
  try{
   const agent=specialists.find(x=>x.sourceType==='plugin_source');
   assert.deepEqual(prepareExistingBubblesComposer(agent),{ok:false,reason:'draft_exists'});
   assert.equal(input.value,'Already writing a request');
-  assert.equal(input.inputEvents,0);
+  assert.equal(handoffs,0);
   input.value='';
   assert.deepEqual(prepareExistingBubblesComposer(agent),{ok:true});
-  assert.match(input.value,/specialist profile in Bubbles/i);
-  assert.match(input.value,/verify the Bubbles adapter/i);
-  assert.equal(input.inputEvents,1);
-  assert.equal(input.focusCount,1);
+  assert.match(input.value,/specialist profile/i);
+  assert.match(input.value,/independent authorization/i);
+  assert.equal(handoffs,1);
+  input.value='';
+  globalThis.window={dispatchEvent(){}};
+  assert.deepEqual(prepareExistingBubblesComposer(agent),{ok:false,reason:'composer_unavailable'});
+  assert.equal(input.value,'');
  }finally{
   if(originalDocument===undefined)delete globalThis.document;
   else globalThis.document=originalDocument;
+  if(originalWindow===undefined)delete globalThis.window;
+  else globalThis.window=originalWindow;
  }
 });
