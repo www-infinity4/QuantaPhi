@@ -104,7 +104,8 @@ benchmark remains available through its separate deterministic and MCP paths.
 If the request is unresolved, it returns
 `waiting` with a specific missing-value question and runs no tool. The
 response marks `finished` only from a returned `complete` tool receipt;
-other receipt states are labeled `blocked` or `waiting`. Four paraphrases
+search excerpts are marked `partial` when an explanation remains unanswered,
+and other receipt states are labeled `blocked` or `waiting`. Four paraphrases
 of one resonance goal and ambiguous/unsafe cases are exercised in
 `test/bubbles-semantic-tools.test.mjs`. This tests the **mocked structured
 model decision plus the real deterministic read adapter**. It is not a

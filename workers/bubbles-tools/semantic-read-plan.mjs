@@ -14,6 +14,7 @@ const STOP=new Set(['a','an','in','of','on','to','the','and','for','with','what'
  'latest','current','more','information','anything','something','it']);
 const terms=value=>normalize(value).split(' ').filter(w=>w&&!STOP.has(w));
 export const semanticReadTools=Object.freeze(['web_search','weather_current','resonance_calculate','news_headlines']);
+export const forbidsSearch=text=>/\b(?:do not|don't|never|without)\s+(?:use\s+)?(?:search(?:ing)?|browse|browsing|look(?:ing)?\s+up)\b/i.test(String(text||''));
 const matches=(a,b)=>Math.abs(Number(a)-Number(b))<=1e-12*Math.max(Math.abs(a),Math.abs(b));
 const requestHasCall=result=>{
  const calls=result?.choices?.[0]?.message?.tool_calls||result?.tool_calls||
@@ -60,6 +61,8 @@ export function compileSemanticReadPlan(utterance,decision){
     'Which town and state should I use? I will not guess your location.');
  }
  if(proposal.name==='web_search'){
+  if(forbidsSearch(question))return needs('search_not_requested',
+   'I will not search the web for this request. No action was taken.');
   // Every meaningful search term must be present in the original utterance.
   // "Search that" cannot become a model-invented person, city, or website.
   const source=new Set(terms(question)),topic=terms(proposal.query);

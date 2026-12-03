@@ -6,7 +6,7 @@ import {wantsPublicX,publicXRead} from './public-x.mjs';
 import {browserTool} from './browser.mjs';
 import {researchArticle} from './research.mjs';
 import {handleMcp,mcpTools,selectMcpTool} from './mcp.mjs';
-import {compileSemanticReadPlan,semanticReadTools} from './semantic-read-plan.mjs';
+import {compileSemanticReadPlan,semanticReadTools,forbidsSearch} from './semantic-read-plan.mjs';
 import {calculateOrganicBenchmark,organicSpeechArgs,describeOrganic} from './organic-benchmark.mjs';
 import {semanticDecision,interpretOwnerWork} from './semantic-intent.mjs';
 import {lookupKind,webSearch,currentWeather,compareWeather} from './search.mjs';
@@ -78,6 +78,7 @@ export function isSourceDraftRequest(text){
 // instructions to browse nonexistent deployed assets.
 export function isSourceReviewRequest(text){
  const raw=String(text||'').trim();
+ if(/^(?:please\s+)?review (?:this|the (?:provided|attached)) source:\s*\n/i.test(raw))return true;
  const marker=/(?:^|[\s.])(?:Excerpt|Source):\s*\n/i.exec(raw);
  if(!marker)return false;
  const instruction=raw.slice(0,marker.index).slice(0,700);
@@ -644,7 +645,7 @@ async function execute(request,env,body){
  if(tool==='public_x.read'){const result=await publicXRead(env);return response(request,{...result,receipt:{...receipt,...result.receipt}});}
  const aliasExplanation=explainUnverifiedAlias(question);
  if(aliasExplanation)return response(request,{ok:true,output:aliasExplanation,receipt:{...receipt,tool:'alias.safety_explanation',status:'complete',executed:false,repositoryActionsVerified:false}});
- if(body.mcp===true&&env.AI&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)&&needsReadAgent(question)){
+ if(body.mcp===true&&env.AI&&!forbidsSearch(question)&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)&&needsReadAgent(question)){
   const evidence=await runReadAgent({question,input:clean(body.input,6000),
    plan:options=>planReadSteps(env.AI,options),
    invoke:async step=>{
@@ -702,6 +703,8 @@ async function execute(request,env,body){
   return response(request,{...result,ok:true,receipt:{...receipt,status:result.ok?'complete':result.partial?'partial':result.needsLocation?'needs_input':'failed',provider:result.provider||'Open-Meteo',observedAt:result.observedAt||null}});
  }
  if(tool==='web.search'){
+  if(forbidsSearch(question))return response(request,{ok:true,output:'I will not search the web for this request. No action was taken.',
+   receipt:{...receipt,status:'needs_input',repositoryActionsVerified:false}});
   const result=await webSearch(question,env);
   const sources=result.results.map(x=>({title:x.title,url:x.url,excerpt:x.snippet,provider:x.engine,readScope:'Search result excerpt; full article not fetched'}));
   const output=sources.length?'Live results from '+result.provider+': '+sources.slice(0,5).map((x,i)=>(i+1)+'. '+x.title+' — '+x.excerpt).join('\n'):'Search sources are unavailable. No results were invented. You can still open Google Search using the supplied button.';
@@ -755,8 +758,17 @@ async function execute(request,env,body){
  // The model may choose one read-only registered tool, but never chooses a
  // repository writer, phone action, permission grant or arbitrary URL.
  // Deterministic requests above still take the fastest direct route.
- if(body.mcp===true&&tool==='oracle.chat'&&shouldSelectReadTool(question)&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)){
-  const found=await selectMcpTool(env,question,command=>runMcpRead(request,env,command,question),
+ if(body.mcp===true&&tool==='oracle.chat'&&shouldSelectReadTool(question)&&!forbidsSearch(question)&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)){
+  const found=await selectMcpTool(env,question,command=>{
+   if(command.name==='web_search'||command.name==='resonance_calculate'){
+    const {name,...args}=command;
+    const plan=compileSemanticReadPlan(question,{tool_calls:[{function:{name,arguments:args}}]});
+    if(plan.status!=='ready')return {ok:true,output:plan.output,
+     semantic:{pipeline:'bubbles-semantic-read-v1',state:'waiting',reason:plan.reason},
+     receipt:{tool:'semantic.plan',status:'needs_input',repositoryActionsVerified:false}};
+   }
+   return runMcpRead(request,env,command,question);
+  },
    {location:body.location||body.context?.location||''});
   if(found&&found.receipt?.tool){
    return response(request,{...found,receipt:{...found.receipt,
@@ -765,8 +777,9 @@ async function execute(request,env,body){
   }
  }
  return gptReply(request,env,clean(body.input,32000)||question,receipt,null,question,
+  !isSourceDraftRequest(question)&&!isSourceReviewRequest(question)&&!forbidsSearch(question)&&
   !/\b(?:difference|distinguish)\b.*\b(?:suggest\w*|propos\w*)\b.*\b(?:search|tool)\b/i.test(question)&&
-  (body.mcp!==true||shouldSelectReadTool(question)&&!/\b(?:delete|purchase|pay|transfer|approve|authorize|deploy|merge|commit|install|edit|modify|repair|fix|implement|build|create)\b/i.test(question)));
+  (body.mcp!==true||!(/^(?:hi|hello|hey|thanks|thank you)\b/i.test(question)||/\b(?:delete|purchase|pay|transfer|approve|authorize|deploy|merge|commit|install|edit|modify|repair|fix|implement|build|create)\b/i.test(question))));
 }
 // Avoid a redundant GPT tool-selector inference during ordinary chat.
 // Tools still require the existing schema validation and authorization.
@@ -879,12 +892,14 @@ async function gptReply(request,env,input,receipt,evidence=null,userRequest='',s
     semantic:{pipeline:'bubbles-semantic-read-v1',state:'blocked',goal:plan.goal},
     receipt:{...receipt,tool:plan.action.name,status:'failed',repositoryActionsVerified:false}
    })}
-   const state=verified.receipt?.status==='complete'?'finished':
+   const partial=plan.goal==='web_search'&&/\b(?:why|how|explain|compare|research|summari[sz]e|analy[sz]e)\b/i.test(userRequest);
+   const state=verified.receipt?.status==='complete'?(partial?'partial':'finished'):
     verified.receipt?.status==='needs_input'?'waiting':'blocked';
    // The tool itself supplies natural-language output AND its genuine receipt.
    // Do not ask a second language model to rewrite verified measurements or
    // invent a summary: the actual tool result is the user-visible answer.
    return response(request,{...verified,
+    ...(partial&&state==='partial'?{output:verified.output+'\nThese are search excerpts; the requested explanation remains incomplete.',answerStatus:'partial'}:{}),
     semantic:{pipeline:'bubbles-semantic-read-v1',state,goal:plan.goal,
      evidence:plan.proof.source},
     receipt:{...verified.receipt,selection:'semantic_function_call',

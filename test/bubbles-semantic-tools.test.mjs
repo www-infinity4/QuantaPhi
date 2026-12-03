@@ -8,10 +8,10 @@ const call=(name,args)=>({choices:[{message:{tool_calls:[{type:'function',functi
  name,arguments:JSON.stringify(args)
 }}]}}]});
 
-const assist=async(request,run)=>{
+const assist=async(request,run,extra={})=>{
  const response=await worker.fetch(new Request('https://tools/v1/assist',{
   method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
-  body:JSON.stringify({request})
+  body:JSON.stringify({request,...extra})
  }),{AI:{run}});
  assert.equal(response.status,200);
  return response.json();
@@ -62,6 +62,41 @@ test('structured output function calls use the same grounded execution path',asy
  assert.equal(result.receipt.tool,'resonance.calculate');
 });
 
+test('MCP selector cannot invent LC values and non-keyword paraphrases still reach semantic chat',async()=>{
+ const invalid=await assist('Could you work out the oscillation rate?',async()=>call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),{mcp:true});
+ assert.equal(invalid.semantic.state,'waiting');
+ assert.equal(invalid.semantic.reason,'resonance_values_not_grounded');
+ assert.equal(invalid.receipt.status,'needs_input');
+ const valid=await assist('With 10 uH and 22 pF, calculate the frequency.',async()=>call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),{mcp:true});
+ assert.equal(valid.semantic.state,'finished');
+ assert.equal(valid.receipt.tool,'resonance.calculate');
+});
+
+test('source review and explicit search prohibitions never offer semantic tools',async()=>{
+ for(const request of ['Review this source:\nconst privateWord = "confidential";','Review this source for issues.\nSource:\nconst privateWord = "confidential";','Do not search for confidential information.']){
+  let calls=0;
+  const result=await assist(request,async(_model,options)=>{
+   calls++;
+   assert.equal(options.tools,undefined);
+   return {response:'No search was performed.'};
+  },{mcp:true});
+  assert.ok(calls<=1);
+  assert.notEqual(result.receipt.tool,'web.search');
+ }
+});
+
+test('semantic search excerpts do not claim a requested explanation is finished',async()=>{
+ const previous=globalThis.fetch;
+ globalThis.fetch=async()=>Response.json({results:[{title:'Cats',url:'https://example.org/cats',content:'A source excerpt.',engine:'web'}]});
+ try{
+  const result=await assist('Why are cats nocturnal?',async()=>call('web_search',{query:'cats nocturnal'}));
+  assert.equal(result.receipt.status,'complete');
+  assert.equal(result.semantic.state,'partial');
+  assert.equal(result.answerStatus,'partial');
+  assert.match(result.output,/explanation remains incomplete/);
+ }finally{globalThis.fetch=previous}
+});
+
 test('ambiguous subjects and ungrounded model parameters never execute tools',async()=>{
  const ambiguous=[
   ['What frequency is it?',call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),'resonance_values_not_grounded'],
@@ -109,6 +144,7 @@ test('semantic plans reject missing units, mismatched units and partially invent
   ['Is it chilly in Albia?',call('weather_current',{location:'Albia, Iowa'}),'weather_location_not_grounded'],
   ['Find information about cats.',call('web_search',{query:'cats Omaha'}),'search_subject_not_grounded'],
   ['Find information about cats.',call('web_search',{query:'cats NY'}),'search_subject_not_grounded'],
+  ["Don't search for cats.",call('web_search',{query:'cats'}),'search_not_requested'],
   ['Compare a digital memory benchmark.',call('organic_memory_benchmark',{trials:999}),'unresolved_or_invalid_tool_request'],
   ['Find cats.',call('web_search',{query:'cats',url:'https://example.com'}),'unresolved_or_invalid_tool_request']
  ];
