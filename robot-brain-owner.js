@@ -12,6 +12,26 @@ const HEALTH='https://infinity-brain-clock.marvaseater.workers.dev/health';
 const SESSION='https://infinity-brain-clock.marvaseater.workers.dev/owner/session';
 const RETRY_MS=[5000,15000,30000,60000,120000];
 
+// Android 12 can run a WebView without AbortSignal.timeout. Build the
+// timeout from AbortController so verification still reaches the server.
+async function boundedOwnerWait(task,ms=10000){
+ let timer;
+ try{
+  return await Promise.race([Promise.resolve().then(task),new Promise((_,reject)=>{
+   timer=setTimeout(()=>reject(Error('owner_check_timeout')),ms);
+  })]);
+ }finally{clearTimeout(timer)}
+}
+async function ownerFetch(url,options={},timeoutMs=12000){
+ const controller=new AbortController();
+ let timer;
+ try{
+  return await Promise.race([fetch(url,{...options,signal:controller.signal}),new Promise((_,reject)=>{
+   timer=setTimeout(()=>{controller.abort();reject(Error('owner_check_timeout'));},timeoutMs);
+  })]);
+ }finally{clearTimeout(timer)}
+}
+
 function openInbox(){
  return new Promise((resolve,reject)=>{
   try{const r=indexedDB.open('quantaphi-robot-inbox',1);r.onupgradeneeded=()=>{if(!r.result.objectStoreNames.contains('settings'))r.result.createObjectStore('settings')};r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onblocked=()=>reject(Error('Inbox storage blocked'))}
@@ -51,35 +71,60 @@ async function verify(token){
  if(!validToken(token))return {state:'rejected'};
  const headers={Authorization:'Bearer '+token};
  try{
-  const r=await fetch(HEALTH,{headers,cache:'no-store',signal:AbortSignal.timeout(12000)});
+  const r=await ownerFetch(HEALTH,{headers,cache:'no-store'});
   if(r.ok)return {state:'verified',headers};
-  return {state:r.status===404||r.status===401||r.status===403?'rejected':'unreachable'};
+  if(!(r.status===404||r.status===401||r.status===403))return {state:'unreachable'};
+ }catch{return {state:'unreachable'}}
+ // Recovery keys are checked first; a 64-hex recovery key is not mistaken for
+ // an unused pairing code. Redemption consumes the short-lived code once.
+ if(!/^[a-f0-9]{64}$/.test(token))return {state:'rejected'};
+ try{
+  const r=await ownerFetch('https://infinity-brain-clock.marvaseater.workers.dev/owner/pair/redeem',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:token})});
+  const result=await boundedOwnerWait(()=>r.json());
+  if(!r.ok||!result.ok||!/^rd_[a-f0-9]{64}$/.test(result.token||''))return {state:r.status>=500?'unreachable':'rejected'};
+  return {state:'verified',headers:{Authorization:'Bearer '+result.token},pairedToken:result.token};
  }catch{return {state:'unreachable'}}
 }
+const check={bridge:'pending',credential:'pending',server:'pending',reason:'checking'};
 async function walletIdentity(){
  try{
-  await window.QuantaCloudConnection?.ready;
-  let token=await window.QuantaCloudConnection?.resolveDeviceToken?.();
+  const bridge=window.QuantaCloudConnection;
+  if(bridge?.ready)await boundedOwnerWait(()=>bridge.ready,10000);
+  check.bridge=bridge?'ready':'missing';
+  let token=bridge?.resolveDeviceToken?await boundedOwnerWait(()=>bridge.resolveDeviceToken(),10000):'';
   if(!token){try{token=new window.InfinityCloudWallet({appName:document.title}).token()}catch{}}
-  if(!/^sq_[A-Za-z0-9_-]{32,}$/.test(token||''))return {state:'no-wallet'};
+  check.credential=/^sq_[A-Za-z0-9_-]{32,}$/.test(token||'')?'present':'missing';
+  if(check.credential!=='present'){check.server='not-checked';check.reason='no-wallet';return {state:'no-wallet'};}
   // A device credential is presented only to this first-party Brain endpoint.
   // The server confirms the session against the private Unified Wallet service.
-  const response=await fetch(SESSION,{method:'POST',headers:{Authorization:'Bearer '+token},cache:'no-store',signal:AbortSignal.timeout(15000)});
-  if(response.status===404||response.status===401||response.status===403)return {state:'not-linked'};
-  if(!response.ok)return {state:'unreachable'};
-  const body=await response.json();
-  if(!body?.ok||!/^rb_[a-f0-9]{64}$/.test(body.token||'')||Number(body.expiresAt)<=Date.now())return {state:'unreachable'};
+  const response=await ownerFetch(SESSION,{method:'POST',headers:{Authorization:'Bearer '+token},cache:'no-store'},15000);
+  if(response.status===404||response.status===401||response.status===403){
+   check.server='rejected';check.reason='wallet-not-linked';return {state:'not-linked'};
+  }
+  if(!response.ok){
+   check.server='unreachable';check.reason='brain-response-'+response.status;return {state:'unreachable'};
+  }
+  const body=await boundedOwnerWait(()=>response.json(),10000);
+  if(!body?.ok||!/^rb_[a-f0-9]{64}$/.test(body.token||'')||Number(body.expiresAt)<=Date.now()){
+   check.server='unreachable';check.reason='invalid-brain-session';return {state:'unreachable'};
+  }
+  check.server='verified';check.reason='verified';
   return {state:'verified',headers:{Authorization:'Bearer '+body.token},expiresAt:Number(body.expiresAt)};
- }catch{return {state:'unreachable'}}
+ }catch(error){check.server='unreachable';check.reason=error?.message==='owner_check_timeout'?'timeout':'service-error';return {state:'unreachable'}}
 }
 let resolveReady;
 const ready=new Promise(resolve=>{resolveReady=resolve});
-window.QuantaBrainOwner={ready,verify,walletIdentity};
+window.QuantaBrainOwner={ready,verify,walletIdentity,
+ currentHeaders:()=>verifiedHeaders&&host?.dataset?.state==='verified'?verifiedHeaders:null,
+ diagnostics:()=>({
+ bridge:check.bridge,credential:check.credential,server:check.server,reason:check.reason,
+ owner:typeof document!=='undefined'&&document.getElementById?.('robotBrainOwner')?.dataset?.state==='verified'?'verified':'not-verified'
+})};
 
 if(typeof document==='undefined')return;
 const host=document.getElementById('robotBrainOwner');
 const node=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
-let busy=false,retryTimer=null,renewTimer=null,verifiedHeaders=null,verifiedSource='';
+let busy=false,pairingInFlight=false,retryTimer=null,renewTimer=null,verifiedHeaders=null,verifiedSource='';
 const later=(fn,ms)=>{clearTimeout(retryTimer);retryTimer=setTimeout(fn,ms)};
 
 async function renewWallet(){
@@ -91,8 +136,16 @@ async function renewWallet(){
   const delay=Math.max(10000,Math.min(15*60*1000,result.expiresAt-Date.now()-60000));
   clearTimeout(renewTimer);renewTimer=setTimeout(renewWallet,delay);
  }else if(result.state==='no-wallet'||result.state==='not-linked'){
-  // When the active wallet changes or signs out, do not leave owner UI active.
-  location.reload();
+  // Lock owner-only operations without reloading and destroying the live chat.
+  // A missing/rejected wallet is not evidence that Cloudflare OAuth expired.
+  clearTimeout(renewTimer);
+  verifiedHeaders=null;verifiedSource='';
+  host.dataset.state='locked';
+  form(result.state==='no-wallet'?
+   'Your wallet session is unavailable. Bubbles chat remains open; reconnect the existing wallet for owner-only work.':
+   'The Brain could not verify this wallet as its owner. Owner tools are paused; your chat is preserved.');
+  window.dispatchEvent?.(new Event('bubbles:owner-lost'));
+  later(()=>start(),30000);
  }else{
   clearTimeout(renewTimer);renewTimer=setTimeout(renewWallet,30000);
  }
@@ -101,9 +154,9 @@ function unlocked(headers,token,source,expiresAt){
  clearTimeout(retryTimer);
  host.dataset.state='verified';verifiedHeaders=headers;verifiedSource=source;
  const bar=node('div','','rbo-bar');
- const label=node('span',source==='wallet'?'🤖 Robot Brain unlocked with your verified Unified Wallet.':'🤖 Robot Brain unlocked with the existing owner key.');
+ const label=node('span',source==='wallet'?'🤖 Robot Brain unlocked with your verified Unified Wallet.':'🤖 Owner session connected on this device. Bubbles can sync your shared conversation.');
  bar.append(label);
- if(source==='key'){
+ if(source==='key'&&!/^rd_/.test(token||'')){
   const copy=node('button','Copy owner key');copy.type='button';
   const lock=node('button','Lock on this device');lock.type='button';
   const status=node('small','');status.setAttribute('role','status');
@@ -116,20 +169,39 @@ function unlocked(headers,token,source,expiresAt){
  }
  host.replaceChildren(bar);
  resolveReady(headers);
+ window.dispatchEvent?.(new Event('bubbles:owner-restored'));
  if(source==='wallet'){
   const delay=Math.max(10000,Math.min(15*60*1000,expiresAt-Date.now()-60000));
   clearTimeout(renewTimer);renewTimer=setTimeout(renewWallet,delay);
  }
 }
+// The Android WebView cannot silently inherit Chrome's authenticated cookies.
+// Let its first-party chat redeem an explicitly supplied, short-lived owner
+// pairing code without showing the separate desktop owner panel.
+window.QuantaBrainOwner.connectWithCode=async function(raw){
+ const code=String(raw||'').trim();
+ if(!validToken(code))return {state:'rejected'};
+ if(verifiedHeaders)return {state:'verified'};
+ if(pairingInFlight)return {state:'busy'};
+ pairingInFlight=true;
+ try{
+  const result=await verify(code);
+  if(result.state!=='verified')return {state:result.state};
+  const credential=result.pairedToken||code;
+  await saveToken(credential);
+  unlocked(result.headers,credential,'key');
+  return {state:'verified'};
+ }finally{pairingInFlight=false}
+};
 function form(message){
  if(host.dataset.state==='verified')return;
  host.dataset.state='locked';
  const details=node('details','','rbo-gate');
  const summary=node('summary','🔒 Robot Brain · owner access');
- const intro=node('p','Robot Brain checks your Unified Wallet automatically. The older owner key is available only as a recovery method.');
- const label=node('label','Existing owner key (optional)');label.htmlFor='robotBrainOwnerKey';
+ const intro=node('p','Robot Brain checks your existing Unified Wallet automatically. If Chrome cleared this device connection, recover your existing cloud account; your saved tokens and Brain ownership must not be reset.');
+ const label=node('label','Owner pairing code or recovery key');label.htmlFor='robotBrainOwnerKey';
  const input=node('input');input.id='robotBrainOwnerKey';input.type='password';input.autocomplete='current-password';input.spellcheck=false;input.maxLength=512;
- const button=node('button','Unlock with existing owner key');button.type='button';
+ const button=node('button','Connect owner session');button.type='button';
  const status=node('p',message||'');status.setAttribute('role','status');status.setAttribute('aria-live','polite');
  if(message)details.open=true;
  async function submit(){
@@ -138,12 +210,20 @@ function form(message){
   button.disabled=true;status.textContent='Checking the existing key with Brain…';
   const result=await verify(token);
   button.disabled=false;
-  if(result.state==='verified'){await saveToken(token);input.value='';unlocked(result.headers,token,'key');return}
+  if(result.state==='verified'){const credential=result.pairedToken||token;await saveToken(credential);input.value='';unlocked(result.headers,credential,'key');return}
   status.textContent=result.state==='rejected'?'Brain did not accept this key.':'Brain cannot be reached right now. Please retry.';
  }
  button.addEventListener('click',submit);
  input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();submit()}});
- details.append(summary,intro,label,input,button,status);host.replaceChildren(details);
+ details.append(summary,intro,label,input,button,status);
+ const actions=node('div','','rbo-recovery-actions');
+ const recover=node('a','Recover existing account — Cloudflare verification','rbo-recover');
+ recover.href='/wallet-recovery.html?return=robot-brain&verify=1';
+ recover.style.cssText='display:inline-block;text-align:center;background:#5e2795;color:#fff;padding:12px 16px;min-height:44px;box-sizing:border-box;border-radius:12px;font-weight:700;text-decoration:none';
+ actions.append(recover);
+ const explanation=node('p','Your existing wallet is checked automatically when the page opens. If the browser credential was deleted, recover the original account; a native Bubbles APK may retain a previously verified wallet separately. No new wallet is created.');
+ explanation.className='rbo-recovery-help';
+ host.replaceChildren(actions,explanation,details);
 }
 async function start(attempt=0){
  if(!host||host.dataset.state==='verified'||busy)return;
