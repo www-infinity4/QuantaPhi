@@ -1,0 +1,50 @@
+{
+  "name": "infinite-book",
+  "version": "2.1.0",
+  "type": "discovery-widget",
+  "mount": "#infiniteBook",
+  "entry": "infinite-book.js",
+  "stylesheet": "infinite-book.css",
+  "catalog": "infinite-book-catalog.json",
+  "handles": [
+    "discover_story",
+    "display_story",
+    "share_story",
+    "collect_story",
+    "build_story"
+  ],
+  "dimensions": {
+    "sectors": 30,
+    "angles": 20,
+    "sourceClasses": 10,
+    "totalRoutes": 6000,
+    "specialistRefinements": 9
+  },
+  "storyCard": "orange",
+  "routing": {
+    "oracle": "prefer known QuantaPhi quant interest signals, then discover and synthesize source-backed surprises",
+    "widgetPhi": "orange-story-card",
+    "destinations": [
+      "InfinityPhi",
+      "OmniPhi",
+      "QuantaPhi"
+    ]
+  },
+  "feed": {
+    "onDemand": "source-site catalog and rolled search first; verified old story only if research slow",
+    "sources": "catalog.sourceSites plus sourceRegistry",
+    "configuredBy": "window.PhiInfiniteBookFeedUrl",
+    "requiresSameOrigin": true,
+    "writer": "GPT-OSS source-grounded one-event account, two independent source hosts required"
+  },
+  "minting": "none on story impressions or page refresh",
+  "persistence": "local seen history and cached source summaries; cloud cross-device sync pending",
+  "discovery": "infinite-book-discovery.js",
+  "refreshBehavior": "each button click or fresh search attempts a unique researched event; cached verified entry is a temporary fallback",
+  "personalization": [
+    "quantaPhiBuildHistoryV1",
+    "QuantaCloudBuildHistory",
+    "quantaPhiCollected",
+    "current search"
+  ]
+}

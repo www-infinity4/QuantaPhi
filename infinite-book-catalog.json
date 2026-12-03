@@ -1,0 +1,2723 @@
+{
+  "version": 4,
+  "book": "Infinity Reads & Realms",
+  "sectors": [
+    {
+      "id": 1,
+      "name": "Energy & electricity"
+    },
+    {
+      "id": 2,
+      "name": "Technology & computing"
+    },
+    {
+      "id": 3,
+      "name": "Art & museums"
+    },
+    {
+      "id": 4,
+      "name": "Ghosts & hauntings"
+    },
+    {
+      "id": 5,
+      "name": "Parapsychology & strange experiments"
+    },
+    {
+      "id": 6,
+      "name": "Inventors & patents"
+    },
+    {
+      "id": 7,
+      "name": "Astronomy & space"
+    },
+    {
+      "id": 8,
+      "name": "Hidden military history"
+    },
+    {
+      "id": 9,
+      "name": "Spycraft & intelligence"
+    },
+    {
+      "id": 10,
+      "name": "Archaeology"
+    },
+    {
+      "id": 11,
+      "name": "Ancient civilizations"
+    },
+    {
+      "id": 12,
+      "name": "Medicine & medical history"
+    },
+    {
+      "id": 13,
+      "name": "Biology & evolution"
+    },
+    {
+      "id": 14,
+      "name": "Chemistry & materials"
+    },
+    {
+      "id": 15,
+      "name": "Physics & mathematics"
+    },
+    {
+      "id": 16,
+      "name": "Earth & geology"
+    },
+    {
+      "id": 17,
+      "name": "Oceans & deep sea"
+    },
+    {
+      "id": 18,
+      "name": "Weather & natural disasters"
+    },
+    {
+      "id": 19,
+      "name": "Accidents & engineering failures"
+    },
+    {
+      "id": 20,
+      "name": "Music & musicians"
+    },
+    {
+      "id": 21,
+      "name": "Film & television"
+    },
+    {
+      "id": 22,
+      "name": "Books & literature"
+    },
+    {
+      "id": 23,
+      "name": "Royalty & presidents"
+    },
+    {
+      "id": 24,
+      "name": "Crime & unsolved cases"
+    },
+    {
+      "id": 25,
+      "name": "Hidden architecture & unusual buildings"
+    },
+    {
+      "id": 26,
+      "name": "Transportation & flight"
+    },
+    {
+      "id": 27,
+      "name": "Business & corporate history"
+    },
+    {
+      "id": 28,
+      "name": "Remarkable human feats"
+    },
+    {
+      "id": 29,
+      "name": "Animals & unusual behavior"
+    },
+    {
+      "id": 30,
+      "name": "Everyday objects & forgotten origins"
+    },
+    {
+      "id": 31,
+      "name": "Radio hardware and receivers"
+    },
+    {
+      "id": 32,
+      "name": "Broadcasting and transmission"
+    },
+    {
+      "id": 33,
+      "name": "Circuits and semiconductors"
+    },
+    {
+      "id": 34,
+      "name": "Early personal computers"
+    },
+    {
+      "id": 35,
+      "name": "Space communications and satellites"
+    },
+    {
+      "id": 36,
+      "name": "Factory machines and robotics"
+    },
+    {
+      "id": 37,
+      "name": "Acoustics and sound engineering"
+    },
+    {
+      "id": 38,
+      "name": "Power plants and energy infrastructure"
+    },
+    {
+      "id": 39,
+      "name": "Consumer electronics and gadgets"
+    }
+  ],
+  "angles": [
+    {
+      "id": 1,
+      "name": "Hidden fact"
+    },
+    {
+      "id": 2,
+      "name": "Secret revealed"
+    },
+    {
+      "id": 3,
+      "name": "Forgotten discovery"
+    },
+    {
+      "id": 4,
+      "name": "Scientific breakthrough"
+    },
+    {
+      "id": 5,
+      "name": "Historical correction"
+    },
+    {
+      "id": 6,
+      "name": "Bizarre experiment"
+    },
+    {
+      "id": 7,
+      "name": "Unsolved mystery"
+    },
+    {
+      "id": 8,
+      "name": "Amazing feat"
+    },
+    {
+      "id": 9,
+      "name": "Unexpected invention"
+    },
+    {
+      "id": 10,
+      "name": "Near disaster"
+    },
+    {
+      "id": 11,
+      "name": "Hoax or misconception"
+    },
+    {
+      "id": 12,
+      "name": "Strange coincidence"
+    },
+    {
+      "id": 13,
+      "name": "Rare artifact"
+    },
+    {
+      "id": 14,
+      "name": "Controversial decision"
+    },
+    {
+      "id": 15,
+      "name": "Remarkable person"
+    },
+    {
+      "id": 16,
+      "name": "Ghost story / folklore"
+    },
+    {
+      "id": 17,
+      "name": "Historical oddity"
+    },
+    {
+      "id": 18,
+      "name": "Unexpected connection"
+    },
+    {
+      "id": 19,
+      "name": "Lost and rediscovered"
+    },
+    {
+      "id": 20,
+      "name": "Behind the scenes"
+    }
+  ],
+  "sourceClasses": [
+    {
+      "id": 1,
+      "name": "Primary archives"
+    },
+    {
+      "id": 2,
+      "name": "Museums and collections"
+    },
+    {
+      "id": 3,
+      "name": "Universities and libraries"
+    },
+    {
+      "id": 4,
+      "name": "Scientific institutions"
+    },
+    {
+      "id": 5,
+      "name": "Government agencies"
+    },
+    {
+      "id": 6,
+      "name": "Company history and newsrooms"
+    },
+    {
+      "id": 7,
+      "name": "Specialist historians"
+    },
+    {
+      "id": 8,
+      "name": "Reputable journalism"
+    },
+    {
+      "id": 9,
+      "name": "Peer-reviewed research"
+    },
+    {
+      "id": 10,
+      "name": "Recorded testimony and folklore"
+    }
+  ],
+  "sourceRegistry": [
+    {
+      "sector": 1,
+      "domains": [
+        "energy.gov",
+        "ge.com",
+        "tesla.com",
+        "edison.rutgers.edu",
+        "ieee.org"
+      ]
+    },
+    {
+      "sector": 2,
+      "domains": [
+        "computerhistory.org",
+        "si.edu",
+        "ibm.com",
+        "apple.com",
+        "bell-labs.com"
+      ]
+    },
+    {
+      "sector": 3,
+      "domains": [
+        "louvre.fr",
+        "metmuseum.org",
+        "uni-heidelberg.de",
+        "nga.gov",
+        "smithsonianmag.com",
+        "history.com",
+        "britishmuseum.org"
+      ]
+    },
+    {
+      "sector": 4,
+      "domains": [
+        "whitehousehistory.org",
+        "nps.gov",
+        "loc.gov"
+      ]
+    },
+    {
+      "sector": 5,
+      "domains": [
+        "sric.ca",
+        "oberf.org",
+        "archive.org",
+        "universitypressscholarship.com",
+        "history.com",
+        "si.edu"
+      ]
+    },
+    {
+      "sector": 6,
+      "domains": [
+        "history.com",
+        "patents.google.com",
+        "invention.si.edu",
+        "edison.rutgers.edu"
+      ]
+    },
+    {
+      "sector": 7,
+      "domains": [
+        "nasa.gov",
+        "science.nasa.gov",
+        "esa.int",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 8,
+      "domains": [
+        "archives.gov",
+        "army.mil",
+        "nationalww2museum.org",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 9,
+      "domains": [
+        "history.com",
+        "archives.gov",
+        "cia.gov",
+        "nationalww2museum.org"
+      ]
+    },
+    {
+      "sector": 10,
+      "domains": [
+        "history.com",
+        "britishmuseum.org",
+        "smithsonianmag.com"
+      ]
+    },
+    {
+      "sector": 11,
+      "domains": [
+        "history.com",
+        "metmuseum.org",
+        "britishmuseum.org"
+      ]
+    },
+    {
+      "sector": 12,
+      "domains": [
+        "history.com",
+        "nlm.nih.gov",
+        "sciencehistory.org"
+      ]
+    },
+    {
+      "sector": 13,
+      "domains": [
+        "history.com",
+        "si.edu",
+        "nature.com"
+      ]
+    },
+    {
+      "sector": 14,
+      "domains": [
+        "sciencehistory.org",
+        "history.com",
+        "acs.org"
+      ]
+    },
+    {
+      "sector": 15,
+      "domains": [
+        "history.com",
+        "aip.org",
+        "aps.org"
+      ]
+    },
+    {
+      "sector": 16,
+      "domains": [
+        "usgs.gov",
+        "smithsonianmag.com",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 17,
+      "domains": [
+        "noaa.gov",
+        "smithsonianmag.com",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 18,
+      "domains": [
+        "noaa.gov",
+        "history.com",
+        "weather.gov"
+      ]
+    },
+    {
+      "sector": 19,
+      "domains": [
+        "nps.gov",
+        "smithsonianmag.com",
+        "usgs.gov",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 20,
+      "domains": [
+        "loc.gov",
+        "rockhall.com",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 21,
+      "domains": [
+        "loc.gov",
+        "afi.com",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 22,
+      "domains": [
+        "loc.gov",
+        "bl.uk",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 23,
+      "domains": [
+        "history.com",
+        "whitehousehistory.org",
+        "archives.gov",
+        "loc.gov"
+      ]
+    },
+    {
+      "sector": 24,
+      "domains": [
+        "history.com",
+        "fbi.gov",
+        "archives.gov"
+      ]
+    },
+    {
+      "sector": 25,
+      "domains": [
+        "nps.gov",
+        "smithsonianmag.com",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 26,
+      "domains": [
+        "history.com",
+        "nasa.gov",
+        "airandspace.si.edu"
+      ]
+    },
+    {
+      "sector": 27,
+      "domains": [
+        "computerhistory.org",
+        "history.com",
+        "hbr.org"
+      ]
+    },
+    {
+      "sector": 28,
+      "domains": [
+        "history.com",
+        "si.edu",
+        "nps.gov"
+      ]
+    },
+    {
+      "sector": 29,
+      "domains": [
+        "smithsonianmag.com",
+        "si.edu",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 30,
+      "domains": [
+        "invention.si.edu",
+        "history.com",
+        "sciencehistory.org"
+      ]
+    },
+    {
+      "sector": 31,
+      "domains": [
+        "si.edu",
+        "americanhistory.si.edu",
+        "antiquewireless.org",
+        "radiomuseum.org",
+        "ieee.org",
+        "history.com",
+        "sciencehistory.org"
+      ]
+    },
+    {
+      "sector": 32,
+      "domains": [
+        "loc.gov",
+        "fcc.gov",
+        "bbc.co.uk",
+        "npr.org",
+        "americanhistory.si.edu",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 33,
+      "domains": [
+        "computerhistory.org",
+        "bell-labs.com",
+        "ieee.org",
+        "nist.gov"
+      ]
+    },
+    {
+      "sector": 34,
+      "domains": [
+        "computerhistory.org",
+        "ibm.com",
+        "si.edu",
+        "apple.com",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 35,
+      "domains": [
+        "nasa.gov",
+        "jpl.nasa.gov",
+        "esa.int",
+        "ieee.org"
+      ]
+    },
+    {
+      "sector": 36,
+      "domains": [
+        "si.edu",
+        "nist.gov",
+        "americanhistory.si.edu",
+        "ieee.org"
+      ]
+    },
+    {
+      "sector": 37,
+      "domains": [
+        "loc.gov",
+        "aes.org",
+        "si.edu",
+        "britannica.com",
+        "sciencehistory.org",
+        "history.com"
+      ]
+    },
+    {
+      "sector": 38,
+      "domains": [
+        "energy.gov",
+        "ge.com",
+        "ieee.org",
+        "nist.gov"
+      ]
+    },
+    {
+      "sector": 39,
+      "domains": [
+        "computerhistory.org",
+        "si.edu",
+        "apple.com",
+        "ibm.com"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "mona-lisa-2005",
+      "sector": 3,
+      "angle": 19,
+      "sourceClass": 3,
+      "status": "documented",
+      "year": 2005,
+      "title": "A 500-year-old note confirmed the Mona Lisa's identity",
+      "summary": "A margin note written in 1503 confirmed that Leonardo was working on a portrait of Lisa del Giocondo. Scholars published the discovery in 2005; Heidelberg announced its importance widely in 2008.",
+      "full": "For centuries, the identity of the Mona Lisa's sitter was debated, though the painter-biographer Giorgio Vasari had named Lisa del Giocondo in 1550. In an early printed edition of Cicero, a librarian at Heidelberg found a handwritten note by Florentine official Agostino Vespucci. The note, dated October 1503, refers to Leonardo painting Lisa del Giocondo. Heidelberg's library published the find in an exhibition catalogue in 2005 and publicized the confirmation in January 2008. That distinction matters: scholars did not first guess her identity in 2008; they obtained unusually strong contemporary evidence.",
+      "sourceTitle": "Heidelberg University Library",
+      "sourceUrl": "https://www.uni-heidelberg.de/press/news/press552e.html"
+    },
+    {
+      "id": "topsy-elephant-myth",
+      "sector": 1,
+      "angle": 11,
+      "sourceClass": 7,
+      "status": "corrected myth",
+      "year": 1903,
+      "title": "The elephant Edison supposedly killed to prove a point",
+      "summary": "Topsy was electrocuted at Coney Island in 1903. Contrary to the popular story, historical evidence does not show Thomas Edison ordered the event or staged it to win the current wars.",
+      "full": "On January 4, 1903, the elephant Topsy was killed at Coney Island through a combination of electrocution and other methods. The disturbing event was filmed by an Edison-branded motion-picture company, and it is often retold as an AC-versus-DC stunt personally arranged by Thomas Edison. Rutgers historians find no contemporaneous evidence linking Edison personally to the decision, and the commercial war between alternating and direct current had largely ended by then. This is a story about a real event and how a compelling but misleading historical explanation spread afterward.",
+      "sourceTitle": "Thomas A. Edison Papers, Rutgers University",
+      "sourceUrl": "https://edison.rutgers.edu/life-of-edison/essaying-edison/essay/myth-buster-topsy-the-elephant"
+    },
+    {
+      "id": "philip-experiment",
+      "sector": 5,
+      "angle": 6,
+      "sourceClass": 10,
+      "status": "reported experiment; paranormal claims unverified",
+      "year": 1972,
+      "title": "A Toronto group invented a ghost named Philip",
+      "summary": "In the 1970s, researchers made up a fictional ghost's biography and reported mysterious raps during séances. The story is a documented experiment—not proof they created a real ghost.",
+      "full": "A Toronto parapsychology group headed by George and Iris Owen invented an imaginary historical character named Philip. Participants supplied him with a fictional past, gathered repeatedly and tried to communicate with him. They reported table movements and tapping responses during sessions. The group's own published accounts interpreted the reported events in paranormal terms, but those interpretations are not established scientific findings. What is historically verifiable is the experiment, its invented character and the researchers' recorded claims. The distinction between a curious experiment and proof of supernatural forces should remain visible on the card.",
+      "sourceTitle": "Survival Research Institute of Canada archive",
+      "sourceUrl": "https://www.oberf.org/sric.htm"
+    },
+    {
+      "id": "lincoln-ghost-lore",
+      "sector": 4,
+      "angle": 16,
+      "sourceClass": 10,
+      "status": "historical folklore",
+      "year": 1903,
+      "title": "The reported ghosts of the White House",
+      "summary": "White House employees and visitors have told ghost stories for generations, especially about Abraham Lincoln. The historical reports are real; the apparitions are unverified.",
+      "full": "The White House Historical Association records a long tradition of supernatural stories from residents, employees and visitors. Jeremiah 'Jerry' Smith, a longtime White House worker, told reporters stories of seeing the spirit of Abraham Lincoln and others. Later tales attributed sightings to prominent visitors. These claims are significant as presidential folklore, especially because their sources and dates can be traced. They should not be presented as independent confirmation that ghosts exist.",
+      "sourceTitle": "White House Historical Association",
+      "sourceUrl": "https://www.whitehousehistory.org/press-room/press-backgrounders/white-house-ghost-stories"
+    },
+    {
+      "id": "iphone-three-products",
+      "sector": 2,
+      "angle": 20,
+      "sourceClass": 6,
+      "status": "documented",
+      "year": 2007,
+      "title": "Steve Jobs introduced the iPhone as three products in one",
+      "summary": "Apple's January 9, 2007 launch framed iPhone as a phone, widescreen iPod and internet communicator. That original announcement also explains the emphasis on finger-driven multitouch.",
+      "full": "At Macworld in January 2007, Apple introduced the first iPhone with an unusual framing: a mobile phone, a widescreen iPod and an internet communications device merged into one. Apple's archived press release emphasized a multitouch interface that people could operate with their fingers rather than a stylus. The original positioning shows what Apple believed would be most surprising at the time, before the App Store and today's smartphone ecosystem reshaped expectations.",
+      "sourceTitle": "Apple Newsroom, January 9 2007",
+      "sourceUrl": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+    },
+    {
+      "id": "venus-long-day",
+      "sector": 7,
+      "angle": 1,
+      "sourceClass": 4,
+      "status": "documented",
+      "year": 2026,
+      "title": "On Venus, one rotation lasts longer than one year",
+      "summary": "Venus needs about 243 Earth days to rotate once but about 225 Earth days to orbit the Sun. Because it rotates backward, the Sun rises in the west.",
+      "full": "Venus rotates so slowly that a full spin takes approximately 243 Earth days. Its journey around the Sun takes about 225 Earth days, meaning one sidereal day is longer than its year. The planet also rotates in the opposite direction from most planets. One subtlety: sunrise-to-sunrise is not 243 days, because the planet is orbiting while it rotates; a solar day on Venus is about 117 Earth days. NASA's explanation makes this a perfect surprising fact with an important scientific distinction.",
+      "sourceTitle": "NASA Science: Venus facts",
+      "sourceUrl": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "id": "harvard-moth-1947",
+      "sector": 2,
+      "angle": 17,
+      "sourceClass": 2,
+      "status": "documented",
+      "year": 1947,
+      "title": "A real moth appeared in a computer bug log",
+      "summary": "In 1947, Harvard Mark II engineers found a moth in a relay and taped it into the logbook. Engineers had already used the word 'bug' long before that.",
+      "full": "The famous 1947 Harvard Mark II logbook contains a moth discovered inside a computer component, labelled as an actual bug. The Smithsonian preserves the logbook. It's a wonderful origin story, but the word 'bug' for technical trouble predates the moth by many decades; Thomas Edison used the term during the nineteenth century. The historic surprise is that a team encountered a literal insect while diagnosing a machine and recorded it for posterity.",
+      "sourceTitle": "Smithsonian National Museum of American History",
+      "sourceUrl": "https://www.si.edu/object/log-book-computer-bug%3Anmah_334663"
+    },
+    {
+      "id": "boston-molasses",
+      "sector": 19,
+      "angle": 10,
+      "sourceClass": 8,
+      "status": "documented; deaths",
+      "year": 1919,
+      "title": "A wave of molasses devastated Boston",
+      "summary": "A huge molasses tank burst in Boston in January 1919. The flood raced through the North End, killed 21 people and injured about 150.",
+      "full": "On January 15, 1919, a giant storage tank burst in Boston's North End, unleashing an immense surge of molasses. It struck buildings, vehicles and pedestrians; later accounts document 21 deaths and roughly 150 injuries. The disaster can seem impossible until the speed and force of a sudden industrial tank failure are understood. Beyond its bizarre headline, it tells a serious story about engineering safety and the consequences of poor oversight.",
+      "sourceTitle": "Smithsonian Magazine: Great Molasses Flood",
+      "sourceUrl": "https://www.smithsonianmag.com/history/without-warning-molasses-january-surged-over-boston-180971251/"
+    },
+    {
+      "id": "pulsars-1967",
+      "sector": 7,
+      "angle": 3,
+      "sourceClass": 4,
+      "status": "documented",
+      "year": 1967,
+      "title": "A strange repeating signal turned out to be a stellar remnant",
+      "summary": "Jocelyn Bell Burnell spotted an extremely regular radio pulse in 1967. It led to the discovery of pulsars, rapidly spinning neutron stars.",
+      "full": "Working with radio telescope records at Cambridge in 1967, graduate student Jocelyn Bell Burnell identified a signal repeating with extraordinary regularity. The researchers jokingly entertained the possibility of an artificial signal before finding others and understanding the astronomical explanation. Pulsars are rapidly rotating neutron stars that sweep radiation beams across space like lighthouses. NASA recounts how a small oddity in data revealed an entirely new class of observable objects.",
+      "sourceTitle": "NASA: Fifty years after pulsar discovery",
+      "sourceUrl": "https://www.nasa.gov/missions/station/nasa-continues-to-study-pulsars-50-years-after-their-chance-discovery/"
+    },
+    {
+      "id": "ghost-army-decoys",
+      "sector": 8,
+      "angle": 2,
+      "sourceClass": 7,
+      "status": "documented",
+      "year": 1944,
+      "title": "The U.S. Army sent fake tanks to war",
+      "summary": "During World War II, the 23rd Headquarters Special Troops used inflatable vehicles, recorded sounds and fake radio traffic to deceive enemy forces.",
+      "full": "A special American military unit known as the Ghost Army created convincing fake formations in Europe during World War II. Its members used inflatable tanks, false radio messages, sound equipment and theatrical impersonation to make enemy reconnaissance misjudge the location and strength of actual troops. Historians document dozens of deception maneuvers. The unit's name sounds supernatural, but its work involved practical psychology, stagecraft and battlefield intelligence.",
+      "sourceTitle": "National WWII Museum",
+      "sourceUrl": "https://www.nationalww2museum.org/war/articles/wwii-museum-exhibit-ghost-army"
+    },
+    {
+      "id": "tesla-wireless-boat-1898",
+      "sector": 26,
+      "angle": 9,
+      "sourceClass": 1,
+      "status": "documented",
+      "year": 1898,
+      "title": "The boat Nikola Tesla steered without a wire in 1898",
+      "summary": "At a New York electrical exhibition in 1898, Nikola Tesla demonstrated a small boat responding to commands sent through the air. The startling part was not Tesla's reputation: it was a moving machine obeying a distant operator without a steering cable.",
+      "full": "Picture a small boat changing direction while its operator stands away from it, without a physical steering line. In 1898, Tesla publicly demonstrated just such a vessel in New York. It was a practical example of wireless control, not merely an experiment with lighting or electric motors.\n\nThe Library of Congress preserves a research guide and newspaper trail documenting the demonstration. That trail lets readers investigate the actual event rather than read another generic account of Tesla's life. It is an early chapter in the long history of remote-controlled machines.",
+      "sourceTitle": "Library of Congress · Nikola Tesla research guide",
+      "sourceUrl": "https://guides.loc.gov/chronicling-america-nikola-tesla",
+      "detail": "A remote-controlled boat followed wireless commands at a public exhibition."
+    },
+    {
+      "id": "sundial-indiana-plow-1860",
+      "sector": 15,
+      "angle": 19,
+      "sourceClass": 2,
+      "status": "reported discovery",
+      "year": 1860,
+      "title": "A French pocket sundial reportedly surfaced in an Indiana field",
+      "summary": "A portable French sundial made in the 1600s was reportedly found while a doctor plowed a field in Indiana around 1860. Centuries and an ocean separated its manufacture from its supposed discovery, leaving a museum mystery for researchers to investigate.",
+      "full": "A Smithsonian curator looking through the records for a seventeenth-century portable sundial noticed a strange piece of its history. The paperwork said that a doctor had reportedly uncovered it while plowing land in Indiana in 1860. Why would such an object be there?\n\nThe team followed the name in the records, identified a plausible local doctor, and involved a specialist in historic sundials. The account is fascinating precisely because the paper trail raises a question rather than proving every step of the instrument's journey. The find is reported, not an established account of how it crossed the Atlantic.",
+      "sourceTitle": "Smithsonian National Museum of American History · Pocket sundial inquiry",
+      "sourceUrl": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2022/08/23/pocket-sundial/",
+      "detail": "A 1600s French sundial had records claiming a nineteenth-century Indiana field discovery."
+    },
+    {
+      "id": "edison-black-maria-solar-studio",
+      "sector": 21,
+      "angle": 9,
+      "sourceClass": 1,
+      "status": "documented",
+      "year": 1892,
+      "title": "The movie studio that rotated to chase the sunlight",
+      "summary": "Before electric movie lighting became routine, Edison's Black Maria studio was built with an opening roof and a rotating base. Crews could turn the building toward the sun, turning the entire studio into a tool for making motion pictures.",
+      "full": "In the early 1890s, capturing motion pictures needed bright light. At West Orange, New Jersey, Edison's team constructed a studio with an unusual solution: its roof could open and the building could pivot to face the sun.\n\nThe dark structure became known as the Black Maria because it resembled a police wagon. The Library of Congress documents how this movable building helped early filmmakers record a steady stream of subjects. It was not an ordinary theater or an artificial-light stage; the architecture itself was part of the camera setup.",
+      "sourceTitle": "Library of Congress · Early Motion Picture Productions",
+      "sourceUrl": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/early-motion-picture-productions/",
+      "detail": "The Black Maria motion picture studio was constructed to pivot toward sunlight."
+    },
+    {
+      "id": "fred-ott-sneeze-copyright",
+      "sector": 21,
+      "angle": 5,
+      "sourceClass": 1,
+      "status": "documented",
+      "year": 1894,
+      "title": "A filmed sneeze survived because it was registered as a photograph",
+      "summary": "Fred Ott sneezed for an Edison camera in 1894. Motion pictures did not yet have their own copyright registration category, but a photographic print of the brief scene was registered, helping preserve a tiny and unusual landmark of early cinema.",
+      "full": "A sneeze lasting only moments became part of American film history. An Edison employee, Fred Ott, was filmed sneezing, and the resulting images traveled through a legal system that had not caught up with the new medium.\n\nThe Library of Congress describes a mounted photographic print received by the Copyright Office in January 1894. At that time, movie film did not have a normal registration category, so the surviving record was handled as a photograph. This is a story about an improvised solution to a brand-new kind of moving image, not simply a famous film title.",
+      "sourceTitle": "Library of Congress · Edison kinetoscopic record of a sneeze",
+      "sourceUrl": "https://www.loc.gov/item/2025169913/",
+      "detail": "A copyright office accepted the early motion picture record as a photograph."
+    },
+    {
+      "id": "cher-ami-museum-record-1920",
+      "sector": 29,
+      "angle": 14,
+      "sourceClass": 2,
+      "status": "documented dispute",
+      "year": 1920,
+      "title": "The wartime pigeon whose museum label left unanswered questions",
+      "summary": "The carrier pigeon Cher Ami became a celebrated World War I animal. Later researchers looking through museum records found that key details in the popular account, including how the bird's sex was recorded, were not backed by the surviving paperwork.",
+      "full": "Cher Ami's preserved body became a museum artifact after the First World War. Over time, the bird's extraordinary wartime story appeared in exhibits and retellings, but historians continued examining what documents actually survived.\n\nA Smithsonian investigation traced an influential 1920 memorandum and compared it with other Army and museum records. The surviving documentation does not settle every familiar claim. This is a story about how one label and an incomplete archive can shape the history people repeat. The Smithsonian makes the evidence and its uncertainties visible.",
+      "sourceTitle": "Smithsonian · Solving a 100-Year-Old Mystery About a Pigeon",
+      "sourceUrl": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2021/07/19/cher-ami/",
+      "detail": "Museum records and a 1920 memorandum left aspects of Cher Ami's popular story unresolved."
+    },
+    {
+      "id": "bathysphere-atlantic-first-dive",
+      "sector": 17,
+      "angle": 9,
+      "sourceClass": 7,
+      "status": "documented",
+      "year": 1930,
+      "title": "The steel ball lowered into a largely unseen ocean",
+      "summary": "In June 1930, researchers off Bermuda began a daring descent inside the bathysphere, a compact steel sphere lowered by cable. It offered a direct view of deep-sea life that ships on the surface could not provide.",
+      "full": "On a barge near Bermuda in June 1930, a suspended metal sphere swung out over the ocean. The bathysphere was less like a submarine than a tiny windowed chamber at the end of a long cable, built for people to descend and see deep water with their own eyes.\n\nHistorians of science recount the preparation, limitations and unexpected possibilities of these first descents. The unusual invention was a collaboration between engineering and natural-history curiosity: nobody had to pretend the researchers had already mapped the deep sea. Their goal was to observe what no surface traveler could see.",
+      "sourceTitle": "Smithsonian Magazine · Inside the First Deep-Sea Dive in History",
+      "sourceUrl": "https://www.smithsonianmag.com/science-nature/inside-the-first-deep-sea-dive-in-history-180982128/",
+      "detail": "The 1930 bathysphere used a cable-suspended steel chamber for direct undersea observation."
+    },
+    {
+      "id": "apollo12-sce-aux-1969",
+      "sector": 7,
+      "angle": 9,
+      "sourceClass": 4,
+      "status": "documented",
+      "year": 1969,
+      "title": "The tiny switch that helped save Apollo 12 after lightning struck twice",
+      "summary": "Thirty-six seconds after Apollo 12 lifted off in 1969, lightning disrupted spacecraft readings. A second strike followed. Mission Control engineer John Aaron recognized a little-used electrical-system setting, and astronaut Alan Bean moved the SCE switch to AUX. The crew continued toward the Moon.",
+      "full": "Apollo 12 had scarcely cleared the launch pad when the Saturn V encountered a problem mission planners did not want to see: lightning. Instrument readings became confusing, then another electrical discharge hit seconds later. The booster kept flying, but the team needed reliable spacecraft telemetry to tell what had happened.\n\nIn Mission Control, engineer John Aaron recognized that the Signal Conditioning Equipment could be restored by selecting its auxiliary setting. Alan Bean located and changed the switch aboard the spacecraft. NASA's records describe a recovery accomplished by one precise operational decision amid an enormous launch. Apollo 12 went on to land on the Moon, but its earliest moments remain a striking example of overlooked engineering knowledge.",
+      "sourceTitle": "NASA · 55 Years Ago: Apollo 12 Makes a Pinpoint Landing on the Moon",
+      "sourceUrl": "https://www.nasa.gov/history/55-years-ago-apollo-12-makes-a-pinpoint-landing-on-the-moon/",
+      "detail": "John Aaron identified the SCE-to-AUX correction after Apollo 12's lightning strikes."
+    },
+    {
+      "id": "antikythera-gears-shipwreck",
+      "sector": 10,
+      "angle": 3,
+      "sourceClass": 2,
+      "status": "documented",
+      "year": 1901,
+      "title": "The shipwreck mechanism that calculated eclipses with ancient gears",
+      "summary": "A corroded mechanism recovered from an ancient shipwreck near the Greek island of Antikythera turned out to be a sophisticated geared instrument. The Smithsonian identifies it as the oldest known device designed to predict astronomical positions and eclipses.",
+      "full": "The remarkable object did not look much like a modern calculator. It was a battered assembly of ancient mechanical parts found in the wreck of a ship near Antikythera. Researchers came to recognize its complex gearwork as an instrument for following astronomical cycles and predicting celestial events.\n\nThe surprising point is not an unsupported claim about lost modern technology. It is that ancient makers had built a specialized mechanical calculation device long before electronic machines existed. The Smithsonian's National Museum of American History preserves a modern reconstruction donated by historian Derek de Solla Price in 1979. The replica helps show how physical gears can encode mathematical relationships while the damaged original still invites investigation.",
+      "sourceTitle": "Smithsonian National Museum of American History · Antikythera mechanism replica",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_1818245",
+      "detail": "An ancient shipwreck preserved a gear-driven device used to predict astronomical positions and eclipses."
+    },
+    {
+      "id": "phonautogram-2008-playback",
+      "sector": 37,
+      "angle": 3,
+      "sourceClass": 1,
+      "status": "documented",
+      "year": 2008,
+      "title": "A sound recording that waited about 150 years to be heard",
+      "summary": "In the nineteenth century, Édouard-Léon Scott de Martinville's phonautograph traced sound waves without a way to play them. Modern researchers converted surviving traces into audio in 2008, revealing sounds recorded long before conventional sound playback became possible.",
+      "full": "Scott de Martinville's phonautograph was designed to draw the shape of a sound. A vibrating stylus marked soot-darkened surfaces, leaving a physical record of movement rather than something a nineteenth-century listener could play back. The original aim was investigation of acoustics, not a music player.\n\nMore than a century later, digital imaging and reconstruction made the apparently silent drawings audible. Researchers played back an 1860 recording of a French song in 2008, according to the Library of Congress. It is an unusual historical reversal: the sound had been stored first, and the means to hear it had to be invented much later. The object was not a lost recording machine with a hidden speaker; it was a visual trace finally interpreted as sound.",
+      "sourceTitle": "Library of Congress · From the Recording Registry: Phonautograms",
+      "sourceUrl": "https://blogs.loc.gov/now-see-hear/2021/08/from-the-recording-registry-phonautograms-c-1853-61/",
+      "detail": "Digital reconstruction in 2008 made an 1860 phonautograph trace audible."
+    },
+    {
+      "id": "bell-emperor-telephone-1876",
+      "sector": 2,
+      "angle": 9,
+      "sourceClass": 1,
+      "status": "documented",
+      "year": 1876,
+      "title": "The telephone exhibition where an emperor helped test Bell's invention",
+      "summary": "Alexander Graham Bell's telephone was demonstrated to Emperor Pedro II of Brazil and scientist William Thomson at Philadelphia's 1876 Centennial Exhibition. A letter Bell wrote two days later describes his encounter and the demonstration in detail.",
+      "full": "At the 1876 Centennial Exhibition, Alexander Graham Bell was showing an apparatus whose potential was not yet obvious to everyone. Emperor Pedro II of Brazil recognized Bell in the crowd and joined the group examining his work with scientist William Thomson, later Lord Kelvin.\n\nBell described the episode to his parents in a June 27 letter preserved by the Library of Congress. His account compares the costs and capabilities of electrical instruments on display, and it recounts moving into another room to sing into the telephone. The intriguing evidence is not a dramatic quotation repeated without context. It is a firsthand letter showing how a novel technology was demonstrated, compared with its rivals, and presented to influential witnesses before it became ordinary.",
+      "sourceTitle": "Library of Congress · Bell letter about the 1876 Centennial Exhibition",
+      "sourceUrl": "https://www.loc.gov/item/magbell.00500228/",
+      "detail": "Bell documented the Centennial Exhibition telephone demonstration in a letter to his parents."
+    },
+    {
+      "id": "eniac-patent-invalidated-1973",
+      "sector": 2,
+      "angle": 17,
+      "sourceClass": 2,
+      "status": "documented",
+      "year": 1973,
+      "title": "The 1973 computer patent ruling that rewrote ENIAC's history",
+      "summary": "In 1973, a federal court invalidated the famous ENIAC computer patent. The judgment reopened questions about who had pioneered electronic computing, including crucial early work by John Atanasoff and Clifford Berry at Iowa State College.",
+      "full": "The ENIAC was a landmark electronic computer developed at the University of Pennsylvania. Years afterward, a broad patent covering it sparked a dispute over who had built the underlying technologies first. Honeywell challenged claims held by Sperry Rand and introduced evidence of older electronic computing work.\n\nIn October 1973, U.S. District Judge Earl R. Larson invalidated the ENIAC patent. The ruling discussed ideas developed by John V. Atanasoff and Clifford Berry at Iowa State College before ENIAC. The court's decision does not reduce all of computing history to one inventor, but it demonstrates how patents, court documents and physical machines can complicate familiar origin stories.",
+      "sourceTitle": "University of Pennsylvania Archives · ENIAC Trial Exhibits",
+      "sourceUrl": "https://archives.upenn.edu/collections/finding-aid/upd8_12/",
+      "detail": "Judge Earl R. Larson invalidated the ENIAC patent in October 1973.",
+      "sources": [
+        {
+          "title": "Smithsonian · ENIAC Accumulator #2",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_334742"
+        }
+      ]
+    },
+    {
+      "id": "lincoln-boat-shoals-patent-1849",
+      "sector": 23,
+      "angle": 9,
+      "sourceClass": 1,
+      "status": "documented",
+      "year": 1849,
+      "title": "The steamboat patent Abraham Lincoln filed before becoming president",
+      "summary": "In 1849, Abraham Lincoln received U.S. Patent No. 6,469 for a boat-lifting system using inflatable chambers. It was meant to help boats pass over shallow riverbeds without unloading cargo. The Smithsonian preserves Lincoln's wooden patent model; the device was never put into production.",
+      "full": "Long before Abraham Lincoln occupied the White House, he knew the practical frustrations of river travel. Shallow riverbeds could stop cargo boats in their tracks. Lincoln proposed attaching expandable buoyant chambers to the sides of a vessel to raise it enough to pass through shoals. His patent was issued on May 22, 1849.\n\nLincoln made a scale model with assistance from a Springfield mechanic, and the original survives in the Smithsonian's collections. HISTORY's survey of famous inventors tells the story, while the Smithsonian model record and the original U.S. patent establish its technical details. Lincoln is the only U.S. president to have held a patent. There is no evidence his floating-device idea was manufactured for regular service.",
+      "sourceTitle": "Smithsonian National Museum of American History · Abraham Lincoln's Patent Model",
+      "sourceUrl": "https://americanhistory.si.edu/collections/object/nmah_213141",
+      "sources": [
+        {
+          "title": "HISTORY · 7 Historical Figures You Didn't Know Were Inventors",
+          "url": "https://www.history.com/articles/7-historical-figures-you-didnt-know-were-inventors"
+        },
+        {
+          "title": "US Patent No. 6,469 · Buoying Vessels over Shoals",
+          "url": "https://patents.google.com/patent/US6469A/en"
+        }
+      ],
+      "detail": "Lincoln's inflatable-chamber boat invention received U.S. Patent No. 6,469 on May 22, 1849."
+    },
+    {
+      "id": "math-nine-compensation-pattern",
+      "sector": 15,
+      "wordNumber": 113,
+      "indexWord": "Mental arithmetic",
+      "angle": 1,
+      "refinementNumber": 1,
+      "directionNumber": 9,
+      "storyDirection": "Mathematics behind the mystery",
+      "bracketKey": "15:113:1:9",
+      "sourceClass": 3,
+      "status": "documented",
+      "title": "The nine-plus puzzle: a hidden ten inside every answer",
+      "summary": "Why does adding nine to a single digit so often feel like a trick? Nine is one less than ten. Move one unit from the other number to make ten, and the answer appears as ten plus what remains. For example, 9 + 8 becomes 10 + 7, which is 17.",
+      "full": "Suppose someone challenges you to add nine to any whole number from one through nine without counting on your fingers. The secret is to notice that nine needs only one more to become ten. Borrow one from the other number, then add the rest to ten. When the other number is six, you get 9 + 6 = 10 + 5 = 15. When it is nine, 9 + 9 = 10 + 8 = 18. The tens digit is one, and the units digit is one less than the other number.\n\nThere is no magic and no special exception hidden in the calculation. The identity is 9 + n = 10 + (n − 1). It follows simply because 9 = 10 − 1. It works for every integer n, not only 1 through 9, although the 'put a 1 in front' picture applies specifically when n is a digit from 1 through 9. The same compensation idea can turn 19 + 7 into 20 + 6 = 26, or 99 + 8 into 100 + 7 = 107. The next mystery is how many different quick calculations you can create by making a nearby ten, hundred, or thousand.",
+      "detail": "For n from 1 through 9, 9+n = 10+(n−1), making a simple two-digit mental addition strategy.",
+      "sourceTitle": "Illustrative Mathematics · Making a ten",
+      "sourceUrl": "https://tasks.illustrativemathematics.org/content-standards/tasks/955",
+      "sources": [
+        {
+          "title": "National Academies · Adding It Up",
+          "url": "https://www.nationalacademies.org/read/9822/chapter/8"
+        }
+      ]
+    }
+  ],
+  "baseSectorCount": 30,
+  "specialistRefinements": {
+    "31": 1,
+    "32": 2,
+    "33": 2,
+    "34": 2,
+    "35": 7,
+    "36": 6,
+    "37": 20,
+    "38": 1,
+    "39": 2
+  },
+  "sourceSites": [
+    {
+      "name": "HISTORY historical investigations",
+      "domain": "history.com",
+      "url": "https://www.history.com/articles",
+      "classes": [
+        7,
+        8
+      ],
+      "sectors": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        16,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30
+      ]
+    },
+    {
+      "name": "Smithsonian Stories",
+      "domain": "si.edu",
+      "url": "https://www.si.edu/stories",
+      "classes": [
+        2,
+        7,
+        10
+      ],
+      "sectors": [
+        2,
+        3,
+        4,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        17,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "name": "Smithsonian Invention Stories",
+      "domain": "invention.si.edu",
+      "url": "https://invention.si.edu/",
+      "classes": [
+        2,
+        7
+      ],
+      "sectors": [
+        1,
+        2,
+        6,
+        19,
+        26,
+        27,
+        30
+      ]
+    },
+    {
+      "name": "National Museum of American History",
+      "domain": "americanhistory.si.edu",
+      "url": "https://americanhistory.si.edu/explore/topics/invention-and-innovation",
+      "classes": [
+        2,
+        3,
+        7
+      ],
+      "sectors": [
+        1,
+        2,
+        6,
+        19,
+        20,
+        21,
+        25,
+        26,
+        27,
+        30
+      ]
+    },
+    {
+      "name": "Library of Congress research stories",
+      "domain": "blogs.loc.gov",
+      "url": "https://blogs.loc.gov/",
+      "classes": [
+        1,
+        3,
+        7,
+        10
+      ],
+      "sectors": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        11,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        30
+      ]
+    },
+    {
+      "name": "National Archives",
+      "domain": "archives.gov",
+      "url": "https://www.archives.gov/",
+      "classes": [
+        1,
+        3,
+        5
+      ],
+      "sectors": [
+        6,
+        8,
+        9,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "name": "Smithsonian Magazine history",
+      "domain": "smithsonianmag.com",
+      "url": "https://www.smithsonianmag.com/history/",
+      "classes": [
+        7,
+        8
+      ],
+      "sectors": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        19,
+        20,
+        21,
+        22,
+        24,
+        26,
+        29,
+        30
+      ]
+    },
+    {
+      "name": "Science History Institute",
+      "domain": "sciencehistory.org",
+      "url": "https://www.sciencehistory.org/",
+      "classes": [
+        2,
+        3,
+        7
+      ],
+      "sectors": [
+        1,
+        5,
+        6,
+        12,
+        14,
+        15,
+        27,
+        30
+      ]
+    },
+    {
+      "name": "National Park Service history",
+      "domain": "nps.gov",
+      "url": "https://www.nps.gov/subjects/history/index.htm",
+      "classes": [
+        1,
+        2,
+        5,
+        7
+      ],
+      "sectors": [
+        4,
+        8,
+        10,
+        11,
+        16,
+        19,
+        23,
+        25,
+        26,
+        28
+      ]
+    },
+    {
+      "name": "NASA history",
+      "domain": "nasa.gov",
+      "url": "https://www.nasa.gov/",
+      "classes": [
+        1,
+        4,
+        5,
+        7
+      ],
+      "sectors": [
+        1,
+        2,
+        7,
+        15,
+        19,
+        26
+      ]
+    },
+    {
+      "name": "National WWII Museum",
+      "domain": "nationalww2museum.org",
+      "url": "https://www.nationalww2museum.org/",
+      "classes": [
+        2,
+        7,
+        8,
+        10
+      ],
+      "sectors": [
+        8,
+        9,
+        19,
+        21,
+        24,
+        26,
+        28
+      ]
+    },
+    {
+      "name": "Computer History Museum",
+      "domain": "computerhistory.org",
+      "url": "https://computerhistory.org/",
+      "classes": [
+        2,
+        3,
+        7
+      ],
+      "sectors": [
+        1,
+        2,
+        6,
+        19,
+        27,
+        30
+      ]
+    },
+    {
+      "name": "Google Patents original records",
+      "domain": "patents.google.com",
+      "url": "https://patents.google.com/",
+      "classes": [
+        1,
+        5
+      ],
+      "sectors": [
+        1,
+        2,
+        6,
+        12,
+        14,
+        15,
+        19,
+        26,
+        27,
+        30
+      ]
+    },
+    {
+      "name": "PBS historical reporting",
+      "domain": "pbs.org",
+      "url": "https://www.pbs.org/",
+      "classes": [
+        7,
+        8,
+        10
+      ],
+      "sectors": [
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        29
+      ]
+    },
+    {
+      "name": "Royal Society of Chemistry",
+      "domain": "rsc.org",
+      "url": "https://www.rsc.org/periodic-table",
+      "classes": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "sectors": [
+        1,
+        6,
+        12,
+        14,
+        15
+      ]
+    },
+    {
+      "name": "American Chemical Society",
+      "domain": "acs.org",
+      "url": "https://www.acs.org/",
+      "classes": [
+        3,
+        4,
+        7,
+        9
+      ],
+      "sectors": [
+        1,
+        6,
+        12,
+        14,
+        15
+      ]
+    },
+    {
+      "name": "Nobel Prize discoveries",
+      "domain": "nobelprize.org",
+      "url": "https://www.nobelprize.org/",
+      "classes": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "sectors": [
+        1,
+        2,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "name": "Science Museum Group",
+      "domain": "sciencemuseumgroup.org.uk",
+      "url": "https://www.sciencemuseumgroup.org.uk/",
+      "classes": [
+        2,
+        3,
+        7
+      ],
+      "sectors": [
+        1,
+        2,
+        6,
+        7,
+        12,
+        14,
+        15,
+        26,
+        30
+      ]
+    }
+  ],
+  "tagline": "Mystery · Adventure · Suspense",
+  "wordIndex": [
+    {
+      "id": 1,
+      "word": "Hydrogen",
+      "sector": 14,
+      "sectors": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": 2,
+      "word": "Ghosts",
+      "sector": 4,
+      "sectors": [
+        4,
+        5,
+        23,
+        24
+      ]
+    },
+    {
+      "id": 3,
+      "word": "Helium",
+      "sector": 14,
+      "sectors": [
+        14,
+        1,
+        7,
+        15
+      ]
+    },
+    {
+      "id": 4,
+      "word": "Energy",
+      "sector": 1,
+      "sectors": [
+        1,
+        14,
+        15
+      ]
+    },
+    {
+      "id": 5,
+      "word": "Tesla",
+      "sector": 6,
+      "sectors": [
+        6
+      ]
+    },
+    {
+      "id": 6,
+      "word": "Electricity",
+      "sector": 1,
+      "sectors": [
+        1
+      ]
+    },
+    {
+      "id": 7,
+      "word": "Radio",
+      "sector": 31,
+      "sectors": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": 8,
+      "word": "Quantum",
+      "sector": 15,
+      "sectors": [
+        15,
+        14
+      ]
+    },
+    {
+      "id": 9,
+      "word": "Space",
+      "sector": 7,
+      "sectors": [
+        7
+      ]
+    },
+    {
+      "id": 10,
+      "word": "Moon",
+      "sector": 7,
+      "sectors": [
+        7
+      ]
+    },
+    {
+      "id": 11,
+      "word": "Mars",
+      "sector": 7,
+      "sectors": [
+        7
+      ]
+    },
+    {
+      "id": 12,
+      "word": "Saturn",
+      "sector": 7,
+      "sectors": [
+        7,
+        15
+      ]
+    },
+    {
+      "id": 13,
+      "word": "Comets",
+      "sector": 7,
+      "sectors": [
+        7
+      ]
+    },
+    {
+      "id": 14,
+      "word": "Meteors",
+      "sector": 16,
+      "sectors": [
+        16
+      ]
+    },
+    {
+      "id": 15,
+      "word": "Stars",
+      "sector": 7,
+      "sectors": [
+        7
+      ]
+    },
+    {
+      "id": 16,
+      "word": "Oceans",
+      "sector": 17,
+      "sectors": [
+        17
+      ]
+    },
+    {
+      "id": 17,
+      "word": "Shipwrecks",
+      "sector": 17,
+      "sectors": [
+        17
+      ]
+    },
+    {
+      "id": 18,
+      "word": "Pirates",
+      "sector": 26,
+      "sectors": [
+        26,
+        16
+      ]
+    },
+    {
+      "id": 19,
+      "word": "Atlantis",
+      "sector": 11,
+      "sectors": [
+        11
+      ]
+    },
+    {
+      "id": 20,
+      "word": "Archaeology",
+      "sector": 10,
+      "sectors": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": 21,
+      "word": "Pyramids",
+      "sector": 11,
+      "sectors": [
+        11
+      ]
+    },
+    {
+      "id": 22,
+      "word": "Mummies",
+      "sector": 10,
+      "sectors": [
+        10
+      ]
+    },
+    {
+      "id": 23,
+      "word": "Dinosaurs",
+      "sector": 13,
+      "sectors": [
+        13
+      ]
+    },
+    {
+      "id": 24,
+      "word": "Fossils",
+      "sector": 13,
+      "sectors": [
+        13
+      ]
+    },
+    {
+      "id": 25,
+      "word": "Volcanoes",
+      "sector": 16,
+      "sectors": [
+        16
+      ]
+    },
+    {
+      "id": 26,
+      "word": "Earthquakes",
+      "sector": 16,
+      "sectors": [
+        16
+      ]
+    },
+    {
+      "id": 27,
+      "word": "Hurricanes",
+      "sector": 18,
+      "sectors": [
+        18
+      ]
+    },
+    {
+      "id": 28,
+      "word": "Lightning",
+      "sector": 18,
+      "sectors": [
+        18
+      ]
+    },
+    {
+      "id": 29,
+      "word": "Weather",
+      "sector": 18,
+      "sectors": [
+        18
+      ]
+    },
+    {
+      "id": 30,
+      "word": "Wilderness",
+      "sector": 16,
+      "sectors": [
+        16
+      ]
+    },
+    {
+      "id": 31,
+      "word": "Animals",
+      "sector": 29,
+      "sectors": [
+        29,
+        13
+      ]
+    },
+    {
+      "id": 32,
+      "word": "Whales",
+      "sector": 17,
+      "sectors": [
+        17
+      ]
+    },
+    {
+      "id": 33,
+      "word": "Octopuses",
+      "sector": 29,
+      "sectors": [
+        29
+      ]
+    },
+    {
+      "id": 34,
+      "word": "Birds",
+      "sector": 29,
+      "sectors": [
+        29
+      ]
+    },
+    {
+      "id": 35,
+      "word": "Insects",
+      "sector": 13,
+      "sectors": [
+        13
+      ]
+    },
+    {
+      "id": 36,
+      "word": "Evolution",
+      "sector": 13,
+      "sectors": [
+        13
+      ]
+    },
+    {
+      "id": 37,
+      "word": "DNA",
+      "sector": 13,
+      "sectors": [
+        13
+      ]
+    },
+    {
+      "id": 38,
+      "word": "Medicine",
+      "sector": 12,
+      "sectors": [
+        12,
+        14
+      ]
+    },
+    {
+      "id": 39,
+      "word": "Vaccines",
+      "sector": 12,
+      "sectors": [
+        12
+      ]
+    },
+    {
+      "id": 40,
+      "word": "Chemistry",
+      "sector": 14,
+      "sectors": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": 41,
+      "word": "Elements",
+      "sector": 14,
+      "sectors": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": 42,
+      "word": "Gold",
+      "sector": 14,
+      "sectors": [
+        14,
+        27
+      ]
+    },
+    {
+      "id": 43,
+      "word": "Silver",
+      "sector": 14,
+      "sectors": [
+        14,
+        27
+      ]
+    },
+    {
+      "id": 44,
+      "word": "Uranium",
+      "sector": 14,
+      "sectors": [
+        14,
+        1,
+        15
+      ]
+    },
+    {
+      "id": 45,
+      "word": "Magnetism",
+      "sector": 15,
+      "sectors": [
+        15
+      ]
+    },
+    {
+      "id": 46,
+      "word": "Radiation",
+      "sector": 15,
+      "sectors": [
+        15,
+        12
+      ]
+    },
+    {
+      "id": 47,
+      "word": "Robots",
+      "sector": 36,
+      "sectors": [
+        6,
+        2
+      ]
+    },
+    {
+      "id": 48,
+      "word": "Computers",
+      "sector": 34,
+      "sectors": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": 49,
+      "word": "Internet",
+      "sector": 2,
+      "sectors": [
+        2
+      ]
+    },
+    {
+      "id": 50,
+      "word": "Inventions",
+      "sector": 6,
+      "sectors": [
+        6
+      ]
+    },
+    {
+      "id": 51,
+      "word": "Patents",
+      "sector": 6,
+      "sectors": [
+        6,
+        27
+      ]
+    },
+    {
+      "id": 52,
+      "word": "Automobiles",
+      "sector": 26,
+      "sectors": [
+        26
+      ]
+    },
+    {
+      "id": 53,
+      "word": "Trains",
+      "sector": 26,
+      "sectors": [
+        26
+      ]
+    },
+    {
+      "id": 54,
+      "word": "Aircraft",
+      "sector": 26,
+      "sectors": [
+        26
+      ]
+    },
+    {
+      "id": 55,
+      "word": "Balloons",
+      "sector": 26,
+      "sectors": [
+        26
+      ]
+    },
+    {
+      "id": 56,
+      "word": "Rockets",
+      "sector": 7,
+      "sectors": [
+        7
+      ]
+    },
+    {
+      "id": 57,
+      "word": "Satellites",
+      "sector": 35,
+      "sectors": [
+        7
+      ]
+    },
+    {
+      "id": 58,
+      "word": "Bridges",
+      "sector": 25,
+      "sectors": [
+        25,
+        19
+      ]
+    },
+    {
+      "id": 59,
+      "word": "Tunnels",
+      "sector": 25,
+      "sectors": [
+        25
+      ]
+    },
+    {
+      "id": 60,
+      "word": "Castles",
+      "sector": 25,
+      "sectors": [
+        25
+      ]
+    },
+    {
+      "id": 61,
+      "word": "Palaces",
+      "sector": 23,
+      "sectors": [
+        23
+      ]
+    },
+    {
+      "id": 62,
+      "word": "Temples",
+      "sector": 11,
+      "sectors": [
+        11
+      ]
+    },
+    {
+      "id": 63,
+      "word": "Cities",
+      "sector": 25,
+      "sectors": [
+        25
+      ]
+    },
+    {
+      "id": 64,
+      "word": "Islands",
+      "sector": 16,
+      "sectors": [
+        16
+      ]
+    },
+    {
+      "id": 65,
+      "word": "Caves",
+      "sector": 16,
+      "sectors": [
+        16
+      ]
+    },
+    {
+      "id": 66,
+      "word": "Expeditions",
+      "sector": 28,
+      "sectors": [
+        28
+      ]
+    },
+    {
+      "id": 67,
+      "word": "Explorers",
+      "sector": 28,
+      "sectors": [
+        28
+      ]
+    },
+    {
+      "id": 68,
+      "word": "Spies",
+      "sector": 9,
+      "sectors": [
+        9
+      ]
+    },
+    {
+      "id": 69,
+      "word": "Codes",
+      "sector": 9,
+      "sectors": [
+        9,
+        2
+      ]
+    },
+    {
+      "id": 70,
+      "word": "Intelligence",
+      "sector": 9,
+      "sectors": [
+        9,
+        8
+      ]
+    },
+    {
+      "id": 71,
+      "word": "Wars",
+      "sector": 8,
+      "sectors": [
+        8
+      ]
+    },
+    {
+      "id": 72,
+      "word": "Battles",
+      "sector": 8,
+      "sectors": [
+        8
+      ]
+    },
+    {
+      "id": 73,
+      "word": "Empires",
+      "sector": 11,
+      "sectors": [
+        11,
+        23
+      ]
+    },
+    {
+      "id": 74,
+      "word": "Presidents",
+      "sector": 23,
+      "sectors": [
+        23
+      ]
+    },
+    {
+      "id": 75,
+      "word": "Royalty",
+      "sector": 23,
+      "sectors": [
+        23
+      ]
+    },
+    {
+      "id": 76,
+      "word": "Inventors",
+      "sector": 6,
+      "sectors": [
+        6
+      ]
+    },
+    {
+      "id": 77,
+      "word": "Scientists",
+      "sector": 15,
+      "sectors": [
+        15
+      ]
+    },
+    {
+      "id": 78,
+      "word": "Artists",
+      "sector": 3,
+      "sectors": [
+        3
+      ]
+    },
+    {
+      "id": 79,
+      "word": "Paintings",
+      "sector": 3,
+      "sectors": [
+        3
+      ]
+    },
+    {
+      "id": 80,
+      "word": "Museums",
+      "sector": 3,
+      "sectors": [
+        3
+      ]
+    },
+    {
+      "id": 81,
+      "word": "Music",
+      "sector": 20,
+      "sectors": [
+        20
+      ]
+    },
+    {
+      "id": 82,
+      "word": "Pianos",
+      "sector": 37,
+      "sectors": [
+        20
+      ]
+    },
+    {
+      "id": 83,
+      "word": "Recordings",
+      "sector": 37,
+      "sectors": [
+        20
+      ]
+    },
+    {
+      "id": 84,
+      "word": "Cinema",
+      "sector": 21,
+      "sectors": [
+        21
+      ]
+    },
+    {
+      "id": 85,
+      "word": "Television",
+      "sector": 21,
+      "sectors": [
+        21
+      ]
+    },
+    {
+      "id": 86,
+      "word": "Literature",
+      "sector": 22,
+      "sectors": [
+        22
+      ]
+    },
+    {
+      "id": 87,
+      "word": "Manuscripts",
+      "sector": 22,
+      "sectors": [
+        22
+      ]
+    },
+    {
+      "id": 88,
+      "word": "Folklore",
+      "sector": 4,
+      "sectors": [
+        4
+      ]
+    },
+    {
+      "id": 89,
+      "word": "Legends",
+      "sector": 4,
+      "sectors": [
+        4
+      ]
+    },
+    {
+      "id": 90,
+      "word": "Mythology",
+      "sector": 11,
+      "sectors": [
+        11
+      ]
+    },
+    {
+      "id": 91,
+      "word": "Crime",
+      "sector": 24,
+      "sectors": [
+        24,
+        9
+      ]
+    },
+    {
+      "id": 92,
+      "word": "Mysteries",
+      "sector": 24,
+      "sectors": [
+        24
+      ]
+    },
+    {
+      "id": 93,
+      "word": "Disappearances",
+      "sector": 24,
+      "sectors": [
+        24,
+        9
+      ]
+    },
+    {
+      "id": 94,
+      "word": "Treasure",
+      "sector": 10,
+      "sectors": [
+        10,
+        23
+      ]
+    },
+    {
+      "id": 95,
+      "word": "Hoaxes",
+      "sector": 24,
+      "sectors": [
+        24
+      ]
+    },
+    {
+      "id": 96,
+      "word": "Disasters",
+      "sector": 19,
+      "sectors": [
+        19
+      ]
+    },
+    {
+      "id": 97,
+      "word": "Experiments",
+      "sector": 5,
+      "sectors": [
+        5
+      ]
+    },
+    {
+      "id": 98,
+      "word": "Discoveries",
+      "sector": 6,
+      "sectors": [
+        6,
+        27
+      ]
+    },
+    {
+      "id": 99,
+      "word": "Machines",
+      "sector": 36,
+      "sectors": [
+        6
+      ]
+    },
+    {
+      "id": 100,
+      "word": "Oddities",
+      "sector": 30,
+      "sectors": [
+        30
+      ]
+    },
+    {
+      "id": 101,
+      "word": "Solar panels",
+      "sector": 1,
+      "sectors": [
+        1,
+        6,
+        14,
+        15
+      ]
+    },
+    {
+      "id": 102,
+      "word": "Photovoltaic cells",
+      "sector": 1,
+      "sectors": [
+        1,
+        14,
+        15
+      ]
+    },
+    {
+      "id": 103,
+      "word": "Energy storage",
+      "sector": 1,
+      "sectors": [
+        1,
+        2,
+        15
+      ]
+    },
+    {
+      "id": 104,
+      "word": "Silicon",
+      "sector": 1,
+      "sectors": [
+        1,
+        14,
+        15
+      ]
+    },
+    {
+      "id": 105,
+      "word": "Solar satellites",
+      "sector": 1,
+      "sectors": [
+        1,
+        7,
+        7
+      ]
+    },
+    {
+      "id": 106,
+      "word": "Perovskite",
+      "sector": 1,
+      "sectors": [
+        1,
+        14,
+        15
+      ]
+    },
+    {
+      "id": 107,
+      "word": "Solar thermal",
+      "sector": 1,
+      "sectors": [
+        1,
+        15
+      ]
+    },
+    {
+      "id": 108,
+      "word": "Battery chemistry",
+      "sector": 1,
+      "sectors": [
+        1,
+        14,
+        15
+      ]
+    },
+    {
+      "id": 109,
+      "word": "Hydrogen fuel cells",
+      "sector": 1,
+      "sectors": [
+        1,
+        14,
+        15
+      ]
+    },
+    {
+      "id": 110,
+      "word": "Power transmission",
+      "sector": 1,
+      "sectors": [
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "id": 111,
+      "word": "Solar concentrators",
+      "sector": 1,
+      "sectors": [
+        1,
+        15
+      ]
+    },
+    {
+      "id": 112,
+      "word": "Electrolysis",
+      "sector": 1,
+      "sectors": [
+        1,
+        14,
+        15
+      ]
+    },
+    {
+      "id": 113,
+      "word": "Mental arithmetic",
+      "sector": 15,
+      "sectors": [
+        15
+      ]
+    }
+  ],
+  "realmRefinements": [
+    {
+      "id": 1,
+      "name": "Mystery"
+    },
+    {
+      "id": 2,
+      "name": "Suspense"
+    },
+    {
+      "id": 3,
+      "name": "Adventure"
+    },
+    {
+      "id": 4,
+      "name": "History"
+    },
+    {
+      "id": 5,
+      "name": "Origins"
+    },
+    {
+      "id": 6,
+      "name": "Hidden evidence"
+    },
+    {
+      "id": 7,
+      "name": "Lost inventions"
+    },
+    {
+      "id": 8,
+      "name": "Forgotten people"
+    },
+    {
+      "id": 9,
+      "name": "Strange experiments"
+    },
+    {
+      "id": 10,
+      "name": "Scientific breakthroughs"
+    },
+    {
+      "id": 11,
+      "name": "Unsolved questions"
+    },
+    {
+      "id": 12,
+      "name": "Historical myths"
+    },
+    {
+      "id": 13,
+      "name": "Near disasters"
+    },
+    {
+      "id": 14,
+      "name": "Unexpected discoveries"
+    },
+    {
+      "id": 15,
+      "name": "Ancient clues"
+    },
+    {
+      "id": 16,
+      "name": "Rare artifacts"
+    },
+    {
+      "id": 17,
+      "name": "Folklore and legends"
+    },
+    {
+      "id": 18,
+      "name": "Secret operations"
+    },
+    {
+      "id": 19,
+      "name": "Impossible coincidences"
+    },
+    {
+      "id": 20,
+      "name": "Rediscovered treasures"
+    }
+  ],
+  "researchRefinements": [
+    {
+      "id": 1,
+      "name": "Mystery"
+    },
+    {
+      "id": 2,
+      "name": "Suspense"
+    },
+    {
+      "id": 3,
+      "name": "Adventure"
+    },
+    {
+      "id": 4,
+      "name": "History"
+    },
+    {
+      "id": 5,
+      "name": "Origins"
+    },
+    {
+      "id": 6,
+      "name": "Hidden evidence"
+    },
+    {
+      "id": 7,
+      "name": "Lost inventions"
+    },
+    {
+      "id": 8,
+      "name": "Forgotten people"
+    },
+    {
+      "id": 9,
+      "name": "Strange experiments"
+    },
+    {
+      "id": 10,
+      "name": "Scientific breakthroughs"
+    },
+    {
+      "id": 11,
+      "name": "Unsolved questions"
+    },
+    {
+      "id": 12,
+      "name": "Historical myths"
+    },
+    {
+      "id": 13,
+      "name": "Near disasters"
+    },
+    {
+      "id": 14,
+      "name": "Unexpected discoveries"
+    },
+    {
+      "id": 15,
+      "name": "Ancient clues"
+    },
+    {
+      "id": 16,
+      "name": "Rare artifacts"
+    },
+    {
+      "id": 17,
+      "name": "Folklore and legends"
+    },
+    {
+      "id": 18,
+      "name": "Secret operations"
+    },
+    {
+      "id": 19,
+      "name": "Impossible coincidences"
+    },
+    {
+      "id": 20,
+      "name": "Rediscovered treasures"
+    }
+  ],
+  "storytellingRealms": [
+    {
+      "id": 1,
+      "name": "Mystery",
+      "instruction": "Unfold the unexplained question while distinguishing established facts from unresolved claims"
+    },
+    {
+      "id": 2,
+      "name": "Suspense",
+      "instruction": "Build tension through the real sequence of events, without inventing danger or dialogue"
+    },
+    {
+      "id": 3,
+      "name": "Adventure",
+      "instruction": "Follow the real journey, investigation or discovery without fictionalizing evidence"
+    }
+  ],
+  "discoveryBrackets": [
+    {
+      "step": 1,
+      "name": "Sector",
+      "count": 30,
+      "field": "sector",
+      "rule": "Choose a field; Quants may influence some draws"
+    },
+    {
+      "step": 2,
+      "name": "Subject",
+      "count": 112,
+      "field": "wordNumber",
+      "rule": "Choose an indexed subject compatible with the sector; every word may belong to several sectors"
+    },
+    {
+      "step": 3,
+      "name": "Research angle",
+      "count": 20,
+      "field": "refinementNumber",
+      "rule": "Choose a reusable investigation lens such as Origins or Hidden evidence"
+    },
+    {
+      "step": 4,
+      "name": "Story direction",
+      "count": 36,
+      "field": "directionNumber",
+      "rule": "Choose a particular problem, invention, math lesson, bottleneck or event; find multiple reviewed unique stories"
+    }
+  ],
+  "storyDirections": [
+    {
+      "id": 1,
+      "name": "Inventors & discoveries"
+    },
+    {
+      "id": 2,
+      "name": "Original patents & prototypes"
+    },
+    {
+      "id": 3,
+      "name": "Unexpected origins"
+    },
+    {
+      "id": 4,
+      "name": "The overlooked experiment"
+    },
+    {
+      "id": 5,
+      "name": "Future benefits"
+    },
+    {
+      "id": 6,
+      "name": "Next-generation technology"
+    },
+    {
+      "id": 7,
+      "name": "Engineering bottlenecks"
+    },
+    {
+      "id": 8,
+      "name": "Unsolved scientific questions"
+    },
+    {
+      "id": 9,
+      "name": "Mathematics behind the mystery"
+    },
+    {
+      "id": 10,
+      "name": "A disputed claim examined"
+    },
+    {
+      "id": 11,
+      "name": "The failure that changed the design"
+    },
+    {
+      "id": 12,
+      "name": "A hidden document"
+    },
+    {
+      "id": 13,
+      "name": "The first real-world application"
+    },
+    {
+      "id": 14,
+      "name": "What the materials allow"
+    },
+    {
+      "id": 15,
+      "name": "Accidental breakthroughs"
+    },
+    {
+      "id": 16,
+      "name": "Competing inventors"
+    },
+    {
+      "id": 17,
+      "name": "Space-age applications"
+    },
+    {
+      "id": 18,
+      "name": "Environmental trade-offs"
+    },
+    {
+      "id": 19,
+      "name": "Breakthroughs across centuries"
+    },
+    {
+      "id": 20,
+      "name": "The missing invention"
+    },
+    {
+      "id": 21,
+      "name": "How a machine actually worked"
+    },
+    {
+      "id": 22,
+      "name": "The surprising equation"
+    },
+    {
+      "id": 23,
+      "name": "An unusual historical demonstration"
+    },
+    {
+      "id": 24,
+      "name": "Security & secret research"
+    },
+    {
+      "id": 25,
+      "name": "Where the evidence disagrees"
+    },
+    {
+      "id": 26,
+      "name": "An investigation under pressure"
+    },
+    {
+      "id": 27,
+      "name": "The inventor's next step"
+    },
+    {
+      "id": 28,
+      "name": "Why a promising idea failed"
+    },
+    {
+      "id": 29,
+      "name": "Lost inventions rediscovered"
+    },
+    {
+      "id": 30,
+      "name": "Experiments we can recreate safely"
+    },
+    {
+      "id": 31,
+      "name": "The road to commercial adoption"
+    },
+    {
+      "id": 32,
+      "name": "A modern mystery explained"
+    },
+    {
+      "id": 33,
+      "name": "The chain of scientists"
+    },
+    {
+      "id": 34,
+      "name": "Limits of physics"
+    },
+    {
+      "id": 35,
+      "name": "Rivals and unintended consequences"
+    },
+    {
+      "id": 36,
+      "name": "A forgotten patent dispute"
+    }
+  ],
+  "discoverableBankVersion": 3,
+  "evidenceClasses": 10
+}

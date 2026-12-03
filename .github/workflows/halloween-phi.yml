@@ -1,0 +1,41 @@
+name: Seasonal Phi card contracts
+on:
+  pull_request:
+    paths:
+      - 'halloween-phi.*'
+      - 'holiday-phi.*'
+      - 'terriphi/**'
+      - 'petriphi/**'
+      - 'test/halloween-phi-cards.test.cjs'
+      - 'test/holiday-phi.test.cjs'
+      - 'index.html'
+      - '.github/workflows/halloween-phi.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'halloween-phi.*'
+      - 'holiday-phi.*'
+      - 'terriphi/**'
+      - 'petriphi/**'
+      - 'test/halloween-phi-cards.test.cjs'
+      - 'test/holiday-phi.test.cjs'
+      - '.github/workflows/halloween-phi.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  halloween-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check seasonal card JavaScript and curated JSON
+        run: |
+          node --check halloween-phi.js
+          node --check holiday-phi.js
+          node -e "JSON.parse(require('node:fs').readFileSync('halloween-phi-content.json','utf8'))"
+          node -e "JSON.parse(require('node:fs').readFileSync('holiday-phi-content.json','utf8'))"
+      - name: Verify archived Halloween and active holiday card contracts
+        run: node --test test/halloween-phi-cards.test.cjs test/holiday-phi.test.cjs
