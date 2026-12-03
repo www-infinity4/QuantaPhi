@@ -55,9 +55,9 @@ test('the same live status line loads on every Bubbles website entrypoint withou
  const fs=requireSource();
  for(const page of ['index.html','bubbles.html','bubbles/index.html','bubbles-chrome.html']){
   const html=fs(page);
-  assert.match(html,/bubbles-live-iteration-feed\.mjs\?v=20261107-iteration-receipt5/);
+  assert.match(html,/bubbles-live-iteration-feed\.mjs\?v=20261203-integrated-receipt1/);
   assert.match(html,/bubbles-live-iteration-feed\.css\?v=20261106-inthread-iterations2/);
-  assert.match(html,/bubbles-ai\.js\?v=20261107-verified-branch6/);
+  assert.match(html,/bubbles-ai\.js\?v=20261203-integrated-receipt1/);
  }
  const module=fs('bubbles-live-iteration-feed.mjs');
  assert.match(module,/\.ba-panel \.ba-status|querySelector\('\.ba-panel'\)/,
@@ -235,7 +235,7 @@ test('live GitHub receipts appear even while Bubble Bit wallet issuance stays di
  assert.equal(receipt.bit.status,'context_unavailable');
  const source=readFileSync(new URL('../workers/infinity-brain-clock/worker.js',import.meta.url),'utf8');
  const marker=source.indexOf('const saveReceipt=async (receipt,operation=body)=>{');
- const end=source.indexOf('record.receipts.push(metadata);',marker);
+ const end=source.indexOf('const next={...record,receipts:[...record.receipts,metadata]};',marker);
  assert.ok(marker>0&&end>marker);
  assert.doesNotMatch(source.slice(marker,end),/if\(this\.env\.BUBBLE_BITS_ENABLED==='1'\)/,
   'Brain must record real tool receipts regardless of the credit flag');

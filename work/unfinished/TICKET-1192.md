@@ -1,30 +1,39 @@
 ---
 issue: 1192
 project: "Bubbles and Robot Brain — real execution recovery"
-state: review_pending
-dot: "🟡"
+state: blocked
+dot: "🟠"
 progress_percent: unknown
-progress_basis: "Source-level continuation and admission diagnostics staged; no production job execution or live Android acceptance proved"
-sessions_spent: 2
+progress_basis: "Credential-bridge recovery previously verified; PR #1827 integration in progress; live signed runner and Android acceptance remain unverified"
+sessions_spent: 3
 sessions_remaining_estimate: unknown
-agent: ChatGPT
+agent: Copilot
 lease_id: null
 lease_expires_at: null
 task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
 branch: fix/bubbles-unexecuted-job-status-20261107
-head_sha: 7dc0f435614ec9d2361f0d45eba741e82cbb33bd
+head_sha: null
 merged: false
 deployed: false
 live_verified: false
-next_action: "Verify exact-head CI on PR #1827 (Bubbles unified plus durable branch receipt storage); obtain a real independent reviewer approval, then permitted merge and guarded worker/frontend deploy with signed owner receipt and Android smoke test"
-blocker: "Copilot reviewer reported insufficient quota and gave no approval. New tool receipt persistence and iteration numbering still need exact-head CI. Live Cloudflare Brain and Bubbles frontend predates this unmerged PR; authenticated runtime and physical Android acceptance are pending."
+next_action: "Run focused integration checks and exact-head CI on PR #1827, obtain independent review, then verify signed Brain admission and guarded release with live Android acceptance"
+blocker: "PR #1827 integration and independent review are pending. Earlier Moltnook run 45855118316 reported brain_runner_rate_limited_http_429 and QuantaPhi returned Cloudflare 1027; current live recovery and Android acceptance are unverified."
 ---
 
 # Canonical issue
 
 https://github.com/www-infinity4/QuantaPhi/issues/1192
+
+## November 22 CT · Brain transport continuation under #1907
+
+- Owner request: "Brain fix please I think you still have more ti wire up". Reused open PR [#2069](https://github.com/www-infinity4/QuantaPhi/pull/2069); no duplicate issue or replacement runner. GitHub's direct PR read confirms the branch merges cleanly. No coordinator lease was claimed; lease/fence fields stay null.
+- Live Cloudflare GET still reports deployment `72a4d7d7-148e-49fd-b8c6-a6b3141f004a`, candidate `6936c7ed-9f78-48b6-b19f-1a430a1f365a` at 100%. Original Green delivery [run 44976395638](https://github.com/www-infinity4/Moltnook/actions/runs/44976395638) wrote a branch then failed its Brain callback with `Invalid redirect value`.
+- Extended the existing two-call-site repair to eight identical unsupported redirect settings in recovery, work-receipt readback, token-manager metadata, OAuth bootstrap and scope-sync helpers. All use `manual` and retain existing non-2xx rejection, owner gates, timeout, fixed destinations, approval state and sanitized receipts. Tests use only synthetic providers; no real token, OAuth client, consent or wallet operation was invoked.
+- Regression-first local RED: 42 tests, 15 passed, 27 failed before source changes. Focused GREEN: 49/49 passed after the eight mode replacements. Both recovery redirects and each commit/CI/jobs redirect remain unverified and are never followed. The required BrainClock suite imports the affected recovery/readback/OAuth tests; scope-sync tests already run in required CI.
+- One additional documented session; overall percentage, total sessions and remaining estimate remain unknown. Current state is source tested / review pending (YELLOW), not deployed or Android accepted. Exact final commit/CI/review/release receipts are appended to canonical #1907 as observed.
+- Preserve the unrelated unsafe job's refusal; do not retry it as an acceptance test. Next: final independent source review and exact-head CI, permitted merge, zero-traffic stage, isolated canary, guarded production readback and one safe signed job result.
 
 # Owner acceptance
 
@@ -109,3 +118,53 @@ A fresh reviewer approved source merge with BUBBLE_BITS_ENABLED absent/OFF after
 - Last pre-receipt-change Bubbles head `653bcfd5e219f5aed22a7ca36f3b009390916fd7` passed Bubbles unified interface, Bubbles Bits, real tool results, Android chat source checks and Robot Brain diagnostic; unrelated Artist radio source reliability test failed. **Current source code head** `7dc0f435614ec9d2361f0d45eba741e82cbb33bd` must pass its own CI before approval/merge.
 - PR #1827 was marked ready for review and mergeable, but Copilot left `COMMENTED` review stating insufficient quota; no independent approval. The last authenticated Cloudflare deployment inspection showed the active `infinity-brain-clock` deployment predates the PR change. No merge, production deploy, signed owner chat, wallet credit, or Android hardware result is claimed.
 - Scope completion estimate remains **unknown** because the final live signed conversation and phone acceptance remain untested; this is not a percentage of generated source. Single next action: read the current exact-head CI; correct any regression on this same PR. Then secure independent review/approval, guarded merge/deployment and one owner-signed end-to-end status request that returns a stored receipt in the original chat.
+## November 8 CT · Bubbles native-capability discovery (bounded source repair)
+
+- Reused canonical issue #1192 and the historical semantic orchestration design PR #786 (draft/unmergeable); no duplicate issue, owner key or adapter was created. No coordinator lease was acquired. This slice is confined to the already registered public `bubbles-tools` gateway.
+- Reproduced real RED regression in [Actions run 42535324070](https://github.com/www-infinity4/QuantaPhi/actions/runs/42535324070): ordinary “what tools can you use?” fell through to `oracle.chat` instead of identifying the registered capability map. Negative test required no model call and no Brain write.
+- New [PR #1870](https://github.com/www-infinity4/QuantaPhi/pull/1870) adds `workers/bubbles-tools/capability-directory.mjs` (bounded read-only discovery) plus a direct result path and Bubbles model guidance, with original weather, news, GitHub, voice, Gemma vision, resonance, Quick Cards and owner work untouched.
+- The first GREEN attempt reproduced a second model pass wrongly summarizing a completed directory receipt (502 when model unavailable); corrected the gateway so the directory result is returned directly. Exact-head `94476c196d329139e98c933ab2a854e3dd37438b` passed all 10 GitHub checks, including the Bubbles real-tool suite. This is a **source-verified route**, not a production readback.
+- Separate owner-requested Claude-training-wheels repair remains under existing issue #1855 / PR #1868. Its optional assist is now guarded so ordinary Bubbles tools run first. Its exact-head CI and Android verification are separate.
+- Status for this slice: **source_tested / review_pending (YELLOW)**; 2/4 milestones evidenced (source + CI), review/merge and deployment/live Bubbles behavior outstanding. No release, wallet balance, user grant or actual repository execution was verified.
+- Next action: independent PR #1870 review with exact-head green CI, then eligible guarded merge and Bubbles Worker deployment/readback; test a live “show tools” question without an inference call. Preserve all original voice/device/tool routes and scope boundaries.
+
+## 2026-11-09 UTC · Bubbles Eye Cloudflare visual self-healing source milestone
+
+- Owner-provided Termux receipt established three intended eye files untracked on local `claude-steward`, not pushed to `main`. GitHub origin `main` showed none; this session did not touch or overwrite the owner's local work.
+- Created distinct implementation branch `feature/bubbles-eye-cloudflare-browser-20261108` and [PR #1879](https://github.com/www-infinity4/QuantaPhi/pull/1879), marked ready for independent review after source CI. Reuses existing `bubbles-cloud-browser` Worker and Cloudflare `BROWSER` binding, not a second browser service.
+- Signed public-page-only capture: GitHub OIDC pinned to `bubbles-eye.yml` on `main`; disposable browser for mobile 390×844 @2 and desktop 1280×800; fold/full PNGs, bounded document geometry, controls, AX tree, broken image, 2D canvas sample and browser error kinds. No owner session, arbitrary URL, secret, paid diagnosis API or repo mutation.
+- `tools/eye/capture.mjs` validates four screenshot files before accepting and records `eye-out/capsule.json` and `diagnosis.json`. Workflow writes evidence only to `eye-data`, not `main`.
+- Exact-head GitHub Actions [run 42547225874](https://github.com/www-infinity4/QuantaPhi/actions/runs/42547225874) at `b1771ef4e4f37f6ae78f757347130bfc1be2b555`: 7/7 Bubbles Eye regressions passed, 0 failed, Node syntax checks passed. An earlier red run corrected a mismatch in the test's expected severity; see run 42547158789. Other PR checks at this source head were green.
+- Independent live Bubbles gateway diagnostic: [Test Ground AI run 42544470200](https://github.com/www-infinity4/QuantaPhi/actions/runs/42544470200) reported 7 passed, 8 unverified, 0 failed; response-only behavior is not repository execution. Moltnook [run 42544847722](https://github.com/www-infinity4/Moltnook/actions/runs/42544847722) was idle despite a green job; [run 42545651021](https://github.com/www-infinity4/Moltnook/actions/runs/42545651021) failed `merged_source_review_test_paths_missing`.
+- Status: **source_tested / review_pending**, not merged, not deployed, not visually accepted; no `eye-data` live artifact yet, no surgical source patch applied. A model patch remains a hypothesis until source path/literal/test/review verification. No Cloudflare consent extension or wallet mutation.
+- Next executable action: independent PR review followed by guarded Cloudflare Worker deployment with unchanged bindings, then merge and manual `bubbles-eye` dispatch, examine the real screenshots/capsule and false positives. After visual acceptance, continue the same #1192 Bubbles execution defect with a verified owner job and actual GitHub test/PR/receipt.
+
+### C13B0 018B — Brain claim containment
+
+Base: e585323eb565106d49fd56874343ced52934e020
+
+Observed Moltnook run 45777478407:
+claim / remote / HTTP 503.
+
+Isolate malformed ticket graphs without modifying
+their records, relaxing dependencies or releasing
+existing signed leases.
+
+Local regression tests passed.
+Production cause and deployment remain unverified.
+
+Evidence: QuantaPhi PR #2145. Production verification remains pending.
+
+## November 26 CT · context, skills and credential-bridge recovery
+
+- Continued canonical #1907/#1192 and existing Moltnook PR #284; no new execution ticket or signed lease was invented. Exact-head CI 45736377427 succeeded. Independent Pink source review found no introduced blocker; the five bridge regressions failed against main before the patch and passed afterward.
+- Moltnook #284 merged with expected-head protection as `ca27f870eccc59f15f3eabe884f2d06fabc522af`, preserving current main. The bridge now reports HTTP 429 explicitly, sanitizes invalid JSON errors and rejects non-Boolean success. Current-main integration checks passed 36/36; context, source windows, native handoff, skill routing and isolation checks passed 51/51.
+- Actual post-merge signed workflow [45855118316](https://github.com/www-infinity4/Moltnook/actions/runs/45855118316), job `140031341280`, passed its 48 bridge/runner/promotion tests and then failed with `brain_runner_rate_limited_http_429`. This is a verified failure classification, not successful Brain execution or model inference. Public QuantaPhi independently returned HTTP 429 with Cloudflare error 1027.
+- The QuantaPhi context/skills sweep exposed a stale Organic Computation catalog test: it still asserted that no executor source existed after merged #889 implemented the read-only adapter. Correct only that test to require the current source-implemented/pending-deployment status and live-verification wording, continuing #891. Do not change the capability to deployed or connected.
+- Overall progress and historical session total remain unknown; `sessions_spent: 2` retains the prior recorded session plus this documented session. No production Worker promotion, credential reset, paid plan, DNS change, owner grant renewal or physical Android acceptance occurred. The next live recovery dependency is upstream quota recovery or an actually verified replacement runtime under #2110.
+
+## 2026-12-03 UTC · PR #1827 main integration
+
+- Reused issue #1192 and PR #1827; integrating current main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` with PR head `fd4ad1c80887d53c33d5f166bd69996fba3ba86d`. Cache pins are refreshed for the combined Bubbles sources; both histories and existing safeguards are retained.
+- Historical CI logs identify stale artist-track assertions, an invalid ledger session count and a subsequent artist-test syntax error; the prior branch repaired these. Integration tests and exact-head CI remain pending at this checkpoint.
+- `sessions_spent: 3` is a conservative increment of the previously recorded count, not a verified historical total. Overall progress and remaining sessions remain unknown; no deployment, signed job execution, wallet credit or Android acceptance is claimed.
