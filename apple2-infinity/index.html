@@ -84,7 +84,7 @@ $('runProgram').addEventListener('click',()=>programAction(()=>{
  report('Custom program: '+$('programStatus').textContent);render();}));
 $('run').addEventListener('click',()=>{vm=new Apple2Infinity();programLoaded=false;$('programStatus').textContent='Demo loaded; load a custom program to use Step or Run.';const r=vm.demo();vm.bus.video.put(2,1,'APPLE II INFINITY');vm.bus.video.put(4,1,'6502 -> FPGA -> CM5: '+r.result);report('6502 demo '+(r.halted?'HALTED':'LIMIT HIT')+' / result '+r.result+' / '+r.cycles+' virtual cycles');render();});
 $('reset').addEventListener('click',()=>{vm=new Apple2Infinity();programLoaded=false;$('programStatus').textContent='No custom program loaded.';report('New virtual computer created.');render();});
-$('dma').addEventListener('click',()=>{vm.bus.load(0x0800,[73,78,70,73,78,73,84,89]);const n=vm.fpga.dma(vm.bus,0x0800,0x2000,8);report('DMA '+n+' bytes: '+Array.from(vm.fpga.ram.readBlock(0x2000,8)).map(x=>String.fromCharCode(x)).join(''));render();});
+$('dma').addEventListener('click',()=>{const saved=vm.bus.ram.slice(0x0800,0x0808);try{vm.bus.load(0x0800,[73,78,70,73,78,73,84,89]);const n=vm.fpga.dma(vm.bus,0x0800,0x2000,8);report('DMA '+n+' bytes: '+Array.from(vm.fpga.ram.readBlock(0x2000,8)).map(x=>String.fromCharCode(x)).join(''));}finally{vm.bus.ram.set(saved,0x0800);}render();});
 $('colMode').addEventListener('change',()=>{if($('colMode').value==='80')vm.bus.write(0xc00d);else vm.bus.write(0xc00c);render();});
 $('textPage').addEventListener('change',()=>{if($('textPage').value==='2')vm.bus.write(0xc055);else vm.bus.write(0xc054);render();});
 $('store80').addEventListener('change',()=>{if($('store80').value==='on')vm.bus.write(0xc001);else vm.bus.write(0xc000);render();});
@@ -106,10 +106,12 @@ $('diskMount').addEventListener('click',async()=>{try{
  if(!['nib','dsk','do','po'].includes(extension))throw Error('Supported formats: .nib, .dsk, .do, .po');
  const sectorImage=extension!=='nib',size=sectorImage?SECTOR_IMAGE_BYTES:232960;
  if(file.size!==size)throw Error('Invalid '+extension.toUpperCase()+' image size; expected '+size+' bytes');
+ const targetVM=vm,drive=targetVM.bus.disk.selected,writeProtected=!$('diskWritable').checked;
  const source=new Uint8Array(await file.arrayBuffer());
+ if(vm!==targetVM)throw Error('Virtual machine was reset before the disk image finished loading.');
  const bytes=sectorImage?sectorImageToNib(source,{order:extension==='po'?'prodos':'dos'}):source;
- vm.bus.disk.mount(vm.bus.disk.selected,bytes,{writeProtected:!$('diskWritable').checked});
- report('Mounted local '+extension.toUpperCase()+' image as NIB on drive '+vm.bus.disk.snapshot().selectedDrive+'. Source file left unchanged.');render();
+ targetVM.bus.disk.mount(drive,bytes,{writeProtected});
+ report('Mounted local '+extension.toUpperCase()+' image as NIB on drive '+(drive+1)+'. Source file left unchanged.');render();
  }catch(error){report('DISK MOUNT ERROR: '+error.message);render();}});
 $('diskROMMount').addEventListener('click',async()=>{try{
  const file=$('diskROMFile').files?.[0];if(!file||file.size!==256)throw Error('Supply an authorized 256-byte slot ROM file.');

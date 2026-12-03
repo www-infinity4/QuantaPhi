@@ -39,16 +39,14 @@ export class VirtualVideo {
   // Video fetches physical main/aux RAM, not the CPU's RAMRD/RAMWRT window.
   visibleByte(row,col){
     const addr=this.textAddress(row,this.columns===80?Math.floor(col/2):col,this.textBase);
-    const bank=this.columns===80?(col%2===0?this.bus.auxRam:this.ram)
-      :(this.bus.soft.store80&&this.page2?this.bus.auxRam:this.ram);
+    const bank=this.columns===80?(col%2===0?this.bus.auxRam:this.ram):this.ram;
     return bank[addr];
   }
   put(row,col,text){
     const str=String(text);
     for(let i=0;i<str.length&&col+i<this.columns;i++){
       const c=col+i,addr=this.textAddress(row,this.columns===80?Math.floor(c/2):c,this.textBase);
-      const bank=this.columns===80?(c%2===0?this.bus.auxRam:this.ram)
-        :(this.bus.soft.store80&&this.page2?this.bus.auxRam:this.ram);
+      const bank=this.columns===80?(c%2===0?this.bus.auxRam:this.ram):this.ram;
       bank[addr]=str.charCodeAt(i)&0x7f;
     }
   }
@@ -147,9 +145,13 @@ export class VirtualAppleBus {
     const mode=address&3;
     this.lc.bank=(address&8)?1:2;
     this.lc.readRAM=mode===0||mode===3;
-    if((mode&1)&&isRead){
-      this.lc.writeEnabled=this.lc.writeEnabled||this.lc.prewrite;
-      this.lc.prewrite=true;
+    if(mode&1){
+      if(isRead){
+        this.lc.writeEnabled=this.lc.writeEnabled||this.lc.prewrite;
+        this.lc.prewrite=true;
+      }else{
+        this.lc.prewrite=false;
+      }
     }else{
       this.lc.prewrite=false;
       this.lc.writeEnabled=false;
@@ -203,6 +205,7 @@ export class VirtualAppleBus {
   }
   write(address,value){address&=0xffff;value=byte(value);
     if(address>=0xc000&&address<=0xc00f){this.setMemorySwitch(address);return;}
+    if(address===0xc010){this.keyboard&=0x7f;return;}
     if(address>=0xc050&&address<=0xc057){this.displaySwitch(address);return;}
     if(address>=0xc080&&address<=0xc08f){this.languageCardSwitch(address,false);return;}
     if(address>=DISK2_BASE&&address<DISK2_BASE+16){this.disk.access(address-DISK2_BASE,value,true);return;}

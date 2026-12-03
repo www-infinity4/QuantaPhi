@@ -76,6 +76,25 @@ test('6502 arithmetic sets binary overflow and negative flags and decimal carry'
  assert.equal(cpu.a,0x00);assert.ok(cpu.p&1,'decimal carry');
 });
 
+test('NMOS decimal ADC corrects valid BCD sums and preserves decimal N/V/Z behavior',()=>{
+ const m=new Apple2Infinity(),cpu=m.cpu;
+ m.bus.load(0x800,[0xf8,0x38,0xa9,0x79,0x69,0x00,0x30,0x01,0xea,0x70,0x01,0xea]);
+ for(let i=0;i<4;i++)cpu.step();
+ assert.equal(cpu.a,0x80);
+ assert.ok(cpu.p&0x80,'N reflects the low-digit-corrected intermediate');
+ assert.ok(cpu.p&0x40,'V reflects the low-digit-corrected intermediate');
+ assert.equal(cpu.p&0x02,0,'Z reflects the binary sum');
+ cpu.step();assert.equal(cpu.pc,0x809,'BMI observes decimal N');
+ cpu.step();assert.equal(cpu.pc,0x80c,'BVS observes decimal V');
+
+ cpu.a=0x90;cpu.setFlag(1,false);cpu.adc(0x01);
+ assert.equal(cpu.a,0x91,'valid $91 must not receive the $60 correction');
+ assert.ok(cpu.p&0x80);assert.equal(cpu.p&0x40,0);
+ cpu.a=0x99;cpu.setFlag(1,false);cpu.adc(0x01);
+ assert.equal(cpu.a,0x00);assert.ok(cpu.p&1,'decimal carry');
+ assert.equal(cpu.p&0x02,0,'decimal zero does not replace binary Z');
+});
+
 test('6502 pushes BRK return address, uses IRQ vector, and RTI restores program',()=>{
  const m=new Apple2Infinity();
  m.bus.loadROM(0xfffe,[0x00,0x09]);
@@ -253,9 +272,12 @@ test('IIe 40-column video shows text page2 or 80STORE-selected aux bank',()=>{
  b.write(0xc055,0);
  assert.equal(b.video.frame().split('\n')[0][0],'B');
  b.write(0xc001,0);
- assert.equal(b.video.frame().split('\n')[0][0],'C');
- b.write(0xc054,0);
  assert.equal(b.video.frame().split('\n')[0][0],'A');
+ b.video.put(0,0,'D');
+ assert.equal(b.ram[b.video.textAddress(0,0)],68,'40-column scanout and writes use main RAM');
+ assert.equal(b.auxRam[b.video.textAddress(0,0)],67,'80STORE still selects auxiliary CPU RAM');
+ b.write(0xc054,0);
+ assert.equal(b.video.frame().split('\n')[0][0],'D');
 });
 
 test('IIe C00X reads do not activate soft switches and C05X reads do',()=>{
@@ -271,6 +293,13 @@ test('IIe C00X reads do not activate soft switches and C05X reads do',()=>{
  assert.equal(b.read(0xc01a)&128,0);
  b.read(0xc051);
  assert.equal(b.read(0xc01a)&128,128);
+});
+
+test('6502 STA $C010 clears the keyboard strobe',()=>{
+ const m=new Apple2Infinity(),b=m.bus;
+ b.key('A');b.load(0x800,[0xa9,0x00,0x8d,0x10,0xc0]);
+ m.cpu.step();m.cpu.step();
+ assert.equal(b.read(0xc000),0x41);
 });
 
 test('browser workbench can switch 40/80 text columns, display page and 80STORE',()=>{
@@ -334,6 +363,17 @@ test('even/write LC switch access cancels the write-enable prewrite sequence',()
  b.read(0xc083);b.read(0xc083);b.write(0xd000,0x33);
  assert.equal(b.read(0xd000),0x33);
 });
+test('odd language-card switch writes cancel prewrite but retain an enabled write latch',()=>{
+ const b=new Apple2Infinity().bus;
+ b.read(0xc083);b.read(0xc083);
+ assert.equal(b.lc.writeEnabled,true);
+ b.write(0xc083,0);
+ assert.equal(b.lc.prewrite,false);
+ assert.equal(b.lc.writeEnabled,true);
+ b.write(0xd000,0x5a);
+ b.read(0xc080);
+ assert.equal(b.read(0xd000),0x5a);
+});
 test('ALTZP routes language card high and low banks to independent auxiliary RAM',()=>{
  const b=new Apple2Infinity().bus;b.loadROM(0xd000,[0xcc]);
  b.read(0xc083);b.read(0xc083);b.write(0xd000,0x51);b.write(0xe000,0x61);
@@ -359,4 +399,22 @@ test('browser has LC controls and mapped C083/C08B double-read operations',()=>{
  const html=readFileSync(new URL('../apple2-infinity/index.html',import.meta.url),'utf8');
  for(const id of ['lcBank','lcMode','lcStatus'])assert.ok(html.includes('id="'+id+'"'),id);
  assert.match(html,/0xc083/);assert.match(html,/0xc08b/);
+});
+
+test('DMA browser control restores custom program bytes after its temporary transfer',()=>{
+ const html=readFileSync(new URL('../apple2-infinity/index.html',import.meta.url),'utf8');
+ const dma=html.slice(html.indexOf("$('dma').addEventListener"),html.indexOf("$('colMode').addEventListener"));
+ const save=dma.indexOf('slice(0x0800,0x0808)'),overwrite=dma.indexOf('vm.bus.load(0x0800'),restore=dma.indexOf('vm.bus.ram.set(saved,0x0800)');
+ assert.ok(save>=0&&save<overwrite&&overwrite<restore);
+ assert.match(dma,/finally\{vm\.bus\.ram\.set\(saved,0x0800\);\}/);
+});
+
+test('disk mount keeps its original VM, drive and write permission across file reads',()=>{
+ const html=readFileSync(new URL('../apple2-infinity/index.html',import.meta.url),'utf8');
+ const mount=html.slice(html.indexOf("$('diskMount').addEventListener"),html.indexOf("$('diskROMMount').addEventListener"));
+ const capture=mount.indexOf("const targetVM=vm,drive=targetVM.bus.disk.selected,writeProtected=!$('diskWritable').checked");
+ const awaitRead=mount.indexOf('await file.arrayBuffer()');
+ assert.ok(capture>=0&&capture<awaitRead,'capture target state before asynchronous read');
+ assert.ok(mount.indexOf('if(vm!==targetVM)')>awaitRead,'reject a replaced VM after the read');
+ assert.match(mount,/targetVM\.bus\.disk\.mount\(drive,bytes,\{writeProtected\}\)/);
 });

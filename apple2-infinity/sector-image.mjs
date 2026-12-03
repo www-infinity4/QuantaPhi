@@ -70,20 +70,22 @@ export function nibToSectorImage(image,{order='dos'}={}){
  if(!(image instanceof Uint8Array)||image.length!==35*6656)throw RangeError('NIB must be 35 tracks of 6656 bytes');
  const out=new Uint8Array(SECTOR_IMAGE_BYTES);
  for(let t=0;t<35;t++){
-  const track=image.subarray(t*6656,(t+1)*6656),seen=new Set();
-  for(let i=0;i<track.length-15;i++){
-   if(track[i]!==0xd5||track[i+1]!==0xaa||track[i+2]!==0x96)continue;
-   const volume=decode44(track[i+3],track[i+4]),tr=decode44(track[i+5],track[i+6]),p=decode44(track[i+7],track[i+8]),check=decode44(track[i+9],track[i+10]);
+  const track=image.subarray(t*6656,(t+1)*6656),scanTrack=new Uint8Array(track.length+416),seen=new Set();
+  scanTrack.set(track);scanTrack.set(track.subarray(0,416),track.length);
+  for(let i=0;i<track.length;i++){
+   if(scanTrack[i]!==0xd5||scanTrack[i+1]!==0xaa||scanTrack[i+2]!==0x96)continue;
+   const volume=decode44(scanTrack[i+3],scanTrack[i+4]),tr=decode44(scanTrack[i+5],scanTrack[i+6]),p=decode44(scanTrack[i+7],scanTrack[i+8]),check=decode44(scanTrack[i+9],scanTrack[i+10]);
    if((volume^tr^p)!==check||tr!==t||p>15)throw Error('Invalid sector address checksum or track/sector');
    if(seen.has(p))throw Error('Duplicate physical sector');
-   if(track[i+11]!==0xde||track[i+12]!==0xaa)throw Error('Invalid address epilogue');
+   if(scanTrack[i+11]!==0xde||scanTrack[i+12]!==0xaa)throw Error('Invalid address epilogue');
    let begin=-1;
-   for(let j=i+13;j<Math.min(i+64,track.length-346);j++)
-    if(track[j]===0xd5&&track[j+1]===0xaa&&track[j+2]===0xad){begin=j+3;break;}
+   for(let j=i+13;j<i+64;j++)
+    if(scanTrack[j]===0xd5&&scanTrack[j+1]===0xaa&&scanTrack[j+2]===0xad){begin=j+3;break;}
    if(begin<0)throw Error('Missing sector data prologue');
-   const raw=decodeSector62(track.subarray(begin,begin+343));
+   const raw=decodeSector62(scanTrack.subarray(begin,begin+343));
    out.set(raw,(t*16+orderMap.indexOf(p))*256);
-   seen.add(p);i=begin+345;
+   seen.add(p);
+   if(begin+345<track.length)i=begin+345;
   }
   if(seen.size!==16)throw Error('Incomplete sector track '+t);
  }

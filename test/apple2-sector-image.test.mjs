@@ -44,6 +44,15 @@ test('all 560 sectors round trip through DOS-order GCR',()=>{
 test('all 560 sectors round trip through ProDOS-order GCR',()=>{
  const raw=sample();assert.deepEqual(nibToSectorImage(sectorImageToNib(raw,{order:'prodos'}),{order:'prodos'}),raw);
 });
+test('all sectors round trip when each circular NIB track is rotated across its boundary',()=>{
+ const raw=sample(),nib=sectorImageToNib(raw),rotated=new Uint8Array(nib.length),shift=173;
+ for(let t=0;t<35;t++){
+ const start=t*NIB_TRACK_BYTES,track=nib.subarray(start,start+NIB_TRACK_BYTES);
+ rotated.set(track.subarray(shift),start);
+ rotated.set(track.subarray(0,shift),start+NIB_TRACK_BYTES-shift);
+ }
+ assert.deepEqual(nibToSectorImage(rotated),raw);
+});
 test('invalid image sizes, bad volume, damaged sector address are rejected',()=>{
  assert.throws(()=>sectorImageToNib(new Uint8Array(16)),RangeError);
  assert.throws(()=>sectorImageToNib(sample(),{volume:-1}),RangeError);

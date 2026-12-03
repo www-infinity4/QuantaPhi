@@ -102,9 +102,11 @@ export class Virtual6502 {
     this.setZN(binary);
     if(this.flag(D)){
       let lo=(a&15)+(v&15)+c;
-      if(lo>9)lo+=6;
-      let adjusted=(a&240)+(v&240)+(lo&15)+(lo>15?16:0);
-      if(adjusted>0x90)adjusted+=0x60;
+      if(lo>9)lo=((lo+6)&15)+16;
+      let adjusted=(a&240)+(v&240)+lo;
+      this.setFlag(N,!!(adjusted&128));
+      this.setFlag(V,!!(~(a^v)&(a^adjusted)&128));
+      if(adjusted>=0xa0)adjusted+=0x60;
       this.setFlag(C,adjusted>255);this.a=adjusted&255;
     }else{this.setFlag(C,raw>255);this.a=binary;}
   }

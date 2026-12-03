@@ -1,32 +1,33 @@
 ---
 issue: 1966
 project: "Apple II Infinity virtual hardware software workbench"
-state: review_pending
+state: source_tested
 dot: "🟡"
-progress_percent: 75
-progress_basis: "58 local Node tests for software CPU/MMU/video, FPGA/CM5, Disk II and DOS/ProDOS GCR image conversion; exact-head GitHub CI, independent review and live Android release pending."
-sessions_spent: 6
-sessions_remaining_estimate: "unknown"
+progress_percent: 78
+progress_basis: "All 8 requested review findings repaired and regression-covered; 64/64 focused local Node tests pass. Exact-head GitHub CI, independent review, permitted merge, and separate browser/Android release acceptance remain."
+sessions_spent: 7
+sessions_remaining_estimate: "1–2 for exact-head CI and independent source review; merge/deployment/Android acceptance remain separately gated"
 agent: "GPT Green engineer, unleased GitHub connector scoped writes"
 lease_id: null
 fence: null
 lease_expires_at: null
 task_session_id: null
-last_observed_at_utc: "2026-11-20T02:25:35.620Z"
+last_observed_at_utc: "2026-12-03T21:49:29Z"
 repo: www-infinity4/QuantaPhi
 branch: feat/apple2-infinity-software-1966
-head_sha: e6570ac2a7171335f959887eb83d8f448e812056
+head_sha: afb4e591831c851e154aca552a8ddbff0f36b17b
 pr: "https://github.com/www-infinity4/QuantaPhi/pull/1967"
 tests:
-  - "8/8 local Node v22 tests passed; dedicated GitHub CI https://github.com/www-infinity4/QuantaPhi/actions/runs/44426652404 succeeded on original head."
+  - "64/64 local Node v22 Apple II tests pass after review repairs; exact-head GitHub CI pending."
 ci:
-  - "Previous v3 exact head f72fee9 passed seven workflows. New language-card and main reconciliation head checks still pending."
+  - "Apple II workflow run 47021381067 at pre-fix head afb4e59 concluded action_required with zero jobs; no approval bypass was used. Exact-head post-fix CI is pending."
+  - "Dynamic agent run 47210251027 at pre-fix head afb4e59 is still in progress; get_job_logs found zero failed jobs. It is not an Apple II test receipt."
 independent_review: "pending"
 merged: false
 deployed: false
 live_verified: false
 blocker: "Need exact-head CI and independent approval; production and physical Android not verified."
-next_action: "Verify 58-test GitHub CI and independent PR review, then any authorized SHA-protected merge and separate live/Android verification"
+next_action: "Wait for permitted exact-head Apple II CI, obtain independent source review, then follow separately authorized merge and release gates"
 ---
 
 # Apple II Infinity · software-only workstation · #1966
@@ -95,3 +96,14 @@ next_action: "Verify 58-test GitHub CI and independent PR review, then any autho
 - TDD: new tests first failed with missing module. 58/58 local Node v22 tests pass after implementation (48 prior + 10 GCR/round-trip/integration checks). New exact-head CI/review pending at checkpoint creation.
 - Out of scope: bit-accurate P6 logic sequencer, 13-sector/WOZ/copy protection, guaranteed OS boot, production or Android verified release.
 - Next action: check exact-head CI for final checkpoint commit, independently review PR, then merge only after required gates.
+
+## APPLE2-INF-1966-S7 · requested review repairs
+
+- Session observed: 2026-12-03T21:49:29Z. Reused issue #1966 and PR #1967; branch `feat/apple2-infinity-software-1966`; starting committed head `afb4e591831c851e154aca552a8ddbff0f36b17b`. No lease claimed; no merge or deployment attempted.
+- Repaired all eight requested findings: 40-column 80STORE/PAGE2 video fetch/write stays in main RAM; odd language-card writes preserve an enabled latch while cancelling prewrite; writes to `$C010` clear the keyboard strobe; NMOS decimal ADC handles `$79+$00+C`, `$90+$01`, and binary-Z/adjusted-NV semantics; DMA restores temporary program bytes; disk mount captures VM/drive/write permissions before awaiting and rejects a replaced VM; NIB conversion handles circular track-boundary prologues/data.
+- Reference review: web-a2e video documentation says 80STORE makes PAGE2 select auxiliary memory while ignoring PAGE2 for 40-column display-page selection; Epple-II NMOS CPU source was checked against the review's low-digit-correction flag rule.
+- Focused regression tests added for all eight findings, including branch-visible N/V flags and 35 rotated full-track round trips. `node --test test/apple2-infinity.test.mjs test/apple2-disk2.test.mjs test/apple2-sector-image.test.mjs`: 64/64 pass on Node v22.23.5. `node --check` on the three changed modules and `git diff --check` pass.
+- GitHub Actions was checked as required: Apple II workflow 47021381067 at the starting head concluded `action_required` with zero jobs; the dynamic run 47210251027 remains in progress with zero failed jobs. These are not test receipts; exact-head Apple II CI for the fixes is pending and no approval gate was bypassed.
+- UI behavior received source-level regression coverage only; no genuine browser, physical hardware/sensor, Android, production deployment, or live-site acceptance is claimed. Prototype remains instruction-level, not cycle-accurate.
+- Progress estimate: 78%; all 8/8 requested source fixes and local regression checks are complete, while exact-head CI, independent review, and all merge/release acceptance gates remain.
+- Next single action: push the source and checkpoint update, then inspect exact-head Apple II CI without bypassing branch protection.
