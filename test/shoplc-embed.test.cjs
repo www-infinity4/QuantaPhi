@@ -10,6 +10,12 @@ test('Phi-owned ShopLC HTML can embed only on the same origin',async()=>{
 test('existing Crusher same-origin embedding is preserved',async()=>{assert.equal((await request('/bitcoin-crusher/')).headers.get('X-Frame-Options'),'SAMEORIGIN');});
 test('unrelated HTML and ShopLC scripts keep their upstream frame restriction',async()=>{assert.equal((await request('/learn/')).headers.get('X-Frame-Options'),'DENY');assert.equal((await request('/shoplc/player.js','application/javascript')).headers.get('X-Frame-Options'),'DENY');});
 
+test('creator PayPal draft allows only its public HTML to embed on the same origin',async()=>{
+ assert.equal((await request('/creator-paypal-studio.html')).headers.get('X-Frame-Options'),'SAMEORIGIN');
+ for(const [path,type] of [['/creator-paypal-studio.js','application/javascript'],['/creator-paypal-studio-other.html','text/html'],['/bubbles-accounts.html','text/html']])
+  assert.equal((await request(path,type)).headers.get('X-Frame-Options'),'DENY',path);
+});
+
 test('every registered public chat card can embed on this origin',async()=>{
  const {cards}=await import('../bubbles-card-catalog.mjs');
  for(const card of cards){
