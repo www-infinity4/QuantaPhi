@@ -3,83 +3,258 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T03:39:46.932987Z",
+  "checked_at": "2026-12-03T04:01:48.221366Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "mavs",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-03T03:20:00Z",
+      "query": "martha stewart",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T03:40:00Z",
       "related_news_urls": [
-        "https://www.nbcdfw.com/news/local/mavericks-arena-reversal-leaves-valley-view-mall-site-facing-another-setback/4113504/",
-        "https://www.nytimes.com/athletic/7829522/2026/12/01/dallas-mavericks-arena-downtown-nba/",
-        "https://www.dallasnews.com/news/traffic/article/mavericks-downtown-dallas-dart-win-22560500.php"
+        "https://www.marthastewart.com/meet-paeonia-marthas-new-kitten-12294389",
+        "https://www.instyle.com/martha-stewart-welcomes-eighth-cat-paeonia-farm-bedford-new-york-12293160",
+        "https://people.com/martha-stewart-welcomes-8th-cat-named-paeonia-on-152-acre-farm-12292065"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtzI60t2SJTyh2mo_nAAe78v10K0V--C9IPYgXQL84TkBjWnJYvfLtH8w-nIQ",
-      "image_credit": "NBC 5 Dallas-Fort Worth",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReDI3SslLyAbg7NKwf7S_n3JXhjTuvPrEb_Vb9rauLCL1SMV5ZUtjY_46Oj4s",
+      "image_credit": "Martha Stewart",
       "news": [
         {
-          "url": "https://www.nbcdfw.com/news/local/mavericks-arena-reversal-leaves-valley-view-mall-site-facing-another-setback/4113504/",
-          "title": "Mavericks' arena reversal leaves Valley View Mall site facing another setback",
-          "publisher": "NBC 5 Dallas-Fort Worth",
+          "url": "https://www.marthastewart.com/meet-paeonia-marthas-new-kitten-12294389",
+          "title": "Martha Just Adopted an Adorable New Kitten—Meet Paeonia",
+          "publisher": "Martha Stewart",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtzI60t2SJTyh2mo_nAAe78v10K0V--C9IPYgXQL84TkBjWnJYvfLtH8w-nIQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReDI3SslLyAbg7NKwf7S_n3JXhjTuvPrEb_Vb9rauLCL1SMV5ZUtjY_46Oj4s"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7829522/2026/12/01/dallas-mavericks-arena-downtown-nba/",
-          "title": "Mavs plan to stay in Dallas’ urban core after all, partnering with city on $3.2B arena project",
+          "url": "https://www.instyle.com/martha-stewart-welcomes-eighth-cat-paeonia-farm-bedford-new-york-12293160",
+          "title": "Martha Stewart, 85, Reveals She Welcomed a New Family Member to 152-Acre Farm With “Charming” Debut",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx4Y5MqjJ202gxhuGiBYBtHon4T0SSLYoSq1y2l_UWADTH9s1p6zsWblgV1UY"
+        },
+        {
+          "url": "https://people.com/martha-stewart-welcomes-8th-cat-named-paeonia-on-152-acre-farm-12292065",
+          "title": "Martha Stewart Welcomes Her 8th Cat to 152-Acre Upstate Farm: ‘I Hope She Likes Her New Home’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRp7JroTSXax1uPCpT440QtgIV0lhN5H0em8UxKxU2hFRvex9By3q9l6EHsvs8"
+        }
+      ]
+    },
+    {
+      "query": "brook lopez",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T03:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/brook-robin-lopez-show-off-204509408.html",
+        "https://www.laughingplace.com/disney-parks/proptales-ep-1-disney/",
+        "https://www.tmz.com/watch/2026-12-01-120126-brook-robin-lopez-2375580-664/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC7L8fRxW-YdRulPuAalb_YV4mcIJ1gqf5lK9YPisMKkOlspmuBPXMQ6r74ak",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/brook-robin-lopez-show-off-204509408.html",
+          "title": "Brook & Robin Lopez Show Off Insane Disney Collection That Includes 30+ Ride Cars",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC7L8fRxW-YdRulPuAalb_YV4mcIJ1gqf5lK9YPisMKkOlspmuBPXMQ6r74ak"
+        },
+        {
+          "url": "https://www.laughingplace.com/disney-parks/proptales-ep-1-disney/",
+          "title": "NBA Brothers Brook and Robin Lopez Showcase Their Disney Memorabilia in New “PropTales” Series",
+          "publisher": "LaughingPlace.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWlQqjVtyzHZv98PGD3vQPA92FO1OVLBCjLeuVOyjX3zuNVkIaMyd_uNcY7JM"
+        },
+        {
+          "url": "https://www.tmz.com/watch/2026-12-01-120126-brook-robin-lopez-2375580-664/",
+          "title": "Brook & Robin Lopez Flaunt Massive Disney Collection With Over 30 Ride Vehicles",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxHVYhUJVptrzuctjMKSj-eq0PHLXMQTelIvqPgyQqVJSf90EqBy6QZ5FFfvs"
+        }
+      ]
+    },
+    {
+      "query": "usc basketball",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T03:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7831780/2026/12/02/washington-vs-usc-stream-how-to-watch-dec-2/",
+        "https://www.accuscore.com/game/cmx565ek8e003r001xaii2obl",
+        "https://www.newsbreak.com/field-level-media-353847889/5041461393332-washington-tips-off-big-ten-slate-at-no-22-southern-california"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSqtnKSU8aA_fwuLMEyEJSvUqWgLXXggDOjh7nimsQ8orPFMPBHhqz7qa_zYQ",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7831780/2026/12/02/washington-vs-usc-stream-how-to-watch-dec-2/",
+          "title": "How to watch Washington vs. USC men’s basketball: TV channel and streaming options for December 2",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAi-hZLnqEBo11sutD5GaVOUNNEVKEKjbr4jw79D6D5g4VbKtyEf4wfIuHwSU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSqtnKSU8aA_fwuLMEyEJSvUqWgLXXggDOjh7nimsQ8orPFMPBHhqz7qa_zYQ"
         },
         {
-          "url": "https://www.dallasnews.com/news/traffic/article/mavericks-downtown-dallas-dart-win-22560500.php",
-          "title": "DART declares 'win for transit' as Mavericks commit to downtown Dallas",
-          "publisher": "Dallas News",
+          "url": "https://www.accuscore.com/game/cmx565ek8e003r001xaii2obl",
+          "title": "Washington vs USC Prediction (Dec 2): USC 87% — Odds & Live Score",
+          "publisher": "AccuScore",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXF6yG7t_K5TCzWgTkGe7vA48HBChaPNqmyL57F47IK2W2ekYJ3LAMBrmDixw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqMTwyHDPkfE_vNlQyhbzQI8kwTMO_wnXJH0q2R1EY7YuxegIl0XSTGH1muog"
+        },
+        {
+          "url": "https://www.newsbreak.com/field-level-media-353847889/5041461393332-washington-tips-off-big-ten-slate-at-no-22-southern-california",
+          "title": "Washington tips off Big Ten slate at No. 22 Southern California",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW1Luf-hpIhEGfU9F6LBMUVa-sINveai8vSzF42bJ5Z65P88HfQByVwn32j9c"
         }
       ]
     },
     {
-      "query": "atletico nacional",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T03:20:00Z",
+      "query": "rudy gobert",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T03:40:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17589602/nacional-santa-fe-historial-enfrentamientos-cuadrangulares-atanasio-girardot",
-        "https://colombia.as.com/futbol/nacional-santa-fe-en-vivo-online-cuadrangulares-de-la-liga-betplay-en-directo-f202612-d/",
-        "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-vs-santa-fe-en-vivo-siga-minuto-a-minuto-de-duelo-en-el-atanasio-por-grupo-a-3606468"
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rudy-gobert-has-been-ruled-out-against-clippers",
+        "https://sports.yahoo.com/nba/articles/rudy-gobert-questionable-wednesday-222555614.html",
+        "https://heavy.com/sports/nba/minnesota-timberwolves/timberwolves-could-be-without-rudy-gobert-after-concerning-injury-update/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzuQ7qgA--Q7Yi7csXSNoKlCIhyTlZ2imnmdvjhlraTw0-YJRQjrjoUvZHJbM",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHwZ6bR3Bf1PId0fPR7ssGj9RQdD2wqglAiwQnSGpZS--kMoMDtlAFfyWg-7c",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17589602/nacional-santa-fe-historial-enfrentamientos-cuadrangulares-atanasio-girardot",
-          "title": "Nacional vs. Santa Fe: el historial de sus enfrentamientos en cuadrangulares en el Atanasio Girardot",
-          "publisher": "ESPN Deportes",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rudy-gobert-has-been-ruled-out-against-clippers",
+          "title": "Rudy Gobert has been ruled out against Clippers",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzuQ7qgA--Q7Yi7csXSNoKlCIhyTlZ2imnmdvjhlraTw0-YJRQjrjoUvZHJbM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHwZ6bR3Bf1PId0fPR7ssGj9RQdD2wqglAiwQnSGpZS--kMoMDtlAFfyWg-7c"
         },
         {
-          "url": "https://colombia.as.com/futbol/nacional-santa-fe-en-vivo-online-cuadrangulares-de-la-liga-betplay-en-directo-f202612-d/",
-          "title": "Nacional - Santa Fe en vivo online: Cuadrangulares de la Liga BetPlay, en directo",
-          "publisher": "AS Colombia",
+          "url": "https://sports.yahoo.com/nba/articles/rudy-gobert-questionable-wednesday-222555614.html",
+          "title": "🩼🤕 Rudy Gobert is questionable for Wednesday with a …",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2nSL8UoQHGoMjB4vestLDgQPoCgbkkGqxJ9yn7Yynd8i82i3SB9Bgj-0v6tQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnuN55fTH37OW9KTxMEajp6phXUEyA-Z_vQl-eOz_40P9rqJNQYbljN8GRK9k"
         },
         {
-          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-vs-santa-fe-en-vivo-siga-minuto-a-minuto-de-duelo-en-el-atanasio-por-grupo-a-3606468",
-          "title": "Atlético Nacional vs Santa Fe en vivo: siga minuto a minuto de duelo en el Atanasio por grupo A",
-          "publisher": "El Tiempo",
+          "url": "https://heavy.com/sports/nba/minnesota-timberwolves/timberwolves-could-be-without-rudy-gobert-after-concerning-injury-update/",
+          "title": "Timberwolves Could be Without Rudy Gobert After Concerning Injury Update",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDnERaHMS-czedC4unzTPYHeJnXJYzqYoQa6Fz1VDiB-YKaxtH-WPqEzp_RaI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUm1ucQTB9rfsrsQZWcgsa9R0O3L9nB7JBcjDdWJBNz8-A6egQbxAGhADooCE"
         }
       ]
     },
     {
-      "query": "lakers score",
+      "query": "whitney leavitt",
       "approx_searches": "500+",
-      "published_at": "2026-12-03T03:20:00Z",
+      "published_at": "2026-12-03T03:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/whitney-leavitt-told-us-she-160509583.html",
+        "https://decider.com/2026/12/02/whitney-leavitt-told-us-that-she-is-a-star-on-mormon-wives-she-was-spot-on/",
+        "https://www.vulture.com/article/culturati-50-2026-whitney-leavitt-interview-questionnaire.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTy9YrgX4pXJZTOIOZOcdxUtu1AgA9Q65FjWS19OI9eXVYfiCcajKRiWv53AoY",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/whitney-leavitt-told-us-she-160509583.html",
+          "title": "Whitney Leavitt told us that she is a star on ‘Mormon Wives’ — she was spot on",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTy9YrgX4pXJZTOIOZOcdxUtu1AgA9Q65FjWS19OI9eXVYfiCcajKRiWv53AoY"
+        },
+        {
+          "url": "https://decider.com/2026/12/02/whitney-leavitt-told-us-that-she-is-a-star-on-mormon-wives-she-was-spot-on/",
+          "title": "Whitney Leavitt told us that she is a star on ‘Mormon Wives’ — she was spot on",
+          "publisher": "Decider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw5BnrZNYwmz5t3ScmWgSfBvQcIcvLZf_wuNyf2QlIoWrd4-ofggSQAuAGi8A"
+        },
+        {
+          "url": "https://www.vulture.com/article/culturati-50-2026-whitney-leavitt-interview-questionnaire.html",
+          "title": "What Whitney Leavitt Watched, Read, and Listened to in 2026",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJn25_W2CsgNPyqu276LpDXZvHB6XRAQJbeKitAJlcnZJB5M8YpqAxP0r7dJ8"
+        }
+      ]
+    },
+    {
+      "query": "kobe sanders",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T03:40:00Z",
+      "related_news_urls": [
+        "https://www.rotowire.com/basketball/headlines/kobe-sanders-news-starting-against-minnesota-542160",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/clippers-start-garland-strus-kobe-jones-lopez",
+        "https://www.rotowire.com/basketball/headlines/max-strus-news-entering-starting-lineup-wednesday-542159"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS72DxBK4JaWu38rsE4WUH-XPvRdGWWiuoLRBCLnJdcgZC_jrpWrwLRWNQUPOE",
+      "image_credit": "RotoWire",
+      "news": [
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/kobe-sanders-news-starting-against-minnesota-542160",
+          "title": "Kobe Sanders News: Starting against Minnesota",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS72DxBK4JaWu38rsE4WUH-XPvRdGWWiuoLRBCLnJdcgZC_jrpWrwLRWNQUPOE"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/clippers-start-garland-strus-kobe-jones-lopez",
+          "title": "Clippers start Garland, Strus, Kobe, Jones, Lopez",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOVGL63WRW5Cp5-GhNGrWrRWDZ1J4SYmAm0BC2nux739W7GBnwiTgiUlfpFto"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/max-strus-news-entering-starting-lineup-wednesday-542159",
+          "title": "Max Strus News: Entering starting lineup Wednesday",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShpwEKYzhXc7ZD_2NK4htwjvzI2R8_tW7RrYHWQ-K2khvWjPqkCIyl3vsNpv8"
+        }
+      ]
+    },
+    {
+      "query": "braden smith",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T03:40:00Z",
+      "related_news_urls": [
+        "https://8points9seconds.com/indiana-pacers-must-prioritize-getting-braden-smith-and-jalen-slawson-on-standard-deals",
+        "https://8points9seconds.com/jalen-slawson-breakout-has-indiana-pacers-answer-for-wing-need-hidden-in-plain-sight",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/braden-smith-gets-11-assists-in-the-win-vs-hawks"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLC3xrdmw0yJw972cXiMVLiSLpPmMTvsEAhAiGJEzJ1keKnRhsQgrwixsAPzg",
+      "image_credit": "8 Points 9 Seconds",
+      "news": [
+        {
+          "url": "https://8points9seconds.com/indiana-pacers-must-prioritize-getting-braden-smith-and-jalen-slawson-on-standard-deals",
+          "title": "The Pacers must prioritize getting Braden Smith and Jalen Slawson on standard deals",
+          "publisher": "8 Points 9 Seconds",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLC3xrdmw0yJw972cXiMVLiSLpPmMTvsEAhAiGJEzJ1keKnRhsQgrwixsAPzg"
+        },
+        {
+          "url": "https://8points9seconds.com/jalen-slawson-breakout-has-indiana-pacers-answer-for-wing-need-hidden-in-plain-sight",
+          "title": "Jalen Slawson's breakout has Pacers' answer for wing need hidden in plain sight",
+          "publisher": "8 Points 9 Seconds",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgkKjh5FCV2Z_IuhBCcocrPAPeGQfX1zpcWhGCeF2xUNck8ximmr2G4qnHdrI"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/braden-smith-gets-11-assists-in-the-win-vs-hawks",
+          "title": "Braden Smith gets 11 assists in the win vs Hawks",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6fDfPZDcvxJubzPHtJ1g44lUxYZMn7guSTHXGaNSNsGGQQSEUkx2cm19qHsc"
+        }
+      ]
+    },
+    {
+      "query": "luka dončić",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-03T03:30:00Z",
       "related_news_urls": [
         "https://www.espn.com/nba/story/_/id/50655112/lakers-doncic-believes-torrid-start-very-sustainable",
         "https://sports.yahoo.com/nba/articles/cant-fully-lock-kendrick-perkins-231338289.html",
@@ -112,239 +287,72 @@
       ]
     },
     {
-      "query": "michael porter jr.",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T03:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/nuggets-michael-porter-jr-trade-213001881.html",
-        "https://brooklyneagle.com/431850/michael-porter-jr-may-vacate-brooklyn-rebuild/",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/24/michael-porter-expected-to-be-traded-by-deadline/92951077007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7PHeg9V8GzOQLCLtTf7uVWjPwvqM7rEoPjwKLKeCnWzJMHfmWgLMACxNBVZ8",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/nuggets-michael-porter-jr-trade-213001881.html",
-          "title": "Nuggets' Michael Porter Jr. trade will face its real test if Nets move him",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7PHeg9V8GzOQLCLtTf7uVWjPwvqM7rEoPjwKLKeCnWzJMHfmWgLMACxNBVZ8"
-        },
-        {
-          "url": "https://brooklyneagle.com/431850/michael-porter-jr-may-vacate-brooklyn-rebuild/",
-          "title": "Michael Porter Jr. may vacate Brooklyn rebuild",
-          "publisher": "Brooklyn Eagle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3hwdSuFI-c7tvvu00DeaUKcrPGg_Xti_drso-ugobazyX7XHQc8WrrB2LZ74"
-        },
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/24/michael-porter-expected-to-be-traded-by-deadline/92951077007/",
-          "title": "Michael Porter expected to be traded by deadline?",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHfEUWkThEmX2P04O4-Vv39iy1uhPw0CeWCWmMRqIMgRRK6Bpoxc2_IcCBjoU"
-        }
-      ]
-    },
-    {
-      "query": "lakers vs new orleans pelicans timeline",
+      "query": "dylan harper",
       "approx_searches": "1000+",
-      "published_at": "2026-12-03T03:20:00Z",
+      "published_at": "2026-12-03T03:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50671250/kelel-ware-rocks-rim-slam-dunk",
-        "https://www.espn.com/video/clip/_/id/50670581/game-highlights",
-        "https://www.espn.com/video/clip/_/id/50666440/alvaro-fernandez-nice-save-vs-portugalete"
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/dylan-harper-to-start-wednesday-vs-toronto",
+        "https://www.cbssports.com/fantasy/basketball/news/spurs-dylan-harper-starting-wednesday/",
+        "https://www.phillyvoice.com/sixers-news-76ers-draft-picks-analysis-adem-bona-nick-nurse-depth-chart-rotation-nba-trade-rumors/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpA3cm2fvwmkM1tf4lVP2uRMJg9_t_2nCD6gHbmWGBeNApnqUN-NmAawTxM2g",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw4TIJ6RWkCKlAUuP-SAhe91SgX1BQPMchnRWT1h8zLBbUI8-KH_qQD5bv2Oo",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://www.espn.com/video/clip/_/id/50671250/kelel-ware-rocks-rim-slam-dunk",
-          "title": "Kel'el Ware rocks the rim with slam dunk",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpA3cm2fvwmkM1tf4lVP2uRMJg9_t_2nCD6gHbmWGBeNApnqUN-NmAawTxM2g"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50670581/game-highlights",
-          "title": "LSU Tigers vs. North Carolina Tar Heels: Game Highlights",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcAfgMsQRqe2A0gygRmdK0VkYO1ePebnOQK8pcgjzM2pfFiGrREN1eBar1HjQ"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50666440/alvaro-fernandez-nice-save-vs-portugalete",
-          "title": "Álvaro Fernández with a nice save vs. Portugalete",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRy9W0-6sdNPpKiBxGeAwRzPqAezzSePem3Tea1FYxpip6I-2-LaMmsqFOeZl0"
-        }
-      ]
-    },
-    {
-      "query": "ziaire williams",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T03:10:00Z",
-      "related_news_urls": [
-        "https://www.ocregister.com/2026/12/02/lakers-ziaire-williams-knew-off-the-rip-jj-redick-was-right-for-his-career/",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/26/having-grown-up-in-lancaster-and-attended-sierra/92972133007/",
-        "https://sports.yahoo.com/general/articles/sat-45-minutes-looks-143857347.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoD1aQ4X4FL2kcszSVtf56wPDCg5JvOXRTgpUTHf0GQyR0TkDCBBIExK1YlkI",
-      "image_credit": "Orange County Register",
-      "news": [
-        {
-          "url": "https://www.ocregister.com/2026/12/02/lakers-ziaire-williams-knew-off-the-rip-jj-redick-was-right-for-his-career/",
-          "title": "Lakers’ Ziaire Williams knew ‘off the rip’ JJ Redick was right for his career",
-          "publisher": "Orange County Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoD1aQ4X4FL2kcszSVtf56wPDCg5JvOXRTgpUTHf0GQyR0TkDCBBIExK1YlkI"
-        },
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/26/having-grown-up-in-lancaster-and-attended-sierra/92972133007/",
-          "title": "Having grown up in Lancaster and attended Sierra …",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK8I4eOPTENy3noqVttIOOfJ1tUXZ0dFT-2x7r-9sugt3e-Mw9F-65tpkGgWk"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/articles/sat-45-minutes-looks-143857347.html",
-          "title": "We sat there for 45 minutes and he looks you in the …",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6Bd37IeOJofgcLGaMo4_H0g5frD6NOkn-1KGpgUWpfxdDykRyDDYy-FJi0tk"
-        }
-      ]
-    },
-    {
-      "query": "nfl thanksgiving eve game ratings",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T03:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7829221/2026/12/01/netflix-nfl-thanksgiving-eve-tv-ratings/",
-        "https://www.foxnews.com/outkick-sports/nfl-thanksgiving-ratings-illustrate-americans-reject-streaming-sports",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-rams-thanksgiving-eve-game-averages-16-5-million-on-netflix"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHx7ZSNkpsJp4wATbX0FTGU63-7hQ6WASzLq38R4Ay0Hsp7AvzTERAvg_DN3g",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7829221/2026/12/01/netflix-nfl-thanksgiving-eve-tv-ratings/",
-          "title": "First-ever Thanksgiving Eve NFL game draws 16.5 million to Netflix",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHx7ZSNkpsJp4wATbX0FTGU63-7hQ6WASzLq38R4Ay0Hsp7AvzTERAvg_DN3g"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/nfl-thanksgiving-ratings-illustrate-americans-reject-streaming-sports",
-          "title": "NFL Thanksgiving ratings illustrate yet again Americans reject streaming sports",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtk_QiVPiRJE3YaOt1eUATdy1bEXiv2iRt9vlIYezQ5rQXS5yq7MRDFd-STPo"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-rams-thanksgiving-eve-game-averages-16-5-million-on-netflix",
-          "title": "Packers-Rams Thanksgiving Eve game averages 16.5 million on Netflix",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/dylan-harper-to-start-wednesday-vs-toronto",
+          "title": "Dylan Harper to start Wednesday vs. Toronto",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXfSzWMWfjuKXVW6M-7fPxpYdK8yarqOEQfcEQ0Z6KO5mXesOXB04JGm9fMI8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw4TIJ6RWkCKlAUuP-SAhe91SgX1BQPMchnRWT1h8zLBbUI8-KH_qQD5bv2Oo"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-dylan-harper-starting-wednesday/",
+          "title": "Spurs' Dylan Harper: Starting Wednesday",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
+        },
+        {
+          "url": "https://www.phillyvoice.com/sixers-news-76ers-draft-picks-analysis-adem-bona-nick-nurse-depth-chart-rotation-nba-trade-rumors/",
+          "title": "Sixers mailbag: Adem Bona's ideal role and most valuable tradable draft picks",
+          "publisher": "PhillyVoice",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjmgaEtepAydE4oM8jk8cE06TsQQjafFSeDTjlZNOLhAC6sp3DqbW5FK9LRLQ"
         }
       ]
     },
     {
-      "query": "austin reaves",
+      "query": "joan beringer",
       "approx_searches": "500+",
-      "published_at": "2026-12-03T03:10:00Z",
+      "published_at": "2026-12-03T03:30:00Z",
       "related_news_urls": [
-        "https://lakersnation.com/sandro-mamukelashvili-admits-it-felt-amazing-to-break-out-of-recent-slump/",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/23/after-a-1-of-10-shooting-night-against-uta-dropped/92931286007/",
-        "https://www.fantasypros.com/nba/news/623829/sandro-mamukelashvili-chips-17-points-monday.php"
+        "https://www.rotowire.com/basketball/headlines/joan-beringer-news-starting-versus-clippers-542169",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/min-starts-ayo-shannon-jaden-kuminga-beringer",
+        "https://www.espn.com/nba/recap/_/gameId/401910074"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBEutefI6KtQQOwRk2DpAUnuaqlYU46xZEng4Bh3ry07LBph-cl_kKkIaN9Ys",
-      "image_credit": "Lakers Nation",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqbLoz30mCtr76vgL-ktgiu6TgAjzKymWuHTN5vWh4vpNY-KOYEBMn2Itu4yg",
+      "image_credit": "RotoWire",
       "news": [
         {
-          "url": "https://lakersnation.com/sandro-mamukelashvili-admits-it-felt-amazing-to-break-out-of-recent-slump/",
-          "title": "Sandro Mamukelashvili Admits It Felt ‘Amazing’ To Break Out Of Recent Slump",
-          "publisher": "Lakers Nation",
+          "url": "https://www.rotowire.com/basketball/headlines/joan-beringer-news-starting-versus-clippers-542169",
+          "title": "Joan Beringer News: Starting versus Clippers",
+          "publisher": "RotoWire",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBEutefI6KtQQOwRk2DpAUnuaqlYU46xZEng4Bh3ry07LBph-cl_kKkIaN9Ys"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqbLoz30mCtr76vgL-ktgiu6TgAjzKymWuHTN5vWh4vpNY-KOYEBMn2Itu4yg"
         },
         {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/23/after-a-1-of-10-shooting-night-against-uta-dropped/92931286007/",
-          "title": "After a 1-of-10 shooting night against UTA dropped …",
-          "publisher": "HoopsHype",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/min-starts-ayo-shannon-jaden-kuminga-beringer",
+          "title": "MIN starts Ayo, Shannon, Jaden, Kuminga, Beringer",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkvzZ1tkAyf_WUMXNnMcMuSd-rW8FqpWNxQlJvfQosWp7NWQBjK9TdzWw9Dc4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPYCD_Wlt1ElozhR-TiA-5jgkm8Jm5p10FqQCL7tRk1ud_hawicA4-xP2lJMo"
         },
         {
-          "url": "https://www.fantasypros.com/nba/news/623829/sandro-mamukelashvili-chips-17-points-monday.php",
-          "title": "Sandro Mamukelashvili chips in 17 points Monday",
-          "publisher": "FantasyPros",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910074",
+          "title": "Timberwolves 113-104 Trail Blazers (Dec 1, 2026) Game Recap",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE0poEOePRN3brVgrp6nTYVyWSRJAhjhr1xg56rvm89E7uJjK4qw2bKDDpf5Y"
-        }
-      ]
-    },
-    {
-      "query": "christmas with snoop",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T03:10:00Z",
-      "related_news_urls": [
-        "https://www.nbc.com/nbc-insider/how-to-watch-christmas-with-snoop",
-        "https://www.billboard.com/music/rb-hip-hop/snoopy-dogg-smoked-first-joint-at-age-7-or-8-1236391681/",
-        "https://www.yahoo.com/entertainment/tv/articles/christmas-snoop-where-watch-holiday-000000725.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjkmIFFNpgMYTXAqZZiwBw603FnfQu9qYrGMVMpCLt9t14bVdlEmwngugqwwM",
-      "image_credit": "NBC TV",
-      "news": [
-        {
-          "url": "https://www.nbc.com/nbc-insider/how-to-watch-christmas-with-snoop",
-          "title": "How to Watch Christmas with Snoop",
-          "publisher": "NBC TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjkmIFFNpgMYTXAqZZiwBw603FnfQu9qYrGMVMpCLt9t14bVdlEmwngugqwwM"
-        },
-        {
-          "url": "https://www.billboard.com/music/rb-hip-hop/snoopy-dogg-smoked-first-joint-at-age-7-or-8-1236391681/",
-          "title": "Snoop Dogg Says He Smoked His First Joint at Age 7 or 8",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVvj7Vu6i1LVe6WD1UGlLoFQhyyBl9c2i1Mh9Xj8dRYQ9HPKzPkFrUVIo3SBc"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/christmas-snoop-where-watch-holiday-000000725.html",
-          "title": "‘Christmas With Snoop’: Here’s Where to Watch the Holiday Special Online Free",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAwm7kLep6OSqDnSEqSwSMBPw5zs3KztONjNFNDgMRqLZLgIYFc0qgaMd0miI"
-        }
-      ]
-    },
-    {
-      "query": "desean jackson",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T03:10:00Z",
-      "related_news_urls": [
-        "https://www.footballscoop.com/2026/12/02/bethune-cookman-expected-to-hire-desean-jackson",
-        "https://clutchpoints.com/hbcu/bethune-cookman-football-news-wildcats-expected-to-hire-desean-jackson-away-from-delaware-state"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6ZHVIPINda5Br9zoSIqn_8JIvEtLUFDlSH0KVcNlYy7lFdcOBeQXDMOy2NS0",
-      "image_credit": "FootballScoop.com",
-      "news": [
-        {
-          "url": "https://www.footballscoop.com/2026/12/02/bethune-cookman-expected-to-hire-desean-jackson",
-          "title": "Bethune-Cookman expected to hire DeSean Jackson as head coach",
-          "publisher": "FootballScoop.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6ZHVIPINda5Br9zoSIqn_8JIvEtLUFDlSH0KVcNlYy7lFdcOBeQXDMOy2NS0"
-        },
-        {
-          "url": "https://clutchpoints.com/hbcu/bethune-cookman-football-news-wildcats-expected-to-hire-desean-jackson-away-from-delaware-state",
-          "title": "Bethune-Cookman football news: Wildcats expected to hire DeSean Jackson away from Delaware State",
-          "publisher": "ClutchPoints",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSQ5pDL_jsjiBRxf9OmozWgj1cLE7xQvGvzGuoMLN7XGYM9etQwoqVrlY5yP0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC52tP9zc92UGBc1BlY6Wk3SJP-F-ynZTJCntluD3--4LqYh_P4GpbbExg4Eo"
         }
       ]
     }
