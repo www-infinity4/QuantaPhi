@@ -3,19 +3,108 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T19:31:46.437828Z",
+  "checked_at": "2026-12-03T20:01:52.797624Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "spurs vs fulham",
+      "query": "ajax vs den bosch",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T19:30:00Z",
+      "related_news_urls": [
+        "https://suaragarut.id/de/ajax-den-bosch-pokalspiel-amsterdam"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTISJ3Z_iX7NayPxWo1xbXwS4djZmgFcIQzzjkDy8fhpReAXdbzWwja7McKJzE",
+      "image_credit": "SuaraGarut.ID",
+      "news": [
+        {
+          "url": "https://suaragarut.id/de/ajax-den-bosch-pokalspiel-amsterdam",
+          "title": "Ajax empfängt Den Bosch unter Warnung vor antisemitischen Gesängen",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTISJ3Z_iX7NayPxWo1xbXwS4djZmgFcIQzzjkDy8fhpReAXdbzWwja7McKJzE"
+        }
+      ]
+    },
+    {
+      "query": "on3 college football bowl projections",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T19:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
+        "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
+        "https://www.si.com/college-football/cfp-and-bowl-projections-ahead-of-championship-week-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
+          "title": "2026-27 Week 13 College Football Playoff, bowl projections",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
+          "title": "Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzQQBwQ_7JO-9JG6p-pTuJV3cjWQoTegp-l7zfnbQZPENisFQL9MzzuSPa44A"
+        },
+        {
+          "url": "https://www.si.com/college-football/cfp-and-bowl-projections-ahead-of-championship-week-2026",
+          "title": "College Football Playoff and Bowl Projections Ahead of Championship Week",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLXM7opkIHMKpl77HhoXWUF3Remjwql2VyqVrkeNNzdwVvzG-Ka6Kg_6R-Jjc"
+        }
+      ]
+    },
+    {
+      "query": "home alone meal mcdonalds",
       "approx_searches": "2000+",
+      "published_at": "2026-12-03T19:20:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/monicamercuri/2026/12/01/mcdonalds-home-alone-meal-is-here-price-collectible-socks-and-whats-included/",
+        "https://www.chicagotribune.com/2026/12/01/review-mcdonalds-home-alone-meal/",
+        "https://www.imdb.com/news/ni66136536/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgVMaudH1McD4Rittlacf34tevK07ldaWlsQWg6mS_l2vAIgKJwgSaPnKNgmE",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/01/mcdonalds-home-alone-meal-is-here-price-collectible-socks-and-whats-included/",
+          "title": "McDonald’s ‘Home Alone’ Meal Is Here: Price, Collectible Socks And What’s Included",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgVMaudH1McD4Rittlacf34tevK07ldaWlsQWg6mS_l2vAIgKJwgSaPnKNgmE"
+        },
+        {
+          "url": "https://www.chicagotribune.com/2026/12/01/review-mcdonalds-home-alone-meal/",
+          "title": "Food review: McDonald’s new ‘Home Alone’ Meal",
+          "publisher": "Chicago Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKOw_rl12R--piu4hJZX2YlxrjllFSeV03G4Ja4ff9ZoPe8g6SXGSz5oHBUNM"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66136536/?ref_=nwc_art_perm",
+          "title": "McDonald’s Home Alone Meal: What’s Included, How Much It Costs & Where to Get It",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnX0yc_mrFHuE-Gw5Yfc8RWd45tRPlcQDmBtqiEUm3ga5JVW-_WtXE6WvhYXQ"
+        }
+      ]
+    },
+    {
+      "query": "spurs vs fulham",
+      "approx_searches": "10000+",
       "published_at": "2026-12-03T19:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cmkgkq10klqlt",
         "https://www.tottenhamhotspur.com/news/1269980/confirmed-line-ups-spurs-vs-fulham-premier-league-december-2026",
-        "https://www.nytimes.com/athletic/live-blogs/tottenham-vs-fulham-live-updates-premier-league-score-result/gSxf5Fm1vPrr/"
+        "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbZSwOCueRRdr0UX4ixU5LOpBbadCIfZjU14YlVYwS9TapyL1Rw8WvMmnKY04",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj5N5W454u3onxeb0UwCU4FxNFWXk5cSOumXOgfNvlQxhkTikbN16Ka44i7TY",
       "image_credit": "BBC",
       "news": [
         {
@@ -23,7 +112,7 @@
           "title": "Tottenham vs Fulham LIVE: Premier League score, team news, commentary, stats & updates",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbZSwOCueRRdr0UX4ixU5LOpBbadCIfZjU14YlVYwS9TapyL1Rw8WvMmnKY04"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj5N5W454u3onxeb0UwCU4FxNFWXk5cSOumXOgfNvlQxhkTikbN16Ka44i7TY"
         },
         {
           "url": "https://www.tottenhamhotspur.com/news/1269980/confirmed-line-ups-spurs-vs-fulham-premier-league-december-2026",
@@ -33,22 +122,22 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRezr3x25_sOYSElT1_aHaz1DOtjqozEoBf_2z94-js_WP99GkiNrJE0_2ZZS8"
         },
         {
-          "url": "https://www.nytimes.com/athletic/live-blogs/tottenham-vs-fulham-live-updates-premier-league-score-result/gSxf5Fm1vPrr/",
-          "title": "Tottenham vs Fulham live updates: Premier League game latest as Gallagher, Williams-Barnett start for hosts",
-          "publisher": "The New York Times",
+          "url": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
+          "title": "Tottenham Hotspur v Fulham: Premier League – live",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3i2T5lsI1Fbxly19MNJGvDg2GyVpzKmaO3hRJAKZo7b99Ec6YllFYcs0LvHU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2JEtshlYl3MCfKSVrzORc3ge-6dcmtu2SQEi2WBrqaF_RcVoCDHqac46KE9M"
         }
       ]
     },
     {
       "query": "juventus vs sassuolo",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-03T19:10:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/c94gn50rn53mt",
-        "https://www.juventus.com/en/news/articles/spalletti-we-need-to-rebuild-the-right-spirit-for-the-next-match-02-12-26",
-        "https://www.tufutbolero.com/en/news/arkadiusz-milik-returns-to-juventus-squad-after-241-days-out-33c1f8"
+        "https://www.juventus.com/en/news/articles/italian-cup-juventus-sassuolo-squad-list",
+        "https://www.juvefc.com/nico-gonzalez-back-sassuolo-cup-tie-spalletti-kolo-muani/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
       "image_credit": "BBC",
@@ -61,29 +150,29 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
         },
         {
-          "url": "https://www.juventus.com/en/news/articles/spalletti-we-need-to-rebuild-the-right-spirit-for-the-next-match-02-12-26",
-          "title": "Spalletti: \"We need to rebuild the right spirit for the next match\"",
+          "url": "https://www.juventus.com/en/news/articles/italian-cup-juventus-sassuolo-squad-list",
+          "title": "Italian Cup | Juventus-Sassuolo | Squad List",
           "publisher": "Juventus.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcn8-i00rnRWJwux7_fKj5-XJkZatkJYyGxkolb1RZuSkiSMLEjYE827402pc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSO-Lso1N1fq3wCGgsQcbnCSGfX-WVoRSLFhduhONl-rmaUwu_2E_dDsGDYp5w"
         },
         {
-          "url": "https://www.tufutbolero.com/en/news/arkadiusz-milik-returns-to-juventus-squad-after-241-days-out-33c1f8",
-          "title": "Arkadiusz Milik returns to Juventus squad after 241 days out",
-          "publisher": "Tu Futbolero",
+          "url": "https://www.juvefc.com/nico-gonzalez-back-sassuolo-cup-tie-spalletti-kolo-muani/",
+          "title": "Nico González back for Sassuolo cup tie as Spalletti stands by Kolo Muani",
+          "publisher": "Juvefc.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ4_285rE5zV2wAUdDHGrX4-dR6bF8BnPlbOX9QoY9Sb6Fe7eO0aRa8Vk6ydc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNbcBbV02Bc3vGAQCq_U8J0bbAXD1Sy2wz0I2aDi32xx62F3ai28q0omcLlQ0"
         }
       ]
     },
     {
       "query": "juventus - sassuolo",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-03T19:10:00Z",
       "related_news_urls": [
         "https://video.gazzetta.it/calcio/juventus-sassuolo-le-probabili-formazioni-spalletti-cambia-modulo-novita-in-attacco/bee7f200-f1f6-4238-8600-d9c1334ebxlk",
         "https://www.sassuolocalcio.it/prima-squadra/coppa-italia-frecciarossa-juventus-sassuolo-il-match-center-live/",
-        "https://www.juventus.com/it/news/articoli/coppa-italia-juventus-sassuolo-le-formazioni-ufficiali"
+        "https://mediasetinfinity.mediaset.it/video/sportmediaset/coppa-italia-lultimo-trofeo-della-juventus_F314798601039C01"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShaTZ5vIvQ7mgCQMyAt4W1Z0cgtVnTmlaFZUuctkRUqQchkkk7f2ZDJxbCu7E",
       "image_credit": "La Gazzetta dello Sport",
@@ -103,32 +192,67 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG-4A40NW3uATokxeaiO1zMmgiRbemC9SNZR616NBCV2bWRlaQf6vVr2qaB4E"
         },
         {
-          "url": "https://www.juventus.com/it/news/articoli/coppa-italia-juventus-sassuolo-le-formazioni-ufficiali",
-          "title": "Coppa Italia | Juventus-Sassuolo | Le formazioni ufficiali",
-          "publisher": "Juventus.com",
+          "url": "https://mediasetinfinity.mediaset.it/video/sportmediaset/coppa-italia-lultimo-trofeo-della-juventus_F314798601039C01",
+          "title": "SportMediaset: Coppa Italia, l'ultimo trofeo della Juventus Video",
+          "publisher": "Mediaset Infinity",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-zSqP06NNVHbog5vOXbxo98fojAK2Ahf9DVncAFToyZaaIQCEGn7P4gHI5CU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe8DYaszufWdFZ_d1g4ZpP4CQwg2SAALw9cckg3hCXgeLLnAZsUqBk3gxw1Uc"
+        }
+      ]
+    },
+    {
+      "query": "tracker season 4",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T19:10:00Z",
+      "related_news_urls": [
+        "https://collider.com/tracker-season-4-episode-9-first-look/",
+        "https://www.cbr.com/tracker-season-4-episode-8-preternatural-format-change/",
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/justin-hartley-tracker-continues-lean-025941555.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMYf21krXsz06OAKcpA6I5Fh9Ai_1BqSBkqe5CulYo2T8b03_AkiMUwUup7WU",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/tracker-season-4-episode-9-first-look/",
+          "title": "‘Tracker’ Season 4 Officially Returns in New Look at Episode 9",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMYf21krXsz06OAKcpA6I5Fh9Ai_1BqSBkqe5CulYo2T8b03_AkiMUwUup7WU"
+        },
+        {
+          "url": "https://www.cbr.com/tracker-season-4-episode-8-preternatural-format-change/",
+          "title": "CBS Is Already Walking Back Tracker’s Unpopular New Format Change",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-P3pgiMrv0HUgnUsucGNh0COMGx3UdvuIYO1mHxDB4XGKcs4XlzI4Z2yG-og"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/justin-hartley-tracker-continues-lean-025941555.html",
+          "title": "Justin Hartley’s ‘Tracker’ Continues to Lean Into Show Changes After Multiple Cast Exits",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl3xx9hy1xTbXciwVz_8XwMeCLshiHcK-4M19VBxSDw1gqNYN6p_gtp_KwEwo"
         }
       ]
     },
     {
       "query": "flash flood warning",
-      "approx_searches": "10000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-03T19:00:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html",
+        "https://ktla.com/weather/southern-california-storm-rainfall-totals-2/",
         "https://www.latimes.com/food/story/2026-12-03/los-angeles-restaurants-assess-flooding-closures-downpour",
-        "https://www.yahoo.com/news/weather-news/articles/over-2-billion-gallons-water-110000364.html"
+        "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaRGPkaUasaY8mziBLzgGtctneOykYkJojic27Q1HhUKhUCKuDLcBj28H-yEg",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9lMLwWNeOq86ZcQWPgqcw3MR_b8x03hsmxNCr9fCyiAArGSdwP877d4AIokA",
+      "image_credit": "KTLA",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html",
-          "title": "Under Blue Skies, Southern California Digs Out From a Record Deluge",
-          "publisher": "The New York Times",
+          "url": "https://ktla.com/weather/southern-california-storm-rainfall-totals-2/",
+          "title": "Southern California Storm: See rain totals for your neighborhood",
+          "publisher": "KTLA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaRGPkaUasaY8mziBLzgGtctneOykYkJojic27Q1HhUKhUCKuDLcBj28H-yEg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9lMLwWNeOq86ZcQWPgqcw3MR_b8x03hsmxNCr9fCyiAArGSdwP877d4AIokA"
         },
         {
           "url": "https://www.latimes.com/food/story/2026-12-03/los-angeles-restaurants-assess-flooding-closures-downpour",
@@ -138,11 +262,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe9rR3D0Uvooo2qgXHe7Lcdd-TJ_diZg7TV4Twwq_R-26CrM4Zc5wF6kt8VSI"
         },
         {
-          "url": "https://www.yahoo.com/news/weather-news/articles/over-2-billion-gallons-water-110000364.html",
-          "title": "Over 2 billion gallons of water saved during L.A.'s torrential downpour, officials say",
-          "publisher": "Yahoo",
+          "url": "https://www.nytimes.com/2026/12/02/us/la-floods-california-storm-rain.html",
+          "title": "Under Blue Skies, Southern California Digs Out From a Record Deluge",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBtgUuRRaxl-98bYlbo10GWdSBQP6RzTc0pPoQHnwzQbGieqEbEdIexLcgcw0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaRGPkaUasaY8mziBLzgGtctneOykYkJojic27Q1HhUKhUCKuDLcBj28H-yEg"
         }
       ]
     },
@@ -152,8 +276,8 @@
       "published_at": "2026-12-03T19:00:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/athletic/7834518/2026/12/03/david-mirkovic-illinois-season-debut-injury/",
-        "https://www.si.com/college/illinois/basketball/illinois-basketball-2026-27-scouting-report-david-mirkovic",
-        "https://www.thetelegraph.com/sports/article/david-mirkovic-injury-update-illinois-basketball-22553497.php"
+        "https://www.si.com/college/illinois/basketball/david-mirkovic-is-back-what-it-means-illinois-now-and-future",
+        "https://roundtable.io/sports/ncaa/illinois/mbb/david-mirkovic-set-to-make-season-debut-against-uconn"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXdbQW95Cn9277n-aaH87IjbvD6-w-UT0Knt-m4_K9NGwO5Yuo9lZhm-09yqI",
       "image_credit": "The New York Times",
@@ -166,24 +290,24 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXdbQW95Cn9277n-aaH87IjbvD6-w-UT0Knt-m4_K9NGwO5Yuo9lZhm-09yqI"
         },
         {
-          "url": "https://www.si.com/college/illinois/basketball/illinois-basketball-2026-27-scouting-report-david-mirkovic",
-          "title": "Illinois Basketball 2026-27 Scouting Report: David Mirkovic",
+          "url": "https://www.si.com/college/illinois/basketball/david-mirkovic-is-back-what-it-means-illinois-now-and-future",
+          "title": "David Mirkovic Is Back – But What Does It Mean for Illinois Now and in the Future?",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFB7WAMefeXUuY0-XSVWCe9SR2Y_2YHfUY6x2Wj5J2PdVGtRCR9asCar_OYpo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYWda1uFIzuP-WnrUzKKWsGR9r6fK-nNJhe6c3bSRT9Gikcp7FPR8t-9WA424"
         },
         {
-          "url": "https://www.thetelegraph.com/sports/article/david-mirkovic-injury-update-illinois-basketball-22553497.php",
-          "title": "Illinois' David Mirkovic dresses for warmups, may return to practice",
-          "publisher": "Alton Telegraph",
+          "url": "https://roundtable.io/sports/ncaa/illinois/mbb/david-mirkovic-set-to-make-season-debut-against-uconn",
+          "title": "David Mirković Set To Make Season Debut Against UConn",
+          "publisher": "roundtable.io",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXeVyRbKC5g4VxAU2Nb3wFD52ZGo_zOpzYx_836YYt_L953l6ukcxX40cKHh4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPjrepG-lwfnA3Q8Yg-kmWSXJL9NqYwLXVBAfmH0yyzt_Up5Zitf3TYjZoG_Q"
         }
       ]
     },
     {
       "query": "jalen hurts message joe milton",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-03T18:40:00Z",
       "related_news_urls": [
         "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-says-he-avoids-media-so-he-doesnt-get-lost-in-the-sauce",
@@ -213,146 +337,6 @@
           "publisher": "Bleeding Green Nation",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNWP7TjFPw32BUKRpHU64kv21N_o_9SlArjokn2ymOcMo0La-bMg6qB2Zyorc"
-        }
-      ]
-    },
-    {
-      "query": "cj carr",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T18:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/2027-nfl-mock-draft-jets-151524077.html",
-        "https://jetsxfactor.com/2026/12/02/new-york-jets-swing-dane-brugler-2027-mock-draft/",
-        "https://thejetpress.com/cj-carr-offers-jets-safer-draft-alternative-their-past-qb-whiffs-01m8vq87j8cc"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzGvNP9q0DMVbxF4nwNSKCwHPyhnJsdagPIsO9m1gXujiek7N5Tub3eaxu9s8",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/2027-nfl-mock-draft-jets-151524077.html",
-          "title": "2027 NFL Mock Draft: Jets Make Massive Trade to Land Drew Mestemaker",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzGvNP9q0DMVbxF4nwNSKCwHPyhnJsdagPIsO9m1gXujiek7N5Tub3eaxu9s8"
-        },
-        {
-          "url": "https://jetsxfactor.com/2026/12/02/new-york-jets-swing-dane-brugler-2027-mock-draft/",
-          "title": "New York Jets take their swing in Dane Brugler’s 2027 mock draft",
-          "publisher": "Jets X-Factor",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDr-_Wo9Ce_ZBX4b__XKm9Vp03pvWZgXgbrC7P9BrI7kyupw2OXisvs4Kajlo"
-        },
-        {
-          "url": "https://thejetpress.com/cj-carr-offers-jets-safer-draft-alternative-their-past-qb-whiffs-01m8vq87j8cc",
-          "title": "CJ Carr offers Jets a safer draft alternative to their past QB whiffs",
-          "publisher": "The Jet Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTv3T-RaS_rSQhwrh1VH4V3tEpdT5UdVvk9R4ar5LWsNUZsTlGfOkAlSOQLoI"
-        }
-      ]
-    },
-    {
-      "query": "marvel ironman game trailer",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T18:30:00Z",
-      "related_news_urls": [
-        "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer",
-        "https://www.hollywoodreporter.com/business/digital/marvel-iron-man-video-game-2027-release-date-1236768292/",
-        "https://gizmodo.com/marvels-iron-man-takes-flight-in-official-reveal-trailer-2000848089"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvD_KvFUxKrqTI0HgI01boWPirCidyHrqjA3VO3PXzBv2167lJYLy2VrPqrdU",
-      "image_credit": "Game Informer",
-      "news": [
-        {
-          "url": "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer",
-          "title": "Marvel's Iron Man Locks In 2027 Release With First Trailer",
-          "publisher": "Game Informer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvD_KvFUxKrqTI0HgI01boWPirCidyHrqjA3VO3PXzBv2167lJYLy2VrPqrdU"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/business/digital/marvel-iron-man-video-game-2027-release-date-1236768292/",
-          "title": "EA’s Long-Awaited ‘Iron Man’ Video Game to Finally Be Released Next Year",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzNQu8nZpYXSLVu6j15pQA_ZJvuI11rs24zz_fohgWL_htJ5bBP9yXxc7qjAw"
-        },
-        {
-          "url": "https://gizmodo.com/marvels-iron-man-takes-flight-in-official-reveal-trailer-2000848089",
-          "title": "‘Marvel’s Iron Man’ Takes Flight in Official Reveal Trailer",
-          "publisher": "Gizmodo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqqsahBFEoQs5vaTzIWZRqS20gFA6oPiC65-LD5UPlVENWglLAV7YKADW7krs"
-        }
-      ]
-    },
-    {
-      "query": "copa del rey",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T18:30:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17590106/mexico-vasco-aguirre-valencia-eliminado-copa-del-rey",
-        "https://www.marca.com/futbol/valencia/2026/12/03/valencia-llega-jaen-dos-horas-retraso-niebla-altera-planificacion-duelo-copa.html",
-        "https://www.diariojaen.es/deportes/un-partido-dos-escudos-y-el-corazon-dividido-ante-la-visita-del-valencia-a-jaen-HC11754829"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgyeDN6JOxRzYBpEewwqWWF6twzd63BH4I4fsAfu5T1AsmdpN6BWmLiWh_8go",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17590106/mexico-vasco-aguirre-valencia-eliminado-copa-del-rey",
-          "title": "Aguirre advierte sobre el peligro de que Valencia sea eliminado de la Copa",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgyeDN6JOxRzYBpEewwqWWF6twzd63BH4I4fsAfu5T1AsmdpN6BWmLiWh_8go"
-        },
-        {
-          "url": "https://www.marca.com/futbol/valencia/2026/12/03/valencia-llega-jaen-dos-horas-retraso-niebla-altera-planificacion-duelo-copa.html",
-          "title": "El Valencia llega a Jaén con dos horas de retraso por la niebla y altera su planificación antes del duelo de Copa",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqA1sFQJJ9gqmvkiZYajPx5p_F2XN3ot0jtSdU8wrJZY8yMVxiyKkxFsoqAkA"
-        },
-        {
-          "url": "https://www.diariojaen.es/deportes/un-partido-dos-escudos-y-el-corazon-dividido-ante-la-visita-del-valencia-a-jaen-HC11754829",
-          "title": "Un partido, dos escudos y el corazón dividido ante la visita del Valencia a Jaén",
-          "publisher": "www.diariojaen.es",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4zgUSn4rCq7PY8j4j4Du-mG7pAb63x9eVtH2Oy9ifZievys_dTgmrm1e5k5M"
-        }
-      ]
-    },
-    {
-      "query": "warren buffett daughter kitchen loan",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-03T18:20:00Z",
-      "related_news_urls": [
-        "https://247wallst.com/investing/2026/12/02/warren-buffetts-daughter-asked-him-for-a-41000-loan-to-fix-her-kitchen-he-sent-her-to-the-bank-and-now-she-helps-decide-where-his-157-billion-goes/",
-        "https://www.newsbreak.com/easy-everyday-recipes-380399510/5045298885870-warren-buffett-s-daughter-asked-him-for-a-41-000-loan-to-redo-her-kitchen-then-he-told-her-to-go-to-the-bank-like-everyone-else",
-        "https://www.geo.tv/latest/693744-warren-buffett-once-refused-to-lend-his-daughter-41000-heres-what-happened"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRF4lepmKKRppUg32jlzGQTv4MBpNlyy5afa8AKQ8WAw83-oFjgZzDqmqIe_wE",
-      "image_credit": "24/7 Wall St.",
-      "news": [
-        {
-          "url": "https://247wallst.com/investing/2026/12/02/warren-buffetts-daughter-asked-him-for-a-41000-loan-to-fix-her-kitchen-he-sent-her-to-the-bank-and-now-she-helps-decide-where-his-157-billion-goes/",
-          "title": "Warren Buffett’s Daughter Asked Him for a $41,000 Loan to Fix Her Kitchen. He Sent Her to the Bank, and Now She Helps Decide Where His $157 Billion Goes",
-          "publisher": "24/7 Wall St.",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRF4lepmKKRppUg32jlzGQTv4MBpNlyy5afa8AKQ8WAw83-oFjgZzDqmqIe_wE"
-        },
-        {
-          "url": "https://www.newsbreak.com/easy-everyday-recipes-380399510/5045298885870-warren-buffett-s-daughter-asked-him-for-a-41-000-loan-to-redo-her-kitchen-then-he-told-her-to-go-to-the-bank-like-everyone-else",
-          "title": "Warren Buffett’s Daughter Asked Him for a $41,000 Loan to Redo Her Kitchen, Then He Told Her to Go to the Bank Like Everyone Else",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxmxuV2x8NzUYdEz2LePgpdkZAb9U91bJujMDEQ9SfkaJr9RqEAsvxHSZm9uM"
-        },
-        {
-          "url": "https://www.geo.tv/latest/693744-warren-buffett-once-refused-to-lend-his-daughter-41000-heres-what-happened",
-          "title": "Warren Buffett once refused to lend his daughter $41,000: Here's what happened?",
-          "publisher": "Geo News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHZBrAmN56g2539_wAfXH-8V5r2Vlw_AmGQAnnmuKvyPUw5pjpdSuuPaT4g8I"
         }
       ]
     }
