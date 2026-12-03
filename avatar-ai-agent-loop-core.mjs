@@ -58,7 +58,7 @@ export function applyAvatarActivity(previous,event){
     const phase=PHASES[event.status];
     const notice={key:'job:'+event.status,stage:'Ticket '+event.status.replaceAll('_',' '),
       phase,status:event.status,url:evidenceUrl(event.url,event.repository),source:'owner_ticket_observation'};
-    return append({...current,status:event.status},notice);
+    return {...current,status:event.status,phase,speech:SUMMARY[phase],events:[...current.events,notice].slice(-MAX_ACTIVITY_EVENTS)};
   }
   // Step events are projected only after an owner-bound work ticket was
   // observed. A new chat, another ticket or model text must not attach itself.
