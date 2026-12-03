@@ -6,28 +6,32 @@ state: source_tested
 dot: "🟡"
 progress_percent: 60
 progress_basis: "Estimated scoped milestone: source and focused regressions complete; exact-head CI, release, live browser and physical Android outstanding. Parent readiness issue remains open."
-sessions_spent: 1
+sessions_spent: 2
 sessions_remaining_estimate: "1–2 for this subset"
 agent: "Codex GPT Brain; independent Pink source and regression review"
 lease_id: null
 lease_expires_at: null
 task_session_id: null
 fence: null
-last_observed_at_utc: "2026-11-21T11:36:58Z"
+last_observed_at_utc: "2026-12-03T02:59:03Z"
 repo: www-infinity4/QuantaPhi
 branch: fix/bubbles-media-composer-1231
-head_sha: 6a4784c51fb67a4426bb27cb5acbda4dff247034
+head_sha: 6b00b3deeef1102f55aca93deb4db824bed9565e
 pr: 2033
-tests: ["59 focused Node regressions passed", "115 related Bubbles contracts passed", "Two new tests failed against old source before repair"]
+tests: ["59 focused Node regressions passed", "115 related Bubbles contracts passed", "Two new tests failed against old source before repair", "127 targeted merge regressions passed; bubbles-ai.js syntax check passed"]
 ci: []
 merged: false
 deployed: false
 live_verified: false
-blocker: "Local Chromium launch is blocked by environment socket permissions. Real decoding/browser checks run in existing Android CI."
-next_action: "Push this scoped source and inspect exact-head PR CI, including the real 36-file mixed-batch browser test."
+blocker: "The prior head's Android workflow failed browser subtests; exact-merge-head CI and physical Android acceptance remain outstanding."
+next_action: "Inspect exact-merge-head Android and browser CI, including the 36-file mixed-batch test."
 ---
 
 This checkpoint covers the November 21 composer request under existing [readiness issue #1231](https://github.com/www-infinity4/QuantaPhi/issues/1231). It does not replace the broader website/APK, identity, voice or Brain acceptance work in that issue. No authenticated coordinator lease was issued to this interactive session; none is claimed.
+
+## December 3 merge-conflict session
+
+PR #2033 head `6b00b3deeef1102f55aca93deb4db824bed9565e` was reconciled with `main` `c2968c6c2f28fb5afba79063c5c927baa6f3fa40`. The nine conflicts were cache revisions in four entry points and five contract tests; the combined script uses a new shared revision. Its syntax check and 127 targeted Node regressions passed locally. The prior-head Android workflow [run 44900813718](https://github.com/www-infinity4/QuantaPhi/actions/runs/44900813718) failed browser subtests. The merge commit, its CI, deployment and real-device acceptance are separate receipts; none is presumed by this checkpoint.
 
 ## Scoped behavior
 

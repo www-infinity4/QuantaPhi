@@ -161,6 +161,12 @@ export function reasoningFor(text){
 }
 // Short spoken turns conserve plan/Workers AI usage. Detail is available on request,
 // while technical repairs still receive enough room for a useful, evidence-based answer.
+// Keep routine conversation within a smaller inference budget. Engineering
+// and deep-research turns retain the existing larger reasoning model.
+// This changes resource selection, not quotas, wallet access or owner grants.
+export function chatModelFor(text){
+ return reasoningFor(text)==='high'?'@cf/openai/gpt-oss-120b':'@cf/openai/gpt-oss-20b';
+}
 export function replyBudgetFor(text){
  const question=clean(text,4000);
  if(/\b(?:explain in detail|in detail|step.by.step|comprehensive|in.depth|full explanation|elaborate|thoroughly|long answer)\b/i.test(question))return 2500;
@@ -784,6 +790,15 @@ async function runMcpRead(request,env,command,originalQuestion=''){
  const result=await execute(request,env,cases[command.name]());
  return result.json();
 }
+// Cloudflare Workers AI quota exhaustion is not a failed wallet sign-in or
+// a transient model error. Do not consume more inference attempts for 4006.
+export function isAiQuotaError(error){
+ const code=String(error?.code??'');
+ const message=String(error?.message||'').slice(0,600);
+ return code==='4006'||/\b4006\b/.test(message)||
+  /(?:daily|free).{0,70}(?:neuron|quota|allocation).{0,70}(?:exceeded|exhausted|limit)/i.test(message)||
+  /(?:neuron|quota|allocation).{0,70}(?:daily|free).{0,70}(?:exceeded|exhausted|limit)/i.test(message);
+}
 async function runChatModel(env,model,options){
  const usable=result=>{
   const text=result?.response??result?.choices?.[0]?.message?.content;
@@ -798,12 +813,16 @@ async function runChatModel(env,model,options){
  try{
   const first=usable(await env.AI.run(model,options));
   return {...first,verifiedModel:model};
- }catch{
+ }catch(error){
+  if(isAiQuotaError(error))throw error;
   try{
    const retry=usable(await env.AI.run(model,{...options,reasoning_effort:'low',
     max_tokens:Math.min(options.max_tokens||650,1600)}));
    return {...retry,verifiedModel:model};
-  }catch{
+  }catch(error){
+   if(isAiQuotaError(error))throw error;
+   // Avoid a third attempt on the already-selected economical model.
+   if(model==='@cf/openai/gpt-oss-20b')throw error;
    // Use the smaller, documented Cloudflare Workers AI model rather than
    // failing the entire conversation after one provider/model outage.
    const fallbackModel='@cf/openai/gpt-oss-20b';
@@ -821,7 +840,7 @@ export function legacyCartContextFor(text){
 }
 async function gptReply(request,env,input,receipt,evidence=null,userRequest=''){
  if(!env.AI)return response(request,{ok:false,error:'gpt_service_unavailable',receipt:{...receipt,status:'failed'}},503);
- const model='@cf/openai/gpt-oss-120b';
+ const model=chatModelFor(userRequest);
  const reasoningEffort=reasoningFor(userRequest);
  const ecosystemContext=ecosystemContextFor(userRequest);
  const capabilityContext=capabilityContextFor(userRequest,env);
@@ -889,7 +908,7 @@ export async function finishSearchReply(original,summarize,timeoutMs=20000,userR
  }catch{return fallback()}
  finally{clearTimeout(timer)}
 }
-export default {async fetch(request,env){
+const assistantWorker = {async fetch(request,env){
  const url=new URL(request.url);
  // External MCP clients use a dedicated bearer secret. Browser chat never receives it.
  if(url.pathname==='/mcp')return handleMcp(request,env,command=>runMcpRead(request,env,command));
@@ -938,9 +957,34 @@ export default {async fetch(request,env){
   if(data.receipt?.tool==='github.read_file')return data.receipt.status==='complete'?finishSearchReply(result,summarize,12000,clean(body.request)):result;
   return await summarize();
  }catch(error){
+  // Never conflate a free inference allowance outage with revoked login.
+  if(isAiQuotaError(error))return response(request,{ok:false,error:'ai_daily_limit',
+   output:'Bubbles AI has reached its daily free processing limit. Your wallet and sign-in were not changed by this request. AI replies can resume when free capacity is available; non-AI tools remain separate.',
+   receipt:{status:'failed',reason:'ai_capacity_unavailable'}},429);
   const invalid=error instanceof SyntaxError;
   return response(request,{ok:false,error:invalid?'invalid_request_json':'assistant_request_failed',output:invalid?'Bubbles could not read your message. Please resend it.':'Bubbles could not complete the AI reply. Your request was not completed; please try again.',receipt:{status:'failed'}},invalid?400:502);
  }
+}};
+
+// Reward only the actual source receipt returned by this server. The customer's
+// wallet token is removed before any prompt, model or downstream tool sees it.
+import {issueParticipationVoucher} from '../unified-wallet/participation-voucher.mjs';
+export default {async fetch(request,env,ctx){
+ if(request.method!=='POST'||new URL(request.url).pathname!=='/v1/assist')return assistantWorker.fetch(request,env,ctx);
+ let body;try{const raw=await request.clone().text();if(raw.length>500000)return assistantWorker.fetch(request,env,ctx);body=JSON.parse(raw)}catch{return assistantWorker.fetch(request,env,ctx)}
+ let sanitized=request;
+ if(body&&typeof body==='object'&&Object.hasOwn(body,'walletToken')){
+  const input={...body};delete input.walletToken;
+  const headers=new Headers(request.headers);headers.delete('Content-Length');
+  sanitized=new Request(request,{headers,body:JSON.stringify(input)});
+ }
+ const result=await assistantWorker.fetch(sanitized,env,ctx);
+ if(!result.ok)return result;
+ try{
+  const data=await result.clone().json(),voucher=await issueParticipationVoucher(env,body,data);
+  if(voucher)return response(request,{...data,bitVoucher:voucher,bubbleBit:{status:'pending',amount:0,receiptId:voucher.packet.receiptId}});
+ }catch{/* A wallet outage must not erase a completed source/tool result. */}
+ return result;
 }};
 
 
