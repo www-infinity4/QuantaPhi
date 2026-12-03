@@ -13,6 +13,7 @@ test('shared controls are exported and bound to real browser actions',()=>{
  assert.match(src,/quantaPhiCollected/);
  assert.match(src,/robotDirectionsInput/);
  assert.match(src,/mountTinyFishCardReader\(bar,card\)/);
+ assert.match(src,/Live card source/);
  assert.doesNotMatch(src,/providerSearchUrl\(provider,value\)/);
  assert.doesNotMatch(src,/providerSearchUrl\(provider,value\)\|\|/);
  assert.match(src,/sharePreviewUrl/);
