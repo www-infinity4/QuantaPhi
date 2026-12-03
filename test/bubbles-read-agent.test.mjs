@@ -22,6 +22,15 @@ test('failed subtools remain partial and cannot become successful execution',asy
   invoke:async step=>({ok:true,output:'Observed failure',receipt:{tool:step.name,status:step.name==='web_search'?'failed':'complete'}})});
  assert.equal(result.receipt.status,'partial');assert.equal(result.receipt.steps[0].status,'failed');
 });
+test('unverified component values are not run or hidden by a completed sibling',async()=>{
+ let n=0;const invoked=[];
+ const result=await runReadAgent({question:'Calculate the oscillation rate and check the news',
+  plan:async()=>n++?planned():planned(call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),call('news_headlines',{})),
+  invoke:async step=>{invoked.push(step.name);return {ok:true,output:'Observed headline',receipt:{tool:step.name,status:'complete'}};}});
+ assert.deepEqual(invoked,['news_headlines']);
+ assert.equal(result.receipt.status,'partial');
+ assert.equal(result.answerStatus,'partial');
+});
 test('a failed adapter without a receipt cannot be upgraded to complete',async()=>{
  let n=0;
  const r=await runReadAgent({question:'Search hydrogen and news',plan:async()=>n++?planned():planned(call('web_search',{query:'hydrogen'})),invoke:async()=>({ok:false,output:'Failed'})});
@@ -37,6 +46,9 @@ test('tools cannot invent a repository, a file, a city or private page',()=>{
   ['github_read_repository',{repository:'other/private'}],
   ['github_read_file',{repository:'www-infinity4/QuantaPhi',path:'secrets.json'}],
   ['weather_current',{location:'Paris'}],
+  ['weather_current',{location:'Lovilia, Missouri'}],
+  ['resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}],
+  ['web_search',{query:'Lovilia invented'}],
   ['web_read_page',{url:'https://quantaphi.org/api/owner'}],
   ['web_read_page',{url:'https://quantaphi.org/wallet-recovery.html'}],
   ['web_read_page',{url:'https://quantaphi.org/bubbles.html?token=secret'}],

@@ -104,7 +104,7 @@ benchmark remains available through its separate deterministic and MCP paths.
 If the request is unresolved, it returns
 `waiting` with a specific missing-value question and runs no tool. The
 response marks `finished` only from a returned `complete` tool receipt;
-search excerpts are marked `partial` when an explanation remains unanswered,
+search excerpts are marked `partial` because they do not establish an answer,
 and other receipt states are labeled `blocked` or `waiting`. Four paraphrases
 of one resonance goal and ambiguous/unsafe cases are exercised in
 `test/bubbles-semantic-tools.test.mjs`. This tests the **mocked structured

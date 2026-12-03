@@ -70,10 +70,12 @@ test('MCP selector cannot invent LC values and non-keyword paraphrases still rea
  const valid=await assist('With 10 uH and 22 pF, calculate the frequency.',async()=>call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),{mcp:true});
  assert.equal(valid.semantic.state,'finished');
  assert.equal(valid.receipt.tool,'resonance.calculate');
+ const prefixed=await assist('Hey Bubbles, could you work out the frequency for 22 pF coupled to 10 uH?',async()=>call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),{mcp:true});
+ assert.equal(prefixed.semantic.state,'finished');
 });
 
 test('source review and explicit search prohibitions never offer semantic tools',async()=>{
- for(const request of ['Review this source:\nconst privateWord = "confidential";','Review this source for issues.\nSource:\nconst privateWord = "confidential";','Do not search for confidential information.']){
+ for(const request of ['Review this source:\nconst privateWord = "confidential";','Review this source for issues.\nSource:\nconst privateWord = "confidential";','Please review the following source code for bugs:\nconst privateWord = "confidential";','Do not search for confidential information.']){
   let calls=0;
   const result=await assist(request,async(_model,options)=>{
    calls++;
@@ -89,11 +91,23 @@ test('semantic search excerpts do not claim a requested explanation is finished'
  const previous=globalThis.fetch;
  globalThis.fetch=async()=>Response.json({results:[{title:'Cats',url:'https://example.org/cats',content:'A source excerpt.',engine:'web'}]});
  try{
-  const result=await assist('Why are cats nocturnal?',async()=>call('web_search',{query:'cats nocturnal'}));
+  const result=await assist('What causes rain?',async()=>call('web_search',{query:'rain'}));
   assert.equal(result.receipt.status,'complete');
   assert.equal(result.semantic.state,'partial');
   assert.equal(result.answerStatus,'partial');
-  assert.match(result.output,/explanation remains incomplete/);
+  assert.match(result.output,/answer beyond the excerpts remains unverified/);
+ }finally{globalThis.fetch=previous}
+});
+
+test('weather fallback cannot execute search or accept an invented state',async()=>{
+ const previous=globalThis.fetch;let network=0;
+ globalThis.fetch=async()=>{network++;throw Error('must not fetch')};
+ try{
+  const fallback=await assist('What is the weather? Do not search confidentialCode123',async()=>call('web_search',{query:'confidentialCode123'}),{mcp:true});
+  assert.equal(fallback.receipt.status,'needs_input');
+  const state=await assist('Is it chilly in Springfield?',async()=>call('weather_current',{location:'Springfield, Missouri'}),{mcp:true});
+  assert.equal(state.receipt.status,'needs_input');
+  assert.equal(network,0);
  }finally{globalThis.fetch=previous}
 });
 

@@ -79,6 +79,7 @@ export function isSourceDraftRequest(text){
 export function isSourceReviewRequest(text){
  const raw=String(text||'').trim();
  if(/^(?:please\s+)?review (?:this|the (?:provided|attached)) source:\s*\n/i.test(raw))return true;
+ if(/^(?:please\s+)?(?:review|audit|inspect|check)\b[^\n]{0,300}\b(?:source(?:\s+code)?|code|excerpt)\b[^\n]{0,300}(?::\s*\n|\n\s*```)/i.test(raw))return true;
  const marker=/(?:^|[\s.])(?:Excerpt|Source):\s*\n/i.exec(raw);
  if(!marker)return false;
  const instruction=raw.slice(0,marker.index).slice(0,700);
@@ -695,7 +696,7 @@ async function execute(request,env,body){
   // place via its grounded, read-only structured tool selector.
   if(result.needsLocation&&body.mcp===true&&env.AI){
    const semantic=await selectMcpTool(env,question,
-    command=>runMcpRead(request,env,command,question),{location:givenLocation||''});
+    command=>command.name==='weather_current'?runMcpRead(request,env,command,question):null,{location:givenLocation||''});
    if(semantic?.receipt?.tool==='weather.current'&&semantic.receipt.status==='complete')
     return response(request,{...semantic,receipt:{...semantic.receipt,
      interpretation:'semantic_read_only',selection:'structured_function_call'}});
@@ -779,7 +780,7 @@ async function execute(request,env,body){
  return gptReply(request,env,clean(body.input,32000)||question,receipt,null,question,
   !isSourceDraftRequest(question)&&!isSourceReviewRequest(question)&&!forbidsSearch(question)&&
   !/\b(?:difference|distinguish)\b.*\b(?:suggest\w*|propos\w*)\b.*\b(?:search|tool)\b/i.test(question)&&
-  (body.mcp!==true||!(/^(?:hi|hello|hey|thanks|thank you)\b/i.test(question)||/\b(?:delete|purchase|pay|transfer|approve|authorize|deploy|merge|commit|install|edit|modify|repair|fix|implement|build|create)\b/i.test(question))));
+  (body.mcp!==true||!(/^(?:hi|hello|hey|thanks|thank you)(?:\s+bubbles)?[\s!?.]*$/i.test(question)||/\b(?:delete|purchase|pay|transfer|approve|authorize|deploy|merge|commit|install|edit|modify|repair|fix|implement|build|create)\b/i.test(question))));
 }
 // Avoid a redundant GPT tool-selector inference during ordinary chat.
 // Tools still require the existing schema validation and authorization.
@@ -892,14 +893,14 @@ async function gptReply(request,env,input,receipt,evidence=null,userRequest='',s
     semantic:{pipeline:'bubbles-semantic-read-v1',state:'blocked',goal:plan.goal},
     receipt:{...receipt,tool:plan.action.name,status:'failed',repositoryActionsVerified:false}
    })}
-   const partial=plan.goal==='web_search'&&/\b(?:why|how|explain|compare|research|summari[sz]e|analy[sz]e)\b/i.test(userRequest);
+   const partial=plan.goal==='web_search';
    const state=verified.receipt?.status==='complete'?(partial?'partial':'finished'):
     verified.receipt?.status==='needs_input'?'waiting':'blocked';
    // The tool itself supplies natural-language output AND its genuine receipt.
    // Do not ask a second language model to rewrite verified measurements or
    // invent a summary: the actual tool result is the user-visible answer.
    return response(request,{...verified,
-    ...(partial&&state==='partial'?{output:verified.output+'\nThese are search excerpts; the requested explanation remains incomplete.',answerStatus:'partial'}:{}),
+    ...(partial&&state==='partial'?{output:verified.output+'\nThese are search excerpts; an answer beyond the excerpts remains unverified.',answerStatus:'partial'}:{}),
     semantic:{pipeline:'bubbles-semantic-read-v1',state,goal:plan.goal,
      evidence:plan.proof.source},
     receipt:{...verified.receipt,selection:'semantic_function_call',

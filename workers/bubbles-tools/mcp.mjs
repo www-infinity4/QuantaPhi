@@ -133,14 +133,14 @@ export async function selectMcpTool(env,question,invoke,context={}){
  const args=parseMcpFunctionCall(result);
  if(!args)return null;
  if(args.name==='weather_current'){
-  const place=args.location.trim().toLowerCase();
-  const contextPlace=clean(typeof context.location==='string'?context.location:context.location?.city,150).toLowerCase();
-  const city=place.split(',')[0].trim();
-  const words=question.toLowerCase().split(/[^a-z]+/).filter(Boolean);
-  const cityWords=city.split(/[^a-z]+/).filter(Boolean);
-  const mentioned=cityWords.length>0&&cityWords.every(word=>word.length>=3&&words.includes(word));
-  const contextual=contextPlace===place||(city.length>=3&&contextPlace.startsWith(city+','));
-  if(!place||!city||(!mentioned&&!contextual)){
+  const normalize=value=>clean(value,2500).normalize('NFKC').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
+  const place=normalize(args.location),source=normalize(question);
+  const supplied=typeof context.location==='string'?context.location:
+   [context.location?.city,context.location?.state].filter(Boolean).join(', ');
+  const contextPlace=normalize(supplied);
+  const mentioned=place&&(' '+source+' ').includes(' '+place+' ');
+  const contextual=place&&contextPlace===place;
+  if(!place||(!mentioned&&!contextual)){
    return {ok:true,output:'Which town and state should I use for your weather?',
     receipt:{tool:'weather.current',status:'needs_input',provider:'Open-Meteo',repositoryActionsVerified:false}};
   }
