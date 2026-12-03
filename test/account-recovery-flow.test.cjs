@@ -14,7 +14,7 @@ function destination(hash,entries=[],recoveryState=null){
  const window={document,localStorage,crypto,STARQUEST_LEDGER_CONFIG:{endpoint:'https://starquest-ledger.marvaseater.workers.dev'},addEventListener(){},removeEventListener(){},dispatchEvent(){},clearTimeout(){},setTimeout:fn=>timers.push(fn)};
  const state=recoveryState||{username:'kris',starCoins:14,pendingShareCredits:6,shareCount:146,ledger:[{id:'cloud-receipt',type:'share',amount:1,balance:14,ts:Date.now()}],watchHistory:[]};
  window.fetch=async(url,options)=>{requests.push({url:String(url),options});if(String(url).includes('starquest-ledger.marvaseater.workers.dev/v1/state'))return{ok:Boolean(recoveryState),json:async()=>recoveryState?{ok:true,state:recoveryState}:{ok:false}};if(String(url).endsWith('/v1/bootstrap')){const body=JSON.parse(options.body);assert.equal(body.username,'kris');assert.equal(body.deviceToken,TOKEN);assert.equal(body.credentialProof,recoveryState?'':PROOF);return{ok:true,json:async()=>({ok:true,importedLocalState:false,state})}}assert.equal(options.headers.Authorization||options.headers.authorization,'Bearer '+TOKEN);return{ok:true,json:async()=>({balances:{INFINITY:229,QUANT:79},tokens:[{id:'saved-token'}]})}};
- const scope={window,document,localStorage,sessionStorage:storage([]),location:{origin:'https://quantaphi.org',href:'https://quantaphi.org/?q=alpha'+hash,hash,replace:u=>nav.push(u)},history:{replaceState(){}},crypto,AbortSignal,TextEncoder,TextDecoder,Uint8Array,atob,btoa,URL,URLSearchParams,Set,Date,console,fetch:window.fetch,setTimeout:fn=>timers.push(fn),clearTimeout(){},CustomEvent:class{constructor(type,opts={}){this.type=type;this.detail=opts.detail}},StorageEvent:class{}};
+ const scope={window,document,localStorage,sessionStorage:storage([]),location:{origin:'https://quantaphi.org',href:'https://quantaphi.org/?q=alpha'+hash,hash,replace:u=>nav.push(u)},history:{replaceState(){}},crypto,AbortSignal,AbortController,TextEncoder,TextDecoder,Uint8Array,atob,btoa,URL,URLSearchParams,Set,Date,console,fetch:window.fetch,setTimeout:fn=>timers.push(fn),clearTimeout(){},CustomEvent:class{constructor(type,opts={}){this.type=type;this.detail=opts.detail}},StorageEvent:class{}};
  vm.createContext(scope);vm.runInContext(fs.readFileSync(process.env.ACCOUNT_CLIENT_SOURCE||'cloud-wallet-client.js','utf8'),scope);
  vm.runInContext(fs.readFileSync('test/fixtures/starquest-auth.js','utf8'),scope);
  vm.runInContext(fs.readFileSync('test/fixtures/starquest-cloud-ledger.js','utf8'),scope);
@@ -47,7 +47,7 @@ test('a credential without its account record still requests recovery',async()=>
 });
 test('the live gateway transfers an enrolled credential with or without its profile',async()=>{
  const context={URL,URLSearchParams,Request,Response,Headers,AbortController,setTimeout,clearTimeout,fetch:()=>{throw Error('unexpected upstream')}};vm.createContext(context);
- vm.runInContext(fs.readFileSync('workers/quantaphi-site/worker.js','utf8').replace('export default','globalThis.worker='),context);
+ vm.runInContext(fs.readFileSync('workers/quantaphi-site/worker.js','utf8').replace(/^import \{videoAPI\} from '\.\/video-api\.mjs';\s*/m,"const videoAPI=()=>{throw Error('Video route requires its dedicated API fixture')};\n").replace('export default','globalThis.worker='),context);
  const html=await(await context.worker.fetch(new Request('https://quantaphi.org/__wallet-handoff?return='+encodeURIComponent('https://quantaphi.org/?q=alpha')))).text();
  for(const withProfile of [false,true]){
   const entries=[['starquest_session',session],['starquest_ledger_device_v1:kris',TOKEN]];if(withProfile)entries.push(['starquest_users',JSON.stringify({kris:profile})]);
@@ -68,7 +68,7 @@ test('an enrolled token rebuilds its cloud profile without navigation or minting
 });
 test('gateway with no enrolled credential still falls back to the legacy recovery page',async()=>{
  const context={URL,URLSearchParams,Request,Response,Headers,AbortController,setTimeout,clearTimeout,fetch:()=>{throw Error('unexpected upstream')}};vm.createContext(context);
- vm.runInContext(fs.readFileSync('workers/quantaphi-site/worker.js','utf8').replace('export default','globalThis.worker='),context);
+ vm.runInContext(fs.readFileSync('workers/quantaphi-site/worker.js','utf8').replace(/^import \{videoAPI\} from '\.\/video-api\.mjs';\s*/m,"const videoAPI=()=>{throw Error('Video route requires its dedicated API fixture')};\n").replace('export default','globalThis.worker='),context);
  const html=await(await context.worker.fetch(new Request('https://quantaphi.org/__wallet-handoff?return='+encodeURIComponent('https://quantaphi.org/')))).text();const nav=[];
  vm.runInNewContext(html.match(/<script>([\s\S]*?)<\/script>/)[1],{localStorage:storage([]),URL,URLSearchParams,TextEncoder,btoa,Date,location:{origin:'https://quantaphi.org',search:'?return='+encodeURIComponent('https://quantaphi.org/'),replace:u=>nav.push(u)},document:{body:{}}});
  const target=new URL(nav[0]);assert.equal(target.origin,'https://www-infinity4.github.io');assert.equal(target.pathname,'/QuantaPhi/wallet-link.html');assert.equal(target.searchParams.get('mode'),'top');
