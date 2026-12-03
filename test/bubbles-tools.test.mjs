@@ -45,7 +45,7 @@ test('short voice turns conserve tokens but explicit detail is available',()=>{
  assert.equal(replyBudgetFor('please give me a long answer about this plan'),2500);
 });
 test('headlines require dated current Google News links, deduplicate and reject invented destinations',()=>{
- const now=Date.parse('-10-12T02:00:00Z');
+ const now=Date.parse('2026-10-12T02:00:00Z');
  const item=(title,date,url='https://news.google.com/rss/articles/abc')=>`<item><title>${title}</title><link>${url}</link><pubDate>${date}</pubDate><source>Source</source></item>`;
  const xml=item('Real &amp; current','Mon, 12 Oct 2026 01:00:00 GMT')+item('Real &amp; current','Mon, 12 Oct 2026 01:00:00 GMT')+item('Future','Mon, 12 Oct 2026 03:00:00 GMT')+item('Undated','')+item('Old','Mon, 01 Oct 2026 01:00:00 GMT')+item('Other','Mon, 12 Oct 2026 01:00:00 GMT','https://evil.example');
  assert.deepEqual(parseHeadlines(xml,now).map(s=>s.title),['Real & current']);
