@@ -1,11 +1,11 @@
 ---
 issue: 1790
 project: "Developer carousel — scalable source-backed building cards"
-state: implementing
-dot: "🟡"
-progress_percent: 55
-progress_basis: "Estimate: source-backed search, official references, in-card proposal preview, moderation-boundary tests and reviewed-data importer implemented on PR; exact-head CI, review, merge, approved 1,000+ data snapshot and Android live acceptance pending"
-sessions_spent: 6
+state: blocked
+dot: "🟠"
+progress_percent: 33
+progress_basis: "Media Star follow-up estimate: 2 of 6 milestones (frontend draft and local focused checks); independent review repairs, exact-head CI, backend/payment verification, and live acceptance remain"
+sessions_spent: 7
 sessions_remaining_estimate: unknown
 agent: "GPT · Red source review, Green implementation, Pink CI review, Black release verification pending"
 lease_id: null
@@ -14,15 +14,15 @@ task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
 branch: feat/media-star-creator-ledger-choices-20261107
-head_sha: 0a9cde5694cd7a8eccf1f2086c24007207768c6c (source head before this checkpoint; exact-head CI pending)
-last_observed_at_utc: "2026-11-07"
+head_sha: d07745302c0bd359bdce33d230386ee27d79d0fb (source merge before this checkpoint; exact-head CI pending)
+last_observed_at_utc: "2026-12-03"
 pr: "https://github.com/www-infinity4/QuantaPhi/pull/1822 (current draft); #1814 (earlier merged)"
-tests: "Media Star focused workflow passed on prior QuantaPhi head 837b63a5; latest creator-claim, session, and paid-entitlement CI pending. TV-Database latest a9986e7a production-credit workflow queued and YouTube workflow passed. Other artist-radio failure remains separate. No live browser or wallet acceptance."
+tests: "Local at d077453: Media Star workflow 22/22, artist-radio workflow 16/16, Developer carousel source workflow 23/23; GitHub workflow runs action_required. No live browser or wallet acceptance."
 merged: false
 deployed: false
 live_verified: false
-blocker: "Current #1822 remains draft; D1 PR #130 source-only; issuer view funding/identity, curator wallet entitlement service, moderation and Android/live deployment unverified"
-next_action: "Read latest exact-head #1822 and #130 CI, address errors, then independently review signer/rights verification and issuer funding/atomic curator checkout before any merge or live deployment."
+blocker: "Independent review found paid-source URL exposure and claim/playback defects; current #1822 remains draft and exact-head CI needs action. D1 PR #130, issuer funding/identity, curator entitlement, moderation and Android/live deployment remain unverified."
+next_action: "Repair and regression-test paid-source navigation exposure in #1822, then address the remaining independent review findings before merge."
 ---
 ## November 7 — thousands-scale Developer Library expansion (PR #1814)
 
@@ -97,3 +97,11 @@ Owner instruction remains the canonical separate payout model. No spendable coin
 - **Frontend** QuantaPhi draft PR #1822 latest through docs head `0a9cde5694cd7a8eccf1f2086c24007207768c6c`: Media Star creator studio asks for explicit creator rights confirmation/evidence; signed StarQuest bridge saves a pending claim, never an inferred creator payment. Original Public Oracle Media Star native audio/video player starts and completes per-listen session when foreground media progress is observed; official YouTube embeds do **not** pretend to expose reliable listening proof. Locked cards now offer **Check my episode access** read-only, with no purchase or charge. Creator ledger shows per-session proposals, older daily receipts, pending identity claims and zero spendable until independently approved.
 - **CI readback at checkpoint**: Previous QuantaPhi Media Star production-credit workflow succeeded on head `837b63a5`, while an unrelated artist-radio workflow failed; all-job green not claimed. Backend `a9986e7a` run had YouTube job success, production credit check queued. Later exact-head source/docs commits must be checked. No migration or Worker/site deployment, approved public creator card, authorized X/YouTube listen telemetry, Android acceptance, funded mint/transfer, real curator payment receipt, or verified rights claimant.
 - **Next safe action**: Review the newest exact-head two-repo CI and security acceptance, then build independent reviewer-authorized claimant verification, controlled issuer-funded settlement, and customer-confirmed **atomic** one-coin curator transfer with receipt/entitlement. Merge/deploy only after approved independent review, D1 migration plan, live browser/mobile verification and payment audit.
+
+## December 3 session 7 — main integration and independent review
+
+- Merged current QuantaPhi main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` into source head `9d432ef0f15dcf4c68d5ed01fd9da06594fcd770` as merge `d07745302c0bd359bdce33d230386ee27d79d0fb`; retained the Media Star feed alongside main's Nuance script and preserved the other index entries. This is a branch integration, not a PR merge.
+- The reported artist-radio run [42437840033](https://github.com/www-infinity4/QuantaPhi/actions/runs/42437840033) failed on stale track-ID and cache-version assertions. Current main already corrected those tests. At the merge tree the existing artist-radio workflow passed 16/16, the Media Star workflow passed 22/22, and the Developer carousel source workflow passed 23/23 locally. GitHub runs [47069940684](https://github.com/www-infinity4/QuantaPhi/actions/runs/47069940684) and [47069940738](https://github.com/www-infinity4/QuantaPhi/actions/runs/47069940738) reported `action_required`, not success. Browser, physical Android, deployment, backend and wallet readback remain unverified.
+- Independent review identified unresolved release blockers: builder navigation includes locked episode sources in its query string (`media-star-creator.js:193-202`); a previously registered content ID survives form changes and failed registration (`media-star-creator.js:153-173,220-232`); card deactivation does not stop Media Star playback (`media-star-public-cards.mjs:57-80`, `oracle-card-deck.js:562`); replay does not reset session state (`media-star-public-cards.mjs:23-55`); and the 35-second client threshold excludes 30–34-second playback (`media-star-public-cards.mjs:27`), requiring backend-policy review. These are not fixed or accepted by the merge.
+- CodeQL timed out before all languages completed; its completed Actions scan flagged missing token permissions in `.github/workflows/phi-image-quality.yml:66`, unchanged from main. Do not treat the incomplete scan as a security pass.
+- No lease was claimed, and no credit, spend, PR merge, deployment or Android acceptance was performed. Issue #1790 was already closed; #317 remains open. Next action: fix and test the paid-source navigation exposure, then the remaining findings, on this same PR before independent merge review.
