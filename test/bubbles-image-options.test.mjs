@@ -103,6 +103,17 @@ test('escaped long requests fairly retain the latest preference and recent conve
  assert.match(payload.chatContext,/s{100}/);
 });
 
+test('excessive JSON escaping reports the body limit instead of sending a doomed request',()=>{
+ const start=ui.indexOf('function longLookupPayload(){'),end=ui.indexOf('\n try{',start);
+ const question='\u001b[0m'.repeat(8000);
+ assert.throws(()=>vm.runInNewContext(ui.slice(start,end)+';longLookupPayload()',{
+  request:question,lookupRequest:question,toolRequestId:'id',savedWeatherTown:'',
+  config:{role:'assistant',instructions:''},screenEvidence:'',
+  continuity:{instructions:[],recent:[],indexedHistory:''},promptSections:Array(16).fill('')
+ }),error=>error.code==='encoded_message_too_large'&&/full draft is kept/.test(error.message));
+ assert.match(ui,/if\(failedTurn&&composerCleared&&!fromVoice&&!input\.value&&activeThread===submittedThread\)input\.value=submittedDraft/);
+});
+
 test('post-tool synthesis receives the entire long request and context',async()=>{
  const question='Check the latest news headlines. '+'x'.repeat(6000)+' END-OF-REQUEST';
  const context='Recent conversation: discuss climate.';

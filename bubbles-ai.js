@@ -3754,6 +3754,11 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
    if(payload.chatContext.length<=24000&&JSON.stringify(payload).length<=70000)low=mid;else high=mid-1;
   }
   payload.chatContext=contextText(low);
+  if(JSON.stringify(payload).length>70000){
+   const error=Error('The encoded message exceeds the service request limit. Your full draft is kept; send it in smaller parts.');
+   error.code='encoded_message_too_large';
+   throw error;
+  }
   return payload;
  }
  try{
@@ -3829,7 +3834,8 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
    }else if(config.voice)speakText(finalAnswer);
  }catch(error){
   failedTurn=true;
-  const message=workEvidence||(cardoneResearch?cardoneSourceFallback(request):'I could not complete the response: '+String(error?.message||error).slice(0,150));
+  const message=error?.code==='encoded_message_too_large'?error.message:
+   workEvidence||(cardoneResearch?cardoneSourceFallback(request):'I could not complete the response: '+String(error?.message||error).slice(0,150));
   display(message,'ai');messages.push({role:'assistant',text:message,failed:true});messages=messages.slice(-400);persistChat();
   status.textContent=message;
   if(nativeOverlay&&nativeSpeechPending){nativeSpeechReply=message;nativeSpeechPending=false}
