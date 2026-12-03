@@ -139,3 +139,45 @@ Security/release blockers: signed account session proof remains external to this
 Owner extended the color-window metaphor to a black standby buffer, white signal inside yellow incoming guide, red inspection, orange selection and blue/green/purple output routes, with a Boolean cavity whose control color need not be rendered as a physical pixel. This is now **synthetic-only** `bubbles-color-cavity.mjs` attached to the existing source-stage PR [#2120](https://github.com/www-infinity4/QuantaPhi/pull/2120), and a new opted-in receiver section on `wallet-color-passage-lab.html`. It accepts bounded metadata-only frames (max 128 items, max 32 aperture Booleans), rejects payloads/unauthorized channel names, emits counts and routing labels only, supports manual frame stepping and accessible paused-on-hide slow playback. Nothing reads actual TV broadcasts, encrypted phone fragments, other user records, or identity credentials; color route matches do not authorize financial data reads. Tests `test/bubbles-color-cavity.test.mjs` and updated `test/wallet-color-passage-lab.test.mjs` are wired into existing Bubbles unified workflow. See `docs/BUBBLES-BYTE-ORB-PASSAGEWAYS.md` for the difference between this control-plane analogy and actual LCD/OLED RGB physics.
 
 **Prior exact-head receipt**: earlier #2120 source head `77741533f4a2114bc064b76ecfa41f06981ecb45` had 27/29 workflows passing, with two real endpoint smoke workflows failing `Bubbles health: missing JSON response` ([45085720440](https://github.com/www-infinity4/QuantaPhi/actions/runs/45085720440) and [45085720431](https://github.com/www-infinity4/QuantaPhi/actions/runs/45085720431)). That is still a hard hold for source promotion. No new HEAD CI/production/device claim until a separate receipt exists; PR remains **draft and unmerged**.
+
+### C13B0 Fix 013 — owner-requested chat repair
+
+Base: ad2526af305d505de02a4bc002ba1b7c4e04b06e
+
+Removed composer training-wheel controls and listeners.
+Resume existing pending provider handoffs automatically.
+Added connector retry control without expanding OAuth grants.
+Focused source tests passed locally.
+CI, merge, deployment and Android acceptance remain pending.
+Related ticket: #1927.
+
+### C13B0 Fix 015 — chat continuity
+
+Base: 893027ac232e158cb2ba139f32099ef48ea0f46c
+
+Preserve the original saved conversation on a matching
+same-window OAuth return. Reuse the existing one-time
+conversation resume mechanism.
+
+Local focused tests passed.
+No credentials, permissions or wallet records modified.
+CI and live Android acceptance remain pending.
+
+### C13B0 Fix 016 — OAuth request coordination
+
+Base: 3aecf9105ee8c22d6d94a39221b9065c1359d6a6
+Prevent competing connector instances from initiating
+or cancelling the same browser-window authorization.
+Prevent delayed requests after wallet lookup timeout.
+Focused local tests passed.
+CI, security review and live acceptance pending.
+
+
+## November 26 CT · deliver native Bubbles without typing training wheels
+
+- Owner requests ordinary conversation in the existing Bubbles chat, keeping its configured GPT-OSS inference and real tool receipts. Continue #1906/#1907/#1927; no replacement chat, provider switch, new credentials or signed lease is claimed.
+- Confirmed merged #2144 (`e585323eb565106d49fd56874343ced52934e020`) removes the typing-helper controls. All four first-party pages still requested the old `20261108-native-bubbles3` script revision; the actual safe auto-updater compares that revision and cannot detect a source-only script change under the same value. Advance the four pages and their existing test contracts to `20261126-native-bubbles4`. Draft/history/recording reload protections remain intact.
+- The existing three-second idle loop read both shared memory and website microphone status continuously. Keep the three-second active microphone lease renewal, but refresh quiet visible memory once a minute and website voice status every thirty seconds. Hidden pages suppress idle reads. New messages, current-query memory and owner reconnect still sync immediately through their existing paths. This reduces observed timer demand; it does not prove the source of account-wide quota exhaustion or restore exhausted quota.
+- Actual local RED: four of eight update/scheduler tests failed before implementation. GREEN: 37 focused update, training-wheel, chat-turn, voice and memory checks; 104 related account/chat/source checks; and the existing 85-test unified group all pass on Node 24.22.3. Independent Pink review reran 26 voice, native-session, current-memory and scheduler checks with no introduced blocker. Syntax and whitespace checks pass. These counts overlap; do not add them as distinct tests. Browser/physical Android and final exact-head CI remain separate.
+- Original overlay Termux integration remains its trusted-origin fixed Python probe and callback. Bubbles One is a different package, and the local Ollama browser pilot is not the original chat or a replacement signed Brain. Current Termux automation file is a read-only watcher, not AI inference. No compatible same-model phone runtime was verified and no software was installed on the phone.
+- The signed Brain and public site still return upstream HTTP 429/Cloudflare 1027. Do not advertise live recovery, bypass an enforced failing check, reset credentials, incur fees or change DNS. Next: exact-head source CI and permitted merge, verify the current native assets, then a real native reply and authenticated job when the live provider is available or the migration has a verified host.

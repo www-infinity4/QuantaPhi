@@ -146,3 +146,22 @@ const restored = await openSessionArchive(sealed, passphrase, checkpoint);
 ```
 
 Focused test: `node --test test/distributed-vault-session-catalog.test.mjs`.
+
+## Local Bubbles text-chat pilot (Cloudflare exit #2110)
+
+On an owner-controlled computer with Node.js 22+ and a separately installed, running Ollama instance configured for local-only models, choose an already installed local model tag from `ollama list`. The repository does not download a model or start an inference runtime automatically. Verify that the inference runtime cannot forward requests externally before sending private information.
+
+```bash
+cd ~/QuantaPhi
+ollama list
+read -r MODEL
+node distributed-vault/local-inference-probe.mjs "$MODEL"
+printf '%s' 'Explain gravity in one sentence.' | node distributed-vault/local-inference-probe.mjs --chat "$MODEL"
+node distributed-vault/local-chat-server.mjs "$MODEL"
+```
+
+Open `http://127.0.0.1:8790/` on the **same machine** while the server is running. The model tag entered after `read` must exactly match the installed model. The synthetic probe should return a verified local response; the second command should return a real text reply. The browser should render a new response, retain a failed message, and recover when the runtime is restarted. Stop the browser server with Ctrl+C.
+
+The browser pilot has a same-origin restriction and binds to IPv4 loopback. It is not an owner-authenticated service: other local processes may access it. Never publish this port, reverse proxy it, or send account credentials, private source or wallet data to it. No conversation persistence or repository execution is implemented. Android/Termux compatibility of the underlying model runtime is not established; a phone cannot use a different computer's loopback address. A supported host and verified local model are still required.
+
+Record the actual host platform, installed model tag, source SHA, probe result, successful ordinary reply, and runtime network-isolation result before considering a secure remote API. Do not publish private prompts or credentials in GitHub receipts. A passing fixture is not a real inference or deployment receipt.
