@@ -62,8 +62,8 @@ test('foreign website origins cannot invoke assistant tools',async()=>{
 });
 test('ordinary conversation uses GPT OSS and reports the actual model',async()=>{
  let used=false;
- const r=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'hello'})}),{AI:{run:async(model,options)=>{used=true;assert.equal(model,'@cf/openai/gpt-oss-120b');assert.equal(options.reasoning_effort,'medium');assert.equal(options.max_tokens,650);assert.match(options.messages[0].content,/Installed tool inventory/);assert.match(options.messages[0].content,/receipts automatically/);assert.match(options.messages[1].content,/hello/);return {response:'Hello'};}}});
- const body=await r.json();assert.equal(used,true);assert.equal(body.output,'Hello');assert.equal(body.model,'@cf/openai/gpt-oss-120b');
+ const r=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'hello'})}),{AI:{run:async(model,options)=>{used=true;assert.equal(model,'@cf/openai/gpt-oss-20b');assert.equal(options.reasoning_effort,'medium');assert.equal(options.max_tokens,650);assert.match(options.messages[0].content,/Installed tool inventory/);assert.match(options.messages[0].content,/receipts automatically/);assert.match(options.messages[1].content,/hello/);return {response:'Hello'};}}});
+ const body=await r.json();assert.equal(used,true);assert.equal(body.output,'Hello');assert.equal(body.model,'@cf/openai/gpt-oss-20b');
 });
 test('website repair requests get high reasoning and a larger output budget',async()=>{
  const req=new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({
@@ -217,7 +217,7 @@ test('empty provider responses retry with answer space rather than becoming a ga
 
 test('when the primary neural model fails twice, Bubbles answers using supported GPT OSS 20B and labels it',async()=>{
  const seen=[];
- const req=new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'Hello Bubbles'})});
+ const req=new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'Explain the architecture of my robot brain deployment'})});
  const res=await worker.fetch(req,{AI:{run:async(model,options)=>{
   seen.push(model);
   if(model==='@cf/openai/gpt-oss-120b')throw Error('model unavailable');
@@ -571,4 +571,23 @@ test('Bubbles gateway discards repeated hidden model text instead of speaking it
  assert.doesNotMatch(body.output,/analysis:|assistantfinal|<\|(?:start|end)\|>/i);
  assert.match(body.output,/not verified|not completed|could not/i);
  assert.equal(body.receipt.repositoryActionsVerified,false);
+});
+
+test('Workers AI free daily quota reports 429 without repeating expensive inference or claiming login failed',async()=>{
+ let calls=0;
+ const req=new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+  body:JSON.stringify({request:'Hello Bubbles'})});
+ const res=await worker.fetch(req,{AI:{run:async()=>{
+  calls++;
+  const err=new Error('AiError: 4006: daily free neuron allocation exhausted');
+  err.code=4006;
+  throw err;
+ }}});
+ const body=await res.json();
+ assert.equal(res.status,429,'daily quota is not an unknown 502 model error');
+ assert.equal(body.error,'ai_daily_limit');
+ assert.match(body.output,/AI.*capacity|daily.*limit/i);
+ assert.equal(body.receipt.status,'failed');
+ assert.equal(calls,1,'do not retry an exhausted daily allocation with other paid/free models');
+ assert.doesNotMatch(JSON.stringify(body),/password|token|new wallet|sign out|sign in with Cloudflare/i);
 });

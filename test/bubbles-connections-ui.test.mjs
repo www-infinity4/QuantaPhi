@@ -59,17 +59,22 @@ test('account page starts consent with the selected provider permissions',async 
  const storage=new Map(),sessionStorage={getItem:key=>storage.get(key),setItem:(key,value)=>storage.set(key,value),removeItem:key=>storage.delete(key)};
  const popup={location:{},close(){}},calls=[];
  let googleConfigured=false,fullCloudflareConfigured=false,navigation='',holdOldAccounts=false,finishOldRead,cloudflareRecoveryAvailable=false;
- let holdCloudflareRecovery=true,releaseCloudflareRecovery;
+ let holdCloudflareRecovery=true,releaseCloudflareRecovery,identityVerified=true,providerReadUnavailable=false;
+ const accountNumber='0'.repeat(77)+'8';
  let accountRecords=[{id:'github-a',provider:'github',label:'www-infinity4',status:'connected',expiresAt:Date.now()+600000,grantedActions:['repository.read']}];
  const window={document,sessionStorage,location:{pathname:'/bubbles-accounts.html'},open:()=>popup,setTimeout:()=>1,clearTimeout(){},addEventListener(){},removeEventListener(){}};
  Object.assign(globalThis,{document,sessionStorage,window,fetch:async(url,options)=>{
   const path=String(url).replace('/api/bubbles/connections','');
   const body=options.body?JSON.parse(options.body):null;calls.push({path,body});
+  if(path==='/session')return Response.json(identityVerified?
+   {ok:true,walletVerified:true,globalIdentity:{version:'nwi-v1',scope:'quantaphi',number:accountNumber,isAuthentication:false}}:
+   {ok:false,error:'verified_wallet_required'},{status:identityVerified?200:401});
   if(path==='/catalog')return Response.json({ok:true,providers:[{id:'github',configured:true,actions:['repository.read']},
    {id:'cloudflare',configured:true,fullProjectConfigured:fullCloudflareConfigured,
     actions:fullCloudflareConfigured?['account.read','owner.full']:['account.read','projects.build','ledger.read']},
    {id:'google',configured:googleConfigured,actions:['drive.read','gmail.read']}]});
   if(path==='/accounts'){
+   if(providerReadUnavailable)return Response.json({ok:false,error:'provider_storage_unavailable'},{status:503});
    const response=Response.json({ok:true,accounts:accountRecords});
    if(holdOldAccounts&&!finishOldRead)return new Promise(resolve=>{finishOldRead=()=>resolve(response);});
    return response;
@@ -109,6 +114,7 @@ test('account page starts consent with the selected provider permissions',async 
  holdCloudflareRecovery=false;
  releaseCloudflareRecovery();
  await initialLoad;
+ assert.equal(descendants(container).find(node=>node.id==='bubblesGlobalUserId').textContent,accountNumber);
 
  assert.equal(calls.filter(call=>call.path==='/handoff/cloudflare/resume').length,1,
   'Account Connections should try recovering an already received Cloudflare grant even without return URL');
@@ -151,8 +157,8 @@ test('account page starts consent with the selected provider permissions',async 
  assert.equal(fullCloudflareConfigured,true);
  await fullClientButton.listeners.click();
  assert.deepEqual(calls.filter(call=>call.path==='/start').at(-1).body,
-  {provider:'cloudflare',actions:['owner.full']},
-  'A fully configured Cloudflare client requests the full toolkit through the first sign-in button');
+  {provider:'cloudflare',actions:['account.read']},
+  'A fully configured Cloudflare client must not request project permissions through ordinary sign-in');
  panel.client.cancelConnect();
 
 
@@ -217,6 +223,15 @@ test('account page starts consent with the selected provider permissions',async 
  assert.ok(descendants(recoveredContainer).some(node=>node.textContent?.includes('Cloudflare signed in ✓ as recovered@example.test')),
   'Recovered Cloudflare connection replaces its old sign-in button');
  assert.equal(descendants(recoveredContainer).some(node=>node.dataset?.provider==='cloudflare'),false);
+
+ providerReadUnavailable=true;
+ await panel.refresh();
+ assert.equal(descendants(container).find(node=>node.id==='bubblesGlobalUserId').textContent,accountNumber,
+  'Optional provider read outage must not hide a separately verified account number');
+ identityVerified=false;
+ await panel.refresh();
+ assert.equal(descendants(container).find(node=>node.id==='bubblesGlobalUserId').textContent,'',
+  'A rejected account refresh must clear the previous user number');
 
 });
 
@@ -662,4 +677,69 @@ test('Google OAuth redirect status stays sanitized across Worker completion boun
  assert.equal(safeConnectionFailure(code),true);
  assert.match(providerSignInErrorMessage(code,'google'),/unexpected redirect/);
  assert.ok(!providerSignInErrorMessage(code,'google').includes('private-code'));
+});
+
+test('competing panels cannot start or cancel another OAuth attempt',async()=>{
+ const data=new Map();
+ let release,starts=0;
+ const root={
+  location:{assign(){}},
+  sessionStorage:{
+   getItem:k=>data.get(k)||null,
+   setItem:(k,v)=>data.set(k,v),
+   removeItem:k=>data.delete(k)
+  },
+  setTimeout:()=>1,
+  clearTimeout(){},
+  addEventListener(){},
+  removeEventListener(){}
+ };
+ const request=async url=>{
+  if(url.endsWith('/start')){
+   starts++;
+   if(starts===1)
+    await new Promise(r=>release=r);
+   return Response.json({
+    ok:true,
+    authorizationUrl:'https://github.com/login/oauth/authorize?state='+'a'.repeat(43)
+   });
+  }
+  return Response.json({ok:true,status:'pending'});
+ };
+ const a=new AccountConnections({root,request,token:()=> 'test'});
+ const b=new AccountConnections({root,request,token:()=> 'test'});
+ const first=a.connect('github',['repository.read'],()=>{});
+ await new Promise(r=>setImmediate(r));
+ try{
+  await assert.rejects(
+   b.connect('github',['repository.read'],()=>{}),
+   /Finish the current sign-in/
+  );
+ }finally{release();}
+ await first;
+ assert.equal(starts,1);
+ assert.equal(b.resumePending(()=>{}),false);
+ b.cancelConnect();
+ assert.ok(data.has('bubbles:oauth-pending:v1'));
+ a.cancelConnect();
+ assert.equal(data.has('bubbles:oauth-pending:v1'),false);
+ await b.connect('github',['repository.read'],()=>{});
+ assert.equal(starts,2);
+ b.cancelConnect();
+});
+
+test('timed out wallet lookup cannot initiate a late request',async()=>{
+ let release,calls=0;
+ const client=new AccountConnections({
+  root:{},timeoutMs:20,
+  token:()=>new Promise(r=>release=r),
+  request:async()=>{
+   calls++;
+   return Response.json({ok:true});
+  }
+ });
+ await assert.rejects(client.call('/start',{}),/connection_timeout/);
+ release('test');
+ await new Promise(r=>setImmediate(r));
+ assert.equal(calls,0);
 });
