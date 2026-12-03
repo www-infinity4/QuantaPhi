@@ -1,0 +1,80 @@
+name: Unified wallet production preflight
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Verify existing production wallet bindings
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set -euo pipefail
+
+          test -n "$CLOUDFLARE_API_TOKEN"
+          test -n "$CLOUDFLARE_ACCOUNT_ID"
+
+          umask 077
+          F=$(mktemp)
+          trap 'rm -f "$F"' EXIT
+
+          curl --silent --show-error --fail \
+            --max-time 30 \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/unified-wallet/settings" \
+            -o "$F"
+
+          python3 - "$F" <<'PY'
+          import json, sys
+
+          x = json.load(open(sys.argv[1]))
+          assert x.get("success") is True
+
+          r = x["result"]
+          bindings = r.get("bindings", [])
+
+          required = {
+              "DB": "d1",
+              "IDENTITY_DB": "d1",
+              "BOT_WORK_SECRET": "secret_text",
+              "RECOVERY_ACCESS_AUD": "plain_text",
+              "RECOVERY_ACCESS_ISSUER": "plain_text",
+              "RECOVERY_OWNER_ACCOUNT_ID": "plain_text",
+              "RECOVERY_OWNER_EMAIL": "plain_text"
+          }
+
+          found = {
+              b.get("name"): b.get("type")
+              for b in bindings
+          }
+
+          for name, kind in required.items():
+              if found.get(name) != kind:
+                  raise RuntimeError(
+                      "Required binding missing or invalid: " + name
+                  )
+
+          print("PRODUCTION WALLET FOUND")
+
+          for b in bindings:
+              print(b.get("name"), b.get("type"))
+
+          print("BINDING COUNT:", len(bindings))
+
+          print("MASK SECRET PRESENT:", any(
+              b.get("name") == "WALLET_MASK_SECRET"
+              and b.get("type") == "secret_text"
+              for b in bindings
+          ))
+
+          print("READ-ONLY PREFLIGHT PASSED")
+          PY

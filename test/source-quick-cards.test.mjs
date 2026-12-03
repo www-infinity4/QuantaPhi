@@ -2,11 +2,11 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {Script} from 'node:vm';
-import {QUICK_CARD_SOURCES,findSourceCard,validSourceCard,PUBLIC_SOURCE_IDS,isPublicSourceCard} from '../source-quick-cards.mjs';
+import {QUICK_CARD_SOURCES,ACTIVE_SOURCE_CARDS,findSourceCard,validSourceCard,PUBLIC_SOURCE_IDS,isPublicSourceCard} from '../source-quick-cards.mjs';
 import {CREATOR_SOURCES} from '../creator-post-catalog.mjs';
 import {YOUTUBE_CREATOR_SOURCES} from '../youtube-creator-catalog.mjs';
 import {JULIE_DERU_SOURCES} from '../julie-deru-catalog.mjs';
-import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE} from '../youtube-creator-mixed-core.mjs';
+import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE,AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE} from '../youtube-creator-mixed-core.mjs';
 import {REVIEWED_OWNER_VIDEO_CARDS} from '../youtube-owner-video-links.mjs';
 import {FAMILY_TV_SOURCE} from '../family-parenting-tv-core.mjs';
 import {MILK_MAMAS_SOURCE} from '../milk-mamas-catalog.mjs';
@@ -129,12 +129,19 @@ test('functional source cards enter Public while link-only integrations remain s
   ...JULIE_DERU_SOURCES.map(c=>c.id),
   CREATOR_MIX_SOURCE.id,
   LANDING_AUTISM_SOURCE.id,
-  'cryptocyberia-japanese-keyboards',
+ 'cryptocyberia-japanese-keyboards',
+ AGORA_SOU_MAE_SOURCE.id,
+ AUTISM_OUT_LOUD_SOURCE.id,
   ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
   FAMILY_TV_SOURCE.id,
   MILK_MAMAS_SOURCE.id
  ]);
- assert.equal(PUBLIC_SOURCE_IDS.length,30+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length);
+ assert.equal(PUBLIC_SOURCE_IDS.length,32+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length);
+ for(const card of [findSourceCard('cryptocyberia-japanese-keyboards'),AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE]){
+  assert.ok(card);
+  assert.equal(ACTIVE_SOURCE_CARDS.find(active=>active.id===card.id),card);
+  assert.ok(isPublicSourceCard(card));
+ }
  assert.equal(isPublicSourceCard(findSourceCard('chatgpt')),true);
  for(const card of QUICK_CARD_SOURCES)assert.equal(isPublicSourceCard(card),PUBLIC_SOURCE_IDS.includes(card.id));
  assert.match(launcher,/ACTIVE_SOURCE_CARDS\.filter\(isPublicSourceCard\)/);
