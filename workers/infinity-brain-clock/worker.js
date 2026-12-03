@@ -1,5 +1,5 @@
 import {attachTechnicalHandoff} from './technical-handoff.mjs';
-import {classifyCommunitySuggestion,reviewCommunityWithGPT} from './community-upgrades.mjs';
+import {classifyCommunitySuggestion,reviewCommunityWithGPT,reserveCommunitySubmission} from './community-upgrades.mjs';
 import {COLOR_MODEL,colorCoreProfile,colorCoreSystemPrompt,validateColorThoughtRequest,validateColorThoughtResponse} from './color-core.mjs';
 import {scopedRepositoryJob} from './assigned-job-scope.mjs';
 import {pinnedPinkReview,pinkReviewHasActiveRepair,validatePinkSourceReceipt,completePinkReviewInContext,prioritizeReadOnlyPinkReviews} from './source-review.mjs';
@@ -1290,10 +1290,8 @@ export default{
      'SELECT id FROM community_upgrade_proposals WHERE content_hash=?'
     ).bind(contentHash).first();
     if(existing)return output(request,{ok:true,status:'duplicate',id:existing.id,payout:false,jobQueued:false});
-    const count=await env.WORK_DB.prepare(
-     'SELECT COUNT(*) as total, MAX(submitted_at) as latest FROM community_upgrade_proposals WHERE client_hash=? AND submitted_at>?'
-    ).bind(clientHash,now-3600000).first();
-    if(Number(count?.total||0)>=6||now-Number(count?.latest||0)<60000)
+    const reserved=await reserveCommunitySubmission(env.WORK_DB,clientHash,now);
+    if(!reserved)
      return output(request,{ok:false,error:'submission_rate_limit'},429);
     const review=await reviewCommunityWithGPT(normalized,recommendation,{
       apiKey:env.OPENAI_API_KEY,model:env.COMMUNITY_GPT_MODEL||'gpt-4.1-mini'

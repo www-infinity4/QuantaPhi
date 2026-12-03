@@ -25,6 +25,19 @@ export function validateGPTVerdict(value,proposal){
    risk:forcedSensitive?'high':risk,automaticExecution:false,ownerPermissionsGranted:false,
    verificationRequired:true};
 }
+export async function reserveCommunitySubmission(db,clientHash,now=Date.now()){
+ await db.prepare(
+  'DELETE FROM community_submission_attempts WHERE client_hash=? AND attempted_at<=?'
+ ).bind(clientHash,now-3600000).run();
+ const reservation=await db.prepare(
+  'INSERT INTO community_submission_attempts(id,client_hash,attempted_at) '+
+  'SELECT ?,?,? WHERE '+
+  '(SELECT COUNT(*) FROM community_submission_attempts WHERE client_hash=? AND attempted_at>?)<6 '+
+  'AND COALESCE((SELECT MAX(attempted_at) FROM community_submission_attempts WHERE client_hash=?),0)<=? '+
+  'RETURNING id'
+ ).bind(crypto.randomUUID(),clientHash,now,clientHash,now-3600000,clientHash,now-60000).first();
+ return Boolean(reservation);
+}
 /* GPT is a relevance reviewer, NOT a source of authorizations. */
 export async function reviewCommunityWithGPT(suggestion,proposal,{apiKey,model='gpt-4.1-mini',fetchImpl=fetch}={}){
  if(!apiKey)return {status:'needs_review',reason:'gpt_not_configured',automaticExecution:false};

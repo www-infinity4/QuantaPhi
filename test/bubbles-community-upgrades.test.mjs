@@ -1,7 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {classifyCommunitySuggestion,validateGPTVerdict,reviewCommunityWithGPT} from '../workers/infinity-brain-clock/community-upgrades.mjs';
+import {DatabaseSync} from 'node:sqlite';
+import {classifyCommunitySuggestion,validateGPTVerdict,reviewCommunityWithGPT,reserveCommunitySubmission} from '../workers/infinity-brain-clock/community-upgrades.mjs';
+const schema=readFileSync('workers/infinity-brain-clock/schema-community-upgrades.sql','utf8');
+function createCommunityDb(){
+ const sqlite=new DatabaseSync(':memory:');
+ sqlite.exec(schema);
+ return {sqlite,prepare(sql){
+  const statement=sqlite.prepare(sql);
+  return {bind(...values){this.values=values;return this;},
+   run(){return statement.run(...this.values);},
+   first(){return statement.get(...this.values);}
+  };
+ }};
+}
 test('community improvements classify Fred advertising as contextual and high-review, not automatic ad publication',()=>{
  const result=classifyCommunitySuggestion('Fred recommends Xavior advertising next to Media Star on QuantaPhi');
  assert.equal(result.accepted,true);
@@ -50,6 +63,29 @@ test('GPT provider missing fails closed and a successful mock is parsed',async()
  assert.equal(result.status,'triaged');
  assert.equal(result.automaticExecution,false);
 });
+test('concurrent intake reservations remain within the rolling-hour model-call limit',async()=>{
+ const {sqlite,...db}=createCommunityDb(),start=Date.now();
+ try{
+  const results=await Promise.all(Array.from({length:24},(_,i)=>
+   reserveCommunitySubmission(db,'same-client',start+i*60000)));
+  assert.equal(results.filter(Boolean).length,6);
+  assert.equal(sqlite.prepare('SELECT COUNT(*) AS total FROM community_submission_attempts').get().total,6);
+ }finally{sqlite.close();}
+});
+test('failed GPT attempts retain their reserved rate-limit slot',async()=>{
+ const {sqlite,...db}=createCommunityDb(),now=Date.now();
+ try{
+  assert.equal(await reserveCommunitySubmission(db,'same-client',now),true);
+  const proposal=classifyCommunitySuggestion('Report broken controls on Android and repair swipe controls');
+  const review=await reviewCommunityWithGPT('Report broken controls on Android and repair swipe controls',proposal,{
+   apiKey:'configured-test-key',fetchImpl:async()=>{throw Error('provider unavailable');}
+  });
+  assert.equal(review.status,'needs_review');
+  assert.equal(review.reason,'gpt_unreachable');
+  assert.equal(await reserveCommunitySubmission(db,'same-client',now),false);
+  assert.equal(sqlite.prepare('SELECT COUNT(*) AS total FROM community_submission_attempts').get().total,1);
+ }finally{sqlite.close();}
+});
 test('public API has bounded intake, dedicated owner review and never auto-dispatches imported text',()=>{
  const source=readFileSync('workers/infinity-brain-clock/worker.js','utf8');
  const a=source.indexOf("if(path==='/community/upgrade'&&request.method==='POST')");
@@ -60,6 +96,8 @@ test('public API has bounded intake, dedicated owner review and never auto-dispa
  assert.match(intake,/community_upgrade_proposals/);
  assert.match(intake,/community_intake_not_configured/);
  assert.match(intake,/submission_rate_limit/);
+ assert.ok(intake.indexOf('reserveCommunitySubmission')<intake.indexOf('reviewCommunityWithGPT'));
+ assert.doesNotMatch(intake,/SELECT COUNT\(\*\) as total, MAX\(submitted_at\)/);
  assert.doesNotMatch(intake,/\/run-next|status:'ready'|\bapprove-all\b/);
  assert.match(review,/ownerAuthorized\(env,token\)/);
  const promote=source.slice(c,source.indexOf("if(['/work/tickets/create'",c));
