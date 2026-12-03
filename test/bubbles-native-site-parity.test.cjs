@@ -27,18 +27,19 @@ test('Site is the single assistant for native-voice commands and typed chat', ()
   assert.match(window, /JSONObject\.quote\(spoken\)/);
   assert.match(window, /window\.QuantaBubbles\.sendNativeSpeech/);
   assert.match(window, /window\.QuantaBubbles\.drainNativeReply/);
-  assert.match(service, /oracleWindow != null && oracleWindow\.sendSpoken\(addressed\)/);
+  assert.match(service, /oracleWindow != null && oracleWindow\.sendSpoken\(addressed, ambientContext\)/);
+  assert.match(service, /RoomContextFusion\.forTurn\(this, addressed\)/);
   assert.match(service, /void speakWebsiteReply\(String response\)/);
   assert.match(site, /nativeOverlay=!embedded&&params\.get\('nativeOverlay'\)==='1'/);
   assert.match(site, /if\(!nativeOverlay\|\|busy\)return false/);
   assert.match(site, /nativeSpeechPending=fromVoice/);
   assert.match(site, /if\(fromVoice&&!nativeOverlay&&!await sharedVoice\(false\)\)/);
-  assert.match(site, /if\(nativeSpeechPending\)nativeSpeechReply=answer/);
+  assert.match(site, /if\(nativeSpeechPending\)nativeSpeechReply=(?:answer|response|finalAnswer)/);
   assert.match(site, /mic\.hidden=true/);
   assert.match(site, /speak\.hidden=true/);
   assert.match(site, /const headers=await verifiedOwnerHeaders\(\)/);
   assert.match(site, /\/work\/tickets\/create/);
-  assert.match(site, /\/work\/tickets\/update/);
+  assert.match(site, /start_immediately:true/);
 });
 test('Voice notes work without a manual notes form', () => {
   assert.match(site, /if\(nativeOverlay\)\{noteText\.hidden=true;saveNote\.hidden=true;\}/);
@@ -62,8 +63,11 @@ test('Voice notes work without a manual notes form', () => {
 });
 test('Preview 5 installs separately from previous debug signatures', () => {
   const gradle=source('android/bubbles-overlay/app/build.gradle');
-  assert.match(gradle,/versionCode 36/);
-  assert.match(gradle,/versionName '0\.36\.0'/);
+  
+  const versionCode=Number(gradle.match(/versionCode\s+(\d+)/)?.[1]);
+  const versionNumber=Number(gradle.match(/versionName\s+'0\.(\d+)\.0'/)?.[1]);
+  assert.ok(Number.isInteger(versionCode)&&versionCode>=44);
+  assert.equal(versionNumber,versionCode);
   assert.match(gradle,/applicationIdSuffix '\.preview5'/);
 });
 

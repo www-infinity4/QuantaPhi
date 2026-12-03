@@ -20,3 +20,42 @@ test('drafts and foreign download destinations are not advertised',async()=>{
  const worker=setup(async()=>new Response(JSON.stringify(release)));const r=await worker.fetch(new Request('https://quantaphi.org/api/apk-releases'),{});assert.equal((await r.json()).bubbles.available,false);
  }
 });
+
+test('select newest immutable versioned Bubbles APK rather than stale rolling alias',async()=>{
+ const older={...asset,name:'Bubbles-v0.45.0-Preview5-Android12.apk',label:'Bubbles v0.45.0-preview',browser_download_url:'https://github.com/www-infinity4/QuantaPhi/releases/download/bubbles-preview-current/Bubbles-v0.45.0-Preview5-Android12.apk'};
+ const newest={...asset,name:'Bubbles-v0.46.0-Preview5-Android12.apk',label:'Bubbles v0.46.0-preview',browser_download_url:'https://github.com/www-infinity4/QuantaPhi/releases/download/bubbles-preview-current/Bubbles-v0.46.0-Preview5-Android12.apk'};
+ const alias={...asset,label:'Current Bubbles Preview',updated_at:'2026-10-19T21:04:00Z'};
+ const worker=setup(async url=>String(url).includes('api.github.com')?new Response(JSON.stringify({assets:[older,alias,newest]})):new Response(new Uint8Array([80,75,3,4])));
+ const metadata=await worker.fetch(new Request('https://quantaphi.org/api/apk-releases'),{});
+ const data=await metadata.json();
+ assert.equal(data.bubbles.version,'0.46.0');
+ assert.equal(data.bubbles.filename,newest.name);
+ assert.equal(data.bubbles.url,newest.browser_download_url);
+ const download=await worker.fetch(new Request('https://quantaphi.org/downloads/bubbles.apk'),{});
+ assert.equal(download.status,200);
+ assert.match(download.headers.get('Content-Disposition'),/Bubbles-v0\.46\.0-Preview5-Android12\.apk/);
+});
+
+test('homepage download button uses the exact verified immutable APK instead of the streaming proxy',async()=>{
+ const script=fs.readFileSync('apk-downloads.js','utf8');
+ const apk='https://github.com/www-infinity4/QuantaPhi/releases/download/bubbles-preview-current/Bubbles-v0.46.0-Preview5-Android12.apk';
+ const link={href:'/downloads/bubbles.apk',title:'',removeAttribute(name){delete this[name]},setAttribute(name,value){this[name]=value}};
+ const label={textContent:''};
+ const document={querySelectorAll(selector){return selector==='[data-apk-download="bubbles"]'?[link]:selector==='[data-apk-version="bubbles"]'?[label]:[]}};
+ const fetch=async()=>({ok:true,json:async()=>({bubbles:{available:true,name:'Bubbles',version:'0.46.0',publishedAt:'2026-10-19T21:03:11Z',size:85221500,url:apk}})});
+ vm.runInNewContext(script,{document,fetch,URL});
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(link.href,apk);
+ assert.match(label.textContent,/v0\.46\.0/);
+ assert.match(link.title,/v0\.46\.0/);
+});
+
+test('homepage download refuses a foreign APK link and retains first-party proxy fallback',async()=>{
+ const script=fs.readFileSync('apk-downloads.js','utf8');
+ const link={href:'',removeAttribute(name){delete this[name]},setAttribute(name,value){this[name]=value}};
+ const document={querySelectorAll(selector){return selector==='[data-apk-download="bubbles"]'?[link]:[]}};
+ const fetch=async()=>({ok:true,json:async()=>({bubbles:{available:true,name:'Bubbles',version:'0.46.0',publishedAt:'2026-10-19T21:03:11Z',size:85221500,url:'https://example.com/malicious.apk'}})});
+ vm.runInNewContext(script,{document,fetch,URL});
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(link.href,'/downloads/bubbles.apk');
+});

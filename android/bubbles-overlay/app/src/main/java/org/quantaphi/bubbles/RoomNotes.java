@@ -18,7 +18,9 @@ final class RoomNotes {
     }
 
     static void setEnabled(Context context, boolean on) {
-        BrainNotes.prefs(context).edit().putBoolean(ENABLED, on).apply();
+        BrainNotes.prefs(context).edit().putBoolean(ENABLED, on)
+            .putBoolean(RoomContextFusion.ENABLED, (on || MediaNotes.available(context))
+                && BrainNotes.prefs(context).getBoolean(RoomContextFusion.ENABLED, false)).apply();
     }
 
     static synchronized void add(Context context, String transcript) {
@@ -40,7 +42,9 @@ final class RoomNotes {
         try { entry.put("at", System.currentTimeMillis()); entry.put("text", text); }
         catch (Exception ignored) { return; }
         next.put(entry);
-        prefs.edit().putString(LOG, next.toString()).apply();
+        prefs.edit().putString(LOG, next.toString())
+            .putString("room_notes_last_received", text)
+            .putLong("room_notes_last_received_at", System.currentTimeMillis()).apply();
     }
 
     static synchronized String recent(Context context) {
@@ -56,7 +60,25 @@ final class RoomNotes {
         return out.length() == 0 ? "No room transcripts saved." : out.toString();
     }
 
+    /** Only fresh entries are candidates for the optional third context lane. */
+    static synchronized java.util.List<String> freshCandidateTexts(Context context, long nowMs, long maxAgeMs) {
+        java.util.ArrayList<String> fresh = new java.util.ArrayList<>();
+        try {
+            JSONArray arr = new JSONArray(BrainNotes.prefs(context).getString(LOG, "[]"));
+            for (int i = 0; i < arr.length(); i++) {
+                JSONObject item = arr.optJSONObject(i);
+                if (item == null) continue;
+                long age = nowMs - item.optLong("at", 0L);
+                if (age < 0 || age > maxAgeMs) continue;
+                String words = item.optString("text", "").trim();
+                if (!words.isEmpty()) fresh.add(words);
+            }
+        } catch (Exception ignored) { /* Corrupt local notes grant no context. */ }
+        return fresh;
+    }
+
     static void clear(Context context) {
-        BrainNotes.prefs(context).edit().remove(LOG).apply();
+        BrainNotes.prefs(context).edit().remove(LOG)
+            .remove("room_notes_last_received").remove("room_notes_last_received_at").apply();
     }
 }
