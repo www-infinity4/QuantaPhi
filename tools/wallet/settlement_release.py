@@ -92,15 +92,11 @@ def source_checks():
     deployment.require_browser_release()
     # The homepage wallet needs the real authenticated reader, not just a
     # backend switch. Verify the bytes served on the public origin.
-    import urllib.request
-    import hashlib
-    import uuid
     path="wallet-runtime.js"
     source=(ROOT/path).read_bytes()
     require(b"data-control-phi-wallet-gits" in source and b"data-control-phi-wallet-bubble-bits" in source,"Homepage wallet reader not merged")
-    with urllib.request.build_opener(deployment.NoRedirect).open("https://quantaphi.org/"+path+"?settlement="+uuid.uuid4().hex,timeout=20) as r:
-        published=r.read(2000000)
-    require(hashlib.sha256(published).digest()==hashlib.sha256(source).digest(),"Homepage wallet reader not published")
+    deployment.verify_public_asset(path,source,b"data-control-phi-wallet-bubble-bits")
+
 def preflight():
     source_checks()
     before=read_deployments()
