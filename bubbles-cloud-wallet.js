@@ -13,6 +13,18 @@ let pending=false,lastUser='';
 function status(message){state.textContent=message}
 function money(value){return Number.isFinite(Number(value))?Number(value).toLocaleString(undefined,{maximumFractionDigits:1}):'—'}
 function accountTime(value){const number=Number(value);if(!Number.isFinite(number)||number<=0)return '';const t=new Date(number);return Number.isNaN(+t)?'':t.toLocaleString()}
+async function verifiedWalletToken(){
+ const bridge=global.QuantaCloudConnection;
+ if(!bridge)return '';
+ let timer;
+ // A hung wallet initialization cannot strand the wallet status or chat.
+ const read=async()=>{if(bridge.ready)await bridge.ready;return bridge.resolveDeviceToken?.();};
+ try{
+  return await Promise.race([read(),new Promise((_,reject)=>{
+   timer=setTimeout(()=>reject(Error('wallet_session_timeout')),10000);
+  })]);
+ }finally{clearTimeout(timer)}
+}
 async function api(url,token){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
  try{
@@ -59,6 +71,59 @@ async function populate(token,star,unified){
   line('Infinity',b.INFINITY),
   line('Music Quants',b.MUSIC_QUANT)
  );
+
+    // Display authenticated GITs in the existing wallet.
+    const gitBalance = unified.gits?.balance ?? b.GITS;
+
+    if(Number.isSafeInteger(gitBalance) && gitBalance >= 0){
+      balances.append(line('GITs',gitBalance));
+    }else{
+      balances.append(line('GITs balance unavailable',undefined));
+
+      if(account === 'www-infinity4'){
+        const ownerId = unified.user.id;
+        const controller = new AbortController();
+        const timer = setTimeout(()=>controller.abort(),5000);
+
+        try{
+          const response = await fetch('/bubbles-wallet.json',{
+            cache:'no-store',
+            signal:controller.signal
+          });
+
+          if(response.ok){
+            const snapshot = await response.json();
+
+            if(snapshot.owner === 'www-infinity4' &&
+               Number.isSafeInteger(snapshot.gits) &&
+               snapshot.gits >= 0 &&
+               lastUser === ownerId){
+              balances.append(
+                line('GITs recorded subtotal',snapshot.gits)
+              );
+            }
+          }
+        }catch{}finally{
+          clearTimeout(timer);
+        }
+      }
+    }
+
+const bitInfo=unified.bubbleBits;
+ if(bitInfo?.available&&Number.isSafeInteger(bitInfo.credited)&&bitInfo.credited>=0){
+  balances.append(line('Bubble Bits credited',bitInfo.credited));
+
+  for(const [key,label] of [
+    ['earned','Bubble Bits earned'],
+    ['spent','Bubble Bits spent'],
+    ['balance','Bubble Bits balance']
+  ]){
+    if(Number.isSafeInteger(bitInfo[key])&&bitInfo[key]>=0){
+      balances.append(line(label,bitInfo[key]));
+    }
+  }
+ }
+ else {const unavailable=document.createElement('p');unavailable.textContent='Bubble Bit credit ledger unavailable';balances.append(unavailable);}
  balances.hidden=false;
  history.hidden=false;
  status('Cloudflare verified · '+name+' · live balances');
@@ -106,8 +171,7 @@ async function load(){
  pending=true;refresh.disabled=true;
  status('Checking your previously verified wallet…');
  try{
-  await global.QuantaCloudConnection?.ready;
-  const token=await global.QuantaCloudConnection?.resolveDeviceToken?.();
+  const token=await verifiedWalletToken();
   if(!/^sq_[A-Za-z0-9_-]{32,}$/.test(token||'')){
    balances.hidden=true;history.hidden=true;receipts.replaceChildren();
    status('Wallet not connected in this browser or Android app. Your Cloudflare records have not been erased. Use Find Cloud Tokens to restore an existing verified wallet.');
@@ -124,5 +188,9 @@ refresh.addEventListener('click',()=>void load());
 document.addEventListener('starquest:ledger-connected',()=>void load());
 document.addEventListener('starquest:auth-changed',()=>void load());
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')void load()});
+
+setInterval(()=>{
+  if(document.visibilityState === 'visible')void load();
+},30000);
 void load();
 })(window);

@@ -21,7 +21,8 @@ test('a trusted main commit may stage a zero-traffic version but NEVER routes pr
  const build=workflow.slice(workflow.indexOf('npx --yes wrangler@4 deploy'));
  assert.match(build,/--dry-run/);
  assert.match(workflow,/persist-credentials: false/);
- assert.match(workflow,/if: \${{ github\.event_name == 'push' \|\| inputs\.operation == 'stage_version' }}/);
+ assert.equal((workflow.match(/if: \${{ steps\.stage_gate\.outputs\.stage_ready == 'true' }}/g)||[]).length,3);
+ assert.match(workflow,/node scripts\/brain-stage-source-receipt\.mjs gate/);
  assert.match(workflow,/CLOUDFLARE_API_TOKEN: \${{ secrets\.CLOUDFLARE_API_TOKEN }}/);
  assert.match(workflow,/This workflow never deploys a Worker/);
 });
@@ -40,4 +41,21 @@ test('staging preflight checks every sensitive binding BEFORE upload and then ex
  assert.match(script,/productionUnchanged:true/);
  assert.match(script,/canaryPromoted:false/);
  assert.doesNotMatch(script,/method:\s*['"](?:POST|PUT|PATCH|DELETE)['"]/);
+});
+
+test('staging admits only the owner-approved additive Bubble Bits flag, keeping every existing binding identical',()=>{
+ const start=script.indexOf('function compareBindings(');
+ const end=script.indexOf("\nif(mode==='before')",start);
+ assert.ok(start>=0&&end>start);
+ const compare=new Function(script.slice(start,end)+'\nreturn compareBindings;')();
+ const before={WORK_DB:{name:'WORK_DB',type:'d1',id:'original'},BOT_WORK_SECRET:{name:'BOT_WORK_SECRET',type:'secret_text'}};
+ const flag={name:'BUBBLE_BITS_ENABLED',type:'plain_text',text:'1'};
+ assert.doesNotThrow(()=>compare(before,before));
+ assert.doesNotThrow(()=>compare(before,{...before,BUBBLE_BITS_ENABLED:flag}));
+ assert.throws(()=>compare(before,{...before,BUBBLE_BITS_ENABLED:{...flag,text:'0'}}),/candidate_binding/);
+ assert.throws(()=>compare(before,{...before,BUBBLE_BITS_ENABLED:{...flag,type:'secret_text'}}),/candidate_binding/);
+ assert.throws(()=>compare(before,{...before,BUBBLE_BITS_ENABLED:flag,UNAPPROVED:{name:'UNAPPROVED',type:'plain_text',text:'1'}}),/candidate_binding/);
+ assert.throws(()=>compare(before,{...before,WORK_DB:{...before.WORK_DB,id:'different'},BUBBLE_BITS_ENABLED:flag}),/candidate_binding/);
+ assert.throws(()=>compare(before,{WORK_DB:before.WORK_DB,BUBBLE_BITS_ENABLED:flag}),/candidate_binding/);
+ assert.throws(()=>compare({...before,BUBBLE_BITS_ENABLED:flag},{...before,BUBBLE_BITS_ENABLED:{...flag,text:'0'}}),/candidate_binding/);
 });
