@@ -130,7 +130,7 @@ test('Improve with Bubbles prepares the actual existing editor and preserves an 
   await page.goto(base + '/bubbles.html#avatarBuilder');
   await expect.poll(() => page.evaluate(() => typeof window.QuantaBubbles?.prepareWorkDraft)).toBe('function');
   const builder = page.locator('#avatarBuilder');
-  await builder.locator('summary').click();
+  await builder.locator('.av-improve summary').click();
   await builder.getByLabel('Next change').fill('Let me try a larger header');
   await builder.getByRole('button',{name:'Prepare Bubbles request'}).click();
   const editor = page.getByRole('textbox',{name:'Work request for Robot Brain',exact:true});
