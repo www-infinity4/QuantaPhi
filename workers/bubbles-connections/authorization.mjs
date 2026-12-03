@@ -2,7 +2,8 @@
 // Call with records loaded from trusted storage, never request-body grants.
 const capabilities = {
   github: ['repository.read', 'repository.fork', 'repository.write'],
-  google: ['drive.read', 'drive.write', 'sheets.read', 'sheets.write', 'calendar.read', 'calendar.write'],
+  cloudflare: ['account.read','projects.build','ledger.read','projects.full','owner.full'],
+  google: ['identity.read', 'drive.read', 'drive.write', 'sheets.read', 'sheets.write', 'calendar.read', 'calendar.write', 'gmail.read'],
   ebay: ['listing.read', 'bid.place'],
   walmart: ['product.read', 'order.place'],
   ibm: ['project.read', 'project.write'],

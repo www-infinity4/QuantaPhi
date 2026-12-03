@@ -10,6 +10,20 @@ function ticket(summary=blocker,status='blocked'){
   {id:'TASK-1',repository:'www-infinity4/QuantaPhi',status:'blocked',instructions:'Implement enrollment UI',progress:{summary}}
  ]}};
 }
+test('approval cards require a concrete scoped job, not just a UI-sounding flag',()=>{
+ const empty=ticket();delete empty.context.color_jobs[0].instructions;
+ assert.equal(ownerApprovalRequests([empty]).length,0);
+ const vague=ticket('owner_input_required: ui');
+ assert.equal(ownerApprovalRequests([vague]).length,0);
+ const unsourced=ticket();delete unsourced.context.kind;
+ assert.equal(ownerApprovalRequests([unsourced]).length,0);
+ const missingRepo=ticket();delete missingRepo.context.color_jobs[0].repository;
+ assert.equal(ownerApprovalRequests([missingRepo]).length,0);
+ const real=ownerApprovalRequests([ticket()]);
+ assert.equal(real[0].title,'Add enrollment UI');
+ assert.equal(real[0].task,'Implement enrollment UI');
+});
+
 test('only authenticated ticket-shaped, blocked UI requests get an approval button',()=>{
  assert.deepEqual(ownerApprovalRequests([ticket()]).map(x=>x.jobId),['TASK-1']);
  assert.equal(ownerApprovalRequests([ticket('Invalid redirect value: runner unavailable')]).length,0);
@@ -71,12 +85,28 @@ test('server rejects non-UI, generic tech failures and security-sensitive blocke
   assert.equal(row.status,'blocked');
  }
 });
+test('an unresolved publication prevents changing the ticket or approving a retry',async()=>{
+ const initial=ticket();
+ initial.context.color_jobs[0].progress.publicationPending=true;
+ const {db,calls}=mockDb(initial);
+ const env={WRITER_OWNER_HASH:'a'.repeat(64),WORK_DB:db};
+ for(const path of ['/work/tickets/approve','/work/tickets/update']){
+  const result=await ownerTickets(env,path,{id:ticketId,jobId:'TASK-1',status:'ready',context:ticket().context});
+  assert.equal(result.status,409);
+  assert.equal(result.result.error,'publication_reconciliation_required');
+ }
+ assert.equal(calls.length,0);
+});
 test('UI calls the separately owner-authorized approval endpoint from the chat, not a model message',()=>{
  const chat=fs.readFileSync('bubbles-ai.js','utf8');
  assert.match(chat,/function showOwnerApprovalRequests\(tickets\)/);
  assert.match(chat,/BRAIN\+'\/work\/tickets\/approve'/);
  assert.match(chat,/showOwnerApprovalRequests\(result.tickets\)/);
  assert.match(chat,/Explain this choice/);
+ assert.match(chat,/ba-owner-approval-title',item.title/);
+ assert.match(chat,/ownerDecisionList\.append\(line\)/);
+ assert.match(chat,/details\.append\(create\('p','',item.repository\),create\('p','',item.task\)\)/);
+ assert.doesNotMatch(chat,/Review interface changes/);
  assert.match(source,/if\(\['\/work\/tickets\/create'.*'\/work\/tickets\/approve'/);
  assert.match(source,/if\(!await ownerAuthorized\(env,token\)\)/);
 });

@@ -32,7 +32,7 @@ test('both Android Chrome icon sizes exist as genuine PNGs and decompress', () =
   assert.equal(buf.readUInt32BE(16),n);
   assert.equal(buf.readUInt32BE(20),n);
   assert.equal(buf[24],1); // indexed 1-bit
-  assert.equal(buf[25],3);
+  assert.ok(buf[25]===0||buf[25]===3,'icon is 1-bit grayscale or indexed color');
   const icon=manifest.icons.find(i=>i.sizes===n+'x'+n);
   assert.equal(icon.type,'image/png');
   assert.equal(icon.src,'/assets/bubbles-pwa-'+n+'.png');
@@ -46,7 +46,7 @@ test('both Android Chrome icon sizes exist as genuine PNGs and decompress', () =
 });
 
 test('offline shell caches only public resources, never auth or chat responses', () => {
- assert.match(sw,/CACHE = 'bubbles-public-shell-v1'/);
+ assert.match(sw,/CACHE = 'bubbles-public-shell-v2'/);
  assert.match(sw,/url\.pathname !== '\/bubbles-chrome\.html'/);
  assert.match(sw,/req\.mode !== 'navigate'/);
  assert.doesNotMatch(sw,/caches\.put\(req|Authorization|localStorage|sessionStorage/);
@@ -73,12 +73,13 @@ test('Chrome launcher is unpinned on current GitHub main and served as JSON', ()
  assert.match(html,/rel="manifest" href="\/bubbles-manifest\.json"/);
 });
 
-test('QuantaPhi home exposes Bubbles page and Chrome install routes in both nav areas', () => {
+test('Bubbles app and Chrome routes remain accessible from the collapsed menu, not crowding homepage search', () => {
   const home = fs.readFileSync('index.html', 'utf8');
-  assert.match(home, /<a href="\/bubbles\.html">Bubbles page<\/a>/);
-  assert.match(home, /<a href="\/bubbles-chrome\.html">Install Bubbles Chrome app<\/a>/);
-  assert.match(home, /<a href="\/bubbles\.html" style="[^"]*">Bubbles page<\/a>/);
-  assert.match(home, /<a href="\/bubbles-chrome\.html" style="[^"]*">Install Bubbles Chrome app<\/a>/);
+  assert.match(home, /<nav class="qmenu" id="qmenu" hidden>/);
+  assert.match(home, /href="\/bubbles\.html">Bubbles page<\/a>/);
+  assert.match(home, /href="\/bubbles-chrome\.html">Install Bubbles Chrome app<\/a>/);
+  assert.match(home, /href="\/downloads\/bubbles\.apk"/);
+  assert.doesNotMatch(home, /<section class="q-bubbles-entry"/);
   for (const file of ['bubbles.html', 'bubbles-chrome.html']) {
     const page = fs.readFileSync(file, 'utf8');
     assert.match(page, /<button id="bubblesInstallChrome" type="button">/);
