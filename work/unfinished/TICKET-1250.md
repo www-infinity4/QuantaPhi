@@ -124,3 +124,22 @@ This ticket is a **durable source checkpoint**, not an assertion of autonomous b
 - Test-first commits include radio regression tests and Bubbles build-source tests; manual isolated JavaScript checks verified module parse, Central date classification, one-audio playback and no-match behavior. Full repository CI and browser/Android source readback outstanding.
 - State: 🟡 `source_tested` (not CI verified); estimated 55% of this bounded regression repair (source+isolated mock complete; CI/review/merge/live acceptance outstanding). One documented session; remaining sessions unknown; no auth, wallet or Brain execution writes.
 - Next single action: obtain exact-head CI results and independent review of the radio/Bubbles change PR, then merge only if safe and separately confirm Cloudflare live playback.
+
+## 2026-12-03 · scoped Radio Clubhouse archive-toggle repair (#1995)
+
+`resume_features` continued the owner's existing backlog request on
+`fix/1250-carousel-radio-story-20261119`, based on
+`8b00d65cadf1e8f087278706cde684fdcc8aec32`. No coordinator lease/fence was
+acquired, and no production resource was changed. This is one additional
+documented source repair session; overall project progress and remaining
+sessions remain unknown.
+
+The existing runtime UI regression reproduced the stale archive status
+(RED: 1 passed, 1 failed). Opening the archive now announces that it contains
+historical, non-current discussions. Hiding it restores the normalized saved
+snapshot and its dated, unverified-current status; only an absent snapshot
+uses the empty state. The regression covers both cached and absent snapshots.
+Focused feed and runtime UI tests pass 8/8, with syntax and diff checks passing.
+Exact-head hosted CI, independent review, guarded merge, deployed readback and
+physical Android acceptance remain separate; no live feed freshness or wallet
+credit is inferred. Next: verify the new head's CI and source review.

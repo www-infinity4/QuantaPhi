@@ -66,8 +66,20 @@
  let pending=false,live=[],archivedTopics=[],archiveShown=false,known=new Set(stored(SEEN,[]).map(String)),everLoaded=!!stored(SNAPSHOT,null),lastChecked=null;
  archiveToggle.addEventListener('click',()=>{
   archiveShown=!archiveShown;archiveToggle.textContent=archiveShown?'Hide older archive':'View older archive';
-  if(archiveShown)render(archivedTopics,false,undefined,true);
-  else render([],false,'No currently verified topics. Open the original forum for new posts, or choose View older archive for historical discussions.');
+  if(archiveShown){
+   render(archivedTopics,false,undefined,true);
+   status.textContent='Showing historical archived Radio Clubhouse discussions; these are not current live posts.';
+  }else{
+   const snapshot=stored(SNAPSHOT,null),recent=normalize(snapshot?.topics);
+   if(recent.length){
+    render(recent,false,undefined,true);
+    const checked=formatDate(new Date(snapshot.checkedAt).toString());
+    status.textContent='Live forum access unavailable. Showing the last previously retrieved forum discussions'+(checked?' ('+checked+')':'')+'. These are not confirmed current; the historical archive is hidden.';
+   }else{
+    render([],false,'No currently verified topics. Open the original forum for new posts, or choose View older archive for historical discussions.');
+    status.textContent='Live source unavailable. Archived discussions are hidden by default; checking again every 5 minutes.';
+   }
+  }
  });
  function actions(article,t){
   const buttons=add(article,make('div','rc-actions'));

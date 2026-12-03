@@ -68,6 +68,14 @@ test('Radio Clubhouse browser refresh, archive labels, pending rewards and BFCac
   await flush();
   assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['9']);
   assert.match(find(mount,'rc-status')[0].textContent,/previously retrieved/);
+  const cachedArchiveChoice=find(mount,'rc-archive-toggle')[0];
+  cachedArchiveChoice.listeners.click();
+  assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['448450']);
+  assert.match(find(mount,'rc-status')[0].textContent,/historical.*not.*current/i);
+  cachedArchiveChoice.listeners.click();
+  assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['9'],
+   'hiding archive restores the cached live snapshot');
+  assert.match(find(mount,'rc-status')[0].textContent,/previously retrieved/);
   // No verified live feed and no cached snapshot must not make a 2025
   // discussion look like the first/current Radio Clubhouse post.
   cache.delete('quantaphi:radio-clubhouse:latest:v1');
@@ -79,6 +87,10 @@ test('Radio Clubhouse browser refresh, archive labels, pending rewards and BFCac
   assert.equal(archiveChoice.hidden,false);
   archiveChoice.listeners.click();
   assert.deepEqual(find(mount,'rc-topic').map(x=>x.dataset.topicId),['448450']);
+  assert.match(find(mount,'rc-status')[0].textContent,/historical.*not.*current/i);
+  archiveChoice.listeners.click();
+  assert.equal(find(mount,'rc-topic').length,0);
+  assert.match(find(mount,'rc-status')[0].textContent,/hidden/i);
  }finally{
   for(const key of Object.keys(prior))Object.defineProperty(globalThis,key,{configurable:true,writable:true,value:prior[key]});
  }
