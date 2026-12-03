@@ -3,12 +3,222 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T22:34:15.190097Z",
+  "checked_at": "2026-12-03T23:01:58.841780Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "osani gayles",
+      "query": "mina kimes",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T22:40:00Z",
+      "related_news_urls": [
+        "https://www.catscratchreader.com/carolina-panthers-analysis/62688/the-optimist-one-week-at-a-time-deep-breaths",
+        "https://sports.yahoo.com/nfl/articles/could-panthers-too-elite-offense-120006702.html",
+        "https://bvmsports.com/2026/12/02/how-the-panthers-offense-was-different-vs-bucs/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3cy05TRfDQWBqKkcKaV1ViUaI7Qs9V5Adk05tXfeceIZzwl5eo4iRGyb62D8",
+      "image_credit": "Cat Scratch Reader",
+      "news": [
+        {
+          "url": "https://www.catscratchreader.com/carolina-panthers-analysis/62688/the-optimist-one-week-at-a-time-deep-breaths",
+          "title": "The Optimist: One week at a time, deep breaths.",
+          "publisher": "Cat Scratch Reader",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3cy05TRfDQWBqKkcKaV1ViUaI7Qs9V5Adk05tXfeceIZzwl5eo4iRGyb62D8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/could-panthers-too-elite-offense-120006702.html",
+          "title": "Could the Panthers Be Too Elite on Offense for Their Own Good?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVUGLMbwwtu7kr-fwatLj6gnpnC4GlDtCH3Vrj4XzikxOz9C9Wgd_g7jNX5Ss"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/02/how-the-panthers-offense-was-different-vs-bucs/",
+          "title": "How the Panthers’ offense was DIFFERENT vs Bucs",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTStFbIcSPiWC5Iw4jcJGYeJJ1DZ1Rg-xsRmIhD-yFUEfqEUYpSkAFuy1eT7Ac"
+        }
+      ]
+    },
+    {
+      "query": "julia roberts",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T22:40:00Z",
+      "related_news_urls": [
+        "https://people.com/julia-roberts-reveals-who-she-was-looking-forward-to-meeting-at-taylor-swift-wedding-12324912",
+        "https://www.eonline.com/news/1438567/julia-roberts-danny-moders-son-henry-gave-her-this-advice",
+        "https://ew.com/julia-roberts-reveals-guest-fangirled-over-at-taylor-swift-travis-kelce-wedding-12294632"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2UKdFDVxKsplEG_OuWt5OSxX33cn2KQ3RsiUa-VOIFBaY2QJUw1eP2DO2NQ8",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/julia-roberts-reveals-who-she-was-looking-forward-to-meeting-at-taylor-swift-wedding-12324912",
+          "title": "Julia Roberts Reveals the Guest She Was Most Looking Forward to Meeting at Taylor Swift’s Wedding",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2UKdFDVxKsplEG_OuWt5OSxX33cn2KQ3RsiUa-VOIFBaY2QJUw1eP2DO2NQ8"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438567/julia-roberts-danny-moders-son-henry-gave-her-this-advice",
+          "title": "Julia Roberts Reveals the Sweet Advice Son Henry Once Gave Her in Rare Comments",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWjI2qNdwFDvceVhsFyALKG8W1dE5EDmBC4CNdkOW-CyU6XZkgX8oU-0OOikE"
+        },
+        {
+          "url": "https://ew.com/julia-roberts-reveals-guest-fangirled-over-at-taylor-swift-travis-kelce-wedding-12294632",
+          "title": "Julia Roberts reveals the surprising guest she fangirled over at Taylor Swift and Travis Kelce’s wedding",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC1EVAcPbQRnLARIhC2HZyPdZKlj9DJO90-7W4C8I4j_gOEOiKM54YTFW04fU"
+        }
+      ]
+    },
+    {
+      "query": "ncaa volleyball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T22:40:00Z",
+      "related_news_urls": [
+        "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-regionals-live-updates-bracket-scores",
+        "https://247sports.com/college/nebraska/article/nebraska-volleyball-fdu-ncaa-tournament-preview-harper-murray-293841685/",
+        "https://www.espn.com/college-sports/story/_/id/50657094/2026-ncaa-womens-volleyball-tournament"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzI6_aP3h-9tamwol-GNIOkdJlWFhL27U5D9jTDg1Xk_kgR3YZYFXkNf4AXis",
+      "image_credit": "NCAA.com",
+      "news": [
+        {
+          "url": "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-regionals-live-updates-bracket-scores",
+          "title": "NCAA women’s volleyball regionals: Live updates, bracket, scores",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzI6_aP3h-9tamwol-GNIOkdJlWFhL27U5D9jTDg1Xk_kgR3YZYFXkNf4AXis"
+        },
+        {
+          "url": "https://247sports.com/college/nebraska/article/nebraska-volleyball-fdu-ncaa-tournament-preview-harper-murray-293841685/",
+          "title": "‘This is go time’: Unbeaten Huskers begin their NCAA Tournament march at Devaney",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdcJKme97X4RT581ePBNeRTSiTJGCKZM86oizfHNm3TR0Z_PUO3btpCtXyNzw"
+        },
+        {
+          "url": "https://www.espn.com/college-sports/story/_/id/50657094/2026-ncaa-womens-volleyball-tournament",
+          "title": "2026 NCAA women's volleyball: Bold predictions, sleeper picks and more",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5QpELbrtjZw7bCzRdTGVvD0D_porLmhaPq9CHoMgZZrMPmFLDYjpqkTlktu0"
+        }
+      ]
+    },
+    {
+      "query": "troy aikman",
       "approx_searches": "2000+",
+      "published_at": "2026-12-03T22:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/breaking-news/article/troy-aikman-to-leave-espn-following-super-bowl-lxi-220329349.html",
+        "https://www.bloomberg.com/news/articles/2026-12-03/troy-aikman-to-leave-espn-after-current-football-season",
+        "https://www.nytimes.com/athletic/7828879/2026/12/01/super-bowl-61-joe-buck-troy-aikman-espn-disney/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVrbeOpvq62CHYPLWWjl2B4wgkwSKL5sHtcUidAPFcrDesNz4DkojX2v8GTSM",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/troy-aikman-to-leave-espn-following-super-bowl-lxi-220329349.html",
+          "title": "Troy Aikman to leave ESPN following Super Bowl LXI",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVrbeOpvq62CHYPLWWjl2B4wgkwSKL5sHtcUidAPFcrDesNz4DkojX2v8GTSM"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/troy-aikman-to-leave-espn-after-current-football-season",
+          "title": "Troy Aikman to Leave ESPN After Current Football Season",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb4GOPxqNjCD1EG29zcYlbkmvR0H-MTAcQMt2WwC5zviQcRVfTc-TK5eGez1E"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7828879/2026/12/01/super-bowl-61-joe-buck-troy-aikman-espn-disney/",
+          "title": "With Joe Buck and Troy Aikman exiled, ESPN fumbled its Super Bowl plans - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh_uXZ4dipSV8ui6KeemUrNbNbiprs-fXg7ybeDJ9YiEB5YLKimi2PVvVwBwo"
+        }
+      ]
+    },
+    {
+      "query": "mika abdalla",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T22:30:00Z",
+      "related_news_urls": [
+        "https://people.com/off-campus-mika-abdalla-josh-heuston-abercrombie-fitch-holiday-campaign-12295835",
+        "https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/",
+        "https://www.cosmopolitan.com/entertainment/celebs/a74591396/mika-abdalla-josh-heuston-abercrombie-campaign/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4e6-n_1cxfT2-_07jbwxuO2JIwTGPqQK260S4FNghtaGWk2kMhHsdE6z3x6k",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/off-campus-mika-abdalla-josh-heuston-abercrombie-fitch-holiday-campaign-12295835",
+          "title": "‘Off Campus’ Stars Mika Abdalla and Josh Heuston Front Cozy Abercrombie & Fitch Holiday Campaign",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4e6-n_1cxfT2-_07jbwxuO2JIwTGPqQK260S4FNghtaGWk2kMhHsdE6z3x6k"
+        },
+        {
+          "url": "https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/",
+          "title": "Abercrombie & Fitch casts real-life ‘Off Campus’ couple for holiday campaign",
+          "publisher": "Marketing Dive",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZhv3DiqDKnoSoXDHWYCICMBzX8hJV4YMgXcrOkB-lFJgbPnA5S6Zck_oBbFw"
+        },
+        {
+          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74591396/mika-abdalla-josh-heuston-abercrombie-campaign/",
+          "title": "Mika Abdalla and Josh Heuston’s First Interview as a Couple Is Full of Sweet Holiday Details",
+          "publisher": "Cosmopolitan",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpoVVGGyww_lH5W7XM_TFjxmVaVZ3yjSQ_f4muUqbSB5fwBwwVd2RfBnOeXlM"
+        }
+      ]
+    },
+    {
+      "query": "mayor",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T22:20:00Z",
+      "related_news_urls": [
+        "https://komonews.com/news/local/search-for-new-seattle-police-chief-narrowed-to-3-candidates-who-are-they-law-enforcement-seattle-mayor-katie-wilson-crime",
+        "https://mynorthwest.com/mynorthwest-politics/seattle-police-chief-2/4307769",
+        "https://www.king5.com/article/news/politics/seattle-mayor-announces-finalists-in-search-for-new-police-chief/281-f50cb5cf-b483-493a-b4ad-6e50cc6b89e0"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu4HRb43K7vtCWCfsK-L7vU-CMrABCqpuM63EnpXXqmHnp5CtM_gkgEsi4aD4",
+      "image_credit": "KOMO",
+      "news": [
+        {
+          "url": "https://komonews.com/news/local/search-for-new-seattle-police-chief-narrowed-to-3-candidates-who-are-they-law-enforcement-seattle-mayor-katie-wilson-crime",
+          "title": "Mayor's search for new Seattle police chief narrowed to 3 candidates",
+          "publisher": "KOMO",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu4HRb43K7vtCWCfsK-L7vU-CMrABCqpuM63EnpXXqmHnp5CtM_gkgEsi4aD4"
+        },
+        {
+          "url": "https://mynorthwest.com/mynorthwest-politics/seattle-police-chief-2/4307769",
+          "title": "Seattle police chief search narrowed to 3 finalists",
+          "publisher": "MyNorthwest.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrD9MDb3myPi78xmfxnQVoR1uM3F5A7FiX0qc0ujcqyE2FylQ-aafp9e8tM3U"
+        },
+        {
+          "url": "https://www.king5.com/article/news/politics/seattle-mayor-announces-finalists-in-search-for-new-police-chief/281-f50cb5cf-b483-493a-b4ad-6e50cc6b89e0",
+          "title": "Seattle mayor announces finalists in search for new police chief",
+          "publisher": "KING5.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAsXa-isbJMdEyNYEnLos8pkrd-BXQBrNCrgUuYwNQXNJNNZ7HczZmGt4YUXI"
+        }
+      ]
+    },
+    {
+      "query": "osani gayles",
+      "approx_searches": "500+",
       "published_at": "2026-12-03T22:20:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/id/50668999/sources-recruit-osani-gayles-flips-alabama-washington",
@@ -42,37 +252,37 @@
       ]
     },
     {
-      "query": "dow jones industrial average",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-03T22:00:00Z",
+      "query": "religious order",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T22:10:00Z",
       "related_news_urls": [
-        "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-        "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470",
-        "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+        "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+        "https://www.cnn.com/2026/12/03/europe/vatican-sex-abuse-leo-teresa-intl",
+        "https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1qfv_0YuhCemaooNLvYGpncOjn8trJha1s6y8gUKq2pITML1dMqGgeUf5AZs",
-      "image_credit": "CNBC",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTv1YiHEV4n-f0YGfoXy-ctUCAcEZqSBLbgfA9V5VTnnWpMQCer-1rMxuC6hBc",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-          "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-          "publisher": "CNBC",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
+          "title": "Vatican Report on Religious Orders Warns of Endemic Abuse",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1qfv_0YuhCemaooNLvYGpncOjn8trJha1s6y8gUKq2pITML1dMqGgeUf5AZs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTv1YiHEV4n-f0YGfoXy-ctUCAcEZqSBLbgfA9V5VTnnWpMQCer-1rMxuC6hBc"
         },
         {
-          "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470",
-          "title": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
-          "publisher": "WSJ",
+          "url": "https://www.cnn.com/2026/12/03/europe/vatican-sex-abuse-leo-teresa-intl",
+          "title": "Vatican anti-abuse body accuses Catholic Church of ‘gaslighting’ victims",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWWUt0Us6M8k04hW-OIs7ePR4dgjHv1PseNC7Q2SfSvbhGnJtGZlb7ssqeXD8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTA0R6dBwhsevQwQhUjuxJsS_MpJZs2ohJRR-yglm_ueerhZGWBgkqDoD46Tls"
         },
         {
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html",
-          "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher amid crypto crash, Nvidia CEO Jensen Huang hearing",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html",
+          "title": "Protection of Minors: Third Safeguarding Report urges justice in truth",
+          "publisher": "Vatican News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5YkrMP1---RNBYLw_PHaVhNntlYakU1iI3qkAHn5DSclv8jSNnRzvHza2h2w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPRZ1QaHMFE8kDzaOBsxpBIhVEJO01AdzQDE8EVgIqc95DEI3RO8XxZWev954"
         }
       ]
     },
@@ -83,7 +293,7 @@
       "related_news_urls": [
         "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/",
         "https://walkoffame.com/press_releases/hollywood-chamber-of-commerce-to-honor-filmmaker-chris-columbus-with-star-on-the-hollywood-walk-of-fame/",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emma-watson-makes-rare-appearance-215826355.html"
+        "https://people.com/emma-watson-honors-harry-potter-director-chris-columbus-12326386"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp2blWzIUf2VgQEQGLdw-fAlC3xS3XZU5Gu2ENjImzcZDPZ7TGbXDQX5IjTvk",
       "image_credit": "Variety",
@@ -103,256 +313,46 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUsJtcq4PmvLDanb-bS2QX7ONoo2QIxnEOLvoQr0OnHSzaFTVwPZY1WZ1eK90"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emma-watson-makes-rare-appearance-215826355.html",
-          "title": "Emma Watson Makes Rare Appearance With Macaulay Culkin",
-          "publisher": "Yahoo",
+          "url": "https://people.com/emma-watson-honors-harry-potter-director-chris-columbus-12326386",
+          "title": "Emma Watson Gets Emotional Honoring Harry Potter Director Chris Columbus: ‘I Am Who I Am as an Actor Because of You’",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF5a__zC8KuTY5h-jjhLfoIGDy5-_FXf5yf57hujRR4sZuETF5PjDOo-FoEbg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7TYi_i6D7OT2luRBIOnToPwg9qyFCoLmdvkvG1AAMbdaMW2z00y8MAZ564VI"
         }
       ]
     },
     {
-      "query": "linda mcmahon",
-      "approx_searches": "200+",
+      "query": "dow jones industrial average",
+      "approx_searches": "2000+",
       "published_at": "2026-12-03T22:00:00Z",
       "related_news_urls": [
-        "https://thehill.com/homenews/education/6257619-education-department-title-ix-dei/",
-        "https://news.bloomberglaw.com/us-law-week/trumps-education-department-rescinds-dei-covid-19-guidance",
-        "https://conduitstreet.mdcounties.org/2026/12/03/us-education-department-rescinds-hundreds-of-guidance-documents-in-deregulation-initiative/"
+        "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+        "https://www.ksl.com/article/51649554/bitcoin-falls-sharply-while-us-stocks-swing-in-the-wake-of-nvidias-moves",
+        "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKOs3Yjj_HiPuSL4PnUUmWbkI_rP0WxE6C0voVQ1ALQtRknmH5k0k5fhYQKVc",
-      "image_credit": "The Hill",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5YkrMP1---RNBYLw_PHaVhNntlYakU1iI3qkAHn5DSclv8jSNnRzvHza2h2w",
+      "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://thehill.com/homenews/education/6257619-education-department-title-ix-dei/",
-          "title": "Education Department rescinds 118 ‘outdated’ memos, including Title IX guidance",
-          "publisher": "The Hill",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-135336408.html",
+          "title": "Stock market today: Dow, S&P 500, Nasdaq waver as crypto plunges amid encryption fears, Nvidia CEO Jensen Huang faces Senate hearing",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKOs3Yjj_HiPuSL4PnUUmWbkI_rP0WxE6C0voVQ1ALQtRknmH5k0k5fhYQKVc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5YkrMP1---RNBYLw_PHaVhNntlYakU1iI3qkAHn5DSclv8jSNnRzvHza2h2w"
         },
         {
-          "url": "https://news.bloomberglaw.com/us-law-week/trumps-education-department-rescinds-dei-covid-19-guidance",
-          "title": "Trump’s Education Department Rescinds DEI, Covid-19 Guidance",
-          "publisher": "Bloomberg Law News",
+          "url": "https://www.ksl.com/article/51649554/bitcoin-falls-sharply-while-us-stocks-swing-in-the-wake-of-nvidias-moves",
+          "title": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves",
+          "publisher": "KSL",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4wi_it6SixLuheQb627YBeyQ_II3qZYT78Wd9GXbcDH2-MJWEWGorESQ2Fzk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmdnBOkz2FG5w9wrWSdNbJQ4IFRy6sdfuiCT0ope_2yNs_xO1T-4zw7u1go0k"
         },
         {
-          "url": "https://conduitstreet.mdcounties.org/2026/12/03/us-education-department-rescinds-hundreds-of-guidance-documents-in-deregulation-initiative/",
-          "title": "US Education Department Rescinds Hundreds of Guidance Documents in Deregulation Initiative",
-          "publisher": "Conduit Street Blog",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+          "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmP7DsQLE-hXnXZCRJlYJ9-C0GkZKb1gXSu7I8DoZWfJ65bDr_oEPkLvE-dvw"
-        }
-      ]
-    },
-    {
-      "query": "percy jackson season 4 news",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T21:50:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66138979/?ref_=int_nwr_1",
-        "https://twaslnews1.twaslnews.com/8792793/",
-        "https://demokratis.co.id/en/percy-jackson-season-four-future"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqWkNhm0Ty5ljit0jSrcWQiKiD_WrLywmjwGoVyYOXZeoaUnrYOwPhbIyI3QM",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66138979/?ref_=int_nwr_1",
-          "title": "Percy Jackson & The Olympians Season 4 Fate Clarified By Disney+ Producer After Walker Scobell's Renewal Comments",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqWkNhm0Ty5ljit0jSrcWQiKiD_WrLywmjwGoVyYOXZeoaUnrYOwPhbIyI3QM"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/8792793/",
-          "title": "Percy Jackson Season 4 News: Silverstein Eyes What Comes Next",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-6w_q0az_fmq8UTpwCR-b-TBs5puNZwE4wiaz09s_EgfLY6R-y0wV0rMaOsg"
-        },
-        {
-          "url": "https://demokratis.co.id/en/percy-jackson-season-four-future",
-          "title": "Percy Jackson Producer Addresses Season 4 Future on Disney Plus",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb-Xz71FphIZNWEl_rTUpx806u_HPRFF5RBUOYUZ8uNabcyfcg36MfBu0EfvY"
-        }
-      ]
-    },
-    {
-      "query": "espn+",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T21:50:00Z",
-      "related_news_urls": [
-        "https://www.cabletv.com/sports/watch-fairfield-stags-womens-basketball",
-        "https://demokratis.co.id/en/fairfield-womens-basketball-streaming-schedule",
-        "https://www.nhl.com/flyers/video/12-3-phi-vs-nyi-pregame-travis-konecny-6409232569112"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx7wE9q7ToZ0zzr0mcdXxinDvn27zc61DVXsbk6U4qz3v8pTTjzjw_UZy6ngE",
-      "image_credit": "CableTV.com",
-      "news": [
-        {
-          "url": "https://www.cabletv.com/sports/watch-fairfield-stags-womens-basketball",
-          "title": "Watch Fairfield Women's Basketball: TV Schedule & Streaming",
-          "publisher": "CableTV.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx7wE9q7ToZ0zzr0mcdXxinDvn27zc61DVXsbk6U4qz3v8pTTjzjw_UZy6ngE"
-        },
-        {
-          "url": "https://demokratis.co.id/en/fairfield-womens-basketball-streaming-schedule",
-          "title": "Fairfield Sets Streaming Schedule for 2026-27 Womens Basketball",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRl7_aSXX25r90gx-4DoOCwfkqrlpEO1Yo6eENpH16i12bvQ-KIF_9pEMpDEoA"
-        },
-        {
-          "url": "https://www.nhl.com/flyers/video/12-3-phi-vs-nyi-pregame-travis-konecny-6409232569112",
-          "title": "12/3 PHI vs. NYI Pregame: Travis Konecny",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzbg4VOc6OA7YYyTBSsw1eGnAmoku_R2xSgRjKqX4X6G_tuMmsymiz-QjWHVM"
-        }
-      ]
-    },
-    {
-      "query": "doj dismisses minnesota protester cases",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T21:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/politics/justice-department/doj-drops-minnesota-ice-protester-cases-posted-social-media-pam-bondi-rcna612652",
-        "https://www.ms.now/rachel-maddow-show/maddowblog/bondi-protesters-rioters-minnesota-metro-surge-ice-dismissed",
-        "https://www.fox9.com/news/all-16-ice-assault-cases-touted-former-ag-bondi-set-dismissal"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZUXQRiBH4hLBN68CaL8uNwYKx2ubwyQcu0ONsWr6nBbZP_52_r9T-KzAveU0",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/politics/justice-department/doj-drops-minnesota-ice-protester-cases-posted-social-media-pam-bondi-rcna612652",
-          "title": "DOJ drops Minnesota ICE protester cases posted on social media by Pam Bondi",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZUXQRiBH4hLBN68CaL8uNwYKx2ubwyQcu0ONsWr6nBbZP_52_r9T-KzAveU0"
-        },
-        {
-          "url": "https://www.ms.now/rachel-maddow-show/maddowblog/bondi-protesters-rioters-minnesota-metro-surge-ice-dismissed",
-          "title": "Justice Department abandoning Minnesota ICE protester cases touted by Pam Bondi",
-          "publisher": "MS NOW",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXdgCoFbphgA3KLg4nAx0IjoOBNbS4D1FrNZTTDg6K-MnJItGfWkCPVEvZNZk"
-        },
-        {
-          "url": "https://www.fox9.com/news/all-16-ice-assault-cases-touted-former-ag-bondi-set-dismissal",
-          "title": "All 16 ICE assault cases touted by former AG Pam Bondi set for dismissal",
-          "publisher": "FOX 9 Minneapolis-St. Paul",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBj1l4T-nyXhxOlcPcOoGSNLllPvdvdI-91EQKuj2t00fEOX6oy9OLff_PPEk"
-        }
-      ]
-    },
-    {
-      "query": "beach hazards statement",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T21:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcbayarea.com/news/local/bay-area-weather-hazardous-waves-strong-winds-rain/4183463/",
-        "https://www.sfchronicle.com/weather-forecast/article/rain-storm-california-22557092.php",
-        "https://www.ocregister.com/2026/12/03/beach-hazards-statement-affecting-orange-county-coast-and-san-diego-county-coastal-areas-until-saturday-afternoon-2/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgNzADH2QULmQSRAA0Kcxxffek81kvIT8plf6KLgQmrKKxaqQPhOU6_8KdQgs",
-      "image_credit": "NBC Bay Area",
-      "news": [
-        {
-          "url": "https://www.nbcbayarea.com/news/local/bay-area-weather-hazardous-waves-strong-winds-rain/4183463/",
-          "title": "Hazardous waves, strong winds and rain expected across the Bay Area this week",
-          "publisher": "NBC Bay Area",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgNzADH2QULmQSRAA0Kcxxffek81kvIT8plf6KLgQmrKKxaqQPhOU6_8KdQgs"
-        },
-        {
-          "url": "https://www.sfchronicle.com/weather-forecast/article/rain-storm-california-22557092.php",
-          "title": "Bay Area to see sunshine and gusty winds — and then another storm looms",
-          "publisher": "San Francisco Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHsFOzdhtGFMtGKzngXrQIxeGvctV84h7O9ab3Oas2Ckr_eAPuwBtK03bJAw0"
-        },
-        {
-          "url": "https://www.ocregister.com/2026/12/03/beach-hazards-statement-affecting-orange-county-coast-and-san-diego-county-coastal-areas-until-saturday-afternoon-2/",
-          "title": "Beach hazards statement affecting Orange County Coast and San Diego County Coastal Areas until Saturday afternoon",
-          "publisher": "Orange County Register",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRN-PPzgWm8bl7SJ3Eg88N3yYFxgqmlyJMBtkz5RONG_IH09mo8r4q7Qi1rtv8"
-        }
-      ]
-    },
-    {
-      "query": "black mirror",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T21:40:00Z",
-      "related_news_urls": [
-        "https://creepycatalog.com/before-black-mirror-charlie-brooker-trapped-big-brother-contestants-inside-a-zombie-outbreak/",
-        "https://screenrant.com/black-mirror-dead-set-secret-episode/",
-        "https://www.usatoday.com/story/entertainment/music/2026/11/27/ariana-grande-petal-music-video-las-culturistas/92979874007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9hEvL_JQQdjXbSFwT7riwAOCBKplHNOhwjjAKQHOeE65gUkY01p3BOgf0R9Q",
-      "image_credit": "Creepy Catalog",
-      "news": [
-        {
-          "url": "https://creepycatalog.com/before-black-mirror-charlie-brooker-trapped-big-brother-contestants-inside-a-zombie-outbreak/",
-          "title": "Before Black Mirror, Charlie Brooker Trapped Big Brother Contestants Inside a Zombie Outbreak",
-          "publisher": "Creepy Catalog",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9hEvL_JQQdjXbSFwT7riwAOCBKplHNOhwjjAKQHOeE65gUkY01p3BOgf0R9Q"
-        },
-        {
-          "url": "https://screenrant.com/black-mirror-dead-set-secret-episode/",
-          "title": "Black Mirror Has A Secret Episode You Probably Haven't Seen",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwUgLeaxkRM9PzbQpnqa5m1P0w81T3jvaGTDrRCnlDkR9UGRugtRDfsLyWte8"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/music/2026/11/27/ariana-grande-petal-music-video-las-culturistas/92979874007/",
-          "title": "Ariana Grande 'wouldn't change a thing' despite 'Petal' video backlash",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwsTXXRdOkRai8FXBKI-B2N7Ct5V7ZCKVExO5Rxaqpr6iQ66X-kGYi1Ykh4gE"
-        }
-      ]
-    },
-    {
-      "query": "delta air lines route cuts",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T21:30:00Z",
-      "related_news_urls": [
-        "https://simpleflying.com/delta-cancels-20-routes/",
-        "https://news.delta.com/sea-you-singapore-delta-expands-pacific-new-nonstop-service",
-        "https://www.seattletimes.com/business/delta-launches-nonstop-flights-between-singapore-and-sea-tac/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2d8l66IbUvnGfST1OpjTrsJPc6SR9NRa7fB0YkUXJZ0gZah9dvchZGujkwfI",
-      "image_credit": "Simple Flying",
-      "news": [
-        {
-          "url": "https://simpleflying.com/delta-cancels-20-routes/",
-          "title": "Delta Air Lines Cancels 20 Routes: See Full List Now",
-          "publisher": "Simple Flying",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2d8l66IbUvnGfST1OpjTrsJPc6SR9NRa7fB0YkUXJZ0gZah9dvchZGujkwfI"
-        },
-        {
-          "url": "https://news.delta.com/sea-you-singapore-delta-expands-pacific-new-nonstop-service",
-          "title": "SEA you in Singapore: Delta expands into the Pacific with new nonstop service",
-          "publisher": "Delta News Hub",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhLlgVJ1eWdDxqfNXuHcSeQehf4xsTYU7iCFvH5l-LL1GVlzny92BjdhfYCFg"
-        },
-        {
-          "url": "https://www.seattletimes.com/business/delta-launches-nonstop-flights-between-singapore-and-sea-tac/",
-          "title": "Delta launches nonstop flights between Sea-Tac and a major Asian city",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9w__N9KyeZxLHhdd6jblxBG0XTb0PM1BgBor9IAhkzNG3ti2FThZdDslKAz8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-LyBA53eF-SA75c1av0z1GFMc2S-M9d4XwY_VDIVlEmOJ64ispzNv2Z8DLlg"
         }
       ]
     }
