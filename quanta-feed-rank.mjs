@@ -9,7 +9,7 @@ const bounded=n=>Number.isFinite(n)&&n>0?Math.min(5000,Math.floor(n)):0;
 export const cleanFeedState=raw=>{
  const r=raw&&typeof raw==='object'&&!Array.isArray(raw)?raw:{};
  const following=[...new Set((Array.isArray(r.following)?r.following:[]).filter(validId).slice(0,800))];
- const hidden=[...new Set((Array.isArray(r.hidden)?r.hidden:[]).filter(validId).slice(0,800))];
+ const hidden=[...new Set([...(Array.isArray(r.hidden)?r.hidden:[]),...(Array.isArray(r.muted)?r.muted:[])].filter(validId).slice(0,800))];
  const interests=[...new Set((Array.isArray(r.interests)?r.interests:[]).filter(x=>typeof x==='string'&&DEPARTMENTS.some(d=>d.id===x&&!['all','healthcare','adult'].includes(x))).slice(0,15))];
  const counts={},viewed={},transitions={};
  for(const [key,val] of Object.entries(r.counts||{}).slice(0,900))if(validId(key)&&bounded(val))counts[key]=bounded(val);
@@ -166,6 +166,24 @@ export const toggleInterest=(state,department)=>({
 export const toggleFollowing=(state,id)=>({...state,following:(state.following||[]).includes(id)?
  state.following.filter(x=>x!==id):[...state.following,id]});
 
+/* A visitor's explicit rejection outranks old engagement, category matching and
+ * authenticated Quant weights. No shared source card or other visitor is changed. */
+export function muteCard(state,id){
+ if(!validId(id))return state;
+ const counts={...(state.counts||{})},viewed={...(state.viewed||{})};
+ delete counts[id];delete viewed[id];
+ const transitions={};
+ for(const [from,edges] of Object.entries(state.transitions||{})){
+  if(from===id)continue;
+  const kept=Object.fromEntries(Object.entries(edges||{}).filter(([to])=>to!==id));
+  if(Object.keys(kept).length)transitions[from]=kept;
+ }
+ return {...state,counts,viewed,transitions,
+  lastUsed:state.lastUsed===id?'':state.lastUsed,
+  hidden:[...new Set([...(state.hidden||[]),id])].slice(-800)};
+}
+export const unmuteCard=(state,id)=>({...state,hidden:(state.hidden||[]).filter(x=>x!==id)});
+
 /* Separate verified visitor choices from monotonically merged navigation.
  * Prevent a stale impression or rerender from silently erasing Follow/Hide. */
 function stored(storage){
@@ -180,14 +198,15 @@ function confirmed(storage,next){
  }catch{return {ok:false,state:cleanFeedState({})}}
 }
 export function commitFeedPreference(storage,kind,id=''){
- if(!storage||!['follow','hide','interest','restore'].includes(kind)||
-  (['follow','hide'].includes(kind)&&!validId(id))||
+ if(!storage||!['follow','hide','interest','restore','restore-one'].includes(kind)||
+  (['follow','hide','restore-one'].includes(kind)&&!validId(id))||
   (kind==='interest'&&!DEPARTMENTS.some(d=>d.id===id&&!['all','healthcare','adult'].includes(id))))
   return {ok:false,state:cleanFeedState({}),followed:false};
  const old=stored(storage);if(!old.ok)return {...old,followed:false};
  const next=kind==='follow'?toggleFollowing(old.state,id):
-  kind==='hide'?hideFeedCard(old.state,id):
+  kind==='hide'?muteCard(old.state,id):
   kind==='interest'?toggleInterest(old.state,id):
+  kind==='restore-one'?unmuteCard(old.state,id):
   {...old.state,hidden:[]};
  const result=confirmed(storage,next);
  return {...result,followed:result.state.following.includes(id)};
@@ -208,11 +227,13 @@ export function saveNavigationProgress(storage,progress){
  const latest=stored(storage);if(!latest.ok)return latest;
  const older=cleanFeedState(progress);
  const newOpen=older.lastUsed&&(older.counts[older.lastUsed]||0)>(latest.state.counts[older.lastUsed]||0);
- return confirmed(storage,cleanFeedState({...latest.state,
+ let next=cleanFeedState({...latest.state,
   counts:maxCounters(latest.state.counts,older.counts),
   viewed:maxCounters(latest.state.viewed,older.viewed),
   transitions:maxTransitions(latest.state.transitions,older.transitions),
   lastUsed:(older.advance>latest.state.advance||newOpen)?older.lastUsed:latest.state.lastUsed,
   advance:Math.max(latest.state.advance,older.advance)
- }));
+ });
+ for(const id of next.hidden)next=muteCard(next,id);
+ return confirmed(storage,next);
 }
