@@ -3,27 +3,27 @@ issue: 1315
 project: "QuantaPhi Quant feed/ads and privacy"
 source_requests:
   - https://github.com/www-infinity4/QuantaPhi/issues/1315
-state: implementing
-dot: "🔴"
+state: review_pending
+dot: "🟡"
 progress_percent: 24
 progress_basis: "Issue scoped, no independently accepted product, partner grant, payout or email send; Explainable in-app ranking, sponsor disclosure, consented metrics and zero unrelated wallet mutation"
-sessions_spent: 4
+sessions_spent: 5
 sessions_remaining_estimate: unknown
-agent: "ChatGPT issue scoping, no coordinator lease"
+agent: "Copilot PR #1820 integration, no coordinator lease"
 lease_id: null
 lease_expires_at: null
 task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
 branch: feat/media-star-fred-launcher-otc-featured-20261107
-head_sha: pending-final-checkpoint
+head_sha: ffb7c7d
 pr: 1820
 tests: [test/essentials-live-cards.test.mjs, test/essentials-companion-cards.test.mjs, test/essentials-cards.browser.spec.mjs]
 merged: false
 deployed: false
 live_verified: false
-blocker: "External provider qualification and/or account-specific delegated permissions not yet verified"
-next_action: "Check exact-head PR #1820 interactive-card CI and Android-width source links, then review merge/deploy eligibility; do not claim live until readback"
+blocker: "Exact-head CI and independent release review pending; provider qualification, deployment and Android acceptance not verified"
+next_action: "Inspect PR #1820 exact-head CI and independently review the integrated source before any merge or release"
 ---
 
 # TICKET-1315: QuantaPhi Quant feed/ads and privacy
@@ -68,6 +68,12 @@ GitHub issue created during the owner-request scoping session; checkpoint staged
 - All three cards have distinct directions / drug-facts descriptions and manufacturer URLs, existing on-card Share/Collect/Follow/Build and mobile image fallback.
 - TDD: added failing new-card assertions before the new records (all three IDs absent from source); expanded Node and mobile browser CI. Exact-head CI and actual Android acceptance pending. No live deploy, paid ad rights or partner authorization claimed.
 - Preserved original #1315 privacy/ads goals; eight cards do not complete the full 50-state/promotional/ranking backlog.
+
+## December 3, 2026 · PR #1820 main integration
+- Merged main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` into feature head `c0e2f9cbe25c7873424c7719e4d744ac4c82975b` in merge `ffb7c7d`; kept main's relocated single Oracle viewer and department controls, the Fred launcher, and all five medicine shortcuts.
+- Local Node 22 checks: requested and artist-radio tests 36/36; interactive-card workflow source tests 187/187; retail 20/20; ShopPhi 21/21; Media Star 27/27; freshness 7/7; original-card contract passed. Existing 360px Chromium Fred/medicine tests initially found a hidden Follow selector; repaired the test to use the source card's own Follow button and reran 6/6 successfully. Added the Fred script to the existing workflow path filter.
+- Prior `c0e2f9c` site-integrity run was canceled during the public-page scan, not a recorded assertion failure. New exact-head CI, root review, PR merge, deployment, actual X listening and physical Android acceptance remain separate and unverified.
+- Payment-ready contract v2 remains fail-closed, including Next owner previews while readiness is absent; no wallet, credit, spend or deployment action was performed. No coordinator lease claimed. The 24% issue-wide estimate remains unchanged: these source checks are not an accepted ranking/ad pilot.
 
 ## November 8, 2026 CT · Quant event ingestion source stage
 

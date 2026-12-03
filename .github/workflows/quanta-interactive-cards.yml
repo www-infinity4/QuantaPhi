@@ -76,6 +76,7 @@ on:
       - 'essentials-quick-cards.mjs'
       - 'essentials-quick-cards.css'
       - 'quick-fred-spaces.css'
+      - 'fred-spaces-radio.js'
       - 'test/fred-media-star-quick-launcher.test.mjs'
       - 'test/fred-media-star-quick.browser.spec.mjs'
       - 'test/essentials-live-cards.test.mjs'

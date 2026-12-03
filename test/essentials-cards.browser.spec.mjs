@@ -81,7 +81,10 @@ test('new companion cards use the existing Following tab without any independent
  await page.goto(base+'/?card=band-aid-hydro-seal-10ct',{waitUntil:'domcontentloaded'});
  const deck=page.locator('#oracleCardDeck'),stage=deck.locator('#oracleCardStage');
  await expect(stage).toHaveAttribute('data-switchboard-id','band-aid-hydro-seal-10ct',{timeout:20000});
- await deck.locator('#oracleCardFollow').click();
+ const follow=stage.locator('.qec-card .qec-actions .qca-toolbar [data-action="follow"]');
+ await expect(deck.locator('#oracleCardFollow')).toBeHidden();
+ await expect(follow).toBeVisible();
+ await follow.click();
  await deck.getByRole('tab',{name:'Following'}).click();
  await expect(deck.locator('#oracleCardChooser option[value="source-band-aid-hydro-seal-10ct"]')).toHaveCount(1);
  const over=await page.evaluate(()=>document.documentElement.scrollWidth-window.innerWidth);
