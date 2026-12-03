@@ -180,6 +180,66 @@ const reviewedLinks=[{
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
  contentBoundary:'general-media'
 }
+ ,{
+ videoId:'rMNS9oNCL3s',title:"The Shires - Daddy's Little Girl",
+ sourceUrl:'https://www.youtube.com/watch?v=rMNS9oNCL3s',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ contentBoundary:'general-media'
+}
+,{
+ videoId:'G2B1dFuhtfY',title:'We Adopted Another Baby!',
+ sourceUrl:'https://www.youtube.com/watch?v=G2B1dFuhtfY',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ contentBoundary:'general-media'
+}
+,{
+ videoId:'bDZam9unNYk',title:'YouTube video bDZam9unNYk (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=bDZam9unNYk',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
+,{
+ videoId:'yMLadAyHNFo',title:'YouTube video yMLadAyHNFo (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=yMLadAyHNFo',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
+,{
+ videoId:'uvqqCjk_aXs',title:'YouTube video uvqqCjk_aXs (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=uvqqCjk_aXs',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
+,{
+ videoId:'9gIP_e-wM6E',title:'YouTube video 9gIP_e-wM6E (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=9gIP_e-wM6E',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
+,{
+ videoId:'GPN7ZPXHR4g',title:'YouTube video GPN7ZPXHR4g (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=GPN7ZPXHR4g',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
+,{
+ videoId:'lx2C0wK2pak',title:'YouTube video lx2C0wK2pak (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=lx2C0wK2pak',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+},
+{
+ videoId:'_0T9WJ3ekWU',title:'YouTube video _0T9WJ3ekWU (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=_0T9WJ3ekWU',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
+,{
+ videoId:'DL6EKfSqOa4',title:'YouTube video DL6EKfSqOa4 (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=DL6EKfSqOa4',
+ observedAt:'2026-11-24',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
 ];
 export function validateOwnerYouTubeLink(row){
  if(!row||typeof row!=='object')return false;
