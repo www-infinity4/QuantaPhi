@@ -18,15 +18,17 @@ function applyPresentation(){
 applyPresentation();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)applyPresentation()});
 // If the page remains open across midnight, change it during the same session.
-let clock;
+let clock=null;
 function startPresentationClock(){
   applyPresentation();
-  if(clock===undefined) clock=window.setInterval(applyPresentation,60_000);
+  if(clock!==null)return;
+  clock=window.setInterval(applyPresentation,60_000);
 }
 function stopPresentationClock(){
-  if(clock!==undefined){window.clearInterval(clock);clock=undefined;}
+  if(clock===null)return;
+  window.clearInterval(clock);
+  clock=null;
 }
 startPresentationClock();
-// BFCache keeps the document alive after pagehide: restart on pageshow.
 window.addEventListener('pagehide',stopPresentationClock);
 window.addEventListener('pageshow',startPresentationClock);
