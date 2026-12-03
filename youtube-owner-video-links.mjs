@@ -221,6 +221,18 @@ const reviewedLinks=[{
  sourceUrl:'https://www.youtube.com/watch?v=lx2C0wK2pak',
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
  titleVerified:false,contentBoundary:'general-media'
+},
+{
+ videoId:'_0T9WJ3ekWU',title:'YouTube video _0T9WJ3ekWU (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=_0T9WJ3ekWU',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
+}
+,{
+ videoId:'DL6EKfSqOa4',title:'YouTube video DL6EKfSqOa4 (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=DL6EKfSqOa4',
+ observedAt:'2026-11-24',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
 }
 ,{
  videoId:'NY6p4G9zjd8',title:'YouTube video NY6p4G9zjd8 (title unverified)',
