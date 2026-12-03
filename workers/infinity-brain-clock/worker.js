@@ -507,7 +507,8 @@ export class BrainClock extends DurableObject{
    // claim, dependencies, lease and age policy are checked below as before.
    const rows=await readRunnerQueue(this.env.WORK_DB,{
     ownerHash:this.env.WRITER_OWNER_HASH,order:'newest',
-    requestedTicketId:requested?.ticketId||''
+    requestedTicketId:requested?.ticketId||'',
+    storage:this.ctx.storage,purpose:'claim-runner'
    });
    let malformedGraphs=0;
    const candidates=(rows.results||[]).flatMap(ticket=>{
@@ -938,7 +939,7 @@ export class BrainClock extends DurableObject{
  async reconcilePendingWork(){
   const now=Date.now(),summary={recovered:0,stale:0,conflicts:0};
   let checkedPublication=false;
-  const rows=await readRunnerQueue(this.env.WORK_DB,{ownerHash:this.env.WRITER_OWNER_HASH,order:'oldest'});
+  const rows=await readRunnerQueue(this.env.WORK_DB,{ownerHash:this.env.WRITER_OWNER_HASH,order:'oldest',storage:this.ctx.storage,purpose:'recover-stale'});
   for(const row of rows.results||[]){
    let context;try{context=JSON.parse(row.context_json)}catch{continue}
    let changed=false,recovered=0,stale=0;
@@ -988,7 +989,7 @@ export class BrainClock extends DurableObject{
   if(Number(await this.ctx.storage.get('deferred-recovery-next-at')||0)>now)
    return {state:'recovery_cooldown'};
   await this.ctx.storage.put('deferred-recovery-next-at',now+DEFERRED_REVIEW_INTERVAL_MS);
-  const rows=await readRunnerQueue(this.env.WORK_DB,{ownerHash:this.env.WRITER_OWNER_HASH,order:'oldest'});
+  const rows=await readRunnerQueue(this.env.WORK_DB,{ownerHash:this.env.WRITER_OWNER_HASH,order:'oldest',storage:this.ctx.storage,purpose:'deferred-recover'});
   for(const row of rows.results||[]){
    let context;try{context=JSON.parse(row.context_json)}catch{continue}
    for(const job of context.color_jobs||[]){
@@ -1064,7 +1065,8 @@ export class BrainClock extends DurableObject{
   const requested=await this.ctx.storage.get('requested-next-job');
   const rows=await readRunnerQueue(this.env.WORK_DB,{
    ownerHash:this.env.WRITER_OWNER_HASH,order:'oldest',
-   requestedTicketId:requested?.ticketId||''
+   requestedTicketId:requested?.ticketId||'',
+   storage:this.ctx.storage,purpose:'dispatch-retry'
   });
   const candidates=(rows.results||[]).flatMap(ticket=>{let context;try{context=JSON.parse(ticket.context_json||'{}')}catch{return []}const jobs=Array.isArray(context.color_jobs)?context.color_jobs:[];return jobs.map(job=>({ticket,jobs,job}))});
   sortCandidates(candidates,requested);

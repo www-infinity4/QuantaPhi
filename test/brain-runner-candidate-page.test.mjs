@@ -91,6 +91,41 @@ test('a database read failure does not silently become an empty, apparently comp
  await assert.rejects(readRunnerQueue(db,{ownerHash:'owner-A'}),/D1 unavailable/);
 });
 
+test('bounded windows rotate through every owner ticket beyond the page cap',async()=>{
+ const {DatabaseSync}=await import('node:sqlite');
+ const sql=new DatabaseSync(':memory:');
+ try{
+  sql.exec('CREATE TABLE work_tickets (id TEXT PRIMARY KEY,owner_hash TEXT,status TEXT,context_json TEXT,request TEXT,created_at INTEGER)');
+  const owner='a'.repeat(64),other='b'.repeat(64);
+  const insert=sql.prepare('INSERT INTO work_tickets VALUES(?,?,?,?,?,?)');
+  for(let i=0;i<650;i++)
+   insert.run('IW-'+String(i).padStart(5,'0'),owner,'blocked','{"kind":"robot-directions"}','Synthetic task',Math.floor(i/3));
+  insert.run('FOREIGN',other,'ready','{"kind":"robot-directions"}','Synthetic task',999);
+  insert.run('MALFORMED',owner,'ready','{','Synthetic task',999);
+  let reads=0;
+  const db={prepare(query){return {bind(...args){return {
+   async all(){reads++;return {results:sql.prepare(query).all(...args)};},
+   async first(){return sql.prepare(query).get(...args)||null;}
+  };}};}};
+  for(const [order,purpose] of [['newest','claim-runner'],['oldest','recover-stale'],['oldest','deferred-recover'],['oldest','dispatch-retry']]){
+   const state=new Map(),seen=new Set();
+   const storage={get:async key=>state.get(key),put:async(key,value)=>state.set(key,value)};
+   for(let wake=0;wake<8;wake++){
+    reads=0;
+    const page=await readRunnerQueue(db,{ownerHash:owner,order,storage,purpose});
+    assert.equal(page.scanLimited,true,'overflow must remain visible');
+    assert.ok(page.results.length<=500);
+    assert.ok(reads<=6,'four normal pages plus at most two rotating reads');
+    assert.equal(new Set(page.results.map(row=>row.id)).size,page.results.length);
+    assert.ok(page.results.every(row=>row.id!=='FOREIGN'&&row.id!=='MALFORMED'));
+    page.results.forEach(row=>seen.add(row.id));
+   }
+   assert.equal(seen.size,650,purpose+' must reach the full backlog across wakes');
+  }
+  assert.equal(sql.prepare('SELECT COUNT(*) AS n FROM work_tickets').get().n,652,'discovery never rewrites or deletes owner history');
+ }finally{sql.close();}
+});
+
 test('all four signed Brain recovery paths use owner-partitioned paging instead of burying recent errors',async()=>{
  const {readFile}=await import('node:fs/promises');
  const worker=await readFile(new URL('../workers/infinity-brain-clock/worker.js',import.meta.url),'utf8');
@@ -102,9 +137,11 @@ test('all four signed Brain recovery paths use owner-partitioned paging instead 
     worker.indexOf('async directGithub',start);
   assert.ok(end>start,'method region '+method);
   assert.match(worker.slice(start,end),/readRunnerQueue\(this\.env\.WORK_DB/);
+  assert.match(worker.slice(start,end),/storage:this\.ctx\.storage,purpose:/);
  }
  const claim=worker.slice(worker.indexOf("if(path==='/runner/claim')"),worker.indexOf("if(path==='/runner/event')"));
  assert.match(claim,/readRunnerQueue\(this\.env\.WORK_DB/);
+ assert.match(claim,/storage:this\.ctx\.storage,purpose:'claim-runner'/);
  assert.equal((worker.match(/readRunnerQueue\(this\.env\.WORK_DB/g)||[]).length,4);
 });
 
