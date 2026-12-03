@@ -64,12 +64,13 @@ export function applyAvatarActivity(previous,event){
   // observed. A new chat, another ticket or model text must not attach itself.
   if(event.type!=='job_step'||event.ticketId!==state.ticketId||
     event.repository!==state.repository||event.source!=='owner_ticket_snapshot'||
-    !STATUS.has(event.status)||!RUNNER_PHASES.has(event.runnerPhase))return state;
+    !STATUS.has(event.status)||(event.runnerPhase!==undefined&&!RUNNER_PHASES.has(event.runnerPhase)))return state;
   const stage=clean(event.stage);
   if(!stage)return state;
   const step=clean(event.runnerJob,48);
   const url=evidenceUrl(event.runUrl,event.repository);
-  const key=['step',step,event.runnerPhase,stage,url].join(':');
-  return append(state,{key,stage,phase:PHASES[event.runnerPhase],
+  const phaseName=event.runnerPhase??event.status;
+  const key=['step',step,phaseName,stage,url].join(':');
+  return append(state,{key,stage,phase:PHASES[phaseName],
     status:event.status,url,source:'owner_ticket_snapshot'});
 }
