@@ -49,3 +49,11 @@ Canonical issue: https://github.com/www-infinity4/QuantaPhi/issues/1701
 - No claim about the Android device being infected, Google being responsible, actual phone remediation, global site safety, revenue/payout changes or all external content isolation.
 - A dark/black screen is not effective against OS-level malware, screen capture or physical cameras. Require server-side authenticated data access, not client-side obscurity.
 - Do not bypass owner APK security hold, change wallet, merge into production or grant access based solely on these source tests.
+
+
+## 2026-12-03 · Owner-authorized PR reconciliation
+
+- Session `review-wallet-media/1702-20261203`, state `source_tested` pending exact updated-head CI and independent root review; overall acceptance percentage and remaining sessions unknown.
+- Reconciled the single unfinished-work INDEX conflict with main `b7e84ca5bbb2fbe3da36abfc20f0d1cef15b502c`, preserving all current rows and the existing #1701 entry. No frame, wallet, credential or Bubbles embed policy was weakened.
+- Source security regressions are rerun on the reconciled tree; results recorded in the PR session comment. No coordinator lease/fence is claimed and no production deployment or real Android acceptance has been performed.
+- Next executable action: independent review and exact updated-head GitHub CI, then an owner-authorized guarded source merge. Deployment/header/browser readback remains separate.
