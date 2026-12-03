@@ -5,7 +5,7 @@ import {summarizeGate,mountBubblesSigninGate} from '../bubbles-signin-gate.mjs';
 import {cloudflareAdapter} from '../workers/bubbles-connections/providers.mjs';
 
 test('both real authorizations must be server-confirmed before gate says ready',()=>{
- const valid={ready:true,providers:{
+ const valid={ok:true,walletVerified:true,ready:true,providers:{
   github:{configured:true,connected:true,permissionsApproved:true,label:'gh-account'},
   cloudflare:{configured:true,connected:true,permissionsApproved:true,label:'cf-account',missingActions:[]}
  }};
@@ -16,7 +16,7 @@ test('both real authorizations must be server-confirmed before gate says ready',
  assert.equal(result.state,'ready');
 });
 test('browser content cannot turn a disconnected or unconfigured provider into a valid connection',()=>{
- const misconfigured={ready:true,providers:{
+ const misconfigured={ok:true,walletVerified:true,ready:true,providers:{
   github:{configured:false,connected:true,permissionsApproved:true,label:'unverified'},
   cloudflare:{configured:true,connected:true,permissionsApproved:false,missingActions:['projects.build']}
  }};
@@ -57,7 +57,7 @@ test('main Bubbles gate resumes Android OAuth after same-window navigation',()=>
  assert.match(source,/Finishing sign-in/);
 });
 
-function mountedGate(t,payload,{startFails=false,walletMissing=false,oauthReturn=null,oauthProvider='cloudflare',googleRecovery=false,cloudflareRecovery=false,chat=false,failOnSecondSession=false}={}){
+function mountedGate(t,payload,{startFails=false,walletMissing=false,walletServiceDown=false,sessionError=null,oauthReturn=null,oauthProvider='cloudflare',googleRecovery=false,cloudflareRecovery=false,chat=false,failOnSecondSession=false}={}){
  const ids=chat?['chatBubblesSigninGate','chatBubblesSigninStatus','chatBubblesGithubSignIn',
   'chatBubblesCloudflareSignIn','chatBubblesGithubStatus','chatBubblesCloudflareStatus',
   'chatBubblesGithubCard','chatBubblesCloudflareCard','chatBubblesRetrySignInCheck',
@@ -81,6 +81,8 @@ function mountedGate(t,payload,{startFails=false,walletMissing=false,oauthReturn
   const body=options.body?JSON.parse(options.body):null;calls.push({path,body});
   if(path==='/session'){
    sessionReads++;
+   if(walletServiceDown)return Response.json({ok:false,error:'wallet_validation_unavailable'},{status:503});
+   if(sessionError)return Response.json({ok:false,error:sessionError},{status:503});
    if(failOnSecondSession&&sessionReads===2)throw Error('temporary_offline');
    return Response.json({ok:true,walletVerified:payload?.walletVerified===true});
   }
@@ -112,11 +114,32 @@ function mountedGate(t,payload,{startFails=false,walletMissing=false,oauthReturn
  t.after(()=>{globalThis.fetch=original;});
  return {controller:mountBubblesSigninGate({root,host,prefix:chat?'chat':''}),get:root.getElementById,calls,popups};
 }
-const partialGate=()=>({ready:false,providers:{
+const partialGate=()=>({ok:true,walletVerified:true,ready:false,providers:{
  github:{configured:true,connected:true,permissionsApproved:true},
  cloudflare:{configured:true,connected:false,permissionsApproved:false,scopeSetupRequired:true,
   authorizationActions:['account.read','projects.build','ledger.read']}
 }});
+
+test('D1 service errors do not falsely instruct a new Cloudflare login or reveal a recovery prompt',async t=>{
+ const ui=mountedGate(t,partialGate(),{sessionError:'d1_read_limit_exceeded'});
+ await new Promise(setImmediate);
+ assert.equal(ui.get('bubblesSigninGate').dataset.ready,'false');
+ assert.match(ui.get('bubblesSigninStatus').textContent,/account.*unavailable|could not check/i);
+ assert.doesNotMatch(ui.get('bubblesSigninStatus').textContent,/tap sign in|sign in with Cloudflare|start a new sign-in/i);
+ assert.equal(ui.get('bubblesRecoverWallet').hidden,true);
+ assert.equal(ui.get('bubblesCloudflareSignIn').hidden,true,'Outage must not promote an unnecessary new OAuth action');
+ assert.equal(ui.get('bubblesGithubSignIn').hidden,true,'Outage must not suggest reconnecting GitHub either');
+ assert.equal(ui.calls.some(call=>call.path==='/start'),false);
+});
+
+test('wallet service outages do not instruct a signed-in visitor to start new StarQuest or Cloudflare authorization',async t=>{
+ const ui=mountedGate(t,partialGate(),{walletServiceDown:true});
+ await new Promise(setImmediate);
+ assert.equal(ui.get('bubblesSigninGate').dataset.ready,'false');
+ assert.match(ui.get('bubblesSigninStatus').textContent,/wallet verification.*temporarily unavailable/i);
+ assert.doesNotMatch(ui.get('bubblesSigninStatus').textContent,/tap sign in|sign in with StarQuest/i);
+ assert.equal(ui.calls.some(call=>call.path==='/start'),false);
+});
 
 test('inline chat mounts its real IDs and replaces pending controls with actionable sign-in',async t=>{
  const ui=mountedGate(t,partialGate(),{walletMissing:true,chat:true});
@@ -346,7 +369,7 @@ test('Bubbles chat and Account Connections share the current Google and Cloudfla
  for(const content of [source,html])
   assert.match(content,/bubbles-signin-gate\.mjs\?v=20261106-google-multi-cloudflare-full8/);
  assert.match(gate,/bubbles-connections-gate\.mjs\?v=20261106-google-multi-cloudflare-full8/);
- assert.match(html,/bubbles-ai\.js\?v=20261108-native-bubbles3/);
+ assert.match(html,/bubbles-ai\.js\?v=20261128-direct-engineering1/);
 });
 
 test('Cloudflare account list is authoritative for a verified wallet if the permission gate returns stale connection state',()=>{
@@ -413,4 +436,89 @@ test('transient status failure does not falsely sign out a previously verified C
  assert.equal(ui.calls.some(x=>x.path==='/start'),false,'do not restart OAuth on a failed status check');
  await ui.controller.refresh(); // healthy readback restores server-confirmed state
  assert.match(ui.get('bubblesConnectionSummary').textContent,/✅ Cloudflare signed in/);
+});
+
+test('server-confirmed Cloudflare connection overrides an outdated disconnected gate record',()=>{
+ const expiresAt=Date.now()+60*60*1000;
+ const payload={ok:true,walletVerified:true,accountsVerified:true,ready:false,
+  accountRecords:[{provider:'cloudflare',status:'connected',expiresAt,label:'Cloudflare account'}],
+  providers:{github:{configured:true,connected:true,permissionsApproved:true},
+   cloudflare:{configured:false,connected:false,permissionsApproved:false,scopeSetupRequired:true}}
+ };
+ const summary=summarizeGate(payload);
+ assert.equal(summary.providers.cloudflare.configured,true,'Verified account is evidence of an existing connection');
+ assert.equal(summary.providers.cloudflare.connected,true);
+ assert.equal(summary.providers.cloudflare.label,'Cloudflare account');
+ assert.equal(summary.providers.cloudflare.approved,false,'Sign-in never implies project permissions');
+ assert.equal(summary.signedIn,true);
+ assert.equal(summary.ready,false);
+});
+
+test('unverified wallet payload never grants a GitHub or Cloudflare connected badge',()=>{
+ const untrusted={ok:false,walletVerified:false,ready:true,providers:{
+  github:{configured:true,connected:true,permissionsApproved:true},
+  cloudflare:{configured:true,connected:true,permissionsApproved:true}
+ }};
+ const gate=summarizeGate(untrusted);
+ assert.equal(gate.walletVerified,false);
+ assert.equal(gate.providers.github.connected,false);
+ assert.equal(gate.providers.cloudflare.connected,false);
+ assert.equal(gate.providers.github.approved,false);
+ assert.equal(gate.providers.cloudflare.approved,false);
+ assert.equal(gate.ready,false);
+});
+
+test('owner chat reconnect uses current verified headers, not the original settled ready promise',async()=>{
+ const source=readFileSync(new URL('../bubbles-ai.js',import.meta.url),'utf8');
+ const match=source.match(/async function connectOwner\(\)\{[\s\S]*?\n\}\n\/\/ Provider OAuth changes/);
+ assert.ok(match,'actual owner connect function present');
+ const fn=match[0].replace(/\n\/\/ Provider OAuth changes$/,'');
+ const harness=new Function('bridge',`const window={QuantaBrainOwner:bridge,dispatchEvent(){}};
+ const embedded=false,nativeOverlay=false,repositoryCatalogComplete=true;
+ let ownerHeaders=null,ownerReady=false;
+ const workButton={},ownerMode={},workStatus={};
+ const syncOwnerIdentity=()=>{},persistChat=()=>{},sharedMemory=()=>{},checkSharedVoiceStatus=()=>{};
+ const CustomEvent=class {};
+ ${fn}
+ return async()=>{await connectOwner();return {ownerHeaders,ownerReady}};`);
+ const first={Authorization:'Bearer synthetic-old'},current={Authorization:'Bearer synthetic-new'};
+ assert.deepEqual(await harness({ready:Promise.resolve(first),currentHeaders:()=>current})(),{ownerHeaders:current,ownerReady:true});
+ assert.deepEqual(await harness({ready:Promise.resolve(first),currentHeaders:()=>null})(),{ownerHeaders:null,ownerReady:false});
+ assert.deepEqual(await harness({ready:Promise.resolve(current)})(),{ownerHeaders:current,ownerReady:true});
+ let release;const pending=new Promise(resolve=>{release=resolve});
+ let latest=null;
+ const reconnect=harness({ready:pending,currentHeaders:()=>latest})();
+ latest=current;release(first);
+ assert.deepEqual(await reconnect,{ownerHeaders:current,ownerReady:true});
+});
+
+
+test('legacy Android WebView can check stored wallet candidates without AbortSignal.timeout',async()=>{
+ const source=readFileSync(new URL('../cloud-wallet-client.js',import.meta.url),'utf8');
+ const start=source.indexOf('const ENDPOINT=');
+ const end=source.indexOf('function hasAccountProfile()');
+ const fakeEntries=new Map([['starquest_ledger_device_v1:owner','sq_'+'a'.repeat(40)],['starquest_ledger_device_v1:other','sq_'+'b'.repeat(40)]]);
+ const storage={get length(){return fakeEntries.size},key:i=>[...fakeEntries.keys()][i],getItem:k=>fakeEntries.get(k)||null,setItem:(k,v)=>fakeEntries.set(k,v)};
+ const calls=[];
+ const fetcher=async(url,options)=>{calls.push(options);return {ok:true,json:async()=>({ok:true,state:{username:options.headers.authorization.endsWith('a')?'owner':'not-other'}})}};
+ const resolve=new Function('localStorage','fetch','AbortSignal','AbortController','setTimeout','clearTimeout',source.slice(start,end)+'\nreturn resolveDeviceToken;')(storage,fetcher,{},AbortController,setTimeout,clearTimeout);
+ assert.equal(await resolve(),'sq_'+'a'.repeat(40));
+ assert.equal(calls.length,2);
+ assert.ok(calls.every(c=>c.signal instanceof AbortSignal));
+ fakeEntries.set('starquest_session',JSON.stringify({key:'missing'}));
+ assert.equal(await resolve(),'');
+ assert.equal(calls.length,2,'selected missing account cannot fall back to another account');
+});
+
+
+test('failed optional provider callback never labels a verified Bubbles wallet unconnected',async t=>{
+ const ui=mountedGate(t,partialGate(),{oauthReturn:'failed'});
+ await new Promise(setImmediate);
+ const status=ui.get('bubblesSigninStatus').textContent;
+ assert.match(status,/Cloudflare.*authorization error/i);
+ assert.match(status,/Unified Wallet is verified/i);
+ assert.doesNotMatch(status,/Your Bubbles account is not connected|Your account remains unverified/i);
+ assert.equal(ui.get('bubblesSigninGate').dataset.ready,'false');
+ assert.equal(ui.get('bubblesSigninGate').hidden,true);
+ assert.equal(ui.calls.some(c=>c.path==='/start'),false);
 });
