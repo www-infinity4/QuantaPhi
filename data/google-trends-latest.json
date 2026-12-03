@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T09:37:48.745102Z",
+  "checked_at": "2026-12-03T10:02:04.469153Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "gas prices",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T09:50:00Z",
+      "related_news_urls": [
+        "https://calmatters.org/environment/2026/12/california-sues-pilot-gas-prices/",
+        "https://www.sfgate.com/politics/article/newsom-buffett-pilot-travel-22561102.php",
+        "https://abcnews.com/Business/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584213"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbE4gzRoGQIex_xSSqGxE8VbGmDK8NrJuPP9Ett2AQAvaxh09AfMLGN_IJwK0",
+      "image_credit": "CalMatters",
+      "news": [
+        {
+          "url": "https://calmatters.org/environment/2026/12/california-sues-pilot-gas-prices/",
+          "title": "California says a Berkshire Hathaway company, rigged gas prices in 2023. Now it's suin",
+          "publisher": "CalMatters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbE4gzRoGQIex_xSSqGxE8VbGmDK8NrJuPP9Ett2AQAvaxh09AfMLGN_IJwK0"
+        },
+        {
+          "url": "https://www.sfgate.com/politics/article/newsom-buffett-pilot-travel-22561102.php",
+          "title": "Newsom says Californians lost millions after Warren Buffett took over Pilot Travel Centers",
+          "publisher": "SFGATE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZNDqiZ0QXWo2ic2wkn_ZWpH_E-HqL9j3CnwhUQJ3yTkzl3puEvzPj6Jzs0Po"
+        },
+        {
+          "url": "https://abcnews.com/Business/wireStory/truck-stop-company-pilot-drove-california-gas-prices-138584213",
+          "title": "Truck stop company Pilot drove up California gas prices, state says",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQShEhBDdeQ9t0ozDCAYQAEItvxALCKt15I7p8tWE3GTOcwYr7rD4AzmDtPyHg"
+        }
+      ]
+    },
+    {
+      "query": "比特币",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T09:30:00Z",
+      "related_news_urls": [
+        "https://emwap.eastmoney.com/a/202612033946518419.html",
+        "https://www.jiemian.com/article/15405479.html",
+        "https://www.coindesk.com/zh/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3AvPKrRm6tGfjyXlGDZg9Nqqq3uXB_Tjk4s7ZJI7RQFVetJj2vLYQRJwyO6c",
+      "image_credit": "东方财富",
+      "news": [
+        {
+          "url": "https://emwap.eastmoney.com/a/202612033946518419.html",
+          "title": "刚刚！比特币大跳水，13万人爆仓",
+          "publisher": "东方财富",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3AvPKrRm6tGfjyXlGDZg9Nqqq3uXB_Tjk4s7ZJI7RQFVetJj2vLYQRJwyO6c"
+        },
+        {
+          "url": "https://www.jiemian.com/article/15405479.html",
+          "title": "加密货币集体跳水！比特币跌破5.7万美元，超13.8万人爆仓",
+          "publisher": "Jiemian.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDyNyDOuCKULcPhw0PGeAE67D9fRRKR9E4Pp7O-P0_u9RGxyQTCtrz7ED4nwc"
+        },
+        {
+          "url": "https://www.coindesk.com/zh/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+          "title": "比特币在6万美元附近剧烈震荡，英伟达面临审查令AI板块反弹受阻",
+          "publisher": "CoinDesk",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzUebQ5K6hO9lEb_oSjbR9w_Ods2R45TRnXuhYwaIv-DxKSDWfygTyOBnEaBs"
+        }
+      ]
+    },
     {
       "query": "radar",
       "approx_searches": "100+",
@@ -73,6 +143,41 @@
           "publisher": "Fightful",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUyGr-yd_h6OMMWQjUCFB5SeLhzBMBNdUoCOzXrBT5o_W9f2qzp74Itcz6NAE"
+        }
+      ]
+    },
+    {
+      "query": "石油",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T08:50:00Z",
+      "related_news_urls": [
+        "https://m.sohu.com/a/1109149528_121175516?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "https://tradersunion.com/zh/news/market-voices/show/4496969-oil-price-forecast-reality/",
+        "https://www.moomoo.com/hant/news/post/1006244013"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsOvjYCZCFeMyUYyNcnza-OyZM-oX6OjpRwJWlyuUdcBdGVlh5Td9tjZD9s_A",
+      "image_credit": "Sohu",
+      "news": [
+        {
+          "url": "https://m.sohu.com/a/1109149528_121175516?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "Rystad Energy警告称2027年原油市场将有500万桶/日的盈余",
+          "publisher": "Sohu",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsOvjYCZCFeMyUYyNcnza-OyZM-oX6OjpRwJWlyuUdcBdGVlh5Td9tjZD9s_A"
+        },
+        {
+          "url": "https://tradersunion.com/zh/news/market-voices/show/4496969-oil-price-forecast-reality/",
+          "title": "IEA预测供应过剩，油价上涨5%，Anas Alhajji指出",
+          "publisher": "Traders Union",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGzt2x5KSqPuq1Ij4fu-HGLptwxMDHD0RLMMV8tWCyi1GKH1_06I3Cv5VDOW8"
+        },
+        {
+          "url": "https://www.moomoo.com/hant/news/post/1006244013",
+          "title": "能源結構預警：明年油市或過剩，部分產油國需減產",
+          "publisher": "Moomoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgkj24bFCIgvKBAwSEh4Zr6cQNgWzD-xMKq77icNSY0ofD-XVZnokpZB0E6ec"
         }
       ]
     },
@@ -160,7 +265,7 @@
       "news": [
         {
           "url": "https://www.cnn.com/2026/12/02/science/esa-gaia-milky-way-map",
-          "title": "New map of the Milky Way reveals billions of stars and possible planets in unprecedented detail",
+          "title": "Astronomers unveil unprecedented map of the Milky Way",
           "publisher": "CNN",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_PG3MGUcVZyzkUyS8yNTiskr0jHPpYIGG2AkFY3_ZCru-FXtSfIxjAChh8aY"
@@ -248,111 +353,6 @@
           "publisher": "Robinhood",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcVF3P4CeeGMMfd7GEQcSYjCRSjLZt3d5CZUI9uCgf42sghe9hM-OfEoCi_5E"
-        }
-      ]
-    },
-    {
-      "query": "schools",
-      "approx_searches": "100+",
-      "published_at": "2026-12-03T07:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html",
-        "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-        "https://www.politico.com/news/2026/12/02/trump-school-meal-overhaul-01190327"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREp2n15ZJujm4ZL9HvVUZZRYzg3yU7ADzGDND6Rlpdvjpjhm4lWgVumLmz7AU",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html",
-          "title": "How the Trump Administration’s Plans Could Shake Up School Meals",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREp2n15ZJujm4ZL9HvVUZZRYzg3yU7ADzGDND6Rlpdvjpjhm4lWgVumLmz7AU"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
-          "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQik3pVqfGfWvgyc0AF44dOA1VWM-qrPs8d34nNgcinWHpDACgt0zxhGOEQXp4"
-        },
-        {
-          "url": "https://www.politico.com/news/2026/12/02/trump-school-meal-overhaul-01190327",
-          "title": "Trump administration proposes school meal overhaul",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz_NBUJCvFo_9_sSKN-bvFVQVSl6tSxShiHTWYnBraINHiyd2bf-j9CQU3a3U"
-        }
-      ]
-    },
-    {
-      "query": "cloudflare stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T07:10:00Z",
-      "related_news_urls": [
-        "https://seekingalpha.com/article/4973975-cloudflare-my-2027-cybersecurity-pick-rating-upgrade",
-        "https://www.tradingview.com/news/zacks:94891b50c094b:0-can-large-customer-growth-sustain-cloudflare-s-revenue-momentum/",
-        "https://www.theglobeandmail.com/investing/markets/stocks/NET/pressreleases/9062550/cloudflare-rubrik-okta-tenable-and-a10-networks-stocks-trade-up-what-you-need-to-know/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzY-L9zav0Cj0qnwE1Sx7owjEvVE1N7nYqrQbgUxdeuEucU2CHK-CpYr3YAuE",
-      "image_credit": "Seeking Alpha",
-      "news": [
-        {
-          "url": "https://seekingalpha.com/article/4973975-cloudflare-my-2027-cybersecurity-pick-rating-upgrade",
-          "title": "Cloudflare: My 2027 Cybersecurity Pick (Rating Upgrade)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzY-L9zav0Cj0qnwE1Sx7owjEvVE1N7nYqrQbgUxdeuEucU2CHK-CpYr3YAuE"
-        },
-        {
-          "url": "https://www.tradingview.com/news/zacks:94891b50c094b:0-can-large-customer-growth-sustain-cloudflare-s-revenue-momentum/",
-          "title": "Can Large-Customer Growth Sustain Cloudflare's Revenue Momentum?",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
-        },
-        {
-          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NET/pressreleases/9062550/cloudflare-rubrik-okta-tenable-and-a10-networks-stocks-trade-up-what-you-need-to-know/",
-          "title": "Cloudflare, Rubrik, Okta, Tenable, and A10 Networks stocks trade up, what you need to know",
-          "publisher": "The Globe and Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Jkwt0ZjHYY341_Z3pMwyOQXYY7QkRd7PV4JIShQTj1_lFfTEhfxSBkxasq4"
-        }
-      ]
-    },
-    {
-      "query": "coachella lawsuit walmart trademark infringement",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T07:10:00Z",
-      "related_news_urls": [
-        "https://www.nwahomepage.com/news/walmart-news/coachella-music-festival-suing-walmart-over-alleged-copyright-infringement-on-merchandise/",
-        "https://www.sfgate.com/sf-culture/article/coachella-sues-walmart-22561217.php",
-        "https://www.musicbusinessworldwide.com/coachella-sues-walmart-for-trademark-infringement-over-unlicensed-festival-merch/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXf55HPJzlm4z2wyucnlKCdJR0xIvhrejo9T3U2cvRCX8f9LMW9WDzW_BcnMY",
-      "image_credit": "KNWA FOX24",
-      "news": [
-        {
-          "url": "https://www.nwahomepage.com/news/walmart-news/coachella-music-festival-suing-walmart-over-alleged-copyright-infringement-on-merchandise/",
-          "title": "Coachella music festival suing Walmart over alleged copyright infringement on merchandise",
-          "publisher": "KNWA FOX24",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXf55HPJzlm4z2wyucnlKCdJR0xIvhrejo9T3U2cvRCX8f9LMW9WDzW_BcnMY"
-        },
-        {
-          "url": "https://www.sfgate.com/sf-culture/article/coachella-sues-walmart-22561217.php",
-          "title": "Coachella sues Walmart",
-          "publisher": "SFGATE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRdNwUfFMQuTtwY-0hQmi8reRN94CG5iHycsUNY4P2MuYIW3unPQoOMXdHuhs"
-        },
-        {
-          "url": "https://www.musicbusinessworldwide.com/coachella-sues-walmart-for-trademark-infringement-over-unlicensed-festival-merch/",
-          "title": "Coachella sues Walmart for trademark infringement over unlicensed festival merch",
-          "publisher": "Music Business Worldwide",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMjGSwSQnVdcXXvaDLxXGrnGqTO_OZv-RaiTi-A1xdPCoEQheGyjRwqwhBicc"
         }
       ]
     }
