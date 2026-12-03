@@ -834,7 +834,7 @@ export function historicalCartRecall(text){
  const q=String(text||'').slice(0,2500);
  const historical=/\b(?:our|my|old|older|original|previous|historical|legacy)\b/i.test(q);
  const specific=/\b(?:mongoose\.os|c13b0|cardci)\b/i.test(q)&&/\b(?:carts?|scripts?|python|mongoose)\b/i.test(q);
- const explicitLookup=/\b(?:search(?:\s+(?:the\s+)?web|\s+google|\s+online)|google\s+search|find\s+online|browse\s+the\s+web)\b/i.test(q);
+ const explicitLookup=/\b(?:search|google|browse|look\s+up|find\s+online|latest\s+(?:information|updates)|weather|forecast|temperature|rain|snow|wind|humid|chilly|coat|jacket|umbrella|outside|outdoors|news|headlines|resonan\w*|inductance|capacitance|henr(?:y|ies)|farads?|oscillat\w*|organic\s+comput\w*|benchmark|mcp\s+tools?)\b/i.test(q);
  const exactSource=/https?:\/\/|(?:^|\s)[a-z0-9_.-]+\/[a-z0-9_.-]+\/(?:blob|tree)\//i.test(q);
  return historical&&specific&&!explicitLookup&&!exactSource;
 }
@@ -992,6 +992,5 @@ export default {async fetch(request,env,ctx){
  }catch{/* A wallet outage must not erase a completed source/tool result. */}
  return result;
 }};
-
 
 

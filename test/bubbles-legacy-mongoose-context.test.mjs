@@ -37,6 +37,8 @@ test('historical C13b0 carts are answered from bounded project context before se
  assert.equal(historicalCartRecall('Can you find the latest weather?'),false);
  assert.equal(historicalCartRecall('Search the web for historical mongoose carts'),false);
  assert.equal(historicalCartRecall('Our old C13b0 cart scripts: browse the web for updated documentation'),false);
+ assert.equal(historicalCartRecall('For our old C13b0 cart scripts, please search for recent documentation on the web'),false);
+ assert.equal(historicalCartRecall('Our old C13b0 cart scripts: should I bring a jacket in Albia Iowa today?'),false);
  assert.equal(historicalCartRecall('Read https://github.com/www-infinity4/C13b0/blob/main/README.md to compare to our older cart scripts'),false);
  assert.equal(historicalCartRecall('Explain Mongoose ODM for MongoDB'),false);
 });
@@ -61,4 +63,52 @@ test('historical cart chat uses bounded context without a speculative tool recei
 test('explicit source requests retain their registered tools',()=>{
  assert.equal(chooseTool('Bubbles, read README.md in GitHub repository www-infinity4/QuantaPhi'),'github.read_file');
  assert.equal(chooseTool('Search the web for historical mongoose carts'),'web.search');
+});
+test('embedded cart documentation search uses the semantic search receipt',async()=>{
+ let selections=0,searches=0;
+ const env={AI:{run:async(_model,options)=>{
+  if(options.tools){
+   selections++;
+   return {choices:[{message:{tool_calls:[{function:{name:'web_search',arguments:JSON.stringify({query:'C13b0 cart documentation'})}}]}}]};
+  }
+  return {response:'The public search found documentation; the old private scripts remain unverified.'};
+ }},SEARCH:{fetch:async()=>{
+  searches++;
+  return Response.json({results:[{title:'Documentation',url:'https://example.com/docs',content:'Public documentation'}]});
+ }}};
+ const request=new Request('https://bubbles-tools.marvaseater.workers.dev/v1/assist',{method:'POST',
+  headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+  body:JSON.stringify({request:'For our old C13b0 cart scripts, please search for recent documentation on the web.',mcp:true})});
+ const result=await (await worker.fetch(request,env)).json();
+ assert.equal(selections,1);
+ assert.equal(searches,1);
+ assert.equal(result.receipt.tool,'web.search');
+ assert.equal(result.receipt.status,'complete');
+});
+test('cart context does not suppress a separate semantic weather request',async()=>{
+ const original=globalThis.fetch;
+ let selections=0,fetches=0;
+ globalThis.fetch=async url=>{
+  fetches++;
+  return Response.json(String(url).includes('geocoding-api')?
+   {results:[{name:'Albia',admin1:'Iowa',country:'United States',latitude:41.0267,longitude:-92.8053}]}:
+   {current:{temperature_2m:42,apparent_temperature:37,weather_code:2,wind_speed_10m:11,time:'2026-10-20T15:00'},
+    daily:{temperature_2m_max:[49],temperature_2m_min:[36],precipitation_probability_max:[15]},
+    timezone:'America/Chicago',timezone_abbreviation:'CDT'});
+ };
+ try{
+  const env={AI:{run:async(_model,options)=>{
+   assert.ok(options.tools);
+   selections++;
+   return {choices:[{message:{tool_calls:[{function:{name:'weather_current',arguments:JSON.stringify({location:'Albia, Iowa'})}}]}}]};
+  }}};
+  const request=new Request('https://bubbles-tools.marvaseater.workers.dev/v1/assist',{method:'POST',
+   headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+   body:JSON.stringify({request:'Our old C13b0 cart scripts: should I bring a jacket in Albia Iowa today?',mcp:true})});
+  const result=await (await worker.fetch(request,env)).json();
+  assert.equal(selections,1);
+  assert.equal(fetches,2);
+  assert.equal(result.receipt.tool,'weather.current');
+  assert.equal(result.receipt.status,'complete');
+ }finally{globalThis.fetch=original}
 });
