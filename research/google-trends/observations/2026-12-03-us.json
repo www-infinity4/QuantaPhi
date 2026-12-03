@@ -3,17 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T13:36:11.523041Z",
+  "checked_at": "2026-12-03T14:02:13.855111Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "caitlin clark",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T13:40:00Z",
+      "related_news_urls": [
+        "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/02/lexie-hull-talks-caitlin-clark-indiana-fever-forta-cosmetics-forbes-30-under-30/93056952007/",
+        "https://sports.yahoo.com/wnba/articles/caitlin-clark-most-team-spirit-002928981.html",
+        "https://www.newsbreak.com/sky-tv-364082122/5040740703929-caitlin-clark-lexie-hull-s-funniest-moment-indiana-fever-shortsvideo"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT97os3Ye6yUNxG4-qKL4aTZRHtDlq1M6vEQoMRJP2IQYiqcpKF519Xv1lfzlk",
+      "image_credit": "IndyStar",
+      "news": [
+        {
+          "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/02/lexie-hull-talks-caitlin-clark-indiana-fever-forta-cosmetics-forbes-30-under-30/93056952007/",
+          "title": "Lexie Hull calls Caitlin Clark a 'ride-or-die Fever girl,' her best friend on Fever",
+          "publisher": "IndyStar",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT97os3Ye6yUNxG4-qKL4aTZRHtDlq1M6vEQoMRJP2IQYiqcpKF519Xv1lfzlk"
+        },
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/caitlin-clark-most-team-spirit-002928981.html",
+          "title": "Caitlin Clark Has Most 'Team Spirit' According to Lexie Hull",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZexRqEHZuqNMvmJUMdcJzst5FisBItS_F6m8Xr4eP-QcvTxeo7Zsk4RdVsOo"
+        },
+        {
+          "url": "https://www.newsbreak.com/sky-tv-364082122/5040740703929-caitlin-clark-lexie-hull-s-funniest-moment-indiana-fever-shortsvideo",
+          "title": "Caitlin Clark & Lexie Hull’s FUNNIEST Moment! 😂🏀 Indiana Fever #shortsvideo",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT49yLW9ICbbYYN3c7RLvy7znuFiLWoI6CKvvoXn0s3J1MJxKdneu2Ib-HZCcY"
+        }
+      ]
+    },
+    {
+      "query": "sony ps5 firmware update 14.40",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T13:40:00Z",
+      "related_news_urls": [
+        "https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues",
+        "https://en.gamegpu.com/news/igry/sony-vypustila-dekabrskoe-obnovlenie-proshivki-dlya-playstation-5-i-ps5-pro",
+        "https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-live-now-with-even-more-security-fixes"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmcGjr6GDUSrZYTXsD5JG2nk5Xw-5upaN3yC9JiWChJ8gBGUOx0mQYSQNWJk",
+      "image_credit": "IGN",
+      "news": [
+        {
+          "url": "https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues",
+          "title": "Yet Another PS5 System Software Update Goes Live as Sony's War on Jailbreaks Continues",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmcGjr6GDUSrZYTXsD5JG2nk5Xw-5upaN3yC9JiWChJ8gBGUOx0mQYSQNWJk"
+        },
+        {
+          "url": "https://en.gamegpu.com/news/igry/sony-vypustila-dekabrskoe-obnovlenie-proshivki-dlya-playstation-5-i-ps5-pro",
+          "title": "Sony has released the December firmware update for the PlayStation 5 and PS5 Pro.",
+          "publisher": "GameGPU",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHdbzRV-UVKE18GobewcpJ5msdnddvr-1PwKgoaIREQiOdfWiHdkXG9KmLfX8"
+        },
+        {
+          "url": "https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-live-now-with-even-more-security-fixes",
+          "title": "New PS5 Firmware Update Live Now with Even More Security Fixes",
+          "publisher": "Push Square",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRbGpi5TGRzEFz84QF91kB4KbcFuKLxoGOggPkA3JbuHfU2bSb7rHW9B7HSgs"
+        }
+      ]
+    },
+    {
+      "query": "putin",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T13:40:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
+        "https://www.theguardian.com/world/2026/dec/03/ukraine-war-briefing-third-tanker-of-russian-diesel-allowed-under-trump-deal-shifts-away-from-us",
+        "https://www.yahoo.com/news/politics/articles/president-trump-fuel-gift-vladimir-122740015.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh2adjm_K2yQCBS13dKxtLvhamK8tUzixjSXLyGowlyl4LrUEZLDJTpZoDc1o",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
+          "title": "Russian diesel tankers blocked from New Jersey port as governor calls Trump's deal with Putin illegal",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh2adjm_K2yQCBS13dKxtLvhamK8tUzixjSXLyGowlyl4LrUEZLDJTpZoDc1o"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/03/ukraine-war-briefing-third-tanker-of-russian-diesel-allowed-under-trump-deal-shifts-away-from-us",
+          "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdvhmRmQhkiUMwbufD7uKlXVAcIFsFkpR14jRTC4gJem09OwROINkj9hHyVxE"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/president-trump-fuel-gift-vladimir-122740015.html",
+          "title": "President Trump’s Fuel Gift to Vladimir Putin Ends in Inevitable Humiliating Mess",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXl-hg-Cd8X-wJVuPsrd6-TEKaOjeeMSA0NsJ25m39Jk9LIt_epuZxWPeQGuA"
+        }
+      ]
+    },
+    {
+      "query": "nrlw",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T13:40:00Z",
+      "related_news_urls": [
+        "https://www.parraeels.com.au/news/2026/12/03/parramatta-eels-extends-partnership-with-actronair/",
+        "https://www.weeklytimesnow.com.au/affiliates/kayo/rising-nrlw-star-elise-simpson-under-investigation-over-grooming-allegations/news-story/d5b81cb7e2163edf5f1277eaab5c9936",
+        "https://www.canberratimes.com.au/story/9398399/raiders-nrlw-winger-elise-simpson-faces-grooming-allegations/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5w2jt-P-v_Rbzguo3Wzb1xb_wY1uYYuHzs-sMU1rmwaBPGRjzFho6e48Uffc",
+      "image_credit": "Parramatta Eels",
+      "news": [
+        {
+          "url": "https://www.parraeels.com.au/news/2026/12/03/parramatta-eels-extends-partnership-with-actronair/",
+          "title": "Parramatta Eels extends partnership with ActronAir",
+          "publisher": "Parramatta Eels",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5w2jt-P-v_Rbzguo3Wzb1xb_wY1uYYuHzs-sMU1rmwaBPGRjzFho6e48Uffc"
+        },
+        {
+          "url": "https://www.weeklytimesnow.com.au/affiliates/kayo/rising-nrlw-star-elise-simpson-under-investigation-over-grooming-allegations/news-story/d5b81cb7e2163edf5f1277eaab5c9936",
+          "title": "NRLW star investigated over grooming claims",
+          "publisher": "The Weekly Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlwlsF4N9pvzP5EuRmvpX6KPHrP8YlYn1wD1oll_GX8L7LhiQJj5FTA1Ev9JQ"
+        },
+        {
+          "url": "https://www.canberratimes.com.au/story/9398399/raiders-nrlw-winger-elise-simpson-faces-grooming-allegations/",
+          "title": "Canberra Raiders player accused of grooming high school student",
+          "publisher": "The Canberra Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDTJe4Zi-UmNnZvRmd9wsMWFSTiVcBXIzTka68-yP3N_fPEKxmrivVAADluSQ"
+        }
+      ]
+    },
+    {
+      "query": "mattie parker",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T13:40:00Z",
+      "related_news_urls": [
+        "https://www.fox4news.com/news/fort-worth-mayor-mattie-parker-will-not-seek-fourth-term-2027",
+        "https://www.cbsnews.com/texas/news/fort-worth-mayor-mattie-parker-will-not-seek-reelection-fourth-term/",
+        "https://www.nbcdfw.com/news/local/fort-worth-mayor-mattie-parker-wont-run-for-reelection/4113662/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMNbWJ2oOWfwpHNv5cqY8u3FMbH3uaq5fBvE_wnZ1Uxqs9bb5U_F9tfnZ_4OY",
+      "image_credit": "FOX 4 News Dallas-Fort Worth",
+      "news": [
+        {
+          "url": "https://www.fox4news.com/news/fort-worth-mayor-mattie-parker-will-not-seek-fourth-term-2027",
+          "title": "Fort Worth Mayor Mattie Parker will not seek fourth term in 2027",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMNbWJ2oOWfwpHNv5cqY8u3FMbH3uaq5fBvE_wnZ1Uxqs9bb5U_F9tfnZ_4OY"
+        },
+        {
+          "url": "https://www.cbsnews.com/texas/news/fort-worth-mayor-mattie-parker-will-not-seek-reelection-fourth-term/",
+          "title": "Fort Worth Mayor Mattie Parker will not seek fourth term",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlSeAO1zn_KE5aSJRPhEHqk-mD_f3r1F6tTaFFyvKGskHa6G5TLkqqqUEnUgk"
+        },
+        {
+          "url": "https://www.nbcdfw.com/news/local/fort-worth-mayor-mattie-parker-wont-run-for-reelection/4113662/",
+          "title": "Fort Worth Mayor Mattie Parker won't run for reelection",
+          "publisher": "NBC 5 Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOA-hQ1k4P5TOJVNvxc3ePQ_FucTVgHemlZGDPxt22OrLkXhN5kJPtL-vv-j4"
+        }
+      ]
+    },
+    {
+      "query": "glacier",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T13:30:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/body-gold-ring-found-glacier-70-years-switzerland/",
+        "https://www.the-sun.com/news/17393572/mummified-body-gold-ring-inscription/",
+        "https://www.bignewsnetwork.com/news/279481542/pudu-robotics-pudu-d5-joins-scientific-expedition-to-a-glacier-in-china"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkH1WoFiTlQnO9cmndb0XRgxgc4uORcPeMyrDwnlfVwh6XsIhZJRmTQzTY2ZQ",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/body-gold-ring-found-glacier-70-years-switzerland/",
+          "title": "Mummified body wearing gold ring found trapped in glacier for 70 years in Switzerland",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkH1WoFiTlQnO9cmndb0XRgxgc4uORcPeMyrDwnlfVwh6XsIhZJRmTQzTY2ZQ"
+        },
+        {
+          "url": "https://www.the-sun.com/news/17393572/mummified-body-gold-ring-inscription/",
+          "title": "Mystery of mummified body found trapped in glacier for 70 years in Swiss Alps",
+          "publisher": "The Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0-vsEEa4yMQi742tlCN5Fqmp63U-r_GoUUyXKtj0jbuaUi3w4nRV8mSBbGnw"
+        },
+        {
+          "url": "https://www.bignewsnetwork.com/news/279481542/pudu-robotics-pudu-d5-joins-scientific-expedition-to-a-glacier-in-china",
+          "title": "Pudu Robotics' PUDU D5 Joins Scientific Expedition to a Glacier in China",
+          "publisher": "Big News Network.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSL9EJzU4Gg1dQ7OuoXsUKILdvPPEIHEouiTnoSuM8meR_3Gi8iMIUnqKth87Y"
+        }
+      ]
+    },
+    {
+      "query": "mariska hargitay",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T13:30:00Z",
+      "related_news_urls": [
+        "https://www.aarp.org/entertainment/celebrities/mariska-hargitay-profile/",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/mariska-hargitay-says-she-had-170537742.html",
+        "https://people.com/mariska-hargitay-ptsd-whole-childhood-car-crash-mom-jayne-mansfield-12289835"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvxctc7QeMwIYLqYqnTnIhpFuvMOeyuHud2XScej_bh7gj9UX41wsdfw6JUGA",
+      "image_credit": "AARP",
+      "news": [
+        {
+          "url": "https://www.aarp.org/entertainment/celebrities/mariska-hargitay-profile/",
+          "title": "Mariska Hargitay Is Finally Unleashed",
+          "publisher": "AARP",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvxctc7QeMwIYLqYqnTnIhpFuvMOeyuHud2XScej_bh7gj9UX41wsdfw6JUGA"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/mariska-hargitay-says-she-had-170537742.html",
+          "title": "Mariska Hargitay says she had PTSD into early 50s after mom Jayne Mansfield’s car crash",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfEU2OzKyoKAvQGE9u7DK1d65W_E-Ylyi9YJUuGaKxy3n7k0M0c9TrbObMp5U"
+        },
+        {
+          "url": "https://people.com/mariska-hargitay-ptsd-whole-childhood-car-crash-mom-jayne-mansfield-12289835",
+          "title": "Mariska Hargitay Had PTSD into Her 50s After Surviving Crash That Killed Mom Jayne Mansfield",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtw5EiOSK8eTLdblkg5Jo_XmKPSpJEygVSe6g5-m84ULyIGpKvR-SHkvRM9ys"
+        }
+      ]
+    },
+    {
+      "query": "jeff bezos",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T13:30:00Z",
+      "related_news_urls": [
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+        "https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpTJ2skhipNXaSTX2zHVVF5iNUOdiN84aVzxrsqQ324O6nyVNuv3Uq4B8eH40",
+      "image_credit": "About Amazon",
+      "news": [
+        {
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+          "publisher": "About Amazon",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpTJ2skhipNXaSTX2zHVVF5iNUOdiN84aVzxrsqQ324O6nyVNuv3Uq4B8eH40"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT61VbeOFMy3HazpJizjmoO00jil_YptVV80D18EwTyT6tiU7KBuWu5_olZV9o"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/amazon-to-deploy-faster-ai-chip-that-competes-with-cerebras",
+          "title": "Amazon to Deploy Faster AI Chip That Competes With Cerebras",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqHP1doWVfVL2VxK5qtse0EtM3K-bEc4U6qz-FL8vRckv8kRFmIzAgryU96l4"
+        }
+      ]
+    },
     {
       "query": "premio nobel de la paz",
       "approx_searches": "200+",
       "published_at": "2026-12-03T13:20:00Z",
       "related_news_urls": [
         "https://www.bbc.com/mundo/articles/cq074x9x357po",
-        "https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html",
-        "https://torrijostoday.com/internacional/el-partido-laborista-no-apoyara-un-segundo-mandato-del-presidente-del-comite-del-nobel-y-nomina-a-otra-persona/"
+        "https://www.expressnews.com/news/world/article/jefe-del-comite-del-nobel-de-la-paz-pierde-el-22562308.php",
+        "https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2poVVbAiTMK1QnBnKBSYhM9AO4ECtOsjXn408enISN9jye77mc6LiWhWDtwE",
       "image_credit": "BBC",
@@ -26,333 +306,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2poVVbAiTMK1QnBnKBSYhM9AO4ECtOsjXn408enISN9jye77mc6LiWhWDtwE"
         },
         {
+          "url": "https://www.expressnews.com/news/world/article/jefe-del-comite-del-nobel-de-la-paz-pierde-el-22562308.php",
+          "title": "Jefe del comité del Nobel de la Paz pierde el respaldo de su partido a días de la ceremonia",
+          "publisher": "San Antonio Express-News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa-p8L6wkUo5Mbt2YEtB0dP4J9YrX16M7zj-Y_gfBloXCczwJBoaWn5wh3srA"
+        },
+        {
           "url": "https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html",
           "title": "Noruega destituye al presidente del Comité del Nobel de la Paz tras tres años en el cargo",
           "publisher": "EL PAÍS",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqmiMCSd28fUM4GynuaqYFuL_fBFi82_nfKV_v0HnI27rz0W5OcJgfJ-iyWLw"
-        },
-        {
-          "url": "https://torrijostoday.com/internacional/el-partido-laborista-no-apoyara-un-segundo-mandato-del-presidente-del-comite-del-nobel-y-nomina-a-otra-persona/",
-          "title": "El Partido Laborista no apoyará un segundo mandato del presidente del Comité del Nobel y nomina a otra persona",
-          "publisher": "Torrijos Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHlS1quJ_2cglGXr7mneCwnTpL5_VmytcLoQbDsbjtdRq0zimz_No_F6OOkZ0"
         }
       ]
     },
     {
-      "query": "ajit jain",
+      "query": "michael saylor",
       "approx_searches": "200+",
       "published_at": "2026-12-03T13:20:00Z",
       "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-invested-little-in-india-but-inspired-many",
-        "https://www.thehindu.com/news/national/karnataka/when-warren-buffett-visited-bengaluru-and-promised-to-return-at-100/article71769779.ece",
-        "https://timesofindia.indiatimes.com/business/india-business/how-warren-buffett-influenced-top-money-managers/articleshow/136390563.cms"
+        "https://finance.yahoo.com/video/michael-saylors-strategy-buys-715m-in-bitcoin-this-week-163135489.html",
+        "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+        "https://en.bloomingbit.io/feed/news/125650"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUWG2unjG3lfXxRcscNgZOLI5ukWDakypS-45JgMrf3EHTO9rYkZlMmrthDMc",
-      "image_credit": "Bloomberg.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTv9gUz3h0N3UE52YAbmJXI7OonhL4eGThNaWv8teoqi62EbmLFFiwJCltDO6M",
+      "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-invested-little-in-india-but-inspired-many",
-          "title": "Warren Buffett Invested Little in India, But Inspired Many",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUWG2unjG3lfXxRcscNgZOLI5ukWDakypS-45JgMrf3EHTO9rYkZlMmrthDMc"
-        },
-        {
-          "url": "https://www.thehindu.com/news/national/karnataka/when-warren-buffett-visited-bengaluru-and-promised-to-return-at-100/article71769779.ece",
-          "title": "When Warren Buffett visited Bengaluru and promised to return at 100",
-          "publisher": "The Hindu",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu2kd5iWqgG6FdQU5hv34QbG_wqPsHU1Z7j6hlAtsUIOWNhrMo_eM7jDRdJac"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/business/india-business/how-warren-buffett-influenced-top-money-managers/articleshow/136390563.cms",
-          "title": "How Warren Buffett influenced top money managers",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOsPweGoRGBE_7SjS5x7uHlOeLmUxqBQFusexRWcJybcgTIHvxhrK9EFIfj54"
-        }
-      ]
-    },
-    {
-      "query": "school closures",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T13:20:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/02/metro/boston-school-committee-votes-charlestown-closure/",
-        "https://www.wcvb.com/article/school-committee-weighs-closure-of-three-boston-schools/74592427",
-        "https://www.axios.com/local/boston/2026/12/03/boston-school-committee-vote-closures-charlestown"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToyW1-t8IWdTfJ7MeGdLhSxqOorUhGA780BlmDOlXUgcwss0qR_6FlAKGi1Ao",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/02/metro/boston-school-committee-votes-charlestown-closure/",
-          "title": "Boston School Committee votes to close Charlestown High over the objections of students, parents, and teachers",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToyW1-t8IWdTfJ7MeGdLhSxqOorUhGA780BlmDOlXUgcwss0qR_6FlAKGi1Ao"
-        },
-        {
-          "url": "https://www.wcvb.com/article/school-committee-weighs-closure-of-three-boston-schools/74592427",
-          "title": "School committee approves closure of three Boston schools amid backlash",
-          "publisher": "WCVB",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6AJ5tG2YByWy4RX5NorPVbn7zIKTaPJ3TuyfkHMGkf7_eYPNdvT6OEEUJoVI"
-        },
-        {
-          "url": "https://www.axios.com/local/boston/2026/12/03/boston-school-committee-vote-closures-charlestown",
-          "title": "Boston school committee votes to close three schools, including Charlestown High School",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSi1zSK8e74UCUN11KepaUsvvMWcck6bKiu4AbICzwFWnyk0n-_-kPDfESO4pg"
-        }
-      ]
-    },
-    {
-      "query": "olivia munn",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T13:10:00Z",
-      "related_news_urls": [
-        "https://ew.com/john-mulaney-olivia-munn-elf-on-the-shelf-rookie-move-12304918",
-        "https://www.aol.com/articles/olivia-munn-john-mulaney-share-023002000.html",
-        "https://www.today.com/health/breast-cancer/olivia-munn-breast-cancer-advice-survivors-risk-rcna612179"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwJPWTHk1AgxSU57xISQybJ8HDYwSZ8-lIoNeH_cP7jHmg-YHwE6geGb2kViM",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/john-mulaney-olivia-munn-elf-on-the-shelf-rookie-move-12304918",
-          "title": "John Mulaney and Olivia Munn reveal ‘rookie move’ during their first Elf on the Shelf: ‘Such a mess’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwJPWTHk1AgxSU57xISQybJ8HDYwSZ8-lIoNeH_cP7jHmg-YHwE6geGb2kViM"
-        },
-        {
-          "url": "https://www.aol.com/articles/olivia-munn-john-mulaney-share-023002000.html",
-          "title": "Olivia Munn and John Mulaney Share a Peek at Their New Elf on the Shelf Tradition: ‘So Begins My Three Hours of Unpaid Overtime’",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9SclBobkVbtuy00l6msFms6jdwM3jqddxPiInRx9ox0_slGL4dYIc9DBb9Y"
-        },
-        {
-          "url": "https://www.today.com/health/breast-cancer/olivia-munn-breast-cancer-advice-survivors-risk-rcna612179",
-          "title": "Olivia Munn Shares the 1 Question She Asked Every Doctor During Breast Cancer Treatment",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPi4Vs26QxxJ8Bm63IRmkmcChY9IvVruy4-TncQWYA1_Lrg59cyc36Dlumho0"
-        }
-      ]
-    },
-    {
-      "query": "bge power outage",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T12:50:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/baltimore/news/noreaster-baltimore-maryland-rain-trees-power-outages/",
-        "https://wtop.com/maryland/2026/11/its-frustrating-resident-on-5th-day-without-power-at-arrive-wheaton-apartments/",
-        "https://www.wbaltv.com/article/baltimore-noreaster-downed-trees-home-damage/74551957"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD53gYIIM6ZnNPaN8LVC5oMMqzy9VqdeGjo766Y3U35ookYbnBiybreukcx5k",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/baltimore/news/noreaster-baltimore-maryland-rain-trees-power-outages/",
-          "title": "Nor'easter leaves Baltimore region soaked; downed trees cause scattered power outages",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD53gYIIM6ZnNPaN8LVC5oMMqzy9VqdeGjo766Y3U35ookYbnBiybreukcx5k"
-        },
-        {
-          "url": "https://wtop.com/maryland/2026/11/its-frustrating-resident-on-5th-day-without-power-at-arrive-wheaton-apartments/",
-          "title": "‘It’s frustrating’: Resident on 5th day without power at Arrive Wheaton apartments",
-          "publisher": "WTOP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQA2979FBl6ZhDw7MpOD9kwu2cWp0DIL7F3LhOsj3cceMCqH1PxMUqxxIB3tT8"
-        },
-        {
-          "url": "https://www.wbaltv.com/article/baltimore-noreaster-downed-trees-home-damage/74551957",
-          "title": "Nor'easter damages homes and trees in Baltimore area",
-          "publisher": "WBAL-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaz46w_Keq7s35Gkxtlq08qVhPdup8oEmQYXI-RbHT3zQRvvFbaazMaoHalys"
-        }
-      ]
-    },
-    {
-      "query": "jensen huang testimony",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T12:50:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/03/politics/huang-scandal-trump-republicans",
-        "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress",
-        "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLGCfP1oQWzx0NnqkqRsMAFFxQTlpTAKPVhJ6q1KTXA_Nxl9vbFKF__70-0s",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/03/politics/huang-scandal-trump-republicans",
-          "title": "Huang’s Washington trip made the Nvidia scandal worse — and there’s more to come",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLGCfP1oQWzx0NnqkqRsMAFFxQTlpTAKPVhJ6q1KTXA_Nxl9vbFKF__70-0s"
-        },
-        {
-          "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress",
-          "title": "Live Updates: Jensen Huang to Face Senate Grilling on China and Security",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScavAD4wVogHk4HDI_DyPXovqhHwM5CNgUh3WH4zQXTgSKOcXDsRJtAg9JH0M"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
-          "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
+          "url": "https://finance.yahoo.com/video/michael-saylors-strategy-buys-715m-in-bitcoin-this-week-163135489.html",
+          "title": "Michael Saylor's Strategy buys $71.5M in bitcoin this week",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf_eKERJAiQIrPNVFfK_8ftuksoy8jDbgoD6zEcLbZf0BptkhkbHz-cukBnzY"
-        }
-      ]
-    },
-    {
-      "query": "indiana football big ten availability report",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T12:50:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/",
-        "https://www.thedailyhoosier.com/some-good-news-some-bad-for-iu-football-in-first-big-ten-championship-availability-report/",
-        "https://www.insidethehall.com/2026/12/02/initial-availability-report-released-for-iu-footballs-big-ten-championship-matchup-against-ucla/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvPAammE0t-6zTwhX54QXb98ZBMIFkd4O23Diw8NkVcUvDiA3q5fV633BoFGo",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/",
-          "title": "UCLA football injury report: Jalen Woods doubtful for Big Ten championship game",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvPAammE0t-6zTwhX54QXb98ZBMIFkd4O23Diw8NkVcUvDiA3q5fV633BoFGo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTv9gUz3h0N3UE52YAbmJXI7OonhL4eGThNaWv8teoqi62EbmLFFiwJCltDO6M"
         },
         {
-          "url": "https://www.thedailyhoosier.com/some-good-news-some-bad-for-iu-football-in-first-big-ten-championship-availability-report/",
-          "title": "Some good news, some bad for IU football in first Big Ten Championship availability report",
-          "publisher": "The Daily Hoosier",
+          "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+          "title": "Strategy’s (MSTR) exit from MSCI equity indexes may weigh on bitcoin’s price: Crypto Daily",
+          "publisher": "CoinDesk",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROSivAi24m8LUQs_QCCGb3lToLdgyD2ma9RDg_8Swoh_uoQy0BOqMpRExzH3Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnv6uwPxdQHBd3l2aAyiu1huQXB63sasdpX-2KmKqVSquDNgHtC-Wh-ML6zc0"
         },
         {
-          "url": "https://www.insidethehall.com/2026/12/02/initial-availability-report-released-for-iu-footballs-big-ten-championship-matchup-against-ucla/",
-          "title": "Initial availability report released for IU football's Big Ten championship matchup against UCLA",
-          "publisher": "Inside the Hall",
+          "url": "https://en.bloomingbit.io/feed/news/125650",
+          "title": "Saylor Says Demand for Digital Credit Could Fund Purchases of More Than 880,000 Bitcoin",
+          "publisher": "bloomingbit",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK5oJTuY6GxmW-a7lx7QH9jHxIWjmcMhHALPiceBxdYsv6KZKcY8ojrFtGAPE"
-        }
-      ]
-    },
-    {
-      "query": "rockstar gta vi",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T12:40:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-        "https://www.yahoo.com/news/politics/articles/rockstar-devs-reportedly-feared-gta-215355859.html",
-        "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO9BAu4ZWly-H7mjHuQAB0hc36zC_92xDy2dES54Mx86K-keiS2lLKD8oXz10",
-      "image_credit": "Bloomberg.com",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-          "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO9BAu4ZWly-H7mjHuQAB0hc36zC_92xDy2dES54Mx86K-keiS2lLKD8oXz10"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/rockstar-devs-reportedly-feared-gta-215355859.html",
-          "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWtr9dyvWLKaKd9bYtRaKw1nlDMhvnqhF-Iclz5DZX0dx6_z3loEawNXj2kqo"
-        },
-        {
-          "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
-          "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
-          "publisher": "Game Developer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS1qUnzN3LC975IeQ4zC2m6W1oT1gwEQddCZ3bxrvqPMtBbAZY08GnSoxobVg"
-        }
-      ]
-    },
-    {
-      "query": "kandi burruss",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T12:40:00Z",
-      "related_news_urls": [
-        "https://www.instagram.com/reel/DgdEon_ygui/",
-        "https://bossip.com/4659289/kandi-burruss-speaks-on-alleged-todd-tucker-infidelity/",
-        "https://www.essence.com/uncategorized/kandi-burruss-vulnerable-divorce-six-part-docuseries/"
-      ],
-      "image_url": null,
-      "image_credit": "Instagram",
-      "news": [
-        {
-          "url": "https://www.instagram.com/reel/DgdEon_ygui/",
-          "title": "Oop! #KandiBurruss is opening up about why she and #ToddTucker separated 👀! (🎥: @rcuncensored) ✍🏾: #TSRStaffSt",
-          "publisher": "Instagram",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://bossip.com/4659289/kandi-burruss-speaks-on-alleged-todd-tucker-infidelity/",
-          "title": "A Courtside Scheme That Todd Set Up? Kandi Alleges All-Star Game Betrayal Led To Marital Meltdown, Todd Claps Back—‘She Wants To Control The Narrative’",
-          "publisher": "Bossip",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIJMhlGiN-zxuLPlbIzmlHxUqkmBNqSqClOJptHYJf_vciHGJ4nqRfcnhhSCc"
-        },
-        {
-          "url": "https://www.essence.com/uncategorized/kandi-burruss-vulnerable-divorce-six-part-docuseries/",
-          "title": "Kandi Burruss Gets Vulnerable About Her Divorce In New Six-Part Docuseries",
-          "publisher": "www.essence.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJur6y18PNRm-kGldOMg5C504sDpFwxPKdguI4y8If0yTBqCCS6e3A3ikMGeQ"
-        }
-      ]
-    },
-    {
-      "query": "christmas music",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T12:40:00Z",
-      "related_news_urls": [
-        "https://www.the-independent.com/news/world/americas/us-politics/aoc-christmas-song-maga-b3095829.html",
-        "https://www.tvinsider.com/1306700/fox-news-tomi-lahren-aoc-favorite-christmas-song/",
-        "https://www.independent.co.uk/bulletin/news/ocasio-cortez-burrito-belen-christmas-conservative-b3095919.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmLK9GkBqmQa7BvC8jM1VaEJ8wyhpXT2I2BrhIlyVKr3HFl2IGIXG0Zcj596k",
-      "image_credit": "The Independent",
-      "news": [
-        {
-          "url": "https://www.the-independent.com/news/world/americas/us-politics/aoc-christmas-song-maga-b3095829.html",
-          "title": "How AOC’s Christmas song choice split and confused MAGA",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmLK9GkBqmQa7BvC8jM1VaEJ8wyhpXT2I2BrhIlyVKr3HFl2IGIXG0Zcj596k"
-        },
-        {
-          "url": "https://www.tvinsider.com/1306700/fox-news-tomi-lahren-aoc-favorite-christmas-song/",
-          "title": "Fox News' Tomi Lahren Faces Backlash Over Comment About AOC's Favorite Christmas Song",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCSmXC-85UwC0i5Uiwcpq-nye-LLjb9b2ef12QubaXRd3e16k3nK96RfKMPyw"
-        },
-        {
-          "url": "https://www.independent.co.uk/bulletin/news/ocasio-cortez-burrito-belen-christmas-conservative-b3095919.html",
-          "title": "Conservatives clash after critics attack AOC for picking a Spanish Nativity carol",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQy7IghyIfotSLkFQgUPhHHqod1cdHTWTr7ZZPOPlBo501xyjYkBANS21aABkk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRRu49oW-k78E4M5TYWVw5pTE3ovVTfQFcwtuG9BcHshBgfM2r5pZ5T-Efmf0"
         }
       ]
     }
