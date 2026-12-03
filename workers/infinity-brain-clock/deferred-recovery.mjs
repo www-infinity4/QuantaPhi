@@ -21,6 +21,8 @@ function statusText(job){
 export function sourceRecoveryEligibility(job,{now=Date.now()}={}){
  if(job?.status!=='blocked'||!/^www-infinity4\/[A-Za-z0-9_.-]+$/.test(job.repository||''))
   return {eligible:false,reason:'not_a_blocked_owner_repository_job'};
+ if(job.progress?.publicationPending===true||job.progress?.blocker==='publication_reconciliation_required')
+  return {eligible:false,reason:'existing_execution_receipt_requires_verification'};
  const message=statusText(job);
  if(DANGER.test(message))return {eligible:false,reason:'owner_or_security_decision'};
  if(!TECHNICAL.test(message))return {eligible:false,reason:'no_discoverable_technical_question'};
@@ -70,7 +72,7 @@ export async function inspectDeferredSources(job,{request=fetch,now=Date.now()}=
  const github='https://api.github.com/repos/'+repository+'/commits/main';
  let pinnedCommit='';
  try{
-  const r=await request(github,{headers:{Accept:'application/vnd.github+json'},redirect:'error',
+  const r=await request(github,{headers:{Accept:'application/vnd.github+json'},redirect:'manual',
    signal:AbortSignal.timeout(12000)});
   const text=await readLimited(r,75000);
   const parsed=text&&JSON.parse(text);
@@ -80,7 +82,7 @@ export async function inspectDeferredSources(job,{request=fetch,now=Date.now()}=
  for(const path of requested){
   const url='https://raw.githubusercontent.com/'+repository+'/'+pinnedCommit+'/'+path.split('/').map(encodeURIComponent).join('/');
   try{
-   const r=await request(url,{redirect:'error',signal:AbortSignal.timeout(12000)});
+   const r=await request(url,{redirect:'manual',signal:AbortSignal.timeout(12000)});
    const data=await readLimited(r,44000);
    if(data===null){sources.push({path,status:'unavailable'});continue;}
    sources.push({path,status:'verified_source',sha256:await hashString(data),bytes:new TextEncoder().encode(data).byteLength});
