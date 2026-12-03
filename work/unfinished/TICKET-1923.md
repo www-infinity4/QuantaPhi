@@ -130,6 +130,6 @@ Check the PR's exact-head CI, especially `test/avatar-ai-card.test.mjs`, `test/s
 ## December 3, 2026 · Media Star Chromium regression
 
 - On PR #1991, run https://github.com/www-infinity4/QuantaPhi/actions/runs/47024568298/job/143974187392 failed at head `84f8ea801d2788834a79272ae9ecc188dac76dad`: the builder hid the Bubbles launcher while visible, preventing chat from opening.
-- The launcher remains available, moving away from playback while the builder is visible and returning to its normal position when site navigation is visible. Added real-browser chat and navigation hit checks.
+- The launcher remains available and chooses a viewport corner with the least overlap with visible builder and site navigation controls. Added real-browser chat, navigation and scrolled playback hit checks.
 - Local receipts: the Media Star, fresh-chat and component browser scripts and nine action-driver tests passed; the builder browser suite passed 9/9, and 65 targeted source checks passed. Exact-head GitHub CI, merge, deployment and Android acceptance remain unverified.
 - Overall pilot progress remains unknown; six documented sessions, remaining estimate unknown. No executor lease claimed. Next action: inspect the new PR head's GitHub CI and review before any permitted merge or separately authorized release.

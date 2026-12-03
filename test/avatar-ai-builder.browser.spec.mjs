@@ -33,11 +33,10 @@ test('Bubbles chat remains accessible while the builder is visible', async ({pag
   await expect(page.locator('.ba-panel textarea[aria-label="Message Bubbles"]')).toBeVisible();
   await page.locator('.ba-close').click();
   await page.locator('.bubbles-site-nav').scrollIntoViewIfNeeded();
-  await expect(page.locator('body')).toHaveClass(/avatar-builder-nav-visible/);
   for (const selector of ['.bubbles-nav-brand', '.bubbles-nav-more summary']) {
     const control = page.locator(selector);
     const box = await control.boundingBox();
-    expect(await page.evaluate(({x,y}) => Boolean(document.elementFromPoint(x,y)?.closest('.ba-launcher')),
+    await expect.poll(() => page.evaluate(({x,y}) => Boolean(document.elementFromPoint(x,y)?.closest('.ba-launcher')),
       {x:box.x+box.width/2,y:box.y+box.height/2})).toBe(false);
   }
 });
@@ -122,6 +121,11 @@ for (const width of [320, 360, 393, 1024]) {
       const hit = document.elementFromPoint(x,y);
       return Boolean(hit?.closest('#avatarBuilder .av-latest'));
     },{x:latestBox.x+latestBox.width/2,y:latestBox.y+latestBox.height/2})).toBe(true);
+    await page.evaluate(() => window.scrollBy(0, document.querySelector('#avatarBuilder .av-latest').getBoundingClientRect().top - 35));
+    const topLatestBox = await builder.getByRole('button',{name:'Latest',exact:true}).boundingBox();
+    await expect.poll(() => page.evaluate(({x,y}) =>
+      Boolean(document.elementFromPoint(x,y)?.closest('#avatarBuilder .av-latest')),
+    {x:topLatestBox.x+topLatestBox.width/2,y:topLatestBox.y+topLatestBox.height/2})).toBe(true);
     expect(errors).toEqual([]);
     if (width === 360 || width === 1024) {
       await builder.screenshot({path:testInfo.outputPath('avatar-builder-' + width + '.png')});

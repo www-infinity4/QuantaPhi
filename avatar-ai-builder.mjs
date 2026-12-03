@@ -285,6 +285,7 @@ function mountBuilder(root) {
   const observer = new IntersectionObserver(entries => {
     const entry = entries[0];
     document.body.classList.toggle('avatar-builder-viewing', entry.isIntersecting);
+    positionLauncher();
     if (!entry.isIntersecting) {
       if (playing) setPlaying(false);
       return;
@@ -295,12 +296,34 @@ function mountBuilder(root) {
     }
   });
   observer.observe(root);
-  const siteNav = document.querySelector('.bubbles-site-nav');
-  if (siteNav) {
-    new IntersectionObserver(entries => {
-      document.body.classList.toggle('avatar-builder-nav-visible', entries[0].isIntersecting);
-    }).observe(siteNav);
+  let positionPending = false;
+  function positionLauncher() {
+    if (positionPending) return;
+    positionPending = true;
+    requestAnimationFrame(() => {
+      positionPending = false;
+      const launcher = document.querySelector('.ba-launcher');
+      if (!launcher || !document.body.classList.contains('avatar-builder-viewing')) return;
+      const {width, height} = launcher.getBoundingClientRect();
+      const right = Math.max(12, window.innerWidth - width - 12);
+      const bottom = Math.max(12, window.innerHeight - height - 12);
+      const controls = [...document.querySelectorAll('#avatarBuilder button, #avatarBuilder input, #avatarBuilder select, #avatarBuilder textarea, #avatarBuilder summary, .bubbles-site-nav a, .bubbles-site-nav summary')]
+        .filter(element => element.getClientRects().length)
+        .map(element => element.getBoundingClientRect());
+      const corners = [[right, 12], [right, bottom], [12, 12], [12, bottom]];
+      const overlap = ([x, y]) => controls.reduce((total, rect) =>
+        total + Math.max(0, Math.min(x + width, rect.right) - Math.max(x, rect.left)) *
+          Math.max(0, Math.min(y + height, rect.bottom) - Math.max(y, rect.top)), 0);
+      const [x, y] = corners.reduce((best, corner) => overlap(corner) < overlap(best) ? corner : best);
+      launcher.style.setProperty('--av-orb-left', `${x}px`);
+      launcher.style.setProperty('--av-orb-top', `${y}px`);
+    });
   }
+  window.addEventListener('scroll', positionLauncher, {passive:true});
+  window.addEventListener('resize', positionLauncher);
+  new MutationObserver(positionLauncher).observe(root, {subtree:true, childList:true, attributes:true});
+  new MutationObserver(positionLauncher).observe(document.body, {childList:true});
+  positionLauncher();
 }
 
 const root = document.getElementById('avatarBuilder');
