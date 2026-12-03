@@ -63,6 +63,8 @@ on:
       - '.github/workflows/phi-image-quality.yml'
 jobs:
   image-quality:
+    permissions:
+      contents: read
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
