@@ -58,5 +58,15 @@ class SettlementReleaseTests(unittest.TestCase):
             self.assertEqual(api.call_count,1)
             health.assert_not_called()
 
+    def test_repository_release_writers_share_one_production_group(self):
+        for name in ("wallet-canary-release.yml","wallet-version-upload.yml","wallet-mask-activation.yml","brain-clock-stage-verified.yml","deploy-bubbles-semantic-tools.yml"):
+            source=(release.ROOT/".github/workflows"/name).read_text()
+            self.assertIn("unified-wallet-production",source,name)
+            self.assertIn("cancel-in-progress: false",source,name)
+        workflow=(release.ROOT/".github/workflows/wallet-canary-release.yml").read_text()
+        self.assertIn("SETTLEMENT_ACTIVATE",workflow)
+        self.assertIn("external_writers_paused",workflow)
+        self.assertIn("github.event_name == 'workflow_dispatch'",workflow)
+
 if __name__=="__main__":
     unittest.main()
