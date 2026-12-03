@@ -275,12 +275,12 @@ test('Bubbles retains short spoken preferences without converting ordinary quest
  assert.equal(voicePreferenceCommand('Explain what ticket IW-20261013-AABBCCDD means'),null);
  const answer='Ticket IW-20261013-AABBCCDD is queued; TASK-1 passed PR #629. Open https://github.com/owner/repo';
  const spoken=speechText(answer,{hideTicketNumbers:true,brief:true});
- assert.ok(!/IW-|TASK-1|#629|github\\.com/i.test(spoken),spoken);
+ assert.ok(!/IW-|TASK-1|#629|github\.com/i.test(spoken),spoken);
  assert.match(spoken,/queued/i);
  assert.ok(answer.includes('IW-20261013-AABBCCDD'),'original written receipt remains intact');
  const long='This is a complete answer. '+Array.from({length:100},(_,i)=>'word'+i).join(' ');
  const concise=speechText(long,{brief:true});
- assert.ok(concise.split(/\\s+/).length<=78,concise);
+ assert.ok(concise.split(/\s+/).length<=78,concise);
  assert.match(concise,/More details are in the chat/);
  assert.equal(speechText(long,{brief:false}),long,'full written answer is not truncated');
 });

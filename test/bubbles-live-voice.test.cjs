@@ -31,6 +31,7 @@ function harness(owner=false,speech=false,holdFirst=false){
   rec.onresult=event=>{for(const result of event.results){if(result.isFinal&&!options.isSpeaking())options.onTranscript(result[0].transcript);else if(!options.isSpeaking())options.onLevel(.1)}};
   return {stop(){rec.abort()},async resume(){}};
  }},addEventListener(){},innerWidth:390,innerHeight:780, ...(owner?{QuantaBrainOwner:{ready:Promise.resolve({Authorization:'Bearer fixture-only'})}}:{})};
+ window.handlers={};window.addEventListener=(name,fn)=>{window.handlers[name]=fn};
  const navigator={mediaDevices:{async getUserMedia(){return{getTracks:()=>[track]}}}};
  const localStorage={getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
  const fetch=async(url,opts)=>{
@@ -66,6 +67,9 @@ function harness(owner=false,speech=false,holdFirst=false){
  return {window,document,nodes,orb,requests,recognized,track,utterances,memoryRequests,catalogCalls,intentRequests,storage,releaseFirst,advance:ms=>{clock.now+=ms},setVoiceOwned:value=>{ownsVoice=value}};
 }
 const flush=async()=>{for(let i=0;i<40;i++)await Promise.resolve()};
+const waitFor=async condition=>{
+ for(let attempt=0;attempt<100&&!condition();attempt++){await new Promise(resolve=>setTimeout(resolve,10));await flush();}
+};
 const result=s=>Object.assign([{transcript:s}],{isFinal:true});
 test('queued speech preference completes before the next accepted voice question',async()=>{
  const h=harness(false,false,true);h.orb.handlers.click();await flush();
@@ -75,7 +79,7 @@ test('queued speech preference completes before the next accepted voice question
  rec.onresult({resultIndex:0,results:[result('keep your replies short')]});
  rec.onresult({resultIndex:0,results:[result('what are stars')]});
  await flush();assert.equal(h.requests.length,1);
- h.releaseFirst();await flush();
+ h.releaseFirst();await waitFor(()=>h.requests.length===2);
  assert.equal(h.requests.length,2,'the question after the preference reaches the model');
  assert.match(h.requests[1].opts.body,/what are stars/);
  assert.match(h.requests[1].opts.body,/Keep spoken answers brief/);
@@ -84,6 +88,34 @@ test('queued speech preference completes before the next accepted voice question
  assert.match(text,/Remembered\. Brief spoken replies/);
  assert.ok(text.indexOf('keep your replies short')<text.indexOf('what are stars'));
  assert.ok(h.requests.every(r=>!r.url.includes('/work/tickets')));
+});
+test('queued voice turns wait for speech playback, including the preference acknowledgement',async()=>{
+ const h=harness(false,true,true);h.orb.handlers.click();await flush();
+ h.utterances[0].onend();h.advance(3000);
+ const rec=h.recognized[0];
+ rec.onresult({resultIndex:0,results:[result('Bubbles explain the moon')]});await flush();
+ rec.onresult({resultIndex:0,results:[result('keep your replies short')]});
+ rec.onresult({resultIndex:0,results:[result('what are stars')]});
+ h.releaseFirst();await flush();
+ assert.equal(h.requests.length,1);
+ assert.match(h.utterances.at(-1).text,/Bubbles response from Oracle/);
+ h.utterances.at(-1).onend();await flush();
+ assert.match(h.utterances.at(-1).text,/Remembered\. Brief spoken replies/);
+ assert.equal(h.requests.length,1);
+ h.utterances.at(-1).onend();await flush();
+ assert.equal(h.requests.length,2);
+ assert.match(h.requests[1].opts.body,/what are stars/);
+});
+test('a queued preference cannot replace the completed ChatGPT bridge reply',async()=>{
+ const h=harness(true,false,true);await flush();h.orb.handlers.click();await flush();
+ let reply;
+ h.window.handlers['bubbles:chatgpt-bridge']({detail:{text:'Explain the moon',respond:value=>{reply=value}}});
+ await waitFor(()=>h.requests.length===1);assert.equal(h.requests.length,1);
+ h.recognized[0].onresult({resultIndex:0,results:[result('keep your replies short')]});
+ h.releaseFirst();await waitFor(()=>reply&&[...h.storage.values()].some(value=>value.includes('"briefSpeech":true')));
+ assert.equal(reply?.ok,true);
+ assert.equal(reply?.reply,'Bubbles response from Oracle');
+ assert.ok([...h.storage.values()].some(value=>value.includes('"briefSpeech":true')));
 });
 test('Touching Bubbles starts continuous listening',async()=>{
  const h=harness();assert.equal(h.recognized.length,0);

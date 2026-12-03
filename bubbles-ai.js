@@ -384,9 +384,15 @@ function enqueueVoiceTurn(text){
  voicePending.push(text);return true;
 }
 function drainVoiceTurns(){
- if(busy||turnPending||!voicePending.length)return;
- const next=voicePending.shift();
- void sendMessage(next,true);
+ if(busy||turnPending||speaking||!voicePending.length)return;
+ turnPending=true;
+ // Let the completed turn's bridge consumers read its reply before the next turn.
+ Promise.resolve().then(()=>{}).then(()=>{
+  turnPending=false;
+  if(busy||speaking)return;
+  const next=voicePending.shift();
+  if(next)void sendMessage(next,true);
+ });
 }
 let playbackVersion=0,voiceEchoUntil=0;
 let meterStream=null,audioContext=null,meterAnalyser=null,meterFrame=0,orbDragging=false,dragSuppressed=false;
@@ -1882,6 +1888,7 @@ function speakText(value){
     if(version!==playbackVersion)return;
     speaking=false;voiceEchoUntil=Date.now()+2500;
     if(voiceEnabled){setOrbState('listening');void streamVoice?.resume()}else setOrbState('idle');
+    drainVoiceTurns();
    };
    utterance.onend=finished;utterance.onerror=finished;
    // Some Android WebViews never deliver speech end/error. Release this
