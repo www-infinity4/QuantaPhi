@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T06:51:13.166413Z",
+  "checked_at": "2026-12-03T07:08:20.243684Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "skylrk headphones",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T06:50:00Z",
+      "related_news_urls": [
+        "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
+        "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop",
+        "https://stupiddope.com/2026/12/skylrk-audio-goes-nationwide-at-target-on-december-6-with-the-domo-speaker-in-2-sizes/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI",
+      "image_credit": "Hypebeast",
+      "news": [
+        {
+          "url": "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
+          "title": "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
+          "publisher": "Hypebeast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI"
+        },
+        {
+          "url": "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop",
+          "title": "Justin Bieber's SKYLRK Wired Earbuds: First Drop Looks Pink",
+          "publisher": "PAP Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeEDXK3pxs9ZOrFEZgxfGNdd-ghLTYfzj3WmvvVEN8DUtCZKC6CA5_TOZ_ruI"
+        },
+        {
+          "url": "https://stupiddope.com/2026/12/skylrk-audio-goes-nationwide-at-target-on-december-6-with-the-domo-speaker-in-2-sizes/",
+          "title": "SKYLRK AUDIO Goes Nationwide at Target on December 6 With the DOMO Speaker in 2 Sizes",
+          "publisher": "stupidDOPE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUUtQfdglcUadK151MeN_CzPF8XUFkEz84n3DWI0YpPyrzdQ8Sy-W8UseTrKw"
+        }
+      ]
+    },
+    {
+      "query": "dawn of war 4",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T06:40:00Z",
+      "related_news_urls": [
+        "https://www.warhammer-community.com/en-gb/articles/dmqftfms/win-a-gaming-pc-with-warhammer-and-dawn-of-war-iv/",
+        "https://80.lv/articles/steam-s-new-best-selling-game-is-a-classic-style-warhammer-rts",
+        "https://www.mmorpg.com/reviews/warhammer-40000-dawn-of-war-iv-review-strategy-session-2000139394"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVLaspaTPSp1Jsl6vYVnPT0OniXVGgtyU0GD3qsyU7VtWses3jWXY0mNSipgc",
+      "image_credit": "Warhammer Community",
+      "news": [
+        {
+          "url": "https://www.warhammer-community.com/en-gb/articles/dmqftfms/win-a-gaming-pc-with-warhammer-and-dawn-of-war-iv/",
+          "title": "Win a gaming PC with Warhammer+ and Dawn of War IV",
+          "publisher": "Warhammer Community",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVLaspaTPSp1Jsl6vYVnPT0OniXVGgtyU0GD3qsyU7VtWses3jWXY0mNSipgc"
+        },
+        {
+          "url": "https://80.lv/articles/steam-s-new-best-selling-game-is-a-classic-style-warhammer-rts",
+          "title": "Steam's New Best-Selling Game Is a Classic-Style Warhammer RTS",
+          "publisher": "80 Level",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLC_Y5-Ej8pAkJjiHBLgOIi8f_89sn5nfe_iuUO3tzm9WYUSNKFs0W811uF74"
+        },
+        {
+          "url": "https://www.mmorpg.com/reviews/warhammer-40000-dawn-of-war-iv-review-strategy-session-2000139394",
+          "title": "Warhammer 40,000: Dawn of War IV Review - Strategy Session",
+          "publisher": "MMORPG.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJ8BMXMgeiqbi_AT2B3hiur8F6dZd5MUWtkiS7xrzbF2Vut5wS86LHNp4ceQ"
+        }
+      ]
+    },
+    {
+      "query": "riot",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T06:30:00Z",
+      "related_news_urls": [
+        "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-1/",
+        "https://mobalytics.gg/tft/guides/set-19-release-date",
+        "https://www.polygon.com/teamfight-tactics-tft-set-19-prismatic-tours-release-time/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTd2auJW7zpO29HXNBJEJuBq1-SfTetqO68g_ALopJZFYckm2WMhFUBh96hLHE",
+      "image_credit": "Teamfight Tactics",
+      "news": [
+        {
+          "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-1/",
+          "title": "Teamfight Tactics patch 19.1",
+          "publisher": "Teamfight Tactics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTd2auJW7zpO29HXNBJEJuBq1-SfTetqO68g_ALopJZFYckm2WMhFUBh96hLHE"
+        },
+        {
+          "url": "https://mobalytics.gg/tft/guides/set-19-release-date",
+          "title": "TFT Set 19 Release Date and Launch Times",
+          "publisher": "Mobalytics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqi5pefMGWKsT3qrQBOvuHH1xTnEhOZNputJI8nfJzoZxP93AaVIK_QMVgPCM"
+        },
+        {
+          "url": "https://www.polygon.com/teamfight-tactics-tft-set-19-prismatic-tours-release-time/",
+          "title": "What time does Teamfight Tactics Set 19 'Prismatic Tours' release?",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0pQVYaPfqL1DJoqClqOaBaBLF-8kY-irRWRf5xYA8VpHy_Gt8OBkm0GmW46Y"
+        }
+      ]
+    },
+    {
+      "query": "coinbase",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T06:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html",
+        "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+        "https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trump-media-pays-off-nearly-900-million-in-debt-with-bitcoin-financing-and-cash-ahead-of-merger/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDqla1vdLmjd7TLZIRBiobZKgpE-gG1nmn2B2EtQACr1vNXYZHXu80Ac0dAJM",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html",
+          "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDqla1vdLmjd7TLZIRBiobZKgpE-gG1nmn2B2EtQACr1vNXYZHXu80Ac0dAJM"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+          "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+          "publisher": "CoinDesk",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZcF54iAQrRvWq-5y9vG3nUHWzOwT5FFs-B0KognRFbsZUo4SrCs8MLOBYdBE"
+        },
+        {
+          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trump-media-pays-off-nearly-900-million-in-debt-with-bitcoin-financing-and-cash-ahead-of-merger/",
+          "title": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-BbCyOm9u6Jl-BxAOHWi__oRlrxW76rkxru4FmtF_tHLiUuyTYS16I0cI668"
+        }
+      ]
+    },
     {
       "query": "why is bitcoin dropping",
       "approx_searches": "200+",
@@ -42,41 +182,6 @@
       ]
     },
     {
-      "query": "coinbase",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T06:20:00Z",
-      "related_news_urls": [
-        "https://pluang.com/en/news-feed/rebalance-virtune-tambah-bobot-shib-pepe-dalam-indeks",
-        "https://cryptonews.net/news/altcoins/33841621/",
-        "https://www.tokenpost.com/news/investing/67135"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqbU6N6dZlpU1N1lUfS4SZrmAI3AZXkLOJ3bBbJkicya5twKtHpKbdh1dT3Yk",
-      "image_credit": "Pluang",
-      "news": [
-        {
-          "url": "https://pluang.com/en/news-feed/rebalance-virtune-tambah-bobot-shib-pepe-dalam-indeks",
-          "title": "Virtune’s Nov. 30 rebalance gave SHIB and PEPE a combined 0.48% of its passive crypto product.",
-          "publisher": "Pluang",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqbU6N6dZlpU1N1lUfS4SZrmAI3AZXkLOJ3bBbJkicya5twKtHpKbdh1dT3Yk"
-        },
-        {
-          "url": "https://cryptonews.net/news/altcoins/33841621/",
-          "title": "Shiba Inu, PEPE Added to Virtune Coinbase 50 ETP",
-          "publisher": "Cryptonews.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7viZK0lj3i6rjhBYJro77IjKZf9nclUExq2inHHc2Jc9tKi9eQupXnYzKVYM"
-        },
-        {
-          "url": "https://www.tokenpost.com/news/investing/67135",
-          "title": "Virtune Gives Shiba Inu and PEPE 0.48% Rebalance Weight",
-          "publisher": "www.tokenpost.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiLMFhfnOO_AK56yu2Ygiea2y1ITkIkli10X-W2l9CaVa-AMgzy9jx80wCpU8"
-        }
-      ]
-    },
-    {
       "query": "ghost ship fire",
       "approx_searches": "200+",
       "published_at": "2026-12-03T06:20:00Z",
@@ -108,41 +213,6 @@
           "publisher": "San Francisco Chronicle",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyFSgVnjAi5XsBT72ka50Sc2Cwtty5hlQ4SU6IxGCaQSMURfLCk-n1CeAMLjc"
-        }
-      ]
-    },
-    {
-      "query": "bitcoin price",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-03T06:10:00Z",
-      "related_news_urls": [
-        "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-        "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fails-hold-60-000-053131069.html",
-        "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFl55tPWz7CfGlg9p6B4P2SMX7D-3LLDFMbBRryeSfMNFQN1rf4hIE_fiPHc",
-      "image_credit": "CoinDesk",
-      "news": [
-        {
-          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-          "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns",
-          "publisher": "CoinDesk",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFl55tPWz7CfGlg9p6B4P2SMX7D-3LLDFMbBRryeSfMNFQN1rf4hIE_fiPHc"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fails-hold-60-000-053131069.html",
-          "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHOs0Ev8yROoOq401Lfb8ZRLRqgUMTgKbCpAisuLvF_w5ow52EXJx0nMtoBDs"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters",
-          "title": "Bitcoin Swings Around $60,000 as AI Trade Falters",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW5w5SsycZ4KvjDZMo1Cve3Oe3MEHm5DrZ7oHVHOyT4yotGcWZcfnG_6xBcJg"
         }
       ]
     },
@@ -183,7 +253,7 @@
     },
     {
       "query": "pegassi toros gta 6 location",
-      "approx_searches": "200+",
+      "approx_searches": "100+",
       "published_at": "2026-12-03T06:00:00Z",
       "related_news_urls": [
         "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
@@ -213,6 +283,41 @@
           "publisher": "PC Gamer",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmBPjLjWCIFxpO0HKNlOJwdL7k3aiRang-7xa5YjhQyvYbiWdjzxEHq1_Nap4"
+        }
+      ]
+    },
+    {
+      "query": "btc",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-03T05:50:00Z",
+      "related_news_urls": [
+        "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+        "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fails-hold-60-000-053131069.html",
+        "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFl55tPWz7CfGlg9p6B4P2SMX7D-3LLDFMbBRryeSfMNFQN1rf4hIE_fiPHc",
+      "image_credit": "CoinDesk",
+      "news": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+          "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns",
+          "publisher": "CoinDesk",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFl55tPWz7CfGlg9p6B4P2SMX7D-3LLDFMbBRryeSfMNFQN1rf4hIE_fiPHc"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fails-hold-60-000-053131069.html",
+          "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHOs0Ev8yROoOq401Lfb8ZRLRqgUMTgKbCpAisuLvF_w5ow52EXJx0nMtoBDs"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters",
+          "title": "Bitcoin Swings Around $60,000 as AI Trade Falters",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW5w5SsycZ4KvjDZMo1Cve3Oe3MEHm5DrZ7oHVHOyT4yotGcWZcfnG_6xBcJg"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "GamesRadar+",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAo8soSKnuov1XltVngL7V6A3_eAnSZsWZ_UyKfl-igPBz9LJRxGJ_fwdvYvc"
-        }
-      ]
-    },
-    {
-      "query": "skylrk wired headphones",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T05:50:00Z",
-      "related_news_urls": [
-        "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
-        "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop",
-        "https://stupiddope.com/2026/12/skylrk-audio-goes-nationwide-at-target-on-december-6-with-the-domo-speaker-in-2-sizes/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI",
-      "image_credit": "Hypebeast",
-      "news": [
-        {
-          "url": "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
-          "title": "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
-          "publisher": "Hypebeast",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI"
-        },
-        {
-          "url": "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop",
-          "title": "Justin Bieber's SKYLRK Wired Earbuds: First Drop Looks Pink",
-          "publisher": "PAP Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeEDXK3pxs9ZOrFEZgxfGNdd-ghLTYfzj3WmvvVEN8DUtCZKC6CA5_TOZ_ruI"
-        },
-        {
-          "url": "https://stupiddope.com/2026/12/skylrk-audio-goes-nationwide-at-target-on-december-6-with-the-domo-speaker-in-2-sizes/",
-          "title": "SKYLRK AUDIO Goes Nationwide at Target on December 6 With the DOMO Speaker in 2 Sizes",
-          "publisher": "stupidDOPE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUUtQfdglcUadK151MeN_CzPF8XUFkEz84n3DWI0YpPyrzdQ8Sy-W8UseTrKw"
-        }
-      ]
-    },
-    {
-      "query": "captain marvel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:40:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66137489/?ref_=nm_nwr_2",
-        "https://www.forbes.com/sites/paultassi/2026/12/02/leaked-spider-man-scene-reveals-new-doomsday-hero-and-abduction/",
-        "https://reactormag.com/spider-man-brand-new-day-new-post-credits-scene-doctor-strange-captain-marvel/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgUXupBFqIFI6X7YKGs5klOCCVvM_7Bs3K5wp9wK-gzWNvqkO2GJxmU3_oGoM",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66137489/?ref_=nm_nwr_2",
-          "title": "Avengers: Doomsday Officially Adds Benedict Cumberbatch's Doctor Strange To Its Cast",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgUXupBFqIFI6X7YKGs5klOCCVvM_7Bs3K5wp9wK-gzWNvqkO2GJxmU3_oGoM"
-        },
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/02/leaked-spider-man-scene-reveals-new-doomsday-hero-and-abduction/",
-          "title": "Leaked Spider-Man Scene Reveals New ‘Doomsday’ Hero And Abduction",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrhC_QC4Oz6HOaPEeolc6kHYTOPDdESPLgEqr0BSF2nIK9LF1HeFvAtuRgfZc"
-        },
-        {
-          "url": "https://reactormag.com/spider-man-brand-new-day-new-post-credits-scene-doctor-strange-captain-marvel/",
-          "title": "Spider-Man: Brand New Day New Post-Credits Scene Reveals What Happened to Doctor Strange and Captain Marvel",
-          "publisher": "reactormag.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8IcrBgQXjtkG2wzEzGLSnAXq0Ij75Qf8McipWcNIXE3cAZntsNebsTQKerdQ"
-        }
-      ]
-    },
-    {
-      "query": "california flash flooding",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-03T05:30:00Z",
-      "related_news_urls": [
-        "https://www.latimes.com/california/live/southern-california-flash-flooding-2026",
-        "https://www.cbsnews.com/losangeles/video/more-than-200-people-rescued-during-torrential-rain-in-ventura-county/",
-        "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20108352/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSy_YjyB8PGFqTwynst5aVq-LMOTXD3NYOHySxkqmEQ0PXI8VCGyjTTqqbcaw",
-      "image_credit": "Los Angeles Times",
-      "news": [
-        {
-          "url": "https://www.latimes.com/california/live/southern-california-flash-flooding-2026",
-          "title": "1 man killed, another missing following powerful storm; SoCal assesses damage",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSy_YjyB8PGFqTwynst5aVq-LMOTXD3NYOHySxkqmEQ0PXI8VCGyjTTqqbcaw"
-        },
-        {
-          "url": "https://www.cbsnews.com/losangeles/video/more-than-200-people-rescued-during-torrential-rain-in-ventura-county/",
-          "title": "More than 200 people rescued during torrential rain in Ventura County",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU1kFzrXiFXzIWBEdC7Ywjad-1Me61iZrrlif8LRwWOD4PZCQoRl5paFDFfPE"
-        },
-        {
-          "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20108352/",
-          "title": "Dramatic video shows floodwaters in Ventura County woman's condo, garage",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9aQgxDzCBSBsfw13wiWj1duc4f3bP_IGkQNtzAj177WKXtSZSYjZb2AzYXc0"
         }
       ]
     }
