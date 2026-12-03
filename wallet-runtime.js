@@ -68,7 +68,7 @@
     if(!target)return NEWS_URL;
     try{
       const existing=new URL(target,location.href);
-      if(existing.origin===new URL(NEWS_URL).origin&&existing.pathname.includes('/News-Phi/')&&existing.searchParams.get('phiTrack')==='1')return existing.href;
+      if(existing.origin===new URL(NEWS_URL).origin&&existing.pathname.toLowerCase().includes('/news-phi/')&&existing.searchParams.get('phiTrack')==='1')return existing.href;
     }catch{}
     const query=searchTerms(payload)||payload.title;
     const params=new URLSearchParams({
