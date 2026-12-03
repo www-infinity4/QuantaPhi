@@ -2,6 +2,7 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../workers/bubbles-tools/worker.mjs';
 import {parseMcpFunctionCall} from '../workers/bubbles-tools/mcp.mjs';
+import {compileSemanticReadPlan} from '../workers/bubbles-tools/semantic-read-plan.mjs';
 
 const call=(name,args)=>({choices:[{message:{tool_calls:[{type:'function',function:{
  name,arguments:JSON.stringify(args)
@@ -53,6 +54,14 @@ test('same semantic goal across differently worded requests executes the same re
   'a real invocation produces its own receipt');
 });
 
+test('structured output function calls use the same grounded execution path',async()=>{
+ const result=await assist('With 10 uH and 22 pF, calculate the frequency.',async()=>({
+  output:[{type:'function_call',name:'resonance_calculate',arguments:JSON.stringify({l:10,lUnit:'uH',c:22,cUnit:'pF'})}]
+ }));
+ assert.equal(result.semantic.state,'finished');
+ assert.equal(result.receipt.tool,'resonance.calculate');
+});
+
 test('ambiguous subjects and ungrounded model parameters never execute tools',async()=>{
  const ambiguous=[
   ['What frequency is it?',call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),'resonance_values_not_grounded'],
@@ -88,6 +97,26 @@ test('model tools remain an exact read-only allowlist; fake prose and write acti
  ]}}]}),null);
  assert.deepEqual(parseMcpFunctionCall(call('weather_current',{location:'Albia, Iowa'})),
   {name:'weather_current',location:'Albia, Iowa'});
+});
+
+test('semantic plans reject missing units, mismatched units and partially invented subjects',()=>{
+ const cases=[
+  ['Calculate 10 and 22 picofarads.',call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),'resonance_values_not_grounded'],
+  ['Calculate 10 microhenries and 22 picofarads.',call('resonance_calculate',{l:10,lUnit:'mH',c:22,cUnit:'pF'}),'resonance_parameters_mismatch'],
+  ['Calculate 0.0000000001 H and 22 pF.',call('resonance_calculate',{l:0.0000000002,lUnit:'H',c:22,cUnit:'pF'}),'resonance_parameters_mismatch'],
+  ['Is it chilly in Albia?',call('weather_current',{location:'Albia, Iowa'}),'weather_location_not_grounded'],
+  ['Find information about cats.',call('web_search',{query:'cats Omaha'}),'search_subject_not_grounded'],
+  ['Find information about cats.',call('web_search',{query:'cats NY'}),'search_subject_not_grounded'],
+  ['Compare a digital memory benchmark.',call('organic_memory_benchmark',{trials:999}),'unresolved_or_invalid_tool_request'],
+  ['Find cats.',call('web_search',{query:'cats',url:'https://example.com'}),'unresolved_or_invalid_tool_request']
+ ];
+ for(const [question,decision,reason] of cases){
+  const plan=compileSemanticReadPlan(question,decision);
+  assert.equal(plan.status,'needs_input',question);
+  assert.equal(plan.reason,reason,question);
+  assert.equal(plan.action,null);
+ }
+ assert.equal(compileSemanticReadPlan('Find cats in Omaha.',call('web_search',{query:'cats Omaha'})).status,'ready');
 });
 
 test('ordinary conversation keeps the fast one-model-turn path',async()=>{

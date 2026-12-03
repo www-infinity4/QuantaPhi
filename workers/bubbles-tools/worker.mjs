@@ -800,7 +800,8 @@ export function isAiQuotaError(error){
 async function runChatModel(env,model,options){
  const usable=result=>{
   const text=result?.response??result?.choices?.[0]?.message?.content;
-  const calls=result?.tool_calls??result?.choices?.[0]?.message?.tool_calls;
+  const calls=result?.choices?.[0]?.message?.tool_calls||result?.tool_calls||
+   result?.output?.filter?.(item=>item.type==='function_call');
   // Only the explicitly enabled semantic read turn may inspect tool calls.
   if(Array.isArray(calls)&&calls.length){
    if(options.tools)return result;

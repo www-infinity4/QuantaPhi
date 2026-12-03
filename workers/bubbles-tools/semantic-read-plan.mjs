@@ -8,13 +8,13 @@ import {parseResonanceSpeech} from './resonance.mjs';
 
 const normalize=text=>String(text||'').normalize('NFKC').toLowerCase()
   .replace(/[^a-z0-9]+/g,' ').replace(/\s+/g,' ').trim();
-const STOP=new Set(['the','and','for','with','what','when','where','which','that',
+const STOP=new Set(['a','an','in','of','on','to','the','and','for','with','what','when','where','which','that',
  'this','there','they','about','would','could','please','should','have',
  'from','into','some','give','tell','find','show','search','look','online',
  'latest','current','more','information','anything','something','it']);
-const terms=value=>normalize(value).split(' ').filter(w=>w.length>2&&!STOP.has(w));
+const terms=value=>normalize(value).split(' ').filter(w=>w&&!STOP.has(w));
 export const semanticReadTools=Object.freeze(['web_search','weather_current','resonance_calculate','news_headlines']);
-const matches=(a,b)=>Math.abs(Number(a)-Number(b))<1e-9*Math.max(1,Math.abs(a),Math.abs(b));
+const matches=(a,b)=>Math.abs(Number(a)-Number(b))<=1e-12*Math.max(Math.abs(a),Math.abs(b));
 const requestHasCall=result=>{
  const calls=result?.choices?.[0]?.message?.tool_calls||result?.tool_calls||
    result?.output?.filter?.(x=>x.type==='function_call');

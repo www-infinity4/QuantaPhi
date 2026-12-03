@@ -96,12 +96,16 @@ conversation is still one model call. No permission escalation or new external t
 
 The compiler is in `workers/bubbles-tools/semantic-read-plan.mjs`.
 It verifies that numerical component values and units match the original
-utterance, that a weather place was actually named, and that a search topic
-has a source-grounded subject. If the request is unresolved, it returns
+utterance, that a weather place was actually named, and that each meaningful
+search term appears in the utterance. This conservative check may ask for
+clarification rather than accept a synonym. The single-turn semantic catalog
+is limited to search, weather, resonance and news; the existing organic
+benchmark remains available through its separate deterministic and MCP paths.
+If the request is unresolved, it returns
 `waiting` with a specific missing-value question and runs no tool. The
 response marks `finished` only from a returned `complete` tool receipt;
 other receipt states are labeled `blocked` or `waiting`. Four paraphrases
-of one resonance goal and six ambiguous/unsafe cases are exercised in
+of one resonance goal and ambiguous/unsafe cases are exercised in
 `test/bubbles-semantic-tools.test.mjs`. This tests the **mocked structured
 model decision plus the real deterministic read adapter**. It is not a
 live-model paraphrase benchmark or a production phone test.
