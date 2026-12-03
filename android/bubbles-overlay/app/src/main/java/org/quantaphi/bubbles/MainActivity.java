@@ -24,20 +24,29 @@ import android.app.AlertDialog;
 
 public final class MainActivity extends Activity {
     private static final int OVERLAY_REQUEST = 61;
+    private static final int TERMUX_PERMISSION_REQUEST = 68;
     private static final int PERMISSIONS_REQUEST = 62;
     private TextView state;
     private final android.os.Handler ui = new android.os.Handler(android.os.Looper.getMainLooper());
     private Runnable refreshStatus;
     private Runnable refreshScreenPermission;
     private Runnable refreshChatGPTStatus;
+    private Runnable refreshRecommendedSetup;
+    private Runnable refreshPrimaryControls;
     private final java.util.concurrent.ExecutorService mediaWork = java.util.concurrent.Executors.newSingleThreadExecutor();
-    private static final int SCREEN_REQUEST = 63, CAMERA_REQUEST = 64, IMAGE_REQUEST = 65, PHONE_AUDIO_REQUEST = 66;
+    private static final int SCREEN_REQUEST = 63, CAMERA_REQUEST = 64, IMAGE_REQUEST = 65,
+        PHONE_AUDIO_REQUEST = 66, CAPCUT_MEDIA_REQUEST = 67;
     private boolean screenshot;
+    private boolean pendingNativeScreenVideo;
     private int screenIntervalSeconds, screenDurationSeconds;
     private String extracted = "";
 
     @Override public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        NavigationContrast.apply(this);
+        // A killed recording/export service may leave a valid MP4 outside Gallery.
+        // Scan and restore only when no screen recording is running.
+        CaptureRecovery.recover(this);
         LinearLayout layout = new LinearLayout(this);
         layout.setOrientation(LinearLayout.VERTICAL);
         layout.setPadding(38, 48, 38, 28);
@@ -51,13 +60,39 @@ public final class MainActivity extends Activity {
         layout.addView(title);
 
         TextView copy = new TextView(this);
-        copy.setText("Enable Bubbles once, approve Android microphone and overlay permissions, then just talk. Your floating APK uses the same QuantaPhi Bubbles page and Robot Brain. To link Robot Brain, get the one-time code on verified QuantaPhi, paste it directly into the floating chat message box, then Send. There is no separate pairing button. Drag the floating orb anywhere.\\n\\nSay 'record', 'stop', 'turn on video', 'record my screen', 'take a screenshot', or 'take a screenshot every five seconds for five minutes'. Bubbles handles the controls; Android asks you to approve screen capture. Captures stay on your phone.");
+        // The normal phone screen is a launcher, not a control dashboard.
+        // Opening the orb is sufficient; a wake phrase is never required.
+        copy.setText("Tap Start and allow Android microphone/overlay permission. "
+            + "Tap the Bubbles orb to open chat, and use Hide to tuck it away. "
+            + "Other tools and optional permissions are under More settings.");
         copy.setTextColor(Color.rgb(101, 83, 111));
         copy.setTextSize(16);
         copy.setPadding(0, 25, 0, 25);
         layout.addView(copy);
+        // First-run setup never grants Android permissions by itself.
+        Button recommended = new Button(this);
+        recommended.setText("Recommended setup");
+        recommended.setOnClickListener(view -> {
+            if (!canTalk()) { checkAndStart(); return; }
+            if (!BrainLearningService.isConnected()) {
+                state.setText("Enable Bubbles screen reading in Android Accessibility settings, then return here.");
+                startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
+                return;
+            }
+            if (!BubblesService.isSessionRunning()) checkAndStart();
+            else startForegroundService(new Intent(this, BubblesService.class)
+                .setAction(BubblesService.ACTION_SCREEN_FOLLOW_ON));
+            state.setText("Screen follow uses Accessibility to read the fresh screen with each Bubbles request. Say 'stop screen sharing' to turn it off.");
+        });
+        refreshRecommendedSetup = () -> recommended.setText(!canTalk()
+            ? "Recommended setup · enable Bubbles voice"
+            : !BrainLearningService.isConnected()
+                ? "Recommended setup · enable screen access"
+                : "Ready · open Bubbles chat");
+        refreshRecommendedSetup.run();
+        layout.addView(recommended);
         Button connect = new Button(this);
-        connect.setText("Enable the floating Bubbles assistant");
+        connect.setText("Start or resume Bubbles voice");
         connect.setOnClickListener(view -> checkAndStart());
         layout.addView(connect);
 
@@ -80,6 +115,13 @@ public final class MainActivity extends Activity {
             state.setText("In Accessibility settings, enable Brain workflow learning for Bubbles Preview. Android asks you to approve it once.");
         });
         layout.addView(screenAccess);
+        // Chrome app is the regular QuantaPhi website origin, so it can keep
+        // Chrome's valid site session. It is not an Android overlay replacement.
+        Button chromeSite = new Button(this);
+        chromeSite.setText("Chrome · install or open Bubbles website");
+        chromeSite.setOnClickListener(v -> state.setText(AppControlBridge.openChromeSite(
+            this, "https://quantaphi.org/bubbles-chrome.html", "Bubbles website in Chrome")));
+        layout.addView(chromeSite);
         Button phoneTool = new Button(this);
         phoneTool.setText("Allow IBM / Gemini phone tool for 10 minutes");
         phoneTool.setOnClickListener(v -> {
@@ -112,6 +154,15 @@ public final class MainActivity extends Activity {
                 .setAction(BubblesService.ACTION_OPEN_CHAT));
         });
         layout.addView(chat);
+        Button githubAccess = new Button(this);
+        githubAccess.setText("GitHub · check access in Bubbles");
+        githubAccess.setOnClickListener(view -> {
+            if (!canTalk()) { checkAndStart(); return; }
+            startForegroundService(new Intent(this, BubblesService.class)
+                .setAction(BubblesService.ACTION_OPEN_CHAT));
+            state.setText("In Bubbles chat say 'check GitHub access'. The owner connection must return a real receipt before any GitHub write.");
+        });
+        layout.addView(githubAccess);
         Button interrupt = new Button(this);
         interrupt.setText("Stop Bubbles talking (keep listening)");
         interrupt.setOnClickListener(view -> startService(new Intent(this, BubblesService.class)
@@ -138,7 +189,7 @@ public final class MainActivity extends Activity {
         TextView voiceStatus = new TextView(this);
         voiceStatus.setTextColor(Color.rgb(48, 36, 62));
         voiceStatus.setTextSize(16);
-        Runnable refreshVoice = () -> voiceStatus.setText("Voice: " + BrainNotes.prefs(this).getString("voice_state", "not started")
+        Runnable refreshVoice = () -> { if (refreshPrimaryControls != null) refreshPrimaryControls.run(); voiceStatus.setText("Voice: " + BrainNotes.prefs(this).getString("voice_state", "not started")
                 + "\nAI provider: " + BrainNotes.prefs(this).getString("ai_provider", "not connected yet")
                 + "\nSpeech engine: " + getSharedPreferences(BubblesVoicePicker.PREFS, MODE_PRIVATE).getString(BubblesVoicePicker.ENGINE, "Android default")
                 + "\nVoice choice: " + getSharedPreferences(BubblesVoicePicker.PREFS, MODE_PRIVATE).getString(BubblesVoicePicker.VOICE_NAME, "system default")
@@ -147,8 +198,14 @@ public final class MainActivity extends Activity {
                 + "\nLast problem: " + BrainNotes.prefs(this).getString("last_error", "None recorded")
                 + "\nScreen access: " + (BrainLearningService.isConnected() ? "ON" : "OFF — tap Enable Bubbles screen reading above")
                 + "\nLast screen result: " + BrainNotes.prefs(this).getString("screen_state", "No screen read yet")
+                + "\nUI job: " + BrainNotes.prefs(this).getString("workflow_receipt", "No UI job started")
                 + "\nCapture: " + BrainNotes.prefs(this).getString("capture_state", "None")
-                + "\nSound: " + BrainNotes.prefs(this).getString("audio_state", "None"));
+                + "\nRecovered recordings: " + BrainNotes.prefs(this).getString("capture_recovery_state", "No recovery needed")
+                + "\nSound: " + BrainNotes.prefs(this).getString("audio_state", "None")
+                + "\nBackground phone audio: " + BrainNotes.prefs(this).getString("phone_media_state", "Not enabled")
+                + "\nLast phone audio heard: " + BrainNotes.prefs(this).getString("phone_media_last_received", "Nothing transcribed")
+                + "\nLast room words heard: " + BrainNotes.prefs(this).getString("room_notes_last_received", "No room notes")
+                + "\nBackground issue: " + BrainNotes.prefs(this).getString("phone_media_last_failure", "None recorded")); };
         refreshStatus = new Runnable() { public void run() { refreshVoice.run(); ui.postDelayed(this, 1000); } };
         refreshVoice.run();
         Button diagnostics = new Button(this);
@@ -200,36 +257,20 @@ public final class MainActivity extends Activity {
                 + "Your ChatGPT conversations, memories and ChatGPT voice are not shared. "
                 + "Your sign-in tokens remain encrypted on this phone; Oracle remains available otherwise. "
                 + "ChatGPT sign-in does not authorize QuantaPhi wallet transfers; they need a separate verified wallet signature. "
-                + "GPT image generation and GPT Live voice are not included with this connection.");
+                + "GPT image generation and GPT Live voice are not included with this connection. "
+            + "Chrome logins are not imported automatically.");
         chatgptNotice.setTextColor(Color.rgb(101, 83, 111));
         layout.addView(chatgptNotice);
         Button naturalVoice = new Button(this);
         naturalVoice.setText("Choose and test Bubbles voice");
         naturalVoice.setOnClickListener(v -> BubblesVoicePicker.show(this, state::setText));
         layout.addView(naturalVoice);
-        Button androidTts = new Button(this);
-        androidTts.setText("Change Android speech engine");
-        androidTts.setOnClickListener(v -> {
-            try {
-                startActivity(new Intent("com.android.settings.TTS_SETTINGS"));
-            } catch (Exception error) {
-                state.setText("Open Android Settings → Accessibility → Text-to-speech output to select a voice engine.");
-            }
-        });
-        layout.addView(androidTts);
-        Button installNeural = new Button(this);
-        installNeural.setText("Optional: install open-source neural voices");
-        installNeural.setOnClickListener(v -> {
-            try {
-                startActivity(new Intent(Intent.ACTION_VIEW,
-                        android.net.Uri.parse("https://github.com/HayaiApp/HayaiTTS/releases")));
-            } catch (Exception error) {
-                state.setText("Could not open the open-source voice engine repository.");
-            }
-        });
-        layout.addView(installNeural);
+        Button neuralVoice = new Button(this);
+        neuralVoice.setText("Enable free neural voice");
+        neuralVoice.setOnClickListener(v -> BubblesVoicePicker.enableFreeNeural(this, state::setText));
+        layout.addView(neuralVoice);
         TextView voiceNotice = new TextView(this);
-        voiceNotice.setText("Choose an installed speech voice, hear a sample, and use it for Bubbles. Change the Android engine first to add HayaiTTS voices. These are not licensed ChatGPT Live voices.");
+        voiceNotice.setText("Bubbles can speak through a free offline neural engine without changing Android's default voice. Install HayaiTTS if prompted; Bubbles keeps its original voice if unavailable.");
         voiceNotice.setTextColor(Color.rgb(101, 83, 111));
         layout.addView(voiceNotice);
 
@@ -253,9 +294,8 @@ public final class MainActivity extends Activity {
         });
         layout.addView(advancedCapture);
         TextView captureInfo = new TextView(this);
-        captureInfo.setText("Listening is not the same as saving an audio recording. Just speak to Bubbles. "
-                + "Screen videos automatically include microphone audio in one MP4. Screen capture requires Android approval. "
-                + "Saved files remain on this phone.");
+        captureInfo.setText("Bubbles has its own native screen recorder: say 'Bubbles, record' to request Android screen permission, then say 'stop' to save to Movies/Bubbles. "
+                + "No XRecorder or DU Recorder installation is needed. The microphone voice stream is shared for recording.");
         captureInfo.setTextColor(Color.rgb(101, 83, 111));
         advancedCapture.addView(captureInfo);
         Button sound = new Button(this);
@@ -270,7 +310,7 @@ public final class MainActivity extends Activity {
         saveSound.setOnClickListener(v -> startService(new Intent(this, BubblesService.class).setAction(BubblesService.ACTION_SAVE_AUDIO)));
         advancedCapture.addView(saveSound);
         Button screenVideo = new Button(this);
-        screenVideo.setText("Record screen video");
+        screenVideo.setText("Record screen video in Bubbles");
         screenVideo.setOnClickListener(v -> beginScreen(false));
         advancedCapture.addView(screenVideo);
         Button screenImage = new Button(this);
@@ -278,11 +318,17 @@ public final class MainActivity extends Activity {
         screenImage.setOnClickListener(v -> beginScreen(true));
         advancedCapture.addView(screenImage);
         Button stopScreen = new Button(this);
-        stopScreen.setText("Stop screen capture");
+        stopScreen.setText("Stop and save Bubbles screen recording");
         stopScreen.setOnClickListener(v -> {
-            startService(new Intent(this, ScreenCaptureService.class).setAction(ScreenCaptureService.STOP));
+            if (BrainNotes.prefs(this).getBoolean("capture_active", false))
+                startService(new Intent(this, ScreenCaptureService.class).setAction(ScreenCaptureService.STOP));
+            else state.setText("No native Bubbles screen recording is active.");
         });
         advancedCapture.addView(stopScreen);
+        Button capcut = new Button(this);
+        capcut.setText("Edit / extract sound from a clip in CapCut");
+        capcut.setOnClickListener(v -> chooseCapCutMedia());
+        advancedCapture.addView(capcut);
         // Explicitly separate background room speech from the Bubbles owner chat.
         // This uses the existing microphone; it does NOT silently open another.
         TextView roomDescription = new TextView(this);
@@ -541,6 +587,38 @@ public final class MainActivity extends Activity {
 
 
 
+        // Only required, context-sensitive controls belong on the phone's first screen.
+        // All optional permissions, account links, recording and diagnostics stay intact
+        // and available on demand, but do not obscure Start / Chat / Stop.
+        java.util.List<View> essentials = java.util.Arrays.asList(
+            title, copy, connect, chat, stop, state);
+        LinearLayout advanced = new LinearLayout(this);
+        advanced.setOrientation(LinearLayout.VERTICAL);
+        advanced.setVisibility(View.GONE);
+        for (int i = layout.getChildCount() - 1; i >= 0; i--) {
+            View child = layout.getChildAt(i);
+            if (essentials.contains(child)) continue;
+            layout.removeViewAt(i);
+            advanced.addView(child, 0);
+        }
+        Button more = new Button(this);
+        more.setText("More settings and diagnostics");
+        more.setOnClickListener(view -> {
+            boolean show = advanced.getVisibility() != View.VISIBLE;
+            advanced.setVisibility(show ? View.VISIBLE : View.GONE);
+            more.setText(show ? "Hide advanced settings" : "More settings and diagnostics");
+        });
+        layout.addView(more);
+        layout.addView(advanced);
+        refreshPrimaryControls = () -> {
+            boolean running = BubblesService.isSessionRunning();
+            String voice = BrainNotes.prefs(this).getString("voice_state", "not started");
+            boolean needsStart = !running || "muted".equals(voice) || "error".equals(voice);
+            connect.setVisibility(needsStart ? View.VISIBLE : View.GONE);
+            chat.setVisibility(running ? View.VISIBLE : View.GONE);
+            stop.setVisibility(running ? View.VISIBLE : View.GONE);
+        };
+        refreshPrimaryControls.run();
         styleOracleControls(layout);
         ScrollView scroll=new ScrollView(this);
         scroll.setBackgroundColor(Color.rgb(251, 247, 238));
@@ -553,7 +631,7 @@ public final class MainActivity extends Activity {
         if (view instanceof Button) {
             Button button=(Button)view;
             String label=button.getText().toString().toLowerCase(java.util.Locale.ROOT);
-            boolean primary=label.contains("enable the floating") ||
+            boolean primary=label.contains("start or resume bubbles voice") ||
                 label.equals("continue with chatgpt") || label.equals("send") ||
                 label.contains("save brain name");
             boolean warning=label.contains("stop bubbles and release");
@@ -596,6 +674,10 @@ public final class MainActivity extends Activity {
             getIntent().setData(null);
             if (state != null) state.setText("Welcome back to Bubbles. Your secure sign-in is finishing; the account status will update when verified.");
         }
+        if (getIntent().getBooleanExtra("termux_python_probe", false)) {
+            getIntent().removeExtra("termux_python_probe");
+            ui.post(this::offerTermuxPythonProbe);
+        }
         // Only the user's explicit first-party Bubbles button can request this flow.
         // Tokens are encrypted in Android Keystore and never passed to WebView.
         if(getIntent().getBooleanExtra("open_chatgpt_signin",false)){
@@ -606,6 +688,11 @@ public final class MainActivity extends Activity {
                 if (state != null) state.setText(ChatGPTSignIn.status(this)+"\n"+result);
             });
         }
+        if (getIntent().hasExtra("capcut_action")) {
+            getIntent().removeExtra("capcut_action");
+            ((android.app.NotificationManager)getSystemService(NOTIFICATION_SERVICE)).cancel(517);
+            ui.post(this::chooseCapCutMedia);
+        }
         if (getIntent().getBooleanExtra("pick_bubbles_image",false)
                 || getIntent().getBooleanExtra("pick_bubbles_history",false)) {
             boolean history = getIntent().getBooleanExtra("pick_bubbles_history",false);
@@ -615,7 +702,19 @@ public final class MainActivity extends Activity {
         }
         if (refreshChatGPTStatus != null) refreshChatGPTStatus.run();
         if (refreshScreenPermission != null) refreshScreenPermission.run();
+        if (refreshRecommendedSetup != null) refreshRecommendedSetup.run();
         if (refreshStatus != null) { ui.removeCallbacks(refreshStatus); refreshStatus.run(); }
+        // After first launch and Android overlay/mic approval, the orb appears
+        // automatically when Bubbles is opened. Explicit Stop is respected.
+        // We do NOT launch a background microphone at installation or reboot:
+        // Android requires a visible user-started foreground session.
+        if (canTalk() && !BubblesService.isSessionRunning()
+                && BrainNotes.prefs(this).getBoolean("orb_auto_resume", true)) {
+            ui.postDelayed(() -> {
+                if (!isFinishing() && !BubblesService.isSessionRunning() && canTalk()
+                        && BrainNotes.prefs(this).getBoolean("orb_auto_resume", true)) checkAndStart();
+            }, 250L);
+        }
         String voiceCapture = getIntent().getStringExtra("voice_capture");
         if (voiceCapture != null) {
             ((android.app.NotificationManager)getSystemService(NOTIFICATION_SERVICE)).cancel(513);
@@ -646,6 +745,10 @@ public final class MainActivity extends Activity {
     @Override protected void onNewIntent(Intent intent) {
         super.onNewIntent(intent);
         setIntent(intent);
+        if (intent != null && intent.getBooleanExtra("termux_python_probe", false)) {
+            intent.removeExtra("termux_python_probe");
+            ui.post(this::offerTermuxPythonProbe);
+        }
         // A notification tap can reach an ALREADY RESUMED singleTop activity.
         // onResume is not guaranteed to run a second time in that case, so
         // the Android screen-sharing permission dialog must be opened here too.
@@ -656,6 +759,11 @@ public final class MainActivity extends Activity {
             intent.removeExtra("pick_bubbles_history");
             openBubblesDocumentPicker(history);
         }
+        if (intent != null && intent.hasExtra("capcut_action")) {
+            intent.removeExtra("capcut_action");
+            ((android.app.NotificationManager)getSystemService(NOTIFICATION_SERVICE)).cancel(517);
+            ui.post(this::chooseCapCutMedia);
+        }
         if (intent != null && intent.hasExtra("voice_capture")) {
             String action = intent.getStringExtra("voice_capture");
             int seconds = intent.getIntExtra("interval_seconds", 5);
@@ -664,6 +772,27 @@ public final class MainActivity extends Activity {
             ((android.app.NotificationManager)getSystemService(NOTIFICATION_SERVICE)).cancel(513);
             ui.post(() -> handleVoiceCapture(action, seconds, duration));
         }
+    }
+    private void offerTermuxPythonProbe() {
+        if (state == null) return;
+        if (!TermuxProbe.installed(this)) {
+            state.setText("Termux is not installed or isn't visible. No test was run.");
+            return;
+        }
+        if (!TermuxProbe.permitted(this)) {
+            state.setText("Allow Bubbles to run commands in Termux. Android may show an Additional permissions prompt.");
+            try { requestPermissions(new String[]{TermuxProbe.PERMISSION}, TERMUX_PERMISSION_REQUEST); }
+            catch (RuntimeException error) {
+                state.setText("Open Android Settings → Apps → Bubbles → Permissions → Additional permissions and allow Termux commands.");
+            }
+            return;
+        }
+        new AlertDialog.Builder(this)
+            .setTitle("Test Python with Termux")
+            .setMessage("Run a fixed Python 2 + 2 diagnostic in the real Termux app? No packages will be installed. Below 16 MiB free, no test file is created. Otherwise the one temporary test directory is removed after execution. Python, projects and credentials stay intact.")
+            .setNegativeButton("Cancel", (dialog, which) -> { TermuxProbe.cancel(this); state.setText("Python test cancelled."); })
+            .setPositiveButton("Test Python", (dialog, which) -> state.setText(TermuxProbe.run(this)))
+            .show();
     }
     private void openBubblesDocumentPicker(boolean historyJson) {
         // Explicit Android SAF selection; no background access to account data.
@@ -738,10 +867,29 @@ public final class MainActivity extends Activity {
     }
 
     private void beginScreen(boolean image) {
-        if (!image && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
-            state.setText("Screen video includes your microphone. Approve microphone access first.");
-            checkAndStart(); return;
+        if (!image && !BubblesService.isSessionRunning()) {
+            // The built-in recorder borrows Bubbles' single active voice stream,
+            // not a competing microphone connection that can silence speech.
+            pendingNativeScreenVideo = true;
+            checkAndStart();
+            ui.postDelayed(() -> {
+                if (!pendingNativeScreenVideo) return;
+                if (BubblesService.isSessionRunning()) beginScreen(false);
+                else state.setText("Start Bubbles listening before recording video.");
+            }, 900L);
+            return;
         }
+        if (BrainNotes.prefs(this).getBoolean("capture_active", false)) {
+            state.setText("Screen recording is already active; say stop to save.");
+            return;
+        }
+        if (!image && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+            pendingNativeScreenVideo = true;
+            state.setText("Approve microphone access before recording.");
+            requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, PERMISSIONS_REQUEST);
+            return;
+        }
+        pendingNativeScreenVideo = false;
         screenshot = image;
         android.media.projection.MediaProjectionManager projection = (android.media.projection.MediaProjectionManager) getSystemService(MEDIA_PROJECTION_SERVICE);
         startActivityForResult(projection.createScreenCaptureIntent(), SCREEN_REQUEST);
@@ -766,17 +914,39 @@ public final class MainActivity extends Activity {
             return;
         }
         try {
+            BrainNotes.prefs(this).edit().putBoolean("orb_auto_resume", true).apply();
             Intent intent = new Intent(this, BubblesService.class);
+            if (BubblesService.isSessionRunning())
+                intent.setAction(BubblesService.ACTION_RESUME);
             if (Build.VERSION.SDK_INT >= 26) startForegroundService(intent);
             else startService(intent);
-            state.setText("Bubbles started. Just speak your request. The bubble remains visible above other apps.");
+            state.setText("Requested Bubbles listening. When the orb is active, say Bubbles to show chat or Bubbles hideaway to hide it.");
         } catch (Exception error) {
             state.setText("Android could not start the microphone service: " + error.getClass().getSimpleName());
         }
     }
 
+    private void chooseCapCutMedia() {
+        try {
+            Intent picker = new Intent(Intent.ACTION_OPEN_DOCUMENT);
+            picker.addCategory(Intent.CATEGORY_OPENABLE);
+            picker.setType("*/*");
+            picker.putExtra(Intent.EXTRA_MIME_TYPES, new String[]{"video/*", "audio/*"});
+            startActivityForResult(picker, CAPCUT_MEDIA_REQUEST);
+        } catch (RuntimeException error) {
+            state.setText("Could not open the clip picker.");
+        }
+    }
+
     @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == CAPCUT_MEDIA_REQUEST) {
+            if (resultCode == RESULT_OK && data != null && data.getData() != null) {
+                CapCutBridge.openSelected(this, data.getData(),
+                    getContentResolver().getType(data.getData()), state);
+            } else state.setText("No clip selected.");
+            return;
+        }
         if (requestCode == IMAGE_REQUEST) {
             BubblesService.completeImagePicker(resultCode == RESULT_OK && data != null ? data.getData() : null);
             moveTaskToBack(true);
@@ -848,6 +1018,11 @@ public final class MainActivity extends Activity {
 
     @Override public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] results) {
         super.onRequestPermissionsResult(requestCode, permissions, results);
+        if (requestCode == TERMUX_PERMISSION_REQUEST) {
+            if (TermuxProbe.permitted(this)) ui.post(this::offerTermuxPythonProbe);
+            else state.setText("Termux command permission not granted. Nothing was run. Check Bubbles Additional permissions.");
+            return;
+        }
         if (requestCode != PERMISSIONS_REQUEST) return;
         for (int result : results) {
             if (result != PackageManager.PERMISSION_GRANTED) {
@@ -856,6 +1031,12 @@ public final class MainActivity extends Activity {
             }
         }
         checkAndStart();
+        if (pendingNativeScreenVideo) {
+            ui.postDelayed(() -> {
+                if (pendingNativeScreenVideo && BubblesService.isSessionRunning())
+                    beginScreen(false);
+            }, 900L);
+        }
     }
 }
 

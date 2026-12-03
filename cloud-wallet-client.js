@@ -18,6 +18,15 @@ function findDeviceToken(){
   return candidates.length===1?candidates[0].token:'';
  }catch{return ''}
 }
+async function readLedgerState(token,timeoutMs){
+ const controller=new AbortController();
+ const timer=setTimeout(()=>controller.abort(),timeoutMs);
+ try{
+  const response=await fetch('https://starquest-ledger.marvaseater.workers.dev/v1/state',{headers:{authorization:'Bearer '+token},cache:'no-store',signal:controller.signal});
+  const payload=await response.json().catch(()=>({}));
+  return {response,payload};
+ }finally{clearTimeout(timer)}
+}
 async function resolveDeviceToken(){
  const exact=findDeviceToken();if(exact)return exact;
  const candidates=deviceCandidates();if(!candidates.length)return '';
@@ -27,8 +36,7 @@ async function resolveDeviceToken(){
  let only=null,valid=0;
  for(const candidate of candidates){
   try{
-   const response=await fetch('https://starquest-ledger.marvaseater.workers.dev/v1/state',{headers:{authorization:'Bearer '+candidate.token},cache:'no-store',signal:AbortSignal.timeout(5000)});
-   const payload=await response.json().catch(()=>({}));if(!response.ok||!payload?.ok||!payload?.state)continue;
+   const {response,payload}=await readLedgerState(candidate.token,5000);if(!response.ok||!payload?.ok||!payload?.state)continue;
    const username=String(payload.state.username||'').trim().toLowerCase();
    if(!username||username!==candidate.username)continue;
    valid++;const entry={candidate,username};
@@ -47,8 +55,7 @@ function hasAccountProfile(){
 async function recoverAccountProfileFromDevice(){
  const token=await resolveDeviceToken();if(!token||hasAccountProfile())return hasAccountProfile();
  try{
-  const response=await fetch('https://starquest-ledger.marvaseater.workers.dev/v1/state',{headers:{authorization:'Bearer '+token},cache:'no-store',signal:AbortSignal.timeout(8000)});
-  const payload=await response.json().catch(()=>({}));
+  const {response,payload}=await readLedgerState(token,8000);
   if(!response.ok||!payload?.ok||!payload?.state)return false;
   const state=payload.state,username=String(state.username||'').trim().toLowerCase();
   if(!username||storedToken(DEVICE_PREFIX+username)!==token)return false;
@@ -142,7 +149,7 @@ const ready=PAID_ORIGINS.has(location.origin)?new Promise(resolve=>{
  };
  if(document.body)start();else document.addEventListener('DOMContentLoaded',start,{once:true});
 }):Promise.resolve();
-global.QuantaCloudConnection={ready,status:connectionStatus,hasCredential:()=>Boolean(findDeviceToken()),hasAccountProfile,recoverAccountProfileFromDevice,resolveDeviceToken,async authenticatedFetch(target,options={}){
+global.QuantaCloudConnection={ready,status:connectionStatus,hasCredential:()=>Boolean(findDeviceToken()),hasAccountProfile,recoverAccountProfileFromDevice,resolveDeviceToken,queueBitVoucher,retryBitVouchers,async authenticatedFetch(target,options={}){
  if(!findDeviceToken())await ready;
  if(!findDeviceToken())await recoverAccountProfileFromDevice();
  const url=new URL(target);
@@ -154,6 +161,47 @@ global.QuantaCloudConnection={ready,status:connectionStatus,hasCredential:()=>Bo
  const body=options.body&&typeof options.body==='object'?JSON.stringify(options.body):options.body;
  return fetch(target,{...options,body,headers:{...(options.headers||{}),'content-type':'application/json',authorization:'Bearer '+token}});
 }};
+const BIT_OUTBOX='infinity_pending_bit_vouchers_v2:';
+let bitDrainRunning=false;
+function pendingBitVouchers(){
+ const entries=[];
+ for(let i=0;i<localStorage.length;i++){
+  const key=localStorage.key(i)||'';if(!key.startsWith(BIT_OUTBOX))continue;
+  const entry=read(key,null);if(entry?.voucher?.packet?.receiptId)entries.push({key,...entry});
+ }
+ return entries.sort((a,b)=>(a.retryAfter||0)-(b.retryAfter||0)||a.key.localeCompare(b.key));
+}
+async function queueBitVoucher(voucher){
+ if(!/^bb_[a-f0-9]{64}$/.test(voucher?.packet?.receiptId||'')||!/^[a-f0-9]{64}$/.test(voucher?.signature||'')||JSON.stringify(voucher).length>3000)return;
+ const key=BIT_OUTBOX+voucher.packet.receiptId;
+ try{if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify({voucher,retryAfter:0,attempts:0}));}catch{return}
+ return retryBitVouchers();
+}
+async function retryBitVouchers(){
+ if(bitDrainRunning)return;bitDrainRunning=true;
+ try{
+  const token=findDeviceToken()||await resolveDeviceToken();if(!token)return;
+  for(const entry of pendingBitVouchers().filter(item=>(item.retryAfter||0)<=Date.now()).slice(0,5)){
+   let settled=false;
+   try{
+    const response=await fetch(ENDPOINT+'/v1/wallet/credit-voucher',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify(entry.voucher),signal:AbortSignal.timeout(8000)});
+    const proof=await response.json();
+    if(response.ok&&proof.ok===true&&proof.asset==='BUBBLE_BIT'&&proof.receiptId===entry.voucher.packet.receiptId&&/^bb_[a-f0-9]{64}$/.test(proof.creditId||'')&&proof.amount===1){
+     localStorage.removeItem(entry.key);settled=true;
+     global.dispatchEvent(new CustomEvent('bubbles:bit-credit',{detail:{receiptId:proof.creditId,amount:1}}));
+    }
+   }catch{/* Retry the remaining independent entitlements even during a partial outage. */}
+   if(!settled&&localStorage.getItem(entry.key)){
+    const attempts=Math.min(10,(entry.attempts||0)+1);
+    localStorage.setItem(entry.key,JSON.stringify({voucher:entry.voucher,attempts,retryAfter:Date.now()+Math.min(3600000,30000*2**(attempts-1))}));
+   }
+  }
+ }catch{/* Per-receipt keys survive storage and network outages without replacing other tabs' work. */}
+ finally{bitDrainRunning=false}
+}
+global.addEventListener?.('online',()=>void retryBitVouchers());
+if(typeof document!=='undefined')document.addEventListener?.('starquest:ledger-connected',()=>void retryBitVouchers());
+if(typeof setInterval==='function'&&typeof document!=='undefined')setInterval(()=>{if(document.visibilityState==='visible')void retryBitVouchers()},30000);
 function recoverWallet(force=false){
  if(!PAID_ORIGINS.has(location.origin)||(!force&&findDeviceToken()&&hasAccountProfile()))return false;
  try{
@@ -196,4 +244,28 @@ class InfinityUnifiedWallet{
  subscribe(listener){this.listeners.add(listener);if(this.state)listener(this.state);return()=>this.listeners.delete(listener)}
 }
 global.InfinityCloudWallet=InfinityUnifiedWallet;
+
+/* A permanent recovery entry point: deleting browser history must not strand D1 wallet records. */
+function installCloudWalletRecoveryLink(){
+ if(!['/','/index.html','/QuantaPhi/','/QuantaPhi/index.html'].includes(location.pathname))return;
+ if(document.getElementById('qpCloudRecoveryLink'))return;
+ // Recovery belongs in the existing hamburger's account links, not as a large chip
+ // between the wallet summary and the main search. All older standalone pages
+ // without a menu retain the original visible recovery entry.
+ const target=document.getElementById('qmenu')||document.querySelector('.qbalances')||document.querySelector('.qtop');
+ if(!target)return;
+ const link=document.createElement('a');
+ link.id='qpCloudRecoveryLink';
+ link.href='/wallet-recovery.html';
+ link.textContent='Find Cloud Tokens';
+ link.setAttribute('aria-label','Find StarCoins, Quants and Infinity records in Cloudflare');
+ Object.assign(link.style,{display:'inline-flex',alignItems:'center',justifyContent:'center',borderRadius:'999px',border:'1px solid #bba0df',background:'#f0e3fc',color:'#4a207f',padding:'8px 12px',minHeight:'40px',fontSize:'13px',fontWeight:'800',textDecoration:'none',whiteSpace:'nowrap'});
+ const walletMenu=document.getElementById('qmenuWallet');
+ if(target.id==='qmenu'&&walletMenu?.parentElement===target)walletMenu.insertAdjacentElement('afterend',link);
+ else target.appendChild(link);
+}
+if(typeof document!=='undefined'){
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',installCloudWalletRecoveryLink,{once:true});
+ else installCloudWalletRecoveryLink();
+}
 })(window);
