@@ -93,10 +93,10 @@ export async function handleEventData(request,env){
     if(request.method==='GET'){
       const c=cursor.cursor;
       const query=c
-        ? 'SELECT id,event_type,target_entity,numerical_value,created_at_ms FROM events WHERE user_id=? AND (created_at_ms<? OR (created_at_ms=? AND id<?)) ORDER BY created_at_ms DESC,id DESC LIMIT 101'
+        ? 'SELECT id,event_type,target_entity,numerical_value,created_at_ms FROM events WHERE user_id=? AND (created_at_ms,id)<(?,?) ORDER BY created_at_ms DESC,id DESC LIMIT 101'
         : 'SELECT id,event_type,target_entity,numerical_value,created_at_ms FROM events WHERE user_id=? ORDER BY created_at_ms DESC,id DESC LIMIT 101';
       const result=c
-        ? await db.prepare(query).bind(id,c.at,c.at,c.id).all()
+        ? await db.prepare(query).bind(id,c.at,c.id).all()
         : await db.prepare(query).bind(id).all();
       if(!Array.isArray(result?.results))return json({error:'export_unavailable'},503);
       const rows=result.results.slice(0,PAGE_SIZE).map(row=>({

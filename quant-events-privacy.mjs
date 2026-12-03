@@ -93,8 +93,8 @@ function dataState(message){
   eraseCheck.disabled=dataBusy;
   eraseButton.disabled=dataBusy||!eraseCheck.checked;
 }
-async function dataRequest(method,body,cursor){
-  const token=await resolveConnectorWalletToken(window);
+async function dataRequest(method,body,cursor,token){
+  token=token??await resolveConnectorWalletToken(window);
   const controller=new AbortController();
   const timeout=setTimeout(()=>controller.abort(),12000);
   try{
@@ -116,6 +116,8 @@ function dataError(error){
     return 'Your event data service is not active yet. Nothing was downloaded or changed.';
   if(code==='wallet_session_not_verified'||code==='verified_wallet_required')
     return 'Sign into your verified QuantaPhi Wallet before using the data controls.';
+  if(code==='wallet_selection_changed')
+    return 'Your Wallet selection changed during export. Nothing was downloaded; try again for the selected Wallet.';
   if(code==='export_too_large')
     return 'Your event history is larger than this browser export limit. No partial download was represented as complete.';
   return 'Could not verify the data operation ('+code+'). Check status before trying again.';
@@ -124,11 +126,27 @@ exportButton.addEventListener('click',async()=>{
   if(dataBusy)return;
   dataBusy=true;
   dataState('Reading your verified Wallet event history…');
+  let selectionChanged=false;
+  const onStorage=event=>{
+    if(event.key===null||event.key==='starquest_session'||event.key?.startsWith('starquest_ledger_device_v1:'))
+      selectionChanged=true;
+  };
+  const onAuthChange=()=>{selectionChanged=true;};
+  window.addEventListener('storage',onStorage);
+  document.addEventListener('starquest:auth-changed',onAuthChange);
   try{
+    const token=await resolveConnectorWalletToken(window);
+    async function checkWallet(){
+      let current;
+      try{current=await resolveConnectorWalletToken(window);}catch{throw Error('wallet_selection_changed');}
+      if(selectionChanged||current!==token)throw Error('wallet_selection_changed');
+    }
     const events=[];
     let cursor=null,complete=false;
     for(let page=0;page<50;page++){
-      const result=await dataRequest('GET',null,cursor);
+      await checkWallet();
+      const result=await dataRequest('GET',null,cursor,token);
+      await checkWallet();
       if(!Array.isArray(result.events)||result.events.length>100||
          (result.nextCursor!==null&&typeof result.nextCursor!=='string'))
         throw Error('unexpected_export_response');
@@ -151,7 +169,11 @@ exportButton.addEventListener('click',async()=>{
     setTimeout(()=>URL.revokeObjectURL(href),60000);
     dataState('Export generated for '+events.length+' event records. Your Wallet was not changed.');
   }catch(err){dataState(dataError(err));}
-  finally{dataBusy=false;dataState(dataStatus.textContent);}
+  finally{
+    window.removeEventListener('storage',onStorage);
+    document.removeEventListener('starquest:auth-changed',onAuthChange);
+    dataBusy=false;dataState(dataStatus.textContent);
+  }
 });
 eraseCheck.addEventListener('change',()=>dataState(dataStatus.textContent));
 eraseButton.addEventListener('click',async()=>{

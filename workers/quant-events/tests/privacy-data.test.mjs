@@ -12,12 +12,13 @@ const secret='staging-synthetic-privacy-data-secret';
 const owner='ev_'+createHmac('sha256',secret).update('quant-events-user-v1\n501').digest('hex');
 const outsider='ev_'+'e'.repeat(64);
 const url='https://quantaphi.org/api/quant-events/data';
-const schema=['0001_quant_events.sql','0002_quant_event_consents.sql']
+const schema=['0001_quant_events.sql','0002_quant_event_consents.sql','0003_quant_events_export_index.sql']
   .map(x=>readFileSync(new URL('../migrations/'+x,import.meta.url),'utf8')).join('\n');
 function fixture(extra={}) {
   const sql=new DatabaseSync(':memory:');
   sql.exec('PRAGMA foreign_keys=ON');
   sql.exec(schema);
+  const queries=[];
   const env={
     EVENT_DATA_MANAGEMENT_ENABLED:'true',
     USER_IDENTITY_HMAC_SECRET:secret,
@@ -28,7 +29,7 @@ function fixture(extra={}) {
     EVENT_CONSENT_DB:{
       prepare(statement){return{bind(...args){return{
         statement,args,async first(){return sql.prepare(statement).get(...args)||null;},
-        async all(){return {results:sql.prepare(statement).all(...args)};},
+        async all(){queries.push({statement,args});return {results:sql.prepare(statement).all(...args)};},
         async run(){const r=sql.prepare(statement).run(...args);return{success:true,meta:{changes:r.changes}};}
       };}};},
       async batch(statements){
@@ -45,7 +46,7 @@ function fixture(extra={}) {
     },
     ...extra
   };
-  return {sql,env,close:()=>sql.close()};
+  return {sql,env,queries,close:()=>sql.close()};
 }
 function request(method='GET',body,headers={},query=''){
   return new Request(url+query,{method,headers:{
@@ -93,6 +94,34 @@ test('export returns only verified account events in bounded descending pages',a
     assert.equal(b.events.length,5);
     assert.equal(b.nextCursor,null);
     assert.equal(new Set([...a.events,...b.events].map(x=>x.id)).size,105);
+  }finally{f.close();}
+});
+test('export seeks with its index across timestamp ties without skipping or repeating events',async()=>{
+  const f=fixture();try{
+    const at=1700000000000;
+    for(let i=0;i<230;i++)seed(f.sql,owner,'owner-event-'+String(i).padStart(5,'0'),at+Math.floor(i/115));
+    for(let i=0;i<40;i++)seed(f.sql,outsider,'other-event-'+String(i).padStart(5,'0'),at+1);
+    const actual=[];
+    let cursor=null;
+    do{
+      const response=await handleEventData(request('GET',undefined,{},cursor?'?cursor='+encodeURIComponent(cursor):''),f.env);
+      assert.equal(response.status,200);
+      const page=await response.json();
+      actual.push(...page.events.map(row=>row.id));
+      cursor=page.nextCursor;
+    }while(cursor);
+    const expected=f.sql.prepare('SELECT id FROM events WHERE user_id=? ORDER BY created_at_ms DESC,id DESC').all(owner).map(row=>row.id);
+    assert.deepEqual(actual,expected);
+    assert.equal(actual.length,230);
+    assert.equal(f.queries.length,3);
+    for(const [index,{statement,args}] of f.queries.entries()){
+      const plan=f.sql.prepare('EXPLAIN QUERY PLAN '+statement).all(...args).map(row=>row.detail).join(' ');
+      assert.match(plan,/SEARCH events USING INDEX idx_events_user_export/);
+      assert.doesNotMatch(plan,/TEMP B-TREE/);
+      if(index>0)assert.match(plan,/created_at_ms(?:,id\))?\s*</);
+    }
+    const columns=f.sql.prepare("PRAGMA index_xinfo('idx_events_user_export')").all().filter(row=>row.key);
+    assert.deepEqual(columns.map(row=>[row.name,row.desc]),[['user_id',0],['created_at_ms',1],['id',1]]);
   }finally{f.close();}
 });
 test('export rejects invalid cursor rather than querying arbitrary SQL',async()=>{

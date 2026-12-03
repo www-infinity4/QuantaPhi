@@ -144,3 +144,10 @@ GitHub issue created during the owner-request scoping session; checkpoint staged
 ### November 17 follow-up · preserve unsent composer on card-context request
 - Test-first: 4th focused regression initially failed because retry status helper was absent; after the correction 4/4 focused Node tests passed locally and parser check passed. Bubbles keeps an existing unsent message intact and tells the user to retry; no queued message or secret is overwritten.
 - Exact-head CI, independent review, production and Android still unverified for this follow-up commit.
+
+## December 3, 2026 UTC · Privacy export review repairs (#1891)
+
+- Reused issue #1315 and PR #1891 at parent `8ce7f44e5585eac43a0e81353f9e9cbcd2067f78`; no coordinator lease claimed. One focused review-repair session; total documented sessions and remaining sessions unknown. Broader issue estimate remains 18%: privacy source is only one part of unfinished ranking, sponsorship and release acceptance.
+- Source pins one Wallet token across export pages and stops the download when selection changes. Isolated migration 0003 adds the export index; the timestamp/ID tuple seek uses it without a temporary sort in local SQLite query plans, including timestamp ties and another account's rows.
+- Local Node suite: 54/54 Quant Events tests pass, including account-switch, export, erasure, revocation and isolation regressions; JavaScript syntax and whitespace checks pass. No live database migration, flag enablement, production deployment, Android acceptance or merge was performed.
+- State: source-tested, awaiting independent privacy/security review and exact-head CI (🟡). Blockers: review and CI evidence, separately authorized staging migration and device acceptance; never bypass Actions approval. Next action: review the published exact-head PR and its checks before any release decision.

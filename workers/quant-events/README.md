@@ -218,6 +218,8 @@ and cleanup. This does not activate customer profiling or merge any accounts.
 
 GET `/api/quant-events/data` returns at most **100 rows per response**, scoped to the verified Wallet user's HMAC pseudonym, ordered by timestamp and ID with a `nextCursor` for pagination. Raw Wallet IDs and other users' events never enter the response. The Android page downloads JSON pages; it refuses to label an incomplete export as complete.
 
+Export pins the verified Wallet token for all pages and cancels the download if the Wallet selection changes. The export query seeks on `(created_at_ms, id)` using `idx_events_user_export`; before enabling the data service, apply `0003_quant_events_export_index.sql` only to the separately approved quant-events D1 after migrations 0001 and 0002. This source change does not apply the migration or enable the service.
+
 Confirmed POST `/api/quant-events/data` with `{"action":"erase","confirm":"DELETE_MY_ANALYTICS"}` performs a single atomic D1 batch: write/update a minimal *revoked consent* marker, delete that account's events, and delete its analytics user row. It verifies D1 receipts and the zero-event/zero-user readback before claiming success. The revocation marker blocks delayed Queue replays and is not an active opt-in.
 
 This does not modify Wallet identities, coins, payments, or Google Analytics/AdSense. No automatic retention period is claimed. `EVENT_DATA_MANAGEMENT_ENABLED` defaults OFF independently in the site and private bridge, and this branch does not deploy those services.
