@@ -1184,7 +1184,7 @@ importClipboardClip.addEventListener('click',async()=>{
   }
   if(!keepChat||!longMemory.enabled){status.textContent='Bubbles memory was disabled. Clip not saved.';return;}
   const id='clipboard-'+crypto.randomUUID().replaceAll('-','');
-  const ok=await longMemory.append({id,role:'user',text:checked.text});
+  const ok=await longMemory.append({id,role:'note',text:checked.text});
   status.textContent=ok?'Copied clip saved privately. Bubbles can sample it for continuity on future replies.':'Private memory could not save this clip on your device.';
  }catch(error){
   status.textContent=error?.name==='NotAllowedError'?'Clipboard permission was not granted. You can paste the clip manually.':
