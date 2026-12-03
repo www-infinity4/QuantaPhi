@@ -48,7 +48,8 @@ test('historical C13b0 carts are answered from bounded project context before se
  assert.equal(historicalCartRecall('Explain Mongoose ODM for MongoDB'),false);
 });
 test('historical cart chat uses bounded context without a speculative tool receipt',async()=>{
- const question='Our old mongoose.os C13b0 cart scripts: what can you verify about this library now?';
+ for(const question of ['Our old mongoose.os C13b0 cart scripts: what can you verify about this library now?',
+  'What do you recall about our old C13b0 cart source?']){
  const calls=[];
  const env={AI:{run:async(model,options)=>{
   calls.push(options);
@@ -64,6 +65,7 @@ test('historical cart chat uses bounded context without a speculative tool recei
  assert.equal(result.receipt.tool,'oracle.chat');
  assert.equal(result.receipt.repositoryActionsVerified,false);
  assert.match(result.output,/cannot verify the private source/);
+ }
 });
 test('explicit source requests retain their registered tools',()=>{
  assert.equal(chooseTool('Bubbles, read README.md in GitHub repository www-infinity4/QuantaPhi'),'github.read_file');
