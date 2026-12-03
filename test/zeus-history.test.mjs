@@ -87,3 +87,7 @@ test('schema is additive and never attaches Zeus history to room-public records'
  assert.match(client,/Download complete Zeus history/);
  assert.match(client,/This is not end-to-end encrypted/);
 });
+test('Zeus recovery cannot switch threads while a Bubbles turn is pending',()=>{
+ const bubbles=readFileSync(new URL('../bubbles-ai.js',import.meta.url),'utf8');
+ assert.match(bubbles,/openThread:async\(thread,rows\)=>\{\s*if\(busy\|\|turnPending\)throw Error/);
+});
