@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import worker from '../workers/bubbles-tools/worker.mjs';
 import {parseMcpFunctionCall} from '../workers/bubbles-tools/mcp.mjs';
 import {compileSemanticReadPlan} from '../workers/bubbles-tools/semantic-read-plan.mjs';
+import {forecastDate} from '../workers/bubbles-tools/search.mjs';
 
 const call=(name,args)=>({choices:[{message:{tool_calls:[{type:'function',function:{
  name,arguments:JSON.stringify(args)
@@ -75,7 +76,7 @@ test('MCP selector cannot invent LC values and non-keyword paraphrases still rea
 });
 
 test('source review and explicit search prohibitions never offer semantic tools',async()=>{
- for(const request of ['Review this source:\nconst privateWord = "confidential";','Review this source for issues.\nSource:\nconst privateWord = "confidential";','Please review the following source code for bugs:\nconst privateWord = "confidential";','Do not search for confidential information.']){
+ for(const request of ['Review this source:\nconst privateWord = "confidential";','Review this source for issues.\nSource:\nconst privateWord = "confidential";','Please review the following source code for bugs:\nconst privateWord = "confidential";','Could you review this code for bugs?\n```js\nconst privateWord = "confidential";\n```','Do not search for confidential information.','Please do not look confidentialCode123 up online.']){
   let calls=0;
   const result=await assist(request,async(_model,options)=>{
    calls++;
@@ -107,7 +108,25 @@ test('weather fallback cannot execute search or accept an invented state',async(
   assert.equal(fallback.receipt.status,'needs_input');
   const state=await assist('Is it chilly in Springfield?',async()=>call('weather_current',{location:'Springfield, Missouri'}),{mcp:true});
   assert.equal(state.receipt.status,'needs_input');
+  const saved=await assist('Should I take a jacket in Springfield?',async()=>call('weather_current',{location:'Albia, Iowa'}),{mcp:true,location:'Albia, Iowa'});
+  assert.equal(saved.receipt.status,'needs_input');
   assert.equal(network,0);
+ }finally{globalThis.fetch=previous}
+});
+
+test('semantic weather preserves tomorrow rather than reporting current conditions',async()=>{
+ const previous=globalThis.fetch;
+ globalThis.fetch=async url=>Response.json(String(url).includes('geocoding-api')?
+  {results:[{name:'Springfield',admin1:'Iowa',country:'United States',latitude:42,longitude:-93}]}:
+  {current:{temperature_2m:40,time:'2026-01-01T10:00'},timezone:'America/Chicago',
+   daily:{time:[forecastDate('today','America/Chicago'),forecastDate('tomorrow','America/Chicago')],
+    temperature_2m_max:[50,70],temperature_2m_min:[30,60]}});
+ try{
+  for(const mcp of [false,true]){
+   const result=await assist('For Springfield, do I need a coat tomorrow?',async()=>call('weather_current',{location:'Springfield'}),{mcp});
+   assert.equal(result.receipt.status,'complete');
+   assert.match(result.output,/tomorrow.*high of 70 and low of 60/i);
+  }
  }finally{globalThis.fetch=previous}
 });
 

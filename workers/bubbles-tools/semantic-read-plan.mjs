@@ -14,7 +14,7 @@ const STOP=new Set(['a','an','in','of','on','to','the','and','for','with','what'
  'latest','current','more','information','anything','something','it']);
 const terms=value=>normalize(value).split(' ').filter(w=>w&&!STOP.has(w));
 export const semanticReadTools=Object.freeze(['web_search','weather_current','resonance_calculate','news_headlines']);
-export const forbidsSearch=text=>/\b(?:do not|don't|never|without)\s+(?:use\s+)?(?:search(?:ing)?|browse|browsing|look(?:ing)?\s+up)\b/i.test(String(text||''));
+export const forbidsSearch=text=>/\b(?:do not|don't|never|without)\s+(?:use\s+)?(?:search(?:ing)?|browse|browsing|look(?:ing)?\b[^\n]{0,150}\bup)\b/i.test(String(text||''));
 const matches=(a,b)=>Math.abs(Number(a)-Number(b))<=1e-12*Math.max(Math.abs(a),Math.abs(b));
 const requestHasCall=result=>{
  const calls=result?.choices?.[0]?.message?.tool_calls||result?.tool_calls||

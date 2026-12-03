@@ -77,7 +77,7 @@ export function isSourceDraftRequest(text){
 // Review the supplied bytes; do not interpret the embedded links as user
 // instructions to browse nonexistent deployed assets.
 export function isSourceReviewRequest(text){
- const raw=String(text||'').trim();
+ const raw=String(text||'').trim().replace(/^(?:(?:please|hey\s+bubbles|bubbles)[\s,:]+)*(?:(?:can|could|would|will)\s+you\s+)?/i,'');
  if(/^(?:please\s+)?review (?:this|the (?:provided|attached)) source:\s*\n/i.test(raw))return true;
  if(/^(?:please\s+)?(?:review|audit|inspect|check)\b[^\n]{0,300}\b(?:source(?:\s+code)?|code|excerpt)\b[^\n]{0,300}(?::\s*\n|\n\s*```)/i.test(raw))return true;
  const marker=/(?:^|[\s.])(?:Excerpt|Source):\s*\n/i.exec(raw);
@@ -654,7 +654,7 @@ async function execute(request,env,body){
     if(step.name==='github_read_repository')return (await readGithubRepository(request,{request:'Read repository '+step.repository,repository:step.repository},sub,fetch,env)).json();
     if(step.name==='github_read_file')return (await readGithubFile(request,{request:'Read '+step.path+' in repository '+step.repository,repository:step.repository,path:step.path},sub,fetch,env)).json();
     if(step.name==='web_read_page')return (await readPublicPage(request,{request:'Read '+step.url},sub)).json();
-    return runMcpRead(request,env,step);
+    return runMcpRead(request,env,step,question);
    }});
   if(evidence){
    const found=response(request,{...evidence,receipt:{...receipt,...evidence.receipt}});
@@ -793,7 +793,7 @@ async function runMcpRead(request,env,command,originalQuestion=''){
  // Never accept an arbitrary URL, tool name or authorizing role from a model.
  const cases={
   web_search:()=>({request:command.query,tool:'web.search',researchContext:clean(originalQuestion,1800)}),
-  weather_current:()=>({request:'What is the current weather in '+command.location,location:command.location,tool:'weather.current'}),
+  weather_current:()=>({request:'What is the weather '+(/\btomorrow\b/i.test(originalQuestion)?'tomorrow ':'')+'in '+command.location,location:command.location,tool:'weather.current'}),
   resonance_calculate:()=>({request:'Calculate resonance',tool:'resonance.calculate',args:{l:command.l,lUnit:command.lUnit,c:command.c,cUnit:command.cUnit}}),
   news_headlines:()=>({request:'Latest current headlines',tool:'news.headlines'}),
   organic_memory_benchmark:()=>({request:'Compare Organic Computation memory recall',tool:'organic.memory_benchmark',args:{seed:command.seed,trials:command.trials,flippedBits:command.flippedBits}})
@@ -887,7 +887,7 @@ async function gptReply(request,env,input,receipt,evidence=null,userRequest='',s
   });
   if(plan.status==='ready'){
    let verified;
-   try{verified=await runMcpRead(request,env,plan.action)}
+   try{verified=await runMcpRead(request,env,plan.action,userRequest)}
    catch{return response(request,{
     ok:true,output:'The tool could not complete this request. No result was verified.',
     semantic:{pipeline:'bubbles-semantic-read-v1',state:'blocked',goal:plan.goal},

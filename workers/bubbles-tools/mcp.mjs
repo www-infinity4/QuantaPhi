@@ -139,7 +139,8 @@ export async function selectMcpTool(env,question,invoke,context={}){
    [context.location?.city,context.location?.state].filter(Boolean).join(', ');
   const contextPlace=normalize(supplied);
   const mentioned=place&&(' '+source+' ').includes(' '+place+' ');
-  const contextual=place&&contextPlace===place;
+  const namedPlace=/\b(?:in|at|near|around)\s+(?!(?:the|a|an|my|your|our|this|that|here|home)\b)[a-z]/i.test(question);
+  const contextual=place&&contextPlace===place&&!namedPlace;
   if(!place||(!mentioned&&!contextual)){
    return {ok:true,output:'Which town and state should I use for your weather?',
     receipt:{tool:'weather.current',status:'needs_input',provider:'Open-Meteo',repositoryActionsVerified:false}};
