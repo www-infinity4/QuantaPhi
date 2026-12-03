@@ -134,23 +134,42 @@ body.oracle-quanta #oracleCardDeck .oracle-card-scroll{margin-top:6px}
  body.oracle-quanta #oracleCardDeck #oracleCardFollow{transition:none!important;animation:none!important}
 }
 
-/* Oct 30 Android screenshot repair: a 90px sticky search row was hiding
-   category tabs and card titles. Search remains at the page top, but scrolls
-   away naturally so cards can own the mobile viewport. */
-@media(max-width:540px){
- body.oracle-quanta .search{
-  position:relative!important;top:auto!important;z-index:2!important;
-  margin:6px 0 10px!important;padding:3px 0!important;
-  box-shadow:none!important;max-width:100%;isolation:isolate
+/* On phones a 56px sticky search repeatedly covers the selected card and
+   carousel controls. Keep the actual search at the top of the page, but let
+   the original card occupy the viewport when browsing the deck. */
+@media(max-width:650px){
+ body.oracle-quanta.oracle-card-deck-active .search{
+  position:static!important;top:auto!important;z-index:auto!important;
+  box-shadow:none!important
  }
- body.oracle-quanta .search :is(#q,#go){min-height:45px!important}
- /* Bubbles remains visible as a tap-sized dock, but no longer sits over
-    card actions one hundred pixels above the Android navigation bar. */
- body.oracle-quanta .ba-launcher{
-  box-sizing:border-box!important;width:48px!important;height:48px!important;
-  min-width:48px!important;min-height:48px!important;
-  right:8px!important;bottom:calc(8px + env(safe-area-inset-bottom))!important;
-  box-shadow:0 3px 12px #25364f66!important
+ body.oracle-quanta.oracle-card-deck-active #oracleCardDeck,
+ body.oracle-quanta.oracle-card-deck-active #oracleCardStage{
+  scroll-margin-top:12px
  }
- body.oracle-quanta .ba-panel{bottom:calc(66px + env(safe-area-inset-bottom))!important}
+}
+
+/* Android section settling · proximity only: long cards remain freely scrollable.
+ * Scope to the homepage and touch phones; desktop, keyboard input, modal viewers,
+ * overlays and nested card carousels keep native browser scrolling. */
+@media (max-width:650px) and (pointer:coarse){
+ html:has(body.oracle-quanta){scroll-snap-type:y proximity;scroll-padding-top:max(12px,env(safe-area-inset-top))}
+ /* The top of the page must be a valid resting point: without a header
+  * anchor the browser snaps upward to Search and hides the header/wallet.
+  * Treat search as part of that first section, then settle on the deck. */
+ body.oracle-quanta main.app>.qtop{scroll-snap-align:start;scroll-snap-stop:normal;scroll-margin-top:0}
+ body.oracle-quanta #oracleCardDeck,
+ body.oracle-quanta.oracle-shelf-open main.app> :is(section.card,#coliseumZeusCard,#cardoneCapitalOffer,#pixieStoryCard,#googleTrendNba,#googleTrendMlb,#googleTrendCulture,#publicCardTrends,#phiChannelCards,#shopAdPhi,#radioClubhouse,#infiniteBook,#infinityConcepts,#groupStoryBuild,#phiStoryWriter,#phiMediaBuilder,#fredSpacesRadio,#magooSpacesRadio,#asteroidSpacesRadio,#followingSpacesRadio,#mediaStarCreator,#bubblesAICard,#phiProjectActions,#holidayPhi){
+  scroll-snap-align:start;scroll-snap-stop:normal;scroll-margin-top:12px;
+ }
+}
+/* The populated Following feed sits above navigation; snap and reanchor the
+ * actual arrow row so it remains visible after changing cards. */
+@media (max-width:650px) and (pointer:coarse){
+ body.oracle-quanta #oracleCardDeck .oracle-card-deck-nav{
+  scroll-snap-align:start;scroll-snap-stop:normal;scroll-margin-top:12px;
+ }
+}
+/* Reduced-motion preference always wins, including for browser-driven snapping. */
+@media (max-width:650px) and (prefers-reduced-motion:reduce){
+ html:has(body.oracle-quanta){scroll-snap-type:none}
 }
