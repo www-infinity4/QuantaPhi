@@ -290,11 +290,71 @@ def run():
                 mix=page.locator('.youtube-creator-mixed-card')
                 mix.get_by_role('combobox',name='Filter by video channel').select_option('saved')
                 expect(mix.locator('.qcx-mix-entry')).to_have_count(1)
+                for i in range(8):
+                    channel_id='UC'+'a'*21+str(i)
+                    mix.get_by_role('textbox',name='Add channel or video').fill('https://www.youtube.com/channel/'+channel_id)
+                    mix.get_by_role('button',name='Add channel or video').click()
+                    expect(mix.get_by_role('combobox',name='Filter by video channel').locator('option[value="'+channel_id+'"]')).to_have_count(1)
+                mix.get_by_role('textbox',name='Add channel or video').fill('https://www.youtube.com/channel/UC'+'a'*21+'8')
+                mix.get_by_role('button',name='Add channel or video').click()
+                expect(mix).to_contain_text('Up to eight additional channel links are supported')
+                page.reload(wait_until='domcontentloaded')
+                mix=page.locator('.youtube-creator-mixed-card')
+                expect(mix.get_by_role('combobox',name='Filter by video channel').locator('option[value^="UC'+'a'*21+'"]')).to_have_count(8)
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Mixed YouTube overflow'
                 page.goto(base+'/?card=youtube-creator-mix',wait_until='domcontentloaded')
                 expect(page.locator('#oracleCardStage [data-source-id="youtube-creator-mix"] .youtube-creator-mixed-card')).to_be_visible(timeout=20000)
                 assert page.locator('#oracleCardChooser option[value="source-youtube-creator-mix"]').count()==1
                 checks.append(f'{width}px: 3-channel creator mix, Load More, single player, saved owner link, Oracle/media and no overflow')
+
+                page.goto(base+'/source-quick-card.html?card=vibekesmy-youtube',wait_until='domcontentloaded')
+                vibekesmy=page.locator('.youtube-creator-mixed-card')
+                expect(vibekesmy.get_by_role('combobox',name='Filter by video channel')).to_have_value('vibekesmy')
+                expect(vibekesmy.locator('.qcx-mix-entry')).to_have_count(6)
+                expect(vibekesmy.locator('.qcx-mix-entry').first).to_contain_text('Å legge barnet til brystet')
+                expect(vibekesmy.locator('.qcx-mix-entry').first.get_by_role('link',name='Original video')).to_have_attribute('href','https://www.youtube.com/watch?v=hYfaFMzRwT8')
+                expect(vibekesmy.locator('iframe')).to_have_count(0)
+                vibekesmy.get_by_role('button',name='Play in card').first.click()
+                expect(vibekesmy.locator('iframe')).to_have_attribute('src','https://www.youtube-nocookie.com/embed/hYfaFMzRwT8')
+                vibekesmy.get_by_role('button',name='Stop playback').first.click()
+                expect(vibekesmy.locator('iframe')).to_have_count(0)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'vibekesmy Quick Card overflow'
+                page.goto(base+'/?card=vibekesmy-youtube',wait_until='domcontentloaded')
+                expect(page.locator('#oracleCardStage [data-source-id="vibekesmy-youtube"] .youtube-creator-mixed-card')).to_be_visible(timeout=20000)
+                assert page.locator('#oracleCardChooser option[value="source-vibekesmy-youtube"]').count()==1
+                checks.append(f'{width}px: vibekesmy source, original link, opt-in player and Oracle')
+
+                race_page=context.new_page()
+                race_page.route('**/*',route)
+                race_page.add_init_script("""(() => {
+                    const originalFetch=window.fetch;
+                    let delayed=false;
+                    window.fetch=(url,options)=>{
+                        if(!delayed && String(url).includes('channel=UC6ySmwN_K8fGGD2EKLQdEGA')){
+                            delayed=true;
+                            return new Promise(resolve=>{ window.releaseCreatorRefresh=()=>resolve(new Response('',{status:503})); });
+                        }
+                        if(String(url).includes('channel=UCbbbbbbbbbbbbbbbbbbbbbb')){
+                            return Promise.resolve(new Response(JSON.stringify({
+                                ok:true,channelId:'UCbbbbbbbbbbbbbbbbbbbbbb',source:'YouTube public uploads RSS',
+                                videos:[{videoId:'abcdefghijk',title:'Delayed channel upload',sourceUrl:'https://www.youtube.com/watch?v=abcdefghijk',publishedAt:null}]
+                            }),{status:200,headers:{'Content-Type':'application/json'}}));
+                        }
+                        return originalFetch(url,options);
+                    };
+                })();""")
+                race_page.goto(base+'/source-quick-card.html?card=youtube-creator-mix',wait_until='domcontentloaded')
+                race_page.evaluate("localStorage.removeItem('quantaphi:youtube-creator-mix:v1')")
+                race_page.reload(wait_until='domcontentloaded')
+                race_page.wait_for_function('typeof window.releaseCreatorRefresh === "function"')
+                race_mix=race_page.locator('.youtube-creator-mixed-card')
+                race_mix.get_by_role('textbox',name='Add channel or video').fill('https://www.youtube.com/channel/UCbbbbbbbbbbbbbbbbbbbbbb')
+                race_mix.get_by_role('button',name='Add channel or video').click()
+                race_page.evaluate('window.releaseCreatorRefresh()')
+                race_mix.get_by_role('combobox',name='Filter by video channel').select_option('UCbbbbbbbbbbbbbbbbbbbbbb')
+                expect(race_mix).to_contain_text('Delayed channel upload')
+                race_page.close()
+                checks.append(f'{width}px: channel added during refresh loads its uploads')
 
                 # LANDing Autism: independently selectable original publisher card.
                 page.goto(base+'/source-quick-card.html?card=landing-autism-youtube',wait_until='domcontentloaded')

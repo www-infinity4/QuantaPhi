@@ -45,7 +45,7 @@ export function mountMixedCreatorCard(root,card){
  panel.append(title,info,controls,status,feed,more,add,addStatus,channelsBox);
  root.append(panel);
 
- let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false;
+ let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false,refreshPending=false;
  const live=new Map();
  const channels=()=>{
   const found=[...CREATOR_CHANNELS];
@@ -156,8 +156,12 @@ export function mountMixedCreatorCard(root,card){
   }catch{/* Preserve reviewed links and report partial availability. */}
  }
  async function refresh(){
-  if(busy)return;busy=true;paint();
-  const list=channels();await Promise.all(list.map(fetchLatest));
+  if(busy){refreshPending=true;return}
+  busy=true;
+  do{
+   refreshPending=false;paint();
+   const list=channels();await Promise.all(list.map(fetchLatest));
+  }while(refreshPending);
   busy=false;paint();
  }
  select.addEventListener('change',()=>{filter=select.value;visible=BATCH;paint()});
