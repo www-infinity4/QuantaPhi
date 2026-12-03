@@ -90,7 +90,7 @@ test('second check cannot overwrite a queued receipt if Termux permission or vis
  assert.ok(queued>=0&&available>=0&&permission>=0);
  assert.ok(queued<available&&queued<permission,
    'the queued command must be protected before a second attempt records permission/app failure');
- assert.match(method,/if \("queued"\.equals\(current\.optString\("state"\)\)\)\s+return/);
+ assert.match(method,/if \("queued"\.equals\(current\.optString\("state"\)\) \|\|\s*"timed_out_unverified"\.equals\(current\.optString\("state"\)\)\)\s+return/);
 });
 
 test('actual fixed shell probe completes without Python or external commands',()=>{
@@ -115,4 +115,13 @@ test('shell probe is fixed and independent of Python installations',()=>{
  assert.match(source,/PendingIntent.FLAG_ONE_SHOT/);
  assert.match(source,/context.startService\(request\)/);
  assert.match(source,/timed_out_unverified/);
+});
+
+test('a timed-out probe cannot be overwritten by a second dispatch before its callback',()=>{
+ const source=read(java+'TermuxProbe.java');
+ const start=source.indexOf('static String run(Context context, String kind)');
+ const end=source.indexOf('static void saveResult(',start);
+ const method=source.slice(start,end);
+ assert.match(method,/"timed_out_unverified"\.equals\(current\.optString\("state"\)\)/,
+   'late callback eligibility must be preserved until an explicit safe resolution');
 });
