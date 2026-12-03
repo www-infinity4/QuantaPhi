@@ -33,5 +33,11 @@ test('GitHub card explicitly opens verified OAuth in popup instead of navigating
  assert.equal(new URL(popup.location.href).hostname,'github.com');
  assert.deepEqual(body.actions,['repository.read','repository.write']);
  assert.equal(JSON.parse(values.get('bubbles:oauth-pending:v1')).flow,'popup');
+ const other=new AccountConnections({root,token:()=> 'wallet-session'});
+ await assert.rejects(other.connect('github',['repository.read'],()=>{},{preferPopup:true}),/Finish the current sign-in/);
+ other.cancelConnect();
+ assert.equal(opened,1);
+ assert.equal(popup.closed,false);
+ assert.ok(values.has('bubbles:oauth-pending:v1'));
  client.cancelConnect();assert.equal(popup.closed,true);
 });
