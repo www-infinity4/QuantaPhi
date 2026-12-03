@@ -51,7 +51,7 @@ test('shared renderer keeps one click-to-play iframe, accessible carousel and co
  assert.match(source,/MARIA_CHANNEL/);
  assert.match(source,/View similar/);
  assert.match(source,/View all channel videos/);
- assert.match(source,/www\\.youtube-nocookie\\.com\\/embed\\//);
+ assert.match(source,/www\.youtube-nocookie\.com\/embed\//);
  assert.match(source,/Stop playback/);
  assert.doesNotMatch(source,/autoplay=1/);
 });
