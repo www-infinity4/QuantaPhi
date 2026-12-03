@@ -85,3 +85,25 @@ test('the existing homepage wallet renders both verified engineering assets and 
  assert.match(js,/data-control-phi-wallet-bubble-bits/);
  assert.match(js,/bubbles:bit-credit/);
 });
+
+test('engineering balances work without AbortSignal.timeout and discard changed-account responses',async()=>{
+ const start=js.indexOf('  async function refreshEngineeringAssets()');
+ const end=js.indexOf('  async function refreshCloudBalances()',start);
+ assert.ok(start>=0&&end>start);
+ let identity='["masked-a","owner"]',resolve,requests=0,cleared=0;
+ const scope={engineeringAssetRead:0,engineeringAssets:null,engineeringIdentity:()=>identity,renderEngineeringAssets:()=>{},engineeringAssetValues:()=>({gits:123,bits:8}),UNIFIED_WALLET_ENDPOINT:'https://wallet.example',AbortController,AbortSignal:{},setTimeout:()=>1,clearTimeout:()=>{cleared++},phiCloudFetch:async()=>{requests++;return new Promise(r=>{resolve=r})}};
+ vm.createContext(scope);
+ vm.runInContext(js.slice(start,end)+'\nthis.refresh=refreshEngineeringAssets;',scope);
+ const first=scope.refresh();
+ assert.equal(requests,1);
+ identity='["masked-b","other"]';
+ resolve({ok:true,json:async()=>({ok:true})});
+ await first;
+ assert.equal(scope.engineeringAssets,null);
+ const second=scope.refresh();
+ resolve({ok:true,json:async()=>({ok:true})});
+ await second;
+ assert.equal(scope.engineeringAssets.gits,123);
+ assert.equal(cleared,2);
+ assert.match(js,/if\(\[WALLET_USERS_KEY,WALLET_SESSION_KEY\]\.includes\(event.key\)\|\|event.key===null\)void refreshEngineeringAssets\(\)/);
+});
