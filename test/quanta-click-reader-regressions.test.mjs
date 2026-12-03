@@ -110,6 +110,13 @@ test('search starts the parent lifecycle before awaiting search work', async () 
   assert.match(html, /waitForParentQuant:topic=>\{[\s\S]*?startMonitorLifecycle\(topic\)/);
 });
 
+test('homepage includes the News Phi handoff and wallet script only once', async () => {
+  const html = await fs.readFile(new URL('../index.html', import.meta.url), 'utf8');
+  assert.equal((html.match(/phiShared:newsStoryHandoff:v1/g) || []).length, 1);
+  assert.equal((html.match(/Mint-For-Infinity\/unified-wallet\.js/g) || []).length, 1);
+  assert.equal((html.match(/click-reader\.js\?v=/g) || []).length, 1);
+});
+
 test('authenticated history reads are wallet-scoped and the migration provisions its index', async () => {
   const source = await fs.readFile(new URL('../workers/quanta-phi-ledger/worker.js', import.meta.url), 'utf8');
   const worker = (await import('data:text/javascript;base64,' + Buffer.from(source).toString('base64'))).default;
