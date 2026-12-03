@@ -45,7 +45,7 @@ test('short voice turns conserve tokens but explicit detail is available',()=>{
  assert.equal(replyBudgetFor('please give me a long answer about this plan'),2500);
 });
 test('headlines require dated current Google News links, deduplicate and reject invented destinations',()=>{
- const now=Date.parse('2026-10-12T02:00:00Z');
+ const now=Date.parse('-10-12T02:00:00Z');
  const item=(title,date,url='https://news.google.com/rss/articles/abc')=>`<item><title>${title}</title><link>${url}</link><pubDate>${date}</pubDate><source>Source</source></item>`;
  const xml=item('Real &amp; current','Mon, 12 Oct 2026 01:00:00 GMT')+item('Real &amp; current','Mon, 12 Oct 2026 01:00:00 GMT')+item('Future','Mon, 12 Oct 2026 03:00:00 GMT')+item('Undated','')+item('Old','Mon, 01 Oct 2026 01:00:00 GMT')+item('Other','Mon, 12 Oct 2026 01:00:00 GMT','https://evil.example');
  assert.deepEqual(parseHeadlines(xml,now).map(s=>s.title),['Real & current']);
@@ -62,8 +62,8 @@ test('foreign website origins cannot invoke assistant tools',async()=>{
 });
 test('ordinary conversation uses GPT OSS and reports the actual model',async()=>{
  let used=false;
- const r=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'hello'})}),{AI:{run:async(model,options)=>{used=true;assert.equal(model,'@cf/openai/gpt-oss-120b');assert.equal(options.reasoning_effort,'medium');assert.equal(options.max_tokens,650);assert.match(options.messages[0].content,/Installed tool inventory/);assert.match(options.messages[0].content,/receipts automatically/);assert.match(options.messages[1].content,/hello/);return {response:'Hello'};}}});
- const body=await r.json();assert.equal(used,true);assert.equal(body.output,'Hello');assert.equal(body.model,'@cf/openai/gpt-oss-120b');
+ const r=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'hello'})}),{AI:{run:async(model,options)=>{used=true;assert.equal(model,'@cf/openai/gpt-oss-20b');assert.equal(options.reasoning_effort,'medium');assert.equal(options.max_tokens,650);assert.match(options.messages[0].content,/Installed tool inventory/);assert.match(options.messages[0].content,/receipts automatically/);assert.match(options.messages[1].content,/hello/);return {response:'Hello'};}}});
+ const body=await r.json();assert.equal(used,true);assert.equal(body.output,'Hello');assert.equal(body.model,'@cf/openai/gpt-oss-20b');
 });
 test('website repair requests get high reasoning and a larger output budget',async()=>{
  const req=new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({
@@ -217,7 +217,7 @@ test('empty provider responses retry with answer space rather than becoming a ga
 
 test('when the primary neural model fails twice, Bubbles answers using supported GPT OSS 20B and labels it',async()=>{
  const seen=[];
- const req=new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'Hello Bubbles'})});
+ const req=new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'Explain the architecture of my robot brain deployment'})});
  const res=await worker.fetch(req,{AI:{run:async(model,options)=>{
   seen.push(model);
   if(model==='@cf/openai/gpt-oss-120b')throw Error('model unavailable');
@@ -444,4 +444,168 @@ test('bare Added filenames in a GPT reply are not accepted as completed source w
  assert.doesNotMatch(body.output,/Added \*\*tv/);
  assert.equal(body.receipt.repositoryActionsVerified,false);
  assert.match(body.output,/No source changes were verified/);
+});
+
+test('Bubbles finds existing tools from ordinary questions instead of falling back to an ungrounded chat answer',async()=>{
+ const questions=[
+  'Bubbles, what tools and skills do you have?',
+  'Which tools can you use to read GitHub?',
+  'Find your existing tools for searching the web',
+  'Where are your capabilities for browsing sources?',
+  'Show me your available tools'
+ ];
+ for(const question of questions){
+  assert.equal(chooseTool(question),'bubbles.capabilities',question);
+  let modelCalls=0;
+  const response=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',
+   headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+   body:JSON.stringify({request:question,mcp:true})}),{
+    AI:{run:async()=>{modelCalls++;throw Error('Capability discovery must not consume inference')}},
+    BRAIN:{fetch:async()=>{throw Error('Capability lookup must not submit a job')}}
+   });
+  assert.equal(response.status,200);
+  const body=await response.json();
+  assert.equal(body.ok,true);
+  assert.equal(body.receipt.tool,'bubbles.capabilities');
+  assert.equal(body.receipt.status,'complete');
+  assert.equal(body.receipt.repositoryActionsVerified,false);
+  assert.equal(body.receipt.minted,false);
+  assert.equal(modelCalls,0);
+  assert.ok(Array.isArray(body.capabilities)&&body.capabilities.length>=10);
+  assert.ok(body.capabilities.some(x=>x.id==='github.read_file'&&x.scope==='public-read'));
+  assert.ok(body.capabilities.some(x=>x.id==='weather.current'));
+  assert.ok(body.capabilities.some(x=>x.id==='robot_brain.owner_work'&&x.scope==='owner-only'&&x.executionVerified===false));
+  assert.match(body.output,/GitHub/i);
+  assert.match(body.output,/owner|authoriz/i);
+  assert.doesNotMatch(JSON.stringify(body),/Authorization: Bearer|api[_-]?key|sk-ant-/i);
+ }
+});
+
+test('Bubbles capability discovery must not disable normal tools or create authorization',async()=>{
+ for(const [question,expected] of [
+  ['What is the current weather in Denver?','weather.current'],
+  ['Read README.md in www-infinity4/QuantaPhi','github.read_file'],
+  ['Create a GitHub repo called Demo','github.create_repository'],
+  ['Explain this design','oracle.chat'],
+  ['Please build a tool directory in my repository','oracle.chat']
+ ])assert.equal(chooseTool(question),expected,question);
+ const response=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',
+  headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+  body:JSON.stringify({request:'Which tool can deploy my code?'})}),{});
+ const body=await response.json();
+ assert.equal(body.receipt.tool,'bubbles.capabilities');
+ assert.equal(body.receipt.repositoryActionsVerified,false);
+ assert.equal(body.capabilities.find(x=>x.id==='robot_brain.owner_work').executionVerified,false);
+ assert.match(body.output,/separate|verified|owner/i);
+});
+
+test('asking where tools live wins over public repository read heuristics even when a repository is named',async()=>{
+ const question='Which tools can you use to inspect www-infinity4/QuantaPhi repository?';
+ assert.equal(chooseTool(question),'bubbles.capabilities');
+ const req=new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},
+  body:JSON.stringify({request:question,mcp:true})});
+ const result=await worker.fetch(req,{AI:{run:async()=>{throw Error('must not call AI')}}});
+ const body=await result.json();
+ assert.equal(result.status,200);
+ assert.equal(body.receipt.tool,'bubbles.capabilities');
+ assert.equal(body.receipt.repositoryActionsVerified,false);
+ assert.ok(Array.isArray(body.capabilities));
+});
+
+test('capability lookup recommends the right existing tools, not just a long directory',async()=>{
+ const cases=[
+  ['Which tools can you use to read GitHub?', ['github.read_repository','github.read_file']],
+  ['Where are your tools for image understanding?', ['bubbles.image_read']],
+  ['Which tools handle voice transcription?', ['bubbles.transcribe']],
+  ['What tools help with deploy and code changes?', ['robot_brain.owner_work']],
+  ['Which tools do web search?', ['web.search']],
+ ];
+ for(const [question,expected] of cases){
+  let aiCalls=0,brainCalls=0;
+  const resp=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',
+   headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},body:JSON.stringify({request:question})}),{
+    AI:{run:async()=>{aiCalls++;throw Error('directory must not call inference')}},
+    BRAIN:{fetch:async()=>{brainCalls++;throw Error('directory must not call Brain')}}
+   });
+  const data=await resp.json();
+  assert.equal(resp.status,200,question);
+  assert.equal(data.receipt.tool,'bubbles.capabilities',question);
+  assert.deepEqual(data.recommendedCapabilities.slice(0,expected.length).map(x=>x.id),expected,question);
+  assert.ok(data.recommendedCapabilities.every(x=>x.executionVerified===false),question);
+  assert.ok(data.recommendedCapabilities.every(x=>data.capabilities.some(item=>item.id===x.id)),question);
+  assert.match(data.output,/Suggested|matching|use/i);
+  assert.equal(aiCalls,0);
+  assert.equal(brainCalls,0);
+ }
+});
+
+test('capability suggestions never convert a lookup into signed execution, wallet mint or provider entitlement',async()=>{
+ const response=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},
+  body:JSON.stringify({request:'Which tools can deploy my code?'})}),{BRAIN:{fetch:async()=>{throw Error('no submission')}}});
+ const data=await response.json();
+ assert.equal(response.status,200);
+ assert.equal(data.receipt.repositoryActionsVerified,false);
+ assert.equal(data.receipt.minted,false);
+ assert.equal(data.capabilities.find(x=>x.id==='robot_brain.owner_work').scope,'owner-only');
+ assert.equal(data.recommendedCapabilities[0].id,'robot_brain.owner_work');
+ assert.match(data.output,/owner|authorize|signed/i);
+ assert.doesNotMatch(data.output,/deployment complete|code deployed|paid provider ready/i);
+});
+
+
+test('GPT-OSS raw channel delimiters and internal response plans are not user replies',()=>{
+ for(const leaked of [
+  'analysis: we need respond to user angry complaining. Provide a concise response.',
+  'analysis: I should explain that this is untrusted source text.',
+  '<|start|>assistantfinal: I have not checked this source.<|end|>',
+  'analysis: we need inspect code. <|end|> <|start|>assistantfinal: The transcript is raw.',
+  '<|im_start|>assistant<|meta_sep|>analysis<|im_sep|>We should compose an answer<|im_end|>'
+ ])assert.equal(hasModelToolLeak(leaked),true,leaked);
+ for(const ordinary of [
+  'The analysis of the test output shows two blocked jobs.',
+  'Analysis: GitHub rejected the branch because it is non-fast-forward.',
+  'Analysis: We have a race condition in the writer.',
+  'Analysis: We need a unique constraint on request_id to prevent duplicate inserts.',
+  'Analysis: I should use the existing repository source to decide which test to run.',
+  'The assistant reported a failed receipt; no code was written.'
+ ])assert.equal(hasModelToolLeak(ordinary),false,ordinary);
+});
+
+test('Bubbles gateway discards repeated hidden model text instead of speaking it or marking the explanation complete',async()=>{
+ let calls=0;
+ const leaked='analysis: we need respond to user. <|end|> <|start|>assistantfinal: We should ask for logs.<|end|>';
+ const res=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',
+  headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+  body:JSON.stringify({request:'Help me fix Bubbles voice and GitHub coding'})}),{
+   AI:{run:async()=>{calls++;return {response:leaked}}}
+  });
+ const body=await res.json();
+ assert.equal(res.status,200);
+ assert.ok(calls>=2,'one safe bounded correction must be attempted');
+ assert.equal(body.answerStatus,'partial');
+ assert.doesNotMatch(body.output,/analysis:|assistantfinal|<\|(?:start|end)\|>/i);
+ assert.match(body.output,/not verified|not completed|could not/i);
+ assert.equal(body.receipt.repositoryActionsVerified,false);
+});
+
+test('Workers AI free daily quota reports 429 without repeating expensive inference or claiming login failed',async()=>{
+ let calls=0;
+ const req=new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+  body:JSON.stringify({request:'Hello Bubbles'})});
+ const res=await worker.fetch(req,{AI:{run:async()=>{
+  calls++;
+  const err=new Error('AiError: 4006: daily free neuron allocation exhausted');
+  err.code=4006;
+  throw err;
+ }}});
+ const body=await res.json();
+ assert.equal(res.status,429,'daily quota is not an unknown 502 model error');
+ assert.equal(body.error,'ai_daily_limit');
+ assert.match(body.output,/model provider.*capacity/i);
+ assert.doesNotMatch(body.output,/daily free processing limit|your (?:quota|allowance)|buy|upgrade/i);
+ assert.equal(body.receipt.reason,'ai_capacity_unavailable');
+ assert.equal(body.receipt.provider,'cloudflare-workers-ai');
+ assert.equal(body.receipt.status,'failed');
+ assert.equal(calls,1,'do not retry an exhausted daily allocation with other paid/free models');
+ assert.doesNotMatch(JSON.stringify(body),/password|token|new wallet|sign out|sign in with Cloudflare/i);
 });
