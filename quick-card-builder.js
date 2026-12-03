@@ -11,7 +11,7 @@ const websiteInput=form.elements.namedItem('website'),searchInput=form.elements.
 try {
  const from=new URLSearchParams(location.search),raw=from.get('website'),text=from.get('title');
  const site=raw&&new URL(normalizeWebsiteInput(raw));
- if(site?.protocol==='https:'&&!site.username&&!site.password&&!site.port&&/^[a-z0-9.-]+$/i.test(site.hostname)){
+ if(site?.protocol==='https:'&&!site.username&&!site.password&&/^[a-z0-9.-]+$/i.test(site.hostname)){
   websiteInput.value=site.href;
   if(text)form.elements.namedItem('title').value=text.slice(0,85);
   form.elements.namedItem('description').value='Explore the original '+(text||site.hostname)+' website, using its authorized actions and source links.';
@@ -21,7 +21,7 @@ try {
 function suggestSearch(){
  if(kind.value!=='search'||searchInput.value.trim())return;
  try{
-  const url=new URL(websiteInput.value),host=url.hostname.toLowerCase();
+  const url=new URL(normalizeWebsiteInput(websiteInput.value)),host=url.hostname.toLowerCase();
   const known={
    'www.google.com':'/search?q={query}',
    'google.com':'/search?q={query}',
@@ -122,6 +122,10 @@ async function loadCurrentFresh({includeAdPhi=false}={}){
 freshRefresh?.addEventListener('click',()=>void loadCurrentFresh({includeAdPhi:true}));
 if(freshHost)void loadCurrentFresh();
 const button=document.getElementById('qcpPublish');
+form.addEventListener('invalid',event=>{
+ const details=event.target.closest('details.qcp-advanced');
+ if(details)details.open=true;
+},true);
 form.addEventListener('submit',async event=>{
  event.preventDefault();button.disabled=true;result.replaceChildren();button.textContent='Publishing…';
  let body;

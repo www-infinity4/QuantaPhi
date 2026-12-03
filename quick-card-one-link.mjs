@@ -3,12 +3,12 @@ const invalid = () => new Error('Enter a valid public HTTPS website, such as www
 export function normalizeWebsiteInput(value) {
   const input=String(value??'').trim();
   if (!input || input.length>900 || /[\s\\]/.test(input)) throw invalid();
-  if (/^[a-z][a-z0-9+.-]*:/i.test(input) && !input.startsWith('https://')) throw invalid();
+  if (/^[a-z][a-z0-9+.-]*:\/\//i.test(input) && !/^https:\/\//i.test(input)) throw invalid();
   let url;
-  try {url=new URL(input.startsWith('https://')?input:'https://'+input);} catch {throw invalid();}
+  try {url=new URL(/^https:\/\//i.test(input)?input:'https://'+input);} catch {throw invalid();}
   const host=url.hostname.toLowerCase();
   const labels=host.split('.');
-  if (url.protocol!=='https:' || url.username || url.password || url.port ||
+  if (url.protocol!=='https:' || url.username || url.password ||
       labels.length<2 || labels.some(label=>!label || label.length>63 || !/^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/i.test(label)) ||
       !/[a-z]/i.test(labels.at(-1)) || /^(?:localhost|\d+\.\d+\.\d+\.\d+)$/.test(host) ||
       /\.(?:local|localhost|internal|test|invalid)$/i.test(host) || url.href.length>900) throw invalid();

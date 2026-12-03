@@ -5,9 +5,11 @@ test('www.website entry normalizes to safe HTTPS', () => {
  assert.equal(normalizeWebsiteInput('www.bubbleyum.com'),'https://www.bubbleyum.com/');
  assert.equal(normalizeWebsiteInput(' bubbleyum.com '),'https://bubbleyum.com/');
  assert.equal(normalizeWebsiteInput('https://example.com/shop#tracking'),'https://example.com/shop');
+ assert.equal(normalizeWebsiteInput('https://example.com:8443/shop'),'https://example.com:8443/shop');
+ assert.equal(normalizeWebsiteInput('example.com:8443/shop'),'https://example.com:8443/shop');
 });
 test('local, insecure, malformed and credential URLs do not publish', () => {
- for(const raw of ['http://example.com','javascript:alert(1)','localhost','127.0.0.1','https://192.168.1.1/','https://user:pass@example.com/','https://example.com:8443/','fake site.com','https://example.local','https://10.0.0.1','https://example.com@evil.test']){
+ for(const raw of ['http://example.com','javascript:alert(1)','localhost','127.0.0.1','https://192.168.1.1/','https://user:pass@example.com/','fake site.com','https://example.local','https://10.0.0.1','https://example.com@evil.test']){
   assert.throws(()=>normalizeWebsiteInput(raw),/valid public HTTPS website/i,raw);
  }
 });
