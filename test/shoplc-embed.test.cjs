@@ -8,6 +8,11 @@ test('Phi-owned ShopLC HTML can embed only on the same origin',async()=>{
  const r=await request('/shoplc/');assert.equal(r.status,200);assert.equal(r.headers.get('X-Frame-Options'),'SAMEORIGIN');assert.equal(r.headers.get('Content-Security-Policy'),null);assert.equal(r.headers.get('x-quantaphi-app'),'ShopLC');
 });
 test('existing Crusher same-origin embedding is preserved',async()=>{assert.equal((await request('/bitcoin-crusher/')).headers.get('X-Frame-Options'),'SAMEORIGIN');});
+test('Stripe business studio alone permits same-origin HTML framing',async()=>{
+ assert.equal((await request('/stripe-business-studio.html')).headers.get('X-Frame-Options'),'SAMEORIGIN');
+ for(const [path,type] of [['/stripe-business-studio.js','application/javascript'],['/stripe-business-studio-private.html','text/html']])
+  assert.equal((await request(path,type)).headers.get('X-Frame-Options'),'DENY',path);
+});
 test('unrelated HTML and ShopLC scripts keep their upstream frame restriction',async()=>{assert.equal((await request('/learn/')).headers.get('X-Frame-Options'),'DENY');assert.equal((await request('/shoplc/player.js','application/javascript')).headers.get('X-Frame-Options'),'DENY');});
 
 test('every registered public chat card can embed on this origin',async()=>{
