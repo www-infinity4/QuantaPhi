@@ -15,7 +15,7 @@ Owner clarification on October 25, 2026: the single star `*` typed into Bubbles 
 - Eight are **sequential browser inspections**, not eight parallel ChatGPT sessions or guaranteed concurrently executing builds.
 - Sidebar visibility is not the full ChatGPT archive. The displayed sidebar order is the best available recency signal; no date/timestamp or private ChatGPT API is assumed.
 - The Bubbles browser batch requires a valid owner login and browser session. The ChatGPT desktop/app session and remote Cloudflare Chrome are **different** session profiles; signing in to one does not ensure the other is signed in.
-- The existing `bubbles-star-continuation.mjs` remains as a legacy Brain-ticket utility for explicit Robot Brain operations, but the `*` chat command no longer calls it. No deleted tickets or permissions changes.
+- Short owner commands such as `continue work` and `resume engineering` still use `bubbles-star-continuation.mjs` to inspect and dispatch eligible saved Brain work under the existing signed owner and eligibility gates. The `*` chat command no longer calls that route. No deleted tickets or permissions changes.
 - Work continuing **when Bubbles is closed** is managed separately by the user's scheduled ChatGPT Continuity Builds task. It is not a guarantee of a logged-in remote Chrome session or continuous browser access.
 - Stop the batch from the visible owner panel. Never silently repeat a star if a submission receipt is lost.
 

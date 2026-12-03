@@ -7,20 +7,27 @@ const ticket=(id,repository,job,status='ready',updated=2000)=>({
  context:{kind:'robot-directions',color_jobs:[{id:'TASK-1',repository,instructions:'Repair the approved existing app',dependencies:[],status:job.status,...job}]}
 });
 const a='www-infinity4/QuantaPhi',b='www-infinity4/RecordB';
-test('explicit star or short continue request resumes saved owner work, never arbitrary content',()=>{
+test('star and short continue commands retain separate owner-scoped routes',()=>{
  for(const command of ['*',' * ','Continue','continue please','Continue engineering','continue work','Resume work','resume engineering please.'])assert.equal(isStarContinuation(command),true,command);
  for(const invalid of ['**','start *','* fix it','','  ','continue shopping','continue reading #bubbles','continue the movie','continue and merge everything','remember to continue'])assert.equal(isStarContinuation(invalid),false,invalid);
  const ui=readFileSync(new URL('../bubbles-ai.js',import.meta.url),'utf8');
  const send=ui.slice(ui.indexOf('async function sendMessage('),ui.indexOf('input.addEventListener(\'keydown\''));
- assert.match(send,/if\(spoken==='\*'\)/);
- assert.match(send,/browserConversation\('continue unfinished ChatGPT conversations'/);
- assert.doesNotMatch(send.slice(send.indexOf("if(spoken==='*')"),send.indexOf('return;',send.indexOf("if(spoken==='*')"))),/continueSavedWork|\/work\/run-next/);
- assert.match(send,/if\(\/\^\(\?:continue\|resume\)/,'short natural-language continuation keeps its owner-scoped dispatch path');
- assert.match(send,/module\.continueSavedWork/);
- assert.match(send,/bubbles-star-continuation\.mjs\?v=20261104-owner-continue2/,'new owner continuation module must not reuse an earlier cached implementation');
- assert.match(send,/ownerHeaders:verifiedOwnerHeaders/);
- assert.match(send,/nativeSpeechReply=reply\.startsWith\('Blocked'\)/);
- assert.match(send,/Checking ChatGPT\./);
+ const starStart=send.indexOf("if(spoken==='*')");
+ const starEnd=send.indexOf('return;',starStart);
+ const savedStart=send.indexOf('if(/^(?:continue|resume)');
+ assert.ok(starStart>send.indexOf('turnPending=true')&&starEnd<send.indexOf("modelChoice.value==='claude'"));
+ assert.ok(savedStart>starEnd,'short natural-language continuation keeps its separate owner-scoped dispatch path');
+ const star=send.slice(starStart,starEnd);
+ const saved=send.slice(savedStart,send.indexOf('return;',savedStart));
+ assert.match(star,/browserConversation\('continue unfinished ChatGPT conversations'/);
+ assert.doesNotMatch(star,/continueSavedWork|\/work\/run-next/);
+ assert.match(star,/ownerHeaders:verifiedOwnerHeaders/);
+ assert.match(star,/nativeSpeechReply=reply\.startsWith\('Blocked'\)/);
+ assert.match(star,/Checking ChatGPT\./);
+ assert.match(saved,/module\.continueSavedWork/);
+ assert.match(saved,/bubbles-star-continuation\.mjs\?v=20261104-owner-continue2/);
+ assert.match(saved,/ownerHeaders:verifiedOwnerHeaders/);
+ assert.doesNotMatch(saved,/browserConversation/);
 });
 test('most recent signed owner tickets come first; exclude completed and security holds',()=>{
  const data=[
