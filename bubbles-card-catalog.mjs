@@ -49,7 +49,7 @@ app('google-quick-card','Google QuantaPhi Quick Card','/source-quick-card.html?c
  app('amazon','Amazon Shopping','/source-quick-card.html?card=amazon','QuantaPhi',['amazon','amazon shopping']),
  app('temu','Temu Deals','/source-quick-card.html?card=temu','QuantaPhi',['temu','temu shopping']),
  app('walmart','Walmart Shopping','/source-quick-card.html?card=walmart','QuantaPhi',['walmart']),
- app('wikipedia-quick-card','Wikipedia Search','/source-quick-card.html?card=wikipedia','QuantaPhi',['wikipedia','encyclopedia']),
+ app('wikipedia-quick-card','Wikipedia Search','/source-quick-card.html?card=wikipedia','QuantaPhi',['wikipedia search','encyclopedia']),
  app('pinterest','Pinterest Inspiration','/source-quick-card.html?card=pinterest','QuantaPhi',['pinterest','pinterest pins']),
  app('muse-ai','Muse AI Reviewer','/science-quick-card.html?card=muse-ai','QuantaPhi',['muse','meta muse','muse reviewer']),
  app("quanta-feed","QuantaPhi Public For You Following","/",'QuantaPhi',["public feed","for you page","following feed"]),

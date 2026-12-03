@@ -144,4 +144,33 @@ test('local editor exports a silent image clip without uploading it',async({page
  await expect(save).toHaveAttribute('href',/^blob:/,{timeout:10000});
  await expect(page.getByText(/Export is silent and was not uploaded/)).toBeVisible();
  expect(writes).toEqual([]);
+ await page.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true})));
+ await expect(save).toHaveCount(0);
+ await expect(exportButton).toBeDisabled();
+ await expect(page.getByText('Select your own image or video to begin. Videos export without audio.')).toBeVisible();
+});
+
+test('local Spotify playback pauses on card switch and resets on repeated page hides',async({page})=>{
+ await prepare(page);
+ await page.addInitScript(()=>{
+  HTMLMediaElement.prototype.play=function(){return Promise.resolve()};
+  HTMLMediaElement.prototype.pause=function(){window.pauseCalls=(window.pauseCalls||0)+1};
+ });
+ await page.goto(base+'/source-quick-card.html?card=spotify');
+ const choose=async()=>page.evaluate(()=>{
+  const files=new DataTransfer();files.items.add(new File(['synthetic'],'synthetic.mp3',{type:'audio/mpeg'}));
+  const input=document.querySelector('input[type=file]');input.files=files.files;input.dispatchEvent(new Event('change'));
+ });
+ await choose();
+ await expect(page.locator('audio')).toHaveAttribute('src',/^blob:/);
+ const before=await page.evaluate(()=>window.pauseCalls||0);
+ await page.evaluate(()=>document.dispatchEvent(new CustomEvent('oracle:card-deactivated',{detail:{id:'source-spotify'}})));
+ expect(await page.evaluate(()=>window.pauseCalls)).toBeGreaterThan(before);
+ for(let i=0;i<2;i++){
+  await page.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true})));
+  await expect(page.locator('audio')).not.toHaveAttribute('src',/./);
+  await expect(page.getByText('No local tracks selected.')).toBeVisible();
+  await choose();
+  await expect(page.locator('audio')).toHaveAttribute('src',/^blob:/);
+ }
 });

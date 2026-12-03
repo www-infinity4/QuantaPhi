@@ -178,8 +178,9 @@ test('new source cards retain official handoffs and unique Bubbles routes',()=>{
  for(const [id,param] of [['amazon','k'],['walmart','q'],['wikipedia','search']])assert.equal(findSourceCard(id).searchParameter,param);
  for(const id of ['google-maps','spotify','capcut','amazon','temu','walmart','wikipedia','pinterest']){
   assert.ok(isPublicSourceCard(findSourceCard(id)));
-  assert.equal(findCard(id).url,`/source-quick-card.html?card=${id}`);
+  assert.equal(findCard(id==='wikipedia'?'wikipedia search':id).url,`/source-quick-card.html?card=${id}`);
  }
+ assert.equal(findCard('wikipedia').url,'/quanta-feed-card.html?card=wikipedia');
  assert.equal(findCard('wikipedia random').url,'/quanta-feed-card.html?card=wikipedia');
  assert.equal(new Set(cards.map(card=>card.id)).size,cards.length);
  assert.match(launcher,/mountSourceFeature\(item,card\)/);

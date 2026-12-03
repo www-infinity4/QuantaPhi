@@ -79,7 +79,11 @@ function spotify(root){
  });
  previous.addEventListener('click',()=>play(index-1));next.addEventListener('click',()=>play(index+1));
  audio.addEventListener('ended',()=>play(index+1));
- window.addEventListener('pagehide',()=>{audio.pause();urls.forEach(x=>URL.revokeObjectURL(x.url))},{once:true});
+ document.addEventListener('oracle:card-deactivated',event=>{if(event.detail?.id==='source-spotify')audio.pause()});
+ window.addEventListener('pagehide',()=>{
+  audio.pause();audio.removeAttribute('src');audio.load();urls.forEach(x=>URL.revokeObjectURL(x.url));urls=[];files.value='';
+  title.textContent='No local tracks selected.';
+ });
  root.append(paragraph('Device files stay in your browser for this visit, not uploaded or saved to QuantaPhi. Playlist ends when you close or reload this page.'));
 }
 function quickEdit(root){
@@ -146,7 +150,7 @@ function quickEdit(root){
    cancelAnimationFrame(raf);clearTimeout(stopTimer);
    if(source.tagName==='VIDEO')source.pause();
    if(stream)stream.getTracks().forEach(track=>track.stop());
-   recording=false;exportButton.disabled=false;choose.disabled=false;cancelButton.disabled=true;cancelExport=null;
+   recording=false;exportButton.disabled=!media;choose.disabled=false;cancelButton.disabled=true;cancelExport=null;
   };
   const finish=(error='')=>{
    if(finished){if(error){failed=true;status.textContent=error}return}finished=true;failed=Boolean(error);
@@ -199,7 +203,14 @@ function quickEdit(root){
   }catch(e){if(!finished)finish('Could not export this file: '+String(e.message||e).slice(0,140))}
  });
  cancelButton.addEventListener('click',()=>cancelExport?.());
- window.addEventListener('pagehide',()=>{cancelExport?.();if(sourceUrl)URL.revokeObjectURL(sourceUrl);if(downloadUrl)URL.revokeObjectURL(downloadUrl);if(media?.tagName==='VIDEO')media.pause()},{once:true});
+ document.addEventListener('oracle:card-deactivated',event=>{if(event.detail?.id==='source-capcut')cancelExport?.()});
+ window.addEventListener('pagehide',()=>{
+  cancelExport?.();selection++;
+  if(sourceUrl)URL.revokeObjectURL(sourceUrl);if(downloadUrl)URL.revokeObjectURL(downloadUrl);
+  if(media?.tagName==='VIDEO')media.pause();
+  sourceUrl=null;downloadUrl=null;media=null;choose.value='';download.replaceChildren();exportButton.disabled=true;
+  status.textContent='Select your own image or video to begin. Videos export without audio.';draw();
+ });
 }
 function providerSearch(root,card){
  const form=node('form','iqc-search');form.action=card.featureUrl;form.method='get';form.target='_blank';form.rel='noopener noreferrer';
