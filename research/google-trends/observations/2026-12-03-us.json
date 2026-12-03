@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T21:33:05.016028Z",
+  "checked_at": "2026-12-03T22:01:45.931200Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "beach hazards statement",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T21:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcbayarea.com/news/local/bay-area-weather-hazardous-waves-strong-winds-rain/4183463/",
+        "https://www.sfchronicle.com/weather-forecast/article/rain-storm-california-22557092.php",
+        "https://www.sacbee.com/news/weather-news/article318381755.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgNzADH2QULmQSRAA0Kcxxffek81kvIT8plf6KLgQmrKKxaqQPhOU6_8KdQgs",
+      "image_credit": "NBC Bay Area",
+      "news": [
+        {
+          "url": "https://www.nbcbayarea.com/news/local/bay-area-weather-hazardous-waves-strong-winds-rain/4183463/",
+          "title": "Hazardous waves, strong winds and rain expected across the Bay Area this week",
+          "publisher": "NBC Bay Area",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgNzADH2QULmQSRAA0Kcxxffek81kvIT8plf6KLgQmrKKxaqQPhOU6_8KdQgs"
+        },
+        {
+          "url": "https://www.sfchronicle.com/weather-forecast/article/rain-storm-california-22557092.php",
+          "title": "Bay Area to see sunshine and gusty winds — and then another storm looms",
+          "publisher": "San Francisco Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHsFOzdhtGFMtGKzngXrQIxeGvctV84h7O9ab3Oas2Ckr_eAPuwBtK03bJAw0"
+        },
+        {
+          "url": "https://www.sacbee.com/news/weather-news/article318381755.html",
+          "title": "Beach hazards statement for Southern California until Saturday afternoon",
+          "publisher": "Sacramento Bee",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8j253JPnVU3bUW1iBia5r-mgIu-xu184-yyy63IrQYVwKzjYVowKXc16UNrk"
+        }
+      ]
+    },
+    {
+      "query": "black mirror",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T21:40:00Z",
+      "related_news_urls": [
+        "https://creepycatalog.com/before-black-mirror-charlie-brooker-trapped-big-brother-contestants-inside-a-zombie-outbreak/",
+        "https://screenrant.com/black-mirror-dead-set-secret-episode/",
+        "https://www.usatoday.com/story/entertainment/music/2026/11/27/ariana-grande-petal-music-video-las-culturistas/92979874007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9hEvL_JQQdjXbSFwT7riwAOCBKplHNOhwjjAKQHOeE65gUkY01p3BOgf0R9Q",
+      "image_credit": "Creepy Catalog",
+      "news": [
+        {
+          "url": "https://creepycatalog.com/before-black-mirror-charlie-brooker-trapped-big-brother-contestants-inside-a-zombie-outbreak/",
+          "title": "Before Black Mirror, Charlie Brooker Trapped Big Brother Contestants Inside a Zombie Outbreak",
+          "publisher": "Creepy Catalog",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9hEvL_JQQdjXbSFwT7riwAOCBKplHNOhwjjAKQHOeE65gUkY01p3BOgf0R9Q"
+        },
+        {
+          "url": "https://screenrant.com/black-mirror-dead-set-secret-episode/",
+          "title": "Black Mirror Has A Secret Episode You Probably Haven't Seen",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwUgLeaxkRM9PzbQpnqa5m1P0w81T3jvaGTDrRCnlDkR9UGRugtRDfsLyWte8"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/music/2026/11/27/ariana-grande-petal-music-video-las-culturistas/92979874007/",
+          "title": "Ariana Grande 'wouldn't change a thing' despite 'Petal' video backlash",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwsTXXRdOkRai8FXBKI-B2N7Ct5V7ZCKVExO5Rxaqpr6iQ66X-kGYi1Ykh4gE"
+        }
+      ]
+    },
+    {
+      "query": "doj dismisses minnesota protester cases",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T21:40:00Z",
+      "related_news_urls": [
+        "https://www.fox9.com/news/all-16-ice-assault-cases-touted-former-ag-bondi-set-dismissal",
+        "https://www.nbcnews.com/politics/justice-department/doj-drops-minnesota-ice-protester-cases-posted-social-media-pam-bondi-rcna612652",
+        "https://www.yahoo.com/news/us/articles/justice-department-abandoning-minnesota-ice-205548709.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBj1l4T-nyXhxOlcPcOoGSNLllPvdvdI-91EQKuj2t00fEOX6oy9OLff_PPEk",
+      "image_credit": "FOX 9 Minneapolis-St. Paul",
+      "news": [
+        {
+          "url": "https://www.fox9.com/news/all-16-ice-assault-cases-touted-former-ag-bondi-set-dismissal",
+          "title": "All 16 ICE assault cases touted by former AG Pam Bondi set for dismissal",
+          "publisher": "FOX 9 Minneapolis-St. Paul",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBj1l4T-nyXhxOlcPcOoGSNLllPvdvdI-91EQKuj2t00fEOX6oy9OLff_PPEk"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/justice-department/doj-drops-minnesota-ice-protester-cases-posted-social-media-pam-bondi-rcna612652",
+          "title": "DOJ drops Minnesota ICE protester cases posted on social media by Pam Bondi",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZUXQRiBH4hLBN68CaL8uNwYKx2ubwyQcu0ONsWr6nBbZP_52_r9T-KzAveU0"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/justice-department-abandoning-minnesota-ice-205548709.html",
+          "title": "Justice Department abandoning Minnesota ICE protester cases touted by Pam Bondi",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7pkEtlYavvuNHJq3Jrckub-WqKGTMYV8rmzbG90LaAlhjs_PKGHZ9XF3aV9M"
+        }
+      ]
+    },
+    {
+      "query": "delta air lines route cuts",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T21:30:00Z",
+      "related_news_urls": [
+        "https://simpleflying.com/delta-cancels-20-routes/",
+        "https://news.delta.com/sea-you-singapore-delta-expands-pacific-new-nonstop-service",
+        "https://www.seattletimes.com/business/delta-launches-nonstop-flights-between-singapore-and-sea-tac/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2d8l66IbUvnGfST1OpjTrsJPc6SR9NRa7fB0YkUXJZ0gZah9dvchZGujkwfI",
+      "image_credit": "Simple Flying",
+      "news": [
+        {
+          "url": "https://simpleflying.com/delta-cancels-20-routes/",
+          "title": "Delta Air Lines Cancels 20 Routes: See Full List Now",
+          "publisher": "Simple Flying",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2d8l66IbUvnGfST1OpjTrsJPc6SR9NRa7fB0YkUXJZ0gZah9dvchZGujkwfI"
+        },
+        {
+          "url": "https://news.delta.com/sea-you-singapore-delta-expands-pacific-new-nonstop-service",
+          "title": "SEA you in Singapore: Delta expands into the Pacific with new nonstop service",
+          "publisher": "Delta News Hub",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhLlgVJ1eWdDxqfNXuHcSeQehf4xsTYU7iCFvH5l-LL1GVlzny92BjdhfYCFg"
+        },
+        {
+          "url": "https://www.seattletimes.com/business/delta-launches-nonstop-flights-between-singapore-and-sea-tac/",
+          "title": "Delta launches nonstop flights between Sea-Tac and a major Asian city",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9w__N9KyeZxLHhdd6jblxBG0XTb0PM1BgBor9IAhkzNG3ti2FThZdDslKAz8"
+        }
+      ]
+    },
     {
       "query": "nancy guthrie",
       "approx_searches": "2000+",
       "published_at": "2026-12-03T21:20:00Z",
       "related_news_urls": [
         "https://www.tvinsider.com/1306961/nancy-guthrie-update-new-letter-tmz-harvey-levin-twist-10-months-affer-abduction/",
-        "https://www.yahoo.com/news/videos/mysterious-letter-brings-major-twist-205143958.html",
-        "https://www.newsnationnow.com/missing/new-nancy-guthrie-email-tmz-information/"
+        "https://www.newsnationnow.com/missing/new-nancy-guthrie-email-tmz-information/",
+        "https://www.yahoo.com/news/us/articles/message-nancy-guthrie-disappearance-nearly-172010338.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUyKToN20vgmOMnv3AR5Ppy705RJnvyI2zqrv5eEpe2vz01uT0IhT_MClnnbE",
       "image_credit": "TV Insider",
@@ -26,29 +166,64 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUyKToN20vgmOMnv3AR5Ppy705RJnvyI2zqrv5eEpe2vz01uT0IhT_MClnnbE"
         },
         {
-          "url": "https://www.yahoo.com/news/videos/mysterious-letter-brings-major-twist-205143958.html",
-          "title": "Mysterious Letter Brings Major New Twist in Disappearance of Savannah Guthrie’s Mom",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWz8DZWk98eeCQVpbNN_0lZyG6yyn0vbKHudYUtS2CLTmAGsz8QIfshyfj2Bc"
-        },
-        {
           "url": "https://www.newsnationnow.com/missing/new-nancy-guthrie-email-tmz-information/",
           "title": "New Nancy Guthrie email reportedly promises ‘significant information’",
           "publisher": "NewsNation",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSANaRYJIW8gzHqd-yBXUtX_YeyoGWccwUTwBr-A_QuohH0q-UmYTXoS_Xw-UU"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/message-nancy-guthrie-disappearance-nearly-172010338.html",
+          "title": "New Message About Nancy Guthrie’s Disappearance Nearly One Year Later Prompts Public Response",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEhv6QPuWK4UVoIhHTzeWvEwcNQBpdHkU0Naetex8_lxpN94ffWWRF4t_N07Y"
+        }
+      ]
+    },
+    {
+      "query": "vladimir putin svalbard arctic strategy",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T21:20:00Z",
+      "related_news_urls": [
+        "https://www.themoscowtimes.com/2026/12/01/the-arctic-needs-climate-cooperation-russia-and-europe-are-prioritizing-security-a812425",
+        "https://www.limapagi.id/en/putin-russia-svalbard-development",
+        "https://www.aa.com.tr/en/world/putin-signs-decree-approving-russia-s-arctic-development-strategy-through-2035/4139765"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqB5AfSzx2UyH0PPZVc2Hwl9yqI2Tdh2-ItvWPqcKAKDZN-5Dbc_NgGC-fxjQ",
+      "image_credit": "The Moscow Times",
+      "news": [
+        {
+          "url": "https://www.themoscowtimes.com/2026/12/01/the-arctic-needs-climate-cooperation-russia-and-europe-are-prioritizing-security-a812425",
+          "title": "The Arctic Needs Climate Cooperation. Russia and Europe Are Prioritizing Security.",
+          "publisher": "The Moscow Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqB5AfSzx2UyH0PPZVc2Hwl9yqI2Tdh2-ItvWPqcKAKDZN-5Dbc_NgGC-fxjQ"
+        },
+        {
+          "url": "https://www.limapagi.id/en/putin-russia-svalbard-development",
+          "title": "Putin Orders Long Term Russian Development on Svalbard",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuLP5ayQQlvDn8Vm1bjxMDWQSF6fHqvcJDLerGZl6hgR-QeMGvIWNS5y-HXiY"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/world/putin-signs-decree-approving-russia-s-arctic-development-strategy-through-2035/4139765",
+          "title": "Putin signs decree approving Russia’s Arctic development strategy through 2035",
+          "publisher": "Anadolu Ajansı",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFrEy91irsU05zAVO-M2pAsjC0J6v8RoSGWfmrM583h3o_eNNvW8DjS_YRHwE"
         }
       ]
     },
     {
       "query": "kourtney kardashian",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-03T21:20:00Z",
       "related_news_urls": [
         "https://people.com/kourtney-kardashian-and-travis-barker-set-record-straight-about-claims-he-never-sees-her-12315149",
         "https://www.eonline.com/news/1438581/kourtney-kardashian-reacts-to-sisters-talk-on-time-with-her-travis-barker",
-        "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-sets-record-straight-195011359.html"
+        "https://pagesix.com/2026/12/03/entertainment/kourtney-kardashian-reacts-to-travis-barkers-marriage-confession/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXrtbOsuwmRXli_ji0y34u5-FXwg1P9mBwqyoskpfANe_Vx0_M459R8k6Ryfo",
       "image_credit": "People.com",
@@ -68,21 +243,21 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSn-gMbIbaZOBVoy4qVgAGeHEm4fGMSqWeLrBvBvqSQysT9AsNg_34wpm0Ucw"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-sets-record-straight-195011359.html",
+          "url": "https://pagesix.com/2026/12/03/entertainment/kourtney-kardashian-reacts-to-travis-barkers-marriage-confession/",
           "title": "Kourtney Kardashian sets record straight on Travis Barker’s ‘awkward’ marriage confession",
-          "publisher": "Yahoo",
+          "publisher": "Page Six",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqdguZfBslf3_iDc_V_KMNTvQvock6fs-y925tofyJ7qYuLWHhwlpmrTVEL8c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa6DC6aGWoeiAtrioMZEQZHu6s7-UgPh2Q6ujJsmD-YJezuwSvj1p6wUcS1sY"
         }
       ]
     },
     {
       "query": "lsu sec",
-      "approx_searches": "1000+",
+      "approx_searches": "500+",
       "published_at": "2026-12-03T21:20:00Z",
       "related_news_urls": [
         "https://www.secsports.com/news/2026/12/joint-statement-from-the-southeastern-conference-and-louisiana-state-university",
-        "https://www.wafb.com/2026/12/03/sec-lsu-reach-agreement/",
+        "https://www.espn.com/college-football/story/_/id/50664226/sec-postpones-vote-whether-expel-lsu-monday",
         "https://www.cbssports.com/college-basketball/news/lsu-sec-will-wade-lane-kiffin-rj-luis/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1lwzXT-K2K_TIj0vPqqma0s7h6vw7vDPMVdNsgFZ5kOtDc8dAl44rWp7OaAw",
@@ -96,11 +271,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1lwzXT-K2K_TIj0vPqqma0s7h6vw7vDPMVdNsgFZ5kOtDc8dAl44rWp7OaAw"
         },
         {
-          "url": "https://www.wafb.com/2026/12/03/sec-lsu-reach-agreement/",
-          "title": "LSU to remain in SEC after reaching agreement with conference leaders",
-          "publisher": "WAFB",
+          "url": "https://www.espn.com/college-football/story/_/id/50664226/sec-postpones-vote-whether-expel-lsu-monday",
+          "title": "SEC postpones vote on whether to expel LSU until Monday",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8BHUJhpgcbM3JYBAh7k7oJDOQ-ruY4wkJ3w7F-H1ScqTFquCcPnjQJlBCxg0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqjp3EvZxcNgF4Y1nSm9fRPL1WrJQtQRbMygE5m7ANw3AkxisaZyp6PzY_CeA"
         },
         {
           "url": "https://www.cbssports.com/college-basketball/news/lsu-sec-will-wade-lane-kiffin-rj-luis/",
@@ -112,37 +287,37 @@
       ]
     },
     {
-      "query": "vladimir putin svalbard arctic strategy",
+      "query": "trump pardons",
       "approx_searches": "200+",
       "published_at": "2026-12-03T21:20:00Z",
       "related_news_urls": [
-        "https://www.newsweek.com/putin-orders-development-russian-settlements-nato-territory-12790603",
-        "https://www.themoscowtimes.com/2026/12/01/the-arctic-needs-climate-cooperation-russia-and-europe-are-prioritizing-security-a812425",
-        "https://www.aa.com.tr/en/world/putin-signs-decree-approving-russia-s-arctic-development-strategy-through-2035/4139765"
+        "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+        "https://www.yahoo.com/news/politics/articles/trump-signs-63-pardons-commutations-204831466.html",
+        "https://thehill.com/homenews/administration/6258102-trump-pardons-63-people/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCkss9CV50xDMbc3Xjg6DSsFqAO4XOc7G7SdFDKiIFNSOREyk6_23P0q8EwKc",
-      "image_credit": "Newsweek",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF8GvU-YalKETbIHuxjBMQUJ_jh3Q2HXmxGTOeXkYwxllDLIwMX_pJgPW4X4s",
+      "image_credit": "CBS News",
       "news": [
         {
-          "url": "https://www.newsweek.com/putin-orders-development-russian-settlements-nato-territory-12790603",
-          "title": "Putin Orders Development of Russian Settlements on NATO Territory",
-          "publisher": "Newsweek",
+          "url": "https://www.cbsnews.com/news/trump-to-announce-new-pardons/",
+          "title": "Trump issues more than 60 pardons and commutations",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCkss9CV50xDMbc3Xjg6DSsFqAO4XOc7G7SdFDKiIFNSOREyk6_23P0q8EwKc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF8GvU-YalKETbIHuxjBMQUJ_jh3Q2HXmxGTOeXkYwxllDLIwMX_pJgPW4X4s"
         },
         {
-          "url": "https://www.themoscowtimes.com/2026/12/01/the-arctic-needs-climate-cooperation-russia-and-europe-are-prioritizing-security-a812425",
-          "title": "The Arctic Needs Climate Cooperation. Russia and Europe Are Prioritizing Security.",
-          "publisher": "The Moscow Times",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-signs-63-pardons-commutations-204831466.html",
+          "title": "Trump signs 63 pardons and commutations, including for drug charges and Clean Air Act violations",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqB5AfSzx2UyH0PPZVc2Hwl9yqI2Tdh2-ItvWPqcKAKDZN-5Dbc_NgGC-fxjQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQojMSv8WcN3N9JQkMipGdP8gxBQNt8DdS27glny287T7Pl5Ki9bE4ZIGxD6iY"
         },
         {
-          "url": "https://www.aa.com.tr/en/world/putin-signs-decree-approving-russia-s-arctic-development-strategy-through-2035/4139765",
-          "title": "Putin signs decree approving Russia’s Arctic development strategy through 2035",
-          "publisher": "Anadolu Ajansı",
+          "url": "https://thehill.com/homenews/administration/6258102-trump-pardons-63-people/",
+          "title": "Trump issues more than 60 pardons, commutations",
+          "publisher": "The Hill",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFrEy91irsU05zAVO-M2pAsjC0J6v8RoSGWfmrM583h3o_eNNvW8DjS_YRHwE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTTA5YSy6ski9zyquVJlqrDvIWff5QYzUn7hox4VNO3fUe1TnUHLSYKpF2nVU"
         }
       ]
     },
@@ -153,7 +328,7 @@
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50677921/saints-owner-gayle-benson-no-major-changes-season",
         "https://www.wwltv.com/article/sports/nfl/saints/a-newspaper-ad-urges-gayle-benson-to-fire-the-saints-gm-whos-behind-it-is-shrouded-in-secrecy/289-e3711696-61ac-4504-bc4e-88a8885cc859",
-        "https://www.fox8live.com/2026/12/02/disgruntled-saints-fans-group-takes-out-full-page-ad-imploring-benson-fire-gm-loomis-2/"
+        "https://www.wdsu.com/article/new-orleans-saints-benson-keeps-moore-loomis-safe/74603641"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_l4DNz3NjbWK90YMWWsGrYeHAAyIWoZAIir_SRN8iYdx6KDPaCRgTKcaolo8",
       "image_credit": "ESPN",
@@ -173,186 +348,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdX4JkuzoTGhS63YmKV9WCdWMDbBWOe44pKgQ_OwM11thguH5tRmQpuha5rJQ"
         },
         {
-          "url": "https://www.fox8live.com/2026/12/02/disgruntled-saints-fans-group-takes-out-full-page-ad-imploring-benson-fire-gm-loomis-2/",
-          "title": "Disgruntled Saints fans group takes out full-page ad imploring Benson to fire GM Loomis",
-          "publisher": "FOX 8 Local First",
+          "url": "https://www.wdsu.com/article/new-orleans-saints-benson-keeps-moore-loomis-safe/74603641",
+          "title": "Gayle Benson doubles down on no leadership changes right now after full page ad begs for change",
+          "publisher": "WDSU",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUZBOhfZfSvaXFY5TNbX2uNfNDeC5nGXHGKqcHA6k9Qv9V97cDc2AovCQmsiQ"
-        }
-      ]
-    },
-    {
-      "query": "malik monk",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T21:10:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25541046-malik-monk-reportedly-disciplined-kings-after-refusing-check-game-vs-pelicans",
-        "https://www.nbcsportsbayarea.com/nba/sacramento-kings/doug-christie-domantas-sabonis-malik-monk/1984617/",
-        "https://www.si.com/nba/kings/onsi/how-kings-coaching-change-impacts-malik-monk-s-benching"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKN_QMi5L8At_gzjX7WAXQ4CWAwLRRv4V-TaVXiTsvuKyyGa-BBb_daV2HMOM",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25541046-malik-monk-reportedly-disciplined-kings-after-refusing-check-game-vs-pelicans",
-          "title": "Malik Monk Reportedly Disciplined by Kings After Refusing to Check Into Game vs. Pelicans",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKN_QMi5L8At_gzjX7WAXQ4CWAwLRRv4V-TaVXiTsvuKyyGa-BBb_daV2HMOM"
-        },
-        {
-          "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/doug-christie-domantas-sabonis-malik-monk/1984617/",
-          "title": "Doug Christie explains decision to keep Kings vets on bench in loss to Pelicans",
-          "publisher": "NBC Sports Bay Area & California",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2vaKeF6pXpDEMELfWJdwlXcAToWOO0pRwwgcwcnMBBONnhblXjGvyDca5MTY"
-        },
-        {
-          "url": "https://www.si.com/nba/kings/onsi/how-kings-coaching-change-impacts-malik-monk-s-benching",
-          "title": "How Kings' Coaching Change Impacts Malik Monk's Benching",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTg08kiIEeddRa5YwOQX2RPC4EHOUPX0QKBIJYJC_WvrX1nITes8TIwNW0xiw"
-        }
-      ]
-    },
-    {
-      "query": "is kenneth walker playing today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T21:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
-        "https://www.cbssports.com/nfl/news/nfl-week-13-injury-updates-chiefs-kenneth-walker-iii-returns/",
-        "https://www.si.com/onsi/fantasy/dfs/kenneth-walker-headlines-our-best-picks-for-fanduel-s-fantasy-football-dfs-showdown-on-thursday-night-football"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSQp7ua2LjKCVxizcWUuv3rMgAC9gf8gSf6Atg8MD91f8w6mLPbS197rlOt30",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50665918/chiefs-rb-kenneth-walker-return-rams",
-          "title": "Chiefs RB Kenneth Walker to return against Rams after missing past three games",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSQp7ua2LjKCVxizcWUuv3rMgAC9gf8gSf6Atg8MD91f8w6mLPbS197rlOt30"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-updates-chiefs-kenneth-walker-iii-returns/",
-          "title": "NFL Week 13 injury update: Chiefs' Kenneth Walker III returns vs. Rams; 49ers' Brock Purdy practices",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaRIh9Yr1PQ-zkVSHZXzhBPjKjc9dDFCu4Ov023InOz16Wc8GeovsraZhW1KE"
-        },
-        {
-          "url": "https://www.si.com/onsi/fantasy/dfs/kenneth-walker-headlines-our-best-picks-for-fanduel-s-fantasy-football-dfs-showdown-on-thursday-night-football",
-          "title": "Kenneth Walker Headlines Our Best Picks for FanDuel's Fantasy Football DFS Showdown on Thursday Night Football",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsqD_Se8YxEybrff1OQfvhWG2BXLCbwE_5zWJ1CwvlQG1XkqNZ8TR0OKow4QY"
-        }
-      ]
-    },
-    {
-      "query": "tesla shareholder meeting",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-03T21:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-        "https://www.theverge.com/transportation/1049932/no-tesla-spacex-merger-talk-today-board-chair-says",
-        "https://finance.yahoo.com/markets/stocks/articles/tesla-expensive-stock-means-spacex-111535069.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1AD1AFXJDhzgK68WGuzJDVQD6IzEKbrmeEQPVWhBkqgNNPI8T7bRWtYsRnw8",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-          "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1AD1AFXJDhzgK68WGuzJDVQD6IzEKbrmeEQPVWhBkqgNNPI8T7bRWtYsRnw8"
-        },
-        {
-          "url": "https://www.theverge.com/transportation/1049932/no-tesla-spacex-merger-talk-today-board-chair-says",
-          "title": "No Tesla-SpaceX merger talk today, board chair says.",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTy9hhTC0cRE8uAtrYxpVdUOAqh6GTc0PtGBpNkvjviwEz3CScuaeo-oeCYn6s"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-expensive-stock-means-spacex-111535069.html",
-          "title": "Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYdPuS5igjz9YXOf9QFXf2gO9s-1GvOK-RvgYqnSzjlOpLpEVroGHz_eMeoNo"
-        }
-      ]
-    },
-    {
-      "query": "youtube tv plans",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T20:50:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/",
-        "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
-        "https://deadline.com/2026/12/youtube-tv-price-increase-2-1237239721/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8ehYSBLsIMkFePRtxnZegMRK5d81z_k9rH-1QLc26dfmIf5anx2sWzfLsMfw",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/",
-          "title": "YouTube TV Base Plan Price Is Going Up by $7 per Month",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8ehYSBLsIMkFePRtxnZegMRK5d81z_k9rH-1QLc26dfmIf5anx2sWzfLsMfw"
-        },
-        {
-          "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
-          "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEOt2Lw1sGZFw55s_HI_pUO0kAegZBor0YQk5YRgKmRXz9vGDtGBKmtFT1lRU"
-        },
-        {
-          "url": "https://deadline.com/2026/12/youtube-tv-price-increase-2-1237239721/",
-          "title": "YouTube TV Raises Price Of Its Base Plan, Citing Increase In Programming Costs",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGOG7kbxPfalI2fPwWA-RmspB3KUYXSenInTBLGpTfHRX_BjixnHTOLDXmdzw"
-        }
-      ]
-    },
-    {
-      "query": "mobland season 3 cast changes",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T20:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
-        "https://www.imdb.com/news/ni66132278/?ref_=nmnw_art_perm",
-        "https://www.yahoo.com/entertainment/tv/articles/next-mobland-villain-stanley-tucci-175454120.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDa02xgGJN-yXTi8jzUflCa5ixwu1WNVJVnhCXVP6j8N0sY_YmE9zKQEwQ3RE",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
-          "title": "‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDa02xgGJN-yXTi8jzUflCa5ixwu1WNVJVnhCXVP6j8N0sY_YmE9zKQEwQ3RE"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66132278/?ref_=nmnw_art_perm",
-          "title": "Guy Ritchie and Tom Hardy’s Hit Crime Series Officially Casts Its First New Character",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR94GqHgHKBIdC5mLgMCI8sdpVIyxaGBiIVLFnwNkizaELqMF2iUJPNhb7dy7U"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/next-mobland-villain-stanley-tucci-175454120.html",
-          "title": "The Next ‘MobLand’ Villain Is... Stanley Tucci?!",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-H6rnEXz8nzluLzzIyK9qMT5DYks6FPn607J90KMa_3QtzknnSf4Y44WqFLU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUqFdoo_SC3bTXUEGoKnYl2IYg31gbOyjvnbost-fuNLrfNOO5GqQ5ahEhMBg"
         }
       ]
     }
