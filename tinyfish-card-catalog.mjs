@@ -3,8 +3,6 @@ import {INFINITY_ACCEPTED_BRANDS} from './infinity-accepted-catalog.mjs';
 import {PLUGIN_QUICK_CARDS} from './plugin-quick-card-catalog.mjs';
 const sources=[
  {"id":"walmart-shopping","name":"Walmart shopping","url":"https://www.walmart.com/"},
- {"id":"cardone-capital","name":"10X Westshore South · Cardone Capital","url":"https://cardonecapital.com/westshoresouth/"},
- {"id":"church-of-i-am","name":"Church of I AM · Gary Cardone","url":"https://x.com/GaryCardone"},
  {
   "id": "radio-zenith-transoceanic",
   "name": "Zenith Trans-Oceanic R-520",
@@ -423,16 +421,6 @@ const sources=[
   "id": "des-moines-register",
   "name": "Des Moines Register · Iowa news",
   "url": "https://www.desmoinesregister.com/"
- },
- {
-  "id": "miller-meeks-ia1",
-  "name": "Mariannette Miller-Meeks · IA-1",
-  "url": "https://millermeeks.house.gov/"
- },
- {
-  "id": "zach-nunn-ia3",
-  "name": "Zach Nunn · Iowa",
-  "url": "https://nunn.house.gov/"
  },
  {
   "id": "hurley-surfwear",
