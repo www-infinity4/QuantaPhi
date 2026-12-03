@@ -13,9 +13,34 @@ test('explicit Chiller branch-status request routes to owner-scoped GitHub read,
 });
 test('non-status requests and dangerous compounded requests must not run as status checks',()=>{
  for(const q of ['Build the Chiller episodes', 'Add add-full-episodes to Chiller', 'Check Chiller branch add-full-episodes and delete old work',
+  'Check Chiller branch add-full-episodes and fix the failing tests',
+  'Check Chiller branch add-full-episodes, then fix the failing tests',
+  'Check Chiller branch add-full-episodes; fix the failing tests',
   'Check branch ../main in Chiller', 'Check branch main in somebody/Chiller']){
   assert.equal(parseBranchStatusQuery(q),null,q);
  }
+});
+test('branch names are not silently truncated to another valid ref',()=>{
+ assert.deepEqual(parseBranchStatusQuery('Check Chiller branch release-'),{repository:'www-infinity4/Chiller',branch:'release-'});
+ assert.deepEqual(parseBranchStatusQuery('Check Chiller branch release.'),{repository:'www-infinity4/Chiller',branch:'release'});
+ assert.deepEqual(parseBranchStatusQuery('Check Chiller branch fix/audio-and-video'),{repository:'www-infinity4/Chiller',branch:'fix/audio-and-video'});
+ assert.equal(parseBranchStatusQuery('Check Chiller add-full-episodes-extra job status'),null);
+});
+test('conversation ticket lookup accepts repository casing differences without asserting branch linkage',()=>{
+ const q={repository:'www-infinity4/chiller',branch:'main'};
+ const ticket={id:'IW-20261107-ABCDEFGH',repository:'www-infinity4/Chiller',title:'Import catalog',status:'working'};
+ const answer=describeAuthenticatedBranchStatus(q,
+  {ok:true,repository:q.repository,branch:q.branch,repositoryId:1,exists:false,status:'branch_not_found'},
+  {ok:true,tickets:[ticket]},{conversationTicketId:ticket.id});
+ assert.match(answer,/this conversation.*ticket.*working/i);
+ assert.match(answer,/link to branch main is unverified/i);
+});
+test('ticket title mentions do not verify a relationship to the branch',()=>{
+ const q={repository:'www-infinity4/Chiller',branch:'main'};
+ const answer=describeAuthenticatedBranchStatus(q,
+  {ok:true,repository:q.repository,branch:q.branch,repositoryId:1,exists:false,status:'branch_not_found'},
+  {ok:true,tickets:[{repository:q.repository,title:'Database maintenance',status:'complete'}]});
+ assert.doesNotMatch(answer,/matching saved Brain ticket reports complete/i);
 });
 test('branch-missing output is truthful and distinct from runner execution status',()=>{
  const q={repository:'www-infinity4/Chiller',branch:'add-full-episodes'};

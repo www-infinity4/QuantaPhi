@@ -1291,12 +1291,13 @@ export class BrainClock extends DurableObject{
     }
     if(body.action==='read_branch_status'){
      const result=await githubOperation(runtime,{action:'read_branch_status',repository,branch:body.branch});
+     if(!result.ok)return Response.json(result,{status:503});
      // Only a verified durable-store round trip may produce a completed
      // read receipt; an in-memory random ID is not persisted evidence.
      // This records the READ alone, never a runner job or wallet award.
-     const {storeAndVerifyBranchReadReceipt}=await import('./branch-read-receipt.mjs');
-     const proof=await this.ctx.blockConcurrencyWhile(()=>
-      storeAndVerifyBranchReadReceipt(this.ctx.storage,result));
+     const {guardedBranchReadReceipt}=await import('./branch-read-receipt.mjs');
+     const {proof,error}=await guardedBranchReadReceipt(this.ctx,result);
+     if(error)return Response.json({ok:false,error},{status:503});
      return Response.json({...result,readReceipt:proof});
     }
     const head=await githubOperation(runtime,{action:'read_repository',repository});

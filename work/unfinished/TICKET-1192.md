@@ -19,7 +19,7 @@ merged: false
 deployed: false
 live_verified: false
 next_action: "Run focused integration checks and exact-head CI on PR #1827, obtain independent review, then verify signed Brain admission and guarded release with live Android acceptance"
-blocker: "PR #1827 integration and independent review are pending. Earlier Moltnook run 45855118316 reported brain_runner_rate_limited_http_429 and QuantaPhi returned Cloudflare 1027; current live recovery and Android acceptance are unverified."
+blocker: "PR #1827 exact-head CI and independent release review remain pending; initial merge-head workflows reported action_required. Earlier Moltnook run 45855118316 reported brain_runner_rate_limited_http_429 and QuantaPhi returned Cloudflare 1027; current live recovery and Android acceptance are unverified."
 ---
 
 # Canonical issue
@@ -168,3 +168,6 @@ Evidence: QuantaPhi PR #2145. Production verification remains pending.
 - Reused issue #1192 and PR #1827; integrating current main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` with PR head `fd4ad1c80887d53c33d5f166bd69996fba3ba86d`. Cache pins are refreshed for the combined Bubbles sources; both histories and existing safeguards are retained.
 - Historical CI logs identify stale artist-track assertions, an invalid ledger session count and a subsequent artist-test syntax error; the prior branch repaired these. Integration tests and exact-head CI remain pending at this checkpoint.
 - `sessions_spent: 3` is a conservative increment of the previously recorded count, not a verified historical total. Overall progress and remaining sessions remain unknown; no deployment, signed job execution, wallet credit or Android acceptance is claimed.
+- Merge commit `7100de5fa6aae54aea729bad2b776c1f32d31fbd` combined both parents. Local artist/ledger checks passed 21/21, Bubbles focused checks passed 167/167 and remaining unified checks passed 180/180. The first 30 GitHub workflow runs observed for that head were `action_required`, not passes.
+- Independent source review found branch-ref truncation, compound-request interception, ambiguous title matching, repository casing mismatch, and receipt-storage errors escaping the Durable Object concurrency gate. Added regressions and fixes, including a second review pass for punctuation and valid hyphenated refs; the follow-up Bubbles suite passed 201/201 locally. Exact-head GitHub checks and independent release review remain outstanding.
+- CodeQL timed out after reporting seven alerts in files unchanged against main; its scan is incomplete and is not a clean security receipt.

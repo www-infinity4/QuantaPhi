@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {storeAndVerifyBranchReadReceipt} from '../workers/infinity-brain-clock/branch-read-receipt.mjs';
+import {storeAndVerifyBranchReadReceipt,guardedBranchReadReceipt} from '../workers/infinity-brain-clock/branch-read-receipt.mjs';
 
 const result={ok:true,status:'branch_found',repository:'www-infinity4/Chiller',
  repositoryId:1367499788,branch:'add-full-episodes',exists:true,
@@ -52,4 +52,12 @@ test('failed durable storage or mismatched readback cannot produce a complete re
  await assert.rejects(storeAndVerifyBranchReadReceipt(d,result),/storage unavailable/);
  const d2={get:async()=>[],put:async()=>{}};
  await assert.rejects(storeAndVerifyBranchReadReceipt(d2,result),/branch_receipt_readback_unverified/);
+});
+test('storage failure is contained within the Durable Object concurrency gate',async()=>{
+ let escaped=false;
+ const ctx={storage:{get:async()=>[],put:async()=>{throw Error('storage unavailable')}},
+  blockConcurrencyWhile:async fn=>{try{return await fn()}catch(error){escaped=true;throw error}}};
+ const response=await guardedBranchReadReceipt(ctx,result);
+ assert.deepEqual(response,{error:'branch_receipt_storage_unavailable'});
+ assert.equal(escaped,false);
 });

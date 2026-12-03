@@ -37,3 +37,9 @@ export async function storeAndVerifyBranchReadReceipt(storage,result){
   throw Error('branch_receipt_readback_unverified');
  return proof;
 }
+export async function guardedBranchReadReceipt(ctx,result){
+ return ctx.blockConcurrencyWhile(async()=>{
+  try{return {proof:await storeAndVerifyBranchReadReceipt(ctx.storage,result)};}
+  catch{return {error:'branch_receipt_storage_unavailable'};}
+ });
+}

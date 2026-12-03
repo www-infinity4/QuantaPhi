@@ -8,18 +8,19 @@ export function parseBranchStatusQuery(value){
  if(message.length<10||message.length>300)return null;
  if(!/\b(?:check|verify|status|progress|has|have|did|was|is|finished|finish|completed|complete)\b/i.test(message)||
     !/\b(?:branch|job|runner|status|progress|finished|completed)\b/i.test(message))return null;
- if(/\b(?:and|then|also)\s+(?:delete|remove|edit|create|commit|write|push|merge|deploy|dispatch|start|run)\b/i.test(message))return null;
  const explicit=message.match(/\bwww-infinity4\/([A-Za-z0-9_.-]{1,80})\b/i);
  const foreign=message.match(/\b([A-Za-z0-9_.-]+)\/Chiller\b/i);
  if(foreign&&foreign[1].toLowerCase()!=='www-infinity4')return null;
  const repository=explicit?'www-infinity4/'+explicit[1]:/\bChiller\b/i.test(message)?'www-infinity4/Chiller':'';
  if(!REPO.test(repository))return null;
- const specified=message.match(/\b(?:branch\s+(?:named\s+)?|on\s+branch\s+)([A-Za-z0-9][A-Za-z0-9._/-]{0,99})\b/i)?.[1];
+ const specified=message.match(/\b(?:branch\s+(?:named\s+)?|on\s+branch\s+)([A-Za-z0-9][A-Za-z0-9._/-]*)(?=$|[^A-Za-z0-9._/-])/i)?.[1]?.replace(/\.$/,'');
  const branch=(specified&&!/^(?:in|on|for|of|status|progress|is|was)$/i.test(specified)?specified:'')||
-  message.match(/\badd-full-episodes\b/i)?.[0]||'';
+  message.match(/(?<![A-Za-z0-9._/-])add-full-episodes(?![A-Za-z0-9._/-])/i)?.[0]||'';
  if(!branch||branch.includes('..')||branch.includes('//')||branch.endsWith('/')||
     branch.split('/').some(x=>x.startsWith('.')||x.endsWith('.'))||
     !/^[A-Za-z0-9][A-Za-z0-9._/-]{0,99}$/.test(branch))return null;
+ const intent=message.replace(explicit?.[0]||repository,'').replace(branch,'');
+ if(/[;:]/.test(intent)||/\b(?:and|then|also|fix|repair|delete|remove|edit|create|commit|write|push|merge|deploy|dispatch|start|run|build|import|implement|update)\b/i.test(intent))return null;
  return {repository,branch};
 }
 // A claim of "completed" from the Brain response is evidence only when its
@@ -51,15 +52,16 @@ export function describeAuthenticatedBranchStatus(query,branchResult,ticketResul
   'GitHub checked '+query.repository+': branch '+query.branch+' not found. The job execution is unverified; a missing branch does not establish whether the runner was attempted.';
  if(ticketResult?.ok!==true||!Array.isArray(ticketResult.tickets))
   return summary+' Saved Brain ticket status could not be verified.';
- const match=ticketResult.tickets.find(ticket=>ticket?.repository===query.repository&&
-  typeof ticket.title==='string'&&ticket.title.toLowerCase().includes(query.branch.toLowerCase()));
+ const sameRepository=ticket=>typeof ticket?.repository==='string'&&ticket.repository.toLowerCase()===query.repository.toLowerCase();
+ const match=ticketResult.tickets.find(ticket=>sameRepository(ticket)&&
+  typeof ticket.title==='string'&&ticket.title.toLowerCase().split(/[^a-z0-9._/-]+/).includes(query.branch.toLowerCase()));
  if(!match){
   // A recent ticket pointer is only a hint. Reconcile its exact ID and
   // repository against THIS owner's fresh authenticated list before display.
   // Different title means no demonstrated link to this requested branch.
   const ticketId=options?.conversationTicketId;
   const sameChat=typeof ticketId==='string'&&/^IW-[0-9]{8}-[A-Z0-9]{8}$/.test(ticketId)
-   ?ticketResult.tickets.find(ticket=>ticket?.id===ticketId&&ticket?.repository===query.repository)
+   ?ticketResult.tickets.find(ticket=>ticket?.id===ticketId&&sameRepository(ticket))
    :null;
   const state=clean(sameChat?.status).slice(0,48);
   if(/^(?:queued|ready|working|blocked|committed_unverified|merged_verified|deployed_verified|complete|completed|superseded)$/.test(state))
@@ -70,5 +72,6 @@ export function describeAuthenticatedBranchStatus(query,branchResult,ticketResul
  const status=clean(match.status).slice(0,48);
  if(!/^(?:queued|ready|working|blocked|committed_unverified|merged_verified|deployed_verified|complete|completed|superseded)$/.test(status))
   return summary+' Saved Brain ticket status is unverified.';
- return summary+' Matching saved Brain ticket reports '+status.replace(/_/g,' ')+'. Ticket state and verified GitHub execution, tests and deployment are separate.';
+ return summary+' A saved Brain ticket whose title mentions this branch reports '+status.replace(/_/g,' ')+
+  '. Its link to the branch is unverified; ticket state and verified GitHub execution, tests and deployment are separate.';
 }

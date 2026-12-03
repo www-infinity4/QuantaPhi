@@ -138,7 +138,7 @@ jobs:
      branch.split('/').some(part=>part.startsWith('.')||part.endsWith('.')))
    throw Error('invalid_branch_ref');
   const repo=await api('');
-  if(repo.full_name!==repository||!Number.isSafeInteger(repo.id)||repo.id<=0)
+  if(typeof repo.full_name!=='string'||repo.full_name.toLowerCase()!==repository.toLowerCase()||!Number.isSafeInteger(repo.id)||repo.id<=0)
    throw Error('github_repository_identity_mismatch');
   let ref;
   try{ref=await api('/git/ref/heads/'+encodeURIComponent(branch));}

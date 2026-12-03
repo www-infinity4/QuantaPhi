@@ -41,6 +41,15 @@ test('branch missing reports not found rather than claiming runner finished',asy
  assert.equal(result.headSha,null);
  assert.equal(result.jobExecutionVerified,false);
 });
+test('repository identity comparison accepts GitHub canonical casing without accepting a different repository',async()=>{
+ const requested='www-infinity4/chiller';
+ const network=async url=>url.endsWith('/git/ref/heads/main')
+  ?Response.json({ref:'refs/heads/main',object:{type:'commit',sha:head}})
+  :Response.json({id:1367499788,full_name:repository});
+ const result=await githubOperation({GITHUB_TOKEN:'synthetic'}, {action:'read_branch_status',repository:requested,branch:'main'},network);
+ assert.equal(result.repository,requested);
+ assert.equal(result.headSha,head);
+});
 test('named branch is validated before any HTTP call and repository metadata mismatch fails closed',async()=>{
  for(const bad of ['../main','refs/heads/main','main..evil','feature//evil','a'.repeat(120),'bad?name']){
   let requests=0;
