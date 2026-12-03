@@ -56,5 +56,36 @@ class ProductionDeploymentTests(unittest.TestCase):
             release.verify_preserved_bindings(before,actual,{"BUBBLE_BITS_ENABLED":"1"})
 
 
+    def test_public_asset_verification_uses_identified_public_request_and_exact_bytes(self):
+        from unittest.mock import MagicMock
+        source=b"const ready = true;\n"
+        response=MagicMock(status=200)
+        response.__enter__.return_value=response
+        response.read.return_value=source
+        with patch.object(release.urllib.request,"build_opener") as opener:
+            opener.return_value.open.return_value=response
+            release.verify_public_asset("wallet-runtime.js",source,b"ready")
+            request=opener.return_value.open.call_args.args[0]
+            self.assertTrue(request.full_url.startswith("https://quantaphi.org/wallet-runtime.js?"))
+            self.assertEqual(request.get_header("User-agent"),"QuantaPhi-Bubbles-Release-Smoke/1.0")
+            self.assertEqual(request.get_header("Accept-encoding"),"identity")
+            response.read.return_value=source+b" "
+            with self.assertRaisesRegex(RuntimeError,"Browser release pending: wallet-runtime.js"):
+                release.verify_public_asset("wallet-runtime.js",source,b"ready")
+
+    def test_denied_public_asset_still_blocks_release(self):
+        error=release.urllib.error.HTTPError("https://quantaphi.org/bubbles-ai.js",403,"Forbidden",{},None)
+        with patch.object(release.urllib.request,"build_opener") as opener:
+            opener.return_value.open.side_effect=error
+            with self.assertRaisesRegex(RuntimeError,"bubbles-ai.js.*HTTP 403"):
+                release.verify_public_asset("bubbles-ai.js",b"const ready=true;",b"ready")
+            self.assertEqual(opener.return_value.open.call_count,1)
+
+    def test_public_asset_rejects_non_allowlisted_paths(self):
+        with patch.object(release.urllib.request,"build_opener") as opener:
+            with self.assertRaisesRegex(RuntimeError,"Unexpected public asset"):
+                release.verify_public_asset("../private",b"fixture",b"fixture")
+            opener.assert_not_called()
+
 if __name__ == "__main__":
     unittest.main()
