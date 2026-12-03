@@ -194,6 +194,7 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
    const code=String(error?.message||'').slice(0,120);
    const messages={
     backup_both_provider_authorizations_required:'Both account permissions are required before backup.',
+    backup_wallet_provider_reauthorization_required:'Reconnect GitHub and Cloudflare from your verified wallet to authorize this backup.',
     github_repository_creation_permission_required:'GitHub has not permitted Bubbles to create a private repository.',
     github_repository_name_collision_review_required:'A repository with that name already exists. It was not overwritten; manual review is required.',
     backup_in_progress:'A backup is already being prepared; please check again.',

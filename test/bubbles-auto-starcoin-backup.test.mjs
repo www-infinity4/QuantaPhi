@@ -35,11 +35,11 @@ async function setup({cloudflareGranted=true,installed=true}={}){
  const prefix=await service.namespace(userId);
  const github={id:githubId,userId,provider:'github',providerSubject:'12345',
   credentialRef:prefix+'github-credential',status:'connected',
-  expiresAt:now+3600000,grantedActions:[],revision:'rev-g'};
+  expiresAt:now+3600000,grantedActions:[],walletDeviceVerified:true,revision:'rev-g'};
  const cloudflare={id:cloudflareId,userId,provider:'cloudflare',providerSubject:'cfx',
   credentialRef:prefix+'cf-credential',status:'connected',expiresAt:now+3600000,
   grantedActions:cloudflareGranted?['account.read','projects.build','ledger.read']:['account.read'],
-  revision:'rev-c'};
+  walletDeviceVerified:true,revision:'rev-c'};
  await storage.put(prefix+'connection:'+githubId,github);
  await storage.put(prefix+'connection:'+cloudflareId,cloudflare);
  await storage.put(github.credentialRef,await vault.seal({accessToken:'private-github-token',refreshToken:'refresh'},github.credentialRef));
@@ -95,6 +95,36 @@ test('wrong verified user cannot access original backup state',async()=>{
   /backup_both_provider_authorizations_required/);
  assert.equal(f.creates,0);
 });
+test('paired OAuth cannot authorize a later wallet bootstrap without wallet-device reauthorization',async()=>{
+ const f=await setup({installed:false});
+ f.storage.rows.delete(f.prefix+'connection:'+f.github.id);
+ Object.assign(f.service.adapters.github,{
+  authorization:({state})=>'https://github.com/login/oauth/authorize?state='+state,
+  exchange:async()=>({subject:'12345',accessToken:'private-github-token',expiresIn:3600,grantedActions:[]})
+ });
+ const authorize=async(walletDeviceVerified,sessionId)=>{
+  const input={userId:f.userId,sessionId,provider:'github',actions:[],walletDeviceVerified};
+  const state=new URL((await f.service.start(input)).authorizationUrl).searchParams.get('state');
+  return f.service.complete({...input,state,code:'oauth-code'});
+ };
+ await authorize(false,'paired-session');
+ await assert.rejects(f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot}),
+  /backup_wallet_provider_reauthorization_required/);
+ assert.equal(f.creates,0);assert.equal(f.writes,0);
+ await authorize(true,'verified-wallet-session');
+ assert.equal((await f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot})).status,
+  'needs_github_app_repository_installation');
+ assert.equal(f.creates,1);
+});
+test('legacy and paired Cloudflare authorizations do not approve automatic backup',async()=>{
+ for(const walletDeviceVerified of [undefined,false]){
+  const f=await setup();
+  await f.storage.put(f.prefix+'connection:'+f.cloudflare.id,{...f.cloudflare,walletDeviceVerified});
+  await assert.rejects(f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot}),
+   /backup_wallet_provider_reauthorization_required/);
+  assert.equal(f.creates,0);assert.equal(f.writes,0);
+ }
+});
 test('concurrent bootstrap holds the creation lease and replay retains the commit',async()=>{
  const f=await setup();
  const create=f.service.adapters.github.createOwnedPrivateLedgerRepository;
@@ -115,6 +145,18 @@ test('concurrent bootstrap holds the creation lease and replay retains the commi
  assert.equal(replay.status,'already_backed_up');
  assert.equal(replay.commit,'a'.repeat(40));
  assert.equal(f.creates,1);assert.equal(f.writes,1);
+});
+test('revoking Cloudflare during creation prevents association and backup',async()=>{
+ const f=await setup();
+ const create=f.service.adapters.github.createOwnedPrivateLedgerRepository;
+ f.service.adapters.github.createOwnedPrivateLedgerRepository=async input=>{
+  const result=await create(input);
+  await f.storage.put(f.prefix+'connection:'+f.cloudflare.id,{...f.cloudflare,status:'disconnected',revision:'revoked'});
+  return result;
+ };
+ await assert.rejects(f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot}),/connection_cancelled/);
+ assert.equal((await f.service.autoStarCoinStatus({userId:f.userId})).status,'not_created');
+ assert.equal(f.writes,0);
 });
 test('a previously selected repository cannot be adopted by a different GitHub subject',async()=>{
  const f=await setup();

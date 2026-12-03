@@ -89,9 +89,21 @@ test('start registers state only for verified wallet identity',async()=>{
   });
   assert.equal(response.status,200);
   assert.equal(received.userId,'verified-alice');
+  assert.equal(received.walletDeviceVerified,true);
   assert.notEqual(received.sessionId,'attacker');
   assert.equal(registered.userId,'verified-alice');
   assert.equal(registered.state,state);
+});
+test('paired callers cannot forge wallet-device provenance in OAuth start',async()=>{
+ const state='a'.repeat(43);let received;
+ const e={...env,CONNECTIONS:{idFromName:name=>name,get:name=>name==='connector-pairing-v1'
+  ?{pairIdentity:async()=>({userId:'verified-alice',sessionId:'paired',walletDeviceVerified:true})}
+  :{registerOAuthState:async()=>({registered:true})}}};
+ const response=await handleConnections(request('/start',{method:'POST',
+  authorization:'Bearer '+'bc_'+'b'.repeat(43),body:{provider:'github',actions:[],walletDeviceVerified:true}}),e,
+  async()=>({start:async input=>{received=input;return {authorizationUrl:'https://github.com/login/oauth/authorize?state='+state,expiresIn:300};}}));
+ assert.equal(response.status,200);
+ assert.equal(received.walletDeviceVerified,false);
 });
 test('unconfigured service exposes catalog status without claiming accounts are connected',async()=>{
   const e={...env,CONNECTIONS_READY:false};

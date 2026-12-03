@@ -37,4 +37,6 @@ It fails closed if GitHub user ID changed, Cloudflare OAuth is missing, StarQues
 
 Automatic setup also requires the stored Cloudflare grants to include `account.read`, `projects.build`, and `ledger.read`; an `owner.full` label alone is not evidence of those specific grants. A previously selected repository without the automatic ownership association requires review rather than automatic adoption. Subsequent installation checks match the created repository's numeric ID as well as its name.
 
+Both provider authorizations must have originated from a verified wallet-device session. Connector-only pairing and older authorizations without that provenance cannot authorize automatic backup; reconnect the providers from a verified wallet session before retrying.
+
 **Coverage limitation:** The first backup stores StarCoins and at most 500 StarQuest receipts, exactly as the existing StarCoin pilot. This is not a complete historical ledger. The Cloudflare OAuth client and user permission setup are not active in production as of this implementation, so no automatic real user backup has been verified yet. Never represent a local repo-creation unit test or GitHub PR commit as a user's wallet backup. Stage 4 still needs every Mint/Quant/Music and search-history source, pagination, signed manifests, reconciliation, and restoration tests.

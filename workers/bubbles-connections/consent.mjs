@@ -20,7 +20,7 @@ export class ConsentService {
     if (typeof sessionId !== 'string' || !sessionId || sessionId.length > 512) throw Error('session_required');
     return digest(sessionId);
   }
-  async start({userId, sessionId, provider, actions}) {
+  async start({userId, sessionId, provider, actions, walletDeviceVerified}) {
     const prefix = await this.namespace(userId), sessionHash = await this.session(sessionId);
     if (!Object.hasOwn(this.adapters, provider) || !Object.hasOwn(PROVIDERS, provider)) throw Error('provider_not_configured');
     if (!Array.isArray(actions) || actions.length > 20 || actions.some(a => !PROVIDERS[provider].actions.includes(a))) throw Error('unsupported_action');
@@ -37,7 +37,7 @@ export class ConsentService {
       }
       await tx.put(limitKey,{...recent,count:recent.count+1});
       const generation = await tx.get(prefix + 'generation:' + provider) || 0;
-      const record = {userId, sessionHash, provider, verifier, actions:[...new Set(actions)], expiresAt:this.now()+300000, generation};
+      const record = {userId, sessionHash, provider, verifier, actions:[...new Set(actions)], walletDeviceVerified:walletDeviceVerified===true, expiresAt:this.now()+300000, generation};
       await tx.put(key, {...await this.vault.seal(record,key),expiresAt:record.expiresAt});
     });
     return {provider, authorizationUrl, expiresIn:300};
@@ -216,7 +216,8 @@ export class ConsentService {
     const connection = {id, userId, provider, providerSubject:value.subject, label:String(value.label || value.subject),
       verifiedEmail:provider==='google'&&typeof value.verifiedEmail==='string'?value.verifiedEmail:null,
       credentialRef:credentialKey, status:'connected', expiresAt:this.now()+value.expiresIn*1000,
-      grantedActions:value.grantedActions.filter(a => record.actions.includes(a)), revision:randomToken(), updatedAt:this.now()};
+      grantedActions:value.grantedActions.filter(a => record.actions.includes(a)), walletDeviceVerified:record.walletDeviceVerified===true,
+      revision:randomToken(), updatedAt:this.now()};
     const ciphertext = await completionStep('seal',()=>this.vault.seal({accessToken:value.accessToken, refreshToken:value.refreshToken || null}, credentialKey));
     await completionStep('store',()=>this.storage.transaction(async tx => {
       if ((await tx.get(prefix + 'generation:' + provider) || 0) !== record.generation) throw Error('connection_cancelled');
@@ -349,6 +350,19 @@ export class ConsentService {
     if(record?.userId!==userId||record.provider!=='github'||!/^[1-9]\d{0,19}$/.test(record.providerSubject||'')||
        record.status!=='connected'||!record.credentialRef||!valid(record))
       throw Error('connection_not_verified');
+    const cloudflareRecord=await this.storage.get(prefix+'connection:'+cloudflare.id);
+    if(record.walletDeviceVerified!==true||cloudflareRecord?.walletDeviceVerified!==true||
+       cloudflareRecord.userId!==userId||cloudflareRecord.provider!=='cloudflare'||!valid(cloudflareRecord)||
+       !cloudflareRecord.providerSubject||!cloudflareRecord.credentialRef||
+       !['account.read','projects.build','ledger.read'].every(a=>cloudflareRecord.grantedActions?.includes(a)))
+      throw Error('backup_wallet_provider_reauthorization_required');
+    const cloudflareKey=prefix+'connection:'+cloudflare.id;
+    const checkProviders=async storage=>{
+      const currentGithub=await storage.get(githubKey),currentCloudflare=await storage.get(cloudflareKey);
+      if(currentGithub?.revision!==record.revision||!valid(currentGithub)||
+         currentCloudflare?.revision!==cloudflareRecord.revision||!valid(currentCloudflare))
+        throw Error('connection_cancelled');
+    };
     const autoKey=prefix+'starcoin:auto-repository';
     const selectedKey=prefix+'starcoin:chosen-repository';
     let provisioned=await this.storage.get(autoKey);
@@ -365,6 +379,7 @@ export class ConsentService {
         throw Error('provider_not_configured');
       const leaseKey=prefix+'starcoin:auto-create-lease',lease=randomToken();
       await this.storage.transaction(async tx=>{
+        await checkProviders(tx);
         const existing=await tx.get(autoKey),currentLease=await tx.get(leaseKey),
           active=await tx.get(prefix+'starcoin:backup-lease'),bound=await tx.get(selectedKey);
         if(existing)throw Error('backup_in_progress');
@@ -381,13 +396,11 @@ export class ConsentService {
         const credential=await this.vault.open(ciphertext,record.credentialRef);
         const created=await this.adapters.github.createOwnedPrivateLedgerRepository({
           accessToken:credential.accessToken,expectedSubject:record.providerSubject,repositoryName});
-        const still=await this.storage.get(githubKey);
-        if(still?.status!=='connected'||still.revision!==record.revision)
-          throw Error('connection_cancelled');
         provisioned={repository:created.repository,repositoryId:created.repositoryId,
           githubSubject:record.providerSubject,connectionId:github.id,createdAt:this.now(),
           source:'created_private'};
         await this.storage.transaction(async tx=>{
+          await checkProviders(tx);
           const currentLease=await tx.get(leaseKey),existing=await tx.get(autoKey),bound=await tx.get(selectedKey);
           if(currentLease?.lease!==lease||currentLease.expiresAt<=this.now()||existing)
             throw Error('backup_in_progress');
@@ -406,6 +419,7 @@ export class ConsentService {
       x.id===provisioned.repositoryId&&x.private===true&&x.permissions?.write===true);
     if(!installed)return {status:'needs_github_app_repository_installation',
       repository:provisioned.repository,private:true,coverage:'starcoins_pilot'};
+    await checkProviders(this.storage);
     const result=await this.starCoinBackup({
       userId,id:github.id,repository:provisioned.repository,snapshot,mode:'write'});
     const last=await this.storage.get(prefix+'starcoin:last-backup');
