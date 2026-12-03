@@ -107,3 +107,22 @@ test('engineering balances work without AbortSignal.timeout and discard changed-
  assert.equal(cleared,2);
  assert.match(js,/if\(\[WALLET_USERS_KEY,WALLET_SESSION_KEY\]\.includes\(event.key\)\|\|event.key===null\)void refreshEngineeringAssets\(\)/);
 });
+
+test('homepage wallet source is byte-stable under the existing site route rewrite',()=>{
+ const edge=fs.readFileSync('workers/quantaphi-site/worker.js','utf8');
+ const a=edge.indexOf('const CANONICAL_ORIGIN'),b=edge.indexOf('const RAW_TYPES',a);
+ const c=edge.indexOf('function rewriteSuiteText('),d=edge.indexOf('// Social crawlers do not execute',c);
+ assert.ok(a>=0&&b>a&&c>b&&d>c);
+ const rewrite=vm.runInNewContext(edge.slice(a,b)+edge.slice(c,d)+'\nrewriteSuiteText');
+ assert.equal(rewrite(js)===js,true,'wallet JavaScript must survive public route rewriting byte-for-byte');
+});
+test('tracking links retain the same already-tracked URL regardless of News-Phi path casing',()=>{
+ const a=js.indexOf('  function buildTrackingUrl('),b=js.indexOf('  function recordActivity(',a);
+ assert.ok(a>=0&&b>a);
+ const NEWS_URL='https://www-infinity4.github.io/News-Phi/';
+ const track=vm.runInNewContext(js.slice(a,b)+'\nbuildTrackingUrl',{NEWS_URL,URL,URLSearchParams,location:{href:NEWS_URL},clean:v=>String(v||''),searchTerms:()=>''});
+ for(const path of ['News-Phi','news-phi']){
+  const url='https://www-infinity4.github.io/'+path+'/?phiTrack=1';
+  assert.equal(track({url,title:'example'},'new-id'),url);
+ }
+});
