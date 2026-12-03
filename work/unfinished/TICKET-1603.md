@@ -414,6 +414,16 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Expiration follow-up:** identify the exact affected video IDs or in-card provider error text before proposing a repair. An unavailable/removed YouTube video must show a truthful source/fallback; never rehost or extend provider rights/age/session grants. Do not conflate creator video availability with temporary ad listing expiry.
 - **Next single executable action:** inspect the completed exact-head Creator run, review PR diff and conflicts, and only then consider a permitted merge with independent deployment/browser acceptance afterward. No payment, coin or wallet mutation.
 
+
+## Session — owner tjIEETH5Wqg Quick Card · 2026-11-22
+
+- **Authorization:** Owner directly requested a Quick Card for https://youtu.be/tjIEETH5Wqg?is=3PW66VaIe9PP6eOz; canonical ID `tjIEETH5Wqg`. Scope is one public Media card, no account/admin/payout changes.
+- **Canonical owner issue:** [#1603](https://github.com/www-infinity4/QuantaPhi/issues/1603); **draft PR:** [#2096](https://github.com/www-infinity4/QuantaPhi/pull/2096); branch `feat/owner-youtube-tjIEETH5Wqg-1603-20261122`.
+- **Evidence / provenance:** Owner provided URL and syntactically valid YouTube video ID. YouTube metadata/watch-page fetching was throttled; title, channel/uploader, date, embed availability, rights, 21+ status and full channel archive **unverified**. The catalog records all of these as unverified rather than inventing facts.
+- **TDD-first:** Focused test added at commit `61db738e77fce0c6528016143e7e3a3482ed6a92`, then exactly one owner source record appended to `youtube-owner-video-links.mjs` at commit `68c809c4532d69b3345c19be7dd72b1fbd6034f5`. Existing renderer provides Public/Media Oracle Quick Card, thumbnail, opt-in provider player, Stop, original video and View More owner feed.
+- **Verification state:** Source staged; initial test-first GitHub workflow run [#45025918920](https://github.com/www-infinity4/QuantaPhi/actions/runs/45025918920) was observed **in progress**, not marked RED or GREEN. Need exact final-head CI and independently checked source, policy/merge, production/browser and physical Android receipts.
+- **Dot:** 🔴 unfinished / source staged. **Progress estimate:** 2/6 milestones (request validated, source and test staged; test/CI, review/merge, release, mobile acceptance pending). **Sessions:** one new source-edit session; **remaining:** unknown.
+- **Next single executable action:** Inspect final branch SHA's Creator post Quick Cards CI run and logs; repair any regression in this same PR before permitted release. No Star Coins, wallets, creator payouts, media rehost or ads are affected.
 ## Owner video uvqqCjk_aXs — intake / single-card source session (2026-11-22)
 
 - **Original owner URL:** https://youtu.be/uvqqCjk_aXs?is=06AKUeFyRec04qXN . Canonical video watch URL: https://www.youtube.com/watch?v=uvqqCjk_aXs .
@@ -468,3 +478,10 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+## 2026-12-03 · tjIEETH5Wqg integration session
+
+- **Issue / PR:** #1603 / draft #2096; Copilot reconciled branch head `9be10c963f4152093cbb321a981432ce3183abea` with fetched main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`. No signed coordinator lease claimed.
+- **Scope:** preserve the owner URL record and its regression alongside newer main records, tests and checkpoints. No playback, rights, deployment, account or wallet changes claimed.
+- **Status:** 🔵 integration evidence pending; estimated 2/6 scoped acceptance milestones (request and source/test staged; integrated CI, source review/merge, release and mobile acceptance remain). Two documented sessions for this video; remaining sessions unknown.
+- **Next single action:** inspect exact integrated-head Creator Quick Cards and required CI checks; independently review the source before any permitted merge. Production and physical Android acceptance remain separate.
