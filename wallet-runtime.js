@@ -405,14 +405,15 @@
     const number=++engineeringAssetRead,identity=engineeringIdentity();
     engineeringAssets=null;renderEngineeringAssets();
     if(!identity)return;
+    const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
     try{
-      const response=await phiCloudFetch(UNIFIED_WALLET_ENDPOINT+'/v1/wallet/state',{cache:'no-store',signal:AbortSignal.timeout(12000)});
+      const response=await phiCloudFetch(UNIFIED_WALLET_ENDPOINT+'/v1/wallet/state',{cache:'no-store',signal:controller.signal});
       const data=await response.json();
       if(number!==engineeringAssetRead||identity!==engineeringIdentity()||!response.ok)return;
       const [,name]=JSON.parse(identity);
       engineeringAssets={identity,...engineeringAssetValues(data,name)};
     }catch{/* No local or public snapshot substitutes for authenticated credits. */}
-    finally{if(number===engineeringAssetRead)renderEngineeringAssets()}
+    finally{clearTimeout(timer);if(number===engineeringAssetRead)renderEngineeringAssets()}
   }
   async function refreshCloudBalances(){
     const assets=window.PhiAssetBalances,epochs=Object.fromEntries(['INFINITY','QUANT','MUSIC_QUANT'].map(code=>[code,assets?.beginRead(code)]));
@@ -917,6 +918,7 @@
     window.addEventListener('storage',event=>{
       if(event.key===SHARE_KEY)window.dispatchEvent(new CustomEvent('controlphi:shared',{detail:{external:true}}));
       if(event.key===INTEREST_KEY)window.dispatchEvent(new CustomEvent('newsphi:interest',{detail:{external:true}}));
+      if([WALLET_USERS_KEY,WALLET_SESSION_KEY].includes(event.key)||event.key===null)void refreshEngineeringAssets();
       if([WALLET_GUEST_KEY,WALLET_USERS_KEY,WALLET_SESSION_KEY,'c13b0_infinity_token_ledger_v3','infinityPhi:searchTokens:v1','omniPhi:history:v1','quantaPhiBuildHistoryV1','infinity_unified_wallet_v1','infinity_unified_token_count_v3'].includes(event.key||''))refreshWalletUI();
     });
     window.addEventListener('starquest:share-progress',refreshWalletUI);
