@@ -9,6 +9,7 @@ const service = fs.readFileSync(base + 'BrainLearningService.java', 'utf8');
 const screen = fs.readFileSync(base + 'ScreenVision.java', 'utf8');
 const bubbles = fs.readFileSync(base + 'BubblesService.java', 'utf8');
 const workflow = fs.readFileSync(base + 'SpokenWorkflowRunner.java', 'utf8');
+const window = fs.readFileSync(base + 'FloatingOracleWindow.java', 'utf8');
 
 test('Android Accessibility requires separate, affirmative and revocable in-app consent', () => {
   assert.match(main, /requestScreenAccessConsent\(\)/);
@@ -34,6 +35,10 @@ test('revocation invalidates queued observations and automation even after re-co
   assert.match(workflow, /consentStillValid\(consentGeneration\)/);
   assert.match(bubbles, /boolean isScreenSharing\(\) \{ return screenSharing && BrainLearningService\.consentStillValid\(screenSharingGeneration\)/);
   assert.match(bubbles, /inspectScreenRequest\(String question[\s\S]*?consentStillValid\(generation\)/);
+  assert.match(window, /sendScreenEvidence\([\s\S]*?!BrainLearningService\.isConnected\(\)[\s\S]*?MAX_OBSERVATION[\s\S]*?true\)/);
+  assert.match(window, /removeIf\(item -> item\.screenEvidence && !BrainLearningService\.consentStillValid\(item\.consentGeneration\)\)/);
+  assert.match(window, /deliverQueuedSpeech\(\) \{\s*discardRevokedScreenEvidence\(pendingSpeech\)/);
+  assert.match(window, /deliverQueuedText\(\) \{\s*discardRevokedScreenEvidence\(pendingTyped\)/);
   for (const name of ['Du', 'X']) {
     assert.match(service, new RegExp(`tap${name}RecorderControl\\(String action\\) \\{[\\s\\S]*?service == null \\|\\| !isConnected\\(\\)`));
     assert.match(service, new RegExp(`${name === 'Du' ? 'du' : 'x'}ControlVisible\\(String action\\) \\{[\\s\\S]*?!isConnected\\(\\)`));
