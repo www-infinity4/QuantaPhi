@@ -23,7 +23,9 @@ async function verifyBrainOwner(){
  }catch{return null}
 }
 
-const brainHeaders=await verifyBrainOwner();if(!brainHeaders){root.remove();return;}root.dataset.ownerVerified='1';root.hidden=false;
+// The owner gate resolves only for the verified owner and keeps retrying
+// transient failures, so a missing key or slow network never deletes the Brain.
+const brainHeaders=await (window.QuantaBrainOwner?window.QuantaBrainOwner.ready:verifyBrainOwner());if(!brainHeaders){root.remove();return;}root.dataset.ownerVerified='1';root.hidden=false;
  root.dataset.bound='1';
  const $=selector=>root.querySelector(selector);
  const ui=(tag,cl,text)=>{const el=document.createElement(tag);if(cl)el.className=cl;if(text!==undefined)el.textContent=String(text);return el;};
@@ -76,31 +78,39 @@ const brainHeaders=await verifyBrainOwner();if(!brainHeaders){root.remove();retu
  const engineStatus=ui('p','','Cross-repository executor: checking actual runner connections.');
  const previewStatus=ui('p','','Waiting for a real bot commit with before-and-after evidence.');previewStatus.setAttribute('role','status');
  const previewLinks=ui('div','qai-preview-links'),previewPortals=ui('div','qai-preview-portals');
- const previewImages={},previewScrolls={};
+ const previewImages={},previewScrolls={};let focus=null;
+ function autoFocus(){if(!focus)return;for(const side of ['before','after']){const img=previewImages[side],box=previewScrolls[side];if(!img.naturalWidth||!box.clientWidth)return;const scale=Math.min(3,Math.max(1,1/Math.max(.34,focus.width)));img.style.width=(scale*100)+'%';img.style.maxWidth='none';zoom.value=String(Math.round(scale*100));box.scrollLeft=Math.max(0,(focus.x+focus.width/2)*img.clientWidth-box.clientWidth/2);box.scrollTop=Math.max(0,(focus.y+focus.height/2)*(focus.imageHeight||img.naturalHeight)*img.clientWidth/(focus.imageWidth||img.naturalWidth)-box.clientHeight/2);}}
  for(const side of ['before','after']){
   const portal=ui('figure','qai-preview-portal'),label=ui('figcaption','',side==='before'?'Before · original source':'After · bot source');
   const scroll=ui('div','qai-preview-scroll'),image=ui('img','');image.alt=side+' repair source preview';image.hidden=true;
   scroll.append(image);portal.append(label,scroll);previewPortals.append(portal);previewImages[side]=image;previewScrolls[side]=scroll;
   scroll.addEventListener('scroll',()=>{if(previewLocked)return;previewLocked=true;const other=previewScrolls[side==='before'?'after':'before'];other.scrollTop=scroll.scrollTop;other.scrollLeft=scroll.scrollLeft;requestAnimationFrame(()=>{previewLocked=false})});
  }
- const zoomLabel=ui('label','','Zoom both views '),zoom=ui('input','');zoom.type='range';zoom.min='100';zoom.max='250';zoom.value='100';zoom.setAttribute('aria-label','Zoom both page views');
+ const zoomLabel=ui('label','','Zoom both views '),zoom=ui('input','');zoom.type='range';zoom.min='100';zoom.max='300';zoom.value='100';zoom.setAttribute('aria-label','Zoom both page views');
  zoom.addEventListener('input',()=>Object.values(previewImages).forEach(img=>{img.style.width=zoom.value+'%';img.style.maxWidth='none'}));zoomLabel.append(zoom);
  const expand=ui('button','','Expand both views');expand.type='button';
  expand.addEventListener('click',()=>{const expanded=previewBox.classList.toggle('qai-preview-expanded');expand.textContent=expanded?'Close expanded views':'Expand both views';expand.setAttribute('aria-expanded',String(expanded))});
- previewBox.append(previewHeading,engineStatus,previewSelect,previewStatus,previewLinks,zoomLabel,expand,previewPortals,ui('small','','Pinned source previews use disconnected service fixtures. Live verification is shown separately; images alone do not prove a repair works.'));
+ const previous=ui('button','','Previous improvement'),next=ui('button','','Next improvement'),fit=ui('button','','Focus on change'),collect=ui('button','','Collect verified earnings');for(const b of [previous,next,fit,collect])b.type='button';
+ previous.addEventListener('click',()=>{const i=previewRows.findIndex(x=>x.commitSha===previewSelected);if(i+1<previewRows.length)selectPreview(previewRows[i+1].commitSha)});
+ next.addEventListener('click',()=>{const i=previewRows.findIndex(x=>x.commitSha===previewSelected);if(i>0)selectPreview(previewRows[i-1].commitSha)});fit.addEventListener('click',autoFocus);
+ collect.addEventListener('click',()=>{window.dispatchEvent(new CustomEvent('quantaphi:collect-bot-earnings'));previewStatus.textContent='Checking verified work receipts. 1 Quant per qualifying repair or 1 StarCoin per qualifying page build; viewing never pays twice.'});
+ const archive=ui('button','','Saved visual evidence'),archiveList=ui('div','qai-evidence-files');archive.type='button';archiveList.hidden=true;let cursor=null;
+ async function showArchive(more=false){archive.disabled=true;try{const r=await fetch('https://infinity-brain-clock.marvaseater.workers.dev/work/evidence/list'+(more&&cursor?'?cursor='+encodeURIComponent(cursor):''),{headers:brainHeaders,cache:'no-store',signal:AbortSignal.timeout(15000)});const d=await r.json();if(!r.ok||!d.ok)throw Error(d.error||'Evidence folder unavailable');if(!more)archiveList.replaceChildren();archiveList.hidden=false;cursor=d.cursor;for(const file of d.objects.filter(x=>/\.(png|jpe?g)$/.test(x.key))){const b=ui('button','',file.key);b.type='button';b.addEventListener('click',async()=>{try{const response=await fetch('https://infinity-brain-clock.marvaseater.workers.dev/work/evidence?key='+encodeURIComponent(file.key),{headers:brainHeaders,signal:AbortSignal.timeout(15000)});if(!response.ok)throw Error('Saved capture unavailable');const blob=await response.blob(),url=URL.createObjectURL(blob),image=ui('img','');image.src=url;image.alt=file.key;image.style.maxWidth='100%';const old=archiveList.querySelector('img');if(old){URL.revokeObjectURL(old.src);old.remove()}archiveList.prepend(image);}catch(e){previewStatus.textContent=e.message}});archiveList.append(b)}if(cursor){const moreButton=ui('button','','More saved captures');moreButton.type='button';moreButton.addEventListener('click',()=>{moreButton.remove();showArchive(true)});archiveList.append(moreButton)}if(!d.objects.length)archiveList.append(ui('p','','No captures have been archived yet.'));}catch(e){previewStatus.textContent=e.message}finally{archive.disabled=false}}
+ archive.addEventListener('click',()=>showArchive());const nav=ui('div','qai-preview-links');nav.append(previous,next,fit,collect,archive);previewBox.append(archiveList);
+ previewBox.append(nav,previewHeading,engineStatus,previewSelect,previewStatus,previewLinks,zoomLabel,expand,previewPortals,ui('small','','Pinned source previews use disconnected service fixtures. Live verification is shown separately; images alone do not prove a repair works.'));
  $('.qai-brain').append(previewBox);
  async function selectPreview(sha){
   if(!/^[a-f0-9]{40}$/.test(sha||''))return;
-  previewSelected=sha;previewSelect.value=sha;if(previewLoaded===sha)return;
+  previewSelected=sha;previewSelect.value=sha;const selectedIndex=previewRows.findIndex(x=>x.commitSha===sha);next.disabled=selectedIndex<=0;previous.disabled=selectedIndex>=previewRows.length-1;if(previewLoaded===sha){autoFocus();return;}
   previewStatus.textContent='Loading exact before-and-after source views…';
   try{
    const response=await fetch('https://infinity-brain-clock.marvaseater.workers.dev/work/preview?sha='+sha,{headers:brainHeaders,cache:'no-store',signal:AbortSignal.timeout(15000)});
    if(!response.ok)throw Error('Preview HTTP '+response.status);const {preview:p}=await response.json();
    if(previewSelected!==sha)return;
    if(p?.commitSha!==sha||!p.baseSha||!['before','after'].every(side=>typeof p[side]==='string'&&p[side].length<=60000&&/^data:image\/jpeg;base64,[A-Za-z0-9+/]+={0,2}$/.test(p[side])))throw Error('Preview evidence is invalid');
-   for(const side of ['before','after']){previewImages[side].src=p[side];previewImages[side].hidden=false;previewScrolls[side].scrollTop=0;}
-   previewLoaded=sha;
-   previewStatus.textContent=(p.status==='deployed_verified'?'Live repair verified':'Source preview · live behavior not verified')+' · '+p.summary;
+   focus=p.focus||null;fit.disabled=!focus;for(const side of ['before','after']){previewImages[side].onload=autoFocus;previewImages[side].style.width='100%';previewImages[side].src=p[side];previewImages[side].hidden=false;previewScrolls[side].scrollTop=0;}
+   previewLoaded=sha;requestAnimationFrame(autoFocus);
+   previewStatus.textContent=(p.status==='deployed_verified'?'Live repair verified':'Source preview · live behavior not verified')+' · '+p.summary+(focus?' · Both views focused on measured visual changes.':' · No measured visual difference; full views shown.')+(p.archive?' · Visual evidence saved in Cloudflare.':' · Older evidence awaiting archive.');
    previewLinks.replaceChildren(makeLink('Before '+p.baseSha.slice(0,8),'https://github.com/'+p.repository+'/tree/'+p.baseSha),makeLink('After '+sha.slice(0,8),'https://github.com/'+p.repository+'/commit/'+sha),makeLink('Changed files','https://github.com/'+p.repository+'/compare/'+p.baseSha+'...'+sha));
    if(p.runUrl)previewLinks.append(makeLink('Runner / tests',p.runUrl));
   }catch(e){if(previewSelected===sha)previewStatus.textContent='Preview unavailable: '+e.message;}
@@ -117,7 +127,7 @@ const brainHeaders=await verifyBrainOwner();if(!brainHeaders){root.remove();retu
    if(!rows.length){previewSelect.append(ui('option','','No visual repair receipts yet'));return;}
    for(const row of rows){const option=ui('option','',row.repository.split('/')[1]+' · '+row.summary);option.value=row.commitSha;previewSelect.append(option);}
    // Follow new work automatically unless the owner is inspecting an older repair.
-   const selected=!previewSelected||previewSelected===oldNewest?rows[0].commitSha:rows.some(x=>x.commitSha===previewSelected)?previewSelected:rows[0].commitSha;
+   const selected=!previewSelected?rows[rows.length-1].commitSha:previewSelected===oldNewest?rows[0].commitSha:rows.some(x=>x.commitSha===previewSelected)?previewSelected:rows[0].commitSha;
    previewSelect.value=selected;await selectPreview(selected);
   }catch(e){if(!previewLoaded)previewStatus.textContent='No visual evidence available: '+e.message;}
   finally{previewBusy=false;}
@@ -126,8 +136,17 @@ const brainHeaders=await verifyBrainOwner();if(!brainHeaders){root.remove();retu
 
 
  // Display each source-backed event at most once, and only after this visit began.
- let brainPlaylist=[],brainReady=false;
- const brainStartedAt=Date.now(),brainSeen=new Set();
+ const {NotificationDeck}=await import('/brain-notifications.mjs?v=20261016-owner-notifications1');
+ const notifications=new NotificationDeck();
+ const notificationNav=ui('div','qai-notification-nav');
+ const previousNotification=ui('button','','←'),nextNotification=ui('button','','→'),notificationCount=ui('span','','No notifications');
+ previousNotification.type=nextNotification.type='button';
+ previousNotification.setAttribute('aria-label','Previous notification');nextNotification.setAttribute('aria-label','Next notification');
+ for(const button of [previousNotification,nextNotification]){button.style.minHeight='44px';button.style.minWidth='44px';}
+ notificationNav.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:12px';
+ notificationNav.append(previousNotification,notificationCount,nextNotification);$('#qai-brain-status').before(notificationNav);
+ previousNotification.addEventListener('click',()=>{notifications.move(-1);renderBrainNotification()});
+ nextNotification.addEventListener('click',()=>{notifications.move(1);renderBrainNotification()});
  function verifiedCommit(item){
    const url=safeUrl(item?.url);
    if(!url||item?.kind!=='commit'||!item?.title||!item?.when)return null;
@@ -171,31 +190,18 @@ const brainHeaders=await verifyBrainOwner();if(!brainHeaders){root.remove();retu
      makeLink('View real evidence ↗',entry.url));
    wrap.append(foot);return wrap;
  }
- function speakNext(){
-   if(document.hidden)return;
-   const log=$('#qai-brain-log'),status=$('#qai-brain-status');
-   if(!brainPlaylist.length){
-     if(!brainReady)status.textContent='Checking GitHub evidence. No speech is invented while the source is unavailable.';
-     else status.textContent='No verified project messages are available. Checking again automatically.';
-     return;
-   }
-   const entry=brainPlaylist.shift();
-   if(log.querySelector('.qai-brain-empty'))log.replaceChildren();
-   log.append(paintBrainEvent(entry,false));
-   while(log.children.length>3)log.firstElementChild.remove();
-   status.textContent=brainPlaylist.length?'Fresh verified activity · '+brainPlaylist.length+' new messages waiting.':'Watching for new verified activity. No replay.';
+ function renderBrainNotification(){
+   const log=$('#qai-brain-log'),status=$('#qai-brain-status'),entry=notifications.current;
+   if(entry)log.replaceChildren(paintBrainEvent(entry,false));
+   else log.replaceChildren(ui('p','qai-brain-empty','No recorded notifications yet. Send an order below.'));
+   notificationCount.textContent=entry?(notifications.index+1)+' of '+notifications.entries.length:'No notifications';
+   previousNotification.disabled=notifications.index<=0;
+   nextNotification.disabled=notifications.index<0||notifications.index>=notifications.entries.length-1;
+   status.textContent='One notification at a time. Use the arrows to read more; new receipts do not move your selection.';
  }
  function updateBrain(feedItems){
-   const next=assembleBrain(feedItems).filter(entry=>{
-     const when=Date.parse(entry.when||'');
-     const id=String(entry.id||entry.url+'|'+entry.message);
-     if(!Number.isFinite(when)||when<brainStartedAt||when>Date.now()+60000||brainSeen.has(id))return false;
-     brainSeen.add(id);return true;
-   }).sort((a,b)=>Date.parse(a.when)-Date.parse(b.when));
-   brainPlaylist.push(...next);
-   brainReady=true;
-   if(next.length)speakNext();
-   else if(!brainPlaylist.length)$('#qai-brain-status').textContent='Watching for new verified activity. No replay.';
+   notifications.add(assembleBrain(feedItems).filter(entry=>Date.parse(entry.when||'')<=Date.now()+60000));
+   renderBrainNotification();
  }
 
 
@@ -378,8 +384,7 @@ const brainHeaders=await verifyBrainOwner();if(!brainHeaders){root.remove();retu
  });
  $('#qai-refresh').addEventListener('click',pull);
  render();pull();
- setInterval(speakNext,10000);
+
  setInterval(()=>{if(!document.hidden)pull()},10000);
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)pull()});
 })();
-

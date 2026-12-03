@@ -4,14 +4,33 @@
 const host=document.getElementById('phiImageBuilder');
 const renderer=window.PhiVisualRender;
 if(!host||!renderer)return;
-const modes=['Image','Trading Card','Advertisement','Billboard','Poster','Cover Art'];
+const modes=window.PhiImageSuggestions?.modes||['Image','Trading Card','Advertisement','Billboard','Poster','Cover Art'].map(label=>({label,renderMode:label}));
 const names=['Reading uploaded photo','Planning with Oracle GPT','Rendering original image','Checking finished artwork'];
 const make=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el};
 const $=selector=>host.querySelector(selector);
 const emit=(type,detail)=>window.dispatchEvent(new CustomEvent('phi:image:'+type,{detail}));
 const id=()=>crypto?.randomUUID?.()||('phi-'+Date.now()+'-'+Math.random().toString(36).slice(2));
-let mode='Image',source=null,design=null,urls=[],result=null,rawResult=null,artifact=null,busy=false,lastInstruction='',lastExactText='',preparingReference=false,lastRenderPlan=null,storyWriterId='';
-function state(value){host.dataset.stage=value}
+let mode='Image',buildType='Image',promptEdited=false,autoPrefill=false,ignoredTopic='',source=null,design=null,urls=[],result=null,rawResult=null,artifact=null,busy=false,lastInstruction='',lastExactText='',lastManualText='',lastTextMode='auto',preparingReference=false,lastRenderPlan=null,storyWriterId='';
+function state(value){host.dataset.stage=value;host.setAttribute('aria-busy',value==='progress'?'true':'false')}
+function section(title,copy){const box=make('section','pi-section');box.append(make('h3','',title));if(copy)box.append(make('p','pi-sub',copy));return box}
+function letteringMode(){const field=$('#pi-exact-text');const enabled=$('#pi-text-mode').value==='exact';field.disabled=!enabled;field.hidden=!enabled}
+function paintReview(review){
+ const audit=$('.pi-audit'),title=audit.querySelector('.pi-audit-title'),summary=audit.querySelector('.pi-audit-summary'),issues=audit.querySelector('.pi-audit-issues');
+ issues.replaceChildren();
+ const score=review?.score;
+ title.textContent='Image Grader · '+(Number.isFinite(score)?score+'/100':'Not graded');
+ summary.textContent=!review?'The image review service is unavailable. You can still describe a problem and try Fix Image.':
+  review.status==='needs_work'?'The grader found issues below. Fix Image attempts the corrections and then grades the result again.':
+  review.status==='good'?'The image passed review. You can save it or describe a specific change below.':
+  'Review is uncertain. Inspect the image and describe anything that needs correction.';
+ for(const issue of (review?.issues||[])){
+  const li=make('li','pi-grade-issue');
+  li.append(make('strong','','Problem: '),document.createTextNode(String(issue.problem||'Unknown problem')));
+  if(issue.fix)li.append(make('span','pi-grade-fix','Correction: '+issue.fix));
+  issues.append(li);
+ }
+ audit.dataset.review=review?.status||'uncertain';
+}
 function notice(text){const area=host.dataset.stage==='finished'?'.pi-finished':host.dataset.stage==='progress'?'.pi-progress':'.pi-composer';const el=$(area+' .pi-notice');if(el)el.textContent=text}
 function step(n,value,text){const el=$('[data-pi-step="'+n+'"]');if(el){el.dataset.state=value;el.lastElementChild.textContent=text||(value==='done'?'Done':value==='active'?'Working…':'Waiting')}}
 function initSteps(){names.forEach((_,i)=>step(i,'waiting'))}
@@ -32,57 +51,94 @@ function input(kind,title,subtitle){
  return item;
 }
 function layout(){
+ host.classList.add('oracle-image-studio');
  const form=make('div','pi-composer pi-panel');
- form.append(make('h2','','Build an Image'),make('p','pi-sub','Describe it, add a reference photo, or create something similar. Trading cards are one image mode.'));
- const choices=make('div','pi-modes');
- for(const name of modes){const b=make('button','pi-mode',name);b.type='button';b.dataset.piMode=name;b.setAttribute('aria-pressed',name===mode?'true':'false');choices.append(b)}
- form.append(choices);
- const uploads=make('div','pi-file-area');
- for(const [kind,title,subtitle,removeLabel] of [['source','Upload image','Source / create similar','Remove uploaded photo'],['design','Style reference','Optional second image','Remove style reference']]){
-  const slot=make('div','pi-upload-slot');slot.append(input(kind,title,subtitle));
-  const remove=make('button','pi-mode pi-remove',removeLabel);remove.type='button';remove.dataset.piAction='remove-'+kind;remove.hidden=true;slot.append(remove);
-  uploads.append(slot);
+ form.append(make('span','pi-eyebrow','ORACLE OCTAVES · IMAGE STUDIO'),make('h2','','Create an image'),make('p','pi-sub','Images are generated using the available QuantaPhi renderer. Results may vary. Use Fix to revise or Save to download.'));
+ const brief=section('Describe your image');const promptLabel=make('label','pi-label','Prompt');promptLabel.htmlFor='pi-prompt';
+ const prompt=make('textarea');prompt.id='pi-prompt';prompt.placeholder='Describe the subject, composition, colors, style, and details to preserve.';brief.append(promptLabel,prompt);
+ const contextBar=make('div','pi-context-line');const contextText=make('span','pi-context-label','');contextText.id='pi-context-label';const clearContext=make('button','pi-context-clear','Clear context');clearContext.type='button';clearContext.dataset.piAction='clear-context';clearContext.hidden=true;contextBar.append(contextText,clearContext);
+ const tips=make('div','pi-smart-suggestions');tips.id='pi-smart-suggestions';tips.setAttribute('aria-label','Suggested artwork formats');brief.append(contextBar,tips);form.append(brief);
+ const format=section('Format');const label=make('label','pi-label','Image format');label.htmlFor='pi-build-type';
+ const chooser=make('select','pi-build-type');chooser.id='pi-build-type';chooser.setAttribute('aria-label','Build Type');
+ for(const entry of modes){const option=make('option','',entry.label);option.value=entry.label;chooser.append(option)}
+ format.append(label,chooser);form.append(format);
+ const references=section('Optional references','Add a subject image or style reference. Fix keeps the original uploads unchanged.');const uploads=make('div','pi-file-area');
+ for(const [kind,title,subtitle,removeLabel] of [['source','Subject image','Upload JPG, PNG or WebP','Remove uploaded photo'],['design','Style reference','Optional second image','Remove style reference']]){
+  const slot=make('div','pi-upload-slot');slot.append(input(kind,title,subtitle));const remove=make('button','pi-mode pi-remove',removeLabel);remove.type='button';remove.dataset.piAction='remove-'+kind;remove.hidden=true;slot.append(remove);uploads.append(slot);
  }
- form.append(uploads);
- const prompt=make('textarea');prompt.id='pi-prompt';prompt.setAttribute('aria-label','Describe image to build');prompt.placeholder='Describe the image, style, words, and edits you want. Example: A beautiful vintage AM radio advertisement photographed like a 1950s magazine cover.';form.append(prompt);
- const exact=make('input','pi-exact-input');exact.type='text';exact.id='pi-exact-text';exact.maxLength=120;exact.placeholder='Exact title or words to print (optional — use this to avoid fake letters)';exact.setAttribute('aria-label','Exact words to print on the finished image');form.append(exact);
- form.append(make('p','pi-notice',''));
- const go=make('button','pi-primary','Build Image');go.type='button';go.dataset.piAction='build';form.append(go);
- const progress=make('div','pi-progress pi-panel');progress.append(make('h2','','Building your image'),make('p','pi-sub','The input card is replaced as each actual service step runs.'));
- const steps=make('div','pi-steps');names.forEach((name,i)=>{const row=make('div','pi-step');row.dataset.piStep=i;row.dataset.state='waiting';row.append(make('span','',name),make('small','','Waiting'));steps.append(row)});
- progress.append(steps,make('p','pi-notice',''));
- const retry=make('button','pi-primary','Retry image render');retry.type='button';retry.dataset.piAction='retry-render';retry.hidden=true;progress.append(retry);
- const back=make('button','pi-primary','Back to description');back.type='button';back.dataset.piAction='back';progress.append(back);
- const done=make('div','pi-finished pi-panel');done.append(make('h2','','Your Image'),make('p','pi-sub','This result is the actual image returned by the connected renderer.'));
- const img=make('img','pi-result');img.alt='Generated image result';done.append(img,make('p','pi-notice',''));
- // Browser-only typography repair: no fresh FLUX render or paid image call.
- const lettering=make('div','pi-lettering');
- lettering.append(make('strong','','Fix printed words without regenerating'),make('p','pi-sub','Use real lettering for your title. This edits the saved result, not the underlying picture; any fake lettering painted into the background may still remain.'));
- const correction=make('input','pi-exact-input');correction.id='pi-correct-text';correction.type='text';correction.maxLength=120;correction.placeholder='Enter precisely what the image should say';correction.setAttribute('aria-label','Correct the lettering printed on the final image');
- const applyText=make('button','pi-mode','Apply exact lettering');applyText.type='button';applyText.dataset.piAction='apply-lettering';
- const removeText=make('button','pi-mode','Remove added lettering');removeText.type='button';removeText.dataset.piAction='remove-lettering';
- lettering.append(correction,applyText,removeText);done.append(lettering);
- const audit=make('div','pi-audit');audit.setAttribute('aria-live','polite');audit.append(make('strong','pi-audit-title','Visual review'),make('p','pi-audit-summary','Not yet reviewed.'),make('ul','pi-audit-issues'));done.append(audit);
+ references.append(uploads);form.append(references);
+ const optional=make('details','pi-exact-optional');optional.append(make('summary','','Optional: change automatic wording'));
+ const textLabel=make('label','pi-label','Wording preference');textLabel.htmlFor='pi-text-mode';
+ const policy=make('select','pi-exact-input');policy.id='pi-text-mode';for(const [value,label] of [['auto','Automatic from my description'],['exact','Override the exact words'],['off','No words on the image']]){const o=make('option','',label);o.value=value;policy.append(o)}
+ const exact=make('input','pi-exact-input');exact.type='text';exact.id='pi-exact-text';exact.maxLength=120;exact.placeholder='Write the words exactly as you want them';exact.setAttribute('aria-label','Exact words on image');optional.append(textLabel,policy,exact);form.append(optional,make('p','pi-notice',''));
+ const go=make('button','pi-primary','Create image');go.type='button';go.dataset.piAction='build';form.append(go);
+ const progress=make('div','pi-progress pi-panel');progress.append(make('span','pi-eyebrow','ORACLE · CREATING'),make('h2','','Creating your image'),make('p','pi-sub','Your description and references are kept while the image is built.'));
+ const steps=make('div','pi-steps');names.forEach((name,i)=>{const row=make('div','pi-step');row.dataset.piStep=i;row.dataset.state='waiting';row.append(make('span','',name),make('small','','Waiting'));steps.append(row)});progress.append(steps,make('p','pi-notice',''));
+ for(const [key,label] of [['retry-render','Retry image render'],['back','Back to description']]){const button=make('button','pi-mode',label);button.type='button';button.dataset.piAction=key;button.hidden=key==='retry-render';progress.append(button)}
+ const done=make('div','pi-finished pi-panel');done.append(make('span','pi-eyebrow','ORACLE · YOUR ARTWORK'),make('h2','','Your image'));const img=make('img','pi-result');img.alt='Generated image result';done.append(img,make('p','pi-notice',''));
+ const audit=make('div','pi-audit');audit.setAttribute('aria-live','polite');
+ audit.append(make('strong','pi-audit-title','Image Grader'),make('p','pi-audit-summary','The grader runs automatically after an image is created.'),make('ul','pi-audit-issues'));
+ done.append(audit);
+ const notesLabel=make('label','pi-label','What else needs fixing?');notesLabel.htmlFor='pi-fix-notes';
+ const notes=make('textarea','pi-fix-notes');notes.id='pi-fix-notes';notes.rows=2;notes.maxLength=1200;notes.placeholder='Optional: describe a specific correction. The image is fixed automatically.';
+ done.append(notesLabel,notes);
  const actions=make('div','pi-actions');
- for(const [key,label,wide]of [['fix','Fix image · rebuild',true],['download','Save image'],['clear','Clear image']]){
-  const b=make('button',wide?'pi-wide':'',label);b.type='button';b.dataset.piAction=key;actions.append(b)
+ for(const [key,label,wide] of [['fix','Fix image',true],['edit','Edit description'],['download','Save image'],['clear','Clear image']]){
+  const button=make('button',wide?'pi-wide':'',label);button.type='button';button.dataset.piAction=key;actions.append(button);
  }
  done.append(actions);
- host.replaceChildren(form,progress,done);
+ host.replaceChildren(form,progress,done);letteringMode();refreshSuggestions();
+ host.querySelectorAll('.pi-notice').forEach(el=>{el.setAttribute('role','status');el.setAttribute('aria-live','polite')});
+}
+function currentContext(){
+ const snapshot=window.PhiCardContext?.getSnapshot?.();
+ const q=String(document.getElementById('q')?.value||'').trim().slice(0,140);
+ const topic=snapshot?.topic||q;
+ if(ignoredTopic&&topic===ignoredTopic)return null;
+ if(topic&&topic!==ignoredTopic)ignoredTopic='';
+ return snapshot?.topic?snapshot:(q?{topic:q,sourceCard:'search'}:null);
+}
+function applyTopicPrompt(force=false){
+ const context=currentContext(),prompt=$('#pi-prompt'),suggest=window.PhiImageSuggestions;
+ if(!context?.topic||!suggest||!prompt||(!force&&promptEdited))return;
+ const next=suggest.promptFor(context.topic,buildType);
+ if(!next)return;
+ prompt.value=next;autoPrefill=true;
+}
+function refreshSuggestions(){
+ const context=currentContext(),label=$('#pi-context-label'),clear=$('[data-pi-action="clear-context"]'),tips=$('#pi-smart-suggestions'),suggest=window.PhiImageSuggestions;
+ if(!label||!clear||!tips)return;
+ tips.replaceChildren();
+ if(!context?.topic||!suggest){label.textContent='';clear.hidden=true;return}
+ label.textContent='Using context from '+(context.sourceCard==='story'?'Story':'Search')+': '+context.topic;
+ clear.hidden=false;
+ const types=suggest.ranked(context.topic).slice(0,6);
+ for(const type of types){if(!modes.some(m=>m.label===type))continue;
+  const chip=make('button','pi-suggestion-chip',type);chip.type='button';chip.dataset.piSuggestType=type;tips.append(chip)}
+ if(!promptEdited&&!autoPrefill&&$('#pi-prompt')?.value.trim())return;
+ if(!promptEdited)applyTopicPrompt();
 }
 async function build({retryRender=false}={}){
  if(busy||preparingReference)return;
  const typed=$('#pi-prompt').value.trim().slice(0,3000);
- const exactText=$('#pi-exact-text').value.trim().slice(0,120);
+ const textMode=$('#pi-text-mode').value,advanced=textMode==='exact';
+ const manualText=advanced?$('#pi-exact-text').value.trim():'';
+ if(advanced&&!manualText){notice('Enter the words you want to add, or choose No added words.');return}
+ const textPlan=textMode==='off'?{text:'',source:'disabled'}:(window.PhiImageLanguage?.infer(typed,mode,manualText)||{text:manualText});
+ if(textPlan.error==='exact_words_too_long'){notice('The requested wording is too long to print legibly in this image. Shorten the title or slogan. Your original instructions are unchanged.');return}
+ const exactText=textPlan.text||'';
  if(!typed&&!source&&!contextStory()){notice('Describe the artwork or upload a photo first.');return}
  const description=typed||('Build a distinctive '+mode.toLowerCase()+' based on my uploaded reference or story.');
+ const formatGuidance=window.PhiImageSuggestions?.instructions(buildType)||'';
+ const directedDescription=formatGuidance?description+'\nSelected visual format: '+buildType+'. '+formatGuidance:description;
  const requestId=id(),story=contextStory(),search=contextSearch();
- const canReuse=retryRender&&lastRenderPlan&&lastRenderPlan.description===description&&lastRenderPlan.mode===mode&&lastRenderPlan.source===source&&lastRenderPlan.design===design&&lastRenderPlan.exactText===exactText;
- busy=true;lastInstruction=description;lastExactText=exactText;result=null;rawResult=null;artifact=null;
+ const canReuse=retryRender&&lastRenderPlan&&lastRenderPlan.description===description&&lastRenderPlan.mode===mode&&lastRenderPlan.buildType===buildType&&lastRenderPlan.source===source&&lastRenderPlan.design===design&&lastRenderPlan.exactText===exactText;
+ busy=true;lastInstruction=description;lastExactText=exactText;lastManualText=manualText;lastTextMode=textMode;result=null;rawResult=null;artifact=null;
  state('progress');initSteps();$('[data-pi-action="retry-render"]').hidden=true;$('[data-pi-action="back"]').textContent='Back to description';notice(canReuse?'Retrying the image service with the previous GPT directions…':'Preparing a real render request…');
  emit('build:start',{requestId,mode,description});
- let phase=0,warning='',vision='',prompt='';
+ let phase=0,warning='',vision='',prompt='';const referencePack=window.PhiGenerationReferences?.match(description);let renderDesign=design;
  try{
+  if(referencePack&&!renderDesign){try{renderDesign=await renderer.asBlob(referencePack.assetUrl);emit('reference:retrieved',{requestId,packId:referencePack.id,version:referencePack.version,assetUrl:referencePack.assetUrl});}catch{warning='Saved character reference is unavailable; your instructions remain intact.';}}
   if(canReuse){
    prompt=lastRenderPlan.prompt;
    step(0,'done','Saved reference');
@@ -93,19 +149,19 @@ async function build({retryRender=false}={}){
    if(source)try{vision=await renderer.inspect(source)}catch(_){warning='Reference reader unavailable; using the uploaded image directly.'}
    step(phase++,'done');
    step(phase,'active','GPT directing image composition');
-   try{prompt=await renderer.direct({description,mode,vision,story,search,hasUpload:Boolean(source),designFile:Boolean(design),exactText,preferences:window.PhiImageLearning?.preferences(mode)||''})}
-   catch(_){prompt=[renderer.modePrompt(mode),description,story,search].filter(Boolean).join('\n');warning=[warning,'GPT director unavailable; using your instructions.'].filter(Boolean).join(' ')}
+   try{prompt=await renderer.direct({description:directedDescription,mode,vision,story,search,hasUpload:Boolean(source),designFile:Boolean(renderDesign),exactText,preferences:[window.PhiImageLearning?.preferences(mode)||'',referencePack?.instructions||''].filter(Boolean).join('\n')})}
+   catch(_){prompt=[renderer.modePrompt(mode),directedDescription,story,search].filter(Boolean).join('\n');warning=[warning,'GPT director unavailable; using your instructions.'].filter(Boolean).join(' ')}
    step(phase++,'done');
-   lastRenderPlan={description,mode,source,design,exactText,prompt};
+   lastRenderPlan={description,mode,buildType,source,design,exactText,prompt};
   }
   step(phase,'active','Image renderer in progress');
   notice([warning,'Step 3 of 4 · Waiting for the Cloudflare image renderer. This request may take up to 150 seconds.'].filter(Boolean).join(' '));
-  let rendered=await renderer.render({description,mode,source,design,prompt,exactText});
+  let rendered=await renderer.render({description:directedDescription,mode,source,design:renderDesign,prompt:prompt+(referencePack?'\n'+referencePack.instructions:''),exactText});
   step(phase++,'done');
-  step(phase,'active','Examining finished pixels and lettering');
+  step(phase,'active','Examining finished image');
   rawResult=rendered.src;
   result=rawResult;
-  if(exactText)try{result=await renderer.composeExactText(rawResult,exactText)}catch(error){warning=[warning,'Artwork rendered, but exact lettering could not be added: '+String(error?.message||error).slice(0,90)].filter(Boolean).join(' ')}
+  if(exactText)result=await renderer.composeExactText(rawResult,exactText); // Never silently publish artwork missing requested words.
   let size=await renderer.validate(result);
   let review=null,autoRefined=false;
   try{review=await renderer.review({src:result,description,mode,exactText})}
@@ -148,24 +204,17 @@ async function build({retryRender=false}={}){
     warning=[warning,'Automatic refinement could not be verified; the original rendered image was kept.'].filter(Boolean).join(' ');
    }
   }
-  artifact={id:'phi-visual-'+requestId,mode,prompt:description,renderPrompt:prompt,exactText,renderer:rendered.renderer,createdAt:new Date().toISOString(),width:size.width,height:size.height,story,search,storyWriterId,autoRefined};
+  artifact={id:'phi-visual-'+requestId,mode,buildType,prompt:description,renderPrompt:prompt,exactText,renderer:rendered.renderer,createdAt:new Date().toISOString(),width:size.width,height:size.height,story,search,storyWriterId,autoRefined};
   artifact.review=review;
   window.QuantaStarCredit?.(description.includes("Refine the CURRENT rendered image")?"fix_image":"build_image",artifact.id,artifact);
   if(review)window.PhiImageLearning?.record(artifact,'review',{issues:review.issues});
-  const audit=$('.pi-audit'),title=audit.querySelector('.pi-audit-title'),summary=audit.querySelector('.pi-audit-summary'),issues=audit.querySelector('.pi-audit-issues');
-  issues.replaceChildren();
-  if(review){
-   title.textContent='Visual review · '+(review.score===null?'Unscored':review.score+'/100');
-   summary.textContent=review.status==='needs_work'?'Possible mistakes detected — use Fix issues to revise.':review.status==='good'?'No major defects detected by the automated critic. Please verify visually.':'Review uncertain. Check the result before saving.';
-   for(const issue of review.issues){const li=make('li');li.textContent=issue.problem+(issue.fix?' — '+issue.fix:'');issues.append(li)}
-   audit.dataset.review=review.status;
-  }else{title.textContent='Visual review unavailable';summary.textContent='Artwork rendered, but its details and lettering have not been checked.';audit.dataset.review='uncertain'}
+  paintReview(review);
   step(phase,'done',review?'Visual check complete':'Review unavailable');
   $('.pi-result').src=result;
   const correction=$('#pi-correct-text');if(correction)correction.value=exactText;
   // The standalone image builder no longer has a Star control.
   // Never let obsolete controls prevent completed artwork from appearing.
-  state('finished');notice('Created '+size.width+' × '+size.height+' using '+rendered.renderer+(warning?' · '+warning:''));
+  state('finished');notice('Created '+size.width+' × '+size.height+' using '+rendered.renderer+(exactText?' · Exact requested words printed: '+exactText.replace(/\n/g,' / '):'')+(warning?' · '+warning:''));
   emit('build:done',artifact);
  }catch(error){
   step(phase,'error','Failed');
@@ -197,6 +246,8 @@ function showFile(file,kind){
  const remove=$('[data-pi-action="remove-'+kind+'"]');if(remove)remove.hidden=!file;
 }
 host.addEventListener('change',event=>{
+ if(event.target.id==='pi-build-type'){buildType=event.target.value;mode=window.PhiImageSuggestions?.renderMode(buildType)||buildType;if(!promptEdited)applyTopicPrompt();return}
+ if(event.target.id==='pi-text-mode'){letteringMode();return}
  const input=event.target.closest('[data-pi-file]');if(!input)return;
  const file=input.files?.[0]||null,kind=input.dataset.piFile;
  if(file&&(!['image/jpeg','image/png','image/webp'].includes(file.type)||file.size>10*1024*1024)){
@@ -205,29 +256,11 @@ host.addEventListener('change',event=>{
  if(kind==='source')source=file;else design=file;showFile(file,kind);
 });
 host.addEventListener('click',event=>{
- const choice=event.target.closest('[data-pi-mode]');
- if(choice){mode=choice.dataset.piMode;host.querySelectorAll('[data-pi-mode]').forEach(b=>b.setAttribute('aria-pressed',b===choice?'true':'false'));return}
+ if(busy||preparingReference)return;
+ const choice=event.target.closest('[data-pi-suggest-type]');
+ if(choice){buildType=choice.dataset.piSuggestType;mode=window.PhiImageSuggestions?.renderMode(buildType)||buildType;$('#pi-build-type').value=buildType;applyTopicPrompt(true);return}
  const action=event.target.closest('[data-pi-action]')?.dataset.piAction;
- if(action==='apply-lettering'||action==='remove-lettering'){
-  if(busy||!rawResult||!artifact)return;
-  const editField=$('#pi-correct-text');
-  const corrected=action==='remove-lettering'?'':String(editField?.value||'').trim().slice(0,120);
-  busy=true;
-  void (async()=>{
-   try{
-    const revised=corrected?await renderer.composeExactText(rawResult,corrected):rawResult;
-    const dimensions=await renderer.validate(revised);
-    result=revised;lastExactText=corrected;artifact={...artifact,exactText:corrected,letteringEdited:true,width:dimensions.width,height:dimensions.height};
-    $('.pi-result').src=result;if(editField)editField.value=corrected;
-    const original=$('#pi-exact-text');if(original)original.value=corrected;
-    const audit=$('.pi-audit');if(audit){audit.dataset.review='uncertain';audit.querySelector('.pi-audit-title').textContent='Lettering changed locally';audit.querySelector('.pi-audit-summary').textContent='The corrected caption uses real browser fonts. The base illustration was not regenerated or rechecked.';audit.querySelector('.pi-audit-issues').replaceChildren()}
-    notice(corrected?'Exact lettering saved into the preview. Save image to keep this correction. No new AI render was charged.':'Added lettering removed. The original illustration is preserved. No new AI render was charged.');
-    emit('build:lettering',artifact);
-   }catch(error){notice('Unable to update lettering: '+String(error?.message||error).slice(0,130))}
-   finally{busy=false}
-  })();
-  return;
- }
+ if(action==='clear-context'){ignoredTopic=currentContext()?.topic||'';window.PhiCardContext?.clear();if(!promptEdited&&autoPrefill){$('#pi-prompt').value='';autoPrefill=false}refreshSuggestions();return}
  if(action==='build')void build();
  if(action==='retry-render'&&!busy)void build({retryRender:true});
  if(action==='remove-source'||action==='remove-design'){
@@ -237,18 +270,8 @@ host.addEventListener('click',event=>{
   showFile(null,kind);
   notice(kind==='source'?'Uploaded photo removed. You can build from the description or choose another photo.':'Style reference removed.');
  }
- if(action==='back'||action==='edit'){const retry=$('[data-pi-action="retry-render"]');if(retry)retry.hidden=true;state('composer');if(lastInstruction)$('#pi-prompt').value=lastInstruction;$('#pi-exact-text').value=lastExactText}
- if(action==='more')void reopenAsReference(lastInstruction+'\nCreate a new variation retaining the original subject, valid geometry, and strongest composition.');
- if(action==='fix'){
-  const review=artifact?.review;
-  const corrections=(review?.issues||[]).map(i=>i.fix||i.problem).filter(Boolean);
-  const instruction=[lastInstruction,'Refine the CURRENT rendered image. Preserve all correct content and overall subject. Repair the following:',...corrections,review?.repairPrompt||'Correct visually implausible geometry and any fake lettering.','Use physically believable connections and print only exact words provided in the separate text field.'].filter(Boolean).join('\n');
-  window.PhiImageLearning?.record(artifact,'needs_fix',{problem:review?.issues?.[0]?.problem||'User requested corrections'});
-  // Preserve the prior pixels as a repair reference; start rendering immediately.
-  // Keep Story Writer ownership on the repaired artwork so its image updates too.
-  storyWriterId=artifact?.storyWriterId||'';
-  void reopenAsReference(instruction).then(ready=>ready?build():null).finally(()=>{storyWriterId=''});
- }
+ if(action==='back'||action==='edit'){const retry=$('[data-pi-action="retry-render"]');if(retry)retry.hidden=true;state('composer');if(lastInstruction)$('#pi-prompt').value=lastInstruction;$('#pi-exact-text').value=lastManualText;$('#pi-text-mode').value=lastTextMode;letteringMode()}
+ if(action==='fix')void fixImage();
  if(action==='good'){window.PhiImageLearning?.record(artifact,'looks_good');notice('Thank you. This result is a positive design example for future renders on this device.')}
  if(action==='clear'){
   if(busy)return;
@@ -264,25 +287,73 @@ host.addEventListener('click',event=>{
 
  if(action==='star'||action==='share'||action==='collect'||action==='download')emit('action',{action,artifact,result});
 });
-async function reopenAsReference(instruction){
- state('composer');$('#pi-prompt').value=instruction.slice(0,3000);$('#pi-exact-text').value=lastExactText;
- if(!result)return false;
- const previous=rawResult||result;preparingReference=true;notice('Preparing this image as the next reference…');
- try{const blob=await renderer.asBlob(previous);source=new File([blob],'phi-refinement.png',{type:blob.type});showFile(source,'source');notice('Reference prepared for image repair.');return true}
- catch(error){notice('Could not attach the previous render: '+String(error?.message||error));return false}
- finally{preparingReference=false}
+/* Repair runs against the finished image internally. It must never replace the
+   user's uploaded photo, change the description, or reopen an upload box. */
+async function fixImage(){
+ if(busy||preparingReference||!artifact||!rawResult)return;
+ const original={artifact,result,rawResult};
+ const custom=String($('#pi-fix-notes')?.value||'').trim().slice(0,1200);
+ // Explicit user directions win over grader suggestions: do not "fix" parts
+ // the user has said are already right.
+ const fixes=custom?[]:(original.artifact.review?.issues||[]).slice(0,6)
+  .map(issue=>String(issue.fix||issue.problem||'').trim()).filter(Boolean);
+ if(!fixes.length&&!custom){notice('The grader has no corrections selected. Describe what you want fixed in the box above.');return}
+ busy=true;
+ const button=$('[data-pi-action="fix"]');if(button)button.disabled=true;
+ notice('Fixing the current image and checking the corrected version. Uploads and description remain unchanged.');
+ try{
+  const prior=await renderer.asBlob(original.rawResult);
+  const repair=[
+   'IMAGE REPAIR of the supplied current image, not a new image or a redesign.',
+   'Preserve the subject, recognisable objects, perspective, positions, geometry, colors, lighting and all already-correct details.',
+   'Correct these Image Grader findings:',...fixes,
+   custom?'Additional user correction: '+custom:'',
+   'Original image description: '+original.artifact.prompt,
+   'Paint no lettering, numbers, labels, fake words or pseudo-text. Exact text is composited separately.',
+   'Do not change any other areas of the image.'
+  ].filter(Boolean).join('\n').slice(0,7400);
+  const mode=original.artifact.mode,description=original.artifact.prompt,exactText=original.artifact.exactText||'';
+  const rendered=await renderer.render({description,mode,source:prior,design:null,prompt:repair,exactText});
+  const nextRaw=rendered.src;
+  const nextResult=exactText?await renderer.composeExactText(nextRaw,exactText):nextRaw;
+  const size=await renderer.validate(nextResult);
+  let review=null;
+  try{review=await renderer.review({src:nextResult,description,mode,exactText})}
+  catch(_){/* Do not replace a previously graded image without a new grade. */}
+  const before=original.artifact.review?.score,after=review?.score;
+  if(Number.isFinite(before)&&(!Number.isFinite(after)||after<before)){
+   notice('The original image is preserved: the corrected attempt was not graded higher or equal. No upload or description was changed.');
+   return;
+  }
+  rawResult=nextRaw;result=nextResult;
+  artifact={...original.artifact,id:'phi-visual-'+id(),previousId:original.artifact.id,
+   renderPrompt:repair,renderer:rendered.renderer,createdAt:new Date().toISOString(),
+   width:size.width,height:size.height,review,autoRefined:false};
+  $('.pi-result').src=result;
+  paintReview(review);
+  $('#pi-fix-notes').value='';
+  window.PhiImageLearning?.record(artifact,'review',{issues:review?.issues||[]});
+  window.QuantaStarCredit?.('fix_image',artifact.id,artifact);
+  notice('Corrected image is displayed above.'+(review?' Image Grader checked it again.':' Grader unavailable; please inspect before saving.'));
+  emit('build:done',artifact);
+ }catch(error){
+  notice('Fix Image could not produce a verified correction. Your original image is unchanged. '+String(error?.message||error).slice(0,130));
+ }finally{busy=false;if(button)button.disabled=false}
 }
+host.addEventListener('input',event=>{if(event.target.id==='pi-prompt'){promptEdited=true;autoPrefill=false}});
+window.addEventListener('phi:card-context:update',()=>refreshSuggestions());
 layout();state('composer');
 window.PhiImageBuilder={
- prefill(text){$('#pi-prompt').value=String(text||'').slice(0,3000)},
+ prefill(text){$('#pi-prompt').value=String(text||'').slice(0,3000);promptEdited=true;autoPrefill=false},
  get:()=>({artifact,result,mode,busy}),
  async generateFromStory(id,imageInstructions){
+  window.dispatchEvent(new Event('phi:media:show-image'));
   if(busy||preparingReference)throw Error('Image Builder is finishing another image. Try the illustration again when it finishes.');
   storyWriterId=String(id||'').slice(0,120);
-  mode='Image';source=null;design=null;lastRenderPlan=null;
-  host.querySelectorAll('[data-pi-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.piMode==='Image'?'true':'false'));
+  mode='Image';buildType='Image';source=null;design=null;lastRenderPlan=null;promptEdited=true;autoPrefill=false;
+  $('#pi-build-type').value='Image';
   $('#pi-prompt').value=String(imageInstructions||'').slice(0,3000);
-  $('#pi-exact-text').value='';state('composer');
+  $('#pi-exact-text').value='';$('#pi-text-mode').value='auto';letteringMode();state('composer');
   try{await build();if(!artifact||!result||artifact.storyWriterId!==storyWriterId)throw Error('The image renderer did not finish this illustration.');return {artifact,result}}
   finally{storyWriterId=''}
  },

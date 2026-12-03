@@ -29,9 +29,62 @@ function ui(){
  const upload=make('input','sw-field');upload.type='file';upload.id='sw-source-image';upload.accept='image/jpeg,image/png,image/webp';upload.setAttribute('aria-label','Upload a picture to inspire the story');
  const photo=make('img','sw-source-preview');photo.id='sw-source-preview';photo.alt='Selected story source picture';photo.hidden=true;
  const photoNote=make('p','sw-muted','Optional: upload a picture and Oracle will inspect visible details before writing. No filename guessing. PNG, JPG or WebP, up to 10 MB.');photoNote.id='sw-source-note';
+ // Optional suggestions use this user's own retained Bubbles messages.
+ // No ChatGPT conversation content is inferred from a ChatGPT sign-in.
+ const personalRow=make('section','sw-personal-row');personalRow.id='sw-personal-ideas';
+ const personalize=make('input','');personalize.type='checkbox';personalize.id='sw-personalize';
+ personalize.checked=read('quantaPhi:storyWriter:personalize:v1',false)===true;
+ const personalizeLabel=make('label','sw-personal-label');
+ personalizeLabel.append(personalize,make('span','','Use my Bubbles conversation to suggest story openings'));
+ const personalIdeas=make('div','sw-personal-choices');personalIdeas.setAttribute('aria-live','polite');
+ const privacyNote=make('p','sw-muted','Off unless you choose it. Suggestions stay in this browser; your ChatGPT sign-in does not reveal ChatGPT history.');
+ personalRow.append(personalizeLabel,personalIdeas,privacyNote);
+ async function refreshPersonalIdeas(){
+  personalIdeas.replaceChildren();
+  if(!personalize.checked)return;
+  const memory=window.BubblesMemory;
+  if(!memory?.enabled){personalIdeas.append(make('p','sw-muted','Enable Remember my conversation inside Bubbles to use your previous topics.'));return}
+  try{
+   const turns=(await memory.recent(160)).filter(m=>m.role==='user'&&m.text.length>=16);
+   const candidates=[];
+   const seen=new Set();
+   for(const turn of turns.slice().reverse()){
+    const raw=turn.text.replace(/https?:\/\/\S+/g,'').replace(/\s+/g,' ').trim();
+    if(/\b(password|passphrase|pin number|credit card|bank account|bearer token|api key|secret key|social security)\b/i.test(raw))continue;
+    const sourceTopic=raw.split(/[.!?]/)[0].replace(/^(please|can you|i want|i need|tell me about|find|search for|explain|what is|make|create|build|fix|repair)\s+/i,'').slice(0,110).trim();
+    if(sourceTopic.length<15||sourceTopic.length>110)continue;
+    const normalized=sourceTopic.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+    if(!normalized||seen.has(normalized))continue;
+    seen.add(normalized);candidates.push(sourceTopic);
+    if(candidates.length===4)break;
+   }
+   if(!candidates.length){personalIdeas.append(make('p','sw-muted','No suitable saved Bubbles topics yet. You can still write a story without history.'));return}
+   for(const [index,topic] of candidates.entries()){
+    const genre=['Mystery','Science fiction','Adventure','Ghost story'][index%4];
+    const prompt='Write an original '+genre.toLowerCase()+' story inspired by this topic: '+topic+'. Surprise me with an imaginative plot.';
+    const button=make('button','sw-personal-idea',topic);
+    button.type='button';button.setAttribute('aria-label','Start a '+genre+' story from '+topic);
+    button.addEventListener('click',()=>{idea.value=prompt;type.value=genre;idea.focus()});
+    personalIdeas.append(button);
+   }
+  }catch{personalIdeas.append(make('p','sw-muted','History is unavailable on this device. Your manual story inputs still work.'))}
+ }
+ personalize.addEventListener('change',()=>{store('quantaPhi:storyWriter:personalize:v1',personalize.checked);void refreshPersonalIdeas()});
+ // A browser-local composer survives accidental navigation and Android tab reloads.
+ const composerKey='quantaPhi:storyWriter:composer:v1',composer=read(composerKey,{});
+ if(composer&&typeof composer==='object'){
+  if(typeof composer.idea==='string')idea.value=composer.idea.slice(0,3000);
+  if(typeof composer.keys==='string')keys.value=composer.keys.slice(0,500);
+  if(typeof composer.genre==='string'&&[...type.options].some(o=>o.value===composer.genre))type.value=composer.genre;
+  if(['500','900','1500'].includes(composer.length))length.value=composer.length;
+ }
+ const saveComposer=()=>store(composerKey,{idea:idea.value,keys:keys.value,genre:type.value,length:length.value});
+ for(const field of [idea,keys,type,length]){field.addEventListener('input',saveComposer);field.addEventListener('change',saveComposer)}
  const go=make('button','sw-primary','Write story + create image');go.type='button';go.id='sw-write';
+ const viewStories=make('button','sw-view-stories','View Stories');viewStories.type='button';viewStories.id='sw-view-stories';
+ viewStories.setAttribute('aria-controls','sw-saved-library');viewStories.setAttribute('aria-expanded','false');
  const notice=make('p','sw-notice','');notice.id='sw-notice';notice.setAttribute('role','status');
- form.append(make('label','sw-label','Describe your story'),idea,make('label','sw-label','Keywords (optional)'),keys,make('label','sw-label','Picture to write about (optional)'),upload,photo,photoNote,options,go,notice);
+ form.append(make('label','sw-label','Describe your story'),idea,personalRow,make('label','sw-label','Keywords (optional)'),keys,make('label','sw-label','Picture to write about (optional)'),upload,photo,photoNote,options,go,viewStories,notice);
  const section=make('section','sw-card sw-output');section.id='sw-output';section.hidden=true;
  const header=make('div','sw-result-head');header.append(make('span','sw-eyebrow','YOUR ORIGINAL STORY'),make('h3','sw-title',''));
  const sourceArt=make('img','sw-art sw-original-photo');sourceArt.id='sw-original-photo';sourceArt.alt='Original picture submitted by the storyteller';sourceArt.hidden=true;
@@ -39,38 +92,124 @@ function ui(){
  const art=make('img','sw-art');art.id='sw-art';art.alt='AI illustration of the story';art.hidden=true;
  const artStatus=make('p','sw-art-status','');artStatus.id='sw-art-status';
  const body=make('div','sw-story');body.id='sw-body';
+ const nextDirection=make('textarea','sw-field');nextDirection.id='sw-next-chapter-note';nextDirection.rows=2;nextDirection.maxLength=1200;
+ nextDirection.placeholder='What happens next? Give a direction, or leave blank to surprise me.';
+ nextDirection.setAttribute('aria-label','Next chapter direction (optional)');
  const controls=make('div','sw-actions');
- for(const [id,label]of [['sw-star','☆ Star +0.1 ★'],['sw-collect','Collect +0.1 ★'],['sw-share','Share +0.1 ★'],['sw-copy-story','Copy story'],['sw-fix','Fix illustration'],['sw-retry-image','Retry image']]){
+ for(const [id,label]of [['sw-star','☆ Star +0.1 ★'],['sw-collect','Collect +0.1 ★'],['sw-share','Share +0.1 ★'],['sw-copy-story','Copy story'],['sw-continue','Continue this story'],['sw-fix','Fix illustration'],['sw-retry-image','Retry image']]){
    const b=make('button','',''+label);b.type='button';b.id=id;controls.append(b);
  }
  const rewardStatus=make('p','sw-reward-status','A verified Star, Collect, or Share submits a separate +0.1 StarCoin receipt.');rewardStatus.id='sw-reward-status';rewardStatus.setAttribute('role','status');
- const history=make('section','sw-card sw-history');history.append(make('strong','','Your saved drafts'));
+ const history=make('section','sw-card sw-history');history.id='sw-saved-library';history.hidden=true;
+ history.append(make('strong','','Your saved stories'));
  const picker=make('select','sw-field');picker.id='sw-history';picker.setAttribute('aria-label','Open a saved Story Writer draft');
- history.append(picker,make('p','sw-muted','Drafts and illustrations are saved on this device. Cloud backup is not connected.'));
- section.append(header,sourceArt,sourceCaption,art,artStatus,body,controls,rewardStatus);
+ const exportBtn=make('button','','Download story text backup');exportBtn.type='button';exportBtn.id='sw-export';
+ const historyState=make('p','sw-muted','Loading saved stories…');historyState.id='sw-history-state';
+ const library=make('div','sw-library');library.id='sw-library';library.setAttribute('aria-label','Saved stories available to read');
+ history.append(picker,library,exportBtn,historyState);
+ section.append(header,sourceArt,sourceCaption,art,artStatus,body,nextDirection,controls,rewardStatus);
  root.append(form,section,history);
+ void refreshPersonalIdeas();
  $('#sw-write').addEventListener('click',()=>void writeStory());
  upload.addEventListener('change',previewSource);
  $('#sw-star').addEventListener('click',star);
  $('#sw-collect').addEventListener('click',collect);
  $('#sw-share').addEventListener('click',()=>void share());
  $('#sw-copy-story').addEventListener('click',()=>void copy());
+ $('#sw-continue').addEventListener('click',()=>void continueStory());
  $('#sw-fix').addEventListener('click',()=>void fix());
  $('#sw-retry-image').addEventListener('click',()=>void illustrate(active));
- picker.addEventListener('change',()=>{active=stories.find(x=>x.id===picker.value)||null;renderStory();});
+ picker.addEventListener('change',()=>openSavedStory(picker.value)); 
+ viewStories.addEventListener('click',()=>{
+  const show=history.hidden;history.hidden=!show;
+  viewStories.textContent=show?'Hide Stories':'View Stories';
+  viewStories.setAttribute('aria-expanded',String(show));
+  if(show){historyList();history.scrollIntoView({block:'start',behavior:'smooth'});}
+ });
+ exportBtn.addEventListener('click',exportStories);
  historyList();
 }
 function note(message){$('#sw-notice').textContent=message;const status=$('#sw-reward-status');if(status)status.textContent=message}
+function openSavedStory(id){
+ active=stories.find(s=>s.id===id)||null;
+ if(!active)return;
+ renderStory();
+ $('#sw-output').scrollIntoView({block:'start',behavior:'smooth'});
+}
 function historyList(){
  const picker=$('#sw-history');picker.replaceChildren();
- const empty=make('option','','Choose a draft to reopen');empty.value='';picker.append(empty);
+ const empty=make('option','','Choose a saved story');empty.value='';picker.append(empty);
  for(const s of stories){const o=make('option','',s.title||'Untitled');o.value=s.id;picker.append(o)}
  if(active)picker.value=active.id;
+ picker.disabled=!stories.length;
+ const exportBtn=$('#sw-export');if(exportBtn)exportBtn.disabled=!stories.length;
+ const library=$('#sw-library');library.replaceChildren();
+ for(const s of stories){
+  const row=make('article','sw-library-item');
+  const h=make('h4','',s.title||'Untitled Story');
+  const date=make('p','sw-muted',String(s.createdAt||'').slice(0,10));
+  const teaser=make('p','sw-library-teaser',String(s.body||'').replace(/\\s+/g,' ').slice(0,175));
+  const open=make('button','sw-library-open','Read full story');open.type='button';
+  open.addEventListener('click',()=>openSavedStory(s.id));
+  row.append(h,date,teaser,open);library.append(row);
+ }
+ if(!stories.length)library.append(make('p','sw-muted','Write a story to see it here.'));
+ const status=$('#sw-history-state');
+ if(status)status.textContent=stories.length
+  ?stories.length+' stories saved on this device (browser storage + IndexedDB backup). Cloud backup is not connected.'
+  :'No saved stories were found in this browser. Cloud backup is not connected.';
 }
-function saveStory(story){
- stories=[story,...stories.filter(x=>x.id!==story.id)].slice(0,25);
- if(!store(KEY,stories))note('Draft is visible but browser storage is full. Copy the text to keep it.');
+async function persistDraft(story){
+ const database=await db();
+ try{return await new Promise((resolve,reject)=>{
+  const tx=database.transaction('drafts','readwrite');tx.objectStore('drafts').put(story);
+  tx.oncomplete=()=>resolve(true);tx.onerror=()=>reject(tx.error||Error('Draft backup failed'));
+ })}finally{database.close()}
+}
+async function saveStory(story){
+ stories=[story,...stories.filter(x=>x.id!==story.id)];
+ const savedLocal=store(KEY,stories.slice(0,25));
+ let savedBackup=false;
+ try{savedBackup=await persistDraft(story)}catch(error){console.warn('Story Writer draft backup unavailable',error)}
  historyList();
+ if(!savedLocal&&!savedBackup)note('Device storage is full or blocked. Copy your story before leaving this page.');
+ return savedLocal||savedBackup;
+}
+async function recoverDrafts(){
+ let database;
+ try{
+  database=await db();
+  const recovered=await new Promise((resolve,reject)=>{
+   const tx=database.transaction('drafts','readonly'),req=tx.objectStore('drafts').getAll();
+   req.onsuccess=()=>resolve(req.result||[]);req.onerror=()=>reject(req.error||Error('Cannot restore drafts'));
+  });
+  const before=new Set(stories.map(s=>s.id));
+  const combined=new Map();
+  for(const story of [...recovered,...stories]){
+   if(story&&typeof story.id==='string'&&typeof story.body==='string')combined.set(story.id,story);
+  }
+  stories=[...combined.values()].sort((a,b)=>Date.parse(b.createdAt||0)-Date.parse(a.createdAt||0));
+  if(stories.length)store(KEY,stories.slice(0,25));
+  if(stories.length)await new Promise((resolve,reject)=>{
+   const tx=database.transaction('drafts','readwrite'),object=tx.objectStore('drafts');
+   for(const story of stories)object.put(story);
+   tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error||Error('Draft migration failed'));
+  });
+  historyList();
+  const restored=stories.filter(s=>!before.has(s.id)).length;
+  if(restored)note('Recovered '+restored+' saved story draft(s) from this browser’s backup.');
+ }catch(error){
+  console.warn('Story Writer browser backup is unavailable',error);
+  historyList();
+ }finally{database?.close()}
+}
+function exportStories(){
+ if(!stories.length)return note('No saved story text to export yet.');
+ const payload={format:'phi-story-writer-text-backup-v1',exportedAt:new Date().toISOString(),stories};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='phi-story-writer-backup.json';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);
+ note('Story text backup prepared. Keep the downloaded file safe; images are stored separately.');
 }
 function formatTitle(raw,idea){
  return String(raw||idea.split(/[.!?]/)[0]||'Untitled story').replace(/^#+\s*/,'').replace(/^title\s*:/i,'').replace(/["*]/g,'').trim().slice(0,130)||'Untitled story';
@@ -96,8 +235,11 @@ function parseStory(raw,idea){
 function db(){
  return new Promise((resolve,reject)=>{
   if(!window.indexedDB)return reject(Error('Image storage is unavailable'));
-  const req=indexedDB.open('phi-story-writer-images-v1',1);
-  req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('images'))req.result.createObjectStore('images',{keyPath:'id'})};
+  const req=indexedDB.open('phi-story-writer-images-v1',2);
+  req.onupgradeneeded=()=>{
+   if(!req.result.objectStoreNames.contains('images'))req.result.createObjectStore('images',{keyPath:'id'});
+   if(!req.result.objectStoreNames.contains('drafts'))req.result.createObjectStore('drafts',{keyPath:'id'});
+  };
   req.onerror=()=>reject(req.error||Error('Cannot open illustration storage'));
   req.onsuccess=()=>resolve(req.result);
  });
@@ -158,7 +300,8 @@ function showOriginal(id){
 function renderStory(){
  const section=$('#sw-output');section.hidden=!active;if(!active){showArt(null);return}
  $('.sw-title').textContent=active.title;const body=$('#sw-body');body.replaceChildren();
- for(const paragraph of active.body.split(/\n\s*\n/).filter(Boolean)){body.append(make('p','',paragraph))}
+ // Preserve the author’s complete text, including single-newline paragraphs.
+ for(const paragraph of active.body.split(/\n\s*\n|\n(?=[^\n])/).map(x=>x.trim()).filter(Boolean)){body.append(make('p','',paragraph))}
  $('#sw-collect').textContent=read(COLLECT,[]).some(x=>x.key==='story-writer|'+active.id)?'Collected ✓':'Collect +0.1 ★';
  $('#sw-star').textContent=read(STARS,[]).includes(active.id)?'★ Starred':'☆ Star +0.1 ★';
  $('#sw-art-status').textContent=active.imageStatus||'Illustration will appear here when the renderer finishes.';
@@ -202,10 +345,46 @@ async function writeStory(){
   if(parsed.body.length<250)throw Error('GPT returned an incomplete story. Please try Write Story again.');
   active={id,title:parsed.title,body:parsed.body,scene:parsed.scene,idea,keywords:keys,genre,photoBased:Boolean(prepared),visualEvidence:visualEvidence.slice(0,1600),createdAt:new Date().toISOString(),imageStatus:'Preparing your illustration…'};
   if(prepared){try{await picture('source:'+id,prepared)}catch(error){note('Original source image could not be saved: '+String(error?.message||error))}}
-  saveStory(active);renderStory();note('Story written and saved on this device. Creating its image…');
+  const saved=await saveStory(active);renderStory();
+  note(saved?'Story written and saved on this device. Creating its image…':'Story written, but local storage failed. Copy your story before leaving.');
   void illustrate(active);
  }catch(error){note('Story writing could not finish: '+String(error?.message||error).slice(0,180))}
  finally{busy=false;$('#sw-write').disabled=false}
+}
+async function continueStory(){
+ if(!active||busy||artBusy)return;
+ const previous=active,idea=$('#sw-next-chapter-note').value.trim();
+ if(previous.body.length>40000){note('This manuscript is long. Download its text backup before starting another volume.');return}
+ busy=true;const button=$('#sw-continue');button.disabled=true;
+ note('Writing a new chapter while preserving the original manuscript…');
+ try{
+  const prompt=[
+   'You are QuantaPhi Story Writer. Continue an existing ORIGINAL work of fiction in a new chapter.',
+   'Keep the established names, setting, voice and continuity. Advance events, reveal something meaningful, and end with an interesting next step.',
+   'Do not repeat, rewrite, summarize, replace, or contradict any earlier chapter. This is a continuation only.',
+   'Return ONLY valid JSON with keys "title", "story", "illustration"; story must contain only the NEW fully written chapter (at least 250 words), with paragraph breaks.',
+   'Existing title: '+previous.title,'Genre: '+previous.genre,
+   'Owner direction: '+(idea||'Continue the established story organically.'),
+   'Recent manuscript context:\n'+previous.body.slice(-10000),
+   'Write the next chapter now.'
+  ].join('\n');
+  const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),65000);
+  let response,data;
+  try{
+   response=await fetch(AI,{method:'POST',headers:{'content-type':'application/json','accept':'application/json'},body:JSON.stringify({input:prompt,context:{application:'QuantaPhi',task:'oracle-story-writer-continuation',requireCloudflare:true}}),signal:controller.signal});
+   // Keep the deadline until the body is read; receiving headers alone is not a completed response.
+   data=await response.json();
+  }
+  finally{clearTimeout(timeout)}
+  if(!response.ok||data.ok===false)throw Error(String(data.error||'The continuation was not returned'));
+  const chapter=parseStory(takeText(data),previous.title).body.trim();
+  if(chapter.length<750)throw Error('Incomplete continuation returned. The original manuscript remains unchanged.');
+  const combined={...previous,body:previous.body.trim()+'\n\n'+chapter,updatedAt:new Date().toISOString(),chapters:(previous.chapters||1)+1};
+  active=combined;const saved=await saveStory(combined);renderStory();
+  $('#sw-next-chapter-note').value='';
+  note(saved?'New chapter appended and saved. The original chapters and illustration remain intact.':'Chapter appended, but browser storage could not confirm a save. Copy or download your story now.');
+ }catch(error){note('Could not continue the story: '+String(error?.message||error).slice(0,160))}
+ finally{busy=false;button.disabled=false}
 }
 async function illustrate(story){
  if(!story||artBusy)return;
@@ -261,14 +440,15 @@ function collect(){
 async function share(){
  if(!active)return;
  const teaser=active.body.replace(/\s+/g,' ').slice(0,160).trim()+'…';
- const u=new URL('/',location.origin);u.searchParams.set('q',[active.title,active.keywords].filter(Boolean).join(' ').slice(0,210));u.hash='phiStoryWriter';
- const data={title:active.title,text:teaser,url:u.href};
  try{
+  if(typeof window.PhiStoryShare?.create!=='function')throw Error('The full-story reader is unavailable');
+  const url=await window.PhiStoryShare.create({kind:'fiction',title:active.title,body:active.body,summary:teaser});
+  const data={title:active.title,text:teaser,url};
   if(navigator.share)await navigator.share(data);
-  else if(navigator.clipboard)await navigator.clipboard.writeText(teaser+' '+u.href);
+  else if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(teaser+' '+url);
   else throw Error('Sharing not supported on this device');
   const reward=window.QuantaStarCredit?.('share','story-writer:'+active.id+':'+Date.now(),{key:'story-writer|'+active.id,title:active.title,story:teaser,type:'Fantasy'});
-  note('Shared short teaser.'+creditStatus(reward,'Share'))
+  note('Shared a link to the complete story.'+creditStatus(reward,'Share'))
  }catch(error){note(error?.name==='AbortError'?'Share canceled; no credit submitted.':'Could not share: '+String(error?.message||error))}
 }
 async function copy(){
@@ -294,4 +474,5 @@ window.addEventListener('phi:image:build:done',event=>{
  void (async()=>{try{const blob=await window.PhiVisualRender.asBlob(src);await picture(storyId,blob);const row=stories.find(x=>x.id===storyId);if(row){row.imageStatus='Repaired illustration saved on this device.';saveStory(row)}if(active?.id===storyId){showArt(blob);$('#sw-art-status').textContent='Repaired illustration saved on this device.'}}catch(error){console.warn('Story image repair save deferred',error)}})();
 });
 ui();
+void recoverDrafts();
 })();

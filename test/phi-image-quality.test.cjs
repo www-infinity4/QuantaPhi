@@ -33,7 +33,7 @@ test('only explicit endorsement becomes preference; download request is not veri
  const data=new Map();
  const storage={getItem:key=>data.get(key)||null,setItem:(key,value)=>data.set(key,value)};
  const window={};
- vm.runInNewContext(source('phi-image-learning.js'),{window,localStorage:storage});
+ vm.runInNewContext(source('phi-image-learning.js'),{window,localStorage:storage,document:{readyState:'loading',addEventListener(){}}});
  const learning=window.PhiImageLearning;
  const artifact={id:'one',mode:'Image',prompt:'19th-century side-wheel steamboat'};
  assert.equal(learning.record(artifact,'save_requested'),true);
@@ -121,7 +121,7 @@ test('search-generated sourced story is displayed after the overview assimilatio
  assert.ok(html.indexOf('id="result"') < html.indexOf('id="infiniteBook"'),'Overview must precede story card in the HTML');
  assert.ok(html.indexOf('id="infiniteBook"') < html.indexOf('id="phiImageBuilder"'),'Story and illustration come before the image builder');
  assert.match(book,/lastSearchQuery=query/,'search events must refresh the story even while the catalog initializes');
- assert.match(book,/const ready = searchMode \? null : pickUnique/,'search-only Asteroids do not reuse unrelated prebuilt stories');
+ assert.match(book,/const ready = searchMode \|\| requireFresh \? null : pickUnique/,'search-only Asteroids do not reuse unrelated prebuilt stories');
  assert.match(book,/if \(ready && current\?\.id !== ready\.id\) return/,'new sourced discoveries cannot overwrite another visible card');
 });
 
@@ -137,7 +137,7 @@ test('completed story images automatically attach and update is not a redundant 
  assert.match(bridge,/\['remove','Clear image'\]/,'reader can clear a stored story illustration');
  assert.match(source('phi-image-builder.js'),/\['clear','Clear image'\]/,'builder can clear finished pixels independently');
  assert.match(source('phi-image-builder.js'),/if\(action==='clear'\)/,'clear has a real click handler');
- assert.match(source('phi-image-builder.css'),/Electric purple reader/,'review card uses electric-purple palette');
+ assert.match(source('phi-image-builder.css'),/Professional image studio/,'review card uses the professional blue palette');
 });
 
 test('one bounded automatic repair is scored against the original image',()=>{
@@ -296,4 +296,84 @@ test('Asteroid fallback uses the strongest search-relevant source for actual GPT
  assert.match(sourceCode,/relevance=topicWords\.reduce/);
  assert.match(sourceCode,/strictGPT===true\?0:random/);
  assert.match(sourceCode,/writeWikipediaStory\(choice,plan,roll,storyKind\)/);
+});
+
+
+test('render transport locks artwork-only instructions before a long director prompt',async()=>{
+ let body;
+ const window={};
+ vm.runInNewContext(source('phi-visual-render.js'),{window,FormData,AbortController,setTimeout,clearTimeout,fetch:async(_,options)=>{body=options.body;return {ok:true,json:async()=>({ok:true,dataURI:'data:image/png;base64,ZmFrZQ=='})}}});
+ await window.PhiVisualRender.render({description:'Keep artwork',mode:'Image',prompt:'x'.repeat(8000),exactText:'Exact title'});
+ assert.match(body.get('prompt'),/^PURE PICTURE: imagery only/);
+ assert.ok(body.get('prompt').length<=7500);
+ assert.equal(body.get('exact_text'),'Exact title');
+});
+
+test('unscored Oracle review stays unscored rather than reporting zero',async()=>{
+ const window={};
+ vm.runInNewContext(source('phi-visual-render.js'),{window,FormData,Blob,AbortController,setTimeout,clearTimeout,fetch:async url=>String(url).endsWith('/v1/image-review')?{ok:true,json:async()=>({ok:true,status:'uncertain',score:null,issues:[]})}:{ok:true,blob:async()=>new Blob(['pixels'],{type:'image/png'})}});
+ const review=await window.PhiVisualRender.review({src:'https://example.test/image.png',description:'No lettering',mode:'Image',exactText:''});
+ assert.equal(review.score,null);
+});
+
+test('blue Image Grader repairs current pixels directly without changing uploads or description',()=>{
+ const js=source('phi-image-builder.js'),html=source('index.html'),css=source('phi-image-builder.css');
+ assert.match(js,/Image Grader · /);
+ assert.match(js,/What else needs fixing/);
+ assert.match(js,/\['fix','Fix image'/);
+ assert.match(js,/async function fixImage\(\)/);
+ const fix=js.slice(js.indexOf('async function fixImage()'),js.indexOf("layout();state('composer');"));
+ assert.match(fix,/renderer\.asBlob\(original\.rawResult\)/);
+ assert.match(fix,/const fixes=custom\?\[\]:/,'user correction must override grader guesses');
+ assert.match(fix,/renderer\.render\(\{description,mode,source:prior,design:null,prompt:repair,exactText\}\)/);
+ assert.match(fix,/renderer\.review\(\{src:nextResult,description,mode,exactText\}\)/);
+ assert.match(fix,/after<before/);
+ assert.match(fix,/\.pi-result'\)\.src=result/);
+ assert.doesNotMatch(fix,/showFile\(|source=new File|state\('composer'\)|#pi-prompt'\)\.value=/);
+ assert.doesNotMatch(js,/reopenAsReference/);
+ assert.doesNotMatch(html,/phi-image-type-studio\.js/);
+ assert.match(html,/phi-image-builder\.js\?v=[A-Za-z0-9-]+/);
+ assert.match(css,/\.pi-grade-fix/);
+});
+
+test('painter prompts never name text, quoted words or signage that FLUX turns into pseudo-writing',async()=>{
+ let body;
+ const window={};
+ vm.runInNewContext(source('phi-visual-render.js'),{window,FormData,AbortController,setTimeout,clearTimeout,fetch:async(_,options)=>{body=options.body;return {ok:true,json:async()=>({ok:true,dataURI:'data:image/png;base64,ZmFrZQ=='})}}});
+ const {pictorialPrompt,modePrompt}=window.PhiVisualRender;
+ const textTopic=/\b(text|letters?|lettering|words?|typography|fonts?|captions?|headlines?|titles?|signs?|signage|labels?|logos?|writing|printed|says)\b/i;
+ for(const mode of ['Image','Trading Card','Advertisement','Billboard','Poster','Cover Art'])assert.doesNotMatch(modePrompt(mode),textTopic,mode);
+ const scene=pictorialPrompt('A cozy bakery with a neon sign that says "Fresh Bread", warm morning light, a golden retriever by the door. Leave a blank title area for typography. Poster with the words Happy Birthday Mom, balloons and confetti.');
+ assert.doesNotMatch(scene,textTopic);
+ assert.doesNotMatch(scene,/Fresh Bread|Happy Birthday Mom/);
+ assert.match(scene,/golden retriever/);
+ assert.match(scene,/balloons and confetti/);
+ assert.match(pictorialPrompt('A girl reading a book under an oak tree, cartoon characters dancing nearby.'),/reading a book under an oak tree, cartoon characters/);
+ assert.match(pictorialPrompt('Remove all text painted into the image. Preserve all objects.'),/^Remove all text/,'explicit erase edits stay intact');
+ await window.PhiVisualRender.render({description:'Shop sign that says "OPEN"',mode:'Poster',prompt:'A shop at dusk with a sign reading OPEN, title lettering at the top, rain on cobblestones.',exactText:'OPEN'});
+ assert.doesNotMatch(body.get('prompt'),textTopic);
+ assert.match(body.get('prompt'),/rain on cobblestones/);
+ assert.equal(body.get('exact_text'),'OPEN');
+ const worker=source('workers/infinity-rogers/worker.js');
+ const route=worker.slice(worker.indexOf(' const modeRules={'),worker.indexOf(' let lastError=null;')).replace(/\/\/.*$/gm,'');
+ assert.doesNotMatch(route.replace(/pictorialPrompt|exactText|requestText/g,''),/\b(lettering|typography|headline|captions?|signage|logos?|pseudo|title)\b/i);
+ assert.match(worker,/const scene=pictorialPrompt\(prompt,/);
+ const shared=(code,end)=>code.slice(code.indexOf('const TEXT_TOPIC='),code.indexOf(end));
+ assert.equal(shared(worker,'async function runImage(request, env)'),shared(source('phi-visual-render.js'),'function modePrompt(mode)'),'worker and browser sanitizers must stay identical');
+ assert.match(pictorialPrompt('A model in a printed floral dress holding digital art, a movie script on the desk.'),/printed floral dress.*digital art.*movie script/);
+});
+
+
+test('natural language exact wording is automatically available without a separate lettering mode',()=>{
+ const html=source('index.html'),builder=source('phi-image-builder.js');
+ assert.ok(html.indexOf('phi-image-language.js?v=')>=0);
+ assert.ok(html.indexOf('phi-image-language.js?v=')<html.indexOf('phi-image-builder.js?v='));
+ assert.match(builder,/window\.PhiImageLanguage\?\.infer\(typed,mode,manualText\)/);
+ assert.match(builder,/Automatic from my description/);
+ assert.match(builder,/No words on the image/);
+ assert.match(builder,/exactText\)result=await renderer\.composeExactText\(rawResult,exactText\)/);
+ const renderer=source('phi-visual-render.js');
+ assert.match(renderer,/literal\.split\(\/\\n\+\/\)/,'compositor preserves customer title/tagline split');
+ assert.match(renderer,/if\(rows\.length>3\)throw Error/,'overflow cannot be silently hidden');
+ assert.match(renderer,/c\.fillText\(row\.text,w\/2/,'compositor draws precise words with browser fonts');
 });

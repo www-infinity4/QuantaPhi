@@ -23,11 +23,16 @@ test('Story Writer invokes existing GPT and image pipeline, saves drafts, and us
  assert.match(sw,/if\(all\.some\(x=>x\.key===key\)\)/);
  assert.doesNotMatch(sw,/QuantaPhiWallet\.addToken\(/);
 });
-test('Fix Image reuses the preceding pixels and automatically reruns the image builder',()=>{
+test('Fix Image uses the preceding pixels internally without rewriting uploaded references',()=>{
  const builder=file('phi-image-builder.js');
- assert.match(builder,/reopenAsReference\(instruction\)\.then\(ready=>ready\?build\(\):null\)/);
- assert.match(builder,/const previous=rawResult\|\|result/);
- assert.match(builder,/storyWriterId=artifact\?\.storyWriterId\|\|''/);
+ const fix=builder.slice(builder.indexOf('async function fixImage()'),builder.indexOf("layout();state('composer');"));
+ assert.match(builder,/if\(action==='fix'\)void fixImage\(\)/);
+ assert.match(fix,/renderer\.asBlob\(original\.rawResult\)/);
+ assert.match(fix,/renderer\.render\(\{description,mode,source:prior,design:null,prompt:repair,exactText\}\)/);
+ assert.match(fix,/renderer\.review\(\{src:nextResult,description,mode,exactText\}\)/);
+ assert.match(fix,/artifact=\{\.\.\.original\.artifact/);
+ assert.match(fix,/emit\('build:done',artifact\)/);
+ assert.doesNotMatch(fix,/reopenAsReference|showFile\(|state\('composer'\)/);
  assert.match(builder,/async generateFromStory\(/);
  assert.match(builder,/if\(busy\|\|preparingReference\)throw Error/);
 });
@@ -46,9 +51,10 @@ test('Quanta ledger retains cloud idempotency, and does not count on page refres
  assert.match(cloud,/if\(!r\.ok\)throw new Error/);
 });
 
-test('Story Writer is light blue and has separate star, collect and share payout buttons',()=>{
+test('Story Writer and Image Studio remain separate blue cards with payout actions',()=>{
  const css=file('phi-story-writer.css'),image=file('phi-image-builder.css'),writer=file('phi-story-writer.js');
- assert.match(image,/background:linear-gradient\(155deg,#e0f1ff,#afd7fa\)/);
+ assert.match(image,/--pi-blue:#1769b6;/,'Image Studio retains its own blue theme');
+ assert.match(image,/background:linear-gradient\(135deg,#1769b6,#124682\)/,'Image Studio maintains its blue primary action');
  assert.match(css,/background:linear-gradient\(155deg,#e0f1ff,#afd7fa\)/);
  assert.doesNotMatch(css,/#24133e/);
  for(const id of ['sw-star','sw-collect','sw-share'])assert.match(writer,new RegExp(id));
@@ -66,5 +72,25 @@ test('Media Star triggers full StarQuest refresh and masked sessions do not writ
  assert.match(wallet,/phi:media-star-wallet-synced/);
  assert.match(radio,/phi:media-star-wallet-synced/);
  assert.match(index,/phi-story-writer\.css\?v=\d{8}-[\w-]+/);
- assert.match(index,/wallet-runtime\.js\?v=20261010-masked-media-sync4/);
+ assert.match(index,/wallet-runtime\.js\?v=20261203-engineering-assets1/);
+});
+
+test('Story Writer saves complete drafts in browser backup and supports recovery/export',()=>{
+ const sw=file('phi-story-writer.js');
+ assert.match(sw,/indexedDB\.open\('phi-story-writer-images-v1',2\)/);
+ assert.match(sw,/createObjectStore\('drafts'/);
+ assert.match(sw,/async function recoverDrafts\(/);
+ assert.match(sw,/async function persistDraft\(story\)/);
+ assert.match(sw,/const saved=await saveStory\(active\)/);
+ assert.match(sw,/function exportStories\(/);
+ assert.match(sw,/No saved stories were found in this browser/);
+});
+test('Media Star preserves import feedback and shows X authorization gate and empty-state assistance',()=>{
+ const radio=file('following-spaces-radio.js'),html=file('index.html');
+ assert.match(radio,/async function refresh\(preserveNotice=false\)/);
+ assert.match(radio,/Promise\.allSettled\(requests\)/);
+ assert.match(radio,/await refresh\(true\)/);
+ assert.match(radio,/An authorized X connection is not configured yet/);
+ assert.match(radio,/No recordings indexed for this person yet/);
+ assert.match(html,/following-spaces-radio\.js\?v=[A-Za-z0-9-]+/);
 });

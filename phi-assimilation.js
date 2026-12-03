@@ -49,8 +49,9 @@ async function corpus(){
  return{items:all,remote};
 }
 function rank(items,q,sections){
- const qs=terms([q,...(sections?.yellow||[]).map(x=>x.value)].join(' ')),qc=cats([q,...(sections?.yellow||[]).map(x=>x.value)].join(' ')),seen=new Set();
- return items.map(x=>{const ts=terms(x.query+' '+x.detail),cs=cats(x.query+' '+x.detail),overlap=[...qs].filter(v=>ts.has(v)).length,same=cs.filter(v=>qc.includes(v)).length,cross=cs.some(c=>qc.some(z=>(CONNECT[z]||[]).includes(c)))&&!same;return {...x,score:overlap*9+same*5+(cross?4:0)+Math.min(Math.max(0,(Number(x.weight)||1)-1),5),cross,categories:cs}})
+ // Rank against the user's actual subject; unverified generated indexes cannot make unrelated prior searches relevant.
+ const qs=terms(q),qc=cats(q),seen=new Set();
+ return items.map(x=>{const ts=terms(x.query+' '+x.detail),cs=cats(x.query+' '+x.detail),overlap=[...qs].filter(v=>ts.has(v)).length,same=cs.filter(v=>qc.includes(v)).length,cross=cs.some(c=>qc.some(z=>(CONNECT[z]||[]).includes(c)))&&!same;return {...x,score:overlap*9+same*5+(cross?4:0)+Math.min(Math.max(0,(Number(x.weight)||1)-1),5),overlap,same,cross,categories:cs}})
  .filter(x=>x.query.toLowerCase()!==clean(q).toLowerCase()).sort((a,b)=>b.score-a.score).filter(x=>{const id=x.query.toLowerCase();if(seen.has(id))return false;seen.add(id);return true});
 }
 const safe=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -122,7 +123,7 @@ function researchTopic(raw){
 }
 function packageOptions(items,q,sections){
  const ranked=rank(items,q,sections);
- const candidates=ranked.filter(x=>x.score>0&&!/^\w+:\/\/|^https?:|^\s*data:/i.test(x.query)&&researchTopic(x.query).length>=3);
+ const candidates=ranked.filter(x=>x.score>=9&&(x.overlap>0||(x.same>0&&x.kind==='extraction'))&&!/^\w+:\/\/|^https?:|^\s*data:/i.test(x.query)&&researchTopic(x.query).length>=3);
  const chosen=[],counts={};
  for(const x of candidates){
   if(chosen.length>=24)break;
@@ -160,16 +161,22 @@ function showPackages(list,packages,q){
  list.replaceChildren();
  for(const pack of packages){
   const li=document.createElement('li');li.className='qassim-package';
-  const heading=document.createElement('strong');heading.textContent=pack.title;
-  const text=document.createElement('p');text.textContent=pack.connection;
-  const related=document.createElement('small');related.textContent='Combines: '+[q,...pack.topics].join(' + ');
+  const header=document.createElement('div');header.className='qassim-head';
+  const heading=document.createElement('h4');heading.className='qassim-title';heading.textContent=pack.title;
+  const status=document.createElement('span');status.className='qassim-status';status.textContent=pack.status==='source-backed'?'Source linked':'Research path';
+  header.append(heading,status);
+  const text=document.createElement('p');text.className='qassim-description';text.textContent=pack.connection;
+  const related=document.createElement('p');related.className='qassim-topics';related.textContent='Connects: '+[q,...pack.topics].join(' + ');
+  const topic=pack.question||('How are '+q+' and '+pack.topics.join(', ')+' connected?');
+  const question=document.createElement('p');question.className='qassim-question';
+  question.textContent='Next research question: '+topic;
   const actions=document.createElement('div');actions.className='qassim-actions';
   const compare=document.createElement('button');compare.type='button';compare.textContent='Compare & compile';compare.dataset.assimilate=encodeURIComponent([pack.title,pack.connection,pack.question,'Compare '+q+' with '+pack.topics.join(', ')].filter(Boolean).join('. ').slice(0,650));actions.append(compare);
-  const explore=document.createElement('a');const topic=pack.question||('How are '+q+' and '+pack.topics.join(', ')+' connected?');
-  explore.href='/?q='+encodeURIComponent(topic.slice(0,250));explore.textContent='Explore new Quant';actions.append(explore);
+  const explore=document.createElement('a');
+  explore.href='/?q='+encodeURIComponent(topic.slice(0,250));explore.textContent='Explore this question';actions.append(explore);
   const build=document.createElement('a');build.href=quantBuildUrl(q,pack.topics,[pack.title,pack.connection,pack.question].join(' '));build.textContent='Build researched website';actions.append(build);
-  li.append(heading,text,related,actions);
-  if(pack.status==='source-backed'&&/^https:\/\//.test(pack.sourceUrl)){const source=document.createElement('a');source.href=pack.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';source.textContent='View research source';li.append(source)}
+  li.append(header,text,related,question,actions);
+  if(pack.status==='source-backed'&&/^https:\/\//.test(pack.sourceUrl)){const source=document.createElement('a');source.className='qassim-source';source.href=pack.sourceUrl;source.target='_blank';source.rel='noopener noreferrer';source.textContent='View supporting source';li.append(source)}
   list.append(li);
  }
 }
@@ -180,7 +187,7 @@ async function load(q,sections){
  if(id!==ticket||!list.isConnected)return;
  const {ranked,chosen}=packageOptions(items,q,sections);
  const old=document.getElementById('qAssimilationChips');if(old)old.remove();
- if(!chosen.length){list.innerHTML='<li>No earlier matches found in the research history. Your extracted data, if available, appears below.</li>';void renderExtracts(q);return}
+ if(!chosen.length){list.innerHTML='<li>No relevant earlier Quants verified for this subject. Use the extracted entries below to build a research trail; unrelated histories are not presented as connections.</li>';void renderExtracts(q);return}
  list.textContent='Assembling related research packages…';
  // Evidence is collected for promising bridges only; history remains indexed, not
  // dumped to the screen or sent wholesale with private card interaction details.
