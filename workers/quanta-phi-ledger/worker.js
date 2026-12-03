@@ -459,7 +459,6 @@ export default {
     }
 
     if (url.pathname === "/v1/quants/events" && ["POST", "GET"].includes(request.method)) {
-      await env.DB.prepare("CREATE TABLE IF NOT EXISTS quant_click_events(event_id TEXT PRIMARY KEY,wallet_id TEXT NOT NULL,site TEXT NOT NULL,action TEXT NOT NULL,content_type TEXT,target TEXT NOT NULL,parent_topic TEXT,target_topic TEXT,parent_quant_id TEXT,quant_id TEXT,token_id TEXT,occurred_at TEXT NOT NULL,received_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP)").run();
       if (request.method === "GET") {
         const rows = await env.DB.prepare("SELECT event_id AS eventId,site,action,content_type AS contentType,target,parent_topic AS parentTopic,target_topic AS targetTopic,parent_quant_id AS parentQuantId,quant_id AS quantId,token_id AS tokenId,occurred_at AS occurredAt FROM quant_click_events WHERE wallet_id=? ORDER BY received_at DESC LIMIT 100").bind(wallet).all();
         return json({ ok: true, events: rows.results || [] });
@@ -854,4 +853,3 @@ export default {
     return json({ error: "not_found" }, 404);
   }
 };
-
