@@ -1,4 +1,28 @@
 /* Oracle Octaves editorial identity: functional, readable, no emoji placeholder tiles. */
+/* YouTube video index: native select's intrinsic option width can exceed a
+ * narrow phone viewport. Contain grid min-content sizing without hiding actions. */
+.youtube-creator-post-card{min-width:0;max-width:100%;width:100%;overflow-wrap:anywhere}
+.youtube-creator-post-card :is(.qcx-controls,.youtube-creator-content,.qcx-player){min-width:0;max-width:100%}
+.youtube-creator-post-card :is(input,select){width:100%;min-width:0;max-width:100%;font-size:16px;min-height:46px}
+.youtube-creator-post-card :is(.qcx-link,.qcx-button){max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.youtube-creator-post-card :is(img,iframe){max-width:100%}
+
+
+.creator-post-card{font-size:16px;line-height:1.6;letter-spacing:.015em;min-width:0}
+.creator-post-card .creator-post-controls{display:grid;gap:10px;min-width:0}
+.creator-post-card :is(input,select){width:100%;min-width:0;min-height:46px;font-size:16px}
+.creator-post-card .creator-coverage{font-weight:800;color:#4c315f}
+.creator-post-card .creator-post-title{font-size:clamp(20px,4vw,26px);line-height:1.25;margin:10px 0}
+.creator-post-card .creator-post-topic{color:#6a455e;font-weight:750}
+.creator-post-card .creator-post-date{display:block;color:#665c65;font-size:14px;margin-bottom:12px}
+.creator-post-card .qcx-note{font-size:14px;line-height:1.55;margin:10px 0}
+.creator-post-card .qcx-link{min-height:46px;font-size:15px;overflow-wrap:anywhere}
+.creator-post-card .creator-post-embed{width:100%;min-width:0;overflow:hidden}
+.creator-post-card .creator-post-embed iframe{max-width:100%!important}
+.qcx-art.qcx-creator-art{background:linear-gradient(135deg,#f7efe7,#ece4ee);align-items:center;text-align:center;gap:10px;padding:20px}
+.qcx-art.qcx-creator-art .qcx-creator-portrait{width:92px;height:92px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 2px 14px #47304725}
+.qcx-art.qcx-creator-art .qcx-brand-title{font-size:clamp(22px,4vw,31px);line-height:1.2;color:#432d4f}
+.qcx-creator-art .qcx-art-kicker{color:#694b62}
 .qcx-art{--qcx-a:#532f31;--qcx-b:#e8d2c4;position:relative;isolation:isolate;min-height:170px;border-radius:17px;overflow:hidden;padding:15px;color:#fff;background:linear-gradient(145deg,var(--qcx-a),#1f1923 90%);display:flex;flex-direction:column;justify-content:space-between;gap:12px;border:1px solid #ffffff2e}
 .qcx-art:before{content:"";position:absolute;inset:-90px -50px auto auto;width:245px;height:245px;border:1px solid #ffffff48;border-radius:50%;box-shadow:0 0 0 25px #ffffff10,0 0 0 54px #ffffff0b,0 0 0 83px #ffffff09;z-index:-1;transform:translate(12%,8%)}
 .qcx-art:after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(0deg,#0006,transparent);pointer-events:none;z-index:-1}
@@ -28,6 +52,7 @@
 textarea.qcx-input{width:100%;resize:vertical;min-height:85px}
 .qcx-button{font:800 14px/1.3 system-ui,sans-serif;min-height:46px;border:0;border-radius:12px;padding:10px 15px;background:#a7352e;color:white!important;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 .qcx-button:disabled{opacity:.55;cursor:not-allowed}.qcx-button:hover{filter:brightness(.91)}
+.youtube-creator-mixed-card [hidden]{display:none!important}
 .qcx-link{color:#852d29;font:750 13px/1.4 system-ui,sans-serif;display:inline-flex;align-items:center;min-height:40px}
 .qcx-player{width:100%;min-height:15px}.qcx-video{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:11px;background:#14121b}
 .qcx-audio{max-width:100%;width:100%}.qcx-controls{display:flex;flex-wrap:wrap;gap:9px}
@@ -324,3 +349,26 @@ textarea.qcx-input{width:100%;resize:vertical;min-height:85px}
 .qcx-pcla-points{margin:0;padding-left:22px;line-height:1.5}.qcx-pcla-points li{margin:7px 0}
 .qcx-pcla-links{display:flex;flex-wrap:wrap;gap:12px}.qcx-pcla-links .qcx-link{min-height:44px;display:inline-flex;align-items:center}
 .qcx-art.qcx-small[data-brand="pcla-picocela"] .qcx-pcla-company{font-size:25px}
+
+/* Family & Parenting TV mobile player and source picker: no 21+ placement. */
+.qcx-family-tv{min-width:0;max-width:100%;width:100%;overflow-wrap:anywhere}
+.qcx-family-tv .qcx-family-controls{display:grid;gap:9px;grid-template-columns:minmax(0,1fr)}
+.qcx-family-tv :is(input,select){min-width:0;max-width:100%;width:100%;min-height:48px;font-size:16px}
+.qcx-family-tv :is(.qcx-controls,.qcx-family-selected,.qcx-player){min-width:0;max-width:100%}
+.qcx-family-tv :is(.qcx-link,.qcx-button){max-width:100%;white-space:normal;overflow-wrap:anywhere;min-height:46px}
+.qcx-family-tv .qcx-family-thumbnail{display:block;width:100%;max-width:100%;height:auto;max-height:260px;object-fit:cover;border-radius:12px}
+.qcx-family-tv .qcx-video{width:100%;max-width:100%;aspect-ratio:16/9}
+.qcx-family-tv h4{font-size:clamp(18px,4vw,24px);line-height:1.25;margin:8px 0}
+
+/* Mixed YouTube creator index: readable and containment-safe on 320px Android. */
+.youtube-creator-mixed-card{min-width:0;max-width:100%;width:100%;overflow-wrap:anywhere}
+.youtube-creator-mixed-card :is(.qcx-mix-controls,.qcx-mix-feed,.qcx-mix-entry,.qcx-mix-add,.qcx-controls,.qcx-mix-channels,.qcx-player){min-width:0;max-width:100%}
+.youtube-creator-mixed-card .qcx-mix-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
+.youtube-creator-mixed-card :is(input,select){width:100%;min-width:0;max-width:100%;min-height:48px;font-size:16px}
+.youtube-creator-mixed-card .qcx-mix-add{display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+.youtube-creator-mixed-card .qcx-mix-entry{border:1px solid #dfd5e5;background:#fff;border-radius:13px;padding:12px;display:grid;gap:8px;margin:0 0 12px}
+.youtube-creator-mixed-card .qcx-mix-entry img{width:100%;max-width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
+.youtube-creator-mixed-card .qcx-mix-entry h4{margin:0;font-size:17px;line-height:1.35;overflow-wrap:anywhere}
+.youtube-creator-mixed-card :is(button,.qcx-link){min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.youtube-creator-mixed-card .qcx-mix-channels{display:flex;flex-wrap:wrap;gap:8px}
+.youtube-creator-mixed-card iframe{max-width:100%;aspect-ratio:16/9}
