@@ -18,8 +18,8 @@ function harness(owner=false,speech=false){
    focus(){},select(){},removeAttribute(){}};
   nodes.push(n);return n;
  };
- const host=node('div'),body=node('body');
- const document={body,createTreeWalker:()=>({nextNode:()=>null}),visibilityState:'visible',handlers:{},createElement:node,addEventListener(name,fn){this.handlers[name]=fn},getElementById:id=>id==='bubblesAICard'?host:null};
+ const host=node('div'),body=node('body'),head=node('head');
+ const document={body,head,createTreeWalker:()=>({nextNode:()=>null}),visibilityState:'visible',handlers:{},createElement:node,addEventListener(name,fn){this.handlers[name]=fn},getElementById:id=>id==='bubblesAICard'?host:null};
  class Recognition{
   constructor(){recognized.push(this)}
   start(){this.started=true}
@@ -51,6 +51,7 @@ function harness(owner=false,speech=false){
  vm.runInNewContext(gateSource,context);
  vm.runInNewContext(brainSource,context);
  vm.runInNewContext(appSource,context);
+ assert.ok(head.children.some(n=>n.tag==='style'));
  const orb=nodes.find(n=>n.className==='ba-launcher');
  return {window,document,nodes,orb,requests,recognized,track,utterances,memoryRequests,catalogCalls,advance:ms=>{clock.now+=ms},setVoiceOwned:value=>{ownsVoice=value}};
 }
@@ -112,7 +113,7 @@ test('explicit repair command is kept as work rather than a fabricated chat repa
 test('owner repair command creates and readies one real ticket with receipt',async()=>{
  const h=harness(true);await flush();h.orb.handlers.click();await flush();
  h.recognized[0].onresult({resultIndex:0,results:[result('Bubbles repair the video generator')]});
- await new Promise(resolve=>setTimeout(resolve,20));await flush();
+ for(let i=0;i<200&&!h.nodes.some(n=>[n.textContent,...n.children.filter(c=>typeof c==='string')].join('').includes('Job saved. GitHub dispatch accepted; runner start is not yet verified'));i++)await new Promise(resolve=>setTimeout(resolve,10));
  assert.equal(h.requests.length,3);assert.match(h.requests[0].url,/tickets\/create$/);assert.match(h.requests[1].url,/tickets\/update$/); assert.match(h.requests[2].url,/work\/run-next$/);
  assert.equal(JSON.parse(h.requests[0].opts.body).context.approval,'explicit-user-command');
  assert.ok(h.catalogCalls.some(c=>c.action==='suggest_repositories'),'Owner voice task consulted the authenticated repository resolver');
