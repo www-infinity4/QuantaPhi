@@ -43,8 +43,13 @@ function playerFixture(snapshotCount=129){
    append(...children){this.children.push(...children)},appendChild(child){this.append(child);return child},
    insertAdjacentElement(){},setAttribute(key,value){attrs.set(key,String(value))},
    getAttribute(key){return attrs.get(key)||this[key]||null},
-   addEventListener(type,listener){listeners.set(type,listener)},
-   emit(type,event={preventDefault(){}}){listeners.get(type)?.(event)},
+   addEventListener(type,listener){
+    if(!listeners.has(type))listeners.set(type,[]);
+    listeners.get(type).push(listener);
+   },
+   emit(type,event={preventDefault(){}}){
+    for(const listener of listeners.get(type)||[])listener(event);
+   },
    play(){this.paused=false;return new Promise((resolve,reject)=>pending.push({resolve,reject}))},
    pause(){this.paused=true;this.emit('pause')}
   };
@@ -55,7 +60,7 @@ function playerFixture(snapshotCount=129){
  const stableCatalog=Array.from({length:snapshotCount},(_,i)=>({title:'Catalog song '+(snapshotCount-i),url:'https://archive.org/download/musopen-chopin/catalog-'+(snapshotCount-i)+'.mp3'}));
  const store=new Map();
  const document={head:element('head'),createElement:element,getElementById:id=>all.find(node=>node.id===id)||null};
- vm.runInNewContext(player,{document,URL,console,navigator:{},setInterval(){},
+ vm.runInNewContext(player,{document,URL,console,navigator:{},setInterval(){},setTimeout,clearTimeout,
    localStorage:{getItem(key){return store.get(key)||null},setItem(key,value){store.set(key,value)}},
    fetch:async(url)=>({ok:true,json:async()=>({tracks:String(url).includes('raw.githubusercontent.com')?stableCatalog:catalog})})});
  return {audio:all.find(node=>node.tagName==='audio'),play:document.getElementById('irQuickPlay'),
