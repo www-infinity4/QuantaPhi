@@ -18,7 +18,7 @@
 #oracleExperienceLanes button:disabled{opacity:.5;cursor:wait}
 #oracleExperienceLanes .ioc-count{text-align:center;font-size:14px;font-weight:750;color:#61516d;margin:0}
 #oracleExperienceLanes .ioc-stage{min-width:0;padding:2px}
-#oracleExperienceLanes .ioc-stage>section{display:block!important;max-width:100%;margin:0!important}
+#oracleExperienceLanes .ioc-stage>section:not([hidden]){display:block!important;max-width:100%;margin:0!important}
 #oracleExperienceLanes .ioc-stage>article{max-width:100%;margin:0 auto}
 #oracleExperienceLanes .ioc-stage iframe,#oracleExperienceLanes .ioc-stage img{max-width:100%}
 #oracleExperienceLanes .ioc-video{max-width:780px;background:#fff;border:1px solid #e2d5ec;border-radius:18px;padding:clamp(12px,3vw,20px);margin:auto}

@@ -2,6 +2,7 @@
  * Never clone a live widget; keep its event handlers and original DOM anchor.
  * Publisher videos play only through YouTube's own embed, on a user action. */
 import {CURATED_VIDEOS,normalizeVideoCatalog,nextCardIndex} from './oracle-curated-catalog.mjs';
+import {DISPENSARY_SOURCES} from './restricted-dispensary-directory.mjs';
 
 const h=(tag,cls,text)=>{
  const el=document.createElement(tag);if(cls)el.className=cls;
@@ -117,8 +118,7 @@ const groupDefinitions=[
   {id:'cannabisDirectoryCard',title:'National dispensary directory'},
   {id:'infinityAdultContentCard',title:'21+ Original Lifestyle Quick Card'},
   {id:'bruceBannerWeedmapsCard',title:'Bruce Banner · publisher source'},
-  ...['livwell-colorado','livwell-central','native-roots-speer','native-roots-highlands','fired-sixth','fired-alameda',
-   'fired-cherry','lightshade-evans','lightshade-dayton','star-buds-lakeside','green-solution-wewatta','maikoh-broadway'].map(id=>({id:'dispensary-'+id,title:'Independent dispensary listing'}))
+  ...DISPENSARY_SOURCES.map(row=>({id:'dispensary-'+row.id,title:'Independent dispensary listing'}))
  ]}
 ];
 function mountLane(parent,definition){
@@ -129,12 +129,16 @@ function mountLane(parent,definition){
  status.setAttribute('role','status');status.setAttribute('aria-live','polite');
  // Preserve saved ?card= links when originals move out of the public Oracle deck.
  const directCard=(()=>{try{return new URLSearchParams(location.search).get('card')}catch{return null}})();
- const selectedIndex=definition.items.findIndex(item=>item.id===directCard);
+ const aliases={pixie:'pixieStoryCard','pixie-stories':'pixieStoryCard','reads-realms':'infiniteBook',
+  'story-writer':'phiStoryWriter','image-builder':'phiMediaBuilder','group-story':'groupStoryBuild',
+  'bruce-banner-weedmaps':'bruceBannerWeedmapsCard','adult-content-preferences':'infinityAdultContentCard'};
+ const selectedIndex=definition.items.findIndex(item=>item.id===(aliases[directCard]||directCard)||'deck-'+item.id?.toLowerCase()===directCard);
  let index=Math.max(0,selectedIndex),marker=null,selected=null,unlocked=definition.id!=='adult';
+ let pendingDirectory=definition.id==='adult'&&selectedIndex<0&&/^(?:deck-)?directory-store-/.test(directCard||'');
  function restore(){
   if(activeVideo&&stage.contains(activeVideo.card))activeVideo.stop();
   if(selected){document.dispatchEvent(new CustomEvent('oracle:card-deactivated',{detail:{id:selected.id}}));
-   if(marker?.parentNode)marker.parentNode.insertBefore(selected,marker);
+   if(stage.contains(selected)&&marker?.parentNode)marker.parentNode.insertBefore(selected,marker);
    marker?.remove();selected=null;marker=null;}
   stage.replaceChildren();
  }
@@ -146,6 +150,9 @@ function mountLane(parent,definition){
   else if(item.id){
    const node=document.getElementById(item.id);
    if(!node){stage.append(h('p','ioc-status','This original card has not loaded yet.'));return}
+   if(node.hidden||(item.id==='infiniteBook'&&node.dataset.context==='search')){
+    stage.append(h('p','ioc-status','This card is currently unavailable in this carousel.'));return;
+   }
    marker=document.createComment('Oracle Octaves original card return point: '+item.id);
    node.parentNode.insertBefore(marker,node);stage.append(node);selected=node;
    node.dispatchEvent(new Event('oracle:activate'));
@@ -187,9 +194,19 @@ function mountLane(parent,definition){
    e.preventDefault();index=nextCardIndex(index,e.key==='ArrowRight'?1:-1,definition.items.length);show();
   }
  });
- return {refresh:()=>{if(unlocked&&!selected)show()},append:item=>{
+ if(definition.id==='realms')window.addEventListener('quantaphi:new-search',()=>queueMicrotask(()=>{
+  if(definition.items[index]?.id==='infiniteBook'&&document.getElementById('infiniteBook')?.dataset.context==='home')show();
+ }));
+ return {refresh:()=>{if(unlocked&&!selected)show()},removeHiddenDirectory:()=>{
+  const current=definition.items[index];
+  definition.items=definition.items.filter(item=>!item.directory||!document.getElementById(item.id)?.hidden);
+  index=Math.max(0,definition.items.indexOf(current));
+ },append:item=>{
   if(definition.items.some(row=>row.id===item.id))return;
-  definition.items.push(item);if(unlocked&&definition.items.length===1)show();
+  definition.items.push(item);
+  if(pendingDirectory&&(directCard===item.id||directCard==='deck-'+item.id)){
+   pendingDirectory=false;index=definition.items.length-1;if(unlocked)show();
+  }else if(unlocked&&definition.items.length===1)show();
  }};
 }
 function mount(){
@@ -201,9 +218,10 @@ function mount(){
  for(const group of groupDefinitions)refs.set(group.id,mountLane(parent,group));
  const adult=refs.get('adult');
  const addDirectory=()=>{
+  adult.removeHiddenDirectory();
   for(const node of document.querySelectorAll('#cannabisDirectoryCards [data-directory-store-id]')){
-   if(!node.id)continue;
-   adult.append({id:node.id,title:node.dataset.directoryStoreName||'Independent dispensary'});
+   if(!node.id||node.hidden)continue;
+   adult.append({id:node.id,title:node.dataset.directoryStoreName||'Independent dispensary',directory:true});
   }
  };
  addDirectory();window.addEventListener('quantaphi:directory-cards-ready',addDirectory);

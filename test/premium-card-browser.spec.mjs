@@ -31,6 +31,8 @@ test('available-card chooser exposes original tools plus all 17 actual source se
  await itemActions.getByRole('button',{name:'☆ Star',exact:true}).click();
  await itemActions.getByRole('button',{name:'+ Collect',exact:true}).click();
  await expect(itemActions.getByRole('button',{name:'✓ Collected',exact:true})).toBeVisible();
+ await creative.getByRole('button',{name:'Previous Oracle Creator Studio card'}).click();
+ await creative.getByRole('button',{name:'Next Oracle Creator Studio card'}).click();
  await expect(creative.locator('#sw-idea')).toHaveValue('Preserve this story draft');
  expect(await creative.locator('.ioc-stage').evaluate(el=>el.getBoundingClientRect().right<=innerWidth)).toBeTruthy();
  expect(await stage.evaluate(el=>el.getBoundingClientRect().right<=innerWidth)).toBeTruthy();
@@ -58,6 +60,29 @@ test('unavailable sources are explicit and do not fabricate an item',async({page
  await page.goto(base+'/?card=heritage',{waitUntil:'domcontentloaded'});
  const card=page.locator('#oracleCardStage [data-source-id="heritage"]');await expect(card).toBeVisible();
  await expect(card.locator('.premium-state')).toContainText('unavailable right now',{timeout:20000});await expect(card.locator('.premium-selected')).toHaveCount(0);
+});
+
+test('legacy story links select their original card without stealing a search-owned reader',async({page})=>{
+ await fixtures(page);await page.goto(base+'/?card=pixie',{waitUntil:'domcontentloaded'});
+ const lane=page.locator('#ioc-realms');
+ await expect(lane.locator('.ioc-stage #pixieStoryCard')).toBeVisible({timeout:20000});
+ await lane.getByRole('button',{name:'Previous Physics · Stories · Realms · Games card'}).click();
+ await expect(lane.locator('.ioc-stage #infiniteBook')).toBeVisible();
+ await page.evaluate(()=>window.dispatchEvent(new CustomEvent('quantaphi:search-start',{detail:{query:'synthetic test topic',run:901}})));
+ await expect(page.locator('#result #infiniteBook')).toHaveCount(1);
+ await lane.getByRole('button',{name:'Next Physics · Stories · Realms · Games card'}).click();
+ await expect(page.locator('#result #infiniteBook')).toHaveCount(1);
+ await lane.getByRole('button',{name:'Previous Physics · Stories · Realms · Games card'}).click();
+ await expect(page.locator('#result #infiniteBook')).toHaveCount(1);
+ await expect(lane).toContainText('currently unavailable in this carousel');
+ await page.evaluate(()=>window.dispatchEvent(new Event('quantaphi:new-search')));
+ await expect(lane.locator('.ioc-stage #infiniteBook')).toBeVisible();
+ await expect(page.locator('#infiniteBook')).toHaveCount(1);
+});
+
+test('legacy reader feed ID opens its original lane card',async({page})=>{
+ await fixtures(page);await page.goto(base+'/?card=reads-realms',{waitUntil:'domcontentloaded'});
+ await expect(page.locator('#ioc-realms .ioc-stage #infiniteBook')).toBeVisible({timeout:20000});
 });
 
 test('a shared original-tool link waits for its actual controls before spotlighting',async({page})=>{
