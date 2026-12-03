@@ -3,12 +3,222 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T01:43:02.332748Z",
+  "checked_at": "2026-12-03T02:04:27.694486Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "denis villeneuve dune 3 delayed",
+      "query": "nebraska basketball",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-03T01:40:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/ohio-state/longformarticle/ohio-state-buckeyes-mens-basketball-opens-big-ten-vs-nebraska-cornhuskers-293761764/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/nebraska-basketball-huskers-vs-ohio-013000415.html",
+        "https://www.on3.com/teams/nebraska-cornhuskers/news/nebraska-hoops-game-day-ohio-state-4/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpxwXD21v9FCksgARQeJ6UQGlOiTXuNZvhKFXy6F9N5SXcVA_zvVKfLa2lQaE",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/ohio-state/longformarticle/ohio-state-buckeyes-mens-basketball-opens-big-ten-vs-nebraska-cornhuskers-293761764/",
+          "title": "What To Watch: Ohio State opens Big Ten play with trip to face No. 18 Nebraska",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpxwXD21v9FCksgARQeJ6UQGlOiTXuNZvhKFXy6F9N5SXcVA_zvVKfLa2lQaE"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/nebraska-basketball-huskers-vs-ohio-013000415.html",
+          "title": "Nebraska Basketball: Huskers vs. Ohio State Live Discussion",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCNZvaBHpSjZSGaC7k4Fc_S7g8bnWKwYA3jQBp73Zokf4LujNq4JcdXAnCKL8"
+        },
+        {
+          "url": "https://www.on3.com/teams/nebraska-cornhuskers/news/nebraska-hoops-game-day-ohio-state-4/",
+          "title": "Nebraska Hoops Game Day: Ohio State",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcpdPkUq_Z8MFZLXqq5Pb2i_ZlcBFa3J_jHkRIS2Is4mj-aR_mJuwyIXBWx-U"
+        }
+      ]
+    },
+    {
+      "query": "jets vs mammoth",
       "approx_searches": "500+",
+      "published_at": "2026-12-03T01:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/utah/news/utah-hosts-winnipeg-in-divisional-matchup-game-preview-12-2-26",
+        "https://sports.yahoo.com/general/videos/jets-look-reverse-recent-trends-202056146.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/winnipeg-jets-vs-utah-mammoth-prediction-odds-2026-12-02/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR60Dhau_AUuuy7TQ2QX3I5zhifnT82PwjS-7hUSj-cP8w2nygX849D7H_4FJQ",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/utah/news/utah-hosts-winnipeg-in-divisional-matchup-game-preview-12-2-26",
+          "title": "Utah Hosts Winnipeg in Divisional Matchup | Utah Mammoth",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR60Dhau_AUuuy7TQ2QX3I5zhifnT82PwjS-7hUSj-cP8w2nygX849D7H_4FJQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/jets-look-reverse-recent-trends-202056146.html",
+          "title": "Jets Look to Reverse Trends During Crucial Three-Game Road Trip",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZbg3rhxB_OVQ6nn2S3gmjhWTcdD_ASvGqeOAuEwvVqwwa5vdsxWh5HtqLEfc"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/winnipeg-jets-vs-utah-mammoth-prediction-odds-2026-12-02/",
+          "title": "Winnipeg Jets vs Utah Mammoth Prediction, Picks & Odds | 02 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3_x3zM0A6ppSozts3Ob5oKQPCoqjeVYPVd9rtZGbM5VxUEIG2z003J2dHKUw"
+        }
+      ]
+    },
+    {
+      "query": "julius randle",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T01:40:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/basketball/news/nets-julius-randle-another-20-point-night-in-defeat/",
+        "https://www.amny.com/sports/julius-randle-nets-week-recap-12-1-26/",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/julius-randle-scores-20-in-loss-to-thunder"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/nets-julius-randle-another-20-point-night-in-defeat/",
+          "title": "Nets' Julius Randle: Another 20 point night in defeat",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqOPjuj41IM44iLEhPI0udiimao2E5pLkIkbUlAPVEXU6PD-4os7GKZCuIz0Y"
+        },
+        {
+          "url": "https://www.amny.com/sports/julius-randle-nets-week-recap-12-1-26/",
+          "title": "Julius Randle carrying Nets’ offensive load",
+          "publisher": "amNewYork",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiJn_fRlBj3VuTUIpqk0dYVflcPBwGJOyg5SvB8fE1lNzE_piYJivMyPXsegc"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/julius-randle-scores-20-in-loss-to-thunder",
+          "title": "Julius Randle scores 20 in loss to Thunder",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOcfZToqOQV2h2xFS8ESqo2g8QysKkjUjizXlkY22TSf6qdGkA5ST8R3GPvXU"
+        }
+      ]
+    },
+    {
+      "query": "kawhi leonard",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T01:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/toronto-raptors-receive-positive-kawhi-213030676.html",
+        "https://www.thestar.com/sports/raptors/injured-raptors-star-kawhi-leonard-cleared-for-live-workouts-this-week/article_78001d09-d609-46c8-b6b9-1da67b79780c.html",
+        "https://www.fanduel.com/research/nba/player-news/injuries/kawhi-leonard-out-december-2-2026-against-spurs-knee"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjKDgq_cPHLoZKYkMvJweUHLOVcBwJ9HdjYpnaN3QYhkVcvRfsPer3czT_2pk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/toronto-raptors-receive-positive-kawhi-213030676.html",
+          "title": "Toronto Raptors Receive Positive Kawhi Leonard Update",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjKDgq_cPHLoZKYkMvJweUHLOVcBwJ9HdjYpnaN3QYhkVcvRfsPer3czT_2pk"
+        },
+        {
+          "url": "https://www.thestar.com/sports/raptors/injured-raptors-star-kawhi-leonard-cleared-for-live-workouts-this-week/article_78001d09-d609-46c8-b6b9-1da67b79780c.html",
+          "title": "Injured Raptors star Kawhi Leonard cleared for ‘live’ workouts this week",
+          "publisher": "Toronto Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbM4M7Pex2VOy0r0Z6W4Sxk0xaeb75oIufo2Ktq4Mpu5-AnkigyqT-0c3BR6A"
+        },
+        {
+          "url": "https://www.fanduel.com/research/nba/player-news/injuries/kawhi-leonard-out-december-2-2026-against-spurs-knee",
+          "title": "Kawhi Leonard Out Dec. 2 Against Spurs Due To Knee Injury",
+          "publisher": "FanDuel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxsliqowD8g1Ju_4cHRfIvO6N-EJn7l10A5S4B3-MsPFZ2UXzbr1JlpnlXMqY"
+        }
+      ]
+    },
+    {
+      "query": "behemoth",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T01:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
+        "https://deadline.com/video/pedro-pascal-video-interview-behemoth/",
+        "https://www.npr.org/2026/12/01/nx-s1-5893354/pedro-pascal-film-behemoth"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnsB3a_bnQxd3cadCbaIAfIsYKXPBgB2S2AscPQRJyz1k60plzCu7xdI-62_Q",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
+          "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnsB3a_bnQxd3cadCbaIAfIsYKXPBgB2S2AscPQRJyz1k60plzCu7xdI-62_Q"
+        },
+        {
+          "url": "https://deadline.com/video/pedro-pascal-video-interview-behemoth/",
+          "title": "Pedro Pascal Video Interview On 'Behemoth!,' Oscar Chances, 'Star Wars' & More",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfGwfq1Hc43NT5emXMpJk5X__CAnMjKZP4ISVL1d0gCsOX_BnwprLkNe93Fi8"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/01/nx-s1-5893354/pedro-pascal-film-behemoth",
+          "title": "Pedro Pascal finds a home in 'Behemoth!' as a nomadic cellist",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQX6U9FdEvbPUissIbc1_SFacKOJNf74NlEN-nq0K-grUAzA-hIgdZldfyp7IA"
+        }
+      ]
+    },
+    {
+      "query": "dan marino",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T01:40:00Z",
+      "related_news_urls": [
+        "https://www.times-news.com/sports/today-in-sports-dec-2-1984-dan-marino-throws-his-37th-td-pass-to-break/article_22d3aacd-4dc6-50b6-82f4-ee19fc3c5bf8.html",
+        "https://www.mensjournal.com/news/42-years-ago-today-dan-marinos-37th-td-pass-rewrote-nfl-history",
+        "https://www.register-herald.com/sports/national_sports/nba_basketball/today-in-sports---dan-marino-becomes-first-player-in-nfl-history-to-throw/article_e9788885-402a-5127-9c72-63c7fc0f2190.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq1skv6OoaI7ZYjhhpBW7_-lOmkmT4A-ytrtvQLD5ybY6kWBHX3tvGCAxygKo",
+      "image_credit": "The Cumberland Times-News",
+      "news": [
+        {
+          "url": "https://www.times-news.com/sports/today-in-sports-dec-2-1984-dan-marino-throws-his-37th-td-pass-to-break/article_22d3aacd-4dc6-50b6-82f4-ee19fc3c5bf8.html",
+          "title": "Today in Sports, Dec. 2, 1984 — Dan Marino throws his 37th TD pass to break NFL single-season TDs pass record",
+          "publisher": "The Cumberland Times-News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq1skv6OoaI7ZYjhhpBW7_-lOmkmT4A-ytrtvQLD5ybY6kWBHX3tvGCAxygKo"
+        },
+        {
+          "url": "https://www.mensjournal.com/news/42-years-ago-today-dan-marinos-37th-td-pass-rewrote-nfl-history",
+          "title": "42 Years Ago Today, Dan Marino’s 37th TD Pass Rewrote NFL History",
+          "publisher": "Men's Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgvddeFenhpzIE49bNr2j_4UVehxocDKVQWjQpo9-ADPjJkt0diwG3luRtAc8"
+        },
+        {
+          "url": "https://www.register-herald.com/sports/national_sports/nba_basketball/today-in-sports---dan-marino-becomes-first-player-in-nfl-history-to-throw/article_e9788885-402a-5127-9c72-63c7fc0f2190.html",
+          "title": "Today in Sports - Dan Marino becomes first player in NFL history to throw 400 career TD passes",
+          "publisher": "The Register-Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKLSZyqoY2elDAV3DOLziFEtG7qVPTn3MecsTnJj35FOA9bLPKNb22z8luFVI"
+        }
+      ]
+    },
+    {
+      "query": "denis villeneuve dune 3 delayed",
+      "approx_searches": "1000+",
       "published_at": "2026-12-03T01:30:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/01/weather/los-angeles-tourist-spots-rain.html",
@@ -112,76 +322,6 @@
       ]
     },
     {
-      "query": "aew",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T01:20:00Z",
-      "related_news_urls": [
-        "https://www.allelitewrestling.com/news/sofi-stadium-in-los-angeles-to-host-aew-revolution-presented-by-upper-deck",
-        "https://www.si.com/fannation/wrestling/aew/aew-revolution-2027-heads-to-sofi-stadium-exclusive",
-        "https://www.foxnews.com/outkick-sports/all-elite-wrestling-sets-date-revolution-pay-per-view-nfl-stadium"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-OvDDc91bZmMUwxTI5m1IIV-Djxh2niPQQCPpLt2YyK6ziE1SXBZPk6WXg18",
-      "image_credit": "All Elite Wrestling",
-      "news": [
-        {
-          "url": "https://www.allelitewrestling.com/news/sofi-stadium-in-los-angeles-to-host-aew-revolution-presented-by-upper-deck",
-          "title": "SoFi Stadium In Los Angeles To Host AEW Revolution Presented By Upper Deck On Saturday, April 10",
-          "publisher": "All Elite Wrestling",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-OvDDc91bZmMUwxTI5m1IIV-Djxh2niPQQCPpLt2YyK6ziE1SXBZPk6WXg18"
-        },
-        {
-          "url": "https://www.si.com/fannation/wrestling/aew/aew-revolution-2027-heads-to-sofi-stadium-exclusive",
-          "title": "AEW Revolution 2027 Heads to SoFi Stadium on Rumored WWE WrestleMania 43 Weekend (Exclusive)",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE49nsklmVBGtZpEr8pCpgMEyjkvP-Y2EqcSrdBSba_Nl8-5Nz7Wcs36r39G0"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/all-elite-wrestling-sets-date-revolution-pay-per-view-nfl-stadium",
-          "title": "All Elite Wrestling intriguingly sets date for Revolution pay-per-view at NFL stadium",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4RRdsHfRZaNpU85R_OeeQ0oAWBGlcmKTiphVAVimA0jA4CRjJS2sDR4u96YU"
-        }
-      ]
-    },
-    {
-      "query": "don toliver concert",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T01:20:00Z",
-      "related_news_urls": [
-        "https://hiphopwired.com/3069911/don-toliver-nitrous-features/",
-        "https://www.grimygoods.com/2026/12/02/don-toliver-free-show-kia-forum-los-angeles-how-to-get-tickets/",
-        "https://themusicuniverse.com/don-toliver-announces-free-nitrous-engineered-live-album-release-event/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBnU2x49sRMpeKo-QnczGaA9XcPocEdXBJSI7OuhFhW6vqMKFBEaOQjxZh8nY",
-      "image_credit": "Hip-Hop Wired",
-      "news": [
-        {
-          "url": "https://hiphopwired.com/3069911/don-toliver-nitrous-features/",
-          "title": "Predicting Every Feature On Don Toliver’s New Album ‘NITROUS’",
-          "publisher": "Hip-Hop Wired",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBnU2x49sRMpeKo-QnczGaA9XcPocEdXBJSI7OuhFhW6vqMKFBEaOQjxZh8nY"
-        },
-        {
-          "url": "https://www.grimygoods.com/2026/12/02/don-toliver-free-show-kia-forum-los-angeles-how-to-get-tickets/",
-          "title": "Don Toliver Free Kia Forum LA Show: Sign Up To Get Free Tickets",
-          "publisher": "Grimy Goods",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW9C6TPCAa9myp_WyXS72CJIC1vQt9CXGlm475qDkncjcryj5HemKK8bP79Go"
-        },
-        {
-          "url": "https://themusicuniverse.com/don-toliver-announces-free-nitrous-engineered-live-album-release-event/",
-          "title": "Don Toliver announces free Nitrous Engineered Live album release event",
-          "publisher": "The Music Universe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTyemmd1ntONh2vo84PBf4xqqzNt4Go0w_kWDvJ1tIScifFpnv_ZZ6W_tx6xg"
-        }
-      ]
-    },
-    {
       "query": "eclipse solar",
       "approx_searches": "200+",
       "published_at": "2026-12-03T01:20:00Z",
@@ -213,146 +353,6 @@
           "publisher": "Canada.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpNkqD8pOTBYmub2Fq9TGZAb2SatWU6et097d9suulVS9-XFj-GON6RAlhXPg"
-        }
-      ]
-    },
-    {
-      "query": "ozzy osbourne",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T01:20:00Z",
-      "related_news_urls": [
-        "https://metalinjection.net/news/ozzy-osbourne-bathead-bourbon",
-        "https://www.vice.com/en/article/ozzy-osbournes-infamous-bat-incident-inspires-unusual-posthumous-release/",
-        "https://bravewords.com/news/watch-ozzy-osbournes-december-1983-live-performance-of-mr-crowley-in-dortmund-germany-pro-shot-video/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa77nR_NswkRy3rTHDoi2DGNFHXXdikngKer4v_1ked2ExLSvLbMdGfny6lxw",
-      "image_credit": "Metal Injection",
-      "news": [
-        {
-          "url": "https://metalinjection.net/news/ozzy-osbourne-bathead-bourbon",
-          "title": "Bathead Bourbon Launches 10-Year Ozzy Osbourne Tribute in a Coffin-Shaped Case",
-          "publisher": "Metal Injection",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa77nR_NswkRy3rTHDoi2DGNFHXXdikngKer4v_1ked2ExLSvLbMdGfny6lxw"
-        },
-        {
-          "url": "https://www.vice.com/en/article/ozzy-osbournes-infamous-bat-incident-inspires-unusual-posthumous-release/",
-          "title": "Ozzy Osbourne’s Infamous Bat Incident Inspires Unusual Posthumous Release",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKAhI3yRinZWdbIFMyl2g_3pl2kQV4YTaBU7C4CFp_pMgBnHJYbHmZbvKj7j0"
-        },
-        {
-          "url": "https://bravewords.com/news/watch-ozzy-osbournes-december-1983-live-performance-of-mr-crowley-in-dortmund-germany-pro-shot-video/",
-          "title": "Watch OZZY OSBOURNE's December 1983 Live Performance Of \"Mr. Crowley\" In Dortmund, Germany; Pro-Shot Video",
-          "publisher": "BraveWords",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW-UyDadKCqQ0SWvAsFwYwygmLa-aipCIMediobR7qg21DalrchwwoC9e8cJo"
-        }
-      ]
-    },
-    {
-      "query": "trinity",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T01:20:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/tv-and-radio/2026/dec/01/trinity-review-jed-mercurio-nuclear-thriller-so-terrible-its-criminal",
-        "https://www.hollywoodreporter.com/tv/tv-reviews/trinity-review-gugu-mbatha-raw-richard-madden-netflix-1236764996/",
-        "https://www.imdb.com/news/ni66137338/?ref_=tt_nwr_1"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaLAdToXJgeN-dE7Pl7EUo906LmhJ6NtB1N10zptAfD3gle8yiFtlJkDMHE2I",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/01/trinity-review-jed-mercurio-nuclear-thriller-so-terrible-its-criminal",
-          "title": "Trinity review – Jed Mercurio’s nuclear thriller is so terrible it’s criminal",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaLAdToXJgeN-dE7Pl7EUo906LmhJ6NtB1N10zptAfD3gle8yiFtlJkDMHE2I"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-reviews/trinity-review-gugu-mbatha-raw-richard-madden-netflix-1236764996/",
-          "title": "‘Trinity’ Review: Gugu Mbatha-Raw and Richard Madden Get Mired in a Netflix Thriller Devoid of Depth or Logic",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp0zc66pp-w17G2HNUuK_nKzz36sxUpNsHx4BU0W53C5hmzPjZI1WUDO3kN6U"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66137338/?ref_=tt_nwr_1",
-          "title": "Netflix’s ‘Trinity’ Cast and Character Guide",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaAkGPy8MmHWBIboFUNAagf2n3cr5iqYEzy_8DcoxPQ24AJwI5C-xGGUISJlg"
-        }
-      ]
-    },
-    {
-      "query": "kings vs suns",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-03T01:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/kings-vs-suns-injury-report-215345968.html",
-        "https://arizonasports.com/nba/phoenix-suns/suns-rule-jalen-green-questionable-with-illness-wednesday-vs-kings",
-        "https://kingsherald.com/game-preview/kings-vs-suns-preview-a-seat-hotter-than-these-suns/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT22_v6JAHw4piGgCJ8b2brbYnm_bZN1tR3IsF3yWDyjTRWOps2Dzh2xGDbQMA",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/kings-vs-suns-injury-report-215345968.html",
-          "title": "Kings vs. Suns Injury Report: 3 Players Ruled Out",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT22_v6JAHw4piGgCJ8b2brbYnm_bZN1tR3IsF3yWDyjTRWOps2Dzh2xGDbQMA"
-        },
-        {
-          "url": "https://arizonasports.com/nba/phoenix-suns/suns-rule-jalen-green-questionable-with-illness-wednesday-vs-kings",
-          "title": "Suns rule Jalen Green out with illness Wednesday vs. Kings",
-          "publisher": "Arizona Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzhTMiB_8nA-z2kLAK1MG1MZI5LT7J7OR0ndLSvT--YPOyDsL4LBk7UmzogcQ"
-        },
-        {
-          "url": "https://kingsherald.com/game-preview/kings-vs-suns-preview-a-seat-hotter-than-these-suns/",
-          "title": "Kings vs Suns Preview: A Seat Hotter Than These Suns",
-          "publisher": "The Kings Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWIx0zCkCohxqwL1I6x3zo8JqMDTVAotWzYR8Nc4JJQ1F1y0ZS3IS-i7q_h5E"
-        }
-      ]
-    },
-    {
-      "query": "will ospreay",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T01:10:00Z",
-      "related_news_urls": [
-        "https://www.si.com/fannation/wrestling/aew/aew-dynamite-results-dec2",
-        "https://prowrestling.net/site/2026/12/02/aew-worlds-end-lineup-the-current-card-for-the-final-pay-per-view-event-of-2026/",
-        "https://www.allelitewrestling.com/news/when-does-the-devil-get-a-holiday-mjf-puts-will-ospreay-on-notice-aew-dynamite-thanksgiving-eve-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR07RlNnb2Oi3E8Ayjzn1Qg2rZWBMIWBszpDt0oQpSUuEg_1igJcoQAxjzVd8M",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/fannation/wrestling/aew/aew-dynamite-results-dec2",
-          "title": "Dynamite Results (12/2/26): Will Ospreay Vacates the World Championship",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR07RlNnb2Oi3E8Ayjzn1Qg2rZWBMIWBszpDt0oQpSUuEg_1igJcoQAxjzVd8M"
-        },
-        {
-          "url": "https://prowrestling.net/site/2026/12/02/aew-worlds-end-lineup-the-current-card-for-the-final-pay-per-view-event-of-2026/",
-          "title": "AEW Worlds End lineup: The current card for the final pay-per-view event of 2026",
-          "publisher": "Pro Wrestling Dot Net",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuOYoy-YqcoB6TR7v1lYpP5VhpmIh8hm2iMcdyc1VDRER19oJvgpAFuedO3OE"
-        },
-        {
-          "url": "https://www.allelitewrestling.com/news/when-does-the-devil-get-a-holiday-mjf-puts-will-ospreay-on-notice-aew-dynamite-thanksgiving-eve-2026",
-          "title": "When does THE DEVIL get a HOLIDAY? MJF puts Will Ospreay on notice! | AEW Dynamite Thanksgiving Eve 2026",
-          "publisher": "AEW",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8mq_YTP-WKFH-fIHrm0j_-M64w9SE1fmX_rrIQYRBGXxWGhIZ4DMz0IJVgsg"
         }
       ]
     }
