@@ -3,41 +3,111 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T07:39:56.224850Z",
+  "checked_at": "2026-12-03T08:02:04.091441Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "ca lottery",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-03T07:30:00Z",
+      "related_news_urls": [
+        "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-700-million-jackpot-tuesday-december-1-ohio-lottery-winners/95-ee60843b-1dc4-416a-acff-153f0a1f84b5",
+        "https://www.kron4.com/news/bay-area/winning-lottery-ticket-worth-7-4-million-sold-in-bay-area/",
+        "https://www.nbcbayarea.com/news/local/mega-millions-ticket-menlo-park/4184792/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mZdNw6_9yuXwKL357bdgmA1SkVSbUjGd-XtnjObq_5IrxhATZg43bGGIC-I",
+      "image_credit": "WKYC",
+      "news": [
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-700-million-jackpot-tuesday-december-1-ohio-lottery-winners/95-ee60843b-1dc4-416a-acff-153f0a1f84b5",
+          "title": "Winning Mega Millions numbers for the $700 million jackpot on Tuesday, Dec. 1, 2026: See all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mZdNw6_9yuXwKL357bdgmA1SkVSbUjGd-XtnjObq_5IrxhATZg43bGGIC-I"
+        },
+        {
+          "url": "https://www.kron4.com/news/bay-area/winning-lottery-ticket-worth-7-4-million-sold-in-bay-area/",
+          "title": "Winning lottery ticket worth $7.4 million sold in Bay Area",
+          "publisher": "KRON4",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLo5m71YhaYY3TKPBvny17SVy1kQ8qA56is2SQOVCVI2ESWgrN6fxVJTyvErw"
+        },
+        {
+          "url": "https://www.nbcbayarea.com/news/local/mega-millions-ticket-menlo-park/4184792/",
+          "title": "Mega Millions ticket worth over $7.46 million sold in Menlo Park",
+          "publisher": "NBC Bay Area",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRsa9xHmCGOqwRTTznqY3bZmO5d9u4L4yBnqzA1GVS8XXuQo1cfGSbe4lWVUw"
+        }
+      ]
+    },
+    {
+      "query": "indonesia",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T07:30:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/markets/asia/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03/",
+        "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45Y02Z:0-indonesia-discovers-new-rare-earth-reserves-worth-over-200-billion-president-says/",
+        "https://finimize.com/content/indonesia-says-it-found-200-billion-in-rare-earths"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/markets/asia/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03/",
+          "title": "Indonesia discovers rare earth reserves worth over $200 billion, president says",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M"
+        },
+        {
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45Y02Z:0-indonesia-discovers-new-rare-earth-reserves-worth-over-200-billion-president-says/",
+          "title": "Indonesia discovers new rare earth reserves worth over $200 billion , president says",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://finimize.com/content/indonesia-says-it-found-200-billion-in-rare-earths",
+          "title": "Indonesia Says It Found $200 Billion In Rare Earths",
+          "publisher": "Finimize",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7xFgaDJXZ9sdbwyQvms9zojWHm6JPqr2GVCVRtPv8DWE61mSbX0yuZ8h7IkY"
+        }
+      ]
+    },
     {
       "query": "ethereum price",
       "approx_searches": "100+",
       "published_at": "2026-12-03T07:20:00Z",
       "related_news_urls": [
-        "https://fortune.com/article/price-of-ethereum-12-02-2026/",
-        "https://robinhood.com/us/en/prediction-markets/crypto/events/sol-price-on-dec-3-2026-at-1am-est-dec-02-2026/",
-        "https://robinhood.com/us/en/prediction-markets/crypto/events/sol-price-on-dec-2-2026-at-3am-est-dec-02-2026/"
+        "https://en.bloomingbit.io/feed/news/125782",
+        "https://cryptonews.net/news/ethereum/33838994/",
+        "https://www.tradingview.com/news/invezz:12ffe3347094b:0-why-ethereum-s-26-november-crash-may-be-just-the-beginning/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPHEAyrozgUFSeQ2QHQy7AJh4-zgjktexpldsdY10U9981io2w25VFpeNZrSk",
-      "image_credit": "Fortune",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBL3ojE3Hbmv7Ml9pfuBjsKpF41mLOeU_S6l_j9QckbYCmY3fn4QH6OWHhKS4",
+      "image_credit": "bloomingbit",
       "news": [
         {
-          "url": "https://fortune.com/article/price-of-ethereum-12-02-2026/",
-          "title": "Current price of Ethereum for December 2, 2026",
-          "publisher": "Fortune",
+          "url": "https://en.bloomingbit.io/feed/news/125782",
+          "title": "US Spot Ether ETFs Extend Net Outflows to 12th Straight Session, With $8.2 Million Exiting",
+          "publisher": "bloomingbit",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPHEAyrozgUFSeQ2QHQy7AJh4-zgjktexpldsdY10U9981io2w25VFpeNZrSk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBL3ojE3Hbmv7Ml9pfuBjsKpF41mLOeU_S6l_j9QckbYCmY3fn4QH6OWHhKS4"
         },
         {
-          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/sol-price-on-dec-3-2026-at-1am-est-dec-02-2026/",
-          "title": "SOL price on Dec 3, 2026 at 1am EST Crypto Prediction Market",
-          "publisher": "Robinhood",
+          "url": "https://cryptonews.net/news/ethereum/33838994/",
+          "title": "Ethereum Price Forecast as Whales Accumulate $35 Million in ETH: Bullish Signal?",
+          "publisher": "Cryptonews.net",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8lgwl1K2CeADKTK2M0P8OF6_TMxH5udnBRQE_GCqw-o4PLUwj1lpZxZPp5DY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ170DDLaXAzuAxqxYaVCFlr4SCEJy1_gCoe5RAr-zWQ66sK4KcdUHGe_Zdqw"
         },
         {
-          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/sol-price-on-dec-2-2026-at-3am-est-dec-02-2026/",
-          "title": "December 2, 2026: SOL price on Dec 2, 2026 at 3am EST Crypto Prediction Market",
-          "publisher": "Robinhood",
+          "url": "https://www.tradingview.com/news/invezz:12ffe3347094b:0-why-ethereum-s-26-november-crash-may-be-just-the-beginning/",
+          "title": "Why Ethereum's 26% November crash may be just the beginning",
+          "publisher": "TradingView",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcVF3P4CeeGMMfd7GEQcSYjCRSjLZt3d5CZUI9uCgf42sghe9hM-OfEoCi_5E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR0EfqytzCqgySr_yMtphNwPBuxdYAVlkDZjYGZhVGJpVcVGjkTvvW6NEpXbw"
         }
       ]
     },
@@ -82,8 +152,8 @@
       "published_at": "2026-12-03T07:10:00Z",
       "related_news_urls": [
         "https://seekingalpha.com/article/4973975-cloudflare-my-2027-cybersecurity-pick-rating-upgrade",
-        "https://www.tradingview.com/news/zacks:94891b50c094b:0-can-large-customer-growth-sustain-cloudflare-s-revenue-momentum/",
-        "https://kalkine.ca/news/general-news/top-5-cloud-and-technology-stocks-rising-cloudflare-nysenet-palo-alto-networks-nasdaqpanw-and-more"
+        "https://kalkine.ca/news/general-news/top-5-cloud-and-technology-stocks-rising-cloudflare-nysenet-palo-alto-networks-nasdaqpanw-and-more",
+        "https://www.theglobeandmail.com/investing/markets/stocks/NET/pressreleases/9062550/cloudflare-rubrik-okta-tenable-and-a10-networks-stocks-trade-up-what-you-need-to-know/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzY-L9zav0Cj0qnwE1Sx7owjEvVE1N7nYqrQbgUxdeuEucU2CHK-CpYr3YAuE",
       "image_credit": "Seeking Alpha",
@@ -96,18 +166,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzY-L9zav0Cj0qnwE1Sx7owjEvVE1N7nYqrQbgUxdeuEucU2CHK-CpYr3YAuE"
         },
         {
-          "url": "https://www.tradingview.com/news/zacks:94891b50c094b:0-can-large-customer-growth-sustain-cloudflare-s-revenue-momentum/",
-          "title": "Can Large-Customer Growth Sustain Cloudflare's Revenue Momentum?",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
-        },
-        {
           "url": "https://kalkine.ca/news/general-news/top-5-cloud-and-technology-stocks-rising-cloudflare-nysenet-palo-alto-networks-nasdaqpanw-and-more",
           "title": "Top 5 Cloud and Technology Stocks Rising: Cloudflare (NYSE:NET), Palo Alto Networks (NASDAQ:PANW) and More",
           "publisher": "kalkine.ca",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkg6R-y5eIsYppyAZGTUBH5uH_H3El37CV99YQBbBxtYarT5DMXGd_AwM_7oE"
+        },
+        {
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NET/pressreleases/9062550/cloudflare-rubrik-okta-tenable-and-a10-networks-stocks-trade-up-what-you-need-to-know/",
+          "title": "Cloudflare, Rubrik, Okta, Tenable, and A10 Networks stocks trade up, what you need to know",
+          "publisher": "The Globe and Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Jkwt0ZjHYY341_Z3pMwyOQXYY7QkRd7PV4JIShQTj1_lFfTEhfxSBkxasq4"
         }
       ]
     },
@@ -117,8 +187,8 @@
       "published_at": "2026-12-03T07:10:00Z",
       "related_news_urls": [
         "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
-        "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
-        "https://sports.yahoo.com/mma/article/ian-machado-garry-bristles-at-dana-whites-ufc-330-criticism-just-speak-positively-about-the-people-that-are-under-your-promotion-220849937.html"
+        "https://sports.yahoo.com/mma/article/ian-machado-garry-bristles-at-dana-whites-ufc-330-criticism-just-speak-positively-about-the-people-that-are-under-your-promotion-220849937.html",
+        "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQINsb_S2sBff6NninAOnzcR1dd0rRTgiwaN_eXn_rlkfw-dMXhQEpIrrZz1dc",
       "image_credit": "UFC.com",
@@ -131,18 +201,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQINsb_S2sBff6NninAOnzcR1dd0rRTgiwaN_eXn_rlkfw-dMXhQEpIrrZz1dc"
         },
         {
-          "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
-          "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQquNBcXDNjdmxIJ9_zPG_ALRwPVU5e4Qs5RkGEVmwjkm0xX2VcIlF3wlWle5o"
-        },
-        {
           "url": "https://sports.yahoo.com/mma/article/ian-machado-garry-bristles-at-dana-whites-ufc-330-criticism-just-speak-positively-about-the-people-that-are-under-your-promotion-220849937.html",
           "title": "Ian Machado Garry bristles at Dana White's UFC 330 criticism: 'Just speak positively about the people that are under your promotion'",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbusbSge5J6rwYlKMomLxMfC-pLhMoUTsqV_DLnHNJ8o0haHUMtL-v1k2KjyU"
+        },
+        {
+          "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+          "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQquNBcXDNjdmxIJ9_zPG_ALRwPVU5e4Qs5RkGEVmwjkm0xX2VcIlF3wlWle5o"
         }
       ]
     },
@@ -183,7 +253,7 @@
     },
     {
       "query": "dawn of war 4",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-03T06:40:00Z",
       "related_news_urls": [
         "https://www.warhammer-community.com/en-gb/articles/dmqftfms/win-a-gaming-pc-with-warhammer-and-dawn-of-war-iv/",
@@ -217,37 +287,37 @@
       ]
     },
     {
-      "query": "riot",
-      "approx_searches": "100+",
-      "published_at": "2026-12-03T06:30:00Z",
+      "query": "vin diesel",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-03T06:40:00Z",
       "related_news_urls": [
-        "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-1/",
-        "https://mobalytics.gg/tft/guides/set-19-release-date",
-        "https://www.polygon.com/teamfight-tactics-tft-set-19-prismatic-tours-release-time/"
+        "https://www.nytimes.com/2026/12/01/style/michael-caine-style-fashion.html",
+        "https://people.com/vin-diesel-pays-tribute-friend-michael-caine-12292325",
+        "https://www.washingtonpost.com/nation/2026/12/01/michael-caines-greatest-role-when-he-sang-danced-with-muppets/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTd2auJW7zpO29HXNBJEJuBq1-SfTetqO68g_ALopJZFYckm2WMhFUBh96hLHE",
-      "image_credit": "Teamfight Tactics",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSau2FvFQEp20ErtGtjr26cNhpvqE1d_mVEbDO3BmCZn_nsYeVtCTYKJwROy10",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-1/",
-          "title": "Teamfight Tactics patch 19.1",
-          "publisher": "Teamfight Tactics",
+          "url": "https://www.nytimes.com/2026/12/01/style/michael-caine-style-fashion.html",
+          "title": "In Praise of Michael Caine’s Sharp Style",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTd2auJW7zpO29HXNBJEJuBq1-SfTetqO68g_ALopJZFYckm2WMhFUBh96hLHE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSau2FvFQEp20ErtGtjr26cNhpvqE1d_mVEbDO3BmCZn_nsYeVtCTYKJwROy10"
         },
         {
-          "url": "https://mobalytics.gg/tft/guides/set-19-release-date",
-          "title": "TFT Set 19 Release Date and Launch Times",
-          "publisher": "Mobalytics",
+          "url": "https://people.com/vin-diesel-pays-tribute-friend-michael-caine-12292325",
+          "title": "Vin Diesel Pays Tribute to ‘the Man Who Called Me Son,’ His Late Friend and Costar Michael Caine",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqi5pefMGWKsT3qrQBOvuHH1xTnEhOZNputJI8nfJzoZxP93AaVIK_QMVgPCM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-NcOK0NQ1GHGhNI3HYg0ylPvrcm5_v2DpcGqUW982TKpTjGeqSS_uIcaJKek"
         },
         {
-          "url": "https://www.polygon.com/teamfight-tactics-tft-set-19-prismatic-tours-release-time/",
-          "title": "What time does Teamfight Tactics Set 19 'Prismatic Tours' release?",
-          "publisher": "Polygon.com",
+          "url": "https://www.washingtonpost.com/nation/2026/12/01/michael-caines-greatest-role-when-he-sang-danced-with-muppets/",
+          "title": "Michael Caine’s greatest role? When he sang and danced with Muppets.",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0pQVYaPfqL1DJoqClqOaBaBLF-8kY-irRWRf5xYA8VpHy_Gt8OBkm0GmW46Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GoV2jELVJ1ZrlrL9cpNpK6PwXBhx5Vqa7FU3x2UNOShg7uRm6NBTauIWmMg"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "Forbes",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-BbCyOm9u6Jl-BxAOHWi__oRlrxW76rkxru4FmtF_tHLiUuyTYS16I0cI668"
-        }
-      ]
-    },
-    {
-      "query": "ghost ship fire",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T06:20:00Z",
-      "related_news_urls": [
-        "https://www.kron4.com/news/bay-area/what-happened-after-oaklands-ghost-ship-fire/",
-        "https://abc7news.com/post/ghost-ship-memorials-10th-anniversary-deadly-fire-killed-36-people-oakland-warehouse/20087098/",
-        "https://www.sfchronicle.com/bayarea/article/ghost-ship-fire-oakland-22514830.php"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5n_puwh-ZmfwWSc0V_xIqXqufEMSn-f7pOEcnd2HgguQ6JdeWlwPHlgIRs2Y",
-      "image_credit": "KRON4",
-      "news": [
-        {
-          "url": "https://www.kron4.com/news/bay-area/what-happened-after-oaklands-ghost-ship-fire/",
-          "title": "What happened after Oakland’s Ghost Ship fire?",
-          "publisher": "KRON4",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5n_puwh-ZmfwWSc0V_xIqXqufEMSn-f7pOEcnd2HgguQ6JdeWlwPHlgIRs2Y"
-        },
-        {
-          "url": "https://abc7news.com/post/ghost-ship-memorials-10th-anniversary-deadly-fire-killed-36-people-oakland-warehouse/20087098/",
-          "title": "Ghost Ship memorials on 10th anniversary of deadly fire killed 36 people at Oakland warehouse",
-          "publisher": "ABC7 Bay Area",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfYuqXBBrjtyRreeLIcC0Gx3sFuxbttGI5djURYB_jiTfvDLiQsKG8bJCM8Wo"
-        },
-        {
-          "url": "https://www.sfchronicle.com/bayarea/article/ghost-ship-fire-oakland-22514830.php",
-          "title": "Oakland flagged 32 warehouses after Ghost Ship. A decade later, what’s happened to them?",
-          "publisher": "San Francisco Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyFSgVnjAi5XsBT72ka50Sc2Cwtty5hlQ4SU6IxGCaQSMURfLCk-n1CeAMLjc"
-        }
-      ]
-    },
-    {
-      "query": "why is bitcoin dropping",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T06:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
-        "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-        "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
-          "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
-        },
-        {
-          "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-          "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-          "publisher": "The Block",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXUKyqBxNRjnQITj-7Aq7ibQ0v0kO0FKrkskczWd_TQ77esf189Sl1YvSkki8"
-        },
-        {
-          "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-          "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-          "publisher": "Decrypt",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZf0oe0FHV9p7b8blLrLCWIY2VyW7tlshsmxLLg3uORzWF1ZbgsfliMCjI9Jk"
         }
       ]
     }
