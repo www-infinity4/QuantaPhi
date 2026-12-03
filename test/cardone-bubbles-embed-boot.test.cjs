@@ -32,6 +32,7 @@ test('recognized speech cannot erase an in-progress typed message',()=>{
  assert.match(ai,/if\(embedded\)\{toggle\(!showing\);return\}/);
 });
 
+
 test('public specialist ignores background transcripts even within a conversation window',()=>{
  const sandbox={};sandbox.window=sandbox;
  vm.runInNewContext(fs.readFileSync('bubbles-voice-gate.js','utf8'),sandbox);

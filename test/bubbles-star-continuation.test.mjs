@@ -16,6 +16,8 @@ test('explicit star or short continue request resumes saved owner work, never ar
  assert.match(send,/module\.continueSavedWork/);
  assert.match(send,/bubbles-star-continuation\.mjs\?v=20261104-owner-continue2/,'new owner continuation module must not reuse an earlier cached implementation');
  assert.match(send,/ownerHeaders:verifiedOwnerHeaders/);
+ assert.match(send,/nativeSpeechReply=spokenResult/);
+ assert.match(send,/Runner requested\./);
  assert.match(send,/Checking ChatGPT\./);
 });
 test('most recent signed owner tickets come first; exclude completed and security holds',()=>{
