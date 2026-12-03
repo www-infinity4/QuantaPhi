@@ -51,3 +51,19 @@ test('post-merge Oracle carousel keeps Avatar AI and private Nuance Discovery on
  assert.match(html,/nuance-discovery-card\.mjs/,'owner Nuance script remains wired');
  assert.match(html,/avatar-ai-card\.css/,'public Avatar prompt card remains styled');
 });
+
+test('entrance song uses the official visible YouTube player with audible autoplay requested',()=>{
+ const html=read('index.html');
+ assert.match(html,/id="quantaEntranceVideo"/);
+ assert.match(html,/https:\/\/www\.youtube\.com\/embed\/vabnZ9-ex7o\?autoplay=1&amp;controls=1&amp;playsinline=1/);
+ assert.match(html,/allow="autoplay; encrypted-media; fullscreen; picture-in-picture"/);
+ assert.doesNotMatch(html.match(/<iframe id="quantaEntranceVideo"[^>]*>/)?.[0]||'',/mute=1|loading="lazy"/);
+});
+test('one Oracle deck directly follows the compact radio region and the Identity Shield stays pinned before the other cards',()=>{
+ const html=read('index.html'),deck=read('oracle-card-deck.js');
+ const radio=html.indexOf('src="/quick-infinity-radio.js'),viewer=html.indexOf('id="oracleCardDeck"'),shield=html.indexOf('id="identityShieldQuickCard"'),other=html.indexOf('id="walmartShoppingCard"');
+ assert.ok(radio>=0&&viewer>radio&&shield>viewer&&other>shield);
+ assert.equal((html.match(/id="oracleCardDeck"/g)||[]).length,1);
+ assert.equal((html.match(/id="identityShieldQuickCard"/g)||[]).length,1);
+ assert.ok(deck.includes("id!=='identityShieldQuickCard'"),'pinned shield must never be reparented into rotating deck');
+});
