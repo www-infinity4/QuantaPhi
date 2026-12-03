@@ -2398,7 +2398,7 @@ cloudDelete.addEventListener('click',async()=>{
   return;
  }
  try{
-  await longMemory.clear({cloudToo:true});
+  await longMemory.deleteCloudBackup();
   cloudChat=false;cloudToggle.checked=false;cloudDelete.hidden=true;
   deletePhrase.value='';cloudDelete.disabled=true;advancedDeletion.open=false;
   save(CLOUD_MEMORY_KEY,false);
