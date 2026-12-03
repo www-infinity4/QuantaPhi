@@ -71,7 +71,10 @@ async function lookup(card,query){
 }
 export function mountPremiumCard(card){
  const article=make('article','iqc-card premium-card');if(card.dining)article.classList.add('denver-dining-card');article.dataset.sourceId=card.id;article.dataset.sourceName=card.name;article.dataset.sourceReady='true';article.dataset.official=card.official;article.dataset.sourceCategory=card.category;article.dataset.sourceQuery=card.query;article.style.setProperty('--premium-accent',card.color);
- const header=make('header','premium-heading');header.append(make('p','iqc-kind',card.category+' · INFINITY 2026®'),make('h2','',card.name));
+ const header=make('header','premium-heading');
+ header.dataset.heroQuality='editorial-no-placeholder';
+ header.append(make('p','iqc-kind',card.category+' · INFINITY 2026®'),make('h2','',card.name));
+ if(card.category==='Restaurants')header.append(make('p','premium-heading-subtitle','Official offers and featured food · fresh source results below'));
  const identity=make('a','premium-origin',new URL(card.official).hostname);identity.href=card.official;identity.target='_blank';identity.rel='noopener noreferrer';header.append(identity);
  const browse=make('a','premium-browse-source',card.dining?'Visit official restaurant ↗':'Explore '+card.name+' listings ↗');browse.href=card.official;browse.target='_blank';browse.rel='noopener noreferrer';header.append(browse);
  const form=make('form','premium-search');const label=make('label','',card.id==='nasa-library'?'Explore the NASA image collection':'Search '+card.name);
