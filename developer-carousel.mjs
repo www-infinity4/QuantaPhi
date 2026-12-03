@@ -2,7 +2,7 @@
  * Picture-first individual cards; original connected creators expand IN the card.
  * The creator DOM/iframe is mounted once, so unsent inputs survive card rotation.
  */
-import {BUILDER_CARDS,nextDeveloperCardIndex} from './developer-carousel-core.mjs';
+import {BUILDER_CARDS,nextDeveloperCardIndex} from './developer-carousel-core.mjs?v=20261203-owner-card1';
 import {mountDeveloperDiscovery} from './developer-discovery.mjs?v=20261108-index-picker1';
 import {buildOwnerDeveloperCard} from './owner-developer-card.mjs';
 const root=document.getElementById('developerCarousel');
