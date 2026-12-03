@@ -55,9 +55,10 @@ function mountCard(fetchData){
   getElementById:()=>root,
   createElement(tag){const node=new Element(tag);nodes.push(node);return node;}
  });
- vm.runInNewContext(read('x-twitter-card.mjs').replace('export function','function'),{
+ vm.runInNewContext(read('x-twitter-card.mjs').replaceAll('export function','function'),{
   document,
-  window:{QuantaCloudConnection:{resolveDeviceToken:async()=> 'sq_'+'a'.repeat(32)}},
+  window:{location:{search:''},QuantaCloudConnection:{resolveDeviceToken:async()=> 'sq_'+'a'.repeat(32)}},
+  URLSearchParams,
   fetch:async url=>{
    const {pathname,search}=new URL(url);
    const path=pathname+search;
@@ -76,6 +77,7 @@ function mountCard(fetchData){
   requests,document,poll,
   show(visible){intersection?.([{isIntersecting:visible,intersectionRatio:visible?1:0}]);},
   click(label){nodes.find(node=>node.tag==='button'&&node.textContent===label).dispatchEvent(new Event('click'));},
+  inputPost(value){nodes.find(node=>node.placeholder==='Paste an X post URL or post ID').value=value;},
   timeline:()=>nodes.find(node=>node.className==='xt-timeline')
  };
 }
@@ -126,4 +128,48 @@ test('the hidden X widget does not start reads or refresh live Spaces',async()=>
  card.poll();
  await flush();
  assert.equal(card.requests.length,first+2);
+});
+
+test('switching to an empty single-post view supersedes a pending feed read',async()=>{
+ const pending=Promise.withResolvers();
+ const card=mountCard(path=>path==='/v1/x/account'?connected:pending.promise);
+ card.show(true);
+ await flush();
+ card.click('One post');
+ pending.resolve({posts:[post('Old feed result')]});
+ await flush();
+ assert.equal(card.requests.length,2);
+ assert.match(card.timeline().children[0].textContent,/Paste a post URL/);
+});
+
+test('a newer single-post request replaces a pending post result',async()=>{
+ const pending=Promise.withResolvers();
+ const card=mountCard(path=>{
+  if(path==='/v1/x/account')return connected;
+  if(path.includes('id=111'))return pending.promise;
+  if(path.includes('id=222'))return {post:post('New post')};
+  return {posts:[]};
+ });
+ card.show(true);
+ await flush();
+ card.inputPost('111');
+ card.click('Read this post');
+ await flush();
+ card.inputPost('222');
+ card.click('Read this post');
+ pending.resolve({post:post('Old post')});
+ await flush();
+ assert.match(card.requests.at(-1),/id=222/);
+ assert.equal(card.timeline().children[0].children[1].textContent,'New post');
+});
+
+test('X post reader accepts genuine status URLs and IDs, rejects unrelated and invalid links',async()=>{
+ const {parseXPostId}=await import('../x-twitter-card.mjs');
+ for(const value of ['1888777666555444333','https://x.com/SomeUser/status/1888777666555444333','https://twitter.com/SomeUser/status/1888777666555444333?s=20'])
+  assert.equal(parseXPostId(value),'1888777666555444333');
+ for(const invalid of ['https://evil.example/SomeUser/status/1888777666555444333','https://x.com/i/spaces/1888777666555444333','https://x.com/SomeUser/status/abc','https://x.com/SomeUser/status/1888777666555444333/extra',''])assert.equal(parseXPostId(invalid),null);
+ const card=read('x-twitter-card.mjs');
+ assert.ok(card.includes('/v1/x/post?id='));
+ assert.ok(card.includes('Read this post'));
+ assert.ok(card.includes('One post'));
 });
