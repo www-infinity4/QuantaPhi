@@ -32,6 +32,10 @@ for(const width of [320,360])test('school, daycare and babysitter photos rotate 
   return {
    width:rect.width,right:rect.right,left:rect.left,
    next:el.querySelector('.ec-button').getBoundingClientRect().height,
+   credits:[...el.querySelectorAll('.ec-credit-link')].map(link=>{
+    const target=link.getBoundingClientRect();
+    return {height:target.height,width:target.width};
+   }),
    viewport:innerWidth,
    overflow
   };
@@ -41,5 +45,10 @@ for(const width of [320,360])test('school, daycare and babysitter photos rotate 
  expect(metrics.right).toBeLessThanOrEqual(metrics.viewport+1);
  expect(metrics.overflow).toEqual([]);
  expect(metrics.next).toBeGreaterThanOrEqual(48);
+ expect(metrics.credits).toHaveLength(2);
+ for(const target of metrics.credits){
+  expect(target.height).toBeGreaterThanOrEqual(48);
+  expect(target.width).toBeGreaterThanOrEqual(48);
+ }
  await expect(card.getByText('These are visual examples, not verified local providers or child-care recommendations.',{exact:false})).toBeVisible();
 });

@@ -42,3 +42,18 @@ Each visual displays a visible creator, original-source link and license link. T
 - Checks authored: `test/education-care-card.test.mjs` and `test/education-care-card.browser.spec.mjs`, wired into existing interactive-card CI. Passing CI not yet claimed.
 - No uploaded child photo is copied, mirrored, scraped, published, or analyzed for identity. No extra child profiles, private metadata or cross-card behavioral tracking. No payment or provider endorsement.
 - Independent review, merge, actual Cloudflare deployment, live browser, real photo delivery and physical Android acceptance remain distinct unverified stages.
+
+## Backlog repair continuation · 2026-12-03
+
+Second documented source session, `resume_features`, based on PR #1994 head
+`401cd0a6074e2cdd1c6893d47072710a3e933646`. No coordinator lease or fence was
+acquired; those values remain null. The creator and license links had only the
+caption's line-height as their touch area. Give both links 48px minimum width
+and height with padding, and extend the existing 320px/360px browser acceptance
+to measure both actual link boxes. Asset/rights records and content are unchanged.
+
+Focused Node checks pass 3/3. The existing browser regression was extended;
+local Chromium is unavailable, so no executed browser pass is claimed. Next:
+exact-head hosted browser/Node CI and independent review, then the owner's
+authorized guarded source merge. Overall acceptance remains estimated 55%;
+deployment and physical Android acceptance are still unverified.
