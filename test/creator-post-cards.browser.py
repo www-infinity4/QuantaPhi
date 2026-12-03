@@ -335,10 +335,10 @@ def run():
                             return new Promise(resolve=>{ window.releaseCreatorRefresh=()=>resolve(new Response('',{status:503})); });
                         }
                         if(String(url).includes('channel=UCbbbbbbbbbbbbbbbbbbbbbb')){
-                            return Promise.resolve(new Response(JSON.stringify({
+                            return new Promise(resolve=>{ window.releaseAddedChannel=()=>resolve(new Response(JSON.stringify({
                                 ok:true,channelId:'UCbbbbbbbbbbbbbbbbbbbbbb',source:'YouTube public uploads RSS',
                                 videos:[{videoId:'abcdefghijk',title:'Delayed channel upload',sourceUrl:'https://www.youtube.com/watch?v=abcdefghijk',publishedAt:null}]
-                            }),{status:200,headers:{'Content-Type':'application/json'}}));
+                            }),{status:200,headers:{'Content-Type':'application/json'}})); });
                         }
                         return originalFetch(url,options);
                     };
@@ -350,9 +350,30 @@ def run():
                 race_mix=race_page.locator('.youtube-creator-mixed-card')
                 race_mix.get_by_role('textbox',name='Add channel or video').fill('https://www.youtube.com/channel/UCbbbbbbbbbbbbbbbbbbbbbb')
                 race_mix.get_by_role('button',name='Add channel or video').click()
+                race_page.wait_for_function('typeof window.releaseAddedChannel === "function"')
+                race_mix.get_by_role('button',name='Play in card').first.click()
+                expect(race_mix.locator('iframe')).to_have_count(1)
+                race_page.evaluate('window.releaseAddedChannel()')
+                race_page.wait_for_timeout(100)
+                expect(race_mix.locator('iframe')).to_have_count(1)
+                first_src=race_mix.locator('iframe').get_attribute('src')
+                race_mix.get_by_role('button',name='Play in card').nth(1).click()
+                expect(race_mix.locator('iframe')).to_have_count(1)
+                assert race_mix.locator('iframe').get_attribute('src')!=first_src
+                race_mix.get_by_role('button',name='Stop playback').filter(visible=True).click()
                 race_mix.get_by_role('combobox',name='Filter by video channel').select_option('UCbbbbbbbbbbbbbbbbbbbbbb')
                 expect(race_mix).to_contain_text('Delayed channel upload')
+                race_page.evaluate("""async () => {
+                    document.querySelector('.youtube-creator-mixed-card').remove();
+                    const root=document.createElement('div');root.id='second-creator-card';document.body.append(root);
+                    const {mountMixedCreatorCard}=await import('/youtube-creator-mixed-card.mjs');
+                    mountMixedCreatorCard(root,{youtubeMixedFeed:true});
+                }""")
+                second_mix=race_page.locator('#second-creator-card .youtube-creator-mixed-card')
+                second_mix.get_by_role('button',name='Play in card').first.click()
                 race_page.evaluate('window.releaseCreatorRefresh()')
+                race_page.wait_for_timeout(100)
+                expect(second_mix.locator('iframe')).to_have_count(1)
                 race_page.close()
                 checks.append(f'{width}px: channel added during refresh loads its uploads')
 

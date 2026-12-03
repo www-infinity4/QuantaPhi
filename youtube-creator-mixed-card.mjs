@@ -45,7 +45,7 @@ export function mountMixedCreatorCard(root,card){
  panel.append(title,info,controls,status,feed,more,add,addStatus,channelsBox);
  root.append(panel);
 
- let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false;
+ let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false,pendingPaint=false;
  const live=new Map();
  const channels=()=>{
   const found=[...CREATOR_CHANNELS];
@@ -97,7 +97,8 @@ export function mountMixedCreatorCard(root,card){
   select.value=filter;
  }
  function paint(){
-  stopPlayer();
+  pendingPaint=false;
+  if(frame&&panel.contains(frame))stopPlayer();
   const chs=channels();setChannelFilter(chs);
   channelsBox.replaceChildren();
   for(const channel of chs)channelsBox.append(anchor('Full '+channel.name+' videos on YouTube',
@@ -136,7 +137,7 @@ export function mountMixedCreatorCard(root,card){
     iframe.allow='accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share';
     iframe.allowFullscreen=true;iframe.style.width='100%';
     playback.append(iframe);frame=iframe;stop.hidden=false;
-    frameStop=()=>{playback.replaceChildren();stop.hidden=true;};
+    frameStop=()=>{playback.replaceChildren();stop.hidden=true;if(pendingPaint)queueMicrotask(paintWhenIdle);};
    }),stop,anchor('Original video',video.sourceUrl));
    item.append(image,heading,original,actions,playback);feed.append(item);
   }
@@ -155,10 +156,15 @@ export function mountMixedCreatorCard(root,card){
    live.set(channel.key,rows);
   }catch{/* Preserve reviewed links and report partial availability. */}
  }
+ function paintWhenIdle(){
+  if(!panel.isConnected)return;
+  if(frame&&panel.contains(frame)){pendingPaint=true;return}
+  paint();
+ }
  async function refresh(){
   if(busy)return;busy=true;paint();
   const list=channels();await Promise.all(list.map(fetchLatest));
-  busy=false;paint();
+  busy=false;paintWhenIdle();
  }
  select.addEventListener('change',()=>{filter=select.value;visible=BATCH;paint()});
  search.addEventListener('input',()=>{query=search.value.trim().toLocaleLowerCase();visible=BATCH;paint()});
@@ -184,7 +190,7 @@ export function mountMixedCreatorCard(root,card){
     parsed.type==='channel'?'Recent uploads will be checked from YouTube.':'Video link appears in the mixed feed.');
   if(parsed.type==='channel'){
    const channel=channels().find(c=>c.channelId===parsed.channelId);
-   if(channel)void fetchLatest(channel).then(paint);
+   if(channel)void fetchLatest(channel).then(paintWhenIdle);
   }
  });
  paint();void refresh();return true;
