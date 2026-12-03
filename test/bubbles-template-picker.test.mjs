@@ -36,7 +36,7 @@ test('Bubbles main composer exposes Add Template without removing normal chat or
  assert.match(ui,/templateLibraryPanel\.hidden=true/);
  assert.match(ui,/input\.value=prompt/);
  const html=readFileSync(new URL('../bubbles.html',import.meta.url),'utf8');
- assert.match(html,/bubbles-ai\.js\?v=20261109-template-library1/);
+ assert.match(html,/bubbles-ai\.js\?v=20261203-template-direct1/);
 });
 
 test('template picker refuses to truncate existing owner drafts',()=>{
@@ -51,7 +51,7 @@ test('remote template source paths reject query strings and control characters',
  }
 });
 test('all first-party website and Android entrypoints request the new Bubbles template build',()=>{
- const current='/bubbles-ai.js?v=20261109-template-library1';
+ const current='/bubbles-ai.js?v=20261203-template-direct1';
  for(const file of ['index.html','bubbles.html','bubbles/index.html','bubbles-chrome.html']){
   const html=readFileSync(new URL('../'+file,import.meta.url),'utf8');
   assert.ok(html.includes(current),file+' missing the current Bubbles script revision');

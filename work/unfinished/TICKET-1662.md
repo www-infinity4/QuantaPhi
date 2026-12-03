@@ -6,15 +6,15 @@ source_requests:
 state: review_pending
 dot: "🟡"
 progress_percent: 65
-progress_basis: "Estimated: source, CLI, tests, owner-context hook and first CI pass; review, merge, live adapter and phone validation remain."
-sessions_spent: 1
-sessions_remaining_estimate: "2-4 verified development/review sessions, provider data import separately unknown"
+progress_basis: "Estimated: source, CLI, tests and owner-context hook exist; fresh exact-head CI, independent review, merge, deployment and signed-in phone acceptance remain."
+sessions_spent: 3
+sessions_remaining_estimate: "unknown; independent review and live acceptance remain"
 agent: "ChatGPT assisted engineering session; no claimed coordinator lease"
 lease_id: null
 lease_expires_at: null
 task_session_id: null
 fence: null
-last_observed_at_utc: "2026-11-04T05:19:02Z"
+last_observed_at_utc: "2026-12-03T22:49:23Z"
 repo: "www-infinity4/QuantaPhi"
 branch: "bubbles-reusable-build-library-1662"
 head_sha: null
@@ -26,8 +26,8 @@ ci:
 merged: false
 deployed: false
 live_verified: false
-blocker: "Independent review and signed-in Bubbles source-read/phone readback still outstanding"
-next_action: "Inspect follow-up exact-head CI for PR #1663, then obtain independent review"
+blocker: "Fresh exact-head CI and independent review, deployment and signed-in Bubbles phone readback remain outstanding"
+next_action: "Inspect exact-head CI for PR #1663, then obtain independent review"
 ---
 
 # Bubbles reusable Build Library — session checkpoint
@@ -80,3 +80,9 @@ No active owner-agent coordinator lease was verified or claimed. Do not overwrit
 - Main advanced to `6d3a5e5985d2c549525ec247e776b4e4dd6e5c2c` via merged #1321, modifying six color role definitions in `bubbles-ai.js` after #1663's exact-head 79/79 green suite. The earlier PR branch lacks these newer definitions; replacing main chat with its older copy would regress the color brain.
 - Reconciliation: two-parent merge of #1663 head `e82bbbf8e39d52348aaf5dcc06ef755ec4157dae` and newer main `6d3a5e5985d2c549525ec247e776b4e4dd6e5c2c`. Base is the complete current main tree. Overlay only the existing PR's changed files by exact tree blob SHA; compose `bubbles-ai.js` from newer main, adding the minimal template planner + Add Template picker block. Keep newer role prompts unchanged.
 - Added regression to test the six signed role definitions alongside Add Template. Earlier feature head lacked all six by exact source inspection. Verify merged head with complete CI, independent GitHub approval, permitted merge, Cloudflare edge and signed Android separately. No owner token, wallet, Cloudflare or deployment changes.
+
+## Reconcile later main (2026-12-03 UTC)
+
+- Reconciled PR head `e874586961b3676c1f41f51632ab39c9992f8f5f` with main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`, preserving the newer direct-engineering, sign-in and credit guards and the source-backed template picker. All four entrypoints use a fresh shared Bubbles script revision; the homepage otherwise retains main's script blocks.
+- Local Node syntax checks and the focused template, discovery, auto-update, live-bits, sign-in, website and unfinished-ledger regressions passed 112/112. These tests are not exact-head GitHub Actions or live acceptance.
+- No coordinator lease claimed. Independent approval, PR merge, deployment and signed-in Android acceptance remain separate, unverified gates. Inspect exact-head CI before requesting independent review.
