@@ -81,5 +81,15 @@ test('shared studio requires professional landscape hero assets and provides a u
  assert.match(builder,/naturalHeight<675/);
  assert.match(form,/Professional card artwork standard/);
  assert.match(form,/qcpImageQualityStatus/);
+ assert.match(form,/id="qcpRights"/);
+ assert.match(builder,/chosenSource&&!rightsCheckbox\?\.checked/);
  assert.match(standard,/image-ready/);
+});
+test('TV guide and newer creator artwork paths both remain available',()=>{
+ const experience=read('quanta-card-experience.mjs');
+ const source=read('source-quick-cards.mjs');
+ assert.match(experience,/if\(card\.id==='tv-guide'\)/);
+ assert.match(experience,/else if\(card\.creatorId&&card\.image\)/);
+ assert.match(source,/\.\.\.CREATOR_SOURCES/);
+ assert.match(source,/\.\.\.MOTORCYCLE_SOURCES/);
 });
