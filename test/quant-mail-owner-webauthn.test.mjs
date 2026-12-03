@@ -276,6 +276,34 @@ test('route accepts only public GET status without Origin while failing closed f
  assert.equal(attack.status,403);
 });
 
+test('merged router binds enrollment and administrator step-up to the verified wallet identity',async()=>{
+ const token='sq_'+'A'.repeat(32),calls=[];
+ let subject=walletSubject,adminVerified=false;
+ const mergedEnv={...env,BOT_WALLET:{fetch:async(url)=>{
+  calls.push(url);
+  if(url.endsWith('/identity'))return Response.json({ok:true,user:{id:subject}});
+  if(url.endsWith('/passkey-owner'))return Response.json({ok:true,ownerVerified:true,adminVerified,userId:subject});
+  throw Error('unexpected_wallet_route');
+ }}};
+ const resolve=()=>assert.fail('passkeys must not resolve an OAuth connection');
+ const begin=()=>handleConnections(request('/register/begin',{alias:'owner.test@quantaphi.org'},{token}),mergedEnv,resolve);
+ assert.equal((await json(await begin())).ok,true);
+ subject='another-wallet';
+ assert.equal((await json(await begin())).status,403);
+ subject=walletSubject;
+ const login=()=>handleConnections(request('/login/finish',{
+  alias:'admin.test@quantaphi.org',attemptId:'attempt',credential:{id:'credential',type:'public-key',response:{}}
+ },{token}),mergedEnv,resolve);
+ assert.equal((await json(await login())).status,403);
+ adminVerified=true;
+ assert.equal((await login()).status,200);
+ assert.deepEqual(calls,[
+  'https://wallet.internal/v1/wallet/identity','https://wallet.internal/v1/wallet/identity',
+  'https://wallet.internal/v1/wallet/identity','https://wallet.internal/v1/wallet/passkey-owner',
+  'https://wallet.internal/v1/wallet/identity','https://wallet.internal/v1/wallet/passkey-owner'
+ ]);
+});
+
 test('one-time owner enrollment challenges cannot be replayed or stolen by a different subject',async()=>{
  const p=make();
  const first=await p.beginRegistration({subject:walletSubject,alias:'owner.test@quantaphi.org'});
