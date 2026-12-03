@@ -190,7 +190,7 @@ export class AccountConnections {
     this.trackHandoff(saved,null,onComplete);
     return true;
   }
-  async connect(provider,actions,onComplete) {
+  async connect(provider,actions,onComplete,options={}) {
     if(this.pending||oauthOwners.has(this.root))
       throw Error('Finish the current sign-in window first.');
     oauthOwners.set(this.root,this);
@@ -200,7 +200,7 @@ export class AccountConnections {
     // Navigate the initiating browser directly. Android Chrome/PWA/WebView must
     // never receive an empty popup while /start is resolving asynchronously.
     // The callback resumes from this tab's sealed short-lived session state.
-    const sameWindow=Boolean(this.root.location?.assign&&this.root.sessionStorage);
+    const sameWindow=options.preferPopup===true?false:Boolean(this.root.location?.assign&&this.root.sessionStorage);
     let popup=null;
     try{
     if(!sameWindow){

@@ -1,3 +1,5 @@
+import {mountInfinityCopilotCard} from './infinity-copilot-card.mjs';
+import {mountGitProductionCards} from './git-production-cards.mjs';
 import {createCardArtwork,mountCardTools} from './quanta-card-experience.mjs?v=20261102-cardimages1';
 import {findDiscovery} from './quanta-feed-catalog.mjs';
 import {mountOfficialViewer} from './quanta-official-viewer.mjs';
@@ -29,7 +31,7 @@ export const QUICK_CARD_SOURCES=Object.freeze([
  source('avatar-ai','Avatar AI','AI · Personal context','Carry your Avatar AI prompt into ChatGPT','https://chatgpt.com/','https://chatgpt.com/','Help the visitor copy or drag a reusable starter prompt into their own ChatGPT account, where only authorized memories and connected sources can be used.','Public suggestion, not account sync, automatic chat scanning, an autonomous agent, or a paid subscription. The visitor chooses when to paste and send.'),
  source('gemini','Google Gemini','AI · Planning','Ask Gemini first through Bubbles','https://gemini.google.com/','https://gemini.google.com/','Gemini offers the first research/engineering plan. Independently check model advice before acting.','Use the real Gemini API only with verified Bubbles owner access, or continue in the official Gemini app.'),
  source('claude','Anthropic Claude','AI · Review','Review the Gemini plan with Claude','https://claude.ai/','https://claude.ai/','Claude independently reviews proposed changes, tests and possible hazards; no generated text is execution authorization.','The card can ask Bubbles for an authenticated Anthropic API response, if configured; otherwise use the official Claude interface.'),
- source('copilot','GitHub Copilot','AI · Coding','Review work with GitHub Copilot','https://github.com/copilot','https://github.com/copilot/agents','GitHub Copilot cloud agent can work on appropriately enabled repositories through approved GitHub issues and PRs.','Open the official GitHub Copilot interface. This card does not inherit private repository permissions or claim a direct Copilot chat API.'), 
+ source('copilot','GitHub Copilot','AI · Coding','Build and review PRs inside Infinity','https://github.com/copilot','https://github.com/copilot/agents','GitHub Copilot cloud agent can work on appropriately enabled repositories through approved GitHub issues and PRs.','Open the official GitHub Copilot interface. This card does not inherit private repository permissions or claim a direct Copilot chat API.'),
  source('microsoft-ai-builder','Microsoft AI · Bubbles Builder','AI · Engineering','Build from your Microsoft AI examples','https://github.com/microsoft/AI','https://github.com/www-infinity4/AI3','Use the owner Microsoft AI example fork as read-only reference. Keep the same job in QuantaPhi #1912 and route authorized changes through the existing signed Moltnook runner, persistent checkpoint, exact-head tests and independent review.','This fork contains samples, not an installed Microsoft Agent Framework. No automatic publishing, no paid API, no inherited GitHub login and no independent writer permissions.',{secondUrl:'https://github.com/www-infinity4/AI3',secondLabel:'Your Microsoft AI fork'}),
  source('x','X / Grok','Social','Trends, posts and Grok','https://x.com/','https://x.com/explore','Explore verified public X posts, native embeds and the separate Grok product only when allowed.','Open the X Explore interface. Post streams and Grok need supported provider authorization.',{secondUrl:'https://x.com/i/grok',secondLabel:'Open Grok'}),
  source('reddit','Reddit','Community','Popular communities and discussions','https://www.reddit.com/','https://www.reddit.com/r/popular/','Find relevant communities and explain posts only from explicitly permitted Reddit sources.','Open Reddit popular. Commercial reuse and embedding require provider permission; no unlicensed card feed.',{extraControls:[{label:'Open Reddit',href:'https://www.reddit.com/',icon:'link'}]}), 
@@ -205,11 +207,8 @@ function mountGeminiTools(root){
 function askAiTools(root,card){
  if(!['gemini','claude','copilot'].includes(card.id))return;
  const area=el('div','iqc-ask-ai');
+ if(card.id==='copilot')return;
  if(card.id==='gemini'){mountGeminiTools(area);root.append(area);return;}
- if(card.id==='copilot'){
-  area.append(el('p','iqc-muted','Copilot runs through GitHub’s own agent interface, with repository permission and a reviewable PR. No silent issue assignment.'));
-  root.append(area);return;
- }
  if(card.id==='gemini'){
   // Sign into QuantaPhi with Google using the same wallet-bound connector as Bubbles.
   // Never present this as a Gemini website session or an API quota grant.
@@ -282,10 +281,11 @@ function starterCard(card){
  if(card.id!=='google'&&card.id!=='bing')item.append(el('p','iqc-kind',card.kind));
  const tools=el('div','iqc-inline-tools');mountCardTools(tools,card);item.append(tools);
  if(card.id==='chatgpt')mountOfficialViewer(item,card.id);
+ if(card.id==='copilot')mountInfinityCopilotCard(item);
  if(card.id==='avatar-ai')mountAvatarAiCard(item);
  askAiTools(item,card);
  // Search cards are already complete with their own actual search fields.
- if(!['google','bing'].includes(card.id)){
+ if(!['google','bing','copilot'].includes(card.id)){
   const actions=el('div','iqc-actions');
   actions.append(link(card.id==='avatar-ai'?'Open ChatGPT · prompt destination':'Official '+card.name+' website',card.official));
   if(card.id==='microsoft-ai-builder'){
@@ -299,7 +299,9 @@ function mountShelf(){
  const host=document.getElementById('siteQuickCards');if(!host)return;
  host.replaceChildren();
  host.append(el('p','iqc-kind','INFINITY 2026® · INTERACTIVE SOURCE TOOLS'),el('h2','','Discover, watch, search, research and create'),el('p','iqc-muted','Use the feature on each card. Provider-owned accounts and copyrighted catalogs remain with their original services.'));
- const cards=el('div','iqc-grid');for(const p of ACTIVE_SOURCE_CARDS.filter(isPublicSourceCard))cards.append(starterCard(p));host.append(cards);
+ const cards=el('div','iqc-grid');for(const p of ACTIVE_SOURCE_CARDS.filter(isPublicSourceCard))cards.append(starterCard(p));
+ mountGitProductionCards(cards,mountCardTools);
+ host.append(cards);
  // The Oracle viewer discovers each original source article as an individual
  // swipeable card, never a single 15-item link shelf.
  window.dispatchEvent(new Event('quantaphi:source-cards-ready'));
@@ -324,9 +326,10 @@ function mountDetail(){
  host.append(el('p','iqc-kind','INFINITY 2026® · SOURCE EXPERIENCE'),createCardArtwork(card),el('h1','',card.name),el('h2','',card.feature));
  const tools=el('div','iqc-tools');mountCardTools(tools,card);host.append(tools);
  if(card.id==='chatgpt')mountOfficialViewer(host,card.id);
+ if(card.id==='copilot')mountInfinityCopilotCard(host);
  if(card.id==='avatar-ai')mountAvatarAiCard(host);
  askAiTools(host,card);
- const actions=el('div','iqc-actions');if(card.id==='starmaker'){const studio=link('Search songs + record your voice in QuantaPhi ↗','/studio/','iqc-primary');studio.target='_self';actions.append(studio);const mini=link('Try portable interactive card ↗','/starmaker-embed.html','iqc-primary');mini.target='_self';actions.append(mini)}actions.append(link(card.id==='avatar-ai'?'Open ChatGPT · prompt destination':'Visit original '+card.name+' ↗',card.official));if(card.secondUrl)actions.append(link(card.secondLabel||'Another official service ↗',card.secondUrl));host.append(actions);
+ const actions=el('div','iqc-actions');if(card.id==='starmaker'){const studio=link('Search songs + record your voice in QuantaPhi ↗','/studio/','iqc-primary');studio.target='_self';actions.append(studio);const mini=link('Try portable interactive card ↗','/starmaker-embed.html','iqc-primary');mini.target='_self';actions.append(mini)}if(card.id!=='copilot')actions.append(link(card.id==='avatar-ai'?'Open ChatGPT · prompt destination':'Visit original '+card.name+' ↗',card.official));if(card.secondUrl)actions.append(link(card.secondLabel||'Another official service ↗',card.secondUrl));host.append(actions);
  const about=el('section','iqc-feature');
  if(card.id==='avatar-ai'){
   about.append(el('h3','','Start your partial Avatar AI in ChatGPT'),

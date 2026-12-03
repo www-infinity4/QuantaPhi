@@ -485,6 +485,11 @@ export function mountCardTools(root,card){
   mountCardActions(root,card,{showSearch:false});
   return;
  }
+ if(id==='copilot'){
+  // A dedicated authenticated in-card Copilot builder is mounted by the source renderer.
+  // Do not add a fake website search or iframe.
+  mountCardActions(root,card,{showSearch:false});return;
+ }
  if(mountMotorcycleQuickCard(root,card)){
   mountCardActions(root,card,{showSearch:false});
   return;
