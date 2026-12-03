@@ -46,6 +46,7 @@ export async function verifySessionCatalog(archive,expectedHead){
 }
 export async function appendSession(archive,spec){
  if(spec?.consent!==true)throw Error('explicit consent required');
+ archive=structuredClone(archive);
  const rows=archiveRecords(archive),selected=selection(spec,rows);
  const current=archive.sessionCatalog;
  const previous=current?await verifySessionCatalog(archive):ZERO;
