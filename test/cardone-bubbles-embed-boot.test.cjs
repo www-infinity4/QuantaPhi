@@ -36,7 +36,7 @@ test('specialist iframe loads the versioned Bubbles scripts',()=>{
  assert.match(embed,/iframe\.src=ORIGIN\+'\/bubbles\.html\?'/);
  assert.match(embed,/quantaphi:bubbles:size/);
  assert.match(bubblePage,/bubbles-voice-gate\.js\?v=20261023-cardone-wake1/);
- assert.match(bubblePage,/bubbles-ai\.js\?v=20261203-brain-receipts1/);
+ assert.match(bubblePage,/bubbles-ai\.js\?v=20261203-brain-wallet-receipts1/);
 });
 
 test('public specialist ignores background transcripts even within a conversation window',()=>{

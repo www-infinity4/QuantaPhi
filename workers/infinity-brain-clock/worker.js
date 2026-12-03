@@ -13,7 +13,7 @@ import {triageBacklog} from './autopilot-triage.mjs';
 import {AGENT_SKILLS} from './agent-skills.mjs';
 import {checkOwnerRunnerRequest,runnerDispatchReceipt,submitApprovedBridgeWork} from './runner-request.mjs';
 import {phoneTool} from './phone-tool.mjs';
-import {githubOperation,directGithubAgent,validateRepository,suggestRepositories} from './direct-github.mjs';
+import {githubOperation,directGithubAgent,directGithubCriteria,validateRepository,suggestRepositories} from './direct-github.mjs';
 import {connectGithubCredential,githubEnvironment,githubCredentialStatus} from './github-credential.mjs';
 import {planCloudflareToken,confirmCloudflareToken,inspectCloudflareTokenManager} from './cloudflare-token-broker.mjs';
 import {planOAuthClient,confirmOAuthClient} from './cloudflare-oauth-bootstrap.mjs';
@@ -1150,11 +1150,15 @@ export class BrainClock extends DurableObject{
    }
    if(await repositoryIsLocked(this.ctx.storage,repository,Date.now()))return {existing:{ok:false,status:'blocked',error:'repository_job_running',repository}};
    let bitContext=null;
-   if(this.env.BUBBLE_BITS_ENABLED==='1'){
-    const {resolveBitContext}=await import('./iteration-credit.mjs');
-    bitContext=await resolveBitContext(this.ctx.storage,this.env,body);
+   if(this.env.BUBBLE_BITS_ENABLED==='1'&&typeof body.request==='string'){
+    try{
+     const {resolveBitContext,deriveDirectGithubBitContext}=await import('./iteration-credit.mjs');
+     const verified=await resolveBitContext(this.ctx.storage,this.env,body);
+     bitContext=await deriveDirectGithubBitContext(verified,this.env,body,directGithubCriteria(body),body.requestId);
+    }catch{/* Credit context is optional to the direct GitHub operation. */}
    }
-   const record={ok:true,status:'working',repository,action:body.action,requestId:body.requestId,receipts:[],bitContext,startedAt:new Date().toISOString()};
+   const record={ok:true,status:'working',repository,action:body.action,requestId:body.requestId,
+    sessionId:body.sessionId,receipts:[],bitContext,startedAt:new Date().toISOString()};
    await this.ctx.storage.put(key,record);
    await this.ctx.storage.put(leaseKey,{leaseUntil:Date.now()+10*60*1000,directRequestId:body.requestId,status:'direct_bubbles'});
    return {record};
@@ -1199,9 +1203,6 @@ export class BrainClock extends DurableObject{
    // separate. Receipt identifiers must exist even when wallet minting is OFF.
    // The credit helper returns only non-spendable context_unavailable in that case.
    let iteration=null;
-   // The owner hash must be present for a tenant-specific, deterministic
-   // receipt. In isolated/no-owner test runtimes, do not import the Bit
-   // subsystem or fabricate an identity/receipt.
    if(/^[a-f0-9]{64}$/.test(this.env.WRITER_OWNER_HASH||'')){
     const {githubIteration}=await import('./iteration-credit.mjs');
     iteration=await githubIteration(this.env,record,receipt,operation,record.receipts.length);
@@ -1212,6 +1213,7 @@ export class BrainClock extends DurableObject{
     metadata.criteriaKey=record.bitContext?.criteriaKey;
     if(this.env.BUBBLE_BITS_ENABLED==='1'&&iteration.credit)metadata.bitCredit=iteration.credit;
    }
+   if(metadata.receipt?.id&&record.receipts.some(item=>item.receipt?.id===metadata.receipt.id))return;
    const next={...record,receipts:[...record.receipts,metadata]};
    // Persist the receipt and retry outbox in one atomic durable multi-put.
    // Do not mutate the caller's record before success: its error handler
@@ -1221,12 +1223,14 @@ export class BrainClock extends DurableObject{
     await this.ctx.storage.put({[key]:next,[retryKey]:{recordKey:key,receiptId:metadata.receipt.id,retryAfter:0}});
     record.receipts=next.receipts;
     const {deliverBitCredit}=await import('./iteration-credit.mjs');
-    metadata.bit=await deliverBitCredit(this.env,{receipt:metadata.receipt,credit:metadata.bitCredit});
-    await this.ctx.storage.put(key,record);
-    if(metadata.bit.status==='credited'){
-     await this.ctx.storage.put('bit-credit-proof:'+metadata.receipt.id,metadata.bit);
-     await this.ctx.storage.delete(retryKey);
-    }
+    try{
+     metadata.bit=await deliverBitCredit(this.env,{receipt:metadata.receipt,credit:metadata.bitCredit});
+     await this.ctx.storage.put(key,record);
+     if(metadata.bit.status==='credited'){
+      await this.ctx.storage.put('bit-credit-proof:'+metadata.receipt.id,metadata.bit);
+      await this.ctx.storage.delete(retryKey);
+     }
+    }catch{/* Delivery can retry without blocking GitHub work. */}
    }else{
     await this.ctx.storage.put(key,next);
     record.receipts=next.receipts;

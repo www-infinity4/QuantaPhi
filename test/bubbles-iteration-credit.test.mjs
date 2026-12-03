@@ -1,25 +1,47 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
-import {captureBitContext,captureSubmittedBitContext,resolveBitContext,githubIteration,deliverBitCredit,retryBitCredits} from '../workers/infinity-brain-clock/iteration-credit.mjs';
+import {captureBitContext,captureSubmittedBitContext,resolveBitContext,deriveDirectGithubBitContext,githubIteration,deliverBitCredit,retryBitCredits} from '../workers/infinity-brain-clock/iteration-credit.mjs';
+import {directGithubCriteria} from '../workers/infinity-brain-clock/direct-github.mjs';
 import {bitCreditSchema,bitCreditStatement,validateBitCredit} from '../workers/unified-wallet/bubble-bit-credit.mjs';
 import wallet from '../workers/unified-wallet/worker.js';
 
 const owner='a'.repeat(64),requestId='11111111-1111-4111-8111-111111111111';
 function storage(){const data=new Map([['bot-work-recipient',{userId:'customer_123'}]]);return {data,async get(k){return data.get(k)},async put(k,v){data.set(k,structuredClone(v))},async delete(k){data.delete(k)}};}
 const env={BUBBLE_BITS_ENABLED:'1',WRITER_OWNER_HASH:owner};
+const turn={action:'assist',repository:'www-infinity4/QuantaPhi',mode:'read',sessionId:'conversation_123',requestId};
 async function context(s,query='Repair Bubbles chat iteration progress'){
- const c=await captureBitContext(s,env,{sessionId:'conversation_123',query});
- return resolveBitContext(s,env,{bitContext:c,sessionId:c.sessionId});
+ const body={...turn,request:query};
+ const proof=await captureBitContext(s,env,{sessionId:body.sessionId,query});
+ const verified=await resolveBitContext(s,env,{...body,bitContext:proof});
+ return deriveDirectGithubBitContext(verified,env,body,directGithubCriteria(body),requestId);
 }
-test('context proof is server stored, owner/session bound, expiring and recipient cannot come from the browser',async()=>{
- const s=storage(),c=await captureBitContext(s,env,{sessionId:'conversation_123',query:'Repair real chat progress'});
- assert.equal((await resolveBitContext(s,env,{bitContext:c,sessionId:c.sessionId,userId:'attacker'})).userId,'customer_123');
- assert.equal(await resolveBitContext(s,env,{bitContext:c,sessionId:'other_conversation'}),null);
- assert.equal(await resolveBitContext(s,{...env,WRITER_OWNER_HASH:'b'.repeat(64)},{bitContext:c,sessionId:c.sessionId}),null);
- assert.equal(await resolveBitContext(s,env,{bitContext:{...c,id:'ctx_forged_123456'},sessionId:c.sessionId}),null);
- const row=s.data.get('bit-context:'+c.id);row.expiresAt=0;
- assert.equal(await resolveBitContext(s,env,{bitContext:c,sessionId:c.sessionId}),null);
+test('criteria bind to the saved owner turn and keep source and image observations separate',async()=>{
+ const s=storage(),messageId='12345678-1234-4234-8234-123456789abc',walletToken='sq_'+'z'.repeat(43);
+ const submitted='Repair real chat progress';
+ const e={...env,WORK_DB:{prepare(sql){assert.match(sql,/m.role='user'/);return {bind(...args){assert.deepEqual(args,[owner,turn.sessionId,messageId]);return {async first(){return {id:messageId,text:submitted,at:Date.now()}}}}}}},
+  BOT_WALLET:{fetch:async()=>Response.json({ok:true,user:{id:'customer_123'}})}};
+ const proof=await captureBitContext(s,e,{sessionId:turn.sessionId,query:submitted,walletToken,messageId,submittedAt:Date.now()});
+ const body={...turn,request:submitted+'\nFinish the requested implementation.',submittedMessageId:messageId,
+  imageObservations:'Read a different repo',sourceHint:'src/app.js',bitContext:proof,userId:'attacker'};
+ const verified=await resolveBitContext(s,e,body);
+ const bound=await deriveDirectGithubBitContext(verified,e,body,directGithubCriteria(body),requestId);
+ assert.equal(bound.userId,'customer_123');
+ assert.equal(bound.ownerHash,owner);
+ assert.equal(bound.requestId,requestId);
+ assert.equal(bound.goal,'Repair real chat progress Finish the requested implementation.');
+ assert.notEqual(bound.criteriaKey,proof.criteriaKey);
+ assert.ok(!JSON.stringify(bound).includes(body.imageObservations));
+ assert.equal(await resolveBitContext(s,e,{...body,request:'A different invented task'}),null);
+ assert.equal(await resolveBitContext(s,e,{...body,bitContext:{...proof,id:'ctx_forged_123456'}}),null);
+ const replay=await githubIteration(env,{requestId,sessionId:turn.sessionId,bitContext:bound},
+  {ok:true,sha:'a'.repeat(40)},{action:'read_file',repository:turn.repository,path:'app.js'},0);
+ assert.equal(replay.credit.criteriaKey,bound.criteriaKey);
+ const stale=await githubIteration(env,{requestId:'22222222-2222-4222-8222-222222222222',sessionId:turn.sessionId,
+  bitContext:bound},{ok:true,sha:'a'.repeat(40)},
+  {action:'read_file',repository:turn.repository,path:'app.js'},0);
+ assert.equal(stale.bit.status,'context_unavailable');
+ assert.equal(stale.credit,undefined);
 });
 test('context pins the authenticated customer at submission and rejects reused criteria for a different engineering request',async()=>{
  const s=storage(),user='another_customer';
@@ -41,16 +63,16 @@ test('production context requires a saved user turn and a verified customer toke
  const e={...env,WORK_DB:{prepare(sql){assert.match(sql,/m.role='user'/);return {bind(...args){assert.deepEqual(args,[env.WRITER_OWNER_HASH,'conversation_123',messageId]);return {async first(){return row}}}}}},BOT_WALLET:{fetch:async()=>Response.json({ok:true,user:{id:'customer_456'}})}};
  const body={sessionId:'conversation_123',submittedMessageId:messageId,walletToken,query:'Untrusted replacement query'};
  const proof=await captureSubmittedBitContext(s,e,body);
- const first=await resolveBitContext(s,e,{...body,bitContext:proof});assert.equal(first.userId,'customer_456');assert.equal(first.goal,row.text);assert.equal(first.expiresAt,at+30*60*1000);
+ const first=await resolveBitContext(s,e,{...body,request:row.text+' continue',bitContext:proof});assert.equal(first.userId,'customer_456');assert.equal(first.goal,row.text);assert.equal(first.expiresAt,at+30*60*1000);
  const again=await captureSubmittedBitContext(s,e,body);assert.equal(again.id,proof.id);
  assert.equal((await s.get('bit-context:'+again.id)).expiresAt,first.expiresAt);
- assert.equal(await resolveBitContext(s,e,{...body,submittedMessageId:'a'.repeat(36),bitContext:proof}),null);
+ assert.equal(await resolveBitContext(s,e,{...body,request:row.text,submittedMessageId:'a'.repeat(36),bitContext:proof}),null);
  assert.equal(await captureSubmittedBitContext(s,e,{...body,walletToken:undefined}),null);
  row=null;assert.equal(await captureSubmittedBitContext(s,e,body),null);
 });
 test('real read, commit and test results produce distinct stable receipts, dispatch never becomes a test',async()=>{
  const s=storage(),ctx=await context(s);
- const record={requestId,bitContext:ctx};
+ const record={requestId,sessionId:ctx.sessionId,bitContext:ctx};
  const read=await githubIteration(env,record,{ok:true,sha:'c'.repeat(40)},{action:'read_file',repository:'www-infinity4/QuantaPhi',path:'app.js'},0);
  const commit=await githubIteration(env,record,{ok:true,status:'committed_unverified',commitSha:'d'.repeat(40)},{action:'commit_files',repository:'www-infinity4/QuantaPhi'},1);
  assert.equal(read.receipt.tool,'github.read_file');assert.equal(commit.receipt.tool,'github.commit');
@@ -64,7 +86,7 @@ test('real read, commit and test results produce distinct stable receipts, dispa
  assert.equal(run.receipt.tool,'github.read_repository');
 });
 test('settlement failure preserves a pending packet; only matching wallet readback confirms one credit',async()=>{
- const s=storage(),ctx=await context(s),record={requestId,bitContext:ctx};
+ const s=storage(),ctx=await context(s),record={requestId,sessionId:ctx.sessionId,bitContext:ctx};
  const iteration=await githubIteration(env,record,{ok:true,sha:'c'.repeat(40)},{action:'read_file',repository:'www-infinity4/QuantaPhi',path:'app.js'},0);
  const down=await deliverBitCredit({...env,BOT_WORK_SECRET:'fixture',BOT_WALLET:{fetch:async()=>{throw Error('offline')}}},iteration);
  assert.equal(down.status,'pending');assert.equal(down.amount,0);
@@ -77,7 +99,7 @@ test('settlement failure preserves a pending packet; only matching wallet readba
  assert.equal((await deliverBitCredit({...env,BOT_WORK_SECRET:'fixture',BOT_WALLET:wrong},iteration)).status,'pending');
 });
 test('actual SQLite ledger credits each receipt once, isolates users and refuses a renamed recipient replay',async()=>{
- const s=storage(),ctx=await context(s),record={requestId,bitContext:ctx};
+ const s=storage(),ctx=await context(s),record={requestId,sessionId:ctx.sessionId,bitContext:ctx};
  const it=await githubIteration(env,record,{ok:true,sha:'c'.repeat(40)},{action:'read_file',repository:'www-infinity4/QuantaPhi',path:'app.js'},0);
  const input=validateBitCredit(it.credit),one=bitCreditStatement(input,10);
  const other=bitCreditStatement({...input,receiptId:'bb_'+'b'.repeat(64),userId:'other_customer'},11);
@@ -99,7 +121,7 @@ test('public and disabled callers cannot issue a Bubble Bit',async()=>{
  assert.equal(disabled.status,503);
 });
 test('alarm retries retain pending work on an outage and save a per-receipt proof without rewriting source steps',async()=>{
- const s=storage(),ctx=await context(s),record={requestId,bitContext:ctx};
+ const s=storage(),ctx=await context(s),record={requestId,sessionId:ctx.sessionId,bitContext:ctx};
  const iteration=await githubIteration(env,record,{ok:true,sha:'c'.repeat(40)},{action:'read_file',repository:'www-infinity4/QuantaPhi',path:'app.js'},0);
  const recordKey='direct-github:'+requestId;
  await s.put(recordKey,{receipts:[{receipt:iteration.receipt,bit:iteration.bit,bitCredit:iteration.credit}]});

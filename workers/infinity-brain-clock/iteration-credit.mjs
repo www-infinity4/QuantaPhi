@@ -35,11 +35,22 @@ export async function resolveBitContext(storage,env,body){
  if(env.BUBBLE_BITS_ENABLED!=='1'||!id(body?.bitContext?.id)||!id(body.sessionId))return null;
  const ctx=await storage.get('bit-context:'+body.bitContext.id);
  if(!ctx||ctx.ownerHash!==env.WRITER_OWNER_HASH||ctx.sessionId!==body.sessionId||ctx.criteriaKey!==body.bitContext.criteriaKey||ctx.expiresAt<=Date.now()||!(typeof ctx.userId==='string'&&ctx.userId.length>0&&ctx.userId.length<=200))return null;
- if(ctx.messageId&&body.submittedMessageId!==ctx.messageId)return null;
+ if(ctx.messageId){
+  if(body.submittedMessageId!==ctx.messageId||!env.WORK_DB||typeof body.request!=='string')return null;
+  const message=await env.WORK_DB.prepare("SELECT m.text FROM bubbles_session_messages s JOIN bubbles_messages m ON m.owner=s.owner AND m.id=s.message_id WHERE s.owner=?1 AND s.session_id=?2 AND m.id=?3 AND m.role='user'").bind(env.WRITER_OWNER_HASH,body.sessionId,ctx.messageId).first();
+  if(typeof message?.text!=='string'||!body.request.startsWith(message.text))return null;
+ }
  // Production contexts already reference a saved user turn. The execution
  // request may add conversation context (for example, "continue that repair").
  if(!ctx.messageId&&body.action==='assist'&&(typeof body.request!=='string'||await hash(body.request.trim())!==ctx.criteriaKey))return null;
  return ctx;
+}
+export async function deriveDirectGithubBitContext(ctx,env,body,criteria,requestId){
+ if(!ctx||ctx.ownerHash!==env.WRITER_OWNER_HASH||ctx.sessionId!==body.sessionId||
+    !/^[a-f0-9-]{36}$/i.test(requestId||'')||!criteria?.request)return null;
+ const criteriaKey=await hash(JSON.stringify([ctx.criteriaKey,body.repository,body.mode,
+  criteria.request,criteria.sourceHint,await hash(criteria.imageObservations)]));
+ return {...ctx,requestId,criteriaKey,goal:description(criteria.request)};
 }
 export async function githubIteration(env,record,result,operation,index){
  if(!result?.ok||result.exists===false||!Number.isSafeInteger(index)||index<0||
@@ -67,6 +78,8 @@ export async function githubIteration(env,record,result,operation,index){
  const receipt={id:receiptId,tool,status:'complete'};
  const ctx=record.bitContext;
  if(!ctx||!['github.read_file','github.read_repository','github.search','github.commit','github.workflow_checks'].includes(tool))return {receipt,bit:{status:'context_unavailable',amount:0}};
+ if(ctx.requestId!==record.requestId||ctx.ownerHash!==env.WRITER_OWNER_HASH||ctx.sessionId!==record.sessionId)
+  return {receipt,bit:{status:'context_unavailable',amount:0}};
  const packet={version:1,source:'brain_direct_github_v1',asset:'BUBBLE_BIT',receiptId,userId:ctx.userId,
   sessionId:ctx.sessionId,criteriaKey:ctx.criteriaKey,contextId:ctx.id,tool,
   goal:ctx.goal,summary:tool+' completed for '+String(operation.repository||'GitHub'),
