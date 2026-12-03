@@ -56,7 +56,7 @@ test('both popup opening handlers recheck the server rather than repaint the cac
  assert.match(js,/if\(!panel\.hidden\)refreshWalletOnOpen\(\)/);
  assert.match(js,/await window\.QuantaStarCoinCloud\?\.reconcile\?\.\(\)/);
  const html=fs.readFileSync('index.html','utf8');
- assert.match(html,/wallet-runtime\.js\?v=20261010-[^"']+/);
+ assert.match(html,/wallet-runtime\.js\?v=20261203-engineering-assets1/);
 });
 
 test('masked wallet IDs can share one authenticated StarQuest username without rejecting their balance',async()=>{
@@ -65,4 +65,23 @@ test('masked wallet IDs can share one authenticated StarQuest username without r
  assert.equal(result.starCoins,49);
  assert.equal(h.profile.tokens,49);
  assert.equal(h.calls.length,1);
+});
+
+test('the existing homepage wallet renders both verified engineering assets and never a fake zero',()=>{
+ const start=js.indexOf('  function engineeringAssetValues(');
+ const end=js.indexOf('  let engineeringAssetRead=',start);
+ assert.ok(start>=0&&end>start);
+ const values=vm.runInNewContext(js.slice(start,end)+'\nengineeringAssetValues');
+ const testCases=[
+  [{ok:true,user:{id:'owner-id',username:'owner'},gits:{available:true,balance:123},bubbleBits:{available:true,credited:8}},'owner',123,8],
+  [{ok:true,user:{id:'owner-id',username:'owner'},gits:{available:true,balance:0},bubbleBits:{available:true,credited:0}},'owner',0,0],
+  [{ok:true,user:{id:'owner-id',username:'owner'},gits:{available:false,balance:99},bubbleBits:{available:false,credited:99}},'owner',null,null],
+  [{ok:true,user:{id:'owner-id',username:'other'},gits:{available:true,balance:123},bubbleBits:{available:true,credited:8}},'owner',null,null],
+  [{ok:true,user:{id:'owner-id',username:'owner'},gits:{available:true,balance:'123'},bubbleBits:{available:true,credited:-1}},'owner',null,null],
+  [{ok:false,user:{id:'owner-id',username:'owner'},gits:{available:true,balance:123}},'owner',null,null]
+ ];
+ for(const [data,account,gits,bits] of testCases){const out=values(data,account);assert.equal(out.gits,gits);assert.equal(out.bits,bits)}
+ assert.match(js,/data-control-phi-wallet-gits/);
+ assert.match(js,/data-control-phi-wallet-bubble-bits/);
+ assert.match(js,/bubbles:bit-credit/);
 });
