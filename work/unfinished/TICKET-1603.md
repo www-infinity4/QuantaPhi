@@ -15,7 +15,7 @@ task_session_id: null
 repo: www-infinity4/QuantaPhi
 branch: feat/oracle-creative-media-1603-20261107
 last_observed_utc: "2026-12-03T08:32:29Z"
-tests: "PR #1792 integration ad6da1be9f572fbff72b2adf5d9f2f0367986f3d and subsequent review repairs: local artist radio 16/16, directory/story/catalog 43/43, integrated premium/adult browser 12/12, image studio and generator browser checks passed. Exact-head CI and live acceptance remain pending."
+tests: "PR #1792 integration ad6da1be9f572fbff72b2adf5d9f2f0367986f3d and subsequent review repairs: local artist radio 16/16, directory/story/catalog 43/43, integrated premium/adult browser 14/14, image studio and generator browser checks passed. Exact-head CI and live acceptance remain pending."
 merged: false
 deployed: false
 live_verified: false
@@ -478,4 +478,5 @@ next_action: "Inspect all required CI checks on the final PR head and return fai
 - **Artifact correction:** an intermediate progress commit inadvertently included browser test dependencies; `6ae6ba6083b7fb452282a5a09edfd72227a57c07` removes them and ignores generated `node_modules/` and `test-results/`. They are absent from the final tree.
 - **Status:** 🔴 source tested, scoped progress remains ~62% estimated (source/catalog/local tests done; independent review, exact-head CI, PR merge, deployment, external playback and physical Android acceptance pending). Three documented sessions for this PR subset, remaining unknown. Next action: inspect all required CI checks on the final PR head.
 - **Independent review:** identified four integration regressions: closed directory listings remained reachable, search could lose its original story, old lane card aliases failed, and two existing dispensary cards were omitted. Repairs restore the directory close lifecycle and hidden state, preserve search ownership, recognize legacy links, and derive static store cards from the existing 14-record catalog. Local focused directory/story/catalog checks passed 43/43; premium/adult browser tests passed 12/12, including new regressions. Independent re-review and exact-head CI remain pending.
+- **Re-review:** identified delayed home-reader relocation and the older `adult-store-*` feed aliases as additional cases; targeted repairs and browser tests address both, with 14/14 premium/adult browser cases passing. `test/pixie-quick-card.test.cjs` also fails its missing `data-oracle-spotlight` source assertion on both pre-merge branch and main, independently of this repair; it remains unresolved.
 - **Security scan:** CodeQL completed Actions and Python only, timing out on remaining languages. It reported missing workflow token permissions in `.github/workflows/phi-image-quality.yml`, unchanged from main; this existing finding remains open and is not a release approval.

@@ -85,6 +85,23 @@ test('legacy reader feed ID opens its original lane card',async({page})=>{
  await expect(page.locator('#ioc-realms .ioc-stage #infiniteBook')).toBeVisible({timeout:20000});
 });
 
+test('delayed reader initialization preserves the selected home card',async({page})=>{
+ await fixtures(page);
+ let release;const delayed=new Promise(resolve=>{release=resolve});
+ await page.route('**/infinite-book-catalog.json',async route=>{
+  const response=await route.fetch();await delayed;await route.fulfill({response});
+ });
+ await page.goto(base+'/?card=reads-realms',{waitUntil:'domcontentloaded'});
+ const reader=page.locator('#ioc-realms .ioc-stage #infiniteBook');
+ await expect(reader).toBeVisible({timeout:20000});
+ const catalog=page.waitForResponse(response=>response.url().includes('/infinite-book-catalog.json'));
+ release();
+ await catalog;
+ await expect(page.locator('#infiniteBook .ib-status')).toContainText('Reads & Realms',{timeout:20000});
+ await expect(reader).toBeVisible();
+ await expect(page.locator('#infiniteBook')).toHaveCount(1);
+});
+
 test('a shared original-tool link waits for its actual controls before spotlighting',async({page})=>{
  await fixtures(page);await page.goto(base+'/?card=phiStoryWriter',{waitUntil:'domcontentloaded'});
  await expect(page.locator('#ioc-creative #sw-idea')).toBeVisible({timeout:20000});

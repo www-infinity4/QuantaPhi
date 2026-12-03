@@ -38,6 +38,15 @@ for(const id of ['the-dab-alameda','the-dispensary-breckenridge']){
  });
 }
 
+test('legacy dispensary feed link selects its original card without bypassing the gate',async({page})=>{
+ await page.goto(base+'/?card=adult-store-the-dab-alameda',{waitUntil:'domcontentloaded'});
+ const lane=page.locator('#ioc-adult');
+ await expect(lane.getByRole('button',{name:'I am 21+ · View carousel'})).toBeVisible({timeout:20000});
+ await expect(lane.locator('.ioc-stage')).toBeHidden();
+ await lane.getByRole('button',{name:'I am 21+ · View carousel'}).click();
+ await expect(lane.locator('.ioc-stage #dispensary-the-dab-alameda')).toBeVisible();
+});
+
 test('21+ lifestyle Quick Card gates publisher links and rotates multi-source kits inside one card',async({page})=>{
  await page.goto(base+'/?card=infinityAdultContentCard',{waitUntil:'domcontentloaded'});
  const lane=page.locator('#ioc-adult');

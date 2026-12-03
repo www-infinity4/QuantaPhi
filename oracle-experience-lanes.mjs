@@ -132,7 +132,9 @@ function mountLane(parent,definition){
  const aliases={pixie:'pixieStoryCard','pixie-stories':'pixieStoryCard','reads-realms':'infiniteBook',
   'story-writer':'phiStoryWriter','image-builder':'phiMediaBuilder','group-story':'groupStoryBuild',
   'bruce-banner-weedmaps':'bruceBannerWeedmapsCard','adult-content-preferences':'infinityAdultContentCard'};
- const selectedIndex=definition.items.findIndex(item=>item.id===(aliases[directCard]||directCard)||'deck-'+item.id?.toLowerCase()===directCard);
+ const selectedIndex=definition.items.findIndex(item=>item.id===(aliases[directCard]||directCard)||
+  'deck-'+item.id?.toLowerCase()===directCard||
+  (item.id?.startsWith('dispensary-')&&'adult-store-'+item.id.slice('dispensary-'.length)===directCard));
  let index=Math.max(0,selectedIndex),marker=null,selected=null,unlocked=definition.id!=='adult';
  let pendingDirectory=definition.id==='adult'&&selectedIndex<0&&/^(?:deck-)?directory-store-/.test(directCard||'');
  function restore(){
@@ -194,9 +196,14 @@ function mountLane(parent,definition){
    e.preventDefault();index=nextCardIndex(index,e.key==='ArrowRight'?1:-1,definition.items.length);show();
   }
  });
- if(definition.id==='realms')window.addEventListener('quantaphi:new-search',()=>queueMicrotask(()=>{
-  if(definition.items[index]?.id==='infiniteBook'&&document.getElementById('infiniteBook')?.dataset.context==='home')show();
- }));
+ if(definition.id==='realms'){
+  new MutationObserver(()=>{
+   if(selected?.id==='infiniteBook'&&!stage.contains(selected)&&selected.dataset.context==='home')show();
+  }).observe(stage,{childList:true});
+  window.addEventListener('quantaphi:new-search',()=>queueMicrotask(()=>{
+   if(definition.items[index]?.id==='infiniteBook'&&document.getElementById('infiniteBook')?.dataset.context==='home')show();
+  }));
+ }
  return {refresh:()=>{if(unlocked&&!selected)show()},removeHiddenDirectory:()=>{
   const current=definition.items[index];
   definition.items=definition.items.filter(item=>!item.directory||!document.getElementById(item.id)?.hidden);
