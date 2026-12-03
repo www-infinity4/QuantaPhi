@@ -1,3 +1,27 @@
+---
+issue: 1015
+project: "Shop LC contextual sale Quick Cards"
+state: blocked
+dot: "🔵"
+progress_percent: 50
+progress_basis: "Estimated 5/10 source and release milestones staged; merchant approval, adapter, independent review and CI, release, and live acceptance remain."
+sessions_spent: 3
+sessions_remaining_estimate: unknown
+agent: "Copilot"
+lease_id: null
+fence: null
+lease_expires_at: null
+task_session_id: null
+repo: www-infinity4/QuantaPhi
+branch: feat/shoplc-contextual-sale-ads-20261107
+pr: 1825
+merged: false
+deployed: false
+live_verified: false
+blocker: "Merchant feed and media approval absent; independent review, exact-head CI and release acceptance remain pending."
+next_action: "Obtain and verify approved Shop LC product feed and promotional media rights before adapting or deploying."
+---
+
 # Shop LC contextual sale Quick Cards — Issue #1015
 - Canonical issue: https://github.com/www-infinity4/QuantaPhi/issues/1015
 - Draft PR: https://github.com/www-infinity4/QuantaPhi/pull/1825
@@ -12,4 +36,12 @@
 - CI history: initial test-first red run 42430557588; prior frontend exact-head focused green run 42430999631. New Cloudflare-worker test-first run 42434042436 failed as expected before source existed; updated code committed to PR #1825; current-head Actions status must be independently confirmed before advancement.
 - No merge or deployment authorized; PR remains draft and must not be promoted as a working advertising feed.
 - Next safe action: obtain Shop LC/Ascend product feed and promotional media rights, then map actual approved feed format to the staged D1 ingestion adapter; independently review/test, and only then configure/deploy Cloudflare Cron + service binding.
-- Sessions documented: 2 (this session 2026-11-07 CT). Next sessions estimate: unknown (merchant approval dependent).
+- Sessions documented before this repair: 2 (last 2026-11-07 CT). Next sessions estimate: unknown (merchant approval dependent).
+
+## 2026-12-03 UTC · integration repair session
+
+- Merged current main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` into the draft branch in `448f9fe1e4b1e02ac7766de5e901cb18a9dfb123`; this is not a merge of the PR into main.
+- CI runs 42434338555, 42434338104 and 42434338485 tested the earlier synthetic merge `59e6029cce8ed550720645effaf5710251201df7`. They failed respectively on missing ticket front matter, broken Shop LC JavaScript, and older main's artist-radio contracts. The complete artist-radio workflow passed locally after integration.
+- Repaired truncated price rendering and duplicate trailing source, matched the D1 fixture to the query's timestamp aliases, bounded a verified sale by the merchant-reported end time, and scheduled removal of expired rendered offers. The sale-expiry regression failed before its fix.
+- Local Node 22 checks: Shop LC 16/16, ledger 5/5, artist-radio 16/16, Quant events consent/identity/bridge suite 44/44. Exact-head GitHub Actions and independent review remain pending; these local results do not prove browser/Android acceptance or a live feed.
+- PR #1825 remains draft. Merchant feed and media rights, account-scoped preferences, independent acceptance, merge into main, deployment, cron readback and live-offer proof remain separate unresolved gates. No deployment, credits, spend or purchase occurred.

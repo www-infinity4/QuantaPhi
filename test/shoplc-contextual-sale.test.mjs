@@ -78,3 +78,47 @@ test('site worker serves only an approved bound service; no fallback to live TV 
  assert.match(site,/env\.SHOPLC_ADS\.fetch\(request\)/);
  assert.match(site,/shoplc_ads_service_not_configured/);
 });
+
+test('rendered sale is removed when its merchant expiry arrives',async()=>{
+ const names=['document','window','localStorage','fetch','setTimeout','clearTimeout','setInterval'];
+ const saved=names.map(name=>[name,Object.getOwnPropertyDescriptor(globalThis,name)]);
+ const originalNow=Date.now;
+ let now=at, timers=[];
+ class Element {
+  constructor(){this.children=[];this.dataset={};this.isConnected=true}
+  append(...children){for(const child of children){child.parent=this;this.children.push(child)}}
+  setAttribute(){}
+  addEventListener(){}
+  remove(){if(this.parent)this.parent.children=this.parent.children.filter(child=>child!==this)}
+  insertBefore(child){this.append(child)}
+  querySelector(){return this.children.find(child=>child.className==='shoplc-sale-mini')||null}
+ }
+ const card=new Element();card.dataset={sourceId:'shoplc-premium'};
+ try{
+  Date.now=()=>now;
+  globalThis.document={readyState:'complete',hidden:false,createElement:()=>new Element(),
+   querySelectorAll:()=>[card],querySelector:()=>card,addEventListener(){}};
+  globalThis.window={addEventListener(){}};
+  globalThis.localStorage={getItem:()=>null,setItem(){}};
+  globalThis.fetch=async()=>({ok:true,json:async()=>({rights:{provider:'Shop LC',
+   productFeedApproved:true,productImagesApproved:true},checkedAt:now,
+   items:[{...ring,expiresAt:now+60000,saleVerified:true}]})});
+  globalThis.setTimeout=(fn,delay)=>{const timer={fn,delay};timers.push(timer);return timer};
+  globalThis.clearTimeout=timer=>{timers=timers.filter(t=>t!==timer)};
+  globalThis.setInterval=()=>0;
+  await import('../shoplc-contextual-sale.mjs?expiry-test');
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.ok(card.querySelector());
+  const expiry=timers.find(timer=>timer.delay===60000);
+  assert.ok(expiry,'render schedules expiry');
+  now+=60000;
+  expiry.fn();
+  assert.equal(card.querySelector(),null);
+ }finally{
+  Date.now=originalNow;
+  for(const [name,descriptor] of saved){
+   if(descriptor)Object.defineProperty(globalThis,name,descriptor);
+   else delete globalThis[name];
+  }
+ }
+});

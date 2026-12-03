@@ -42,11 +42,16 @@ test('approved valid feed stores deterministic, current, deduplicated records in
  assert.equal(JSON.stringify(statements).includes('test-token-not-for-browser'),false);
 });
 test('fresh DB records are served only with a recent successful sync, no purchase or user identity',async()=>{
- const db={prepare(sql){return {bind(...args){return {async first(){return {synced_at:now}},async all(){return {results:[{...ring(),id:'product:8620442',checked_at:now,expires_at:now+720000}]}}}}}}};
+ const db={prepare(sql){return {bind(...args){return {async first(){return {synced_at:now}},async all(){return {results:[{...ring(),id:'product:8620442',checkedAt:now,expiresAt:now+720000}]}}}}}}};
  const r=await readPublishedProducts({...goodEnv,DB:db},now);
  assert.equal(r.status,200);const data=await r.json();
  assert.equal(data.rights.productImagesApproved,true);
  assert.equal(data.items[0].itemId,'product:8620442');
  assert.equal(data.items[0].purchaseVerified,false);
  assert.equal(JSON.stringify(data).includes('PARTNER_FEED_TOKEN'),false);
+});
+test('merchant sale claims expire no later than their reported end time',()=>{
+ const [item]=normalizePartnerProducts([{...ring(),saleVerified:true,saleEndsAt:now+60000}],now);
+ assert.equal(item.saleVerified,true);
+ assert.equal(item.expiresAt,now+60000);
 });

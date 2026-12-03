@@ -73,7 +73,7 @@ export function eligibleShopLcPlacements(items,context={},prefs={},now=Date.now(
 
 if(typeof document!=='undefined'&&typeof window!=='undefined'){
  let hiddenForSession=false;
- let products=[],lastFetch=0,loading=null;
+ let products=[],lastFetch=0,loading=null,expiryTimer=null;
  const selectedIndex=new WeakMap();
  const currentPrefs=()=>{try{return {hideShopLc:localStorage.getItem(PREF_KEY)==='1'}}catch{return {hideShopLc:hiddenForSession}}};
  const setHidden=value=>{
@@ -94,6 +94,9 @@ if(typeof document!=='undefined'&&typeof window!=='undefined'){
     [card.dataset.sourceName,card.dataset.sourceCategory].join(' '));
  });
  function render(){
+  clearTimeout(expiryTimer);
+  expiryTimer=null;
+  let nextExpiry=Infinity;
   const prefs=currentPrefs();
   for(const card of candidateCards()){
    const existing=card.querySelector(':scope > .shoplc-sale-mini');
@@ -103,6 +106,7 @@ if(typeof document!=='undefined'&&typeof window!=='undefined'){
    const index=(selectedIndex.get(card)||0)%Math.max(1,matches.length);
    const match=matches[index];
    if(!match&&!(prefs.hideShopLc&&card.dataset.sourceId==='shoplc-premium'))continue;
+   if(match)nextExpiry=Math.min(nextExpiry,match.expiresAt);
    const box=el('aside','shoplc-sale-mini');
    box.setAttribute('aria-label','Shop LC contextual product listing');
    if(prefs.hideShopLc){
@@ -121,7 +125,8 @@ if(typeof document!=='undefined'&&typeof window!=='undefined'){
     el('span','shoplc-sale-small','Item '+match.id.slice(8)+' · Feed checked '+new Date(match.checkedAt).toLocaleTimeString()),
     el('span','shoplc-sale-small',match.saleVerified?'Merchant-verified sale · confirm current terms at Shop LC.':
      'Current merchant listing · check sale terms at Shop LC.'),
-    el('span','shoplc-sale-small','Price: '+(match.price!==null?'
+    el('span','shoplc-sale-small','Price: '+(match.price!==null?'$'+match.price.toFixed(2):'at merchant checkout')+
+     (match.onAir?' · Merchant flagged on-air':'')+' · Availability can change.'));
    body.append(img,text);
    const actions=el('div','shoplc-sale-actions');
    const open=el('a','shoplc-sale-link','See exact listing');
@@ -139,6 +144,7 @@ if(typeof document!=='undefined'&&typeof window!=='undefined'){
    box.append(body,actions);
    card.insertBefore(box,card.children[1]||null);
   }
+  if(Number.isFinite(nextExpiry))expiryTimer=setTimeout(render,Math.max(1,nextExpiry-Date.now()));
  }
  async function refresh(){
   if(currentPrefs().hideShopLc){render();return}
@@ -167,56 +173,6 @@ if(typeof document!=='undefined'&&typeof window!=='undefined'){
     products=raw.slice(0,24).map(x=>normalizeShopLcItem(x,checkedAt)).filter(x=>
      x&&x.expiresAt>Date.now());
    }catch{products=[]}
-   finally{clearTimeout(timeout);lastFetch=Date.now();loading=null;render()}
-  })();
-  return loading;
- }
- window.addEventListener('quantaphi:switchboard-change',()=>{void refresh()});
- window.addEventListener('quantaphi:source-cards-ready',()=>{void refresh()});
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)void refresh()});
- setInterval(()=>{if(!document.hidden)void refresh()},REFRESH_MS);
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{void refresh()},{once:true});
- else void refresh();
-}
-+match.price.toFixed(2):'at merchant checkout')+
-     (match.onAir?' · Merchant flagged on-air':'')+' · Availability can change.'));
-   body.append(img,text);
-   const actions=el('div','shoplc-sale-actions');
-   const open=el('a','shoplc-sale-link','See exact listing');
-   open.href=match.href;open.target='_blank';open.rel='noopener noreferrer';
-   const hide=el('button','shoplc-sale-hide','Not for me');
-   hide.type='button';hide.addEventListener('click',()=>setHidden(true));
-   actions.append(open,hide);
-   box.append(body,actions);
-   card.insertBefore(box,card.children[1]||null);
-  }
- }
- async function refresh(){
-  if(currentPrefs().hideShopLc){render();return}
-  const active=document.querySelector('#oracleCardStage .iqc-card[data-source-id]');
-  if(!active)return;
-  const relevant=candidateCards().includes(active);
-  if(!relevant)return;
-  if(Date.now()-lastFetch<REFRESH_MS){render();return}
-  if(loading)return loading;
-  const controller=new AbortController();
-  const timeout=setTimeout(()=>controller.abort(),9000);
-  loading=(async()=>{
-   try{
-    const response=await fetch(SOURCE,{cache:'no-store',credentials:'omit',signal:controller.signal});
-    if(!response.ok)throw Error('Shop LC item lookup unavailable');
-    const data=await response.json();
-    // A valid source alone is insufficient; the merchant must authorize
-    // product-feed access AND public promotional media reuse.
-    if(data?.rights?.provider!=='Shop LC'||
-       data?.rights?.productFeedApproved!==true||
-       data?.rights?.productImagesApproved!==true)throw Error('merchant_rights_not_confirmed');
-    const latest=Array.isArray(data.items)?data.items[0]:data.item;
-    const checkedAt=Number(data.checkedAt);
-    if(!Number.isFinite(checkedAt)||checkedAt>Date.now()||
-       Date.now()-checkedAt>15*60000)throw Error('stale_merchant_offer');
-    product=normalizeShopLcItem(latest,checkedAt);
-   }catch{product=null}
    finally{clearTimeout(timeout);lastFetch=Date.now();loading=null;render()}
   })();
   return loading;

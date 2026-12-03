@@ -49,10 +49,12 @@ function normalizeRecord(raw,now){
  const category=/ring|gemstone|jewel|garnet|diamond|necklace|bracelet|earring|gold|platinum|tanzanite/.test(categoryText)?
   'jewelry':/furniture|cookware|kitchen|bedding|home/.test(categoryText)?
   'home':/fashion|dress|shoe|apparel|shirt/.test(categoryText)?'fashion':'other';
+ const saleEndsAt=Number(raw.saleEndsAt);
+ const saleVerified=raw.saleVerified===true&&Number.isFinite(saleEndsAt)&&saleEndsAt>now;
  return {id,itemId:id,productCode:code,title,href,image,price,
-  category,checkedAt:now,expiresAt:Math.min(expiresAt,now+MAX_AGE_MS),
+  category,checkedAt:now,expiresAt:Math.min(expiresAt,now+MAX_AGE_MS,saleVerified?saleEndsAt:Infinity),
   onAir:raw.onAir===true, // only provider-reported; never infer TV appearance
-  saleVerified:raw.saleVerified===true&&Number(raw.saleEndsAt)>now,
+  saleVerified,
   purchaseVerified:false};
 }
 export function normalizePartnerProducts(rows,now=Date.now()){
