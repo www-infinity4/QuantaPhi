@@ -104,6 +104,8 @@ test('semantic plans reject missing units, mismatched units and partially invent
   ['Calculate 10 and 22 picofarads.',call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),'resonance_values_not_grounded'],
   ['Calculate 10 microhenries and 22 picofarads.',call('resonance_calculate',{l:10,lUnit:'mH',c:22,cUnit:'pF'}),'resonance_parameters_mismatch'],
   ['Calculate 0.0000000001 H and 22 pF.',call('resonance_calculate',{l:0.0000000002,lUnit:'H',c:22,cUnit:'pF'}),'resonance_parameters_mismatch'],
+  ['Calculate 10 uH or 20 uH with 22 pF.',call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),'resonance_values_not_grounded'],
+  ['Calculate -10 uH with 22 pF.',call('resonance_calculate',{l:10,lUnit:'uH',c:22,cUnit:'pF'}),'resonance_values_not_grounded'],
   ['Is it chilly in Albia?',call('weather_current',{location:'Albia, Iowa'}),'weather_location_not_grounded'],
   ['Find information about cats.',call('web_search',{query:'cats Omaha'}),'search_subject_not_grounded'],
   ['Find information about cats.',call('web_search',{query:'cats NY'}),'search_subject_not_grounded'],

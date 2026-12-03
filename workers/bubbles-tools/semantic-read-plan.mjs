@@ -41,7 +41,7 @@ export function compileSemanticReadPlan(utterance,decision){
  // For physical quantities require that the source text itself supplies
  // both values and their units, not merely model-invented parameters.
  if(proposal.name==='resonance_calculate'){
-  const source=parseResonanceSpeech(question);
+  const source=parseResonanceSpeech(question,true);
   if(!source)return needs('resonance_values_not_grounded',
    'What inductance and capacitance should I use? Include both values and units.');
   if(!matches(source.inductance,proposal.l)||
