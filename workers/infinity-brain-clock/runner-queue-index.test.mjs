@@ -26,3 +26,28 @@ test('partial index avoids sorting and preserves eligible owner rows',()=>{
   }
  }finally{db.close()}
 });
+
+test('alarm query tolerates malformed context, isolates owners and uses existing index',()=>{
+ const source=readFileSync(new URL('./worker.js',import.meta.url),'utf8');
+ const matches=[...source.matchAll(/this\.env\.WORK_DB\.prepare\("(SELECT id,context_json,request FROM work_tickets WHERE [^"]+)"\)\.bind\(this\.env\.WRITER_OWNER_HASH\)\.all\(\)/g)];
+ assert.equal(matches.length,1,'locate the actual alarm query');
+ const query=matches[0][1];
+ const db=new DatabaseSync(':memory:');
+ try{
+  db.exec('CREATE TABLE work_tickets(id TEXT PRIMARY KEY,owner_hash TEXT,status TEXT,context_json TEXT,request TEXT,created_at INTEGER); CREATE INDEX owner_existing ON work_tickets(owner_hash)');
+  const add=db.prepare('INSERT INTO work_tickets VALUES(?,?,?,?,?,?)');
+  const good='{"kind":"robot-directions"}';
+  for(const [id,owner,status,context,at] of [
+   ['b','a','working',good,1],['a','a','ready',good,1],['c','a','blocked',good,2],
+   ['foreign','b','ready',good,0],['draft','a','draft',good,0],['complete','a','complete',good,0],
+   ['malformed','a','ready','{',0],['wrong-kind','a','ready','{}',0]
+  ])add.run(id,owner,status,context,'fixture',at);
+  assert.deepEqual(db.prepare(query).all('a').map(row=>row.id),['a','b','c']);
+  db.exec(migration);
+  const plan=db.prepare('EXPLAIN QUERY PLAN '+query).all('a').map(row=>row.detail).join(' ');
+  assert.match(plan,/work_tickets_runner_candidates_v1/);
+  assert.doesNotMatch(plan,/TEMP B-TREE/);
+  assert.deepEqual(db.prepare(query).all('a').map(row=>row.id),['a','b','c']);
+  assert.equal(db.prepare('SELECT COUNT(*) n FROM work_tickets').get().n,8);
+ }finally{db.close()}
+});

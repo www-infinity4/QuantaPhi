@@ -1,6 +1,6 @@
 import {attachTechnicalHandoff} from './technical-handoff.mjs';
 import {ownerContinuitySnapshot} from './continuity-snapshot.mjs';
-import {COLOR_MODEL,colorCoreProfile,colorCoreSystemPrompt,validateColorThoughtRequest,validateColorThoughtResponse} from './color-core.mjs';
+import {COLOR_MODEL,colorCoreProfile,colorCoreSystemPrompt,validateColorThoughtRequest,colorInferenceReceipt} from './color-core.mjs';
 import {scopedRepositoryJob} from './assigned-job-scope.mjs';
 import {extractAssignedColorTask,runColorHandoffs} from './color-handoff.mjs';
 import {pinnedPinkReview,pinkReviewHasActiveRepair,validatePinkSourceReceipt,completePinkReviewInContext,prioritizeReadOnlyPinkReviews,verifyPinkTestProvenance} from './source-review.mjs';
@@ -72,6 +72,14 @@ function workersAiQuotaFailure(error,now=Date.now()){
 const providerQuotaError=quota=>Object.assign(Error(quota.error),quota,{status:429});
 const providerQuotaResponse=quota=>Response.json({ok:false,...quota},{status:429,
  headers:{'Cache-Control':'no-store','Retry-After':String(Math.max(1,Math.ceil((quota.retryAt-Date.now())/1000)))}});
+const RUNNER_PROVIDER_QUOTA='runner-provider-quota:cloudflare-workers-ai';
+function activeRunnerProviderQuota(value,now=Date.now()){
+ const next=new Date(now);next.setUTCHours(24,1,0,0);
+ if(value?.error!=='provider_quota_exhausted'||value.provider!=='cloudflare-workers-ai'||
+    !Number.isSafeInteger(value.retryAt)||value.retryAt<=now||value.retryAt>next.getTime())return null;
+ return {error:'provider_quota_exhausted',provider:'cloudflare-workers-ai',retryAt:value.retryAt,
+  retryScheduled:true,recoveryVerified:false};
+}
 function malformedRunnerCredential(request){
  const token=(request.headers.get('Authorization')||'').replace(/^Bearer /,''),parts=token.split('.');
  if(token.length>16000||parts.length!==3||parts.some(part=>!/^[A-Za-z0-9_-]+$/.test(part)))return true;
@@ -116,11 +124,11 @@ async function repositoryIsLocked(storage,repository,now){
 async function updateRunnerLease(storage,lease,update){
  return storage.transaction(async tx=>{
   const current=await tx.get(lease.key),now=Date.now();
-  if(current?.leaseId!==lease.leaseId||current.leaseUntil<=now)return null;
+  if(current?.leaseId!==lease.leaseId||!Number.isSafeInteger(current.leaseUntil)||current.leaseUntil<=now)return null;
   const lockKey=current.lockKey||legacyRepositoryLockKey(lease.repository);
   const lock=await tx.get(lockKey);
   if(current.lockKey&&lock?.leaseId!==lease.leaseId)return null;
-  const next=update(current,now);
+  const next=await update(current,now,tx);
   await tx.put(lease.key,next);
   if(lock?.leaseId===lease.leaseId)await tx.put(lockKey,next);
   return next;
@@ -381,6 +389,8 @@ export class BrainClock extends DurableObject{
    mergeSha:tentative.mergeSha,testCount:tentative.testPaths.length});
  }
  async runnerModel(lease,model,options){
+  const shared=activeRunnerProviderQuota(await this.ctx.storage.get(RUNNER_PROVIDER_QUOTA));
+  if(shared)throw providerQuotaError(shared);
   if(lease.providerQuota?.error==='provider_quota_exhausted'&&lease.providerQuota.retryAt>Date.now())
    throw providerQuotaError(lease.providerQuota);
   try{return await this.env.WRITER_AI.run(model,options);}
@@ -389,7 +399,12 @@ export class BrainClock extends DurableObject{
    if(!quota)throw error;
    // Only an actual failed inference under this current fenced lease can
    // create the marker. A runner-supplied message cannot extend its backoff.
-   const saved=await updateRunnerLease(this.ctx.storage,lease,current=>({...current,providerQuota:quota,retryAt:quota.retryAt}));
+   const saved=await updateRunnerLease(this.ctx.storage,lease,async(current,now,tx)=>{
+    // The shared marker and current job fence commit together. Only an actual
+    // refusal under this still-valid lease creates it; runner text cannot.
+    await tx.put(RUNNER_PROVIDER_QUOTA,quota);
+    return {...current,providerQuota:quota,retryAt:quota.retryAt};
+   });
    if(!saved)throw Error('writer_lease_rejected');
    lease.providerQuota=quota;
    throw providerQuotaError(quota);
@@ -411,6 +426,7 @@ export class BrainClock extends DurableObject{
     .bind(JSON.stringify(updated),ticketStatusFromJobs(updated.color_jobs),Date.now(),receipt.ticketId,owner,row.context_json).run();
    if(saved?.meta?.changes===1)return;
   }
+  throw Error('runner_result_projection_conflict');
  }
  async runner(request){
   const body=await request.json(),runId=body.runId;
@@ -524,6 +540,7 @@ export class BrainClock extends DurableObject{
    const admission=filterActiveTickets(candidates,{requested,now:Date.now()});
    await this.ctx.storage.put('writer-queue-selector',{when:Date.now(),examined:admission.examined,deferred:admission.deferred.slice(0,40)});
    const claimBlockedBy={},dependencyStates={};
+   let providerCooldown=activeRunnerProviderQuota(await storage.get(RUNNER_PROVIDER_QUOTA)),quotaDeferred=null;
    for(const {ticket,jobs,job,context} of prioritizeReadOnlyPinkReviews(admission.allowed,{requested})){
     {
      if((engine?!/^www-infinity4\/[\w.-]+$/.test(job.repository||''):!supported(job))||['complete','deployed_verified','committed_unverified','merged_verified','superseded'].includes(job.status))continue;
@@ -551,18 +568,25 @@ export class BrainClock extends DurableObject{
       if(eligibility.reason==='dependency_pending')noteRunnerDependencyStatuses(dependencyStates,jobs,effectiveDependencies);
       continue;
      }
+     if(!sourceReview&&providerCooldown){
+      quotaDeferred=providerCooldown;noteRunnerSkip(claimBlockedBy,'provider_quota_exhausted');continue;
+     }
      const lockKey=repositoryLockKey(job.repository);
      const lease={adapterVersion:VERSION,key,lockKey,ticketId:ticket.id,jobId:job.id,revision,runId,runAttempt,runUrl,leaseId:crypto.randomUUID(),leaseUntil:0,status:'claimed',job:previous?.commitSha?{...job,progress:{...job.progress,commitSha:previous.commitSha}}:job};
      const quantIndex=await this.ctx.storage.get('job-quant-index')||[];
      const memories=[];for(const item of quantIndex.filter(q=>q.repository===job.repository).slice(0,5)){const q=await this.ctx.storage.get(item.id);if(q)memories.push(q);}
      let experientialMemory=[];
      try{
-       experientialMemory=await recallOutcomes(this.env,{ownerHash:this.env.WRITER_OWNER_HASH,
+       // Source-only verification can use saved memory without spending the
+       // same exhausted provider's embedding allocation.
+       experientialMemory=await recallOutcomes(providerCooldown?{...this.env,WRITER_AI:undefined}:this.env,{ownerHash:this.env.WRITER_OWNER_HASH,
          repository:job.repository,query:ticket.request+' '+job.instructions,limit:6});
      }catch{/* A missing memory schema must not block existing jobs. */}
      lease.repository=job.repository;lease.engine=engine;lease.job={...lease.job,ownerRequest:ticket.request,runtimeFeedback:previous?.repairFeedback||null,jobQuantMemory:memories,...(engine?{experientialMemory}:{}),...(sourceReview?{sourceReview}:{})};
      const reserved=await storage.transaction(async tx=>{
       const now=Date.now();
+      const cooldown=activeRunnerProviderQuota(await tx.get(RUNNER_PROVIDER_QUOTA),now);
+      if(!sourceReview&&cooldown){quotaDeferred=cooldown;providerCooldown=cooldown;return false;}
       if(await tx.get(runKey)||await repositoryIsLocked(tx,job.repository,now)||
        await this.generatedRepairHasPendingPink(ticket.id,context,job,tx))return false;
       lease.leaseUntil=now+runnerLeaseDuration(engine);
@@ -571,7 +595,7 @@ export class BrainClock extends DurableObject{
       await tx.put(runKey,lease.leaseId);
       return true;
      });
-     if(!reserved){noteRunnerSkip(claimBlockedBy,'repository_lease_active');continue;}
+     if(!reserved){noteRunnerSkip(claimBlockedBy,quotaDeferred?'provider_quota_exhausted':'repository_lease_active');continue;}
      const claimedContext=JSON.parse(ticket.context_json);
      const claimedJob=claimedContext.color_jobs.find(j=>j.id===job.id);
      const claimedAt=new Date().toISOString();
@@ -598,9 +622,23 @@ export class BrainClock extends DurableObject{
       });
       continue;
      }
-     if(requested?.ticketId===ticket.id&&requested?.jobId===job.id)await storage.delete('requested-next-job');
-     await this.emit(sourceReview?'pink-panther':'greenbeans','pink-panther','writer claimed','Authenticated repository runner claimed '+ticket.id+'/'+job.id+(sourceReview?' for read-only source verification. No new code write is authorized.':'. It will inspect its credential, target repository and acceptance adapters before any write.'),runUrl);
-     return Response.json({ok:true,lease});
+     // Both the original durable fences and the conditional ticket update
+     // are confirmed. Optional observation/selection cleanup cannot turn
+     // that real claim into a lost lease. Never retry ambiguous side effects.
+     const claimObservations={};
+     if(requested?.ticketId===ticket.id&&requested?.jobId===job.id)try{
+      await storage.delete('requested-next-job');
+     }catch{
+      claimObservations.ownerSelection='unverified';
+      console.warn('brain_claim_selection_cleanup_unverified');
+     }
+     try{
+      await this.emit(sourceReview?'pink-panther':'greenbeans','pink-panther','writer claimed','Authenticated repository runner claimed '+ticket.id+'/'+job.id+(sourceReview?' for read-only source verification. No new code write is authorized.':'. It will inspect its credential, target repository and acceptance adapters before any write.'),runUrl);
+     }catch{
+      claimObservations.activity='unverified';
+      console.warn('brain_claim_activity_unverified');
+     }
+     return Response.json({ok:true,lease,...(Object.keys(claimObservations).length?{claimObservations}:{})});
     }
    }
    // A valid signed writer run with no lease is not a completed engineering
@@ -612,6 +650,7 @@ export class BrainClock extends DurableObject{
     .length;
    if(malformedGraphs)
     throw Error('runner_queue_graph_unavailable');
+   if(quotaDeferred)return providerQuotaResponse(quotaDeferred);
    const idle=describeRunnerIdle({candidateCount:candidates.length,admission,
     adapterMatches,claimBlockedBy,dependencyStates,scanLimited:rows.scanLimited});
    await this.ctx.storage.put('writer-idle-summary:'+ (engine?'repository-engine':'interface-writer'),
@@ -693,11 +732,8 @@ export class BrainClock extends DurableObject{
      {role:'user',content:JSON.stringify({job:{id:lease.jobId,repository:lease.repository},
        task:input.task,evidence:input.evidence})}
     ],max_tokens:1600,temperature:0.1});
-    const parsed=validateColorThoughtResponse(rawParsed,input.profile);
-    return Response.json({ok:true,status:'model_inference_completed',provider:input.profile.provider,
-     model:input.profile.model,color:input.profile.color,layers:input.profile.layers,
-     appendages:input.profile.appendages,toolRequestsAreNotExecution:true,
-     authorizedOperationsPerformed:false,...parsed});
+    return Response.json(colorInferenceReceipt(input.profile,rawParsed,
+     {provider:'cloudflare-workers-ai',model:COLOR_MODEL}));
    }
    // A single ticket can contain unrelated subjobs. Prevent a broad parent
    // request from silently becoming mandatory acceptance for each child.
@@ -804,18 +840,29 @@ export class BrainClock extends DurableObject{
   const quantIndex=await this.ctx.storage.get('job-quant-index')||[];
   await this.ctx.storage.put('job-quant-index',[{id:quant.id,repository:quant.repository,status:quant.status,updatedAt:quant.updatedAt},...quantIndex.filter(q=>q.id!==quant.id)].slice(0,200));
   try{await this.payWork(quant,body.verificationToken||'')}catch(e){await this.ctx.storage.put('bot-work-credit-error',{when:Date.now(),error:String(e.message).slice(0,200),quantId:quant.id})}
-  await this.projectRunnerResult(receipt);
-  try{
-    const memory=await rememberOutcome(this.env,{ownerHash:this.env.WRITER_OWNER_HASH,
+  // The fenced result and required Quant readback records are already durable.
+  // A failed/uncertain D1 projection must not hide that acknowledgement or
+  // invite a second result mutation. Existing reconciliation reuses this
+  // receipt after storage recovers; it cannot bypass a changed job/run fence.
+  const resultObservations={};
+  try{await this.projectRunnerResult(receipt)}
+  catch{resultObservations.ticketProjection='unverified';}
+  if(resultObservations.ticketProjection)resultObservations.memory='deferred';
+  else try{
+    const cooldown=activeRunnerProviderQuota(await this.ctx.storage.get(RUNNER_PROVIDER_QUOTA));
+    const memory=await rememberOutcome(cooldown?{...this.env,WRITER_AI:undefined}:this.env,{ownerHash:this.env.WRITER_OWNER_HASH,
       repository:lease.repository,ticketId:lease.ticketId,jobId:lease.jobId,
       status:body.status,task:lease.job.instructions,summary:message,commitSha:receipt.commitSha,occurredAt:Date.now()});
     await this.ctx.storage.put('last-episodic-memory',{when:Date.now(),status:memory.vector,jobId:lease.jobId});
   }catch{
-    await this.ctx.storage.put('last-episodic-memory',{when:Date.now(),status:'blocked_schema_or_binding',jobId:lease.jobId});
+    resultObservations.memory='unverified';
+    try{await this.ctx.storage.put('last-episodic-memory',{when:Date.now(),status:'blocked_schema_or_binding',jobId:lease.jobId})}catch{}
   }
-  await this.emit('pink-panther','purple-pearl',body.status,message,receipt.commitSha?'https://github.com/'+lease.repository+'/commit/'+receipt.commitSha:runUrl);
-  await recordRedBrain(this.ctx.storage,{kind:'runner_receipt',state:body.status,ticketId:lease.ticketId,jobId:lease.jobId,runUrl,commitSha:receipt.commitSha,testsPassed:receipt.testsPassed,reason:message});
-  return Response.json({ok:true});
+  try{await this.emit('pink-panther','purple-pearl',body.status,message,receipt.commitSha?'https://github.com/'+lease.repository+'/commit/'+receipt.commitSha:runUrl)}
+  catch{resultObservations.activity='unverified';}
+  try{await recordRedBrain(this.ctx.storage,{kind:'runner_receipt',state:body.status,ticketId:lease.ticketId,jobId:lease.jobId,runUrl,commitSha:receipt.commitSha,testsPassed:receipt.testsPassed,reason:message})}
+  catch{resultObservations.history='unverified';}
+  return Response.json({ok:true,...(Object.keys(resultObservations).length?{resultObservations}:{})});
  }
  async generatedRepairHasPendingPink(ticketId,context,job,storage=this.ctx.storage){
   if(job.agent!=='greenbeans')return false;
@@ -1086,11 +1133,21 @@ export class BrainClock extends DurableObject{
     await this.ctx.storage.put(cacheKey,catalog);
    }
    if(body.action==='list_repositories')return {ok:true,status:'repository_catalog_read',repositories:catalog.repositories,complete:true};
-   return suggestRepositories(runtime,body.request,catalog.repositories);
+   const quota=activeRunnerProviderQuota(await this.ctx.storage.get(RUNNER_PROVIDER_QUOTA));
+   return suggestRepositories(quota?{...runtime,WRITER_AI:undefined}:runtime,body.request,catalog.repositories);
   }
   const repository=validateRepository(body.repository),leaseKey=repositoryLockKey(repository);
   const initial=await this.ctx.blockConcurrencyWhile(async()=>{
    const prior=await this.ctx.storage.get(key);if(prior)return {existing:prior};
+   if(body.action==='assist'){
+    const quota=activeRunnerProviderQuota(await this.ctx.storage.get(RUNNER_PROVIDER_QUOTA));
+    if(quota){
+     const record={ok:false,status:'blocked',repository,action:body.action,requestId:body.requestId,
+      receipts:[],...quota,retryScheduled:false,mutationSubmitted:false,finishedAt:new Date().toISOString()};
+     await this.ctx.storage.put(key,record);
+     return {existing:record};
+    }
+   }
    if(await repositoryIsLocked(this.ctx.storage,repository,Date.now()))return {existing:{ok:false,status:'blocked',error:'repository_job_running',repository}};
    let bitContext=null;
    if(this.env.BUBBLE_BITS_ENABLED==='1'){
@@ -1108,6 +1165,31 @@ export class BrainClock extends DurableObject{
   // The same ID is used to inspect results after a phone/network timeout.
   this.ctx.waitUntil(this.completeDirectGithub(body,record,key,leaseKey));
   return record;
+ }
+ async directModel(body,leaseKey,model,options){
+  const shared=activeRunnerProviderQuota(await this.ctx.storage.get(RUNNER_PROVIDER_QUOTA));
+  if(shared)throw providerQuotaError(shared);
+  const current=await this.ctx.storage.get(leaseKey);
+  if(current?.directRequestId!==body.requestId||!Number.isSafeInteger(current.leaseUntil)||current.leaseUntil<=Date.now())throw Error('writer_lease_rejected');
+  let answer;
+  try{answer=await this.env.WRITER_AI.run(model,options);}
+  catch(error){
+   const quota=workersAiQuotaFailure(error);
+   if(!quota)throw error;
+   // Only an actual inference refusal under this still-current direct lease
+   // may pause the shared provider. No source/caller/tool error can create it.
+   const saved=await this.ctx.storage.transaction(async tx=>{
+    const held=await tx.get(leaseKey);
+    if(held?.directRequestId!==body.requestId||!Number.isSafeInteger(held.leaseUntil)||held.leaseUntil<=Date.now())return false;
+    await tx.put(RUNNER_PROVIDER_QUOTA,quota);
+    return true;
+   });
+   if(!saved)throw Error('writer_lease_rejected');
+   throw providerQuotaError(quota);
+  }
+  const held=await this.ctx.storage.get(leaseKey);
+  if(held?.directRequestId!==body.requestId||!Number.isSafeInteger(held.leaseUntil)||held.leaseUntil<=Date.now())throw Error('writer_lease_rejected');
+  return answer;
  }
  async completeDirectGithub(body,record,key,leaseKey){
   const repository=record.repository;
@@ -1130,13 +1212,14 @@ export class BrainClock extends DurableObject{
     metadata.criteriaKey=record.bitContext?.criteriaKey;
     if(this.env.BUBBLE_BITS_ENABLED==='1'&&iteration.credit)metadata.bitCredit=iteration.credit;
    }
-   record.receipts.push(metadata);
-   // Persist pending credit before making a wallet request. A network failure
-   // leaves the packet available for exactly-once delivery on receipt readback.
-   await this.ctx.storage.put(key,record);
+   const next={...record,receipts:[...record.receipts,metadata]};
+   // Persist the receipt and retry outbox in one atomic durable multi-put.
+   // Do not mutate the caller's record before success: its error handler
+   // must not resurrect an orphan pending credit if the multi-put fails.
    if(metadata.bitCredit){
     const retryKey='bit-credit-retry:0000000000000000:'+metadata.receipt.id;
-    await this.ctx.storage.put(retryKey,{recordKey:key,receiptId:metadata.receipt.id,retryAfter:0});
+    await this.ctx.storage.put({[key]:next,[retryKey]:{recordKey:key,receiptId:metadata.receipt.id,retryAfter:0}});
+    record.receipts=next.receipts;
     const {deliverBitCredit}=await import('./iteration-credit.mjs');
     metadata.bit=await deliverBitCredit(this.env,{receipt:metadata.receipt,credit:metadata.bitCredit});
     await this.ctx.storage.put(key,record);
@@ -1144,19 +1227,26 @@ export class BrainClock extends DurableObject{
      await this.ctx.storage.put('bit-credit-proof:'+metadata.receipt.id,metadata.bit);
      await this.ctx.storage.delete(retryKey);
     }
+   }else{
+    await this.ctx.storage.put(key,next);
+    record.receipts=next.receipts;
    }
    await this.emit('bubbles','purple-pearl','direct GitHub receipt',repository+' · '+(metadata.status||metadata.action||'source inspected'),metadata.url);
   };
   try{
    const runtime=await githubEnvironment(this.env,this.ctx.storage);
-   const result=body.action==='assist'?await directGithubAgent(runtime,body,fetch,saveReceipt):await githubOperation(runtime,body);
+   const modelRuntime=body.action==='assist'&&runtime.WRITER_AI?{...runtime,
+    WRITER_AI:{run:(model,options)=>this.directModel(body,leaseKey,model,options)}}:runtime;
+   const result=body.action==='assist'?await directGithubAgent(modelRuntime,body,fetch,saveReceipt):await githubOperation(runtime,body);
    if(body.action!=='assist')await saveReceipt(result);
    const {receipts,...metadata}=result;
    Object.assign(record,metadata,{status:metadata.status||(metadata.ok?'complete':'blocked'),finishedAt:new Date().toISOString()});
    await this.ctx.storage.put(key,record);
    await this.emit('bubbles','black-box','direct GitHub outcome',repository+' · '+record.status+'. GitHub receipts shared with color bots; no deployment inferred.');
   }catch(error){
-   Object.assign(record,{ok:false,status:'blocked',error:String(error.message).slice(0,180),finishedAt:new Date().toISOString()});
+   const quota=activeRunnerProviderQuota(error);
+   Object.assign(record,{ok:false,status:'blocked',error:quota?.error||String(error.message).slice(0,180),
+    ...(quota?{...quota,retryScheduled:false}:{}),finishedAt:new Date().toISOString()});
    await this.ctx.storage.put(key,record);
   }finally{
    await this.ctx.storage.transaction(async tx=>{
@@ -1211,8 +1301,8 @@ export class BrainClock extends DurableObject{
   }
   if(new URL(request.url).pathname==='/iteration/context'){
    if(this.env.BUBBLE_BITS_ENABLED!=='1')return Response.json({ok:true,bitContext:null});
-   const {captureBitContext}=await import('./iteration-credit.mjs');
-   return Response.json({ok:true,bitContext:await this.ctx.blockConcurrencyWhile(async()=>captureBitContext(this.ctx.storage,this.env,await request.json()))});
+   const {captureSubmittedBitContext}=await import('./iteration-credit.mjs');
+   return Response.json({ok:true,bitContext:await this.ctx.blockConcurrencyWhile(async()=>captureSubmittedBitContext(this.ctx.storage,this.env,await request.json()))});
   }
   if(new URL(request.url).pathname==='/github')return Response.json(await this.directGithub(await request.json()));
   if(new URL(request.url).pathname==='/quick-card-browser'){
@@ -1436,7 +1526,7 @@ export class BrainClock extends DurableObject{
      {when:Date.now(),reason:String(error.message||error).slice(0,160)});}
    try{await this.retryPendingWork()}catch(error){await this.ctx.storage.put('alarm-dispatch-error',{when:Date.now(),reason:String(error.message||error).slice(0,160)});}
    const page=await read('https://quantaphi.org/',150000);
-   const rows=await this.env.WORK_DB.prepare("SELECT id,context_json,request FROM work_tickets WHERE owner_hash=? AND status IN ('ready','working','blocked') AND json_extract(context_json,'$.kind')='robot-directions' ORDER BY created_at ASC LIMIT 100").bind(this.env.WRITER_OWNER_HASH).all();
+   const rows=await this.env.WORK_DB.prepare("SELECT id,context_json,request FROM work_tickets WHERE owner_hash=? AND status IN ('ready','working','blocked') AND (CASE WHEN json_valid(context_json) THEN json_extract(context_json,'$.kind')='robot-directions' ELSE 0 END) ORDER BY created_at ASC,id ASC LIMIT 100").bind(this.env.WRITER_OWNER_HASH).all();
    let selected=null;
    for(const ticket of rows.results||[]){
     let context;try{context=JSON.parse(ticket.context_json);}catch{continue;}
@@ -1846,6 +1936,17 @@ export default{
  },
  async fetch(request,env){
   const path=new URL(request.url).pathname;
+  if(path==='/internal/gits-evidence'&&request.method==='POST'){
+   const key=request.headers.get('X-Bot-Work-Key')||'';
+   if(!env.BOT_WORK_SECRET||!key||await digest(key)!==await digest(env.BOT_WORK_SECRET))return output(request,{ok:false,error:'service_authorization_required'},401);
+   if(!env.GITHUB_TOKEN)return output(request,{ok:false,error:'github_verifier_unavailable'},503);
+   try{
+    const raw=await request.text();if(raw.length>1000)return output(request,{ok:false,error:'evidence_request_too_large'},413);
+    const input=JSON.parse(raw),{verifyCommitContribution}=await import('../unified-wallet/production-credit.mjs');
+    const evidence=await verifyCommitContribution(input,{GITS_GITHUB_TOKEN:env.GITHUB_TOKEN});
+    return output(request,{ok:true,repository:input.repository,sourceSha:input.sourceSha,evidence});
+   }catch{return output(request,{ok:false,error:'gits_evidence_pending'},503)}
+  }
   if(path==='/owner/bridge-work'&&request.method==='POST'){
    try{
     const claims=await authenticateOwnerBridge(request);
@@ -2049,10 +2150,10 @@ export default{
     const result=await conversationMemory(env.WORK_DB,env.WRITER_OWNER_HASH,body);
     // Proof is created only AFTER a successful authenticated context lookup.
     // Background sync/voice/session inventory never creates Bit context.
-    if(result.ok&&body.bitContext===true&&!body.mode&&env.BUBBLE_BITS_ENABLED==='1'){
+    if(result.ok&&body.bitContext===true&&!body.mode&&result.saved?.includes(body.submittedMessageId)&&env.BUBBLE_BITS_ENABLED==='1'){
      try{
       const response=await env.CLOCK.get(env.CLOCK.idFromName('infinity-main')).fetch('https://clock.internal/iteration/context',{
-       method:'POST',body:JSON.stringify({query:body.query,sessionId:body.sessionId})});
+       method:'POST',body:JSON.stringify({submittedMessageId:body.submittedMessageId,sessionId:body.sessionId,...(body.walletToken!==undefined?{walletToken:body.walletToken}:{})})});
       const proof=await response.json();if(response.ok&&proof.ok)result.bitContext=proof.bitContext;
      }catch{/* Context retrieval still succeeds when credit infrastructure is down. */}
     }
