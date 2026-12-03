@@ -15,8 +15,8 @@ export function createEssentialQuickCard(card){
  const img=el('img','qec-photo');img.src=card.imageUrl;img.alt=card.brand+' '+card.name+' · '+card.size;
  img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';
  img.addEventListener('error',()=>{
-  article.dataset.sourceReady='false';article.hidden=true;
-  article.dispatchEvent(new CustomEvent('quantaphi:card-image-unavailable',{bubbles:true,detail:{id:card.id}}));
+  // Keep the real product card selectable when a third-party photo is blocked.
+  img.replaceWith(el('span','qec-image-unavailable','Product photograph unavailable here. View the original item to see its package.'));
  },{once:true});picture.append(img);article.append(picture);
  const info=el('div','qec-info');
  info.append(el('p','qec-kind','Original retail listing · '+card.size),el('h2','qec-title',card.brand+' · '+card.name),
@@ -35,7 +35,7 @@ async function reviewedCatalog(){
  try{
   const response=await fetch('/data/essentials-reviewed.json',{cache:'no-store',credentials:'same-origin'});
   if(response.ok){const items=await response.json();if(Array.isArray(items)&&items.length)return items;}
- }catch{} // Fallback only to the four independently curated seeds.
+ }catch{} // Fallback to the independently curated seeds.
  return ESSENTIALS_SEED;
 }
 export async function mountEssentialsQuickCards(){
@@ -43,7 +43,7 @@ export async function mountEssentialsQuickCards(){
  const {cards,held}=prepareEssentialsBatch(await reviewedCatalog());
  const header=el('div','qec-heading');
  header.append(el('h2','','Hard-to-find medicine cabinet essentials'),
-  el('p','','Original products with real source images and direct retailer links. Follow a card or choose Power Chain follow in the Oracle viewer to bring closely related essentials into Following. No medical-interest profiling.'));
+  el('p','','Individual original product cards with retailer links. Follow a card or choose Power Chain follow in the Oracle viewer to bring closely related essentials into Following. No health-interest profiling or invented stock.'));
  const grid=el('div','qec-grid');for(const item of cards)grid.append(createEssentialQuickCard(item));
  host.replaceChildren(header,grid);
  if(held.length)host.append(el('p','qec-review',held.length+' products held for review or a refreshed listing.'));

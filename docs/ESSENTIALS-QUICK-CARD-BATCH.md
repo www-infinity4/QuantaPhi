@@ -3,7 +3,7 @@
 Owner request 2026-11-07: Blue Star 2oz Walmart product; forgotten and everyday OTC essentials; 100+ cards at a time; one Public feed and optional user-chosen Power Chain.
 
 ## Existing integration
-- Editorial pilot: 4 source-backed cards in essentials-card-batch.mjs (Blue Star 2oz, Campho-Phenique, Aveeno Anti-Itch, Sarna Original).
+- Editorial pilot: 5 source-backed cards in essentials-card-batch.mjs (Blue Star 2oz, Neosporin Original, Campho-Phenique, Aveeno Anti-Itch, Sarna Original).
 - Independent full retail listing link, publisher-hosted photograph, source label, no invented current sale, stock, ranking or sponsorship.
 - Main page #essentialsQuickCards mounts the originals after ShopPhi; Oracle discovers the SAME original DOM card as its Public, For You, and Following card. Shared Follow / Star / Collect / Share / +1 Build controls are reused.
 - data-personalization="disabled" prevents health card click/view analytics. Only an explicit Oracle Power Chain follow for the selected original card turns on close Skin relief category matching. Unfollow this one is durable within the existing device-local follow state.

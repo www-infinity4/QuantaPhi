@@ -19,3 +19,7 @@
 .qec-actions{margin-top:12px}
 .qec-card a:focus-visible,.qec-card button:focus-visible{outline:3px solid #bd7539;outline-offset:3px}
 @media(max-width:393px){.qec-grid{grid-template-columns:minmax(0,1fr);padding:6px}.qec-card{border-radius:16px}.qec-photo-link{min-height:180px}}
+.qec-image-unavailable{font-size:1rem;padding:28px;text-align:center;line-height:1.5;color:#364151}
+.oracle-essentials-jumps{display:flex;gap:8px;flex-wrap:wrap;margin:8px auto 12px;justify-content:center}
+.oracle-essentials-jumps button{min-height:46px;min-width:126px;max-width:100%;padding:9px 14px;border-radius:999px;background:#edf1f5;color:#22334a;border:1px solid #aeb9c8;font-size:1rem;font-weight:750;cursor:pointer}
+.oracle-essentials-jumps button:focus-visible{outline:3px solid #bd7539;outline-offset:3px}

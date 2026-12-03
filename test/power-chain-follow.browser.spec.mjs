@@ -15,7 +15,7 @@ test('Power Chain follows source cards, mixes topics and remembers an individual
 
  await page.goto(base+'/?card=levis-501-dark', { waitUntil: 'domcontentloaded' });
  await expect(stage).toHaveAttribute('data-switchboard-id', 'levis-501-dark');
- await follow.click();
+ await stage.locator('[data-action="follow"]').click();
  await following.click();
  await expect(guess).toHaveCount(0);
  await chain.click();
@@ -54,7 +54,7 @@ test('resuming a deep-linked page respects an empty Following feed', async ({ pa
  await page.goto(base+'/?card=levis-501-dark', { waitUntil: 'domcontentloaded' });
  const deck = page.locator('#oracleCardDeck');
  const stage = deck.locator('#oracleCardStage');
- const follow = deck.locator('#oracleCardFollow');
+ const follow = stage.locator('[data-action="follow"]');
  await expect(stage).toHaveAttribute('data-switchboard-id', 'levis-501-dark');
  await follow.click();
  await deck.getByRole('tab', { name: 'Following' }).click();
@@ -91,4 +91,19 @@ test('Blue Star opens as a mobile Quick Card and its user-chosen chain adds revi
  await expect(chooser.locator('option[value="source-aveeno-anti-itch"]')).toHaveCount(1);
  await expect(chooser.locator('option[value="source-sarna-original-lotion"]')).toHaveCount(1);
  await expect(chooser.locator('option[value="source-campho-phenique-liquid"]')).toHaveCount(0);
+});
+
+test('hiding a chain seed removes its derived follows without changing the saved choice', async ({page}) => {
+ await page.route('**/*', route => route.request().url().startsWith(base+'/') ? route.continue() : route.abort());
+ await page.goto(base+'/?card=levis-501-dark', {waitUntil:'domcontentloaded'});
+ const deck=page.locator('#oracleCardDeck'),stage=deck.locator('#oracleCardStage');
+ await expect(stage).toHaveAttribute('data-switchboard-id','levis-501-dark');
+ await deck.locator('#oraclePowerChainFollow').click();
+ await deck.getByRole('tab',{name:'Following'}).click();
+ await expect(deck.locator('#oracleCardChooser option[value="source-guess-g11-light"]')).toHaveCount(1);
+ await deck.locator('#oracleCardHide').click();
+ await expect(deck.locator('#oracleCardChooser option[value="source-guess-g11-light"]')).toHaveCount(0);
+ const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('quanta:discovery:anonymous:v1')));
+ expect(saved.powerChain.seeds).toContain('levis-501-dark');
+ expect(saved.hidden).toContain('levis-501-dark');
 });

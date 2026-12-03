@@ -2,9 +2,9 @@
  * 120-record importer. Listing evidence is NOT inventory, a current offer,
  * licensed paid advertising, a medical recommendation, or checkout permission.
  */
-const make=(id,brand,name,size,productUrl,imageUrl,sourceName,description,drugFacts='')=>Object.freeze({
+const make=(id,brand,name,size,productUrl,imageUrl,sourceName,description,drugFacts='',category='Skin relief')=>Object.freeze({
  id,brand,name,size,productUrl,imageUrl,sourceName,description,drugFacts,
- category:'Skin relief',kind:'otc',checkedAt:'2026-11-07',
+ category,kind:'otc',checkedAt:'2026-11-07',
  reviewState:'editorial-reviewed',sponsored:false,
  imageCredit:'Product photograph hosted by '+sourceName,
  imageRights:'not-confirmed-for-paid-ads'
@@ -15,6 +15,12 @@ export const ESSENTIALS_SEED=Object.freeze([
   'https://i5.walmartimages.com/seo/Blue-Star-Anti-Itch-Medicated-Ointment-Hydrocortisone-and-streroid-free-2-oz_b23f2324-8400-4266-8b4f-23a80ec5d9b9.021b7045a7dca1b526ece76446bd2d23.jpeg',
   'Walmart','Original steroid-free skin-itch ointment. Review label and precautions before use.',
   'DailyMed label: camphor 1.24%; topical analgesic for temporary relief of minor itching and skin irritation.'),
+ make('neosporin-original-1oz','Neosporin','Original Triple Antibiotic Ointment','1 oz',
+  'https://www.walmart.com/ip/10294303',
+  'https://i5.walmartimages.com/asr/bacbb6ae-6f1b-4749-8acf-27fc5cefc7ef.19fcafc7832db32640697526b2d2ef9a.jpeg',
+  'Walmart','Triple-antibiotic first aid ointment for minor cuts, scrapes, and burns. Review Drug Facts and warnings, including antibiotic allergy precautions.',
+  'Active antibiotics: bacitracin zinc, neomycin sulfate, polymyxin B sulfate. Not a substitute for Blue Star anti-itch ointment.',
+  'First aid'),
  make('campho-phenique-liquid','Campho-Phenique','Maximum Strength Antiseptic Liquid','0.75 fl oz',
   'https://www.walmart.com/ip/555883890',
   'https://i5.walmartimages.com/seo/Campho-Phenique-Maximum-Strength-Antiseptic-Liquid-Pain-Relief-Anti-Itch-Treatment-Provides-Instant-Bug-Bites-Minor-Cuts-Skin-Irritations-0-75-Oz_b16c61c8-143e-4f53-8354-391d2ba0788b.16f21fcafa47cb5d066c923a08513e1f.jpeg',
@@ -40,7 +46,7 @@ const simple=v=>typeof v==='string'&&v.trim().length>0&&v.trim().length<=240;
 export function validateEssentialCard(card,{today=new Date().toISOString().slice(0,10)}={}){
  if(!card||!/^[a-z0-9-]{3,70}$/.test(card.id||'')||
   ![card.brand,card.name,card.size,card.sourceName,card.description,card.imageCredit].every(simple)||
-  card.category!=='Skin relief'||card.kind!=='otc'||
+  !['Skin relief','First aid'].includes(card.category)||card.kind!=='otc'||
   card.reviewState!=='editorial-reviewed'||card.sponsored!==false||
   card.imageRights!=='not-confirmed-for-paid-ads')return false;
  if(!httpsPublic(card.productUrl)||!httpsPublic(card.imageUrl))return false;

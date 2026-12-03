@@ -6,7 +6,7 @@ import { PREMIUM_CARDS } from '../premium-source-cards.mjs';
 import { QUICK_CARD_SOURCES, isPublicSourceCard } from '../source-quick-cards.mjs';
 import { balancePowerChainRotation, powerChainProfile, resolvePowerChainFollows } from '../power-chain-follow.mjs';
 import {
- cleanFeedState, feedCandidates, nextDeckCycle, toggleFollowing, togglePowerChainFollowing, unfollowPowerChainCard
+ cleanFeedState, commitFeedPreference, feedCandidates, nextDeckCycle, saveNavigationProgress, toggleFollowing, togglePowerChainFollowing, unfollowPowerChainCard
 } from '../quanta-feed-rank.mjs';
 
 const catalog = [
@@ -17,6 +17,22 @@ const catalog = [
 ].map(card => ({ ...card, ready: true }));
 const levis = 'levis-501-dark';
 const guess = 'guess-g11-light';
+
+test('chain preferences survive stale navigation writes and retain independent choices', () => {
+ let value='{}';
+ const storage={getItem:()=>value,setItem:(_,next)=>{value=next}};
+ const stale=cleanFeedState({});
+ assert.equal(commitFeedPreference(storage,'interest','sports').ok,true);
+ assert.equal(commitFeedPreference(storage,'hide','hidden-card').ok,true);
+ assert.equal(commitFeedPreference(storage,'chain',levis).ok,true);
+ assert.equal(commitFeedPreference(storage,'unfollow-chain',guess).ok,true);
+ const result=saveNavigationProgress(storage,{...stale,viewed:{'other-card':1},advance:1});
+ assert.equal(result.ok,true);
+ assert.deepEqual(result.state.powerChain,{seeds:[levis],excluded:[guess]});
+ assert.deepEqual(result.state.hidden,['hidden-card']);
+ assert.deepEqual(result.state.interests,['sports']);
+ assert.equal(commitFeedPreference(storage,'follow',guess).state.powerChain.excluded.includes(guess),false);
+});
 
 test('explicit Blue Star chain only adds reviewed skin relief from different publishers', () => {
  const {cards}=prepareEssentialsBatch(ESSENTIALS_SEED,{today:'2026-11-07'});

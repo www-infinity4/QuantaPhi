@@ -15,10 +15,12 @@ test('Blue Star is a source-backed original 2oz ointment, with no fabricated sal
 
 test('pilot includes multiple publishers so a deliberate related follow can rotate publishers', () => {
  const {cards, held} = prepareEssentialsBatch(ESSENTIALS_SEED, {today:'2026-11-07'});
- assert.equal(cards.length,4);
+ assert.equal(cards.length,5);
  assert.deepEqual(held, []);
- assert.equal(new Set(cards.map(c=>new URL(c.productUrl).hostname)).size,3);
- assert.ok(cards.every(c=>c.category === 'Skin relief'));
+ const skin=cards.filter(c=>c.category==='Skin relief');
+ assert.equal(skin.length,4);
+ assert.equal(new Set(skin.map(c=>new URL(c.productUrl).hostname)).size,3);
+ assert.equal(cards.find(c=>c.id==='neosporin-original-1oz').category,'First aid');
 });
 
 test('a verified batch can accept 120 distinct records, never quietly inventing extras', () => {
