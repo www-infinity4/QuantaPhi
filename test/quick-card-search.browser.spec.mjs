@@ -156,6 +156,7 @@ test('local Spotify playback pauses on card switch and resets on repeated page h
   HTMLMediaElement.prototype.play=function(){return Promise.resolve()};
   HTMLMediaElement.prototype.pause=function(){window.pauseCalls=(window.pauseCalls||0)+1};
  });
+
  await page.goto(base+'/source-quick-card.html?card=spotify');
  const choose=async()=>page.evaluate(()=>{
   const files=new DataTransfer();files.items.add(new File(['synthetic'],'synthetic.mp3',{type:'audio/mpeg'}));
@@ -173,4 +174,34 @@ test('local Spotify playback pauses on card switch and resets on repeated page h
   await choose();
   await expect(page.locator('audio')).toHaveAttribute('src',/^blob:/);
  }
+});
+
+test('closing the expanded shelf stops local playback and cancels editing',async({page})=>{
+ await prepare(page);
+ await page.addInitScript(()=>{
+  HTMLMediaElement.prototype.play=function(){return Promise.resolve()};
+  HTMLMediaElement.prototype.pause=function(){window.pauseCalls=(window.pauseCalls||0)+1};
+ });
+ await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+ await page.locator('#oracleCardScroll').click();
+ await page.evaluate(async()=>{
+  const music=new DataTransfer();music.items.add(new File(['synthetic'],'synthetic.mp3',{type:'audio/mpeg'}));
+  const musicInput=document.querySelector('[data-source-id=spotify] input[type=file]');
+  musicInput.files=music.files;musicInput.dispatchEvent(new Event('change'));
+  const canvas=document.createElement('canvas');canvas.width=20;canvas.height=20;
+  const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
+  const image=new DataTransfer();image.items.add(new File([blob],'synthetic.png',{type:'image/png'}));
+  const imageInput=document.querySelector('[data-source-id=capcut] input[type=file]');
+  imageInput.files=image.files;imageInput.dispatchEvent(new Event('change'));
+ });
+ const editor=page.locator('[data-source-id=capcut]');
+ const exportButton=editor.getByRole('button',{name:'Export short video'});
+ await expect(exportButton).toBeEnabled();
+ await exportButton.evaluate(button=>button.click());
+ await expect(editor.getByRole('button',{name:'Cancel export'})).toBeEnabled();
+ const before=await page.evaluate(()=>window.pauseCalls||0);
+ await page.locator('#oracleCardScroll').click();
+ await expect.poll(()=>page.evaluate(()=>window.pauseCalls||0)).toBeGreaterThan(before);
+ await expect(editor.getByText('Export cancelled. No video was saved.')).toHaveCount(1);
+ await expect(editor.getByRole('link',{name:'Save edited video'})).toHaveCount(0);
 });

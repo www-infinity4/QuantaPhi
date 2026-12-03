@@ -19,6 +19,15 @@ const node=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.classNa
 const button=(text)=>{const n=node('button','iqc-primary',text);n.type='button';return n};
 const paragraph=(text)=>node('p','iqc-muted',text);
 const openLink=(text,url)=>{const a=node('a','iqc-primary',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a};
+function stopOnShelfClose(root,stop){
+ if(!root.classList.contains('iqc-card'))return;
+ let open=document.body.classList.contains('oracle-shelf-open');
+ new MutationObserver(()=>{
+  const next=document.body.classList.contains('oracle-shelf-open');
+  if(open&&!next)stop();
+  open=next;
+ }).observe(document.body,{attributes:true,attributeFilter:['class']});
+}
 function maps(root){
  root.append(paragraph('Location is requested only when you press the button. A map preview uses OpenStreetMap; open Google Maps separately for directions, Street View or its live traffic features.'));
  const go=button('Show my location on a map');
@@ -80,6 +89,7 @@ function spotify(root){
  previous.addEventListener('click',()=>play(index-1));next.addEventListener('click',()=>play(index+1));
  audio.addEventListener('ended',()=>play(index+1));
  document.addEventListener('oracle:card-deactivated',event=>{if(event.detail?.id==='source-spotify')audio.pause()});
+ stopOnShelfClose(root,()=>audio.pause());
  window.addEventListener('pagehide',()=>{
   audio.pause();audio.removeAttribute('src');audio.load();urls.forEach(x=>URL.revokeObjectURL(x.url));urls=[];files.value='';
   title.textContent='No local tracks selected.';
@@ -204,6 +214,7 @@ function quickEdit(root){
  });
  cancelButton.addEventListener('click',()=>cancelExport?.());
  document.addEventListener('oracle:card-deactivated',event=>{if(event.detail?.id==='source-capcut')cancelExport?.()});
+ stopOnShelfClose(root,()=>cancelExport?.());
  window.addEventListener('pagehide',()=>{
   cancelExport?.();selection++;
   if(sourceUrl)URL.revokeObjectURL(sourceUrl);if(downloadUrl)URL.revokeObjectURL(downloadUrl);
