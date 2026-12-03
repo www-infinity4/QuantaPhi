@@ -48,7 +48,14 @@ def run():
                 becki_feed_available = False
                 def route(request):
                     url = request.request.url
-                    if '/api/creator-uploads?channel=UC4ZlERGU2sUoBP_ssCagn5g' in url:
+                    if '/api/creator-uploads?channel=UC_z0l4Wm8yai_rDlZ2iPjrg' in url:
+                        videos = [{'videoId': f'zzTEST{i:05d}', 'title': f'Synthetic upload {i}',
+                                   'sourceUrl': f'https://www.youtube.com/watch?v=zzTEST{i:05d}',
+                                   'publishedAt': None} for i in range(15)]
+                        request.fulfill(status=200, content_type='application/json', body=json.dumps({
+                            'ok': True, 'channelId': 'UC_z0l4Wm8yai_rDlZ2iPjrg',
+                            'source': 'YouTube public uploads RSS', 'videos': videos}))
+                    elif '/api/creator-uploads?channel=UC4ZlERGU2sUoBP_ssCagn5g' in url:
                         if becki_feed_available:
                             request.fulfill(status=200, content_type='application/json', body=json.dumps({
                                 'ok': True, 'channelId': 'UC4ZlERGU2sUoBP_ssCagn5g', 'complete': False,
@@ -355,6 +362,17 @@ def run():
                 expect(page.locator('#oracleCardStage [data-source-id="autism-out-loud-youtube"] .youtube-creator-mixed-card')).to_be_visible(timeout=20000)
                 assert page.locator('#oracleCardChooser option[value="source-autism-out-loud-youtube"]').count()==1
                 checks.append(f'{width}px: Becki channel, requested video, Shorts link, RSS fallback, Load More, search, one player, Stop and no overflow')
+
+                page.goto(base+'/source-quick-card.html?card=dekret-youtube',wait_until='domcontentloaded')
+                dekret=page.locator('.youtube-creator-mixed-card')
+                expect(dekret.get_by_role('status').first).to_contain_text('of 33 loaded videos')
+                expect(dekret.locator('.qcx-mix-entry').first).to_contain_text('Кормить грудью легко')
+                for count in [12, 18, 24, 30, 33]:
+                    dekret.get_by_role('button',name='Load more videos').click()
+                    expect(dekret.locator('.qcx-mix-entry')).to_have_count(count)
+                expect(dekret.get_by_role('button',name='Load more videos')).to_be_hidden()
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'ДЕКРЕТ channel Quick Card overflow'
+                checks.append(f'{width}px: ДЕКРЕТ requested video and pagination past 24 with synthetic RSS')
 
                 context.close()
             browser.close()
