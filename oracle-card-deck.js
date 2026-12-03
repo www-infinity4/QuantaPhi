@@ -5,9 +5,22 @@
 'use strict';
 const host=document.getElementById('oracleCardDeck'),stage=document.getElementById('oracleCardStage');
 if(!host||!stage)return;
+// Source-backed observations prepare bounded owner work; never auto-write from ad content.
+void import('/oracle-aware-write.mjs?v=20261117-owner-write1')
+ .then(({mountAwareWriter})=>mountAwareWriter({host,stage}))
+ .catch(error=>console.warn('Oracle aware-writing editor unavailable',error));
+const agePolicy=window.QuantaAgePreferences;
+void import('/oracle-bubbles-context.mjs?v=20261117-card-context1')
+ .then(({mountCardConversationButton})=>mountCardConversationButton({host,stage}))
+ .catch(error=>console.warn('Oracle Bubbles card-context handoff unavailable',error));
+const categoryPicker=document.getElementById('oracleCardDepartment');
+const saveCategory=document.getElementById('oracleSaveDepartment');
+const hideCard=document.getElementById('oracleCardHide');
+let selectedDepartment='all',departmentApi=null;
 const now=document.getElementById('oracleCardNow'),status=document.getElementById('oracleCardStatus'),
  next=document.getElementById('oracleCardNext'),prev=document.getElementById('oracleCardPrevious'),scroll=document.getElementById('oracleCardScroll');
 const choices=[
+ ['fredSpacesRadio','Media Star · Fred’s Spaces · Play show'],
  ['coliseumZeusCard','ZEUS 6.2 · Coliseum Group Builder'],
  ['walmartShoppingCard','Walmart · Pizza and grocery picks'],
  ['quantaDirectoryCards','Find a name, website or StarMaker song'],
@@ -38,11 +51,11 @@ const choices=[
  ['phiStoryWriter','Write a story'],
  ['phiMediaBuilder','Create images and video'],
  ['result','Explore research and Asteroid'],
- ['fredSpacesRadio','Listen to Media Star'],
  ['xTwitterCard','X · Twitter Quick Card'],
  ['xSpacesQuickCard','Explore X Spaces'],
  ['followingSpacesRadio','Explore radio shows'],
  ['magooSpacesRadio','Hear featured episodes'],
+ ['asteroidSpacesRadio','Browse ASTEROID RADIO Spaces'],
  ['mediaStarCreator','Build your media card'],
  ['infinityConcepts','Explore ideas'],
  ['groupStoryBuild','Build a group story'],
@@ -69,6 +82,8 @@ const choices=[
  ['dispensary-star-buds-lakeside','21+ · Star Buds · Lakeside'],
  ['dispensary-green-solution-wewatta','21+ · The Green Solution · Wewatta'],
  ['dispensary-maikoh-broadway','21+ · Maikoh Holistics · North Broadway'],
+ ['dispensary-the-dab-alameda','21+ · The Dab by Silverpeak · Alameda'],
+ ['dispensary-the-dispensary-breckenridge','21+ · The Dispensary · Breckenridge'],
  ['phiChannelCards','Infinity TV Guide'],
  ['publicCardTrends','Explore what is trending']
 ];
@@ -109,9 +124,10 @@ const CARD_DIRECTIONS={
  result:['deck-research','Research','Explore sources and a current AI overview'],
  fredSpacesRadio:['fred-spaces','Music','Listen to an indexed Media Star conversation'],
  xTwitterCard:['x-twitter','Social','Read real Public and Following X posts, find Spaces, compose, reply, like and repost after authorization'],
- xSpacesQuickCard:['x-spaces','Live conversations','Browse indexed Space links by topic and open the official X player'],
+ xSpacesQuickCard:['x-spaces','Live conversations','Find provider-verified live Spaces, browse indexed links, and embed supported X recording clips inside this card'],
  followingSpacesRadio:['following-spaces','Music','Choose a followed host and show'],
  magooSpacesRadio:['magoo-spaces','Music','Listen to a featured Space'],
+ asteroidSpacesRadio:['asteroid-spaces','Music','Browse ASTEROID RADIO original X Spaces index'],
  mediaStarCreator:['media-star-creator','Media','Produce your own playable media card'],
  infinityConcepts:['concepts','Science','Explore physics, invention and ideas'],
  groupStoryBuild:['group-story','Stories','Build a group story'],
@@ -137,10 +153,14 @@ const CARD_DIRECTIONS={
  ['dispensary-star-buds-lakeside']:['adult-store-star-buds-lakeside','21+ Directory','Independent source-verified dispensary listing with original store website'],
  ['dispensary-green-solution-wewatta']:['adult-store-green-solution-wewatta','21+ Directory','Independent source-verified dispensary listing with original store website'],
  ['dispensary-maikoh-broadway']:['adult-store-maikoh-broadway','21+ Directory','Independent source-verified dispensary listing with original store website'],
+ ['dispensary-the-dab-alameda']:['adult-store-the-dab-alameda','21+ Directory','Independent source-verified dispensary listing with original store website'],
+ ['dispensary-the-dispensary-breckenridge']:['adult-store-the-dispensary-breckenridge','21+ Directory','Independent location listing, formerly Alpenglow Botanicals'],
  publicCardTrends:['trending-now','Research','Investigate verified trends and search interests']
 };
 
-const unique=[...new Map(choices.map(([id,title])=>[id,title])).entries()];
+// Builders have a dedicated real-widget home beside the advertisement area.
+const DEVELOPER_CARD_IDS=new Set(['mediaStarCreator','government501Affiliates','infinityAffiliates','phiProjectActions']);
+const unique=[...new Map(choices.filter(([id])=>id!=='identityShieldQuickCard'&&!DEVELOPER_CARD_IDS.has(id)).map(([id,title])=>[id,title])).entries()];
 const entries=unique.map(([id,title])=>{
  const [feedId,category,feature]=CARD_DIRECTIONS[id]||['deck-'+id.toLowerCase(),'Discovery',title];
  return {id,title,feedId,category,feature,study:title,node:document.getElementById(id),marker:null,count:0};
@@ -148,7 +168,7 @@ const entries=unique.map(([id,title])=>{
 const STORE='oracle:card-activity:v1';
 const spotlightRequested=(()=>{try{
  const url=new URL(location.href);
- const names={twitter:'xTwitterCard',x:'xTwitterCard','x-twitter':'xTwitterCard','x-spaces':'xSpacesQuickCard',zeus:'coliseumZeusCard',coliseum:'coliseumZeusCard',walmart:'walmartShoppingCard',google:'source-google','kyou':'liveFoxGameCard','kyou-live':'liveFoxGameCard','kyou-fox':'liveFoxGameCard','fox-live-game':'liveFoxGameCard','fox-live-news':'liveFoxNewsCard',starquest:'infinityStarQuestCard',chiller:'infinityChillerCard','shop-lc':'infinityShopLcCard',shoplc:'infinityShopLcCard',omnitv:'infinityOmniTvCard','omni-tv':'infinityOmniTvCard','tv-guide':'phiChannelCards','fox-one':'source-fox-one',foxone:'source-fox-one','fox-one-live-news':'source-fox-one-live-news',foxnewslive:'source-fox-one-live-news',pixie:'pixieStoryCard',nba:'googleTrendNba',mlb:'googleTrendMlb',media:'googleTrendCulture'};
+ const names={twitter:'xTwitterCard',x:'xTwitterCard','x-twitter':'xTwitterCard','x-spaces':'xSpacesQuickCard',zeus:'coliseumZeusCard',coliseum:'coliseumZeusCard',walmart:'walmartShoppingCard',google:'source-google','kyou':'liveFoxGameCard','kyou-live':'liveFoxGameCard','kyou-fox':'liveFoxGameCard','fox-live-game':'liveFoxGameCard','fox-live-news':'liveFoxNewsCard',starquest:'infinityStarQuestCard',chiller:'infinityChillerCard','shop-lc':'infinityShopLcCard',shoplc:'infinityShopLcCard',omnitv:'infinityOmniTvCard','omni-tv':'infinityOmniTvCard','termux':'trendingAppTermux','trending-apps':'trendingAppTermux','android-apps':'trendingAppTermux','tv-guide':'phiChannelCards','fox-one':'source-fox-one',foxone:'source-fox-one','fox-one-live-news':'source-fox-one-live-news',foxnewslive:'source-fox-one-live-news',pixie:'pixieStoryCard',nba:'googleTrendNba',mlb:'googleTrendMlb',media:'googleTrendCulture'};
  names.housing='disabilityHousingCard';names['disability-housing']='disabilityHousingCard';names['home-access']='disabilityHousingCard';
  const requested=url.searchParams.get('card');
  return names[requested]||(requested&&/^[a-zA-Z0-9-]+$/.test(requested)?requested:null);
@@ -179,7 +199,7 @@ function registerSourceCards(){
  // Each real homepage widget gets its own direction and Follow state.
  // Move the ORIGINAL article, preserving its search field, player and listeners.
  let added=false;
- for(const node of document.querySelectorAll('#siteQuickCards .iqc-card[data-source-id], #premiumSourceCards .iqc-card[data-source-id], #brandProductCards .iqc-card[data-source-id], #verifiedBrandSportsCards .iqc-card[data-source-id], #infinityAcceptedCards .iqc-card[data-source-id]')){
+ for(const node of document.querySelectorAll('#siteQuickCards .iqc-card[data-source-id], #premiumSourceCards .iqc-card[data-source-id], #brandProductCards .iqc-card[data-source-id], #essentialsQuickCards .iqc-card[data-source-id], #verifiedBrandSportsCards .iqc-card[data-source-id], #infinityAcceptedCards .iqc-card[data-source-id]')){
   if(node.dataset.sourceReady!=='true')continue;
   const id=node.dataset.sourceId;
   if(!/^[a-z0-9-]+$/.test(id||'')||entries.some(e=>e.feedId===id))continue;
@@ -221,6 +241,67 @@ function registerDirectoryCards(){
  if(added||entries.some(e=>e.id.startsWith('directory-store-'))){updateTabs();predict();}
 }
 window.addEventListener('quantaphi:directory-cards-ready',registerDirectoryCards);
+// Every verified trending movie is its OWN original Oracle card in the same
+// Public / For You / Following carousel. No nested scrolling movies wall.
+function registerTrendingMovieCards(){
+ let added=false;
+ for(const node of document.querySelectorAll('#trendingMovieCards [data-trending-movie-id]')){
+  const id=node.id,videoId=node.dataset.trendingMovieId;
+  if(!/^trendMovie[A-Za-z0-9_-]{11}$/.test(id)||
+     id!=='trendMovie'+videoId)continue;
+  const title=node.querySelector('.mtc-title')?.textContent?.trim();
+  if(!title)continue;
+  const existing=entries.find(e=>e.id===id);
+  if(existing){
+   if(existing.node!==node&&!existing.node.isConnected){
+    existing.node=node;observe.observe(node,{childList:true});
+   }
+   continue;
+  }
+  const feedId='trending-movie-'+videoId;
+  entries.push({id,title:title+' · Film trailer',feedId,category:'Movies',
+   feature:'Play the original publisher movie trailer inside this Quick Card',
+   study:'Google Trends sourced movie headlines or independently new published trailers',
+   node,marker:null,count:Number(counts[id])||0});
+  observe.observe(node,{childList:true});added=true;
+ }
+ if(added){
+  updateTabs();predict();if(!active)start();
+  if(spotlightRequested==='trending-movies'&&!viewerTouched&&!expanded){
+   const first=entries.find(e=>e.id.startsWith('trendMovie')&&available(e));
+   if(first&&first!==active)show(first,false);
+  }
+ }
+}
+window.addEventListener('quantaphi:trending-movie-cards-ready',registerTrendingMovieCards);
+
+// Each verified source app is a SINGLE original Oracle Quick Card. The
+// Termux card is a local command editor, never a browser privilege escalation.
+function registerTrendingAppCards(){
+ let added=false;
+ for(const node of document.querySelectorAll('#trendingAppCards [data-trending-app-id]')){
+  const id=node.id,source=node.dataset.trendingAppId;
+  if(!/^trendingApp[A-Za-z]{3,32}$/.test(id)||!/^[a-z0-9-]{3,35}$/.test(source))continue;
+  if(entries.some(e=>e.id===id))continue;
+  const name=node.querySelector('.trapp-title')?.textContent?.trim();
+  if(!name)continue;
+  entries.push({id,title:name+' · Interactive App',feedId:'trending-app-'+source,
+   category:'Apps',feature:source==='termux'?'Edit Termux code inside this card with a blinking prompt; no unapproved execution':
+    'Discover the real publisher app, with sourced Google trend status when available',
+   study:name+' · verified app source, not a fabricated live installation',
+   node,marker:null,count:Number(counts[id])||0});
+  observe.observe(node,{childList:true});added=true;
+ }
+ if(added){
+  updateTabs();predict();if(!active)start();
+  if(!viewerTouched&&!expanded&&spotlightRequested==='trendingAppTermux'){
+   const termux=entries.find(e=>e.id==='trendingAppTermux'&&available(e));
+   if(termux&&termux!==active)show(termux,false);
+  }
+ }
+}
+window.addEventListener('quantaphi:trending-app-cards-ready',registerTrendingAppCards);
+
 
 // Discover widgets mounted after the deferred deck script, including roots that
 // did not exist at its first scan. Reparenting is ignored once registered.
@@ -234,18 +315,56 @@ function registerLateWidgets(){
   observe.observe(node,{childList:true});added=true;
  }
  registerSourceCards();
+ registerTrendingMovieCards();
+ registerTrendingAppCards();
  if(added){updateTabs();predict();if(!active)start();}
 }
 
 // Module evaluation ordering can differ across mobile WebViews; recover both.
 registerSourceCards();
 const readDirections=()=>{try{return directionApi.cleanFeedState(JSON.parse(localStorage.getItem(directionApi.FEED_STORAGE_KEY)||'{}'))}catch{return directionApi.cleanFeedState({})}};
-function storeDirections(){if(!directionApi||!feedState)return;try{localStorage.setItem(directionApi.FEED_STORAGE_KEY,JSON.stringify(feedState))}catch{}}
-function liveCatalog(){return entries.filter(available).filter(e=>selectedTab!=='for-you'||!nonProfiling(e)).map(e=>({id:e.feedId,name:e.title,category:e.category,feature:e.feature,study:e.study,official:e.official||'',family:cardFamily(e)}));}
-function eligible(){const cards=entries.filter(available);return selectedTab==='following'&&feedState?
- cards.filter(e=>feedState.following.includes(e.feedId)):cards;}
+function storeDirections(){
+ if(!directionApi||!feedState)return false;
+ const saved=directionApi.saveNavigationProgress(localStorage,feedState);
+ if(!saved.ok){feedState=readDirections();return false}
+ feedState=saved.state;return true;
+}
+function commitOraclePreference(kind,id=''){
+ if(!directionApi)return false;
+ const saved=directionApi.commitFeedPreference(localStorage,kind,id);
+ if(!saved.ok){feedState=readDirections();status.textContent='Could not save or confirm this preference on your device.';return false}
+ feedState=saved.state;return true;
+}
+function adultAllowed(entry){
+ if(selectedDepartment==='adult')return agePolicy?.isPreference(entry)||
+  Boolean(agePolicy?.read().browsingThisVisit&&agePolicy?.isAdult(entry));
+ return agePolicy?agePolicy.canAutoShow(entry):!/21\+|adult|dispensary|cannabis/i.test(entry.category);
+}
+function eligible(){
+ const cards=entries.filter(available).filter(adultAllowed).filter(e=>!(feedState?.hidden||[]).includes(e.feedId)).filter(e=>
+  selectedDepartment==='all'||Boolean(departmentApi?.matchesDepartment(e,selectedDepartment)));
+ if(selectedTab==='following')return cards.filter(e=>(feedState?.following||[]).includes(e.feedId));
+ if(selectedTab==='for-you')return cards.filter(e=>{
+  if(nonProfiling(e))return false;
+  const mine=(feedState?.following||[]).includes(e.feedId);
+  const category=departmentApi?.departmentFor(e);
+  return mine||Boolean(category&&(feedState?.interests||[]).includes(category));
+ });
+ return cards;
+}
+function liveCatalog(){return eligible().filter(e=>selectedTab!=='for-you'||!nonProfiling(e)).map(e=>({id:e.feedId,name:e.title,category:e.category,
+ feature:e.feature,study:e.study,official:e.official||'',family:cardFamily(e)}));}
 function updateTabs(){
  updateInventory();
+ if(hideCard)hideCard.hidden=!active||!directionApi||Boolean(agePolicy?.isPreference(active));
+ if(saveCategory&&categoryPicker){
+  const valid=departmentApi?.INTEREST_DEPARTMENTS.some(d=>d.id===selectedDepartment);
+  saveCategory.hidden=!valid;
+  const selected=(feedState?.interests||[]).includes(selectedDepartment);
+  saveCategory.textContent=selected?'✓ In For You':'+ Add to For You';
+  saveCategory.setAttribute('aria-pressed',String(selected));
+ }
+
   for(const button of host.querySelectorAll('[data-oracle-family]')){
   const count=eligible().filter(e=>cardFamily(e)===button.dataset.oracleFamily).length;
   button.disabled=count===0;
@@ -255,7 +374,7 @@ function updateTabs(){
  followingPublisherFeed?.sync({tab:selectedTab});
  if(follow){
   const saved=Boolean(active&&feedState?.following.includes(active.feedId));
-  follow.hidden=!active;
+  follow.hidden=!active||active.id.startsWith('source-');
   follow.textContent=saved?'✓ Following':'+ Follow';
   follow.setAttribute('aria-pressed',String(saved));
  }
@@ -301,7 +420,7 @@ function predict(){
  proposed=null;
  if(expanded)return;
  const possible=eligible();
- if(!possible.length){next.disabled=true;reason.textContent='Your Following view is empty. Return to Public and add a card with + Follow.';return;}
+ if(!possible.length){next.disabled=true;reason.textContent=selectedTab==='for-you'?'Choose a department and tap Add to For You, or Follow a card in Public.':selectedTab==='following'?'Following is empty. Follow a card from Public first.':'No ready cards in this category. Choose another carousel.';return;}
  if(directionApi&&feedState){
   const present=liveCatalog();
   const context={...feedState,catalog:present,quantScores:quantWeights};
@@ -312,16 +431,15 @@ function predict(){
   const balanced=familyApi?.selectNextFamilyPool(tour.cards,cardFamily(active))||tour.cards;
   const pick=directionApi.nextFeedDirection(balanced,selectedTab,context,active?.feedId||'');
   proposed=possible.find(e=>e.feedId===pick.card?.id)||null;
-  reason.textContent=proposed?(proposed.title+' · '+pick.reason+
-   ' · '+tour.remaining+' other cards in this round'):
-   'Use a card to help choose the next useful action.';
+  reason.textContent=proposed?('Next card: '+proposed.title+
+   ' · '+Math.max(0,tour.remaining-1)+' more cards remain this round'):'Select a card to continue.';
  }else{
   const rest=possible.filter(x=>x!==active);
   const groups=['accepted','website','original'],pos=groups.indexOf(cardFamily(active));
   const nextFamily=groups[(pos+1)%groups.length];
   proposed=rest.filter(e=>cardFamily(e)===nextFamily).sort((a,b)=>a.count-b.count)[0]||
    rest.sort((a,b)=>a.count-b.count)[0]||possible[0];
-  reason.textContent=proposed?'Next: '+proposed.title:'';
+  reason.textContent=proposed?'Next card: '+proposed.title:'Select a card to continue.';
  }
  next.disabled=possible.length<2;
  primeCardImage(proposed);
@@ -353,9 +471,12 @@ tabButtons.forEach(b=>b.addEventListener('click',()=>{
  if(active)seenByTab[selectedTab].add(active.feedId);
  feedState=directionApi?readDirections():feedState;
  updateTabs();
- if(selectedTab==='following'&&!eligible().some(e=>e===active)){
-  returnActive();const first=eligible()[0];if(first)show(first,false);else{
-   now.textContent='No followed interactive cards';status.textContent='Use Public and tap + Follow on any live card.';
+ if(!eligible().includes(active)){
+  returnActive();const first=eligible()[0];if(first)show(first,false);
+  else{
+   now.textContent=selectedTab==='for-you'?'Choose your For You interests':selectedTab==='following'?'No followed interactive cards':'No cards in this category';
+   status.textContent=selectedTab==='for-you'?'Use Add to For You on a selected category or Follow an original card.':
+    selectedTab==='following'?'Use Public and tap + Follow on any live card.':'Select a different category to discover original cards.';
   }
  }
  if(selectedTab==='for-you')void connectQuant({select:true,revision});
@@ -363,7 +484,7 @@ tabButtons.forEach(b=>b.addEventListener('click',()=>{
 }));
 follow?.addEventListener('click',()=>{
  if(!directionApi||!active)return;
- feedState=directionApi.toggleFollowing(readDirections(),active.feedId);storeDirections();
+ if(!commitOraclePreference('follow',active.feedId)){updateTabs();predict();return;}
  if(selectedTab==='following'&&!feedState.following.includes(active.feedId)){
   returnActive();const first=eligible()[0];if(first)show(first,false);
   else {now.textContent='No followed interactive cards';status.textContent='Choose Public and follow a card to fill this view.';}
@@ -387,13 +508,45 @@ void import('/following-publisher-feed.mjs?v=20261031-following1').then(({mountF
  });
  followingPublisherFeed?.sync({tab:selectedTab});
 }).catch(()=>{const target=document.getElementById('oracleFollowingFeed');if(target)target.hidden=true;});
-Promise.all([import('/quanta-feed-rank.mjs?v=20261027-infinity-accepted2'),
+Promise.all([import('/quanta-feed-rank.mjs?v=20261111-follow-readback1'),
  import('/quanta-feed-quants.mjs?v=20261024-directions1'),
  import('/quanta-carousel-balance.mjs?v=20261027-all-families1')]).then(([r,q,f])=>{
  directionApi=r;quantApi=q;familyApi=f;feedState=readDirections();updateTabs();
  if(selectedTab==='for-you')void connectQuant();
  predict();
 }).catch(()=>{reason.textContent='Card directions are not available; original interactive cards are still usable.'});
+// This selector filters one original Oracle carousel; nothing is cloned,
+ // and current players are deactivated with the existing returnActive path.
+ categoryPicker?.addEventListener('change',()=>{
+  viewerTouched=true;selectionVersion++;
+  selectedDepartment=categoryPicker.value||'all';visited.length=0;
+  if(active&&!eligible().includes(active))returnActive();
+  if(!active){const first=eligible()[0];if(first)show(first,false);
+   else{now.textContent='No cards in this category';status.textContent='Choose a different carousel or save this department to For You.';}}
+  updateTabs();predict();
+ });
+ hideCard?.addEventListener('click',()=>{
+  if(!active||!directionApi)return;
+  const hiddenId=active.feedId;
+  if(!commitOraclePreference('hide',hiddenId)){updateTabs();predict();return;}
+  returnActive();const next=eligible()[0];if(next)show(next,false);
+  else{now.textContent='All cards in this category hidden or unavailable';
+    status.textContent='Change the category or restore hidden cards in your For You settings.';}
+  updateTabs();predict();
+  window.dispatchEvent(new CustomEvent('quantaphi:feed-updated',{detail:{origin:'oracle-viewer'}}));
+ });
+ saveCategory?.addEventListener('click',()=>{
+  if(!directionApi||!departmentApi?.INTEREST_DEPARTMENTS.some(d=>d.id===selectedDepartment))return;
+  if(!commitOraclePreference('interest',selectedDepartment)){updateTabs();predict();return;}
+  updateTabs();
+  if(selectedTab==='for-you'&&!eligible().includes(active)){returnActive();const first=eligible()[0];if(first)show(first,false);}
+  predict();
+  window.dispatchEvent(new CustomEvent('quantaphi:feed-updated',{detail:{origin:'oracle-viewer'}}));
+ });
+ void import('/quanta-context-placement.mjs?v=20261110-1').then(api=>{
+  departmentApi=api;updateTabs();if(active&&!eligible().includes(active))returnActive();
+  if(!active){const first=eligible()[0];if(first)show(first,false);}predict();
+ }).catch(()=>{status.textContent='Category selection is unavailable; your original cards remain accessible.';});
 function available(entry){
  if(!entry?.node?.isConnected)return false;
  if(entry.node.hidden)return false;
@@ -437,6 +590,7 @@ function show(entry,remember=true,automatic=false){
  const marker=document.createComment('Oracle card original location: '+entry.id);
  entry.node.parentNode.insertBefore(marker,entry.node);entry.marker=marker;
  presentOriginal(entry);primeCardImage(entry,true);stage.append(entry.node);active=entry;
+ agePolicy?.noteShown(entry);
  stage.dataset.switchboardId=entry.feedId;
  stage.dataset.switchboardTitle=entry.title;
  stage.dataset.switchboardCategory=entry.category;
@@ -459,7 +613,8 @@ function show(entry,remember=true,automatic=false){
    // the generic QuantaPhi site preview used by unrelated URLs.
    const mediaSrc=displayed.node.querySelector('[data-walmart-image],.qbp-photo,.sap-feature img,.iqc-media img,.qcx-art img,.premium-selected img,.oracle-original-cover img,img[src]')?.getAttribute('src')||'';
    mountCardActions(container,{id:displayed.feedId||displayed.id,name:displayed.title,
-    category:displayed.category,official:displayed.official,route:'/?card='+encodeURIComponent(displayed.id),mediaSrc});
+    category:displayed.category,official:displayed.official,route:'/?card='+encodeURIComponent(displayed.id),mediaSrc},
+    {showFollow:false});
    stage.append(container);
   }).catch(()=>{status.textContent='Card actions unavailable; existing card remains usable.';});
  }
@@ -477,6 +632,8 @@ function show(entry,remember=true,automatic=false){
 }
 function advance(direction){
  viewerTouched=true;selectionVersion++;
+ // Leaving an adult card with Next is a visitor skip, not inferred consent.
+ if(direction>0&&active&&agePolicy?.isAdult(active)&&!agePolicy.read().browsingThisVisit){agePolicy.noteSkipped();}
  const list=eligible();
  if(!list.length){status.textContent=selectedTab==='following'?'Follow a card in Public first.':'The original interactive cards are still initializing.';return}
  if(direction<0){
@@ -539,8 +696,42 @@ window.addEventListener('quantaphi:select-source-card',event=>{
  if(!eligible().includes(entry)){selectedTab='public';updateTabs();}
  show(entry);
 });
-next.addEventListener('click',()=>advance(1));
-prev.addEventListener('click',()=>advance(-1));
+// Changing a tall live widget may cause Chromium scroll anchoring or proximity
+// snap to move the viewport. Keep the user's previous screen position instead.
+function moveCardWithoutViewportJump(direction){
+ const startY=window.scrollY;
+ advance(direction);
+ const revision=selectionVersion;
+ const restore=()=>{
+  if(revision!==selectionVersion||document.hidden||!host.isConnected)return;
+  if(Math.abs(window.scrollY-startY)>6)window.scrollTo({top:startY,left:window.scrollX,behavior:'instant'});
+ };
+ restore();
+ requestAnimationFrame(restore);
+ requestAnimationFrame(()=>requestAnimationFrame(restore));
+}
+next.addEventListener('click',()=>moveCardWithoutViewportJump(1));
+prev.addEventListener('click',()=>moveCardWithoutViewportJump(-1));
+// Swipe the original card surface only. Never intercept interactive controls,
+// nested editors, players or ordinary vertical scrolling on Android.
+let oracleGesture=null;
+stage.addEventListener('pointerdown',event=>{
+ if(event.pointerType==='mouse'||event.target.closest('button,a,input,textarea,select,video,audio,iframe,[contenteditable],[role="button"],[data-no-swipe]'))return;
+ oracleGesture={id:event.pointerId,x:event.clientX,y:event.clientY};
+},{passive:true});
+stage.addEventListener('pointerup',event=>{
+ const g=oracleGesture;oracleGesture=null;
+ if(!g||event.pointerId!==g.id)return;
+ const dx=event.clientX-g.x,dy=event.clientY-g.y;
+ if(Math.abs(dx)<75||Math.abs(dx)<Math.abs(dy)*1.5)return;
+ moveCardWithoutViewportJump(dx<0?1:-1);
+},{passive:true});
+stage.addEventListener('pointercancel',()=>{oracleGesture=null});
+window.addEventListener('quantaphi:age-preference',event=>{
+ if(event.detail?.action==='browse')agePolicy?.acknowledgeBrowse();
+ if(event.detail?.action==='skip')agePolicy?.noteSkipped();
+ updateTabs();predict();
+});
 scroll.addEventListener('click',()=>{
  expanded=!expanded;
  document.body.classList.toggle('oracle-shelf-open',expanded);
@@ -575,6 +766,10 @@ document.body.classList.add('oracle-card-deck-active');
 // categories have no privileged opening positions.
 function chooseOpening(){
  const ready=eligible();if(!ready.length)return null;
+ // Feature the original Fred player in the first Public carousel slot only.
+ // Explicit deep links (start()), visitor-hidden cards and chosen views still win.
+ const fred=ready.find(entry=>entry.id==='fredSpacesRadio');
+ if(selectedTab==='public'&&selectedDepartment==='all'&&fred)return fred;
  // Each visit starts with another family; 116 accepted brands no longer monopolize
  // the starting slot. Preserve direct-link spotlight selection in start().
  if(openingCursor===null){
@@ -618,6 +813,8 @@ const observe=new MutationObserver(()=>{
 });
 for(const entry of entries)observe.observe(entry.node,{childList:true,subtree:false,attributes:entry.id==='result',attributeFilter:entry.id==='result'?['hidden']:undefined});
 new MutationObserver(registerLateWidgets).observe(document.querySelector('main.app')||document.body,{childList:true,subtree:true});
+registerTrendingMovieCards(); // Recover async movie feed loaded before Oracle.
+registerTrendingAppCards(); // Recover app card mounts loaded before the carousel.
 // Reads & Realms can relocate itself on an async home/search cycle. Keep
 // exactly one live DOM node and never fight the search-mode owner.
 new MutationObserver(()=>{

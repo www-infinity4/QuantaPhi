@@ -11,8 +11,10 @@ export function summarizeGate(payload){
   const live=verifiedAccounts.find(account=>account?.provider===id&&
    account.status==='connected'&&Number.isFinite(account.expiresAt)&&
    account.expiresAt>Date.now()+30000);
-  const configured=record?.configured===true||(record==null&&!!live);
-  const connected=configured&&(record?.connected===true||!!live);
+  // Fresh wallet-verified /accounts evidence overrides stale /gate/status configuration.
+  // Account sign-in never implies permissionsApproved or full runner readiness.
+  const configured=record?.configured===true||!!live;
+  const connected=summary.walletVerified&&configured&&(record?.connected===true||!!live);
   const approved=connected&&record?.permissionsApproved===true;
   // Request every capability registered for this application. A missing project
   // capability must not prevent account sign-in or imply that access was granted.
@@ -82,18 +84,19 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
  let returnIssue=returned?.result==='declined'?
   returnedProviderName+' authorization was declined. No account permission was granted.':
   returned?.result==='failed'?
-  returnedProviderName+' returned an authorization error: '+(Object.hasOwn(reasonTexts,returned?.reason)?reasonTexts[returned.reason].replaceAll('Cloudflare',returnedProviderName):'Callback could not complete.')+' Your Bubbles account is not connected.':
+  returnedProviderName+' returned an authorization error: '+(Object.hasOwn(reasonTexts,returned?.reason)?reasonTexts[returned.reason].replaceAll('Cloudflare',returnedProviderName):'Callback could not complete.')+' This provider authorization was not verified.':
   returned?.result==='received'?
   returnedProviderName+' returned to Bubbles. Waiting to verify your account with the server.':'';
  const clearReturnNote=()=>{try{host.sessionStorage?.removeItem(NOTE_KEY);}catch{}};
  const setStatus=text=>{status.textContent=text;};
+ const providerReturnStatus=(message,summary)=>message+(summary?.walletVerified===true?' Your Unified Wallet is verified; this result concerns the provider connection only.':'');
  const finalizeReturn=async(id,error)=>{
   oauthInProgress=false;
   const providerName={cloudflare:'Cloudflare',github:'GitHub',google:'Google'}[id]||'Account';
   const summary=await refresh();
   if(error){
    returnIssue=providerName+' sign-in did not complete: '+String(error.message||'Authorization could not be verified.')+
-    ' Your account remains unverified.';
+    ' This provider connection remains unverified.';
   }else if(summary?.providers?.[id]?.connected){
    clearReturnNote();
    returnIssue=summary.providers[id].approved?
@@ -104,7 +107,7 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
   }else{
    returnIssue=providerName+' returned, but Bubbles could not verify a connected account. Check that you are in the original wallet-authorized Chrome tab.';
   }
-  setStatus(returnIssue);
+  setStatus(providerReturnStatus(returnIssue,summary));
   updateButtons();
  };
  const updateButtons=()=>{
@@ -156,7 +159,7 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
   if(summary.ready){
    clearReturnNote();returnIssue='';
    setStatus('You’re signed in with the required permissions.');
-  }else if(returnIssue)setStatus(returnIssue);
+  }else if(returnIssue)setStatus(providerReturnStatus(returnIssue,summary));
   else if(summary.signedIn)setStatus('Your accounts are signed in. Optional project permissions are managed in Account Connections.');
   else if(summary.providers.github.connected)setStatus('Continue with Cloudflare.');
   else setStatus('Sign in to connect your accounts.');
@@ -202,13 +205,26 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
        }
       }catch(error){
        returnIssue='Cloudflare authorization recovery failed: '+String(error?.message||'unverified')+
-        '. Your connection remains unverified.';
+        '. This Cloudflare connection remains unverified.';
       }
     }
     lastChecked=Date.now();
     return render({...data,walletVerified:session?.walletVerified===true,
      accountsVerified:Array.isArray(accountRecords),accountRecords:accountRecords||[]});
    } catch(error) {
+    // A dropped status request is not an OAuth revocation. Keep the last
+    // server-verified account cards hidden, but remove their live green
+    // status until the next successful authenticated read.
+    if(latest&&(latest.providers.github.connected||latest.providers.cloudflare.connected)){
+     gate.dataset.ready='false';
+     gate.hidden=latest.walletVerified||latest.signedIn||(prefix==='chat'&&gate.dataset.ownerVerified==='true');
+     if(connectionSummary){
+      connectionSummary.textContent='Account check temporarily unavailable · Previously verified connections are not yet rechecked.';
+      connectionSummary.hidden=false;
+     }
+     setStatus('Account status temporarily unavailable. Retry the check; Bubbles chat remains available. A new Cloudflare sign-in is not required by this error.');
+     return null;
+    }
     latest=null;gate.hidden=prefix==='chat'&&gate.dataset.ownerVerified==='true';gate.dataset.ready='false';
     if(connectionSummary){connectionSummary.textContent='Account status unavailable · Open Account Connections to retry';connectionSummary.hidden=false;}
     if(walletIdentity){walletIdentity.hidden=true;walletIdentity.textContent='';}
@@ -216,13 +232,23 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
     if(code==='verified_wallet_required'){
      setStatus('Sign in with StarQuest to connect your existing Unified Wallet to Bubbles.');
      if(recover)recover.hidden=false;
+    }else if(code==='wallet_validation_unavailable'){
+     setStatus('Wallet verification is temporarily unavailable. Your existing sign-in was kept; use Check sign-ins again to retry. No new Cloudflare sign-in is required for this error.');
+     if(recover)recover.hidden=true;
     }else if(code==='connection_timeout'){
-     setStatus('The account check timed out. Tap Sign in with Cloudflare to retry.');
+     setStatus('The account check timed out. Your existing sign-in was not changed. Use Check sign-ins again to retry; no new Cloudflare authorization is required by this error.');
+     if(recover)recover.hidden=true;
     }else{
-     setStatus('Could not check the account session. Tap Sign in with Cloudflare to retry; no permissions were changed.');
+     // Service errors (including D1 read exhaustion) are not proof that a
+     // previously authenticated wallet was revoked. Never suggest OAuth here.
+     setStatus('Account check temporarily unavailable. Your existing sign-in was not changed. Use Check sign-ins again to retry; no new Cloudflare authorization is required by this error.');
+     if(recover)recover.hidden=true;
     }
+    // Only a confirmed missing wallet can offer authentication recovery.
+    // A failed service read must not visually invite a new OAuth session.
+    const missingWallet=code==='verified_wallet_required';
     for(const id of ['github','cloudflare']){
-     cards[id].hidden=false;actions[id].hidden=false;
+     cards[id].hidden=!missingWallet;actions[id].hidden=!missingWallet;
      labels[id].textContent='';
      actions[id].textContent='Sign in with '+(id==='github'?'GitHub':'Cloudflare');
     }

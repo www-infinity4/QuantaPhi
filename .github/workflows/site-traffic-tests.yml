@@ -2,13 +2,16 @@ name: Site traffic safety checks
 on:
   pull_request:
     paths:
+      - 'index.html'
       - 'site-traffic.js'
       - 'traffic-intelligence.html'
       - 'traffic-intelligence-core.mjs'
       - 'test/traffic-intelligence.test.mjs'
       - 'data/site-traffic.json'
+      - 'data/site-traffic-lifetime.json'
       - 'workers/site-traffic/**'
       - 'test/site-traffic.test.mjs'
+      - 'test/site-traffic-cache.test.mjs'
       - '.github/workflows/site-traffic-tests.yml'
   workflow_dispatch:
 permissions:
@@ -27,4 +30,4 @@ jobs:
           node --check site-traffic.js
           node --check workers/site-traffic/worker.mjs
           node --check traffic-intelligence-core.mjs
-          node --test test/site-traffic.test.mjs test/traffic-intelligence.test.mjs
+          node --test test/site-traffic.test.mjs test/site-traffic-cache.test.mjs test/traffic-intelligence.test.mjs
