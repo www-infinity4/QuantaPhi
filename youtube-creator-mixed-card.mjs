@@ -66,7 +66,7 @@ export function mountMixedCreatorCard(root,card){
   // Preserve a separate owner-only view without claiming verified uploader IDs.
   const owner=REVIEWED_OWNER_VIDEO_LINKS.map(v=>({
    channelId:'owner',videoId:v.videoId,sourceUrl:v.sourceUrl,
-   title:v.title,publishedAt:null,origin:'owner'
+   title:v.displayTitle||v.title,sourceTitle:v.title,publishedAt:null,origin:'owner'
   }));
   if(filter==='owner')rows.push(...owner);
   for(const channel of chs){
@@ -87,7 +87,7 @@ export function mountMixedCreatorCard(root,card){
    if(requested>0)mixed.unshift(...mixed.splice(requested,1));
   }
   return mixed.filter(v=>(filter==='all'||filter===v.channelId)&&
-   (!query||[v.title,titleFor(v,chs)].join(' ').toLocaleLowerCase().includes(query)));
+   (!query||[v.title,v.sourceTitle,titleFor(v,chs)].join(' ').toLocaleLowerCase().includes(query)));
  }
  function setChannelFilter(chs){
   const options=[{id:'all',name:'All channels'},{id:'owner',name:'Owner-submitted videos'},...chs.map(c=>({id:c.key,name:c.name}))];
