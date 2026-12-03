@@ -42,6 +42,42 @@ test("populated Following feed stays at the user's scroll position after a card 
  await expect(nav).toBeVisible();
 });
 
+for(const width of [320,360,393]){
+ test(`delayed artist offers keep their reserved height at ${width}px`,async({page})=>{
+  await page.setViewportSize({width,height:844});
+  let release;
+  const providerReady=new Promise(resolve=>{release=resolve});
+  await page.route('https://itunes.apple.com/search?**',async route=>{
+   await providerReady;
+   const url=new URL(route.request().url());
+   const steve=url.searchParams.get('term')==='Steve Miller Band Book of Dreams';
+   await route.fulfill({contentType:'application/javascript',body:
+    url.searchParams.get('callback')+'('+JSON.stringify({results:steve?[{
+     wrapperType:'collection',collectionType:'Album',artistName:'Steve Miller Band',
+     collectionName:'Book of Dreams',
+     artworkUrl100:'https://is1-ssl.mzstatic.com/image/thumb/Music/fixture/100x100bb.jpg',
+     collectionViewUrl:'https://music.apple.com/us/album/book-of-dreams/1234'
+    }]:[]})+');'});
+  });
+  await page.route('https://is1-ssl.mzstatic.com/**',route=>
+   route.request().url().endsWith('unavailable.jpg')?route.abort():route.fulfill({
+    contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"/>'
+   }));
+  await ready(page);
+  const rail=page.locator('#radioArtistOfferRail');
+  await expect(rail).toBeVisible();
+  const height=await rail.evaluate(e=>e.getBoundingClientRect().height);
+  release();
+  await expect(rail.locator('.rao-foot')).toContainText('retailer verifies');
+  await expect(rail.locator('.rao-product')).toHaveCount(1);
+  await expect.poll(()=>rail.evaluate(e=>e.getBoundingClientRect().height)).toBe(height);
+  await rail.locator('img').evaluate(img=>{img.src='https://is1-ssl.mzstatic.com/unavailable.jpg'});
+  await expect(rail.locator('.rao-product')).toHaveCount(0);
+  await expect.poll(()=>rail.evaluate(e=>e.getBoundingClientRect().height)).toBe(height);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBeTruthy();
+ });
+}
+
 test.describe('fine-pointer narrow desktop',()=>{
  test.use({viewport:{width:390,height:844},isMobile:false,hasTouch:false});
  test('arrow clicks do not trigger touch-only snap or reanchor',async({page})=>{

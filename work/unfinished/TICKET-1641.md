@@ -1,26 +1,26 @@
 ---
 issue: 1641
 project: "Classic Rock official music buttons with artist-linked releases"
-state: implementing
+state: source_tested
 dot: "🟡"
 progress_percent: 65
-progress_basis: "Six artist on-page controls plus compact source-backed digital album offer source and focused tests authored; exact-head CI, browser verification, independent review, and deployment outstanding"
-sessions_spent: 3
+progress_basis: "Source integration and fixture-backed Node/mobile UI checks complete; exact-head CI/review and real provider/device/release acceptance outstanding (65% estimated, not live)"
+sessions_spent: 4
 sessions_remaining_estimate: "1–2 acceptance sessions; timing unverified"
-agent: "ChatGPT"
+agent: "Copilot PR #1700 source reconciliation"
 lease_id: null
 lease_expires_at: null
 task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
 branch: fix/integrate-news-radio-artist-offers-20261105
-last_observed_utc: "2026-11-05"
-tests: "New regression source and Node test; source contract checks passed locally; full GitHub CI outstanding"
+last_observed_utc: "2026-12-03"
+tests: "51 focused Node tests pass; 7 Android-scroll and 4 artist-UI Chromium tests pass with synthetic provider responses"
 merged: false
 deployed: false
 live_verified: false
 blocker: "Exact-head GitHub CI, review, Cloudflare deployment, Android click/readback"
-next_action: "Run exact-head radio-artist-offers CI and independent review of PR #1655; reconcile main conflicts before release, then verify on Android"
+next_action: "Independently review PR #1700 exact-head source/CI; verify actual provider playback/product metadata, then separately authorize Android/Cloudflare acceptance"
 ---
 
 # Canonical issue
@@ -86,3 +86,19 @@ Owner reiterated requirements: Infinity Radio remains playing inside News Phi; c
 ## Nov 5 clean integration checkpoint
 
 Prior artist player PR #1655 and separate album shelf #1631 are `mergeable_state=dirty`. Six artist buttons, one visible shared official player, source-validated album artwork, two-item low-height artist merchandise rail, and tests were ported to the clean integrated branch, preserving main's recent station and failed-track recovery logic. No unlicensed music download, audio-only hidden YouTube embed, wallet change, sold ad, retailer price or checkout claimed. Existing drafts preserved for audit. No exact-head CI, independent review, website release or Android acceptance yet.
+
+## Session 4 — 2026-12-03 · authorized PR #1700 review repair
+
+Request: https://github.com/www-infinity4/QuantaPhi/pull/1700#issuecomment-7371886870. Agent: Copilot; bounded source/tests only. No coordinator lease claimed; existing null lease/fence/session/expiry preserved. No production authorization inferred.
+
+- Exact starting head `85b84b4f596300d1ccb52ac84a81aed159e6f745`; merge `e8fd041d1038c6761e30a39ce8bc470faa82f7b1` has that head and inspected current main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` as parents. Final repair commit is the Git commit containing this checkpoint, with its exact SHA in the PR reply.
+- Reconciled all five reported conflict paths. Kept shared persistent visible artist dock/no outbound music-button navigation, while carrying main's four verified Steve Miller tracks, three Pink Floyd tracks, revised REO/Cheap Trick recordings, Next/continuous queue behavior and official source fallback into the common controller. Next while paused stays paused. Delayed API/player readiness cannot restart after Stop, radio/station selection or page hiding.
+- Retained current main's homepage additions/script pins, radio search/catalog/recovery and intentional no-forced-scroll behavior. Existing canonical issues, account isolation, signed receipts, wallet-asset separation, branch/release gates remain unchanged.
+- Read actual failed run 42090026720/job 127465321687: 80/81 browser tests passed; the old Following-feed scroll expectation failed by 103.203125px. Main's replacement scroll tests pass unchanged. Separately reproduced a real 320px delayed-offer rail height change, fixed reserved product/status geometry with keyboard-scrollable product contents, and added delayed-response/broken-artwork regressions at 320/360/393px.
+- Local receipts: **51/51 Node tests**, **7/7 Android-scroll Chromium tests**, **4/4 artist-control Chromium tests**. Existing artist source tests now assert the actual shared transport/verified queues rather than removed per-card iframe implementation. The quality workflow runs the new mobile UI spec. Provider API/iframe responses in these browser tests are synthetic; none prove real music playback, provider approval or product availability.
+- Read-only code review identified missing focus reacquisition before player readiness and playlist-position bookkeeping after provider auto-advance. Both corrected with dynamic Node regressions; resume no longer reloads an automatically advanced track.
+- A fine-pointer 320px exploratory check exposed an existing sponsor overflow; Android touch-mode tests pass. No unrelated sponsor code changed.
+
+**Status:** 🟡 `source_tested`, **65% estimated** (source/contract/fixture UI milestones achieved; exact-head hosted CI, independent release approval, real provider/device/readback acceptance incomplete). Sessions spent 4; remaining estimated 1–2 acceptance sessions, effort unknown. Tickets stay open. No merge to main, deployment, credits, spending, wallet/auth change or real Android acceptance performed.
+
+**Next single action:** independently inspect final PR #1700 head and hosted CI receipts, then run actual official-provider playback/product readback under the existing release gates. Cloudflare and Android acceptance remain separately authorized.

@@ -8,9 +8,9 @@ if(radio&&!document.getElementById('radioArtistOfferRail')){
  style.textContent=[
   '#radioArtistOfferRail{box-sizing:border-box;margin:7px 0 12px;padding:9px 11px;border:1px solid #b8cecf;border-radius:14px;background:#f4f9f7;color:#24444b;font:inherit}',
   '#radioArtistOfferRail .rao-head{display:flex;gap:7px;align-items:center;flex-wrap:wrap}',
-  '#radioArtistOfferRail .rao-head strong{flex:1;font-size:14px;line-height:1.35;letter-spacing:.02em}',
+  '#radioArtistOfferRail .rao-head strong{flex:1;min-width:0;font-size:14px;line-height:1.35;letter-spacing:.02em}',
   '#radioArtistOfferRail .rao-head button{min-width:44px;min-height:44px;padding:6px 9px;border:1px solid #b7cccb;border-radius:9px;background:#fff;color:#254d55;font-size:17px}',
-  '#radioArtistOfferRail .rao-feed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:7px}',
+  '#radioArtistOfferRail .rao-feed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:7px;height:120px;overflow:auto;align-content:start;scrollbar-gutter:stable}',
   '#radioArtistOfferRail .rao-product{display:flex;gap:8px;min-width:0;padding:7px;border:1px solid #d0dcdb;border-radius:10px;background:#fff;align-items:center}',
   '#radioArtistOfferRail .rao-product img{width:67px;height:67px;flex:0 0 67px;object-fit:cover;border-radius:6px;background:#e4edef}',
   '#radioArtistOfferRail .rao-info{min-width:0;display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere}',
@@ -18,7 +18,7 @@ if(radio&&!document.getElementById('radioArtistOfferRail')){
   '#radioArtistOfferRail .rao-info small{font-size:11px;line-height:1.25;color:#537078}',
   '#radioArtistOfferRail .rao-actions{display:flex;gap:5px;flex-wrap:wrap;margin-top:3px}',
   '#radioArtistOfferRail .rao-actions a{font-size:12px;font-weight:800;line-height:1.3;text-decoration:underline;color:#155668}',
-  '#radioArtistOfferRail .rao-foot{font-size:11px;line-height:1.45;color:#4b6971;margin:7px 0 0}',
+  '#radioArtistOfferRail .rao-foot{height:48px;overflow:auto;font-size:11px;line-height:1.45;color:#4b6971;margin:7px 0 0}',
   '#radioArtistOfferRail :is(a,button):focus-visible{outline:3px solid #8b5aba;outline-offset:2px}',
   '@media(max-width:470px){#radioArtistOfferRail .rao-feed{grid-template-columns:1fr}}'
  ].join('\n');
@@ -37,6 +37,9 @@ if(radio&&!document.getElementById('radioArtistOfferRail')){
  const next=node('button','','›');next.type='button';next.setAttribute('aria-label','Next artist offer');
  heading.append(title,previous,next);
  const feed=node('div','rao-feed');
+ feed.tabIndex=0;
+ feed.setAttribute('role','region');
+ feed.setAttribute('aria-label','Artist products; scroll for more offers');
  const note=node('p','rao-foot','Looking up official full-album artwork… No sponsored placements or prices are claimed.');
  note.setAttribute('role','status');
  root.append(heading,feed,note);

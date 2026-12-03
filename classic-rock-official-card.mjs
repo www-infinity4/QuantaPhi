@@ -1,7 +1,7 @@
 /* Compact band selections feed one shared visible YouTube dock. Music taps
  * never launch other sites or create a player in each Oracle card. Official
  * merchandise links below remain voluntary external merchant actions. */
-import {CLASSIC_ROCK_BANDS,linkIsAllowed} from './classic-rock-official-catalog.mjs';
+import {CLASSIC_ROCK_BANDS,linkIsAllowed} from './classic-rock-official-catalog.mjs?v=20261106-artist-radio3';
 const root = document.getElementById('classicRockOfficialMusicCard');
 if(root && root.dataset.officialRockMounted!=='true'){
  root.dataset.officialRockMounted='true';
@@ -25,6 +25,7 @@ if(root && root.dataset.officialRockMounted!=='true'){
   '#classicRockOfficialMusicCard .cr-artist{display:flex;align-items:center;gap:9px;min-width:0;min-height:61px;padding:8px;border:1px solid #cadbde;border-radius:14px;background:#fff;color:#25444a;text-decoration:none;cursor:pointer;text-align:left;font:inherit;}',
   '#classicRockOfficialMusicCard .cr-artist[aria-current="true"]{border-color:#0d737a;background:#eef9f9;}',
   '#classicRockOfficialMusicCard .cr-play{display:grid;flex:none;place-items:center;width:48px;height:48px;border-radius:50%;background:#136a76;color:#fff;font-size:22px;font-weight:850;line-height:1;}',
+  '#classicRockOfficialMusicCard .cr-radio-next{min-width:44px;min-height:44px;border:1px solid #b5d6d7;border-radius:10px;background:#fff;color:#155164;font-size:18px;cursor:pointer;}',
   '#classicRockOfficialMusicCard .cr-artist-label{min-width:0;overflow-wrap:anywhere;font-size:15px;font-weight:800;line-height:1.25;}',
   '#classicRockOfficialMusicCard .cr-artist:focus-visible,#classicRockOfficialMusicCard .cr-offer:focus-visible{outline:3px solid #8b56b5;outline-offset:3px;}',
   '#classicRockOfficialMusicCard .cr-offers{border-top:1px solid #cadbde;padding-top:12px;}',
@@ -46,6 +47,9 @@ if(root && root.dataset.officialRockMounted!=='true'){
  heading.append(record,introWrap);
  const artistList=node('nav','cr-artist-list');
  artistList.setAttribute('aria-label','Select artist music without leaving QuantaPhi');
+ const next=node('button','cr-radio-next','⏭');next.type='button';
+ next.setAttribute('aria-label','Next selected artist track');next.disabled=true;
+ next.addEventListener('click',()=>window.InfinityArtistMusic?.next(root.dataset.selectedArtist));
  const offersSection=node('section','cr-offers');
  offersSection.setAttribute('aria-label','Official artist releases and merchandise');
  const offerTitle=node('h3','cr-offer-heading');
@@ -73,6 +77,7 @@ if(root && root.dataset.officialRockMounted!=='true'){
    offerGrid.append(link);
   }
   root.dataset.selectedArtist=band.id;
+  next.hidden=!(band.tracks?.length>1);
   for(const [id,link] of links) link.setAttribute('aria-current',String(id===band.id));
  }
  for(const band of CLASSIC_ROCK_BANDS){
@@ -88,12 +93,13 @@ if(root && root.dataset.officialRockMounted!=='true'){
   artistList.append(artistLink);
  }
  window.addEventListener('infinity:artist-state',event=>{
+  next.disabled=event.detail?.id!==root.dataset.selectedArtist;
   for(const [id,control] of links){
    const on=event.detail?.id===id&&Boolean(event.detail.playing);
    control.setAttribute('aria-pressed',String(on));
    const glyph=control.querySelector('.cr-play');if(glyph)glyph.textContent=on?'Ⅱ':'▶';
   }
  });
- root.append(heading,artistList,offersSection,note);
+ root.append(heading,artistList,next,offersSection,note);
  if(CLASSIC_ROCK_BANDS.length)renderOffers(CLASSIC_ROCK_BANDS[0]);
 }

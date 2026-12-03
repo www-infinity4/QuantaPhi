@@ -8,18 +8,18 @@ state: source_tested
 dot: "🟡"
 progress_percent: 30
 progress_basis: "5 focused local mock tests passed for web reader / navigation; production iframe, real browser, Android Media3 and release not verified"
-sessions_spent: 1
+sessions_spent: 3
 sessions_remaining_estimate: unknown
-agent: "ChatGPT bounded web-navigation repair"
+agent: "Copilot PR #1700 source reconciliation"
 lease_id: null
 lease_expires_at: null
 task_session_id: null
 fence: null
-last_observed_at_utc: "2026-11-04T02:58:09.389Z"
+last_observed_at_utc: "2026-12-03"
 repo: www-infinity4/QuantaPhi
 branch: fix/integrate-news-radio-artist-offers-20261105
 head_sha: null
-pr: null
+pr: 1700
 tests:
   - "Node 22 local isolated source: node --test test/news-phi-continuous-audio.test.mjs — 5/5 PASS (mock DOM)"
   - "node --check news-phi-continuous-audio.js — PASS"
@@ -29,7 +29,7 @@ merged: false
 deployed: false
 live_verified: false
 blocker: "Exact-head CI, independent code review, real Chromium/Android News Phi iframe and media-focus checks, and Cloudflare release not verified"
-next_action: "Run exact-head Node CI and an Android browser test: Play Infinity Radio, open both News Phi links, verify uninterrupted sound and Play/Pause/Next, then review release"
+next_action: "Review PR #1700 exact-head CI, then independently verify real Android News Phi playback; native Media3 remains separate"
 ---
 
 # Infinity Radio / News Phi continuity · web stopgap under issue 1411
@@ -53,3 +53,12 @@ Run exact-head CI and independently review the reader, then test on Chrome Andro
 ## Nov 5 clean integration checkpoint
 
 Prior PR #1654 was `mergeable_state=dirty`. Same-page News reader and its test were ported to `fix/integrate-news-radio-artist-offers-20261105` from latest inspected main `d5a1510d0dd338f97638f838f8c45e9adb608609`. Main radio's newer retry logic preserved. This is source integration, not proof of production or Android continuity; native Media3 issue remains open. New exact-head CI, independent approval and device playback proof required.
+
+## Session 3 — 2026-12-03 · PR #1700 review repair
+
+- Authorized request: https://github.com/www-infinity4/QuantaPhi/pull/1700#issuecomment-7371886870. Copilot bounded source/test reconciliation; no coordinator lease claimed (lease/fence/session/expiry remain null), no other active lease present in the inspected checkpoints.
+- Starting head `85b84b4f596300d1ccb52ac84a81aed159e6f745`; true merge `e8fd041d1038c6761e30a39ce8bc470faa82f7b1` incorporates inspected current main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66`, not only the older observed `b7e84ca` snapshot. Final repair SHA is recorded in the PR reply and Git history containing this checkpoint.
+- Existing five News Phi mock-DOM tests pass within the 51-test focused integration/artist/radio suite. Radio catalog, search, retry/recovery and main's no-forced-scroll behavior retained. Browser checks use synthetic provider fixtures; no real news-provider framing or Android audio receipt inferred.
+- Existing CI run 42090026720 failed its former forced-arrow-position assertion (103.203125px vs <35px); current main supersedes forced scrolling. Its unchanged four Android-scroll tests passed locally after merge. A genuine delayed-offer layout change was reproduced at 320px and fixed with a stable, internally scrollable rail; three added width regressions pass.
+- Status remains 🟡 `source_tested`, **30% estimated** for the broader issue: web source/mock coverage only; real browser/provider, native service/device and release acceptance remain missing. Sessions spent 3 (initial reader, integration, this repair); remaining unknown. No APK, keyboard, voice, wallet/auth, deployment or spending changes.
+- Blocker/next action: independent exact-head CI/review, then separately authorized provider/Android/Cloudflare acceptance. Canonical issue remains open; this checkpoint is not a native Media3 completion receipt.
