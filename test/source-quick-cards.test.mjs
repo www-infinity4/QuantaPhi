@@ -3,14 +3,21 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {Script} from 'node:vm';
 import {QUICK_CARD_SOURCES,findSourceCard,validSourceCard,PUBLIC_SOURCE_IDS,isPublicSourceCard} from '../source-quick-cards.mjs';
+import {CREATOR_SOURCES} from '../creator-post-catalog.mjs';
+import {YOUTUBE_CREATOR_SOURCES} from '../youtube-creator-catalog.mjs';
+import {JULIE_DERU_SOURCES} from '../julie-deru-catalog.mjs';
+import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE,AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE} from '../youtube-creator-mixed-core.mjs';
+import {REVIEWED_OWNER_VIDEO_CARDS} from '../youtube-owner-video-links.mjs';
+import {FAMILY_TV_SOURCE} from '../family-parenting-tv-core.mjs';
+import {MILK_MAMAS_SOURCE} from '../milk-mamas-catalog.mjs';
 const home=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const detail=readFileSync(new URL('../source-quick-card.html',import.meta.url),'utf8');
 const launcher=readFileSync(new URL('../source-quick-cards.mjs',import.meta.url),'utf8');
 const deck=readFileSync(new URL('../oracle-card-deck.js',import.meta.url),'utf8');
 const tools=readFileSync(new URL('../quanta-card-experience.mjs',import.meta.url),'utf8');
-test('all twenty-three provider quick cards exist, have unique IDs and real HTTPS original links',()=>{
- assert.equal(QUICK_CARD_SOURCES.length,23);
- assert.equal(new Set(QUICK_CARD_SOURCES.map(c=>c.id)).size,23);
+test('all twenty-seven provider quick cards exist, have unique IDs and real HTTPS original links',()=>{
+ assert.equal(QUICK_CARD_SOURCES.length,27);
+ assert.equal(new Set(QUICK_CARD_SOURCES.map(c=>c.id)).size,27);
  for(const card of QUICK_CARD_SOURCES){
   assert.ok(validSourceCard(card),card.id);
   assert.equal(findSourceCard(card.id),card);
@@ -20,7 +27,7 @@ test('all twenty-three provider quick cards exist, have unique IDs and real HTTP
  }
  assert.equal(findSourceCard('not-registered'),null);
  assert.deepEqual(QUICK_CARD_SOURCES.map(p=>p.id),
- ['google','youtube','facebook','instagram','chatgpt','gemini','claude','microsoft-copilot','ibm-watsonx','levis','copilot','x','reddit','tiktok','whatsapp','bing','yahoo-news','cnn','fox-one','fox-one-live-news','fox-news','tv-guide','starmaker']);
+ ['google','youtube','facebook','instagram','chatgpt','avatar-ai','gemini','claude','microsoft-copilot','ibm-watsonx','levis','copilot','microsoft-ai-builder','x','reddit','tiktok','whatsapp','bing','yahoo-news','cnn','fox-one','fox-one-live-news','fox-news','tv-guide','starmaker','harley-davidson','indian-motorcycle']);
 });
 test('Google and Bing start real engine requests inside the Infinity Viewer',()=>{
  for(const id of ['google','bing']){
@@ -36,7 +43,7 @@ test('Google and Bing start real engine requests inside the Infinity Viewer',()=
 });
 test('homepage and Oracle swipe each original provider card with its controls, no viewer detour',()=>{
  assert.match(home,/id="siteQuickCards"/);
- assert.match(home,/source-quick-cards\.mjs\?v=20261027-karaoke1/);
+ assert.match(home,/source-quick-cards\.mjs\?v=20261106-gemini-oncard1/);
  assert.match(launcher,/item\.dataset\.sourceId=card\.id/);
  assert.match(launcher,/mountCardTools\(tools,card\)/);
  assert.match(launcher,/quantaphi:source-cards-ready/);
@@ -65,11 +72,14 @@ test('provider permissions and content limitations remain explicit',()=>{
  assert.match(findSourceCard('whatsapp').details,/cannot be embedded/);
  assert.match(findSourceCard('starmaker').details,/backing tracks/);
  assert.match(findSourceCard('fox-news').details,/draft-only/);
- assert.match(findSourceCard('chatgpt').details,/not get embedded/);
+ assert.match(findSourceCard('chatgpt').details,/Framing depends on the provider and browser/);
+ assert.match(findSourceCard('chatgpt').details,/not synchronized to QuantaPhi/);
  assert.ok(!launcher.includes('localStorage.setItem'));
  assert.ok(!launcher.includes('navigator.geolocation'));
  assert.ok(!launcher.includes('navigator.mediaDevices.getUserMedia'));
- assert.ok(!launcher.includes('fetch('));
+ assert.match(launcher,/fetch\(GEMINI_CARD_API/,'Gemini is allowed to use its verified in-card API route');
+ assert.match(launcher,/client\.call\('\/accounts'\)/,'Google accounts come from wallet-verified connection service');
+ assert.doesNotMatch(launcher,/fetch\(\s*['\"]https:\/\/gemini\.google\.com/,'No consumer Gemini cookie or session scraping');
 });
 
 test('cross-origin links cannot white-screen the local Infinity iframe',()=>{
@@ -113,12 +123,23 @@ test('functional source cards enter Public while link-only integrations remain s
  assert.deepEqual(PUBLIC_SOURCE_IDS,[
   'google','bing','youtube','reddit','x','tiktok','starmaker','fox-one','fox-one-live-news',
   'cnn','fox-news','yahoo-news','tv-guide','facebook','instagram','whatsapp',
-  'chatgpt','gemini','claude','copilot','microsoft-copilot','ibm-watsonx','levis'
+  'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-copilot','ibm-watsonx','levis',
+  'microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
+  ...CREATOR_SOURCES.map(c=>c.id),
+  ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
+  ...JULIE_DERU_SOURCES.map(c=>c.id),
+  CREATOR_MIX_SOURCE.id,
+  LANDING_AUTISM_SOURCE.id,
+  AGORA_SOU_MAE_SOURCE.id,
+ AUTISM_OUT_LOUD_SOURCE.id,
+ ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
+ FAMILY_TV_SOURCE.id,
+ MILK_MAMAS_SOURCE.id
  ]);
- assert.equal(PUBLIC_SOURCE_IDS.length,23);
+ assert.equal(PUBLIC_SOURCE_IDS.length,34+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length);
  assert.equal(isPublicSourceCard(findSourceCard('chatgpt')),true);
  for(const card of QUICK_CARD_SOURCES)assert.equal(isPublicSourceCard(card),PUBLIC_SOURCE_IDS.includes(card.id));
- assert.match(launcher,/QUICK_CARD_SOURCES.filter\(isPublicSourceCard\)/);
+ assert.match(launcher,/ACTIVE_SOURCE_CARDS\.filter\(isPublicSourceCard\)/);
  assert.match(deck,/node.dataset.sourceReady!=='true'/);
  assert.match(deck,/const requested=entries.find/);
 });
@@ -136,4 +157,17 @@ test('FOX One exact original video post is source-linked, without fabricating a 
  assert.match(tools,/widgets\?\.load/);
  assert.match(tools,/Third-party autoplay is controlled/);
  assert.match(tools,/qcx-fox-one-brand/);
+});
+
+test('ChatGPT card only requests its actual official website, with no credential interception',async()=>{
+ const {officialView}=await import('../quanta-official-viewer.mjs');
+ const frame=readFileSync(new URL('../quanta-official-viewer.mjs',import.meta.url),'utf8');
+ assert.equal(officialView('chatgpt').url,'https://chatgpt.com/');
+ assert.equal(officialView('https://evil.test'),null);
+ assert.match(frame,/frame\.src=site\.url/);
+ assert.match(frame,/Sign in at /);
+ assert.match(frame,/target='_blank'/);
+ assert.doesNotMatch(frame,/sessionStorage|localStorage|document\.cookie|postMessage\s*\(|api\.openai\.com/);
+ assert.match(launcher,/if\(card\.id==='chatgpt'\)mountOfficialViewer\(item,card\.id\)/);
+ assert.match(detail,/quanta-official-viewer\.css/);
 });

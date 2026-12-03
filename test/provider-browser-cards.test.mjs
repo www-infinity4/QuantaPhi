@@ -54,7 +54,8 @@ test('official provider quick-card URLs never pretend to pass Google sessions',(
  assert.ok(Object.values(PROVIDER_DESTINATIONS).every(v=>new URL(v[1]).protocol==='https:'));
  const source=fs.readFileSync(new URL('../source-quick-cards.mjs',import.meta.url),'utf8');
  for(const id of ['microsoft-copilot','ibm-watsonx','levis'])assert.ok(source.includes("source('"+id+"'"));
- assert.ok(source.includes("mountOwnerGeminiBrowserTool"));
+ assert.doesNotMatch(source,/mountOwnerGeminiBrowserTool/);
+ assert.match(source,/mountGeminiTools\(area\)/);
 });
 test('owner Gemini card checks authorization and never fabricates a provider answer',async()=>{
  assert.match(browserAnswerText({state:'completed_browser_run',summary:'sample'}),/not independently verified/);
