@@ -62,8 +62,9 @@ export async function appendSession(archive,spec){
  return {...structuredClone(archive),sessionCatalog:{format:FORMAT,accountBinding:archive.accountBinding,entries:[...structuredClone(entries),entry]}};
 }
 export async function sealSessionArchive(archive,passphrase){
- await verifySessionCatalog(archive);
- return sealUserArchive(archive,passphrase);
+ const snapshot=structuredClone(archive);
+ await verifySessionCatalog(snapshot);
+ return sealUserArchive(snapshot,passphrase);
 }
 export async function openSessionArchive(sealed,passphrase,expectedHead){
  const archive=await openUserArchive(sealed,passphrase);
