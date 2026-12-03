@@ -144,6 +144,12 @@ const reviewedLinks=[{
  sourceUrl:'https://www.youtube.com/watch?v=XNXSduqwZ54',
  observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
  contentBoundary:'general-media'
+}
+,{
+ videoId:'bomGzT7_j4A',title:'YouTube video bomGzT7_j4A (title unverified)',
+ sourceUrl:'https://www.youtube.com/watch?v=bomGzT7_j4A',
+ observedAt:'2026-11-22',publishedAt:null,publisherVerified:false,
+ titleVerified:false,contentBoundary:'general-media'
 },
 {
  videoId:'LQXArAgVeqw',title:'YouTube video LQXArAgVeqw (title unverified)',

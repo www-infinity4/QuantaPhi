@@ -320,6 +320,16 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Next:** exact-head follow-up CI, guarded merge, reload live card and verify 16 loaded videos, Load More/search/Stop. State `source_tested`; one continuing documented session, no signed runner lease. Parent #1603 stays open; production RSS availability and physical Android playback remain separate unverified items.
 
 
+## Session · 2026-11-22 · owner video bomGzT7_j4A
+
+- **Owner request:** `https://youtu.be/bomGzT7_j4A?is=VbAJtzPUfc87mmVT`, a full-channel Quick Card and a Star Coin creator wallet earned from each attributed eligible view of a show on QuantaPhi.
+- **Canonical source ticket:** #1603; **wallet/reconciliation ticket:** #317. Reuse current owner-video database, public Oracle carousel and the existing View More player; no competing new carousel.
+- **Source staging:** one public owner-supplied video ID, original watch URL, safe display title clearly marked *unverified*. Publisher identity/channel ID, title, upload date, complete archive and embed availability **not independently established**. Never assign a wallet to an inferred creator. The existing mixed-feed viewer is not proof that a channel was fully imported.
+- **Source patch:** branch `feat/owner-video-bomGzT7-creator-ledger-1603-20261122`; test-first commit `ebd23948ff364e842813064ab9907c47844046bf`; catalog commit `e80c1696e9aa2855ab24fce379682aa5fd88cd67`.
+- **Acceptance gates:** new owner link appears once in public Media Quick Cards and paginated View More; optional YouTube playback begins only after a tap; direct source fallback; no invented uploader, rights, or view count. Focused tests, exact-head CI, independent review, merge, deployment and Android readback **not yet evidenced** at this checkpoint.
+- **Creator payout boundary:** `0` verified billable views and `0` issued credits from this request, not an estimate of real views. Show-performer attribution, eligible first-party impression rules, bot/duplicate exclusion, unique receipt ID, agreed rate, wallet identity, explicit rights/consent, reconciled funded Star Coin supply and atomic D1 wallet transfers require #317 verification. No client-only page view may mint or transfer coins; never treat YouTube views as QuantaPhi ad revenue.
+- **Next executable action:** open source PR, inspect exact-head CI and focused regression result, then record independent review. #317 to deliver approved view-to-creator beneficiary policy and server-ledger receipts before crediting.
+- **Status:** source change authored, **not tested/live**; no creator wallet or Star Coin transfer changed. Session documented 2026-11-22; additional engineering/review sessions unknown.
 ## Session · 2026-11-22 · owner video LQXArAgVeqw
 
 - **Source/authorization:** owner supplied https://youtu.be/LQXArAgVeqw?is=W5wBIZBTGFYd2bgV, requesting one Quick Card; reuse issue #1603 and existing Oracle Public/Media owner-video source/player, not a new provider/archive.
@@ -468,3 +478,11 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+## Session · 2026-12-03 · PR #2077 main reconciliation
+
+- **Scope:** owner-requested reconciliation of `0d83b7deae7637e5c5aff87d8baf2826f733fc44` with `main` `f52d6422ad69dd24e9a1f82572d5362ca13c96a6` on the existing PR and issue; the owner's cited `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` is an ancestor of that main tip.
+- **Resolution:** preserve both sides of the owner-video catalog, both sets of source regressions and all unfinished-work index and ticket records. No new publisher, playback-rights, account, consent or wallet claims.
+- **Local evidence:** the existing creator workflow's 14-file Node suite passed 134 tests on the integrated working tree; exact-head CI and browser verification remain separate gates. The historic CI at `0d83b7d` is not integrated-head evidence.
+- **Status:** 🔴 `source_tested`, estimated 2/6 scoped gates (source integration and local source regression); exact-head CI, review/merge, live browser/deployment and physical Android acceptance remain. Two documented sessions for this video; remaining unknown. No signed runner lease claimed.
+- **Next single action:** inspect exact-head CI on PR #2077; do not infer deployment, private credential access, playback rights or wallet credits from these tests.
