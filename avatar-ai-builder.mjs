@@ -295,6 +295,12 @@ function mountBuilder(root) {
     }
   });
   observer.observe(root);
+  const siteNav = document.querySelector('.bubbles-site-nav');
+  if (siteNav) {
+    new IntersectionObserver(entries => {
+      document.body.classList.toggle('avatar-builder-nav-visible', entries[0].isIntersecting);
+    }).observe(siteNav);
+  }
 }
 
 const root = document.getElementById('avatarBuilder');

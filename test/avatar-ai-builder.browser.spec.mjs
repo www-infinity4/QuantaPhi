@@ -18,6 +18,30 @@ async function seek(builder, value) {
   }, value);
 }
 
+test('Bubbles chat remains accessible while the builder is visible', async ({page}) => {
+  await page.setViewportSize({width:390, height:844});
+  await page.goto(base + '/bubbles.html');
+  await expect(page.locator('body')).toHaveClass(/avatar-builder-viewing/);
+  const launcher = page.locator('.ba-launcher');
+  await expect(launcher).toBeVisible();
+  await launcher.click();
+  await expect(page.locator('.ba-panel textarea[aria-label="Message Bubbles"]')).toBeVisible();
+  await page.locator('.ba-close').click();
+  await page.locator('#avatarBuilder').scrollIntoViewIfNeeded();
+  await expect(page.locator('body')).toHaveClass(/avatar-builder-viewing/);
+  await launcher.click();
+  await expect(page.locator('.ba-panel textarea[aria-label="Message Bubbles"]')).toBeVisible();
+  await page.locator('.ba-close').click();
+  await page.locator('.bubbles-site-nav').scrollIntoViewIfNeeded();
+  await expect(page.locator('body')).toHaveClass(/avatar-builder-nav-visible/);
+  for (const selector of ['.bubbles-nav-brand', '.bubbles-nav-more summary']) {
+    const control = page.locator(selector);
+    const box = await control.boundingBox();
+    expect(await page.evaluate(({x,y}) => Boolean(document.elementFromPoint(x,y)?.closest('.ba-launcher')),
+      {x:box.x+box.width/2,y:box.y+box.height/2})).toBe(false);
+  }
+});
+
 for (const width of [320, 360, 393, 1024]) {
   test('builder playback and layout choices on the real Bubbles page at ' + width + 'px', async ({page}, testInfo) => {
     await page.setViewportSize({width, height:850});

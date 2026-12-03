@@ -287,9 +287,8 @@
   #avatarBuilder *, #avatarBuilder *::before, #avatarBuilder *::after { transition-duration: 0s !important; }
 }
 
-/* The existing floating orb must not cover playback or layout choices. The
-   Bubbles conversation and its Notes/tools viewer still open normally. */
-body.avatar-builder-viewing .ba-launcher { display: none !important; }
+/* Keep the orb away from playback, but out of the site navigation when it is visible. */
+body.avatar-builder-viewing:not(.avatar-builder-nav-visible) .ba-launcher { top: 12px; bottom: auto; }
 
 /* Authenticated owner-ticket notices are not part of the simulated replay. */
 #avatarBuilder .av-activity { margin: 0 12px 14px; padding: 0 12px 10px; border: 1px solid #d2ded5; border-radius: 12px; background: #f6fbf7; font-size: 1rem; }

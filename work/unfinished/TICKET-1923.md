@@ -5,7 +5,7 @@ state: source_tested
 dot: "🟡"
 progress_percent: unknown
 progress_basis: "Earlier Avatar/Nuance cards merged in PR #1924. The initial Nuance source-card phase was estimated at 44%; overall five-thread pilot completion remains unknown. Visual builder and community perspectives acceptance remain pending."
-sessions_spent: 5
+sessions_spent: 6
 sessions_remaining_estimate: unknown
 agent: GPT
 lease_id: null
@@ -126,3 +126,10 @@ Check the PR's exact-head CI, especially `test/avatar-ai-card.test.mjs`, `test/s
 **Limitations and release holds:** A StarQuest pseudonym proves a member credential in these tests, not a unique human. Text may self-identify even if member IDs are omitted; explicit consent must disclose this before a real rollout. Removing opt-in stops **future advisory queries** but cannot recall already copied text; before launching, the service needs deletion/retention and contributor controls independently reviewed. A model calling Gemini requires an actual authorized provider integration and permissible request limits, not speculation about access to Google's private data. No live beta, D1 schema migration, Gemini call, user memory scan, production deployment, independent full security audit or Android acceptance is claimed.
 
 **Next:** exact-head PR #2118 CI and source review; only source-only merge if permitted, preserve disabled production beta until privacy acceptance and actual provider access are verified. Then build the real signed cross-tool job handoff and opt-in contributor onboarding without changing existing wallet/D1 authorizations.
+
+## December 3, 2026 · Media Star Chromium regression
+
+- On PR #1991, run https://github.com/www-infinity4/QuantaPhi/actions/runs/47024568298/job/143974187392 failed at head `84f8ea801d2788834a79272ae9ecc188dac76dad`: the builder hid the Bubbles launcher while visible, preventing chat from opening.
+- The launcher remains available, moving away from playback while the builder is visible and returning to its normal position when site navigation is visible. Added real-browser chat and navigation hit checks.
+- Local receipts: the Media Star, fresh-chat and component browser scripts and nine action-driver tests passed; the builder browser suite passed 9/9, and 65 targeted source checks passed. Exact-head GitHub CI, merge, deployment and Android acceptance remain unverified.
+- Overall pilot progress remains unknown; six documented sessions, remaining estimate unknown. No executor lease claimed. Next action: inspect the new PR head's GitHub CI and review before any permitted merge or separately authorized release.
