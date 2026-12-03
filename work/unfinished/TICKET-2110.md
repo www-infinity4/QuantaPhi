@@ -1,3 +1,33 @@
+---
+issue: 2110
+project: "Cloudflare exit migration"
+source_requests:
+  - https://github.com/www-infinity4/QuantaPhi/issues/2110
+state: scoped
+dot: "🔵"
+progress_percent: 0
+progress_basis: "2026-11-22 checkpoint: 0 of 8 migration milestones completed; later progress must be verified against issue #2110."
+sessions_spent: 1
+sessions_remaining_estimate: unknown
+agent: unassigned
+lease_id: null
+fence: null
+lease_expires_at: null
+task_session_id: null
+last_observed_at_utc: "2026-11-22"
+repo: www-infinity4/QuantaPhi
+branch: plan/cloudflare-exit-2110-20261122
+head_sha_at_checkpoint: 772f7144e2fefa933a87024ec1f7951ef4222100
+pr: https://github.com/www-infinity4/QuantaPhi/pull/2111
+tests: []
+ci: []
+merged: false
+deployed: false
+live_verified: false
+blocker: "At the 2026-11-22 checkpoint, replacement hosting and data portability were unverified."
+next_action: "Verify the current issue #2110 handoff and replacement hosting evidence."
+---
+
 # TICKET-2110 — Cloudflare exit · Google/GitHub infrastructure
 
 Canonical issue: https://github.com/www-infinity4/QuantaPhi/issues/2110  
