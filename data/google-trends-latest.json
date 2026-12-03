@@ -3,17 +3,122 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T05:38:10.697814Z",
+  "checked_at": "2026-12-03T06:01:56.496970Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "california flash flooding",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-03T05:30:00Z",
+      "related_news_urls": [
+        "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
+        "https://laist.com/news/climate-environment/storm-el-nino-flood-watch",
+        "https://www.latimes.com/california/story/2026-12-02/altadena-copes-with-tuesday-storm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTISqQCjA8_jWRFTTC1jkMa2QjRDErT0nBZuuHqxqKSjq0Rtgk9HDy6QQ1DE1Q",
+      "image_credit": "ABC7 Los Angeles",
+      "news": [
+        {
+          "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
+          "title": "Live updates: SoCal storm leaves at least 1 dead, crumbling roads, flooded freeways and potholes",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTISqQCjA8_jWRFTTC1jkMa2QjRDErT0nBZuuHqxqKSjq0Rtgk9HDy6QQ1DE1Q"
+        },
+        {
+          "url": "https://laist.com/news/climate-environment/storm-el-nino-flood-watch",
+          "title": "After a day of flooding and debris flows in SoCal, the rain is moving out. Here's where things stand",
+          "publisher": "LAist",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuDBDVDO9xdbHmg5i4LtkezmROj3OrDQrPiI1lE-NU24Mh0SgSVoD-T3iW928"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-02/altadena-copes-with-tuesday-storm",
+          "title": "‘I’ve seen worse.’ Rain falls on disaster-weary Altadena",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbpuhXikne9RRZUSRv0Dbuf8glEG12BNrIQvxcYz5qvPZsKF68Zmq_orz0oSc"
+        }
+      ]
+    },
+    {
+      "query": "zyon pullin",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T05:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/timberwolves-two-way-zyon-pullin-152417356.html",
+        "https://bvmsports.com/2026/12/01/it-was-a-good-learning-experience-zyon-pullin-shootaround-sound-12-01-26/",
+        "https://dunkingwithwolves.com/timberwolves-zyon-pullin-is-finally-getting-opportunity-to-prove-he-s-an-nba-player"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDAlWFamWLM1yOW8_LsM1_DVSosoN1O8X6LuO-O-E3CWUSHBNMynQCkNh_uVw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/timberwolves-two-way-zyon-pullin-152417356.html",
+          "title": "Timberwolves Two-Way Zyon Pullin Reflects on Opportunity in LaMelo Ball’s Absence",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDAlWFamWLM1yOW8_LsM1_DVSosoN1O8X6LuO-O-E3CWUSHBNMynQCkNh_uVw"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/01/it-was-a-good-learning-experience-zyon-pullin-shootaround-sound-12-01-26/",
+          "title": "“It Was A Good Learning Experience.” | Zyon Pullin Shootaround Sound | 12.01.26",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtIbHC5YfhN4PjlJeOkniIiN8Z1yPU3DfHxTedopVkQglvTbSei9QATIqWeTs"
+        },
+        {
+          "url": "https://dunkingwithwolves.com/timberwolves-zyon-pullin-is-finally-getting-opportunity-to-prove-he-s-an-nba-player",
+          "title": "Timberwolves' Zyon Pullin is finally getting opportunity to prove he's an NBA player",
+          "publisher": "Dunking with Wolves",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN2dbDncfUg6q3JxbewLxJCTvDk6QlS-Gn9HDBy0U0EmABv9cCUvg9vuYTn8"
+        }
+      ]
+    },
+    {
+      "query": "dune 2",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:30:00Z",
+      "related_news_urls": [
+        "https://gizmodo.com/dune-sandworm-goes-from-popcorn-bucket-to-lego-set-2000847494",
+        "https://hypebeast.com/2026/12/lego-dune-dune-shai-hulud-sandworm-of-arrakis-set-release-info",
+        "https://variety.com/2026/shopping/news/dune-sandworm-lego-set-buy-online-1236963308/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUpeWCDjl0omBIcE2Xw2RXjoBQA3CXl7N2M05H2hbVD_6GUvhRinJfS4T16Oo",
+      "image_credit": "Gizmodo",
+      "news": [
+        {
+          "url": "https://gizmodo.com/dune-sandworm-goes-from-popcorn-bucket-to-lego-set-2000847494",
+          "title": "'Dune' Sandworm Gets a New Lego Set",
+          "publisher": "Gizmodo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUpeWCDjl0omBIcE2Xw2RXjoBQA3CXl7N2M05H2hbVD_6GUvhRinJfS4T16Oo"
+        },
+        {
+          "url": "https://hypebeast.com/2026/12/lego-dune-dune-shai-hulud-sandworm-of-arrakis-set-release-info",
+          "title": "LEGO Summons Shai-Hulud With a $150 USD 'Dune' Icons Sandworm Set Built for Display",
+          "publisher": "Hypebeast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2G53cl1VSAkjN_dsPMq7EONSgCZ0If4sjCHo_zQIVuS4z5l9_5RnJpy-DYmA"
+        },
+        {
+          "url": "https://variety.com/2026/shopping/news/dune-sandworm-lego-set-buy-online-1236963308/",
+          "title": "Lego Unveils 1,837-Piece ‘Dune’ Sandworm Set With Timothée Chalamet Minifigure",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNGdFZ7ei1cIMHocjckn4o0ZFUM2pSA_rGJD5OrEUJNyms4r5LFAwS8vfcubE"
+        }
+      ]
+    },
     {
       "query": "nba trades",
       "approx_searches": "500+",
       "published_at": "2026-12-03T05:20:00Z",
       "related_news_urls": [
         "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
-        "https://bleacherreport.com/articles/25539996-ranking-top-10-nba-trade-targets-right-now-plus-landing-spots",
-        "https://www.foxsports.com.au/en-AU/news/basketball/nba-trade-rumours-2026-early-storylines-anthony-davis-josh-giddey-analysis-latest-news/13gz4ajqjg1y71jayuu9ojnxna"
+        "https://bleacherreport.com/articles/25535651-1-trade-every-nba-team-would-make-if-trade-deadline-were-today",
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/26/tyler-herro-appeared-in-6-9-of-trades-built-on/92970049007/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-bQKUWt0_Atqi-VFwDI8CbfrAoDYAbrOcYhiL-uK7Y2AA192jBXLMxkYmfAE",
       "image_credit": "ESPN",
@@ -26,18 +131,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-bQKUWt0_Atqi-VFwDI8CbfrAoDYAbrOcYhiL-uK7Y2AA192jBXLMxkYmfAE"
         },
         {
-          "url": "https://bleacherreport.com/articles/25539996-ranking-top-10-nba-trade-targets-right-now-plus-landing-spots",
-          "title": "Ranking Top 10 NBA Trade Targets Right Now, Plus Landing Spots",
+          "url": "https://bleacherreport.com/articles/25535651-1-trade-every-nba-team-would-make-if-trade-deadline-were-today",
+          "title": "1 Trade Every NBA Team Would Make If the Trade Deadline Were Today",
           "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCHvXmQa2BUTxQicuQwxeCBWUWXtlfdbN8l0FKidUU6j0UwkvwIEInAajyfZ0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQN6VByV0sU8URfSSqs9o7BYFKdiOWaCIRk3eOF-kL9FiRyOTOVSpvbF0Y6nc0"
         },
         {
-          "url": "https://www.foxsports.com.au/en-AU/news/basketball/nba-trade-rumours-2026-early-storylines-anthony-davis-josh-giddey-analysis-latest-news/13gz4ajqjg1y71jayuu9ojnxna",
-          "title": "Why Bulls could make $12m Giddey move; Warriors' all-in Curry gamble — Early NBA trade storylines",
-          "publisher": "Fox Sports",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/26/tyler-herro-appeared-in-6-9-of-trades-built-on/92970049007/",
+          "title": "Tyler Herro appeared in 6.9% of trades built on …",
+          "publisher": "HoopsHype",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSo4qVcxqacQwDxJS9c3wi3R3J_xn6kPnZNLtk8Jj-1zm9DyJlp5wk7inzQyEM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuEMxHAzS3feTCrp7XaRcbV3WoASU9oJScFuLScPl85-fC2mm9pM3Ahon-XB4"
         }
       ]
     },
@@ -47,6 +152,7 @@
       "published_at": "2026-12-03T05:20:00Z",
       "related_news_urls": [
         "https://www.bdtonline.com/sports/national_sports/mammoth-stars-hockey/image_5df4cc9c-7f1a-5453-b8c7-2043e5e85b90.html",
+        "https://demokratis.co.id/en/utah-mammoth-hockey-community-growth",
         "https://www.slugmag.com/community/the-mammoth-effect-hockey-community-among-the-salt-and-mountains/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnISkdrKZAQosyHf4CZQNy9PdsxI4S2sd6E8eBZNxCy-1ZcpaQeAQoTCci3pU",
@@ -60,6 +166,13 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnISkdrKZAQosyHf4CZQNy9PdsxI4S2sd6E8eBZNxCy-1ZcpaQeAQoTCci3pU"
         },
         {
+          "url": "https://demokratis.co.id/en/utah-mammoth-hockey-community-growth",
+          "title": "Utah Mammoth Expands Hockey Community Across Utah",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGTp2MBVlCBO-t2fP-r6hvxXCU8pAK3T0LxxMcX9MbGzbcQVaddzTJhB6mVyw"
+        },
+        {
           "url": "https://www.slugmag.com/community/the-mammoth-effect-hockey-community-among-the-salt-and-mountains/",
           "title": "The Mammoth Effect: Hockey Community Among the Salt and Mountains",
           "publisher": "SLUG Magazine",
@@ -69,142 +182,72 @@
       ]
     },
     {
+      "query": "rsa 2048",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:20:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+        "https://www.theinformation.com/newsletters/ai-agenda/anthropics-cryptography-findings-spooked-encryption-experts",
+        "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwWgN4C19RzFzyAk6GsytOc6IjDft1XKkzJLGZlC7MqYcf3KsS957bFpAqFVo",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
+          "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwWgN4C19RzFzyAk6GsytOc6IjDft1XKkzJLGZlC7MqYcf3KsS957bFpAqFVo"
+        },
+        {
+          "url": "https://www.theinformation.com/newsletters/ai-agenda/anthropics-cryptography-findings-spooked-encryption-experts",
+          "title": "Why Anthropic’s Cryptography Findings Spooked Encryption Experts",
+          "publisher": "The Information",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9HxIYbL1z8O3fNsJWKOFmufyydbQz6YhHlAxg4E7zM4hm520F_CRm4ihs6xU"
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
+          "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYF5Zk4j8nzybCswTzLFVRj1JCCnIdLSOu5W20C1sv6YC81CDDes0TM7qn4N0"
+        }
+      ]
+    },
+    {
       "query": "jack lowden",
       "approx_searches": "200+",
       "published_at": "2026-12-03T05:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/11/30/arts/television/pride-prejudice-emma-corrin-jack-lowden-dolly-alderton.html",
-        "https://www.reuters.com/business/media-telecom/the-original-rom-com-emma-corrin-leads-new-pride-prejudice-adaptation-2026-12-01/",
-        "https://www.whowhatwear.com/fashion/cover-features/emma-corrin-pride-and-prejudice-2026"
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jack-lowden-asked-losing-james-140719448.html",
+        "https://deadline.com/2026/12/jack-lowden-james-bond-audition-question-funny-response-1237236766/",
+        "https://www.thedailybeast.com/obsessed/jack-lowden-squirms-through-awkward-james-bond-questions"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7xnUWs2Ca6DYjgPgyMfGrRARFmSV4mCWQQp9Z9S3ppFvZ8rjc6fGZVcld9Q4",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxNIN5pmuubUeI4WqDTeDWB4BQCYCP1cAYLruuPFHVzRIYWO8n8fkeTZBoIjg",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/11/30/arts/television/pride-prejudice-emma-corrin-jack-lowden-dolly-alderton.html",
-          "title": "‘Pride and Prejudice’ Gets the Millennial Treatment",
-          "publisher": "The New York Times",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jack-lowden-asked-losing-james-140719448.html",
+          "title": "Jack Lowden is asked about losing out on James Bond: ‘Can’t comment on if I’m going to be the next Batman’",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7xnUWs2Ca6DYjgPgyMfGrRARFmSV4mCWQQp9Z9S3ppFvZ8rjc6fGZVcld9Q4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxNIN5pmuubUeI4WqDTeDWB4BQCYCP1cAYLruuPFHVzRIYWO8n8fkeTZBoIjg"
         },
         {
-          "url": "https://www.reuters.com/business/media-telecom/the-original-rom-com-emma-corrin-leads-new-pride-prejudice-adaptation-2026-12-01/",
-          "title": "'The original rom-com' — Emma Corrin leads new 'Pride and Prejudice' adaptation",
-          "publisher": "Reuters",
+          "url": "https://deadline.com/2026/12/jack-lowden-james-bond-audition-question-funny-response-1237236766/",
+          "title": "Jack Lowden Gives Funny Response To Interviewer’s Questions About James Bond Audition",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3q_39mtCU32ASUREwhQ-nCJ3qEZACX2xBUUkpyv5WpTS1JEMLdSwyzSB-QFs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNiJSJlP8dlOq4VX79guqFIttY1wjvig0dbUeNBoOg2f_re8-rqQGIJ4q8ajA"
         },
         {
-          "url": "https://www.whowhatwear.com/fashion/cover-features/emma-corrin-pride-and-prejudice-2026",
-          "title": "Emma Corrin on Elizabeth Bennet, Sisterhood, and the Art of Escapism",
-          "publisher": "Who What Wear",
+          "url": "https://www.thedailybeast.com/obsessed/jack-lowden-squirms-through-awkward-james-bond-questions",
+          "title": "James Bond Loser Squirms Through Awkward Casting Questions",
+          "publisher": "The Daily Beast",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvBaTitenXb-XBEFUXDl-XYdfrrCj78GT9V2llEKghNxLsk9-7GCj0RaBTIzs"
-        }
-      ]
-    },
-    {
-      "query": "vladimir guerrero jr.",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:10:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
-        "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-vladimir-guerrero-235156077.html",
-        "https://heavy.com/sports/mlb/toronto-blue-jays/vladimir-guerrero-career-news-mlb-lockout/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
-          "title": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-vladimir-guerrero-235156077.html",
-          "title": "Toronto Blue Jays: Vladimir Guerrero Jr. Set to Play in LIDOM",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMgZHihbKW8U717be4o3NGfWW5E6OpNKoYjqG28d3xrn6FfTM612iDpp-qLwg"
-        },
-        {
-          "url": "https://heavy.com/sports/mlb/toronto-blue-jays/vladimir-guerrero-career-news-mlb-lockout/",
-          "title": "Toronto Blue Jays’ Vladimir Guerrero Jr. Career News Emerges Amid MLB Lockout",
-          "publisher": "Heavy.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3zZmWVJeBYokZrdInS5EkJIILvNK03B5XtOcO312kyBRf5Wv49BKIW3ANgaU"
-        }
-      ]
-    },
-    {
-      "query": "gamestop game informer vault auction",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:10:00Z",
-      "related_news_urls": [
-        "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-        "https://aftermath.site/game-informer-vault-auction/",
-        "https://kotaku.com/gamestop-auctions-off-priceless-game-informer-vault-2001002777"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYNf6zF4o5ZrghVF9PFHNIm52PONGXXsHNzxvGApikZwXr81JxBgAsblWSSVg",
-      "image_credit": "The Verge",
-      "news": [
-        {
-          "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-          "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYNf6zF4o5ZrghVF9PFHNIm52PONGXXsHNzxvGApikZwXr81JxBgAsblWSSVg"
-        },
-        {
-          "url": "https://aftermath.site/game-informer-vault-auction/",
-          "title": "GameStop, Not Content With Previous Ghoulishness, Is Auctioning Off Game Informer's Vault",
-          "publisher": "Aftermath",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL9sjbLD3XsgdcW1NPWiXNBh-gUtlejOmcH3F7T9rzwbtJWvpogbP01xBojes"
-        },
-        {
-          "url": "https://kotaku.com/gamestop-auctions-off-priceless-game-informer-vault-2001002777",
-          "title": "Meme Stock Vulture GameStop Auctions Off Priceless Game Informer Vault",
-          "publisher": "Kotaku",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdUZmbuyHdb5eAikl9z4MCrDAtFg5fYdN7TvpcjztZwUmDYnzG_Eav1u6SjGU"
-        }
-      ]
-    },
-    {
-      "query": "david benavidez",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/boxing/article/david-benavidez-signs-new-multi-fight-pbc-deal-targeting-oleksandr-usyk-and-jai-opetaia-mega-fights-213307426.html",
-        "https://www.cbssports.com/boxing/news/david-benavidez-2027-fights-jai-opetaia-oleksandr-usyk-artur-beterbiev/",
-        "https://www.skysports.com/boxing/news/13617940/oleksandr-usyk-targets-david-benavidez-wbc-open-to-cruiserweight-title-petition-from-former-heavyweight-champion"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOJYBViWr9XMt3tavRf8jVr9kjmq9tTvJKUWIhQQa4OAT_zojbM6MvdvSUjw4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/boxing/article/david-benavidez-signs-new-multi-fight-pbc-deal-targeting-oleksandr-usyk-and-jai-opetaia-mega-fights-213307426.html",
-          "title": "David Benavidez signs new multi-fight PBC deal, targeting Oleksandr Usyk and Jai Opetaia mega-fights",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOJYBViWr9XMt3tavRf8jVr9kjmq9tTvJKUWIhQQa4OAT_zojbM6MvdvSUjw4"
-        },
-        {
-          "url": "https://www.cbssports.com/boxing/news/david-benavidez-2027-fights-jai-opetaia-oleksandr-usyk-artur-beterbiev/",
-          "title": "David Benavidez sets ambitious plan for 2027 with fights against Jai Opetaia, Oleksandr Usyk and more",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh1459_RDidqAeTCOe--21d6GhtQE5npQVAZwsUDjPvI2fzVP3bksIBasK17g"
-        },
-        {
-          "url": "https://www.skysports.com/boxing/news/13617940/oleksandr-usyk-targets-david-benavidez-wbc-open-to-cruiserweight-title-petition-from-former-heavyweight-champion",
-          "title": "Oleksandr Usyk targets David Benavidez - WBC open to cruiserweight title petition from former heavyweight champion",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnYMRZ676oHODtdGG4JmAyEdXC-3_zb3bAf-do10IMAbUzXnIBO9B3wndJePQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuuEAn__h82Trh3bQjxUfGfBazaCokkLQY_wT1IOnGiNPP9QegrmGCdiPPWSo"
         }
       ]
     },
@@ -244,107 +287,72 @@
       ]
     },
     {
-      "query": "florence pugh",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-03T05:00:00Z",
+      "query": "vladimir guerrero jr.",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:10:00Z",
       "related_news_urls": [
-        "https://deadline.com/gallery/dune-part-three-premiere-red-carpet-photos-warner-bros/",
-        "https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
-        "https://people.com/zendaya-run-part-three-red-carpet-photos-12295215"
+        "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
+        "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-vladimir-guerrero-235156077.html",
+        "https://www.hitc.com/vladimir-guerrero-jr-makes-surprise-career-move-amid-mlb-lockout/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD1ysoMjU4eXfJTLzcipoqUjPVThqdDbl-tqVVYXCNSeI_9_oY4EkzuRCYeo0",
-      "image_credit": "Deadline",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk",
+      "image_credit": "Forbes",
       "news": [
         {
-          "url": "https://deadline.com/gallery/dune-part-three-premiere-red-carpet-photos-warner-bros/",
-          "title": "'Dune: Part Three' Premiere Red Carpet Photos: Zendaya, Timothée Chalamet, Anya Taylor-Joy, Florence Pugh & More",
-          "publisher": "Deadline",
+          "url": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
+          "title": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD1ysoMjU4eXfJTLzcipoqUjPVThqdDbl-tqVVYXCNSeI_9_oY4EkzuRCYeo0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk"
         },
         {
-          "url": "https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
-          "title": "‘Dune: Part 3’ Premiere Moved to Wednesday Due to Severe Weather Forecast",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWvJSoOS3-azgR5ODy23KxnS65o05qYl-q-cKfOCoghx8feWzsb2D-ADCc-UI"
-        },
-        {
-          "url": "https://people.com/zendaya-run-part-three-red-carpet-photos-12295215",
-          "title": "Zendaya Brings Sci-Fi Glamour to ‘Dune: Part Three World’ Premiere in 2 Futuristic Outfits",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6uQgBFfxoAibxUrATIMXYbNARRgYcgezQaq1oxrDiu62NcN5PCxwaR2oj7jo"
-        }
-      ]
-    },
-    {
-      "query": "dick vitale",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-03T05:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/cayden-boozer-powers-no-13-duke-past-no-3-florida-for-second-straight-win-over-top-10-opponent-044539735.html",
-        "https://www.cbssports.com/college-basketball/news/duke-florida-acc-sec-title-hunt-track-cayden-boozer-jon-scheyer/",
-        "https://www.dukechronicle.com/article/duke-mens-basketball-florida-game-recap-ngongba-boozer-sarr-blackwell-boumtje-boumtje-wilkins-20261202"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiS632bujrJ0mENSfawqjoZosKh8nUurQiaf2gAVMUQkQUKHDN3yr_AZXvXAc",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/cayden-boozer-powers-no-13-duke-past-no-3-florida-for-second-straight-win-over-top-10-opponent-044539735.html",
-          "title": "Cayden Boozer powers No. 13 Duke past No. 3 Florida for second straight win over top-10 opponent",
+          "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-vladimir-guerrero-235156077.html",
+          "title": "Toronto Blue Jays: Vladimir Guerrero Jr. Set to Play in LIDOM",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiS632bujrJ0mENSfawqjoZosKh8nUurQiaf2gAVMUQkQUKHDN3yr_AZXvXAc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMgZHihbKW8U717be4o3NGfWW5E6OpNKoYjqG28d3xrn6FfTM612iDpp-qLwg"
         },
         {
-          "url": "https://www.cbssports.com/college-basketball/news/duke-florida-acc-sec-title-hunt-track-cayden-boozer-jon-scheyer/",
-          "title": "'We found the recipe:' Cayden Boozer cooks, and now the Blue Devils' season is back on the title-hunt track",
-          "publisher": "CBS Sports",
+          "url": "https://www.hitc.com/vladimir-guerrero-jr-makes-surprise-career-move-amid-mlb-lockout/",
+          "title": "Vladimir Guerrero Jr. makes surprise career move amid MLB lockout",
+          "publisher": "HITC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf4eDzLAT6xbAEHKL5lDpZcaPeXKLbkexVy6lB_geHrnNCBmy9xHiX-h_rki0"
-        },
-        {
-          "url": "https://www.dukechronicle.com/article/duke-mens-basketball-florida-game-recap-ngongba-boozer-sarr-blackwell-boumtje-boumtje-wilkins-20261202",
-          "title": "DRAIN THE SWAMP: Boozer’s 25 propel No. 13 Duke men’s basketball past No. 3 Florida in 74-63 road win",
-          "publisher": "The Duke Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPku1yxSPXaw0IUEhss7YqFiXqQDIABWffN1yC_RjDEBz2TR8PFFsPn-jtprE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7gJ7lNgDeHz71qn587QRJuOmOLSoZfQ1k_b5i_-zHUib8l6RewwohG0KsfM0"
         }
       ]
     },
     {
-      "query": "ms rachel petition",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T05:00:00Z",
+      "query": "gamestop game informer vault auction",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:10:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/petition-cancel-ms-rachel-surpasses-221625945.html",
-        "https://www.newsweek.com/entertainment/ms-rachel-politics-democrat-hamas-accusation-12785908",
-        "https://nypost.com/2026/12/02/us-news/ms-rachel-criticizes-insults-of-mamdani-and-el-sayed-suggesting-everyone-learn-arabic/"
+        "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+        "https://aftermath.site/game-informer-vault-auction/",
+        "https://interestingengineering.com/culture/gamestop-14000-item-gaming-archive-auction"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCUyLGW9QUvKGGTsMVkczzg7tTObGjHIDhg8xreouRbvKjuIh47pHVy7KY-IM",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYNf6zF4o5ZrghVF9PFHNIm52PONGXXsHNzxvGApikZwXr81JxBgAsblWSSVg",
+      "image_credit": "The Verge",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/petition-cancel-ms-rachel-surpasses-221625945.html",
-          "title": "Petition to Cancel Ms. Rachel Surpasses 60,000 Signatures Amid Support for Children in Gaza",
-          "publisher": "Yahoo",
+          "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+          "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+          "publisher": "The Verge",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCUyLGW9QUvKGGTsMVkczzg7tTObGjHIDhg8xreouRbvKjuIh47pHVy7KY-IM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYNf6zF4o5ZrghVF9PFHNIm52PONGXXsHNzxvGApikZwXr81JxBgAsblWSSVg"
         },
         {
-          "url": "https://www.newsweek.com/entertainment/ms-rachel-politics-democrat-hamas-accusation-12785908",
-          "title": "Examining Ms. Rachel’s Politics After ‘Hamas Spokesperson’ Accusation",
-          "publisher": "Newsweek",
+          "url": "https://aftermath.site/game-informer-vault-auction/",
+          "title": "GameStop, Not Content With Previous Ghoulishness, Is Auctioning Off Game Informer's Vault",
+          "publisher": "Aftermath",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdmhrhNM7NapIDoNuHHTxyMr75XLbHVMZ-eZUuNK_hzX4BuKJvwOaU3tK8EOY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL9sjbLD3XsgdcW1NPWiXNBh-gUtlejOmcH3F7T9rzwbtJWvpogbP01xBojes"
         },
         {
-          "url": "https://nypost.com/2026/12/02/us-news/ms-rachel-criticizes-insults-of-mamdani-and-el-sayed-suggesting-everyone-learn-arabic/",
-          "title": "Ms. Rachel criticizes insults of Mamdani and El-Sayed, suggests everyone ‘learn Arabic’",
-          "publisher": "New York Post",
+          "url": "https://interestingengineering.com/culture/gamestop-14000-item-gaming-archive-auction",
+          "title": "GameStop auctions off historic 14,000-item video game archive on eBay with no limit",
+          "publisher": "Interesting Engineering",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqH6796WNd7j4WQSzUt_8G1cSKnNk84YpalUI3l3YSxee-UOQR3D_NvOdFdMo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEMY2gAwPzUAGz4Bhok-FWbZ0L8s6z5OmZ1rSEQJgKl9S4L4QQJJKZIYLyjps"
         }
       ]
     }
