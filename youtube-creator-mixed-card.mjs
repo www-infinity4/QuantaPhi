@@ -45,14 +45,14 @@ export function mountMixedCreatorCard(root,card){
  panel.append(title,info,controls,status,feed,more,add,addStatus,channelsBox);
  root.append(panel);
 
- let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false;
+ let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false,pendingPaint=false;
  const live=new Map();
  const channels=()=>{
   const found=[...CREATOR_CHANNELS];
   for(const raw of saved){
    const parsed=parseCreatorInput(raw);
    if(parsed?.type!=='channel'||found.some(c=>c.channelId===parsed.channelId))continue;
-   if(found.length>=8)break;
+   if(found.length>=CREATOR_CHANNELS.length+8)break;
    found.push({key:parsed.channelId,name:'Added YouTube channel · '+parsed.channelId.slice(-6),
     channelId:parsed.channelId,url:'https://www.youtube.com/channel/'+parsed.channelId,seed:[]});
   }
@@ -97,7 +97,8 @@ export function mountMixedCreatorCard(root,card){
   select.value=filter;
  }
  function paint(){
-  stopPlayer();
+  pendingPaint=false;
+  if(frame&&panel.contains(frame))stopPlayer();
   const chs=channels();setChannelFilter(chs);
   channelsBox.replaceChildren();
   for(const channel of chs)channelsBox.append(anchor('Full '+channel.name+' videos on YouTube',
@@ -136,7 +137,7 @@ export function mountMixedCreatorCard(root,card){
     iframe.allow='accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share';
     iframe.allowFullscreen=true;iframe.style.width='100%';
     playback.append(iframe);frame=iframe;stop.hidden=false;
-    frameStop=()=>{playback.replaceChildren();stop.hidden=true;};
+    frameStop=()=>{playback.replaceChildren();stop.hidden=true;if(pendingPaint)queueMicrotask(paintWhenIdle);};
    }),stop,anchor('Original video',video.sourceUrl));
    item.append(image,heading,original,actions,playback);feed.append(item);
   }
@@ -155,10 +156,15 @@ export function mountMixedCreatorCard(root,card){
    live.set(channel.key,rows);
   }catch{/* Preserve reviewed links and report partial availability. */}
  }
+ function paintWhenIdle(){
+  if(!panel.isConnected)return;
+  if(frame&&panel.contains(frame)){pendingPaint=true;return}
+  paint();
+ }
  async function refresh(){
   if(busy)return;busy=true;paint();
   const list=channels();await Promise.all(list.map(fetchLatest));
-  busy=false;paint();
+  busy=false;paintWhenIdle();
  }
  select.addEventListener('change',()=>{filter=select.value;visible=BATCH;paint()});
  search.addEventListener('input',()=>{query=search.value.trim().toLocaleLowerCase();visible=BATCH;paint()});
@@ -169,8 +175,8 @@ export function mountMixedCreatorCard(root,card){
   if(saved.some(raw=>JSON.stringify(parseCreatorInput(raw))===JSON.stringify(parsed))){
    addStatus.textContent='That channel or video is already in your list.';return;
   }
-  if(parsed.type==='channel'&&channels().length>=8){
-   addStatus.textContent='Eight channels at a time are supported. Use existing channels or add individual videos.';return;
+  if(parsed.type==='channel'&&channels().length>=CREATOR_CHANNELS.length+8){
+   addStatus.textContent='Up to eight additional channel links are supported. Use existing channels or add individual videos.';return;
   }
   if(saved.length>=80){addStatus.textContent='Your saved list is full (80 links).';return;}
   const normalized=parsed.type==='video'?'https://www.youtube.com/watch?v='+parsed.videoId:
@@ -182,7 +188,10 @@ export function mountMixedCreatorCard(root,card){
   addStatus.textContent=(persisted?'Saved on this device. ':'Added for this session only; device storage unavailable. ')+
    (parsed.type==='handle'?'Channel link saved; add /channel/UC… to load recent videos.':
     parsed.type==='channel'?'Recent uploads will be checked from YouTube.':'Video link appears in the mixed feed.');
-  if(parsed.type==='channel')void refresh();
+  if(parsed.type==='channel'){
+   const channel=channels().find(c=>c.channelId===parsed.channelId);
+   if(channel)void fetchLatest(channel).then(paintWhenIdle);
+  }
  });
  paint();void refresh();return true;
 }
