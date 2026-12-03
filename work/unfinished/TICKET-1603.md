@@ -426,6 +426,26 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Next single executable action:** Inspect source-plus-checkpoint branch head's Creator Quick Cards and other exact-head CI, review diff against current main, then gate merge and separately verify website/Android playback.
 
 
+## Session — owner WKIVlHQRXF4 source Quick Card (2026-11-22)
+
+- **Canonical issue:** #1603. **Draft PR:** #2098, https://github.com/www-infinity4/QuantaPhi/pull/2098. **Branch:** `feat/owner-youtube-WKIVlHQRXF4-1603-20261122` from main; no merge or production deployment.
+- **Owner source:** https://youtu.be/WKIVlHQRXF4?is=9h2PE4iGFeeXFutq; canonical watch URL https://www.youtube.com/watch?v=WKIVlHQRXF4. YouTube page title observed as **11 de julho de 2019** on 2026-11-22. This title is not evidence of upload date. Publisher, exact upload date, embeddability, rights, age classification and source-channel coverage remain unverified.
+- **RED-first test commit:** `651b46a8308e392d082f680c5afe1fb56c7fcc0b`, `test/youtube-owner-WKIVlHQRXF4.test.mjs`. At this branch head, source inspection found zero `WKIVlHQRXF4` rows where the regression requires exactly one. **This is a structural RED proof only; an executable failing Node test was not yet observed.**
+- **GREEN source commit:** `a47503bc904a87548f3373a606588fe731497291`, exactly one source link in `youtube-owner-video-links.mjs`, reusing existing Oracle Public/Media card and owner View More feed. Structural count check found exactly one row. Tests/CI are not yet established as passing on this head.
+- **Scope:** No added iframe/player code, media rehost, publisher claim, full-channel claim, advertising label, Star Coins, wallet mutation or payouts. No credentials, branching-rule bypass or production release.
+- **State:** source_staged / 🔴. **Progress estimate for this one video:** 2/7 gates (owner source identified; source row and test staged); executed Node regression, exact-head CI, independent review, permitted merge, Cloudflare readback and Android tap-to-play acceptance are still outstanding. **Sessions:** one scoped source-edit session; further effort unknown.
+- **Blocker / next smallest action:** Run `node --test test/youtube-owner-WKIVlHQRXF4.test.mjs` and relevant existing creator-card regressions on the exact PR head; inspect GitHub Actions and remediate in the same PR before mergeability/release checks.
+
+
+## Continuation — WKIVlHQRXF4 owner-reported filming-visibility review (2026-11-22)
+
+- **Owner-directed concern:** The owner reports that they and a child requested that the person recording appear on camera but the person did not appear. Treat as a reported observation, **not** a finding of abuse, rule violation, lack of consent, or identity of the filmmaker. The exact moment has not been verified by video playback.
+- **Dedicated source-controlled case:** `CVID-20261122-WKIVlHQRXF4` in `creator-video-review-ledger.mjs`, keyed to the original YouTube ID and date recorded. Separate from the published Quick Card and not a live surveillance database. Only an anonymized owner claim, evidence flags, verification timestamps (currently empty), review rules, state and next action are recorded. No private child identifiers or camera-operator identity; no data collection, wallet changes, blacklist or automated reporting.
+- **Review distinctions:** A request that someone filming appear on screen does not itself prove a rule violation. Investigate any distinct request to **stop filming**, guardian consent, comfort and privacy only if evidence exists. YouTube's child-safety/consent guidance is relevant; no supposed universal requirement to show the operator's face is asserted.
+- **TDD:** Existing owner card regression was included in the canonical Creator workflow by commit `cc5fdb6eeb2577b904696ae859d38d3ec3b29ec4`. Creator CI [run 45026900838](https://github.com/www-infinity4/QuantaPhi/actions/runs/45026900838) failed for the expected missing `creator-video-review-ledger.mjs` import while the WKIVlHQRXF4 card check passed. Review module created in `d0188bf247c598f1f9da7f506ec23fb2c2555ce0`, validation regex corrected in `12e4361ba1c5a934968a8cc209e106c5df493dc8`.
+- **Latest observed gate before this checkpoint:** Creator run [45026984777](https://github.com/www-infinity4/QuantaPhi/actions/runs/45026984777) on `12e4361` passed source and module integration, with mobile/browser stage still in progress at observation. Other workflows successful on that SHA: unfinished ledger, search/wallet, image-context and Bubbles source checks. Do not claim all-workflow GREEN or release until exact-head completion.
+- **Status:** source-staged / review-pending (🔴). Recording the report is done; footage inspection, context/timestamps, independent review, optional owner-approved editorial criteria, guarded PR merge, production readback and physical Android acceptance are not done. Next action: inspect exact-head Creator completion and independently verify the pertinent video passage only if accessible; do not seek personal identity, penalize creator or invent proof.
+
 ## Owner video GPN7ZPXHR4g — 2026-11-22 intake / Quick Card branch
 
 - **Owner source URL:** https://youtu.be/GPN7ZPXHR4g?is=Y4SaNKrXoqCFvShP . Canonical original: https://www.youtube.com/watch?v=GPN7ZPXHR4g .
@@ -468,3 +488,17 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+## 2026-12-03 · WKIVlHQRXF4 integration on PR #2098
+
+- Merged current `main` at `f52d6422ad69dd24e9a1f82572d5362ca13c96a6` into the existing branch in merge commit `3e707e6270ae5cb0ef9915a30e82ce5af08ee99d`, retaining the newer source records, regression and checkpoint sections alongside the owner video and unverified review case.
+- The Creator workflow's Node integration command passed locally: 135 tests, 0 failures. Historical Creator run [45027079688](https://github.com/www-infinity4/QuantaPhi/actions/runs/45027079688) completed successfully on `d73a9b1`, not on the integrated tree. Local browser testing was not run; integrated-head CI remains pending.
+- State: 🔴 source tested, review and CI pending. Estimated 3/7 scoped gates: owner source intake, source and regression staged, and local integration tests; remaining exact-head CI, independent source/child-safety review, permitted PR merge, and production plus physical Android acceptance. Two documented scoped sessions; remaining sessions unknown. No signed runner lease claimed.
+- Blockers: integrated-head CI and independent source/child-safety review have not yet been verified. No footage, consent, rights, deployment, or physical playback verification is implied.
+- Next action: inspect the latest PR #2098 exact-head Creator and required checks, and investigate any failures without replacing newer main changes.
+
+### Integration follow-up
+
+- Creator run [47220945634](https://github.com/www-infinity4/QuantaPhi/actions/runs/47220945634) on checkpoint head `07f2a2e0c285d3ac2fc7351c665193d944bc21b5` concluded `action_required` with zero jobs; it is not a pass. The Creator workflow path filters now include the review ledger and its focused regression for both pull requests and main pushes.
+- Independent code review flagged a privacy concern: the unverified report is linked to the video in public repository files even though it is not displayed on the public card. Keep this open for source/child-safety review; no conclusion about the footage or consent is asserted.
+- Next action: inspect the latest exact-head Creator run and obtain the necessary GitHub Actions authorization if it remains `action_required`; separately resolve the privacy concern through independent review.
