@@ -355,6 +355,7 @@
   }
   function refreshWalletOnOpen(){
     refreshWalletUI();
+    if(typeof refreshEngineeringAssets==='function')void refreshEngineeringAssets();
     // A modal cannot present an old saved number as if it were just checked.
     void (async()=>{
       await refreshStarCoinCloud();
@@ -365,6 +366,54 @@
   }
 
   let cloudBalances={};
+  function engineeringAssetValues(data,accountName){
+    const empty={gits:null,bits:null};
+    if(data?.ok!==true||typeof data.user?.id!=='string'||!data.user.id||!accountName||
+      String(data.user.username||'').trim().toLowerCase()!==accountName)return empty;
+    const integer=value=>Number.isSafeInteger(value)&&value>=0?value:null;
+    return {gits:data.gits?.available===true?integer(data.gits.balance):null,
+      bits:data.bubbleBits?.available===true?integer(data.bubbleBits.credited):null};
+  }
+  let engineeringAssetRead=0,engineeringAssets=null;
+  function engineeringIdentity(){
+    const session=read(WALLET_SESSION_KEY,null),key=String(session?.key||'');
+    const profiles=read(WALLET_USERS_KEY,{});
+    const name=String(session?.username||profiles?.[key]?.username||'').trim().toLowerCase();
+    return key&&name&&name!=='guest'?JSON.stringify([key,name]):'';
+  }
+  function renderEngineeringAssets(){
+    const panel=document.getElementById('controlPhiWalletPanel');
+    const grid=panel?.querySelector('.cp-wallet-assets');
+    if(grid&&!grid.querySelector('[data-control-phi-wallet-gits]')){
+      for(const [label,attribute] of [['GITs','data-control-phi-wallet-gits'],['Bubble Bits','data-control-phi-wallet-bubble-bits']]){
+        const tile=document.createElement('div');tile.className='cp-wallet-asset';
+        const title=document.createElement('span');title.textContent=label;
+        const count=document.createElement('strong');count.setAttribute(attribute,'');count.textContent='—';
+        const hint=document.createElement('small');hint.textContent='Verified credits only';
+        tile.append(title,count,hint);grid.appendChild(tile);
+      }
+    }
+    const identity=engineeringIdentity();
+    const current=identity&&engineeringAssets?.identity===identity?engineeringAssets:null;
+    for(const [attribute,value] of [['data-control-phi-wallet-gits',current?.gits],['data-control-phi-wallet-bubble-bits',current?.bits]]){
+      for(const element of document.querySelectorAll('['+attribute+']')){
+        element.textContent=Number.isSafeInteger(value)&&value>=0?value.toLocaleString():'—';
+      }
+    }
+  }
+  async function refreshEngineeringAssets(){
+    const number=++engineeringAssetRead,identity=engineeringIdentity();
+    engineeringAssets=null;renderEngineeringAssets();
+    if(!identity)return;
+    try{
+      const response=await phiCloudFetch(UNIFIED_WALLET_ENDPOINT+'/v1/wallet/state',{cache:'no-store',signal:AbortSignal.timeout(12000)});
+      const data=await response.json();
+      if(number!==engineeringAssetRead||identity!==engineeringIdentity()||!response.ok)return;
+      const [,name]=JSON.parse(identity);
+      engineeringAssets={identity,...engineeringAssetValues(data,name)};
+    }catch{/* No local or public snapshot substitutes for authenticated credits. */}
+    finally{if(number===engineeringAssetRead)renderEngineeringAssets()}
+  }
   async function refreshCloudBalances(){
     const assets=window.PhiAssetBalances,epochs=Object.fromEntries(['INFINITY','QUANT','MUSIC_QUANT'].map(code=>[code,assets?.beginRead(code)]));
     const readAsset=async(code,url)=>{
@@ -382,7 +431,8 @@
       readAsset('INFINITY',UNIFIED_WALLET_ENDPOINT+'/v1/wallet/state'),
       readAsset('QUANT',QUANTA_LEDGER_ENDPOINT+'/v1/quants/state'),
       readAsset('MUSIC_QUANT',UNIFIED_WALLET_ENDPOINT+'/v1/wallet/state'),
-      refreshStarCoinCloud()
+      refreshStarCoinCloud(),
+      refreshEngineeringAssets()
     ]);
     refreshWalletUI();
   }
@@ -414,6 +464,7 @@
       void refreshStarCoinCloud();
   });
   window.addEventListener('infinity-wallet-updated',refreshCloudBalances);
+  window.addEventListener('bubbles:bit-credit',()=>void refreshEngineeringAssets());
   document.addEventListener('starquest:auth-changed',refreshCloudBalances);
   window.addEventListener('phi:asset-balances',refreshWalletUI);
   window.addEventListener('musicquant:cloud-synced',refreshWalletUI);
@@ -522,6 +573,7 @@
 
   function refreshWalletUI(){
     const snapshot=walletSnapshot();
+    renderEngineeringAssets();
     const panel=document.getElementById('controlPhiWalletPanel');
     if(panel&&!panel.querySelector('[data-crusher-research-history]')){
       const link=document.createElement('a');link.dataset.crusherResearchHistory='1';
@@ -753,7 +805,7 @@
       item.id='controlPhiWalletMenuButton';
       item.type='button';
       item.setAttribute('aria-label','Open StarCoin wallet');
-      item.innerHTML='<span aria-hidden="true">⭐</span><span class="cp-wallet-menu-name"><strong>Unified Wallet</strong><small>StarCoin · Quants · Music Quants · Infinity · Alien Coin</small></span><span class="cp-wallet-menu-value"><strong data-control-phi-wallet-menu-balance>0 ⭐</strong><small><span data-control-phi-wallet-quants>0</span> Q · <span data-control-phi-wallet-music-quants>0</span> MQ · <span data-control-phi-wallet-total>0</span> Infinity · <span data-control-phi-wallet-alien-coins>0</span> Alien</small></span>';
+      item.innerHTML='<span aria-hidden="true">⭐</span><span class="cp-wallet-menu-name"><strong>Unified Wallet</strong><small>StarCoin · Quants · Music Quants · Infinity · Alien Coin · GITs · Bubble Bits</small></span><span class="cp-wallet-menu-value"><strong data-control-phi-wallet-menu-balance>0 ⭐</strong><small><span data-control-phi-wallet-quants>0</span> Q · <span data-control-phi-wallet-music-quants>0</span> MQ · <span data-control-phi-wallet-total>0</span> Infinity · <span data-control-phi-wallet-alien-coins>0</span> Alien</small></span>';
       item.addEventListener('click',()=>document.getElementById('controlPhiWalletButton')?.click());
     }
     if(item.parentElement!==nav)nav.prepend(item);
