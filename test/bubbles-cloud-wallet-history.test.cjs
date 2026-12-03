@@ -41,7 +41,7 @@ test('history labels partial loads without claiming 500-row excerpt is complete'
 });
 
 test('authenticated mobile wallet shows all three work assets without invented balances',()=>{
- assert.match(page,/bubbles-cloud-wallet\.js\?v=20261107-serial-git1/);
+ assert.match(page,/bubbles-cloud-wallet\.js\?v=20261202-bits-live3/);
  assert.match(ui,/workAssetLine\('GIT'/);
  assert.match(ui,/workAssetLine\('Bubble Bits'/);
  assert.match(ui,/workAssetLine\('GPT Coin'/);
@@ -52,4 +52,10 @@ test('authenticated mobile wallet shows all three work assets without invented b
  assert.match(ui,/awaiting GIT serial/);
  assert.match(worker,/importGptCoin\(env,account.id,input\)/);
  assert.doesNotMatch(ui,/GIT\|\|0|GPT_COIN\|\|0/);
+});
+
+test('all four Bubbles entrypoints load the current voucher-capable wallet client',()=>{
+ for(const path of ['index.html','bubbles.html','bubbles/index.html','bubbles-chrome.html']){
+  assert.match(fs.readFileSync(path,'utf8'),/cloud-wallet-client\.js\?v=20261203-wallet-vouchers1/,path);
+ }
 });
