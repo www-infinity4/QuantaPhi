@@ -111,11 +111,19 @@ test('new replies require a different verified assistant turn, not stale page te
  assert.equal(classifyReply({...base,messageCount:10,conversationUrl:'https://chatgpt.com/c/other'},base).state,'unverified');
 });
 
-test('Bubbles single-star command delegates to signed-in ChatGPT, never to its own code runner',()=>{
+test('continuity preview single-star command delegates to signed-in ChatGPT, never to its own code runner',()=>{
  const source=fs.readFileSync('bubbles-ai.js','utf8');
  const send=source.slice(source.indexOf('async function sendMessage('));
- const begin=send.indexOf("if(spoken==='*')");
+ const begin=send.indexOf("if(/^\\/bubbles-continuity-preview\\/(?:bubbles\\.html)?$/.test(window.location?.pathname||'')&&spoken==='*')");
  assert.notEqual(begin,-1,'literal star must have a dedicated route');
+ assert.ok(begin<send.indexOf("if(!embedded&&modelChoice.value==='claude')"));
+ const guard=send.slice(begin+3,send.indexOf('){',begin));
+ for(const pathname of ['/bubbles-continuity-preview/','/bubbles-continuity-preview/bubbles.html'])
+  assert.equal(vm.runInNewContext(guard,{window:{location:{pathname}},spoken:'*'}),true);
+ for(const pathname of ['/bubbles.html','/bubbles-continuity-preview/bubbles-other.html','/'])
+  assert.equal(vm.runInNewContext(guard,{window:{location:{pathname}},spoken:'*'}),false);
+ assert.equal(vm.runInNewContext(guard,{window:{},spoken:'*'}),false);
+ assert.equal(vm.runInNewContext(guard,{window:{location:{pathname:'/bubbles-continuity-preview/'}},spoken:'continue'}),false);
  const end=send.indexOf('return;',begin);
  const branch=send.slice(begin,end+7);
  assert.match(branch,/browserConversation\('continue unfinished ChatGPT conversations'/);

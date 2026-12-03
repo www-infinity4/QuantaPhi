@@ -17,7 +17,6 @@ on:
       - 'test/bubbles-chatgpt-background.test.mjs'
       - 'test/bubbles-continuity-preview.test.mjs'
       - 'test/bubbles-chatgpt-login.test.mjs'
-      - 'test/bubbles-background-bridge.test.mjs'
       - 'bubbles-ai.js'
       - 'test/bubbles-browser-agent.test.mjs'
       - '.github/workflows/bubbles-browser-agent.yml'

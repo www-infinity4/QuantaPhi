@@ -70,6 +70,8 @@ The preview shares QuantaPhi's existing owner-authentication adapters and storag
 query parameters cannot choose a source revision. Its Worker route must match only
 `quantaphi.org/bubbles-continuity-preview/*`, leaving the public homepage and main
 Bubbles source unchanged during live acceptance.
+The literal `*` selects ChatGPT continuation only in this preview; elsewhere it
+retains the existing signed owner-work continuation route.
 
 Stage through Moltnook's existing browser staging workflow with matching source
 pins and compile-time preview define. Require source checks, independent review,

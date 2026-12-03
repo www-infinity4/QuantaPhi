@@ -1,4 +1,5 @@
 import {browserTool,proof} from '../bubbles-tools/browser.mjs';
+import {routeEyeCapture} from './eye-capture.mjs';
 import {processChatGPTJob,completeChatGPTMessage} from './chatgpt-bridge.mjs';
 import {authenticateBridge,runnerMessage} from './runner-bridge.mjs';
 import {serverAssist} from './server-assist.mjs';
@@ -29,6 +30,7 @@ export default {
    catch{return new Response('Preview source unavailable',{status:502,headers:{'Cache-Control':'no-store'}});}
   }
   if(path===CHECK_PATH&&request.method==='GET')return browserCheckPage();
+  if(path==='/v1/eye/capture')return routeEyeCapture(request,env);
   if(path==='/health')return Response.json({ok:true,service:'bubbles-cloud-browser',serverConversation:'signed-server-v2',continuationController:'durable-eight-v1',toolsBound:!!env.TOOLS,
    browserBound:!!env.BROWSER,ownerGate:!!env.BRAIN,consentBound:!!env.CONSENT,chatgptBridgeBound:!!env.BRIDGE_DB},
    {headers:{'Cache-Control':'no-store'}});
