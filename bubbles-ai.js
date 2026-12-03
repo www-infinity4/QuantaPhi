@@ -3824,7 +3824,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
    display(message,'ai');messages.push({role:'assistant',text:message,failed:true});messages=messages.slice(-400);persistChat();
    status.textContent=message;
    if(nativeOverlay&&nativeSpeechPending){nativeSpeechReply=message;nativeSpeechPending=false;}
-   else if(fromVoice&&config.voice&&!nativeOverlay)speakText(message);
+   else if(fromVoice&&!nativeOverlay)speakText(message);
   }catch{ /* Always release the send lock even when a view or storage fails. */ }
  }finally{
   busy=false;send.disabled=false;turnPending=false;
