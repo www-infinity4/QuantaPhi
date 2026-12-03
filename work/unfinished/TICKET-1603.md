@@ -469,3 +469,30 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Source write:** `6ba0f31a2b637790394b83064813bf3d198ac0aa`. GitHub branch readback found exactly one owner source ID and one regression test; at that SHA GitHub checks were running; no completed exact-head pass claimed.
 - **State:** `source_staged`, 🔴 engineering acceptance pending; scoped estimate 3/7 evidence tracks (owner URL captured, source record committed, regression authored), **not** deployed/accepted. One documented session; remaining sessions unknown. No Moltnook runner lease or credential grant claimed.
 - **Next single action:** inspect exact-head PR #2101 GitHub Actions test/check results, fix failures on the same branch, independently review, complete guarded permitted merge, deploy and verify the real QuantaPhi/Android click-to-play, Stop and original-link fallback. Do not advertise a complete channel, verified title or creator payout.
+
+## Owner video `_0T9WJ3ekWU` · source-only Oracle Quick Card · 2026-11-22
+
+- **Owner URL:** https://youtu.be/_0T9WJ3ekWU?is=VnK4m8sov_HcxcgJ ; normalized source https://www.youtube.com/watch?v=_0T9WJ3ekWU .
+- **Canonical issue:** #1603. Branch: `feat/owner-youtube-_0T9WJ3ekWU-1603-20261122` based on main; authenticated GitHub connector branch/write only, no separate Moltnook signed runner lease claimed.
+- **Source scope:** A single owner-submitted video ID in the existing `youtube-owner-video-links.mjs` catalog. The watch page and metadata endpoint were throttled; title, channel, publication date, embedding availability and rights are not independently verified. Use the unverified-title fallback; retain `general-media` boundary and source-only/provider-hosted click-to-play rules.
+- **TDD staging:** Test-first regression commit `0b17714d86f41870cd596acd7285e2bb22c2ea2e` in `test/youtube-creator-quick-cards.test.mjs`; catalog implementation commit `282bcd611ce670c8bfe509a08a422ff420db87b1`. RED test execution has not been observed; no failure/pass is claimed from commit ordering alone.
+- **Known behavior reused:** Oracle Public/Media Quick Card, one optional YouTube player on click, Stop, original-source fallback, and owner View More. No publisher credential, media rehost, adult/family classification, advertisement, payment or wallet change.
+- **State:** 🔴 `implementing`, estimated 2/6 scoped acceptance gates (source link + matching test staged; CI, review/merge, release, browser/Android remain). One documented engineering session, remaining sessions unknown.
+- **Next single executable action:** Open PR and inspect the exact-head Creator Quick Cards and required CI checks, review isolated diff, then guarded merge and independently verify production and physical Android playback. No claim of production release or owner-device acceptance.
+
+
+
+## 2026-11-24 · exact owner video DL6EKfSqOa4
+
+- Original owner URL: https://youtu.be/DL6EKfSqOa4?is=Nyr9NNMaxOKXEzqM ; canonical https://www.youtube.com/watch?v=DL6EKfSqOa4 .
+- Issue #1603; isolated branch `feat/owner-youtube-DL6EKfSqOa4-1603-20261124`. Authenticated GitHub connector, no signed Moltnook lease asserted.
+- One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
+- Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
+- State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+## 2026-12-03 · PR #2101 main reconciliation
+
+- **Scope:** Continue issue #1603 and draft PR #2101; merge current main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6` into branch head `f2b7e738051faddc402f8598856bace89db7b5fd`, preserving both owner videos and the newer main source records and checkpoints.
+- **Evidence:** Historical PR-head checks passed on `f2b7e738051faddc402f8598856bace89db7b5fd`; they do not establish integrated-head CI. Title, channel, date, embed availability, content classification and rights for the two owner links remain unverified. No signed Moltnook lease observed or claimed.
+- **State:** 🔵 `blocked` on integrated-head CI and release evidence; estimated 3/7 scoped milestones (owner URLs captured, source records committed, regression authored). Original intake sessions: one per video; one additional reconciliation session; remaining sessions unknown. Parent issue progress unchanged.
+- **Next single action:** Inspect integrated-head Creator and required CI checks; review and merge only if eligible. Deployment, real provider playback, original-source fallback and physical Android acceptance require separate receipts.
