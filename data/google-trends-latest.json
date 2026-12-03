@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T09:01:46.547175Z",
+  "checked_at": "2026-12-03T09:37:48.745102Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "radar",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T08:50:00Z",
+      "related_news_urls": [
+        "https://www.ky3.com/2026/12/02/national-weather-service-temporarily-shut-down-springfield-weather-radar/",
+        "https://ozarkradionews.com/local-news/springfield-radar-down-for-maintenance-soon-says-national-weather-service",
+        "https://peradaban.id/en/radar-repairs-naval-technology-advances"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzwFV1HwRYGBrBH9_vk5vctyAaW8mSqMWOD0K8__vW3V4d4Y6-Xa11U2wZJ0o",
+      "image_credit": "KY3",
+      "news": [
+        {
+          "url": "https://www.ky3.com/2026/12/02/national-weather-service-temporarily-shut-down-springfield-weather-radar/",
+          "title": "National Weather Service to temporarily shut down Springfield weather radar",
+          "publisher": "KY3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzwFV1HwRYGBrBH9_vk5vctyAaW8mSqMWOD0K8__vW3V4d4Y6-Xa11U2wZJ0o"
+        },
+        {
+          "url": "https://ozarkradionews.com/local-news/springfield-radar-down-for-maintenance-soon-says-national-weather-service",
+          "title": "Springfield Radar Down for Maintenance Soon, says National Weather Service",
+          "publisher": "Ozark Radio News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX3Gz74SuBuFaDo2_sGKIHdRJ6E3iuja0aUKoX2RGL6s00dafNxtUbfiztKoU"
+        },
+        {
+          "url": "https://peradaban.id/en/radar-repairs-naval-technology-advances",
+          "title": "Weather Radar Repairs Highlight Advances in Naval Radar Technology",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR691jCHKx9Xej257YXmELDkh_bH4Qp0RFFdvcJNU3A_KM7SA_kOQjBbp8gs78"
+        }
+      ]
+    },
+    {
+      "query": "fitness",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T08:50:00Z",
+      "related_news_urls": [
+        "https://www.stamfordadvocate.com/news/article/wwe-stars-presidential-fitness-test-stamford-22558501.php",
+        "https://www.foxnews.com/outkick-sports/wwe-star-cody-rhodes-fires-back-criticism-supporting-trumps-presidential-fitness-campaign",
+        "https://www.fightful.com/wrestling/cody-rhodes-heres-my-political-high-horse-i-really-do-like-the-presidents-fitness-council/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxlQNxzCh4jlH-THB4jdtoJg_dsRmyTwMUZFlTfrhWi_X-lC0BRAAcKRpznMc",
+      "image_credit": "Stamford Advocate",
+      "news": [
+        {
+          "url": "https://www.stamfordadvocate.com/news/article/wwe-stars-presidential-fitness-test-stamford-22558501.php",
+          "title": "Triple H, Cody Rhodes and WWE stars put kids through fitness test in Stamford",
+          "publisher": "Stamford Advocate",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxlQNxzCh4jlH-THB4jdtoJg_dsRmyTwMUZFlTfrhWi_X-lC0BRAAcKRpznMc"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/wwe-star-cody-rhodes-fires-back-criticism-supporting-trumps-presidential-fitness-campaign",
+          "title": "WWE star Cody Rhodes fires back at criticism for supporting Trump's presidential fitness campaign",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJColGpHUYsk6NkHclLIWcZda5zPnDdcu5vQYb5hyAug1cmeX2DKxUbWe92JM"
+        },
+        {
+          "url": "https://www.fightful.com/wrestling/cody-rhodes-heres-my-political-high-horse-i-really-do-like-the-presidents-fitness-council/",
+          "title": "Cody Rhodes: Here’s My Political High Horse, I Really Do Like The President’s Fitness Council",
+          "publisher": "Fightful",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUyGr-yd_h6OMMWQjUCFB5SeLhzBMBNdUoCOzXrBT5o_W9f2qzp74Itcz6NAE"
+        }
+      ]
+    },
+    {
+      "query": "swimming",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T08:40:00Z",
+      "related_news_urls": [
+        "https://swimswam.com/2026-short-course-world-championships-day-3-prelims-live-recap-2/",
+        "https://www.swimmingworldmagazine.com/news/world-short-course-champs-day-3-prelims-sara-curtis-kicks-off-session-with-world-record-in-50-back/",
+        "https://www.idahopress.com/sports/national/world-championships-swimming/image_6f444562-634e-5137-86f8-b4dd83cb08c2.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOGhkG0A3npn-dOuQcIS5MRNEl52VjzRFyAQqOYgu93t4FhpXeZnuM_txwW-Y",
+      "image_credit": "SwimSwam",
+      "news": [
+        {
+          "url": "https://swimswam.com/2026-short-course-world-championships-day-3-prelims-live-recap-2/",
+          "title": "2026 Short Course World Championships: Day 3 Prelims Live Recap",
+          "publisher": "SwimSwam",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOGhkG0A3npn-dOuQcIS5MRNEl52VjzRFyAQqOYgu93t4FhpXeZnuM_txwW-Y"
+        },
+        {
+          "url": "https://www.swimmingworldmagazine.com/news/world-short-course-champs-day-3-prelims-sara-curtis-kicks-off-session-with-world-record-in-50-back/",
+          "title": "World Short Course Champs, Day 3 Prelims: Sara Curtis Kicks off Session With World Record in 50 Back",
+          "publisher": "Swimming World",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgiSFBs_xfkfhRQtcNHGcRrrHLw1SoLRQ0kkpaJ0XXl9YGX87NLPVG2fbuKq0"
+        },
+        {
+          "url": "https://www.idahopress.com/sports/national/world-championships-swimming/image_6f444562-634e-5137-86f8-b4dd83cb08c2.html",
+          "title": "World Championships Swimming",
+          "publisher": "Idaho Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSni9veNR87gDh4zgcuqIVsAk1tSjFx1fetJZ3VW3CehDdLnbdGKt8e-G5l_BU"
+        }
+      ]
+    },
     {
       "query": "spectrum outage",
       "approx_searches": "200+",
@@ -77,48 +182,13 @@
       ]
     },
     {
-      "query": "stake",
-      "approx_searches": "100+",
-      "published_at": "2026-12-03T07:50:00Z",
-      "related_news_urls": [
-        "https://www.axios.com/2026/12/02/nvidia-jensen-huang-trump-intel",
-        "https://www.theguardian.com/culture/2026/dec/02/jimmy-kimmel-recap-trump-jensen-huang",
-        "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-flags-very-tough-050300942.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQp7LPDU6fDqDqzmlnXUqn-uhZwyros6wVsv8YI-MWpXNF45AVDx6oBz1HmpNE",
-      "image_credit": "Axios",
-      "news": [
-        {
-          "url": "https://www.axios.com/2026/12/02/nvidia-jensen-huang-trump-intel",
-          "title": "USA Inc. could become Nvidia's next big shareholder",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQp7LPDU6fDqDqzmlnXUqn-uhZwyros6wVsv8YI-MWpXNF45AVDx6oBz1HmpNE"
-        },
-        {
-          "url": "https://www.theguardian.com/culture/2026/dec/02/jimmy-kimmel-recap-trump-jensen-huang",
-          "title": "Jimmy Kimmel on Trump links to Jensen Huang: ‘Melania herself runs on Nvidia chips’",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx1dIreygM9gmuaGw_QPE1BHWm4Bxa66JB7Fx1QiB1a1Nm0c_C-9TxQ4BkAd0"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-flags-very-tough-050300942.html",
-          "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN-uW4jOdsXGpwdqjoLCjXkkXReasTzeAZdm955RBWnNHenaRzP9IVMDmyhvw"
-        }
-      ]
-    },
-    {
       "query": "indonesia",
       "approx_searches": "100+",
       "published_at": "2026-12-03T07:30:00Z",
       "related_news_urls": [
         "https://www.reuters.com/markets/asia/indonesia-discovers-rare-earth-reserves-worth-over-200-billion-president-says-2026-12-03/",
-        "https://www.straitstimes.com/asia/se-asia/indonesia-discovers-rare-earth-reserves-worth-over-260-billion-president",
-        "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45Y02Z:0-indonesia-discovers-new-rare-earth-reserves-worth-over-200-billion-president-says/"
+        "https://indonesiabusinesspost.com/7981/energy-and-resources/indonesia-targets-higher-value-rare-earth-processing-by-2027",
+        "https://finimize.com/content/indonesia-says-it-found-200-billion-in-rare-earths"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M",
       "image_credit": "Reuters",
@@ -131,18 +201,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawxoKN3NIJhZGshZOxhpE5rUhhq401Zhrr0I9ecCJ0Wzs-P2ApjdFqAcDZ4M"
         },
         {
-          "url": "https://www.straitstimes.com/asia/se-asia/indonesia-discovers-rare-earth-reserves-worth-over-260-billion-president",
-          "title": "Indonesia discovers rare earth reserves worth over $260 billion: President",
-          "publisher": "The Straits Times",
+          "url": "https://indonesiabusinesspost.com/7981/energy-and-resources/indonesia-targets-higher-value-rare-earth-processing-by-2027",
+          "title": "Indonesia targets higher-value rare earth processing by 2027",
+          "publisher": "Indonesia Business Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNsLchxIUcdEd3f1U8QOaIOnZpTm_hqE9fmSddefvdcEIwT1AgQ8jFJoofD7Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJdmP5ideUlfKTBd6E0HzlDRIKoLiWvmej5mPuLEbIXMIRomu9Y3ZjiMlYm3c"
         },
         {
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45Y02Z:0-indonesia-discovers-new-rare-earth-reserves-worth-over-200-billion-president-says/",
-          "title": "Indonesia discovers new rare earth reserves worth over $200 billion , president says",
-          "publisher": "TradingView",
+          "url": "https://finimize.com/content/indonesia-says-it-found-200-billion-in-rare-earths",
+          "title": "Indonesia Says It Found $200 Billion In Rare Earths",
+          "publisher": "Finimize",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7xFgaDJXZ9sdbwyQvms9zojWHm6JPqr2GVCVRtPv8DWE61mSbX0yuZ8h7IkY"
         }
       ]
     },
@@ -217,41 +287,6 @@
       ]
     },
     {
-      "query": "coachella lawsuit walmart trademark infringement",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T07:10:00Z",
-      "related_news_urls": [
-        "https://www.nwahomepage.com/news/walmart-news/coachella-music-festival-suing-walmart-over-alleged-copyright-infringement-on-merchandise/",
-        "https://www.sfgate.com/sf-culture/article/coachella-sues-walmart-22561217.php",
-        "https://www.musicbusinessworldwide.com/coachella-sues-walmart-for-trademark-infringement-over-unlicensed-festival-merch/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXf55HPJzlm4z2wyucnlKCdJR0xIvhrejo9T3U2cvRCX8f9LMW9WDzW_BcnMY",
-      "image_credit": "KNWA FOX24",
-      "news": [
-        {
-          "url": "https://www.nwahomepage.com/news/walmart-news/coachella-music-festival-suing-walmart-over-alleged-copyright-infringement-on-merchandise/",
-          "title": "Coachella music festival suing Walmart over alleged copyright infringement on merchandise",
-          "publisher": "KNWA FOX24",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXf55HPJzlm4z2wyucnlKCdJR0xIvhrejo9T3U2cvRCX8f9LMW9WDzW_BcnMY"
-        },
-        {
-          "url": "https://www.sfgate.com/sf-culture/article/coachella-sues-walmart-22561217.php",
-          "title": "Coachella sues Walmart",
-          "publisher": "SFGATE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRdNwUfFMQuTtwY-0hQmi8reRN94CG5iHycsUNY4P2MuYIW3unPQoOMXdHuhs"
-        },
-        {
-          "url": "https://www.musicbusinessworldwide.com/coachella-sues-walmart-for-trademark-infringement-over-unlicensed-festival-merch/",
-          "title": "Coachella sues Walmart for trademark infringement over unlicensed festival merch",
-          "publisher": "Music Business Worldwide",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMjGSwSQnVdcXXvaDLxXGrnGqTO_OZv-RaiTi-A1xdPCoEQheGyjRwqwhBicc"
-        }
-      ]
-    },
-    {
       "query": "cloudflare stock",
       "approx_searches": "200+",
       "published_at": "2026-12-03T07:10:00Z",
@@ -287,72 +322,37 @@
       ]
     },
     {
-      "query": "yaroslav amosov",
-      "approx_searches": "100+",
+      "query": "coachella lawsuit walmart trademark infringement",
+      "approx_searches": "200+",
       "published_at": "2026-12-03T07:10:00Z",
       "related_news_urls": [
-        "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
-        "https://sports.yahoo.com/mma/article/ian-machado-garry-bristles-at-dana-whites-ufc-330-criticism-just-speak-positively-about-the-people-that-are-under-your-promotion-220849937.html",
-        "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev"
+        "https://www.nwahomepage.com/news/walmart-news/coachella-music-festival-suing-walmart-over-alleged-copyright-infringement-on-merchandise/",
+        "https://www.sfgate.com/sf-culture/article/coachella-sues-walmart-22561217.php",
+        "https://www.musicbusinessworldwide.com/coachella-sues-walmart-for-trademark-infringement-over-unlicensed-festival-merch/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQINsb_S2sBff6NninAOnzcR1dd0rRTgiwaN_eXn_rlkfw-dMXhQEpIrrZz1dc",
-      "image_credit": "UFC.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXf55HPJzlm4z2wyucnlKCdJR0xIvhrejo9T3U2cvRCX8f9LMW9WDzW_BcnMY",
+      "image_credit": "KNWA FOX24",
       "news": [
         {
-          "url": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
-          "title": "Yaroslav Amosov Does Not Lack Motivation",
-          "publisher": "UFC.com",
+          "url": "https://www.nwahomepage.com/news/walmart-news/coachella-music-festival-suing-walmart-over-alleged-copyright-infringement-on-merchandise/",
+          "title": "Coachella music festival suing Walmart over alleged copyright infringement on merchandise",
+          "publisher": "KNWA FOX24",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQINsb_S2sBff6NninAOnzcR1dd0rRTgiwaN_eXn_rlkfw-dMXhQEpIrrZz1dc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXf55HPJzlm4z2wyucnlKCdJR0xIvhrejo9T3U2cvRCX8f9LMW9WDzW_BcnMY"
         },
         {
-          "url": "https://sports.yahoo.com/mma/article/ian-machado-garry-bristles-at-dana-whites-ufc-330-criticism-just-speak-positively-about-the-people-that-are-under-your-promotion-220849937.html",
-          "title": "Ian Machado Garry bristles at Dana White's UFC 330 criticism: 'Just speak positively about the people that are under your promotion'",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.sfgate.com/sf-culture/article/coachella-sues-walmart-22561217.php",
+          "title": "Coachella sues Walmart",
+          "publisher": "SFGATE",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbusbSge5J6rwYlKMomLxMfC-pLhMoUTsqV_DLnHNJ8o0haHUMtL-v1k2KjyU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRdNwUfFMQuTtwY-0hQmi8reRN94CG5iHycsUNY4P2MuYIW3unPQoOMXdHuhs"
         },
         {
-          "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
-          "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
-          "publisher": "ESPN",
+          "url": "https://www.musicbusinessworldwide.com/coachella-sues-walmart-for-trademark-infringement-over-unlicensed-festival-merch/",
+          "title": "Coachella sues Walmart for trademark infringement over unlicensed festival merch",
+          "publisher": "Music Business Worldwide",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQquNBcXDNjdmxIJ9_zPG_ALRwPVU5e4Qs5RkGEVmwjkm0xX2VcIlF3wlWle5o"
-        }
-      ]
-    },
-    {
-      "query": "tobey maguire",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T06:40:00Z",
-      "related_news_urls": [
-        "https://jaysbrickblog.com/news/january-2027-lego-spider-man-sets-include-a-new-green-goblin-minifigure-plus-spider-man-3-logo/",
-        "https://stonewars.com/news/lego-marvel-spider-man-january-2027/",
-        "https://www.toy-people.com/en/?p=117196"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSB-WT0RwtnYTscbOsRsVnnioboipOa2UUz_vRMyf5ghkb82Z3krndrNfcEUj0",
-      "image_credit": "Jay's Brick Blog",
-      "news": [
-        {
-          "url": "https://jaysbrickblog.com/news/january-2027-lego-spider-man-sets-include-a-new-green-goblin-minifigure-plus-spider-man-3-logo/",
-          "title": "January 2027 LEGO Spider-Man sets include a new Green Goblin minifigure, plus Spider-Man 3 logo!",
-          "publisher": "Jay's Brick Blog",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSB-WT0RwtnYTscbOsRsVnnioboipOa2UUz_vRMyf5ghkb82Z3krndrNfcEUj0"
-        },
-        {
-          "url": "https://stonewars.com/news/lego-marvel-spider-man-january-2027/",
-          "title": "LEGO Marvel Spider-Man Sets January 2027 With New Minifigures",
-          "publisher": "StoneWars.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyzjuv0Gk6CChhR_fc6vSVrddiL1aAubJdx6df6Ys60q1dnTmDIKNFzpWjasI"
-        },
-        {
-          "url": "https://www.toy-people.com/en/?p=117196",
-          "title": "LEGO 67022 Spider-Man 3 Logo Revealed With 2-in-1 Emblem and Tobey Maguire Black Suit Minifigure",
-          "publisher": "玩具人 TOY PEOPLE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQvqo_E6ar4noggBaPPMZX4n9UkmfNFFmUPY4Zyo6Hq8Tdv-SMFIayPaRsCjA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMjGSwSQnVdcXXvaDLxXGrnGqTO_OZv-RaiTi-A1xdPCoEQheGyjRwqwhBicc"
         }
       ]
     }
