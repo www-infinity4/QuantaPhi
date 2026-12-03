@@ -9,6 +9,10 @@ import {mountMarketplaceCarousel} from './quanta-marketplace-carousel.mjs?v=2026
 import {mountStarMakerQuickCard} from './starmaker-quick-card.mjs';
 import {mountMotorcycleQuickCard} from './motorcycle-quick-cards.mjs';
 import {mountKaraokeLab} from './quanta-karaoke-lab.mjs';
+import {mountCreatorPostCard} from './creator-post-cards.mjs';
+import {mountYouTubeCreatorCard} from './youtube-creator-cards.mjs';
+import {mountMixedCreatorCard} from './youtube-creator-mixed-card.mjs';
+import {mountFamilyParentingTvCard} from './family-parenting-tv-card.mjs';
 /* Infinity card experiences: real local controls, consented embeds, verified open APIs.
  * Never invent publisher feeds, balances, trending lists, streaming rights or provider sessions.
  */
@@ -51,7 +55,14 @@ export function createCardArtwork(card,small=false){
  const theme=/radio/.test(text)?'radio':/music|karaoke|starmaker/.test(text)?'music':/youtube|video|tiktok/.test(text)?'video':/news|cnn|fox/.test(text)?'news':/social|facebook|instagram|reddit|whatsapp|x \/ grok/.test(text)?'social':/coin|vam|silver|gold|mint|pcgs|ngc/.test(text)?'coin':/market|ebay|toy|antique/.test(text)?'market':/finance|invest|robinhood|chime/.test(text)?'finance':/science|knowledge|wikipedia/.test(text)?'research':'other';
  art.dataset.theme=variants.includes(theme)?theme:'other';
  art.dataset.brand=/^[a-z0-9-]{1,45}$/.test(card.id||'')?card.id:'other';
- if(card.id==='fox-one'||card.id==='fox-one-live-news'){
+ if(card.creatorId&&card.image){
+  art.classList.add('qcx-creator-art');
+  const portrait=node('img','qcx-creator-portrait');portrait.alt='Elena Cardone · X profile portrait';
+  portrait.src=card.image;portrait.loading='lazy';portrait.referrerPolicy='no-referrer';
+  portrait.addEventListener('error',()=>portrait.remove(),{once:true});
+  art.append(portrait,node('span','qcx-art-kicker','INFINITY 2026® · PUBLIC SOURCE'),
+   node('strong','qcx-brand-title',title),node('span','qcx-brand-caption',card.postId?'Source-linked post · independent summary':'Indexed posts · browse by topic'));
+ }else if(card.id==='fox-one'||card.id==='fox-one-live-news'){
   art.classList.add('qcx-fox-one');
   const foxWordmark=node('img','qcx-fox-one-logo');
   foxWordmark.alt='FOX One official wordmark';foxWordmark.loading='lazy';
@@ -176,24 +187,69 @@ const youtubeId=value=>{
 const tiktokId=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||!['www.tiktok.com','tiktok.com'].includes(u.hostname))return null;const m=u.pathname.match(/\/video\/(\d{16,22})/);return m?m[1]:null;}catch{return null}};
 const spotifyEmbed=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.hostname!=='open.spotify.com')return null;const m=u.pathname.match(/^\/(?:intl-[a-z]{2}\/)?(track|album|playlist|episode|show)\/([A-Za-z0-9]{15,30})\/?$/);return m?'https://open.spotify.com/embed/'+m[1]+'/'+m[2]:null}catch{return null}};
 export const validMediaUrl=(provider,value)=>provider==='youtube'?Boolean(youtubeId(value)):provider==='tiktok'?Boolean(tiktokId(value)):provider==='spotify'?Boolean(spotifyEmbed(value)):false;
-function mediaPlayer(root,id){
- const panel=section(root,'PLAY · REAL PROVIDER MEDIA',id==='youtube'?'Your YouTube reel':id==='tiktok'?'Watch a TikTok':'Play a Spotify selection');
+let activeLinkMediaFrame=null,activeLinkMediaStop=null;
+if(typeof window!=='undefined')window.addEventListener('quantaphi:youtube-player-stop',()=>{
+ if(activeLinkMediaStop)activeLinkMediaStop();
+});
+function mediaPlayer(root,id,initialVideo=null){
+ const panel=section(root,'PLAY · REAL PROVIDER MEDIA',initialVideo?'Source-identified YouTube video':id==='youtube'?'Your YouTube reel':id==='tiktok'?'Watch a TikTok':'Play a Spotify selection');
+ if(initialVideo?.reviewedYouTubeVideoId&&id==='youtube'&&youtubeId(initialVideo.sourceUrl)===initialVideo.reviewedYouTubeVideoId){
+  const preview=node('img','qcx-thumb');preview.src=initialVideo.image;
+  preview.alt='Original YouTube thumbnail · '+initialVideo.name;preview.loading='lazy';
+  preview.style.maxWidth='100%';preview.style.height='auto';
+  preview.addEventListener('error',()=>preview.remove(),{once:true});
+  panel.append(preview,node('h4','',initialVideo.name),
+   node('p','qcx-note','Owner-submitted public video · publisher and exact publication date not independently verified · general media only'),
+   link('Original video on YouTube',initialVideo.sourceUrl));
+ }
  note(panel,'Paste a public '+(id==='youtube'?'YouTube video or Short':id==='tiktok'?'TikTok video':'Spotify track, album or playlist')+' URL. Nothing is loaded until you press Play.');
  const form=node('form','qcx-search-form');const field=input('Paste an original '+id+' URL','Public media URL');
+ if(initialVideo?.reviewedYouTubeVideoId&&youtubeId(initialVideo.sourceUrl)===initialVideo.reviewedYouTubeVideoId)field.value=initialVideo.sourceUrl;
  const button=node('button','qcx-button','Play in card');button.type='submit';form.append(field,button);
  const result=node('div','qcx-player');result.setAttribute('aria-live','polite');
+ const stop=node('button','qcx-button','Stop playback');stop.type='button';stop.hidden=true;
+ const clearPlayback=()=>{
+  if(activeLinkMediaFrame&&result.contains(activeLinkMediaFrame))activeLinkMediaFrame=null;
+  if(activeLinkMediaStop===clearPlayback)activeLinkMediaStop=null;
+  result.replaceChildren();stop.hidden=true;
+ };
+ stop.addEventListener('click',clearPlayback);
  form.addEventListener('submit',e=>{
   e.preventDefault();
   const src=id==='youtube'?(youtubeId(field.value)?'https://www.youtube-nocookie.com/embed/'+youtubeId(field.value):null):
    id==='tiktok'?(tiktokId(field.value)?'https://www.tiktok.com/player/v1/'+tiktokId(field.value):null):spotifyEmbed(field.value);
-  result.replaceChildren();
+  if(id==='youtube'&&typeof window!=='undefined')window.dispatchEvent(new Event('quantaphi:youtube-player-stop'));
+  if(activeLinkMediaStop)activeLinkMediaStop();
+  if(activeLinkMediaFrame)activeLinkMediaFrame.remove();activeLinkMediaFrame=null;
+  result.replaceChildren();stop.hidden=true;
   if(!src){note(result,'This is not a supported public '+id+' URL. Paste the original link.');return;}
   const frame=node('iframe','qcx-video');frame.src=src;frame.title=id+' player';
   frame.loading='lazy';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allow='accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share';
   if(id!=='spotify')frame.allowFullscreen=true;
-  if(id==='spotify')frame.style.aspectRatio='4 / 2';result.append(frame);
+  if(id==='spotify')frame.style.aspectRatio='4 / 2';
+  result.append(frame);activeLinkMediaFrame=frame;activeLinkMediaStop=clearPlayback;stop.hidden=false;
  });
- panel.append(form,result);
+ panel.append(form,stop,result);
+ if(id==='youtube'&&initialVideo?.reviewedYouTubeVideoId){
+  const moreButton=node('button','qcx-button','View more videos');moreButton.type='button';
+  moreButton.style.minHeight='48px';moreButton.setAttribute('aria-expanded','false');
+  const moreRoot=node('div','qcx-owner-more-videos');moreRoot.hidden=true;
+  moreButton.addEventListener('click',()=>{
+   const show=moreRoot.hidden;
+   moreRoot.hidden=!show;
+   moreButton.textContent=show?'Hide more videos':'View more videos';
+   moreButton.setAttribute('aria-expanded',String(show));
+   if(show){
+    // Reuse the original paged creator viewer and its authenticated public
+    // RSS proxy. Unknown uploader identities are never invented.
+    mountMixedCreatorCard(moreRoot,{youtubeMixedFeed:true,initialCreatorChannel:'owner'});
+   }else{
+    if(typeof window!=='undefined')window.dispatchEvent(new Event('quantaphi:youtube-player-stop'));
+    moreRoot.replaceChildren();
+   }
+  });
+  panel.append(moreButton,moreRoot);
+ }
  return panel;
 }
 async function wikiSearch(root,query){
@@ -398,6 +454,22 @@ export function mountCardTools(root,card){
  if(!root||!card)return;root.replaceChildren();
  root.classList.add('qcx-experience');root.append(node('p','qcx-eyebrow','INTERACTIVE CARD · '+String(card.category||card.kind||'Explore').toUpperCase()));
  const id=card.id;
+ if(card.reviewedYouTubeVideoId&&card.contentBoundary==='general-media'){
+  root.append(mediaPlayer(root,'youtube',card));
+  mountCardActions(root,card,{showSearch:false});return;
+ }
+ if(mountFamilyParentingTvCard(root,card)){
+  mountCardActions(root,card,{showSearch:false});return;
+ }
+ if(mountMixedCreatorCard(root,card)){
+  mountCardActions(root,card,{showSearch:false});return;
+ }
+ if(mountYouTubeCreatorCard(root,card)){
+  mountCardActions(root,card,{showSearch:false});return;
+ }
+ if(mountCreatorPostCard(root,card)){
+  mountCardActions(root,card,{showSearch:false});return;
+ }
  if(id==='pcla-picocela'){
   mountPclaResearch(root,card);
   mountCardActions(root,card,{showSearch:false});

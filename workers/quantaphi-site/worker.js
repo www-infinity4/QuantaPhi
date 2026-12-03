@@ -100,6 +100,10 @@ const routeFor = incoming => {
  // Shared Oracle interface now belongs to QuantaPhi's tested main stylesheet.
  if (path === '/QuantaPhi' || path === '/QuantaPhi/' || path === '/QuantaPhi/index.html') return { redirect: '/' + incoming.search };
  if (path === '/' || path === '/index.html') return { repo: 'QuantaPhi', sourcePath: '/index.html', publicPath: '/' };
+ for (const guide of ['/continuitybuilder', '/avatarai']) {
+  const sourcePath = guide + '/index.html';
+  if (path === guide || path === guide + '/' || path === sourcePath) return { repo: 'QuantaPhi', sourcePath, publicPath: guide };
+ }
  for (const section of ['directory','studio','pixie','bubbles-agent-workshop']) {
   if(path==='/'+section)return {redirect:'/'+section+'/'+incoming.search};
   if(path.startsWith('/'+section+'/'))return {repo:'QuantaPhi',sourcePath:path.endsWith('/')?path+'index.html':path,publicPath:path};
@@ -424,6 +428,7 @@ export default {
    return env.BUBBLES_CONNECTIONS.fetch(request);
   }
   if(['/api/apk-releases','/downloads/bubbles.apk','/downloads/site.apk'].includes(incoming.pathname))return apkRoute(request,incoming);
+  if(incoming.pathname==='/api/creator-uploads')return videoAPI(request,env);
   if(incoming.pathname.startsWith('/api/video/'))return videoAPI(request,env);
   if (/^(?:www\.)?quantaphi\.net$/.test(incoming.hostname) && incoming.pathname === '/__wallet-handoff') return new Response(LEGACY_HANDOFF_HTML, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer', 'x-quantaphi-edge': EDGE_VERSION } });
   if (/^(?:www\.)?quantaphi\.org$/.test(incoming.hostname) && incoming.pathname === '/__wallet-handoff') return new Response(LEGACY_HANDOFF_HTML, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer', 'x-quantaphi-edge': EDGE_VERSION } });
