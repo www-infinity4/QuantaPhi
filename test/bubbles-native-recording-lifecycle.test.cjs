@@ -30,6 +30,18 @@ test('native screen-record buttons never depend on a model having click tools', 
   assert.match(read('BubblesService.java'), /offerCaptureApproval\(command\)/);
 });
 
+test('final recording starts clear buffered speech and retain the consent fallback', () => {
+  const voice = read('BubblesService.java');
+  const finalized = voice.slice(voice.indexOf('if (complete) {'), voice.indexOf('turnBuffer.append(transcript)'));
+  assert.match(finalized, /VoiceCaptureCommands\.parse\(transcript\)/);
+  assert.match(finalized, /command\.action\.equals\("screen_video"\)[\s\S]*command\.action\.equals\("sound_start"\)[\s\S]*main\.removeCallbacks\(deliverVoiceTurn\);[\s\S]*turnBuffer\.clear\(\);[\s\S]*heard\(transcript\);/);
+  const approval = voice.slice(voice.indexOf('private void offerCaptureApproval('), voice.indexOf('private void handleTypedRequest('));
+  assert.match(approval, /notify\(CAPTURE_APPROVAL_ID, notification\)/);
+  assert.match(approval, /if \(oracleWindow != null && Settings\.canDrawOverlays\(this\)\)[\s\S]*startActivity\(intent\)/);
+  assert.match(approval, /catch \(RuntimeException error\)[\s\S]*Tap Bubbles capture notification to continue/);
+  assert.match(voice, /getBoolean\("capture_recording", false\)[\s\S]*Screen capture is open; recording has not started/);
+});
+
 test('recorder ends with real stop and export evidence', () => {
   const screen = read('ScreenCaptureService.java');
   const voice = read('BubblesService.java');

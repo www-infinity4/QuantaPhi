@@ -96,8 +96,16 @@ test('Access issuer checks signed RSA JWT, owner, expiry and audience before wri
  assert.equal((await issue(request(await sign({...standard,exp:now-10})),env,{})).status,403);
  assert.equal((await issue(request(await sign({...standard,email:'other@example.test'})),env,{})).status,403);
  const valid=await sign(standard);
+ // A 2048-bit RSA signature has unused bits in its final base64url character.
+ // Changing only those bits (as the historical fixture sometimes did) does not forge it.
+ const alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+ const alias=valid.slice(0,-1)+alphabet[alphabet.indexOf(valid.at(-1))|1];
+ assert.notEqual(alias,valid);
+ assert.deepEqual(Buffer.from(alias.split('.')[2],'base64url'),Buffer.from(valid.split('.')[2],'base64url'));
+ assert.equal((await issue(request(alias),env,{})).status,200);
  // Mutate a signed byte, not the unused low-order bits in the last base64url character.
  const signed=valid.split('.');signed[2]=(signed[2][0]==='A'?'B':'A')+signed[2].slice(1);
+ assert.notDeepEqual(Buffer.from(signed[2],'base64url'),Buffer.from(valid.split('.')[2],'base64url'));
  assert.equal((await issue(request(signed.join('.')),env,{})).status,403);
  const formResponse=await issue(request(valid),env,{});
  assert.equal(formResponse.status,200);
