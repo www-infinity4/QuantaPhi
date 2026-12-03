@@ -3,9 +3,289 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T13:02:47.092580Z",
+  "checked_at": "2026-12-03T13:36:11.523041Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "premio nobel de la paz",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T13:20:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/mundo/articles/cq074x9x357po",
+        "https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html",
+        "https://torrijostoday.com/internacional/el-partido-laborista-no-apoyara-un-segundo-mandato-del-presidente-del-comite-del-nobel-y-nomina-a-otra-persona/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2poVVbAiTMK1QnBnKBSYhM9AO4ECtOsjXn408enISN9jye77mc6LiWhWDtwE",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/mundo/articles/cq074x9x357po",
+          "title": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2poVVbAiTMK1QnBnKBSYhM9AO4ECtOsjXn408enISN9jye77mc6LiWhWDtwE"
+        },
+        {
+          "url": "https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html",
+          "title": "Noruega destituye al presidente del Comité del Nobel de la Paz tras tres años en el cargo",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqmiMCSd28fUM4GynuaqYFuL_fBFi82_nfKV_v0HnI27rz0W5OcJgfJ-iyWLw"
+        },
+        {
+          "url": "https://torrijostoday.com/internacional/el-partido-laborista-no-apoyara-un-segundo-mandato-del-presidente-del-comite-del-nobel-y-nomina-a-otra-persona/",
+          "title": "El Partido Laborista no apoyará un segundo mandato del presidente del Comité del Nobel y nomina a otra persona",
+          "publisher": "Torrijos Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHlS1quJ_2cglGXr7mneCwnTpL5_VmytcLoQbDsbjtdRq0zimz_No_F6OOkZ0"
+        }
+      ]
+    },
+    {
+      "query": "ajit jain",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T13:20:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-invested-little-in-india-but-inspired-many",
+        "https://www.thehindu.com/news/national/karnataka/when-warren-buffett-visited-bengaluru-and-promised-to-return-at-100/article71769779.ece",
+        "https://timesofindia.indiatimes.com/business/india-business/how-warren-buffett-influenced-top-money-managers/articleshow/136390563.cms"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUWG2unjG3lfXxRcscNgZOLI5ukWDakypS-45JgMrf3EHTO9rYkZlMmrthDMc",
+      "image_credit": "Bloomberg.com",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-invested-little-in-india-but-inspired-many",
+          "title": "Warren Buffett Invested Little in India, But Inspired Many",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUWG2unjG3lfXxRcscNgZOLI5ukWDakypS-45JgMrf3EHTO9rYkZlMmrthDMc"
+        },
+        {
+          "url": "https://www.thehindu.com/news/national/karnataka/when-warren-buffett-visited-bengaluru-and-promised-to-return-at-100/article71769779.ece",
+          "title": "When Warren Buffett visited Bengaluru and promised to return at 100",
+          "publisher": "The Hindu",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu2kd5iWqgG6FdQU5hv34QbG_wqPsHU1Z7j6hlAtsUIOWNhrMo_eM7jDRdJac"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/business/india-business/how-warren-buffett-influenced-top-money-managers/articleshow/136390563.cms",
+          "title": "How Warren Buffett influenced top money managers",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOsPweGoRGBE_7SjS5x7uHlOeLmUxqBQFusexRWcJybcgTIHvxhrK9EFIfj54"
+        }
+      ]
+    },
+    {
+      "query": "school closures",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T13:20:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/02/metro/boston-school-committee-votes-charlestown-closure/",
+        "https://www.wcvb.com/article/school-committee-weighs-closure-of-three-boston-schools/74592427",
+        "https://www.axios.com/local/boston/2026/12/03/boston-school-committee-vote-closures-charlestown"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToyW1-t8IWdTfJ7MeGdLhSxqOorUhGA780BlmDOlXUgcwss0qR_6FlAKGi1Ao",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/02/metro/boston-school-committee-votes-charlestown-closure/",
+          "title": "Boston School Committee votes to close Charlestown High over the objections of students, parents, and teachers",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToyW1-t8IWdTfJ7MeGdLhSxqOorUhGA780BlmDOlXUgcwss0qR_6FlAKGi1Ao"
+        },
+        {
+          "url": "https://www.wcvb.com/article/school-committee-weighs-closure-of-three-boston-schools/74592427",
+          "title": "School committee approves closure of three Boston schools amid backlash",
+          "publisher": "WCVB",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6AJ5tG2YByWy4RX5NorPVbn7zIKTaPJ3TuyfkHMGkf7_eYPNdvT6OEEUJoVI"
+        },
+        {
+          "url": "https://www.axios.com/local/boston/2026/12/03/boston-school-committee-vote-closures-charlestown",
+          "title": "Boston school committee votes to close three schools, including Charlestown High School",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSi1zSK8e74UCUN11KepaUsvvMWcck6bKiu4AbICzwFWnyk0n-_-kPDfESO4pg"
+        }
+      ]
+    },
+    {
+      "query": "olivia munn",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T13:10:00Z",
+      "related_news_urls": [
+        "https://ew.com/john-mulaney-olivia-munn-elf-on-the-shelf-rookie-move-12304918",
+        "https://www.aol.com/articles/olivia-munn-john-mulaney-share-023002000.html",
+        "https://www.today.com/health/breast-cancer/olivia-munn-breast-cancer-advice-survivors-risk-rcna612179"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwJPWTHk1AgxSU57xISQybJ8HDYwSZ8-lIoNeH_cP7jHmg-YHwE6geGb2kViM",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/john-mulaney-olivia-munn-elf-on-the-shelf-rookie-move-12304918",
+          "title": "John Mulaney and Olivia Munn reveal ‘rookie move’ during their first Elf on the Shelf: ‘Such a mess’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwJPWTHk1AgxSU57xISQybJ8HDYwSZ8-lIoNeH_cP7jHmg-YHwE6geGb2kViM"
+        },
+        {
+          "url": "https://www.aol.com/articles/olivia-munn-john-mulaney-share-023002000.html",
+          "title": "Olivia Munn and John Mulaney Share a Peek at Their New Elf on the Shelf Tradition: ‘So Begins My Three Hours of Unpaid Overtime’",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9SclBobkVbtuy00l6msFms6jdwM3jqddxPiInRx9ox0_slGL4dYIc9DBb9Y"
+        },
+        {
+          "url": "https://www.today.com/health/breast-cancer/olivia-munn-breast-cancer-advice-survivors-risk-rcna612179",
+          "title": "Olivia Munn Shares the 1 Question She Asked Every Doctor During Breast Cancer Treatment",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPi4Vs26QxxJ8Bm63IRmkmcChY9IvVruy4-TncQWYA1_Lrg59cyc36Dlumho0"
+        }
+      ]
+    },
+    {
+      "query": "bge power outage",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T12:50:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/baltimore/news/noreaster-baltimore-maryland-rain-trees-power-outages/",
+        "https://wtop.com/maryland/2026/11/its-frustrating-resident-on-5th-day-without-power-at-arrive-wheaton-apartments/",
+        "https://www.wbaltv.com/article/baltimore-noreaster-downed-trees-home-damage/74551957"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD53gYIIM6ZnNPaN8LVC5oMMqzy9VqdeGjo766Y3U35ookYbnBiybreukcx5k",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/baltimore/news/noreaster-baltimore-maryland-rain-trees-power-outages/",
+          "title": "Nor'easter leaves Baltimore region soaked; downed trees cause scattered power outages",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD53gYIIM6ZnNPaN8LVC5oMMqzy9VqdeGjo766Y3U35ookYbnBiybreukcx5k"
+        },
+        {
+          "url": "https://wtop.com/maryland/2026/11/its-frustrating-resident-on-5th-day-without-power-at-arrive-wheaton-apartments/",
+          "title": "‘It’s frustrating’: Resident on 5th day without power at Arrive Wheaton apartments",
+          "publisher": "WTOP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQA2979FBl6ZhDw7MpOD9kwu2cWp0DIL7F3LhOsj3cceMCqH1PxMUqxxIB3tT8"
+        },
+        {
+          "url": "https://www.wbaltv.com/article/baltimore-noreaster-downed-trees-home-damage/74551957",
+          "title": "Nor'easter damages homes and trees in Baltimore area",
+          "publisher": "WBAL-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaz46w_Keq7s35Gkxtlq08qVhPdup8oEmQYXI-RbHT3zQRvvFbaazMaoHalys"
+        }
+      ]
+    },
+    {
+      "query": "jensen huang testimony",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T12:50:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/03/politics/huang-scandal-trump-republicans",
+        "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress",
+        "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLGCfP1oQWzx0NnqkqRsMAFFxQTlpTAKPVhJ6q1KTXA_Nxl9vbFKF__70-0s",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/03/politics/huang-scandal-trump-republicans",
+          "title": "Huang’s Washington trip made the Nvidia scandal worse — and there’s more to come",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPLGCfP1oQWzx0NnqkqRsMAFFxQTlpTAKPVhJ6q1KTXA_Nxl9vbFKF__70-0s"
+        },
+        {
+          "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress",
+          "title": "Live Updates: Jensen Huang to Face Senate Grilling on China and Security",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScavAD4wVogHk4HDI_DyPXovqhHwM5CNgUh3WH4zQXTgSKOcXDsRJtAg9JH0M"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html",
+          "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf_eKERJAiQIrPNVFfK_8ftuksoy8jDbgoD6zEcLbZf0BptkhkbHz-cukBnzY"
+        }
+      ]
+    },
+    {
+      "query": "indiana football big ten availability report",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T12:50:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/",
+        "https://www.thedailyhoosier.com/some-good-news-some-bad-for-iu-football-in-first-big-ten-championship-availability-report/",
+        "https://www.insidethehall.com/2026/12/02/initial-availability-report-released-for-iu-footballs-big-ten-championship-matchup-against-ucla/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvPAammE0t-6zTwhX54QXb98ZBMIFkd4O23Diw8NkVcUvDiA3q5fV633BoFGo",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/ucla/article/ucla-football-injury-report-jalen-woods-doubtful-for-big-ten-championship-game-293803007/",
+          "title": "UCLA football injury report: Jalen Woods doubtful for Big Ten championship game",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvPAammE0t-6zTwhX54QXb98ZBMIFkd4O23Diw8NkVcUvDiA3q5fV633BoFGo"
+        },
+        {
+          "url": "https://www.thedailyhoosier.com/some-good-news-some-bad-for-iu-football-in-first-big-ten-championship-availability-report/",
+          "title": "Some good news, some bad for IU football in first Big Ten Championship availability report",
+          "publisher": "The Daily Hoosier",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROSivAi24m8LUQs_QCCGb3lToLdgyD2ma9RDg_8Swoh_uoQy0BOqMpRExzH3Y"
+        },
+        {
+          "url": "https://www.insidethehall.com/2026/12/02/initial-availability-report-released-for-iu-footballs-big-ten-championship-matchup-against-ucla/",
+          "title": "Initial availability report released for IU football's Big Ten championship matchup against UCLA",
+          "publisher": "Inside the Hall",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK5oJTuY6GxmW-a7lx7QH9jHxIWjmcMhHALPiceBxdYsv6KZKcY8ojrFtGAPE"
+        }
+      ]
+    },
+    {
+      "query": "rockstar gta vi",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T12:40:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
+        "https://www.yahoo.com/news/politics/articles/rockstar-devs-reportedly-feared-gta-215355859.html",
+        "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO9BAu4ZWly-H7mjHuQAB0hc36zC_92xDy2dES54Mx86K-keiS2lLKD8oXz10",
+      "image_credit": "Bloomberg.com",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
+          "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO9BAu4ZWly-H7mjHuQAB0hc36zC_92xDy2dES54Mx86K-keiS2lLKD8oXz10"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/rockstar-devs-reportedly-feared-gta-215355859.html",
+          "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWtr9dyvWLKaKd9bYtRaKw1nlDMhvnqhF-Iclz5DZX0dx6_z3loEawNXj2kqo"
+        },
+        {
+          "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+          "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
+          "publisher": "Game Developer",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS1qUnzN3LC975IeQ4zC2m6W1oT1gwEQddCZ3bxrvqPMtBbAZY08GnSoxobVg"
+        }
+      ]
+    },
     {
       "query": "kandi burruss",
       "approx_searches": "200+",
@@ -42,43 +322,8 @@
       ]
     },
     {
-      "query": "rockstar gta vi",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T12:40:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-        "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
-        "https://www.yahoo.com/news/politics/articles/rockstar-devs-reportedly-feared-gta-215355859.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO9BAu4ZWly-H7mjHuQAB0hc36zC_92xDy2dES54Mx86K-keiS2lLKD8oXz10",
-      "image_credit": "Bloomberg.com",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-          "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO9BAu4ZWly-H7mjHuQAB0hc36zC_92xDy2dES54Mx86K-keiS2lLKD8oXz10"
-        },
-        {
-          "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
-          "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
-          "publisher": "Game Developer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS1qUnzN3LC975IeQ4zC2m6W1oT1gwEQddCZ3bxrvqPMtBbAZY08GnSoxobVg"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/rockstar-devs-reportedly-feared-gta-215355859.html",
-          "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWtr9dyvWLKaKd9bYtRaKw1nlDMhvnqhF-Iclz5DZX0dx6_z3loEawNXj2kqo"
-        }
-      ]
-    },
-    {
       "query": "christmas music",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-03T12:40:00Z",
       "related_news_urls": [
         "https://www.the-independent.com/news/world/americas/us-politics/aoc-christmas-song-maga-b3095829.html",
@@ -108,251 +353,6 @@
           "publisher": "The Independent",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQy7IghyIfotSLkFQgUPhHHqod1cdHTWTr7ZZPOPlBo501xyjYkBANS21aABkk"
-        }
-      ]
-    },
-    {
-      "query": "attack submarine",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T12:40:00Z",
-      "related_news_urls": [
-        "https://africa.businessinsider.com/local/markets/us-pushes-to-arm-its-largest-attack-submarine-fleet-with-nuclear-missiles-as-africa/7gtte5k",
-        "https://www.scmp.com/news/china/military/article/3376032/us-navy-pushes-ahead-submarine-launched-nuclear-cruise-missile-programme",
-        "https://www.benzinga.com/news/contracts/26/11/63690482/raytheon-taps-anduril-for-nuclear-missile-work-as-ai-era-startups-challenge-defense-primes"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPCQFaBVM1bKv0pwLdyHmDSEFN5AFXMoKbYhSoavjYFWn6o8_Jm2WdEYgwiAA",
-      "image_credit": "Business Insider Africa",
-      "news": [
-        {
-          "url": "https://africa.businessinsider.com/local/markets/us-pushes-to-arm-its-largest-attack-submarine-fleet-with-nuclear-missiles-as-africa/7gtte5k",
-          "title": "US pushes to arm its largest attack submarine fleet with nuclear missiles as Africa defends its 30-year-old nuclear-free zone",
-          "publisher": "Business Insider Africa",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPCQFaBVM1bKv0pwLdyHmDSEFN5AFXMoKbYhSoavjYFWn6o8_Jm2WdEYgwiAA"
-        },
-        {
-          "url": "https://www.scmp.com/news/china/military/article/3376032/us-navy-pushes-ahead-submarine-launched-nuclear-cruise-missile-programme",
-          "title": "US Navy pushes ahead with submarine-launched nuclear cruise missile programme",
-          "publisher": "South China Morning Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3RT5deHqyL2R--pI1Ql0b8N7toVnet8QJy6x2rRRmrlQ3yeDzS0MBVOH1-T4"
-        },
-        {
-          "url": "https://www.benzinga.com/news/contracts/26/11/63690482/raytheon-taps-anduril-for-nuclear-missile-work-as-ai-era-startups-challenge-defense-primes",
-          "title": "Raytheon Taps Anduril For Nuclear Missile Work As AI-Era Startups Challenge Defense Primes",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxNw4jxCpr8abZJ1SDxWnaNPOER3rbgiKhC3xxMsO3bm9y0kzu4_M564v5FMg"
-        }
-      ]
-    },
-    {
-      "query": "laes stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-03T12:40:00Z",
-      "related_news_urls": [
-        "https://www.tipranks.com/news/sealsq-stock-soars-80-and-arqit-jumps-22-as-ai-encryption-fears-spread",
-        "https://www.moomoo.com/community/feed/laes-extends-weekly-gain-to-119-amid-record-options-activity-117719738023942",
-        "https://www.tradingview.com/news/benzinga:fca078fa0094b:0-why-sealsq-shares-are-surging-on-monday/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThC9BKfZpOYEEWz4umQOCIc2RYEhzcaqc35lHz1TS_hKQzrc3so9QBh7hCDG4",
-      "image_credit": "TipRanks",
-      "news": [
-        {
-          "url": "https://www.tipranks.com/news/sealsq-stock-soars-80-and-arqit-jumps-22-as-ai-encryption-fears-spread",
-          "title": "SEALSQ Stock Soars 80% and Arqit Jumps 22% as AI Encryption Fears Spread",
-          "publisher": "TipRanks",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThC9BKfZpOYEEWz4umQOCIc2RYEhzcaqc35lHz1TS_hKQzrc3so9QBh7hCDG4"
-        },
-        {
-          "url": "https://www.moomoo.com/community/feed/laes-extends-weekly-gain-to-119-amid-record-options-activity-117719738023942",
-          "title": "LAES Extends Weekly Gain to 119% Amid Record Options Activity | Options Income Daily",
-          "publisher": "Moomoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlUjbsD5RdUfmxr2WACKVqeoldUkDpW48iETSLJKeG0I_hNzJI1wQ0gLahhww"
-        },
-        {
-          "url": "https://www.tradingview.com/news/benzinga:fca078fa0094b:0-why-sealsq-shares-are-surging-on-monday/",
-          "title": "Why SEALSQ Shares Are Surging On Monday?",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
-        }
-      ]
-    },
-    {
-      "query": "lexi thomas",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T12:30:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/US/maryland-woman-accused-faking-cancer-faces-felony-theft/story?id=138579508",
-        "https://wtop.com/maryland/2026/12/shes-just-diabolical-lexi-thomas-ex-friends-pack-court-in-cancer-fraud-case/",
-        "https://foxbaltimore.com/news/local/maryland-woman-indicted-alleged-gofundme-cancer-scam-case-april-trial-howard-montgomery-county-podcast-grand-jury-attorney"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCUyPUj7hKytgpmVBJ9rPdf0z2zCWOO8onYR-NfoNFDTjcGcC-gmW5z2Ptjf8",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/US/maryland-woman-accused-faking-cancer-faces-felony-theft/story?id=138579508",
-          "title": "Maryland woman accused of faking cancer faces felony theft charges",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCUyPUj7hKytgpmVBJ9rPdf0z2zCWOO8onYR-NfoNFDTjcGcC-gmW5z2Ptjf8"
-        },
-        {
-          "url": "https://wtop.com/maryland/2026/12/shes-just-diabolical-lexi-thomas-ex-friends-pack-court-in-cancer-fraud-case/",
-          "title": "‘She’s just diabolical’: Lexi Thomas’ ex-friends pack court in cancer fraud case",
-          "publisher": "WTOP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqO5cqLAse8wrcnk0QIRiwO8J_s49VifwXiEqN01y7gEWcJ_9LO4Z2vRC-Kq4"
-        },
-        {
-          "url": "https://foxbaltimore.com/news/local/maryland-woman-indicted-alleged-gofundme-cancer-scam-case-april-trial-howard-montgomery-county-podcast-grand-jury-attorney",
-          "title": "Maryland woman indicted in alleged GoFundMe cancer scam case faces April trial",
-          "publisher": "WBFF",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDxaMh-sPU2XDa6yxH6BQ9cOTY_Xj8hCCA3JHNcNJAV3FCzK-1KuKCD3k-hzo"
-        }
-      ]
-    },
-    {
-      "query": "what is the latest news on the strait of hormuz oil tanker attacks?",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T12:30:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
-        "https://www.aljazeera.com/video/newsfeed/2026/12/3/iran-says-us-naval-blockade-is-worse-than-military-conflict",
-        "https://www.reuters.com/world/middle-east/iran-will-soon-carry-out-plans-counter-us-blockade-guards-navy-official-says-2026-12-01/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Nua93nmU15-LhdQm4BpCnZ5vYHOxXV7JFjauI1ZDQSIGw4V9iolJ_W6mPmY",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/03/iran-is-testing-limits-trumps-blockade-struggling-break-through/",
-          "title": "Iran is testing the limits of Trump’s blockade, but struggling to break through",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Nua93nmU15-LhdQm4BpCnZ5vYHOxXV7JFjauI1ZDQSIGw4V9iolJ_W6mPmY"
-        },
-        {
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/iran-says-us-naval-blockade-is-worse-than-military-conflict",
-          "title": "Iran says US naval blockade is worse than military conflict",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcwbqOzK65eBQiO7zUuz7Ed3HS4H-abXF_QtGXeqRwrdntEYVyRIIv7kRLlqQ"
-        },
-        {
-          "url": "https://www.reuters.com/world/middle-east/iran-will-soon-carry-out-plans-counter-us-blockade-guards-navy-official-says-2026-12-01/",
-          "title": "Iran will soon carry out plans to counter US blockade, Guards' navy official says",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiwkmSznbHrvQRuAxOzlYDgxW_rt0mRjYOUxSRLjxAwoX1yMUFQCwPw0jt7uE"
-        }
-      ]
-    },
-    {
-      "query": "crwd stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T12:30:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-surging-today-115321757.html",
-        "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-        "https://www.tikr.com/blog/crowdstrike-soars-10-in-a-week-palo-alto-up-12-as-kurtz-calls-ai-agents-the-new-apex-predator?ref=tikrblog"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlCRXvfnX6kFtnGDyPlUrQCYy9_Mjf_ussJxJmX3x1hQWbXuf_j5fWVGwVmm4",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-surging-today-115321757.html",
-          "title": "Why Is CrowdStrike Stock Surging Today?",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlCRXvfnX6kFtnGDyPlUrQCYy9_Mjf_ussJxJmX3x1hQWbXuf_j5fWVGwVmm4"
-        },
-        {
-          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
-          "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
-          "publisher": "CrowdStrike.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR91KqbcdoVZE_NsZNpD5W2ZiCldd6zSA7YaTShT_chZIGIZNPdI-RIMsSOT2k"
-        },
-        {
-          "url": "https://www.tikr.com/blog/crowdstrike-soars-10-in-a-week-palo-alto-up-12-as-kurtz-calls-ai-agents-the-new-apex-predator?ref=tikrblog",
-          "title": "CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents “the New Apex Predator”",
-          "publisher": "TIKR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSl2h0GH-P3hv4e2b3rP611GoosHIvlFghsYgFaEnyEgo7HjKKBfOiwIwzUwIE"
-        }
-      ]
-    },
-    {
-      "query": "9news",
-      "approx_searches": "100+",
-      "published_at": "2026-12-03T12:30:00Z",
-      "related_news_urls": [
-        "https://source.colostate.edu/csu-marching-bands-parade-of-lights-preview-set-for-dec-4/",
-        "https://www.denvergazette.com/2026/11/30/rtd-will-modify-or-suspend-downtown-bus-routes-for-parade-of-lights/",
-        "https://www.rtd-denver.com/community/news/2026/rtd-helps-customers-navigate-downtown-dec-5-during-the-9news-parade-of-lights"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_lwvOt5k4U8CTs5Qns03ypGybAUvUhkaJb8pFkxgMhM61aNm_eRroRpcBxVk",
-      "image_credit": "Colorado State University News",
-      "news": [
-        {
-          "url": "https://source.colostate.edu/csu-marching-bands-parade-of-lights-preview-set-for-dec-4/",
-          "title": "CSU Marching Band’s Parade of Lights preview set for Dec. 4",
-          "publisher": "Colorado State University News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_lwvOt5k4U8CTs5Qns03ypGybAUvUhkaJb8pFkxgMhM61aNm_eRroRpcBxVk"
-        },
-        {
-          "url": "https://www.denvergazette.com/2026/11/30/rtd-will-modify-or-suspend-downtown-bus-routes-for-parade-of-lights/",
-          "title": "RTD will modify or suspend downtown bus routes for Parade of Lights",
-          "publisher": "Denver Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrDRWGq9ZHLRHv4nqUw83ibJ5mumAUd79yNUX94Y4VRre7DeuaJ19T4894w8I"
-        },
-        {
-          "url": "https://www.rtd-denver.com/community/news/2026/rtd-helps-customers-navigate-downtown-dec-5-during-the-9news-parade-of-lights",
-          "title": "RTD helps customers navigate downtown Dec. 5 during the 9News Parade of Lights",
-          "publisher": "RTD-Denver",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA44Qwcu0gbCFnAmo-v2X_DuW566tdrGh9t4g-xxPhrOorf_L80omQbW3XLP0"
-        }
-      ]
-    },
-    {
-      "query": "berlin marathon 2027",
-      "approx_searches": "100+",
-      "published_at": "2026-12-03T12:30:00Z",
-      "related_news_urls": [
-        "https://www.generali-berliner-halbmarathon.de/news-medien/news/detail/krause-und-ruppert-beim-generali-berliner-halbmarathon-berlin-summer-half-neu-im-scc-events-portfolio",
-        "https://www.marathon4you.de/meldungen/generali-berlin-marathon/glck-gehabtss-berlin-marathon-gibt-verlosungsergebnisse-bekannt/10655",
-        "https://www.t-online.de/sport/mehr-sport/leichtathletik/id_101558810/berlin-marathon-adidas-verlaengert-sponsoring-um-zehn-jahre.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_0Pw-sljnskQGIQ4fkms6y3lfp1RzjkU6HuH-IVzWaYBmSXU7GQJAAT-yEHs",
-      "image_credit": "GENERALI BERLINER HALBMARATHON",
-      "news": [
-        {
-          "url": "https://www.generali-berliner-halbmarathon.de/news-medien/news/detail/krause-und-ruppert-beim-generali-berliner-halbmarathon-berlin-summer-half-neu-im-scc-events-portfolio",
-          "title": "Krause und Ruppert beim GENERALI BERLINER HALBMARATHON / BERLIN SUMMER HALF neu im SCC EVENTS Portfolio",
-          "publisher": "GENERALI BERLINER HALBMARATHON",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_0Pw-sljnskQGIQ4fkms6y3lfp1RzjkU6HuH-IVzWaYBmSXU7GQJAAT-yEHs"
-        },
-        {
-          "url": "https://www.marathon4you.de/meldungen/generali-berlin-marathon/glck-gehabtss-berlin-marathon-gibt-verlosungsergebnisse-bekannt/10655",
-          "title": "Glück gehabt? Berlin Marathon gibt Verlosungsergebnisse bekannt",
-          "publisher": "Marathon 4 you",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfrnJbljbHr7gXvX9zplaYERAWS2gluOFi8g6GIk5StnNuiO6bxbHnTRWmaOQ"
-        },
-        {
-          "url": "https://www.t-online.de/sport/mehr-sport/leichtathletik/id_101558810/berlin-marathon-adidas-verlaengert-sponsoring-um-zehn-jahre.html",
-          "title": "Zehn Jahre: Adidas verlängert mit Traditionsrennen",
-          "publisher": "T-Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZpIrkjO9utw5elPbxOrwYu9JMSFQ5RbNZPSOe__py7C5ZaOIilVLEWZIV0bY"
         }
       ]
     }
