@@ -14,10 +14,10 @@ The Cloudflare account currently returns **10042: Please enable R2 through the C
 
 1. The Cloudflare account owner must enable R2 in their Dashboard. Do not silently create a paid service or guess credentials.
 2. Create or select a persistent private R2 bucket for original images and bind that bucket to `quanta-phi-ledger` as **COLLECTOR_ART**.
-3. Deploy the Worker from `workers/quanta-phi-ledger/worker.js` with `collector-cards.mjs` beside it. Keep the existing DB and IDENTITY_DB bindings.
+3. Apply `collector-identity-schema.sql` to IDENTITY_DB and `collector-quant-schema.sql` to DB as explicit deployment migrations. Deploy the Worker from `workers/quanta-phi-ledger/worker.js` with `collector-cards.mjs` beside it. Keep the existing DB and IDENTITY_DB bindings.
 4. Deploy the QuantaPhi static assets and index after the API and art route pass tests. Do not expose checkout first.
 5. Smoke test two different authenticated buyers against one saved design. Confirm serial 1/1 then 1/2, 1 StarCoin deducted from each, unique receipt/token, Quant projection, downloadable image with gold type, duplicate request no charge, insufficient funds no issuance, disconnected wallet no issuance. Confirm card shelf shows original receipt after reload.
-6. Add abuse, upload size and storage quota monitoring before promoting broadly. R2/storage and image model use are not unlimited or guaranteed free.
+6. Add abuse, upload size and storage quota monitoring before promoting broadly. R2/storage and image model use are not unlimited or guaranteed free. Required exact-head review and release authorization precede setting `COLLECTOR_CHECKOUT_ENABLED=true`; without it, new design publication and purchases fail closed.
 
 ## Record ownership
 - `IDENTITY_DB.qp_collector_designs`: published immutable artwork metadata (R2 binary kept out of D1).

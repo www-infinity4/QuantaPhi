@@ -9,6 +9,8 @@ on:
       - 'workers/quanta-phi-ledger/**'
       - 'index.html'
       - 'test/collector-museum.test.mjs'
+      - 'test/collector-cards.test.cjs'
+      - 'test/collector-replay-isolation.test.mjs'
       - '.github/workflows/collector-museum.yml'
   push:
     branches: [main]
@@ -20,6 +22,8 @@ on:
       - 'workers/quanta-phi-ledger/**'
       - 'index.html'
       - 'test/collector-museum.test.mjs'
+      - 'test/collector-cards.test.cjs'
+      - 'test/collector-replay-isolation.test.mjs'
       - '.github/workflows/collector-museum.yml'
   workflow_dispatch:
 permissions:
@@ -40,4 +44,4 @@ jobs:
           node --check workers/quanta-phi-ledger/collector-cards.mjs
           node --check workers/quanta-phi-ledger/worker.js
       - name: Verify museum release, serial and wallet contracts
-        run: node --test test/collector-museum.test.mjs
+        run: node --test test/collector-museum.test.mjs test/collector-cards.test.cjs test/collector-replay-isolation.test.mjs

@@ -11,19 +11,6 @@ const clean = (v,max=200)=>String(v||'').trim().slice(0,max);
 const validId = v=>/^ic_[a-f0-9-]{36}$/.test(String(v||''));
 const validKey = v=>/^[a-zA-Z0-9:_-]{16,160}$/.test(String(v||''));
 
-export async function ensureCollectorSchema(env){
- const db=env.IDENTITY_DB;
- await db.batch([
-  db.prepare("CREATE TABLE IF NOT EXISTS qp_collector_designs(design_id TEXT PRIMARY KEY,creator_account_id TEXT NOT NULL,title TEXT NOT NULL,art_key TEXT NOT NULL UNIQUE,art_mime TEXT NOT NULL,art_sha256 TEXT NOT NULL,render_id TEXT NOT NULL,prompt TEXT NOT NULL,created_at INTEGER NOT NULL,is_active INTEGER NOT NULL DEFAULT 1)"),
-  db.prepare("CREATE TABLE IF NOT EXISTS qp_collector_copies(token_id TEXT PRIMARY KEY,receipt_id TEXT NOT NULL UNIQUE,design_id TEXT NOT NULL,account_id TEXT NOT NULL,serial_number INTEGER NOT NULL CHECK(serial_number>0),request_id TEXT NOT NULL,price_starcoins INTEGER NOT NULL DEFAULT 1 CHECK(price_starcoins=1),created_at INTEGER NOT NULL,UNIQUE(design_id,serial_number),UNIQUE(account_id,request_id),FOREIGN KEY(design_id) REFERENCES qp_collector_designs(design_id))"),
-  db.prepare("CREATE INDEX IF NOT EXISTS qp_collector_owner_idx ON qp_collector_copies(account_id,created_at DESC)"),
-  // The same original artwork cannot silently create duplicate museum slots.
-  db.prepare("CREATE UNIQUE INDEX IF NOT EXISTS qp_collector_unique_art_creator ON qp_collector_designs(creator_account_id,art_sha256)"),
-  db.prepare("CREATE TABLE IF NOT EXISTS qp_collector_series(design_id TEXT PRIMARY KEY,series TEXT NOT NULL,FOREIGN KEY(design_id) REFERENCES qp_collector_designs(design_id))"),
-  // If the account cannot be debited, the INSERT and all its effects roll back.
-  db.prepare("CREATE TRIGGER IF NOT EXISTS qp_collector_charge_v1 AFTER INSERT ON qp_collector_copies BEGIN UPDATE accounts SET star_coins=star_coins-1,updated_at=NEW.created_at WHERE id=NEW.account_id AND star_coins>=1; SELECT RAISE(ABORT,'insufficient_star_coins') WHERE changes()!=1; INSERT INTO ledger_events(id,account_id,event_type,amount,balance,progress_to_next_coin,shares_per_coin,reference_id,content_id,company_id,actors_json,attribution_status,payout_status,created_at) SELECT 'ledger-' || NEW.receipt_id,NEW.account_id,'collector_purchase',-1,a.star_coins,a.pending_share_credits,10,NEW.receipt_id,NEW.design_id,'quanta-phi','[]','infinity_collector','settled',NEW.created_at FROM accounts a WHERE a.id=NEW.account_id; END")
- ]);
-}
 function artURL(request,id){return new URL('/v1/collector/art/'+id,request.url).toString();}
 function receipt(row,request){
  return {receiptId:row.receipt_id,assetTokenId:row.token_id,designId:row.design_id,title:row.title,series:row.series||'StarQuest',
@@ -37,7 +24,6 @@ async function getCopy(env,account,requestId){
 async function quantProjection(env,wallet,row,request){
  try{
   const db=env.DB;
-  await db.prepare("CREATE TABLE IF NOT EXISTS quant_collector_receipts(token_id TEXT PRIMARY KEY,wallet_id TEXT NOT NULL,design_id TEXT NOT NULL,serial_number INTEGER NOT NULL,receipt_json TEXT NOT NULL,created_at INTEGER NOT NULL)").run();
   const payload=receipt(row,request);
   await db.prepare('INSERT OR IGNORE INTO quant_collector_receipts(token_id,wallet_id,design_id,serial_number,receipt_json,created_at) VALUES(?,?,?,?,?,?)')
    .bind(row.token_id,wallet,row.design_id,row.serial_number,JSON.stringify(payload),row.created_at).run();
@@ -59,7 +45,6 @@ function checkImageData(image){
 // A buyer can explicitly preview the artwork through an authenticated offer,
 // before paying. Owners always see receipts for their own copies.
 export async function listCollectorMuseum(env,request){
- await ensureCollectorSchema(env);
  const rows=await env.IDENTITY_DB.prepare(
   "SELECT d.design_id,d.title,d.created_at,s.series,COUNT(c.token_id) AS sold,MIN(c.created_at) AS first_sold " +
   "FROM qp_collector_designs d LEFT JOIN qp_collector_series s ON s.design_id=d.design_id " +
@@ -80,7 +65,6 @@ export async function listCollectorMuseum(env,request){
 export async function serveCollectorArt(request,env,designId,authenticatedPreview=false){
  if(!validId(designId))return new Response('Not found',{status:404});
  if(!env.COLLECTOR_ART)return new Response('Collector storage not configured',{status:503});
- await ensureCollectorSchema(env);
  const row=await env.IDENTITY_DB.prepare(
   'SELECT d.art_key,d.art_mime,(SELECT MIN(created_at) FROM qp_collector_copies WHERE design_id=d.design_id) AS first_sold FROM qp_collector_designs d WHERE d.design_id=? AND d.is_active=1'
  ).bind(designId).first();
@@ -95,7 +79,6 @@ export async function serveCollectorArt(request,env,designId,authenticatedPrevie
 }
 export async function handleCollectorRequest(request,env,identity,wallet){
  const url=new URL(request.url),path=url.pathname,account=identity.user_id;
- await ensureCollectorSchema(env);
  if(path==='/v1/collector/offers'&&request.method==='GET'){
   const catalog=await listCollectorMuseum(env,request);
   const cards=catalog.payload.cards.map(card=>({...card,
@@ -103,6 +86,7 @@ export async function handleCollectorRequest(request,env,identity,wallet){
   return json({ok:true,series:SERIES,cards});
  }
  if(path==='/v1/collector/designs'&&request.method==='POST'){
+  if(env.COLLECTOR_CHECKOUT_ENABLED!=='true')return json({ok:false,error:'collector_checkout_disabled'},503);
   if(!env.COLLECTOR_ART)return json({ok:false,error:'collector_storage_not_configured'},503);
   const body=await request.json().catch(()=>({}));
   const title=clean(body.title,140),renderId=clean(body.renderId,140),prompt=clean(body.prompt,1000),series=clean(body.series,50);
@@ -136,6 +120,11 @@ export async function handleCollectorRequest(request,env,identity,wallet){
    const synced=await quantProjection(env,wallet,prior,request);
    return json({ok:true,replayed:true,quantDataSynced:synced,receipt:receipt(prior,request)});
   }
+  if(env.COLLECTOR_CHECKOUT_ENABLED!=='true')return json({ok:false,error:'collector_checkout_disabled'},503);
+  if(!env.COLLECTOR_ART)return json({ok:false,error:'collector_storage_not_configured'},503);
+  const design=await env.IDENTITY_DB.prepare('SELECT art_key FROM qp_collector_designs WHERE design_id=? AND is_active=1').bind(designId).first();
+  if(!design)return json({ok:false,error:'design_not_found'},404);
+  if(!await env.COLLECTOR_ART.head(design.art_key))return json({ok:false,error:'collector_art_unavailable'},503);
   const tokenId='ict_'+crypto.randomUUID(),receiptId='icr_'+crypto.randomUUID(),now=Date.now();
   // One SQLite statement, one database. Unique serial and request constraints
   // plus the debit trigger forbid two copies or two charges on a retry.

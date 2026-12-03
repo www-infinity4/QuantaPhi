@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {museumRevealReady} from '../workers/quanta-phi-ledger/collector-cards.mjs';
 const source=readFileSync(new URL('../workers/quanta-phi-ledger/collector-cards.mjs',import.meta.url),'utf8');
+const schema=readFileSync(new URL('../workers/quanta-phi-ledger/collector-identity-schema.sql',import.meta.url),'utf8');
+const museumPage=readFileSync(new URL('../card-museum/index.html',import.meta.url),'utf8');
 const worker=readFileSync(new URL('../workers/quanta-phi-ledger/worker.js',import.meta.url),'utf8');
 const client=readFileSync(new URL('../collector-museum.js',import.meta.url),'utf8');
 const wallet=readFileSync(new URL('../cloud-wallet-client.js',import.meta.url),'utf8');
@@ -29,11 +31,11 @@ test('four named museum series and private previews precede one-StarCoin checkou
  assert.ok(client.includes("result.receipt.goldEdition"));
 });
 test('wallet balance and collector serial issue in one transactional write',()=>{
- assert.match(source,/CREATE TRIGGER.*qp_collector_charge_v1/);
- assert.match(source,/UPDATE accounts SET star_coins=star_coins-1/);
- assert.match(source,/insufficient_star_coins/);
- assert.match(source,/UNIQUE\(design_id,serial_number\)/);
- assert.match(source,/UNIQUE\(account_id,request_id\)/);
+ assert.match(schema,/CREATE TRIGGER.*qp_collector_charge_v1/);
+ assert.match(schema,/UPDATE accounts SET star_coins=star_coins-1/);
+ assert.match(schema,/insufficient_star_coins/);
+ assert.match(schema,/UNIQUE\(design_id,serial_number\)/);
+ assert.match(schema,/UNIQUE\(account_id,request_id\)/);
  assert.match(source,/INSERT INTO qp_collector_copies/);
  assert.match(source,/SELECT COALESCE\(MAX\(serial_number\),0\)\+1/);
 });
@@ -48,8 +50,11 @@ test('Cloudflare client allows only the canonical authenticated collector endpoi
  assert.match(wallet,/url\.pathname\.startsWith\('\/v1\/collector\/'\)/);
  assert.match(worker,/listCollectorMuseum/);
 });
-test('hamburger has large words and links to standalone Card Museum',()=>{
+test('hamburger stays readable while museum advertising and checkout remain gated',()=>{
  assert.match(index,/font-size:18px!important/);
- assert.match(index,/href="\/card-museum\/"/);
+ assert.doesNotMatch(index,/href="\/card-museum\/"/);
  assert.match(index,/id="qmenuBtn"[^>]*aria-expanded="false"/);
+ assert.doesNotMatch(museumPage,/src="\/collector-museum\.js/);
+ assert.match(museumPage,/Collector checkout is not active/);
+ assert.doesNotMatch(source,/CREATE (?:TABLE|INDEX|TRIGGER)/);
 });
