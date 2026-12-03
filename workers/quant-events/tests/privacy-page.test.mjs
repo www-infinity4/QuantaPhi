@@ -44,3 +44,63 @@ test('consent preferences route fails closed by default and remains separate fro
   assert.equal(calls,1);
   assert.equal((await enabled.json()).enabled,false);
 });
+
+test('paginated export pins the Wallet and aborts a download if the selection changes',async()=>{
+  const original={window:globalThis.window,document:globalThis.document,fetch:globalThis.fetch,
+    setTimeout:globalThis.setTimeout,createObjectURL:URL.createObjectURL,revokeObjectURL:URL.revokeObjectURL};
+  const listeners=new Map(),elements=new Map(),requests=[],downloads=[];
+  const tokenA='sq_'+'a'.repeat(40),tokenB='sq_'+'b'.repeat(40);
+  let selected=tokenA,mode='during-second';
+  for(const id of ['status','analytics-consent','save-consent','revoke-consent','refresh-consent',
+    'export-events','erase-events','confirm-erasure','data-status']){
+    elements.set(id,{textContent:'',checked:false,disabled:false,
+      addEventListener(type,fn){this[type]=fn;}});
+  }
+  globalThis.window={addEventListener(type,fn){listeners.set(type,fn);},
+    removeEventListener(type,fn){if(listeners.get(type)===fn)listeners.delete(type);}};
+  globalThis.document={getElementById:id=>elements.get(id),body:{appendChild(){}},
+    addEventListener(type,fn){listeners.set(type,fn);},
+    removeEventListener(type,fn){if(listeners.get(type)===fn)listeners.delete(type);},
+    createElement(){return {click(){downloads.push(true);},remove(){}};}};
+  globalThis.__privacyTest={resolveConnectorWalletToken:async()=>selected};
+  globalThis.fetch=async (url,options)=>{
+    if(url==='/api/quant-events/consent')return Response.json({enabled:false,policyVersion:'v1',location:false});
+    requests.push(options.headers.Authorization);
+    if((mode==='during-first'&&requests.length===1)||(mode==='during-second'&&requests.length===2)||
+       (mode==='transient'&&requests.length===2)){
+      selected=tokenB;
+      listeners.get('storage')?.({key:'starquest_session'});
+      if(mode==='transient')selected=tokenA;
+    }
+    if(requests.length%2===1)return Response.json({events:[{id:'account-a-1'}],nextCursor:'1.account-a-1'});
+    return Response.json({events:[{id:mode==='during-second'?'account-b-2':'account-a-2'}],nextCursor:null});
+  };
+  URL.createObjectURL=()=>{downloads.push('blob');return 'blob:test';};
+  URL.revokeObjectURL=()=>{};
+  globalThis.setTimeout=(fn,ms)=>ms===60000?null:original.setTimeout(fn,ms);
+  try{
+    const source=script.replace(/^import .+;\n/,"const {resolveConnectorWalletToken}=globalThis.__privacyTest;\n");
+    await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+    await elements.get('export-events').click();
+    assert.deepEqual(requests,['Bearer '+tokenA,'Bearer '+tokenA]);
+    assert.deepEqual(downloads,[]);
+    assert.match(elements.get('data-status').textContent,/Wallet.*changed/i);
+    selected=tokenA;mode='during-first';requests.length=0;
+    await elements.get('export-events').click();
+    assert.deepEqual(requests,['Bearer '+tokenA]);
+    assert.deepEqual(downloads,[]);
+    selected=tokenA;mode='transient';requests.length=0;
+    await elements.get('export-events').click();
+    assert.deepEqual(requests,['Bearer '+tokenA,'Bearer '+tokenA]);
+    assert.deepEqual(downloads,[]);
+    selected=tokenA;mode='unchanged';requests.length=0;
+    await elements.get('export-events').click();
+    assert.deepEqual(requests,['Bearer '+tokenA,'Bearer '+tokenA]);
+    assert.deepEqual(downloads,['blob',true]);
+  }finally{
+    Object.assign(globalThis,{window:original.window,document:original.document,fetch:original.fetch,setTimeout:original.setTimeout});
+    delete globalThis.__privacyTest;
+    URL.createObjectURL=original.createObjectURL;
+    URL.revokeObjectURL=original.revokeObjectURL;
+  }
+});
