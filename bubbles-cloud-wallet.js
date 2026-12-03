@@ -162,6 +162,45 @@ async function populate(token,star,unified,generation){
   workAssetLine('GPT Coin',work.GPT_COIN,work.GPT_COIN?.status==='ledger_unavailable'?'Import ledger unavailable':'Provider issuer not connected')
  );
  if(work.GPT_COIN?.importAvailable===true)balances.append(gptCoinImport(token,generation));
+
+ const gitBalance=unified.gits?.balance??b.GITS;
+
+ if(Number.isSafeInteger(gitBalance)&&gitBalance>=0){
+  balances.append(line('GITs',gitBalance));
+ }else{
+  balances.append(line('GITs balance unavailable',undefined));
+
+  if(account==='www-infinity4'){
+   const ownerId=unified.user.id;
+   const controller=new AbortController();
+   const timer=setTimeout(()=>controller.abort(),5000);
+
+   try{
+    const response=await fetch('/bubbles-wallet.json',{cache:'no-store',signal:controller.signal});
+
+    if(response.ok){
+     const snapshot=await response.json();
+
+     if(snapshot.owner==='www-infinity4'&&Number.isSafeInteger(snapshot.gits)&&snapshot.gits>=0&&lastUser===ownerId){
+      balances.append(line('GITs recorded subtotal',snapshot.gits));
+     }
+    }
+   }catch{}finally{clearTimeout(timer);}
+  }
+ }
+
+ const bitInfo=unified.bubbleBits;
+ if(bitInfo?.available&&Number.isSafeInteger(bitInfo.credited)&&bitInfo.credited>=0){
+  for(const [key,label] of [
+    ['earned','Bubble Bits earned'],
+    ['spent','Bubble Bits spent'],
+    ['balance','Bubble Bits balance']
+  ]){
+    if(Number.isSafeInteger(bitInfo[key])&&bitInfo[key]>=0){
+      balances.append(line(label,bitInfo[key]));
+    }
+  }
+ }
  balances.hidden=false;
  history.hidden=false;
  status('Cloudflare verified · '+name+' · live balances');
@@ -239,5 +278,9 @@ document.addEventListener('starquest:auth-changed',()=>{
  void load();
 });
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')void load()});
+
+setInterval(()=>{
+  if(document.visibilityState === 'visible')void load();
+},30000);
 void load();
 })(window);
