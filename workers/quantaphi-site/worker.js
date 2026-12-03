@@ -100,6 +100,10 @@ const routeFor = incoming => {
  // Shared Oracle interface now belongs to QuantaPhi's tested main stylesheet.
  if (path === '/QuantaPhi' || path === '/QuantaPhi/' || path === '/QuantaPhi/index.html') return { redirect: '/' + incoming.search };
  if (path === '/' || path === '/index.html') return { repo: 'QuantaPhi', sourcePath: '/index.html', publicPath: '/' };
+ for (const guide of ['/continuitybuilder', '/avatarai']) {
+  const sourcePath = guide + '/index.html';
+  if (path === guide || path === guide + '/' || path === sourcePath) return { repo: 'QuantaPhi', sourcePath, publicPath: guide };
+ }
  for (const section of ['directory','studio','pixie','bubbles-agent-workshop']) {
   if(path==='/'+section)return {redirect:'/'+section+'/'+incoming.search};
   if(path.startsWith('/'+section+'/'))return {repo:'QuantaPhi',sourcePath:path.endsWith('/')?path+'index.html':path,publicPath:path};
@@ -404,11 +408,26 @@ const LEGACY_HANDOFF_HTML="<!doctype html><html><head><meta charset=\"utf-8\"><m
 export default {
  async fetch(request, env, ctx) {
   const incoming = new URL(request.url);
+  // Source-only private telemetry bridge. Both routes fail closed by default.
+  // No live data, wallet or Quant ledger writes when either binding/flag is absent.
+  if(incoming.pathname === '/api/quant-events/consent' || incoming.pathname === '/api/quant-events'){
+   const consent=incoming.pathname==='/api/quant-events/consent';
+   const flag=consent?'EVENT_CONSENT_MANAGEMENT_ENABLED':'EVENTS_BRIDGE_ENABLED';
+   const headers={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Vary':'Origin'};
+   const error=env?.[flag]!=='true'
+     ? consent?'consent_management_disabled':'event_collection_disabled'
+     : !env.EVENTS_BRIDGE?.fetch
+       ? consent?'consent_service_unavailable':'event_bridge_unavailable'
+       : null;
+   if(error)return Response.json({error},{status:503,headers});
+   return env.EVENTS_BRIDGE.fetch(request);
+  }
   if(incoming.pathname.startsWith('/api/bubbles/connections/')){
    if(!env.BUBBLES_CONNECTIONS)return Response.json({ok:false,error:'connections_not_configured'},{status:503,headers:{'Cache-Control':'no-store'}});
    return env.BUBBLES_CONNECTIONS.fetch(request);
   }
   if(['/api/apk-releases','/downloads/bubbles.apk','/downloads/site.apk'].includes(incoming.pathname))return apkRoute(request,incoming);
+  if(incoming.pathname==='/api/creator-uploads')return videoAPI(request,env);
   if(incoming.pathname.startsWith('/api/video/'))return videoAPI(request,env);
   if (/^(?:www\.)?quantaphi\.net$/.test(incoming.hostname) && incoming.pathname === '/__wallet-handoff') return new Response(LEGACY_HANDOFF_HTML, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer', 'x-quantaphi-edge': EDGE_VERSION } });
   if (/^(?:www\.)?quantaphi\.org$/.test(incoming.hostname) && incoming.pathname === '/__wallet-handoff') return new Response(LEGACY_HANDOFF_HTML, { headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'Referrer-Policy': 'no-referrer', 'x-quantaphi-edge': EDGE_VERSION } });
@@ -517,7 +536,11 @@ export default {
   // origin even after a merge. Prefer Pages for this ONE neutral module only;
   // existing raw fallback remains if Pages is unavailable. Never alter wallet/auth paths.
   const preferPagesForCannabisPolicy = route.repo === 'QuantaPhi' && route.sourcePath === '/cannabis-directory-policy.mjs';
-  if (!preferPagesForCannabisPolicy && ((route.repo === 'Omni-Phi' && route.sourcePath.startsWith('/code/')) || route.repo === 'Alien-Radio' || route.repo === 'Oracle-Octaves' || route.repo === 'Oracle' || route.repo === 'QuantaPhi' || route.repo === 'Bitcoin-Crusher' || route.repo === 'TV-Database' || route.repo === 'ShopLC' || route.repo === 'Control-Phi' || route.repo === 'StarQuest' || SUPPORT_REPOS.some(x=>x.repo===route.repo)) && (textual || shareArtwork) && readRequest) {
+  // On newsroom releases, GitHub Pages can contain the published merge before
+  // the raw-content CDN refreshes. Prefer only this public, read-only reader
+  // asset; keep wallet, authentication, Bubbles and other JS raw-first.
+  const preferPagesForNewsReader = route.repo === 'QuantaPhi' && route.sourcePath === '/newsroom/fresh-reports.mjs';
+  if (!(preferPagesForCannabisPolicy || preferPagesForNewsReader) && ((route.repo === 'Omni-Phi' && route.sourcePath.startsWith('/code/')) || route.repo === 'Alien-Radio' || route.repo === 'Oracle-Octaves' || route.repo === 'Oracle' || route.repo === 'QuantaPhi' || route.repo === 'Bitcoin-Crusher' || route.repo === 'TV-Database' || route.repo === 'ShopLC' || route.repo === 'Control-Phi' || route.repo === 'StarQuest' || SUPPORT_REPOS.some(x=>x.repo===route.repo)) && (textual || shareArtwork) && readRequest) {
    const source = new URL('https://raw.githubusercontent.com/www-infinity4/' + route.repo + '/' + sourceRef + route.sourcePath);
    source.searchParams.set('__qpedge', EDGE_VERSION);
    try { upstream = await getUpstream(source, request, headers, upstreamTimeoutMs); raw = true; } catch {}
