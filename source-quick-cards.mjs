@@ -1,7 +1,17 @@
 import {createCardArtwork,mountCardTools} from './quanta-card-experience.mjs?v=20261102-cardimages1';
+import {findDiscovery} from './quanta-feed-catalog.mjs';
 import {mountOfficialViewer} from './quanta-official-viewer.mjs';
+import {mountAvatarAiCard} from './avatar-ai-card.mjs';
 import {MOTORCYCLE_SOURCES} from './motorcycle-quick-cards.mjs';
+import {CREATOR_SOURCES} from './creator-post-catalog.mjs';
+import {YOUTUBE_CREATOR_SOURCES} from './youtube-creator-catalog.mjs';
+import {JULIE_DERU_SOURCES} from './julie-deru-catalog.mjs';
+import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE,AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE} from './youtube-creator-mixed-core.mjs';
+import {REVIEWED_OWNER_VIDEO_CARDS} from './youtube-owner-video-links.mjs';
+import {FAMILY_TV_SOURCE} from './family-parenting-tv-core.mjs';
+import {MILK_MAMAS_SOURCE} from './milk-mamas-catalog.mjs';
 import {lookupQuickCard} from './quick-card-search-core.mjs?v=20261028-search1';
+import {AccountConnections,resolveConnectorWalletToken} from './bubbles-connections.mjs?v=20261106-cloudflare-click-fixed7';
 /* Infinity source quick cards — official links and one consented Bubbles specialist.
  * Public preview, not publisher endorsement, trending API, logged-in session,
  * content scraping, or an automated sender. Provider adapters enrich these in
@@ -16,9 +26,11 @@ export const QUICK_CARD_SOURCES=Object.freeze([
  source('facebook','Facebook','Social','Local groups and events','https://www.facebook.com/','https://www.facebook.com/events/','Help signed-in users navigate groups, events and voluntary local interests without assuming their location.','Facebook local items require Facebook sign-in and explicit location consent. This independent card cannot read private feeds.'), 
  source('instagram','Instagram','Social','Explore photos and reels','https://www.instagram.com/','https://www.instagram.com/explore/','Explain image attribution and discover explicitly authorized media via supported Instagram APIs or embeds.','Explore photos and reels at Instagram. Real images require authorized media/official embeds, not scraped CDN images.'), 
  source('chatgpt','ChatGPT','AI','Open the real ChatGPT website and sign in','https://chatgpt.com/','https://chatgpt.com/','Open the original ChatGPT app and authenticate on chatgpt.com, without copying credentials or impersonating its sessions.','One-tap official sign-in and an optional real website frame. Framing depends on the provider and browser; your private conversation is not synchronized to QuantaPhi.'),
+ source('avatar-ai','Avatar AI','AI · Personal context','Carry your Avatar AI prompt into ChatGPT','https://chatgpt.com/','https://chatgpt.com/','Help the visitor copy or drag a reusable starter prompt into their own ChatGPT account, where only authorized memories and connected sources can be used.','Public suggestion, not account sync, automatic chat scanning, an autonomous agent, or a paid subscription. The visitor chooses when to paste and send.'),
  source('gemini','Google Gemini','AI · Planning','Ask Gemini first through Bubbles','https://gemini.google.com/','https://gemini.google.com/','Gemini offers the first research/engineering plan. Independently check model advice before acting.','Use the real Gemini API only with verified Bubbles owner access, or continue in the official Gemini app.'),
  source('claude','Anthropic Claude','AI · Review','Review the Gemini plan with Claude','https://claude.ai/','https://claude.ai/','Claude independently reviews proposed changes, tests and possible hazards; no generated text is execution authorization.','The card can ask Bubbles for an authenticated Anthropic API response, if configured; otherwise use the official Claude interface.'),
  source('copilot','GitHub Copilot','AI · Coding','Review work with GitHub Copilot','https://github.com/copilot','https://github.com/copilot/agents','GitHub Copilot cloud agent can work on appropriately enabled repositories through approved GitHub issues and PRs.','Open the official GitHub Copilot interface. This card does not inherit private repository permissions or claim a direct Copilot chat API.'), 
+ source('microsoft-ai-builder','Microsoft AI · Bubbles Builder','AI · Engineering','Build from your Microsoft AI examples','https://github.com/microsoft/AI','https://github.com/www-infinity4/AI3','Use the owner Microsoft AI example fork as read-only reference. Keep the same job in QuantaPhi #1912 and route authorized changes through the existing signed Moltnook runner, persistent checkpoint, exact-head tests and independent review.','This fork contains samples, not an installed Microsoft Agent Framework. No automatic publishing, no paid API, no inherited GitHub login and no independent writer permissions.',{secondUrl:'https://github.com/www-infinity4/AI3',secondLabel:'Your Microsoft AI fork'}),
  source('x','X / Grok','Social','Trends, posts and Grok','https://x.com/','https://x.com/explore','Explore verified public X posts, native embeds and the separate Grok product only when allowed.','Open the X Explore interface. Post streams and Grok need supported provider authorization.',{secondUrl:'https://x.com/i/grok',secondLabel:'Open Grok'}),
  source('reddit','Reddit','Community','Popular communities and discussions','https://www.reddit.com/','https://www.reddit.com/r/popular/','Find relevant communities and explain posts only from explicitly permitted Reddit sources.','Open Reddit popular. Commercial reuse and embedding require provider permission; no unlicensed card feed.',{extraControls:[{label:'Open Reddit',href:'https://www.reddit.com/',icon:'link'}]}), 
  source('tiktok','TikTok','Video','Discover popular short videos','https://www.tiktok.com/','https://www.tiktok.com/explore','Curate original creators with verified post URLs and approved TikTok Embed Player.','Open TikTok Explore. A real player reel needs actual authorized post IDs and player use; no fabricated trends.'), 
@@ -33,17 +45,47 @@ export const QUICK_CARD_SOURCES=Object.freeze([
  source('starmaker','StarMaker','Karaoke','Find a song and sing karaoke','https://www.starmakerstudios.com/en/songs','https://www.starmakerstudios.com/en/songs','Help with song selection, harmonies and vocal practice; recording needs explicit microphone permission and a real licensed backing track.','Open official StarMaker karaoke. QuantaPhi must not copy paid backing tracks, lyrics or recordings without rights.',{secondUrl:'https://play.google.com/store/apps/details?id=com.starmakerinteractive.starmaker',secondLabel:'Open StarMaker on Android'}),
  ...MOTORCYCLE_SOURCES
 ]);
+// Carry one source-backed technology research card into the ACTIVE Oracle
+// source bank; the archived discovery feed is NOT a visible homepage carousel.
+// The source adapter reuses the same verified original catalog record and tools.
+const PCLA_DISCOVERY=findDiscovery('pcla-picocela');
+export const ACTIVE_SOURCE_CARDS=Object.freeze([
+ ...QUICK_CARD_SOURCES,
+ ...CREATOR_SOURCES,
+ ...YOUTUBE_CREATOR_SOURCES,
+ ...JULIE_DERU_SOURCES,
+ CREATOR_MIX_SOURCE,
+ LANDING_AUTISM_SOURCE,
+ AGORA_SOU_MAE_SOURCE,
+ AUTISM_OUT_LOUD_SOURCE,
+ ...REVIEWED_OWNER_VIDEO_CARDS,
+ FAMILY_TV_SOURCE,
+ MILK_MAMAS_SOURCE,
+ ...(PCLA_DISCOVERY?[source(PCLA_DISCOVERY.id,PCLA_DISCOVERY.name,PCLA_DISCOVERY.category,
+   PCLA_DISCOVERY.feature,PCLA_DISCOVERY.official,PCLA_DISCOVERY.url,
+   PCLA_DISCOVERY.study,PCLA_DISCOVERY.study,PCLA_DISCOVERY)]:[])
+]);
 // Only expose source cards that contain a usable real action (search, player,
 // message draft, model selection, local recording, or approved provider embed). These are
 // independent tools, not claims of publisher data access or affiliation.
 export const PUBLIC_SOURCE_IDS=Object.freeze([
  'google','bing','youtube','reddit','x','tiktok','starmaker','fox-one','fox-one-live-news',
  'cnn','fox-news','yahoo-news','tv-guide','facebook','instagram','whatsapp',
- 'chatgpt','gemini','claude','copilot','harley-davidson','indian-motorcycle'
+ 'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
+ ...CREATOR_SOURCES.map(c=>c.id),
+ ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
+ ...JULIE_DERU_SOURCES.map(c=>c.id),
+ CREATOR_MIX_SOURCE.id,
+ LANDING_AUTISM_SOURCE.id,
+ AGORA_SOU_MAE_SOURCE.id,
+ AUTISM_OUT_LOUD_SOURCE.id,
+ ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
+ FAMILY_TV_SOURCE.id,
+ MILK_MAMAS_SOURCE.id
 ]);
 export const isPublicSourceCard=card=>Boolean(card&&PUBLIC_SOURCE_IDS.includes(card.id));
 export const findSourceCard=id=>{
- const original=QUICK_CARD_SOURCES.find(p=>p.id===id);if(original)return original;
+ const original=ACTIVE_SOURCE_CARDS.find(p=>p.id===id);if(original)return original;
  const card=lookupQuickCard(id);if(!card)return null;
  return {...card,featureUrl:card.official,focus:'Help visitors use the original '+card.name+' website. Do not invent account access, offers or provider actions.',details:card.description};
 };
@@ -168,6 +210,44 @@ function askAiTools(root,card){
   area.append(el('p','iqc-muted','Copilot runs through GitHub’s own agent interface, with repository permission and a reviewable PR. No silent issue assignment.'));
   root.append(area);return;
  }
+ if(card.id==='gemini'){
+  // Sign into QuantaPhi with Google using the same wallet-bound connector as Bubbles.
+  // Never present this as a Gemini website session or an API quota grant.
+  const client=new AccountConnections({token:()=>resolveConnectorWalletToken(window),root:window});
+  const googleButton=el('button','iqc-google-connect','Sign in with Google');
+  googleButton.type='button';
+  googleButton.setAttribute('aria-label','Connect Google to QuantaPhi');
+  const googleStatus=el('p','iqc-ai-receipt','Google sign-in connects your QuantaPhi account. Gemini API access is separate.');
+  googleStatus.setAttribute('role','status');
+  const markConnected=account=>{
+   if(account?.provider!=='google'||account.status!=='connected'||!(Number(account.expiresAt)>Date.now()+30000))return false;
+   googleButton.hidden=true;
+   googleStatus.textContent='Google connected to QuantaPhi. This does not sign you into gemini.google.com.';
+   return true;
+  };
+  googleButton.addEventListener('click',()=>{
+   googleButton.disabled=true;
+   googleStatus.textContent='Starting secure Google authorization…';
+   void client.connect('google',[],(error,account)=>{
+    googleButton.disabled=false;
+    if(!error&&markConnected(account))return;
+    googleStatus.textContent=error
+     ?'Google sign-in was not verified: '+String(error.message||'authorization failed').slice(0,160)
+     :'Google returned, but the connected account could not be verified.';
+   }).catch(error=>{
+    googleButton.disabled=false;
+    googleStatus.textContent=error?.message==='verified_wallet_required'
+     ?'Connect your QuantaPhi wallet in Bubbles before linking Google.'
+     :'Google authorization could not start. Open Bubbles Account Connections to check setup.';
+   });
+  });
+  // Live status, never a browser-only success flag.
+  void client.call('/accounts').then(data=>{
+   const account=Array.isArray(data.accounts)?data.accounts.find(markConnected):null;
+   if(!account)googleButton.hidden=false;
+  }).catch(()=>{});
+  area.append(googleButton,googleStatus);
+ }
  const form=el('form','iqc-ai-form');
  const input=el('textarea','iqc-ai-input');
  input.maxLength=1800;input.rows=2;
@@ -202,11 +282,16 @@ function starterCard(card){
  if(card.id!=='google'&&card.id!=='bing')item.append(el('p','iqc-kind',card.kind));
  const tools=el('div','iqc-inline-tools');mountCardTools(tools,card);item.append(tools);
  if(card.id==='chatgpt')mountOfficialViewer(item,card.id);
+ if(card.id==='avatar-ai')mountAvatarAiCard(item);
  askAiTools(item,card);
  // Search cards are already complete with their own actual search fields.
  if(!['google','bing'].includes(card.id)){
   const actions=el('div','iqc-actions');
-  actions.append(link('Official '+card.name+' website',card.official));if(card.id==='starmaker'){const demo=link('Try & embed the mini card','/starmaker-embed.html','iqc-primary');demo.target='_self';actions.append(demo)}item.append(actions);
+  actions.append(link(card.id==='avatar-ai'?'Open ChatGPT · prompt destination':'Official '+card.name+' website',card.official));
+  if(card.id==='microsoft-ai-builder'){
+   const open=link('Build with Bubbles','/source-quick-card.html?card=microsoft-ai-builder','iqc-primary');open.target='_self';
+   actions.append(open,link('Your Microsoft AI fork',card.secondUrl));
+  }if(card.id==='starmaker'){const demo=link('Try & embed the mini card','/starmaker-embed.html','iqc-primary');demo.target='_self';actions.append(demo)}item.append(actions);
  }
  return item;
 }
@@ -214,7 +299,7 @@ function mountShelf(){
  const host=document.getElementById('siteQuickCards');if(!host)return;
  host.replaceChildren();
  host.append(el('p','iqc-kind','INFINITY 2026® · INTERACTIVE SOURCE TOOLS'),el('h2','','Discover, watch, search, research and create'),el('p','iqc-muted','Use the feature on each card. Provider-owned accounts and copyrighted catalogs remain with their original services.'));
- const cards=el('div','iqc-grid');for(const p of QUICK_CARD_SOURCES.filter(isPublicSourceCard))cards.append(starterCard(p));host.append(cards);
+ const cards=el('div','iqc-grid');for(const p of ACTIVE_SOURCE_CARDS.filter(isPublicSourceCard))cards.append(starterCard(p));host.append(cards);
  // The Oracle viewer discovers each original source article as an individual
  // swipeable card, never a single 15-item link shelf.
  window.dispatchEvent(new Event('quantaphi:source-cards-ready'));
@@ -239,10 +324,19 @@ function mountDetail(){
  host.append(el('p','iqc-kind','INFINITY 2026® · SOURCE EXPERIENCE'),createCardArtwork(card),el('h1','',card.name),el('h2','',card.feature));
  const tools=el('div','iqc-tools');mountCardTools(tools,card);host.append(tools);
  if(card.id==='chatgpt')mountOfficialViewer(host,card.id);
+ if(card.id==='avatar-ai')mountAvatarAiCard(host);
  askAiTools(host,card);
- const actions=el('div','iqc-actions');if(card.id==='starmaker'){const studio=link('Search songs + record your voice in QuantaPhi ↗','/studio/','iqc-primary');studio.target='_self';actions.append(studio);const mini=link('Try portable interactive card ↗','/starmaker-embed.html','iqc-primary');mini.target='_self';actions.append(mini)}actions.append(link('Visit original '+card.name+' ↗',card.official));if(card.secondUrl)actions.append(link(card.secondLabel||'Another official service ↗',card.secondUrl));host.append(actions);
- const about=el('section','iqc-feature');about.append(el('h3','','Ask '+card.name+' Bubbles'),el('p','','An independent Bubbles specialist opens at the bottom right. Your existing account connection remains subject to its normal sign-in and consent checks.'),el('p','iqc-muted','No messages, social account feeds, location, recordings or contact information are transferred to the third-party provider by this preview. Any future submission must show its destination, file and consent before sending.'));host.append(about);
- installBubble(card);
+ const actions=el('div','iqc-actions');if(card.id==='starmaker'){const studio=link('Search songs + record your voice in QuantaPhi ↗','/studio/','iqc-primary');studio.target='_self';actions.append(studio);const mini=link('Try portable interactive card ↗','/starmaker-embed.html','iqc-primary');mini.target='_self';actions.append(mini)}actions.append(link(card.id==='avatar-ai'?'Open ChatGPT · prompt destination':'Visit original '+card.name+' ↗',card.official));if(card.secondUrl)actions.append(link(card.secondLabel||'Another official service ↗',card.secondUrl));host.append(actions);
+ const about=el('section','iqc-feature');
+ if(card.id==='avatar-ai'){
+  about.append(el('h3','','Start your partial Avatar AI in ChatGPT'),
+   el('p','','This QuantaPhi card supplies a reusable prompt, not an AI login or automatic conversation reader. ChatGPT works with whatever personal context, files and connected sources your own ChatGPT account can actually access.'),
+   el('p','iqc-muted','Copy the prompt, open ChatGPT, paste and send. Review any proposed changes there. Ongoing scans and agent-to-agent background updates are future integrations, not enabled by this card.'));
+ }else{
+  about.append(el('h3','','Ask '+card.name+' Bubbles'),el('p','','An independent Bubbles specialist opens at the bottom right. Your existing account connection remains subject to its normal sign-in and consent checks.'),el('p','iqc-muted','No messages, social account feeds, location, recordings or contact information are transferred to the third-party provider by this preview. Any future submission must show its destination, file and consent before sending.'));
+  installBubble(card);
+ }
+ host.append(about);
 }
 if(typeof document!=='undefined'){
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{mountShelf();mountDetail()},{once:true});

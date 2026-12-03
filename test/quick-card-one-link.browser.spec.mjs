@@ -31,3 +31,27 @@ test('insecure or local URL gives explicit failure without publishing',async({pa
  expect(attempts).toBe(0);
  await expect(page.locator('#qcpPublish')).toBeEnabled();
 });
+test('approved source selection exposes advanced fields and requires image reuse confirmation',async({page})=>{
+ const image='https://example.org/item.webp', bodies=[];
+ await page.route('**/api/quick-cards?limit=24',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({cards:[{
+  slug:'source-fixture',status:'approved',title:'Fixture source',website:'https://example.org/',
+  image,createdAt:new Date().toISOString(),cardUrl:'https://quantaphi.org/cards/source-fixture'
+ }]})}));
+ await page.route('**/api/quick-cards',route=>{
+  bodies.push(JSON.parse(route.request().postData()));
+  return route.fulfill({status:201,contentType:'application/json',body:JSON.stringify({ok:true,cardUrl:base+'/cards/source-fixture'})});
+ });
+ await page.goto(base+'/quick-card-builder.html');
+ await page.getByRole('button',{name:'Build a new card for this source'}).click();
+ await expect(page.locator('details.qcp-advanced')).toHaveAttribute('open','');
+ await expect(page.locator('[name="image"]')).toBeFocused();
+ await expect(page.locator('[name="image"]')).toHaveValue('');
+ await page.locator('[name="image"]').fill(image);
+ await page.locator('#qcpPublish').click();
+ await expect(page.locator('#qcpResult')).toContainText('Card published');
+ expect(bodies[0].image).toBe('');
+ await page.locator('#qcpRights').check();
+ await page.locator('#qcpPublish').click();
+ await expect.poll(()=>bodies.length).toBe(2);
+ expect(bodies[1].image).toBe(image);
+});
