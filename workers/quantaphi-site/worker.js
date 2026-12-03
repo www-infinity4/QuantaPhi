@@ -573,6 +573,17 @@ export default {
    out.set('Cache-Control','public, max-age=300, s-maxage=1800');
   }
   if (raw) { out.delete('Content-Security-Policy'); out.delete('Content-Disposition'); }
+  // Preserve the upstream policy used by analytics admission. The framing-only
+  // header below must not suppress the homepage's existing click tracking.
+  const entrypointFramePolicy = route.repo === 'QuantaPhi' && ['/index.html','/website-viewer.html'].includes(route.sourcePath) && /text\/html/i.test(out.get('Content-Type') || '');
+  const analyticsHeaders = entrypointFramePolicy ? new Headers(out) : out;
+  // Protect first-party entry points from being framed by outside origins.
+  // Do not change deliberate same-origin card embeds or the public Bubbles embed.
+  if (entrypointFramePolicy) {
+   out.set('X-Frame-Options', 'DENY');
+   out.append('Content-Security-Policy', "frame-ancestors 'none'");
+   out.set('X-Content-Type-Options', 'nosniff');
+  }
   // Upstream GitHub headers prohibit even our own embedded suite pages.
   const registeredChatCard = (route.repo === 'QuantaPhi' && ['/bubbles-card-host.html','/resonance.html','/storybook/index.html','/infinity-search-results.html','/source-quick-card.html','/science-quick-card.html','/directory/index.html','/studio/index.html','/cardone-capital.html','/bubbles-agent-workshop/index.html','/trending-now.html','/quanta-feed-card.html','/pixie/index.html','/x-money.html','/infinity-affiliates.html','/quick-card-wiring.html','/integra-validation.html'].includes(route.sourcePath))
    || (['Oracle-Octaves','C13b0','Omni-Phi','News-Phi','Mckee-Coins-Inc','Omni-TV','Builder-Reserve'].includes(route.repo) && route.sourcePath === '/index.html');
@@ -600,7 +611,7 @@ export default {
    if(route.repo==='QuantaPhi'&&route.sourcePath==='/index.html')bodyText=bodyText.replace(/<a href="\/downloads\/site\.apk" data-apk-download="site">[\s\S]*?<\/a>/,'<strong role="status" data-platinum-security-hold style="color:#a51c30">Infinity Platinum APK withdrawn pending security review — do not install the preview.</strong>');
    const rewritten = rewriteSuiteText(bodyText);
    const tracked = /text\/html/i.test(contentType) && upstream.status === 200
-    ? instrumentPublicGa4(rewritten, request, out) : {html:rewritten, status:null};
+    ? instrumentPublicGa4(rewritten, request, analyticsHeaders) : {html:rewritten, status:null};
    if (tracked.status) out.set('x-quantaphi-ga4', tracked.status);
    if (isPublicHomepage && upstream.status === 200) await storeVerifiedHomepage(tracked.html, ctx);
    out.delete('Content-Length'); out.delete('Content-Encoding'); out.delete('ETag');
