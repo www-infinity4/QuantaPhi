@@ -43,10 +43,11 @@ if(!DESTINY_BARBA_VIDEOS.every(validateDestinyBarbaVideo))throw new Error('Inval
 const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n;};
 const button=(txt,fn)=>{const b=el('button','qcx-button',txt);b.type='button';b.style.minHeight='44px';b.addEventListener('click',fn);return b;};
 const link=(txt,url)=>{const a=el('a','qcx-link',txt+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;};
-let activeFrame=null;
+let activeFrame=null,activeStop=()=>{};
 function stopPlayer(){
- if(activeFrame){activeFrame.remove();activeFrame=null;}
+ activeStop();
 }
+if(typeof window!=='undefined')window.addEventListener('quantaphi:youtube-player-stop',stopPlayer);
 export function mountDestinyBarbaChannelCard(root,card){
  if(!root||card?.id!==DESTINY_BARBA_SOURCE.id||card.youtubeChannelId!==DESTINY_BARBA_CHANNEL.channelId)return false;
  const panel=el('section','qcx-tool youtube-creator-post-card');
@@ -69,7 +70,12 @@ export function mountDestinyBarbaChannelCard(root,card){
  const title=el('h4','');
  const original=link('View original video',DESTINY_BARBA_VIDEOS[0].sourceUrl);
  const player=el('div','qcx-player');
- const close=()=>{stopPlayer();player.replaceChildren();stop.hidden=true;};
+ const close=()=>{
+  if(activeFrame&&player.contains(activeFrame))activeFrame.remove();
+  activeFrame=null;
+  if(activeStop===close)activeStop=()=>{};
+  player.replaceChildren();stop.hidden=true;stop.style.display='none';
+ };
  const render=()=>{
   close();
   const v=DESTINY_BARBA_VIDEOS[selected];
@@ -84,6 +90,7 @@ export function mountDestinyBarbaChannelCard(root,card){
  controls.append(picker,previous,next);panel.append(controls,status);
  const actions=el('div','qcx-controls');
  const play=(url,label)=>{
+  if(typeof window!=='undefined')window.dispatchEvent(new Event('quantaphi:youtube-player-stop'));
   close();
   // The existing Oracle uses a single visible YouTube player at a time.
   for(const other of document.querySelectorAll('iframe.qcx-video'))other.remove();
@@ -91,7 +98,7 @@ export function mountDestinyBarbaChannelCard(root,card){
   frame.loading='lazy';frame.referrerPolicy='strict-origin-when-cross-origin';
   frame.allow='accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share';
   frame.allowFullscreen=true;frame.style.width='100%';
-  player.append(frame);activeFrame=frame;stop.hidden=false;
+  player.append(frame);activeFrame=frame;activeStop=close;stop.hidden=false;stop.style.display='';
  };
  actions.append(
   button('Play selected video in card',()=>{
@@ -103,7 +110,7 @@ export function mountDestinyBarbaChannelCard(root,card){
     'Destiny Barba YouTube-hosted uploads playlist');
   })
  );
- const stop=button('Stop playback',close);stop.hidden=true;actions.append(stop);
+ const stop=button('Stop playback',close);stop.hidden=true;stop.style.display='none';actions.append(stop);
  display.append(figure,title,el('p','qcx-note','Publisher controls YouTube playback and embedding.'),original,actions,player);
  const footer=el('div','qcx-controls');
  footer.append(link('Load more on YouTube',DESTINY_BARBA_CHANNEL.videosUrl),

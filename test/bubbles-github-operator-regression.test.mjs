@@ -147,3 +147,38 @@ test('a bare completed status cannot claim passed checks or deployed code withou
  }
  assert.match(replies.githubReply({ok:true,status:'deployed_verified',deploymentVerified:true,testsVerified:true}),/verified|passed/i);
 });
+
+test('a blocked tool-limit reply preserves only scoped real commit and PR receipts',()=>{
+ const start=site.indexOf('const humanReplies=()=>({'),end=site.indexOf('const brainTools=',start);
+ const replies=new Function(site.slice(start,end)+'\nreturn humanReplies;')()();
+ const repository='www-infinity4/RecordB',sha='a'.repeat(40),base='https://github.com/'+repository;
+ const result={ok:false,status:'tool_limit_reached',error:'direct_engineer_tool_limit_reached',repository,receipts:[
+  {ok:true,repository,status:'committed_unverified',commitSha:sha,url:base+'/commit/'+sha},
+  {ok:true,repository,status:'pull_request_open',number:5,headSha:sha,url:base+'/pull/5'}]};
+ result.receipts.unshift(...Array.from({length:70},()=>({ok:true,repository,status:'inspected'})));
+ const response=replies.githubReply(result);
+ assert.match(response,/8,000-step/);assert.ok(response.includes(base+'/commit/'+sha));assert.ok(response.includes(base+'/pull/5'));
+ assert.match(response,/Tests, merge and deployment are not verified/);
+});
+test('tool-limit reply excludes forged and wrong-repository links',()=>{
+ const start=site.indexOf('const humanReplies=()=>({'),end=site.indexOf('const brainTools=',start);
+ const replies=new Function(site.slice(start,end)+'\nreturn humanReplies;')()();
+ const repository='www-infinity4/RecordB',sha='a'.repeat(40),base='https://github.com/'+repository;
+ const result={ok:false,status:'tool_limit_reached',repository,receipts:[
+ {ok:true,repository,status:'committed_unverified',commitSha:sha,url:'https://example.invalid/secret'},
+ {ok:true,repository:'www-infinity4/Other',status:'committed_unverified',commitSha:sha,url:'https://github.com/www-infinity4/Other/commit/'+sha},
+ {ok:true,repository,status:'pull_request_open',number:5,headSha:sha,url:base+'/pull/5'}]};
+ const response=replies.githubReply(result);
+ assert.match(response,/No confirmed source commit/);assert.match(response,/No matching pull request confirmed/);
+ assert.doesNotMatch(response,/example\.invalid|www-infinity4\/Other|pull\/5/);
+});
+test('a verified source commit does not certify a PR on a different head',()=>{
+ const start=site.indexOf('const humanReplies=()=>({'),end=site.indexOf('const brainTools=',start);
+ const replies=new Function(site.slice(start,end)+'\nreturn humanReplies;')()();
+ const repository='www-infinity4/RecordB',sha='a'.repeat(40),base='https://github.com/'+repository;
+ const result={ok:false,error:'direct_engineer_tool_limit_reached',repository,receipts:[
+ {ok:true,repository,status:'committed_unverified',commitSha:sha,url:base+'/commit/'+sha},
+ {ok:true,repository,status:'pull_request_open',number:5,headSha:'b'.repeat(40),url:base+'/pull/5'}]};
+ const response=replies.githubReply(result);
+ assert.ok(response.includes(base+'/commit/'+sha));assert.match(response,/No matching pull request confirmed/);assert.doesNotMatch(response,/pull\/5/);
+});

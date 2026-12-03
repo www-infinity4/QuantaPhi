@@ -50,6 +50,10 @@ def run():
                 assert card.locator('iframe').count()==0,'No unrequested autoplay/player'
                 card.get_by_role('button',name='Play selected video in card').click()
                 expect(card.locator('iframe')).to_have_attribute('src','https://www.youtube-nocookie.com/embed/KTDIFJJB8-4')
+                page.evaluate("window.dispatchEvent(new Event('quantaphi:youtube-player-stop'))")
+                expect(card.locator('iframe')).to_have_count(0)
+                expect(card.get_by_role('button',name='Stop playback')).to_be_hidden()
+                card.get_by_role('button',name='Play selected video in card').click()
                 card.get_by_role('button',name='Stop playback').click()
                 expect(card.locator('iframe')).to_have_count(0)
                 card.get_by_role('button',name='Browse all channel uploads in card').click()

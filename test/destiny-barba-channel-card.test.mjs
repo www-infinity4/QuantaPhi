@@ -38,6 +38,7 @@ test('Destiny player uses one opt-in original-provider iframe; stop and official
  const tools=readFileSync(new URL('../quanta-card-experience.mjs',import.meta.url),'utf8');
  assert.match(tools,/mountDestinyBarbaChannelCard\(root,card\)/);
  assert.match(src,/youtube-nocookie\.com\/embed\/videoseries\?list=/);
+ assert.match(src,/quantaphi:youtube-player-stop/);
  assert.match(src,/Browse all channel uploads in card/);
  assert.match(src,/Stop playback/);
  assert.match(src,/Load more on YouTube/);
