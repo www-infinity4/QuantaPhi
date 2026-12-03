@@ -44,6 +44,7 @@ test('historical C13b0 carts are answered from bounded project context before se
  assert.equal(historicalCartRecall('For our old C13b0 cart scripts, what are the latest sources?'),false);
  assert.equal(historicalCartRecall('What sources are available today for our old C13b0 cart scripts?'),false);
  assert.equal(historicalCartRecall('Where can I access the source for our old C13b0 cart scripts?'),false);
+ assert.equal(historicalCartRecall('Are there any sources today for our old C13b0 cart scripts?'),false);
  assert.equal(historicalCartRecall('Our old C13b0 cart scripts: is it cold in Albia Iowa today?'),false);
  assert.equal(historicalCartRecall('Read https://github.com/www-infinity4/C13b0/blob/main/README.md to compare to our older cart scripts'),false);
  assert.equal(historicalCartRecall('Explain Mongoose ODM for MongoDB'),false);
@@ -99,7 +100,8 @@ test('requests for current documentation or sources reach semantic search',async
   'For our old C13b0 cart scripts, cite current sources',
   'For our old C13b0 cart scripts, what are the latest sources?',
   'What sources are available today for our old C13b0 cart scripts?',
-  'Where can I access the source for our old C13b0 cart scripts?']){
+  'Where can I access the source for our old C13b0 cart scripts?',
+  'Are there any sources today for our old C13b0 cart scripts?']){
   let selections=0,searches=0;
   const env={AI:{run:async(_model,options)=>{
    if(options.tools){

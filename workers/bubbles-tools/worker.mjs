@@ -837,6 +837,7 @@ export function historicalCartRecall(text){
  const explicitLookup=/\b(?:search|google|browse|look\s+up|find\s+online|latest\s+(?:information|updates)|weather|forecast|temperature|rain|snow|wind|humid|chilly|cold|hot|coat|jacket|umbrella|outside|outdoors|news|headlines|resonan\w*|inductance|capacitance|henr(?:y|ies)|farads?|oscillat\w*|organic\s+comput\w*|benchmark|mcp\s+tools?)\b/i.test(q)||
   /\b(?:find|fetch|retrieve|check|verify|cite|provide|show|consult|locate|get|read|inspect|access)\b.{0,100}\b(?:current|latest|recent|online|public|web|sources?|documentation|docs|citations?)\b/i.test(q)||
   /\b(?:current|latest|recent|online|public|web)\b.{0,60}\b(?:sources?|documentation|docs|citations?)\b/i.test(q)||
+  (/\b(?:sources?|documentation|docs|citations?)\b/i.test(q)&&/\b(?:today|now|current|latest|recent|online|public|web)\b/i.test(q))||
   /\b(?:what|which)\s+(?:(?:current|latest|recent|online|public)\s+)?(?:sources|citations)\b/i.test(q);
  const exactSource=/https?:\/\/|(?:^|\s)[a-z0-9_.-]+\/[a-z0-9_.-]+\/(?:blob|tree)\//i.test(q);
  return historical&&specific&&!explicitLookup&&!exactSource;
