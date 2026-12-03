@@ -17,6 +17,12 @@ on:
       - 'test/bubbles-iteration-credit.test.mjs'
       - 'test/brain-iteration-credit.test.mjs'
       - 'test/work-wallet-assets.test.mjs'
+      - 'test/wallet-production-credit.test.mjs'
+      - 'test/bubbles-customer-outbox.test.cjs'
+      - 'cloud-wallet-client.js'
+      - 'tools/wallet/deploy_production.py'
+      - 'tools/wallet/test_production_deploy.py'
+      - 'tools/wallet/C13B0-WALLET-PRODUCTION.sh'
       - '.github/workflows/bubbles-bits.yml'
   push:
     branches: [main]
@@ -31,4 +37,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - run: node --test test/bubbles-bits.test.mjs test/bubbles-bit-session.test.mjs test/bubbles-iteration-credit.test.mjs test/brain-iteration-credit.test.mjs test/bubbles-live-bits.test.mjs test/bot-work-credit.test.mjs test/unified-wallet-account-isolation.test.cjs test/work-wallet-assets.test.mjs
+      - run: node --test test/wallet-production-credit.test.mjs test/bubbles-customer-outbox.test.cjs test/bubbles-current-memory.test.cjs test/bubbles-owner-tools-webview.test.cjs test/bubbles-bits.test.mjs test/bubbles-bit-session.test.mjs test/bubbles-iteration-credit.test.mjs test/brain-iteration-credit.test.mjs test/bubbles-live-bits.test.mjs test/bot-work-credit.test.mjs test/unified-wallet-account-isolation.test.cjs workers/unified-wallet/value-privacy.test.mjs workers/unified-wallet/value-privacy-security.test.mjs workers/unified-wallet/value-privacy-asset.test.mjs
+      - name: Termux deployment regressions
+        run: |
+          python3 -m unittest discover -s tools/wallet -p test_production_deploy.py -v
+          bash -n tools/wallet/C13B0-WALLET-PRODUCTION.sh
+      - run: node --test test/work-wallet-assets.test.mjs
