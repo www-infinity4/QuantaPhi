@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T04:38:54.583254Z",
+  "checked_at": "2026-12-03T05:01:40.760931Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "내일 날씨",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T04:40:00Z",
+      "related_news_urls": [
+        "https://www.joongang.co.kr/article/25483726",
+        "https://www.chosun.com/national/transport-environment/2026/12/03/D3D6LSTPXFGHJGDOULVFO52TPU/",
+        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875848"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF1qat1cWKmVh8xSKHlWT47X3OuJ9AHeXkcWPmMjScRWI6e_gUEWqZLqia6k8",
+      "image_credit": "중앙일보",
+      "news": [
+        {
+          "url": "https://www.joongang.co.kr/article/25483726",
+          "title": "24도 겨울…‘수퍼 엘니뇨’의 습격, 119년만에 가장 덥다",
+          "publisher": "중앙일보",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF1qat1cWKmVh8xSKHlWT47X3OuJ9AHeXkcWPmMjScRWI6e_gUEWqZLqia6k8"
+        },
+        {
+          "url": "https://www.chosun.com/national/transport-environment/2026/12/03/D3D6LSTPXFGHJGDOULVFO52TPU/",
+          "title": "주말 전국에 겨울비… 일요일 낮 최고 21도",
+          "publisher": "조선일보",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpqtnuajcfsQLcEVh1SS_sp39QO6vDMdfevPwx3B-UYXCQ2SwQVyvwy7bVFOQ"
+        },
+        {
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875848",
+          "title": "[날씨] 내일 아침 '반짝 추위'…낮부터 다시 기온 올라",
+          "publisher": "SBS 뉴스",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyJSaxJxCM_MYI545asM03eGjV9_mIsMh1XxPE-bmGfzRD76VJZNV4pWiWvoc"
+        }
+      ]
+    },
+    {
+      "query": "terrence shannon jr.",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T04:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/min-starts-ayo-shannon-jaden-kuminga-beringer",
+        "https://www.canishoopus.com/timberwolves-game-previews/72701/nba-thread-los-angeles-clippers-darius-garland",
+        "https://www.oregonlive.com/betting/2026/12/polymarket-enhances-new-25-referral-code-oregon-for-timberwolves-clippers-nba.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPYCD_Wlt1ElozhR-TiA-5jgkm8Jm5p10FqQCL7tRk1ud_hawicA4-xP2lJMo",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/min-starts-ayo-shannon-jaden-kuminga-beringer",
+          "title": "MIN starts Ayo, Shannon, Jaden, Kuminga, Beringer",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPYCD_Wlt1ElozhR-TiA-5jgkm8Jm5p10FqQCL7tRk1ud_hawicA4-xP2lJMo"
+        },
+        {
+          "url": "https://www.canishoopus.com/timberwolves-game-previews/72701/nba-thread-los-angeles-clippers-darius-garland",
+          "title": "Game Preview #23: Wolves at Clippers Game Thread",
+          "publisher": "Canis Hoopus",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcMulSOc9G3dl9jfBukKQ1Gpe-UQRKGTnVwW0R05cLp4phCF-mtaIcdLAL8zA"
+        },
+        {
+          "url": "https://www.oregonlive.com/betting/2026/12/polymarket-enhances-new-25-referral-code-oregon-for-timberwolves-clippers-nba.html",
+          "title": "Polymarket enhances new $25 referral code “OREGON” for Timberwolves-Clippers NBA",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQKDfo7hJAEnFL-m8aj8eWnedx1Xu04moUxmUQ9uglF0A0leHBL8s35a8i_AA"
+        }
+      ]
+    },
+    {
+      "query": "winter weather advisory",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-03T04:30:00Z",
+      "related_news_urls": [
+        "https://www.azfamily.com/2026/12/02/more-rain-expected-friday-cooler-weekend-ahead-phoenix/",
+        "https://www.abc15.com/news/local-news/live-updates-powerful-storm-moving-through-arizona-bringing-risk-of-flooding",
+        "https://ktar.com/arizona-weather-news/storms-phoenix-forecast-rain-windy"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw5-Amj2Zo-lMT1Jd-BuyYux4rDVFvayqIWzOK-N_BjsZ92gwFPS43JI-OjBc",
+      "image_credit": "AZ Family",
+      "news": [
+        {
+          "url": "https://www.azfamily.com/2026/12/02/more-rain-expected-friday-cooler-weekend-ahead-phoenix/",
+          "title": "More rain expected Friday, cooler weekend ahead in Phoenix",
+          "publisher": "AZ Family",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw5-Amj2Zo-lMT1Jd-BuyYux4rDVFvayqIWzOK-N_BjsZ92gwFPS43JI-OjBc"
+        },
+        {
+          "url": "https://www.abc15.com/news/local-news/live-updates-powerful-storm-moving-through-arizona-bringing-risk-of-flooding",
+          "title": "LIVE UPDATES: Powerful storm moving through Arizona, bringing risk of flooding",
+          "publisher": "ABC15 Arizona",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQcZnCj_0uL-wmjTGatEhcHuwGEZj8mfEV4vP2aSb_zKKTLqq9RmRqwl5Sqxw"
+        },
+        {
+          "url": "https://ktar.com/arizona-weather-news/storms-phoenix-forecast-rain-windy",
+          "title": "More storms coming after night and morning of rain in Phoenix",
+          "publisher": "KTAR News 92.3 FM",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXoUdQOa9XYGQ4ul7qqmRsTLjLuRztz0NwHQLt9pAwSoHneMYcAmlScTDLOOs"
+        }
+      ]
+    },
+    {
+      "query": "thời tiết ngày mai",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T04:30:00Z",
+      "related_news_urls": [
+        "https://eva.vn/tin-tuc/thoi-tiet-ha-noi-3-ngay-toi-diep-khuc-thoi-tiet-khien-nguoi-dan-thu-do-ngan-ngam-truoc-khi-don-nang-manh-vao-cuoi-tuan-c73a690954.html",
+        "https://vtv.vn/video/ban-tin-thoi-tiet-9h10-03-12-cac-vung-bien-phia-nam-co-xu-huong-tang-mua-108703577.htm",
+        "https://laodong.vn/du-lich/cong-dong/du-bao-thoi-tiet-danh-cho-du-khach-kham-pha-tay-bac-hom-nay-312-1810560.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8yzaMXBM__cddlAHqfrsxOaNgUWFQ87skOBC3avzZQaoIJoU56N0wLNPNPWM",
+      "image_credit": "Eva.vn",
+      "news": [
+        {
+          "url": "https://eva.vn/tin-tuc/thoi-tiet-ha-noi-3-ngay-toi-diep-khuc-thoi-tiet-khien-nguoi-dan-thu-do-ngan-ngam-truoc-khi-don-nang-manh-vao-cuoi-tuan-c73a690954.html",
+          "title": "Thời tiết Hà Nội 3 ngày tới: Điệp khúc thời tiết khiến người dân Thủ đô ngán ngẩm trước khi đón nắng mạnh vào cuối tuần",
+          "publisher": "Eva.vn",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8yzaMXBM__cddlAHqfrsxOaNgUWFQ87skOBC3avzZQaoIJoU56N0wLNPNPWM"
+        },
+        {
+          "url": "https://vtv.vn/video/ban-tin-thoi-tiet-9h10-03-12-cac-vung-bien-phia-nam-co-xu-huong-tang-mua-108703577.htm",
+          "title": "Bản tin thời tiết 9h10 - 03/12: Các vùng biển phía Nam có xu hướng tăng mưa",
+          "publisher": "VTV.vn",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmjDgXKRIpiO7DP0zipwRFkK2zw5YN-Pji-jMLhc7oV7Bz5J5-IwwX6NPV9-Y"
+        },
+        {
+          "url": "https://laodong.vn/du-lich/cong-dong/du-bao-thoi-tiet-danh-cho-du-khach-kham-pha-tay-bac-hom-nay-312-1810560.html",
+          "title": "Dự báo thời tiết dành cho du khách khám phá Tây Bắc hôm nay 3.12",
+          "publisher": "Laodong.vn",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR42ofQQwvpAtLo7aJDMFlOshRG2AyZm5kFafOMKIZEB9eOEDHdEYyn3cnDqto"
+        }
+      ]
+    },
     {
       "query": "ayo dosunmu",
       "approx_searches": "2000+",
@@ -13,7 +153,7 @@
       "related_news_urls": [
         "https://www.espn.com/nba/recap/_/gameId/401910060",
         "https://www.canishoopus.com/timberwolves-scores-results/72639/nba-final-game-recap-sacramento-kings-ayo-dosunmu-zyon-pullin",
-        "https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125"
+        "https://www.nba.com/watch/video/darius-acuff-jr-11-29-26-vs-timverwolves"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFJoapIy0ESs0QybmjwGSQeIFQP4w0KskBSCSIlHf8nbDKCI9wLHOQpubMs74",
       "image_credit": "ESPN",
@@ -33,32 +173,86 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4II5rCJpcbQbH9EDqATB_mN6IiAKNcfn17W4x1m1_6Bo-QMc53_U6kFndgd0"
         },
         {
-          "url": "https://www.startribune.com/minnesota-timberwolves-sacramento-kings-score-today-live-anthony-edwards-lamelo-ball-injury-updates/601928125",
-          "title": "Wolves ride Ayo Dosunmu’s season high to road victory over struggling Sacramento",
-          "publisher": "Star Tribune",
+          "url": "https://www.nba.com/watch/video/darius-acuff-jr-11-29-26-vs-timverwolves",
+          "title": "Darius Acuff Jr. - 11/29/26 vs. Timverwolves",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN3DfJMCpkER5TWEafgXrIktEj5n-M1utskWnpKeM9St09iDoQ2HDBJFtggM0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQfVynUfIzKWYHFMqJjIP7sG2rl9HHg1dcJ7v64Gf-o_S0DerrqoPwi2ZAVU"
+        }
+      ]
+    },
+    {
+      "query": "timberwolves vs la clippers match player stats",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T04:20:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/sports/nba/event/2026/3018646/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=2",
+        "https://www.canishoopus.com/timberwolves-game-previews/72701/nba-thread-los-angeles-clippers-darius-garland",
+        "https://www.oregonlive.com/betting/2026/12/polymarket-enhances-new-25-referral-code-oregon-for-timberwolves-clippers-nba.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS-SBcSmF9jay_fJ7yjaX4a6A-s_f2Mg0BHpnd-YL4C151y8HBbEHFWtaE0Lg",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/sports/nba/event/2026/3018646/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=2",
+          "title": "Minnesota Timberwolves at Los Angeles Clippers - NBA Game Summary - Dec 02, 2026",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS-SBcSmF9jay_fJ7yjaX4a6A-s_f2Mg0BHpnd-YL4C151y8HBbEHFWtaE0Lg"
+        },
+        {
+          "url": "https://www.canishoopus.com/timberwolves-game-previews/72701/nba-thread-los-angeles-clippers-darius-garland",
+          "title": "Game Preview #23: Wolves at Clippers Game Thread",
+          "publisher": "Canis Hoopus",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcMulSOc9G3dl9jfBukKQ1Gpe-UQRKGTnVwW0R05cLp4phCF-mtaIcdLAL8zA"
+        },
+        {
+          "url": "https://www.oregonlive.com/betting/2026/12/polymarket-enhances-new-25-referral-code-oregon-for-timberwolves-clippers-nba.html",
+          "title": "Polymarket enhances new $25 referral code “OREGON” for Timberwolves-Clippers NBA",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQKDfo7hJAEnFL-m8aj8eWnedx1Xu04moUxmUQ9uglF0A0leHBL8s35a8i_AA"
+        }
+      ]
+    },
+    {
+      "query": "atlético nacional vs independiente santa fe standings",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T04:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/confirmed-xis-top-spot-stake-234000419.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRALmX6iMSmph0y4BDmtKfrgSXtloUL3Rzk_1hi7hd2WOoOmi9a4Fc7v9d6-p0",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/confirmed-xis-top-spot-stake-234000419.html",
+          "title": "🚨Confirmed XIs: Top spot at stake in El Campín showdown",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRALmX6iMSmph0y4BDmtKfrgSXtloUL3Rzk_1hi7hd2WOoOmi9a4Fc7v9d6-p0"
         }
       ]
     },
     {
       "query": "nikon z70",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-03T04:10:00Z",
       "related_news_urls": [
-        "https://fstoppers.com/gear/nikon-announces-41-megapixel-z70-coming-december-905744",
+        "https://www.nikon.com/company/news/2026/1203_01/",
         "https://petapixel.com/2026/12/02/nikon-z70-review-the-much-needed-return-of-a-pro-aps-c-camera/",
-        "https://nikonrumors.com/2026/12/02/leaked-pictures-of-nikon-z70-aps-c-flagship-camera.aspx/"
+        "https://fstoppers.com/gear/nikon-announces-41-megapixel-z70-coming-december-905744"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW9s_HDgPjWERlRygX34UcXMZ2XOGYSWIotymzXwEfF_ysN6w2csGvTOZ18lk",
-      "image_credit": "Fstoppers",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT6hc4ouRJVvVN1Ey7RHvx6Sri0QbJLlEaHG6bIb2uF5jz_KmnZI-b5k4KvI4",
+      "image_credit": "Nikon",
       "news": [
         {
-          "url": "https://fstoppers.com/gear/nikon-announces-41-megapixel-z70-coming-december-905744",
-          "title": "Nikon Announces the 41MP Z70, Shipping in December",
-          "publisher": "Fstoppers",
+          "url": "https://www.nikon.com/company/news/2026/1203_01/",
+          "title": "Nikon releases the Z70, the APS-C mirrorless camera with the world’s highest pixel count and fastest continuous shooting",
+          "publisher": "Nikon",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW9s_HDgPjWERlRygX34UcXMZ2XOGYSWIotymzXwEfF_ysN6w2csGvTOZ18lk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT6hc4ouRJVvVN1Ey7RHvx6Sri0QbJLlEaHG6bIb2uF5jz_KmnZI-b5k4KvI4"
         },
         {
           "url": "https://petapixel.com/2026/12/02/nikon-z70-review-the-much-needed-return-of-a-pro-aps-c-camera/",
@@ -68,263 +262,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJMOpdan8AcTd91mEojwi8JEHcIrq3ycnE_a2HGg6e5CsZgMrCgP4Scwte4Vg"
         },
         {
-          "url": "https://nikonrumors.com/2026/12/02/leaked-pictures-of-nikon-z70-aps-c-flagship-camera.aspx/",
-          "title": "Leaked pictures of the Nikon Z70 APS-C flagship camera",
-          "publisher": "Nikon Rumors",
+          "url": "https://fstoppers.com/gear/nikon-announces-41-megapixel-z70-coming-december-905744",
+          "title": "Nikon Announces the 41MP Z70, Shipping in December",
+          "publisher": "Fstoppers",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnIx-H3amv2-P-nYNj3hUYS53QF7tUdVecF8EvCqnVf5wpLdjMVtkY8LwFUss"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW9s_HDgPjWERlRygX34UcXMZ2XOGYSWIotymzXwEfF_ysN6w2csGvTOZ18lk"
         }
       ]
     },
     {
-      "query": "bones hyland",
+      "query": "washington vs usc",
       "approx_searches": "2000+",
       "published_at": "2026-12-03T04:00:00Z",
-      "related_news_urls": [
-        "https://dunkingwithwolves.com/bones-hyland-s-second-half-surge-for-timberwolves-due-in-part-to-chris-finch",
-        "https://www.espn.com/video/clip/_/id/50617460/bones-hyland-hits-triple-vs-memphis-grizzlies",
-        "https://www.nbcsports.com/watch/nba/minnesota-timberwolves-continue-to-hang-their-hat-on-the-defensive-end"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSBGGqOn4KB0fB_kdoBzOskkMi5QKdUzkZRLRMSFw_w2l91UxqZjGRoyJt8Q4",
-      "image_credit": "Dunking with Wolves",
-      "news": [
-        {
-          "url": "https://dunkingwithwolves.com/bones-hyland-s-second-half-surge-for-timberwolves-due-in-part-to-chris-finch",
-          "title": "Bones Hyland's second-half surge for Timberwolves due in part to Chris Finch",
-          "publisher": "Dunking with Wolves",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSBGGqOn4KB0fB_kdoBzOskkMi5QKdUzkZRLRMSFw_w2l91UxqZjGRoyJt8Q4"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50617460/bones-hyland-hits-triple-vs-memphis-grizzlies",
-          "title": "Bones Hyland hits the triple vs. Memphis Grizzlies",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP0SqUtidedkws06uItS7IaYsI71Ae4OAuWUajyDS6NQOYfAIoQpLY6y3C6N4"
-        },
-        {
-          "url": "https://www.nbcsports.com/watch/nba/minnesota-timberwolves-continue-to-hang-their-hat-on-the-defensive-end",
-          "title": "Hyland: Wolves hang hat on the defensive end",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJQdn4S0oZ3IltSyIf8YRBJa63B4pixnOTS5iVmRvFMOqzaj2VDZ5EFH-lmMI"
-        }
-      ]
-    },
-    {
-      "query": "lakers standings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-03T04:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
-        "https://sports.yahoo.com/nba/article/nba-power-rankings-spurs-on-a-tier-of-their-own-top-east-contenders-slip-154305564.html",
-        "https://www.nytimes.com/athletic/7824771/2026/11/30/nba-power-rankings-grizzlies-spurs-lakers/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8aIQXbCX8i5WZeyGDpcltQv-_AzqpDh8KPVHsMCasXSGfiNSR6xvkI4sxl8k",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
-          "title": "NBA Power Rankings: Our new 1-30 list, plus every team's big weakness",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8aIQXbCX8i5WZeyGDpcltQv-_AzqpDh8KPVHsMCasXSGfiNSR6xvkI4sxl8k"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/article/nba-power-rankings-spurs-on-a-tier-of-their-own-top-east-contenders-slip-154305564.html",
-          "title": "NBA Power Rankings: Spurs on a tier of their own; top East contenders slip",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUHleGyj3kf75n15WfuWjScDOrxbtYDM9RBjIsxCHHWUwmG9vlOj20ePMXQXY"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7824771/2026/11/30/nba-power-rankings-grizzlies-spurs-lakers/",
-          "title": "NBA Power Rankings: Grizzlies roar into contenders tier but Spurs still at the top",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_XpZCXcwhRwhc4_a3kzkKcZtAh3cxHz6JmJ42O_lRSq4_1X3O8E0hZ7gIzxE"
-        }
-      ]
-    },
-    {
-      "query": "amazing race 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T04:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/reviews/articles/amazing-race-costly-promise-leads-040051709.html",
-        "https://www.fubo.tv/news/entertainment/how-to-watch-the-amazing-race-season-39-episode-11/",
-        "https://parade.com/tv/who-went-home-amazing-race-season-39-week-11-recap-spoilers-2026"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd-vFjDZVpVqinD_7-XGL70a_QMbzZW1L0xPCyMa1yandhmCK5xCEDSdp6EhM",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/amazing-race-costly-promise-leads-040051709.html",
-          "title": "‘Amazing Race’: A Costly Promise Leads to One Team’s Elimination",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd-vFjDZVpVqinD_7-XGL70a_QMbzZW1L0xPCyMa1yandhmCK5xCEDSdp6EhM"
-        },
-        {
-          "url": "https://www.fubo.tv/news/entertainment/how-to-watch-the-amazing-race-season-39-episode-11/",
-          "title": "How to Watch The Amazing Race Season 39, Episode 11",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSubIB3hMQ8-AqvPpBS772MB0m9RD3qcgpQPsVVM4kPqE53b__y6BfeXXoI7ag"
-        },
-        {
-          "url": "https://parade.com/tv/who-went-home-amazing-race-season-39-week-11-recap-spoilers-2026",
-          "title": "Who Went Home on 'The Amazing Race 39' Tonight? (2026)",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGe2XsstKn9DLXgYUcJEmBX3ZgBc1xbzRMGM0bjMb6cWfYMLrJSi8PihhmAAI"
-        }
-      ]
-    },
-    {
-      "query": "zion williamson",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T04:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/recap/_/gameId/401910067",
-        "https://www.nba.com/watch/video/game-recap-pelicans-113-kings-105-nov-30",
-        "https://sports.yahoo.com/nba/articles/zion-williamson-bryce-mcgowens-lead-054409995.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJxYMlYaxwcniIw-qWGEYLxKiGMhYfzgbC9JxfoVxemrT2MUtFbfLOihLwdKU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910067",
-          "title": "Pelicans 113-105 Kings (Nov 30, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJxYMlYaxwcniIw-qWGEYLxKiGMhYfzgbC9JxfoVxemrT2MUtFbfLOihLwdKU"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/game-recap-pelicans-113-kings-105-nov-30",
-          "title": "Game Recap: Pelicans 113, Kings 105 (Nov. 30)",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqR2yWV7IgO56c1knZpdNC6qvHhgVkyDAcqDf2nhl6ugxsIPxszpn-hfcuSoo"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/zion-williamson-bryce-mcgowens-lead-054409995.html",
-          "title": "Zion Williamson, Bryce McGowens Lead New Orleans Pelicans Over Kings",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQILEZlqxSeJe27zVKQHpaQMkCded_KSh60jb4nLI7Rj8-hL5JGa6CPCOWLu8"
-        }
-      ]
-    },
-    {
-      "query": "blueface",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T03:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/videos/blueface-busted-cops-l-032315523.html",
-        "https://www.tmz.com/2026/12/02/blueface-under-arrest-in-los-angeles/",
-        "https://www.hotnewhiphop.com/1017513-blueface-denies-paternity-chrisean-son-akademiks-dna-test-hip-hop-news"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuCh_jzB0YwEh9sLoYpcRniSv_HamBEaZ6C0puiHILufWRjXgeZiso_Z_LR6c",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/videos/blueface-busted-cops-l-032315523.html",
-          "title": "Blueface Busted by Cops in L.A.",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuCh_jzB0YwEh9sLoYpcRniSv_HamBEaZ6C0puiHILufWRjXgeZiso_Z_LR6c"
-        },
-        {
-          "url": "https://www.tmz.com/2026/12/02/blueface-under-arrest-in-los-angeles/",
-          "title": "Rapper Blueface Arrested in L.A. Over Alleged Domestic Violence",
-          "publisher": "TMZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJkkyC3887K_haNl065OIHKdQB7ctQMlV2BszdvBBt7psvfEmG-w1Ll3v30iA"
-        },
-        {
-          "url": "https://www.hotnewhiphop.com/1017513-blueface-denies-paternity-chrisean-son-akademiks-dna-test-hip-hop-news",
-          "title": "Blueface Doubles Down On Denying Chrisean Rock's Son, Rejects DJ Akademiks' $20K DNA Test Offer",
-          "publisher": "HotNewHipHop",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmDOQ-Ga9eS_z8aUYX-TpTWS9zV_R-i-s4EoS2Lfo9MHOjdQwj57x0cGQgr6g"
-        }
-      ]
-    },
-    {
-      "query": "keaton wagler",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T03:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/recap/_/gameId/401910059",
-        "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-to-top-clippers-044432242.html",
-        "https://www.goldenstateofmind.com/warriors-news/113856/yaxel-lendeborg-assesses-himself-after-first-20-games-of-nba-career"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXlKHeNN4nn0ZP0X40Ih-wtyo1ac07b76h-qYjefg1M2AnCYQFH8LQmvrWrs0",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910059",
-          "title": "Warriors 105-103 Clippers (Nov 29, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXlKHeNN4nn0ZP0X40Ih-wtyo1ac07b76h-qYjefg1M2AnCYQFH8LQmvrWrs0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/yaxel-lendeborg-dime-sets-up-gui-santos-warriors-for-stunning-buzzer-beater-to-top-clippers-044432242.html",
-          "title": "Yaxel Lendeborg dime sets up Gui Santos, Warriors for stunning buzzer-beater to top Clippers",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeHcsdOO3rET5bgkkxvShVUk0a-OFAHH-ipo4htSHedEmqEUKcjt4LR1naTfM"
-        },
-        {
-          "url": "https://www.goldenstateofmind.com/warriors-news/113856/yaxel-lendeborg-assesses-himself-after-first-20-games-of-nba-career",
-          "title": "Yaxel Lendeborg assesses himself after first 20 games of NBA career",
-          "publisher": "Golden State Of Mind",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUptS-Dw7NlTItrdOxfLUZ-qkIwTlbMFplpMZSPkopR2nVkC5aHwkfDqT1buE"
-        }
-      ]
-    },
-    {
-      "query": "julian champagnie",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T03:50:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/yves-missi-will-be-available-against-the-lakers",
-        "https://www.talkbasket.net/231630-julian-champagnie-injury-update-ahead-of-raptors",
-        "https://uk.sports.yahoo.com/news/spurs-upgraded-champagnie-hamstring-001155099.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSISHno0gwknOujSC0yPgNSTdiXDUbF9i8Msn3elMZZlclL6fh4ZyE4IShmtqg",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/yves-missi-will-be-available-against-the-lakers",
-          "title": "Yves Missi will be available against the Lakers",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSISHno0gwknOujSC0yPgNSTdiXDUbF9i8Msn3elMZZlclL6fh4ZyE4IShmtqg"
-        },
-        {
-          "url": "https://www.talkbasket.net/231630-julian-champagnie-injury-update-ahead-of-raptors",
-          "title": "Julian Champagnie injury update ahead of Raptors",
-          "publisher": "TalkBasket.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhiZdd1abON1_S8V5xO8sY2vEZSAGxeyU80pxWV-hIqP8EUXVvbPZCch0kjgI"
-        },
-        {
-          "url": "https://uk.sports.yahoo.com/news/spurs-upgraded-champagnie-hamstring-001155099.html",
-          "title": "Spurs have upgraded Champagnie (hamstring) from …",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4jUHGkKPSATrxJuV_lCh2Hi40AlyPTGckAaqPri1DROis-KlJuR6iKx7dI5k"
-        }
-      ]
-    },
-    {
-      "query": "usc basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T03:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/athletic/7831780/2026/12/02/washington-vs-usc-stream-how-to-watch-dec-2/",
         "https://www.accuscore.com/game/cmx565ek8e003r001xaii2obl",
@@ -353,6 +302,41 @@
           "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW1Luf-hpIhEGfU9F6LBMUVa-sINveai8vSzF42bJ5Z65P88HfQByVwn32j9c"
+        }
+      ]
+    },
+    {
+      "query": "posiciones de atlético nacional contra independiente santa fe",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-03T04:00:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17589602/nacional-santa-fe-historial-enfrentamientos-cuadrangulares-atanasio-girardot",
+        "https://colombia.as.com/futbol/nacional-santa-fe-en-vivo-online-cuadrangulares-de-la-liga-betplay-en-directo-f202612-d/",
+        "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-vs-santa-fe-en-vivo-siga-minuto-a-minuto-de-duelo-en-el-atanasio-por-grupo-a-3606468"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzuQ7qgA--Q7Yi7csXSNoKlCIhyTlZ2imnmdvjhlraTw0-YJRQjrjoUvZHJbM",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17589602/nacional-santa-fe-historial-enfrentamientos-cuadrangulares-atanasio-girardot",
+          "title": "Nacional vs. Santa Fe: el historial de sus enfrentamientos en cuadrangulares en el Atanasio Girardot",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzuQ7qgA--Q7Yi7csXSNoKlCIhyTlZ2imnmdvjhlraTw0-YJRQjrjoUvZHJbM"
+        },
+        {
+          "url": "https://colombia.as.com/futbol/nacional-santa-fe-en-vivo-online-cuadrangulares-de-la-liga-betplay-en-directo-f202612-d/",
+          "title": "Nacional 1-1 Santa Fe: Resultado, resumen y goles",
+          "publisher": "AS Colombia",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2nSL8UoQHGoMjB4vestLDgQPoCgbkkGqxJ9yn7Yynd8i82i3SB9Bgj-0v6tQ"
+        },
+        {
+          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-vs-santa-fe-en-vivo-siga-minuto-a-minuto-de-duelo-en-el-atanasio-por-grupo-a-3606468",
+          "title": "Atlético Nacional vs Santa Fe en vivo: siga minuto a minuto de duelo en el Atanasio por grupo A",
+          "publisher": "El Tiempo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDnERaHMS-czedC4unzTPYHeJnXJYzqYoQa6Fz1VDiB-YKaxtH-WPqEzp_RaI"
         }
       ]
     }
