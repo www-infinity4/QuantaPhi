@@ -1,3 +1,4 @@
+import {summarizeProviderVerification,summarizeGlobalIdentity} from './bubbles-provider-verification.mjs';
 const API = '/api/bubbles/connections';
 const GOOGLE_HANDOFF_TIMEOUT_MS=45000;
 const CLOUDFLARE_HANDOFF_TIMEOUT_MS=45000;
@@ -81,6 +82,8 @@ export function providerSignInErrorMessage(code,provider='cloudflare'){
     return 'Cloudflare did not return a usable authorization. Retry the Bubbles Cloudflare connection.';
   return 'Bubbles could not confirm the authorization. Retry '+providerName+' sign-in.';
 }
+// One active OAuth attempt per browser window.
+const oauthOwners=new WeakMap();
 export class AccountConnections {
   constructor({token,request = (...args)=>fetch(...args),root = window,timeoutMs=10000}) {
     this.token=token;this.request=request;this.root=root;this.pending=null;this.timeoutMs=Math.max(1,Number(timeoutMs)||10000);
@@ -92,6 +95,8 @@ export class AccountConnections {
     let timer;
     const attempt=async()=>{
       const credential=path==='/pair/redeem'?'':await this.token();
+      if(controller.signal.aborted)
+        throw Error('connection_timeout');
       const response=await this.request(API+path,{method:body?'POST':'GET',cache:'no-store',
         headers:{...(credential?{Authorization:'Bearer '+credential}:{}),...(body?{'Content-Type':'application/json'}:{})},
         ...(body?{body:JSON.stringify(body)}:{}),signal:controller.signal});
@@ -107,6 +112,8 @@ export class AccountConnections {
     } finally {clearTimeout(timer);}
   }
   readPendingHandoff() {
+    if(oauthOwners.has(this.root)&&
+       oauthOwners.get(this.root)!==this)return null;
     try{
       const saved=JSON.parse(this.root.sessionStorage?.getItem('bubbles:oauth-pending:v1')||'null');
       if(saved&&['github','google','cloudflare'].includes(saved.provider)&&
@@ -175,15 +182,18 @@ export class AccountConnections {
     void poll();
   }
   resumePending(onComplete,{recoverGoogle=false,recoverCloudflare=false}={}) {
-    if(this.pending)return false;
+    if(this.pending||oauthOwners.has(this.root))return false;
     const recoveryProvider=recoverGoogle?'google':recoverCloudflare?'cloudflare':null;
     const saved=this.readPendingHandoff()||(recoveryProvider?{provider:recoveryProvider,expiresAt:Date.now()+300000}:null);
     if(!saved)return false;
+    oauthOwners.set(this.root,this);
     this.trackHandoff(saved,null,onComplete);
     return true;
   }
   async connect(provider,actions,onComplete) {
-    if(this.pending)throw Error('Finish the current sign-in window first.');
+    if(this.pending||oauthOwners.has(this.root))
+      throw Error('Finish the current sign-in window first.');
+    oauthOwners.set(this.root,this);
     // Open synchronously on the user's tap where supported. Android WebViews
     // may block window.open; use same-window navigation with session-bound
     // short-lived state as a fallback, never a provider code or wallet token.
@@ -192,11 +202,11 @@ export class AccountConnections {
     // The callback resumes from this tab's sealed short-lived session state.
     const sameWindow=Boolean(this.root.location?.assign&&this.root.sessionStorage);
     let popup=null;
+    try{
     if(!sameWindow){
       try{popup=this.root.open?.('about:blank','bubbles-account-connect','popup,width=520,height=720')||null;}catch{}
       if(!popup)throw Error('This viewer cannot open sign-in. Open Account Connections in Chrome.');
     }
-    try{
       const result=await this.call('/start',{provider,actions});
       const authorization=new URL(result.authorizationUrl),state=authorization.searchParams.get('state');
       const expectedHost=provider==='google'?'accounts.google.com':provider==='github'?'github.com':provider==='cloudflare'?'dash.cloudflare.com':'';
@@ -214,9 +224,13 @@ export class AccountConnections {
       this.cleanup();
       this.clearPendingHandoff();
       throw error;
+    }finally{
+      if(!this.pending&&oauthOwners.get(this.root)===this)
+        oauthOwners.delete(this.root);
     }
   }
   cancelConnect() {
+    if(oauthOwners.get(this.root)!==this||!this.pending)return;
     const pending=this.pending;
     this.cleanup();
     this.clearPendingHandoff();
@@ -226,6 +240,8 @@ export class AccountConnections {
     const pending=this.pending;
     if(!pending)return;
     this.pending=null;
+    if(oauthOwners.get(this.root)===this)
+      oauthOwners.delete(this.root);
     if(pending.timer)this.root.clearTimeout(pending.timer);
     if(pending.pollTimer)this.root.clearTimeout(pending.pollTimer);
     if(pending.onReturn){
@@ -237,6 +253,29 @@ export class AccountConnections {
 }
 function element(tag,text,className='') {
   const node=document.createElement(tag);node.textContent=text;if(className)node.className=className;return node;
+}
+export function mountGlobalIdentity(container,{copyText=text=>navigator.clipboard.writeText(text)}={}){
+ const card=element('article','','ba-verification-row'),number=element('output',''),
+   status=element('p','Check your account to view its number.','ba-muted'),copy=element('button','Copy account number','ba-control');
+ number.id='bubblesGlobalUserId';number.style.overflowWrap='anywhere';number.style.display='block';
+ number.style.fontSize='1.125rem';number.style.lineHeight='1.65';number.style.letterSpacing='.04em';
+ number.setAttribute('aria-label','New World ID account number');
+ status.setAttribute('role','status');copy.type='button';copy.disabled=true;
+ let activeNumber='';
+ copy.addEventListener('click',async()=>{
+  const value=activeNumber;if(!value)return;
+  try{await copyText(value);if(activeNumber===value)status.textContent='Account number copied.';}
+  catch{if(activeNumber===value)status.textContent='Clipboard unavailable. Select the number to copy it.';}
+ });
+ card.append(element('h3','New World ID'),
+  element('p','Your QuantaPhi account number stays the same across your enrolled devices. Sign-in still requires your account credentials.','ba-muted'),number,copy,status);
+ container.append(card);
+ return {render(session){
+  const id=summarizeGlobalIdentity(session);activeNumber=id?.number||'';
+  number.textContent=activeNumber;copy.disabled=!id;
+  status.textContent=id?'Verified account number.':
+   'Account number unavailable until this account check succeeds. Use Check connected accounts to retry.';
+ }};
 }
 export function mountConnections(container,{token}) {
   const sessionKey='bubbles:connector-session:v1';
@@ -254,11 +293,40 @@ export function mountConnections(container,{token}) {
   const paired=()=>{try{const value=JSON.parse(sessionStorage.getItem(sessionKey)||'null');return value?.expiresAt>Date.now()?value.token:'';}catch{return '';}};
   const client=new AccountConnections({token:async()=>{const session=paired();if(session)return session;try{return await token();}catch{return '';}}}),section=element('section','','ba-connection-section'),status=element('p','Choose an account service.','ba-muted');
   const refresh=element('button','Check connected accounts','ba-control'),catalog=element('div','','ba-provider-catalog'),accounts=element('div','');
+  catalog.id='bubblesProviderCatalog';
+  const verification=element('section','','ba-verification-center'),verificationRows=element('div','','ba-verification-list');
+  verification.id='bubblesVerificationCenter';
+  verification.setAttribute('aria-label','Provider Verification Center');
+  verification.append(element('h2','Verification Center'));
+  const globalIdentity=mountGlobalIdentity(verification);
+  verification.append(element('p','Google, GitHub and Cloudflare are checked separately against this wallet-bound session. Provider sign-in does not authorize owner-only builds.','ba-muted'),verificationRows);
+  const renderVerification=(providers,accountData,verifiedSession=true)=>{
+    const states=summarizeProviderVerification(providers,accountData,{verifiedSession});
+    verificationRows.replaceChildren();
+    for(const provider of states){
+      const card=element('article','','ba-verification-row');card.dataset.status=provider.status;
+      const mark=provider.connected?'✓ ':'',title=element('h3',mark+provider.label+' · '+provider.status.replaceAll('_',' '));
+      card.append(title,element('p',provider.explanation,'ba-muted'));
+      if(provider.accountLabel)card.append(element('p','Account: '+provider.accountLabel,'ba-muted'));
+      card.append(element('p',provider.verifiedAt?'Last verified: '+new Date(provider.verifiedAt).toLocaleString():
+        'Last verified: not available from provider records','ba-muted'));
+      if(provider.updatedAt)card.append(element('p','Server record updated: '+new Date(provider.updatedAt).toLocaleString(),'ba-muted'));
+      if(provider.connected)card.append(element('p',provider.grantedActions.length?
+        'Recorded capability grants: '+provider.grantedActions.join(', '):
+        'No account-level tool grants recorded. Sign-in alone does not permit tool execution.','ba-muted'));
+      if(provider.connected&&provider.missingActions.length)card.append(element('p','Not approved / unavailable: '+provider.missingActions.join(', '),'ba-muted'));
+      if(provider.reconnectAvailable&&(!provider.connected||provider.missingActions.length)){
+        const link=element('a',provider.connected?'Review provider permissions below':'Sign in or reconnect below','ba-control');
+        link.href='#bubblesProviderCatalog';card.append(link);
+      }
+      verificationRows.append(card);
+    }
+  };
   const cancel=element('button','Cancel sign-in','ba-control');cancel.type='button';cancel.hidden=true;
   refresh.type='button';status.setAttribute('role','status');
   const scopes=element('fieldset',''),googleStatus=element('p','','ba-muted');
   googleStatus.setAttribute('role','status');
-  scopes.append(element('legend','Google access'),element('p','Choose what Bubbles can read, then sign in.','ba-muted'));
+  scopes.append(element('legend','Google access'),element('p','Basic Google sign-in is available without Gmail or Drive. Select any extra account access you want Bubbles to request.','ba-muted'));
   scopes.addEventListener('change',()=>{googleStatus.textContent='';});
   cancel.addEventListener('click',()=>{
     client.cancelConnect();clearProviderReturn();cancel.hidden=true;googleStatus.textContent='';
@@ -268,7 +336,8 @@ export function mountConnections(container,{token}) {
   for(const [name,action] of [['Find Drive files','drive.read'],['Read spreadsheets','sheets.read'],['Read calendar events','calendar.read'],['Read Gmail messages','gmail.read']]) {
     const label=element('label',''),check=document.createElement('input');check.type='checkbox';check.value=action;label.append(check,document.createTextNode(' '+name+' '));scopes.append(label);selections.push(check);
   }
-  section.append(element('h2','Your accounts'),status,catalog,cancel,accounts,refresh);container.append(section);
+  section.append(element('h2','Your accounts'),status,verification,catalog,cancel,accounts,refresh);container.append(section);
+  renderVerification(null,null,false);
   const walletEmail=element('section','','ba-provider-card ba-wallet-email');
   walletEmail.append(element('h2','StarCoin wallet email updates'),
     element('p','Verify your wallet balance in real time. Choose a daily or weekly email preference after you connect a Google-verified address. Email delivery is not active until a sender is configured.','ba-muted'));
@@ -324,6 +393,12 @@ export function mountConnections(container,{token}) {
   async function load() {
     const version=++loadVersion;
     refresh.disabled=true;
+    globalIdentity.render(null);
+    // Identity remains readable when an optional provider account read fails.
+    // Never retain the previous user's number during a refresh or sign-out.
+    const identityCheck=client.call('/session').then(session=>{
+      if(version===loadVersion)globalIdentity.render(session);
+    }).catch(()=>{if(version===loadVersion)globalIdentity.render(null);});
     try {
       let [data,dataAccounts,settings]=await Promise.all([client.call('/catalog'),client.call('/accounts'),
         client.call('/wallet-email/preferences',{action:'read'}).catch(()=>null)]);
@@ -341,6 +416,7 @@ export function mountConnections(container,{token}) {
       // An account read started before OAuth finished must not repaint older
       // sign-in buttons after the verified connection has been loaded.
       if(version!==loadVersion)return;
+      renderVerification(data,dataAccounts,true);
       catalog.replaceChildren();accounts.replaceChildren();
       const activeConnection=account=>account.status==='connected'&&
         Number.isFinite(account.expiresAt)&&account.expiresAt>Date.now()+30000;
@@ -372,13 +448,16 @@ export function mountConnections(container,{token}) {
           const connected=element('p',providerName+' signed in ✓'+(existing.label?' as '+existing.label:''),'ba-provider-connected');
           connected.setAttribute('role','status');
           card.append(connected);
-          // Verified sign-in is complete. Optional project grants belong in
-          // settings, never as another login button.
-          catalog.append(card);
-          continue;
+          // Cloudflare and GitHub stay signed in; a second Google identity
+          // can be authorized without disconnecting this wallet's first one.
+          if(provider.id!=='google'){
+            catalog.append(card);
+            continue;
+          }
         }
         if(upgrade)card.append(element('p','Project tools require separate Cloudflare approval.','ba-muted'));
-        const button=element('button',upgrade?'Review Cloudflare project access':'Sign in with '+providerName,'ba-control');
+        const button=element('button',provider.id==='google'&&existing?'Connect another Google account':
+          upgrade?'Review Cloudflare project access':'Sign in with '+providerName,'ba-control');
         button.type='button';button.disabled=Boolean(client.pending);button.dataset.provider=provider.id;
         button.classList.add('ba-signin-button');
         button.setAttribute('aria-label',button.textContent);
@@ -398,25 +477,23 @@ export function mountConnections(container,{token}) {
           if(provider.fullProjectConfigured===false)
             card.append(element('p','Additional project permissions need Bubbles OAuth client setup. More scopes in the Cloudflare dashboard do not automatically change this sign-in request.','ba-muted'));
         }
-        const availableActions=providerAuthorizationActions(provider);
+        const availableActions=provider.id==='cloudflare'?
+          availableCloudflareLoginActions(provider).filter(action=>action==='account.read'):
+          providerAuthorizationActions(provider);
         if(provider.id!=='google'&&!availableActions.length){
           button.disabled=true;
           card.append(element('p','This provider has no registered sign-in permissions. Application setup is required.','ba-muted'));
         }
         button.addEventListener('click',async()=>{
           if(client.pending){signInStatus.textContent='Finish or cancel the current sign-in first.';return;}
-          // Connecting an account needs only the two registered identity
-          // scopes. A 386-scope project toolkit is a separate explicit review.
-          // Never send a user to a huge owner.full consent URL for sign-in.
-          const fullCloudflare=provider.id==='cloudflare'&&upgrade&&availableActions.includes('owner.full');
-          const actions=provider.id==='google'?selections.filter(c=>c.checked).map(c=>c.value):
-            provider.id==='cloudflare'&&!upgrade?['account.read']:
-            fullCloudflare?['owner.full']:availableActions;
-          if(!actions.length){signInStatus.textContent='Choose at least one Google permission above to continue.';return;}
+          // Google identity-only consent never requires Gmail or Drive.
+          // Ordinary account sign-in never requests the full project toolkit.
+          // The separate, explicit project review remains in account settings.
+          const actions=provider.id==='google'?['identity.read',...selections.filter(c=>c.checked).map(c=>c.value)]:
+            availableActions;
+          if(!actions.length){signInStatus.textContent='Account sign-in is not configured.';return;}
           button.disabled=true;button.setAttribute('aria-busy','true');
-          signInStatus.textContent=fullCloudflare?
-            'Opening Cloudflare to review the requested project access…':
-            'Opening secure '+providerName+' sign-in…';
+          signInStatus.textContent='Opening secure '+providerName+' sign-in…';
           try {await client.connect(provider.id,actions,async(error,account)=>{
             cancel.hidden=true;
             if(error){
@@ -687,10 +764,15 @@ export function mountConnections(container,{token}) {
       }
       return signedIn;
     }catch(error) {
-      if(version===loadVersion)status.textContent=error?.message==='verified_wallet_required'?
-        'This browser has no verified Bubbles account session. Open Bubbles in the browser where you are signed in.':
-        'Could not verify account connections. Please retry.';
-    }finally {if(version===loadVersion)refresh.disabled=false;}
+      if(version===loadVersion){
+        // A failed refresh is never a current provider verification receipt.
+        renderVerification(null,null,false);
+        catalog.replaceChildren();accounts.replaceChildren();
+        status.textContent=error?.message==='verified_wallet_required'?
+          'This browser has no verified Bubbles account session. Open Bubbles in the browser where you are signed in.':
+          'Could not verify account connections. Please retry.';
+      }
+    }finally {await identityCheck;if(version===loadVersion)refresh.disabled=false;}
   }
   refresh.addEventListener('click',()=>void load());
   if(client.resumePending(async(error,account)=>{
@@ -714,8 +796,18 @@ export function mountConnections(container,{token}) {
         }catch{}
       }
       await load();
-      if(verifiedReturn&&typeof window.location?.replace==='function')
-        window.location.replace('/bubbles.html');
+      if(verifiedReturn&&typeof window.location?.replace==='function'){
+        let destination='/bubbles.html';
+        if(returnProvider==='google'){
+          try{
+            if(sessionStorage.getItem('bubbles:gemini-card-return:v1')==='1'){
+              sessionStorage.removeItem('bubbles:gemini-card-return:v1');
+              destination='/?gemini=ready#gemini';
+            }
+          }catch{}
+        }
+        window.location.replace(destination);
+      }
       else status.textContent='Connected '+account.label+'.';
     }
   },{recoverGoogle,recoverCloudflare})){cancel.hidden=false;status.textContent='Finishing account authorization securely…';}
