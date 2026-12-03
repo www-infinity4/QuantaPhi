@@ -3,6 +3,7 @@ const base='http://127.0.0.1:8799';
 test.use({viewport:{width:360,height:800}});
 test('collector gallery retains selected-title actions without replacing newer source cards',async({page})=>{
  const at=new Date().toISOString();
+ await page.route('https://cdn.shopify.com/**',route=>route.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400"><rect width="300" height="400" fill="#ddd"/></svg>'}));
  await page.route('**/data/quick-card-spotlights-latest.json?**',route=>route.fulfill({json:{
   schema_version:1,checked_at:at,cards:{heritage:{schema_version:1,items:[{
    url:'https://coins.ha.com/itm/fixture/a/123-456.s',image:'https://images.ha.com/fixture.jpg',
@@ -30,6 +31,7 @@ test('collector gallery retains selected-title actions without replacing newer s
  await gallery.getByRole('button',{name:'+ Collect'}).click();
  await expect(gallery.getByRole('button',{name:'✓ Collected'})).toBeVisible();
  const heritage=page.locator('[data-source-id="heritage"]');
+ await heritage.scrollIntoViewIfNeeded();
  await expect(heritage.locator('.qcs-title')).toHaveText('Fixture Heritage lot');
  await expect(heritage.locator('a.qca-signin')).toHaveAttribute('href','https://www.ha.com/c/login.zx');
  expect(await collector.evaluate(node=>node.getBoundingClientRect().right<=innerWidth)).toBeTruthy();
