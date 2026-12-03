@@ -482,11 +482,11 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 ## PR #2052 session — current-main reconciliation · 2026-12-03
 
 - **Canonical issue/PR:** #1603 / #2052. PR branch `feat/famousmommy-maxine-youtube-cards-1603-20261121`; source head before reconciliation `4a42d0d698137276536d840ae98dcb6c1680ed55`.
-- **Base evidence:** fetched current `main` at `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`; merge base `cc00a99ef9fde0306c20c40f6ff4996b3c5a9932`. The merge is in progress; merge commit and post-push exact-head CI are not yet recorded.
+- **Base evidence:** fetched current `main` at `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`; merge base `cc00a99ef9fde0306c20c40f6ff4996b3c5a9932`. Two-parent merge commit `146a94a40e50e5f33038ad858ecef6ff320a5ce4` has parents `4a42d0d698137276536d840ae98dcb6c1680ed55` and `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`. Post-push exact-head CI is pending.
 - **Conflict handling:** all seven requested conflicts reviewed and combined. Famous Mommy/Maxine cards and tests remain alongside current-main’s Brittikitty, LANDing, AGORA SOU MÃE, Autism Out Loud, owner-submission viewer, creator RSS fixtures and regression tests. Retained all current-main unfinished-work entries; no account, consent, media-rights, wallet or deployment boundary was relaxed.
 - **Local verification on the integrated tree:** Creator workflow Node command passed 134/134 tests; `python test/creator-post-cards.browser.py` passed 24 checks across 360px and 1280px. Browser output explicitly reports `xPlaybackVerified: false` and `physicalAndroidVerified: false`.
 - **Prior exact-source-head receipts:** Creator post workflow 44914023650 and interactive-card workflow 44914023512 passed on source head `4a42d0d698137276536d840ae98dcb6c1680ed55`; these are not integrated-main CI. Historical RED run 44913922531 failed before implementation as expected.
-- **State:** 🔴 `source_tested`, estimated 2/3 reconciliation milestones (conflicts resolved; integrated Node/browser checks pass; merge commit/publish and exact-head CI remain). One reconciliation session recorded; remaining estimate 1–2 sessions.
+- **State:** 🔴 `source_tested`, estimated 3/4 reconciliation milestones (conflicts resolved; integrated Node/browser checks pass; two-parent merge committed; publish and exact-head CI remain). One reconciliation session recorded; remaining estimate 1 session.
 - **Agent/lease:** no signed runner lease was available in this connector session; none was claimed, overwritten or extended.
 - **Blocker:** exact-head GitHub checks for the integrated merge are pending. Merge, deployment, external playback and physical Android acceptance are not claimed.
-- **Next single action:** finalize the two-parent merge, publish this same PR branch, and inspect its exact integrated-head CI.
+- **Next single action:** publish this same PR branch, then inspect its exact integrated-head CI.
