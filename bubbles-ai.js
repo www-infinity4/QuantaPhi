@@ -4770,7 +4770,7 @@ async function resolveBubblesQuickCard(module,id){
  const native=module.cards.find(card=>card.id===id);
  if(native)return native;
  if(!detailCardRegistryPromise)
-  detailCardRegistryPromise=import('/bubbles-quick-card-registry.mjs?v=20261028-cardview1');
+  detailCardRegistryPromise=import('/bubbles-quick-card-registry.mjs?v=20261203-cardbridge1');
  const registry=await detailCardRegistryPromise;
  return registry.resolveQuickCard(id);
 }

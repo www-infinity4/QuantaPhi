@@ -59,6 +59,7 @@ export function mountQuickCardApkBridge(root,apkPromise){
  if(!root||root.dataset.bubblesApkBridge==='1')return false;
  const card=cardIdentity(root);
  if(!card)return false;
+ if(!apkPromise)apkPromise=lookupApk();
  root.dataset.bubblesApkBridge='1';
  const wrapper=document.createElement('nav');
  wrapper.className='bubbles-apk-card-actions';

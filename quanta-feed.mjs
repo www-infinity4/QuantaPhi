@@ -1,4 +1,4 @@
-import {mountQuickCardApkBridge} from './quick-card-apk-bridge.mjs?v=20261028-cardbridge2';
+import {mountQuickCardApkBridge} from './quick-card-apk-bridge.mjs?v=20261203-cardbridge1';
 import {ACTIVE_SOURCE_CARDS} from './source-quick-cards.mjs';
 import {suggestFeedSearch} from './quanta-feed-search-assist.mjs';
 import {INFINITY_ACCEPTED_BRANDS} from './infinity-accepted-catalog.mjs';

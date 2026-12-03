@@ -7,6 +7,7 @@ test('registered QuantaPhi source cards reuse actual first-party detail viewer',
  assert.equal(card?.url,'/source-quick-card.html?card=youtube');
  assert.equal(card?.surface,'#sourceQuickCardDetail');
  assert.equal(card?.repository,'www-infinity4/QuantaPhi');
+ assert.equal(resolveQuickCard('elena-cardone')?.url,'/source-quick-card.html?card=elena-cardone');
 });
 test('science and discovery cards have separate registered first-party routes',()=>{
  assert.equal(resolveQuickCard('muse-ai')?.url,'/science-quick-card.html?card=muse-ai');

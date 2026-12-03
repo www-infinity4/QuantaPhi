@@ -3,7 +3,7 @@
  * routes rather than displaying an empty card or inventing provider sessions.
  * This registry accepts ONLY fixed IDs from audited local card catalogs.
  */
-import {QUICK_CARD_SOURCES} from './source-quick-cards.mjs';
+import {ACTIVE_SOURCE_CARDS} from './source-quick-cards.mjs';
 import {SCIENCE_CARDS,scienceCardValid} from './science-quick-cards.mjs';
 import {DISCOVERY_CARDS,safeDiscovery} from './quanta-feed-catalog.mjs';
 
@@ -13,7 +13,7 @@ const route=(id,name,path,surface)=>Object.freeze({
  url:path+'?card='+encodeURIComponent(id),surface
 });
 const catalog=new Map();
-for(const c of QUICK_CARD_SOURCES){
+for(const c of ACTIVE_SOURCE_CARDS){
  if(safeId(c.id)&&!catalog.has(c.id))
   catalog.set(c.id,route(c.id,c.name,'/source-quick-card.html','#sourceQuickCardDetail'));
 }
