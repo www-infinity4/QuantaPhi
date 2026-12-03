@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET"/>
-    <!-- Owner-approved commands via the installed Termux app. Not an Android shell bypass. -->
+    <!-- Explicit owner permission; never grants Termux access automatically. -->
     <uses-permission android:name="com.termux.permission.RUN_COMMAND"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
@@ -24,6 +24,7 @@
     </queries>
     <application android:label="${appTitle}" android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:usesCleartextTraffic="false" android:allowBackup="false">
+        <receiver android:name=".TermuxProbeResultReceiver" android:exported="false"/>
         <activity android:name=".OracleChatActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
@@ -58,4 +59,3 @@
         </service>
     </application>
 </manifest>
-

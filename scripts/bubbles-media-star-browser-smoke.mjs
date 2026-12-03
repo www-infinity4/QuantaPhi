@@ -43,6 +43,9 @@ try{
   const nested=chat.frameLocator('.ba-panel .ba-card-workspace iframe[title="Media Star"]');
   await nested.locator('#fredSpacesRadio .fs-media-star').waitFor({state:'visible',timeout:20000});
   assert.equal(await nested.locator('#followingSpacesRadio .fsr-person-picker').count(),1);
+  // Opening three source-backed media panels can be asynchronous. Verify the
+  // settled state, not a transient loading label; a stuck open still times out.
+  await workspace.locator('p[role="status"]').filter({hasText:/open in chat/i}).first().waitFor({state:'visible',timeout:20000});
   assert.match(await workspace.locator('p[role="status"]').first().innerText(),/open in chat/i);
   results.push({probe:'bubbles_chat_spoken_command',status:'passed',card:'media-star',iframeRendered:true,playerLinkedToX:true});
   // Now execute a FOLLOW-UP ordinary tap. Bubbles must use its real action
@@ -68,6 +71,33 @@ try{
  }
  await chat.close();
  if(chatError)throw Error('Bubbles chat could not open the Media Star player: '+chatError);
+
+ // A disposable radio fixture isolates iframe lifecycle from external streams.
+ // A browser reload loses its clicked state, reproducing the hosted radio bug.
+ const radio=await browser.newPage({viewport:{width:390,height:844}});
+ let radioLoads=0;
+ await radio.route(origin+'/infinity-radio/',async route=>{
+  radioLoads++;
+  await route.fulfill({contentType:'text/html',body:'<!doctype html><title>Radio lifecycle fixture</title><header id="site-header">Full website navigation</header><main class="player"><button id="play-btn" onclick="document.body.dataset.played=\'yes\'">Play</button></main><footer>Website footer</footer>'});
+ });
+ await radio.goto(origin+'/bubbles.html',{waitUntil:'domcontentloaded',timeout:25000});
+ await radio.locator('.ba-launcher').first().click({timeout:15000});
+ const radioField=radio.locator('.ba-panel textarea[aria-label="Message Bubbles"]').first();
+ await radioField.fill('Play Infinity Radio');
+ await radio.locator('.ba-panel .ba-send').first().click();
+ await radio.waitForFunction(()=>document.querySelector('.ba-card-workspace')?.textContent.includes('Playback requested')&&!document.querySelector('.ba-panel .ba-send')?.disabled,{timeout:25000});
+ const radioFrame=radio.frameLocator('iframe[title="Infinity Radio"]');
+ await radioFrame.locator('body[data-played="yes"]').waitFor({state:'attached',timeout:5000});
+ assert.equal(radioLoads,1,'chat must not reload the radio after clicking Play');
+ assert.equal(await radioFrame.locator('#site-header').isVisible(),false,'card hides site navigation');
+ assert.equal(await radioFrame.locator('#play-btn').isVisible(),true,'actual player remains visible');
+ await radio.locator('.ba-card-toolbar button').filter({hasText:'Open webpage'}).click();
+ const full=radio.frameLocator('iframe[title="Infinity Radio"]:not([hidden])');
+ await full.locator('#site-header').waitFor({state:'visible',timeout:15000});
+ assert.equal(radioLoads,2,'full webpage has a separate frame');
+ results.push({probe:'radio_playback_survives_chat_reply',status:'passed',radioLoads,playControlClicked:true,audioVerified:false});
+ await radio.close();
+
  if(errors.length)results.push({probe:'public_host_page_errors',status:'observed',errors:errors.slice(0,8)});
 }finally{
  mkdirSync('test-results',{recursive:true});
