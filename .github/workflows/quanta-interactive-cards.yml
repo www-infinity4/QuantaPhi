@@ -57,7 +57,12 @@ on:
       - 'workers/infinity-brain-clock/quick-card-browser*'
       - 'test/infinity-accepted*'
       - 'test/quick-card-tinyfish.test.mjs'
+      - 'workers/quick-card-private-broker/**'
+      - 'test/quick-card-private-broker.test.mjs'
       - 'test/tinyfish-broker-bridge.test.mjs'
+      - 'test/helpers/quick-card-storage.mjs'
+      - 'test/brain-clock.test.mjs'
+      - 'workers/infinity-brain-clock/worker.js'
       - 'quanta-feed-card.html'
       - 'source-quick-cards.mjs'
       - 'avatar-ai-*.mjs'
@@ -180,6 +185,7 @@ jobs:
           node --check quick-card-tinyfish-actions.mjs
           node --check workers/infinity-brain-clock/quick-card-browser-policy.mjs
           node --check workers/infinity-brain-clock/quick-card-browser.mjs
+          node --check workers/quick-card-private-broker/worker.mjs
           node --check source-quick-cards.mjs
           node --check avatar-ai-core.mjs
           node --check avatar-ai-card.mjs
@@ -210,7 +216,7 @@ jobs:
           python3 -m unittest discover -s test -p 'test_card_spotlights_sync.py' -v
           python3 -m unittest discover -s test -p 'test_google_trends_sync.py' -v
       - name: Check Infinity accepted catalog and browser action contracts
-        run: node --test test/infinity-accepted.test.mjs test/quick-card-tinyfish.test.mjs test/brain-clock.test.mjs test/tinyfish-broker-bridge.test.mjs
+        run: node --test test/infinity-accepted.test.mjs test/quick-card-tinyfish.test.mjs test/quick-card-private-broker.test.mjs test/brain-clock.test.mjs test/tinyfish-broker-bridge.test.mjs
       - name: Check assimilation accessibility
         run: node --test test/assimilation-mobile-accessibility.test.mjs
       - name: Validate real-brand retail products and APK disclosure
