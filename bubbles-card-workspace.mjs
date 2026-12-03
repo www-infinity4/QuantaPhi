@@ -78,7 +78,7 @@ export class CardWorkspace{
   let record=this.frames.get(frameKey);
   if(!record){
    const frame=document.createElement('iframe');frame.title=card.title;frame.allow='autoplay; fullscreen';
-   const allowDraftDownload=mode==='card'&&card.id==='creator-paypal-studio'&&card.url==='/creator-paypal-studio.html'&&card.repository==='www-infinity4/QuantaPhi';
+   const allowDraftDownload=card.id==='creator-paypal-studio'&&card.url==='/creator-paypal-studio.html'&&card.repository==='www-infinity4/QuantaPhi'&&(mode==='card'||(mode==='page'&&(!card.pageUrl||card.pageUrl===card.url)));
    frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-forms allow-popups'+(allowDraftDownload?' allow-downloads':''));
    record={card,mode,frame,media:new Set(),errors:[],loaded:false};
    record.ready=new Promise((resolve,reject)=>{

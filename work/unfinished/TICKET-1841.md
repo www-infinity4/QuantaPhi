@@ -6,10 +6,10 @@ source_requests:
 state: source_tested
 dot: "🔴"
 progress_percent: 22
-progress_basis: "Five source components, local draft UI, documented account flow, tests staged. None of the critical PayPal merchant authorization, platform partnership, authenticated server, money movement or live checkout is verified."
-sessions_spent: 1
+progress_basis: "22% estimated for the source draft and local tests only; exact-head CI and review, PayPal merchant authorization, platform partnership, authenticated server, money movement and live checkout are not verified."
+sessions_spent: 2
 sessions_remaining_estimate: unknown
-agent: "ChatGPT Green source engineer; no separate signed Brain lease claimed"
+agent: "Copilot source repair; no separate signed Brain lease claimed"
 lease_id: null
 lease_expires_at: null
 fence: null
@@ -20,8 +20,8 @@ pr: 1842
 merged: false
 deployed: false
 live_verified: false
-blocker: "User-controlled PayPal Business sign-in, actual merchant eligibility, PayPal platform partner approval, owner/creator consent, backend checkout and payment reconciliation absent."
-next_action: "Inspect exact-head PR #1842 card-quality CI, correct real failures, obtain independent review, then continue official merchant onboarding after user saves PayPal browser sign-in."
+blocker: "Floating launcher ancestor sandbox blocks studio downloads; exact-head CI pending; PayPal sign-in, merchant eligibility, partner approval, creator consent, checkout and reconciliation absent."
+next_action: "Repair and browser-test nested launcher export without broadening launcher sandbox permissions; inspect exact-head CI without bypassing maintainer approval."
 ---
 
 # Ticket #1841 · PayPal creator merchant for up to 500 Quick Cards
@@ -53,3 +53,12 @@ https://developer.paypal.com/payment-links-buttons/create-payment-link/
 https://developer.paypal.com/invoicing/about/
 
 Status remains RED until exact-head CI and the external PayPal partner requirements are verified.
+
+## December 3, 2026 · integration repair
+
+- At 22:55 UTC, integrated fresh main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6` in merge `79f0644ee94388a98b17b683f52801db2ff00947`, preserving both builder sections, workflow test lists and unfinished-work entries.
+- CI run [42447796574](https://github.com/www-infinity4/QuantaPhi/actions/runs/42447796574) failed because the public creator studio was missing from the gateway's same-origin frame allowlist. Repair `4181c7600d3efecc89522abf046890634861c96a` adds only the exact HTML route and preserves restrictions for private pages and scripts.
+- Independent review identified that the Bubbles sandbox blocked the draft download. Repair `c6f3dd2a384ef813169b05553b19bf09e758c1cc` enables downloads only for the registered studio in card mode; a browser regression verifies the actual downloaded draft and another card's unchanged sandbox. A follow-up also handles the studio's same-URL webpage mode.
+- Local receipts on the integrated source: housing gate plus studio Node tests 60/60; merged interactive-card Node tests 190/190; Bubbles workspace/action, studio and gateway Node tests 33/33; creator and housing browser tests 6/6, including the embedded download. These are local results, not exact-head GitHub CI or Android device acceptance.
+- **Unresolved independent review finding:** the floating launcher adds an ancestor iframe sandbox without `allow-downloads`, so its nested studio export remains blocked. The tests above do not establish launcher export; do not mark this finding resolved. A narrowly scoped solution and nested browser regression are still needed without loosening the launcher sandbox globally.
+- PR #1842 remains draft; GitHub workflow runs observed on an earlier repair head required action, with no approval bypassed. Final-head CI remains pending. No merge to main, deployment, provider connection, payment or Android-device operation was performed.

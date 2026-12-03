@@ -78,6 +78,20 @@ test('Bubbles card workspace exports the local draft without granting other card
  expect(draft.canStartCheckout).toBe(false);
  await page.evaluate(async()=>{
   const {cards}=await import('/bubbles-card-workspace.mjs');
+  await window.testWorkspace.open(cards.find(card=>card.id==='creator-paypal-studio'),false,'page');
+ });
+ const webpage=page.frameLocator('iframe[title="Creator PayPal Studio"]:not([hidden])');
+ await webpage.locator('#creatorPayPalSlug').fill('fred');
+ await webpage.locator('#creatorPayPalCardIds').fill('fred-b');
+ await webpage.locator('#creatorPayPalPrice').fill('1.00');
+ await webpage.locator('#creatorPayPalPreview').click();
+ const [pageDownload]=await Promise.all([
+  page.waitForEvent('download',{timeout:3000}),
+  webpage.locator('#creatorPayPalExport').click()
+ ]);
+ expect(JSON.parse(readFileSync(await pageDownload.path(),'utf8')).cards[0].cardId).toBe('fred-b');
+ await page.evaluate(async()=>{
+  const {cards}=await import('/bubbles-card-workspace.mjs');
   await window.testWorkspace.open(cards.find(card=>card.id==='disability-housing'),false);
  });
  await expect(page.locator('iframe[title="Home Access · Disability Housing"]')).not.toHaveAttribute('sandbox',/allow-downloads/);
