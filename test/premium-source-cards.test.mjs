@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {PREMIUM_CARDS,sourceURL,normalizeResults,attachArticleImages} from '../premium-source-cards.mjs';
+import {PREMIUM_CARDS,RESTAURANT_SPOTLIGHTS,sourceURL,normalizeResults,attachArticleImages} from '../premium-source-cards.mjs';
 test('every added collector/source card has a unique fixed official HTTPS destination',()=>{
  assert.equal(PREMIUM_CARDS.filter(x=>!x.id.startsWith('denver-')).length,17);
  assert.equal(PREMIUM_CARDS.filter(x=>x.id.startsWith('denver-')).length,8);
@@ -50,4 +50,15 @@ test('Coin World images attach only to matching publisher stories despite tracki
  assert.equal(merged[0].image,'https://assets.coinworld.com/news/real-story.jpg');
  assert.equal(merged[1].image,null,'Do not attribute a photo to the wrong news story');
  assert.equal(stories[0].image,null,'Do not mutate publisher search records');
+});
+
+test('McDonald’s and Burger King use source photographs and link real menu pages without pretending to sell',()=>{
+ for(const id of ['mcdonalds','burger-king']){
+  const spotlight=RESTAURANT_SPOTLIGHTS[id];
+  assert.ok(spotlight,id);
+  for(const key of ['photo','menu','source'])assert.ok(sourceURL(spotlight[key]),id+' '+key);
+  assert.ok(spotlight.description.includes('availability')||spotlight.description.includes('discount'));
+ }
+ assert.match(RESTAURANT_SPOTLIGHTS.mcdonalds.photo,/scene7\.com\/is\/image\/mcdonalds/);
+ assert.match(RESTAURANT_SPOTLIGHTS['burger-king'].source,/news\.bk\.com/);
 });

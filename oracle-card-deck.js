@@ -187,7 +187,7 @@ const visited=[];
 const seenByTab={'public':new Set(),'for-you':new Set(),'following':new Set()};
 let viewerTouched=false,selectionVersion=0;
 const ORIGINAL_COVERS={
- phiStoryWriter:['Story Writer','Write it. Illustrate it. Make it yours.','/assets/phi-scholastic-reader.webp'],
+ phiStoryWriter:['Story Writer','Write it. Illustrate it. Make it yours.','/apps/icons/story-writer.svg'],
  phiMediaBuilder:['Image & Video Studio','Create something worth sharing.','/assets/phi-data-analyst.webp'],
  infinityConcepts:['Infinity Concepts','Physics, experiments and connected ideas.','/assets/julius-balloon-001.jpg'],
  groupStoryBuild:['Group Stories','Build the next chapter together.','/assets/phi-scholastic-reader.webp'],
@@ -341,8 +341,9 @@ function adultAllowed(entry){
  return agePolicy?agePolicy.canAutoShow(entry):!/21\+|adult|dispensary|cannabis/i.test(entry.category);
 }
 function eligible(){
- const cards=entries.filter(available).filter(adultAllowed).filter(e=>!(feedState?.hidden||[]).includes(e.feedId)).filter(e=>
-  selectedDepartment==='all'||Boolean(departmentApi?.matchesDepartment(e,selectedDepartment)));
+ const cards=entries.filter(available).filter(e=>e.node.dataset.archived!=='true'&&e.node.dataset.pastGame!=='true')
+  .filter(adultAllowed).filter(e=>!(feedState?.hidden||[]).includes(e.feedId)).filter(e=>
+   selectedDepartment==='all'||Boolean(departmentApi?.matchesDepartment(e,selectedDepartment)));
  if(selectedTab==='following')return cards.filter(e=>(feedState?.following||[]).includes(e.feedId));
  if(selectedTab==='for-you')return cards.filter(e=>{
   if(nonProfiling(e))return false;
@@ -554,7 +555,7 @@ function available(entry){
  // Root components can be empty until their asynchronous scripts finish.
  return entry.node.children.length>0;
 }
-function order(){return entries.filter(available).sort((a,b)=>b.count-a.count||entries.indexOf(a)-entries.indexOf(b))}
+function order(){return entries.filter(rotationallyCurrent).sort((a,b)=>b.count-a.count||entries.indexOf(a)-entries.indexOf(b))}
 function returnActive(){
  if(!active)return;
  const {node,marker}=active;

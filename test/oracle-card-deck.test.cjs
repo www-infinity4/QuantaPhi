@@ -66,3 +66,6 @@ assert.match(html,/data-oracle-family="original"/);
 assert.match(deck,/selectNextFamilyPool\(tour\.cards,cardFamily\(active\)\)/);
 assert.match(deck,/openingFamilyPool\(cards,openingCursor\)/);
 assert.match(deck,/show\(chosen\)/);
+assert.match(deck,/entries\.filter\(available\)\.filter\(e=>e\.node\.dataset\.archived!=='true'&&e\.node\.dataset\.pastGame!=='true'\)/);
+assert.match(deck,/if\(request&&!available\(request\)/);
+assert.match(deck,/phiStoryWriter:\['Story Writer','Write it\. Illustrate it\. Make it yours\.','\/apps\/icons\/story-writer\.svg'\]/);

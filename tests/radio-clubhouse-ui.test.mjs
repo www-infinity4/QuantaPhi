@@ -83,3 +83,11 @@ test('Radio Clubhouse share landing is a first-party preview with credited origi
  assert.match(html,/source\.href=/);
  assert.ok(!html.includes('iframe src="https://antiqueradios.com'));
 });
+
+test('Archived-only fallback stays hidden until the reader explicitly selects it',async()=>{
+ const source=await readFile(new URL('../radio-clubhouse.js',import.meta.url),'utf8');
+ assert.match(source,/archiveToggle\.hidden=true/);
+ assert.match(source,/archiveToggle\.hidden=false/);
+ assert.match(source,/render\(\[\],false,'No current forum topics could be verified/);
+ assert.match(source,/newTopics=topics\.some/);
+});
