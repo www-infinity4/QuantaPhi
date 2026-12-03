@@ -161,13 +161,31 @@ def require_approved_source():
         raise RuntimeError("Exact-head GitHub CI has not passed")
 
 
+def verify_public_asset(path, source, marker):
+    if path not in ("bubbles-ai.js", "cloud-wallet-client.js", "wallet-runtime.js"):
+        raise RuntimeError("Unexpected public asset: " + path)
+    # Identify the same public release checker used by the site's existing smoke test.
+    # No credentials, redirects, challenge solving, alternate origin, or relaxed comparison.
+    request = urllib.request.Request(
+        "https://quantaphi.org/" + path + "?wallet_release=" + uuid.uuid4().hex,
+        headers={"User-Agent": "QuantaPhi-Bubbles-Release-Smoke/1.0",
+                 "Accept": "application/javascript, text/javascript",
+                 "Accept-Encoding": "identity", "Cache-Control": "no-cache"})
+    try:
+        with urllib.request.build_opener(NoRedirect).open(request, timeout=20) as response:
+            if response.status != 200:
+                raise RuntimeError("Browser asset unavailable: " + path + " HTTP " + str(response.status))
+            published = response.read(len(source) + 1)
+    except urllib.error.HTTPError as error:
+        raise RuntimeError("Browser asset unavailable: " + path + " HTTP " + str(error.code)) from None
+    if marker not in published or len(published) != len(source) or hashlib.sha256(published).digest() != hashlib.sha256(source).digest():
+        raise RuntimeError("Browser release pending: " + path + ". Exact published bytes differ; no production activation attempted")
+    print("PUBLIC ASSET VERIFIED:", path, hashlib.sha256(published).hexdigest(), flush=True)
+
+
 def require_browser_release():
-    for path, marker in [("bubbles-ai.js", "queueBitVoucher"), ("cloud-wallet-client.js", "infinity_pending_bit_vouchers_v2:")]:
-        with urllib.request.build_opener(NoRedirect).open("https://quantaphi.org/" + path + "?wallet_release=" + uuid.uuid4().hex, timeout=20) as response:
-            text = response.read(2000000).decode()
-        # Compare actual bytes, not a version label or a successful HTTP status.
-        if marker not in text or hashlib.sha256(text.encode()).digest() != hashlib.sha256((ROOT / path).read_bytes()).digest():
-            raise RuntimeError("Browser release pending: " + path + ". Merge the reviewed wallet PR, let the site publish, then rerun. No production activation attempted")
+    for path, marker in [("bubbles-ai.js", b"queueBitVoucher"), ("cloud-wallet-client.js", b"infinity_pending_bit_vouchers_v2:")]:
+        verify_public_asset(path, (ROOT / path).read_bytes(), marker)
 
 
 def main():

@@ -959,8 +959,8 @@ const assistantWorker = {async fetch(request,env){
  }catch(error){
   // Never conflate a free inference allowance outage with revoked login.
   if(isAiQuotaError(error))return response(request,{ok:false,error:'ai_daily_limit',
-   output:'Bubbles AI has reached its daily free processing limit. Your wallet and sign-in were not changed by this request. AI replies can resume when free capacity is available; non-AI tools remain separate.',
-   receipt:{status:'failed',reason:'ai_capacity_unavailable'}},429);
+   output:'Bubbles: the model provider reported a capacity limit. This reply was not generated. Wallet and owner sign-in are unchanged. Authenticated non-AI tools are separate.',
+   receipt:{status:'failed',reason:'ai_capacity_unavailable',provider:'cloudflare-workers-ai'}},429);
   const invalid=error instanceof SyntaxError;
   return response(request,{ok:false,error:invalid?'invalid_request_json':'assistant_request_failed',output:invalid?'Bubbles could not read your message. Please resend it.':'Bubbles could not complete the AI reply. Your request was not completed; please try again.',receipt:{status:'failed'}},invalid?400:502);
  }
