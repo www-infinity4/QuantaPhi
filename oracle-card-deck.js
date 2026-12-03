@@ -181,6 +181,7 @@ let openingCursor=null;
 const tabButtons=[...host.querySelectorAll('[data-oracle-feed]')];
 const follow=document.getElementById('oracleCardFollow'),reason=document.getElementById('oracleCardReason');
 let selectedTab='public',directionApi=null,quantApi=null,familyApi=null,quantWeights={},quantConnected=false;
+let brandLibraryVisible=false; // Owner-curated brand identities are opt-in, not the default homepage rotation.
 const cardFamily=e=>e?.node?.matches('.iac-card')?'accepted':e?.id?.startsWith('source-')?'website':'original';
 let feedState=null,proposed=null,followingPublisherFeed=null;
 const visited=[];
@@ -341,7 +342,7 @@ function adultAllowed(entry){
  return agePolicy?agePolicy.canAutoShow(entry):!/21\+|adult|dispensary|cannabis/i.test(entry.category);
 }
 function eligible(){
- const cards=entries.filter(available).filter(adultAllowed).filter(e=>!(feedState?.hidden||[]).includes(e.feedId)).filter(e=>
+ const cards=entries.filter(available).filter(adultAllowed).filter(e=>brandLibraryVisible||!e.node.matches('.iac-card')||e.id===spotlightRequested||e.feedId===spotlightRequested).filter(e=>!(feedState?.hidden||[]).includes(e.feedId)).filter(e=>
   selectedDepartment==='all'||Boolean(departmentApi?.matchesDepartment(e,selectedDepartment)));
  if(selectedTab==='following')return cards.filter(e=>(feedState?.following||[]).includes(e.feedId));
  if(selectedTab==='for-you')return cards.filter(e=>{
@@ -683,6 +684,18 @@ for(const button of host.querySelectorAll('[data-oracle-family]')){
   show(chosen);host.scrollIntoView?.({block:'start',behavior:'smooth'});
  });
 }
+// One explicit control reveals the large accepted-brand catalog without
+// letting 100+ logo cards displace photos, restaurants and original experiences.
+document.addEventListener('toggle',event=>{
+ if(!event.target?.matches?.('#infinityCarouselRails .icr-brand-library'))return;
+ brandLibraryVisible=Boolean(event.target.open);updateTabs();predict();
+ if(brandLibraryVisible){
+  const brand=eligible().find(e=>e.node.matches('.iac-card'));
+  if(brand){viewerTouched=true;show(brand,false);host.scrollIntoView?.({block:'start',behavior:'smooth'})}
+ }else if(active?.node.matches('.iac-card')&&active.id!==spotlightRequested&&active.feedId!==spotlightRequested){
+  const first=eligible()[0];if(first)show(first,false);
+ }
+},true);
 // Card navigation updates the existing viewer in place. Never move the
 // document viewport as a side effect of swipes, guesses or arrow controls.
 // A companion source points to a real already-mounted Quick Card, not a new
@@ -692,7 +705,7 @@ window.addEventListener('quantaphi:select-source-card',event=>{
  if(typeof id!=='string'||!/^[a-z0-9-]{2,100}$/.test(id))return;
  const entry=entries.find(e=>e.feedId===id&&e.id==='source-'+id&&available(e));
  if(!entry){status.textContent='That source card is not available in the current viewer.';return;}
- viewerTouched=true;selectionVersion++;
+viewerTouched=true;selectionVersion++;
  if(!eligible().includes(entry)){selectedTab='public';updateTabs();}
  show(entry);
 });

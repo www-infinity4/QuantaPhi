@@ -70,7 +70,7 @@ async function lookup(card,query){
  const result={time:Date.now(),rows:rows.slice(0,12)};cache.set(key,result);return result;
 }
 export function mountPremiumCard(card){
- const article=make('article','iqc-card premium-card');if(card.dining)article.classList.add('denver-dining-card');article.dataset.sourceId=card.id;article.dataset.sourceName=card.name;article.dataset.sourceReady='true';article.dataset.official=card.official;article.dataset.sourceCategory=card.category;article.dataset.sourceQuery=card.query;article.style.setProperty('--premium-accent',card.color);
+ const article=make('article','iqc-card premium-card');const isRestaurant=card.category==='Restaurants'&&!card.dining;article.classList.toggle('premium-restaurant',isRestaurant);if(card.dining)article.classList.add('denver-dining-card');article.dataset.sourceId=card.id;article.dataset.sourceName=card.name;article.dataset.sourceReady='true';article.dataset.official=card.official;article.dataset.sourceCategory=card.category;article.dataset.sourceQuery=card.query;article.style.setProperty('--premium-accent',card.color);
  const header=make('header','premium-heading');header.append(make('p','iqc-kind',card.category+' · INFINITY 2026®'),make('h2','',card.name));
  const identity=make('a','premium-origin',new URL(card.official).hostname);identity.href=card.official;identity.target='_blank';identity.rel='noopener noreferrer';header.append(identity);
  const browse=make('a','premium-browse-source',card.dining?'Visit official restaurant ↗':'Explore '+card.name+' listings ↗');browse.href=card.official;browse.target='_blank';browse.rel='noopener noreferrer';header.append(browse);
@@ -99,8 +99,19 @@ export function mountPremiumCard(card){
   if(card.dining.booking)add(card.dining.booking.label,card.dining.booking.url);
   diningInfo.append(links,make('p','denver-dining-note','View current menus and booking options at the restaurant. This card does not place a reservation or claim live availability.'));
  }
- if(diningInfo)article.append(header,diningInfo,content,disclaimer,actions);
+ if(isRestaurant){
+  // The verified publisher image is the leading card artwork. Research controls
+  // remain accessible, but do not push the promotion below the first viewport.
+  const links=make('nav','premium-site-actions');links.setAttribute('aria-label',card.name+' official website links');
+  const destinations=card.id==='burger-king'?
+   [['Restaurant','https://www.bk.com/'],['Royal Perks','https://www.bk.com/royalperks'],['Offers','https://www.bk.com/royalperks']]:
+   [['Restaurant',card.official],['Offers',card.official],['Menu',new URL('/',card.official).href]];
+  for(const [label,url] of destinations){const a=make('a','premium-site-action',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';links.append(a)}
+  const tools=make('details','premium-tools');tools.append(make('summary','', 'Search '+card.name+' and browse topics'),form,topics);
+  article.append(header,content,links,tools,state,disclaimer,actions);
+ }else if(diningInfo)article.append(header,diningInfo,content,disclaimer,actions);
  else article.append(header,content,form,topics,state,disclaimer,actions);
+ const siteActions=article.querySelector('.premium-site-actions');
  mountCardActions(actions,{...card,route:'/?card='+card.id,featureUrl:card.official});
  const rotating=['Restaurants','Shopping','Trading cards','Auctions'].includes(card.category);
  let serial=0,loaded=false;
@@ -111,11 +122,17 @@ export function mountPremiumCard(card){
    const result=await lookup(card,query);if(request!==serial)return;
    content.replaceChildren();const rows=result.rows;const requested=new URLSearchParams(location.search).get('item');let selected=Math.max(0,rows.findIndex(row=>hash(row.url)===requested));
    state.textContent=rows.length+' original-source results · checked '+new Date(result.time).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
-   if(!rows.length){state.textContent='No verified source results returned. Try another topic or use the original source above.';return}
+   if(!rows.length){if(siteActions&&isRestaurant)article.insertBefore(siteActions,article.querySelector('.premium-tools'));state.textContent='No verified source results returned. Try another topic or use the original source above.';return}
    const visual=make('section','premium-selected');const nav=make('div','premium-result-nav');
    const previous=make('button','','‹ Previous item'),count=make('span'),next=make('button','','Next item ›');previous.type=next.type='button';nav.append(previous,count,next);
    function show(){
     const row=rows[selected];visual.replaceChildren();
+    if(isRestaurant&&row.image){
+     const image=make('img','premium-photo');image.src=row.image;image.alt=row.title;image.referrerPolicy='no-referrer';
+     image.addEventListener('error',()=>{const holder=image.parentNode;image.remove();if(isRestaurant&&holder)holder.append(make('span','premium-photo-unavailable','Image unavailable · open the original restaurant page'))},{once:true});
+     const hero=make('a','premium-hero-media');hero.href=sourceURL(row.url);hero.target='_blank';hero.rel='noopener noreferrer';hero.setAttribute('aria-label','View '+row.title+' at '+card.name);hero.append(image);visual.append(hero);
+    }else if(isRestaurant){const fallback=make('a','premium-hero-fallback','View the latest '+card.name+' food and offers at the official website');fallback.href=card.official;fallback.target='_blank';fallback.rel='noopener noreferrer';visual.append(fallback)}
+    else {
     const media=make('div','premium-media');
     const fallback=make('div','premium-photo-fallback');
     fallback.append(make('strong','','Publisher photograph unavailable here'),
@@ -129,13 +146,17 @@ export function mountPremiumCard(card){
      image.addEventListener('error',()=>{image.remove();fallback.hidden=false},{once:true});
      media.prepend(image);image.src=row.image;
     }
-    visual.append(make('p','premium-credit',row.credit+(row.date?' · '+String(row.date).slice(0,10):'')),make('h3','',row.title),make('p','premium-description',String(row.description||'').replace(/<[^>]*>/g,'').slice(0,600)));
+    }
+    if(isRestaurant){visual.append(nav);if(siteActions)visual.append(siteActions)}
+    const description=String(row.description||'').replace(/<[^>]*>/g,'').trim();
+    visual.append(make('p','premium-credit',row.credit+(row.date?' · '+String(row.date).slice(0,10):'')),make('h3','',row.title));
+    if(description&&!/^[a-f0-9]{24,}(?:\s|$)/i.test(description))visual.append(make('p','premium-description',description.slice(0,isRestaurant?170:600)));
     const open=make('a','premium-open','Read at '+card.name+' ↗');open.href=sourceURL(row.url);open.target='_blank';open.rel='noopener noreferrer';visual.append(open);
     const itemActions=make('div');mountCardActions(itemActions,{id:card.id+'-item-'+hash(row.url),name:row.title,category:card.category,url:row.url,route:'/?card='+card.id+'&topic='+encodeURIComponent(query)+'&item='+hash(row.url)});visual.append(itemActions);
     count.textContent=(selected+1)+' / '+rows.length;previous.disabled=selected===0;next.disabled=selected===rows.length-1;
    }
-   previous.addEventListener('click',()=>{selected--;show()});next.addEventListener('click',()=>{selected++;show()});content.append(visual,nav);show();
-  }catch{if(request===serial){content.replaceChildren();state.textContent=card.name+' search is unavailable right now. Retry or use the original source above.'}}
+   previous.addEventListener('click',()=>{selected--;show()});next.addEventListener('click',()=>{selected++;show()});if(isRestaurant)content.append(visual);else content.append(visual,nav);show();
+  }catch{if(request===serial){content.replaceChildren();if(siteActions&&isRestaurant)article.insertBefore(siteActions,article.querySelector('.premium-tools'));state.textContent=card.name+' search is unavailable right now. Retry or use the original source above.'}}
   finally{if(request===serial)article.removeAttribute('aria-busy')}
  }
  article.addEventListener('oracle:activate',()=>{if(!rotating&&!loaded)void run()});

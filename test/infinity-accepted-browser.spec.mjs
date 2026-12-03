@@ -72,9 +72,14 @@ test('unexpected source receipts never appear as successful product results',asy
 test('all 116 accepted brands remain reachable in the real carousel',async({page})=>{
  await page.goto(base+'/',{waitUntil:'domcontentloaded'});
  await expect(page.locator('.iac-card[data-infinity-accepted="true"]')).toHaveCount(116);
+ await expect(page.locator('#oracleCardChooser option[value^="source-durable-"]')).toHaveCount(0);
+ await page.locator('#infinityCarouselRails .icr-brand-library summary').click();
  await expect(page.locator('#oracleCardChooser option[value^="source-durable-"]')).toHaveCount(116);
  await page.locator('#oracleCardInventory').click();await page.locator('#oracleCardChooser').selectOption('source-durable-fisher-space-pen');
  await expect(page.locator('#oracleCardStage').getByRole('heading',{name:'Fisher Space Pen',exact:true})).toBeVisible();
+ await page.locator('#infinityCarouselRails .icr-brand-library summary').click();
+ await expect(page.locator('#oracleCardChooser option[value^="source-durable-"]')).toHaveCount(0);
+ await expect(page.locator('#oracleCardStage .iac-card')).toHaveCount(0);
 });
 test('held sources keep verification status and never request automated reads',async({page})=>{
  let requests=0;await page.route(endpoint,r=>{requests++;return r.abort()});
