@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
-import {captureBitContext,resolveBitContext,githubIteration,deliverBitCredit,retryBitCredits} from '../workers/infinity-brain-clock/iteration-credit.mjs';
+import {captureBitContext,captureSubmittedBitContext,resolveBitContext,githubIteration,deliverBitCredit,retryBitCredits} from '../workers/infinity-brain-clock/iteration-credit.mjs';
 import {bitCreditSchema,bitCreditStatement,validateBitCredit} from '../workers/unified-wallet/bubble-bit-credit.mjs';
 import wallet from '../workers/unified-wallet/worker.js';
 
@@ -20,6 +20,33 @@ test('context proof is server stored, owner/session bound, expiring and recipien
  assert.equal(await resolveBitContext(s,env,{bitContext:{...c,id:'ctx_forged_123456'},sessionId:c.sessionId}),null);
  const row=s.data.get('bit-context:'+c.id);row.expiresAt=0;
  assert.equal(await resolveBitContext(s,env,{bitContext:c,sessionId:c.sessionId}),null);
+});
+test('context pins the authenticated customer at submission and rejects reused criteria for a different engineering request',async()=>{
+ const s=storage(),user='another_customer';
+ const walletToken='sq_'+'z'.repeat(43);
+ const e={...env,BOT_WALLET:{fetch:async(url,init)=>{
+  assert.match(url,/\/v1\/wallet\/identity$/);assert.equal(init.headers.Authorization,'Bearer '+walletToken);
+  return Response.json({ok:true,user:{id:user}});
+ }}};
+ const c=await captureBitContext(s,e,{sessionId:'conversation_123',query:'Repair the actual requested source',walletToken});
+ await s.put('bot-work-recipient',{userId:'changed_later'});
+ const body={bitContext:c,sessionId:c.sessionId,action:'assist',request:'Repair the actual requested source',userId:'attacker'};
+ assert.equal((await resolveBitContext(s,e,body)).userId,user);
+ assert.equal(await resolveBitContext(s,e,{...body,request:'A different invented task'}),null);
+ assert.equal(await captureBitContext(s,{...e,BOT_WALLET:{fetch:async()=>Response.json({ok:false},{status:401})}},{sessionId:'conversation_123',query:'Do work',walletToken}),null);
+});
+test('production context requires a saved user turn and a verified customer token, and replays retain the original deadline',async()=>{
+ const s=storage(),messageId='12345678-1234-4234-8234-123456789abc',walletToken='sq_'+'z'.repeat(43),at=Date.now()-10000;
+ let row={id:messageId,text:'Read the actual submitted source',at};
+ const e={...env,WORK_DB:{prepare(sql){assert.match(sql,/m.role='user'/);return {bind(...args){assert.deepEqual(args,[env.WRITER_OWNER_HASH,'conversation_123',messageId]);return {async first(){return row}}}}}},BOT_WALLET:{fetch:async()=>Response.json({ok:true,user:{id:'customer_456'}})}};
+ const body={sessionId:'conversation_123',submittedMessageId:messageId,walletToken,query:'Untrusted replacement query'};
+ const proof=await captureSubmittedBitContext(s,e,body);
+ const first=await resolveBitContext(s,e,{...body,bitContext:proof});assert.equal(first.userId,'customer_456');assert.equal(first.goal,row.text);assert.equal(first.expiresAt,at+30*60*1000);
+ const again=await captureSubmittedBitContext(s,e,body);assert.equal(again.id,proof.id);
+ assert.equal((await s.get('bit-context:'+again.id)).expiresAt,first.expiresAt);
+ assert.equal(await resolveBitContext(s,e,{...body,submittedMessageId:'a'.repeat(36),bitContext:proof}),null);
+ assert.equal(await captureSubmittedBitContext(s,e,{...body,walletToken:undefined}),null);
+ row=null;assert.equal(await captureSubmittedBitContext(s,e,body),null);
 });
 test('real read, commit and test results produce distinct stable receipts, dispatch never becomes a test',async()=>{
  const s=storage(),ctx=await context(s);
@@ -87,4 +114,21 @@ test('alarm retries retain pending work on an outage and save a per-receipt proo
  assert.equal((await s.get('bit-credit-proof:'+iteration.receipt.id)).status,'credited');
  assert.equal((await s.get(recordKey)).receipts.length,1);
  assert.equal([...s.data].filter(([key])=>key.startsWith('bit-credit-retry:')).length,0);
+});
+
+test('credit context rejects unrelated same-session request',async()=>{
+ const s=storage();
+ const query='Repair Bubbles chat';
+ const c=await captureBitContext(s,env,{
+  sessionId:'conversation_123',query
+ });
+ const unrelated=await resolveBitContext(s,env,{
+  bitContext:c,
+  sessionId:c.sessionId,
+  requestId,
+  action:'assist',
+  request:'Build an unrelated application'
+ });
+ assert.equal(unrelated,null,
+  'Unrelated requests must not inherit old credit provenance');
 });
