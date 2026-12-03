@@ -26,7 +26,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: bubbles-semantic-tools-deploy
+  group: ${{ github.event_name == 'pull_request' && format('wallet-settlement-test-{0}', github.run_id) || 'unified-wallet-production' }}
   cancel-in-progress: false
 jobs:
   deploy:
