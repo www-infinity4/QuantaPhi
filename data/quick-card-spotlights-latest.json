@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-03T21:21:40.302388Z",
+  "checked_at": "2026-12-03T22:23:41.829086Z",
   "cards": {
     "pepe-brooke": {
       "schema_version": 1,
@@ -322,30 +322,70 @@
     },
     "topps": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "beckett": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "christies": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "shoplc-premium": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": [
+        {
+          "url": "https://www.shoplc.com/products/certified-appraised-rhapsody-950-platinum-aaaa-padparadscha-sapphire-diamond-e-f-vs2-1-22-cts-double-halo-ring-size-7-0-7-g-2-50-ctw",
+          "image": "https://www.shoplc.com/cdn/shop/files/7960491.jpg?v=1776459147&width=1200",
+          "title": "Certified & Appraised Rhapsody 950 Platinum AAAA Padparadscha Sapphire, Diamond (E-F, VS2) (1.22 cts) Double Halo Ring (Size 7.0) (7 g) 2.50 ctw",
+          "kind": "product",
+          "description": "",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
+          "category": "Shopping",
+          "offer": null
+        },
+        {
+          "url": "https://www.shoplc.com/products/chairman-vault-collection-rhapsody-950-platinum-aaaa-santa-maria-aquamarine-diamond-ef-vs-ring-size-7-0-8-85-g-6-95-ctw",
+          "image": "https://www.shoplc.com/cdn/shop/files/8744441.jpg?v=1789945085&width=1200",
+          "title": "Chairman Vault Collection Rhapsody 950 Platinum AAAA Santa Maria Aquamarine, Diamond (EF-VS) Ring (Size 7.0) (8.85 g) 6.95 ctw",
+          "kind": "product",
+          "description": "",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
+          "category": "Shopping",
+          "offer": null
+        },
+        {
+          "url": "https://www.shoplc.com/products/chairman-vault-collection-rhapsody-aaaa-santa-maria-aquamarine-and-diamond-ef-vs-7-15-ctw-ring-in-950-platinum-size-7-0-9-00-grams",
+          "image": "https://www.shoplc.com/cdn/shop/files/8744471.jpg?v=1794329674&width=1200",
+          "title": "Chairman Vault Collection Rhapsody AAAA Santa Maria Aquamarine and Diamond EF-VS 7.15 ctw Ring in 950 Platinum (Size 7.0) 9.00 Grams",
+          "kind": "product",
+          "description": "",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
+          "category": "Shopping",
+          "offer": null
+        },
+        {
+          "url": "https://www.shoplc.com/products/chairman-vault-collection-rhapsody-aaaa-santa-maria-aquamarine-and-diamond-ef-vs-7-50-ctw-ring-in-950-platinum-size-7-0-13-97-grams",
+          "image": "https://www.shoplc.com/cdn/shop/files/8744469.jpg?v=1794329670&width=1200",
+          "title": "Chairman Vault Collection Rhapsody AAAA Santa Maria Aquamarine and Diamond EF-VS 7.50 ctw Ring in 950 Platinum (Size 7.0) 13.97 Grams",
+          "kind": "product",
+          "description": "",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
+          "category": "Shopping",
+          "offer": null
+        },
         {
           "url": "https://www.shoplc.com/products/certified-appraised-chairmans-signature-collection-rhapsody-950-platinum-aaaa-tanzanite-and-e-f-vs-diamond-ring-size-7-0-27-50-grams-20-10-ctw",
           "image": "https://www.shoplc.com/cdn/shop/files/7769316.jpg?v=1776457977&width=1200",
           "title": "Certified & Appraised Chairman's Signature Collection Rhapsody 950 Platinum AAAA Tanzanite and E-F VS Diamond Ring (Size 7.0) 27.50 Grams 20.10 ctw",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Shopping",
           "offer": null
         },
@@ -355,7 +395,7 @@
           "title": "Chairman Vault Collection Certified & Appraised Rhapsody 950 Platinum AAAA Tanzanite and E-F VS Diamond Earrings 24.30 Grams 18.65 ctw",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Shopping",
           "offer": null
         },
@@ -365,7 +405,7 @@
           "title": "Chairman Vault Collection Certified & Appraised Rhapsody 950 Platinum AAAA Tanzanite (24.26 cts), Diamond (E-F, VS) (2.89 cts) Ring (Size 7.0) (20.20 g) 27.15 ctw",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Shopping",
           "offer": null
         },
@@ -375,47 +415,7 @@
           "title": "Chairman Vault Collection Certified & Appraised Rhapsody 950 Platinum AAAA Tanzanite and E-F VS Diamond Earrings 37.15 Grams 25.47 ctw",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
-          "category": "Shopping",
-          "offer": null
-        },
-        {
-          "url": "https://www.shoplc.com/products/chairman-s-vault-certified-appraised-rhapsody-950-platinum-aaaa-paraiba-tourmaline-diamond-e-f-vs-1-06-cts-ring-size-7-0-9-25-g-2-75-ctw",
-          "image": "https://www.shoplc.com/cdn/shop/files/7860209.jpg?v=1776458713&width=1200",
-          "title": "Chairman’s Vault Certified & Appraised Rhapsody 950 Platinum AAAA Paraiba Tourmaline, Diamond (E-F, VS) (1.06 cts) Ring (Size 7.0) (9.25 g) 2.75 ctw",
-          "kind": "product",
-          "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
-          "category": "Shopping",
-          "offer": null
-        },
-        {
-          "url": "https://www.shoplc.com/products/chairman-s-vault-certified-appraised-rhapsody-950-platinum-aaaa-paraiba-tourmaline-diamond-e-f-vs-1-49-cts-ring-size-7-0-10-80-g-3-85-ctw",
-          "image": "https://www.shoplc.com/cdn/shop/files/7860215.jpg?v=1776458697&width=1200",
-          "title": "Chairman’s Vault Certified & Appraised Rhapsody 950 Platinum AAAA Paraiba Tourmaline, Diamond (E-F, VS) (1.49 cts) Ring (Size 7.0) (10.80 g) 3.85 ctw",
-          "kind": "product",
-          "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
-          "category": "Shopping",
-          "offer": null
-        },
-        {
-          "url": "https://www.shoplc.com/products/chairman-s-vault-certified-appraised-rhapsody-950-platinum-aaaa-paraiba-tourmaline-diamond-e-f-vs-1-05-cts-ring-size-7-0-11-25-g-3-50-ctw",
-          "image": "https://www.shoplc.com/cdn/shop/files/7860221.jpg?v=1776458688&width=1200",
-          "title": "Chairman’s Vault Certified & Appraised Rhapsody 950 Platinum AAAA Paraiba Tourmaline, Diamond (E-F, VS) (1.05 cts) Ring (Size 7.0) (11.25 g) 3.50 ctw",
-          "kind": "product",
-          "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
-          "category": "Shopping",
-          "offer": null
-        },
-        {
-          "url": "https://www.shoplc.com/products/chairman-s-vault-certified-appraised-rhapsody-950-platinum-aaaa-paraiba-tourmaline-diamond-e-f-vs-1-26-cts-ring-size-7-0-12-85-g-4-35-ctw",
-          "image": "https://www.shoplc.com/cdn/shop/files/7860220.jpg?v=1776458695&width=1200",
-          "title": "Chairman’s Vault Certified & Appraised Rhapsody 950 Platinum AAAA Paraiba Tourmaline, Diamond (E-F, VS) (1.26 cts) Ring (Size 7.0) (12.85 g) 4.35 ctw",
-          "kind": "product",
-          "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Shopping",
           "offer": null
         }
@@ -423,32 +423,32 @@
     },
     "kohls-coupons": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T16:27:33.511432Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "honda-vehicles": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T16:27:33.511432Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "oakley-meta": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T16:27:33.511432Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "gmc-trucks": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T16:27:33.511432Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "gmc-sierra-2026": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T16:27:33.511432Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "gmc-denali-2026": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T16:27:33.511432Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "carhartt-shop": {
@@ -2062,7 +2062,7 @@
     },
     "denver-casa-bonita": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T16:27:33.511432Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": [
         {
           "url": "https://www.casabonitadenver.com/",
@@ -2070,7 +2070,7 @@
           "title": "Casa Bonita",
           "kind": "website",
           "description": "The Greatest Restaurant in the World!",
-          "checked_at": "2026-12-03T16:27:33.511432Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Restaurants"
         },
         {
@@ -2079,7 +2079,7 @@
           "title": "Shop Our Official Merchandise",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T16:27:33.511432Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Restaurants"
         },
         {
@@ -2088,7 +2088,7 @@
           "title": "View Our Menu",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T16:27:33.511432Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Restaurants"
         },
         {
@@ -2097,7 +2097,7 @@
           "title": "Prepare For Your Visit",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T16:27:33.511432Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Restaurants"
         },
         {
@@ -6328,12 +6328,12 @@
     },
     "durable-hydro-flask": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "durable-therm-a-rest": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": [
         {
           "url": "https://cascadedesigns.com/blogs/thermarest-gear/ultimate-guide-sleeping-pads",
@@ -6341,7 +6341,7 @@
           "title": "THE ULTIMATE GUIDE TO THERM-A-REST SLEEPING PADS",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6350,7 +6350,7 @@
           "title": "THE ULTIMATE GUIDE TO THERM-A-REST SLEEPING BAGS",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6359,7 +6359,7 @@
           "title": "THE ULTIMATE GUIDE TO THERM-A-REST PILLOWS",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6368,7 +6368,7 @@
           "title": "Therm-a-Rest® - Sleeping Pads, Bags & Outdoor Comfort Gear | Cascade Designs",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6377,7 +6377,7 @@
           "title": "NeoLoft™ Sleeping Pad - Regular",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "249.95",
@@ -6392,7 +6392,7 @@
           "title": "NeoLoft™ Sleeping Pad",
           "kind": "product",
           "description": "Merging the cutting-edge innovation of ultralight pads with the supreme comfort of car camping pads, the NeoLoft air pad takes backpacking comfort to a whole new level.",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "249.95",
@@ -6407,7 +6407,7 @@
           "title": "Synergy™ Luxe Sheets - 30\" Coupler - 30 Inch Coupler",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "57.89",
@@ -6422,7 +6422,7 @@
           "title": "Synergy™ Luxe Sheets - 30\" Coupler",
           "kind": "product",
           "description": "Add an exceptional next-to-skin comfort boost for quilt-based sleep systems.",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "57.89",
@@ -6435,7 +6435,7 @@
     },
     "durable-msr-mountain-safety-research": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": [
         {
           "url": "https://cascadedesigns.com/blogs/msr-gear-guides/ultimate-guide-msr-tents",
@@ -6443,7 +6443,7 @@
           "title": "THE ULTIMATE GUIDE TO MSR TENTS",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6452,7 +6452,7 @@
           "title": "A GUIDE TO MSR BACKPACKING STOVES",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6461,7 +6461,7 @@
           "title": "MSR WATER TREATMENT GUIDE",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6470,7 +6470,7 @@
           "title": "THE ULTIMATE GUIDE TO MSR SNOWSHOES",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6479,7 +6479,7 @@
           "title": "Dromedary® Bags - 4 L",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "51.95",
@@ -6494,7 +6494,7 @@
           "title": "Dromedary® Bags - 6 L",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "59.95",
@@ -6509,7 +6509,7 @@
           "title": "Dromedary® Bags - 10 L",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": null
         },
@@ -6519,7 +6519,7 @@
           "title": "Dromedary® Bags",
           "kind": "product",
           "description": "Our burliest medium-to-large capacity water storage and delivery systems.",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "51.95",
@@ -6532,12 +6532,12 @@
     },
     "durable-coleman-classic-camp-stoves": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "durable-primus": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": [
         {
           "url": "https://primusequipment.com/collections/vandringsutrustning",
@@ -6545,7 +6545,7 @@
           "title": "Primusequipment.com - Ledande inom Friluftskök sedan 1892",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6554,7 +6554,7 @@
           "title": "Primusequipment.com - Ledande inom Friluftskök sedan 1892",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6563,7 +6563,7 @@
           "title": "Primusequipment.com - Ledande inom Friluftskök sedan 1892",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6572,7 +6572,7 @@
           "title": "Primusequipment.com - Ledande inom Friluftskök sedan 1892",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6581,7 +6581,7 @@
           "title": "Lite Ultra Stove System 1.2L",
           "kind": "product",
           "description": "Lite Ultra XL Stove System är ett kompakt stormkök för dig som rör dig snabbt och packar lätt. Med en 1,2-literskastrull och en totalvikt på endast 290 g (brännare + kastrull) passar det lika bra för solovandraren som för det lilla sällskapet. Minimalistisk de",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "1999.00",
@@ -6596,7 +6596,7 @@
           "title": "Basalt Insulated Food Bottle 1.5 L Stainless Steel",
           "kind": "product",
           "description": "Basalt Insulated Food Bottle 1.5 L är en robust termos i rostfritt stål för varma måltider långt hemifrån. Med Primus ThinCore vakuumisolering håller den maten varm i upp till 23 timmar eller kall i 51 timmar. Det stora plastfodrade locket fungerar även som sk",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "799.00",
@@ -6611,7 +6611,7 @@
           "title": "Moto Stove",
           "kind": "product",
           "description": "Moto Stove är ett kompakt och pålitligt campingkök med två brännare. Oavsett om du står parkerad med campervanen eller slagit läger på en campingplats gör det här köket det enkelt att laga god mat utan krångel. Lätt att använda, säkert att hantera och enkelt a",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "1699.00",
@@ -6639,7 +6639,7 @@
     },
     "durable-cascade-designs": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": [
         {
           "url": "https://cascadedesigns.com/pages/gift-guide",
@@ -6647,7 +6647,7 @@
           "title": "Cascade Designs, Inc.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6656,7 +6656,7 @@
           "title": "WE ARE HIRING!",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6665,7 +6665,7 @@
           "title": "OUR SUSTAINABILITY INITIATIVES",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6674,7 +6674,7 @@
           "title": "Cascade Designs, Inc.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems"
         },
         {
@@ -6683,7 +6683,7 @@
           "title": "Changing Poncho - Botanical / S/M",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "69.95",
@@ -6698,7 +6698,7 @@
           "title": "Changing Poncho - Botanical / L/XL",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "69.95",
@@ -6713,7 +6713,7 @@
           "title": "Changing Poncho - Retro Curve / S/M",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "69.95",
@@ -6728,7 +6728,7 @@
           "title": "Changing Poncho - Retro Curve / L/XL",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Tactical, Environmental & Transport Systems",
           "offer": {
             "price": "69.95",
@@ -6741,22 +6741,22 @@
     },
     "durable-montblanc": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "durable-lamy": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "durable-fisher-space-pen": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "durable-saddleback-leather": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": [
         {
           "url": "https://saddlebackleather.com/",
@@ -6764,7 +6764,7 @@
           "title": "They'll fight over it when you're dead. No breakable parts. 100 year warranty. Over engineered.",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering"
         },
         {
@@ -6773,7 +6773,7 @@
           "title": "10\" Convertible Crossbody in Tobacco, angled front view with buckled flap and strap",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering"
         },
         {
@@ -6782,7 +6782,7 @@
           "title": "10\" Convertible Crossbody in Tobacco, worn as a backpack by a woman in a denim jacket outdoors",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering"
         },
         {
@@ -6791,7 +6791,7 @@
           "title": "12\" Drawstring Backpack in Tobacco, worn by a woman watching two rhinos in the African bush",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering"
         },
         {
@@ -6800,7 +6800,7 @@
           "title": "10\" Convertible Crossbody - Black",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering",
           "offer": null
         },
@@ -6810,7 +6810,7 @@
           "title": "10\" Convertible Crossbody - Chestnut",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering",
           "offer": null
         },
@@ -6820,7 +6820,7 @@
           "title": "10\" Convertible Crossbody - Dark Coffee Brown",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering",
           "offer": {
             "price": "249.00",
@@ -6835,7 +6835,7 @@
           "title": "10\" Convertible Crossbody - Tobacco",
           "kind": "product",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering",
           "offer": {
             "price": "249.00",
@@ -6848,12 +6848,12 @@
     },
     "durable-tanner-goods": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "durable-fox-umbrellas": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": [
         {
           "url": "https://www.foxumbrellas.com/",
@@ -6861,7 +6861,7 @@
           "title": "www.foxumbrellas.com - MAKERS OF THE WORLD'S FINEST UMBRELLAS",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering"
         },
         {
@@ -6870,7 +6870,7 @@
           "title": "www.foxumbrellas.com - MAKERS OF THE WORLD'S FINEST UMBRELLAS",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering"
         },
         {
@@ -6879,7 +6879,7 @@
           "title": "www.foxumbrellas.com - MAKERS OF THE WORLD'S FINEST UMBRELLAS",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering"
         },
         {
@@ -6888,7 +6888,7 @@
           "title": "www.foxumbrellas.com - MAKERS OF THE WORLD'S FINEST UMBRELLAS",
           "kind": "website",
           "description": "",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering"
         },
         {
@@ -6897,7 +6897,7 @@
           "title": "GT29 Nickel Dragon Head (NEW 2026)",
           "kind": "product",
           "description": "This umbrella comes with a Nickel (Silver) Finish Dragon Head on a straight stem handle with Nickel Tip Cup, the umbrella is made on a 25\" Classic Fox Steel Tube Frame (brown tube with black ribs) with a Best Polyester cover/canopy. This umbrella also comes wi",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering",
           "offer": null
         },
@@ -6907,7 +6907,7 @@
           "title": "GT19S Brown Fox Head (NEW 2026)",
           "kind": "product",
           "description": "This umbrella comes with a Brown Finish Fox Head on a straight stem handle with Gilt Tip Cup, the umbrella is made on a 25\" Classic Fox Steel Tube Frame (brown tube with black ribs) with a Best Polyester cover/canopy. This umbrella also comes with a matching o",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering",
           "offer": {
             "price": "240.00",
@@ -6923,7 +6923,7 @@
           "title": "GT1 Hardwood (4 Handle Choices)",
           "kind": "product",
           "description": "This polished hardwood handle umbrella is available with a choice of four different polished hardwood handles. The handles available are Medium Brown, Dark Brown, Light Grained and Dark Grained. This umbrella is made on a 25\" Classic Fox Steel Tube Frame (brow",
-          "checked_at": "2026-12-03T15:24:54.417925Z",
+          "checked_at": "2026-12-03T22:23:41.829086Z",
           "category": "Materials, Lifestyle & Furniture Engineering",
           "offer": {
             "price": "157.00",
@@ -6937,7 +6937,7 @@
     },
     "durable-kaweco": {
       "schema_version": 1,
-      "attempted_at": "2026-12-03T15:24:54.417925Z",
+      "attempted_at": "2026-12-03T22:23:41.829086Z",
       "items": []
     },
     "durable-s-t-dupont": {
