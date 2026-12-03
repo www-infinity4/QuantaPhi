@@ -304,7 +304,7 @@ function mountBuilder(root) {
       positionPending = false;
       const launcher = document.querySelector('.ba-launcher');
       if (!launcher || launcher.hidden || !document.body.classList.contains('avatar-builder-viewing')) return;
-      const {width, height} = launcher.getBoundingClientRect();
+      const {width, height, left, top} = launcher.getBoundingClientRect();
       if (!width || !height) return;
       const right = Math.max(12, window.innerWidth - width - 12);
       const bottom = Math.max(12, window.innerHeight - height - 12);
@@ -315,13 +315,24 @@ function mountBuilder(root) {
       const overlap = ([x, y]) => controls.reduce((total, rect) =>
         total + Math.max(0, Math.min(x + width, rect.right) - Math.max(x, rect.left)) *
           Math.max(0, Math.min(y + height, rect.bottom) - Math.max(y, rect.top)), 0);
+      const dragged = launcher.style.left && launcher.style.top;
+      if (dragged && !overlap([left, top]) && left >= 0 && top >= 0 &&
+          left + width <= window.innerWidth && top + height <= window.innerHeight) return;
       const [x, y] = corners.reduce((best, corner) => overlap(corner) < overlap(best) ? corner : best);
-      launcher.style.setProperty('--av-orb-left', `${x}px`);
-      launcher.style.setProperty('--av-orb-top', `${y}px`);
+      if (dragged) {
+        launcher.style.left = `${x}px`;
+        launcher.style.top = `${y}px`;
+      } else {
+        launcher.style.setProperty('--av-orb-left', `${x}px`);
+        launcher.style.setProperty('--av-orb-top', `${y}px`);
+      }
     });
   }
   window.addEventListener('scroll', positionLauncher, {passive:true});
   window.addEventListener('resize', positionLauncher);
+  document.addEventListener('pointerup', event => {
+    if (event.target.closest('.ba-launcher')) positionLauncher();
+  });
   new MutationObserver(positionLauncher).observe(root, {subtree:true, childList:true, attributes:true});
   new MutationObserver(positionLauncher).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['hidden']});
   positionLauncher();

@@ -48,6 +48,18 @@ test('Bubbles chat remains accessible while the builder is visible', async ({pag
   }).toBe(true);
   await launcher.click();
   await expect(page.locator('.ba-panel textarea[aria-label="Message Bubbles"]')).toBeVisible();
+  await page.locator('.ba-close').click();
+  const latest = page.locator('#avatarBuilder .av-latest');
+  await latest.scrollIntoViewIfNeeded();
+  const target = await latest.boundingBox();
+  const orb = await launcher.boundingBox();
+  await page.mouse.move(orb.x + orb.width/2, orb.y + orb.height/2);
+  await page.mouse.down();
+  await page.mouse.move(target.x + target.width/2, target.y + target.height/2, {steps:5});
+  await page.mouse.up();
+  await expect.poll(() => page.evaluate(({x,y}) =>
+    Boolean(document.elementFromPoint(x,y)?.closest('#avatarBuilder .av-latest')),
+  {x:target.x+target.width/2,y:target.y+target.height/2})).toBe(true);
 });
 
 for (const width of [320, 360, 393, 1024]) {
