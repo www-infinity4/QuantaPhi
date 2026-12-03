@@ -2605,6 +2605,31 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  let failedTurn=false;
  try{
  if(spoken&&await consumeOwnerCodeFromChat(spoken,fromVoice))return;
+ // The owner's single star asks BUBBLES to drive a signed-in ChatGPT tab.
+ // ChatGPT (not Bubbles' own repository runner) decides which previous work to
+ // continue. The only browser submit permitted by this route is literal '*'.
+ if(spoken==='*'){
+  busy=true;send.disabled=true;
+  display(spoken,'you');clearSentComposer();
+  messages.push({role:'user',text:spoken});persistChat();
+  setOrbState('thinking');
+  let reply='Blocked: ChatGPT browser continuation was not verified.';
+  try{
+   if(embedded)throw Error('verified_owner_session_required');
+   const browser=await import('/bubbles-cloud-browser.mjs?v=20261025-chatgpt-star1');
+   reply=await browser.browserConversation('continue unfinished ChatGPT conversations',
+    {host:browserHome,ownerHeaders:verifiedOwnerHeaders});
+  }catch(error){
+   reply='Blocked: signed-in ChatGPT browser continuation unavailable ('+
+    String(error?.message||error).replace(/_/g,' ').slice(0,140)+'). No message or build was confirmed.';
+  }
+  display(reply,'ai');messages.push({role:'assistant',text:reply});
+  messages=messages.slice(-400);persistChat();
+  if(nativeOverlay&&fromVoice)nativeSpeechReply=reply.startsWith('Blocked')?'Blocked.':'Checking ChatGPT.';
+  else if(fromVoice&&config.voice&&!nativeOverlay)speakText(reply.startsWith('Blocked')?'Blocked.':'Checking ChatGPT.');
+  nativeSpeechPending=false;busy=false;send.disabled=false;setOrbState(voiceEnabled?'listening':'idle');drainVoiceTurns();
+  return;
+ }
  if(/^complete me ai(?:$|\s*[-–—:])/i.test(spoken)){
   if(embedded){status.textContent='Open Bubbles on QuantaPhi to use Complete Me AI.';return;}
   if(pendingImage||pendingImages.length){status.textContent='Complete Me AI uses a text brief. Your attachment is still in the composer.';return;}
@@ -2709,10 +2734,10 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
    aiConsult[1].toLowerCase()==='claude'?'claude_only':'gemini_first';
   await consultExternalAi(aiConsult[2],mode,fromVoice);return;
  }
- // An explicit short owner command (including '*') resumes existing saved work.
+ // An explicit short owner command resumes existing saved work.
  // Context and archived text NEVER grant new build permission. The existing
  // signed owner session and Brain eligibility gates still control dispatch.
- if(spoken==='*'||/^(?:continue|resume)(?:\s+(?:engineering|work))?(?:\s+please)?[.!]?$/i.test(spoken)){
+ if(/^(?:continue|resume)(?:\s+(?:engineering|work))?(?:\s+please)?[.!]?$/i.test(spoken)){
   display(spoken,'you');clearSentComposer();
   messages.push({role:'user',text:spoken});persistChat();
   busy=true;send.disabled=true;setOrbState('busy');
