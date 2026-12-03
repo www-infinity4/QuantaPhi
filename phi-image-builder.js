@@ -58,7 +58,7 @@ function layout(){
  const chooser=make('select','pi-build-type');chooser.id='pi-build-type';chooser.setAttribute('aria-label','Build Type');
  for(const entry of modes){const option=make('option','',entry.label);option.value=entry.label;chooser.append(option)}
  format.append(label,chooser);form.append(format);
- const references=section('2 · Add references','Optional. Use one image for the subject and another for the style.');const uploads=make('div','pi-file-area');
+ const references=section('Optional references','Add a subject image or style reference. Fix keeps the original uploads unchanged.');const uploads=make('div','pi-file-area');
  for(const [kind,title,subtitle,removeLabel] of [['source','Subject image','Upload JPG, PNG or WebP','Remove uploaded photo'],['design','Style reference','Optional second image','Remove style reference']]){
   const slot=make('div','pi-upload-slot');slot.append(input(kind,title,subtitle));const remove=make('button','pi-mode pi-remove',removeLabel);remove.type='button';remove.dataset.piAction='remove-'+kind;remove.hidden=true;slot.append(remove);uploads.append(slot);
  }
@@ -380,4 +380,3 @@ window.PhiImageBuilder={
  }
 };
 })();
-
