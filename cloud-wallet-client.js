@@ -149,7 +149,7 @@ const ready=PAID_ORIGINS.has(location.origin)?new Promise(resolve=>{
  };
  if(document.body)start();else document.addEventListener('DOMContentLoaded',start,{once:true});
 }):Promise.resolve();
-global.QuantaCloudConnection={ready,status:connectionStatus,hasCredential:()=>Boolean(findDeviceToken()),hasAccountProfile,recoverAccountProfileFromDevice,resolveDeviceToken,async authenticatedFetch(target,options={}){
+global.QuantaCloudConnection={ready,status:connectionStatus,hasCredential:()=>Boolean(findDeviceToken()),hasAccountProfile,recoverAccountProfileFromDevice,resolveDeviceToken,queueBitVoucher,retryBitVouchers,async authenticatedFetch(target,options={}){
  if(!findDeviceToken())await ready;
  if(!findDeviceToken())await recoverAccountProfileFromDevice();
  const url=new URL(target);
@@ -161,6 +161,47 @@ global.QuantaCloudConnection={ready,status:connectionStatus,hasCredential:()=>Bo
  const body=options.body&&typeof options.body==='object'?JSON.stringify(options.body):options.body;
  return fetch(target,{...options,body,headers:{...(options.headers||{}),'content-type':'application/json',authorization:'Bearer '+token}});
 }};
+const BIT_OUTBOX='infinity_pending_bit_vouchers_v2:';
+let bitDrainRunning=false;
+function pendingBitVouchers(){
+ const entries=[];
+ for(let i=0;i<localStorage.length;i++){
+  const key=localStorage.key(i)||'';if(!key.startsWith(BIT_OUTBOX))continue;
+  const entry=read(key,null);if(entry?.voucher?.packet?.receiptId)entries.push({key,...entry});
+ }
+ return entries.sort((a,b)=>(a.retryAfter||0)-(b.retryAfter||0)||a.key.localeCompare(b.key));
+}
+async function queueBitVoucher(voucher){
+ if(!/^bb_[a-f0-9]{64}$/.test(voucher?.packet?.receiptId||'')||!/^[a-f0-9]{64}$/.test(voucher?.signature||'')||JSON.stringify(voucher).length>3000)return;
+ const key=BIT_OUTBOX+voucher.packet.receiptId;
+ try{if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify({voucher,retryAfter:0,attempts:0}));}catch{return}
+ return retryBitVouchers();
+}
+async function retryBitVouchers(){
+ if(bitDrainRunning)return;bitDrainRunning=true;
+ try{
+  const token=findDeviceToken()||await resolveDeviceToken();if(!token)return;
+  for(const entry of pendingBitVouchers().filter(item=>(item.retryAfter||0)<=Date.now()).slice(0,5)){
+   let settled=false;
+   try{
+    const response=await fetch(ENDPOINT+'/v1/wallet/credit-voucher',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body:JSON.stringify(entry.voucher),signal:AbortSignal.timeout(8000)});
+    const proof=await response.json();
+    if(response.ok&&proof.ok===true&&proof.asset==='BUBBLE_BIT'&&proof.receiptId===entry.voucher.packet.receiptId&&/^bb_[a-f0-9]{64}$/.test(proof.creditId||'')&&proof.amount===1){
+     localStorage.removeItem(entry.key);settled=true;
+     global.dispatchEvent(new CustomEvent('bubbles:bit-credit',{detail:{receiptId:proof.creditId,amount:1}}));
+    }
+   }catch{/* Retry the remaining independent entitlements even during a partial outage. */}
+   if(!settled&&localStorage.getItem(entry.key)){
+    const attempts=Math.min(10,(entry.attempts||0)+1);
+    localStorage.setItem(entry.key,JSON.stringify({voucher:entry.voucher,attempts,retryAfter:Date.now()+Math.min(3600000,30000*2**(attempts-1))}));
+   }
+  }
+ }catch{/* Per-receipt keys survive storage and network outages without replacing other tabs' work. */}
+ finally{bitDrainRunning=false}
+}
+global.addEventListener?.('online',()=>void retryBitVouchers());
+if(typeof document!=='undefined')document.addEventListener?.('starquest:ledger-connected',()=>void retryBitVouchers());
+if(typeof setInterval==='function'&&typeof document!=='undefined')setInterval(()=>{if(document.visibilityState==='visible')void retryBitVouchers()},30000);
 function recoverWallet(force=false){
  if(!PAID_ORIGINS.has(location.origin)||(!force&&findDeviceToken()&&hasAccountProfile()))return false;
  try{

@@ -1,6 +1,6 @@
 import {attachTechnicalHandoff} from './technical-handoff.mjs';
 import {ownerContinuitySnapshot} from './continuity-snapshot.mjs';
-import {COLOR_MODEL,colorCoreProfile,colorCoreSystemPrompt,validateColorThoughtRequest,validateColorThoughtResponse} from './color-core.mjs';
+import {COLOR_MODEL,colorCoreProfile,colorCoreSystemPrompt,validateColorThoughtRequest,colorInferenceReceipt} from './color-core.mjs';
 import {scopedRepositoryJob} from './assigned-job-scope.mjs';
 import {extractAssignedColorTask,runColorHandoffs} from './color-handoff.mjs';
 import {pinnedPinkReview,pinkReviewHasActiveRepair,validatePinkSourceReceipt,completePinkReviewInContext,prioritizeReadOnlyPinkReviews,verifyPinkTestProvenance} from './source-review.mjs';
@@ -732,11 +732,8 @@ export class BrainClock extends DurableObject{
      {role:'user',content:JSON.stringify({job:{id:lease.jobId,repository:lease.repository},
        task:input.task,evidence:input.evidence})}
     ],max_tokens:1600,temperature:0.1});
-    const parsed=validateColorThoughtResponse(rawParsed,input.profile);
-    return Response.json({ok:true,status:'model_inference_completed',provider:input.profile.provider,
-     model:input.profile.model,color:input.profile.color,layers:input.profile.layers,
-     appendages:input.profile.appendages,toolRequestsAreNotExecution:true,
-     authorizedOperationsPerformed:false,...parsed});
+    return Response.json(colorInferenceReceipt(input.profile,rawParsed,
+     {provider:'cloudflare-workers-ai',model:COLOR_MODEL}));
    }
    // A single ticket can contain unrelated subjobs. Prevent a broad parent
    // request from silently becoming mandatory acceptance for each child.
@@ -1215,36 +1212,14 @@ export class BrainClock extends DurableObject{
     metadata.criteriaKey=record.bitContext?.criteriaKey;
     if(this.env.BUBBLE_BITS_ENABLED==='1'&&iteration.credit)metadata.bitCredit=iteration.credit;
    }
-   record.receipts.push(metadata);
-   // Persist pending credit before making a wallet request. A network failure
-   // leaves the packet available for exactly-once delivery on receipt readback.
-   const retryKey=metadata.bitCredit
-    ?'bit-credit-retry:0000000000000000:'+metadata.receipt.id:null;
-   if(retryKey){
-    try{
-     await this.ctx.storage.transaction(async tx=>{
-      await tx.put(key,record);
-      await tx.put(retryKey,{
-       recordKey:key,
-       receiptId:metadata.receipt.id,
-       retryAfter:0
-      });
-     });
-    }catch(error){
-     // Never persist an orphaned pending credit
-     // through the outer error handler.
-     delete metadata.bitCredit;
-     metadata.bit={
-      status:'context_unavailable',
-      amount:0,
-      reason:'credit_persistence_failed'
-     };
-     throw error;
-    }
-   }else{
-    await this.ctx.storage.put(key,record);
-   }
+   const next={...record,receipts:[...record.receipts,metadata]};
+   // Persist the receipt and retry outbox in one atomic durable multi-put.
+   // Do not mutate the caller's record before success: its error handler
+   // must not resurrect an orphan pending credit if the multi-put fails.
    if(metadata.bitCredit){
+    const retryKey='bit-credit-retry:0000000000000000:'+metadata.receipt.id;
+    await this.ctx.storage.put({[key]:next,[retryKey]:{recordKey:key,receiptId:metadata.receipt.id,retryAfter:0}});
+    record.receipts=next.receipts;
     const {deliverBitCredit}=await import('./iteration-credit.mjs');
     metadata.bit=await deliverBitCredit(this.env,{receipt:metadata.receipt,credit:metadata.bitCredit});
     await this.ctx.storage.put(key,record);
@@ -1252,6 +1227,9 @@ export class BrainClock extends DurableObject{
      await this.ctx.storage.put('bit-credit-proof:'+metadata.receipt.id,metadata.bit);
      await this.ctx.storage.delete(retryKey);
     }
+   }else{
+    await this.ctx.storage.put(key,next);
+    record.receipts=next.receipts;
    }
    await this.emit('bubbles','purple-pearl','direct GitHub receipt',repository+' · '+(metadata.status||metadata.action||'source inspected'),metadata.url);
   };
@@ -1323,8 +1301,8 @@ export class BrainClock extends DurableObject{
   }
   if(new URL(request.url).pathname==='/iteration/context'){
    if(this.env.BUBBLE_BITS_ENABLED!=='1')return Response.json({ok:true,bitContext:null});
-   const {captureBitContext}=await import('./iteration-credit.mjs');
-   return Response.json({ok:true,bitContext:await this.ctx.blockConcurrencyWhile(async()=>captureBitContext(this.ctx.storage,this.env,await request.json()))});
+   const {captureSubmittedBitContext}=await import('./iteration-credit.mjs');
+   return Response.json({ok:true,bitContext:await this.ctx.blockConcurrencyWhile(async()=>captureSubmittedBitContext(this.ctx.storage,this.env,await request.json()))});
   }
   if(new URL(request.url).pathname==='/github')return Response.json(await this.directGithub(await request.json()));
   if(new URL(request.url).pathname==='/quick-card-browser'){
@@ -1958,6 +1936,17 @@ export default{
  },
  async fetch(request,env){
   const path=new URL(request.url).pathname;
+  if(path==='/internal/gits-evidence'&&request.method==='POST'){
+   const key=request.headers.get('X-Bot-Work-Key')||'';
+   if(!env.BOT_WORK_SECRET||!key||await digest(key)!==await digest(env.BOT_WORK_SECRET))return output(request,{ok:false,error:'service_authorization_required'},401);
+   if(!env.GITHUB_TOKEN)return output(request,{ok:false,error:'github_verifier_unavailable'},503);
+   try{
+    const raw=await request.text();if(raw.length>1000)return output(request,{ok:false,error:'evidence_request_too_large'},413);
+    const input=JSON.parse(raw),{verifyCommitContribution}=await import('../unified-wallet/production-credit.mjs');
+    const evidence=await verifyCommitContribution(input,{GITS_GITHUB_TOKEN:env.GITHUB_TOKEN});
+    return output(request,{ok:true,repository:input.repository,sourceSha:input.sourceSha,evidence});
+   }catch{return output(request,{ok:false,error:'gits_evidence_pending'},503)}
+  }
   if(path==='/owner/bridge-work'&&request.method==='POST'){
    try{
     const claims=await authenticateOwnerBridge(request);
@@ -2161,10 +2150,10 @@ export default{
     const result=await conversationMemory(env.WORK_DB,env.WRITER_OWNER_HASH,body);
     // Proof is created only AFTER a successful authenticated context lookup.
     // Background sync/voice/session inventory never creates Bit context.
-    if(result.ok&&body.bitContext===true&&!body.mode&&env.BUBBLE_BITS_ENABLED==='1'){
+    if(result.ok&&body.bitContext===true&&!body.mode&&result.saved?.includes(body.submittedMessageId)&&env.BUBBLE_BITS_ENABLED==='1'){
      try{
       const response=await env.CLOCK.get(env.CLOCK.idFromName('infinity-main')).fetch('https://clock.internal/iteration/context',{
-       method:'POST',body:JSON.stringify({query:body.query,sessionId:body.sessionId})});
+       method:'POST',body:JSON.stringify({submittedMessageId:body.submittedMessageId,sessionId:body.sessionId,...(body.walletToken!==undefined?{walletToken:body.walletToken}:{})})});
       const proof=await response.json();if(response.ok&&proof.ok)result.bitContext=proof.bitContext;
      }catch{/* Context retrieval still succeeds when credit infrastructure is down. */}
     }
