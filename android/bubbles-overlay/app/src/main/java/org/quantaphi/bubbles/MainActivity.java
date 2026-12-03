@@ -25,6 +25,7 @@ import android.app.AlertDialog;
 public final class MainActivity extends Activity {
     private static final int OVERLAY_REQUEST = 61;
     private static final int TERMUX_PERMISSION_REQUEST = 68;
+    private static final int TERMUX_SETTINGS_PERMISSION_REQUEST = 69;
     private static final int PERMISSIONS_REQUEST = 62;
     private TextView state;
     private final android.os.Handler ui = new android.os.Handler(android.os.Looper.getMainLooper());
@@ -311,7 +312,7 @@ public final class MainActivity extends Activity {
                 state.setText("Bubbles has Android's Termux command permission. In Termux set allow-external-apps=true, then ask Bubbles: check termux.");
                 return;
             }
-            requestPermissions(new String[]{"com.termux.permission.RUN_COMMAND"}, 68);
+            requestPermissions(new String[]{TermuxProbe.PERMISSION}, TERMUX_SETTINGS_PERMISSION_REQUEST);
             state.setText("Android Termux command permission requested. Script execution still requires separate approval.");
         });
         advancedCapture.addView(termuxPermission);
@@ -806,7 +807,7 @@ public final class MainActivity extends Activity {
         }
         new AlertDialog.Builder(this)
             .setTitle("Test Python with Termux")
-            .setMessage("Run a fixed Python 2 + 2 diagnostic in the real Termux app? No packages will be installed. Below 16 MiB free, no test file is created. Otherwise the one temporary test directory is removed after execution. Python, projects and credentials stay intact.")
+            .setMessage("Run a fixed Python 2 + 2 diagnostic in the real Termux app? No packages will be installed. Below 16 MiB free, no test file is created. Otherwise the one temporary test directory is removed after execution. Python, projects and credentials stay intact.\n\n" + TermuxProbe.SCRIPT)
             .setNegativeButton("Cancel", (dialog, which) -> { TermuxProbe.cancel(this); state.setText("Python test cancelled."); })
             .setPositiveButton("Test Python", (dialog, which) -> state.setText(TermuxProbe.run(this)))
             .show();
@@ -1035,6 +1036,12 @@ public final class MainActivity extends Activity {
 
     @Override public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] results) {
         super.onRequestPermissionsResult(requestCode, permissions, results);
+        if (requestCode == TERMUX_SETTINGS_PERMISSION_REQUEST) {
+            state.setText(TermuxProbe.permitted(this)
+                ? "Termux command permission granted. Each command still requires separate approval."
+                : "Termux command permission not granted. Nothing was run.");
+            return;
+        }
         if (requestCode == TERMUX_PERMISSION_REQUEST) {
             if (TermuxProbe.permitted(this)) ui.post(this::offerTermuxPythonProbe);
             else state.setText("Termux command permission not granted. Nothing was run. Check Bubbles Additional permissions.");
@@ -1056,5 +1063,3 @@ public final class MainActivity extends Activity {
         }
     }
 }
-
-

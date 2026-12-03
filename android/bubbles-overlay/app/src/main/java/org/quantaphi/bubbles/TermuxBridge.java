@@ -3,7 +3,7 @@ package org.quantaphi.bubbles;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
-import android.content.pm.PackageManager;
+import android.net.Uri;
 import android.os.Build;
 import java.util.Locale;
 import java.util.concurrent.atomic.AtomicInteger;
@@ -17,15 +17,15 @@ final class TermuxBridge {
     private TermuxBridge() {}
 
     static boolean installed(Context context) {
-        return context.getPackageManager().getLaunchIntentForPackage(PACKAGE) != null;
+        return TermuxProbe.installed(context);
     }
 
     static boolean permitted(Context context) {
-        return context.checkSelfPermission("com.termux.permission.RUN_COMMAND") == PackageManager.PERMISSION_GRANTED;
+        return TermuxProbe.permitted(context);
     }
 
     /** A dispatch receipt does NOT establish completion; TermuxResultReceiver reports completion. */
-    static String run(Context context, String requestId, String language, String code) {
+    static String run(Context context, String requestId, String callbackUri, String language, String code) {
         if (!requestId.matches("[0-9a-fA-F-]{36}")) return "Invalid command identifier; nothing was executed.";
         if (!installed(context)) return "Termux is not installed on this phone. No code was executed.";
         if (!permitted(context)) return "Android has not granted Bubbles the one-time Termux RUN_COMMAND permission. Open Bubbles settings and choose Allow Termux commands.";
@@ -45,7 +45,7 @@ final class TermuxBridge {
             return "Code must contain 1 to 7000 characters.";
         int id = NEXT.incrementAndGet();
         Intent callback = new Intent(context, TermuxResultReceiver.class)
-            .setAction(TermuxResultReceiver.ACTION).putExtra("bubbles_request_id", requestId)
+            .setAction(TermuxResultReceiver.ACTION).setData(Uri.parse(callbackUri))
             .putExtra("bubbles_language", name);
         PendingIntent pending = PendingIntent.getBroadcast(context, id, callback,
             PendingIntent.FLAG_ONE_SHOT | (Build.VERSION.SDK_INT >= 31 ? PendingIntent.FLAG_MUTABLE : 0));

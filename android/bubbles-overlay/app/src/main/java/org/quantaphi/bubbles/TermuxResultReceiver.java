@@ -17,8 +17,8 @@ public final class TermuxResultReceiver extends BroadcastReceiver {
     }
     @Override public void onReceive(Context context, Intent intent) {
         if (intent == null || !ACTION.equals(intent.getAction())) return;
-        String id = intent.getStringExtra("bubbles_request_id");
-        if (id == null || !id.matches("[0-9a-fA-F-]{36}")) return;
+        String callback = intent.getDataString();
+        if (callback == null) return;
         Bundle result = intent.getBundleExtra("result");
         String report;
         if (result == null) report = "Termux returned no execution evidence. Do not treat this as success.";
@@ -26,13 +26,13 @@ public final class TermuxResultReceiver extends BroadcastReceiver {
             int exit = result.getInt("exitCode", -999), err = result.getInt("err", -999);
             String out = safe(result.getString("stdout", ""));
             String stderr = safe(result.getString("stderr", ""));
-            report = "Termux " + safe(intent.getStringExtra("bubbles_language"))
-                + " completed: exit code " + exit + ", service code " + err
-                + (out.isEmpty() ? "" : "\\nOutput:\\n" + out)
-                + (stderr.isEmpty() ? "" : "\\nError output:\\n" + stderr)
-                + (result.getString("errmsg", "").isEmpty() ? "" : "\\nTermux error: " + safe(result.getString("errmsg", "")));
+            report = (result.containsKey("exitCode") ? "Termux exit code " + exit : "Termux returned no exit code; completion unverified")
+                + ", service code " + err
+                + (out.isEmpty() ? "" : "\nOutput:\n" + out)
+                + (stderr.isEmpty() ? "" : "\nError output:\n" + stderr)
+                + (result.getString("errmsg", "").isEmpty() ? "" : "\nTermux error: " + safe(result.getString("errmsg", "")));
         }
-        BrainNotes.prefs(context).edit().putString("last_termux_receipt", report).apply();
-        FloatingOracleWindow.onTermuxResult(id, report);
+        if (FloatingOracleWindow.onTermuxResult(callback, report))
+            BrainNotes.prefs(context).edit().putString("last_termux_receipt", report).apply();
     }
 }

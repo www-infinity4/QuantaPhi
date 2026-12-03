@@ -185,8 +185,8 @@ function runNativeTermux(language,code){
  return new Promise((resolve,reject)=>{
   const id=crypto.randomUUID();
   const timeout=setTimeout(()=>{if(nativeTermuxRequest?.id===id){
-   nativeTermuxRequest=null;reject(Error('Termux did not return a verified result in 100 seconds'));
-  }},100000);
+   nativeTermuxRequest=null;reject(Error('Termux did not return a verified result in time'));
+  }},190000);
   nativeTermuxRequest={id,language,code,taken:false,
    resolve(value){clearTimeout(timeout);resolve(value)},
    reject(error){clearTimeout(timeout);reject(error)}};
@@ -2761,7 +2761,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  }
  // Keep the existing Bubbles chat. A typed command on Android requests a
  // native confirmation dialog, not a second chat or remote Linux sandbox.
- if(nativeOverlay && /^(?:bubbles[, ]+)?(?:please\s+)?(?:(?:test|check|verify)(?:\s+the)?\s+(?:python(?:\s+(?:in|with))?\s+termux|python|termux(?:\s+python)?)|(?:run|start|try)(?:\s+a)?\s+python\s+(?:test|diagnostic)|(?:does\s+python\s+work|is\s+python\s+(?:working|ready))(?:\s+in\s+termux)?)[.!?]*$/i.test(spoken)){
+ if(nativeOverlay && /^(?:bubbles[, ]+)?(?:please\s+)?(?:(?:test|check|verify)(?:\s+the)?\s+(?:python(?:\s+(?:in|with))?\s+termux|python|termux\s+python)|(?:run|start|try)(?:\s+a)?\s+python\s+(?:test|diagnostic)|(?:does\s+python\s+work|is\s+python\s+(?:working|ready))(?:\s+in\s+termux)?)[.!?]*$/i.test(spoken)){
   display(spoken,'you');clearSentComposer();
   messages.push({role:'user',text:spoken});
   nativeTermuxProbeRequests.push({action:'probe'});
@@ -2775,7 +2775,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  if(termux){
   busy=true;send.disabled=true;display(spoken,'you');clearSentComposer();
   let answer;
-  try{answer=await runNativeTermux(termux.language,termux.code);}
+  try{await verifiedOwnerHeaders();answer=await runNativeTermux(termux.language,termux.code);}
   catch(error){answer='Termux result unverified: '+String(error?.message||error).slice(0,180);}
   display(answer,'ai');messages.push({role:'user',text:spoken},{role:'assistant',text:answer});
   messages=messages.slice(-400);persistChat();status.textContent=answer.slice(0,220);

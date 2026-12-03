@@ -38,16 +38,18 @@ final class FloatingOracleWindow {
     private AlertDialog termuxDialog;
     private boolean termuxBusy;
     private String pendingTermuxId;
+    private final TermuxRequestState termuxRequest = new TermuxRequestState();
     /** Called from the private broadcast receiver with real Termux exit/output evidence. */
-    static void onTermuxResult(String id, String result) {
+    static boolean onTermuxResult(String callback, String result) {
         FloatingOracleWindow current = termuxWindow;
-        if (current != null) current.ui.post(() -> {
-            if (current == termuxWindow && id.equals(current.pendingTermuxId))
-                current.finishTermuxRequest(id, result);
-        });
+        if (current == null || !current.termuxRequest.accept(callback, android.os.SystemClock.elapsedRealtime())) return false;
+        current.finishTermuxRequest(current.pendingTermuxId, result);
+        return true;
     }
     private void finishTermuxRequest(String id, String receipt) {
         if (!id.equals(pendingTermuxId)) return;
+        termuxRequest.clear();
+        if (termuxDialog != null) { termuxDialog.dismiss(); termuxDialog = null; }
         pendingTermuxId = null;
         termuxBusy = false;
         if (websiteReady && trustedChat(website)) {
@@ -455,6 +457,10 @@ final class FloatingOracleWindow {
                     return true;
                 }
                 @Override public void onPageStarted(WebView view, String url, android.graphics.Bitmap favicon) {
+                    if (termuxDialog != null) { termuxDialog.dismiss(); termuxDialog = null; }
+                    termuxRequest.clear();
+                    pendingTermuxId = null;
+                    termuxBusy = false;
                     denyLivePermission();
                     service.releaseLiveMicrophone();
                     livePage = false;
@@ -938,15 +944,21 @@ final class FloatingOracleWindow {
                             || code.trim().isEmpty() || code.length() > 7000) return;
                     pendingTermuxId = id;
                     termuxBusy = true;
-                    String preview = code.length() > 650 ? code.substring(0, 650) + "\\n[more code omitted]" : code;
+                    String callback = "quantaphi-termux://result/" + java.util.UUID.randomUUID();
+                    termuxRequest.begin(id, callback, android.os.SystemClock.elapsedRealtime() + 90000L);
                     termuxDialog = new AlertDialog.Builder(service,
                             android.R.style.Theme_Material_Light_Dialog_Alert)
                         .setTitle("Run " + language + " in Termux?")
-                        .setMessage("This runs code on your PHONE, not Cloudflare. Review the owner's explicit script before approving.\\n\\n" + preview)
+                        .setMessage("This runs code on your PHONE, not Cloudflare. Review the owner's explicit script before approving.\n\n" + code)
                         .setNegativeButton("Cancel", (dialog, which) ->
                             finishTermuxRequest(id, "Termux command cancelled by owner. Nothing was executed."))
                         .setPositiveButton("Run once", (dialog, which) -> {
-                            String problem = TermuxBridge.run(service, id, language, code);
+                            if (!websiteReady || !trustedChat(website)
+                                    || !termuxRequest.approve(id, android.os.SystemClock.elapsedRealtime())) {
+                                finishTermuxRequest(id, "Termux approval expired. Nothing was executed.");
+                                return;
+                            }
+                            String problem = TermuxBridge.run(service, id, callback, language, code);
                             if (problem != null) {
                                 finishTermuxRequest(id, problem);
                                 return;
@@ -963,7 +975,12 @@ final class FloatingOracleWindow {
                     termuxDialog.setOnCancelListener(dialog ->
                         finishTermuxRequest(id, "Termux permission dialog dismissed. Nothing was executed."));
                     termuxDialog.show();
+                    ui.postDelayed(() -> {
+                        if (id.equals(pendingTermuxId) && termuxDialog != null && termuxDialog.isShowing())
+                            finishTermuxRequest(id, "Termux approval expired. Nothing was executed.");
+                    }, 90000L);
                 } catch (Exception error) {
+                    termuxRequest.clear();
                     termuxBusy = false;
                     pendingTermuxId = null;
                     if (status != null) status.setText("Termux command approval could not open: " + error.getClass().getSimpleName());
@@ -1043,6 +1060,7 @@ final class FloatingOracleWindow {
         ui.removeCallbacks(update);
         gptWork.shutdownNow();
         if (termuxDialog != null) { termuxDialog.dismiss(); termuxDialog = null; }
+        termuxRequest.clear();
         pendingTermuxId = null;
         termuxBusy = false;
         if (termuxWindow == this) termuxWindow = null;
