@@ -13,9 +13,13 @@ test('standalone Bubbles loads wallet and verified Robot Brain ahead of chat',()
 });
 test('work is routed only for explicit requests outside embedded mode',()=>{
  assert.match(js,/function isOwnerWorkRequest\(text\)/);
- assert.match(js,/if\(!embedded&&isOwnerWorkRequest\(request\)\)/);
- assert.match(js,/submitWork\(request,'explicit-user-command'\)/);
- assert.match(js,/window\.QuantaBrainOwner\?await window\.QuantaBrainOwner\.ready/);
+ assert.match(js,/if\(!embedded&&\(isOwnerWorkRequest\(request\)\|\|neuralCoding&&requestsAgents\)\)/);
+ assert.match(js,/submitWork\(request,'explicit-user-command',imageWorkEvidence\)/);
+ const ownerConnect=js.match(/async function connectOwner\(\)\{[\s\S]*?\n\}\n\/\/ Provider OAuth changes/)?.[0]||'';
+ assert.match(ownerConnect,/if\(embedded\)return/);
+ assert.match(ownerConnect,/if\(window\.QuantaBrainOwner!==bridge\)return/);
+ assert.match(ownerConnect,/const headers=typeof bridge\.currentHeaders==='function'\?bridge\.currentHeaders\(\):waited/);
+ assert.match(ownerConnect,/if\(!headers\?\.Authorization\)return/);
 });
 
 test('the public /bubbles/ route loads the same authenticated Brain adapter as bubbles.html',()=>{
@@ -39,7 +43,9 @@ test('copies each user and assistant message in the shared Android/web chat',asy
  assert.ok(start>0&&end>start,'copy function must appear before display');
  const display=source.slice(end,source.indexOf('for(const item of messages)',end));
  assert.match(display,/row\.append\(copy\)/);
- assert.match(display,/line\.append\(row\)/);
+ assert.match(display,/actionMenu\.append\(actionSummary,row\)/);
+ assert.match(display,/line\.append\(actionMenu\)/);
+ assert.match(display,/const actionMenu=create\('details','ba-reply-actions'\)/);
  assert.match(display,/copyBubblesMessage\(text,bubble,copy\)/);
  const writes=[],status={},button={textContent:'Copy',isConnected:true};
  const sandbox={navigator:{clipboard:{writeText:async value=>writes.push(value)}},status,setTimeout(){}};

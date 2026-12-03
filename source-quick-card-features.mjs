@@ -48,7 +48,7 @@ function maps(root){
  });
 }
 function spotify(root){
- root.append(paragraph('Paste a public Spotify track, album, podcast or playlist link. Playback is handled by the official Spotify player; sign-in and full playback depend on Spotify. No credentials are collected here.'));
+ root.append(paragraph('Paste a public Spotify track, album, podcast or playlist link. Loading the player connects to Spotify and shares your IP address with Spotify. Playback and sign-in depend on Spotify. No credentials are collected here.'));
  const form=node('form','iqc-search');
  const label=node('label','', 'Spotify content link');
  const input=node('input');input.type='url';input.placeholder='https://open.spotify.com/playlist/…';input.required=true;input.maxLength=300;input.setAttribute('aria-label','Spotify content link');
@@ -96,12 +96,13 @@ function quickEdit(root){
  const canvas=node('canvas','iqc-editor-canvas');canvas.width=640;canvas.height=360;canvas.setAttribute('aria-label','Video editor preview');
  const status=paragraph('Select your own image or video to begin. Videos export without audio.');
  const exportButton=button('Export short video');
+ const cancelButton=button('Cancel export');cancelButton.disabled=true;
  exportButton.disabled=true;
  const download=node('div','iqc-actions');
  const row=node('div','iqc-edit-fields');row.append(label,choose,captionLabel,caption,durationLabel,duration,trimLabel,trim);
- root.append(row,canvas,status,exportButton,download);
+ root.append(row,canvas,status,exportButton,cancelButton,download);
  const ctx=canvas.getContext('2d');
- let media=null,sourceUrl=null,downloadUrl=null,recording=false;
+ let media=null,sourceUrl=null,downloadUrl=null,recording=false,cancelExport=null,selection=0;
  const draw=()=>{
   ctx.fillStyle='#201923';ctx.fillRect(0,0,640,360);
   if(media&&((media.tagName==='IMG'&&media.complete)||(media.tagName==='VIDEO'&&media.readyState>=2))){
@@ -114,7 +115,9 @@ function quickEdit(root){
  draw();caption.addEventListener('input',()=>{if(!recording)draw()});
  choose.addEventListener('change',()=>{
   if(recording)return;
+  const selected=++selection;
   if(sourceUrl)URL.revokeObjectURL(sourceUrl);
+  if(downloadUrl){URL.revokeObjectURL(downloadUrl);downloadUrl=null}
   sourceUrl=null;media=null;exportButton.disabled=true;download.replaceChildren();
   const file=choose.files?.[0];
   if(!file){status.textContent='Choose a file to continue.';draw();return}
@@ -122,11 +125,11 @@ function quickEdit(root){
   sourceUrl=URL.createObjectURL(file);
   if(file.type.startsWith('video/')){
    const v=document.createElement('video');v.muted=true;v.playsInline=true;v.preload='auto';v.src=sourceUrl;
-   v.addEventListener('loadeddata',()=>{media=v;trim.max=String(Math.max(0,v.duration-.1)||0);exportButton.disabled=false;status.textContent='Video loaded. Choose a start time and export a short silent clip.';draw()},{once:true});
-   v.addEventListener('error',()=>{status.textContent='This video format cannot be decoded by your browser.'},{once:true});
+   v.addEventListener('loadeddata',()=>{if(selected!==selection)return;media=v;trim.max=String(Math.max(0,v.duration-.1)||0);exportButton.disabled=false;status.textContent='Video loaded. Choose a start time and export a short silent clip.';draw()},{once:true});
+   v.addEventListener('error',()=>{if(selected===selection)status.textContent='This video format cannot be decoded by your browser.'},{once:true});
   }else{
-   const img=new Image();img.onload=()=>{media=img;exportButton.disabled=false;status.textContent='Image loaded. Add a caption and export a short video.';draw()};
-   img.onerror=()=>{status.textContent='This image cannot be decoded by your browser.'};img.src=sourceUrl;
+   const img=new Image();img.onload=()=>{if(selected!==selection)return;media=img;exportButton.disabled=false;status.textContent='Image loaded. Add a caption and export a short video.';draw()};
+   img.onerror=()=>{if(selected===selection)status.textContent='This image cannot be decoded by your browser.'};img.src=sourceUrl;
   }
  });
  exportButton.addEventListener('click',async()=>{
@@ -135,33 +138,48 @@ function quickEdit(root){
   const mime=['video/webm;codecs=vp8','video/webm','video/mp4'].find(m=>MediaRecorder.isTypeSupported(m));
   if(!mime){status.textContent='No supported video export format found in this browser.';return}
   const durationMs=Number(duration.value)*1000;
-  recording=true;exportButton.disabled=true;choose.disabled=true;download.replaceChildren();
+  const source=media;
+  recording=true;exportButton.disabled=true;choose.disabled=true;cancelButton.disabled=false;download.replaceChildren();
   if(downloadUrl){URL.revokeObjectURL(downloadUrl);downloadUrl=null}
-  let stream,recorder,raf,stopTimer,finished=false;const chunks=[];
-  const finish=()=>{
-   if(finished)return;finished=true;cancelAnimationFrame(raf);clearTimeout(stopTimer);
-   if(media.tagName==='VIDEO')media.pause();
-   if(recorder?.state==='recording')recorder.stop();else if(stream)stream.getTracks().forEach(track=>track.stop());
+  let stream,recorder,raf,stopTimer,finished=false,failed=false,rejectSeek;const chunks=[];
+  const cleanup=()=>{
+   cancelAnimationFrame(raf);clearTimeout(stopTimer);
+   if(source.tagName==='VIDEO')source.pause();
+   if(stream)stream.getTracks().forEach(track=>track.stop());
+   recording=false;exportButton.disabled=false;choose.disabled=false;cancelButton.disabled=true;cancelExport=null;
   };
+  const finish=(error='')=>{
+   if(finished){if(error){failed=true;status.textContent=error}return}finished=true;failed=Boolean(error);
+   if(error)status.textContent=error;
+   if(rejectSeek)rejectSeek(new Error(error||'Export stopped'));
+   cancelAnimationFrame(raf);clearTimeout(stopTimer);
+   if(source.tagName==='VIDEO')source.pause();
+   if(recorder&&recorder.state!=='inactive'){
+    try{recorder.stop();if(failed&&stream)stream.getTracks().forEach(track=>track.stop())}catch{cleanup()}
+   }else cleanup();
+  };
+  cancelExport=()=>finish('Export cancelled. No video was saved.');
   try{
-   if(media.tagName==='VIDEO'){
-    const start=Math.max(0,Math.min(Number(trim.value)||0,Math.max(0,(media.duration||0)-.15)));
-    media.currentTime=start;
+   if(source.tagName==='VIDEO'){
+    const start=Math.max(0,Math.min(Number(trim.value)||0,Math.max(0,(source.duration||0)-.15)));
+    source.currentTime=start;
     await new Promise((resolve,reject)=>{
-     const ok=()=>{cleanup();resolve()},bad=()=>{cleanup();reject(new Error('Video seek failed'))};
-     const cleanup=()=>{media.removeEventListener('seeked',ok);media.removeEventListener('error',bad)};
-     media.addEventListener('seeked',ok,{once:true});media.addEventListener('error',bad,{once:true});
-     if(Math.abs(media.currentTime-start)<.08){cleanup();resolve()}
+     const clear=()=>{source.removeEventListener('seeked',ok);source.removeEventListener('error',bad);rejectSeek=null};
+     const ok=()=>{clear();resolve()},bad=()=>{clear();reject(new Error('Video seek failed'))};
+     rejectSeek=error=>{clear();reject(error)};
+     source.addEventListener('seeked',ok,{once:true});source.addEventListener('error',bad,{once:true});
+     if(!source.seeking){clear();resolve()}
     });
-    await media.play();
+    await source.play();
+    if(finished){source.pause();return}
    }
    stream=canvas.captureStream(20);
    recorder=new MediaRecorder(stream,{mimeType:mime,videoBitsPerSecond:1500000});
    recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};
-   recorder.onerror=()=>{status.textContent='Video recording failed on this device.';finish()};
+   recorder.onerror=()=>finish('Video recording failed on this device.');
    recorder.onstop=()=>{
-    stream.getTracks().forEach(track=>track.stop());
-    recording=false;exportButton.disabled=false;choose.disabled=false;
+    cleanup();
+    if(failed)return;
     const blob=new Blob(chunks,{type:mime});
     if(!blob.size){status.textContent='No video frames were exported. Please try again.';return}
     downloadUrl=URL.createObjectURL(blob);
@@ -173,22 +191,27 @@ function quickEdit(root){
    const render=now=>{
     draw();
     const elapsed=now-started;
-    if(elapsed>=durationMs||(media.tagName==='VIDEO'&&(media.ended||media.currentTime>=(media.duration||Infinity)-.05))){finish();return}
+    if(elapsed>=durationMs||(source.tagName==='VIDEO'&&(source.ended||source.currentTime>=(source.duration||Infinity)-.05))){finish();return}
     raf=requestAnimationFrame(render);
    };
    raf=requestAnimationFrame(render);
    stopTimer=setTimeout(finish,durationMs+250);
-  }catch(e){
-   if(stream)stream.getTracks().forEach(track=>track.stop());
-   recording=false;choose.disabled=false;exportButton.disabled=false;status.textContent='Could not export this file: '+String(e.message||e).slice(0,140);
-  }
+  }catch(e){if(!finished)finish('Could not export this file: '+String(e.message||e).slice(0,140))}
  });
- window.addEventListener('pagehide',()=>{if(sourceUrl)URL.revokeObjectURL(sourceUrl);if(downloadUrl)URL.revokeObjectURL(downloadUrl);if(media?.tagName==='VIDEO')media.pause()},{once:true});
+ cancelButton.addEventListener('click',()=>cancelExport?.());
+ window.addEventListener('pagehide',()=>{cancelExport?.();if(sourceUrl)URL.revokeObjectURL(sourceUrl);if(downloadUrl)URL.revokeObjectURL(downloadUrl);if(media?.tagName==='VIDEO')media.pause()},{once:true});
+}
+function providerSearch(root,card){
+ const form=node('form','iqc-search');form.action=card.featureUrl;form.method='get';form.target='_blank';form.rel='noopener noreferrer';
+ const label=node('label','',`Search ${card.name} on its official website`);
+ const input=node('input');input.type='search';input.name=card.searchParameter;input.required=true;input.maxLength=300;
+ label.append(input);const submit=node('button','iqc-primary',`Search ${card.name}`);submit.type='submit';form.append(label,submit);root.append(form);
 }
 export function mountSourceFeature(root,card){
  if(!root||!card)return false;
  if(card.id==='google-maps'){maps(root);return true}
  if(card.id==='spotify'){spotify(root);return true}
  if(card.id==='capcut'){quickEdit(root);return true}
+ if(['amazon','walmart','wikipedia'].includes(card.id)){providerSearch(root,card);return true}
  return false;
 }
