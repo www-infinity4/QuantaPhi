@@ -1688,6 +1688,19 @@ test('automatic submission atomically saves ready jobs and dispatches once acros
  }finally{await fs.rm(dir,{recursive:true,force:true})}
 });
 
+test('audience route denies unauthorized and revoked sessions before reading aggregate data',async()=>{
+ const token='rb_'+'a'.repeat(64),day=new Date(Date.now()-86400000).toISOString().slice(0,10);
+ let allowed=true,reads=0;
+ const env={WORK_DB:{prepare(sql){reads++;assert.match(sql,/^SELECT day,http_requests/);return {bind(...args){assert.equal(args[3],7);return {async all(){return {success:true,results:[{day,http_requests:0,browser_loads_bot:null,observed_at:'2026-10-14T03:40:00Z'}]}}}}}}},
+  CLOCK:{idFromName:()=>0,get:()=>({async fetch(url){assert.ok(String(url).endsWith('/owner/session-check'));return Response.json({ok:allowed},{status:allowed?200:404});}})}};
+ const request=(bearer,origin='https://quantaphi.org')=>new Request('https://brain.local/owner/audience?days=7',{headers:{Origin:origin,...(bearer?{Authorization:'Bearer '+bearer}:{})}});
+ assert.equal((await brainWorker.fetch(request(null),env)).status,404);assert.equal(reads,0);
+ assert.equal((await brainWorker.fetch(request(token,'https://other.example'),env)).status,403);assert.equal(reads,0);
+ const response=await brainWorker.fetch(request(token),env);assert.equal(response.status,200);assert.equal(response.headers.get('cache-control'),'no-store');
+ const data=await response.json();assert.equal(data.totals.http_requests,0);assert.equal(data.totals.browser_loads_bot,null);assert.equal(data.totals.page_views,null);assert.equal(reads,1);
+ allowed=false;assert.equal((await brainWorker.fetch(request(token),env)).status,404);assert.equal(reads,1);
+});
+
 test('Continuity route preserves owner auth, origin guards and revoked-session denial before D1 reads',async()=>{
  const token='rb_'+'a'.repeat(64),rows=[{id:'IW-20261025-ABC12345',title:'Saved owner task',request:'Keep my context',repository:'www-infinity4/QuantaPhi',status:'ready',context_json:'{}',updated_at:42}];
  let allowed=true,reads=0,writes=0,clockPaths=[];

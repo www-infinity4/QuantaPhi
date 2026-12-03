@@ -210,7 +210,7 @@
    const response=await fetch(API+'/owner/audience?days=7',{headers,cache:'no-store',signal:AbortSignal.timeout(15000)});
    const data=await response.json().catch(()=>null);
    if(!response.ok||!data?.ok)throw Error(data?.error==='audience_snapshot_unavailable'?'Cloudflare traffic snapshot database is not ready':'Authenticated Cloudflare traffic report unavailable');
-   const fmt=value=>new Intl.NumberFormat().format(Number(value)||0);
+   const fmt=value=>typeof value==='number'&&Number.isSafeInteger(value)&&value>=0?new Intl.NumberFormat().format(value):'Unavailable';
    const end=data.period?.through||'unknown';
    audience.replaceChildren();
    audience.append(make('h4','Cloudflare traffic — owner report'));
@@ -225,6 +225,7 @@
       'Page views: '+fmt(totals.page_views)+'. This includes automated browser activity and does not equal customers.',
       'Real User Monitoring page loads classified NOT bot: '+fmt(totals.browser_loads_not_bot)+'. Classified bot: '+fmt(totals.browser_loads_bot)+'. These are page loads, not unique humans.',
       'Cloudflare daily unique-client estimates summed across days: '+fmt(totals.unique_clients)+'. This sum is NOT a seven-day unique-user count.',
+      'Unavailable means at least one recorded day has no valid value for that metric; it does not mean zero.',
       data.dataState==='stale'?'The latest completed day has no fresh snapshot. Counts may be behind.':'Search Console traffic and Twitter referrals must be measured separately.'
     ];
     for(const line of messages)audience.append(make('p',line));
