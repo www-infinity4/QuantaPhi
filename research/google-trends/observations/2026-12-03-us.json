@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T07:08:20.243684Z",
+  "checked_at": "2026-12-03T07:39:56.224850Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "ethereum price",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T07:20:00Z",
+      "related_news_urls": [
+        "https://fortune.com/article/price-of-ethereum-12-02-2026/",
+        "https://robinhood.com/us/en/prediction-markets/crypto/events/sol-price-on-dec-3-2026-at-1am-est-dec-02-2026/",
+        "https://robinhood.com/us/en/prediction-markets/crypto/events/sol-price-on-dec-2-2026-at-3am-est-dec-02-2026/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPHEAyrozgUFSeQ2QHQy7AJh4-zgjktexpldsdY10U9981io2w25VFpeNZrSk",
+      "image_credit": "Fortune",
+      "news": [
+        {
+          "url": "https://fortune.com/article/price-of-ethereum-12-02-2026/",
+          "title": "Current price of Ethereum for December 2, 2026",
+          "publisher": "Fortune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPHEAyrozgUFSeQ2QHQy7AJh4-zgjktexpldsdY10U9981io2w25VFpeNZrSk"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/sol-price-on-dec-3-2026-at-1am-est-dec-02-2026/",
+          "title": "SOL price on Dec 3, 2026 at 1am EST Crypto Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8lgwl1K2CeADKTK2M0P8OF6_TMxH5udnBRQE_GCqw-o4PLUwj1lpZxZPp5DY"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/crypto/events/sol-price-on-dec-2-2026-at-3am-est-dec-02-2026/",
+          "title": "December 2, 2026: SOL price on Dec 2, 2026 at 3am EST Crypto Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcVF3P4CeeGMMfd7GEQcSYjCRSjLZt3d5CZUI9uCgf42sghe9hM-OfEoCi_5E"
+        }
+      ]
+    },
+    {
+      "query": "schools",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T07:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html",
+        "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+        "https://www.politico.com/news/2026/12/02/trump-school-meal-overhaul-01190327"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzOi3DdprBk3TOPxtxZxtBshb3GHdHqvCdJZJ7XrDJiNWwy9cvyN0diQw-Tfw",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/02/well/eat/ultraprocessed-foods-definition-rfk-jr.html",
+          "title": "Trump Administration Proposes First Definition for Ultraprocessed Foods",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzOi3DdprBk3TOPxtxZxtBshb3GHdHqvCdJZJ7XrDJiNWwy9cvyN0diQw-Tfw"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+          "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQik3pVqfGfWvgyc0AF44dOA1VWM-qrPs8d34nNgcinWHpDACgt0zxhGOEQXp4"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/02/trump-school-meal-overhaul-01190327",
+          "title": "Trump administration proposes school meal overhaul",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz_NBUJCvFo_9_sSKN-bvFVQVSl6tSxShiHTWYnBraINHiyd2bf-j9CQU3a3U"
+        }
+      ]
+    },
+    {
+      "query": "cloudflare stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T07:10:00Z",
+      "related_news_urls": [
+        "https://seekingalpha.com/article/4973975-cloudflare-my-2027-cybersecurity-pick-rating-upgrade",
+        "https://www.tradingview.com/news/zacks:94891b50c094b:0-can-large-customer-growth-sustain-cloudflare-s-revenue-momentum/",
+        "https://kalkine.ca/news/general-news/top-5-cloud-and-technology-stocks-rising-cloudflare-nysenet-palo-alto-networks-nasdaqpanw-and-more"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzY-L9zav0Cj0qnwE1Sx7owjEvVE1N7nYqrQbgUxdeuEucU2CHK-CpYr3YAuE",
+      "image_credit": "Seeking Alpha",
+      "news": [
+        {
+          "url": "https://seekingalpha.com/article/4973975-cloudflare-my-2027-cybersecurity-pick-rating-upgrade",
+          "title": "Cloudflare: My 2027 Cybersecurity Pick (Rating Upgrade)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzY-L9zav0Cj0qnwE1Sx7owjEvVE1N7nYqrQbgUxdeuEucU2CHK-CpYr3YAuE"
+        },
+        {
+          "url": "https://www.tradingview.com/news/zacks:94891b50c094b:0-can-large-customer-growth-sustain-cloudflare-s-revenue-momentum/",
+          "title": "Can Large-Customer Growth Sustain Cloudflare's Revenue Momentum?",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://kalkine.ca/news/general-news/top-5-cloud-and-technology-stocks-rising-cloudflare-nysenet-palo-alto-networks-nasdaqpanw-and-more",
+          "title": "Top 5 Cloud and Technology Stocks Rising: Cloudflare (NYSE:NET), Palo Alto Networks (NASDAQ:PANW) and More",
+          "publisher": "kalkine.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkg6R-y5eIsYppyAZGTUBH5uH_H3El37CV99YQBbBxtYarT5DMXGd_AwM_7oE"
+        }
+      ]
+    },
+    {
+      "query": "yaroslav amosov",
+      "approx_searches": "100+",
+      "published_at": "2026-12-03T07:10:00Z",
+      "related_news_urls": [
+        "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
+        "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+        "https://sports.yahoo.com/mma/article/ian-machado-garry-bristles-at-dana-whites-ufc-330-criticism-just-speak-positively-about-the-people-that-are-under-your-promotion-220849937.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQINsb_S2sBff6NninAOnzcR1dd0rRTgiwaN_eXn_rlkfw-dMXhQEpIrrZz1dc",
+      "image_credit": "UFC.com",
+      "news": [
+        {
+          "url": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
+          "title": "Yaroslav Amosov Does Not Lack Motivation",
+          "publisher": "UFC.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQINsb_S2sBff6NninAOnzcR1dd0rRTgiwaN_eXn_rlkfw-dMXhQEpIrrZz1dc"
+        },
+        {
+          "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+          "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQquNBcXDNjdmxIJ9_zPG_ALRwPVU5e4Qs5RkGEVmwjkm0xX2VcIlF3wlWle5o"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/article/ian-machado-garry-bristles-at-dana-whites-ufc-330-criticism-just-speak-positively-about-the-people-that-are-under-your-promotion-220849937.html",
+          "title": "Ian Machado Garry bristles at Dana White's UFC 330 criticism: 'Just speak positively about the people that are under your promotion'",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbusbSge5J6rwYlKMomLxMfC-pLhMoUTsqV_DLnHNJ8o0haHUMtL-v1k2KjyU"
+        }
+      ]
+    },
     {
       "query": "skylrk headphones",
       "approx_searches": "1000+",
       "published_at": "2026-12-03T06:50:00Z",
       "related_news_urls": [
         "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
-        "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop",
-        "https://stupiddope.com/2026/12/skylrk-audio-goes-nationwide-at-target-on-december-6-with-the-domo-speaker-in-2-sizes/"
+        "https://demokratis.co.id/en/skylrk-earbuds-target-launch",
+        "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI",
       "image_credit": "Hypebeast",
@@ -26,18 +166,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI"
         },
         {
+          "url": "https://demokratis.co.id/en/skylrk-earbuds-target-launch",
+          "title": "SKYLRK Launches USB C Earbuds at Target on December 6",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjT7uHzVGizU9mBt0McPERs1d4Wm7iiE1NEKiLychC2HrEdYe4_Ult_hFCGjw"
+        },
+        {
           "url": "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop",
           "title": "Justin Bieber's SKYLRK Wired Earbuds: First Drop Looks Pink",
           "publisher": "PAP Magazine",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeEDXK3pxs9ZOrFEZgxfGNdd-ghLTYfzj3WmvvVEN8DUtCZKC6CA5_TOZ_ruI"
-        },
-        {
-          "url": "https://stupiddope.com/2026/12/skylrk-audio-goes-nationwide-at-target-on-december-6-with-the-domo-speaker-in-2-sizes/",
-          "title": "SKYLRK AUDIO Goes Nationwide at Target on December 6 With the DOMO Speaker in 2 Sizes",
-          "publisher": "stupidDOPE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUUtQfdglcUadK151MeN_CzPF8XUFkEz84n3DWI0YpPyrzdQ8Sy-W8UseTrKw"
         }
       ]
     },
@@ -147,41 +287,6 @@
       ]
     },
     {
-      "query": "why is bitcoin dropping",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T06:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
-        "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-        "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
-          "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
-        },
-        {
-          "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-          "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-          "publisher": "The Block",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXUKyqBxNRjnQITj-7Aq7ibQ0v0kO0FKrkskczWd_TQ77esf189Sl1YvSkki8"
-        },
-        {
-          "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-          "title": "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades: Crypto Markets Today",
-          "publisher": "CoinDesk",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-RbqH098WCy2b40LbSgm-QrU70rEPjf7ZueO_JqCs4cqt2FPEJbK_0LTun7A"
-        }
-      ]
-    },
-    {
       "query": "ghost ship fire",
       "approx_searches": "200+",
       "published_at": "2026-12-03T06:20:00Z",
@@ -217,142 +322,37 @@
       ]
     },
     {
-      "query": "housing market",
+      "query": "why is bitcoin dropping",
       "approx_searches": "200+",
-      "published_at": "2026-12-03T06:10:00Z",
+      "published_at": "2026-12-03T06:20:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/article/rocket-companies-stock-jumps-on-mortgage-giants-looming-addition-to-the-sp-500-155258911.html",
-        "https://www.crainsdetroit.com/banking-finance/cdb-rocket-sp-500-index-20261201/",
-        "https://www.barrons.com/articles/cheniere-astera-rocket-atlassian-stocks-1921c0bd"
+        "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
+        "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+        "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgXTGR8_ShupqXss3wS8E0PBJSGn9B0NI5OfggozbUHAzqFMU-PjBGi9P8QyE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8",
       "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/article/rocket-companies-stock-jumps-on-mortgage-giants-looming-addition-to-the-sp-500-155258911.html",
-          "title": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
+          "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgXTGR8_ShupqXss3wS8E0PBJSGn9B0NI5OfggozbUHAzqFMU-PjBGi9P8QyE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
         },
         {
-          "url": "https://www.crainsdetroit.com/banking-finance/cdb-rocket-sp-500-index-20261201/",
-          "title": "Rocket to join S&P 500 index, and its stock price jumps",
-          "publisher": "Crain's Detroit Business",
+          "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+          "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+          "publisher": "The Block",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDPhXAB1mfTy3VYUhx6QEuXH6XSR7zam4RdVzRtQlK85CesPkElvyCgOeXD7o"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXUKyqBxNRjnQITj-7Aq7ibQ0v0kO0FKrkskczWd_TQ77esf189Sl1YvSkki8"
         },
         {
-          "url": "https://www.barrons.com/articles/cheniere-astera-rocket-atlassian-stocks-1921c0bd",
-          "title": "Cheniere, Astera, Rocket, Atlassian Could Be Next to Join S&P 500",
-          "publisher": "Barron's",
+          "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+          "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+          "publisher": "Decrypt",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1e-fp4Wu6PznXSap-ttgXKWzTMSdILZml0nGr-k79XcH9BFfb8UzUe7rc3Wc"
-        }
-      ]
-    },
-    {
-      "query": "pegassi toros gta 6 location",
-      "approx_searches": "100+",
-      "published_at": "2026-12-03T06:00:00Z",
-      "related_news_urls": [
-        "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
-        "https://insider-gaming.com/how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHi3tJ7HYU-qvjntV_uZ6aR9fK8J5M9RycSKP6w4mCUfdjYJxnvRESATDzunY",
-      "image_credit": "VICE",
-      "news": [
-        {
-          "url": "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
-          "title": "Pegassi Toros GTA 6 Location – Where to Find Randy’s SUV",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHi3tJ7HYU-qvjntV_uZ6aR9fK8J5M9RycSKP6w4mCUfdjYJxnvRESATDzunY"
-        },
-        {
-          "url": "https://insider-gaming.com/how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6/",
-          "title": "How to Find the Pegassi Gold Rush Tempesta in GTA 6—Blinged Up Vehicle Locations",
-          "publisher": "Insider Gaming",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRZdOgwarfhyav-5MtfsqOPFBm0rdMwaoLiqRvJTJKlgtw6nmwa0apoGQlQo"
-        },
-        {
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/",
-          "title": "Here's how to steal the Pegassi Infernus for Randy in GTA 6",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmBPjLjWCIFxpO0HKNlOJwdL7k3aiRang-7xa5YjhQyvYbiWdjzxEHq1_Nap4"
-        }
-      ]
-    },
-    {
-      "query": "btc",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-03T05:50:00Z",
-      "related_news_urls": [
-        "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-        "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fails-hold-60-000-053131069.html",
-        "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFl55tPWz7CfGlg9p6B4P2SMX7D-3LLDFMbBRryeSfMNFQN1rf4hIE_fiPHc",
-      "image_credit": "CoinDesk",
-      "news": [
-        {
-          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-          "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns",
-          "publisher": "CoinDesk",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFl55tPWz7CfGlg9p6B4P2SMX7D-3LLDFMbBRryeSfMNFQN1rf4hIE_fiPHc"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fails-hold-60-000-053131069.html",
-          "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHOs0Ev8yROoOq401Lfb8ZRLRqgUMTgKbCpAisuLvF_w5ow52EXJx0nMtoBDs"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters",
-          "title": "Bitcoin Swings Around $60,000 as AI Trade Falters",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW5w5SsycZ4KvjDZMo1Cve3Oe3MEHm5DrZ7oHVHOyT4yotGcWZcfnG_6xBcJg"
-        }
-      ]
-    },
-    {
-      "query": "gta6 karin contender",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:50:00Z",
-      "related_news_urls": [
-        "https://www.vice.com/en/article/best-truck-in-gta-6-karin-contender-location/",
-        "https://www.rockpapershotgun.com/gta-6-karin-contender",
-        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-karin-contender/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQFBK3RAfSixBHPSD55evW2YHkvbj5JlXPjPbvhCDVKyRhZyFH_7s-Gj6Jt8",
-      "image_credit": "VICE",
-      "news": [
-        {
-          "url": "https://www.vice.com/en/article/best-truck-in-gta-6-karin-contender-location/",
-          "title": "Best Truck in GTA 6 – Where to Find Karin Contender",
-          "publisher": "VICE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQFBK3RAfSixBHPSD55evW2YHkvbj5JlXPjPbvhCDVKyRhZyFH_7s-Gj6Jt8"
-        },
-        {
-          "url": "https://www.rockpapershotgun.com/gta-6-karin-contender",
-          "title": "Where to Find the Karin Contender in GTA 6",
-          "publisher": "Rock Paper Shotgun",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwvRGNuheltbstQzB9bongomGmWqbEiUL0VeB17tKcZ49crZGMOwbVFaa2tOk"
-        },
-        {
-          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-karin-contender/",
-          "title": "Where to get a Karin Contender in GTA 6",
-          "publisher": "GamesRadar+",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAo8soSKnuov1XltVngL7V6A3_eAnSZsWZ_UyKfl-igPBz9LJRxGJ_fwdvYvc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZf0oe0FHV9p7b8blLrLCWIY2VyW7tlshsmxLLg3uORzWF1ZbgsfliMCjI9Jk"
         }
       ]
     }
