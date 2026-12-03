@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T15:01:46.355846Z",
+  "checked_at": "2026-12-03T15:37:23.019941Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "megaspeed",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T15:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+        "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/megaspeed-and-nvidia-s-network-of-partners-xinz8uyHfCuZd9yIFhgf",
+        "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoRB-l6LNpRCzHf_eDuaIwKRhb8JStOdUi_U7i23vm4NGxTFF7Lyl_8t4TaVY",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+          "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoRB-l6LNpRCzHf_eDuaIwKRhb8JStOdUi_U7i23vm4NGxTFF7Lyl_8t4TaVY"
+        },
+        {
+          "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/megaspeed-and-nvidia-s-network-of-partners-xinz8uyHfCuZd9yIFhgf",
+          "title": "Megaspeed and Nvidia’s Network of Partners",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiVmVn9N2VoWC6XkDcO-2KvnE9k3s2ZiTbufnryz_NlNHaGcEMMx_hwg1ng4k"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html",
+          "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5YkrMP1---RNBYLw_PHaVhNntlYakU1iI3qkAHn5DSclv8jSNnRzvHza2h2w"
+        }
+      ]
+    },
+    {
+      "query": "ella langley tour 2027",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T15:20:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/entertainment/music/brian-mccollum/2026/12/03/ella-langley-little-caesars-arena-detroit-tickets/93066998007/",
+        "https://www.detroitnews.com/story/entertainment/music/2026/12/03/ella-langley-announces-detroit-concert-on-new-leg-of-dandelion-tour/93066972007/",
+        "https://www.billboard.com/music/country/ella-langley-2027-tour-speculation-venues-1236393146/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpcSoucVkkkU8MQ4jz1dW6czR0zpE5rzP6hmP-hAARuBwENJ70cc6K5YKexkY",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/entertainment/music/brian-mccollum/2026/12/03/ella-langley-little-caesars-arena-detroit-tickets/93066998007/",
+          "title": "Ella Langley books June show at Little Caesars Arena",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpcSoucVkkkU8MQ4jz1dW6czR0zpE5rzP6hmP-hAARuBwENJ70cc6K5YKexkY"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/entertainment/music/2026/12/03/ella-langley-announces-detroit-concert-on-new-leg-of-dandelion-tour/93066972007/",
+          "title": "Ella Langley announces Detroit date on new leg of 'Dandelion' tour",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi5sAd6nDZ5YoQt4KuW034teaDU2BPiezxOdiYTY5yBPi9dYtPGG2Yo_LeZEc"
+        },
+        {
+          "url": "https://www.billboard.com/music/country/ella-langley-2027-tour-speculation-venues-1236393146/",
+          "title": "Could Ella Langley Be Hinting at a 2027 Tour?",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpGDDqUkdasQ7Bw-kky_FgJP1IJDahAKegipL1_kApiEOWftluCFfVHURp6_4"
+        }
+      ]
+    },
+    {
+      "query": "air force one",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T15:20:00Z",
+      "related_news_urls": [
+        "https://freedom.press/the-classifieds/doj-refuses-to-release-qatari-jet-memo/",
+        "https://www.yahoo.com/news/politics/articles/doj-refusing-release-memo-trump-144218904.html",
+        "https://apnews.com/article/trump-qatari-air-force-one-bondi-e9dc31a698d3f8e340fd9edcc6776d1a"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZsqA4GR61IBIeDyAj9s-8D_5RxPgKwm6-Kqx51ZRZHn9pw6uguyyzJpmV25c",
+      "image_credit": "Freedom of the Press Foundation",
+      "news": [
+        {
+          "url": "https://freedom.press/the-classifieds/doj-refuses-to-release-qatari-jet-memo/",
+          "title": "DOJ refuses to release Qatari jet memo",
+          "publisher": "Freedom of the Press Foundation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZsqA4GR61IBIeDyAj9s-8D_5RxPgKwm6-Kqx51ZRZHn9pw6uguyyzJpmV25c"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/doj-refusing-release-memo-trump-144218904.html",
+          "title": "DOJ refusing to release memo on Trump’s Qatari Air Force One",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyaSzskFbQiLieglOmP7xBrfMM_6evTqf26UE5Bx4O0WHWDRW8XZlCXZHIXsI"
+        },
+        {
+          "url": "https://apnews.com/article/trump-qatari-air-force-one-bondi-e9dc31a698d3f8e340fd9edcc6776d1a",
+          "title": "Trump administration invokes executive privilege to avoid turning over Qatari Air Force One memo",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb79_UFJl-brdBcXl7WlpDKs5mQoffInwMzTkxaOEYPA-YvHH6MwtHHTy-gRY"
+        }
+      ]
+    },
+    {
+      "query": "kayvon thibodeaux",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T15:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
+        "https://www.nydailynews.com/2026/12/02/giants-kayvon-thibodeaux-49ers-kyle-juszczyk-put-a-target-on-his-back-with-trash-talk-complaint/",
+        "https://sports.yahoo.com/wnba/articles/indiana-fever-star-appears-break-120200916.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDEy59oqTAxmxjL0_DNf3QNWAUq8ByhKH5qLMsGdvT4OCADfH0ZNQBXMjLq7s",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50675017/giants-thibodeaux-juszczyk-broke-code-airing-trash-talk",
+          "title": "Kayvon Thibodeaux: Kyle Juszczyk 'put a target on his back' after Seahawks game",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDEy59oqTAxmxjL0_DNf3QNWAUq8ByhKH5qLMsGdvT4OCADfH0ZNQBXMjLq7s"
+        },
+        {
+          "url": "https://www.nydailynews.com/2026/12/02/giants-kayvon-thibodeaux-49ers-kyle-juszczyk-put-a-target-on-his-back-with-trash-talk-complaint/",
+          "title": "Giants’ Kayvon Thibodeaux: 49ers’ Kyle Juszczyk ‘put a target on his back’ with trash talk complaint",
+          "publisher": "New York Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJQ3kuXzCTO5OSrb_mvG1QFqCdjpuYcaWNsKugrgKVTgGeAXQtyh49gl8z0V4"
+        },
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/indiana-fever-star-appears-break-120200916.html",
+          "title": "Indiana Fever Star Appears to Break Up With Boyfriend After Serious Incident",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwn0sYzQS-LFhkqMizrY6cmnTtGB03dr6GrqBE5fItNndeE5EsoNL3868dODQ"
+        }
+      ]
+    },
+    {
+      "query": "todd graham",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T15:00:00Z",
+      "related_news_urls": [
+        "https://www.on3.com/teams/purdue-boilermakers/news/purdue-tabs-veteran-head-coach-to-fill-defensive-coordinator-spot/",
+        "https://sports.yahoo.com/college-football/articles/purdue-football-hires-veteran-coach-144931063.html",
+        "https://www.indystar.com/story/sports/college/purdue/2026/12/03/purdue-football-todd-graham-new-defensive-coordinator-coach-barry-odom-staff-replaces-kevin-kane/93059268007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUlSH1a8ddJ1rhq1wgrW9Nj3QF67X9gUBFQ0DN32fgVbmk0VgXSK2bXupBK20",
+      "image_credit": "On3",
+      "news": [
+        {
+          "url": "https://www.on3.com/teams/purdue-boilermakers/news/purdue-tabs-veteran-head-coach-to-fill-defensive-coordinator-spot/",
+          "title": "Purdue tabs veteran head coach to fill defensive coordinator spot",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUlSH1a8ddJ1rhq1wgrW9Nj3QF67X9gUBFQ0DN32fgVbmk0VgXSK2bXupBK20"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/purdue-football-hires-veteran-coach-144931063.html",
+          "title": "Purdue football hires veteran coach as defensive coordinator",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTv9R2H9yuN305_uwrC6ehtdY94I5lCSqpgO9JrvLQ-pL0gq7cwCt0_D8nHB6A"
+        },
+        {
+          "url": "https://www.indystar.com/story/sports/college/purdue/2026/12/03/purdue-football-todd-graham-new-defensive-coordinator-coach-barry-odom-staff-replaces-kevin-kane/93059268007/",
+          "title": "Veteran head coach hired as Purdue defensive coordinator | Sources",
+          "publisher": "IndyStar",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAGn7WR-rtIehRh14-Rr3p1WSiOJ_Z9ZSxC_R_oX_Wl43Hu66qch99amHzY0c"
+        }
+      ]
+    },
+    {
+      "query": "brazil u-17 vs morocco u-17",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T15:00:00Z",
+      "related_news_urls": [
+        "https://m.dongqiudi.com/en/live/4674480",
+        "https://barlamantoday.com/2026/12/03/morocco-brazil-renew-football-rivalry-at-u-17-world-cup/",
+        "https://www.goal.com/en/news/egypt-and-algeria-out-morocco-left-alone-to-defend-arab-pride-at-the-u17-world-cup/blt18aa9b35296712af"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUOzWTgiK62WrB2xT4r7b7supBA3f55Qx2lMIXJBKJv83x3ynCWvf772i1X5c",
+      "image_credit": "懂球帝",
+      "news": [
+        {
+          "url": "https://m.dongqiudi.com/en/live/4674480",
+          "title": "Brazil U17 vs Morocco U17 Live Stream – Where to Watch FIFA U-17 World Cup Free in HD | All Football",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUOzWTgiK62WrB2xT4r7b7supBA3f55Qx2lMIXJBKJv83x3ynCWvf772i1X5c"
+        },
+        {
+          "url": "https://barlamantoday.com/2026/12/03/morocco-brazil-renew-football-rivalry-at-u-17-world-cup/",
+          "title": "Morocco, Brazil Renew Football Rivalry at U-17 World Cup",
+          "publisher": "Barlaman Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9Yjsk2IwxToYSTou1hwbcr4iU2OIMyWXx1vvealPfxV_zoBJKGlDPeDpPPQc"
+        },
+        {
+          "url": "https://www.goal.com/en/news/egypt-and-algeria-out-morocco-left-alone-to-defend-arab-pride-at-the-u17-world-cup/blt18aa9b35296712af",
+          "title": "Egypt and Algeria out: Morocco left alone to defend Arab pride at the U17 World Cup",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ18MjEazjG5L3URDQUlUMZJBgVECcPA-IVZBYqgNeViSVQQoeeY7O_XVX3_ec"
+        }
+      ]
+    },
+    {
+      "query": "crwd",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T15:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-surging-today-115321757.html",
+        "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+        "https://www.tikr.com/blog/crowdstrike-soars-10-in-a-week-palo-alto-up-12-as-kurtz-calls-ai-agents-the-new-apex-predator?ref=tikrblog"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm8dCILiYHBO_DbrrYShxt-Ia5Y1otUlwqtmmr_QhRoHkWLMTln9rs4wCV874",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-surging-today-115321757.html",
+          "title": "Why Is CrowdStrike Stock Surging Today?",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm8dCILiYHBO_DbrrYShxt-Ia5Y1otUlwqtmmr_QhRoHkWLMTln9rs4wCV874"
+        },
+        {
+          "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+          "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+          "publisher": "CrowdStrike",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR91KqbcdoVZE_NsZNpD5W2ZiCldd6zSA7YaTShT_chZIGIZNPdI-RIMsSOT2k"
+        },
+        {
+          "url": "https://www.tikr.com/blog/crowdstrike-soars-10-in-a-week-palo-alto-up-12-as-kurtz-calls-ai-agents-the-new-apex-predator?ref=tikrblog",
+          "title": "CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents “the New Apex Predator”",
+          "publisher": "TIKR.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSl2h0GH-P3hv4e2b3rP611GoosHIvlFghsYgFaEnyEgo7HjKKBfOiwIwzUwIE"
+        }
+      ]
+    },
+    {
+      "query": "tim scott",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-03T14:50:00Z",
+      "related_news_urls": [
+        "https://www.politico.com/news/2026/12/02/tim-scott-nvidia-lutnick-huang-01190741",
+        "https://www.yahoo.com/news/politics/articles/howard-lutnick-faces-bipartisan-bashing-140518951.html",
+        "https://www.washingtonpost.com/politics/2026/12/02/lutnick-will-testify-senators-private-hearing-dec-17/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ-MwoOafmvlhpeLg1Ug3qaXop5tjBiHdgkGMWSyj6rGRAf8FwDN_wnEkEvzI",
+      "image_credit": "Politico",
+      "news": [
+        {
+          "url": "https://www.politico.com/news/2026/12/02/tim-scott-nvidia-lutnick-huang-01190741",
+          "title": "Tim Scott’s approach to Nvidia scandal rankles fellow Republicans",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ-MwoOafmvlhpeLg1Ug3qaXop5tjBiHdgkGMWSyj6rGRAf8FwDN_wnEkEvzI"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/howard-lutnick-faces-bipartisan-bashing-140518951.html",
+          "title": "Howard Lutnick Faces Bipartisan Bashing After Testimony Flip-Flop: ‘Hey Guys… He Wants it Public’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgn-tkp5qEtCSAvmdUK5iFXn0NVM49Q6A9I0Uzv7PMtBOAKYcV4kpqMVRSDLo"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/02/lutnick-will-testify-senators-private-hearing-dec-17/",
+          "title": "Commerce secretary says he will testify to senators in public hearing",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVBbDjBFIUNEHx8c9JPDL743p6qo6V21SKmtKWe26ZB_Az6sJIe_QYIEoL44E"
+        }
+      ]
+    },
+    {
+      "query": "jonas brothers disney cruise line",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T14:30:00Z",
+      "related_news_urls": [
+        "https://disneyparksblog.com/dcl/disney-cruise-line-and-jonas-brothers-bring-jonascon-at-sea-2027/",
+        "https://www.usatoday.com/story/travel/cruises/2026/12/03/jonas-brothers-jonascon-disney-cruise-line/93065829007/",
+        "https://disneycruiselineblog.com/2026/12/disney-cruise-line-to-host-jonascon-at-sea-in-2027/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjz_OA8nYVMK04hRjL8I--3qRp89ivu7DbJ44IIHzIqMoaRpxQrU7Csvp64BE",
+      "image_credit": "Disney Parks Blog",
+      "news": [
+        {
+          "url": "https://disneyparksblog.com/dcl/disney-cruise-line-and-jonas-brothers-bring-jonascon-at-sea-2027/",
+          "title": "Disney Cruise Line and Jonas Brothers Bring JonasCon at Sea to Summer 2027 Sailings",
+          "publisher": "Disney Parks Blog",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjz_OA8nYVMK04hRjL8I--3qRp89ivu7DbJ44IIHzIqMoaRpxQrU7Csvp64BE"
+        },
+        {
+          "url": "https://www.usatoday.com/story/travel/cruises/2026/12/03/jonas-brothers-jonascon-disney-cruise-line/93065829007/",
+          "title": "JonasCon coming to Disney Cruise Line in 2027",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuQ2p6RUW7-T_6Q86UloUAEOjjfEOnrNayjySgcyyavZi_mKqZXuRui6DmCg8"
+        },
+        {
+          "url": "https://disneycruiselineblog.com/2026/12/disney-cruise-line-to-host-jonascon-at-sea-in-2027/",
+          "title": "Disney Cruise Line to Host JonasCon at Sea in 2027",
+          "publisher": "The Disney Cruise Line Blog",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6WvtoiB5L7u34wC4P7AzuP0M1ZtQbGPPxgqBkh2vulOHolvUMrbRZw5hOYXs"
+        }
+      ]
+    },
     {
       "query": "new jersey port blocks russian fuel",
       "approx_searches": "2000+",
@@ -38,321 +353,6 @@
           "publisher": "The Maritime Executive",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRELD-CnOn2TBoLSQWENe6YuT-nt_7O6VZrBwrsDDx1qaOmjkqNGCVoAXbf8ZE"
-        }
-      ]
-    },
-    {
-      "query": "ibit",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T14:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
-        "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
-        "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnZO7EMtbm25Tb2F5V7agmTFbxWVVVddIhMy0vlX-0t3aeAy0F57eTI5uTtXA",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
-          "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnZO7EMtbm25Tb2F5V7agmTFbxWVVVddIhMy0vlX-0t3aeAy0F57eTI5uTtXA"
-        },
-        {
-          "url": "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
-          "title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want To Be A Late Bear”",
-          "publisher": "Bitcoin Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeUJtaRZpqvFkdRWps7VVYswa2QIbkvlK_4-7z-nVitU8CNH4sxe7cz9yrbsA"
-        },
-        {
-          "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-          "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-          "publisher": "The Block",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXUKyqBxNRjnQITj-7Aq7ibQ0v0kO0FKrkskczWd_TQ77esf189Sl1YvSkki8"
-        }
-      ]
-    },
-    {
-      "query": "croatia u-17 vs argentina u-17",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T14:10:00Z",
-      "related_news_urls": [
-        "https://twaslnews1.twaslnews.com/8765549/",
-        "https://suaragarut.id/en/croatia-argentina-u17-quarterfinal",
-        "https://www.thestatszone.com/croatia-vs-argentina-preview-prediction-2026-fifa-u-17-world-cup-round-of-16-245789"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTosCD7YY7QFKjnH2DrZHwGHR0hpdL8V3Q6RHHN_eLXaGQQBCf2nPx4AzQZBqk",
-      "image_credit": "شبكة تواصل الإخبارية",
-      "news": [
-        {
-          "url": "https://twaslnews1.twaslnews.com/8765549/",
-          "title": "Croatia U-17 Vs Argentina U-17: December 3 playoff spot on the line",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTosCD7YY7QFKjnH2DrZHwGHR0hpdL8V3Q6RHHN_eLXaGQQBCf2nPx4AzQZBqk"
-        },
-        {
-          "url": "https://suaragarut.id/en/croatia-argentina-u17-quarterfinal",
-          "title": "Croatia Face Argentina for U17 World Cup Quarterfinal Place",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYI1PuWGdM9_gOgkDBJJMB-PgTsqOFtO8Xg-LliU0SArKbw1wymUNt8koBsI8"
-        },
-        {
-          "url": "https://www.thestatszone.com/croatia-vs-argentina-preview-prediction-2026-fifa-u-17-world-cup-round-of-16-245789",
-          "title": "Croatia vs Argentina Preview & Prediction | 2026 FIFA U-17 World Cup | Round of 16",
-          "publisher": "The Stats Zone",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTUr2iKQokuGJC6AO3ad8EB66BPkhZ24L2NqZq2hrIh3J-M4P-RhNITwvsYKM"
-        }
-      ]
-    },
-    {
-      "query": "croacia sub-17 - argentina sub-17",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T14:10:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17584653/ricardo-centurion-burla-mexico-eliminacion-mundial-sub17",
-        "https://www.ole.com.ar/seleccion/seleccion-argentina-vs-croacia-mundial-sub-17-hora-ver-tv-online-formaciones_0_O4wf09kcst.html",
-        "https://www.clubtalleres.com.ar/con-gio-baroni-desde-el-arranque-argentina-va-por-los-cuartos-de-final-del-mundial-sub-17-por-donde-verlo/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEZsSzqvtg61Kt6FBkZgzqJ4xzamRoEpU0nq7hEWebtJ-rIo3qLVAp6rT2ZRk",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17584653/ricardo-centurion-burla-mexico-eliminacion-mundial-sub17",
-          "title": "Ricardo Centurión se burla de eliminación de México",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEZsSzqvtg61Kt6FBkZgzqJ4xzamRoEpU0nq7hEWebtJ-rIo3qLVAp6rT2ZRk"
-        },
-        {
-          "url": "https://www.ole.com.ar/seleccion/seleccion-argentina-vs-croacia-mundial-sub-17-hora-ver-tv-online-formaciones_0_O4wf09kcst.html",
-          "title": "Selección Argentina vs. Croacia, por el Mundial Sub 17: hora, cómo ver y probables formaciones",
-          "publisher": "Olé",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrpxrJHxklByeLdIXcaSqaD1KBDkiMtZN2OVqiKqSLKSJKUJ-GNUJE63o_nxE"
-        },
-        {
-          "url": "https://www.clubtalleres.com.ar/con-gio-baroni-desde-el-arranque-argentina-va-por-los-cuartos-de-final-del-mundial-sub-17-por-donde-verlo/",
-          "title": "Con Gio Baroni desde el arranque, Argentina va por los cuartos de final del Mundial Sub 17: ¿Por dónde verlo?",
-          "publisher": "Club Atlético Talleres",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPV8ABOQlRh8aRTTS_R7_3Wv29LTOC_HkJVXv7Z7S0gqelMmUBI7eibcczWpk"
-        }
-      ]
-    },
-    {
-      "query": "janai norman",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T14:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/ousted-gma-anchor-janai-norman-065807447.html",
-        "https://suaragarut.id/en/janai-norman-south-africa-move",
-        "https://twaslnews1.twaslnews.com/8764897/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmErMZnXBXRZMFRn9PY_wwJaSCnLbZZSzOjNj1our8R8vp4SDiKEJB2baLLfk",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/ousted-gma-anchor-janai-norman-065807447.html",
-          "title": "Ousted ‘GMA’ anchor Janai Norman says she was wrongfully ‘yanked off air’ as she opens up on South Africa move",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmErMZnXBXRZMFRn9PY_wwJaSCnLbZZSzOjNj1our8R8vp4SDiKEJB2baLLfk"
-        },
-        {
-          "url": "https://suaragarut.id/en/janai-norman-south-africa-move",
-          "title": "Janai Norman Criticizes ABC Exit After Moving to South Africa",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjzAHtT-OWK-fR1LUkYi9tl7wtNo2_dq3t4ediI0AW51sLYQ6ZWHINqEw9wKo"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/8764897/",
-          "title": "Janai Norman says ABC News did not renew her contract",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsJ7tXve8_1rOQDQV-kB6TCo_cCe_R8u37oD3wZXZAOOeP5_tn2z_ZvGJlaq4"
-        }
-      ]
-    },
-    {
-      "query": "germany",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T14:00:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-        "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045",
-        "https://www.cnn.com/2026/12/03/europe/russia-kyiv-opera-center-nato-intl-hnk"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPFPopjD6Way-nE3NLd8fwFlesf1e5ynCdYtlP9KgVeF1ikWwuJxMLKI0t2d8",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-          "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPFPopjD6Way-nE3NLd8fwFlesf1e5ynCdYtlP9KgVeF1ikWwuJxMLKI0t2d8"
-        },
-        {
-          "url": "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045",
-          "title": "Ukraine: Germany's Pistorius warns Russia against 'escalation' after strike damages embassy",
-          "publisher": "DW.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8u105KYmzXZvqtakzO8bFl_VeUKXCr_TLTaz5-V9jTfw2F4AAr79ibpQqaE4"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/03/europe/russia-kyiv-opera-center-nato-intl-hnk",
-          "title": "Opera house and shopping mall hit in days of relentless Russian attacks on Kyiv",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNhjS4dePYZ69w5TAJkF7RwZwf8VoG9jQIcQkU10dIXBVDrnIrh5Dxus0tQQc"
-        }
-      ]
-    },
-    {
-      "query": "aj allmendinger nebraska racing sponsorship",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T13:50:00Z",
-      "related_news_urls": [
-        "https://news.unl.edu/article/figure-8-racing-team-receives-10k-sponsorship-from-allmendingers",
-        "https://athlonsports.com/racing/nascar/aj-allmendinger-wife-tara-donation-nebraska-cornhusker-figure-8-team",
-        "https://timesofindia.indiatimes.com/sports/international-sports/nascar-star-aj-allmendinger-and-wife-tara-donate-10000-to-nebraska-students-building-a-dodge-race-car-for-2027/articleshow/136389739.cms"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHLn58RDKuVRw3aQ8QY7M1jH8TqjBRENWT1x399Oj6kfJeRdhxk7TGjumgu1c",
-      "image_credit": "Nebraska Today",
-      "news": [
-        {
-          "url": "https://news.unl.edu/article/figure-8-racing-team-receives-10k-sponsorship-from-allmendingers",
-          "title": "Figure 8 racing team receives $10K sponsorship from Allmendingers",
-          "publisher": "Nebraska Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHLn58RDKuVRw3aQ8QY7M1jH8TqjBRENWT1x399Oj6kfJeRdhxk7TGjumgu1c"
-        },
-        {
-          "url": "https://athlonsports.com/racing/nascar/aj-allmendinger-wife-tara-donation-nebraska-cornhusker-figure-8-team",
-          "title": "AJ Allmendinger and Wife Announce Personal Move During Trip to Nebraska",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO5LCwvAJAWS4pdWh_sHXGwcmD-oi8KZpjAJvH2SakL6H7v2KqqgPZyXhUHjQ"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/sports/international-sports/nascar-star-aj-allmendinger-and-wife-tara-donate-10000-to-nebraska-students-building-a-dodge-race-car-for-2027/articleshow/136389739.cms",
-          "title": "NASCAR star AJ Allmendinger and wife Tara donate $10,000 to Nebraska students building a Dodge race car f",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqP61m4iz0BaKZwE2y4pc8_69gNeQBayQ2VE0W04pDzl-SEi2WOV7GZ3mQRDA"
-        }
-      ]
-    },
-    {
-      "query": "mike mccarthy aaron rodgers draft",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T13:50:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ex-packer-equanimeous-st-brown-believes-aaron-rodgers-about-mike-mccarthy",
-        "https://sports.yahoo.com/nfl/articles/former-packers-star-aj-hawk-201156652.html",
-        "https://www.jsonline.com/story/sports/nfl/packers/2026/11/30/aj-hawk-on-pat-mcafee-show-reacts-aaron-rodgers-mike-mccarthy/93023087007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK0Z3YdaH07gGvoxqiTNBwDGiPTWtx_Ccd35ZY9_B6xm0AZZNMeCLPYY6qhdE",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ex-packer-equanimeous-st-brown-believes-aaron-rodgers-about-mike-mccarthy",
-          "title": "Ex-Packer Equanimeous St. Brown believes Aaron Rodgers about Mike McCarthy",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRK0Z3YdaH07gGvoxqiTNBwDGiPTWtx_Ccd35ZY9_B6xm0AZZNMeCLPYY6qhdE"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/former-packers-star-aj-hawk-201156652.html",
-          "title": "Former Packers star AJ Hawk reveals why he didn’t ‘interrupt’ Aaron Rodgers during Mike McCarthy rant",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeNo8IVbudNKyTR5v-avgzE4U9IQlr1m417yjrN282kt-W86aXURHrmIYuDRk"
-        },
-        {
-          "url": "https://www.jsonline.com/story/sports/nfl/packers/2026/11/30/aj-hawk-on-pat-mcafee-show-reacts-aaron-rodgers-mike-mccarthy/93023087007/",
-          "title": "AJ Hawk 'felt terrible' for Mike McCarthy as friend Aaron Rodgers blasted his ex-head coach",
-          "publisher": "Milwaukee Journal Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0N92RggNj44au_ETdzKNfOdweSGfllxQWaUsKWPE97lTbK_wPbZBX8nATq90"
-        }
-      ]
-    },
-    {
-      "query": "brazil",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T13:50:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
-        "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E0QZ:0-brazil-industrial-output-falls-unexpectedly-in-october-as-downturn-persists/",
-        "https://lufkindailynews.com/news_reuters/business/brazil-industrial-output-falls-unexpectedly-in-october-as-downturn-persists/article_0929012a-f869-5a0e-901e-e86cce3b990a.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK3-BH8a-luq3czLjiOF2a03gHdtch4WPjB-IovtY-9WE9xmprBLeHybpOY50",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
-          "title": "With Lula reelected, Brazil is ready to end diplomatic standoff with U.S.",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK3-BH8a-luq3czLjiOF2a03gHdtch4WPjB-IovtY-9WE9xmprBLeHybpOY50"
-        },
-        {
-          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E0QZ:0-brazil-industrial-output-falls-unexpectedly-in-october-as-downturn-persists/",
-          "title": "Brazil industrial output falls unexpectedly in October as downturn persists",
-          "publisher": "TradingView",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
-        },
-        {
-          "url": "https://lufkindailynews.com/news_reuters/business/brazil-industrial-output-falls-unexpectedly-in-october-as-downturn-persists/article_0929012a-f869-5a0e-901e-e86cce3b990a.html",
-          "title": "Brazil industrial output falls unexpectedly in October as downturn persists",
-          "publisher": "The Lufkin Daily News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFtAkGZ49qbd-aMnCpjT9OCAJZbUmT94s0EpTEY0NVCZbkibQtVQdRHO6Eu0s"
-        }
-      ]
-    },
-    {
-      "query": "renaissance",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T13:50:00Z",
-      "related_news_urls": [
-        "https://www.medievalists.net/2026/12/medieval-and-renaissance-art-worth-millions-to-go-under-the-hammer-in-london/",
-        "https://www.hjnews.com/world/britain-art-auction/image_53a841b1-e7a5-5362-9033-fc3a32d339f4.html",
-        "https://demokratis.co.id/en/medieval-renaissance-art-auction"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjPN1Vhni0kROiiVQRCUzCulp8jg4_Rb62XED1biHssPMRQ-OeOCedglnFz24",
-      "image_credit": "Medievalists.net",
-      "news": [
-        {
-          "url": "https://www.medievalists.net/2026/12/medieval-and-renaissance-art-worth-millions-to-go-under-the-hammer-in-london/",
-          "title": "Medieval and Renaissance Art Worth Millions to Go Under the Hammer in London",
-          "publisher": "Medievalists.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjPN1Vhni0kROiiVQRCUzCulp8jg4_Rb62XED1biHssPMRQ-OeOCedglnFz24"
-        },
-        {
-          "url": "https://www.hjnews.com/world/britain-art-auction/image_53a841b1-e7a5-5362-9033-fc3a32d339f4.html",
-          "title": "Britain Art Auction",
-          "publisher": "The Herald Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5xy7z_MS9wNG87TharFWXWmryPaE77_yeMHI_wbZ7yDQvtK3EpgVGWb0KVOo"
-        },
-        {
-          "url": "https://demokratis.co.id/en/medieval-renaissance-art-auction",
-          "title": "Sothebys Auctions Four Medieval and Renaissance Masterpieces",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7R_VKOf3fVIS-0EgHT1DmyUD3PYQH4is12rFsKxOqls4IaAYxX-k7dLiQPGM"
         }
       ]
     }
