@@ -37,6 +37,17 @@ export function sharePreviewUrl(card,host,{origin=location.origin}={}){
  return u.href;
 }
 function notify(host,s){host.textContent=s}
+export function titleSearchPresets(card){
+ const name=String(card?.name||card?.title||'').trim().slice(0,160);
+ if(!name)return [];
+ const category=String(card?.category||'').toLowerCase();
+ const coin=/coin|variet|silver/.test(category);
+ return [
+  {label:'Research item',query:name},
+  {label:coin?'Verify VAM / grade':'Verify set / grade',query:name+(coin?' die variety attribution PCGS NGC grade':' checklist card number Beckett grading')},
+  {label:'Compare sold',query:name+' completed auction sale price date exact grade'}
+ ];
+}
 export function mountCardActions(host,card,options={}){
  if(!host||!card)return;
  const id=String(card.id||'').replace(/[^a-z0-9-]/g,'').slice(0,90);
@@ -132,12 +143,31 @@ export function mountCardActions(host,card,options={}){
   }
   try{sessionStorage.setItem(STORE_DRAFT,request);location.assign('/#robotDirectionsInput')}catch{notify(status,'Build draft could not be opened.')}
  },'build');
- // The shared reader returns actual website content in this card.
- // Account sign-in remains on the original provider until a session is connected.
  let original=null;
  try{const u=new URL(card.official||card.website||card.url||'');if(u.protocol==='https:'&&!u.username&&!u.password)original=u.href}catch{}
  if(original&&options.showOriginal!==false){const open=element('a','qca-button qca-source','↗ Open original website');open.href=original;open.target='_blank';open.rel='noopener noreferrer';controls.append(open)}
- bar.append(controls);if(provider?.id==='x')mountXComposer(bar);if(options.websiteReader!==false&&options.showSearch!==false)mountTinyFishCardReader(bar,card);bar.append(status);host.append(bar);return bar;
+ const sendTitleQuery=query=>{
+  const destination='/infinity-search-results.html?'+new URLSearchParams({engine:'google',q:query});
+  if(typeof window.QuantaOpenSite==='function'){
+   const a=element('a');a.href=destination;a.dataset.siteUrl=destination;a.dataset.siteTitle=name+' · Collector research';
+   try{window.QuantaOpenSite(a);return}catch{}
+  }
+  location.assign(destination);
+ };
+ bar.append(controls);if(provider?.id==='x')mountXComposer(bar);
+ if(card.titleQuickSearch&&options.showSearch!==false){
+  // Exactly three useful one-tap actions. No duplicate, empty search field.
+  const quick=element('div','qca-title-searches');
+  for(const choice of titleSearchPresets({name,category:card.category})){
+   const button=element('button','qca-button qca-title-search-button',choice.label);
+   button.type='button';button.addEventListener('click',()=>sendTitleQuery(choice.query));
+   quick.append(button);
+  }
+  bar.append(quick);
+ }else{
+  if(options.websiteReader!==false&&options.showSearch!==false)mountTinyFishCardReader(bar,card);
+ }
+ bar.append(status);host.append(bar);return bar;
 }
 function restoreDraft(){
  let request;try{request=sessionStorage.getItem(STORE_DRAFT)}catch{return}
