@@ -15,7 +15,18 @@ test('QuantaPhi mounts Bubbles beside Media Star and loads all versioned assets'
  assert.ok(html.includes('/phi-story-writer.css?'));
  assert.match(html,/id="bubblesAICard"/);
  assert.ok(html.indexOf('id="mediaStarCreator"')<html.indexOf('id="bubblesAICard"'));
- assert.ok(html.includes('href="#bubblesAICard"'));
+ assert.ok(html.includes('<nav class="qmenu" id="qmenu" hidden>'));
+ assert.ok(!html.includes('href="#bubblesAICard"'));
+});
+
+test('home keeps the working Bubbles orb while APK and Chrome download controls stay collapsed',()=>{
+ const code=source('bubbles-ai.js'),page=source('index.html');
+ assert.match(code,/const launcher=create\('button','ba-launcher'/);
+ assert.doesNotMatch(code,/if\(document\.body\?\.classList\?\.contains\?\.\('oracle-quanta'\)\)return/);
+ assert.match(page,/<details class="q-install-details"/);
+ assert.match(page,/href="\/bubbles-chrome\.html">Install Bubbles in Chrome<\/a>/);
+ assert.match(page,/href="\/downloads\/bubbles\.apk"/);
+ assert.match(page,/<section id="bubblesAICard"/);
 });
 
 test('image-to-story flow inspects real picture bytes; no filename-based story guessing',()=>{
@@ -41,10 +52,11 @@ test('Bubbles has real AI chat and opt-in browser speech rather than simulated r
  const code=source('bubbles-ai.js'),css=source('bubbles-ai.css');
  assert.doesNotThrow(()=>new vm.Script(code));
  assert.match(code,/\/v1\/chat/);
- assert.match(code,/await fetch\(AI/);
+ assert.match(code,/await bubblesFetch\(AI/);
  assert.match(code,/if\(!response\.ok\|\|json\.ok===false\)throw/);
- assert.match(code,/window\.SpeechRecognition\|\|window\.webkitSpeechRecognition/);
- assert.match(code,/r\.onresult/);
+ assert.match(code,/navigator\.mediaDevices\.getUserMedia/);
+ assert.match(code,/module\.startContinuousVoice/);
+ assert.match(code,/onTranscript:heardTranscript/);
  assert.match(code,/new SpeechSynthesisUtterance/);
  assert.match(code,/if\(config\.voice/);
  assert.match(code,/config\.role/);
@@ -55,16 +67,21 @@ test('Bubbles has real AI chat and opt-in browser speech rather than simulated r
 
 test('Bubbles never impersonates account sign-in or grants unverified repository rights',()=>{
  const code=source('bubbles-ai.js');
- assert.match(code,/account access require separate provider authorization/);
- assert.match(code,/You have NO independent GitHub write authorization/);
- assert.match(code,/const headers=window\.QuantaBrainOwner\?await window\.QuantaBrainOwner\.ready:null/);
- assert.match(code,/if\(!headers\)return/);
- assert.match(code,/ownerHeaders=headers;ownerReady=true;workButton\.hidden=false/);
+ assert.match(code,/Official website ChatGPT sign-in requires partner registration/);
+ assert.match(code,/Only real tool receipts prove repository creation, code writes, Actions, tests, merges or deployment/);
+ const ownerConnect=code.match(/async function connectOwner\(\)\{[\s\S]*?\n\}\n\/\/ Provider OAuth changes/)?.[0]||'';
+ assert.match(ownerConnect,/if\(embedded\)return/);
+ assert.match(ownerConnect,/if\(window\.QuantaBrainOwner!==bridge\)return/);
+ assert.match(ownerConnect,/const headers=typeof bridge\.currentHeaders==='function'\?bridge\.currentHeaders\(\):waited/);
+ assert.match(ownerConnect,/if\(!headers\?\.Authorization\)return/);
+ assert.match(code,/if\(!headers\?\.Authorization\)return/);
+ assert.match(code,/if\(embedded\)throw Error\('Guest embed bubbles cannot access the owner Robot Brain\.'\)/);
+ assert.match(code,/ownerHeaders=headers;ownerReady=true;workButton\.hidden=nativeOverlay/);
  assert.match(code,/workButton\.addEventListener\('click'/);
  assert.match(code,/context:\{kind:'robot-directions'/);
- assert.match(code,/approval:'explicit-click'/);
- assert.match(code,/No confirmed ticket/);
- assert.match(code,/Only confirmed owner-submitted Robot Brain tickets count as queued/);
+ assert.match(code,/approval='explicit-click'/);
+ assert.match(code,/No confirmed request/);
+ assert.match(code,/Only real tool receipts prove repository creation/);
  assert.doesNotMatch(code,/github\.com\/login\/oauth\/authorize\?/);
  assert.doesNotMatch(code,/https:\/\/api\.github\.com\/repos\/.*\/contents/);
  assert.doesNotMatch(code,/ANTHROPIC_API_KEY|OPENAI_API_KEY|ghp_/);
@@ -79,7 +96,7 @@ test('existing StarCoin ledger and no-refresh artwork behavior are untouched by 
 });
 
 
-test('published Bubbles embed stays inside a checked-origin floating frame',()=>{
+test('published Bubbles embed hides iframe until visitor opens its host-page bubble',()=>{
  const code=source('bubbles-embed.js');
  const html=source('bubbles.html');
  const css=source('bubbles-ai.css');
@@ -88,19 +105,33 @@ test('published Bubbles embed stays inside a checked-origin floating frame',()=>
  assert.match(html,/bubbles-ai\.js\?v=/);
  assert.match(html,/body\.bubbles-embedded \.ba-launcher/);
  assert.match(css,/\.ba-panel/);
- const events=new Map();
- const child={};
- const iframe={style:{},dataset:{},contentWindow:child,addEventListener:(event,fn)=>events.set('iframe:'+event,fn),setAttribute(){}};
- let appended=null;
- let listener=null;
+ const events=new Map(),appended=[],posted=[];
+ function element(type){
+  const obj={type,style:{setProperty(prop,value){this[prop]=value}},dataset:{},children:[],
+   setAttribute(name,value){this[name]=value},addEventListener:(event,fn)=>events.set(type+':'+event,fn),
+   appendChild(child){this.children.push(child)}};
+  if(type==='iframe')obj.contentWindow={postMessage:(data,origin)=>posted.push({data,origin})};
+  return obj;
+ }
+ let iframe=null,orb=null,listener=null;
  const document={
   currentScript:{dataset:{bubbleRole:'singer',bubbleId:'my_page',bubbleName:'Choir helper',bubbleInstructions:'Original singing exercises'}},
-  createElement:type=>{assert.equal(type,'iframe');return iframe},
-  body:{appendChild:value=>{appended=value}}
+  createElement(type){const obj=element(type);if(type==='iframe')iframe=obj;if(type==='button')orb=obj;return obj},
+  body:{append(...items){appended.push(...items)}}
  };
  const window={addEventListener:(event,fn)=>{if(event==='message')listener=fn}};
  vm.runInNewContext(code,{document,window,URLSearchParams,Set});
- assert.equal(appended,iframe);
+ assert.deepEqual(appended,[orb], 'closed assistant only mounts its lightweight launcher');
+ assert.equal(iframe.src,undefined,'no network navigation occurs before click');
+ assert.equal(iframe.style.display,'none','closed messenger iframe must be invisible');
+ assert.equal(orb.style.display,'block');
+ assert.match(orb.style.cssText,/border-radius:50%!important/);
+ listener({origin:'https://evil.example',source:iframe.contentWindow,data:{type:'quantaphi:bubbles:size',open:true}});
+ assert.equal(iframe.style.display,'none','a foreign origin cannot open it');
+ listener({origin:'https://quantaphi.org',source:{},data:{type:'quantaphi:bubbles:size',open:true}});
+ assert.equal(iframe.style.display,'none','an unrelated frame cannot open it');
+ events.get('button:click')();
+ assert.deepEqual(appended,[orb,iframe],'user tap mounts actual iframe');
  const url=new URL(iframe.src);
  assert.equal(url.origin,'https://quantaphi.org');
  assert.equal(url.pathname,'/bubbles.html');
@@ -108,15 +139,17 @@ test('published Bubbles embed stays inside a checked-origin floating frame',()=>
  assert.equal(url.searchParams.get('id'),'my_page');
  assert.equal(url.searchParams.get('name'),'Choir helper');
  assert.equal(url.searchParams.get('instructions'),'Original singing exercises');
- assert.equal(iframe.style.width,undefined);
- listener({origin:'https://evil.example',source:child,data:{type:'quantaphi:bubbles:size',open:true}});
- assert.equal(iframe.style.width,undefined,'cross-origin frames may not expand');
- listener({origin:'https://quantaphi.org',source:{},data:{type:'quantaphi:bubbles:size',open:true}});
- assert.equal(iframe.style.width,undefined,'unrelated frames may not expand');
- listener({origin:'https://quantaphi.org',source:child,data:{type:'quantaphi:bubbles:size',open:true}});
- assert.match(iframe.style.width,/min\(425px/);
- listener({origin:'https://quantaphi.org',source:child,data:{type:'quantaphi:bubbles:size',open:false}});
- assert.equal(iframe.style.width,'70px');
+ assert.equal(iframe.style.display,'block');
+ assert.equal(orb.style.display,'none');
+ events.get('iframe:load')();
+ assert.equal(posted[0].origin,'https://quantaphi.org');
+ assert.equal(posted[0].data.type,'quantaphi:bubbles:open');
+ assert.equal(posted[0].data.id,'my_page');
+ listener({origin:'https://quantaphi.org',source:iframe.contentWindow,data:{type:'quantaphi:bubbles:size',open:false}});
+ assert.equal(iframe.style.display,'none');
+ assert.equal(orb.style.display,'block');
+ events.get('button:click')();
+ assert.deepEqual(appended,[orb,iframe],'reopen keeps the original document');
 });
 
 test('multiple Bubbles embeds isolate notes and never inherit owner authorization',()=>{
@@ -124,7 +157,8 @@ test('multiple Bubbles embeds isolate notes and never inherit owner authorizatio
  assert.match(code,/const bubbleId=embedded/);
  assert.match(code,/const NOTES='quantaphi:bubbles:notes:v1'\+\(bubbleId\?':'\+bubbleId:''\)/);
  assert.match(code,/const CONFIG='quantaphi:bubbles:config:v1'\+\(bubbleId\?':'\+bubbleId:''\)/);
- assert.match(code,/if\(embedded\)return;\s*const headers=window\.QuantaBrainOwner/);
+ assert.match(code,/async function connectOwner\(\)\{\s*if\(embedded\)return/);
+ assert.match(code,/if\(embedded\)throw Error\('Guest embed bubbles cannot access the owner Robot Brain\.'\)/);
  assert.match(code,/window\.parent\.postMessage\(\{type:'quantaphi:bubbles:size',open:showing\},'\*'\)/);
  assert.match(code,/const markup='<script async src="https:\/\/quantaphi\.org\/bubbles-embed\.js"/);
  assert.match(code,/function xmlAttr\(value\)/);
@@ -139,16 +173,16 @@ test('embedded Bubbles programming persists user-chosen role instead of overwrit
  function execute(map){
   const nodes=[];
   const make=tag=>{
-   const e={tag,children:[],dataset:{},style:{},hidden:false,handlers:{},value:'',
-    append(...items){for(const item of items){this.children.push(item);item.parent=this}},
+   const e={tag,children:[],dataset:{},style:{setProperty(){}},hidden:false,handlers:{},value:'',
+    prepend(...items){this.children.unshift(...items)},before(){},append(...items){for(const item of items){this.children.push(item);item.parent=this}},
     insertBefore(item,before){const at=this.children.indexOf(before);this.children.splice(at<0?this.children.length:at,0,item);item.parent=this},
     setAttribute(){},addEventListener(type,callback){this.handlers[type]=callback},focus(){},
     replaceChildren(...items){this.children=items},removeAttribute(){},select(){}};
    nodes.push(e);return e;
   };
   const host=make('host'),body=make('body'),parentMessages=[];
-  const document={getElementById:id=>id==='bubblesAICard'?host:null,createElement:make,body};
-  const window={parent:{postMessage:msg=>parentMessages.push(msg)}};
+  const document={getElementById:id=>id==='bubblesAICard'?host:null,createElement:make,body,head:make('head')};
+  const window={parent:{postMessage:msg=>parentMessages.push(msg)},addEventListener(){},innerHeight:780};
   const localStorage={getItem:key=>map.get(key)||null,setItem:(key,value)=>map.set(key,value),removeItem:key=>map.delete(key)};
   const context={document,window,localStorage,location:{search:'?embed=1&id=alice&role=singer&name=Songbird',origin:'https://quantaphi.org',pathname:'/bubbles.html'},URLSearchParams,crypto:{randomUUID:()=> 'test-note-id'},navigator:{},setTimeout:fn=>fn()};
   vm.runInNewContext(code,context,{timeout:1500});
@@ -172,20 +206,20 @@ test('embedded Bubbles programming persists user-chosen role instead of overwrit
  const b=execute(storage);
  assert.equal(b.nodes.find(x=>x.id==='ba-role').value,'specialist','previous user choice must override the embed URL default');
  assert.equal(b.nodes.find(x=>x.id==='ba-alias').value,'Expert visitor');
- assert.equal(b.nodes.some(x=>x.textContent==='Send approved request to Robot Brain'&&x.hidden===false),false,'external iframe has no owner controls');
+ assert.equal(b.nodes.some(x=>x.textContent==='Start work'&&x.hidden===false),false,'external iframe has no owner controls');
 });
 
 test('reply actions take notes and prepare work without sending unapproved robot tickets',async()=>{
  const code=source('bubbles-ai.js'),nodes=[],values=new Map(),calls=[];
  const make=tag=>{
-  const e={tag,children:[],dataset:{},style:{},hidden:false,handlers:{},value:'',
-   append(...items){this.children.push(...items)},insertBefore(item,before){this.children.splice(this.children.indexOf(before),0,item)},
+  const e={tag,children:[],dataset:{},style:{setProperty(){}},hidden:false,handlers:{},value:'',
+   prepend(...items){this.children.unshift(...items)},before(){},append(...items){this.children.push(...items)},insertBefore(item,before){this.children.splice(this.children.indexOf(before),0,item)},
    setAttribute(){},addEventListener(type,fn){this.handlers[type]=fn},focus(){},replaceChildren(...items){this.children=items},removeAttribute(){},select(){}};
   nodes.push(e);return e;
  };
  const document={createElement:make,getElementById:id=>id==='bubblesAICard'?host:null};
- const host=make('div');document.body=make('body');
- const window={parent:{postMessage(){}},SpeechRecognition:null,webkitSpeechRecognition:null};
+ const host=make('div');document.body=make('body');document.head=make('head');
+ const window={parent:{postMessage(){}},addEventListener(){},innerHeight:780,SpeechRecognition:null,webkitSpeechRecognition:null};
  const localStorage={getItem:k=>values.get(k)||null,setItem:(k,v)=>values.set(k,v),removeItem:k=>values.delete(k)};
  const fetch=async(url)=>{
   calls.push(url);
@@ -209,9 +243,9 @@ test('reply actions take notes and prepare work without sending unapproved robot
  assert.equal(notes[0].text,'Here is a practical plan to update the README and run tests.');
  const draft=get('button','Make work draft');
  draft.handlers.click();
- const work=nodes.find(e=>e.tag==='textarea'&&e.placeholder?.startsWith('A specific GitHub'));
+ const work=nodes.find(e=>e.tag==='textarea'&&e.placeholder?.startsWith('Ordinary GitHub repairs'));
  assert.equal(work.value,notes[0].text);
- const submit=get('button','Send approved request to Robot Brain');
+ const submit=get('button','Start work');
  assert.equal(submit.hidden,true);
  assert.equal(calls.length,1,'copying a work draft does not submit it');
  const saveHistory=nodes.find(e=>e.tag==='input'&&e.type==='checkbox'&&e.handlers.change?.toString().includes('keepChat'));
@@ -220,7 +254,19 @@ test('reply actions take notes and prepare work without sending unapproved robot
  const history=JSON.parse(values.get('quantaphi:bubbles:history:v1:work-cards'));
  assert.equal(history.length,2);
  assert.equal(history[0].role,'user');
- get('button','Clear chat').handlers.click();
- assert.equal(values.has('quantaphi:bubbles:history:v1:work-cards'),false);
- assert.ok(values.has('quantaphi:bubbles:notes:v1:work-cards'),'clearing chat never destroys notes');
+ get('button','New card chat').handlers.click();
+ assert.ok(values.has('quantaphi:bubbles:history:v1:work-cards'),'starting a new conversation must not erase previously saved card chat');
+ assert.ok(values.has('quantaphi:bubbles:notes:v1:work-cards'),'starting a new chat never destroys notes');
+});
+
+test('Vertigo Macro Zoom maps actual controls without fake permission or local notes resurrection',()=>{
+ const js=source('bubbles-ai.js'),css=source('bubbles-ai.css');
+ assert.match(js,/DJ Vertigo · Macro Zoom/);
+ assert.match(js,/settingsMap=\[/);
+ assert.match(js,/locate\(\)/);
+ assert.match(js,/Switch the main Bubbles role/);
+ assert.match(js,/notes=\[\];renderNotes\(\)/);
+ assert.match(js,/window\.confirm\('Delete only the device-local Bubbles notes/);
+ assert.doesNotMatch(js,/Android settings successfully changed|phone storage cleared/);
+ assert.match(css,/\.ba-macro-role/);
 });

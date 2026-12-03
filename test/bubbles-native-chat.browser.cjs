@@ -1,0 +1,82 @@
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const http=require('node:http');
+const {chromium}=require('playwright');
+
+test('Android chat: reachable conversation and compact composer, visible pairing results and ordinary links',async()=>{
+ const server=http.createServer((req,res)=>{
+  const pathname=new URL(req.url,'http://localhost').pathname;
+  const allowed=['/robot-brain-owner.js','/bubbles.html','/bubbles-ai.js','/bubbles-ai.css','/bubbles-native-chat.css','/oracle-octaves.css','/bubbles-introduction.css'];
+  if(!allowed.includes(pathname)){res.writeHead(404);return res.end();}
+  res.setHeader('Content-Type',pathname.endsWith('.js')?'text/javascript':pathname.endsWith('.css')?'text/css':'text/html');
+  res.end(fs.readFileSync('.'+pathname));
+ });
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ let browser;
+ try{
+  browser=await chromium.launch({headless:true});
+  const page=await browser.newPage({viewport:{width:336,height:480},isMobile:true,hasTouch:true});
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  let aiCalls=0;const redeemed=[];
+  await page.route('https://**/*',async route=>{
+   const url=route.request().url();
+   if(url.endsWith('/health'))return route.fulfill({status:404,json:{ok:false}});
+   if(url.endsWith('/owner/pair/redeem')){
+    const code=route.request().postDataJSON().code;redeemed.push(code);
+    if(code==='f'.repeat(64))return route.fulfill({status:503,json:{ok:false}});
+    return route.fulfill({json:{ok:true,token:'rd_'+'b'.repeat(64)}});
+   }
+   if(url.includes('/v1/assist')){aiCalls++;return route.fulfill({json:{ok:true,output:'Received your link.'}});}
+   return route.fulfill({json:{ok:true,messages:[],capabilities:[],active:'android'}});
+  });
+  await page.addInitScript(()=>{
+   localStorage.setItem('quantaphi:bubbles:history:v1',JSON.stringify(Array.from({length:45},(_,i)=>({role:i%2?'user':'assistant',text:'Message '+i+' '+('Readable conversation. '.repeat(12))}))));
+   AbortSignal.timeout=undefined; // Older Android WebViews must still reach verification.
+  });
+  await page.goto(`http://127.0.0.1:${server.address().port}/bubbles.html?nativeOverlay=1`);
+  await page.waitForFunction(()=>window.QuantaBubbles?.isNativeOverlay);
+  const field=page.getByRole('textbox',{name:'Message Bubbles',exact:true});
+  const send=page.getByRole('button',{name:'Send',exact:true});
+  const metrics=()=>page.evaluate(()=>{
+   const thread=document.querySelector('.ba-thread'),composer=document.querySelector('.ba-composer');
+   const scrollables=[...document.querySelectorAll('.ba-panel *')].filter(e=>!['TEXTAREA','INPUT','SELECT'].includes(e.tagName)&&e.getClientRects().length&&e.clientHeight>0&&getComputedStyle(e).display!=='none'&&['auto','scroll'].includes(getComputedStyle(e).overflowY)&&e.scrollHeight>e.clientHeight+1);
+   return {scrollables:scrollables.map(e=>e.className),height:thread.clientHeight,overflow:thread.scrollHeight>thread.clientHeight,composerBottom:composer.getBoundingClientRect().bottom,viewport:visualViewport.height};
+  });
+  const ink=await page.locator('.ba-message').first().evaluate(e=>getComputedStyle(e).color);
+  assert.equal(ink,'rgb(23, 33, 43)');
+  const boxHeight=await field.evaluate(e=>e.getBoundingClientRect().height);
+  assert.ok(boxHeight<=80);
+  let m=await metrics();assert.ok(m.scrollables.includes('ba-thread')&&m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));assert.ok(m.height>100&&m.overflow,JSON.stringify(m));assert.ok(m.composerBottom<=m.viewport);
+  await page.locator('.ba-thread').evaluate(e=>e.scrollTop=0);
+  await page.locator('.ba-thread').hover();await page.mouse.wheel(0,600);
+  await page.waitForFunction(()=>document.querySelector('.ba-thread').scrollTop>0);
+  await page.locator('.ba-thread').evaluate(e=>e.scrollTop=0);
+  await field.fill('pairing code: short');await send.click();
+  assert.match(await page.locator('.ba-status').innerText(),/exactly 64/);
+  assert.equal(await page.locator('.ba-status').isVisible(),true);assert.equal(aiCalls,0);
+  await field.fill('f'.repeat(64));await send.click();
+  await page.waitForFunction(()=>document.querySelector('.ba-status').textContent.includes('Pairing not completed'));
+  assert.equal(await page.locator('.ba-status').isVisible(),true);
+  const code='a1'.repeat(32);await field.fill(code.toUpperCase());await send.click();
+  await page.waitForFunction(()=>document.querySelector('.ba-messages').textContent.includes('Robot Brain connected'));
+  assert.deepEqual(redeemed,['f'.repeat(64),code]);
+  assert.equal(await page.evaluate(()=>localStorage.getItem('infinity-work-ticket-owner-v1')),'rd_'+'b'.repeat(64));
+  assert.equal(await page.locator('.ba-messages').innerText().then(s=>s.includes(code)),false);
+  assert.equal(await page.evaluate(c=>JSON.stringify(localStorage).includes(c),code),false);
+  assert.equal(aiCalls,0);
+  await field.fill('https://example.org/Bubbles.apk');await send.click();
+  await page.waitForFunction(()=>document.querySelector('.ba-messages').textContent.includes('Received your link.'));
+  assert.equal(aiCalls,1);
+  await page.setViewportSize({width:320,height:300});
+  await page.waitForFunction(()=>document.querySelector('.ba-composer').getBoundingClientRect().bottom<=visualViewport.height+1);
+  m=await metrics();assert.ok(m.height>0);assert.ok(m.composerBottom<=m.viewport+1,JSON.stringify(m));
+  await page.getByText('Options',{exact:true}).click();
+  m=await metrics();assert.ok(m.height>=64);assert.ok(m.scrollables.includes('ba-thread'));
+  assert.ok(m.scrollables.every(name=>['ba-thread','ba-composer'].includes(name)),JSON.stringify(m));
+  await send.scrollIntoViewIfNeeded();assert.equal(await send.isVisible(),true);
+  assert.ok((await send.boundingBox()).y+(await send.boundingBox()).height<=m.viewport+1);
+  await page.screenshot({path:'/tmp/bubbles-native-chat20.png'});
+  assert.deepEqual(errors,[]);
+ }finally{await browser?.close();await new Promise(r=>server.close(r));}
+});
