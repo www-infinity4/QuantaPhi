@@ -1,4 +1,8 @@
 import {notificationSettings} from './notification-settings.mjs';
+import {auditOwnerConversation} from './conversation-work-audit.mjs';
+import {sweepOwnerWorkHistory} from './conversation-work-sweep.mjs';
+import {readbackOwnerWorkReceipt} from './work-receipt-readback.mjs';
+import {reconcileOwnerBacklog} from './conversation-ticket-reconcile.mjs';
 // Owner-only conversation archive. Kept separate from verified engineering outcomes.
 const initialized=new WeakSet();
 export const capabilities=[
@@ -20,6 +24,7 @@ export const schema=[
  'CREATE INDEX IF NOT EXISTS bubbles_sessions_recent ON bubbles_sessions(owner,updated DESC)',
  'CREATE TABLE IF NOT EXISTS bubbles_session_messages (owner TEXT NOT NULL,session_id TEXT NOT NULL,message_id TEXT NOT NULL,at INTEGER NOT NULL,PRIMARY KEY(owner,session_id,message_id))',
  'CREATE INDEX IF NOT EXISTS bubbles_session_messages_recent ON bubbles_session_messages(owner,session_id,at DESC)',
+ 'CREATE INDEX IF NOT EXISTS bubbles_session_messages_membership ON bubbles_session_messages(owner,message_id)',
  'CREATE TABLE IF NOT EXISTS bubbles_voice (owner TEXT PRIMARY KEY,client TEXT NOT NULL,expires INTEGER NOT NULL)'
 ];
 export function normalizeMessages(messages){
@@ -33,6 +38,10 @@ export function normalizeMessages(messages){
 export function searchTerms(query){return [...new Set(String(query||'').toLowerCase().match(/[a-z0-9]{3,32}/g)||[])].slice(0,12).map(x=>'"'+x+'"').join(' OR ');}
 export async function conversationMemory(db,owner,body){
  if(!initialized.has(db)){for(const sql of schema)await db.prepare(sql).run();initialized.add(db);}
+ if(body.mode==='work-audit')return auditOwnerConversation(db,owner,body);
+ if(body.mode==='work-audit-sweep')return sweepOwnerWorkHistory(db,owner,body);
+ if(body.mode==='work-audit-source-check')return readbackOwnerWorkReceipt(owner,body);
+ if(body.mode==='work-audit-reconcile')return reconcileOwnerBacklog(db,owner,body);
  if(['notification-preferences','notification-claim'].includes(body.mode))return notificationSettings(db,owner,body);
  if(['voice-claim','voice-renew','voice-status','voice-release'].includes(body.mode)){
   if(!/^[a-zA-Z0-9_-]{8,100}$/.test(body.client||''))throw Error('voice_client_invalid');

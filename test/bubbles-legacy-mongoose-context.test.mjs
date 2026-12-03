@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {legacyCartContextFor,historicalCartRecall,chooseTool} from '../workers/bubbles-tools/worker.mjs';
+import worker,{legacyCartContextFor,historicalCartRecall,chooseTool} from '../workers/bubbles-tools/worker.mjs';
 import {readFileSync} from 'node:fs';
 
 test('Bubbles contextualizes historical mongoose.os C13b0 carts without claiming source access',()=>{
@@ -40,8 +40,25 @@ test('historical C13b0 carts are answered from bounded project context before se
  assert.equal(historicalCartRecall('Read https://github.com/www-infinity4/C13b0/blob/main/README.md to compare to our older cart scripts'),false);
  assert.equal(historicalCartRecall('Explain Mongoose ODM for MongoDB'),false);
 });
-test('Bubbles only suppresses ungrounded semantic search, never registered explicit tools',()=>{
- const text=readFileSync(new URL('../workers/bubbles-tools/worker.mjs',import.meta.url),'utf8');
- assert.match(text,/tool==='oracle\.chat'&&!isSourceDraftRequest\(question\)&&!historicalCartRecall\(question\)/);
+test('historical cart chat uses bounded context without a speculative tool receipt',async()=>{
+ const question='Our old mongoose.os C13b0 cart scripts: what can you verify about this library now?';
+ const calls=[];
+ const env={AI:{run:async(model,options)=>{
+  calls.push(options);
+  return {response:'The historical description is available, but I cannot verify the private source from this conversation.'};
+ }}};
+ const request=new Request('https://bubbles-tools.marvaseater.workers.dev/v1/assist',{method:'POST',
+  headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+  body:JSON.stringify({request:question,mcp:true})});
+ const result=await (await worker.fetch(request,env)).json();
+ assert.equal(calls.length,1);
+ assert.equal(calls[0].tools,undefined);
+ assert.ok(calls[0].messages.some(message=>message.content.includes('historical description, not a live GitHub read')));
+ assert.equal(result.receipt.tool,'oracle.chat');
+ assert.equal(result.receipt.repositoryActionsVerified,false);
+ assert.match(result.output,/cannot verify the private source/);
+});
+test('explicit source requests retain their registered tools',()=>{
  assert.equal(chooseTool('Bubbles, read README.md in GitHub repository www-infinity4/QuantaPhi'),'github.read_file');
+ assert.equal(chooseTool('Search the web for historical mongoose carts'),'web.search');
 });

@@ -68,7 +68,9 @@ test('Media Star commands resolve to the real player and person picker, not the 
  const player=findCard('Media Star');
  assert.equal(player.id,'media-star');
  assert.equal(player.mount,'fredSpacesRadio');
- assert.deepEqual(player.extraMounts,['followingSpacesRadio']);
+ assert.deepEqual(player.extraMounts,['followingSpacesRadio','asteroidSpacesRadio']);
+ assert.ok(player.scripts.includes('asteroid-spaces-radio.mjs'));
+ assert.equal(findCard('ASTEROID RADIO Spaces').mount,'asteroidSpacesRadio');
  assert.ok(player.scripts.includes('fred-spaces-radio.js'));
  assert.ok(player.scripts.includes('following-spaces-radio.js'));
  assert.equal(findCard('Media Star Creator').mount,'mediaStarCreator');
@@ -191,5 +193,27 @@ test('iframe navigation without a rendered card never reports a successful open 
   document.createElement=originalCreate;
   const retried=await w.handle({action:'open',card:findCard('Media Star')});
   assert.match(retried.message,/open in chat/);
+ }finally{delete globalThis.document;delete globalThis.location;}
+});
+
+test('initial sandboxed about:blank load cannot abort a same-origin Story Writer card',async()=>{
+ const {Node}=dom();
+ try{
+  const originalCreate=document.createElement;
+  document.createElement=tag=>{
+   const el=originalCreate(tag);
+   if(tag==='iframe'){
+    let first=true;
+    Object.defineProperty(el.contentWindow,'location',{configurable:true,get(){
+     if(first){first=false;queueMicrotask(()=>el.listeners.load?.());throw new DOMException('opaque initial document','SecurityError');}
+     return {origin:'https://quantaphi.org'};
+    }});
+   }
+   return el;
+  };
+  const w=new CardWorkspace(new Node('section'));
+  const opened=await w.handle({action:'open',card:findCard('Story Writer')});
+  assert.match(opened.message,/Story Writer is open in chat/);
+  assert.equal(w.active.loaded,true);
  }finally{delete globalThis.document;delete globalThis.location;}
 });

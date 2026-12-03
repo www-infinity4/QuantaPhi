@@ -24,6 +24,25 @@ test('actual voice request, not persona history, selects the web and weather too
  assert.equal(weatherPlace('Tell me the weather today in Albia, Iowa'),'Albia, Iowa');
  assert.equal(lookupKind('Build a weather app'),null); // Engineering work is not a live weather lookup.
 });
+test('Android speech weather search uses Albia, Iowa rather than a stale phone location',async()=>{
+ const spoken=['Weather search Albia Iowa','Weather Albia Iowa',
+  'Search for Albia Iowa weather','Bubbles weather search Albia, Iowa'];
+ for(const utterance of spoken){
+  assert.equal(chooseTool(utterance),'weather.current',utterance);
+  assert.match(weatherPlace(utterance,{city:'Omaha',state:'Nebraska'}),/^Albia(?:,)? Iowa$/i);
+  const outcome=await currentWeather(utterance,{city:'Omaha',state:'Nebraska'},weatherFetch);
+  assert.equal(outcome.ok,true,utterance);
+  assert.match(outcome.location,/Albia, Iowa/);
+  assert.equal(outcome.temperatureF,63);
+ }
+});
+test('weather never substitutes a different-state city on geocoding ambiguity',async()=>{
+ const conflicting=async url=>Response.json(String(url).includes('geocoding-api')?
+  {results:[{name:'Albia',admin1:'Nebraska',country:'United States',latitude:39,longitude:-96}]}:mockForecast);
+ const result=await currentWeather('Weather search Albia Iowa',null,conflicting);
+ assert.equal(result.ok,false);
+ assert.match(result.output,/will not use weather for a different place/);
+});
 test('missing town asks once rather than inventing precise coordinates',async()=>{
  const r=await call({request:'How is the weather?'});
  const body=await r.json();
@@ -95,7 +114,8 @@ test('same Android Bubbles conversation bypasses model-only chat for live lookup
  assert.match(source,/const weatherContinuation=/);
  assert.match(source,/bubbles-weather-town/);
  assert.match(source,/do i need an umbrella/);
- assert.match(source,/sourceTool\?/);
+ assert.match(source,/status\.textContent=json\.answerStatus==='partial'/);
+ assert.doesNotMatch(source,/Bubbles model \+ verified tool:/);
  assert.match(source,/ba-search-sources/);
  assert.match(source,/body:JSON.stringify\(lookupPayload\(\)\)/);
 });
@@ -195,7 +215,7 @@ test('model-suggested tools never turn a repository repair or greeting into a re
  r=await call({request:'Hello Bubbles',mcp:true},env);
  data=await r.json();
  assert.equal(data.receipt.tool,'oracle.chat');
- assert.equal(selections,1);
+ assert.equal(selections,0,'greetings should avoid the redundant read-only AI selector');
  assert.equal(chats,2);
 });
 

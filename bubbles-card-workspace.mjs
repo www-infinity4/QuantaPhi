@@ -1,15 +1,19 @@
 import {cards,cardIntent} from './bubbles-card-catalog.mjs';
-import {cardControlDecision,safeCardControls,toolReply} from './bubbles-action-driver.mjs';
+import {cardControlDecision,safeCardControls,toolReply,cardStatusSnapshot,changedCardStatus} from './bubbles-action-driver.mjs?v=20261022-observed-card1';
+import {compactCardDocument} from './bubbles-card-surface.mjs';
 export {cardIntent,cards};
 export class CardWorkspace{
  constructor(container,onEvidence=()=>{},onClose=()=>{},onEdit=()=>{}){
   this.container=container;this.onEvidence=onEvidence;this.onClose=onClose;this.onEdit=onEdit;this.frames=new Map();this.active=null;this.lastSuggestedWords=[];
+  this.pageTools=[];
   this.heading=document.createElement('h3');this.status=document.createElement('p');this.status.setAttribute('role','status');
   this.stage=document.createElement('div');this.actions=document.createElement('div');this.actions.className='ba-card-toolbar';
   this.escape=event=>{if(event.key==='Escape'&&!this.container.hidden){event.preventDefault();this.close();}};
   container.addEventListener('keydown',this.escape);document.addEventListener?.('keydown',this.escape);
-  for(const [label,action] of [['Back to chat',()=>this.close()],['Play',()=>this.play()],['Diagnose card',()=>this.diagnose()],['Draft edit',()=>this.draftEdit()],['Close card',()=>this.close()]]){
-   const button=document.createElement('button');button.type='button';button.className='ba-miniaction';button.textContent=label;button.onclick=action;this.actions.append(button);
+  for(const [label,action] of [['Back to chat',()=>this.close()],['Play',()=>this.play()],['Open webpage',()=>this.open(this.active?.card,false,this.active?.mode==='page'?'card':'page')],['Diagnose card',()=>this.diagnose()],['Draft edit',()=>this.draftEdit()],['Close card',()=>this.close()]]){
+   const button=document.createElement('button');button.type='button';button.className='ba-miniaction';button.textContent=label;button.onclick=action;if(['Diagnose card','Draft edit'].includes(label)){this.pageTools.push(button);button.hidden=true;}
+   if(label==='Open webpage')this.pageButton=button;
+   this.actions.append(button);
   }
   container.className='ba-card-workspace';container.hidden=true;container.append(this.heading,this.status,this.actions,this.stage);
  }
@@ -27,7 +31,7 @@ export class CardWorkspace{
   if(intent.action==='suggest-words')return this.suggestWords();
   if(intent.action==='add-suggested-words')return this.addWords(this.lastSuggestedWords.join(', '));
   if(intent.action==='add-words')return this.addWords(intent.words);
-  if(intent.action==='edit'){const opened=await this.open(intent.card,false);if(this.active?.loaded)this.draftEdit();return opened;}
+  if(intent.action==='edit'){const opened=await this.open(intent.card,false,'page');if(this.active?.loaded)this.draftEdit();return opened;}
   return this.open(intent.card,intent.action==='play');
  }
  async pressControl(label){
@@ -46,33 +50,51 @@ export class CardWorkspace{
   try{
    // Only a named, unique, visible, enabled and non-sensitive card control.
    // Browser scripts still enforce all wallet/owner permissions independently.
+   const targetDoc=decision.control.element.ownerDocument||doc;
+   const before=cardStatusSnapshot(targetDoc);
    decision.control.element.click();
-   const receipt={status:'safe_click',label:decision.control.label,card:record.card.title};
+   // Bound observation to the selected control's document; never infer a
+   // server write, deployment or audio result from a page's status text.
+   let observedStatus=[];
+   for(let attempt=0;attempt<6;attempt++){
+    if(this.active!==record)break;
+    observedStatus=changedCardStatus(before,cardStatusSnapshot(targetDoc));
+    if(observedStatus.length)break;
+    await new Promise(resolve=>setTimeout(resolve,100));
+   }
+   const receipt={status:'safe_click',label:decision.control.label,card:record.card.title,observedStatus};
    this.onEvidence({...this.getEvidence(record),controlAction:receipt,loaded:true});
    return {...receipt,message:toolReply(receipt)};
   }catch(error){return {status:'tap_failed',message:'Card control did not accept the tap: '+String(error.message||error).slice(0,130)}}
  }
  pause(record){if(record)for(const media of record.media)try{media.pause();}catch{}}
  close(){this.pause(this.active);this.active=null;this.container.hidden=true;this.onEvidence(null);this.onClose();}
- async open(card,play){
+ async open(card,play,mode='card'){
+  if(!card)return {message:'Choose a card first.'};
+  const frameKey=card.id+':'+mode;
+  for(const button of this.pageTools)button.hidden=mode!=='page';
+  this.pageButton.textContent=mode==='page'?'Use card':'Open webpage';
   this.pause(this.active);this.stage.hidden=false;this.container.querySelector('.ba-card-catalog')?.remove();this.container.hidden=false;this.heading.textContent=card.title;this.status.textContent='Opening '+card.title+'…';
-  let record=this.frames.get(card.id);
+  let record=this.frames.get(frameKey);
   if(!record){
    const frame=document.createElement('iframe');frame.title=card.title;frame.allow='autoplay; fullscreen';
    frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-forms allow-popups');
-   record={card,frame,media:new Set(),errors:[],loaded:false};
+   record={card,mode,frame,media:new Set(),errors:[],loaded:false};
    record.ready=new Promise((resolve,reject)=>{
+    let opaqueLoadSeen=false;
     const timer=setTimeout(()=>reject(Error('Card loading timed out')),20000);
-    frame.addEventListener('load',()=>{
-     clearTimeout(timer);
+    const onLoad=()=>{
      try{
-      // A catalog route must remain on our origin; redirected third-party pages are not controlled.
+      // Sandboxed iframes can emit one opaque initial about:blank load before
+      // their declared same-origin card route commits. Ignore only that first
+      // SecurityError; a second opaque/cross-origin load fails closed.
       if(frame.contentWindow.location.origin!==location.origin)throw Error('Card left the suite origin');
       const win=frame.contentWindow;
+      if(mode==='card'&&!card.mount)compactCardDocument(win.document,card);
       // Iframe 'load' includes HTTP fallback pages and asset failures.
       // Local cards must report actual registered-script rendering, not just
       // navigation to an empty or broken host document.
-      if(card.mount){
+      if(card.mount&&mode==='card'){
        const report=win.BubblesCardDiagnostics?.();
        if(report?.id!==card.id||report?.loaded!==true)
         throw Error('Registered card did not finish loading: '+String(report?.errors?.at(-1)||win.document.getElementById('host-status')?.textContent||'no verified card host').slice(0,170));
@@ -88,11 +110,15 @@ export class CardWorkspace{
       const thisWorkspace=this;
       for(const media of win.document.querySelectorAll('audio,video'))record.media.add(media);
       win.addEventListener('error',event=>record.errors.push(String(event.message||'Card error').slice(0,180)));
-      record.loaded=true;resolve();
-     }catch(error){reject(error);}
-    },{once:true});
+      record.loaded=true;clearTimeout(timer);frame.removeEventListener?.('load',onLoad);resolve();
+     }catch(error){
+      if(error?.name==='SecurityError'&&!opaqueLoadSeen){opaqueLoadSeen=true;return;}
+      clearTimeout(timer);frame.removeEventListener?.('load',onLoad);reject(error);
+     }
+    };
+    frame.addEventListener('load',onLoad);
    });
-   frame.src=card.url;this.frames.set(card.id,record);
+   frame.src=mode==='page'?(card.pageUrl||card.url):card.url;this.frames.set(frameKey,record);
    if(this.frames.size>3){const [id,old]=this.frames.entries().next().value;this.pause(old);old.frame.remove();this.frames.delete(id);}
   }
   this.active=record;
@@ -102,7 +128,7 @@ export class CardWorkspace{
   try{
    await record.ready;if(this.active!==record)return {message:'Card selection changed.'};
    this.onEvidence({...this.getEvidence(record),loaded:true});
-   this.status.textContent=card.title+' is open in chat.'+
+   this.status.textContent=card.title+(mode==='page'?' webpage is open for inspection.':' is open in chat.')+
     (['media-star','fred-spaces'].includes(card.id)?
      ' Fred’s Space is linked to the original X replay. Tap ▶ in the card to listen; audio has not been confirmed.':'');
    if(play)return this.play();
@@ -110,7 +136,7 @@ export class CardWorkspace{
   }catch(error){
    record.errors.push(String(error.message||error).slice(0,180));
    // Failed iframe loads must be retryable on the next owner command.
-   this.pause(record);record.frame.remove();this.frames.delete(card.id);
+   this.pause(record);record.frame.remove();this.frames.delete(frameKey);
    this.status.textContent='Card could not open: '+String(error.message||error).slice(0,180);
    this.onEvidence({cardId:card.id,title:card.title,repository:card.repository,loaded:false,errors:[...record.errors]});
    return {message:this.status.textContent};

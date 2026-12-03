@@ -3,11 +3,11 @@
 // pretending to click cross-origin websites. Provider logins stay in Chrome.
 const SERVICE='https://bubbles-cloud-browser.marvaseater.workers.dev/v1/browser';
 let panelInstance=null, agent=null;
-const destinations={cloudflare:'https://dash.cloudflare.com/',starquest:'https://quantaphi.org/starquest/',bubbles:'https://quantaphi.org/bubbles.html',github:'https://github.com/www-infinity4',chatgpt:'https://chatgpt.com/',gemini:'https://gemini.google.com/',claude:'https://claude.ai/',quantaphi:'https://quantaphi.org/'};
+const destinations={cloudflare:'https://dash.cloudflare.com/',starquest:'https://quantaphi.org/starquest/',bubbles:'https://quantaphi.org/bubbles.html',github:'https://github.com/www-infinity4',chatgpt:'https://chatgpt.com/',gemini:'https://gemini.google.com/',claude:'https://claude.ai/',copilot:'https://github.com/copilot/agents',quantaphi:'https://quantaphi.org/'};
 export function browserSpeechIntent(input){
  const utterance=String(input||'').trim().replace(/^(?:(?:hey|okay|please|bubbles)[,\s]+)+/i,'');
  const browser=/\b(?:cloud|remote|chrome)\s+browser\b|\bbrowser run\b|\bin (?:the )?browser\b/i.test(utterance);
- const namedOpen=/^(?:open|launch|go to|visit)\s+(?:(?:the|my)\s+)?(?:cloudflare|chat\s?gpt|gemini|claude|starquest|bubbles(?: chat)?|quantaphi)(?:\s+(?:website|page|app))?[.!?]*$/i.test(utterance);
+ const namedOpen=/^(?:open|launch|go to|visit)\s+(?:(?:the|my)\s+)?(?:cloudflare|chat\s?gpt|gemini|claude|copilot|starquest|bubbles(?: chat)?|quantaphi)(?:\s+(?:website|page|app))?[.!?]*$/i.test(utterance);
  if(!browser&&!namedOpen)return null;
  const show=/^(?:show|display|bring up|pull up|see|watch)\b/i.test(utterance)||namedOpen;
  const url=utterance.match(/https:\/\/[^\s"'<>]+/i)?.[0]||'';
@@ -67,7 +67,9 @@ export function mount({host,ownerHeaders,reveal=false}){
  // Owner signs in interactively; no provider credentials stored in Bubbles.
  const chatgpt=element('button','ChatGPT · sign in');
  const gemini=element('button','Gemini · sign in');
- for(const button of [start,refresh,stop,add,cloudflare,chatgpt,gemini]){button.type='button';button.style.cssText='min-height:44px;padding:9px;border-radius:10px;border:1px solid #7767a5;background:#fff;color:#322754';controls.append(button);}
+ const claude=element('button','Claude · sign in');
+ const copilot=element('button','GitHub Copilot');
+ for(const button of [start,refresh,stop,add,cloudflare,chatgpt,gemini,claude,copilot]){button.type='button';button.style.cssText='min-height:44px;padding:9px;border-radius:10px;border:1px solid #7767a5;background:#fff;color:#322754';controls.append(button);}
  wrap.append(controls,address);
  // Device-size inspection changes the remote Chrome viewport through CDP.
  // A web preview is not the native phone display; the APK's own screen sharing
@@ -204,7 +206,7 @@ export function mount({host,ownerHeaders,reveal=false}){
      return result;
    }finally{clearTimeout(timeout);}
  }
- const loading=(value)=>{busy=value;for(const b of [start,stop,refresh,add,cloudflare,chatgpt,gemini,phonePreview,desktopPreview])b.disabled=value;};
+ const loading=(value)=>{busy=value;for(const b of [start,stop,refresh,add,cloudflare,chatgpt,gemini,claude,copilot,phonePreview,desktopPreview])b.disabled=value;};
  const show=(result)=>{
    if(result.sessionId)state={sessionId:result.sessionId,proof:result.proof||state?.proof,targetId:result.targetId||state?.targetId};
    if(result.url){
@@ -245,7 +247,7 @@ export function mount({host,ownerHeaders,reveal=false}){
   address.value=destinations.cloudflare;
   void action(state?'tab':'start',{url:destinations.cloudflare});
  });
- for(const [button,url] of [[chatgpt,destinations.chatgpt],[gemini,destinations.gemini]]){
+ for(const [button,url] of [[chatgpt,destinations.chatgpt],[gemini,destinations.gemini],[claude,destinations.claude],[copilot,destinations.copilot]]){
   button.addEventListener('click',()=>{
    address.value=url;
    // Tabs share one Chrome profile; owner selects the desired provider account.
@@ -291,14 +293,29 @@ export function mount({host,ownerHeaders,reveal=false}){
    show(started);
    return 'Cloud Chrome opened '+requested.url+'. The live session was confirmed.';
   }
+  const beforeClick=requested.action==='click'?await call('read').catch(()=>null):null;
   const result=await call(requested.action,requested);
   if(result.ok!==true||result.result?.ok===false)throw Error(result.result?.error||result.error||'browser_operation_unverified');
   if(requested.action==='navigate')return result.result?.navigationRequested?
    'Cloud Chrome requested navigation to '+requested.url+'. The loaded page has not yet been read.':
    'Chrome did not confirm navigation.';
-  if(requested.action==='read')return 'Cloud browser read: '+String(result.result?.title||'Untitled')+' · '+
-   String(result.result?.url||'')+'\n'+String(result.result?.text||'').slice(0,7000);
-  if(requested.action==='click')return 'Cloud browser clicked '+String(result.result?.label||requested.label)+'. The changed page has not yet been read.';
+  if(requested.action==='read'){
+   const controls=(Array.isArray(result.result?.controls)?result.result.controls:[]).filter(c=>c?.label).slice(0,18)
+    .map(c=>c.label+(c.context?' — '+c.context:'')+(c.disabled?' (disabled)':'')).join('; ');
+   return 'Cloud browser read: '+String(result.result?.title||'Untitled')+' · '+
+    String(result.result?.url||'')+'\n'+String(result.result?.text||'').slice(0,6400)+
+    (controls?'\nVisible controls: '+controls:'');
+  }
+  if(requested.action==='click'){
+   await new Promise(resolve=>setTimeout(resolve,350));
+   const checked=await call('read').catch(()=>null);
+   const before=beforeClick?.result,after=checked?.result;
+   const changed=Boolean(before&&after&&(before.url!==after.url||before.text!==after.text));
+   return 'Cloud browser sent a click to '+String(result.result?.label||requested.label)+'. '+
+    (changed?'I re-read the page and confirmed its text or location changed.':
+     'I have not confirmed a resulting page change or media playback.')+
+    (after?.title?' Current page: '+String(after.title).slice(0,120)+'.':'');
+  }
   if(requested.action==='type')return 'Cloud browser typed '+result.result.characters+' characters in '+String(result.result.field||'the field')+'. I did not submit the form.';
   return 'Browser action returned a verified server receipt.';
  }};
