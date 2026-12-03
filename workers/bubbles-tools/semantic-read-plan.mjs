@@ -13,6 +13,7 @@ const STOP=new Set(['the','and','for','with','what','when','where','which','that
  'from','into','some','give','tell','find','show','search','look','online',
  'latest','current','more','information','anything','something','it']);
 const terms=value=>normalize(value).split(' ').filter(w=>w.length>2&&!STOP.has(w));
+export const semanticReadTools=Object.freeze(['web_search','weather_current','resonance_calculate','news_headlines']);
 const matches=(a,b)=>Math.abs(Number(a)-Number(b))<1e-9*Math.max(1,Math.abs(a),Math.abs(b));
 const requestHasCall=result=>{
  const calls=result?.choices?.[0]?.message?.tool_calls||result?.tool_calls||
@@ -33,6 +34,8 @@ export function compileSemanticReadPlan(utterance,decision){
    'I need a clearer target or the missing values before I can use that tool. No action was taken.');
   return Object.freeze({status:'conversation',action:null});
  }
+ if(!semanticReadTools.includes(proposal.name))return needs('unresolved_or_invalid_tool_request',
+  'I need a clearer target or the missing values before I can use that tool. No action was taken.');
  const question=String(utterance||'').slice(0,2500);
  if(!question.trim())return needs('request_missing','Tell me what you would like to find or calculate.');
  // For physical quantities require that the source text itself supplies
@@ -57,11 +60,10 @@ export function compileSemanticReadPlan(utterance,decision){
     'Which town and state should I use? I will not guess your location.');
  }
  if(proposal.name==='web_search'){
-  // Semantic reformulation is allowed, but at least one meaningful topic
-  // token must be present in the original utterance. "Search that" cannot
-  // become a model-invented person, city, or website.
+  // Every meaningful search term must be present in the original utterance.
+  // "Search that" cannot become a model-invented person, city, or website.
   const source=new Set(terms(question)),topic=terms(proposal.query);
-  if(!topic.length||!topic.some(word=>source.has(word)))
+  if(!topic.length||!topic.every(word=>source.has(word)))
    return needs('search_subject_not_grounded',
     'What subject would you like me to search for?');
  }

@@ -28,7 +28,7 @@ test('same semantic goal across differently worded requests executes the same re
   let modelCalls=0;
   const result=await assist(request,async(model,options)=>{
    modelCalls++;
-   assert.equal(model,'@cf/openai/gpt-oss-120b');
+   assert.equal(model,'@cf/openai/gpt-oss-20b');
    assert.equal(options.tool_choice,'auto');
    assert.ok(options.tools.some(t=>t.function.name==='resonance_calculate'));
    assert.ok(options.tools.every(t=>!/(?:github|browser|write|deploy)/i.test(t.function.name)));
