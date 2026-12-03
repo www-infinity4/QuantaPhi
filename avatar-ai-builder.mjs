@@ -303,8 +303,9 @@ function mountBuilder(root) {
     requestAnimationFrame(() => {
       positionPending = false;
       const launcher = document.querySelector('.ba-launcher');
-      if (!launcher || !document.body.classList.contains('avatar-builder-viewing')) return;
+      if (!launcher || launcher.hidden || !document.body.classList.contains('avatar-builder-viewing')) return;
       const {width, height} = launcher.getBoundingClientRect();
+      if (!width || !height) return;
       const right = Math.max(12, window.innerWidth - width - 12);
       const bottom = Math.max(12, window.innerHeight - height - 12);
       const controls = [...document.querySelectorAll('#avatarBuilder button, #avatarBuilder input, #avatarBuilder select, #avatarBuilder textarea, #avatarBuilder summary, .bubbles-site-nav a, .bubbles-site-nav summary')]
@@ -322,7 +323,7 @@ function mountBuilder(root) {
   window.addEventListener('scroll', positionLauncher, {passive:true});
   window.addEventListener('resize', positionLauncher);
   new MutationObserver(positionLauncher).observe(root, {subtree:true, childList:true, attributes:true});
-  new MutationObserver(positionLauncher).observe(document.body, {childList:true});
+  new MutationObserver(positionLauncher).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['hidden']});
   positionLauncher();
 }
 

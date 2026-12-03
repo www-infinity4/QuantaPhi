@@ -39,6 +39,15 @@ test('Bubbles chat remains accessible while the builder is visible', async ({pag
     await expect.poll(() => page.evaluate(({x,y}) => Boolean(document.elementFromPoint(x,y)?.closest('.ba-launcher')),
       {x:box.x+box.width/2,y:box.y+box.height/2})).toBe(false);
   }
+  await launcher.evaluate(element => { element.hidden = true; });
+  await page.setViewportSize({width:320, height:844});
+  await launcher.evaluate(element => { element.hidden = false; });
+  await expect.poll(async () => {
+    const box = await launcher.boundingBox();
+    return box && box.x >= 0 && box.x + box.width <= 320;
+  }).toBe(true);
+  await launcher.click();
+  await expect(page.locator('.ba-panel textarea[aria-label="Message Bubbles"]')).toBeVisible();
 });
 
 for (const width of [320, 360, 393, 1024]) {
