@@ -41,6 +41,15 @@ export function visibleSpotlightPrice(row,now=Date.now()){
  const deadline=Math.min(Date.parse(row?.checked_at)+DAY,row?.price_expires_at||Infinity);
  return row?.price&&Number.isFinite(deadline)&&now<=deadline?row.price:'';
 }
+// The published static file can lag behind the hourly data branch.
+// Accept only recent, correctly shaped snapshots; always prefer the newest.
+export function newerSpotlightSnapshot(current,candidate,now=Date.now()){
+ const checked=Date.parse(candidate?.checked_at);
+ if(candidate?.schema_version!==1||!candidate.cards||typeof candidate.cards!=='object'||
+  !Number.isFinite(checked)||checked>now+300000||now-checked>7*DAY)return current;
+ const prior=Date.parse(current?.checked_at);
+ return !current||!Number.isFinite(prior)||checked>prior?candidate:current;
+}
 export function chooseSpotlight(items,{seen=[],interests=[],last=''}={}){
  const used=new Set(seen);let pool=items.filter(x=>x.id!==last&&!used.has(x.id));
  if(!pool.length)pool=items.filter(x=>x.id!==last);if(!pool.length)pool=items;
@@ -48,17 +57,28 @@ export function chooseSpotlight(items,{seen=[],interests=[],last=''}={}){
  const score=x=>(x.kind==='Product'?2:0)+words.reduce((n,w)=>n+Number((x.title+' '+x.category+' '+x.description).toLowerCase().includes(w)),0);
  return [...pool].sort((a,b)=>score(b)-score(a)||Date.parse(b.checked_at)-Date.parse(a.checked_at))[0]||null;
 }
+/* Do not wait for a slow GitHub/raw host before asking the local snapshot.
+ * Select the newest properly validated, source-backed result after bounded
+ * concurrent reads; one failed source must not suppress the other. */
+export async function readLatestSpotlightSnapshot(fetcher=fetch,now=Date.now()){
+ const candidates=await Promise.all(DATA.map(async endpoint=>{
+  try{
+   const response=await fetcher(endpoint+'?checked='+now,{
+    cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(3500)
+   });
+   return response.ok?await response.json():null;
+  }catch{return null}
+ }));
+ return candidates.reduce((best,item)=>newerSpotlightSnapshot(best,item,now),null);
+}
 async function snapshot(){
  if(snapshotPromise&&Date.now()-snapshotAt<TTL)return snapshotPromise;
- snapshotAt=Date.now();snapshotPromise=(async()=>{
-  let newest=null;
-  for(const endpoint of DATA){try{
-   const r=await fetch(endpoint+'?checked='+Date.now(),{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(9000)});
-   if(!r.ok)continue;const d=await r.json(),t=Date.parse(d.checked_at);
-   if(d.schema_version===1&&d.cards&&Number.isFinite(t)&&t<=Date.now()+300000){return d;}
-  }catch{}}
-  return newest;
- })();return snapshotPromise;
+ snapshotAt=Date.now();
+ snapshotPromise=readLatestSpotlightSnapshot().then(value=>{
+  if(!value)snapshotAt=Date.now()-TTL+45000;
+  return value;
+ });
+ return snapshotPromise;
 }
 export async function fetchSpotlights(card,fetcher=fetch){
  const previous=cache.get(card.id);if(previous&&Date.now()-previous.at<TTL)return previous.items;
@@ -72,7 +92,7 @@ export async function fetchSpotlights(card,fetcher=fetch){
   const intent=['Shopping','Restaurants','Auctions','Trading cards'].includes(card.category)?' listings':' source photos';
   const q='site:'+new URL(card.official).hostname.replace(/^www\./,'')+' '+text(card.query||card.feature||card.name,100)+intent;
   const url=BROKER+'?'+new URLSearchParams({q,format:'json',categories:'images',safesearch:'1'});
-  const r=await fetcher(url,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(10000)});
+  const r=await fetcher(url,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(4500)});
   if(r.ok){const data=await r.json();const indexed=normalizeSpotlights({schema_version:1,items:(data.results||[]).slice(0,35).map(row=>({
    url:row.url,image:row.img_src||row.thumbnail_src||row.thumbnail,title:row.title,
    description:row.content||row.description,category:card.category,checked_at:new Date().toISOString(),method:'indexed'
@@ -97,14 +117,16 @@ export function mountRotatingSpotlights(article,card,{onEmpty}={}){
  let requested=new URLSearchParams(location.search).get('spotlight')||'';
  let items=[],active=false,loading=false,lastFetch=0,current=null,paused=globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches||false,hover=false;
  const isVisible=()=>!document.hidden&&article.isConnected&&article.getClientRects().length>0;
- function show({advance=false}={}){
+ function show({advance=false,preserve=false}={}){
   if(advance)requested='';
   if(article.dataset.spotlightManual==='true')return;
   if(items.length&&items.every(x=>history.seen.includes(x.id)))history={seen:[],last:history.last};
   let state;try{state=cleanFeedState(JSON.parse(localStorage.getItem(FEED_STORAGE_KEY)))}catch{state=cleanFeedState({})}
   // Use explicit follows and bounded card categories; never raw searches.
   const interests=state.following.concat(Object.keys(state.counts).sort((a,b)=>state.counts[b]-state.counts[a]).slice(0,12));
-  const row=requestedSpotlight(items,requested,card.official)||chooseSpotlight(items,{...history,interests});if(!row)return;
+  const row=requestedSpotlight(items,requested,card.official)||
+   (preserve?items.find(x=>x.id===current?.id):null)||
+   chooseSpotlight(items,{...history,interests});if(!row)return;
   current=row;history={seen:[...history.seen.filter(x=>x!==row.id),row.id].slice(-items.length),last:row.id};
   try{localStorage.setItem(key,JSON.stringify(history))}catch{}
   visual.replaceChildren();const image=el('img','qcs-photo');image.alt=row.title;image.decoding='async';image.referrerPolicy='no-referrer';
@@ -125,13 +147,13 @@ export function mountRotatingSpotlights(article,card,{onEmpty}={}){
  }
  function updatePrice(){const amount=visibleSpotlightPrice(current);price.textContent=amount?amount+' · source price':'See current price and availability at the source'}
  async function refresh(){if(loading||Date.now()-lastFetch<TTL)return;loading=true;
-  try{const result=await fetchSpotlights(card);lastFetch=Date.now();if(result.length){items=result;if(isVisible()&&!panel.contains(document.activeElement))show()}else onEmpty?.()}
+  try{const result=await fetchSpotlights(card);lastFetch=Date.now();if(result.length){items=result;if(isVisible()&&!panel.contains(document.activeElement))show({preserve:Boolean(current)})}else onEmpty?.()}
   finally{loading=false}
  }
- function activate(){active=true;if(!items.length||Date.now()-lastFetch>=TTL)void refresh();else if(!panel.contains(document.activeElement))show()}
+ function activate(){active=true;if(!items.length||Date.now()-lastFetch>=TTL)void refresh();else if(!current&&!panel.contains(document.activeElement))show()}
  article.addEventListener('oracle:activate',activate);
  const observer=typeof IntersectionObserver==='undefined'?null:new IntersectionObserver(entries=>{
-  active=entries.some(x=>x.isIntersecting);if(active)activate();
+  const wasActive=active;active=entries.some(x=>x.isIntersecting);if(active&&!wasActive)activate();
  });observer?.observe(article);
  next.addEventListener('click',()=>show({advance:true}));pause.addEventListener('click',()=>{paused=!paused;pause.textContent=paused?'Resume':'Pause';pause.setAttribute('aria-pressed',String(paused))});
  panel.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hover=true});panel.addEventListener('pointerleave',()=>{hover=false});

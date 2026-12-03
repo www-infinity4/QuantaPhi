@@ -49,3 +49,52 @@ test('existing Bubbles app includes an in-panel activity surface without a secon
  for(const file of ['index.html','bubbles.html'])assert.match(src(file),/bubbles-ai\.js/);
  assert.doesNotMatch(src('bubbles-iteration-bubbles.mjs'),/localStorage|fetch\(|innerHTML|credentials/);
 });
+test('a new chat resets stale role statuses and a real turn begins with visible processing',()=>{
+ const queued=applyIterationEvent(newIterationState(),{type:'job',status:'queued',repository:'www-infinity4/QuantaPhi'});
+ const changed=applyIterationEvent(queued,{type:'session_changed'});
+ assert.equal(changed.build.status,'idle');
+ const started=applyIterationEvent(changed,{type:'turn_started'});
+ assert.equal(started.think.status,'active');
+ assert.equal(started.research.status,'idle');
+});
+
+test('the activity display lives inside the scrolling transcript, not in the composer',()=>{
+ const module=src('bubbles-iteration-bubbles.mjs');
+ const main=src('bubbles-ai.js');
+ assert.match(module,/chatScroll\.insertBefore\(box,conversation\.nextSibling\)/);
+ assert.doesNotMatch(module,/status\.after\(box\)/);
+ assert.match(main,/mountBubbleIterations\(\{launcher,panel,status,chatScroll,conversation\}\)/);
+});
+
+test('activity controls are phone-legible despite the generic Bubbles button rule',()=>{
+ const css=src('bubbles-ai.css');
+ assert.match(css,/button\.ba-iteration-button\s*\{/);
+ assert.match(css,/\.ba-iteration-row\s*\{display:grid;grid-template-columns:repeat\(4,minmax\(0,1fr\)\)/);
+ assert.match(css,/font:700 13px\/1\.25 system-ui,sans-serif!important/);
+});
+
+test('the real chat turn emits completion and Think cannot remain permanently active',()=>{
+ let state=applyIterationEvent(newIterationState(),{type:'turn_started'});
+ assert.equal(state.think.status,'active');
+ state=applyIterationEvent(state,{type:'memory',state:'retrieved'});
+ state=applyIterationEvent(state,{type:'turn_finished',failed:false});
+ assert.equal(state.think.status,'idle');
+ assert.equal(state.memory.status,'verified');
+ const failed=applyIterationEvent(applyIterationEvent(newIterationState(),{type:'turn_started'}),{type:'turn_finished',failed:true});
+ assert.equal(failed.think.status,'blocked');
+ assert.match(failed.think.message,/failed|could not/i);
+ assert.match(src('bubbles-ai.js'),/type:'turn_finished',failed:failedTurn/);
+});
+
+test('a failed turn remains visibly blocked after queued orb mutations until a fresh turn',()=>{
+ let state=applyIterationEvent(newIterationState(),{type:'turn_started'});
+ state=applyIterationEvent(state,{type:'turn_finished',failed:true});
+ assert.equal(state.think.status,'blocked');
+ state=applyIterationEvent(state,{type:'orb',state:'idle'});
+ assert.equal(state.think.status,'blocked','late idle orb cannot erase a failed turn');
+ state=applyIterationEvent(state,{type:'orb',state:'listening'});
+ assert.equal(state.think.status,'blocked');
+ assert.equal(state.listen.status,'active');
+ state=applyIterationEvent(state,{type:'turn_started'});
+ assert.equal(state.think.status,'active','a new turn clears the old failure');
+});

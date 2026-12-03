@@ -2,7 +2,7 @@
  * Browser-only display; never a tool/permission grant, hidden reasoning stream,
  * wallet operation, extra floating assistant, or independent agent executor.
  */
-import {newBitSession,applyBitObservation} from './bubbles-bit-session.mjs?v=20261101-bits1';
+import {newBitSession,applyBitObservation} from './bubbles-bit-session.mjs?v=20261104-credit1';
 export const BUBBLE_ROLES=Object.freeze([
  {id:'listen',label:'Listen',help:'Actual voice capture state from the Bubbles orb.'},
  {id:'think',label:'Think',help:'A response is being processed. Private model reasoning is not displayed.'},
@@ -14,7 +14,7 @@ export const BUBBLE_ROLES=Object.freeze([
 ]);
 const STATES=new Set(['idle','active','queued','review','verified','blocked']);
 const WORK_STATES=new Set(['queued','ready','working','blocked','committed_unverified','merged_verified','deployed_verified','completed','complete','superseded']);
-const TOOL=/^(?:web\.search|web\.read_page|github\.(?:search|read_file|read_repo)|bubbles\.(?:image_read|browser_read|github_research))$/;
+const TOOL=/^(?:web\.search|web\.read_page|github\.(?:search|read_file|read_repo|read_repository)|bubbles\.(?:image_read|browser_read|github_research))$/;
 const REPO=/^www-infinity4\/[a-zA-Z0-9_.-]{1,80}$/;
 function checkedUrl(raw){
  try{const u=new URL(raw);return u.origin==='https://github.com'&&!u.username&&!u.password&&!u.search&&!u.hash&&
@@ -26,6 +26,20 @@ export function newIterationState(){
 export function applyIterationEvent(previous,event){
  const state={...previous};
  if(!event||typeof event!=='object')return state;
+ if(event.type==='session_changed')return newIterationState();
+ if(event.type==='turn_finished'){
+  state.think=event.failed===true
+   ?{status:'blocked',message:'This chat turn failed. No tool execution or completed work is being claimed.',url:''}
+   :{status:'idle',message:'Chat turn ended. Verified work receipts remain visible below.',url:''};
+  return state;
+ }
+ if(event.type==='turn_started'){
+  const fresh=newIterationState();
+  fresh.listen=state.listen;
+  fresh.speak=state.speak;
+  fresh.think={status:'active',message:'Processing this request; verified results appear when received.',url:''};
+  return fresh;
+ }
  const set=(id,status,message,url='')=>{
   if(!STATES.has(status))return;
   state[id]={status,message,url:checkedUrl(url)};
@@ -34,7 +48,9 @@ export function applyIterationEvent(previous,event){
   const value=String(event.state||'');
   set('listen',['listening','hearing'].includes(value)?'active':'idle',
    ['listening','hearing'].includes(value)?'Microphone listening.':'Not capturing speech.');
-  set('think',['thinking','busy'].includes(value)?'active':'idle',
+  // MutationObserver can deliver a delayed idle/listening state after a
+  // failed turn. Keep the failure visible until a new turn or session begins.
+  if(state.think.status!=='blocked')set('think',['thinking','busy'].includes(value)?'active':'idle',
    ['thinking','busy'].includes(value)?'Processing the current request; no hidden thoughts exposed.':'No request processing observed.');
   set('speak',value==='speaking'?'active':'idle',value==='speaking'?'Speaking a reply.':'Not speaking.');
  }else if(event.type==='memory'){
@@ -64,11 +80,13 @@ export function applyIterationEvent(previous,event){
  }
  return state;
 }
-export function mountBubbleIterations({launcher,panel,status}={}){
- if(typeof document==='undefined'||!launcher||!panel||!status)return false;
+export function mountBubbleIterations({launcher,panel,status,chatScroll,conversation}={}){
+ if(typeof document==='undefined'||!launcher||!panel||!status||!chatScroll||!conversation)return false;
  if(panel.querySelector('.ba-iteration-bubbles'))return true;
  const create=(tag,cls,text)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(text)el.textContent=text;return el};
- const box=create('section','ba-iteration-bubbles');box.setAttribute('aria-label','Bubbles iteration activity');
+ const box=create('details','ba-iteration-bubbles');box.setAttribute('aria-label','Bubbles iteration activity');
+ const summary=create('summary','ba-iteration-summary','Activity & execution receipts');
+ summary.setAttribute('aria-label','Expand execution receipts');
  const title=create('div','ba-iteration-heading');
  title.append(create('strong','','Bubbles · live iteration'),create('small','','One assistant · seven activity roles'));
  const buttons=create('div','ba-iteration-row');
@@ -88,16 +106,17 @@ export function mountBubbleIterations({launcher,panel,status}={}){
  const bitNote=create('small','ba-bits-note','Wallet settlement unavailable. These are receipt observations, not spendable credits.');
  const bitRecent=create('div','ba-bits-recent');
  bitPanel.append(bitHeading,bitCount,bitNote,bitRecent);
- box.append(title,buttons,details,bitPanel);status.after(box);
+ // Keep activity in the thread's scroll budget, never in the height-limited composer.
+ box.append(summary,title,buttons,details,bitPanel);chatScroll.insertBefore(box,conversation.nextSibling);
  function render(){
   for(const role of BUBBLE_ROLES){
    const button=nodes.get(role.id),item=state[role.id];
    button.dataset.status=item.status;button.setAttribute('aria-pressed',String(role.id===selected));
    button.querySelector('.ba-iteration-state').textContent=labels[item.status];
   }
-  bitCount.textContent=bitsState.candidateCount+' candidate'+(bitsState.candidateCount===1?'':'s')+' · 0 credited · 0 spendable';
+  bitCount.textContent=bitsState.candidateCount+' receipt'+(bitsState.candidateCount===1?'':'s')+' · '+bitsState.creditedBits+' Bubble Bits credited';
   bitNote.textContent=bitsState.contextReady
-    ?'Owner context checked. Candidate receipts are not wallet credits.'
+    ?'Pending receipts await wallet confirmation. Credited Bits are confirmed by the server.'
     :'Owner context not verified this turn. Later actions will not count until checked.';
   bitRecent.replaceChildren();
   for(const item of bitsState.recent.slice(0,3))bitRecent.append(create('span','ba-bits-proof',item.tool+' · receipt …'+item.receiptTail));
@@ -109,11 +128,7 @@ export function mountBubbleIterations({launcher,panel,status}={}){
  const observer=new MutationObserver(()=>update({type:'orb',state:launcher.dataset.state}));
  observer.observe(launcher,{attributes:true,attributeFilter:['data-state']});
  window.addEventListener('bubbles:iteration',event=>update(event.detail));
- window.addEventListener('quantaphi:robot-directions',event=>{
-  const jobs=Array.isArray(event.detail?.jobs)?event.detail.jobs:[];
-  const repo=jobs.find(x=>REPO.test(x.repository||''))?.repository;
-  if(repo)update({type:'job',repository:repo,status:'queued'});
- });
+ // Job status is forwarded only for a ticket confirmed in the current conversation.
  update({type:'orb',state:launcher.dataset.state});
  return true;
 }
