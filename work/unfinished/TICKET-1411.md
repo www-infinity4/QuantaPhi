@@ -18,7 +18,7 @@ fence: null
 last_observed_at_utc: "2026-12-03"
 repo: www-infinity4/QuantaPhi
 branch: fix/integrate-news-radio-artist-offers-20261105
-head_sha: null
+head_sha: aa434de565a42b563ddbaa6d02d686ce58a918d1
 pr: 1700
 tests:
   - "Node 22 local isolated source: node --test test/news-phi-continuous-audio.test.mjs — 5/5 PASS (mock DOM)"
@@ -62,3 +62,5 @@ Prior PR #1654 was `mergeable_state=dirty`. Same-page News reader and its test w
 - Existing CI run 42090026720 failed its former forced-arrow-position assertion (103.203125px vs <35px); current main supersedes forced scrolling. Its unchanged four Android-scroll tests passed locally after merge. A genuine delayed-offer layout change was reproduced at 320px and fixed with a stable, internally scrollable rail; three added width regressions pass.
 - Status remains 🟡 `source_tested`, **30% estimated** for the broader issue: web source/mock coverage only; real browser/provider, native service/device and release acceptance remain missing. Sessions spent 3 (initial reader, integration, this repair); remaining unknown. No APK, keyboard, voice, wallet/auth, deployment or spending changes.
 - Blocker/next action: independent exact-head CI/review, then separately authorized provider/Android/Cloudflare acceptance. Canonical issue remains open; this checkpoint is not a native Media3 completion receipt.
+
+Final source receipt: `aa434de565a42b563ddbaa6d02d686ce58a918d1` (subsequent receipt-only commit does not change application code). Hosted integration run [47067152746](https://github.com/www-infinity4/QuantaPhi/actions/runs/47067152746) and quality run [47067152774](https://github.com/www-infinity4/QuantaPhi/actions/runs/47067152774) are `action_required`, zero jobs observed, not passed. See TICKET-1641 session 4 for broad local browser failures and partial CodeQL limits. GitHub CLI issue-comment access returned HTTP 403 through the sandbox proxy; canonical issue comments could not be updated here. Root should append this durable checkpoint to #1411 after reviewing it; no ticket was closed.

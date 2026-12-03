@@ -14,6 +14,7 @@ task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
 branch: fix/integrate-news-radio-artist-offers-20261105
+head_sha: aa434de565a42b563ddbaa6d02d686ce58a918d1
 last_observed_utc: "2026-12-03"
 tests: "51 focused Node tests pass; 7 Android-scroll and 4 artist-UI Chromium tests pass with synthetic provider responses"
 merged: false
@@ -102,3 +103,12 @@ Request: https://github.com/www-infinity4/QuantaPhi/pull/1700#issuecomment-73718
 **Status:** 🟡 `source_tested`, **65% estimated** (source/contract/fixture UI milestones achieved; exact-head hosted CI, independent release approval, real provider/device/readback acceptance incomplete). Sessions spent 4; remaining estimated 1–2 acceptance sessions, effort unknown. Tickets stay open. No merge to main, deployment, credits, spending, wallet/auth change or real Android acceptance performed.
 
 **Next single action:** independently inspect final PR #1700 head and hosted CI receipts, then run actual official-provider playback/product readback under the existing release gates. Cloudflare and Android acceptance remain separately authorized.
+
+### Final source / unresolved gates
+
+- Source commit: **`aa434de565a42b563ddbaa6d02d686ce58a918d1`**; following checkpoint-only commit changes no runtime or test code. Read-only review rechecked the two fixes and reported no remaining significant issues; this is not Root's release approval.
+- Hosted exact-source runs: integration [47067152746](https://github.com/www-infinity4/QuantaPhi/actions/runs/47067152746), artist reliability [47067152180](https://github.com/www-infinity4/QuantaPhi/actions/runs/47067152180), quality [47067152774](https://github.com/www-infinity4/QuantaPhi/actions/runs/47067152774) all **`action_required`**, zero jobs observed. No retries, approvals, branch-gate overrides or deployment attempted.
+- Broader local workflow validation during this repair: syntax and 437 pre-browser tests passed, original-card preservation passed; main browser batch **86/90 passed, 4 failed**; Essentials **2/2 passed**. The four failures reproduce in a diagnostic run on source `aa434de`: `test/home-mobile-first.browser.spec.mjs:12` Google wordmark hidden after image error; `test/infinity-accepted-browser.spec.mjs:18` Framework URL expectation `/framework/` differs from actual `frame.work` asset; the same file line 93 expects Starrett thread-gaging imagery but receives logo/fallback; `test/quanta-card-browser.spec.mjs:147` GUESS photo absent. Underlying unrelated source/tests were not repaired or removed. Broad quality is **not green**.
+- CodeQL completed Actions/Python only and timed out before all languages (including changed JavaScript) finished; tool explicitly prohibited rerunning this incomplete scan. Four inherited permission-hardening alerts in `.github/workflows/{bubbles-notes-legibility,media-star-x-oauth-validation,phi-image-quality,x-native-card-validation}.yml` remain unresolved and out of this repair's scope. Two URL-substring alerts at `test/test_identity_shield_public_monitor.py:37` are assertions over fixed public test URLs, not a production URL sanitizer (test-only false positives). All five files are identical to inspected main; no new alert in this repair was reported by the completed analyses. **Do not infer a complete security pass.**
+- Secret scan of all repair paths passed. Runtime remains gated: real official YouTube availability, Apple product identity/artwork/CSP readback, actual Android audio and Cloudflare acceptance are unverified.
+- Canonical issue-comment update is blocked: GitHub CLI access returns HTTP 403 through the sandbox proxy and available issue tools are read-only. This source checkpoint preserves the session; Root should append its accepted receipts to #1641. Neither #1641 nor #1411 is closed.
