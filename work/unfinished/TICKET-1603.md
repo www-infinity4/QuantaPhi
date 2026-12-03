@@ -449,6 +449,18 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Next single action:** inspect exact-head Creator run outcome and all required PR checks, fix failures on the same branch, then independently review the diff and use the guarded merge process only if permitted.
 
 
+## Session · 2026-11-22 · owner dTinr4W_IhY + consent-based capture explanation
+
+- **Canonical issue:** #1603; this is an additional owner media source, not a duplicate ticket. Draft PR #2103; branch `feat/youtube-dTinr4W-capture-review-1603-20261122`.
+- **Owner source:** https://youtu.be/dTinr4W_IhY?is=N8OSJxrZIDVP1EoC; canonical https://www.youtube.com/watch?v=dTinr4W_IhY. Video ID syntactically validated. Video title, publisher/channel, upload time, embedding permission and rights are **not independently verified** (watch-page fetch was throttled).
+- **Card integration:** existing `youtube-owner-video-links.mjs` → Oracle Public/Media source card → existing YouTube-hosted click-to-play/Stop and owner View More feed. No new player, copyright rehosting, sponsored endorsement or payment/Star Coin action. Initial focused regression was committed before the video source patch; Creator test suite imports it.
+- **Screenshots/observation:** owner also supplied ten still images of a YouTube feed with displayed phone clock times 06:58–07:49 on November 22. They are **not** one-second continuous captures. Do not commit the images, faces, individual medical inferences, user account identifiers or granular viewing telemetry to this public repository. The mixed content/repeats can be recorded as neutral, user-local observations, not proof of malicious or person-specific YouTube targeting.
+- **Actual existing native Bubbles capture source:** `android/bubbles-overlay/app/src/main/java/org/quantaphi/bubbles/ScreenCaptureService.java` uses foreground Android MediaProjection after explicit per-session consent; normal screen video is encoded at 24 fps and saved as MP4. Screenshot *sequence* uses ImageReader and presently clamps interval to **minimum 2 seconds**, with a cap of 60 frames and 300 seconds. `VoiceCaptureCommands.java` and `MainActivity.java` also clamp to 2 seconds. **A 1-second sequence is not verified or implemented by this Media PR.** Consider a separately tested/reviewed change under existing Android issue #1231, with storage/consent/retention gates.
+- **Receipts at this checkpoint:** test-first commits `b500e3b`, `dc21086`; source record commit `a8d596e`. GitHub draft PR #2103 created. No known GREEN CI, independent review, merge, Cloudflare deployment, Android install or physical tap-to-play receipt at checkpoint write. No shared signed runner lease claimed; source authored via authorized GitHub connector.
+- **State/dot:** source_staged / 🔴 pending validation; progress estimated 3 of 7 acceptance tracks (owner URL, source integration, regression written), with CI, independent review, guarded merge and live/Android acceptance pending. Sessions spent here: 1; remaining unknown.
+- **Smallest next action:** verify the focused regression and Creator workflow on latest PR head, repair any failures, then perform independent file review and exact-head merge/deployment gate. Keep parent #1603 open.
+
+
 ## Owner video `_0T9WJ3ekWU` · source-only Oracle Quick Card · 2026-11-22
 
 - **Owner URL:** https://youtu.be/_0T9WJ3ekWU?is=VnK4m8sov_HcxcgJ ; normalized source https://www.youtube.com/watch?v=_0T9WJ3ekWU .
@@ -468,3 +480,13 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+
+## Session · 2026-12-03 · dTinr4W_IhY reconciliation with current main
+
+- **Canonical work:** Existing issue #1603 and draft PR #2103; no duplicate ticket or new authorization. Starting PR head `fdda047adb7f910cfa9a48d1fbc445a31c02e5d1`; current `main` fetched as `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`.
+- **Integration:** Merge commit `33e271fd88ce03ffac7cb22b8777e240323c6fe6` has both parents (original PR head and current main). Resolved the ticket conflict by retaining the dTinr4W_IhY record and newer `_0T9WJ3ekWU` and `DL6EKfSqOa4` checkpoint sections. All three source IDs are present exactly once.
+- **Source-verified wording correction:** `ScreenCaptureService.java` and `VoiceCaptureCommands.java` require Android MediaProjection approval per session, enforce a minimum two-second screenshot-sequence interval, and cap a sequence at 60 images. Updated the card and regression to state those limits instead of implying a one-second capture capability. Existing original-source URL, unknown title/channel/rights, general-media routing, no-private-images, no wallet/payment and no targeting-inference boundaries are unchanged.
+- **Local validation:** `node --test` with the existing Creator CI test list passed 134/134; focused owner test passed; `node --check youtube-owner-video-links.mjs` and `git diff --check` passed. The focused assertion first failed on the missing two-second-limit wording, then passed after correction.
+- **State:** source_tested / 🔴; estimated 5/8 scoped milestones complete (source and evidence boundaries, regression, current-main integration and local checks). Two sessions spent on this source; remaining unknown. Exact integrated-head GitHub CI, independent rights/source review, merge eligibility, deployment, browser/Android acceptance remain unverified.
+- **Next single action:** publish the integrated branch and inspect exact-head CI; keep the draft and issue open, and do not claim playback, rights, deployment or device acceptance.
