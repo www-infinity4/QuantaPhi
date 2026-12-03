@@ -88,3 +88,20 @@ test('alarm retries retain pending work on an outage and save a per-receipt proo
  assert.equal((await s.get(recordKey)).receipts.length,1);
  assert.equal([...s.data].filter(([key])=>key.startsWith('bit-credit-retry:')).length,0);
 });
+
+test('credit context rejects unrelated same-session request',async()=>{
+ const s=storage();
+ const query='Repair Bubbles chat';
+ const c=await captureBitContext(s,env,{
+  sessionId:'conversation_123',query
+ });
+ const unrelated=await resolveBitContext(s,env,{
+  bitContext:c,
+  sessionId:c.sessionId,
+  requestId,
+  action:'assist',
+  request:'Build an unrelated application'
+ });
+ assert.equal(unrelated,null,
+  'Unrelated requests must not inherit old credit provenance');
+});

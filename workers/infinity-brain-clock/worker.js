@@ -1218,10 +1218,33 @@ export class BrainClock extends DurableObject{
    record.receipts.push(metadata);
    // Persist pending credit before making a wallet request. A network failure
    // leaves the packet available for exactly-once delivery on receipt readback.
-   await this.ctx.storage.put(key,record);
+   const retryKey=metadata.bitCredit
+    ?'bit-credit-retry:0000000000000000:'+metadata.receipt.id:null;
+   if(retryKey){
+    try{
+     await this.ctx.storage.transaction(async tx=>{
+      await tx.put(key,record);
+      await tx.put(retryKey,{
+       recordKey:key,
+       receiptId:metadata.receipt.id,
+       retryAfter:0
+      });
+     });
+    }catch(error){
+     // Never persist an orphaned pending credit
+     // through the outer error handler.
+     delete metadata.bitCredit;
+     metadata.bit={
+      status:'context_unavailable',
+      amount:0,
+      reason:'credit_persistence_failed'
+     };
+     throw error;
+    }
+   }else{
+    await this.ctx.storage.put(key,record);
+   }
    if(metadata.bitCredit){
-    const retryKey='bit-credit-retry:0000000000000000:'+metadata.receipt.id;
-    await this.ctx.storage.put(retryKey,{recordKey:key,receiptId:metadata.receipt.id,retryAfter:0});
     const {deliverBitCredit}=await import('./iteration-credit.mjs');
     metadata.bit=await deliverBitCredit(this.env,{receipt:metadata.receipt,credit:metadata.bitCredit});
     await this.ctx.storage.put(key,record);

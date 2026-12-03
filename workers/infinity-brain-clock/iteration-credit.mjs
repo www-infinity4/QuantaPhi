@@ -23,6 +23,13 @@ export async function resolveBitContext(storage,env,body){
  if(env.BUBBLE_BITS_ENABLED!=='1'||!id(body?.bitContext?.id)||!id(body.sessionId))return null;
  const ctx=await storage.get('bit-context:'+body.bitContext.id),recipient=await storage.get('bot-work-recipient');
  if(!ctx||ctx.ownerHash!==env.WRITER_OWNER_HASH||ctx.sessionId!==body.sessionId||ctx.criteriaKey!==body.bitContext.criteriaKey||ctx.expiresAt<=Date.now()||!(typeof recipient?.userId==='string'&&recipient.userId.length>0&&recipient.userId.length<=200))return null;
+ // Reject unrelated engineering criteria.
+ if(body.action==='assist'){
+  const request=typeof body.request==='string'
+   ?body.request.trim():'';
+  if(!request||await hash(request)!==ctx.criteriaKey)
+   return null;
+ }
  return {...ctx,userId:recipient.userId};
 }
 export async function githubIteration(env,record,result,operation,index){
