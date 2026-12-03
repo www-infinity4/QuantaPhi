@@ -85,13 +85,25 @@ test('actual poller speaks verified completions and only writes matching receipt
  await context.pollBrainProgress();
  assert.equal(voice.length,2,'global owner notices still speak when enabled');
  assert.equal(displayed.length,1,'another conversation’s work cannot enter this transcript');
+ tickets=[{...ticket([job('queued')]),id:'race-ticket'}];
+ vm.runInContext("activeIterationTicketId='race-ticket';activeIterationThreadId='chat_one'",context);
+ await context.pollBrainProgress();
+ const originalFetch=context.bubblesFetch;
+ context.bubblesFetch=async(...args)=>{
+  if(args[0].endsWith('/owner/conversation'))vm.runInContext("activeIterationTicketId='new-ticket'",context);
+  return originalFetch(...args);
+ };
+ tickets=[{...ticket([finished()]),id:'race-ticket'}];
+ await context.pollBrainProgress();
+ assert.equal(displayed.length,1,'a replaced ticket cannot append its old notification');
+ context.bubblesFetch=originalFetch;
  tickets=[{...ticket([job('queued')]),id:'stale-ticket'}];
  vm.runInContext("activeIterationTicketId='stale-ticket';activeIterationThreadId='chat_one'",context);
  await context.pollBrainProgress();
  tickets=[{...ticket([finished()]),id:'stale-ticket'}];
  rePair=true;
  await context.pollBrainProgress();
- assert.equal(voice.length,2,'a result from a changed authorization cannot be spoken');
+ assert.equal(voice.length,3,'a result from a changed authorization cannot be spoken');
  assert.equal(displayed.length,1,'a result from a changed authorization cannot enter chat');
 });
 

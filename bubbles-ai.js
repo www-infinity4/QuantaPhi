@@ -4583,7 +4583,7 @@ async function pollBrainProgress(iterationOnly=false){
   progressUnavailable=false;
   if(updates.length)announceBrainProgress(updates.slice(-5).join(' '),
    pollingThread===activeThread&&activeIterationThreadId===pollingThread&&
-   Boolean(iterationTicket&&events.length&&events.every(event=>event.ticketId===iterationTicket.id)));
+   Boolean(iterationTicket&&activeIterationTicketId===iterationTicket.id&&events.length&&events.every(event=>event.ticketId===iterationTicket.id)));
    if(typeof syncRedSectors==='function')void syncRedSectors().catch(()=>{if(!redLinkFailed){redLinkFailed=true;recordBrainNotice('Red-Brain connection is not responding. Ticket polling continues.');}});
  }catch{
   if(iterationOnly){iterationRetryAt=Date.now()+15000;return;} // Normal owner polling reports connection failures.
