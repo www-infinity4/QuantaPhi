@@ -3,340 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T05:01:40.760931Z",
+  "checked_at": "2026-12-03T05:38:10.697814Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "내일 날씨",
+      "query": "nba trades",
       "approx_searches": "500+",
-      "published_at": "2026-12-03T04:40:00Z",
+      "published_at": "2026-12-03T05:20:00Z",
       "related_news_urls": [
-        "https://www.joongang.co.kr/article/25483726",
-        "https://www.chosun.com/national/transport-environment/2026/12/03/D3D6LSTPXFGHJGDOULVFO52TPU/",
-        "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875848"
+        "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
+        "https://bleacherreport.com/articles/25539996-ranking-top-10-nba-trade-targets-right-now-plus-landing-spots",
+        "https://www.foxsports.com.au/en-AU/news/basketball/nba-trade-rumours-2026-early-storylines-anthony-davis-josh-giddey-analysis-latest-news/13gz4ajqjg1y71jayuu9ojnxna"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF1qat1cWKmVh8xSKHlWT47X3OuJ9AHeXkcWPmMjScRWI6e_gUEWqZLqia6k8",
-      "image_credit": "중앙일보",
-      "news": [
-        {
-          "url": "https://www.joongang.co.kr/article/25483726",
-          "title": "24도 겨울…‘수퍼 엘니뇨’의 습격, 119년만에 가장 덥다",
-          "publisher": "중앙일보",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF1qat1cWKmVh8xSKHlWT47X3OuJ9AHeXkcWPmMjScRWI6e_gUEWqZLqia6k8"
-        },
-        {
-          "url": "https://www.chosun.com/national/transport-environment/2026/12/03/D3D6LSTPXFGHJGDOULVFO52TPU/",
-          "title": "주말 전국에 겨울비… 일요일 낮 최고 21도",
-          "publisher": "조선일보",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpqtnuajcfsQLcEVh1SS_sp39QO6vDMdfevPwx3B-UYXCQ2SwQVyvwy7bVFOQ"
-        },
-        {
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875848",
-          "title": "[날씨] 내일 아침 '반짝 추위'…낮부터 다시 기온 올라",
-          "publisher": "SBS 뉴스",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyJSaxJxCM_MYI545asM03eGjV9_mIsMh1XxPE-bmGfzRD76VJZNV4pWiWvoc"
-        }
-      ]
-    },
-    {
-      "query": "terrence shannon jr.",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T04:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/min-starts-ayo-shannon-jaden-kuminga-beringer",
-        "https://www.canishoopus.com/timberwolves-game-previews/72701/nba-thread-los-angeles-clippers-darius-garland",
-        "https://www.oregonlive.com/betting/2026/12/polymarket-enhances-new-25-referral-code-oregon-for-timberwolves-clippers-nba.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPYCD_Wlt1ElozhR-TiA-5jgkm8Jm5p10FqQCL7tRk1ud_hawicA4-xP2lJMo",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/min-starts-ayo-shannon-jaden-kuminga-beringer",
-          "title": "MIN starts Ayo, Shannon, Jaden, Kuminga, Beringer",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPYCD_Wlt1ElozhR-TiA-5jgkm8Jm5p10FqQCL7tRk1ud_hawicA4-xP2lJMo"
-        },
-        {
-          "url": "https://www.canishoopus.com/timberwolves-game-previews/72701/nba-thread-los-angeles-clippers-darius-garland",
-          "title": "Game Preview #23: Wolves at Clippers Game Thread",
-          "publisher": "Canis Hoopus",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcMulSOc9G3dl9jfBukKQ1Gpe-UQRKGTnVwW0R05cLp4phCF-mtaIcdLAL8zA"
-        },
-        {
-          "url": "https://www.oregonlive.com/betting/2026/12/polymarket-enhances-new-25-referral-code-oregon-for-timberwolves-clippers-nba.html",
-          "title": "Polymarket enhances new $25 referral code “OREGON” for Timberwolves-Clippers NBA",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQKDfo7hJAEnFL-m8aj8eWnedx1Xu04moUxmUQ9uglF0A0leHBL8s35a8i_AA"
-        }
-      ]
-    },
-    {
-      "query": "winter weather advisory",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-03T04:30:00Z",
-      "related_news_urls": [
-        "https://www.azfamily.com/2026/12/02/more-rain-expected-friday-cooler-weekend-ahead-phoenix/",
-        "https://www.abc15.com/news/local-news/live-updates-powerful-storm-moving-through-arizona-bringing-risk-of-flooding",
-        "https://ktar.com/arizona-weather-news/storms-phoenix-forecast-rain-windy"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw5-Amj2Zo-lMT1Jd-BuyYux4rDVFvayqIWzOK-N_BjsZ92gwFPS43JI-OjBc",
-      "image_credit": "AZ Family",
-      "news": [
-        {
-          "url": "https://www.azfamily.com/2026/12/02/more-rain-expected-friday-cooler-weekend-ahead-phoenix/",
-          "title": "More rain expected Friday, cooler weekend ahead in Phoenix",
-          "publisher": "AZ Family",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw5-Amj2Zo-lMT1Jd-BuyYux4rDVFvayqIWzOK-N_BjsZ92gwFPS43JI-OjBc"
-        },
-        {
-          "url": "https://www.abc15.com/news/local-news/live-updates-powerful-storm-moving-through-arizona-bringing-risk-of-flooding",
-          "title": "LIVE UPDATES: Powerful storm moving through Arizona, bringing risk of flooding",
-          "publisher": "ABC15 Arizona",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQcZnCj_0uL-wmjTGatEhcHuwGEZj8mfEV4vP2aSb_zKKTLqq9RmRqwl5Sqxw"
-        },
-        {
-          "url": "https://ktar.com/arizona-weather-news/storms-phoenix-forecast-rain-windy",
-          "title": "More storms coming after night and morning of rain in Phoenix",
-          "publisher": "KTAR News 92.3 FM",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXoUdQOa9XYGQ4ul7qqmRsTLjLuRztz0NwHQLt9pAwSoHneMYcAmlScTDLOOs"
-        }
-      ]
-    },
-    {
-      "query": "thời tiết ngày mai",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T04:30:00Z",
-      "related_news_urls": [
-        "https://eva.vn/tin-tuc/thoi-tiet-ha-noi-3-ngay-toi-diep-khuc-thoi-tiet-khien-nguoi-dan-thu-do-ngan-ngam-truoc-khi-don-nang-manh-vao-cuoi-tuan-c73a690954.html",
-        "https://vtv.vn/video/ban-tin-thoi-tiet-9h10-03-12-cac-vung-bien-phia-nam-co-xu-huong-tang-mua-108703577.htm",
-        "https://laodong.vn/du-lich/cong-dong/du-bao-thoi-tiet-danh-cho-du-khach-kham-pha-tay-bac-hom-nay-312-1810560.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8yzaMXBM__cddlAHqfrsxOaNgUWFQ87skOBC3avzZQaoIJoU56N0wLNPNPWM",
-      "image_credit": "Eva.vn",
-      "news": [
-        {
-          "url": "https://eva.vn/tin-tuc/thoi-tiet-ha-noi-3-ngay-toi-diep-khuc-thoi-tiet-khien-nguoi-dan-thu-do-ngan-ngam-truoc-khi-don-nang-manh-vao-cuoi-tuan-c73a690954.html",
-          "title": "Thời tiết Hà Nội 3 ngày tới: Điệp khúc thời tiết khiến người dân Thủ đô ngán ngẩm trước khi đón nắng mạnh vào cuối tuần",
-          "publisher": "Eva.vn",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8yzaMXBM__cddlAHqfrsxOaNgUWFQ87skOBC3avzZQaoIJoU56N0wLNPNPWM"
-        },
-        {
-          "url": "https://vtv.vn/video/ban-tin-thoi-tiet-9h10-03-12-cac-vung-bien-phia-nam-co-xu-huong-tang-mua-108703577.htm",
-          "title": "Bản tin thời tiết 9h10 - 03/12: Các vùng biển phía Nam có xu hướng tăng mưa",
-          "publisher": "VTV.vn",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmjDgXKRIpiO7DP0zipwRFkK2zw5YN-Pji-jMLhc7oV7Bz5J5-IwwX6NPV9-Y"
-        },
-        {
-          "url": "https://laodong.vn/du-lich/cong-dong/du-bao-thoi-tiet-danh-cho-du-khach-kham-pha-tay-bac-hom-nay-312-1810560.html",
-          "title": "Dự báo thời tiết dành cho du khách khám phá Tây Bắc hôm nay 3.12",
-          "publisher": "Laodong.vn",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR42ofQQwvpAtLo7aJDMFlOshRG2AyZm5kFafOMKIZEB9eOEDHdEYyn3cnDqto"
-        }
-      ]
-    },
-    {
-      "query": "ayo dosunmu",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-03T04:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/recap/_/gameId/401910060",
-        "https://www.canishoopus.com/timberwolves-scores-results/72639/nba-final-game-recap-sacramento-kings-ayo-dosunmu-zyon-pullin",
-        "https://www.nba.com/watch/video/darius-acuff-jr-11-29-26-vs-timverwolves"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFJoapIy0ESs0QybmjwGSQeIFQP4w0KskBSCSIlHf8nbDKCI9wLHOQpubMs74",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-bQKUWt0_Atqi-VFwDI8CbfrAoDYAbrOcYhiL-uK7Y2AA192jBXLMxkYmfAE",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910060",
-          "title": "Timberwolves 116-98 Kings (Nov 29, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
+          "title": "NBA trade tracker: Every deal of the 2026-27 season",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFJoapIy0ESs0QybmjwGSQeIFQP4w0KskBSCSIlHf8nbDKCI9wLHOQpubMs74"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-bQKUWt0_Atqi-VFwDI8CbfrAoDYAbrOcYhiL-uK7Y2AA192jBXLMxkYmfAE"
         },
         {
-          "url": "https://www.canishoopus.com/timberwolves-scores-results/72639/nba-final-game-recap-sacramento-kings-ayo-dosunmu-zyon-pullin",
-          "title": "Wolves 116, Kings 98: Share the Load",
-          "publisher": "Canis Hoopus",
+          "url": "https://bleacherreport.com/articles/25539996-ranking-top-10-nba-trade-targets-right-now-plus-landing-spots",
+          "title": "Ranking Top 10 NBA Trade Targets Right Now, Plus Landing Spots",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4II5rCJpcbQbH9EDqATB_mN6IiAKNcfn17W4x1m1_6Bo-QMc53_U6kFndgd0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCHvXmQa2BUTxQicuQwxeCBWUWXtlfdbN8l0FKidUU6j0UwkvwIEInAajyfZ0"
         },
         {
-          "url": "https://www.nba.com/watch/video/darius-acuff-jr-11-29-26-vs-timverwolves",
-          "title": "Darius Acuff Jr. - 11/29/26 vs. Timverwolves",
-          "publisher": "NBA.com",
+          "url": "https://www.foxsports.com.au/en-AU/news/basketball/nba-trade-rumours-2026-early-storylines-anthony-davis-josh-giddey-analysis-latest-news/13gz4ajqjg1y71jayuu9ojnxna",
+          "title": "Why Bulls could make $12m Giddey move; Warriors' all-in Curry gamble — Early NBA trade storylines",
+          "publisher": "Fox Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQfVynUfIzKWYHFMqJjIP7sG2rl9HHg1dcJ7v64Gf-o_S0DerrqoPwi2ZAVU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSo4qVcxqacQwDxJS9c3wi3R3J_xn6kPnZNLtk8Jj-1zm9DyJlp5wk7inzQyEM"
         }
       ]
     },
     {
-      "query": "timberwolves vs la clippers match player stats",
+      "query": "mammoth hockey",
       "approx_searches": "200+",
-      "published_at": "2026-12-03T04:20:00Z",
+      "published_at": "2026-12-03T05:20:00Z",
       "related_news_urls": [
-        "https://www.usatoday.com/sports/nba/event/2026/3018646/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=2",
-        "https://www.canishoopus.com/timberwolves-game-previews/72701/nba-thread-los-angeles-clippers-darius-garland",
-        "https://www.oregonlive.com/betting/2026/12/polymarket-enhances-new-25-referral-code-oregon-for-timberwolves-clippers-nba.html"
+        "https://www.bdtonline.com/sports/national_sports/mammoth-stars-hockey/image_5df4cc9c-7f1a-5453-b8c7-2043e5e85b90.html",
+        "https://www.slugmag.com/community/the-mammoth-effect-hockey-community-among-the-salt-and-mountains/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS-SBcSmF9jay_fJ7yjaX4a6A-s_f2Mg0BHpnd-YL4C151y8HBbEHFWtaE0Lg",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnISkdrKZAQosyHf4CZQNy9PdsxI4S2sd6E8eBZNxCy-1ZcpaQeAQoTCci3pU",
+      "image_credit": "Bluefield Daily Telegraph",
       "news": [
         {
-          "url": "https://www.usatoday.com/sports/nba/event/2026/3018646/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=2",
-          "title": "Minnesota Timberwolves at Los Angeles Clippers - NBA Game Summary - Dec 02, 2026",
-          "publisher": "USA Today",
+          "url": "https://www.bdtonline.com/sports/national_sports/mammoth-stars-hockey/image_5df4cc9c-7f1a-5453-b8c7-2043e5e85b90.html",
+          "title": "Mammoth Stars Hockey",
+          "publisher": "Bluefield Daily Telegraph",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS-SBcSmF9jay_fJ7yjaX4a6A-s_f2Mg0BHpnd-YL4C151y8HBbEHFWtaE0Lg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnISkdrKZAQosyHf4CZQNy9PdsxI4S2sd6E8eBZNxCy-1ZcpaQeAQoTCci3pU"
         },
         {
-          "url": "https://www.canishoopus.com/timberwolves-game-previews/72701/nba-thread-los-angeles-clippers-darius-garland",
-          "title": "Game Preview #23: Wolves at Clippers Game Thread",
-          "publisher": "Canis Hoopus",
+          "url": "https://www.slugmag.com/community/the-mammoth-effect-hockey-community-among-the-salt-and-mountains/",
+          "title": "The Mammoth Effect: Hockey Community Among the Salt and Mountains",
+          "publisher": "SLUG Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcMulSOc9G3dl9jfBukKQ1Gpe-UQRKGTnVwW0R05cLp4phCF-mtaIcdLAL8zA"
-        },
-        {
-          "url": "https://www.oregonlive.com/betting/2026/12/polymarket-enhances-new-25-referral-code-oregon-for-timberwolves-clippers-nba.html",
-          "title": "Polymarket enhances new $25 referral code “OREGON” for Timberwolves-Clippers NBA",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQKDfo7hJAEnFL-m8aj8eWnedx1Xu04moUxmUQ9uglF0A0leHBL8s35a8i_AA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtGogr8D3np_cDWhbeG9t4l3EyEcqH51C57cQM34H-YKBztY5DzWaUMbzIimY"
         }
       ]
     },
     {
-      "query": "atlético nacional vs independiente santa fe standings",
+      "query": "jack lowden",
       "approx_searches": "200+",
-      "published_at": "2026-12-03T04:20:00Z",
+      "published_at": "2026-12-03T05:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/confirmed-xis-top-spot-stake-234000419.html"
+        "https://www.nytimes.com/2026/11/30/arts/television/pride-prejudice-emma-corrin-jack-lowden-dolly-alderton.html",
+        "https://www.reuters.com/business/media-telecom/the-original-rom-com-emma-corrin-leads-new-pride-prejudice-adaptation-2026-12-01/",
+        "https://www.whowhatwear.com/fashion/cover-features/emma-corrin-pride-and-prejudice-2026"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRALmX6iMSmph0y4BDmtKfrgSXtloUL3Rzk_1hi7hd2WOoOmi9a4Fc7v9d6-p0",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/confirmed-xis-top-spot-stake-234000419.html",
-          "title": "🚨Confirmed XIs: Top spot at stake in El Campín showdown",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRALmX6iMSmph0y4BDmtKfrgSXtloUL3Rzk_1hi7hd2WOoOmi9a4Fc7v9d6-p0"
-        }
-      ]
-    },
-    {
-      "query": "nikon z70",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T04:10:00Z",
-      "related_news_urls": [
-        "https://www.nikon.com/company/news/2026/1203_01/",
-        "https://petapixel.com/2026/12/02/nikon-z70-review-the-much-needed-return-of-a-pro-aps-c-camera/",
-        "https://fstoppers.com/gear/nikon-announces-41-megapixel-z70-coming-december-905744"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT6hc4ouRJVvVN1Ey7RHvx6Sri0QbJLlEaHG6bIb2uF5jz_KmnZI-b5k4KvI4",
-      "image_credit": "Nikon",
-      "news": [
-        {
-          "url": "https://www.nikon.com/company/news/2026/1203_01/",
-          "title": "Nikon releases the Z70, the APS-C mirrorless camera with the world’s highest pixel count and fastest continuous shooting",
-          "publisher": "Nikon",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT6hc4ouRJVvVN1Ey7RHvx6Sri0QbJLlEaHG6bIb2uF5jz_KmnZI-b5k4KvI4"
-        },
-        {
-          "url": "https://petapixel.com/2026/12/02/nikon-z70-review-the-much-needed-return-of-a-pro-aps-c-camera/",
-          "title": "Nikon Z70 Review: The Much-Needed Return of a Pro APS-C Camera",
-          "publisher": "PetaPixel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJMOpdan8AcTd91mEojwi8JEHcIrq3ycnE_a2HGg6e5CsZgMrCgP4Scwte4Vg"
-        },
-        {
-          "url": "https://fstoppers.com/gear/nikon-announces-41-megapixel-z70-coming-december-905744",
-          "title": "Nikon Announces the 41MP Z70, Shipping in December",
-          "publisher": "Fstoppers",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW9s_HDgPjWERlRygX34UcXMZ2XOGYSWIotymzXwEfF_ysN6w2csGvTOZ18lk"
-        }
-      ]
-    },
-    {
-      "query": "washington vs usc",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-03T04:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7831780/2026/12/02/washington-vs-usc-stream-how-to-watch-dec-2/",
-        "https://www.accuscore.com/game/cmx565ek8e003r001xaii2obl",
-        "https://www.newsbreak.com/field-level-media-353847889/5041461393332-washington-tips-off-big-ten-slate-at-no-22-southern-california"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSqtnKSU8aA_fwuLMEyEJSvUqWgLXXggDOjh7nimsQ8orPFMPBHhqz7qa_zYQ",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7xnUWs2Ca6DYjgPgyMfGrRARFmSV4mCWQQp9Z9S3ppFvZ8rjc6fGZVcld9Q4",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7831780/2026/12/02/washington-vs-usc-stream-how-to-watch-dec-2/",
-          "title": "How to watch Washington vs. USC men’s basketball: TV channel and streaming options for December 2",
+          "url": "https://www.nytimes.com/2026/11/30/arts/television/pride-prejudice-emma-corrin-jack-lowden-dolly-alderton.html",
+          "title": "‘Pride and Prejudice’ Gets the Millennial Treatment",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSqtnKSU8aA_fwuLMEyEJSvUqWgLXXggDOjh7nimsQ8orPFMPBHhqz7qa_zYQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7xnUWs2Ca6DYjgPgyMfGrRARFmSV4mCWQQp9Z9S3ppFvZ8rjc6fGZVcld9Q4"
         },
         {
-          "url": "https://www.accuscore.com/game/cmx565ek8e003r001xaii2obl",
-          "title": "Washington vs USC Prediction (Dec 2): USC 87% — Odds & Live Score",
-          "publisher": "AccuScore",
+          "url": "https://www.reuters.com/business/media-telecom/the-original-rom-com-emma-corrin-leads-new-pride-prejudice-adaptation-2026-12-01/",
+          "title": "'The original rom-com' — Emma Corrin leads new 'Pride and Prejudice' adaptation",
+          "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqMTwyHDPkfE_vNlQyhbzQI8kwTMO_wnXJH0q2R1EY7YuxegIl0XSTGH1muog"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3q_39mtCU32ASUREwhQ-nCJ3qEZACX2xBUUkpyv5WpTS1JEMLdSwyzSB-QFs"
         },
         {
-          "url": "https://www.newsbreak.com/field-level-media-353847889/5041461393332-washington-tips-off-big-ten-slate-at-no-22-southern-california",
-          "title": "Washington tips off Big Ten slate at No. 22 Southern California",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.whowhatwear.com/fashion/cover-features/emma-corrin-pride-and-prejudice-2026",
+          "title": "Emma Corrin on Elizabeth Bennet, Sisterhood, and the Art of Escapism",
+          "publisher": "Who What Wear",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW1Luf-hpIhEGfU9F6LBMUVa-sINveai8vSzF42bJ5Z65P88HfQByVwn32j9c"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvBaTitenXb-XBEFUXDl-XYdfrrCj78GT9V2llEKghNxLsk9-7GCj0RaBTIzs"
         }
       ]
     },
     {
-      "query": "posiciones de atlético nacional contra independiente santa fe",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-03T04:00:00Z",
+      "query": "vladimir guerrero jr.",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:10:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17589602/nacional-santa-fe-historial-enfrentamientos-cuadrangulares-atanasio-girardot",
-        "https://colombia.as.com/futbol/nacional-santa-fe-en-vivo-online-cuadrangulares-de-la-liga-betplay-en-directo-f202612-d/",
-        "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-vs-santa-fe-en-vivo-siga-minuto-a-minuto-de-duelo-en-el-atanasio-por-grupo-a-3606468"
+        "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
+        "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-vladimir-guerrero-235156077.html",
+        "https://heavy.com/sports/mlb/toronto-blue-jays/vladimir-guerrero-career-news-mlb-lockout/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzuQ7qgA--Q7Yi7csXSNoKlCIhyTlZ2imnmdvjhlraTw0-YJRQjrjoUvZHJbM",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk",
+      "image_credit": "Forbes",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17589602/nacional-santa-fe-historial-enfrentamientos-cuadrangulares-atanasio-girardot",
-          "title": "Nacional vs. Santa Fe: el historial de sus enfrentamientos en cuadrangulares en el Atanasio Girardot",
-          "publisher": "ESPN Deportes",
+          "url": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
+          "title": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzuQ7qgA--Q7Yi7csXSNoKlCIhyTlZ2imnmdvjhlraTw0-YJRQjrjoUvZHJbM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk"
         },
         {
-          "url": "https://colombia.as.com/futbol/nacional-santa-fe-en-vivo-online-cuadrangulares-de-la-liga-betplay-en-directo-f202612-d/",
-          "title": "Nacional 1-1 Santa Fe: Resultado, resumen y goles",
-          "publisher": "AS Colombia",
+          "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-vladimir-guerrero-235156077.html",
+          "title": "Toronto Blue Jays: Vladimir Guerrero Jr. Set to Play in LIDOM",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2nSL8UoQHGoMjB4vestLDgQPoCgbkkGqxJ9yn7Yynd8i82i3SB9Bgj-0v6tQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMgZHihbKW8U717be4o3NGfWW5E6OpNKoYjqG28d3xrn6FfTM612iDpp-qLwg"
         },
         {
-          "url": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-vs-santa-fe-en-vivo-siga-minuto-a-minuto-de-duelo-en-el-atanasio-por-grupo-a-3606468",
-          "title": "Atlético Nacional vs Santa Fe en vivo: siga minuto a minuto de duelo en el Atanasio por grupo A",
-          "publisher": "El Tiempo",
+          "url": "https://heavy.com/sports/mlb/toronto-blue-jays/vladimir-guerrero-career-news-mlb-lockout/",
+          "title": "Toronto Blue Jays’ Vladimir Guerrero Jr. Career News Emerges Amid MLB Lockout",
+          "publisher": "Heavy.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDnERaHMS-czedC4unzTPYHeJnXJYzqYoQa6Fz1VDiB-YKaxtH-WPqEzp_RaI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3zZmWVJeBYokZrdInS5EkJIILvNK03B5XtOcO312kyBRf5Wv49BKIW3ANgaU"
+        }
+      ]
+    },
+    {
+      "query": "gamestop game informer vault auction",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:10:00Z",
+      "related_news_urls": [
+        "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+        "https://aftermath.site/game-informer-vault-auction/",
+        "https://kotaku.com/gamestop-auctions-off-priceless-game-informer-vault-2001002777"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYNf6zF4o5ZrghVF9PFHNIm52PONGXXsHNzxvGApikZwXr81JxBgAsblWSSVg",
+      "image_credit": "The Verge",
+      "news": [
+        {
+          "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
+          "title": "GameStop is auctioning off the ‘Game Informer Vault’",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYNf6zF4o5ZrghVF9PFHNIm52PONGXXsHNzxvGApikZwXr81JxBgAsblWSSVg"
+        },
+        {
+          "url": "https://aftermath.site/game-informer-vault-auction/",
+          "title": "GameStop, Not Content With Previous Ghoulishness, Is Auctioning Off Game Informer's Vault",
+          "publisher": "Aftermath",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL9sjbLD3XsgdcW1NPWiXNBh-gUtlejOmcH3F7T9rzwbtJWvpogbP01xBojes"
+        },
+        {
+          "url": "https://kotaku.com/gamestop-auctions-off-priceless-game-informer-vault-2001002777",
+          "title": "Meme Stock Vulture GameStop Auctions Off Priceless Game Informer Vault",
+          "publisher": "Kotaku",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdUZmbuyHdb5eAikl9z4MCrDAtFg5fYdN7TvpcjztZwUmDYnzG_Eav1u6SjGU"
+        }
+      ]
+    },
+    {
+      "query": "david benavidez",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/boxing/article/david-benavidez-signs-new-multi-fight-pbc-deal-targeting-oleksandr-usyk-and-jai-opetaia-mega-fights-213307426.html",
+        "https://www.cbssports.com/boxing/news/david-benavidez-2027-fights-jai-opetaia-oleksandr-usyk-artur-beterbiev/",
+        "https://www.skysports.com/boxing/news/13617940/oleksandr-usyk-targets-david-benavidez-wbc-open-to-cruiserweight-title-petition-from-former-heavyweight-champion"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOJYBViWr9XMt3tavRf8jVr9kjmq9tTvJKUWIhQQa4OAT_zojbM6MvdvSUjw4",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/boxing/article/david-benavidez-signs-new-multi-fight-pbc-deal-targeting-oleksandr-usyk-and-jai-opetaia-mega-fights-213307426.html",
+          "title": "David Benavidez signs new multi-fight PBC deal, targeting Oleksandr Usyk and Jai Opetaia mega-fights",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOJYBViWr9XMt3tavRf8jVr9kjmq9tTvJKUWIhQQa4OAT_zojbM6MvdvSUjw4"
+        },
+        {
+          "url": "https://www.cbssports.com/boxing/news/david-benavidez-2027-fights-jai-opetaia-oleksandr-usyk-artur-beterbiev/",
+          "title": "David Benavidez sets ambitious plan for 2027 with fights against Jai Opetaia, Oleksandr Usyk and more",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh1459_RDidqAeTCOe--21d6GhtQE5npQVAZwsUDjPvI2fzVP3bksIBasK17g"
+        },
+        {
+          "url": "https://www.skysports.com/boxing/news/13617940/oleksandr-usyk-targets-david-benavidez-wbc-open-to-cruiserweight-title-petition-from-former-heavyweight-champion",
+          "title": "Oleksandr Usyk targets David Benavidez - WBC open to cruiserweight title petition from former heavyweight champion",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnYMRZ676oHODtdGG4JmAyEdXC-3_zb3bAf-do10IMAbUzXnIBO9B3wndJePQ"
+        }
+      ]
+    },
+    {
+      "query": "alijah arenas",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:10:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/usc/article/usc-trojans-saniyah-hall-alijah-arenas-big-ten-honors-293656676/",
+        "https://sports.yahoo.com/womens-college-basketball/articles/saniyah-hall-named-big-ten-173902398.html",
+        "https://usctrojans.com/news/2026/11/30/mens-basketball-alijah-arenas-earns-second-big-ten-player-of-the-week-award"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZiez_-_fVB8fc2qGSfSZL06O99-W-ujcL_SGGEZ7Dih5YHW95j-yxjEV9zhU",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/usc/article/usc-trojans-saniyah-hall-alijah-arenas-big-ten-honors-293656676/",
+          "title": "USC's Alijah Arenas, Saniyah Hall earn Big Ten honors",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZiez_-_fVB8fc2qGSfSZL06O99-W-ujcL_SGGEZ7Dih5YHW95j-yxjEV9zhU"
+        },
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/saniyah-hall-named-big-ten-173902398.html",
+          "title": "Saniyah Hall Named Big Ten Freshman of the Week for USC",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpwRG2k7Tx-tQH9CjCURmT8YDWkhbRDoawAhibCaxY4cHt_GgJiK12HxQ5sHg"
+        },
+        {
+          "url": "https://usctrojans.com/news/2026/11/30/mens-basketball-alijah-arenas-earns-second-big-ten-player-of-the-week-award",
+          "title": "Alijah Arenas Earns Second Big Ten Player of the Week Award",
+          "publisher": "USC Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtFe-YKqDVfwzNH8ot-0lL2MlC0RavJqhayAYq2uElK1pAd0_Pr1UsqpByRdg"
+        }
+      ]
+    },
+    {
+      "query": "florence pugh",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-03T05:00:00Z",
+      "related_news_urls": [
+        "https://deadline.com/gallery/dune-part-three-premiere-red-carpet-photos-warner-bros/",
+        "https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
+        "https://people.com/zendaya-run-part-three-red-carpet-photos-12295215"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD1ysoMjU4eXfJTLzcipoqUjPVThqdDbl-tqVVYXCNSeI_9_oY4EkzuRCYeo0",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/gallery/dune-part-three-premiere-red-carpet-photos-warner-bros/",
+          "title": "'Dune: Part Three' Premiere Red Carpet Photos: Zendaya, Timothée Chalamet, Anya Taylor-Joy, Florence Pugh & More",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD1ysoMjU4eXfJTLzcipoqUjPVThqdDbl-tqVVYXCNSeI_9_oY4EkzuRCYeo0"
+        },
+        {
+          "url": "https://variety.com/2026/film/columns/dune-3-premiere-postponed-wednesday-1236960627/",
+          "title": "‘Dune: Part 3’ Premiere Moved to Wednesday Due to Severe Weather Forecast",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWvJSoOS3-azgR5ODy23KxnS65o05qYl-q-cKfOCoghx8feWzsb2D-ADCc-UI"
+        },
+        {
+          "url": "https://people.com/zendaya-run-part-three-red-carpet-photos-12295215",
+          "title": "Zendaya Brings Sci-Fi Glamour to ‘Dune: Part Three World’ Premiere in 2 Futuristic Outfits",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6uQgBFfxoAibxUrATIMXYbNARRgYcgezQaq1oxrDiu62NcN5PCxwaR2oj7jo"
+        }
+      ]
+    },
+    {
+      "query": "dick vitale",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-03T05:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/cayden-boozer-powers-no-13-duke-past-no-3-florida-for-second-straight-win-over-top-10-opponent-044539735.html",
+        "https://www.cbssports.com/college-basketball/news/duke-florida-acc-sec-title-hunt-track-cayden-boozer-jon-scheyer/",
+        "https://www.dukechronicle.com/article/duke-mens-basketball-florida-game-recap-ngongba-boozer-sarr-blackwell-boumtje-boumtje-wilkins-20261202"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiS632bujrJ0mENSfawqjoZosKh8nUurQiaf2gAVMUQkQUKHDN3yr_AZXvXAc",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/cayden-boozer-powers-no-13-duke-past-no-3-florida-for-second-straight-win-over-top-10-opponent-044539735.html",
+          "title": "Cayden Boozer powers No. 13 Duke past No. 3 Florida for second straight win over top-10 opponent",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiS632bujrJ0mENSfawqjoZosKh8nUurQiaf2gAVMUQkQUKHDN3yr_AZXvXAc"
+        },
+        {
+          "url": "https://www.cbssports.com/college-basketball/news/duke-florida-acc-sec-title-hunt-track-cayden-boozer-jon-scheyer/",
+          "title": "'We found the recipe:' Cayden Boozer cooks, and now the Blue Devils' season is back on the title-hunt track",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf4eDzLAT6xbAEHKL5lDpZcaPeXKLbkexVy6lB_geHrnNCBmy9xHiX-h_rki0"
+        },
+        {
+          "url": "https://www.dukechronicle.com/article/duke-mens-basketball-florida-game-recap-ngongba-boozer-sarr-blackwell-boumtje-boumtje-wilkins-20261202",
+          "title": "DRAIN THE SWAMP: Boozer’s 25 propel No. 13 Duke men’s basketball past No. 3 Florida in 74-63 road win",
+          "publisher": "The Duke Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPku1yxSPXaw0IUEhss7YqFiXqQDIABWffN1yC_RjDEBz2TR8PFFsPn-jtprE"
+        }
+      ]
+    },
+    {
+      "query": "ms rachel petition",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T05:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/petition-cancel-ms-rachel-surpasses-221625945.html",
+        "https://www.newsweek.com/entertainment/ms-rachel-politics-democrat-hamas-accusation-12785908",
+        "https://nypost.com/2026/12/02/us-news/ms-rachel-criticizes-insults-of-mamdani-and-el-sayed-suggesting-everyone-learn-arabic/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCUyLGW9QUvKGGTsMVkczzg7tTObGjHIDhg8xreouRbvKjuIh47pHVy7KY-IM",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/petition-cancel-ms-rachel-surpasses-221625945.html",
+          "title": "Petition to Cancel Ms. Rachel Surpasses 60,000 Signatures Amid Support for Children in Gaza",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCUyLGW9QUvKGGTsMVkczzg7tTObGjHIDhg8xreouRbvKjuIh47pHVy7KY-IM"
+        },
+        {
+          "url": "https://www.newsweek.com/entertainment/ms-rachel-politics-democrat-hamas-accusation-12785908",
+          "title": "Examining Ms. Rachel’s Politics After ‘Hamas Spokesperson’ Accusation",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdmhrhNM7NapIDoNuHHTxyMr75XLbHVMZ-eZUuNK_hzX4BuKJvwOaU3tK8EOY"
+        },
+        {
+          "url": "https://nypost.com/2026/12/02/us-news/ms-rachel-criticizes-insults-of-mamdani-and-el-sayed-suggesting-everyone-learn-arabic/",
+          "title": "Ms. Rachel criticizes insults of Mamdani and El-Sayed, suggests everyone ‘learn Arabic’",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqH6796WNd7j4WQSzUt_8G1cSKnNk84YpalUI3l3YSxee-UOQR3D_NvOdFdMo"
         }
       ]
     }
