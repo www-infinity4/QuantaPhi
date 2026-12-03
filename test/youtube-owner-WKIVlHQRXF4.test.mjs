@@ -58,3 +58,15 @@ test('owner report on WKIVlHQRXF4 is tracked as an unverified review case, not a
  assert.equal(validateCreatorVideoReviewCase({...record,personIdentified:true}),false);
  assert.equal(validateCreatorVideoReviewCase({...record,automaticSanction:true}),false);
 });
+
+test('Creator workflow runs for review ledger and focused regression changes on PRs and main',()=>{
+ const workflow=readFileSync(new URL('../.github/workflows/creator-post-cards.yml',import.meta.url),'utf8');
+ const triggers=workflow.split('permissions:')[0];
+ const sections=[triggers.split('  pull_request:')[1]?.split('  push:')[0],triggers.split('  push:')[1]];
+ for(const section of sections){
+  assert.ok(section);
+  for(const path of ['creator-video-review-ledger.mjs','test/youtube-owner-WKIVlHQRXF4.test.mjs']){
+   assert.ok(section.includes(`      - '${path}'`),`${path} must trigger this event`);
+  }
+ }
+});

@@ -496,3 +496,9 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - State: 🔴 source tested, review and CI pending. Estimated 3/7 scoped gates: owner source intake, source and regression staged, and local integration tests; remaining exact-head CI, independent source/child-safety review, permitted PR merge, and production plus physical Android acceptance. Two documented scoped sessions; remaining sessions unknown. No signed runner lease claimed.
 - Blockers: integrated-head CI and independent source/child-safety review have not yet been verified. No footage, consent, rights, deployment, or physical playback verification is implied.
 - Next action: inspect the latest PR #2098 exact-head Creator and required checks, and investigate any failures without replacing newer main changes.
+
+### Integration follow-up
+
+- Creator run [47220945634](https://github.com/www-infinity4/QuantaPhi/actions/runs/47220945634) on checkpoint head `07f2a2e0c285d3ac2fc7351c665193d944bc21b5` concluded `action_required` with zero jobs; it is not a pass. The Creator workflow path filters now include the review ledger and its focused regression for both pull requests and main pushes.
+- Independent code review flagged a privacy concern: the unverified report is linked to the video in public repository files even though it is not displayed on the public card. Keep this open for source/child-safety review; no conclusion about the footage or consent is asserted.
+- Next action: inspect the latest exact-head Creator run and obtain the necessary GitHub Actions authorization if it remains `action_required`; separately resolve the privacy concern through independent review.
