@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
 const {DatabaseSync}=require('node:sqlite'),{createHash,webcrypto}=require('node:crypto');
-globalThis.crypto=webcrypto;
+if(!globalThis.crypto)globalThis.crypto=webcrypto;
 const worker=import('data:text/javascript;base64,'+Buffer.from(fs.readFileSync('workers/phi-card-catalog/worker.js','utf8')).toString('base64'));
 function d1(db){
  return {prepare(sql){return{bind(...args){const stmt=db.prepare(sql);

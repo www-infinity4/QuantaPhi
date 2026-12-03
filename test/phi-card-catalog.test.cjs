@@ -36,13 +36,31 @@ test('embedding publishes only working cards and returns guarded research clicks
  assert.doesNotMatch(code,/Authorization|starquest|owner_token|mintQuant/);
 });
 test('site routing serves /card-catalog/ from QuantaPhi, not the Omni cards route',async()=>{
- const source=fs.readFileSync('workers/quantaphi-site/worker.js','utf8');
- const browser=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
+ const browser=await import(require('node:url').pathToFileURL(path.resolve('workers/quantaphi-site/worker.js')).href);
  const urls=[],prior=global.fetch;
  global.fetch=async req=>{urls.push(String(req.url||req));return new Response('<!doctype html><title>Phi Catalog</title>',{headers:{'Content-Type':'text/html'}})};
  try{
-  const response=await browser.default.fetch(new Request('https://quantaphi.org/card-catalog/'),{});
-  assert.equal(response.status,200);
-  assert.ok(urls.some(x=>x.includes('QuantaPhi')&&x.includes('/card-catalog/index.html')));
+  const redirect=await browser.default.fetch(new Request('https://quantaphi.org/card-catalog?view=all'),{});
+  assert.equal(redirect.status,308);
+  assert.equal(redirect.headers.get('Location'),'https://quantaphi.org/card-catalog/?view=all');
+  for(const [route,source] of [
+   ['/card-catalog/','/card-catalog/index.html'],
+   ['/card-catalog/index.html','/card-catalog/index.html'],
+   ['/card-catalog/search.html','/card-catalog/search.html'],
+   ['/card-catalog/catalog.js','/card-catalog/catalog.js'],
+   ['/card-catalog/catalog.css','/card-catalog/catalog.css'],
+   ['/card-catalog/catalog.json','/card-catalog/catalog.json'],
+   ['/card-catalog/embed.js','/card-catalog/embed.js'],
+   ['/card-catalog/search.js','/card-catalog/search.js']
+  ]){
+   urls.length=0;
+   const response=await browser.default.fetch(new Request('https://quantaphi.org'+route),{});
+   assert.equal(response.status,200,route);
+   assert.equal(response.headers.get('x-quantaphi-app'),'QuantaPhi');
+   assert.ok(urls.some(x=>x.includes('QuantaPhi')&&new URL(x).pathname.endsWith(source)),route);
+  }
+  const omni=await browser.default.fetch(new Request('https://quantaphi.org/cards/'),{});
+  assert.equal(omni.status,308);
+  assert.equal(omni.headers.get('Location'),'https://quantaphi.org/omni-phi/cards/');
  }finally{global.fetch=prior}
 });
