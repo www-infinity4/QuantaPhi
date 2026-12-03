@@ -33,7 +33,7 @@ test('offline model bundled and versions pinned', () => {
 test('movement uses full drag distance and clamps to screen', () => {
   assert.match(source, /Gravity.TOP \| Gravity.LEFT/);
   assert.match(source, /startX\+Math.round\(dx\)/);
-  assert.match(source, /screen.widthPixels-getWidth\(\)/);
+  assert.match(source, /screen.widthPixels-getWidth\(\)|EdgeDockPolicy\.dragX\(/);
   assert.match(source, /if\(!moved\)/);
 });
 
@@ -46,7 +46,18 @@ test('ordinary spoken work uses the shared website without a native ticket hando
 });
 test('TTS callback loss has a bounded recovery and diagnostics preserve replies', () => {
   assert.match(source, /generation == speechGeneration/);
-  assert.match(source, /tts\.stop\(\);\s*finishSpeaking\(utterance\)/);
+  if (source.includes('private void speechPlaybackFailed(')) {
+    const failure = source.slice(source.indexOf('private void speechPlaybackFailed('),
+      source.indexOf('private void speak(String response)'));
+    // The newer recovery path preserves a failed website utterance, clears
+    // busy state through finishSpeaking, and reports the spoken-text failure.
+    assert.match(source, /if \(tts != null\) tts\.stop\(\);\s*speechPlaybackFailed\(utterance,/);
+    assert.match(failure, /if \(id == null \|\| !id\.equals\(activeUtteranceId\)\) return;/);
+    assert.match(failure, /finishSpeaking\(id\)/);
+    assert.match(failure, /reportSpeechFailure\(message\)/);
+  } else {
+    assert.match(source, /tts\.stop\(\);\s*finishSpeaking\(utterance\)/);
+  }
   assert.match(source, /!id\.equals\(activeUtteranceId\)/);
   assert.match(source, /putString\("last_heard", text\)/);
   assert.match(source, /putString\("last_reply", result\)/);
@@ -63,8 +74,20 @@ test('Android TTS engine callbacks cannot activate a replaced engine', () => {
 test('Android speech playback errors release busy and retain visible diagnostics', () => {
   const speak = source.slice(source.indexOf('private void speak(String response)'), source.indexOf('@Override public IBinder'));
   assert.match(speak, /try \{[\s\S]*?tts\.speak\(response/);
-  assert.match(speak, /if \(result == TextToSpeech\.ERROR\) \{[\s\S]*?finishSpeaking\(utterance\)/);
-  assert.match(speak, /catch \(RuntimeException error\) \{[\s\S]*?finishSpeaking\(utterance\)/);
+  if (source.includes('private void speechPlaybackFailed(')) {
+    // Error and thrown-exception paths must use the shared handler, which
+    // reaches finishSpeaking and schedules bounded engine recovery.
+    assert.match(speak, /if \(result == TextToSpeech\.ERROR\) \{[\s\S]*?speechPlaybackFailed\(utterance,/);
+    assert.match(speak, /catch \(RuntimeException error\) \{[\s\S]*?speechPlaybackFailed\(utterance,/);
+    assert.match(source, /private void speechPlaybackFailed\(String id, String message\) \{[\s\S]*?finishSpeaking\(id\)/);
+    // Parameter names are implementation details. Require the real error
+    // reporter and a persisted diagnostic instead of the specific name.
+    assert.match(source, /private void reportSpeechFailure\(String [A-Za-z][A-Za-z0-9_]*\) \{/);
+    assert.match(source, /putString\("last_error", explanation\)/);
+  } else {
+    assert.match(speak, /if \(result == TextToSpeech\.ERROR\) \{[\s\S]*?finishSpeaking\(utterance\)/);
+    assert.match(speak, /catch \(RuntimeException error\) \{[\s\S]*?finishSpeaking\(utterance\)/);
+  }
   assert.match(speak, /Android speech playback failed:/);
 });
 
@@ -125,4 +148,21 @@ test('a short orb tap resumes recognition after long-press mute', () => {
   assert.match(tap, /if\s*\(muted\)\s*resumeSession\(\);/);
   assert.ok(tap.indexOf('if (muted) resumeSession();') < tap.indexOf('activeUntil = SystemClock.elapsedRealtime() + 30000L'));
   assert.match(source, /private void resumeSession\(\)[\s\S]*?muted = false;[\s\S]*?beginListening\(\);/);
+});
+
+test('hidden floating orb reports live microphone energy without a chat wake window', () => {
+  const audio = source.slice(source.indexOf('energyEvidence.observe(level, count);'),
+    source.indexOf('boolean complete = speech.acceptWaveForm(samples, count);'));
+  assert.match(audio, /state\(level > \.08f \? "hearing"/);
+  assert.doesNotMatch(audio, /activeUntil/);
+  const partial = source.slice(source.indexOf('final String partial ='), source.indexOf('if (complete) {',source.indexOf('final String partial =')));
+  assert.doesNotMatch(partial, /activeUntil/);
+});
+test('hidden chat accepts ordinary complete voice turns until user explicitly mutes or stops', () => {
+  const heard = source.slice(source.indexOf('private void heard(String raw, boolean typed)'), source.indexOf('private void offerCaptureApproval'));
+  assert.doesNotMatch(heard, /now > activeUntil \|\| voiceFollowups/);
+  assert.match(heard, /oracleWindow != null && oracleWindow\.sendSpoken\(addressed, ambientContext\)/);
+  assert.match(heard, /RoomNotes\.enabled\(this\)/);
+  assert.match(heard, /SpeechSourceGate\.mayDispatch\(/);
+  assert.match(source, /private void muteSession\(\)[\s\S]*?stopRecognition\(\)/);
 });

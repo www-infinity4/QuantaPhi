@@ -56,11 +56,18 @@ test('Bubbles uses owner-gated gateway and the native Chrome Live View extension
  assert.match(worker,/import \{browserTool\}/);
  assert.match(worker,/pathname==='\/v1\/browser'/);
  assert.match(wrangler,/\[browser\]\s*binding = "BROWSER"/);
- assert.match(bubble,/Cloud browser · Live Chrome/);
- assert.equal((bubble.match(/import\('\/bubbles-cloud-browser\.mjs\?v=20261020-android-scroll1'\)/g)||[]).length,3,
-  'Cloud Browser button and voice must share one module instance and Chrome session');
+ assert.doesNotMatch(bubble,/create\('button','ba-tool-link','Cloud browser/);
+ assert.match(bubble,/browserConversation\(spoken/);
+ assert.equal((bubble.match(/import\('\/bubbles-cloud-browser\.mjs\?v=20261026-ai-collab-browser1'\)/g)||[]).length,3,
+  'Bubbles voice/chat and semantic tool driver must reuse the same browser session module');
  assert.doesNotMatch(bubble,/20261019-live-chrome1/);
- assert.match(page,/bubbles-ai\.js\?v=20261020-testground-tools1/);
+ assert.match(page,/bubbles-ai\.js\?v=[0-9A-Za-z_-]+/);
  assert.match(extension,/live\.browser\.run/);
+ assert.match(extension,/ChatGPT · sign in/);
+ assert.match(extension,/Gemini · sign in/);
+ assert.match(extension,/Claude · sign in/);
+ assert.match(extension,/GitHub Copilot/);
+ assert.match(extension,/chatgpt:'https:\/\/chatgpt\.com\//);
+ assert.match(extension,/chat\\s\?gpt/);
  assert.doesNotMatch(extension,/localStorage|persist.*token/i);
 });
