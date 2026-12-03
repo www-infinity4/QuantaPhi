@@ -4,10 +4,10 @@ project: "QuantaPhi autonomous site integrity — Platinum and physics follow-th
 state: live_verified
 dot: "🟡"
 progress_percent: 85
-progress_basis: "Platinum/Physics defects source merged; 10/10 exact-head CI green; two corrected public pages and CSS verified; bot-created PR/auto-merge and physical Android still unverified"
-sessions_spent: 1
+progress_basis: "Estimated 85%: source merge and named public-page readback were verified on 2026-11-03; no live/deployment or Android recheck this session; bot-created PR/auto-merge and physical Android remain unverified"
+sessions_spent: 2
 sessions_remaining_estimate: "1–2 focused CI/acceptance sessions; unknown deployment timing"
-agent: ChatGPT
+agent: Copilot
 lease_id: null
 lease_expires_at: null
 task_session_id: null
@@ -15,8 +15,8 @@ fence: null
 repo: www-infinity4/QuantaPhi
 branch: main
 head_sha: 5c487c7f447bb12aba0548452361f2b7bb67e191
-last_observed_utc: "2026-11-03"
-tests: "PR #1629: 10/10 exact-head workflows passed; final guard 15 Node regressions passed; independent public source readback succeeded"
+last_observed_utc: "2026-12-03"
+tests: "PR #1629: 10/10 exact-head workflows and 15 guard regressions passed; public page readback was on 2026-11-03 only, not repeated this session"
 merged: true
 deployed: true
 live_verified: true
