@@ -8,6 +8,16 @@ const account=process.env.CLOUDFLARE_ACCOUNT_ID;
 const token=process.env.CLOUDFLARE_API_TOKEN;
 const receiptPath='repository-receipts/brain-clock-staged-version.json';
 const statePath='/tmp/brain-clock-version-before.json';
+function sourceReceipt(){
+ const evidence=JSON.parse(readFileSync(receiptPath,'utf8'));
+ if(evidence.stageReady!==true||evidence.stageUploadAttempted!==false||
+  evidence.sourceDryRunVerified!==true||
+  evidence.githubSha!==process.env.GITHUB_SHA||
+  !/^[a-f0-9]{64}$/.test(evidence.sourceBundleSha256||''))
+  throw Error('source_bundle_stage_provenance_missing_or_unverified');
+ return evidence;
+}
+
 const REQUIRED={
  WORK_DB:'d1',CLOCK:'durable_object_namespace',BOT_WALLET:'service',
  MODELS:'service',WRITER_AI:'ai',BOT_WORK_SECRET:'secret_text',
@@ -44,7 +54,14 @@ function bindings(version){
 }
 function compareBindings(a,b){
  const names=Object.keys(a);
- if(JSON.stringify(names)!==JSON.stringify(Object.keys(b)))throw Error('candidate_binding_names_changed');
+ const added=Object.keys(b).filter(name=>!Object.hasOwn(a,name));
+ // #1296 / #2201: the ONLY admitted additive binding is the explicitly
+ // approved Bubble Bits enablement. This is still zero-traffic staging.
+ if(names.some(name=>!Object.hasOwn(b,name))||added.some(name=>
+  name!=='BUBBLE_BITS_ENABLED'||b[name]?.name!==name||
+  b[name]?.type!=='plain_text'||b[name]?.text!=='1'||
+  Object.keys(b[name]).some(key=>!['name','type','text'].includes(key))))
+  throw Error('candidate_binding_names_changed');
  for(const name of names){
   const prior=a[name],candidate=b[name];
   // Never print binding values or decrypted owner identifiers. Verify all
@@ -52,8 +69,10 @@ function compareBindings(a,b){
   if(JSON.stringify(prior)!==JSON.stringify(candidate))
    throw Error('candidate_binding_identity_changed: '+name);
  }
+ return added;
 }
 if(mode==='before'){
+ sourceReceipt();
  const active=deployment(await api(base+'/deployments'));
  const current=await api(base+'/versions/'+active.versionId);
  const bound=bindings(current);
@@ -62,6 +81,7 @@ if(mode==='before'){
  console.log('Cloudflare baseline saved: single active production version; all required binding types present.');
 }else{
  const prior=JSON.parse(readFileSync(statePath,'utf8'));
+ const source=sourceReceipt();
  const active=deployment(await api(base+'/deployments'));
  if(active.id!==prior.active.id||active.versionId!==prior.active.versionId)
   throw Error('production_worker_traffic_changed_during_stage');
@@ -72,17 +92,18 @@ if(mode==='before'){
  if(candidateId===prior.active.versionId||!/^[a-f0-9-]{36}$/.test(candidateId||''))
   throw Error('no_new_immutable_stage_version');
  const candidate=await api(base+'/versions/'+candidateId);
- compareBindings(prior.bindings,bindings(candidate));
+ const approvedAddedBindings=compareBindings(prior.bindings,bindings(candidate));
  const message=String(candidate.annotations?.['workers/message']||'');
  if(!message.includes(String(process.env.GITHUB_SHA||''))||!message.includes('recovery'))
   throw Error('staged_source_commit_provenance_missing');
  mkdirSync('repository-receipts',{recursive:true});
- const receipt={status:'staged_zero_traffic',stagedVersionId:candidateId,
+ const receipt={...source,status:'staged_zero_traffic',stageUploadAttempted:true,
+  stageVersionVerified:true,stagedVersionId:candidateId,
   previousActiveVersionId:prior.active.versionId,
   productionDeploymentId:active.id,productionUnchanged:true,
-  allBindingIdentitiesMatched:true,
+  allBindingIdentitiesMatched:true,approvedAddedBindings,
   githubSha:process.env.GITHUB_SHA,canaryPromoted:false,
   verifiedAt:new Date().toISOString()};
  writeFileSync(receiptPath,JSON.stringify(receipt,null,2)+'\n');
- console.log('Staging VERIFIED: code and binding identities match baseline; Cloudflare active traffic remains unchanged.');
+ console.log('Staging VERIFIED: existing binding identities match baseline; approved additions recorded; Cloudflare active traffic remains unchanged.');
 }

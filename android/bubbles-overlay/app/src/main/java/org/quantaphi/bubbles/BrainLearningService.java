@@ -48,6 +48,18 @@ public final class BrainLearningService extends AccessibilityService {
         BrainLearningService service = active.get();
         return service != null && hasOwnerConsent(service);
     }
+
+    /** Must verify Chrome is the active, visible app before a Chrome-only command. */
+    static boolean isChromeForeground() {
+        BrainLearningService service = active.get();
+        if (service == null || !isConnected()) return false;
+        AccessibilityNodeInfo root = service.currentRoot();
+        if (root == null) return false;
+        try {
+            return "com.android.chrome".contentEquals(
+                root.getPackageName() == null ? "" : root.getPackageName());
+        } finally { root.recycle(); }
+    }
     private static boolean allowed(AccessibilityNodeInfo node) {
         if (node == null) return false;
         CharSequence name = node.getPackageName();
@@ -94,11 +106,30 @@ public final class BrainLearningService extends AccessibilityService {
         if (service == null || !isConnected()) { frameCaptured.run(); callback.accept(ACCESS_OFF); return; }
         service.inspect(question, frameCaptured, callback);
     }
+    static void inspectNowForPackage(String question, String expectedPackage,
+            Runnable frameCaptured, Consumer<String> callback) {
+        BrainLearningService service = active.get();
+        if (service == null) { frameCaptured.run();callback.accept(ACCESS_OFF);return; }
+        service.inspect(question, frameCaptured, callback, expectedPackage);
+    }
     private void inspect(String question, Runnable frameCaptured, Consumer<String> callback) {
+        inspect(question, frameCaptured, callback, "");
+    }
+    private void inspect(String question, Runnable frameCaptured, Consumer<String> callback,
+            String expectedPackage) {
         // A WebView or our own Bubbles screen can have no exposed text tree.
         // Do not misdiagnose that as missing permission; still try the Android
         // Accessibility screenshot API already approved by the user.
         AccessibilityNodeInfo root = currentRoot();
+        if (expectedPackage != null && !expectedPackage.isEmpty()) {
+            String visibleApp = root == null ? "" : String.valueOf(root.getPackageName());
+            if (!expectedPackage.equals(visibleApp)) {
+                if (root != null) root.recycle();
+                frameCaptured.run();
+                callback.accept("SCREEN_APP_NOT_FOREGROUND");
+                return;
+            }
+        }
         final String textObservation;
         final String observedAt = java.time.Instant.now().toString();
         if (root == null) {
@@ -119,6 +150,15 @@ public final class BrainLearningService extends AccessibilityService {
         try {
             takeScreenshot(Display.DEFAULT_DISPLAY, getMainExecutor(), new TakeScreenshotCallback() {
                 @Override public void onSuccess(ScreenshotResult result) {
+                    // A user may switch apps between observing the tree and
+                    // receiving the screenshot. Never read another app's image.
+                    if (expectedPackage != null && !expectedPackage.isEmpty()
+                            && !expectedPackage.equals(workflowForegroundPackage())) {
+                        result.getHardwareBuffer().close();
+                        frameCaptured.run();
+                        callback.accept("SCREEN_APP_NOT_FOREGROUND");
+                        return;
+                    }
                     frameCaptured.run();
                     Bitmap copy = null;
                     HardwareBuffer buffer = result.getHardwareBuffer();
@@ -153,8 +193,199 @@ public final class BrainLearningService extends AccessibilityService {
             });
         } catch (RuntimeException error) { frameCaptured.run(); callback.accept(textObservation + "\nScreenshot access unavailable."); }
     }
+    /**
+     * One explicit owner-requested click in DU Recorder only.
+     * Never click Android system consent, a WebView, a wallet control or another
+     * app. This API returns a SENT action rather than claiming video is saved.
+     */
+    static String tapDuRecorderControl(String action) {
+        BrainLearningService service = active.get();
+        if (service == null) return "DU button unavailable: Bubbles screen access is not enabled.";
+        if (!"start".equals(action) && !"stop".equals(action) && !"toggle".equals(action))
+            return "Unsupported DU action.";
+        try {
+            java.util.List<AccessibilityWindowInfo> windows = service.getWindows();
+            if (windows == null) return "DU window not visible.";
+            ArrayList<AccessibilityNodeInfo> matches = new ArrayList<>();
+            try {
+                // Each matched window, including DU's floating control, must
+                // itself report DU's package on its root Accessibility node.
+                for (AccessibilityWindowInfo window : windows) {
+                    AccessibilityNodeInfo root = window.getRoot();
+                    if (root == null) continue;
+                    try {
+                        if (!DuRecorderBridge.PACKAGE.contentEquals(root.getPackageName())) continue;
+                        service.findDuControls(root, action, matches, 0);
+                    } finally { root.recycle(); }
+                }
+                if (matches.size() != 1) return matches.isEmpty()
+                    ? "DU start/stop control not exposed by Accessibility."
+                    : "DU has multiple matching controls; manual selection required.";
+                AccessibilityNodeInfo node = AccessibilityNodeInfo.obtain(matches.get(0));
+                try {
+                    for (int depth = 0; node != null && depth < 7; depth++) {
+                        if (node.isClickable() && node.isEnabled() && node.isVisibleToUser()) {
+                            boolean sent = node.performAction(AccessibilityNodeInfo.ACTION_CLICK);
+                            return sent ? "DU tap sent: " + action + " (recording state not yet verified)."
+                                : "DU refused the control tap.";
+                        }
+                        AccessibilityNodeInfo parent = node.getParent();
+                        node.recycle(); node = parent;
+                    }
+                    return "DU control has no accessible clickable button.";
+                } finally { if (node != null) node.recycle(); }
+            } finally { for (AccessibilityNodeInfo n : matches) n.recycle(); }
+        } catch (RuntimeException error) {
+            return "DU control unavailable: " + error.getClass().getSimpleName();
+        }
+    }
+
+    /** State evidence: visible DU-owned Stop control after pressing Record. */
+    static boolean duControlVisible(String action) {
+        BrainLearningService service = active.get();
+        if (service == null || (!"start".equals(action) && !"stop".equals(action))) return false;
+        try {
+            java.util.List<AccessibilityWindowInfo> windows = service.getWindows();
+            if (windows == null) return false;
+            ArrayList<AccessibilityNodeInfo> matches = new ArrayList<>();
+            try {
+                for (AccessibilityWindowInfo window : windows) {
+                    AccessibilityNodeInfo root = window.getRoot();
+                    if (root == null) continue;
+                    try {
+                        if (DuRecorderBridge.PACKAGE.contentEquals(root.getPackageName()))
+                            service.findDuControls(root, action, matches, 0);
+                    } finally { root.recycle(); }
+                }
+                return matches.size() == 1;
+            } finally { for (AccessibilityNodeInfo node : matches) node.recycle(); }
+        } catch (RuntimeException error) { return false; }
+    }
+
+    private void findDuControls(AccessibilityNodeInfo node, String action,
+            ArrayList<AccessibilityNodeInfo> matches, int depth) {
+        if (node == null || depth > 20 || !node.isVisibleToUser() || node.isPassword()) return;
+        String packageName = String.valueOf(node.getPackageName());
+        if (!DuRecorderBridge.PACKAGE.equals(packageName)) return;
+        String label = String.valueOf(node.getText() == null ? "" : node.getText()).trim().toLowerCase(Locale.ROOT);
+        String desc = String.valueOf(node.getContentDescription() == null
+            ? "" : node.getContentDescription()).trim().toLowerCase(Locale.ROOT);
+        // Only explicit recording labels, no guessing from anonymous ImageViews,
+        // coordinates or generic 'allow', 'ok', 'confirm', 'start now' dialogs.
+        boolean startLabel = label.matches("record|start recording|start record|rec")
+            || desc.matches("record|start recording|start record|rec");
+        boolean stopLabel = label.matches("stop recording|stop record|stop")
+            || desc.matches("stop recording|stop record|stop");
+        boolean exact = "start".equals(action) ? startLabel : "stop".equals(action)
+            ? stopLabel : startLabel || stopLabel;
+        if (exact) matches.add(AccessibilityNodeInfo.obtain(node));
+        for (int i = 0; i < node.getChildCount(); i++) {
+            AccessibilityNodeInfo child = node.getChild(i);
+            if (child == null) continue;
+            try { findDuControls(child, action, matches, depth + 1); }
+            finally { child.recycle(); }
+        }
+    }
+
+    /**
+     * One explicit owner-requested click in XRecorder only.
+     * Never click Android system consent, a WebView, a wallet control or another
+     * app. This API returns a SENT action rather than claiming video is saved.
+     */
+    static String tapXRecorderControl(String action) {
+        BrainLearningService service = active.get();
+        if (service == null) return "XRecorder button unavailable: Bubbles screen access is not enabled.";
+        if (!"start".equals(action) && !"stop".equals(action) && !"toggle".equals(action))
+            return "Unsupported XRecorder action.";
+        try {
+            java.util.List<AccessibilityWindowInfo> windows = service.getWindows();
+            if (windows == null) return "XRecorder window not visible.";
+            ArrayList<AccessibilityNodeInfo> matches = new ArrayList<>();
+            try {
+                // Each matched window, including XRecorder's floating control, must
+                // itself report XRecorder's package on its root Accessibility node.
+                for (AccessibilityWindowInfo window : windows) {
+                    AccessibilityNodeInfo root = window.getRoot();
+                    if (root == null) continue;
+                    try {
+                        if (!XRecorderBridge.PACKAGE.contentEquals(root.getPackageName())) continue;
+                        service.findXControls(root, action, matches, 0);
+                    } finally { root.recycle(); }
+                }
+                if (matches.size() != 1) return matches.isEmpty()
+                    ? "XRecorder start/stop control not exposed by Accessibility."
+                    : "XRecorder has multiple matching controls; manual selection required.";
+                AccessibilityNodeInfo node = AccessibilityNodeInfo.obtain(matches.get(0));
+                try {
+                    for (int depth = 0; node != null && depth < 7; depth++) {
+                        if (node.isClickable() && node.isEnabled() && node.isVisibleToUser()) {
+                            boolean sent = node.performAction(AccessibilityNodeInfo.ACTION_CLICK);
+                            return sent ? "XRecorder tap sent: " + action + " (recording state not yet verified)."
+                                : "XRecorder refused the control tap.";
+                        }
+                        AccessibilityNodeInfo parent = node.getParent();
+                        node.recycle(); node = parent;
+                    }
+                    return "XRecorder control has no accessible clickable button.";
+                } finally { if (node != null) node.recycle(); }
+            } finally { for (AccessibilityNodeInfo n : matches) n.recycle(); }
+        } catch (RuntimeException error) {
+            return "XRecorder control unavailable: " + error.getClass().getSimpleName();
+        }
+    }
+
+    /** State evidence: visible XRecorder-owned Stop control after pressing Record. */
+    static boolean xControlVisible(String action) {
+        BrainLearningService service = active.get();
+        if (service == null || (!"start".equals(action) && !"stop".equals(action))) return false;
+        try {
+            java.util.List<AccessibilityWindowInfo> windows = service.getWindows();
+            if (windows == null) return false;
+            ArrayList<AccessibilityNodeInfo> matches = new ArrayList<>();
+            try {
+                for (AccessibilityWindowInfo window : windows) {
+                    AccessibilityNodeInfo root = window.getRoot();
+                    if (root == null) continue;
+                    try {
+                        if (XRecorderBridge.PACKAGE.contentEquals(root.getPackageName()))
+                            service.findXControls(root, action, matches, 0);
+                    } finally { root.recycle(); }
+                }
+                return matches.size() == 1;
+            } finally { for (AccessibilityNodeInfo node : matches) node.recycle(); }
+        } catch (RuntimeException error) { return false; }
+    }
+
+    private void findXControls(AccessibilityNodeInfo node, String action,
+            ArrayList<AccessibilityNodeInfo> matches, int depth) {
+        if (node == null || depth > 20 || !node.isVisibleToUser() || node.isPassword()) return;
+        String packageName = String.valueOf(node.getPackageName());
+        if (!XRecorderBridge.PACKAGE.equals(packageName)) return;
+        String label = String.valueOf(node.getText() == null ? "" : node.getText()).trim().toLowerCase(Locale.ROOT);
+        String desc = String.valueOf(node.getContentDescription() == null
+            ? "" : node.getContentDescription()).trim().toLowerCase(Locale.ROOT);
+        // Only explicit recording labels, no guessing from anonymous ImageViews,
+        // coordinates or generic 'allow', 'ok', 'confirm', 'start now' dialogs.
+        boolean startLabel = label.matches("record|start recording|start record|rec")
+            || desc.matches("record|start recording|start record|rec");
+        boolean stopLabel = label.matches("stop recording|stop record|stop")
+            || desc.matches("stop recording|stop record|stop");
+        boolean exact = "start".equals(action) ? startLabel : "stop".equals(action)
+            ? stopLabel : startLabel || stopLabel;
+        if (exact) matches.add(AccessibilityNodeInfo.obtain(node));
+        for (int i = 0; i < node.getChildCount(); i++) {
+            AccessibilityNodeInfo child = node.getChild(i);
+            if (child == null) continue;
+            try { findXControls(child, action, matches, depth + 1); }
+            finally { child.recycle(); }
+        }
+    }
+
     /** Deterministic, single, explicitly voiced/typed tap. Never tap risky controls. */
     static String performRequestedAction(String phrase) {
+        return performRequestedActionInPackage(phrase, "");
+    }
+    static String performRequestedActionInPackage(String phrase, String expectedPackage) {
         BrainLearningService service = active.get();
         if (service == null || !isConnected()) return ACCESS_OFF;
         String direction = ScreenAwareness.scrollDirection(phrase);
@@ -163,6 +394,9 @@ public final class BrainLearningService extends AccessibilityService {
         AccessibilityNodeInfo root = service.currentRoot();
         if (root == null) return "I cannot access the foreground app. Close Bubbles' full panel and open the app.";
         try {
+            if (expectedPackage != null && !expectedPackage.isEmpty()
+                    && !expectedPackage.equals(String.valueOf(root.getPackageName())))
+                return "The requested app is not in the foreground. No tap or scroll was sent.";
             if (direction != null) {
                 AccessibilityNodeInfo scroll = service.findScrollable(root, 0);
                 if (scroll == null) return "No scrollable area is visible.";
@@ -198,6 +432,123 @@ public final class BrainLearningService extends AccessibilityService {
             return "The Android screen action failed; no success was confirmed.";
         } finally { root.recycle(); }
     }
+
+    /** Only the currently foreground, owner-visible app may be controlled. */
+    static String workflowForegroundPackage() {
+        BrainLearningService service = active.get();
+        if (service == null) return "";
+        AccessibilityNodeInfo root = service.currentRoot();
+        if (root == null) return "";
+        try { return String.valueOf(root.getPackageName()); }
+        finally { root.recycle(); }
+    }
+
+    /** Deterministic label matching, never screen coordinates or model guesses. */
+    private void workflowMatches(AccessibilityNodeInfo node, String target,
+            ArrayList<AccessibilityNodeInfo> out, boolean editableOnly, int depth) {
+        if (node == null || depth > 26 || out.size() > 2 || !node.isVisibleToUser()
+                || node.isPassword()) return;
+        if (node.isEnabled() && (!editableOnly || node.isEditable())) {
+            String needle = target.trim().toLowerCase(Locale.ROOT);
+            CharSequence text = editableOnly ? null : node.getText();
+            CharSequence hint = node.getHintText();
+            CharSequence desc = node.getContentDescription();
+            String[] labels = new String[] {
+                text == null ? "" : text.toString().trim().toLowerCase(Locale.ROOT),
+                hint == null ? "" : hint.toString().trim().toLowerCase(Locale.ROOT),
+                desc == null ? "" : desc.toString().trim().toLowerCase(Locale.ROOT)
+            };
+            for (String label : labels) {
+                if (!label.isEmpty() && (needle.equals(label) || label.startsWith(needle + " "))) {
+                    out.add(AccessibilityNodeInfo.obtain(node));
+                    break;
+                }
+            }
+        }
+        for (int i = 0; i < node.getChildCount() && out.size() <= 2; i++) {
+            AccessibilityNodeInfo child = node.getChild(i);
+            if (child != null) try { workflowMatches(child, target, out, editableOnly, depth + 1); }
+            finally { child.recycle(); }
+        }
+    }
+
+    static boolean workflowLabelVisible(String target) {
+        BrainLearningService service = active.get();
+        if (service == null || ScreenAwareness.sensitive(target)) return false;
+        AccessibilityNodeInfo root = service.currentRoot();
+        if (root == null) return false;
+        ArrayList<AccessibilityNodeInfo> matches = new ArrayList<>();
+        try {
+            service.workflowMatches(root, target, matches, false, 0);
+            return matches.size() == 1;
+        } finally {
+            for (AccessibilityNodeInfo item : matches) item.recycle();
+            root.recycle();
+        }
+    }
+
+    /** Poll post-action text without sending a second keystroke. */
+    static boolean workflowTypedValueVisible(String target, String expected) {
+        BrainLearningService service = active.get();
+        if (service == null || ScreenAwareness.sensitive(target)) return false;
+        AccessibilityNodeInfo root = service.currentRoot();
+        if (root == null) return false;
+        ArrayList<AccessibilityNodeInfo> matches = new ArrayList<>();
+        try {
+            service.workflowMatches(root, target, matches, true, 0);
+            return matches.size() == 1 && matches.get(0).getText() != null
+                && expected.contentEquals(matches.get(0).getText());
+        } finally {
+            for (AccessibilityNodeInfo item : matches) item.recycle();
+            root.recycle();
+        }
+    }
+
+    static String workflowType(String target, String value) {
+        return workflowTypeInPackage(target, value, "");
+    }
+    static String workflowTypeInPackage(String target, String value, String expectedPackage) {
+        BrainLearningService service = active.get();
+        if (service == null) return "ACCESS_OFF";
+        if (ScreenAwareness.sensitive(target) || value == null || value.trim().isEmpty()
+                || value.length() > 160) return "FIELD_BLOCKED";
+        AccessibilityNodeInfo root = service.currentRoot();
+        if (root == null) return "FIELD_NOT_FOUND";
+        ArrayList<AccessibilityNodeInfo> matches = new ArrayList<>();
+        try {
+            if (expectedPackage != null && !expectedPackage.isEmpty()
+                    && !expectedPackage.equals(String.valueOf(root.getPackageName())))
+                return "APP_NOT_FOREGROUND";
+            service.workflowMatches(root, target, matches, true, 0);
+            if (matches.isEmpty()) return "FIELD_NOT_FOUND";
+            if (matches.size() != 1) return "FIELD_AMBIGUOUS";
+            AccessibilityNodeInfo item = matches.get(0);
+            int inputType = item.getInputType();
+            int typeClass = inputType & android.text.InputType.TYPE_MASK_CLASS;
+            int variation = inputType & android.text.InputType.TYPE_MASK_VARIATION;
+            if (item.isPassword()
+                    || (typeClass == android.text.InputType.TYPE_CLASS_TEXT
+                        && (variation == android.text.InputType.TYPE_TEXT_VARIATION_PASSWORD
+                            || variation == android.text.InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD
+                            || variation == android.text.InputType.TYPE_TEXT_VARIATION_VISIBLE_PASSWORD))
+                    || (typeClass == android.text.InputType.TYPE_CLASS_NUMBER
+                        && variation == android.text.InputType.TYPE_NUMBER_VARIATION_PASSWORD))
+                return "FIELD_BLOCKED";
+            android.os.Bundle data = new android.os.Bundle();
+            data.putCharSequence(AccessibilityNodeInfo.ACTION_ARGUMENT_SET_TEXT_CHARSEQUENCE, value);
+            boolean sent = item.performAction(AccessibilityNodeInfo.ACTION_SET_TEXT, data);
+            if (!sent) return "TYPE_REFUSED";
+            // Confirmation is local; do not include typed contents in receipts.
+            if (item.refresh() && item.getText() != null && value.contentEquals(item.getText()))
+                return "TYPE_VERIFIED";
+            return "TYPE_UNVERIFIED";
+        } catch (RuntimeException error) { return "TYPE_REFUSED"; }
+        finally {
+            for (AccessibilityNodeInfo item : matches) item.recycle();
+            root.recycle();
+        }
+    }
+
     private AccessibilityNodeInfo findScrollable(AccessibilityNodeInfo node, int depth) {
         if (node == null || depth > 25 || !node.isVisibleToUser() || node.isPassword()) return null;
         if (node.isScrollable()) return AccessibilityNodeInfo.obtain(node);
