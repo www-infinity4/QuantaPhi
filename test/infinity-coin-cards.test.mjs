@@ -18,6 +18,7 @@ test('both Infinity braided coins have distinct but consistent research cards',(
  assert.match(page,/Not verified/);
  assert.match(page,/Not established/);
  assert.match(page,/has not approved or issued/);
+ assert.doesNotMatch(page,/href="\/cardone-capital\.html/);
  assert.doesNotMatch(page,/\b(?:guaranteed returns|fixed \$1 value|SEC approved)\b/i);
 });
 
@@ -55,4 +56,6 @@ test('Alien Coin wallet reader uses protected first-party API and avoids false e
  assert.match(wallet,/count:null,status:'Alien Coin ledger unavailable or not authorized/);
  assert.doesNotMatch(wallet,/fetch\('https:\/\/alien-coin\.marvaseater\.workers\.dev\/api\/tokens'/);
  assert.match(wallet,/Cardone is not an owned security, balance or mint/);
+ assert.match(wallet,/StarCoin · Quants · Music Quants · Infinity · Alien Coin · GITs · Bubble Bits · Cardone Notes reference/);
+ assert.match(wallet,/data-control-phi-wallet-alien-coins>—/);
 });
