@@ -13,6 +13,12 @@ test('one mounted original catalog card in actual homepage and Oracle choices',(
  assert.match(html,/\/product-directory-card\.mjs\?v=/);
  assert.match(html,/\/product-directory-card\.css\?v=/);
 });
+test('catalog integration coexists with the current Wireless card and Oracle deck',()=>{
+ assert.equal(count(html,'id="infinityWirelessCard"'),1);
+ assert.equal(count(deck,"['infinityWirelessCard','Infinity Wireless"),1);
+ assert.equal(count(html,'src="/oracle-card-deck.js?'),1);
+ assert.equal(count(html,'src="/steve-miller-book-of-dreams.js?'),1);
+});
 test('original card remains hydrated before Oracle deck and no iframe clone',()=>{
  assert.ok(html.indexOf('id="productDirectoryCard"')<html.indexOf('/oracle-card-deck.js'));
  assert.ok(html.indexOf('/product-directory-card.mjs')<html.indexOf('/oracle-card-deck.js'));
