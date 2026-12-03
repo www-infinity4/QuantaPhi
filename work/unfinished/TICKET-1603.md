@@ -402,9 +402,10 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 
 - **Scope:** reconcile PR #2091 with main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`, preserving the owner video, newer catalog entries, tests and checkpoints. Existing issue #1603 remains open.
 - **Evidence:** earlier Creator run [45025050667](https://github.com/www-infinity4/QuantaPhi/actions/runs/45025050667) passed on pre-integration head `fbb342f3093355867f78c2b59d17965865dd1786`; it does not validate the integrated tree.
-- **State:** 🔴 integration in progress, estimated 3/7 scoped gates from the preceding source session; integrated tests, exact-head CI, review/merge, live browser and physical Android acceptance remain unverified. Two documented sessions for this video; remaining sessions unknown.
+- **Integrated source:** merge commit `ebc545b5116a31a07b910c3d8afdb2bd0f763dc4` has the previous PR head and current main as parents. Existing Creator workflow Node suite passed 134/134 tests locally; its module syntax checks passed. CodeQL reported zero Actions/Python alerts but timed out before all languages finished.
+- **State:** 🔴 source-tested, estimated 3/7 scoped gates from the preceding source session; exact-head CI, review/merge, live browser and physical Android acceptance remain unverified. Two documented sessions for this video; remaining sessions unknown.
 - **Lease:** no signed Moltnook lease claimed for this session; no runner lease or grant extension inferred.
-- **Next single executable action:** run the existing Creator source tests on the integrated tree, then inspect exact-head CI after publishing.
+- **Next single executable action:** inspect exact-head CI for PR #2091 after publishing the integrated tree.
 
 ## Owner video intake · bDZam9unNYk · 2026-11-22
 
