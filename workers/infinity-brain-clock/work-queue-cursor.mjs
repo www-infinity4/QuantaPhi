@@ -11,12 +11,12 @@ export async function nextOwnerJobPage(db,storage,ownerHash,purpose,{limit=100}=
  if(!OWNER.test(ownerHash||'')||!SUFFIX.test(purpose||''))throw Error('invalid_owner_job_cursor_scope');
  if(!db?.prepare||!storage?.get||!storage?.put)throw Error('owner_job_storage_unavailable');
  const size=Number.isInteger(limit)?Math.max(1,Math.min(100,limit)):100;
- const key=PREFIX+purpose;
+ const key=PREFIX+ownerHash+':'+purpose;
  const saved=await storage.get(key);
  const cursor=saved&&Number.isSafeInteger(saved.createdAt)&&saved.createdAt>=0
    &&typeof saved.id==='string'&&saved.id.length>0&&saved.id.length<=90
    ?saved:null;
- const common="SELECT id,status,context_json,request,created_at FROM work_tickets WHERE owner_hash=? AND status IN ('ready','working','blocked') AND json_extract(context_json,'$.kind')='robot-directions' ";
+ const common="SELECT id,status,context_json,request,created_at FROM work_tickets WHERE owner_hash=? AND status IN ('ready','working','blocked') AND (CASE WHEN json_valid(context_json) THEN json_extract(context_json,'$.kind')='robot-directions' ELSE 0 END) ";
  const after=await db.prepare(common+
    'AND (created_at>? OR (created_at=? AND id>?)) ORDER BY created_at ASC,id ASC LIMIT ?')
    .bind(ownerHash,cursor?.createdAt??-1,cursor?.createdAt??-1,cursor?.id??'',size).all();

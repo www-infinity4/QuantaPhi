@@ -50,7 +50,7 @@ test('different scheduler stages have independent cursors',async()=>{
 test('empty work pages, malformed cursors and invalid partitions fail safely',async()=>{
  const f=fixture(0);
  assert.equal((await nextOwnerJobPage(f.db,f.storage,OWNER,'recover-stale')).rows.length,0);
- f.state.set('owner-ticket-cursor:recover-stale',{createdAt:'broken',id:9});
+ f.state.set('owner-ticket-cursor:'+OWNER+':recover-stale',{createdAt:'broken',id:9});
  assert.equal((await nextOwnerJobPage(f.db,f.storage,OWNER,'recover-stale')).rows.length,0);
  await assert.rejects(()=>nextOwnerJobPage(f.db,f.storage,'', 'dispatch-retry'),/invalid_owner_job_cursor_scope/);
  await assert.rejects(()=>nextOwnerJobPage(f.db,f.storage,OWNER,'../outside'),/invalid_owner_job_cursor_scope/);
@@ -62,4 +62,13 @@ test('cursor follows keyset ordering when rows share a timestamp',async()=>{
  assert.deepEqual(first.rows.map(x=>x.id),['A','B','C']);
  const second=await nextOwnerJobPage(f.db,f.storage,OWNER,'dispatch-retry',{limit:3});
  assert.deepEqual(second.rows.map(x=>x.id),['D','A','B']);
+});
+test('owners sharing storage never advance one another’s cursor',async()=>{
+ const f=fixture();
+ await nextOwnerJobPage(f.db,f.storage,OWNER,'dispatch-retry');
+ const other=await nextOwnerJobPage(f.db,f.storage,OTHER,'dispatch-retry');
+ assert.equal(other.wrapped,false);
+ assert.deepEqual(other.rows.map(row=>row.id),['foreign-1']);
+ const resumed=await nextOwnerJobPage(f.db,f.storage,OWNER,'dispatch-retry');
+ assert.equal(resumed.rows[0].id,'IW-00100');
 });
