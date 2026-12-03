@@ -375,7 +375,20 @@ if(!threadIndex.some(t=>t.id===activeThread)){
 const readThread=id=>(data(THREAD_PREFIX+id,[])||[]).filter(m=>m&&['user','assistant'].includes(m.role)&&typeof m.text==='string').slice(-400);
 let messages=keepChat?readThread(activeThread):[];
 messages=messages.map(m=>({...m,sessionId:activeThread,id:m.id||crypto.randomUUID(),at:m.at||Date.now(),text:m.text.slice(0,6000)}));
+const ownerSyncApprovedThreads=new Map();
+let pendingLocalImportThread='';
 let greeted=messages.length>0,busy=false,turnPending=false,listening=null,ownerToken='',ownerHeaders=null,ownerReady=false,showing=false;
+const ownerThreadApproved=id=>{
+ if(!ownerReady||!ownerHeaders?.Authorization)return false;
+ if(ownerSyncApprovedThreads.get(id)===ownerHeaders.Authorization)return true;
+ if(id===activeThread&&ownerSyncApprovedThreads.has(id)&&messages.some(m=>m.sessionId===id&&m.text)){
+  pendingLocalImportThread=id;
+  importLocalChat.hidden=false;importLocalChat.disabled=false;chatsPanel.open=true;
+  chatsMessage.textContent='This device conversation needs approval for the current owner session. Choose Import this device chat to sync it.';
+ }
+ return false;
+};
+const approveOwnerThread=id=>{if(ownerReady&&ownerHeaders?.Authorization)ownerSyncApprovedThreads.set(id,ownerHeaders.Authorization)};
 let voiceResumeWanted=false,voiceStarting=false,heardUntil=0;
 let voiceEnabled=false,recognition=null,voicePending=[],speaking=false,voiceRetry=null,tries=0;
 // Spoken turns must be FIFO; a second phrase must never overwrite the first.
@@ -401,7 +414,7 @@ async function sharedMemory(query=''){
  if(embedded||!ownerReady||!ownerHeaders)return false;
  if(memoryBusy)return false;memoryBusy=true;
  try{
-  const batch=[...memoryPending.values()].slice(0,20);
+  const batch=[...memoryPending.values()].filter(m=>ownerThreadApproved(m.sessionId)).slice(0,20);
   const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...ownerHeaders,'Content-Type':'application/json'},body:JSON.stringify({messages:batch,query,sessionId:activeThread})},15000);
   const result=await response.json();if(!response.ok||!result.ok)throw Error(result.error||'memory_unavailable');
   for(const id of result.saved||[]){memoryPending.delete(id);memoryAck.add(id);}
@@ -431,14 +444,16 @@ async function currentOwnerContext(query){
  const empty={related:[],userInstructions:[],capabilities:[],state:'unavailable'};
  if(embedded||!ownerReady||!ownerHeaders)return empty;
  const headers=ownerHeaders,thread=activeThread;
+ const ownerAuthorizationAtStart=headers.Authorization||'';
  try{
-  const submitted=typeof keepChat!=='undefined'&&keepChat?{id:crypto.randomUUID(),role:'user',text:String(query).slice(0,6000),at:Date.now(),sessionId:thread}:null;
+  const submitted=typeof keepChat!=='undefined'&&keepChat&&ownerThreadApproved(thread)?{id:crypto.randomUUID(),role:'user',text:String(query).slice(0,6000),at:Date.now(),sessionId:thread}:null;
   currentSubmittedMessage=submitted;
   let walletToken;
   try{if(submitted)walletToken=await Promise.race([Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),new Promise(resolve=>setTimeout(resolve,500))]);}catch{}
+  if(ownerHeaders!==headers||(ownerHeaders?.Authorization||'')!==ownerAuthorizationAtStart)return empty;
   const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:submitted?[submitted]:[],submittedMessageId:submitted?.id,query,sessionId:thread,bitContext:!!submitted,...(walletToken?{walletToken}:{})})},6500);
   const result=await response.json();
-  if(!response.ok||!result.ok||ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
+  if(!response.ok||!result.ok||ownerHeaders!==headers||(ownerHeaders?.Authorization||'')!==ownerAuthorizationAtStart||activeThread!==thread||!ownerReady)return empty;
   if(submitted&&currentSubmittedMessage?.id===submitted.id)currentBitContext=result.bitContext?.sessionId===thread?result.bitContext:null;
   return {related:Array.isArray(result.related)?result.related:[],userInstructions:Array.isArray(result.userInstructions)?result.userInstructions:[],capabilities:Array.isArray(result.capabilities)?result.capabilities:[],state:'retrieved'};
  }catch{return empty}
@@ -495,7 +510,7 @@ function persistChat(){
   if(!m.id&&m.role==='user'&&currentSubmittedMessage?.sessionId===activeThread&&m.text===currentSubmittedMessage.text&&!currentSubmittedMessage.claimed){m.id=currentSubmittedMessage.id;m.at=currentSubmittedMessage.at;currentSubmittedMessage.claimed=true;}
   if(!m.id)m.id=crypto.randomUUID();if(!m.at)m.at=Date.now();m.sessionId=activeThread;
  }
- if(!embedded&&keepChat){
+ if(!embedded&&keepChat&&ownerThreadApproved(activeThread)){
   for(const m of messages)if(!memoryAck.has(m.id))
    memoryPending.set(m.id,{id:m.id,at:m.at,role:m.role,text:m.text.slice(0,6000),sessionId:m.sessionId});
   save(MEMORY_OUTBOX,[...memoryPending.values()]);void sharedMemory();
@@ -1984,9 +1999,11 @@ const chatsSummary=create('summary','','Chats');
 const chatsActions=create('div','ba-folder-actions');
 const newConversation=create('button','ba-control','New chat');newConversation.type='button';
 const reloadConversations=create('button','ba-control','Refresh chats');reloadConversations.type='button';
+const importLocalChat=create('button','ba-control','Import this device chat');importLocalChat.type='button';importLocalChat.hidden=true;
 const chatsList=create('div','ba-folder-list');chatsList.setAttribute('aria-label','Previous Bubbles conversations');
 const chatsMessage=create('p','ba-muted','Previous conversations are preserved.');
-chatsActions.append(newConversation,reloadConversations);
+chatsMessage.setAttribute('role','status');chatsMessage.setAttribute('aria-live','polite');chatsMessage.tabIndex=-1;
+chatsActions.append(newConversation,reloadConversations,importLocalChat);
 chatsPanel.append(chatsSummary,chatsActions,chatsMessage,chatsList);
 // Embedded specialists now have their own scroll owner and a visible Chats section.
 chatScroll.insertBefore(chatsPanel,conversation);
@@ -2002,8 +2019,11 @@ function renderConversationFolders(){
   chatsList.append(row);
  }
 }
-async function conversationApi(mode,sessionId='',extra={}){
+async function conversationApi(mode,sessionId='',extra={},ownerGuard=null){
  const headers=await verifiedOwnerHeaders();
+ if(ownerGuard&&(ownerHeaders!==ownerGuard.ownerHeaders||
+    (ownerHeaders?.Authorization||'')!==ownerGuard.authorization||
+    (headers?.Authorization||'')!==ownerGuard.authorization))throw Error('owner_connection_changed');
  const response=await bubblesFetch(FOLDER_API,{method:'POST',
   headers:{...headers,'Content-Type':'application/json'},
   body:JSON.stringify({mode,sessionId,...extra})},12000);
@@ -2011,18 +2031,21 @@ async function conversationApi(mode,sessionId='',extra={}){
  if(!response.ok||!value.ok)throw Error(value.error||'conversation_unavailable');
  return value;
 }
-async function syncCloudFolder(id,items){
- if(!ownerReady||!keepChat||embedded||id==='legacy-history')return false;
+async function syncCloudFolder(id,items,expectedOwner=ownerHeaders,expectedAuthorization=ownerHeaders?.Authorization||''){
+ if(!ownerReady||ownerHeaders!==expectedOwner||
+    (ownerHeaders?.Authorization||'')!==expectedAuthorization||
+    !keepChat||embedded||id==='legacy-history'||!ownerThreadApproved(id))return false;
  // Keep original account ownership fixed during batched shared-history import.
- const ownerAtStart=ownerHeaders,ownerAuthorizationAtStart=ownerHeaders?.Authorization||'';
+ const ownerAtStart=expectedOwner,ownerAuthorizationAtStart=expectedAuthorization;
  const clean=items.filter(m=>m&&['user','assistant'].includes(m.role)&&m.text).slice(-160)
   .map(m=>({id:m.id,role:m.role,text:String(m.text).slice(0,6000),at:m.at}));
- if(!clean.length)return true;
+ if(!clean.length)return false;
  try{
   for(let i=0;i<clean.length;i+=10){
    if(!ownerReady||ownerHeaders!==ownerAtStart||
       (ownerHeaders?.Authorization||'')!==ownerAuthorizationAtStart)throw Error('owner_connection_changed');
-   await conversationApi('sessions-save',id,{messages:clean.slice(i,i+10)});
+   await conversationApi('sessions-save',id,{messages:clean.slice(i,i+10)},
+    {ownerHeaders:ownerAtStart,authorization:ownerAuthorizationAtStart});
   }
   return ownerReady&&ownerHeaders===ownerAtStart&&
    (ownerHeaders?.Authorization||'')===ownerAuthorizationAtStart;
@@ -2031,6 +2054,55 @@ async function syncCloudFolder(id,items){
   return false;
  }
 }
+async function verifyCloudFolder(id,items,ownerAtStart,ownerAuthorizationAtStart){
+ if(!ownerReady||ownerHeaders!==ownerAtStart||
+    (ownerHeaders?.Authorization||'')!==ownerAuthorizationAtStart)return false;
+ const expected=items.filter(m=>m&&['user','assistant'].includes(m.role)&&m.text).slice(-160)
+  .map(m=>({id:m.id,role:m.role,text:String(m.text).slice(0,6000)}));
+ if(!expected.length)return false;
+ try{
+  const data=await conversationApi('sessions-get',id);
+  if(!ownerReady||ownerHeaders!==ownerAtStart||
+     (ownerHeaders?.Authorization||'')!==ownerAuthorizationAtStart||
+     data.session?.id!==id||!Array.isArray(data.messages))return false;
+  const saved=new Map(data.messages.map(m=>[m.id,m]));
+  return expected.every(m=>saved.get(m.id)?.role===m.role&&saved.get(m.id)?.text===m.text);
+ }catch{return false;}
+}
+async function importCurrentConversation(){
+ const id=pendingLocalImportThread;
+ if(!ownerReady||!id||id!==activeThread||!keepChat||embedded||importLocalChat.disabled)return false;
+ const snapshot=messages.slice(-160),ownerAtStart=ownerHeaders,ownerAuthorizationAtStart=ownerHeaders?.Authorization||'';
+ const expected=snapshot.filter(m=>m&&['user','assistant'].includes(m.role)&&m.text);
+ if(!expected.length)return false;
+ approveOwnerThread(id);
+ for(const m of expected)if(!memoryAck.has(m.id))
+  memoryPending.set(m.id,{id:m.id,at:m.at,role:m.role,text:m.text.slice(0,6000),sessionId:id});
+ save(MEMORY_OUTBOX,[...memoryPending.values()]);
+ importLocalChat.disabled=true;
+ chatsMessage.textContent='Importing this device conversation in bounded batches…';
+ const uploaded=await syncCloudFolder(id,snapshot,ownerAtStart,ownerAuthorizationAtStart);
+ const retrieved=uploaded&&await refreshConversationFolders();
+ const verified=retrieved&&await verifyCloudFolder(id,snapshot,ownerAtStart,ownerAuthorizationAtStart);
+ if(!ownerReady||ownerHeaders!==ownerAtStart||
+    (ownerHeaders?.Authorization||'')!==ownerAuthorizationAtStart)return false;
+ if(activeThread===id){
+  if(verified){
+   pendingLocalImportThread='';
+   const returnFocus=document.activeElement===importLocalChat;
+   importLocalChat.hidden=true;
+   chatsMessage.textContent='This device conversation was imported and verified in owner History.';
+   if(returnFocus)chatsMessage.focus();
+   void sharedMemory();
+   if(nativeOverlay)linkStatus.textContent='Owner verified · current conversation synchronized.';
+  }else{
+   importLocalChat.disabled=false;
+   chatsMessage.textContent='This device conversation remains on this device; History sync was not verified.';
+  }
+ }
+ return verified;
+}
+importLocalChat.addEventListener('click',()=>void importCurrentConversation());
 async function refreshConversationFolders(){
  if(!ownerReady){chatsMessage.textContent='Chats saved on this device. Connect your owner account for cloud history.';renderConversationFolders();return false;}
  const ownerAtStart=ownerHeaders,ownerAuthorizationAtStart=ownerHeaders?.Authorization||'';
@@ -2083,7 +2155,7 @@ async function openConversation(id){
   chatsMessage.textContent='This conversation could not be saved on this device. Keep it open and free storage before switching chats.';
   return false;
  }
- let next=keepChat?readThread(id):[];
+ let next=keepChat?readThread(id):[],cloudThreadVerified=false,cloudThreadNeedsImport=false;
  if(ownerReady){
   try{
    const result=await conversationApi('sessions-get',id);
@@ -2091,11 +2163,18 @@ async function openConversation(id){
    // Fail closed if the cloud response belongs to a different session; never
     // display or persist another thread's turns in this device's History.
     if(!Array.isArray(result.messages)||!result.session||result.session.id!==id)throw Error('cloud_folder_identity_mismatch');
-   if(result.session?.title){const entry=threadIndex.find(x=>x.id===id);if(entry)entry.title=result.session.title;}
-   // An empty or not-yet-synced cloud folder must not erase saved device History.
-   // Prefer verified nonempty cloud turns, but retain the local copy on empty.
-   if(result.messages.length||!next.length)next=result.messages;
-  }catch{chatsMessage.textContent='Showing the saved device copy. Cloud history was unavailable.'}
+    if(result.session?.title){const entry=threadIndex.find(x=>x.id===id);if(entry)entry.title=result.session.title;}
+    const cloudById=new Map(result.messages.map(m=>[m.id,m]));
+    const localAlreadyInCloud=next.every(m=>cloudById.get(m.id)?.role===m.role&&cloudById.get(m.id)?.text===m.text);
+    cloudThreadVerified=localAlreadyInCloud;
+    cloudThreadNeedsImport=!localAlreadyInCloud&&next.length>0;
+    // Preserve the device copy unless its local messages are already represented
+    // by the verified owner folder.
+    if(localAlreadyInCloud&&result.messages.length)next=result.messages;
+  }catch(error){
+    cloudThreadNeedsImport=error?.message==='conversation_not_found'&&next.length>0;
+    chatsMessage.textContent='Showing the saved device copy. Cloud history was unavailable.';
+  }
  }
  if(ownerReady!==ownerReadyAtStart||ownerHeaders!==ownerAtStart||(ownerHeaders?.Authorization||'')!==ownerAuthorizationAtStart){
   chatsMessage.textContent='Owner connection changed while History was loading. Your current chat was kept; verify the wallet and try again.';
@@ -2119,12 +2198,24 @@ async function openConversation(id){
   sessionStorage.setItem(EXPLICIT_THREAD,id===SHARED_MAIN_THREAD?'0':'1');
  }catch{}
  messages=next.map(m=>({...m,sessionId:id,id:m.id||crypto.randomUUID(),at:m.at||Date.now()}));
+ pendingLocalImportThread='';importLocalChat.hidden=true;importLocalChat.disabled=false;
+ if(ownerReady&&cloudThreadVerified)approveOwnerThread(id);
  memoryContext=[];activeCardEvidence=null;cardWorkspaceInstance?.close();cardWorkspaceInstance=null;
  conversation.replaceChildren();
  for(const item of messages)display(item.text,item.role==='user'?'you':'ai');
  greeted=messages.length>0;
  if(keepChat)saveThread();
- chatsPanel.open=false;renderConversationFolders();
+ if(ownerReady&&cloudThreadVerified)approveOwnerThread(id);
+ if(ownerReady&&cloudThreadNeedsImport&&(messages.length||
+    [...memoryPending.values()].some(m=>m.sessionId===id&&m.text))){
+  pendingLocalImportThread=id;
+  importLocalChat.hidden=false;importLocalChat.disabled=false;
+  chatsPanel.open=true;
+  chatsMessage.textContent='This device conversation stays local until you choose Import this device chat.';
+ }else if(pendingLocalImportThread===id){
+  pendingLocalImportThread='';importLocalChat.hidden=true;importLocalChat.disabled=false;
+ }
+ chatsPanel.open=!importLocalChat.hidden;renderConversationFolders();
  input.focus();
  return true;
 }
@@ -2165,6 +2256,8 @@ function startConversation({automatic=false}={}){
  threadIndex=nextIndex;
  pendingImage=null;pendingImages=[];photoInput.value='';photoPreview.hidden=true;
  activeThread=nextThread;
+ pendingLocalImportThread='';importLocalChat.hidden=true;importLocalChat.disabled=false;
+ if(ownerReady)approveOwnerThread(activeThread);
  if(typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:{type:'session_changed'}}));
  try{
   sessionStorage.setItem(TAB_THREAD,activeThread);
@@ -4253,21 +4346,36 @@ async function connectOwner(){
  if(window.QuantaBrainOwner!==bridge)return;
  const headers=typeof bridge.currentHeaders==='function'?bridge.currentHeaders():waited;
  if(!headers?.Authorization)return;
+ const previousAuthorization=ownerHeaders?.Authorization||'';
+ if(!ownerReady||previousAuthorization!==(headers?.Authorization||''))ownerSyncApprovedThreads.clear();
  ownerHeaders=headers;ownerReady=true;workButton.hidden=nativeOverlay;
  window.dispatchEvent(new CustomEvent('bubbles:owner-ready',{detail:{}}));
  ownerMode.textContent='Signed in to Bubbles & Robot Brain · Wallet verified';syncOwnerIdentity();
- if(nativeOverlay){linkBubbles.textContent='Owner verified';linkStatus.textContent='Checking shared chat history…';}
+ if(nativeOverlay){linkBubbles.textContent='Owner verified';linkStatus.textContent='Checking owner History access…';}
  // Pairing is handled in this composer; owner verification is not a sync receipt.
- persistChat();void sharedMemory();
- const syncOwnerAtStart=ownerHeaders,syncAuthorizationAtStart=ownerHeaders?.Authorization||'';
+ if(keepChat)saveThread();
  void (async()=>{
-  const uploaded=await syncCloudFolder(activeThread,messages);
-  const retrieved=await refreshConversationFolders();
-  if(!ownerReady||ownerHeaders!==syncOwnerAtStart||
-     (ownerHeaders?.Authorization||'')!==syncAuthorizationAtStart)return;
-  if(nativeOverlay)linkStatus.textContent=uploaded&&retrieved
-   ?'Owner verified · chat history synchronized.'
-   :'Owner verified · chat history still needs synchronization.';
+  const hasCurrentMessages=messages.some(m=>m&&['user','assistant'].includes(m.role)&&m.text)||
+   [...memoryPending.values()].some(m=>m.sessionId===activeThread&&m.text);
+  if(hasCurrentMessages&&!ownerThreadApproved(activeThread)){
+   pendingLocalImportThread=activeThread;
+   importLocalChat.hidden=false;importLocalChat.disabled=false;
+   chatsPanel.open=true;
+   chatsMessage.textContent='This device conversation stays local until you choose Import this device chat. Other local chats remain here too.';
+  }else{
+   pendingLocalImportThread='';
+   importLocalChat.hidden=true;importLocalChat.disabled=false;
+   approveOwnerThread(activeThread);
+  }
+  await refreshConversationFolders();
+  if(!ownerReady||ownerHeaders!==headers)return;
+  if(ownerThreadApproved(activeThread))persistChat();
+  else void sharedMemory();
+  if(nativeOverlay)linkStatus.textContent=!hasCurrentMessages
+   ?'Owner verified · no messages in this conversation to sync; other local chats remain on this device.'
+   :ownerThreadApproved(activeThread)
+    ?'Owner verified · current conversation is available in shared History.'
+    :'Owner verified · current conversation stays local until you choose Import this device chat.';
  })();
  if(nativeOverlay){voiceLeaseWanted=true;void sharedVoice(true);}
  else void checkSharedVoiceStatus();
@@ -4279,6 +4387,8 @@ async function connectOwner(){
 // Never keep a stale privileged header or blank the current conversation.
 window.addEventListener('bubbles:owner-lost',()=>{
  ownerReady=false;ownerHeaders=null;
+ ownerSyncApprovedThreads.clear();
+ pendingLocalImportThread='';importLocalChat.hidden=true;importLocalChat.disabled=false;
  ownerMode.textContent='Owner session needs verification · chat and history remain available.';
  workButton.hidden=true;
  workStatus.textContent='Owner-only operations paused. Reconnect the existing wallet; Cloudflare sign-in is separate.';
