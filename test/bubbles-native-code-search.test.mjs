@@ -84,7 +84,7 @@ test('a read receipt cannot satisfy an owner-requested write or workflow dispatc
  }
 });
 
-test('exhausting eight real GitHub reads returns partial receipts, never successful completion',async()=>{
+test('exhausting 8000 real GitHub reads returns partial receipts, never successful completion',async()=>{
  let modelCalls=0;
  const env={GITHUB_TOKEN:'fixture-token',WRITER_AI:{run:async()=>{modelCalls++;return tool('read_repository')}}};
  const result=await directGithubAgent(env,{repository,request:'Inspect repository and finish the source audit',mode:'read'},async url=>{
@@ -92,8 +92,8 @@ test('exhausting eight real GitHub reads returns partial receipts, never success
   if(url==='https://api.github.com/repos/'+repository)return Response.json({default_branch:'main',permissions:{push:true}});
   throw Error('unexpected request: '+url);
  });
- assert.equal(modelCalls,8);
- assert.equal(result.receipts.length,8);
+ assert.equal(modelCalls,8000);
+ assert.equal(result.receipts.length,8000);
  assert.ok(result.receipts.every(r=>r.ok&&r.headSha===sha));
  assert.equal(result.ok,false);
  assert.equal(result.status,'tool_limit_reached');
