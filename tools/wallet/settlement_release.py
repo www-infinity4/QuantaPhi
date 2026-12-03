@@ -120,18 +120,28 @@ def preflight():
     require(bool(dbid),"Identity database unavailable")
     result=api("/accounts/"+deployment.ACCOUNT+"/d1/database/"+dbid+"/query","POST",{"sql":"SELECT id FROM accounts WHERE id=?1","params":[wb["PRODUCTION_OWNER_ACCOUNT_ID"]["text"]]})
     require(bool(result and result[0].get("results")),"Existing owner account unavailable")
+    health("bubbles-tools")
     print("PREFLIGHT PASSED: pinned candidates, source, live browser bytes, preserved bindings and owner identity; signing-key equality and authenticated crediting still require live acceptance.")
     return before
 def health(name):
     import urllib.request
     # These are fixed public Worker URLs, not caller-supplied hosts.
     url="https://"+name+".marvaseater.workers.dev/health"
+    import urllib.error
+    if name=="infinity-brain-clock":
+        # The actual Brain /health is owner-only. Do not make it public or
+        # mistake an anonymous rejection for authenticated health.
+        try:
+            with urllib.request.build_opener(deployment.NoRedirect).open(url,timeout=20) as r:
+                raise RuntimeError("Unexpected anonymous Brain health response")
+        except urllib.error.HTTPError as e:
+            require(e.code==404,"Brain anonymous boundary mismatch")
+        print("Brain anonymous owner boundary confirmed; authenticated health still pending.")
+        return
     with urllib.request.build_opener(deployment.NoRedirect).open(url,timeout=20) as r:
         require(r.status==200,"Health request failed: "+name)
         result=json.loads(r.read(100000))
-    require(isinstance(result,dict),"Invalid health response: "+name)
-    if name=="unified-wallet":
-        require(result.get("ok") is True and result.get("service")==name,"Wallet health mismatch")
+    require(isinstance(result,dict) and result.get("ok") is True and result.get("service")==name,"Public Worker health mismatch: "+name)
 def promote(before):
     expected=dict(before)
     for name,vid in TARGETS.items():
