@@ -426,8 +426,10 @@ test('automatic first backup gets account and StarCoins from verified Cloudflare
   return Response.json({ok:true,state:{username:'verified-user',starCoins:56,
    pendingShareCredits:6,shareCount:4,ledger:[]}});
  }},BOT_WALLET:{fetch:async(url,options)=>{
-  assert.equal(url,'https://wallet.internal/v1/wallet/state');
   assert.equal(options.headers.Authorization,bearer);
+  if(url==='https://wallet.internal/v1/wallet/identity')
+   return Response.json({ok:true,user:{id:'verified-alice'}});
+  assert.equal(url,'https://wallet.internal/v1/wallet/state');
   return Response.json({ok:true,user:{id:'verified-alice',username:'verified-user'},
    balances:{STARCOIN:56.6}});
  }}};

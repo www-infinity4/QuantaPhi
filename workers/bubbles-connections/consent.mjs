@@ -293,9 +293,12 @@ export class ConsentService {
     // a typed URL, a provider login alone, or the platform owner's token.
     const leaseKey=prefix+'starcoin:backup-lease',lease=randomToken();
     if(mode==='write')await this.storage.transaction(async tx=>{
-      const active=await tx.get(leaseKey),bound=await tx.get(accountKey);
+      const active=await tx.get(leaseKey),bound=await tx.get(accountKey),
+        automatic=await tx.get(prefix+'starcoin:auto-repository'),
+        creating=await tx.get(prefix+'starcoin:auto-create-lease');
       if(bound&&bound.repository!==repository)throw Error('backup_repository_already_selected');
-      if(active?.expiresAt>this.now())throw Error('backup_in_progress');
+      if(automatic&&automatic.repository!==repository)throw Error('backup_repository_already_selected');
+      if(active?.expiresAt>this.now()||creating?.expiresAt>this.now())throw Error('backup_in_progress');
       await tx.put(leaseKey,{lease,repository,expiresAt:this.now()+90000});
     });
     try {
@@ -343,38 +346,50 @@ export class ConsentService {
     if(!github||!cloudflare)throw Error('backup_both_provider_authorizations_required');
     const githubKey=prefix+'connection:'+github.id;
     let record=await this.storage.get(githubKey);
-    if(record?.userId!==userId||record.providerSubject!==github.providerSubject||
+    if(record?.userId!==userId||record.provider!=='github'||!record.providerSubject||
        record.status!=='connected'||!record.credentialRef||!valid(record))
       throw Error('connection_not_verified');
     const autoKey=prefix+'starcoin:auto-repository';
     const selectedKey=prefix+'starcoin:chosen-repository';
     let provisioned=await this.storage.get(autoKey);
     const selected=await this.storage.get(selectedKey);
-    if(provisioned&&provisioned.githubSubject!==github.providerSubject)
+    if(provisioned&&provisioned.githubSubject!==record.providerSubject)
       throw Error('backup_account_mismatch_review_required');
     if(provisioned&&selected&&provisioned.repository!==selected.repository)
       throw Error('backup_repository_already_selected');
     if(!provisioned&&selected){
-      provisioned={repository:selected.repository,githubSubject:github.providerSubject,
+      const selectedConnection=await this.storage.get(prefix+'connection:'+selected.connectionId);
+      if(selectedConnection?.userId!==userId||selectedConnection.provider!=='github'||
+         selectedConnection.providerSubject!==record.providerSubject)
+        throw Error('backup_account_mismatch_review_required');
+      provisioned={repository:selected.repository,githubSubject:record.providerSubject,
         connectionId:github.id,createdAt:selected.createdAt||now,source:'existing_verified'};
       // Existing repository still requires verification of installation write
       // before any backup; do not invent a GitHub repo or adopt random names.
-      await this.storage.put(autoKey,provisioned);
+      await this.storage.transaction(async tx=>{
+        const existing=await tx.get(autoKey),bound=await tx.get(selectedKey),
+          active=await tx.get(prefix+'starcoin:backup-lease');
+        if(existing||active?.expiresAt>this.now()||bound?.repository!==selected.repository||bound?.connectionId!==selected.connectionId)
+          throw Error('backup_in_progress');
+        await tx.put(autoKey,provisioned);
+      });
     }
     if(!provisioned){
       if(!this.adapters.github?.createOwnedPrivateLedgerRepository)
         throw Error('provider_not_configured');
       const leaseKey=prefix+'starcoin:auto-create-lease',lease=randomToken();
       await this.storage.transaction(async tx=>{
-        const existing=await tx.get(autoKey),currentLease=await tx.get(leaseKey);
+        const existing=await tx.get(autoKey),currentLease=await tx.get(leaseKey),
+          active=await tx.get(prefix+'starcoin:backup-lease'),bound=await tx.get(selectedKey);
         if(existing)throw Error('backup_in_progress');
-        if(currentLease?.expiresAt>this.now())throw Error('backup_in_progress');
+        if(currentLease?.expiresAt>this.now()||active?.expiresAt>this.now()||bound)throw Error('backup_in_progress');
         await tx.put(leaseKey,{lease,expiresAt:this.now()+120000});
       });
       try{
         // Derive a pseudonymous, stable name from verified internal account ID.
+        const nameHash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('infinity-github-backup-v1:'+userId));
         const repositoryName='infinity-wallet-backup-'+
-          (await digest('infinity-github-backup-v1:'+userId)).slice(0,16);
+          Array.from(new Uint8Array(nameHash).slice(0,8),n=>n.toString(16).padStart(2,'0')).join('');
         const ciphertext=await this.storage.get(record.credentialRef);
         if(!ciphertext)throw Error('credential_unavailable');
         const credential=await this.vault.open(ciphertext,record.credentialRef);
@@ -386,7 +401,14 @@ export class ConsentService {
         provisioned={repository:created.repository,repositoryId:created.repositoryId,
           githubSubject:record.providerSubject,connectionId:github.id,createdAt:this.now(),
           source:'created_private'};
-        await this.storage.put(autoKey,provisioned);
+        await this.storage.transaction(async tx=>{
+          const currentLease=await tx.get(leaseKey),existing=await tx.get(autoKey),bound=await tx.get(selectedKey);
+          if(currentLease?.lease!==lease||currentLease.expiresAt<=this.now()||existing)
+            throw Error('backup_in_progress');
+          if(bound&&bound.repository!==provisioned.repository)
+            throw Error('backup_repository_already_selected');
+          await tx.put(autoKey,provisioned);
+        });
       }finally{
         await this.storage.transaction(async tx=>{
           if((await tx.get(leaseKey))?.lease===lease)await tx.delete(leaseKey);

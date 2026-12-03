@@ -43,7 +43,6 @@ async function setup({cloudflareGranted=true,installed=true}={}){
  await storage.put(prefix+'connection:'+githubId,github);
  await storage.put(prefix+'connection:'+cloudflareId,cloudflare);
  await storage.put(github.credentialRef,await vault.seal({accessToken:'private-github-token',refreshToken:'refresh'},github.credentialRef));
- service.gateStatus=async()=>[github,cloudflare];
  service.githubRepositories=async()=>({repositories:installed?[{
   name:repository,private:true,permissions:{write:true}}]:[]});
  service.starCoinBackup=async({userId:uid,id,repository:repo,snapshot})=>{
@@ -95,6 +94,36 @@ test('wrong verified user cannot access original backup state',async()=>{
  await assert.rejects(f.service.autoStarCoinBootstrap({userId:'bob',snapshot:f.snapshot}),
   /backup_both_provider_authorizations_required/);
  assert.equal(f.creates,0);
+});
+test('concurrent bootstrap holds the creation lease and replay retains the commit',async()=>{
+ const f=await setup();
+ const create=f.service.adapters.github.createOwnedPrivateLedgerRepository;
+ let started,release;
+ const entered=new Promise(resolve=>{started=resolve;});
+ const blocked=new Promise(resolve=>{release=resolve;});
+ f.service.adapters.github.createOwnedPrivateLedgerRepository=async input=>{
+  started();await blocked;return create(input);
+ };
+ const first=f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot});
+ await entered;
+ try{
+  await assert.rejects(f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot}),/backup_in_progress/);
+ }finally{release();}
+ assert.equal((await first).status,'committed');
+ f.service.starCoinBackup=async()=>({status:'already_backed_up'});
+ const replay=await f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot});
+ assert.equal(replay.status,'already_backed_up');
+ assert.equal(replay.commit,'a'.repeat(40));
+ assert.equal(f.creates,1);assert.equal(f.writes,1);
+});
+test('a previously selected repository cannot be adopted by a different GitHub subject',async()=>{
+ const f=await setup();
+ const other='h'.repeat(43);
+ await f.storage.put(f.prefix+'connection:'+other,{...f.github,id:other,providerSubject:'999'});
+ await f.storage.put(f.prefix+'starcoin:chosen-repository',{repository:f.repository,connectionId:other});
+ await assert.rejects(f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot}),
+  /backup_account_mismatch_review_required/);
+ assert.equal(f.creates,0);assert.equal(f.writes,0);
 });
 test('GitHub creation fails before any POST when its account identity differs',async()=>{
  let posts=0;
