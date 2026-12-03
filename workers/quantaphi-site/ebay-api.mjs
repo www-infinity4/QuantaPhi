@@ -32,7 +32,7 @@ export async function ebayQuickCardsAPI(request,env,{fetcher=fetch}={}){
  const mode=u.searchParams.get('mode');
  const q=(u.searchParams.get('q')||'').trim();
  const offset=Number(u.searchParams.get('offset')||0);
- if(!['auction','buy'].includes(mode)||q.length<2||q.length>85||/[\\u0000-\\u001f\\u007f]/.test(q)||
+ if(!['auction','buy'].includes(mode)||q.length<2||q.length>85||/[\u0000-\u001f\u007f]/.test(q)||
     !Number.isInteger(offset)||offset<0||offset>960)
   return reply({ok:false,error:'invalid_search'},400);
  const limit=20;

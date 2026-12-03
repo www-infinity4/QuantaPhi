@@ -89,3 +89,26 @@ test('original eBay card, not a duplicate top-level deck, renders real seller ev
  assert.match(worker,/\/api\/ebay\/quick-cards/);
  assert.doesNotMatch(app,/place_order|placeOrder\(|checkout_session/);
 });
+
+test('server eBay query validation accepts ordinary letters and digits and blocks embedded controls before fetching',async()=>{
+ const env={EBAY_CLIENT_ID:'QUERY_TEST_CLIENT',EBAY_CLIENT_SECRET:'QUERY_TEST_SECRET'};
+ const calls=[];
+ const fetcher=async url=>{
+  calls.push(String(url));
+  return String(url).includes('/oauth2/token')
+   ?Response.json({access_token:'QUERY_TEST_TOKEN',expires_in:3600})
+   :Response.json({itemSummaries:[],total:0});
+ };
+ const requestFor=q=>new Request('https://quantaphi.org/api/ebay/quick-cards?'+new URLSearchParams({mode:'buy',q}));
+ for(const q of ['vacuum tube','Levis 517','flute 007']){
+  const response=await ebayQuickCardsAPI(requestFor(q),env,{fetcher});
+  assert.equal(response.status,200,'ordinary search must remain usable: '+q);
+  assert.equal(new URL(calls.at(-1)).searchParams.get('q'),q);
+ }
+ for(const code of [0,1,31,127]){
+  const before=calls.length;
+  const response=await ebayQuickCardsAPI(requestFor('radio'+String.fromCharCode(code)+'parts'),env,{fetcher});
+  assert.equal(response.status,400,'embedded control character must be rejected: '+code);
+  assert.equal(calls.length,before,'invalid query must not contact eBay');
+ }
+});

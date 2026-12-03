@@ -427,6 +427,7 @@ export default {
    return env.BUBBLES_CONNECTIONS.fetch(request);
   }
   if(['/api/apk-releases','/downloads/bubbles.apk','/downloads/site.apk'].includes(incoming.pathname))return apkRoute(request,incoming);
+  if(incoming.pathname==='/api/creator-uploads')return videoAPI(request,env);
   if(incoming.pathname.startsWith('/api/video/'))return videoAPI(request,env);
   if(incoming.pathname==='/api/ebay/quick-cards'){
    // Local literal dynamic import keeps the legacy Worker VM harness compatible.
