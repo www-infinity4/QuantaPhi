@@ -953,25 +953,37 @@ if(chatGate){
 }
 async function checkPanelGate(){
  if(!chatGate||chatGateMounted||chatGateLoading)return;
+ // Owner/Wallet verification is separate from GitHub and Cloudflare tool grants.
+ // The owner chat must not be covered by an unrelated provider setup panel.
+ if(syncOwnerIdentity())return;
  chatGateLoading=true;
  try{
-  const {mountBubblesSigninGate}=await Promise.race([import('/bubbles-signin-gate.mjs?v=20261029-chat-signin1'),new Promise((_,reject)=>setTimeout(()=>reject(Error('signin_gate_load_timeout')),9000))]);
+  const {mountBubblesSigninGate}=await import('/bubbles-signin-gate.mjs?v=20261105-owner-verified1');
   chatGateMounted=!!mountBubblesSigninGate({root:document,host:window,prefix:'chat'});
   if(!chatGateMounted)throw Error('signin_gate_mount_failed');
  }catch{
+  if(syncOwnerIdentity())return;
   const hint=document.getElementById('chatBubblesSigninStatus');
-  if(hint)hint.textContent='Sign-in status unavailable. Open Account Connections to continue; chat remains available.';
-   for(const id of ['chatBubblesGithub','chatBubblesCloudflare']){
+  if(hint)hint.textContent='Could not verify GitHub or Cloudflare permissions. Chat is available; retry the check or open Account Connections.';
+  for(const id of ['chatBubblesGithub','chatBubblesCloudflare']){
     const button=document.getElementById(id+'SignIn'),label=document.getElementById(id+'Status');
-    if(label)label.textContent='Status unavailable';
+    if(label)label.textContent='Check required';
     if(button){button.disabled=false;button.textContent='Open Account Connections';button.addEventListener('click',()=>location.assign('/bubbles-accounts.html'),{once:true});}
-   }
+  }
+  document.getElementById('chatBubblesRetrySignInCheck')?.addEventListener('click',()=>void checkPanelGate(),{once:true});
  }finally{chatGateLoading=false;}
 }
 const status=create('p','ba-status','Microphone off. Touch the bubble to connect, then speak naturally.');
 const ownerMode=create('small','ba-owner-status',embedded?'Independent visitor assistant':'Owner tools: checking Unified Wallet…');
 ownerMode.hidden=embedded;
 ownerMode.setAttribute('role','status');
+function syncOwnerIdentity(){
+ if(!chatGate||!ownerReady)return false;
+ chatGate.dataset.ownerVerified='true';
+ chatGate.hidden=true;
+ ownerMode.textContent='Signed in to Bubbles & Robot Brain · Wallet verified';
+ return true;
+}
 const recorderStatus=create('p','ba-muted','Android recorder: OFF · no saved capture in this session.');
 // RecordB presents the single native recorder UI; keep this old status node for bridge compatibility.
 recorderStatus.hidden=true;recorderStatus.setAttribute('role','status');
@@ -1890,7 +1902,7 @@ async function refreshConversationFolders(){
  renderConversationFolders();
 }
 async function openConversation(id){
- if(busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking){
+ if(busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking){
   chatsMessage.textContent='Finish the current reply before changing conversations.';
   return false;
  }
@@ -1931,7 +1943,7 @@ async function openConversation(id){
  }
  // Cloud History may take seconds. A reply, new typing or photo added while
  // waiting invalidates the earlier switch decision; do not clear new work.
- if(activeThread!==previousThread||busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking||
+ if(activeThread!==previousThread||busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking||
     input.value!==previousDraft||pendingImage!==previousPhoto||
     pendingImages.length!==previousPhotos.length||pendingImages.some((p,i)=>p!==previousPhotos[i])||
     messages.length!==previousMessages.length||messages.some((m,i)=>m!==previousMessages[i])){
@@ -1957,7 +1969,7 @@ async function openConversation(id){
  return true;
 }
 function startConversation({automatic=false}={}){
- if(busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking){
+ if(busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking){
   chatsMessage.textContent='Current reply or voice request must finish before starting a fresh chat.';
   return false;
  }
@@ -2280,7 +2292,7 @@ async function consumeOwnerCodeFromChat(message,fromVoice){
   if(result?.state!=='verified')throw Error(result?.state==='unreachable'?'Brain verifier unavailable.':'Code expired or was not accepted.');
   await connectOwner();
   if(!ownerReady)throw Error('Verification did not establish an owner session.');
-  ownerMode.textContent='Owner mode connected · Robot Brain commands active';
+  ownerMode.textContent='Signed in to Bubbles & Robot Brain · Wallet verified';syncOwnerIdentity();
   status.textContent='Robot Brain connected. Your normal conversation and tasks are ready.';
   linkBubbles.textContent='Connected ✓';linkStatus.textContent='One-time pairing accepted. Shared history syncs automatically.';
   void sharedMemory();
@@ -3023,13 +3035,19 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  let directCoding=!ownerGithubNonAction&&!requestsAgents&&!namedRecordBIssue&&codeTask;
  // Additional natural-language route, without changing the original command matcher.
  if(namedCardWork&&!ownerGithubNonAction&&!requestsAgents&&!namedRecordBIssue)directCoding=true;
+ // Repair of the first-party Bubbles or X Quick Card is explicitly a Robot
+ // Brain job. Do not turn it into a conversational direct GitHub 'assist'.
+ // Owner verification, trusted repository and runner receipts remain mandatory.
+ const knownQuantaRepair=!ownerGithubNonAction&&!createRepository&&!directRequest&&!pairedRepoWork
+  &&typeof brainTools!=='undefined'&&brainTools?.firstPartyRepairTarget?.(request)==='www-infinity4/QuantaPhi';
+ if(knownQuantaRepair)directCoding=false;
  // Grammar Phi may interpret an unusually worded direct engineering request
  // before the owner tool dispatcher. It returns ONLY a non-authorizing label.
  // Original user intent, verified owner session, repository and permissions
  // are still enforced independently. Never classify a screen observation.
  let neuralCoding=false;
  const neuralWorkCandidate=!embedded&&ownerReady&&!ownerGithubNonAction
-  &&!namedRecordBIssue&&!directCoding
+  &&!namedRecordBIssue&&!directCoding&&!(typeof knownQuantaRepair!=='undefined'&&knownQuantaRepair)
   &&request.length>=8&&request.length<=4000
   // Do not require a magic opening phrase or a product-name keyword before
   // asking the existing model to interpret the current direct utterance.
@@ -3047,7 +3065,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
     &&planned.receipt?.executed===false;
    // A model's label can only enable the already authenticated owner workflow;
    // it cannot create its own command or silently select a new repository.
-   if(neuralCoding&&!requestsAgents)directCoding=true;
+   if(neuralCoding&&!requestsAgents&&!knownQuantaRepair)directCoding=true;
   }catch{neuralCoding=false;}
  }
  // A direct owner command can use Bubbles' separate Ubuntu/Python/Git checkout
@@ -3098,6 +3116,20 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
     (names.length>20?' (showing the first 20).':'')+' This is a verified read-only result; no files were changed.';
   }catch(error){
    workEvidence='I could not verify a GitHub repository list: '+String(error.message||error).slice(0,160)+'. No repository was changed.';
+  }
+ }
+ else if(!embedded&&knownQuantaRepair){
+  // One normal chat message now triggers the actual authenticated owner Brain
+  // endpoint and returns its real ticket status in this same conversation.
+  // A queued job is never described as completed or deployed.
+  workText.value=request;tools.open=true;
+  try{
+   const ticket=await submitWork(request,'explicit-user-command',imageWorkEvidence);
+   workEvidence=(await humanReplies()).workReply(ticket);
+   recordBrainNotice('Verified owner work ticket: '+ticket.id+' · '+ticket.repository+' · '+ticket.status);
+  }catch(error){
+   workEvidence='Bubbles could not confirm an owner work ticket: '+String(error.message||error).slice(0,190)+'. No code change or bot execution is being claimed.';
+   workStatus.textContent=workEvidence;
   }
  }
  else if(!embedded&&!ownerGithubNonAction&&(directRequest||githubCheck||createRepository||coderRequest||directCoding)){
@@ -3736,7 +3768,7 @@ async function verifiedOwnerHeaders(){
  const headers=await Promise.race([window.QuantaBrainOwner.ready,new Promise(resolve=>setTimeout(()=>resolve(null),10000))]);
  if(!headers?.Authorization){ownerMode.textContent='Owner tools: not yet verified · say “connect owner tools” for details.';throw Error('Verify your owner Unified Wallet on QuantaPhi. No job was submitted.')}
  ownerHeaders=headers;ownerReady=true;workButton.hidden=nativeOverlay;
- ownerMode.textContent='Owner mode connected · Robot Brain commands active';
+ ownerMode.textContent='Signed in to Bubbles & Robot Brain · Wallet verified';syncOwnerIdentity();
  // Pairing is handled in the same chat composer.
  workStatus.textContent='Robot Brain verified. Spoken job commands are ready.';
  window.dispatchEvent(new CustomEvent('bubbles:owner-ready',{detail:{}}));
@@ -3749,7 +3781,7 @@ async function connectOwner(){
  if(!headers?.Authorization)return;
  ownerHeaders=headers;ownerReady=true;workButton.hidden=nativeOverlay;
  window.dispatchEvent(new CustomEvent('bubbles:owner-ready',{detail:{}}));
- ownerMode.textContent='Owner mode connected · Robot Brain commands active';
+ ownerMode.textContent='Signed in to Bubbles & Robot Brain · Wallet verified';syncOwnerIdentity();
  if(nativeOverlay){linkBubbles.textContent='Connected ✓';linkStatus.textContent='One-time pairing saved · history syncs automatically.';}
  // Pairing is handled in the same chat composer.
  persistChat();void sharedMemory();
@@ -3990,37 +4022,43 @@ function showOwnerApprovalRequests(tickets){
 let progressStorage;try{progressStorage=localStorage;}catch{}
 const progressTracker=brainTools?.ProgressTracker?new brainTools.ProgressTracker({storage:progressStorage}):null;
 let progressPolling=false,progressUnavailable=false;
-let activeIterationTicketId=''; // Only a ticket submitted by this chat can update its Build role.
-let activeIterationThreadId='';
 const ACTIVE_WORK_REF='bubbles-last-active-work-v1';
-let ownerJobMarkers={}; // Dedup real signed per-job changes, never count polling as work.
+const iterationWorkByThread=new Map();
+try{
+ const saved=JSON.parse(sessionStorage.getItem(ACTIVE_WORK_REF)||'null');
+ for(const ref of (Array.isArray(saved)?saved:[saved]).slice(-12)){
+  if(/^[A-Za-z0-9_-]{1,100}$/.test(ref?.thread||'')&&/^IW-[0-9]{8}-[A-Z0-9]{8}$/.test(ref?.ticketId||'')&&
+     Number.isFinite(ref.at)&&ref.at<=Date.now()&&Date.now()-ref.at<7*86400000)
+   iterationWorkByThread.set(ref.thread,{ticketId:ref.ticketId,at:ref.at,markers:{}});
+ }
+}catch{/* Browser storage can be unavailable. */}
+function rememberIterationWork(thread,ticketId){
+ if(!thread)return;
+ iterationWorkByThread.delete(thread);
+ iterationWorkByThread.set(thread,{ticketId,at:Date.now(),markers:{}});
+ if(iterationWorkByThread.size>12)iterationWorkByThread.delete(iterationWorkByThread.keys().next().value);
+ // Store references only. The owner-partitioned backend still verifies each one.
+ try{sessionStorage.setItem(ACTIVE_WORK_REF,JSON.stringify(
+  [...iterationWorkByThread].map(([thread,{ticketId,at}])=>({thread,ticketId,at}))));}catch{}
+}
 async function pollBrainProgress(){
  if(embedded||!ownerReady||!progressTracker||progressPolling)return;
  progressPolling=true;
  try{
   const headers=await verifiedOwnerHeaders();
+  const authorization=headers.Authorization;
+  const sameOwner=()=>ownerReady&&ownerHeaders===headers&&ownerHeaders.Authorization===authorization;
   const response=await bubblesFetch(BRAIN+'/work/tickets/list',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:'{}',cache:'no-store'},12000);
   const result=await response.json();
   if(!response.ok||!result.ok||!Array.isArray(result.tickets))throw Error('Brain unreachable');
   // A sign-out, wallet/account switch or re-pair during the network wait must
   // not project a prior owner's ticket into the newly active chat.
-  if(!ownerReady||ownerHeaders!==headers)return;
-  // A safe website/PWA update may reload during a pending repository job.
-  // The pointer becomes valid only when this owner's fresh signed list confirms it.
-  if(!activeIterationTicketId){
-   try{
-    const restored=JSON.parse(sessionStorage.getItem(ACTIVE_WORK_REF)||'null');
-    if(restored&&restored.thread===activeThread&&Number.isFinite(restored.at)&&
-       restored.at<=Date.now()&&Date.now()-restored.at<7*86400000&&
-       /^IW-[0-9]{8}-[A-Z0-9]{8}$/.test(restored.ticketId||'')){
-     const verified=result.tickets.find(ticket=>ticket?.id===restored.ticketId&&/^www-infinity4\/[A-Za-z0-9_.-]+$/.test(ticket.repository||''));
-     if(verified){activeIterationTicketId=verified.id;activeIterationThreadId=activeThread;ownerJobMarkers={};}
-    }
-   }catch{/* Session storage blocked; verified live status still functions. */}
-  }
+  if(!sameOwner())return;
+  const receiptThread=activeThread;
+  const work=iterationWorkByThread.get(receiptThread);
   // Unrelated historic/blocked Brain tickets are not this chat's execution result.
-  const iterationTicket=activeIterationTicketId&&activeIterationThreadId===activeThread
-   ?result.tickets.find(ticket=>ticket?.id===activeIterationTicketId&&/^www-infinity4\/[A-Za-z0-9_.-]+$/.test(ticket.repository||''))
+  const iterationTicket=work
+   ?result.tickets.find(ticket=>ticket?.id===work.ticketId&&/^www-infinity4\/[A-Za-z0-9_.-]+$/.test(ticket.repository||''))
    :null;
   if(iterationTicket){
    if(typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:{
@@ -4029,14 +4067,14 @@ async function pollBrainProgress(){
    try{
     // Verified owner ticket list, not a model answer, supplies these steps.
     const {projectVerifiedJobTransitions}=await import('/bubbles-brain-job-steps.mjs?v=20261104-owner-steps1');
-    const projection=projectVerifiedJobTransitions(iterationTicket,ownerJobMarkers);
-    ownerJobMarkers=projection.markers;
-    if(typeof CustomEvent==='function')for(const step of projection.events){
-     if(!ownerReady||ownerHeaders!==headers||activeIterationThreadId!==activeThread)break;
-     window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:step}));
+    if(sameOwner()&&receiptThread===activeThread&&iterationWorkByThread.get(receiptThread)===work){
+     const projection=projectVerifiedJobTransitions(iterationTicket,work.markers);
+     work.markers=projection.markers;
+     if(typeof CustomEvent==='function')for(const step of projection.events)window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:step}));
     }
    }catch{/* Optional display must not interrupt authenticated ticket polling. */}
   }
+  if(!sameOwner())return;
   const counts=result.tickets.reduce((map,ticket)=>{const key=String(ticket?.status||'unknown');map[key]=(map[key]||0)+1;return map;},{});
   brainConnectionState('Connected · Work status available in Options', 'connected');
   resumePendingGithubReceipts();
@@ -4047,33 +4085,36 @@ async function pollBrainProgress(){
   showOwnerApprovalRequests(result.tickets);
   progressTracker.setScope?.(result.notificationScope);
   let updates=progressTracker.update(result.tickets);
+  const events=progressTracker.events||[];
   if(result.notificationScope&&(nativeOverlay||config.voice)){
    // Reserve speech with the server's actual voice owner and job receipts.
    // A network failure stays quiet; a reservation never proves audio playback.
-   const events=progressTracker.events||[];
    updates=[];
    if(events.length&&(nativeOverlay||config.voice)){
     const claim=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({mode:'notification-claim',client:memoryClient,events})},12000);
     const receipt=await claim.json();
     if(!claim.ok||!receipt.ok||!Array.isArray(receipt.notices))throw Error('notification_reservation_unavailable');
+    if(!sameOwner())return;
     notificationPreferences=receipt.preferences||notificationPreferences;updates=receipt.notices;
    }
   }else if(notificationPreferences.mode==='finished')updates=updates.filter(text=>/finished/.test(text));
   if(progressUnavailable)recordBrainNotice('Robot Brain is reachable again.');
   progressUnavailable=false;
-  if(updates.length)announceBrainProgress(updates.slice(-5).join(' '));
+  if(updates.length)announceBrainProgress(updates.slice(-5).join(' '),
+   receiptThread===activeThread&&iterationWorkByThread.get(receiptThread)===work&&
+   Boolean(iterationTicket&&events.length&&events.every(event=>event.ticketId===iterationTicket.id)));
    if(typeof syncRedSectors==='function')void syncRedSectors().catch(()=>{if(!redLinkFailed){redLinkFailed=true;recordBrainNotice('Red-Brain connection is not responding. Ticket polling continues.');}});
  }catch{
   brainConnectionState('Brain unreachable · latest notices retained', 'unreachable');
   if(!progressUnavailable){progressUnavailable=true;recordBrainNotice('Robot Brain is unreachable. Retrying quietly; saved notices remain available.');}
  }finally{progressPolling=false;}
 }
-function announceBrainProgress(text){
+function announceBrainProgress(text,inConversation){
  recordBrainNotice(text);
  // Preserve authenticated Brain wording and hide accidental internal identifiers.
  const reply=/\b(?:request_id|ticket_id|run_id|IW-[0-9]{8})\b/i.test(String(text))
   ?'There is a new work update. The details are in Work details.':String(text);
- display(reply,'ai');messages.push({role:'assistant',text:reply});messages=messages.slice(-400);persistChat();
+ if(inConversation){display(reply,'ai');messages.push({role:'assistant',text:reply});messages=messages.slice(-400);persistChat();}
  if(nativeOverlay||config.voice){progressVoiceQueue.push(reply);if(progressVoiceQueue.length>5)progressVoiceQueue.shift();}
 }
 
@@ -4109,7 +4150,13 @@ async function submitWork(request,approval='explicit-click',imageEvidence=''){
  // A named issue explicitly targets its own repository, regardless of an
  // unrelated project the owner selected in an older conversation.
  const namedRecordBIssue=/\brecord\s?b\b/i.test(request)&&/\bissue\s*#?\s*2\b/i.test(request);
- if(!namedRecordBIssue&&!repositorySelectionExplicit&&!activeCardEvidence)await suggestRepositoryTargets(request,false);
+ const knownRepository=!namedRecordBIssue&&!repositorySelectionExplicit&&!activeCardEvidence
+  ?brainTools?.firstPartyRepairTarget?.(request):null;
+ if(knownRepository){
+  // Discard stale non-explicit picker hints for this known first-party site.
+  // Explicit selections or other named repositories keep their own scope.
+  repositorySelection.clear();repositorySelection.add(knownRepository);
+ }else if(!namedRecordBIssue&&!repositorySelectionExplicit&&!activeCardEvidence)await suggestRepositoryTargets(request,false);
  const repositories=namedRecordBIssue?['www-infinity4/RecordB']:[...repositorySelection].sort();
  if(!repositories.length)throw Error('Select at least one repository before creating a ticket.');
  if(repositoryPicker.dataset.submitting==='true')throw Error('Repository tickets are already being submitted.');
@@ -4144,16 +4191,10 @@ async function submitRepositoryWork(request,approval,repository,cardEvidence=act
   const response=await bubblesFetch(TICKETS+'/work/tickets/create',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({start_immediately:true,source_app:'QuantaPhi Bubbles AI',source_url:location.origin+location.pathname,title:request.slice(0,120),request,repository,context:{kind:'robot-directions',card_workspace:cardEvidence,image_observations:imagePacket,repositories:[repository],submission_id:submission,requested_role:config.role,approval,color_jobs:jobs,plan,repository_writes:'require-github-authorization'}})},30000);
   const result=await response.json().catch(()=>({}));
   if(!response.ok||!result.ok||!result.ticket?.id)throw Error(String(result.error||'No confirmed request'));
-  activeIterationTicketId=result.ticket.id;
-  activeIterationThreadId=receiptThread;
-  ownerJobMarkers={};
-  // Keep only a same-thread reference, never credentials or request text.
-  // Always revalidate against the current authenticated owner's backend.
-  try{sessionStorage.setItem(ACTIVE_WORK_REF,JSON.stringify({
-   ticketId:result.ticket.id,thread:activeIterationThreadId,at:Date.now()}));}catch{}
+  rememberIterationWork(receiptThread,result.ticket.id);
   if(receiptThread&&activeThread===receiptThread&&typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:{
    type:'job',repository,status:result.ticket.status,url:result.ticket.progress?.url||''}}));
-  if(String(workText.value||'').trim()===request)workText.value='';
+  if(receiptThread&&receiptThread===activeThread&&String(workText.value||'').trim()===request)workText.value='';
   window.dispatchEvent(new CustomEvent('quantaphi:robot-directions',{detail:{ticketId:result.ticket.id,jobs:result.ticket.context?.color_jobs||jobs}}));
   const execution=result.execution||{};
   workStatus.textContent=brainTools.executionMessage?.(execution,result.deduplicated,result.ticket.status)||'Request saved. Checking the bot team’s progress.';
@@ -4188,7 +4229,7 @@ async function checkForSiteUpdate(){
   const html=await response.text();
   const remote=html.match(/<script\b[^>]*\bsrc=["']\/bubbles-ai\.js\?v=([^"'&]+)[^"']*["']/i)?.[1]||'';
   if(!remote||!siteRevision||remote===siteRevision)return false;
-  if(busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length)return false;
+  if(busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length)return false;
   // An Android recording has not been saved until Stop completes. Reloading
   // during RecordB capture, microphone startup, continuous listening or TTS
   // would terminate that active media session without a recovery receipt.
@@ -4219,7 +4260,7 @@ window.QuantaBubbles={
  // Begin another visually empty chat only after a real owner reopening.
  startFreshOnReopen:()=>{
   if(!nativeOverlay)return false;
-  if(busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking)return false;
+  if(busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking)return false;
   // Android Hide / reopen must preserve an unsent typed message, Notes, work or photos.
   if(input.value.length||noteText.value.length||workText.value.length||pendingImage||pendingImages.length||(!keepChat&&messages.length))return false;
   // The native Android bridge expects a synchronous boolean. Report the
