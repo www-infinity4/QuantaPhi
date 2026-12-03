@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-03T16:40:15.751322Z",
+  "checked_at": "2026-12-03T17:05:45.108607Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -36,6 +36,18 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "x5yyJKLJdA0",
+      "title": "River",
+      "video_id": "x5yyJKLJdA0",
+      "video_title": "River Trailer #2 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-03T16:28:38Z",
+      "source_url": "https://www.youtube.com/watch?v=x5yyJKLJdA0",
+      "poster": "https://i.ytimg.com/vi/x5yyJKLJdA0/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "H-vwrx9PfFk",
