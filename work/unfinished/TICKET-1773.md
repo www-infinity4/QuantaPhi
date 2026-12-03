@@ -2,17 +2,17 @@
 issue: 1773
 project: QuantaPhi Cash Wallet funded USD account and merchant checkout
 state: source_tested
-dot: "🟡"
+dot: "🔵"
 progress_percent: 15
 progress_basis: "Dollar contract, preview, isolated D1 draft, source CI passed. No provider/merchant wiring or live deposits."
-sessions_spent: 1
+sessions_spent: 2
 sessions_remaining_estimate: unknown
-agent: "ChatGPT · owner-requested source engineering"
+agent: "Copilot · owner-authorized PR ledger repair"
 lease_id: null
 fence: null
 lease_expires_at: null
 task_session_id: null
-last_observed_at_utc: "2026-11-07T02:00:00Z"
+last_observed_at_utc: "2026-12-03T08:24:41Z"
 repo: www-infinity4/QuantaPhi
 branch: feat/cash-wallet-foundation-20261106
 pr: 1772
@@ -35,3 +35,13 @@ next_action: "Obtain partner/compliance approval and decide single-merchant clos
 - **Tests:** PR exact-head Cash Wallet workflow SUCCESS before this unfinished ledger file. Recheck new exact-head after any subsequent commit.
 - **Hard gates:** Partner & legal program approval → backend authentication and settlement webhooks → atomic wallet + provider reconciliation → merchant enrollment → refunds/disputes → mobile/provider sandbox receipts → signed production readback. No customer-facing live funds claim until all pass.
 - **No financial mutations:** Code not merged/deployed; no real money, new balances, personal payment data, or existing reward/coupon records touched.
+
+## Session 2 · 2026-12-03 · PR ledger repair
+
+- **Request:** https://github.com/www-infinity4/QuantaPhi/pull/1772#issuecomment-7371889753
+- **Observed source head:** `fdd52f24b0003995a0817ad24f70a7af95301b91` on `feat/cash-wallet-foundation-20261106`; reviewed the ten PR commits.
+- **Failure receipt:** [Unfinished work ledger contracts run 42327640093](https://github.com/www-infinity4/QuantaPhi/actions/runs/42327640093), checking PR merge ref `158eef6b9a61d31f617a68cf1aee71915d15e8e1`, failed because `TICKET-1773.md must be routed from INDEX.md`. The same failure reproduced locally on the source head (4 passed, 1 failed).
+- **Repair:** Added the missing canonical index route; retained issue #1773 and the existing regression contract. No wallet source, schema, CI permissions, account isolation, signed-receipt requirements or production/branch gates changed.
+- **Acceptance estimate:** Still 15%, source foundation only; no provider, settlement, merchant checkout, sandbox or live acceptance milestone added. Blue indicates missing external partner/integration input, not completion. Two documented sessions spent; remaining sessions unknown.
+- **Verification:** `node --test test/cash-wallet-core.test.mjs test/cash-wallet-preview.test.mjs test/unfinished-ledger.test.mjs` passed all 20 tests. `node --check cash-wallet-core.mjs`, `node --check cash-wallet-card.mjs` and `git diff --check` passed. These are local source receipts, not hosted CI or live acceptance; exact-head hosted CI and independent source review remain required.
+- **Next action and blocker:** Obtain partner/compliance scope approval as recorded above; no deposits, credits, spend, deploy or merge authorized by this repair.
