@@ -122,3 +122,33 @@ GitHub issue created during the owner-request scoping session; checkpoint staged
 - Test-first file `test/oracle-story-sequencer.test.mjs` and exact-head workflow `.github/workflows/oracle-story-sequencer.yml` created. **CI and independent review still require latest-head readback at this checkpoint**; browser/Android/Cloudflare deployment receipts unknown, no lease claimed, no merge claimed.
 - This is a **bounded source milestone**, not completion of issue-wide Quant feed/ads and privacy; last documented estimated issue progress (18%) remains unchanged pending release/consent/inventory.
 - **Next executable action:** inspect PR #1898 exact-head focused CI; fix regressions, request independent review, reconcile overlap with ShopPhi fade PR #1896 and Follow PR #1883, then verify actual Android swipes and deployed asset separately before considering release.
+
+## December 3, 2026 · PR #1898 main integration
+- **State:** 🔵 source-tested, awaiting exact-head CI and independent review. Canonical issue remains open; overall estimated progress remains 18% (broader ranking, consent, real sponsor and deployed pilot acceptance remain outstanding). Documented total sessions and remaining sessions are unknown; this is one additional integration session.
+- **Scope:** merge fresh main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6` into PR #1898, preserving the later adult-discovery restrictions, eligible creative checks, confirmed feed preferences and smooth navigation from main. Preferences remain browser-local anonymous data, not account-scoped records. No new lease or release claimed.
+- **Local evidence:** focused Oracle workflow commands passed 26 tests; additional follow, placement, Bubbles-context and transition regressions passed 31 tests. These are local results, not exact-head GitHub Actions, deployment or device receipts.
+- **Blockers:** exact-head Actions and independent review pending; merge into main, Cloudflare deployment and real browser/Android acceptance remain separate and unverified.
+- **Next action:** inspect PR #1898's exact-head Actions and request independent review without bypassing any maintainer approval.
+
+## November 17, 2026 CT · Aware Carousel owner-reviewable programming and repair (#1902)
+
+- Owner request: let the existing aware carousel observe a card, prepare genuine code-writing/repair work, and reuse Bubbles' signed repository engine instead of treating ads as mere impressions.
+- Reused existing canonical issue #1315 and [PR #1902](https://github.com/www-infinity4/QuantaPhi/pull/1902); **no new issue, second scheduler, credential, live model invocation or executor lease claimed**.
+- RED-first test commit [11481b84](https://github.com/www-infinity4/QuantaPhi/commit/11481b84dd3ffe2f9bacbd7f1867e4ded81ceceb): [Oracle CI run 44208965920](https://github.com/www-infinity4/QuantaPhi/actions/runs/44208965920) **failed 3 aware-writing regressions (69/72 passed)** before the module and wiring existed.
+- GREEN source change: new oracle-aware-write.mjs, original oracle-card-deck.js integration, Android-accessible collapsed styles, and expanded existing Oracle CI workflow. **Prepare → review → Open Bubbles work editor → owner Start work**; not an invented executor or autonomous merge.
+- No ad copy, medical guess, personal chat, health state or page text becomes a programming command. Only selected card ID/category, bounded DOM image/mount signals and a deliberately typed owner note enter a draft. Backend owner-work authorization, lease and independent review remain authoritative.
+- At [44517cd](https://github.com/www-infinity4/QuantaPhi/commit/44517cd99224fb14db23e65ad15722add50ebe2f), [Oracle CI run 44209238530](https://github.com/www-infinity4/QuantaPhi/actions/runs/44209238530) succeeded: **72/72 Node tests**, parser and whitespace checks green. Source-only proof; not an Android/browser or live writing receipt.
+- PR #1902 remains open and mergeable with no recorded independent APPROVED review at checkpoint; 66-workflow exact-head matrix was underway. No guarded merge, Cloudflare deployment, actual code-writing job or live ad campaign claimed.
+- Overall multi-lane issue progress stays at earlier 18% estimate; this writing slice is source-implemented but not yet accepted in production. No coordinator lease claimed.
+- **Next single action:** exact-head full CI, independent review, expected-head merge if eligible, production/Android readback and a separately authenticated Bubbles patch-writing execution receipt.
+
+## November 17 · Bubbles selected-card in-page conversation handoff
+- **Scope:** owner-initiated Ask Bubbles about this card button on the actual Oracle stage, reusing the existing Bubbles chat without replacing it or navigating to a separate service. Actual selected card ID/title/category are copied as a bounded quoted draft for the user's review; no page/ad instructions, login, payment or private state is imported or executed.
+- **Test:** local RED before module addition reproduced missing module; after implementation 3/3 focused pure Node tests passed and parser check passed. Integration test adds source wiring assertions; exact-head GitHub CI and device acceptance still required.
+- **Boundary:** a displayed card label is not a provider-integrated X feed, purchase, TV cast or phone automation receipt. User must explicitly press Send; existing owner action/credential gates remain unchanged. No new data publication or provider account connection.
+- **Dependencies:** PR #1065 Bubbles APK card overlay, PR #629 local inference, PR #1836 first-party public card handoff, and actual official provider adapters are separate incomplete requirements. Cellular access without operator authorization is not in scope; offline Bluetooth/Wi-Fi Direct should use device permissions and platform APIs.
+- **Job:** continue #1315 / PR #1902, no duplicate ticket or coordinator lease claimed. Review exact-head diff, CI, independent approval, browser/Android then release verification before marking accepted.
+
+### November 17 follow-up · preserve unsent composer on card-context request
+- Test-first: 4th focused regression initially failed because retry status helper was absent; after the correction 4/4 focused Node tests passed locally and parser check passed. Bubbles keeps an existing unsent message intact and tells the user to retry; no queued message or secret is overwritten.
+- Exact-head CI, independent review, production and Android still unverified for this follow-up commit.

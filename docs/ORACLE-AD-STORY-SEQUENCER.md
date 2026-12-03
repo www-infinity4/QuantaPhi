@@ -4,10 +4,10 @@ Canonical work ticket: https://github.com/www-infinity4/QuantaPhi/issues/1315
 
 ## Delivered source behavior (not yet a production release)
 - Existing Oracle viewer remains the original node: it keeps the real movie, search, games and player controls.
-- Device-local, persistent 21+ `skip` suppresses adult content from automatic Public/For You/Following and is restored only by explicitly opening the adult preference card and selecting Browse. The adult preference teaser appears at most once after 12 non-adult cards; after a deliberate adult-browsing acknowledgment, no adult source enters automatic suggestions until 10 ordinary cards have been seen. User-triggered direct 21+ links remain reachable; this preference is neither age verification nor ad consent.
+- Device-local, persistent 21+ `skip` and session-only browsing acknowledgment are not age verification or ad consent. Adult cards and the preference card do not automatically rotate in ordinary discovery, even after acknowledgment; the adult department remains accessible through explicit navigation.
 - Oracle stage artwork accepts deliberate horizontal pointer gestures with 75 px minimum and 1.5:1 horizontal/vertical threshold. Controls, inputs, audio, video, frame widgets, and scroll remain operable.
 - ShopPhi optional story tray plays up to six authentic HTTPS images per approved Quick Card, in order, once; then advances to the next separately approved card. If no approved image or relevant card exists, it remains hidden. There is no automatic play on mount or background request.
-- Only approved published cards and explicitly creative-reviewed sponsored ads can enter this story tray. It does not rehost video, monitor another app, observe movie playback, add platform APIs, request a purchase or infer private user intent.
+- Only recent approved published cards and eligible, explicitly creative-reviewed AdPhi sponsored ads can enter this story tray. It does not rehost video, monitor another app, observe movie playback, add platform APIs, request a purchase or infer private user intent.
 - Context matching is bounded and understandable: e.g. a deliberately selected *Miami Vice* context can surface a reviewed travel card; a syntax-error/developer context can surface a tool card. Adult, tobacco, cannabis, medical and other sensitive contexts are excluded from ordinary ad matching.
 - All creative sourcing, pricing and CTA rights must be reviewed. Organic cards are not described as paid ads.
 
