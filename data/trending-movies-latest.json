@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-03T11:05:35.790556Z",
+  "checked_at": "2026-12-03T11:36:53.303435Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -36,22 +36,6 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
-    },
-    {
-      "id": "o9WWeKSbtAo",
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "video_id": "o9WWeKSbtAo",
-      "video_title": "The Further Mis-Adventures of Cliff Booth Trailer #2 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-06T14:23:57Z",
-      "source_url": "https://www.youtube.com/watch?v=o9WWeKSbtAo",
-      "poster": "https://i.ytimg.com/vi/o9WWeKSbtAo/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "the further mis-adventures of cliff booth",
-      "trend_checked_at": "2026-11-19T11:31:09.776552Z",
-      "trend_published_at": "2026-11-19T11:00:00Z",
-      "approx_searches": "100+"
     },
     {
       "id": "H-vwrx9PfFk",
@@ -411,6 +395,18 @@
       "published_at": "2026-11-10T14:53:01Z",
       "source_url": "https://www.youtube.com/watch?v=IXxf8PaLKXY",
       "poster": "https://i.ytimg.com/vi/IXxf8PaLKXY/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "o9WWeKSbtAo",
+      "title": "The Further Mis-Adventures of Cliff Booth",
+      "video_id": "o9WWeKSbtAo",
+      "video_title": "The Further Mis-Adventures of Cliff Booth Trailer #2 (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-11-06T14:23:57Z",
+      "source_url": "https://www.youtube.com/watch?v=o9WWeKSbtAo",
+      "poster": "https://i.ytimg.com/vi/o9WWeKSbtAo/hqdefault.jpg",
       "google_trending": false
     },
     {
