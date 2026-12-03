@@ -44,7 +44,7 @@ async function setup({cloudflareGranted=true,installed=true}={}){
  await storage.put(prefix+'connection:'+cloudflareId,cloudflare);
  await storage.put(github.credentialRef,await vault.seal({accessToken:'private-github-token',refreshToken:'refresh'},github.credentialRef));
  service.githubRepositories=async()=>({repositories:installed?[{
-  name:repository,private:true,permissions:{write:true}}]:[]});
+  id:431,name:repository,private:true,permissions:{write:true}}]:[]});
  service.starCoinBackup=async({userId:uid,id,repository:repo,snapshot})=>{
   writes++;
   assert.equal(uid,userId);assert.equal(id,githubId);assert.equal(repo,repository);
@@ -122,8 +122,17 @@ test('a previously selected repository cannot be adopted by a different GitHub s
  await f.storage.put(f.prefix+'connection:'+other,{...f.github,id:other,providerSubject:'999'});
  await f.storage.put(f.prefix+'starcoin:chosen-repository',{repository:f.repository,connectionId:other});
  await assert.rejects(f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot}),
-  /backup_account_mismatch_review_required/);
+  /backup_repository_already_selected/);
  assert.equal(f.creates,0);assert.equal(f.writes,0);
+});
+test('a different repository ID at the same name is not accepted for backup',async()=>{
+ const f=await setup({installed:false});
+ await f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot});
+ f.service.githubRepositories=async()=>({repositories:[{
+  id:432,name:f.repository,private:true,permissions:{write:true}}]});
+ const result=await f.service.autoStarCoinBootstrap({userId:f.userId,snapshot:f.snapshot});
+ assert.equal(result.status,'needs_github_app_repository_installation');
+ assert.equal(f.writes,0);
 });
 test('GitHub creation fails before any POST when its account identity differs',async()=>{
  let posts=0;

@@ -336,7 +336,7 @@ export class ConsentService {
   // automatically only after BOTH GitHub and Cloudflare OAuth were approved.
   // Do not confuse the GitHub account with authority to move wallet balances.
   async autoStarCoinBootstrap({userId,snapshot}) {
-    const prefix=await this.namespace(userId),now=this.now();
+    const prefix=await this.namespace(userId);
     if(!snapshot?.data||typeof snapshot.hash!=='string')throw Error('backup_invalid_request');
     const accounts=await this.gateStatus({userId});
     const valid=x=>x?.status==='connected'&&Number.isFinite(x.expiresAt)&&x.expiresAt>this.now()+30000;
@@ -346,7 +346,7 @@ export class ConsentService {
     if(!github||!cloudflare)throw Error('backup_both_provider_authorizations_required');
     const githubKey=prefix+'connection:'+github.id;
     let record=await this.storage.get(githubKey);
-    if(record?.userId!==userId||record.provider!=='github'||!record.providerSubject||
+    if(record?.userId!==userId||record.provider!=='github'||!/^[1-9]\d{0,19}$/.test(record.providerSubject||'')||
        record.status!=='connected'||!record.credentialRef||!valid(record))
       throw Error('connection_not_verified');
     const autoKey=prefix+'starcoin:auto-repository';
@@ -358,21 +358,7 @@ export class ConsentService {
     if(provisioned&&selected&&provisioned.repository!==selected.repository)
       throw Error('backup_repository_already_selected');
     if(!provisioned&&selected){
-      const selectedConnection=await this.storage.get(prefix+'connection:'+selected.connectionId);
-      if(selectedConnection?.userId!==userId||selectedConnection.provider!=='github'||
-         selectedConnection.providerSubject!==record.providerSubject)
-        throw Error('backup_account_mismatch_review_required');
-      provisioned={repository:selected.repository,githubSubject:record.providerSubject,
-        connectionId:github.id,createdAt:selected.createdAt||now,source:'existing_verified'};
-      // Existing repository still requires verification of installation write
-      // before any backup; do not invent a GitHub repo or adopt random names.
-      await this.storage.transaction(async tx=>{
-        const existing=await tx.get(autoKey),bound=await tx.get(selectedKey),
-          active=await tx.get(prefix+'starcoin:backup-lease');
-        if(existing||active?.expiresAt>this.now()||bound?.repository!==selected.repository||bound?.connectionId!==selected.connectionId)
-          throw Error('backup_in_progress');
-        await tx.put(autoKey,provisioned);
-      });
+      throw Error('backup_repository_already_selected');
     }
     if(!provisioned){
       if(!this.adapters.github?.createOwnedPrivateLedgerRepository)
@@ -417,7 +403,7 @@ export class ConsentService {
     }
     const verification=await this.githubRepositories({userId,id:github.id});
     const installed=verification.repositories?.find(x=>x.name===provisioned.repository&&
-      x.private===true&&x.permissions?.write===true);
+      x.id===provisioned.repositoryId&&x.private===true&&x.permissions?.write===true);
     if(!installed)return {status:'needs_github_app_repository_installation',
       repository:provisioned.repository,private:true,coverage:'starcoins_pilot'};
     const result=await this.starCoinBackup({

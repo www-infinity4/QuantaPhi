@@ -1008,6 +1008,8 @@ header.append(name,close);
 // Bubbles chat (including the Android WebView). Preview never blocks chat.
 const chatGate=embedded?null:create('section','ba-inline-account-gate');
 const chatConnectionSummary=chatGate?create('p','ba-verified-connections','Checking connected accounts…'):null;
+const backupState=chatGate?create('small','ba-inline-backup-status','Your private GitHub backup starts after both sign-ins.'):null;
+if(backupState){backupState.id='chatBubblesBackupStatus';backupState.setAttribute('role','status');}
 if(chatConnectionSummary){
  chatConnectionSummary.id='chatBubblesConnectionSummary';
  chatConnectionSummary.hidden=true;
@@ -1033,8 +1035,6 @@ if(chatGate){
   button.dataset.provider=provider.toLowerCase();
   card.append(title,state,button);chatGate.append(card);
  }
- const backupState=create('small','ba-inline-backup-status','Your private GitHub backup starts after both sign-ins.');
- backupState.id='chatBubblesBackupStatus';backupState.setAttribute('role','status');chatGate.append(backupState);
  const retry=create('button','ba-control','Check sign-ins again');
  retry.id='chatBubblesRetrySignInCheck';retry.type='button';
  chatGate.append(retry);
@@ -1490,7 +1490,7 @@ pairingCode.addEventListener('click',()=>pairingCode.select());
   catch{pairingCode.select();status.textContent='Select and copy the code manually.'}
  });
  pairingCard.append(pairingInstructions,pairingCode,pairingCopy);
- panel.append(header,...(chatGate?[chatConnectionSummary,chatGate]:[]),status,ownerMode,createOwnerCode,ownerCodeHelp,recorderStatus,recorderStop,memoryHint,pairingCard,conversation,composer,tools);
+ panel.append(header,...(chatGate?[chatConnectionSummary,chatGate,backupState]:[]),status,ownerMode,createOwnerCode,ownerCodeHelp,recorderStatus,recorderStop,memoryHint,pairingCard,conversation,composer,tools);
 if(nativeOverlay){
  // Owner pairing uses the same chat composer, never a separate paste form.
  ownerMode.textContent='Robot Brain not linked';

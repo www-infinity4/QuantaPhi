@@ -185,7 +185,7 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
   try{
    const result=await host.__bubblesAutoBackupPromise;
    const status=result?.status;
-   if(['committed','already_backed_up'].includes(status)&&result?.private===true){
+   if(['committed','already_backed_up'].includes(status)&&result?.private===true&&/^[a-f0-9]{40}$/.test(result?.commit||'')){
     backupNote('Private StarCoin backup verified on GitHub. Complete Infinity, Quant and Music history still awaits Stage 4.');
    }else if(status==='needs_github_app_repository_installation'){
     backupNote('Private repository created. GitHub still needs to grant Bubbles access to that repository before a backup can be written.');
@@ -198,6 +198,8 @@ export function mountBubblesSigninGate({root=document,host=window,prefix=''}={})
     github_repository_name_collision_review_required:'A repository with that name already exists. It was not overwritten; manual review is required.',
     backup_in_progress:'A backup is already being prepared; please check again.',
     github_private_write_not_verified:'GitHub has not granted repository write permission to Bubbles.',
+    backup_repository_already_selected:'A wallet backup repository is already selected. Manual review is required; it was not replaced.',
+    backup_account_mismatch_review_required:'The selected GitHub account does not match the saved backup. Manual review is required.',
     starcoin_sources_disagree:'The original wallet sources disagree. Backup is paused until they match.'
    };
    backupNote(messages[code]||'Private GitHub backup could not be verified. No wallet balances were changed.');
