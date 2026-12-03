@@ -7,14 +7,16 @@ import brainTools from '../bubbles-brain-actions.js';
 import * as workEvidenceModule from '../bubbles-work-evidence.mjs';
 import {chooseOverflow} from '../bubbles-dispatch-catalog.mjs';
 const ui=readFileSync(new URL('../bubbles-ai.js',import.meta.url),'utf8');
-const tracking=ui.slice(ui.indexOf('const ACTIVE_WORK_REF='),ui.indexOf('async function pollBrainProgress(){'));
+const tracking="const ACTIVE_WORK_REF='test-work-ref';\n"+ui.slice(ui.indexOf('let activeIterationTicketId='),ui.indexOf('async function pollBrainProgress('));
 const submission=ui.slice(ui.indexOf('async function submitRepositoryWork('),ui.indexOf("\nworkButton.addEventListener('click'",ui.indexOf('async function submitRepositoryWork(')))
  .replace("await import('/bubbles-work-evidence.mjs?v=20261024-image-handoff2')",'await Promise.resolve(workEvidenceModule)');
 const overflow=ui.slice(ui.indexOf('async function maybeDelegateDirectOverflow('),ui.indexOf('\nfunction watchDirectGithubReceipt(',ui.indexOf('async function maybeDelegateDirectOverflow(')))
  .replace("await import('/bubbles-dispatch-catalog.mjs?v=20261024-verified-overflow1')",'await Promise.resolve({chooseOverflow:overflowChooser})');
 function harness({denied=false}={}){
  const posts=[];
+ const storage=new Map();
  const ctx={workEvidenceModule,overflowChooser:chooseOverflow,brainTools,crypto:webcrypto,TextEncoder,JSON,Date,
+  sessionStorage:{getItem:key=>storage.get(key)||null,setItem:(key,value)=>storage.set(key,value)},
   activeThread:'fixture-thread',activeCardEvidence:null,workButton:{disabled:false},workStatus:{},workText:{value:''},config:{role:'owner'},TICKETS:'https://brain.example',location:{origin:'https://quantaphi.org',pathname:'/bubbles.html'},
   CustomEvent:class {constructor(name,args){this.detail=args.detail;}},window:{dispatchEvent(){}},pollBrainProgress:async()=>{},recordBrainNotice(){},humanReplies:async()=>({workReply:()=> 'Request saved.'}),
   // The harness evaluates a bounded watcher slice; recovery helpers live outside it.
@@ -82,7 +84,7 @@ test('actual delayed receipt preserves observations and saves reply to its origi
   githubReceipt:async()=>{reads++;if(reads===1)return {status:'working'};return {ok:false,status:'blocked',error:'direct_engineer_model_unavailable',requestId:'fixture-delayed-receipt'};},
   readThread:()=>[],THREAD_PREFIX:'thread:',save:(key,items)=>{ctx.saved={key,items};resolveDone();},syncCloudFolder:async()=>{},messages:[],display:()=>{throw Error('Must not display an old result in the new thread');},persistChat(){}});
  const watcher=ui.slice(ui.indexOf('function watchDirectGithubReceipt('),ui.indexOf('\nasync function directGithubOperation(',ui.indexOf('function watchDirectGithubReceipt(')));
- ctx.rememberIterationWork('new-thread','IW-20261105-00000002');
+ ctx.sessionStorage.setItem('test-work-ref',JSON.stringify([{thread:'new-thread',ticketId:'IW-20261105-00000002',at:Date.now()}]));
  vm.runInContext(watcher,ctx);
  ctx.watchDirectGithubReceipt('fixture-delayed-receipt',{action:'assist',mode:'write',repository:'www-infinity4/QuantaPhi'},'Fix Bubbles','Image 1: original issue; Image 2: original issue','original-thread');
  await done;
@@ -90,8 +92,8 @@ test('actual delayed receipt preserves observations and saves reply to its origi
  assert.match(posts[0].body.context.image_observations.observations,/Image 2/);
  assert.equal(ctx.saved.key,'thread:original-thread');assert.equal(ctx.saved.items[0].sessionId,'original-thread');
  assert.equal(ctx.savedPending.thread,'original-thread');
- assert.equal(vm.runInContext("iterationWorkByThread.get('original-thread').ticketId",ctx),'synthetic-ticket');
- assert.equal(vm.runInContext("iterationWorkByThread.get('new-thread').ticketId",ctx),'IW-20261105-00000002');
+ assert.equal(vm.runInContext("workRefs().find(ref=>ref.thread==='original-thread').ticketId",ctx),'synthetic-ticket');
+ assert.equal(vm.runInContext("workRefs().find(ref=>ref.thread==='new-thread').ticketId",ctx),'IW-20261105-00000002');
  assert.equal(ctx.clearedPending,'fixture-delayed-receipt');
  assert.equal(ctx.messages.length,0);
 });
