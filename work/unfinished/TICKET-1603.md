@@ -468,3 +468,23 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+## Session · 2026-11-22 — two owner-submitted Shorts, source-only media intake
+
+- **Owner URLs:** https://youtube.com/shorts/xzwUgLLH_nE?is=0ZwVvVvUTKpW2pak and https://youtube.com/shorts/NMlQGgvzEkQ?is=cSoqCKG1kTnIEEGX
+- **Canonical issue:** #1603; use the existing Oracle Public/Media card family rather than duplicate the carousel or publisher-feed service.
+- **Branch:** `feat/owner-short-xzwUgLLH-nE-1603-20261122`, from `main`. Two unique IDs in `youtube-owner-video-links.mjs`; associated regression assertions in `test/youtube-creator-quick-cards.test.mjs`.
+- **Source evidence:** owner-provided Shorts URLs and syntactically valid 11-character IDs. The public YouTube page returned no usable title, uploader, published date or rights evidence during this session. Use unverified source-only labels; no channel archive, age rating, payment, advertising or media copy.
+- **Checks designed:** exactly one public Media source card per ID, nonfabricated metadata, original links/thumbnails, feed inclusion and existing View More integration. Source import itself does not prove a passing runtime test or embed availability.
+- **Observed state:** source patch committed; exact-head CI, independent review, permitted merge, deployment, in-browser playback and Android acceptance still pending.
+- **Progress:** 2/2 catalog source IDs added, 0/2 live Quick Card acceptances verified. Session count for this intake: 1 documented; remaining source review and release receipts unknown.
+- **Next executable action:** run and inspect PR exact-head CI for both card records, review regression with existing source catalog, then guarded merge and mobile/browser readback.
+
+## Session · 2026-12-03 — PR #2084 main reconciliation
+
+- **Base:** PR head `65a4f7ebc82ac2d4fbdca9b622ddf7dd5abc1298`; merged main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`. Retained newer source and ticket records alongside both Shorts. No authenticated coordinator lease claimed.
+- **State:** 🔵 integration and release evidence pending. Estimated 2/6 scoped gates: two source records and regression coverage staged; integrated CI, review, merge and live/Android acceptance remain. Two documented sessions; remaining sessions unknown.
+- **Integrated review:** View More previously capped cumulative display at 24, hiding later videos from browsing. The UI now reveals additional loaded entries in six-item increments; browser regression checks both requested Shorts beyond that limit.
+- **Local evidence:** Creator workflow Node checks: 135 passed on the merge tree; focused tests after the pagination repair: 55 passed; existing search/wallet checks: 96 passed; Chromium creator checks: 20 passed at 360px/1280px after the repair. Physical Android and provider playback remain unverified.
+- **CI:** Creator workflow run [47221043666](https://github.com/www-infinity4/QuantaPhi/actions/runs/47221043666) for merge `e2b9abca81b783506009457e34ab055bcee1e353` ended `action_required` with zero jobs, not a pass. The subsequent repair requires its own exact-head CI.
+- **Next action:** inspect exact integrated-head Creator post Quick Cards CI and its source/mobile results. No deployment, private credential or wallet operation is authorized by this repair.
