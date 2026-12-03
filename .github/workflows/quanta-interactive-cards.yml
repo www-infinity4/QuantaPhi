@@ -109,7 +109,13 @@ on:
       - 'test/church-iam-card.test.mjs'
       - 'bubbles-card-catalog.mjs'
       - 'world-series-news.css'
-      - 'cardone-capital.html'
+      - 'infinity-coin-cards.html'
+      - 'infinity-coin-cards.mjs'
+      - 'test/infinity-coin-cards.test.mjs'
+      - 'test/infinity-coin-service.test.cjs'
+      - 'quick-card-search-core.mjs'
+      - 'quick-card-search.mjs'
+      - 'workers/quantaphi-site/worker.js'
       - 'test/world-series-news.test.mjs'
       - 'test/test_world_series_sync.py'
       - 'phi-assimilation.js'
@@ -154,6 +160,11 @@ jobs:
           node --check sports-card-data.mjs
           node --check google-trending-cards.js
           node --check quanta-card-experience.mjs
+          node --check infinity-coin-cards.mjs
+          node --check coin-media-discovery.mjs
+          node --check workers/quantaphi-site/coin-media-pool.mjs
+          node --check quick-card-search-core.mjs
+          node --check workers/quantaphi-site/worker.js
           node --check oracle-card-deck.js
           node --check quanta-card-live-source.mjs
           node --check quanta-marketplace-carousel.mjs
@@ -198,6 +209,8 @@ jobs:
           node --check world-series-news.mjs
           node --check church-iam-card.js
           node --check phi-assimilation.js
+      - name: Verify Infinity braided coin registry and safe backend diagnostics
+        run: node --test test/infinity-coin-cards.test.mjs test/infinity-coin-service.test.cjs test/infinity-coin-media-pool.test.mjs test/infinity-coin-media-discovery.test.mjs
       - name: Run interactive card regression tests
         run: node --test test/avatar-ai-card.test.mjs test/avatar-esp32.test.mjs tests/colorado-mountain-cards.test.mjs test/verified-brand-sports.test.mjs test/art-museum-quick-cards.test.mjs test/source-quick-cards.test.mjs test/motorcycle-quick-cards.test.mjs test/quanta-card-feed.test.mjs test/quanta-card-experience.test.mjs test/quanta-card-actions-fox-one.test.mjs test/quanta-x-composer.test.mjs test/quanta-integra-x-tour.test.mjs test/integra-automation-router.test.mjs test/quick-card-single-search.test.mjs test/quanta-card-provider.test.mjs test/quanta-card-live-source.test.mjs test/quanta-marketplace-carousel.test.mjs test/design-lab-power-chain.test.mjs test/power-chain-research-desk.test.mjs test/design-lab-bulk-allocator.test.mjs test/cooperative-power-chain.test.mjs test/oracle-deck-cycle.test.mjs test/premium-source-cards.test.mjs test/x-money-card.test.mjs test/home-mobile-first.test.mjs test/quick-card-brand-compact.test.mjs test/android-scroll-sections.test.mjs test/share-shopphi-browser.test.mjs test/infinity-affiliates.test.mjs
       - name: Verify connected source-backed ShopPhi slideshow
