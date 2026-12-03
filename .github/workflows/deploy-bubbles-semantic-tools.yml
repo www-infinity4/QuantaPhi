@@ -21,12 +21,11 @@ on:
       - 'workers/bubbles-tools/**'
       - 'bubbles-capability-intent.mjs'
       - 'scripts/verify-bubbles-live-tools.mjs'
-      - '.github/workflows/deploy-bubbles-semantic-tools.yml'
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: bubbles-semantic-tools-deploy
+  group: ${{ github.event_name == 'pull_request' && format('wallet-settlement-test-{0}', github.run_id) || 'unified-wallet-production' }}
   cancel-in-progress: false
 jobs:
   deploy:

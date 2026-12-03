@@ -116,6 +116,35 @@ This ticket is a **durable source checkpoint**, not an assertion of autonomous b
 - **Coordinator evidence:** existing WORK_DB D1 cycle 5978243 complete at 2026-10-31T18:55:14.032Z, source b4955351, eight logical tracks, authenticated ChatGPT consumer runners 0, owner presence unknown, Work lease unclaimed. No browser, X account, wallet, Cloudflare config or provider session modified.
 - **Release state:** 🟡 `source_tested / ci_passed / review_pending`; progress_percent unknown, sessions_spent **8 documented**, remaining estimate unknown; lease_id/fence/task_session_id null. PR #1272 remains OPEN and not merged/deployed/live-accepted. Independent exact-head security review, two-wallet OAuth/Android acceptance and authorized Cloudflare readback are still external gates. **Next one action:** obtain genuine independent exact-head review of #1272, address findings, then follow the protected release sequence.
 
+
+## 2026-11-04 · GIT currency code-line provenance, bounded source session
+
+- Owner request: GitHub CLI users collect 1 GIT candidate per added programming line, preserve intent/language/file/commit provenance, assign AI-provider or human builder by independently verified task/identity, and require Quant AI to reject mass junk lines; eventual wallet holdings and authorized business trades are separate release phases.
+- **Branch:** `feat/gitcoin-verified-line-receipts-20261104`. This session adds `gitcoin/line-receipts.mjs`, `verification.mjs`, `gh-gitcoin.mjs`, local `gh gitcoin` alias installer, proposed isolated D1 schema, usage/security documentation, tests and a read-only CI workflow.
+- **Source checks in isolated local fixture:** `node --test test/gitcoin-*.test.mjs` **11/11 passed**; `node --check gitcoin/gh-gitcoin.mjs` passed; proposed SQL loaded into memory SQLite successfully. This does **not** establish all-repo CI, deployed wallet credits or live provider attribution.
+- **Progress:** 🟡 source_tested; estimated 35% of scoped first-to-production GIT line provenance pilot. 1 current session; 2–5 additional sessions estimated, subject to implementation complexity. Human/agent wallet transfer and economic release acceptance are separate future milestones.
+- **Security:** no token minting, no D1 migration, no provider payment, no existing wallet mutation, no automatic transfer or bypass of Gitpro/Copilot holds. These components prepare candidate records and a fail-closed server verification interface; the actual signed GitHub+Quant AI+wallet adapter remains to be built.
+- **Lease:** no external coordinator lease claimed; lease_id/fence/task_session_id null. No owner browser or existing security review controlled by this session.
+- **Next single action:** obtain exact-head PR CI and independent security review for this branch, then implement signed server-side Quant AI verification and authenticated idempotent D1 settlement on a reviewed service branch.
+
+
+## 2026-11-05 UTC · authenticated GIT settlement source continuation
+
+- Continued existing GIT PR #1675 rather than creating another coin collector. Added server-only settlement after independent immutable diff/default-branch/CI/Quant AI checks, with required attribution evidence and exactly 1 GIT per verified line. Human and signed provider/operator recipients remain distinct.
+- Transactional isolated D1 statements, immutable awards, recipient-conflict guards, historical repository/path/content dedupe, prior-pilot fingerprint backfill, and readback. Replay and delete/re-add do not remint the same source. Bound each call to 200 verified lines; no silent partial truncation.
+- Local tests: 14/14 GIT tests passed, including full settlement and readback against real SQLite, duplicate retries, historical re-add, recipient conflict and failed verification before any write. Exact-head GitHub CI remains to be recorded on the PR.
+- YELLOW / source_tested / review_pending; overall progress and remaining sessions unknown. One additional documented source session. No coordinator lease claimed; lease_id/fence/task_session_id null. No deployment, database mutation, live GIT issue, transfer, cash payout, provider adoption, or bypass of Gitpal/Copilot holds.
+- Next action: independent exact-head review and CI, then implement the production authenticated GitHub/Quant AI adapters and reviewed wallet runtime route before attempting a live credit.
+
+
+## 2026-11-05 UTC · owner correction: all Bubbles-generated GIT belongs to the executor
+
+- Owner explicitly corrected the prior recipient description: Kris collects the GIT generated through Bubbles for every user. Customers cannot collect their own GIT through Bubbles. Customer Bubble Bits remain separate. This correction supersedes earlier Bubbles/provider recipient wording in this ticket.
+- Reused #1675/#1250 and preserved concurrent HTML collector work. Added authenticated execution-channel checks, signed customer-job authorization and a server-only singleton verified owner/executor binding. Bubbles refuses customer-recipient receipts, changed owner bindings, missing configuration and builder-label/channel spoofing.
+- `settleGitClaim` supplies its own database-backed owner resolver, not a caller-selected resolver. D1 claims retain customer/channel/binding/policy separately; the SQL award guard rejects customer GIT even if an internal result is forged. No public owner-registration or wallet-redirect endpoint was added.
+- Tests first: four new owner-routing tests failed against the prior source. Green verification: 20/20 GIT tests pass locally, including a real SQLite two-customer run paying 4 total GIT only to the fixture executor wallet, replay protection and SQL rollback of forged customer credit. Fixtures are not production payments.
+- State YELLOW/source_tested/review_pending; overall completion and remaining sessions unknown. One additional documented source session; no coordinator lease, lease_id/fence/task_session_id null. No live migration, actual owner-wallet provisioning, existing-balance change, payout, merge or deployment is claimed.
+- Next action: exact-head CI and independent review, then reviewed setup from the existing verified executor identity and live acceptance demonstrating customers receive zero Bubbles-generated GIT.
 ## Session · 2026-11-03 Central · Radio quick-player regression and Bubbles source recall
 - Owner reported Radio Search & Listen dropping listeners out to YouTube and Bubbles not recalling cross-session changes. This scoped source repair does NOT import private ChatGPT transcripts, claim Bubbles authored another assistant's work, or modify wallet/credentials.
 - Branch: `fix/quick-radio-search-listen-20261103`, from `main` on 2026-11-03; no coordinator lease or fence was available or claimed.
@@ -124,3 +153,11 @@ This ticket is a **durable source checkpoint**, not an assertion of autonomous b
 - Test-first commits include radio regression tests and Bubbles build-source tests; manual isolated JavaScript checks verified module parse, Central date classification, one-audio playback and no-match behavior. Full repository CI and browser/Android source readback outstanding.
 - State: 🟡 `source_tested` (not CI verified); estimated 55% of this bounded regression repair (source+isolated mock complete; CI/review/merge/live acceptance outstanding). One documented session; remaining sessions unknown; no auth, wallet or Brain execution writes.
 - Next single action: obtain exact-head CI results and independent review of the radio/Bubbles change PR, then merge only if safe and separately confirm Cloudflare live playback.
+
+
+## 2026-12-03 UTC · owner-authorized PR #1675 source integration
+
+- Continued existing #1250/#1675 after independent source review; preserved all current-main ticket history together with the original per-line provenance, authenticated settlement and corrected Bubbles owner/executor evidence above. Only this checkpoint required conflict resolution; settlement source and production configuration were not changed.
+- Original branch head `6d0bae5145f75bcb0ff58d954afb97a149d7188c`; integrated main `d52e06f17da8b993b1fc0a8bde24fb6bb26c698b`. Source integration is under the owner's current all-PR repair/merge authorization. No production coordinator lease was acquired; lease_id/fence/task_session_id remain null.
+- Progress remains source-tested/review-pending; overall live acceptance percentage and remaining sessions are unknown. This is one additional documented integration session. No live migration, verified executor-wallet setup, provider adapter activation, GIT issuance, wallet mutation, payout or deployment is claimed.
+- Next executable action: verify this integrated tree's focused GIT tests and exact-head CI, then root reviews a guarded source merge. Existing independent production adapter, owner binding, signed-job attribution and two-customer acceptance gates remain.

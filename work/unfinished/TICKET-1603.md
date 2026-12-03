@@ -424,3 +424,64 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Verification state:** Source staged; initial test-first GitHub workflow run [#45025918920](https://github.com/www-infinity4/QuantaPhi/actions/runs/45025918920) was observed **in progress**, not marked RED or GREEN. Need exact final-head CI and independently checked source, policy/merge, production/browser and physical Android receipts.
 - **Dot:** 🔴 unfinished / source staged. **Progress estimate:** 2/6 milestones (request validated, source and test staged; test/CI, review/merge, release, mobile acceptance pending). **Sessions:** one new source-edit session; **remaining:** unknown.
 - **Next single executable action:** Inspect final branch SHA's Creator post Quick Cards CI run and logs; repair any regression in this same PR before permitted release. No Star Coins, wallets, creator payouts, media rehost or ads are affected.
+## Owner video uvqqCjk_aXs — intake / single-card source session (2026-11-22)
+
+- **Original owner URL:** https://youtu.be/uvqqCjk_aXs?is=06AKUeFyRec04qXN . Canonical video watch URL: https://www.youtube.com/watch?v=uvqqCjk_aXs .
+- **Issue / PR:** Reuses #1603; draft PR #2095, https://github.com/www-infinity4/QuantaPhi/pull/2095 . Isolated branch `feat/youtube-owner-uvqqCjk_aXs-1603-20261122`, based on main `c9568a11d8265a8e8d1e4f1055bf3ce8521b59d5`; no signed Moltnook lease claimed.
+- **Scope / import:** One explicit owner-supplied video ID with fallback title marked unverified, no publisher, no exact publication date, no rights/embedded playback claim. Existing `youtube-owner-video-links.mjs` and Oracle public media player / View More are reused. One in-card player only; no media rehosting, 21+ assertion, ads, payout or wallet modification.
+- **Test-first RED receipt:** `8289dea6e67029e83acde56b48222a6b0dbd55ca` adds an integration assertion. Creator Quick Cards run https://github.com/www-infinity4/QuantaPhi/actions/runs/45025726336 (job 137218203350) failed as expected: owner video assertion `expected: 1`, `actual: 0`; 129 tests, 1 failure. Other workflow outcomes are not evidence of the missing catalog entry passing.
+- **Source commit:** `01bb32efb43676727f4ed6c831d9cb4c8778ba71` adds one canonical URL, unverified metadata flag, dated observation and unchanged category boundary. Test / full CI on this exact commit are pending confirmation.
+- **Separate gates:** Independent source review, current-head CI / mergeability, guarded merge, deployed public asset readback, real YouTube in-card play/Stop/fallback and physical Android acceptance remain unverified.
+- **Progress for this single card only:** approximately 2/6 acceptance gates (source intake + test-first reproduction) observed; do not change aggregate issue #1603 completion estimate. Session count: one newly recorded intake/build pass. Remaining sessions unknown; no background execution asserted.
+- **Next single executable action:** Inspect source-plus-checkpoint branch head's Creator Quick Cards and other exact-head CI, review diff against current main, then gate merge and separately verify website/Android playback.
+
+
+## Owner video GPN7ZPXHR4g — 2026-11-22 intake / Quick Card branch
+
+- **Owner source URL:** https://youtu.be/GPN7ZPXHR4g?is=Y4SaNKrXoqCFvShP . Canonical original: https://www.youtube.com/watch?v=GPN7ZPXHR4g .
+- **Canonical issue / draft PR:** #1603, https://github.com/www-infinity4/QuantaPhi/pull/2099 . Branch `feat/owner-youtube-GPN7ZPXHR4g-1603-20261122`; no Moltnook runner lease claimed. One bounded owner video.
+- **Scope / provenance:** Syntactically valid submitted ID; YouTube watch page retrieval was throttled. Title, publisher/channel, exact publication date, available provider embed, age classification and media rights **not independently verified**. Use explicit unverified fallback; no made-up full-channel import, cached copied media, special 21+ placement, advertisements, rewards, Star Coins or payout.
+- **TDD and source commits:** Test-first missing-record regression `0ee0ee28fdc0292474ae1b6b5eb3975774178c1b`; dedicated owner source record `2f5ac25a9b93d3d07cffc387eca7225ec857942e`; import of focused regression into existing Creator CI suite `4960d766ada7191812b87060455c895a5a187b24`. RED test execution on its test-only commit was **not observed**, so no RED run success/failure claim.
+- **Functional route:** Reuse the exact existing `youtube-owner-video-links.mjs` → Oracle Public/Media source card and owner View More. One optional publisher-hosted playback iframe after click, Stop, original-source fallback.
+- **Separate acceptance gates (new single-video scope):** source intake and source+test staged (estimated 2/6); exact-head CI, independent review/merge policy, Cloudflare release, public page/browser and physical Android Play/Stop remain **unverified**. This does not revise aggregate #1603 acceptance percentage. Session spent: 1; remaining sessions: unknown.
+- **Next single executable step:** Inspect the Creator post Quick Cards and all required CI runs at latest exact branch head, repair any failing focused assertions, independently review before any eligible merge, then separately inspect public deployment and Android playback.
+
+
+### 2026-11-22 · owner Short `lx2C0wK2pak` · PR #2100
+
+- **Request/source:** https://youtube.com/shorts/lx2C0wK2pak?is=Cby9g3lRAtrnsAzW ; canonical video `https://www.youtube.com/watch?v=lx2C0wK2pak`. Same owner YouTube Public/Media + View More scope as issue #1603; no new source authority.
+- **Branch and real commits:** `feat/owner-youtube-lx2C0wK2pak-1603-20261122`; RED-first regression `3dc99fd5afcdb9577b77c0c5771279b53cf52467`; source row `10a6a81c2e65455a1bd265daeb75aa3e392c5407`. [PR #2100](https://github.com/www-infinity4/QuantaPhi/pull/2100) is draft.
+- **Provenance:** syntactically valid owner-provided YouTube Short URL/ID only. Title, creator, publish date, playback, embeddings and rights not externally verified. General-media classification, not presumptively 21+, commercial, family education or owned content.
+- **Change:** one source catalog row in `youtube-owner-video-links.mjs`, one focused Node regression in `test/youtube-owner-lx2C0wK2pak.test.mjs`. Reuses existing Oracle Quick Card, owner View More, provider iframe on opt-in, source link and one-player behavior. No wallet/Star Coin changes.
+- **Verified at session checkpoint:** GitHub PR #2100 source diff showing single entry and test. Green Creator run [45027559493](https://github.com/www-infinity4/QuantaPhi/actions/runs/45027559493) was *in_progress* when checked; no completed CI pass, merge, Cloudflare deployment, browser streaming or Android acceptance claimed.
+- **Dot/state:** 🔴 source staged, verification pending. Scope progress 2/6 (test/source prepared; exact-head CI, independent review, guarded merge, production and Android acceptance outstanding; count conservatively includes production+Android).
+- **Agent/lease:** ChatGPT connector read/write under owner context; no signed runner lease claimed, no automatic grant extension. Sessions for this Short: 1; remaining unknown.
+- **Next single action:** inspect exact-head Creator run outcome and all required PR checks, fix failures on the same branch, then independently review the diff and use the guarded merge process only if permitted.
+
+
+## Owner video `_0T9WJ3ekWU` · source-only Oracle Quick Card · 2026-11-22
+
+- **Owner URL:** https://youtu.be/_0T9WJ3ekWU?is=VnK4m8sov_HcxcgJ ; normalized source https://www.youtube.com/watch?v=_0T9WJ3ekWU .
+- **Canonical issue:** #1603. Branch: `feat/owner-youtube-_0T9WJ3ekWU-1603-20261122` based on main; authenticated GitHub connector branch/write only, no separate Moltnook signed runner lease claimed.
+- **Source scope:** A single owner-submitted video ID in the existing `youtube-owner-video-links.mjs` catalog. The watch page and metadata endpoint were throttled; title, channel, publication date, embedding availability and rights are not independently verified. Use the unverified-title fallback; retain `general-media` boundary and source-only/provider-hosted click-to-play rules.
+- **TDD staging:** Test-first regression commit `0b17714d86f41870cd596acd7285e2bb22c2ea2e` in `test/youtube-creator-quick-cards.test.mjs`; catalog implementation commit `282bcd611ce670c8bfe509a08a422ff420db87b1`. RED test execution has not been observed; no failure/pass is claimed from commit ordering alone.
+- **Known behavior reused:** Oracle Public/Media Quick Card, one optional YouTube player on click, Stop, original-source fallback, and owner View More. No publisher credential, media rehost, adult/family classification, advertisement, payment or wallet change.
+- **State:** 🔴 `implementing`, estimated 2/6 scoped acceptance gates (source link + matching test staged; CI, review/merge, release, browser/Android remain). One documented engineering session, remaining sessions unknown.
+- **Next single executable action:** Open PR and inspect the exact-head Creator Quick Cards and required CI checks, review isolated diff, then guarded merge and independently verify production and physical Android playback. No claim of production release or owner-device acceptance.
+
+
+
+## 2026-11-24 · exact owner video DL6EKfSqOa4
+
+- Original owner URL: https://youtu.be/DL6EKfSqOa4?is=Nyr9NNMaxOKXEzqM ; canonical https://www.youtube.com/watch?v=DL6EKfSqOa4 .
+- Issue #1603; isolated branch `feat/owner-youtube-DL6EKfSqOa4-1603-20261124`. Authenticated GitHub connector, no signed Moltnook lease asserted.
+- One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
+- Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
+- State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+## 2026-12-03 · tjIEETH5Wqg integration session
+
+- **Issue / PR:** #1603 / draft #2096; Copilot reconciled branch head `9be10c963f4152093cbb321a981432ce3183abea` with fetched main `f52d6422ad69dd24e9a1f82572d5362ca13c96a6`. No signed coordinator lease claimed.
+- **Scope:** preserve the owner URL record and its regression alongside newer main records, tests and checkpoints. No playback, rights, deployment, account or wallet changes claimed.
+- **Status:** 🔵 integration evidence pending; estimated 2/6 scoped acceptance milestones (request and source/test staged; integrated CI, source review/merge, release and mobile acceptance remain). Two documented sessions for this video; remaining sessions unknown.
+- **Next single action:** inspect exact integrated-head Creator Quick Cards and required CI checks; independently review the source before any permitted merge. Production and physical Android acceptance remain separate.
