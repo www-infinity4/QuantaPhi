@@ -18,7 +18,7 @@ const flush=async()=>{for(let i=0;i<16;i++)await Promise.resolve()};
 
 test('Radio Clubhouse browser refresh, archive labels, pending rewards and BFCache',async()=>{
  const prior={document:globalThis.document,window:globalThis.window,fetch:globalThis.fetch,
- localStorage:globalThis.localStorage,navigator:globalThis.navigator,setInterval:globalThis.setInterval,
+ localStorage:globalThis.localStorage,navigator:globalThis.navigator,location:globalThis.location,setInterval:globalThis.setInterval,
  setTimeout:globalThis.setTimeout,clearTimeout:globalThis.clearTimeout};
  const mount=new Element('section'),cache=new Map(),listeners=new Map(),credits=[],shares=[];
  let results=[live([8,7]),live([9,8]),archive()],poll;
@@ -29,6 +29,7 @@ test('Radio Clubhouse browser refresh, archive labels, pending rewards and BFCac
    dispatchEvent:()=>{},QuantaStarCredit:(...args)=>{credits.push(args);return {pending:true}}};
   globalThis.fetch=async()=>Response.json(results.shift()||archive());
   globalThis.localStorage={getItem:key=>cache.get(key)||null,setItem:(key,value)=>cache.set(key,String(value))};
+  globalThis.location={origin:'https://quantaphi.org'};
   Object.defineProperty(globalThis,'navigator',{configurable:true,value:{share:async data=>{shares.push(data)},clipboard:{writeText:async data=>{shares.push({url:data})}}}});
   globalThis.setInterval=fn=>(poll=fn,1);
   globalThis.setTimeout=()=>1;
@@ -45,8 +46,12 @@ test('Radio Clubhouse browser refresh, archive labels, pending rewards and BFCac
   assert.ok(find(mount,'rc-topic')[0].children.some(x=>String(x.className).includes('rc-actions')));
   await find(mount,'rc-secondary')[2].listeners.click();
   assert.equal(shares.length,1);
-  assert.match(shares[0].url,/^https:\/\/quantaphi\.org\/radio-clubhouse\//);
-  assert.ok(!shares[0].url.startsWith('https://antiqueradios.com/'));
+  const shareUrl=new URL(shares[0].url);
+  assert.equal(shareUrl.origin,'https://quantaphi.org');
+  assert.equal(shareUrl.pathname,'/q-share');
+  assert.equal(shareUrl.searchParams.get('id'),'radio-topic-8');
+  assert.equal(shareUrl.searchParams.get('title'),'Real thread 8');
+  assert.equal(new URL(shareUrl.searchParams.get('dest'),shareUrl.origin).href,reader.href);
   assert.equal(find(mount,'rc-new').length,0);
   await find(mount,'rc-refresh')[0].listeners.click();
   await flush();

@@ -98,7 +98,7 @@
   share.addEventListener('click',async()=>{
    share.disabled=true;
    try{
-    const page=(await import('/card-social-share.mjs')).socialShareUrl({
+    const page=(await import('./card-social-share.mjs')).socialShareUrl({
       id:'radio-topic-'+String(t.id).replace(/[^a-z0-9-]/gi,'-'),
       name:t.title,category:'Radio Clubhouse · Reader',description:t.summary||t.description||'Read the original forum discussion',
       route:readerUrl(t)
