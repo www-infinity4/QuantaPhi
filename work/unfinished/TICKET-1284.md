@@ -76,3 +76,12 @@ Owner request: https://x.com/A5T3R0lD/status/2123131588548387160 — an ASTEROID
 - Next executable action: open PR at branch head, inspect exact-head CI and independent review, fix failing source tests; guarded merge only when eligible, then separately authorize Cloudflare migration/release and real Android readback.
 
 See [ASTEROID-RADIO-SPACES.md](../../docs/ASTEROID-RADIO-SPACES.md).
+
+## December 3, 2026 UTC · X timeline integration checkpoint
+
+- PR [#1716](https://github.com/www-infinity4/QuantaPhi/pull/1716) merged current main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` into the feature branch at `df64dd36443604b45845472f2dba597397c122d4`; this is not a merge of the PR into main. The single-post reader, selected-tab serialization and visible-card refresh coexist; new fixtures cover superseded single-post selections.
+- Local X native card/API workflow: 34/34 passed. Interactive-card Node regression step: 183/183 passed. Ledger and related Spaces/ShopPhi checks: 33/33 passed. Existing premium-card, Android scroll and ShopPhi browser checks: 12/12 passed. The separate `test/quick-card-owner-stability.regression.test.mjs` has an unchanged main-branch assertion expecting `advance(1)` where current main uses `moveCardWithoutViewportJump(1)`.
+- Exact-merge-head X workflow [run 47065152559](https://github.com/www-infinity4/QuantaPhi/actions/runs/47065152559) is `action_required` with no jobs; exact-head CI is not passed. The historical [browser failure](https://github.com/www-infinity4/QuantaPhi/actions/runs/42148801662) was a duplicate Following-tab selector and its later [rerun](https://github.com/www-infinity4/QuantaPhi/actions/runs/42149585338) passed on `5eb546e4da24fe944d4acbd77e6c3d220e657092`.
+- State `blocked` / 🔵, scoped estimate 3 of 6 steps (50%): reproduction, source integration and focused Node tests completed; exact-head CI, independent review and production readback remain. Third documented X timeline source session; 1–2 further sessions estimated, dependent on CI and review. No coordinator lease claimed.
+- CodeQL timed out after reporting 13 findings only in unchanged main files; they are outside this repair and were not resolved here. No finding was reported in the changed X card files.
+- Blockers: workflow action required, independent review, signed-in X entitlement and separate in-page Spaces audio acceptance. No credit activation, spend, deployment or release claimed. Next action: obtain exact-head CI execution and inspect its results before independent review.
