@@ -46,6 +46,8 @@ test('existing homepage GA4 config is not duplicated while UI click tracking is 
  assert.equal((body.match(/gtag\('config', 'G-JXQKLVZQT1'/g)||[]).length,1);
  assert.equal((body.match(/data-quantaphi-clicks=/g)||[]).length,1);
  assert.equal(res.headers.get('x-quantaphi-ga4'),'existing');
+ assert.equal(res.headers.get('X-Frame-Options'),'DENY');
+ assert.match(res.headers.get('Content-Security-Policy')||'',/frame-ancestors 'none'/);
 });
 
 test('auth, wallet, profile and sensitive public housing pages never get analytics injected',async()=>{

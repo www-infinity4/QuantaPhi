@@ -57,3 +57,11 @@ Canonical issue: https://github.com/www-infinity4/QuantaPhi/issues/1701
 - Reconciled the single unfinished-work INDEX conflict with main `b7e84ca5bbb2fbe3da36abfc20f0d1cef15b502c`, preserving all current rows and the existing #1701 entry. No frame, wallet, credential or Bubbles embed policy was weakened.
 - Source security regressions are rerun on the reconciled tree; results recorded in the PR session comment. No coordinator lease/fence is claimed and no production deployment or real Android acceptance has been performed.
 - Next executable action: independent review and exact updated-head GitHub CI, then an owner-authorized guarded source merge. Deployment/header/browser readback remains separate.
+
+## 2026-12-03 · Homepage analytics and framing integration
+
+- Session `resume-wallet/1702-ga4`, continuing the same owner-authorized PR. Current source started at `5de18b164ffd62e5a58c84815120afef2c2feed3`; no competing active branch writer was observed and no coordinator lease/fence is claimed.
+- Hosted run `47063732203`, job `144105305697`, failed because the new framing-only CSP caused analytics admission to suppress the existing homepage click instrumentation. The existing test reproduced before repair; its assertion now also preserves DENY and `frame-ancestors 'none'`.
+- Preserve the upstream header policy for analytics admission before adding the entrypoint framing restriction. Final response headers retain the framing protection, strict upstream CSP still blocks instrumentation, and private-page exclusions are unchanged.
+- Focused viewer, public Bubbles embed, AdSense fallback/public files, GA4, source and suite routing tests pass 34/34 locally. Updated-head CI and independent root review remain required; no production deployment, live headers or Android acceptance claimed. Overall acceptance estimate remains unknown beyond these source milestones.
+- Next action: verify exact updated-head GitHub checks and independent source review, then perform the owner-authorized guarded merge.
