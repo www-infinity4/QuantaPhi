@@ -361,3 +361,11 @@ candidate's production hold and current original deployment. Actual current
 ticket/dependency recovery, native signed job, model answer, PR and Android
 acceptance require fresh receipts. Existing #2174 storage canary and #2175
 partial direct-tool receipt display remain separate owner-published work.
+
+## Continuation · QuantaPhi writer authority alignment, 2026-11-27 UTC
+
+Fourth documented source session in this checkpoint, base `f1512344b93cf0f9eb627cc9c8871a46d3a6710c`, isolated branch `fix/brain-writer-origin-1907-20261127`. No signed production coordinator lease/fence/task ID/expiry obtained; all remain null. Overall acceptance percentage and remaining sessions unknown. Moltnook #287 already supports explicit HTTPS authority; QuantaPhi's signed writer and workflow still hardcoded the old origin. Previous observed remote HTTP 503 and latest historical HTTP 429 do not establish an invalid credential.
+
+Source change: select a single configured `BRAIN_RUNNER_ORIGIN` once per QuantaPhi writer run, preserving the default, OIDC audience, manual redirect rejection, lease handling and existing receipt parser. Reject cleartext, credentials, path, query, fragment and ambiguous values. Workflow consumes the existing-style repository variable. No variable, endpoint, credentials, live route or writer authority changed. No automatic failover.
+
+Local standalone regression RED: missing module; GREEN: 2/2 origin tests passed. Existing brain-writer test entrypoint imports them. Full repository suite, exact-head CI, independent security/CI review and merge are pending; no live response or deployment verified. Do not configure any origin until actual model binding, authoritative state export/import, old-writer fence, TLS/reachability and rollback are independently verified. Next source action: inspect draft exact-head checks and review; next live dependency remains original inference binding and private host access. No new production claim attempted.
