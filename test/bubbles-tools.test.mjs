@@ -586,7 +586,10 @@ test('Workers AI free daily quota reports 429 without repeating expensive infere
  const body=await res.json();
  assert.equal(res.status,429,'daily quota is not an unknown 502 model error');
  assert.equal(body.error,'ai_daily_limit');
- assert.match(body.output,/AI.*capacity|daily.*limit/i);
+ assert.match(body.output,/model provider.*capacity/i);
+ assert.doesNotMatch(body.output,/daily free processing limit|your (?:quota|allowance)|buy|upgrade/i);
+ assert.equal(body.receipt.reason,'ai_capacity_unavailable');
+ assert.equal(body.receipt.provider,'cloudflare-workers-ai');
  assert.equal(body.receipt.status,'failed');
  assert.equal(calls,1,'do not retry an exhausted daily allocation with other paid/free models');
  assert.doesNotMatch(JSON.stringify(body),/password|token|new wallet|sign out|sign in with Cloudflare/i);
