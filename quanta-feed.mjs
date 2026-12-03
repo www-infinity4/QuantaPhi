@@ -1,3 +1,4 @@
+import {mountQuickCardApkBridge} from './quick-card-apk-bridge.mjs?v=20261028-cardbridge2';
 import {ACTIVE_SOURCE_CARDS} from './source-quick-cards.mjs';
 import {suggestFeedSearch} from './quanta-feed-search-assist.mjs';
 import {INFINITY_ACCEPTED_BRANDS} from './infinity-accepted-catalog.mjs';
@@ -268,6 +269,8 @@ function renderDetail(){
  const study=create('section','qf-study');study.append(create('h3','','Investigate with Bubbles'),create('p','','Ask Bubbles to compare the original source with other references, explain the history, and check evidence. It does not have this provider’s private login or account data.'));
  host.append(study);
  const tools=create('div','qf-inline-tool');mountCardTools(tools,card);host.append(tools);
+ host.dataset.quickCardId=card.id;host.dataset.cardTitle=card.name;
+ mountQuickCardApkBridge(host);
  if(card.id==='x-live-spaces'){
   const list=create('section','qf-study');mountSpaceSource(list);host.append(list);
  }

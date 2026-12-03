@@ -1,3 +1,4 @@
+import {mountQuickCardApkBridge} from './quick-card-apk-bridge.mjs?v=20261028-cardbridge2';
 import {createCardArtwork,mountCardTools} from './quanta-card-experience.mjs?v=20261102-cardimages1';
 import {findDiscovery} from './quanta-feed-catalog.mjs';
 import {mountOfficialViewer} from './quanta-official-viewer.mjs';
@@ -323,6 +324,8 @@ function mountDetail(){
  document.title=card.name+' · Infinity Quick Card';
  host.append(el('p','iqc-kind','INFINITY 2026® · SOURCE EXPERIENCE'),createCardArtwork(card),el('h1','',card.name),el('h2','',card.feature));
  const tools=el('div','iqc-tools');mountCardTools(tools,card);host.append(tools);
+ host.dataset.quickCardId=card.id;host.dataset.cardTitle=card.name;
+ mountQuickCardApkBridge(host);
  if(card.id==='chatgpt')mountOfficialViewer(host,card.id);
  if(card.id==='avatar-ai')mountAvatarAiCard(host);
  askAiTools(host,card);

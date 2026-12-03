@@ -4763,8 +4763,33 @@ async function checkForSiteUpdate(){
  }catch{return false}
  finally{siteVersionChecking=false}
 }
+// Resolve to the declared Bubbles card first. For QuantaPhi source, science and
+// discovery cards, fall back only to existing first-party detail pages.
+let detailCardRegistryPromise;
+async function resolveBubblesQuickCard(module,id){
+ const native=module.cards.find(card=>card.id===id);
+ if(native)return native;
+ if(!detailCardRegistryPromise)
+  detailCardRegistryPromise=import('/bubbles-quick-card-registry.mjs?v=20261028-cardview1');
+ const registry=await detailCardRegistryPromise;
+ return registry.resolveQuickCard(id);
+}
 window.QuantaBubbles={
  siteRevision,
+ // Explicit Android card link: resolve ONLY locally registered first-party
+ // cards. No provider cookies, external URL, wallet action or AI prompt.
+ openRegisteredCardFromAndroid:(id)=>{
+  if(!nativeOverlay||typeof id!=='string'||!/^[a-zA-Z0-9_-]{1,90}$/.test(id))return false;
+  status.textContent='Opening registered QuantaPhi card…';
+  void chatCardWorkspace().then(async({module,workspace})=>{
+   const card=await resolveBubblesQuickCard(module,id);
+   if(!card){status.textContent='This Quick Card is not registered in QuantaPhi yet.';return;}
+   const opened=await workspace.open(card,false);
+   if(opened?.message)status.textContent=opened.message;
+  }).catch(()=>{status.textContent='Could not open the Quick Card. Your chat remains available.';});
+  return true; // Accepted for verified local lookup, NOT proof of iframe render.
+ },
+
  sharedMainThread:SHARED_MAIN_THREAD,
  // The native X hides the outer Android window, not this inner WebView.
  // Begin another visually empty chat only after a real owner reopening.
@@ -5046,6 +5071,25 @@ if(!embedded&&typeof setInterval==='function'){
  setInterval(requestAutomaticSiteUpdate,90000);
  // Keep microphone coordination responsive without polling idle memory constantly.
  setInterval(syncOwnerInBackground,3000);
+}
+// A visitor explicitly opened Bubbles from a Quick Card. Only registry cards
+// may load here: URL parameters never authorize tools, publishing, or sign-in.
+if(!embedded){
+ const cardId=new URLSearchParams(location.search).get('sourceCard');
+ if(cardId&&/^[a-zA-Z0-9_-]{1,90}$/.test(cardId)){
+  Promise.resolve().then(async()=>{
+   try{
+    const {module,workspace}=await chatCardWorkspace();
+    const target=await resolveBubblesQuickCard(module,cardId);
+    if(target){
+     const opened=await workspace.open(target,false);
+     if(opened?.message)status.textContent=opened.message;
+    }else status.textContent='This Quick Card is not registered in QuantaPhi yet.';
+   }catch(error){
+    status.textContent='Bubbles opened; this card could not be loaded inside chat.';
+   }
+  });
+ }
 }
 if(embedded){launcher.style.bottom='3px';launcher.style.right='3px'};
 // An embed opens inside a sandboxed iframe; only window dimensions are messaged.
