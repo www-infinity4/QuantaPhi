@@ -2,7 +2,7 @@
 issue: 1966
 project: "Apple II Infinity virtual hardware software workbench"
 state: source_tested
-dot: "🟡"
+dot: "🔵"
 progress_percent: 78
 progress_basis: "All 8 requested review findings repaired and regression-covered; 64/64 focused local Node tests pass. Exact-head GitHub CI, independent review, permitted merge, and separate browser/Android release acceptance remain."
 sessions_spent: 7
@@ -12,22 +12,23 @@ lease_id: null
 fence: null
 lease_expires_at: null
 task_session_id: null
-last_observed_at_utc: "2026-12-03T21:49:29Z"
+last_observed_at_utc: "2026-12-03T21:51:00Z"
 repo: www-infinity4/QuantaPhi
 branch: feat/apple2-infinity-software-1966
-head_sha: afb4e591831c851e154aca552a8ddbff0f36b17b
+head_sha: 3c90739559543faca1618153bf580a0f5d109b23
 pr: "https://github.com/www-infinity4/QuantaPhi/pull/1967"
 tests:
   - "64/64 local Node v22 Apple II tests pass after review repairs; exact-head GitHub CI pending."
 ci:
-  - "Apple II workflow run 47021381067 at pre-fix head afb4e59 concluded action_required with zero jobs; no approval bypass was used. Exact-head post-fix CI is pending."
+  - "Apple II workflow run 47210945626 at source head 3c90739559543faca1618153bf580a0f5d109b23 concluded action_required with zero jobs; get_job_logs found no failed jobs. No approval bypass was used."
+  - "Earlier Apple II run 44660725231 failed with a test SyntaxError; the subsequent f6bec73 head passed 58/58 remotely. This historical failure predates the current fixes."
   - "Dynamic agent run 47210251027 at pre-fix head afb4e59 is still in progress; get_job_logs found zero failed jobs. It is not an Apple II test receipt."
 independent_review: "pending"
 merged: false
 deployed: false
 live_verified: false
-blocker: "Need exact-head CI and independent approval; production and physical Android not verified."
-next_action: "Wait for permitted exact-head Apple II CI, obtain independent source review, then follow separately authorized merge and release gates"
+blocker: "Exact-head Apple II workflow is action_required with zero jobs; no approval bypass. Independent source review and separate production/Android acceptance remain."
+next_action: "Wait for permitted execution of Apple II workflow run 47210945626 on source head 3c90739; then verify the result and independent review"
 ---
 
 # Apple II Infinity · software-only workstation · #1966
@@ -99,11 +100,11 @@ next_action: "Wait for permitted exact-head Apple II CI, obtain independent sour
 
 ## APPLE2-INF-1966-S7 · requested review repairs
 
-- Session observed: 2026-12-03T21:49:29Z. Reused issue #1966 and PR #1967; branch `feat/apple2-infinity-software-1966`; starting committed head `afb4e591831c851e154aca552a8ddbff0f36b17b`. No lease claimed; no merge or deployment attempted.
+- Session observed: 2026-12-03T21:49:29Z. Reused issue #1966 and PR #1967; branch `feat/apple2-infinity-software-1966`; starting committed head `afb4e591831c851e154aca552a8ddbff0f36b17b`. Source fix commit: `3c90739559543faca1618153bf580a0f5d109b23`. No lease claimed; no merge or deployment attempted.
 - Repaired all eight requested findings: 40-column 80STORE/PAGE2 video fetch/write stays in main RAM; odd language-card writes preserve an enabled latch while cancelling prewrite; writes to `$C010` clear the keyboard strobe; NMOS decimal ADC handles `$79+$00+C`, `$90+$01`, and binary-Z/adjusted-NV semantics; DMA restores temporary program bytes; disk mount captures VM/drive/write permissions before awaiting and rejects a replaced VM; NIB conversion handles circular track-boundary prologues/data.
 - Reference review: web-a2e video documentation says 80STORE makes PAGE2 select auxiliary memory while ignoring PAGE2 for 40-column display-page selection; Epple-II NMOS CPU source was checked against the review's low-digit-correction flag rule.
 - Focused regression tests added for all eight findings, including branch-visible N/V flags and 35 rotated full-track round trips. `node --test test/apple2-infinity.test.mjs test/apple2-disk2.test.mjs test/apple2-sector-image.test.mjs`: 64/64 pass on Node v22.23.5. `node --check` on the three changed modules and `git diff --check` pass.
-- GitHub Actions was checked as required: Apple II workflow 47021381067 at the starting head concluded `action_required` with zero jobs; the dynamic run 47210251027 remains in progress with zero failed jobs. These are not test receipts; exact-head Apple II CI for the fixes is pending and no approval gate was bypassed.
+- GitHub Actions was checked as required: exact source-head Apple II workflow 47210945626 concluded `action_required` with zero jobs; `get_job_logs` found no failed jobs. The earlier dynamic run 47210251027 is still in progress at the starting head with zero failed jobs. Neither is a test receipt; no approval gate was bypassed.
 - UI behavior received source-level regression coverage only; no genuine browser, physical hardware/sensor, Android, production deployment, or live-site acceptance is claimed. Prototype remains instruction-level, not cycle-accurate.
 - Progress estimate: 78%; all 8/8 requested source fixes and local regression checks are complete, while exact-head CI, independent review, and all merge/release acceptance gates remain.
-- Next single action: push the source and checkpoint update, then inspect exact-head Apple II CI without bypassing branch protection.
+- Next single action: wait for permitted execution of run 47210945626, then verify its result without bypassing branch protection.
