@@ -834,9 +834,10 @@ export function historicalCartRecall(text){
  const q=String(text||'').slice(0,2500);
  const historical=/\b(?:our|my|old|older|original|previous|historical|legacy)\b/i.test(q);
  const specific=/\b(?:mongoose\.os|c13b0|cardci)\b/i.test(q)&&/\b(?:carts?|scripts?|python|mongoose)\b/i.test(q);
- const explicitLookup=/\b(?:search|google|browse|look\s+up|find\s+online|sources|citations?|latest\s+(?:information|updates)|weather|forecast|temperature|rain|snow|wind|humid|chilly|cold|hot|coat|jacket|umbrella|outside|outdoors|news|headlines|resonan\w*|inductance|capacitance|henr(?:y|ies)|farads?|oscillat\w*|organic\s+comput\w*|benchmark|mcp\s+tools?)\b/i.test(q)||
-  /\b(?:find|fetch|retrieve|check|verify|cite|provide|show|consult|locate|get|read|inspect)\b.{0,100}\b(?:current|latest|recent|online|public|web|sources?|documentation|docs|citations?)\b/i.test(q)||
-  /\b(?:current|latest|recent|online|public|web)\b.{0,60}\b(?:sources?|documentation|docs|citations?)\b/i.test(q);
+ const explicitLookup=/\b(?:search|google|browse|look\s+up|find\s+online|latest\s+(?:information|updates)|weather|forecast|temperature|rain|snow|wind|humid|chilly|cold|hot|coat|jacket|umbrella|outside|outdoors|news|headlines|resonan\w*|inductance|capacitance|henr(?:y|ies)|farads?|oscillat\w*|organic\s+comput\w*|benchmark|mcp\s+tools?)\b/i.test(q)||
+  /\b(?:find|fetch|retrieve|check|verify|cite|provide|show|consult|locate|get|read|inspect|access)\b.{0,100}\b(?:current|latest|recent|online|public|web|sources?|documentation|docs|citations?)\b/i.test(q)||
+  /\b(?:current|latest|recent|online|public|web)\b.{0,60}\b(?:sources?|documentation|docs|citations?)\b/i.test(q)||
+  /\b(?:what|which)\s+(?:(?:current|latest|recent|online|public)\s+)?(?:sources|citations)\b/i.test(q);
  const exactSource=/https?:\/\/|(?:^|\s)[a-z0-9_.-]+\/[a-z0-9_.-]+\/(?:blob|tree)\//i.test(q);
  return historical&&specific&&!explicitLookup&&!exactSource;
 }
