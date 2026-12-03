@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {authorized,publicUrl,validate,tinyfishBroker} from '../workers/continuity-session-coordinator/tinyfish-broker.mjs';
 import {readViaTinyfish} from '../workers/bubbles-tools/tinyfish-client.mjs';
+import coordinator from '../workers/continuity-session-coordinator/worker.mjs';
 const token='a'.repeat(64);
 const req=(body,auth=token)=>new Request('https://coordinator.internal/internal/tinyfish',{
  method:'POST',headers:{'Content-Type':'application/json','X-Tinyfish-Bridge-Token':auth},body:JSON.stringify(body)});
@@ -34,7 +35,10 @@ test('search uses fixed TinyFish host with secret only upstream',async()=>{
  assert.equal(response.status,200);
  assert.equal(output.provider,'TinyFish');
  assert.equal(output.receipt.paidAutomation,false);
- assert.match(seen.url,/^https:\/\/api\.search\.tinyfish\.ai\//);
+ const endpoint=new URL(seen.url);
+ assert.equal(endpoint.origin,'https://api.search.tinyfish.ai');
+ assert.equal(endpoint.pathname,'/');
+ assert.equal(endpoint.searchParams.get('query'),'cast iron');
  assert.equal(seen.options.headers['X-API-Key'],'test-only-secret');
  assert.doesNotMatch(JSON.stringify(output),/test-only-secret/);
 });
@@ -51,4 +55,23 @@ test('Bubbles forwards only to the private coordinator and returns provenance',a
  assert.equal(target,'https://continuity-session-coordinator.internal/internal/tinyfish');
  assert.equal(passed,token);assert.equal(data.output,'Real page text');
  assert.equal(data.receipt.status,'complete');
+});
+test('coordinator keeps registered-card handling and falls back to the authenticated broker for public sources',async()=>{
+ const originalFetch=globalThis.fetch,token='b'.repeat(64),source='https://example.com/public';
+ let upstream;
+ globalThis.fetch=async(url,options)=>{
+  upstream={url:String(url),options};
+  return Response.json({results:[{url:source,text:'Public source text'}]});
+ };
+ try{
+  const response=await coordinator.fetch(req({operation:'fetch',url:source},token),{
+   TINYFISH_BRIDGE_TOKEN:token,TINYFISH_API_KEY:'test-only-secret',
+  });
+  const output=await response.json();
+  assert.equal(response.status,200);
+  assert.equal(upstream.url,'https://api.fetch.tinyfish.ai');
+  assert.deepEqual(JSON.parse(upstream.options.body),{urls:[source]});
+  assert.equal(output.sourceUrl,source);
+  assert.doesNotMatch(JSON.stringify(output),/test-only-secret/);
+ }finally{globalThis.fetch=originalFetch}
 });

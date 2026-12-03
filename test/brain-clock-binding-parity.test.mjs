@@ -18,6 +18,9 @@ test('MODELS points to actual BrainModels entrypoint, wallet retains its product
  assert.equal(field(byName.get('BOT_WALLET'),'service'),'unified-wallet');
  assert.equal(field(byName.get('BOT_WALLET'),'environment'),'production');
  assert.equal(field(byName.get('BOT_WALLET'),'entrypoint'),null);
+ assert.equal(field(byName.get('TINYFISH_BROKER'),'service'),'continuity-session-coordinator');
+ assert.equal(field(byName.get('TINYFISH_BROKER'),'environment'),'production');
+ assert.equal(field(byName.get('TINYFISH_BROKER'),'entrypoint'),null);
 });
 test('incremental worker release preserves deployed binding topology and owner identity',()=>{
  assert.match(config,/^keep_vars\s*=\s*true$/m);

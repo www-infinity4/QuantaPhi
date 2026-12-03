@@ -30,7 +30,7 @@ binding = "BROWSER"
 binding = "PUBLIC_X"
 service = "bubbles-public-x"
 
-# TinyFish public read broker. API key stays only on continuity-session-coordinator.
+# Preserve the existing broker binding; its API key stays only on the coordinator.
 [[services]]
 binding = "TINYFISH_BROKER"
 service = "continuity-session-coordinator"
