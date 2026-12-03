@@ -26,14 +26,20 @@
    * @returns {{added:string[],removed:string[]}}
    */
   function track() {
-    if (typeof localStorage === 'undefined') return { added: [], removed: [] };
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (!raw) return { added: [], removed: [] };
-    const log = JSON.parse(raw);
-    if (!Array.isArray(log) || log.length < 2) return { added: [], removed: [] };
-    const prev = log[log.length - 2].transcript || '';
-    const curr = log[log.length - 1].transcript || '';
-    return computeDelta(prev, curr);
+    try {
+      if (typeof localStorage === 'undefined') return { added: [], removed: [] };
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return { added: [], removed: [] };
+      const log = JSON.parse(raw);
+      if (!Array.isArray(log) || log.length < 2) return { added: [], removed: [] };
+      const prev = log[log.length - 2];
+      const curr = log[log.length - 1];
+      if (!prev || !curr || typeof prev.transcript !== 'string' ||
+          typeof curr.transcript !== 'string') return { added: [], removed: [] };
+      return computeDelta(prev.transcript, curr.transcript);
+    } catch (error) {
+      return { added: [], removed: [] };
+    }
   }
 
   // Export for Node environments.

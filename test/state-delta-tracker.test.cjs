@@ -32,3 +32,32 @@ test('track computes delta from stored log', () => {
   assert.deepStrictEqual(delta.added, ['old']);
   assert.deepStrictEqual(delta.removed, ['new']);
 });
+
+test('track returns an empty delta for corrupt JSON and invalid log entries', () => {
+  global.localStorage = createMockStorage();
+  for (const raw of [
+    '{broken', 'null', '{}', '[]', '[{}]',
+    '[null,{"transcript":"new"}]',
+    '[{"transcript":"old"},null]',
+    '[{"transcript":42},{"transcript":"new"}]',
+    '[{"transcript":"old"},{"transcript":{}}]'
+  ]) {
+    localStorage.setItem('bubblesSnifferLog', raw);
+    assert.deepStrictEqual(track(), { added: [], removed: [] }, raw);
+  }
+  delete global.localStorage;
+});
+
+test('track returns an empty delta when storage is unavailable', () => {
+  delete global.localStorage;
+  assert.deepStrictEqual(track(), { added: [], removed: [] });
+  Object.defineProperty(global, 'localStorage', {
+    configurable: true,
+    get() { throw new Error('denied'); }
+  });
+  assert.deepStrictEqual(track(), { added: [], removed: [] });
+  delete global.localStorage;
+  global.localStorage = { getItem() { throw new Error('denied'); } };
+  assert.deepStrictEqual(track(), { added: [], removed: [] });
+  delete global.localStorage;
+});
