@@ -59,6 +59,14 @@ def check_runtime(old,new):
         require(a["script"].get(k)==b["script"].get(k),"Worker handler mismatch")
 def gh(path):
     return json.loads(subprocess.check_output(["gh","api","repos/www-infinity4/QuantaPhi/"+path],cwd=ROOT,text=True))
+def check_stage_receipt(receipt):
+    require(receipt.get("stageVersionVerified") is True and receipt.get("productionUnchanged") is True
+        and receipt.get("stageUploadAttempted") is True and receipt.get("canaryPromoted") is False
+        and receipt.get("githubSha")==SOURCE["infinity-brain-clock"]
+        and receipt.get("stagedVersionId")==TARGETS["infinity-brain-clock"]
+        and receipt.get("previousActiveVersionId")==next(iter(BASELINES["infinity-brain-clock"][1]))
+        and receipt.get("productionDeploymentId")==BASELINES["infinity-brain-clock"][0],
+        "Exact verified Brain staging artifact missing or mismatched")
 def source_checks():
     for number,head,merge in [
         (2201,SOURCE["unified-wallet"],SOURCE["bubbles-tools"]),
@@ -71,6 +79,14 @@ def source_checks():
         require(runs and checks.get("total_count")==len(runs) and all(r.get("head_sha")==head and r.get("status")=="completed" and r.get("conclusion") in ("success","neutral","skipped") for r in runs),"Reviewed source CI incomplete")
     run=gh("actions/runs/47050778355")
     require(run.get("head_sha")==SOURCE["infinity-brain-clock"] and run.get("conclusion")=="success","Brain staging receipt missing")
+    import tempfile
+    with tempfile.TemporaryDirectory(prefix="wallet-stage-receipt-") as tmp:
+        subprocess.run(["gh","run","download","47050778355","--repo","www-infinity4/QuantaPhi","--name","brain-clock-staging-verification","--dir",tmp],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
+        receipt=Path(tmp)/"brain-clock-staged-version.json"
+        require(receipt.is_file() and receipt.stat().st_size<65536,"Exact staging artifact missing")
+        check_stage_receipt(json.loads(receipt.read_text()))
+    homepage=gh("pulls/2211")
+    require(homepage.get("merged") is True,"Merge homepage wallet reader PR #2211 and verify publication before settlement")
     for name,sha in SOURCE.items():
         subprocess.run(["git","diff","--exit-code",sha,"HEAD","--",*deployment.modules(deployment.ENTRIES[name])],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
     deployment.require_browser_release()
