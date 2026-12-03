@@ -1,4 +1,10 @@
-/* Shared actions for QuantaPhi quick cards. Client actions must never imply a wallet payout or runner receipt. */
+import {cardProvider,quickCardManifest} from './quanta-card-provider.mjs?v=20261031-heritage-signin1';
+import {mountXComposer} from './quanta-x-composer.mjs';
+import {FEED_STORAGE_KEY,cleanFeedState,commitFollowing} from './quanta-feed-rank.mjs';
+import {mountTinyFishCardReader} from './tinyfish-card-reader.mjs';
+import {openQuickCardPreview,safeLocalCardUrl,safePreviewImage} from './quick-card-preview.mjs';
+import {currentSpotlightCreative,spotlightCardDestination} from './card-spotlight-creative.mjs';
+/* Shared actions for QuantaPhi quick cards. No browser sign-in implies API permission. */
 const STORE_STARS='quantaPhiCardStarsV1';
 const STORE_COLLECT='quantaPhiCollected';
 const STORE_DRAFT='quantaPhiBuildDraftV1';
@@ -11,18 +17,48 @@ function route(card){
  if(card.id&&card.origin==='discovery')return '/quanta-feed-card.html?card='+encodeURIComponent(card.id);
  return location.pathname+location.search;
 }
-function previewUrl(card){return new URL(route(card),location.origin).href}
+function previewUrl(card,origin=location.origin){return new URL(route(card),origin).href}
+export function sharePreviewUrl(card,host,{origin=location.origin}={}){
+ // Crawler-rendered card-specific metadata; the destination remains the real
+ // interactive card, not an external site or a generic homepage banner.
+ const creative=currentSpotlightCreative(host?.closest('article'),card);
+ const target=spotlightCardDestination(previewUrl(card,origin),creative,origin),u=new URL('/q-share',origin);
+ const name=String(creative?.title||card.name||card.title||card.id||'QuantaPhi Quick Card').slice(0,160);
+ u.searchParams.set('kind','quick-card');
+ u.searchParams.set('title',name);
+ u.searchParams.set('text',String(creative?(creative.description||'Explore '+name+' from '+new URL(creative.url).hostname+' on QuantaPhi.'):card.shareDescription||card.feature||card.description||card.study||card.details||('Open the '+name+' interactive Quick Card.')).replace(/\s+/g,' ').slice(0,420));
+ u.searchParams.set('dest',target);
+ let visual=creative?.image||card.shareImage||card.ogImage||card.previewImage||card.poster||card.image||card.imageUrl||card.mediaSrc||'';
+ if(!visual){
+   const picture=host?.closest('article')?.querySelector('img');
+   visual=picture?.currentSrc||picture?.src||'';
+ }
+ const image=safePreviewImage(visual,origin+'/');if(image)u.searchParams.set('image',image);
+ return u.href;
+}
 function notify(host,s){host.textContent=s}
-export function mountCardActions(host,card){
+export function mountCardActions(host,card,options={}){
  if(!host||!card)return;
  const id=String(card.id||'').replace(/[^a-z0-9-]/g,'').slice(0,90);
  if(!id)return;
  const name=String(card.name||card.title||id).slice(0,160);
- const bar=element('section','qca-toolbar');bar.dataset.cardActions=id;bar.setAttribute('aria-label',name+' card actions');
+ const provider=cardProvider(card),manifest=quickCardManifest(card);
+ const bar=element('section','qca-toolbar');bar.dataset.cardActions=id;bar.dataset.cardCapabilities=JSON.stringify(manifest);bar.setAttribute('aria-label',name+' card actions');
  const controls=element('div','qca-controls'),status=element('p','qca-status','');
  status.setAttribute('role','status');status.setAttribute('aria-live','polite');
- const b=(label,fn)=>{const n=element('button','qca-button',label);n.type='button';n.addEventListener('click',fn);controls.append(n);return n};
- const stars=read(STORE_STARS,{}),key='quick-card|'+id;
+ const b=(label,fn,action)=>{const n=element('button','qca-button',label);n.type='button';if(action)n.dataset.action=action;n.addEventListener('click',fn);controls.append(n);return n};
+ const key='quick-card|'+id,followId=id.slice(0,70);
+ if(options.showFollow!==false){
+  const followed=()=>cleanFeedState(read(FEED_STORAGE_KEY,{})).following.includes(followId);
+  const follow=b(followed()?'✓ Following':'+ Follow',()=>{
+   const saved=commitFollowing(localStorage,followId);
+   if(!saved.ok)return notify(status,'Could not save or confirm Follow on this device.');
+   const yes=saved.followed;
+   follow.textContent=yes?'✓ Following':'+ Follow';follow.setAttribute('aria-pressed',String(yes));
+   notify(status,yes?'Following saved on this device.':'Unfollowed on this device.');
+   window.dispatchEvent(new CustomEvent('quantaphi:feed-updated',{detail:{origin:'card-actions',id:followId}}));
+  },'follow');follow.setAttribute('aria-pressed',String(followed()));
+ }
  const starred=()=>Boolean(read(STORE_STARS,{})[id]);
  const star=b(starred()?'★ Starred':'☆ Star',()=>{
   const next={...read(STORE_STARS,{})};
@@ -32,7 +68,7 @@ export function mountCardActions(host,card){
   star.setAttribute('aria-pressed',String(Boolean(next[id])));
   notify(status,next[id]?'Star saved on this device.':'Star removed on this device.');
   window.dispatchEvent(new CustomEvent('quantaphi:card-star',{detail:{id,starred:Boolean(next[id])}}));
- });star.setAttribute('aria-pressed',String(starred()));
+ },'star');star.setAttribute('aria-pressed',String(starred()));
  const collected=()=>{const items=read(STORE_COLLECT,[]);return Array.isArray(items)&&items.some(x=>x?.key===key)};
  const collect=b(collected()?'✓ Collected':'+ Collect',()=>{
   if(collected())return notify(status,'Already in your local collection.');
@@ -41,19 +77,51 @@ export function mountCardActions(host,card){
    sourceUrl:String(card.featureUrl||card.official||card.url||previewUrl(card)),
    cardUrl:previewUrl(card),collectedAt:new Date().toISOString()};
   if(!write(STORE_COLLECT,[...items,item]))return notify(status,'Could not save collection on this device.');
-  collect.textContent='✓ Collected';
+  collect.textContent='✓ Collected';collect.setAttribute('aria-pressed','true');
   window.dispatchEvent(new CustomEvent('quantaphi:collected',{detail:item}));
   notify(status,'Collected on this device. Cloud sync and coin rewards are not confirmed.');
- });
+ },'collect');collect.setAttribute('aria-pressed',String(collected()));
+ // Every public, embeddable card gets the same professional in-site preview.
+ // The modal contains the original live controls, not screenshots posing as actions.
+ if(options.showPreview!==false&&!new URLSearchParams(location.search).has('preview') && safeLocalCardUrl(previewUrl(card),location.origin+'/')){
+  b('◫ Preview',()=>{
+   const creative=currentSpotlightCreative(host?.closest('article'),card);
+   const ok=openQuickCardPreview({url:spotlightCardDestination(previewUrl(card),creative,location.origin),title:creative?.title||name,
+    description:creative?.description||card.shareDescription||card.description||card.feature||card.study||'',
+    image:creative?.image||card.shareImage||card.image||card.poster||card.mediaSrc||'',
+    official:creative?.url||card.official||card.website||'',
+    previewMode:card.previewMode});
+   if(!ok)notify(status,'This card uses its original full-page viewer.');
+  },'preview');
+ }
  b('↗ Share',async()=>{
-  const url=previewUrl(card);
+  const url=sharePreviewUrl(card,host);
+  const sharedName=new URL(url).searchParams.get('title')||name;
   try{
-   if(navigator.share){await navigator.share({title:name,text:'Explore the '+name+' interactive Quick Card on QuantaPhi',url});notify(status,'Share sheet opened.');return}
+   if(navigator.share){await navigator.share({title:sharedName,text:'Explore the '+sharedName+' interactive Quick Card on QuantaPhi',url});notify(status,'Share sheet opened.');return}
    if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(url);notify(status,'Quick Card link copied.');return}
   }catch(error){if(error?.name==='AbortError')return notify(status,'Share cancelled.');}
   const field=element('input','qca-copy');field.value=url;field.readOnly=true;field.setAttribute('aria-label','Copy card link');bar.append(field);field.focus();field.select();
   notify(status,'Select and copy this Quick Card link.');
- });
+ },'share');
+ if(provider){
+  const signin=element('a','qca-button qca-signin',provider.hasDedicatedSignin?'Sign in with '+provider.name:'Open '+provider.name+' to sign in');
+  signin.href=provider.signin;signin.target='_blank';signin.rel='noopener noreferrer';
+  signin.setAttribute('aria-label','Open the real '+provider.name+' sign-in on its official site');
+  signin.addEventListener('click',()=>notify(status,provider.name+' sign-in opens at the original site. This does not connect an account to Bubbles.'));
+  controls.append(signin);
+  if(provider.connector){
+   const connect=element('a','qca-button qca-connect','Connect to Bubbles');
+   connect.href='/bubbles-accounts.html';connect.setAttribute('aria-label','Manage '+provider.name+' permissions in Bubbles');
+   controls.append(connect);
+  }
+  if(provider.compose&&provider.id!=='x'){
+   const compose=element('a','qca-button qca-compose','Write on '+provider.name);
+   compose.href=provider.compose;compose.target='_blank';compose.rel='noopener noreferrer';
+   compose.setAttribute('aria-label','Compose directly on '+provider.name+' with your own account');
+   controls.append(compose);
+  }
+ }
  b('+1 Build',()=>{
   const request='Build one improvement for the '+name+' QuantaPhi Quick Card. Preserve original graphics and functional controls; use real verified provider sources. Card: '+previewUrl(card)+'. Keep Star, Collect, Share, +1 Build and Quick Search. Verify build results and receipts before marking complete.';
   const builder=document.getElementById('robotDirectionsInput');
@@ -63,20 +131,13 @@ export function mountCardActions(host,card){
    notify(status,'Build instructions entered. Submit through Bubbles to start the job.');return;
   }
   try{sessionStorage.setItem(STORE_DRAFT,request);location.assign('/#robotDirectionsInput')}catch{notify(status,'Build draft could not be opened.')}
- });
- const search=element('form','qca-search'),q=element('input','qca-search-input');
- q.type='search';q.placeholder='Quick search '+name+'…';q.required=true;q.maxLength=180;q.setAttribute('aria-label','Find within '+name+' card');
- const submit=element('button','qca-button qca-search-submit','⌕ Quick Search');submit.type='submit';
- search.append(q,submit);search.addEventListener('submit',event=>{
-  event.preventDefault();const value=q.value.trim();if(!value)return;
-  const destination='/infinity-search-results.html?'+new URLSearchParams({engine:'google',q:name+' '+value});
-  if(typeof window.QuantaOpenSite==='function'){
-   const a=element('a');a.href=destination;a.dataset.siteUrl=destination;a.dataset.siteTitle=name+' · Quick Search';
-   try{window.QuantaOpenSite(a);return}catch{}
-  }
-  location.assign(destination);
- });
- bar.append(controls,search,status);host.append(bar);return bar;
+ },'build');
+ // The shared reader returns actual website content in this card.
+ // Account sign-in remains on the original provider until a session is connected.
+ let original=null;
+ try{const u=new URL(card.official||card.website||card.url||'');if(u.protocol==='https:'&&!u.username&&!u.password)original=u.href}catch{}
+ if(original&&options.showOriginal!==false){const open=element('a','qca-button qca-source','↗ Open original website');open.href=original;open.target='_blank';open.rel='noopener noreferrer';controls.append(open)}
+ bar.append(controls);if(provider?.id==='x')mountXComposer(bar);if(options.websiteReader!==false&&options.showSearch!==false)mountTinyFishCardReader(bar,card);bar.append(status);host.append(bar);return bar;
 }
 function restoreDraft(){
  let request;try{request=sessionStorage.getItem(STORE_DRAFT)}catch{return}
