@@ -1,0 +1,1560 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - button "Open menu" [ref=e4] [cursor=pointer]: ☰
+      - heading "Quantaφ" [level=1] [ref=e5]
+      - button "Start a new search" [ref=e6] [cursor=pointer]: ＋ New Search
+      - button "Enroll" [ref=e7] [cursor=pointer]
+      - generic [ref=e8]:
+        - 'button "Infinity: 0" [ref=e9] [cursor=pointer]'
+        - 'button "Quants: 0" [ref=e10] [cursor=pointer]'
+        - button "Open unified wallet" [ref=e11] [cursor=pointer]:
+          - generic [ref=e12]: Wallet
+          - generic [ref=e13]: ⭐
+          - strong [ref=e14]: "0"
+          - generic [ref=e15]: 0/10
+    - search "QuantaPhi search" [ref=e16]:
+      - searchbox "Search anything" [ref=e17]
+      - button "Search" [ref=e18] [cursor=pointer]
+    - region "QuantaPhi entrance music" [ref=e19]:
+      - paragraph [ref=e20]: Nirvana · Come As You Are
+      - iframe [ref=e21]:
+        
+      - paragraph [ref=e22]:
+        - text: Use the video’s play/pause control. If your browser blocks autoplay with sound, tap Play.
+        - link "Official video ↗" [ref=e23] [cursor=pointer]:
+          - /url: https://www.youtube.com/watch?v=vabnZ9-ex7o
+    - region "News Phi articles and latest headlines" [ref=e24]:
+      - paragraph [ref=e25]: NEWS PHI · ORIGINAL REPORTING
+      - paragraph [ref=e26]:
+        - text: Read the newest complete original reports, plus continuously updated source-backed news. Older editions are preserved in the archive.
+        - link "Open News Phi's current newsroom →" [ref=e27] [cursor=pointer]:
+          - /url: /newsroom/index.html
+    - group "Cloudflare recorded website traffic; expand for counting details" [ref=e28]:
+      - generic "Site traffic 4,501,203 requests 1,042,952 views" [ref=e29] [cursor=pointer]:
+        - generic [ref=e30]: Site traffic
+        - generic [ref=e31]:
+          - strong [ref=e32]: 4,501,203
+          - text: requests
+        - generic [ref=e33]:
+          - strong [ref=e34]: 1,042,952
+          - text: views
+        - generic [ref=e35]: Details
+    - complementary "Infinity Radio quick player" [ref=e36]:
+      - button "Play Infinity Radio" [disabled] [ref=e37]: ▶
+      - button "Next Infinity Radio song" [disabled] [ref=e38]: ⏭
+      - generic [ref=e39]:
+        - strong [ref=e40]: ∞ Infinity Radio
+        - status [ref=e41]: Song catalog unavailable · open Full station
+      - link "Full station ↗" [ref=e42] [cursor=pointer]:
+        - /url: /infinity-radio/
+      - search "Search and listen inside Infinity Radio" [ref=e43]:
+        - searchbox "Song or artist" [ref=e44]
+        - button "Search & Listen" [ref=e45] [cursor=pointer]
+    - status
+    - region "Interactive Oracle widget viewer" [ref=e46]:
+      - tablist "Choose card direction" [ref=e47]:
+        - tab "Public" [selected] [ref=e48] [cursor=pointer]
+        - tab "For You" [ref=e49] [cursor=pointer]
+        - tab "Following" [ref=e50] [cursor=pointer]
+      - generic [ref=e51]:
+        - generic [ref=e52]: Choose a carousel
+        - combobox "Choose one Oracle carousel category" [ref=e53]:
+          - option "All Quick Cards" [selected]
+          - option "Restaurants & food"
+          - option "Shopping & brands"
+          - option "Business & finance"
+          - option "Sports · Follow teams"
+          - option "News & civic updates"
+          - option "Movies & TV"
+          - option "Infinity Radio & music"
+          - option "Developers & AI"
+          - option "Travel & places"
+          - option "Science & learning"
+          - option "Healthcare · opt-in"
+          - option "21+ · opt-in"
+        - button "Hide this exact card from discovery" [ref=e54] [cursor=pointer]: Not for me
+      - group "Quickly open another type of card" [ref=e55]:
+        - button "∞ Brands" [ref=e56] [cursor=pointer]
+        - button "↗ Websites & sports" [ref=e57] [cursor=pointer]
+        - button "✦ Originals" [ref=e58] [cursor=pointer]
+      - group "Flip interactive widgets" [ref=e59]:
+        - button "Previous card" [ref=e60] [cursor=pointer]: ‹
+        - strong [ref=e61]: Starrett · Interactive
+        - button "Next card" [ref=e62] [cursor=pointer]: ›
+      - generic [ref=e63]:
+        - status [ref=e64]: "Next card: AbbeCAdventures · What I Eat in a Day | Tracking Calories | Weight Loss · Interactive · 310 more cards remain this round"
+        - group "Open selected medicine cabinet Quick Cards" [ref=e65]:
+          - button "Blue Star Ointment" [ref=e66] [cursor=pointer]
+          - button "Neosporin Original" [ref=e67] [cursor=pointer]
+      - generic [ref=e68]:
+        - article [ref=e70]:
+          - generic [ref=e71]:
+            - generic [ref=e72]: ∞ Infinity accepted
+            - generic [ref=e73]: Infrastructure & Physical Tools
+          - generic [ref=e74]:
+            - heading "Starrett" [level=2] [ref=e75]
+            - paragraph [ref=e76]: Micrometers, calipers, height gages and precision measuring tools.
+          - generic [ref=e78]: Website image unavailable · open original source
+          - generic [ref=e79]:
+            - region "Starrett website actions" [ref=e80]:
+              - generic [ref=e81]:
+                - button "Thread gages on Starrett" [ref=e82] [cursor=pointer]: Thread gages
+                - button "Saw blades on Starrett" [ref=e83] [cursor=pointer]: Saw blades
+            - region "Starrett card actions" [ref=e85]:
+              - generic [ref=e86]:
+                - button "+ Follow" [ref=e87] [cursor=pointer]
+                - button "☆ Star" [ref=e88] [cursor=pointer]
+                - button "+ Collect" [ref=e89] [cursor=pointer]
+                - button "↗ Share" [ref=e90] [cursor=pointer]
+                - button "+1 Build" [ref=e91] [cursor=pointer]
+            - group [ref=e92]:
+              - generic "Website & product information" [ref=e93] [cursor=pointer]
+        - paragraph [ref=e94]: Related source cards · ShopPhi
+        - complementary "Related offers, positions one through three" [ref=e95]:
+          - 'link "Open related card: Technivorm Moccamaster" [ref=e96] [cursor=pointer]':
+            - /url: https://quantaphi.org/?card=source-durable-technivorm-moccamaster
+            - generic [ref=e97]: INDEPENDENT SOURCE CARD
+            - generic [ref=e98]:
+              - generic [ref=e99]: Technivorm Moccamaster
+              - generic [ref=e100]: Source image unavailable · open the card
+            - generic [ref=e101]: Technivorm Moccamaster
+            - generic [ref=e102]: Open original offer
+          - 'link "Open related card: Zojirushi" [ref=e103] [cursor=pointer]':
+            - /url: https://quantaphi.org/?card=source-durable-zojirushi
+            - generic [ref=e104]: INDEPENDENT SOURCE CARD
+            - generic [ref=e105]:
+              - generic [ref=e106]: Zojirushi
+              - generic [ref=e107]: Source image unavailable · open the card
+            - generic [ref=e108]: Zojirushi
+            - generic [ref=e109]: Open original offer
+      - navigation "Browse larger companion cards" [ref=e110]:
+        - button "‹ Previous" [disabled] [ref=e111]
+        - generic [ref=e112]: 1–2 of 6
+        - button "Next ›" [ref=e113] [cursor=pointer]
+        - button "Pause automatic companion card rotation" [ref=e114] [cursor=pointer]: Pause rotation
+      - status [ref=e115]: 6 related, working card links · 0 verified sponsored offers · 6 independent source cards.
+      - group [ref=e116]:
+        - generic "Choose a real interactive card" [ref=e117] [cursor=pointer]
+        - option "Choose a card…"
+        - option "ZEUS 6.2 · Coliseum Group Builder"
+        - option "Channellock · Interactive"
+        - option "Wright Tool · Interactive"
+        - option "Estwing · Interactive"
+        - option "Knipex · Interactive"
+        - option "Wera · Interactive"
+        - option "Wiha · Interactive"
+        - option "PB Swiss Tools · Interactive"
+        - option "Snap-on · Interactive"
+        - option "Lie-Nielsen · Interactive"
+        - option "Starrett · Interactive" [selected]
+        - option "Mitutoyo · Interactive"
+        - option "Leatherman · Interactive"
+        - option "Victorinox · Interactive"
+        - option "Stabila · Interactive"
+        - option "Klein Tools · Interactive"
+        - option "Lodge Cast Iron · Interactive"
+        - option "Le Creuset · Interactive"
+        - option "Smithey Ironware · Interactive"
+        - option "All-Clad · Interactive"
+        - option "Fissler · Interactive"
+        - option "Zojirushi · Interactive"
+        - option "Vitamix · Interactive"
+        - option "Ankarsrum · Interactive"
+        - option "Bialetti · Interactive"
+        - option "Technivorm Moccamaster · Interactive"
+        - option "Rada Cutlery · Interactive"
+        - option "Wüsthof · Interactive"
+        - option "Zwilling J.A. Henckels · Interactive"
+        - option "Mauviel · Interactive"
+        - option "Framework Computers · Interactive"
+        - option "Fairphone · Interactive"
+        - option "System76 · Interactive"
+        - option "Pine64 · Interactive"
+        - option "MNT Research · Interactive"
+        - option "ThinkPad (Classic/T-Series) · Interactive"
+        - option "Noctua · Interactive"
+        - option "Seasonic · Interactive"
+        - option "iFixit · Interactive"
+        - option "Sony (Professional/Pro-Audio) · Interactive"
+        - option "Sennheiser (Studio Monitor Series) · Interactive"
+        - option "Beyerdynamic · Interactive"
+        - option "Audio-Technica (Studio Line) · Interactive"
+        - option "Genelec · Interactive"
+        - option "Miele · Interactive"
+        - option "Speed Queen · Interactive"
+        - option "Henry / Numatic · Interactive"
+        - option "Leica Camera (M-Series) · Interactive"
+        - option "Garmin (Handheld GPS/Mariner) · Interactive"
+        - option "Fujitsu (Fi-Series Scanners) · Interactive"
+        - option "Brother (Monochrome Laser Printers) · Interactive"
+        - option "Texas Instruments (Graphing Calculators) · Interactive"
+        - option "Casio (G-Shock/Classic Line) · Interactive"
+        - option "Seiko (Mechanical/Automatic) · Interactive"
+        - option "Rolex · Interactive"
+        - option "Patek Philippe · Interactive"
+        - option "Pelican Cases · Interactive"
+        - option "Nanuk · Interactive"
+        - option "Zippo · Interactive"
+        - option "Ronson · Interactive"
+        - option "Maglite · Interactive"
+        - option "SureFire · Interactive"
+        - option "Toyota (Land Cruiser/Hilux Industrial Platforms) · Interactive"
+        - option "Chris King · Interactive"
+        - option "Shimano (Deore XT/XTR Mechanical) · Interactive"
+        - option "Phil Wood · Interactive"
+        - option "Ortlieb · Interactive"
+        - option "Ram Mounts · Interactive"
+        - option "Maclaren · Interactive"
+        - option "Peak Design · Interactive"
+        - option "Anchor Hocking · Interactive"
+        - option "Thule · Interactive"
+        - option "Patagonia · Interactive"
+        - option "Osprey · Interactive"
+        - option "Darn Tough · Interactive"
+        - option "Filson · Interactive"
+        - option "Barbour · Interactive"
+        - option "Arc'teryx (Alpha/Beta Hard Shell Lines) · Interactive"
+        - option "Mystery Ranch · Interactive"
+        - option "Goruck · Interactive"
+        - option "Red Wing Shoes · Interactive"
+        - option "Danner Boots · Interactive"
+        - option "Schott NYC · Interactive"
+        - option "Nicks Boots · Interactive"
+        - option "White's Boots · Interactive"
+        - option "Fjällräven · Interactive"
+        - option "Duluth Trading Co. · Interactive"
+        - option "Hilleberg · Interactive"
+        - option "Snow Peak · Interactive"
+        - option "Stanley · Interactive"
+        - option "Klean Kanteen · Interactive"
+        - option "Hydro Flask · Interactive"
+        - option "Therm-a-Rest · Interactive"
+        - option "MSR (Mountain Safety Research) · Interactive"
+        - option "Coleman (Classic Camp Stoves) · Interactive"
+        - option "Primus · Interactive"
+        - option "Cascade Designs · Interactive"
+        - option "Montblanc · Interactive"
+        - option "Lamy · Interactive"
+        - option "Fisher Space Pen · Interactive"
+        - option "Saddleback Leather · Interactive"
+        - option "Tanner Goods · Interactive"
+        - option "Fox Umbrellas · Interactive"
+        - option "Kaweco · Interactive"
+        - option "S.T. Dupont · Interactive"
+        - option "Duluth Pack · Interactive"
+        - option "Swaine Adeney Brigg · Interactive"
+        - option "Herman Miller (Aeron/Eames Line) · Interactive"
+        - option "Steelcase · Interactive"
+        - option "USM Modular Furniture · Interactive"
+        - option "Vitsœ · Interactive"
+        - option "Artek · Interactive"
+        - option "Carl Hansen & Søn · Interactive"
+        - option "Knoll · Interactive"
+        - option "Fritz Hansen · Interactive"
+        - option "Thonet · Interactive"
+        - option "Emeco · Interactive"
+        - option "Media Star · Fred’s Spaces · Play show"
+        - option "ZEUS 6.2 · Coliseum Group Builder"
+        - option "Walmart · Pizza and grocery picks"
+        - option "Find a name, website or StarMaker song"
+        - option "Bubbles · Identity & Documents"
+        - option "Home Access · Housing with disability income"
+        - option "Pixie Stories · Read and explore"
+        - option "NBA · Trending matchups"
+        - option "MLB · Scores"
+        - option "Media · Trending searches"
+        - option "Read an original story"
+        - option "Infinity TV Guide"
+        - option "CNN CNBC NASA PBS · Quant Movies"
+        - option "StarQuest · Infinity TV"
+        - option "Omni TV · Channel remote"
+        - option "Chiller · Classic suspense TV"
+        - option "Shop LC · Live shopping TV"
+        - option "KYOU · FOX 15.1 · Iowa"
+        - option "LiveNOW from FOX · Live news"
+        - option "Write a story"
+        - option "Create images and video"
+        - option "X · Twitter Quick Card"
+        - option "Explore X Spaces"
+        - option "Explore radio shows"
+        - option "Hear featured episodes"
+        - option "Browse ASTEROID RADIO Spaces"
+        - option "Explore ideas"
+        - option "Build a group story"
+        - option "Listen and research"
+        - option "Infinity Wireless · Bubbles build order"
+        - option "Thanksgiving & Christmas · Browse and build"
+        - option "National Business Directory · Explore"
+        - option "Discover products"
+        - option "Steve Miller · Book of Dreams"
+        - option "Classic Rock · Official music and releases"
+        - option "Explore what is trending"
+        - option "Termux · Interactive App"
+        - option "Firefox for Android · Interactive App"
+        - option "VLC for Android · Interactive App"
+        - option "Signal · Interactive App"
+        - option "F-Droid · Interactive App"
+        - option "KDE Connect · Interactive App"
+        - option "VAMWorld · Interactive"
+        - option "PCGS CoinFacts · Interactive"
+        - option "NGC Coin Explorer · Interactive"
+        - option "Heritage Auctions · Interactive"
+        - option "Topps · Interactive"
+        - option "Beckett · Interactive"
+        - option "Christie’s · Interactive"
+        - option "Morrison Hotel Gallery · Interactive"
+        - option "Rolling Stone · Interactive"
+        - option "Coin World · Interactive"
+        - option "COINage · Interactive"
+        - option "Shop LC · Premium · Interactive"
+        - option "SONIC · Interactive"
+        - option "Burger King · Interactive"
+        - option "McDonald’s · Interactive"
+        - option "Sam’s No. 3 · Downtown · Interactive"
+        - option "Work & Class · RiNo · Interactive"
+        - option "Major Tom · RiNo · Interactive"
+        - option "Steuben’s Uptown · Interactive"
+        - option "The Hampton Social · Denver · Interactive"
+        - option "Rhein Haus · Denver · Interactive"
+        - option "Atomic Cowboy · Colfax · Interactive"
+        - option "Casa Bonita · Lakewood · Interactive"
+        - option "Library of Congress · Interactive"
+        - option "NASA Image Library · Interactive"
+        - option "Infinity Restaurant Directory · Interactive"
+        - option "Infinity Attractions Directory · Interactive"
+        - option "U.S. Mint · Denver Gift Shop · Interactive"
+        - option "Hammond’s Candies · Factory Store · Interactive"
+        - option "Enstrom Candies · Cherry Creek · Interactive"
+        - option "Pacific Mercantile Company · Interactive"
+        - option "Chicago Food Depot · Lakewood · Interactive"
+        - option "Arash International Market · Aurora · Interactive"
+        - option "Denver Central Market · RiNo · Interactive"
+        - option "Crater of Diamonds State Park · Interactive"
+        - option "National Mining Hall of Fame and Museum · Interactive"
+        - option "Gem Mountain Sapphire Mine · Interactive"
+        - option "Western Museum of Mining & Industry · Interactive"
+        - option "Last Chance Mine · Interactive"
+        - option "Mines Museum of Earth Science · Interactive"
+        - option "Art studios · discover museum originals · Interactive"
+        - option "Pepe Jeans · Iconic Brooke · Low-Rise Slim Fit · Interactive"
+        - option "Pepe Jeans · Vapour · Dark Blue Tapered Jeans · Interactive"
+        - option "GUESS JEANS · G11 · River Light Vintage Wash · Interactive"
+        - option "GUESS JEANS · G11 · Heritage Dark Wash · Interactive"
+        - option "Levi’s · 501® Original Fit · Dark Wash · Interactive"
+        - option "Levi’s · 501® Original Fit · Medium Wash · Interactive"
+        - option "Carhartt · Dearborn Relaxed · Heavyweight Pocket Tee · Black · Interactive"
+        - option "Levi’s · Women’s 501® Original Fit · Light Wash · Interactive"
+        - option "Levi’s · Women’s 501® Original Fit · Medium Wash · Interactive"
+        - option "Oakley · Holbrook™ · Matte Black · Prizm Black Polarized · Interactive"
+        - option "Google · Interactive"
+        - option "YouTube · Interactive"
+        - option "Facebook · Interactive"
+        - option "Instagram · Interactive"
+        - option "ChatGPT · Interactive"
+        - option "Avatar AI · Interactive"
+        - option "Google Gemini · Interactive"
+        - option "Anthropic Claude · Interactive"
+        - option "GitHub Copilot · Interactive"
+        - option "Microsoft AI · Bubbles Builder · Interactive"
+        - option "X / Grok · Interactive"
+        - option "Reddit · Interactive"
+        - option "TikTok · Interactive"
+        - option "WhatsApp · Interactive"
+        - option "Bing · Interactive"
+        - option "Yahoo News · Interactive"
+        - option "CNN · Interactive"
+        - option "FOX One · Interactive"
+        - option "FOX One · Live News · Interactive"
+        - option "Fox News · Interactive"
+        - option "TV Guide · Interactive"
+        - option "StarMaker · Interactive"
+        - option "Harley-Davidson · Interactive"
+        - option "Indian Motorcycle · Interactive"
+        - option "Elena Cardone · Interactive"
+        - option "Elena Cardone · Learning from setbacks · Interactive"
+        - option "Elena Cardone · Practicing gratitude · Interactive"
+        - option "Elena Cardone · Building and protecting wealth · Interactive"
+        - option "Elena Cardone · The strength of supporting others · Interactive"
+        - option "Elena Cardone · Starting toward a desired future · Interactive"
+        - option "AbbeCAdventures · Video index · Interactive"
+        - option "AbbeCAdventures · A Day in My Life as an In-Home Daycare Provider | Real Daycare Routine · Interactive"
+        - option "AbbeCAdventures · Saturday Vlog | Soup Recipe! | Fall Stuff · Interactive"
+        - option "AbbeCAdventures · GROCERY HAUL! | What I Eat in a Day | Tracking Calories | Weight Loss · Interactive"
+        - option "AbbeCAdventures · What I Eat in a Day | Tracking Calories | Weight Loss · Interactive"
+        - option "AbbeCAdventures · Greece Trip Prep! | Pack with Me! | Vacation Prep & Packing · Interactive"
+        - option "AbbeCAdventures · What I Eat in a Day | Tracking Calories | Weight Loss · Interactive"
+        - option "AbbeCAdventures · A Day in My Life as an In-Home Daycare Provider | Real Daycare Routine · Interactive"
+        - option "AbbeCAdventures · What I Eat in a Day | Tracking Calories | Weight Loss · Interactive"
+        - option "AbbeCAdventures · A Day in My Life as an In-Home Daycare Provider | Real Daycare Routine · Interactive"
+        - option "AbbeCAdventures · What I Eat in a Day | Tracking Calories | Weight Loss · Interactive"
+        - option "AbbeCAdventures · Meal Prep | Tracking Calories | Weight Loss · Interactive"
+        - option "Julie Deru · YouTube · Interactive"
+        - option "Julie Deru · We Started Ripping Trees Out… This Got Interesting! · Interactive"
+        - option "Julie Deru · Where We’re Moving & How It All Happened · Interactive"
+        - option "GANA Tribe · Abbe · Julie · Samirah · Brittikitty · LANDing Autism · Becki · Creator Mix · Interactive"
+        - option "LANDing Autism · Full Channel · Interactive"
+        - option "AGORA SOU MÃE · Full Channel · Interactive"
+        - option "Becki | Autism Out Loud Coach · Full Channel · Interactive"
+        - option "REFRESHING! 6-2-2014 · Interactive"
+        - option "BREASTFEEDING A TEETHING BABY | Clingy baby | Clean with me | Mum of four · Interactive"
+        - option "YouTube video 93YR_yN2dSY (title unverified) · Interactive"
+        - option "YouTube video cfGcMiv3pkw (title unverified) · Interactive"
+        - option "YouTube video 21tiB8QgHoM (title unverified) · Interactive"
+        - option "YouTube video BM41NL-KoDc (title unverified) · Interactive"
+        - option "YouTube video kd1PLywtQzI (title unverified) · Interactive"
+        - option "YouTube video oxVpgLW2k2c (title unverified) · Interactive"
+        - option "YouTube video hI_ZLgcCeVU (title unverified) · Interactive"
+        - option "YouTube video jZ4Jk4nR94I (title unverified) · Interactive"
+        - option "YouTube video O5wUpS5z4SI (title unverified) · Interactive"
+        - option "YouTube video 2NLr5ND7BkY (title unverified) · Interactive"
+        - option "YouTube video mrhL0sUO4j0 (title unverified) · Interactive"
+        - option "YouTube video KOhR7s-lXVY (title unverified) · Interactive"
+        - option "YouTube video 2SmFV8-IXC4 (title unverified) · Interactive"
+        - option "YouTube video y7kPyfpiIME (title unverified) · Interactive"
+        - option "YouTube video GuT4DmGeuS0 (title unverified) · Interactive"
+        - option "Lily can literally fall asleep everywhere and anywhere 😂😂 · Interactive"
+        - option "The girls make a treat - July 1, 2024 · Interactive"
+        - option "YouTube video o5ErK3nEpKU (title unverified) · Interactive"
+        - option "YouTube video AhhDT0AkqC0 (title unverified) · Interactive"
+        - option "YouTube video YpFf6N0Ewa4 (title unverified) · Interactive"
+        - option "YouTube video _9UqlGS0O1M (title unverified) · Interactive"
+        - option "MAMÃES ASSISTAM ESTE VIDEO · Interactive"
+        - option "YouTube video LQXArAgVeqw (title unverified) · Interactive"
+        - option "YouTube video c0YDTPOmiCM (title unverified) · Interactive"
+        - option "YouTube video djgY5YE6RKU (title unverified) · Interactive"
+        - option "YouTube video GCoFEjd_eFI (title unverified) · Interactive"
+        - option "YouTube video 4EUkH6CzTUA (title unverified) · Interactive"
+        - option "The Shires - Daddy's Little Girl · Interactive"
+        - option "We Adopted Another Baby! · Interactive"
+        - option "YouTube video bDZam9unNYk (title unverified) · Interactive"
+        - option "YouTube video yMLadAyHNFo (title unverified) · Interactive"
+        - option "YouTube video uvqqCjk_aXs (title unverified) · Interactive"
+        - option "YouTube video 9gIP_e-wM6E (title unverified) · Interactive"
+        - option "YouTube video GPN7ZPXHR4g (title unverified) · Interactive"
+        - option "YouTube video lx2C0wK2pak (title unverified) · Interactive"
+        - option "YouTube video _0T9WJ3ekWU (title unverified) · Interactive"
+        - option "YouTube video DL6EKfSqOa4 (title unverified) · Interactive"
+        - option "Family & Parenting TV · Interactive"
+        - option "Milk Mamas Nest · Video episodes · Interactive"
+        - option "PCLA · PicoCELA · Interactive"
+        - option "Power Chain · Design Lab · Interactive"
+        - option "The Numbers · Buena Vista rafting · Interactive"
+        - option "Rocky Mountain National Park · Emerald Lake · Interactive"
+        - option "Breckenridge · Scenic trails · Interactive"
+        - option "Glenwood Hot Springs · Mineral pools · Interactive"
+        - option "Ouray Ice Park · Winter climbing · Interactive"
+        - option "Ice Lakes Basin · Silverton alpine hike · Interactive"
+        - option "Blue Star · Anti-Itch Medicated Ointment · Interactive"
+        - option "Neosporin · Original Triple Antibiotic Ointment · Interactive"
+        - option "Campho-Phenique · Maximum Strength Antiseptic Liquid · Interactive"
+        - option "Aveeno · Anti-Itch Concentrated Lotion · Interactive"
+        - option "Sarna · Original Anti-Itch Lotion · Interactive"
+      - button "↓ Scroll interactive cards / widgets" [ref=e118] [cursor=pointer]
+      - status [ref=e119]: Live interactive card · Starrett · Interactive. Public includes every available original widget. · 284 ready cards in this direction.
+    - region "Infinity Identity Shield public source research Quick Card" [ref=e120]:
+      - generic [ref=e121]:
+        - img "Infinity Identity Shield lock and shield design" [ref=e122]
+        - generic [ref=e123]:
+          - paragraph [ref=e124]: INFINITY® · BUBBLES RESEARCH
+          - heading "Infinity Identity Shield" [level=2] [ref=e125]
+      - paragraph [ref=e126]: Protect your identity by connecting authorized alerts and records in one place. Today Bubbles is researching public protection guidance; personal credit, banking and Social Security data are not connected.
+      - status [ref=e127]: Research monitor installed in source; first successful scheduled check not yet verified.
+      - generic [ref=e128]:
+        - generic [ref=e129]:
+          - strong [ref=e130]: Public-source research
+          - generic [ref=e131]: "First stage: check published SSA and FTC guidance, record evidence, flag changed pages for review."
+        - generic [ref=e132]:
+          - strong [ref=e133]: Credit and account alerts
+          - generic [ref=e134]: "Future: consented partner connections for inquiries, account changes and activity; no claimed alerts yet."
+        - generic [ref=e135]:
+          - strong [ref=e136]: SSA account protection
+          - generic [ref=e137]: "Future: owner-directed official my Social Security review, no credential sharing or account scraping."
+        - generic [ref=e138]:
+          - strong [ref=e139]: Security review
+          - generic [ref=e140]: "Future: independently audited encrypted vault and consent broker before any sensitive intake."
+      - heading "Official public research sources" [level=3] [ref=e141]
+      - list [ref=e142]:
+        - listitem [ref=e143]:
+          - link "SSA · Account protection" [ref=e144] [cursor=pointer]:
+            - /url: https://www.ssa.gov/myaccount/
+          - generic [ref=e145]: Research check pending
+        - listitem [ref=e146]:
+          - link "SSA · Earnings and statements" [ref=e147] [cursor=pointer]:
+            - /url: https://www.ssa.gov/myaccount/statement.html
+          - generic [ref=e148]: Research check pending
+        - listitem [ref=e149]:
+          - link "FTC · Identity theft recovery" [ref=e150] [cursor=pointer]:
+            - /url: https://www.identitytheft.gov/Steps
+          - generic [ref=e151]: Research check pending
+        - listitem [ref=e152]:
+          - link "FTC · Credit freeze information" [ref=e153] [cursor=pointer]:
+            - /url: https://www.identitytheft.gov/credit-freezes
+          - generic [ref=e154]: Research check pending
+      - heading "Official protection services" [level=3] [ref=e155]
+      - paragraph [ref=e156]: Use these official services directly for protection. They are external websites, not QuantaPhi partners or connected accounts. A link does not verify a freeze, PIN, report or account status.
+      - generic [ref=e157]:
+        - generic [ref=e158]:
+          - strong [ref=e159]: Equifax · Credit bureau
+          - paragraph [ref=e160]: A free credit-file freeze is managed with Equifax directly.
+          - link "Manage Equifax security freeze" [ref=e161] [cursor=pointer]:
+            - /url: https://www.equifax.com/personal/credit-report-services/credit-freeze
+          - generic [ref=e162]: External official service · not connected · action must be completed with provider
+        - generic [ref=e163]:
+          - strong [ref=e164]: Experian · Credit bureau
+          - paragraph [ref=e165]: Place, lift or review your free Experian credit freeze with the bureau.
+          - link "Manage Experian security freeze" [ref=e166] [cursor=pointer]:
+            - /url: https://www.experian.com/help/credit-freeze/
+          - generic [ref=e167]: External official service · not connected · action must be completed with provider
+        - generic [ref=e168]:
+          - strong [ref=e169]: TransUnion · Credit bureau
+          - paragraph [ref=e170]: Manage a free security freeze in the TransUnion service center.
+          - link "Manage TransUnion security freeze" [ref=e171] [cursor=pointer]:
+            - /url: https://www.transunion.com/credit-freeze
+          - generic [ref=e172]: External official service · not connected · action must be completed with provider
+        - generic [ref=e173]:
+          - strong [ref=e174]: AnnualCreditReport.com · Credit reports
+          - paragraph [ref=e175]: Authorized central website for reports from all three national bureaus.
+          - link "Request official free credit reports" [ref=e176] [cursor=pointer]:
+            - /url: https://www.annualcreditreport.com/
+          - generic [ref=e177]: External official service · not connected · action must be completed with provider
+        - generic [ref=e178]:
+          - strong [ref=e179]: Internal Revenue Service · Tax identity protection
+          - paragraph [ref=e180]: The IRS manages tax-return IP PIN enrollment; never share your PIN with QuantaPhi.
+          - link "Get an IRS Identity Protection PIN" [ref=e181] [cursor=pointer]:
+            - /url: https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin
+          - generic [ref=e182]: External official service · not connected · action must be completed with provider
+        - generic [ref=e183]:
+          - strong [ref=e184]: Social Security Administration · Social Security review
+          - paragraph [ref=e185]: Review your own records directly with SSA; no third-party SSN-use feed is connected.
+          - link "Open official my Social Security" [ref=e186] [cursor=pointer]:
+            - /url: https://www.ssa.gov/myaccount/
+          - generic [ref=e187]: External official service · not connected · action must be completed with provider
+        - generic [ref=e188]:
+          - strong [ref=e189]: Federal Trade Commission · Identity theft recovery
+          - paragraph [ref=e190]: Report suspected identity theft and receive an individualized recovery plan.
+          - link "Open official identity theft recovery" [ref=e191] [cursor=pointer]:
+            - /url: https://www.identitytheft.gov/Steps
+          - generic [ref=e192]: External official service · not connected · action must be completed with provider
+      - generic [ref=e193]:
+        - button "Refresh public research status" [ref=e194] [cursor=pointer]
+        - link "Identity settings" [ref=e195] [cursor=pointer]:
+          - /url: /bubbles-identity-settings.html
+      - paragraph [ref=e196]: Public-page changes are research signals, not proof of SSN misuse. The monitor cannot detect all uses of a Social Security number. No SSNs, documents, credentials or private transactions are sent by this card.
+    - region "Bubbles personal identity and documents settings" [ref=e197]:
+      - paragraph [ref=e198]: INFINITY® · BUBBLES ACCOUNT
+      - heading "Identity & Documents" [level=2] [ref=e199]
+      - paragraph [ref=e200]: Profile, household income, SSI/SSDI award letters, ID proof, bank connections and security in one personal settings hub.
+      - generic [ref=e201]:
+        - link "Open Identity Settings" [ref=e202] [cursor=pointer]:
+          - /url: /bubbles-identity-settings.html
+        - link "Account connections" [ref=e203] [cursor=pointer]:
+          - /url: /bubbles-accounts.html
+        - link "Home Access" [ref=e204] [cursor=pointer]:
+          - /url: /disability-housing.html
+      - paragraph [ref=e205]: Sensitive uploads and SSN entry are locked pending secure first-party intake. No details are shared from this card.
+    - paragraph [ref=e206]:
+      - link "✦ Developer carousel · Build a Media Star, Quick Card or website" [ref=e207] [cursor=pointer]:
+        - /url: "#developerCarousel"
+    - region "Zeus · Watch and choose an AI experience" [ref=e208]:
+      - generic [ref=e210]:
+        - paragraph [ref=e211]: INFINITY® · MODELS & CREATOR TOOLS
+        - heading "Zeus · Watch and choose an AI experience" [level=2] [ref=e212]
+        - paragraph [ref=e213]: Scroll into a second, independent carousel. Watch Infinity editions and discover existing creator GPTs or plugins. Choose an experience to open its real destination.
+      - group "Choose Zeus discovery collection" [ref=e214]:
+        - button "All" [pressed] [ref=e215] [cursor=pointer]
+        - button "Infinity editions" [ref=e216] [cursor=pointer]
+        - button "Creator GPTs & plugins" [ref=e217] [cursor=pointer]
+      - group "Zeus carousel controls" [ref=e218]:
+        - button "Previous Zeus discovery card" [ref=e219] [cursor=pointer]: ‹ Previous
+        - status [ref=e220]: Showing 1 of 10 · ZEUS 6.2 · Watching
+        - button "Next Zeus discovery card" [ref=e221] [cursor=pointer]: Next ›
+        - button "Pause" [pressed] [ref=e222] [cursor=pointer]
+        - button "Fullscreen for screen cast" [ref=e223] [cursor=pointer]
+      - region "Zeus and verified creator discovery slides" [ref=e224]:
+        - article [ref=e225]:
+          - generic [ref=e227]: ⚡
+          - generic [ref=e228]:
+            - paragraph [ref=e229]: Infinity editions · Infinity / QuantaPhi
+            - heading "ZEUS 6.2" [level=3] [ref=e230]
+            - paragraph [ref=e231]: God of Thunder
+            - paragraph [ref=e232]: Bring an idea. Find its spark. Start your first build.
+            - link "Open free prototype" [ref=e234] [cursor=pointer]:
+              - /url: /coliseum/index.html#arena
+            - paragraph [ref=e235]: Independent on-site prototype · no hosted AI implied
+        - article [ref=e236]:
+          - generic [ref=e238]: 🪽
+          - generic [ref=e239]:
+            - paragraph [ref=e240]: Infinity editions · Infinity / QuantaPhi
+            - heading "HERMES 6.6" [level=3] [ref=e241]
+            - paragraph [ref=e242]: Messenger of the Gods
+            - paragraph [ref=e243]: Connect people, research, and working prototypes.
+            - link "Preview concept" [ref=e245] [cursor=pointer]:
+              - /url: /coliseum/index.html#models
+            - paragraph [ref=e246]: Independent concept · no public AI room or payment activated
+        - article [ref=e247]:
+          - generic [ref=e249]: 🛡️
+          - generic [ref=e250]:
+            - paragraph [ref=e251]: Infinity editions · Infinity / QuantaPhi
+            - heading "ATHENA 7.0" [level=3] [ref=e252]
+            - paragraph [ref=e253]: Goddess of Wisdom
+            - paragraph [ref=e254]: Turn promising ideas into organized, reviewed ventures.
+            - link "Preview concept" [ref=e256] [cursor=pointer]:
+              - /url: /coliseum/index.html#models
+            - paragraph [ref=e257]: Independent concept · no public AI room or payment activated
+        - article [ref=e258]:
+          - generic [ref=e260]: 🔨
+          - generic [ref=e261]:
+            - paragraph [ref=e262]: Infinity editions · Infinity / QuantaPhi
+            - heading "HEPHAESTUS 7.3" [level=3] [ref=e263]
+            - paragraph [ref=e264]: Master of the Forge
+            - paragraph [ref=e265]: Design, test, and refine complex inventions together.
+            - link "Preview concept" [ref=e267] [cursor=pointer]:
+              - /url: /coliseum/index.html#models
+            - paragraph [ref=e268]: Independent concept · no public AI room or payment activated
+        - article [ref=e269]:
+          - generic [ref=e271]: ✦
+          - generic [ref=e272]:
+            - paragraph [ref=e273]: Creator GPTs · ChatGPT
+            - heading "Explore existing GPTs" [level=3] [ref=e274]
+            - paragraph [ref=e275]: Browse public GPTs
+            - paragraph [ref=e276]: Explore existing GPTs in the official directory. Availability depends on your account; no full catalog is imported into QuantaPhi.
+            - link "Browse existing GPTs" [ref=e278] [cursor=pointer]:
+              - /url: https://chatgpt.com/gpts
+            - paragraph [ref=e279]: Opens ChatGPT · sign-in may be required
+        - article [ref=e280]:
+          - generic [ref=e282]: ◈
+          - generic [ref=e283]:
+            - paragraph [ref=e284]: Creator plugins · ChatGPT
+            - heading "Explore creator plugins" [level=3] [ref=e285]
+            - paragraph [ref=e286]: Use creator-built tools
+            - paragraph [ref=e287]: Explore how plugins are discovered, installed and connected in ChatGPT. Use its Plugins directory for tools available to your account.
+            - link "Browse creator plugins" [ref=e289] [cursor=pointer]:
+              - /url: https://chatgpt.com/plugins
+            - paragraph [ref=e290]: Guidance from ChatGPT Learn · plugin installation stays in ChatGPT
+        - article [ref=e291]:
+          - generic [ref=e293]: ✦
+          - generic [ref=e294]:
+            - paragraph [ref=e295]: Creator plugins · Consensus
+            - heading "Consensus" [level=3] [ref=e296]
+            - paragraph [ref=e297]: Explore scientific research
+            - paragraph [ref=e298]: Find and synthesize peer-reviewed studies through a ChatGPT plugin. Installation and connected accounts depend on your access.
+            - link "Use Consensus" [ref=e300] [cursor=pointer]:
+              - /url: https://chatgpt.com/plugins/consensus
+            - paragraph [ref=e301]: Official public plugin listing checked Nov 2026 · installs inside ChatGPT
+        - article [ref=e302]:
+          - generic [ref=e304]: ◈
+          - generic [ref=e305]:
+            - paragraph [ref=e306]: Creator plugins · ChatGPT plugin listing
+            - heading "Data Analytics" [level=3] [ref=e307]
+            - paragraph [ref=e308]: Analyze product and business data
+            - paragraph [ref=e309]: A data-analysis plugin for business questions, root-cause research and evidence-backed reports. Access and connections depend on your account.
+            - link "Use Data Analytics" [ref=e311] [cursor=pointer]:
+              - /url: https://chatgpt.com/plugins/Plugin_fc9843a6fb34819195d6c7802398a8a7
+            - paragraph [ref=e312]: Official public plugin listing checked Nov 2026 · no linked data accessed here
+        - article [ref=e313]:
+          - generic [ref=e315]: ✦
+          - generic [ref=e316]:
+            - paragraph [ref=e317]: Creator GPTs · Public ChatGPT GPT listing
+            - heading "Mr. Lump the code tutor" [level=3] [ref=e318]
+            - paragraph [ref=e319]: Existing creator GPT
+            - paragraph [ref=e320]: A publicly linked code-tutor GPT page. Sign in to review its current details and whether it remains available.
+            - link "Use this GPT" [ref=e322] [cursor=pointer]:
+              - /url: https://chatgpt.com/g/g-UKi76mN3b-mr-lump-the-code-tutor
+            - paragraph [ref=e323]: Public link checked 2026-11-01 · opens ChatGPT; access may vary
+        - article [ref=e324]:
+          - generic [ref=e326]: ✦
+          - generic [ref=e327]:
+            - paragraph [ref=e328]: Creator GPTs · Public ChatGPT GPT listing
+            - heading "Data Analyst Career Guide" [level=3] [ref=e329]
+            - paragraph [ref=e330]: Existing creator GPT
+            - paragraph [ref=e331]: A publicly linked career-guidance GPT page for data-analysis interests. Availability and capabilities must be checked on ChatGPT.
+            - link "Use this GPT" [ref=e333] [cursor=pointer]:
+              - /url: https://chatgpt.com/g/g-5iM9dP23t-data-analyst-career-guide
+            - paragraph [ref=e334]: Public link checked 2026-11-01 · opens ChatGPT; access may vary
+      - paragraph [ref=e335]: To put this carousel on a TV, start Screen Cast or screen mirroring on your Android device, then use fullscreen here. Third-party GPTs and plugins open in their own provider app; no external accounts or AI replies are imported into this page.
+    - group "Android APK and Chrome app downloads" [ref=e336]:
+      - generic "Apps, Android APK & account connections" [ref=e337] [cursor=pointer]
+    - button "Refresh search results" [ref=e338] [cursor=pointer]: Refresh
+    - region "CNN CNBC NASA PBS and Quant ranked movies · video-only TV carousel" [ref=e339]:
+      - generic [ref=e340]:
+        - article "CNN official viewing card" [ref=e341]:
+          - generic [ref=e342]:
+            - generic [ref=e343]: CNN
+            - generic [ref=e344]:
+              - generic [ref=e345]: NEWS
+              - heading "CNN" [level=3] [ref=e346]
+          - paragraph [ref=e347]: Watch CNN news and original films with your own valid subscription or TV provider. Choose Watch at CNN.
+          - link "Open CNN on official provider website" [ref=e348] [cursor=pointer]:
+            - /url: https://www.cnn.com/
+            - img "CNN original publisher icon" [ref=e349]
+            - generic [ref=e350]:
+              - generic [ref=e351]: ↗
+              - strong [ref=e352]: Open official CNN player
+          - paragraph [ref=e353]: CNN All Access subscription or supported TV provider required for full live channels. External playback only until the publisher licenses a supported in-card player.
+        - article "CNBC official viewing card" [ref=e354]:
+          - generic [ref=e355]:
+            - generic [ref=e356]: CN
+            - generic [ref=e357]:
+              - generic [ref=e358]: BUSINESS NEWS
+              - heading "CNBC" [level=3] [ref=e359]
+          - paragraph [ref=e360]: Open the original CNBC livestream player. Public clips may be available without a subscription.
+          - link "Open CNBC on official provider website" [ref=e361] [cursor=pointer]:
+            - /url: https://www.cnbc.com/live-tv/
+            - img "CNBC original publisher icon" [ref=e362]
+            - generic [ref=e363]:
+              - generic [ref=e364]: ↗
+              - strong [ref=e365]: Open official CNBC player
+          - paragraph [ref=e366]: CNBC+, CNBC Pro or supported TV provider subscription may be required. External playback only until the publisher licenses a supported in-card player.
+        - article "NASA+ official viewing card" [ref=e367]:
+          - generic [ref=e368]:
+            - generic [ref=e369]: NASA
+            - generic [ref=e370]:
+              - generic [ref=e371]: SCIENCE
+              - heading "NASA+" [level=3] [ref=e372]
+          - paragraph [ref=e373]: Watch NASA missions, science films and original documentary programs on the official NASA+ service.
+          - link "Open NASA+ on official provider website" [ref=e374] [cursor=pointer]:
+            - /url: https://plus.nasa.gov/
+            - img "NASA+ original publisher icon" [ref=e375]
+            - generic [ref=e376]:
+              - generic [ref=e377]: ↗
+              - strong [ref=e378]: Open official NASA+ player
+          - paragraph [ref=e379]: Free official NASA live coverage, science documentaries and series. External playback only until the publisher licenses a supported in-card player.
+        - article "PBS NOVA official viewing card" [ref=e380]:
+          - generic [ref=e381]:
+            - generic [ref=e382]: PBS
+            - generic [ref=e383]:
+              - generic [ref=e384]: SCIENCE DOCUMENTARIES
+              - heading "PBS NOVA" [level=3] [ref=e385]
+          - paragraph [ref=e386]: Discover physics, inventions, astronomy and nature documentaries through the original NOVA player.
+          - link "Open PBS NOVA on official provider website" [ref=e387] [cursor=pointer]:
+            - /url: https://www.pbs.org/show/nova/
+            - img "PBS NOVA original publisher icon" [ref=e388]
+            - generic [ref=e389]:
+              - generic [ref=e390]: ↗
+              - strong [ref=e391]: Open official PBS NOVA player
+          - paragraph [ref=e392]: Public PBS clips and eligible episodes; some full programs may require PBS Passport. External playback only until the publisher licenses a supported in-card player.
+        - article "PBS American Experience official viewing card" [ref=e393]:
+          - generic [ref=e394]:
+            - generic [ref=e395]: PBS
+            - generic [ref=e396]:
+              - generic [ref=e397]: HISTORY DOCUMENTARIES
+              - heading "PBS American Experience" [level=3] [ref=e398]
+          - paragraph [ref=e399]: Watch history documentary episodes and clips through the official PBS website or app.
+          - link "Open PBS American Experience on official provider website" [ref=e400] [cursor=pointer]:
+            - /url: https://www.pbs.org/show/american-experience/
+            - img "PBS American Experience original publisher icon" [ref=e401]
+            - generic [ref=e402]:
+              - generic [ref=e403]: ↗
+              - strong [ref=e404]: Open official PBS American Experience player
+          - paragraph [ref=e405]: PBS video availability varies by episode, region and Passport status. External playback only until the publisher licenses a supported in-card player.
+        - article "Quant recommended movies in one video window" [ref=e406]:
+          - generic [ref=e407]:
+            - generic [ref=e408]: QM
+            - generic [ref=e409]:
+              - generic [ref=e410]: MOVIES · WATCH INSIDE
+              - heading "Your Quant Movies" [level=3] [ref=e411]
+          - paragraph [ref=e412]: Science-fiction, vintage films and suspense from the existing original-source video catalog. Personalize privately from signed-in Quant interests if you choose.
+          - button "Play selected movie in this card" [ref=e413] [cursor=pointer]:
+            - img "Selected film preview from its original video source" [ref=e414]
+            - generic [ref=e415]:
+              - generic [ref=e416]: ▶
+              - strong [ref=e417]: Play movie inside carousel
+          - strong [ref=e418]: The Phantom Planet · 1961
+          - status [ref=e419]: Choose a film to play.
+          - generic [ref=e420]:
+            - button "Use my Quant interests" [ref=e421] [cursor=pointer]
+            - button "Next movie ›" [ref=e422] [cursor=pointer]
+            - button "■ Stop" [ref=e423] [cursor=pointer]
+            - button "Cast to TV" [ref=e424] [cursor=pointer]
+          - link "Open original video source ↗" [ref=e425] [cursor=pointer]:
+            - /url: https://www.youtube.com/watch?v=MqaN40sbap4
+          - paragraph [ref=e426]: YouTube availability and embedding rights belong to the video publisher. This is an independent discovery recommendation, not an advertisement or a promise of playback rights.
+    - region "StarQuest original video and selected show" [ref=e427]:
+      - article "StarQuest channel" [ref=e428]:
+        - generic [ref=e429]:
+          - generic [ref=e430]: SQ
+          - generic [ref=e431]:
+            - generic [ref=e432]: CLASSIC MOVIES · WATCH NOW
+            - heading "StarQuest" [level=3] [ref=e433]
+        - paragraph [ref=e434]: A 1959 coastal creature-feature horror film.
+        - paragraph [ref=e435]: "Infinity selected: The Monster of Piedras Blancas"
+        - paragraph [ref=e436]: Infinity daily curated video pick, not an official TV network broadcast.
+        - navigation [ref=e437]:
+          - link "TV Guide" [ref=e438] [cursor=pointer]:
+            - /url: /infinity-tv/guide.html#starquest
+          - link "Watch source video / channel" [ref=e439] [cursor=pointer]:
+            - /url: https://www.youtube.com/watch?v=SYKl4PtdPUA
+        - button "Watch StarQuest video in this card" [ref=e440] [cursor=pointer]:
+          - generic [ref=e441]:
+            - generic [ref=e442]: ▶
+            - strong [ref=e443]: Watch StarQuest
+    - region "Omni TV remote and selected channel" [ref=e444]:
+      - article "Omni TV channel" [ref=e445]:
+        - generic [ref=e446]:
+          - generic [ref=e447]: TV
+          - generic [ref=e448]:
+            - generic [ref=e449]: ONE REMOTE · THREE CHANNELS
+            - heading "Omni TV" [level=3] [ref=e450]
+        - paragraph [ref=e451]: A 1959 coastal creature-feature horror film.
+        - paragraph [ref=e452]: "Infinity selected: The Monster of Piedras Blancas"
+        - paragraph [ref=e453]: Infinity remote starts with StarQuest. CH−/CH+ moves between channels; not a station broadcast schedule.
+        - navigation [ref=e454]:
+          - link "TV Guide" [ref=e455] [cursor=pointer]:
+            - /url: /infinity-tv/guide.html#omni
+          - link "Watch source video / channel" [ref=e456] [cursor=pointer]:
+            - /url: https://quantaphi.org/infinity-tv/kyou.html
+        - button "Watch Omni TV video in this card" [ref=e457] [cursor=pointer]:
+          - generic [ref=e458]:
+            - generic [ref=e459]: ▶
+            - strong [ref=e460]: Watch Omni TV
+    - region "Chiller original video and scheduled selection" [ref=e461]:
+      - article "Chiller channel" [ref=e462]:
+        - generic [ref=e463]:
+          - generic [ref=e464]: C
+          - generic [ref=e465]:
+            - generic [ref=e466]: 1980s SUSPENSE · ON AIR
+            - heading "Chiller" [level=3] [ref=e467]
+        - paragraph [ref=e468]: A selected suspense story from the 1980s Alfred Hitchcock anthology lineup.
+        - paragraph [ref=e469]: "Infinity selected: Revenge"
+        - paragraph [ref=e470]: Infinity curated playlist slot, not an official TV network broadcast.
+        - navigation [ref=e471]:
+          - link "TV Guide" [ref=e472] [cursor=pointer]:
+            - /url: /infinity-tv/guide.html#chiller
+          - link "Watch source video / channel" [ref=e473] [cursor=pointer]:
+            - /url: https://www.youtube.com/watch?v=HM_I8T3J0xE
+        - button "Watch Chiller video in this card" [ref=e474] [cursor=pointer]:
+          - generic [ref=e475]:
+            - generic [ref=e476]: ▶
+            - strong [ref=e477]: Watch Chiller
+    - region "Shop LC live shopping channel" [ref=e478]:
+      - article "ShopLC channel" [ref=e479]:
+        - generic [ref=e480]:
+          - generic [ref=e481]: LC
+          - generic [ref=e482]:
+            - generic [ref=e483]: SHOPPING TV · LIVE
+            - heading "ShopLC" [level=3] [ref=e484]
+        - paragraph [ref=e485]: Live shopping coverage of jewelry, gems, fashion and home products. The exact on-air product, price and host must be confirmed on Shop LC.
+        - paragraph [ref=e486]: Live shopping · current item at Shop LC
+        - paragraph [ref=e487]: Shop LC is a real live feed; the current product and host are not verified here.
+        - navigation [ref=e488]:
+          - link "TV Guide" [ref=e489] [cursor=pointer]:
+            - /url: /infinity-tv/guide.html#shoplc
+          - link "Watch on Shop LC" [ref=e490] [cursor=pointer]:
+            - /url: https://www.shoplc.com/pages/live-tv
+          - link "Shop LC program guide" [ref=e491] [cursor=pointer]:
+            - /url: https://www.shoplc.com/pages/live-tv-program-guide
+        - button "Watch ShopLC video in this card" [ref=e492] [cursor=pointer]:
+          - generic [ref=e493]:
+            - generic [ref=e494]: ▶
+            - strong [ref=e495]: Watch ShopLC
+    - region "Opt-in 21 plus content preferences" [ref=e496]:
+      - generic [ref=e497]:
+        - generic [ref=e498]: INFINITY® · CONTENT PREFERENCES
+        - heading "21+ lifestyle · curated kits" [level=2] [ref=e499]
+      - paragraph [ref=e500]: Explore original publishers and plan date nights, room parties or Amsterdam outings in one rotating card. Independent source links are not paid ads, combined checkout or a promise of shipping savings.
+      - button "I am 21+ · Browse original websites" [ref=e501] [cursor=pointer]
+      - paragraph [ref=e502]: This acknowledges your age for browsing in this visit only; it is not identity verification or permission for targeted advertisements.
+      - status [ref=e503]: Sponsored cannabis advertisements are not active.
+      - button "Verify for licensed advertisements" [ref=e505] [cursor=pointer]
+      - paragraph [ref=e506]: The publisher links above are independent website references, not paid ads. Real sponsored cannabis products and advertiser images stay locked until the separate 21+ identity, rights and jurisdiction checks pass.
+    - region "Steve Miller Book of Dreams inline album player" [ref=e507]:
+      - generic [ref=e508]:
+        - img "Book of Dreams · Steve Miller Band video preview" [ref=e509]
+        - generic [ref=e510]:
+          - heading "Steve Miller" [level=2] [ref=e511]
+          - paragraph [ref=e512]: Book of Dreams · 1977
+      - generic [ref=e513]:
+        - button "Play Steve Miller Book of Dreams" [ref=e514] [cursor=pointer]: ▶
+        - button "Next Steve Miller track" [ref=e515] [cursor=pointer]: ⏭
+        - generic [ref=e516]:
+          - strong [ref=e517]: Steve Miller Radio · Book of Dreams
+          - status [ref=e518]: Tap Play for Steve Miller Radio · official Book of Dreams recordings.
+      - paragraph [ref=e519]: Official artist recordings play through YouTube inside this card. Provider availability and mobile autoplay vary.
+      - group [ref=e520]:
+        - generic "Album information & fallback" [ref=e521]
+    - region "Classic Rock official artist music player and releases" [ref=e522]:
+      - generic [ref=e523]:
+        - generic [ref=e524]: ∞
+        - generic [ref=e525]:
+          - heading "Classic Rock · Artist Music" [level=2] [ref=e526]
+          - paragraph [ref=e527]: Pink Floyd Radio and Classic Rock · separate from Infinity Radio.
+      - generic [ref=e528]:
+        - button "Play Pink Floyd Radio" [ref=e529] [cursor=pointer]: ▶
+        - button "Next Pink Floyd track" [ref=e530] [cursor=pointer]: ⏭
+        - generic [ref=e531]:
+          - strong [ref=e532]: Pink Floyd Radio
+          - status [ref=e533]: Tap Play for Pink Floyd · Wish You Were Here · Official Video.
+      - navigation "Select an artist to play" [ref=e534]:
+        - button "Play Pink Floyd official music" [pressed] [ref=e535] [cursor=pointer]: Pink Floyd
+        - button "Play REO Speedwagon official music" [ref=e536] [cursor=pointer]: REO Speedwagon
+        - button "Play Cheap Trick official music" [ref=e537] [cursor=pointer]: Cheap Trick
+        - button "Play Journey official music" [ref=e538] [cursor=pointer]: Journey
+        - button "Play Styx official music" [ref=e539] [cursor=pointer]: Styx
+      - region "Official artist releases and merchandise" [ref=e540]:
+        - heading "Pink Floyd · Artist release spotlight" [level=3] [ref=e541]
+        - paragraph [ref=e542]: Wish You Were Here · official recordings · Official artist sources
+        - generic [ref=e543]:
+          - link "Vinyl · CD · box sets Shop Pink Floyd albums ↗" [ref=e544] [cursor=pointer]:
+            - /url: https://www.pinkfloyd.com/store/
+            - generic [ref=e545]: Vinyl · CD · box sets
+            - text: Shop Pink Floyd albums ↗
+          - link "Official apparel & releases Wish You Were Here 50 collection ↗" [ref=e546] [cursor=pointer]:
+            - /url: https://shop.pinkfloyd.com/collections/wish-you-were-here-50
+            - generic [ref=e547]: Official apparel & releases
+            - text: Wish You Were Here 50 collection ↗
+      - paragraph [ref=e548]: Artist selections open visible official YouTube media in this card; availability depends on the publisher. This is not a continuous licensed artist radio stream.
+    - region "National business directory Quick Card" [ref=e549]:
+      - text: INFINITY® · LOCAL & VACATION DIRECTORY
+      - heading "Explore businesses across the United States" [level=2] [ref=e550]
+      - paragraph [ref=e551]: Original-source directory listings. No invented prices, reviews, advertising partnerships or live opening hours.
+      - generic [ref=e552]:
+        - textbox "City" [ref=e553]: Denver
+        - textbox "Two-letter state or territory" [ref=e554]:
+          - /placeholder: State
+          - text: CO
+        - textbox "Business search" [ref=e555]:
+          - /placeholder: Search restaurant, bookstore, clothing…
+        - button "Search businesses" [ref=e556] [cursor=pointer]
+      - status [ref=e557]: Choose a location and search.
+    - region "Infinity Wireless · Bubbles network planning quick card" [ref=e558]:
+      - article "The Air Is Our Network. Go Build It." [ref=e559]:
+        - 'img "Illustrated Bubbles switchboard: request, coordination and authorized network review; conceptual, not live coverage" [ref=e560]'
+        - paragraph [ref=e561]: Infinity Wireless · Powered by Bubbles
+        - heading "The Air Is Our Network. Go Build It." [level=2] [ref=e562]
+        - paragraph [ref=e563]: Request an AI-supported wireless connection plan for your city. Bubbles records a traceable build request; authorized infrastructure review follows.
+        - form "Issue an Infinity Wireless planning build order" [ref=e564]:
+          - generic [ref=e565]:
+            - generic [ref=e566]:
+              - generic [ref=e567]: City, not street address
+              - textbox "City, not street address" [ref=e568]:
+                - /placeholder: "Example: Oskaloosa"
+            - generic [ref=e569]:
+              - generic [ref=e570]: State
+              - textbox "State" [ref=e571]:
+                - /placeholder: IA
+          - generic [ref=e572]: Connection goal
+          - combobox "Connection goal" [ref=e573]:
+            - option "Home" [selected]
+            - option "Community"
+            - option "Business"
+            - option "Engineering pilot"
+          - generic [ref=e574]: Potential lawful Internet uplink
+          - combobox "Potential lawful Internet uplink" [ref=e575]:
+            - option "Not identified" [selected]
+            - option "Fiber"
+            - option "Authorized fixed wireless"
+            - option "Carrier partnership"
+          - generic [ref=e576]:
+            - checkbox "This is a network-planning request, not live service or control of another provider's towers."
+            - generic [ref=e577]: This is a network-planning request, not live service or control of another provider's towers.
+          - button "Issue Build Order" [ref=e578] [cursor=pointer]
+          - status [ref=e579]: Planning service not yet live. No request sent.
+        - paragraph [ref=e580]:
+          - text: Coverage is not verified, and cellular service is not active. No street address, SIM credentials, or payment is requested. Planning requests expire after 30 days.
+          - link "More about Infinity Wireless" [ref=e581] [cursor=pointer]:
+            - /url: /wireless/
+          - text: ·
+          - link "Engineering checklist" [ref=e582] [cursor=pointer]:
+            - /url: /cellular/
+    - region "Infinity OS Cart 004 Nuance Discovery Quick Card" [ref=e583]:
+      - article "Nuance Discovery" [ref=e584]:
+        - img "Abstract Infinity OS research motif and the number 41" [ref=e585]:
+          - generic [ref=e586]: INFINITY OS · CART 004 / NUANCES
+          - generic [ref=e587]: ∞ 41
+          - generic [ref=e588]: Original decisions → verified project improvements
+        - generic [ref=e589]:
+          - paragraph [ref=e590]: C13B0 · Bubbles Brain · Oracle Octaves
+          - heading "Nuance Discovery" [level=2] [ref=e591]
+          - paragraph [ref=e592]: Explore actual owner-approved project history. Compare earlier goals with today's QuantaPhi code, without rewriting your preferences or starting unauthorized jobs.
+          - generic "Project context" [ref=e593]:
+            - generic [ref=e594]:
+              - strong [ref=e595]: Then · 25 Nov 2025
+              - generic [ref=e596]: "Cart 003 Computers, Cart 004 Nuances, 41 carts + 41 monitoring calculators. Full original transcript: import not yet verified."
+            - generic [ref=e597]:
+              - strong [ref=e598]: Now · QuantaPhi
+              - generic [ref=e599]: Existing signed Brain, owner-only archived audit, Oracle Quick Cards and review-draft path. Source and deployment receipts remain separate.
+            - generic [ref=e600]:
+              - strong [ref=e601]: Next · source-grounded
+              - generic [ref=e602]: Find a missing import or improvement, cross-check its issue and code, then prepare a review-only engineering draft.
+          - generic [ref=e603]:
+            - button "Read my authorized context" [ref=e604] [cursor=pointer]
+            - button "Review opt-in community perspectives" [ref=e605] [cursor=pointer]
+            - link "Owner connection" [ref=e606] [cursor=pointer]:
+              - /url: /#robotBrainOwner
+            - 'link "Project record #1923" [ref=e607] [cursor=pointer]':
+              - /url: https://github.com/www-infinity4/QuantaPhi/issues/1923
+          - status [ref=e608]: Owner session unavailable. Private findings hidden.
+          - region "Voluntarily shared community ideas" [ref=e609]:
+            - status [ref=e610]: Community advisory cleared. Verify owner connection before requesting it.
+          - region "Nuance Discovery card actions" [ref=e612]:
+            - generic [ref=e613]:
+              - button "+ Follow" [ref=e614] [cursor=pointer]
+              - button "☆ Star" [ref=e615] [cursor=pointer]
+              - button "+ Collect" [ref=e616] [cursor=pointer]
+              - button "↗ Share" [ref=e617] [cursor=pointer]
+              - button "+1 Build" [ref=e618] [cursor=pointer]
+            - status [ref=e619]
+          - paragraph [ref=e620]: Historical excerpts and source IDs are displayed only after owner verification. No private transcript is published in GitHub, and no wallet or deployment action is authorized by this card.
+    - paragraph [ref=e621]:
+      - link "📖 My Storybook · Read what I collected" [ref=e622] [cursor=pointer]:
+        - /url: https://quantaphi.org/storybook/
+    - region "ASTEROID RADIO verified-source X Spaces Media Star card" [ref=e623]:
+      - article [ref=e624]:
+        - paragraph [ref=e625]: MEDIA STAR · ORIGINAL X SPACES
+        - heading "ASTEROID RADIO 🍎" [level=2] [ref=e626]
+        - paragraph [ref=e627]: "@A5T3R0lD · Indexed public broadcasts and original X links"
+        - paragraph [ref=e628]: 1 of 1 indexed X Space · source-backed fallback
+        - searchbox "Search ASTEROID RADIO X Spaces" [ref=e629]
+        - generic [ref=e630]:
+          - paragraph [ref=e631]: Original X link indexed · audio untested
+          - 'heading "ASTEROID RADIO: $DOG TONIGHT - BUY ON KRAKEN" [level=3] [ref=e632]'
+          - paragraph [ref=e633]: 2026-03-25 · 03:18:35
+          - link "▶ Open original X Space ↗" [ref=e634] [cursor=pointer]:
+            - /url: https://x.com/i/spaces/1pKdRbWZgVRJW
+        - generic [ref=e635]:
+          - button "⤨ Next Space" [disabled] [ref=e636]
+          - button "↻ Refresh" [ref=e637] [cursor=pointer]
+        - status [ref=e638]: Public database not available yet; showing the verified source file.
+        - generic [ref=e639]:
+          - link "ASTEROID RADIO on X ↗" [ref=e640] [cursor=pointer]:
+            - /url: https://x.com/A5T3R0lD
+          - link "Public archive index ↗" [ref=e641] [cursor=pointer]:
+            - /url: https://www.twitterspacegpt.com/zh/hosts/A5T3R0lD
+          - link "Submitted X post ↗" [ref=e642] [cursor=pointer]:
+            - /url: https://x.com/A5T3R0lD/status/2123131588548387160
+        - paragraph [ref=e643]: Source links only. X controls playback and sign-in. Indexed does not mean audio verified, live now, or a complete archive. No StarCoin is charged.
+    - region "X Twitter original Quick Card for the Infinity Oracle carousel" [ref=e644]:
+      - article [ref=e645]:
+        - generic [ref=e646]:
+          - generic [ref=e647]:
+            - heading "𝕏 · Twitter" [level=2] [ref=e648]
+            - paragraph [ref=e649]: Original X content, inside an Infinity card. No fake posts or likes.
+          - generic [ref=e650]:
+            - button "Profile" [disabled] [ref=e651]
+            - button "Compose" [disabled] [ref=e652]
+            - link "Connect your X account through QuantaPhi" [ref=e653] [cursor=pointer]:
+              - /url: /connect-x?write=1
+              - text: Connect X · read & reply
+        - generic [ref=e654]:
+          - textbox "X post URL or numeric ID" [ref=e655]:
+            - /placeholder: Paste an X post URL or post ID
+          - button "Read this post" [ref=e656] [cursor=pointer]
+        - tablist "X card sections" [ref=e657]:
+          - tab "Public" [selected] [ref=e658] [cursor=pointer]
+          - tab "Following" [ref=e659] [cursor=pointer]
+          - tab "One post" [ref=e660] [cursor=pointer]
+          - tab "Live Spaces" [ref=e661] [cursor=pointer]
+          - tab "Saved Spaces" [ref=e662] [cursor=pointer]
+          - tab "Profile" [ref=e663] [cursor=pointer]
+        - generic [ref=e664]:
+          - searchbox "Search public X posts or live Spaces" [ref=e665]: technology
+          - button "Search" [ref=e666] [cursor=pointer]
+        - status [ref=e667]: "X data unavailable: Sign in to your QuantaPhi wallet first.. No estimated or stale records displayed."
+        - paragraph [ref=e669]: No verified X posts available for this view.
+        - generic [ref=e670]:
+          - generic [ref=e671]: No live X data loaded
+          - button "Refresh X data" [ref=e672] [cursor=pointer]
+    - region "X Spaces quick listening carousel and personal indexed space search" [ref=e673]:
+      - generic [ref=e674]:
+        - heading "𝕏 Spaces · Quick Listen" [level=2] [ref=e675]
+        - paragraph [ref=e676]: Find your own indexed conversations, filter by topic, or paste a real X Space link. No invented rooms.
+        - generic [ref=e677]:
+          - searchbox "Search indexed X Spaces by topic or host" [ref=e678]
+          - button "Find live Spaces" [ref=e679] [cursor=pointer]
+          - button "Load my indexed Spaces" [ref=e680] [cursor=pointer]
+        - generic [ref=e681]:
+          - textbox "X Space URL to add to this session" [ref=e682]:
+            - /placeholder: Paste https://x.com/i/spaces/…
+          - button "Add this Space" [ref=e683] [cursor=pointer]
+        - generic [ref=e684]:
+          - textbox "X post URL containing a Space recording or audio clip" [ref=e685]:
+            - /placeholder: X post linking to a recording or Space clip
+          - button "Listen here to shared X clip" [ref=e686] [cursor=pointer]
+        - status [ref=e687]: Ready · select Find live Spaces, load your indexed library or paste a genuine source link.
+        - paragraph [ref=e689]: No matching indexed Spaces. Search another topic or paste an authentic Space URL.
+        - generic [ref=e690]:
+          - button "Space back" [disabled] [ref=e691]
+          - generic [ref=e692]: 0 of 0
+          - button "Space forward" [disabled] [ref=e693]
+        - paragraph [ref=e695]: X controls live Spaces audio. A Space URL does not include an authorized live stream for QuantaPhi. This card shows genuine rooms and only enables local listening when an embeddable source is available.
+    - region "Thanksgiving and Christmas images, videos and website builder" [ref=e696]:
+      - article "Thanksgiving and Christmas media and website builder" [ref=e697]:
+        - generic [ref=e698]:
+          - text: INFINITY 2026® · HOLIDAY STUDIO
+          - heading "Christmas & Thanksgiving" [level=2] [ref=e699]
+          - paragraph [ref=e700]: Browse real holiday images and videos, collect the ones you like, then make a website with Code Phi or create media with Create Phi.
+        - group "Choose holiday" [ref=e701]:
+          - button "Thanksgiving" [pressed] [ref=e702] [cursor=pointer]
+          - button "Christmas" [ref=e703] [cursor=pointer]
+        - paragraph [ref=e704]: Family, food, history & gratitude
+        - generic [ref=e705]:
+          - searchbox "Search holiday images or videos" [ref=e706]: Thanksgiving harvest dinner parade
+          - button "Search images" [ref=e707] [cursor=pointer]
+        - group "Choose media type" [ref=e708]:
+          - button "Images" [pressed] [ref=e709] [cursor=pointer]
+          - button "Videos" [ref=e710] [cursor=pointer]
+        - status [ref=e711]: Showing Thanksgiving media. Search for more real sources.
+        - region "Selected holiday media" [ref=e712]:
+          - img "Thanksgiving dinner"
+          - heading "Thanksgiving dinner" [level=3] [ref=e713]
+          - paragraph [ref=e714]: Mark Miller · CC BY-SA 4.0 · credit and share-alike terms apply
+          - link "Original source" [ref=e715] [cursor=pointer]:
+            - /url: https://commons.wikimedia.org/wiki/File:Turkey_dinner.jpg
+        - generic [ref=e716]:
+          - button "← Previous" [ref=e717] [cursor=pointer]
+          - generic [ref=e718]: 1 / 2
+          - button "Next →" [ref=e719] [cursor=pointer]
+        - generic [ref=e720]:
+          - button "＋ Collect selection" [ref=e721] [cursor=pointer]
+          - button "☆ Star" [ref=e722] [cursor=pointer]
+          - button "Share" [ref=e723] [cursor=pointer]
+        - generic [ref=e724]:
+          - heading "Make your own holiday website" [level=3] [ref=e725]
+          - paragraph [ref=e726]: 1. Start a project (or use your selected project). 2. Collect an image or video. 3. Open Code Phi to build and preview the website. Create Phi opens the asset studio.
+          - textbox "Title or idea for your new website" [ref=e727]:
+            - /placeholder: e.g. Family Thanksgiving recipe and photo website
+          - generic [ref=e728]:
+            - button "＋ Start holiday project" [ref=e729] [cursor=pointer]
+            - button "Build website in Code Phi" [ref=e730] [cursor=pointer]
+            - button "Create assets in Create Phi" [ref=e731] [cursor=pointer]
+          - status [ref=e732]: No project selected. Start one above; collecting will create a local draft.
+          - paragraph [ref=e733]: Project drafts and uploaded media stay on this device until separately published. No wallet coins are minted by these controls.
+          - generic [ref=e734]:
+            - text: Add your own holiday photo
+            - button "Add original image from this device" [ref=e735]
+        - group [ref=e736]:
+          - generic "Create artwork & a short video reel" [ref=e737] [cursor=pointer]
+    - generic "Live radio stations in the media area"
+    - region "Iowa and worldwide live radio station carousel" [ref=e738]:
+      - generic [ref=e739]:
+        - generic [ref=e740]:
+          - heading "📻 Live Radio · State by State" [level=2] [ref=e741]
+          - paragraph [ref=e742]: Browse 15 source-backed broadcasts · filter across all 50 states
+        - generic [ref=e743]:
+          - button "Previous stations" [ref=e744] [cursor=pointer]: ‹
+          - button "Next stations" [ref=e745] [cursor=pointer]: ›
+      - generic [ref=e746]:
+        - text: Choose a state
+        - combobox "Filter radio stations by state" [ref=e747]:
+          - option "All sourced stations" [selected]
+          - option "Alabama"
+          - option "Alaska"
+          - option "Arizona"
+          - option "Arkansas"
+          - option "California"
+          - option "Colorado"
+          - option "Connecticut"
+          - option "Delaware"
+          - option "Florida"
+          - option "Georgia"
+          - option "Hawaii"
+          - option "Idaho"
+          - option "Illinois"
+          - option "Indiana"
+          - option "Iowa"
+          - option "Kansas"
+          - option "Kentucky"
+          - option "Louisiana"
+          - option "Maine"
+          - option "Maryland"
+          - option "Massachusetts"
+          - option "Michigan"
+          - option "Minnesota"
+          - option "Mississippi"
+          - option "Missouri"
+          - option "Montana"
+          - option "Nebraska"
+          - option "Nevada"
+          - option "New Hampshire"
+          - option "New Jersey"
+          - option "New Mexico"
+          - option "New York"
+          - option "North Carolina"
+          - option "North Dakota"
+          - option "Ohio"
+          - option "Oklahoma"
+          - option "Oregon"
+          - option "Pennsylvania"
+          - option "Rhode Island"
+          - option "South Carolina"
+          - option "South Dakota"
+          - option "Tennessee"
+          - option "Texas"
+          - option "Utah"
+          - option "Vermont"
+          - option "Virginia"
+          - option "Washington"
+          - option "West Virginia"
+          - option "Wisconsin"
+          - option "Wyoming"
+          - option "Worldwide"
+      - group "Radio stations" [ref=e748]:
+        - article [ref=e749]:
+          - generic [ref=e750]:
+            - strong [ref=e751]: "1040"
+            - generic [ref=e752]: ▂▅▇▅▂
+          - heading "NEWSRADIO 1040 WHO" [level=3] [ref=e753]
+          - paragraph [ref=e754]: News & Talk · Des Moines
+          - generic [ref=e755]:
+            - button "Listen to NEWSRADIO 1040 WHO" [ref=e756] [cursor=pointer]: ▶ Official player
+            - link "Official source for NEWSRADIO 1040 WHO" [ref=e757] [cursor=pointer]:
+              - /url: https://www.iheart.com/live/1040-who-925/
+              - text: Station info
+            - link "Schedule" [ref=e758] [cursor=pointer]:
+              - /url: https://whoradio.iheart.com/schedule/
+        - article [ref=e759]:
+          - generic [ref=e760]:
+            - strong [ref=e761]: "1460"
+            - generic [ref=e762]: ▂▅▇▅▂
+          - heading "KXNO Sports" [level=3] [ref=e763]
+          - paragraph [ref=e764]: Sports · Des Moines
+          - generic [ref=e765]:
+            - button "Listen to KXNO Sports" [ref=e766] [cursor=pointer]: ▶ Official player
+            - link "Official source for KXNO Sports" [ref=e767] [cursor=pointer]:
+              - /url: https://www.iheart.com/live/1460-and-1063-kxno-921/
+              - text: Station info
+        - article [ref=e768]:
+          - generic [ref=e769]:
+            - strong [ref=e770]: WOI
+            - generic [ref=e771]: ▂▅▇▅▂
+          - heading "Iowa Public Radio News" [level=3] [ref=e772]
+          - paragraph [ref=e773]: Public News · Statewide
+          - generic [ref=e774]:
+            - button "Listen to Iowa Public Radio News" [ref=e775] [cursor=pointer]: ▶ Listen live
+            - link "Official source for Iowa Public Radio News" [ref=e776] [cursor=pointer]:
+              - /url: https://www.iowapublicradio.org/listening-digitally
+              - text: Station info
+        - article [ref=e777]:
+          - generic [ref=e778]:
+            - strong [ref=e779]: "100.3"
+            - generic [ref=e780]: ▂▅▇▅▂
+          - heading "100.3 The Bus" [level=3] [ref=e781]
+          - paragraph [ref=e782]: Classic Hits · Des Moines
+          - generic [ref=e783]:
+            - button "Listen to 100.3 The Bus" [ref=e784] [cursor=pointer]: ▶ Official player
+            - link "Official source for 100.3 The Bus" [ref=e785] [cursor=pointer]:
+              - /url: https://www.iheart.com/live/1003-the-bus-2744/
+              - text: Station info
+        - article [ref=e786]:
+          - generic [ref=e787]:
+            - strong [ref=e788]: "94.1"
+            - generic [ref=e789]: ▂▅▇▅▂
+          - heading "IPR Studio One" [level=3] [ref=e790]
+          - paragraph [ref=e791]: Alternative Music · Statewide
+          - generic [ref=e792]:
+            - button "Listen to IPR Studio One" [ref=e793] [cursor=pointer]: ▶ Listen live
+            - link "Official source for IPR Studio One" [ref=e794] [cursor=pointer]:
+              - /url: https://www.iowapublicradio.org/listening-digitally
+              - text: Station info
+        - article [ref=e795]:
+          - generic [ref=e796]:
+            - strong [ref=e797]: "107.5"
+            - generic [ref=e798]: ▂▅▇▅▂
+          - heading "107.5 Kiss FM" [level=3] [ref=e799]
+          - paragraph [ref=e800]: Pop & Hits · Des Moines
+          - generic [ref=e801]:
+            - button "Listen to 107.5 Kiss FM" [ref=e802] [cursor=pointer]: ▶ Official player
+            - link "Official source for 107.5 Kiss FM" [ref=e803] [cursor=pointer]:
+              - /url: https://www.iheart.com/live/1075-kiss-fm-2740/
+              - text: Station info
+        - article [ref=e804]:
+          - generic [ref=e805]:
+            - strong [ref=e806]: "105.9"
+            - generic [ref=e807]: ▂▅▇▅▂
+          - heading "IPR Classical" [level=3] [ref=e808]
+          - paragraph [ref=e809]: Classical Music · Statewide
+          - generic [ref=e810]:
+            - button "Listen to IPR Classical" [ref=e811] [cursor=pointer]: ▶ Listen live
+            - link "Official source for IPR Classical" [ref=e812] [cursor=pointer]:
+              - /url: https://www.iowapublicradio.org/listening-digitally
+              - text: Station info
+        - article [ref=e813]:
+          - generic [ref=e814]:
+            - strong [ref=e815]: "90.3"
+            - generic [ref=e816]: ▂▅▇▅▂
+          - heading "KEXP" [level=3] [ref=e817]
+          - paragraph [ref=e818]: Independent Music · Seattle
+          - generic [ref=e819]:
+            - button "Listen to KEXP" [ref=e820] [cursor=pointer]: ▶ Listen live
+            - link "Official source for KEXP" [ref=e821] [cursor=pointer]:
+              - /url: https://www.kexp.org/mobile/kexp-livestreams/
+              - text: Station info
+        - article [ref=e822]:
+          - generic [ref=e823]:
+            - strong [ref=e824]: Online
+            - generic [ref=e825]: ▂▅▇▅▂
+          - heading "Jazz24" [level=3] [ref=e826]
+          - paragraph [ref=e827]: Jazz · KNKX Public Radio
+          - generic [ref=e828]:
+            - button "Listen to Jazz24" [ref=e829] [cursor=pointer]: ▶ Listen live
+            - link "Official source for Jazz24" [ref=e830] [cursor=pointer]:
+              - /url: https://www.jazz24.org/streaming-links/
+              - text: Station info
+        - article [ref=e831]:
+          - generic [ref=e832]:
+            - strong [ref=e833]: "88.5"
+            - generic [ref=e834]: ▂▅▇▅▂
+          - heading "KNKX Public Radio" [level=3] [ref=e835]
+          - paragraph [ref=e836]: News & Jazz · Seattle–Tacoma
+          - generic [ref=e837]:
+            - button "Listen to KNKX Public Radio" [ref=e838] [cursor=pointer]: ▶ Listen live
+            - link "Official source for KNKX Public Radio" [ref=e839] [cursor=pointer]:
+              - /url: https://www.knkx.org/stream-knkx-online
+              - text: Station info
+        - article [ref=e840]:
+          - generic [ref=e841]:
+            - strong [ref=e842]: "91.1"
+            - generic [ref=e843]: ▂▅▇▅▂
+          - heading "WFMU Freeform" [level=3] [ref=e844]
+          - paragraph [ref=e845]: Freeform Music · New Jersey
+          - generic [ref=e846]:
+            - button "Listen to WFMU Freeform" [ref=e847] [cursor=pointer]: ▶ Listen live
+            - link "Official source for WFMU Freeform" [ref=e848] [cursor=pointer]:
+              - /url: https://www.wfmu.org/audiostream.shtml
+              - text: Station info
+        - article [ref=e849]:
+          - generic [ref=e850]:
+            - strong [ref=e851]: Online
+            - generic [ref=e852]: ▂▅▇▅▂
+          - heading "RadioMV English" [level=3] [ref=e853]
+          - paragraph [ref=e854]: Christian Radio · Worldwide
+          - generic [ref=e855]:
+            - button "Listen to RadioMV English" [ref=e856] [cursor=pointer]: ▶ Listen live
+            - link "Official source for RadioMV English" [ref=e857] [cursor=pointer]:
+              - /url: https://player.radiomv.com/english.html
+              - text: Station info
+        - article [ref=e858]:
+          - generic [ref=e859]:
+            - strong [ref=e860]: Online
+            - generic [ref=e861]: ▂▅▇▅▂
+          - heading "RadioMV Español" [level=3] [ref=e862]
+          - paragraph [ref=e863]: Christian Radio · Spanish · Worldwide
+          - generic [ref=e864]:
+            - button "Listen to RadioMV Español" [ref=e865] [cursor=pointer]: ▶ Listen live
+            - link "Official source for RadioMV Español" [ref=e866] [cursor=pointer]:
+              - /url: https://player.radiomv.com/spanish.html
+              - text: Station info
+        - article [ref=e867]:
+          - generic [ref=e868]:
+            - strong [ref=e869]: Online
+            - generic [ref=e870]: ▂▅▇▅▂
+          - heading "RadioMV Deutsch" [level=3] [ref=e871]
+          - paragraph [ref=e872]: Christian Radio · German · Worldwide
+          - generic [ref=e873]:
+            - button "Listen to RadioMV Deutsch" [ref=e874] [cursor=pointer]: ▶ Listen live
+            - link "Official source for RadioMV Deutsch" [ref=e875] [cursor=pointer]:
+              - /url: https://player.radiomv.com/german.html
+              - text: Station info
+        - article [ref=e876]:
+          - generic [ref=e877]:
+            - strong [ref=e878]: Online
+            - generic [ref=e879]: ▂▅▇▅▂
+          - heading "RadioMV Slavic" [level=3] [ref=e880]
+          - paragraph [ref=e881]: Christian Radio · Slavic · Worldwide
+          - generic [ref=e882]:
+            - button "Listen to RadioMV Slavic" [ref=e883] [cursor=pointer]: ▶ Listen live
+            - link "Official source for RadioMV Slavic" [ref=e884] [cursor=pointer]:
+              - /url: https://player.radiomv.com/slavic.html
+              - text: Station info
+      - status [ref=e885]: Select a station. Audio starts only when you tap.
+    - region "QuantaPhi button body" [ref=e886]:
+      - link "Open McKee Coins inside QuantaPhi" [ref=e887] [cursor=pointer]:
+        - /url: /mckee-coins/
+        - generic [ref=e888]: 🪙
+        - generic [ref=e889]:
+          - text: McKee
+          - text: Coins
+        - generic [ref=e890]: Coin shop
+      - link "Future left arm sponsor spot" [ref=e891] [cursor=pointer]:
+        - /url: "#sponsorBoard"
+        - generic [ref=e892]:
+          - strong [ref=e893]: Your Site
+          - text: 1000 ★ · 30 days
+      - region "ShopLC channel" [ref=e894]:
+        - link "Open ShopLC channel inside QuantaPhi" [ref=e895] [cursor=pointer]:
+          - /url: https://quantaphi.org/shoplc/
+          - generic [ref=e896]: 🌺
+          - generic [ref=e897]: ShopLC
+          - generic [ref=e898]: Live channel
+      - link "Future right arm sponsor spot" [ref=e899] [cursor=pointer]:
+        - /url: "#sponsorBoard"
+        - generic [ref=e900]:
+          - strong [ref=e901]: Your Site
+          - text: 1000 ★ · 30 days
+      - generic "Business legs" [ref=e902]:
+        - link "Open IBM inside QuantaPhi" [ref=e903] [cursor=pointer]:
+          - /url: /ibm/
+          - strong [ref=e904]: IBM
+          - generic [ref=e905]: LEFT LEG
+        - link "Open GPT inside QuantaPhi" [ref=e906] [cursor=pointer]:
+          - /url: /gpt/
+          - strong [ref=e907]: GPT
+          - generic [ref=e908]: RIGHT LEG
+      - generic "Future sponsor shoes" [ref=e909]:
+        - button "Expand the original Bitcoin Crusher slot machine on this QuantaPhi page" [ref=e910] [cursor=pointer]:
+          - generic [ref=e911]:
+            - strong [ref=e912]:
+              - text: Bitcoin
+              - text: Crusher
+            - generic [ref=e914]: ▶ Play here
+        - link "Future right shoe sponsor spot" [ref=e915] [cursor=pointer]:
+          - /url: "#sponsorBoard"
+          - generic [ref=e916]:
+            - strong [ref=e917]: Your Site
+            - generic [ref=e918]: 1000 ★ · 30d
+    - region "Developer · Build into the site" [ref=e919]:
+      - generic [ref=e920]:
+        - generic [ref=e921]: INFINITY® · CREATE ON QUANTAPHI
+        - heading "Developer · Build into the site" [level=2] [ref=e922]
+        - paragraph [ref=e923]: Build with original Quick Cards or explore real developer sources. Search profiles, buttons, carousels and more; review every proposed change before it reaches the public site.
+      - group "Developer carousel navigation" [ref=e924]:
+        - button "Previous developer card" [ref=e925] [cursor=pointer]: ‹
+        - strong [ref=e926]: Media Star
+        - button "Next developer card" [ref=e927] [cursor=pointer]: ›
+      - group "Choose a developer tool" [ref=e928]:
+        - button "Media Star" [pressed] [ref=e929] [cursor=pointer]
+        - button "Quick Card" [ref=e931] [cursor=pointer]
+        - button "501 Affiliates" [ref=e933] [cursor=pointer]
+        - button "Infinity Brands" [ref=e935] [cursor=pointer]
+        - button "Code Phi · Create Phi" [ref=e937] [cursor=pointer]
+      - generic "Media Star original builder" [ref=e939]:
+        - group "Media Star original Quick Card" [ref=e940]:
+          - generic [ref=e941]:
+            - img "Original Media Star app artwork" [ref=e943]
+            - generic [ref=e944]:
+              - generic [ref=e945]: INFINITY® · ORACLE OCTAVES
+              - heading "Media Star" [level=3] [ref=e946]
+              - paragraph [ref=e947]: Create and export your own playable media card.
+          - button "Create Media Star · in this card" [ref=e948] [cursor=pointer]
+          - text: ★
+      - status [ref=e949]: 1 of 15 · Create and export your own playable media card.
+      - generic "Discover more developer cards and propose safe site changes" [ref=e950]:
+        - heading "Explore developer building blocks" [level=3] [ref=e951]
+        - paragraph [ref=e952]: Original site builders, official developer references, and thousands of real GitHub source cards. Search your indexed library first, then explore additional GitHub projects.
+        - region "Search the indexed Developer source catalog" [ref=e953]:
+          - heading "Browse the indexed GitHub library" [level=4] [ref=e954]
+          - paragraph [ref=e955]: Find a real repository by name, topic or purpose; open its working design workspace in the card. Only reviewed source metadata appears here.
+          - search [ref=e956]:
+            - combobox "Filter indexed developer cards by topic" [ref=e957]:
+              - option "All development topics" [selected]
+              - option "Profiles & identity"
+              - option "Carousels & sliders"
+              - option "Buttons & controls"
+              - option "Power chains & workflows"
+              - option "Quick Cards & widgets"
+              - option "Design systems"
+              - option "Android & PWA"
+              - option "Sign-in & OAuth"
+              - option "Forms & validation"
+              - option "Music players"
+              - option "Video players"
+              - option "Search & discovery"
+              - option "Maps & locations"
+              - option "Shopping cards"
+              - option "Checkout interfaces"
+              - option "Analytics dashboards"
+              - option "Site publishers & CMS"
+              - option "AI assistants"
+              - option "Accessibility"
+              - option "Dashboard layouts"
+              - option "Communities & feeds"
+              - option "Messaging & chat"
+              - option "Menus & navigation"
+              - option "Themes & styles"
+            - searchbox "Search indexed developer cards" [ref=e958]
+            - button "Find in library" [ref=e959] [cursor=pointer]
+          - status [ref=e960]: 1–8 of 2273 matches · 2,273 indexed GitHub source cards
+          - generic "Matching indexed developer cards" [ref=e961]:
+            - button "Open searxng in Developer card" [ref=e962] [cursor=pointer]:
+              - strong [ref=e963]: searxng
+              - generic [ref=e964]: Profiles & identity
+            - button "Open awesome-github-profile-readme in Developer card" [ref=e965] [cursor=pointer]:
+              - strong [ref=e966]: awesome-github-profile-readme
+              - generic [ref=e967]: Profiles & identity
+            - button "Open social-analyzer in Developer card" [ref=e968] [cursor=pointer]:
+              - strong [ref=e969]: social-analyzer
+              - generic [ref=e970]: Profiles & identity
+            - button "Open github-profile-readme-generator in Developer card" [ref=e971] [cursor=pointer]:
+              - strong [ref=e972]: github-profile-readme-generator
+              - generic [ref=e973]: Profiles & identity
+            - button "Open profile-summary-for-github in Developer card" [ref=e974] [cursor=pointer]:
+              - strong [ref=e975]: profile-summary-for-github
+              - generic [ref=e976]: Profiles & identity
+            - button "Open markdown-badges in Developer card" [ref=e977] [cursor=pointer]:
+              - strong [ref=e978]: markdown-badges
+              - generic [ref=e979]: Profiles & identity
+            - button "Open tracy in Developer card" [ref=e980] [cursor=pointer]:
+              - strong [ref=e981]: tracy
+              - generic [ref=e982]: Profiles & identity
+            - button "Open py-spy in Developer card" [ref=e983] [cursor=pointer]:
+              - strong [ref=e984]: py-spy
+              - generic [ref=e985]: Profiles & identity
+          - generic [ref=e986]:
+            - button "Previous indexed results" [disabled] [ref=e987]
+            - button "Next indexed results" [ref=e988] [cursor=pointer]
+        - form "Find original developer resources" [ref=e989]:
+          - combobox "Developer topic" [ref=e990]:
+            - option "Profiles & identity" [selected]
+            - option "Carousels & sliders"
+            - option "Buttons & controls"
+            - option "Power chains & workflows"
+            - option "Quick Cards & widgets"
+            - option "Design systems"
+            - option "Android & PWA"
+            - option "Sign-in & OAuth"
+            - option "Forms & validation"
+            - option "Music players"
+            - option "Video players"
+            - option "Search & discovery"
+            - option "Maps & locations"
+            - option "Shopping cards"
+            - option "Checkout interfaces"
+            - option "Analytics dashboards"
+            - option "Site publishers & CMS"
+            - option "AI assistants"
+            - option "Accessibility"
+            - option "Dashboard layouts"
+            - option "Communities & feeds"
+            - option "Messaging & chat"
+            - option "Menus & navigation"
+            - option "Themes & styles"
+          - searchbox "Extra GitHub search terms" [ref=e991]
+          - button "Find source cards" [ref=e992] [cursor=pointer]
+        - status [ref=e994]: Indexed 2,273 genuine GitHub source cards for review. Browse with the arrows or search more. No third-party code is running.
+    - region "Build a billboard button" [ref=e995]:
+      - heading "Build a billboard button" [level=2] [ref=e996]
+      - paragraph [ref=e997]:
+        - text: Future body spots can be rented for
+        - strong [ref=e998]: 1000 Star Coins
+        - text: for
+        - strong [ref=e999]: 30 days
+        - text: . Design the button yourself, upload an image, or import a button file.
+      - generic [ref=e1000]:
+        - generic [ref=e1001]: 1000 Star Coins
+        - generic [ref=e1002]: 30-day position
+        - generic [ref=e1003]: 1 sponsor per spot
+        - generic [ref=e1004]: click tracking
+      - generic [ref=e1005]:
+        - generic [ref=e1006] [cursor=pointer]: Upload button image
+        - generic [ref=e1007] [cursor=pointer]: Import button file
+      - generic [ref=e1008]: Choose one of the green arms or black shoes, then add a design. This is a preview only; the 1000-Star-Coin checkout is not active yet.
+      - paragraph [ref=e1009]: Imported HTML is never executed in preview. A paid version can validate the destination URL, design file, start date and automatic 30-day expiration before publishing.
+  - contentinfo "QuantaPhi site information" [ref=e1010]:
+    - paragraph [ref=e1011]: QuantaPhi · AI research, media and learning
+    - navigation "Legal and site links" [ref=e1012]:
+      - link "Home" [ref=e1013] [cursor=pointer]:
+        - /url: /
+      - link "About" [ref=e1014] [cursor=pointer]:
+        - /url: /about.html
+      - link "Privacy Policy" [ref=e1015] [cursor=pointer]:
+        - /url: /privacy.html
+      - link "Learn" [ref=e1016] [cursor=pointer]:
+        - /url: /learn/
+  - text: \n \n
+  - button "Connect Bubbles AI voice or open conversation" [ref=e1017] [cursor=pointer]
+  - text: ☰ ✓ ✓ ✓
+```
