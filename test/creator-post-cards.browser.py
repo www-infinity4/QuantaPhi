@@ -2,6 +2,7 @@
 import functools
 import json
 import os
+import xml.etree.ElementTree as ET
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
@@ -28,6 +29,12 @@ def run():
         Thread(target=server.serve_forever, daemon=True).start()
         base = f'http://127.0.0.1:{server.server_port}'
     checks = []
+    atom = ET.parse(ROOT / 'test/fixtures/autism-out-loud-uploads.xml').getroot()
+    ns = {'a': 'http://www.w3.org/2005/Atom', 'yt': 'http://www.youtube.com/xml/schemas/2015'}
+    becki_uploads = [{'videoId': e.findtext('yt:videoId', namespaces=ns),
+                      'title': e.findtext('a:title', namespaces=ns),
+                      'sourceUrl': 'https://www.youtube.com/watch?v='+e.findtext('yt:videoId', namespaces=ns),
+                      'publishedAt': e.findtext('a:published', namespaces=ns)} for e in atom.findall('a:entry', ns)]
     try:
         with sync_playwright() as p:
             launch = {'headless': True}
@@ -38,9 +45,17 @@ def run():
                 context = browser.new_context(viewport={'width': width, 'height': 900}, timezone_id='America/Chicago', accept_downloads=True)
                 page = context.new_page()
                 widget_requests = []
+                becki_feed_available = False
                 def route(request):
                     url = request.request.url
-                    if url.startswith('https://platform.twitter.com/widgets.js'):
+                    if '/api/creator-uploads?channel=UC4ZlERGU2sUoBP_ssCagn5g' in url:
+                        if becki_feed_available:
+                            request.fulfill(status=200, content_type='application/json', body=json.dumps({
+                                'ok': True, 'channelId': 'UC4ZlERGU2sUoBP_ssCagn5g', 'complete': False,
+                                'source': 'YouTube public uploads RSS', 'videos': becki_uploads}))
+                        else:
+                            request.fulfill(status=503, content_type='application/json', body='{"ok":false}')
+                    elif url.startswith('https://platform.twitter.com/widgets.js'):
                         widget_requests.append(url)
                         if len(widget_requests) == 1:
                             request.abort()
@@ -144,6 +159,37 @@ def run():
                 expect(stage.locator('[data-source-id="abbecadventures-video-6346365875734e4f666a4d"]')).to_be_visible()
                 checks.append(f'{width}px: 12 original YouTube source cards with media placement in Oracle')
 
+                # Julie Deru uses the SAME Abbe player and actual Oracle carousel,
+                # with no frame or provider request until the viewer chooses Play.
+                page.goto(base+'/source-quick-card.html?card=julie-deru-youtube', wait_until='domcontentloaded')
+                julie = page.locator('.youtube-creator-post-card')
+                expect(julie).to_be_visible()
+                expect(julie).to_contain_text('Julie Deru · Public YouTube videos')
+                expect(julie).to_contain_text('2 source-identified videos')
+                assert julie.locator('iframe').count()==0
+                julie_search=julie.get_by_role('searchbox',name='Search Julie Deru indexed videos')
+                julie_search.fill('trees')
+                expect(julie.get_by_role('status')).to_contain_text('1 of 1')
+                assert julie.get_by_role('link',name='Read original on YouTube').get_attribute('href')=='https://www.youtube.com/watch?v=G6zpr59jEas'
+                julie_search.fill('nothing-here-xyz')
+                expect(julie.get_by_role('status')).to_contain_text('No indexed videos match')
+                julie_search.fill('')
+                with page.expect_download() as julie_download:
+                    julie.get_by_role('button',name='Export indexed database').click()
+                exported_julie=json.loads(Path(julie_download.value.path()).read_text())
+                assert len(exported_julie['videos'])==2 and exported_julie['coverage']['complete'] is False
+                julie.get_by_role('button',name='Play video in card').click()
+                expect(julie.locator('iframe')).to_have_attribute('src','https://www.youtube-nocookie.com/embed/G6zpr59jEas')
+                julie.get_by_role('button',name='Stop playback').click()
+                expect(julie.locator('iframe')).to_have_count(0)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'),'Julie Deru card overflow'
+                page.goto(base+'/?card=julie-deru-youtube',wait_until='domcontentloaded')
+                stage=page.locator('#oracleCardStage')
+                expect(stage.locator('[data-source-id="julie-deru-youtube"] .youtube-creator-post-card')).to_be_visible(timeout=20000)
+                chooser=page.locator('#oracleCardChooser')
+                expect(chooser.locator('option[value^="source-julie-deru-"]')).to_have_count(3)
+                checks.append(f'{width}px: Julie Deru source Quick Cards, search, export, original link, one-player stop and Oracle placement')
+
                 # A deterministic, source-shaped D1 response tests the NEW family
                 # channel interface without assuming external Worker availability in CI.
                 family_fixture={'channel':'family-parenting-tv','partial':True,'videos':[
@@ -190,11 +236,125 @@ def run():
                     'src','https://www.youtube-nocookie.com/embed/PyUwXoTabPA')
                 reviewed.get_by_role('button',name='Stop playback').click()
                 expect(reviewed.locator('iframe')).to_have_count(0)
+                # Owner cards have an in-card View More feed, not a dead link:
+                # six per page, more real owner URLs, and verified creator RSS.
+                reviewed.get_by_role('button',name='View more videos').click()
+                more=reviewed.locator('.qcx-owner-more-videos')
+                expect(more).to_be_visible()
+                expect(more.get_by_role('combobox',name='Filter by video channel')).to_have_value('owner')
+                expect(more.locator('.qcx-mix-entry')).to_have_count(6)
+                more.get_by_role('button',name='Load more videos').click()
+                assert more.locator('.qcx-mix-entry').count()>=11, 'View More must page actual owner links'
+                expect(more).to_contain_text('oxVpgLW2k2c')
+                expect(more).to_contain_text('O5wUpS5z4SI')
+                more.get_by_role('button',name='Play in card').first.click()
+                expect(more.locator('iframe')).to_have_count(1)
+                reviewed.locator('form.qcx-search-form').get_by_role('button',name='Play in card').click()
+                expect(more.locator('iframe')).to_have_count(0)
+                expect(reviewed.locator('iframe')).to_have_count(1)
+                reviewed.get_by_role('button',name='Stop playback').first.click()
+                expect(reviewed.locator('iframe')).to_have_count(0)
+                more.get_by_role('combobox',name='Filter by video channel').select_option('gana')
+                assert more.locator('.qcx-mix-entry').count()>=1, 'Verified channel filter must show real seed videos'
+                reviewed.get_by_role('button',name='Hide more videos').click()
+                expect(more).to_be_hidden()
                 assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Reviewed video overflow'
                 page.goto(base+'/?card='+reviewed_id,wait_until='domcontentloaded')
                 expect(page.locator('#oracleCardStage [data-source-id="'+reviewed_id+'"]')).to_be_visible(timeout=20000)
                 assert page.locator('#oracleCardChooser option[value="source-'+reviewed_id+'"]').count()==1
                 checks.append(f'{width}px: owner video as its own public Oracle source card, opt-in player and Stop')
+
+                # Mixed YouTube creators: paged source-backed cards, owner additions,
+                # opt-in single YouTube frame, saved links, media department.
+                page.goto(base+'/source-quick-card.html?card=youtube-creator-mix',wait_until='domcontentloaded')
+                mix=page.locator('.youtube-creator-mixed-card')
+                expect(mix).to_be_visible()
+                expect(mix.locator('.qcx-mix-entry')).to_have_count(6)
+                expect(mix.locator('iframe')).to_have_count(0)
+                mix.get_by_role('button',name='Load more videos').click()
+                assert mix.locator('.qcx-mix-entry').count()>=7, 'Load More should paginate inspected uploads'
+                mix.get_by_role('searchbox',name='Search loaded creator videos').fill('ice cream')
+                expect(mix.locator('.qcx-mix-entry')).to_have_count(1)
+                expect(mix).to_contain_text('Everyone Needed Mama')
+                mix.get_by_role('button',name='Play in card').click()
+                expect(mix.locator('iframe')).to_have_attribute('src','https://www.youtube-nocookie.com/embed/OqRb8RKNgQQ')
+                mix.get_by_role('button',name='Stop playback').click()
+                expect(mix.locator('iframe')).to_have_count(0)
+                mix.get_by_role('searchbox',name='Search loaded creator videos').fill('')
+                mix.get_by_role('textbox',name='Add channel or video').fill('https://youtu.be/O4LxiKwh6E0')
+                mix.get_by_role('button',name='Add channel or video').click()
+                mix.get_by_role('combobox',name='Filter by video channel').select_option('saved')
+                expect(mix.locator('.qcx-mix-entry')).to_have_count(1)
+                expect(mix.locator('.qcx-mix-entry')).to_contain_text('O4LxiKwh6E0')
+                page.reload(wait_until='domcontentloaded')
+                mix=page.locator('.youtube-creator-mixed-card')
+                mix.get_by_role('combobox',name='Filter by video channel').select_option('saved')
+                expect(mix.locator('.qcx-mix-entry')).to_have_count(1)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Mixed YouTube overflow'
+                page.goto(base+'/?card=youtube-creator-mix',wait_until='domcontentloaded')
+                expect(page.locator('#oracleCardStage [data-source-id="youtube-creator-mix"] .youtube-creator-mixed-card')).to_be_visible(timeout=20000)
+                assert page.locator('#oracleCardChooser option[value="source-youtube-creator-mix"]').count()==1
+                checks.append(f'{width}px: 3-channel creator mix, Load More, single player, saved owner link, Oracle/media and no overflow')
+
+                # LANDing Autism: independently selectable original publisher card.
+                page.goto(base+'/source-quick-card.html?card=landing-autism-youtube',wait_until='domcontentloaded')
+                landing=page.locator('.youtube-creator-mixed-card')
+                expect(landing).to_be_visible()
+                expect(landing).to_contain_text('LANDing Autism · Full channel Quick Card')
+                expect(landing.get_by_role('combobox',name='Filter by video channel')).to_have_value('landing')
+                expect(landing.locator('.qcx-mix-entry')).to_have_count(6)
+                expect(landing.locator('iframe')).to_have_count(0)
+                landing.get_by_role('searchbox',name='Search loaded creator videos').fill('Penelope')
+                expect(landing).to_contain_text('Penelope Takes Her FIRST STEPS!!')
+                landing.get_by_role('button',name='Play in card').click()
+                expect(landing.locator('iframe')).to_have_attribute('src','https://www.youtube-nocookie.com/embed/QR_c5m1RLtk')
+                landing.get_by_role('button',name='Stop playback').click()
+                expect(landing.locator('iframe')).to_have_count(0)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'LANDing Autism Quick Card overflow'
+                page.goto(base+'/?card=landing-autism-youtube',wait_until='domcontentloaded')
+                expect(page.locator('#oracleCardStage [data-source-id="landing-autism-youtube"] .youtube-creator-mixed-card')).to_be_visible(timeout=20000)
+                assert page.locator('#oracleCardChooser option[value="source-landing-autism-youtube"]').count()==1
+                checks.append(f'{width}px: LANDing Autism source channel in Oracle, Play/Stop, mobile no overflow')
+
+                # Becki: reviewed fallback works with RSS unavailable; an observed
+                # public-feed fixture then exercises paging and channel isolation.
+                page.goto(base+'/source-quick-card.html?card=autism-out-loud-youtube',wait_until='domcontentloaded')
+                becki=page.locator('.youtube-creator-mixed-card')
+                expect(becki).to_contain_text('Becki | Autism Out Loud Coach · Full channel Quick Card')
+                expect(becki.get_by_role('combobox',name='Filter by video channel')).to_have_value('autism-out-loud')
+                expect(becki.locator('.qcx-mix-entry')).to_have_count(6)
+                expect(becki.locator('.qcx-mix-entry').first).to_contain_text('When My Autistic Daughter Has No Wet Wipes!')
+                expect(becki.get_by_role('link',name='Full Becki | Autism Out Loud Coach videos on YouTube')).to_have_attribute('href','https://www.youtube.com/@autismoutloudcoach/shorts')
+                expect(becki.locator('iframe')).to_have_count(0)
+                assert becki.get_by_role('button',name='Play in card').first.bounding_box()['height']>=44
+                expect(becki.get_by_role('status').first).to_contain_text('of 16 loaded videos')
+                becki.get_by_role('button',name='Load more videos').click()
+                expect(becki.locator('.qcx-mix-entry')).to_have_count(12)
+                becki_feed_available=True
+                page.reload(wait_until='domcontentloaded')
+                becki=page.locator('.youtube-creator-mixed-card')
+                expect(becki.get_by_role('status').first).to_contain_text('of 16 loaded videos')
+                expect(becki.locator('.qcx-mix-entry').first).to_contain_text('When My Autistic Daughter Has No Wet Wipes!')
+                becki.get_by_role('button',name='Load more videos').click()
+                expect(becki.locator('.qcx-mix-entry')).to_have_count(12)
+                search=becki.get_by_role('searchbox',name='Search loaded creator videos')
+                search.fill('wet wipes')
+                expect(becki.locator('.qcx-mix-entry')).to_have_count(1)
+                becki.get_by_role('button',name='Play in card',exact=True).click()
+                expect(becki.locator('iframe')).to_have_attribute('src','https://www.youtube-nocookie.com/embed/L9x-4pLKG50')
+                becki.get_by_role('button',name='Stop playback',exact=True).click()
+                expect(becki.locator('iframe')).to_have_count(0)
+                search.fill('')
+                becki.get_by_role('button',name='Play in card').nth(0).click()
+                becki.get_by_role('button',name='Play in card').nth(1).click()
+                expect(becki.locator('iframe')).to_have_count(1)
+                becki.get_by_role('button',name='Stop playback',exact=True).filter(visible=True).click()
+                expect(becki.locator('iframe')).to_have_count(0)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Becki channel Quick Card overflow'
+                page.goto(base+'/?card=autism-out-loud-youtube',wait_until='domcontentloaded')
+                expect(page.locator('#oracleCardStage [data-source-id="autism-out-loud-youtube"] .youtube-creator-mixed-card')).to_be_visible(timeout=20000)
+                assert page.locator('#oracleCardChooser option[value="source-autism-out-loud-youtube"]').count()==1
+                checks.append(f'{width}px: Becki channel, requested video, Shorts link, RSS fallback, Load More, search, one player, Stop and no overflow')
 
                 context.close()
             browser.close()
