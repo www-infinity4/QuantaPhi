@@ -3,14 +3,21 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {Script} from 'node:vm';
 import {QUICK_CARD_SOURCES,findSourceCard,validSourceCard,PUBLIC_SOURCE_IDS,isPublicSourceCard} from '../source-quick-cards.mjs';
+import {CREATOR_SOURCES} from '../creator-post-catalog.mjs';
+import {YOUTUBE_CREATOR_SOURCES} from '../youtube-creator-catalog.mjs';
+import {JULIE_DERU_SOURCES} from '../julie-deru-catalog.mjs';
+import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE,AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE} from '../youtube-creator-mixed-core.mjs';
+import {REVIEWED_OWNER_VIDEO_CARDS} from '../youtube-owner-video-links.mjs';
+import {FAMILY_TV_SOURCE} from '../family-parenting-tv-core.mjs';
+import {MILK_MAMAS_SOURCE} from '../milk-mamas-catalog.mjs';
 const home=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const detail=readFileSync(new URL('../source-quick-card.html',import.meta.url),'utf8');
 const launcher=readFileSync(new URL('../source-quick-cards.mjs',import.meta.url),'utf8');
 const deck=readFileSync(new URL('../oracle-card-deck.js',import.meta.url),'utf8');
 const tools=readFileSync(new URL('../quanta-card-experience.mjs',import.meta.url),'utf8');
-test('all twenty provider quick cards exist, have unique IDs and real HTTPS original links',()=>{
- assert.equal(QUICK_CARD_SOURCES.length,20);
- assert.equal(new Set(QUICK_CARD_SOURCES.map(c=>c.id)).size,20);
+test('all twenty-four provider quick cards exist, have unique IDs and real HTTPS original links',()=>{
+ assert.equal(QUICK_CARD_SOURCES.length,24);
+ assert.equal(new Set(QUICK_CARD_SOURCES.map(c=>c.id)).size,24);
  for(const card of QUICK_CARD_SOURCES){
   assert.ok(validSourceCard(card),card.id);
   assert.equal(findSourceCard(card.id),card);
@@ -20,7 +27,7 @@ test('all twenty provider quick cards exist, have unique IDs and real HTTPS orig
  }
  assert.equal(findSourceCard('not-registered'),null);
  assert.deepEqual(QUICK_CARD_SOURCES.map(p=>p.id),
- ['google','youtube','facebook','instagram','chatgpt','gemini','claude','copilot','x','reddit','tiktok','whatsapp','bing','yahoo-news','cnn','fox-one','fox-one-live-news','fox-news','tv-guide','starmaker']);
+ ['google','youtube','facebook','instagram','chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','x','reddit','tiktok','whatsapp','bing','yahoo-news','cnn','fox-one','fox-one-live-news','fox-news','tv-guide','starmaker','harley-davidson','indian-motorcycle']);
 });
 test('Google and Bing start real engine requests inside the Infinity Viewer',()=>{
  for(const id of ['google','bing']){
@@ -36,7 +43,7 @@ test('Google and Bing start real engine requests inside the Infinity Viewer',()=
 });
 test('homepage and Oracle swipe each original provider card with its controls, no viewer detour',()=>{
  assert.match(home,/id="siteQuickCards"/);
- assert.match(home,/source-quick-cards\.mjs\?v=20261027-siteviewer1/);
+ assert.match(home,/source-quick-cards\.mjs\?v=20261106-gemini-oncard1/);
  assert.match(launcher,/item\.dataset\.sourceId=card\.id/);
  assert.match(launcher,/mountCardTools\(tools,card\)/);
  assert.match(launcher,/quantaphi:source-cards-ready/);
@@ -70,7 +77,9 @@ test('provider permissions and content limitations remain explicit',()=>{
  assert.ok(!launcher.includes('localStorage.setItem'));
  assert.ok(!launcher.includes('navigator.geolocation'));
  assert.ok(!launcher.includes('navigator.mediaDevices.getUserMedia'));
- assert.ok(!launcher.includes('fetch('));
+ assert.match(launcher,/fetch\(GEMINI_CARD_API/,'Gemini is allowed to use its verified in-card API route');
+ assert.match(launcher,/client\.call\('\/accounts'\)/,'Google accounts come from wallet-verified connection service');
+ assert.doesNotMatch(launcher,/fetch\(\s*['\"]https:\/\/gemini\.google\.com/,'No consumer Gemini cookie or session scraping');
 });
 
 test('cross-origin links cannot white-screen the local Infinity iframe',()=>{
@@ -114,12 +123,22 @@ test('functional source cards enter Public while link-only integrations remain s
  assert.deepEqual(PUBLIC_SOURCE_IDS,[
   'google','bing','youtube','reddit','x','tiktok','starmaker','fox-one','fox-one-live-news',
   'cnn','fox-news','yahoo-news','tv-guide','facebook','instagram','whatsapp',
-  'chatgpt','gemini','claude','copilot'
+  'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
+  ...CREATOR_SOURCES.map(c=>c.id),
+  ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
+  ...JULIE_DERU_SOURCES.map(c=>c.id),
+  CREATOR_MIX_SOURCE.id,
+  LANDING_AUTISM_SOURCE.id,
+  AGORA_SOU_MAE_SOURCE.id,
+ AUTISM_OUT_LOUD_SOURCE.id,
+  ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
+  FAMILY_TV_SOURCE.id,
+  MILK_MAMAS_SOURCE.id
  ]);
- assert.equal(PUBLIC_SOURCE_IDS.length,20);
+ assert.equal(PUBLIC_SOURCE_IDS.length,31+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length);
  assert.equal(isPublicSourceCard(findSourceCard('chatgpt')),true);
  for(const card of QUICK_CARD_SOURCES)assert.equal(isPublicSourceCard(card),PUBLIC_SOURCE_IDS.includes(card.id));
- assert.match(launcher,/QUICK_CARD_SOURCES.filter\(isPublicSourceCard\)/);
+ assert.match(launcher,/ACTIVE_SOURCE_CARDS\.filter\(isPublicSourceCard\)/);
  assert.match(deck,/node.dataset.sourceReady!=='true'/);
  assert.match(deck,/const requested=entries.find/);
 });

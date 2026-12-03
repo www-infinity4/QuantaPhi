@@ -1,7 +1,9 @@
 import {cloudStarCoinBackup} from './starcoin-backup.mjs';
+import {globalUserIdentity} from '../unified-wallet/device-number-core.mjs';
 import {digest} from './vault.mjs';
 import {PROVIDERS} from './authorization.mjs';
 import {safeConnectionFailure} from './completion.mjs';
+import {cloudflareScopeConfigProof} from './scope-config.mjs';
 import {CONNECTOR_REQUIREMENTS,cloudflareAvailableActions,cloudflareScopeInventory,resolveCloudflareScopeConfig} from './providers.mjs';
 const ORIGINS = new Set(['https://quantaphi.org','https://www.quantaphi.org']);
 export const PREFIX = '/api/bubbles/connections';
@@ -18,10 +20,17 @@ export async function walletIdentity(request,env) {
     return env.CONNECTIONS.get(env.CONNECTIONS.idFromName('connector-pairing-v1')).pairIdentity({token:authorization.slice(7)});
   }
   if (!env.BOT_WALLET?.fetch) throw Error('wallet_validation_unavailable');
-  const response = await env.BOT_WALLET.fetch('https://wallet.internal/v1/wallet/state',{
-    headers:{Authorization:authorization},signal:AbortSignal.timeout(9000)});
-  if (!response.ok) throw Error('verified_wallet_required');
-  const value = await response.json(), id = value?.user?.id;
+  // Signing in needs a verified account, not balances, token lists or history.
+  // A storage outage must not be reported as a rejected or revoked credential.
+  let response,value;
+  try{
+    response = await env.BOT_WALLET.fetch('https://wallet.internal/v1/wallet/identity',{
+      headers:{Authorization:authorization},signal:AbortSignal.timeout(9000)});
+  }catch{throw Error('wallet_validation_unavailable');}
+  if ([401,403,404].includes(response.status)) throw Error('verified_wallet_required');
+  if (!response.ok) throw Error('wallet_validation_unavailable');
+  try{value=await response.json();}catch{throw Error('wallet_validation_unavailable');}
+  const id = value?.user?.id;
   if (!value.ok || !((typeof id === 'string' && id.length > 0 && id.length < 160) || (Number.isSafeInteger(id) && id >= 0))) throw Error('verified_wallet_required');
   // Binding uses the authenticated device session, not browser-provided IDs.
   return {userId:String(id),sessionId:await digest(authorization)};
@@ -54,11 +63,13 @@ const HANDOFF_FAILURE_REASONS=Object.freeze({
 });
 export function callbackPage(provider,result='',reason='') {
   if(!['google','github','cloudflare'].includes(provider))return new Response('Unknown provider',{status:404});
-  const details=Object.hasOwn(OAUTH_RETURN_REASONS,reason)?OAUTH_RETURN_REASONS[reason]:null;
+  const providerName={google:'Google',github:'GitHub',cloudflare:'Cloudflare'}[provider];
+  const details=Object.hasOwn(OAUTH_RETURN_REASONS,reason)?OAUTH_RETURN_REASONS[reason].replaceAll('Cloudflare',providerName):null;
+  const returnPath=(provider==='google'||provider==='cloudflare')&&result==='received'?'/bubbles-accounts.html?return='+provider:'/bubbles.html';
   const message=result==='received'
     ? 'Authorization received securely. Return to Bubbles to verify and finish connecting your account.'
     : result==='declined'
-      ? 'Cloudflare declined the requested access. No authorization was completed. Return to Bubbles to review your connection.'
+      ? providerName+' declined the requested access. No authorization was completed. Return to Bubbles to review your connection.'
     : result==='failed'
       ? 'The authorization could not be received. Return to Bubbles and retry the sign-in.'
       : 'Return to Bubbles to check your account connection.';
@@ -66,7 +77,7 @@ export function callbackPage(provider,result='',reason='') {
   // The callback has already redirected away from the provider code. Offer
   // user-initiated navigation to the registered Android return intent or to
   // the Chrome/PWA account page. Neither link carries OAuth state or tokens.
-  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f4f0"><title>Return to Bubbles</title><link rel="stylesheet" href="/bubbles-auth.css?v=20261026-oracle-auth1"></head><body class="bubbles-auth-page"><main class="bubbles-auth-shell"><article class="auth-return-card"><h1>Return to Bubbles</h1><p>'+message+'</p>'+detailLine+'<p><a class="auth-action auth-primary" href="/bubbles.html">Continue in Bubbles</a><a class="auth-action" href="quantaphi-bubbles://return">Return to Bubbles Android app</a></p><p><a href="/bubbles-accounts.html">Account connections</a></p><p class="auth-intro">Connection is not confirmed until Bubbles checks your account securely.</p></article></main><script type="module" src="/bubbles-auth-return.mjs?v=20261026-oauth-finalize2"></script></body></html>';
+  const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f4f0"><title>Return to Bubbles</title><link rel="stylesheet" href="/bubbles-auth.css?v=20261026-oracle-auth1"></head><body class="bubbles-auth-page"><main class="bubbles-auth-shell"><article class="auth-return-card"><h1>Return to Bubbles</h1><p>'+message+'</p>'+detailLine+'<p><a class="auth-action auth-primary" href="'+returnPath+'">Continue in Bubbles</a><a class="auth-action" href="quantaphi-bubbles://return">Return to Bubbles Android app</a></p><p><a href="/bubbles-accounts.html">Account connections</a></p><p class="auth-intro">Connection is not confirmed until Bubbles checks your account securely.</p></article></main><script type="module" src="/bubbles-auth-return.mjs?v=20261105-cloudflare-google-return3"></script></body></html>';
   return new Response(html,{headers:{'Content-Type':'text/html; charset=utf-8','Cache-Control':'no-store',
     'Referrer-Policy':'no-referrer','Content-Security-Policy':"default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'",
     'X-Content-Type-Options':'nosniff'}});
@@ -85,7 +96,8 @@ export async function handleConnections(request,env,resolveService) {
     return json(origin,{ok:true,configured,clientIdPrefix:configured?clientId.slice(0,16):null,
       scopeInventory:{serverAllowlistCount:inventory.serverAllowlistCount,
         signInRequestScopeCount:inventory.signInRequestScopeCount,
-        supportsChunkedAllowlist:true}});
+        supportsChunkedAllowlist:true,supportsVersionedAllowlist:true,
+        ...await cloudflareScopeConfigProof(env)}});
   }
   const callback = url.pathname.match(/^\/api\/bubbles\/connections\/(google|github|cloudflare)\/callback$/);
   if(callback && request.method==='GET'){
@@ -137,7 +149,7 @@ export async function handleConnections(request,env,resolveService) {
     // Application identity is verified by Unified Wallet. Provider token
     // storage and OAuth configuration are separate from this sign-in.
     if(request.method==='GET'&&url.pathname===PREFIX+'/session')
-      return json(origin,{ok:true,walletVerified:true});
+      return json(origin,{ok:true,walletVerified:true,globalIdentity:await globalUserIdentity(identity.userId)});
     if(url.pathname===PREFIX+'/pair/create'&&request.method==='POST'){
       if(request.headers.get('Authorization')?.startsWith('Bearer bc_'))throw Error('verified_wallet_required');
       const pair=env.CONNECTIONS.get(env.CONNECTIONS.idFromName('connector-pairing-v1'));
@@ -197,7 +209,7 @@ export async function handleConnections(request,env,resolveService) {
         ready:github.permissionsApproved&&cloudflare.permissionsApproved,
         providers:{github,cloudflare}});
     }
-    if (request.method === 'GET' && url.pathname === PREFIX+'/accounts') return json(origin,{ok:true,accounts:await service.list(identity)});
+    if (request.method === 'GET' && url.pathname === PREFIX+'/accounts') return json(origin,{ok:true,accounts:await service.gateStatus(identity)});
     if (request.method !== 'POST') return json(origin,{ok:false,error:'not_found'},404);
     if (!request.headers.get('Content-Type')?.startsWith('application/json')) return json(origin,{ok:false,error:'json_required'},415);
     if (Number(request.headers.get('Content-Length')) > 8192) return json(origin,{ok:false,error:'too_large'},413);
@@ -206,6 +218,12 @@ export async function handleConnections(request,env,resolveService) {
     if (!body || typeof body !== 'object' || Array.isArray(body)) return json(origin,{ok:false,error:'invalid_json'},400);
     if(url.pathname===PREFIX+'/setup/check'){
       const result=await service.checkSetup(identity);
+      if(result?.connectionError)throw Error(result.connectionError);
+      return json(origin,{ok:true,...result});
+    }
+    if(url.pathname===PREFIX+'/handoff/google/resume'||url.pathname===PREFIX+'/handoff/cloudflare/resume'){
+      const result=url.pathname.includes('/cloudflare/')
+        ?await service.resumeCloudflareHandoff(identity):await service.resumeGoogleHandoff(identity);
       if(result?.connectionError)throw Error(result.connectionError);
       return json(origin,{ok:true,...result});
     }
@@ -241,6 +259,32 @@ export async function handleConnections(request,env,resolveService) {
     // Explicit field selection prevents supplied userId/sessionId from winning.
     if (url.pathname === PREFIX+'/cloudflare/accounts') return json(origin,{ok:true,...await service.cloudflareAccounts({userId:identity.userId,id:body.id})});
     if (url.pathname === PREFIX+'/cloudflare/select-account') return json(origin,{ok:true,...await service.selectCloudflareAccount({userId:identity.userId,id:body.id,accountId:body.accountId})});
+    if(url.pathname===PREFIX+'/wallet-email/preferences'){
+      if(!/^Bearer sq_[A-Za-z0-9_-]{32,}$/.test(request.headers.get('Authorization')||''))
+        throw Error('starcoin_verified_device_required');
+      return json(origin,await service.walletEmail({userId:identity.userId,action:body.action||'read',
+        cadence:body.cadence,connectionId:body.connectionId}));
+    }
+    if(url.pathname===PREFIX+'/wallet-email/preview'){
+      const authorization=request.headers.get('Authorization')||'';
+      if(!/^Bearer sq_[A-Za-z0-9_-]{32,}$/.test(authorization))
+        throw Error('starcoin_verified_device_required');
+      if(!env.STARQUEST_LEDGER?.fetch||!env.BOT_WALLET?.fetch)
+        throw Error('starcoin_cloud_unavailable');
+      const [starResponse,walletResponse]=await Promise.all([
+        env.STARQUEST_LEDGER.fetch('https://starquest.internal/v1/state',
+          {headers:{Authorization:authorization},signal:AbortSignal.timeout(10000)}),
+        env.BOT_WALLET.fetch('https://wallet.internal/v1/wallet/state',
+          {headers:{Authorization:authorization},signal:AbortSignal.timeout(10000)})
+      ]);
+      if(!starResponse.ok||!walletResponse.ok)throw Error('starcoin_cloud_unavailable');
+      const [star,wallet]=await Promise.all([starResponse.json(),walletResponse.json()]);
+      if(!star?.ok||!wallet?.ok)throw Error('starcoin_cloud_unavailable');
+      const snapshot=await cloudStarCoinBackup(identity.userId,wallet,star.state);
+      return json(origin,{ok:true,status:'authoritative_wallet_snapshot',
+        balanceTenths:snapshot.data.balanceTenths,asOf:new Date().toISOString(),
+        source:'StarQuest + Unified Wallet reconciliation',emailed:false});
+    }
     if (url.pathname === PREFIX+'/github/test') return json(origin,{ok:true,...await service.githubConnectionTest({userId:identity.userId,id:body.id})});
     if (url.pathname === PREFIX+'/github/repositories') return json(origin,{ok:true,...await service.githubRepositories({userId:identity.userId,id:body.id})});
     if(url.pathname===PREFIX+'/start'){
