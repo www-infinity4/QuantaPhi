@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T20:35:28.214229Z",
+  "checked_at": "2026-12-03T21:01:44.328343Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "marvel iron man game trailer",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-03T20:40:00Z",
+      "related_news_urls": [
+        "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer",
+        "https://www.businesswire.com/news/home/20261203416759/en/EA-and-Marvel-Games-Announce-Marvels-Iron-Man-Arriving-in-2027",
+        "https://variety.com/2026/gaming/news/iron-man-game-trailer-release-date-1236963431/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvD_KvFUxKrqTI0HgI01boWPirCidyHrqjA3VO3PXzBv2167lJYLy2VrPqrdU",
+      "image_credit": "Game Informer",
+      "news": [
+        {
+          "url": "https://gameinformer.com/2026/12/03/marvels-iron-man-locks-in-2027-release-with-first-trailer",
+          "title": "Marvel's Iron Man Locks In 2027 Release With First Trailer",
+          "publisher": "Game Informer",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvD_KvFUxKrqTI0HgI01boWPirCidyHrqjA3VO3PXzBv2167lJYLy2VrPqrdU"
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20261203416759/en/EA-and-Marvel-Games-Announce-Marvels-Iron-Man-Arriving-in-2027",
+          "title": "EA and Marvel Games Announce Marvel’s Iron Man Arriving in 2027",
+          "publisher": "Business Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR044IoInIOJ7hiEzxqwBvHyOAmBuEL1hfk4XGlgYpUhjJZyW1DmVg5wqbcnow"
+        },
+        {
+          "url": "https://variety.com/2026/gaming/news/iron-man-game-trailer-release-date-1236963431/",
+          "title": "‘Iron Man’ Video Game Trailer: Marvel, Electronic Arts Reveal Tony Stark’s New Story Ahead of 2027 Release",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfOgACp9pVgN4iVeCio7KJSGGPpPHujtRg4559Prpy0iNZtlYc5Xe0WQzOn_c"
+        }
+      ]
+    },
+    {
+      "query": "recent earthquakes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T20:40:00Z",
+      "related_news_urls": [
+        "https://www.popsci.com/environment/when-will-big-one-earthquake-happen-california/",
+        "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
+        "https://www.cbs8.com/article/tech/science/geologist-warns-future-earthquakes-california-trio-coincidental-quakes/509-825462f8-eb74-4d2b-93ab-107175cc8ad7"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0TuBhhReLNfbMGHWZJH1oagbnh35Q6M9SH1_cirpol92UMc-Koakg_tprEl0",
+      "image_credit": "Popular Science",
+      "news": [
+        {
+          "url": "https://www.popsci.com/environment/when-will-big-one-earthquake-happen-california/",
+          "title": "When will the ‘Big One’ hit California?",
+          "publisher": "Popular Science",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0TuBhhReLNfbMGHWZJH1oagbnh35Q6M9SH1_cirpol92UMc-Koakg_tprEl0"
+        },
+        {
+          "url": "https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/",
+          "title": "Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico",
+          "publisher": "WIRED",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTGOcOHGaWdanXhjL3Xvrp8UwJvAabKnlY8lV3gtekQvM7A1yGYSD_Xh0RAaA"
+        },
+        {
+          "url": "https://www.cbs8.com/article/tech/science/geologist-warns-future-earthquakes-california-trio-coincidental-quakes/509-825462f8-eb74-4d2b-93ab-107175cc8ad7",
+          "title": "Geologist warns of future earthquakes in California after trio of 'coincidental' quakes",
+          "publisher": "cbs8.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7YJ1Te1YzBymEfK9I1ZG5HzlUjodcYlUfGzEXACw8HQ9Os9shyPtkDFxwYIw"
+        }
+      ]
+    },
+    {
+      "query": "needham",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T20:40:00Z",
+      "related_news_urls": [
+        "https://www.wcvb.com/article/needham-search-school-shelter-dec-3-2026/74604058",
+        "https://whdh.com/news/local/metro-boston/schools-shelter-in-place-as-police-search-for-person-in-needham/",
+        "https://www.nbcboston.com/news/local/2-needham-schools-shelter-in-place-as-police-search-for-person-with-gun/4058805/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQi5_SsusIKVFT-VjENIcigeoxmuh96TI5vDFh2zGVhEg2hAjEFiLiB6cohEY8",
+      "image_credit": "WCVB",
+      "news": [
+        {
+          "url": "https://www.wcvb.com/article/needham-search-school-shelter-dec-3-2026/74604058",
+          "title": "Police search for person with rifle in Needham; Schools shelter in place",
+          "publisher": "WCVB",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQi5_SsusIKVFT-VjENIcigeoxmuh96TI5vDFh2zGVhEg2hAjEFiLiB6cohEY8"
+        },
+        {
+          "url": "https://whdh.com/news/local/metro-boston/schools-shelter-in-place-as-police-search-for-person-in-needham/",
+          "title": "Schools shelter in place as police search for person in Needham",
+          "publisher": "WHDH",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmnj8ViOD3fxFPxfDLCdlFOclWmtruOaIru97QovC1e8bVERr44gU2aBda1rw"
+        },
+        {
+          "url": "https://www.nbcboston.com/news/local/2-needham-schools-shelter-in-place-as-police-search-for-person-with-gun/4058805/",
+          "title": "2 Needham schools shelter in place as police search for person with gun",
+          "publisher": "NBC Boston",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_xg2EbB2y7mgMda8bbE9HACWpAUdYvHP6Vo-vmfCM9SuakotygudYvy_6FBU"
+        }
+      ]
+    },
+    {
+      "query": "tornado watch",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-03T20:30:00Z",
+      "related_news_urls": [
+        "https://www.fox26houston.com/weather/houston-weather-severe-thunderstorms-possible-thursday-fox-26-storm-alert-effect",
+        "https://www.wdsu.com/article/strong-severe-storms-possible-today-louisiana-mississippi/74603568",
+        "https://www.fox4news.com/weather/dallas-weather-north-texas-faces-saturday-severe-weather-risk-after-thursday-rain"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYhTB3Pp7VtI8ehYJ-bFH40MHQOiB6PkiGXFGuZVFZNzqrwSnqFonX2kKoJF0",
+      "image_credit": "FOX 26 Houston",
+      "news": [
+        {
+          "url": "https://www.fox26houston.com/weather/houston-weather-severe-thunderstorms-possible-thursday-fox-26-storm-alert-effect",
+          "title": "Houston weather: Severe Thunderstorms possible on Thursday, FOX 26 Storm Alert in effect",
+          "publisher": "FOX 26 Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYhTB3Pp7VtI8ehYJ-bFH40MHQOiB6PkiGXFGuZVFZNzqrwSnqFonX2kKoJF0"
+        },
+        {
+          "url": "https://www.wdsu.com/article/strong-severe-storms-possible-today-louisiana-mississippi/74603568",
+          "title": "Strong to severe storms are possible today in Louisiana",
+          "publisher": "WDSU",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZgg51a4aI_qeIBcgtN3cpaA5Sjkdi6yAjwKqW8nlV2Zk_ol8LRRn4rmnqZc"
+        },
+        {
+          "url": "https://www.fox4news.com/weather/dallas-weather-north-texas-faces-saturday-severe-weather-risk-after-thursday-rain",
+          "title": "Dallas Weather: North Texas faces Saturday severe weather risk after Thursday rain",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMUzxlujN4AdoKfidRxiaH3ZIMdW9EAIO9dNPQuaPmPNpWpHqQra0tjC7LTzY"
+        }
+      ]
+    },
+    {
+      "query": "new twitch ceo",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T20:30:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/media-telecom/twitch-ceo-dan-clancy-step-down-after-nearly-four-years-top-role-2026-12-02/",
+        "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
+        "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQemrHJp1fIVDMqNUdhjZU5fV9TRq2tVHXJL1i5MRILKnYqdQxcQySw3hioLI",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/business/media-telecom/twitch-ceo-dan-clancy-step-down-after-nearly-four-years-top-role-2026-12-02/",
+          "title": "Twitch CEO Dan Clancy to step down after nearly four years in top role",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQemrHJp1fIVDMqNUdhjZU5fV9TRq2tVHXJL1i5MRILKnYqdQxcQySw3hioLI"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
+          "title": "Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjykyw8yxzsWqlYzKOIwJZbuQyc_nc-UygVkc7JcxxhU39ESBc8Rfv3XzH0LY"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+          "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxGXFgVYChwM_p5lPweaZ2rqXr5PadsPZxBS88XJYvg7FRO9EbKveKQvgU6sA"
+        }
+      ]
+    },
+    {
+      "query": "amy coney barrett",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-03T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
+        "https://www.yahoo.com/news/politics/articles/assault-weapon-myths-figured-prominently-193517091.html",
+        "https://www.cnn.com/2026/12/03/politics/brett-kavanaugh-ar-15-ban-second-amendment-supreme-court-arguments"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ25VoDDfj8BE8BlgI5VeQWMV1MDKvxr99u-Q4-mTJO-stiPCvnKqh5Ac7s9Q",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
+          "title": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ25VoDDfj8BE8BlgI5VeQWMV1MDKvxr99u-Q4-mTJO-stiPCvnKqh5Ac7s9Q"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/assault-weapon-myths-figured-prominently-193517091.html",
+          "title": "'Assault Weapon' Myths Figured Prominently in the SCOTUS Arguments About AR-15 Bans",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3CaCak6uvvB1FPKAn-DfavuTNrHPqsohv_oWm9IpHoVDiRsx5I2-111WCrmQ"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/03/politics/brett-kavanaugh-ar-15-ban-second-amendment-supreme-court-arguments",
+          "title": "Brett Kavanaugh’s pro-Second Amendment history comes to the fore in AR-15 case",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7YZgXCeMQ20eLRsa03n4CCLnm5bDRZCFVoIOstiPeOC_L6bX38OHPKdb1KuM"
+        }
+      ]
+    },
+    {
+      "query": "the onion holiday bowl",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T20:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50675614/2026-holiday-bowl-onion",
+        "https://ftw.usatoday.com/story/sports/ncaaf/2026/12/03/the-onion-holiday-bowl-promises-controlled-chaos-college-football-postseason/93073457007/",
+        "https://www.fightful.com/wrestling/the-onion-and-aew-crossover-announced-for-holiday-bowl/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdzeAuGUfSV_BObE-tyx332QCIX3GUCNaFMHetV53C5OKturUQK-0a6PTqBtY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50675614/2026-holiday-bowl-onion",
+          "title": "'Controlled chaos' -- The Onion will sponsor the 2026 Holiday Bowl",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdzeAuGUfSV_BObE-tyx332QCIX3GUCNaFMHetV53C5OKturUQK-0a6PTqBtY"
+        },
+        {
+          "url": "https://ftw.usatoday.com/story/sports/ncaaf/2026/12/03/the-onion-holiday-bowl-promises-controlled-chaos-college-football-postseason/93073457007/",
+          "title": "The Onion is sponsoring a college bowl game, promises ‘controlled chaos’",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbvC-8xShfLkPI87gZf5FArktPJC1aR11hgsfytLmYDM2j41IAjOa-RvGFxT0"
+        },
+        {
+          "url": "https://www.fightful.com/wrestling/the-onion-and-aew-crossover-announced-for-holiday-bowl/",
+          "title": "The Onion And AEW Crossover Announced For Holiday Bowl",
+          "publisher": "Fightful",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfhwJuuaGE-AvF1KWx6F2SJjce7rx-chce3OOTfAS85jBpUcu13NK8Zr3JC2I"
+        }
+      ]
+    },
+    {
+      "query": "kyle whittingham michigan football departure",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T20:30:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/sports/ncaaf/2026/12/03/kyle-whittingham-to-be-fired-michigan-football-buyout-contract/92849876007/",
+        "https://www.detroitnews.com/story/sports/college/university-michigan/wolverines/2026/12/03/michigan-wolverines-kyle-whittingham-football-coach-cybele-raver--live/93070788007/",
+        "https://bleacherreport.com/articles/25538601-kyle-whittingham-reportedly-expects-be-fired-michigan-contract-buyout-info-and-top-hc-targets"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4kmt0lQOefZPU59XwzDnImounDLRp7IhKMYJqe6obsfwFFAmwiGly7a-FSnY",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/03/kyle-whittingham-to-be-fired-michigan-football-buyout-contract/92849876007/",
+          "title": "Michigan coach Kyle Whittingham tells staff he expects to be fired 'soon'",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4kmt0lQOefZPU59XwzDnImounDLRp7IhKMYJqe6obsfwFFAmwiGly7a-FSnY"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/college/university-michigan/wolverines/2026/12/03/michigan-wolverines-kyle-whittingham-football-coach-cybele-raver--live/93070788007/",
+          "title": "Live: Michigan's Kyle Whittingham is on the hot seat. What's the latest?",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkZy-ElVepu5-_-b20_7d04ql-4e_qVFNoJ_k8ajIU6udN4pta_YXxAJDLo4I"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25538601-kyle-whittingham-reportedly-expects-be-fired-michigan-contract-buyout-info-and-top-hc-targets",
+          "title": "Kyle Whittingham Reportedly Expects to Be Fired by Michigan, Contract Buyout Info and Top HC Targets",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyp_lQiP8T0v89vj-Lf0P9OmP_PBoyymL0EABzkMWTy44WpGx4WXb2MHMIXqE"
+        }
+      ]
+    },
+    {
+      "query": "amorebieta - osasuna",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T20:30:00Z",
+      "related_news_urls": [
+        "https://www.rtve.es/deportes/20261203/amorebieta-osasuna-directo-hoy-partido-copa-rey-resumen-resultado-goles/17337050.shtml",
+        "https://cadenaser.com/audio/1796310893360/",
+        "https://as.com/futbol/memorias-de-arrasate-herrera-y-moran-f202612-n/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxNATyRipUckDnoWnwlwEZtMx4dyrvcIaqWSxd4wlGU5G0RP1QlgKlKWXBK5o",
+      "image_credit": "RTVE.es",
+      "news": [
+        {
+          "url": "https://www.rtve.es/deportes/20261203/amorebieta-osasuna-directo-hoy-partido-copa-rey-resumen-resultado-goles/17337050.shtml",
+          "title": "Amorebieta - Osasuna, en directo hoy en vídeo el partido de la Copa del Rey",
+          "publisher": "RTVE.es",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxNATyRipUckDnoWnwlwEZtMx4dyrvcIaqWSxd4wlGU5G0RP1QlgKlKWXBK5o"
+        },
+        {
+          "url": "https://cadenaser.com/audio/1796310893360/",
+          "title": "Motociclismo con la periodista navarra Izaskun Ruiz tras la retirada de Marc Marquez",
+          "publisher": "Cadena SER",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAJFu6G8R0lJrEGu_2A6TkmqmsZW7Tk7Ok_4Zdez3-3LxbYefRMmSR5RWRxT0"
+        },
+        {
+          "url": "https://as.com/futbol/memorias-de-arrasate-herrera-y-moran-f202612-n/",
+          "title": "Memorias de Arrasate, Herrera y Morán",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwgINfQ4s6Rmn4xE5P5zWWBmaMCvHJdk1-92kTnmvftB9PM8wMAcVKIVeWf3c"
+        }
+      ]
+    },
     {
       "query": "game awards 2026",
       "approx_searches": "500+",
@@ -38,313 +353,6 @@
           "publisher": "GameSpot",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYLBSIXu7n0xtOUthypHwDa0tk9JOhMXR_k3ICoK5oHkTnKqhTjtuIjUDbAUs"
-        }
-      ]
-    },
-    {
-      "query": "earthquake now near me",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T20:10:00Z",
-      "related_news_urls": [
-        "https://www.newsweek.com/earthquake-swarm-rocks-california-pinnacles-san-andreas-fault-line-12745794",
-        "https://www.sanluisobispo.com/news/local/article318184477.html",
-        "https://www.sacbee.com/news/california/earthquakes/article318205956.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqlUvjKihdblfqn72dVr3yxlLTOSnKnBJOAYKLceIN-3YBrwic9xiiTm8YXck",
-      "image_credit": "Newsweek",
-      "news": [
-        {
-          "url": "https://www.newsweek.com/earthquake-swarm-rocks-california-pinnacles-san-andreas-fault-line-12745794",
-          "title": "Earthquake Swarm Rocks California",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqlUvjKihdblfqn72dVr3yxlLTOSnKnBJOAYKLceIN-3YBrwic9xiiTm8YXck"
-        },
-        {
-          "url": "https://www.sanluisobispo.com/news/local/article318184477.html",
-          "title": "Earthquake rattles Central Coast; fundraiser for SLO teen. Today’s top stories",
-          "publisher": "San Luis Obispo Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScqCqisMhql-iopSfXot7o-lcmNccvP5nxcNX-1iEZWNigGAp8dhI2fjPKLq4"
-        },
-        {
-          "url": "https://www.sacbee.com/news/california/earthquakes/article318205956.html",
-          "title": "Seismic activity on Nov. 22: Earthquake close to Pinnacles, CA detected - magnitude 2.8",
-          "publisher": "Sacramento Bee",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpXLkoNttFJqnHEWbfZTAS6mFewkaVY0lnGM_Z4XNtC93qQmK6OFFTz-bppH8"
-        }
-      ]
-    },
-    {
-      "query": "animal attack",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T20:10:00Z",
-      "related_news_urls": [
-        "https://wset.com/news/local/two-found-dead-after-reported-animal-attack-campbell-county-deputies-say-virginia-dearing-ford-road-december-2026",
-        "https://www.wsls.com/news/local/2026/12/03/owners-killed-by-pet-dogs-at-campbell-county-home/",
-        "https://www.wdbj7.com/video/2026/12/03/pet-dogs-fatally-attack-two-owners-campbell-county-home/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWb4NS7kyvGqY0a6bywrJfpv3QgxAX7CJVeg6d4fLsPnOR51e95w8eLq6YMIk",
-      "image_credit": "WSET",
-      "news": [
-        {
-          "url": "https://wset.com/news/local/two-found-dead-after-reported-animal-attack-campbell-county-deputies-say-virginia-dearing-ford-road-december-2026",
-          "title": "Investigators identify two killed in attack by their own dogs in Campbell County",
-          "publisher": "WSET",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWb4NS7kyvGqY0a6bywrJfpv3QgxAX7CJVeg6d4fLsPnOR51e95w8eLq6YMIk"
-        },
-        {
-          "url": "https://www.wsls.com/news/local/2026/12/03/owners-killed-by-pet-dogs-at-campbell-county-home/",
-          "title": "Campbell County Sheriff’s Office names victims in deadly dog attack",
-          "publisher": "WSLS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGiU_eJJeEMLKrMhIJqqPoGAV_UT95kLBoTTtMksFVrzpEcyOWXkBB4O7uQbI"
-        },
-        {
-          "url": "https://www.wdbj7.com/video/2026/12/03/pet-dogs-fatally-attack-two-owners-campbell-county-home/",
-          "title": "Pet Dogs Fatally Attack Two Owners At Campbell County Home",
-          "publisher": "WDBJ7",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUkobAvHuNF9qHUfbBp8UIJYNxSwrWbteiDV2VWdCkoVF9bkzBamXkuugPB88"
-        }
-      ]
-    },
-    {
-      "query": "earthquake now los angeles",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-03T20:00:00Z",
-      "related_news_urls": [
-        "https://www.popsci.com/environment/fish-react-earthquake-california/",
-        "https://www.cbsnews.com/losangeles/news/a-preliminary-3-7-magnitude-earthquake-strikes-near-manhattan-beach/",
-        "https://ktla.com/news/local-news/do-fish-feel-earthquakes-aquarium-cameras-capture-their-reactions-to-l-a-s-5-0-quake/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfpOJ9wjgFLZG26QR7FIaoGx2Stljk0wq_yvAMjrjY2MvMGtfSmmZcpycOOco",
-      "image_credit": "Popular Science",
-      "news": [
-        {
-          "url": "https://www.popsci.com/environment/fish-react-earthquake-california/",
-          "title": "Aquarium of the Pacific shows how fish reacted to 5.0 earthquake",
-          "publisher": "Popular Science",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfpOJ9wjgFLZG26QR7FIaoGx2Stljk0wq_yvAMjrjY2MvMGtfSmmZcpycOOco"
-        },
-        {
-          "url": "https://www.cbsnews.com/losangeles/news/a-preliminary-3-7-magnitude-earthquake-strikes-near-manhattan-beach/",
-          "title": "A preliminary 3.7-magnitude earthquake strikes near Manhattan Beach",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS36KLSnPUhV8Ap7sqKuZIxvE6BnSdlFUmNmOyilzhfFKZdK4IuXe29ncRkYXY"
-        },
-        {
-          "url": "https://ktla.com/news/local-news/do-fish-feel-earthquakes-aquarium-cameras-capture-their-reactions-to-l-a-s-5-0-quake/",
-          "title": "Do fish feel earthquakes? Aquarium cameras capture their reactions to L.A.’s 5.0 quake",
-          "publisher": "KTLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR2_pX1gi4kJTlYXXX1h4LdJC93xEf6DQTLRduHaD31QD87J_GY8kj_oLe9Rg"
-        }
-      ]
-    },
-    {
-      "query": "earthquake now near los angeles, ca",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T20:00:00Z",
-      "related_news_urls": [
-        "https://ktla.com/news/earthquakes/minor-earthquake-rattles-los-angeles-during-monster-storm/",
-        "https://www.sacbee.com/news/california/earthquakes/article318360144.html",
-        "https://gvwire.com/2026/12/03/magnitude-3-7-earthquake-hits-off-manhattan-beach/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtJumvzq8R5jx94W88FKYQrpaRAvqtH_WND1nS0AXmLt7xfgqnrjlRvyCp5to",
-      "image_credit": "KTLA",
-      "news": [
-        {
-          "url": "https://ktla.com/news/earthquakes/minor-earthquake-rattles-los-angeles-during-monster-storm/",
-          "title": "Minor earthquake rattles Los Angeles during monster storm",
-          "publisher": "KTLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtJumvzq8R5jx94W88FKYQrpaRAvqtH_WND1nS0AXmLt7xfgqnrjlRvyCp5to"
-        },
-        {
-          "url": "https://www.sacbee.com/news/california/earthquakes/article318360144.html",
-          "title": "Update: Earthquake struck region close to Fort Irwin, CA on Dec. 2 - 2.2 magnitude recorded",
-          "publisher": "Sacramento Bee",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuLYwB_pP_FqpBHdvCM5pa3PPc_ZkgY270UBFmrpxzaGASpwjqcgqkxtZ7WJc"
-        },
-        {
-          "url": "https://gvwire.com/2026/12/03/magnitude-3-7-earthquake-hits-off-manhattan-beach/",
-          "title": "Magnitude 3.7 Earthquake Hits Off Manhattan Beach",
-          "publisher": "GV Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWHvhRlkymyyT4UtfBhCukIQ68Ux8l5v_XESmdtFhIVN9Uk3HHXgsBFkYnrhs"
-        }
-      ]
-    },
-    {
-      "query": "california storm flooding",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-03T19:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/weather-news/articles/over-2-billion-gallons-water-110000364.html",
-        "https://www.latimes.com/food/story/2026-12-03/los-angeles-restaurants-assess-flooding-closures-downpour",
-        "https://laist.com/news/climate-environment/rain-records-long-beach-and-lancaster"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBtgUuRRaxl-98bYlbo10GWdSBQP6RzTc0pPoQHnwzQbGieqEbEdIexLcgcw0",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/weather-news/articles/over-2-billion-gallons-water-110000364.html",
-          "title": "Over 2 billion gallons of water saved during L.A.'s torrential downpour, officials say",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBtgUuRRaxl-98bYlbo10GWdSBQP6RzTc0pPoQHnwzQbGieqEbEdIexLcgcw0"
-        },
-        {
-          "url": "https://www.latimes.com/food/story/2026-12-03/los-angeles-restaurants-assess-flooding-closures-downpour",
-          "title": "‘Ready to throw in the towel.' L.A. restaurants face flooding and closures due to powerful storm",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe9rR3D0Uvooo2qgXHe7Lcdd-TJ_diZg7TV4Twwq_R-26CrM4Zc5wF6kt8VSI"
-        },
-        {
-          "url": "https://laist.com/news/climate-environment/rain-records-long-beach-and-lancaster",
-          "title": "How much rain was that? Records broken Long Beach and Lancaster",
-          "publisher": "LAist",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLaKp7acJjyit_fHH1tojg9tDB0A73lsuci4bnFVdR_afqxlmkDx3B-h-quvg"
-        }
-      ]
-    },
-    {
-      "query": "real jaén vs valencia",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T19:50:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17590106/mexico-vasco-aguirre-valencia-eliminado-copa-del-rey",
-        "https://www.marca.com/futbol/valencia/2026/12/03/valencia-llega-jaen-dos-horas-retraso-niebla-altera-planificacion-duelo-copa.html",
-        "https://www.diariojaen.es/deportes/un-partido-dos-escudos-y-el-corazon-dividido-ante-la-visita-del-valencia-a-jaen-HC11754829"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgyeDN6JOxRzYBpEewwqWWF6twzd63BH4I4fsAfu5T1AsmdpN6BWmLiWh_8go",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17590106/mexico-vasco-aguirre-valencia-eliminado-copa-del-rey",
-          "title": "Aguirre advierte sobre el peligro de que Valencia sea eliminado de la Copa",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgyeDN6JOxRzYBpEewwqWWF6twzd63BH4I4fsAfu5T1AsmdpN6BWmLiWh_8go"
-        },
-        {
-          "url": "https://www.marca.com/futbol/valencia/2026/12/03/valencia-llega-jaen-dos-horas-retraso-niebla-altera-planificacion-duelo-copa.html",
-          "title": "El Valencia llega a Jaén con dos horas de retraso por la niebla y altera su planificación antes del duelo de Copa",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqA1sFQJJ9gqmvkiZYajPx5p_F2XN3ot0jtSdU8wrJZY8yMVxiyKkxFsoqAkA"
-        },
-        {
-          "url": "https://www.diariojaen.es/deportes/un-partido-dos-escudos-y-el-corazon-dividido-ante-la-visita-del-valencia-a-jaen-HC11754829",
-          "title": "Un partido, dos escudos y el corazón dividido ante la visita del Valencia a Jaén",
-          "publisher": "www.diariojaen.es",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4zgUSn4rCq7PY8j4j4Du-mG7pAb63x9eVtH2Oy9ifZievys_dTgmrm1e5k5M"
-        }
-      ]
-    },
-    {
-      "query": "newfoundland",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T19:50:00Z",
-      "related_news_urls": [
-        "https://www.tributearchive.com/obituaries/50492527/michael-james-corbin",
-        "https://www.cbc.ca/news/canada/newfoundland-labrador/their-mom-drank-a-chemical-in-n-l-long-term-care-then-died-the-family-wants-accountability-9.7434418",
-        "https://www.cbc.ca/player/play/video/9.7445322"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ34VSWKM8K0L2B4-jYF3DbNiZzCsyNzM6do8J3NXZF5anaE0GzWtD0hiV5afo",
-      "image_credit": "Tribute Archive",
-      "news": [
-        {
-          "url": "https://www.tributearchive.com/obituaries/50492527/michael-james-corbin",
-          "title": "Michael James Corbin Obituary | Hoskins Funeral Home | Grand Falls-Windsor, Newfoundland and Labrador",
-          "publisher": "Tribute Archive",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ34VSWKM8K0L2B4-jYF3DbNiZzCsyNzM6do8J3NXZF5anaE0GzWtD0hiV5afo"
-        },
-        {
-          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/their-mom-drank-a-chemical-in-n-l-long-term-care-then-died-the-family-wants-accountability-9.7434418",
-          "title": "Their mom drank a chemical in N.L. long-term care then died. The family wants accountability",
-          "publisher": "CBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzopejL47Lm3stJ2XPyPvWopK1HyJ6kYiiCR0M5PgtlyZoKCUYaRAkAOpRGh4"
-        },
-        {
-          "url": "https://www.cbc.ca/player/play/video/9.7445322",
-          "title": "N.L. family goes public about mother's death after she drank chemical in a care home",
-          "publisher": "CBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiXKhw1XWbU4hassY0Vh9yBBEGbdheGSDl_q6NyScHQxgMLSo6V1DAPZiLhCk"
-        }
-      ]
-    },
-    {
-      "query": "ajax vs den bosch",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T19:30:00Z",
-      "related_news_urls": [
-        "https://suaragarut.id/de/ajax-startet-abdalla-pokalspiel-den-bosch",
-        "https://suaragarut.id/de/ajax-den-bosch-pokalspiel-amsterdam"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX9Fs8xxqjCKCIx-8b7iR8VU6Wbyiz6u5Jly4a_mGYa6RMRuaA93DtJBNZpWc",
-      "image_credit": "SuaraGarut.ID",
-      "news": [
-        {
-          "url": "https://suaragarut.id/de/ajax-startet-abdalla-pokalspiel-den-bosch",
-          "title": "Ajax setzt gegen Den Bosch erstmals auf 17-jährigen Abdalla",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX9Fs8xxqjCKCIx-8b7iR8VU6Wbyiz6u5Jly4a_mGYa6RMRuaA93DtJBNZpWc"
-        },
-        {
-          "url": "https://suaragarut.id/de/ajax-den-bosch-pokalspiel-amsterdam",
-          "title": "Ajax empfängt Den Bosch unter Warnung vor antisemitischen Gesängen",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTISJ3Z_iX7NayPxWo1xbXwS4djZmgFcIQzzjkDy8fhpReAXdbzWwja7McKJzE"
-        }
-      ]
-    },
-    {
-      "query": "on3 college football bowl projections",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T19:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
-        "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
-        "https://www.si.com/college-football/cfp-and-bowl-projections-ahead-of-championship-week-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50636574/2026-week-13-college-football-playoff-bowl-projections",
-          "title": "2026-27 Week 13 College Football Playoff, bowl projections",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkVar_VIFzXmnpaBJENAz1rUWa1Y287GnjlkM3uYmTOkFHdVXTF3a7ljJ0A4I"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/bowl-projection-intel-cfp-47-games/",
-          "title": "Bowl projection intel: Behind the curtain on the CFP domino effect and the scramble to fill all 47 games",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzQQBwQ_7JO-9JG6p-pTuJV3cjWQoTegp-l7zfnbQZPENisFQL9MzzuSPa44A"
-        },
-        {
-          "url": "https://www.si.com/college-football/cfp-and-bowl-projections-ahead-of-championship-week-2026",
-          "title": "College Football Playoff and Bowl Projections Ahead of Championship Week",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLXM7opkIHMKpl77HhoXWUF3Remjwql2VyqVrkeNNzdwVvzG-Ka6Kg_6R-Jjc"
         }
       ]
     }
