@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
 import {transferOwnerHistory} from '../bubbles-brain-history-bridge.mjs';
 
 const row=i=>({id:'historical_'+String(i).padStart(7,'0'),role:'user',text:'Fix the old recording problem '+i,at:100000+Math.floor(i/3)});
@@ -75,4 +76,23 @@ test('source UI requires explicit consent, live owner token, private synced wall
  assert.match(client,/requestAudit\('work-audit-sweep'\)/);
  assert.match(client,/Review unfinished builds/);
  assert.match(client,/No repositories were changed and no jobs were approved or dispatched/);
+});
+
+test('owner history paging excludes new and legacy clipboard clips without dropping later user turns',async()=>{
+ const source=readFileSync('bubbles-memory.js','utf8');
+ const entries=[
+  {id:'clipboard-12345678',scope:'owner',role:'note',text:'copied quote',at:10},
+  {id:'clipboard-87654321',scope:'owner',role:'user',text:'legacy copied quote',at:11},
+  {id:'owner-message-1',scope:'owner',role:'user',text:'real conversation',at:12}
+ ];
+ const db={transaction:()=>({objectStore:()=>({index:()=>({openCursor:()=>{
+  const req={};let i=0;
+  const advance=()=>queueMicrotask(()=>{req.result=i<entries.length?{value:entries[i++],continue:advance}:null;req.onsuccess()});
+  advance();return req;
+ }})})})};
+ const scope=vm.createContext({enabled:true,cloud:true,scope:'owner',dbPromise:Promise.resolve(db),
+  global:{IDBKeyRange:{lowerBound:()=>null}}});
+ vm.runInContext(source.slice(source.indexOf('async function ownerUserBatch('),source.indexOf('// User-initiated personal export')),scope);
+ const result=await scope.ownerUserBatch({});
+ assert.deepEqual(Array.from(result,m=>m.id),['owner-message-1']);
 });
