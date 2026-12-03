@@ -4,6 +4,9 @@ on:
     paths:
       - 'creator-post-*.mjs'
       - 'youtube-creator-*.mjs'
+      - 'destiny-barba-channel-card.mjs'
+      - 'test/destiny-barba-channel-card.test.mjs'
+      - 'test/destiny-barba-channel-card.browser.py'
       - 'julie-deru-catalog.mjs'
       - 'test/julie-deru-quick-cards.test.mjs'
       - 'workers/quantaphi-site/creator-uploads.mjs'
@@ -31,6 +34,9 @@ on:
     paths:
       - 'creator-post-*.mjs'
       - 'youtube-creator-*.mjs'
+      - 'destiny-barba-channel-card.mjs'
+      - 'test/destiny-barba-channel-card.test.mjs'
+      - 'test/destiny-barba-channel-card.browser.py'
       - 'julie-deru-catalog.mjs'
       - 'test/julie-deru-quick-cards.test.mjs'
       - 'workers/quantaphi-site/creator-uploads.mjs'
@@ -68,6 +74,7 @@ jobs:
           node --check youtube-creator-catalog.mjs
           node --check youtube-owner-video-links.mjs
           node --check youtube-creator-cards.mjs
+          node --check destiny-barba-channel-card.mjs
           node --check julie-deru-catalog.mjs
           node --check youtube-creator-mixed-core.mjs
           node --check youtube-creator-mixed-card.mjs
@@ -77,7 +84,7 @@ jobs:
           node --check family-parenting-tv-card.mjs
           node --check workers/family-parenting-tv/worker.mjs
       - name: Verify database, placement and source integration
-        run: node --test test/milk-mamas-quick-card.test.mjs test/family-parenting-tv.test.mjs test/youtube-creator-quick-cards.test.mjs test/youtube-owner-five-links-20261121.test.mjs test/julie-deru-quick-cards.test.mjs test/youtube-creator-mixed.test.mjs test/creator-posts.test.mjs test/source-quick-cards.test.mjs test/quanta-card-feed.test.mjs test/quanta-card-experience.test.mjs test/oracle-placement-engine.test.mjs test/oracle-feed-persistence.test.mjs test/cardone-offer.test.cjs test/unfinished-ledger.test.mjs
+        run: node --test test/destiny-barba-channel-card.test.mjs test/milk-mamas-quick-card.test.mjs test/family-parenting-tv.test.mjs test/youtube-creator-quick-cards.test.mjs test/youtube-owner-five-links-20261121.test.mjs test/julie-deru-quick-cards.test.mjs test/youtube-creator-mixed.test.mjs test/creator-posts.test.mjs test/source-quick-cards.test.mjs test/quanta-card-feed.test.mjs test/quanta-card-experience.test.mjs test/oracle-placement-engine.test.mjs test/oracle-feed-persistence.test.mjs test/cardone-offer.test.cjs test/unfinished-ledger.test.mjs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -86,4 +93,6 @@ jobs:
           python -m pip install playwright==1.62.0
           python -m playwright install chromium
       - name: Verify actual source card and Oracle at mobile and desktop widths
-        run: python test/creator-post-cards.browser.py
+        run: |
+          python test/creator-post-cards.browser.py
+          python test/destiny-barba-channel-card.browser.py
