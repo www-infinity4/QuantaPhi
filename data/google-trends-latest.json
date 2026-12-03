@@ -3,27 +3,104 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T14:37:57.354270Z",
+  "checked_at": "2026-12-03T15:01:46.355846Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "croatia u-17 vs argentina u-17",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T14:10:00Z",
+      "query": "new jersey port blocks russian fuel",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-03T14:20:00Z",
       "related_news_urls": [
-        "https://bolavip.com/en/soccer/croatia-u17-vs-argentina-u17-how-to-watch-live-stream-tv-channel-and-time-for-a-u-17-world-cup-game-on-december-3-2026",
-        "https://www.thestatszone.com/croatia-vs-argentina-preview-prediction-2026-fifa-u-17-world-cup-round-of-16-245789",
-        "https://thepeninsulaqatar.com/article/03/12/2026/croatia-and-argentina-face-off-with-quarter-final-place-at-stake"
+        "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
+        "https://www.theguardian.com/world/2026/dec/03/ukraine-war-briefing-third-tanker-of-russian-diesel-allowed-under-trump-deal-shifts-away-from-us",
+        "https://maritime-executive.com/article/last-tanker-carrying-russian-diesel-heads-away-from-us-coast"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJhLb3fPx5eJJWmEppg-K4bDTenFzy2hdLnbBOPtgr9CO8HsIxn-sohPb_1TY",
-      "image_credit": "Bolavip US",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh2adjm_K2yQCBS13dKxtLvhamK8tUzixjSXLyGowlyl4LrUEZLDJTpZoDc1o",
+      "image_credit": "CBS News",
       "news": [
         {
-          "url": "https://bolavip.com/en/soccer/croatia-u17-vs-argentina-u17-how-to-watch-live-stream-tv-channel-and-time-for-a-u-17-world-cup-game-on-december-3-2026",
-          "title": "Croatia U17 vs Argentina U17: How to watch, Live Stream, TV Channel and Time for a U-17 World Cup game on D...",
-          "publisher": "Bolavip US",
+          "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
+          "title": "Russian diesel tankers blocked from New Jersey port as governor calls Trump's deal with Putin illegal",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJhLb3fPx5eJJWmEppg-K4bDTenFzy2hdLnbBOPtgr9CO8HsIxn-sohPb_1TY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh2adjm_K2yQCBS13dKxtLvhamK8tUzixjSXLyGowlyl4LrUEZLDJTpZoDc1o"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/03/ukraine-war-briefing-third-tanker-of-russian-diesel-allowed-under-trump-deal-shifts-away-from-us",
+          "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdvhmRmQhkiUMwbufD7uKlXVAcIFsFkpR14jRTC4gJem09OwROINkj9hHyVxE"
+        },
+        {
+          "url": "https://maritime-executive.com/article/last-tanker-carrying-russian-diesel-heads-away-from-us-coast",
+          "title": "Last Tanker Carrying Russian Diesel Heads Away from US Coast",
+          "publisher": "The Maritime Executive",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRELD-CnOn2TBoLSQWENe6YuT-nt_7O6VZrBwrsDDx1qaOmjkqNGCVoAXbf8ZE"
+        }
+      ]
+    },
+    {
+      "query": "ibit",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T14:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
+        "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
+        "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnZO7EMtbm25Tb2F5V7agmTFbxWVVVddIhMy0vlX-0t3aeAy0F57eTI5uTtXA",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
+          "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnZO7EMtbm25Tb2F5V7agmTFbxWVVVddIhMy0vlX-0t3aeAy0F57eTI5uTtXA"
+        },
+        {
+          "url": "https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear",
+          "title": "Fundstrat’s Sean Farrell BTC Market Outlook: “I Don’t Want To Be A Late Bear”",
+          "publisher": "Bitcoin Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeUJtaRZpqvFkdRWps7VVYswa2QIbkvlK_4-7z-nVitU8CNH4sxe7cz9yrbsA"
+        },
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+          "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+          "publisher": "The Block",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXUKyqBxNRjnQITj-7Aq7ibQ0v0kO0FKrkskczWd_TQ77esf189Sl1YvSkki8"
+        }
+      ]
+    },
+    {
+      "query": "croatia u-17 vs argentina u-17",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T14:10:00Z",
+      "related_news_urls": [
+        "https://twaslnews1.twaslnews.com/8765549/",
+        "https://suaragarut.id/en/croatia-argentina-u17-quarterfinal",
+        "https://www.thestatszone.com/croatia-vs-argentina-preview-prediction-2026-fifa-u-17-world-cup-round-of-16-245789"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTosCD7YY7QFKjnH2DrZHwGHR0hpdL8V3Q6RHHN_eLXaGQQBCf2nPx4AzQZBqk",
+      "image_credit": "شبكة تواصل الإخبارية",
+      "news": [
+        {
+          "url": "https://twaslnews1.twaslnews.com/8765549/",
+          "title": "Croatia U-17 Vs Argentina U-17: December 3 playoff spot on the line",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTosCD7YY7QFKjnH2DrZHwGHR0hpdL8V3Q6RHHN_eLXaGQQBCf2nPx4AzQZBqk"
+        },
+        {
+          "url": "https://suaragarut.id/en/croatia-argentina-u17-quarterfinal",
+          "title": "Croatia Face Argentina for U17 World Cup Quarterfinal Place",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYI1PuWGdM9_gOgkDBJJMB-PgTsqOFtO8Xg-LliU0SArKbw1wymUNt8koBsI8"
         },
         {
           "url": "https://www.thestatszone.com/croatia-vs-argentina-preview-prediction-2026-fifa-u-17-world-cup-round-of-16-245789",
@@ -31,13 +108,6 @@
           "publisher": "The Stats Zone",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTUr2iKQokuGJC6AO3ad8EB66BPkhZ24L2NqZq2hrIh3J-M4P-RhNITwvsYKM"
-        },
-        {
-          "url": "https://thepeninsulaqatar.com/article/03/12/2026/croatia-and-argentina-face-off-with-quarter-final-place-at-stake",
-          "title": "Croatia and Argentina face off with quarter-final place at stake",
-          "publisher": "The Peninsula Qatar",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIs79_nNEyIR5mXkIKINPzXF2AeQpfHl5ny_UMVDckNFCfCPMcP58Asv8gdhs"
         }
       ]
     },
@@ -48,7 +118,7 @@
       "related_news_urls": [
         "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17584653/ricardo-centurion-burla-mexico-eliminacion-mundial-sub17",
         "https://www.ole.com.ar/seleccion/seleccion-argentina-vs-croacia-mundial-sub-17-hora-ver-tv-online-formaciones_0_O4wf09kcst.html",
-        "https://www.vermouth-deportivo.com.ar/argentina-cambio-la-suerte-con-el-var-y-giovanni-baroni-rompio-el-cero-de-penal-ante-croacia-en-el-mundial-sub-17/"
+        "https://www.clubtalleres.com.ar/con-gio-baroni-desde-el-arranque-argentina-va-por-los-cuartos-de-final-del-mundial-sub-17-por-donde-verlo/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEZsSzqvtg61Kt6FBkZgzqJ4xzamRoEpU0nq7hEWebtJ-rIo3qLVAp6rT2ZRk",
       "image_credit": "ESPN Deportes",
@@ -68,11 +138,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrpxrJHxklByeLdIXcaSqaD1KBDkiMtZN2OVqiKqSLKSJKUJ-GNUJE63o_nxE"
         },
         {
-          "url": "https://www.vermouth-deportivo.com.ar/argentina-cambio-la-suerte-con-el-var-y-giovanni-baroni-rompio-el-cero-de-penal-ante-croacia-en-el-mundial-sub-17/",
-          "title": "Giovanni Baroni marcó de penal ante Croacia en elSub 17",
-          "publisher": "Vermouth Deportivo",
+          "url": "https://www.clubtalleres.com.ar/con-gio-baroni-desde-el-arranque-argentina-va-por-los-cuartos-de-final-del-mundial-sub-17-por-donde-verlo/",
+          "title": "Con Gio Baroni desde el arranque, Argentina va por los cuartos de final del Mundial Sub 17: ¿Por dónde verlo?",
+          "publisher": "Club Atlético Talleres",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRI8OhZk743Gy9Tip7m2DfdhhOSOt6gklk232OEOSZEyGlCzLflCbrxoSvFNE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPV8ABOQlRh8aRTTS_R7_3Wv29LTOC_HkJVXv7Z7S0gqelMmUBI7eibcczWpk"
         }
       ]
     },
@@ -82,7 +152,7 @@
       "published_at": "2026-12-03T14:00:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/entertainment/tv/articles/ousted-gma-anchor-janai-norman-065807447.html",
-        "https://www.imdb.com/news/ni66138480/?ref_=nwc_art_perm",
+        "https://suaragarut.id/en/janai-norman-south-africa-move",
         "https://twaslnews1.twaslnews.com/8764897/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmErMZnXBXRZMFRn9PY_wwJaSCnLbZZSzOjNj1our8R8vp4SDiKEJB2baLLfk",
@@ -96,11 +166,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmErMZnXBXRZMFRn9PY_wwJaSCnLbZZSzOjNj1our8R8vp4SDiKEJB2baLLfk"
         },
         {
-          "url": "https://www.imdb.com/news/ni66138480/?ref_=nwc_art_perm",
-          "title": "Janai Norman Shares Big Life Update & Blasts ‘GMA’ Over Her Axing",
-          "publisher": "IMDb",
+          "url": "https://suaragarut.id/en/janai-norman-south-africa-move",
+          "title": "Janai Norman Criticizes ABC Exit After Moving to South Africa",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc0uhDZB0SSV09i6uCe_Ys56cY5spZ42xNdd_Z9JLVt_6qBiHAjWQEkY1fUhw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjzAHtT-OWK-fR1LUkYi9tl7wtNo2_dq3t4ediI0AW51sLYQ6ZWHINqEw9wKo"
         },
         {
           "url": "https://twaslnews1.twaslnews.com/8764897/",
@@ -117,8 +187,8 @@
       "published_at": "2026-12-03T14:00:00Z",
       "related_news_urls": [
         "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-        "https://www.cnn.com/world/video/moment-russian-drone-projectile-strike-kyiv-german-embassy-ldn-digvid",
-        "https://www.bbc.com/news/videos/cj752xn29g41o"
+        "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045",
+        "https://www.cnn.com/2026/12/03/europe/russia-kyiv-opera-center-nato-intl-hnk"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPFPopjD6Way-nE3NLd8fwFlesf1e5ynCdYtlP9KgVeF1ikWwuJxMLKI0t2d8",
       "image_credit": "The Guardian",
@@ -131,18 +201,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPFPopjD6Way-nE3NLd8fwFlesf1e5ynCdYtlP9KgVeF1ikWwuJxMLKI0t2d8"
         },
         {
-          "url": "https://www.cnn.com/world/video/moment-russian-drone-projectile-strike-kyiv-german-embassy-ldn-digvid",
-          "title": "Moment projectile strikes central Kyiv and aftermath of the attack",
-          "publisher": "CNN",
+          "url": "https://www.dw.com/en/ukraine-pistorius-warns-putin-over-provocative-strike-near-embassy/live-80126045",
+          "title": "Ukraine: Germany's Pistorius warns Russia against 'escalation' after strike damages embassy",
+          "publisher": "DW.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR67pianKjvDCplheUnnIh40hwwd8O0UgaJYexLgN3cBYNOpDX4bIhPiVew9e0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8u105KYmzXZvqtakzO8bFl_VeUKXCr_TLTaz5-V9jTfw2F4AAr79ibpQqaE4"
         },
         {
-          "url": "https://www.bbc.com/news/videos/cj752xn29g41o",
-          "title": "Watch: Moment drone strike hits near Kyiv Opera House",
-          "publisher": "BBC",
+          "url": "https://www.cnn.com/2026/12/03/europe/russia-kyiv-opera-center-nato-intl-hnk",
+          "title": "Opera house and shopping mall hit in days of relentless Russian attacks on Kyiv",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaAxcKV4HuOGQKt-9j9nU0BwFt1v_kS-IxoHg7kWA8VRIBKWY4bxt6pF3kMz0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNhjS4dePYZ69w5TAJkF7RwZwf8VoG9jQIcQkU10dIXBVDrnIrh5Dxus0tQQc"
         }
       ]
     },
@@ -151,20 +221,13 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-03T13:50:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nascar/articles/rising-racing-team-stunned-nascar-152638695.html",
         "https://news.unl.edu/article/figure-8-racing-team-receives-10k-sponsorship-from-allmendingers",
-        "https://athlonsports.com/racing/nascar/aj-allmendinger-wife-tara-donation-nebraska-cornhusker-figure-8-team"
+        "https://athlonsports.com/racing/nascar/aj-allmendinger-wife-tara-donation-nebraska-cornhusker-figure-8-team",
+        "https://timesofindia.indiatimes.com/sports/international-sports/nascar-star-aj-allmendinger-and-wife-tara-donate-10000-to-nebraska-students-building-a-dodge-race-car-for-2027/articleshow/136389739.cms"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbaz1k_QW_fRVXb33Na9DHjBo7dIDO2j4Rl0IdW8Bwrlb4CKxYL0ALoE6OS5o",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHLn58RDKuVRw3aQ8QY7M1jH8TqjBRENWT1x399Oj6kfJeRdhxk7TGjumgu1c",
+      "image_credit": "Nebraska Today",
       "news": [
-        {
-          "url": "https://sports.yahoo.com/nascar/articles/rising-racing-team-stunned-nascar-152638695.html",
-          "title": "Rising Racing Team Stunned as NASCAR Veteran & Wife Step Up With Surprising Sponsorship Boost",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbaz1k_QW_fRVXb33Na9DHjBo7dIDO2j4Rl0IdW8Bwrlb4CKxYL0ALoE6OS5o"
-        },
         {
           "url": "https://news.unl.edu/article/figure-8-racing-team-receives-10k-sponsorship-from-allmendingers",
           "title": "Figure 8 racing team receives $10K sponsorship from Allmendingers",
@@ -178,6 +241,13 @@
           "publisher": "Athlon Sports",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO5LCwvAJAWS4pdWh_sHXGwcmD-oi8KZpjAJvH2SakL6H7v2KqqgPZyXhUHjQ"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/sports/international-sports/nascar-star-aj-allmendinger-and-wife-tara-donate-10000-to-nebraska-students-building-a-dodge-race-car-for-2027/articleshow/136389739.cms",
+          "title": "NASCAR star AJ Allmendinger and wife Tara donate $10,000 to Nebraska students building a Dodge race car f",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqP61m4iz0BaKZwE2y4pc8_69gNeQBayQ2VE0W04pDzl-SEi2WOV7GZ3mQRDA"
         }
       ]
     },
@@ -217,17 +287,59 @@
       ]
     },
     {
+      "query": "brazil",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T13:50:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
+        "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E0QZ:0-brazil-industrial-output-falls-unexpectedly-in-october-as-downturn-persists/",
+        "https://lufkindailynews.com/news_reuters/business/brazil-industrial-output-falls-unexpectedly-in-october-as-downturn-persists/article_0929012a-f869-5a0e-901e-e86cce3b990a.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK3-BH8a-luq3czLjiOF2a03gHdtch4WPjB-IovtY-9WE9xmprBLeHybpOY50",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
+          "title": "With Lula reelected, Brazil is ready to end diplomatic standoff with U.S.",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK3-BH8a-luq3czLjiOF2a03gHdtch4WPjB-IovtY-9WE9xmprBLeHybpOY50"
+        },
+        {
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E0QZ:0-brazil-industrial-output-falls-unexpectedly-in-october-as-downturn-persists/",
+          "title": "Brazil industrial output falls unexpectedly in October as downturn persists",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://lufkindailynews.com/news_reuters/business/brazil-industrial-output-falls-unexpectedly-in-october-as-downturn-persists/article_0929012a-f869-5a0e-901e-e86cce3b990a.html",
+          "title": "Brazil industrial output falls unexpectedly in October as downturn persists",
+          "publisher": "The Lufkin Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFtAkGZ49qbd-aMnCpjT9OCAJZbUmT94s0EpTEY0NVCZbkibQtVQdRHO6Eu0s"
+        }
+      ]
+    },
+    {
       "query": "renaissance",
       "approx_searches": "200+",
       "published_at": "2026-12-03T13:50:00Z",
       "related_news_urls": [
+        "https://www.medievalists.net/2026/12/medieval-and-renaissance-art-worth-millions-to-go-under-the-hammer-in-london/",
         "https://www.hjnews.com/world/britain-art-auction/image_53a841b1-e7a5-5362-9033-fc3a32d339f4.html",
-        "https://demokratis.co.id/en/medieval-renaissance-art-auction",
-        "https://www.medievalists.net/2026/12/medieval-and-renaissance-art-worth-millions-to-go-under-the-hammer-in-london/"
+        "https://demokratis.co.id/en/medieval-renaissance-art-auction"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5xy7z_MS9wNG87TharFWXWmryPaE77_yeMHI_wbZ7yDQvtK3EpgVGWb0KVOo",
-      "image_credit": "The Herald Journal",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjPN1Vhni0kROiiVQRCUzCulp8jg4_Rb62XED1biHssPMRQ-OeOCedglnFz24",
+      "image_credit": "Medievalists.net",
       "news": [
+        {
+          "url": "https://www.medievalists.net/2026/12/medieval-and-renaissance-art-worth-millions-to-go-under-the-hammer-in-london/",
+          "title": "Medieval and Renaissance Art Worth Millions to Go Under the Hammer in London",
+          "publisher": "Medievalists.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjPN1Vhni0kROiiVQRCUzCulp8jg4_Rb62XED1biHssPMRQ-OeOCedglnFz24"
+        },
         {
           "url": "https://www.hjnews.com/world/britain-art-auction/image_53a841b1-e7a5-5362-9033-fc3a32d339f4.html",
           "title": "Britain Art Auction",
@@ -241,118 +353,6 @@
           "publisher": "Demokratis.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7R_VKOf3fVIS-0EgHT1DmyUD3PYQH4is12rFsKxOqls4IaAYxX-k7dLiQPGM"
-        },
-        {
-          "url": "https://www.medievalists.net/2026/12/medieval-and-renaissance-art-worth-millions-to-go-under-the-hammer-in-london/",
-          "title": "Medieval and Renaissance Art Worth Millions to Go Under the Hammer in London",
-          "publisher": "Medievalists.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjPN1Vhni0kROiiVQRCUzCulp8jg4_Rb62XED1biHssPMRQ-OeOCedglnFz24"
-        }
-      ]
-    },
-    {
-      "query": "brazil",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T13:50:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
-        "https://qz.com/bytedance-brazil-data-center-loan-banks-chip-controls-120326",
-        "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE8fl5QjXLSB_-H2Hud2vdd0gidSQ9xrrn5czxMNJf9zORL6XyvOHGEuWaDHU",
-      "image_credit": "Bloomberg.com",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/bytedance-s-brazil-data-center-push-hits-snag-after-us-crackdown",
-          "title": "ByteDance’s Brazil Data Center Push Hits Snag After US Crackdown",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE8fl5QjXLSB_-H2Hud2vdd0gidSQ9xrrn5czxMNJf9zORL6XyvOHGEuWaDHU"
-        },
-        {
-          "url": "https://qz.com/bytedance-brazil-data-center-loan-banks-chip-controls-120326",
-          "title": "Banks are stalling a $1.2 billion loan for ByteDance's Brazil data center",
-          "publisher": "Quartz",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj403UYP_Mfmj9ZIG56zs4pr3NvaCx9XdKjLsnwV54R6TrMMOqgz8nNPnC2Gw"
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/03/with-lula-reelected-brazil-is-ready-end-diplomatic-standoff-with-us/",
-          "title": "With Lula reelected, Brazil is ready to end diplomatic standoff with U.S.",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK3-BH8a-luq3czLjiOF2a03gHdtch4WPjB-IovtY-9WE9xmprBLeHybpOY50"
-        }
-      ]
-    },
-    {
-      "query": "putin",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T13:40:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
-        "https://www.theguardian.com/world/2026/dec/03/ukraine-war-briefing-third-tanker-of-russian-diesel-allowed-under-trump-deal-shifts-away-from-us",
-        "https://www.yahoo.com/news/politics/articles/president-trump-fuel-gift-vladimir-122740015.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr1DyRAcdHe4xCmnZURz_9LOIn3PCFSbwwBpfnNxvYp5JnFT22saOS6yO-gL8",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
-          "title": "Russian diesel tankers blocked from New Jersey port as governor calls Trump's deal with Putin illegal",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr1DyRAcdHe4xCmnZURz_9LOIn3PCFSbwwBpfnNxvYp5JnFT22saOS6yO-gL8"
-        },
-        {
-          "url": "https://www.theguardian.com/world/2026/dec/03/ukraine-war-briefing-third-tanker-of-russian-diesel-allowed-under-trump-deal-shifts-away-from-us",
-          "title": "Ukraine war briefing: Third tanker of Russian diesel allowed under Trump deal shifts away from US",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdvhmRmQhkiUMwbufD7uKlXVAcIFsFkpR14jRTC4gJem09OwROINkj9hHyVxE"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/president-trump-fuel-gift-vladimir-122740015.html",
-          "title": "President Trump’s Fuel Gift to Vladimir Putin Ends in Inevitable Humiliating Mess",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXl-hg-Cd8X-wJVuPsrd6-TEKaOjeeMSA0NsJ25m39Jk9LIt_epuZxWPeQGuA"
-        }
-      ]
-    },
-    {
-      "query": "sony ps5 firmware update 14.40",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T13:40:00Z",
-      "related_news_urls": [
-        "https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues",
-        "https://en.gamegpu.com/news/igry/sony-vypustila-dekabrskoe-obnovlenie-proshivki-dlya-playstation-5-i-ps5-pro",
-        "https://www.pushsquare.com/news/2026/12/ps4-not-abandoned-yet-firmware-update-14-04-boosts-security"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmcGjr6GDUSrZYTXsD5JG2nk5Xw-5upaN3yC9JiWChJ8gBGUOx0mQYSQNWJk",
-      "image_credit": "IGN",
-      "news": [
-        {
-          "url": "https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues",
-          "title": "Yet Another PS5 System Software Update Goes Live as Sony's War on Jailbreaks Continues",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmcGjr6GDUSrZYTXsD5JG2nk5Xw-5upaN3yC9JiWChJ8gBGUOx0mQYSQNWJk"
-        },
-        {
-          "url": "https://en.gamegpu.com/news/igry/sony-vypustila-dekabrskoe-obnovlenie-proshivki-dlya-playstation-5-i-ps5-pro",
-          "title": "Sony has released the December firmware update for the PlayStation 5 and PS5 Pro.",
-          "publisher": "GameGPU",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHdbzRV-UVKE18GobewcpJ5msdnddvr-1PwKgoaIREQiOdfWiHdkXG9KmLfX8"
-        },
-        {
-          "url": "https://www.pushsquare.com/news/2026/12/ps4-not-abandoned-yet-firmware-update-14-04-boosts-security",
-          "title": "PS4 Not Abandoned Yet, Firmware Update 14.04 Boosts Security",
-          "publisher": "Push Square",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4EryrnK1c2ByXor2a9P_IKDqdXACTvUt-hYP3_6MwyQs8xG_H7yHU_gxTJ9I"
         }
       ]
     }
