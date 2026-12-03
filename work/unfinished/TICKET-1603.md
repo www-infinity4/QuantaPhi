@@ -488,5 +488,6 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - **Prior exact-source-head receipts:** Creator post workflow 44914023650 and interactive-card workflow 44914023512 passed on source head `4a42d0d698137276536d840ae98dcb6c1680ed55`; these are not integrated-main CI. Historical RED run 44913922531 failed before implementation as expected.
 - **State:** 🔴 `source_tested`, estimated 3/4 reconciliation milestones (conflicts resolved; integrated Node/browser checks pass; two-parent merge committed; publish and exact-head CI remain). One reconciliation session recorded; remaining estimate 1 session.
 - **Agent/lease:** no signed runner lease was available in this connector session; none was claimed, overwritten or extended.
-- **Blocker:** exact-head GitHub checks for the integrated merge are pending. Merge, deployment, external playback and physical Android acceptance are not claimed.
-- **Next single action:** publish this same PR branch, then inspect its exact integrated-head CI.
+- **Integrated-head workflow receipt:** Creator post workflow [47221597016](https://github.com/www-infinity4/QuantaPhi/actions/runs/47221597016) on checkpoint head `8178d892a9509c4edac875ab1f28ed3e65d57b1d` is `action_required` with zero jobs. This is not a CI pass; GitHub did not execute the workflow.
+- **Blocker:** exact-head GitHub checks have not run. Merge, deployment, external playback and physical Android acceptance are not claimed.
+- **Next single action:** obtain the existing GitHub-required action approval for this PR’s checks, then read the exact-head workflow result.
