@@ -369,7 +369,7 @@ test('Bubbles chat and Account Connections share the current Google and Cloudfla
  for(const content of [source,html])
   assert.match(content,/bubbles-signin-gate\.mjs\?v=20261106-google-multi-cloudflare-full8/);
  assert.match(gate,/bubbles-connections-gate\.mjs\?v=20261106-google-multi-cloudflare-full8/);
- assert.match(html,/bubbles-ai\.js\?v=20261108-native-bubbles3/);
+ assert.match(html,/bubbles-ai\.js\?v=20261128-direct-engineering1/);
 });
 
 test('Cloudflare account list is authoritative for a verified wallet if the permission gate returns stale connection state',()=>{
@@ -507,4 +507,34 @@ test('GitHub backup uses a separate protected field and a restricted context rou
  assert.match(context,/github-chat-check/);
  assert.match(context,/messages:\[\],query:body\.query/);
  assert.doesNotMatch(context,/githubOperation\(|runner\/claim|bitContext:true|earnings-connect/);
+});
+
+test('legacy Android WebView can check stored wallet candidates without AbortSignal.timeout',async()=>{
+ const source=readFileSync(new URL('../cloud-wallet-client.js',import.meta.url),'utf8');
+ const start=source.indexOf('const ENDPOINT=');
+ const end=source.indexOf('function hasAccountProfile()');
+ const fakeEntries=new Map([['starquest_ledger_device_v1:owner','sq_'+'a'.repeat(40)],['starquest_ledger_device_v1:other','sq_'+'b'.repeat(40)]]);
+ const storage={get length(){return fakeEntries.size},key:i=>[...fakeEntries.keys()][i],getItem:k=>fakeEntries.get(k)||null,setItem:(k,v)=>fakeEntries.set(k,v)};
+ const calls=[];
+ const fetcher=async(url,options)=>{calls.push(options);return {ok:true,json:async()=>({ok:true,state:{username:options.headers.authorization.endsWith('a')?'owner':'not-other'}})}};
+ const resolve=new Function('localStorage','fetch','AbortSignal','AbortController','setTimeout','clearTimeout',source.slice(start,end)+'\nreturn resolveDeviceToken;')(storage,fetcher,{},AbortController,setTimeout,clearTimeout);
+ assert.equal(await resolve(),'sq_'+'a'.repeat(40));
+ assert.equal(calls.length,2);
+ assert.ok(calls.every(c=>c.signal instanceof AbortSignal));
+ fakeEntries.set('starquest_session',JSON.stringify({key:'missing'}));
+ assert.equal(await resolve(),'');
+ assert.equal(calls.length,2,'selected missing account cannot fall back to another account');
+});
+
+
+test('failed optional provider callback never labels a verified Bubbles wallet unconnected',async t=>{
+ const ui=mountedGate(t,partialGate(),{oauthReturn:'failed'});
+ await new Promise(setImmediate);
+ const status=ui.get('bubblesSigninStatus').textContent;
+ assert.match(status,/Cloudflare.*authorization error/i);
+ assert.match(status,/Unified Wallet is verified/i);
+ assert.doesNotMatch(status,/Your Bubbles account is not connected|Your account remains unverified/i);
+ assert.equal(ui.get('bubblesSigninGate').dataset.ready,'false');
+ assert.equal(ui.get('bubblesSigninGate').hidden,true);
+ assert.equal(ui.calls.some(c=>c.path==='/start'),false);
 });
