@@ -98,6 +98,9 @@ export function mountEntertainmentCard(host, catalog = window.PhiTVPrograms) {
     new MutationObserver(() => {if (activeFrame && !stage.contains(card)) stopPlayback();})
       .observe(stage, {childList: true});
   }
+  document.addEventListener('oracle:card-deactivated', event => {
+    if (event.detail?.id === 'source-infinity-entertainment') stopPlayback();
+  });
   document.addEventListener('visibilitychange', () => {if (document.hidden) stopPlayback();});
   const open = node('a', 'Browse Infinity TV channels ↗', 'iac-official');
   open.href = '/#phiChannelCards';
