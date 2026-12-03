@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'avatar-ai-builder*'
+      - 'avatar-ai-agent-loop-core.mjs'
       - 'bubbles.html'
       - 'bubbles-ai.js'
       - 'test/avatar-ai-builder*'
@@ -12,6 +13,7 @@ on:
     branches: [main]
     paths:
       - 'avatar-ai-builder*'
+      - 'avatar-ai-agent-loop-core.mjs'
       - 'bubbles.html'
       - 'bubbles-ai.js'
       - 'test/avatar-ai-builder*'
