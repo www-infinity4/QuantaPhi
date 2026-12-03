@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const site=fs.readFileSync('bubbles-ai.js','utf8');
 const base='android/bubbles-overlay/app/src/main/java/org/quantaphi/bubbles/';
 const read=name=>fs.readFileSync(base+name,'utf8');
-test('Bubbles routes source edits to the repository runner after selecting the target',()=>{
+test('Bubbles routes source edits to the authenticated builder after selecting the target',()=>{
  assert.match(site,/const requestsAgents=[\s\S]*?robot/);
  assert.match(site,/const codeTask=.*edit\|fix\|repair/);
  assert.match(site,/let directCoding=!ownerGithubNonAction&&!requestsAgents&&!namedRecordBIssue&&codeTask/);
@@ -15,7 +15,10 @@ test('Bubbles routes source edits to the repository runner after selecting the t
            site.indexOf('else if(!embedded&&(isOwnerWorkRequest(request)||neuralCoding&&requestsAgents))'));
  assert.match(site,/await suggestRepositoryTargets\(request,false\)/);
  assert.match(site,/targets\.length===1/);
- assert.match(site,/await submitRepositoryWork\(engineeringRequest,'explicit-user-command',repository,/);
+ assert.match(site,/await performRepositoryRepair\(engineeringRequest,repository,imageWorkEvidence,activeCardEvidence,requestsAgents\)/);
+ const repair=site.slice(site.indexOf('async function performRepositoryRepair('),site.indexOf('async function submitWork('));
+ assert.match(repair,/submitRepositoryWork\(request,'explicit-user-command',repository,cardEvidence,imageEvidence\)/);
+ assert.match(repair,/action:'assist',mode:'write',repository,request/);
 });
 test('repo creation and named workflow Actions are direct verified requests',()=>{
  assert.match(site,/action=createRepository\?'create_repository'/);
