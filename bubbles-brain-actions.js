@@ -61,8 +61,15 @@ function repositoryCreationIntent(utterance){
  const start=found.index+found[0].length-found[1].length;
  const tail=raw.slice(start+words.slice(0,end).join(' ').length);
  const continueBuild=/\b(?:design|populate|implement|write|build|add|scaffold|assemble|develop|wire|finish|continue|code|create)\b/i.test(tail)&&
-  !/\b(?:don't|do\s+not|never|without\s+(?:writing|building|editing))\b/i.test(tail);
+  !/\b(?:don['’]t|do\s+not|never|without\s+(?:writing|building|editing))\b/i.test(tail);
  return {name,continueBuild};
+}
+function repositoryCreationReceiptMatches(operation,result){
+ return operation?.action==='create_repository'&&result?.ok===true&&
+  ['repository_created','repository_already_exists'].includes(result.status)&&
+  typeof operation.repository==='string'&&typeof result.repository==='string'&&
+  operation.repository.toLowerCase()===result.repository.toLowerCase()&&
+  typeof result.private==='boolean'&&result.private===(operation.private===true);
 }
 function classify(utterance){
  const text=String(utterance||'').trim().slice(0,4001);
@@ -523,8 +530,7 @@ class ProgressTracker{
   return pending===1&&started.length===1?[started[0]+' started.']:[];
  }
 }
-const api={nativeCaptureNotice,speechText,notificationPreference,ProgressTracker,ownerApprovalRequests,bulkRunPreview,requestPlan,executionMessage,classify,firstPartyRepairTarget,resolveRepairRequest,resolveFollowupRequest,repositoryFor,repositoryCreationIntent,makeJobs,describeTickets,needsOmniCode,omniCodeBrief,needsSitePackage,sitePackageBrief,integrationBrief,recordBWorkBrief};
+const api={nativeCaptureNotice,speechText,notificationPreference,ProgressTracker,ownerApprovalRequests,bulkRunPreview,requestPlan,executionMessage,classify,firstPartyRepairTarget,resolveRepairRequest,resolveFollowupRequest,repositoryFor,repositoryCreationIntent,repositoryCreationReceiptMatches,makeJobs,describeTickets,needsOmniCode,omniCodeBrief,needsSitePackage,sitePackageBrief,integrationBrief,recordBWorkBrief};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.BubblesBrainActions=api;
 })(typeof window!=='undefined'?window:globalThis);
-

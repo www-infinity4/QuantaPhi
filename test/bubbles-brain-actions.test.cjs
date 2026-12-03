@@ -301,8 +301,21 @@ test('repository creation preserves a multiword project name and its requested b
  assert.deepEqual(repositoryCreationIntent(work),{name:'continuity-builder',continueBuild:true});
  assert.deepEqual(repositoryCreationIntent('Create a repository called Fresh Studio and implement its cards'),{name:'Fresh-Studio',continueBuild:true});
  assert.deepEqual(repositoryCreationIntent('Create a repo named Rain'),{name:'Rain',continueBuild:false});
+ assert.deepEqual(repositoryCreationIntent('Create a repo named Rain and don’t build anything'),{name:'Rain',continueBuild:false});
  assert.equal(repositoryCreationIntent('How do I create a repo named Rain?'),null);
  assert.equal(repositoryCreationIntent('Create a repo without a name'),null);
+});
+
+test('repository build handoff requires matching verified identity and visibility',()=>{
+ const {repositoryCreationReceiptMatches}=require('../bubbles-brain-actions.js');
+ const operation={action:'create_repository',repository:'www-infinity4/Rain',private:true};
+ const receipt={ok:true,status:'repository_already_exists',repository:'www-infinity4/rain',private:true};
+ assert.equal(repositoryCreationReceiptMatches(operation,receipt),true);
+ assert.equal(repositoryCreationReceiptMatches(operation,{...receipt,private:false}),false);
+ assert.equal(repositoryCreationReceiptMatches(operation,{...receipt,private:undefined}),false);
+ assert.equal(repositoryCreationReceiptMatches(operation,{...receipt,repository:'www-infinity4/other'}),false);
+ assert.equal(repositoryCreationReceiptMatches(operation,{...receipt,status:'working'}),false);
+ assert.equal(repositoryCreationReceiptMatches({...operation,private:false},receipt),false);
 });
 
 test('owner repo creation with an explicitly requested package continues to the authenticated runner',()=>{

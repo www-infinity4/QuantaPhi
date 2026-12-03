@@ -3603,17 +3603,15 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
     const overflowEvidence=await maybeDelegateDirectOverflow(result,args,request,imageWorkEvidence);
     // Repository creation is setup, not the end of an explicitly requested
     // package build. Reuse the authenticated runner and its deduplicated job.
-    const createdRepositoryPackage=action==='create_repository'&&
-     repositoryCreationIntent?.continueBuild===true&&result.ok===true&&
-     result.repository===repository&&
-     ['repository_created','repository_already_exists'].includes(result.status);
+    const createdRepositoryPackage=repositoryCreationIntent?.continueBuild===true&&
+     brainTools?.repositoryCreationReceiptMatches?.(args,result);
     if(createdRepositoryPackage){
      const creationReceipt=(await humanReplies()).githubReply(result);
      try{
       const ticket=await submitRepositoryWork(engineeringRequest+
-       '\n\nRepository already verified: '+repository+
+       '\n\nRepository already verified: '+result.repository+
        '. Continue the explicit owner-requested complete package in THIS repository. Do not create another repository. Read pinned source; coordinate needed color GPT specialists, implement, test, review and return separate commit, PR, CI and deployment receipts.',
-       'explicit-user-command',repository,activeCardEvidence,imageWorkEvidence);
+       'explicit-user-command',result.repository,activeCardEvidence,imageWorkEvidence);
       workEvidence=creationReceipt+'\n'+(await humanReplies()).workReply(ticket);
      }catch(error){
       workEvidence=creationReceipt+'\nThe requested package build was not confirmed as queued: '+
@@ -3963,14 +3961,13 @@ function watchDirectGithubReceipt(requestId,operation,ownerRequest,imageEvidence
     let packageHandoff=null;
     if(operation?.action==='create_repository'&&receiptThread===activeThread&&
      brainTools?.repositoryCreationIntent?.(ownerRequest)?.continueBuild===true&&
-     result.ok===true&&result.repository===operation.repository&&
-     ['repository_created','repository_already_exists'].includes(result.status)){
+     brainTools?.repositoryCreationReceiptMatches?.(operation,result)){
      const creationReceipt=(await humanReplies()).githubReply(result);
      try{
       const ticket=await submitRepositoryWork(ownerRequest+
-       '\n\nVerified repository: '+operation.repository+
+       '\n\nVerified repository: '+result.repository+
        '. Finish the original owner-requested package here with source research, color GPT planning, Green implementation, Pink tests, Purple review and independent code/CI/deployment receipts. Do not create another repository.',
-       'explicit-user-command',operation.repository,null,imageEvidence);
+       'explicit-user-command',result.repository,null,imageEvidence);
       packageHandoff=creationReceipt+'\n'+(await humanReplies()).workReply(ticket);
      }catch(error){
       packageHandoff=creationReceipt+'\nPackage build not confirmed as queued: '+
