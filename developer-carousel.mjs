@@ -3,7 +3,7 @@
  * The creator DOM/iframe is mounted once, so unsent inputs survive card rotation.
  */
 import {BUILDER_CARDS,nextDeveloperCardIndex} from './developer-carousel-core.mjs';
-import {mountDeveloperDiscovery} from './developer-discovery.mjs';
+import {mountDeveloperDiscovery} from './developer-discovery.mjs?v=20261108-index-picker1';
 const root=document.getElementById('developerCarousel');
 if(root){
  const stage=document.getElementById('developerCardStage');
@@ -96,7 +96,7 @@ if(root){
  const addResources=items=>{
   let first=-1;
   for(const resource of items){
-   if(!resource?.id||resourceIds.has(resource.id)||cards.length>=2010)continue;
+   if(!resource?.id||resourceIds.has(resource.id)||cards.length>=6000)continue;
    resourceIds.add(resource.id);
    if(first<0)first=cards.length;
    cards.push({id:resource.id,label:resource.label,description:resource.description,kind:'resource',resource});
