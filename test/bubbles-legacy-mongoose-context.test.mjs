@@ -39,6 +39,8 @@ test('historical C13b0 carts are answered from bounded project context before se
  assert.equal(historicalCartRecall('Our old C13b0 cart scripts: browse the web for updated documentation'),false);
  assert.equal(historicalCartRecall('For our old C13b0 cart scripts, please search for recent documentation on the web'),false);
  assert.equal(historicalCartRecall('Our old C13b0 cart scripts: should I bring a jacket in Albia Iowa today?'),false);
+ assert.equal(historicalCartRecall('Please find current documentation for our old mongoose.os cart scripts'),false);
+ assert.equal(historicalCartRecall('For our old C13b0 cart scripts, cite current sources'),false);
  assert.equal(historicalCartRecall('Read https://github.com/www-infinity4/C13b0/blob/main/README.md to compare to our older cart scripts'),false);
  assert.equal(historicalCartRecall('Explain Mongoose ODM for MongoDB'),false);
 });
@@ -84,6 +86,30 @@ test('embedded cart documentation search uses the semantic search receipt',async
  assert.equal(searches,1);
  assert.equal(result.receipt.tool,'web.search');
  assert.equal(result.receipt.status,'complete');
+});
+test('requests for current documentation or sources reach semantic search',async()=>{
+ for(const question of ['Please find current documentation for our old mongoose.os cart scripts',
+  'For our old C13b0 cart scripts, cite current sources']){
+  let selections=0,searches=0;
+  const env={AI:{run:async(_model,options)=>{
+   if(options.tools){
+    selections++;
+    return {choices:[{message:{tool_calls:[{function:{name:'web_search',arguments:JSON.stringify({query:'cart documentation'})}}]}}]};
+   }
+   return {response:'The public search found documentation; the old private scripts remain unverified.'};
+  }},SEARCH:{fetch:async()=>{
+   searches++;
+   return Response.json({results:[{title:'Documentation',url:'https://example.com/docs',content:'Public documentation'}]});
+  }}};
+  const request=new Request('https://bubbles-tools.marvaseater.workers.dev/v1/assist',{method:'POST',
+   headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
+   body:JSON.stringify({request:question,mcp:true})});
+  const result=await (await worker.fetch(request,env)).json();
+  assert.equal(selections,1);
+  assert.equal(searches,1);
+  assert.equal(result.receipt.tool,'web.search');
+  assert.equal(result.receipt.status,'complete');
+ }
 });
 test('cart context does not suppress a separate semantic weather request',async()=>{
  const original=globalThis.fetch;
