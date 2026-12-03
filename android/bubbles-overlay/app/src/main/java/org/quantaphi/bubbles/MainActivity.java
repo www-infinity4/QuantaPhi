@@ -638,11 +638,10 @@ public final class MainActivity extends Activity {
     private void requestScreenAccessConsent() {
         new AlertDialog.Builder(this)
             .setTitle("Optional Bubbles screen access")
-            .setMessage("If enabled, Bubbles can read visible text, take an Android Accessibility screenshot, tap controls and scroll in other apps when you ask it to. Selected app learning can store up to 30 visible-text snapshots locally. When you explicitly ask for screen analysis, an image of the current screen may be sent to QuantaPhi's Cloudflare AI service. If you separately allow the ten-minute phone tool, visible page text and tool receipts may go to your owner-linked Robot Brain.\\n\\nThis can expose private information visible in other apps. Do not use it on banking, password or sensitive screens. Android shows a separate permission screen. You can stop Bubbles' screen access here or revoke the system permission in Android Settings. Voice and normal chat work without screen access.")
+            .setMessage("If enabled, Bubbles can read visible text, take an Android Accessibility screenshot, tap controls and scroll in other apps when you ask it to. Selected app learning can store up to 30 visible-text snapshots locally; a separate setting can include recent notes in requests to Oracle Cloudflare AI. When you explicitly ask for screen analysis, an image of the current screen may be sent to QuantaPhi's Cloudflare AI service. If you separately allow the ten-minute phone tool, visible page text and tool receipts may go to your owner-linked Robot Brain.\n\nThis can expose private information visible in other apps. Do not use it on banking, password or sensitive screens. Android shows a separate permission screen. You can stop Bubbles' screen access here or revoke the system permission in Android Settings. An upload already started cannot be recalled. Voice and normal chat work without screen access.")
             .setNegativeButton("Not now", null)
             .setPositiveButton("Agree and open Android Settings", (dialog, which) -> {
-                BrainNotes.prefs(this).edit()
-                    .putBoolean(BrainLearningService.SCREEN_CONSENT, true).apply();
+                BrainLearningService.grantOwnerConsent(this);
                 if (refreshScreenPermission != null) refreshScreenPermission.run();
                 startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));
                 state.setText("Android Accessibility is separate. Enable Brain workflow learning only if you want Bubbles to read and control screens.");
@@ -1063,4 +1062,3 @@ public final class MainActivity extends Activity {
         }
     }
 }
-

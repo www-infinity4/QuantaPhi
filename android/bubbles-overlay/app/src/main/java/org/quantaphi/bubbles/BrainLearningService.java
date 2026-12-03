@@ -28,11 +28,21 @@ public final class BrainLearningService extends AccessibilityService {
     static boolean hasOwnerConsent(android.content.Context context) {
         return BrainNotes.prefs(context).getBoolean(SCREEN_CONSENT, false);
     }
+    private static final java.util.concurrent.atomic.AtomicLong consentGeneration = new java.util.concurrent.atomic.AtomicLong();
+    static long consentGeneration() { return consentGeneration.get(); }
+    static boolean consentStillValid(long generation) {
+        return generation == consentGeneration.get() && isConnected();
+    }
     static void revokeOwnerConsent(android.content.Context context) {
         BrainNotes.prefs(context).edit().putBoolean(SCREEN_CONSENT, false).apply();
+        consentGeneration.incrementAndGet();
         PhoneToolController.stop();
         BrainLearningService service = active.get();
         if (service != null) service.main.removeCallbacks(service.capture);
+    }
+    static void grantOwnerConsent(android.content.Context context) {
+        revokeOwnerConsent(context);
+        BrainNotes.prefs(context).edit().putBoolean(SCREEN_CONSENT, true).apply();
     }
     private static WeakReference<BrainLearningService> active = new WeakReference<>(null);
     private final Handler main = new Handler(Looper.getMainLooper());
@@ -109,7 +119,7 @@ public final class BrainLearningService extends AccessibilityService {
     static void inspectNowForPackage(String question, String expectedPackage,
             Runnable frameCaptured, Consumer<String> callback) {
         BrainLearningService service = active.get();
-        if (service == null) { frameCaptured.run();callback.accept(ACCESS_OFF);return; }
+        if (service == null || !isConnected()) { frameCaptured.run();callback.accept(ACCESS_OFF);return; }
         service.inspect(question, frameCaptured, callback, expectedPackage);
     }
     private void inspect(String question, Runnable frameCaptured, Consumer<String> callback) {
@@ -117,6 +127,8 @@ public final class BrainLearningService extends AccessibilityService {
     }
     private void inspect(String question, Runnable frameCaptured, Consumer<String> callback,
             String expectedPackage) {
+        final long generation = consentGeneration();
+        if (!consentStillValid(generation)) { frameCaptured.run(); callback.accept(ACCESS_OFF); return; }
         // A WebView or our own Bubbles screen can have no exposed text tree.
         // Do not misdiagnose that as missing permission; still try the Android
         // Accessibility screenshot API already approved by the user.
@@ -150,6 +162,12 @@ public final class BrainLearningService extends AccessibilityService {
         try {
             takeScreenshot(Display.DEFAULT_DISPLAY, getMainExecutor(), new TakeScreenshotCallback() {
                 @Override public void onSuccess(ScreenshotResult result) {
+                    if (!consentStillValid(generation)) {
+                        result.getHardwareBuffer().close();
+                        frameCaptured.run();
+                        callback.accept(ACCESS_OFF);
+                        return;
+                    }
                     // A user may switch apps between observing the tree and
                     // receiving the screenshot. Never read another app's image.
                     if (expectedPackage != null && !expectedPackage.isEmpty()
@@ -173,22 +191,26 @@ public final class BrainLearningService extends AccessibilityService {
                     if (copy == null) { callback.accept(textObservation); return; }
                     final Bitmap pixels = copy;
                     screenWorker.execute(() -> {
-                        String ocr;
+                        String ocr = "";
                         String visual = "";
-                        try { ocr = CaptureReader.readBitmap(pixels); }
-                        catch (Exception error) { ocr = "[Screenshot OCR unavailable]"; }
-                        try { if (!question.isEmpty()) visual = ScreenVision.describe(pixels, question); }
+                        try {
+                            if (!consentStillValid(generation)) return;
+                            try { ocr = CaptureReader.readBitmap(pixels); }
+                            catch (Exception error) { ocr = "[Screenshot OCR unavailable]"; }
+                            if (!question.isEmpty() && consentStillValid(generation))
+                                visual = ScreenVision.describe(pixels, question, () -> consentStillValid(generation));
+                        }
                         finally { pixels.recycle(); }
                         final String extracted = ocr;
                         final String description = visual;
-                        main.post(() -> callback.accept("Frame captured at " + observedAt + "\nCurrent screen visual description: "
+                        main.post(() -> callback.accept(!consentStillValid(generation) ? ACCESS_OFF : "Frame captured at " + observedAt + "\nCurrent screen visual description: "
                             + description + "\n" + textObservation + "\nOn-screen screenshot OCR: "
                             + extracted.substring(0, Math.min(2400, extracted.length()))));
                     });
                 }
                 @Override public void onFailure(int code) {
                     frameCaptured.run();
-                    callback.accept(textObservation + "\nScreenshot OCR unavailable (Android code " + code + ").");
+                    callback.accept(!consentStillValid(generation) ? ACCESS_OFF : textObservation + "\nScreenshot OCR unavailable (Android code " + code + ").");
                 }
             });
         } catch (RuntimeException error) { frameCaptured.run(); callback.accept(textObservation + "\nScreenshot access unavailable."); }
@@ -200,7 +222,7 @@ public final class BrainLearningService extends AccessibilityService {
      */
     static String tapDuRecorderControl(String action) {
         BrainLearningService service = active.get();
-        if (service == null) return "DU button unavailable: Bubbles screen access is not enabled.";
+        if (service == null || !isConnected()) return "DU button unavailable: Bubbles screen access is not enabled.";
         if (!"start".equals(action) && !"stop".equals(action) && !"toggle".equals(action))
             return "Unsupported DU action.";
         try {
@@ -243,7 +265,7 @@ public final class BrainLearningService extends AccessibilityService {
     /** State evidence: visible DU-owned Stop control after pressing Record. */
     static boolean duControlVisible(String action) {
         BrainLearningService service = active.get();
-        if (service == null || (!"start".equals(action) && !"stop".equals(action))) return false;
+        if (service == null || !isConnected() || (!"start".equals(action) && !"stop".equals(action))) return false;
         try {
             java.util.List<AccessibilityWindowInfo> windows = service.getWindows();
             if (windows == null) return false;
@@ -294,7 +316,7 @@ public final class BrainLearningService extends AccessibilityService {
      */
     static String tapXRecorderControl(String action) {
         BrainLearningService service = active.get();
-        if (service == null) return "XRecorder button unavailable: Bubbles screen access is not enabled.";
+        if (service == null || !isConnected()) return "XRecorder button unavailable: Bubbles screen access is not enabled.";
         if (!"start".equals(action) && !"stop".equals(action) && !"toggle".equals(action))
             return "Unsupported XRecorder action.";
         try {
@@ -337,7 +359,7 @@ public final class BrainLearningService extends AccessibilityService {
     /** State evidence: visible XRecorder-owned Stop control after pressing Record. */
     static boolean xControlVisible(String action) {
         BrainLearningService service = active.get();
-        if (service == null || (!"start".equals(action) && !"stop".equals(action))) return false;
+        if (service == null || !isConnected() || (!"start".equals(action) && !"stop".equals(action))) return false;
         try {
             java.util.List<AccessibilityWindowInfo> windows = service.getWindows();
             if (windows == null) return false;
@@ -610,7 +632,15 @@ public final class BrainLearningService extends AccessibilityService {
         }
     }
     @Override public void onInterrupt() {main.removeCallbacks(capture); PhoneToolController.stop();}
+    @Override public boolean onUnbind(android.content.Intent intent) {
+        if (active.get() == this) active.clear();
+        consentGeneration.incrementAndGet();
+        main.removeCallbacks(capture);
+        PhoneToolController.stop();
+        return super.onUnbind(intent);
+    }
     @Override public void onDestroy() {
+        consentGeneration.incrementAndGet();
         PhoneToolController.stop();
         main.removeCallbacks(capture);
         screenWorker.shutdownNow();

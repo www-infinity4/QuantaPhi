@@ -40,11 +40,12 @@ final class DuRecorderBridge {
         }
         if ("toggle".equals(action)) action = recordingVerified(context) ? "stop" : "start";
         final String wanted = action;
+        final long generation = BrainLearningService.consentGeneration();
         update(context, wanted.equals("start") ? "starting" : "stopping",
             wanted.equals("start") ? "Starting…" : "Stopping…", false);
         String tapped = BrainLearningService.tapDuRecorderControl(wanted);
         if (tapped.startsWith("DU tap sent:")) {
-            verify(context, wanted, main, feedback, 0);
+            verify(context, wanted, main, feedback, 0, generation);
             return;
         }
         if ("stop".equals(wanted)) {
@@ -60,16 +61,18 @@ final class DuRecorderBridge {
             context.startActivity(launch.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK
                 | Intent.FLAG_ACTIVITY_SINGLE_TOP));
             main.postDelayed(() -> {
+                if (!BrainLearningService.consentStillValid(generation)) return;
                 String result = BrainLearningService.tapDuRecorderControl(wanted);
-                if (result.startsWith("DU tap sent:")) verify(context, wanted, main, feedback, 0);
+                if (result.startsWith("DU tap sent:")) verify(context, wanted, main, feedback, 0, generation);
                 else update(context, "needs_tap", "Tap DU to record.", false);
             }, 650L);
         } catch (RuntimeException error) {
             update(context, "unavailable", "DU couldn't open.", false);
         }
     }
-    private static void verify(Context context, String wanted, Handler main, Consumer<String> feedback, int attempt) {
+    private static void verify(Context context, String wanted, Handler main, Consumer<String> feedback, int attempt, long generation) {
         main.postDelayed(() -> {
+            if (!BrainLearningService.consentStillValid(generation)) return;
             boolean visible = BrainLearningService.duControlVisible("start".equals(wanted) ? "stop" : "start");
             if (visible) {
                 boolean recording = "start".equals(wanted);
@@ -77,7 +80,7 @@ final class DuRecorderBridge {
                     recording ? "Recording." : "Stopped.", recording);
                 if (feedback != null) feedback.accept(recording ? "recording" : "stopped");
             } else if (attempt < 5) {
-                verify(context, wanted, main, feedback, attempt + 1);
+                verify(context, wanted, main, feedback, attempt + 1, generation);
             } else update(context, "needs_tap",
                 "start".equals(wanted) ? "Check DU's recording control." : "Check DU's Stop control.", false);
         }, 400L);
