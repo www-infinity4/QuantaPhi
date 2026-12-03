@@ -45,7 +45,7 @@ export function mountMixedCreatorCard(root,card){
  panel.append(title,info,controls,status,feed,more,add,addStatus,channelsBox);
  root.append(panel);
 
- let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false,refreshPending=false;
+ let saved=savedUrls(),visible=BATCH,filter=ownerView?'owner':dedicatedChannel?.key||'all',query='',busy=false;
  const live=new Map();
  const channels=()=>{
   const found=[...CREATOR_CHANNELS];
@@ -156,12 +156,8 @@ export function mountMixedCreatorCard(root,card){
   }catch{/* Preserve reviewed links and report partial availability. */}
  }
  async function refresh(){
-  if(busy){refreshPending=true;return}
-  busy=true;
-  do{
-   refreshPending=false;paint();
-   const list=channels();await Promise.all(list.map(fetchLatest));
-  }while(refreshPending);
+  if(busy)return;busy=true;paint();
+  const list=channels();await Promise.all(list.map(fetchLatest));
   busy=false;paint();
  }
  select.addEventListener('change',()=>{filter=select.value;visible=BATCH;paint()});
@@ -186,7 +182,10 @@ export function mountMixedCreatorCard(root,card){
   addStatus.textContent=(persisted?'Saved on this device. ':'Added for this session only; device storage unavailable. ')+
    (parsed.type==='handle'?'Channel link saved; add /channel/UC… to load recent videos.':
     parsed.type==='channel'?'Recent uploads will be checked from YouTube.':'Video link appears in the mixed feed.');
-  if(parsed.type==='channel')void refresh();
+  if(parsed.type==='channel'){
+   const channel=channels().find(c=>c.channelId===parsed.channelId);
+   if(channel)void fetchLatest(channel).then(paint);
+  }
  });
  paint();void refresh();return true;
 }

@@ -350,9 +350,9 @@ def run():
                 race_mix=race_page.locator('.youtube-creator-mixed-card')
                 race_mix.get_by_role('textbox',name='Add channel or video').fill('https://www.youtube.com/channel/UCbbbbbbbbbbbbbbbbbbbbbb')
                 race_mix.get_by_role('button',name='Add channel or video').click()
-                race_page.evaluate('window.releaseCreatorRefresh()')
                 race_mix.get_by_role('combobox',name='Filter by video channel').select_option('UCbbbbbbbbbbbbbbbbbbbbbb')
                 expect(race_mix).to_contain_text('Delayed channel upload')
+                race_page.evaluate('window.releaseCreatorRefresh()')
                 race_page.close()
                 checks.append(f'{width}px: channel added during refresh loads its uploads')
 
