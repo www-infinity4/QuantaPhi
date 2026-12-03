@@ -1,5 +1,29 @@
 # #1907 · Local Brain execution persistence
 
+## Signed conversation storage fence · 2026-12-03 UTC
+
+Continuation of [#1907](https://github.com/www-infinity4/QuantaPhi/issues/1907)
+and draft [#2174](https://github.com/www-infinity4/QuantaPhi/pull/2174),
+baseline `e38df56f2f82c1ba9e9cf8e84f4392791c7e6054`. One additional
+source session; overall acceptance percentage, sessions spent and sessions
+remaining are unknown. No production lease/fence/task-session identity or
+expiry was obtained. State: 🔵 source repair; live acceptance and release are
+blocked pending exact-head CI, independent security review, verified old
+writer drain, credential-scope decision and separate release authorization.
+Next action: review the fenced source and exact-head CI on #2174; do not activate.
+
+The existing consent object records immutable run-to-storage assignments before
+either signed assist authority is used. A configuration mismatch or unavailable
+assignment fails closed; all ten original turn IDs are checked before a canary
+insert. Tests exercise accepted and ambiguous inserts, rollback, replay, changed
+prompt, destination and cross-run denial. This is not a native storage or live
+inference receipt. The existing bridge CI command with these regressions passed
+locally, 106/106. Activation also requires proof that no unfenced canary run
+was previously admitted, or an independently enforced retirement fence.
+No credential, configuration, migration, production storage or deployment changed.
+Old Worker versions that ignore the fence must be drained and cannot safely be
+restored without an independently enforced retirement fence.
+
 - Canonical work: [Brain #1907](https://github.com/www-infinity4/QuantaPhi/issues/1907), migration coordinator [#2110](https://github.com/www-infinity4/QuantaPhi/issues/2110).
 - Owner request: preserve the existing Brain, credentials and jobs; remove critical Cloudflare queue/database dependency; restore actual engineering rather than produce recovery carts.
 - Source baseline: QuantaPhi `db79ac5` (main at checkout); Moltnook `1c01415` (main at checkout). Branches: `feat/brain-sqlite-runtime-1907-20261127`, companion `feat/brain-origin-1907-20261127`.

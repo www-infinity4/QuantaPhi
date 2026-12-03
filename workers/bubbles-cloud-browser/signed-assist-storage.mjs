@@ -11,9 +11,29 @@ const finishWorking=`UPDATE ${table} SET status=?,result=?,updated_ms=? WHERE id
 const fail=code=>{throw Error(code)};
 export function selectSignedAssistDb(env,claims,fetcher=fetch){
  const run=String(claims?.run_id??'');
- if(!env.SIGNED_ASSIST_CANARY_RUN||env.SIGNED_ASSIST_CANARY_RUN!==run)return env.BRIDGE_DB;
+ if(!/^\d{1,24}$/.test(run))fail('signed_storage_configuration_invalid');
+ const selected=env.SIGNED_ASSIST_CANARY_RUN===run;
  const account=env.SIGNED_ASSIST_CANARY_ACCOUNT,db=env.SIGNED_ASSIST_CANARY_DATABASE,token=env.SIGNED_ASSIST_CANARY_TOKEN;
- if(!/^\d{1,24}$/.test(run)||!/^([a-f0-9]{32})$/.test(account||'')||!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(db||'')||typeof token!=='string'||!/^[A-Za-z0-9._-]{1,512}$/.test(token))fail('signed_storage_configuration_invalid');
+ if(selected&&(!/^([a-f0-9]{32})$/.test(account||'')||!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(db||'')||typeof token!=='string'||!/^[A-Za-z0-9._-]{1,512}$/.test(token)))fail('signed_storage_configuration_invalid');
+ const authority=selected?`canary:${account}/${db}`:'original';
+ async function verifyAssignment(){
+  try{
+   const store=env.CONSENT.get(env.CONSENT.idFromName('single-verified-bubbles-owner-v1'));
+   if(selected){
+    const assigned=await store.getSignedAssistStorage(run);
+    if(assigned===null){
+     for(let turn=0;turn<10;turn++){
+      if(await env.BRIDGE_DB.prepare(readStatus).bind(`chatgpt_assist_${run}_${turn}`).first())fail('signed_storage_original_row_exists');
+     }
+    }else if(assigned!==authority)fail('signed_storage_assignment_conflict');
+   }
+   if(await store.assignSignedAssistStorage(run,authority)!==authority)fail('signed_storage_unavailable');
+  }catch{fail('signed_storage_unavailable');}
+ }
+ if(!selected)return {prepare(sql){return {bind(...params){return {
+  async first(){await verifyAssignment();return env.BRIDGE_DB.prepare(sql).bind(...params).first();},
+  async run(){await verifyAssignment();return env.BRIDGE_DB.prepare(sql).bind(...params).run();}
+ }}}}};
  const endpoint=`https://api.cloudflare.com/client/v4/accounts/${account}/d1/database/${db}/query`;
  const owns=id=>typeof id==='string'&&new RegExp(`^chatgpt_assist_${run}_[0-9]$`).test(id);
  const timestamp=x=>Number.isSafeInteger(x)&&x>=0;
@@ -31,7 +51,9 @@ export function selectSignedAssistDb(env,claims,fetcher=fetch){
    if(params.length!==5||!owns(id)||!bounded(payload,4096)||![created,updated,expires].every(timestamp)||created!==updated||expires-created!==240000)fail('signed_storage_operation_denied');
    // No old turn may move or be replayed in the new authority. Keep the
    // original readable history, including expired rows; never delete it.
-   if(await env.BRIDGE_DB.prepare(readStatus).bind(id).first())fail('signed_storage_original_row_exists');
+   for(let turn=0;turn<10;turn++){
+    if(await env.BRIDGE_DB.prepare(readStatus).bind(`chatgpt_assist_${run}_${turn}`).first())fail('signed_storage_original_row_exists');
+   }
   }else if(sql===finishPending||sql===finishWorking){
    const [state,result,updated,id]=params;
    if(params.length!==4||!owns(id)||!timestamp(updated)||!bounded(result,65536)||!(sql===finishPending?state==='blocked':['complete','blocked'].includes(state)))fail('signed_storage_operation_denied');
@@ -48,5 +70,11 @@ export function selectSignedAssistDb(env,claims,fetcher=fetch){
    return {meta:{changes:out.meta.changes}};
   }catch{fail('signed_storage_unavailable');}
  }
- return {prepare(sql){if(!reads.has(sql)&&![insert,claim,finishPending,finishWorking].includes(sql))fail('signed_storage_operation_denied');return {bind(...params){return {first:()=>execute(sql,params,'first'),run:()=>execute(sql,params,'run')}}}}};
+ return {prepare(sql){
+  if(!reads.has(sql)&&![insert,claim,finishPending,finishWorking].includes(sql))fail('signed_storage_operation_denied');
+  return {bind(...params){return {
+   first:async()=>{await verifyAssignment();return execute(sql,params,'first');},
+   run:async()=>{await verifyAssignment();return execute(sql,params,'run');}
+  }}};
+ }};
 }

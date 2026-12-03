@@ -72,6 +72,23 @@ verified candidate using `bubbles-approval-release.yml`, checking source pin,
 equality of all existing bindings, the exact added `TOOLS` service, and production readback. Rollback promotes the recorded prior
 version. Consent records remain in the existing Durable Object.
 
+For the staged signed-storage canary in #2174, the existing consent Durable
+Object also permanently assigns each signed run to the original authority or
+the exact canary account/database. A missing, conflicting or unavailable
+assignment blocks both paths; changing or removing the selection retires an
+assigned canary run rather than falling back. Assignments must not be deleted
+or reset. Before any authorized activation, drain all old Worker versions and
+in-flight requests that do not enforce this fence, verify the original binding
+and consent object identities, and verify that the selected run has no prior
+turns in either store. Also verify that no unfenced canary run was ever admitted;
+otherwise this source alone cannot reconstruct its assignment and activation
+must remain blocked until an independently enforced retirement fence exists.
+A rollback to a Worker version that ignores the fence,
+or replacement/restoration of the consent object, can defeat it and is not
+safe without an independently enforced retirement fence. Configuration-only
+rollback must keep this fenced code and its original consent object active.
+The source change alone is not authorization or evidence of any release.
+
 The public `/health` marker is `serverConversation: signed-server-v2`.
 That marker alone is not a completed connection test. Require a real signed
 `assist` followed by a `result` containing a Bubbles answer.
