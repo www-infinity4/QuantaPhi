@@ -152,14 +152,18 @@ const ready=PAID_ORIGINS.has(location.origin)?new Promise(resolve=>{
 global.QuantaCloudConnection={ready,status:connectionStatus,hasCredential:()=>Boolean(findDeviceToken()),hasAccountProfile,recoverAccountProfileFromDevice,resolveDeviceToken,queueBitVoucher,retryBitVouchers,async authenticatedFetch(target,options={}){
  if(!findDeviceToken())await ready;
  if(!findDeviceToken())await recoverAccountProfileFromDevice();
- const url=new URL(target);
- const allowed=(url.origin===ENDPOINT&&['/v1/wallet/state','/v1/tokens/mint'].includes(url.pathname))||(url.origin==='https://quanta-phi-ledger.marvaseater.workers.dev'&&(url.pathname.startsWith('/v1/quants/')||url.pathname.startsWith('/v1/music-quants/')));
+ const url=new URL(target,global.location?.href);
+ const orange=url.origin===global.location?.origin&&['https:','http:'].includes(url.protocol)&&
+  url.pathname==='/api/quant-orange/decision'&&!url.search&&!url.hash&&!url.username&&!url.password&&
+  String(options.method||'GET').toUpperCase()==='POST';
+ const allowed=orange||(url.origin===ENDPOINT&&['/v1/wallet/state','/v1/tokens/mint'].includes(url.pathname))||(url.origin==='https://quanta-phi-ledger.marvaseater.workers.dev'&&(url.pathname.startsWith('/v1/quants/')||url.pathname.startsWith('/v1/music-quants/')));
  if(!allowed)throw new Error('unsupported_wallet_target');
  const bridge=global.StarQuestCloudLedger;
- if(bridge?.authenticatedFetch){try{return await bridge.authenticatedFetch(target,options)}catch(error){if(error.message!=='ledger_not_connected')throw error}}
+ // The ledger bridge only supports ledger URLs, not this private site route.
+ if(!orange&&bridge?.authenticatedFetch){try{return await bridge.authenticatedFetch(target,options)}catch(error){if(error.message!=='ledger_not_connected')throw error}}
  const token=findDeviceToken()||await resolveDeviceToken();if(!token)throw new Error('ledger_not_connected');
  const body=options.body&&typeof options.body==='object'?JSON.stringify(options.body):options.body;
- return fetch(target,{...options,body,headers:{...(options.headers||{}),'content-type':'application/json',authorization:'Bearer '+token}});
+ return fetch(url.href,{...options,...(orange?{redirect:'error'}:{}),body,headers:{...(options.headers||{}),'content-type':'application/json',authorization:'Bearer '+token}});
 }};
 const BIT_OUTBOX='infinity_pending_bit_vouchers_v2:';
 let bitDrainRunning=false;

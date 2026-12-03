@@ -40,14 +40,21 @@ const safeRead=()=>{try{return cleanFeedState(JSON.parse(localStorage.getItem(FE
 let state=safeRead(),tab='public',current='',query='',showCount=16,lastReason='',lastVisibleCardId='';
 // Quant signals are derived in memory from the authenticated user’s existing ledger.
 // They are NEVER written to anonymous localStorage.
-let quantScores={},quantConnected=false,quantAttempted=false;
+let quantScores={},quantConnected=false,quantAttempted=false,quantRequest=0;
 let orangeScores={},orangeConnected=false,orangeAttempted=false,orangeRequest=0;
+function resetPersonalScores(attempted=false){
+ ++orangeRequest;++quantRequest;
+ orangeScores={};orangeConnected=false;orangeAttempted=attempted;
+ quantScores={};quantConnected=false;quantAttempted=attempted;
+}
 const ranking=()=>({...state,catalog:ALL_FEED_CARDS,quantScores:{...quantScores,...orangeScores}});
 const persist=()=>{const saved=saveNavigationProgress(localStorage,state);if(saved.ok)state=saved.state;return saved.ok;};
 function saveChoice(kind,id=''){
  const saved=commitFeedPreference(localStorage,kind,id);
  if(!saved.ok){state=safeRead();document.getElementById('quantaFeedStatus')?.replaceChildren('Could not save this preference on this device.');return false}
- state=saved.state;return true;
+ state=saved.state;
+ ++orangeRequest;orangeScores={};orangeConnected=false;orangeAttempted=false;
+ return true;
 }
 const shareChange=()=>window.dispatchEvent(new CustomEvent('quantaphi:feed-updated',{detail:{origin:'public-feed'}}));
 function choose(card){
@@ -114,6 +121,8 @@ async function refreshOrange(currentId=''){
  const version=++orangeRequest;
  const currentCard=ALL_FEED_CARDS.find(c=>c.id===currentId);
  const choices=feedCandidates(ALL_FEED_CARDS,'for-you',ranking());
+ if(!choices.length)return;
+ orangeAttempted=true;
  const sorted=currentCard?[currentCard,...choices.filter(c=>c.id!==currentId)]:choices;
  const seenIds=Object.keys(state.viewed||{}).filter(id=>state.viewed[id]>0).slice(0,100);
  const result=await loadOwnOrangeScores(window.QuantaCloudConnection,sorted,{title:currentCard?.name||''},seenIds);
@@ -166,7 +175,7 @@ function renderHome(){
  for(const name of FEED_TABS){
   const b=create('button','qf-tab'+(tab===name?' qf-active':''),name==='for-you'?'For You':name==='following'?'Following':'Public');
   b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',String(tab===name));
-  b.addEventListener('click',()=>{if(tab!==name){++orangeRequest;orangeScores={};orangeConnected=false;orangeAttempted=false;quantScores={};quantConnected=false;quantAttempted=false;}tab=name;current='';lastReason='';showCount=16;renderHome();});tabs.append(b);
+  b.addEventListener('click',()=>{if(tab!==name)resetPersonalScores();tab=name;current='';lastReason='';showCount=16;renderHome();});tabs.append(b);
  }host.append(tabs);
  // For You begins with visitor-chosen departments and real Following, never
  // inferred gender, health conditions, or raw assistant/chat searches.
@@ -254,16 +263,17 @@ function renderHome(){
  renderResults(false);
  if(tab==='for-you'&&!quantAttempted){
   quantAttempted=true;
+  const version=++quantRequest;
   // Reuse the SAME authenticated Quant search-history endpoint already used
   // in Infinity Radio. No chat prompt or provider token is logged or cached.
   void loadOwnQuantScores(window.QuantaCloudConnection,ALL_FEED_CARDS).then(result=>{
+   if(version!==quantRequest||tab!=='for-you')return;
    quantConnected=result.connected===true;
    quantScores=result.scores||{};
    if(tab==='for-you')renderHome();
   });
  }
  if(tab==='for-you'&&!orangeAttempted){
-  orangeAttempted=true;
   void refreshOrange(current);
  }
 }
@@ -303,6 +313,14 @@ function renderDetail(){
  document.body.append(embed);
 }
 if(typeof document!=='undefined'){
+ const identityChanged=()=>{
+  resetPersonalScores(true);current='';lastReason='';
+  if(document.getElementById('quantaDiscoveryFeed'))renderHome();
+ };
+ document.addEventListener('starquest:auth-changed',identityChanged);
+ window.addEventListener('storage',event=>{
+  if(event.key===null||event.key==='starquest_session'||event.key?.startsWith('starquest_ledger_device_v1:'))identityChanged();
+ });
  window.addEventListener('quantaphi:feed-updated',event=>{
   if(event.detail?.origin==='public-feed')return;
   state=safeRead();
