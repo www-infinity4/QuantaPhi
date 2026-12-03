@@ -25,7 +25,9 @@ test('owner dTinr4W_IhY uses exactly one original YouTube Public/Media Quick Car
  assert.equal(card.featureUrl,video.sourceUrl);
  assert.equal(card.image,'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
  assert.match(card.details,/not independently verified/i);
- assert.match(card.details,/one.second/i,'Quick Card explains requested sampling cadence');
+ assert.match(card.details,/not continuous one.second recording/i,'Owner-submitted stills are not continuous one-second capture');
+ assert.match(card.details,/minimum interval of two seconds/i,'Quick Card reflects the native capture interval limit');
+ assert.match(card.details,/Android approval for each session/i,'Capture requires explicit per-session Android approval');
  assert.match(card.details,/not continuous/i,'Still screenshots cannot be misrepresented as continuous screen recording');
  assert.match(card.details,/not (?:show|prove) why/i,'Do not accuse individuals of targeted manipulation from a feed snapshot');
  assert.ok(isPublicSourceCard(card)&&validSourceCard(card));
