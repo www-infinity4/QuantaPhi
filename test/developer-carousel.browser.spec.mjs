@@ -64,3 +64,17 @@ test('Developer Quick Card publishes only through the real publisher request flo
  await expect(stage.frameLocator('iframe[title="QuantaPhi original Quick Card publisher"]').locator('#qcpResult')).toContainText('Placement in the homepage rotation requires review');
  expect(attempts).toBe(1);
 });
+
+
+test('developer navigation keeps current card immediately next to arrows on phone',async({page})=>{
+ await page.setViewportSize({width:360,height:800});
+ await page.goto(base+'/',{waitUntil:'domcontentloaded'});
+ const controls=page.locator('#developerCarousel .developer-controls'),stage=page.locator('#developerCardStage');
+ await controls.scrollIntoViewIfNeeded();
+ const order=await stage.evaluate(el=>Boolean(el.compareDocumentPosition(document.getElementById('developerDiscoveryControls')) & Node.DOCUMENT_POSITION_FOLLOWING));
+ expect(order).toBe(true);
+ await page.getByRole('button',{name:'Next developer card'}).click();
+ await expect(stage.locator('.developer-slide:not([hidden]) .developer-cover-title')).toHaveText('Quick Card');
+ const gap=await stage.evaluate(el=>el.getBoundingClientRect().top-document.querySelector('#developerCarousel .developer-controls').getBoundingClientRect().bottom);
+ expect(gap).toBeLessThan(100);
+});
