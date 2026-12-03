@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T17:01:31.833381Z",
+  "checked_at": "2026-12-03T17:34:45.716535Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ava duvernay",
+      "query": "pete ricketts",
       "approx_searches": "500+",
-      "published_at": "2026-12-03T16:40:00Z",
+      "published_at": "2026-12-03T17:20:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/03/movies/14th-review-ava-duvernay.html",
-        "https://www.ms.now/morning-joe/watch/14th-ava-duvernay-on-her-new-documentary-on-birthright-citizenship-2522678339523",
-        "https://spectrumculture.com/2026/12/01/14th-review/"
+        "https://www.nbcnews.com/politics/2026-elections/california-governor-results",
+        "https://www.nbcnews.com/politics/2026-special-elections/ohio-senate-results",
+        "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxUnXvXkC26XaS5OMzAqWTYwoNWz6ZbhauKWw3WgTjDPwv-gKO4ZJ9oS-zUog",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt45yC-UL0QZLf9WIrjWtMFiDoCohaQjtwSgrPX5YQmp9rJO2AJRvMQsnaHRc",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/politics/2026-elections/california-governor-results",
+          "title": "California Governor Election 2026 Live Results: Xavier Becerra Wins",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt45yC-UL0QZLf9WIrjWtMFiDoCohaQjtwSgrPX5YQmp9rJO2AJRvMQsnaHRc"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/2026-special-elections/ohio-senate-results",
+          "title": "Ohio U.S. Senate Special Election 2026 Live Results: Sherrod Brown Wins",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSY6pEd7a2VOKHqN6t0rGriRLWjP7105rYNPvH3cLaq93LJ2F8NGC1mnzc5uAk"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+          "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvqTa4PaLCAAMIbWuds6_opzlJDBgb-rAW_0nGAMCwKeDt7yMPLTMDYCrNnBI"
+        }
+      ]
+    },
+    {
+      "query": "aryna sabalenka",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T17:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7833538/2026/12/03/elina-svitolina-gael-monfils-divorce-ukraine-russia-war/",
+        "https://www.benrothenberg.com/p/elina-svitolina-interview-gael-monfils-divorce-aryna-sabalenka-mirra-andreeva-ukrainian-dmitry-gordon",
+        "https://www.the-independent.com/sport/tennis/elina-svitolina-interview-today-monfils-divorce-sabalenka-b3096010.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHK0B8UX4RhmGJcYHkgKG-twAI6ZyC6OwZsuaMSkLqCUj6_ZlOu4G1OsuxxVo",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/03/movies/14th-review-ava-duvernay.html",
-          "title": "‘14th’ Review: Forging a Multiracial Democracy",
+          "url": "https://www.nytimes.com/athletic/7833538/2026/12/03/elina-svitolina-gael-monfils-divorce-ukraine-russia-war/",
+          "title": "Elina Svitolina expands on how Russian invasion of Ukraine affected marriage to Gaël Monfils",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxUnXvXkC26XaS5OMzAqWTYwoNWz6ZbhauKWw3WgTjDPwv-gKO4ZJ9oS-zUog"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHK0B8UX4RhmGJcYHkgKG-twAI6ZyC6OwZsuaMSkLqCUj6_ZlOu4G1OsuxxVo"
         },
         {
-          "url": "https://www.ms.now/morning-joe/watch/14th-ava-duvernay-on-her-new-documentary-on-birthright-citizenship-2522678339523",
-          "title": "’14th’: Ava DuVernay on her new documentary on birthright citizenship",
-          "publisher": "MS NOW",
+          "url": "https://www.benrothenberg.com/p/elina-svitolina-interview-gael-monfils-divorce-aryna-sabalenka-mirra-andreeva-ukrainian-dmitry-gordon",
+          "title": "Elina Svitolina’s Stunning Soundbites",
+          "publisher": "Bounces | Ben Rothenberg",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSj-yeR-m7xmvACrn1KzoUmiAChNFseiv37QLSiuYDBECcwLl4Brr0GYPE_gdI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqbtg0B7UlT_YyQf9Huv4DDuT4WSuaK2AarXyo6BG031Qf9NkcLB2x5LygRQU"
         },
         {
-          "url": "https://spectrumculture.com/2026/12/01/14th-review/",
-          "title": "14th",
-          "publisher": "Spectrum Culture",
+          "url": "https://www.the-independent.com/sport/tennis/elina-svitolina-interview-today-monfils-divorce-sabalenka-b3096010.html",
+          "title": "All the extraordinary moments from Elina Svitolina’s disastrous TV interview",
+          "publisher": "The Independent",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOPb3fhf5AxXUwcN50-uSeRufxVnaaFNPLHY6yBjnqHvpvtwr0Fx_2WdY6xQ4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1_HJs8VphMPsjyyJHVsgXudtq6mkpcN5V7ikTajl1tpLGcEOYOxUiP537C98"
         }
       ]
     },
     {
-      "query": "warnock",
+      "query": "david jason",
       "approx_searches": "200+",
-      "published_at": "2026-12-03T16:40:00Z",
+      "published_at": "2026-12-03T17:20:00Z",
       "related_news_urls": [
-        "https://www.usatoday.com/story/news/politics/2026/12/02/potential-presidential-front-runners-lead-new-primary-poll/93055872007/",
-        "https://foreignpolicy.com/2026/11/30/jfk-midterms-jon-ossoff-president-elections/",
-        "https://www.newsweek.com/what-happens-if-both-georgia-senators-decide-to-run-in-2028-election-12784407"
+        "https://news.sky.com/story/david-jason-brands-online-sexual-abuse-rumours-nasty-and-false-13619689",
+        "https://www.dailymail.com/news/article-16341651/Sir-David-Jason-sex-abuse.html",
+        "https://www.the-independent.com/news/uk/home-news/david-jason-online-rumours-sexual-abuse-only-fools-and-horses-open-all-hours-b3096391.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMDVXsbzCwEjI9EdzYB_GAI2NGUIpFKJhGXPKqwk7AtPCDWgPaId70aYrk6Kk",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQCXKGeNCZpYkEEN8uNiVi7K5hiCyc5ceHGeKuQg5AlnG4gimUFOcNaWOl78g",
+      "image_credit": "Sky News",
       "news": [
         {
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/02/potential-presidential-front-runners-lead-new-primary-poll/93055872007/",
-          "title": "Potential 2028 presidential front-runners lead in new primary poll",
-          "publisher": "USA Today",
+          "url": "https://news.sky.com/story/david-jason-brands-online-sexual-abuse-rumours-nasty-and-false-13619689",
+          "title": "David Jason brands online sexual abuse rumours 'nasty and false'",
+          "publisher": "Sky News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMDVXsbzCwEjI9EdzYB_GAI2NGUIpFKJhGXPKqwk7AtPCDWgPaId70aYrk6Kk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQCXKGeNCZpYkEEN8uNiVi7K5hiCyc5ceHGeKuQg5AlnG4gimUFOcNaWOl78g"
         },
         {
-          "url": "https://foreignpolicy.com/2026/11/30/jfk-midterms-jon-ossoff-president-elections/",
-          "title": "Is Jon Ossoff Following in JFK’s Footsteps?",
-          "publisher": "Foreign Policy",
+          "url": "https://www.dailymail.com/news/article-16341651/Sir-David-Jason-sex-abuse.html",
+          "title": "Sir David Jason hits out at online sex abuse smear campaign that has left his TV career 'in tatters' - and insists: 'I'm not a sexual predator'",
+          "publisher": "Daily Mail",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREVg0ANKRXM4vbJ7lmmFdpyeqZTDkpp_6bebERUhMeibBan79WM_g8xCaPt2w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSccjv0Rlh7vWD8pKvsvSNaboQUGaPgzwOasY_UM8gApmtbHu4zfFtXGSmcYiM"
         },
         {
-          "url": "https://www.newsweek.com/what-happens-if-both-georgia-senators-decide-to-run-in-2028-election-12784407",
-          "title": "What Happens if Both Georgia Senators Decide to Run in 2028 Election?",
-          "publisher": "Newsweek",
+          "url": "https://www.the-independent.com/news/uk/home-news/david-jason-online-rumours-sexual-abuse-only-fools-and-horses-open-all-hours-b3096391.html",
+          "title": "Only Fools and Horses star David Jason speaks out over ‘nasty and false’ rumours of sexual abuse",
+          "publisher": "The Independent",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStUHJHG8k_aEZXQtp9DGosVrL1mecCamjAYptikFkFysJ-kzK39S2bPSydjyk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRujhDloz6Oex_irXnGTChlzN9wqfg3e58_VBTzEd1cuyHop8EazZx2YDg8usk"
         }
       ]
     },
     {
-      "query": "cortez masto",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T16:20:00Z",
-      "related_news_urls": [
-        "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter",
-        "https://www.nbcnews.com/news/us-news/senate-democrats-demand-investigation-trump-administrations-handling-c-rcna612215",
-        "https://www.kiro7.com/news/local/murray-cantwell-call-investigation-into-education-departments-handling-title-ix-complaints/34DYSMLD55HU7CGYZ6O5OVMNOA/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRamrvCAhJj95YE8y2oPn_wKsvJsoGWMM9nWRZSJXvx1Hau2K2_VnFPU3ycbmQ",
-      "image_credit": "ProPublica",
-      "news": [
-        {
-          "url": "https://www.propublica.org/article/education-department-campus-sexual-assaults-senate-letter",
-          "title": "Senators Demand Investigation Into Trump Administration’s Diminished Oversight of Campus Sexual Assaults",
-          "publisher": "ProPublica",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRamrvCAhJj95YE8y2oPn_wKsvJsoGWMM9nWRZSJXvx1Hau2K2_VnFPU3ycbmQ"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/senate-democrats-demand-investigation-trump-administrations-handling-c-rcna612215",
-          "title": "Senate Democrats demand investigation into Trump administration’s handling of campus sexual assault complaints",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ99XmLH8Og8nSoExhhFMq6p0pBwTex-erirBzSaUMAi21OV9l0xB6nEx_sfEk"
-        },
-        {
-          "url": "https://www.kiro7.com/news/local/murray-cantwell-call-investigation-into-education-departments-handling-title-ix-complaints/34DYSMLD55HU7CGYZ6O5OVMNOA/",
-          "title": "Murray, Cantwell call for investigation into Education Department’s handling of Title IX complaints",
-          "publisher": "KIRO 7 News Seattle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzfpkq7EwWTolh01LLKS_UOoBwhrBCBXoAd_gKa13gVU0Z9-PMnGly27BRvIw"
-        }
-      ]
-    },
-    {
-      "query": "john kennedy senator",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-03T16:20:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/politics/policy/how-john-kennedy-became-the-senates-most-feared-questioner-d4e11958",
-        "https://www.foxnews.com/video/6409116170112",
-        "https://www.ms.now/ms-now/watch/gop-sen-kennedy-grills-huang-on-relationship-with-alleged-spy-2522818115562"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtYle6q_DyegpyHWGQdocWh_ZLWWDibTyrXAAfCyKTs3qKxq_NOgNDN5HywSE",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/politics/policy/how-john-kennedy-became-the-senates-most-feared-questioner-d4e11958",
-          "title": "How John Kennedy Became the Senate’s Most Feared Questioner",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtYle6q_DyegpyHWGQdocWh_ZLWWDibTyrXAAfCyKTs3qKxq_NOgNDN5HywSE"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409116170112",
-          "title": "Sen John Kennedy previews his grilling of Jensen Huang",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMar5blXywvdsWwoPB9Q4SEja076JbrqkWIk2xpiuoOJnVX7pssSPraW1HL7E"
-        },
-        {
-          "url": "https://www.ms.now/ms-now/watch/gop-sen-kennedy-grills-huang-on-relationship-with-alleged-spy-2522818115562",
-          "title": "GOP Sen. Kennedy grills Huang on relationship with alleged spy",
-          "publisher": "MS NOW",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmRpYwySlxvfrAUBskOzGP1nD0m30mYMIik_NKUT5N2Uj6HRE0zZVKeTg8LaU"
-        }
-      ]
-    },
-    {
-      "query": "child actor",
+      "query": "senator gallego",
       "approx_searches": "500+",
-      "published_at": "2026-12-03T16:20:00Z",
+      "published_at": "2026-12-03T17:10:00Z",
       "related_news_urls": [
-        "https://ew.com/child-stars-who-died-in-2026-12292845",
-        "https://www.tmz.com/2026/12/02/walking-dead-actor-kien-spiller-found-after-being-reported-missing/",
-        "https://pagesix.com/2026/12/03/celebrity-news/walking-dead-child-star-kien-spiller-found-safe-after-hes-reported-missing-in-new-orleans/"
+        "https://www.kjzz.org/politics/2026-11-27/sen-gallego-urges-nvidia-board-to-cooperate-in-congressional-investigations-of-ceo-huang",
+        "https://www.marketscreener.com/news/senator-gallego-says-jensen-huang-sold-out-his-country-for-sake-of-nvidia-stock-price-ce7851ddde89f626",
+        "https://www.moomoo.com/news/post/1006592054/senator-gallego-says-jensen-huang-sold-out-his-country-for"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmDvXAji0syI-IfHyFBhrp6VJXxlTdJs7pcxIFzNYQEAHTDrdHFwf_pHJCILQ",
-      "image_credit": "Entertainment Weekly",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe6uYT4zGCb6SS2ZYaluyNAieAyUrq6YNi7G19cXHE99LQloruaGEu3NKLY70",
+      "image_credit": "KJZZ",
       "news": [
         {
-          "url": "https://ew.com/child-stars-who-died-in-2026-12292845",
-          "title": "15 former child stars who died in 2026",
-          "publisher": "Entertainment Weekly",
+          "url": "https://www.kjzz.org/politics/2026-11-27/sen-gallego-urges-nvidia-board-to-cooperate-in-congressional-investigations-of-ceo-huang",
+          "title": "Sen. Gallego urges Nvidia board to cooperate in congressional investigations of CEO Huang",
+          "publisher": "KJZZ",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmDvXAji0syI-IfHyFBhrp6VJXxlTdJs7pcxIFzNYQEAHTDrdHFwf_pHJCILQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe6uYT4zGCb6SS2ZYaluyNAieAyUrq6YNi7G19cXHE99LQloruaGEu3NKLY70"
         },
         {
-          "url": "https://www.tmz.com/2026/12/02/walking-dead-actor-kien-spiller-found-after-being-reported-missing/",
-          "title": "'Walking Dead' Child Actor Kien Michael Spiller Went Missing, Found Days Later",
-          "publisher": "TMZ",
+          "url": "https://www.marketscreener.com/news/senator-gallego-says-jensen-huang-sold-out-his-country-for-sake-of-nvidia-stock-price-ce7851ddde89f626",
+          "title": "Senator Gallego Says Jensen Huang Sold Out His Country for Sake of Nvidia Stock Price",
+          "publisher": "marketscreener.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfWKjLuLgTeQL4en0fd7tTleT1TkqGNIJJ8Oh03b_XIW3cPfbGiYu43jun4Mk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAH-2EtrearVjeWXrRhheah61L_3u64i61YfqKPIUhRcAjSZ5irsfawh_6aZQ"
         },
         {
-          "url": "https://pagesix.com/2026/12/03/celebrity-news/walking-dead-child-star-kien-spiller-found-safe-after-hes-reported-missing-in-new-orleans/",
-          "title": "‘Walking Dead’ child actor Kien Michael Spiller found safe after he’s reported missing in New Orleans",
-          "publisher": "Page Six",
+          "url": "https://www.moomoo.com/news/post/1006592054/senator-gallego-says-jensen-huang-sold-out-his-country-for",
+          "title": "Senator Gallego Says Jensen Huang Sold Out His Country for Sake of Nvidia Stock Price",
+          "publisher": "Moomoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh4Nrhed3oTyTbmpKaYuRWXZjGtEx4XBLLc3PG6MXzbNVYHWT-Tnf161_3E14"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSauqhQdqtL8n2VEbdo-A6SaTlX-_kjyN_T5QC9Z7tHBo2STSYQTQbIy2rJ8eM"
         }
       ]
     },
     {
-      "query": "personality",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T16:20:00Z",
+      "query": "home",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T17:10:00Z",
       "related_news_urls": [
-        "https://www.psychologytoday.com/us/blog/best-practices-in-health/202610/how-much-of-your-personality-is-written-in-your-dna",
-        "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
-        "https://www.thebrighterside.news/post/million-person-study-links-1260-dna-variants-to-human-personality-and-behavior/"
+        "https://abcnews.com/US/wireStory/2-dead-after-small-plane-crashes-home-bursts-138629678",
+        "https://www.nbcdfw.com/news/local/texas-plane-crash-kaufman-county-scurry-live-updates/4113481/",
+        "https://www.dallasnews.com/news/public-safety/article/kaufman-county-plane-crash-22561544.php"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc5JdVi17YNVbHXza7m9B1Bwv9UuwaDaSVWFJxf1xs-_j_e3u2mEb_AHABbFU",
-      "image_credit": "Psychology Today",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnAXuNjFpZC1-r3b4tjIgOqXdrgCSTTew6u5rc3xoVkPvrQ-uxkBhne9UckDs",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
       "news": [
         {
-          "url": "https://www.psychologytoday.com/us/blog/best-practices-in-health/202610/how-much-of-your-personality-is-written-in-your-dna",
-          "title": "How Much of Your Personality Is Written in Your DNA?",
-          "publisher": "Psychology Today",
+          "url": "https://abcnews.com/US/wireStory/2-dead-after-small-plane-crashes-home-bursts-138629678",
+          "title": "2 dead after small plane crashes into home and bursts into flames southeast of Dallas",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc5JdVi17YNVbHXza7m9B1Bwv9UuwaDaSVWFJxf1xs-_j_e3u2mEb_AHABbFU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnAXuNjFpZC1-r3b4tjIgOqXdrgCSTTew6u5rc3xoVkPvrQ-uxkBhne9UckDs"
         },
         {
-          "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
-          "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
-          "publisher": "Science Daily",
+          "url": "https://www.nbcdfw.com/news/local/texas-plane-crash-kaufman-county-scurry-live-updates/4113481/",
+          "title": "At least two killed in Kaufman County plane crash",
+          "publisher": "NBC 5 Dallas-Fort Worth",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoF3zCjdq_Z2aUGlgIdngEaSTyjKdX3b1lKmfu3cMHKN_6iuUpgWLuF_6urjQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvLwhW1YW4s42cvVutyK9ohBDg0qHVrEebqdmGmXAxC3NW9OgAI0Tp0AxF9Hg"
         },
         {
-          "url": "https://www.thebrighterside.news/post/million-person-study-links-1260-dna-variants-to-human-personality-and-behavior/",
-          "title": "Million-person study links 1,260 DNA variants to human personality and behavior",
-          "publisher": "The Brighter Side of News",
+          "url": "https://www.dallasnews.com/news/public-safety/article/kaufman-county-plane-crash-22561544.php",
+          "title": "Small plane crashes into rural residential area in Kaufman County, FAA says",
+          "publisher": "Dallas News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7XDS3NAJQb7_vANC11_dtT5gVb3trgMhnWV9SJOEF78ei9whpjjaKZIW8UrU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXWVTbyAM_JE9y5WbXZd43aHpsQGSs4rd3xQYOWfbru00XBPx9KF4NwIRBE4M"
         }
       ]
     },
     {
-      "query": "vans nettspend",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T16:10:00Z",
+      "query": "nyc subway line suspensions thursday",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T17:10:00Z",
       "related_news_urls": [
-        "https://hypebeast.com/2026/12/otw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info",
-        "https://thesolesupplier.co.uk/news/fashion-awards-timberland-x-denim-tears-nettspend-x-vans-on-our-radar/",
-        "https://www.sneakerfreaker.com/releases/nettspend-vans-half-cab-price-buy-release-date"
+        "https://www.nydailynews.com/2026/12/03/subway-service-suspended-on-nyc-upper-west-side-a-b-c-d-trains-manhattan/",
+        "https://gothamist.com/news/mta-meltdown-multiple-train-lines-delayed-or-suspended-thursday-morning",
+        "https://pix11.com/news/local-news/multiple-subway-lines-suspended-in-nyc/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQf4BGIWxvl7jLfvMaokNnEggizB9CWVGl98rfxXDkRQ2cYfH6g4x2760NSdQQ",
-      "image_credit": "Hypebeast",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoOUZ0yajRaMzLu-LkPLYY8nT7Ulsfj_aYEuHGYoj-RYxx2ZSywo_gtoD1WM4",
+      "image_credit": "New York Daily News",
       "news": [
         {
-          "url": "https://hypebeast.com/2026/12/otw-by-vans-nettspend-half-cab-33-decon-vn00114cblk-collaboration-release-info",
-          "title": "OTW by Vans x Nettspend Patch Together the Half Cab 33 Decon",
-          "publisher": "Hypebeast",
+          "url": "https://www.nydailynews.com/2026/12/03/subway-service-suspended-on-nyc-upper-west-side-a-b-c-d-trains-manhattan/",
+          "title": "All subway service suspended on NYC Upper West Side as A, B, C and D trains affected",
+          "publisher": "New York Daily News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQf4BGIWxvl7jLfvMaokNnEggizB9CWVGl98rfxXDkRQ2cYfH6g4x2760NSdQQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoOUZ0yajRaMzLu-LkPLYY8nT7Ulsfj_aYEuHGYoj-RYxx2ZSywo_gtoD1WM4"
         },
         {
-          "url": "https://thesolesupplier.co.uk/news/fashion-awards-timberland-x-denim-tears-nettspend-x-vans-on-our-radar/",
-          "title": "Fashion Awards 2026, Timberland x Denim Tears, Nettspend x Vans and More on Our Radar",
-          "publisher": "The Sole Supplier",
+          "url": "https://gothamist.com/news/mta-meltdown-multiple-train-lines-delayed-or-suspended-thursday-morning",
+          "title": "MTA meltdown: Multiple train lines delayed or suspended Thursday morning",
+          "publisher": "Gothamist",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdVOKJFEh1tclmV5hRheQN6oFFX__2gK95lfuIi64-M0BrRZNJf7ooL4s5H8A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6pM8Li4Cku_ldvI4WoF9cxZ1p4GsZRn8UzUlCUM61QNyOxlUP8PT8Msdq2mo"
         },
         {
-          "url": "https://www.sneakerfreaker.com/releases/nettspend-vans-half-cab-price-buy-release-date",
-          "title": "Nettspend Cooks Up a Vans Colab for His Debut Studio Album",
-          "publisher": "Sneaker Freaker",
+          "url": "https://pix11.com/news/local-news/multiple-subway-lines-suspended-in-nyc/",
+          "title": "NYC subway service disrupted as MTA works to restore normal service",
+          "publisher": "PIX11",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpLPLUbuya8CerZGoDwMrAABaeebowBC7RRnz2LONed1z6dz8tJocVxtVYfnU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs3Hd8gz0BMI6Krw3SYpAupLJubRq3-rH9BtYjgFXEunBF_g5G8chOHOApVX8"
         }
       ]
     },
     {
-      "query": "rickie fowler",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T16:10:00Z",
+      "query": "doug christie",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-03T17:00:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/golf/articles/rickie-fowler-personal-news-emerge-161814713.html",
-        "https://www.golfchannel.com/watch/golf-central/rickie-fowler-seeks-2027-masters-invite",
-        "https://www.newsbreak.com/essentially-sports-363861119/5038776027769-rickie-fowler-faces-last-chance-to-secure-masters-return-as-owgr-deadline-looms"
+        "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+        "https://sports.yahoo.com/nba/breaking-news/article/kings-reportedly-fire-head-coach-doug-christie-amid-rough-start-to-third-season-in-sacramento-170458751.html",
+        "https://bleacherreport.com/articles/25535000-doug-christie-reportedly-expected-be-fired-kings-hc-mike-woodson-eyed-replacement"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ8F3koXNaiXvi_PkrgDt5WQqQVUlxqWHAE6Br_LmnJQYPubIItmkI8sr-YGA",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrIZmXNUap2G2_bdznpm6XGpeeoIFc9oeXyxD8MJUzQ4_6v55f_6wRovLa6J4",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://sports.yahoo.com/golf/articles/rickie-fowler-personal-news-emerge-161814713.html",
-          "title": "Rickie Fowler Has Personal News Emerge Ahead of 2027 PGA Tour Season",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ8F3koXNaiXvi_PkrgDt5WQqQVUlxqWHAE6Br_LmnJQYPubIItmkI8sr-YGA"
-        },
-        {
-          "url": "https://www.golfchannel.com/watch/golf-central/rickie-fowler-seeks-2027-masters-invite",
-          "title": "Fowler, Smotherman playing for 2027 Masters invite",
-          "publisher": "Golf Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzPU-dcbKb47rtpQ9sDmn6mbrpFsc8JW1gVN3ZBXaZ8vQXvEnG4hjEBMLGW6E"
-        },
-        {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5038776027769-rickie-fowler-faces-last-chance-to-secure-masters-return-as-owgr-deadline-looms",
-          "title": "Rickie Fowler Faces Last Chance to Secure Masters Return as OWGR Deadline Looms",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm96hzBRG-3P9VmzHGczRjg8NJWXBlfsb4OBTiaUI43g7BSB18eXtn4UDiVvI"
-        }
-      ]
-    },
-    {
-      "query": "thom tillis",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-03T16:00:00Z",
-      "related_news_urls": [
-        "https://www.politico.com/news/2026/12/02/tim-scott-nvidia-lutnick-huang-01190741",
-        "https://www.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony",
-        "https://www.washingtonpost.com/politics/2026/12/02/lutnick-will-testify-senators-private-hearing-dec-17/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ-MwoOafmvlhpeLg1Ug3qaXop5tjBiHdgkGMWSyj6rGRAf8FwDN_wnEkEvzI",
-      "image_credit": "Politico",
-      "news": [
-        {
-          "url": "https://www.politico.com/news/2026/12/02/tim-scott-nvidia-lutnick-huang-01190741",
-          "title": "Tim Scott’s approach to Nvidia scandal rankles fellow Republicans",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ-MwoOafmvlhpeLg1Ug3qaXop5tjBiHdgkGMWSyj6rGRAf8FwDN_wnEkEvzI"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/01/politics/howard-lutnick-congressional-testimony",
-          "title": "Lutnick reschedules Senate testimony after GOP blowback – and it appears the hearing will be public",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Z4YOsBPi3ck3TPsDHwI8WAtkXH-tP9qciBemGIAdkxi3vPWk075gVw2GLl8"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/02/lutnick-will-testify-senators-private-hearing-dec-17/",
-          "title": "Facing heat on Nvidia, Lutnick agrees to public hearing after backlash",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVBbDjBFIUNEHx8c9JPDL743p6qo6V21SKmtKWe26ZB_Az6sJIe_QYIEoL44E"
-        }
-      ]
-    },
-    {
-      "query": "aaron rodgers tom brady feud",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T16:00:00Z",
-      "related_news_urls": [
-        "https://www.bostonherald.com/2026/12/03/lucas-brady-v-rodgers-dustup-needs-trump-diplomacy/",
-        "https://www.espn.com/nfl/story/_/id/50607635/tom-brady-disappointed-aaron-rodgers-mccarthy-comments",
-        "https://www.eonline.com/news/1438447/tom-brady-weighs-in-on-aaron-rodgers-release-from-steelers-mike-mccarthy"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc7AlRZtpWOfj_OdIymRUkPFJu8RRUHyTzCQ0Meo9q5GUYDAQuNKeNY6mIW78",
-      "image_credit": "Boston Herald",
-      "news": [
-        {
-          "url": "https://www.bostonherald.com/2026/12/03/lucas-brady-v-rodgers-dustup-needs-trump-diplomacy/",
-          "title": "Lucas: Brady v. Rodgers dustup needs Trump diplomacy",
-          "publisher": "Boston Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc7AlRZtpWOfj_OdIymRUkPFJu8RRUHyTzCQ0Meo9q5GUYDAQuNKeNY6mIW78"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50607635/tom-brady-disappointed-aaron-rodgers-mccarthy-comments",
-          "title": "Brady disappointed in Rodgers' McCarthy comments: 'Nobody wins'",
+          "url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season",
+          "title": "Sources: Kings fire Doug Christie after NBA-worst 2-19 start to season",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6-qDcvBDMwyZFJ8UL80yratAnUAdl-X4hjupvX4_22EoN-GM8aNCbqHXApxo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrIZmXNUap2G2_bdznpm6XGpeeoIFc9oeXyxD8MJUzQ4_6v55f_6wRovLa6J4"
         },
         {
-          "url": "https://www.eonline.com/news/1438447/tom-brady-weighs-in-on-aaron-rodgers-release-from-steelers-mike-mccarthy",
-          "title": "Tom Brady Weighs In On Aaron Rodgers' Release From Steelers Amid Mike McCarthy Fall Out",
-          "publisher": "E! News",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/kings-reportedly-fire-head-coach-doug-christie-amid-rough-start-to-third-season-in-sacramento-170458751.html",
+          "title": "Kings reportedly fire head coach Doug Christie amid rough start to third season in Sacramento",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxYv7uZSZkaWZCsM5YdZCoxmCdD0cXXfn-mW7YjTULnphJBP5juQsaH7QNLdI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_9lNCqbrVSULjzpL082jlf4HBqlRWiMth6LCBKGON6FwTQn6YCsHdBTTbOgk"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25535000-doug-christie-reportedly-expected-be-fired-kings-hc-mike-woodson-eyed-replacement",
+          "title": "Doug Christie Reportedly Expected to Be Fired as Kings HC, Mike Woodson Eyed as Replacement",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkYYwD2nVBxjcxREH8XwTyNEcqZiDfu5iVj_WBrw4M0ZcNiV51GuAGBPof1Q4"
+        }
+      ]
+    },
+    {
+      "query": "al-hilal vs diriyah",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T17:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cw20xe4mx635t",
+        "https://www.livescore.com/en/news/football/more/it-happens-for-the-second-time-inzaghi-surprises-salem-al-dawsari-in-al-diriyah-derby-goal/",
+        "https://www.goal.com/en-in/news/summerville-out-mandash-and-neves-lead-al-hilal-in-derby-against-al-diriyah/blt3511f7c23690a0bf"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cw20xe4mx635t",
+          "title": "Al Hilal vs Diriyah Club: Saudi Pro League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://www.livescore.com/en/news/football/more/it-happens-for-the-second-time-inzaghi-surprises-salem-al-dawsari-in-al-diriyah-derby-goal/",
+          "title": "It happens for the second time: Inzaghi surprises Salem Al-Dawsari in Al-Diriyah derby",
+          "publisher": "LiveScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgyDu7jq6H69SCO7Q94ZeE5rsl_Z5fNGVEDXsCgXyLffnEV0qd5YD3wOeBd1I"
+        },
+        {
+          "url": "https://www.goal.com/en-in/news/summerville-out-mandash-and-neves-lead-al-hilal-in-derby-against-al-diriyah/blt3511f7c23690a0bf",
+          "title": "Summerville out: Mandash and Neves lead Al-Hilal in derby against Al-Diriyah",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSej9i0Tfo2m1t5qZu_GEfwLE5ZOAl_ocNkNxbK6jRe782UfYTAADsWjhX7hSQ"
+        }
+      ]
+    },
+    {
+      "query": "senator kim",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-03T16:50:00Z",
+      "related_news_urls": [
+        "https://thehill.com/homenews/senate/6254625-jon-stewart-criticizes-schumer-re-election/",
+        "https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html",
+        "https://www.nbcnews.com/politics/congress/democratic-senators-vote-chuck-schumer-pressure-change-rcna612211"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfghS9X8_OsfJ-KURkmodtjA92DL1-DOk-w4I42knpcAWuiyLOUgGOicM8Qb0",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/homenews/senate/6254625-jon-stewart-criticizes-schumer-re-election/",
+          "title": "Jon Stewart rips Democrats for backing Schumer: ‘Yeah. F‑‑‑ ’em all’",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfghS9X8_OsfJ-KURkmodtjA92DL1-DOk-w4I42knpcAWuiyLOUgGOicM8Qb0"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html",
+          "title": "Trump Calls Schumer, Hinting at Possible Deals in New Congress",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAZPpZKVoIohiDJ1QvWB4kHUQ9gAZIW-2yqiMNk6xqEnJex_e-ah4GNshmn1M"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/congress/democratic-senators-vote-chuck-schumer-pressure-change-rcna612211",
+          "title": "Why Democratic senators chose to stick with Schumer, despite pressure to move on",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0NxgWAXyCLsnC4XHZT_-UpYd_Jhy40kyE86ww1Swc20yMLAJWbQWIaZf-0ew"
+        }
+      ]
+    },
+    {
+      "query": "colter shaw tracker season 4 updates",
+      "approx_searches": "500+",
+      "published_at": "2026-12-03T16:50:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/justin-hartley-tracker-continues-lean-025941555.html",
+        "https://www.cbr.com/tracker-season-4-episode-8-preternatural-format-change/",
+        "https://twaslnews1.twaslnews.com/8548816/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl3xx9hy1xTbXciwVz_8XwMeCLshiHcK-4M19VBxSDw1gqNYN6p_gtp_KwEwo",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/justin-hartley-tracker-continues-lean-025941555.html",
+          "title": "Justin Hartley’s ‘Tracker’ Continues to Lean Into Show Changes After Multiple Cast Exits",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl3xx9hy1xTbXciwVz_8XwMeCLshiHcK-4M19VBxSDw1gqNYN6p_gtp_KwEwo"
+        },
+        {
+          "url": "https://www.cbr.com/tracker-season-4-episode-8-preternatural-format-change/",
+          "title": "CBS Is Already Walking Back Tracker’s Unpopular New Format Change",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-P3pgiMrv0HUgnUsucGNh0COMGx3UdvuIYO1mHxDB4XGKcs4XlzI4Z2yG-og"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/8548816/",
+          "title": "Justin Hartley Tracker Cast Changes: born to play Colter Shaw",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThHPkjfMsXxwSt1BeU79m2QDgTYiAeDiGMaJiot2xlNBnWWgdKvRrWG7I-ZpE"
         }
       ]
     }
