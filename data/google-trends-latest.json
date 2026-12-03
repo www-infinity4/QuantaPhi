@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-03T06:01:56.496970Z",
+  "checked_at": "2026-12-03T06:51:13.166413Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "why is bitcoin dropping",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T06:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
+        "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+        "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitfinex-lays-could-send-bitcoin-134902915.html",
+          "title": "Bitcoin Could Hit $48,200 After Two Triggers, Says Bitfinex, as BlackRock's ETF Sheds $398M",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
+        },
+        {
+          "url": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
+          "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
+          "publisher": "The Block",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXUKyqBxNRjnQITj-7Aq7ibQ0v0kO0FKrkskczWd_TQ77esf189Sl1YvSkki8"
+        },
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+          "title": "Spot bitcoin (BTC) ETF outflow streak hits 10 days as price rebound fades: Crypto Markets Today",
+          "publisher": "CoinDesk",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-RbqH098WCy2b40LbSgm-QrU70rEPjf7ZueO_JqCs4cqt2FPEJbK_0LTun7A"
+        }
+      ]
+    },
+    {
+      "query": "coinbase",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T06:20:00Z",
+      "related_news_urls": [
+        "https://pluang.com/en/news-feed/rebalance-virtune-tambah-bobot-shib-pepe-dalam-indeks",
+        "https://cryptonews.net/news/altcoins/33841621/",
+        "https://www.tokenpost.com/news/investing/67135"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqbU6N6dZlpU1N1lUfS4SZrmAI3AZXkLOJ3bBbJkicya5twKtHpKbdh1dT3Yk",
+      "image_credit": "Pluang",
+      "news": [
+        {
+          "url": "https://pluang.com/en/news-feed/rebalance-virtune-tambah-bobot-shib-pepe-dalam-indeks",
+          "title": "Virtune’s Nov. 30 rebalance gave SHIB and PEPE a combined 0.48% of its passive crypto product.",
+          "publisher": "Pluang",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqbU6N6dZlpU1N1lUfS4SZrmAI3AZXkLOJ3bBbJkicya5twKtHpKbdh1dT3Yk"
+        },
+        {
+          "url": "https://cryptonews.net/news/altcoins/33841621/",
+          "title": "Shiba Inu, PEPE Added to Virtune Coinbase 50 ETP",
+          "publisher": "Cryptonews.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7viZK0lj3i6rjhBYJro77IjKZf9nclUExq2inHHc2Jc9tKi9eQupXnYzKVYM"
+        },
+        {
+          "url": "https://www.tokenpost.com/news/investing/67135",
+          "title": "Virtune Gives Shiba Inu and PEPE 0.48% Rebalance Weight",
+          "publisher": "www.tokenpost.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiLMFhfnOO_AK56yu2Ygiea2y1ITkIkli10X-W2l9CaVa-AMgzy9jx80wCpU8"
+        }
+      ]
+    },
+    {
+      "query": "ghost ship fire",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T06:20:00Z",
+      "related_news_urls": [
+        "https://www.kron4.com/news/bay-area/what-happened-after-oaklands-ghost-ship-fire/",
+        "https://abc7news.com/post/ghost-ship-memorials-10th-anniversary-deadly-fire-killed-36-people-oakland-warehouse/20087098/",
+        "https://www.sfchronicle.com/bayarea/article/ghost-ship-fire-oakland-22514830.php"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5n_puwh-ZmfwWSc0V_xIqXqufEMSn-f7pOEcnd2HgguQ6JdeWlwPHlgIRs2Y",
+      "image_credit": "KRON4",
+      "news": [
+        {
+          "url": "https://www.kron4.com/news/bay-area/what-happened-after-oaklands-ghost-ship-fire/",
+          "title": "What happened after Oakland’s Ghost Ship fire?",
+          "publisher": "KRON4",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5n_puwh-ZmfwWSc0V_xIqXqufEMSn-f7pOEcnd2HgguQ6JdeWlwPHlgIRs2Y"
+        },
+        {
+          "url": "https://abc7news.com/post/ghost-ship-memorials-10th-anniversary-deadly-fire-killed-36-people-oakland-warehouse/20087098/",
+          "title": "Ghost Ship memorials on 10th anniversary of deadly fire killed 36 people at Oakland warehouse",
+          "publisher": "ABC7 Bay Area",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfYuqXBBrjtyRreeLIcC0Gx3sFuxbttGI5djURYB_jiTfvDLiQsKG8bJCM8Wo"
+        },
+        {
+          "url": "https://www.sfchronicle.com/bayarea/article/ghost-ship-fire-oakland-22514830.php",
+          "title": "Oakland flagged 32 warehouses after Ghost Ship. A decade later, what’s happened to them?",
+          "publisher": "San Francisco Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyFSgVnjAi5XsBT72ka50Sc2Cwtty5hlQ4SU6IxGCaQSMURfLCk-n1CeAMLjc"
+        }
+      ]
+    },
+    {
+      "query": "bitcoin price",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-03T06:10:00Z",
+      "related_news_urls": [
+        "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+        "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fails-hold-60-000-053131069.html",
+        "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFl55tPWz7CfGlg9p6B4P2SMX7D-3LLDFMbBRryeSfMNFQN1rf4hIE_fiPHc",
+      "image_credit": "CoinDesk",
+      "news": [
+        {
+          "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+          "title": "BTC news: Below $58,000 as 50-basis-point Fed rate hike talk returns",
+          "publisher": "CoinDesk",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCFl55tPWz7CfGlg9p6B4P2SMX7D-3LLDFMbBRryeSfMNFQN1rf4hIE_fiPHc"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fails-hold-60-000-053131069.html",
+          "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHOs0Ev8yROoOq401Lfb8ZRLRqgUMTgKbCpAisuLvF_w5ow52EXJx0nMtoBDs"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters",
+          "title": "Bitcoin Swings Around $60,000 as AI Trade Falters",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW5w5SsycZ4KvjDZMo1Cve3Oe3MEHm5DrZ7oHVHOyT4yotGcWZcfnG_6xBcJg"
+        }
+      ]
+    },
+    {
+      "query": "housing market",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T06:10:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/article/rocket-companies-stock-jumps-on-mortgage-giants-looming-addition-to-the-sp-500-155258911.html",
+        "https://www.crainsdetroit.com/banking-finance/cdb-rocket-sp-500-index-20261201/",
+        "https://www.barrons.com/articles/cheniere-astera-rocket-atlassian-stocks-1921c0bd"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgXTGR8_ShupqXss3wS8E0PBJSGn9B0NI5OfggozbUHAzqFMU-PjBGi9P8QyE",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/article/rocket-companies-stock-jumps-on-mortgage-giants-looming-addition-to-the-sp-500-155258911.html",
+          "title": "Rocket Companies stock jumps on mortgage giant's looming addition to the S&P 500",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgXTGR8_ShupqXss3wS8E0PBJSGn9B0NI5OfggozbUHAzqFMU-PjBGi9P8QyE"
+        },
+        {
+          "url": "https://www.crainsdetroit.com/banking-finance/cdb-rocket-sp-500-index-20261201/",
+          "title": "Rocket to join S&P 500 index, and its stock price jumps",
+          "publisher": "Crain's Detroit Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDPhXAB1mfTy3VYUhx6QEuXH6XSR7zam4RdVzRtQlK85CesPkElvyCgOeXD7o"
+        },
+        {
+          "url": "https://www.barrons.com/articles/cheniere-astera-rocket-atlassian-stocks-1921c0bd",
+          "title": "Cheniere, Astera, Rocket, Atlassian Could Be Next to Join S&P 500",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1e-fp4Wu6PznXSap-ttgXKWzTMSdILZml0nGr-k79XcH9BFfb8UzUe7rc3Wc"
+        }
+      ]
+    },
+    {
+      "query": "pegassi toros gta 6 location",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T06:00:00Z",
+      "related_news_urls": [
+        "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
+        "https://insider-gaming.com/how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHi3tJ7HYU-qvjntV_uZ6aR9fK8J5M9RycSKP6w4mCUfdjYJxnvRESATDzunY",
+      "image_credit": "VICE",
+      "news": [
+        {
+          "url": "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
+          "title": "Pegassi Toros GTA 6 Location – Where to Find Randy’s SUV",
+          "publisher": "VICE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHi3tJ7HYU-qvjntV_uZ6aR9fK8J5M9RycSKP6w4mCUfdjYJxnvRESATDzunY"
+        },
+        {
+          "url": "https://insider-gaming.com/how-to-find-the-pegassi-gold-rush-tempesta-in-gta-6/",
+          "title": "How to Find the Pegassi Gold Rush Tempesta in GTA 6—Blinged Up Vehicle Locations",
+          "publisher": "Insider Gaming",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRZdOgwarfhyav-5MtfsqOPFBm0rdMwaoLiqRvJTJKlgtw6nmwa0apoGQlQo"
+        },
+        {
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/",
+          "title": "Here's how to steal the Pegassi Infernus for Randy in GTA 6",
+          "publisher": "PC Gamer",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmBPjLjWCIFxpO0HKNlOJwdL7k3aiRang-7xa5YjhQyvYbiWdjzxEHq1_Nap4"
+        }
+      ]
+    },
+    {
+      "query": "gta6 karin contender",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:50:00Z",
+      "related_news_urls": [
+        "https://www.vice.com/en/article/best-truck-in-gta-6-karin-contender-location/",
+        "https://www.rockpapershotgun.com/gta-6-karin-contender",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-karin-contender/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQFBK3RAfSixBHPSD55evW2YHkvbj5JlXPjPbvhCDVKyRhZyFH_7s-Gj6Jt8",
+      "image_credit": "VICE",
+      "news": [
+        {
+          "url": "https://www.vice.com/en/article/best-truck-in-gta-6-karin-contender-location/",
+          "title": "Best Truck in GTA 6 – Where to Find Karin Contender",
+          "publisher": "VICE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQFBK3RAfSixBHPSD55evW2YHkvbj5JlXPjPbvhCDVKyRhZyFH_7s-Gj6Jt8"
+        },
+        {
+          "url": "https://www.rockpapershotgun.com/gta-6-karin-contender",
+          "title": "Where to Find the Karin Contender in GTA 6",
+          "publisher": "Rock Paper Shotgun",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwvRGNuheltbstQzB9bongomGmWqbEiUL0VeB17tKcZ49crZGMOwbVFaa2tOk"
+        },
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-karin-contender/",
+          "title": "Where to get a Karin Contender in GTA 6",
+          "publisher": "GamesRadar+",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAo8soSKnuov1XltVngL7V6A3_eAnSZsWZ_UyKfl-igPBz9LJRxGJ_fwdvYvc"
+        }
+      ]
+    },
+    {
+      "query": "skylrk wired headphones",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-03T05:50:00Z",
+      "related_news_urls": [
+        "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
+        "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop",
+        "https://stupiddope.com/2026/12/skylrk-audio-goes-nationwide-at-target-on-december-6-with-the-domo-speaker-in-2-sizes/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI",
+      "image_credit": "Hypebeast",
+      "news": [
+        {
+          "url": "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
+          "title": "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
+          "publisher": "Hypebeast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI"
+        },
+        {
+          "url": "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop",
+          "title": "Justin Bieber's SKYLRK Wired Earbuds: First Drop Looks Pink",
+          "publisher": "PAP Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeEDXK3pxs9ZOrFEZgxfGNdd-ghLTYfzj3WmvvVEN8DUtCZKC6CA5_TOZ_ruI"
+        },
+        {
+          "url": "https://stupiddope.com/2026/12/skylrk-audio-goes-nationwide-at-target-on-december-6-with-the-domo-speaker-in-2-sizes/",
+          "title": "SKYLRK AUDIO Goes Nationwide at Target on December 6 With the DOMO Speaker in 2 Sizes",
+          "publisher": "stupidDOPE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUUtQfdglcUadK151MeN_CzPF8XUFkEz84n3DWI0YpPyrzdQ8Sy-W8UseTrKw"
+        }
+      ]
+    },
+    {
+      "query": "captain marvel",
+      "approx_searches": "200+",
+      "published_at": "2026-12-03T05:40:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66137489/?ref_=nm_nwr_2",
+        "https://www.forbes.com/sites/paultassi/2026/12/02/leaked-spider-man-scene-reveals-new-doomsday-hero-and-abduction/",
+        "https://reactormag.com/spider-man-brand-new-day-new-post-credits-scene-doctor-strange-captain-marvel/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgUXupBFqIFI6X7YKGs5klOCCVvM_7Bs3K5wp9wK-gzWNvqkO2GJxmU3_oGoM",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66137489/?ref_=nm_nwr_2",
+          "title": "Avengers: Doomsday Officially Adds Benedict Cumberbatch's Doctor Strange To Its Cast",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgUXupBFqIFI6X7YKGs5klOCCVvM_7Bs3K5wp9wK-gzWNvqkO2GJxmU3_oGoM"
+        },
+        {
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/02/leaked-spider-man-scene-reveals-new-doomsday-hero-and-abduction/",
+          "title": "Leaked Spider-Man Scene Reveals New ‘Doomsday’ Hero And Abduction",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrhC_QC4Oz6HOaPEeolc6kHYTOPDdESPLgEqr0BSF2nIK9LF1HeFvAtuRgfZc"
+        },
+        {
+          "url": "https://reactormag.com/spider-man-brand-new-day-new-post-credits-scene-doctor-strange-captain-marvel/",
+          "title": "Spider-Man: Brand New Day New Post-Credits Scene Reveals What Happened to Doctor Strange and Captain Marvel",
+          "publisher": "reactormag.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8IcrBgQXjtkG2wzEzGLSnAXq0Ij75Qf8McipWcNIXE3cAZntsNebsTQKerdQ"
+        }
+      ]
+    },
     {
       "query": "california flash flooding",
       "approx_searches": "5000+",
       "published_at": "2026-12-03T05:30:00Z",
       "related_news_urls": [
-        "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
-        "https://laist.com/news/climate-environment/storm-el-nino-flood-watch",
-        "https://www.latimes.com/california/story/2026-12-02/altadena-copes-with-tuesday-storm"
+        "https://www.latimes.com/california/live/southern-california-flash-flooding-2026",
+        "https://www.cbsnews.com/losangeles/video/more-than-200-people-rescued-during-torrential-rain-in-ventura-county/",
+        "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20108352/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTISqQCjA8_jWRFTTC1jkMa2QjRDErT0nBZuuHqxqKSjq0Rtgk9HDy6QQ1DE1Q",
-      "image_credit": "ABC7 Los Angeles",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSy_YjyB8PGFqTwynst5aVq-LMOTXD3NYOHySxkqmEQ0PXI8VCGyjTTqqbcaw",
+      "image_credit": "Los Angeles Times",
       "news": [
         {
-          "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/",
-          "title": "Live updates: SoCal storm leaves at least 1 dead, crumbling roads, flooded freeways and potholes",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTISqQCjA8_jWRFTTC1jkMa2QjRDErT0nBZuuHqxqKSjq0Rtgk9HDy6QQ1DE1Q"
-        },
-        {
-          "url": "https://laist.com/news/climate-environment/storm-el-nino-flood-watch",
-          "title": "After a day of flooding and debris flows in SoCal, the rain is moving out. Here's where things stand",
-          "publisher": "LAist",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuDBDVDO9xdbHmg5i4LtkezmROj3OrDQrPiI1lE-NU24Mh0SgSVoD-T3iW928"
-        },
-        {
-          "url": "https://www.latimes.com/california/story/2026-12-02/altadena-copes-with-tuesday-storm",
-          "title": "‘I’ve seen worse.’ Rain falls on disaster-weary Altadena",
+          "url": "https://www.latimes.com/california/live/southern-california-flash-flooding-2026",
+          "title": "1 man killed, another missing following powerful storm; SoCal assesses damage",
           "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbpuhXikne9RRZUSRv0Dbuf8glEG12BNrIQvxcYz5qvPZsKF68Zmq_orz0oSc"
-        }
-      ]
-    },
-    {
-      "query": "zyon pullin",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T05:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/timberwolves-two-way-zyon-pullin-152417356.html",
-        "https://bvmsports.com/2026/12/01/it-was-a-good-learning-experience-zyon-pullin-shootaround-sound-12-01-26/",
-        "https://dunkingwithwolves.com/timberwolves-zyon-pullin-is-finally-getting-opportunity-to-prove-he-s-an-nba-player"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDAlWFamWLM1yOW8_LsM1_DVSosoN1O8X6LuO-O-E3CWUSHBNMynQCkNh_uVw",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/timberwolves-two-way-zyon-pullin-152417356.html",
-          "title": "Timberwolves Two-Way Zyon Pullin Reflects on Opportunity in LaMelo Ball’s Absence",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDAlWFamWLM1yOW8_LsM1_DVSosoN1O8X6LuO-O-E3CWUSHBNMynQCkNh_uVw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSy_YjyB8PGFqTwynst5aVq-LMOTXD3NYOHySxkqmEQ0PXI8VCGyjTTqqbcaw"
         },
         {
-          "url": "https://bvmsports.com/2026/12/01/it-was-a-good-learning-experience-zyon-pullin-shootaround-sound-12-01-26/",
-          "title": "“It Was A Good Learning Experience.” | Zyon Pullin Shootaround Sound | 12.01.26",
-          "publisher": "BVM Sports",
+          "url": "https://www.cbsnews.com/losangeles/video/more-than-200-people-rescued-during-torrential-rain-in-ventura-county/",
+          "title": "More than 200 people rescued during torrential rain in Ventura County",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtIbHC5YfhN4PjlJeOkniIiN8Z1yPU3DfHxTedopVkQglvTbSei9QATIqWeTs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU1kFzrXiFXzIWBEdC7Ywjad-1Me61iZrrlif8LRwWOD4PZCQoRl5paFDFfPE"
         },
         {
-          "url": "https://dunkingwithwolves.com/timberwolves-zyon-pullin-is-finally-getting-opportunity-to-prove-he-s-an-nba-player",
-          "title": "Timberwolves' Zyon Pullin is finally getting opportunity to prove he's an NBA player",
-          "publisher": "Dunking with Wolves",
+          "url": "https://abc7.com/live-updates/live-updates-powerful-storm-expected-hit-socal-evacuation-warning-issued-la-burn-areas/20101082/entry/20108352/",
+          "title": "Dramatic video shows floodwaters in Ventura County woman's condo, garage",
+          "publisher": "ABC7 Los Angeles",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN2dbDncfUg6q3JxbewLxJCTvDk6QlS-Gn9HDBy0U0EmABv9cCUvg9vuYTn8"
-        }
-      ]
-    },
-    {
-      "query": "dune 2",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:30:00Z",
-      "related_news_urls": [
-        "https://gizmodo.com/dune-sandworm-goes-from-popcorn-bucket-to-lego-set-2000847494",
-        "https://hypebeast.com/2026/12/lego-dune-dune-shai-hulud-sandworm-of-arrakis-set-release-info",
-        "https://variety.com/2026/shopping/news/dune-sandworm-lego-set-buy-online-1236963308/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUpeWCDjl0omBIcE2Xw2RXjoBQA3CXl7N2M05H2hbVD_6GUvhRinJfS4T16Oo",
-      "image_credit": "Gizmodo",
-      "news": [
-        {
-          "url": "https://gizmodo.com/dune-sandworm-goes-from-popcorn-bucket-to-lego-set-2000847494",
-          "title": "'Dune' Sandworm Gets a New Lego Set",
-          "publisher": "Gizmodo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUpeWCDjl0omBIcE2Xw2RXjoBQA3CXl7N2M05H2hbVD_6GUvhRinJfS4T16Oo"
-        },
-        {
-          "url": "https://hypebeast.com/2026/12/lego-dune-dune-shai-hulud-sandworm-of-arrakis-set-release-info",
-          "title": "LEGO Summons Shai-Hulud With a $150 USD 'Dune' Icons Sandworm Set Built for Display",
-          "publisher": "Hypebeast",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2G53cl1VSAkjN_dsPMq7EONSgCZ0If4sjCHo_zQIVuS4z5l9_5RnJpy-DYmA"
-        },
-        {
-          "url": "https://variety.com/2026/shopping/news/dune-sandworm-lego-set-buy-online-1236963308/",
-          "title": "Lego Unveils 1,837-Piece ‘Dune’ Sandworm Set With Timothée Chalamet Minifigure",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNGdFZ7ei1cIMHocjckn4o0ZFUM2pSA_rGJD5OrEUJNyms4r5LFAwS8vfcubE"
-        }
-      ]
-    },
-    {
-      "query": "nba trades",
-      "approx_searches": "500+",
-      "published_at": "2026-12-03T05:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
-        "https://bleacherreport.com/articles/25535651-1-trade-every-nba-team-would-make-if-trade-deadline-were-today",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/26/tyler-herro-appeared-in-6-9-of-trades-built-on/92970049007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-bQKUWt0_Atqi-VFwDI8CbfrAoDYAbrOcYhiL-uK7Y2AA192jBXLMxkYmfAE",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50433531/nba-trade-tracker-deal-details-2026-27-season",
-          "title": "NBA trade tracker: Every deal of the 2026-27 season",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-bQKUWt0_Atqi-VFwDI8CbfrAoDYAbrOcYhiL-uK7Y2AA192jBXLMxkYmfAE"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25535651-1-trade-every-nba-team-would-make-if-trade-deadline-were-today",
-          "title": "1 Trade Every NBA Team Would Make If the Trade Deadline Were Today",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQN6VByV0sU8URfSSqs9o7BYFKdiOWaCIRk3eOF-kL9FiRyOTOVSpvbF0Y6nc0"
-        },
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/26/tyler-herro-appeared-in-6-9-of-trades-built-on/92970049007/",
-          "title": "Tyler Herro appeared in 6.9% of trades built on …",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuEMxHAzS3feTCrp7XaRcbV3WoASU9oJScFuLScPl85-fC2mm9pM3Ahon-XB4"
-        }
-      ]
-    },
-    {
-      "query": "mammoth hockey",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:20:00Z",
-      "related_news_urls": [
-        "https://www.bdtonline.com/sports/national_sports/mammoth-stars-hockey/image_5df4cc9c-7f1a-5453-b8c7-2043e5e85b90.html",
-        "https://demokratis.co.id/en/utah-mammoth-hockey-community-growth",
-        "https://www.slugmag.com/community/the-mammoth-effect-hockey-community-among-the-salt-and-mountains/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnISkdrKZAQosyHf4CZQNy9PdsxI4S2sd6E8eBZNxCy-1ZcpaQeAQoTCci3pU",
-      "image_credit": "Bluefield Daily Telegraph",
-      "news": [
-        {
-          "url": "https://www.bdtonline.com/sports/national_sports/mammoth-stars-hockey/image_5df4cc9c-7f1a-5453-b8c7-2043e5e85b90.html",
-          "title": "Mammoth Stars Hockey",
-          "publisher": "Bluefield Daily Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnISkdrKZAQosyHf4CZQNy9PdsxI4S2sd6E8eBZNxCy-1ZcpaQeAQoTCci3pU"
-        },
-        {
-          "url": "https://demokratis.co.id/en/utah-mammoth-hockey-community-growth",
-          "title": "Utah Mammoth Expands Hockey Community Across Utah",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGTp2MBVlCBO-t2fP-r6hvxXCU8pAK3T0LxxMcX9MbGzbcQVaddzTJhB6mVyw"
-        },
-        {
-          "url": "https://www.slugmag.com/community/the-mammoth-effect-hockey-community-among-the-salt-and-mountains/",
-          "title": "The Mammoth Effect: Hockey Community Among the Salt and Mountains",
-          "publisher": "SLUG Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtGogr8D3np_cDWhbeG9t4l3EyEcqH51C57cQM34H-YKBztY5DzWaUMbzIimY"
-        }
-      ]
-    },
-    {
-      "query": "rsa 2048",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:20:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
-        "https://www.theinformation.com/newsletters/ai-agenda/anthropics-cryptography-findings-spooked-encryption-experts",
-        "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwWgN4C19RzFzyAk6GsytOc6IjDft1XKkzJLGZlC7MqYcf3KsS957bFpAqFVo",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/technology/anthropic-plans-announcement-around-security-post-quantum-encryption-sources-say-2026-11-30/",
-          "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwWgN4C19RzFzyAk6GsytOc6IjDft1XKkzJLGZlC7MqYcf3KsS957bFpAqFVo"
-        },
-        {
-          "url": "https://www.theinformation.com/newsletters/ai-agenda/anthropics-cryptography-findings-spooked-encryption-experts",
-          "title": "Why Anthropic’s Cryptography Findings Spooked Encryption Experts",
-          "publisher": "The Information",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9HxIYbL1z8O3fNsJWKOFmufyydbQz6YhHlAxg4E7zM4hm520F_CRm4ihs6xU"
-        },
-        {
-          "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
-          "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYF5Zk4j8nzybCswTzLFVRj1JCCnIdLSOu5W20C1sv6YC81CDDes0TM7qn4N0"
-        }
-      ]
-    },
-    {
-      "query": "jack lowden",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jack-lowden-asked-losing-james-140719448.html",
-        "https://deadline.com/2026/12/jack-lowden-james-bond-audition-question-funny-response-1237236766/",
-        "https://www.thedailybeast.com/obsessed/jack-lowden-squirms-through-awkward-james-bond-questions"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxNIN5pmuubUeI4WqDTeDWB4BQCYCP1cAYLruuPFHVzRIYWO8n8fkeTZBoIjg",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jack-lowden-asked-losing-james-140719448.html",
-          "title": "Jack Lowden is asked about losing out on James Bond: ‘Can’t comment on if I’m going to be the next Batman’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxNIN5pmuubUeI4WqDTeDWB4BQCYCP1cAYLruuPFHVzRIYWO8n8fkeTZBoIjg"
-        },
-        {
-          "url": "https://deadline.com/2026/12/jack-lowden-james-bond-audition-question-funny-response-1237236766/",
-          "title": "Jack Lowden Gives Funny Response To Interviewer’s Questions About James Bond Audition",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNiJSJlP8dlOq4VX79guqFIttY1wjvig0dbUeNBoOg2f_re8-rqQGIJ4q8ajA"
-        },
-        {
-          "url": "https://www.thedailybeast.com/obsessed/jack-lowden-squirms-through-awkward-james-bond-questions",
-          "title": "James Bond Loser Squirms Through Awkward Casting Questions",
-          "publisher": "The Daily Beast",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuuEAn__h82Trh3bQjxUfGfBazaCokkLQY_wT1IOnGiNPP9QegrmGCdiPPWSo"
-        }
-      ]
-    },
-    {
-      "query": "alijah arenas",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:10:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/usc/article/usc-trojans-saniyah-hall-alijah-arenas-big-ten-honors-293656676/",
-        "https://sports.yahoo.com/womens-college-basketball/articles/saniyah-hall-named-big-ten-173902398.html",
-        "https://usctrojans.com/news/2026/11/30/mens-basketball-alijah-arenas-earns-second-big-ten-player-of-the-week-award"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZiez_-_fVB8fc2qGSfSZL06O99-W-ujcL_SGGEZ7Dih5YHW95j-yxjEV9zhU",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/usc/article/usc-trojans-saniyah-hall-alijah-arenas-big-ten-honors-293656676/",
-          "title": "USC's Alijah Arenas, Saniyah Hall earn Big Ten honors",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZiez_-_fVB8fc2qGSfSZL06O99-W-ujcL_SGGEZ7Dih5YHW95j-yxjEV9zhU"
-        },
-        {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/saniyah-hall-named-big-ten-173902398.html",
-          "title": "Saniyah Hall Named Big Ten Freshman of the Week for USC",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpwRG2k7Tx-tQH9CjCURmT8YDWkhbRDoawAhibCaxY4cHt_GgJiK12HxQ5sHg"
-        },
-        {
-          "url": "https://usctrojans.com/news/2026/11/30/mens-basketball-alijah-arenas-earns-second-big-ten-player-of-the-week-award",
-          "title": "Alijah Arenas Earns Second Big Ten Player of the Week Award",
-          "publisher": "USC Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtFe-YKqDVfwzNH8ot-0lL2MlC0RavJqhayAYq2uElK1pAd0_Pr1UsqpByRdg"
-        }
-      ]
-    },
-    {
-      "query": "vladimir guerrero jr.",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:10:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
-        "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-vladimir-guerrero-235156077.html",
-        "https://www.hitc.com/vladimir-guerrero-jr-makes-surprise-career-move-amid-mlb-lockout/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
-          "title": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/toronto-blue-jays-vladimir-guerrero-235156077.html",
-          "title": "Toronto Blue Jays: Vladimir Guerrero Jr. Set to Play in LIDOM",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMgZHihbKW8U717be4o3NGfWW5E6OpNKoYjqG28d3xrn6FfTM612iDpp-qLwg"
-        },
-        {
-          "url": "https://www.hitc.com/vladimir-guerrero-jr-makes-surprise-career-move-amid-mlb-lockout/",
-          "title": "Vladimir Guerrero Jr. makes surprise career move amid MLB lockout",
-          "publisher": "HITC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7gJ7lNgDeHz71qn587QRJuOmOLSoZfQ1k_b5i_-zHUib8l6RewwohG0KsfM0"
-        }
-      ]
-    },
-    {
-      "query": "gamestop game informer vault auction",
-      "approx_searches": "200+",
-      "published_at": "2026-12-03T05:10:00Z",
-      "related_news_urls": [
-        "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-        "https://aftermath.site/game-informer-vault-auction/",
-        "https://interestingengineering.com/culture/gamestop-14000-item-gaming-archive-auction"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYNf6zF4o5ZrghVF9PFHNIm52PONGXXsHNzxvGApikZwXr81JxBgAsblWSSVg",
-      "image_credit": "The Verge",
-      "news": [
-        {
-          "url": "https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction",
-          "title": "GameStop is auctioning off the ‘Game Informer Vault’",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYNf6zF4o5ZrghVF9PFHNIm52PONGXXsHNzxvGApikZwXr81JxBgAsblWSSVg"
-        },
-        {
-          "url": "https://aftermath.site/game-informer-vault-auction/",
-          "title": "GameStop, Not Content With Previous Ghoulishness, Is Auctioning Off Game Informer's Vault",
-          "publisher": "Aftermath",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL9sjbLD3XsgdcW1NPWiXNBh-gUtlejOmcH3F7T9rzwbtJWvpogbP01xBojes"
-        },
-        {
-          "url": "https://interestingengineering.com/culture/gamestop-14000-item-gaming-archive-auction",
-          "title": "GameStop auctions off historic 14,000-item video game archive on eBay with no limit",
-          "publisher": "Interesting Engineering",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEMY2gAwPzUAGz4Bhok-FWbZ0L8s6z5OmZ1rSEQJgKl9S4L4QQJJKZIYLyjps"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9aQgxDzCBSBsfw13wiWj1duc4f3bP_IGkQNtzAj177WKXtSZSYjZb2AzYXc0"
         }
       ]
     }
