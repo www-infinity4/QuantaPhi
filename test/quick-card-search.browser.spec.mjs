@@ -204,4 +204,15 @@ test('closing the expanded shelf stops local playback and cancels editing',async
  await expect.poll(()=>page.evaluate(()=>window.pauseCalls||0)).toBeGreaterThan(before);
  await expect(editor.getByText('Export cancelled. No video was saved.')).toHaveCount(1);
  await expect(editor.getByRole('link',{name:'Save edited video'})).toHaveCount(0);
+ await page.locator('#oracleCardScroll').click();
+ await expect(exportButton).toBeEnabled();
+ await exportButton.evaluate(button=>button.click());
+ await expect(editor.getByRole('button',{name:'Cancel export'})).toBeEnabled();
+ await page.locator('#oracleCardChooser').evaluate(chooser=>{
+  chooser.value='source-capcut';chooser.dispatchEvent(new Event('change'));
+ });
+ await expect(page.locator('#oracleCardStage [data-source-id=capcut]')).toHaveCount(1);
+ await expect(editor.getByRole('button',{name:'Cancel export'})).toBeEnabled();
+ await expect(editor.getByText('Export cancelled. No video was saved.')).toHaveCount(0);
+ await editor.getByRole('button',{name:'Cancel export'}).click();
 });

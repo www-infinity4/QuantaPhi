@@ -24,7 +24,7 @@ function stopOnShelfClose(root,stop){
  let open=document.body.classList.contains('oracle-shelf-open');
  new MutationObserver(()=>{
   const next=document.body.classList.contains('oracle-shelf-open');
-  if(open&&!next)stop();
+  if(open&&!next&&!root.closest('#oracleCardStage'))stop();
   open=next;
  }).observe(document.body,{attributes:true,attributeFilter:['class']});
 }
