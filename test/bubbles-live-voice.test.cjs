@@ -10,7 +10,7 @@ const brainSource=fs.readFileSync('bubbles-brain-actions.js','utf8');
 function harness(owner=false,speech=false,holdFirst=false){
  const clock={now:Date.now()};const FakeDate=class extends Date{static now(){return clock.now}};
  const utterances=[],memoryRequests=[],catalogCalls=[],intentRequests=[];let ownsVoice=true;const nodes=[],storage=new Map(),requests=[],recognized=[],track={stopped:false,stop(){this.stopped=true}};
- let releaseFirst;const firstResponse=new Promise(resolve=>{releaseFirst=resolve});
+ let releaseFirst,failImage;const firstResponse=new Promise(resolve=>{releaseFirst=resolve});
  const node=(tag)=>{
   const n={tag,className:'',classList:{add(){},remove(){},toggle(){}},dataset:{},style:{setProperty(){}},children:[],handlers:{},hidden:false,value:'',
    prepend(...items){this.children.unshift(...items)},before(){},append(...arr){this.children.push(...arr)},insertBefore(item,before){this.children.splice(this.children.indexOf(before),0,item)},
@@ -54,8 +54,10 @@ function harness(owner=false,speech=false,holdFirst=false){
   if(holdFirst&&requests.length===1)await firstResponse;
   return {ok:true,json:async()=>url.endsWith('/work/tickets/create')?{ok:true,ticket:{id:'fixture-ticket',status:'ready',context:{kind:'robot-directions'}},execution:{status:'queued_for_runner'}}:url.endsWith('/work/run-next')?{ok:true,status:'queued_for_runner',ticketId:'fixture-ticket',jobId:'TASK-1'}:{ok:true,output:'Bubbles response from Oracle'}};
  };
+ class FixtureURL extends URL{static createObjectURL(){return 'blob:fixture'}static revokeObjectURL(){}}
+ class FixtureImage{set src(value){failImage=()=>this.onerror()}}
  const context={window,document,navigator,localStorage,location:{href:'https://quantaphi.org/',search:'',origin:'https://quantaphi.org',pathname:'/'},
-  NodeFilter:{SHOW_TEXT:4},scrollY:0,innerHeight:780,innerWidth:390,URL,URLSearchParams,Response,Date:FakeDate,crypto:{randomUUID:()=> 'note-id',subtle:require('node:crypto').webcrypto.subtle},TextEncoder,AbortSignal,CustomEvent:class{constructor(type,opts){this.type=type;this.detail=opts.detail}},fetch:async(...args)=>{
+  NodeFilter:{SHOW_TEXT:4},scrollY:0,innerHeight:780,innerWidth:390,URL:FixtureURL,Image:FixtureImage,URLSearchParams,Response,Date:FakeDate,crypto:{randomUUID:()=> 'note-id',subtle:require('node:crypto').webcrypto.subtle},TextEncoder,AbortSignal,CustomEvent:class{constructor(type,opts){this.type=type;this.detail=opts.detail}},fetch:async(...args)=>{
    const fixture=await fetch(...args);
    return Response.json(await fixture.json(),{status:fixture.ok?200:500});
   },AbortController,setTimeout:()=>1,clearTimeout(){}};
@@ -64,7 +66,7 @@ function harness(owner=false,speech=false,holdFirst=false){
  vm.runInNewContext(brainSource,context);
  vm.runInNewContext(appSource,context);
  const orb=nodes.find(n=>n.className==='ba-launcher');
- return {window,document,nodes,orb,requests,recognized,track,utterances,memoryRequests,catalogCalls,intentRequests,storage,releaseFirst,advance:ms=>{clock.now+=ms},setVoiceOwned:value=>{ownsVoice=value}};
+ return {window,document,nodes,orb,requests,recognized,track,utterances,memoryRequests,catalogCalls,intentRequests,storage,releaseFirst,failImage:()=>failImage(),advance:ms=>{clock.now+=ms},setVoiceOwned:value=>{ownsVoice=value}};
 }
 const flush=async()=>{for(let i=0;i<40;i++)await Promise.resolve()};
 const waitFor=async condition=>{
@@ -105,6 +107,25 @@ test('queued voice turns wait for speech playback, including the preference ackn
  h.utterances.at(-1).onend();await flush();
  assert.equal(h.requests.length,2);
  assert.match(h.requests[1].opts.body,/what are stars/);
+});
+test('voice FIFO resumes after image preparation releases the busy lock',async()=>{
+ const h=harness(false,true,true);h.orb.handlers.click();await flush();
+ h.utterances[0].onend();h.advance(3000);
+ const rec=h.recognized[0];
+ rec.onresult({resultIndex:0,results:[result('Bubbles explain the moon')]});await flush();
+ rec.onresult({resultIndex:0,results:[result('what are stars')]});
+ h.releaseFirst();await waitFor(()=>h.utterances.length===2);
+ const photo=h.nodes.find(n=>n.className==='ba-field ba-photo-file');
+ photo.files=[{type:'image/png',size:10,name:'fixture.png'}];
+ const preparing=photo.handlers.change();
+ h.utterances.at(-1).onend();h.advance(3000);
+ rec.onresult({resultIndex:0,results:[result('why does the moon shine')]});
+ await flush();assert.equal(h.requests.length,1);
+ h.failImage();await preparing;await waitFor(()=>h.requests.length===2);
+ assert.match(h.requests[1].opts.body,/what are stars/);
+ await waitFor(()=>h.utterances.length===3);
+ h.utterances.at(-1).onend();await waitFor(()=>h.requests.length===3);
+ assert.match(h.requests[2].opts.body,/why does the moon shine/);
 });
 test('a queued preference cannot replace the completed ChatGPT bridge reply',async()=>{
  const h=harness(true,false,true);await flush();h.orb.handlers.click();await flush();

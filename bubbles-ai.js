@@ -1121,7 +1121,7 @@ const removePhoto=create('button','ba-control','Remove image');removePhoto.type=
 removePhoto.addEventListener('click',()=>{pendingImage=null;pendingImages=[];photoInput.value='';photoPreview.hidden=true;status.textContent='Images removed before sending.';});
 photoPreview.append(photoThumb,photoStatus,removePhoto);
 photoInput.addEventListener('change',async()=>{
- if(busy)return;
+ if(busy||turnPending)return;
  const preparationThread=activeThread;
  const files=Array.from(photoInput.files||[]);if(!files.length)return;
  if(files.length+pendingImages.length>4){status.textContent='Attach up to four images per message.';photoInput.value='';return;}
@@ -1146,7 +1146,7 @@ photoInput.addEventListener('change',async()=>{
   status.textContent='Image attached. Ask Bubbles about it and tap Send. Nothing uploaded yet.';
  }catch(error){status.textContent='Image unavailable: '+String(error.message||error).slice(0,110);}
  finally{URL.revokeObjectURL(objectUrl);}
- }}finally{busy=false;photoInput.disabled=false;send.disabled=false;photoInput.value='';}
+ }}finally{busy=false;photoInput.disabled=false;send.disabled=false;photoInput.value='';drainVoiceTurns();}
 });
 const input=create('textarea','ba-field');input.rows=2;input.maxLength=2500;input.placeholder=nativeOverlay?'Message Bubbles or paste a code…':'Say something, ask a question, or describe a task…';input.setAttribute('aria-label','Message Bubbles');
 const actions=create('div','ba-actions');
@@ -4150,7 +4150,10 @@ function heardTranscript(transcript){
  status.textContent='Heard: '+transcript;launcher.dataset.words=String(transcript.split(/\s+/).length);
  if(turn.type==='mute'){stopVoice('Bubbles muted by your voice command.');return}
  if(turn.type==='wake'){status.textContent='I’m listening. Go ahead.';return}
- if(turn.type==='message'){if(busy||turnPending)enqueueVoiceTurn(turn.text);else void sendMessage(turn.text,true)}
+ if(turn.type==='message'){
+  if(busy||turnPending||voicePending.length){enqueueVoiceTurn(turn.text);drainVoiceTurns();}
+  else void sendMessage(turn.text,true);
+ }
 }
 async function startVoice(){
  // Android's foreground service already owns voice recognition. A WebView
