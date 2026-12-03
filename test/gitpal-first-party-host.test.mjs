@@ -45,3 +45,22 @@ test('only verified GitHub repos and prompts are eligible',()=>{
   assert.match(composeBuildRequest({request:'Repair the Github login popup',includeGaps:true}),/independent gates/);
   assert.equal(responseText({answer:'Oracle recommendation'}),'Oracle recommendation');
 });
+test('gateway routes Gitpal assets without forwarding wallet credentials',async(t)=>{
+  const {default:worker}=await import('../workers/quantaphi-site/worker.js');
+  const upstream=[];
+  t.mock.method(globalThis,'fetch',async(request)=>{
+    upstream.push(request);
+    return new Response(null,{headers:{'Content-Type':'text/html','X-Frame-Options':'DENY'}});
+  });
+  const redirect=await worker.fetch(new Request('https://quantaphi.org/gitpal?view=1'));
+  assert.equal(redirect.status,308);
+  assert.equal(redirect.headers.get('Location'),'https://quantaphi.org/gitpal/?view=1');
+  for(const [path,source] of [['/gitpal/','index.html'],['/gitpal/studio.mjs','studio.mjs']]){
+    const response=await worker.fetch(new Request('https://quantaphi.org'+path,{headers:{Authorization:'******',Cookie:'session=synthetic'}}));
+    const request=upstream.at(-1);
+    assert.equal(new URL(request.url).pathname,'/www-infinity4/QuantaPhi/main/gitpal/'+source);
+    assert.equal(request.headers.has('Authorization'),false);
+    assert.equal(request.headers.has('Cookie'),false);
+    assert.equal(response.headers.get('X-Frame-Options'),source==='index.html'?'SAMEORIGIN':'DENY');
+  }
+});
