@@ -4,7 +4,14 @@ import {mountOfficialViewer} from './quanta-official-viewer.mjs';
 import {mountAvatarAiCard} from './avatar-ai-card.mjs';
 import {MOTORCYCLE_SOURCES} from './motorcycle-quick-cards.mjs';
 import {CREATOR_SOURCES} from './creator-post-catalog.mjs';
+import {YOUTUBE_CREATOR_SOURCES} from './youtube-creator-catalog.mjs';
+import {JULIE_DERU_SOURCES} from './julie-deru-catalog.mjs';
+import {CREATOR_MIX_SOURCE,LANDING_AUTISM_SOURCE,AGORA_SOU_MAE_SOURCE,AUTISM_OUT_LOUD_SOURCE} from './youtube-creator-mixed-core.mjs';
+import {REVIEWED_OWNER_VIDEO_CARDS} from './youtube-owner-video-links.mjs';
+import {FAMILY_TV_SOURCE} from './family-parenting-tv-core.mjs';
+import {MILK_MAMAS_SOURCE} from './milk-mamas-catalog.mjs';
 import {lookupQuickCard} from './quick-card-search-core.mjs?v=20261028-search1';
+import {AccountConnections,resolveConnectorWalletToken} from './bubbles-connections.mjs?v=20261106-cloudflare-click-fixed7';
 /* Infinity source quick cards — official links and one consented Bubbles specialist.
  * Public preview, not publisher endorsement, trending API, logged-in session,
  * content scraping, or an automated sender. Provider adapters enrich these in
@@ -45,6 +52,15 @@ const PCLA_DISCOVERY=findDiscovery('pcla-picocela');
 export const ACTIVE_SOURCE_CARDS=Object.freeze([
  ...QUICK_CARD_SOURCES,
  ...CREATOR_SOURCES,
+ ...YOUTUBE_CREATOR_SOURCES,
+ ...JULIE_DERU_SOURCES,
+ CREATOR_MIX_SOURCE,
+ LANDING_AUTISM_SOURCE,
+ AGORA_SOU_MAE_SOURCE,
+ AUTISM_OUT_LOUD_SOURCE,
+ ...REVIEWED_OWNER_VIDEO_CARDS,
+ FAMILY_TV_SOURCE,
+ MILK_MAMAS_SOURCE,
  ...(PCLA_DISCOVERY?[source(PCLA_DISCOVERY.id,PCLA_DISCOVERY.name,PCLA_DISCOVERY.category,
    PCLA_DISCOVERY.feature,PCLA_DISCOVERY.official,PCLA_DISCOVERY.url,
    PCLA_DISCOVERY.study,PCLA_DISCOVERY.study,PCLA_DISCOVERY)]:[])
@@ -56,7 +72,16 @@ export const PUBLIC_SOURCE_IDS=Object.freeze([
  'google','bing','youtube','reddit','x','tiktok','starmaker','fox-one','fox-one-live-news',
  'cnn','fox-news','yahoo-news','tv-guide','facebook','instagram','whatsapp',
  'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
- ...CREATOR_SOURCES.map(c=>c.id)
+ ...CREATOR_SOURCES.map(c=>c.id),
+ ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
+ ...JULIE_DERU_SOURCES.map(c=>c.id),
+ CREATOR_MIX_SOURCE.id,
+ LANDING_AUTISM_SOURCE.id,
+ AGORA_SOU_MAE_SOURCE.id,
+ AUTISM_OUT_LOUD_SOURCE.id,
+ ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
+ FAMILY_TV_SOURCE.id,
+ MILK_MAMAS_SOURCE.id
 ]);
 export const isPublicSourceCard=card=>Boolean(card&&PUBLIC_SOURCE_IDS.includes(card.id));
 export const findSourceCard=id=>{
@@ -184,6 +209,44 @@ function askAiTools(root,card){
  if(card.id==='copilot'){
   area.append(el('p','iqc-muted','Copilot runs through GitHub’s own agent interface, with repository permission and a reviewable PR. No silent issue assignment.'));
   root.append(area);return;
+ }
+ if(card.id==='gemini'){
+  // Sign into QuantaPhi with Google using the same wallet-bound connector as Bubbles.
+  // Never present this as a Gemini website session or an API quota grant.
+  const client=new AccountConnections({token:()=>resolveConnectorWalletToken(window),root:window});
+  const googleButton=el('button','iqc-google-connect','Sign in with Google');
+  googleButton.type='button';
+  googleButton.setAttribute('aria-label','Connect Google to QuantaPhi');
+  const googleStatus=el('p','iqc-ai-receipt','Google sign-in connects your QuantaPhi account. Gemini API access is separate.');
+  googleStatus.setAttribute('role','status');
+  const markConnected=account=>{
+   if(account?.provider!=='google'||account.status!=='connected'||!(Number(account.expiresAt)>Date.now()+30000))return false;
+   googleButton.hidden=true;
+   googleStatus.textContent='Google connected to QuantaPhi. This does not sign you into gemini.google.com.';
+   return true;
+  };
+  googleButton.addEventListener('click',()=>{
+   googleButton.disabled=true;
+   googleStatus.textContent='Starting secure Google authorization…';
+   void client.connect('google',[],(error,account)=>{
+    googleButton.disabled=false;
+    if(!error&&markConnected(account))return;
+    googleStatus.textContent=error
+     ?'Google sign-in was not verified: '+String(error.message||'authorization failed').slice(0,160)
+     :'Google returned, but the connected account could not be verified.';
+   }).catch(error=>{
+    googleButton.disabled=false;
+    googleStatus.textContent=error?.message==='verified_wallet_required'
+     ?'Connect your QuantaPhi wallet in Bubbles before linking Google.'
+     :'Google authorization could not start. Open Bubbles Account Connections to check setup.';
+   });
+  });
+  // Live status, never a browser-only success flag.
+  void client.call('/accounts').then(data=>{
+   const account=Array.isArray(data.accounts)?data.accounts.find(markConnected):null;
+   if(!account)googleButton.hidden=false;
+  }).catch(()=>{});
+  area.append(googleButton,googleStatus);
  }
  const form=el('form','iqc-ai-form');
  const input=el('textarea','iqc-ai-input');

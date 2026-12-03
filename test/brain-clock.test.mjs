@@ -1,4 +1,6 @@
 import test from 'node:test';
+import './brain-clock-github-redirect.test.mjs';
+import '../workers/infinity-brain-clock/runner-queue-index.test.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {DatabaseSync} from 'node:sqlite';
@@ -11,7 +13,8 @@ const cloudflareBootstrapSource=(await fs.readFile(new URL('../workers/infinity-
 const cloudflareBootstrapUrl='data:text/javascript;base64,'+Buffer.from(cloudflareBootstrapSource).toString('base64');
 const mergeUrl='data:text/javascript;base64,'+Buffer.from(await fs.readFile(new URL('../workers/infinity-brain-clock/merge-receipt.mjs',import.meta.url))).toString('base64');
 const directGithubSource=(await fs.readFile(new URL('../workers/infinity-brain-clock/direct-github.mjs',import.meta.url),'utf8'))
- .replace('./github-tool-schema.mjs',new URL('../workers/infinity-brain-clock/github-tool-schema.mjs',import.meta.url).href);
+ .replace('./github-tool-schema.mjs',new URL('../workers/infinity-brain-clock/github-tool-schema.mjs',import.meta.url).href)
+ .replace('./repository-router.mjs',new URL('../workers/infinity-brain-clock/repository-router.mjs',import.meta.url).href);
 const directGithubUrl='data:text/javascript;base64,'+Buffer.from(directGithubSource).toString('base64');
 const queueUrl='data:text/javascript;base64,'+Buffer.from(await fs.readFile(new URL('../workers/infinity-brain-clock/queue-order.mjs',import.meta.url))).toString('base64');
 const recoveryUrl='data:text/javascript;base64,'+Buffer.from(await fs.readFile(new URL('../workers/infinity-brain-clock/deferred-recovery.mjs',import.meta.url))).toString('base64');
@@ -41,8 +44,378 @@ const colorHandoffSource=(await fs.readFile(new URL('../workers/infinity-brain-c
 const colorHandoffUrl='data:text/javascript;base64,'+Buffer.from(colorHandoffSource).toString('base64');
 const assignedJobScopeUrl='data:text/javascript;base64,'+Buffer.from(await fs.readFile(new URL('../workers/infinity-brain-clock/assigned-job-scope.mjs',import.meta.url))).toString('base64');
 const ownerAuditDraftUrl='data:text/javascript;base64,'+Buffer.from((await fs.readFile(new URL('../workers/infinity-brain-clock/owner-audit-draft.mjs',import.meta.url),'utf8')).replace('./conversation-work-audit.mjs',new URL('../workers/infinity-brain-clock/conversation-work-audit.mjs',import.meta.url).href)).toString('base64');
-const source=(await fs.readFile(new URL('../workers/infinity-brain-clock/worker.js',import.meta.url),'utf8')).replace("./continuity-snapshot.mjs",new URL("../workers/infinity-brain-clock/continuity-snapshot.mjs",import.meta.url).href).replace("./color-core.mjs",colorCoreUrl).replace("./color-handoff.mjs",colorHandoffUrl).replace("./assigned-job-scope.mjs",assignedJobScopeUrl).replace("./technical-handoff.mjs",handoffUrl).replace('./source-review.mjs',sourceReviewUrl).replace("./phone-tool.mjs",phoneUrl).replace("./conversation-memory.mjs",conversationUrl).replace('./owner-audit-draft.mjs',ownerAuditDraftUrl).replace("./red-sectors.mjs",redUrl).replace("./alarm-retry.mjs",alarmUrl).replace("./owner-task-clock.mjs",clockUrl).replace("./autopilot-triage.mjs",autopilotUrl).replace("./agent-skills.mjs",agentSkillsUrl).replace("./runner-request.mjs",runnerRequestUrl).replace("import { DurableObject } from 'cloudflare:workers';","class DurableObject { constructor() {} }").replace("./runner-auth.mjs",authUrl).replace("./preview-contract.mjs",previewUrl).replace('./job-quant.mjs',quantUrl).replace('./bot-work-policy.mjs',policyUrl).replace('./brain-rag-memory.mjs',episodicUrl).replace('./evidence-store.mjs',evidenceUrl).replace('./evidence-db.mjs',evidenceDbUrl).replace('./queue-order.mjs',queueUrl).replace('./ticket-selector.mjs',selectorUrl).replace('./runner-candidate-page.mjs',new URL('../workers/infinity-brain-clock/runner-candidate-page.mjs',import.meta.url).href).replace('./runner-claim-idle.mjs',runnerIdleUrl).replace('./deferred-recovery.mjs',recoveryUrl).replace('./ticket-status.mjs',ticketStatusUrl).replace('./arbitration-evidence.mjs',arbitrationUrl).replace('../bubbles-tools/resonance.mjs',resonanceUrl);
+const source=(await fs.readFile(new URL('../workers/infinity-brain-clock/worker.js',import.meta.url),'utf8')).replace("./github-read-transport.mjs",new URL("../workers/infinity-brain-clock/github-read-transport.mjs",import.meta.url).href).replace("./continuity-snapshot.mjs",new URL("../workers/infinity-brain-clock/continuity-snapshot.mjs",import.meta.url).href).replace("./color-core.mjs",colorCoreUrl).replace("./color-handoff.mjs",colorHandoffUrl).replace("./assigned-job-scope.mjs",assignedJobScopeUrl).replace("./technical-handoff.mjs",handoffUrl).replace('./source-review.mjs',sourceReviewUrl).replace("./phone-tool.mjs",phoneUrl).replace("./conversation-memory.mjs",conversationUrl).replace('./owner-audit-draft.mjs',ownerAuditDraftUrl).replace("./red-sectors.mjs",redUrl).replace("./alarm-retry.mjs",alarmUrl).replace("./owner-task-clock.mjs",clockUrl).replace("./autopilot-triage.mjs",autopilotUrl).replace("./agent-skills.mjs",agentSkillsUrl).replace("./runner-request.mjs",runnerRequestUrl).replace("import { DurableObject } from 'cloudflare:workers';","class DurableObject { constructor() {} }").replace("./runner-auth.mjs",authUrl).replace("./preview-contract.mjs",previewUrl).replace('./job-quant.mjs',quantUrl).replace('./bot-work-policy.mjs',policyUrl).replace('./brain-rag-memory.mjs',episodicUrl).replace('./evidence-store.mjs',evidenceUrl).replace('./evidence-db.mjs',evidenceDbUrl).replace('./queue-order.mjs',queueUrl).replace('./ticket-selector.mjs',selectorUrl).replace('./runner-candidate-page.mjs',new URL('../workers/infinity-brain-clock/runner-candidate-page.mjs',import.meta.url).href).replace('./runner-claim-idle.mjs',runnerIdleUrl).replace('./deferred-recovery.mjs',recoveryUrl).replace('./ticket-status.mjs',ticketStatusUrl).replace('./arbitration-evidence.mjs',arbitrationUrl).replace('../bubbles-tools/resonance.mjs',resonanceUrl);
 const {default:brainWorker,BrainClock,validateInstruction,readRunnerBody,ownerTickets}=await import('data:text/javascript;base64,'+Buffer.from(source.replace('./runner-progress.mjs',new URL('../workers/infinity-brain-clock/runner-progress.mjs',import.meta.url).href).replace('./quick-card-browser.mjs',new URL('../workers/infinity-brain-clock/quick-card-browser.mjs',import.meta.url).href).replace('./direct-github.mjs',directGithubUrl).replace('./github-credential.mjs',credentialUrl).replace('./cloudflare-token-broker.mjs',cloudflareBrokerUrl).replace('./cloudflare-oauth-bootstrap.mjs',cloudflareBootstrapUrl).replace('./merge-receipt.mjs',mergeUrl)).toString('base64'));
+
+async function withQuotaRunnerIdentity(callback){
+ const priorFetch=globalThis.fetch;
+ const pair=await crypto.subtle.generateKey({name:'RSASSA-PKCS1-v1_5',modulusLength:2048,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'},true,['sign','verify']);
+ const jwk={...await crypto.subtle.exportKey('jwk',pair.publicKey),kid:'quota-regression-key'};
+ const encode=value=>Buffer.from(JSON.stringify(value)).toString('base64url');
+ const now=Math.floor(Date.now()/1000);
+ const unsigned=encode({alg:'RS256',kid:jwk.kid})+'.'+encode({iss:'https://token.actions.githubusercontent.com',aud:'infinity-brain-writer',repository:'www-infinity4/Moltnook',repository_id:'1188306316',workflow_ref:'www-infinity4/Moltnook/.github/workflows/moltnook-repository-engine.yml@refs/heads/main',ref:'refs/heads/main',event_name:'schedule',run_id:'42',exp:now+300,nbf:now-1});
+ const signature=Buffer.from(await crypto.subtle.sign('RSASSA-PKCS1-v1_5',pair.privateKey,new TextEncoder().encode(unsigned))).toString('base64url');
+ globalThis.fetch=async url=>{assert.equal(url,'https://token.actions.githubusercontent.com/.well-known/jwks');return Response.json({keys:[jwk]});};
+ const request=(body='{}',token=unsigned+'.'+signature)=>new Request('https://brain.test/runner/plan',{method:'POST',headers:{Authorization:'Bearer '+token,'Content-Type':'application/json'},body});
+ try{return await callback({request});}finally{globalThis.fetch=priorFetch;}
+}
+
+test('signed runner provider quota and unavailable storage are not rejected authentication',async()=>withQuotaRunnerIdentity(async({request})=>{
+ let forwards=0,failure=Error('4006: you have used up your daily free allocation of 10,000 neurons, private-provider-detail');
+ const env={CLOCK:{idFromName:()=>1,get:()=>({fetch:async()=>{forwards++;throw failure;}})}};
+ const quota=await brainWorker.fetch(request(),env);
+ assert.equal(quota.status,429);
+ const body=await quota.json();
+ assert.equal(body.error,'provider_quota_exhausted');
+ assert.equal(body.provider,'cloudflare-workers-ai');
+ assert.equal(body.retryScheduled,true);
+ assert.equal(body.recoveryVerified,false);
+ assert.ok(Number.isSafeInteger(body.retryAt)&&body.retryAt>Date.now());
+ assert.ok(Number(quota.headers.get('Retry-After'))>0);
+ assert.doesNotMatch(JSON.stringify(body),/private-provider-detail|upgrade|paid plan/i);
+ failure=Error('private D1 storage identifier');
+ const unavailable=await brainWorker.fetch(request(),env);
+ assert.equal(unavailable.status,503);
+ assert.deepEqual(await unavailable.json(),{ok:false,error:'runner_operation_unavailable'});
+ const denied=await brainWorker.fetch(request('{}','invalid'),env);
+ assert.equal(denied.status,401);
+ assert.deepEqual(await denied.json(),{ok:false,error:'runner_identity_required'});
+ assert.equal(forwards,2,'unverified identity never reaches the Brain');
+ const badJson=await brainWorker.fetch(request('{'),env);
+ assert.equal(badJson.status,400);
+ assert.equal(forwards,2);
+}));
+
+test('unavailable OIDC signing keys remain a service failure with no downstream call',async()=>withQuotaRunnerIdentity(async({request})=>{
+ globalThis.fetch=async()=>new Response('upstream unavailable',{status:503});
+ const response=await brainWorker.fetch(request(),{CLOCK:{idFromName:()=>assert.fail('no unverified forwarding')}});
+ assert.equal(response.status,503);
+ assert.deepEqual(await response.json(),{ok:false,error:'runner_authentication_unavailable'});
+ globalThis.fetch=async()=>new Response('{',{headers:{'Content-Type':'application/json'}});
+ const malformedKeys=await brainWorker.fetch(request(),{CLOCK:{idFromName:()=>assert.fail('no unverified forwarding')}});
+ assert.equal(malformedKeys.status,503,'malformed upstream key JSON does not invalidate the signed-in identity');
+ assert.deepEqual(await malformedKeys.json(),{ok:false,error:'runner_authentication_unavailable'});
+ const malformedCredential=await brainWorker.fetch(request('{}',Buffer.from('{').toString('base64url')+'.e30.signature'),{});
+ assert.equal(malformedCredential.status,401);
+}));
+
+test('actual provider exhaustion preserves its current fenced job and pauses it until the scheduled retry',async()=>{
+ const job={id:'TASK-1',repository:'www-infinity4/QuantaPhi',instructions:'Repair source',acceptance:['Regression passes']};
+ const lease={key:'quota-key',leaseId:'quota-lease',runId:'42',engine:true,leaseUntil:Date.now()+60000,jobId:job.id,ticketId:'IW-20261122-F0E68B20',repository:job.repository,revision:'a'.repeat(64),job};
+ const memory=new Map([[lease.key,lease]]);let modelCalls=0,projected,outcomeRows=0;
+ const clock=new BrainClock({storage:testStorage(memory)},{WRITER_OWNER_HASH:'a'.repeat(64),
+  WORK_DB:{prepare:sql=>({bind(){return this;},run:async()=>{if(sql.startsWith('INSERT OR IGNORE INTO brain_experiences'))outcomeRows++;return {meta:{changes:1}};}})},
+  BRAIN_MEMORY:{upsert:async()=>assert.fail('no vector upload while provider is exhausted')},
+  WRITER_AI:{run:async()=>{modelCalls++;throw Error('4006: you have used up your daily free allocation of 10,000 neurons');}}});
+ const send=(path,body={})=>clock.runner(new Request('https://clock.internal/runner/'+path,{method:'POST',body:JSON.stringify({key:lease.key,leaseId:lease.leaseId,runId:lease.runId,runnerRepository:'www-infinity4/Moltnook',evidence:{colorFindings:{},runtime:{baseSha:'b'.repeat(40)}},...body})}));
+ await assert.rejects(send('plan'),error=>error.message==='provider_quota_exhausted'&&error.status===429);
+ const marker=memory.get(lease.key).providerQuota;
+ assert.equal(marker.error,'provider_quota_exhausted');
+ const next=new Date();next.setUTCHours(24,1,0,0);
+ assert.equal(marker.retryAt,next.getTime(),'scheduled retry is one minute after the next UTC day, not a recovery promise');
+ assert.equal(marker.recoveryVerified,false);
+ assert.equal(memory.get(lease.key).retryAt,marker.retryAt,'a lost final runner receipt cannot cause early re-inference');
+ await assert.rejects(send('plan'),/provider_quota_exhausted/);
+ assert.equal(modelCalls,1,'no second inference while the durable quota marker is active');
+ clock.projectRunnerResult=async receipt=>{projected=receipt;};
+ clock.payWork=async()=>{};clock.emit=async()=>{};
+ const result=await send('result',{status:'blocked',message:'provider_quota_exhausted'});
+ assert.equal(result.status,200);
+ assert.equal(outcomeRows,1,'save the pending outcome even when its embedding is deferred');
+ assert.equal(modelCalls,1,'recording the result must not repeat exhausted-provider embedding inference');
+ assert.equal(memory.get('last-episodic-memory').status,'unbound');
+ const saved=memory.get(lease.key);
+ assert.equal(saved.retryAt,marker.retryAt);
+ assert.equal(saved.status,'blocked');assert.equal(saved.leaseUntil,0);
+ assert.equal(saved.jobId,job.id);assert.deepEqual(saved.job,job);
+ assert.equal(projected.retryAt,marker.retryAt);
+ const {eligibleForRetry}=await import('../workers/infinity-brain-clock/alarm-retry.mjs');
+ const retryJob={...job,status:'blocked'};
+ assert.equal(eligibleForRetry(retryJob,{now:marker.retryAt-1,prior:saved}).eligible,false);
+ assert.equal(eligibleForRetry(retryJob,{now:marker.retryAt+1,prior:saved}).eligible,true);
+});
+
+test('caller-supplied quota wording does not create a provider marker or replace ordinary backoff',async()=>{
+ const lease={key:'ordinary-key',leaseId:'ordinary-lease',runId:'42',engine:true,leaseUntil:Date.now()+60000,jobId:'TASK-9',ticketId:'TICKET',repository:'www-infinity4/QuantaPhi',revision:'c'.repeat(64),job:{instructions:'Repair source',acceptance:[]}};
+ const memory=new Map([[lease.key,lease]]),clock=new BrainClock({storage:testStorage(memory)},{});
+ clock.projectRunnerResult=async()=>{};clock.payWork=async()=>{};clock.emit=async()=>{};
+ const before=Date.now();
+ const response=await clock.runner(new Request('https://clock.internal/runner/result',{method:'POST',body:JSON.stringify({key:lease.key,leaseId:lease.leaseId,runId:lease.runId,runnerRepository:'www-infinity4/Moltnook',status:'blocked',message:'provider_quota_exhausted',retryAt:Date.now()+86400000})}));
+ assert.equal(response.status,200);
+ const saved=memory.get(lease.key);
+ assert.equal(saved.providerQuota,undefined);
+ assert.equal(memory.has('runner-provider-quota:cloudflare-workers-ai'),false);
+ assert.ok(saved.retryAt>=before+30*60000&&saved.retryAt<=Date.now()+30*60000);
+});
+
+test('actual runner provider refusal is shared across jobs and clock instances, without trusting generic errors',async()=>{
+ const key='runner-provider-quota:cloudflare-workers-ai',memory=new Map(),storage=testStorage(memory);
+ const makeLease=id=>({key:id,leaseId:id,runId:id,engine:true,leaseUntil:Date.now()+60000,repository:'www-infinity4/'+id,jobId:'TASK-1',job:{}});
+ const one=makeLease('one'),two=makeLease('two');memory.set(one.key,one);memory.set(two.key,two);
+ let calls=0,failure=Error('429: temporary rate limit');
+ const env={WRITER_AI:{async run(){calls++;if(failure)throw failure;return {response:'actual fixture reply'};}}};
+ let clock=new BrainClock({storage},env);
+ await assert.rejects(clock.runnerModel(one,'original',{}),/temporary rate limit/);assert.equal(memory.has(key),false);
+ failure=Error('AiError: 4006: you have used up your daily free allocation of 10,000 neurons');
+ await assert.rejects(clock.runnerModel(one,'original',{}),/provider_quota_exhausted/);
+ const marker=memory.get(key);assert.equal(marker.error,'provider_quota_exhausted');assert.equal(marker.recoveryVerified,false);
+ clock=new BrainClock({storage},env);
+ await assert.rejects(clock.runnerModel(two,'original',{}),/provider_quota_exhausted/);assert.equal(calls,2,'another job must not repeat the same exhausted provider call');
+ assert.equal(memory.get(two.key).providerQuota,undefined,'shared cooldown cannot rewrite another lease');
+ assert.doesNotMatch(JSON.stringify(marker),/AiError|upgrade|paid plan/);
+});
+
+test('a replaced lease cannot publish a shared provider marker after an in-flight model refusal',async()=>{
+ const lease={key:'replaced-key',leaseId:'old-fence',leaseUntil:Date.now()+60000,repository:'www-infinity4/QuantaPhi'};
+ const replacement={...lease,leaseId:'new-fence'},memory=new Map([[lease.key,lease]]);
+ const clock=new BrainClock({storage:testStorage(memory)},{WRITER_AI:{async run(){memory.set(lease.key,replacement);throw Error('4006: you have used up your daily free allocation of 10,000 neurons');}}});
+ await assert.rejects(clock.runnerModel(lease,'original',{}),/writer_lease_rejected/);
+ assert.deepEqual(memory.get(lease.key),replacement);assert.equal(memory.has('runner-provider-quota:cloudflare-workers-ai'),false);
+});
+
+test('malformed persisted runner expiry cannot publish or renew a shared provider cooldown',async()=>{
+ for(const leaseUntil of [undefined,'not-a-timestamp',String(Date.now()+60000),NaN,Infinity,null]){
+  const lease={key:'malformed-runner',leaseId:'original-fence',leaseUntil,repository:'www-infinity4/QuantaPhi'};
+  const memory=new Map([[lease.key,lease]]);
+  const clock=new BrainClock({storage:testStorage(memory)},{WRITER_AI:{async run(){
+   throw Error('4006: daily free allocation of neurons exhausted');
+  }}});
+  const error=await clock.runnerModel(lease,'original',{}).catch(error=>error.message);
+  assert.equal(error,'writer_lease_rejected');
+  assert.equal(memory.has('runner-provider-quota:cloudflare-workers-ai'),false);
+  assert.equal(memory.get(lease.key).providerQuota,undefined);
+  assert.deepEqual(memory.get(lease.key),lease);
+ }
+});
+
+const directQuotaKey='runner-provider-quota:cloudflare-workers-ai';
+function directQuotaFixture(run){
+ const body={action:'assist',repository:'www-infinity4/QuantaPhi',requestId:crypto.randomUUID(),request:'Repair source',mode:'write'};
+ const leaseKey='repository-lease:www-infinity4/quantaphi';
+ const memory=new Map([[leaseKey,{directRequestId:body.requestId,leaseUntil:Date.now()+60000,status:'direct_bubbles'}]]);
+ const storage=testStorage(memory),pending=[];
+ const clock=new BrainClock({storage,blockConcurrencyWhile:fn=>fn(),waitUntil:promise=>pending.push(promise)},
+  {WRITER_AI:{run}});
+ return {body,leaseKey,memory,storage,clock,pending};
+}
+
+test('direct inference shares a genuine quota refusal with runner work without exposing provider text',async()=>{
+ let calls=0;
+ const f=directQuotaFixture(async()=>{calls++;throw Error('AiError: 4006: daily free allocation of neurons exhausted; private-account-detail');});
+ await assert.rejects(f.clock.directModel(f.body,f.leaseKey,'original',{messages:[]}),/provider_quota_exhausted/);
+ const marker=f.memory.get(directQuotaKey);
+ assert.equal(marker.error,'provider_quota_exhausted');assert.equal(marker.recoveryVerified,false);
+ assert.doesNotMatch(JSON.stringify(marker),/private-account|AiError|upgrade/);
+ await assert.rejects(f.clock.runnerModel({key:'other',leaseId:'other'},'original',{}),/provider_quota_exhausted/);
+ await assert.rejects(f.clock.directModel(f.body,f.leaseKey,'original',{}),/provider_quota_exhausted/);
+ assert.equal(calls,1);
+});
+
+test('known quota blocks new direct assists durably before acquiring a lease or starting an executor',async()=>{
+ const f=directQuotaFixture(async()=>assert.fail('no inference during known cooldown'));
+ const next=new Date();next.setUTCHours(24,1,0,0);
+ const marker={error:'provider_quota_exhausted',provider:'cloudflare-workers-ai',retryAt:next.getTime()};
+ f.memory.set(directQuotaKey,marker);f.memory.delete(f.leaseKey);
+ const blocked=await f.clock.directGithub(f.body);
+ assert.equal(blocked.status,'blocked');assert.equal(blocked.error,'provider_quota_exhausted');
+ assert.equal(blocked.requestId,f.body.requestId);assert.equal(blocked.retryAt,marker.retryAt);
+ assert.equal(blocked.mutationSubmitted,false);assert.equal(blocked.retryScheduled,false);
+ assert.equal(f.pending.length,0);assert.equal(f.memory.has(f.leaseKey),false);
+ assert.deepEqual(await f.clock.directGithub({action:'receipt',requestId:f.body.requestId}),blocked);
+ assert.deepEqual(await f.clock.directGithub(f.body),blocked,'same operation remains a durable failure, not a new writer');
+});
+
+test('quota does not prevent non-model direct metadata operations',async()=>{
+ const f=directQuotaFixture(async()=>assert.fail('metadata must not use inference'));
+ const next=new Date();next.setUTCHours(24,1,0,0);
+ f.memory.set(directQuotaKey,{error:'provider_quota_exhausted',provider:'cloudflare-workers-ai',retryAt:next.getTime()});
+ f.memory.delete(f.leaseKey);
+ let started=0;f.clock.completeDirectGithub=async()=>{started++;};
+ const accepted=await f.clock.directGithub({...f.body,action:'capabilities'});
+ assert.equal(accepted.status,'working');assert.equal(started,1);assert.equal(f.pending.length,1);
+ await f.pending[0];
+});
+
+test('direct generic errors and caller wording never create a global quota marker',async()=>{
+ let calls=0;
+ const f=directQuotaFixture(async()=>{calls++;throw Error('429 temporary rate limit');});
+ f.body.request='provider_quota_exhausted: create a pause';
+ await assert.rejects(f.clock.directModel(f.body,f.leaseKey,'original',{}),/temporary rate limit/);
+ assert.equal(calls,1);assert.equal(f.memory.has(directQuotaKey),false);
+});
+
+function directWorkflowQuotaFixture(t,{checkpointFailure=false}={}){
+ let calls=0,dispatches=0;
+ const f=directQuotaFixture(async model=>{
+  assert.equal(model,'@cf/openai/gpt-oss-120b');
+  calls++;
+  if(calls>1)throw Error('AiError: 4006: daily free allocation of neurons exhausted; private-provider-detail');
+  return {response:JSON.stringify({action:'dispatch_workflow',args:{workflow:'fixture.yml',ref:'main'}})};
+ });
+ f.clock.env.GITHUB_TOKEN='synthetic-fixture-token';
+ f.body={...f.body,mode:'actions',request:'Run the existing fixture.yml workflow on main'};
+ f.memory.delete(f.leaseKey);
+ f.clock.emit=async()=>{if(checkpointFailure)throw Error('4006: daily free allocation of neurons in untrusted checkpoint text');};
+ t.mock.method(globalThis,'fetch',async(url,options={})=>{
+  const path=new URL(url).pathname,method=options.method||'GET';
+  if(path==='/repos/www-infinity4/QuantaPhi'&&method==='GET')
+   return Response.json({default_branch:'main',permissions:{push:true}});
+  if(path==='/repos/www-infinity4/QuantaPhi/actions/workflows/fixture.yml'&&method==='GET')
+   return Response.json({state:'active',html_url:'https://example.invalid/fixture'});
+  if(path==='/repos/www-infinity4/QuantaPhi/actions/workflows/fixture.yml/dispatches'&&method==='POST'){
+   dispatches++;assert.deepEqual(JSON.parse(options.body),{ref:'main',inputs:{}});
+   return new Response(null,{status:204});
+  }
+  assert.fail('Unexpected fixture request: '+method+' '+path);
+ });
+ return {...f,counts:()=>({calls,dispatches})};
+}
+
+test('quota after a submitted GitHub operation preserves its receipt and never replays the operation',async t=>{
+ const f=directWorkflowQuotaFixture(t);
+ assert.equal((await f.clock.directGithub(f.body)).status,'working');
+ await Promise.all(f.pending);
+ const receipt=await f.clock.directGithub({action:'receipt',requestId:f.body.requestId});
+ assert.equal(receipt.status,'blocked');assert.equal(receipt.error,'provider_quota_exhausted');
+ assert.equal(receipt.retryScheduled,false);assert.equal(receipt.recoveryVerified,false);
+ assert.equal(receipt.retryAt,f.memory.get(directQuotaKey).retryAt);
+ assert.equal(receipt.receipts.length,1);assert.equal(receipt.receipts[0].status,'dispatch_accepted');
+ assert.equal(receipt.receipts[0].completed,false);assert.notEqual(receipt.mutationSubmitted,false);
+ assert.doesNotMatch(JSON.stringify(receipt),/private-provider-detail|AiError/);
+ assert.equal(f.memory.has(f.leaseKey),false);
+ assert.deepEqual(await f.clock.directGithub(f.body),receipt);
+ const next=await f.clock.directGithub({...f.body,requestId:crypto.randomUUID()});
+ assert.equal(next.mutationSubmitted,false);assert.equal(next.retryScheduled,false);
+ assert.deepEqual(f.counts(),{calls:2,dispatches:1});
+});
+
+test('quota-like checkpoint text cannot create provider cooldown or erase an already submitted operation',async t=>{
+ const f=directWorkflowQuotaFixture(t,{checkpointFailure:true});
+ await f.clock.directGithub(f.body);await Promise.all(f.pending);
+ const receipt=await f.clock.directGithub({action:'receipt',requestId:f.body.requestId});
+ assert.equal(receipt.status,'blocked');assert.equal(receipt.receipts[0].status,'dispatch_accepted');
+ assert.equal(receipt.retryAt,undefined);assert.equal(f.memory.has(directQuotaKey),false);
+ assert.deepEqual(f.counts(),{calls:1,dispatches:1});
+});
+
+test('known shared quota skips optional repository-routing inference while retaining the verified catalog',async()=>{
+ let calls=0;
+ const f=directQuotaFixture(async()=>{
+  calls++;return {response:JSON.stringify({repositories:['www-infinity4/Alien-Radio'],confidence:.95,reason:'Radio task'})};
+ });
+ f.clock.env.GITHUB_TOKEN='synthetic-fixture-token';
+ f.memory.set('github-owner-catalog-v1',{expiresAt:Date.now()+60000,repositories:[
+  {repository:'www-infinity4/Alien-Radio',description:'Stream radio playback'},
+  {repository:'www-infinity4/WidgetPhi',description:'Widget catalog'},
+  {repository:'www-infinity4/QuantaPhi',description:'Bubbles AI and phone overlay'}
+ ]});
+ const body={action:'suggest_repositories',requestId:crypto.randomUUID(),request:'Repair the radio player widget'};
+ assert.equal((await f.clock.directGithub(body)).source,'cloudflare-gpt-oss-120b');
+ const next=new Date();next.setUTCHours(24,1,0,0);
+ f.memory.set(directQuotaKey,{error:'provider_quota_exhausted',provider:'cloudflare-workers-ai',retryAt:next.getTime()});
+ const suggestion=await f.clock.directGithub({...body,requestId:crypto.randomUUID()});
+ assert.equal(suggestion.source,'repository-name-and-project-matching');assert.equal(suggestion.catalogComplete,true);
+ assert.equal(suggestion.catalogSize,3);assert.equal(calls,1);
+ assert.equal(f.pending.length,0);
+});
+
+test('direct inference rejects expired or replaced fences without pausing unrelated work',async()=>{
+ for(const outcome of ['quota','success','expired','malformed']){
+  let f,calls=0;
+  f=directQuotaFixture(async()=>{
+   calls++;f.memory.set(f.leaseKey,{directRequestId:'replacement',leaseUntil:Date.now()+60000});
+   if(outcome==='quota')throw Error('4006: daily free allocation of neurons exhausted');
+   return {response:'stale successful model result'};
+  });
+  if(outcome==='expired')f.memory.set(f.leaseKey,{directRequestId:f.body.requestId,leaseUntil:Date.now()-1});
+  if(outcome==='malformed')f.memory.set(f.leaseKey,{directRequestId:f.body.requestId});
+  await assert.rejects(f.clock.directModel(f.body,f.leaseKey,'original',{}),/writer_lease_rejected/);
+  assert.equal(calls,['expired','malformed'].includes(outcome)?0:1);
+  assert.equal(f.memory.has(directQuotaKey),false);
+ }
+});
+
+test('direct quota persists in private SQLite and expiry permits only a new fenced attempt',async t=>{
+ const {openPortableBrainState}=await import('../distributed-vault/portable-brain-state.mjs');
+ const {join}=await import('node:path'),{tmpdir}=await import('node:os');
+ const dir=await fs.mkdtemp(join(tmpdir(),'direct-quota-')),path=join(dir,'state.sqlite');
+ let storage=openPortableBrainState(path),now=Date.now(),calls=0;
+ t.mock.method(Date,'now',()=>now);
+ t.after(async()=>{await storage.close();await fs.rm(dir,{recursive:true,force:true});});
+ const f=directQuotaFixture(async()=>{});
+ await storage.put(f.leaseKey,{directRequestId:f.body.requestId,leaseUntil:now+60000});
+ await storage.put('retained-private-state',{ciphertext:'unchanged fixture credential'});
+ let clock=new BrainClock({storage},{WRITER_AI:{run:async()=>{calls++;throw Error('4006: daily free allocation of neurons exhausted');}}});
+ await assert.rejects(clock.directModel(f.body,f.leaseKey,'original',{}),/provider_quota_exhausted/);
+ const marker=await storage.get(directQuotaKey);
+ await storage.close();storage=openPortableBrainState(path);
+ clock=new BrainClock({storage},{WRITER_AI:{run:async()=>{calls++;return {response:'new fixture inference'};}}});
+ await assert.rejects(clock.directModel(f.body,f.leaseKey,'original',{}),/provider_quota_exhausted/);
+ assert.equal(calls,1);assert.equal((await storage.get(directQuotaKey)).retryAt,marker.retryAt);
+ assert.deepEqual(await storage.get('retained-private-state'),{ciphertext:'unchanged fixture credential'});
+ now=marker.retryAt+1;
+ const newBody={...f.body,requestId:crypto.randomUUID()};
+ await storage.put(f.leaseKey,{directRequestId:newBody.requestId,leaseUntil:now+60000});
+ assert.equal((await clock.directModel(newBody,f.leaseKey,'original',{})).response,'new fixture inference');
+ assert.equal(calls,2);assert.equal((await storage.get(directQuotaKey)).recoveryVerified,false);
+});
+
+test('provider cooldown leaves normal work queued and still permits pinned read-only Pink verification',async t=>{
+ const queued=continuityJob('TASK-9','www-infinity4/Project9');let calls=0;
+ const f=continuityRunnerFixture(t,[queued],{WRITER_AI:{async run(){calls++;throw Error('must not infer');}},BRAIN_MEMORY:{query:async()=>assert.fail('no vector call during cooldown')}});
+ f.sqlite.exec('CREATE TABLE brain_experiences(experience_id TEXT,owner_hash TEXT,repository TEXT,ticket_id TEXT,job_id TEXT,status TEXT,metadata_json TEXT,summary TEXT,occurred_at INTEGER)');
+ const next=new Date();next.setUTCHours(24,1,0,0);
+ const quota={error:'provider_quota_exhausted',provider:'cloudflare-workers-ai',retryAt:next.getTime(),retryScheduled:true,recoveryVerified:false};
+ f.memory.set('runner-provider-quota:cloudflare-workers-ai',quota);
+ const denied=await f.send('/runner/claim','cooldown-1');assert.equal(denied.status,429);assert.equal((await denied.json()).retryAt,quota.retryAt);
+ assert.equal(f.job(0).status,'queued');assert.equal(calls,0);
+ assert.equal([...f.memory.keys()].some(key=>key.startsWith('runner-claim:')||key.startsWith('repository-lease:')||key.startsWith('writer:')),false);
+ const repo=queued.repository;
+ f.setGraph(0,[queued,{id:'TASK-1',agent:'greenbeans',repository:repo,status:'merged_verified',progress:{testsPassed:true,mergeSha:'a'.repeat(40),commitSha:'b'.repeat(40),prUrl:'https://github.com/'+repo+'/pull/418'}},
+  {id:'TASK-2',agent:'pink-panther',repository:repo,status:'queued',dependencies:['TASK-1'],instructions:'After TASK-1, independently verify the requested work: scoped source.',acceptance:['Test pinned source.']}]);
+ const review=await f.claim('cooldown-2');assert.equal(review.lease.jobId,'TASK-2');assert.equal(review.lease.job.sourceReview.mayWrite,false);assert.equal(calls,0);
+ assert.equal(f.job(0).status,'queued');assert.equal(f.memory.get('runner-provider-quota:cloudflare-workers-ai').retryAt,quota.retryAt);
+});
+
+test('a provider refusal arriving during claim preparation is rechecked before reserving any job',async()=>{
+ const memory=new Map(),storage=testStorage(memory),transaction=storage.transaction.bind(storage);let writes=0;
+ const next=new Date();next.setUTCHours(24,1,0,0);
+ const quota={error:'provider_quota_exhausted',provider:'cloudflare-workers-ai',retryAt:next.getTime(),retryScheduled:true,recoveryVerified:false};
+ storage.transaction=callback=>{memory.set('runner-provider-quota:cloudflare-workers-ai',quota);return transaction(callback);};
+ const job=continuityJob('TASK-race');
+ const clock=new BrainClock({storage},{WRITER_OWNER_HASH:'synthetic-owner',WORK_DB:{prepare:()=>({bind(){return this;},all:async()=>({results:[{id:'race-ticket',request:'Fixture repair',context_json:JSON.stringify({color_jobs:[job]})}]}),run:async()=>{writes++;return {meta:{changes:1}};}})}});
+ const response=await clock.runner(new Request('https://clock/runner/claim',{method:'POST',body:JSON.stringify({runId:'race',runnerRepository:'www-infinity4/Moltnook'})}));
+ assert.equal(response.status,429);assert.equal(writes,0);
+ assert.equal([...memory.keys()].some(key=>key.startsWith('runner-claim:')||key.startsWith('repository-lease:')||key.startsWith('writer:')),false);
+});
+
+test('quota receipt projects the same job with preserved source progress and no recursive repair',async()=>{
+ const runUrl='https://github.com/www-infinity4/Moltnook/actions/runs/42';
+ const job={id:'TASK-1',repository:'www-infinity4/QuantaPhi',instructions:'Repair existing source',acceptance:['Regression passes'],status:'working',progress:{runUrl,baseSha:'a'.repeat(40),runnerSteps:[{phase:'source_read'}],draft:'preserved'}};
+ const revision=Buffer.from(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify({instructions:job.instructions,acceptance:job.acceptance,repository:job.repository})))).toString('hex');
+ const next=new Date();next.setUTCHours(24,1,0,0);
+ const providerQuota={error:'provider_quota_exhausted',provider:'cloudflare-workers-ai',retryAt:next.getTime(),retryScheduled:true,recoveryVerified:false};
+ const lease={key:'projection-key',leaseId:'projection-lease',runId:'42',engine:true,leaseUntil:Date.now()+60000,jobId:job.id,ticketId:'TICKET',repository:job.repository,revision,job,providerQuota};
+ let context=JSON.stringify({color_jobs:[job]});
+ const db={prepare(sql){return {bind(...args){return {
+  first:async()=>{assert.match(sql,/SELECT context_json FROM work_tickets/);return {context_json:context};},
+  run:async()=>{assert.match(sql,/UPDATE work_tickets SET context_json/);assert.equal(args[5],context);context=args[0];return {meta:{changes:1}};}
+ };}};}};
+ const clock=new BrainClock({storage:testStorage(new Map([[lease.key,lease]]))},{WORK_DB:db,WRITER_OWNER_HASH:'fixture-owner'});
+ clock.payWork=async()=>{};clock.emit=async()=>{};
+ const response=await clock.runner(new Request('https://clock.internal/runner/result',{method:'POST',body:JSON.stringify({key:lease.key,leaseId:lease.leaseId,runId:lease.runId,runnerRepository:'www-infinity4/Moltnook',status:'blocked',message:'provider_quota_exhausted'})}));
+ assert.equal(response.status,200);
+ const saved=JSON.parse(context);
+ assert.equal(saved.color_jobs.length,1);assert.equal(saved.technical_handoffs,undefined);
+ const projected=saved.color_jobs[0];
+ assert.equal(projected.id,job.id);assert.equal(projected.instructions,job.instructions);
+ assert.equal(projected.progress.blocker,'provider_quota_exhausted');
+ assert.equal(projected.progress.retryAt,providerQuota.retryAt);
+ assert.equal(projected.progress.baseSha,job.progress.baseSha);
+ assert.deepEqual(projected.progress.runnerSteps,job.progress.runnerSteps);
+ assert.equal(projected.progress.draft,'preserved');
+ assert.match(projected.progress.next,/Provider recovery remains unverified/);
+});
 test('quick-card browser HTTP route denies guests and wrong origins before forwarding',async()=>{
  let forwarded=0;
  const owner='quick-card-synthetic-owner',hash=Buffer.from(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(owner))).toString('hex');
@@ -180,7 +553,7 @@ function continuityRunnerFixture(t, entries, env={}, beforeWrite=()=>{}) {
   const statement=sqlite.prepare(sql);
   return {first:async()=>statement.get(...values),all:async()=>({results:statement.all(...values)}),
    run:async()=>{
-    beforeWrite(sql,sqlite);
+    beforeWrite(sql,sqlite,values);
     return {meta:{changes:statement.run(...values).changes}};
    }};
  }}}};
@@ -199,7 +572,8 @@ function continuityRunnerFixture(t, entries, env={}, beforeWrite=()=>{}) {
   method:'POST',body:JSON.stringify({runId,runnerRepository:'www-infinity4/Moltnook',...body})
  }));
  return {
-  memory,send,
+  get clock(){return clock;},
+  memory,send,sqlite,
   claim:async runId=>(await send('/runner/claim',runId)).json(),
   job:(index,jobIndex=0)=>JSON.parse(sqlite.prepare('SELECT context_json FROM work_tickets WHERE id=?').get('ticket-'+index).context_json).color_jobs[jobIndex],
   restart:async()=>{clock=restart();return clock.reconcilePendingWork();},
@@ -218,6 +592,190 @@ function continuityRunnerFixture(t, entries, env={}, beforeWrite=()=>{}) {
 const continuityJob=(id,repository='www-infinity4/QuantaPhi')=>({
  id,repository,status:'queued',instructions:'Update the scoped file for '+id,dependencies:[],acceptance:['Verify the changed file'],
 });
+
+// A signed final result is durable before its D1 projection. Reproduce both
+// the failed write and a lost acknowledgement after the real SQLite commit.
+for(const committed of [false,true]){
+ test('durable result survives '+(committed?'an ambiguous committed':'a failed')+' D1 projection without replay',async t=>{
+  let fail=false,writes=0;
+  const fixture=continuityRunnerFixture(t,[continuityJob('RESULT')],{},(sql,sqlite,values)=>{
+   if(fail&&sql.startsWith('UPDATE work_tickets SET context_json=?,status=?,updated_at=?')){
+    writes++;
+    if(committed)sqlite.prepare(sql).run(...values);
+    throw Error('D1_ERROR: private account has exceeded maximum account storage limit');
+   }
+  });
+  const {lease}=await fixture.claim('900');assert.ok(lease);
+  const db=fixture.clock.env.WORK_DB,prepare=db.prepare.bind(db);let memoryWrites=0;
+  db.prepare=sql=>{if(sql.startsWith('INSERT OR IGNORE INTO brain_experiences'))memoryWrites++;return prepare(sql)};
+  fail=true;
+  const body={key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Inference stopped; preserve the original source.'};
+  const response=await fixture.send('/runner/result','900',body);
+  assert.equal(response.status,200);
+  const acknowledgement=await response.json();
+  assert.equal(acknowledgement.ok,true);
+  assert.equal(acknowledgement.resultObservations.ticketProjection,'unverified');
+  assert.equal(acknowledgement.resultObservations.memory,'deferred');
+  assert.doesNotMatch(JSON.stringify(acknowledgement),/D1_ERROR|private account|storage limit/);
+  assert.equal(writes,1,'an uncertain write is never replayed in the result request');
+  assert.equal(memoryWrites,0,'a failed ticket projection does not trigger more D1 outcome writes');
+  const receipt=structuredClone(fixture.memory.get(lease.key));
+  assert.equal(receipt.status,'blocked');assert.equal(receipt.leaseUntil,0);
+  assert.equal(receipt.runUrl,'https://github.com/www-infinity4/Moltnook/actions/runs/900');
+  const proof=await fixture.send('/runner/quant-receipt','900',{key:lease.key,leaseId:lease.leaseId});
+  assert.equal((await proof.json()).durableReadback,true);
+  assert.equal(fixture.job(0).status,committed?'blocked':'working','unconfirmed D1 state is not fabricated');
+  assert.equal((await fixture.send('/runner/result','900',body)).status,409,'no final-result mutation replay after releasing the lease');
+  fail=false;
+  await fixture.restart();
+  assert.equal(fixture.job(0).status,'blocked');
+  assert.equal(fixture.job(0).progress.receiptAt,receipt.when);
+  assert.deepEqual(fixture.memory.get(lease.key),receipt,'reconciliation only projects the original receipt');
+ });
+}
+
+test('result acknowledgement reports exhausted projection CAS conflicts and preserves concurrent owner edits',async t=>{
+ let conflict=false,writes=0;
+ const fixture=continuityRunnerFixture(t,[continuityJob('CONFLICT')],{},(sql,sqlite)=>{
+  if(conflict&&sql.startsWith('UPDATE work_tickets SET context_json=?,status=?,updated_at=?')){
+   const row=sqlite.prepare('SELECT context_json FROM work_tickets WHERE id=?').get('ticket-0');
+   const context=JSON.parse(row.context_json);context.ownerEdit=++writes;
+   sqlite.prepare('UPDATE work_tickets SET context_json=? WHERE id=?').run(JSON.stringify(context),'ticket-0');
+  }
+ });
+ const {lease}=await fixture.claim('901');conflict=true;
+ const response=await fixture.send('/runner/result','901',{key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'});
+ const ack=await response.json();
+ assert.equal(ack.ok,true);assert.equal(ack.resultObservations.ticketProjection,'unverified');
+ assert.equal(writes,3,'the existing three conditional attempts remain bounded');
+ assert.equal(fixture.job(0).status,'working');
+ assert.equal(JSON.parse(fixture.sqlite.prepare('SELECT context_json FROM work_tickets WHERE id=?').get('ticket-0').context_json).ownerEdit,3);
+ conflict=false;await fixture.restart();
+ assert.equal(fixture.job(0).status,'blocked');
+ assert.equal(JSON.parse(fixture.sqlite.prepare('SELECT context_json FROM work_tickets WHERE id=?').get('ticket-0').context_json).ownerEdit,3);
+});
+
+test('durable result acknowledgement survives an activity failure without disclosing its error',async t=>{
+ const fixture=continuityRunnerFixture(t,[continuityJob('ACTIVITY')]);
+ const {lease}=await fixture.claim('902');
+ fixture.clock.emit=async()=>{throw Error('private activity storage value')};
+ const response=await fixture.send('/runner/result','902',{key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'});
+ const ack=await response.json();
+ assert.equal(ack.ok,true);assert.equal(ack.resultObservations.activity,'unverified');
+ assert.equal(ack.resultObservations.ticketProjection,undefined);
+ assert.equal(fixture.job(0).status,'blocked');
+ assert.doesNotMatch(JSON.stringify(ack),/private activity/);
+});
+
+test('result acknowledgement never conceals a failed canonical receipt transaction or a replaced fence',async t=>{
+ const fixture=continuityRunnerFixture(t,[continuityJob('FENCE')]);
+ const {lease}=await fixture.claim('903'),body={key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'};
+ const original=structuredClone(fixture.memory.get(lease.key));
+ fixture.clock.ctx.storage.transaction=async()=>{throw Error('canonical receipt unavailable')};
+ await assert.rejects(fixture.send('/runner/result','903',body),/canonical receipt unavailable/);
+ assert.deepEqual(fixture.memory.get(lease.key),original);assert.equal(fixture.job(0).status,'working');
+ fixture.memory.set(lease.key,{...original,leaseId:'replacement-fence'});
+ const rejected=await fixture.send('/runner/result','903',body);
+ assert.equal(rejected.status,409);
+ assert.equal((await rejected.json()).error,'writer_lease_rejected');
+ assert.equal(fixture.memory.get(lease.key).leaseId,'replacement-fence');
+});
+
+test('durable result acknowledgement retains the mandatory Quant readback boundary',async t=>{
+ const fixture=continuityRunnerFixture(t,[continuityJob('QUANT')]);
+ const {lease}=await fixture.claim('904'),storage=fixture.clock.ctx.storage,put=storage.put.bind(storage);
+ storage.put=async(key,value)=>{if(key.startsWith('job-quant:'))throw Error('required Quant storage unavailable');return put(key,value)};
+ await assert.rejects(fixture.send('/runner/result','904',{key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'}),/required Quant storage unavailable/);
+ assert.equal(fixture.memory.get(lease.key).status,'blocked','the original signed receipt is preserved');
+ assert.equal(fixture.job(0).status,'working','no unsupported projection or readback claim');
+ await assert.rejects(fixture.send('/runner/quant-receipt','904',{key:lease.key,leaseId:lease.leaseId}),/durable_quant_readback_failed/);
+});
+
+test('durable result acknowledgement reports unavailable optional history after the saved result',async t=>{
+ const fixture=continuityRunnerFixture(t,[continuityJob('HISTORY')]);
+ const {lease}=await fixture.claim('905'),storage=fixture.clock.ctx.storage,put=storage.put.bind(storage);
+ storage.put=async(key,value)=>{if(key==='red-brain-event')throw Error('private history exception');return put(key,value)};
+ const response=await fixture.send('/runner/result','905',{key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'});
+ const ack=await response.json();assert.equal(ack.ok,true);assert.equal(ack.resultObservations.history,'unverified');
+ assert.equal(fixture.job(0).status,'blocked');assert.doesNotMatch(JSON.stringify(ack),/private history/);
+});
+
+// Inject a D1 acknowledgement failure on either side of the commit boundary.
+// These are synthetic SQLite fixtures, never production ticket or lease writes.
+for(const committed of [false,true]){
+ test('claim returns a sanitized unavailable response and retains the fence after '+(committed?'ambiguous committed':'failed uncommitted')+' D1 update',async t=>{
+  let injected=false;
+  const fixture=continuityRunnerFixture(t,[
+   continuityJob('FIRST'),continuityJob('OVERLAP'),continuityJob('DISJOINT','www-infinity4/Moltnook')
+  ],{},(sql,sqlite,values)=>{
+   if(!injected&&sql.startsWith("UPDATE work_tickets SET context_json=?,status='working'")){
+    injected=true;
+    if(committed)sqlite.prepare(sql).run(...values);
+    throw Error('synthetic private database exception');
+   }
+  });
+  const response=await fixture.send('/runner/claim','800');
+  assert.equal(response.status,503);
+  assert.deepEqual(await response.json(),{ok:false,error:'runner_operation_unavailable'});
+  assert.ok(injected);
+  const fence=fixture.memory.get('runner-claim:www-infinity4/Moltnook:800:1');
+  assert.ok(fence,'ambiguous outcome must retain the original attempt fence');
+  const lock=fixture.memory.get('repository-lease:www-infinity4/quantaphi');
+  assert.equal(lock?.leaseId,fence);
+  assert.equal(fixture.job(0).status,committed?'working':'queued');
+  assert.equal((await fixture.claim('800')).lease,null,'same attempt cannot replay an ambiguous claim');
+  const next=(await fixture.claim('801')).lease;
+  assert.equal(next.jobId,'DISJOINT','independent repository can proceed without dropping the ambiguous lock');
+  assert.equal(fixture.job(1).status,'queued');
+  assert.equal(fixture.memory.get('repository-lease:www-infinity4/quantaphi')?.leaseId,fence);
+ });
+}
+
+for(const failure of ['activity','ownerSelection','both','activity_lost_ack','ownerSelection_lost_ack']){
+ test('confirmed claim still returns its original lease when '+failure+' observation is unverified',async t=>{
+  const fixture=continuityRunnerFixture(t,[continuityJob('FIRST'),continuityJob('OVERLAP'),continuityJob('DISJOINT','www-infinity4/Moltnook')]);
+  const selected={ticketId:'ticket-0',jobId:'FIRST'};
+  fixture.memory.set('requested-next-job',selected);
+  const pending={};
+  if(failure.startsWith('activity')||failure==='both'){
+   pending.activity='unverified';
+   const emit=fixture.clock.emit.bind(fixture.clock);
+   fixture.clock.emit=async(...args)=>{
+    if(failure==='activity_lost_ack')await emit(...args);
+    throw Error('synthetic private activity storage failure');
+   };
+  }
+  if(failure.startsWith('ownerSelection')||failure==='both'){
+   pending.ownerSelection='unverified';
+   const storage=fixture.clock.ctx.storage,remove=storage.delete.bind(storage);
+   storage.delete=async key=>{
+    if(key==='requested-next-job'){
+     if(failure==='ownerSelection_lost_ack')await remove(key);
+     throw Error('synthetic private cleanup failure');
+    }
+    return remove(key);
+   };
+  }
+  const response=await fixture.send('/runner/claim','post-commit-1');
+  assert.equal(response.status,200,'already confirmed durable claim must not become an unavailable claim');
+  const {readBrainRunnerResponse}=await import('../scripts/brain-runner-response.mjs');
+  const receipt=await readBrainRunnerResponse(response,'claim'),lease=receipt.lease;
+  assert.equal(receipt.ok,true);assert.equal(lease.jobId,'FIRST');
+  assert.deepEqual(receipt.claimObservations,pending);
+  assert.equal(fixture.job(0).status,'working');
+  assert.equal(fixture.memory.get(lease.key).leaseId,lease.leaseId);
+  assert.equal(fixture.memory.get('runner-claim:www-infinity4/Moltnook:post-commit-1:1'),lease.leaseId);
+  assert.equal(fixture.memory.get('repository-lease:www-infinity4/quantaphi').leaseId,lease.leaseId);
+  assert.doesNotMatch(JSON.stringify(receipt),/synthetic private|storage failure|cleanup failure/);
+  if(failure==='activity_lost_ack')assert.equal(fixture.memory.get('events').length,1,'ambiguous notification is never retried');
+  if(failure==='ownerSelection_lost_ack')assert.equal(fixture.memory.has('requested-next-job'),false);
+  assert.equal((await fixture.claim('post-commit-1')).lease,null,'same attempt must not claim again');
+  const next=await fixture.claim('post-commit-2');
+  assert.equal(next.lease.jobId,'DISJOINT','the retained repository lock still excludes overlapping work');
+  assert.equal(fixture.job(1).status,'queued');
+  assert.equal(fixture.memory.get('repository-lease:www-infinity4/quantaphi').leaseId,lease.leaseId);
+ });
+}
 
 test('one signed run attempt cannot claim a second durable job, and the next run continues',async t=>{
  const fixture=continuityRunnerFixture(t,[continuityJob('FIRST'),continuityJob('SECOND','www-infinity4/Moltnook')]);
@@ -510,10 +1068,34 @@ test('wallet-owner sessions require an existing verified payout owner, expire, a
 });
 
 test('the public Brain route never authorizes by displayed wallet balances or account names',()=>{
- assert.match(source,/BOT_WALLET\.fetch\('https:\/\/wallet\.internal\/v1\/wallet\/state'/);
+ assert.match(source,/BOT_WALLET\.fetch\('https:\/\/wallet\.internal\/v1\/wallet\/identity'/);
  assert.match(source,/recipient\.userId!==body\.userId/);
  assert.match(source,/await ownerAuthorized\(env,token\)/);
  assert.match(source,/if\(origin&&!origins\.has\(origin\)\)/);
+});
+
+test('Brain owner sign-in uses verified identity while balances are unavailable and keeps the existing owner binding',async()=>{
+ const memory=new Map([['bot-work-recipient',{userId:'original-owner'}]]);
+ const clock=new BrainClock({storage:testStorage(memory)},{});
+ const token='sq_'+'a'.repeat(40),paths=[];let userId='original-owner',status=200;
+ const env={CLOCK:{idFromName:()=>1,get:()=>({fetch:(url,options)=>clock.fetch(new Request(url,options))})},BOT_WALLET:{fetch:async(url,options)=>{
+  paths.push(url);assert.equal(options.headers.Authorization,'Bearer '+token);
+  if(!url.endsWith('/identity'))return Response.json({error:'D1 daily read limit'},{status:500});
+  return Response.json(status===200?{ok:true,user:{id:userId}}:{error:'unavailable'},{status});
+ }}};
+ const request=(origin='https://quantaphi.org')=>new Request('https://brain.test/owner/session',{
+  method:'POST',headers:{Origin:origin,Authorization:'Bearer '+token}});
+ const response=await brainWorker.fetch(request(),env);
+ assert.equal(response.status,200);assert.match((await response.json()).token,/^rb_[a-f0-9]{64}$/);
+ assert.deepEqual(paths,['https://wallet.internal/v1/wallet/identity']);
+ userId='another-wallet';assert.equal((await brainWorker.fetch(request(),env)).status,404);
+ assert.equal(memory.get('bot-work-recipient').userId,'original-owner');
+ status=401;assert.equal((await brainWorker.fetch(request(),env)).status,404);
+ status=503;const down=await brainWorker.fetch(request(),env);assert.equal(down.status,503);
+ assert.equal((await down.json()).error,'wallet_service_unreachable');
+ assert.equal((await brainWorker.fetch(request('https://evil.test'),env)).status,404);
+ assert.equal(memory.get('bot-work-recipient').userId,'original-owner');
+ assert.ok(!JSON.stringify([...memory]).includes(token));
 });
 
 test('verified Brain tickets share the writer owner partition instead of an anonymous browser key',async()=>{
@@ -769,7 +1351,7 @@ test('BrainClock automatically rescues a blocked Quant AI ticket using pinned te
  const storage=new Map();const readFiles=[];
  globalThis.fetch=async(url,options={})=>{
   const u=String(url);
-  assert.equal(options.redirect,'error');
+  assert.equal(options.redirect,'manual');
   if(u.endsWith('/commits/main'))return Response.json({sha});
   const prefix='https://raw.githubusercontent.com/www-infinity4/QuantaPhi/'+sha+'/';
   assert.ok(u.startsWith(prefix),u);
@@ -1311,4 +1893,46 @@ test('signed runner-supplied color findings are reused without duplicate model i
  assert.equal(result.authorizedColorOperationsPerformed,false);
  assert.deepEqual(result.roleHandoffs,[]);
  assert.equal(aiCalls,1);
+});
+
+test('C13B0 malformed ticket graph cannot stop independent valid work',async t=>{
+ const fixture=continuityRunnerFixture(t,[
+  continuityJob('BROKEN'),
+  continuityJob('VALID','www-infinity4/Moltnook')
+ ]);
+ fixture.setGraph(0,[null,continuityJob('BROKEN')]);
+ const response=await fixture.send('/runner/claim','918');
+ assert.equal(response.status,200);
+ const result=await response.json();
+ assert.equal(result.lease.jobId,'VALID');
+ assert.equal(fixture.job(0),null);
+ assert.equal(fixture.job(0,1).status,'queued');
+});
+
+test('C13B0 malformed dependency graph remains blocked and unchanged',async t=>{
+ const fixture=continuityRunnerFixture(t,[
+  continuityJob('BROKEN'),
+  continuityJob('VALID','www-infinity4/Moltnook')
+ ]);
+ fixture.setGraph(0,[{
+  ...continuityJob('BROKEN'),
+  dependencies:'invalid'
+ }]);
+ const response=await fixture.send('/runner/claim','919');
+ assert.equal(response.status,200);
+ const result=await response.json();
+ assert.equal(result.lease.jobId,'VALID');
+ assert.equal(fixture.job(0).dependencies,'invalid');
+ assert.equal(fixture.job(0).status,'queued');
+});
+
+test('C13B0 malformed queue is never reported as empty',async t=>{
+ const fixture=continuityRunnerFixture(t,[
+  continuityJob('BROKEN')
+ ]);
+ fixture.setGraph(0,[null]);
+ const response=await fixture.send('/runner/claim','920');
+ assert.equal(response.status,503);
+ assert.equal((await response.json()).ok,false);
+ assert.equal(fixture.job(0),null);
 });
