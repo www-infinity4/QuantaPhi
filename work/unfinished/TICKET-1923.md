@@ -4,7 +4,7 @@ project: "Infinity OS Cart 003/004 · Nuance Discovery"
 state: source_tested
 dot: "🟡"
 progress_percent: unknown
-progress_basis: "Earlier Avatar/Nuance cards merged in PR #1924. Visual builder source and 51 focused Node checks pass in this session. Browser CI, review, merge and live acceptance of the addition remain pending; overall agent-product completion is unknown."
+progress_basis: "Earlier Avatar/Nuance cards merged in PR #1924. The initial Nuance source-card phase was estimated at 44%; overall five-thread pilot completion remains unknown. Visual builder and community perspectives acceptance remain pending."
 sessions_spent: 5
 sessions_remaining_estimate: unknown
 agent: GPT
@@ -13,12 +13,12 @@ lease_expires_at: null
 task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
-branch: feat/avatar-visual-builder-1923
+branch: "feat/avatar-visual-builder-1923 and feat/opt-in-perspectives-specialist-handoff-1923-20261122"
 merged: false
 deployed: false
 live_verified: false
-blocker: "Visual builder browser CI, independent review and production readback pending. Full live job imagery and original transcript import remain separate incomplete acceptance tracks."
-next_action: "Inspect the visual builder browser CI and independent review, repair findings, then merge with expected head and verify the Bubbles page and assets."
+blocker: "Full original transcript not yet authorized/imported; visual builder and community perspectives exact-head CI, independent review, production and Android checks pending."
+next_action: "Review exact-head CI and independent review for each PR; keep community beta and third-party model handoffs inactive without runtime grants."
 ---
 # Ticket 1923 · Infinity OS Cart 003/004 → Nuance Discovery
 
@@ -109,3 +109,20 @@ Check the PR's exact-head CI, especially `test/avatar-ai-card.test.mjs`, `test/s
 - Added browser regression for received ticket stages, allowed GitHub links, exclusion of model `thought` fields, and owner loss. Existing demo view continues replay/rewind choices and labels its eight workers as simulated activity.
 - Source changes and tests are committed on PR #1991. **Current exact-head CI, guarded merge, Cloudflare release, signed live two-job receipt and physical Android acceptance are not yet verified**. This implementation connects the UI to existing owner-ticket notifications; it does not prove that an autonomous job actually ran in this session.
 - Next single executable action: inspect the latest exact-head Avatar AI visual builder GitHub Actions test; repair only actual red checks, then perform permitted guarded merge and independent release/browser/Android readback with separate receipts.
+---
+
+## Specialist trades and voluntarily shared community perspectives · 2026-11-22
+
+**Owner direction:** One project architect gives the overall goal; GPT, Gemini, engineers, testers and deployment specialists should receive one another's actual source artifacts and results rather than repeatedly asking the owner to repeat instructions. The owner makes final product decisions. Other users' perspectives may inform suggestions but are not authorization to read or repurpose private chats, private brain memory or device history.
+
+**Existing code reused:** Nuance Discovery owner Quick Card, Coliseum's published-room ideas and StarQuest-authenticated beta, current Bubbles/Robot Brain signed runner, Gemini user-controlled handoff source from merged #2117. No second private transcript database or owner-superuser backdoor created.
+
+**PR [#2118](https://github.com/www-infinity4/QuantaPhi/pull/2118)** source includes:
+- `coliseum/perspective-core.mjs`: explicit per-idea purpose-bound opt-in/withdrawal validation; privacy-aware advisory with minimum 3 distinct signed-in contributor pseudonyms before release and no member ID in output; texts strictly *untrusted suggestions*, never instructions; limited exact-PR/SHA specialist handoff records with `providerExecuted:false` unless real external execution is confirmed.
+- Dedicated separate D1 consent migration `workers/coliseum/migrations/0002_perspective_consent.sql`, default OFF. Beta Worker requires an existing verified StarQuest member and source-idea author to opt in/withdraw; reader must be joined to the room. Existing private drafts, messages and archive tables are never selected.
+- `coliseum/coliseum-live.mjs` opt-in checkbox on publication (unchecked by default) plus author-only future share/withdraw controls; `nuance-discovery-card.mjs` separately authenticated owner-triggered published-idea view and copy-only advisory, no automatic model call or dispatch.
+- Tests are test-first, including real mock-D1+signed-member Worker simulation, cross-user permission rejection, revoked-consent exclusion, 3-contributor threshold and no automatic Gemini execution. Coliseum CI extended to run them.
+
+**Limitations and release holds:** A StarQuest pseudonym proves a member credential in these tests, not a unique human. Text may self-identify even if member IDs are omitted; explicit consent must disclose this before a real rollout. Removing opt-in stops **future advisory queries** but cannot recall already copied text; before launching, the service needs deletion/retention and contributor controls independently reviewed. A model calling Gemini requires an actual authorized provider integration and permissible request limits, not speculation about access to Google's private data. No live beta, D1 schema migration, Gemini call, user memory scan, production deployment, independent full security audit or Android acceptance is claimed.
+
+**Next:** exact-head PR #2118 CI and source review; only source-only merge if permitted, preserve disabled production beta until privacy acceptance and actual provider access are verified. Then build the real signed cross-tool job handoff and opt-in contributor onboarding without changing existing wallet/D1 authorizations.

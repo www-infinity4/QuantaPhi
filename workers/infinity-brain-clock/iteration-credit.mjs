@@ -8,10 +8,22 @@ const description=value=>{
  const text=String(value||'').replace(/[\u0000-\u001f\u007f]/g,' ').replace(/\s+/g,' ').trim();
  return /(?:gh[pousr]_|sk-[A-Za-z0-9]|\bsq_|\br[bd]_|private key|\b(?:password|secret|bearer|api.key)\b)/i.test(text)?'Private customer criteria (details retained in the owner conversation)':text.slice(0,380);
 };
-export async function captureBitContext(storage,env,{sessionId,query}={}){
+export async function captureBitContext(storage,env,{sessionId,query,walletToken,messageId,submittedAt}={}){
  if(env.BUBBLE_BITS_ENABLED!=='1'||!hex(env.WRITER_OWNER_HASH)||!id(sessionId)||typeof query!=='string'||!query.trim()||query.length>6000)return null;
- const now=Date.now(),record={id:'ctx_'+crypto.randomUUID().replaceAll('-',''),sessionId,ownerHash:env.WRITER_OWNER_HASH,
-  criteriaKey:await hash(query.trim()),goal:description(query),expiresAt:now+30*60*1000};
+ let recipient;
+ if(walletToken!==undefined){
+  if(typeof walletToken!=='string'||!/^sq_[A-Za-z0-9_-]{32,180}$/.test(walletToken)||!env.BOT_WALLET)return null;
+  try{
+   const response=await env.BOT_WALLET.fetch('https://wallet.internal/v1/wallet/identity',{headers:{Authorization:'Bearer '+walletToken},signal:AbortSignal.timeout(5000)});
+   const proof=await response.json();if(!response.ok||!proof.ok)return null;
+   recipient=proof.user;
+  }catch{return null}
+ }else{recipient=await storage.get('bot-work-recipient')}
+ if(typeof recipient?.userId==='string')recipient={id:recipient.userId};
+ if(typeof recipient?.id!=='string'||!recipient.id||recipient.id.length>200)return null;
+ const now=Date.now(),contextId=messageId?'ctx_'+(await hash(JSON.stringify([env.WRITER_OWNER_HASH,recipient.id,sessionId,messageId]))).slice(0,40):'ctx_'+crypto.randomUUID().replaceAll('-','');
+ const record={id:contextId,sessionId,ownerHash:env.WRITER_OWNER_HASH,messageId:messageId||null,
+  userId:recipient.id,criteriaKey:await hash(query.trim()),goal:description(query),expiresAt:Math.min(now,submittedAt||now)+30*60*1000};
  // Bound retention. Expired context cannot be renewed by replaying a proof.
  const index=await storage.get('bit-context-index')||[],keep=index.filter(x=>x.expiresAt>now).slice(-199);
  for(const old of index)if(!keep.some(x=>x.id===old.id))await storage.delete('bit-context:'+old.id);
@@ -21,9 +33,13 @@ export async function captureBitContext(storage,env,{sessionId,query}={}){
 }
 export async function resolveBitContext(storage,env,body){
  if(env.BUBBLE_BITS_ENABLED!=='1'||!id(body?.bitContext?.id)||!id(body.sessionId))return null;
- const ctx=await storage.get('bit-context:'+body.bitContext.id),recipient=await storage.get('bot-work-recipient');
- if(!ctx||ctx.ownerHash!==env.WRITER_OWNER_HASH||ctx.sessionId!==body.sessionId||ctx.criteriaKey!==body.bitContext.criteriaKey||ctx.expiresAt<=Date.now()||!(typeof recipient?.userId==='string'&&recipient.userId.length>0&&recipient.userId.length<=200))return null;
- return {...ctx,userId:recipient.userId};
+ const ctx=await storage.get('bit-context:'+body.bitContext.id);
+ if(!ctx||ctx.ownerHash!==env.WRITER_OWNER_HASH||ctx.sessionId!==body.sessionId||ctx.criteriaKey!==body.bitContext.criteriaKey||ctx.expiresAt<=Date.now()||!(typeof ctx.userId==='string'&&ctx.userId.length>0&&ctx.userId.length<=200))return null;
+ if(ctx.messageId&&body.submittedMessageId!==ctx.messageId)return null;
+ // Production contexts already reference a saved user turn. The execution
+ // request may add conversation context (for example, "continue that repair").
+ if(!ctx.messageId&&body.action==='assist'&&(typeof body.request!=='string'||await hash(body.request.trim())!==ctx.criteriaKey))return null;
+ return ctx;
 }
 export async function githubIteration(env,record,result,operation,index){
  if(!result?.ok||result.exists===false||!Number.isSafeInteger(index)||index<0||
@@ -47,18 +63,27 @@ export async function githubIteration(env,record,result,operation,index){
   tool=result.run?.status==='completed'&&result.run.conclusion==='success'?'github.workflow_checks':'github.read_repository';
  }
  if(!tool)return null;
- const receiptId='bb_'+await hash(JSON.stringify([env.WRITER_OWNER_HASH,record.requestId,tool,operation.repository,operation.path||null,result.commitSha||result.headSha||result.run?.headSha||result.sha||result.readme?.commitSha||null,result.run?.id||null,operation.query||null]));
+ const receiptId='bb_'+await hash(JSON.stringify([env.WRITER_OWNER_HASH,record.bitContext?.messageId||record.requestId,tool,operation.repository,operation.path||null,result.commitSha||result.headSha||result.run?.headSha||result.sha||result.readme?.commitSha||null,result.run?.id||null,operation.query||null]));
  const receipt={id:receiptId,tool,status:'complete'};
  const ctx=record.bitContext;
- if(!ctx||tool==='github.create_repository')return {receipt,bit:{status:'context_unavailable',amount:0}};
+ if(!ctx||!['github.read_file','github.read_repository','github.search','github.commit','github.workflow_checks'].includes(tool))return {receipt,bit:{status:'context_unavailable',amount:0}};
  const packet={version:1,source:'brain_direct_github_v1',asset:'BUBBLE_BIT',receiptId,userId:ctx.userId,
   sessionId:ctx.sessionId,criteriaKey:ctx.criteriaKey,contextId:ctx.id,tool,
   goal:ctx.goal,summary:tool+' completed for '+String(operation.repository||'GitHub'),
-  repository:operation.repository||null,requestId:record.requestId,
+  repository:operation.repository||null,requestId:ctx.messageId||record.requestId,
   sourceSha:result.commitSha||result.headSha||result.run?.headSha||result.sha||null,
   path:typeof operation.path==='string'?operation.path.slice(0,300):null,
   resultStatus:result.status||'source_read',reusePermission:'private'};
  return {receipt,credit:packet,bit:{status:'pending',amount:0,receiptId}};
+}
+
+// The public archive lookup cannot manufacture an earning context. Resolve an
+// immutable, previously saved USER message in the authenticated owner/session.
+export async function captureSubmittedBitContext(storage,env,body){
+ if(!env.WORK_DB||!id(body?.sessionId)||!/^[a-f0-9-]{36}$/i.test(body.submittedMessageId||'')||body.walletToken===undefined)return null;
+ const message=await env.WORK_DB.prepare("SELECT m.id,m.text,m.at FROM bubbles_session_messages s JOIN bubbles_messages m ON m.owner=s.owner AND m.id=s.message_id WHERE s.owner=?1 AND s.session_id=?2 AND m.id=?3 AND m.role='user'").bind(env.WRITER_OWNER_HASH,body.sessionId,body.submittedMessageId).first();
+ if(!message||!Number.isSafeInteger(message.at)||message.at<Date.now()-30*60*1000||message.at>Date.now()+60000)return null;
+ return captureBitContext(storage,env,{sessionId:body.sessionId,query:message.text,messageId:message.id,submittedAt:message.at,...(body.walletToken!==undefined?{walletToken:body.walletToken}:{})});
 }
 export async function deliverBitCredit(env,iteration){
  const pending={status:'pending',amount:0,receiptId:iteration?.receipt?.id};
