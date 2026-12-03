@@ -101,6 +101,7 @@ test('wallet device token, rejected Brain proof and absent provider key never st
  try{
    const env={OPENAI_API_KEY:'NOT_A_REAL_KEY',BRAIN:{fetch:async()=>{brainReads++;return new Response('',{status:404})}}};
    assert.equal((await app.fetch(request(undefined,'sq_'+'a'.repeat(40)),env)).status,401);
+   assert.equal((await app.fetch(request(undefined,'sq_'+'a'.repeat(40)),{...env,BUBBLES_LIVE_OWNER_TOKEN:'sq_'+'a'.repeat(40)})).status,401);
    assert.equal(brainReads,0);
    assert.equal((await app.fetch(request(undefined,'rb_'+'a'.repeat(64)),env)).status,401);
    assert.equal(brainReads,1);
@@ -113,4 +114,60 @@ test('wallet source is never copied to GPT Live broker or browser storage',()=>{
  assert.match(frontend,/^.*Authorization.*/m);
  assert.doesNotMatch(frontend,/resolveDeviceToken|InfinityCloudWallet|sq_[A-Za-z0-9_-]/);
  assert.match(source,/r\[bd\]_/);
+});
+test('readiness is browser-readable only for trusted origin and rejects short owner secrets',async()=>{
+ const app=await load();
+ const health=origin=>new Request('https://bubbles-live.example/health',{headers:{Origin:origin}});
+ const good=await app.fetch(health('https://quantaphi.org'),configured);
+ assert.equal(good.headers.get('Access-Control-Allow-Origin'),'https://quantaphi.org');
+ assert.equal((await good.json()).configured,true);
+ const bad=await app.fetch(health('https://quantaphi.org'),{...configured,BUBBLES_LIVE_OWNER_TOKEN:'short'});
+ assert.equal((await bad.json()).configured,false);
+ const foreign=await app.fetch(health('https://evil.example'),configured);
+ assert.equal(foreign.headers.get('Access-Control-Allow-Origin'),null);
+ const brain=await app.fetch(health('https://quantaphi.org'),{OPENAI_API_KEY:'NOT_A_REAL_KEY',BRAIN:{fetch(){}}});
+ assert.equal((await brain.json()).configured,true);
+ const invalid=await app.fetch(health('https://quantaphi.org'),{OPENAI_API_KEY:'NOT_A_REAL_KEY',BRAIN:{fetch:true}});
+ assert.equal((await invalid.json()).configured,false);
+});
+test('unconfigured gateway never opens microphone and cancellation cannot revive startup',async()=>{
+ const vm=require('node:vm');
+ async function scenario(cancel, duringJson=false){
+  const nodes=new Map();
+  function node(id){if(!nodes.has(id))nodes.set(id,{value:id==='liveOwner'?'A'.repeat(40):'',handlers:{},addEventListener(k,fn){this.handlers[k]=fn},setAttribute(){},after(){}});return nodes.get(id)}
+  let captures=0,peers=0,resolveHealth;
+  const health=new Promise(resolve=>{resolveHealth=resolve});
+  const context={document:{getElementById:node,createElement:()=>node('mute')},window:{addEventListener(){}},
+   URL,AbortController,AbortSignal,setTimeout,clearTimeout,
+   fetch:()=>health,navigator:{mediaDevices:{getUserMedia(){captures++;throw Error('must not capture')}}},
+   RTCPeerConnection:class{constructor(){peers++}}};
+  vm.runInNewContext(frontend,context);
+  const pending=node('liveStart').handlers.click();
+  if(cancel&&!duringJson)node('liveStop').handlers.click();
+  resolveHealth({ok:true,json:async()=>{if(duringJson)node('liveStop').handlers.click();return {ok:true,configured:cancel}}});
+  await pending;
+  assert.equal(captures,0);assert.equal(peers,0);
+  assert.equal(node('liveStart').disabled,false);
+  if(!cancel)assert.match(node('liveStatus').textContent,/not configured/);
+ }
+ await scenario(false);await scenario(true);await scenario(true,true);
+});
+test('cancelling or rejecting pending Brain verification cannot start Live',async()=>{
+ const vm=require('node:vm');
+ for(const cancel of [true,false]){
+  const nodes=new Map();
+  function node(id){if(!nodes.has(id))nodes.set(id,{value:'',handlers:{},addEventListener(k,fn){this.handlers[k]=fn},setAttribute(){},after(){}});return nodes.get(id)}
+  let resolveOwner,rejectOwner,requests=0;
+  const ready=new Promise((resolve,reject)=>{resolveOwner=resolve;rejectOwner=reject});
+  const context={document:{getElementById:node,createElement:()=>node('mute')},
+   window:{addEventListener(){},QuantaBrainOwner:{ready}},URL,AbortController,AbortSignal,setTimeout,clearTimeout,
+   fetch(){requests++;throw Error('must not fetch')},navigator:{},RTCPeerConnection:class{constructor(){throw Error('must not capture')}}};
+  vm.runInNewContext(frontend,context);
+  const pending=node('liveStart').handlers.click();
+  if(cancel){node('liveStop').handlers.click();resolveOwner({Authorization:'Bearer '+'rb_'+'a'.repeat(64)})}
+  else rejectOwner(Error('verification unavailable'));
+  await pending;
+  assert.equal(requests,0);
+  assert.equal(node('liveStart').disabled,false);
+ }
 });

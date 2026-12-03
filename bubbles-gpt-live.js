@@ -86,11 +86,16 @@ function iceReady(peer){
  });
 }
 start.addEventListener("click",async()=>{
- if(pc)return;
+ if(pc||requestController)return;
+ const generation=++attempt;
+ requestController=new AbortController();
+ const signal=requestController.signal;
+ start.disabled=true;stop.disabled=false;cancel.disabled=false;show("Checking live voice connection…");
+ try{
  // The StarQuest wallet is converted to a short-lived owner session by the
  // existing Brain bridge. Never send the raw sq_ wallet device credential.
  const manual=secret.value.trim();
- let authorization=manual.length>=32?"Bearer "+manual:"";
+ let authorization=manual.length>=32&&!manual.startsWith("sq_")?"Bearer "+manual:"";
  if(!authorization&&window.QuantaBrainOwner?.ready){
    let timeout;
    try{
@@ -100,12 +105,19 @@ start.addEventListener("click",async()=>{
      if(/^Bearer r[bd]_[a-f0-9]{64}$/.test(candidate))authorization=candidate;
    }finally{clearTimeout(timeout)}
  }
- if(!authorization){show("Verify your StarQuest wallet in Robot Brain first, or use a separate owner authorization. No paid call started.");return;}
- const generation=++attempt;
- requestController=new AbortController();
- const signal=requestController.signal;
- start.disabled=true;stop.disabled=false;cancel.disabled=false;show("Requesting microphone permission…");
- try{
+ if(generation!==attempt)return;
+ if(!authorization)throw Error("Verify your StarQuest wallet in Robot Brain first, or use a separate owner authorization. No paid call started.");
+   const health=await fetch(new URL('/health',gateway),{
+     signal:AbortSignal.any([signal,AbortSignal.timeout(10000)]),cache:'no-store'
+   });
+   if(generation!==attempt)return;
+   if(!health.ok)throw Error('Live voice gateway is unavailable. Microphone remains off.');
+   let availability;
+   try{availability=await health.json()}catch{throw Error('Live voice gateway returned an invalid readiness response. Microphone remains off.')}
+   if(generation!==attempt)return;
+   if(availability.ok!==true||availability.configured!==true)
+     throw Error('Live voice is not configured on the gateway. Microphone remains off.');
+   show("Requesting microphone permission…");
    pc=new RTCPeerConnection();
    const peer=pc;
    peer.addEventListener("connectionstatechange",()=>{
@@ -137,7 +149,7 @@ start.addEventListener("click",async()=>{
    if(generation!==attempt)return;
    show("Establishing genuine GPT-Live session…");
    const response=await fetch(gateway,{
-     signal,method:"POST",headers:{"Content-Type":"application/json","Authorization":authorization},
+     signal:AbortSignal.any([signal,AbortSignal.timeout(25000)]),method:"POST",headers:{"Content-Type":"application/json","Authorization":authorization},
      body:JSON.stringify({sdp:pc.localDescription.sdp})
    });
    // Never store or log the secret, not even in localStorage.
