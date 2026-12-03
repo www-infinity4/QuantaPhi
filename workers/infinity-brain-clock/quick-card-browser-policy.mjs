@@ -7,7 +7,7 @@ export const CARD_SITES=Object.freeze({
  ...Object.fromEntries(INFINITY_ACCEPTED_BRANDS.map(card=>[card.id,Object.freeze({
   name:card.name,start:card.official,host:new URL(card.official).hostname,kind:'durable',
   mappings:card.sourceStatus==='observed'?card.actions:[],scope:card.name
- })])),
+  })])),
  levis:{name:"Levi's",start:'https://www.levi.com/US/en_US/',host:'www.levi.com',kind:'shop'},
  ebay:{name:'eBay',start:'https://www.ebay.com/',host:'www.ebay.com',kind:'shop'},
  walmart:{name:'Walmart',start:'https://www.walmart.com/',host:'www.walmart.com',kind:'shop'},
@@ -28,6 +28,10 @@ const allowed=Object.freeze({
  media:['inspect','search'],
  information:['inspect']
 });
+export function cardActionIds(cardId){
+ const card=typeof cardId==='string'&&Object.hasOwn(CARD_SITES,cardId)?CARD_SITES[cardId]:null;
+ return card?(card.kind==='durable'?card.mappings.map(x=>x.id):[...allowed[card.kind]]):[];
+}
 const maxSearch=180;
 export function planCardBrowserAction(args){
  if(!args||typeof args!=='object'||Array.isArray(args))throw Error('invalid_action');

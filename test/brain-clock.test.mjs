@@ -44,8 +44,35 @@ const colorHandoffSource=(await fs.readFile(new URL('../workers/infinity-brain-c
 const colorHandoffUrl='data:text/javascript;base64,'+Buffer.from(colorHandoffSource).toString('base64');
 const assignedJobScopeUrl='data:text/javascript;base64,'+Buffer.from(await fs.readFile(new URL('../workers/infinity-brain-clock/assigned-job-scope.mjs',import.meta.url))).toString('base64');
 const ownerAuditDraftUrl='data:text/javascript;base64,'+Buffer.from((await fs.readFile(new URL('../workers/infinity-brain-clock/owner-audit-draft.mjs',import.meta.url),'utf8')).replace('./conversation-work-audit.mjs',new URL('../workers/infinity-brain-clock/conversation-work-audit.mjs',import.meta.url).href)).toString('base64');
-const source=(await fs.readFile(new URL('../workers/infinity-brain-clock/worker.js',import.meta.url),'utf8')).replace("./github-read-transport.mjs",new URL("../workers/infinity-brain-clock/github-read-transport.mjs",import.meta.url).href).replace("./continuity-snapshot.mjs",new URL("../workers/infinity-brain-clock/continuity-snapshot.mjs",import.meta.url).href).replace("./color-core.mjs",colorCoreUrl).replace("./color-handoff.mjs",colorHandoffUrl).replace("./assigned-job-scope.mjs",assignedJobScopeUrl).replace("./technical-handoff.mjs",handoffUrl).replace('./source-review.mjs',sourceReviewUrl).replace("./phone-tool.mjs",phoneUrl).replace("./conversation-memory.mjs",conversationUrl).replace('./owner-audit-draft.mjs',ownerAuditDraftUrl).replace("./red-sectors.mjs",redUrl).replace("./alarm-retry.mjs",alarmUrl).replace("./owner-task-clock.mjs",clockUrl).replace("./autopilot-triage.mjs",autopilotUrl).replace("./agent-skills.mjs",agentSkillsUrl).replace("./runner-request.mjs",runnerRequestUrl).replace("import { DurableObject } from 'cloudflare:workers';","class DurableObject { constructor() {} }").replace("./runner-auth.mjs",authUrl).replace("./preview-contract.mjs",previewUrl).replace('./job-quant.mjs',quantUrl).replace('./bot-work-policy.mjs',policyUrl).replace('./brain-rag-memory.mjs',episodicUrl).replace('./evidence-store.mjs',evidenceUrl).replace('./evidence-db.mjs',evidenceDbUrl).replace('./queue-order.mjs',queueUrl).replace('./ticket-selector.mjs',selectorUrl).replace('./runner-candidate-page.mjs',new URL('../workers/infinity-brain-clock/runner-candidate-page.mjs',import.meta.url).href).replace('./runner-claim-idle.mjs',runnerIdleUrl).replace('./deferred-recovery.mjs',recoveryUrl).replace('./ticket-status.mjs',ticketStatusUrl).replace('./arbitration-evidence.mjs',arbitrationUrl).replace('../bubbles-tools/resonance.mjs',resonanceUrl);
-const {default:brainWorker,BrainClock,validateInstruction,readRunnerBody,ownerTickets}=await import('data:text/javascript;base64,'+Buffer.from(source.replace('./runner-progress.mjs',new URL('../workers/infinity-brain-clock/runner-progress.mjs',import.meta.url).href).replace('./quick-card-browser.mjs',new URL('../workers/infinity-brain-clock/quick-card-browser.mjs',import.meta.url).href).replace('./direct-github.mjs',directGithubUrl).replace('./github-credential.mjs',credentialUrl).replace('./cloudflare-token-broker.mjs',cloudflareBrokerUrl).replace('./cloudflare-oauth-bootstrap.mjs',cloudflareBootstrapUrl).replace('./merge-receipt.mjs',mergeUrl)).toString('base64'));
+const integraXUrl='data:text/javascript;base64,'+Buffer.from(await fs.readFile(new URL('../workers/infinity-brain-clock/integra-x.mjs',import.meta.url))).toString('base64');
+const providerBrowserUrl='data:text/javascript;base64,'+Buffer.from(await fs.readFile(new URL('../workers/infinity-brain-clock/provider-browser.mjs',import.meta.url))).toString('base64');
+const quickCardPolicySource=(await fs.readFile(new URL('../workers/infinity-brain-clock/quick-card-browser-policy.mjs',import.meta.url),'utf8'))
+ .replace('../../infinity-accepted-catalog.mjs',new URL('../infinity-accepted-catalog.mjs',import.meta.url).href);
+const quickCardPolicyUrl='data:text/javascript;base64,'+Buffer.from(quickCardPolicySource).toString('base64');
+const quickCardBrowserUrl='data:text/javascript;base64,'+Buffer.from((await fs.readFile(new URL('../workers/infinity-brain-clock/quick-card-browser.mjs',import.meta.url),'utf8')).replace('./quick-card-browser-policy.mjs',quickCardPolicyUrl)).toString('base64');
+const source=(await fs.readFile(new URL('../workers/infinity-brain-clock/worker.js',import.meta.url),'utf8'))
+ .replace("./github-read-transport.mjs",new URL("../workers/infinity-brain-clock/github-read-transport.mjs",import.meta.url).href)
+ .replace("./continuity-snapshot.mjs",new URL("../workers/infinity-brain-clock/continuity-snapshot.mjs",import.meta.url).href)
+ .replace("./color-core.mjs",colorCoreUrl).replace("./color-handoff.mjs",colorHandoffUrl)
+ .replace("./assigned-job-scope.mjs",assignedJobScopeUrl).replace("./technical-handoff.mjs",handoffUrl)
+ .replace('./source-review.mjs',sourceReviewUrl).replace("./phone-tool.mjs",phoneUrl)
+ .replace("./conversation-memory.mjs",conversationUrl).replace('./owner-audit-draft.mjs',ownerAuditDraftUrl)
+ .replace("./red-sectors.mjs",redUrl).replace("./alarm-retry.mjs",alarmUrl)
+ .replace("./owner-task-clock.mjs",clockUrl).replace("./autopilot-triage.mjs",autopilotUrl)
+ .replace("./agent-skills.mjs",agentSkillsUrl).replace("./runner-request.mjs",runnerRequestUrl)
+ .replace("import { DurableObject } from 'cloudflare:workers';","class DurableObject { constructor() {} }")
+ .replace("./runner-auth.mjs",authUrl).replace("./preview-contract.mjs",previewUrl)
+ .replace('./job-quant.mjs',quantUrl).replace('./bot-work-policy.mjs',policyUrl)
+ .replace('./brain-rag-memory.mjs',episodicUrl).replace('./evidence-store.mjs',evidenceUrl)
+ .replace('./evidence-db.mjs',evidenceDbUrl).replace('./queue-order.mjs',queueUrl)
+ .replace('./ticket-selector.mjs',selectorUrl)
+ .replace('./runner-candidate-page.mjs',new URL('../workers/infinity-brain-clock/runner-candidate-page.mjs',import.meta.url).href)
+ .replace('./runner-progress.mjs',new URL('../workers/infinity-brain-clock/runner-progress.mjs',import.meta.url).href)
+ .replace('./runner-claim-idle.mjs',runnerIdleUrl).replace('./deferred-recovery.mjs',recoveryUrl)
+ .replace('./ticket-status.mjs',ticketStatusUrl).replace('./arbitration-evidence.mjs',arbitrationUrl)
+ .replace('./integra-x.mjs',integraXUrl).replace('./provider-browser.mjs',providerBrowserUrl)
+ .replace('./quick-card-browser.mjs',quickCardBrowserUrl).replace('../bubbles-tools/resonance.mjs',resonanceUrl);
+const {default:brainWorker,BrainClock,validateInstruction,readRunnerBody,ownerTickets}=await import('data:text/javascript;base64,'+Buffer.from(source.replace('./direct-github.mjs',directGithubUrl).replace('./github-credential.mjs',credentialUrl).replace('./cloudflare-token-broker.mjs',cloudflareBrokerUrl).replace('./cloudflare-oauth-bootstrap.mjs',cloudflareBootstrapUrl).replace('./merge-receipt.mjs',mergeUrl)).toString('base64'));
 
 async function withQuotaRunnerIdentity(callback){
  const priorFetch=globalThis.fetch;
@@ -431,6 +458,31 @@ test('quick-card browser HTTP route denies guests and wrong origins before forwa
  const good=await brainWorker.fetch(request('Bearer '+owner),env);assert.equal(good.status,200);assert.equal(forwarded,1);
  const huge=await brainWorker.fetch(request('Bearer '+owner,'https://quantaphi.org',' '.repeat(2500)),env);
  assert.equal(huge.status,413);assert.equal(forwarded,1);
+});
+test('owner provider-browser and Integra routes enforce origin, JSON and bounded bodies before forwarding',async()=>{
+ const owner='synthetic-browser-owner',hash=Buffer.from(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(owner))).toString('hex');
+ const forwarded=[];
+ const env={WRITER_OWNER_HASH:hash,CLOCK:{idFromName:()=>1,get:()=>({fetch:async(url,init)=>{
+  forwarded.push({url,body:init.body});
+  return Response.json({ok:true});
+ }})}};
+ for(const [path,internal,max] of [
+  ['/work/provider-browser','https://clock.internal/provider-browser',2500],
+  ['/work/integra-x','https://clock.internal/integra-x',3000]
+ ]){
+  const request=(auth='',origin='https://quantaphi.org',type='application/json',body='{"action":"capabilities"}')=>
+   new Request('https://brain.test'+path,{method:'POST',headers:{Origin:origin,Authorization:auth,'Content-Type':type},body});
+  assert.equal((await brainWorker.fetch(request(),env)).status,401);
+  assert.equal((await brainWorker.fetch(request('Bearer '+owner,'https://evil.example'),env)).status,403);
+  assert.equal((await brainWorker.fetch(request('Bearer '+owner,'https://quantaphi.org','text/plain'),env)).status,415);
+  assert.equal((await brainWorker.fetch(request('Bearer '+owner,'https://quantaphi.org','application/json',' '.repeat(max+1)),env)).status,413);
+  assert.equal(forwarded.length,0);
+  assert.equal((await brainWorker.fetch(request('Bearer '+owner),env)).status,200);
+  assert.equal(forwarded.length,1);
+  assert.equal(forwarded[0].url,internal);
+  assert.deepEqual(JSON.parse(forwarded[0].body),{action:'capabilities'});
+  forwarded.length=0;
+ }
 });
 function testStorage(memory, overrides={}) {
  let transactions=Promise.resolve();

@@ -1,4 +1,5 @@
 import {createCardArtwork,mountCardTools} from './quanta-card-experience.mjs?v=20261102-cardimages1';
+import {mountProviderActions,officialProviderUrl} from './provider-quick-cards.mjs';
 import {findDiscovery} from './quanta-feed-catalog.mjs';
 import {mountOfficialViewer} from './quanta-official-viewer.mjs';
 import {mountAvatarAiCard} from './avatar-ai-card.mjs';
@@ -29,10 +30,13 @@ export const QUICK_CARD_SOURCES=Object.freeze([
  source('avatar-ai','Avatar AI','AI · Personal context','Carry your Avatar AI prompt into ChatGPT','https://chatgpt.com/','https://chatgpt.com/','Help the visitor copy or drag a reusable starter prompt into their own ChatGPT account, where only authorized memories and connected sources can be used.','Public suggestion, not account sync, automatic chat scanning, an autonomous agent, or a paid subscription. The visitor chooses when to paste and send.'),
  source('gemini','Google Gemini','AI · Planning','Ask Gemini first through Bubbles','https://gemini.google.com/','https://gemini.google.com/','Gemini offers the first research/engineering plan. Independently check model advice before acting.','Use the real Gemini API only with verified Bubbles owner access, or continue in the official Gemini app.'),
  source('claude','Anthropic Claude','AI · Review','Review the Gemini plan with Claude','https://claude.ai/','https://claude.ai/','Claude independently reviews proposed changes, tests and possible hazards; no generated text is execution authorization.','The card can ask Bubbles for an authenticated Anthropic API response, if configured; otherwise use the official Claude interface.'),
+ source('microsoft-copilot','Microsoft Copilot','AI · Assistant','Open your Microsoft Copilot workspace','https://copilot.microsoft.com/','https://copilot.microsoft.com/','Work directly in the official Microsoft Copilot site with your own Microsoft account.','The original provider handles sign-in, history and service access; no shared account.'),
+ source('ibm-watsonx','IBM watsonx','AI · Enterprise','Explore IBM watsonx','https://www.ibm.com/watsonx','https://www.ibm.com/watsonx','Explore IBM watsonx offerings and authorized AI features.','IBM services have their own plan, access and sign-in conditions.'),
+ source('levis',"Levi’s",'Shopping','Find Levi’s clothing and checkout securely','https://www.levi.com/US/en_US/','https://www.levi.com/US/en_US/','Discover clothing through the original Levi’s site with genuine prices and merchandise.','Payment and orders remain in the real merchant checkout; no card numbers enter QuantaPhi.'),
  source('copilot','GitHub Copilot','AI · Coding','Review work with GitHub Copilot','https://github.com/copilot','https://github.com/copilot/agents','GitHub Copilot cloud agent can work on appropriately enabled repositories through approved GitHub issues and PRs.','Open the official GitHub Copilot interface. This card does not inherit private repository permissions or claim a direct Copilot chat API.'), 
  source('microsoft-ai-builder','Microsoft AI · Bubbles Builder','AI · Engineering','Build from your Microsoft AI examples','https://github.com/microsoft/AI','https://github.com/www-infinity4/AI3','Use the owner Microsoft AI example fork as read-only reference. Keep the same job in QuantaPhi #1912 and route authorized changes through the existing signed Moltnook runner, persistent checkpoint, exact-head tests and independent review.','This fork contains samples, not an installed Microsoft Agent Framework. No automatic publishing, no paid API, no inherited GitHub login and no independent writer permissions.',{secondUrl:'https://github.com/www-infinity4/AI3',secondLabel:'Your Microsoft AI fork'}),
  source('x','X / Grok','Social','Trends, posts and Grok','https://x.com/','https://x.com/explore','Explore verified public X posts, native embeds and the separate Grok product only when allowed.','Open the X Explore interface. Post streams and Grok need supported provider authorization.',{secondUrl:'https://x.com/i/grok',secondLabel:'Open Grok'}),
- source('reddit','Reddit','Community','Popular communities and discussions','https://www.reddit.com/','https://www.reddit.com/r/popular/','Find relevant communities and explain posts only from explicitly permitted Reddit sources.','Open Reddit popular. Commercial reuse and embedding require provider permission; no unlicensed card feed.',{extraControls:[{label:'Open Reddit',href:'https://www.reddit.com/',icon:'link'}]}), 
+ source('reddit','Reddit','Community','Popular communities and discussions','https://www.reddit.com/','https://www.reddit.com/r/popular/','Find relevant communities and explain posts only from explicitly permitted Reddit sources.','Open Reddit popular. Commercial reuse and embedding require provider permission; no unlicensed card feed.',{extraControls:[{label:'Open Reddit',href:'https://www.reddit.com/',icon:'link'}]}),
  source('tiktok','TikTok','Video','Discover popular short videos','https://www.tiktok.com/','https://www.tiktok.com/explore','Curate original creators with verified post URLs and approved TikTok Embed Player.','Open TikTok Explore. A real player reel needs actual authorized post IDs and player use; no fabricated trends.'), 
  source('whatsapp','WhatsApp','Messaging','Open your WhatsApp conversations','https://www.whatsapp.com/','https://web.whatsapp.com/','Help draft a message for the visitor. Never read contacts, send a message or reveal a conversation without per-action consent and an authorized integration.','Open the official WhatsApp Web client. Private messages cannot be embedded or accessed by QuantaPhi.',{secondUrl:'https://www.whatsapp.com/business/',secondLabel:'Business messaging information'}),
  source('bing','Bing','Search','Search the web','https://www.bing.com/','https://www.bing.com/search','Assist with query formulation, source checking and comparison, not fabricated Bing results.','Submit a real Bing query with a dedicated search bar.',{searchParameter:'q'}),
@@ -71,7 +75,8 @@ export const ACTIVE_SOURCE_CARDS=Object.freeze([
 export const PUBLIC_SOURCE_IDS=Object.freeze([
  'google','bing','youtube','reddit','x','tiktok','starmaker','fox-one','fox-one-live-news',
  'cnn','fox-news','yahoo-news','tv-guide','facebook','instagram','whatsapp',
- 'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
+ 'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-copilot','ibm-watsonx','levis',
+ 'microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
  ...CREATOR_SOURCES.map(c=>c.id),
  ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
  ...JULIE_DERU_SOURCES.map(c=>c.id),
@@ -284,14 +289,15 @@ function starterCard(card){
  if(card.id==='chatgpt')mountOfficialViewer(item,card.id);
  if(card.id==='avatar-ai')mountAvatarAiCard(item);
  askAiTools(item,card);
+ if(officialProviderUrl(card.id))mountProviderActions(item,card);
  // Search cards are already complete with their own actual search fields.
  if(!['google','bing'].includes(card.id)){
   const actions=el('div','iqc-actions');
-  actions.append(link(card.id==='avatar-ai'?'Open ChatGPT · prompt destination':'Official '+card.name+' website',card.official));
+  if(!officialProviderUrl(card.id))actions.append(link(card.id==='avatar-ai'?'Open ChatGPT · prompt destination':'Official '+card.name+' website',card.official));
   if(card.id==='microsoft-ai-builder'){
    const open=link('Build with Bubbles','/source-quick-card.html?card=microsoft-ai-builder','iqc-primary');open.target='_self';
    actions.append(open,link('Your Microsoft AI fork',card.secondUrl));
-  }if(card.id==='starmaker'){const demo=link('Try & embed the mini card','/starmaker-embed.html','iqc-primary');demo.target='_self';actions.append(demo)}item.append(actions);
+  }if(card.id==='starmaker'){const demo=link('Try & embed the mini card','/starmaker-embed.html','iqc-primary');demo.target='_self';actions.append(demo)}if(actions.children.length)item.append(actions);
  }
  return item;
 }
@@ -326,7 +332,8 @@ function mountDetail(){
  if(card.id==='chatgpt')mountOfficialViewer(host,card.id);
  if(card.id==='avatar-ai')mountAvatarAiCard(host);
  askAiTools(host,card);
- const actions=el('div','iqc-actions');if(card.id==='starmaker'){const studio=link('Search songs + record your voice in QuantaPhi ↗','/studio/','iqc-primary');studio.target='_self';actions.append(studio);const mini=link('Try portable interactive card ↗','/starmaker-embed.html','iqc-primary');mini.target='_self';actions.append(mini)}actions.append(link(card.id==='avatar-ai'?'Open ChatGPT · prompt destination':'Visit original '+card.name+' ↗',card.official));if(card.secondUrl)actions.append(link(card.secondLabel||'Another official service ↗',card.secondUrl));host.append(actions);
+ if(officialProviderUrl(card.id))mountProviderActions(host,card);
+ const actions=el('div','iqc-actions');if(card.id==='starmaker'){const studio=link('Search songs + record your voice in QuantaPhi ↗','/studio/','iqc-primary');studio.target='_self';actions.append(studio);const mini=link('Try portable interactive card ↗','/starmaker-embed.html','iqc-primary');mini.target='_self';actions.append(mini)}if(!officialProviderUrl(card.id))actions.append(link(card.id==='avatar-ai'?'Open ChatGPT · prompt destination':'Visit original '+card.name+' ↗',card.official));if(card.secondUrl)actions.append(link(card.secondLabel||'Another official service ↗',card.secondUrl));host.append(actions);
  const about=el('section','iqc-feature');
  if(card.id==='avatar-ai'){
   about.append(el('h3','','Start your partial Avatar AI in ChatGPT'),
@@ -337,6 +344,7 @@ function mountDetail(){
   installBubble(card);
  }
  host.append(about);
+
 }
 if(typeof document!=='undefined'){
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{mountShelf();mountDetail()},{once:true});

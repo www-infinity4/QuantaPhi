@@ -1,4 +1,4 @@
-import {CARD_SITES,planCardBrowserAction,cardActionGoal,cardCheckoutHandoff} from './quick-card-browser-policy.mjs';
+import {CARD_SITES,planCardBrowserAction,cardActionGoal,cardCheckoutHandoff,cardActionIds} from './quick-card-browser-policy.mjs';
 
 // This handler lives in the private owner Durable Object. Public cards never
 // inherit a shared TinyFish browser profile; future user profiles require a
@@ -136,7 +136,7 @@ export async function handleQuickCardBrowser(storage,env,body,fetcher=fetch,now=
    browserNavigationConfigured:directConfigured(env)&&profileConfigured(env),
    publicBrandReads:true,
    supported:Object.entries(CARD_SITES).map(([id,info])=>({id,name:info.name,kind:info.kind,
-    actions:info.kind==='durable'?info.mappings.map(x=>x.id):[]})),
+    actions:cardActionIds(id)})),
    note:'Source reads use the private coordinator TinyFish broker when available. This is not proof of authenticated navigation, provider login, or checkout.'});
  if(body.action==='checkout'){
   return success({handoff:cardCheckoutHandoff(body.cardId,body.productUrl),

@@ -7,6 +7,14 @@ export const CARD_ACTIONS=Object.freeze({levis:['products','compare','availabili
  ebay:['products','compare','availability','search','inspect'],walmart:['products','compare','availability','search','inspect'],
  google:['search','inspect'],bing:['search','inspect'],gemini:['inspect'],claude:['inspect'],copilot:['inspect'],
  'microsoft-copilot':['inspect'],'ibm-watsonx':['inspect'],starmaker:['search','inspect'],'levis-affiliate':['inspect']});
+const CARD_STARTS=Object.freeze({
+ levis:'https://www.levi.com/US/en_US/',ebay:'https://www.ebay.com/',walmart:'https://www.walmart.com/',
+ google:'https://www.google.com/',bing:'https://www.bing.com/',gemini:'https://gemini.google.com/',
+ claude:'https://claude.ai/',copilot:'https://github.com/copilot',
+ 'microsoft-copilot':'https://copilot.microsoft.com/','ibm-watsonx':'https://www.ibm.com/watsonx',
+ starmaker:'https://www.starmakerstudios.com/en/songs',
+ 'levis-affiliate':'https://www.levi.com/US/en_US/features/affiliate-program'
+});
 export function cardActionsFor(id){
  const brand=acceptedBrand(id);
  return brand?(brand.sourceStatus==='observed'?brand.actions.map(x=>x.id):[]):
@@ -75,25 +83,31 @@ async function ownerHeaders(){
  finally{clearTimeout(timer)}
 }
 function safeResultUrl(url,card){
- try{const u=new URL(url),hosts=new Set([new URL(card.official).hostname,...card.actions.map(x=>new URL(x.url).hostname)]);
+ try{const u=new URL(url),hosts=new Set([new URL(card.official).hostname,...(card.actions||[]).map(x=>new URL(x.url).hostname)]);
   return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&hosts.has(u.hostname)?u.href:null;
  }catch{return null}
 }
 export function mountQuickCardTinyfishTools(host,card){
- const trusted=acceptedBrand(card?.id);if(!host||!trusted||trusted.official!==card.official)return;
+ const brand=acceptedBrand(card?.id);
+ const fallback=Object.hasOwn(CARD_ACTIONS,card?.id)&&CARD_STARTS[card.id]===card.official
+  ?{official:card.official,sourceStatus:'observed',actions:CARD_ACTIONS[card.id].map(id=>({id,label:id,url:CARD_STARTS[card.id]}))}
+  :null;
+ const trusted=brand||fallback;
+ if(!host||!trusted||trusted.official!==card.official)return;
+ const actionSpecs=trusted.sourceStatus==='observed'?trusted.actions:[];
  const box=node('section',undefined,'iac-browser'),links=node('div',undefined,'iac-website-actions');
  box.setAttribute('aria-label',card.name+' website actions');
- for(const action of trusted.actions){
+ for(const action of actionSpecs){
   const link=node('a',action.label+' ↗','iac-web-action');link.href=action.url;link.target='_blank';link.rel='noopener noreferrer';
   link.dataset.websiteAction=action.id;link.setAttribute('aria-label',action.label+' on '+card.name);links.append(link);
  }
  box.append(links);
- if(trusted.sourceStatus!=='observed'||!trusted.actions.length){
+ if(trusted.sourceStatus!=='observed'||!actionSpecs.length){
   box.append(node('p','Website action links are being checked. You can visit the official website below.','iac-status'));
   host.append(box);return {box};
  }
  const assist=node('details',undefined,'iac-assist'),summary=node('summary','Read public website with TinyFish · Bubbles owner');
- const actions=node('div',undefined,'iac-website-actions');
+ const browserActions=node('div',undefined,'iac-website-actions');
  const status=node('p','Choose an action to request a website read.','iac-status');status.setAttribute('role','status');
  const result=node('div',undefined,'iac-results'),check=node('button','Check results','iac-check');check.type='button';check.hidden=true;
  const signin=node('a','Open Bubbles to sign in');signin.href='/bubbles.html';signin.hidden=true;
@@ -112,7 +126,7 @@ export function mountQuickCardTinyfishTools(host,card){
    const row=node('div',undefined,'iac-result');row.append(node('strong',String(item.name||'Source result')));
    if(item.price)row.append(node('span',String(item.price)+' · observed on source'));
    if(item.note)row.append(node('p',String(item.note)));
-   const href=safeResultUrl(item.url,card);
+   const href=safeResultUrl(item.url,trusted);
    if(href){const a=node('a','Open original result ↗');a.href=href;a.target='_blank';a.rel='noopener noreferrer';row.append(a)}
    result.append(row);
   }
@@ -127,7 +141,7 @@ export function mountQuickCardTinyfishTools(host,card){
   if(session.job?.state==='dispatch_uncertain')status.textContent=browserStatus(session.job);
   refresh();
  }
- for(const action of trusted.actions){
+ for(const action of actionSpecs){
   const button=node('button',action.label,'iac-web-action');button.type='button';button.dataset.websiteAction=action.id;
   button.dataset.websiteDestination=action.url;button.setAttribute('aria-label',action.label+' on '+card.name);
   button.addEventListener('click',async()=>{
@@ -143,10 +157,10 @@ export function mountQuickCardTinyfishTools(host,card){
     await session.start(action.id);render();
    }catch(error){explain(error)}
    finally{refresh()}
-  });buttons.push(button);actions.append(button);
+  });buttons.push(button);browserActions.append(button);
  }
  check.addEventListener('click',async()=>{
   try{const work=session.check();refresh();await work;render()}catch(error){explain(error)}finally{refresh()}
  });
- assist.append(summary,actions,status,signin,check,result);box.append(assist);host.append(box);return {session,box};
+ assist.append(summary,browserActions,status,signin,check,result);box.append(assist);host.append(box);return {session,box};
 }

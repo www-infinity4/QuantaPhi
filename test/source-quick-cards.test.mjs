@@ -15,9 +15,9 @@ const detail=readFileSync(new URL('../source-quick-card.html',import.meta.url),'
 const launcher=readFileSync(new URL('../source-quick-cards.mjs',import.meta.url),'utf8');
 const deck=readFileSync(new URL('../oracle-card-deck.js',import.meta.url),'utf8');
 const tools=readFileSync(new URL('../quanta-card-experience.mjs',import.meta.url),'utf8');
-test('all twenty-four provider quick cards exist, have unique IDs and real HTTPS original links',()=>{
- assert.equal(QUICK_CARD_SOURCES.length,24);
- assert.equal(new Set(QUICK_CARD_SOURCES.map(c=>c.id)).size,24);
+test('all twenty-seven provider quick cards exist, have unique IDs and real HTTPS original links',()=>{
+ assert.equal(QUICK_CARD_SOURCES.length,27);
+ assert.equal(new Set(QUICK_CARD_SOURCES.map(c=>c.id)).size,27);
  for(const card of QUICK_CARD_SOURCES){
   assert.ok(validSourceCard(card),card.id);
   assert.equal(findSourceCard(card.id),card);
@@ -27,7 +27,7 @@ test('all twenty-four provider quick cards exist, have unique IDs and real HTTPS
  }
  assert.equal(findSourceCard('not-registered'),null);
  assert.deepEqual(QUICK_CARD_SOURCES.map(p=>p.id),
- ['google','youtube','facebook','instagram','chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','x','reddit','tiktok','whatsapp','bing','yahoo-news','cnn','fox-one','fox-one-live-news','fox-news','tv-guide','starmaker','harley-davidson','indian-motorcycle']);
+ ['google','youtube','facebook','instagram','chatgpt','avatar-ai','gemini','claude','microsoft-copilot','ibm-watsonx','levis','copilot','microsoft-ai-builder','x','reddit','tiktok','whatsapp','bing','yahoo-news','cnn','fox-one','fox-one-live-news','fox-news','tv-guide','starmaker','harley-davidson','indian-motorcycle']);
 });
 test('Google and Bing start real engine requests inside the Infinity Viewer',()=>{
  for(const id of ['google','bing']){
@@ -123,7 +123,8 @@ test('functional source cards enter Public while link-only integrations remain s
  assert.deepEqual(PUBLIC_SOURCE_IDS,[
   'google','bing','youtube','reddit','x','tiktok','starmaker','fox-one','fox-one-live-news',
   'cnn','fox-news','yahoo-news','tv-guide','facebook','instagram','whatsapp',
-  'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
+  'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-copilot','ibm-watsonx','levis',
+  'microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
   ...CREATOR_SOURCES.map(c=>c.id),
   ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
   ...JULIE_DERU_SOURCES.map(c=>c.id),
@@ -131,11 +132,11 @@ test('functional source cards enter Public while link-only integrations remain s
   LANDING_AUTISM_SOURCE.id,
   AGORA_SOU_MAE_SOURCE.id,
  AUTISM_OUT_LOUD_SOURCE.id,
-  ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
-  FAMILY_TV_SOURCE.id,
-  MILK_MAMAS_SOURCE.id
+ ...REVIEWED_OWNER_VIDEO_CARDS.map(c=>c.id),
+ FAMILY_TV_SOURCE.id,
+ MILK_MAMAS_SOURCE.id
  ]);
- assert.equal(PUBLIC_SOURCE_IDS.length,31+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length);
+ assert.equal(PUBLIC_SOURCE_IDS.length,34+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length);
  assert.equal(isPublicSourceCard(findSourceCard('chatgpt')),true);
  for(const card of QUICK_CARD_SOURCES)assert.equal(isPublicSourceCard(card),PUBLIC_SOURCE_IDS.includes(card.id));
  assert.match(launcher,/ACTIVE_SOURCE_CARDS\.filter\(isPublicSourceCard\)/);
