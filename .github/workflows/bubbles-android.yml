@@ -4,6 +4,9 @@ on:
     paths:
       - 'android/bubbles-overlay/**'
       - 'bubbles-native-chat.css'
+      - 'bubbles-ai.js'
+      - 'test/bubbles-original-termux.test.cjs'
+      - 'test/bubbles-legacy-termux-probe.test.cjs'
       - 'test/bubbles-native-chat.browser.cjs'
       - 'test/bubbles-image-options.test.mjs'
       - 'workers/bubbles-tools/**'
@@ -37,6 +40,9 @@ on:
     paths:
       - 'android/bubbles-overlay/**'
       - 'bubbles-native-chat.css'
+      - 'bubbles-ai.js'
+      - 'test/bubbles-original-termux.test.cjs'
+      - 'test/bubbles-legacy-termux-probe.test.cjs'
       - 'test/bubbles-native-chat.browser.cjs'
       - 'test/bubbles-image-options.test.mjs'
       - 'workers/bubbles-tools/**'
@@ -135,6 +141,11 @@ jobs:
       - name: Verify unified Bubbles photo and voice read-aloud contracts
         run: |
           node --check bubbles-ai.js
+          node --test test/bubbles-original-termux.test.cjs
+          node --test test/bubbles-legacy-termux-probe.test.cjs
+          mkdir -p /tmp/bubbles-termux
+          javac -d /tmp/bubbles-termux android/bubbles-overlay/app/src/main/java/org/quantaphi/bubbles/TermuxRequestState.java android/bubbles-overlay/checks/TermuxRequestStateCheck.java
+          java -cp /tmp/bubbles-termux org.quantaphi.bubbles.TermuxRequestStateCheck
           node --check workers/bubbles-tools/worker.mjs
           node --test test/bubbles-image-options.test.mjs
           node --test test/bubbles-live-screen.test.cjs test/bubbles-direct-github.test.mjs

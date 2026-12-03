@@ -49,6 +49,7 @@
         </service>
         <service android:name=".ScreenCaptureService" android:exported="false" android:foregroundServiceType="mediaProjection"/>
         <service android:name=".PhonePlaybackService" android:exported="false" android:foregroundServiceType="mediaProjection"/>
+        <receiver android:name=".TermuxResultReceiver" android:exported="false"/>
         <service android:name=".BubblesService" android:exported="false"
             android:foregroundServiceType="microphone"/>
         <service android:name=".BrainLearningService" android:exported="true"
@@ -58,4 +59,3 @@
         </service>
     </application>
 </manifest>
-
