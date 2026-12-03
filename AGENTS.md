@@ -25,3 +25,7 @@ numbered issue, a durable per-session checkpoint, evidence-backed dot color,
 progress estimate, sessions spent/remaining estimate, blocker and next action.
 Update the ticket after every work session. Do not erase unfinished work or
 close a ticket merely because CI passed; completion requires actual acceptance.
+
+## Quick Card and Quant AI jobs
+
+Before any new or repaired card, carousel rotation, sports update, search-control change, personalization, ShopPhi/AdPhi unit or cloud-browser integration: READ `docs/QUANT-AI-QUICK-CARD-AGENT-DIRECTIVES.md` and `production/quant-ai-quick-card-agent-directives.json` as well as `docs/UNIVERSAL-QUICK-CARD-CONTRACT.md`. Record `directives_loaded=true` only after reading the actual repository files. This requirement is source-only until the job runner is independently verified to load these files. Preserve existing sign-in, wallet, security hold and production release requirements. Do not assert that updating prompts makes source cards live.
