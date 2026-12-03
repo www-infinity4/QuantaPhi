@@ -4,6 +4,9 @@ on:
     paths:
       - 'index.html'
       - 'site-traffic.js'
+      - 'traffic-intelligence.html'
+      - 'traffic-intelligence-core.mjs'
+      - 'test/traffic-intelligence.test.mjs'
       - 'data/site-traffic.json'
       - 'data/site-traffic-lifetime.json'
       - 'workers/site-traffic/**'
@@ -26,4 +29,5 @@ jobs:
         run: |
           node --check site-traffic.js
           node --check workers/site-traffic/worker.mjs
-          node --test test/site-traffic.test.mjs test/site-traffic-cache.test.mjs
+          node --check traffic-intelligence-core.mjs
+          node --test test/site-traffic.test.mjs test/site-traffic-cache.test.mjs test/traffic-intelligence.test.mjs
