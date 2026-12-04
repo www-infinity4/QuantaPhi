@@ -3,7 +3,7 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T06:38:36.693258Z",
+  "checked_at": "2026-12-04T07:01:06.759849Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
@@ -12,7 +12,7 @@
       "published_at": "2026-12-04T06:00:00Z",
       "related_news_urls": [
         "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
-        "https://www.limapagi.id/en/adhoc-dispatch-season-two",
+        "https://cwibc.co.id/en/adhoc-confirms-dispatch-season-two",
         "https://noisypixel.net/dispatch-season-2-announced-script-teaser/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCPcddsANCMgYS6lURs7H0sxJmDVMsFh8iA7apcI6jq6Z_GtDhaiLeeiwFwS4",
@@ -26,11 +26,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCPcddsANCMgYS6lURs7H0sxJmDVMsFh8iA7apcI6jq6Z_GtDhaiLeeiwFwS4"
         },
         {
-          "url": "https://www.limapagi.id/en/adhoc-dispatch-season-two",
-          "title": "AdHoc Studio Confirms Dispatch Season 2 Development",
-          "publisher": "Limapagi",
+          "url": "https://cwibc.co.id/en/adhoc-confirms-dispatch-season-two",
+          "title": "AdHoc Confirms Dispatch Season 2 Development and Returning Star",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTe13l-m64wZaIKQeqfkOQEJ8Jz_XaFRAZnE21-CvcFDio0EpnKUSpjM-9IRYI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe-Xknvge7tba6M_exprEC9sOjOOxtCamrQk9iGs3AC4mOUY3r8adKF1c4evc"
         },
         {
           "url": "https://noisypixel.net/dispatch-season-2-announced-script-teaser/",
@@ -72,7 +72,7 @@
           "title": "NSA and Big Tech sound alarm over AI threat to encryption",
           "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz2dUva4kbM9anedb_K4BjARXnzBMQsYjm9OrAURqPt5HP7airCu8JmMg7Eq8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIbbKk5H28RxfB3anRjCC8WE9L84nQBecV1nu5Np6o-6xmwiysbcERMoT9uCc"
         }
       ]
     },
@@ -182,37 +182,107 @@
       ]
     },
     {
-      "query": "kings hockey",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T05:40:00Z",
+      "query": "prince harry meghan markle",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-04T05:20:00Z",
       "related_news_urls": [
-        "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-3rd/",
-        "https://demokratis.co.id/en/kings-december-history-milestones",
-        "https://suaragarut.id/en/kings-december-franchise-milestones"
+        "https://people.com/meghan-markle-family-photo-displayed-fireplace-new-video-12324706",
+        "https://www.eonline.com/news/1438605/meghan-markle-has-fireplace-photo-with-prince-harry-in-u-k-home",
+        "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-reveals-sweet-family-002947369.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI",
-      "image_credit": "MayorsManor.com - LA Kings News",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKfSvwvHUWWUO2o6bNAoN65nSG5FoAddfmXKXBZfYcZ2wEmGrA_n0Kv4TCR8",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-3rd/",
-          "title": "This Date in LA Kings History: December 3rd",
-          "publisher": "MayorsManor.com - LA Kings News",
+          "url": "https://people.com/meghan-markle-family-photo-displayed-fireplace-new-video-12324706",
+          "title": "Meghan Markle Reveals the Family Photo That’s Displayed on Her Fireplace in New Video",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKfSvwvHUWWUO2o6bNAoN65nSG5FoAddfmXKXBZfYcZ2wEmGrA_n0Kv4TCR8"
         },
         {
-          "url": "https://demokratis.co.id/en/kings-december-history-milestones",
-          "title": "LA Kings Recall Historic Records and Milestones From December",
-          "publisher": "Demokratis.co.id",
+          "url": "https://www.eonline.com/news/1438605/meghan-markle-has-fireplace-photo-with-prince-harry-in-u-k-home",
+          "title": "Meghan Markle Gives Peek Inside U.K. Home—Including Personal Photo She Keeps Above Fireplace",
+          "publisher": "E! News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcuPIY5sKkMuUgZi_yzU4vmQMaGbPCA6e6c08DE0mzz2gbBX8y7FE1wrbMeII"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSPOe4RKWg050WrkujQuTmE4sldRcR6NnkKk9f5q78ajahvfpF4ux6BPvbFnI"
         },
         {
-          "url": "https://suaragarut.id/en/kings-december-franchise-milestones",
-          "title": "LA Kings Recall Historic December Milestones and Records",
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-reveals-sweet-family-002947369.html",
+          "title": "Meghan Markle reveals sweet family photo sitting on her fireplace in new UK home with Prince Harry",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOqg_IsONhTVPCiUvPcZ9yum6NhQtuT2ZfdsQ66MiaoMFWGbEJiWfCQH5DzJo"
+        }
+      ]
+    },
+    {
+      "query": "ace bailey",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T05:10:00Z",
+      "related_news_urls": [
+        "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-brandin-podziemski-utah-jazz/1985011/",
+        "https://sports.ksl.com/nba/utah-jazz/utah-jazz-warriors-comeback/579323",
+        "https://utahjazz.com/news/utah-jazz-114-golden-state-warriors-110-key-takeaways"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4J3rDgxfB3zAdInL8grzQYnZiM2DjNy9jawS1Nz9sRVlCJ44lzrIg2OJS4iw",
+      "image_credit": "NBC Sports Bay Area & California",
+      "news": [
+        {
+          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-brandin-podziemski-utah-jazz/1985011/",
+          "title": "What we learned as Warriors blow 21-point lead, home streak ends in loss to Jazz",
+          "publisher": "NBC Sports Bay Area & California",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4J3rDgxfB3zAdInL8grzQYnZiM2DjNy9jawS1Nz9sRVlCJ44lzrIg2OJS4iw"
+        },
+        {
+          "url": "https://sports.ksl.com/nba/utah-jazz/utah-jazz-warriors-comeback/579323",
+          "title": "Where Utah Jazz’s stunning comeback against Warriors ranks in franchise history",
+          "publisher": "KSL Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTOH7lU7Gg9dDEHkkPy0957q1SMuuwS3bD4iyk3dc2oJErbuqdIEadyjEpjJ0"
+        },
+        {
+          "url": "https://utahjazz.com/news/utah-jazz-114-golden-state-warriors-110-key-takeaways",
+          "title": "Utah Jazz 114, Golden State Warriors 110: Key Takeaways",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEVDMo4G50xZ5uQDcuA1jPHuBtdu_RyXPWOXvZJuDXi1uHvcg2YPWqxwDseAo"
+        }
+      ]
+    },
+    {
+      "query": "ana de armas",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T05:00:00Z",
+      "related_news_urls": [
+        "https://movieweb.com/safe-houses-ana-de-armas-upcoming-tease/",
+        "https://suaragarut.id/en/ana-de-armas-safe-houses-series",
+        "https://cwibc.co.id/en/ana-de-armas-safe-houses"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IR3ofkkm0HfGD8q3xBTpomXUh47sqpRYoVyRatfRJa710OvI5taM1JQmV_0",
+      "image_credit": "MovieWeb",
+      "news": [
+        {
+          "url": "https://movieweb.com/safe-houses-ana-de-armas-upcoming-tease/",
+          "title": "Forget 'Lioness', Ana de Armas' New Apple TV Spy Thriller Series Is the Perfect Replacement",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IR3ofkkm0HfGD8q3xBTpomXUh47sqpRYoVyRatfRJa710OvI5taM1JQmV_0"
+        },
+        {
+          "url": "https://suaragarut.id/en/ana-de-armas-safe-houses-series",
+          "title": "Ana de Armas Leads Apple TV Spy Thriller Safe Houses",
           "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-o5-2ttGyeeJ4l-nEuGlbav3FxZDlNAYW-PPcYnBHet11NZ1vLPyVN7tRuDQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMAe8pOPAG1vIDugO-LB4GjI0B7S6PhtU3W17i2UTxvRZb6iE7VdhC1bMwbUg"
+        },
+        {
+          "url": "https://cwibc.co.id/en/ana-de-armas-safe-houses",
+          "title": "Ana de Armas Leads Apple TV Spy Thriller Safe Houses",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMAe8pOPAG1vIDugO-LB4GjI0B7S6PhtU3W17i2UTxvRZb6iE7VdhC1bMwbUg"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkGBB6CqnsVYPPPyEWZQQrGORK3m7Lidv6gvrhBPGw_JC8RCUoW--XmTL3tUM"
-        }
-      ]
-    },
-    {
-      "query": "ana de armas",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T05:00:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/safe-houses-ana-de-armas-upcoming-tease/",
-        "https://suaragarut.id/en/ana-de-armas-safe-houses-series",
-        "https://cwibc.co.id/en/ana-de-armas-safe-houses"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IR3ofkkm0HfGD8q3xBTpomXUh47sqpRYoVyRatfRJa710OvI5taM1JQmV_0",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/safe-houses-ana-de-armas-upcoming-tease/",
-          "title": "Forget 'Lioness', Ana de Armas' New Apple TV Spy Thriller Series Is the Perfect Replacement",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IR3ofkkm0HfGD8q3xBTpomXUh47sqpRYoVyRatfRJa710OvI5taM1JQmV_0"
-        },
-        {
-          "url": "https://suaragarut.id/en/ana-de-armas-safe-houses-series",
-          "title": "Ana de Armas Leads Apple TV Spy Thriller Safe Houses",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMAe8pOPAG1vIDugO-LB4GjI0B7S6PhtU3W17i2UTxvRZb6iE7VdhC1bMwbUg"
-        },
-        {
-          "url": "https://cwibc.co.id/en/ana-de-armas-safe-houses",
-          "title": "Ana de Armas Leads Apple TV Spy Thriller Safe Houses",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMAe8pOPAG1vIDugO-LB4GjI0B7S6PhtU3W17i2UTxvRZb6iE7VdhC1bMwbUg"
-        }
-      ]
-    },
-    {
-      "query": "gwyneth paltrow",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T04:50:00Z",
-      "related_news_urls": [
-        "https://ew.com/gwyneth-paltrow-admits-goop-almost-ran-out-of-money-12296002",
-        "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/its-been-a-real-roller-coaster-gwyneth-paltrows-goop-was-once-valued-at-433-million-but-layoffs-and-business-challenges-followed-as-the-actress-reveals-the-company-nearly-ran-out-of-money/articleshow/136427539.cms",
-        "https://www.reutersconnect.com/item/uncaptioned-gwyneth-paltrow-admits-goop-almost-went-broke/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTMyOTA"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFJglK3AoJvwZTK0SLJZcWbXsN3BiYjV1jxmaWIwlsx4nXHTtw3sBgOYx6Kf8",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/gwyneth-paltrow-admits-goop-almost-ran-out-of-money-12296002",
-          "title": "Gwyneth Paltrow admits Goop has ‘almost run out of money’ in the past",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFJglK3AoJvwZTK0SLJZcWbXsN3BiYjV1jxmaWIwlsx4nXHTtw3sBgOYx6Kf8"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/its-been-a-real-roller-coaster-gwyneth-paltrows-goop-was-once-valued-at-433-million-but-layoffs-and-business-challenges-followed-as-the-actress-reveals-the-company-nearly-ran-out-of-money/articleshow/136427539.cms",
-          "title": "'It’s been a real roller coaster': Gwyneth Paltrow's Goop was once valued at $433 million, but layoffs an",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFLRj8gFvL_b8-gmOcshWcw1IGPIY9dk-_KFIUV5BvKxwSAK9z7imtMHmxzSo"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/uncaptioned-gwyneth-paltrow-admits-goop-almost-went-broke/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTMyOTA",
-          "title": "Licensable video: UNCAPTIONED: Gwyneth Paltrow admits Goop 'almost' went broke",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvl5tdLGjDEDEb263lLG35-tu-FvEZribNwSP3lEw48YdbSLWtXkYZJQw0r3A"
         }
       ]
     }
