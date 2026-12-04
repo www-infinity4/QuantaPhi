@@ -7,9 +7,10 @@ const gateSource=fs.readFileSync('bubbles-voice-gate.js','utf8');
 const appSource=fs.readFileSync('bubbles-ai.js','utf8');
 const brainSource=fs.readFileSync('bubbles-brain-actions.js','utf8');
 
-function harness(owner=false,speech=false){
+function harness(owner=false,speech=false,holdFirst=false){
  const clock={now:Date.now()};const FakeDate=class extends Date{static now(){return clock.now}};
  const utterances=[],memoryRequests=[],catalogCalls=[],intentRequests=[];let ownsVoice=true;const nodes=[],storage=new Map(),requests=[],recognized=[],track={stopped:false,stop(){this.stopped=true}};
+ let releaseFirst,failImage;const firstResponse=new Promise(resolve=>{releaseFirst=resolve});
  const node=(tag)=>{
   const n={tag,className:'',classList:{add(){},remove(){},toggle(){}},dataset:{},style:{setProperty(){}},children:[],handlers:{},hidden:false,value:'',
    prepend(...items){this.children.unshift(...items)},before(){},append(...arr){this.children.push(...arr)},insertBefore(item,before){this.children.splice(this.children.indexOf(before),0,item)},
@@ -30,6 +31,7 @@ function harness(owner=false,speech=false){
   rec.onresult=event=>{for(const result of event.results){if(result.isFinal&&!options.isSpeaking())options.onTranscript(result[0].transcript);else if(!options.isSpeaking())options.onLevel(.1)}};
   return {stop(){rec.abort()},async resume(){}};
  }},addEventListener(){},innerWidth:390,innerHeight:780, ...(owner?{QuantaBrainOwner:{ready:Promise.resolve({Authorization:'Bearer fixture-only'})}}:{})};
+ window.handlers={};window.addEventListener=(name,fn)=>{window.handlers[name]=fn};
  const navigator={mediaDevices:{async getUserMedia(){return{getTracks:()=>[track]}}}};
  const localStorage={getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)};
  const fetch=async(url,opts)=>{
@@ -49,10 +51,13 @@ function harness(owner=false,speech=false){
   }
   if(url.endsWith('/v1/folders'))return {ok:true,json:async()=>({ok:true,saved:0,sessions:[]})};
   requests.push({url,opts});
+  if(holdFirst&&requests.length===1)await firstResponse;
   return {ok:true,json:async()=>url.endsWith('/work/tickets/create')?{ok:true,ticket:{id:'fixture-ticket',status:'ready',context:{kind:'robot-directions'}},execution:{status:'queued_for_runner'}}:url.endsWith('/work/run-next')?{ok:true,status:'queued_for_runner',ticketId:'fixture-ticket',jobId:'TASK-1'}:{ok:true,output:'Bubbles response from Oracle'}};
  };
+ class FixtureURL extends URL{static createObjectURL(){return 'blob:fixture'}static revokeObjectURL(){}}
+ class FixtureImage{set src(value){failImage=()=>this.onerror()}}
  const context={window,document,navigator,localStorage,location:{href:'https://quantaphi.org/',search:'',origin:'https://quantaphi.org',pathname:'/'},
-  NodeFilter:{SHOW_TEXT:4},scrollY:0,innerHeight:780,innerWidth:390,URL,URLSearchParams,Response,Date:FakeDate,crypto:{randomUUID:()=> 'note-id',subtle:require('node:crypto').webcrypto.subtle},TextEncoder,AbortSignal,CustomEvent:class{constructor(type,opts){this.type=type;this.detail=opts.detail}},fetch:async(...args)=>{
+  NodeFilter:{SHOW_TEXT:4},scrollY:0,innerHeight:780,innerWidth:390,URL:FixtureURL,Image:FixtureImage,URLSearchParams,Response,Date:FakeDate,crypto:{randomUUID:()=> 'note-id',subtle:require('node:crypto').webcrypto.subtle},TextEncoder,AbortSignal,CustomEvent:class{constructor(type,opts){this.type=type;this.detail=opts.detail}},fetch:async(...args)=>{
    const fixture=await fetch(...args);
    return Response.json(await fixture.json(),{status:fixture.ok?200:500});
   },AbortController,setTimeout:()=>1,clearTimeout(){}};
@@ -61,10 +66,78 @@ function harness(owner=false,speech=false){
  vm.runInNewContext(brainSource,context);
  vm.runInNewContext(appSource,context);
  const orb=nodes.find(n=>n.className==='ba-launcher');
- return {window,document,nodes,orb,requests,recognized,track,utterances,memoryRequests,catalogCalls,intentRequests,advance:ms=>{clock.now+=ms},setVoiceOwned:value=>{ownsVoice=value}};
+ return {window,document,nodes,orb,requests,recognized,track,utterances,memoryRequests,catalogCalls,intentRequests,storage,releaseFirst,failImage:()=>failImage(),advance:ms=>{clock.now+=ms},setVoiceOwned:value=>{ownsVoice=value}};
 }
 const flush=async()=>{for(let i=0;i<40;i++)await Promise.resolve()};
+const waitFor=async condition=>{
+ for(let attempt=0;attempt<100&&!condition();attempt++){await new Promise(resolve=>setTimeout(resolve,10));await flush();}
+};
 const result=s=>Object.assign([{transcript:s}],{isFinal:true});
+test('queued speech preference completes before the next accepted voice question',async()=>{
+ const h=harness(false,false,true);h.orb.handlers.click();await flush();
+ const rec=h.recognized[0];
+ rec.onresult({resultIndex:0,results:[result('Bubbles explain the moon')]});await flush();
+ assert.equal(h.requests.length,1,'first model turn is still in flight');
+ rec.onresult({resultIndex:0,results:[result('keep your replies short')]});
+ rec.onresult({resultIndex:0,results:[result('what are stars')]});
+ await flush();assert.equal(h.requests.length,1);
+ h.releaseFirst();await waitFor(()=>h.requests.length===2);
+ assert.equal(h.requests.length,2,'the question after the preference reaches the model');
+ assert.match(h.requests[1].opts.body,/what are stars/);
+ assert.match(h.requests[1].opts.body,/Keep spoken answers brief/);
+ assert.ok([...h.storage.values()].some(value=>value.includes('"briefSpeech":true')));
+ const text=h.nodes.map(n=>[n.textContent,...n.children.filter(c=>typeof c==='string')].join('')).join('\n');
+ assert.match(text,/Remembered\. Brief spoken replies/);
+ assert.ok(text.indexOf('keep your replies short')<text.indexOf('what are stars'));
+ assert.ok(h.requests.every(r=>!r.url.includes('/work/tickets')));
+});
+test('queued voice turns wait for speech playback, including the preference acknowledgement',async()=>{
+ const h=harness(false,true,true);h.orb.handlers.click();await flush();
+ h.utterances[0].onend();h.advance(3000);
+ const rec=h.recognized[0];
+ rec.onresult({resultIndex:0,results:[result('Bubbles explain the moon')]});await flush();
+ rec.onresult({resultIndex:0,results:[result('keep your replies short')]});
+ rec.onresult({resultIndex:0,results:[result('what are stars')]});
+ h.releaseFirst();await flush();
+ assert.equal(h.requests.length,1);
+ assert.match(h.utterances.at(-1).text,/Bubbles response from Oracle/);
+ h.utterances.at(-1).onend();await flush();
+ assert.match(h.utterances.at(-1).text,/Remembered\. Brief spoken replies/);
+ assert.equal(h.requests.length,1);
+ h.utterances.at(-1).onend();await flush();
+ assert.equal(h.requests.length,2);
+ assert.match(h.requests[1].opts.body,/what are stars/);
+});
+test('voice FIFO resumes after image preparation releases the busy lock',async()=>{
+ const h=harness(false,true,true);h.orb.handlers.click();await flush();
+ h.utterances[0].onend();h.advance(3000);
+ const rec=h.recognized[0];
+ rec.onresult({resultIndex:0,results:[result('Bubbles explain the moon')]});await flush();
+ rec.onresult({resultIndex:0,results:[result('what are stars')]});
+ h.releaseFirst();await waitFor(()=>h.utterances.length===2);
+ const photo=h.nodes.find(n=>n.className==='ba-field ba-photo-file');
+ photo.files=[{type:'image/png',size:10,name:'fixture.png'}];
+ const preparing=photo.handlers.change();
+ h.utterances.at(-1).onend();h.advance(3000);
+ rec.onresult({resultIndex:0,results:[result('why does the moon shine')]});
+ await flush();assert.equal(h.requests.length,1);
+ h.failImage();await preparing;await waitFor(()=>h.requests.length===2);
+ assert.match(h.requests[1].opts.body,/what are stars/);
+ await waitFor(()=>h.utterances.length===3);
+ h.utterances.at(-1).onend();await waitFor(()=>h.requests.length===3);
+ assert.match(h.requests[2].opts.body,/why does the moon shine/);
+});
+test('a queued preference cannot replace the completed ChatGPT bridge reply',async()=>{
+ const h=harness(true,false,true);await flush();h.orb.handlers.click();await flush();
+ let reply;
+ h.window.handlers['bubbles:chatgpt-bridge']({detail:{text:'Explain the moon',respond:value=>{reply=value}}});
+ await waitFor(()=>h.requests.length===1);assert.equal(h.requests.length,1);
+ h.recognized[0].onresult({resultIndex:0,results:[result('keep your replies short')]});
+ h.releaseFirst();await waitFor(()=>reply&&[...h.storage.values()].some(value=>value.includes('"briefSpeech":true')));
+ assert.equal(reply?.ok,true);
+ assert.equal(reply?.reply,'Bubbles response from Oracle');
+ assert.ok([...h.storage.values()].some(value=>value.includes('"briefSpeech":true')));
+});
 test('Touching Bubbles starts continuous listening',async()=>{
  const h=harness();assert.equal(h.recognized.length,0);
  h.orb.handlers.click();await flush();assert.equal(h.recognized.length,1);
@@ -169,7 +242,10 @@ test('a microphone takeover prevents the previous session from submitting a spok
 
 test('spoken explicit notification correction saves only the setting through owner auth',async()=>{
  const h=harness(true);await flush();h.orb.handlers.click();await flush();
- h.recognized[0].onresult({resultIndex:0,results:[result('only tell me when finished')]});await flush();
+ h.recognized[0].onresult({resultIndex:0,results:[result('only tell me when finished')]});
+ for(let attempt=0;attempt<100&&!h.nodes.some(n=>[n.textContent,...n.children.filter(c=>typeof c==='string')].join('').includes('Saved. Only verified job completions.'));attempt++){
+  await new Promise(resolve=>setTimeout(resolve,10));await flush();
+ }
  const settings=h.memoryRequests.map(r=>JSON.parse(r.opts.body)).filter(b=>b.mode==='notification-preferences');
  assert.deepEqual(settings,[{mode:'notification-preferences',preference:'finished'}]);
  assert.equal(h.requests.length,0,'no job or chat-only provider request is created');

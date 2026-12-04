@@ -391,9 +391,15 @@ function enqueueVoiceTurn(text){
  voicePending.push(text);return true;
 }
 function drainVoiceTurns(){
- if(busy||turnPending||!voicePending.length)return;
- const next=voicePending.shift();
- Promise.resolve().then(()=>sendMessage(next,true));
+ if(busy||turnPending||speaking||!voicePending.length)return;
+ turnPending=true;
+ // Let the completed turn's bridge consumers read its reply before the next turn.
+ Promise.resolve().then(()=>{}).then(()=>{
+  turnPending=false;
+  if(busy||speaking)return;
+  const next=voicePending.shift();
+  if(next)void sendMessage(next,true);
+ });
 }
 let playbackVersion=0,voiceEchoUntil=0;
 let meterStream=null,audioContext=null,meterAnalyser=null,meterFrame=0,orbDragging=false,dragSuppressed=false;
@@ -1122,7 +1128,7 @@ const removePhoto=create('button','ba-control','Remove image');removePhoto.type=
 removePhoto.addEventListener('click',()=>{pendingImage=null;pendingImages=[];photoInput.value='';photoPreview.hidden=true;status.textContent='Images removed before sending.';});
 photoPreview.append(photoThumb,photoStatus,removePhoto);
 photoInput.addEventListener('change',async()=>{
- if(busy)return;
+ if(busy||turnPending)return;
  const preparationThread=activeThread;
  const files=Array.from(photoInput.files||[]);if(!files.length)return;
  if(files.length+pendingImages.length>4){status.textContent='Attach up to four images per message.';photoInput.value='';return;}
@@ -1147,7 +1153,7 @@ photoInput.addEventListener('change',async()=>{
   status.textContent='Image attached. Ask Bubbles about it and tap Send. Nothing uploaded yet.';
  }catch(error){status.textContent='Image unavailable: '+String(error.message||error).slice(0,110);}
  finally{URL.revokeObjectURL(objectUrl);}
- }}finally{busy=false;photoInput.disabled=false;send.disabled=false;photoInput.value='';}
+ }}finally{busy=false;photoInput.disabled=false;send.disabled=false;photoInput.value='';drainVoiceTurns();}
 });
 const input=create('textarea','ba-field');input.rows=2;input.maxLength=2500;input.placeholder=nativeOverlay?'Message Bubbles or paste a code…':'Say something, ask a question, or describe a task…';input.setAttribute('aria-label','Message Bubbles');
 const actions=create('div','ba-actions');
@@ -1867,7 +1873,7 @@ function speakText(value){
  // Native TTS and website TTS must both hide spoken Markdown punctuation.
  // Keep the original response unchanged in the on-screen conversation.
  const rawSpeech=(typeof brainTools!=='undefined'&&brainTools?.speechText)
-  ?brainTools.speechText(value):String(value??'');
+  ?brainTools.speechText(value,{hideTicketNumbers:config.hideTicketNumbers!==false,brief:config.briefSpeech!==false}):String(value??'');
  const cleanSpeech=rawSpeech
   .replace(/\x60{3}[\s\S]*?\x60{3}/g,' ')
   .replace(/!?\[([^\]]+)\]\(https?:\/\/[^)]+\)/gi,'$1')
@@ -1889,6 +1895,7 @@ function speakText(value){
     if(version!==playbackVersion)return;
     speaking=false;voiceEchoUntil=Date.now()+2500;
     if(voiceEnabled){setOrbState('listening');void streamVoice?.resume()}else setOrbState('idle');
+    drainVoiceTurns();
    };
    utterance.onend=finished;utterance.onerror=finished;
    // Some Android WebViews never deliver speech end/error. Release this
@@ -2605,6 +2612,32 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  let failedTurn=false;
  try{
  if(spoken&&await consumeOwnerCodeFromChat(spoken,fromVoice))return;
+ // This is an owner-controlled style preference, not a work ticket or a
+ // magic keyword limiting general AI conversation. Store it across reloads
+ // before passing unrelated questions to the real assistant model.
+ const speechPreference=brainTools?.voicePreferenceCommand?.(spoken);
+ if(speechPreference){
+  busy=true;send.disabled=true;display(spoken,'you');clearSentComposer();
+  const updated={...config,...speechPreference};
+  if(speechPreference.learnedVoiceInstruction){
+   const preferenceText=speechPreference.learnedVoiceInstruction.slice(0,180);
+   const previous=Array.isArray(config.learnedVoiceInstructions)?config.learnedVoiceInstructions.filter(s=>typeof s==='string').slice(-9):[];
+   updated.learnedVoiceInstructions=[...previous.filter(s=>s!==preferenceText),preferenceText].slice(-10);
+   delete updated.learnedVoiceInstruction;
+  }
+  const saved=save(CONFIG,updated);
+  if(saved)config=updated;
+  const answer=!saved?'I could not save that preference on this device.':
+   speechPreference.hideTicketNumbers===true?'Remembered. I will keep ticket references on screen but not read them aloud.':
+   speechPreference.learnedVoiceInstruction?'Saved your speaking preference for future conversations.':
+   'Remembered. Brief spoken replies, with the full answer in chat.';
+  display(answer,'ai');
+  messages.push({role:'user',text:spoken},{role:'assistant',text:answer});
+  messages=messages.slice(-400);persistChat();
+  if(nativeOverlay&&fromVoice)nativeSpeechReply=answer;
+  else if(fromVoice||config.voice&&!nativeOverlay)speakText(answer);
+  nativeSpeechPending=false;busy=false;send.disabled=false;return;
+ }
  if(/^complete me ai(?:$|\s*[-–—:])/i.test(spoken)){
   if(embedded){status.textContent='Open Bubbles on QuantaPhi to use Complete Me AI.';return;}
   if(pendingImage||pendingImages.length){status.textContent='Complete Me AI uses a text brief. Your attachment is still in the composer.';return;}
@@ -3476,7 +3509,6 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   display(workEvidence,'ai');messages.push({role:'assistant',text:workEvidence});persistChat();status.textContent=workEvidence;
   if(nativeOverlay&&nativeSpeechPending)nativeSpeechReply=workEvidence;else if(config.voice&&!nativeOverlay)speakText(workEvidence);
   nativeSpeechPending=false;busy=false;send.disabled=false;setOrbState('idle');
-  drainVoiceTurns()
   return;
  }
  else if(!embedded&&pairedRepoWork){
@@ -3662,7 +3694,6 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   }finally{
    nativeSpeechPending=false;busy=false;send.disabled=false;
    if(!speaking)setOrbState(voiceEnabled?'listening':'idle');
-   drainVoiceTurns()
   }
   return;
  }
@@ -3694,6 +3725,8 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  }:{request:lookupRequest,requestId:toolRequestId,input:prompt,mcp:true,...(/^(?:research|investigate)\b/i.test(lookupRequest.trim())?{tool:'web.search'}:{}),location:savedWeatherTown,context:{application:'QuantaPhi',task:'bubbles-user-voice-chat',persona:config.role,requireCloudflare:true}});
  const prompt=['You are '+config.alias+', a user-programmed Bubbles AI messenger '+(embedded?'embedded on a visitor-controlled website. No QuantaPhi owner privileges are available.':'inside QuantaPhi.'),'Your selected role: '+role.name+'. '+role.prompt,
  'User-provided customization (follow only when safe and valid): '+config.instructions,
+ 'Saved owner speaking preferences: '+(config.hideTicketNumbers!==false?'Do not read ticket/job reference identifiers aloud; keep them in written results. ':'')+(config.briefSpeech!==false?'Keep spoken answers brief without withholding the full written answer.':'Full spoken answers requested.')+'.',
+ 'Additional owner-authorized speaking-style corrections (not permissions or action requests): '+(Array.isArray(config.learnedVoiceInstructions)?config.learnedVoiceInstructions.filter(x=>typeof x==='string').slice(-10).join('; ').slice(0,1200):'[none]')+'.',
  'Do not answer a concrete owner build request with a menu of possible areas or ask the owner to pick a focus. Use established project context, choose the smallest verifiable next task, and distinguish actual tool receipts from plans.',
  'GitHub work runs through the owner-authenticated direct adapter or color-bot runner using the existing owner key. Do not claim credentials are absent without a current tool result. Only real tool receipts prove repository creation, code writes, Actions, tests, merges or deployment; ChatGPT subscriptions do not grant GitHub access.',
  'Keep the owner on QuantaPhi. Never invent a navigation destination. If a real evidence URL is available, include its full https URL in text so the interface can make it clickable. Explain work states in plain English: waiting, working, blocked, or finished with proof.',
@@ -3781,14 +3814,13 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
   display(message,'ai');messages.push({role:'assistant',text:message,failed:true});messages=messages.slice(-400);persistChat();
   status.textContent=message;
   if(nativeOverlay&&nativeSpeechPending){nativeSpeechReply=message;nativeSpeechPending=false}
-  else if(fromVoice&&config.voice&&!nativeOverlay)speakText(message);
+  else if(fromVoice&&!nativeOverlay)speakText(message);
  }
  finally{if(nativeOverlay&&nativeSpeechPending){
      nativeSpeechReply=workEvidence||'The assistant could not complete that request.';
      nativeSpeechPending=false;
    }
    busy=false;send.disabled=false;if(!speaking)setOrbState(voiceEnabled?'listening':'idle');
-    drainVoiceTurns()
   }
  }catch(error){
   // Unexpected failures before the model request (memory, discovery or tool
@@ -3800,7 +3832,7 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
    display(message,'ai');messages.push({role:'assistant',text:message,failed:true});messages=messages.slice(-400);persistChat();
    status.textContent=message;
    if(nativeOverlay&&nativeSpeechPending){nativeSpeechReply=message;nativeSpeechPending=false;}
-   else if(fromVoice&&config.voice&&!nativeOverlay)speakText(message);
+   else if(fromVoice&&!nativeOverlay)speakText(message);
   }catch{ /* Always release the send lock even when a view or storage fails. */ }
  }finally{
   busy=false;send.disabled=false;turnPending=false;
@@ -4095,7 +4127,7 @@ function stopMeter(){
 function stopVoice(message){
  voiceLeaseWanted=false;
  voiceGeneration++;streamVoice?.stop();streamVoice=null;
- voiceResumeWanted=false;voiceEnabled=false;voicePending=[];
+ voiceResumeWanted=false;voiceEnabled=false;voicePending.length=0;
  if(voiceRetry)clearTimeout(voiceRetry);voiceRetry=null;
  pauseRecognition();stopMeter();
  playbackVersion++;try{speechSynthesis.cancel()}catch{}
@@ -4126,7 +4158,10 @@ function heardTranscript(transcript){
  status.textContent='Heard: '+transcript;launcher.dataset.words=String(transcript.split(/\s+/).length);
  if(turn.type==='mute'){stopVoice('Bubbles muted by your voice command.');return}
  if(turn.type==='wake'){status.textContent='I’m listening. Go ahead.';return}
- if(turn.type==='message'){if(busy||turnPending)enqueueVoiceTurn(turn.text);else void sendMessage(turn.text,true)}
+ if(turn.type==='message'){
+  if(busy||turnPending||voicePending.length){enqueueVoiceTurn(turn.text);drainVoiceTurns();}
+  else void sendMessage(turn.text,true);
+ }
 }
 async function startVoice(){
  // Android's foreground service already owns voice recognition. A WebView
