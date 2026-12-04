@@ -3,16 +3,156 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T15:01:16.898840Z",
+  "checked_at": "2026-12-04T15:30:53.590750Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "3x3",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T15:10:00Z",
+      "related_news_urls": [
+        "https://sportnewsafrica.com/en/alerts/algeria-3x3-men-win-women-fall-short/",
+        "https://ghanasoccernet.com/fiba-3x3-africa-cup-2026-the-years-premier-continental-tournament-kicks-off-in-madagascar",
+        "https://thenationonlineng.net/nigeria-draw-kenya-as-3x3-africa-cup-tips-off-in-madagascar/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5yudP63GM8bSsj51dVIgJIWDHH10tB-O__NSt-N-uDw2pfYb_nC8t7r28b-w",
+      "image_credit": "Sport News Africa",
+      "news": [
+        {
+          "url": "https://sportnewsafrica.com/en/alerts/algeria-3x3-men-win-women-fall-short/",
+          "title": "Algeria 3x3: men win, women beaten · SNA",
+          "publisher": "Sport News Africa",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5yudP63GM8bSsj51dVIgJIWDHH10tB-O__NSt-N-uDw2pfYb_nC8t7r28b-w"
+        },
+        {
+          "url": "https://ghanasoccernet.com/fiba-3x3-africa-cup-2026-the-years-premier-continental-tournament-kicks-off-in-madagascar",
+          "title": "FIBA 3x3 Africa Cup 2026: The year’s premier continental tournament kicks off in Madagascar",
+          "publisher": "GhanaSoccernet",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn0FJldUXIzyio083z3OpH2HxaQw4HKhYsc_SII4jrpZYiXeM8pfze4OwoC8I"
+        },
+        {
+          "url": "https://thenationonlineng.net/nigeria-draw-kenya-as-3x3-africa-cup-tips-off-in-madagascar/",
+          "title": "Nigeria draw Kenya as 3×3 Africa Cup tips off in Madagascar",
+          "publisher": "The Nation Newspaper",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFe_ocr95tG6j6ajK-ZrNrT77m_nOLT2R4pt4JKvANaH8TdznTcGrc3GDcJLM"
+        }
+      ]
+    },
+    {
+      "query": "tsmc",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T15:10:00Z",
+      "related_news_urls": [
+        "https://www.azfamily.com/2026/12/03/trump-expected-tsmc-groundbreaking-latest-arizona-expansion/",
+        "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+        "https://www.azcentral.com/story/news/politics/arizona/2026/12/04/trump-groundbreaking-tsmc-phoenix/93024628007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9WrckmGwpcNUBQtApIlCUM3taQoIpfid9pwAVzZW63u9vX-4cocR9OqUBR6U",
+      "image_credit": "AZ Family",
+      "news": [
+        {
+          "url": "https://www.azfamily.com/2026/12/03/trump-expected-tsmc-groundbreaking-latest-arizona-expansion/",
+          "title": "Trump expected at TSMC groundbreaking for latest Arizona expansion",
+          "publisher": "AZ Family",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9WrckmGwpcNUBQtApIlCUM3taQoIpfid9pwAVzZW63u9vX-4cocR9OqUBR6U"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+          "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAhTQrrD1Y129q_8aGSKhnsKUm4wJPp2aM5-hugJAq2x1LnC-mQREM53QWzw4"
+        },
+        {
+          "url": "https://www.azcentral.com/story/news/politics/arizona/2026/12/04/trump-groundbreaking-tsmc-phoenix/93024628007/",
+          "title": "Trump returns to Arizona to break ground at TSMC in north Phoenix",
+          "publisher": "azcentral.com and The Arizona Republic",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv1XpZ3pj3IUlXHg6S1QV8DnOjW83usuTMOXnXNPWWpZJjo_Zu2H5toLl6E7k"
+        }
+      ]
+    },
+    {
+      "query": "kyler murray kirk cousins trade response",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T14:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50678946/qb-murray-understands-vikings-decision-bring-back-cousins",
+        "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/",
+        "https://www.nfl.com/news/kyler-murray-injury-reason-vikings-trade-kirk-cousins"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe41Zr6RXfdL1RbSBPt37wlabQRDMK19s03cndsgDBf25cAbySixiQPWXPSZY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50678946/qb-murray-understands-vikings-decision-bring-back-cousins",
+          "title": "QB Murray understands Vikings' decision to bring back Cousins",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe41Zr6RXfdL1RbSBPt37wlabQRDMK19s03cndsgDBf25cAbySixiQPWXPSZY"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/",
+          "title": "Kyler Murray breaks silence on Vikings' trade for Kirk Cousins",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-RDm8vlHCQrTrY2t-vS5JOULU-ITUw7iBc7iar56Noe7TZpFPwHViSIkpuaA"
+        },
+        {
+          "url": "https://www.nfl.com/news/kyler-murray-injury-reason-vikings-trade-kirk-cousins",
+          "title": "Kyler Murray says injury, not performance, was reason Vikings traded for Kirk Cousins",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_JY0UlTHy2SFGD9hoWyRaR1zkhhXzjlPUgr02UXijeGnQ1Zl8mB3yrvgt4UQ"
+        }
+      ]
+    },
+    {
+      "query": "al-ahli vs al-faisaly",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T14:50:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cq2e8mgmvnnet",
+        "https://m.dongqiudi.com/en/news/317681",
+        "https://www.thestatszone.com/al-ahli-vs-al-faisaly-preview-prediction-243489"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cq2e8mgmvnnet",
+          "title": "Al Ahli vs Al Faisaly: Saudi Pro League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/317681",
+          "title": "Al Ahli without Hawsawi and Ibanez for Al Faisaly clash as Pusic warns of strong opponents",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzmtWyVRsUWuTa-ueZCrkbAyXwx4BT1qYBTlR5O-VF4DmckzbCy3g-osVv3dI"
+        },
+        {
+          "url": "https://www.thestatszone.com/al-ahli-vs-al-faisaly-preview-prediction-243489",
+          "title": "Al Ahli vs Al Faisaly Preview & Prediction",
+          "publisher": "The Stats Zone",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRclYmCFBLc-UIG-Llj2kJkMngpmtF7mYMd-kGsKjhfkB-83m5MsSKvrefkGxY"
+        }
+      ]
+    },
     {
       "query": "computer security",
       "approx_searches": "1000+",
       "published_at": "2026-12-04T14:20:00Z",
       "related_news_urls": [
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "https://www.cnn.com/2026/12/04/business/video/digital-encryption-government-big-tech-warning",
+        "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know",
         "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk",
@@ -26,11 +166,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk"
         },
         {
-          "url": "https://www.cnn.com/2026/12/04/business/video/digital-encryption-government-big-tech-warning",
-          "title": "'Do not ignore this': Key government agencies, & tech firms issue urgent warning over encryption security",
-          "publisher": "CNN",
+          "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know",
+          "title": "Tech giants sound alarm over encryption tech: What you need to know",
+          "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuEeWl8ekzFwzVNiKf12zhBGkOgVjmL86WxFXMQnjemHT9QiPdaZWGnusTCs8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBOLLnc9JGBK4GoK5GVCsutl_y29N1SIaIC7TUG9DQ0ykPreAdcRGluFQ3v2M"
         },
         {
           "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
@@ -43,12 +183,12 @@
     },
     {
       "query": "gabe harris",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T14:00:00Z",
       "related_news_urls": [
         "https://247sports.com/college/georgia/article/georgia-defensive-end-gabe-harris-arrested-on-driving-charges-including-dui-speeding-293866778/",
-        "https://www.on3.com/teams/georgia-bulldogs/news/georgia-defensive-end-gabe-harris-arrested-on-dui-speeding-charges/",
-        "https://demokratis.co.id/en/gabe-harris-dui-driving-charges"
+        "https://www.cbssports.com/college-football/news/georgia-edge-gabe-harris-arrest-dui-speeding-charges/",
+        "https://www.si.com/college/georgia/georgia-football-defender-gabe-harris-arrested-on-driving-charges-what-is-harris-status-for-sec-championship-01m90qbqspfj"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5zeSLhZIk-2yhJ7B93BtKBFpm0reM35dvRiy6jsfhDa6nWOe3aWwmBrAP8jI",
       "image_credit": "247Sports",
@@ -61,18 +201,53 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5zeSLhZIk-2yhJ7B93BtKBFpm0reM35dvRiy6jsfhDa6nWOe3aWwmBrAP8jI"
         },
         {
-          "url": "https://www.on3.com/teams/georgia-bulldogs/news/georgia-defensive-end-gabe-harris-arrested-on-dui-speeding-charges/",
-          "title": "Georgia defensive end Gabe Harris arrested on DUI, speeding charges",
-          "publisher": "On3",
+          "url": "https://www.cbssports.com/college-football/news/georgia-edge-gabe-harris-arrest-dui-speeding-charges/",
+          "title": "Georgia EDGE Gabe Harris facing DUI, speeding charges after Nov. 23 arrest",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzvSFrSXC8H4OGjBeP9y2Vx72zFPqn7QoSgwib2AU56qQ73-BRyKqygnoqDas"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRj4i-9-LXg1n_71zE73Osj8Y0N7Pf6bCsfNapgYYwFo_-zrpjh0E_7dy7elCM"
         },
         {
-          "url": "https://demokratis.co.id/en/gabe-harris-dui-driving-charges",
-          "title": "Georgia DE Gabe Harris Faces DUI and Speeding Charges",
-          "publisher": "Demokratis.co.id",
+          "url": "https://www.si.com/college/georgia/georgia-football-defender-gabe-harris-arrested-on-driving-charges-what-is-harris-status-for-sec-championship-01m90qbqspfj",
+          "title": "Georgia Football Defender Gabe Harris Arrested on Driving Charges | What is Harris' Status for SEC Championship?",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0EqVq9fN1y5EHaJLWG9BiZltyPPIqo5eOhiYCYedrj06xXAdBp1J40FKhl68"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFeTogehbb3R5QkIlZ05KS5wQOQklgkq3rgsnJ6OgXGxI7VlFBZ8UVpw53eXk"
+        }
+      ]
+    },
+    {
+      "query": "all i want for christmas is you",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T14:00:00Z",
+      "related_news_urls": [
+        "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-5th-2026/",
+        "https://www.insideradio.com/free/traditional-christmas-music-gains-popularity/article_c5f45849-b6cc-45b4-8129-90af9aca09b0.html",
+        "https://stupiddope.com/2026/12/mariah-carey-extends-holiday-100-record-to-72-weeks-at-no-1-with-all-i-want-for-christmas-is-you/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFbgGOJ1LNUrbM-y8kc7lX2lKyHIR2tVVttQqTqiO-oVi3qQ2VMz6YQeuWj1E",
+      "image_credit": "Billboard",
+      "news": [
+        {
+          "url": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-5th-2026/",
+          "title": "Billboard Hot 100 Top 10 Countdown For December 5th, 2026",
+          "publisher": "Billboard",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFbgGOJ1LNUrbM-y8kc7lX2lKyHIR2tVVttQqTqiO-oVi3qQ2VMz6YQeuWj1E"
+        },
+        {
+          "url": "https://www.insideradio.com/free/traditional-christmas-music-gains-popularity/article_c5f45849-b6cc-45b4-8129-90af9aca09b0.html",
+          "title": "Traditional Christmas Music Gains Popularity.",
+          "publisher": "Insideradio.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm2B_I6V3fGLue-rHD7FNHwcFmWfJNoIPYbSdI7qmYdOjd7a1VNkzbVwPvbdk"
+        },
+        {
+          "url": "https://stupiddope.com/2026/12/mariah-carey-extends-holiday-100-record-to-72-weeks-at-no-1-with-all-i-want-for-christmas-is-you/",
+          "title": "Mariah Carey Extends Holiday 100 Record to 72 Weeks at No. 1 With All I Want for Christmas Is You",
+          "publisher": "stupidDOPE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLadqUIIduY9hPk4DDFs6dJlG--SLMB_tyeT0vFb5nUvojwtGVgI-zE2MYy18"
         }
       ]
     },
@@ -83,7 +258,7 @@
       "related_news_urls": [
         "https://www.cnn.com/2026/12/04/sport/wake-forest-acc-championship",
         "https://www.espn.com/college-football/story/_/page/gamedaykickoff120326/championship-week-top-games-preview-2026",
-        "https://myfox8.com/sports/football/college-football/wake-forest-heads-to-acc-championship-game/"
+        "https://247sports.com/college/miami/article/miami-hurricanes-vs-wake-forest-then-and-now-what-miamis-september-win-over-wake-forest-tells-us-about-the-acc-championship-rematch-293819800/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMyBlC9l2zt4GFsXFW_Hinz3vED-VRjeN76IClSVxuBILcQfJahpP12TrG0Y",
       "image_credit": "CNN",
@@ -103,17 +278,17 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzKikwyGn6b6CQEO6ovoaFGe3M0UN0gg1ejEZIM4RU8yE0DxHUYTixJGJsFl0"
         },
         {
-          "url": "https://myfox8.com/sports/football/college-football/wake-forest-heads-to-acc-championship-game/",
-          "title": "Wake Forest Demon Deacons head to ACC Championship Game",
-          "publisher": "FOX8 WGHP",
+          "url": "https://247sports.com/college/miami/article/miami-hurricanes-vs-wake-forest-then-and-now-what-miamis-september-win-over-wake-forest-tells-us-about-the-acc-championship-rematch-293819800/",
+          "title": "Then and Now: What Miami's September win over Wake Forest tells us about the ACC Championship rematch",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS64JQMdnAV5BMQEo5LrHk7zZO9NMViBy3St5wYUUfNGST5RR1b63v7dVSlAQU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjLQ3p7NGMXue-I3MnjGhnR1mP6bthVshjEUtYcsW7od-gvL0nD2hAsazzA-c"
         }
       ]
     },
     {
       "query": "class",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-04T13:40:00Z",
       "related_news_urls": [
         "https://247sports.com/college/ohio-state/longformarticle/handing-out-superlatives-for-ohio-state-football-2027-recruiting-class-293828931/",
@@ -148,29 +323,22 @@
     },
     {
       "query": "shelter in place minneapolis",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-04T13:30:00Z",
       "related_news_urls": [
-        "https://kstp.com/kstp-news/top-news/off-duty-officer-critically-injured-in-minneapolis-shooting-shelter-in-place-issued/",
-        "https://www.fox9.com/news/shelter-in-place-alert-issued-amid-large-police-presence-south-minneapolis",
-        "https://bringmethenews.com/minnesota-news/major-police-response-shelter-in-place-issued-amid-imminent-threat-in-south-minneapolis"
+        "https://www.fox9.com/live-blog/news/live-updates-off-duty-officer-shot-shelter-in-place-alert-minneapolis",
+        "https://bringmethenews.com/minnesota-news/major-police-response-shelter-in-place-issued-amid-imminent-threat-in-south-minneapolis",
+        "https://kstp.com/kstp-news/top-news/large-emergency-response-prompts-shelter-in-place-in-south-minneapolis/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdThh7lyu4UTWLE599_FyD-MBIxOwa3kh9IKYufxNtj35ayo4lHd9XGknidrs",
-      "image_credit": "5 EYEWITNESS NEWS",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZXJFwhRUlw12Mk9t80Bntblp3a_-Opy7mo2UxmPCVZ6PNm7Ih2FJ72KKjJTY",
+      "image_credit": "FOX 9 Minneapolis-St. Paul",
       "news": [
         {
-          "url": "https://kstp.com/kstp-news/top-news/off-duty-officer-critically-injured-in-minneapolis-shooting-shelter-in-place-issued/",
-          "title": "Off-duty officer critically injured in Minneapolis shooting; shelter-in-place issued",
-          "publisher": "5 EYEWITNESS NEWS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdThh7lyu4UTWLE599_FyD-MBIxOwa3kh9IKYufxNtj35ayo4lHd9XGknidrs"
-        },
-        {
-          "url": "https://www.fox9.com/news/shelter-in-place-alert-issued-amid-large-police-presence-south-minneapolis",
-          "title": "Officer shot in south Minneapolis, shelter-in-place alert issued",
+          "url": "https://www.fox9.com/live-blog/news/live-updates-off-duty-officer-shot-shelter-in-place-alert-minneapolis",
+          "title": "Live updates: Off-duty officer shot in south Minneapolis, shelter-in-place issued",
           "publisher": "FOX 9 Minneapolis-St. Paul",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMiOY2h6Q0vuHvNv4SQaHWq4b22HQaxSloaZnKCL4AlUdap1tPUNjw2lnGdwk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZXJFwhRUlw12Mk9t80Bntblp3a_-Opy7mo2UxmPCVZ6PNm7Ih2FJ72KKjJTY"
         },
         {
           "url": "https://bringmethenews.com/minnesota-news/major-police-response-shelter-in-place-issued-amid-imminent-threat-in-south-minneapolis",
@@ -178,181 +346,13 @@
           "publisher": "Bring Me The News",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYjX5JEtxDh87bO92FBfjSvWR3SkAne9CPdckyBHsfmUkt9Jzl-J1lS4To1jo"
-        }
-      ]
-    },
-    {
-      "query": "forex factory",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T13:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
-        "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-        "https://www.washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnPfsae4ZABr_iYb051dTtcqZzl2znIEUhSkGcS8cOVmbeqvuxjDkYV6HLkiU",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
-          "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnPfsae4ZABr_iYb051dTtcqZzl2znIEUhSkGcS8cOVmbeqvuxjDkYV6HLkiU"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-          "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-          "publisher": "CNBC",
+          "url": "https://kstp.com/kstp-news/top-news/large-emergency-response-prompts-shelter-in-place-in-south-minneapolis/",
+          "title": "Large emergency response prompts shelter-in-place in south Minneapolis",
+          "publisher": "5 EYEWITNESS NEWS",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ76wuptAqYz09pRXKqfdssIWTBNq3i5OA-1dxgKldgvoTy9UoOMVEOaIOUBzo"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now/",
-          "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-LQSJt3kE1ELGYN87eKE8niBU8ZFn_U6bHKHJ4EAWusP6DXwblCV5TN6YseE"
-        }
-      ]
-    },
-    {
-      "query": "economic calendar",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T13:30:00Z",
-      "related_news_urls": [
-        "https://www.morningstar.com/markets/whats-happening-markets-this-week-34",
-        "https://seekingalpha.com/news/4679135-fridays-economic-calendar",
-        "https://www.devilslakejournal.com/news/15892/inflation-economic-growth-and-the-mood-of-us-consumers-in-focus-last-week/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyezYBgR0WbJ1EhrQTMz08Zx6fwZpdfQ08YCSEFSfM2wIiDV40Ai-BjxfpAZw",
-      "image_credit": "Morningstar",
-      "news": [
-        {
-          "url": "https://www.morningstar.com/markets/whats-happening-markets-this-week-34",
-          "title": "What’s Happening in the Markets This Week",
-          "publisher": "Morningstar",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyezYBgR0WbJ1EhrQTMz08Zx6fwZpdfQ08YCSEFSfM2wIiDV40Ai-BjxfpAZw"
-        },
-        {
-          "url": "https://seekingalpha.com/news/4679135-fridays-economic-calendar",
-          "title": "Friday's Economic Calendar",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStejFtWbvbew8i1bFGDq_ih0-gnitD3esnprLu6g66GnLDWL3eNXEd5EAivHM"
-        },
-        {
-          "url": "https://www.devilslakejournal.com/news/15892/inflation-economic-growth-and-the-mood-of-us-consumers-in-focus-last-week/",
-          "title": "Inflation, economic growth and the mood of US consumers in focus last week",
-          "publisher": "Devil's Lake Daily Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfY4SUUBDQRYnWt8Xm0InLYrMMF6HEIKFmtMuhKzw_KG-hJbax-nT22GOVRyI"
-        }
-      ]
-    },
-    {
-      "query": "nasa",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T13:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
-        "https://www.nbcnews.com/news/us-news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-rcna612784",
-        "https://www.washingtonpost.com/nation/2026/12/03/ex-nasa-contractor-posts-lunar-rover-wheel-facebook-marketplace-admits-theft/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQONlSPz8za-HuDZa8nIpA7jwLkjAUbC1rImp5YISa_vu0D2MAkWXenb7raqfc",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
-          "title": "Former NASA contractor pleads guilty to stealing wheel from moon rover",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQONlSPz8za-HuDZa8nIpA7jwLkjAUbC1rImp5YISa_vu0D2MAkWXenb7raqfc"
-        },
-        {
-          "url": "https://www.nbcnews.com/news/us-news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-rcna612784",
-          "title": "NASA contractor admits stealing lunar rover wheel and listing it on Facebook",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp6b71vPyov6pTsfbbz4lq2z591m3e4EOYRy9KIFjL_fUbWFgGo9i9Vokcqa0"
-        },
-        {
-          "url": "https://www.washingtonpost.com/nation/2026/12/03/ex-nasa-contractor-posts-lunar-rover-wheel-facebook-marketplace-admits-theft/",
-          "title": "Ex-NASA contractor posts lunar rover wheel on Facebook Marketplace, admits theft",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfSs8ksgLKUypC66zaeTmXbtCSrMMZLWPTE7RZROSq9VAkgI1HJHGfzy2hAgo"
-        }
-      ]
-    },
-    {
-      "query": "tini younger",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T13:20:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/soniathompson/2026/11/25/carnations-mac-and-cheese-crown-was-a-snub-to-black-american-culture/",
-        "https://saobserver.com/yes-baked-mac-and-cheese-is-a-black-dish-not-a-tiktok-trend-or-new-recipe/",
-        "https://www.fashiontimes.co.uk/tini-younger-mac-cheese-cultural-appropriation-controversy-1768785"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCwHvGWr9T08ew7kyUsYI9J4G7kUQRmSoVRj1KxPIImsjc-TnaiN3_UD-9QSo",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/soniathompson/2026/11/25/carnations-mac-and-cheese-crown-was-a-snub-to-black-american-culture/",
-          "title": "How Carnation Framed Its Mac And Cheese Campaign Left Out Black History",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCwHvGWr9T08ew7kyUsYI9J4G7kUQRmSoVRj1KxPIImsjc-TnaiN3_UD-9QSo"
-        },
-        {
-          "url": "https://saobserver.com/yes-baked-mac-and-cheese-is-a-black-dish-not-a-tiktok-trend-or-new-recipe/",
-          "title": "Yes, Baked Mac and Cheese Is a Black Dish, Not a TikTok Trend or New Recipe",
-          "publisher": "saobserver.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo9CnNW5Ikkj-ojE4XgmJoNc2jdkxZxYk2dqjhnHNb2GxYCJjR353XtOuaKpw"
-        },
-        {
-          "url": "https://www.fashiontimes.co.uk/tini-younger-mac-cheese-cultural-appropriation-controversy-1768785",
-          "title": "TikTok Creator Accuses Celebrity Chef Tini Younger of Stealing Black Culture With Viral Mac and Cheese — Then Drags Her Marriage Into It",
-          "publisher": "Fashion Times UK",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwSQ0jRSvNhPThZTN5nNX-MnmDmnlPhnOMgdx2N50MM-RWvSg4t5V6XIpRVdc"
-        }
-      ]
-    },
-    {
-      "query": "robert downey jr",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T13:10:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/video/138660209/",
-        "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
-        "https://www.yahoo.com/entertainment/movies/trailers/articles/avengers-doomsday-ccxp-trailer-implies-052647554.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFStHuK2nWeSN0c-sPMrQpj9RzqpGHtUT7V4mG5u4eAkaQJKnlUFbHcwmO3sw",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/video/138660209/",
-          "title": "Video Exclusive 1st look at ‘Avengers: Doomsday’",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFStHuK2nWeSN0c-sPMrQpj9RzqpGHtUT7V4mG5u4eAkaQJKnlUFbHcwmO3sw"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
-          "title": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc6xsKggFahPBvFPYIFZJDFAiUNTJYakCudxmwlwy2gYjXvKBHnfjNi0f-zhw"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/avengers-doomsday-ccxp-trailer-implies-052647554.html",
-          "title": "Avengers: Doomsday’s CCXP Trailer Implies Loki’s Dark Fate, Shows Cyclops Destroying Sentinels",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0Jmjh_yQj_uGVTv250ERLN7gRyabFSN8YIdEnhCnctbVAYt7BR7jOvuVPvMg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdThh7lyu4UTWLE599_FyD-MBIxOwa3kh9IKYufxNtj35ayo4lHd9XGknidrs"
         }
       ]
     }
