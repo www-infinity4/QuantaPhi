@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T10:30:55.811109Z",
+  "checked_at": "2026-12-04T11:01:25.914794Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "servicio de control de inmigración y aduanas",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T10:40:00Z",
+      "related_news_urls": [
+        "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/ice-intensifica-esfuerzos-para-monitorear-publicaciones-en-redes-sociales-segun-una-investigacion-tmvo13250841",
+        "https://www.univision.com/local/san-francisco-kdtv/plan-de-ice-para-revisar-publicaciones-en-redes-sociales-genera-dudas-sobre-privacidad-y-libre-expresion-video",
+        "https://elpais.com/us/migracion/2026-12-04/el-ice-amplia-la-vigilancia-de-redes-sociales-para-alcanzar-la-cuota-de-3000-arrestos-diarios-segun-una-investigacion.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTN8znYtJ67m7Tp5vWg5XoccvohJZLaR7NCryMMmpFFUYpP4ys3JCN_P6pq9Q",
+      "image_credit": "Telemundo",
+      "news": [
+        {
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/ice-intensifica-esfuerzos-para-monitorear-publicaciones-en-redes-sociales-segun-una-investigacion-tmvo13250841",
+          "title": "ICE intensifica esfuerzos para monitorear publicaciones en redes sociales, según una investigación",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTN8znYtJ67m7Tp5vWg5XoccvohJZLaR7NCryMMmpFFUYpP4ys3JCN_P6pq9Q"
+        },
+        {
+          "url": "https://www.univision.com/local/san-francisco-kdtv/plan-de-ice-para-revisar-publicaciones-en-redes-sociales-genera-dudas-sobre-privacidad-y-libre-expresion-video",
+          "title": "Plan de ICE para revisar publicaciones en redes sociales genera dudas sobre privacidad y libre expresión",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqhNUDpW44hPFTT3Yrw0LKz_eXxSUDvfocJGy6Lx40eeekE4b7By_8tTKAZtQ"
+        },
+        {
+          "url": "https://elpais.com/us/migracion/2026-12-04/el-ice-amplia-la-vigilancia-de-redes-sociales-para-alcanzar-la-cuota-de-3000-arrestos-diarios-segun-una-investigacion.html",
+          "title": "El ICE amplía la vigilancia de redes sociales para alcanzar la cuota de 3.000 arrestos diarios, según una investigación",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR6fF9Z-svldqahXICfgIKMf8Avi7usQetdoho6hCTPt3qFyXVul0jLP5b5Vk"
+        }
+      ]
+    },
+    {
+      "query": "new york yankees",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T10:40:00Z",
+      "related_news_urls": [
+        "https://sports.mynorthwest.com/mlb/seattle-mariners/former-seattle-mariners-victor-robles-new-york-yankees-free-agency",
+        "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
+        "https://www.mlb.com/news/victor-robles-yankees-contract"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyW116Ue3vRi4A1KyNInM4Q3doeVQk4mn-ujJDrQC9UdE8zvDxPqMDlUqVwtM",
+      "image_credit": "Seattle Sports",
+      "news": [
+        {
+          "url": "https://sports.mynorthwest.com/mlb/seattle-mariners/former-seattle-mariners-victor-robles-new-york-yankees-free-agency",
+          "title": "Former Mariners OF Victor Robles finds his new team in free agency",
+          "publisher": "Seattle Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyW116Ue3vRi4A1KyNInM4Q3doeVQk4mn-ujJDrQC9UdE8zvDxPqMDlUqVwtM"
+        },
+        {
+          "url": "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
+          "title": "Yankees, Greg Jones Agree To Minor League Deal",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7Xt_UbsP7EtBaaZwUVKH8rs0udaRsG0-wVqIzXZKre_ZfCUq5Hf3sa_6Zi-s"
+        },
+        {
+          "url": "https://www.mlb.com/news/victor-robles-yankees-contract",
+          "title": "Yankees bringing in Robles on Minor League deal (source)",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTqAiuSoMehe1PapcRwchkNCfTxfXxYHvunTPsxvM1q2RfKiOT48koXnGhAso"
+        }
+      ]
+    },
+    {
+      "query": "atlanta weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T10:30:00Z",
+      "related_news_urls": [
+        "https://www.fox5atlanta.com/news/weekend-weather-storms-flooding-risk-return-north-georgia-friday",
+        "https://www.wsbtv.com/news/local/risk-strong-severe-storms-today-flooding-threat-this-weekend/S3YHUGV52JGNPOJFCXYNGAF7DQ/",
+        "https://www.atlantanewsfirst.com/2026/12/03/first-alert-forecast-dry-today-with-rain-returning-friday/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR80sT7fkZMZQQG_ETD6scpy_FHJTl2iZmimLZgIDXP_JiI4PbJPhdxGzLWsQo",
+      "image_credit": "FOX 5 Atlanta",
+      "news": [
+        {
+          "url": "https://www.fox5atlanta.com/news/weekend-weather-storms-flooding-risk-return-north-georgia-friday",
+          "title": "Weekend weather: Storms, flooding risk return to North Georgia Friday",
+          "publisher": "FOX 5 Atlanta",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR80sT7fkZMZQQG_ETD6scpy_FHJTl2iZmimLZgIDXP_JiI4PbJPhdxGzLWsQo"
+        },
+        {
+          "url": "https://www.wsbtv.com/news/local/risk-strong-severe-storms-today-flooding-threat-this-weekend/S3YHUGV52JGNPOJFCXYNGAF7DQ/",
+          "title": "Risk for strong to severe storms today, flooding threat this weekend",
+          "publisher": "WSB-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs4osMEclrHQ8kLFUrLfhbj3buXj5GbF9eR6vk40BUBgnA-XDX39pzGbyRzEg"
+        },
+        {
+          "url": "https://www.atlantanewsfirst.com/2026/12/03/first-alert-forecast-dry-today-with-rain-returning-friday/",
+          "title": "First Alert Forecast: Dry today, scattered rain returns Friday",
+          "publisher": "Atlanta News First",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDzQyViDHQxZgnk349pQQuwS7GzrgsgLfkND0Iv8gh35WyK26dAKcH5LRDobk"
+        }
+      ]
+    },
+    {
+      "query": "nc lottery",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T10:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/articles/nc-lottery-pick-3-day-043003624.html",
+        "https://nclottery.com/NewsBlogDetails/2026/12/3/Rutherford-County-man-had-to-triple-check-his-1-million-win",
+        "https://myfox8.com/lottery/winston-salem-woman-wins-2-million-after-buying-lottery-ticket-at-convenience-store/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjtR4UGFT01ZDATHYem1pcLUEWpqdWoce1Qh5UJLEzlrnUn9vP6HKE66eah18",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/articles/nc-lottery-pick-3-day-043003624.html",
+          "title": "NC Lottery Pick 3 Day, Pick 3 Evening results for Dec. 3, 2026",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjtR4UGFT01ZDATHYem1pcLUEWpqdWoce1Qh5UJLEzlrnUn9vP6HKE66eah18"
+        },
+        {
+          "url": "https://nclottery.com/NewsBlogDetails/2026/12/3/Rutherford-County-man-had-to-triple-check-his-1-million-win",
+          "title": "Rutherford County man had to triple check his $1 million win",
+          "publisher": "NC Education Lottery",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThcGE-aI9QfYsw0h8VsUZQoQB2MXqcL0ZvFieGIqmgq_ueditwd2cmx9hv8U4"
+        },
+        {
+          "url": "https://myfox8.com/lottery/winston-salem-woman-wins-2-million-after-buying-lottery-ticket-at-convenience-store/",
+          "title": "Winston-Salem woman wins $2 million after buying lottery ticket at convenience store",
+          "publisher": "FOX8 WGHP",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0fpbrCxIkRSA764WKqv8CzY_epeIxP-2ht29zP8rYKnbW6rWWmXQpKCYr47Q"
+        }
+      ]
+    },
     {
       "query": "vladimir guerrero jr",
       "approx_searches": "500+",
@@ -47,8 +187,8 @@
       "published_at": "2026-12-04T10:00:00Z",
       "related_news_urls": [
         "https://www.bbc.com/news/articles/c8zx9325q13eo",
-        "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-        "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708"
+        "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
+        "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREbiROqrnlORpmnEXbQTTk5PXj0WV1gKBNbw6WZLPKmKJ0MJ02ITODrIpBinA",
       "image_credit": "BBC",
@@ -61,53 +201,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREbiROqrnlORpmnEXbQTTk5PXj0WV1gKBNbw6WZLPKmKJ0MJ02ITODrIpBinA"
         },
         {
+          "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
+          "title": "Five staff at Russian nuclear arms research facility killed in unspecified incident",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfJEL6TUdyjJcfK9Q_Ac2JSw96sLk3iQ62CdiajNcX5dblasP4qsBqj6hVDOA"
+        },
+        {
           "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
           "title": "Five killed in fire at Russian nuclear research centre",
           "publisher": "The Guardian",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXElQgUXQwgBQYswBj8A7hPjYR-0561_xUm4P2V-DSvwMFm-XSam70S_MUgc0"
-        },
-        {
-          "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
-          "title": "Five die in 'emergency' at Russia's main nuclear research centre",
-          "publisher": "Sky News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8wEGUKyH6GHIq36YK5mk_DRwlXJwGx_YhF4CCkuoqPXuca7w0CzSH0HrrXgQ"
-        }
-      ]
-    },
-    {
-      "query": "sydney kings",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T10:00:00Z",
-      "related_news_urls": [
-        "https://www.sydneykings.com/news/round-11-preview---kings-vs-hawks-wildcats",
-        "https://www.betseeker.com.au/nbl/nbl-tips/nbl-betting-tips-nbl-round-11-2026-predictions/",
-        "https://www.beforeyoubet.com.au/hawks-vs-kings-prediction-tips-nbl27-round-11"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSawwVGXj1S3YEcS2AMFWJLaWaXFOoj0ApZYR6kHCYbCOo_35Y887RDpoVgeoc",
-      "image_credit": "Sydney Kings",
-      "news": [
-        {
-          "url": "https://www.sydneykings.com/news/round-11-preview---kings-vs-hawks-wildcats",
-          "title": "ROUND 11 PREVIEW – KINGS VS HAWKS & WILDCATS",
-          "publisher": "Sydney Kings",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSawwVGXj1S3YEcS2AMFWJLaWaXFOoj0ApZYR6kHCYbCOo_35Y887RDpoVgeoc"
-        },
-        {
-          "url": "https://www.betseeker.com.au/nbl/nbl-tips/nbl-betting-tips-nbl-round-11-2026-predictions/",
-          "title": "NBL Betting Tips - NBL Round 11 - 2026 Predictions",
-          "publisher": "Betseeker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRikG4Kf2yTBnp4OX8W92yuisS0J4Fu6-gJGxDsmsO3kbNkxMeOprx0OFAOjFI"
-        },
-        {
-          "url": "https://www.beforeyoubet.com.au/hawks-vs-kings-prediction-tips-nbl27-round-11",
-          "title": "Hawks vs Kings Prediction & Tips: NBL27 Round 11",
-          "publisher": "Before You Bet",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVnbkdm1aGZWA3H90ClP1iAjKb8gjY0H9jxxAXoFx2UMaVqe6taF2Yvl7iR78"
         }
       ]
     },
@@ -116,44 +221,114 @@
       "approx_searches": "100+",
       "published_at": "2026-12-04T10:00:00Z",
       "related_news_urls": [
-        "https://www.clickondetroit.com/news/local/2026/12/03/comerica-park-no-more-signage-taken-down-from-scoreboard-after-detroit-tigers-ballpark-renaming/",
-        "https://www.cbsnews.com/detroit/video/crews-take-down-comerica-park-signage/",
-        "https://www.clickondetroit.com/video/news/2026/12/03/comerica-park-no-more-signage-taken-down-from-scoreboard-after-detroit-tigers-ballpark-renaming/"
+        "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/02/scott-harris-says-tigers-could-make-more-signings-after-mlbs-lockout/93050865007/",
+        "https://www.freep.com/story/sports/columnists/jeff-seidel/2026/12/03/mlb-lockout-detroit-tigers-scott-harris/93057374007/",
+        "https://www.mlive.com/tigers/2026/12/mlbs-offseason-is-on-hold-how-much-work-do-the-tigers-have-left.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9EI1llTLIg0JdWTQnQhST9uHgendZLGq7OD7FcqEkRh5Jpic6fzgQEgg59EA",
-      "image_credit": "ClickOnDetroit | WDIV Local 4",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd7Bc2GEEpka_JDn7zE3ojHIw9vkHc4_lnJAAhLAcBYqi3nIKMnk1SfQwNNuo",
+      "image_credit": "The Detroit News",
       "news": [
         {
-          "url": "https://www.clickondetroit.com/news/local/2026/12/03/comerica-park-no-more-signage-taken-down-from-scoreboard-after-detroit-tigers-ballpark-renaming/",
-          "title": "Comerica Park no more: Signage taken down from scoreboard after Detroit Tigers ballpark renaming",
-          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "url": "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/02/scott-harris-says-tigers-could-make-more-signings-after-mlbs-lockout/93050865007/",
+          "title": "Tigers president Scott Harris: More signings possible after lockout",
+          "publisher": "The Detroit News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9EI1llTLIg0JdWTQnQhST9uHgendZLGq7OD7FcqEkRh5Jpic6fzgQEgg59EA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd7Bc2GEEpka_JDn7zE3ojHIw9vkHc4_lnJAAhLAcBYqi3nIKMnk1SfQwNNuo"
         },
         {
-          "url": "https://www.cbsnews.com/detroit/video/crews-take-down-comerica-park-signage/",
-          "title": "Crews take down Comerica Park signage",
-          "publisher": "CBS News",
+          "url": "https://www.freep.com/story/sports/columnists/jeff-seidel/2026/12/03/mlb-lockout-detroit-tigers-scott-harris/93057374007/",
+          "title": "How could Detroit Tigers handle either a short or long lockout?",
+          "publisher": "Detroit Free Press",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmFgyFkIeDkMEj8tYt5OL5CZ9vvrhVyJJ8-_RfzxCC-g6zbr8lY3Vwv-Of7CI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoGIYvFfd_qq-gdwzIUdDaWJadTSl2u7gocblMJfStmWScU69Nr9311g6MaV4"
         },
         {
-          "url": "https://www.clickondetroit.com/video/news/2026/12/03/comerica-park-no-more-signage-taken-down-from-scoreboard-after-detroit-tigers-ballpark-renaming/",
-          "title": "Comerica Park no more: Signage taken down from scoreboard after Detroit Tigers ballpark renaming",
-          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "url": "https://www.mlive.com/tigers/2026/12/mlbs-offseason-is-on-hold-how-much-work-do-the-tigers-have-left.html",
+          "title": "MLB’s offseason is on hold. How much work do the Tigers have left?",
+          "publisher": "MLive.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8HUHhn5p4kD0ZCV8V5a7IVfBEINzCxD3_TJe9iY1f56BVR_5ku5bFsw_79TQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRwaDbG2XqiWjXHlZVlf5xM762OXiGem1mGSju4Rs4979IuE8CYriFmkP0nHA"
+        }
+      ]
+    },
+    {
+      "query": "sydney kings",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T10:00:00Z",
+      "related_news_urls": [
+        "https://sportsbook.fanduel.com/basketball/australian-nbl./sydney-kings-@-illawarra-hawks-36380183",
+        "https://suaragarut.id/en/sydney-kings-illawarra-hawks-round-11",
+        "https://www.betseeker.com.au/nbl/nbl-tips/nbl-betting-tips-nbl-round-11-2026-predictions/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM",
+      "image_credit": "FanDuel Sportsbook",
+      "news": [
+        {
+          "url": "https://sportsbook.fanduel.com/basketball/australian-nbl./sydney-kings-@-illawarra-hawks-36380183",
+          "title": "Sydney Kings @ Illawarra Hawks Odds",
+          "publisher": "FanDuel Sportsbook",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
+        },
+        {
+          "url": "https://suaragarut.id/en/sydney-kings-illawarra-hawks-round-11",
+          "title": "Sydney Kings Face Illawarra Hawks in Round 11 Clash",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzr67Cb8xbsaed9A99dNAmQOOqqRZ9Xt3DUVKUYK3Ts9zdPCjspRYD4QqWhVc"
+        },
+        {
+          "url": "https://www.betseeker.com.au/nbl/nbl-tips/nbl-betting-tips-nbl-round-11-2026-predictions/",
+          "title": "NBL Betting Tips - NBL Round 11 - 2026 Predictions",
+          "publisher": "Betseeker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRikG4Kf2yTBnp4OX8W92yuisS0J4Fu6-gJGxDsmsO3kbNkxMeOprx0OFAOjFI"
+        }
+      ]
+    },
+    {
+      "query": "rosamund pike",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T09:50:00Z",
+      "related_news_urls": [
+        "https://www.the-independent.com/arts-entertainment/films/news/rosamund-pike-james-bond-dress-red-carpet-b3095955.html",
+        "https://people.com/rosamund-pike-recalls-being-told-to-take-off-underwear-at-james-bond-premiere-over-fashion-faux-pas-12294026",
+        "https://www.news.com.au/entertainment/movies/rosamund-pike-reveals-she-was-told-to-take-knickers-off-at-australian-film-premiere/news-story/70bc37e70a2283924eb66b54837f8233"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl68n1n5KH69fP28GC5iU85bRlWJjTyKjS8iZw9sw5wng1n9D_mDf57q0kiD0",
+      "image_credit": "The Independent",
+      "news": [
+        {
+          "url": "https://www.the-independent.com/arts-entertainment/films/news/rosamund-pike-james-bond-dress-red-carpet-b3095955.html",
+          "title": "Rosamund Pike recalls ‘terrifying’ wardrobe experience at James Bond premiere",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl68n1n5KH69fP28GC5iU85bRlWJjTyKjS8iZw9sw5wng1n9D_mDf57q0kiD0"
+        },
+        {
+          "url": "https://people.com/rosamund-pike-recalls-being-told-to-take-off-underwear-at-james-bond-premiere-over-fashion-faux-pas-12294026",
+          "title": "Rosamund Pike Recalls Being Told to ‘Take off’ Her Underwear at James Bond Premiere Over Fashion Faux Pas",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKG4xHgepivVwLlXBaxMkeri1Kkm6AXyGoEHc19TTl21lsrYn7891E7Yt0XPA"
+        },
+        {
+          "url": "https://www.news.com.au/entertainment/movies/rosamund-pike-reveals-she-was-told-to-take-knickers-off-at-australian-film-premiere/news-story/70bc37e70a2283924eb66b54837f8233",
+          "title": "Star told to take ‘knickers off’ at Oz premiere",
+          "publisher": "News.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpCKPUo73ASrbBWSCRW4WPJB49VvrB02QxiqWRhyBr1vN6gynMo3_52KYhp6Y"
         }
       ]
     },
     {
       "query": "gta 6 news",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-04T09:40:00Z",
       "related_news_urls": [
         "https://www.yahoo.com/news/us/articles/gta-6-pc-port-developer-181736500.html",
         "https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000",
-        "https://www.xda-developers.com/biggest-name-in-pc-game-piracy-just-made-unofficial-gta-6-pc-ports-easier-to-download/"
+        "https://www.pcmag.com/news/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShjbhIp_d7q7wDvyeLOAzBtuBjqJwnX5YKyVNURV97sWF8lyy00Lxem4Nu65o",
       "image_credit": "Yahoo",
@@ -173,186 +348,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO_2jecxrDI361EXtc6E6PARyUs5wyE_jmc0clAgLq0qIUanKdJw_l32hRB0w"
         },
         {
-          "url": "https://www.xda-developers.com/biggest-name-in-pc-game-piracy-just-made-unofficial-gta-6-pc-ports-easier-to-download/",
-          "title": "One of the biggest names in PC game piracy just made unofficial GTA 6 PC ports much easier to download",
-          "publisher": "XDA",
+          "url": "https://www.pcmag.com/news/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains",
+          "title": "GTA 6 Faces Threat of Widespread Piracy After Torrent of PC Port Gains Steam",
+          "publisher": "PCMag",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8thh8Md_hkI4Oq4jLRbSQjtXrJUEQK7H_0yz22VPv4rwxheDX-6BIbd2e5lw"
-        }
-      ]
-    },
-    {
-      "query": "wa",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T09:30:00Z",
-      "related_news_urls": [
-        "https://www.king5.com/article/news/politics/state-politics/lawsuit-against-initiative-638-court-transgender-athletes-girls-sports-washington/281-6ab4474d-b49e-4e9d-9195-3865e85b1c40",
-        "https://www.npr.org/2026/12/04/nx-s1-6064084/judge-halts-washington-law-banning-transgender-girls-from-girls-school-sports",
-        "https://www.kuow.org/law/2026-12-03/judges-ruling-on-whether-to-halt-i-638-expected-this-afternoon"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_wcyJtf9PDL7-JDV62ORae-VyYIYEnGXtrFa0flGxMw9Re6-tD3QTacHervc",
-      "image_credit": "KING5.com",
-      "news": [
-        {
-          "url": "https://www.king5.com/article/news/politics/state-politics/lawsuit-against-initiative-638-court-transgender-athletes-girls-sports-washington/281-6ab4474d-b49e-4e9d-9195-3865e85b1c40",
-          "title": "Judge grants temporary injunction, halting Washington's trans athletes ban from going into effect",
-          "publisher": "KING5.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_wcyJtf9PDL7-JDV62ORae-VyYIYEnGXtrFa0flGxMw9Re6-tD3QTacHervc"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6064084/judge-halts-washington-law-banning-transgender-girls-from-girls-school-sports",
-          "title": "Judge halts Washington law banning transgender girls from girls’ school sports",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.kuow.org/law/2026-12-03/judges-ruling-on-whether-to-halt-i-638-expected-this-afternoon",
-          "title": "Judge halts I-638, allowing trans athletes in girls’ school sports — for now",
-          "publisher": "KUOW",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjYY-jxuF1zsknJOQS2lDAcYYEc1u7rY8C_cjTW2bgjnX01KFyUDW5Xa-fdZw"
-        }
-      ]
-    },
-    {
-      "query": "car",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T09:10:00Z",
-      "related_news_urls": [
-        "https://www.wlwt.com/article/baby-foxes-tortoise-vehicle-dui-driver-chick-fil-a-drive-thru/74599651",
-        "https://www.cbsnews.com/losangeles/news/florida-man-dui-chick-fil-a-drive-thru-foxes-snakes-tortoise-in-trunk-upland-san-bernardino-county/",
-        "https://abc7.com/post/snake-baby-foxes-tortoise-seized-convicted-felons-truck-inland-empire/20112624/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmBB-l9GZ9MSqWlTYg1e3LLnfpzK_Mi2LQL__l76oHh6fxQVgIuYIOSqjglCM",
-      "image_credit": "WLWT",
-      "news": [
-        {
-          "url": "https://www.wlwt.com/article/baby-foxes-tortoise-vehicle-dui-driver-chick-fil-a-drive-thru/74599651",
-          "title": "VIDEO: Baby foxes, tortoise found in vehicle of DUI driver who fell asleep in Chick-fil-A drive-thru",
-          "publisher": "WLWT",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmBB-l9GZ9MSqWlTYg1e3LLnfpzK_Mi2LQL__l76oHh6fxQVgIuYIOSqjglCM"
-        },
-        {
-          "url": "https://www.cbsnews.com/losangeles/news/florida-man-dui-chick-fil-a-drive-thru-foxes-snakes-tortoise-in-trunk-upland-san-bernardino-county/",
-          "title": "DUI suspect found sleeping in Southern California drive-thru line with snakes, foxes and tortoise in trunk of car",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJTPlLiDKdhjBACRBLJinX2wYaQYy6iIBo56rC-EcnYOTHc1wy8X6e1MUAj8Y"
-        },
-        {
-          "url": "https://abc7.com/post/snake-baby-foxes-tortoise-seized-convicted-felons-truck-inland-empire/20112624/",
-          "title": "Snake, baby foxes and tortoise seized from convicted felon's truck in the Inland Empire",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7sjX8HWaYXh9BaUj2vL1YPLMsUGAZZT1MT5xmh7pv0gsJ36PGYIotmRa9Bbw"
-        }
-      ]
-    },
-    {
-      "query": "wallet",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T09:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/mystery-bitcoin-whale-moves-coins-after-nearly-17-years-of-dormancy-gAvXPC8ogXSw1SwmbP4Z",
-        "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-        "https://finance.yahoo.com/markets/crypto/articles/bitcoin-wallets-dormant-nearly-20-172707585.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6S5ARxjWH_z3aTT6M4rOX4iDR5rbwS0x9TGzdTTlthD7s72xz9IENeURE2ls",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/mystery-bitcoin-whale-moves-coins-after-nearly-17-years-of-dormancy-gAvXPC8ogXSw1SwmbP4Z",
-          "title": "Mystery Bitcoin Whale Moves Coins After Nearly 17 Years of Dormancy",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6S5ARxjWH_z3aTT6M4rOX4iDR5rbwS0x9TGzdTTlthD7s72xz9IENeURE2ls"
-        },
-        {
-          "url": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-          "title": "Four Satoshi-era wallets move 50 BTC each after nearly 17 years",
-          "publisher": "CoinDesk",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGlqI19W455gd44NQejaAe_lCxsa-evToTNwMGyJqe3naiRJsR2cqsEEElqdo"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-wallets-dormant-nearly-20-172707585.html",
-          "title": "Bitcoin wallets dormant for nearly 20 years are suddenly active as encryption threats shake markets",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHyUsc4BXdwiLOJYJLx0fhBYH31TLrb7qYnR5z4j5F1ic1q-hpdOPT3hO90Qs"
-        }
-      ]
-    },
-    {
-      "query": "soccer",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T09:00:00Z",
-      "related_news_urls": [
-        "https://www.ctinsider.com/gametimect/girls-soccer/article/gametimect-2026-all-state-girls-soccer-team-22548400.php",
-        "https://sports.yahoo.com/high-school-sports/articles/2026-connecticut-boys-soccer-coaches-205113958.html",
-        "https://suaragarut.id/en/connecticut-soccer-all-state-selections-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJBxfS52Y-sw2KoIreuZjYLl640ukMDYK3zzms-r4TezrHelPM_srKSQf9unM",
-      "image_credit": "CT Insider",
-      "news": [
-        {
-          "url": "https://www.ctinsider.com/gametimect/girls-soccer/article/gametimect-2026-all-state-girls-soccer-team-22548400.php",
-          "title": "The 2026 GametimeCT All-State Girls Soccer Team",
-          "publisher": "CT Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJBxfS52Y-sw2KoIreuZjYLl640ukMDYK3zzms-r4TezrHelPM_srKSQf9unM"
-        },
-        {
-          "url": "https://sports.yahoo.com/high-school-sports/articles/2026-connecticut-boys-soccer-coaches-205113958.html",
-          "title": "The 2026 Connecticut Boys Soccer Coaches Association all-state teams",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdIBoOCsvXBIYEPuWpp7GZCVGJpmI185aDt2xNJmYJFlgsDDQfRILBi2wtZCY"
-        },
-        {
-          "url": "https://suaragarut.id/en/connecticut-soccer-all-state-selections-2026",
-          "title": "Connecticut Coaches Name 2026 Boys and Girls All State Soccer Teams",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSScbUkcx-tdcl6CKgCFNN20xviPVrqdhPl3013E8biRrrlMgegz42PdW8cgJE"
-        }
-      ]
-    },
-    {
-      "query": "sun",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T09:00:00Z",
-      "related_news_urls": [
-        "https://www.sun-sentinel.com/2026/12/04/civility-in-black-and-white-letters-to-the-editor/",
-        "https://lasvegassun.com/news/2026/dec/04/test-your-knowledge-of-recent-news-events/",
-        "https://www.espn.com/womens-college-basketball/story/_/id/50670472/florida-coach-cites-culture-standards-decision-dismiss-players"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBak8arGMmaeaT-ZLu6Xlf5YA7N2G6OJHLaHjluB_kM1Ro6RME-alr-LAOPXY",
-      "image_credit": "Sun Sentinel",
-      "news": [
-        {
-          "url": "https://www.sun-sentinel.com/2026/12/04/civility-in-black-and-white-letters-to-the-editor/",
-          "title": "Civility, in black and white | Letters to the editor",
-          "publisher": "Sun Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBak8arGMmaeaT-ZLu6Xlf5YA7N2G6OJHLaHjluB_kM1Ro6RME-alr-LAOPXY"
-        },
-        {
-          "url": "https://lasvegassun.com/news/2026/dec/04/test-your-knowledge-of-recent-news-events/",
-          "title": "Test your knowledge of recent news events",
-          "publisher": "Las Vegas Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJf3oAP2MtQqkpBXL2O44kbGT5uqHd98rFLypeN1vHvzRFSf9YmjG8kXdR-YU"
-        },
-        {
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50670472/florida-coach-cites-culture-standards-decision-dismiss-players",
-          "title": "Florida's Tammi Reiss cites 'culture,' 'standards' in decision to dismiss players",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBHECjorJ3gFODpu7J_XD1H3BsYPT2LFa1V83DvrasSt4dYvxGGXJhz3N0J8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToFe2FbChc8FSyy7wSfZr9VLxrKe9_OZaWTXW9XH9qTe3C74MVB_d2DVKqW4E"
         }
       ]
     }
