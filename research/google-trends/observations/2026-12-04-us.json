@@ -3,12 +3,187 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T11:01:25.914794Z",
+  "checked_at": "2026-12-04T11:30:59.633041Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "servicio de control de inmigración y aduanas",
+      "query": "boston red sox",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T11:10:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/04/sports/jarren-duran-red-sox/",
+        "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres",
+        "https://sports.yahoo.com/mlb/articles/jarren-duran-trade-obscures-red-140157145.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiJ6xUQEEctQWkzyPPa1Vt4yDEMsiAavgpDPOusjuO_pr2ajBeYtLYimGsgHk",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/04/sports/jarren-duran-red-sox/",
+          "title": "With the Red Sox, Jarren Duran went from All-Star Game MVP to a mere footnote two years later, and other thoughts",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiJ6xUQEEctQWkzyPPa1Vt4yDEMsiAavgpDPOusjuO_pr2ajBeYtLYimGsgHk"
+        },
+        {
+          "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres",
+          "title": "Red Sox trade Jarren Duran to Padres for trio of prospects",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj2wdMyTz73WnQitSEWVoo3tdpxZpTLvTl61Pd73izY8TqwZwr_lFpJpxrV_Y"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/jarren-duran-trade-obscures-red-140157145.html",
+          "title": "The Jarren Duran trade obscures the Red Sox mismanagement of Adley Rutschman",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ40MGzHq8SBfmoTem6k7Lz22vt_Iy0lgUb2gqkY_2cH7RFhx0H2QdTFTFo6Qc"
+        }
+      ]
+    },
+    {
+      "query": "weather chicago",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T11:00:00Z",
+      "related_news_urls": [
+        "https://weather.com/2026/12/02/storms/winter/record-late-first-snow-midwest-chicago",
+        "https://www.nbcchicago.com/weather/wheres-winter-chicago-could-near-60-degrees-as-december-warmth-sticks-around/4024185/",
+        "https://www.chicagotribune.com/2026/12/01/warm-fall-snow-climate-change/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR63iQhx38YVzO0c8yzuiTRJfqTh4MMgvEmT1uKiqB3bepkD3XLAiOEmwuai0U",
+      "image_credit": "The Weather Channel",
+      "news": [
+        {
+          "url": "https://weather.com/2026/12/02/storms/winter/record-late-first-snow-midwest-chicago",
+          "title": "Record wait for first snow of the season in Midwest, including Chicago",
+          "publisher": "The Weather Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR63iQhx38YVzO0c8yzuiTRJfqTh4MMgvEmT1uKiqB3bepkD3XLAiOEmwuai0U"
+        },
+        {
+          "url": "https://www.nbcchicago.com/weather/wheres-winter-chicago-could-near-60-degrees-as-december-warmth-sticks-around/4024185/",
+          "title": "Where's winter? Chicago could near 60 degrees as December warmth sticks around",
+          "publisher": "NBC 5 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU29gL21lEiv-p39TC6vPHUBdtA99RrVCori80YE_JFOMaDHzuQU7SFJb72vo"
+        },
+        {
+          "url": "https://www.chicagotribune.com/2026/12/01/warm-fall-snow-climate-change/",
+          "title": "Chicago is closing out its 2nd-warmest fall in 154 years. It’s likely to see the latest 1st snow on record.",
+          "publisher": "Chicago Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTg11xQ-1oDe23CWYPZeqtnLzPhfOJ6MnoNTrd7PzHNOpN_KdchlIRODrTNRQA"
+        }
+      ]
+    },
+    {
+      "query": "nashville weather",
       "approx_searches": "200+",
+      "published_at": "2026-12-04T11:00:00Z",
+      "related_news_urls": [
+        "https://www.wsmv.com/2026/12/03/first-alert-weather-days-two-rounds-soaking-rain-storms-middle-tennessee/",
+        "https://www.wkrn.com/weather-headlines/tn-forecast/december-3-2026/",
+        "https://fox17.com/weather/two-rounds-of-possible-severe-weather-heavy-rainfall-this-weekend-in-middle-tennessee"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqMW8T1tsOYiHc3T7vzX-cjd-5dhh0PLJMNCX4_fKRatOXlIPS5l2w8kEGNHw",
+      "image_credit": "WSMV",
+      "news": [
+        {
+          "url": "https://www.wsmv.com/2026/12/03/first-alert-weather-days-two-rounds-soaking-rain-storms-middle-tennessee/",
+          "title": "First Alert Weather Days: Two rounds of soaking rain, gusty wind, & strong storms for Middle Tennessee",
+          "publisher": "WSMV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqMW8T1tsOYiHc3T7vzX-cjd-5dhh0PLJMNCX4_fKRatOXlIPS5l2w8kEGNHw"
+        },
+        {
+          "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-3-2026/",
+          "title": "2 severe storm risks to impact Middle TN this weekend",
+          "publisher": "WKRN News 2",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9wCh1qTT9qxnmJymP2HuUBsJW30P7WKCZeMjdWS8VayOrFAutgDTLMmfrbbU"
+        },
+        {
+          "url": "https://fox17.com/weather/two-rounds-of-possible-severe-weather-heavy-rainfall-this-weekend-in-middle-tennessee",
+          "title": "Two rounds of possible severe weather, heavy rainfall this weekend in Middle Tennessee",
+          "publisher": "WZTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyZMPJPF-XkrHTwfJSxBtGpzhnzT4b1uBzINLpCvI3xs32P8I_tkUdveMFY64"
+        }
+      ]
+    },
+    {
+      "query": "sa vs ban",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T10:50:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-preview",
+        "https://www.cricbuzz.com/cricket-news/141154/bangladesh-tour-of-south-africa-2026-2nd-odi-yasir-ali-urges-bangladesh-to-stick-together-amid-losing-run-cricbuzzcom",
+        "https://sundayindependent.co.za/sport/cricket/proteas/2026-12-03-no-room-for-complacency-as-tristan-stubbs-calls-for-sharper-proteas-execution-in-gqeberha/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-preview",
+          "title": "SA vs BAN 2026/27, SA vs BAN 2nd ODI Match Preview - Super South Africa look to continue hot streak",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58"
+        },
+        {
+          "url": "https://www.cricbuzz.com/cricket-news/141154/bangladesh-tour-of-south-africa-2026-2nd-odi-yasir-ali-urges-bangladesh-to-stick-together-amid-losing-run-cricbuzzcom",
+          "title": "Yasir urges Bangladesh to stick together amid losing run",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm_aQ8wmResSVKkzIqjgTIL4037_vV8S2Y8syEcsBFme04MooiGzYA0zJy1rY"
+        },
+        {
+          "url": "https://sundayindependent.co.za/sport/cricket/proteas/2026-12-03-no-room-for-complacency-as-tristan-stubbs-calls-for-sharper-proteas-execution-in-gqeberha/",
+          "title": "No room for complacency as Tristan Stubbs calls for sharper Proteas execution in Gqeberha",
+          "publisher": "sundayindependent.co.za",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkYTatFGrPUoO7LvbcwyIm-UVoV-G5Ljfi5nP71EFjcuAkkN4zz6XxgBoyxQs"
+        }
+      ]
+    },
+    {
+      "query": "aryna sabalenka",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T10:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7833538/2026/12/03/elina-svitolina-gael-monfils-divorce-ukraine-russia-war/",
+        "https://www.telegraph.co.uk/tennis/2026/12/03/svitolina-controversy-interview-sabalenka-man-monfils/",
+        "https://www.nine.com.au/sport/tennis/elina-svitolina-interview-gael-monfils-split-explanation-aryna-sabalekna-comments-ukraine-war-20261204-p61jrk.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHK0B8UX4RhmGJcYHkgKG-twAI6ZyC6OwZsuaMSkLqCUj6_ZlOu4G1OsuxxVo",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7833538/2026/12/03/elina-svitolina-gael-monfils-divorce-ukraine-russia-war/",
+          "title": "Elina Svitolina expands on how Russian invasion of Ukraine affected marriage to Gaël Monfils",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHK0B8UX4RhmGJcYHkgKG-twAI6ZyC6OwZsuaMSkLqCUj6_ZlOu4G1OsuxxVo"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/tennis/2026/12/03/svitolina-controversy-interview-sabalenka-man-monfils/",
+          "title": "Svitolina in fresh controversy as interviewer compares Sabalenka to a man",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQavmKgjOhnVUnsGhS3PMOOx9FQ0qX2PxHh1jKykml1bDFjTdVtfzN8R8DDr6w"
+        },
+        {
+          "url": "https://www.nine.com.au/sport/tennis/elina-svitolina-interview-gael-monfils-split-explanation-aryna-sabalekna-comments-ukraine-war-20261204-p61jrk.html",
+          "title": "‘Disasterclass’: Tennis world stunned by Svitolina’s wild interview",
+          "publisher": "Nine.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6R-4lHW0wKbnT9uPDOxkHWOkr4iP-xuDN2F4ekfCVYz1l8eLTfxeZg4g00_A"
+        }
+      ]
+    },
+    {
+      "query": "servicio de control de inmigración y aduanas",
+      "approx_searches": "500+",
       "published_at": "2026-12-04T10:40:00Z",
       "related_news_urls": [
         "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/ice-intensifica-esfuerzos-para-monitorear-publicaciones-en-redes-sociales-segun-una-investigacion-tmvo13250841",
@@ -43,36 +218,36 @@
     },
     {
       "query": "new york yankees",
-      "approx_searches": "100+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T10:40:00Z",
       "related_news_urls": [
-        "https://sports.mynorthwest.com/mlb/seattle-mariners/former-seattle-mariners-victor-robles-new-york-yankees-free-agency",
-        "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
-        "https://www.mlb.com/news/victor-robles-yankees-contract"
+        "https://www.foxnews.com/outkick-sports/mlb-pitcher-known-viral-celebrations-gets-taste-own-medicine-victor-robles-home-run",
+        "https://sports.yahoo.com/mlb/articles/york-yankees-player-goes-viral-060500794.html",
+        "https://www.si.com/onsi/minor-league-baseball/news/new-yankee-victor-robles-goes-viral-for-lidom-home-run-celebration-justin3"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyW116Ue3vRi4A1KyNInM4Q3doeVQk4mn-ujJDrQC9UdE8zvDxPqMDlUqVwtM",
-      "image_credit": "Seattle Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVBs-EVCq2Sz8_VTHTeQv6-92VjJVSxMaqP2KwZFCYVxqLCmokcZ2rNf_nuAs",
+      "image_credit": "Fox News",
       "news": [
         {
-          "url": "https://sports.mynorthwest.com/mlb/seattle-mariners/former-seattle-mariners-victor-robles-new-york-yankees-free-agency",
-          "title": "Former Mariners OF Victor Robles finds his new team in free agency",
-          "publisher": "Seattle Sports",
+          "url": "https://www.foxnews.com/outkick-sports/mlb-pitcher-known-viral-celebrations-gets-taste-own-medicine-victor-robles-home-run",
+          "title": "MLB pitcher known for viral celebrations gets taste of his own medicine during Victor Robles home run",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyW116Ue3vRi4A1KyNInM4Q3doeVQk4mn-ujJDrQC9UdE8zvDxPqMDlUqVwtM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVBs-EVCq2Sz8_VTHTeQv6-92VjJVSxMaqP2KwZFCYVxqLCmokcZ2rNf_nuAs"
         },
         {
-          "url": "https://www.mlbtraderumors.com/2026/12/yankees-greg-jones-agree-to-minor-league-deal.html",
-          "title": "Yankees, Greg Jones Agree To Minor League Deal",
-          "publisher": "MLB Trade Rumors",
+          "url": "https://sports.yahoo.com/mlb/articles/york-yankees-player-goes-viral-060500794.html",
+          "title": "New York Yankees Player Goes Viral for Ridiculous Celebration Towards Mets Pitcher",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7Xt_UbsP7EtBaaZwUVKH8rs0udaRsG0-wVqIzXZKre_ZfCUq5Hf3sa_6Zi-s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTogQG9BDuClhF9W2aBO59CAjZHEEFabyYLKPTlUr0mIycWrkBTjE_XloFKFA"
         },
         {
-          "url": "https://www.mlb.com/news/victor-robles-yankees-contract",
-          "title": "Yankees bringing in Robles on Minor League deal (source)",
-          "publisher": "MLB.com",
+          "url": "https://www.si.com/onsi/minor-league-baseball/news/new-yankee-victor-robles-goes-viral-for-lidom-home-run-celebration-justin3",
+          "title": "New Yankee Victor Robles Goes Viral for LIDOM Home Run Celebration",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTqAiuSoMehe1PapcRwchkNCfTxfXxYHvunTPsxvM1q2RfKiOT48koXnGhAso"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaMn9hxXSYJE64vjFN7JRhVrttD4m6JawefH5Xd1mUomG0S2GpB4MzquI2qaM"
         }
       ]
     },
@@ -81,20 +256,13 @@
       "approx_searches": "200+",
       "published_at": "2026-12-04T10:30:00Z",
       "related_news_urls": [
-        "https://www.fox5atlanta.com/news/weekend-weather-storms-flooding-risk-return-north-georgia-friday",
         "https://www.wsbtv.com/news/local/risk-strong-severe-storms-today-flooding-threat-this-weekend/S3YHUGV52JGNPOJFCXYNGAF7DQ/",
-        "https://www.atlantanewsfirst.com/2026/12/03/first-alert-forecast-dry-today-with-rain-returning-friday/"
+        "https://www.atlantanewsfirst.com/2026/12/03/first-alert-forecast-dry-today-with-rain-returning-friday/",
+        "https://www.fox5atlanta.com/news/weekend-weather-storms-flooding-risk-return-north-georgia-friday"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR80sT7fkZMZQQG_ETD6scpy_FHJTl2iZmimLZgIDXP_JiI4PbJPhdxGzLWsQo",
-      "image_credit": "FOX 5 Atlanta",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs4osMEclrHQ8kLFUrLfhbj3buXj5GbF9eR6vk40BUBgnA-XDX39pzGbyRzEg",
+      "image_credit": "WSB-TV",
       "news": [
-        {
-          "url": "https://www.fox5atlanta.com/news/weekend-weather-storms-flooding-risk-return-north-georgia-friday",
-          "title": "Weekend weather: Storms, flooding risk return to North Georgia Friday",
-          "publisher": "FOX 5 Atlanta",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR80sT7fkZMZQQG_ETD6scpy_FHJTl2iZmimLZgIDXP_JiI4PbJPhdxGzLWsQo"
-        },
         {
           "url": "https://www.wsbtv.com/news/local/risk-strong-severe-storms-today-flooding-threat-this-weekend/S3YHUGV52JGNPOJFCXYNGAF7DQ/",
           "title": "Risk for strong to severe storms today, flooding threat this weekend",
@@ -108,6 +276,13 @@
           "publisher": "Atlanta News First",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDzQyViDHQxZgnk349pQQuwS7GzrgsgLfkND0Iv8gh35WyK26dAKcH5LRDobk"
+        },
+        {
+          "url": "https://www.fox5atlanta.com/news/weekend-weather-storms-flooding-risk-return-north-georgia-friday",
+          "title": "Weekend weather: Storms, flooding risk return to North Georgia Friday",
+          "publisher": "FOX 5 Atlanta",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR80sT7fkZMZQQG_ETD6scpy_FHJTl2iZmimLZgIDXP_JiI4PbJPhdxGzLWsQo"
         }
       ]
     },
@@ -116,20 +291,13 @@
       "approx_searches": "200+",
       "published_at": "2026-12-04T10:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/news/articles/nc-lottery-pick-3-day-043003624.html",
         "https://nclottery.com/NewsBlogDetails/2026/12/3/Rutherford-County-man-had-to-triple-check-his-1-million-win",
-        "https://myfox8.com/lottery/winston-salem-woman-wins-2-million-after-buying-lottery-ticket-at-convenience-store/"
+        "https://myfox8.com/lottery/winston-salem-woman-wins-2-million-after-buying-lottery-ticket-at-convenience-store/",
+        "https://www.wxii12.com/article/winston-salem-woman-wins-2-million-lottery-no-taxes/74601577"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjtR4UGFT01ZDATHYem1pcLUEWpqdWoce1Qh5UJLEzlrnUn9vP6HKE66eah18",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThcGE-aI9QfYsw0h8VsUZQoQB2MXqcL0ZvFieGIqmgq_ueditwd2cmx9hv8U4",
+      "image_credit": "NC Education Lottery",
       "news": [
-        {
-          "url": "https://www.yahoo.com/news/articles/nc-lottery-pick-3-day-043003624.html",
-          "title": "NC Lottery Pick 3 Day, Pick 3 Evening results for Dec. 3, 2026",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjtR4UGFT01ZDATHYem1pcLUEWpqdWoce1Qh5UJLEzlrnUn9vP6HKE66eah18"
-        },
         {
           "url": "https://nclottery.com/NewsBlogDetails/2026/12/3/Rutherford-County-man-had-to-triple-check-his-1-million-win",
           "title": "Rutherford County man had to triple check his $1 million win",
@@ -143,6 +311,13 @@
           "publisher": "FOX8 WGHP",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0fpbrCxIkRSA764WKqv8CzY_epeIxP-2ht29zP8rYKnbW6rWWmXQpKCYr47Q"
+        },
+        {
+          "url": "https://www.wxii12.com/article/winston-salem-woman-wins-2-million-lottery-no-taxes/74601577",
+          "title": "No taxes? How a Triad woman won $2 million in the lottery",
+          "publisher": "WXII",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe3pIq2x9_SOOrNIyE-guppl5fEAh_meTQjNzvVckQkUDAkviFQE54c1c15h4"
         }
       ]
     },
@@ -178,181 +353,6 @@
           "publisher": "blogTO",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR7Nz1JFia-4Nlc12wqTyfN_SyitDRDyXtBzP_HJNEj4Mh-QjLugUgwXj9z9U"
-        }
-      ]
-    },
-    {
-      "query": "sarov",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T10:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/c8zx9325q13eo",
-        "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
-        "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREbiROqrnlORpmnEXbQTTk5PXj0WV1gKBNbw6WZLPKmKJ0MJ02ITODrIpBinA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/c8zx9325q13eo",
-          "title": "Sarov: Serious incident with casualties reported at Russian nuclear centre",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREbiROqrnlORpmnEXbQTTk5PXj0WV1gKBNbw6WZLPKmKJ0MJ02ITODrIpBinA"
-        },
-        {
-          "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
-          "title": "Five staff at Russian nuclear arms research facility killed in unspecified incident",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfJEL6TUdyjJcfK9Q_Ac2JSw96sLk3iQ62CdiajNcX5dblasP4qsBqj6hVDOA"
-        },
-        {
-          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-          "title": "Five killed in fire at Russian nuclear research centre",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXElQgUXQwgBQYswBj8A7hPjYR-0561_xUm4P2V-DSvwMFm-XSam70S_MUgc0"
-        }
-      ]
-    },
-    {
-      "query": "detroit tigers",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T10:00:00Z",
-      "related_news_urls": [
-        "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/02/scott-harris-says-tigers-could-make-more-signings-after-mlbs-lockout/93050865007/",
-        "https://www.freep.com/story/sports/columnists/jeff-seidel/2026/12/03/mlb-lockout-detroit-tigers-scott-harris/93057374007/",
-        "https://www.mlive.com/tigers/2026/12/mlbs-offseason-is-on-hold-how-much-work-do-the-tigers-have-left.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd7Bc2GEEpka_JDn7zE3ojHIw9vkHc4_lnJAAhLAcBYqi3nIKMnk1SfQwNNuo",
-      "image_credit": "The Detroit News",
-      "news": [
-        {
-          "url": "https://www.detroitnews.com/story/sports/mlb/tigers/2026/12/02/scott-harris-says-tigers-could-make-more-signings-after-mlbs-lockout/93050865007/",
-          "title": "Tigers president Scott Harris: More signings possible after lockout",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd7Bc2GEEpka_JDn7zE3ojHIw9vkHc4_lnJAAhLAcBYqi3nIKMnk1SfQwNNuo"
-        },
-        {
-          "url": "https://www.freep.com/story/sports/columnists/jeff-seidel/2026/12/03/mlb-lockout-detroit-tigers-scott-harris/93057374007/",
-          "title": "How could Detroit Tigers handle either a short or long lockout?",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoGIYvFfd_qq-gdwzIUdDaWJadTSl2u7gocblMJfStmWScU69Nr9311g6MaV4"
-        },
-        {
-          "url": "https://www.mlive.com/tigers/2026/12/mlbs-offseason-is-on-hold-how-much-work-do-the-tigers-have-left.html",
-          "title": "MLB’s offseason is on hold. How much work do the Tigers have left?",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRwaDbG2XqiWjXHlZVlf5xM762OXiGem1mGSju4Rs4979IuE8CYriFmkP0nHA"
-        }
-      ]
-    },
-    {
-      "query": "sydney kings",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T10:00:00Z",
-      "related_news_urls": [
-        "https://sportsbook.fanduel.com/basketball/australian-nbl./sydney-kings-@-illawarra-hawks-36380183",
-        "https://suaragarut.id/en/sydney-kings-illawarra-hawks-round-11",
-        "https://www.betseeker.com.au/nbl/nbl-tips/nbl-betting-tips-nbl-round-11-2026-predictions/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM",
-      "image_credit": "FanDuel Sportsbook",
-      "news": [
-        {
-          "url": "https://sportsbook.fanduel.com/basketball/australian-nbl./sydney-kings-@-illawarra-hawks-36380183",
-          "title": "Sydney Kings @ Illawarra Hawks Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKpB37eVtJ35GtEJ9HMZb-r-V089BFg_zwuuzJSZB6qWwQelizt5DrOCkL9lM"
-        },
-        {
-          "url": "https://suaragarut.id/en/sydney-kings-illawarra-hawks-round-11",
-          "title": "Sydney Kings Face Illawarra Hawks in Round 11 Clash",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzr67Cb8xbsaed9A99dNAmQOOqqRZ9Xt3DUVKUYK3Ts9zdPCjspRYD4QqWhVc"
-        },
-        {
-          "url": "https://www.betseeker.com.au/nbl/nbl-tips/nbl-betting-tips-nbl-round-11-2026-predictions/",
-          "title": "NBL Betting Tips - NBL Round 11 - 2026 Predictions",
-          "publisher": "Betseeker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRikG4Kf2yTBnp4OX8W92yuisS0J4Fu6-gJGxDsmsO3kbNkxMeOprx0OFAOjFI"
-        }
-      ]
-    },
-    {
-      "query": "rosamund pike",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T09:50:00Z",
-      "related_news_urls": [
-        "https://www.the-independent.com/arts-entertainment/films/news/rosamund-pike-james-bond-dress-red-carpet-b3095955.html",
-        "https://people.com/rosamund-pike-recalls-being-told-to-take-off-underwear-at-james-bond-premiere-over-fashion-faux-pas-12294026",
-        "https://www.news.com.au/entertainment/movies/rosamund-pike-reveals-she-was-told-to-take-knickers-off-at-australian-film-premiere/news-story/70bc37e70a2283924eb66b54837f8233"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl68n1n5KH69fP28GC5iU85bRlWJjTyKjS8iZw9sw5wng1n9D_mDf57q0kiD0",
-      "image_credit": "The Independent",
-      "news": [
-        {
-          "url": "https://www.the-independent.com/arts-entertainment/films/news/rosamund-pike-james-bond-dress-red-carpet-b3095955.html",
-          "title": "Rosamund Pike recalls ‘terrifying’ wardrobe experience at James Bond premiere",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQl68n1n5KH69fP28GC5iU85bRlWJjTyKjS8iZw9sw5wng1n9D_mDf57q0kiD0"
-        },
-        {
-          "url": "https://people.com/rosamund-pike-recalls-being-told-to-take-off-underwear-at-james-bond-premiere-over-fashion-faux-pas-12294026",
-          "title": "Rosamund Pike Recalls Being Told to ‘Take off’ Her Underwear at James Bond Premiere Over Fashion Faux Pas",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKG4xHgepivVwLlXBaxMkeri1Kkm6AXyGoEHc19TTl21lsrYn7891E7Yt0XPA"
-        },
-        {
-          "url": "https://www.news.com.au/entertainment/movies/rosamund-pike-reveals-she-was-told-to-take-knickers-off-at-australian-film-premiere/news-story/70bc37e70a2283924eb66b54837f8233",
-          "title": "Star told to take ‘knickers off’ at Oz premiere",
-          "publisher": "News.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpCKPUo73ASrbBWSCRW4WPJB49VvrB02QxiqWRhyBr1vN6gynMo3_52KYhp6Y"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 news",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T09:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/us/articles/gta-6-pc-port-developer-181736500.html",
-        "https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000",
-        "https://www.pcmag.com/news/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShjbhIp_d7q7wDvyeLOAzBtuBjqJwnX5YKyVNURV97sWF8lyy00Lxem4Nu65o",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/us/articles/gta-6-pc-port-developer-181736500.html",
-          "title": "GTA 6 PC Port Developer Reportedly Arrested Over Alleged $600,000 Claude AI Exploit",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShjbhIp_d7q7wDvyeLOAzBtuBjqJwnX5YKyVNURV97sWF8lyy00Lxem4Nu65o"
-        },
-        {
-          "url": "https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000",
-          "title": "VIctory Falls in Take-Two's Latest DMCA Wave Against GTA 6 PC Ports, Total Nears 14,000",
-          "publisher": "TechPowerUp",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO_2jecxrDI361EXtc6E6PARyUs5wyE_jmc0clAgLq0qIUanKdJw_l32hRB0w"
-        },
-        {
-          "url": "https://www.pcmag.com/news/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains",
-          "title": "GTA 6 Faces Threat of Widespread Piracy After Torrent of PC Port Gains Steam",
-          "publisher": "PCMag",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToFe2FbChc8FSyy7wSfZr9VLxrKe9_OZaWTXW9XH9qTe3C74MVB_d2DVKqW4E"
         }
       ]
     }
