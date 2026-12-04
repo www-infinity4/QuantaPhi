@@ -5,22 +5,22 @@ state: source_tested
 dot: "🔴"
 progress_percent: 62
 progress_basis: "Six original SVG image-generator Quick Cards driven by reviewed source records and 14 video records; focused CI and isolated Android Chromium tests passed. Independent review, merge, live provider, deployment and full Android acceptance remain."
-sessions_spent: 2
+sessions_spent: 3
 sessions_remaining_estimate: "unknown; independent review, Android browser and publish stages pending"
-agent: "ChatGPT"
+agent: "Copilot"
 lease_id: null
 fence: null
 lease_expires_at: null
 task_session_id: null
 repo: www-infinity4/QuantaPhi
 branch: feat/oracle-creative-media-1603-20261107
-last_observed_utc: "2026-11-07T21:44:01Z"
-tests: "PR #1792 head 466f16c50728495068bbfe98782e3de379c24794: focused workflow run 42417206114 succeeded, including reviewed catalogs, discovery queue failures, Image Printer regression, SVG/PNG browser tests at 320/360/393px. Main has moved; this is not post-merge/live evidence."
+last_observed_utc: "2026-12-03T08:32:29Z"
+tests: "PR #1792 integration ad6da1be9f572fbff72b2adf5d9f2f0367986f3d and subsequent review repairs: local artist radio 16/16, directory/story/catalog 43/43, integrated premium/adult browser 14/14, image studio and generator browser checks passed. Exact-head CI and live acceptance remain pending."
 merged: false
 deployed: false
 live_verified: false
-blocker: "Independent approval unavailable; PR conflicts/main drift may recur; live Cloudflare image rendering, external videos, 21+ and deployed Android acceptance unverified."
-next_action: "Obtain independent source/rights review, reconcile latest main, verify exact-head required checks; then permitted merge and live Android/Cloudflare readback."
+blocker: "Independent approval and exact-head CI pending; main may move again; live Cloudflare image rendering, external videos, 21+ and deployed Android acceptance unverified."
+next_action: "Inspect all required CI checks on the final PR head and return failures for repair before independent owner review."
 ---
 
 # TICKET-1603 — Oracle Octaves creator, physics, media and optional 21+ carousels
@@ -233,7 +233,7 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 
 - **Owner URL:** https://youtu.be/Cmar9xsX7AU?is=YWng5VM-aunwtlOg; canonical https://www.youtube.com/watch?v=Cmar9xsX7AU. Public watch page title observed as "The girls make a treat - July 1, 2024". The date embedded in this title does not independently establish publication date.
 - **Continuity:** Canonical issue #1603, existing draft PR #2057, branch `feat/youtube-owner-5links-1603-20261121`. Reused existing Public/Media catalog, individual Quick Card factory and View more/mixed creator viewer. No new ticket, second viewer or guessed publisher/channel.
-- **RED regression:** Test-first commit `3045a6be30215ebd057bf3d4bf47975f13664605` added the ID/title/URL/card registry/Media placement contract. GitHub Creator post Quick Cards run [44924250575](https://github.com/www-infinity4/QuantaPhi/actions/runs/44924250575) failed on the new "girls make a treat" regression, 110/111 passed (one expected red). 
+- **RED regression:** Test-first commit `3045a6be30215ebd057bf3d4bf47975f13664605` added the ID/title/URL/card registry/Media placement contract. GitHub Creator post Quick Cards run [44924250575](https://github.com/www-infinity4/QuantaPhi/actions/runs/44924250575) failed on the new "girls make a treat" regression, 110/111 passed (one expected red).
 - **GREEN source:** Catalog commit `62fc37eb67759fcfa5dc573f5a47a095116ffd7a` adds one original watch link, null publishing date, false publisher verification and general-media classification. Direct GitHub source readback verified the ID exactly once in 19 owner links; existing card and in-card View more/6-item paging are reused. Exact-head Creator post run [44924263006](https://github.com/www-infinity4/QuantaPhi/actions/runs/44924263006) and real interactive run [44924263028](https://github.com/www-infinity4/QuantaPhi/actions/runs/44924263028) were in progress at observation, not marked passing.
 - **Boundaries:** Video/page title checked; channel and creator membership, upload date, embed availability and copying rights remain unverified. This is NOT a copied video, encrypted backup, full-channel import, sponsorship, adult or Family TV placement. No signed Moltnook lease observed.
 - **Status estimate:** source_staged; 3/7 scoped stages (source capture, card catalog/readback, RED test) met; 1 documented session, sessions remaining unknown. Await exact-head CI, independent source review, overlap reconciliation with existing media PRs, permitted merge and Cloudflare/browser + physical Android acceptance. No production/live claim.
@@ -468,3 +468,15 @@ next_action: "Obtain independent source/rights review, reconcile latest main, ve
 - One new owner source record, using existing Oracle Public/Media card, click-to-play and original link. No replacement or channel import. Watch-page retrieval failed; title, creator, content classification, rights and playback not independently verified. General-media is existing catalog routing, not a content safety certification.
 - Test-first commit a4fd56503c14ce5159495ac7d7cd2d145f939197; source commit a07a9ca306630dcafa27a60d64f73980be5a1018. RED execution not observed; exact-head CI, review, merge, production and Android acceptance remain unverified.
 - State: implementing, 2/6 scoped gates estimated; one session, remaining unknown. Next: verify exact-head required CI and source review, then eligible guarded merge and public/Android acceptance.
+
+## 2026-12-03 · PR #1792 integration repair
+
+- **Scope:** owner comment on PR #1792; continued issue #1603, without a new signed runner lease, wallet action, deployment or PR merge.
+- **Source integration:** merge commit `ad6da1be9f572fbff72b2adf5d9f2f0367986f3d` has parents `d5631193e2a35fd8e8dfa76d682dee19e7509ab4` and then-current main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66`. Preserved main's relocated pinned deck and age preference alongside dedicated creator and adult lanes, plus both ticket histories.
+- **Radio diagnosis:** [run 42452588545](https://github.com/www-infinity4/QuantaPhi/actions/runs/42452588545) failed four source assertions on the prior head; current main supplied updated track-ID and script-version contracts. Local workflow command passed 16/16 at the integration commit without modifying those tests.
+- **Local receipts:** requested generator source audit/catalog and curated catalog suites 13/13; nine workflow syntax checks; original deck and Identity Shield tests; original Image Printer and generator SVG/PNG Chromium checks; premium-card Chromium 5/5 at 360px. These are local results, not exact-head GitHub CI, physical Android or live provider receipts.
+- **Artifact correction:** an intermediate progress commit inadvertently included browser test dependencies; `6ae6ba6083b7fb452282a5a09edfd72227a57c07` removes them and ignores generated `node_modules/` and `test-results/`. They are absent from the final tree.
+- **Status:** 🔴 source tested, scoped progress remains ~62% estimated (source/catalog/local tests done; independent review, exact-head CI, PR merge, deployment, external playback and physical Android acceptance pending). Three documented sessions for this PR subset, remaining unknown. Next action: inspect all required CI checks on the final PR head.
+- **Independent review:** identified four integration regressions: closed directory listings remained reachable, search could lose its original story, old lane card aliases failed, and two existing dispensary cards were omitted. Repairs restore the directory close lifecycle and hidden state, preserve search ownership, recognize legacy links, and derive static store cards from the existing 14-record catalog. Local focused directory/story/catalog checks passed 43/43; premium/adult browser tests passed 12/12, including new regressions. Independent re-review and exact-head CI remain pending.
+- **Re-review:** identified delayed home-reader relocation and the older `adult-store-*` feed aliases as additional cases; targeted repairs and browser tests address both, with 14/14 premium/adult browser cases passing. `test/pixie-quick-card.test.cjs` also fails its missing `data-oracle-spotlight` source assertion on both pre-merge branch and main, independently of this repair; it remains unresolved.
+- **Security scan:** CodeQL completed Actions and Python only, timing out on remaining languages. It reported missing workflow token permissions in `.github/workflows/phi-image-quality.yml`, unchanged from main; this existing finding remains open and is not a release approval.

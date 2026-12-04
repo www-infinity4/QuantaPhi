@@ -18,10 +18,11 @@ test('available-card chooser exposes original tools plus all 17 actual source se
  await expect(stage.getByText('Unrelated publisher')).toHaveCount(0);
  await page.locator('.oracle-card-library summary').click();
  const options=await page.locator('#oracleCardChooser option').allTextContents();
- expect(options.length).toBeGreaterThan(25);expect(options.some(x=>x.includes('Write a story'))).toBeTruthy();expect(options.some(x=>x.includes('NASA Image Library'))).toBeTruthy();
- await page.locator('#oracleCardChooser').selectOption('phiStoryWriter');
- await expect(stage.locator('#sw-idea')).toBeVisible();await stage.locator('#sw-idea').fill('Preserve this story draft');
- await expect(stage.locator('.oracle-original-cover')).toBeVisible();
+ expect(options.length).toBeGreaterThan(25);expect(options.some(x=>x.includes('NASA Image Library'))).toBeTruthy();
+ await expect(page.locator('#oracleCardChooser option[value="phiStoryWriter"]')).toHaveCount(0);
+ const creative=page.locator('#ioc-creative');
+ await creative.getByRole('button',{name:'Next Oracle Creator Studio card'}).click();
+ await expect(creative.locator('#sw-idea')).toBeVisible();await creative.locator('#sw-idea').fill('Preserve this story draft');
  await page.locator('#oracleCardChooser').selectOption('source-pcgs');
  await stage.getByRole('button',{name:'Next item ›'}).click();await expect(stage.getByText('1891-CC Morgan Dollar',{exact:true})).toBeVisible();
  const itemActions=stage.locator('.premium-selected .qca-toolbar');
@@ -30,7 +31,10 @@ test('available-card chooser exposes original tools plus all 17 actual source se
  await itemActions.getByRole('button',{name:'☆ Star',exact:true}).click();
  await itemActions.getByRole('button',{name:'+ Collect',exact:true}).click();
  await expect(itemActions.getByRole('button',{name:'✓ Collected',exact:true})).toBeVisible();
- await page.locator('#oracleCardChooser').selectOption('phiStoryWriter');await expect(stage.locator('#sw-idea')).toHaveValue('Preserve this story draft');
+ await creative.getByRole('button',{name:'Previous Oracle Creator Studio card'}).click();
+ await creative.getByRole('button',{name:'Next Oracle Creator Studio card'}).click();
+ await expect(creative.locator('#sw-idea')).toHaveValue('Preserve this story draft');
+ expect(await creative.locator('.ioc-stage').evaluate(el=>el.getBoundingClientRect().right<=innerWidth)).toBeTruthy();
  expect(await stage.evaluate(el=>el.getBoundingClientRect().right<=innerWidth)).toBeTruthy();
 });
 test('Following keeps only opted-in sources and shelf mode reveals restored cards',async({page})=>{
@@ -58,10 +62,51 @@ test('unavailable sources are explicit and do not fabricate an item',async({page
  await expect(card.locator('.premium-state')).toContainText('unavailable right now',{timeout:20000});await expect(card.locator('.premium-selected')).toHaveCount(0);
 });
 
+test('legacy story links select their original card without stealing a search-owned reader',async({page})=>{
+ await fixtures(page);await page.goto(base+'/?card=pixie',{waitUntil:'domcontentloaded'});
+ const lane=page.locator('#ioc-realms');
+ await expect(lane.locator('.ioc-stage #pixieStoryCard')).toBeVisible({timeout:20000});
+ await lane.getByRole('button',{name:'Previous Physics · Stories · Realms · Games card'}).click();
+ await expect(lane.locator('.ioc-stage #infiniteBook')).toBeVisible();
+ await page.evaluate(()=>window.dispatchEvent(new CustomEvent('quantaphi:search-start',{detail:{query:'synthetic test topic',run:901}})));
+ await expect(page.locator('#result #infiniteBook')).toHaveCount(1);
+ await lane.getByRole('button',{name:'Next Physics · Stories · Realms · Games card'}).click();
+ await expect(page.locator('#result #infiniteBook')).toHaveCount(1);
+ await lane.getByRole('button',{name:'Previous Physics · Stories · Realms · Games card'}).click();
+ await expect(page.locator('#result #infiniteBook')).toHaveCount(1);
+ await expect(lane).toContainText('currently unavailable in this carousel');
+ await page.evaluate(()=>window.dispatchEvent(new Event('quantaphi:new-search')));
+ await expect(lane.locator('.ioc-stage #infiniteBook')).toBeVisible();
+ await expect(page.locator('#infiniteBook')).toHaveCount(1);
+});
+
+test('legacy reader feed ID opens its original lane card',async({page})=>{
+ await fixtures(page);await page.goto(base+'/?card=reads-realms',{waitUntil:'domcontentloaded'});
+ await expect(page.locator('#ioc-realms .ioc-stage #infiniteBook')).toBeVisible({timeout:20000});
+});
+
+test('delayed reader initialization preserves the selected home card',async({page})=>{
+ await fixtures(page);
+ let release;const delayed=new Promise(resolve=>{release=resolve});
+ await page.route('**/infinite-book-catalog.json',async route=>{
+  const response=await route.fetch();await delayed;await route.fulfill({response});
+ });
+ await page.goto(base+'/?card=reads-realms',{waitUntil:'domcontentloaded'});
+ const reader=page.locator('#ioc-realms .ioc-stage #infiniteBook');
+ await expect(reader).toBeVisible({timeout:20000});
+ const catalog=page.waitForResponse(response=>response.url().includes('/infinite-book-catalog.json'));
+ release();
+ await catalog;
+ await expect(page.locator('#infiniteBook .ib-status')).toContainText('Reads & Realms',{timeout:20000});
+ await expect(reader).toBeVisible();
+ await expect(page.locator('#infiniteBook')).toHaveCount(1);
+});
+
 test('a shared original-tool link waits for its actual controls before spotlighting',async({page})=>{
  await fixtures(page);await page.goto(base+'/?card=phiStoryWriter',{waitUntil:'domcontentloaded'});
- await expect(page.locator('#oracleCardStage #sw-idea')).toBeVisible();
- await expect(page.locator('#oracleCardStage .oracle-original-cover h2')).toHaveText('Story Writer');
+ await expect(page.locator('#ioc-creative #sw-idea')).toBeVisible({timeout:20000});
+ await expect(page.locator('#ioc-creative #phiStoryWriter h2').first()).toHaveText('Story Writer');
+ await expect(page.locator('#oracleCardStage #sw-idea')).toHaveCount(0);
 });
 
 

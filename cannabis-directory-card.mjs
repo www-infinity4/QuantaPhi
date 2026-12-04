@@ -193,11 +193,13 @@ if(root){
  }
  enter.addEventListener('click',()=>{acknowledged=true;gate.hidden=true;form.hidden=false;hide.hidden=false;
   nationalSession++;for(const c of cardChildren())c.hidden=false;
+  globalThis.window?.dispatchEvent?.(new CustomEvent('quantaphi:directory-cards-ready'));
   void search();void expandNationwide(nationalSession);
  });
  form.addEventListener('submit',e=>{e.preventDefault();version++;loading=false;submit.disabled=false;page=0;void search()});
  prev.addEventListener('click',()=>{if(index>0){index--;render()}});
  next.addEventListener('click',()=>{if(index<rows.length-1){index++;render()}else if(hasMore&&!loading){void search(true)}});
  hide.addEventListener('click',close);
+ document.addEventListener?.('oracle:adult-hidden',close);
  // Deliberate Previous/Next navigation only; never auto-advance while someone reads.
 }
