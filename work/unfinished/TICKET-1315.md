@@ -3,27 +3,34 @@ issue: 1315
 project: "QuantaPhi Quant feed/ads and privacy"
 source_requests:
   - https://github.com/www-infinity4/QuantaPhi/issues/1315
-state: implementing
-dot: "🔴"
+state: blocked
+dot: "🟠"
 progress_percent: 18
-progress_basis: "Issue scoped, no independently accepted product, partner grant, payout or email send; Explainable in-app ranking, sponsor disclosure, consented metrics and zero unrelated wallet mutation"
-sessions_spent: 3
+progress_basis: "Estimated 18%, carried forward: source-tested ranking/telemetry is partial; accepted personal ranking, approved sponsorship, production release and real-user verification remain incomplete"
+sessions_spent: 12
 sessions_remaining_estimate: unknown
-agent: "ChatGPT issue scoping, no coordinator lease"
+agent: "Copilot PR #1781 integration repair; no coordinator lease claimed"
 lease_id: null
 lease_expires_at: null
 task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
-branch: feat/otc-blue-star-neosporin-carousel-20261107
-head_sha: null
-pr: null
-tests: []
+branch: trend-card-orange-pilot-20261107
+head_sha: f9e2c7edb99563b085ceabc3af26606d08603b45
+last_observed_utc: "2026-12-03T08:38:14Z"
+pr: 1781
+tests:
+  - "Infinity Trend-to-Card pilot checks run 42348331838: passed on 542f8249e13a42822ab38efb9d42ba627a48429d"
+  - "Repair source f9e2c7e: 19/19 required pilot Node tests; combined pilot/account/feed regressions 64/64"
+  - "Six focused Chromium checks passed, including delayed Orange and Quant responses across account switch; two essentials checks and one retired-card browser test passed"
+  - "Final browser run on repair f9e2c7e: 81/85 passed; all four image failures independently reproduced on untouched main cb130a4"
+  - "Merge-head pilot CI 47066564140 and interactive CI 47066563935: action_required, zero executed jobs; not CI success"
+  - "Exact repair-head pilot CI 47068245475: action_required; not CI success"
 merged: false
 deployed: false
 live_verified: false
-blocker: "External provider qualification and/or account-specific delegated permissions not yet verified"
-next_action: "Verify exact-head interactive card CI and responsive browser, then review/merge minimal OTC card PR and confirm live Oracle deep links"
+blocker: "Exact-head GitHub Actions approval required; four inherited image browser failures, incomplete CodeQL and inherited workflow-permissions alert remain reported; independent review, real-user Android receipt, production binding and public ad moderation remain gated"
+next_action: "Root must approve and inspect exact-head PR #1781 checks and independent review, including the documented main-baseline failures, before considering merge"
 ---
 
 # TICKET-1315: QuantaPhi Quant feed/ads and privacy
@@ -60,6 +67,23 @@ Explainable in-app ranking, sponsor disclosure, consented metrics and zero unrel
 
 ## Session receipt
 GitHub issue created during the owner-request scoping session; checkpoint staged in a documentation-only branch. No real implementation, provider consent, commercial payout or outside send has occurred.
+
+## November 7 · Trend-to-Card engineering receipt (second documented session)
+- Source draft on `trend-card-orange-pilot-20261107`: static public creator shelf next to sponsor board; `trend-card-core.mjs` source/Quant review gates; isolated D1 Worker and SQL; 8 durable role definitions and authenticated claim/complete paths; Pink Floyd *Animals 50* official-source row proposed only; docs and focused Node tests.
+- Local test record: seven initial focused tests passed, with additional lease/receipt scenario added afterward. GitHub CI and Android readback not yet established.
+- No active coordinator lease claimed; this is not an assertion eight autonomous agents were spawned or a Cloudflare Worker deployed. No wallet, customer identity or production state mutated.
+- Orange approval route deliberately 503 until an actual trusted Quant AI verdict and reviewer grant are connected. Nothing auto-posts.
+- Next action: open reviewable PR, check exact-head CI, inspect worker security and Red/Green Android behavior, then deploy to isolated staging if approved.
+
+## November 7 · On-demand Quant AI correction and implementation (third documented session)
+- Independently inspected Cloudflare: production `quant-ai` Worker has `DB` (Quant-AI), `QUANTA_DB` (infinity-ledger), `IDENTITY_DB` (starquest-ledger), and `quantaphi-site` already binds two service aliases to the existing `quant-ai` Worker. No new model, Quant mint, wallet transfer, account secret or permanent model loop needed.
+- Verified bounded aggregate **all-account** counts only: the Quant AI D1 had 0 packet/tag/event rows; the authoritative ledger had 37 committed searches, 471 card interactions, 97 collected items and 202 research revisions. These are not any one person's counts and no identity or raw personal record was released in the report.
+- Added `workers/trend-card-engine/quant-decision.mjs` to read the existing databases only on authenticated explicit `consent:true` request. It resolves the existing SQ device token server-side; requires active wallet; reads **only that user's** bounded committed search history, interactions, collects, and permissioned/active Quant tag evidence; returns ranked card IDs/reasons and evidence counts without wallet IDs or raw queries. It never grants public ad placement.
+- Added `POST /decision` and restricted CORS to staged Trend-to-Card Worker; updated D1/service bindings and deployed a new Cloudflare staging version `6fa83626-9f32-4f95-bf17-7ab0b34525bf`, deployment `7f92a1d3-4b27-4c36-b52c-cc0c976485a1`. Verified `/health` readback shows both Quant AI service and data connections true, `decision_mode=on_demand_per_user`, zero active autonomous bots. `/featured` returns no publicly approved items, as intended.
+- Updated Orange's durable D1 job from blocked to **queued**, because existing Quant AI evidence is available and actual work is triggered only when a permitted user requests a recommendation. This does not clear the independent public rights/moderation blocker.
+- Added `quanta-feed-orange.mjs`, optional For You/Next handoff, and a private site Worker route via `TREND_CARD_ENGINE`, staged on PR #1781 only. Missing binding fails closed, legacy Quant ranking remains fallback; visitor selection triggers the read, not background periodic scoring.
+- Dedicated `Infinity Trend-to-Card pilot checks` CI run 42348331838 passed. Broader repo still reports an artist radio source failure; Android browser status requires final inspection. Source PR #1781 is **open/draft/unmerged**, production homepage and same-origin Orange proxy not yet live. No actual signed-in visitor request verified yet; do not call it production complete.
+- Next single action: Red review broad CI and verify site-binding + signed-in synthetic Android browser acceptance, then release through approved merge and on-site readback.
 
 ## November 8, 2026 CT · Quant event ingestion source stage
 
@@ -136,3 +160,15 @@ GitHub issue created during the owner-request scoping session; checkpoint staged
 ### November 17 follow-up · preserve unsent composer on card-context request
 - Test-first: 4th focused regression initially failed because retry status helper was absent; after the correction 4/4 focused Node tests passed locally and parser check passed. Bubbles keeps an existing unsent message intact and tells the user to retry; no queued message or secret is overwritten.
 - Exact-head CI, independent review, production and Android still unverified for this follow-up commit.
+
+## December 3, 2026 UTC · PR #1781 integration and authenticated Orange repair
+
+- **Request/scope:** [owner repair comment](https://github.com/www-infinity4/QuantaPhi/pull/1781#issuecomment-7371890780); same open [#1315](https://github.com/www-infinity4/QuantaPhi/issues/1315), same branch `trend-card-orange-pilot-20261107`. Copilot performed one bounded source/test repair; no coordinator claim or active lease is asserted. Twelve session receipts are now documented across the combined checkpoint; remaining sessions/effort are unknown. Issue-wide progress remains the prior estimated **18%**, not production acceptance.
+- **True merge:** `01fc88aab4783805534c70939914ae27355ab9a0` has parents observed feature head `d5ea9862b11a666bbd6cf86d28928f3963b26805` and freshly fetched main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` (newer than the owner's observed main). Reconciled all three conflicts. Preserved main's explicit topics/follow/hide, monotonic navigation persistence, visible-card impressions, disabled-by-default event/consent routes and all historical ticket receipts; retained Orange's private decision route and source-only creator pilot.
+- **Failure evidence:** inspected actual failed job logs from artist [42348424035](https://github.com/www-infinity4/QuantaPhi/actions/runs/42348424035) and interactive [42348423918](https://github.com/www-infinity4/QuantaPhi/actions/runs/42348423918). Artist failures were source-contract/asset-version assertions; interactive failure was Android carousel snap position (872px error), not incidental CORS console noise. Current main already contains the relevant test/source changes. After merge, the existing artist workflow's **16/16** tests and Android scroll **4/4** browser tests passed without weakening assertions.
+- **Repair commit:** `f9e2c7edb99563b085ceabc3af26606d08603b45`. Real bridge regression proved Orange's relative URL failed `new URL(target)` and the old ledger-only allowlist; added only the exact same-origin POST decision destination, disallowed query/hash/userinfo and redirects, reused the selected account's credential, and left existing ledger/wallet destinations intact. First-topic browser regression proved empty For You consumed the request attempt; explicit preference changes now invalidate and refresh Orange. A delayed-response regression reproduced account A's scores surviving an auth change; both Orange and legacy Quant requests now have invalidation guards and their in-memory scores clear on auth/storage changes, without automatically starting another account's personal request.
+- **Final focused receipts:** all four requested `test/trend-card-{engine,orange-client,quant-decision,worker}.test.mjs` files passed **19/19**; combined pilot, real bridge, account isolation, feed persistence/visible-impression tests passed **64/64**. Existing wider wallet/feed regression selection passed **81/81** before the final account guard, then the directly affected selection was rerun in the 64-test group. Focused Chromium passed **6/6**, including the held Orange/Quant responses over an account switch, first chosen topic, Next, remove/re-add and Public fallback. Existing essentials browser **2/2** and retired-card browser **1/1** passed. Other existing non-browser interactive-card, feed, Quant-event and site-route workflow commands passed; Quant-event tests **44/44**, Quant-AI route tests **19/19**. Secret scans found no secrets; changed-file syntax/whitespace checks passed.
+- **Unresolved broad browser evidence:** initial merged-source full interactive invocation passed **80/84**; final invocation against exact code commit `f9e2c7e` passed **81/85**, including the new Orange regression, with the same four failures. Failures: Google wordmark hidden; Framework source URL mismatched old `/framework/` expectation; Starrett product photo fell back to logo/icon; GUESS product photo absent. All **four independently reproduced on untouched main `cb130a4`** using the same existing tests/browser. Source modules responsible for those images are unchanged versus main. No failing assertion was removed, skipped or relaxed; these remain reported, not accepted as a green full suite.
+- **CI/review/security gates:** merge-head [pilot 47066564140](https://github.com/www-infinity4/QuantaPhi/actions/runs/47066564140) and [interactive 47066563935](https://github.com/www-infinity4/QuantaPhi/actions/runs/47066563935) are `action_required`; interactive has **zero jobs**, not a passing receipt. Exact repair-head [pilot 47068245475](https://github.com/www-infinity4/QuantaPhi/actions/runs/47068245475) is also `action_required`. Approval for fresh exact-head checks remains required. Read-only independent source review found the three repaired defects, then no further significant issue in the bounded final patch; this is not Root approval. CodeQL partially completed actions/Python, then timed out before all languages; the request after the final code commit also timed out. Its reported `actions/missing-workflow-permissions` at `.github/workflows/phi-image-quality.yml:66-84` is inherited unchanged from main and remains unmodified/out of scope. Do not treat this as a completed clean security scan.
+- **No release:** no credits/spend, wallet/asset writes, Cloudflare deployment, binding activation, force-push, PR merge, real signed-in Android acceptance or paid-ad approval was performed. Public publication and signed-receipt/owner authorization gates remain unchanged. Production acceptance and the broader issue stay open.
+- **Next single action:** Root approve and inspect exact-head CI and independent review, explicitly triaging the main-baseline browser failures and incomplete CodeQL before any merge decision. Production binding/deploy and real-user Android readback remain separately gated.
