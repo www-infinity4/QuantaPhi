@@ -3,17 +3,227 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T21:01:13.403879Z",
+  "checked_at": "2026-12-04T21:31:03.688037Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "sporting cp",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T21:10:00Z",
+      "related_news_urls": [
+        "https://www.fubo.tv/news/?p=261588",
+        "https://www.reutersconnect.com/item/primeira-liga-sporting-cp-v-maritimo/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzQxTUM5TDM",
+        "https://news.bet365.com/en-gb/article/how-to-watch-sporting-v-maritimo-live-stream-tv-channel-and-betting-odds/2026120415325799003"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5HKkvT5Uel-1mhhyGegvve8VwzDBY-aH4OF1hJcVvOC-yiCZRPxHujUt7bLU",
+      "image_credit": "Fubo",
+      "news": [
+        {
+          "url": "https://www.fubo.tv/news/?p=261588",
+          "title": "SCP vs CS Marítimo Live Stream: How to Watch Primeira Liga (Dec. 4, 2026)",
+          "publisher": "Fubo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5HKkvT5Uel-1mhhyGegvve8VwzDBY-aH4OF1hJcVvOC-yiCZRPxHujUt7bLU"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/primeira-liga-sporting-cp-v-maritimo/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzQxTUM5TDM",
+          "title": "Licensable picture: Primeira Liga - Sporting CP v Maritimo",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdVp1BeoPTpah3tlqkNFmps5vfryfBWY4KKWRCghn1lF7cl7hyYQMxuC0OLY0"
+        },
+        {
+          "url": "https://news.bet365.com/en-gb/article/how-to-watch-sporting-v-maritimo-live-stream-tv-channel-and-betting-odds/2026120415325799003",
+          "title": "How to watch Sporting v Maritimo: Live stream, TV channel & betting odds",
+          "publisher": "news.bet365.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAOop52A6snilieoSMfjaMSeH8Fq4Xa1QPJZMaKWZJwiCybD8NxXRv7ebakro"
+        }
+      ]
+    },
+    {
+      "query": "warren buffett open marriage",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T21:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html",
+        "https://www.yahoo.com/news/us/articles/inside-warren-buffetts-unconventional-marriage-221658247.html",
+        "https://www.telegraph.co.uk/news/2026/12/03/warren-buffett-billionaire-pioneered-secret-throuple/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDsr-YqdXTxmwFqn3I2SVZpizfqOFwwrndZZ-1PMUVJp9oLJqx3HNHswTNd34",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html",
+          "title": "How Warren Buffett Approached Marriage, Before Open Relationships",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDsr-YqdXTxmwFqn3I2SVZpizfqOFwwrndZZ-1PMUVJp9oLJqx3HNHswTNd34"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/inside-warren-buffetts-unconventional-marriage-221658247.html",
+          "title": "Inside Warren Buffett's unconventional marriage: How the investor lived with one woman while married to another",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRp_4lkNxdbNZgIQVbDsa66vam1xEKYu8QQbJ6j2dQIVTJNF31k1Gen_migf6w"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/news/2026/12/03/warren-buffett-billionaire-pioneered-secret-throuple/",
+          "title": "Warren Buffett: The buttoned-down billionaire who pioneered the secret ‘throuple’",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcdRMXh6JDHO1BnODgMiY3455kKslSfZgzQRGqTrPv5TzD_wi-EXI9WWQYfvo"
+        }
+      ]
+    },
+    {
+      "query": "why is bitcoin dropping",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T21:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/crypto/articles/elon-musk-says-bitcoin-faces-181547528.html",
+        "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
+        "https://www.businessinsider.com/ai-digital-encryption-cryptocurrency-bank-account-threat-nsa-elon-musk-2026-12"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-says-bitcoin-faces-181547528.html",
+          "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
+        },
+        {
+          "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
+          "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
+          "publisher": "unchainedcrypto.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHUoBezDk1z3T5J0Fhxit94zve7pDLb4ZUd5F0BBj302kp7dwn3oyjvrd9dUw"
+        },
+        {
+          "url": "https://www.businessinsider.com/ai-digital-encryption-cryptocurrency-bank-account-threat-nsa-elon-musk-2026-12",
+          "title": "Elon Musk says there's 'no immediate risk' to your bank account or crypto wallet from recent AI breakthroughs",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCW-Fa_TrdxyA6MYsNvszqUI-GIFEgBC1u_TyG2zzvw4EKmZxW7BQ31_2m_AA"
+        }
+      ]
+    },
+    {
+      "query": "flo wrestling",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T21:00:00Z",
+      "related_news_urls": [
+        "https://www.flowrestling.org/events/16140445/brackets",
+        "https://huskers.com/news/2026/12/03/top-seeded-huskers-head-west-for-cliff-keen",
+        "https://www.themat.com/news/2026/december/03/men-s-college-notebook-cliff-keen-las-vegas-collegiate-wrestling-invitational-preview"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhoOEsX7oHffeaDw0fBGtTBypUXComalmvawvKBjuYIw8awG9UnB4B497kFaM",
+      "image_credit": "FloWrestling",
+      "news": [
+        {
+          "url": "https://www.flowrestling.org/events/16140445/brackets",
+          "title": "2026 Cliff Keen Las Vegas Invitational - Brackets",
+          "publisher": "FloWrestling",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhoOEsX7oHffeaDw0fBGtTBypUXComalmvawvKBjuYIw8awG9UnB4B497kFaM"
+        },
+        {
+          "url": "https://huskers.com/news/2026/12/03/top-seeded-huskers-head-west-for-cliff-keen",
+          "title": "Top-Seeded Huskers Head West for Cliff Keen - University of Nebraska - Official Athletics Website",
+          "publisher": "huskers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCcYTcAQfukvt_VLDm9tPQ5St1PSr811Yoe0_QaY_S32J8ygXTMqDU9S9JQVE"
+        },
+        {
+          "url": "https://www.themat.com/news/2026/december/03/men-s-college-notebook-cliff-keen-las-vegas-collegiate-wrestling-invitational-preview",
+          "title": "Men’s College Notebook: Cliff Keen Las Vegas Collegiate Wrestling Invitational Preview",
+          "publisher": "USA Wrestling",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNzz1TjcCepSuGUwkzi8gMu_1TF0k1X44kM_0qmjxgicOjv5YZ67ZHpIg2DJ0"
+        }
+      ]
+    },
+    {
+      "query": "mta",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T21:00:00Z",
+      "related_news_urls": [
+        "https://abc7ny.com/post/brooklyn-subway-fire-2-workers-injured-brownsville-blaze-livonia-ave-station/20118378/",
+        "https://gothamist.com/news/subway-fire-at-brooklyn-construction-site-leaves-2-injured-including-an-mta-worker",
+        "https://www.amny.com/news/brooklyn-train-station-fire-construction-12042026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHOZFAzujCloSXuWCFLb01AG6oO5QEJo-qJP9Qxc77onB4f7wv90RZBZoleGs",
+      "image_credit": "ABC7 New York",
+      "news": [
+        {
+          "url": "https://abc7ny.com/post/brooklyn-subway-fire-2-workers-injured-brownsville-blaze-livonia-ave-station/20118378/",
+          "title": "Brooklyn subway fire: 2 workers injured in Brownsville blaze at Livonia Ave station",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHOZFAzujCloSXuWCFLb01AG6oO5QEJo-qJP9Qxc77onB4f7wv90RZBZoleGs"
+        },
+        {
+          "url": "https://gothamist.com/news/subway-fire-at-brooklyn-construction-site-leaves-2-injured-including-an-mta-worker",
+          "title": "Subway fire at Brooklyn construction site leaves 2 injured, including an MTA worker",
+          "publisher": "Gothamist",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwO4AIipkgP7C7Ol9YbHOp3Yo1CjDUrTziZppobLcbdl3RRsdYh0kpIq8QZNc"
+        },
+        {
+          "url": "https://www.amny.com/news/brooklyn-train-station-fire-construction-12042026/",
+          "title": "Three workers injured in fire at Brooklyn train station amid construction efforts | amNewYork",
+          "publisher": "amNewYork",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7o-Lk9s8X0BBz3k2MjYHEXmHkL1ix4xDYtU7qyLVZDtjBPFEZp7U29uL9xXE"
+        }
+      ]
+    },
+    {
+      "query": "fort hood",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-04T20:50:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/ckr5g7840j06o",
+        "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+        "https://www.cnn.com/2026/12/04/us/fort-hood-shooting-survivors-execution"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTzh6g4_va4EmevSRWc3GDHAl9VkuoPDX0nc5bl9S4pgkg4Hwh2KStt3ATx0U",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/ckr5g7840j06o",
+          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTzh6g4_va4EmevSRWc3GDHAl9VkuoPDX0nc5bl9S4pgkg4Hwh2KStt3ATx0U"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+          "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWA0yoP8hAEJwnfVaQMcyetT9ad43ax9_xPgHpRGo_gwVWbTu2iTerXQs9d7o"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/04/us/fort-hood-shooting-survivors-execution",
+          "title": "‘I want to stare him down’: Survivors of Fort Hood shooting prepare to face gunman at his firing squad execution",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTf9xXjJZ8vczPMmRnd4rlqoDVR9FtXZHirJoEb8hZdcZnljFZjwmgFb4w3r-g"
+        }
+      ]
+    },
     {
       "query": "oakland roots",
       "approx_searches": "500+",
       "published_at": "2026-12-04T20:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/athletic/7837072/2026/12/04/oakland-roots-folding-cease-operations-usl-championship/",
-        "https://www.ktvu.com/news/oakland-roots-soccer-club-is-kaput-report",
-        "https://beyondthe90.substack.com/p/usl-mens-club-updates-oakland-sarasota"
+        "https://sfstandard.com/2026/12/04/oakland-roots-soccer-folding-operations/",
+        "https://abc7news.com/post/oakland-roots-are-ceasing-operations-will-not-play-2027-season-report-says/20118789/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDI9lluMCR1kb2T-yXKA487CxNOhBpT0nJ80F0v6_Y2xayXcDZvL-JqoHh_7s",
       "image_credit": "The New York Times",
@@ -26,39 +236,46 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDI9lluMCR1kb2T-yXKA487CxNOhBpT0nJ80F0v6_Y2xayXcDZvL-JqoHh_7s"
         },
         {
-          "url": "https://www.ktvu.com/news/oakland-roots-soccer-club-is-kaput-report",
-          "title": "Oakland Roots soccer club is kaput: report",
-          "publisher": "KTVU",
+          "url": "https://sfstandard.com/2026/12/04/oakland-roots-soccer-folding-operations/",
+          "title": "Oakland Roots soccer club to fold, sources say",
+          "publisher": "The San Francisco Standard",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9t1xTkE-hBWWRXILxjdaomdZQf1Pnl9JjVea6Z-oX4Ru7i1r_zwGSnws9arI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSs42thjOF54iJ9Gt3dJVXwPEY50fKaRIJBEhTUM9DUjqvJw_0cdbPHlHuuJ2k"
         },
         {
-          "url": "https://beyondthe90.substack.com/p/usl-mens-club-updates-oakland-sarasota",
-          "title": "USL men’s club updates: Oakland, Sarasota, Spokane, Las Vegas",
-          "publisher": "Beyond The 90",
+          "url": "https://abc7news.com/post/oakland-roots-are-ceasing-operations-will-not-play-2027-season-report-says/20118789/",
+          "title": "Oakland Roots, Soul are ceasing operations, will not play in 2027 season, club says",
+          "publisher": "ABC7 Bay Area",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRm34Emwf5H2VDKPiD5YQWI0UJD43IFDINC2rksmmne_VmMzYNfmAg2TRKveQU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWZHWKnTNjmL3uQ2eW4lLpeo7ozeUocb4GK_rfXE5gS_Sp5uzWCCy80MvfK3Y"
         }
       ]
     },
     {
       "query": "ohio state bowl game",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-04T20:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/breaking-news/article/ohio-state-opts-out-of-bowl-game-consideration-after-8-4-season-201941746.html",
-        "https://www.nytimes.com/athletic/7837159/2026/12/04/ohio-state-bowl-game-withdraw/",
-        "https://www.foxnews.com/outkick-sports/ohio-state-might-skip-postseason-bowl-game-college-football-landscape-changing"
+        "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp",
+        "https://www.cbssports.com/college-football/news/ohio-state-opts-out-bowl-game-2026-postseason-death/",
+        "https://www.nytimes.com/athletic/7837159/2026/12/04/ohio-state-bowl-game-withdraw/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlNF2ktG6IoB20zaH9IX5UJBhS4Q5B6v4j_aeCLkyblXbcDwS0PwVCYqa9iRc",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBO9ZCm4WIPUQeXqIzBlSxTCLsCvmj5Vhd1ptOrqgC2FXwe5FX-cAG_i6ZCRA",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/ohio-state-opts-out-of-bowl-game-consideration-after-8-4-season-201941746.html",
-          "title": "Ohio State opts out of bowl-game consideration after 8-4 season",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.espn.com/college-football/story/_/id/50686570/ohio-state-opts-bowl-game-missing-cfp",
+          "title": "Ohio State opts against bowl game after missing out on CFP",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlNF2ktG6IoB20zaH9IX5UJBhS4Q5B6v4j_aeCLkyblXbcDwS0PwVCYqa9iRc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBO9ZCm4WIPUQeXqIzBlSxTCLsCvmj5Vhd1ptOrqgC2FXwe5FX-cAG_i6ZCRA"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/ohio-state-opts-out-bowl-game-2026-postseason-death/",
+          "title": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP_rxBSINNv7-k9_RbXiE0QHcgQMuIxoR1XUgdWr78yTxI3yL_Y2XpbIkSBZI"
         },
         {
           "url": "https://www.nytimes.com/athletic/7837159/2026/12/04/ohio-state-bowl-game-withdraw/",
@@ -66,13 +283,6 @@
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYIC6JXotFniMxYnxX88mxK-hyORnEJ7hw06hbxTbnOuRQGxEoEtrAhsN_SXM"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/ohio-state-might-skip-postseason-bowl-game-college-football-landscape-changing",
-          "title": "Ohio State might have to skip its postseason bowl game, as college football's landscape is ever changing | OutKick",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGhZQEzemTtEYkiare6-7vrrgF0YCdWq0ebOLreO_mIyC_7m6IPmFqkcw_d2E"
         }
       ]
     },
@@ -81,19 +291,19 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-04T20:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/texas-am/article/texas-am-jerrod-johnson-quarterbacks-coach-hire-293885526/",
+        "https://sports.yahoo.com/college-football/articles/eagles-jerrod-johnson-returning-texas-203642352.html",
         "https://www.si.com/college/tamu/football/former-texas-am-qb-joining-aggies-coaching-staff",
-        "https://www.footballscoop.com/2026/12/04/former-texas-am-quarterback-jerrod-johnson-returning-aggieland-quarterbacks-coach-mike-norvell-mike-elko"
+        "https://247sports.com/college/texas-am/article/texas-am-jerrod-johnson-quarterbacks-coach-hire-293885526/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMCw0X3vVVBEntAgso36VXQSANkLPVwb5xshZsnqI55t7XNA-gPAx0G2nG4Kc",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxl11Ogx2S3c5NjwvLVhBAHZLDvXIiYkL13xWajU3tgBhO1fuBho2qh1q90xw",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://247sports.com/college/texas-am/article/texas-am-jerrod-johnson-quarterbacks-coach-hire-293885526/",
-          "title": "BREAKING: Texas A&M Brings Former Aggie QB Jerrod Johnson Back to College Station as Quarterbacks Coach",
-          "publisher": "247Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/eagles-jerrod-johnson-returning-texas-203642352.html",
+          "title": "Eagles' Jerrod Johnson returning to Texas A&M as QB coach",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMCw0X3vVVBEntAgso36VXQSANkLPVwb5xshZsnqI55t7XNA-gPAx0G2nG4Kc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxl11Ogx2S3c5NjwvLVhBAHZLDvXIiYkL13xWajU3tgBhO1fuBho2qh1q90xw"
         },
         {
           "url": "https://www.si.com/college/tamu/football/former-texas-am-qb-joining-aggies-coaching-staff",
@@ -103,11 +313,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcdgL1DaURuiRDae1N9Smk7QR0r7VX5oMM2pO2sM1TUogZDd-JKI26daubp0I"
         },
         {
-          "url": "https://www.footballscoop.com/2026/12/04/former-texas-am-quarterback-jerrod-johnson-returning-aggieland-quarterbacks-coach-mike-norvell-mike-elko",
-          "title": "Former Texas A&M quarterback returning to Aggieland as QBs coach",
-          "publisher": "FootballScoop.com",
+          "url": "https://247sports.com/college/texas-am/article/texas-am-jerrod-johnson-quarterbacks-coach-hire-293885526/",
+          "title": "BREAKING: Texas A&M Brings Former Aggie QB Jerrod Johnson Back to College Station as Quarterbacks Coach",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpMhBCIoMn97FUXh3bsRxYosoxmzIcOHXb7urian79CiNCNvQaEl6zOjcg8fU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMCw0X3vVVBEntAgso36VXQSANkLPVwb5xshZsnqI55t7XNA-gPAx0G2nG4Kc"
         }
       ]
     },
@@ -117,10 +327,10 @@
       "published_at": "2026-12-04T20:00:00Z",
       "related_news_urls": [
         "https://www.abola.pt/futebol/jogo/sporting-maritimo-11216372/liveblog",
-        "https://www.nowcanal.pt/desporto/detalhe/eduardo-quaresma-na-calha-para-voltar-ao-onze-diante-do-maritimo",
-        "https://cnnportugal.iol.pt/hoje-vai-ser-noticia/sporting/hoje-vai-ser-noticia-179637120"
+        "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-sporting-maritimo-na-cm-radio",
+        "https://sapo.pt/artigo/penalti-cometido-por-inacio-e-maritimo-faz-a-reviravolta-em-alvalade-video-6b132c529d23ce4b8aea6717"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIbCb-sE8IMcGVHwDVfQUr9bcUHt5w50cYrDJc1oepA_rgl3ug805JOFnWqKg",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP6WmLJIpQnntHlNTYIqfGftZAClKz-RBGjJWSY1C9UsaYoI_fWpIg4cgRXVQ",
       "image_credit": "A Bola",
       "news": [
         {
@@ -128,223 +338,21 @@
           "title": "Sporting-Marítimo: leões procuram o regresso às vitórias",
           "publisher": "A Bola",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIbCb-sE8IMcGVHwDVfQUr9bcUHt5w50cYrDJc1oepA_rgl3ug805JOFnWqKg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP6WmLJIpQnntHlNTYIqfGftZAClKz-RBGjJWSY1C9UsaYoI_fWpIg4cgRXVQ"
         },
         {
-          "url": "https://www.nowcanal.pt/desporto/detalhe/eduardo-quaresma-na-calha-para-voltar-ao-onze-diante-do-maritimo",
-          "title": "Eduardo Quaresma na calha para voltar ao onze diante do Marítimo",
-          "publisher": "Now Canal",
+          "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-sporting-maritimo-na-cm-radio",
+          "title": "Ouça o relato do Sporting-Marítimo na CM Rádio",
+          "publisher": "Record",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZWo93EiYCvFBI3J4PbXTXfbl0AvS9QyS_b3wBy5WxDbT3vBu00LJojQLeOeA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIyIWxHrZO6Fp1gwPGVsutyDGZgLKF8HNMFMCB49xFZLozP2YZdFbEtxHUriU"
         },
         {
-          "url": "https://cnnportugal.iol.pt/hoje-vai-ser-noticia/sporting/hoje-vai-ser-noticia-179637120",
-          "title": "Hoje vai ser notícia",
-          "publisher": "CNN Portugal",
+          "url": "https://sapo.pt/artigo/penalti-cometido-por-inacio-e-maritimo-faz-a-reviravolta-em-alvalade-video-6b132c529d23ce4b8aea6717",
+          "title": "Penálti cometido por Inácio e Marítimo faz a reviravolta em Alvalade (vídeo)",
+          "publisher": "SAPO",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFLGe6cSQCJwBzSwKvD4AqMqw9Xrnb8PNJb41po5265ViLODHuJFQp9qc4XPo"
-        }
-      ]
-    },
-    {
-      "query": "shipwreck",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T20:00:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/world/americas/shipwreck-off-cubas-north-coast-kicks-off-treasure-hunt-2026-12-04/",
-        "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-        "https://www.yahoo.com/news/world/articles/shipwreck-provides-unexpected-windfall-crisis-223933894.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzKwPBMQbPqNItXKbk-HQexnBGEwttLFUf611ISrVpMJVwqv3-wnrop-HxgeI",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/world/americas/shipwreck-off-cubas-north-coast-kicks-off-treasure-hunt-2026-12-04/",
-          "title": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzKwPBMQbPqNItXKbk-HQexnBGEwttLFUf611ISrVpMJVwqv3-wnrop-HxgeI"
-        },
-        {
-          "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
-          "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNRC0rDz1q7sEfgKoUcXd7e--LabaVUqADw_vR_4SBndLVk5rnZBPt35PKE2A"
-        },
-        {
-          "url": "https://www.yahoo.com/news/world/articles/shipwreck-provides-unexpected-windfall-crisis-223933894.html",
-          "title": "Shipwreck provides unexpected windfall for crisis-hit Cubans",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOWyQbEAYTfs0CRqfGrP9z8r3DwhyeQSDvTX9nVDR4iIj4F3EoemLTKtGzBU"
-        }
-      ]
-    },
-    {
-      "query": "nick saban iron bowl comments",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T20:00:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/alabama/article/nick-saban-after-alabamas-iron-bowl-loss-i-get-pissed-about-the-way-we-play-sometimes-293873205/",
-        "https://www.al.com/alabamafootball/2026/12/nick-saban-reacts-to-alabamas-iron-bowl-loss-i-get-pissed-about-the-way-we-play-sometimes.html",
-        "https://www.on3.com/news/nick-saban-admits-he-gets-pissed-watching-alabama-struggle-family-reminds-him-its-not-his-problem/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL_bR_I7dWYGvCdf_7PxT_Q2ysd9nAZubTd0Bp9PSpFcUQVcBiRwFivVYlzkc",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/alabama/article/nick-saban-after-alabamas-iron-bowl-loss-i-get-pissed-about-the-way-we-play-sometimes-293873205/",
-          "title": "Nick Saban after Alabama's Iron Bowl loss: 'I get pissed about the way we play sometimes'",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL_bR_I7dWYGvCdf_7PxT_Q2ysd9nAZubTd0Bp9PSpFcUQVcBiRwFivVYlzkc"
-        },
-        {
-          "url": "https://www.al.com/alabamafootball/2026/12/nick-saban-reacts-to-alabamas-iron-bowl-loss-i-get-pissed-about-the-way-we-play-sometimes.html",
-          "title": "Nick Saban reacts to Alabama’s Iron Bowl loss: ‘I get pissed about the way we play sometimes’",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm7FJhJfk5RrVxzIy6pe4DFjIkLyNYVr7wy9IbUVf0YGMlg0EnwW4MQAb69YE"
-        },
-        {
-          "url": "https://www.on3.com/news/nick-saban-admits-he-gets-pissed-watching-alabama-struggle-family-reminds-him-its-not-his-problem/",
-          "title": "Nick Saban admits he 'gets pissed' watching Alabama struggle, family reminds him it's 'not his problem'",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcb96IZD990m-HiPf9xkIIGEmWeNk3CZCOEXb8xT4sJi1SfsG0yyd5GqFvVTM"
-        }
-      ]
-    },
-    {
-      "query": "la nación",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T19:50:00Z",
-      "related_news_urls": [
-        "https://cnnespanol.cnn.com/2026/12/04/mundo/rusia-llamada-telefonica-reino-unido-francia-trax",
-        "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html",
-        "https://www.dw.com/es/falsa-filtraci%C3%B3n-pone-a-rusia-contra-ue-en-negociaci%C3%B3n-sobre-ucrania/a-80141276"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtoNSv3Qww7wJza9NKkN8bOOMIKYNhHaMVkCxzCvfxqxRmAVd_2Vtbe1XCSIM",
-      "image_credit": "CNN en Español",
-      "news": [
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/04/mundo/rusia-llamada-telefonica-reino-unido-francia-trax",
-          "title": "Rusia está difundiendo una llamada telefónica que, según el Reino Unido y Francia, nunca ocurrió. Este es el motivo",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtoNSv3Qww7wJza9NKkN8bOOMIKYNhHaMVkCxzCvfxqxRmAVd_2Vtbe1XCSIM"
-        },
-        {
-          "url": "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html",
-          "title": "Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdT9UtRnDi58MGmVs2oD6xC94QB-iYmpIw2PhZa3zXJyVDFTkSEieGFXDvkxU"
-        },
-        {
-          "url": "https://www.dw.com/es/falsa-filtraci%C3%B3n-pone-a-rusia-contra-ue-en-negociaci%C3%B3n-sobre-ucrania/a-80141276",
-          "title": "Una \"falsa\" filtración podría bloquear a Europa en negociaciones sobre Ucrania con Rusia",
-          "publisher": "DW.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgLonYcsHi8O-3Hqjm3cPpDu1BbhAnB9FcowLiOlHJFn113SbOX_imadITJy8"
-        }
-      ]
-    },
-    {
-      "query": "wow forever patch notes",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T19:40:00Z",
-      "related_news_urls": [
-        "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-        "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo",
-      "image_credit": "World of Warcraft",
-      "news": [
-        {
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-          "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
-        },
-        {
-          "url": "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot",
-          "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRb17ox5bK1a5G0Ic9IYVPkEnfDe15UNPGf18WBJs913VOPLa3aC39RFsAyiQg"
-        }
-      ]
-    },
-    {
-      "query": "roma",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T19:30:00Z",
-      "related_news_urls": [
-        "https://www.gazzetta.it/Calcio/Serie-A/Roma/04-12-2026/bologna-roma-live-i-serie-a-risultato-e-gol-in-diretta.shtml",
-        "https://m.dongqiudi.com/it/prediction-markets/match/54470975",
-        "https://www.teleradiostereo.it/bologna-roma-formazione-ufficiale-turnover-gasperini/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIOUzF9f6XyfTY5097QEni_AqMHmk4XyUfhc4QdKCkdNjomfspbKgrdNApLGo",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Roma/04-12-2026/bologna-roma-live-i-serie-a-risultato-e-gol-in-diretta.shtml",
-          "title": "LIVE Bologna-Roma 1-0 al 45': decide Pobega con un gran sinistro da fuori",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIOUzF9f6XyfTY5097QEni_AqMHmk4XyUfhc4QdKCkdNjomfspbKgrdNApLGo"
-        },
-        {
-          "url": "https://m.dongqiudi.com/it/prediction-markets/match/54470975",
-          "title": "Mercato Predittivo Bologna vs Roma – Valore Equo Contratti Sì/No e Analisi | All Football",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
-        },
-        {
-          "url": "https://www.teleradiostereo.it/bologna-roma-formazione-ufficiale-turnover-gasperini/",
-          "title": "Bologna-Roma, la formazione ufficiale: ampio turnover per Gasperini",
-          "publisher": "TeleRadioStereo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSmErSR5_1f2M66pfsLoKQroSRKz_Q96T-O3D3wbC2DRK-KBQnaOxaDdkWMhQ"
-        }
-      ]
-    },
-    {
-      "query": "bayern munich",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-04T19:30:00Z",
-      "related_news_urls": [
-        "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-paderborn-bundesliga-matchday-12",
-        "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/289012/vincent-kompany-talks-michael-olises-usage-who-will-wear-the-arm-band-and-more",
-        "https://www.nytimes.com/athletic/7836239/2026/12/04/sc-paderborn-07-vs-bayern-munich-stream-how-to-watch-bundesliga-dec-4/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRldwRXP2LobQVDfgrZ1hnJl3VQ5ohJUgpmIAwi6rqHLL831gdhBlbJc_DSpSw",
-      "image_credit": "FC Bayern",
-      "news": [
-        {
-          "url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-paderborn-bundesliga-matchday-12",
-          "title": "Preview: Bayern vs. Paderborn, Bundesliga Matchday 12",
-          "publisher": "FC Bayern",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRldwRXP2LobQVDfgrZ1hnJl3VQ5ohJUgpmIAwi6rqHLL831gdhBlbJc_DSpSw"
-        },
-        {
-          "url": "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/289012/vincent-kompany-talks-michael-olises-usage-who-will-wear-the-arm-band-and-more",
-          "title": "Vincent Kompany talks Michael Olise’s usage, who will wear the arm band, and more",
-          "publisher": "Bavarian Football Works",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1yfJSN3b8iKwTf6DO9jaljvHiN1cnwiZ_9TMTFgsR7UHOnqEktFZJNJY3ln0"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7836239/2026/12/04/sc-paderborn-07-vs-bayern-munich-stream-how-to-watch-bundesliga-dec-4/",
-          "title": "How to watch SC Paderborn 07 vs. Bayern Munich in the U.S.: TV channel and streaming options for December 4",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnIs4WBZzaMH76w3RAGejeuaWPODZc8-A0njMlPpv_yB4pyAU5718dYMXLcTg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfDp0yVNqyHE5TYHUVQ_dnBnKovVc_6tEKEwkafQU6MWswHMfRwtkMIAeVYyg"
         }
       ]
     }
