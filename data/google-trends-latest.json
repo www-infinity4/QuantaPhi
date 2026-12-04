@@ -3,41 +3,286 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T01:43:03.538932Z",
+  "checked_at": "2026-12-04T02:01:25.659544Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "chris jones",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T01:30:00Z",
+      "query": "kyren williams",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T01:40:00Z",
       "related_news_urls": [
-        "https://www.chiefs.com/news/emmett-johnson-earns-nfl-offensive-rookie-of-the-month-honors-for-november",
-        "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318379879.html",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/emmett-johnson-named-offensive-rookie-of-the-month-for-november"
+        "https://www.nfl.com/videos/rams-rb-kyren-williams-te-tyler-higbee-have-no-injury-status-heading-into-tnf-matchup-vs-chiefs-the-nfl-report",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/kyren-williams-toe-off-the-week-13-injury-report",
+        "https://www.thefantasyfootballers.com/news/650900/kyren-williams-remains-limited-but-on-track-for-thursday/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO4azjZNPyYegS6R4HCk0DukRfKFiyQB7c6twNQamjdSeyWVcPhPpxq7BaIzs",
-      "image_credit": "Kansas City Chiefs",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTD7zGuoNmeqa_Ky-CJ8JxcbxChRcgj1JZNYBpf--AIrqsTCtH2bXSWWrJSm88",
+      "image_credit": "NFL.com",
       "news": [
         {
-          "url": "https://www.chiefs.com/news/emmett-johnson-earns-nfl-offensive-rookie-of-the-month-honors-for-november",
-          "title": "Emmett Johnson Earns NFL \"Offensive Rookie of the Month\" Honors for November",
-          "publisher": "Kansas City Chiefs",
+          "url": "https://www.nfl.com/videos/rams-rb-kyren-williams-te-tyler-higbee-have-no-injury-status-heading-into-tnf-matchup-vs-chiefs-the-nfl-report",
+          "title": "Rams RB Kyren Williams, TE Tyler Higbee have no injury status heading into 'TNF' matchup vs. Chiefs | 'The NFL Report'",
+          "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO4azjZNPyYegS6R4HCk0DukRfKFiyQB7c6twNQamjdSeyWVcPhPpxq7BaIzs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTD7zGuoNmeqa_Ky-CJ8JxcbxChRcgj1JZNYBpf--AIrqsTCtH2bXSWWrJSm88"
         },
         {
-          "url": "https://www.kansascity.com/sports/nfl/kansas-city-chiefs/article318379879.html",
-          "title": "Chiefs’ George Karlaftis, Emmett Johnson earn NFL awards for November",
-          "publisher": "Kansas City Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKP7X07jzOTgadDxS9U18SoXULqfMXrVIPpV_H4EjnRYwekG2RblP2eL6Dhtc"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/emmett-johnson-named-offensive-rookie-of-the-month-for-november",
-          "title": "Emmett Johnson named offensive rookie of the month for November",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/kyren-williams-toe-off-the-week-13-injury-report",
+          "title": "Kyren Williams (toe) off the Week 13 injury report",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGdEd5Z2gABaQgVVrJIXT_--c3bjgrtAkQqA0RLWiWYUyqRej9kV9-oXpBS6g"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrdR_m8zopf1AOdWOfkG-UrOGc2pTsIfx0RZXouViRHhZXJgBSiVqC0CDbEIg"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/650900/kyren-williams-remains-limited-but-on-track-for-thursday/",
+          "title": "Kyren Williams Remains limited, but on track for Thursday",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEfmiY1koq2EFBUiIB7kCc_prKHfTcWa5VKHjzXoKVM1PbxQ3UsAEeBM9f_Qc"
+        }
+      ]
+    },
+    {
+      "query": "starz",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T01:40:00Z",
+      "related_news_urls": [
+        "https://people.com/nicco-annan-teases-p-valley-final-season-4-year-hiatus-reacts-fans-asking-what-taking-so-long-exclusive-12277958",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/03/p-valley-season-3-release-date-cast/93052963007/",
+        "https://www.thecut.com/article/review-p-valley-season-3-still-pushing-boundaries.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsZ1C_DPVSkQrcYisQLBRB4W7H0DdVnaFnktjP2jIcT9UPnNM4Q7XoLhj3-qU",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/nicco-annan-teases-p-valley-final-season-4-year-hiatus-reacts-fans-asking-what-taking-so-long-exclusive-12277958",
+          "title": "Nicco Annan Teases Long-Awaited Final Season of ‘P-Valley’ (Exclusive)",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsZ1C_DPVSkQrcYisQLBRB4W7H0DdVnaFnktjP2jIcT9UPnNM4Q7XoLhj3-qU"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/03/p-valley-season-3-release-date-cast/93052963007/",
+          "title": "The Pynk is finally reopened. How to watch 'P-Valley' Season 3",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvs5BWWa1KoHLplX7uAsgSyGpkz0V2KemDXLmBPwWmJoTwz98JByUjS3ZfJEI"
+        },
+        {
+          "url": "https://www.thecut.com/article/review-p-valley-season-3-still-pushing-boundaries.html",
+          "title": "‘P-Valley’ Is Still Pushing Boundaries in Its Final Season",
+          "publisher": "The Cut",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPPw_R2CAouI6N3KuMtjJkPvChnd60poP6Vv4061Z4SFtb7SZeKRjCMbWsI3g"
+        }
+      ]
+    },
+    {
+      "query": "sean mcvay",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T01:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/sean-mcvay-wife-rams-coach-005700284.html",
+        "https://en.as.com/nfl/who-is-sean-mcvay-married-to-meet-the-los-angeles-rams-head-coachs-wife-veronika-f202612-n/",
+        "https://sports.yahoo.com/nfl/articles/rams-sean-mcvay-admits-big-154436334.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeh-WZupTI4p0Mpv7d_p4x2K1N_0xXTLHMhh23SXsGzsV5l95F8SoVuETnbME",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-wife-rams-coach-005700284.html",
+          "title": "Sean McVay Wife: Rams Coach Took Viral Swimsuit Photo With Veronika",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeh-WZupTI4p0Mpv7d_p4x2K1N_0xXTLHMhh23SXsGzsV5l95F8SoVuETnbME"
+        },
+        {
+          "url": "https://en.as.com/nfl/who-is-sean-mcvay-married-to-meet-the-los-angeles-rams-head-coachs-wife-veronika-f202612-n/",
+          "title": "Who is Sean McVay married to? Meet the Los Angeles Rams head coach’s wife Veronika",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZwvaWOEx-gdpHg1x9uFQQCXR6dHxPHEZliyhkXu8f7kmt0lpSteSGPiSouWA"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/rams-sean-mcvay-admits-big-154436334.html",
+          "title": "Rams’ Sean McVay admits to big mistake with Goff-Stafford blockbuster trade",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlmjqK77vkewNf5gZvAmy_k6A4ChCpj0WVp6e5MwxMB15cpl4jGyPY6N9ZESg"
+        }
+      ]
+    },
+    {
+      "query": "eric bieniemy",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T01:40:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/eric-bieniemy-says-one-area-killed-chiefs-vs-bills-it-s-been-a-focus-this-week",
+        "https://sports.yahoo.com/general/videos/chiefs-big-offensive-problem-fix-210616080.html",
+        "https://www.hitc.com/colin-cowherd-says-hes-spotted-a-problem-that-will-eventually-cost-the-kansas-city-chiefs/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDOC7CZ-wkfIli6PVCd2pfjucDhnNdHNB5GVJm08qN71kqX23Lrk5EaAv1cCI",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/eric-bieniemy-says-one-area-killed-chiefs-vs-bills-it-s-been-a-focus-this-week",
+          "title": "Eric Bieniemy says one area 'killed' Chiefs vs. Bills. It's been a focus this week",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDOC7CZ-wkfIli6PVCd2pfjucDhnNdHNB5GVJm08qN71kqX23Lrk5EaAv1cCI"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/chiefs-big-offensive-problem-fix-210616080.html",
+          "title": "Chiefs Have A Big Offensive Problem To Fix Against Rams",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJnDbVr23m7GjXROMBDaWXbtXSfci7ePT6bK1XHu1cYPJb-ej11g7K5JuLsFE"
+        },
+        {
+          "url": "https://www.hitc.com/colin-cowherd-says-hes-spotted-a-problem-that-will-eventually-cost-the-kansas-city-chiefs/",
+          "title": "Colin Cowherd says he’s spotted a problem that will ‘eventually’ cost the Kansas City Chiefs",
+          "publisher": "HITC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWzRUB8mJryjfpIYvqkafbpXPqUXrI7O7LSqqDFngZrKBj7y9rBT-d-hnUMMk"
+        }
+      ]
+    },
+    {
+      "query": "steve spagnuolo",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T01:40:00Z",
+      "related_news_urls": [
+        "https://www.chicagobears.com/video/kalif-raymond-mic-d-up-x5088",
+        "https://www.si.com/nfl/week-11-nfl-takeaways-49ers-best-team-kyle-shanahan-era",
+        "https://sports.yahoo.com/nfl/article/mvp-brock-purdy-49ers-next-super-bowl-champions-its-all-on-the-table-now-for-san-francisco-061109556.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpb0ahCtYd1gx_v_n-PhdLSx4dlqOH-UKQo9PMxWHlFFwrNfVtDrMfcwmT5Qw",
+      "image_credit": "Chicago Bears",
+      "news": [
+        {
+          "url": "https://www.chicagobears.com/video/kalif-raymond-mic-d-up-x5088",
+          "title": "Kalif Raymond | Mic'd Up",
+          "publisher": "Chicago Bears",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpb0ahCtYd1gx_v_n-PhdLSx4dlqOH-UKQo9PMxWHlFFwrNfVtDrMfcwmT5Qw"
+        },
+        {
+          "url": "https://www.si.com/nfl/week-11-nfl-takeaways-49ers-best-team-kyle-shanahan-era",
+          "title": "Week 11 NFL Takeaways: 49ers Could Have Their Best Team of the Kyle Shanahan Era",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7tajzBN9IgdT1pyCMGF0oWXBPl3ofbhWPBuIY0NDtLTNSRL_xziCWhewDStA"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/article/mvp-brock-purdy-49ers-next-super-bowl-champions-its-all-on-the-table-now-for-san-francisco-061109556.html",
+          "title": "MVP Brock Purdy? 49ers next Super Bowl champions? It's all on the table now for San Francisco",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOaTN-8L27Eg256M7tUj5aqSSQQWgm3OgMpD3jDNC4tm2rvMUndZRJfJv8Lh8"
+        }
+      ]
+    },
+    {
+      "query": "kraft foods",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-04T01:40:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+        "https://www.wral.com/news/education/trump-school-meal-overhaul-north-carolina-schools-costs-december-2026/",
+        "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ99RITc3Y0b_cEvIZhHu-DdFeGGo58wNCW0lyS2r8DbCuemIKRyig1zvlQ_PM",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
+          "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ99RITc3Y0b_cEvIZhHu-DdFeGGo58wNCW0lyS2r8DbCuemIKRyig1zvlQ_PM"
+        },
+        {
+          "url": "https://www.wral.com/news/education/trump-school-meal-overhaul-north-carolina-schools-costs-december-2026/",
+          "title": "Trump administration proposes school meal overhaul as NC schools grapple with rising costs",
+          "publisher": "WRAL",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoE45Kv3M12-Cd3fQFfJXDgCUnUwTtAan9qDwEf6dYEDNtEcRFXwyhk1Fbph4"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html",
+          "title": "How the Trump Administration’s Plans Could Shake Up School Meals",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREp2n15ZJujm4ZL9HvVUZZRYzg3yU7ADzGDND6Rlpdvjpjhm4lWgVumLmz7AU"
+        }
+      ]
+    },
+    {
+      "query": "nocturne show",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T01:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/exclusive-preview-nocturne-episode-7-150000160.html",
+        "https://www.yardbarker.com/entertainment/articles/exclusive_preview_nocturne_episode_7_reveals_a_bizarre_twist/s1_17693_44646488",
+        "https://www.imdb.com/de/news/ni66136035/?ref_=nwc_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrAJg0DCrV6lfUtEYDZveuDVgi0MDmPgJZRdKmPLg_1TXh-9UzAmvN3uZEl14",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/exclusive-preview-nocturne-episode-7-150000160.html",
+          "title": "Exclusive Preview: 'Nocturne' Episode 7 Reveals a Bizarre Twist",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrAJg0DCrV6lfUtEYDZveuDVgi0MDmPgJZRdKmPLg_1TXh-9UzAmvN3uZEl14"
+        },
+        {
+          "url": "https://www.yardbarker.com/entertainment/articles/exclusive_preview_nocturne_episode_7_reveals_a_bizarre_twist/s1_17693_44646488",
+          "title": "Exclusive Preview: 'Nocturne' Episode 7 Reveals a Bizarre Twist",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_9_JUEoSV56IwexIef9EOPmlpN_FnyuRmrNqSO5YWuEECDgO628X7NnA7hxw"
+        },
+        {
+          "url": "https://www.imdb.com/de/news/ni66136035/?ref_=nwc_art_perm",
+          "title": "’12 12 12′ Sneak Peek: Anthony Mackie & Jamie Dornan Face Off",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlzamQpCYLmb3Fbxmo-QuyU6bfWFiszsD1hPtVDeZFVf3lzYTVQs3pbUGbABw"
+        }
+      ]
+    },
+    {
+      "query": "chris jones",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T01:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/aaron-donald-back-blowing-backfields-120000292.html",
+        "https://www.kmbc.com/article/chris-jones-aaron-donald-comeback-george-karlaftis-chiefs-rams-november-30-2026/74568735",
+        "https://chiefswire.usatoday.com/story/sports/nfl/chiefs/2026/12/02/kansas-city-chiefs-dl-chris-jones-draws-inspiration-from-aaron-donalds-return-to-football/93028035007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDaAK5z7Qyw6JC5BNJLXP5gz9cEjhcadLMwOMkDN-CBEe8WyFsuO5v_bEETeo",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/aaron-donald-back-blowing-backfields-120000292.html",
+          "title": "Aaron Donald is back to blowing up backfields ahead of showdown with Patrick Mahomes",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDaAK5z7Qyw6JC5BNJLXP5gz9cEjhcadLMwOMkDN-CBEe8WyFsuO5v_bEETeo"
+        },
+        {
+          "url": "https://www.kmbc.com/article/chris-jones-aaron-donald-comeback-george-karlaftis-chiefs-rams-november-30-2026/74568735",
+          "title": "Chris Jones discusses Aaron Donald's return, Chiefs' championship confidence ahead of Rams game",
+          "publisher": "KMBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqtojW2E0OjGMv_2qwX55mpXSVFmYtSUIn07PETHC0vJDTIuNgJKIeVvP2vHk"
+        },
+        {
+          "url": "https://chiefswire.usatoday.com/story/sports/nfl/chiefs/2026/12/02/kansas-city-chiefs-dl-chris-jones-draws-inspiration-from-aaron-donalds-return-to-football/93028035007/",
+          "title": "Chris Jones draws inspiration from Aaron Donald's return to football",
+          "publisher": "Chiefs Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjJqdvR_i0xhad3LgSPBBmfZbK1GPrioLvP1QEGZHKZ9hllt2qTNAb_GLhn_4"
         }
       ]
     },
@@ -46,19 +291,19 @@
       "approx_searches": "1000+",
       "published_at": "2026-12-04T01:30:00Z",
       "related_news_urls": [
-        "https://dknetwork.draftkings.com/2026/12/03/rashee-rice-receiving-yards-pick-for-thursday-night-football/",
+        "https://www.si.com/onsi/fantasy/start-em-sit-em/week-13-tnf-fantasy-football-start-em-sit-em-rashee-rice-vs-josh-downs",
         "https://www.fantasypros.com/nfl/news/623359/rashee-rice-snags-two-passes-loss.php",
         "https://sports.yahoo.com/nfl/articles/why-rashee-rice-under-pressure-141643803.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP-P_8c4-V9R4JwXmGdVyDVgPEjaHSywlgY594VN14sWysqVwAJc376UwlLVc",
-      "image_credit": "DraftKings Network",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnGKjo3jzNYJPbYDodoVHPMVz6Bv15BF7fmH6X-sJELhu8cVnKBhjybFTXQoo",
+      "image_credit": "Sports Illustrated",
       "news": [
         {
-          "url": "https://dknetwork.draftkings.com/2026/12/03/rashee-rice-receiving-yards-pick-for-thursday-night-football/",
-          "title": "Rashee Rice Receiving Yards Pick for Thursday Night Football",
-          "publisher": "DraftKings Network",
+          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/week-13-tnf-fantasy-football-start-em-sit-em-rashee-rice-vs-josh-downs",
+          "title": "Week 13 TNF Fantasy Football Start 'Em, Sit 'Em: Rashee Rice vs. Josh Downs",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP-P_8c4-V9R4JwXmGdVyDVgPEjaHSywlgY594VN14sWysqVwAJc376UwlLVc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnGKjo3jzNYJPbYDodoVHPMVz6Bv15BF7fmH6X-sJELhu8cVnKBhjybFTXQoo"
         },
         {
           "url": "https://www.fantasypros.com/nfl/news/623359/rashee-rice-snags-two-passes-loss.php",
@@ -77,282 +322,37 @@
       ]
     },
     {
-      "query": "trae young",
+      "query": "rashee rice",
       "approx_searches": "1000+",
       "published_at": "2026-12-04T01:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/fantasy/basketball/story/_/id/50676405/fantasy-basketball-tips-nba-betting-picks-today",
-        "https://www.fanduel.com/research/nba-props-today-dec-3",
-        "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-giannis-antetokounmpo-donovan-mitchell-ja-morant-on-thursday"
+        "https://www.nytimes.com/athletic/7824937/2026/11/30/nfl-officiating-catch-rule-replay-booth-centralized/",
+        "https://www.syracuse.com/buffalo-bills/2026/12/travis-kelce-breaks-silence-on-controversial-call-in-buffalo-bills-kansas-city-chiefs-game.html",
+        "https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsB4RC4nq7aSWpB5riWdil_G-pU-mVCScVOdwQ0491-Lx-YRR6qKaEBhcb8JU",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSULMRw811gOkFeXYzmELtCC0dHeBL37d8sjy9FtYdxiPNNVQ16LKe2EPVu1i8",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.espn.com/fantasy/basketball/story/_/id/50676405/fantasy-basketball-tips-nba-betting-picks-today",
-          "title": "Fantasy basketball adds and NBA bets for Thursday: Henderson, Jones set up for big nights",
+          "url": "https://www.nytimes.com/athletic/7824937/2026/11/30/nfl-officiating-catch-rule-replay-booth-centralized/",
+          "title": "The officiating questions the NFL doesn’t want you to ask",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSULMRw811gOkFeXYzmELtCC0dHeBL37d8sjy9FtYdxiPNNVQ16LKe2EPVu1i8"
+        },
+        {
+          "url": "https://www.syracuse.com/buffalo-bills/2026/12/travis-kelce-breaks-silence-on-controversial-call-in-buffalo-bills-kansas-city-chiefs-game.html",
+          "title": "Travis Kelce has a message for those upset over controversial call in Bills-Chiefs game",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu6tynIErnR8VTxfDWBa9Ep2NwGuxPUDEnZn-fHAf2vhQJe7gduzls0UKcSgM"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50631132/nfl-expected-review-catch-rules-controversial-plays",
+          "title": "NFL expected to review catch rules again after recent controversial calls",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsB4RC4nq7aSWpB5riWdil_G-pU-mVCScVOdwQ0491-Lx-YRR6qKaEBhcb8JU"
-        },
-        {
-          "url": "https://www.fanduel.com/research/nba-props-today-dec-3",
-          "title": "NBA Props Today: 3 Best NBA Player Prop Bets for Thursday, Dec. 3",
-          "publisher": "FanDuel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0Am-J8MTuYtk2qQ16Shrj195KXVPX5Ls4y2cnwECEgGOjkIYTuk6DB6R6Ygw"
-        },
-        {
-          "url": "https://www.si.com/betting/best-nba-prop-bets-today-predictions-for-giannis-antetokounmpo-donovan-mitchell-ja-morant-on-thursday",
-          "title": "Best NBA Prop Bets Today (Predictions for Giannis Antetokounmpo, Donovan Mitchell, Ja Morant on Thursday)",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPY_Un_HOdxQIa6C6i9_qH9io_YDxjsTF1iKhMZzeeym-tRst_Bgmz2243ZbU"
-        }
-      ]
-    },
-    {
-      "query": "tyreek hill",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T01:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/ex-dolphins-wr-tyreek-hill-163212763.html",
-        "https://latination.com/tyreek-hill-agent-nfl-return-rams-matthew-stafford-patrick-mahomes",
-        "https://cwibc.co.id/en/tyreek-hill-free-agent-recovery"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMPRGYgctnT5LQ-CnDFCjVWMLpdjwbXjt73_oZTljhNKEoriR0aL1Ej7W2bcs",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/ex-dolphins-wr-tyreek-hill-163212763.html",
-          "title": "Ex-Dolphins WR Tyreek Hill Return Timeline Update Doesn’t Add Up",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMPRGYgctnT5LQ-CnDFCjVWMLpdjwbXjt73_oZTljhNKEoriR0aL1Ej7W2bcs"
-        },
-        {
-          "url": "https://latination.com/tyreek-hill-agent-nfl-return-rams-matthew-stafford-patrick-mahomes",
-          "title": "Tyreek Hill's agent pushes for an immediate NFL return",
-          "publisher": "https://latination.com/",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdXDt-MJBO_beInC6nyas8wCeXjprvpI8iZuWigh_sJu4snChBq2aP2XeIybU"
-        },
-        {
-          "url": "https://cwibc.co.id/en/tyreek-hill-free-agent-recovery",
-          "title": "Tyreek Hill Remains Unavailable as Rams and Chiefs Assess Options",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6uoByrelYphQ9K2pSAMalK69yTauRWV7kCYdqKnIaaAF1mLf2MzILxP_cgx8"
-        }
-      ]
-    },
-    {
-      "query": "chris shula",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T01:30:00Z",
-      "related_news_urls": [
-        "https://www.foxsports.com/stories/nfl/rams-chiefs-seahawks-sam-darnold-chargers-jim-harbaugh",
-        "https://www.sharpfootballanalysis.com/analysis/rams-third-down-defense-vs-chiefs/",
-        "https://sports.yahoo.com/nfl/articles/rams-defense-doing-204251369.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjFMUmotPTghsKQDwfn9LIlfAZKE9xo4M1nG7oqvYgwGB94aD_nKc_1mGQF_M",
-      "image_credit": "FOX Sports",
-      "news": [
-        {
-          "url": "https://www.foxsports.com/stories/nfl/rams-chiefs-seahawks-sam-darnold-chargers-jim-harbaugh",
-          "title": "The Rams' Defense Is Soaring, And They Could Peak With Tough Challenges Ahead",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjFMUmotPTghsKQDwfn9LIlfAZKE9xo4M1nG7oqvYgwGB94aD_nKc_1mGQF_M"
-        },
-        {
-          "url": "https://www.sharpfootballanalysis.com/analysis/rams-third-down-defense-vs-chiefs/",
-          "title": "Rams' NFL-Best Third-Down Defense Will Test the Chiefs",
-          "publisher": "Sharp Football Analysis",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt8nBS14Hy4ZRhTGdT1WiWbAdNJrnu-F5UUWvGvVP8RMkaYZ4vIGGOmQlyqdk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/rams-defense-doing-204251369.html",
-          "title": "The Rams defense is doing WHAT?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiQxR7KnZt13VEOFvZhqPi_WxC2XT9aKwLVkK8Q1Siz3ZTqmlx4qSvMav_i1k"
-        }
-      ]
-    },
-    {
-      "query": "is travis kelce playing today",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T01:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-        "https://www.kansascity.com/sports/article318386747.html",
-        "https://chiefswire.usatoday.com/story/sports/nfl/chiefs/2026/12/03/patrick-mahomes-travis-kelce-fashion-kansas-city-chiefs-los-angeles-rams-nfl-week-13/93062860007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNtkFA5Oyjd7X2rj-FHt3uUjNH2QSLndsrfA7mKvJBf8MpVxI6N6HyzCrzliw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-          "title": "NFL Week 13 arrivals: Travis Kelce's pinstripe look ahead of TNF tops fashion",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNtkFA5Oyjd7X2rj-FHt3uUjNH2QSLndsrfA7mKvJBf8MpVxI6N6HyzCrzliw"
-        },
-        {
-          "url": "https://www.kansascity.com/sports/article318386747.html",
-          "title": "Patrick Mahomes, Travis Kelce arrive in style for Week 13 tilt vs Rams",
-          "publisher": "Kansas City Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnMK-5SrB4ZlaX4HIN35fl7tpeEqPo-StzoiwhfXn3ExH3FaeWxG9PoXnEH8Q"
-        },
-        {
-          "url": "https://chiefswire.usatoday.com/story/sports/nfl/chiefs/2026/12/03/patrick-mahomes-travis-kelce-fashion-kansas-city-chiefs-los-angeles-rams-nfl-week-13/93062860007/",
-          "title": "Patrick Mahomes, Travis Kelce arrive in style for Week 13 tilt vs Rams",
-          "publisher": "Chiefs Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTybNv-0-UzfcKZwFz5qlTQlnUI2RUOenZv_mtYrhU5psNq7LpZx04DkTcwqbM"
-        }
-      ]
-    },
-    {
-      "query": "simon edvinsson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T01:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nhl/story/_/id/50678753/simon-edvinsson-calls-red-wings-contract-offer-slap-face",
-        "https://www.freep.com/story/sports/nhl/red-wings/2026/12/03/detroit-red-wings-match-offer-sheet-for-simon-edvinsson/93006632007/",
-        "https://www.nhl.com/news/moritz-seider-trusts-detroit-red-wings-gm-horcoff-to-get-simon-edvinsson-decision-right"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEa-DaDQbyBk9U8TPun-gRCULsunht88pcn4itpIj6hZUe0y-vn5OfVnps1ng",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nhl/story/_/id/50678753/simon-edvinsson-calls-red-wings-contract-offer-slap-face",
-          "title": "Simon Edvinsson calls Red Wings contract offer slap in face",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEa-DaDQbyBk9U8TPun-gRCULsunht88pcn4itpIj6hZUe0y-vn5OfVnps1ng"
-        },
-        {
-          "url": "https://www.freep.com/story/sports/nhl/red-wings/2026/12/03/detroit-red-wings-match-offer-sheet-for-simon-edvinsson/93006632007/",
-          "title": "Detroit Red Wings match offer sheet to bring back Simon Edvinsson",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyTIY3uDEIROr3zoTvphrW54lzk3ijNJV5knUr2bNv4AUcUZLiKf9oP5DFp2A"
-        },
-        {
-          "url": "https://www.nhl.com/news/moritz-seider-trusts-detroit-red-wings-gm-horcoff-to-get-simon-edvinsson-decision-right",
-          "title": "Seider, Red Wings ‘trust’ GM to make right decision on Edvinsson",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTadpNoilICGZPn_UM6KSH14oOIAIx9bhL25QU3Ouz45kcm9Z4vsRyrjlpAzI0"
-        }
-      ]
-    },
-    {
-      "query": "tutu atwell",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T01:20:00Z",
-      "related_news_urls": [
-        "https://sportssd.iheart.com/content/2026-12-02-chatarius-atwell-week-13-preview-vs-the-chiefs/",
-        "https://ramblinfan.com/tutu-atwell-still-chance-earn-rams-trust-patience-runs-out",
-        "https://www.espn.com/espn/betting/story/_/id/50443951/nfl-week-13-odds-chiefs-rams-betting-preview-props"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuvdQ9W9_58o0AZBB-Dmj0puNQ1sVT3dc7olgkFqnLuHktxgRBrJBOb_qE7SU",
-      "image_credit": "San Diego Sports 760",
-      "news": [
-        {
-          "url": "https://sportssd.iheart.com/content/2026-12-02-chatarius-atwell-week-13-preview-vs-the-chiefs/",
-          "title": "Chatarius Atwell Week 13 Preview vs. the Chiefs",
-          "publisher": "San Diego Sports 760",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuvdQ9W9_58o0AZBB-Dmj0puNQ1sVT3dc7olgkFqnLuHktxgRBrJBOb_qE7SU"
-        },
-        {
-          "url": "https://ramblinfan.com/tutu-atwell-still-chance-earn-rams-trust-patience-runs-out",
-          "title": "Tutu Atwell still has a chance to earn Rams' trust before patience runs out",
-          "publisher": "Ramblin' Fan",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMqx0S7CFLRaYPJN-_ZRttkVYPuYgpvjsb2IlFpAtYZME64zRS2ZVN9jyTZiM"
-        },
-        {
-          "url": "https://www.espn.com/espn/betting/story/_/id/50443951/nfl-week-13-odds-chiefs-rams-betting-preview-props",
-          "title": "Chiefs-Rams betting preview: Give edge to defenses in Walker's return?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScGk3q9zPG5LTfI9dRr6ui7iHQAYGr24T4wAM0EwfQo3J7GvN55oFWUZfHIJA"
-        }
-      ]
-    },
-    {
-      "query": "aaron donald",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T01:20:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eight-years-after-105-point-game-chiefs-rams-reunite-in-l-a",
-        "https://www.latimes.com/sports/rams/story/2026-12-02/rams-chiefs-thriller-that-brought-la-together-after-tragedy",
-        "https://uk.sports.yahoo.com/news/54-51-loss-rams-2018-164231861.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP7rL_XcO6VW2dGlxk-LymSSBrLCWGP-WCZ1THH6cQk0ZTMKFsrnt_lp34ixA",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eight-years-after-105-point-game-chiefs-rams-reunite-in-l-a",
-          "title": "Eight years after 105-point game, Chiefs-Rams reunite in L.A.",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP7rL_XcO6VW2dGlxk-LymSSBrLCWGP-WCZ1THH6cQk0ZTMKFsrnt_lp34ixA"
-        },
-        {
-          "url": "https://www.latimes.com/sports/rams/story/2026-12-02/rams-chiefs-thriller-that-brought-la-together-after-tragedy",
-          "title": "Inside the record-setting Rams-Chiefs thriller that brought L.A. together after tragedy",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyIe_5QDJFwXit069u2xcO6byXhD5HL8zk2KKnFTNVTQATui3Qh4ptkcsTx10"
-        },
-        {
-          "url": "https://uk.sports.yahoo.com/news/54-51-loss-rams-2018-164231861.html",
-          "title": "54-51 loss to Rams in 2018 ‘changed the trajectory of the Kansas City Chiefs organization forever’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS47qJr2YEvQ_RUp5M6UULLcoc8uVRWce8A50AbKSFfZZDgwnU9q0uDyJUXfC8"
-        }
-      ]
-    },
-    {
-      "query": "xavier worthy",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T01:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/espn-analyst-calls-kansas-city-183929708.html",
-        "https://www.si.com/onsi/fantasy/news/emmett-johnson-fantasy-football-rookies-thursday-night-football-rams-chiefs",
-        "https://nflmocks.com/nfl-rookie-rb-evolution-emmett-johnson-faces-new-challenge-chiefs-backfield-01m8z22rktgs"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpC1MTAChhYwdT9qysVbjUTLh2k8qwAhmz2YKALAvcGU9aclvS1--sQh6V_Yo",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/espn-analyst-calls-kansas-city-183929708.html",
-          "title": "ESPN analyst calls for Kansas City Chiefs to make an unorthodox change to keep Emmett Johnson on the field after Kenneth Walker returns",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpC1MTAChhYwdT9qysVbjUTLh2k8qwAhmz2YKALAvcGU9aclvS1--sQh6V_Yo"
-        },
-        {
-          "url": "https://www.si.com/onsi/fantasy/news/emmett-johnson-fantasy-football-rookies-thursday-night-football-rams-chiefs",
-          "title": "Emmett Johnson Headlines Fantasy Rookies for Thursday Night Football: Rams vs. Chiefs",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm3yoyfuhi9B-_OgnskMm8ksPH7pIrCVSquiuVoWO2BhBOGd575yFWhcoErT0"
-        },
-        {
-          "url": "https://nflmocks.com/nfl-rookie-rb-evolution-emmett-johnson-faces-new-challenge-chiefs-backfield-01m8z22rktgs",
-          "title": "NFL Rookie RB Evolution: Emmett Johnson faces a new challenge in the Chiefs' backfield",
-          "publisher": "NFL Mocks",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVOr_9XZORlPkUEl1gY96IYVHqkJDZcvbEq55nW_5uMWmQeBN4iggK6lEe6Nk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPW1fTrBUMOzqB99DCDtWUYTpc7yDQB30OZ6XhM8RhnAtppem0GIBTHHVpX4U"
         }
       ]
     }
