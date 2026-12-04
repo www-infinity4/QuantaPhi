@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS quant_collector_receipts(token_id TEXT PRIMARY KEY,wallet_id TEXT NOT NULL,design_id TEXT NOT NULL,serial_number INTEGER NOT NULL,receipt_json TEXT NOT NULL,created_at INTEGER NOT NULL);

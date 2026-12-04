@@ -214,6 +214,19 @@ export default {
 
     if (origin && !allowedOrigin) return json({ error: "origin_not_allowed" }, 403);
 
+    const collectorArt=url.pathname.match(/^\/v1\/collector\/art\/(ic_[a-f0-9-]{36})$/);
+    if(collectorArt&&request.method==='GET'){
+      const {serveCollectorArt}=await import('./collector-cards.mjs');
+      const response=await serveCollectorArt(request,env,collectorArt[1],false);
+      const cors=new Headers(response.headers);
+      if(allowedOrigin)cors.set('access-control-allow-origin',allowedOrigin);
+      return new Response(response.body,{status:response.status,headers:cors});
+    }
+    if(url.pathname==='/v1/collector/museum'&&request.method==='GET'){
+      try{const {listCollectorMuseum}=await import('./collector-cards.mjs');const result=await listCollectorMuseum(env,request);return json(result.payload,result.status)}
+      catch(error){console.warn('Museum temporarily unavailable',error);return json({ok:false,error:'museum_unavailable'},503)}
+    }
+
     const publicSlug=url.pathname.match(/^\/v1\/public\/pages\/(p_[a-z0-9]{20,40})$/);
     if(publicSlug&&request.method==="GET"){
       await ensurePublishedPages(env);
@@ -246,6 +259,25 @@ export default {
     if (!senderWallet) return json({ error: "quant_wallet_create_failed" }, 500);
     if (senderWallet.status !== "active") return json({ error: "wallet_disabled" }, 403);
     const wallet = senderWallet.wallet_id;
+
+    const collectorPreview=url.pathname.match(/^\/v1\/collector\/preview\/(ic_[a-f0-9-]{36})$/);
+    if(collectorPreview&&request.method==='GET'){
+      const {serveCollectorArt}=await import('./collector-cards.mjs');
+      const response=await serveCollectorArt(request,env,collectorPreview[1],true);
+      const cors=new Headers(response.headers);
+      if(allowedOrigin)cors.set('access-control-allow-origin',allowedOrigin);
+      return new Response(response.body,{status:response.status,headers:cors});
+    }
+    if(url.pathname.startsWith('/v1/collector/')){
+      try{
+        const {handleCollectorRequest}=await import('./collector-cards.mjs');
+        const handled=await handleCollectorRequest(request,env,identity,wallet);
+        return json(handled.payload,handled.status);
+      }catch(error){
+        console.error('Collector checkout failure',error);
+        return json({ok:false,error:'collector_service_unavailable'},503);
+      }
+    }
 
     if(url.pathname==='/v1/projects'||url.pathname.startsWith('/v1/projects/')){
       const {handleNativeProjects}=await import('./native-projects.mjs');
@@ -837,4 +869,3 @@ export default {
     return json({ error: "not_found" }, 404);
   }
 };
-
