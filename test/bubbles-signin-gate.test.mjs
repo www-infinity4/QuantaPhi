@@ -367,9 +367,18 @@ test('Bubbles chat and Account Connections share the current Google and Cloudfla
  for(const content of [source,accounts,shared])
   assert.match(content,/bubbles-connections\.mjs\?v=20261106-google-multi-cloudflare-full8/);
  for(const content of [source,html])
-  assert.match(content,/bubbles-signin-gate\.mjs\?v=20261106-google-multi-cloudflare-full8/);
+  assert.match(content,/bubbles-signin-gate\.mjs\?v=20261203-stage3-merge1/);
  assert.match(gate,/bubbles-connections-gate\.mjs\?v=20261106-google-multi-cloudflare-full8/);
- assert.match(html,/bubbles-ai\.js\?v=20261128-direct-engineering1/);
+ assert.match(html,/bubbles-ai\.js\?v=20261203-stage3-merge1/);
+});
+
+test('backup status remains outside the sign-in gates when they are hidden',()=>{
+ const source=readFileSync(new URL('../bubbles-ai.js',import.meta.url),'utf8');
+ const html=readFileSync(new URL('../bubbles.html',import.meta.url),'utf8');
+ const gate=readFileSync(new URL('../bubbles-signin-gate.mjs',import.meta.url),'utf8');
+ assert.match(source,/panel\.append\(header,\.\.\.\(chatGate\?\[chatConnectionSummary,chatGate,backupState\]/);
+ assert.ok(html.indexOf('id="bubblesBackupStatus"')>html.indexOf('</section>',html.indexOf('id="bubblesSigninGate"')));
+ assert.match(gate,/\[a-f0-9\]\{40\}.*result\?\.commit/);
 });
 
 test('Cloudflare account list is authoritative for a verified wallet if the permission gate returns stale connection state',()=>{

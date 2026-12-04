@@ -19,6 +19,7 @@ on:
       - 'test/bubbles-gmail-inbox.test.mjs'
       - 'test/bubbles-wallet-email.test.mjs'
       - 'test/starcoin-github-backup.test.mjs'
+      - 'test/bubbles-auto-starcoin-backup.test.mjs'
       - '.github/workflows/bubbles-connector-tests.yml'
   push:
     branches: [main]
@@ -39,6 +40,7 @@ on:
       - 'test/bubbles-gmail-inbox.test.mjs'
       - 'test/bubbles-wallet-email.test.mjs'
       - 'test/starcoin-github-backup.test.mjs'
+      - 'test/bubbles-auto-starcoin-backup.test.mjs'
       - '.github/workflows/bubbles-connector-tests.yml'
 
 permissions:
@@ -66,4 +68,5 @@ jobs:
             test/bubbles-home-account-link.test.mjs \
             test/bubbles-gmail-inbox.test.mjs \
             test/bubbles-wallet-email.test.mjs \
-            test/starcoin-github-backup.test.mjs
+            test/starcoin-github-backup.test.mjs \
+            test/bubbles-auto-starcoin-backup.test.mjs

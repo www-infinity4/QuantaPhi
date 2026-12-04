@@ -20,7 +20,7 @@ export class ConsentService {
     if (typeof sessionId !== 'string' || !sessionId || sessionId.length > 512) throw Error('session_required');
     return digest(sessionId);
   }
-  async start({userId, sessionId, provider, actions}) {
+  async start({userId, sessionId, provider, actions, walletDeviceVerified}) {
     const prefix = await this.namespace(userId), sessionHash = await this.session(sessionId);
     if (!Object.hasOwn(this.adapters, provider) || !Object.hasOwn(PROVIDERS, provider)) throw Error('provider_not_configured');
     if (!Array.isArray(actions) || actions.length > 20 || actions.some(a => !PROVIDERS[provider].actions.includes(a))) throw Error('unsupported_action');
@@ -37,7 +37,7 @@ export class ConsentService {
       }
       await tx.put(limitKey,{...recent,count:recent.count+1});
       const generation = await tx.get(prefix + 'generation:' + provider) || 0;
-      const record = {userId, sessionHash, provider, verifier, actions:[...new Set(actions)], expiresAt:this.now()+300000, generation};
+      const record = {userId, sessionHash, provider, verifier, actions:[...new Set(actions)], walletDeviceVerified:walletDeviceVerified===true, expiresAt:this.now()+300000, generation};
       await tx.put(key, {...await this.vault.seal(record,key),expiresAt:record.expiresAt});
     });
     return {provider, authorizationUrl, expiresIn:300};
@@ -216,7 +216,8 @@ export class ConsentService {
     const connection = {id, userId, provider, providerSubject:value.subject, label:String(value.label || value.subject),
       verifiedEmail:provider==='google'&&typeof value.verifiedEmail==='string'?value.verifiedEmail:null,
       credentialRef:credentialKey, status:'connected', expiresAt:this.now()+value.expiresIn*1000,
-      grantedActions:value.grantedActions.filter(a => record.actions.includes(a)), revision:randomToken(), updatedAt:this.now()};
+      grantedActions:value.grantedActions.filter(a => record.actions.includes(a)), walletDeviceVerified:record.walletDeviceVerified===true,
+      revision:randomToken(), updatedAt:this.now()};
     const ciphertext = await completionStep('seal',()=>this.vault.seal({accessToken:value.accessToken, refreshToken:value.refreshToken || null}, credentialKey));
     await completionStep('store',()=>this.storage.transaction(async tx => {
       if ((await tx.get(prefix + 'generation:' + provider) || 0) !== record.generation) throw Error('connection_cancelled');
@@ -293,9 +294,12 @@ export class ConsentService {
     // a typed URL, a provider login alone, or the platform owner's token.
     const leaseKey=prefix+'starcoin:backup-lease',lease=randomToken();
     if(mode==='write')await this.storage.transaction(async tx=>{
-      const active=await tx.get(leaseKey),bound=await tx.get(accountKey);
+      const active=await tx.get(leaseKey),bound=await tx.get(accountKey),
+        automatic=await tx.get(prefix+'starcoin:auto-repository'),
+        creating=await tx.get(prefix+'starcoin:auto-create-lease');
       if(bound&&bound.repository!==repository)throw Error('backup_repository_already_selected');
-      if(active?.expiresAt>this.now())throw Error('backup_in_progress');
+      if(automatic&&automatic.repository!==repository)throw Error('backup_repository_already_selected');
+      if(active?.expiresAt>this.now()||creating?.expiresAt>this.now())throw Error('backup_in_progress');
       await tx.put(leaseKey,{lease,repository,expiresAt:this.now()+90000});
     });
     try {
@@ -310,8 +314,12 @@ export class ConsentService {
         if(!exists)await tx.put(accountKey,{repository,connectionId:id,createdAt:this.now()});
       });
     }
-    if(mode==='write')await this.storage.put(prefix+'starcoin:last-backup',{
-      repository,hash:snapshot.hash,commit:result.commit||null,status:result.status,at:this.now()});
+    if(mode==='write'){
+      const previous=await this.storage.get(prefix+'starcoin:last-backup');
+      const commit=result.commit||(previous?.repository===repository&&previous?.hash===snapshot.hash?previous.commit:null);
+      await this.storage.put(prefix+'starcoin:last-backup',{
+        repository,hash:snapshot.hash,commit:commit||null,status:result.status,at:this.now()});
+    }
     return result;
     }catch(error){
       if(['backup_mismatch_review_required','backup_account_mismatch_review_required',
@@ -324,6 +332,116 @@ export class ConsentService {
         if((await tx.get(leaseKey))?.lease===lease)await tx.delete(leaseKey);
       });
     }
+  }
+  // Stage 3: one-time, account-owned private GitHub repository, created
+  // automatically only after BOTH GitHub and Cloudflare OAuth were approved.
+  // Do not confuse the GitHub account with authority to move wallet balances.
+  async autoStarCoinBootstrap({userId,snapshot}) {
+    const prefix=await this.namespace(userId);
+    if(!snapshot?.data||typeof snapshot.hash!=='string')throw Error('backup_invalid_request');
+    const accounts=await this.gateStatus({userId});
+    const valid=x=>x?.status==='connected'&&Number.isFinite(x.expiresAt)&&x.expiresAt>this.now()+30000;
+    const github=accounts.find(x=>x.provider==='github'&&valid(x));
+    const cloudflare=accounts.find(x=>x.provider==='cloudflare'&&valid(x)&&
+      ['account.read','projects.build','ledger.read'].every(a=>x.grantedActions?.includes(a)));
+    if(!github||!cloudflare)throw Error('backup_both_provider_authorizations_required');
+    const githubKey=prefix+'connection:'+github.id;
+    let record=await this.storage.get(githubKey);
+    if(record?.userId!==userId||record.provider!=='github'||!/^[1-9]\d{0,19}$/.test(record.providerSubject||'')||
+       record.status!=='connected'||!record.credentialRef||!valid(record))
+      throw Error('connection_not_verified');
+    const cloudflareRecord=await this.storage.get(prefix+'connection:'+cloudflare.id);
+    if(record.walletDeviceVerified!==true||cloudflareRecord?.walletDeviceVerified!==true||
+       cloudflareRecord.userId!==userId||cloudflareRecord.provider!=='cloudflare'||!valid(cloudflareRecord)||
+       !cloudflareRecord.providerSubject||!cloudflareRecord.credentialRef||
+       !['account.read','projects.build','ledger.read'].every(a=>cloudflareRecord.grantedActions?.includes(a)))
+      throw Error('backup_wallet_provider_reauthorization_required');
+    const cloudflareKey=prefix+'connection:'+cloudflare.id;
+    const checkProviders=async storage=>{
+      const currentGithub=await storage.get(githubKey),currentCloudflare=await storage.get(cloudflareKey);
+      if(currentGithub?.revision!==record.revision||!valid(currentGithub)||
+         currentCloudflare?.revision!==cloudflareRecord.revision||!valid(currentCloudflare))
+        throw Error('connection_cancelled');
+    };
+    const autoKey=prefix+'starcoin:auto-repository';
+    const selectedKey=prefix+'starcoin:chosen-repository';
+    let provisioned=await this.storage.get(autoKey);
+    const selected=await this.storage.get(selectedKey);
+    if(provisioned&&provisioned.githubSubject!==record.providerSubject)
+      throw Error('backup_account_mismatch_review_required');
+    if(provisioned&&selected&&provisioned.repository!==selected.repository)
+      throw Error('backup_repository_already_selected');
+    if(!provisioned&&selected){
+      throw Error('backup_repository_already_selected');
+    }
+    if(!provisioned){
+      if(!this.adapters.github?.createOwnedPrivateLedgerRepository)
+        throw Error('provider_not_configured');
+      const leaseKey=prefix+'starcoin:auto-create-lease',lease=randomToken();
+      await this.storage.transaction(async tx=>{
+        await checkProviders(tx);
+        const existing=await tx.get(autoKey),currentLease=await tx.get(leaseKey),
+          active=await tx.get(prefix+'starcoin:backup-lease'),bound=await tx.get(selectedKey);
+        if(existing)throw Error('backup_in_progress');
+        if(currentLease?.expiresAt>this.now()||active?.expiresAt>this.now()||bound)throw Error('backup_in_progress');
+        await tx.put(leaseKey,{lease,expiresAt:this.now()+120000});
+      });
+      try{
+        // Derive a pseudonymous, stable name from verified internal account ID.
+        const nameHash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('infinity-github-backup-v1:'+userId));
+        const repositoryName='infinity-wallet-backup-'+
+          Array.from(new Uint8Array(nameHash).slice(0,8),n=>n.toString(16).padStart(2,'0')).join('');
+        const ciphertext=await this.storage.get(record.credentialRef);
+        if(!ciphertext)throw Error('credential_unavailable');
+        const credential=await this.vault.open(ciphertext,record.credentialRef);
+        const created=await this.adapters.github.createOwnedPrivateLedgerRepository({
+          accessToken:credential.accessToken,expectedSubject:record.providerSubject,repositoryName});
+        provisioned={repository:created.repository,repositoryId:created.repositoryId,
+          githubSubject:record.providerSubject,connectionId:github.id,createdAt:this.now(),
+          source:'created_private'};
+        await this.storage.transaction(async tx=>{
+          await checkProviders(tx);
+          const currentLease=await tx.get(leaseKey),existing=await tx.get(autoKey),bound=await tx.get(selectedKey);
+          if(currentLease?.lease!==lease||currentLease.expiresAt<=this.now()||existing)
+            throw Error('backup_in_progress');
+          if(bound&&bound.repository!==provisioned.repository)
+            throw Error('backup_repository_already_selected');
+          await tx.put(autoKey,provisioned);
+        });
+      }finally{
+        await this.storage.transaction(async tx=>{
+          if((await tx.get(leaseKey))?.lease===lease)await tx.delete(leaseKey);
+        });
+      }
+    }
+    const verification=await this.githubRepositories({userId,id:github.id});
+    const installed=verification.repositories?.find(x=>x.name===provisioned.repository&&
+      x.id===provisioned.repositoryId&&x.private===true&&x.permissions?.write===true);
+    if(!installed)return {status:'needs_github_app_repository_installation',
+      repository:provisioned.repository,private:true,coverage:'starcoins_pilot'};
+    await checkProviders(this.storage);
+    const result=await this.starCoinBackup({
+      userId,id:github.id,repository:provisioned.repository,snapshot,mode:'write'});
+    const last=await this.storage.get(prefix+'starcoin:last-backup');
+    const commit=result.commit||((last?.hash===snapshot.hash)?last.commit:null);
+    return {status:result.status,repository:provisioned.repository,private:true,
+      hash:snapshot.hash,commit:commit||null,
+      coverage:'starcoins_pilot',receiptCount:snapshot.data.receipts.length};
+  }
+  async autoStarCoinStatus({userId}) {
+    const prefix=await this.namespace(userId);
+    const [repository,last,review]=await Promise.all([
+      this.storage.get(prefix+'starcoin:auto-repository'),
+      this.storage.get(prefix+'starcoin:last-backup'),
+      this.storage.get(prefix+'starcoin:review')]);
+    if(!repository)return {status:'not_created',coverage:'starcoins_pilot'};
+    if(review?.repository===repository.repository)
+      return {status:'owner_review_required',repository:repository.repository,
+        coverage:'starcoins_pilot'};
+    if(last?.repository!==repository.repository)
+      return {status:'repository_created',repository:repository.repository,coverage:'starcoins_pilot'};
+    return {status:last.status,repository:repository.repository,
+      commit:last.commit||null,hash:last.hash,at:last.at,coverage:'starcoins_pilot'};
   }
   async createStarCoinRepository({userId,id}) {
     const prefix=await this.namespace(userId),key=prefix+'connection:'+id;
