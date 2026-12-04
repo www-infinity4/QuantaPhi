@@ -65,6 +65,29 @@ https://github.com/www-infinity4/QuantaPhi/issues/1192
 
 A fresh reviewer approved source merge with BUBBLE_BITS_ENABLED absent/OFF after 92 focused tests. Credit activation remains held on the two reproducible recovery/provenance findings recorded in docs/BUBBLES-ITERATION-CREDIT.md. The ordinary-routing CI failures were stale literal-branch assertions plus a voice harness that counted the new non-executing intent proposal as a mutation; updated those fixtures while preserving owner/embedded/explicit-team assertions. No credit enablement or existing job permission was changed. Exact-head checks are rerun before any source promotion.
 
+## 2026-11-05 · continuation and chat receipt recovery
+
+- State `source_tested`, 🟡. Branch `fix/bubbles-brain-continuation-receipts-1192` from main `d5a1510d0dd338f97638f838f8c45e9adb608609`. One additional session; overall progress and remaining sessions unknown. No live lease was claimed for this patch, so lease ID, fence and expiry are null.
+- [Robot review #1697](https://github.com/www-infinity4/QuantaPhi/pull/1697) is merged evidence of a Brain-authored source job. The blocked work on this issue still needs same-chat signed execution acceptance.
+- Dispatch and claim now require the same integrated prerequisite state. A selected job can dispatch an eligible prerequisite within its existing ticket and repository; committed-only, cross-repository and security-held prerequisites remain gated.
+- Repository discovery now polls the existing authenticated GitHub receipt reader. Delayed source results and delegated work preserve the originating conversation if the owner changes chats during submission.
+- Local focused tests: 141 passed. Next action: run exact-head CI and obtain independent review of the task branch. Then verify a binding-preserving Brain release and one signed owner job from chat to execution receipt.
+
+## 2026-11-05 · interrupted session resumed
+
+- Pink verification specialist `pink_review` reviewed #1699 at `0dc8eb8797f99683f9ea3bbe399d510aaba956ba`. Reproduced lost selection after a prerequisite claim and a thread switch during the first context lookup. Existing authorization and held prerequisites still gate claims.
+- The root selection now survives prerequisite claims, waits for integrated source, and survives a conflicting D1 update. The alarm explicitly loads the same owner-partitioned ticket outside the scan window. The regression claims two prerequisite stages, then the original aged job ahead of unrelated work.
+- An independent follow-up reproduced a second scan limit with more than 500 stages. The selected ticket's own rows now stay within the bounded admission scan, while the same-repository dependency cap and authorization checks still apply.
+- The chat waits for the pending turn before switching, resetting or reloading. Delayed ticket references and markers are scoped to their own conversation. Global spoken work notices still follow preferences, and only matched notices can enter a transcript.
+- [Signed Bubbles chat run 42067603007](https://github.com/www-infinity4/Moltnook/actions/runs/42067603007) confirms current five-day approval and real GitHub reads. It passed 5 of 10 probes. Some findings stopped after source readback, so this does not prove the completed same-chat engineering flow.
+- State `source_tested`, 🟡. One additional documented session. Overall completion and remaining sessions unknown. No coordinator lease or fence was claimed. Live Brain acceptance and wallet settlement remain outstanding. Next action is to verify the updated #1699 head in CI and independent review before guarded release.
+
+## November 5, 2026 CT · reconcile the existing Brain PR
+
+- Brought `main` at `3c5990f940ca067c9e622f43c97ea57ac032028b` into [#1699](https://github.com/www-infinity4/QuantaPhi/pull/1699). Preserved the existing signed work entry point from #1714 and the verified owner indicator and carousel fixes from #1715. Aligned all four Bubbles launchers and their version checks on `20261105-brain-receipts3`.
+- The eight conflicts were revision strings. Syntax and all 207 focused tests passed on the merged source, including same-conversation receipts, owner isolation, and prerequisite claim handling. The Brain worker and sign-in boundaries retain their existing source changes.
+- Source tested, 🟡. Five documented source sessions in this file. The merge reconciliation is locally verified. Full issue completion and remaining sessions are unknown until the signed execution path is exercised. No coordinator lease was claimed for this branch update.
+- Next action is to check GitHub CI and independent review on the reconciled #1699 head, then stage the Brain release and verify a signed claim and execution receipt in the original conversation.
 
 ## 2026-11-06 UTC · screenshot-reported GitHub reply gap and creation iteration repair
 
@@ -150,3 +173,13 @@ Evidence: QuantaPhi PR #2145. Production verification remains pending.
 - Actual post-merge signed workflow [45855118316](https://github.com/www-infinity4/Moltnook/actions/runs/45855118316), job `140031341280`, passed its 48 bridge/runner/promotion tests and then failed with `brain_runner_rate_limited_http_429`. This is a verified failure classification, not successful Brain execution or model inference. Public QuantaPhi independently returned HTTP 429 with Cloudflare error 1027.
 - The QuantaPhi context/skills sweep exposed a stale Organic Computation catalog test: it still asserted that no executor source existed after merged #889 implemented the read-only adapter. Correct only that test to require the current source-implemented/pending-deployment status and live-verification wording, continuing #891. Do not change the capability to deployed or connected.
 - Overall progress and historical session total remain unknown; `sessions_spent: 2` retains the prior recorded session plus this documented session. No production Worker promotion, credential reset, paid plan, DNS change, owner grant renewal or physical Android acceptance occurred. The next live recovery dependency is upstream quota recovery or an actually verified replacement runtime under #2110.
+
+## 2026-12-03 UTC · reconcile PR #1699 with current main
+
+- Reused #1192 and [PR #1699](https://github.com/www-infinity4/QuantaPhi/pull/1699), starting at `6374a073124b604f6d0f34827437c1c6192af7ff` and integrating main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66`. No coordinator lease was claimed; lease ID, fence and expiry remain null.
+- Preserved main's transactional runner fences, owner-scoped paged queue and thread-bound progress updates alongside the selected prerequisite and originating-chat receipt behavior. The four website entrypoints request `20261203-brain-receipts1`; this is source, not a deployment.
+- Local Node 22 checks: requested and conflict-related suites 290/290; Bubbles dispatch/evidence workflow 22/22; Brain owner workflow main suite 203/203; Bubbles chat/repository workflow checks 195/195; owner authorization/autopilot checks 193/193. Earlier failing fixtures were updated for the current queue and progress APIs; no production job or signed live acceptance was performed.
+- Review of merge `219b37e877dc6eadfde59adb9f53a996ec8d7715` found that a ticket creation response can be projected after owner authorization changes. A proposed per-request guard was not retained: a batch could continue with a replacement session, and a token-equality guard also discards legitimate wallet renewal responses. These account-boundary findings remain unresolved and block merge; do not treat local green tests as acceptance. A separate race allowing a replaced ticket's notification into the current conversation was fixed with a focused regression.
+- At source head `ff604b703dbc92ab34856c11033630f213b8ef9b`, the follow-up chat tests passed 28/28. GitHub Actions reported `action_required` for the newly created runs, including [Bubbles Brain run 47067539744](https://github.com/www-infinity4/QuantaPhi/actions/runs/47067539744), which had no jobs or failed-job logs; exact-head CI is not verified. CodeQL timed out; its partial results reported 13 alerts in files unchanged from main, not a clean security result.
+- State remains blocked (🟠) overall: the last recorded live runner failure is HTTP 429, and exact-head CI, independent review, guarded release and same-chat signed execution remain unverified. Overall percentage and historical session total/remaining estimate are unknown; this entry records one additional source session.
+- Next action: design and test a batch-wide owner-session binding that permits verified wallet renewal, then obtain independent review and exact-head CI before any owner-authorized merge or separate guarded release.

@@ -2053,7 +2053,7 @@ async function refreshConversationFolders(){
  renderConversationFolders();
 }
 async function openConversation(id){
- if(busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking){
+ if(busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking){
   chatsMessage.textContent='Finish the current reply before changing conversations.';
   return false;
  }
@@ -2094,7 +2094,7 @@ async function openConversation(id){
  }
  // Cloud History may take seconds. A reply, new typing or photo added while
  // waiting invalidates the earlier switch decision; do not clear new work.
- if(activeThread!==previousThread||busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking||
+ if(activeThread!==previousThread||busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking||
     input.value!==previousDraft||pendingImage!==previousPhoto||
     pendingImages.length!==previousPhotos.length||pendingImages.some((p,i)=>p!==previousPhotos[i])||
     messages.length!==previousMessages.length||messages.some((m,i)=>m!==previousMessages[i])){
@@ -2120,7 +2120,7 @@ async function openConversation(id){
  return true;
 }
 function startConversation({automatic=false}={}){
- if(busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking){
+ if(busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking){
   chatsMessage.textContent='Current reply or voice request must finish before starting a fresh chat.';
   return false;
  }
@@ -3907,13 +3907,13 @@ async function githubReceipt(requestId){
 }
 // Direct GitHub jobs start asynchronously. Only a final persisted no-action
 // receipt can justify a fallback. Never replay an in-flight or ambiguous write.
-async function maybeDelegateDirectOverflow(result,operation,ownerRequest,imageEvidence=''){
+async function maybeDelegateDirectOverflow(result,operation,ownerRequest,imageEvidence='',receiptThread=typeof activeThread==='string'?activeThread:''){
  if(result?.ok!==false||result.status!=='blocked'||!operation)return null;
  try{
   const {chooseOverflow}=await import('/bubbles-dispatch-catalog.mjs?v=20261024-verified-overflow1');
   const overflow=chooseOverflow({result,operation,repository:operation.repository,request:ownerRequest});
   if(!overflow.delegate)return null;
-  const delegated=await submitRepositoryWork(ownerRequest,'explicit-direct-overflow',operation.repository,null,imageEvidence);
+  const delegated=await submitRepositoryWork(ownerRequest,'explicit-direct-overflow',operation.repository,null,imageEvidence,receiptThread);
   recordBrainNotice('Direct GitHub did not execute; Robot Brain accepted '+overflow.role+
    ' work for '+operation.repository+'. Source, CI and deployment remain unverified.');
   return 'Direct GitHub could not execute this request ('+String(result.error)+'). '+
@@ -3925,7 +3925,7 @@ async function maybeDelegateDirectOverflow(result,operation,ownerRequest,imageEv
    String(error.message||error).slice(0,170)+'. No completed write is claimed.';
  }
 }
-function watchDirectGithubReceipt(requestId,operation,ownerRequest,imageEvidence='',receiptThread=activeThread){
+function watchDirectGithubReceipt(requestId,operation,ownerRequest,imageEvidence='',receiptThread=typeof activeThread==='string'?activeThread:''){
  if(pendingGithubReceipts.has(requestId))return;
  rememberPendingGithubWork(requestId,receiptThread);
  pendingGithubReceipts.add(requestId);
@@ -3946,7 +3946,7 @@ function watchDirectGithubReceipt(requestId,operation,ownerRequest,imageEvidence
     publishDirectGithubIteration(operation,requestId,'tool_receipt',result,receiptThread);
     // Testing, merge and deployment require separate verified receipts.
     recordBrainNotice('GitHub work receipt: '+String(result.status||'unconfirmed')+'. '+String(result.summary||''));
-    const report=await maybeDelegateDirectOverflow(result,operation,ownerRequest,imageEvidence)||
+    const report=await maybeDelegateDirectOverflow(result,operation,ownerRequest,imageEvidence,receiptThread)||
      (await humanReplies()).githubReply(result);
     appendGithubReport(report,receiptThread);
     if(pendingBits)continue;
@@ -4523,13 +4523,15 @@ async function pollBrainProgress(iterationOnly=false){
  progressPolling=true;
  try{
   const headers=await verifiedOwnerHeaders();
+  const authorization=headers.Authorization;
+  const sameOwner=()=>ownerReady&&ownerHeaders===headers&&ownerHeaders.Authorization===authorization;
   const body=iterationOnly?JSON.stringify({iteration:{ticketId:ref.ticketId,threadId:pollingThread}}):'{}';
   const response=await bubblesFetch(BRAIN+'/work/tickets/list',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body,cache:'no-store'},iterationOnly?5000:12000);
   const result=await response.json();
   if(!response.ok||!result.ok||!Array.isArray(result.tickets))throw Error('Brain unreachable');
   // A sign-out, wallet/account switch or re-pair during the network wait must
   // not project a prior owner's ticket into the newly active chat.
-  if(!ownerReady||ownerHeaders!==headers)return;
+  if(!sameOwner())return;
   // A safe website/PWA update may reload during a pending repository job.
   // The pointer becomes valid only when this owner's fresh signed list confirms it.
   const matchesThread=ticket=>iterationOnly?ticket?.context?.iteration_thread===pollingThread:
@@ -4550,16 +4552,17 @@ async function pollBrainProgress(iterationOnly=false){
    try{
     // Verified owner ticket list, not a model answer, supplies these steps.
     const {projectVerifiedJobTransitions}=await import('/bubbles-brain-job-steps.mjs?v=20261107-runner-steps2');
-    if(!ownerReady||ownerHeaders!==headers||activeThread!==pollingThread||
+    if(!sameOwner()||activeThread!==pollingThread||
      activeIterationTicketId!==iterationTicket.id)return;
     const projection=projectVerifiedJobTransitions(iterationTicket,ownerJobMarkers);
     ownerJobMarkers=projection.markers;
     if(typeof CustomEvent==='function')for(const step of projection.events){
-     if(!ownerReady||ownerHeaders!==headers||activeIterationThreadId!==activeThread)break;
+     if(!sameOwner()||activeIterationThreadId!==activeThread)break;
      window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:{...step,ticketId:iterationTicket.id}}));
     }
    }catch{/* Optional display must not interrupt authenticated ticket polling. */}
   }
+  if(!sameOwner())return;
   if(iterationOnly){if(!iterationTicket)iterationRetryAt=Date.now()+15000;return;}
   const counts=result.tickets.reduce((map,ticket)=>{const key=String(ticket?.status||'unknown');map[key]=(map[key]||0)+1;return map;},{});
   brainConnectionState('Connected · Work status available in Options', 'connected');
@@ -4571,21 +4574,24 @@ async function pollBrainProgress(iterationOnly=false){
   showOwnerApprovalRequests(result.tickets);
   progressTracker.setScope?.(result.notificationScope);
   let updates=progressTracker.update(result.tickets);
+  const events=progressTracker.events||[];
   if(result.notificationScope&&(nativeOverlay||config.voice)){
    // Reserve speech with the server's actual voice owner and job receipts.
    // A network failure stays quiet; a reservation never proves audio playback.
-   const events=progressTracker.events||[];
    updates=[];
    if(events.length&&(nativeOverlay||config.voice)){
     const claim=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({mode:'notification-claim',client:memoryClient,events})},12000);
     const receipt=await claim.json();
     if(!claim.ok||!receipt.ok||!Array.isArray(receipt.notices))throw Error('notification_reservation_unavailable');
+    if(!sameOwner())return;
     notificationPreferences=receipt.preferences||notificationPreferences;updates=receipt.notices;
    }
   }else if(notificationPreferences.mode==='finished')updates=updates.filter(text=>/finished/.test(text));
   if(progressUnavailable)recordBrainNotice('Robot Brain is reachable again.');
   progressUnavailable=false;
-  if(updates.length)announceBrainProgress(updates.slice(-5).join(' '));
+  if(updates.length)announceBrainProgress(updates.slice(-5).join(' '),
+   pollingThread===activeThread&&activeIterationThreadId===pollingThread&&
+   Boolean(iterationTicket&&activeIterationTicketId===iterationTicket.id&&events.length&&events.every(event=>event.ticketId===iterationTicket.id)));
    if(typeof syncRedSectors==='function')void syncRedSectors().catch(()=>{if(!redLinkFailed){redLinkFailed=true;recordBrainNotice('Red-Brain connection is not responding. Ticket polling continues.');}});
  }catch{
   if(iterationOnly){iterationRetryAt=Date.now()+15000;return;} // Normal owner polling reports connection failures.
@@ -4593,11 +4599,12 @@ async function pollBrainProgress(iterationOnly=false){
   if(!progressUnavailable){progressUnavailable=true;recordBrainNotice('Robot Brain is unreachable. Retrying quietly; saved notices remain available.');}
  }finally{progressPolling=false;}
 }
-function announceBrainProgress(text){
+function announceBrainProgress(text,inConversation){
  recordBrainNotice(text);
  // Preserve authenticated Brain wording and hide accidental internal identifiers.
  const reply=/\b(?:request_id|ticket_id|run_id|IW-[0-9]{8})\b/i.test(String(text))
   ?'There is a new work update. The details are in Work details.':String(text);
+ if(inConversation){display(reply,'ai');messages.push({role:'assistant',text:reply});messages=messages.slice(-400);persistChat();}
  if(nativeOverlay||config.voice){progressVoiceQueue.push(reply);if(progressVoiceQueue.length>5)progressVoiceQueue.shift();}
 }
 
@@ -4649,6 +4656,7 @@ async function performRepositoryRepair(request,repository,imageEvidence='',cardE
  return overflow||(await humanReplies()).githubReply(result);
 }
 async function submitWork(request,approval='explicit-click',imageEvidence=''){
+ const receiptThread=typeof activeThread==='string'?activeThread:'';
  if(activeCardEvidence)cardWorkspaceInstance?.diagnose();
  const cardEvidenceSnapshot=activeCardEvidence?JSON.parse(JSON.stringify(activeCardEvidence)):null;
  // Resolve the real target before creating tickets. A guess never silently fans out.
@@ -4669,7 +4677,7 @@ async function submitWork(request,approval='explicit-click',imageEvidence=''){
  const results=[],failures=[];
  try{
   for(const repository of repositories){
-   try{results.push(await submitRepositoryWork(request,approval,repository,cardEvidenceSnapshot,imageEvidence));}
+   try{results.push(await submitRepositoryWork(request,approval,repository,cardEvidenceSnapshot,imageEvidence,receiptThread));}
    catch(error){failures.push(repository+': '+String(error.message||error));}
   }
   if(!results.length)throw Error(failures.join('; '));
@@ -4678,8 +4686,7 @@ async function submitWork(request,approval='explicit-click',imageEvidence=''){
   return {...results[0],repositories:results.map(result=>result.repository),tickets:results,batchSummary:summary};
  }finally{delete repositoryPicker.dataset.submitting;}
 }
-async function submitRepositoryWork(request,approval,repository,cardEvidence=activeCardEvidence,imageEvidence=''){
- const receiptThread=typeof activeThread==='string'?activeThread:'';
+async function submitRepositoryWork(request,approval,repository,cardEvidence=activeCardEvidence,imageEvidence='',receiptThread=typeof activeThread==='string'?activeThread:''){
  const threadBinding=/^chat_[a-f0-9]{32}$/.test(receiptThread)?receiptThread:'';
  const headers=await verifiedOwnerHeaders();
  if(!brainTools)throw Error('Bubbles Brain tool helpers are not loaded.');
@@ -4712,7 +4719,7 @@ async function submitRepositoryWork(request,approval,repository,cardEvidence=act
   ].slice(0,12)));}catch{}
   if(receiptThread&&receiptThread===activeThread&&typeof CustomEvent==='function')window.dispatchEvent(new CustomEvent('bubbles:iteration',{detail:{
    type:'job',ticketId:result.ticket.id,repository,status:result.ticket.status,url:result.ticket.progress?.url||''}}));
-  if(String(workText.value||'').trim()===request)workText.value='';
+  if(receiptThread&&receiptThread===activeThread&&String(workText.value||'').trim()===request)workText.value='';
   window.dispatchEvent(new CustomEvent('quantaphi:robot-directions',{detail:{ticketId:result.ticket.id,jobs:result.ticket.context?.color_jobs||jobs}}));
   const execution=result.execution||{};
   workStatus.textContent=brainTools.executionMessage?.(execution,result.deduplicated,result.ticket.status)||'Request saved. Checking the bot team’s progress.';
@@ -4747,7 +4754,7 @@ async function checkForSiteUpdate(){
   const html=await response.text();
   const remote=html.match(/<script\b[^>]*\bsrc=["']\/bubbles-ai\.js\?v=([^"'&]+)[^"']*["']/i)?.[1]||'';
   if(!remote||!siteRevision||remote===siteRevision)return false;
-  if(busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length)return false;
+  if(busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length)return false;
   // An Android recording has not been saved until Stop completes. Reloading
   // during RecordB capture, microphone startup, continuous listening or TTS
   // would terminate that active media session without a recovery receipt.
@@ -4778,7 +4785,7 @@ window.QuantaBubbles={
  // Begin another visually empty chat only after a real owner reopening.
  startFreshOnReopen:()=>{
   if(!nativeOverlay)return false;
-  if(busy||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking)return false;
+  if(busy||turnPending||nativeBridgeBusy||nativeSpeechPending||voicePending.length||nativeRecordingActive||voiceStarting||voiceEnabled||speaking)return false;
   // Android Hide / reopen must preserve an unsent typed message, Notes, work or photos.
   if(input.value.length||noteText.value.length||workText.value.length||pendingImage||pendingImages.length||(!keepChat&&messages.length))return false;
   // The native Android bridge expects a synchronous boolean. Report the
