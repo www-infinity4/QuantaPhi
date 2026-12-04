@@ -8,6 +8,7 @@
  const bar=document.createElement('div');bar.className='robot-work-actions';
  const make=(tag,label)=>{const e=document.createElement(tag);e.textContent=label;return e};
  const report=make('button','Explain progress'),top=make('button','Top 10 jobs'),blockedButton=make('button','Review blocked jobs');
+ const traffic=make('button','Cloudflare traffic');
  const previousBlocked=make('button','← Previous 10'),nextBlocked=make('button','Next 10 →');
  const copyAll=make('button','Copy live jobs for ChatGPT');
  const openGPT=make('a','Open ChatGPT to paste');
@@ -16,14 +17,15 @@
  const handoffStatus=make('small','Copy from a fresh owner-only Brain snapshot. Nothing is sent to ChatGPT automatically.');
  handoffStatus.setAttribute('role','status');
  const handoffBar=make('div','');handoffBar.className='robot-work-handoff';handoffBar.append(copyAll,openGPT,handoffStatus);
- for(const button of [report,top,blockedButton,previousBlocked,nextBlocked])button.type='button';
+ for(const button of [report,top,blockedButton,previousBlocked,nextBlocked,traffic])button.type='button';
  previousBlocked.hidden=true;nextBlocked.hidden=true;
- bar.append(report,top,blockedButton,previousBlocked,nextBlocked);
+ bar.append(report,top,blockedButton,previousBlocked,nextBlocked,traffic);
  const stamp=make('small','Waiting for verified task records.');
  const prose=make('div','');prose.className='robot-work-prose';prose.setAttribute('aria-live','polite');
+ const audience=make('section','');audience.className='robot-audience-prose';audience.setAttribute('aria-label','Owner-only Cloudflare traffic evidence');audience.setAttribute('aria-live','polite');
  const archive=make('details','');archive.append(make('summary','Earlier requests and job details'),bar);
  const history=make('details','');history.className='robot-work-history';
- history.append(make('summary','Robot Brain work history · expand for live status'),stamp,prose,archive);
+ history.append(make('summary','Robot Brain work history · expand for live status'),stamp,prose,archive,audience);
  panel.append(handoffBar,history);
  const help=make('p','Ask once. Bubbles plans the work, assigns the bots, and follows their progress. New requests start automatically; no Run All step is needed.');
  panel.prepend(help);
@@ -198,6 +200,41 @@
   }catch(e){stamp.textContent='Last report could not be verified.';prose.replaceChildren(make('p',clean(e.message,130)+'. Previously saved jobs are not deleted.'))}
   finally{busy=false}
  }
+ let audienceBusy=false,lastAudienceFetch=0;
+ async function pullTraffic({force=false}={}){
+  if(audienceBusy||!enabled||!force&&Date.now()-lastAudienceFetch<5*60*1000)return;
+  audienceBusy=true;
+  try{
+   const headers=await window.QuantaBrainOwner?.ready;
+   if(!headers)throw Error('Owner wallet session is not verified');
+   const response=await fetch(API+'/owner/audience?days=7',{headers,cache:'no-store',signal:AbortSignal.timeout(15000)});
+   const data=await response.json().catch(()=>null);
+   if(!response.ok||!data?.ok)throw Error(data?.error==='audience_snapshot_unavailable'?'Cloudflare traffic snapshot database is not ready':'Authenticated Cloudflare traffic report unavailable');
+   const fmt=value=>typeof value==='number'&&Number.isSafeInteger(value)&&value>=0?new Intl.NumberFormat().format(value):'Unavailable';
+   const end=data.period?.through||'unknown';
+   audience.replaceChildren();
+   audience.append(make('h4','Cloudflare traffic — owner report'));
+   if(data.dataState==='not_connected'){
+    audience.append(make('p','No private daily Cloudflare summary is stored yet. This is not evidence of zero traffic.'));
+   }else{
+    const totals=data.totals||{};
+    const freshness=data.observedAt?new Date(data.observedAt).toLocaleString():'Unknown';
+    const messages=[
+      'UTC days: '+data.period.from+' through '+end+' · '+data.period.daysAvailable+' daily records. Last retrieved: '+freshness+'.',
+      'HTTP requests: '+fmt(totals.http_requests)+'. These include scripts, assets, bots and tests — not individual people.',
+      'Page views: '+fmt(totals.page_views)+'. This includes automated browser activity and does not equal customers.',
+      'Real User Monitoring page loads classified NOT bot: '+fmt(totals.browser_loads_not_bot)+'. Classified bot: '+fmt(totals.browser_loads_bot)+'. These are page loads, not unique humans.',
+      'Cloudflare daily unique-client estimates summed across days: '+fmt(totals.unique_clients)+'. This sum is NOT a seven-day unique-user count.',
+      'Unavailable means at least one recorded day has no valid value for that metric; it does not mean zero.',
+      data.dataState==='stale'?'The latest completed day has no fresh snapshot. Counts may be behind.':'Search Console traffic and Twitter referrals must be measured separately.'
+    ];
+    for(const line of messages)audience.append(make('p',line));
+   }
+   lastAudienceFetch=Date.now();
+  }catch(err){
+   audience.replaceChildren(make('p','Cloudflare traffic unavailable: '+clean(err.message,120)+'. No visitor totals have been invented.'));
+  }finally{audienceBusy=false}
+ }
  // GPT handoff only after a deliberate owner click; this never dispatches or approves a job.
  copyAll.addEventListener('click',async()=>{
   if(copyAll.disabled)return;
@@ -226,6 +263,8 @@
   finally{copyAll.disabled=false}
  });
  report.addEventListener('click',()=>pull('report',{gpt:true}));
+ report.addEventListener('click',()=>pullTraffic());
+ traffic.addEventListener('click',()=>pullTraffic({force:true}));
  top.addEventListener('click',()=>pull('top'));
  blockedButton.addEventListener('click',()=>{blockedOffset=0;void pull('blocked');});
  previousBlocked.addEventListener('click',()=>{blockedOffset=Math.max(0,blockedOffset-10);void pull('blocked');});
@@ -234,4 +273,5 @@
  window.addEventListener('pagehide',()=>{enabled=false});
  setInterval(()=>{if(document.visibilityState==='visible')pull()},30000);
  void pull();
+ void pullTraffic();
 })();
