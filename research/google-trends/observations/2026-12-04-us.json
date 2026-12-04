@@ -3,16 +3,226 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T20:01:23.596951Z",
+  "checked_at": "2026-12-04T20:31:14.207688Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "ohio state bowl game",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-04T20:10:00Z",
+      "related_news_urls": [
+        "https://www.on3.com/news/ohio-state-opts-out-of-its-bowl-game-setting-off-a-domino-effect-across-the-big-ten/",
+        "https://www.foxnews.com/outkick-sports/ohio-state-might-skip-postseason-bowl-game-college-football-landscape-changing",
+        "https://www.cleveland.com/osu/2026/12/ohio-state-is-missing-the-college-football-playoff-will-it-still-play-in-a-bowl-game.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJhKGCIzY_bqBHSCIJi5QKYw0byneydPgSBwnNvCubqb28m0-_-OZWIy-Kkyo",
+      "image_credit": "On3",
+      "news": [
+        {
+          "url": "https://www.on3.com/news/ohio-state-opts-out-of-its-bowl-game-setting-off-a-domino-effect-across-the-big-ten/",
+          "title": "Ohio State opts out of its bowl game, setting off a domino effect across the Big Ten",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJhKGCIzY_bqBHSCIJi5QKYw0byneydPgSBwnNvCubqb28m0-_-OZWIy-Kkyo"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/ohio-state-might-skip-postseason-bowl-game-college-football-landscape-changing",
+          "title": "Ohio State might have to skip its postseason bowl game, as college football's landscape is ever changing | OutKick",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGhZQEzemTtEYkiare6-7vrrgF0YCdWq0ebOLreO_mIyC_7m6IPmFqkcw_d2E"
+        },
+        {
+          "url": "https://www.cleveland.com/osu/2026/12/ohio-state-is-missing-the-college-football-playoff-will-it-still-play-in-a-bowl-game.html",
+          "title": "Ohio State is missing the College Football Playoff. Will it still play in a bowl game?",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIl6BA_WmnavLP6CTtHa4EuRlbUfFLtGV14Oqvmc3ES28_BJDP26g7v-R05b4"
+        }
+      ]
+    },
+    {
+      "query": "tsmc stock",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T20:10:00Z",
+      "related_news_urls": [
+        "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/",
+        "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
+        "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-24-tsm-stock-191244235.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREL3KylxyXz3NIgWA1EhI-HxHHDuobUhAuJoIQKbX1_QvhtBiQmK7-bIiY9cY",
+      "image_credit": "The Motley Fool",
+      "news": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/04/apple-and-nvidia-can-t-make-their-chips-without-this-foundry-company-here-s-why-its-stock-could-soar/",
+          "title": "Apple and Nvidia Can't Make Their Chips Without This Foundry Company. Here's Why Its Stock Could Soar.",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREL3KylxyXz3NIgWA1EhI-HxHHDuobUhAuJoIQKbX1_QvhtBiQmK7-bIiY9cY"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
+          "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBoZAqGF2VfLhJ0DGBUyh_w4nyiJk6sbqDiaDYI5xft0M9Gn8K2TRvKGoTCmo"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-24-tsm-stock-191244235.html",
+          "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxQwpGo_VRLWsZfJD60NVXLb7Vc5zk3FiEnnxbmx87wZDdhcTPLQ7-09Dm3cg"
+        }
+      ]
+    },
+    {
+      "query": "sporting vs marítimo",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T20:00:00Z",
+      "related_news_urls": [
+        "https://www.abola.pt/noticias/paulo-fonseca-muda-quatro-o-onze-do-sporting-para-a-rececao-ao-maritimo-2026120418350577551",
+        "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-sporting-maritimo-na-cm-radio",
+        "https://www.nowcanal.pt/desporto/detalhe/eduardo-quaresma-na-calha-para-voltar-ao-onze-diante-do-maritimo"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwR4jaeEiNVeeUVUDnd8HN4T-GmhwzHRqnp8-3lLsXRSx-HepI8lZmTqfkE1U",
+      "image_credit": "A Bola",
+      "news": [
+        {
+          "url": "https://www.abola.pt/noticias/paulo-fonseca-muda-quatro-o-onze-do-sporting-para-a-rececao-ao-maritimo-2026120418350577551",
+          "title": "Paulo Fonseca muda quatro: o onze do Sporting para a receção ao Marítimo",
+          "publisher": "A Bola",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwR4jaeEiNVeeUVUDnd8HN4T-GmhwzHRqnp8-3lLsXRSx-HepI8lZmTqfkE1U"
+        },
+        {
+          "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-sporting-maritimo-na-cm-radio",
+          "title": "Ouça o relato do Sporting-Marítimo na CM Rádio",
+          "publisher": "Record",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIyIWxHrZO6Fp1gwPGVsutyDGZgLKF8HNMFMCB49xFZLozP2YZdFbEtxHUriU"
+        },
+        {
+          "url": "https://www.nowcanal.pt/desporto/detalhe/eduardo-quaresma-na-calha-para-voltar-ao-onze-diante-do-maritimo",
+          "title": "Eduardo Quaresma na calha para voltar ao onze diante do Marítimo",
+          "publisher": "Now Canal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZWo93EiYCvFBI3J4PbXTXfbl0AvS9QyS_b3wBy5WxDbT3vBu00LJojQLeOeA"
+        }
+      ]
+    },
+    {
+      "query": "shipwreck",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T20:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/world/articles/shipwreck-provides-unexpected-windfall-crisis-223933894.html",
+        "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+        "https://www.reuters.com/world/americas/shipwreck-off-cubas-north-coast-kicks-off-treasure-hunt-2026-12-04/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOWyQbEAYTfs0CRqfGrP9z8r3DwhyeQSDvTX9nVDR4iIj4F3EoemLTKtGzBU",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/world/articles/shipwreck-provides-unexpected-windfall-crisis-223933894.html",
+          "title": "Shipwreck provides unexpected windfall for crisis-hit Cubans",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnOWyQbEAYTfs0CRqfGrP9z8r3DwhyeQSDvTX9nVDR4iIj4F3EoemLTKtGzBU"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+          "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNRC0rDz1q7sEfgKoUcXd7e--LabaVUqADw_vR_4SBndLVk5rnZBPt35PKE2A"
+        },
+        {
+          "url": "https://www.reuters.com/world/americas/shipwreck-off-cubas-north-coast-kicks-off-treasure-hunt-2026-12-04/",
+          "title": "Shipwreck off Cuba's north coast kicks off 'treasure' hunt",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzKwPBMQbPqNItXKbk-HQexnBGEwttLFUf611ISrVpMJVwqv3-wnrop-HxgeI"
+        }
+      ]
+    },
+    {
+      "query": "nick saban iron bowl comments",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T20:00:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/alabama/article/nick-saban-after-alabamas-iron-bowl-loss-i-get-pissed-about-the-way-we-play-sometimes-293873205/",
+        "https://www.al.com/alabamafootball/2026/12/nick-saban-reacts-to-alabamas-iron-bowl-loss-i-get-pissed-about-the-way-we-play-sometimes.html",
+        "https://sports.yahoo.com/college-football/articles/nick-saban-offers-perspective-kalen-191523965.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL_bR_I7dWYGvCdf_7PxT_Q2ysd9nAZubTd0Bp9PSpFcUQVcBiRwFivVYlzkc",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/alabama/article/nick-saban-after-alabamas-iron-bowl-loss-i-get-pissed-about-the-way-we-play-sometimes-293873205/",
+          "title": "Nick Saban after Alabama's Iron Bowl loss: 'I get pissed about the way we play sometimes'",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL_bR_I7dWYGvCdf_7PxT_Q2ysd9nAZubTd0Bp9PSpFcUQVcBiRwFivVYlzkc"
+        },
+        {
+          "url": "https://www.al.com/alabamafootball/2026/12/nick-saban-reacts-to-alabamas-iron-bowl-loss-i-get-pissed-about-the-way-we-play-sometimes.html",
+          "title": "Nick Saban reacts to Alabama’s Iron Bowl loss: ‘I get pissed about the way we play sometimes’",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm7FJhJfk5RrVxzIy6pe4DFjIkLyNYVr7wy9IbUVf0YGMlg0EnwW4MQAb69YE"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/nick-saban-offers-perspective-kalen-191523965.html",
+          "title": "Nick Saban Offers Perspective on Kalen DeBoer’s Alabama Pressure",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqgMsVOYjs4Tg1cc3KCYD4cPJAkAgEliUehm56foMAmTordOleMWAQvehNYIc"
+        }
+      ]
+    },
+    {
+      "query": "la nación",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T19:50:00Z",
+      "related_news_urls": [
+        "https://www.lanacion.com.ar/que-sale/esta-a-menos-de-20-km-de-mar-del-plata-y-es-el-destino-ideal-para-los-que-buscan-un-poco-mas-de-nid04122026/",
+        "https://weekend.perfil.com/noticias/pesca/santa-clara-del-mar-brinda-pesca-para-todos-los-gustos-desde-la-costa-hasta-los-grandes-tiburones.phtml",
+        "https://www.lanacion.com.ar/economia/campo/apuesta-en-alza-la-colza-ya-supera-las-130000-hectareas-y-gana-terreno-como-negocio-nid04122026/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR818tjd5CT0eaygFizWcN97mfoHKUt-aMOrxEnhSuSm4N9s1RlIbIbuhZpHBc",
+      "image_credit": "La Nación",
+      "news": [
+        {
+          "url": "https://www.lanacion.com.ar/que-sale/esta-a-menos-de-20-km-de-mar-del-plata-y-es-el-destino-ideal-para-los-que-buscan-un-poco-mas-de-nid04122026/",
+          "title": "Está a menos de 20 km de Mar del Plata y es el destino ideal para los que buscan un poco más de tranquilidad este verano",
+          "publisher": "La Nación",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR818tjd5CT0eaygFizWcN97mfoHKUt-aMOrxEnhSuSm4N9s1RlIbIbuhZpHBc"
+        },
+        {
+          "url": "https://weekend.perfil.com/noticias/pesca/santa-clara-del-mar-brinda-pesca-para-todos-los-gustos-desde-la-costa-hasta-los-grandes-tiburones.phtml",
+          "title": "Santa Clara del Mar brinda pesca para todos los gustos, desde la costa hasta los grandes tiburones",
+          "publisher": "revista Weekend",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrB0-Zl0PLGpTuuHNaGuAz6IxCs34OJ3FVSTWBWuNT-GMMXl0ieU_lAmq5ri8"
+        },
+        {
+          "url": "https://www.lanacion.com.ar/economia/campo/apuesta-en-alza-la-colza-ya-supera-las-130000-hectareas-y-gana-terreno-como-negocio-nid04122026/",
+          "title": "Apuesta en alza: la colza ya supera las 130.000 hectáreas y gana terreno como negocio",
+          "publisher": "La Nación",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4c4SSSJ_ZMnKp2Nz8t8JNNly6YIaoQSBFOz0N73eZldTzI2y0fTLPNhzG02E"
+        }
+      ]
+    },
     {
       "query": "wow forever patch notes",
       "approx_searches": "1000+",
       "published_at": "2026-12-04T19:40:00Z",
       "related_news_urls": [
         "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-        "https://www.imdb.com/news/ni66136902/?ref_=nmnw_art_perm"
+        "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo",
       "image_credit": "World of Warcraft",
@@ -25,11 +235,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
         },
         {
-          "url": "https://www.imdb.com/news/ni66136902/?ref_=nmnw_art_perm",
-          "title": "One of World of Warcraft: Forever's Least Played Classes Officially Gets Big Buffs",
-          "publisher": "IMDb",
+          "url": "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot",
+          "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
+          "publisher": "IGN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSySaoWfHzQVFBldJjCB6SCjjuNxNddaiGIvvcphGHdynAccywijLSm24Y9oRs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRb17ox5bK1a5G0Ic9IYVPkEnfDe15UNPGf18WBJs913VOPLa3aC39RFsAyiQg"
         }
       ]
     },
@@ -70,29 +280,29 @@
     },
     {
       "query": "sheffield united vs west ham",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-04T19:30:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/c9dr1zyz2r42t",
         "https://www.skysports.com/football/live-blog/13620005/sheffield-united-vs-west-ham-live-championship-match-updates-score-stream-and-free-highlights",
         "https://sg.news.yahoo.com/blades-toughest-test-season-wilder-130200229.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwSblBkUhzizU0_AGsZHEqkKBd18WGgddRNPAhRqHnDnEzgt5wTesq0QT8scA",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKs5vHsK-GowyljF3ji168WFOYi0SKJi-tpXWYBqIptDEvutJY3JkdrRvwUTM",
       "image_credit": "BBC",
       "news": [
         {
           "url": "https://www.bbc.com/sport/football/live/c9dr1zyz2r42t",
-          "title": "Championship: Bowen-less West Ham visit Sheffield United",
+          "title": "Championship: Bamford puts Sheff Utd ahead against West Ham",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwSblBkUhzizU0_AGsZHEqkKBd18WGgddRNPAhRqHnDnEzgt5wTesq0QT8scA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKs5vHsK-GowyljF3ji168WFOYi0SKJi-tpXWYBqIptDEvutJY3JkdrRvwUTM"
         },
         {
           "url": "https://www.skysports.com/football/live-blog/13620005/sheffield-united-vs-west-ham-live-championship-match-updates-score-stream-and-free-highlights",
           "title": "Sheffield United vs West Ham LIVE! Championship match updates, score, stream and free highlights",
           "publisher": "Sky Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxI1Sv0fSpkhJ_xsN1hIT-LtHW1zqgvJlssTvinVLdFzTJzOT-P4l7JSuUmnQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6PnO_qVri4_ux3hla4RH1PKzvS7YKHX1Nn_DGkRpceXuDE9O53jAh2LLu240"
         },
         {
           "url": "https://sg.news.yahoo.com/blades-toughest-test-season-wilder-130200229.html",
@@ -104,247 +314,37 @@
       ]
     },
     {
-      "query": "doha",
-      "approx_searches": "500+",
+      "query": "critics choice awards nominations",
+      "approx_searches": "5000+",
       "published_at": "2026-12-04T19:30:00Z",
       "related_news_urls": [
-        "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
-        "https://www.aps.dz/en/algeria/national-news/mx9cw7qd-strengthening-trust-cooperation-among-states-to-address-rapid-global-shifts",
-        "https://aa.com.tr/en/turkiye/turkish-foreign-minister-to-attend-24th-doha-forum-this-weekend/4148184"
+        "https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/",
+        "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
+        "https://www.bostonglobe.com/2026/12/04/arts/critics-choice-awards-nominations/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOd8XDR8X88tb0T__V0x2vnBZyTdKBqcgVjnBKC7YQXKjc6WCHrymCWdUQmjc",
-      "image_credit": "Euronews.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFKg7-MbVxdSDtNik9aH3BWy3wuV0NvNYaTSp8dYWpzoX00q7BxOS3dkShwJ0",
+      "image_credit": "The Critics Choice Association",
       "news": [
         {
-          "url": "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
-          "title": "Doha Forum 2026 to debate world's crises as Iran war reshapes the Gulf and Middle East",
-          "publisher": "Euronews.com",
+          "url": "https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/",
+          "title": "Nominations Announced for the 32nd Annual Critics Choice Awards Hosted by Janelle James",
+          "publisher": "The Critics Choice Association",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOd8XDR8X88tb0T__V0x2vnBZyTdKBqcgVjnBKC7YQXKjc6WCHrymCWdUQmjc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFKg7-MbVxdSDtNik9aH3BWy3wuV0NvNYaTSp8dYWpzoX00q7BxOS3dkShwJ0"
         },
         {
-          "url": "https://www.aps.dz/en/algeria/national-news/mx9cw7qd-strengthening-trust-cooperation-among-states-to-address-rapid-global-shifts",
-          "title": "Strengthening trust, cooperation among states to address rapid global shifts",
-          "publisher": "وكالة الأنباء الجزائرية",
+          "url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
+          "title": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgaOoEVJfW9TuuSGIGLKyX8sE84pM-1yLOiBG40XYL3Q9lv2t4XLQVNEVYZXM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSanSuG9NQceTBqgKSXtLpNlDA6l7hMEfXAhQE9OCTWqhWr9Ti-8BINUhljRTY"
         },
         {
-          "url": "https://aa.com.tr/en/turkiye/turkish-foreign-minister-to-attend-24th-doha-forum-this-weekend/4148184",
-          "title": "Turkish foreign minister to attend 24th Doha Forum this weekend",
-          "publisher": "Anadolu Ajansı",
+          "url": "https://www.bostonglobe.com/2026/12/04/arts/critics-choice-awards-nominations/",
+          "title": "Matt Damon, ‘Widow’s Bay,’ and more earn Critics Choice Awards nominations. See the full list.",
+          "publisher": "The Boston Globe",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSplDway93kEbaK9-5qrLMWcR0Rs2taz46GXd4lm93aZKLCRG9J5-R_IZQ07MY"
-        }
-      ]
-    },
-    {
-      "query": "alavés - rcd espanyol",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T19:20:00Z",
-      "related_news_urls": [
-        "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261203/1004258848/fortuno-me-recuerda-otros-porteros-joan-garcia.html",
-        "https://www.infobae.com/espana/agencias/2026/12/04/boye-y-robert-miden-fuerzas-en-mendizorroza/",
-        "https://onefootball.com/es/noticias/el-espanyol-quiere-prolongar-su-vuelo-lejos-del-rcde-stadium-43894034"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThztnHczouObk-vPX7HvLDUm23ieyjbWRXh_RzUHuce_jclpLCbQqnLKck1FA",
-      "image_credit": "Mundo Deportivo",
-      "news": [
-        {
-          "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261203/1004258848/fortuno-me-recuerda-otros-porteros-joan-garcia.html",
-          "title": "\"Fortuño me recuerda más a otros porteros que a Joan Garcia\"",
-          "publisher": "Mundo Deportivo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThztnHczouObk-vPX7HvLDUm23ieyjbWRXh_RzUHuce_jclpLCbQqnLKck1FA"
-        },
-        {
-          "url": "https://www.infobae.com/espana/agencias/2026/12/04/boye-y-robert-miden-fuerzas-en-mendizorroza/",
-          "title": "Boyé y Robert miden fuerzas en Mendizorroza",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
-        },
-        {
-          "url": "https://onefootball.com/es/noticias/el-espanyol-quiere-prolongar-su-vuelo-lejos-del-rcde-stadium-43894034",
-          "title": "El Espanyol quiere prolongar su vuelo lejos del RCDE Stadium",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfyqd49n-HIK9l07JzcP4YTVrSFmxMFImn1r4jSjQYjtVGmF_K7fwaumGW7WU"
-        }
-      ]
-    },
-    {
-      "query": "alavés vs espanyol",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T19:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7836241/2026/12/04/espanyol-vs-deportivo-alaves-stream-how-to-watch-la-liga-dec-4/",
-        "https://m.dongqiudi.com/en/news/314576",
-        "https://sports.yahoo.com/soccer/articles/preview-alav-vs-espanyol-team-190000624.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStBam7VdHcLPReGvVDcFUw8Eu4GrCuLIGpW9ADSSI0exgMHMYEUyGDGlI2cpc",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7836241/2026/12/04/espanyol-vs-deportivo-alaves-stream-how-to-watch-la-liga-dec-4/",
-          "title": "How to watch Espanyol vs. Deportivo Alaves in the U.S.: TV channel and streaming options for December 4",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStBam7VdHcLPReGvVDcFUw8Eu4GrCuLIGpW9ADSSI0exgMHMYEUyGDGlI2cpc"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/314576",
-          "title": "Sánchez Flores calls Espanyol's Eder Sarabia a \"very scientific\" coach before Alavés clash",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT42v8ku-63rnKiJGQYdqltsJaucBvjQWp_A-VUbOHcHYxYIm4TcbsaAUu_vt8"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/preview-alav-vs-espanyol-team-190000624.html",
-          "title": "PREVIEW | Alavés vs Espanyol: team news, lineups, predictions (La Liga 04/12)",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcOUHB_GoIYpYgjilIWQTZAIN6g2hRY82RkqE6UXpI8YARVUtZbXdViYTGQRM"
-        }
-      ]
-    },
-    {
-      "query": "costco pokemon",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T19:20:00Z",
-      "related_news_urls": [
-        "https://www.usatoday.com/videos/news/world/2026/12/04/video-shows-costco-brawl-in-london-reportedly-over-pokemon-cards/93089503007/",
-        "https://www.foxnews.com/video/6409267388112",
-        "https://demokratis.co.id/en/hounslow-costco-pokemon-card-fight"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5BLXJwlLiUZE8QYiAUASVyjjdWH5siQR0syNOMR0gpVr-cMFcNVzkvGqt5Jc",
-      "image_credit": "USA Today",
-      "news": [
-        {
-          "url": "https://www.usatoday.com/videos/news/world/2026/12/04/video-shows-costco-brawl-in-london-reportedly-over-pokemon-cards/93089503007/",
-          "title": "Fight breaks out at London Costco reportedly over Pokémon cards",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5BLXJwlLiUZE8QYiAUASVyjjdWH5siQR0syNOMR0gpVr-cMFcNVzkvGqt5Jc"
-        },
-        {
-          "url": "https://www.foxnews.com/video/6409267388112",
-          "title": "Brawl erupts over Pokémon cards in a London Costco",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQv4MTLSZy7s2V-xboHU6GHCO7jgmTGfMp4z52ZVE9oLFXSyYq5HbIh684zS2g"
-        },
-        {
-          "url": "https://demokratis.co.id/en/hounslow-costco-pokemon-card-fight",
-          "title": "Men Fight at Hounslow Costco Over Pokémon Card Queue",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuK7HV-5CwXXrOua_hEsOtfQd6Hm090VNlrbl1rnG3V4RCypBDxvJLiFw6F9M"
-        }
-      ]
-    },
-    {
-      "query": "toulouse - psg",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-04T19:10:00Z",
-      "related_news_urls": [
-        "https://www.france24.com/fr/%C3%A9missions/sports/20261204-le-psg-vise-une-10e-victoire-cons%C3%A9cutive-en-ligue-1-%C3%A0-toulouse",
-        "https://www.psg.fr/content/onze-de-depart-au-stadium-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/",
-        "https://www.sport.fr/football/psg-nuno-mendes-de-retour-dans-le-groupe-fabian-ruiz-forfait-pour-toulouse-1508086.shtm"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbxbmkaFipllBwVYOB0y9i2ffzBrVo8051jXahWCBz9M8XngvukyXDVQn-D9U",
-      "image_credit": "France 24",
-      "news": [
-        {
-          "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261204-le-psg-vise-une-10e-victoire-cons%C3%A9cutive-en-ligue-1-%C3%A0-toulouse",
-          "title": "Sports - Le PSG vise une 10e victoire consécutive en Ligue 1 à Toulouse",
-          "publisher": "France 24",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbxbmkaFipllBwVYOB0y9i2ffzBrVo8051jXahWCBz9M8XngvukyXDVQn-D9U"
-        },
-        {
-          "url": "https://www.psg.fr/content/onze-de-depart-au-stadium-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/",
-          "title": "Onze de départ au Stadium",
-          "publisher": "Paris Saint-Germain",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPIqWef_ZtZqhJTRj9FsPmVwuJ9_TfYos9tqCNg5t1eJ7gu4yWXep3V3UZ7LM"
-        },
-        {
-          "url": "https://www.sport.fr/football/psg-nuno-mendes-de-retour-dans-le-groupe-fabian-ruiz-forfait-pour-toulouse-1508086.shtm",
-          "title": "PSG : Nuno Mendes de retour dans le groupe, Fabian Ruiz forfait pour Toulouse !",
-          "publisher": "Sport.fr",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP385_KZrCf6jpB0q_-HIde2ZFKjoYtDE4IR8fQzV9_-OUra4y9ZhagQ6b5SU"
-        }
-      ]
-    },
-    {
-      "query": "bolonia - roma",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T19:10:00Z",
-      "related_news_urls": [
-        "https://fomoera.com/roma-bologna-liderato-serie-a/",
-        "https://planetaroma.net/palladino-elogia-a-gasperini-ha-cambiado-el-futbol-como-sacchi-capello-y-guardiola/",
-        "https://www.goal.com/es/noticias/serie-a-bolonia-roma-en-directo-cronica-goles-jugadas-destacadas-alineaciones-oficiales-y-ficha-del-partido/blt7c88f38f9402ced4"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5u9M8U9MXzAAYmu0Bwz7mxUO5hbQPonW41-haN6kUAekI27fX657CEyaDfwE",
-      "image_credit": "https://fomoera.com/",
-      "news": [
-        {
-          "url": "https://fomoera.com/roma-bologna-liderato-serie-a/",
-          "title": "La Roma visita al Bologna con el liderato de la Serie A a su alcance",
-          "publisher": "https://fomoera.com/",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5u9M8U9MXzAAYmu0Bwz7mxUO5hbQPonW41-haN6kUAekI27fX657CEyaDfwE"
-        },
-        {
-          "url": "https://planetaroma.net/palladino-elogia-a-gasperini-ha-cambiado-el-futbol-como-sacchi-capello-y-guardiola/",
-          "title": "Palladino elogia a Gasperini: «Ha cambiado el fútbol como Sacchi, Capello y Guardiola»",
-          "publisher": "Planeta Roma",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH3-enhrcBMCsuSWf1tohnZxuAQCGaUDReS-WYv8qWRPeH0BsbHR1i0YZuVwA"
-        },
-        {
-          "url": "https://www.goal.com/es/noticias/serie-a-bolonia-roma-en-directo-cronica-goles-jugadas-destacadas-alineaciones-oficiales-y-ficha-del-partido/blt7c88f38f9402ced4",
-          "title": "Serie A, Bolonia-Roma en directo: crónica, goles, jugadas destacadas, alineaciones oficiales y ficha del partido",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaze11onHfTQYfaYzCEuE0JHRMg4VOklD4itFmOMzsLoji4Tc97eJQg8S0PDQ"
-        }
-      ]
-    },
-    {
-      "query": "politics",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T19:10:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
-        "https://www.nbcnews.com/politics/2026-elections/senate-results",
-        "https://www.cnn.com/2026/12/04/politics/melania-trump-russia-ukraine-ceasefire"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkutCGHtHUZa5fcobdKtzSN5h_HbUKoKsVZVR7lGaWQXa_FAB55Vsp8sgPmqI",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
-          "title": "Democrats have now flipped 49 House seats. Here are all the districts that changed control in the midterms.",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkutCGHtHUZa5fcobdKtzSN5h_HbUKoKsVZVR7lGaWQXa_FAB55Vsp8sgPmqI"
-        },
-        {
-          "url": "https://www.nbcnews.com/politics/2026-elections/senate-results",
-          "title": "U.S. Senate Election 2026 Live Results: Democrats Win Majority",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSae5cL1NQMpcSF4zen8MIg4QYvMmrD5EatzybzYjtHCrOYMUm5Wfoq7I_EC5I"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/04/politics/melania-trump-russia-ukraine-ceasefire",
-          "title": "Melania Trump goes it alone on Russia and Ukraine talks, without her husband’s envoys",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBMeBBf0jNoP26_FbobU5aUZ1Vkfu59Iwl83ZvmGvv1n5Dv3ZY3ZIsiXJwYrs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdmLynoNGTNbSEqVf2qxu3DVRZVRG7F9NOyFIPEKxe0AkPo0V3aTyuKDVskVs"
         }
       ]
     }
