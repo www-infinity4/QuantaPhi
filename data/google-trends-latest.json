@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T13:31:12.918821Z",
+  "checked_at": "2026-12-04T14:01:20.311768Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "economic calendar",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T13:30:00Z",
+      "related_news_urls": [
+        "https://www.morningstar.com/markets/whats-happening-markets-this-week-34",
+        "https://seekingalpha.com/news/4679135-fridays-economic-calendar",
+        "https://www.devilslakejournal.com/news/15892/inflation-economic-growth-and-the-mood-of-us-consumers-in-focus-last-week/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyezYBgR0WbJ1EhrQTMz08Zx6fwZpdfQ08YCSEFSfM2wIiDV40Ai-BjxfpAZw",
+      "image_credit": "Morningstar",
+      "news": [
+        {
+          "url": "https://www.morningstar.com/markets/whats-happening-markets-this-week-34",
+          "title": "What’s Happening in the Markets This Week",
+          "publisher": "Morningstar",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyezYBgR0WbJ1EhrQTMz08Zx6fwZpdfQ08YCSEFSfM2wIiDV40Ai-BjxfpAZw"
+        },
+        {
+          "url": "https://seekingalpha.com/news/4679135-fridays-economic-calendar",
+          "title": "Friday's Economic Calendar",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStejFtWbvbew8i1bFGDq_ih0-gnitD3esnprLu6g66GnLDWL3eNXEd5EAivHM"
+        },
+        {
+          "url": "https://www.devilslakejournal.com/news/15892/inflation-economic-growth-and-the-mood-of-us-consumers-in-focus-last-week/",
+          "title": "Inflation, economic growth and the mood of US consumers in focus last week",
+          "publisher": "Devil's Lake Daily Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfY4SUUBDQRYnWt8Xm0InLYrMMF6HEIKFmtMuhKzw_KG-hJbax-nT22GOVRyI"
+        }
+      ]
+    },
+    {
+      "query": "shelter in place minneapolis",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T13:30:00Z",
+      "related_news_urls": [
+        "https://www.fox9.com/news/shelter-in-place-alert-issued-amid-large-police-presence-south-minneapolis",
+        "https://kstp.com/kstp-news/top-news/large-emergency-response-prompts-shelter-in-place-in-south-minneapolis/",
+        "https://www.cbsnews.com/minnesota/news/south-minneapolis-shelter-in-place-police-incident/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2DMo66ltGfEnk6OqYPb9pY_15fJEwWRqEOpOqMuYbS-5RiOFjz0zd5fb6wBQ",
+      "image_credit": "FOX 9 Minneapolis-St. Paul",
+      "news": [
+        {
+          "url": "https://www.fox9.com/news/shelter-in-place-alert-issued-amid-large-police-presence-south-minneapolis",
+          "title": "Shelter-in-place alert issued amid large police presence in south Minneapolis",
+          "publisher": "FOX 9 Minneapolis-St. Paul",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2DMo66ltGfEnk6OqYPb9pY_15fJEwWRqEOpOqMuYbS-5RiOFjz0zd5fb6wBQ"
+        },
+        {
+          "url": "https://kstp.com/kstp-news/top-news/large-emergency-response-prompts-shelter-in-place-in-south-minneapolis/",
+          "title": "Large emergency response prompts shelter-in-place in south Minneapolis",
+          "publisher": "5 EYEWITNESS NEWS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdThh7lyu4UTWLE599_FyD-MBIxOwa3kh9IKYufxNtj35ayo4lHd9XGknidrs"
+        },
+        {
+          "url": "https://www.cbsnews.com/minnesota/news/south-minneapolis-shelter-in-place-police-incident/",
+          "title": "Shelter-in-place order issued for south Minneapolis police incident",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTq3qjYxueB34VIywaxVeJRfklIweC3bLjUfYZq1jyIuTGSdoUC1GyKKEH1dyA"
+        }
+      ]
+    },
+    {
+      "query": "tini younger",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T13:20:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/soniathompson/2026/11/25/carnations-mac-and-cheese-crown-was-a-snub-to-black-american-culture/",
+        "https://saobserver.com/yes-baked-mac-and-cheese-is-a-black-dish-not-a-tiktok-trend-or-new-recipe/",
+        "https://www.fashiontimes.co.uk/tini-younger-mac-cheese-cultural-appropriation-controversy-1768785"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCwHvGWr9T08ew7kyUsYI9J4G7kUQRmSoVRj1KxPIImsjc-TnaiN3_UD-9QSo",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/soniathompson/2026/11/25/carnations-mac-and-cheese-crown-was-a-snub-to-black-american-culture/",
+          "title": "How Carnation Framed Its Mac And Cheese Campaign Left Out Black History",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCwHvGWr9T08ew7kyUsYI9J4G7kUQRmSoVRj1KxPIImsjc-TnaiN3_UD-9QSo"
+        },
+        {
+          "url": "https://saobserver.com/yes-baked-mac-and-cheese-is-a-black-dish-not-a-tiktok-trend-or-new-recipe/",
+          "title": "Yes, Baked Mac and Cheese Is a Black Dish, Not a TikTok Trend or New Recipe",
+          "publisher": "saobserver.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo9CnNW5Ikkj-ojE4XgmJoNc2jdkxZxYk2dqjhnHNb2GxYCJjR353XtOuaKpw"
+        },
+        {
+          "url": "https://www.fashiontimes.co.uk/tini-younger-mac-cheese-cultural-appropriation-controversy-1768785",
+          "title": "TikTok Creator Accuses Celebrity Chef Tini Younger of Stealing Black Culture With Viral Mac and Cheese — Then Drags Her Marriage Into It",
+          "publisher": "Fashion Times UK",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwSQ0jRSvNhPThZTN5nNX-MnmDmnlPhnOMgdx2N50MM-RWvSg4t5V6XIpRVdc"
+        }
+      ]
+    },
+    {
+      "query": "nasa",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T13:20:00Z",
+      "related_news_urls": [
+        "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
+        "https://www.nbcnews.com/news/us-news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-rcna612784",
+        "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A",
+      "image_credit": "Department of Justice (.gov)",
+      "news": [
+        {
+          "url": "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
+          "title": "Southern District of Texas | Former NASA contractor admits to stealing lunar rover wheel",
+          "publisher": "Department of Justice (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/us-news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-rcna612784",
+          "title": "NASA contractor admits stealing lunar rover wheel and listing it on Facebook",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp6b71vPyov6pTsfbbz4lq2z591m3e4EOYRy9KIFjL_fUbWFgGo9i9Vokcqa0"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
+          "title": "Former NASA contractor pleads guilty to stealing wheel from moon rover",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQONlSPz8za-HuDZa8nIpA7jwLkjAUbC1rImp5YISa_vu0D2MAkWXenb7raqfc"
+        }
+      ]
+    },
     {
       "query": "robert downey jr",
       "approx_searches": "1000+",
@@ -42,43 +182,8 @@
       ]
     },
     {
-      "query": "wlbt",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T13:10:00Z",
-      "related_news_urls": [
-        "https://www.wlbt.com/2026/12/04/jackson-police-investigate-shooting-shell-station-highway-80/",
-        "https://www.wapt.com/article/officers-respond-to-shooting-at-suncrest-drive-and-mcdowell-road/74560094",
-        "https://www.yahoo.com/news/articles/two-people-injured-jackson-shooting-130405095.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-7jLmwPkaE3QNpDymC651YRw9KIei2ZQBhFK1Cuj2l-zKveE7AmXMmrCNUVE",
-      "image_credit": "WLBT",
-      "news": [
-        {
-          "url": "https://www.wlbt.com/2026/12/04/jackson-police-investigate-shooting-shell-station-highway-80/",
-          "title": "Jackson police investigate shooting at Shell station on Highway 80",
-          "publisher": "WLBT",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-7jLmwPkaE3QNpDymC651YRw9KIei2ZQBhFK1Cuj2l-zKveE7AmXMmrCNUVE"
-        },
-        {
-          "url": "https://www.wapt.com/article/officers-respond-to-shooting-at-suncrest-drive-and-mcdowell-road/74560094",
-          "title": "Police investigating Jackson shooting that injured two men",
-          "publisher": "WAPT",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPm2hEU2ZgGP-hExIDNgx2jCBQinWc6L_ezdnhvkge786mzvtBd6Licg4xqvU"
-        },
-        {
-          "url": "https://www.yahoo.com/news/articles/two-people-injured-jackson-shooting-130405095.html",
-          "title": "Two people injured in Jackson shooting",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYqJ8HI9dcT0rxv19_cuFrYowP2pkPy0ZoY96ZZUUR4AzpDvtZGUeS1fvdZ_I"
-        }
-      ]
-    },
-    {
       "query": "l.l.bean",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T13:00:00Z",
       "related_news_urls": [
         "https://finance.yahoo.com/small-business/articles/l-l-bean-exits-entire-024700360.html",
@@ -113,36 +218,71 @@
     },
     {
       "query": "wlbt weather",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T13:00:00Z",
+      "related_news_urls": [
+        "https://www.wapt.com/article/overnight-severe-storms-midnight-warning/74599806",
+        "https://www.wlbt.com/2026/12/04/first-alert-forecast-few-storms-linger-today-another-round-arrives-later-this-weekend/",
+        "https://www.wtva.com/2026/12/04/15-severe-weather-risk-today-35-risk-sunday/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8cZALGR78yEGcLmGwXtJsw4blWn929gXBEAzITUwhc_rQwlF-aY_DGHJ4BC0",
+      "image_credit": "WAPT",
+      "news": [
+        {
+          "url": "https://www.wapt.com/article/overnight-severe-storms-midnight-warning/74599806",
+          "title": "Tornado warning in effect for areas of Hinds County",
+          "publisher": "WAPT",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8cZALGR78yEGcLmGwXtJsw4blWn929gXBEAzITUwhc_rQwlF-aY_DGHJ4BC0"
+        },
+        {
+          "url": "https://www.wlbt.com/2026/12/04/first-alert-forecast-few-storms-linger-today-another-round-arrives-later-this-weekend/",
+          "title": "First Alert Forecast: A few storms linger today, but another round arrives later this weekend",
+          "publisher": "WLBT",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShQGx0ObKVoS-B9W3uylYGV0GgDRAuuy1fwLsyTQ_xAFsV1VEOqo0bYJFWCuI"
+        },
+        {
+          "url": "https://www.wtva.com/2026/12/04/15-severe-weather-risk-today-35-risk-sunday/",
+          "title": "1/5 severe weather risk today; 3/5 risk on Sunday",
+          "publisher": "WTVA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQErQO4J8pjhwNWoJDb-aYVMOR3m8JOGkDGY1o-NOq76XXeTknvuhfXdy2t3qs"
+        }
+      ]
+    },
+    {
+      "query": "indonesia",
       "approx_searches": "200+",
       "published_at": "2026-12-04T13:00:00Z",
       "related_news_urls": [
-        "https://www.wlbt.com/2026/12/03/first-alert-forecast-first-alert-weather-days-place-unsettled-weather-arrives-waves/",
-        "https://www.wapt.com/article/severe-threat-decreases-through-the-morning/74611011",
-        "https://www.wdsu.com/article/severe-weather-possible-thursday-and-friday-along-the-gulf-coast-louisiana/74587526"
+        "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282",
+        "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+        "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSx2r65I6wVIzcDpwMVImERDDordVXwGmFLlfibaMCZGJwqsGmScE85DxLvDs",
-      "image_credit": "WLBT",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKjJZj64rRBhCL2PsAwJ-8G6mw90R-IOejpp5t2r2-A2SiH0RL5r870n7KUSU",
+      "image_credit": "DW.com",
       "news": [
         {
-          "url": "https://www.wlbt.com/2026/12/03/first-alert-forecast-first-alert-weather-days-place-unsettled-weather-arrives-waves/",
-          "title": "First Alert Forecast: First Alert Weather Days in place as unsettled weather arrives in waves",
-          "publisher": "WLBT",
+          "url": "https://www.dw.com/en/indonesia-over-60-killed-in-papua-region-riots/a-80138282",
+          "title": "Indonesia: Over 60 killed in Papua region riots, thousands displaced",
+          "publisher": "DW.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSx2r65I6wVIzcDpwMVImERDDordVXwGmFLlfibaMCZGJwqsGmScE85DxLvDs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKjJZj64rRBhCL2PsAwJ-8G6mw90R-IOejpp5t2r2-A2SiH0RL5r870n7KUSU"
         },
         {
-          "url": "https://www.wapt.com/article/severe-threat-decreases-through-the-morning/74611011",
-          "title": "Severe threat decreases through the morning",
-          "publisher": "WAPT",
+          "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+          "title": "Indonesian police report at least 62 people killed in Papua unrest",
+          "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt8WFkwHgUeSHnNVcVoS8WOaVCTPFo0r021yLpeNeyh0VML-VQFcYwDRC0ZkM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzJEXhKIMDBBlkqjJGFpMhR5TMRck854X7_9y5wvnb1WdqQe4tB8M7zkC3MUQ"
         },
         {
-          "url": "https://www.wdsu.com/article/severe-weather-possible-thursday-and-friday-along-the-gulf-coast-louisiana/74587526",
-          "title": "Where and when could storms turn severe Thursday in southeast Louisiana, Mississippi?",
-          "publisher": "WDSU",
+          "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+          "title": "At least 38 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzcng5GcDMxKjXYHr_nhMyVTmCuiAPNZ9YNf5wz5Vl0rdOLRagbiEpY4XZfjE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP14Uy5jJNIavKLnUMg1td6MqGUNPKkex7Xdz2XzbQOQtssXH0lupRRC8eGyY"
         }
       ]
     },
@@ -152,8 +292,8 @@
       "published_at": "2026-12-04T13:00:00Z",
       "related_news_urls": [
         "https://twaslnews1.twaslnews.com/8828902/",
-        "https://www.thestatszone.com/al-khaleej-vs-al-ittihad-preview-prediction-243482",
-        "https://m.dongqiudi.com/en/live/al-ittihad-club-vs-al-khaleej-club/50002898-50005176"
+        "https://m.dongqiudi.com/en/live/al-ittihad-club-vs-al-khaleej-club/50002898-50005176",
+        "https://www.transfermarkt.com/betting/tips/al-khaleej-vs-al-ittihad-prediction-04-12-2026/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTEjj5ZOJWKc8aMpS9Tt6gqLin996dKYI4ldL8IDWD-mrcwcDLXVJdwv_GOkw",
       "image_credit": "شبكة تواصل الإخبارية",
@@ -166,193 +306,53 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTEjj5ZOJWKc8aMpS9Tt6gqLin996dKYI4ldL8IDWD-mrcwcDLXVJdwv_GOkw"
         },
         {
-          "url": "https://www.thestatszone.com/al-khaleej-vs-al-ittihad-preview-prediction-243482",
-          "title": "Al Khaleej vs Al Ittihad Preview & Prediction",
-          "publisher": "The Stats Zone",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs_ZD9QeEmmuCEWKF7C3KFnnNcp4mATpiX_9ZdkN_mF80gMgSdULIzOQ5MVqQ"
-        },
-        {
           "url": "https://m.dongqiudi.com/en/live/al-ittihad-club-vs-al-khaleej-club/50002898-50005176",
           "title": "Al Khaleej Club vs Al-Ittihad Club Live Stream, TV Channel, Kick-off & Line-ups (Saudi Pro League) | All Football",
           "publisher": "懂球帝",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
+        },
+        {
+          "url": "https://www.transfermarkt.com/betting/tips/al-khaleej-vs-al-ittihad-prediction-04-12-2026/",
+          "title": "Al Khaleej - Al Ittihad prediction & tips 04.12.2026",
+          "publisher": "Transfermarkt",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4ypu8HKREWYOqzQdqd2aNlTwjMbtbRyVSIbqXiipf7Nha9zl2Dl7G-5eSN-w"
         }
       ]
     },
     {
-      "query": "indonesia",
+      "query": "texas vs georgia",
       "approx_searches": "200+",
       "published_at": "2026-12-04T13:00:00Z",
       "related_news_urls": [
-        "https://www.reuters.com/world/asia-pacific/least-62-killed-indonesias-papua-riots-police-says-2026-12-04/",
-        "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-        "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest"
+        "https://www.wsbtv.com/news/local/sec-championship-atlanta-businesses-ready-fans-crowd-downtown-final-game/5DVO2ZVME5C2PAII723EQ3UBE4/",
+        "https://sports.yahoo.com/college-football/articles/elite-coach-sounds-off-last-114751411.html",
+        "https://espnpressroom.com/press-release/college-gameday-airs-from-atlanta-as-no-1-georgia-faces-no-3-texas-in-the-final-sec-championship-game/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPDAbL0R6ktakE4EnZvYzaBeGFsPbu951y4AIXC1pY8Js5UHoj_ZzB_Eb39VE",
-      "image_credit": "Reuters",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdy4dJLiG4ZiG57LRXuP_skjgWxcx1A6cCfjDPeDWWn77G3egcQGtcKco8Cwg",
+      "image_credit": "WSB-TV",
       "news": [
         {
-          "url": "https://www.reuters.com/world/asia-pacific/least-62-killed-indonesias-papua-riots-police-says-2026-12-04/",
-          "title": "At least 62 killed in Indonesia's Papua riots since Tuesday, police say",
-          "publisher": "Reuters",
+          "url": "https://www.wsbtv.com/news/local/sec-championship-atlanta-businesses-ready-fans-crowd-downtown-final-game/5DVO2ZVME5C2PAII723EQ3UBE4/",
+          "title": "SEC Championship: Atlanta businesses ready for fans to crowd downtown for final game",
+          "publisher": "WSB-TV",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPDAbL0R6ktakE4EnZvYzaBeGFsPbu951y4AIXC1pY8Js5UHoj_ZzB_Eb39VE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdy4dJLiG4ZiG57LRXuP_skjgWxcx1A6cCfjDPeDWWn77G3egcQGtcKco8Cwg"
         },
         {
-          "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
-          "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
-          "publisher": "The Guardian",
+          "url": "https://sports.yahoo.com/college-football/articles/elite-coach-sounds-off-last-114751411.html",
+          "title": "Elite coach sounds off on last SEC Championship Game, hates title won’t be ‘crowned by game’",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3o7fk6vBAdp3D6paxo4V4-RPEH5J5JWIUVL4HjofLIQ3v6s-nKbHasjdlTqY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt1zPhQ4iLCwEwlOAIxsNKmPnh8TRGIrBaSYFlL8VmW3Mu3F_sT_nZItSIQ4w"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
-          "title": "Indonesian police report at least 62 people killed in Papua unrest",
-          "publisher": "Al Jazeera",
+          "url": "https://espnpressroom.com/press-release/college-gameday-airs-from-atlanta-as-no-1-georgia-faces-no-3-texas-in-the-final-sec-championship-game/",
+          "title": "‘College GameDay’ airs from Atlanta as No. 1 Georgia faces No. 3 Texas in the final SEC Championship Game",
+          "publisher": "ESPN Press Room",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzJEXhKIMDBBlkqjJGFpMhR5TMRck854X7_9y5wvnb1WdqQe4tB8M7zkC3MUQ"
-        }
-      ]
-    },
-    {
-      "query": "copa del rey",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-04T12:50:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17599672/real-madrid-barcelona-valencia-conocen-rivales-copa",
-        "https://www.marca.com/futbol/copa-rey/2026/12/04/avila-real-madrid-zaragoza-barca.html",
-        "https://as.com/futbol/copa_del_rey/sorteo-de-copa-del-rey-2026-27-dieciseisavos-de-final-equipos-normas-formato-condicionantes-y-como-funciona-f202612-n/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3iBJ29Uei8n2_79zP06Li_tZBTOxL0XGkCXuh4zShT7jrnr38YfkRLMYOVXQ",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17599672/real-madrid-barcelona-valencia-conocen-rivales-copa",
-          "title": "Real Madrid, Barcelona y Valencia conocen sus rivales en Copa del Rey",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3iBJ29Uei8n2_79zP06Li_tZBTOxL0XGkCXuh4zShT7jrnr38YfkRLMYOVXQ"
-        },
-        {
-          "url": "https://www.marca.com/futbol/copa-rey/2026/12/04/avila-real-madrid-zaragoza-barca.html",
-          "title": "Así queda el sorteo de Copa del Rey: Ávila - Real Madrid, Zaragoza - Barcelona",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhF7XoeFmyrPvugjaTR6yTQT5veFbIXbA_ui8mqLoYGt8tOhS5xkDlAmXLgHw"
-        },
-        {
-          "url": "https://as.com/futbol/copa_del_rey/sorteo-de-copa-del-rey-2026-27-dieciseisavos-de-final-equipos-normas-formato-condicionantes-y-como-funciona-f202612-n/",
-          "title": "Sorteo de Copa del Rey 2026-27, dieciseisavos de final: equipos, normas, formato, condicionantes y cómo funcio",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfyDxIfhB4oaSG4sQfw4xgf8J2SzTA7vgGVNDgllegaXJgshmlo0OpD0EosNE"
-        }
-      ]
-    },
-    {
-      "query": "ice",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T12:50:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/dc-md-va/2026/12/03/princeton-student-released-ice-custody/",
-        "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
-        "https://www.tapinto.net/towns/princeton/sections/inside-the-orange-bubble/articles/eva-xie-arrested-by-ice-ordered-freed-by-federal-judge"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvNUHS_kCuhNf2JRWlCd23kQar0Jq02Khk-HxsXJmDricrsRd_ArJdyzSm6z4",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/dc-md-va/2026/12/03/princeton-student-released-ice-custody/",
-          "title": "Princeton student ordered released from ICE custody",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvNUHS_kCuhNf2JRWlCd23kQar0Jq02Khk-HxsXJmDricrsRd_ArJdyzSm6z4"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
-          "title": "Judge orders immediate release of Princeton student detained by ICE at Reagan Airport",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSob_UwOzOltUElzbU0Qs3UF8bFv6CpT-dTP3aOs9xE0tCiGST-OkSxxz-KTPM"
-        },
-        {
-          "url": "https://www.tapinto.net/towns/princeton/sections/inside-the-orange-bubble/articles/eva-xie-arrested-by-ice-ordered-freed-by-federal-judge",
-          "title": "Eva Xie, Arrested by ICE, Ordered Freed by Federal Judge",
-          "publisher": "TAPinto",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgk5ghqukfNDHFvLPXRM6ZwBSgdfCFyqAZXUDlhtdwelByRWa37G1Py4gd_U0"
-        }
-      ]
-    },
-    {
-      "query": "kimberly powell nvidia",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T12:50:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a",
-        "https://sg.news.yahoo.com/nvidia-executive-kimberly-powell-leave-041728253.html",
-        "https://www.washingtonpost.com/technology/2026/12/02/nvidia-executive-who-allegedly-had-affair-with-jensen-huang-is-leave/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-V_Qpb02o0oCDiQDc2VGvjfSyA6pWHS-TvHdUUmIhX6tlbVjoBUQ2iQ5OPWE",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/business/nvidia-executive-who-had-affair-with-huang-is-on-leave-49b7194a",
-          "title": "Nvidia Executive Who Had Affair With Huang Is On Leave",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-V_Qpb02o0oCDiQDc2VGvjfSyA6pWHS-TvHdUUmIhX6tlbVjoBUQ2iQ5OPWE"
-        },
-        {
-          "url": "https://sg.news.yahoo.com/nvidia-executive-kimberly-powell-leave-041728253.html",
-          "title": "Nvidia Executive Kimberly Powell Is on Leave Following Reports of Alleged Affair with CEO Jensen Huang",
-          "publisher": "Yahoo News Singapore",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn0Y6tfy9eHe3ylFjOg-jHS-SE6H3Wt2zbuhbGZiHRnh1boU_mw95qCnZ6b40"
-        },
-        {
-          "url": "https://www.washingtonpost.com/technology/2026/12/02/nvidia-executive-who-allegedly-had-affair-with-jensen-huang-is-leave/",
-          "title": "Nvidia executive who allegedly had affair with Jensen Huang is on leave",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSojkN4dZ61uNeHzJRWtIqJrFQOyAXm07Mp60YFoxI9T8fKKcPZa56oGwF0cBg"
-        }
-      ]
-    },
-    {
-      "query": "tulsa king episode 8",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T12:50:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66130211/?ref_=nmnw_art_perm",
-        "https://www.aol.com/articles/inside-tulsa-king-season-4-083253000.html",
-        "https://www.menshealth.com/entertainment/a74564634/tulsa-king-season-4-release-schedule/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeIMOWe8MHOcvBSLr4VDcJjMgUWYfSWfSBdKowvWjh5fwhPo2vcW90p9fNPBk",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66130211/?ref_=nmnw_art_perm",
-          "title": "‘Tulsa King’ Season 4 Episode 7 Recap & Ending Explained: Dwight’s Italian Vodka Deal Comes With a Dangerous Price",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeIMOWe8MHOcvBSLr4VDcJjMgUWYfSWfSBdKowvWjh5fwhPo2vcW90p9fNPBk"
-        },
-        {
-          "url": "https://www.aol.com/articles/inside-tulsa-king-season-4-083253000.html",
-          "title": "Inside Tulsa King Season 4 Episode 8: Bodhi cracks the plane crash mystery as Dwight finds an unlikely ally",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_TLrtdo1kLx3Qyt7q0KzmGHpLLcN5kSWVkLSZTwcHQlE2rh3qzmK7mo1RhiI"
-        },
-        {
-          "url": "https://www.menshealth.com/entertainment/a74564634/tulsa-king-season-4-release-schedule/",
-          "title": "'Tulsa King' Season 4 Has 3 Episodes Left. Here's When the Rest of Them Will Hit Paramount+.",
-          "publisher": "Men's Health",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc2sya06VQjfHhVYnmjfKrELLH8ufEHODosqUARE6nFbVkyo9gVbTiGiLtH1g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw2XPZPD6XLyHWUJQFCuz6bHvYHfNk4ckNDcVaJfcv-_mAOHDrjbIdTmjTUUc"
         }
       ]
     }
