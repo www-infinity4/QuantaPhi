@@ -3,16 +3,52 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T14:31:18.845616Z",
+  "checked_at": "2026-12-04T15:01:16.898840Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "computer security",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T14:20:00Z",
+      "related_news_urls": [
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://www.cnn.com/2026/12/04/business/video/digital-encryption-government-big-tech-warning",
+        "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk",
+      "image_credit": "National Security Agency (NSA) (.gov)",
+      "news": [
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "publisher": "National Security Agency (NSA) (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/04/business/video/digital-encryption-government-big-tech-warning",
+          "title": "'Do not ignore this': Key government agencies, & tech firms issue urgent warning over encryption security",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuEeWl8ekzFwzVNiKf12zhBGkOgVjmL86WxFXMQnjemHT9QiPdaZWGnusTCs8"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIK-rqGYi-GRgfCqjVzO0-rK8x4tjNX4QK5Q6vpSluRn9dSP5dePnyQoxLH8"
+        }
+      ]
+    },
+    {
       "query": "gabe harris",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-04T14:00:00Z",
       "related_news_urls": [
         "https://247sports.com/college/georgia/article/georgia-defensive-end-gabe-harris-arrested-on-driving-charges-including-dui-speeding-293866778/",
-        "https://www.on3.com/news/georgia-defensive-end-gabe-harris-arrested-on-dui-speeding-charges/"
+        "https://www.on3.com/teams/georgia-bulldogs/news/georgia-defensive-end-gabe-harris-arrested-on-dui-speeding-charges/",
+        "https://demokratis.co.id/en/gabe-harris-dui-driving-charges"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5zeSLhZIk-2yhJ7B93BtKBFpm0reM35dvRiy6jsfhDa6nWOe3aWwmBrAP8jI",
       "image_credit": "247Sports",
@@ -25,52 +61,24 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5zeSLhZIk-2yhJ7B93BtKBFpm0reM35dvRiy6jsfhDa6nWOe3aWwmBrAP8jI"
         },
         {
-          "url": "https://www.on3.com/news/georgia-defensive-end-gabe-harris-arrested-on-dui-speeding-charges/",
+          "url": "https://www.on3.com/teams/georgia-bulldogs/news/georgia-defensive-end-gabe-harris-arrested-on-dui-speeding-charges/",
           "title": "Georgia defensive end Gabe Harris arrested on DUI, speeding charges",
           "publisher": "On3",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzvSFrSXC8H4OGjBeP9y2Vx72zFPqn7QoSgwib2AU56qQ73-BRyKqygnoqDas"
-        }
-      ]
-    },
-    {
-      "query": "all i want for christmas is you",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T14:00:00Z",
-      "related_news_urls": [
-        "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-5th-2026/",
-        "https://www.insideradio.com/free/traditional-christmas-music-gains-popularity/article_c5f45849-b6cc-45b4-8129-90af9aca09b0.html",
-        "https://stupiddope.com/2026/12/mariah-carey-extends-holiday-100-record-to-72-weeks-at-no-1-with-all-i-want-for-christmas-is-you/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFbgGOJ1LNUrbM-y8kc7lX2lKyHIR2tVVttQqTqiO-oVi3qQ2VMz6YQeuWj1E",
-      "image_credit": "Billboard",
-      "news": [
-        {
-          "url": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-5th-2026/",
-          "title": "Billboard Hot 100 Top 10 Countdown For December 5th, 2026",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFbgGOJ1LNUrbM-y8kc7lX2lKyHIR2tVVttQqTqiO-oVi3qQ2VMz6YQeuWj1E"
         },
         {
-          "url": "https://www.insideradio.com/free/traditional-christmas-music-gains-popularity/article_c5f45849-b6cc-45b4-8129-90af9aca09b0.html",
-          "title": "Traditional Christmas Music Gains Popularity.",
-          "publisher": "Insideradio.com",
+          "url": "https://demokratis.co.id/en/gabe-harris-dui-driving-charges",
+          "title": "Georgia DE Gabe Harris Faces DUI and Speeding Charges",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm2B_I6V3fGLue-rHD7FNHwcFmWfJNoIPYbSdI7qmYdOjd7a1VNkzbVwPvbdk"
-        },
-        {
-          "url": "https://stupiddope.com/2026/12/mariah-carey-extends-holiday-100-record-to-72-weeks-at-no-1-with-all-i-want-for-christmas-is-you/",
-          "title": "Mariah Carey Extends Holiday 100 Record to 72 Weeks at No. 1 With All I Want for Christmas Is You",
-          "publisher": "stupidDOPE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLadqUIIduY9hPk4DDFs6dJlG--SLMB_tyeT0vFb5nUvojwtGVgI-zE2MYy18"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0EqVq9fN1y5EHaJLWG9BiZltyPPIqo5eOhiYCYedrj06xXAdBp1J40FKhl68"
         }
       ]
     },
     {
       "query": "wake forest football playoff season",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-04T13:40:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/04/sport/wake-forest-acc-championship",
@@ -104,30 +112,65 @@
       ]
     },
     {
+      "query": "class",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T13:40:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/ohio-state/longformarticle/handing-out-superlatives-for-ohio-state-football-2027-recruiting-class-293828931/",
+        "https://sports.yahoo.com/college-football/articles/ohio-state-recruiting-classes-ranking-140128365.html",
+        "https://www.dispatch.com/story/sports/college/football/2026/12/03/ohio-state-football-2027-signing-day-5-things-we-learned-about-class-osu-buckeyes/93068322007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrsvkZcXP9lOLsnPA5llLJxfyFkkJID-0cKsMa9vSo5Z6vNrf5fRkVk_yxZCw",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/ohio-state/longformarticle/handing-out-superlatives-for-ohio-state-football-2027-recruiting-class-293828931/",
+          "title": "Handing out superlatives for Ohio State's 2027 recruiting class",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrsvkZcXP9lOLsnPA5llLJxfyFkkJID-0cKsMa9vSo5Z6vNrf5fRkVk_yxZCw"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/ohio-state-recruiting-classes-ranking-140128365.html",
+          "title": "Ohio State recruiting classes: Ranking the 10 best ever",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlKiYOZMUsFeNuT8Ju2AKQJSMa-e9GtD49FwbGvCEPNsT29YjuIAQm3teN3QM"
+        },
+        {
+          "url": "https://www.dispatch.com/story/sports/college/football/2026/12/03/ohio-state-football-2027-signing-day-5-things-we-learned-about-class-osu-buckeyes/93068322007/",
+          "title": "5 things we learned about Ohio State football’s 2027 signing class",
+          "publisher": "The Columbus Dispatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSgM7reBy-trWWT-RCJ_WkxJbk5QqEF_CvwUkXfcZZJewPG5bbfsbCyVIg-ws"
+        }
+      ]
+    },
+    {
       "query": "shelter in place minneapolis",
       "approx_searches": "1000+",
       "published_at": "2026-12-04T13:30:00Z",
       "related_news_urls": [
+        "https://kstp.com/kstp-news/top-news/off-duty-officer-critically-injured-in-minneapolis-shooting-shelter-in-place-issued/",
         "https://www.fox9.com/news/shelter-in-place-alert-issued-amid-large-police-presence-south-minneapolis",
-        "https://kstp.com/kstp-news/top-news/large-emergency-response-prompts-shelter-in-place-in-south-minneapolis/",
         "https://bringmethenews.com/minnesota-news/major-police-response-shelter-in-place-issued-amid-imminent-threat-in-south-minneapolis"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2DMo66ltGfEnk6OqYPb9pY_15fJEwWRqEOpOqMuYbS-5RiOFjz0zd5fb6wBQ",
-      "image_credit": "FOX 9 Minneapolis-St. Paul",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdThh7lyu4UTWLE599_FyD-MBIxOwa3kh9IKYufxNtj35ayo4lHd9XGknidrs",
+      "image_credit": "5 EYEWITNESS NEWS",
       "news": [
         {
-          "url": "https://www.fox9.com/news/shelter-in-place-alert-issued-amid-large-police-presence-south-minneapolis",
-          "title": "Shelter-in-place alert issued amid large police presence in south Minneapolis",
-          "publisher": "FOX 9 Minneapolis-St. Paul",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2DMo66ltGfEnk6OqYPb9pY_15fJEwWRqEOpOqMuYbS-5RiOFjz0zd5fb6wBQ"
-        },
-        {
-          "url": "https://kstp.com/kstp-news/top-news/large-emergency-response-prompts-shelter-in-place-in-south-minneapolis/",
-          "title": "Large emergency response prompts shelter-in-place in south Minneapolis",
+          "url": "https://kstp.com/kstp-news/top-news/off-duty-officer-critically-injured-in-minneapolis-shooting-shelter-in-place-issued/",
+          "title": "Off-duty officer critically injured in Minneapolis shooting; shelter-in-place issued",
           "publisher": "5 EYEWITNESS NEWS",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzlllVb0_aCxdnHIQmD70y-gEgItVK5nosH0qOGr7WUKI_YqDyvmqsovdjzs4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdThh7lyu4UTWLE599_FyD-MBIxOwa3kh9IKYufxNtj35ayo4lHd9XGknidrs"
+        },
+        {
+          "url": "https://www.fox9.com/news/shelter-in-place-alert-issued-amid-large-police-presence-south-minneapolis",
+          "title": "Officer shot in south Minneapolis, shelter-in-place alert issued",
+          "publisher": "FOX 9 Minneapolis-St. Paul",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMiOY2h6Q0vuHvNv4SQaHWq4b22HQaxSloaZnKCL4AlUdap1tPUNjw2lnGdwk"
         },
         {
           "url": "https://bringmethenews.com/minnesota-news/major-police-response-shelter-in-place-issued-amid-imminent-threat-in-south-minneapolis",
@@ -135,6 +178,41 @@
           "publisher": "Bring Me The News",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYjX5JEtxDh87bO92FBfjSvWR3SkAne9CPdckyBHsfmUkt9Jzl-J1lS4To1jo"
+        }
+      ]
+    },
+    {
+      "query": "forex factory",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T13:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
+        "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+        "https://www.washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnPfsae4ZABr_iYb051dTtcqZzl2znIEUhSkGcS8cOVmbeqvuxjDkYV6HLkiU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
+          "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnPfsae4ZABr_iYb051dTtcqZzl2znIEUhSkGcS8cOVmbeqvuxjDkYV6HLkiU"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+          "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ76wuptAqYz09pRXKqfdssIWTBNq3i5OA-1dxgKldgvoTy9UoOMVEOaIOUBzo"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/03/nvidia-ceo-jensen-huang-still-has-trump-his-corner-now/",
+          "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-LQSJt3kE1ELGYN87eKE8niBU8ZFn_U6bHKHJ4EAWusP6DXwblCV5TN6YseE"
         }
       ]
     },
@@ -175,22 +253,22 @@
     },
     {
       "query": "nasa",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T13:20:00Z",
       "related_news_urls": [
-        "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
+        "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
         "https://www.nbcnews.com/news/us-news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-rcna612784",
-        "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa"
+        "https://www.washingtonpost.com/nation/2026/12/03/ex-nasa-contractor-posts-lunar-rover-wheel-facebook-marketplace-admits-theft/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A",
-      "image_credit": "Department of Justice (.gov)",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQONlSPz8za-HuDZa8nIpA7jwLkjAUbC1rImp5YISa_vu0D2MAkWXenb7raqfc",
+      "image_credit": "CNN",
       "news": [
         {
-          "url": "https://www.justice.gov/usao-sdtx/pr/former-nasa-contractor-admits-stealing-lunar-rover-wheel",
-          "title": "Southern District of Texas | Former NASA contractor admits to stealing lunar rover wheel",
-          "publisher": "Department of Justice (.gov)",
+          "url": "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
+          "title": "Former NASA contractor pleads guilty to stealing wheel from moon rover",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9M4Smr0-iSR9GCRl6M89wy8w6L0z_BAZf7HVJJIWYkLiZrIOcZsvtQdFVp6A"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQONlSPz8za-HuDZa8nIpA7jwLkjAUbC1rImp5YISa_vu0D2MAkWXenb7raqfc"
         },
         {
           "url": "https://www.nbcnews.com/news/us-news/nasa-contractor-admits-stealing-lunar-rover-wheel-listing-facebook-rcna612784",
@@ -200,11 +278,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp6b71vPyov6pTsfbbz4lq2z591m3e4EOYRy9KIFjL_fUbWFgGo9i9Vokcqa0"
         },
         {
-          "url": "https://www.cnn.com/2026/12/03/politics/man-pleads-guilty-stealing-wheel-from-moon-rover-viper-nasa",
-          "title": "Former NASA contractor pleads guilty to stealing wheel from moon rover",
-          "publisher": "CNN",
+          "url": "https://www.washingtonpost.com/nation/2026/12/03/ex-nasa-contractor-posts-lunar-rover-wheel-facebook-marketplace-admits-theft/",
+          "title": "Ex-NASA contractor posts lunar rover wheel on Facebook Marketplace, admits theft",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQONlSPz8za-HuDZa8nIpA7jwLkjAUbC1rImp5YISa_vu0D2MAkWXenb7raqfc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfSs8ksgLKUypC66zaeTmXbtCSrMMZLWPTE7RZROSq9VAkgI1HJHGfzy2hAgo"
         }
       ]
     },
@@ -244,52 +322,24 @@
       ]
     },
     {
-      "query": "russian nuclear incident",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-04T13:10:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
-        "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
-        "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrnqw9sRa6JKRQ4EDg5oEb4lOftwKig-kFmZA3CT0U5t7X3xihEEYgqk0Popc",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl",
-          "title": "Five killed in incident at secretive Russian nuclear research facility, authorities say",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrnqw9sRa6JKRQ4EDg5oEb4lOftwKig-kFmZA3CT0U5t7X3xihEEYgqk0Popc"
-        },
-        {
-          "url": "https://www.reuters.com/world/russian-nuclear-research-centre-reports-serious-incident-says-there-is-no-risk-2026-12-04/",
-          "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTEdEs5SJbZ3i0VE5AvzFM1xSCNaTozQye7q3KDSsGcT65OuGDJItejv8SZ3s"
-        },
-        {
-          "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476",
-          "title": "Blast at Russia's main nuclear research center kills 5 employees",
-          "publisher": "DW.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfEMJLCHRc4omU1Ge9w1geKeZS4AeLxBVKTnd21lr6rO773YqVrnojxlJpeHM"
-        }
-      ]
-    },
-    {
       "query": "robert downey jr",
       "approx_searches": "1000+",
       "published_at": "2026-12-04T13:10:00Z",
       "related_news_urls": [
+        "https://abcnews.com/video/138660209/",
         "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
-        "https://www.yahoo.com/entertainment/movies/trailers/articles/avengers-doomsday-ccxp-trailer-implies-052647554.html",
-        "https://digg.com/entertainment/vwu8oqwm"
+        "https://www.yahoo.com/entertainment/movies/trailers/articles/avengers-doomsday-ccxp-trailer-implies-052647554.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc6xsKggFahPBvFPYIFZJDFAiUNTJYakCudxmwlwy2gYjXvKBHnfjNi0f-zhw",
-      "image_credit": "The Hollywood Reporter",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFStHuK2nWeSN0c-sPMrQpj9RzqpGHtUT7V4mG5u4eAkaQJKnlUFbHcwmO3sw",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
       "news": [
+        {
+          "url": "https://abcnews.com/video/138660209/",
+          "title": "Video Exclusive 1st look at ‘Avengers: Doomsday’",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFStHuK2nWeSN0c-sPMrQpj9RzqpGHtUT7V4mG5u4eAkaQJKnlUFbHcwmO3sw"
+        },
         {
           "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
           "title": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
@@ -303,48 +353,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0Jmjh_yQj_uGVTv250ERLN7gRyabFSN8YIdEnhCnctbVAYt7BR7jOvuVPvMg"
-        },
-        {
-          "url": "https://digg.com/entertainment/vwu8oqwm",
-          "title": "Avengers: Doomsday CCXP reports turn Avengers Tower into a trust exercise",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdBuaFwcsR4a2jRRJEjmVfaV5uy15nXpnyCMPPXIdIem2xZMfrW2QggK7LqH0"
-        }
-      ]
-    },
-    {
-      "query": "l.l.bean",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T13:00:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/small-business/articles/l-l-bean-exits-entire-024700360.html",
-        "https://www.bangordailynews.com/2026/12/02/portland/portland-business/freeport-maine-ll-bean-japan-stores-closing/",
-        "https://www.pressherald.com/2026/12/02/l-l-bean-to-shut-down-japan-branch/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqIprw5Jnnr7bBfl6qmsXyq5Gib5VPw7D1zeDMYrWUjjW4N5Xgrsc1G4EoGao",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/small-business/articles/l-l-bean-exits-entire-024700360.html",
-          "title": "L.L.Bean exits entire market, closes all 15 stores after more than 30 years",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqIprw5Jnnr7bBfl6qmsXyq5Gib5VPw7D1zeDMYrWUjjW4N5Xgrsc1G4EoGao"
-        },
-        {
-          "url": "https://www.bangordailynews.com/2026/12/02/portland/portland-business/freeport-maine-ll-bean-japan-stores-closing/",
-          "title": "LL Bean is closing its Japanese stores",
-          "publisher": "Bangor Daily News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9pJ0NPDzW5BC046T3GJFkE8WHvKX9o8_DT8tEQm9EwoFSA6-sOlebYWYA2tw"
-        },
-        {
-          "url": "https://www.pressherald.com/2026/12/02/l-l-bean-to-shut-down-japan-branch/",
-          "title": "L.L.Bean to shut down Japan branch",
-          "publisher": "Portland Press Herald - Maine Sunday Telegram",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoAmstpAjkP-HqGighaSZZURhElSu0U0jAYylp0zXeTmPtQvgK2tMLhca7Xws"
         }
       ]
     }
