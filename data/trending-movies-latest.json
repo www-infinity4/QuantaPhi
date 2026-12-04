@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-04T20:04:23.723759Z",
+  "checked_at": "2026-12-04T20:33:04.227643Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -36,6 +36,66 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "Zbsk9cROa4o",
+      "title": "You've been warned. #PanicCarefullyWatch the",
+      "video_id": "Zbsk9cROa4o",
+      "video_title": "You've been warned. #PanicCarefullyWatch the teaser trailer now.",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-04T20:20:36Z",
+      "source_url": "https://www.youtube.com/watch?v=Zbsk9cROa4o",
+      "poster": "https://i.ytimg.com/vi/Zbsk9cROa4o/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "GewubUtvoKk",
+      "title": "Don’t panic. #PanicCarefully. Watch the",
+      "video_id": "GewubUtvoKk",
+      "video_title": "Don’t panic. #PanicCarefully. Watch the teaser trailer now.",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-04T20:15:25Z",
+      "source_url": "https://www.youtube.com/watch?v=GewubUtvoKk",
+      "poster": "https://i.ytimg.com/vi/GewubUtvoKk/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "zuqCotDWLGs",
+      "title": "What about that message? #PanicCarefullyWatch the",
+      "video_id": "zuqCotDWLGs",
+      "video_title": "What about that message? #PanicCarefullyWatch the teaser trailer now.",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-04T20:10:01Z",
+      "source_url": "https://www.youtube.com/watch?v=zuqCotDWLGs",
+      "poster": "https://i.ytimg.com/vi/zuqCotDWLGs/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "G69CTw5Jhgs",
+      "title": "The system was always for them. Until now. #PanicCarefullyWatch the",
+      "video_id": "G69CTw5Jhgs",
+      "video_title": "The system was always for them. Until now. #PanicCarefullyWatch the teaser trailer now.",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-04T20:05:24Z",
+      "source_url": "https://www.youtube.com/watch?v=G69CTw5Jhgs",
+      "poster": "https://i.ytimg.com/vi/G69CTw5Jhgs/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "AQS0mPlPqWE",
+      "title": "The world has lost its mind. #PanicCarefullyWatch the",
+      "video_id": "AQS0mPlPqWE",
+      "video_title": "The world has lost its mind. #PanicCarefullyWatch the teaser trailer now.",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-04T20:00:34Z",
+      "source_url": "https://www.youtube.com/watch?v=AQS0mPlPqWE",
+      "poster": "https://i.ytimg.com/vi/AQS0mPlPqWE/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "L3zTGKO3tq8",
