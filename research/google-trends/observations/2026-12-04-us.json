@@ -3,41 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T18:32:38.266052Z",
+  "checked_at": "2026-12-04T19:01:17.997320Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "oracle stock",
+      "query": "bayern vs paderborn",
       "approx_searches": "2000+",
-      "published_at": "2026-12-04T18:10:00Z",
+      "published_at": "2026-12-04T18:40:00Z",
       "related_news_urls": [
-        "https://www.barchart.com/story/news/9142382/dear-oracle-stock-fans-mark-your-calendars-for-december-14",
-        "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-looks-below-010911318.html",
-        "https://www.bloomberg.com/news/articles/2026-12-02/oracle-fails-to-get-suit-alleging-it-misled-bondholders-tossed"
+        "https://www.bild.de/sport/fussball/fc-bayern-sc-paderborn-aufstellung-da-vincent-kompany-nimmt-star-raus-6b12f979ddca4313c125397f",
+        "https://www.express.de/sport/fussball/bundesliga-live-alle-spiele-des-12-spieltags-im-liveticker-1091029",
+        "https://www.ligaportal.at/international/deutsche-bundesliga/96054-fc-bayern-upamecano-fehlt-ulreich-im-tor"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCcsM5ToOM4CUI2gcSKNGk1luBl6zgLXrbGyQ-gQILa81wDqaFFFq_vebEl24",
-      "image_credit": "Barchart.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQslv0eg2DYWu_Vay7Gvg7VfRmJ5FE_KGXNbGmO2fkj8AO6g_cyvLGE7mZIka0",
+      "image_credit": "BILD",
       "news": [
         {
-          "url": "https://www.barchart.com/story/news/9142382/dear-oracle-stock-fans-mark-your-calendars-for-december-14",
-          "title": "Dear Oracle Stock Fans, Mark Your Calendars for December 14",
-          "publisher": "Barchart.com",
+          "url": "https://www.bild.de/sport/fussball/fc-bayern-sc-paderborn-aufstellung-da-vincent-kompany-nimmt-star-raus-6b12f979ddca4313c125397f",
+          "title": "FC Bayern – SC Paderborn: Aufstellung da! Vincent Kompany nimmt Star raus",
+          "publisher": "BILD",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCcsM5ToOM4CUI2gcSKNGk1luBl6zgLXrbGyQ-gQILa81wDqaFFFq_vebEl24"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQslv0eg2DYWu_Vay7Gvg7VfRmJ5FE_KGXNbGmO2fkj8AO6g_cyvLGE7mZIka0"
         },
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-looks-below-010911318.html",
-          "title": "Oracle (ORCL) Stock Looks Below Fair Value on Future Cash Flow",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.express.de/sport/fussball/bundesliga-live-alle-spiele-des-12-spieltags-im-liveticker-1091029",
+          "title": "Bundesliga live: Kommt Bayern gegen Paderborn wieder in die Spur?",
+          "publisher": "Express",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGGB35kGj-JBZYR1-WPSE1krYJPgWuza7dds2ujBZUOiFSBAlc5uzbnaKM5uc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsfSVK-SyDWK1XD1FFBkWopEfEX9FEfoh85sTDWXDh2eXiPLuE85FvscXmuzg"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/oracle-fails-to-get-suit-alleging-it-misled-bondholders-tossed",
-          "title": "Oracle Fails to Get Suit Alleging It Misled Bondholders Tossed",
-          "publisher": "Bloomberg.com",
+          "url": "https://www.ligaportal.at/international/deutsche-bundesliga/96054-fc-bayern-upamecano-fehlt-ulreich-im-tor",
+          "title": "FC Bayern: Upamecano fehlt - Ulreich im Tor",
+          "publisher": "Ligaportal",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTg3o8FEwPq9pNpuLPWpguwGt2FTNYunEVwQ2c2cD8fv93298KBf__Kuz_s6_w"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIq9FzfCQZGVKrEQtVJ8GleEn_eSufBY95a6y1qyI4p4NtC9HO8u_5DDJu4CU"
+        }
+      ]
+    },
+    {
+      "query": "cuba",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T18:30:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/04/americas/cuba-jets-mystery-plane-intl-latam",
+        "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+        "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR07fWrwdbZrkVVnldjqx1VzUAENecH3fh9Ivi5K-O75fceCQhvTVTNnVqG8Ho",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/04/americas/cuba-jets-mystery-plane-intl-latam",
+          "title": "Cuba scrambles fighter jet after mystery plane’s flight over Havana",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR07fWrwdbZrkVVnldjqx1VzUAENecH3fh9Ivi5K-O75fceCQhvTVTNnVqG8Ho"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+          "title": "Antigovernment Leaflets Fall From the Sky in Havana, Stoking Tensions",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnsRpLsOJ-utRdBr0QY8NYRS1E-ugKiluPdUB6B7qT76jI5hiOdaCEkGGHO4M"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/cuba-havana-plane-leaflets-free-elections/",
+          "title": "Plane drops leaflets over Cuba calling for free elections, angering Havana: \"Counterrevolutionary provocation\"",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS10Wsmt9yKQl8AshaDDQHnLTJrNefEX1ZThUtwJqf7GZeDxwgfzyl1v-8mJGw"
+        }
+      ]
+    },
+    {
+      "query": "braxton berrios",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T18:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/chrishell-stause-welcomes-chapter-closure-181631680.html",
+        "https://people.com/braxton-berrios-cheekily-addresses-split-from-ex-alix-earle-11878457",
+        "https://www.cosmopolitan.com/entertainment/celebs/a74604980/uber-breakup-day-courier/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV3_wD1alDO2IM4lAn1kurXpgb2kw_ncox5t4pLhtXG1nLdpmWATHpfyCrdCQ",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/chrishell-stause-welcomes-chapter-closure-181631680.html",
+          "title": "Chrishell Stause Welcomes a ‘New Chapter’ and ‘Closure’ In Uber Ad After G Flip Split",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV3_wD1alDO2IM4lAn1kurXpgb2kw_ncox5t4pLhtXG1nLdpmWATHpfyCrdCQ"
+        },
+        {
+          "url": "https://people.com/braxton-berrios-cheekily-addresses-split-from-ex-alix-earle-11878457",
+          "title": "Braxton Berrios Cheekily Addresses Alix Earle Breakup in New Ad Boxing Up Her Belongings",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLwsf3UBYiqxRCFplMKtOXpHCTEwsr_ReamY7K5oyEtwgsrJHg1F83PZJ7tLQ"
+        },
+        {
+          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74604980/uber-breakup-day-courier/",
+          "title": "Braxton Berrios, Chrishell Stause, and Bronwyn Newport Want to Help You Avoid an Awkward Ex Handoff",
+          "publisher": "Cosmopolitan",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFKfenjqEgHH9q72veBjGllLZyGvEbMKlrJUQfteoRRu3rz2ln23VmN7SbmAY"
+        }
+      ]
+    },
+    {
+      "query": "man overboard",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-04T18:20:00Z",
+      "related_news_urls": [
+        "https://www.wjcl.com/article/savannah-firefighter-leo-conlon-missing-cruise/74612817",
+        "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard/",
+        "https://www.wtoc.com/2026/12/03/savannah-firefighter-missing-after-falling-overboard-royal-caribbean-cruise/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7H5B5Ysvtdz671Utn3xnQOF9z90RIjc3FGnY0aEf4UEgClOmBE5pKzuoR5a4",
+      "image_credit": "WJCL",
+      "news": [
+        {
+          "url": "https://www.wjcl.com/article/savannah-firefighter-leo-conlon-missing-cruise/74612817",
+          "title": "The disappearance of Leo Conlon: Here's what we know about missing Savannah firefighter",
+          "publisher": "WJCL",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7H5B5Ysvtdz671Utn3xnQOF9z90RIjc3FGnY0aEf4UEgClOmBE5pKzuoR5a4"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard/",
+          "title": "Wife of firefighter who went overboard on Caribbean cruise says she wants details about his final hours",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUfNk9yvwxnHPKvf8iu6u0lVtUiZUOqT0w_4EoTxMduL68F301HE83erFTCJA"
+        },
+        {
+          "url": "https://www.wtoc.com/2026/12/03/savannah-firefighter-missing-after-falling-overboard-royal-caribbean-cruise/",
+          "title": "Savannah firefighter dies after falling overboard on Royal Caribbean cruise",
+          "publisher": "WTOC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBdomryZiY8RWKjEngp7slTpeM-Ft6WSDnc8mmlXzyKLu5dQaRsmdRyStIyQ0"
         }
       ]
     },
@@ -77,13 +182,48 @@
       ]
     },
     {
+      "query": "oracle stock",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T18:10:00Z",
+      "related_news_urls": [
+        "https://www.barchart.com/story/news/9142382/dear-oracle-stock-fans-mark-your-calendars-for-december-14",
+        "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-looks-below-010911318.html",
+        "https://www.bloomberg.com/news/articles/2026-12-02/oracle-fails-to-get-suit-alleging-it-misled-bondholders-tossed"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCcsM5ToOM4CUI2gcSKNGk1luBl6zgLXrbGyQ-gQILa81wDqaFFFq_vebEl24",
+      "image_credit": "Barchart.com",
+      "news": [
+        {
+          "url": "https://www.barchart.com/story/news/9142382/dear-oracle-stock-fans-mark-your-calendars-for-december-14",
+          "title": "Dear Oracle Stock Fans, Mark Your Calendars for December 14",
+          "publisher": "Barchart.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCcsM5ToOM4CUI2gcSKNGk1luBl6zgLXrbGyQ-gQILa81wDqaFFFq_vebEl24"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-looks-below-010911318.html",
+          "title": "Oracle (ORCL) Stock Looks Below Fair Value on Future Cash Flow",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGGB35kGj-JBZYR1-WPSE1krYJPgWuza7dds2ujBZUOiFSBAlc5uzbnaKM5uc"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/oracle-fails-to-get-suit-alleging-it-misled-bondholders-tossed",
+          "title": "Oracle Fails to Get Suit Alleging It Misled Bondholders Tossed",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTg3o8FEwPq9pNpuLPWpguwGt2FTNYunEVwQ2c2cD8fv93298KBf__Kuz_s6_w"
+        }
+      ]
+    },
+    {
       "query": "sonay kartal",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T18:00:00Z",
       "related_news_urls": [
         "https://robinhood.com/us/en/prediction-markets/tennis/events/9daf3ab6-e162-452a-beb4-3bc11e533b25/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/64d009d0-51b6-4b08-b9ee-2d3df2073720/",
-        "https://robinhood.com/us/en/prediction-markets/tennis/events/c5cbcde4-e03d-4d6e-9c93-9f88ad2647ea/"
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/c5cbcde4-e03d-4d6e-9c93-9f88ad2647ea/",
+        "https://robinhood.com/us/en/prediction-markets/tennis/events/ff0e6c08-b633-4cf6-af2a-0d2a602aeeee/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRH_XAhI-a4aXXUqLcXycWEyeyWuzVs8cZE6UFP59MTj-EvB9dPEIEvQRGu0ac",
       "image_credit": "Robinhood",
@@ -96,18 +236,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRH_XAhI-a4aXXUqLcXycWEyeyWuzVs8cZE6UFP59MTj-EvB9dPEIEvQRGu0ac"
         },
         {
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/64d009d0-51b6-4b08-b9ee-2d3df2073720/",
-          "title": "December 4, 2026: Jiri Cizek vs Lorenzo Angelini Tennis Prediction Market",
-          "publisher": "Robinhood",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbF7pGv1oj8ukdlyeW2oFjkIOkARzO3vOAQ2xzi1hiAEVLGwNtzBgAItp3pTA"
-        },
-        {
           "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/c5cbcde4-e03d-4d6e-9c93-9f88ad2647ea/",
           "title": "December 2, 2026: Stefan Horia Haita vs Samuel Heredia Tennis Prediction Market",
           "publisher": "Robinhood",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSa91l0MO0ShAzahgum5ry2muz0We-PoLrzGlBlE46tk1i5VdvA54Cdz62BBYE"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/ff0e6c08-b633-4cf6-af2a-0d2a602aeeee/",
+          "title": "December 3, 2026: Mina Hodzic vs Oceane Dodin Tennis Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyDa0ZeOhOoZzN4KdXWc-sACZE7WI3CfTx4r-Ls752gtg01C2a9KP7AXK4CAc"
         }
       ]
     },
@@ -116,13 +256,20 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-04T17:50:00Z",
       "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
         "https://www.nfl.com/news/cardinals-kedon-slovis-starting-qb-vs-eagles-carson-beck-out",
-        "https://www.cbssports.com/fantasy/football/news/cardinals-carson-beck-should-return-post-bye/",
-        "https://www.azcardinals.com/news/kedon-slovis-expected-qb-starter-for-cardinals-with-carson-beck-s-back-still-an-issue"
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/cards-confirm-slovis-will-start-vs-eagles"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOsb1oGELSHZ5zgxwnM4YirTZ8K59UTfH_Ms3GqvQc9ePNKdwLNsneJwhorzw",
-      "image_credit": "NFL.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLiUlkw7yn0WvMw6Uvn3gYTTySoVXAJqyDbmk81NiLshu9Gum2OOsyFZgMIZM",
+      "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
+          "title": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLiUlkw7yn0WvMw6Uvn3gYTTySoVXAJqyDbmk81NiLshu9Gum2OOsyFZgMIZM"
+        },
         {
           "url": "https://www.nfl.com/news/cardinals-kedon-slovis-starting-qb-vs-eagles-carson-beck-out",
           "title": "Cardinals' Kedon Slovis to make first start vs. Eagles, Arizona's fifth starting QB in six weeks",
@@ -131,18 +278,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOsb1oGELSHZ5zgxwnM4YirTZ8K59UTfH_Ms3GqvQc9ePNKdwLNsneJwhorzw"
         },
         {
-          "url": "https://www.cbssports.com/fantasy/football/news/cardinals-carson-beck-should-return-post-bye/",
-          "title": "Cardinals' Carson Beck: Should return post-bye",
-          "publisher": "CBS Sports",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/cards-confirm-slovis-will-start-vs-eagles",
+          "title": "Cards confirm Slovis will start vs. Eagles",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg"
-        },
-        {
-          "url": "https://www.azcardinals.com/news/kedon-slovis-expected-qb-starter-for-cardinals-with-carson-beck-s-back-still-an-issue",
-          "title": "Kedon Slovis Expected QB Starter For Cardinals With Carson Beck's Back Still An Issue",
-          "publisher": "Arizona Cardinals",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzce9e6BcUeuQz3Ico92J1iyvF5LM79NHIZ3xdTvFg6nS8AVDWvne2YW8jVg4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaw3nSmeZlLA90Bobfr1jt2LoXEqJa_HkagTq6obXEPZ0-Y7mhZIKRAAHqArQ"
         }
       ]
     },
@@ -152,8 +292,8 @@
       "published_at": "2026-12-04T17:50:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
-        "https://www.cnn.com/2026/12/04/politics/kennedy-center-closure-repairs-ruling",
-        "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure"
+        "https://www.sfchronicle.com/entertainment/article/federal-judge-allows-kennedy-center-close-2-year-22564737.php",
+        "https://www.cnn.com/2026/12/04/politics/kennedy-center-closure-repairs-ruling"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqjNgUCtGox32x885m8mcWpyLjMdoUaBEPivfTHH2ohTzJ3LNcZZW3Zo9lcDo",
       "image_credit": "The New York Times",
@@ -166,193 +306,53 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqjNgUCtGox32x885m8mcWpyLjMdoUaBEPivfTHH2ohTzJ3LNcZZW3Zo9lcDo"
         },
         {
+          "url": "https://www.sfchronicle.com/entertainment/article/federal-judge-allows-kennedy-center-close-2-year-22564737.php",
+          "title": "Federal judge allows Kennedy Center to close for 2-year renovation in win for Trump-controlled board",
+          "publisher": "San Francisco Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdznhO8OHJscccRDurQy8D42Aaj-4OyKZXiK_d10DXTQHwBfdo8wg7SmfQ5T0"
+        },
+        {
           "url": "https://www.cnn.com/2026/12/04/politics/kennedy-center-closure-repairs-ruling",
           "title": "Judge allows Trump administration to close Kennedy Center for repairs",
           "publisher": "CNN",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbO3XBcxFXDBsS9JOXZgohJuS4vY_MHFyhkLH-8G1arrgIvBKi-gh5DaLn0JU"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
-          "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRH9YRfMy2DQqToOnHxJd9kJGw9H7vNd_eWdDFqfei8srpDir25xc9VrVQkmw"
         }
       ]
     },
     {
       "query": "benjamin day",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T17:40:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/articles/cmdx1l9lze0zo",
-        "https://www.cnn.com/2026/12/04/uk/british-man-inspired-by-tv-serial-killer-dexter-jailed-for-gruesome-murder",
-        "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/"
+        "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/",
+        "https://www.nbcnews.com/world/united-kingdom/forensics-student-jailed-murder-inspired-tv-serial-killer-dexter-rcna612794",
+        "https://abc7chicago.com/post/dexter-murder-uk-benjamin-day-killed-maria-saceanu-stabbing-birmingham-england-west-midlands-police-say/20118043/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBmC-KZ7T0qef48T0EkGs5YRkmOU_wMDGFwGxsGsOU6ocmkvegB4aC8vpsqQ0",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2UGgPrBEVNzivFFPCSUDW5Axazgsml8r4GXZ5SK75EmPuPkt1Tw7s9V8jJfw",
+      "image_credit": "CBS News",
       "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cmdx1l9lze0zo",
-          "title": "'Dexter' killer binge-watched every episode one summer - months later he murdered a woman",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBmC-KZ7T0qef48T0EkGs5YRkmOU_wMDGFwGxsGsOU6ocmkvegB4aC8vpsqQ0"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/04/uk/british-man-inspired-by-tv-serial-killer-dexter-jailed-for-gruesome-murder",
-          "title": "British man inspired by TV serial killer Dexter jailed for gruesome murder",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3RfAhMgMHusOMo7wFq0JLx21WrnGNSM7mwG-SkAvP6wbTJdS-wUeSKkrf_dc"
-        },
         {
           "url": "https://www.cbsnews.com/news/dexter-murder-benjamin-day-maria-saceanu/",
           "title": "Forensics student jailed for life for killing woman in murder plot inspired by TV series \"Dexter\"",
           "publisher": "CBS News",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2UGgPrBEVNzivFFPCSUDW5Axazgsml8r4GXZ5SK75EmPuPkt1Tw7s9V8jJfw"
-        }
-      ]
-    },
-    {
-      "query": "la habana",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T17:40:00Z",
-      "related_news_urls": [
-        "https://cnnespanol.cnn.com/2026/12/04/latinoamerica/cuba-avion-combate-aeronave-no-identificada-sobrevuelo-trax",
-        "https://elpais.com/america/2026-12-04/diaz-canel-denuncia-que-una-avioneta-violo-el-espacio-aereo-de-cuba-y-lanzo-panfletos-sobre-la-habana.html",
-        "https://www.telemundo51.com/noticias/cuba/video-muestra-avioneta-sobrevolando-la-habana-y-lanzando-manifiestos-por-la-libertad-de-cuba/2856977/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtrT58KUTelv8q2sVvyDT70hBWwCo55B2IJ37wyf6Lxvwc-ax-1AXu08ew6uc",
-      "image_credit": "CNN en Español",
-      "news": [
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/04/latinoamerica/cuba-avion-combate-aeronave-no-identificada-sobrevuelo-trax",
-          "title": "Cuba moviliza un avión de combate tras el vuelo de una aeronave misteriosa sobre La Habana",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtrT58KUTelv8q2sVvyDT70hBWwCo55B2IJ37wyf6Lxvwc-ax-1AXu08ew6uc"
         },
         {
-          "url": "https://elpais.com/america/2026-12-04/diaz-canel-denuncia-que-una-avioneta-violo-el-espacio-aereo-de-cuba-y-lanzo-panfletos-sobre-la-habana.html",
-          "title": "Díaz-Canel denuncia que una avioneta violó el espacio aéreo de Cuba y lanzó panfletos sobre La Habana",
-          "publisher": "EL PAÍS",
+          "url": "https://www.nbcnews.com/world/united-kingdom/forensics-student-jailed-murder-inspired-tv-serial-killer-dexter-rcna612794",
+          "title": "Forensics student jailed for murder inspired by TV serial killer Dexter",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRx2PBV71gYvx75_PtTyLdAPtZmfzV6ZGHsmMSkBhafDS8KQIAAjzhNaQcm90I"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5AoL4hW06a80Xz4xEv4XMs1YHnkCt6nrVbuB2QbT5M2gvHa7C7pEdCP1MvSM"
         },
         {
-          "url": "https://www.telemundo51.com/noticias/cuba/video-muestra-avioneta-sobrevolando-la-habana-y-lanzando-manifiestos-por-la-libertad-de-cuba/2856977/",
-          "title": "Video muestra avioneta sobrevolando La Habana y lanzando manifiestos por la libertad de Cuba",
-          "publisher": "Telemundo Miami",
+          "url": "https://abc7chicago.com/post/dexter-murder-uk-benjamin-day-killed-maria-saceanu-stabbing-birmingham-england-west-midlands-police-say/20118043/",
+          "title": "'Dexter' murder UK: Benjamin Day killed Maria Saceanu in stabbing near Birmingham, England, West Midlands police say",
+          "publisher": "ABC7 Chicago",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRspZGPWA2NuNNJCmgYgbkuVdRLyYeaNYT9SukzJcCfgxWVaucgqZ5gIwguqRQ"
-        }
-      ]
-    },
-    {
-      "query": "andrew marsh",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T17:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/michigan-football-wr-jamar-browder-153619307.html",
-        "https://www.miamiherald.com/sports/article318399414.html",
-        "https://www.star-telegram.com/sports/article318398832.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKtrcYAmJo3exWqXLRh-FwFOhn0_l4z7TwUTIEWtTxkxqsSrVyPYYD1eqMqP8",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/michigan-football-wr-jamar-browder-153619307.html",
-          "title": "Michigan football WR Jamar Browder set to enter transfer portal",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKtrcYAmJo3exWqXLRh-FwFOhn0_l4z7TwUTIEWtTxkxqsSrVyPYYD1eqMqP8"
-        },
-        {
-          "url": "https://www.miamiherald.com/sports/article318399414.html",
-          "title": "Michigan WR Andrew Marsh entering transfer portal",
-          "publisher": "Miami Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSade_FrpMWVMRl0cMTRIucJins6qqIg75gZ_rzL2htpjVxBcI0_ctmfvHLtvo"
-        },
-        {
-          "url": "https://www.star-telegram.com/sports/article318398832.html",
-          "title": "Michigan football WR Andrew Marsh to enter transfer portal",
-          "publisher": "Fort Worth Star-Telegram",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhuQb_E5hgyFg9qboF-7kcU3PIIikcNS8-vBbIpybCJ_WxF1iEDNw-nkWBneg"
-        }
-      ]
-    },
-    {
-      "query": "flash flood warning",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-04T17:20:00Z",
-      "related_news_urls": [
-        "https://www.fox5atlanta.com/video/fmc-tyquhgje411z1hm9",
-        "https://www.wsbtv.com/news/local/georgia-flooding-live-updates/M7RMXBQMJNCXFMD3NMV447LDAM/",
-        "https://www.yahoo.com/news/weather-news/articles/flooding-shut-down-75-lanes-171746725.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0LvkhplSKdghEGFhisSX2oiRqHuk7pHqnLmAYDw3ata7fexenbhqEvnevmY8",
-      "image_credit": "FOX 5 Atlanta",
-      "news": [
-        {
-          "url": "https://www.fox5atlanta.com/video/fmc-tyquhgje411z1hm9",
-          "title": "Flooding on Interstate 75",
-          "publisher": "FOX 5 Atlanta",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0LvkhplSKdghEGFhisSX2oiRqHuk7pHqnLmAYDw3ata7fexenbhqEvnevmY8"
-        },
-        {
-          "url": "https://www.wsbtv.com/news/local/georgia-flooding-live-updates/M7RMXBQMJNCXFMD3NMV447LDAM/",
-          "title": "LIVE UPDATES: Flash flood warning in effect for multiple metro Atlanta counties",
-          "publisher": "WSB-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTk_vegaKpIgZmbldm43b76_upjUkmVD5V_1C9VAuJmCk_ZgcEsB9qyWPhpCk"
-        },
-        {
-          "url": "https://www.yahoo.com/news/weather-news/articles/flooding-shut-down-75-lanes-171746725.html",
-          "title": "Flooding blocks I-75 lanes in Atlanta",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTRTHY2J6cEHu9iAp85-ocyTBxAwPF8QVHsGRCybAd2s7Nq44iifhRGL2mGWE"
-        }
-      ]
-    },
-    {
-      "query": "critics choice awards",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T17:20:00Z",
-      "related_news_urls": [
-        "https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/",
-        "https://www.hollywoodreporter.com/news/general-news/2027-critics-choice-nominations-nominees-list-1236769582/",
-        "https://nextbestpicture.com/the-2026-critics-choice-award-cca-nominations/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFKg7-MbVxdSDtNik9aH3BWy3wuV0NvNYaTSp8dYWpzoX00q7BxOS3dkShwJ0",
-      "image_credit": "The Critics Choice Association",
-      "news": [
-        {
-          "url": "https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/",
-          "title": "Nominations Announced for the 32nd Annual Critics Choice Awards Hosted by Janelle James",
-          "publisher": "The Critics Choice Association",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFKg7-MbVxdSDtNik9aH3BWy3wuV0NvNYaTSp8dYWpzoX00q7BxOS3dkShwJ0"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/news/general-news/2027-critics-choice-nominations-nominees-list-1236769582/",
-          "title": "2027 Critics Choice Nominations Revealed: ‘The Odyssey’ Leads Film Nods With 19",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiSCAN_c2C5jYwYYOVIxh1ge1Xuup3HY1da_2JNY8hu6l5TIAgj4OzALVEzvs"
-        },
-        {
-          "url": "https://nextbestpicture.com/the-2026-critics-choice-award-cca-nominations/",
-          "title": "The 2026 Critics Choice Award (CCA) Nominations",
-          "publisher": "Next Best Picture",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAEXWi4knXnGiEYOnal_zD0zp8Ufzs-hDk28TiteVFVeAdoMby55Emjv1PnME"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
         }
       ]
     }
