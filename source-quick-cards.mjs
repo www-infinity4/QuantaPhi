@@ -12,6 +12,7 @@ import {FAMILY_TV_SOURCE} from './family-parenting-tv-core.mjs';
 import {MILK_MAMAS_SOURCE} from './milk-mamas-catalog.mjs';
 import {lookupQuickCard} from './quick-card-search-core.mjs?v=20261028-search1';
 import {AccountConnections,resolveConnectorWalletToken} from './bubbles-connections.mjs?v=20261106-cloudflare-click-fixed7';
+import {mountSourceFeature} from './source-quick-card-features.mjs';
 /* Infinity source quick cards — official links and one consented Bubbles specialist.
  * Public preview, not publisher endorsement, trending API, logged-in session,
  * content scraping, or an automated sender. Provider adapters enrich these in
@@ -43,7 +44,15 @@ export const QUICK_CARD_SOURCES=Object.freeze([
  source('fox-news','Fox News','News','Fox News headlines and viewer submissions','https://www.foxnews.com/','https://www.foxnews.com/','Help users research Fox reports and draft a news tip with source evidence. Submission requires a real Fox-approved destination and the visitor’s explicit approval.','View Fox News. Video submissions are draft-only until an authenticated, publisher-approved handoff is built.',{secondUrl:'https://www.foxnews.com/contact',secondLabel:'Contact Fox News'}),
  source('tv-guide','TV Guide','TV','Find tonight’s shows and TV recommendations','https://www.tvguide.com/','https://www.tvguide.com/','Find programs, schedules and credited trailers using a licensed/verified TV listing source and the user’s choice of region.','Open TV Guide to choose shows. The live local schedule needs a licensed guide feed and explicit region selection.'), 
  source('starmaker','StarMaker','Karaoke','Find a song and sing karaoke','https://www.starmakerstudios.com/en/songs','https://www.starmakerstudios.com/en/songs','Help with song selection, harmonies and vocal practice; recording needs explicit microphone permission and a real licensed backing track.','Open official StarMaker karaoke. QuantaPhi must not copy paid backing tracks, lyrics or recordings without rights.',{secondUrl:'https://play.google.com/store/apps/details?id=com.starmakerinteractive.starmaker',secondLabel:'Open StarMaker on Android'}),
- ...MOTORCYCLE_SOURCES
+ ...MOTORCYCLE_SOURCES,
+ source('google-maps','Google Maps','Navigation','Show my location in a map','https://www.google.com/maps/','https://www.google.com/maps/','Explain places and directions without silently reading or storing location.','Use a consented OpenStreetMap preview and a Google Maps link. No Google Maps API key is configured.'),
+ source('spotify','Spotify','Music','Play Spotify or your device music','https://open.spotify.com/','https://open.spotify.com/','Help users find Spotify content and play files they choose locally.','Load an official Spotify embed from a public link or play local audio. No account cloning or synchronized Spotify library.'),
+ source('capcut','CapCut / Quick Edit','Video','Turn images and videos into short captioned clips','https://www.capcut.com/','https://www.capcut.com/','Guide a local browser edit and optional CapCut handoff, not an unauthorized CapCut session.','Infinity Quick Edit exports a silent local clip where supported. CapCut opens separately.'),
+ source('amazon','Amazon Shopping','Shopping','Search Amazon products','https://www.amazon.com/','https://www.amazon.com/s','Compare provider-listed offers without inventing promotions.','Search Amazon directly. Trending product feeds require approved provider access.',{searchParameter:'k'}),
+ source('temu','Temu','Shopping','Explore Temu deals','https://www.temu.com/','https://www.temu.com/','Compare pricing and terms at the official source; never fabricate ads.','Open Temu for its current offers.'),
+ source('walmart','Walmart','Shopping','Search Walmart products','https://www.walmart.com/','https://www.walmart.com/search','Compare products without inventing stock or prices.','Search Walmart directly.',{searchParameter:'q'}),
+ source('wikipedia','Wikipedia','Reference','Search encyclopedic articles','https://en.wikipedia.org/','https://en.wikipedia.org/w/index.php','Cross-check articles against primary references.','Search real Wikipedia pages at the original source.',{searchParameter:'search'}),
+ source('pinterest','Pinterest','Images','Explore ideas and visual inspiration','https://www.pinterest.com/','https://www.pinterest.com/','Brainstorm ideas and credit original artists without scraping images.','Browse Pinterest directly. Signed-in boards require Pinterest authorization.')
 ]);
 // Carry one source-backed technology research card into the ACTIVE Oracle
 // source bank; the archived discovery feed is NOT a visible homepage carousel.
@@ -72,6 +81,7 @@ export const PUBLIC_SOURCE_IDS=Object.freeze([
  'google','bing','youtube','reddit','x','tiktok','starmaker','fox-one','fox-one-live-news',
  'cnn','fox-news','yahoo-news','tv-guide','facebook','instagram','whatsapp',
  'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
+ 'google-maps','spotify','capcut','amazon','temu','walmart','wikipedia','pinterest',
  ...CREATOR_SOURCES.map(c=>c.id),
  ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
  ...JULIE_DERU_SOURCES.map(c=>c.id),
@@ -281,6 +291,7 @@ function starterCard(card){
  item.append(createCardArtwork(card,true));
  if(card.id!=='google'&&card.id!=='bing')item.append(el('p','iqc-kind',card.kind));
  const tools=el('div','iqc-inline-tools');mountCardTools(tools,card);item.append(tools);
+ mountSourceFeature(item,card);
  if(card.id==='chatgpt')mountOfficialViewer(item,card.id);
  if(card.id==='avatar-ai')mountAvatarAiCard(item);
  askAiTools(item,card);
@@ -323,6 +334,7 @@ function mountDetail(){
  document.title=card.name+' · Infinity Quick Card';
  host.append(el('p','iqc-kind','INFINITY 2026® · SOURCE EXPERIENCE'),createCardArtwork(card),el('h1','',card.name),el('h2','',card.feature));
  const tools=el('div','iqc-tools');mountCardTools(tools,card);host.append(tools);
+ mountSourceFeature(host,card);
  if(card.id==='chatgpt')mountOfficialViewer(host,card.id);
  if(card.id==='avatar-ai')mountAvatarAiCard(host);
  askAiTools(host,card);
@@ -333,7 +345,7 @@ function mountDetail(){
    el('p','','This QuantaPhi card supplies a reusable prompt, not an AI login or automatic conversation reader. ChatGPT works with whatever personal context, files and connected sources your own ChatGPT account can actually access.'),
    el('p','iqc-muted','Copy the prompt, open ChatGPT, paste and send. Review any proposed changes there. Ongoing scans and agent-to-agent background updates are future integrations, not enabled by this card.'));
  }else{
-  about.append(el('h3','','Ask '+card.name+' Bubbles'),el('p','','An independent Bubbles specialist opens at the bottom right. Your existing account connection remains subject to its normal sign-in and consent checks.'),el('p','iqc-muted','No messages, social account feeds, location, recordings or contact information are transferred to the third-party provider by this preview. Any future submission must show its destination, file and consent before sending.'));
+  about.append(el('h3','','Ask '+card.name+' Bubbles'),el('p','','An independent Bubbles specialist opens at the bottom right. Your existing account connection remains subject to its normal sign-in and consent checks.'),el('p','iqc-muted','No private messages, social feeds, recordings or contacts are read by this card. An approved map preview sends coordinates to OpenStreetMap; a loaded Spotify player connects to Spotify; searches go to the selected provider. Any future submission must show its destination, file and consent before sending.'));
   installBubble(card);
  }
  host.append(about);

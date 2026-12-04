@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {Script} from 'node:vm';
 import {QUICK_CARD_SOURCES,findSourceCard,validSourceCard,PUBLIC_SOURCE_IDS,isPublicSourceCard} from '../source-quick-cards.mjs';
+import {parseSpotifyLink,mapBounds} from '../source-quick-card-features.mjs';
+import {cards,findCard} from '../bubbles-card-catalog.mjs';
 import {CREATOR_SOURCES} from '../creator-post-catalog.mjs';
 import {YOUTUBE_CREATOR_SOURCES} from '../youtube-creator-catalog.mjs';
 import {JULIE_DERU_SOURCES} from '../julie-deru-catalog.mjs';
@@ -15,9 +17,9 @@ const detail=readFileSync(new URL('../source-quick-card.html',import.meta.url),'
 const launcher=readFileSync(new URL('../source-quick-cards.mjs',import.meta.url),'utf8');
 const deck=readFileSync(new URL('../oracle-card-deck.js',import.meta.url),'utf8');
 const tools=readFileSync(new URL('../quanta-card-experience.mjs',import.meta.url),'utf8');
-test('all twenty-four provider quick cards exist, have unique IDs and real HTTPS original links',()=>{
- assert.equal(QUICK_CARD_SOURCES.length,24);
- assert.equal(new Set(QUICK_CARD_SOURCES.map(c=>c.id)).size,24);
+test('all provider quick cards exist, have unique IDs and real HTTPS original links',()=>{
+ assert.equal(QUICK_CARD_SOURCES.length,32);
+ assert.equal(new Set(QUICK_CARD_SOURCES.map(c=>c.id)).size,32);
  for(const card of QUICK_CARD_SOURCES){
   assert.ok(validSourceCard(card),card.id);
   assert.equal(findSourceCard(card.id),card);
@@ -27,7 +29,7 @@ test('all twenty-four provider quick cards exist, have unique IDs and real HTTPS
  }
  assert.equal(findSourceCard('not-registered'),null);
  assert.deepEqual(QUICK_CARD_SOURCES.map(p=>p.id),
- ['google','youtube','facebook','instagram','chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','x','reddit','tiktok','whatsapp','bing','yahoo-news','cnn','fox-one','fox-one-live-news','fox-news','tv-guide','starmaker','harley-davidson','indian-motorcycle']);
+ ['google','youtube','facebook','instagram','chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','x','reddit','tiktok','whatsapp','bing','yahoo-news','cnn','fox-one','fox-one-live-news','fox-news','tv-guide','starmaker','harley-davidson','indian-motorcycle','google-maps','spotify','capcut','amazon','temu','walmart','wikipedia','pinterest']);
 });
 test('Google and Bing start real engine requests inside the Infinity Viewer',()=>{
  for(const id of ['google','bing']){
@@ -62,7 +64,7 @@ test('card detail uses existing Cardone Bubbles embed with specialized context, 
  assert.match(launcher,/bubbleRole='specialist'/);
  assert.match(launcher,/bubbleInstructions/);
  assert.match(launcher,/Never claim|Never execute|Never claim/i); // agent safety prompt
- assert.match(launcher,/No messages, social account feeds, location, recordings or contact information are transferred/);
+ assert.match(launcher,/approved map preview sends coordinates to OpenStreetMap/);
  assert.match(launcher,/before sending/);
 });
 test('provider permissions and content limitations remain explicit',()=>{
@@ -124,6 +126,7 @@ test('functional source cards enter Public while link-only integrations remain s
   'google','bing','youtube','reddit','x','tiktok','starmaker','fox-one','fox-one-live-news',
   'cnn','fox-news','yahoo-news','tv-guide','facebook','instagram','whatsapp',
   'chatgpt','avatar-ai','gemini','claude','copilot','microsoft-ai-builder','harley-davidson','indian-motorcycle','pcla-picocela',
+  'google-maps','spotify','capcut','amazon','temu','walmart','wikipedia','pinterest',
   ...CREATOR_SOURCES.map(c=>c.id),
   ...YOUTUBE_CREATOR_SOURCES.map(c=>c.id),
   ...JULIE_DERU_SOURCES.map(c=>c.id),
@@ -135,7 +138,7 @@ test('functional source cards enter Public while link-only integrations remain s
   FAMILY_TV_SOURCE.id,
   MILK_MAMAS_SOURCE.id
  ]);
- assert.equal(PUBLIC_SOURCE_IDS.length,31+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length);
+ assert.equal(PUBLIC_SOURCE_IDS.length,39+CREATOR_SOURCES.length+YOUTUBE_CREATOR_SOURCES.length+JULIE_DERU_SOURCES.length+REVIEWED_OWNER_VIDEO_CARDS.length);
  assert.equal(isPublicSourceCard(findSourceCard('chatgpt')),true);
  for(const card of QUICK_CARD_SOURCES)assert.equal(isPublicSourceCard(card),PUBLIC_SOURCE_IDS.includes(card.id));
  assert.match(launcher,/ACTIVE_SOURCE_CARDS\.filter\(isPublicSourceCard\)/);
@@ -169,4 +172,25 @@ test('ChatGPT card only requests its actual official website, with no credential
  assert.doesNotMatch(frame,/sessionStorage|localStorage|document\.cookie|postMessage\s*\(|api\.openai\.com/);
  assert.match(launcher,/if\(card\.id==='chatgpt'\)mountOfficialViewer\(item,card\.id\)/);
  assert.match(detail,/quanta-official-viewer\.css/);
+});
+
+test('new source cards retain official handoffs and unique Bubbles routes',()=>{
+ for(const [id,param] of [['amazon','k'],['walmart','q'],['wikipedia','search']])assert.equal(findSourceCard(id).searchParameter,param);
+ for(const id of ['google-maps','spotify','capcut','amazon','temu','walmart','wikipedia','pinterest']){
+  assert.ok(isPublicSourceCard(findSourceCard(id)));
+  assert.equal(findCard(id==='wikipedia'?'wikipedia search':id).url,`/source-quick-card.html?card=${id}`);
+ }
+ assert.equal(findCard('wikipedia').url,'/quanta-feed-card.html?card=wikipedia');
+ assert.equal(findCard('wikipedia random').url,'/quanta-feed-card.html?card=wikipedia');
+ assert.equal(new Set(cards.map(card=>card.id)).size,cards.length);
+ assert.match(launcher,/mountSourceFeature\(item,card\)/);
+ assert.match(launcher,/mountSourceFeature\(host,card\)/);
+});
+
+test('Spotify links and map bounds accept only supported public inputs',()=>{
+ assert.equal(parseSpotifyLink('https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M')?.kind,'playlist');
+ for(const url of ['https://open.spotify.com.evil.test/playlist/37i9dQZF1DXcBWIGoYBM5M','javascript:alert(1)','https://user@open.spotify.com/track/37i9dQZF1DXcBWIGoYBM5M'])assert.equal(parseSpotifyLink(url),null);
+ assert.equal(mapBounds(NaN,0),null);
+ assert.equal(mapBounds(91,0),null);
+ assert.equal(mapBounds(41.25,-93.44)?.split(',').length,4);
 });
