@@ -1,3 +1,4 @@
+import {selectOwnerInference} from './owner-inference.mjs';
 import {hasUnverifiedContextVerification} from '../../bubbles-evidence-provenance.mjs';
 export {hasUnverifiedContextVerification};
 import {ecosystemContextFor} from './ecosystem.mjs';
@@ -910,6 +911,7 @@ const assistantWorker = {async fetch(request,env){
  if(request.method==='GET'&&url.pathname==='/health')return response(request,{ok:true,service:'bubbles-tools',revision:'20261027-owner-github-reads-v1',tools:{githubRawReadFallback:'public-main-403-429-only',githubRootReadFallback:'public-html-403-429-v1',replyActionEnvelopes:'blocked-v1',readAgent:'bounded server-side planning, read tools, observation and synthesis; four calls maximum',news:'connected',chat:Boolean(env.AI),speech:Boolean(env.AI),resonance:'connected',organicMemory:'software-only deterministic tool; no biological claims',webSearch:'Infinity SearXNG on request',googleSearch:env.GOOGLE_SEARCH_API_KEY&&env.GOOGLE_SEARCH_CX?'legacy API configured':'SearXNG engine if available',weather:'Open-Meteo on request',githubPublicRead:'available; public repos only',githubCreate:env.BRAIN?'owner-authenticated executor; session required':'executor unavailable',mcp:'read-only; requires server-side BUBBLES_MCP_TOKEN'}});
  if(!ORIGINS.has(request.headers.get('Origin')))return response(request,{ok:false,error:'origin_not_allowed'},403);
  if(request.method==='OPTIONS')return new Response(null,{status:204,headers:headers(request)});
+ env=await selectOwnerInference(request,env);
  if(request.method==='POST'&&url.pathname==='/v1/intent'){
   if(!env.AI)return response(request,{ok:false,error:'semantic_model_unavailable'},503);
   try{
