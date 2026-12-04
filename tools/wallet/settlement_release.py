@@ -16,7 +16,7 @@ ROOT=deployment.ROOT
 BASELINES={
     "unified-wallet":("f14e0f7a-75ff-4135-a299-b7b1f4cef0ae",{"b7898d97-4f94-4cad-8a21-efe1beb5a94f":95,"eb7a038a-daa3-4e1f-94c9-d271c7f51c0e":5}),
     "infinity-brain-clock":("0ced862b-7f99-4b57-80b5-bf847f8e6280",{"cfedca71-b704-429d-8c00-0f0075022454":100}),
-    "bubbles-tools":("e38e7dc6-7620-472b-bd95-6f682945a698",{"ddec6d3a-22b4-4c97-916b-f8ba0fba22f7":100}),
+    "bubbles-tools":("6bf1d707-2a67-4d22-947e-56962968ee47",{"4e60b74e-c69f-4fb9-9898-623d15adad35":100}),
 }
 TARGETS={"unified-wallet":"9888741d-2c80-47e8-9a75-b800abf2f90e","infinity-brain-clock":"af93e0fd-2c06-43a8-97c7-e9d3150c75dd"}
 SOURCE={
@@ -165,7 +165,20 @@ def preflight():
     gateway=version("bubbles-tools",next(iter(before["bubbles-tools"][1])))
     original_gateway=version("bubbles-tools","2503f9f0-bbcc-46e9-bada-70013e48dc15")
     gb=binding_map(gateway)
-    check_bindings(binding_map(original_gateway),gb,{})
+    reviewed_gateway=version("bubbles-tools",
+        "ddec6d3a-22b4-4c97-916b-f8ba0fba22f7")
+    require(
+        reviewed_gateway["resources"]["script"] ==
+        gateway["resources"]["script"],
+        "Gateway script changed")
+    check_runtime(reviewed_gateway,gateway)
+    addition={"WATSON_OWNER_AI_TOKEN":{
+        "name":"WATSON_OWNER_AI_TOKEN",
+        "type":"secret_text"}}
+    check_bindings(binding_map(reviewed_gateway),
+                   gb,addition)
+    check_bindings(binding_map(original_gateway),
+                   gb,addition)
     check_runtime(original_gateway,gateway)
     require(gb.get("BUBBLE_BITS_ENABLED")==FLAG and gb.get("CUSTOMER_BIT_SECRET",{}).get("type")=="secret_text","Customer issuer unavailable")
     verify_owner_account(wb)
