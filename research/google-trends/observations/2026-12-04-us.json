@@ -3,356 +3,348 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T04:01:17.180673Z",
+  "checked_at": "2026-12-04T04:31:07.872717Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jazz nba",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T03:40:00Z",
+      "query": "ja morant",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T04:10:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/fantasy/basketball/news/jazzs-brice-sensabaugh-drawing-first-start-of-season/",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/brice-sensabaugh-gets-18-4-6-off-the-bench",
-        "https://www.rotowire.com/basketball/headlines/brice-sensabaugh-news-fuels-comeback-off-bench-542059"
+        "https://www.nba.com/game/0022600325?watchLive",
+        "https://www.espn.com/nba/recap/_/gameId/401910058",
+        "https://www.oregonlive.com/blazers/2026/11/ja-morant-shakes-off-turnovers-to-carry-blazers-to-ugly-win.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoO0ACj5cIrDti-YR1mlCEeyh9T-4sUGuLYu4uSrZxv__v1zfKPNn6ir0iSR0",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRMJVUn6RumsK_INaa9sXTlhJBggN4MJWTTlbXppzDD4hsj-rvWq5EPTaymlE",
+      "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-brice-sensabaugh-drawing-first-start-of-season/",
-          "title": "Jazz's Brice Sensabaugh: Drawing first start of season",
-          "publisher": "CBS Sports",
+          "url": "https://www.nba.com/game/0022600325?watchLive",
+          "title": "LIVE | Timberwolves 21, Trail Blazers 28",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoO0ACj5cIrDti-YR1mlCEeyh9T-4sUGuLYu4uSrZxv__v1zfKPNn6ir0iSR0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRMJVUn6RumsK_INaa9sXTlhJBggN4MJWTTlbXppzDD4hsj-rvWq5EPTaymlE"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/brice-sensabaugh-gets-18-4-6-off-the-bench",
-          "title": "Brice Sensabaugh gets 18/4/6 off the bench",
-          "publisher": "NBC Sports",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910058",
+          "title": "Trail Blazers 112-109 Pelicans (Nov 29, 2026) Game Recap",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0zfX4I4VQTN7Q14yrZdkcs9LTJJkL4PKz3Ls7WWCNtLU0MhH0srE8LRsbn8g"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ13N9PlvUENRwCS1ISTieZKttf7ZrL4iAgu9UbuWcHftx4X3nA2oFwO8ONftI"
         },
         {
-          "url": "https://www.rotowire.com/basketball/headlines/brice-sensabaugh-news-fuels-comeback-off-bench-542059",
-          "title": "Brice Sensabaugh News: Fuels comeback off bench",
-          "publisher": "RotoWire",
+          "url": "https://www.oregonlive.com/blazers/2026/11/ja-morant-shakes-off-turnovers-to-carry-blazers-to-ugly-win.html",
+          "title": "One Blazer proved instrumental in 'ugly win' vs the Pelicans",
+          "publisher": "OregonLive.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD6X9ICVj1J4huomkSFuFQ8LCFZ0qUoc5RqZsuVVtgtXj5Q5sBXRYkReXfRW0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZyQO-xBFv99ICT6WKbXKFCcA1OCS4lO4CIMARRLrxzcCvH-LRpgXRxKhPXps"
         }
       ]
     },
     {
-      "query": "jean smart",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T03:40:00Z",
-      "related_news_urls": [
-        "https://www.creativereview.co.uk/uber-eats-global-christmas-film-jean-smart-special-us/",
-        "https://www.campaignlive.co.uk/article/uber-eats-nothing-left-to-do-but-christmas-by-special-us/4szbz6jgj05e0zhdyqzrhqqzxy",
-        "https://news.designrush.com/uber-eats-special-us-jean-smart-holiday-ad-global-roster-mother"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROX3phB6i_NnfKi_79lr2-FSioHE3EA7Kqx1YoN6G8ZhP9WpLUytAX_QsRef8",
-      "image_credit": "Creative Review",
-      "news": [
-        {
-          "url": "https://www.creativereview.co.uk/uber-eats-global-christmas-film-jean-smart-special-us/",
-          "title": "Uber Eats launches comedic Christmas ad starring Jean Smart",
-          "publisher": "Creative Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROX3phB6i_NnfKi_79lr2-FSioHE3EA7Kqx1YoN6G8ZhP9WpLUytAX_QsRef8"
-        },
-        {
-          "url": "https://www.campaignlive.co.uk/article/uber-eats-nothing-left-to-do-but-christmas-by-special-us/4szbz6jgj05e0zhdyqzrhqqzxy",
-          "title": "Uber Eats \"Nothing left to do but Christmas\" by Special US",
-          "publisher": "Campaign UK",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfPtygMxVhgyK2WyRa0rAWf6K25sQDS4YretLPENAuoqIylMkmvuNuKss_0Y8"
-        },
-        {
-          "url": "https://news.designrush.com/uber-eats-special-us-jean-smart-holiday-ad-global-roster-mother",
-          "title": "Uber Eats Goes Global With Special US in Jean Smart Holiday Ad",
-          "publisher": "DesignRush",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBEgyNsqAdS1QlNdICogRx6w0SvV7dWTlDrsVTbwIX6sCox6e4VYEGLZxuy1M"
-        }
-      ]
-    },
-    {
-      "query": "rusty wright",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T03:40:00Z",
-      "related_news_urls": [
-        "https://gomocs.com/news/2026/12/2/football-class-of-2027-starts-with-nsd-early-period",
-        "https://www.timesfreepress.com/news/2026/dec/03/wright-eases-hard-line-stance-on-utc-players-who-enter-transfer-portal-opens-door-for-return/",
-        "https://www.local3news.com/local-sports/chattanooga-mocs-sign-five-on-early-national-signing-day/article_16472ba5-c6a6-4621-a513-f9f17ea66067.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSAzKxuZkDg-RS05_aSTpSxAziat9O24gDbQNyyIg-WxiaF14gdq4LBeh04do",
-      "image_credit": "University of Tennessee at Chattanooga Athletics",
-      "news": [
-        {
-          "url": "https://gomocs.com/news/2026/12/2/football-class-of-2027-starts-with-nsd-early-period",
-          "title": "Class of 2027 Starts with NSD Early Period - University of Tennessee at Chattanooga Athletics",
-          "publisher": "University of Tennessee at Chattanooga Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSAzKxuZkDg-RS05_aSTpSxAziat9O24gDbQNyyIg-WxiaF14gdq4LBeh04do"
-        },
-        {
-          "url": "https://www.timesfreepress.com/news/2026/dec/03/wright-eases-hard-line-stance-on-utc-players-who-enter-transfer-portal-opens-door-for-return/",
-          "title": "Wright eases hard-line stance on UTC players who enter transfer portal, opens door for return",
-          "publisher": "Chattanooga Times Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkkeqhZt05wpMN-idY-ziAL8XzxBlHHLpa4MOghd7_1CYjVNWrTPjLAuoLnBU"
-        },
-        {
-          "url": "https://www.local3news.com/local-sports/chattanooga-mocs-sign-five-on-early-national-signing-day/article_16472ba5-c6a6-4621-a513-f9f17ea66067.html",
-          "title": "Chattanooga Mocs sign five on Early National Signing Day",
-          "publisher": "Local 3 News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSX8_DU00dttOGS4uAjPHnXLJUkjmznunFNH5SRsSE4EAryC_fXrhpTxPk8-yw"
-        }
-      ]
-    },
-    {
-      "query": "openai",
+      "query": "seahawks schedule",
       "approx_searches": "1000+",
-      "published_at": "2026-12-04T03:30:00Z",
+      "published_at": "2026-12-04T04:10:00Z",
       "related_news_urls": [
-        "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-        "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-        "https://www.axios.com/2026/12/04/openai-cfo-sarah-friar"
+        "https://www.espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season",
+        "https://sports.yahoo.com/nfl/breaking-news/article/seahawks-place-drew-lock-on-injured-reserve-add-nick-mullens-from-jags-for-depth-behind-sam-darnold-203602739.html",
+        "https://www.seahawks.com/news/seahawks-sign-qb-nick-mullens"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRqK2VpiBAEZc5fdEwijHgdZCcUoU6UdncCph5Y-3dDlQPBD2epJU2HGRRQM4",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-          "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRqK2VpiBAEZc5fdEwijHgdZCcUoU6UdncCph5Y-3dDlQPBD2epJU2HGRRQM4"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
-          "title": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQufUoi1w-xBpwdUEDgrFEnN2UCOXhGqMSzFwmmweeKLfRh-TsNMhnUjoThMLs"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/04/openai-cfo-sarah-friar",
-          "title": "Exclusive: OpenAI CFO says trust, monetization top of mind for investors",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDtZwuwRtjauoGCxbV36IFuHIzwBKxx_tig6hwjGbKGbucwiXCVNjexdld9P8"
-        }
-      ]
-    },
-    {
-      "query": "seattle kraken",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-04T03:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nhl/story/_/id/50678753/simon-edvinsson-calls-red-wings-contract-offer-slap-face",
-        "https://www.nhl.com/news/moritz-seider-trusts-detroit-red-wings-gm-horcoff-to-get-simon-edvinsson-decision-right",
-        "https://www.nytimes.com/athletic/7834458/2026/12/03/maple-leafs-simon-edvinsson-offer-sheet/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEa-DaDQbyBk9U8TPun-gRCULsunht88pcn4itpIj6hZUe0y-vn5OfVnps1ng",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_as8Eh5qREEf3u5sHYVP0yWhU5mU5GBb2zvnsevpht1s_OJT-vOivrAzktxY",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nhl/story/_/id/50678753/simon-edvinsson-calls-red-wings-contract-offer-slap-face",
-          "title": "Simon Edvinsson calls Red Wings contract offer slap in face",
+          "url": "https://www.espn.com/nfl/story/_/id/50679113/seahawks-drew-lock-need-surgery-likely-done-season",
+          "title": "Seahawks' Drew Lock might need surgery, likely done for season",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEa-DaDQbyBk9U8TPun-gRCULsunht88pcn4itpIj6hZUe0y-vn5OfVnps1ng"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_as8Eh5qREEf3u5sHYVP0yWhU5mU5GBb2zvnsevpht1s_OJT-vOivrAzktxY"
         },
         {
-          "url": "https://www.nhl.com/news/moritz-seider-trusts-detroit-red-wings-gm-horcoff-to-get-simon-edvinsson-decision-right",
-          "title": "Seider, Red Wings ‘trust’ GM to make right decision on Edvinsson",
-          "publisher": "NHL.com",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/seahawks-place-drew-lock-on-injured-reserve-add-nick-mullens-from-jags-for-depth-behind-sam-darnold-203602739.html",
+          "title": "Seahawks place Drew Lock on injured reserve, add Nick Mullens from Jags for depth behind Sam Darnold",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTadpNoilICGZPn_UM6KSH14oOIAIx9bhL25QU3Ouz45kcm9Z4vsRyrjlpAzI0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXxJCUhM9T_Pp8Uj2ktnnDAPQwOpGPXBOe58rUayOFBLGTLLX8GGzOV7Jawzw"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7834458/2026/12/03/maple-leafs-simon-edvinsson-offer-sheet/",
-          "title": "Maple Leafs tried to acquire Simon Edvinsson ahead of RFA deadline: Sources",
-          "publisher": "The New York Times",
+          "url": "https://www.seahawks.com/news/seahawks-sign-qb-nick-mullens",
+          "title": "Seahawks Sign QB Nick Mullens",
+          "publisher": "Seattle Seahawks",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMsZ6W2jXLHltVs6ZAcE0CsXcLDuhwI8DPBAs3XJvTA-7hCtQ5Bh1adjOT9AE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1PHjeawR2fOZuHOwUW5iYNZ2-W0blaO85YSf2h9ycuG-WQap4k6ANT0PCc1c"
         }
       ]
     },
     {
-      "query": "jusuf nurkic",
+      "query": "don toliver",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T04:00:00Z",
+      "related_news_urls": [
+        "https://blog.youtube/culture-and-trends/don-toliver-nitrous-livestream-youtube/",
+        "https://www.complex.com/music/a/dimassanfiorenzo/don-toliver-nitrous-album-tracklist-features",
+        "https://thescenestar.com/2026/12/02/don-toliver-free-nitrous-engineered-live-show-at-the-kia-forum-in-los-angeles-buy-tickets/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLRXNMl5erZPEsU3bbPJI_rIWWuTOF6FdklckCdTi_YFzovkFMcQUtj_MKBJc",
+      "image_credit": "blog.youtube",
+      "news": [
+        {
+          "url": "https://blog.youtube/culture-and-trends/don-toliver-nitrous-livestream-youtube/",
+          "title": "Tune in for Don Toliver’s exclusive NITROUS livestream on YouTube",
+          "publisher": "blog.youtube",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLRXNMl5erZPEsU3bbPJI_rIWWuTOF6FdklckCdTi_YFzovkFMcQUtj_MKBJc"
+        },
+        {
+          "url": "https://www.complex.com/music/a/dimassanfiorenzo/don-toliver-nitrous-album-tracklist-features",
+          "title": "Don Toliver's New Album 'Nitrous': Tracklist, Features, Producers, and Everything You Need to Know",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo6McemN2d1oOq6_O2oVkAXR_HZjOhLLdANvZEAiQ7atIHOKRhEF_ZuDkGyoI"
+        },
+        {
+          "url": "https://thescenestar.com/2026/12/02/don-toliver-free-nitrous-engineered-live-show-at-the-kia-forum-in-los-angeles-buy-tickets/",
+          "title": "Don Toliver has a FREE show this weekend at the Kia Forum in Los Angeles",
+          "publisher": "Scenestar",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsPvjOzSWlMO13EI4MNah6IW0KkElepDtXno71Kfr2soynEh5Dz6OvkuHL5Z4"
+        }
+      ]
+    },
+    {
+      "query": "kliff kingsbury",
       "approx_searches": "500+",
-      "published_at": "2026-12-04T03:30:00Z",
+      "published_at": "2026-12-04T04:00:00Z",
       "related_news_urls": [
-        "https://thejnotes.com/jusuf-nurkic-showing-why-jazz-traded-walker-kessler-lakers",
-        "https://www.nytimes.com/athletic/7830452/2026/12/02/warriors-curry-night-night-nurkic-lendeborg-jazz/",
-        "https://www.yardbarker.com/nba/articles/watch_are_you_allowed_to_do_a_night_night_with_4_wins/s1_15653_44650738"
+        "https://sports.yahoo.com/nfl/articles/colts-predicted-ditch-anthony-richardson-203317789.html",
+        "https://horseshoeheroes.com/qbs-realistically-start-indianapolis-colts-2027",
+        "https://www.wthr.com/video/sports/locked-on/lo-indiana/colts-show/options-how-indianapolis-colts-can-approach-qb-and-head-coach-this-offseason/535-c7ae72fd-edbf-4ced-8ce4-faf417b126ee"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyFl2djScNcfGVAzyuxmHM-JR2wBoMZ01YKA-RzqE9CTZXbIs1vJymBOE0d6Y",
-      "image_credit": "The J-Notes",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5bRFCuahy__vhurck3ijPkNnEdlShmaECQFkjf1kxOHeHW7pKiq5BU653B-s",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://thejnotes.com/jusuf-nurkic-showing-why-jazz-traded-walker-kessler-lakers",
-          "title": "Jusuf Nurkic is showing why Jazz traded Walker Kessler to Lakers",
-          "publisher": "The J-Notes",
+          "url": "https://sports.yahoo.com/nfl/articles/colts-predicted-ditch-anthony-richardson-203317789.html",
+          "title": "Colts Predicted to Ditch Anthony Richardson for Top Free Agent Passer in 2027",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyFl2djScNcfGVAzyuxmHM-JR2wBoMZ01YKA-RzqE9CTZXbIs1vJymBOE0d6Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5bRFCuahy__vhurck3ijPkNnEdlShmaECQFkjf1kxOHeHW7pKiq5BU653B-s"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7830452/2026/12/02/warriors-curry-night-night-nurkic-lendeborg-jazz/",
-          "title": "The Warriors were up 21. Jusuf Nurkić gave them a wake-up call with the ‘Night night’",
-          "publisher": "The New York Times",
+          "url": "https://horseshoeheroes.com/qbs-realistically-start-indianapolis-colts-2027",
+          "title": "4 QBs who could realistically start for the Colts in 2027",
+          "publisher": "Horseshoe Heroes",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC-TMXqyIGxAjfHv21u2W_3cfbfOQIeucM7O0_a5XtkTH1k96JwnrKEByXVIg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuiNzEpNvd7fABIY75I9eo5PptxGIb3-NCXPC571h-DrMfFdu8cRg8eG1xEMs"
         },
         {
-          "url": "https://www.yardbarker.com/nba/articles/watch_are_you_allowed_to_do_a_night_night_with_4_wins/s1_15653_44650738",
-          "title": "Watch: “Are you allowed to do a night night with 4 wins?”",
-          "publisher": "Yardbarker",
+          "url": "https://www.wthr.com/video/sports/locked-on/lo-indiana/colts-show/options-how-indianapolis-colts-can-approach-qb-and-head-coach-this-offseason/535-c7ae72fd-edbf-4ced-8ce4-faf417b126ee",
+          "title": "OPTIONS: How Indianapolis Colts Can Approach QB and Head Coach This Offseason",
+          "publisher": "WTHR",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHB0EALB1TT1qJsrns6lMYNq8XCpaNzVfOMznOrNbIabPHXrB0FbgsrxBnKvg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA0VSpZewpYCSQVxlXtJusShhtLYQTlQfr7Y4oYZdKK72XxQSfrbiGoAgQ3P0"
         }
       ]
     },
     {
-      "query": "trinity",
+      "query": "nfc playoff picture",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T04:00:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season",
+        "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-13-pats-rams-re-enter-playoff-field-while-browns-packers-drop-out-053334835.html",
+        "https://bleacherreport.com/articles/25540049-nfl-playoff-picture-week-13-bracket-scenarios-and-latest-afc-nfc-standings"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyVdKpUPnl8ovUGhddfVlQebLYdkaEkbscweo6hRUftNbnLzxZUW91RWTNyE8",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season",
+          "title": "NFL playoff picture: Postseason probabilities entering Week 13 of the 2026 season",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyVdKpUPnl8ovUGhddfVlQebLYdkaEkbscweo6hRUftNbnLzxZUW91RWTNyE8"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/article/nfl-playoff-picture-week-13-pats-rams-re-enter-playoff-field-while-browns-packers-drop-out-053334835.html",
+          "title": "NFL Playoff Picture Week 13: Pats, Rams re-enter playoff field while Browns, Packers drop out",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1ISaM6dG2Q7wyNqlu9SAYY-vpcUE-OQJBhgm3KiailkMyCIo7nQOAvGUb-MQ"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25540049-nfl-playoff-picture-week-13-bracket-scenarios-and-latest-afc-nfc-standings",
+          "title": "NFL Playoff Picture Week 13, Bracket Scenarios and Latest AFC, NFC Standings",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Pa-vpJD7r961nqYDfEIG3_H3aitXoI4ZDkbinZc0hZYIhamrOwt6hBRIqPc"
+        }
+      ]
+    },
+    {
+      "query": "scoot henderson",
       "approx_searches": "500+",
-      "published_at": "2026-12-04T03:30:00Z",
+      "published_at": "2026-12-04T04:00:00Z",
       "related_news_urls": [
-        "https://www.netflix.com/tudum/articles/trinity-cast-guide",
-        "https://www.theguardian.com/tv-and-radio/2026/dec/01/trinity-review-jed-mercurio-nuclear-thriller-so-terrible-its-criminal",
-        "https://www.forbes.com/sites/paultassi/2026/12/03/netflixs-big-new-top-10-show-is-a-record-rotten-tomatoes-disaster/"
+        "https://ripcityproject.com/scoot-henderson-proving-joe-cronin-right-volatility",
+        "https://www.cbssports.com/fantasy/basketball/news/trail-blazers-scoot-henderson-posts-18-points-in-victory/",
+        "https://www.nba.com/watch/video/scoot-henderson-with-the-dunk-4"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS47mwlOraeLZcmkrZ_G1p07r1HWbSCM5o9yOA-VznTywa4HQcl3Wk3BMTYqkI",
-      "image_credit": "Netflix",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTADVwdeg11i_Sp0Vv4hT3BvbdPb1K03svOXbQzVE8GoR0hyahNvtrny9ov-g8",
+      "image_credit": "Rip City Project",
       "news": [
         {
-          "url": "https://www.netflix.com/tudum/articles/trinity-cast-guide",
-          "title": "Meet the Cast of Trinity , with Gugu Mbatha-Raw and Richard Madden at the Helm",
-          "publisher": "Netflix",
+          "url": "https://ripcityproject.com/scoot-henderson-proving-joe-cronin-right-volatility",
+          "title": "Scoot Henderson is proving Joe Cronin right about his volatility",
+          "publisher": "Rip City Project",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS47mwlOraeLZcmkrZ_G1p07r1HWbSCM5o9yOA-VznTywa4HQcl3Wk3BMTYqkI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTADVwdeg11i_Sp0Vv4hT3BvbdPb1K03svOXbQzVE8GoR0hyahNvtrny9ov-g8"
         },
         {
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/01/trinity-review-jed-mercurio-nuclear-thriller-so-terrible-its-criminal",
-          "title": "Trinity review – Jed Mercurio’s nuclear thriller is so terrible it’s criminal",
-          "publisher": "The Guardian",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/trail-blazers-scoot-henderson-posts-18-points-in-victory/",
+          "title": "Trail Blazers' Scoot Henderson: Posts 18 points in victory",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaLAdToXJgeN-dE7Pl7EUo906LmhJ6NtB1N10zptAfD3gle8yiFtlJkDMHE2I"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1O-dImNalH6lzLtoma5AtkVJRkE7Kpbl6nwRrtjG0-QsdZJF-fQbIQJZxiKo"
         },
         {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/03/netflixs-big-new-top-10-show-is-a-record-rotten-tomatoes-disaster/",
-          "title": "Netflix’s Big New Top 10 Show Is A Record Rotten Tomatoes Disaster",
-          "publisher": "Forbes",
+          "url": "https://www.nba.com/watch/video/scoot-henderson-with-the-dunk-4",
+          "title": "Scoot Henderson with the dunk",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr-iMc_YwRldZa7MevSCuCpvtzyKB6ouPmNz2cF7Ap-FJgULzS7pCuz-uzeRA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkZpJ2a8v-1cpEAF793_EXKlL7Gxn10qi7D1iKAQUOVBsRO8YXYogB5zTNV6Y"
         }
       ]
     },
     {
-      "query": "jaclyn smith",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T03:30:00Z",
+      "query": "nfc west",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T04:00:00Z",
       "related_news_urls": [
-        "https://pagesix.com/2026/12/03/celebrity-news/charlies-angels-star-breaks-into-tears-while-addressing-devastating-health-battle/",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/charlies-angels-star-jaclyn-smith-224535464.html",
-        "https://www.newsbytesapp.com/news/entertainment/charlies-angelss-smith-says-cancer-diagnosis-changed-her-perspective/tldr"
+        "https://www.turfshowtimes.com/los-angeles-rams-news/156450/rams-stafford-49ers-seahawks-cardinals-chiefs",
+        "https://cwibc.co.id/en/stafford-injury-clearance-family-surprise",
+        "https://suaragarut.id/en/stafford-rams-starting-role-week-13"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShFRGkyI_LT12GF_Ec1tu_yi9vUc6IGbSyBLc7bSH2fm4m5dHr5NyATDK6pVs",
-      "image_credit": "Page Six",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqUa0kuoM0WbEkoqoyX49g7O78gHrgeVZ6Dyc6TjLy_5g3Mz7gPqx1WLGpzIQ",
+      "image_credit": "Turf Show Times",
       "news": [
         {
-          "url": "https://pagesix.com/2026/12/03/celebrity-news/charlies-angels-star-breaks-into-tears-while-addressing-devastating-health-battle/",
-          "title": "‘Charlie’s Angels’ star breaks into tears while addressing devastating health battle",
+          "url": "https://www.turfshowtimes.com/los-angeles-rams-news/156450/rams-stafford-49ers-seahawks-cardinals-chiefs",
+          "title": "Rams haven’t had to play a backup quarterback, yet",
+          "publisher": "Turf Show Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqUa0kuoM0WbEkoqoyX49g7O78gHrgeVZ6Dyc6TjLy_5g3Mz7gPqx1WLGpzIQ"
+        },
+        {
+          "url": "https://cwibc.co.id/en/stafford-injury-clearance-family-surprise",
+          "title": "Stafford Clears Injury Report as Kelly Shares Family Surprise",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUyVGSmP1lnINq3ZOJod4vNhH-8g_GQK11vP1tRclNht-VRCtIKdkHYGT-2Y"
+        },
+        {
+          "url": "https://suaragarut.id/en/stafford-rams-starting-role-week-13",
+          "title": "Matthew Stafford Maintains Rams Starting Role Through Week 13",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUyVGSmP1lnINq3ZOJod4vNhH-8g_GQK11vP1tRclNht-VRCtIKdkHYGT-2Y"
+        }
+      ]
+    },
+    {
+      "query": "kim kardashian",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T04:00:00Z",
+      "related_news_urls": [
+        "https://nz.news.yahoo.com/kim-kardashian-asks-sister-kendall-110000219.html",
+        "https://www.eonline.com/news/1438587/kim-kardashians-sister-kendall-jenner-slams-lewis-hamilton-dating-rumors",
+        "https://pagesix.com/2026/12/03/entertainment/kendall-jenner-finally-addresses-lewis-hamilton-dating-rumors-after-grilling-from-kim-kardashian/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQXdI8FnaAIXxU_IUg2dtnxI-qES4Myxt6EhxJMPQc75uLzmB8CydIcvHf-rE",
+      "image_credit": "Yahoo News New Zealand",
+      "news": [
+        {
+          "url": "https://nz.news.yahoo.com/kim-kardashian-asks-sister-kendall-110000219.html",
+          "title": "Kim Kardashian Asks Sister Kendall Jenner If She Previously Dated Lewis Hamilton After North West Raises the Question",
+          "publisher": "Yahoo News New Zealand",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQXdI8FnaAIXxU_IUg2dtnxI-qES4Myxt6EhxJMPQc75uLzmB8CydIcvHf-rE"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438587/kim-kardashians-sister-kendall-jenner-slams-lewis-hamilton-dating-rumors",
+          "title": "Did Kendall Jenner Date Lewis Hamilton Before Kim Kardashian? The Truth",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpl0abEu-bx5hbBWHi8wlJTTRlWLT-OYE19-FbEIw_EZYjyUQ6R-Aacy1EEWI"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/03/entertainment/kendall-jenner-finally-addresses-lewis-hamilton-dating-rumors-after-grilling-from-kim-kardashian/",
+          "title": "Kendall Jenner finally addresses Lewis Hamilton dating rumors after grilling from Kim Kardashian",
           "publisher": "Page Six",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShFRGkyI_LT12GF_Ec1tu_yi9vUc6IGbSyBLc7bSH2fm4m5dHr5NyATDK6pVs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_cP5WHObIKJkcXHYaz2LckJzIr4_wOW5pkMrJcGjD0YQmVXBuKbSNtsr8J3M"
+        }
+      ]
+    },
+    {
+      "query": "naz reid",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T04:00:00Z",
+      "related_news_urls": [
+        "https://swarmandsting.com/naz-reid-playing-himself-onto-hornets-trading-block",
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/25/charles-lee-confident-brandon-miller-naz-reid-will-break-out-of-shooting-slumps/92965110007/",
+        "https://www.si.com/nba/hornets/onsi/naz-reid-must-be-better-for-the-charlotte-hornets-to-turn-things-around"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFMAONKHuMx3uaP6hBTirOg3oq65uI8vasQ38gn3CsUoXuBH_e076qacctf5I",
+      "image_credit": "Swarm and Sting",
+      "news": [
+        {
+          "url": "https://swarmandsting.com/naz-reid-playing-himself-onto-hornets-trading-block",
+          "title": "Naz Reid is playing himself onto the Hornets' trading block",
+          "publisher": "Swarm and Sting",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFMAONKHuMx3uaP6hBTirOg3oq65uI8vasQ38gn3CsUoXuBH_e076qacctf5I"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/charlies-angels-star-jaclyn-smith-224535464.html",
-          "title": "Charlie's Angels star Jaclyn Smith breaks down about 'new lease on life' following challenging health battle",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/25/charles-lee-confident-brandon-miller-naz-reid-will-break-out-of-shooting-slumps/92965110007/",
+          "title": "Charles Lee confident Brandon Miller, Naz Reid will break out of shooting slumps",
+          "publisher": "HoopsHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQixbd1An3oryKYsb-HPUGj3FJuHQ1SYYa__BpA4h_DNmNbnrU5-1E576ZmKVU"
+        },
+        {
+          "url": "https://www.si.com/nba/hornets/onsi/naz-reid-must-be-better-for-the-charlotte-hornets-to-turn-things-around",
+          "title": "Naz Reid Must Be Better for the Charlotte Hornets to Turn Things Around",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1XtvlqJBo8DT5bX3kDU703ce2pqtEwjmOiz9SUqDLZOQQUbeMB27mNwn4P0I"
+        }
+      ]
+    },
+    {
+      "query": "beast games",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T04:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/beast-games-season-3-10-211512519.html",
+        "https://www.imdb.com/news/ni66138859/?ref_=nm_nwr_2"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnT4cxXPp-nyxtv9kToLGZZo7JPHFNRB5Wf-PC99ivSsdybkHA5Ff_t7NJTfo",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/beast-games-season-3-10-211512519.html",
+          "title": "‘Beast Games’ Season 3: $10 Million Winner Returns in New Role, Full Episode Release Schedule & Trailer Revealed",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmntdAtSC1aP0eM6_d11wTCagfKgnoipeULa3PbpilCw5RA5q0eC1QANXBc0Y"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnT4cxXPp-nyxtv9kToLGZZo7JPHFNRB5Wf-PC99ivSsdybkHA5Ff_t7NJTfo"
         },
         {
-          "url": "https://www.newsbytesapp.com/news/entertainment/charlies-angelss-smith-says-cancer-diagnosis-changed-her-perspective/tldr",
-          "title": "'Charlie's Angels's Smith says cancer diagnosis changed her perspective",
-          "publisher": "NewsBytes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKm3agBO7Q-vLF990yJiJbi_ZAa8rawmSZzwdb-1E0PhzxqGhE1sR4CrK78RI"
-        }
-      ]
-    },
-    {
-      "query": "utah valley basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T03:30:00Z",
-      "related_news_urls": [
-        "https://www.fubo.tv/news/ncaam/long-beach-state-vs-utah-valley-where-to-watch-stream-info-tv-channel-and-live-updates-december-03-2026/",
-        "https://www.bleachernation.com/how-to-watch/2026/12/03/how-to-watch-utah-valley-wolverines-vs-long-beach-state-beach-live-stream-or-on-tv/",
-        "https://sports.betmgm.com/en/blog/ncaab/utah-valley-long-beach-state-prediction-odds-picks-dec-3-college-basketball-jaa/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS7Ip38y37ETNpRNZiKbnQsjXZAd87VqZMKvDrsKA4-cP1xPCzwtdOuaGYJNg",
-      "image_credit": "Fubo",
-      "news": [
-        {
-          "url": "https://www.fubo.tv/news/ncaam/long-beach-state-vs-utah-valley-where-to-watch-stream-info-tv-channel-and-live-updates-december-03-2026/",
-          "title": "Long Beach State vs Utah Valley - Where to Watch, Stream Info, TV Channel, and Live Updates (December 03, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS7Ip38y37ETNpRNZiKbnQsjXZAd87VqZMKvDrsKA4-cP1xPCzwtdOuaGYJNg"
-        },
-        {
-          "url": "https://www.bleachernation.com/how-to-watch/2026/12/03/how-to-watch-utah-valley-wolverines-vs-long-beach-state-beach-live-stream-or-on-tv/",
-          "title": "How to Watch Utah Valley Wolverines vs. Long Beach State Beach: Live Stream or on TV",
-          "publisher": "Bleacher Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6h60HEmei-pncfhSD3H5Z5gnFSZcZZ6IXEuw7rNumdHIWFR1N4KMMAW_qhuE"
-        },
-        {
-          "url": "https://sports.betmgm.com/en/blog/ncaab/utah-valley-long-beach-state-prediction-odds-picks-dec-3-college-basketball-jaa/",
-          "title": "Utah Valley vs Long Beach State Prediction, Odds & Best Bets Today – NCAAB, Dec. 3",
-          "publisher": "sports.betmgm.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWNbDJpVAGEouB_Gx416W98HNYv73Fpryzse4qUgpR6QHrUPmevUm89dHohiI"
-        }
-      ]
-    },
-    {
-      "query": "dallas roberts",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T03:20:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66139550/?ref_=int_nwr_1",
-        "https://www.tvinsider.com/1306837/law-order-dallas-roberts-character-maura-tierney-james-badge-dale/",
-        "https://bleedingcool.com/tv/law-order-season-26-fall-finale-tonight-s26e07-class-war-preview/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThg_84-jdgeAH8gNttyQ2lDs1x6I3KA8mAkleKqtTedgUN2sgu4g6D7p_Vh-Q",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66139550/?ref_=int_nwr_1",
-          "title": "Law & Order December 3 New Episode 7 Spoilers Reveal A Real Estate Investor Murder Scandal Happens And More",
+          "url": "https://www.imdb.com/news/ni66138859/?ref_=nm_nwr_2",
+          "title": "MrBeast Ups the Ante With World Champions From 196 Nations in ‘Beast Games’ Season 3 Trailer | Exclusive",
           "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThg_84-jdgeAH8gNttyQ2lDs1x6I3KA8mAkleKqtTedgUN2sgu4g6D7p_Vh-Q"
-        },
-        {
-          "url": "https://www.tvinsider.com/1306837/law-order-dallas-roberts-character-maura-tierney-james-badge-dale/",
-          "title": "Dallas Roberts on Returning to 'Law & Order,' Reuniting With Maura Tierney & James Badge Dale",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ0uobdW8QlgXjwCEhJEX4tQql1zc6cwXrXzZofLNKzil1nOEXo4u3Il0SiNU"
-        },
-        {
-          "url": "https://bleedingcool.com/tv/law-order-season-26-fall-finale-tonight-s26e07-class-war-preview/",
-          "title": "Law & Order Season 26 Fall Finale Tonight! S26E07: \"Class War\" Preview",
-          "publisher": "Bleeding Cool News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsFsOCtva2mMq682_m0xHLfsVXk5Vm4pRiBKDXrBLN0GOPHurTctb5McNdOy8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKAkMMZhtsyXoZyI1R54_3QKibtWJdhkPQOKXMLj8zn8mC9u2qkzyLOXPlT0c"
         }
       ]
     }
