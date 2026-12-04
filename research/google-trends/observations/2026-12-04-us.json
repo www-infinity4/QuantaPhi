@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T10:01:24.400430Z",
+  "checked_at": "2026-12-04T10:30:55.811109Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "vladimir guerrero jr",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T10:10:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
+        "https://www.usatoday.com/story/sports/mlb/bluejays/2026/12/03/vladimir-guerrero-jr-dominican-winter-league-lockout/93065527007/",
+        "https://www.blogto.com/sports_play/2026/12/guerrero-jr-another-team-toronto-blue-jays-lockout/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
+          "title": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout News",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/mlb/bluejays/2026/12/03/vladimir-guerrero-jr-dominican-winter-league-lockout/93065527007/",
+          "title": "Vladimir Guerrero Jr. among MLB stars headed to Dominican Winter League",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSW-AaSe_LemDLrHYJ9DSIcO34hITdHamw4pn5KZPTEeZJVL7aGId-ZnZru4g0"
+        },
+        {
+          "url": "https://www.blogto.com/sports_play/2026/12/guerrero-jr-another-team-toronto-blue-jays-lockout/",
+          "title": "Blue Jays' Vlad Guerrero Jr. to suit up for another team during MLB lockout",
+          "publisher": "blogTO",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR7Nz1JFia-4Nlc12wqTyfN_SyitDRDyXtBzP_HJNEj4Mh-QjLugUgwXj9z9U"
+        }
+      ]
+    },
+    {
+      "query": "sarov",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T10:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/c8zx9325q13eo",
+        "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+        "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREbiROqrnlORpmnEXbQTTk5PXj0WV1gKBNbw6WZLPKmKJ0MJ02ITODrIpBinA",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c8zx9325q13eo",
+          "title": "Sarov: Serious incident with casualties reported at Russian nuclear centre",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREbiROqrnlORpmnEXbQTTk5PXj0WV1gKBNbw6WZLPKmKJ0MJ02ITODrIpBinA"
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
+          "title": "Five killed in fire at Russian nuclear research centre",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXElQgUXQwgBQYswBj8A7hPjYR-0561_xUm4P2V-DSvwMFm-XSam70S_MUgc0"
+        },
+        {
+          "url": "https://news.sky.com/story/five-die-in-fire-at-russias-main-nuclear-research-centre-13618708",
+          "title": "Five die in 'emergency' at Russia's main nuclear research centre",
+          "publisher": "Sky News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8wEGUKyH6GHIq36YK5mk_DRwlXJwGx_YhF4CCkuoqPXuca7w0CzSH0HrrXgQ"
+        }
+      ]
+    },
+    {
+      "query": "sydney kings",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T10:00:00Z",
+      "related_news_urls": [
+        "https://www.sydneykings.com/news/round-11-preview---kings-vs-hawks-wildcats",
+        "https://www.betseeker.com.au/nbl/nbl-tips/nbl-betting-tips-nbl-round-11-2026-predictions/",
+        "https://www.beforeyoubet.com.au/hawks-vs-kings-prediction-tips-nbl27-round-11"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSawwVGXj1S3YEcS2AMFWJLaWaXFOoj0ApZYR6kHCYbCOo_35Y887RDpoVgeoc",
+      "image_credit": "Sydney Kings",
+      "news": [
+        {
+          "url": "https://www.sydneykings.com/news/round-11-preview---kings-vs-hawks-wildcats",
+          "title": "ROUND 11 PREVIEW – KINGS VS HAWKS & WILDCATS",
+          "publisher": "Sydney Kings",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSawwVGXj1S3YEcS2AMFWJLaWaXFOoj0ApZYR6kHCYbCOo_35Y887RDpoVgeoc"
+        },
+        {
+          "url": "https://www.betseeker.com.au/nbl/nbl-tips/nbl-betting-tips-nbl-round-11-2026-predictions/",
+          "title": "NBL Betting Tips - NBL Round 11 - 2026 Predictions",
+          "publisher": "Betseeker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRikG4Kf2yTBnp4OX8W92yuisS0J4Fu6-gJGxDsmsO3kbNkxMeOprx0OFAOjFI"
+        },
+        {
+          "url": "https://www.beforeyoubet.com.au/hawks-vs-kings-prediction-tips-nbl27-round-11",
+          "title": "Hawks vs Kings Prediction & Tips: NBL27 Round 11",
+          "publisher": "Before You Bet",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVnbkdm1aGZWA3H90ClP1iAjKb8gjY0H9jxxAXoFx2UMaVqe6taF2Yvl7iR78"
+        }
+      ]
+    },
+    {
+      "query": "detroit tigers",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T10:00:00Z",
+      "related_news_urls": [
+        "https://www.clickondetroit.com/news/local/2026/12/03/comerica-park-no-more-signage-taken-down-from-scoreboard-after-detroit-tigers-ballpark-renaming/",
+        "https://www.cbsnews.com/detroit/video/crews-take-down-comerica-park-signage/",
+        "https://www.clickondetroit.com/video/news/2026/12/03/comerica-park-no-more-signage-taken-down-from-scoreboard-after-detroit-tigers-ballpark-renaming/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9EI1llTLIg0JdWTQnQhST9uHgendZLGq7OD7FcqEkRh5Jpic6fzgQEgg59EA",
+      "image_credit": "ClickOnDetroit | WDIV Local 4",
+      "news": [
+        {
+          "url": "https://www.clickondetroit.com/news/local/2026/12/03/comerica-park-no-more-signage-taken-down-from-scoreboard-after-detroit-tigers-ballpark-renaming/",
+          "title": "Comerica Park no more: Signage taken down from scoreboard after Detroit Tigers ballpark renaming",
+          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9EI1llTLIg0JdWTQnQhST9uHgendZLGq7OD7FcqEkRh5Jpic6fzgQEgg59EA"
+        },
+        {
+          "url": "https://www.cbsnews.com/detroit/video/crews-take-down-comerica-park-signage/",
+          "title": "Crews take down Comerica Park signage",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmFgyFkIeDkMEj8tYt5OL5CZ9vvrhVyJJ8-_RfzxCC-g6zbr8lY3Vwv-Of7CI"
+        },
+        {
+          "url": "https://www.clickondetroit.com/video/news/2026/12/03/comerica-park-no-more-signage-taken-down-from-scoreboard-after-detroit-tigers-ballpark-renaming/",
+          "title": "Comerica Park no more: Signage taken down from scoreboard after Detroit Tigers ballpark renaming",
+          "publisher": "ClickOnDetroit | WDIV Local 4",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8HUHhn5p4kD0ZCV8V5a7IVfBEINzCxD3_TJe9iY1f56BVR_5ku5bFsw_79TQ"
+        }
+      ]
+    },
     {
       "query": "gta 6 news",
       "approx_searches": "100+",
@@ -13,7 +153,7 @@
       "related_news_urls": [
         "https://www.yahoo.com/news/us/articles/gta-6-pc-port-developer-181736500.html",
         "https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000",
-        "https://www.pcmag.com/news/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains"
+        "https://www.xda-developers.com/biggest-name-in-pc-game-piracy-just-made-unofficial-gta-6-pc-ports-easier-to-download/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShjbhIp_d7q7wDvyeLOAzBtuBjqJwnX5YKyVNURV97sWF8lyy00Lxem4Nu65o",
       "image_credit": "Yahoo",
@@ -33,11 +173,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO_2jecxrDI361EXtc6E6PARyUs5wyE_jmc0clAgLq0qIUanKdJw_l32hRB0w"
         },
         {
-          "url": "https://www.pcmag.com/news/gta-6-faces-threat-of-widespread-piracy-after-torrent-of-pc-port-gains",
-          "title": "GTA 6 Faces Threat of Widespread Piracy After Torrent of PC Port Gains Steam",
-          "publisher": "PCMag",
+          "url": "https://www.xda-developers.com/biggest-name-in-pc-game-piracy-just-made-unofficial-gta-6-pc-ports-easier-to-download/",
+          "title": "One of the biggest names in PC game piracy just made unofficial GTA 6 PC ports much easier to download",
+          "publisher": "XDA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToFe2FbChc8FSyy7wSfZr9VLxrKe9_OZaWTXW9XH9qTe3C74MVB_d2DVKqW4E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8thh8Md_hkI4Oq4jLRbSQjtXrJUEQK7H_0yz22VPv4rwxheDX-6BIbd2e5lw"
         }
       ]
     },
@@ -46,19 +186,19 @@
       "approx_searches": "200+",
       "published_at": "2026-12-04T09:30:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/transgender-girls-sports-washington-medical-proof-2585cfa9f4998c4505e9940ad6c373d5",
+        "https://www.king5.com/article/news/politics/state-politics/lawsuit-against-initiative-638-court-transgender-athletes-girls-sports-washington/281-6ab4474d-b49e-4e9d-9195-3865e85b1c40",
         "https://www.npr.org/2026/12/04/nx-s1-6064084/judge-halts-washington-law-banning-transgender-girls-from-girls-school-sports",
-        "https://www.seattletimes.com/seattle-news/politics/pressure-builds-before-crucial-court-hearing-on-initiative-638/"
+        "https://www.kuow.org/law/2026-12-03/judges-ruling-on-whether-to-halt-i-638-expected-this-afternoon"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHTtLr-UMeRyBwPgC-DgCSr9W6hXjVVgiTjfdIk-LQwduOElCdCpy_sFo2d2k",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_wcyJtf9PDL7-JDV62ORae-VyYIYEnGXtrFa0flGxMw9Re6-tD3QTacHervc",
+      "image_credit": "KING5.com",
       "news": [
         {
-          "url": "https://apnews.com/article/transgender-girls-sports-washington-medical-proof-2585cfa9f4998c4505e9940ad6c373d5",
-          "title": "Washington state judge halts voter-approved ban on transgender girls in girls school sports",
-          "publisher": "AP News",
+          "url": "https://www.king5.com/article/news/politics/state-politics/lawsuit-against-initiative-638-court-transgender-athletes-girls-sports-washington/281-6ab4474d-b49e-4e9d-9195-3865e85b1c40",
+          "title": "Judge grants temporary injunction, halting Washington's trans athletes ban from going into effect",
+          "publisher": "KING5.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHTtLr-UMeRyBwPgC-DgCSr9W6hXjVVgiTjfdIk-LQwduOElCdCpy_sFo2d2k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_wcyJtf9PDL7-JDV62ORae-VyYIYEnGXtrFa0flGxMw9Re6-tD3QTacHervc"
         },
         {
           "url": "https://www.npr.org/2026/12/04/nx-s1-6064084/judge-halts-washington-law-banning-transgender-girls-from-girls-school-sports",
@@ -68,11 +208,11 @@
           "image_url": null
         },
         {
-          "url": "https://www.seattletimes.com/seattle-news/politics/pressure-builds-before-crucial-court-hearing-on-initiative-638/",
-          "title": "Pressure builds before crucial court hearing on Initiative 638",
-          "publisher": "The Seattle Times",
+          "url": "https://www.kuow.org/law/2026-12-03/judges-ruling-on-whether-to-halt-i-638-expected-this-afternoon",
+          "title": "Judge halts I-638, allowing trans athletes in girls’ school sports — for now",
+          "publisher": "KUOW",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3D1Lze8O0jAbMtjo4MJmJIhSes51GIgWeWUijy1d20Yspu8mElGR0s0UVgXQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjYY-jxuF1zsknJOQS2lDAcYYEc1u7rY8C_cjTW2bgjnX01KFyUDW5Xa-fdZw"
         }
       ]
     },
@@ -147,41 +287,6 @@
       ]
     },
     {
-      "query": "sun",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T09:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/womens-college-basketball/story/_/id/50670472/florida-coach-cites-culture-standards-decision-dismiss-players",
-        "https://www.wcjb.com/2026/12/02/gainesville-police-investigate-fight-involving-uf-womens-basketball-players-charges-possible/",
-        "https://www.fox5dc.com/sports/silver-spring-native-kiyomi-mcmiller-dismissed-florida-basketball"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBHECjorJ3gFODpu7J_XD1H3BsYPT2LFa1V83DvrasSt4dYvxGGXJhz3N0J8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50670472/florida-coach-cites-culture-standards-decision-dismiss-players",
-          "title": "Florida's Tammi Reiss cites 'culture,' 'standards' in decision to dismiss players",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBHECjorJ3gFODpu7J_XD1H3BsYPT2LFa1V83DvrasSt4dYvxGGXJhz3N0J8"
-        },
-        {
-          "url": "https://www.wcjb.com/2026/12/02/gainesville-police-investigate-fight-involving-uf-womens-basketball-players-charges-possible/",
-          "title": "Gainesville Police investigate fight involving UF women’s basketball players; sworn complaint filed against Kiyomi McMiller",
-          "publisher": "WCJB",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOARw_htjgqudnpEc3JgS6Dk5zsvCqKGAIUqq-usgB5UDKuvQqJq-PHmQACSs"
-        },
-        {
-          "url": "https://www.fox5dc.com/sports/silver-spring-native-kiyomi-mcmiller-dismissed-florida-basketball",
-          "title": "Silver Spring native Kiyomi McMiller among 3 players dismissed from Florida women's basketball team",
-          "publisher": "FOX 5 DC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpvpUsPPc2t-4eFXOznxFTkqwFL9QkhpHJ9yhNVPOCDA2ez1iVHuAy3dFo3cY"
-        }
-      ]
-    },
-    {
       "query": "soccer",
       "approx_searches": "100+",
       "published_at": "2026-12-04T09:00:00Z",
@@ -217,142 +322,37 @@
       ]
     },
     {
-      "query": "winter",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T08:50:00Z",
-      "related_news_urls": [
-        "https://kdvr.com/weather/weather-forecast/denver-weather-warmer-friday-but-more-snow-coming-this-weekend/",
-        "https://denverite.com/2026/12/03/denver-first-snow-2026/",
-        "https://www.9news.com/article/weather/weather-colorado/snow-totals-rain-moisture-denver-colorado/73-d6d6aecb-1dcf-456f-a4aa-5d31715ace9f"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY",
-      "image_credit": "KDVR",
-      "news": [
-        {
-          "url": "https://kdvr.com/weather/weather-forecast/denver-weather-warmer-friday-but-more-snow-coming-this-weekend/",
-          "title": "Denver weather: Pinpoint Weather Alert Day for Saturday, Sunday",
-          "publisher": "KDVR",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY"
-        },
-        {
-          "url": "https://denverite.com/2026/12/03/denver-first-snow-2026/",
-          "title": "It counted! Denver gets its first snowfall of 2026-‘27",
-          "publisher": "Denverite",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjZuG4GnpwdJOTiyBn_qmidCTqFTY4QwB3J06hWEkYeVUY_jKXCCkU5S4v_FI"
-        },
-        {
-          "url": "https://www.9news.com/article/weather/weather-colorado/snow-totals-rain-moisture-denver-colorado/73-d6d6aecb-1dcf-456f-a4aa-5d31715ace9f",
-          "title": "Snow totals | Here's how much snow has fallen across Colorado, first official Denver snow",
-          "publisher": "9News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3sJXGQQcjGsg9fgmJsj0ysOk-BU-4fEMjsUisFPyp6CZMfRxI_OyC4QGJ9Tg"
-        }
-      ]
-    },
-    {
-      "query": "rain",
+      "query": "sun",
       "approx_searches": "100+",
-      "published_at": "2026-12-04T08:40:00Z",
+      "published_at": "2026-12-04T09:00:00Z",
       "related_news_urls": [
-        "https://fox59.com/weather/heavy-rain-is-likely-through-friday-morning/",
-        "https://www.14news.com/2026/12/03/guaranteed-showers-storms-severe-possible/",
-        "https://www.fox19.com/2026/12/03/first-alert-weather-day-heavy-rain-storms-headed-tri-state-friday/"
+        "https://www.sun-sentinel.com/2026/12/04/civility-in-black-and-white-letters-to-the-editor/",
+        "https://lasvegassun.com/news/2026/dec/04/test-your-knowledge-of-recent-news-events/",
+        "https://www.espn.com/womens-college-basketball/story/_/id/50670472/florida-coach-cites-culture-standards-decision-dismiss-players"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4LO4M7DXplxrgpUY1uzbrKqT_e5mkcNW-uCwi1i-yuHFLXT1MMnZKum_VJZc",
-      "image_credit": "Fox 59",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBak8arGMmaeaT-ZLu6Xlf5YA7N2G6OJHLaHjluB_kM1Ro6RME-alr-LAOPXY",
+      "image_credit": "Sun Sentinel",
       "news": [
         {
-          "url": "https://fox59.com/weather/heavy-rain-is-likely-through-friday-morning/",
-          "title": "Heavy rain is likely through Friday morning",
-          "publisher": "Fox 59",
+          "url": "https://www.sun-sentinel.com/2026/12/04/civility-in-black-and-white-letters-to-the-editor/",
+          "title": "Civility, in black and white | Letters to the editor",
+          "publisher": "Sun Sentinel",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4LO4M7DXplxrgpUY1uzbrKqT_e5mkcNW-uCwi1i-yuHFLXT1MMnZKum_VJZc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBak8arGMmaeaT-ZLu6Xlf5YA7N2G6OJHLaHjluB_kM1Ro6RME-alr-LAOPXY"
         },
         {
-          "url": "https://www.14news.com/2026/12/03/guaranteed-showers-storms-severe-possible/",
-          "title": "Guaranteed showers and storms, severe possible",
-          "publisher": "WFIE | 14 News",
+          "url": "https://lasvegassun.com/news/2026/dec/04/test-your-knowledge-of-recent-news-events/",
+          "title": "Test your knowledge of recent news events",
+          "publisher": "Las Vegas Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg4pNiTPe4z-_CM1VKwsrHxiUaTy6Nyg_rc2Rm9Mon0BB1ujA6-LLoNpHBdP4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJf3oAP2MtQqkpBXL2O44kbGT5uqHd98rFLypeN1vHvzRFSf9YmjG8kXdR-YU"
         },
         {
-          "url": "https://www.fox19.com/2026/12/03/first-alert-weather-day-heavy-rain-storms-headed-tri-state-friday/",
-          "title": "First Alert Weather Day: Heavy rain, storms headed to the Tri-State Friday",
-          "publisher": "FOX19 | Cincinnati",
+          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50670472/florida-coach-cites-culture-standards-decision-dismiss-players",
+          "title": "Florida's Tammi Reiss cites 'culture,' 'standards' in decision to dismiss players",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfkj8IPNa69JHdcqqz2r33uc1S-UvB-dfknM57vXlKATCPeLx0GCvVh5YxtfY"
-        }
-      ]
-    },
-    {
-      "query": "office",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T08:40:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-tracking-box-office-jake-kasdan-dunesday-1236768603/",
-        "https://deadline.com/2026/12/box-office-jumanji-open-world-doomsday-projections-1237239674/",
-        "https://www.slashfilm.com/2333823/jumanji-open-world-director-sequel-horror-robin-williams-original-movie/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ8aahAmsS-arsc5sUEjwQUczCyVNOTY-q8xF9YC_R4HsEYGmSAvxYIS2d39I",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-tracking-box-office-jake-kasdan-dunesday-1236768603/",
-          "title": "‘Jumanji: Open World’ Tracking for $45M+ Launch as Jake Kasdan Addresses Dunesday: “We Feel Great”",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ8aahAmsS-arsc5sUEjwQUczCyVNOTY-q8xF9YC_R4HsEYGmSAvxYIS2d39I"
-        },
-        {
-          "url": "https://deadline.com/2026/12/box-office-jumanji-open-world-doomsday-projections-1237239674/",
-          "title": "Box Office: 'Jumanji: Open World' Eyes $45M+ As 'Doomsday' Heads to $300M+",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgfbDPneRbyTXC7nizKAA134ijHkwYFgqMLt902AevKLm0Jnw9qn8_SySdAcM"
-        },
-        {
-          "url": "https://www.slashfilm.com/2333823/jumanji-open-world-director-sequel-horror-robin-williams-original-movie/",
-          "title": "Jumanji: Open World Director Explains How The Sequel Honors Robin Williams' Original Movie",
-          "publisher": "SlashFilm",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdaE7s1-umevgINb9PSOpccjeFS-U3SNml8aJDjUF0a3h04b7RYhIFkVbdDgE"
-        }
-      ]
-    },
-    {
-      "query": "school",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-04T08:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html",
-        "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/",
-        "https://fortune.com/2026/12/03/kraft-heinz-ceo-ultra-processed-foods-rfk-jr/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREp2n15ZJujm4ZL9HvVUZZRYzg3yU7ADzGDND6Rlpdvjpjhm4lWgVumLmz7AU",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/02/well/eat/trump-administration-changes-school-meals.html",
-          "title": "How the Trump Administration’s Plans Could Shake Up School Meals",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREp2n15ZJujm4ZL9HvVUZZRYzg3yU7ADzGDND6Rlpdvjpjhm4lWgVumLmz7AU"
-        },
-        {
-          "url": "https://www.statnews.com/2026/12/04/school-lunch-rules-upf-definition-analysis-new-regulations-impact/",
-          "title": "Why food policy experts are side-eying Kennedy’s big ultra-processed foods announcement",
-          "publisher": "STAT",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2KbeHbgGw8ZFZFeBsEUmMszcH0SGWNZum0hw3sWS901ekUSpaZkCGpFisnTU"
-        },
-        {
-          "url": "https://fortune.com/2026/12/03/kraft-heinz-ceo-ultra-processed-foods-rfk-jr/",
-          "title": "Kraft Heinz CEO warns ultra-processed food crackdown could sweep up '70% or so of the grocery store'",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJShZICCPhnCJIQIOgEXCRZXsdgjxLVETEko7R52suIE2H9zFvze-hIg4-kIA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeBHECjorJ3gFODpu7J_XD1H3BsYPT2LFa1V83DvrasSt4dYvxGGXJhz3N0J8"
         }
       ]
     }
