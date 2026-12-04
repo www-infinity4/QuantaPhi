@@ -3,41 +3,216 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T15:30:53.590750Z",
+  "checked_at": "2026-12-04T16:01:17.626816Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "3x3",
+      "query": "japan u-17 vs colombia u-17",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T15:30:00Z",
+      "related_news_urls": [
+        "https://www.africanews.com/2026/11/28/eight-african-sides-set-for-under-17-world-cup-knockout-stage/",
+        "https://www.modernghana.com/videonews/aljazeera/1/765924",
+        "https://www.dazn.com/en-GB/news/football/watch-fifa-u-17-world-cup-round-of-32-france-senegal-colombia-free/qsufk5zh7f6w14uhhs3p2ml3t"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQki07lUYDh60pwwfbkYIaL_NHG9_HJMaWFiEzM_iYRyYfPQQZPRZYrGfkDPDI",
+      "image_credit": "Africanews",
+      "news": [
+        {
+          "url": "https://www.africanews.com/2026/11/28/eight-african-sides-set-for-under-17-world-cup-knockout-stage/",
+          "title": "Eight African sides set for Under-17 World Cup knockout stage",
+          "publisher": "Africanews",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQki07lUYDh60pwwfbkYIaL_NHG9_HJMaWFiEzM_iYRyYfPQQZPRZYrGfkDPDI"
+        },
+        {
+          "url": "https://www.modernghana.com/videonews/aljazeera/1/765924",
+          "title": "Doha Welcomes Football’s Brightest Young Talents for U-17 World Cup",
+          "publisher": "Modern Ghana",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrF-xgBLqjklAm5yARLw0pEXhPtUa3bUJe5Hmy4T1o5sFvXTx88KjxRbmiy-s"
+        },
+        {
+          "url": "https://www.dazn.com/en-GB/news/football/watch-fifa-u-17-world-cup-round-of-32-france-senegal-colombia-free/qsufk5zh7f6w14uhhs3p2ml3t",
+          "title": "Watch the FIFA U-17 World Cup: France, Senegal and Colombia in round of 16 action today",
+          "publisher": "DAZN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0bO4Mi5YRBLhaLc_7yQ1kVTqu-1yNGIBYxxS6R63TJ6poGIXqBOp0nERJxZg"
+        }
+      ]
+    },
+    {
+      "query": "panic carefully",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T15:20:00Z",
+      "related_news_urls": [
+        "https://www.firstshowing.net/2026/sam-esmail-julia-roberts-thriller-panic-carefully-teaser/",
+        "https://movieweb.com/elizabeth-olsen-joins-panic-carefully/",
+        "https://screenrant.com/panic-carefully-trailer-eddie-redmayne/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRj-2s1IzZYABQSbIZyKuP7zhhT1jbb-AEgg8x0tEPeMfSJW87wIEukq0zfNs",
+      "image_credit": "FirstShowing.net",
+      "news": [
+        {
+          "url": "https://www.firstshowing.net/2026/sam-esmail-julia-roberts-thriller-panic-carefully-teaser/",
+          "title": "Sam Esmail & Julia Roberts' Apocalyptic Thriller 'Panic Carefully' Teaser",
+          "publisher": "FirstShowing.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRj-2s1IzZYABQSbIZyKuP7zhhT1jbb-AEgg8x0tEPeMfSJW87wIEukq0zfNs"
+        },
+        {
+          "url": "https://movieweb.com/elizabeth-olsen-joins-panic-carefully/",
+          "title": "Elizabeth Olsen Joins Julia Roberts in New 'Mindhunter'-Esque Thriller From Netflix Smash Hit Director",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCrVLGiTbmFZ_sW5Qhb_A63SfwxFNPw0DQM97o_lkLyT4SOpXPl1qcuA7wRbQ"
+        },
+        {
+          "url": "https://screenrant.com/panic-carefully-trailer-eddie-redmayne/",
+          "title": "Eddie Redmayne’s Very R-Rated Mr. Robot Replacement Officially Unveiled In First Panic Carefully Look",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBBnA7LONqTfDxS9xvcHqUvaCm9DjOLNIZ70md9XkqSCHj6Rd86CctanYHFcg"
+        }
+      ]
+    },
+    {
+      "query": "high potential - season 3",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T15:20:00Z",
+      "related_news_urls": [
+        "https://people.com/all-about-high-potential-season-3-12324683",
+        "https://www.tvinsider.com/gallery/high-potential-season-3-trailer-photos-cast-morgan-karadec/",
+        "https://bleedingcool.com/tv/high-potential-absolute-batman-vought-rising-bctv-daily-dispatch/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv3ff5WExO-HMTcqSRs3_BkW7cqbEMl0XED8gmNXu8EF41Z7wxQDblsk_FuXE",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/all-about-high-potential-season-3-12324683",
+          "title": "When Does ‘High Potential’ Season 3 Premiere? All About the Hit Show’s Next Installment",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv3ff5WExO-HMTcqSRs3_BkW7cqbEMl0XED8gmNXu8EF41Z7wxQDblsk_FuXE"
+        },
+        {
+          "url": "https://www.tvinsider.com/gallery/high-potential-season-3-trailer-photos-cast-morgan-karadec/",
+          "title": "'High Potential' Season 3 Trailer & Photos: Morgan & Karadec Get Back to Work — Who's Missing?",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6jLzCSAydOB6-3oXYH3j56FjFYQPRoa3SFXiqSuoaGlvO6JNXOQrgosHIyRA"
+        },
+        {
+          "url": "https://bleedingcool.com/tv/high-potential-absolute-batman-vought-rising-bctv-daily-dispatch/",
+          "title": "High Potential, Absolute Batman & \"Vought Rising\": BCTV Daily Dispatch",
+          "publisher": "Bleeding Cool News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxRRfAjFataArFHPw9O85Upi_0fdlRm62Om3XKyifR6-JrWPtvNx-NaghrWvE"
+        }
+      ]
+    },
+    {
+      "query": "big 12 championship",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T15:20:00Z",
+      "related_news_urls": [
+        "https://sports.ksl.com/ncaa/utah/utah-football-big-12-tech/579378",
+        "https://sports.yahoo.com/college-football/articles/channel-texas-tech-vs-utah-140034552.html",
+        "https://247sports.com/college/utah/article/johnathan-hall-utah-utes-football-vs-texas-tech-football-big-12-title-game-293684316/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX4KGadZEHEJyqZGjTU7hCimUogz43eqJ29lnzuLkO34qMpTl8O94apVdF6qE",
+      "image_credit": "KSL Sports",
+      "news": [
+        {
+          "url": "https://sports.ksl.com/ncaa/utah/utah-football-big-12-tech/579378",
+          "title": "No. 2 Utah football vs No. 9 Texas Tech: Big 12 Championship preview, score prediction",
+          "publisher": "KSL Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX4KGadZEHEJyqZGjTU7hCimUogz43eqJ29lnzuLkO34qMpTl8O94apVdF6qE"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/channel-texas-tech-vs-utah-140034552.html",
+          "title": "What channel is Texas Tech vs Utah on? Big 12 title TV schedule Friday",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt_-ixIHk1ye5OKOEkaIbQqYRjg1KjiqY0evSQStbWcXLG5KkZhvedOdF8nwM"
+        },
+        {
+          "url": "https://247sports.com/college/utah/article/johnathan-hall-utah-utes-football-vs-texas-tech-football-big-12-title-game-293684316/",
+          "title": "Johnathan Hall Talks Big 12 Title Game ahead of Utah vs Texas Tech",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrx8cD9pi0DMrV8qG-Awzouoq59CpwiJehCjFhafg2PRO9yqvtg_SXGigbA8w"
+        }
+      ]
+    },
+    {
+      "query": "chip kelly",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T15:10:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25541225-chip-kelly-reportedly-linked-oregon-oc-job-dan-lannings-coaching-staff",
+        "https://www.cbssports.com/college-football/news/chip-kelly-oregon-offensive-coordinator-hire-candidate/",
+        "https://sports.yahoo.com/college-football/articles/lsu-oc-charlie-weis-jr-152602496.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyzLZ7eoPozuFQv73nH-JiYsFXuBzyZXC7Eel2hr1KapsctBC3qyGqTOUAdP8",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25541225-chip-kelly-reportedly-linked-oregon-oc-job-dan-lannings-coaching-staff",
+          "title": "Chip Kelly Reportedly Linked to Oregon OC Job on Dan Lanning's Coaching Staff",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyzLZ7eoPozuFQv73nH-JiYsFXuBzyZXC7Eel2hr1KapsctBC3qyGqTOUAdP8"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/chip-kelly-oregon-offensive-coordinator-hire-candidate/",
+          "title": "Chip Kelly emerging as candidate for Oregon offensive coordinator opening as Ducks narrow search",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_bhpDBx5ORdkjcqKfSFUMlWBxJqmfAkZOzJWytg3jawQ0LhB6dLfqgLIw9E4"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/lsu-oc-charlie-weis-jr-152602496.html",
+          "title": "LSU OC Charlie Weis Jr. Emerges as a Top Target for FAU’s Head Coaching Vacancy",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzyr8lNT5tgY87Xh3wLIhynfe7rHKuJGR-HyMkk3BNFAIkMJtc8Ky46kuk4YE"
+        }
+      ]
+    },
+    {
+      "query": "zira vs sabah",
       "approx_searches": "200+",
       "published_at": "2026-12-04T15:10:00Z",
       "related_news_urls": [
-        "https://sportnewsafrica.com/en/alerts/algeria-3x3-men-win-women-fall-short/",
-        "https://ghanasoccernet.com/fiba-3x3-africa-cup-2026-the-years-premier-continental-tournament-kicks-off-in-madagascar",
-        "https://thenationonlineng.net/nigeria-draw-kenya-as-3x3-africa-cup-tips-off-in-madagascar/"
+        "https://www.azernews.az/sports/268638.html",
+        "https://operativmm.az/en/post/zira-to-host-sabah-in-misli-premier-leagues-14th-round/90300",
+        "https://www.idman.biz/en/news/azerbaijan-championship/170014"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5yudP63GM8bSsj51dVIgJIWDHH10tB-O__NSt-N-uDw2pfYb_nC8t7r28b-w",
-      "image_credit": "Sport News Africa",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS7Rg7YdYoWgwPPB3S_P2EX4iglIxlgmgXS0P6SEFIc9SBbSI4xVu3kNY3_QA",
+      "image_credit": "AzerNews",
       "news": [
         {
-          "url": "https://sportnewsafrica.com/en/alerts/algeria-3x3-men-win-women-fall-short/",
-          "title": "Algeria 3x3: men win, women beaten · SNA",
-          "publisher": "Sport News Africa",
+          "url": "https://www.azernews.az/sports/268638.html",
+          "title": "Zira and Sabah set for Azerbaijan Premier League clash",
+          "publisher": "AzerNews",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5yudP63GM8bSsj51dVIgJIWDHH10tB-O__NSt-N-uDw2pfYb_nC8t7r28b-w"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS7Rg7YdYoWgwPPB3S_P2EX4iglIxlgmgXS0P6SEFIc9SBbSI4xVu3kNY3_QA"
         },
         {
-          "url": "https://ghanasoccernet.com/fiba-3x3-africa-cup-2026-the-years-premier-continental-tournament-kicks-off-in-madagascar",
-          "title": "FIBA 3x3 Africa Cup 2026: The year’s premier continental tournament kicks off in Madagascar",
-          "publisher": "GhanaSoccernet",
+          "url": "https://operativmm.az/en/post/zira-to-host-sabah-in-misli-premier-leagues-14th-round/90300",
+          "title": "Zira to host Sabah in Misli Premier League’s 14th round",
+          "publisher": "Operativ Məlumat Mərkəzi",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn0FJldUXIzyio083z3OpH2HxaQw4HKhYsc_SII4jrpZYiXeM8pfze4OwoC8I"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpTu7WJ-9ds-qAjlR_aEQSqPG70P4_igjFKwfad1dW3npiwRovVf2gBQICBUw"
         },
         {
-          "url": "https://thenationonlineng.net/nigeria-draw-kenya-as-3x3-africa-cup-tips-off-in-madagascar/",
-          "title": "Nigeria draw Kenya as 3×3 Africa Cup tips off in Madagascar",
-          "publisher": "The Nation Newspaper",
+          "url": "https://www.idman.biz/en/news/azerbaijan-championship/170014",
+          "title": "Azerbaijan Premier League: Zira seek revenge against Sabah, Neftchi visit Shafa at renovated stadium",
+          "publisher": "İdman.Biz",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFe_ocr95tG6j6ajK-ZrNrT77m_nOLT2R4pt4JKvANaH8TdznTcGrc3GDcJLM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTESzLV9UbndM-eOfuXj2BxPTOrWkHaehSWvQ4rm8nnTgwnuRrJTMdPSWPKSco"
         }
       ]
     },
@@ -47,7 +222,7 @@
       "published_at": "2026-12-04T15:10:00Z",
       "related_news_urls": [
         "https://www.azfamily.com/2026/12/03/trump-expected-tsmc-groundbreaking-latest-arizona-expansion/",
-        "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+        "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06",
         "https://www.azcentral.com/story/news/politics/arizona/2026/12/04/trump-groundbreaking-tsmc-phoenix/93024628007/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9WrckmGwpcNUBQtApIlCUM3taQoIpfid9pwAVzZW63u9vX-4cocR9OqUBR6U",
@@ -61,11 +236,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9WrckmGwpcNUBQtApIlCUM3taQoIpfid9pwAVzZW63u9vX-4cocR9OqUBR6U"
         },
         {
-          "url": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
-          "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
-          "publisher": "The New York Times",
+          "url": "https://apnews.com/article/trump-tsmc-arizona-jensen-huang-nvidia-66ca03be56e2b6c5606e1bb82b4d3b06",
+          "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAhTQrrD1Y129q_8aGSKhnsKUm4wJPp2aM5-hugJAq2x1LnC-mQREM53QWzw4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6kiM8Hk6WDhcNQW9qw0kJvaFyDAFuXt6x_nevnBBlAQ-5Ag8Z9uYIZOm5x8Q"
         },
         {
           "url": "https://www.azcentral.com/story/news/politics/arizona/2026/12/04/trump-groundbreaking-tsmc-phoenix/93024628007/",
@@ -82,8 +257,8 @@
       "published_at": "2026-12-04T14:50:00Z",
       "related_news_urls": [
         "https://www.espn.com/nfl/story/_/id/50678946/qb-murray-understands-vikings-decision-bring-back-cousins",
-        "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/",
-        "https://www.nfl.com/news/kyler-murray-injury-reason-vikings-trade-kirk-cousins"
+        "https://www.nfl.com/news/kyler-murray-injury-reason-vikings-trade-kirk-cousins",
+        "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe41Zr6RXfdL1RbSBPt37wlabQRDMK19s03cndsgDBf25cAbySixiQPWXPSZY",
       "image_credit": "ESPN",
@@ -96,24 +271,24 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe41Zr6RXfdL1RbSBPt37wlabQRDMK19s03cndsgDBf25cAbySixiQPWXPSZY"
         },
         {
-          "url": "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/",
-          "title": "Kyler Murray breaks silence on Vikings' trade for Kirk Cousins",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-RDm8vlHCQrTrY2t-vS5JOULU-ITUw7iBc7iar56Noe7TZpFPwHViSIkpuaA"
-        },
-        {
           "url": "https://www.nfl.com/news/kyler-murray-injury-reason-vikings-trade-kirk-cousins",
           "title": "Kyler Murray says injury, not performance, was reason Vikings traded for Kirk Cousins",
           "publisher": "NFL.com",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_JY0UlTHy2SFGD9hoWyRaR1zkhhXzjlPUgr02UXijeGnQ1Zl8mB3yrvgt4UQ"
+        },
+        {
+          "url": "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/",
+          "title": "Kyler Murray breaks silence on Vikings' trade for Kirk Cousins",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-RDm8vlHCQrTrY2t-vS5JOULU-ITUw7iBc7iar56Noe7TZpFPwHViSIkpuaA"
         }
       ]
     },
     {
       "query": "al-ahli vs al-faisaly",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T14:50:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cq2e8mgmvnnet",
@@ -147,212 +322,37 @@
       ]
     },
     {
-      "query": "computer security",
-      "approx_searches": "1000+",
+      "query": "harry hamlin",
+      "approx_searches": "2000+",
       "published_at": "2026-12-04T14:20:00Z",
       "related_news_urls": [
-        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know",
-        "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html"
+        "https://www.today.com/video/lisa-rinna-talks-return-to-broadway-in-it-s-a-wonderful-life-274656837597",
+        "https://www.nytimes.com/2026/12/02/theater/harry-hamlin-lisa-rinna-a-wonderful-life-broadway.html",
+        "https://www.virginislandsdailynews.com/broadway-rinna-hamlin-7/image_a5ed6859-776c-4114-b0dc-256f538ed60b.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk",
-      "image_credit": "National Security Agency (NSA) (.gov)",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHiDJia0YImZXT7FOrGid4xT01hmTXL2dJaYJK559Xp90UvvMeaMvhnwIvdZU",
+      "image_credit": "TODAY.com",
       "news": [
         {
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
-          "publisher": "National Security Agency (NSA) (.gov)",
+          "url": "https://www.today.com/video/lisa-rinna-talks-return-to-broadway-in-it-s-a-wonderful-life-274656837597",
+          "title": "Lisa Rinna on Returning to Broadway With Husband Harry Hamlin",
+          "publisher": "TODAY.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHiDJia0YImZXT7FOrGid4xT01hmTXL2dJaYJK559Xp90UvvMeaMvhnwIvdZU"
         },
         {
-          "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know",
-          "title": "Tech giants sound alarm over encryption tech: What you need to know",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBOLLnc9JGBK4GoK5GVCsutl_y29N1SIaIC7TUG9DQ0ykPreAdcRGluFQ3v2M"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
-          "title": "Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns",
+          "url": "https://www.nytimes.com/2026/12/02/theater/harry-hamlin-lisa-rinna-a-wonderful-life-broadway.html",
+          "title": "Lisa Rinna and Harry Hamlin’s Secret to a ‘Wonderful Life’",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIK-rqGYi-GRgfCqjVzO0-rK8x4tjNX4QK5Q6vpSluRn9dSP5dePnyQoxLH8"
-        }
-      ]
-    },
-    {
-      "query": "gabe harris",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T14:00:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/georgia/article/georgia-defensive-end-gabe-harris-arrested-on-driving-charges-including-dui-speeding-293866778/",
-        "https://www.cbssports.com/college-football/news/georgia-edge-gabe-harris-arrest-dui-speeding-charges/",
-        "https://www.si.com/college/georgia/georgia-football-defender-gabe-harris-arrested-on-driving-charges-what-is-harris-status-for-sec-championship-01m90qbqspfj"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5zeSLhZIk-2yhJ7B93BtKBFpm0reM35dvRiy6jsfhDa6nWOe3aWwmBrAP8jI",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/georgia/article/georgia-defensive-end-gabe-harris-arrested-on-driving-charges-including-dui-speeding-293866778/",
-          "title": "Georgia defensive end Gabe Harris arrested on driving charges including DUI, speeding",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5zeSLhZIk-2yhJ7B93BtKBFpm0reM35dvRiy6jsfhDa6nWOe3aWwmBrAP8jI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiT3VXtVwyoipiNGfFRsGBqOAb1K-2VTd3X1Mcq99T2tOwrHkB7tZ3QbVRe80"
         },
         {
-          "url": "https://www.cbssports.com/college-football/news/georgia-edge-gabe-harris-arrest-dui-speeding-charges/",
-          "title": "Georgia EDGE Gabe Harris facing DUI, speeding charges after Nov. 23 arrest",
-          "publisher": "CBS Sports",
+          "url": "https://www.virginislandsdailynews.com/broadway-rinna-hamlin-7/image_a5ed6859-776c-4114-b0dc-256f538ed60b.html",
+          "title": "BROADWAY RINNA HAMLIN 7",
+          "publisher": "The Virgin Islands Daily News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRj4i-9-LXg1n_71zE73Osj8Y0N7Pf6bCsfNapgYYwFo_-zrpjh0E_7dy7elCM"
-        },
-        {
-          "url": "https://www.si.com/college/georgia/georgia-football-defender-gabe-harris-arrested-on-driving-charges-what-is-harris-status-for-sec-championship-01m90qbqspfj",
-          "title": "Georgia Football Defender Gabe Harris Arrested on Driving Charges | What is Harris' Status for SEC Championship?",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFeTogehbb3R5QkIlZ05KS5wQOQklgkq3rgsnJ6OgXGxI7VlFBZ8UVpw53eXk"
-        }
-      ]
-    },
-    {
-      "query": "all i want for christmas is you",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T14:00:00Z",
-      "related_news_urls": [
-        "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-5th-2026/",
-        "https://www.insideradio.com/free/traditional-christmas-music-gains-popularity/article_c5f45849-b6cc-45b4-8129-90af9aca09b0.html",
-        "https://stupiddope.com/2026/12/mariah-carey-extends-holiday-100-record-to-72-weeks-at-no-1-with-all-i-want-for-christmas-is-you/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFbgGOJ1LNUrbM-y8kc7lX2lKyHIR2tVVttQqTqiO-oVi3qQ2VMz6YQeuWj1E",
-      "image_credit": "Billboard",
-      "news": [
-        {
-          "url": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-for-december-5th-2026/",
-          "title": "Billboard Hot 100 Top 10 Countdown For December 5th, 2026",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFbgGOJ1LNUrbM-y8kc7lX2lKyHIR2tVVttQqTqiO-oVi3qQ2VMz6YQeuWj1E"
-        },
-        {
-          "url": "https://www.insideradio.com/free/traditional-christmas-music-gains-popularity/article_c5f45849-b6cc-45b4-8129-90af9aca09b0.html",
-          "title": "Traditional Christmas Music Gains Popularity.",
-          "publisher": "Insideradio.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm2B_I6V3fGLue-rHD7FNHwcFmWfJNoIPYbSdI7qmYdOjd7a1VNkzbVwPvbdk"
-        },
-        {
-          "url": "https://stupiddope.com/2026/12/mariah-carey-extends-holiday-100-record-to-72-weeks-at-no-1-with-all-i-want-for-christmas-is-you/",
-          "title": "Mariah Carey Extends Holiday 100 Record to 72 Weeks at No. 1 With All I Want for Christmas Is You",
-          "publisher": "stupidDOPE",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLadqUIIduY9hPk4DDFs6dJlG--SLMB_tyeT0vFb5nUvojwtGVgI-zE2MYy18"
-        }
-      ]
-    },
-    {
-      "query": "wake forest football playoff season",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T13:40:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/04/sport/wake-forest-acc-championship",
-        "https://www.espn.com/college-football/story/_/page/gamedaykickoff120326/championship-week-top-games-preview-2026",
-        "https://247sports.com/college/miami/article/miami-hurricanes-vs-wake-forest-then-and-now-what-miamis-september-win-over-wake-forest-tells-us-about-the-acc-championship-rematch-293819800/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMyBlC9l2zt4GFsXFW_Hinz3vED-VRjeN76IClSVxuBILcQfJahpP12TrG0Y",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/04/sport/wake-forest-acc-championship",
-          "title": "The smallest school in major college football is on the verge of the biggest season in its history",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTMyBlC9l2zt4GFsXFW_Hinz3vED-VRjeN76IClSVxuBILcQfJahpP12TrG0Y"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/page/gamedaykickoff120326/championship-week-top-games-preview-2026",
-          "title": "Game Day Kickoff: Wake Forest is a true Cinderella",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzKikwyGn6b6CQEO6ovoaFGe3M0UN0gg1ejEZIM4RU8yE0DxHUYTixJGJsFl0"
-        },
-        {
-          "url": "https://247sports.com/college/miami/article/miami-hurricanes-vs-wake-forest-then-and-now-what-miamis-september-win-over-wake-forest-tells-us-about-the-acc-championship-rematch-293819800/",
-          "title": "Then and Now: What Miami's September win over Wake Forest tells us about the ACC Championship rematch",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjLQ3p7NGMXue-I3MnjGhnR1mP6bthVshjEUtYcsW7od-gvL0nD2hAsazzA-c"
-        }
-      ]
-    },
-    {
-      "query": "class",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T13:40:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/ohio-state/longformarticle/handing-out-superlatives-for-ohio-state-football-2027-recruiting-class-293828931/",
-        "https://sports.yahoo.com/college-football/articles/ohio-state-recruiting-classes-ranking-140128365.html",
-        "https://www.dispatch.com/story/sports/college/football/2026/12/03/ohio-state-football-2027-signing-day-5-things-we-learned-about-class-osu-buckeyes/93068322007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrsvkZcXP9lOLsnPA5llLJxfyFkkJID-0cKsMa9vSo5Z6vNrf5fRkVk_yxZCw",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/ohio-state/longformarticle/handing-out-superlatives-for-ohio-state-football-2027-recruiting-class-293828931/",
-          "title": "Handing out superlatives for Ohio State's 2027 recruiting class",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrsvkZcXP9lOLsnPA5llLJxfyFkkJID-0cKsMa9vSo5Z6vNrf5fRkVk_yxZCw"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/ohio-state-recruiting-classes-ranking-140128365.html",
-          "title": "Ohio State recruiting classes: Ranking the 10 best ever",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlKiYOZMUsFeNuT8Ju2AKQJSMa-e9GtD49FwbGvCEPNsT29YjuIAQm3teN3QM"
-        },
-        {
-          "url": "https://www.dispatch.com/story/sports/college/football/2026/12/03/ohio-state-football-2027-signing-day-5-things-we-learned-about-class-osu-buckeyes/93068322007/",
-          "title": "5 things we learned about Ohio State football’s 2027 signing class",
-          "publisher": "The Columbus Dispatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSgM7reBy-trWWT-RCJ_WkxJbk5QqEF_CvwUkXfcZZJewPG5bbfsbCyVIg-ws"
-        }
-      ]
-    },
-    {
-      "query": "shelter in place minneapolis",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T13:30:00Z",
-      "related_news_urls": [
-        "https://www.fox9.com/live-blog/news/live-updates-off-duty-officer-shot-shelter-in-place-alert-minneapolis",
-        "https://bringmethenews.com/minnesota-news/major-police-response-shelter-in-place-issued-amid-imminent-threat-in-south-minneapolis",
-        "https://kstp.com/kstp-news/top-news/large-emergency-response-prompts-shelter-in-place-in-south-minneapolis/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZXJFwhRUlw12Mk9t80Bntblp3a_-Opy7mo2UxmPCVZ6PNm7Ih2FJ72KKjJTY",
-      "image_credit": "FOX 9 Minneapolis-St. Paul",
-      "news": [
-        {
-          "url": "https://www.fox9.com/live-blog/news/live-updates-off-duty-officer-shot-shelter-in-place-alert-minneapolis",
-          "title": "Live updates: Off-duty officer shot in south Minneapolis, shelter-in-place issued",
-          "publisher": "FOX 9 Minneapolis-St. Paul",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZXJFwhRUlw12Mk9t80Bntblp3a_-Opy7mo2UxmPCVZ6PNm7Ih2FJ72KKjJTY"
-        },
-        {
-          "url": "https://bringmethenews.com/minnesota-news/major-police-response-shelter-in-place-issued-amid-imminent-threat-in-south-minneapolis",
-          "title": "Major police response, shelter-in-place issued amid ‘imminent threat’ in south Minneapolis",
-          "publisher": "Bring Me The News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYjX5JEtxDh87bO92FBfjSvWR3SkAne9CPdckyBHsfmUkt9Jzl-J1lS4To1jo"
-        },
-        {
-          "url": "https://kstp.com/kstp-news/top-news/large-emergency-response-prompts-shelter-in-place-in-south-minneapolis/",
-          "title": "Large emergency response prompts shelter-in-place in south Minneapolis",
-          "publisher": "5 EYEWITNESS NEWS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdThh7lyu4UTWLE599_FyD-MBIxOwa3kh9IKYufxNtj35ayo4lHd9XGknidrs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWaGEODd9gY7HZN7-xlLzgMWgHaTA-KMOLR0yQ1j3ZXkC_8JH_MD6D8vIgb-4"
         }
       ]
     }
