@@ -16,14 +16,16 @@ ROOT=deployment.ROOT
 BASELINES={
     "unified-wallet":("f14e0f7a-75ff-4135-a299-b7b1f4cef0ae",{"b7898d97-4f94-4cad-8a21-efe1beb5a94f":95,"eb7a038a-daa3-4e1f-94c9-d271c7f51c0e":5}),
     "infinity-brain-clock":("0ced862b-7f99-4b57-80b5-bf847f8e6280",{"cfedca71-b704-429d-8c00-0f0075022454":100}),
-    "bubbles-tools":("83468956-8d3b-41f9-a715-b9663e27b169",{"455d69bf-2c23-4a1b-894d-4158e85a4dcf":100}),
+    "bubbles-tools":("f0fd3319-d165-45bb-aee9-98b1acdfa724",{"1c6b1b27-5426-4613-8117-82b86560ec65":100}),
 }
-TARGETS={"unified-wallet":"9888741d-2c80-47e8-9a75-b800abf2f90e","infinity-brain-clock":"39f66f61-3972-4f3b-9b38-f173ae995a36"}
+TARGETS={"unified-wallet":"9888741d-2c80-47e8-9a75-b800abf2f90e","infinity-brain-clock":"af93e0fd-2c06-43a8-97c7-e9d3150c75dd"}
 SOURCE={
     "unified-wallet":"3f0a1bcd8f9205059de94f23a9b70e75d1eca8ff",
-    "infinity-brain-clock":"39f2f2b587024a307955298bb44fd123712cfb1f",
-    "bubbles-tools":"51abde18596f53137678de7e838c0aea0e2a3a82",
+    "infinity-brain-clock":"79d6865d1f04bd3d7d19578f4c2ea265077429bc",
+    "bubbles-tools":"79d6865d1f04bd3d7d19578f4c2ea265077429bc",
 }
+STAGE_RUN=47253910966
+GATEWAY_RUN=47253910935
 FLAG={"name":"BUBBLE_BITS_ENABLED","type":"plain_text","text":"1"}
 def require(condition,message):
     if not condition:
@@ -59,6 +61,11 @@ def check_runtime(old,new):
         require(a["script"].get(k)==b["script"].get(k),"Worker handler mismatch")
 def gh(path):
     return json.loads(subprocess.check_output(["gh","api","repos/www-infinity4/QuantaPhi/"+path],cwd=ROOT,text=True))
+def check_workflow_run(run,run_id,sha,path):
+    require(run.get("id")==run_id and run.get("head_sha")==sha
+        and run.get("head_branch")=="main" and run.get("event")=="push"
+        and run.get("status")=="completed" and run.get("conclusion")=="success"
+        and run.get("path")==path,"Exact successful main workflow receipt missing or mismatched")
 def check_stage_receipt(receipt):
     require(receipt.get("stageVersionVerified") is True and receipt.get("productionUnchanged") is True
         and receipt.get("stageUploadAttempted") is True and receipt.get("canaryPromoted") is False
@@ -69,19 +76,20 @@ def check_stage_receipt(receipt):
         "Exact verified Brain staging artifact missing or mismatched")
 def source_checks():
     for number,head,merge in [
-        (2201,SOURCE["unified-wallet"],SOURCE["bubbles-tools"]),
-        (2210,"bafbca987e79a78edca619d56f313992d1ce5844",SOURCE["infinity-brain-clock"])
+        (2201,SOURCE["unified-wallet"],"51abde18596f53137678de7e838c0aea0e2a3a82"),
+        (2210,"bafbca987e79a78edca619d56f313992d1ce5844","39f2f2b587024a307955298bb44fd123712cfb1f"),
+        (2222,"f2c248f375e60717ff30ad38844339697e985877",SOURCE["infinity-brain-clock"])
     ]:
         p=gh("pulls/"+str(number))
         require(p.get("merged") is True and p["head"]["sha"]==head and p["merge_commit_sha"]==merge,"Reviewed source mismatch")
         checks=gh("commits/"+head+"/check-runs?per_page=100")
         runs=checks.get("check_runs",[])
         require(runs and checks.get("total_count")==len(runs) and all(r.get("head_sha")==head and r.get("status")=="completed" and r.get("conclusion") in ("success","neutral","skipped") for r in runs),"Reviewed source CI incomplete")
-    run=gh("actions/runs/47050778355")
-    require(run.get("head_sha")==SOURCE["infinity-brain-clock"] and run.get("conclusion")=="success","Brain staging receipt missing")
+    check_workflow_run(gh("actions/runs/"+str(STAGE_RUN)),STAGE_RUN,SOURCE["infinity-brain-clock"],".github/workflows/brain-clock-stage-verified.yml")
+    check_workflow_run(gh("actions/runs/"+str(GATEWAY_RUN)),GATEWAY_RUN,SOURCE["bubbles-tools"],".github/workflows/deploy-bubbles-semantic-tools.yml")
     import tempfile
     with tempfile.TemporaryDirectory(prefix="wallet-stage-receipt-") as tmp:
-        subprocess.run(["gh","run","download","47050778355","--repo","www-infinity4/QuantaPhi","--name","brain-clock-staging-verification","--dir",tmp],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
+        subprocess.run(["gh","run","download",str(STAGE_RUN),"--repo","www-infinity4/QuantaPhi","--name","brain-clock-staging-verification","--dir",tmp],cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
         receipt=Path(tmp)/"brain-clock-staged-version.json"
         require(receipt.is_file() and receipt.stat().st_size<65536,"Exact staging artifact missing")
         check_stage_receipt(json.loads(receipt.read_text()))
@@ -96,6 +104,38 @@ def source_checks():
     source=(ROOT/path).read_bytes()
     require(b"data-control-phi-wallet-gits" in source and b"data-control-phi-wallet-bubble-bits" in source,"Homepage wallet reader not merged")
     deployment.verify_public_asset(path,source,b"data-control-phi-wallet-bubble-bits")
+
+def verify_owner_account(bindings):
+    identity=bindings["IDENTITY_DB"]
+    dbid=identity.get("database_id",identity.get("id"))
+    owner=bindings["PRODUCTION_OWNER_ACCOUNT_ID"].get("text")
+    require(bool(dbid) and bool(owner),"Identity database or original owner mapping unavailable")
+    try:
+        result=api("/accounts/"+deployment.ACCOUNT+"/d1/database/"+dbid+"/query","POST",{"sql":"SELECT id FROM accounts WHERE id=?1","params":[owner]})
+    except RuntimeError as error:
+        if "Cloudflare HTTP 403" in str(error):
+            raise RuntimeError("Release credential needs D1 Read on the existing identity database; owner verification failed and no promotion was attempted") from None
+        raise
+    rows=result[0].get("results",[]) if result else []
+    require(len(rows)==1 and rows[0].get("id")==owner,"Existing owner account unavailable")
+
+def verify_wallet_storage(bindings):
+    db=bindings["DB"]
+    dbid=db.get("database_id",db.get("id"))
+    require(bool(dbid),"Existing wallet database unavailable")
+    tables=("bubble_bit_credits","customer_bit_operations","gits_commit_credits","gits_source_blobs","gits_credit_retry")
+    triggers=tuple(name+"_no_"+action for name in tables[:4] for action in ("update","delete"))
+    # Constant table names, bounded reads; no schema creation or balance import.
+    sql="SELECT (SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name IN ("+",".join("'"+name+"'" for name in tables)+")) AS required_tables,"
+    sql+="(SELECT COUNT(*) FROM sqlite_master WHERE type='trigger' AND name IN ("+",".join("'"+name+"'" for name in triggers)+")) AS immutable_triggers,"
+    sql+=",".join("EXISTS(SELECT 1 FROM "+name+" LIMIT 1) AS ledger_"+str(i) for i,name in enumerate(tables))
+    try:
+        result=api("/accounts/"+deployment.ACCOUNT+"/d1/database/"+dbid+"/query","POST",{"sql":sql})
+    except RuntimeError as error:
+        raise RuntimeError("Wallet settlement storage read failed; no promotion was attempted ("+str(error)+")") from None
+    rows=result[0].get("results",[]) if result else []
+    require(len(rows)==1 and rows[0].get("required_tables")==5 and rows[0].get("immutable_triggers")==8
+        and all(rows[0].get("ledger_"+str(i)) in (0,1) for i in range(5)),"Existing settlement schema or immutability triggers unavailable")
 
 def preflight():
     source_checks()
@@ -127,11 +167,8 @@ def preflight():
     check_bindings(binding_map(original_gateway),gb,{})
     check_runtime(original_gateway,gateway)
     require(gb.get("BUBBLE_BITS_ENABLED")==FLAG and gb.get("CUSTOMER_BIT_SECRET",{}).get("type")=="secret_text","Customer issuer unavailable")
-    identity=wb["IDENTITY_DB"]
-    dbid=identity.get("database_id",identity.get("id"))
-    require(bool(dbid),"Identity database unavailable")
-    result=api("/accounts/"+deployment.ACCOUNT+"/d1/database/"+dbid+"/query","POST",{"sql":"SELECT id FROM accounts WHERE id=?1","params":[wb["PRODUCTION_OWNER_ACCOUNT_ID"]["text"]]})
-    require(bool(result and result[0].get("results")),"Existing owner account unavailable")
+    verify_owner_account(wb)
+    verify_wallet_storage(wb)
     health("bubbles-tools")
     print("PREFLIGHT PASSED: pinned candidates, source, live browser bytes, preserved bindings and owner identity; signing-key equality and authenticated crediting still require live acceptance.")
     return before
@@ -174,7 +211,7 @@ def promote(before):
 def main(action):
     require(action in ("PREFLIGHT","ACTIVATE"),"Unsupported settlement action")
     if action=="ACTIVATE":
-        require(os.environ.get("GITHUB_ACTIONS")=="true" and os.environ.get("GITHUB_REF")=="refs/heads/main" and os.environ.get("SETTLEMENT_EXCLUSIVITY")=="EXCLUSIVE","Release requires exclusive operator confirmation in main workflow")
+        require(os.environ.get("GITHUB_ACTIONS")=="true" and os.environ.get("GITHUB_REF")=="refs/heads/main" and os.environ.get("GITHUB_EVENT_NAME")=="workflow_dispatch" and os.environ.get("SETTLEMENT_EXCLUSIVITY")=="EXCLUSIVE","Release requires exclusive operator confirmation in a manually dispatched main workflow")
     before=preflight()
     if action=="ACTIVATE":
         promote(before)
