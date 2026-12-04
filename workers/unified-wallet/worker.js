@@ -1,6 +1,7 @@
 import {maskedWalletId} from './value-privacy.mjs';
 import {payBotWork} from './bot-work-credit.mjs';
 import {creditBubbleBit,readBubbleBits} from './bubble-bit-credit.mjs';
+import {readGitAsset,readGptCoinAsset,importGptCoin} from './engineering-assets.mjs';
 import {readProductionGits,syncProductionCredits} from './production-credit.mjs';
 import {redeemParticipationVoucher} from './customer-bit-credit.mjs';
 import {globalUserIdentity} from './device-number-core.mjs';
@@ -37,18 +38,24 @@ async function musicState(env,userId){
 async function state(env,account){
   const [wallet,quant,music,tokens,events]=await Promise.all([ensureState(env,account.id),quantState(env,account.id),musicState(env,account.id),env.DB.prepare('SELECT token_id,token_type,source,data_json,provenance_hash,created_at FROM unified_token_records WHERE user_id=?1 ORDER BY created_at DESC LIMIT 500').bind(account.id).all(),env.DB.prepare('SELECT event_id,asset_code,event_type,amount,balance_after,reference_id,metadata_json,created_at FROM unified_wallet_events WHERE user_id=?1 ORDER BY created_at DESC LIMIT 500').bind(account.id).all()]);
   const musicBalance=Math.max(Number(wallet.music_quant_balance||0),music);
-
-const bubbleBits=await readBubbleBits(env,account.id);
-const gits=await readProductionGits(env,account.id);
-
-bubbleBits.maskedWalletId = env.WALLET_MASK_SECRET
-    ? await maskedWalletId(
-        account.id,
-        env.WALLET_MASK_SECRET
-      ).catch(() => null)
+  const [git,bubbleBits,gptCoin,gits]=await Promise.all([
+    readGitAsset(env,quant.walletId),
+    readBubbleBits(env,account.id),
+    readGptCoinAsset(env,account.id),
+    readProductionGits(env,account.id)
+  ]);
+  const workAssets={GIT:git,BUBBLE_BIT:bubbleBits,GPT_COIN:gptCoin};
+  const workBalances=Object.fromEntries(Object.entries(workAssets)
+    .filter(([,asset])=>asset.available===true&&Number.isSafeInteger(asset.credited))
+    .map(([asset,record])=>[asset,record.credited]));
+  bubbleBits.maskedWalletId=env.WALLET_MASK_SECRET
+    ? await maskedWalletId(account.id,env.WALLET_MASK_SECRET).catch(()=>null)
     : null;
-
-  return {ok:true,user:{id:account.id,username:account.username,globalIdentity:await globalUserIdentity(account.id)},bubbleBits,gits,balances:{...(bubbleBits.available?{BUBBLE_BIT:bubbleBits.credited}:{}),...(gits.available?{GITS:gits.balance}:{}),STARCOIN:Number(account.star_coins||0)+Number(account.pending_share_credits||0)/10,QUANT:quant.balance,MUSIC_QUANT:musicBalance,INFINITY:Number(wallet.infinity_balance||0)},tokens:tokens.results.map(x=>({...x,data:JSON.parse(x.data_json)})),history:events.results.map(x=>({...x,metadata:JSON.parse(x.metadata_json)})),updatedAt:Number(wallet.updated_at||Date.now())};
+  return {ok:true,user:{id:account.id,username:account.username,globalIdentity:await globalUserIdentity(account.id)},bubbleBits,gits,workAssets,
+    balances:{...workBalances,...(gits.available?{GITS:gits.balance}:{}),STARCOIN:Number(account.star_coins||0)+Number(account.pending_share_credits||0)/10,QUANT:quant.balance,MUSIC_QUANT:musicBalance,INFINITY:Number(wallet.infinity_balance||0)},
+    tokens:tokens.results.map(x=>({...x,data:JSON.parse(x.data_json)})),
+    history:events.results.map(x=>({...x,metadata:JSON.parse(x.metadata_json)})),
+    updatedAt:Number(wallet.updated_at||Date.now())};
 }
 
 /** Authenticated, read-only paging: old Infinity records survive browser data loss.
@@ -308,5 +315,10 @@ export default {async fetch(request,env,ctx){ if(request.method==='OPTIONS')retu
  if(!/^application\/json(?:;|$)/i.test(request.headers.get('Content-Type')||''))return json(request,{ok:false,error:'json_required'},415);
  const raw=await request.text();if(raw.length>4000)return json(request,{ok:false,error:'credit_payload_too_large'},413);
  return json(request,await creditBubbleBit(env,JSON.parse(raw)));
- }if(url.pathname==='/internal/bot-work-credit'&&request.method==='POST'){const key=request.headers.get('X-Bot-Work-Key')||'';if(!env.BOT_WORK_SECRET||await digest(key)!==await digest(env.BOT_WORK_SECRET))return json(request,{ok:false,error:'bot_work_authorization_required'},401);const raw=await request.text();if(raw.length>8000)return json(request,{ok:false,error:'credit_payload_too_large'},413);return json(request,await payBotWork(env,JSON.parse(raw)));}if(url.pathname==='/v1/wallet/issue-recovery')return await issueOwnerRecovery(request,env,ctx);if(url.pathname==='/v1/wallet/redeem-recovery'&&request.method==='POST')return json(request,await redeemRecovery(request,env)); const account=await identity(request,env); if(url.pathname==='/v1/wallet/identity'&&request.method==='GET')return json(request,{ok:true,user:{id:account.id,username:account.username,globalIdentity:await globalUserIdentity(account.id)}}); if(url.pathname==='/v1/wallet/credit-voucher'&&request.method==='POST'){const raw=await request.text();if(raw.length>3000)return json(request,{error:'voucher_too_large'},413);return json(request,await redeemParticipationVoucher(env,JSON.parse(raw),account.id,account.credentialHash));} if(url.pathname==='/v1/wallet/production-sync'&&request.method==='POST')return json(request,await syncProductionCredits(env,account.id)); if(url.pathname==='/v1/wallet/state'&&request.method==='GET'){if(env.GITS_ENABLED==='1'&&ctx?.waitUntil)ctx.waitUntil(syncProductionCredits(env,account.id).catch(()=>{}));return json(request,await state(env,account));} if(url.pathname==='/v1/wallet/infinity-history'&&request.method==='GET')return json(request,await infinityHistory(env,account,url)); if(url.pathname==='/v1/wallet/import'&&request.method==='POST')return json(request,await importLegacy(request,env,account)); if(url.pathname==='/v1/tokens/mint'&&request.method==='POST')return json(request,await mintToken(request,env,account),201); if(url.pathname==='/v1/wallet/spend'&&request.method==='POST')return json(request,await spend(request,env,account)); return json(request,{error:'not_found'},404)}catch(error){if(url.pathname==='/v1/wallet/issue-recovery'){console.warn('wallet_recovery_issuer_failure');return json(request,{error:'wallet_recovery_temporarily_unavailable'},503)}return json(request,{error:error.message||'internal_error'},error.status||500)}}};
-
+ }if(url.pathname==='/internal/bot-work-credit'&&request.method==='POST'){const key=request.headers.get('X-Bot-Work-Key')||'';if(!env.BOT_WORK_SECRET||await digest(key)!==await digest(env.BOT_WORK_SECRET))return json(request,{ok:false,error:'bot_work_authorization_required'},401);const raw=await request.text();if(raw.length>8000)return json(request,{ok:false,error:'credit_payload_too_large'},413);return json(request,await payBotWork(env,JSON.parse(raw)));}if(url.pathname==='/v1/wallet/issue-recovery')return await issueOwnerRecovery(request,env,ctx);if(url.pathname==='/v1/wallet/redeem-recovery'&&request.method==='POST')return json(request,await redeemRecovery(request,env)); const account=await identity(request,env); if(url.pathname==='/v1/wallet/identity'&&request.method==='GET')return json(request,{ok:true,user:{id:account.id,username:account.username,globalIdentity:await globalUserIdentity(account.id)}}); if(url.pathname==='/v1/wallet/credit-voucher'&&request.method==='POST'){const raw=await request.text();if(raw.length>3000)return json(request,{error:'voucher_too_large'},413);return json(request,await redeemParticipationVoucher(env,JSON.parse(raw),account.id,account.credentialHash));} if(url.pathname==='/v1/wallet/production-sync'&&request.method==='POST')return json(request,await syncProductionCredits(env,account.id)); if(url.pathname==='/v1/wallet/gpt-coin/import'&&request.method==='POST'){
+  if(!/^application\/json(?:;|$)/i.test(request.headers.get('Content-Type')||''))return json(request,{ok:false,error:'json_required'},415);
+  if(Number(request.headers.get('Content-Length')||0)>4096)return json(request,{ok:false,error:'receipt_payload_too_large'},413);
+  const raw=await request.text();if(raw.length>4096)return json(request,{ok:false,error:'receipt_payload_too_large'},413);
+  let input;try{input=JSON.parse(raw)}catch{return json(request,{ok:false,error:'invalid_json'},400)}
+  return json(request,await importGptCoin(env,account.id,input));
+ }if(url.pathname==='/v1/wallet/state'&&request.method==='GET'){if(env.GITS_ENABLED==='1'&&ctx?.waitUntil)ctx.waitUntil(syncProductionCredits(env,account.id).catch(()=>{}));return json(request,await state(env,account));} if(url.pathname==='/v1/wallet/infinity-history'&&request.method==='GET')return json(request,await infinityHistory(env,account,url)); if(url.pathname==='/v1/wallet/import'&&request.method==='POST')return json(request,await importLegacy(request,env,account)); if(url.pathname==='/v1/tokens/mint'&&request.method==='POST')return json(request,await mintToken(request,env,account),201); if(url.pathname==='/v1/wallet/spend'&&request.method==='POST')return json(request,await spend(request,env,account)); return json(request,{error:'not_found'},404)}catch(error){if(url.pathname==='/v1/wallet/issue-recovery'){console.warn('wallet_recovery_issuer_failure');return json(request,{error:'wallet_recovery_temporarily_unavailable'},503)}return json(request,{error:error.message||'internal_error'},error.status||500)}}};
