@@ -7,7 +7,19 @@ export async function selectOwnerInference(request,env,send=fetch){
  if(!/^Bearer .{1,256}$/.test(auth))return env;
  try{
   const verified=await env.BRAIN.fetch(new Request('https://brain.internal/owner/inference-check',{method:'POST',headers:{Authorization:auth}}));
-  if(verified.status!==204)return env;
+  if(verified.status!==204){
+   if(verified.status!==404)return env;
+   const legacy=await env.BRAIN.fetch(new Request(
+    'https://brain.internal/work/autopilot/status',
+    {method:'GET',headers:{Authorization:auth},
+     redirect:'error'}
+   ));
+   if(legacy.status!==200)return env;
+   const proof=await legacy.json();
+   if(proof?.ok!==true||
+      proof.source!=='cloudflare-durable-object'||
+      proof.notAnApproval!==true)return env;
+  }
  }catch{return env;}
  const adapter={async run(model,options){
   if(!MODELS.has(model))return env.AI.run(model,options);
