@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T06:01:21.800510Z",
+  "checked_at": "2026-12-04T06:38:36.693258Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "dispatch season 2",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T06:00:00Z",
+      "related_news_urls": [
+        "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+        "https://www.limapagi.id/en/adhoc-dispatch-season-two",
+        "https://noisypixel.net/dispatch-season-2-announced-script-teaser/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCPcddsANCMgYS6lURs7H0sxJmDVMsFh8iA7apcI6jq6Z_GtDhaiLeeiwFwS4",
+      "image_credit": "Gematsu",
+      "news": [
+        {
+          "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
+          "title": "Dispatch Season 2 announced",
+          "publisher": "Gematsu",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCPcddsANCMgYS6lURs7H0sxJmDVMsFh8iA7apcI6jq6Z_GtDhaiLeeiwFwS4"
+        },
+        {
+          "url": "https://www.limapagi.id/en/adhoc-dispatch-season-two",
+          "title": "AdHoc Studio Confirms Dispatch Season 2 Development",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTe13l-m64wZaIKQeqfkOQEJ8Jz_XaFRAZnE21-CvcFDio0EpnKUSpjM-9IRYI"
+        },
+        {
+          "url": "https://noisypixel.net/dispatch-season-2-announced-script-teaser/",
+          "title": "Dispatch Season 2 Announced, Teaser Reveals Script",
+          "publisher": "Noisy Pixel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAPliQUeSGAS3y3v451VzTIQCi7MPG7WR_3Zz-wGHmZhhnee84OhtjK1eoBZE"
+        }
+      ]
+    },
+    {
+      "query": "cryptography",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-04T06:00:00Z",
+      "related_news_urls": [
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+        "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk",
+      "image_credit": "National Security Agency (NSA) (.gov)",
+      "news": [
+        {
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+          "publisher": "National Security Agency (NSA) (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+          "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIK-rqGYi-GRgfCqjVzO0-rK8x4tjNX4QK5Q6vpSluRn9dSP5dePnyQoxLH8"
+        },
+        {
+          "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
+          "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz2dUva4kbM9anedb_K4BjARXnzBMQsYjm9OrAURqPt5HP7airCu8JmMg7Eq8"
+        }
+      ]
+    },
+    {
+      "query": "paris hilton",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T06:00:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796",
+        "https://www.realtor.com/news/celebrity-real-estate/paris-hilton-turning-los-angeles-home-into-hotel/",
+        "https://nypost.com/2026/12/03/health/paris-hilton-has-over-1-million-worth-of-wellness-tech-in-her-basement/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3JYjmlgw2O4QmGGNGAxZ-T7b7mmGaGf60pgaruQnqK9-TfF2y6Epwn5pRpHs",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796",
+          "title": "Paris Hilton’s Next Act: Building Her Own Hotel Empire",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3JYjmlgw2O4QmGGNGAxZ-T7b7mmGaGf60pgaruQnqK9-TfF2y6Epwn5pRpHs"
+        },
+        {
+          "url": "https://www.realtor.com/news/celebrity-real-estate/paris-hilton-turning-los-angeles-home-into-hotel/",
+          "title": "Paris Hilton Is Turning Her L.A. Mansion Into a Testing Ground for a Hotel Empire",
+          "publisher": "Realtor.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt4PJTzs8sbovFwpGjm1RXEV8yub5NC1lr5c-UKP6fsrwZoefkMJ2QiCZuLH8"
+        },
+        {
+          "url": "https://nypost.com/2026/12/03/health/paris-hilton-has-over-1-million-worth-of-wellness-tech-in-her-basement/",
+          "title": "Paris Hilton has over $1 million worth of wellness tech in her basement",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV0NKDSmoJX7eM99Eomd6az0HBg46O9gY-KsPA8LyO9gnsvxPAjJF6eW1Wqr4"
+        }
+      ]
+    },
+    {
+      "query": "don toliver concert",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T05:50:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig",
+        "https://www.bbc.com/news/articles/cmgred51znx2o",
+        "https://news.sky.com/story/tear-gas-sparked-mass-evacuation-of-don-toliver-concert-in-manchester-police-say-13619684"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNOTo4RCXCB19CZcT-WZHw_wDZYEu8abrd7SvFi6xpBGwx6DRlPBc7BPwMlnY",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig",
+          "title": "Jewel thieves ‘likely’ released CS gas into crowd at Don Toliver Manchester gig",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNOTo4RCXCB19CZcT-WZHw_wDZYEu8abrd7SvFi6xpBGwx6DRlPBc7BPwMlnY"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cmgred51znx2o",
+          "title": "Co-op Live substance likely to have been CS spray, police say",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQP0UGkSt9eQk8ibh-KudyAjQz6SOty2eniph5fJyJRRZ_UG6jctQBLy0oMxY"
+        },
+        {
+          "url": "https://news.sky.com/story/tear-gas-sparked-mass-evacuation-of-don-toliver-concert-in-manchester-police-say-13619684",
+          "title": "'Tear gas' sparked mass evacuation of Don Toliver concert in Manchester, police say",
+          "publisher": "Sky News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTopjTnYzioSPC2oKjcLiigciX0lw_ki15_jKDbB_cbve7F0kREwj7gcLmTrDs"
+        }
+      ]
+    },
     {
       "query": "vgk",
       "approx_searches": "200+",
       "published_at": "2026-12-04T05:40:00Z",
       "related_news_urls": [
         "https://www.fox5vegas.com/2026/12/03/vgk-radio-announcer-dan-duva-reflects-season-10-with-franchise/",
-        "https://www.espn.com/video/clip/_/id/50681846/jael-martin-gets-beautiful-slam-dunk",
-        "https://www.espn.com/nba/odds/_/gameId/401910087"
+        "https://www.nhl.com/video/uta-vgk-theodore-scores-goal-against-sebastian-cossa-6409251869112",
+        "https://www.espn.com/nhl/recap?gameId=401892853"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9KMGsPL3dzdlPVD0nv9y5Vbv4LIg2GUSd6zX31ZLz81OiHABJvADsJwEr3bs",
       "image_credit": "FOX5 Vegas",
@@ -26,18 +166,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9KMGsPL3dzdlPVD0nv9y5Vbv4LIg2GUSd6zX31ZLz81OiHABJvADsJwEr3bs"
         },
         {
-          "url": "https://www.espn.com/video/clip/_/id/50681846/jael-martin-gets-beautiful-slam-dunk",
-          "title": "Jael Martin gets up for the beautiful slam dunk",
-          "publisher": "ESPN",
+          "url": "https://www.nhl.com/video/uta-vgk-theodore-scores-goal-against-sebastian-cossa-6409251869112",
+          "title": "Theodore strikes again",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcAHIW-VUvfM6tFsq5ppJPcKSdsy1cv1m4aj8bJIwQ-2koT7pWK-eaHA59AoI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjjhcBlNZMeyED82h-I-9YkhomL1VHB5IgGRQUOfK4c_ntv0JtyNEO0H2vAxY"
         },
         {
-          "url": "https://www.espn.com/nba/odds/_/gameId/401910087",
-          "title": "Cavaliers vs. Bulls (Dec 3, 2026) Live Score",
+          "url": "https://www.espn.com/nhl/recap?gameId=401892853",
+          "title": "Golden Knights 6-1 Mammoth (Dec 3, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcReFxYLQw9MchZ7LrBAiH8vfCRxn5RCjqhMmxK_cXQYr_2dZPRh2jmpLyfhI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR9veOs5bDysAAZ1zJen1nWXRTORV3sTnj8VjZDi06na276m32hcbgzOGS-RE"
         }
       ]
     },
@@ -47,8 +187,8 @@
       "published_at": "2026-12-04T05:40:00Z",
       "related_news_urls": [
         "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-3rd/",
-        "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-1st/",
-        "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-2nd/"
+        "https://demokratis.co.id/en/kings-december-history-milestones",
+        "https://suaragarut.id/en/kings-december-franchise-milestones"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI",
       "image_credit": "MayorsManor.com - LA Kings News",
@@ -61,64 +201,29 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI"
         },
         {
-          "url": "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-1st/",
-          "title": "This Date in LA Kings History: December 1st",
-          "publisher": "MayorsManor.com - LA Kings News",
+          "url": "https://demokratis.co.id/en/kings-december-history-milestones",
+          "title": "LA Kings Recall Historic Records and Milestones From December",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcuPIY5sKkMuUgZi_yzU4vmQMaGbPCA6e6c08DE0mzz2gbBX8y7FE1wrbMeII"
         },
         {
-          "url": "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-2nd/",
-          "title": "This Date in LA Kings History: December 2nd",
-          "publisher": "MayorsManor.com - LA Kings News",
+          "url": "https://suaragarut.id/en/kings-december-franchise-milestones",
+          "title": "LA Kings Recall Historic December Milestones and Records",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI"
-        }
-      ]
-    },
-    {
-      "query": "portland trail blazers vs utah jazz match player stats",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T05:30:00Z",
-      "related_news_urls": [
-        "https://www.courant.com/2026/12/01/how-mondays-blowout-win-reinforced-dan-hurleys-patient-approach-with-uconn-men/",
-        "https://www.foxsports.com/watch/fmc-m51khazc68f8uyez",
-        "https://www.covers.com/sport/basketball/ncaab/matchup/391279/picks"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqJfyLl99xGg1pwAPmQdI1UZUBMg7_vvktqf2MHye0n-5o0znpUuOWTIQGE9s",
-      "image_credit": "Hartford Courant",
-      "news": [
-        {
-          "url": "https://www.courant.com/2026/12/01/how-mondays-blowout-win-reinforced-dan-hurleys-patient-approach-with-uconn-men/",
-          "title": "Why Dan Hurley says not to lose faith in this UConn men’s team just yet",
-          "publisher": "Hartford Courant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqJfyLl99xGg1pwAPmQdI1UZUBMg7_vvktqf2MHye0n-5o0znpUuOWTIQGE9s"
-        },
-        {
-          "url": "https://www.foxsports.com/watch/fmc-m51khazc68f8uyez",
-          "title": "Colben Landrew comes up with the steal and slam, extending UConn's lead over Rider",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9wO4QQcNEt-xw_SIAtdlnLL-XFsvm3f789O7sIT6MdMJH865A5sIaQuUJ2k"
-        },
-        {
-          "url": "https://www.covers.com/sport/basketball/ncaab/matchup/391279/picks",
-          "title": "Louisville Cardinals vs Michigan Wolverines Picks, Prop Bets For December 05, 2026 - NCAAB Predictions",
-          "publisher": "Covers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgYRANLncYPKmJXefH89jVGEzHYhrAmP8BWJOD2taHET4m9X5uj_cycIrQGx0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-o5-2ttGyeeJ4l-nEuGlbav3FxZDlNAYW-PPcYnBHet11NZ1vLPyVN7tRuDQ"
         }
       ]
     },
     {
       "query": "uc san diego basketball",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T05:00:00Z",
       "related_news_urls": [
         "https://www.espn.com/video/clip/_/id/50682166/game-highlights",
         "https://www.sportsgambler.com/betting-tips/basketball/california-baptist-lancers-vs-uc-san-diego-tritons-prediction-odds-2026-12-03/",
-        "https://www.foxsports.com/articles/cbk/coner-leads-cal-baptist-against-ucsd-after-34point-showing"
+        "https://cwibc.co.id/en/uc-san-diego-opens-big-west-season"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhpfebnB5KLwxQt5a7fnsAjd9rK6OeR5TA2T5Xg6mrQXe1Poih0f_JYcUWb7Y",
       "image_credit": "ESPN",
@@ -138,46 +243,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc"
         },
         {
-          "url": "https://www.foxsports.com/articles/cbk/coner-leads-cal-baptist-against-ucsd-after-34point-showing",
-          "title": "Coner leads Cal Baptist against UCSD after 34-point showing",
-          "publisher": "FOX Sports",
+          "url": "https://cwibc.co.id/en/uc-san-diego-opens-big-west-season",
+          "title": "UC San Diego Opens Final Big West Season Against CBU",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
-        }
-      ]
-    },
-    {
-      "query": "utah jazz vs portland trail blazers timeline",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T05:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50681846/jael-martin-gets-beautiful-slam-dunk",
-        "https://www.espn.com/nba/odds/_/gameId/401910087",
-        "https://www.espn.com/mens-college-basketball/game/_/gameId/401913416"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcAHIW-VUvfM6tFsq5ppJPcKSdsy1cv1m4aj8bJIwQ-2koT7pWK-eaHA59AoI",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50681846/jael-martin-gets-beautiful-slam-dunk",
-          "title": "Jael Martin gets up for the beautiful slam dunk",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcAHIW-VUvfM6tFsq5ppJPcKSdsy1cv1m4aj8bJIwQ-2koT7pWK-eaHA59AoI"
-        },
-        {
-          "url": "https://www.espn.com/nba/odds/_/gameId/401910087",
-          "title": "Cavaliers vs. Bulls (Dec 3, 2026) Live Score",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcReFxYLQw9MchZ7LrBAiH8vfCRxn5RCjqhMmxK_cXQYr_2dZPRh2jmpLyfhI"
-        },
-        {
-          "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913416",
-          "title": "Eastern Washington vs. Portland State (Dec 3, 2026) Live Score",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhuI2QDWeXT4ULhneWFBctp3562kvu7TLN78gXaC6GfyZyGy5prJX2Ra4Kv_s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq_IG_KELYWEXEGjoJgSsFaaTFay7CF6lBF5ct_PIRkxerCWtMBtzop7ukRp4"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "Reuters Connect",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvl5tdLGjDEDEb263lLG35-tu-FvEZribNwSP3lEw48YdbSLWtXkYZJQw0r3A"
-        }
-      ]
-    },
-    {
-      "query": "cam thomas",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T04:50:00Z",
-      "related_news_urls": [
-        "https://andscape.com/features/cam-thomas-utah-jazz-career-nets-injuries-contract/",
-        "https://www.espn.com/nba/story/_/id/50640024/sources-jazz-signing-free-agent-guard-thomas-2-year-deal",
-        "https://www.si.com/nba/jazz/onsi/what-cam-thomas-said-after-jazz-debut-comeback-win-vs-warriors"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSRbcP7eIFkzYB44kfbmO73izLc9VgULrzrZnMYn-Db0oBaCQOvvhvFGz6KQY",
-      "image_credit": "Andscape",
-      "news": [
-        {
-          "url": "https://andscape.com/features/cam-thomas-utah-jazz-career-nets-injuries-contract/",
-          "title": "Cam Thomas seeks career turnaround with Utah Jazz",
-          "publisher": "Andscape",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSRbcP7eIFkzYB44kfbmO73izLc9VgULrzrZnMYn-Db0oBaCQOvvhvFGz6KQY"
-        },
-        {
-          "url": "https://www.espn.com/nba/story/_/id/50640024/sources-jazz-signing-free-agent-guard-thomas-2-year-deal",
-          "title": "Sources-Jazz signing free agent guard Thomas to 2-year deal",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx1PjmhW7ZHDyjERWuGgi-JxRlkoxGX6PwlRMgE4pKtdnX_PBt_Dvaod2HJ3o"
-        },
-        {
-          "url": "https://www.si.com/nba/jazz/onsi/what-cam-thomas-said-after-jazz-debut-comeback-win-vs-warriors",
-          "title": "What Cam Thomas Said After Jazz Debut, Comeback Win vs. Warriors",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLfpelxEDRh_VJZWj3WK5rfDa7cVMXBBzg7i3a9UNNqCXjui3jdbyDMPXFp6I"
-        }
-      ]
-    },
-    {
-      "query": "jensen huang security clearance",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T04:50:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
-        "https://www.rediff.com/news/report/jensen-huangs-us-nuclear-secrets-access-revoked-amidst-scrutiny/20261204.htm",
-        "https://www.marketscreener.com/news/jensen-huang-s-security-clearance-is-no-longer-active-according-to-cnn-ce7851ddd08df620"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuSQGiWSOGyxw1EO7MTvvGUNz0kL5_r0b5tR8WvHvS4RugyGZptO8gX3-3vss",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
-          "title": "Exclusive: Huang held a high-level security clearance between 2019 and earlier this year, sources say",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuSQGiWSOGyxw1EO7MTvvGUNz0kL5_r0b5tR8WvHvS4RugyGZptO8gX3-3vss"
-        },
-        {
-          "url": "https://www.rediff.com/news/report/jensen-huangs-us-nuclear-secrets-access-revoked-amidst-scrutiny/20261204.htm",
-          "title": "Bombshell revelation: Jensen Huang had access to US nuclear secrets",
-          "publisher": "Rediff.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwGRNKk_oO1WolzIbqXRRlcsD1oaWHty5OkBXkS-dPfAhDyldGhEBdQbVPUSU"
-        },
-        {
-          "url": "https://www.marketscreener.com/news/jensen-huang-s-security-clearance-is-no-longer-active-according-to-cnn-ce7851ddd08df620",
-          "title": "Jensen Huang's security clearance is no longer active, according to CNN",
-          "publisher": "marketscreener.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHQjYDLKtRlyiWwgFKwmjR6a-lWM9OQMUU2J--y300mE6ydzMJc6WQUdRivVg"
         }
       ]
     }
