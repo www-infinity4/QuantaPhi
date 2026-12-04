@@ -5,7 +5,7 @@ state: source_tested
 dot: "🔵"
 progress_percent: unknown
 progress_basis: "Settlement source merged; current release reconciliation locally tested. Production promotion, historical reconciliation and real account acceptance remain incomplete"
-sessions_spent: 2
+sessions_spent: 3
 sessions_remaining_estimate: unknown
 agent: ChatGPT
 lease_id: null
@@ -13,13 +13,13 @@ lease_expires_at: null
 task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
-branch: fix/1296-current-settlement-release-20261203
+branch: fix/1296-d1-read-token-20261203
 head_sha: null
 merged: false
 deployed: false
 live_verified: false
 blocker: "Fresh wallet D1 read hit daily quota error 7500; prior GitHub preflight credential lacked D1 Read. Exact-head release CI, exclusive operator confirmation and real account acceptance remain required"
-next_action: "Merge reviewed release reconciliation after exact-head CI, inspect automatic read-only preflight, then resolve any remaining D1 read failure before activation"
+next_action: "Run the reviewed Termux token repair using the owner's existing primary-account API token; verify real preflight before exclusive activation"
 ---
 
 Owner request: production Termux code that routes Bubbles-produced GITs to the existing www-infinity4 owner wallet and Bubble Bits to the actual authenticated participating customer.
@@ -61,3 +61,11 @@ Local evidence: new regressions failed before each repair. Final Python suite 43
 Fresh live limit: wallet D1 query returned HTTP 400, code 7500, daily free-tier row-read quota exceeded. No fresh balance values returned. Earlier [47061535327](https://github.com/www-infinity4/QuantaPhi/actions/runs/47061535327) separately failed identity verification with HTTP 403 using GitHub's release credential. Interactive GitHub is signed out and the Cloudflare OAuth connection cannot manage API tokens. No credentials were exported or changed. The live homepage shows GITs and Bubble Bits fields, but the observed browser session is Guest and cannot establish authenticated balances.
 
 Next: inspect exact-head CI and merge this release-only repair if GitHub permits; inspect automatic read-only preflight. Resolve actual D1 permission/quota failures, obtain the existing EXCLUSIVE operator confirmation, and run the authorized activation. Verify genuine owner/customer crediting and chat/wallet readback, then audit historical receipts individually. No imported subtotal, synthetic credit, production deployment or completed wallet acceptance is claimed.
+
+## Session 3 · December 3, 2026 Central · owner-requested Termux token repair
+
+The owner has an existing primary-account Cloudflare API token and explicitly requests Termux setup in place of the unsuccessful browser sign-in. Add a separate `CLOUDFLARE_D1_READ_TOKEN` secret for existing D1 SELECT verification. The original Worker deployment credential remains unchanged; a rejected database read is never retried with another credential. The optional reader cannot issue writes, cross-account queries or multi-statement SQL through this adapter. All owner, schema, source, byte, CI, deployment drift and exclusive-release checks remain in place.
+
+Record manual dispatches with a non-secret request ID in their run title so the Termux script can match the actual activation receipt. That ID carries no authorization. Automatic pushes still run only PREFLIGHT.
+
+Credential regressions failed before implementation. Local Python 60/60 and Node 28/28 tests pass; exact-head CI and independent review remain separate receipts. Error 7500 is generic: only its exact known daily row-read-limit message is labeled quota. A quota response leaves actual read access unverified. No supplied token, browser login, GitHub secret update, traffic activation or balance mutation has occurred in ChatGPT. The token is entered privately on the owner's device and only the script's eventual runtime can establish those receipts.
