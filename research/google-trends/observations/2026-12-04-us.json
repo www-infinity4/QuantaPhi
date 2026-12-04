@@ -3,47 +3,319 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T02:33:26.760391Z",
+  "checked_at": "2026-12-04T03:01:42.574715Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "davion mitchell",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T02:20:00Z",
+      "query": "christian gonzalez",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T02:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/general/videos/cash-davion-mitchell-over-22-162956764.html",
-        "https://www.cbssports.com/fantasy/basketball/news/heats-davion-mitchell-orchestrates-offense-in-tight-win/",
-        "https://www.rotowire.com/basketball/headlines/davion-mitchell-news-posts-double-double-in-loss-541157"
+        "https://www.chargers.com/news/injury-update-justin-herbert-kimani-vidal-omarion-hampton-fantasy-week-13",
+        "https://www.cbssports.com/fantasy/football/news/chargers-kimani-vidal-misses-practice-thursday/",
+        "https://www.fantasypros.com/nfl/news/623601/kimani-vidal-inefficient-loss-sunday.php"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBqaHNZLz5qX12AKAnOV9c2o-lzrbN23l0PSAKv3EZX2PgtCiYTkUnYAnJZkU",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJIfUNq7x2mMvHwIRpayxtrvGNw-oBnPzOQ-0Uq_vY9EEc3rSO2jer8QTwxmw",
+      "image_credit": "Los Angeles Chargers",
+      "news": [
+        {
+          "url": "https://www.chargers.com/news/injury-update-justin-herbert-kimani-vidal-omarion-hampton-fantasy-week-13",
+          "title": "5 Takeaways: Vidal to Miss 'At Least 2 Weeks'; Updates on Herbert & More From Jim Harbaugh",
+          "publisher": "Los Angeles Chargers",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJIfUNq7x2mMvHwIRpayxtrvGNw-oBnPzOQ-0Uq_vY9EEc3rSO2jer8QTwxmw"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/chargers-kimani-vidal-misses-practice-thursday/",
+          "title": "Chargers' Kimani Vidal: Misses practice Thursday",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg"
+        },
+        {
+          "url": "https://www.fantasypros.com/nfl/news/623601/kimani-vidal-inefficient-loss-sunday.php",
+          "title": "Kimani Vidal inefficient in loss Sunday",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeEFZZuvq2gbuZiFO2XA4xmhE6nUU94G4wQDequijc8X4qJRMsH7WRrTRNgPE"
+        }
+      ]
+    },
+    {
+      "query": "anthony davis",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T02:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
+        "https://sports.yahoo.com/nba/articles/kendrick-perkins-wish-list-wizards-020702211.html",
+        "https://bleacherreport.com/articles/25539996-ranking-top-10-nba-trade-targets-right-now-plus-landing-spots"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYE_GfgmB24VVASwYM7hVs4zZUb2yV1r5qvxljKmDK489j1GKXmh8eHkIdNj4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
+          "title": "Five NBA blockbuster trades that shouldn't wait for February",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYE_GfgmB24VVASwYM7hVs4zZUb2yV1r5qvxljKmDK489j1GKXmh8eHkIdNj4"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/kendrick-perkins-wish-list-wizards-020702211.html",
+          "title": "Kendrick Perkins’ wish list for Wizards’ Anthony Davis trade includes Timberwolves, Warriors",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqk0AHzKnVL51BKEapiPz9l5UpYy2MpyyhAUnC9-ue4vp4JOcrkmMzaasyj8c"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25539996-ranking-top-10-nba-trade-targets-right-now-plus-landing-spots",
+          "title": "Ranking Top 10 NBA Trade Targets Right Now, Plus Landing Spots",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCHvXmQa2BUTxQicuQwxeCBWUWXtlfdbN8l0FKidUU6j0UwkvwIEInAajyfZ0"
+        }
+      ]
+    },
+    {
+      "query": "dakota fanning",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T02:40:00Z",
+      "related_news_urls": [
+        "https://www.vogue.com/article/elle-fanning-engagement-ring-asscher-cut",
+        "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/elle-fanning-gus-wenner-engaged-1236768201/",
+        "https://people.com/elle-fanning-is-engaged-gus-wenner-12299611"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBgZ5O_pf4tFP0P6hy74zdX02mLaNhxUsjBXo_wcTAIQsDC08spOEzTEAMM-c",
+      "image_credit": "Vogue",
+      "news": [
+        {
+          "url": "https://www.vogue.com/article/elle-fanning-engagement-ring-asscher-cut",
+          "title": "Elle Fanning’s Engagement Ring Revives an Elizabeth Taylor Favorite",
+          "publisher": "Vogue",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBgZ5O_pf4tFP0P6hy74zdX02mLaNhxUsjBXo_wcTAIQsDC08spOEzTEAMM-c"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/elle-fanning-gus-wenner-engaged-1236768201/",
+          "title": "Elle Fanning and Gus Wenner Are Engaged",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDwOujEYb89irfY7ioxpTglkoACg_ZTM6zRqsntSO-wGwZZXDZsphQWMVGaGg"
+        },
+        {
+          "url": "https://people.com/elle-fanning-is-engaged-gus-wenner-12299611",
+          "title": "Elle Fanning Is Engaged! Actress Announces Engagement to Boyfriend Gus Wenner After 3 Years Together",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTsTVUmg2Cn0WvHwFl_i-KB4y-Pk0bRTHLe4eHcyjWL4BCcfiXBWJzreMfYsU"
+        }
+      ]
+    },
+    {
+      "query": "richard sherman",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T02:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7817228/2026/11/30/nfl-playoff-picture-week-12-49ers-bears-update/",
+        "https://www.49ers.com/news/morning-reports/morning-report-recap-seavssf-stats-postgame-reactions-and-more",
+        "https://www.nfl.com/news/nfl-week-12-sunday-aftermath-how-49ers-flipped-script-vs-seahawks-afc-playoff-race-tightens"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtYo4_lmNPVGk5sXH4Jzugd7fUzsXLt2S1X7EbcNZ3WVyIumstRb4QD7_G000",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7817228/2026/11/30/nfl-playoff-picture-week-12-49ers-bears-update/",
+          "title": "NFL playoff picture after Week 12: 49ers sweep Super Bowl champs to stay ahead of Bears in NFC - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtYo4_lmNPVGk5sXH4Jzugd7fUzsXLt2S1X7EbcNZ3WVyIumstRb4QD7_G000"
+        },
+        {
+          "url": "https://www.49ers.com/news/morning-reports/morning-report-recap-seavssf-stats-postgame-reactions-and-more",
+          "title": "Morning Report: Recap #SEAvsSF Stats, Postgame Reactions, and More 🗞️",
+          "publisher": "San Francisco 49ers",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQes8skW88EvsMe_VwarMc7irCrQ0fu0-1KCYnnDBH7AnpP-PUaHSbgA86MCLk"
+        },
+        {
+          "url": "https://www.nfl.com/news/nfl-week-12-sunday-aftermath-how-49ers-flipped-script-vs-seahawks-afc-playoff-race-tightens",
+          "title": "NFL Week 12 Sunday aftermath: How 49ers flipped script vs. Seahawks; AFC playoff race tightens",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr-lm8mSG1BHljsggL_yvVXpOjUS5zRQcpBqt3-157lhMBlb4UIRQrTd0c3ds"
+        }
+      ]
+    },
+    {
+      "query": "andrew wiggins",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T02:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/andrew-wiggins-decline-created-64-134204843.html",
+        "https://www.rotowire.com/basketball/headlines/andrew-wiggins-news-rough-season-continues-541989",
+        "https://allucanheat.com/andrew-wiggins-is-playing-his-way-out-of-the-rotation-and-off-the-heat"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-FLJLZixLsa0X201gU-gKbx9WvLUZE_R_wVrHBajnfPVevPSYFoLZ-g-vnws",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/general/videos/cash-davion-mitchell-over-22-162956764.html",
-          "title": "Cash In on Davion Mitchell Over 22.5 PA vs. Wizards",
+          "url": "https://sports.yahoo.com/nba/articles/andrew-wiggins-decline-created-64-134204843.html",
+          "title": "Andrew Wiggins’ Decline Has Created A $64 Million Problem For The Miami Heat",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBqaHNZLz5qX12AKAnOV9c2o-lzrbN23l0PSAKv3EZX2PgtCiYTkUnYAnJZkU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-FLJLZixLsa0X201gU-gKbx9WvLUZE_R_wVrHBajnfPVevPSYFoLZ-g-vnws"
         },
         {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/heats-davion-mitchell-orchestrates-offense-in-tight-win/",
-          "title": "Heat's Davion Mitchell: Orchestrates offense in tight win",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfwWjW0tBpswskxd1MbFg1G3lJ9_Gwfd_WpKTZclysZ3QmgakJ5epAilOzZ-w"
-        },
-        {
-          "url": "https://www.rotowire.com/basketball/headlines/davion-mitchell-news-posts-double-double-in-loss-541157",
-          "title": "Davion Mitchell News: Posts double-double in loss",
+          "url": "https://www.rotowire.com/basketball/headlines/andrew-wiggins-news-rough-season-continues-541989",
+          "title": "Andrew Wiggins News: Rough season continues",
           "publisher": "RotoWire",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2-bekEaOhiAWark8-qHKBNYN8_hg8Gux5osg_0xOLYAdvToPXwMbMQLKGDHA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAYXDi_3mNSeh7D6iOx4zIi_x3KCNTIh5Noy0Czr4Nnlwto2dNuT-BmMTUZ5Q"
+        },
+        {
+          "url": "https://allucanheat.com/andrew-wiggins-is-playing-his-way-out-of-the-rotation-and-off-the-heat",
+          "title": "Andrew Wiggins is playing his way out of the rotation (and off the Heat)",
+          "publisher": "All U Can Heat",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBT8bG1MgeMp94DDhnPvJhP_xOYuTcd9ow8mNY5aRpiYyfRyaQO9_EEhp_PUM"
+        }
+      ]
+    },
+    {
+      "query": "rams backup qb",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T02:30:00Z",
+      "related_news_urls": [
+        "https://www.turfshowtimes.com/los-angeles-rams-news/156450/rams-stafford-49ers-seahawks-cardinals-chiefs",
+        "https://sanduskyregister.com/photo-single/1962677/?mode=team",
+        "https://uk.sports.yahoo.com/news/matthew-stafford-set-play-week-201555526.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqUa0kuoM0WbEkoqoyX49g7O78gHrgeVZ6Dyc6TjLy_5g3Mz7gPqx1WLGpzIQ",
+      "image_credit": "Turf Show Times",
+      "news": [
+        {
+          "url": "https://www.turfshowtimes.com/los-angeles-rams-news/156450/rams-stafford-49ers-seahawks-cardinals-chiefs",
+          "title": "Rams haven’t had to play a backup quarterback, yet",
+          "publisher": "Turf Show Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqUa0kuoM0WbEkoqoyX49g7O78gHrgeVZ6Dyc6TjLy_5g3Mz7gPqx1WLGpzIQ"
+        },
+        {
+          "url": "https://sanduskyregister.com/photo-single/1962677/?mode=team",
+          "title": "Los Angeles Rams quarterback Matthew Stafford (9) warms up before a game against the Green Bay Packers last Wednesday.",
+          "publisher": "Sandusky Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ09mlMHCG8ehVOf1mzt9g8M9Ju2pyuG-ZGkwE-CSiNxIms1aTaxz1HHGcWQOk"
+        },
+        {
+          "url": "https://uk.sports.yahoo.com/news/matthew-stafford-set-play-week-201555526.html",
+          "title": "Matthew Stafford set to play in Week 13",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQReoq20zhFXykuEqynLYhM3n56gNoHtKUl4Q9GFdOlj1isZPep9wgsI45cGz4"
+        }
+      ]
+    },
+    {
+      "query": "matthew mayich",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T02:30:00Z",
+      "related_news_urls": [
+        "https://www.azfamily.com/2026/12/04/asu-hockey-players-family-seeks-445-million-over-workout-collapse/",
+        "https://sports.yahoo.com/nhl/article/matthew-mayichs-parents-file-notice-to-sue-arizona-state-whose-hockey-teams-military-style-workout-left-him-on-life-support-013758122.html",
+        "https://www.abc15.com/news/local-news/family-of-asu-hockey-player-matthew-mayich-seeks-44-5m-over-team-workout-which-left-him-brain-injured"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNHIqSkek1WM4o_XE3n7JzrqQSI7fcE43MAP64ii97xZwAVIG00tNnU6RHYoU",
+      "image_credit": "AZ Family",
+      "news": [
+        {
+          "url": "https://www.azfamily.com/2026/12/04/asu-hockey-players-family-seeks-445-million-over-workout-collapse/",
+          "title": "ASU hockey player’s family seeks $44.5 million over workout collapse",
+          "publisher": "AZ Family",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNHIqSkek1WM4o_XE3n7JzrqQSI7fcE43MAP64ii97xZwAVIG00tNnU6RHYoU"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/article/matthew-mayichs-parents-file-notice-to-sue-arizona-state-whose-hockey-teams-military-style-workout-left-him-on-life-support-013758122.html",
+          "title": "Matthew Mayich's parents file notice to sue Arizona State, whose hockey team's military-style workout left him on life support",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu_sauuWUTuQtpB4tLdP4LRwKoP0lBGSUDk5qnBNxOQp8qyEh_o8aBJ-0rBNs"
+        },
+        {
+          "url": "https://www.abc15.com/news/local-news/family-of-asu-hockey-player-matthew-mayich-seeks-44-5m-over-team-workout-which-left-him-brain-injured",
+          "title": "Family of ASU hockey player Matthew Mayich seeks $44.5M over team workout which left him brain-injured",
+          "publisher": "ABC15 Arizona",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDv6epioiB_-iYACZjytYPkcSjbX_nrri7f4c0Okou-_8VMLNnGZL_VRXKlug"
+        }
+      ]
+    },
+    {
+      "query": "matthew stafford wife",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T02:30:00Z",
+      "related_news_urls": [
+        "https://www.si.com/onsi/athlete-lifestyle/matthew-stafford-wife-kelly-shares-huge-emotional-surprise-from-family",
+        "https://www.mensjournal.com/news/matthew-stafford-wife-kelly-stafford-posts-emotional-video"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQupkTr_X-KFBLf0teOoyDPPLac2ra8UeYGg25kXObHM_e1wjfXkReiaOMGmuE",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/onsi/athlete-lifestyle/matthew-stafford-wife-kelly-shares-huge-emotional-surprise-from-family",
+          "title": "Matthew Stafford's Wife Kelly Shares Huge Emotional Surprise From Her Family",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQupkTr_X-KFBLf0teOoyDPPLac2ra8UeYGg25kXObHM_e1wjfXkReiaOMGmuE"
+        },
+        {
+          "url": "https://www.mensjournal.com/news/matthew-stafford-wife-kelly-stafford-posts-emotional-video",
+          "title": "Matthew Stafford Wife: Kelly Stafford Posts Emotional Video",
+          "publisher": "Men's Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoDuro2IJIg2hnGtX2EQkIBUaK4GNZlkrCp8FQ8KQiQ-lfo5lt4h_gGyTMSs4"
+        }
+      ]
+    },
+    {
+      "query": "jie cai liang",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T02:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.html",
+        "https://abc7ny.com/post/teen-arrested-brooklyn-subway-attack-jie-cai-liang/20106773/",
+        "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03M3TxyjrVo43uDC62qxaORe1JGkpenQMr9xf22Oys1aOPM9xAlGWCVGhw",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/03/nyregion/third-charged-subway-attack-teen.html",
+          "title": "Third Youth Charged with Attempted Murder in Subway Attack",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03M3TxyjrVo43uDC62qxaORe1JGkpenQMr9xf22Oys1aOPM9xAlGWCVGhw"
+        },
+        {
+          "url": "https://abc7ny.com/post/teen-arrested-brooklyn-subway-attack-jie-cai-liang/20106773/",
+          "title": "Teen arrested in Brooklyn subway attack on Jacky Jie Cai Liang",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRZU-nKmXsMPYdqLqgxbe4vgx-4U_eJx_QWx6V7AngRjeaazXjtxLFnA-8J04"
+        },
+        {
+          "url": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240",
+          "title": "Chef on life support after allegedly being beaten by teens, 12-year-old in NYC",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcST9r45GOHE25XAgt3uAjcOH3PUQjQItP7hHGANubj3-7UnNU5PMmzK0dcRTVI"
         }
       ]
     },
     {
       "query": "supreme court vaccines",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T02:20:00Z",
       "related_news_urls": [
         "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
@@ -73,286 +345,6 @@
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCZGfxhEiR-Hys2YX3VW78UqwNX2TGQRECvxcOVgtp-PjMAZIgGu5yEM1pBis"
-        }
-      ]
-    },
-    {
-      "query": "stars vs kraken",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T02:20:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/stars/news/game-day-guide-dallas-stars-at-seattle-kraken-12326",
-        "https://www.seattletimes.com/sports/kraken/seattle-kraken-give-up-hat-trick-to-stars-wyatt-johnston-lose-to-dallas/",
-        "https://soundofhockey.com/2026/12/02/kraken-lose-to-stars-again/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8oTs5EJk8QhO9XZ37Xv_6_onPe4egHi8t0SAm7S4x4osoI3YYD5yB42FdS4M",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/stars/news/game-day-guide-dallas-stars-at-seattle-kraken-12326",
-          "title": "Game Day Guide: Stars at Kraken | Dallas Stars",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8oTs5EJk8QhO9XZ37Xv_6_onPe4egHi8t0SAm7S4x4osoI3YYD5yB42FdS4M"
-        },
-        {
-          "url": "https://www.seattletimes.com/sports/kraken/seattle-kraken-give-up-hat-trick-to-stars-wyatt-johnston-lose-to-dallas/",
-          "title": "Kraken give up hat trick in loss to Dallas Stars",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR5bSf60jjB-7YuWdi8gArHF708_286ZoH52yPukp4ssT0DgJpxaA_KetRPFo"
-        },
-        {
-          "url": "https://soundofhockey.com/2026/12/02/kraken-lose-to-stars-again/",
-          "title": "Three Takeaways – Flat and injured Kraken sputter in 10th straight loss to Stars",
-          "publisher": "Sound Of Hockey",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "christopher walken",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T02:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/christopher-walken-83-celebrates-57-170915876.html",
-        "https://www.inkl.com/news/christopher-walkens-wife-georgianne-helped-shape-the-sopranos-long-before-their-latest-red-carpet-appearance",
-        "https://graziamagazine.com/us/articles/in-1969-christopher-walken-married-the-dancer-he-met-on-a-west-side-story-tour-57-years-later-theyre-still-together-25497/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJnvwr9EkcpBqI7BDkRPxhSdiW-oQVJ67hOTDqK84q6W69fZW68UF7V4JQCf4",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/christopher-walken-83-celebrates-57-170915876.html",
-          "title": "Christopher Walken, 83, Celebrates 57 Years of Marriage With His Former 'West Side Story' Co-Star",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJnvwr9EkcpBqI7BDkRPxhSdiW-oQVJ67hOTDqK84q6W69fZW68UF7V4JQCf4"
-        },
-        {
-          "url": "https://www.inkl.com/news/christopher-walkens-wife-georgianne-helped-shape-the-sopranos-long-before-their-latest-red-carpet-appearance",
-          "title": "Christopher Walken's Wife Georgianne Helped Shape the Sopranos Long Before Their Latest Red-Carpet Appearance",
-          "publisher": "inkl",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrphXn7ztnpAPTpk4pEoqLKtUFDb4BKjwES3O4jJQ7c6aAkdhQRsFeFtqySY"
-        },
-        {
-          "url": "https://graziamagazine.com/us/articles/in-1969-christopher-walken-married-the-dancer-he-met-on-a-west-side-story-tour-57-years-later-theyre-still-together-25497/",
-          "title": "In 1969, Christopher Walken Married the Dancer He Met on a 'West Side Story' Tour. 57 Years Later, They're Still Together",
-          "publisher": "Grazia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTihlGdW-qc1o8JGMYyYPnGRXttP61mDDoh5xesk_uiU8JOwdmB470urQCWiqI"
-        }
-      ]
-    },
-    {
-      "query": "xavier smith",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T02:20:00Z",
-      "related_news_urls": [
-        "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-eli-stowers-juwan-johnson",
-        "https://www.fantasysp.com/start/nfl/880394/corey-kiner-or-jonathon-brooks",
-        "https://sports.yahoo.com/general/videos/week-12-corey-kiner-fantasy-014223726.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQx4yroQM-iuK7mqCzTJHduaDI646YwqXGmdRuvIrhxMGdce3LSfRcDzgRKJdw",
-      "image_credit": "RotoBaller",
-      "news": [
-        {
-          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-eli-stowers-juwan-johnson",
-          "title": "Eli Stowers or Juwan Johnson: Who Should I Start in Week 13? Fantasy Football",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQx4yroQM-iuK7mqCzTJHduaDI646YwqXGmdRuvIrhxMGdce3LSfRcDzgRKJdw"
-        },
-        {
-          "url": "https://www.fantasysp.com/start/nfl/880394/corey-kiner-or-jonathon-brooks",
-          "title": "Corey Kiner or Jonathon Brooks",
-          "publisher": "FantasySP",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuoKZs4kHBJNWD34KnEQVsOUW_RnM-md5IeBabMTnB2DBk3jEoCbzacxW4n_c"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/videos/week-12-corey-kiner-fantasy-014223726.html",
-          "title": "Week 12 Corey Kiner Fantasy Start or Sit 2026",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6PPwLlSGnbvjgOG69w6f1jkK2CKSo907WgedJPL1Hx2FPFRIAJBkFfR1xeIA"
-        }
-      ]
-    },
-    {
-      "query": "notre dame vs vanderbilt",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T02:20:00Z",
-      "related_news_urls": [
-        "https://fightingirish.com/news/2026/12/02/irish-lose-82-67-to-1210-vanderbilt-after-strong-start",
-        "https://vucommodores.com/news/2026/12/02/no-luck-needed",
-        "https://www.tennessean.com/story/sports/college/vanderbilt/mens-basketball/2026/12/02/vanderbilt-basketball-tyler-tanner-anthony-brown-notre-dame/93033884007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiOeI7opF3-hzTmRoo_tCXCbSWw94HjvveWMtNu41zLAFkNje_iwWkxzsAELI",
-      "image_credit": "Notre Dame Fighting Irish",
-      "news": [
-        {
-          "url": "https://fightingirish.com/news/2026/12/02/irish-lose-82-67-to-1210-vanderbilt-after-strong-start",
-          "title": "Irish Lose 82-67 to #12/10 Vanderbilt After Strong Start",
-          "publisher": "Notre Dame Fighting Irish",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiOeI7opF3-hzTmRoo_tCXCbSWw94HjvveWMtNu41zLAFkNje_iwWkxzsAELI"
-        },
-        {
-          "url": "https://vucommodores.com/news/2026/12/02/no-luck-needed",
-          "title": "Vanderbilt Men's Basketball | No Luck Needed",
-          "publisher": "Vanderbilt Commodores",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4QXX0xAI2hGupGvdO_M6cbucW_iajxzJWza0qX_1vreZpEMhrENJeTpt9SB4"
-        },
-        {
-          "url": "https://www.tennessean.com/story/sports/college/vanderbilt/mens-basketball/2026/12/02/vanderbilt-basketball-tyler-tanner-anthony-brown-notre-dame/93033884007/",
-          "title": "Four observations from Vanderbilt basketball's win against Notre Dame",
-          "publisher": "The Tennessean",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsvlKBfjHeiAeSZo-Ink5SpDqiyBBmQhpj94BbtysWcF7asTOSfkKvoFJVyzo"
-        }
-      ]
-    },
-    {
-      "query": "helen mirren",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T02:20:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/tv/global/mobland-season-3-tom-hardy-helen-mirren-1236954158/",
-        "https://collider.com/mobland-season-3-filming-begins/",
-        "https://www.imdb.com/de/news/ni66120558/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5AeZ8DC3F0XJu2ZgThH6JjtDwAA_AG9UlogAqGzRCLoquA4-W083qOcRXVpc",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/tv/global/mobland-season-3-tom-hardy-helen-mirren-1236954158/",
-          "title": "‘MobLand’ Season 3 Starts Shooting With Tom Hardy, Helen Mirren and Pierce Brosnan",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5AeZ8DC3F0XJu2ZgThH6JjtDwAA_AG9UlogAqGzRCLoquA4-W083qOcRXVpc"
-        },
-        {
-          "url": "https://collider.com/mobland-season-3-filming-begins/",
-          "title": "The Fate of Tom Hardy's Guy Ritchie Series Officially Revealed After Season 2 Finale",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ15AYEzAm2cTY_PB7qnDXq8Rd1e8zSOSAaz9PFZ-3OR9Bf3KSAjiNiDK6iNHo"
-        },
-        {
-          "url": "https://www.imdb.com/de/news/ni66120558/",
-          "title": "MobLand Season 3: Has Paramount+ Renewed or Cancelled the Tom Hardy Crime Drama?",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7C53_hs5CEtRpefJLh-H5AfCFbeLCu4FZoz5-jnR9fGTLPu_qziBa11Bjm94"
-        }
-      ]
-    },
-    {
-      "query": "jazz vs trail blazers",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-04T02:10:00Z",
-      "related_news_urls": [
-        "https://utahjazz.com/news/preview-utah-jazz-look-to-extend-winning-streak-against-trail-blazers",
-        "https://www.si.com/betting/jazz-vs-trail-blazers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-3-2026",
-        "https://www.sportsgambler.com/betting-tips/basketball/utah-jazz-vs-portland-trail-blazers-prediction-odds-6019932/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrSAtic_utjTk0hOuryj8uANTFBjW_c1om9mcEt1fuV6Y2SvVS1Kx1gDHrz6s",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://utahjazz.com/news/preview-utah-jazz-look-to-extend-winning-streak-against-trail-blazers",
-          "title": "Preview: Utah Jazz Look to Extend Winning Streak Against Trail Blazers",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrSAtic_utjTk0hOuryj8uANTFBjW_c1om9mcEt1fuV6Y2SvVS1Kx1gDHrz6s"
-        },
-        {
-          "url": "https://www.si.com/betting/jazz-vs-trail-blazers-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-3-2026",
-          "title": "Jazz vs. Trail Blazers Prediction, Odds and Best NBA Prop Bets for Thursday, Dec. 3",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3sNIdRoYIz_1hVOB6ezf-6Prj-FGfROvOC2uVDcJjokeGeeenH2piZK3LayE"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/utah-jazz-vs-portland-trail-blazers-prediction-odds-6019932/",
-          "title": "Utah Jazz vs Portland Trail Blazers Prediction, Picks & Odds | NBA Thursday",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCj4UV2XZ6OMWPG8otSK-CWckdcenQc3GqfKqJSfgaGXVy8_o1Py9qxiJ_MGE"
-        }
-      ]
-    },
-    {
-      "query": "taylor swift",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-04T02:10:00Z",
-      "related_news_urls": [
-        "https://nypost.com/2026/12/03/sports/taylor-swift-expected-at-chiefs-rams-game-sofi-stadium-prepares/",
-        "https://www.hellomagazine.com/us/937621/taylor-swift-skips-travis-kelce-thanksgiving-game-heres-why/",
-        "https://www.usatoday.com/story/sports/nfl/chiefs/2026/12/03/is-taylor-swift-attending-chiefs-rams-thursday-night-football-game/93053757007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSywVVE0p2g4L0qzTKjMtgzF-N4yLjokXUHhGFJfi2Fl_pdx5hGV8pYViieink",
-      "image_credit": "New York Post",
-      "news": [
-        {
-          "url": "https://nypost.com/2026/12/03/sports/taylor-swift-expected-at-chiefs-rams-game-sofi-stadium-prepares/",
-          "title": "Exclusive | SoFi Stadium preparing for epic Taylor Swift return for Rams-Chiefs game",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSywVVE0p2g4L0qzTKjMtgzF-N4yLjokXUHhGFJfi2Fl_pdx5hGV8pYViieink"
-        },
-        {
-          "url": "https://www.hellomagazine.com/us/937621/taylor-swift-skips-travis-kelce-thanksgiving-game-heres-why/",
-          "title": "Taylor Swift nowhere to be seen at Travis Kelce's Thanksgiving game – here's why",
-          "publisher": "HELLO!",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkYZFJftsUjiC89ZI0qwOZZXzSBdyJ7l_i8lx9e-1b2ShQO-g7OrfpMSybDhU"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/nfl/chiefs/2026/12/03/is-taylor-swift-attending-chiefs-rams-thursday-night-football-game/93053757007/",
-          "title": "Is Taylor Swift at the Chiefs game? Status for 'TNF' vs. Rams",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2e-Pdi0VACc80qXFLFNiUAbq96wqsQOXDAdFHClaWNe4w6yCYpa3BMk67dpU"
-        }
-      ]
-    },
-    {
-      "query": "wild vs kings",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T02:10:00Z",
-      "related_news_urls": [
-        "https://lakingsinsider.com/2026/12/03/12-3-preview-laughts-to-like-about-21s-return-ot-so-improvements-zuccarello-on-minnesota-gustafsson-skating/",
-        "https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-preview-december-3-2026",
-        "https://sports.yahoo.com/nhl/articles/wild-vs-kings-game-preview-220553489.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9RF9VsIvr4m8pOCyVXT5V9Ycjp0LIPdEo3QQTntd6ij3jcJfJAHY-Of_Yg6s",
-      "image_credit": "LA Kings Insider",
-      "news": [
-        {
-          "url": "https://lakingsinsider.com/2026/12/03/12-3-preview-laughts-to-like-about-21s-return-ot-so-improvements-zuccarello-on-minnesota-gustafsson-skating/",
-          "title": "12/3 Preview - Laughts To Like About 21's Return + OT/SO Improvements, Zuccarello on Minnesota, Gustafsson Skating",
-          "publisher": "LA Kings Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9RF9VsIvr4m8pOCyVXT5V9Ycjp0LIPdEo3QQTntd6ij3jcJfJAHY-Of_Yg6s"
-        },
-        {
-          "url": "https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-preview-december-3-2026",
-          "title": "Wild at Kings projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/wild-vs-kings-game-preview-220553489.html",
-          "title": "Wild Vs Kings Game Preview: Kings Look for 5th Straight Win",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJmlLJ9hYRyqe62-5Rfokaydr3JxupIuElQ1JOU0NwBIPnNW8PTtQF9FF0nIk"
         }
       ]
     }
