@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T03:32:30.018542Z",
+  "checked_at": "2026-12-04T04:01:17.180673Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "vix",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T03:10:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-        "https://finance.yahoo.com/markets/article/wall-streets-fear-gauge-is-plummeting-signaling-a-calmer-stock-market-ahead-110000291.html",
-        "https://contrarianoutlook.com/the-fear-index-says-buy-this-8-3-tech-payer-is-our-pick/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-          "title": "The 'VIX' just did something it hasn't done in 40 years",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/article/wall-streets-fear-gauge-is-plummeting-signaling-a-calmer-stock-market-ahead-110000291.html",
-          "title": "Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS75ak28SuoDtjERKmjVvyZGnNb0mYwOnqeCevSvYpnkEWM9nZDFMQpG0p5rfY"
-        },
-        {
-          "url": "https://contrarianoutlook.com/the-fear-index-says-buy-this-8-3-tech-payer-is-our-pick/",
-          "title": "The “Fear Index” Says Buy. This 8.3% Tech Payer Is Our Pick",
-          "publisher": "Contrarian Outlook",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdX24dZtNb3VX-W3K3C2tk5r2v7XsapzQsgwPB-dQh9lfSlzkm1UVQ3kbdj3Y"
-        }
-      ]
-    },
-    {
-      "query": "matt nagy",
+      "query": "jazz nba",
       "approx_searches": "500+",
-      "published_at": "2026-12-04T03:10:00Z",
+      "published_at": "2026-12-04T03:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/giants-trying-balance-j-j-212344984.html",
-        "https://www.giants.com/video/oc-matt-nagy-on-j-j-mccarthy-s-aggressive-mindset",
-        "https://www.bigblueview.com/new-york-giants-analysis/182210/is-the-giants-explosive-passing-too-much-of-a-good-thing"
+        "https://www.cbssports.com/fantasy/basketball/news/jazzs-brice-sensabaugh-drawing-first-start-of-season/",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/brice-sensabaugh-gets-18-4-6-off-the-bench",
+        "https://www.rotowire.com/basketball/headlines/brice-sensabaugh-news-fuels-comeback-off-bench-542059"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHxGeTzw0LxGi1oZXahq8lW9VEFZrLmSZX6X4IWRU7dkE97R1Dae-NfG_FBO8",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoO0ACj5cIrDti-YR1mlCEeyh9T-4sUGuLYu4uSrZxv__v1zfKPNn6ir0iSR0",
+      "image_credit": "CBS Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/giants-trying-balance-j-j-212344984.html",
-          "title": "Giants Trying to Find 'Balance' With J.J. McCarthy's Gunslinger Mentality",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-brice-sensabaugh-drawing-first-start-of-season/",
+          "title": "Jazz's Brice Sensabaugh: Drawing first start of season",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHxGeTzw0LxGi1oZXahq8lW9VEFZrLmSZX6X4IWRU7dkE97R1Dae-NfG_FBO8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoO0ACj5cIrDti-YR1mlCEeyh9T-4sUGuLYu4uSrZxv__v1zfKPNn6ir0iSR0"
         },
         {
-          "url": "https://www.giants.com/video/oc-matt-nagy-on-j-j-mccarthy-s-aggressive-mindset",
-          "title": "OC Matt Nagy on J.J. McCarthy's 'aggressive mindset'",
-          "publisher": "Giants.com",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/brice-sensabaugh-gets-18-4-6-off-the-bench",
+          "title": "Brice Sensabaugh gets 18/4/6 off the bench",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_eycPyCjo3IS3_nYO6neULM19iKcWvLF2oPplMaYvOqg-GpAhTY6JNPclMAI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0zfX4I4VQTN7Q14yrZdkcs9LTJJkL4PKz3Ls7WWCNtLU0MhH0srE8LRsbn8g"
         },
         {
-          "url": "https://www.bigblueview.com/new-york-giants-analysis/182210/is-the-giants-explosive-passing-too-much-of-a-good-thing",
-          "title": "Is the Giants’ explosive passing too much of a good thing?",
-          "publisher": "Big Blue View",
+          "url": "https://www.rotowire.com/basketball/headlines/brice-sensabaugh-news-fuels-comeback-off-bench-542059",
+          "title": "Brice Sensabaugh News: Fuels comeback off bench",
+          "publisher": "RotoWire",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVEYc-5_G5utgw4YX5CXDrU66GMTQg4vLYTfqg8BQ2GsA0SrzXaPihNgTy3eg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD6X9ICVj1J4huomkSFuFQ8LCFZ0qUoc5RqZsuVVtgtXj5Q5sBXRYkReXfRW0"
         }
       ]
     },
     {
-      "query": "osa odighizuwa",
+      "query": "jean smart",
       "approx_searches": "200+",
-      "published_at": "2026-12-04T03:00:00Z",
+      "published_at": "2026-12-04T03:40:00Z",
       "related_news_urls": [
-        "https://standtogether.org/stories/strong-safe-communities/how-osa-odighizuwa-is-building-a-community-of-support-for-single-parents",
-        "https://www.nfl.com/news/nfl-week-12-sunday-aftermath-how-49ers-flipped-script-vs-seahawks-afc-playoff-race-tightens",
-        "https://www.49ers.com/news/morning-reports/morning-report-recap-seavssf-stats-postgame-reactions-and-more"
+        "https://www.creativereview.co.uk/uber-eats-global-christmas-film-jean-smart-special-us/",
+        "https://www.campaignlive.co.uk/article/uber-eats-nothing-left-to-do-but-christmas-by-special-us/4szbz6jgj05e0zhdyqzrhqqzxy",
+        "https://news.designrush.com/uber-eats-special-us-jean-smart-holiday-ad-global-roster-mother"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8AjMlSfNn2-_diJ7C5RjG3hOzL7KsKlf_Us187-VxNwbD_PthzXzGoNgTAHA",
-      "image_credit": "Stand Together",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROX3phB6i_NnfKi_79lr2-FSioHE3EA7Kqx1YoN6G8ZhP9WpLUytAX_QsRef8",
+      "image_credit": "Creative Review",
       "news": [
         {
-          "url": "https://standtogether.org/stories/strong-safe-communities/how-osa-odighizuwa-is-building-a-community-of-support-for-single-parents",
-          "title": "How Osa Odighizuwa is helping single parents build their own village",
-          "publisher": "Stand Together",
+          "url": "https://www.creativereview.co.uk/uber-eats-global-christmas-film-jean-smart-special-us/",
+          "title": "Uber Eats launches comedic Christmas ad starring Jean Smart",
+          "publisher": "Creative Review",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8AjMlSfNn2-_diJ7C5RjG3hOzL7KsKlf_Us187-VxNwbD_PthzXzGoNgTAHA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROX3phB6i_NnfKi_79lr2-FSioHE3EA7Kqx1YoN6G8ZhP9WpLUytAX_QsRef8"
         },
         {
-          "url": "https://www.nfl.com/news/nfl-week-12-sunday-aftermath-how-49ers-flipped-script-vs-seahawks-afc-playoff-race-tightens",
-          "title": "NFL Week 12 Sunday aftermath: How 49ers flipped script vs. Seahawks; AFC playoff race tightens",
-          "publisher": "NFL.com",
+          "url": "https://www.campaignlive.co.uk/article/uber-eats-nothing-left-to-do-but-christmas-by-special-us/4szbz6jgj05e0zhdyqzrhqqzxy",
+          "title": "Uber Eats \"Nothing left to do but Christmas\" by Special US",
+          "publisher": "Campaign UK",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQr-lm8mSG1BHljsggL_yvVXpOjUS5zRQcpBqt3-157lhMBlb4UIRQrTd0c3ds"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfPtygMxVhgyK2WyRa0rAWf6K25sQDS4YretLPENAuoqIylMkmvuNuKss_0Y8"
         },
         {
-          "url": "https://www.49ers.com/news/morning-reports/morning-report-recap-seavssf-stats-postgame-reactions-and-more",
-          "title": "Morning Report: Recap #SEAvsSF Stats, Postgame Reactions, and More 🗞️",
-          "publisher": "San Francisco 49ers",
+          "url": "https://news.designrush.com/uber-eats-special-us-jean-smart-holiday-ad-global-roster-mother",
+          "title": "Uber Eats Goes Global With Special US in Jean Smart Holiday Ad",
+          "publisher": "DesignRush",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQes8skW88EvsMe_VwarMc7irCrQ0fu0-1KCYnnDBH7AnpP-PUaHSbgA86MCLk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBEgyNsqAdS1QlNdICogRx6w0SvV7dWTlDrsVTbwIX6sCox6e4VYEGLZxuy1M"
         }
       ]
     },
     {
-      "query": "is emmett johnson playing today",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T02:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/espn-analyst-calls-kansas-city-183929708.html",
-        "https://www.si.com/onsi/fantasy/news/emmett-johnson-fantasy-football-rookies-thursday-night-football-rams-chiefs",
-        "https://nflmocks.com/nfl-rookie-rb-evolution-emmett-johnson-faces-new-challenge-chiefs-backfield-01m8z22rktgs"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpC1MTAChhYwdT9qysVbjUTLh2k8qwAhmz2YKALAvcGU9aclvS1--sQh6V_Yo",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/espn-analyst-calls-kansas-city-183929708.html",
-          "title": "ESPN analyst calls for Kansas City Chiefs to make an unorthodox change to keep Emmett Johnson on the field after Kenneth Walker returns",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpC1MTAChhYwdT9qysVbjUTLh2k8qwAhmz2YKALAvcGU9aclvS1--sQh6V_Yo"
-        },
-        {
-          "url": "https://www.si.com/onsi/fantasy/news/emmett-johnson-fantasy-football-rookies-thursday-night-football-rams-chiefs",
-          "title": "Emmett Johnson Headlines Fantasy Rookies for Thursday Night Football: Rams vs. Chiefs",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm3yoyfuhi9B-_OgnskMm8ksPH7pIrCVSquiuVoWO2BhBOGd575yFWhcoErT0"
-        },
-        {
-          "url": "https://nflmocks.com/nfl-rookie-rb-evolution-emmett-johnson-faces-new-challenge-chiefs-backfield-01m8z22rktgs",
-          "title": "NFL Rookie RB Evolution: Emmett Johnson faces a new challenge in the Chiefs' backfield",
-          "publisher": "NFL Mocks",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVOr_9XZORlPkUEl1gY96IYVHqkJDZcvbEq55nW_5uMWmQeBN4iggK6lEe6Nk"
-        }
-      ]
-    },
-    {
-      "query": "nepal vs italy",
+      "query": "rusty wright",
       "approx_searches": "200+",
-      "published_at": "2026-12-04T02:50:00Z",
+      "published_at": "2026-12-04T03:40:00Z",
       "related_news_urls": [
-        "https://www.cricinfo.com/story/eight-teams-four-spots-road-to-2027-world-cup-begins-with-qualifier-playoff-1565492",
-        "https://www.icc-cricket.com/news/nepal-aiming-high-at-cricket-world-cup-qualifier-playoff",
-        "https://www.thenationalnews.com/sport/cricket/2026/11/29/muhammad-waseem-to-keep-full-210000-ilt20-salary-after-being-overlooked-for-uae-tour-to-nepal/"
+        "https://gomocs.com/news/2026/12/2/football-class-of-2027-starts-with-nsd-early-period",
+        "https://www.timesfreepress.com/news/2026/dec/03/wright-eases-hard-line-stance-on-utc-players-who-enter-transfer-portal-opens-door-for-return/",
+        "https://www.local3news.com/local-sports/chattanooga-mocs-sign-five-on-early-national-signing-day/article_16472ba5-c6a6-4621-a513-f9f17ea66067.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBGyAPfp8ZUeh-PywoqZgTStMpQiNthrk3nzYVdGkjq61aHpdo9bSiK0HbUo4",
-      "image_credit": "Cricinfo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSAzKxuZkDg-RS05_aSTpSxAziat9O24gDbQNyyIg-WxiaF14gdq4LBeh04do",
+      "image_credit": "University of Tennessee at Chattanooga Athletics",
       "news": [
         {
-          "url": "https://www.cricinfo.com/story/eight-teams-four-spots-road-to-2027-world-cup-begins-with-qualifier-playoff-1565492",
-          "title": "Eight teams, four spots: road to 2027 World Cup begins with qualifier playoff",
-          "publisher": "Cricinfo",
+          "url": "https://gomocs.com/news/2026/12/2/football-class-of-2027-starts-with-nsd-early-period",
+          "title": "Class of 2027 Starts with NSD Early Period - University of Tennessee at Chattanooga Athletics",
+          "publisher": "University of Tennessee at Chattanooga Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBGyAPfp8ZUeh-PywoqZgTStMpQiNthrk3nzYVdGkjq61aHpdo9bSiK0HbUo4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSAzKxuZkDg-RS05_aSTpSxAziat9O24gDbQNyyIg-WxiaF14gdq4LBeh04do"
         },
         {
-          "url": "https://www.icc-cricket.com/news/nepal-aiming-high-at-cricket-world-cup-qualifier-playoff",
-          "title": "Nepal aiming high at Cricket World Cup Qualifier Playoff",
-          "publisher": "ICC",
+          "url": "https://www.timesfreepress.com/news/2026/dec/03/wright-eases-hard-line-stance-on-utc-players-who-enter-transfer-portal-opens-door-for-return/",
+          "title": "Wright eases hard-line stance on UTC players who enter transfer portal, opens door for return",
+          "publisher": "Chattanooga Times Free Press",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrqhm0aVnHPVLDRX5tDfhireCorWy5vMMddm9dAJgw3_5ODm_VvfjdMO8TB5A"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkkeqhZt05wpMN-idY-ziAL8XzxBlHHLpa4MOghd7_1CYjVNWrTPjLAuoLnBU"
         },
         {
-          "url": "https://www.thenationalnews.com/sport/cricket/2026/11/29/muhammad-waseem-to-keep-full-210000-ilt20-salary-after-being-overlooked-for-uae-tour-to-nepal/",
-          "title": "Muhammad Waseem to keep full $210,000 ILT20 salary after being overlooked for UAE tour to Nepal",
-          "publisher": "The National",
+          "url": "https://www.local3news.com/local-sports/chattanooga-mocs-sign-five-on-early-national-signing-day/article_16472ba5-c6a6-4621-a513-f9f17ea66067.html",
+          "title": "Chattanooga Mocs sign five on Early National Signing Day",
+          "publisher": "Local 3 News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9x7i3f-z2-xuHeihAXjanFrfWBPVJyYboqK_q3_5prdTFHZW6DO8iDoj5cao"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSX8_DU00dttOGS4uAjPHnXLJUkjmznunFNH5SRsSE4EAryC_fXrhpTxPk8-yw"
         }
       ]
     },
     {
-      "query": "uc davis basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T02:50:00Z",
-      "related_news_urls": [
-        "https://www.theaggie.org/2026/12/3/uc-davis-mens-basketball-causeway-classic-victory-sacramento-state",
-        "https://www.fubo.tv/news/ncaam/uc-davis-at-north-dakota-state-where-to-watch-stream-info-tv-channel-and-live-updates-december-03-2026/",
-        "https://www.bleachernation.com/picks/2026/12/03/summit-league-basketball-predictions-computer-picks-and-best-bets-december-4-2/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS74IvEneXfJAJP38G8PhccpvsIDF4fm6pXzwSPPNbgHxesKADdvzTP4-xBw9A",
-      "image_credit": "The California Aggie",
-      "news": [
-        {
-          "url": "https://www.theaggie.org/2026/12/3/uc-davis-mens-basketball-causeway-classic-victory-sacramento-state",
-          "title": "Aggies men’s basketball secure third consecutive Causeway Classic Victory",
-          "publisher": "The California Aggie",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS74IvEneXfJAJP38G8PhccpvsIDF4fm6pXzwSPPNbgHxesKADdvzTP4-xBw9A"
-        },
-        {
-          "url": "https://www.fubo.tv/news/ncaam/uc-davis-at-north-dakota-state-where-to-watch-stream-info-tv-channel-and-live-updates-december-03-2026/",
-          "title": "UC Davis at North Dakota State - Where to Watch, Stream Info, TV Channel, and Live Updates (December 03, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyBJ1I0yR7UYR_GkY75jV9mwxf2ZRfkthjDZN8TyH-EnqYHJMu8bHv7HxwcsE"
-        },
-        {
-          "url": "https://www.bleachernation.com/picks/2026/12/03/summit-league-basketball-predictions-computer-picks-and-best-bets-december-4-2/",
-          "title": "Summit League Basketball Predictions, Computer Picks and Best Bets | December 4",
-          "publisher": "Bleacher Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8X2-cSG_T1_RZWEJmbNmayZKcNTrOGNGUcn7BhVp2UvbqmDOn1gHFYgCrd9s"
-        }
-      ]
-    },
-    {
-      "query": "richard sherman",
+      "query": "openai",
       "approx_searches": "1000+",
-      "published_at": "2026-12-04T02:40:00Z",
+      "published_at": "2026-12-04T03:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/colin-cowherd-says-never-seen-171158096.html",
-        "https://demokratis.co.id/en/sherman-49ers-seahawks-analysis",
-        "https://www.yardbarker.com/nfl/articles/jason_kelce_has_now_named_who_he_thinks_are_the_most_complete_team_in_the_nfl/s1_17664_44646849"
+        "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+        "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+        "https://www.axios.com/2026/12/04/openai-cfo-sarah-friar"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR2I8FtNPXd1lZ0X8jAV9i4JjN5P5CbAWYWqVGcQf8fX57Jt_GAl6BoXuBPN0",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRqK2VpiBAEZc5fdEwijHgdZCcUoU6UdncCph5Y-3dDlQPBD2epJU2HGRRQM4",
+      "image_credit": "WSJ",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/colin-cowherd-says-never-seen-171158096.html",
-          "title": "Colin Cowherd says he’s ‘never seen’ anything like what the San Francisco 49ers have right now",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+          "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR2I8FtNPXd1lZ0X8jAV9i4JjN5P5CbAWYWqVGcQf8fX57Jt_GAl6BoXuBPN0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRqK2VpiBAEZc5fdEwijHgdZCcUoU6UdncCph5Y-3dDlQPBD2epJU2HGRRQM4"
         },
         {
-          "url": "https://demokratis.co.id/en/sherman-49ers-seahawks-analysis",
-          "title": "Sherman Calls 49ers NFLs Best After Seahawks Victory",
-          "publisher": "Demokratis.co.id",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+          "title": "Asian Stocks to Track US Chip Rally, Bitcoin Sinks: Markets Wrap",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPId_Op_ldW9oWi8MXfwmssmg8tLLkQaaPeklLL4kN7cUPndDwcdBpym6Bd-k"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQufUoi1w-xBpwdUEDgrFEnN2UCOXhGqMSzFwmmweeKLfRh-TsNMhnUjoThMLs"
         },
         {
-          "url": "https://www.yardbarker.com/nfl/articles/jason_kelce_has_now_named_who_he_thinks_are_the_most_complete_team_in_the_nfl/s1_17664_44646849",
-          "title": "Jason Kelce has now named who he thinks are ‘the most complete’ team in the NFL",
-          "publisher": "Yardbarker",
+          "url": "https://www.axios.com/2026/12/04/openai-cfo-sarah-friar",
+          "title": "Exclusive: OpenAI CFO says trust, monetization top of mind for investors",
+          "publisher": "Axios",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6KU5KefT4B5R1nt5P5dQjCJzJK1dd9uAxraFGIbd9ZJYKEg6tKZgQB7e5Kdk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDtZwuwRtjauoGCxbV36IFuHIzwBKxx_tig6hwjGbKGbucwiXCVNjexdld9P8"
         }
       ]
     },
     {
-      "query": "anthony davis",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T02:40:00Z",
+      "query": "seattle kraken",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-04T03:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
-        "https://bleacherreport.com/articles/25539996-ranking-top-10-nba-trade-targets-right-now-plus-landing-spots",
-        "https://sports.yahoo.com/nba/articles/kendrick-perkins-wish-list-wizards-020702211.html"
+        "https://www.espn.com/nhl/story/_/id/50678753/simon-edvinsson-calls-red-wings-contract-offer-slap-face",
+        "https://www.nhl.com/news/moritz-seider-trusts-detroit-red-wings-gm-horcoff-to-get-simon-edvinsson-decision-right",
+        "https://www.nytimes.com/athletic/7834458/2026/12/03/maple-leafs-simon-edvinsson-offer-sheet/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYE_GfgmB24VVASwYM7hVs4zZUb2yV1r5qvxljKmDK489j1GKXmh8eHkIdNj4",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEa-DaDQbyBk9U8TPun-gRCULsunht88pcn4itpIj6hZUe0y-vn5OfVnps1ng",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
-          "title": "Five NBA blockbuster trades that shouldn't wait for February",
+          "url": "https://www.espn.com/nhl/story/_/id/50678753/simon-edvinsson-calls-red-wings-contract-offer-slap-face",
+          "title": "Simon Edvinsson calls Red Wings contract offer slap in face",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYE_GfgmB24VVASwYM7hVs4zZUb2yV1r5qvxljKmDK489j1GKXmh8eHkIdNj4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEa-DaDQbyBk9U8TPun-gRCULsunht88pcn4itpIj6hZUe0y-vn5OfVnps1ng"
         },
         {
-          "url": "https://bleacherreport.com/articles/25539996-ranking-top-10-nba-trade-targets-right-now-plus-landing-spots",
-          "title": "Ranking Top 10 NBA Trade Targets Right Now, Plus Landing Spots",
-          "publisher": "Bleacher Report",
+          "url": "https://www.nhl.com/news/moritz-seider-trusts-detroit-red-wings-gm-horcoff-to-get-simon-edvinsson-decision-right",
+          "title": "Seider, Red Wings ‘trust’ GM to make right decision on Edvinsson",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCHvXmQa2BUTxQicuQwxeCBWUWXtlfdbN8l0FKidUU6j0UwkvwIEInAajyfZ0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTadpNoilICGZPn_UM6KSH14oOIAIx9bhL25QU3Ouz45kcm9Z4vsRyrjlpAzI0"
         },
         {
-          "url": "https://sports.yahoo.com/nba/articles/kendrick-perkins-wish-list-wizards-020702211.html",
-          "title": "Kendrick Perkins’ wish list for Wizards’ Anthony Davis trade includes Timberwolves, Warriors",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nytimes.com/athletic/7834458/2026/12/03/maple-leafs-simon-edvinsson-offer-sheet/",
+          "title": "Maple Leafs tried to acquire Simon Edvinsson ahead of RFA deadline: Sources",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqk0AHzKnVL51BKEapiPz9l5UpYy2MpyyhAUnC9-ue4vp4JOcrkmMzaasyj8c"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMsZ6W2jXLHltVs6ZAcE0CsXcLDuhwI8DPBAs3XJvTA-7hCtQ5Bh1adjOT9AE"
         }
       ]
     },
     {
-      "query": "christian gonzalez",
+      "query": "jusuf nurkic",
       "approx_searches": "500+",
-      "published_at": "2026-12-04T02:40:00Z",
+      "published_at": "2026-12-04T03:30:00Z",
       "related_news_urls": [
-        "https://www.chargers.com/news/injury-update-justin-herbert-kimani-vidal-omarion-hampton-fantasy-week-13",
-        "https://www.cbssports.com/fantasy/football/news/chargers-kimani-vidal-misses-practice-thursday/",
-        "https://www.fantasypros.com/nfl/news/623601/kimani-vidal-inefficient-loss-sunday.php"
+        "https://thejnotes.com/jusuf-nurkic-showing-why-jazz-traded-walker-kessler-lakers",
+        "https://www.nytimes.com/athletic/7830452/2026/12/02/warriors-curry-night-night-nurkic-lendeborg-jazz/",
+        "https://www.yardbarker.com/nba/articles/watch_are_you_allowed_to_do_a_night_night_with_4_wins/s1_15653_44650738"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJIfUNq7x2mMvHwIRpayxtrvGNw-oBnPzOQ-0Uq_vY9EEc3rSO2jer8QTwxmw",
-      "image_credit": "Los Angeles Chargers",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyFl2djScNcfGVAzyuxmHM-JR2wBoMZ01YKA-RzqE9CTZXbIs1vJymBOE0d6Y",
+      "image_credit": "The J-Notes",
       "news": [
         {
-          "url": "https://www.chargers.com/news/injury-update-justin-herbert-kimani-vidal-omarion-hampton-fantasy-week-13",
-          "title": "5 Takeaways: Vidal to Miss 'At Least 2 Weeks'; Updates on Herbert & More From Jim Harbaugh",
-          "publisher": "Los Angeles Chargers",
+          "url": "https://thejnotes.com/jusuf-nurkic-showing-why-jazz-traded-walker-kessler-lakers",
+          "title": "Jusuf Nurkic is showing why Jazz traded Walker Kessler to Lakers",
+          "publisher": "The J-Notes",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJIfUNq7x2mMvHwIRpayxtrvGNw-oBnPzOQ-0Uq_vY9EEc3rSO2jer8QTwxmw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyFl2djScNcfGVAzyuxmHM-JR2wBoMZ01YKA-RzqE9CTZXbIs1vJymBOE0d6Y"
         },
         {
-          "url": "https://www.cbssports.com/fantasy/football/news/chargers-kimani-vidal-misses-practice-thursday/",
-          "title": "Chargers' Kimani Vidal: Misses practice Thursday",
-          "publisher": "CBS Sports",
+          "url": "https://www.nytimes.com/athletic/7830452/2026/12/02/warriors-curry-night-night-nurkic-lendeborg-jazz/",
+          "title": "The Warriors were up 21. Jusuf Nurkić gave them a wake-up call with the ‘Night night’",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC-TMXqyIGxAjfHv21u2W_3cfbfOQIeucM7O0_a5XtkTH1k96JwnrKEByXVIg"
         },
         {
-          "url": "https://www.fantasypros.com/nfl/news/623601/kimani-vidal-inefficient-loss-sunday.php",
-          "title": "Kimani Vidal inefficient in loss Sunday",
-          "publisher": "FantasyPros",
+          "url": "https://www.yardbarker.com/nba/articles/watch_are_you_allowed_to_do_a_night_night_with_4_wins/s1_15653_44650738",
+          "title": "Watch: “Are you allowed to do a night night with 4 wins?”",
+          "publisher": "Yardbarker",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeEFZZuvq2gbuZiFO2XA4xmhE6nUU94G4wQDequijc8X4qJRMsH7WRrTRNgPE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHB0EALB1TT1qJsrns6lMYNq8XCpaNzVfOMznOrNbIabPHXrB0FbgsrxBnKvg"
         }
       ]
     },
     {
-      "query": "andrew wiggins",
+      "query": "trinity",
       "approx_searches": "500+",
-      "published_at": "2026-12-04T02:40:00Z",
+      "published_at": "2026-12-04T03:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/andrew-wiggins-decline-created-64-134204843.html",
-        "https://www.rotowire.com/basketball/headlines/andrew-wiggins-news-rough-season-continues-541989",
-        "https://allucanheat.com/andrew-wiggins-is-playing-his-way-out-of-the-rotation-and-off-the-heat"
+        "https://www.netflix.com/tudum/articles/trinity-cast-guide",
+        "https://www.theguardian.com/tv-and-radio/2026/dec/01/trinity-review-jed-mercurio-nuclear-thriller-so-terrible-its-criminal",
+        "https://www.forbes.com/sites/paultassi/2026/12/03/netflixs-big-new-top-10-show-is-a-record-rotten-tomatoes-disaster/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-FLJLZixLsa0X201gU-gKbx9WvLUZE_R_wVrHBajnfPVevPSYFoLZ-g-vnws",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS47mwlOraeLZcmkrZ_G1p07r1HWbSCM5o9yOA-VznTywa4HQcl3Wk3BMTYqkI",
+      "image_credit": "Netflix",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/andrew-wiggins-decline-created-64-134204843.html",
-          "title": "Andrew Wiggins’ Decline Has Created A $64 Million Problem For The Miami Heat",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.netflix.com/tudum/articles/trinity-cast-guide",
+          "title": "Meet the Cast of Trinity , with Gugu Mbatha-Raw and Richard Madden at the Helm",
+          "publisher": "Netflix",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-FLJLZixLsa0X201gU-gKbx9WvLUZE_R_wVrHBajnfPVevPSYFoLZ-g-vnws"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS47mwlOraeLZcmkrZ_G1p07r1HWbSCM5o9yOA-VznTywa4HQcl3Wk3BMTYqkI"
         },
         {
-          "url": "https://www.rotowire.com/basketball/headlines/andrew-wiggins-news-rough-season-continues-541989",
-          "title": "Andrew Wiggins News: Rough season continues",
-          "publisher": "RotoWire",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/01/trinity-review-jed-mercurio-nuclear-thriller-so-terrible-its-criminal",
+          "title": "Trinity review – Jed Mercurio’s nuclear thriller is so terrible it’s criminal",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAYXDi_3mNSeh7D6iOx4zIi_x3KCNTIh5Noy0Czr4Nnlwto2dNuT-BmMTUZ5Q"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaLAdToXJgeN-dE7Pl7EUo906LmhJ6NtB1N10zptAfD3gle8yiFtlJkDMHE2I"
         },
         {
-          "url": "https://allucanheat.com/andrew-wiggins-is-playing-his-way-out-of-the-rotation-and-off-the-heat",
-          "title": "Andrew Wiggins is playing his way out of the rotation (and off the Heat)",
-          "publisher": "All U Can Heat",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/03/netflixs-big-new-top-10-show-is-a-record-rotten-tomatoes-disaster/",
+          "title": "Netflix’s Big New Top 10 Show Is A Record Rotten Tomatoes Disaster",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBT8bG1MgeMp94DDhnPvJhP_xOYuTcd9ow8mNY5aRpiYyfRyaQO9_EEhp_PUM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr-iMc_YwRldZa7MevSCuCpvtzyKB6ouPmNz2cF7Ap-FJgULzS7pCuz-uzeRA"
+        }
+      ]
+    },
+    {
+      "query": "jaclyn smith",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T03:30:00Z",
+      "related_news_urls": [
+        "https://pagesix.com/2026/12/03/celebrity-news/charlies-angels-star-breaks-into-tears-while-addressing-devastating-health-battle/",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/charlies-angels-star-jaclyn-smith-224535464.html",
+        "https://www.newsbytesapp.com/news/entertainment/charlies-angelss-smith-says-cancer-diagnosis-changed-her-perspective/tldr"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShFRGkyI_LT12GF_Ec1tu_yi9vUc6IGbSyBLc7bSH2fm4m5dHr5NyATDK6pVs",
+      "image_credit": "Page Six",
+      "news": [
+        {
+          "url": "https://pagesix.com/2026/12/03/celebrity-news/charlies-angels-star-breaks-into-tears-while-addressing-devastating-health-battle/",
+          "title": "‘Charlie’s Angels’ star breaks into tears while addressing devastating health battle",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShFRGkyI_LT12GF_Ec1tu_yi9vUc6IGbSyBLc7bSH2fm4m5dHr5NyATDK6pVs"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/charlies-angels-star-jaclyn-smith-224535464.html",
+          "title": "Charlie's Angels star Jaclyn Smith breaks down about 'new lease on life' following challenging health battle",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmntdAtSC1aP0eM6_d11wTCagfKgnoipeULa3PbpilCw5RA5q0eC1QANXBc0Y"
+        },
+        {
+          "url": "https://www.newsbytesapp.com/news/entertainment/charlies-angelss-smith-says-cancer-diagnosis-changed-her-perspective/tldr",
+          "title": "'Charlie's Angels's Smith says cancer diagnosis changed her perspective",
+          "publisher": "NewsBytes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKm3agBO7Q-vLF990yJiJbi_ZAa8rawmSZzwdb-1E0PhzxqGhE1sR4CrK78RI"
+        }
+      ]
+    },
+    {
+      "query": "utah valley basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T03:30:00Z",
+      "related_news_urls": [
+        "https://www.fubo.tv/news/ncaam/long-beach-state-vs-utah-valley-where-to-watch-stream-info-tv-channel-and-live-updates-december-03-2026/",
+        "https://www.bleachernation.com/how-to-watch/2026/12/03/how-to-watch-utah-valley-wolverines-vs-long-beach-state-beach-live-stream-or-on-tv/",
+        "https://sports.betmgm.com/en/blog/ncaab/utah-valley-long-beach-state-prediction-odds-picks-dec-3-college-basketball-jaa/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS7Ip38y37ETNpRNZiKbnQsjXZAd87VqZMKvDrsKA4-cP1xPCzwtdOuaGYJNg",
+      "image_credit": "Fubo",
+      "news": [
+        {
+          "url": "https://www.fubo.tv/news/ncaam/long-beach-state-vs-utah-valley-where-to-watch-stream-info-tv-channel-and-live-updates-december-03-2026/",
+          "title": "Long Beach State vs Utah Valley - Where to Watch, Stream Info, TV Channel, and Live Updates (December 03, 2026)",
+          "publisher": "Fubo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQS7Ip38y37ETNpRNZiKbnQsjXZAd87VqZMKvDrsKA4-cP1xPCzwtdOuaGYJNg"
+        },
+        {
+          "url": "https://www.bleachernation.com/how-to-watch/2026/12/03/how-to-watch-utah-valley-wolverines-vs-long-beach-state-beach-live-stream-or-on-tv/",
+          "title": "How to Watch Utah Valley Wolverines vs. Long Beach State Beach: Live Stream or on TV",
+          "publisher": "Bleacher Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6h60HEmei-pncfhSD3H5Z5gnFSZcZZ6IXEuw7rNumdHIWFR1N4KMMAW_qhuE"
+        },
+        {
+          "url": "https://sports.betmgm.com/en/blog/ncaab/utah-valley-long-beach-state-prediction-odds-picks-dec-3-college-basketball-jaa/",
+          "title": "Utah Valley vs Long Beach State Prediction, Odds & Best Bets Today – NCAAB, Dec. 3",
+          "publisher": "sports.betmgm.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWNbDJpVAGEouB_Gx416W98HNYv73Fpryzse4qUgpR6QHrUPmevUm89dHohiI"
+        }
+      ]
+    },
+    {
+      "query": "dallas roberts",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T03:20:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66139550/?ref_=int_nwr_1",
+        "https://www.tvinsider.com/1306837/law-order-dallas-roberts-character-maura-tierney-james-badge-dale/",
+        "https://bleedingcool.com/tv/law-order-season-26-fall-finale-tonight-s26e07-class-war-preview/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThg_84-jdgeAH8gNttyQ2lDs1x6I3KA8mAkleKqtTedgUN2sgu4g6D7p_Vh-Q",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66139550/?ref_=int_nwr_1",
+          "title": "Law & Order December 3 New Episode 7 Spoilers Reveal A Real Estate Investor Murder Scandal Happens And More",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThg_84-jdgeAH8gNttyQ2lDs1x6I3KA8mAkleKqtTedgUN2sgu4g6D7p_Vh-Q"
+        },
+        {
+          "url": "https://www.tvinsider.com/1306837/law-order-dallas-roberts-character-maura-tierney-james-badge-dale/",
+          "title": "Dallas Roberts on Returning to 'Law & Order,' Reuniting With Maura Tierney & James Badge Dale",
+          "publisher": "TV Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ0uobdW8QlgXjwCEhJEX4tQql1zc6cwXrXzZofLNKzil1nOEXo4u3Il0SiNU"
+        },
+        {
+          "url": "https://bleedingcool.com/tv/law-order-season-26-fall-finale-tonight-s26e07-class-war-preview/",
+          "title": "Law & Order Season 26 Fall Finale Tonight! S26E07: \"Class War\" Preview",
+          "publisher": "Bleeding Cool News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsFsOCtva2mMq682_m0xHLfsVXk5Vm4pRiBKDXrBLN0GOPHurTctb5McNdOy8"
         }
       ]
     }
