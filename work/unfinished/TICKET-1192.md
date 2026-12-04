@@ -4,22 +4,22 @@ project: "Bubbles and Robot Brain — real execution recovery"
 state: blocked
 dot: "🟠"
 progress_percent: unknown
-progress_basis: "Merged credential-bridge recovery verified; context/skill checks exercised; live signed runner remains blocked by upstream HTTP 429"
-sessions_spent: 2
+progress_basis: "Credential-bridge recovery previously verified; PR #1827 integration in progress; live signed runner and Android acceptance remain unverified"
+sessions_spent: 3
 sessions_remaining_estimate: unknown
-agent: ChatGPT
+agent: Copilot
 lease_id: null
 lease_expires_at: null
 task_session_id: null
 fence: null
 repo: www-infinity4/QuantaPhi
-branch: fix/bubbles-skill-catalog-recovery-20261126
+branch: fix/bubbles-unexecuted-job-status-20261107
 head_sha: null
 merged: false
 deployed: false
 live_verified: false
-next_action: "Verify signed Brain admission after upstream quota recovery or a verified replacement host, then continue existing guarded source release and live acceptance"
-blocker: "Post-merge Moltnook run 45855118316 reports brain_runner_rate_limited_http_429; QuantaPhi returns Cloudflare 1027. Replacement Google/local inference host remains unverified."
+next_action: "Run focused integration checks and exact-head CI on PR #1827, obtain independent review, then verify signed Brain admission and guarded release with live Android acceptance"
+blocker: "PR #1827 exact-head CI and independent release review remain pending; initial merge-head workflows reported action_required. Earlier Moltnook run 45855118316 reported brain_runner_rate_limited_http_429 and QuantaPhi returned Cloudflare 1027; current live recovery and Android acceptance are unverified."
 ---
 
 # Canonical issue
@@ -106,6 +106,18 @@ A fresh reviewer approved source merge with BUBBLE_BITS_ENABLED absent/OFF after
 - Focused source suites and the hosted Docker isolation probe passed. GitHub surfaced fixtures that relied on old classifier or source-review syntax. Those were corrected and require CI on the new heads.
 - State is source tested, with exact-head review, guarded release and a signed live chat repair pending. One documented session. Overall completion and remaining sessions are unknown. No coordinator lease was claimed. Next action is to verify the revised PR checks and independent review.
 
+
+## 2026-11-07 CT · Chiller job-status source repair continuation
+- Session ledger field `sessions_spent: 2` is a conservative minimum: the pre-existing recorded session plus the current verified repair continuation. Earlier narrative notes are retained but not treated as extra independently counted sessions without a distinct session ID; the exact total historical count is not established.
+
+
+- Reused issue [#1192](https://github.com/www-infinity4/QuantaPhi/issues/1192), Bubble Bits [#1296](https://github.com/www-infinity4/QuantaPhi/issues/1296) and [PR #1827](https://github.com/www-infinity4/QuantaPhi/pull/1827); no coordinator lease/owner receipt was claimed, lease and fence remain null. This is another source engineering session, not a finished live job.
+- Reproduced the owner's screenshot: raw model-proposed `check_job_status` JSON was shown as though a tool call, while two context checks were miscounted as work. Added a reply guard, separate context rows, and an authenticated read-only Chiller branch status route using the existing signed owner Brain ingress. Branch ref and GitHub numeric repository identity are validated; an absent branch never proves a runner ran.
+- Existing Bubbles iteration display still numbered the first real action as 3 after two context rows. Added regression first; observed red `Iteration 3`; fixed separate technical ordinal and observed green `Iteration 1` with no wallet mint or pending context row.
+- Review found that the branch-read endpoint initially created an ephemeral random receipt ID without persistent evidence. Added new `test/bubbles-branch-receipt-storage.test.mjs`, the bounded (≤32) Durable Object read receipt store, readback before `status:complete`, invalid/missing evidence rejection, and CI coverage. Local source harness passed: 32 retained distinct records after 37 reads; invalid metadata rejected without storage write. **GitHub Actions CI on current code head is still pending at checkpoint time.**
+- Last pre-receipt-change Bubbles head `653bcfd5e219f5aed22a7ca36f3b009390916fd7` passed Bubbles unified interface, Bubbles Bits, real tool results, Android chat source checks and Robot Brain diagnostic; unrelated Artist radio source reliability test failed. **Current source code head** `7dc0f435614ec9d2361f0d45eba741e82cbb33bd` must pass its own CI before approval/merge.
+- PR #1827 was marked ready for review and mergeable, but Copilot left `COMMENTED` review stating insufficient quota; no independent approval. The last authenticated Cloudflare deployment inspection showed the active `infinity-brain-clock` deployment predates the PR change. No merge, production deploy, signed owner chat, wallet credit, or Android hardware result is claimed.
+- Scope completion estimate remains **unknown** because the final live signed conversation and phone acceptance remain untested; this is not a percentage of generated source. Single next action: read the current exact-head CI; correct any regression on this same PR. Then secure independent review/approval, guarded merge/deployment and one owner-signed end-to-end status request that returns a stored receipt in the original chat.
 ## November 8 CT · Bubbles native-capability discovery (bounded source repair)
 
 - Reused canonical issue #1192 and the historical semantic orchestration design PR #786 (draft/unmergeable); no duplicate issue, owner key or adapter was created. No coordinator lease was acquired. This slice is confined to the already registered public `bubbles-tools` gateway.
@@ -150,3 +162,12 @@ Evidence: QuantaPhi PR #2145. Production verification remains pending.
 - Actual post-merge signed workflow [45855118316](https://github.com/www-infinity4/Moltnook/actions/runs/45855118316), job `140031341280`, passed its 48 bridge/runner/promotion tests and then failed with `brain_runner_rate_limited_http_429`. This is a verified failure classification, not successful Brain execution or model inference. Public QuantaPhi independently returned HTTP 429 with Cloudflare error 1027.
 - The QuantaPhi context/skills sweep exposed a stale Organic Computation catalog test: it still asserted that no executor source existed after merged #889 implemented the read-only adapter. Correct only that test to require the current source-implemented/pending-deployment status and live-verification wording, continuing #891. Do not change the capability to deployed or connected.
 - Overall progress and historical session total remain unknown; `sessions_spent: 2` retains the prior recorded session plus this documented session. No production Worker promotion, credential reset, paid plan, DNS change, owner grant renewal or physical Android acceptance occurred. The next live recovery dependency is upstream quota recovery or an actually verified replacement runtime under #2110.
+
+## 2026-12-03 UTC · PR #1827 main integration
+
+- Reused issue #1192 and PR #1827; integrating current main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66` with PR head `fd4ad1c80887d53c33d5f166bd69996fba3ba86d`. Cache pins are refreshed for the combined Bubbles sources; both histories and existing safeguards are retained.
+- Historical CI logs identify stale artist-track assertions, an invalid ledger session count and a subsequent artist-test syntax error; the prior branch repaired these. Integration tests and exact-head CI remain pending at this checkpoint.
+- `sessions_spent: 3` is a conservative increment of the previously recorded count, not a verified historical total. Overall progress and remaining sessions remain unknown; no deployment, signed job execution, wallet credit or Android acceptance is claimed.
+- Merge commit `7100de5fa6aae54aea729bad2b776c1f32d31fbd` combined both parents. Local artist/ledger checks passed 21/21, Bubbles focused checks passed 167/167 and remaining unified checks passed 180/180. The first 30 GitHub workflow runs observed for that head were `action_required`, not passes.
+- Independent source review found branch-ref truncation, compound-request interception, ambiguous title matching, repository casing mismatch, and receipt-storage errors escaping the Durable Object concurrency gate. Added regressions and fixes, including a second review pass for punctuation and valid hyphenated refs; the follow-up Bubbles suite passed 201/201 locally. Exact-head GitHub checks and independent release review remain outstanding.
+- CodeQL timed out after reporting seven alerts in files unchanged against main; its scan is incomplete and is not a clean security receipt.
