@@ -25,7 +25,7 @@ export function mountXTwitterCard(root){
  const tabs=el('nav','xt-tabs');tabs.setAttribute('aria-label','X card sections');tabs.setAttribute('role','tablist');
  const labels=[['public','Public'],['following','Following'],['post','One post'],['spaces','Live Spaces'],['archive','Saved Spaces'],['profile','Profile']];
  const tabButtons=new Map();
- for(const [id,label] of labels){const b=el('button','xt-tab',label);b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',String(id===state.tab));b.addEventListener('click',()=>{state.tab=id;select();if(id==='post'&&!state.singleId){render();return}void load()});tabButtons.set(id,b);tabs.append(b)}
+ for(const [id,label] of labels){const b=el('button','xt-tab',label);b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-selected',String(id===state.tab));b.addEventListener('click',()=>{state.tab=id;select();void load()});tabButtons.set(id,b);tabs.append(b)}
  const search=el('div','xt-search'),topic=el('input','xt-topic');topic.type='search';topic.value='technology';topic.maxLength=60;topic.placeholder='Topic on X';topic.setAttribute('aria-label','Search public X posts or live Spaces');
  const searchButton=el('button','xt-button','Search');searchButton.type='button';
  searchButton.addEventListener('click',()=>{state.topic=topic.value.trim();void load()});
@@ -54,8 +54,7 @@ export function mountXTwitterCard(root){
  const feedback=el('p','xt-feedback');feedback.setAttribute('role','status');
  append(actions,cancel,send);append(dialog,dialogTitle,dialogNote,textarea,counter,feedback,actions);
  append(card,head,postSearch,tabs,search,notice,timeline,footer,dialog);root.replaceChildren(card);
- let replyTo=null;
- let queuedLoad=false;
+ let replyTo=null,readQueued=false,hasRequestedRead=false;
  const openComposer=(id=null)=>{replyTo=id;dialogTitle.textContent=id?'Reply on X':'Compose on X';textarea.value='';counter.textContent='0 / 280';feedback.textContent='';if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');textarea.focus()};
  const closeComposer=()=>{if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open')};
  textarea.addEventListener('input',()=>{counter.textContent=Array.from(textarea.value).length+' / 280'});
@@ -76,7 +75,7 @@ export function mountXTwitterCard(root){
   if(!response.ok||payload.error)throw Error(payload.error||'X service returned '+response.status);
   return payload;
  }
- const status=s=>{state.notice=s;notice.textContent=s};
+ const status=message=>{notice.textContent=message};
  function select(){
   for(const [id,b] of tabButtons)b.setAttribute('aria-selected',String(state.tab===id));
   search.hidden=!['public','spaces'].includes(state.tab);
@@ -138,8 +137,7 @@ export function mountXTwitterCard(root){
   if(state.pending)return;state.pending=true;refresh.disabled=true;let reload=false;
   try{const result=await api(path,'POST',payload);if(result.ok&&result.source==='x_api_confirmed'){status(success+' · confirmed by X.');reload=state.tab!=='spaces';}else status('X did not confirm that action.')}
   catch(e){status('X action not completed: '+String(e.message||e))}
-  finally{state.pending=false;refresh.disabled=false}
-  if(reload)void load();
+  finally{finishRequest(reload)}
  }
  send.addEventListener('click',async()=>{
   if(state.pending||!state.canPost)return;
@@ -150,37 +148,80 @@ export function mountXTwitterCard(root){
    if(result.ok&&result.source==='x_api_confirmed'){feedback.textContent='Published on X · '+result.postId;status('X confirmed your '+(replyTo?'reply.':'post.'));closeComposer();reload=true;}
    else feedback.textContent='X did not confirm the post; do not retry until checked.';
   }catch(e){feedback.textContent='Could not confirm a post: '+String(e.message||e)+'. Check your X account before retrying.'}
-  finally{state.pending=false;send.disabled=false}
-  if(reload)void load();
+  finally{send.disabled=false;finishRequest(reload)}
  });
+ function finishRequest(reload=false){
+  state.pending=false;
+  refresh.disabled=false;
+  if(readQueued||reload){
+   readQueued=false;
+   void load();
+  }
+ }
  async function load(){
-  if(state.pending){queuedLoad=true;return}
-  const requestedTab=state.tab,requestedTopic=state.topic;
-  state.pending=true;refresh.disabled=true;status('Reading X source data…');
-  // Never keep stale live cards visible after a failed refresh.
-  if(state.tab==='spaces'){state.spaces=[];render()}
+  hasRequestedRead=true;
+  timeline.replaceChildren();
+  fetched.textContent='';
+  status('Reading X source data…');
+  // Keep one request in flight. A later selection supersedes its result.
+  if(state.pending){readQueued=true;return}
+  const {tab,topic:query,singleId}=state;
+  Object.assign(state,{posts:[],spaces:[],profile:null,archive:[],single:null,updatedAt:null});
+  if(tab==='post'&&!singleId){status('Paste a post URL or ID to read it here.');render();return}
+  state.pending=true;
+  refresh.disabled=true;
   try{
    const account=await api('/v1/x/account');
+   if(readQueued)return;
    state.connected=Boolean(account.xConnected);state.canPost=Boolean(account.canPost);state.canLike=Boolean(account.canLike);
    if(!state.connected){
-    state.posts=[];state.spaces=[];state.profile=null;state.archive=[];
     status('Connect X once to load genuine feeds and reply in this card. X permission is requested on its official consent screen.');render();return;
    }
-   let result;
-   if(state.tab==='post'&&state.singleId){result=await api('/v1/x/post?id='+encodeURIComponent(state.singleId));state.single=result.post||null}
-   if(state.tab==='profile'){result=await api('/v1/x/profile');state.profile=result}
-   if(state.tab==='public'||state.tab==='following'){result=await api('/v1/x/timeline?feed='+state.tab+(state.tab==='public'?'&q='+encodeURIComponent(state.topic):''));state.posts=result.posts||[]}
-   if(state.tab==='spaces'){result=await api('/v1/x/spaces/live?q='+encodeURIComponent(state.topic));state.spaces=(result.spaces||[]).filter(s=>s.state==='live')}
-   if(state.tab==='archive'){result=await api('/v1/x/archive');state.archive=result.spaces||[]}
-   if(state.tab!==requestedTab||state.topic!==requestedTopic){queuedLoad=true;return}
+   const endpoints={
+    public:'/v1/x/timeline?feed=public&q='+encodeURIComponent(query),
+    following:'/v1/x/timeline?feed=following',
+    spaces:'/v1/x/spaces/live?q='+encodeURIComponent(query),
+    archive:'/v1/x/archive',
+    profile:'/v1/x/profile',
+    post:'/v1/x/post?id='+encodeURIComponent(singleId)
+   };
+   const result=await api(endpoints[tab]);
+   if(readQueued)return;
+   if(tab==='public'||tab==='following')state.posts=result.posts||[];
+   if(tab==='spaces')state.spaces=(result.spaces||[]).filter(space=>space.state==='live');
+   if(tab==='archive')state.archive=result.spaces||[];
+   if(tab==='profile')state.profile=result;
+   if(tab==='post')state.single=result.post||null;
    state.updatedAt=result?.fetchedAt||new Date().toISOString();
-   status(state.tab==='post'?'One verified X post loaded inside this card.':state.tab==='spaces'?'Live-only X Space results · refreshes while this tab is visible.':state.tab==='archive'?'Showing indexed Space links, not verified X API playback.':state.canPost?'Showing genuine X posts. Reply without leaving the card.':'Showing genuine X posts. Select Enable posting to authorize in-card replies.');
+   status(tab==='post'?'One verified X post loaded inside this card.':tab==='spaces'?'Live-only X Space results · refreshes while this card is on screen.':tab==='archive'?'Showing indexed Space links, not verified X API playback.':state.canPost?'Showing genuine X posts. Reply without leaving the card.':'Showing genuine X posts. Select Enable posting to authorize in-card replies.');
    render();
-  }catch(e){if(state.tab==='spaces')state.spaces=[];if(state.tab==='post')state.single=null;if(state.tab==='public'||state.tab==='following')state.posts=[];status('X data unavailable: '+String(e.message||e)+'. No estimated or stale records displayed.');render()}
-  finally{state.pending=false;refresh.disabled=false;if(queuedLoad){queuedLoad=false;void load()}}
+  }catch(e){
+   if(readQueued)return;
+   status('X data unavailable: '+String(e.message||e)+'. No estimated or stale records displayed.');
+   render();
+  }finally{finishRequest()}
  }
- // Rate-limited fetch only for the visible live tab; never label ended Spaces as current.
- const poll=setInterval(()=>{if(root.isConnected&&state.tab==='spaces'&&document.visibilityState==='visible'&&!state.pending)void load();if(!root.isConnected)clearInterval(poll)},90000);
- select();void load();return card;
+ // The carousel keeps the original card in the DOM even when it is stowed.
+ let onScreen=false;
+ function loadOnFirstView(){
+  if(onScreen&&!hasRequestedRead&&document.visibilityState==='visible')void load();
+ }
+ const observer=new IntersectionObserver(([entry])=>{
+  onScreen=entry.isIntersecting&&entry.intersectionRatio>0;
+  loadOnFirstView();
+ });
+ observer.observe(root);
+ document.addEventListener('visibilitychange',loadOnFirstView);
+ const poll=setInterval(()=>{
+  if(!root.isConnected){
+   clearInterval(poll);
+   observer.disconnect();
+   document.removeEventListener('visibilitychange',loadOnFirstView);
+   return;
+  }
+  if(onScreen&&state.tab==='spaces'&&document.visibilityState==='visible'&&!state.pending)void load();
+ },90000);
+ select();
+ return card;
 }
 if(typeof document!=='undefined')mountXTwitterCard(document.getElementById('xTwitterCard'));
