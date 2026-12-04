@@ -16,16 +16,16 @@ ROOT=deployment.ROOT
 BASELINES={
     "unified-wallet":("f14e0f7a-75ff-4135-a299-b7b1f4cef0ae",{"b7898d97-4f94-4cad-8a21-efe1beb5a94f":95,"eb7a038a-daa3-4e1f-94c9-d271c7f51c0e":5}),
     "infinity-brain-clock":("0ced862b-7f99-4b57-80b5-bf847f8e6280",{"cfedca71-b704-429d-8c00-0f0075022454":100}),
-    "bubbles-tools":("f0fd3319-d165-45bb-aee9-98b1acdfa724",{"1c6b1b27-5426-4613-8117-82b86560ec65":100}),
+    "bubbles-tools":("e38e7dc6-7620-472b-bd95-6f682945a698",{"ddec6d3a-22b4-4c97-916b-f8ba0fba22f7":100}),
 }
 TARGETS={"unified-wallet":"9888741d-2c80-47e8-9a75-b800abf2f90e","infinity-brain-clock":"af93e0fd-2c06-43a8-97c7-e9d3150c75dd"}
 SOURCE={
     "unified-wallet":"3f0a1bcd8f9205059de94f23a9b70e75d1eca8ff",
     "infinity-brain-clock":"79d6865d1f04bd3d7d19578f4c2ea265077429bc",
-    "bubbles-tools":"79d6865d1f04bd3d7d19578f4c2ea265077429bc",
+    "bubbles-tools":"66010653752140ce3aaa6ef769092581756b5310",
 }
 STAGE_RUN=47253910966
-GATEWAY_RUN=47253910935
+GATEWAY_RUN=47264070510
 FLAG={"name":"BUBBLE_BITS_ENABLED","type":"plain_text","text":"1"}
 def require(condition,message):
     if not condition:
@@ -78,7 +78,8 @@ def source_checks():
     for number,head,merge in [
         (2201,SOURCE["unified-wallet"],"51abde18596f53137678de7e838c0aea0e2a3a82"),
         (2210,"bafbca987e79a78edca619d56f313992d1ce5844","39f2f2b587024a307955298bb44fd123712cfb1f"),
-        (2222,"f2c248f375e60717ff30ad38844339697e985877",SOURCE["infinity-brain-clock"])
+        (2222,"f2c248f375e60717ff30ad38844339697e985877",SOURCE["infinity-brain-clock"]),
+        (2223,"95e325503a041862c07b5215949585e5f344ab86",SOURCE["bubbles-tools"])
     ]:
         p=gh("pulls/"+str(number))
         require(p.get("merged") is True and p["head"]["sha"]==head and p["merge_commit_sha"]==merge,"Reviewed source mismatch")

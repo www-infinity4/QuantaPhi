@@ -1,4 +1,6 @@
 import email
+import io
+import json
 from email import policy
 import unittest
 from unittest.mock import patch
@@ -6,6 +8,53 @@ import deploy_production as release
 
 
 class ProductionDeploymentTests(unittest.TestCase):
+    def test_separate_d1_reader_does_not_replace_worker_credential(self):
+        env={"CF_TOKEN":"worker-fixture","CF_D1_READ_TOKEN":"reader-fixture"}
+        path="/accounts/"+release.ACCOUNT+"/d1/database/a1a973b2-a37c-4e1c-b68e-a73803238206/query"
+        def response(request,**kwargs):
+            self.assertEqual(request.get_header("Authorization"),"Bearer "+("reader-fixture" if request.full_url.endswith("/query") else "worker-fixture"))
+            return io.BytesIO(json.dumps({"success":True,"result":[]}).encode())
+        with patch.dict(release.os.environ,env,clear=True),patch.object(release.urllib.request,"build_opener") as opener:
+            opener.return_value.open.side_effect=response
+            release.api(path,"POST",{"sql":"SELECT id FROM accounts WHERE id=?1","params":["original-owner"]})
+            release.api(release.worker_path("unified-wallet")+"/deployments")
+            self.assertEqual(opener.return_value.open.call_count,2)
+
+    def test_d1_reader_can_verify_without_worker_token_but_never_mutates(self):
+        path="/accounts/"+release.ACCOUNT+"/d1/database/a1a973b2-a37c-4e1c-b68e-a73803238206/query"
+        with patch.dict(release.os.environ,{"CF_D1_READ_TOKEN":"reader-fixture"},clear=True),patch.object(release.urllib.request,"build_opener") as opener:
+            opener.return_value.open.return_value=io.BytesIO(b'{"success":true,"result":[]}')
+            release.api(path,"POST",{"sql":"SELECT 1"})
+            self.assertEqual(opener.return_value.open.call_count,1)
+            opener.reset_mock()
+            for body in ({"sql":"UPDATE accounts SET id='other'"},{"sql":"SELECT 1; DELETE FROM accounts"},{"sql":"SELECT 1","unexpected":"value"}):
+                with self.subTest(body=body),self.assertRaisesRegex(RuntimeError,"read-only"):
+                    release.api(path,"POST",body)
+            with self.assertRaises(RuntimeError):
+                release.api(release.worker_path("unified-wallet")+"/deployments","POST",{})
+            opener.assert_not_called()
+
+    def test_denied_d1_reader_is_not_retried_with_worker_credential(self):
+        path="/accounts/"+release.ACCOUNT+"/d1/database/a1a973b2-a37c-4e1c-b68e-a73803238206/query"
+        error=release.urllib.error.HTTPError("https://api.cloudflare.com/client/v4"+path,403,"Forbidden",{},None)
+        with patch.dict(release.os.environ,{"CF_TOKEN":"worker-fixture","CF_D1_READ_TOKEN":"reader-fixture"},clear=True),patch.object(release.urllib.request,"build_opener") as opener:
+            opener.return_value.open.side_effect=error
+            with self.assertRaisesRegex(RuntimeError,"HTTP 403"):
+                release.api(path,"POST",{"sql":"SELECT 1"})
+            self.assertEqual(opener.return_value.open.call_count,1)
+
+    def test_only_actual_daily_read_limit_is_labeled_quota_without_raw_error_text(self):
+        path="/accounts/"+release.ACCOUNT+"/d1/database/a1a973b2-a37c-4e1c-b68e-a73803238206/query"
+        for message,quota in [("Your account has exceeded D1's free tier daily row read limit. Upgrade or wait.",True),
+                              ("SQLITE_AUTH: reader-fixture",False),("SQL syntax error: reader-fixture",False)]:
+            error=release.urllib.error.HTTPError("https://api.cloudflare.com/client/v4"+path,400,"Bad Request",{},io.BytesIO(json.dumps({"errors":[{"code":7500,"message":message}]}).encode()))
+            with self.subTest(message=message),patch.dict(release.os.environ,{"CF_D1_READ_TOKEN":"reader-fixture"},clear=True),patch.object(release.urllib.request,"build_opener") as opener:
+                opener.return_value.open.side_effect=error
+                with self.assertRaises(RuntimeError) as caught:
+                    release.api(path,"POST",{"sql":"SELECT 1"})
+                self.assertEqual("daily row-read quota" in str(caught.exception),quota)
+                self.assertNotIn("reader-fixture",str(caught.exception))
+
     def test_preserves_secrets_databases_and_durable_namespaces(self):
         settings = {"compatibility_date": "2026-10-10", "compatibility_flags": ["global_fetch_strictly_public"], "bindings": [
             {"name": "BOT_WORK_SECRET", "type": "secret_text"},

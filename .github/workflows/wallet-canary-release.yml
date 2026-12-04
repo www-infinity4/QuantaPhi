@@ -1,4 +1,5 @@
 name: Unified wallet canary release
+run-name: ${{ github.event_name == 'workflow_dispatch' && format('{0} {1}', inputs.action, inputs.request_id) || 'GITs and Bubble Bits read-only preflight' }}
 
 on:
   pull_request:
@@ -29,6 +30,14 @@ on:
         type: string
       external_writers_paused:
         description: For SETTLEMENT_ACTIVATE only, type EXCLUSIVE after pausing external CLI/dashboard/other-repository writers
+        required: false
+        type: string
+      request_id:
+        description: Optional non-secret release receipt ID
+        required: false
+        type: string
+      expected_source_sha:
+        description: Optional exact main SHA required by the Termux requester
         required: false
         type: string
 
@@ -72,7 +81,7 @@ jobs:
         run: python3 tools/wallet/canary_release.py
 
   settlement:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.confirmation == 'APPROVE' && (inputs.action == 'SETTLEMENT_PREFLIGHT' || inputs.action == 'SETTLEMENT_ACTIVATE')))
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.confirmation == 'APPROVE' && (!inputs.expected_source_sha || inputs.expected_source_sha == github.sha) && (inputs.action == 'SETTLEMENT_PREFLIGHT' || inputs.action == 'SETTLEMENT_ACTIVATE')))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -90,6 +99,7 @@ jobs:
       - name: Verify pinned candidates and execute explicitly approved settlement action
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_D1_READ_TOKEN: ${{ secrets.CLOUDFLARE_D1_READ_TOKEN }}
           CF_ACCOUNT: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           GH_TOKEN: ${{ github.token }}
           SETTLEMENT_ACTION: ${{ github.event_name == 'workflow_dispatch' && inputs.action == 'SETTLEMENT_ACTIVATE' && 'ACTIVATE' || 'PREFLIGHT' }}
