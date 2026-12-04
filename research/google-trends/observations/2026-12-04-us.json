@@ -3,28 +3,258 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T19:31:07.417165Z",
+  "checked_at": "2026-12-04T20:01:23.596951Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "toulouse - psg",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T19:10:00Z",
+      "query": "wow forever patch notes",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T19:40:00Z",
       "related_news_urls": [
-        "https://www.lequipe.fr/Football/Actualites/Le-psg-avec-dembele-et-nuno-mendes-titulaires-a-toulouse-oppong-prefere-a-russell-rowe/1748526",
-        "https://www.france24.com/fr/%C3%A9missions/sports/20261204-le-psg-vise-une-10e-victoire-cons%C3%A9cutive-en-ligue-1-%C3%A0-toulouse",
-        "https://sports.orange.fr/football/ligue-1/article/toulouse-le-plan-d-askou-pour-contrecarrer-le-psg-exclu-CNT000002ucjzr.amp"
+        "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+        "https://www.imdb.com/news/ni66136902/?ref_=nmnw_art_perm"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDlrp1XfY7XQse8dpp_drv7BBqhUZEDra3ZgJQyrh4Ij6B-uFIPynSinHXVHw",
-      "image_credit": "L'Équipe",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo",
+      "image_credit": "World of Warcraft",
       "news": [
         {
-          "url": "https://www.lequipe.fr/Football/Actualites/Le-psg-avec-dembele-et-nuno-mendes-titulaires-a-toulouse-oppong-prefere-a-russell-rowe/1748526",
-          "title": "Le PSG avec Dembélé et Nuno Mendes titulaires à Toulouse, Oppong préféré à Russell-Rowe",
-          "publisher": "L'Équipe",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+          "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
+          "publisher": "PC Gamer",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDlrp1XfY7XQse8dpp_drv7BBqhUZEDra3ZgJQyrh4Ij6B-uFIPynSinHXVHw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
         },
+        {
+          "url": "https://www.imdb.com/news/ni66136902/?ref_=nmnw_art_perm",
+          "title": "One of World of Warcraft: Forever's Least Played Classes Officially Gets Big Buffs",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSySaoWfHzQVFBldJjCB6SCjjuNxNddaiGIvvcphGHdynAccywijLSm24Y9oRs"
+        }
+      ]
+    },
+    {
+      "query": "bayern munich",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T19:30:00Z",
+      "related_news_urls": [
+        "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-paderborn-bundesliga-matchday-12",
+        "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/289012/vincent-kompany-talks-michael-olises-usage-who-will-wear-the-arm-band-and-more",
+        "https://www.nytimes.com/athletic/7836239/2026/12/04/sc-paderborn-07-vs-bayern-munich-stream-how-to-watch-bundesliga-dec-4/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRldwRXP2LobQVDfgrZ1hnJl3VQ5ohJUgpmIAwi6rqHLL831gdhBlbJc_DSpSw",
+      "image_credit": "FC Bayern",
+      "news": [
+        {
+          "url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-paderborn-bundesliga-matchday-12",
+          "title": "Preview: Bayern vs. Paderborn, Bundesliga Matchday 12",
+          "publisher": "FC Bayern",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRldwRXP2LobQVDfgrZ1hnJl3VQ5ohJUgpmIAwi6rqHLL831gdhBlbJc_DSpSw"
+        },
+        {
+          "url": "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/289012/vincent-kompany-talks-michael-olises-usage-who-will-wear-the-arm-band-and-more",
+          "title": "Vincent Kompany talks Michael Olise’s usage, who will wear the arm band, and more",
+          "publisher": "Bavarian Football Works",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1yfJSN3b8iKwTf6DO9jaljvHiN1cnwiZ_9TMTFgsR7UHOnqEktFZJNJY3ln0"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7836239/2026/12/04/sc-paderborn-07-vs-bayern-munich-stream-how-to-watch-bundesliga-dec-4/",
+          "title": "How to watch SC Paderborn 07 vs. Bayern Munich in the U.S.: TV channel and streaming options for December 4",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnIs4WBZzaMH76w3RAGejeuaWPODZc8-A0njMlPpv_yB4pyAU5718dYMXLcTg"
+        }
+      ]
+    },
+    {
+      "query": "sheffield united vs west ham",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T19:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c9dr1zyz2r42t",
+        "https://www.skysports.com/football/live-blog/13620005/sheffield-united-vs-west-ham-live-championship-match-updates-score-stream-and-free-highlights",
+        "https://sg.news.yahoo.com/blades-toughest-test-season-wilder-130200229.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwSblBkUhzizU0_AGsZHEqkKBd18WGgddRNPAhRqHnDnEzgt5wTesq0QT8scA",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/c9dr1zyz2r42t",
+          "title": "Championship: Bowen-less West Ham visit Sheffield United",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwSblBkUhzizU0_AGsZHEqkKBd18WGgddRNPAhRqHnDnEzgt5wTesq0QT8scA"
+        },
+        {
+          "url": "https://www.skysports.com/football/live-blog/13620005/sheffield-united-vs-west-ham-live-championship-match-updates-score-stream-and-free-highlights",
+          "title": "Sheffield United vs West Ham LIVE! Championship match updates, score, stream and free highlights",
+          "publisher": "Sky Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxI1Sv0fSpkhJ_xsN1hIT-LtHW1zqgvJlssTvinVLdFzTJzOT-P4l7JSuUmnQ"
+        },
+        {
+          "url": "https://sg.news.yahoo.com/blades-toughest-test-season-wilder-130200229.html",
+          "title": "Blades in for toughest test of season - Wilder",
+          "publisher": "Yahoo News Singapore",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFyrcr0YnTPQXk4lZGn7x9zcCibCbbj47JLlnYz-sdmgQrX1CQwtLE0u4mn_g"
+        }
+      ]
+    },
+    {
+      "query": "doha",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T19:30:00Z",
+      "related_news_urls": [
+        "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
+        "https://www.aps.dz/en/algeria/national-news/mx9cw7qd-strengthening-trust-cooperation-among-states-to-address-rapid-global-shifts",
+        "https://aa.com.tr/en/turkiye/turkish-foreign-minister-to-attend-24th-doha-forum-this-weekend/4148184"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOd8XDR8X88tb0T__V0x2vnBZyTdKBqcgVjnBKC7YQXKjc6WCHrymCWdUQmjc",
+      "image_credit": "Euronews.com",
+      "news": [
+        {
+          "url": "https://www.euronews.com/2026/12/04/doha-forum-2026-to-debate-worlds-crises-as-iran-war-reshapes-the-gulf-and-middle-east",
+          "title": "Doha Forum 2026 to debate world's crises as Iran war reshapes the Gulf and Middle East",
+          "publisher": "Euronews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOd8XDR8X88tb0T__V0x2vnBZyTdKBqcgVjnBKC7YQXKjc6WCHrymCWdUQmjc"
+        },
+        {
+          "url": "https://www.aps.dz/en/algeria/national-news/mx9cw7qd-strengthening-trust-cooperation-among-states-to-address-rapid-global-shifts",
+          "title": "Strengthening trust, cooperation among states to address rapid global shifts",
+          "publisher": "وكالة الأنباء الجزائرية",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgaOoEVJfW9TuuSGIGLKyX8sE84pM-1yLOiBG40XYL3Q9lv2t4XLQVNEVYZXM"
+        },
+        {
+          "url": "https://aa.com.tr/en/turkiye/turkish-foreign-minister-to-attend-24th-doha-forum-this-weekend/4148184",
+          "title": "Turkish foreign minister to attend 24th Doha Forum this weekend",
+          "publisher": "Anadolu Ajansı",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSplDway93kEbaK9-5qrLMWcR0Rs2taz46GXd4lm93aZKLCRG9J5-R_IZQ07MY"
+        }
+      ]
+    },
+    {
+      "query": "alavés - rcd espanyol",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T19:20:00Z",
+      "related_news_urls": [
+        "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261203/1004258848/fortuno-me-recuerda-otros-porteros-joan-garcia.html",
+        "https://www.infobae.com/espana/agencias/2026/12/04/boye-y-robert-miden-fuerzas-en-mendizorroza/",
+        "https://onefootball.com/es/noticias/el-espanyol-quiere-prolongar-su-vuelo-lejos-del-rcde-stadium-43894034"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThztnHczouObk-vPX7HvLDUm23ieyjbWRXh_RzUHuce_jclpLCbQqnLKck1FA",
+      "image_credit": "Mundo Deportivo",
+      "news": [
+        {
+          "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261203/1004258848/fortuno-me-recuerda-otros-porteros-joan-garcia.html",
+          "title": "\"Fortuño me recuerda más a otros porteros que a Joan Garcia\"",
+          "publisher": "Mundo Deportivo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThztnHczouObk-vPX7HvLDUm23ieyjbWRXh_RzUHuce_jclpLCbQqnLKck1FA"
+        },
+        {
+          "url": "https://www.infobae.com/espana/agencias/2026/12/04/boye-y-robert-miden-fuerzas-en-mendizorroza/",
+          "title": "Boyé y Robert miden fuerzas en Mendizorroza",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHCoVJvVj9aGPuXyPjDrxDhOfyjQZ7Om7Bphe3rtlk95gVoUt-mGAUkg7FZN4"
+        },
+        {
+          "url": "https://onefootball.com/es/noticias/el-espanyol-quiere-prolongar-su-vuelo-lejos-del-rcde-stadium-43894034",
+          "title": "El Espanyol quiere prolongar su vuelo lejos del RCDE Stadium",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfyqd49n-HIK9l07JzcP4YTVrSFmxMFImn1r4jSjQYjtVGmF_K7fwaumGW7WU"
+        }
+      ]
+    },
+    {
+      "query": "alavés vs espanyol",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T19:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7836241/2026/12/04/espanyol-vs-deportivo-alaves-stream-how-to-watch-la-liga-dec-4/",
+        "https://m.dongqiudi.com/en/news/314576",
+        "https://sports.yahoo.com/soccer/articles/preview-alav-vs-espanyol-team-190000624.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStBam7VdHcLPReGvVDcFUw8Eu4GrCuLIGpW9ADSSI0exgMHMYEUyGDGlI2cpc",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7836241/2026/12/04/espanyol-vs-deportivo-alaves-stream-how-to-watch-la-liga-dec-4/",
+          "title": "How to watch Espanyol vs. Deportivo Alaves in the U.S.: TV channel and streaming options for December 4",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStBam7VdHcLPReGvVDcFUw8Eu4GrCuLIGpW9ADSSI0exgMHMYEUyGDGlI2cpc"
+        },
+        {
+          "url": "https://m.dongqiudi.com/en/news/314576",
+          "title": "Sánchez Flores calls Espanyol's Eder Sarabia a \"very scientific\" coach before Alavés clash",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT42v8ku-63rnKiJGQYdqltsJaucBvjQWp_A-VUbOHcHYxYIm4TcbsaAUu_vt8"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/preview-alav-vs-espanyol-team-190000624.html",
+          "title": "PREVIEW | Alavés vs Espanyol: team news, lineups, predictions (La Liga 04/12)",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcOUHB_GoIYpYgjilIWQTZAIN6g2hRY82RkqE6UXpI8YARVUtZbXdViYTGQRM"
+        }
+      ]
+    },
+    {
+      "query": "costco pokemon",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T19:20:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/videos/news/world/2026/12/04/video-shows-costco-brawl-in-london-reportedly-over-pokemon-cards/93089503007/",
+        "https://www.foxnews.com/video/6409267388112",
+        "https://demokratis.co.id/en/hounslow-costco-pokemon-card-fight"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5BLXJwlLiUZE8QYiAUASVyjjdWH5siQR0syNOMR0gpVr-cMFcNVzkvGqt5Jc",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/videos/news/world/2026/12/04/video-shows-costco-brawl-in-london-reportedly-over-pokemon-cards/93089503007/",
+          "title": "Fight breaks out at London Costco reportedly over Pokémon cards",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5BLXJwlLiUZE8QYiAUASVyjjdWH5siQR0syNOMR0gpVr-cMFcNVzkvGqt5Jc"
+        },
+        {
+          "url": "https://www.foxnews.com/video/6409267388112",
+          "title": "Brawl erupts over Pokémon cards in a London Costco",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQv4MTLSZy7s2V-xboHU6GHCO7jgmTGfMp4z52ZVE9oLFXSyYq5HbIh684zS2g"
+        },
+        {
+          "url": "https://demokratis.co.id/en/hounslow-costco-pokemon-card-fight",
+          "title": "Men Fight at Hounslow Costco Over Pokémon Card Queue",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuK7HV-5CwXXrOua_hEsOtfQd6Hm090VNlrbl1rnG3V4RCypBDxvJLiFw6F9M"
+        }
+      ]
+    },
+    {
+      "query": "toulouse - psg",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-04T19:10:00Z",
+      "related_news_urls": [
+        "https://www.france24.com/fr/%C3%A9missions/sports/20261204-le-psg-vise-une-10e-victoire-cons%C3%A9cutive-en-ligue-1-%C3%A0-toulouse",
+        "https://www.psg.fr/content/onze-de-depart-au-stadium-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/",
+        "https://www.sport.fr/football/psg-nuno-mendes-de-retour-dans-le-groupe-fabian-ruiz-forfait-pour-toulouse-1508086.shtm"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbxbmkaFipllBwVYOB0y9i2ffzBrVo8051jXahWCBz9M8XngvukyXDVQn-D9U",
+      "image_credit": "France 24",
+      "news": [
         {
           "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261204-le-psg-vise-une-10e-victoire-cons%C3%A9cutive-en-ligue-1-%C3%A0-toulouse",
           "title": "Sports - Le PSG vise une 10e victoire consécutive en Ligue 1 à Toulouse",
@@ -33,17 +263,24 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbxbmkaFipllBwVYOB0y9i2ffzBrVo8051jXahWCBz9M8XngvukyXDVQn-D9U"
         },
         {
-          "url": "https://sports.orange.fr/football/ligue-1/article/toulouse-le-plan-d-askou-pour-contrecarrer-le-psg-exclu-CNT000002ucjzr.amp",
-          "title": "Toulouse : Le plan d'Askou pour contrecarrer le PSG : Sports - Orange",
-          "publisher": "Sports - Orange",
+          "url": "https://www.psg.fr/content/onze-de-depart-au-stadium-toulouse-fc-paris-saint-germain-ligue-1-2026-2027/",
+          "title": "Onze de départ au Stadium",
+          "publisher": "Paris Saint-Germain",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8Od8PkFFxua3HJg4SmeKQqQ8FLSq_URGVwukZpxp8mp9y-EFMagE3PSau0ik"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPIqWef_ZtZqhJTRj9FsPmVwuJ9_TfYos9tqCNg5t1eJ7gu4yWXep3V3UZ7LM"
+        },
+        {
+          "url": "https://www.sport.fr/football/psg-nuno-mendes-de-retour-dans-le-groupe-fabian-ruiz-forfait-pour-toulouse-1508086.shtm",
+          "title": "PSG : Nuno Mendes de retour dans le groupe, Fabian Ruiz forfait pour Toulouse !",
+          "publisher": "Sport.fr",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP385_KZrCf6jpB0q_-HIde2ZFKjoYtDE4IR8fQzV9_-OUra4y9ZhagQ6b5SU"
         }
       ]
     },
     {
       "query": "bolonia - roma",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T19:10:00Z",
       "related_news_urls": [
         "https://fomoera.com/roma-bologna-liderato-serie-a/",
@@ -77,282 +314,37 @@
       ]
     },
     {
-      "query": "toulouse vs psg",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-04T19:00:00Z",
-      "related_news_urls": [
-        "https://www.fubo.tv/news/canada/toulouse-fc-vs-paris-saint-germain-live-stream-how-to-watch-french-ligue-1-in-canada-dec-4-2026/",
-        "https://www.beinsports.com/en-us/soccer/ligue-1/articles/luis-enrique-threatens-to-erase-two-of-laurent-blanc-s-records-at-psg-2026-12-04",
-        "https://sport.news.am/eng/news/170680/french-championship-matchweek-13-to-kick-off.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRESs1Ianolh3BIXMEg6wvjp9MNbapQfE3nxkYVKMeu6O-IjOdGoic5ky7wEJc",
-      "image_credit": "Fubo",
-      "news": [
-        {
-          "url": "https://www.fubo.tv/news/canada/toulouse-fc-vs-paris-saint-germain-live-stream-how-to-watch-french-ligue-1-in-canada-dec-4-2026/",
-          "title": "Toulouse FC vs Paris Saint-Germain Live Stream: How to Watch French Ligue 1 in Canada (Dec. 4, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRESs1Ianolh3BIXMEg6wvjp9MNbapQfE3nxkYVKMeu6O-IjOdGoic5ky7wEJc"
-        },
-        {
-          "url": "https://www.beinsports.com/en-us/soccer/ligue-1/articles/luis-enrique-threatens-to-erase-two-of-laurent-blanc-s-records-at-psg-2026-12-04",
-          "title": "Luis Enrique Has a Double Date With PSG History",
-          "publisher": "beIN SPORTS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU4kHgIqRpzNY5uWkWqlWF39RMhYtBN0VV-oZxD4M0sPSCti2LJrScdEz0kfU"
-        },
-        {
-          "url": "https://sport.news.am/eng/news/170680/french-championship-matchweek-13-to-kick-off.html",
-          "title": "French Championship: Matchweek 13 to kick off",
-          "publisher": "NEWS.am Sport - Ամենը՝ սպորտի մասին",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0ZeMxI2TmZtlMmfnxMdQHl_yTILCj6QXVz7EOyKON1dLR4-IDPSomlfgBqlo"
-        }
-      ]
-    },
-    {
-      "query": "bologna vs roma",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T19:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/ckz74pep8qvnt",
-        "https://www.chiesaditotti.com/roma-matchday-coverage/44522/bologna-roma-preview-scudetto-castro-gasperini",
-        "https://www.goal.com/en/news/serie-a-predicted-line-ups-for-matchday-14/blt3db53b138b46b6a6"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/ckz74pep8qvnt",
-          "title": "Bologna vs Roma: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
-        },
-        {
-          "url": "https://www.chiesaditotti.com/roma-matchday-coverage/44522/bologna-roma-preview-scudetto-castro-gasperini",
-          "title": "Roma’s Scudetto Push Continues With a Tricky Trip to Bologna",
-          "publisher": "Chiesa Di Totti",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvkBijaL5ri-ARDAI56dX2luWHHJzWRMb96D1zobAs4CxVMQAsdYLE2u1z4Ts"
-        },
-        {
-          "url": "https://www.goal.com/en/news/serie-a-predicted-line-ups-for-matchday-14/blt3db53b138b46b6a6",
-          "title": "Serie A predicted line-ups for matchday 14",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ84xCUXB_l15SGdrJN__FQlRVVjvoxdG77oZqwKAmNswdHTpxYAbAvGSowrt8"
-        }
-      ]
-    },
-    {
-      "query": "irs federal scholarship tax credit 2027",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T18:50:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/dc-md-va/2026/12/03/dc-mayor-bowser-opts-into-federal-school-voucherlike-program/",
-        "https://www.fastcompany.com/91652304/the-irs-just-announced-new-details-about-a-3400-tax-break-coming-in-2027",
-        "https://www.newsweek.com/new-1700-tax-credit-for-americans-in-2027-who-qualifies-12789043"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvJGNrRqjUKU_7yqK988Go1hb3ykmRTZlL4MLKg3j-5BYOKLEcx6kqMnhsZ1k",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/dc-md-va/2026/12/03/dc-mayor-bowser-opts-into-federal-school-voucherlike-program/",
-          "title": "Bowser opts D.C. into federal school voucher-like program",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvJGNrRqjUKU_7yqK988Go1hb3ykmRTZlL4MLKg3j-5BYOKLEcx6kqMnhsZ1k"
-        },
-        {
-          "url": "https://www.fastcompany.com/91652304/the-irs-just-announced-new-details-about-a-3400-tax-break-coming-in-2027",
-          "title": "The IRS just announced new details about a $3,400 tax break coming in 2027",
-          "publisher": "Fast Company",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgi1VIegqfVpuNlAaIqh0qgQfl5TQojIRoqyGxIojjH3plmCaGO6t4brYy8s"
-        },
-        {
-          "url": "https://www.newsweek.com/new-1700-tax-credit-for-americans-in-2027-who-qualifies-12789043",
-          "title": "New $1,700 Tax Credit for Americans in 2027: Who Qualifies?",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjylEesr69YViKq7BSKcLV8dd_fk69gptuECh08LlgiXKHhP0cnjlaCDnSJL8"
-        }
-      ]
-    },
-    {
-      "query": "millennium prize problems status update",
+      "query": "politics",
       "approx_searches": "500+",
-      "published_at": "2026-12-04T18:50:00Z",
+      "published_at": "2026-12-04T19:10:00Z",
       "related_news_urls": [
-        "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
-        "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-        "https://www.bostonreview.net/articles/what-are-authors-for/"
+        "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+        "https://www.nbcnews.com/politics/2026-elections/senate-results",
+        "https://www.cnn.com/2026/12/04/politics/melania-trump-russia-ukraine-ceasefire"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI6I3uDACLiBO1sj2YsfsqilEtrRl1gLyA_GWY57cvUjzok2Kdl8jkSYimpNM",
-      "image_credit": "The Atlantic",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkutCGHtHUZa5fcobdKtzSN5h_HbUKoKsVZVR7lGaWQXa_FAB55Vsp8sgPmqI",
+      "image_credit": "CBS News",
       "news": [
         {
-          "url": "https://www.theatlantic.com/ideas/2026/12/riemann-hypothesis-ai-solution/689624/",
-          "title": "Humanity Has Reached Its Upper Bound in Math",
-          "publisher": "The Atlantic",
+          "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+          "title": "Democrats have now flipped 49 House seats. Here are all the districts that changed control in the midterms.",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI6I3uDACLiBO1sj2YsfsqilEtrRl1gLyA_GWY57cvUjzok2Kdl8jkSYimpNM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkutCGHtHUZa5fcobdKtzSN5h_HbUKoKsVZVR7lGaWQXa_FAB55Vsp8sgPmqI"
         },
         {
-          "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-          "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-          "publisher": "WIRED",
+          "url": "https://www.nbcnews.com/politics/2026-elections/senate-results",
+          "title": "U.S. Senate Election 2026 Live Results: Democrats Win Majority",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmMnRwMN0Gw5kWBzJ5Mz9xX1N3TcsjmLzRuS4TBaiiVizQub4SJ3gVgkG8oE0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSae5cL1NQMpcSF4zen8MIg4QYvMmrD5EatzybzYjtHCrOYMUm5Wfoq7I_EC5I"
         },
         {
-          "url": "https://www.bostonreview.net/articles/what-are-authors-for/",
-          "title": "What Are Authors For?",
-          "publisher": "Boston Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTay7jnTbofD6-vTLoGILgwO7z_CWsrfeV4h6vRuGd4pgSWyJSRZ3QuuzV9I14"
-        }
-      ]
-    },
-    {
-      "query": "bayern vs paderborn",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-04T18:40:00Z",
-      "related_news_urls": [
-        "https://www.bild.de/sport/fussball/fc-bayern-sc-paderborn-aufstellung-da-vincent-kompany-nimmt-star-raus-6b12f979ddca4313c125397f",
-        "https://www.welt.de/sport/fussball/bundesliga/article6b12e46bd08af517bfabe15f/fc-bayern-sc-paderborn-live-ulreich-muss-im-tor-ran-bayern-mit-nur-13-profis-im-kader.html",
-        "https://www.express.de/sport/fussball/bundesliga-live-alle-spiele-des-12-spieltags-im-liveticker-1091029"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQslv0eg2DYWu_Vay7Gvg7VfRmJ5FE_KGXNbGmO2fkj8AO6g_cyvLGE7mZIka0",
-      "image_credit": "BILD",
-      "news": [
-        {
-          "url": "https://www.bild.de/sport/fussball/fc-bayern-sc-paderborn-aufstellung-da-vincent-kompany-nimmt-star-raus-6b12f979ddca4313c125397f",
-          "title": "FC Bayern – SC Paderborn: Aufstellung da! Vincent Kompany nimmt Star raus",
-          "publisher": "BILD",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQslv0eg2DYWu_Vay7Gvg7VfRmJ5FE_KGXNbGmO2fkj8AO6g_cyvLGE7mZIka0"
-        },
-        {
-          "url": "https://www.welt.de/sport/fussball/bundesliga/article6b12e46bd08af517bfabe15f/fc-bayern-sc-paderborn-live-ulreich-muss-im-tor-ran-bayern-mit-nur-13-profis-im-kader.html",
-          "title": "FC Bayern - SC Paderborn live: Ulreich muss im Tor ran – Bayern mit nur 13 Profis im Kader",
-          "publisher": "WELT",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJ_4gkjSzLQEIjCuFvYWq-GMjxxOaHI31IpnCeFKkZv7ocg_5YSeY1Nn6wE-U"
-        },
-        {
-          "url": "https://www.express.de/sport/fussball/bundesliga-live-alle-spiele-des-12-spieltags-im-liveticker-1091029",
-          "title": "Bundesliga live: Kommt Bayern gegen Paderborn wieder in die Spur?",
-          "publisher": "Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsfSVK-SyDWK1XD1FFBkWopEfEX9FEfoh85sTDWXDh2eXiPLuE85FvscXmuzg"
-        }
-      ]
-    },
-    {
-      "query": "andy dalton",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T18:40:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/penix-back-questionable-to-play-vs-lions",
-        "https://www.prideofdetroit.com/detroit-lions-news/183761/falcons-qb-michael-penix-suffers-injury-questionable-vs-lions",
-        "https://www.nytimes.com/athletic/7836977/2026/12/04/andy-dalton-falcons-quarterback-michael-penix-jr/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt7ZM5jLs2IlGI0CajhzboWY8zG5rEnX-cAGlwQl5UH24L0yaT1iWym1OQp9E",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/penix-back-questionable-to-play-vs-lions",
-          "title": "Penix (back) questionable to play vs. Lions",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt7ZM5jLs2IlGI0CajhzboWY8zG5rEnX-cAGlwQl5UH24L0yaT1iWym1OQp9E"
-        },
-        {
-          "url": "https://www.prideofdetroit.com/detroit-lions-news/183761/falcons-qb-michael-penix-suffers-injury-questionable-vs-lions",
-          "title": "Falcons QB Michael Penix suffers injury, questionable vs. Lions",
-          "publisher": "Pride Of Detroit",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfpKSMpSOzSfZXyVno_Bq1N-5osRidAT5FMAeCiY6ZjUCif2T6cfHQsiGJjLA"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7836977/2026/12/04/andy-dalton-falcons-quarterback-michael-penix-jr/",
-          "title": "With Michael Penix Jr. questionable, Andy Dalton could start for Falcons vs. Lions",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtn7MzX6n2FAIVUPH_F4HuHB3rrGq6dCgrcdszCciZP0fzdSMM91TgxrXFtnQ"
-        }
-      ]
-    },
-    {
-      "query": "democrats election",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T18:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
-        "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat",
-        "https://www.cnn.com/2026/12/03/politics/democrats-history-house-2026-election"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXCEJ_UQVpEUmk3cE-Ff0bzJPiHjqvLrErGTh7LKeLzSNZciivGkoFGemFLU0",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
-          "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXCEJ_UQVpEUmk3cE-Ff0bzJPiHjqvLrErGTh7LKeLzSNZciivGkoFGemFLU0"
-        },
-        {
-          "url": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat",
-          "title": "Democrat Jake Johnson wins Minnesota U.S. House district following recount, flipping GOP-held seat",
-          "publisher": "PBS",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsIpVrCl8O7HeGs93gRIUWmrONc919XJfGgSRwV8jJPgL2BtNqvWMrLHCT4wc"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/03/politics/democrats-history-house-2026-election",
-          "title": "Democrats just secured 260 House seats. Here’s what that historic majority means",
+          "url": "https://www.cnn.com/2026/12/04/politics/melania-trump-russia-ukraine-ceasefire",
+          "title": "Melania Trump goes it alone on Russia and Ukraine talks, without her husband’s envoys",
           "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd61jvFK2Mt1O5p4Ru0Cijv9J3tUho5QYpNae_pCQ3OSZV64qyPVggzo0sQPg"
-        }
-      ]
-    },
-    {
-      "query": "federal bureau of investigation",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T18:40:00Z",
-      "related_news_urls": [
-        "https://www.wtaj.com/news/local-news/scammers-spoofing-fbi-phone-numbers-to-target-blair-county-residents-sheriff-warns/",
-        "https://www.vannuysnewspress.com/fbi-san-diego-warns-of-ongoing-fbi-agent-impersonation-scams/",
-        "https://abc45.com/news/local/impostor-calls-prompt-residents-to-withdraw-cash-and-meet-couriers-at-pharmacies"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFqZi_TPwcCsf3f80FrIdDaTRO7SrvQ6fdTzzDJWKPC_hWX568W3Q-sfQX2ZY",
-      "image_credit": "WTAJ",
-      "news": [
-        {
-          "url": "https://www.wtaj.com/news/local-news/scammers-spoofing-fbi-phone-numbers-to-target-blair-county-residents-sheriff-warns/",
-          "title": "Scammers spoofing FBI phone numbers to target Blair County residents, Sheriff warns",
-          "publisher": "WTAJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFqZi_TPwcCsf3f80FrIdDaTRO7SrvQ6fdTzzDJWKPC_hWX568W3Q-sfQX2ZY"
-        },
-        {
-          "url": "https://www.vannuysnewspress.com/fbi-san-diego-warns-of-ongoing-fbi-agent-impersonation-scams/",
-          "title": "FBI San Diego Warns of Ongoing FBI Agent Impersonation Scams",
-          "publisher": "Van Nuys News Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOA_uANeyyrXJ3FaWZ3TuYCPDyJwuU6kr8hL_pdYbKml94sLs-MHtwA5TBeY4"
-        },
-        {
-          "url": "https://abc45.com/news/local/impostor-calls-prompt-residents-to-withdraw-cash-and-meet-couriers-at-pharmacies",
-          "title": "Impostor calls prompt residents to withdraw cash and meet couriers at pharmacies",
-          "publisher": "WXLV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8DIv3iZpRpL21ab-EVoEKfakXLh9IB_hF686tcK-YWTogq2zl2VJOR2EQK3Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBMeBBf0jNoP26_FbobU5aUZ1Vkfu59Iwl83ZvmGvv1n5Dv3ZY3ZIsiXJwYrs"
         }
       ]
     }
