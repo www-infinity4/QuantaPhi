@@ -848,9 +848,11 @@ public final class BubblesService extends Service {
                                     return;
                                 }
                                 // Unambiguous recording starts without a fixed end-of-turn delay.
-                                if (!turnBuffer.hasPending() && command != null
+                                if (command != null
                                         && (command.action.equals("screen_video")
                                             || command.action.equals("sound_start"))) {
+                                    main.removeCallbacks(deliverVoiceTurn);
+                                    turnBuffer.clear();
                                     heard(transcript);
                                     return;
                                 }
@@ -1259,7 +1261,8 @@ public final class BubblesService extends Service {
                     break;
                 case "screen_video":
                     if (BrainNotes.prefs(this).getBoolean("capture_active", false)) {
-                        if (!typed) speak("Recording.");
+                        if (!typed) speak(BrainNotes.prefs(this).getBoolean("capture_recording", false)
+                            ? "Recording." : "Screen capture is open; recording has not started.");
                     } else {
                         if (!typed) speak("Starting.");
                         offerCaptureApproval(command);
@@ -1378,7 +1381,8 @@ public final class BubblesService extends Service {
             try {
                 startActivity(intent);
                 BrainNotes.prefs(this).edit().putString("capture_state",
-                    "Opening Android consent · approve system dialog or tap Bubbles capture notification").apply();
+                    camera ? "Opening camera · or tap Bubbles capture notification"
+                        : "Opening Android consent · approve system dialog or tap Bubbles capture notification").apply();
                 return;
             } catch (RuntimeException error) {
                 BrainNotes.prefs(this).edit().putString("last_error",
