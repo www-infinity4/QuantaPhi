@@ -27,3 +27,52 @@ test('unavailable owner verifier fails closed for Watson',async()=>{
  const e=make();e.BRAIN.fetch=async()=>{throw Error('offline')};
  assert.equal(await selectOwnerInference(req('Bearer owner-test'),e),e);
 });
+
+function legacyEnv(first,status,body){
+ return {
+  AI:original,
+  WATSON_OWNER_AI_TOKEN:secret,
+  BRAIN:{fetch:async r=>{
+   assert.equal(r.headers.get('Authorization'),
+    'Bearer owner-test');
+   if(new URL(r.url).pathname==='/owner/inference-check')
+    return new Response(null,{status:first});
+   assert.equal(new URL(r.url).pathname,
+    '/work/autopilot/status');
+   assert.equal(r.method,'GET');
+   return Response.json(body,{status});
+  }}
+ };
+}
+
+const legacyProof={
+ ok:true,
+ source:'cloudflare-durable-object',
+ notAnApproval:true
+};
+
+test('legacy Brain accepts verified owner',async()=>{
+ const e=legacyEnv(404,200,legacyProof);
+ const selected=await selectOwnerInference(
+  req('Bearer owner-test'),e,
+  async()=>Response.json({
+   success:true,result:{response:'READY'}
+  })
+ );
+ assert.notEqual(selected,e);
+ assert.equal((await selected.AI.run(
+  '@cf/openai/gpt-oss-20b',{}
+ )).response,'READY');
+});
+
+test('legacy Brain rejects invalid owner proof',async()=>{
+ for(const e of [
+  legacyEnv(404,404,legacyProof),
+  legacyEnv(404,200,{ok:true}),
+  legacyEnv(503,200,legacyProof)
+ ]){
+  assert.equal(await selectOwnerInference(
+   req('Bearer owner-test'),e
+  ),e);
+ }
+});
