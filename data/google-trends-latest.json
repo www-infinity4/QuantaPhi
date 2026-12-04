@@ -3,132 +3,27 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T05:31:04.611020Z",
+  "checked_at": "2026-12-04T06:01:21.800510Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ace bailey",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T05:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-brandin-podziemski-utah-jazz/1985011/",
-        "https://sports.ksl.com/nba/utah-jazz/utah-jazz-warriors-comeback/579323",
-        "https://utahjazz.com/news/utah-jazz-114-golden-state-warriors-110-key-takeaways"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4J3rDgxfB3zAdInL8grzQYnZiM2DjNy9jawS1Nz9sRVlCJ44lzrIg2OJS4iw",
-      "image_credit": "NBC Sports Bay Area & California",
-      "news": [
-        {
-          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-brandin-podziemski-utah-jazz/1985011/",
-          "title": "What we learned as Warriors blow 21-point lead, home streak ends in loss to Jazz",
-          "publisher": "NBC Sports Bay Area & California",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4J3rDgxfB3zAdInL8grzQYnZiM2DjNy9jawS1Nz9sRVlCJ44lzrIg2OJS4iw"
-        },
-        {
-          "url": "https://sports.ksl.com/nba/utah-jazz/utah-jazz-warriors-comeback/579323",
-          "title": "Where Utah Jazz’s stunning comeback against Warriors ranks in franchise history",
-          "publisher": "KSL Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTOH7lU7Gg9dDEHkkPy0957q1SMuuwS3bD4iyk3dc2oJErbuqdIEadyjEpjJ0"
-        },
-        {
-          "url": "https://utahjazz.com/news/utah-jazz-114-golden-state-warriors-110-key-takeaways",
-          "title": "Utah Jazz 114, Golden State Warriors 110: Key Takeaways",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEVDMo4G50xZ5uQDcuA1jPHuBtdu_RyXPWOXvZJuDXi1uHvcg2YPWqxwDseAo"
-        }
-      ]
-    },
-    {
-      "query": "los angeles kings",
+      "query": "vgk",
       "approx_searches": "200+",
-      "published_at": "2026-12-04T05:10:00Z",
+      "published_at": "2026-12-04T05:40:00Z",
       "related_news_urls": [
-        "https://lakingsinsider.com/2026/12/03/12-3-preview-laughts-to-like-about-21s-return-ot-so-improvements-zuccarello-on-minnesota-gustafsson-skating/",
-        "https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-preview-december-3-2026",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/minnesota-wild-vs-los-angeles-kings-prediction-odds-2026-12-03/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9RF9VsIvr4m8pOCyVXT5V9Ycjp0LIPdEo3QQTntd6ij3jcJfJAHY-Of_Yg6s",
-      "image_credit": "LA Kings Insider",
-      "news": [
-        {
-          "url": "https://lakingsinsider.com/2026/12/03/12-3-preview-laughts-to-like-about-21s-return-ot-so-improvements-zuccarello-on-minnesota-gustafsson-skating/",
-          "title": "12/3 Preview - Laughts To Like About 21's Return + OT/SO Improvements, Zuccarello on Minnesota, Gustafsson Skating",
-          "publisher": "LA Kings Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9RF9VsIvr4m8pOCyVXT5V9Ycjp0LIPdEo3QQTntd6ij3jcJfJAHY-Of_Yg6s"
-        },
-        {
-          "url": "https://www.nhl.com/news/minnesota-wild-los-angeles-kings-game-preview-december-3-2026",
-          "title": "Wild at Kings projected lineups",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/minnesota-wild-vs-los-angeles-kings-prediction-odds-2026-12-03/",
-          "title": "Minnesota Wild vs Los Angeles Kings Prediction, Picks & Odds | 03 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyT8MRlery3Y1GkTGV4vSwzO1JX-n5622LOpSc3qLe3dpdy7AA2S_w5IAIDfE"
-        }
-      ]
-    },
-    {
-      "query": "uc san diego basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T05:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50680843/game-highlights",
-        "https://www.sportsgambler.com/betting-tips/basketball/california-baptist-lancers-vs-uc-san-diego-tritons-prediction-odds-2026-12-03/",
-        "https://ucsdtritons.com/news/2026/12/1/mens-basketball-final-big-west-season-begins-thursday-vs-cbu.aspx"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpL5ZKQbodH_Ys92cWYrmqEmVcUpCY94oLuy6qBxq8tSPJUo18bDid2kcRoB4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50680843/game-highlights",
-          "title": "California Baptist Lancers vs. UC San Diego Tritons: Game Highlights",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpL5ZKQbodH_Ys92cWYrmqEmVcUpCY94oLuy6qBxq8tSPJUo18bDid2kcRoB4"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/california-baptist-lancers-vs-uc-san-diego-tritons-prediction-odds-2026-12-03/",
-          "title": "Cal Baptist vs UC San Diego Prediction, Picks & Odds | 03 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc"
-        },
-        {
-          "url": "https://ucsdtritons.com/news/2026/12/1/mens-basketball-final-big-west-season-begins-thursday-vs-cbu.aspx",
-          "title": "Final Big West Season Begins Thursday vs. CBU - UC San Diego",
-          "publisher": "UC San Diego Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYk6JdVrDFqleHRoOEAsdZvDCcaXNqxREoD5xXx__-YIhajBvNs_pMDTgQ4DA"
-        }
-      ]
-    },
-    {
-      "query": "utah jazz vs portland trail blazers timeline",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T05:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nhl/recap?gameId=401892850",
+        "https://www.fox5vegas.com/2026/12/03/vgk-radio-announcer-dan-duva-reflects-season-10-with-franchise/",
         "https://www.espn.com/video/clip/_/id/50681846/jael-martin-gets-beautiful-slam-dunk",
-        "https://www.espn.com/nba-g-league/boxscore/_/gameId/401914641"
+        "https://www.espn.com/nba/odds/_/gameId/401910087"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZjh_CTK6bfqL7wN9O16jJTK_7hK66AKHRduusswUlQjIW-0NsDo2s0f4elyA",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9KMGsPL3dzdlPVD0nv9y5Vbv4LIg2GUSd6zX31ZLz81OiHABJvADsJwEr3bs",
+      "image_credit": "FOX5 Vegas",
       "news": [
         {
-          "url": "https://www.espn.com/nhl/recap?gameId=401892850",
-          "title": "Sabres 4-0 Flames (Dec 3, 2026) Game Recap",
-          "publisher": "ESPN",
+          "url": "https://www.fox5vegas.com/2026/12/03/vgk-radio-announcer-dan-duva-reflects-season-10-with-franchise/",
+          "title": "VGK radio announcer Dan D’Uva reflects on Season 10 with the Franchise",
+          "publisher": "FOX5 Vegas",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZjh_CTK6bfqL7wN9O16jJTK_7hK66AKHRduusswUlQjIW-0NsDo2s0f4elyA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9KMGsPL3dzdlPVD0nv9y5Vbv4LIg2GUSd6zX31ZLz81OiHABJvADsJwEr3bs"
         },
         {
           "url": "https://www.espn.com/video/clip/_/id/50681846/jael-martin-gets-beautiful-slam-dunk",
@@ -138,11 +33,151 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcAHIW-VUvfM6tFsq5ppJPcKSdsy1cv1m4aj8bJIwQ-2koT7pWK-eaHA59AoI"
         },
         {
-          "url": "https://www.espn.com/nba-g-league/boxscore/_/gameId/401914641",
-          "title": "Kings vs. Clippers (Dec 3, 2026) Box Score",
+          "url": "https://www.espn.com/nba/odds/_/gameId/401910087",
+          "title": "Cavaliers vs. Bulls (Dec 3, 2026) Live Score",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5x2ZIvs2HHUtuVSHxrhd9_TnKO4m6mmrQ4R3vWvFhJ3bSm8IKo9lBQM0Rstc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcReFxYLQw9MchZ7LrBAiH8vfCRxn5RCjqhMmxK_cXQYr_2dZPRh2jmpLyfhI"
+        }
+      ]
+    },
+    {
+      "query": "kings hockey",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T05:40:00Z",
+      "related_news_urls": [
+        "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-3rd/",
+        "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-1st/",
+        "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-2nd/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI",
+      "image_credit": "MayorsManor.com - LA Kings News",
+      "news": [
+        {
+          "url": "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-3rd/",
+          "title": "This Date in LA Kings History: December 3rd",
+          "publisher": "MayorsManor.com - LA Kings News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI"
+        },
+        {
+          "url": "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-1st/",
+          "title": "This Date in LA Kings History: December 1st",
+          "publisher": "MayorsManor.com - LA Kings News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI"
+        },
+        {
+          "url": "https://mayorsmanor.com/2026/12/this-date-in-la-kings-history-december-2nd/",
+          "title": "This Date in LA Kings History: December 2nd",
+          "publisher": "MayorsManor.com - LA Kings News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-6gdG2xrrm_flKFR0SfgTAMyepPZkm5KgbPcDemIDKfECTu7cxKpGN-PyFI"
+        }
+      ]
+    },
+    {
+      "query": "portland trail blazers vs utah jazz match player stats",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T05:30:00Z",
+      "related_news_urls": [
+        "https://www.courant.com/2026/12/01/how-mondays-blowout-win-reinforced-dan-hurleys-patient-approach-with-uconn-men/",
+        "https://www.foxsports.com/watch/fmc-m51khazc68f8uyez",
+        "https://www.covers.com/sport/basketball/ncaab/matchup/391279/picks"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqJfyLl99xGg1pwAPmQdI1UZUBMg7_vvktqf2MHye0n-5o0znpUuOWTIQGE9s",
+      "image_credit": "Hartford Courant",
+      "news": [
+        {
+          "url": "https://www.courant.com/2026/12/01/how-mondays-blowout-win-reinforced-dan-hurleys-patient-approach-with-uconn-men/",
+          "title": "Why Dan Hurley says not to lose faith in this UConn men’s team just yet",
+          "publisher": "Hartford Courant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqJfyLl99xGg1pwAPmQdI1UZUBMg7_vvktqf2MHye0n-5o0znpUuOWTIQGE9s"
+        },
+        {
+          "url": "https://www.foxsports.com/watch/fmc-m51khazc68f8uyez",
+          "title": "Colben Landrew comes up with the steal and slam, extending UConn's lead over Rider",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9wO4QQcNEt-xw_SIAtdlnLL-XFsvm3f789O7sIT6MdMJH865A5sIaQuUJ2k"
+        },
+        {
+          "url": "https://www.covers.com/sport/basketball/ncaab/matchup/391279/picks",
+          "title": "Louisville Cardinals vs Michigan Wolverines Picks, Prop Bets For December 05, 2026 - NCAAB Predictions",
+          "publisher": "Covers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgYRANLncYPKmJXefH89jVGEzHYhrAmP8BWJOD2taHET4m9X5uj_cycIrQGx0"
+        }
+      ]
+    },
+    {
+      "query": "uc san diego basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T05:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/video/clip/_/id/50682166/game-highlights",
+        "https://www.sportsgambler.com/betting-tips/basketball/california-baptist-lancers-vs-uc-san-diego-tritons-prediction-odds-2026-12-03/",
+        "https://www.foxsports.com/articles/cbk/coner-leads-cal-baptist-against-ucsd-after-34point-showing"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhpfebnB5KLwxQt5a7fnsAjd9rK6OeR5TA2T5Xg6mrQXe1Poih0f_JYcUWb7Y",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50682166/game-highlights",
+          "title": "California Baptist Lancers vs. UC San Diego Tritons: Game Highlights",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhpfebnB5KLwxQt5a7fnsAjd9rK6OeR5TA2T5Xg6mrQXe1Poih0f_JYcUWb7Y"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/california-baptist-lancers-vs-uc-san-diego-tritons-prediction-odds-2026-12-03/",
+          "title": "Cal Baptist vs UC San Diego Prediction, Picks & Odds | 03 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/coner-leads-cal-baptist-against-ucsd-after-34point-showing",
+          "title": "Coner leads Cal Baptist against UCSD after 34-point showing",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+        }
+      ]
+    },
+    {
+      "query": "utah jazz vs portland trail blazers timeline",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T05:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/video/clip/_/id/50681846/jael-martin-gets-beautiful-slam-dunk",
+        "https://www.espn.com/nba/odds/_/gameId/401910087",
+        "https://www.espn.com/mens-college-basketball/game/_/gameId/401913416"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcAHIW-VUvfM6tFsq5ppJPcKSdsy1cv1m4aj8bJIwQ-2koT7pWK-eaHA59AoI",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50681846/jael-martin-gets-beautiful-slam-dunk",
+          "title": "Jael Martin gets up for the beautiful slam dunk",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcAHIW-VUvfM6tFsq5ppJPcKSdsy1cv1m4aj8bJIwQ-2koT7pWK-eaHA59AoI"
+        },
+        {
+          "url": "https://www.espn.com/nba/odds/_/gameId/401910087",
+          "title": "Cavaliers vs. Bulls (Dec 3, 2026) Live Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcReFxYLQw9MchZ7LrBAiH8vfCRxn5RCjqhMmxK_cXQYr_2dZPRh2jmpLyfhI"
+        },
+        {
+          "url": "https://www.espn.com/mens-college-basketball/game/_/gameId/401913416",
+          "title": "Eastern Washington vs. Portland State (Dec 3, 2026) Live Score",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhuI2QDWeXT4ULhneWFBctp3562kvu7TLN78gXaC6GfyZyGy5prJX2Ra4Kv_s"
         }
       ]
     },
@@ -187,8 +222,8 @@
       "published_at": "2026-12-04T05:00:00Z",
       "related_news_urls": [
         "https://movieweb.com/safe-houses-ana-de-armas-upcoming-tease/",
-        "https://www.yahoo.com/entertainment/movies/articles/ana-armas-nsfw-erotic-thriller-051459088.html",
-        "https://www.limapagi.id/en/ana-de-armas-knock-knock-deeper"
+        "https://suaragarut.id/en/ana-de-armas-safe-houses-series",
+        "https://cwibc.co.id/en/ana-de-armas-safe-houses"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IR3ofkkm0HfGD8q3xBTpomXUh47sqpRYoVyRatfRJa710OvI5taM1JQmV_0",
       "image_credit": "MovieWeb",
@@ -201,59 +236,24 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IR3ofkkm0HfGD8q3xBTpomXUh47sqpRYoVyRatfRJa710OvI5taM1JQmV_0"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/ana-armas-nsfw-erotic-thriller-051459088.html",
-          "title": "Ana de Armas’ NSFW Erotic Thriller Is Now Streaming for Free",
-          "publisher": "Yahoo",
+          "url": "https://suaragarut.id/en/ana-de-armas-safe-houses-series",
+          "title": "Ana de Armas Leads Apple TV Spy Thriller Safe Houses",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSEvOw8t3nU6-ymc_eH7oSYyD2s5-5kRzLlAw8y1nhYhndOS-Ih155Rp17xjY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMAe8pOPAG1vIDugO-LB4GjI0B7S6PhtU3W17i2UTxvRZb6iE7VdhC1bMwbUg"
         },
         {
-          "url": "https://www.limapagi.id/en/ana-de-armas-knock-knock-deeper",
-          "title": "Ana de Armas Thriller Leaves HBO Max as Cruise Pursues Deeper",
-          "publisher": "Limapagi",
+          "url": "https://cwibc.co.id/en/ana-de-armas-safe-houses",
+          "title": "Ana de Armas Leads Apple TV Spy Thriller Safe Houses",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShPSDWNo_8fSj99vUXkBKp2d6Up3XWlvKTco6LRwrJmR1N3E7uw7q2AJ-0fKw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMAe8pOPAG1vIDugO-LB4GjI0B7S6PhtU3W17i2UTxvRZb6iE7VdhC1bMwbUg"
         }
       ]
     },
     {
       "query": "gwyneth paltrow",
       "approx_searches": "2000+",
-      "published_at": "2026-12-04T04:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/gwyneth-paltrow-nobody-asked-me-yet-reprise-glee-role-1237240394/",
-        "https://people.com/gwyneth-paltrow-addresses-glee-reboot-exclusive-12289973",
-        "https://www.yahoo.com/entertainment/tv/articles/brad-falchuk-glee-comeback-big-125304376.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVIXK-n5LEI1MMgV8Ulz0wG5dbbPWBbzrqrMqHH8FnlKnI5Gy7PIVq6lsNqoI",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/gwyneth-paltrow-nobody-asked-me-yet-reprise-glee-role-1237240394/",
-          "title": "Gwyneth Paltrow Says “Nobody’s Asked Me Yet” To Reprise ‘Glee’ Role, Despite Marriage To Co-Creator Brad Falchuk",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVIXK-n5LEI1MMgV8Ulz0wG5dbbPWBbzrqrMqHH8FnlKnI5Gy7PIVq6lsNqoI"
-        },
-        {
-          "url": "https://people.com/gwyneth-paltrow-addresses-glee-reboot-exclusive-12289973",
-          "title": "Gwyneth Paltrow Teases Her Status About Appearing in ‘Glee’ Reboot (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKIC_9I7-07pjiF6LZqJIuIBgcQ46hevaR1EVjaPd0-G2PrbYzbQ1sxnAZMAw"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/brad-falchuk-glee-comeback-big-125304376.html",
-          "title": "Brad Falchuk’s ‘Glee’ Comeback Is a Big Deal Following Marital Issues With Gwyneth Paltrow",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuHZYRyYTHmiGFR_xKyh3Wn79RZzQI0VrCcfb1JYV7Nmu5RfRmlczSW4j08U4"
-        }
-      ]
-    },
-    {
-      "query": "goop",
-      "approx_searches": "500+",
       "published_at": "2026-12-04T04:50:00Z",
       "related_news_urls": [
         "https://ew.com/gwyneth-paltrow-admits-goop-almost-ran-out-of-money-12296002",
@@ -327,7 +327,7 @@
       "published_at": "2026-12-04T04:50:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019",
-        "https://www.yahoo.com/news/politics/articles/billionaire-ceo-jaw-dropping-security-031557058.html",
+        "https://www.rediff.com/news/report/jensen-huangs-us-nuclear-secrets-access-revoked-amidst-scrutiny/20261204.htm",
         "https://www.marketscreener.com/news/jensen-huang-s-security-clearance-is-no-longer-active-according-to-cnn-ce7851ddd08df620"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuSQGiWSOGyxw1EO7MTvvGUNz0kL5_r0b5tR8WvHvS4RugyGZptO8gX3-3vss",
@@ -341,11 +341,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuSQGiWSOGyxw1EO7MTvvGUNz0kL5_r0b5tR8WvHvS4RugyGZptO8gX3-3vss"
         },
         {
-          "url": "https://www.yahoo.com/news/politics/articles/billionaire-ceo-jaw-dropping-security-031557058.html",
-          "title": "Billionaire CEO’s Jaw-Dropping Security Clearance Is Exposed",
-          "publisher": "Yahoo",
+          "url": "https://www.rediff.com/news/report/jensen-huangs-us-nuclear-secrets-access-revoked-amidst-scrutiny/20261204.htm",
+          "title": "Bombshell revelation: Jensen Huang had access to US nuclear secrets",
+          "publisher": "Rediff.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRgX92Z4OSdwJiyfQH5ltQ-32i0ENTfCmlYYC9aapWdehFWMEgGJ3lK6fsrc0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwGRNKk_oO1WolzIbqXRRlcsD1oaWHty5OkBXkS-dPfAhDyldGhEBdQbVPUSU"
         },
         {
           "url": "https://www.marketscreener.com/news/jensen-huang-s-security-clearance-is-no-longer-active-according-to-cnn-ce7851ddd08df620",
