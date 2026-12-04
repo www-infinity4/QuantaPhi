@@ -3,17 +3,122 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T17:01:14.718162Z",
+  "checked_at": "2026-12-04T17:31:18.882297Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "chimere dike",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T17:10:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/football/news/titans-chimere-dike-done-for-season-with-shoulder-injury/",
+        "https://sports.yahoo.com/nfl/articles/titans-wr-chimere-dike-season-164329227.html",
+        "https://www.tennessean.com/story/sports/nfl/titans/2026/12/04/chimere-dike-injury-update-tennessee-titans-washington-commanders/93086535007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/titans-chimere-dike-done-for-season-with-shoulder-injury/",
+          "title": "Titans' Chimere Dike: Done for season with shoulder injury",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/titans-wr-chimere-dike-season-164329227.html",
+          "title": "Titans WR Chimere Dike out for season with shoulder injury",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTslaZeX5IMTdhVc2ZyLe5N1jmFrrMUDqrmcp3aRfFhKNfskrhrb6wOlBLmlHk"
+        },
+        {
+          "url": "https://www.tennessean.com/story/sports/nfl/titans/2026/12/04/chimere-dike-injury-update-tennessee-titans-washington-commanders/93086535007/",
+          "title": "Chimere Dike injury update, Tennessee Titans vs. Washington Commanders",
+          "publisher": "The Tennessean",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFjGzjQsFl0m9ge08LwF-CiC0NmLEPI4SoYII3JyHs08EJ2xBOUwcOvhnYKQ0"
+        }
+      ]
+    },
+    {
+      "query": "cheers actor tim cunningham",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-04T17:00:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/tim-cunningham-dead-cheers-little-league-northridge-1236767923/",
+        "https://www.freep.com/story/entertainment/people/2026/12/04/cheers-actor-tim-cunningham-death/93082570007/",
+        "https://ktla.com/entertainment/cheers-actor-tim-cunningham-has-died-at-80-could-make-anyone-laugh/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmx1kOXAO1ExLjdm-VP79sQ_Z3JJFMVxJgWyAhqb24Z1_GPtfGzogoW8fx7tc",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/tim-cunningham-dead-cheers-little-league-northridge-1236767923/",
+          "title": "Tim Cunningham, Longtime Bar Patron on ‘Cheers,’ Dies at 80",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmx1kOXAO1ExLjdm-VP79sQ_Z3JJFMVxJgWyAhqb24Z1_GPtfGzogoW8fx7tc"
+        },
+        {
+          "url": "https://www.freep.com/story/entertainment/people/2026/12/04/cheers-actor-tim-cunningham-death/93082570007/",
+          "title": "'Cheers' actor dies. How Tim Cunningham fit into the cast",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjKSNVrcQw5tNAc4JJbIdVS8FFjGcIf2DbPtb2XZcXvBST5tLRTQz0yjVzo-Y"
+        },
+        {
+          "url": "https://ktla.com/entertainment/cheers-actor-tim-cunningham-has-died-at-80-could-make-anyone-laugh/",
+          "title": "‘Cheers’ actor dies at 80: ‘Could make anyone laugh’",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM7vI8I8aotHAxB-JJF7xMmfqsLY7drklQH9TvwZMJ38aUDdnC_BdznlKMqQU"
+        }
+      ]
+    },
+    {
+      "query": "volleyball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T16:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-sports/story/_/id/50656347/penn-state-volleyball-whitney-lauenstein-fear-strength",
+        "https://omaha.com/sports/huskers/volleyball/article_f66a9771-0dc7-4bf4-9a86-1cc748f69f62.html",
+        "https://www.1011now.com/2026/12/04/nebraska-volleyball-team-wins-with-three-set-sweep-over-fairleigh-dickinson/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbtPiAtpg_cWrUjFEpYi8kN9QWN58LBjYME07cOuq69tsE-4dUE40pRKY3v6I",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-sports/story/_/id/50656347/penn-state-volleyball-whitney-lauenstein-fear-strength",
+          "title": "Penn State volleyball's Whitney Lauenstein is done being afraid",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbtPiAtpg_cWrUjFEpYi8kN9QWN58LBjYME07cOuq69tsE-4dUE40pRKY3v6I"
+        },
+        {
+          "url": "https://omaha.com/sports/huskers/volleyball/article_f66a9771-0dc7-4bf4-9a86-1cc748f69f62.html",
+          "title": "'Hell, I want to play again': Whitney Lauenstein reflects on VB path to Texas, Penn State — soon, MLV",
+          "publisher": "Omaha World-Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjUNOAKklroTaeI5oEHggFgH2KOSxrNCk-B4kYD_LNOfBpirhcpH4SEIDPjH8"
+        },
+        {
+          "url": "https://www.1011now.com/2026/12/04/nebraska-volleyball-team-wins-with-three-set-sweep-over-fairleigh-dickinson/",
+          "title": "Nebraska volleyball team wins with a three-set sweep over Fairleigh Dickinson",
+          "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDvrjdd44_wIC2CWq3Pd-iWWi8rqWWBUR6_GdtXExbT59-MmobFeQGi7KgTvo"
+        }
+      ]
+    },
+    {
       "query": "al-nassr vs al qadsiah",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-04T16:40:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/cq772zrzm68yt",
         "https://www.livescore.com/en/news/football/more/after-al-hilal-can-ronaldo-end-his-curse-against-al-qadsiah-goal/",
-        "https://sports.yahoo.com/soccer/articles/ronaldo-nacho-felix-quinones-battles-110000396.html"
+        "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-qadsiah/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzQxQjFXRks"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
       "image_credit": "BBC",
@@ -33,52 +138,87 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTK5n2rwnsNb9W76h-04fcajDcYUBu_effv7pDWpN_qlvTgMTaaGdc8fDKn1zY"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/ronaldo-nacho-felix-quinones-battles-110000396.html",
-          "title": "Ronaldo, Nacho, Felix, Quinones: Which battles decide Al Nassr title clash with Al Qadsiah?",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-qadsiah/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzQxQjFXRks",
+          "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Qadsiah",
+          "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCvLon7LQZre2rXDwYZyr4b8MHzsy7NEorsAxyOJDRgF4nRj3NL0h2k-JcST8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrzXzO7wctGZz3RmOFBmDJouigCwJtBUX5R2v1TEWauCfi86rJnU6dkbugXw8"
         }
       ]
     },
     {
-      "query": "scottie scheffler",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T16:30:00Z",
+      "query": "blue alert",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-04T16:40:00Z",
       "related_news_urls": [
-        "https://www.pgatour.com/article/news/latest/2026/12/03/scottie-scheffler-ted-scott-caddie-hero-world-challenge-albany-golf-course-bahamas",
-        "https://www.golfchannel.com/watch/pga-tour/scottie-scheffler-goes-bogey-free-in-opening-round-in-bahamas-without-caddie-ted-scott",
-        "https://sports.yahoo.com/golf/articles/scottie-scheffler-split-caddie-ted-195013928.html"
+        "https://www.fox4news.com/news/blue-alert-hood-county-boyd-baire",
+        "https://www.cbsnews.com/texas/news/hood-county-sheriffs-office-blue-alert-boyd-baire-search/",
+        "https://www.nbcdfw.com/news/local/blue-alert-issued-officer-injured-search-for-dangerous-suspect-underway-in-hood-county/4114237/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOdw4Te-L0GMKfqCw1QsiHQ7AM1kw6R_nhdyl04ZtyLATTZiFZGaSEv_rVvbc",
-      "image_credit": "PGA Tour",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPwniuaiz4vr0Npx4undCgTIHBNLumlTPBwmLdlj6ptxFfPukoKTEJgQKE-Vk",
+      "image_credit": "FOX 4 News Dallas-Fort Worth",
       "news": [
         {
-          "url": "https://www.pgatour.com/article/news/latest/2026/12/03/scottie-scheffler-ted-scott-caddie-hero-world-challenge-albany-golf-course-bahamas",
-          "title": "Scottie Scheffler contending with fill-in caddie at Hero World Challenge",
-          "publisher": "PGA Tour",
+          "url": "https://www.fox4news.com/news/blue-alert-hood-county-boyd-baire",
+          "title": "Blue Alert: Hood County man in pajamas wanted for injuring officer",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOdw4Te-L0GMKfqCw1QsiHQ7AM1kw6R_nhdyl04ZtyLATTZiFZGaSEv_rVvbc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPwniuaiz4vr0Npx4undCgTIHBNLumlTPBwmLdlj6ptxFfPukoKTEJgQKE-Vk"
         },
         {
-          "url": "https://www.golfchannel.com/watch/pga-tour/scottie-scheffler-goes-bogey-free-in-opening-round-in-bahamas-without-caddie-ted-scott",
-          "title": "Scheffler goes bogey-free with fill-in caddie at Hero",
-          "publisher": "Golf Channel",
+          "url": "https://www.cbsnews.com/texas/news/hood-county-sheriffs-office-blue-alert-boyd-baire-search/",
+          "title": "Hood County Sheriff's Office searching for \"dangerous\" suspect in Granbury after Blue Alert issued",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVE7pzFC15BiC-ndOByoSHJ48PXWWwCOtnqTEoT5jMKCD-Q8925cVnVSiRuNc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhebF8YN9AlGqEvT2F0h-BueGSB9uIz615ofdTfvWEgrJrjvrrYvdwdXAxFCg"
         },
         {
-          "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-split-caddie-ted-195013928.html",
-          "title": "Scottie Scheffler Split With Caddie Ted Scott at Hero World Challenge",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.nbcdfw.com/news/local/blue-alert-issued-officer-injured-search-for-dangerous-suspect-underway-in-hood-county/4114237/",
+          "title": "Blue Alert issued, officer injured. Search for ‘dangerous' suspect underway",
+          "publisher": "NBC 5 Dallas-Fort Worth",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_HGeT-yzsLjJ9VhSflCtz75Wnhm627PSw3pmqndNLvNBkEe5zJlWSec_6JBo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTJb0nnOeF_Zn6abuEJW0kBI7sYW6-smcPMwVgWPXqGCyZx8zUNYaa9doGvtY"
+        }
+      ]
+    },
+    {
+      "query": "what is a blue alert",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T16:40:00Z",
+      "related_news_urls": [
+        "https://www.wfaa.com/article/news/crime/what-is-a-blue-alert-when-is-blue-alert-issued-texas-boyd-baire/287-0181726e-d00e-4224-97ba-7e958790b226",
+        "https://www.fox4news.com/news/blue-alert-hood-county-boyd-baire",
+        "https://www.cbsnews.com/texas/news/hood-county-sheriffs-office-blue-alert-boyd-baire-search/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk7rzHlYQKy4Fei_4J_dM49bThtL7GHq19YQQuOq1z1DTg6JjIn58DB-P1DNY",
+      "image_credit": "WFAA",
+      "news": [
+        {
+          "url": "https://www.wfaa.com/article/news/crime/what-is-a-blue-alert-when-is-blue-alert-issued-texas-boyd-baire/287-0181726e-d00e-4224-97ba-7e958790b226",
+          "title": "What is a Blue Alert, and when is it issued in Texas?",
+          "publisher": "WFAA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk7rzHlYQKy4Fei_4J_dM49bThtL7GHq19YQQuOq1z1DTg6JjIn58DB-P1DNY"
+        },
+        {
+          "url": "https://www.fox4news.com/news/blue-alert-hood-county-boyd-baire",
+          "title": "Blue Alert: Hood County man in pajamas wanted for injuring officer",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPwniuaiz4vr0Npx4undCgTIHBNLumlTPBwmLdlj6ptxFfPukoKTEJgQKE-Vk"
+        },
+        {
+          "url": "https://www.cbsnews.com/texas/news/hood-county-sheriffs-office-blue-alert-boyd-baire-search/",
+          "title": "Hood County Sheriff's Office searching for \"dangerous\" suspect in Granbury after Blue Alert issued",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhebF8YN9AlGqEvT2F0h-BueGSB9uIz615ofdTfvWEgrJrjvrrYvdwdXAxFCg"
         }
       ]
     },
     {
       "query": "resident evil requiem dlc",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T16:30:00Z",
       "related_news_urls": [
         "https://www.polygon.com/resident-evil-requiem-dlc-update-capcom/",
@@ -112,17 +252,59 @@
       ]
     },
     {
+      "query": "scottie scheffler",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T16:30:00Z",
+      "related_news_urls": [
+        "https://www.pgatour.com/article/news/latest/2026/12/03/scottie-scheffler-ted-scott-caddie-hero-world-challenge-albany-golf-course-bahamas",
+        "https://www.golfchannel.com/watch/pga-tour/scottie-scheffler-goes-bogey-free-in-opening-round-in-bahamas-without-caddie-ted-scott",
+        "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/03/hero-world-challenge-2026-scottie-scheffler-caddie/93068479007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOdw4Te-L0GMKfqCw1QsiHQ7AM1kw6R_nhdyl04ZtyLATTZiFZGaSEv_rVvbc",
+      "image_credit": "PGA Tour",
+      "news": [
+        {
+          "url": "https://www.pgatour.com/article/news/latest/2026/12/03/scottie-scheffler-ted-scott-caddie-hero-world-challenge-albany-golf-course-bahamas",
+          "title": "Scottie Scheffler contending with fill-in caddie at Hero World Challenge",
+          "publisher": "PGA Tour",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOdw4Te-L0GMKfqCw1QsiHQ7AM1kw6R_nhdyl04ZtyLATTZiFZGaSEv_rVvbc"
+        },
+        {
+          "url": "https://www.golfchannel.com/watch/pga-tour/scottie-scheffler-goes-bogey-free-in-opening-round-in-bahamas-without-caddie-ted-scott",
+          "title": "Scheffler goes bogey-free with fill-in caddie at Hero",
+          "publisher": "Golf Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVE7pzFC15BiC-ndOByoSHJ48PXWWwCOtnqTEoT5jMKCD-Q8925cVnVSiRuNc"
+        },
+        {
+          "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/12/03/hero-world-challenge-2026-scottie-scheffler-caddie/93068479007/",
+          "title": "Scottie Scheffler to play Hero World Challenge without longtime caddie Ted Scott",
+          "publisher": "Golfweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2NTS5UXkHcB1RqDA6x7G43jYdFtK2yfzDe2yffCUUh0ZoRwACWB1QbTCJ95k"
+        }
+      ]
+    },
+    {
       "query": "artavia",
       "approx_searches": "500+",
       "published_at": "2026-12-04T16:30:00Z",
       "related_news_urls": [
+        "https://www.fox26houston.com/news/montgomery-county-swat-artavia-neighborhood-near-sh-242-fm-1314",
         "https://www.khou.com/article/news/crime/montgomery-county-artavia-deputies-shot-suspect-dead/285-b941d9eb-3868-4dc0-be93-c2b239874d30",
-        "https://www.click2houston.com/news/local/2026/12/04/multiple-officers-injured-during-barricade-situation-in-montgomery-county-suspect-down/",
-        "https://www.fox26houston.com/news/montgomery-county-swat-artavia-neighborhood-near-sh-242-fm-1314"
+        "https://abc13.com/post/artavia-swat-scene-officers-injured-involved-shooting-responding-barricaded-suspect-montgomery-county-deputies-say/20117999/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmQEwIgz3tR4Ypx4Jnus5N1EGySMua7ybaBOKHZJwzeURveLcSps83CKG3TkA",
-      "image_credit": "KHOU",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8nnxZQcc-gJrXKb4BBM4JdAM7-sFgqIpHFcKRDbHBBAEH-Twk_nJip-6cwXI",
+      "image_credit": "FOX 26 Houston",
       "news": [
+        {
+          "url": "https://www.fox26houston.com/news/montgomery-county-swat-artavia-neighborhood-near-sh-242-fm-1314",
+          "title": "Multiple officers injured in Montgomery County shooting in Artavia neighborhood",
+          "publisher": "FOX 26 Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8nnxZQcc-gJrXKb4BBM4JdAM7-sFgqIpHFcKRDbHBBAEH-Twk_nJip-6cwXI"
+        },
         {
           "url": "https://www.khou.com/article/news/crime/montgomery-county-artavia-deputies-shot-suspect-dead/285-b941d9eb-3868-4dc0-be93-c2b239874d30",
           "title": "Several Montgomery County deputies shot, suspect dead in Artavia",
@@ -131,29 +313,22 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmQEwIgz3tR4Ypx4Jnus5N1EGySMua7ybaBOKHZJwzeURveLcSps83CKG3TkA"
         },
         {
-          "url": "https://www.click2houston.com/news/local/2026/12/04/multiple-officers-injured-during-barricade-situation-in-montgomery-county-suspect-down/",
-          "title": "Multiple officers injured during barricade situation in Montgomery County, suspect killed",
-          "publisher": "Click2Houston",
+          "url": "https://abc13.com/post/artavia-swat-scene-officers-injured-involved-shooting-responding-barricaded-suspect-montgomery-county-deputies-say/20117999/",
+          "title": "Artavia SWAT scene: Officers injured, involved in shooting after responding to barricaded suspect, Montgomery County deputies say",
+          "publisher": "ABC13 Houston",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROWtS6pIdhYM4KUKN2qTc5DXR5pFBMU4KY6uwv9xmQjRtaTEm--TKe0eGxgfw"
-        },
-        {
-          "url": "https://www.fox26houston.com/news/montgomery-county-swat-artavia-neighborhood-near-sh-242-fm-1314",
-          "title": "Multiple officers injured in Montgomery County shooting in Artavia neighborhood",
-          "publisher": "FOX 26 Houston",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5DWc2b6BPT_xNNsB2FNzgb0ioqP4laA3L2ro03-nZPPGtTJz3p5nrhGMmjkM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLfbBZ-_kPexOVmGafjJ5Fe46NGbtkKn2Gsv33lH_pRGrX-HAd0vCysWWbtNg"
         }
       ]
     },
     {
       "query": "jaime pressly",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T16:20:00Z",
       "related_news_urls": [
         "https://www.nbclosangeles.com/news/local/actress-jaime-pressly-arrested-for-alleged-dui-in-studio-city/3978652/",
-        "https://pagesix.com/2026/12/04/celebrity-news/jaime-pressly-arrested-for-dui-after-allegedly-blowing-3-times-legal-limit-crashing-car/",
-        "https://www.al.com/life/2026/12/my-name-is-earl-star-arrested-for-dui-after-hitting-parked-car.html"
+        "https://www.foxla.com/news/jaime-pressly-arrested-for-dui-in-los-angeles-lapd",
+        "https://people.com/jaime-pressly-arrested-dui-charges-los-angeles-police-12337434"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7C6yNDW7E0u-Y0srorfAQDfcMVLiFyNqSNB6x8vPbw7FZf_K-vo7HTZCCOG8",
       "image_credit": "NBC Los Angeles",
@@ -166,193 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7C6yNDW7E0u-Y0srorfAQDfcMVLiFyNqSNB6x8vPbw7FZf_K-vo7HTZCCOG8"
         },
         {
-          "url": "https://pagesix.com/2026/12/04/celebrity-news/jaime-pressly-arrested-for-dui-after-allegedly-blowing-3-times-legal-limit-crashing-car/",
-          "title": "Jaime Pressly arrested for DUI after allegedly blowing 3 times legal limit, crashing car",
-          "publisher": "Page Six",
+          "url": "https://www.foxla.com/news/jaime-pressly-arrested-for-dui-in-los-angeles-lapd",
+          "title": "Jaime Pressly arrested for DUI in Los Angeles: LAPD",
+          "publisher": "FOX 11 Los Angeles",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAnQjOhICqQGHzA2KoXrbNNkU5fq_y8wpGMUEdUbjeclxth_W9is-dnKka-a4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdHTsLmkA8E3Gatw4iNPmfGbZewOWqpyLbg_gBT1MGmqab37EgIjK7ZK33ZCE"
         },
         {
-          "url": "https://www.al.com/life/2026/12/my-name-is-earl-star-arrested-for-dui-after-hitting-parked-car.html",
-          "title": "‘My Name Is Earl’ star arrested for DUI after hitting parked car",
-          "publisher": "AL.com",
+          "url": "https://people.com/jaime-pressly-arrested-dui-charges-los-angeles-police-12337434",
+          "title": "Jaime Pressly Arrested on Suspicion of DUI in L.A.",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIOfxY2MmhEoClpdvM5iDZussu6gi_tBeFfozzPU36Zncj91HMCnAqabLrawc"
-        }
-      ]
-    },
-    {
-      "query": "galatasaray vs rizespor",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T16:10:00Z",
-      "related_news_urls": [
-        "https://twaslnews1.twaslnews.com/8839998/",
-        "https://m.dongqiudi.com/en/news/317491",
-        "https://news.bet365.com/en-gb/article/how-to-watch-galatasaray-v-caykur-rizespor-live-stream-tv-channel-and-kick-off-time/2026120213001298523"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkdAB3g4YO1Ihj9Gen3WPOVll6QorJ5Z7DgTiF7SucCnWN2mxmZ-9mXStUJxY",
-      "image_credit": "شبكة تواصل الإخبارية",
-      "news": [
-        {
-          "url": "https://twaslnews1.twaslnews.com/8839998/",
-          "title": "Galatasaray Vs Rizespor: one-point Super Lig lead on the line",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkdAB3g4YO1Ihj9Gen3WPOVll6QorJ5Z7DgTiF7SucCnWN2mxmZ-9mXStUJxY"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/317491",
-          "title": "Olawoyin takes Rizespor's four-match winning run to leaders Galatasaray",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_ukbSq-sH__DlQeePV7qz7TN25q0eF6LhrHDou2-PeKYFwn-W3ORaVCu-Z5g"
-        },
-        {
-          "url": "https://news.bet365.com/en-gb/article/how-to-watch-galatasaray-v-caykur-rizespor-live-stream-tv-channel-and-kick-off-time/2026120213001298523",
-          "title": "How to watch Galatasaray v Caykur Rizespor: Live stream, TV channel and kick-off time",
-          "publisher": "news.bet365.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpPc_blNZyNivCZc8shxTF0U6T7mwR2qxBNsJead4qD8awlXvV4VEDHXFbzOQ"
-        }
-      ]
-    },
-    {
-      "query": "galatasaray - rizespor",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T16:10:00Z",
-      "related_news_urls": [
-        "https://twaslnews1.twaslnews.com/8839998/",
-        "https://m.dongqiudi.com/en/news/317491",
-        "https://news.bet365.com/en-gb/article/how-to-watch-galatasaray-v-caykur-rizespor-live-stream-tv-channel-and-kick-off-time/2026120213001298523"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkdAB3g4YO1Ihj9Gen3WPOVll6QorJ5Z7DgTiF7SucCnWN2mxmZ-9mXStUJxY",
-      "image_credit": "شبكة تواصل الإخبارية",
-      "news": [
-        {
-          "url": "https://twaslnews1.twaslnews.com/8839998/",
-          "title": "Galatasaray Vs Rizespor: one-point Super Lig lead on the line",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkdAB3g4YO1Ihj9Gen3WPOVll6QorJ5Z7DgTiF7SucCnWN2mxmZ-9mXStUJxY"
-        },
-        {
-          "url": "https://m.dongqiudi.com/en/news/317491",
-          "title": "Olawoyin takes Rizespor's four-match winning run to leaders Galatasaray",
-          "publisher": "懂球帝",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_ukbSq-sH__DlQeePV7qz7TN25q0eF6LhrHDou2-PeKYFwn-W3ORaVCu-Z5g"
-        },
-        {
-          "url": "https://news.bet365.com/en-gb/article/how-to-watch-galatasaray-v-caykur-rizespor-live-stream-tv-channel-and-kick-off-time/2026120213001298523",
-          "title": "How to watch Galatasaray v Caykur Rizespor: Live stream, TV channel and kick-off time",
-          "publisher": "news.bet365.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpPc_blNZyNivCZc8shxTF0U6T7mwR2qxBNsJead4qD8awlXvV4VEDHXFbzOQ"
-        }
-      ]
-    },
-    {
-      "query": "health care fraud",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T16:10:00Z",
-      "related_news_urls": [
-        "https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
-        "https://www.foxnews.com/politics/fbi-most-wanted-fraudster-brought-back-us-fleeing-142m-medicare-fraud-case",
-        "https://mlq.ai/news/fbi-most-wanted-fugitive-returned-to-houston-in-142m-medicare-fraud-case/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDHNGC0PYMfQn85Wk3AEPa-l-aV39TioFseSepnR1OJQ_pYecseACEIXOuACg",
-      "image_credit": "Department of Justice (.gov)",
-      "news": [
-        {
-          "url": "https://www.justice.gov/opa/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
-          "title": "FBI “Most Wanted Fraudster” Returned to Houston to Face Charges in $142M Medicare Fraud Scheme",
-          "publisher": "Department of Justice (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDHNGC0PYMfQn85Wk3AEPa-l-aV39TioFseSepnR1OJQ_pYecseACEIXOuACg"
-        },
-        {
-          "url": "https://www.foxnews.com/politics/fbi-most-wanted-fraudster-brought-back-us-fleeing-142m-medicare-fraud-case",
-          "title": "FBI ‘Most Wanted Fraudster’ brought back to US after fleeing $142M Medicare fraud case",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4s_8gHke-9NozhDM-wv7t27tmAN3OaF_mLD9Tl8pNvcyj1Nz0emqR2NBcIZY"
-        },
-        {
-          "url": "https://mlq.ai/news/fbi-most-wanted-fugitive-returned-to-houston-in-142m-medicare-fraud-case/",
-          "title": "FBI Most Wanted fugitive returned to Houston in $142M Medicare fraud case",
-          "publisher": "MLQ.ai",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoAUAvaOlqwhrq5BMAK-CIq3aqrN1oS_Q6bcq19QPqUKYsrckYWt6qv4VoDmk"
-        }
-      ]
-    },
-    {
-      "query": "nicolás maduro",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T16:10:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/venezuela-edmundo-gonzalez-regreso-exilio-6bd607afef32c67b426997fbb8199018",
-        "https://www.telemundo51.com/noticias/local/noticias-de-miami-y-el-sur-de-florida-4-de-diciembre-2026/2856894/",
-        "https://cnnespanol.cnn.com/2026/12/03/venezuela/vuelve-edmundo-gonzalez-urrutia-perfil-orix"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ17WHnA_u50IffuMORtn94xt_h17f4s1ZQ5ahgrFSwLQMPnJRmXKtHL5cYUM",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/venezuela-edmundo-gonzalez-regreso-exilio-6bd607afef32c67b426997fbb8199018",
-          "title": "Excandidato presidencial opositor Edmundo González regresa del exilio a Venezuela",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ17WHnA_u50IffuMORtn94xt_h17f4s1ZQ5ahgrFSwLQMPnJRmXKtHL5cYUM"
-        },
-        {
-          "url": "https://www.telemundo51.com/noticias/local/noticias-de-miami-y-el-sur-de-florida-4-de-diciembre-2026/2856894/",
-          "title": "Minuto a minuto: Noticias del sur de Florida",
-          "publisher": "Telemundo Miami",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyPdXyj4TlO91zmrJsYJUGF4Ah936ShhUFobmR2zlZQTOL8jVjSqa2pBgMr_s"
-        },
-        {
-          "url": "https://cnnespanol.cnn.com/2026/12/03/venezuela/vuelve-edmundo-gonzalez-urrutia-perfil-orix",
-          "title": "Vuelve Edmundo González Urrutia, el diplomático tranquilo que tomó la posta opositora en 2024 y su vida ya nunca fue la misma",
-          "publisher": "CNN en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQy7NQQvDPsdXbfuT1SFX3Aiw-or4PYpN6aWAzvtp-VFB7iQOuZnHApnZUPl90"
-        }
-      ]
-    },
-    {
-      "query": "elon musk spacex google computing deal",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T16:10:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-delivered-very-075002750.html",
-        "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
-        "https://michaelparekh.substack.com/p/ai-spacex-the-first-canary-in-the"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQa041O7zJkU0KVG1z5GQgAgpmC6Ub1WTBjKGaqeU3tX3mr81p4SO55fuaNzA",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-just-delivered-very-075002750.html",
-          "title": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQa041O7zJkU0KVG1z5GQgAgpmC6Ub1WTBjKGaqeU3tX3mr81p4SO55fuaNzA"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
-          "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo5UV1r4Vxw_LWbNHN6rMoMHL6bNtD9jGunrglZUuQjNyIvvb6JUfVWS9Y1KA"
-        },
-        {
-          "url": "https://michaelparekh.substack.com/p/ai-spacex-the-first-canary-in-the",
-          "title": "AI: SpaceX, the First Canary in the AI Chip Rental Mine. AI-RTZ #1286",
-          "publisher": "AI: Reset to Zero",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnz5RGF7DXJ4KtK7OMn8xP0F78y1rkDo8p406WXX2CiPdtArkIcPW2992SSkQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBl1zqRDTfAZLHsr7luRa4h3WjKyDsb3pixE-dW-rvFul7ZYNwsDbQX4UTvgc"
         }
       ]
     }
