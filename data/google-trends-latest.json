@@ -3,21 +3,203 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T07:01:06.759849Z",
+  "checked_at": "2026-12-04T07:31:20.103683Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "snowfall",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T07:10:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/pittsburgh/news/pittsburgh-could-have-a-december-with-no-measurable-snow-for-the-first-time-on-record/",
+        "https://www.foxweather.com/weather-news/winter-here-snow-prone-cities-waiting-first-flakes",
+        "https://www.wpxi.com/news/local/severe-weather-center-11-looks-latest-first-snow-pittsburgh-area-has-seen/90397261-1656-43f0-8afb-3adbf5262b61/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSstkRynAr1sx_3pW6QkQkgL86IILub19rcJyj9PGJ2YllVIjRv5OTCAvJhMo",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/pittsburgh/news/pittsburgh-could-have-a-december-with-no-measurable-snow-for-the-first-time-on-record/",
+          "title": "Pittsburgh could have a December with no measurable snow for the first time on record",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSstkRynAr1sx_3pW6QkQkgL86IILub19rcJyj9PGJ2YllVIjRv5OTCAvJhMo"
+        },
+        {
+          "url": "https://www.foxweather.com/weather-news/winter-here-snow-prone-cities-waiting-first-flakes",
+          "title": "Winter is here, but these snow-prone cities are still waiting for their first flakes",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQooEmdTH0WOE_lswZ019J5W3DVRbBDWY1yl4E2_vC6hEf0-KQsdIVxRTPT4Wg"
+        },
+        {
+          "url": "https://www.wpxi.com/news/local/severe-weather-center-11-looks-latest-first-snow-pittsburgh-area-has-seen/90397261-1656-43f0-8afb-3adbf5262b61/",
+          "title": "Severe Weather Center 11 looks at the latest \"first\" snow the Pittsburgh area has seen",
+          "publisher": "WPXI",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKZ0fkR6j7a0ypx7ZdchSVpW-vSTSbmUul3sYvNycTHksJIC80mYVJQvWhBRQ"
+        }
+      ]
+    },
+    {
+      "query": "kate winslet",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T07:10:00Z",
+      "related_news_urls": [
+        "https://people.com/idris-elba-reveals-which-oscar-winning-actress-was-his-best-on-screen-kiss-12323629",
+        "https://ew.com/idris-elba-names-oscar-winning-actress-as-favorite-onscreen-kiss-12325274",
+        "https://www.thedailybeast.com/obsessed/idris-elba-snubs-beyonce-while-naming-favorite-on-screen-kiss"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYc09ARDcOQko3Os9pTOxJCbeDHjzRqEtgHTREGn3lN5mC5MwrIBvLqrplMFQ",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/idris-elba-reveals-which-oscar-winning-actress-was-his-best-on-screen-kiss-12323629",
+          "title": "Idris Elba Reveals Which Oscar-Winning Actress Was His Best On-Screen Kiss",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYc09ARDcOQko3Os9pTOxJCbeDHjzRqEtgHTREGn3lN5mC5MwrIBvLqrplMFQ"
+        },
+        {
+          "url": "https://ew.com/idris-elba-names-oscar-winning-actress-as-favorite-onscreen-kiss-12325274",
+          "title": "Idris Elba reveals his favorite onscreen kiss: ‘I’m not saying Beyoncé’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxUG7Ciw1FIOPnQE_kVdWe340B-XgU-UDISa_caK9XBR7qXk_RjxDopp6p8Pw"
+        },
+        {
+          "url": "https://www.thedailybeast.com/obsessed/idris-elba-snubs-beyonce-while-naming-favorite-on-screen-kiss",
+          "title": "A-Lister Snubs Beyoncé While Naming Best On-Screen Kiss",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt6o7Ve9_ts3AK37nF9HOIR3uBGJHqVRVge92gGqZDSHeHVyKmlIAUptD4RvY"
+        }
+      ]
+    },
+    {
+      "query": "chris evans",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T06:50:00Z",
+      "related_news_urls": [
+        "https://www.adweek.com/creativity/monopoly-go-turns-scarlett-johansson-and-chris-evans-into-frenemies/",
+        "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/scarlett-johansson-chris-evans-reunite-202509813.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV9huJynGtL9yQQOvIeUirt_7lNL75GL0pq6CVa4pCxXJFOMjsHdm060eRCpw",
+      "image_credit": "ADWEEK",
+      "news": [
+        {
+          "url": "https://www.adweek.com/creativity/monopoly-go-turns-scarlett-johansson-and-chris-evans-into-frenemies/",
+          "title": "Monopoly Go! Turns Scarlett Johansson and Chris Evans Into Frenemies",
+          "publisher": "ADWEEK",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV9huJynGtL9yQQOvIeUirt_7lNL75GL0pq6CVa4pCxXJFOMjsHdm060eRCpw"
+        },
+        {
+          "url": "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
+          "title": "Chris Evans and Scarlett Johansson reunite for new Monopoly Go! campaign",
+          "publisher": "PocketGamer.biz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmfN8XI77ZxdkwoclgbZzuZssxKURqTzDkfriPz_uRQZMxCYbc2-hXUvqZKyg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/scarlett-johansson-chris-evans-reunite-202509813.html",
+          "title": "Scarlett Johansson & Chris Evans Reunite for New Project Ahead of Avengers: Doomsday, Watch Video",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1g2HLEI7MuIOD8OtcHGZqT209y9wkHiyZf9Yv4aEAKAgCJcOGl9DMogpHcq8"
+        }
+      ]
+    },
+    {
+      "query": "black panther",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T06:50:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/",
+        "https://movieweb.com/i-am-the-river-scarlett-johansson-movie/",
+        "https://www.yahoo.com/entertainment/movies/articles/black-panther-actor-david-jonsson-014432714.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa2iatjfRIIzNf5uzZBNnEl7X-_8aNUjFTam3z9CCn0yCmC71JZhUlvHSE3Iw",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/",
+          "title": "David Jonsson And Paul Dano To Star In Psychological Horror Pic ‘I Am The River’; Jonsson To Also Produce",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa2iatjfRIIzNf5uzZBNnEl7X-_8aNUjFTam3z9CCn0yCmC71JZhUlvHSE3Iw"
+        },
+        {
+          "url": "https://movieweb.com/i-am-the-river-scarlett-johansson-movie/",
+          "title": "Scarlett Johansson Officially Sets Up (Very) R-Rated Adaptation of Acclaimed Military Thriller",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuA9eUCCAtDd5cKAg_CQJOjdkI7d_gFPdDckCG6OZn7SDx-dzSNSfHnZ2Klyo"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/black-panther-actor-david-jonsson-014432714.html",
+          "title": "New ‘Black Panther’ Actor David Jonsson Finds Next Movie Role, Will Star In New Horror Film with Paul Dano",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNj7yCSGw_gDEUMYUG0Nty0guUtajhFTni7rQdVkXb4krus3kRurmiJW7pS6o"
+        }
+      ]
+    },
+    {
+      "query": "salli newman",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T06:50:00Z",
+      "related_news_urls": [
+        "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
+        "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead",
+        "https://www.facebook.com/deadline/posts/salli-newman-was-a-vice-president-of-lionsgate-producer-of-the-hunting-wives-she/1505322734801395/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
+          "title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew"
+        },
+        {
+          "url": "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead",
+          "title": "Netflix star dies mid-shoot as show pays devastating tribute",
+          "publisher": "Daily Express",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwNo5WD49sxTc4AxLP1crFUAIEdRr6BXSzEEZB1lFKnTnEcQ2QKzYBJy1j1yA"
+        },
+        {
+          "url": "https://www.facebook.com/deadline/posts/salli-newman-was-a-vice-president-of-lionsgate-producer-of-the-hunting-wives-she/1505322734801395/",
+          "title": "Salli Newman was a vice president of Lionsgate, producer of The Hunting Wives. She died of a heart attack on December 8, 2025. Read more below.",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbdLsFVK610AioXqi-miyhxGcHp3J03h0Q_omuLeHum4PlnYbh_d3ye8XU6VQ"
+        }
+      ]
+    },
     {
       "query": "dispatch season 2",
       "approx_searches": "500+",
       "published_at": "2026-12-04T06:00:00Z",
       "related_news_urls": [
+        "https://digg.com/gaming/lg4kiz2g",
         "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
-        "https://cwibc.co.id/en/adhoc-confirms-dispatch-season-two",
-        "https://noisypixel.net/dispatch-season-2-announced-script-teaser/"
+        "https://twaslnews1.twaslnews.com/8806537/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCPcddsANCMgYS6lURs7H0sxJmDVMsFh8iA7apcI6jq6Z_GtDhaiLeeiwFwS4",
-      "image_credit": "Gematsu",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj1C_L9Rj5HH77DtTyOswv0gXy7Qh1o-CCEpBa__1F9c5BCha-uJqYg-V0zhE",
+      "image_credit": "Digg",
       "news": [
+        {
+          "url": "https://digg.com/gaming/lg4kiz2g",
+          "title": "AdHoc Studio announces Dispatch Season 2, and the script gets top billing",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj1C_L9Rj5HH77DtTyOswv0gXy7Qh1o-CCEpBa__1F9c5BCha-uJqYg-V0zhE"
+        },
         {
           "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
           "title": "Dispatch Season 2 announced",
@@ -26,18 +208,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCPcddsANCMgYS6lURs7H0sxJmDVMsFh8iA7apcI6jq6Z_GtDhaiLeeiwFwS4"
         },
         {
-          "url": "https://cwibc.co.id/en/adhoc-confirms-dispatch-season-two",
-          "title": "AdHoc Confirms Dispatch Season 2 Development and Returning Star",
-          "publisher": "cwibc.co.id",
+          "url": "https://twaslnews1.twaslnews.com/8806537/",
+          "title": "Dispatch Season 2: Aaron Paul says it is in development",
+          "publisher": "شبكة تواصل الإخبارية",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe-Xknvge7tba6M_exprEC9sOjOOxtCamrQk9iGs3AC4mOUY3r8adKF1c4evc"
-        },
-        {
-          "url": "https://noisypixel.net/dispatch-season-2-announced-script-teaser/",
-          "title": "Dispatch Season 2 Announced, Teaser Reveals Script",
-          "publisher": "Noisy Pixel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAPliQUeSGAS3y3v451VzTIQCi7MPG7WR_3Zz-wGHmZhhnee84OhtjK1eoBZE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr9nTguHwNTTq90EiuZrTezpl6vBFvMdgYRz2Iru5sXOQiouKPy6yLuvaDrds"
         }
       ]
     },
@@ -112,8 +287,43 @@
       ]
     },
     {
+      "query": "jesper wallstedt",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T05:50:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/video/jesper-wallstedt-with-a-goal-vs-los-angeles-kings-6409253792112",
+        "https://www.espn.com/video/clip/_/id/50682230/wild-goalie-jesper-wallstedt-scores-empty-netter-ice-win-vs-kings",
+        "https://www.startribune.com/quinn-hughes-injury-update-minnesota-wild-los-angeles-kings-score-today-kirill-kaprizov-nhl-stats/601918909"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT00FMpbk9dLl-6XbBqQFrYXu4gSzpH3-ziwvFJvcwfVcILKvWsrPbN2QbsCgs",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/video/jesper-wallstedt-with-a-goal-vs-los-angeles-kings-6409253792112",
+          "title": "Jesper Wallstedt with a Goal vs. Los Angeles Kings",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT00FMpbk9dLl-6XbBqQFrYXu4gSzpH3-ziwvFJvcwfVcILKvWsrPbN2QbsCgs"
+        },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50682230/wild-goalie-jesper-wallstedt-scores-empty-netter-ice-win-vs-kings",
+          "title": "Wild goalie Jesper Wallstedt scores an empty-netter to ice win vs. Kings",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1QjL__3EJGDbQlMjuNx0D_jEue7GOPNTmElRvvW5B1mpot8d5Hc4uNRheer4"
+        },
+        {
+          "url": "https://www.startribune.com/quinn-hughes-injury-update-minnesota-wild-los-angeles-kings-score-today-kirill-kaprizov-nhl-stats/601918909",
+          "title": "Live: Wild cap win over Kings with a rare goalie goal from Jesper Wallstedt",
+          "publisher": "Star Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-6Gq7WJXeqV3jAZytuPh7GPDp3Pznb8gb80pvybRT8b-clIdx_bPmtLs5vgM"
+        }
+      ]
+    },
+    {
       "query": "don toliver concert",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-04T05:50:00Z",
       "related_news_urls": [
         "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig",
@@ -143,216 +353,6 @@
           "publisher": "Sky News",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTopjTnYzioSPC2oKjcLiigciX0lw_ki15_jKDbB_cbve7F0kREwj7gcLmTrDs"
-        }
-      ]
-    },
-    {
-      "query": "vgk",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T05:40:00Z",
-      "related_news_urls": [
-        "https://www.fox5vegas.com/2026/12/03/vgk-radio-announcer-dan-duva-reflects-season-10-with-franchise/",
-        "https://www.nhl.com/video/uta-vgk-theodore-scores-goal-against-sebastian-cossa-6409251869112",
-        "https://www.espn.com/nhl/recap?gameId=401892853"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9KMGsPL3dzdlPVD0nv9y5Vbv4LIg2GUSd6zX31ZLz81OiHABJvADsJwEr3bs",
-      "image_credit": "FOX5 Vegas",
-      "news": [
-        {
-          "url": "https://www.fox5vegas.com/2026/12/03/vgk-radio-announcer-dan-duva-reflects-season-10-with-franchise/",
-          "title": "VGK radio announcer Dan D’Uva reflects on Season 10 with the Franchise",
-          "publisher": "FOX5 Vegas",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9KMGsPL3dzdlPVD0nv9y5Vbv4LIg2GUSd6zX31ZLz81OiHABJvADsJwEr3bs"
-        },
-        {
-          "url": "https://www.nhl.com/video/uta-vgk-theodore-scores-goal-against-sebastian-cossa-6409251869112",
-          "title": "Theodore strikes again",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjjhcBlNZMeyED82h-I-9YkhomL1VHB5IgGRQUOfK4c_ntv0JtyNEO0H2vAxY"
-        },
-        {
-          "url": "https://www.espn.com/nhl/recap?gameId=401892853",
-          "title": "Golden Knights 6-1 Mammoth (Dec 3, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR9veOs5bDysAAZ1zJen1nWXRTORV3sTnj8VjZDi06na276m32hcbgzOGS-RE"
-        }
-      ]
-    },
-    {
-      "query": "prince harry meghan markle",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-04T05:20:00Z",
-      "related_news_urls": [
-        "https://people.com/meghan-markle-family-photo-displayed-fireplace-new-video-12324706",
-        "https://www.eonline.com/news/1438605/meghan-markle-has-fireplace-photo-with-prince-harry-in-u-k-home",
-        "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-reveals-sweet-family-002947369.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKfSvwvHUWWUO2o6bNAoN65nSG5FoAddfmXKXBZfYcZ2wEmGrA_n0Kv4TCR8",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/meghan-markle-family-photo-displayed-fireplace-new-video-12324706",
-          "title": "Meghan Markle Reveals the Family Photo That’s Displayed on Her Fireplace in New Video",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKfSvwvHUWWUO2o6bNAoN65nSG5FoAddfmXKXBZfYcZ2wEmGrA_n0Kv4TCR8"
-        },
-        {
-          "url": "https://www.eonline.com/news/1438605/meghan-markle-has-fireplace-photo-with-prince-harry-in-u-k-home",
-          "title": "Meghan Markle Gives Peek Inside U.K. Home—Including Personal Photo She Keeps Above Fireplace",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSPOe4RKWg050WrkujQuTmE4sldRcR6NnkKk9f5q78ajahvfpF4ux6BPvbFnI"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-reveals-sweet-family-002947369.html",
-          "title": "Meghan Markle reveals sweet family photo sitting on her fireplace in new UK home with Prince Harry",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOqg_IsONhTVPCiUvPcZ9yum6NhQtuT2ZfdsQ66MiaoMFWGbEJiWfCQH5DzJo"
-        }
-      ]
-    },
-    {
-      "query": "ace bailey",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T05:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-brandin-podziemski-utah-jazz/1985011/",
-        "https://sports.ksl.com/nba/utah-jazz/utah-jazz-warriors-comeback/579323",
-        "https://utahjazz.com/news/utah-jazz-114-golden-state-warriors-110-key-takeaways"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4J3rDgxfB3zAdInL8grzQYnZiM2DjNy9jawS1Nz9sRVlCJ44lzrIg2OJS4iw",
-      "image_credit": "NBC Sports Bay Area & California",
-      "news": [
-        {
-          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-brandin-podziemski-utah-jazz/1985011/",
-          "title": "What we learned as Warriors blow 21-point lead, home streak ends in loss to Jazz",
-          "publisher": "NBC Sports Bay Area & California",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4J3rDgxfB3zAdInL8grzQYnZiM2DjNy9jawS1Nz9sRVlCJ44lzrIg2OJS4iw"
-        },
-        {
-          "url": "https://sports.ksl.com/nba/utah-jazz/utah-jazz-warriors-comeback/579323",
-          "title": "Where Utah Jazz’s stunning comeback against Warriors ranks in franchise history",
-          "publisher": "KSL Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTOH7lU7Gg9dDEHkkPy0957q1SMuuwS3bD4iyk3dc2oJErbuqdIEadyjEpjJ0"
-        },
-        {
-          "url": "https://utahjazz.com/news/utah-jazz-114-golden-state-warriors-110-key-takeaways",
-          "title": "Utah Jazz 114, Golden State Warriors 110: Key Takeaways",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEVDMo4G50xZ5uQDcuA1jPHuBtdu_RyXPWOXvZJuDXi1uHvcg2YPWqxwDseAo"
-        }
-      ]
-    },
-    {
-      "query": "ana de armas",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T05:00:00Z",
-      "related_news_urls": [
-        "https://movieweb.com/safe-houses-ana-de-armas-upcoming-tease/",
-        "https://suaragarut.id/en/ana-de-armas-safe-houses-series",
-        "https://cwibc.co.id/en/ana-de-armas-safe-houses"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IR3ofkkm0HfGD8q3xBTpomXUh47sqpRYoVyRatfRJa710OvI5taM1JQmV_0",
-      "image_credit": "MovieWeb",
-      "news": [
-        {
-          "url": "https://movieweb.com/safe-houses-ana-de-armas-upcoming-tease/",
-          "title": "Forget 'Lioness', Ana de Armas' New Apple TV Spy Thriller Series Is the Perfect Replacement",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IR3ofkkm0HfGD8q3xBTpomXUh47sqpRYoVyRatfRJa710OvI5taM1JQmV_0"
-        },
-        {
-          "url": "https://suaragarut.id/en/ana-de-armas-safe-houses-series",
-          "title": "Ana de Armas Leads Apple TV Spy Thriller Safe Houses",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMAe8pOPAG1vIDugO-LB4GjI0B7S6PhtU3W17i2UTxvRZb6iE7VdhC1bMwbUg"
-        },
-        {
-          "url": "https://cwibc.co.id/en/ana-de-armas-safe-houses",
-          "title": "Ana de Armas Leads Apple TV Spy Thriller Safe Houses",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMAe8pOPAG1vIDugO-LB4GjI0B7S6PhtU3W17i2UTxvRZb6iE7VdhC1bMwbUg"
-        }
-      ]
-    },
-    {
-      "query": "uc san diego basketball",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T05:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50682166/game-highlights",
-        "https://www.sportsgambler.com/betting-tips/basketball/california-baptist-lancers-vs-uc-san-diego-tritons-prediction-odds-2026-12-03/",
-        "https://cwibc.co.id/en/uc-san-diego-opens-big-west-season"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhpfebnB5KLwxQt5a7fnsAjd9rK6OeR5TA2T5Xg6mrQXe1Poih0f_JYcUWb7Y",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50682166/game-highlights",
-          "title": "California Baptist Lancers vs. UC San Diego Tritons: Game Highlights",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhpfebnB5KLwxQt5a7fnsAjd9rK6OeR5TA2T5Xg6mrQXe1Poih0f_JYcUWb7Y"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/california-baptist-lancers-vs-uc-san-diego-tritons-prediction-odds-2026-12-03/",
-          "title": "Cal Baptist vs UC San Diego Prediction, Picks & Odds | 03 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCH3rnA9A8cYyr7m4Eazv4gsqo0Wug2AX1YCslySQTpg4rAXxbmvNRpefj9lc"
-        },
-        {
-          "url": "https://cwibc.co.id/en/uc-san-diego-opens-big-west-season",
-          "title": "UC San Diego Opens Final Big West Season Against CBU",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq_IG_KELYWEXEGjoJgSsFaaTFay7CF6lBF5ct_PIRkxerCWtMBtzop7ukRp4"
-        }
-      ]
-    },
-    {
-      "query": "carrie coon",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T05:00:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/",
-        "https://deadline.com/2026/12/the-gilded-age-ratings-secord-viewership-high-season-4-1237239952/",
-        "https://www.yahoo.com/entertainment/tv/reviews/articles/two-gilded-age-hot-takes-153619637.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU1lE75CGt121DLWSk4va1vRApgzsXCR4M6EXp2DTev1101k0ep7i39W-KzmE",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/",
-          "title": "‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU1lE75CGt121DLWSk4va1vRApgzsXCR4M6EXp2DTev1101k0ep7i39W-KzmE"
-        },
-        {
-          "url": "https://deadline.com/2026/12/the-gilded-age-ratings-secord-viewership-high-season-4-1237239952/",
-          "title": "‘The Gilded Age’ Hits New Series Viewership High With Bertha-Agnes Presidential Dinner Showdown",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNbxm0Pu8Ty9MSDFy0rdx4_4TDwCuWZWSEeXgnPtC9l7mlBRIXneusRBB7uQs"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/two-gilded-age-hot-takes-153619637.html",
-          "title": "I Have Two Gilded Age Hot Takes After That Dinner From Hell",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkGBB6CqnsVYPPPyEWZQQrGORK3m7Lidv6gvrhBPGw_JC8RCUoW--XmTL3tUM"
         }
       ]
     }
