@@ -1947,6 +1947,11 @@ export default{
     return output(request,{ok:true,repository:input.repository,sourceSha:input.sourceSha,evidence});
    }catch{return output(request,{ok:false,error:'gits_evidence_pending'},503)}
   }
+  if(path==='/owner/inference-check'&&request.method==='POST'){
+   const token=request.headers.get('Authorization')?.match(/^Bearer (.{1,256})$/)?.[1];
+   try{return new Response(null,{status:await ownerAuthorized(env,token)?204:404,headers:{'Cache-Control':'no-store'}});}
+   catch{return new Response(null,{status:503,headers:{'Cache-Control':'no-store'}});}
+  }
   if(path==='/owner/bridge-work'&&request.method==='POST'){
    try{
     const claims=await authenticateOwnerBridge(request);

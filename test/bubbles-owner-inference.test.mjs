@@ -1,0 +1,29 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {selectOwnerInference} from '../workers/bubbles-tools/owner-inference.mjs';
+const req=(auth='')=>new Request('https://example.com/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org',Authorization:auth}});
+const original={run:async()=>({response:'original'})};
+const secret='test-provider-secret';
+const make=(status=204)=>({AI:original,WATSON_OWNER_AI_TOKEN:secret,BRAIN:{fetch:async r=>{assert.equal(new URL(r.url).pathname,'/owner/inference-check');assert.equal(r.headers.get('Authorization'),'Bearer owner-test');return new Response(null,{status});}}});
+test('guest and rejected owner never access Watson inference',async()=>{
+ const e=make(); assert.equal(await selectOwnerInference(req(),e),e);
+ const denied=make(404); assert.equal(await selectOwnerInference(req('Bearer owner-test'),denied),denied);
+});
+test('verified owner uses Watson for GPT chat; owner bearer is never sent to provider',async()=>{
+ const e=make();const selected=await selectOwnerInference(req('Bearer owner-test'),e,async(url,opts)=>{
+  assert.match(url,/392a60022046dd9f6d11b1d4b511a2ad\/ai\/run\/@cf\/openai\/gpt-oss-20b$/);
+  assert.equal(opts.headers.Authorization,'Bearer '+secret);assert.doesNotMatch(opts.body,/owner-test|test-provider-secret/);
+  return Response.json({success:true,result:{response:'READY'}});
+ });
+ assert.equal((await selected.AI.run('@cf/openai/gpt-oss-20b',{messages:[{role:'user',content:'hello'}]})).response,'READY');
+ assert.equal((await selected.AI.run('@cf/openai/whisper-large-v3-turbo',{})).response,'original');
+ assert.equal(e.AI,original);
+});
+test('provider quota is not silently retried on the original account',async()=>{
+ const selected=await selectOwnerInference(req('Bearer owner-test'),make(),async()=>Response.json({success:false,errors:[{code:4006}]},{status:429}));
+ await assert.rejects(selected.AI.run('@cf/openai/gpt-oss-20b',{}),e=>e.code===4006);
+});
+test('unavailable owner verifier fails closed for Watson',async()=>{
+ const e=make();e.BRAIN.fetch=async()=>{throw Error('offline')};
+ assert.equal(await selectOwnerInference(req('Bearer owner-test'),e),e);
+});
