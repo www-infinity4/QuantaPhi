@@ -3,17 +3,87 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T07:31:20.103683Z",
+  "checked_at": "2026-12-04T08:01:22.438623Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "mario kart world patch notes",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T07:40:00Z",
+      "related_news_urls": [
+        "https://www.nintendolife.com/news/2026/12/mario-kart-world-has-been-updated-to-version-1-9-1-here-are-the-full-patch-notes",
+        "https://www.nintendo.com/us/whatsnew/mario-kart-world-update-adds-eight-courses-and-more/",
+        "https://nintendoeverything.com/mario-kart-world-1-9-0-update-out-now-patch-notes/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAe2-FJMVPCsTRIpd7JAlQqp3sEsvLUkmWqPMN8e1L2mOOxloFSO2cj9s429k",
+      "image_credit": "Nintendo Life",
+      "news": [
+        {
+          "url": "https://www.nintendolife.com/news/2026/12/mario-kart-world-has-been-updated-to-version-1-9-1-here-are-the-full-patch-notes",
+          "title": "Mario Kart World Has Been Updated To Version 1.9.1, Here Are The Full Patch Notes",
+          "publisher": "Nintendo Life",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAe2-FJMVPCsTRIpd7JAlQqp3sEsvLUkmWqPMN8e1L2mOOxloFSO2cj9s429k"
+        },
+        {
+          "url": "https://www.nintendo.com/us/whatsnew/mario-kart-world-update-adds-eight-courses-and-more/",
+          "title": "Mario Kart World update adds 8 courses and more",
+          "publisher": "Nintendo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrUEqx6WNjVVxYWTBIRsBhDEWBI2wV5hOlkUvItITbfAiDNGS5CfXrEtjCrTw"
+        },
+        {
+          "url": "https://nintendoeverything.com/mario-kart-world-1-9-0-update-out-now-patch-notes/",
+          "title": "Mario Kart World 1.9.0 update out now, patch notes",
+          "publisher": "Nintendo Everything",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQehfqmPFhRWlsCzc235YMswBydTvy-Xz6-aYnZ4vrJAXY65o579L_01-Ej2xw"
+        }
+      ]
+    },
+    {
+      "query": "hilary duff",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T07:30:00Z",
+      "related_news_urls": [
+        "https://www.cosmopolitan.com/style-beauty/a74579536/hilary-duff-gift-guide/",
+        "https://pagesix.com/2026/12/03/style/hilary-duff-gift-guide-is-filled-with-her-favorite-things/",
+        "https://people.com/hilary-duff-gift-guide-december-2026-12266242"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWySAPrZ0T9lshSZz7PuVz9iFe8s6KBvb-mqKo8Jthqubz4osaVW3Sb7K1amE",
+      "image_credit": "Cosmopolitan",
+      "news": [
+        {
+          "url": "https://www.cosmopolitan.com/style-beauty/a74579536/hilary-duff-gift-guide/",
+          "title": "Hilary Duff’s Holiday Gift Guide Has So Many Good Ideas for the Hard-to-Shop-For People on Your List",
+          "publisher": "Cosmopolitan",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWySAPrZ0T9lshSZz7PuVz9iFe8s6KBvb-mqKo8Jthqubz4osaVW3Sb7K1amE"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/03/style/hilary-duff-gift-guide-is-filled-with-her-favorite-things/",
+          "title": "Hilary Duff’s ‘favorite things’ include a rose quartz crystal mask that’s ‘so soothing’",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIV5De7kRhQ4XYi7Y78wuVahrkJ8sZPYhIAqjEVsHI_4yBzC3H8tQrrGYslTk"
+        },
+        {
+          "url": "https://people.com/hilary-duff-gift-guide-december-2026-12266242",
+          "title": "I Went to Hilary Duff’s Gift Guide for Ideas and Left with a Wish List of My Own — Shop Dreamy Picks from $18",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8zMA5bJnZ10dRd2hpIMvfY40qYD97Y8fPqDvKQz_cg3W6rC3rodCCEJrEQ_Y"
+        }
+      ]
+    },
     {
       "query": "snowfall",
       "approx_searches": "100+",
       "published_at": "2026-12-04T07:10:00Z",
       "related_news_urls": [
         "https://www.cbsnews.com/pittsburgh/news/pittsburgh-could-have-a-december-with-no-measurable-snow-for-the-first-time-on-record/",
-        "https://www.foxweather.com/weather-news/winter-here-snow-prone-cities-waiting-first-flakes",
-        "https://www.wpxi.com/news/local/severe-weather-center-11-looks-latest-first-snow-pittsburgh-area-has-seen/90397261-1656-43f0-8afb-3adbf5262b61/"
+        "https://suaragarut.id/en/el-nino-delays-us-snowfall",
+        "https://www.mensjournal.com/news/4-snowiest-u-s-cities-face-historic-snow-records-as-first-measurable-snow-still-hasnt-arrived"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSstkRynAr1sx_3pW6QkQkgL86IILub19rcJyj9PGJ2YllVIjRv5OTCAvJhMo",
       "image_credit": "CBS News",
@@ -26,18 +96,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSstkRynAr1sx_3pW6QkQkgL86IILub19rcJyj9PGJ2YllVIjRv5OTCAvJhMo"
         },
         {
-          "url": "https://www.foxweather.com/weather-news/winter-here-snow-prone-cities-waiting-first-flakes",
-          "title": "Winter is here, but these snow-prone cities are still waiting for their first flakes",
-          "publisher": "FOX Weather",
+          "url": "https://suaragarut.id/en/el-nino-delays-us-snowfall",
+          "title": "El Niño Delays First Measurable Snowfall in US Cities",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQooEmdTH0WOE_lswZ019J5W3DVRbBDWY1yl4E2_vC6hEf0-KQsdIVxRTPT4Wg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQydNRTERXjb-BXNXgufK1Q67bKxWsn3jU3sA0K2mmAZ4_EEhvHAE-IPj8GxW8"
         },
         {
-          "url": "https://www.wpxi.com/news/local/severe-weather-center-11-looks-latest-first-snow-pittsburgh-area-has-seen/90397261-1656-43f0-8afb-3adbf5262b61/",
-          "title": "Severe Weather Center 11 looks at the latest \"first\" snow the Pittsburgh area has seen",
-          "publisher": "WPXI",
+          "url": "https://www.mensjournal.com/news/4-snowiest-u-s-cities-face-historic-snow-records-as-first-measurable-snow-still-hasnt-arrived",
+          "title": "4 Snowiest U.S. Cities Face Historic Snow Records as First Measurable Snow Still Hasn't Arrived",
+          "publisher": "Men's Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKZ0fkR6j7a0ypx7ZdchSVpW-vSTSbmUul3sYvNycTHksJIC80mYVJQvWhBRQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqFIVa7H16M-hrd8b1dm3KIghqGWpFXp_bLzuB-VDUqFbJcIwBWzKoehqdoIw"
         }
       ]
     },
@@ -183,7 +253,7 @@
     },
     {
       "query": "dispatch season 2",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-04T06:00:00Z",
       "related_news_urls": [
         "https://digg.com/gaming/lg4kiz2g",
@@ -222,8 +292,8 @@
       "published_at": "2026-12-04T06:00:00Z",
       "related_news_urls": [
         "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
-        "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+        "https://finance.yahoo.com/technology/ai/articles/01-quantum-says-quantum-safe-045800244.html",
+        "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk",
       "image_credit": "National Security Agency (NSA) (.gov)",
@@ -236,18 +306,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk"
         },
         {
+          "url": "https://finance.yahoo.com/technology/ai/articles/01-quantum-says-quantum-safe-045800244.html",
+          "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
+        },
+        {
           "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
           "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
           "publisher": "The New York Times",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIK-rqGYi-GRgfCqjVzO0-rK8x4tjNX4QK5Q6vpSluRn9dSP5dePnyQoxLH8"
-        },
-        {
-          "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/",
-          "title": "NSA and Big Tech sound alarm over AI threat to encryption",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIbbKk5H28RxfB3anRjCC8WE9L84nQBecV1nu5Np6o-6xmwiysbcERMoT9uCc"
         }
       ]
     },
@@ -283,76 +353,6 @@
           "publisher": "New York Post",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV0NKDSmoJX7eM99Eomd6az0HBg46O9gY-KsPA8LyO9gnsvxPAjJF6eW1Wqr4"
-        }
-      ]
-    },
-    {
-      "query": "jesper wallstedt",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-04T05:50:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/video/jesper-wallstedt-with-a-goal-vs-los-angeles-kings-6409253792112",
-        "https://www.espn.com/video/clip/_/id/50682230/wild-goalie-jesper-wallstedt-scores-empty-netter-ice-win-vs-kings",
-        "https://www.startribune.com/quinn-hughes-injury-update-minnesota-wild-los-angeles-kings-score-today-kirill-kaprizov-nhl-stats/601918909"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT00FMpbk9dLl-6XbBqQFrYXu4gSzpH3-ziwvFJvcwfVcILKvWsrPbN2QbsCgs",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/video/jesper-wallstedt-with-a-goal-vs-los-angeles-kings-6409253792112",
-          "title": "Jesper Wallstedt with a Goal vs. Los Angeles Kings",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT00FMpbk9dLl-6XbBqQFrYXu4gSzpH3-ziwvFJvcwfVcILKvWsrPbN2QbsCgs"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50682230/wild-goalie-jesper-wallstedt-scores-empty-netter-ice-win-vs-kings",
-          "title": "Wild goalie Jesper Wallstedt scores an empty-netter to ice win vs. Kings",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1QjL__3EJGDbQlMjuNx0D_jEue7GOPNTmElRvvW5B1mpot8d5Hc4uNRheer4"
-        },
-        {
-          "url": "https://www.startribune.com/quinn-hughes-injury-update-minnesota-wild-los-angeles-kings-score-today-kirill-kaprizov-nhl-stats/601918909",
-          "title": "Live: Wild cap win over Kings with a rare goalie goal from Jesper Wallstedt",
-          "publisher": "Star Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-6Gq7WJXeqV3jAZytuPh7GPDp3Pznb8gb80pvybRT8b-clIdx_bPmtLs5vgM"
-        }
-      ]
-    },
-    {
-      "query": "don toliver concert",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T05:50:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig",
-        "https://www.bbc.com/news/articles/cmgred51znx2o",
-        "https://news.sky.com/story/tear-gas-sparked-mass-evacuation-of-don-toliver-concert-in-manchester-police-say-13619684"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNOTo4RCXCB19CZcT-WZHw_wDZYEu8abrd7SvFi6xpBGwx6DRlPBc7BPwMlnY",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/uk-news/2026/dec/03/jewel-thieves-likely-released-cs-gas-don-toliver-manchester-gig",
-          "title": "Jewel thieves ‘likely’ released CS gas into crowd at Don Toliver Manchester gig",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNOTo4RCXCB19CZcT-WZHw_wDZYEu8abrd7SvFi6xpBGwx6DRlPBc7BPwMlnY"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cmgred51znx2o",
-          "title": "Co-op Live substance likely to have been CS spray, police say",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQP0UGkSt9eQk8ibh-KudyAjQz6SOty2eniph5fJyJRRZ_UG6jctQBLy0oMxY"
-        },
-        {
-          "url": "https://news.sky.com/story/tear-gas-sparked-mass-evacuation-of-don-toliver-concert-in-manchester-police-say-13619684",
-          "title": "'Tear gas' sparked mass evacuation of Don Toliver concert in Manchester, police say",
-          "publisher": "Sky News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTopjTnYzioSPC2oKjcLiigciX0lw_ki15_jKDbB_cbve7F0kREwj7gcLmTrDs"
         }
       ]
     }
