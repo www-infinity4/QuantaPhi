@@ -51,3 +51,13 @@ test('Follow Neosporin then Blue Star in the same existing Following tab',async(
  const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('quanta:discovery:anonymous:v1')));
  expect(saved.following).toEqual(expect.arrayContaining(['blue-star-ointment','neosporin-original-1oz']));
 });
+test('a blocked product photo leaves the original product card actionable',async({page})=>{
+ await page.route('https://i5.walmartimages.com/**',route=>route.abort());
+ await page.goto(base+'/?card=blue-star-ointment',{waitUntil:'domcontentloaded'});
+ const stage=page.locator('#oracleCardStage');
+ await expect(stage).toHaveAttribute('data-switchboard-id','blue-star-ointment',{timeout:20000});
+ await expect(stage.locator('.qec-image-unavailable')).toBeVisible();
+ await expect(stage.getByRole('link',{name:'View exact item at Walmart'}))
+  .toHaveAttribute('href','https://www.walmart.com/ip/10316529');
+ await expect(stage.locator('.qec-card [data-action="follow"]')).toBeVisible();
+});

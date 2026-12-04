@@ -180,9 +180,11 @@ let active=null,expanded=false;
 let openingCursor=null;
 const tabButtons=[...host.querySelectorAll('[data-oracle-feed]')];
 const follow=document.getElementById('oracleCardFollow'),reason=document.getElementById('oracleCardReason');
-let selectedTab='public',directionApi=null,quantApi=null,familyApi=null,quantWeights={},quantConnected=false;
+const chainFollow=document.getElementById('oraclePowerChainFollow'),chainReason=document.getElementById('oraclePowerChainReason');
+let selectedTab='public',directionApi=null,quantApi=null,familyApi=null,powerChainApi=null,quantWeights={},quantConnected=false;
 const cardFamily=e=>e?.node?.matches('.iac-card')?'accepted':e?.id?.startsWith('source-')?'website':'original';
 let feedState=null,proposed=null,followingPublisherFeed=null;
+let followedIds=new Set(),relatedFollows=new Map();
 const visited=[];
 const seenByTab={'public':new Set(),'for-you':new Set(),'following':new Set()};
 let viewerTouched=false,selectionVersion=0;
@@ -199,17 +201,18 @@ function registerSourceCards(){
  // Each real homepage widget gets its own direction and Follow state.
  // Move the ORIGINAL article, preserving its search field, player and listeners.
  let added=false;
+ const registeredIds=new Set(entries.map(e=>e.feedId));
  for(const node of document.querySelectorAll('#siteQuickCards .iqc-card[data-source-id], #premiumSourceCards .iqc-card[data-source-id], #brandProductCards .iqc-card[data-source-id], #essentialsQuickCards .iqc-card[data-source-id], #verifiedBrandSportsCards .iqc-card[data-source-id], #infinityAcceptedCards .iqc-card[data-source-id]')){
   if(node.dataset.sourceReady!=='true')continue;
   const id=node.dataset.sourceId;
-  if(!/^[a-z0-9-]+$/.test(id||'')||entries.some(e=>e.feedId===id))continue;
+  if(!/^[a-z0-9-]+$/.test(id||'')||registeredIds.has(id))continue;
   const label=node.dataset.sourceName||node.querySelector('h3')?.textContent?.trim()||id;
   const category=node.querySelector('.iqc-kind')?.textContent?.trim()||'Website';
   const entry={id:'source-'+id,title:label+' · Interactive',feedId:id,
    category,feature:'Use the real '+label+' card controls',study:'Original source card with direct controls',
    official:node.dataset.official||'',
    node,marker:null,count:Math.max(0,Math.min(1000,Number(counts['source-'+id])||0))};
-  entries.push(entry);added=true;
+  entries.push(entry);registeredIds.add(id);added=true;
  }
  if(added){
   updateTabs();predict();
@@ -329,6 +332,18 @@ function storeDirections(){
  if(!saved.ok){feedState=readDirections();return false}
  feedState=saved.state;return true;
 }
+function chainCard(entry){
+ const nativeX=entry.id==='xTwitterCard';
+ return {id:entry.feedId,name:entry.node.dataset.sourceName||entry.title,
+  category:entry.node.dataset.sourceCategory||entry.category,official:nativeX?'https://x.com/':entry.official,
+  ready:(nativeX||entry.node.dataset.sourceReady==='true')&&available(entry)&&adultAllowed(entry)&&!(feedState?.hidden||[]).includes(entry.feedId),
+  restricted:nonProfiling(entry)&&entry.node.dataset.powerChainExplicit!=='true'};
+}
+function refreshFollows(){
+ relatedFollows=powerChainApi&&feedState?.powerChain?.seeds.length?
+  powerChainApi.resolvePowerChainFollows(entries.map(chainCard),feedState):new Map();
+ followedIds=new Set([...(feedState?.following||[]),...relatedFollows.keys()]);
+}
 function commitOraclePreference(kind,id=''){
  if(!directionApi)return false;
  const saved=directionApi.commitFeedPreference(localStorage,kind,id);
@@ -343,7 +358,7 @@ function adultAllowed(entry){
 function eligible(){
  const cards=entries.filter(available).filter(adultAllowed).filter(e=>!(feedState?.hidden||[]).includes(e.feedId)).filter(e=>
   selectedDepartment==='all'||Boolean(departmentApi?.matchesDepartment(e,selectedDepartment)));
- if(selectedTab==='following')return cards.filter(e=>(feedState?.following||[]).includes(e.feedId));
+ if(selectedTab==='following')return cards.filter(e=>followedIds.has(e.feedId));
  if(selectedTab==='for-you')return cards.filter(e=>{
   if(nonProfiling(e))return false;
   const mine=(feedState?.following||[]).includes(e.feedId);
@@ -353,8 +368,10 @@ function eligible(){
  return cards;
 }
 function liveCatalog(){return eligible().filter(e=>selectedTab!=='for-you'||!nonProfiling(e)).map(e=>({id:e.feedId,name:e.title,category:e.category,
- feature:e.feature,study:e.study,official:e.official||'',family:cardFamily(e)}));}
+ feature:e.feature,study:e.study,official:e.official||'',family:cardFamily(e),
+ powerChain:selectedTab==='following'&&relatedFollows.size?powerChainApi.powerChainProfile(chainCard(e)):null}));}
 function updateTabs(){
+ refreshFollows();
  updateInventory();
  if(hideCard)hideCard.hidden=!active||!directionApi||Boolean(agePolicy?.isPreference(active));
  if(saveCategory&&categoryPicker){
@@ -372,11 +389,34 @@ function updateTabs(){
  }
  tabButtons.forEach(b=>{const on=b.dataset.oracleFeed===selectedTab;b.setAttribute('aria-selected',String(on));b.classList.toggle('oracle-current',on);});
  followingPublisherFeed?.sync({tab:selectedTab});
+ const id=active?.feedId,related=relatedFollows.get(id);
  if(follow){
-  const saved=Boolean(active&&feedState?.following.includes(active.feedId));
-  follow.hidden=!active||active.id.startsWith('source-');
-  follow.textContent=saved?'✓ Following':'+ Follow';
+  const saved=followedIds.has(id);
+  follow.hidden=!active||!directionApi||(active.id.startsWith('source-')&&!related);
+  follow.toggleAttribute('data-power-chain',Boolean(related));
+  follow.textContent=related?'Unfollow this one':saved?'✓ Following':'+ Follow';
   follow.setAttribute('aria-pressed',String(saved));
+ }
+ if(active){
+  const cardFollow=stage.querySelector('[data-card-actions="'+id+'"] [data-action="follow"]');
+  if(cardFollow){
+   const direct=Boolean(feedState?.following.includes(id));
+   const label=direct?'✓ Following':related?'Follow directly':'+ Follow';
+   if(cardFollow.textContent!==label)cardFollow.textContent=label;
+   cardFollow.setAttribute('aria-pressed',String(direct));
+  }
+ }
+ if(chainFollow){
+  const profile=active&&powerChainApi?.powerChainProfile(chainCard(active));
+  const enabled=Boolean(feedState?.powerChain?.seeds.includes(id));
+  chainFollow.hidden=!profile;
+  chainFollow.textContent=enabled?'Power Chain on':'Power Chain follow';
+  chainFollow.title=enabled?'Turn off related follows for this card':'Follow this card and include closely related Quick Cards in Following';
+  chainFollow.setAttribute('aria-pressed',String(enabled));
+  const explanation=related?'Via '+related.seedName:enabled&&profile?
+   powerChainApi.POWER_CHAIN_TOPICS[profile.topic]+' matches appear in Following.':'';
+  chainReason.textContent=explanation;
+  chainReason.hidden=!explanation;
  }
 }
 function updateInventory(){
@@ -423,16 +463,21 @@ function predict(){
  if(!possible.length){next.disabled=true;reason.textContent=selectedTab==='for-you'?'Choose a department and tap Add to For You, or Follow a card in Public.':selectedTab==='following'?'Following is empty. Follow a card from Public first.':'No ready cards in this category. Choose another carousel.';return;}
  if(directionApi&&feedState){
   const present=liveCatalog();
-  const context={...feedState,catalog:present,quantScores:quantWeights};
+  const context={...feedState,catalog:present,quantScores:quantWeights,
+   following:selectedTab==='following'?[...followedIds]:feedState.following};
   const eligibleIds=new Set(possible.map(e=>e.feedId));
   const tour=directionApi.nextDeckCycle(
    present.filter(c=>eligibleIds.has(c.id)),active?.feedId||'',seenByTab[selectedTab]);
   seenByTab[selectedTab]=tour.seen;
-  const balanced=familyApi?.selectNextFamilyPool(tour.cards,cardFamily(active))||tour.cards;
+  const balanced=selectedTab==='following'&&relatedFollows.size?
+   powerChainApi.balancePowerChainRotation(tour.cards,present.find(card=>card.id===active?.feedId)):
+   familyApi?.selectNextFamilyPool(tour.cards,cardFamily(active))||tour.cards;
   const pick=directionApi.nextFeedDirection(balanced,selectedTab,context,active?.feedId||'');
   proposed=possible.find(e=>e.feedId===pick.card?.id)||null;
-  reason.textContent=proposed?('Next card: '+proposed.title+
-   ' · '+Math.max(0,tour.remaining-1)+' more cards remain this round'):'Select a card to continue.';
+  const match=selectedTab==='following'&&relatedFollows.get(proposed?.feedId);
+  reason.textContent=proposed?(proposed.title+' · '+(match?'Via '+match.seedName:pick.reason)+
+   ' · '+tour.remaining+' other cards in this round'):
+   'Use a card to help choose the next useful action.';
  }else{
   const rest=possible.filter(x=>x!==active);
   const groups=['accepted','website','original'],pos=groups.indexOf(cardFamily(active));
@@ -482,20 +527,41 @@ tabButtons.forEach(b=>b.addEventListener('click',()=>{
  if(selectedTab==='for-you')void connectQuant({select:true,revision});
  predict();
 }));
-follow?.addEventListener('click',()=>{
+function syncFollowingSelection(preferred){
+ if(selectedTab!=='following'||expanded)return;
+ const cards=eligible();
+ if(cards.includes(active))return;
+ const first=cards.includes(preferred)?preferred:cards.find(e=>feedState?.following.includes(e.feedId))||cards[0];
+ if(first){show(first,false);return;}
+ returnActive();
+ now.textContent='No followed interactive cards';
+ status.textContent='Choose Public and follow a card to fill this view.';
+ updateTabs();
+}
+function changeFollowing(kind){
  if(!directionApi||!active)return;
- if(!commitOraclePreference('follow',active.feedId)){updateTabs();predict();return;}
- if(selectedTab==='following'&&!feedState.following.includes(active.feedId)){
-  returnActive();const first=eligible()[0];if(first)show(first,false);
-  else {now.textContent='No followed interactive cards';status.textContent='Choose Public and follow a card to fill this view.';}
- }
- updateTabs();predict();
+ const preferred=proposed;
+ const saved=kind==='follow'?commitOraclePreference('follow',active.feedId):commitOraclePreference(kind,active.feedId);
+ if(!saved){updateTabs();predict();return;}
+ updateTabs();syncFollowingSelection(preferred);predict();
  window.dispatchEvent(new CustomEvent('quantaphi:feed-updated',{detail:{origin:'oracle-viewer'}}));
+}
+follow?.addEventListener('click',()=>{
+ changeFollowing(relatedFollows.has(active?.feedId)&&!feedState?.following.includes(active.feedId)?'unfollow-chain':'follow');
 });
-window.addEventListener('quantaphi:feed-updated',e=>{
- if(e.detail?.origin==='oracle-viewer'||!directionApi)return;
+chainFollow?.addEventListener('click',()=>{
+ if(active&&powerChainApi?.powerChainProfile(chainCard(active)))changeFollowing('chain');
+});
+function reloadFollowing(){
+ if(!directionApi)return;
  feedState=readDirections();
- updateTabs();predict();
+ updateTabs();syncFollowingSelection(proposed);predict();
+}
+window.addEventListener('quantaphi:feed-updated',e=>{
+ if(e.detail?.origin!=='oracle-viewer')reloadFollowing();
+});
+window.addEventListener('storage',e=>{
+ if(directionApi&&e.key===directionApi.FEED_STORAGE_KEY)reloadFollowing();
 });
 void import('/following-publisher-feed.mjs?v=20261031-following1').then(({mountFollowingPublisherFeed})=>{
  const target=document.getElementById('oracleFollowingFeed');
@@ -508,10 +574,11 @@ void import('/following-publisher-feed.mjs?v=20261031-following1').then(({mountF
  });
  followingPublisherFeed?.sync({tab:selectedTab});
 }).catch(()=>{const target=document.getElementById('oracleFollowingFeed');if(target)target.hidden=true;});
-Promise.all([import('/quanta-feed-rank.mjs?v=20261111-follow-readback1'),
+Promise.all([import('/quanta-feed-rank.mjs?v=20261203-power-chain1'),
  import('/quanta-feed-quants.mjs?v=20261024-directions1'),
- import('/quanta-carousel-balance.mjs?v=20261027-all-families1')]).then(([r,q,f])=>{
- directionApi=r;quantApi=q;familyApi=f;feedState=readDirections();updateTabs();
+ import('/quanta-carousel-balance.mjs?v=20261027-all-families1'),
+ import('/power-chain-follow.mjs?v=20261106-power-chain1').catch(()=>null)]).then(([r,q,f,p])=>{
+ directionApi=r;quantApi=q;familyApi=f;powerChainApi=p;reloadFollowing();
  if(selectedTab==='for-you')void connectQuant();
  predict();
 }).catch(()=>{reason.textContent='Card directions are not available; original interactive cards are still usable.'});
@@ -616,6 +683,7 @@ function show(entry,remember=true,automatic=false){
     category:displayed.category,official:displayed.official,route:'/?card='+encodeURIComponent(displayed.id),mediaSrc},
     {showFollow:false});
    stage.append(container);
+   updateTabs();
   }).catch(()=>{status.textContent='Card actions unavailable; existing card remains usable.';});
  }
  if(!automatic&&!nonProfiling(entry)){
@@ -627,7 +695,7 @@ function show(entry,remember=true,automatic=false){
  now.textContent=entry.title;updateTabs();predict();
  status.textContent='Live interactive card · '+entry.title+
   '. '+(nonProfiling(entry)?'Private browsing: no view or interaction history recorded.':selectedTab==='for-you'?(quantConnected?'Signed-in Quant interests and selected cards inform directions.':'Your card interactions inform directions.'):
-    selectedTab==='following'?'Only your followed cards appear here.':'Public includes every available original widget.')+
+    selectedTab==='following'?'Your direct follows and enabled Power Chain matches appear here.':'Public includes every available original widget.')+
   ' · '+eligible().length+' ready cards in this direction.';
 }
 function advance(direction){
@@ -794,6 +862,7 @@ function chooseOpening(){
  return pool[openingCursor%pool.length]||ready[0];
 }
 function start(){if(!active&&!expanded){
+ if(selectedTab==='following'){syncFollowingSelection();return;}
  const request=entries.find(x=>x.id===spotlightRequested||x.feedId===spotlightRequested);
  // Keep an explicitly requested original card in front of generic rotation.
  // Some tools hydrate asynchronously after DOMContentLoaded.
