@@ -4,7 +4,19 @@
 # verify audio playback quality, or certify shared wallet/history sync.
 set -euo pipefail
 mkdir -p /tmp/bubbles-emulator
-gradle --no-daemon -p android/bubbles-overlay -PbubblesEmulatorSmoke=true assembleDebug
+# Retry only observed dependency rate limits, never application/test failures.
+# Preserve each build log for the existing always-upload evidence step.
+for attempt in 1 2 3; do
+    log="/tmp/bubbles-emulator/gradle-build-$attempt.log"
+    if gradle --no-daemon -p android/bubbles-overlay -PbubblesEmulatorSmoke=true assembleDebug 2>&1 | tee "$log"; then
+        break
+    fi
+    if [ "$attempt" -eq 3 ] || ! grep -Eq 'Received status code 429 from server|HTTP (response code: )?429' "$log"; then
+        exit 1
+    fi
+    echo "Dependency rate limit; retrying after $((attempt * 45)) seconds"
+    sleep "$((attempt * 45))"
+done
 APK=android/bubbles-overlay/app/build/outputs/apk/debug/app-debug.apk
 test -s "$APK"
 adb install -r "$APK"
