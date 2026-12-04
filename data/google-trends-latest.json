@@ -3,52 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T22:01:12.083750Z",
+  "checked_at": "2026-12-04T22:30:52.929568Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ai powered cyber espionage china",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T21:40:00Z",
+      "query": "jax state vs liberty",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T22:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
-        "https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04/",
-        "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html"
+        "https://www.sportsline.com/insiders/liberty-vs-jacksonville-state-odds-2026-conference-usa-championship-game-picks-by-proven-model/",
+        "https://sports.yahoo.com/college-football/articles/watch-jacksonville-state-vs-liberty-220000586.html",
+        "https://www.fantasylabs.com/articles/novig-promo-code-bclabs-50-bonus-for-jacksonville-state-vs-liberty-cfb-today/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOaJtvmri0Z_Lko_IrlrmfeDQYpkPBdnCZ0-t7s6caC7-RFwGmbyLSUHyIhUA",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNT-SN9JY8saXdMUSNHsk7iFtL_hxmMxAz7g72kYYbBu7bRx2waIwN4CFSJ4Y",
+      "image_credit": "SportsLine",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
-          "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+          "url": "https://www.sportsline.com/insiders/liberty-vs-jacksonville-state-odds-2026-conference-usa-championship-game-picks-by-proven-model/",
+          "title": "Liberty vs. Jacksonville State odds: 2026 Conference USA Championship Game picks by proven model",
+          "publisher": "SportsLine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNT-SN9JY8saXdMUSNHsk7iFtL_hxmMxAz7g72kYYbBu7bRx2waIwN4CFSJ4Y"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/watch-jacksonville-state-vs-liberty-220000586.html",
+          "title": "How to watch Jacksonville State vs Liberty: Conference USA Championship, live stream, TV channel",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9XOEur2m57v1zhizfhKetmDmI2TxcPPWIobItBVIB2TwNGCZFouRlfbJwvWo"
+        },
+        {
+          "url": "https://www.fantasylabs.com/articles/novig-promo-code-bclabs-50-bonus-for-jacksonville-state-vs-liberty-cfb-today/",
+          "title": "Novig Promo Code BCLABS: $50 Bonus for Jacksonville State vs. Liberty, CFB Today",
+          "publisher": "FantasyLabs",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEMP8Hb6kDaD1k7I_VzRjrKCycW6eQKJh46O4_6iXO1Q6sWKvbkLnSHM8Si5E"
+        }
+      ]
+    },
+    {
+      "query": "tom holland",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T22:10:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/GMA/Culture/zendaya-fell-love-tom-holland-lip-sync-battle/story?id=138646230",
+        "https://www.buzzfeed.com/jazmintolliver/zendaya-rule-marriage-tom-holland",
+        "https://www.eonline.com/news/1438576/zendaya-details-tom-hollands-issue-with-alcohol-before-sobriety"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0UEShBwfCfsTOU_zopJByNmHJUgFwmPb05S2rBnX4u3shd0l1e6OREro-zw",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/GMA/Culture/zendaya-fell-love-tom-holland-lip-sync-battle/story?id=138646230",
+          "title": "Zendaya says she fell in love with Tom Holland before 'Lip Sync Battle' performance",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw0UEShBwfCfsTOU_zopJByNmHJUgFwmPb05S2rBnX4u3shd0l1e6OREro-zw"
+        },
+        {
+          "url": "https://www.buzzfeed.com/jazmintolliver/zendaya-rule-marriage-tom-holland",
+          "title": "“No Longer Than Three Weeks”: Zendaya Just Revealed 1 Crucial Rule In Her Marriage With Tom Holland",
+          "publisher": "BuzzFeed",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQstsIMU8cQEatt_AgUUEIip4xZlPRpuzWnntHFWujbBEsTKyTbETh2XjpbCgs"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438576/zendaya-details-tom-hollands-issue-with-alcohol-before-sobriety",
+          "title": "Zendaya Says Tom Holland’s Relationship With Alcohol Was an “Issue” Before Sobriety",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpQg4fWaSpLnUGmYO0uw2uILvdrMUS2hV6Zbg21l0smTQqT4CwiqA-zvUYcMQ"
+        }
+      ]
+    },
+    {
+      "query": "winter storm warning",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-04T22:00:00Z",
+      "related_news_urls": [
+        "https://kdvr.com/weather/weather-forecast/denver-weather-warmer-friday-but-more-snow-coming-this-weekend/",
+        "https://www.accuweather.com/en/winter-weather/snowstorm-poised-to-snarl-travel-in-denver-and-the-rockies/1968555",
+        "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY",
+      "image_credit": "KDVR",
+      "news": [
+        {
+          "url": "https://kdvr.com/weather/weather-forecast/denver-weather-warmer-friday-but-more-snow-coming-this-weekend/",
+          "title": "Denver weather: Pinpoint Weather Alert Day for Saturday, Sunday",
+          "publisher": "KDVR",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY"
+        },
+        {
+          "url": "https://www.accuweather.com/en/winter-weather/snowstorm-poised-to-snarl-travel-in-denver-and-the-rockies/1968555",
+          "title": "Snowstorm poised to snarl travel in Denver and the Rockies",
+          "publisher": "AccuWeather",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAXSsJoNR2nqEsaggcI34ydy2Rrw6Fqwzo9ZdQnzSLp2J2EYq2yIUwBR6c3eA"
+        },
+        {
+          "url": "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
+          "title": "Winter Storm Watch issued for heavy snow, gusty winds in Colorado | Weather Impact Alert",
+          "publisher": "9News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaGOnKyNz6IeqC47MwhmRq9GcE-aLHBgKDL4UW_LaHqubNe5iz_IrCZEQinD8"
+        }
+      ]
+    },
+    {
+      "query": "jurickson profar",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T22:00:00Z",
+      "related_news_urls": [
+        "https://www.si.com/mlb/braves/onsi/braves-outfielder-sparks-bench-clearing-brawl-in-winter-league",
+        "https://bvmsports.com/2026/12/01/offseason-open-chat-and-discussion-what-should-the-braves-do-with-profar/",
+        "https://housethathankbuilt.com/braves-jurickson-profar-continues-to-dig-even-bigger-hole-for-himself-after-winter-league-brawl"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzl7FWdvqete24B8Wu8F40yU-ZK5rhoRczTxL-HlrI0blMYGoP3GwQj5Rfu5U",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/mlb/braves/onsi/braves-outfielder-sparks-bench-clearing-brawl-in-winter-league",
+          "title": "Braves Outfielder Sparks Bench-Clearing Brawl in Winter League",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzl7FWdvqete24B8Wu8F40yU-ZK5rhoRczTxL-HlrI0blMYGoP3GwQj5Rfu5U"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/01/offseason-open-chat-and-discussion-what-should-the-braves-do-with-profar/",
+          "title": "Offseason open chat and discussion: What should the Braves do with Profar?",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWLy5aFgGgIL8JMi-1rFyuxggHHGk-YpdbqQJVAC5xqs0tyGgOeKcroU1n2lk"
+        },
+        {
+          "url": "https://housethathankbuilt.com/braves-jurickson-profar-continues-to-dig-even-bigger-hole-for-himself-after-winter-league-brawl",
+          "title": "Braves’ Jurickson Profar continues to dig even bigger hole for himself after Winter League brawl",
+          "publisher": "House That Hank Built",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLTSNDhhmvXKYVfoaJ7Au7eUqR-82cHfmmTX5SK4H5j8xNaqzP9xozLtQ-wbg"
+        }
+      ]
+    },
+    {
+      "query": "victor wembanyama stats",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T22:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/article/5-ways-victor-wembanyama-has-taken-his-game--and-the-spurs--to-another-level-165338562.html",
+        "https://www.nba.com/news/spurs-victor-wembanyama-historic-two-way-impact",
+        "https://www.nytimes.com/athletic/7827694/2026/12/01/victor-wembanyama-spurs-nba-stats-the-bounce/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpvjtoEGZChk0If3M3LZDiWLuJq9RqWGuRJKnH_OPfWx8Lsob94dg7H_w6ho8",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/article/5-ways-victor-wembanyama-has-taken-his-game--and-the-spurs--to-another-level-165338562.html",
+          "title": "5 ways Victor Wembanyama has taken his game — and the Spurs — to another level",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpvjtoEGZChk0If3M3LZDiWLuJq9RqWGuRJKnH_OPfWx8Lsob94dg7H_w6ho8"
+        },
+        {
+          "url": "https://www.nba.com/news/spurs-victor-wembanyama-historic-two-way-impact",
+          "title": "Victor Wembanyama delivering historic two-way impact for Spurs",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5AtvBRbfKUks5KVLMbYg6wnE43Ss6GHV_Y1H4QA42v2w2g9uIeaA0LyCDUzw"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7827694/2026/12/01/victor-wembanyama-spurs-nba-stats-the-bounce/",
+          "title": "The Bounce: Even for Victor Wembanyama, this stretch is unreal",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOaJtvmri0Z_Lko_IrlrmfeDQYpkPBdnCZ0-t7s6caC7-RFwGmbyLSUHyIhUA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3wBZGd0NaslVgaP27TpixtqWDMIGJzhsTp9f_rknZzg_onEenVygxBSBlrkI"
+        }
+      ]
+    },
+    {
+      "query": "us travel association government shutdown warning",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T21:50:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+        "https://www.c-span.org/event/news-conference/aviation-industry-leaders-urge-congress-to-prevent-government-shutdown/450090",
+        "https://www.forbes.com/sites/suzannerowankelleher/2026/12/04/government-shutdown-disrupt-christmas-travel-what-to-know/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG85TVxsQWseW7Aan9_ssdwd4-JbSlw-6xJnjQK5dDyvzAIxoEXhHMMZAqYl8",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+          "title": "Potential government shutdown could derail holiday travel",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG85TVxsQWseW7Aan9_ssdwd4-JbSlw-6xJnjQK5dDyvzAIxoEXhHMMZAqYl8"
         },
         {
-          "url": "https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04/",
-          "title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports",
-          "publisher": "Reuters",
+          "url": "https://www.c-span.org/event/news-conference/aviation-industry-leaders-urge-congress-to-prevent-government-shutdown/450090",
+          "title": "Aviation Industry Leaders Urge Congress to Prevent Government Shutdown",
+          "publisher": "C-SPAN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4l31udegqfXgHU6qq6BFsLoR85JS93ZO6Dp-kqhAvxs8Tg-oSfRrkxJ5dXR8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRohVOdrouPGcL3HgMQ6w2MkEBByOzEHuH97uudKFzaTFjyRykO_Dxa8jrcTOk"
         },
         {
-          "url": "https://www.independent.co.uk/news/world/americas/chinese-hackers-cia-fbi-trump-b3097150.html",
-          "title": "Chinese hackers reportedly used AI to breach US government systems including FBI, CIA",
-          "publisher": "The Independent",
+          "url": "https://www.forbes.com/sites/suzannerowankelleher/2026/12/04/government-shutdown-disrupt-christmas-travel-what-to-know/",
+          "title": "Could A Government Shutdown Disrupt Christmas Travel? What Flyers Need To Know",
+          "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKJ8NixPMbThOI0DBjTdGXHht9jLZFgFaPqtKatt62HVDhrIiJYKf0GfA6nCc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd1Z-nOHL38aI_h4JNEAOGMd7NmVml1D6N306oY5wlSepKUICkxu3P_TsM-tk"
+        }
+      ]
+    },
+    {
+      "query": "georgia southern football",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T21:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/recap/_/gameId/401869954",
+        "https://sports.yahoo.com/college-football/articles/live-stream-2026-sun-belt-220000199.html",
+        "https://www.cbssports.com/betting/news/georgia-southern-louisiana-tech-odds-spread-prediction-2026-sun-belt-championship-game-picks-best-bets/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS14jKGa15FCXsDvoD0FTQkhCCwIrUr1Z8oBUgILmzD7yTNQKeDxcpcVK56esw",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/recap/_/gameId/401869954",
+          "title": "Georgia Southern 41-3 Louisiana Tech (Nov 28, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS14jKGa15FCXsDvoD0FTQkhCCwIrUr1Z8oBUgILmzD7yTNQKeDxcpcVK56esw"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/live-stream-2026-sun-belt-220000199.html",
+          "title": "How to live stream 2026 Sun Belt Championship for free: Georgia Southern vs Louisiana Tech, TV channel",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbN0Cr5QqxzjR8YlWtGElqAIzEmcA19MxnYyTGFGtlBtpitthRm32-LY54GOw"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/georgia-southern-louisiana-tech-odds-spread-prediction-2026-sun-belt-championship-game-picks-best-bets/",
+          "title": "Georgia Southern vs. Louisiana Tech odds, prediction: 2026 Sun Belt Championship Game picks from proven model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxrVb_-0uGInWB54meCaZaYRWwj_lWJqw9F8PGDBU6GpobRvoZwSES-g23nyA"
+        }
+      ]
+    },
+    {
+      "query": "sharon horgan",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T21:50:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cmkgdnqxznkno",
+        "https://www.harpersbazaar.com/fashion/a74616419/dior-prefall-2027-dublin-jonathan-anderson-review/",
+        "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlMoqxeopIi5FXZ703f_vn-Q99ntJyOn7-4QFU__SsK4S7RIcmtGRW2TTTPdw",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cmkgdnqxznkno",
+          "title": "Dior Dublin show is 'not a cliché', says Jonathan Anderson",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlMoqxeopIi5FXZ703f_vn-Q99ntJyOn7-4QFU__SsK4S7RIcmtGRW2TTTPdw"
+        },
+        {
+          "url": "https://www.harpersbazaar.com/fashion/a74616419/dior-prefall-2027-dublin-jonathan-anderson-review/",
+          "title": "Dior Delivers a Collection Full of For-the-Heads References in Dublin",
+          "publisher": "Harper's BAZAAR",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAtjdegAoNA49m3iJd6-b5W60sknmwowaQ3JXmVTD1e7wKR8YdjKKYO0mlvuI"
+        },
+        {
+          "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
+          "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTot5xj75PhAsrBUvkW7cTDS8q9YEqLKgadq0XfYY3XTJwbezHH8JaDdPsA6Cs"
         }
       ]
     },
     {
       "query": "palworld 1.1 update",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-04T21:40:00Z",
       "related_news_urls": [
         "https://www.gematsu.com/2026/12/palworld-version-1-1-update-side-by-side-launches-december-15",
         "https://www.ign.com/videos/palworld-official-side-by-side-update-announcement-trailer",
-        "https://playfront.de/en/palworld-1-1-side-by-side-endlich-kaempfen-die-turm-bosse-fuer-uns/"
+        "https://tech.yahoo.com/gaming/articles/palworld-1-1-palfarm-updates-152744482.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR26RnOP-AsCC4TOUcflmOWxJjEc9Oka_Nnk3suZSadLUrVFhUJUGWnmwVHzfU",
       "image_credit": "Gematsu",
@@ -68,291 +313,46 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5ilwcJCsBzMHU-OdYHHEuHWsJmpGUgxn7B_nNqowYHhYfN-ZLi8NUJ_MCg_o"
         },
         {
-          "url": "https://playfront.de/en/palworld-1-1-side-by-side-endlich-kaempfen-die-turm-bosse-fuer-uns/",
-          "title": "Palworld 1.1 “Side by Side”: Finally, the tower bosses are fighting for us!",
-          "publisher": "PlayFront",
+          "url": "https://tech.yahoo.com/gaming/articles/palworld-1-1-palfarm-updates-152744482.html",
+          "title": "Palworld 1.1 and Palfarm updates teased by Pocketpair lead who previously blamed silence on GTA 6",
+          "publisher": "Yahoo Tech",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0gu3XoACg--Jw_B1SMqPXBCvIQmT_A5iJ1NTPvY_HGfK0xRtJTM4BFhMzT_Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGY7p9NyEtZmRiGbq31mpDYKeLy2wr5OGpDUbnfM9SOiloPSOgKLFd3IQE-nI"
         }
       ]
     },
     {
-      "query": "billie holiday",
+      "query": "ai powered cyber espionage china",
       "approx_searches": "500+",
-      "published_at": "2026-12-04T21:30:00Z",
+      "published_at": "2026-12-04T21:40:00Z",
       "related_news_urls": [
-        "https://www.wral.com/news/ap/2e920-trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/",
-        "https://www.reuters.com/business/media-telecom/trump-pardons-billie-holiday-nearly-80-years-after-her-drug-conviction-2026-12-04/",
-        "https://www.fox16.com/entertainment-news/ap-trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/"
+        "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+        "https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04/",
+        "https://wjla.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAuwehq_M-HgWIigWzgi-fb0XFKuEZEM3-t_4mT-97OCryQcxWIRsxcLvN_eU",
-      "image_credit": "WRAL",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOaJtvmri0Z_Lko_IrlrmfeDQYpkPBdnCZ0-t7s6caC7-RFwGmbyLSUHyIhUA",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.wral.com/news/ap/2e920-trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/",
-          "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-          "publisher": "WRAL",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+          "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAuwehq_M-HgWIigWzgi-fb0XFKuEZEM3-t_4mT-97OCryQcxWIRsxcLvN_eU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOaJtvmri0Z_Lko_IrlrmfeDQYpkPBdnCZ0-t7s6caC7-RFwGmbyLSUHyIhUA"
         },
         {
-          "url": "https://www.reuters.com/business/media-telecom/trump-pardons-billie-holiday-nearly-80-years-after-her-drug-conviction-2026-12-04/",
-          "title": "Trump pardons Billie Holiday nearly 80 years after her drug conviction",
+          "url": "https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04/",
+          "title": "Chinese-linked hackers said to have hacked several US agencies, NYT reports",
           "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRN9Rhb7vTOsBMVexEI5UgYTjSkohy7xi2ofU9PvSa2pOiE65gOtcwyIBIjPY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4l31udegqfXgHU6qq6BFsLoR85JS93ZO6Dp-kqhAvxs8Tg-oSfRrkxJ5dXR8"
         },
         {
-          "url": "https://www.fox16.com/entertainment-news/ap-trump-awards-posthumous-pardon-to-celebrated-singer-billie-holiday-for-a-federal-drug-conviction/",
-          "title": "Trump awards posthumous pardon to celebrated singer Billie Holiday for a federal drug conviction",
-          "publisher": "FOX16.com",
+          "url": "https://wjla.com/news/nation-world/who-hacked-us-agencies-china-linked-group-suspected-in-ai-assisted-intrusions",
+          "title": "Who hacked US agencies? China-linked group suspected in AI-assisted intrusions",
+          "publisher": "WJLA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoYaghZ9NIJV00Z5bG3sgvgh6fUSJZN5wYqJCFk9T6sTYFnx55zuXqa5rpu6M"
-        }
-      ]
-    },
-    {
-      "query": "gasparilla bowl",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T21:30:00Z",
-      "related_news_urls": [
-        "https://www.on3.com/news/alabama-asks-sec-to-drop-tide-out-of-citrus-bowl-to-lowest-bowl/",
-        "https://247sports.com/college/alabama/article/report-alabama-seeking-spot-in-gasparilla-bowl-or-could-opt-out-293889223/",
-        "https://www.tuscaloosanews.com/story/sports/columns/2026/12/01/cfp-rankings-render-alabama-football-to-65-million-citrus-bowl/92980692007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpjlQgyA0oIlMNVQLlZhDvZ-G3E7wpt2H3Gk5LYgMRC55mbNVGQVPdDL9tZ1Q",
-      "image_credit": "On3",
-      "news": [
-        {
-          "url": "https://www.on3.com/news/alabama-asks-sec-to-drop-tide-out-of-citrus-bowl-to-lowest-bowl/",
-          "title": "Alabama asks SEC to drop Tide out of Citrus Bowl to lowest bowl",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpjlQgyA0oIlMNVQLlZhDvZ-G3E7wpt2H3Gk5LYgMRC55mbNVGQVPdDL9tZ1Q"
-        },
-        {
-          "url": "https://247sports.com/college/alabama/article/report-alabama-seeking-spot-in-gasparilla-bowl-or-could-opt-out-293889223/",
-          "title": "Report: Alabama seeking spot in Gasparilla Bowl or could opt out",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXmhRICfW7PbcUJzU_V-4crHEBUy4bxps_Hpc_vLWEkD-jfohBsoYEAT3QH0w"
-        },
-        {
-          "url": "https://www.tuscaloosanews.com/story/sports/columns/2026/12/01/cfp-rankings-render-alabama-football-to-65-million-citrus-bowl/92980692007/",
-          "title": "CFP rankings render Alabama football to $65 million Citrus Bowl | Goodbread",
-          "publisher": "The Tuscaloosa News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLhEkv7Dfh70mt8uL1dtJgpr8L7GfTmgtiv96KGiXfFwGQfB1ydnLcw6Q-P0o"
-        }
-      ]
-    },
-    {
-      "query": "beyond the spider verse",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T21:30:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770/",
-        "https://www.imdb.com/news/ni66135428/?ref_=int_nwr_4",
-        "https://www.kentucky.com/entertainment/article318356250.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbtssJvBtHk-y6KwTaQOWifrguyd2meAtmNBJFirzmyX9v_O6mMTlzUr7Nb3Y",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770/",
-          "title": "‘Spider-Man: Beyond the Spider-Verse’ Reveals Emotional First Trailer",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbtssJvBtHk-y6KwTaQOWifrguyd2meAtmNBJFirzmyX9v_O6mMTlzUr7Nb3Y"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66135428/?ref_=int_nwr_4",
-          "title": "The first Spider-Man: Beyond the Spider-Verse trailer is officially upon us",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUWjljdWd7_V_H5UhFkJqri3fvoOpbbO7KzQDU3dstcB1a7tt7wB3rJt4u5M8"
-        },
-        {
-          "url": "https://www.kentucky.com/entertainment/article318356250.html",
-          "title": "The 'Spidey Tracker' is glitching. What does it mean in the MCU?",
-          "publisher": "Lexington Herald Leader",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTy2I-CyritIl3V9lFCY92-H17gTy-24qs_KAI1k8OYhWEY68NXyE1rn4aoKw0"
-        }
-      ]
-    },
-    {
-      "query": "lisa maxwell",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T21:30:00Z",
-      "related_news_urls": [
-        "https://people.com/lisa-maxwell-daughter-beau-jessup-cause-of-death-revealed-12338305",
-        "https://pagesix.com/2026/12/04/celebrity-news/actress-lisa-maxwells-daughters-cause-of-death-revealed/",
-        "https://www.standard.co.uk/showbiz/lisa-maxwell-daughter-death-cause-eating-disorder-b1307764.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo1BjB2rV9wRTCiJiOktWc42lMgDVHIuQx9P7aB4pay1O6feF6S_AJMJlWFx4",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/lisa-maxwell-daughter-beau-jessup-cause-of-death-revealed-12338305",
-          "title": "British Actress Lisa Maxwell Reveals Cause of Death for 27-Year-Old Daughter Beau Jessup",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo1BjB2rV9wRTCiJiOktWc42lMgDVHIuQx9P7aB4pay1O6feF6S_AJMJlWFx4"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/04/celebrity-news/actress-lisa-maxwells-daughters-cause-of-death-revealed/",
-          "title": "Actress Lisa Maxwell’s daughter’s cause of death revealed",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9ijiSc44y77WGc4CwiYkUwUfu4umJ_61-9vA6i4XPuEPWoMBEy2jEUi2VRSM"
-        },
-        {
-          "url": "https://www.standard.co.uk/showbiz/lisa-maxwell-daughter-death-cause-eating-disorder-b1307764.html",
-          "title": "Loose Women star Lisa Maxwell ‘devastated’ after daughter died of suspected eating disorder",
-          "publisher": "London Evening Standard",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLs3P7XkNxlJR5MP2f0tNUHNQP_Og5p_w98DO7F_Oww_mZHoaUEoQXguTAEqs"
-        }
-      ]
-    },
-    {
-      "query": "chicago botanic garden",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T21:20:00Z",
-      "related_news_urls": [
-        "https://abc7chicago.com/post/chicago-botanic-garden-lake-cook-road-glencoe-evacuated-amid-active-investigation-village/20118558/",
-        "https://www.nbcchicago.com/news/local/chicago-botanic-gardens-evacuated-amid-active-police-investigation/4024878/",
-        "https://wgntv.com/news/north-suburbs/chicago-botanic-garden-evacuated-due-to-active-police-investigation-officials/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho",
-      "image_credit": "ABC7 Chicago",
-      "news": [
-        {
-          "url": "https://abc7chicago.com/post/chicago-botanic-garden-lake-cook-road-glencoe-evacuated-amid-active-investigation-village/20118558/",
-          "title": "Chicago Botanic Garden on Lake Cook Road in Glencoe evacuated amid 'active investigation': village",
-          "publisher": "ABC7 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_5JQkiuAaztdj-75LCCAyrD8PDztsJ_w40A6UA4rsVaWXF4Yj6o1-eE6I3Ho"
-        },
-        {
-          "url": "https://www.nbcchicago.com/news/local/chicago-botanic-gardens-evacuated-amid-active-police-investigation/4024878/",
-          "title": "Chicago Botanic Garden evacuated due to ‘active' police investigation",
-          "publisher": "NBC 5 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcrMu0HjiKBgjSae7xZQQYerjjrmoo6fxvY1UdLkzcT6gJWppvwtObK3Lm8c8"
-        },
-        {
-          "url": "https://wgntv.com/news/north-suburbs/chicago-botanic-garden-evacuated-due-to-active-police-investigation-officials/",
-          "title": "Chicago Botanic Garden evacuated due to active police investigation: officials",
-          "publisher": "WGN-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwXOYzMcFEl9pnYySqflpHGe07UQ6Zxd3THBWd8HZ6wHRHisg-UOMXeb_A6y4"
-        }
-      ]
-    },
-    {
-      "query": "geminids",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T21:20:00Z",
-      "related_news_urls": [
-        "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
-        "https://www.accuweather.com/en/space-news/december-brings-best-meteor-shower-of-2026-supermoon-just-before-christmas/1966691",
-        "https://patch.com/new-york/new-york-city/december-skywatching-nyc-geminids-christmas-supermoon-planetary-parade"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Vy_AC4O5CVYiPt6A-5EWIvDAfht5upLsSDUlPyeWk1jBR-AfcNgheLPwdUc",
-      "image_credit": "Space",
-      "news": [
-        {
-          "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-has-begun-what-to-expect-from-one-of-the-best-shooting-star-displays-of-2026",
-          "title": "The Geminid meteor shower has begun! What to expect from one of the best shooting star displays of 2026",
-          "publisher": "Space",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5Vy_AC4O5CVYiPt6A-5EWIvDAfht5upLsSDUlPyeWk1jBR-AfcNgheLPwdUc"
-        },
-        {
-          "url": "https://www.accuweather.com/en/space-news/december-brings-best-meteor-shower-of-2026-supermoon-just-before-christmas/1966691",
-          "title": "December brings best meteor shower of 2026, supermoon just before Christmas",
-          "publisher": "AccuWeather",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqGcrRgw8ua4Ek9i0xdsj5tMyKzCJQgROc66gyh62yQ3W2hCnKj3uvNMZcggo"
-        },
-        {
-          "url": "https://patch.com/new-york/new-york-city/december-skywatching-nyc-geminids-christmas-supermoon-planetary-parade",
-          "title": "December Skywatching In NYC: Geminids, Christmas Supermoon, Planetary Parade",
-          "publisher": "Patch",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqw7EEQYzRDFaT2Y6gUDLv4uaKMQVCtfwAYZdc59besA90E5fU3y35496DsvE"
-        }
-      ]
-    },
-    {
-      "query": "adamari lópez",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T21:20:00Z",
-      "related_news_urls": [
-        "https://vix.com/es-es/detail/video-5024141",
-        "https://peopleenespanol.com/adamari-lopez-comparte-detalles-notable-perdida-peso-12336927",
-        "https://lastopnews.com/2026/11/26/adamari-lopez-en-exclusiva-el-exito-en-el-trabajo-el-secreto-de-su-nueva-version-fisica-y-la-palabra-que-le-dijo-alaia-que-le-dolio/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF6R5v8uEK4Qj8GGhkn1aeg6DJurQMArbbZJXqKiIF_3Mn3MDLcDvrrRaBAxI",
-      "image_credit": "VIX",
-      "news": [
-        {
-          "url": "https://vix.com/es-es/detail/video-5024141",
-          "title": "Adamari López desmiente romances y hasta una boda que le inventaron con IA",
-          "publisher": "VIX",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF6R5v8uEK4Qj8GGhkn1aeg6DJurQMArbbZJXqKiIF_3Mn3MDLcDvrrRaBAxI"
-        },
-        {
-          "url": "https://peopleenespanol.com/adamari-lopez-comparte-detalles-notable-perdida-peso-12336927",
-          "title": "“He bajado hasta ahora 11 libras”: Adamari López comparte detalles de su notable pérdida de peso",
-          "publisher": "People en Español",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIMT5rnORHz-4B7O1GTU-Q2NhZIOLS5gOGip2lAdmpWrKaeQz6qh2Cj301Mbw"
-        },
-        {
-          "url": "https://lastopnews.com/2026/11/26/adamari-lopez-en-exclusiva-el-exito-en-el-trabajo-el-secreto-de-su-nueva-version-fisica-y-la-palabra-que-le-dijo-alaia-que-le-dolio/",
-          "title": "Adamari López en exclusiva: El éxito en el trabajo, el secreto de su nueva versión física y la palabra que le dijo Alaïa que le dolió",
-          "publisher": "LAS TOP NEWS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmaqn5r8CzIr3H6IJu9CWMDBrh1v3ODir2SBZJUfppjPgTdCA_kUCdQC3Q0hI"
-        }
-      ]
-    },
-    {
-      "query": "sporting cp",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T21:10:00Z",
-      "related_news_urls": [
-        "https://www.fubo.tv/news/?p=261588",
-        "https://onefootball.com/en/betting/predictions/sporting-cp-vs-maritimo-04-12-2026",
-        "https://baonghean.vn/en/truc-tiep-sporting-cp-vs-maritimo-sporting-cp-go-hoa-2-2-10357223.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5HKkvT5Uel-1mhhyGegvve8VwzDBY-aH4OF1hJcVvOC-yiCZRPxHujUt7bLU",
-      "image_credit": "Fubo",
-      "news": [
-        {
-          "url": "https://www.fubo.tv/news/?p=261588",
-          "title": "SCP vs CS Marítimo Live Stream: How to Watch Primeira Liga (Dec. 4, 2026)",
-          "publisher": "Fubo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5HKkvT5Uel-1mhhyGegvve8VwzDBY-aH4OF1hJcVvOC-yiCZRPxHujUt7bLU"
-        },
-        {
-          "url": "https://onefootball.com/en/betting/predictions/sporting-cp-vs-maritimo-04-12-2026",
-          "title": "Sporting CP vs Maritimo - Prediction, where to watch, kick-off time and line-ups 04-12-2026",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqlYxU3YyymjDr--Z_bD8opl9zZIxrL-e_NY3Q-wH2SNpIUkY1dYRtUdohWIc"
-        },
-        {
-          "url": "https://baonghean.vn/en/truc-tiep-sporting-cp-vs-maritimo-sporting-cp-go-hoa-2-2-10357223.html",
-          "title": "Sporting CP vs Maritimo Live: Sporting CP equalizes 2-2",
-          "publisher": "Báo Nghệ An",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQER5Thj9m5JSa9cTuR1rQjFIyjrtSpUgoGi1k2JlE1Vbrl-6WwNUWfSZB1iUA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMS154b9iM6HtDI_Z-rpJRukHoJcOVzxElSOEx3Tc-0-LPfMGqOwxQ3HJPO4M"
         }
       ]
     }
