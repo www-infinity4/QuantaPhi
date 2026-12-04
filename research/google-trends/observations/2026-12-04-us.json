@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T11:30:59.633041Z",
+  "checked_at": "2026-12-04T12:01:27.150232Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "clima",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-04T11:40:00Z",
+      "related_news_urls": [
+        "https://www.univision.com/noticias/clima-en-los-angeles-hoy-actividad-sismica-este-jueves-en-california-y-el-pronostico-de-temperaturas-maximas-video",
+        "https://laopinion.com/2026/12/02/el-tiempo-de-hoy-en-los-angeles-para-este-miercoles-2-de-diciembre/",
+        "https://www.identidadcorrentina.com.ar/noticia/47919_lluvias-y-nubosidad-cubren-los-ngeles-en-un-jueves-fresco.htm"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx_CikRRA_FQoBfklePoYnbErdUYm27bkv1thZkDIZeCdYFSweTX7zaCD24Cg",
+      "image_credit": "Univision",
+      "news": [
+        {
+          "url": "https://www.univision.com/noticias/clima-en-los-angeles-hoy-actividad-sismica-este-jueves-en-california-y-el-pronostico-de-temperaturas-maximas-video",
+          "title": "Clima en Los Ángeles hoy: Actividad sísmica este jueves en California y el pronóstico de temperaturas máximas",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx_CikRRA_FQoBfklePoYnbErdUYm27bkv1thZkDIZeCdYFSweTX7zaCD24Cg"
+        },
+        {
+          "url": "https://laopinion.com/2026/12/02/el-tiempo-de-hoy-en-los-angeles-para-este-miercoles-2-de-diciembre/",
+          "title": "El tiempo de hoy en Los Ángeles para este miércoles 2 de diciembre",
+          "publisher": "La Opinión",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtEMDppmlt5r-bNEf4k768G0XzPfdemgwg4FlQP5j6anDwXLZKstOeu4Zpt9g"
+        },
+        {
+          "url": "https://www.identidadcorrentina.com.ar/noticia/47919_lluvias-y-nubosidad-cubren-los-ngeles-en-un-jueves-fresco.htm",
+          "title": "Lluvias y nubosidad cubren Los Ángeles en un jueves fresco",
+          "publisher": "Identidad Correntina",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ00VliwqH1ETodaXmF0_DHDu1WB_AWfUJmGbj0sGsSU0ZZFwVIucHnJuauI5A"
+        }
+      ]
+    },
+    {
+      "query": "dario amodei",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T11:40:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/article/anthropic-and-openai-both-want-limits-on-ai--heres-what-that-means-for-investors-204914458.html",
+        "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+        "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt5Ay1UrE09NG46DVwd-WlVIaAbbR5Fgl7PjuPLCzQ0PP6swl1BrV5qIZuyAo",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/article/anthropic-and-openai-both-want-limits-on-ai--heres-what-that-means-for-investors-204914458.html",
+          "title": "Anthropic and OpenAI both want limits on AI — here's what that means for investors",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt5Ay1UrE09NG46DVwd-WlVIaAbbR5Fgl7PjuPLCzQ0PP6swl1BrV5qIZuyAo"
+        },
+        {
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv1fmij8S7lp7ISeqoDLFvcZLvkraY_Uj0iZYkbTj-sQD4YrbcTSA9L7p5wO8"
+        },
+        {
+          "url": "https://www.wsj.com/tech/ai/amodei-calls-for-speed-limits-on-self-improving-ai-ae1e7d6a",
+          "title": "Amodei Calls for ‘Speed Limits’ on Self-Improving AI",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIr-ZeJrTOkj92cMpA9c3i1D7byBAd66-l69DKkyOzz4qjBTBFiQkjJIEYf1c"
+        }
+      ]
+    },
+    {
+      "query": "nedbank golf challenge",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-04T11:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/golf/story/_/id/50677070/dechambeau-shoots-par-south-africa-european-tour-return",
+        "https://www.pgatour.com/article/news/latest/2026/12/03/round-1-nedbank-golf-challenge-in-honour-of-gary-player-2027-gary-player-country-club-scores-leaderboard-results-players",
+        "https://www.golfchannel.com/watch/dp-world-tour/wyndham-clark-tied-at-top-in-nedbank-golf-challenge-debut"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJuUgDkXLiQbTl6x8bmMqh1J0fADvq3Egw0wjbOfM_GjrI0jio00GGCE57jHA",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/golf/story/_/id/50677070/dechambeau-shoots-par-south-africa-european-tour-return",
+          "title": "DeChambeau shoots par in South Africa on European tour return",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJuUgDkXLiQbTl6x8bmMqh1J0fADvq3Egw0wjbOfM_GjrI0jio00GGCE57jHA"
+        },
+        {
+          "url": "https://www.pgatour.com/article/news/latest/2026/12/03/round-1-nedbank-golf-challenge-in-honour-of-gary-player-2027-gary-player-country-club-scores-leaderboard-results-players",
+          "title": "Wyndham Clark rides nine birdies to share of first-round lead at Nedbank Golf Challenge",
+          "publisher": "PGA Tour",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQppIko6Vkzn9LBnhh0tSoIzGRztf1mu_USvFSx9qMbUa6OMUE6CLlgsM9zk7k"
+        },
+        {
+          "url": "https://www.golfchannel.com/watch/dp-world-tour/wyndham-clark-tied-at-top-in-nedbank-golf-challenge-debut",
+          "title": "Wyndham Clark tied at top in Nedbank Golf Challenge debut",
+          "publisher": "Golf Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsZJxFsVkpbRk2C7xS4rdmfmi8vCzFzybmqzNhk60Vl_dyuH7nOcCPO_B8X7E"
+        }
+      ]
+    },
+    {
+      "query": "cbs renews ncis new york cupertino",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T11:30:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/ncis-new-york-cupertino-renewed-season-2-eternally-yours-1237239682/",
+        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/two-popular-cbs-shows-season-192459138.html",
+        "https://www.hollywoodreporter.com/tv/tv-news/ncis-new-york-cupertino-renewed-cbs-2027-28-1236768793/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpETh3gLm_deX3RPmd0H-NXTEkju6-MusHfpPGPU6kRYThkd1c_H47w9EDn5c",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/ncis-new-york-cupertino-renewed-season-2-eternally-yours-1237239682/",
+          "title": "‘NCIS: New York’ & ‘Cupertino’ Renewed For Season 2 By CBS",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpETh3gLm_deX3RPmd0H-NXTEkju6-MusHfpPGPU6kRYThkd1c_H47w9EDn5c"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/two-popular-cbs-shows-season-192459138.html",
+          "title": "Two Popular CBS Shows Get Season 2 Renewals, Release Date Windows",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj7KYFFDGenB-m_kGs_33vveZTxcgGXDpMS380tbf63zpKqNMxlDfHRD-sy1Y"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/ncis-new-york-cupertino-renewed-cbs-2027-28-1236768793/",
+          "title": "‘NCIS: New York’ and ‘Cupertino’ Renewed for Second Seasons at CBS",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo2_xGHcY6A-Ag_Kx6hZfqGKKCpijoK8GL4fsD7GZ4-g7nupKg7Ge10sVaM7o"
+        }
+      ]
+    },
+    {
+      "query": "chris hemsworth",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T11:20:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/chris-hemsworth-doomsday-avengers-gatecrasher-1237240539/",
+        "https://www.nine.com.au/entertainment/celebrity/man-lunges-at-chris-hemsworth-at-gold-coast-event-avengers-20261204-p61k02.html",
+        "https://www.couriermail.com.au/entertainment/confidential/avengers-doomsday-gold-coast-event-soured-as-chris-hemsworth-rushed-by-notorious-celebrity-gatecrasher-johnson-wen/news-story/6e16408025d3953062d8906351d9e3ab"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUWasYiN-Z9jZ_tyUDBVnerPXRWLhg4xxAcs2TawXnjR1HQ9nt_BVF9RQlxgk",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/chris-hemsworth-doomsday-avengers-gatecrasher-1237240539/",
+          "title": "Chris Hemsworth Dodges 'Avengers' Red Carpet Gatecrasher",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUWasYiN-Z9jZ_tyUDBVnerPXRWLhg4xxAcs2TawXnjR1HQ9nt_BVF9RQlxgk"
+        },
+        {
+          "url": "https://www.nine.com.au/entertainment/celebrity/man-lunges-at-chris-hemsworth-at-gold-coast-event-avengers-20261204-p61k02.html",
+          "title": "Man lunges at Chris Hemsworth at Gold Coast event",
+          "publisher": "Nine.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfCoWskZcxkysSQpE_AsiwfDd3R2kz_N5r5yS0SgiqwM12Rg89oSfWIgmuOps"
+        },
+        {
+          "url": "https://www.couriermail.com.au/entertainment/confidential/avengers-doomsday-gold-coast-event-soured-as-chris-hemsworth-rushed-by-notorious-celebrity-gatecrasher-johnson-wen/news-story/6e16408025d3953062d8906351d9e3ab",
+          "title": "Red carpet drama: Hemsworth rushed by notorious gatecrasher",
+          "publisher": "The Courier Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR15yJ2NLYNy8gq0vvDFgf9ctnc8kV3qee6EHNiEOPmbYrg-_mJGCrMGmkWbYo"
+        }
+      ]
+    },
+    {
+      "query": "kents hill school",
+      "approx_searches": "500+",
+      "published_at": "2026-12-04T11:20:00Z",
+      "related_news_urls": [
+        "https://www.bangordailynews.com/2026/12/03/central-maine/central-maine-education/readfield-maine-kents-hill-school-closure/",
+        "https://www.centralmaine.com/2026/12/03/kents-hill-school-in-readfield-to-close-june-30/",
+        "https://www.newscentermaine.com/article/news/education/kents-hill-school-close-due-to-financial-challenges-maine/97-02a38733-e355-4e64-9c94-b04f47d6696c"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYjx-P-gdvPou4qT6wMRl5FS7U3bt_cWi7hpl5PiIsVInN5ZTzaSOz_U_Oh8",
+      "image_credit": "Bangor Daily News",
+      "news": [
+        {
+          "url": "https://www.bangordailynews.com/2026/12/03/central-maine/central-maine-education/readfield-maine-kents-hill-school-closure/",
+          "title": "Maine boarding school will close after more than 200 years",
+          "publisher": "Bangor Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYjx-P-gdvPou4qT6wMRl5FS7U3bt_cWi7hpl5PiIsVInN5ZTzaSOz_U_Oh8"
+        },
+        {
+          "url": "https://www.centralmaine.com/2026/12/03/kents-hill-school-in-readfield-to-close-june-30/",
+          "title": "Kents Hill School in Readfield to close June 30",
+          "publisher": "Centralmaine.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG69pwpS_SwbR-7kYWoyWgPJOHG_XeBPtluGQ5HwcFpT7uOkBsMWbrmYogZbo"
+        },
+        {
+          "url": "https://www.newscentermaine.com/article/news/education/kents-hill-school-close-due-to-financial-challenges-maine/97-02a38733-e355-4e64-9c94-b04f47d6696c",
+          "title": "Kennebec County school to close due to financial challenges",
+          "publisher": "newscentermaine.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJFMM2toNzBJDeOPpwJVE4NiaLZAHoalksVbOfYAfbSnPSMRY0huH5DP5Fwl8"
+        }
+      ]
+    },
+    {
+      "query": "new york lottery",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T11:20:00Z",
+      "related_news_urls": [
+        "https://www.lohud.com/story/news/local/2026/11/30/new-york-lottery-results-monday-november-30-2026/93028040007/",
+        "https://www.audacy.com/kdkaradio/news/local/millionaire-raffle-2678588677",
+        "https://www.wtae.com/article/pennsylvania-lottery-powerball-armstrong-county/74603084"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZRqg5O4VF3fL_KyQjcg1BJRshqGi3ItQyK7m6DPpwW6oAnEPJWWH153L6dg",
+      "image_credit": "The Journal News | lohud.com",
+      "news": [
+        {
+          "url": "https://www.lohud.com/story/news/local/2026/11/30/new-york-lottery-results-monday-november-30-2026/93028040007/",
+          "title": "NY Lottery Win 4, Take 5, Numbers winning numbers for Monday, Nov. 30",
+          "publisher": "The Journal News | lohud.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZRqg5O4VF3fL_KyQjcg1BJRshqGi3ItQyK7m6DPpwW6oAnEPJWWH153L6dg"
+        },
+        {
+          "url": "https://www.audacy.com/kdkaradio/news/local/millionaire-raffle-2678588677",
+          "title": "PA Lottery raffle ticket worth $50,000 sold in Southwestern PA",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfubP1FOjeuDy_0-RdUh1ONAY6Btu8wgh_4iveA-XkCNP8wP-2FmzNh7Paac0"
+        },
+        {
+          "url": "https://www.wtae.com/article/pennsylvania-lottery-powerball-armstrong-county/74603084",
+          "title": "Lottery ticket sold in Armstrong County is a $200,000 winner",
+          "publisher": "WTAE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbJVNexOVy76y5RTAdmeLbzQPfA56ZXithgJko9H2qDrSX5w-_XII3C-Caqik"
+        }
+      ]
+    },
+    {
+      "query": "cade tyson",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T11:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/story/_/id/50670801/cade-tyson-debuts-michigan-state-court-ruling",
+        "https://www.detroitnews.com/videos/sports/college/michigan-state-university/2026/12/02/tom-izzo-ncaa-court-ruling-cade-tyson-niko-medved/93063515007/",
+        "https://www.startribune.com/minnesota-gophers-basketball-roster-2026-27-cade-tyson-niko-medved-ncaa-big-ten-michigan-state-game/601932819"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStfKqAo0OhKIXo0MJCViDdl2sjLQZsgodgvLqKDPhewEC6nRXC7R-_-GmgnLc",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50670801/cade-tyson-debuts-michigan-state-court-ruling",
+          "title": "Fifth-year forward Cade Tyson makes season debut for Minnesota after court ruling",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStfKqAo0OhKIXo0MJCViDdl2sjLQZsgodgvLqKDPhewEC6nRXC7R-_-GmgnLc"
+        },
+        {
+          "url": "https://www.detroitnews.com/videos/sports/college/michigan-state-university/2026/12/02/tom-izzo-ncaa-court-ruling-cade-tyson-niko-medved/93063515007/",
+          "title": "Tom Izzo rails against NCAA after court ruling deems Minnesota player eligible",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhK8m-tWmPe73hGZE0V23pg1pKrYXQNWHh6snjOXjXPox2A5oZYnVLb5wbD9M"
+        },
+        {
+          "url": "https://www.startribune.com/minnesota-gophers-basketball-roster-2026-27-cade-tyson-niko-medved-ncaa-big-ten-michigan-state-game/601932819",
+          "title": "Cade Tyson adds size, scoring, rebounding and ‘a lot higher’ ceiling for the Gophers",
+          "publisher": "Star Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRb1MigvWAs9Zs2tVYAzHJCy-9Zua93KmU0CgvCcd95AKkuf2qpgbKrODLrtb0"
+        }
+      ]
+    },
+    {
+      "query": "australian open golf",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T11:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/golf/articles/cw05302jy1pro",
+        "https://www.rte.ie/sport/golf/2026/1204/1601676-mckibbin-tied-fourth-in-australia-as-mcilroy-fights-back/",
+        "https://www.golfchannel.com/watch/dp-world-tour/rory-mcilroy-aiming-for-more-conservative-approach-after-opening-with-71-in-melbourne"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR704f5YQocoOA_CVgVJV7BXWXhocG41w1wJzszMpTLXN2jbsedfcLiY37b5JE",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/golf/articles/cw05302jy1pro",
+          "title": "Australian Open: Round one leader Richard Mansell misses cut as Rory McIlroy improves",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR704f5YQocoOA_CVgVJV7BXWXhocG41w1wJzszMpTLXN2jbsedfcLiY37b5JE"
+        },
+        {
+          "url": "https://www.rte.ie/sport/golf/2026/1204/1601676-mckibbin-tied-fourth-in-australia-as-mcilroy-fights-back/",
+          "title": "McKibbin tied fourth in Australia as McIlroy fights back",
+          "publisher": "RTE.ie",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScN6Ty57LOoIXXmDTJCdVbsaRHS-utjd_VO4w91Ka4IiKmE307pVJi-WMzxLo"
+        },
+        {
+          "url": "https://www.golfchannel.com/watch/dp-world-tour/rory-mcilroy-aiming-for-more-conservative-approach-after-opening-with-71-in-melbourne",
+          "title": "Rory McIlroy aiming for more conservative approach after opening with 71 in Melbourne",
+          "publisher": "Golf Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQNmZXXuCaCHkuL3dhpcy2g-TL9_CE_thTXiNrpnwHGT-ZNkD-_w2ONQq2ePA"
+        }
+      ]
+    },
     {
       "query": "boston red sox",
       "approx_searches": "100+",
@@ -38,321 +353,6 @@
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ40MGzHq8SBfmoTem6k7Lz22vt_Iy0lgUb2gqkY_2cH7RFhx0H2QdTFTFo6Qc"
-        }
-      ]
-    },
-    {
-      "query": "weather chicago",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T11:00:00Z",
-      "related_news_urls": [
-        "https://weather.com/2026/12/02/storms/winter/record-late-first-snow-midwest-chicago",
-        "https://www.nbcchicago.com/weather/wheres-winter-chicago-could-near-60-degrees-as-december-warmth-sticks-around/4024185/",
-        "https://www.chicagotribune.com/2026/12/01/warm-fall-snow-climate-change/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR63iQhx38YVzO0c8yzuiTRJfqTh4MMgvEmT1uKiqB3bepkD3XLAiOEmwuai0U",
-      "image_credit": "The Weather Channel",
-      "news": [
-        {
-          "url": "https://weather.com/2026/12/02/storms/winter/record-late-first-snow-midwest-chicago",
-          "title": "Record wait for first snow of the season in Midwest, including Chicago",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR63iQhx38YVzO0c8yzuiTRJfqTh4MMgvEmT1uKiqB3bepkD3XLAiOEmwuai0U"
-        },
-        {
-          "url": "https://www.nbcchicago.com/weather/wheres-winter-chicago-could-near-60-degrees-as-december-warmth-sticks-around/4024185/",
-          "title": "Where's winter? Chicago could near 60 degrees as December warmth sticks around",
-          "publisher": "NBC 5 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU29gL21lEiv-p39TC6vPHUBdtA99RrVCori80YE_JFOMaDHzuQU7SFJb72vo"
-        },
-        {
-          "url": "https://www.chicagotribune.com/2026/12/01/warm-fall-snow-climate-change/",
-          "title": "Chicago is closing out its 2nd-warmest fall in 154 years. It’s likely to see the latest 1st snow on record.",
-          "publisher": "Chicago Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTg11xQ-1oDe23CWYPZeqtnLzPhfOJ6MnoNTrd7PzHNOpN_KdchlIRODrTNRQA"
-        }
-      ]
-    },
-    {
-      "query": "nashville weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T11:00:00Z",
-      "related_news_urls": [
-        "https://www.wsmv.com/2026/12/03/first-alert-weather-days-two-rounds-soaking-rain-storms-middle-tennessee/",
-        "https://www.wkrn.com/weather-headlines/tn-forecast/december-3-2026/",
-        "https://fox17.com/weather/two-rounds-of-possible-severe-weather-heavy-rainfall-this-weekend-in-middle-tennessee"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqMW8T1tsOYiHc3T7vzX-cjd-5dhh0PLJMNCX4_fKRatOXlIPS5l2w8kEGNHw",
-      "image_credit": "WSMV",
-      "news": [
-        {
-          "url": "https://www.wsmv.com/2026/12/03/first-alert-weather-days-two-rounds-soaking-rain-storms-middle-tennessee/",
-          "title": "First Alert Weather Days: Two rounds of soaking rain, gusty wind, & strong storms for Middle Tennessee",
-          "publisher": "WSMV",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqMW8T1tsOYiHc3T7vzX-cjd-5dhh0PLJMNCX4_fKRatOXlIPS5l2w8kEGNHw"
-        },
-        {
-          "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-3-2026/",
-          "title": "2 severe storm risks to impact Middle TN this weekend",
-          "publisher": "WKRN News 2",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9wCh1qTT9qxnmJymP2HuUBsJW30P7WKCZeMjdWS8VayOrFAutgDTLMmfrbbU"
-        },
-        {
-          "url": "https://fox17.com/weather/two-rounds-of-possible-severe-weather-heavy-rainfall-this-weekend-in-middle-tennessee",
-          "title": "Two rounds of possible severe weather, heavy rainfall this weekend in Middle Tennessee",
-          "publisher": "WZTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyZMPJPF-XkrHTwfJSxBtGpzhnzT4b1uBzINLpCvI3xs32P8I_tkUdveMFY64"
-        }
-      ]
-    },
-    {
-      "query": "sa vs ban",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T10:50:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-preview",
-        "https://www.cricbuzz.com/cricket-news/141154/bangladesh-tour-of-south-africa-2026-2nd-odi-yasir-ali-urges-bangladesh-to-stick-together-amid-losing-run-cricbuzzcom",
-        "https://sundayindependent.co.za/sport/cricket/proteas/2026-12-03-no-room-for-complacency-as-tristan-stubbs-calls-for-sharper-proteas-execution-in-gqeberha/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-2nd-odi-1525665/match-preview",
-          "title": "SA vs BAN 2026/27, SA vs BAN 2nd ODI Match Preview - Super South Africa look to continue hot streak",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwnjT5gaqzP8-Vpmka7ZCyH_pYm0-2Oxdpz-i1Tf0aGOf1HWgsjGANmjNE58"
-        },
-        {
-          "url": "https://www.cricbuzz.com/cricket-news/141154/bangladesh-tour-of-south-africa-2026-2nd-odi-yasir-ali-urges-bangladesh-to-stick-together-amid-losing-run-cricbuzzcom",
-          "title": "Yasir urges Bangladesh to stick together amid losing run",
-          "publisher": "Cricbuzz",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm_aQ8wmResSVKkzIqjgTIL4037_vV8S2Y8syEcsBFme04MooiGzYA0zJy1rY"
-        },
-        {
-          "url": "https://sundayindependent.co.za/sport/cricket/proteas/2026-12-03-no-room-for-complacency-as-tristan-stubbs-calls-for-sharper-proteas-execution-in-gqeberha/",
-          "title": "No room for complacency as Tristan Stubbs calls for sharper Proteas execution in Gqeberha",
-          "publisher": "sundayindependent.co.za",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkYTatFGrPUoO7LvbcwyIm-UVoV-G5Ljfi5nP71EFjcuAkkN4zz6XxgBoyxQs"
-        }
-      ]
-    },
-    {
-      "query": "aryna sabalenka",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T10:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7833538/2026/12/03/elina-svitolina-gael-monfils-divorce-ukraine-russia-war/",
-        "https://www.telegraph.co.uk/tennis/2026/12/03/svitolina-controversy-interview-sabalenka-man-monfils/",
-        "https://www.nine.com.au/sport/tennis/elina-svitolina-interview-gael-monfils-split-explanation-aryna-sabalekna-comments-ukraine-war-20261204-p61jrk.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHK0B8UX4RhmGJcYHkgKG-twAI6ZyC6OwZsuaMSkLqCUj6_ZlOu4G1OsuxxVo",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7833538/2026/12/03/elina-svitolina-gael-monfils-divorce-ukraine-russia-war/",
-          "title": "Elina Svitolina expands on how Russian invasion of Ukraine affected marriage to Gaël Monfils",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHK0B8UX4RhmGJcYHkgKG-twAI6ZyC6OwZsuaMSkLqCUj6_ZlOu4G1OsuxxVo"
-        },
-        {
-          "url": "https://www.telegraph.co.uk/tennis/2026/12/03/svitolina-controversy-interview-sabalenka-man-monfils/",
-          "title": "Svitolina in fresh controversy as interviewer compares Sabalenka to a man",
-          "publisher": "The Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQavmKgjOhnVUnsGhS3PMOOx9FQ0qX2PxHh1jKykml1bDFjTdVtfzN8R8DDr6w"
-        },
-        {
-          "url": "https://www.nine.com.au/sport/tennis/elina-svitolina-interview-gael-monfils-split-explanation-aryna-sabalekna-comments-ukraine-war-20261204-p61jrk.html",
-          "title": "‘Disasterclass’: Tennis world stunned by Svitolina’s wild interview",
-          "publisher": "Nine.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6R-4lHW0wKbnT9uPDOxkHWOkr4iP-xuDN2F4ekfCVYz1l8eLTfxeZg4g00_A"
-        }
-      ]
-    },
-    {
-      "query": "servicio de control de inmigración y aduanas",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T10:40:00Z",
-      "related_news_urls": [
-        "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/ice-intensifica-esfuerzos-para-monitorear-publicaciones-en-redes-sociales-segun-una-investigacion-tmvo13250841",
-        "https://www.univision.com/local/san-francisco-kdtv/plan-de-ice-para-revisar-publicaciones-en-redes-sociales-genera-dudas-sobre-privacidad-y-libre-expresion-video",
-        "https://elpais.com/us/migracion/2026-12-04/el-ice-amplia-la-vigilancia-de-redes-sociales-para-alcanzar-la-cuota-de-3000-arrestos-diarios-segun-una-investigacion.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTN8znYtJ67m7Tp5vWg5XoccvohJZLaR7NCryMMmpFFUYpP4ys3JCN_P6pq9Q",
-      "image_credit": "Telemundo",
-      "news": [
-        {
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/video/ice-intensifica-esfuerzos-para-monitorear-publicaciones-en-redes-sociales-segun-una-investigacion-tmvo13250841",
-          "title": "ICE intensifica esfuerzos para monitorear publicaciones en redes sociales, según una investigación",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTN8znYtJ67m7Tp5vWg5XoccvohJZLaR7NCryMMmpFFUYpP4ys3JCN_P6pq9Q"
-        },
-        {
-          "url": "https://www.univision.com/local/san-francisco-kdtv/plan-de-ice-para-revisar-publicaciones-en-redes-sociales-genera-dudas-sobre-privacidad-y-libre-expresion-video",
-          "title": "Plan de ICE para revisar publicaciones en redes sociales genera dudas sobre privacidad y libre expresión",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqhNUDpW44hPFTT3Yrw0LKz_eXxSUDvfocJGy6Lx40eeekE4b7By_8tTKAZtQ"
-        },
-        {
-          "url": "https://elpais.com/us/migracion/2026-12-04/el-ice-amplia-la-vigilancia-de-redes-sociales-para-alcanzar-la-cuota-de-3000-arrestos-diarios-segun-una-investigacion.html",
-          "title": "El ICE amplía la vigilancia de redes sociales para alcanzar la cuota de 3.000 arrestos diarios, según una investigación",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR6fF9Z-svldqahXICfgIKMf8Avi7usQetdoho6hCTPt3qFyXVul0jLP5b5Vk"
-        }
-      ]
-    },
-    {
-      "query": "new york yankees",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T10:40:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/mlb-pitcher-known-viral-celebrations-gets-taste-own-medicine-victor-robles-home-run",
-        "https://sports.yahoo.com/mlb/articles/york-yankees-player-goes-viral-060500794.html",
-        "https://www.si.com/onsi/minor-league-baseball/news/new-yankee-victor-robles-goes-viral-for-lidom-home-run-celebration-justin3"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVBs-EVCq2Sz8_VTHTeQv6-92VjJVSxMaqP2KwZFCYVxqLCmokcZ2rNf_nuAs",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/outkick-sports/mlb-pitcher-known-viral-celebrations-gets-taste-own-medicine-victor-robles-home-run",
-          "title": "MLB pitcher known for viral celebrations gets taste of his own medicine during Victor Robles home run",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVBs-EVCq2Sz8_VTHTeQv6-92VjJVSxMaqP2KwZFCYVxqLCmokcZ2rNf_nuAs"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/york-yankees-player-goes-viral-060500794.html",
-          "title": "New York Yankees Player Goes Viral for Ridiculous Celebration Towards Mets Pitcher",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTogQG9BDuClhF9W2aBO59CAjZHEEFabyYLKPTlUr0mIycWrkBTjE_XloFKFA"
-        },
-        {
-          "url": "https://www.si.com/onsi/minor-league-baseball/news/new-yankee-victor-robles-goes-viral-for-lidom-home-run-celebration-justin3",
-          "title": "New Yankee Victor Robles Goes Viral for LIDOM Home Run Celebration",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaMn9hxXSYJE64vjFN7JRhVrttD4m6JawefH5Xd1mUomG0S2GpB4MzquI2qaM"
-        }
-      ]
-    },
-    {
-      "query": "atlanta weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T10:30:00Z",
-      "related_news_urls": [
-        "https://www.wsbtv.com/news/local/risk-strong-severe-storms-today-flooding-threat-this-weekend/S3YHUGV52JGNPOJFCXYNGAF7DQ/",
-        "https://www.atlantanewsfirst.com/2026/12/03/first-alert-forecast-dry-today-with-rain-returning-friday/",
-        "https://www.fox5atlanta.com/news/weekend-weather-storms-flooding-risk-return-north-georgia-friday"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs4osMEclrHQ8kLFUrLfhbj3buXj5GbF9eR6vk40BUBgnA-XDX39pzGbyRzEg",
-      "image_credit": "WSB-TV",
-      "news": [
-        {
-          "url": "https://www.wsbtv.com/news/local/risk-strong-severe-storms-today-flooding-threat-this-weekend/S3YHUGV52JGNPOJFCXYNGAF7DQ/",
-          "title": "Risk for strong to severe storms today, flooding threat this weekend",
-          "publisher": "WSB-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs4osMEclrHQ8kLFUrLfhbj3buXj5GbF9eR6vk40BUBgnA-XDX39pzGbyRzEg"
-        },
-        {
-          "url": "https://www.atlantanewsfirst.com/2026/12/03/first-alert-forecast-dry-today-with-rain-returning-friday/",
-          "title": "First Alert Forecast: Dry today, scattered rain returns Friday",
-          "publisher": "Atlanta News First",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDzQyViDHQxZgnk349pQQuwS7GzrgsgLfkND0Iv8gh35WyK26dAKcH5LRDobk"
-        },
-        {
-          "url": "https://www.fox5atlanta.com/news/weekend-weather-storms-flooding-risk-return-north-georgia-friday",
-          "title": "Weekend weather: Storms, flooding risk return to North Georgia Friday",
-          "publisher": "FOX 5 Atlanta",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR80sT7fkZMZQQG_ETD6scpy_FHJTl2iZmimLZgIDXP_JiI4PbJPhdxGzLWsQo"
-        }
-      ]
-    },
-    {
-      "query": "nc lottery",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T10:20:00Z",
-      "related_news_urls": [
-        "https://nclottery.com/NewsBlogDetails/2026/12/3/Rutherford-County-man-had-to-triple-check-his-1-million-win",
-        "https://myfox8.com/lottery/winston-salem-woman-wins-2-million-after-buying-lottery-ticket-at-convenience-store/",
-        "https://www.wxii12.com/article/winston-salem-woman-wins-2-million-lottery-no-taxes/74601577"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThcGE-aI9QfYsw0h8VsUZQoQB2MXqcL0ZvFieGIqmgq_ueditwd2cmx9hv8U4",
-      "image_credit": "NC Education Lottery",
-      "news": [
-        {
-          "url": "https://nclottery.com/NewsBlogDetails/2026/12/3/Rutherford-County-man-had-to-triple-check-his-1-million-win",
-          "title": "Rutherford County man had to triple check his $1 million win",
-          "publisher": "NC Education Lottery",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThcGE-aI9QfYsw0h8VsUZQoQB2MXqcL0ZvFieGIqmgq_ueditwd2cmx9hv8U4"
-        },
-        {
-          "url": "https://myfox8.com/lottery/winston-salem-woman-wins-2-million-after-buying-lottery-ticket-at-convenience-store/",
-          "title": "Winston-Salem woman wins $2 million after buying lottery ticket at convenience store",
-          "publisher": "FOX8 WGHP",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0fpbrCxIkRSA764WKqv8CzY_epeIxP-2ht29zP8rYKnbW6rWWmXQpKCYr47Q"
-        },
-        {
-          "url": "https://www.wxii12.com/article/winston-salem-woman-wins-2-million-lottery-no-taxes/74601577",
-          "title": "No taxes? How a Triad woman won $2 million in the lottery",
-          "publisher": "WXII",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe3pIq2x9_SOOrNIyE-guppl5fEAh_meTQjNzvVckQkUDAkviFQE54c1c15h4"
-        }
-      ]
-    },
-    {
-      "query": "vladimir guerrero jr",
-      "approx_searches": "500+",
-      "published_at": "2026-12-04T10:10:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
-        "https://www.usatoday.com/story/sports/mlb/bluejays/2026/12/03/vladimir-guerrero-jr-dominican-winter-league-lockout/93065527007/",
-        "https://www.blogto.com/sports_play/2026/12/guerrero-jr-another-team-toronto-blue-jays-lockout/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/peterchawaga/2026/12/02/blue-jays-superstar-vladimir-guerrero-jr-makes-new-team-decision-immediately-after-lockout/",
-          "title": "Blue Jays Superstar Vladimir Guerrero Jr Makes New Team Decision Immediately After Lockout News",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgkG7rPrX8puC6yinF5hPyX2PrvmXxpFkPNWyODvyV-XMuiD0SiXvNWZuYftk"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/mlb/bluejays/2026/12/03/vladimir-guerrero-jr-dominican-winter-league-lockout/93065527007/",
-          "title": "Vladimir Guerrero Jr. among MLB stars headed to Dominican Winter League",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSW-AaSe_LemDLrHYJ9DSIcO34hITdHamw4pn5KZPTEeZJVL7aGId-ZnZru4g0"
-        },
-        {
-          "url": "https://www.blogto.com/sports_play/2026/12/guerrero-jr-another-team-toronto-blue-jays-lockout/",
-          "title": "Blue Jays' Vlad Guerrero Jr. to suit up for another team during MLB lockout",
-          "publisher": "blogTO",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR7Nz1JFia-4Nlc12wqTyfN_SyitDRDyXtBzP_HJNEj4Mh-QjLugUgwXj9z9U"
         }
       ]
     }
