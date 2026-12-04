@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-04T08:01:22.438623Z",
+  "checked_at": "2026-12-04T08:31:34.588283Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "weather san diego",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T08:10:00Z",
+      "related_news_urls": [
+        "https://www.cbs8.com/article/weather/weather-impact/san-diego-county-rainfall-totals-record-breaking-tuesday-storm/509-ac92cf98-440d-4c66-ae37-7a27f7647141",
+        "https://www.bbc.com/news/videos/c61wr92rdpnjo",
+        "https://fox5sandiego.com/news/local-news/coastal/pacific-beach-residents-kayak-skimboard-and-surf-on-flooded-streets-amid-storm/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeOjQ1Fm8K4Zo2_jJjRBJQ2k1dZnYJBJfqsinOF7BSCQRsBN6j_WyDm7hLEV4",
+      "image_credit": "cbs8.com",
+      "news": [
+        {
+          "url": "https://www.cbs8.com/article/weather/weather-impact/san-diego-county-rainfall-totals-record-breaking-tuesday-storm/509-ac92cf98-440d-4c66-ae37-7a27f7647141",
+          "title": "San Diego County sees record-breaking rain totals after early December storm | A look at the numbers",
+          "publisher": "cbs8.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeOjQ1Fm8K4Zo2_jJjRBJQ2k1dZnYJBJfqsinOF7BSCQRsBN6j_WyDm7hLEV4"
+        },
+        {
+          "url": "https://www.bbc.com/news/videos/c61wr92rdpnjo",
+          "title": "Watch: Surfers, sinkholes and rescue missions - California battered by storms",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEgGfhYR-X_wCxHH6D3M7eYYKkjbGdzQdli61n1zSFJpg6bW0qIcisgS-9b3I"
+        },
+        {
+          "url": "https://fox5sandiego.com/news/local-news/coastal/pacific-beach-residents-kayak-skimboard-and-surf-on-flooded-streets-amid-storm/",
+          "title": "Pacific Beach residents kayak, skimboard and surf on flooded streets amid storm",
+          "publisher": "FOX 5 San Diego & KUSI News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFasqkMo_zwvfyoOBOAaCeykiHR2VuFRrKPm8_v3BLoB7aLRsIc2tHs4DNcDQ"
+        }
+      ]
+    },
+    {
+      "query": "game of thrones",
+      "approx_searches": "200+",
+      "published_at": "2026-12-04T08:00:00Z",
+      "related_news_urls": [
+        "https://www.esquire.com/entertainment/tv/a74532731/ahsoka-season-2/",
+        "https://www.avclub.com/ahsoka-season-two-dave-filoni-black-and-white",
+        "https://www.fanthatracks.com/news/film-music-tv/dave-filoni-on-george-lucas-and-how-he-tries-to-keep-the-adventure-feeling-authentic-to-the-galaxy-far-far-away/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyMcjSV5RcYDWcN4SkQi0QompmLjki_cOo6w_xEWoF4CIJ80S-MpdpFVSWI5k",
+      "image_credit": "Esquire",
+      "news": [
+        {
+          "url": "https://www.esquire.com/entertainment/tv/a74532731/ahsoka-season-2/",
+          "title": "Exclusive First Look at ‘Ahsoka’ Season 2: The Temptation of a Force Warrior",
+          "publisher": "Esquire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyMcjSV5RcYDWcN4SkQi0QompmLjki_cOo6w_xEWoF4CIJ80S-MpdpFVSWI5k"
+        },
+        {
+          "url": "https://www.avclub.com/ahsoka-season-two-dave-filoni-black-and-white",
+          "title": "Ahsoka hopes to freshen up Star Wars with undead stormtroopers, Sith witches, and black-and-white photography",
+          "publisher": "A.V. Club",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkeJdVB0dMPlN1Vefjcjcr-FoZTMWr9i6QjIRHTMg2vtEcHmSo3R4AxQaWLkE"
+        },
+        {
+          "url": "https://www.fanthatracks.com/news/film-music-tv/dave-filoni-on-george-lucas-and-how-he-tries-to-keep-the-adventure-feeling-authentic-to-the-galaxy-far-far-away/",
+          "title": "Dave Filoni on George Lucas, and how he tries to keep “the adventure feeling authentic to the galaxy far, far away”",
+          "publisher": "Fantha Tracks",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRn6vN3RmAPyDl_AqZWmRCW4YBJEhTlfW6ewcj5ctXwhhCD4N1wtOfD2e2Mfd4"
+        }
+      ]
+    },
+    {
+      "query": "yaroslav amosov",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T07:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+        "https://sports.yahoo.com/mma/article/if-ian-machado-garrys-ufc-saudi-arabia-assignment-is-a-punishment-he-seems-to-be-really-enjoying-it-204232568.html",
+        "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1jOQTnzuAnRJZYLrZg0t0NBsHicxUlCE_dyT3l-1ubAZvveiIzdICrBS4Hug",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+          "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1jOQTnzuAnRJZYLrZg0t0NBsHicxUlCE_dyT3l-1ubAZvveiIzdICrBS4Hug"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/article/if-ian-machado-garrys-ufc-saudi-arabia-assignment-is-a-punishment-he-seems-to-be-really-enjoying-it-204232568.html",
+          "title": "If Ian Machado Garry's UFC Saudi Arabia assignment is a punishment, he seems to be really enjoying it",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY3BjNBwVn4ICBAoLRViW6MxRPloxGYEhMIV4dItopaUkP7LCM-KTb7dwRQgY"
+        },
+        {
+          "url": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
+          "title": "Yaroslav Amosov Does Not Lack Motivation",
+          "publisher": "UFC.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQINsb_S2sBff6NninAOnzcR1dd0rRTgiwaN_eXn_rlkfw-dMXhQEpIrrZz1dc"
+        }
+      ]
+    },
+    {
+      "query": "riot",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T07:50:00Z",
+      "related_news_urls": [
+        "https://saharareporters.com/2026/12/04/malaysian-court-jails-nigerian-student-over-knife-wielding-riot-orders-immediate",
+        "https://thesun.my/news/nigerian-fined-rm5000-for-taking-part-in-armed-riot/",
+        "https://thesun.ng/nigerian-student-jailed-six-months-over-knife-wielding-riot-in-malaysia/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPBH0M2Wky0NXsLQeCP415tWdVcqrp5DeWZgr0xtoAfhTBeUqsOHQMsGrhtZ4",
+      "image_credit": "Sahara Reporters",
+      "news": [
+        {
+          "url": "https://saharareporters.com/2026/12/04/malaysian-court-jails-nigerian-student-over-knife-wielding-riot-orders-immediate",
+          "title": "Malaysian Court Jails Nigerian Student Over Knife-Wielding Riot, Orders Immediate Imprisonment",
+          "publisher": "Sahara Reporters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPBH0M2Wky0NXsLQeCP415tWdVcqrp5DeWZgr0xtoAfhTBeUqsOHQMsGrhtZ4"
+        },
+        {
+          "url": "https://thesun.my/news/nigerian-fined-rm5000-for-taking-part-in-armed-riot/",
+          "title": "Nigerian student fined RM5,000 for taking part in armed riot",
+          "publisher": "The Sun Malaysia",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSp5tp2eGFTqpPj0rF0HHZ5tWaEcXjUl540KPc0M3SBrwG71SJsxbPReE0k0WA"
+        },
+        {
+          "url": "https://thesun.ng/nigerian-student-jailed-six-months-over-knife-wielding-riot-in-malaysia/",
+          "title": "Nigerian student jailed six months over knife-wielding riot in Malaysia",
+          "publisher": "The Sun Nigeria",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyNP5hV43ZI-6VsfrcDwml2NlKOivdlH3EarPvgRI-gCn5pjqbkzvS5DIKfXs"
+        }
+      ]
+    },
+    {
+      "query": "skylrk",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T07:50:00Z",
+      "related_news_urls": [
+        "https://gizmodo.com/skylrk-headphones-speakers-earbuds-target-2000848580",
+        "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
+        "https://fashionunited.com/news/fashion/justin-biebers-fashion-brand-skylrk-expands-into-consumer-tech-with-nationwide-target-launch/2026120376111"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_MNlKOnR0Y04mVhRXPipVubNNw9RcQgUYKAkid6mTqtgj5FY3V_y0xHWqgvU",
+      "image_credit": "Gizmodo",
+      "news": [
+        {
+          "url": "https://gizmodo.com/skylrk-headphones-speakers-earbuds-target-2000848580",
+          "title": "Justin Bieber Is Selling Wired Earbuds Now and They Look… Kind of Sick?",
+          "publisher": "Gizmodo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_MNlKOnR0Y04mVhRXPipVubNNw9RcQgUYKAkid6mTqtgj5FY3V_y0xHWqgvU"
+        },
+        {
+          "url": "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
+          "title": "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
+          "publisher": "Hypebeast",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI"
+        },
+        {
+          "url": "https://fashionunited.com/news/fashion/justin-biebers-fashion-brand-skylrk-expands-into-consumer-tech-with-nationwide-target-launch/2026120376111",
+          "title": "Justin Bieber's fashion brand Skylrk expands into consumer tech with nationwide Target launch",
+          "publisher": "Fashion United",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJnfEUVRidGOysX1Bphu2oXAqgLaO-QbVnIxQaJ6Fgrrpi8_prtVXlyKlS-KQ"
+        }
+      ]
+    },
     {
       "query": "mario kart world patch notes",
       "approx_searches": "200+",
@@ -38,6 +213,41 @@
           "publisher": "Nintendo Everything",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQehfqmPFhRWlsCzc235YMswBydTvy-Xz6-aYnZ4vrJAXY65o579L_01-Ej2xw"
+        }
+      ]
+    },
+    {
+      "query": "qwen4",
+      "approx_searches": "100+",
+      "published_at": "2026-12-04T07:30:00Z",
+      "related_news_urls": [
+        "https://digg.com/tech/5f1qq8u6",
+        "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+        "https://pasqualepillitteri.it/en/news/38774/qwen4-lands-in-transformers-qwen4-27b"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoTn4bAUJPJu1k6MS2HWxV2tP_UcgyiDfehPQ_iC15N_vvGdaFGD-UG9M4eEY",
+      "image_credit": "Digg",
+      "news": [
+        {
+          "url": "https://digg.com/tech/5f1qq8u6",
+          "title": "Qwen 4 lands with a million-token context window, Hugging Face says",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoTn4bAUJPJu1k6MS2HWxV2tP_UcgyiDfehPQ_iC15N_vvGdaFGD-UG9M4eEY"
+        },
+        {
+          "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+          "title": "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
+          "publisher": "TechNode",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8tD9ZpTypHGLC_8ifG_8mrUvMXEjoZPW1B1QD5PDsLOki6M0rL52dUpfI0W4"
+        },
+        {
+          "url": "https://pasqualepillitteri.it/en/news/38774/qwen4-lands-in-transformers-qwen4-27b",
+          "title": "Qwen4 lands in Transformers as the code reveals Qwen4-27B",
+          "publisher": "Pasquale Pillitteri",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-cpCfxX2iO9uIFfiGCO0Mq-VLq_qkis_04IxCOIlx2jZj0irTT5d9F6fBIl0"
         }
       ]
     },
@@ -82,7 +292,7 @@
       "published_at": "2026-12-04T07:10:00Z",
       "related_news_urls": [
         "https://www.cbsnews.com/pittsburgh/news/pittsburgh-could-have-a-december-with-no-measurable-snow-for-the-first-time-on-record/",
-        "https://suaragarut.id/en/el-nino-delays-us-snowfall",
+        "https://cwibc.co.id/en/us-cities-record-first-snowfall-delays",
         "https://www.mensjournal.com/news/4-snowiest-u-s-cities-face-historic-snow-records-as-first-measurable-snow-still-hasnt-arrived"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSstkRynAr1sx_3pW6QkQkgL86IILub19rcJyj9PGJ2YllVIjRv5OTCAvJhMo",
@@ -96,9 +306,9 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSstkRynAr1sx_3pW6QkQkgL86IILub19rcJyj9PGJ2YllVIjRv5OTCAvJhMo"
         },
         {
-          "url": "https://suaragarut.id/en/el-nino-delays-us-snowfall",
-          "title": "El Niño Delays First Measurable Snowfall in US Cities",
-          "publisher": "SuaraGarut.ID",
+          "url": "https://cwibc.co.id/en/us-cities-record-first-snowfall-delays",
+          "title": "More Than 20 US Cities Face Record Delays for First Snowfall",
+          "publisher": "cwibc.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQydNRTERXjb-BXNXgufK1Q67bKxWsn3jU3sA0K2mmAZ4_EEhvHAE-IPj8GxW8"
         },
@@ -143,216 +353,6 @@
           "publisher": "The Daily Beast",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt6o7Ve9_ts3AK37nF9HOIR3uBGJHqVRVge92gGqZDSHeHVyKmlIAUptD4RvY"
-        }
-      ]
-    },
-    {
-      "query": "chris evans",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T06:50:00Z",
-      "related_news_urls": [
-        "https://www.adweek.com/creativity/monopoly-go-turns-scarlett-johansson-and-chris-evans-into-frenemies/",
-        "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
-        "https://www.yahoo.com/entertainment/celebrity/articles/scarlett-johansson-chris-evans-reunite-202509813.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV9huJynGtL9yQQOvIeUirt_7lNL75GL0pq6CVa4pCxXJFOMjsHdm060eRCpw",
-      "image_credit": "ADWEEK",
-      "news": [
-        {
-          "url": "https://www.adweek.com/creativity/monopoly-go-turns-scarlett-johansson-and-chris-evans-into-frenemies/",
-          "title": "Monopoly Go! Turns Scarlett Johansson and Chris Evans Into Frenemies",
-          "publisher": "ADWEEK",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV9huJynGtL9yQQOvIeUirt_7lNL75GL0pq6CVa4pCxXJFOMjsHdm060eRCpw"
-        },
-        {
-          "url": "https://www.pocketgamer.biz/chris-evans-and-scarlett-johansson-reunite-for-new-monopoly-go-campaign/",
-          "title": "Chris Evans and Scarlett Johansson reunite for new Monopoly Go! campaign",
-          "publisher": "PocketGamer.biz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmfN8XI77ZxdkwoclgbZzuZssxKURqTzDkfriPz_uRQZMxCYbc2-hXUvqZKyg"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/scarlett-johansson-chris-evans-reunite-202509813.html",
-          "title": "Scarlett Johansson & Chris Evans Reunite for New Project Ahead of Avengers: Doomsday, Watch Video",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1g2HLEI7MuIOD8OtcHGZqT209y9wkHiyZf9Yv4aEAKAgCJcOGl9DMogpHcq8"
-        }
-      ]
-    },
-    {
-      "query": "black panther",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T06:50:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/",
-        "https://movieweb.com/i-am-the-river-scarlett-johansson-movie/",
-        "https://www.yahoo.com/entertainment/movies/articles/black-panther-actor-david-jonsson-014432714.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa2iatjfRIIzNf5uzZBNnEl7X-_8aNUjFTam3z9CCn0yCmC71JZhUlvHSE3Iw",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/",
-          "title": "David Jonsson And Paul Dano To Star In Psychological Horror Pic ‘I Am The River’; Jonsson To Also Produce",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa2iatjfRIIzNf5uzZBNnEl7X-_8aNUjFTam3z9CCn0yCmC71JZhUlvHSE3Iw"
-        },
-        {
-          "url": "https://movieweb.com/i-am-the-river-scarlett-johansson-movie/",
-          "title": "Scarlett Johansson Officially Sets Up (Very) R-Rated Adaptation of Acclaimed Military Thriller",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuA9eUCCAtDd5cKAg_CQJOjdkI7d_gFPdDckCG6OZn7SDx-dzSNSfHnZ2Klyo"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/black-panther-actor-david-jonsson-014432714.html",
-          "title": "New ‘Black Panther’ Actor David Jonsson Finds Next Movie Role, Will Star In New Horror Film with Paul Dano",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNj7yCSGw_gDEUMYUG0Nty0guUtajhFTni7rQdVkXb4krus3kRurmiJW7pS6o"
-        }
-      ]
-    },
-    {
-      "query": "salli newman",
-      "approx_searches": "100+",
-      "published_at": "2026-12-04T06:50:00Z",
-      "related_news_urls": [
-        "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
-        "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead",
-        "https://www.facebook.com/deadline/posts/salli-newman-was-a-vice-president-of-lionsgate-producer-of-the-hunting-wives-she/1505322734801395/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/hunting-wives-dedicates-season-2-finale-late-salli-newman-12277135",
-          "title": "‘The Hunting Wives’ Dedicates Season 2 Finale Episode to Salli Newman",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZdVkbtPWC0eT3dEXNuYX6nIyO_Dp7schpOtfaK-hDHHxPCcVRnW1W5PDRew"
-        },
-        {
-          "url": "https://www.express.co.uk/celebrity-news/2270065/netflix-hunting-wives-salli-newman-dead",
-          "title": "Netflix star dies mid-shoot as show pays devastating tribute",
-          "publisher": "Daily Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwNo5WD49sxTc4AxLP1crFUAIEdRr6BXSzEEZB1lFKnTnEcQ2QKzYBJy1j1yA"
-        },
-        {
-          "url": "https://www.facebook.com/deadline/posts/salli-newman-was-a-vice-president-of-lionsgate-producer-of-the-hunting-wives-she/1505322734801395/",
-          "title": "Salli Newman was a vice president of Lionsgate, producer of The Hunting Wives. She died of a heart attack on December 8, 2025. Read more below.",
-          "publisher": "Facebook",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbdLsFVK610AioXqi-miyhxGcHp3J03h0Q_omuLeHum4PlnYbh_d3ye8XU6VQ"
-        }
-      ]
-    },
-    {
-      "query": "dispatch season 2",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-04T06:00:00Z",
-      "related_news_urls": [
-        "https://digg.com/gaming/lg4kiz2g",
-        "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
-        "https://twaslnews1.twaslnews.com/8806537/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj1C_L9Rj5HH77DtTyOswv0gXy7Qh1o-CCEpBa__1F9c5BCha-uJqYg-V0zhE",
-      "image_credit": "Digg",
-      "news": [
-        {
-          "url": "https://digg.com/gaming/lg4kiz2g",
-          "title": "AdHoc Studio announces Dispatch Season 2, and the script gets top billing",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj1C_L9Rj5HH77DtTyOswv0gXy7Qh1o-CCEpBa__1F9c5BCha-uJqYg-V0zhE"
-        },
-        {
-          "url": "https://www.gematsu.com/2026/12/dispatch-season-2-announced",
-          "title": "Dispatch Season 2 announced",
-          "publisher": "Gematsu",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCPcddsANCMgYS6lURs7H0sxJmDVMsFh8iA7apcI6jq6Z_GtDhaiLeeiwFwS4"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/8806537/",
-          "title": "Dispatch Season 2: Aaron Paul says it is in development",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr9nTguHwNTTq90EiuZrTezpl6vBFvMdgYRz2Iru5sXOQiouKPy6yLuvaDrds"
-        }
-      ]
-    },
-    {
-      "query": "cryptography",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-04T06:00:00Z",
-      "related_news_urls": [
-        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-        "https://finance.yahoo.com/technology/ai/articles/01-quantum-says-quantum-safe-045800244.html",
-        "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk",
-      "image_credit": "National Security Agency (NSA) (.gov)",
-      "news": [
-        {
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
-          "publisher": "National Security Agency (NSA) (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKuWoDqADyZVNM9xU28VMhg_qYf34GFD2pDI6dFV3wmfOlYm161_qddS0lLqk"
-        },
-        {
-          "url": "https://finance.yahoo.com/technology/ai/articles/01-quantum-says-quantum-safe-045800244.html",
-          "title": "01 Quantum Says Its Quantum-Safe Products Are Ready as NSA Urges Faster Encryption Upgrades",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
-          "title": "U.S. Agencies and Tech Giants Urge Cybersecurity Upgrades as A.I. Concerns Grow",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIK-rqGYi-GRgfCqjVzO0-rK8x4tjNX4QK5Q6vpSluRn9dSP5dePnyQoxLH8"
-        }
-      ]
-    },
-    {
-      "query": "paris hilton",
-      "approx_searches": "200+",
-      "published_at": "2026-12-04T06:00:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796",
-        "https://www.realtor.com/news/celebrity-real-estate/paris-hilton-turning-los-angeles-home-into-hotel/",
-        "https://nypost.com/2026/12/03/health/paris-hilton-has-over-1-million-worth-of-wellness-tech-in-her-basement/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3JYjmlgw2O4QmGGNGAxZ-T7b7mmGaGf60pgaruQnqK9-TfF2y6Epwn5pRpHs",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/style/fashion/paris-hilton-hotel-company-human-in-kind-edf29796",
-          "title": "Paris Hilton’s Next Act: Building Her Own Hotel Empire",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3JYjmlgw2O4QmGGNGAxZ-T7b7mmGaGf60pgaruQnqK9-TfF2y6Epwn5pRpHs"
-        },
-        {
-          "url": "https://www.realtor.com/news/celebrity-real-estate/paris-hilton-turning-los-angeles-home-into-hotel/",
-          "title": "Paris Hilton Is Turning Her L.A. Mansion Into a Testing Ground for a Hotel Empire",
-          "publisher": "Realtor.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt4PJTzs8sbovFwpGjm1RXEV8yub5NC1lr5c-UKP6fsrwZoefkMJ2QiCZuLH8"
-        },
-        {
-          "url": "https://nypost.com/2026/12/03/health/paris-hilton-has-over-1-million-worth-of-wellness-tech-in-her-basement/",
-          "title": "Paris Hilton has over $1 million worth of wellness tech in her basement",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV0NKDSmoJX7eM99Eomd6az0HBg46O9gY-KsPA8LyO9gnsvxPAjJF6eW1Wqr4"
         }
       ]
     }
