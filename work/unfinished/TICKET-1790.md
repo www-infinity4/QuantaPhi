@@ -69,3 +69,25 @@ next_action: "Inspect latest exact-head Developer source and Android CI; repair 
 - [ ] Verify actual moderation/publishing in an authorized non-production or controlled environment
 
 No checkout, wallet mutation, public auto-publish, provider login or new payout privilege was added.
+
+## November 7 follow-up: one-URL Quick Card creator
+- Existing original Developer carousel was merged through PRs #1791 and #1805. Its live Android/edge behavior remains separately gated.
+- Owner wants a visitor to enter `www.bubbleyum.com` and create a card without completing multiple required descriptions. Reuse original moderated `/api/quick-cards` publisher, not a pretend form or unauthorized provider sign-in.
+- Branch `fix/one-link-quick-card-builder-1790-20261107` stages one visible website textbox, optional advanced editor, input normalization, source-only publisher defaults and explicitly honest failure states.
+- Initial new helper tests were observed red with missing module and green after implementation (4/4 local). GitHub workflow updates request Android Chromium tests and original Developer regression.
+- No AI remote page crawler, media-rights reviewer, live product inventory, or verified brand/content inference was added. Those are independent requirements; the default card is an honest source-link card pending richer enrichment and moderation.
+- **Release status:** source committed to branch; CI, review, merge, site deployment, publisher D1 readback and live Android are **not verified**.
+- **Next action:** open PR on existing #1790, check exact-head CI and independent review, then only eligible merge/deploy with separate readback.
+
+## December 3 — PR #1809 integration repair
+- **Branch / inputs:** `fix/one-link-quick-card-builder-1790-20261107`, previous head `4d08d27c449cf489f62348a3e877278f184a95b4`, main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66`; integration commit is the commit containing this checkpoint.
+- **State / dot:** source testing; 🔵 pending exact-head CI and independent review. No executor lease claimed.
+- **Progress estimate:** 2/7 milestones (29%) for this follow-up: source integration and focused local tests completed; exact-head CI, independent review, PR merge, deployment, and live Android/D1 acceptance remain. This is not a completion estimate for the separate Developer Library work above.
+- **Sessions:** 4 documented sessions for this ticket; remaining estimate unknown.
+- **Tests:** 50 combined publisher/Developer source tests and 14 source-placement tests passed locally; 17 Developer/one-link/preview Chromium fixture tests passed, including 320/360/393px Developer checks and fresh-source image permission regression. Publisher and Developer checks on the previous PR head passed, not evidence for the integration head.
+- **Blockers:** exact-head CI and independent review outstanding; local live health/asset readback could not resolve `quantaphi.org`. No deployment, live Android or D1 acceptance verified.
+- **Next action:** inspect exact-head publisher, Developer and site-wide CI on PR #1809 and obtain independent review before any merge decision.
+- **Integration receipt:** merge commit `85589a61e92cb0e8b12dd96f110536e66794d0bc` has parents `4d08d27c449cf489f62348a3e877278f184a95b4` and `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66`; this merges main into the PR branch, not the PR into main. Its publisher, Developer and interactive-card workflows returned `action_required`, not passing CI.
+- **Independent review:** identified bare-domain search suggestions, invalid controls hidden in closed details and HTTPS port compatibility. Follow-up source repairs and regression tests are in the commit containing this update; independent re-review remains outstanding.
+- **Follow-up local tests:** 64/64 source tests passed. Developer/one-link/preview Chromium: 18/19 passed; the GitHub artwork visibility check failed after its external image could not load (the earlier integration run passed 17/17). Site-wide Chromium at integration commit `85589a6`: 82/86 passed; four checks involving external Google, Framework, Starrett and GUESS imagery failed in this environment. No live acceptance is inferred.
+- **Security evidence:** secret scan found no secrets in the feature files. CodeQL reported a missing-permissions alert in unchanged main workflow `.github/workflows/phi-image-quality.yml` and timed out before all languages finished; security review is not complete.

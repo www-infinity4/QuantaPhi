@@ -1,3 +1,4 @@
+import {buildWebsiteCardDraft,normalizeWebsiteInput} from '/quick-card-one-link.mjs';
 import {shareQuickCard} from '/quick-card-share.js?v=3';
 import {openQuickCardPreview} from '/quick-card-preview.mjs';
 import {freshApprovedCreatives,freshBrokerCreative} from '/quanta-context-placement.mjs?v=20261110-1';
@@ -9,8 +10,8 @@ const websiteInput=form.elements.namedItem('website'),searchInput=form.elements.
 // Explicit prefill from the wiring study; never publish on navigation.
 try {
  const from=new URLSearchParams(location.search),raw=from.get('website'),text=from.get('title');
- const site=raw&&new URL(raw);
- if(site?.protocol==='https:'&&!site.username&&!site.password&&!site.port&&/^[a-z0-9.-]+$/i.test(site.hostname)){
+ const site=raw&&new URL(normalizeWebsiteInput(raw));
+ if(site?.protocol==='https:'&&!site.username&&!site.password&&/^[a-z0-9.-]+$/i.test(site.hostname)){
   websiteInput.value=site.href;
   if(text)form.elements.namedItem('title').value=text.slice(0,85);
   form.elements.namedItem('description').value='Explore the original '+(text||site.hostname)+' website, using its authorized actions and source links.';
@@ -20,7 +21,7 @@ try {
 function suggestSearch(){
  if(kind.value!=='search'||searchInput.value.trim())return;
  try{
-  const url=new URL(websiteInput.value),host=url.hostname.toLowerCase();
+  const url=new URL(normalizeWebsiteInput(websiteInput.value)),host=url.hostname.toLowerCase();
   const known={
    'www.google.com':'/search?q={query}',
    'google.com':'/search?q={query}',
@@ -77,6 +78,7 @@ function renderFresh(items){
    freshStatus.textContent=rightsCheckbox?.checked?
     'Source selected with rights confirmation. Check the image license and offer validity before publishing.':
     'Source selected. Image was NOT copied: confirm image reuse permission before adding a photograph.';
+   imageField.closest('details').open=true;
    imageField.focus();
   });
   info.append(link,use);panel.append(photo,info);freshList.append(panel);
@@ -120,13 +122,18 @@ async function loadCurrentFresh({includeAdPhi=false}={}){
 freshRefresh?.addEventListener('click',()=>void loadCurrentFresh({includeAdPhi:true}));
 if(freshHost)void loadCurrentFresh();
 const button=document.getElementById('qcpPublish');
+form.addEventListener('invalid',event=>{
+ const details=event.target.closest('details.qcp-advanced');
+ if(details)details.open=true;
+},true);
 form.addEventListener('submit',async event=>{
  event.preventDefault();button.disabled=true;result.replaceChildren();button.textContent='Publishing…';
- const body=Object.fromEntries(new FormData(form).entries());
- // Source-derived images require explicit rights confirmation before upload.
- if(chosenSource&&!rightsCheckbox?.checked&&body.image===chosenSource.image)body.image='';
-
+ let body;
  try{
+  body=buildWebsiteCardDraft(Object.fromEntries(new FormData(form).entries()));
+  // Source-derived images require explicit rights confirmation before upload.
+  if(chosenSource&&!rightsCheckbox?.checked&&body.image===chosenSource.image)body.image='';
+  websiteInput.value=body.website;
   const response=await fetch('/api/quick-cards',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
   const value=await response.json();
   if(!response.ok||!value.ok)throw new Error(value.error||'Publishing was not confirmed.');
@@ -143,5 +150,5 @@ form.addEventListener('submit',async event=>{
   publishedShare.addEventListener('click',()=>void shareQuickCard({url:value.cardUrl,title:body.title+' · QuantaPhi Quick Card',image:body.image||'',description:body.description||'',status:message}));
   row.append(previewButton,publishedShare,link,copy);result.append(message,field,row);
  }catch(error){const p=document.createElement('p');p.textContent=error.message||'Could not publish your card.';result.append(p);}
- finally{button.disabled=false;button.textContent='Publish shareable card';}
+ finally{button.disabled=false;button.textContent='Build my Quick Card';}
 });
