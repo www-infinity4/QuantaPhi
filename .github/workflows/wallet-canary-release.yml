@@ -7,6 +7,11 @@ on:
       - '.github/workflows/wallet-canary-release.yml'
       - '.github/workflows/brain-clock-stage-verified.yml'
       - '.github/workflows/deploy-bubbles-semantic-tools.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/wallet/**'
+      - '.github/workflows/wallet-canary-release.yml'
   workflow_dispatch:
     inputs:
       action:
@@ -67,7 +72,7 @@ jobs:
         run: python3 tools/wallet/canary_release.py
 
   settlement:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.confirmation == 'APPROVE' && (inputs.action == 'SETTLEMENT_PREFLIGHT' || inputs.action == 'SETTLEMENT_ACTIVATE')
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.confirmation == 'APPROVE' && (inputs.action == 'SETTLEMENT_PREFLIGHT' || inputs.action == 'SETTLEMENT_ACTIVATE')))
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -87,6 +92,6 @@ jobs:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ACCOUNT: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           GH_TOKEN: ${{ github.token }}
-          SETTLEMENT_ACTION: ${{ inputs.action == 'SETTLEMENT_ACTIVATE' && 'ACTIVATE' || 'PREFLIGHT' }}
+          SETTLEMENT_ACTION: ${{ github.event_name == 'workflow_dispatch' && inputs.action == 'SETTLEMENT_ACTIVATE' && 'ACTIVATE' || 'PREFLIGHT' }}
           SETTLEMENT_EXCLUSIVITY: ${{ inputs.external_writers_paused }}
         run: python3 tools/wallet/settlement_release.py
