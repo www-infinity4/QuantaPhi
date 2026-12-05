@@ -755,7 +755,7 @@ async function execute(request,env,body){
  // The model may choose one read-only registered tool, but never chooses a
  // repository writer, phone action, permission grant or arbitrary URL.
  // Deterministic requests above still take the fastest direct route.
- if(body.mcp===true&&tool==='oracle.chat'&&shouldSelectReadTool(question)&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)){
+ if(body.mcp===true&&tool==='oracle.chat'&&shouldSelectReadTool(question)&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)&&!historicalCartRecall(question)){
   const found=await selectMcpTool(env,question,command=>runMcpRead(request,env,command,question),
    {location:body.location||body.context?.location||''});
   if(found&&found.receipt?.tool){
@@ -827,6 +827,21 @@ async function runChatModel(env,model,options){
    return {...fallback,verifiedModel:fallbackModel};
   }
  }
+}
+// Historical owner project recall is a conversation about known project
+// context, not a request for a random web search. It does NOT read private data.
+// Explicit public web search, exact GitHub files or URLs still use their tools.
+export function historicalCartRecall(text){
+ const q=String(text||'').slice(0,2500);
+ const historical=/\b(?:our|my|old|older|original|previous|historical|legacy)\b/i.test(q);
+ const specific=/\b(?:mongoose\.os|c13b0|cardci)\b/i.test(q)&&/\b(?:carts?|scripts?|python|mongoose)\b/i.test(q);
+ const explicitLookup=/\b(?:search|google|browse|look\s+up|find\s+online|latest\s+(?:information|updates)|weather|forecast|temperature|rain|snow|wind|humid|chilly|cold|hot|coat|jacket|umbrella|outside|outdoors|news|headlines|resonan\w*|inductance|capacitance|henr(?:y|ies)|farads?|oscillat\w*|organic\s+comput\w*|benchmark|mcp\s+tools?)\b/i.test(q)||
+  /\b(?:find|fetch|retrieve|check|verify|cite|provide|show|consult|locate|get|read|inspect|access)\b.{0,100}\b(?:current|latest|recent|online|public|web|sources?|documentation|docs|citations?)\b/i.test(q)||
+  /\b(?:current|latest|recent|online|public|web)\b.{0,60}\b(?:sources?|documentation|docs|citations?)\b/i.test(q)||
+  (/\b(?:sources?|documentation|docs|citations?)\b/i.test(q)&&/\b(?:today|now|current|latest|recent|online|public|web)\b/i.test(q))||
+  /\b(?:what|which)\s+(?:(?:current|latest|recent|online|public)\s+)?(?:sources|citations)\b/i.test(q);
+ const exactSource=/https?:\/\/|(?:^|\s)[a-z0-9_.-]+\/[a-z0-9_.-]+\/(?:blob|tree)\//i.test(q);
+ return historical&&specific&&!explicitLookup&&!exactSource;
 }
 export function legacyCartContextFor(text){
  const q=String(text||'').toLowerCase().slice(0,2500);
@@ -983,7 +998,3 @@ export default {async fetch(request,env,ctx){
  }catch{/* A wallet outage must not erase a completed source/tool result. */}
  return result;
 }};
-
-
-
-
