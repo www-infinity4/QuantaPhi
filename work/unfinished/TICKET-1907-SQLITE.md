@@ -1,5 +1,57 @@
 # #1907 · Local Brain execution persistence
 
+## Local-first transport verification continuation — 2026-12-05 21:35 UTC
+
+Continues #1907 / #2174 under the owner's local-first recovery assignment.
+Source baseline `4783a6b5b47ddeac995d2e6030558624d4d0eafa`, isolated branch
+`fix/1907-local-first-transport-20261205`. No production Brain lease was obtained;
+lease/fence/task-session identity/expiry remain null. One additional documented
+verification session; overall completion and remaining session count are unknown.
+
+The original 0/10 result from run `47464301403` is historical attempt 1.
+Attempt 2, job `145506228286` at 02:21 UTC, returned genuine answers through
+the signed transport and reported **5/10** accepted conversations. Its failed
+criteria were multi-repository inspection, combined weather/news, two-town
+weather, follow-up town retention, sourced research and commit reading. A model
+answer without complete tool evidence was correctly not counted as completed.
+
+The coordinator independently read back the current production native-storage
+release: browser version `0bdd0648`, deployment `0a43768f`, source annotation
+`a57669360930b4c5d1c5180588b955bbabda588b`,
+`SIGNED_ASSIST_STORAGE=consent-sqlite-v1`, with the existing TOOLS, BRAIN,
+CONSENT and BRIDGE_DB identities retained. Tools production version
+`67f45a5e-3237-42cd-9f93-083d5ae53fa2` contains the later #2241 repair.
+Version/deployment prefixes here are prefixes supplied by the coordinator,
+not fabricated full identifiers; retain its full release receipt separately.
+
+One authorized rerun of **only** the existing failed conversation job exercised
+this changed production, not the unchanged pre-repair deployment. Attempt 3,
+job [`145836802009`](https://github.com/www-infinity4/Moltnook/actions/runs/47464301403/job/145836802009),
+failed at 21:35:18 UTC with fixed diagnostic
+`BUBBLES_CHAT_QA_FATAL signed_status_http_429_` during the initial signed status
+request, before submitting any conversation. Thus **zero conversations were
+attempted in this run**, and 10/10 live acceptance is unverified. The harness
+created no artifact because admission failed before its result-file write.
+The HTTP status alone does not establish the account-cap cause or a native
+storage/inference failure. No repeated retries, grant renewal, credential reset,
+paid fallback, remote storage mutation or wallet operation followed.
+
+Current-source offline tests passed **67/67** on Node `v24.22.3` using
+`node --test test/bubbles-server-assist.test.mjs test/bubbles-runner-bridge.test.mjs test/bubbles-chatgpt-bridge.test.mjs test/bubbles-transport-diagnostics.test.mjs test/bubbles-signed-assist-storage.test.mjs test/bubbles-consent-signed-storage.test.mjs`.
+These include actual consent-class/SQLite persistence, replay and restart,
+cross-run/grant denial, concurrent claims and ambiguous-write fencing; fixture
+model replies are not genuine production acceptance. No runtime source patch
+was invented where the current transport regression already passes.
+
+State: 🔵 blocked at live admission; scoped source/storage repair exists and
+production acceptance remains incomplete. Next executable action: use the
+existing private Cloudflare invocation/request analytics to classify the
+21:35:18 signed status HTTP 429 without exposing request authorization; after
+verified recovery, run the single signed conversation job once and inspect all
+ten actual assist/result receipts. Owner-only Watson execution, a real existing
+ticket model/edit/test/PR cycle and physical Android acceptance each require
+their own authenticated receipts. Do not infer them from this public route.
+
 ## Signed transport continuation — 2026-12-05 UTC
 
 Owner assignment: BUBBLES TRANSPORT REPAIR; local Termux Brain is already restored
