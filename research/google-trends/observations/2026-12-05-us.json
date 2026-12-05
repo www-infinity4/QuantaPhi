@@ -3,330 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T13:31:00.939923Z",
+  "checked_at": "2026-12-05T14:01:17.543323Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "marco palestra",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T13:10:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
-    },
-    {
-      "query": "mark harmon",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T13:10:00Z",
+      "query": "man u",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T13:40:00Z",
       "related_news_urls": [
-        "https://people.com/see-mark-harmon-wife-pam-dawber-photos-12319184",
-        "https://www.imdb.com/news/ni66140168/?ref_=nwc_art_perm",
-        "https://www.tvline.com/2332354/tom-selleck-mark-harmon-western-tv-movie-crossfire-trail/"
+        "https://www.bbc.com/sport/football/articles/cqn0de2xn63wo",
+        "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
+        "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWv8IbQLekJyotPPiv8m50w3aEIg-040HInxo_y8rMxJ-_BglgASZAxiTy88",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/see-mark-harmon-wife-pam-dawber-photos-12319184",
-          "title": "9 Times Mark Harmon and Wife Pam Dawber Put Their Decades-Long Love on Display",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWv8IbQLekJyotPPiv8m50w3aEIg-040HInxo_y8rMxJ-_BglgASZAxiTy88"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66140168/?ref_=nwc_art_perm",
-          "title": "Tom Selleck And Mark Harmon Starred In This Forgotten Western TV Movie",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8J0qhtRqm8nDpZDRNBV_xDzXWlMrmnTcXe5_qRBC0P0V6ybeOBYoqa6Lzvls"
-        },
-        {
-          "url": "https://www.tvline.com/2332354/tom-selleck-mark-harmon-western-tv-movie-crossfire-trail/",
-          "title": "Tom Selleck And Mark Harmon Starred In This Forgotten Western TV Movie",
-          "publisher": "TVLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaqUFmz27-uvwHqvr_POOP2F_5Xe36dWzKjhL8a3luL6x1yk9xEk7qeHuNIfA"
-        }
-      ]
-    },
-    {
-      "query": "what college football games are on today",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T13:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-        "https://www.cbssports.com/betting/news/college-football-odds-picks-miami-georgia-part-of-three-leg-parlay-for-saturdays-conference-title-games/",
-        "https://sports.yahoo.com/college-football/article/what-to-watch-with-cfp-spots-on-the-line-its-time-for-the-last-acc-big-12-big-ten-and-sec-title-games-141611232.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdvwH5fUaAef-dIM-2WuMasUZ9H-E0eFtu81uS5lVw13H-G2Vr7Jk0vHN9FDQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-          "title": "Connelly: Breaking down all 10 conference championship games",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdvwH5fUaAef-dIM-2WuMasUZ9H-E0eFtu81uS5lVw13H-G2Vr7Jk0vHN9FDQ"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/college-football-odds-picks-miami-georgia-part-of-three-leg-parlay-for-saturdays-conference-title-games/",
-          "title": "College football odds, picks: Miami, Georgia part of three-leg parlay for Saturday's conference title games",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKRWRzO7T7PPtLgOaS-i-23pOOKvfcpmsXvWfm8C9fvBMVXnSOO2AeWn8QLqM"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/article/what-to-watch-with-cfp-spots-on-the-line-its-time-for-the-last-acc-big-12-big-ten-and-sec-title-games-141611232.html",
-          "title": "What to watch: With CFP spots on the line, it's time for the last ACC, Big 12, Big Ten and SEC title games",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9iQjhWP4JF4FXlTk5szqmY0XXySfszriKvt9cj8G0m8_7r4qsYn0j4BHB6Ag"
-        }
-      ]
-    },
-    {
-      "query": "liga inglesa",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T13:10:00Z",
-      "related_news_urls": [
-        "https://as.com/futbol/internacional/chelsea-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
-        "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-chelsea-y-el-liverpool-5-12-2026",
-        "https://www.mundodeportivo.com/futbol/premier-league/20261204/1004259208/me-hubiese-gustado-xabi-alonso-iraola-sido-decision-correcta.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpiXJFcmkCUVxtvBCGQieXKSD9cfbG229NDyCKyBtIF4gmvrIBskKF_z03oOU",
-      "image_credit": "Diario AS",
-      "news": [
-        {
-          "url": "https://as.com/futbol/internacional/chelsea-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
-          "title": "Chelsea - Liverpool, en directo: Premier League, en vivo hoy",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpiXJFcmkCUVxtvBCGQieXKSD9cfbG229NDyCKyBtIF4gmvrIBskKF_z03oOU"
-        },
-        {
-          "url": "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-chelsea-y-el-liverpool-5-12-2026",
-          "title": "Las posibles alineaciones titulares del partido entre el Chelsea y el Liverpool",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHxzmm63Khi4mVuZhEAewozVtCGQuSSTjrcww50OfrgYjz3UFIQ0L6Yjk4mJ4"
-        },
-        {
-          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261204/1004259208/me-hubiese-gustado-xabi-alonso-iraola-sido-decision-correcta.html",
-          "title": "“Me hubiese gustado Xabi Alonso, pero Iraola ha sido la decisión correcta”",
-          "publisher": "Mundo Deportivo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGaTOjchJewzl_lpVgpoStZZEkx14vhZUZ-G4MJi6Cjikuf0EIf55KyTKOJN8"
-        }
-      ]
-    },
-    {
-      "query": "bbc football",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T13:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/articles/c6742vpgy2jno",
-        "https://www.bbc.com/sport/football/articles/cmvg237j05l9o",
-        "https://www.bbc.co.uk/sport/football/articles/cq782e9rerm4o"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR4EAjV4T_9Ki8ed0pX0Rn72heetsC049fBo118Ge9NQheeXY5K3NStuNeT4c",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCTDUTcX8PbrSFNJZRAXIVzSIwyRIBxthbCqpJGSiRMHGRV97FU-pe-8kG0rU",
       "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/articles/c6742vpgy2jno",
-          "title": "Brainteaser No 107: Will you get today's answer?",
+          "url": "https://www.bbc.com/sport/football/articles/cqn0de2xn63wo",
+          "title": "Man Utd fans group tries to block team from leaving training ground",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR4EAjV4T_9Ki8ed0pX0Rn72heetsC049fBo118Ge9NQheeXY5K3NStuNeT4c"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCTDUTcX8PbrSFNJZRAXIVzSIwyRIBxthbCqpJGSiRMHGRV97FU-pe-8kG0rU"
         },
         {
-          "url": "https://www.bbc.com/sport/football/articles/cmvg237j05l9o",
-          "title": "Brainteaser No 100: Will you get today's answer?",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR4EAjV4T_9Ki8ed0pX0Rn72heetsC049fBo118Ge9NQheeXY5K3NStuNeT4c"
-        },
-        {
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq782e9rerm4o",
-          "title": "Brainteaser No 106: Will you get today's answer?",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjzwW1ftAjzLKE_RwViIyCNtpR084BWPMtC_VIBWANKJoaaiOuYJ6qHKbnzxs"
-        }
-      ]
-    },
-    {
-      "query": "abu dhabi grand prix",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T13:10:00Z",
-      "related_news_urls": [
-        "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
-        "https://www.theguardian.com/sport/live/2026/dec/05/f1-season-finale-abu-dhabi-grand-prix-qualifying-updates-live",
-        "https://www.espn.com/f1/story/_/id/50673272/lando-norris-final-practice-abu-dhabi-grand-prix-formula-1"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa7VyHIARTURA0Y5smnX5CnEmvqUcqsolVUjrqlA2x69HTWTtKkModzlqU7ow",
-      "image_credit": "Formula 1",
-      "news": [
-        {
-          "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
-          "title": "Norris beats Russell and Piastri in Abu Dhabi FP3",
-          "publisher": "Formula 1",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa7VyHIARTURA0Y5smnX5CnEmvqUcqsolVUjrqlA2x69HTWTtKkModzlqU7ow"
-        },
-        {
-          "url": "https://www.theguardian.com/sport/live/2026/dec/05/f1-season-finale-abu-dhabi-grand-prix-qualifying-updates-live",
-          "title": "F1 season finale: Abu Dhabi Grand Prix qualifying updates – live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiVloFyEIZ1al7QhFkN-u8n6eT8j4goCnV8HA-27rtEMx-DTJH0yJwBO1r6_I"
-        },
-        {
-          "url": "https://www.espn.com/f1/story/_/id/50673272/lando-norris-final-practice-abu-dhabi-grand-prix-formula-1",
-          "title": "Lando Norris quickest in final practice ahead of George Russell at Abu Dhabi GP",
+          "url": "https://www.espn.com/soccer/story/_/id/50691496/man-united-carrington-protest-coventry-premier-league",
+          "title": "Man United fans protest in apparent attempt to disrupt Coventry clash - sources",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3uQwtP32NI60U0yg_rwhD2sYMEu-5z1YCOp-aueDMgotzIPxFKFzNx-hsHVs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYFnK8D-iEwkkzBgi3sn75f4gkGaBTGOcsZ8N-H6tAtKn_nOKyt9hClN5Xc8I"
+        },
+        {
+          "url": "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest",
+          "title": "Manchester United players blocked from leaving training ground before game",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcJFNKkMtEMjjDJ5QoEcJjYkxKAd5fn30u-JmJOZ86ePp3cf9kw0fZ5Qs2Eno"
         }
       ]
     },
     {
-      "query": "uk basketball schedule",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T13:10:00Z",
+      "query": "blaise metreweli",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T13:40:00Z",
       "related_news_urls": [
-        "https://ukathletics.com/news/2026/12/04/top-seeded-kentucky-sweeps-washington-to-book-sweet-16-ticket/",
-        "https://www.kentucky.com/sports/college/kentucky-sports/article318400315.html",
-        "https://www.seattletimes.com/sports/uw-huskies/washington-huskies-swept-by-kentucky-in-ncaa-volleyball-tournament/"
+        "https://www.bbc.com/news/articles/c63rgz4d957qo",
+        "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+        "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCxmr53Oe59CHKodvKk3quf-Jdi999GMWMxYjOH7N2POzyZLyQ5U0RX4bmLQw",
-      "image_credit": "UKAthletics",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlr8PjFSR0oldHhIYYUi2PYUTiKgSKELODozkcxt7qZCogBcQlWw3aqkMr4Bs",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://ukathletics.com/news/2026/12/04/top-seeded-kentucky-sweeps-washington-to-book-sweet-16-ticket/",
-          "title": "Top-Seeded Kentucky Sweeps Washington to Book Sweet 16 Ticket",
-          "publisher": "UKAthletics",
+          "url": "https://www.bbc.com/news/articles/c63rgz4d957qo",
+          "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCxmr53Oe59CHKodvKk3quf-Jdi999GMWMxYjOH7N2POzyZLyQ5U0RX4bmLQw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlr8PjFSR0oldHhIYYUi2PYUTiKgSKELODozkcxt7qZCogBcQlWw3aqkMr4Bs"
         },
         {
-          "url": "https://www.kentucky.com/sports/college/kentucky-sports/article318400315.html",
-          "title": "UK volleyball advances to NCAA Tournament Sweet 16 with sweep of Washington",
-          "publisher": "Lexington Herald Leader",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+          "title": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-21SHDTkJGT3g-DUrx6yXTmIpTW6fXwQUhW7TFpSGleGgbb8nQI5omzCaHqo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnjrATRA9hBCCYINLa-GMxl9H5TlIgiozsEqG5SKkmm-U1JqqjU9MJkSPYdfc"
         },
         {
-          "url": "https://www.seattletimes.com/sports/uw-huskies/washington-huskies-swept-by-kentucky-in-ncaa-volleyball-tournament/",
-          "title": "UW volleyball's season ends with NCAA tournament loss to Kentucky",
-          "publisher": "The Seattle Times",
+          "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+          "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEo7qc0cUQgk8ufI_XUyf9l4-_x5qe-b3lj_wNEa5AbRGjYBOMDZepdHT7i0E"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXesfgPRyaAaPhXIb_7yLy34wSunZnDV2ErA7kUDxjqGNaD07x7CME4lCfYrU"
         }
       ]
     },
     {
-      "query": "sec championship 2026",
+      "query": "monza vs como",
       "approx_searches": "500+",
-      "published_at": "2026-12-05T13:00:00Z",
+      "published_at": "2026-12-05T13:30:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/college-football/news/money-conference-championship-games-killing/",
-        "https://sports.yahoo.com/college-football/articles/watch-no-1-georgia-vs-130000759.html",
-        "https://www.axios.com/2026/12/05/college-football-conference-championship-playoffs"
+        "https://espndeportes.espn.com/futbol/italia/nota/_/id/17595501/monza-vs-como-serie-a-fecha-14-italia-equipo-fecha-hora-y-tv-en-vivo",
+        "https://www.tufutbolero.com/novedades/monza-como-juric-apuesta-por-varela-y-robinson-en-ataque-f6d0fa",
+        "https://hsbnoticias.com/noticias/nico-paz-y-su-previa-de-partido-contra-monza"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLOAaKpo_J2UlSiNv2ZJbUuS1Z7ESOs4fFXaYWD_o_5uMMXS2di5VMX46vwro",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgo6tvThKRiTMCIUs3gMXB8dVEY5k65p_KA54nC9l-1DBdHuyoSJsUI0gFlU0",
+      "image_credit": "ESPN Deportes",
       "news": [
         {
-          "url": "https://www.cbssports.com/college-football/news/money-conference-championship-games-killing/",
-          "title": "Money once gave birth to conference championship games -- now, it's killing them",
+          "url": "https://espndeportes.espn.com/futbol/italia/nota/_/id/17595501/monza-vs-como-serie-a-fecha-14-italia-equipo-fecha-hora-y-tv-en-vivo",
+          "title": "Cuándo juegan Monza vs. Como por la Serie A: equipo, fecha, hora y TV en vivo",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgo6tvThKRiTMCIUs3gMXB8dVEY5k65p_KA54nC9l-1DBdHuyoSJsUI0gFlU0"
+        },
+        {
+          "url": "https://www.tufutbolero.com/novedades/monza-como-juric-apuesta-por-varela-y-robinson-en-ataque-f6d0fa",
+          "title": "Monza-Como: Juric apuesta por Varela y Robinson en ataque",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRESiuRNpkZs0KstA2fcoA4YOfrQF9mk_ButOD6DnfLQrhh86yHOT1YeHam_rw"
+        },
+        {
+          "url": "https://hsbnoticias.com/noticias/nico-paz-y-su-previa-de-partido-contra-monza",
+          "title": "Nico Paz y su previa de partido contra Monza",
+          "publisher": "HSB Noticias",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB_g1PGUoU1YtYsVEEcqU021pepHI20818pcVusJC_5g_U3UhGIal3ekGq_SY"
+        }
+      ]
+    },
+    {
+      "query": "twitch",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T13:30:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/digital/news/twitch-new-ceo-stephen-gillett-1236964896/",
+        "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
+        "https://www.reuters.com/legal/transactional/twitch-names-discord-chairman-stephen-gillett-ceo-2026-12-03/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOETwgQp3He9oU6b4PA8ZGGZjXHTv9Z1LN0FTjo4pQOdtAgFH2QYa8d3a39HM",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/digital/news/twitch-new-ceo-stephen-gillett-1236964896/",
+          "title": "Twitch Hires Former Google Exec Stephen Gillett as New CEO",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOETwgQp3He9oU6b4PA8ZGGZjXHTv9Z1LN0FTjo4pQOdtAgFH2QYa8d3a39HM"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/twitch-names-stephen-gillett-a-tech-veteran-its-new-ceo",
+          "title": "Twitch Names Stephen Gillett, a Tech Veteran, Its New CEO",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjykyw8yxzsWqlYzKOIwJZbuQyc_nc-UygVkc7JcxxhU39ESBc8Rfv3XzH0LY"
+        },
+        {
+          "url": "https://www.reuters.com/legal/transactional/twitch-names-discord-chairman-stephen-gillett-ceo-2026-12-03/",
+          "title": "Twitch names Discord chairman Stephen Gillett as CEO",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2xnc4KVd_LPIot-gWNyBRHslreV30IqbiMogaO1DTqfNRFWz9XtBA3Vq1KgQ"
+        }
+      ]
+    },
+    {
+      "query": "ufc today",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T13:30:00Z",
+      "related_news_urls": [
+        "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
+        "https://www.cbssports.com/ufc/news/ufc-fight-night-predictions-card-israel-adesanya-roman-kopylov-odds/",
+        "https://www.espn.com/mma/story/_/id/50666818/adesanya-face-kopylov-magomedov-pulls-illness"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3EfTdhN8tHySGX9r2pdy2tWUm8P96RHgnvDWvIw0XTIDO6UyUuTiCdMfasdw",
+      "image_credit": "UFC.com",
+      "news": [
+        {
+          "url": "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
+          "title": "Fight By Fight Preview | UFC Saudi Arabia",
+          "publisher": "UFC.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3EfTdhN8tHySGX9r2pdy2tWUm8P96RHgnvDWvIw0XTIDO6UyUuTiCdMfasdw"
+        },
+        {
+          "url": "https://www.cbssports.com/ufc/news/ufc-fight-night-predictions-card-israel-adesanya-roman-kopylov-odds/",
+          "title": "UFC Fight Night predictions -- Israel Adesanya vs. Roman Kopylov: Fight card, odds and picks in Saudi Arabia",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLOAaKpo_J2UlSiNv2ZJbUuS1Z7ESOs4fFXaYWD_o_5uMMXS2di5VMX46vwro"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9edvbZkybiVL71m3UY8z2u_1r4LeyD2KvAGOZ5KU-aVpb-vXNewqRZEwVZtU"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/watch-no-1-georgia-vs-130000759.html",
-          "title": "How to watch No. 1 Georgia vs. No. 3 Texas: Game time, TV, streaming, and more",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.espn.com/mma/story/_/id/50666818/adesanya-face-kopylov-magomedov-pulls-illness",
+          "title": "Adesanya to face Kopylov after UFC pulls Magomedov from bout with illness",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBhL_igqCPSTJ1MUS4Cv9hZM3uAxz4VtveP-kw78SBYdW8tqHH_KvoqTGTwQo"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/05/college-football-conference-championship-playoffs",
-          "title": "A farewell to college football as we know it",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeitHVZ7FN5Wm7Po3mge9rBgGCS9ldjHlViwqORV7FJ1nZf4Vksv5I9gVNVwc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdp3n7Z_0WytXjRGLm8ITk5pbR6MvrDVopKPH48IcuL7JFLl-tSQjK53yEyPs"
         }
       ]
     },
     {
-      "query": "bad bunny",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T13:00:00Z",
-      "related_news_urls": [
-        "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
-        "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola",
-        "https://www.oregonlive.com/washingtoncounty/2026/12/a-spotify-feature-that-went-viral-is-now-connecting-strangers-across-the-world-including-one-beaverton-resident.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiiVLYhZL2H0Cermbudo4CCq8_W35AgZoX3rAXuyYhWjUdyL4_6brLjahknoA",
-      "image_credit": "Spotify",
-      "news": [
-        {
-          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
-          "title": "The Top Artists, Songwriters, Producers, Songs, Albums, Podcasts, and Audiobooks of 2026",
-          "publisher": "Spotify",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiiVLYhZL2H0Cermbudo4CCq8_W35AgZoX3rAXuyYhWjUdyL4_6brLjahknoA"
-        },
-        {
-          "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola",
-          "title": "How Wrapped-style recaps became a brand phenomenon",
-          "publisher": "Marketing Brew",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTApTA484fPTpLzMJRBK_ssoJwWnHKMOkdA1phEXwj9vN8ntmN1_Ypd88o66d0"
-        },
-        {
-          "url": "https://www.oregonlive.com/washingtoncounty/2026/12/a-spotify-feature-that-went-viral-is-now-connecting-strangers-across-the-world-including-one-beaverton-resident.html",
-          "title": "Spotify's viral new 'audio twin' feature has a Swedish user scouring Reddit for their Beaverton match",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsVWlahsxtN3oLz0QnqX0dd5MDSzavzGE6xd2k3H9V3zGZ-667i3DqZi5XrU4"
-        }
-      ]
-    },
-    {
-      "query": "danny welbeck",
+      "query": "fury vs joshua",
       "approx_searches": "200+",
-      "published_at": "2026-12-05T12:50:00Z",
+      "published_at": "2026-12-05T13:30:00Z",
       "related_news_urls": [
-        "https://talksport.com/football/4747369/danny-welbeck-chelsea-transfer-apology-man-united/",
-        "https://demokratis.co.id/en/chelsea-release-welbeck-man-utd",
-        "https://www.football365.com/news/chelsea-apologise-welbeck-clear-path-man-utd-transfer"
+        "https://www.espn.com/boxing/story/_/id/50682991/tyson-fury-anthony-joshua-wba-boxing",
+        "https://apnews.com/article/boxing-fury-joshua-aj-heavyweight-cardiff-538b1be739b00dac7b2ab0c762b4c80f",
+        "https://www.ufc.com/news/how-to-watch-fury-vs-joshua"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGigjw70dzlLNAZ74kU7PdS15nLFt1OmDR96omPdnsnhpIpYunaSS19pFgS3c",
-      "image_credit": "talkSPORT",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNb-2RklDFBmjbMmRSo-G6yGB4izb8qAhiR3oqub_q3cYE_DyI5Q4-TZLer1c",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://talksport.com/football/4747369/danny-welbeck-chelsea-transfer-apology-man-united/",
-          "title": "Chelsea should apologise to Danny Welbeck and sanction perfect Premier League transfer in January",
-          "publisher": "talkSPORT",
+          "url": "https://www.espn.com/boxing/story/_/id/50682991/tyson-fury-anthony-joshua-wba-boxing",
+          "title": "Fury, Joshua to fight for WBA 'super' title: Explaining what it means, why it's valuable",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGigjw70dzlLNAZ74kU7PdS15nLFt1OmDR96omPdnsnhpIpYunaSS19pFgS3c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNb-2RklDFBmjbMmRSo-G6yGB4izb8qAhiR3oqub_q3cYE_DyI5Q4-TZLer1c"
         },
         {
-          "url": "https://demokratis.co.id/en/chelsea-release-welbeck-man-utd",
-          "title": "Chelsea Urged to Release Welbeck for Man Utd Return",
-          "publisher": "Demokratis.co.id",
+          "url": "https://apnews.com/article/boxing-fury-joshua-aj-heavyweight-cardiff-538b1be739b00dac7b2ab0c762b4c80f",
+          "title": "Tyson Fury vs. Anthony Joshua is finally happening. Better late than never?",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQORGayUlE95kIvnMsn5aqLr3B1ry8PyNZ6zatoQnz4MPUSIZH4Qz6HAGxv7R8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFf61zEJEuBqg5vvdA-BIa9qAxPVV-Cp4-gZExiq_8yXSO2JYWBJoAfQ-Fc94"
         },
         {
-          "url": "https://www.football365.com/news/chelsea-apologise-welbeck-clear-path-man-utd-transfer",
-          "title": "Chelsea told to apologise to Alonso signing and clear path for Man Utd transfer",
-          "publisher": "Football365",
+          "url": "https://www.ufc.com/news/how-to-watch-fury-vs-joshua",
+          "title": "How To Watch Fury vs Joshua",
+          "publisher": "UFC.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkrLUCnJG5f0q_KpQ34ugpPFSBSXIu_mr9iMHk6ZmB1GuLW4R_O-jTNgiCFDM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREanvhe_ai0_sRxn7QVeiqTGG3qFSAFys_YsXKEZ9bsJD1sI7hmKdc47cJVFI"
+        }
+      ]
+    },
+    {
+      "query": "trump iran war",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T13:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
+        "https://ktla.com/news/california/trump-reagan-library-simi-valley/",
+        "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEsqq1kCQjJ2fJ7JdVW9is_D3vQczjDJT92n_CnVItEaUW5sI5LsZZDaDrJHU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-reagan-library-iran-war.html",
+          "title": "Trump Calls Iran War’s Political Toll a ‘Small Price to Pay’ and Hints at Full-Scale War",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEsqq1kCQjJ2fJ7JdVW9is_D3vQczjDJT92n_CnVItEaUW5sI5LsZZDaDrJHU"
+        },
+        {
+          "url": "https://ktla.com/news/california/trump-reagan-library-simi-valley/",
+          "title": "Tensions flare outside Reagan Library in Southern California ahead of Trump’s defense forum speech",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyJA5cUiAj51d1CKmhNBILp9bv95AFE179I3ZmNjyuOUMwNYfYBFM10HRv5rU"
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+          "title": "Trump strongly defends war with Iran even after midterms drubbing",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1Q0FC2lbr_QrcdQkj7p0UGESlBQMSeKKEKU0uDyb30qBQ7oGi9ljeG4PPcvI"
+        }
+      ]
+    },
+    {
+      "query": "connections today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T13:20:00Z",
+      "related_news_urls": [
+        "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-5-2026",
+        "https://lifehacker.com/entertainment/nyt-connections-answer-today-december-5-2026",
+        "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-4-december-2026"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY",
+      "image_credit": "Mashable",
+      "news": [
+        {
+          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-5-2026",
+          "title": "NYT Connections hints today: Meanings for each word for Dec. 5, 2026",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY"
+        },
+        {
+          "url": "https://lifehacker.com/entertainment/nyt-connections-answer-today-december-5-2026",
+          "title": "Today's NYT Connections Hints (and Answer) for Saturday, December 5, 2026",
+          "publisher": "Lifehacker",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtMvhmL2ZzaUZfeVvrmhGGor3SQMiVVcZ4PhRypr2FT7Q17eI57jNF9gwR9s"
+        },
+        {
+          "url": "https://www.techradar.com/gaming/nyt-connections-today-answers-hints-4-december-2026",
+          "title": "NYT Connections hints and answers for Friday, December 4 (game #1272)",
+          "publisher": "TechRadar",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQp2qbI8olQ4ySTut7FDZlOQexdB-fm0V6qfNv0hcl7GqCOoF8KqrgAMtGD0-4"
+        }
+      ]
+    },
+    {
+      "query": "kyra kennedy",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T13:20:00Z",
+      "related_news_urls": [
+        "https://sg.news.yahoo.com/robert-f-kennedy-jr-72-235839241.html",
+        "https://pagesix.com/2026/12/04/celebrity-news/robert-f-kennedy-jr-s-daughter-kyra-engaged-to-italian-financier-giovanni-fanfani/",
+        "https://cwibc.co.id/en/kyra-kennedy-engagement-confirmed"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBK9rYjW19iwOi80-gilWKPnS0QkAt_ILBJ3GfYSa11-BtZ-KRlmyyOlQEOpM",
+      "image_credit": "Yahoo News Singapore",
+      "news": [
+        {
+          "url": "https://sg.news.yahoo.com/robert-f-kennedy-jr-72-235839241.html",
+          "title": "Robert F. Kennedy Jr., 72, Confirms Youngest Daughter, Kyra Kennedy, 31, Is Engaged: “So Proud”",
+          "publisher": "Yahoo News Singapore",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBK9rYjW19iwOi80-gilWKPnS0QkAt_ILBJ3GfYSa11-BtZ-KRlmyyOlQEOpM"
+        },
+        {
+          "url": "https://pagesix.com/2026/12/04/celebrity-news/robert-f-kennedy-jr-s-daughter-kyra-engaged-to-italian-financier-giovanni-fanfani/",
+          "title": "Robert F. Kennedy Jr.’s daughter Kyra engaged to Italian financier Giovanni Fanfani after family tragedy",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6Wpx2T7jP2aAyNANT34oAzBY5_5RNuZxC6flhgSN4n0rvBBA7WAx829JqZA0"
+        },
+        {
+          "url": "https://cwibc.co.id/en/kyra-kennedy-engagement-confirmed",
+          "title": "RFK Jr. Confirms Daughter Kyra Kennedy's Engagement",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDMiDeX2EdV6pOpjYwl3XEPJl_lnyFvHzNRu0iDpO8idBC6jVGSI8N4l6t8jc"
+        }
+      ]
+    },
+    {
+      "query": "discord checkpoint",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T13:20:00Z",
+      "related_news_urls": [
+        "https://insider-gaming.com/discord-checkpoint-2026-date/",
+        "https://cwibc.co.id/en/discord-checkpoint-2026-release",
+        "https://theoptimist.news/discord-checkpoint-2026-release-date-how-to-find/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzpF8DT-b7gL-bJAuxDOuM_8SRyr2ljqWl7gUMYWBpFoW3o_TcztS-5HugbqU",
+      "image_credit": "Insider Gaming",
+      "news": [
+        {
+          "url": "https://insider-gaming.com/discord-checkpoint-2026-date/",
+          "title": "When is Discord Checkpoint 2026 Coming Out? Discord Wrapped 2026 Expected Release Date",
+          "publisher": "Insider Gaming",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzpF8DT-b7gL-bJAuxDOuM_8SRyr2ljqWl7gUMYWBpFoW3o_TcztS-5HugbqU"
+        },
+        {
+          "url": "https://cwibc.co.id/en/discord-checkpoint-2026-release",
+          "title": "Discord Keeps Checkpoint 2026 Release Plans Unconfirmed",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUrP_lsHH5xmFz0zNvjsP-aSvMLSApS09jAxOXP7DLd7D-CUesLaKBbcrbzbA"
+        },
+        {
+          "url": "https://theoptimist.news/discord-checkpoint-2026-release-date-how-to-find/",
+          "title": "Discord Checkpoint 2026: Release Date, How To Find & Fixes",
+          "publisher": "theoptimist.news",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJLaXphDBYN3unFH_14lyE6BRval2N8GYSeFNOvbiCdmh5iSA7zE7oH0cL84o"
         }
       ]
     }
