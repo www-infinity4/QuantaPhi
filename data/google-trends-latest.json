@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T08:30:52.538913Z",
+  "checked_at": "2026-12-05T09:01:11.013778Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "meghan markle",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T08:40:00Z",
+      "related_news_urls": [
+        "https://people.com/meghan-markle-family-photo-displayed-fireplace-new-video-12324706",
+        "https://www.eonline.com/news/1438605/meghan-markle-has-fireplace-photo-with-prince-harry-in-u-k-home",
+        "https://whatmeghanwore.net/meghans-exciting-new-pinot-noir-joins-the-as-ever-wine-collection/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKfSvwvHUWWUO2o6bNAoN65nSG5FoAddfmXKXBZfYcZ2wEmGrA_n0Kv4TCR8",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/meghan-markle-family-photo-displayed-fireplace-new-video-12324706",
+          "title": "Meghan Markle Reveals the Family Photo That’s Displayed on Her Fireplace in New Video",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKfSvwvHUWWUO2o6bNAoN65nSG5FoAddfmXKXBZfYcZ2wEmGrA_n0Kv4TCR8"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438605/meghan-markle-has-fireplace-photo-with-prince-harry-in-u-k-home",
+          "title": "Meghan Markle Gives Peek Inside U.K. Home—Including Personal Photo She Keeps Above Fireplace",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSPOe4RKWg050WrkujQuTmE4sldRcR6NnkKk9f5q78ajahvfpF4ux6BPvbFnI"
+        },
+        {
+          "url": "https://whatmeghanwore.net/meghans-exciting-new-pinot-noir-joins-the-as-ever-wine-collection/",
+          "title": "Meghan’s Exciting New Pinot Noir Joins the As Ever Wine Collection",
+          "publisher": "What Meghan Wore",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5oKQ-cVak9ETPVWeNRNes8pwJqhEkKGWgxLsfX7OqDRfRby9i47Gz9SherSY"
+        }
+      ]
+    },
+    {
+      "query": "today wordle hints",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T08:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html",
+        "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-2-puzzle-1992/",
+        "https://ftw.usatoday.com/story/tech/gaming/2026/12/05/wordle-hint-today-clues-december-5-2026/93085414007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSurMcjR4S3fTKTOVZ4zm7_vCUgG5xA-sQw3cYtbmrQXAYndP00jAK6BmQJ110",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html",
+          "title": "Today’s Wordle Hints for December 5, 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSurMcjR4S3fTKTOVZ4zm7_vCUgG5xA-sQw3cYtbmrQXAYndP00jAK6BmQJ110"
+        },
+        {
+          "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-2-puzzle-1992/",
+          "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 2, #1992",
+          "publisher": "CNET",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEa5gGqbzlxCuoKeG_Swy0F8UbP2kaD6mieuiuEbz6lIybuNLvqvWJPLR8u40"
+        },
+        {
+          "url": "https://ftw.usatoday.com/story/tech/gaming/2026/12/05/wordle-hint-today-clues-december-5-2026/93085414007/",
+          "title": "Wordle hint today: Clues for December 5 2026 NYT puzzle #1995",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiDvD2eq4CLG2A7b_lW99tBGJxFX6M6s-HvVSpVkhrbsB6HpDMhqL1-jlRVaE"
+        }
+      ]
+    },
+    {
+      "query": "matthew mayich",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T08:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-sports/story/_/id/50679981/parents-arizona-state-hockey-player-collapsed-intend-sue-university",
+        "https://sports.yahoo.com/nhl/article/matthew-mayichs-parents-file-notice-to-sue-arizona-state-whose-hockey-teams-military-style-workout-left-him-on-life-support-013758122.html",
+        "https://www.abc15.com/news/local-news/family-of-asu-hockey-player-matthew-mayich-seeks-44-5m-over-team-workout-which-left-him-brain-injured"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVfsuUcsMSGfuU8PveoZl8UKs0esiR5H2vYrV6CBBLF1AAWzI0enlP8gvXU8U",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-sports/story/_/id/50679981/parents-arizona-state-hockey-player-collapsed-intend-sue-university",
+          "title": "Parents of Arizona State hockey player who collapsed intend to sue university",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVfsuUcsMSGfuU8PveoZl8UKs0esiR5H2vYrV6CBBLF1AAWzI0enlP8gvXU8U"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/article/matthew-mayichs-parents-file-notice-to-sue-arizona-state-whose-hockey-teams-military-style-workout-left-him-on-life-support-013758122.html",
+          "title": "Matthew Mayich's parents file notice to sue Arizona State, whose hockey team's military-style workout left him on life support",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu_sauuWUTuQtpB4tLdP4LRwKoP0lBGSUDk5qnBNxOQp8qyEh_o8aBJ-0rBNs"
+        },
+        {
+          "url": "https://www.abc15.com/news/local-news/family-of-asu-hockey-player-matthew-mayich-seeks-44-5m-over-team-workout-which-left-him-brain-injured",
+          "title": "Family of ASU hockey player Matthew Mayich seeks $44.5M over team workout which left him brain-injured",
+          "publisher": "ABC15 Arizona",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDv6epioiB_-iYACZjytYPkcSjbX_nrri7f4c0Okou-_8VMLNnGZL_VRXKlug"
+        }
+      ]
+    },
+    {
+      "query": "modestino rodrigues",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T08:30:00Z",
+      "related_news_urls": [
+        "https://www.ufc.com.br/news/conheca-modestino-rodrigues-antes-estreia-ufc-arabia-saudita",
+        "https://www.uol.com.br/esporte/ultimas-noticias/ag-fight/2026/12/04/do-amazonas-para-o-ufc-modestino-rodrigues-busca-seguir-os-passos-de-aldo-e-diego-lopes.htm",
+        "https://www.acritica.com/esportes/modestino-rodrigues-rebate-frances-antes-da-estreia-no-ufc-sabado-e-mais-um-dia-para-mostrar-que-o-ufc-e-o-meu-lugar/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6A28xDBs1TYupOnXEmsPq7iSDi7LxcYCNeVYLYnhIaXTesSK3C4FFLf0UhYQ",
+      "image_credit": "UFC.com.br",
+      "news": [
+        {
+          "url": "https://www.ufc.com.br/news/conheca-modestino-rodrigues-antes-estreia-ufc-arabia-saudita",
+          "title": "Conheça Modestino Rodrigues antes de sua estreia no UFC Arábia Saudita",
+          "publisher": "UFC.com.br",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6A28xDBs1TYupOnXEmsPq7iSDi7LxcYCNeVYLYnhIaXTesSK3C4FFLf0UhYQ"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/ultimas-noticias/ag-fight/2026/12/04/do-amazonas-para-o-ufc-modestino-rodrigues-busca-seguir-os-passos-de-aldo-e-diego-lopes.htm",
+          "title": "Do Amazonas para o UFC: Modestino Rodrigues busca seguir os passos de Aldo e Diego Lopes",
+          "publisher": "UOL",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnlJlfDJ-xKwxBJglyOGar07zCOj8z8SqkzrMgsRpv1z4dDQZK1NdWEBAp4E"
+        },
+        {
+          "url": "https://www.acritica.com/esportes/modestino-rodrigues-rebate-frances-antes-da-estreia-no-ufc-sabado-e-mais-um-dia-para-mostrar-que-o-ufc-e-o-meu-lugar/",
+          "title": "Modestino Rodrigues rebate francês antes da estreia no UFC: “Sábado é mais um dia para mostrar que o UFC é o meu lugar”",
+          "publisher": "A Crítica",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStzieG5Kaso5PDofmoK4RG_MlfulccoBB2A05_OyNsUKwYtMUObGFnjXBU044"
+        }
+      ]
+    },
+    {
+      "query": "attack on titan 3",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T08:00:00Z",
+      "related_news_urls": [
+        "https://gameinformer.com/impressions/2026/12/03/attack-on-titan-3-review-in-progress-a-titan-sized-order-im-not-sure-it-can",
+        "https://www.dualshockers.com/aot-3-review/",
+        "https://pk.ign.com/attack-on-titan-3/264856/attack-on-titan-3-official-explorations-within-the-walls-gameplay"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4a1vk4D7pSbTPPIujYMDIj7w__7M_IXkU-_qN4n-5IE0tD5GHY99XBDl2CEQ",
+      "image_credit": "Game Informer",
+      "news": [
+        {
+          "url": "https://gameinformer.com/impressions/2026/12/03/attack-on-titan-3-review-in-progress-a-titan-sized-order-im-not-sure-it-can",
+          "title": "Attack On Titan 3 Review In Progress – A Titan-Sized Order I'm Not Sure It Can Live Up To",
+          "publisher": "Game Informer",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4a1vk4D7pSbTPPIujYMDIj7w__7M_IXkU-_qN4n-5IE0tD5GHY99XBDl2CEQ"
+        },
+        {
+          "url": "https://www.dualshockers.com/aot-3-review/",
+          "title": "A.O.T. 3 Review: An Accurate Anime Adaptation",
+          "publisher": "DualShockers",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Tu3S3SfHHE_WirLK_64Oj3DoMk2fClT7xx6jgIJLDpzZlqQvDOFbuTw1nVM"
+        },
+        {
+          "url": "https://pk.ign.com/attack-on-titan-3/264856/attack-on-titan-3-official-explorations-within-the-walls-gameplay",
+          "title": "Attack on Titan 3 - Official ‘Explorations Within the Walls’ Gameplay",
+          "publisher": "IGN Pakistan",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6_wQlM6snPytRTcdsg2lkfj8TeDh0tYYVu5BzlibHrxwE_N9HxcmmlmarJvc"
+        }
+      ]
+    },
     {
       "query": "nicki minaj",
       "approx_searches": "100+",
@@ -42,8 +217,43 @@
       ]
     },
     {
+      "query": "elves brener",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T07:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mma/articles/elves-brener-vs-mateusz-rebecki-162237039.html",
+        "https://www.thestatszone.com/ufc-fight-night-mateusz-rebecki-vs-elves-brener-preview-prediction-244745",
+        "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-mateusz-rebecki-elves-brener-predictions-odds-bm05/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAk5pEWVYcLFB5gVUWorea5rXoNWWgtZbgPFAuU96oc2TsfkwzvOZ0m2eqgpQ",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mma/articles/elves-brener-vs-mateusz-rebecki-162237039.html",
+          "title": "Elves Brener vs. Mateusz Rebecki prediction, odds, pick for UFC Saudi Arabia",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAk5pEWVYcLFB5gVUWorea5rXoNWWgtZbgPFAuU96oc2TsfkwzvOZ0m2eqgpQ"
+        },
+        {
+          "url": "https://www.thestatszone.com/ufc-fight-night-mateusz-rebecki-vs-elves-brener-preview-prediction-244745",
+          "title": "UFC Fight Night: Mateusz Rebecki vs Elves Brener Preview & Prediction",
+          "publisher": "The Stats Zone",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-tysp4vwmSLng6jO5fR66V7sl-Hv24e9Au06WQeiZysTzV8zjElKOdcEHB1s"
+        },
+        {
+          "url": "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-mateusz-rebecki-elves-brener-predictions-odds-bm05/",
+          "title": "UFC Saudi Arabia: Mateusz Rebecki vs. Elves Brener Predictions & Odds",
+          "publisher": "sports.betmgm.com",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
       "query": "panchayat season 5",
-      "approx_searches": "200+",
+      "approx_searches": "100+",
       "published_at": "2026-12-05T07:50:00Z",
       "related_news_urls": [
         "https://www.imdb.com/news/ni66140459/?ref_=int_nwr_1",
@@ -112,41 +322,6 @@
       ]
     },
     {
-      "query": "elves brener",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T07:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/elves-brener-vs-mateusz-rebecki-162237039.html",
-        "https://www.thestatszone.com/ufc-fight-night-mateusz-rebecki-vs-elves-brener-preview-prediction-244745",
-        "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-mateusz-rebecki-elves-brener-predictions-odds-bm05/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAk5pEWVYcLFB5gVUWorea5rXoNWWgtZbgPFAuU96oc2TsfkwzvOZ0m2eqgpQ",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/elves-brener-vs-mateusz-rebecki-162237039.html",
-          "title": "Elves Brener vs. Mateusz Rebecki prediction, odds, pick for UFC Saudi Arabia",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAk5pEWVYcLFB5gVUWorea5rXoNWWgtZbgPFAuU96oc2TsfkwzvOZ0m2eqgpQ"
-        },
-        {
-          "url": "https://www.thestatszone.com/ufc-fight-night-mateusz-rebecki-vs-elves-brener-preview-prediction-244745",
-          "title": "UFC Fight Night: Mateusz Rebecki vs Elves Brener Preview & Prediction",
-          "publisher": "The Stats Zone",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-tysp4vwmSLng6jO5fR66V7sl-Hv24e9Au06WQeiZysTzV8zjElKOdcEHB1s"
-        },
-        {
-          "url": "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-mateusz-rebecki-elves-brener-predictions-odds-bm05/",
-          "title": "UFC Saudi Arabia: Mateusz Rebecki vs. Elves Brener Predictions & Odds",
-          "publisher": "sports.betmgm.com",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
       "query": "brock purdy 49ers",
       "approx_searches": "2000+",
       "published_at": "2026-12-05T07:40:00Z",
@@ -178,181 +353,6 @@
           "publisher": "San Francisco 49ers",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQAhbTfnQX2w7l23BSSwQ6wIMc60WrP2nsH6ZGZxZIeXwxff91uR489l9arpI"
-        }
-      ]
-    },
-    {
-      "query": "mega millions jackpot",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T07:30:00Z",
-      "related_news_urls": [
-        "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-700-million-jackpot-tuesday-december-1-ohio-lottery-winners/95-ee60843b-1dc4-416a-acff-153f0a1f84b5",
-        "https://www.almanacnews.com/news/2026/12/02/7m-lottery-ticket-sold-at-menlo-park-gas-station/",
-        "https://www.yahoo.com/news/us/articles/mega-millions-numbers-lucky-winner-041310869.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mZdNw6_9yuXwKL357bdgmA1SkVSbUjGd-XtnjObq_5IrxhATZg43bGGIC-I",
-      "image_credit": "WKYC",
-      "news": [
-        {
-          "url": "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-700-million-jackpot-tuesday-december-1-ohio-lottery-winners/95-ee60843b-1dc4-416a-acff-153f0a1f84b5",
-          "title": "Winning Mega Millions numbers for the $700 million jackpot on Tuesday, Dec. 1, 2026: See all the prizes hit in Ohio",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mZdNw6_9yuXwKL357bdgmA1SkVSbUjGd-XtnjObq_5IrxhATZg43bGGIC-I"
-        },
-        {
-          "url": "https://www.almanacnews.com/news/2026/12/02/7m-lottery-ticket-sold-at-menlo-park-gas-station/",
-          "title": "$7M lottery ticket sold at Menlo Park gas station",
-          "publisher": "The Almanac",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGzDOFpu3njSNASVP9ctgnNQnVOmBSk7a4ZNEMfciISfI3ZKZEVCJ0qr_53u0"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/mega-millions-numbers-lucky-winner-041310869.html",
-          "title": "Mega Millions numbers: Are you the lucky winner of Friday’s $734 million jackpot?",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBidb9LBh_QHlx7nW9Ppl9LZpIzgktVLVSaZwoo7qjGhyWp2pTlQnDj6a_q5Y"
-        }
-      ]
-    },
-    {
-      "query": "severe weather forecast",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T07:30:00Z",
-      "related_news_urls": [
-        "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
-        "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
-        "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50",
-      "image_credit": "FOX 4 News Dallas-Fort Worth",
-      "news": [
-        {
-          "url": "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
-          "title": "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail",
-          "publisher": "FOX 4 News Dallas-Fort Worth",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50"
-        },
-        {
-          "url": "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
-          "title": "Severe storms and heavy rain Saturday",
-          "publisher": "KOKH",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEv_QRdkG-NVtNQBQ9pROq9_iPuBRas8yre-5VwqaukTCYcqj8T2NMOLBybL4"
-        },
-        {
-          "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes",
-          "title": "Tornadoes, widespread damaging winds possible in South this weekend",
-          "publisher": "The Weather Channel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdF7vaplSav2ZrR8lMBAvD6PmdoNmyzf-HhM1cwqXOWVKiMnTJdntO8cyutXY"
-        }
-      ]
-    },
-    {
-      "query": "real estate market",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T07:30:00Z",
-      "related_news_urls": [
-        "https://www.foxbusiness.com/economy/home-prices-expected-fall-11-major-markets-next-year",
-        "https://www.azfamily.com/2026/12/04/will-phoenix-homes-get-more-affordable-2027-heres-what-zillow-says/",
-        "https://www.realtor.com/research/2027-national-housing-forecast/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCMhYXF9fILIDOxWGzQ0UT7_GL5LsNyZJAxnIO1x48qIGsBLncXygpsMQ89h4",
-      "image_credit": "Fox Business",
-      "news": [
-        {
-          "url": "https://www.foxbusiness.com/economy/home-prices-expected-fall-11-major-markets-next-year",
-          "title": "Home prices are expected to fall in 11 major markets next year",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCMhYXF9fILIDOxWGzQ0UT7_GL5LsNyZJAxnIO1x48qIGsBLncXygpsMQ89h4"
-        },
-        {
-          "url": "https://www.azfamily.com/2026/12/04/will-phoenix-homes-get-more-affordable-2027-heres-what-zillow-says/",
-          "title": "Will Phoenix homes get more affordable in 2027? Here’s what Zillow says",
-          "publisher": "AZ Family",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW4d1---S_5is7r7RmYuu8kEP4C0TtH8rSp0UzDiCfTo7V6qvE5_ozAHf6z10"
-        },
-        {
-          "url": "https://www.realtor.com/research/2027-national-housing-forecast/",
-          "title": "Realtor.com 2027 Housing Forecast",
-          "publisher": "Realtor.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPRZFBGHEDeQoAC8twJYxUuSJ5RuK0hXu3_E1STE7n-LO2ibS6nQfke01cXvk"
-        }
-      ]
-    },
-    {
-      "query": "jafel filho",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T07:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/bruno-silva-vs-jafel-filho-162035291.html",
-        "https://www.yardbarker.com/mma/articles/ufc_fighter_reveals_family_tragedy_that_led_him_to_america_from_brazil/s1_17730_44666442",
-        "https://www.thestatszone.com/ufc-fight-night-bruno-gustavo-da-silva-vs-jafel-filho-preview-prediction-244797"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfzshgjU6dmN2yZYZo7DMrjCWkRBX_4qpCgz1mtuXUXlUfTcxlqqXPb1cm_HM",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/bruno-silva-vs-jafel-filho-162035291.html",
-          "title": "Bruno Silva vs. Jafel Filho prediction, odds, pick for UFC Saudi Arabia",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfzshgjU6dmN2yZYZo7DMrjCWkRBX_4qpCgz1mtuXUXlUfTcxlqqXPb1cm_HM"
-        },
-        {
-          "url": "https://www.yardbarker.com/mma/articles/ufc_fighter_reveals_family_tragedy_that_led_him_to_america_from_brazil/s1_17730_44666442",
-          "title": "UFC Fighter Reveals Family Tragedy That Led Him to America From Brazil",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTX3C11pmE--s-msz4ufodvqnxZTNvf8X3u7w8z4O91sTsUw6oBZ321AACyVM"
-        },
-        {
-          "url": "https://www.thestatszone.com/ufc-fight-night-bruno-gustavo-da-silva-vs-jafel-filho-preview-prediction-244797",
-          "title": "UFC Fight Night: Bruno Gustavo da Silva vs Jafel Filho Preview & Prediction",
-          "publisher": "The Stats Zone",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIRH4w19J6WJguIXBHdjkRlEAF87sk1IBBaLgkbe41fO6L-keHbzN94DBbonI"
-        }
-      ]
-    },
-    {
-      "query": "abdul hussein",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T07:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/abdul-hussein-vs-hecher-sosa-162326231.html",
-        "https://www.centraloregondaily.com/sports/hecher-sosa-surprised-by-underdog-status-at-ufc-saudi-arabia/article_ef00db46-d632-596a-acf9-12a8f233f844.html",
-        "https://www.thestatszone.com/ufc-fight-night-abdul-hussein-vs-hecher-sosa-preview-prediction-244754"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI0mUUnqPQ8MGB8fVY23_-0Vs-h-JHfHg2r7JrdeNgl4TCmukt5S4nAMC7YqM",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/abdul-hussein-vs-hecher-sosa-162326231.html",
-          "title": "Abdul Hussein vs. Hecher Sosa prediction, odds, pick for UFC Saudi Arabia",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI0mUUnqPQ8MGB8fVY23_-0Vs-h-JHfHg2r7JrdeNgl4TCmukt5S4nAMC7YqM"
-        },
-        {
-          "url": "https://www.centraloregondaily.com/sports/hecher-sosa-surprised-by-underdog-status-at-ufc-saudi-arabia/article_ef00db46-d632-596a-acf9-12a8f233f844.html",
-          "title": "Hecher Sosa surprised by underdog status at UFC Saudi Arabia",
-          "publisher": "Central Oregon Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8k8VnpEPjk_D-Rrug_F9S9S6BBKRHNblN7FH5VXZ70lC2VNqvAENK9TB8a3s"
-        },
-        {
-          "url": "https://www.thestatszone.com/ufc-fight-night-abdul-hussein-vs-hecher-sosa-preview-prediction-244754",
-          "title": "UFC Fight Night: Abdul Hussein vs Hecher Sosa Preview & Prediction",
-          "publisher": "The Stats Zone",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHBiK4bCBwVZV6GLbbrF-NOfgnmNSxaF23KQpFxPgWfy4cMQPypzmdpMwXAY"
         }
       ]
     }
