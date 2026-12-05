@@ -3,348 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T21:30:48.675704Z",
+  "checked_at": "2026-12-05T22:01:04.260492Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "arch manning",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-05T21:10:00Z",
+      "query": "will muschamp",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T21:40:00Z",
       "related_news_urls": [
-        "https://www.wfaa.com/article/associatedpress/associatedpress/arch-manning-the-most-scrutinized-player-in-college-football-can-become-an-sec-champion/616-19a03919-5563-40b6-97f3-25fd8446a03c",
-        "https://www.foxnews.com/outkick-betting/arch-manning-longhorns-enter-championship-week-underdogs-playoff-hopes-jeopardy",
-        "https://sports.yahoo.com/college-football/articles/arch-manning-misses-prestigious-college-143822619.html"
+        "https://www.statesman.com/sports/longhorns/football/article/texas-football-vs-georgia-will-muschamp-sec-22555872.php",
+        "https://sports.yahoo.com/college-football/articles/kirby-smart-calls-texas-assistant-170000105.html",
+        "https://www.orlandosentinel.com/2026/12/03/coach-boom-returned-to-texas-and-put-the-boom-back-in-longhorns-defense-2/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLGG3DbzaCiVcmLLa9kR-9RcYYuHmx8NtM9gU6sALsUdy3IudMIM7Om5dkfHw",
-      "image_credit": "WFAA",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeBji1lH8N5AgG7yJf1uz3hlVvIoKdSG-1yY7RThf75po22CEUhMhHtqTjLMg",
+      "image_credit": "Austin American-Statesman",
       "news": [
         {
-          "url": "https://www.wfaa.com/article/associatedpress/associatedpress/arch-manning-the-most-scrutinized-player-in-college-football-can-become-an-sec-champion/616-19a03919-5563-40b6-97f3-25fd8446a03c",
-          "title": "Arch Manning, the most scrutinized player in college football, can become an SEC champion",
-          "publisher": "WFAA",
+          "url": "https://www.statesman.com/sports/longhorns/football/article/texas-football-vs-georgia-will-muschamp-sec-22555872.php",
+          "title": "'He has an aura': Texas DC Will Muschamp and Georgia players know each other all too well",
+          "publisher": "Austin American-Statesman",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLGG3DbzaCiVcmLLa9kR-9RcYYuHmx8NtM9gU6sALsUdy3IudMIM7Om5dkfHw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeBji1lH8N5AgG7yJf1uz3hlVvIoKdSG-1yY7RThf75po22CEUhMhHtqTjLMg"
         },
         {
-          "url": "https://www.foxnews.com/outkick-betting/arch-manning-longhorns-enter-championship-week-underdogs-playoff-hopes-jeopardy",
-          "title": "Arch Manning and the Longhorns enter championship week as underdogs with playoff hopes in jeopardy",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmmlyW2SP984YuF-00f9O4CoR17-cLXajSWHuBdGps3k4j1U-v3nffRhkB5rg"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/arch-manning-misses-prestigious-college-143822619.html",
-          "title": "Arch Manning Misses Out on Prestigious College Football Award Ahead of SEC Championship Game",
+          "url": "https://sports.yahoo.com/college-football/articles/kirby-smart-calls-texas-assistant-170000105.html",
+          "title": "Kirby Smart Calls Texas Assistant An ‘MVP’ Ahead Of SEC Championship Game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuWepuovfVKGbGv219mm_aORH8hmeKCM9HZYSWB6mVNihG2EOIYUfdSz2yBd4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVQX2t5SgWzFT0lBXnCQXi0wRhUB37brKJ3ZjZMpzVEMbi3gMmrVX1pbqQ2_Y"
+        },
+        {
+          "url": "https://www.orlandosentinel.com/2026/12/03/coach-boom-returned-to-texas-and-put-the-boom-back-in-longhorns-defense-2/",
+          "title": "Ex-UF coach Muschamp put the boom back in Longhorns’ defense",
+          "publisher": "Orlando Sentinel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHWw81Q6zZlg7r-WWZuRV8icdiKo6xZyY0PewiRQZiuGG_lFNyonbNSSUkSVY"
         }
       ]
     },
     {
-      "query": "peyton manning",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T21:10:00Z",
+      "query": "kim kardashian",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T21:40:00Z",
       "related_news_urls": [
-        "https://espnpressroom.com/press-release/espn-and-omaha-productions-announce-espn-original-special-the-all-madden-team-hosted-by-peyton-manning-and-rich-eisen/",
-        "https://www.newsbreak.com/essentially-sports-363861119/5043055420214-espn-announces-new-role-for-peyton-manning-during-super-bowl-lxi-amid-troy-aikman-drama",
-        "https://sports.yahoo.com/nfl/articles/peyton-manning-rich-eisen-revive-003024435.html"
+        "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/princess-diana-revenge-dress-auction-1236769285/",
+        "https://www.today.com/style/kim-kardashian-princess-diana-revenge-dress-rcna612984",
+        "https://www.uppereastsite.com/princess-diana-revenge-dress-ues/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYt3JYDtoF6dEIKJ0ZppVnkfsEN9O9Xlt-hHAaudD_e6iTyKWertAk0yAbrww",
-      "image_credit": "ESPN Press Room",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhClAAKVFqMUJKunXEiIoWWTVtF2cJnUpLN3sE1YM9iRbBCNn4tsomCO6u5MM",
+      "image_credit": "The Hollywood Reporter",
       "news": [
         {
-          "url": "https://espnpressroom.com/press-release/espn-and-omaha-productions-announce-espn-original-special-the-all-madden-team-hosted-by-peyton-manning-and-rich-eisen/",
-          "title": "ESPN and Omaha Productions announce ESPN Original Special ‘The All-Madden Team,’ hosted by Peyton Manning and Rich Eisen",
-          "publisher": "ESPN Press Room",
+          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/princess-diana-revenge-dress-auction-1236769285/",
+          "title": "Princess Diana’s “Revenge Dress” Heading to Auction, With $150K Starting Bid",
+          "publisher": "The Hollywood Reporter",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYt3JYDtoF6dEIKJ0ZppVnkfsEN9O9Xlt-hHAaudD_e6iTyKWertAk0yAbrww"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhClAAKVFqMUJKunXEiIoWWTVtF2cJnUpLN3sE1YM9iRbBCNn4tsomCO6u5MM"
         },
         {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5043055420214-espn-announces-new-role-for-peyton-manning-during-super-bowl-lxi-amid-troy-aikman-drama",
-          "title": "ESPN Announces New Role for Peyton Manning During Super Bowl LXI Amid Troy Aikman Drama",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.today.com/style/kim-kardashian-princess-diana-revenge-dress-rcna612984",
+          "title": "Kim Kardashian Really Wants This One Iconic Archival Dress: ‘Everyone Will Destroy Me for This’",
+          "publisher": "TODAY.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjHhk0gjT6cYXkQ3T5RA546M1pss8OsPRyO4JQ-j74PJSpkiJQVZls9cvPxyo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyYBwLxUGRhN_D8e7efVwkIyhPy4WO1kwwDBhGkET_lIArBpZc1poowT7ZI9s"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/peyton-manning-rich-eisen-revive-003024435.html",
-          "title": "Peyton Manning, Rich Eisen to revive 'The All-Madden Team'",
+          "url": "https://www.uppereastsite.com/princess-diana-revenge-dress-ues/",
+          "title": "Princess Diana’s ‘Revenge Dress’ Returns to Public Eye in UES Exhibit 🆓",
+          "publisher": "Upper East Site",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkt_b69wdObQP3X-bMchkw1JCXI9UGSByxkUDKKau-_iXUzEffVEqdlfq64pA"
+        }
+      ]
+    },
+    {
+      "query": "epic games christmas free games 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T21:40:00Z",
+      "related_news_urls": [
+        "https://www.gamingbible.com/news/platform/pc/epic-games-store-pc-free-game-strange-antiquities-343831-20261204",
+        "https://www.polygon.com/epic-games-store-free-games-12-3-2026-download/",
+        "https://www.dlcompare.com/gaming-news/claim-strange-antiquities-for-free-with-epic-games-store-s-latest-giveaway-94292"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTz_RKpHVQ-a_zFLwLFO_AiKUdpQJDGApKHeDfqW1gLpW5UEkEWyZ_iWCVAjR0",
+      "image_credit": "GAMINGbible",
+      "news": [
+        {
+          "url": "https://www.gamingbible.com/news/platform/pc/epic-games-store-pc-free-game-strange-antiquities-343831-20261204",
+          "title": "PC users can claim a 9/10 ‘exceptional’ free game that’s one of 2025’s most underrated",
+          "publisher": "GAMINGbible",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTz_RKpHVQ-a_zFLwLFO_AiKUdpQJDGApKHeDfqW1gLpW5UEkEWyZ_iWCVAjR0"
+        },
+        {
+          "url": "https://www.polygon.com/epic-games-store-free-games-12-3-2026-download/",
+          "title": "Epic makes near-perfect cozy detective game free for a limited time",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCvcE4RBFMkCF_YDjsUiFSaq-Fliq1GiSpST7SehEsQXKh_GHcwpFSsv61YYo"
+        },
+        {
+          "url": "https://www.dlcompare.com/gaming-news/claim-strange-antiquities-for-free-with-epic-games-store-s-latest-giveaway-94292",
+          "title": "Claim Strange Antiquities for free with Epic Games Store's latest giveaway",
+          "publisher": "DLCompare.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmB__Q2-4r3T-187UjgAdcgZfByZjRmvIb6vXn9TGm3SG8RBkKW4qW-MmWFDE"
+        }
+      ]
+    },
+    {
+      "query": "alex pereira",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T21:40:00Z",
+      "related_news_urls": [
+        "https://www.mmamania.com/latest-news/489320/ufc-335s-alex-pereira-reveals-why-he-approached-josh-hokit-after-ugly-mom-trash-talk-i-just-want-peace",
+        "https://sports.yahoo.com/mma/articles/josh-hokit-sends-strong-message-040643190.html",
+        "https://bloodyelbow.com/2026/12/03/alex-pereira-finally-reveals-why-he-buried-the-hatchet-with-josh-hokit-backstage-at-ufc-334/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLerZqvi8LpbUE6vg2cD1aEES393bTjpAjx7cMbjZR1-9oDEFQeu2fQKb6Ftc",
+      "image_credit": "MMA Mania",
+      "news": [
+        {
+          "url": "https://www.mmamania.com/latest-news/489320/ufc-335s-alex-pereira-reveals-why-he-approached-josh-hokit-after-ugly-mom-trash-talk-i-just-want-peace",
+          "title": "UFC 335’s Alex Pereira reveals why he approached Josh Hokit after ugly mom trash talk — ‘I just want peace’",
+          "publisher": "MMA Mania",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLerZqvi8LpbUE6vg2cD1aEES393bTjpAjx7cMbjZR1-9oDEFQeu2fQKb6Ftc"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/articles/josh-hokit-sends-strong-message-040643190.html",
+          "title": "Josh Hokit Sends Strong Message to Alex Pereira",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKziyA6eF7uQEGq8hn5pvMm5SZxn3-lJqw1jvk2_0XaLcR1WGoPeLU_CKE0zU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_HJTVu-J6ATRMJYHBTzsYVJ7G9f4YR8f9NVVS-T3FLEXoP2gO8i40D2Ng6K4"
+        },
+        {
+          "url": "https://bloodyelbow.com/2026/12/03/alex-pereira-finally-reveals-why-he-buried-the-hatchet-with-josh-hokit-backstage-at-ufc-334/",
+          "title": "Alex Pereira finally reveals why he buried the hatchet with Josh Hokit backstage at UFC 334",
+          "publisher": "Bloody Elbow",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOgHs5QUa3mfhmII8RA-81Sct9zWRMKY_5cSFdkShlcHzDWdoUJbTX0ixDmk4"
         }
       ]
     },
     {
-      "query": "is arch manning related to peyton manning",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T21:10:00Z",
+      "query": "mark richt",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T21:30:00Z",
       "related_news_urls": [
-        "https://heavy.com/sports/college-football/texas-longhorns/arch-manning-dad-mom-girlfriend-family-peyton-manning-parents/",
-        "https://www.mensjournal.com/news/arch-mannings-parents-how-is-the-texas-qb-related-to-peyton-eli-manning"
+        "https://www.secsports.com/videos/2026/12/mark-richt-reveals-backstory-of-an-unconventional-bulldog-moment",
+        "https://www.espn.in/video/clip/_/id/50686688/mark-richt-reveals-backstory-unconventional-bulldog-moment",
+        "https://www.secsports.com/videos/2026/12/richt-cobb-reflect-on-careers-after-being-named-sec-legends"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOEFow_RDD8aJoPdtA7elVk85eNVUR43JR_CWF2ouWXHHLPdUl_XCP3j8rAyQ",
-      "image_credit": "Heavy.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCBFwuI2UwgV_d0Xr5RiSOISqcoIlSEjzwmSg5J121eMwzjMP8ObH8gqIgexg",
+      "image_credit": "Southeastern Conference",
       "news": [
         {
-          "url": "https://heavy.com/sports/college-football/texas-longhorns/arch-manning-dad-mom-girlfriend-family-peyton-manning-parents/",
-          "title": "Arch Manning: What to Know About Dad, Mom, Girlfriend Rumors & Peyton Manning Connection",
-          "publisher": "Heavy.com",
+          "url": "https://www.secsports.com/videos/2026/12/mark-richt-reveals-backstory-of-an-unconventional-bulldog-moment",
+          "title": "Mark Richt reveals backstory of an unconventional Bulldog moment",
+          "publisher": "Southeastern Conference",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOEFow_RDD8aJoPdtA7elVk85eNVUR43JR_CWF2ouWXHHLPdUl_XCP3j8rAyQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCBFwuI2UwgV_d0Xr5RiSOISqcoIlSEjzwmSg5J121eMwzjMP8ObH8gqIgexg"
         },
         {
-          "url": "https://www.mensjournal.com/news/arch-mannings-parents-how-is-the-texas-qb-related-to-peyton-eli-manning",
-          "title": "Arch Manning’s Parents: How Is the Texas QB Related to Peyton & Eli Manning?",
-          "publisher": "Men's Journal",
+          "url": "https://www.espn.in/video/clip/_/id/50686688/mark-richt-reveals-backstory-unconventional-bulldog-moment",
+          "title": "Mark Richt reveals backstory of an unconventional Bulldog moment",
+          "publisher": "ESPN India",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqSaCXf6l1yY87hr2Hjr1ZMo6abtLCruXLIasaKID4Ac-LYBZZK0M1nswrAiw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTzZF-bfaaHkB6InMRJF_Y4dppErwQ12HlTxaTeAFa8ysj7-7OoKoDb4fZPyM"
+        },
+        {
+          "url": "https://www.secsports.com/videos/2026/12/richt-cobb-reflect-on-careers-after-being-named-sec-legends",
+          "title": "Richt, Cobb reflect on careers after being named SEC Legends",
+          "publisher": "Southeastern Conference",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdFagAMl6QE0IYHd9dTv6RATWP5OygeZX9FZ7Kcf7Gng9Ig8CB45asLY-IoWU"
         }
       ]
     },
     {
-      "query": "ldu quito - independiente del valle",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T21:10:00Z",
+      "query": "wvu basketball",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T21:30:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/ecuador/nota/_/id/17598975/que-necesita-liga-de-quito-para-jugar-la-libertadores-de-2027",
-        "https://www.eltelegrafo.com.ec/noticias/deportes/212/ligapro-2026-asi-se-jugara-la-penultima-fecha-del-campeonato-ecuatoriano",
-        "https://www.primicias.ec/deportes/futbol/aucas-liga-quito-cupo-copa-libertadores-138693/"
+        "https://247sports.com/college/west-virginia/article/wvu-virginia-tech-tv-radio-stream-vegas-odds-and-more-293919239/",
+        "https://wvusports.com/news/2026/12/4/mens-basketball-mountaineers-hokies-to-renew-rivalry-on-saturday-in-morgantown",
+        "https://wvmetronews.com/2026/12/04/mountaineers-set-to-face-hokies-for-first-time-in-11-years/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOuzrZR3sv4yJyncr51fC-MCWqTwVHctuKKU8Au5aZH2xY4pH8y3ks1izKOYs",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9YaMx38LReMogDGxL4tuKhf2sut8mNKOzPcgqYgM_KaXXEI-CPgg9DG0JZBU",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/ecuador/nota/_/id/17598975/que-necesita-liga-de-quito-para-jugar-la-libertadores-de-2027",
-          "title": "¿Qué necesita Liga de Quito para jugar la Libertadores de 2027?",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOuzrZR3sv4yJyncr51fC-MCWqTwVHctuKKU8Au5aZH2xY4pH8y3ks1izKOYs"
-        },
-        {
-          "url": "https://www.eltelegrafo.com.ec/noticias/deportes/212/ligapro-2026-asi-se-jugara-la-penultima-fecha-del-campeonato-ecuatoriano",
-          "title": "LigaPro 2026: así se jugará la penúltima fecha del campeonato ecuatoriano",
-          "publisher": "El Telégrafo (por eliminar)",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYpzlrulnAcT3O4lyR7rZk1TYVSpXrrGEHoKUl1piuhm8kaXBdpJ30NTFd7Yc"
-        },
-        {
-          "url": "https://www.primicias.ec/deportes/futbol/aucas-liga-quito-cupo-copa-libertadores-138693/",
-          "title": "Aucas y Liga de Quito van en busca del último cupo a la Copa Libertadores 2027",
-          "publisher": "Primicias",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSihgW-qB8ZBYKcMtpBVHlHJBrsqWQkCnWz24H1r-8jcQ5snX_Fzt9e7f0bMWo"
-        }
-      ]
-    },
-    {
-      "query": "steve sarkisian wife",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T21:10:00Z",
-      "related_news_urls": [
-        "https://www.complex.com/sports/a/anne-erickson/steve-sarkisian-wife-loreal-announcement",
-        "https://www.si.com/onsi/athlete-lifestyle/fashion/steve-sarkisian-wife-loreal-shares-exciting-career-news-before-texas-georgia-game",
-        "https://athlonsports.com/college-football/steve-sarkisians-wife-shares-personal-update-before-sec-championship-game"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwLU87fei8eF4-td_cRIa6wjJxPW7auS2bzwf9YmrdaXvFm6wZ8nwCe4ysQdI",
-      "image_credit": "Complex",
-      "news": [
-        {
-          "url": "https://www.complex.com/sports/a/anne-erickson/steve-sarkisian-wife-loreal-announcement",
-          "title": "Steve Sarkisian's Wife Loreal Makes Special Announcement Before Texas-Georgia Game",
-          "publisher": "Complex",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwLU87fei8eF4-td_cRIa6wjJxPW7auS2bzwf9YmrdaXvFm6wZ8nwCe4ysQdI"
-        },
-        {
-          "url": "https://www.si.com/onsi/athlete-lifestyle/fashion/steve-sarkisian-wife-loreal-shares-exciting-career-news-before-texas-georgia-game",
-          "title": "Steve Sarkisian's Wife Loreal Shares Exciting Career News Before Texas-Georgia Game",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKIlk0v-kC9ObxZqG-bpAnczNeRRsdfqGRhVLwo0765xJXr5tmKYoxPStBD8I"
-        },
-        {
-          "url": "https://athlonsports.com/college-football/steve-sarkisians-wife-shares-personal-update-before-sec-championship-game",
-          "title": "Steve Sarkisian’s Wife Shares Personal Update Before SEC Championship Game",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQA2HRyKMTldGkibPUJ43v-CJyxZMqkh2Z9m6XfcVj36c2YULhCddS7o9IyBZ4"
-        }
-      ]
-    },
-    {
-      "query": "college football playoffs",
-      "approx_searches": "200000+",
-      "published_at": "2026-12-05T21:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech",
-        "https://www.nytimes.com/athletic/7834100/2026/12/05/college-football-conference-championship-playoff-scenarios-takeaways/",
-        "https://utahutes.com/news/2026/12/4/utah-football-wins-big-12-championship"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiGXougcTbMbLTYMLpCM4FGhUgNWFm7FFTcVOT99WUMrFnqGUbs1p_jUQ_6lU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50690581/utah-preserves-perfect-season-wins-big-12-title-texas-tech",
-          "title": "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiGXougcTbMbLTYMLpCM4FGhUgNWFm7FFTcVOT99WUMrFnqGUbs1p_jUQ_6lU"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7834100/2026/12/05/college-football-conference-championship-playoff-scenarios-takeaways/",
-          "title": "College Football Playoff takeaways: Utah secures bye, Boise State all but owns the G6 spot",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-tzuCZ-9IJgtfiwwAqZMLXWxYo0FMk_OmKnKcKjDk6KwHvFit3uvWoeJfYmI"
-        },
-        {
-          "url": "https://utahutes.com/news/2026/12/4/utah-football-wins-big-12-championship",
-          "title": "Dampier’s Heisman Moment Leads No. 2 Utes to Big 12 Title - University of Utah Athletics",
-          "publisher": "UtahUtes.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCD9GkuaXiRIIIHdzy_9C24Q9D70pVXiz6kNnUQur8aZJ-c95DEywnnWAc6wk"
-        }
-      ]
-    },
-    {
-      "query": "georgia football schedule",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-05T21:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-        "https://www.cbssports.com/college-football/news/draftkings-promo-code-get-150-bonus-for-georgia-texas-indiana-ucla-college-football-championship-week/",
-        "https://www.ncaa.com/news/football/article/2026-12-03/how-conference-championships-will-impact-college-football-playoff-rankings"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV6wIBXiCr--LqvsLDhRM84YE4e8LtOWG5hgJdTnCYfTWy7ZLwO7R6xX9jpW4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-          "title": "Connelly: Breaking down all 10 conference championship games",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV6wIBXiCr--LqvsLDhRM84YE4e8LtOWG5hgJdTnCYfTWy7ZLwO7R6xX9jpW4"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/draftkings-promo-code-get-150-bonus-for-georgia-texas-indiana-ucla-college-football-championship-week/",
-          "title": "DraftKings promo code: Get $150 bonus for Georgia-Texas, Indiana-UCLA, college football Championship Week",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo-YPFNHGQseJHnY87tW9lQDSEOXXkt022b641fOm6xmemI5kmT0oiodLho_U"
-        },
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-03/how-conference-championships-will-impact-college-football-playoff-rankings",
-          "title": "How conference championships will impact the final College Football Playoff rankings",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFK9U-2Q6TVuYa93RSpes6F9azEJeC2G_0D-Z-_8WEq1GXOTyVXM7J7Yk21V0"
-        }
-      ]
-    },
-    {
-      "query": "prince harry king charles secret meeting",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T21:00:00Z",
-      "related_news_urls": [
-        "https://pagesix.com/2026/12/05/royal-family/what-prince-harrys-secret-meeting-with-king-charles-really-means-for-his-future-as-a-royal/",
-        "https://www.hellomagazine.com/royalty/939085/reason-meghan-markle-didnt-join-prince-harry-reunion-king-charles/",
-        "https://people.com/prince-harry-secretly-reunited-with-king-charles-at-balmoral-for-first-time-since-moving-back-to-the-u-k-12286065"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7LXhIDQ_k9vN6xY7SzNHQR2krxoZrdAyVGR4HAfOF7OPcA-c4yaCzE7prYxg",
-      "image_credit": "Page Six",
-      "news": [
-        {
-          "url": "https://pagesix.com/2026/12/05/royal-family/what-prince-harrys-secret-meeting-with-king-charles-really-means-for-his-future-as-a-royal/",
-          "title": "Exclusive | What Prince Harry’s secret meeting with King Charles really means for his future as a royal",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7LXhIDQ_k9vN6xY7SzNHQR2krxoZrdAyVGR4HAfOF7OPcA-c4yaCzE7prYxg"
-        },
-        {
-          "url": "https://www.hellomagazine.com/royalty/939085/reason-meghan-markle-didnt-join-prince-harry-reunion-king-charles/",
-          "title": "Why Meghan Markle didn't join Prince Harry for face-to-face reunion with King Charles",
-          "publisher": "HELLO!",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyouGBLkkEjt20a6pbEeOygt1CDR5U4_wDOTZaEWG33RripjO3qB7v7Wrnn6s"
-        },
-        {
-          "url": "https://people.com/prince-harry-secretly-reunited-with-king-charles-at-balmoral-for-first-time-since-moving-back-to-the-u-k-12286065",
-          "title": "Prince Harry Secretly Reunited with King Charles at Balmoral for First Time Since Moving Back to the U.K.",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV_ZVyiRJWjdeaMK1bmnszDgG-YriUoPcgb6wPQZujIhEAs7XPqWEFE4o8rL0"
-        }
-      ]
-    },
-    {
-      "query": "carson beck",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T21:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
-        "https://sports.yahoo.com/nfl/breaking-news/article/kedon-slovis-will-become-cardinals-fifth-starting-qb-in-6-weeks-on-sunday-vs-eagles-191401541.html",
-        "https://www.nfl.com/news/cardinals-kedon-slovis-starting-qb-vs-eagles-carson-beck-out"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLiUlkw7yn0WvMw6Uvn3gYTTySoVXAJqyDbmk81NiLshu9Gum2OOsyFZgMIZM",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50685826/cardinals-slovis-make-1st-career-start-beck-ruled-out",
-          "title": "Cardinals QB Kedon Slovis to make 1st career start with Carson Beck ruled out",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLiUlkw7yn0WvMw6Uvn3gYTTySoVXAJqyDbmk81NiLshu9Gum2OOsyFZgMIZM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/kedon-slovis-will-become-cardinals-fifth-starting-qb-in-6-weeks-on-sunday-vs-eagles-191401541.html",
-          "title": "Kedon Slovis will become Cardinals' fifth starting QB in 6 weeks on Sunday vs. Eagles",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNA-llHiRihGfMkRFzNlXbDuZ_1-kOiCQAF2N7_jsoz9i8F4Kf10kuvAJrB-4"
-        },
-        {
-          "url": "https://www.nfl.com/news/cardinals-kedon-slovis-starting-qb-vs-eagles-carson-beck-out",
-          "title": "Cardinals' Kedon Slovis to make first start vs. Eagles, Arizona's fifth starting QB in six weeks",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOsb1oGELSHZ5zgxwnM4YirTZ8K59UTfH_Ms3GqvQc9ePNKdwLNsneJwhorzw"
-        }
-      ]
-    },
-    {
-      "query": "colin simmons",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T21:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50692353/sources-texas-colin-simmons-set-play-sec-title-game",
-        "https://247sports.com/college/texas/article/edge-colin-simmons-ol-brandon-baker-and-andre-cojoe-once-again-questionable-in-fridays-sec-report-293900662/",
-        "https://www.burntorangenation.com/texas-longhorns-football/108482/colin-simmons-injury-texas-longhorns-geoergia-bulldogs"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRQb9RkCeRL-vDQwPuzxoCDIaIDfvA1Ylt-sQrcJSTjq_k4JJMFyMosdkl-G4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50692353/sources-texas-colin-simmons-set-play-sec-title-game",
-          "title": "Texas' Colin Simmons ready for full workload vs. Georgia, sources say",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRQb9RkCeRL-vDQwPuzxoCDIaIDfvA1Ylt-sQrcJSTjq_k4JJMFyMosdkl-G4"
-        },
-        {
-          "url": "https://247sports.com/college/texas/article/edge-colin-simmons-ol-brandon-baker-and-andre-cojoe-once-again-questionable-in-fridays-sec-report-293900662/",
-          "title": "Edge Colin Simmons, OL Brandon Baker and Andre Cojoe once again questionable in Friday's SEC report",
+          "url": "https://247sports.com/college/west-virginia/article/wvu-virginia-tech-tv-radio-stream-vegas-odds-and-more-293919239/",
+          "title": "WVU-Virginia Tech: TV, radio, stream, Vegas odds and more",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQELi3HlvNhRYkqjDVX_CNSwEqY9zO9aSYzQrY5-z7F83lknmMXIqH7fml_pUM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9YaMx38LReMogDGxL4tuKhf2sut8mNKOzPcgqYgM_KaXXEI-CPgg9DG0JZBU"
         },
         {
-          "url": "https://www.burntorangenation.com/texas-longhorns-football/108482/colin-simmons-injury-texas-longhorns-geoergia-bulldogs",
-          "title": "Texas edge Colin Simmons expected to play against Georgia",
-          "publisher": "Burnt Orange Nation",
+          "url": "https://wvusports.com/news/2026/12/4/mens-basketball-mountaineers-hokies-to-renew-rivalry-on-saturday-in-morgantown",
+          "title": "Mountaineers, Hokies to Renew Rivalry on Saturday in Morgantown",
+          "publisher": "West Virginia University Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCNHq-jvhEds0E2E9qdUgXrDF3i9NliAN3h_ilER3xjAItIhv25oK2MQEzYYI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlPnLG6Fn1VrNiq-Nl4tLUmh1e7OHmt17eG5zp4uYnGFA3OtpkRGIa8dgTtIY"
+        },
+        {
+          "url": "https://wvmetronews.com/2026/12/04/mountaineers-set-to-face-hokies-for-first-time-in-11-years/",
+          "title": "Mountaineers set to face Hokies for first time in 11 years",
+          "publisher": "WV MetroNews",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYuaOsHPyKSxP34rgLqt-05jl4FhagpAhFJK1IjmPa0FIYpARKGBCSeRW1SpU"
+        }
+      ]
+    },
+    {
+      "query": "kirk herbstreit",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T21:30:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25541636-did-jeremiah-smith-call-out-hater-desmond-howard-after-video-heisman-trophy-comments",
+        "https://www.si.com/fannation/college/cfb-hq/news/kirk-herbstreit-under-fire-over-jeremiah-smith-take-college-gameday",
+        "https://sports.yahoo.com/college-football/articles/jeremiah-smith-breaks-silence-6-194728657.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiviCnmZZDJlLNc9s3nrO8mJXJITXaFUqKtZK9Sakliau7CZnT5qgRFmrn7MA",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25541636-did-jeremiah-smith-call-out-hater-desmond-howard-after-video-heisman-trophy-comments",
+          "title": "Did Jeremiah Smith Call Out 'Hater' Desmond Howard After Video of Heisman Trophy Comments?",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiviCnmZZDJlLNc9s3nrO8mJXJITXaFUqKtZK9Sakliau7CZnT5qgRFmrn7MA"
+        },
+        {
+          "url": "https://www.si.com/fannation/college/cfb-hq/news/kirk-herbstreit-under-fire-over-jeremiah-smith-take-college-gameday",
+          "title": "Kirk Herbstreit Under Fire Over Jeremiah Smith Take on ‘College GameDay’",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjX6Oq0EdTq3HtvbN85WFlpTCtn-GYE7xrymRdfeWphccjzIQq3oR4iP72gSY"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-breaks-silence-6-194728657.html",
+          "title": "Jeremiah Smith Breaks Silence With 6-Word Message as Desmond Howard Refuses to Pick OSU WR for Heisman",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSIHIqcrtd8vXrz1FYsq_TL210xq4fHuwo3YZvHPiBDqme-hlXvt2W1yxHB58"
+        }
+      ]
+    },
+    {
+      "query": "ut",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T21:30:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/opinion/backlash-against-clarence-thomas-reveals-academic-freedom-america",
+        "https://news.utexas.edu/2026/12/04/thirteen-ut-faculty-members-receive-nsf-career-awards/",
+        "https://www.statesman.com/news/local/article/austin-muny-golf-course-ut-development-deal-22550283.php"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwRsvdWSbOerqjoWCJNPosAFEzdAxN7LPUMq6toVUwXYCJ0zlO_Qd6cVqgeGQ",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/opinion/backlash-against-clarence-thomas-reveals-academic-freedom-america",
+          "title": "What the backlash against Clarence Thomas reveals about academic freedom in America",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwRsvdWSbOerqjoWCJNPosAFEzdAxN7LPUMq6toVUwXYCJ0zlO_Qd6cVqgeGQ"
+        },
+        {
+          "url": "https://news.utexas.edu/2026/12/04/thirteen-ut-faculty-members-receive-nsf-career-awards/",
+          "title": "13 UT Faculty Members Receive NSF CAREER Awards",
+          "publisher": "UT News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZegmx2K65L9XbxqQpg4PFtHR4CyDgw2VBM__oUhmG7jqYWeoJw3TFBbItq9E"
+        },
+        {
+          "url": "https://www.statesman.com/news/local/article/austin-muny-golf-course-ut-development-deal-22550283.php",
+          "title": "Austin takes major step towards owning and preserving historic Muny golf course",
+          "publisher": "Austin American-Statesman",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFgLCHuW7UZwAO1G4yFwoDeuTI-iF2vYcQrDVbzHUbzPUBQew-CFbINx1D4Xw"
+        }
+      ]
+    },
+    {
+      "query": "anderson silva",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T21:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mma/articles/dana-white-says-ufc-legend-160158333.html",
+        "https://boxing-social.com/news/that-guy-wont-talk-to-me-silvas-ufc-exit-still-hasnt-been-forgotten-as-dana-white-reveals-their-fallout/",
+        "https://mmasucka.com/news/wont-talk-to-me-to-this-day-dana-white-reveals-anderson-silva-fallout-over-retirement-advice/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2A6pr93unAMjlM15xDthnNZ0CMjKg35SYfbnTzNkCFpMlNyeuJ9yk8YPZOrk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mma/articles/dana-white-says-ufc-legend-160158333.html",
+          "title": "Dana White says UFC legend still isn’t talking to him after his unwanted retirement advice",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2A6pr93unAMjlM15xDthnNZ0CMjKg35SYfbnTzNkCFpMlNyeuJ9yk8YPZOrk"
+        },
+        {
+          "url": "https://boxing-social.com/news/that-guy-wont-talk-to-me-silvas-ufc-exit-still-hasnt-been-forgotten-as-dana-white-reveals-their-fallout/",
+          "title": "'That guy won't talk to me' — Silva's UFC exit still hasn't been forgotten as Dana White reveals their fallout",
+          "publisher": "Boxing Social",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyV0cYIoX4c4WK7R2xkg0YH_3rh92aI8vKYwxe9JZI7SZ8KZI-CBsIV5Hy4Tk"
+        },
+        {
+          "url": "https://mmasucka.com/news/wont-talk-to-me-to-this-day-dana-white-reveals-anderson-silva-fallout-over-retirement-advice/",
+          "title": "“Won’t Talk to Me to This Day”: Dana White Reveals Anderson Silva Fallout Over Retirement Advice",
+          "publisher": "MMA Sucka",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQabZfnt3CDwO0xTJdoPAMjc_ZKOIXKPK9UsET-UzhQwLkZ6C6IsFymapJz0RM"
+        }
+      ]
+    },
+    {
+      "query": "usc vs oregon",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T21:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/oregon/article/oregon-basketball-returns-home-searching-for-answers-ahead-of-no-22-usc-matchup-293883937/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/oregon-ducks-basketball-22-usc-200000579.html",
+        "https://www.oregonlive.com/tv/2026/12/where-to-watch-usc-vs-oregon-college-basketball-for-free.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQaQ8xKRjhJWiEsxp7GaHGFRnJVdduyfoScbSkEq1O9XTjnzuKSz9BAivqNAU",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/oregon/article/oregon-basketball-returns-home-searching-for-answers-ahead-of-no-22-usc-matchup-293883937/",
+          "title": "Oregon basketball returns home searching for answers ahead of No. 22 USC matchup",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQaQ8xKRjhJWiEsxp7GaHGFRnJVdduyfoScbSkEq1O9XTjnzuKSz9BAivqNAU"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/oregon-ducks-basketball-22-usc-200000579.html",
+          "title": "Oregon Ducks Basketball: #22 USC at Oregon 12-05-26 Game Thread",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkBF0wNJZouNLSlpt8QTWZP7kArn3GL2ohMLXwWt9m3KJSUxeKJ_gmMWz0fPU"
+        },
+        {
+          "url": "https://www.oregonlive.com/tv/2026/12/where-to-watch-usc-vs-oregon-college-basketball-for-free.html",
+          "title": "Where to watch USC vs. Oregon college basketball for free",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpg76vhVq7GOIZ4j0nCkhN4ZAbBOR4qWgAJsGJmhS2zelg-H9ucHoT23ewtaM"
         }
       ]
     }
