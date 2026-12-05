@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T10:30:58.902543Z",
+  "checked_at": "2026-12-05T11:01:08.998843Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "tornado warning",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T10:40:00Z",
+      "related_news_urls": [
+        "https://www.wtvm.com/2026/12/04/tornado-warning-surrounding-counties/",
+        "https://www.yahoo.com/news/videos/multiple-reported-tornadoes-strike-south-001632700.html",
+        "https://www.modernghana.com/videonews/nbc/1/766305"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH6vP5Tfwka-jBBer_tTRJ3tCR7cc-04eeBQ4_npIm-rh6adsO7wH3iKWaXRc",
+      "image_credit": "WTVM.com",
+      "news": [
+        {
+          "url": "https://www.wtvm.com/2026/12/04/tornado-warning-surrounding-counties/",
+          "title": "WATCH: Tornado Warnings issued for multiple counties",
+          "publisher": "WTVM.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH6vP5Tfwka-jBBer_tTRJ3tCR7cc-04eeBQ4_npIm-rh6adsO7wH3iKWaXRc"
+        },
+        {
+          "url": "https://www.yahoo.com/news/videos/multiple-reported-tornadoes-strike-south-001632700.html",
+          "title": "Multiple reported tornadoes strike in the South",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrg9GL5ZokK_O3daZVueIQhi1aRElsNqNYfSlu9va27d_7mV_pgpFRGPumigo"
+        },
+        {
+          "url": "https://www.modernghana.com/videonews/nbc/1/766305",
+          "title": "Multiple reported tornadoes strike in the South",
+          "publisher": "Modern Ghana",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMOKmYBNPBvSpUJKEZL_UoVigUsIxgKfvOs4AZyv2kwwpk69ZS_brJFiES7wE"
+        }
+      ]
+    },
+    {
+      "query": "tornado",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T10:40:00Z",
+      "related_news_urls": [
+        "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+        "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes",
+        "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50",
+      "image_credit": "FOX 4 News Dallas-Fort Worth",
+      "news": [
+        {
+          "url": "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+          "title": "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50"
+        },
+        {
+          "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes",
+          "title": "Tornadoes, widespread damaging winds possible in South this weekend",
+          "publisher": "The Weather Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdF7vaplSav2ZrR8lMBAvD6PmdoNmyzf-HhM1cwqXOWVKiMnTJdntO8cyutXY"
+        },
+        {
+          "url": "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400",
+          "title": "DFW Forecast: Severe thunderstorms possible Saturday",
+          "publisher": "WFAA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStcNqWuCpunmAUpTpQLAGvxElaprRUxaZSP43-OOMr5Zsw82DBxn1TjfPuUyk"
+        }
+      ]
+    },
+    {
+      "query": "saturday night live amanda seyfried; don toliver",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T10:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/weird-amanda-seyfried-hasn-t-214458029.html",
+        "https://www.9news.com/article/entertainment/television/saturday-night-live-this-weekend-december-5/73-2dbc704f-404b-464f-a6d2-71cfe80eeec1",
+        "https://mashable.com/entertainment/amanda-seyfried-snl-promo"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC_Ztbo8eMYJejTpnZVI7CqENn17tJfCiduoWt59b3J9ayqNjy2WEcXqalUfo",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/weird-amanda-seyfried-hasn-t-214458029.html",
+          "title": "It’s weird that Amanda Seyfried hasn’t done more comedy, right?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC_Ztbo8eMYJejTpnZVI7CqENn17tJfCiduoWt59b3J9ayqNjy2WEcXqalUfo"
+        },
+        {
+          "url": "https://www.9news.com/article/entertainment/television/saturday-night-live-this-weekend-december-5/73-2dbc704f-404b-464f-a6d2-71cfe80eeec1",
+          "title": "'Saturday Night Live' sets star-studded December lineup",
+          "publisher": "9News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6ti4hvPWuT9OxWqrOX2nW3Fc_gkAX7sXZ8hxYMSmWTNN0367ern09-3SGjEQ"
+        },
+        {
+          "url": "https://mashable.com/entertainment/amanda-seyfried-snl-promo",
+          "title": "Amanda Seyfried keeps it deadpan during her 'SNL' promos",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEFjBvXURto_c9ug6vYdbIIAsA9Caa1H2C_REFPaNG2Id5PEfgkx5OjkRCMr4"
+        }
+      ]
+    },
+    {
+      "query": "estados unidos",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T10:30:00Z",
+      "related_news_urls": [
+        "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+        "https://cnnespanol.cnn.com/2026/12/04/eeuu/rescatan-piloto-caida-caza-estrecho-ormuz-trax",
+        "https://apnews.com/article/iran-eeuu-ormuz-estrecho-avion-combate-d34d591117e603c4abe6941c23e75165"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHnW2E7MUOCqiTjpedelNrH88tIcN3mABOXW4JSV5nzhfO3SH3ilRsYuyyZ1g",
+      "image_credit": "EL PAÍS",
+      "news": [
+        {
+          "url": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+          "title": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHnW2E7MUOCqiTjpedelNrH88tIcN3mABOXW4JSV5nzhfO3SH3ilRsYuyyZ1g"
+        },
+        {
+          "url": "https://cnnespanol.cnn.com/2026/12/04/eeuu/rescatan-piloto-caida-caza-estrecho-ormuz-trax",
+          "title": "Rescatan a un piloto tras la caída de un caza estadounidense cerca del estrecho de Ormuz, según fuentes",
+          "publisher": "CNN en Español",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHt2N34vVXzv_EepEb8ZU3yhGc-oS5WbhkrAQJ8u216GeaWGF3Vbm1IgCX4F8"
+        },
+        {
+          "url": "https://apnews.com/article/iran-eeuu-ormuz-estrecho-avion-combate-d34d591117e603c4abe6941c23e75165",
+          "title": "Un caza F-16 de EEUU cae en el estrecho de Ormuz y un dron naval ayuda a rescatar al piloto",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsPDERzPVaYk9o2Nqi1Nv3jW4Q6yzE3FJx7trIusv6NpzBhsZnaxxsLjUiSpM"
+        }
+      ]
+    },
     {
       "query": "mac",
       "approx_searches": "200+",
@@ -13,7 +153,7 @@
       "related_news_urls": [
         "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/",
         "https://www.macobserver.com/news/applecare-for-mac-gets-a-price-increase-heres-what-each-plan-costs-now/",
-        "https://periskopi.com/en/2026/12/applecare-mac-monthly-costs-rise-plans-fall-cbea34"
+        "https://www.digitaltrends.com/computing/apples-latest-applecare-price-changes-bring-good-and-bad-news-for-mac-owners/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB_2JoBIoaqLQbzAks285gE5kVxaezQR8lVQGGTq_vV-fSF43eBhhjhMJne5c",
       "image_credit": "MacRumors",
@@ -33,11 +173,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa1T_Yw_-NsK4XosGEbxDwZ1zMlRGm0L1Ilwowh1OQ34ZYGm4xNtheX8WZQGk"
         },
         {
-          "url": "https://periskopi.com/en/2026/12/applecare-mac-monthly-costs-rise-plans-fall-cbea34",
-          "title": "AppleCare+ for Mac: monthly costs rise, some plans fall",
-          "publisher": "Periskopi",
+          "url": "https://www.digitaltrends.com/computing/apples-latest-applecare-price-changes-bring-good-and-bad-news-for-mac-owners/",
+          "title": "Apple’s latest AppleCare+ price changes bring good and bad news for Mac owners",
+          "publisher": "Digital Trends",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqioYUSTPZpG6coptYJSFa1XvO32HmiNsfPYZWG2wTwqAayV6c-SIJo31FR48"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwV8P5o8KdFh3BjhJ61hdayr4ixuBK0QkGNJFAn1kT8yfo5dyiFTA4doEuQdM"
         }
       ]
     },
@@ -77,48 +217,13 @@
       ]
     },
     {
-      "query": "bitcoin price elon musk",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-05T09:30:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
-        "https://www.businessinsider.com/ai-digital-encryption-cryptocurrency-bank-account-threat-nsa-elon-musk-2026-12",
-        "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMdDtQ4KGLm0A4cu-zoJTscHH3pnNdLShPMZ0k6SXwPp7aHyn1JfWLrDfSqI4",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
-          "title": "Elon Musk agrees Bitcoin can recover from crash",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMdDtQ4KGLm0A4cu-zoJTscHH3pnNdLShPMZ0k6SXwPp7aHyn1JfWLrDfSqI4"
-        },
-        {
-          "url": "https://www.businessinsider.com/ai-digital-encryption-cryptocurrency-bank-account-threat-nsa-elon-musk-2026-12",
-          "title": "Elon Musk says there's 'no immediate risk' to your bank account or crypto wallet from recent AI breakthroughs",
-          "publisher": "Business Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCW-Fa_TrdxyA6MYsNvszqUI-GIFEgBC1u_TyG2zzvw4EKmZxW7BQ31_2m_AA"
-        },
-        {
-          "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
-          "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
-          "publisher": "unchainedcrypto.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHUoBezDk1z3T5J0Fhxit94zve7pDLb4ZUd5F0BBj302kp7dwn3oyjvrd9dUw"
-        }
-      ]
-    },
-    {
       "query": "denver weather snow forecast",
       "approx_searches": "1000+",
       "published_at": "2026-12-05T08:50:00Z",
       "related_news_urls": [
         "https://www.foxweather.com/weather-news/coast-to-coast-storm-west-snow-storms-flooding-forecast",
         "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-days-for-another-weekend-snowstorm/",
-        "https://www.cpr.org/2026/12/04/heavy-snow-colorado-tonight/"
+        "https://www.fox21news.com/weather/weekend-snowstorm-expected-in-southern-colorado/"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6uqr8zLvAfNr7hYDYn3mklUCWOodGqclQsalViZFt2TXgRwuVZWjbcE1ofSk",
       "image_credit": "FOX Weather",
@@ -138,11 +243,46 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY"
         },
         {
-          "url": "https://www.cpr.org/2026/12/04/heavy-snow-colorado-tonight/",
-          "title": "Heavy snow is coming to Colorado tonight, bringing up to 10 inches across the mountains",
-          "publisher": "Colorado Public Radio",
+          "url": "https://www.fox21news.com/weather/weekend-snowstorm-expected-in-southern-colorado/",
+          "title": "Weekend snowstorm expected in Southern Colorado",
+          "publisher": "FOX21 News Colorado",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbNol-UhS2mjwPkcy5vBgNSbHxcVPEDwwGQ8ToEEynkKLKeRh5kroYlMdyONw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfRnYWxbVW8yqm9-Gftry_0DVVRugPv_T3iUZgFNtyyCKuO-lWW02vntmAURw"
+        }
+      ]
+    },
+    {
+      "query": "miles teller",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T08:50:00Z",
+      "related_news_urls": [
+        "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama",
+        "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
+        "https://www.ynetnews.com/culture/article/ski5czcyxg"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwa2GspZ_1ecAUikiwUBo-syXFUZG1fzRobaDn1EUfXtFAwwTBNuN1g3tMa5k",
+      "image_credit": "Jacobin",
+      "news": [
+        {
+          "url": "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama",
+          "title": "Paper Tiger and the Mystery of James Gray’s Career",
+          "publisher": "Jacobin",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwa2GspZ_1ecAUikiwUBo-syXFUZG1fzRobaDn1EUfXtFAwwTBNuN1g3tMa5k"
+        },
+        {
+          "url": "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
+          "title": "James Gray Celebrates the ‘Most Beautiful Art Form the Human Race Has Ever Invented’ at IndieWire Honors",
+          "publisher": "IndieWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqMxH9JaoAZsnnR2aG_m8MeASVDuR1FPGP2lhpnfGdTBRQNZBwroo723Opy6k"
+        },
+        {
+          "url": "https://www.ynetnews.com/culture/article/ski5czcyxg",
+          "title": "Everyone is talking about Adam Driver, but Scarlett Johansson is the heart of ‘Paper Tiger’",
+          "publisher": "Ynetnews",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy72uEQUm9w8z7IBKSI4TwCZitgbRS377y6Ml5zpe_Ylw-JaxW1kEUCkBKIlo"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "E! News",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbaQAJR672_JcJoIH-2N6-smy6h-RZLKi_0_sTYouUZrfXxw8jWIhFOW7UPCs"
-        }
-      ]
-    },
-    {
-      "query": "invincible",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T08:50:00Z",
-      "related_news_urls": [
-        "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
-        "https://gamingbolt.com/invincible-vs-drops-hilarious-new-trailer-for-agent-spider-out-on-december-8th",
-        "https://cwibc.co.id/en/invincible-vs-agent-spider-moveset"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_tVE22-5l5Pg4dt5Yj-_-ExKUykCZ5sESFcSxrYUkim4MHJbWZ1DlOk1msn8",
-      "image_credit": "IGN",
-      "news": [
-        {
-          "url": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
-          "title": "Invincible VS Is Adding a Spider-Man Parody, Complete With a Riff on Gwen Stacy's Brutal Death Scene",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_tVE22-5l5Pg4dt5Yj-_-ExKUykCZ5sESFcSxrYUkim4MHJbWZ1DlOk1msn8"
-        },
-        {
-          "url": "https://gamingbolt.com/invincible-vs-drops-hilarious-new-trailer-for-agent-spider-out-on-december-8th",
-          "title": "Invincible VS Drops Hilarious New Trailer For Agent Spider, Out on December 8th",
-          "publisher": "GamingBolt",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS37575wGV-SiVDnSL1XlAClZ_11HQLzdRiYfYsER5NSeH0Hrvu_VrIz84CWI0"
-        },
-        {
-          "url": "https://cwibc.co.id/en/invincible-vs-agent-spider-moveset",
-          "title": "Invincible VS Reveals Agent Spider Moveset and Gwen Stacy Parody",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkepAKtXGdEzsEcTklXrW8bkm0AtlUiAaZ6BqVKG7Eh7VXql0u7Kr3oPhFZns"
-        }
-      ]
-    },
-    {
-      "query": "miles teller",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T08:50:00Z",
-      "related_news_urls": [
-        "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama",
-        "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
-        "https://www.ynetnews.com/culture/article/ski5czcyxg"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwa2GspZ_1ecAUikiwUBo-syXFUZG1fzRobaDn1EUfXtFAwwTBNuN1g3tMa5k",
-      "image_credit": "Jacobin",
-      "news": [
-        {
-          "url": "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama",
-          "title": "Paper Tiger and the Mystery of James Gray’s Career",
-          "publisher": "Jacobin",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwa2GspZ_1ecAUikiwUBo-syXFUZG1fzRobaDn1EUfXtFAwwTBNuN1g3tMa5k"
-        },
-        {
-          "url": "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
-          "title": "James Gray Celebrates the ‘Most Beautiful Art Form the Human Race Has Ever Invented’ at IndieWire Honors",
-          "publisher": "IndieWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqMxH9JaoAZsnnR2aG_m8MeASVDuR1FPGP2lhpnfGdTBRQNZBwroo723Opy6k"
-        },
-        {
-          "url": "https://www.ynetnews.com/culture/article/ski5czcyxg",
-          "title": "Everyone is talking about Adam Driver, but Scarlett Johansson is the heart of ‘Paper Tiger’",
-          "publisher": "Ynetnews",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy72uEQUm9w8z7IBKSI4TwCZitgbRS377y6Ml5zpe_Ylw-JaxW1kEUCkBKIlo"
-        }
-      ]
-    },
-    {
-      "query": "meghan markle",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T08:40:00Z",
-      "related_news_urls": [
-        "https://people.com/prince-harry-requested-king-charles-top-aide-not-take-part-security-decision-12322284",
-        "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-        "https://www.bbc.com/news/articles/c63dg0793zyvo"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOEWLA3al-jzqXh-Q0LCjY0IW-nwQhm3LiedZVzbAv3SV4-qCV8ucby55QzQ",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/prince-harry-requested-king-charles-top-aide-not-take-part-security-decision-12322284",
-          "title": "Prince Harry Requested That King Charles’ Top Aide Not Take Part in Security Decision",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOEWLA3al-jzqXh-Q0LCjY0IW-nwQhm3LiedZVzbAv3SV4-qCV8ucby55QzQ"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFvy3yLG05wQqfmqW4aOVOEWPSf3DOCNHwY1zLnMwHSnCQ0bwtwLzEWq63-s4"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/c63dg0793zyvo",
-          "title": "Duke and Duchess of Sussex denied extra police protection",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGz2p3_u5EoWQ41FaCqxRO34Pzx55VLbG2OZsAeMULSQW1RIjevQ3fRxMvN08"
-        }
-      ]
-    },
-    {
-      "query": "today wordle hints",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T08:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html",
-        "https://parade.com/living/wordle-today-hint-answer-1995-saturday-december-5-2026",
-        "https://ftw.usatoday.com/story/tech/gaming/2026/12/05/wordle-hint-today-clues-december-5-2026/93085414007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSurMcjR4S3fTKTOVZ4zm7_vCUgG5xA-sQw3cYtbmrQXAYndP00jAK6BmQJ110",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html",
-          "title": "Today’s Wordle Hints for December 5, 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSurMcjR4S3fTKTOVZ4zm7_vCUgG5xA-sQw3cYtbmrQXAYndP00jAK6BmQJ110"
-        },
-        {
-          "url": "https://parade.com/living/wordle-today-hint-answer-1995-saturday-december-5-2026",
-          "title": "NYT Wordle Today #1995: Hint and Answer for Saturday, December 5",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNbQe146EgR-FCDx_QTzKn-meG2r81C2DkHCjdXG6JSHH6Y0eyK7SO31mqRco"
-        },
-        {
-          "url": "https://ftw.usatoday.com/story/tech/gaming/2026/12/05/wordle-hint-today-clues-december-5-2026/93085414007/",
-          "title": "Wordle hint today: Clues for December 5 2026 NYT puzzle #1995",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiDvD2eq4CLG2A7b_lW99tBGJxFX6M6s-HvVSpVkhrbsB6HpDMhqL1-jlRVaE"
         }
       ]
     }
