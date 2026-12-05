@@ -68,17 +68,17 @@ export function filterActiveTickets(candidates,{
 }={}){
  const allowed=[],deferred=[];
  const limit=Number.isInteger(maxLookAhead)?Math.max(1,Math.min(500,maxLookAhead)):500;
- const examined=(Array.isArray(candidates)?candidates:[]).slice(0,limit);
+ const available=Array.isArray(candidates)?candidates:[];
  // A signed owner request to finish a specific old job must also be able to
  // execute the SAME ticket's SAME repository prerequisite stages. Otherwise
  // the selected parent remains stuck behind its old, aged-out dependencies.
  // This is age-selection only: each predecessor still goes through all
  // owner/security, repository, retry, lease and source-review gates.
  const root=requested?.ticketId&&requested?.jobId
-  ?examined.find(c=>c.ticket?.id===requested.ticketId&&c.job?.id===requested.jobId):null;
+  ?available.find(c=>c.ticket?.id===requested.ticketId&&c.job?.id===requested.jobId):null;
  const selectedDependencies=new Set();
  if(root&&ticketAdmission(root,{now,maximumAgeDays,requested}).eligible){
-  const sameScope=new Map(examined.filter(c=>c.ticket?.id===root.ticket.id&&
+  const sameScope=new Map(available.filter(c=>c.ticket?.id===root.ticket.id&&
    c.job?.repository===root.job.repository&&typeof c.job?.id==='string').map(c=>[c.job.id,c]));
   const pending=Array.isArray(root.job.dependencies)?[...root.job.dependencies]:[];
   const seen=new Set([root.job.id]);
@@ -92,6 +92,18 @@ export function filterActiveTickets(candidates,{
    if(Array.isArray(dependency.job.dependencies))pending.push(...dependency.job.dependencies);
   }
  }
+ // Select within the already owner-partitioned queue BEFORE applying the
+ // candidate budget. Sorting only the selected root can otherwise leave its
+ // prerequisites outside the window forever. A ticket-only selection needs
+ // the same priority even when it has no individual job ID. This moves rows
+ // only; every admission and actual claim gate below remains authoritative.
+ const preferred=root?[root,...available.filter(c=>c!==root&&
+  c.ticket?.id===root.ticket.id&&c.job?.repository===root.job.repository&&
+  selectedDependencies.has(c.job?.id))]:requested?.ticketId&&!requested?.jobId
+   ?available.filter(c=>c.ticket?.id===requested.ticketId):[];
+ const preferredSet=new Set(preferred);
+ const examined=(preferred.length?
+  [...preferred,...available.filter(c=>!preferredSet.has(c))]:available).slice(0,limit);
  for(const candidate of examined){
   const selectedDependency=candidate?.ticket?.id===requested?.ticketId&&
    selectedDependencies.has(candidate?.job?.id)&&candidate?.job?.repository===root?.job?.repository;

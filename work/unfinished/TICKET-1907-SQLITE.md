@@ -453,3 +453,69 @@ Resumed owner-authorized PR #2164 at original `1c0fe6759eb922d650903dfb375b9188e
 Independent source review found no material defect in the bounded D1 operator, existing-credential selection, secret sanitization or manual workflow boundary. The exact operator SHA-256 remains `c5376221b34c92699681febb6b4987b5ec31e888a2c3df8344104fa335aaae1c`. Current local offline SQLite/transport/credential tests pass 23/23; updated-head hosted CI must be checked separately after publication.
 
 One additional documented source integration session; overall production acceptance and remaining sessions are unknown. No production coordinator lease/fence/task-session identity was acquired and none is represented by this checkpoint. No phone command, real credential read/copy, API call, D1 write, migration, billing, model request, live flag or deployment was performed. Next executable action: review the integrated exact-head CI and guarded source merge; any actual account staging or Brain cutover retains its separately scoped owner authorization and readback requirements.
+
+## December 4 CT · BRAIN assignment: preserve selected work inside the scan budget
+
+Continues #1907/#1192; one documented source session on
+`fix/1907-brain-owner-selection-20261204`, baseline
+`a6f7770d2062f9432f74bf5cd832340da2655153`. No duplicate ticket or signed
+production claim was created. Coordinator lease/fence/session/expiry are null.
+Only the Brain selector, its existing tests and this checkpoint are changed;
+WALLET outbox/settlement and WATSON runtime files are outside this assignment.
+
+Step 6 trace: Moltnook `agents/repository-engine/runner.mjs` obtains its existing
+OIDC identity and posts to the single configured HTTPS authority. QuantaPhi
+`workers/infinity-brain-clock/worker.js` authenticates it, overwrites run identity
+from verified claims, and forwards to `CLOCK` / `infinity-main`. Its serialized
+claim handler reads the owner-partitioned `readRunnerQueue`, applies
+`filterActiveTickets`, adapter/dependency/retry checks, and durable repository
+and run fences before the conditional D1 ticket update. Claims are not inferred
+from connector sign-in or an isolated source branch.
+
+The actual failed run [47461629238](https://github.com/www-infinity4/Moltnook/actions/runs/47461629238),
+job `145488343375`, failed `claim / remote / HTTP 503`,
+`runner_operation_unavailable`, before an engineering model call. Cloudflare
+readback still shows deployment `0ced862b-7f99-4b57-80b5-bf847f8e6280` serving
+version `cfedca71-b704-429d-8c00-0f0075022454` at 100%, with the November 28 CT
+rollback annotation. Read-only D1 schema/aggregate checks succeeded; malformed
+JSON, duplicate job IDs and non-array dependencies were not found. Narrow
+telemetry queries returned no underlying claim exception. The precise live 503
+cause remains unconfirmed; do not reclassify it as an empty queue or a bad key.
+
+Steps 7–8: reproduced a separate source defect with three failing regressions
+(10 pass / 3 fail). Applying the 500-candidate cap before owner selection hid
+an explicitly selected old ticket, or its same-ticket/same-repository
+prerequisites, behind unrelated stages. Selection and its existing bounded
+prerequisite closure now precede that cap. The 500-stage maximum, age policy for
+unselected work, owner/security holds and all actual claim gates remain intact.
+No ticket status or approval timestamp is modified by the selector.
+
+Local Node v24.22.3 source suite: 164/164 passed. The actual BrainClock claim
+handler runs against an in-memory SQLite graph with 503 stages: it claims the
+selected prerequisite, retains its still-active repository lease, obtains a new
+fence only after expiry and the recent-receipt window, and rejects the old
+runner with HTTP 409. This is an offline fixture, not production OIDC, inference,
+source modification by Bubbles or a completed customer build. Existing adapter
+mismatch, failed/uncertain D1 acknowledgement and publication recovery controls
+also pass. Reproduce with:
+
+```sh
+node --test test/brain-clock.test.mjs test/brain-runner-candidate-page.test.mjs test/brain-ticket-selector.test.mjs test/brain-queue-order.test.mjs test/runner-claim-idle.test.mjs test/brain-pink-source-review.test.mjs test/brain-autopilot-writer.test.mjs
+```
+
+Independent Pink source review approved the selector blob
+`8b4da0059af875d343bff2555ae969575af3a98f`, reran 164/164 source tests and 80
+deterministic graph checks, with no introduced blocking finding. The existing
+16-stage closure bound remains; a custom scan limit smaller than that closure
+can still defer its leaf (production callers use the unchanged default 500).
+
+State: YELLOW, `source_tested / ci_pending`. Estimated slice progress 2/5
+acceptance groups: trace and source regression repair passed; exact-head
+CI/merge, guarded production adoption, and one genuine existing-ticket
+model/edit/test/PR cycle remain. Overall completion and remaining sessions are
+unknown. Steps 9–10 need separate exact-head GitHub and staging/deployment
+receipts. Preserve the failed backend candidate's production hold and original
+fences. Next executable action: complete independent source review and exact-head
+CI on this branch, then use the existing guarded source/staging process. Do not
+expand concurrency until the actual existing-ticket engineering cycle is read
+back; a dispatch or idle runner is not completion.
