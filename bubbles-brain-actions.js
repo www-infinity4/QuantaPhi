@@ -4,6 +4,8 @@
 (function(root){
 'use strict';
 const OWNER_REPOS={
+ 'memory a':'www-infinity4/Memory-A',
+ 'memory-a':'www-infinity4/Memory-A',
  'moltnook':'www-infinity4/Moltnook',
  'infinity phi':'www-infinity4/Infinity-Phi',
  'omni phi':'www-infinity4/Omni-Phi',
@@ -490,7 +492,19 @@ class ProgressTracker{
   return pending===1&&started.length===1?[started[0]+' started.']:[];
  }
 }
-const api={nativeCaptureNotice,speechText,notificationPreference,ProgressTracker,ownerApprovalRequests,bulkRunPreview,requestPlan,executionMessage,classify,firstPartyRepairTarget,resolveRepairRequest,resolveFollowupRequest,repositoryFor,makeJobs,describeTickets,needsOmniCode,omniCodeBrief,needsSitePackage,sitePackageBrief,integrationBrief,recordBWorkBrief};
+
+// Explicit owner-defined spoken repository alias.
+// Recognition grants no execution authority.
+function normalizeMemoryACommand(input){
+ const text=String(input||'');
+ const phrase=text.trim();
+ const pattern=/^(?:(?:please|bubbles)[\s,:]+)*(?:build|create|make|start)\s+(?:(?:a|new|private)\s+)*(?:(?:repo|repository)\s+(?:(?:named|called)\s+)?memory[-\s]+a|memory[-\s]+a\s+(?:repo|repository))[.!]*$/i;
+ return pattern.test(phrase)
+  ?'create private repository named Memory-A'
+  :text;
+}
+
+const api={normalizeMemoryACommand,nativeCaptureNotice,speechText,notificationPreference,ProgressTracker,ownerApprovalRequests,bulkRunPreview,requestPlan,executionMessage,classify,firstPartyRepairTarget,resolveRepairRequest,resolveFollowupRequest,repositoryFor,makeJobs,describeTickets,needsOmniCode,omniCodeBrief,needsSitePackage,sitePackageBrief,integrationBrief,recordBWorkBrief};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 root.BubblesBrainActions=api;
 })(typeof window!=='undefined'?window:globalThis);
