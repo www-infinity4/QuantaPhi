@@ -3,13 +3,13 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T03:31:12.148567Z",
+  "checked_at": "2026-12-05T04:00:58.261427Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "wemby",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T03:10:00Z",
+      "query": "victor wembanyama",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-05T03:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/athletic/7836538/2026/12/04/jalen-brunson-finals-victor-wembanyama-thunder-emotion/",
         "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-honest-victor-033939117.html",
@@ -38,6 +38,286 @@
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBZB4bbCt2F6UWtKbdftaWdprvRufPZKPrmxpUFtJAIxdJ_4GZGIK2llHugao"
+        }
+      ]
+    },
+    {
+      "query": "justin thomas",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T03:40:00Z",
+      "related_news_urls": [
+        "https://www.aol.com/articles/justin-thomas-withdraws-hero-world-031702000.html",
+        "https://www.themirror.com/sport/golf/justin-thomas-hero-world-challenge-2128932",
+        "https://www.golfmagic.com/tour/pga-tour/tiger-woods-and-justin-thomas-react-unexpected-snake-encounter-bahamas"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_w7eOlCjHzbhgP24xSZnZqbTGRvr-p_92iLc1D2gVpixqKuoHSAJtQGXlQEw",
+      "image_credit": "AOL.com",
+      "news": [
+        {
+          "url": "https://www.aol.com/articles/justin-thomas-withdraws-hero-world-031702000.html",
+          "title": "Justin Thomas withdraws from Hero World Challenge after accompanying Tiger Woods on golf return",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_w7eOlCjHzbhgP24xSZnZqbTGRvr-p_92iLc1D2gVpixqKuoHSAJtQGXlQEw"
+        },
+        {
+          "url": "https://www.themirror.com/sport/golf/justin-thomas-hero-world-challenge-2128932",
+          "title": "Justin Thomas withdraws from Hero World Challenge after accompanying Tiger Woods on golf return",
+          "publisher": "The Mirror US - News, Sports, Celebrities and Showbiz",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ49H0_o7vw77Gk15Oqh0-qQxgV16BpuNGckIfIIH8Z208KzwbavLdfvzrOyJw"
+        },
+        {
+          "url": "https://www.golfmagic.com/tour/pga-tour/tiger-woods-and-justin-thomas-react-unexpected-snake-encounter-bahamas",
+          "title": "Tiger Woods and Justin Thomas react to unexpected snake encounter in the Bahamas",
+          "publisher": "Golfmagic",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6L6eCCk8xFZqgGTU75VOekDA2K5EDM96-91EQAwD4xYiLY9U2rTT__ajXZt8"
+        }
+      ]
+    },
+    {
+      "query": "tobias harris",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T03:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/spurs-recall-tobias-harris-same-222916381.html",
+        "https://airalamo.com/tobias-harris-practiced-with-the-austin-spurs-suggesting-his-debut-may-be-imminent",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rui-hachimura-hamstring-downgraded-to-out-weds"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoBfZEk-360TjlNzrvM-NFcOib_jsMON5S8C4Xve3C_DnGaturOMv2Ex7FFmU",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/spurs-recall-tobias-harris-same-222916381.html",
+          "title": "Spurs Recall Tobias Harris After Same-Day G League Assignment",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoBfZEk-360TjlNzrvM-NFcOib_jsMON5S8C4Xve3C_DnGaturOMv2Ex7FFmU"
+        },
+        {
+          "url": "https://airalamo.com/tobias-harris-practiced-with-the-austin-spurs-suggesting-his-debut-may-be-imminent",
+          "title": "Tobias Harris practiced with the Austin Spurs, suggesting his debut may be imminent",
+          "publisher": "Air Alamo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfPajNJSRrVrB_GJeT7A6kxXCzBEjkP-sKhQ9LGcHUYNBNjYduw8TGi9uEhRA"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rui-hachimura-hamstring-downgraded-to-out-weds",
+          "title": "Rui Hachimura (hamstring) downgraded to out Weds.",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiVXSCRn02heHUsfxY8J0xMIEnORQ7KVa_3fsuOkDZGRqnBL4LfOD0fyBAGDw"
+        }
+      ]
+    },
+    {
+      "query": "julian champagnie",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T03:30:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/basketball/news/spurs-julian-champagnie-headed-to-bench-542391/",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/josh-giddey-ankle-available-tuesday-vs-knicks",
+        "https://www.talkbasket.net/231630-julian-champagnie-injury-update-ahead-of-raptors"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiF7K9huH8chosXaReYv9frptVmhm4Jmh6EWQnGqDCddMXTSw-Sf9OfORR9e8",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-julian-champagnie-headed-to-bench-542391/",
+          "title": "Spurs' Julian Champagnie: Headed to bench",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiF7K9huH8chosXaReYv9frptVmhm4Jmh6EWQnGqDCddMXTSw-Sf9OfORR9e8"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/josh-giddey-ankle-available-tuesday-vs-knicks",
+          "title": "Josh Giddey (ankle) available Tuesday vs. Knicks",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuFuIa7vJVMITh8uxT0k3dYRqibh9WQjJ-ngKeJuCkizbf50MpEK2U0UKmhjg"
+        },
+        {
+          "url": "https://www.talkbasket.net/231630-julian-champagnie-injury-update-ahead-of-raptors",
+          "title": "Julian Champagnie injury update ahead of Raptors",
+          "publisher": "TalkBasket.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhiZdd1abON1_S8V5xO8sY2vEZSAGxeyU80pxWV-hIqP8EUXVvbPZCch0kjgI"
+        }
+      ]
+    },
+    {
+      "query": "stephon castle",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T03:20:00Z",
+      "related_news_urls": [
+        "https://www.fanduel.com/research/nba/player-news/game-updates/stephon-castle-and-spurs-play-mavericks-on-december-4-2026",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/giannis-antetokounmpo-leg-available-thursday",
+        "https://www.cbssports.com/fantasy/basketball/news/spurs-stephon-castle-available-to-play-vs-mavs/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSsZcQZrP3YHkH6l-7ZcPPwcui7hvahoqiYT9Zh0El-vy_KH1clUZtFF2SeCY",
+      "image_credit": "FanDuel",
+      "news": [
+        {
+          "url": "https://www.fanduel.com/research/nba/player-news/game-updates/stephon-castle-and-spurs-play-mavericks-on-december-4-2026",
+          "title": "Stephon Castle And Spurs Play Mavericks On Dec. 4",
+          "publisher": "FanDuel",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSsZcQZrP3YHkH6l-7ZcPPwcui7hvahoqiYT9Zh0El-vy_KH1clUZtFF2SeCY"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/giannis-antetokounmpo-leg-available-thursday",
+          "title": "Giannis Antetokounmpo (leg) available Thursday",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ47YmOC-9SmgjMsECSfTdI3ZsGMvW6wHB7qWDarn0oicDj4Prm-jgLvnpCBvk"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-stephon-castle-available-to-play-vs-mavs/",
+          "title": "Spurs' Stephon Castle: Available to play vs. Mavs",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoO0ACj5cIrDti-YR1mlCEeyh9T-4sUGuLYu4uSrZxv__v1zfKPNn6ir0iSR0"
+        }
+      ]
+    },
+    {
+      "query": "spurs game",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T03:20:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/news/spurs-victor-wembanyama-historic-two-way-impact",
+        "https://sports.yahoo.com/nba/article/5-ways-victor-wembanyama-has-taken-his-game--and-the-spurs--to-another-level-165338562.html",
+        "https://www.nytimes.com/athletic/7827694/2026/12/01/victor-wembanyama-spurs-nba-stats-the-bounce/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5AtvBRbfKUks5KVLMbYg6wnE43Ss6GHV_Y1H4QA42v2w2g9uIeaA0LyCDUzw",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/news/spurs-victor-wembanyama-historic-two-way-impact",
+          "title": "Victor Wembanyama delivering historic two-way impact for Spurs",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5AtvBRbfKUks5KVLMbYg6wnE43Ss6GHV_Y1H4QA42v2w2g9uIeaA0LyCDUzw"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/article/5-ways-victor-wembanyama-has-taken-his-game--and-the-spurs--to-another-level-165338562.html",
+          "title": "5 ways Victor Wembanyama has taken his game — and the Spurs — to another level",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpvjtoEGZChk0If3M3LZDiWLuJq9RqWGuRJKnH_OPfWx8Lsob94dg7H_w6ho8"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7827694/2026/12/01/victor-wembanyama-spurs-nba-stats-the-bounce/",
+          "title": "The Bounce: Even for Victor Wembanyama, this stretch is unreal",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3wBZGd0NaslVgaP27TpixtqWDMIGJzhsTp9f_rknZzg_onEenVygxBSBlrkI"
+        }
+      ]
+    },
+    {
+      "query": "jennifer aniston",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T03:20:00Z",
+      "related_news_urls": [
+        "https://people.com/jim-curtis-reacts-being-called-hypnotist-headlines-12337486",
+        "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-anistons-boyfriend-jim-curtis-212248958.html",
+        "https://www.instyle.com/jim-curtis-shares-sweet-message-jennifer-aniston-instagram-stories-12280502"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTQbbtAy6WdFuuKpJwcONrFgMfRZliCOtu1ZlfnfTi7K96X51GajytDUUj_iI",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/jim-curtis-reacts-being-called-hypnotist-headlines-12337486",
+          "title": "Jim Curtis Reacts to Being Called a ‘Hypnotist’ in Headlines and Reveals What He Prefers",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTQbbtAy6WdFuuKpJwcONrFgMfRZliCOtu1ZlfnfTi7K96X51GajytDUUj_iI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-anistons-boyfriend-jim-curtis-212248958.html",
+          "title": "Jennifer Aniston's boyfriend Jim Curtis reveals what he is addicted to",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZieXFYNL7xwcIDqBuOTYX8cJ9-CTifVDZpMbfPK-wma3LpsHzuE_wlJRcbf4"
+        },
+        {
+          "url": "https://www.instyle.com/jim-curtis-shares-sweet-message-jennifer-aniston-instagram-stories-12280502",
+          "title": "Jim Curtis Shares a Sweet and Unexpectedly Punny Message for His Girlfriend Jennifer Aniston",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaQUNKyggjW3GDnMcjaiUnq3lgiL2neMhyiOR_ZTkmjFWeKk-FINe-niIlEJ8"
+        }
+      ]
+    },
+    {
+      "query": "yaroslav amosov",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T03:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+        "https://sports.yahoo.com/mma/article/if-ian-machado-garrys-ufc-saudi-arabia-assignment-is-a-punishment-he-seems-to-be-really-enjoying-it-204232568.html",
+        "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1jOQTnzuAnRJZYLrZg0t0NBsHicxUlCE_dyT3l-1ubAZvveiIzdICrBS4Hug",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mma/ufc/story/_/id/50669517/machado-garry-confident-future-bouts-vs-islam-makhachev",
+          "title": "Ian Machado Garry confident he can beat Islam Makhachev in future bouts",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1jOQTnzuAnRJZYLrZg0t0NBsHicxUlCE_dyT3l-1ubAZvveiIzdICrBS4Hug"
+        },
+        {
+          "url": "https://sports.yahoo.com/mma/article/if-ian-machado-garrys-ufc-saudi-arabia-assignment-is-a-punishment-he-seems-to-be-really-enjoying-it-204232568.html",
+          "title": "If Ian Machado Garry's UFC Saudi Arabia assignment is a punishment, he seems to be really enjoying it",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY3BjNBwVn4ICBAoLRViW6MxRPloxGYEhMIV4dItopaUkP7LCM-KTb7dwRQgY"
+        },
+        {
+          "url": "https://www.ufc.com/news/yaroslav-amosov-does-not-lack-motivation-ufc-saudi-arabia",
+          "title": "Yaroslav Amosov Does Not Lack Motivation",
+          "publisher": "UFC.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQINsb_S2sBff6NninAOnzcR1dd0rRTgiwaN_eXn_rlkfw-dMXhQEpIrrZz1dc"
+        }
+      ]
+    },
+    {
+      "query": "carthage vs gilmer",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T03:20:00Z",
+      "related_news_urls": [
+        "https://www.si.com/high-school/texas/carthage-vs-gilmer-live-updates-texas-high-school-football-01m91rpyamcs",
+        "https://www.kltv.com/video/2026/12/03/carthages-scott-surratt-gilmer-rematch-playoff-momentum-an-east-texas-showdown/",
+        "https://www.gilmermirror.com/2026/12/04/watch-live-carthage-vs-gilmer-4a-dii-regional-final-texas-hs-football-playoffs/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRENf3tdAvGYgC7L6QiZfXpTM7qEwGckpuoZmRz4V2ityEhstnkFpOdMiArWKI",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/high-school/texas/carthage-vs-gilmer-live-updates-texas-high-school-football-01m91rpyamcs",
+          "title": "Carthage vs. Gilmer Live Updates: Texas High School Football",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRENf3tdAvGYgC7L6QiZfXpTM7qEwGckpuoZmRz4V2ityEhstnkFpOdMiArWKI"
+        },
+        {
+          "url": "https://www.kltv.com/video/2026/12/03/carthages-scott-surratt-gilmer-rematch-playoff-momentum-an-east-texas-showdown/",
+          "title": "Carthage’s Scott Surratt on the Gilmer Rematch, Playoff Momentum, and an East Texas Showdown",
+          "publisher": "KLTV.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs7QkdpMsAeEE8T7cDpv64-XpXCk5bNQ-eqY2zCyXuMqqQm_QbxOi-SFJ8x-0"
+        },
+        {
+          "url": "https://www.gilmermirror.com/2026/12/04/watch-live-carthage-vs-gilmer-4a-dii-regional-final-texas-hs-football-playoffs/",
+          "title": "Watch Live: Carthage vs Gilmer | 4A DII Regional Final | Texas HS Football Playoffs",
+          "publisher": "The Gilmer Mirror",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-BxvRTw25CzSytGGcX2MbUZxYN6WCtblsl_59nr80VQcQgyyuyHQfuCah-1U"
         }
       ]
     },
@@ -73,286 +353,6 @@
           "publisher": "HoopsHype",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnMO5iar4fpQyORwrLJsr2Ut-TrDDvfs-yGS-117M-fQeNdxcWuRsAtlw7sLI"
-        }
-      ]
-    },
-    {
-      "query": "sylvester stallone movie theater reduction",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-05T03:00:00Z",
-      "related_news_urls": [
-        "https://www.wordonfire.org/articles/probing-the-soulful-in-i-play-rocky/",
-        "https://deadline.com/2026/12/i-play-rocky-christian-baha-underdog-sylvester-stallone-1237233268/",
-        "https://collider.com/i-play-rocky-sylvester-stallone-biopic-removed-from-177-theaters-box-office/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY0p7LaOTmgTSH2MZRT6VOq8RnKCX97OmCBm9vUDcA-lUFXmaHLSFhikCfZw8",
-      "image_credit": "Word on Fire",
-      "news": [
-        {
-          "url": "https://www.wordonfire.org/articles/probing-the-soulful-in-i-play-rocky/",
-          "title": "Probing the ‘Soulful’ in ‘I Play Rocky’",
-          "publisher": "Word on Fire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY0p7LaOTmgTSH2MZRT6VOq8RnKCX97OmCBm9vUDcA-lUFXmaHLSFhikCfZw8"
-        },
-        {
-          "url": "https://deadline.com/2026/12/i-play-rocky-christian-baha-underdog-sylvester-stallone-1237233268/",
-          "title": "'I Play Rocky' Producer Christian Baha Talks Betting On The Underdog",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz0vApf14JrCXdGJLiaBGxeiQkUnMzj_f8HBOSaEA1xcUxFMpz_s3cixvWMXQ"
-        },
-        {
-          "url": "https://collider.com/i-play-rocky-sylvester-stallone-biopic-removed-from-177-theaters-box-office/",
-          "title": "New Rocky Movie Officially Removed From 100+ Theaters",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmYNAvnG5uSOOgq9PtRUdLvrLrduOSZfKBEO880MpFr23dHBcQ1-_vPh67Yqc"
-        }
-      ]
-    },
-    {
-      "query": "dylan harper",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T03:00:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/watch/video/game-recap-spurs-120-raptors-109-dec-2",
-        "https://www.nytimes.com/athletic/7833505/2026/12/03/dylan-harper-spurs-paint-scoring-win-raptors/",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/victor-wembanyama-posts-stellar-34-11-5-2-2-line"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7MWpQUXf9eaOKu-o5BWJf5sD2vIMFeGXVAb381c2KWmqReNvkiAEQazQ0PBc",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/watch/video/game-recap-spurs-120-raptors-109-dec-2",
-          "title": "Game Recap: Spurs 120, Raptors 109 (Dec. 2)",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7MWpQUXf9eaOKu-o5BWJf5sD2vIMFeGXVAb381c2KWmqReNvkiAEQazQ0PBc"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7833505/2026/12/03/dylan-harper-spurs-paint-scoring-win-raptors/",
-          "title": "Dylan Harper isn’t surprised he’s great in the paint, just disappointed he’s not the best - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBYyJQF3y3LqEOqB6t-cRNzQ90EQQgjS83KviiiZjFAkyCSGBp0W-9Vt_Rt2U"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/victor-wembanyama-posts-stellar-34-11-5-2-2-line",
-          "title": "Victor Wembanyama posts stellar 34/11/5/2/2 line",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLblSgBQVviYHo2zbsNleWUizMbwUfU2zPNDqhmLlo8BwyjmUK4AccuLZ2rKo"
-        }
-      ]
-    },
-    {
-      "query": "conor mcgregor",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T03:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/conor-mcgregor-still-haunted-heartbreaking-030000740.html",
-        "https://www.mmafighting.com/ufc/524110/conor-mcgregor-calls-ufc-329-comeback-flop-something-im-still-dealing-with-traumatically",
-        "https://www.operationsports.com/conor-mcgregor-eyes-a-2027-return-but-admits-his-ufc-329-loss-to-max-holloway-still-troubles-him/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrxU8GZLz70pez_mxMLJ6yNSWPPfCXQd1yedqVWtabyfEG8Qk_DI-FbvK3r5k",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/conor-mcgregor-still-haunted-heartbreaking-030000740.html",
-          "title": "Conor McGregor Still Haunted By ‘Heartbreaking’ UFC 329 Injury",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrxU8GZLz70pez_mxMLJ6yNSWPPfCXQd1yedqVWtabyfEG8Qk_DI-FbvK3r5k"
-        },
-        {
-          "url": "https://www.mmafighting.com/ufc/524110/conor-mcgregor-calls-ufc-329-comeback-flop-something-im-still-dealing-with-traumatically",
-          "title": "Conor McGregor calls UFC 329 comeback flop ‘something I’m still dealing with traumatically’",
-          "publisher": "MMA Fighting",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq3MDOCKrnHQkTbsL6XIvWkwxnlp2wKmMxv_sURmUhirfqS5exnkWCgZft5fM"
-        },
-        {
-          "url": "https://www.operationsports.com/conor-mcgregor-eyes-a-2027-return-but-admits-his-ufc-329-loss-to-max-holloway-still-troubles-him/",
-          "title": "Conor McGregor eyes a 2027 return, but admits his UFC 329 loss to Max Holloway still troubles him",
-          "publisher": "Operation Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEbnA-Cad9hbvcnh_o3mRbdC0_aPxyjOKWzyEdwATX4rmLECP5C33mWkgWSS4"
-        }
-      ]
-    },
-    {
-      "query": "pj washington",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T03:00:00Z",
-      "related_news_urls": [
-        "https://www.nba.com/mavs/videos/p-j-washington-jr-19-pts-8-reb-vs-orlando-magic-december-2-2026",
-        "https://www.fantasypros.com/nba/news/624236/pj-washington-jr-scores-19-points-wednesday.php",
-        "https://www.cbssports.com/fantasy/basketball/news/mavericks-p-j-washington-shifting-back-to-bench-monday/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkTTjxZg5mLhAPemsyKx6Dr2HiPrgelSX3bUKAmfw18cFpPiUO4Qkh8fuPmZM",
-      "image_credit": "NBA.com",
-      "news": [
-        {
-          "url": "https://www.nba.com/mavs/videos/p-j-washington-jr-19-pts-8-reb-vs-orlando-magic-december-2-2026",
-          "title": "P.J. Washington Jr. (19 PTS & 8 REB) vs. Orlando Magic | December 2, 2026",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkTTjxZg5mLhAPemsyKx6Dr2HiPrgelSX3bUKAmfw18cFpPiUO4Qkh8fuPmZM"
-        },
-        {
-          "url": "https://www.fantasypros.com/nba/news/624236/pj-washington-jr-scores-19-points-wednesday.php",
-          "title": "P.J. Washington Jr. scores 19 points Wednesday",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkbIA3uqMphRtf9z75LyiFDUIIPvqU3f3K3GLvY6uRR4Nz3Xe6qY9by3VcaAY"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/basketball/news/mavericks-p-j-washington-shifting-back-to-bench-monday/",
-          "title": "Mavericks' P.J. Washington: Shifting back to bench Monday",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVjGck0sgX95QWKo8aDhGX6KT72_uwuA6mkBBHBBQy0lkZfmCM3E3tX0Wz-Zk"
-        }
-      ]
-    },
-    {
-      "query": "tobey maguire",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T03:00:00Z",
-      "related_news_urls": [
-        "https://collider.com/tobey-maguire-spider-man-sam-raimi-lego-2027-avengers-doomsday/",
-        "https://www.brickfanatics.com/lego-finally-giving-minifigure-ive-wanted-20-years",
-        "https://stonewars.com/news/lego-marvel-spider-man-january-2027/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0lgp7oQhLYnkEXWF81fOwDf6PommOG4b5yZAZiHsDwP5DYctPVAa0oHl9TCc",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/tobey-maguire-spider-man-sam-raimi-lego-2027-avengers-doomsday/",
-          "title": "Tobey Maguire’s Spider-Man Officially Sets Return Ahead of ‘Avengers: Doomsday’",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0lgp7oQhLYnkEXWF81fOwDf6PommOG4b5yZAZiHsDwP5DYctPVAa0oHl9TCc"
-        },
-        {
-          "url": "https://www.brickfanatics.com/lego-finally-giving-minifigure-ive-wanted-20-years",
-          "title": "LEGO is finally giving us the minifigure I’ve wanted for 20 years – but not in the way I’d hoped",
-          "publisher": "Brick Fanatics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOASFE7_ifej6ng4DjlVbR_PCRXpOCdV5-7axD0xhKfdAOpwUIsr_zbV3MXmk"
-        },
-        {
-          "url": "https://stonewars.com/news/lego-marvel-spider-man-january-2027/",
-          "title": "LEGO Marvel Spider-Man Sets January 2027 With New Minifigures",
-          "publisher": "StoneWars.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLZGJliUrTvpj-k7KLi2ZhUK6h3BYiIYtytZ-cdUdt5Bv5fmX6p5YyRh0Zy5E"
-        }
-      ]
-    },
-    {
-      "query": "cooper flagg",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-05T02:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/spurs-vs-mavericks-injury-report-225638543.html",
-        "https://bleacherreport.com/liveblogs/25541376-san-antonio-spurs-vs-dallas-mavericks-live-nba-cup-updates-scores-and-highlights",
-        "https://www.poundingtherock.com/spurs-discussion-threads/111393/its-time-for-nba-cup-basketball-san-antonio-spurs-vs-dallas-mavericks"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVDBGl2oPRkWFo_EPhPpvQceSBm8fllSsWACgSSoW7hu7BY1hE6stu74ZxdHA",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/spurs-vs-mavericks-injury-report-225638543.html",
-          "title": "Spurs vs. Mavericks Injury Report: 5 Players Ruled Out",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVDBGl2oPRkWFo_EPhPpvQceSBm8fllSsWACgSSoW7hu7BY1hE6stu74ZxdHA"
-        },
-        {
-          "url": "https://bleacherreport.com/liveblogs/25541376-san-antonio-spurs-vs-dallas-mavericks-live-nba-cup-updates-scores-and-highlights",
-          "title": "San Antonio Spurs vs. Dallas Mavericks Live NBA Cup Updates, Scores and Highlights",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuexan4X8jer1BWHLhK8i094iAw7jfNPYSje6AHUE11WnflZkElBZ9zWw9vsc"
-        },
-        {
-          "url": "https://www.poundingtherock.com/spurs-discussion-threads/111393/its-time-for-nba-cup-basketball-san-antonio-spurs-vs-dallas-mavericks",
-          "title": "It’s time for NBA Cup Basketball: San Antonio Spurs vs Dallas Mavericks",
-          "publisher": "Pounding The Rock",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlVVc4FvLrXc8SdZdRL5U7kndTF5YVAPHgFfi55Y8MV8s6YaYQiqoeP77VGaI"
-        }
-      ]
-    },
-    {
-      "query": "josh brolin",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T02:50:00Z",
-      "related_news_urls": [
-        "https://collider.com/ww2-behind-enemy-lines-streaming-netflix-december-2026/",
-        "https://www.military.com/josh-brolin-narrates-netflixs-new-wwii-docuseries-on-the-armys-101st-airborne",
-        "https://filmmusicreporter.com/2026/12/04/world-war-ii-behind-enemy-lines-soundtrack-album-released/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSnXRMi3N3sHMNwaDkLQ1lOVy6xx2c5fN_fr9tsSUoeU1uu8AwbyJXAVIhLE",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/ww2-behind-enemy-lines-streaming-netflix-december-2026/",
-          "title": "Josh Brolin’s ‘Band of Brothers’ Replacement Officially Debuts Today on Netflix",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSnXRMi3N3sHMNwaDkLQ1lOVy6xx2c5fN_fr9tsSUoeU1uu8AwbyJXAVIhLE"
-        },
-        {
-          "url": "https://www.military.com/josh-brolin-narrates-netflixs-new-wwii-docuseries-on-the-armys-101st-airborne",
-          "title": "Josh Brolin Narrates Netflix Docuseries on the Army’s 101st Airborne From D-Day to Bastogne",
-          "publisher": "Military.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbHzf2SC3T8PBolFLmG1TkdeD7pErKV6WVU-NsspWuu2WZ34XZ-0u-00C4h08"
-        },
-        {
-          "url": "https://filmmusicreporter.com/2026/12/04/world-war-ii-behind-enemy-lines-soundtrack-album-released/",
-          "title": "‘World War II: Behind Enemy Lines’ Soundtrack Album Released",
-          "publisher": "Film Music Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYDLY5vnxLsYLA8fChPVdoNCVTG4FnmkT5ZRgBMVx1-Kvurj2USPZv4Vp9S2I"
-        }
-      ]
-    },
-    {
-      "query": "new mexico state football",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T02:50:00Z",
-      "related_news_urls": [
-        "https://nmstatesports.com/news/2026/12/2/nm-state-names-philip-vigil-head-football-coach.aspx",
-        "https://www.denverpost.com/2026/12/04/vigil-leaving-csu-pueblo-new-mexico-state-football/",
-        "https://sports.yahoo.com/college-football/breaking-news/article/new-mexico-state-fires-tony-sanchez-after-five-game-losing-streak-to-end-2026-150625252.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwwcVk03mCRjiPZy_rKdF8Mvdx0xuEK5xO5ewocs4iS8zzlqv7zJfqdHj0TS0",
-      "image_credit": "New Mexico State University Athletics",
-      "news": [
-        {
-          "url": "https://nmstatesports.com/news/2026/12/2/nm-state-names-philip-vigil-head-football-coach.aspx",
-          "title": "NM State Names Philip Vigil Head Football Coach",
-          "publisher": "New Mexico State University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwwcVk03mCRjiPZy_rKdF8Mvdx0xuEK5xO5ewocs4iS8zzlqv7zJfqdHj0TS0"
-        },
-        {
-          "url": "https://www.denverpost.com/2026/12/04/vigil-leaving-csu-pueblo-new-mexico-state-football/",
-          "title": "Philip Vigil is leaving CSU Pueblo for New Mexico State, but not before a Division II national title push",
-          "publisher": "The Denver Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSBAI2oUqBk7w7SrU8VKakOi7nPnbQrRFAP7wtpjC22mqwE9BXb6Seal4RZH4"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/new-mexico-state-fires-tony-sanchez-after-five-game-losing-streak-to-end-2026-150625252.html",
-          "title": "New Mexico State fires Tony Sanchez after five-game losing streak to end 2026",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPgeTe3ZcfbpS31Te3PFqbINfMY19yh-tuYeXe6Za-nRcRbroBppVPGtwvcgs"
         }
       ]
     }
