@@ -593,6 +593,42 @@ const continuityJob=(id,repository='www-infinity4/QuantaPhi')=>({
  id,repository,status:'queued',instructions:'Update the scoped file for '+id,dependencies:[],acceptance:['Verify the changed file'],
 });
 
+test('actual bounded claim reaches selected old prerequisites and recovers only an expired lease',async t=>{
+ let now=Date.now();
+ t.mock.method(Date,'now',()=>now);
+ const primary={...continuityJob('TASK-3'),dependencies:['TASK-2']};
+ const predecessor={...continuityJob('TASK-2'),dependencies:['TASK-1']};
+ const ancestor=continuityJob('TASK-1');
+ const fixture=continuityRunnerFixture(t,[primary]);
+ const fillers=Array.from({length:500},(_,i)=>({...continuityJob('UNRELATED-'+i),queue_priority:100}));
+ fixture.setGraph(0,[primary,...fillers,predecessor,ancestor]);
+ fixture.sqlite.prepare('UPDATE work_tickets SET created_at=? WHERE id=?')
+  .run(now-30*86400000,'ticket-0');
+ const selected={ticketId:'ticket-0',jobId:'TASK-3'};
+ fixture.memory.set('requested-next-job',selected);
+ const first=(await fixture.claim('selection-1')).lease;
+ assert.ok(first,'selected prerequisite must not disappear behind the 500-stage scan cap');
+ assert.equal(first.jobId,'TASK-1','dependencies remain authoritative');
+ assert.equal(fixture.job(0,502).status,'working');
+ assert.equal(fixture.job(0,501).status,'queued');
+ assert.equal(fixture.job(0,1).status,'queued','unselected old work remains aged out');
+ assert.equal((await fixture.claim('selection-2')).lease,null,'the active repository lease is retained');
+ assert.deepEqual(fixture.memory.get('requested-next-job'),selected,'claiming a prerequisite does not consume the selected parent');
+ // The recent-run receipt gate remains independent of the durable lease;
+ // advance beyond both windows (claimedAt uses an actual Date instance).
+ now=first.leaseUntil+60000;
+ const recovery=await fixture.claim('selection-3'),recovered=recovery.lease;
+ assert.ok(recovered,JSON.stringify(recovery));
+ assert.equal(recovered.jobId,'TASK-1');
+ assert.notEqual(recovered.leaseId,first.leaseId,'an expired claim requires a fresh fence');
+ const rejected=await fixture.send('/runner/event','selection-1',{
+  key:first.key,leaseId:first.leaseId,agent:'greenbeans',message:'stale runner'
+ });
+ assert.equal(rejected.status,409,'expired runner cannot act through the replacement lease');
+ assert.equal(fixture.memory.get(recovered.lockKey).leaseId,recovered.leaseId);
+ assert.equal(fixture.job(0,501).status,'queued','recovery never completes a dependency');
+});
+
 // A signed final result is durable before its D1 projection. Reproduce both
 // the failed write and a lost acknowledgement after the real SQLite commit.
 for(const committed of [false,true]){
