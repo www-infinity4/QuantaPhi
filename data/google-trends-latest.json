@@ -3,111 +3,173 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T15:31:03.963142Z",
+  "checked_at": "2026-12-05T16:01:15.055253Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "irán",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T15:10:00Z",
+      "query": "denver weather",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-05T15:40:00Z",
       "related_news_urls": [
-        "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
-        "https://cnnespanol.cnn.com/2026/12/04/eeuu/rescatan-piloto-caida-caza-estrecho-ormuz-trax",
-        "https://apnews.com/article/iran-eeuu-ormuz-estrecho-avion-combate-d34d591117e603c4abe6941c23e75165"
+        "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-days-for-another-weekend-snowstorm/",
+        "https://www.foxweather.com/weather-news/coast-to-coast-storm-west-snow-storms-flooding-forecast",
+        "https://www.fox21news.com/weather/weekend-snowstorm-expected-in-southern-colorado/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHnW2E7MUOCqiTjpedelNrH88tIcN3mABOXW4JSV5nzhfO3SH3ilRsYuyyZ1g",
-      "image_credit": "EL PAÍS",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY",
+      "image_credit": "KDVR",
       "news": [
         {
-          "url": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
-          "title": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
-          "publisher": "EL PAÍS",
+          "url": "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-days-for-another-weekend-snowstorm/",
+          "title": "Denver weather: Pinpoint Weather Alert Days for another weekend snowstorm",
+          "publisher": "KDVR",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHnW2E7MUOCqiTjpedelNrH88tIcN3mABOXW4JSV5nzhfO3SH3ilRsYuyyZ1g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY"
         },
         {
-          "url": "https://cnnespanol.cnn.com/2026/12/04/eeuu/rescatan-piloto-caida-caza-estrecho-ormuz-trax",
-          "title": "Rescatan a un piloto tras la caída de un caza estadounidense cerca del estrecho de Ormuz, según fuentes",
-          "publisher": "CNN en Español",
+          "url": "https://www.foxweather.com/weather-news/coast-to-coast-storm-west-snow-storms-flooding-forecast",
+          "title": "Super El Niño-fueled cross-country storm dumps needed snow across Western mountains before eyeing eastern US",
+          "publisher": "FOX Weather",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHt2N34vVXzv_EepEb8ZU3yhGc-oS5WbhkrAQJ8u216GeaWGF3Vbm1IgCX4F8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6uqr8zLvAfNr7hYDYn3mklUCWOodGqclQsalViZFt2TXgRwuVZWjbcE1ofSk"
         },
         {
-          "url": "https://apnews.com/article/iran-eeuu-ormuz-estrecho-avion-combate-d34d591117e603c4abe6941c23e75165",
-          "title": "Un caza F-16 de EEUU cae en el estrecho de Ormuz y un dron naval ayuda a rescatar al piloto",
-          "publisher": "AP News",
+          "url": "https://www.fox21news.com/weather/weekend-snowstorm-expected-in-southern-colorado/",
+          "title": "Weekend snowstorm expected in Southern Colorado",
+          "publisher": "FOX21 News Colorado",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsPDERzPVaYk9o2Nqi1Nv3jW4Q6yzE3FJx7trIusv6NpzBhsZnaxxsLjUiSpM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfRnYWxbVW8yqm9-Gftry_0DVVRugPv_T3iUZgFNtyyCKuO-lWW02vntmAURw"
         }
       ]
     },
     {
-      "query": "boxing tonight",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T15:10:00Z",
+      "query": "hunter yurachek",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-05T15:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
-        "https://www.cnn.com/2026/12/05/uk/bare-knuckle-fighter-magdon-dies-intl",
-        "https://www.theguardian.com/sport/2026/dec/05/polish-bare-knuckle-fighter-janusz-magdon-dies-after-bout"
+        "https://www.espn.com/college-football/story/_/id/50657380/cfp-2026-fifth-committee-top-25-bracket",
+        "https://bleacherreport.com/articles/25541303-2026-bowl-predictions-final-playoff-bracket-picture-projections-more-top-games",
+        "https://collegefootballplayoff.com/news/2026/12/3/pick-your-path"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaF8C_IADvAxuEekubRswz2J7dqBgkC5BzltO4ITXY5SZ8YRImpqqyBcLeUfY",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
-          "title": "Boxing's top 25 under 25: Fundora takes over No. 1 spot as 10 fighters debut",
+          "url": "https://www.espn.com/college-football/story/_/id/50657380/cfp-2026-fifth-committee-top-25-bracket",
+          "title": "Who's on the move? CFP committee's fifth top 25 and bracket of 2026",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaF8C_IADvAxuEekubRswz2J7dqBgkC5BzltO4ITXY5SZ8YRImpqqyBcLeUfY"
         },
         {
-          "url": "https://www.cnn.com/2026/12/05/uk/bare-knuckle-fighter-magdon-dies-intl",
-          "title": "Polish bare-knuckle fighter dies after bout, say fight organizers",
-          "publisher": "CNN",
+          "url": "https://bleacherreport.com/articles/25541303-2026-bowl-predictions-final-playoff-bracket-picture-projections-more-top-games",
+          "title": "2026 Bowl Predictions, Final Playoff Bracket Picture, Projections for More Top Games",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToRcyU22VXSo2bm78X_kKj8HV7tFORkBQNluoClAKKs_xTR0-vNVM6XPdKf64"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQkmyxGkqybY8upBb1E1SKexZ3u4_bGzzW0ndQdIQ2TEKTmRnftaFoTAqdnhU"
         },
         {
-          "url": "https://www.theguardian.com/sport/2026/dec/05/polish-bare-knuckle-fighter-janusz-magdon-dies-after-bout",
-          "title": "Polish bare-knuckle fighter Janusz Magdon dies after bout",
-          "publisher": "The Guardian",
+          "url": "https://collegefootballplayoff.com/news/2026/12/3/pick-your-path",
+          "title": "Pick Your Path: How the Top Seeds Will Choose Their Bowls",
+          "publisher": "College Football Playoff",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRarPQEzAXEe0gh1tbIpcOHGzr3yn8D0bkoRX9SG7iK4MJugyTY1xW8SSwey_U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2jqa6OgcoDqPARLLcIyAXGLT6amLhPHDyafkk3an2YdWtyR8KfVJDOo9zpR4"
         }
       ]
     },
     {
-      "query": "why is this the last sec championship game",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T15:10:00Z",
+      "query": "başakşehir vs fenerbahçe",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T15:30:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/college-football/news/money-conference-championship-games-killing/",
-        "https://www.foxnews.com/outkick-sports/georgia-texas-get-secs-last-dance-indiana-ucla-have-most-lose-conference-title-finale",
-        "https://www.axios.com/2026/12/05/college-football-conference-championship-playoffs"
+        "https://www.izmirdesondakika.com.tr/rams-basaksehir-sahasinda-fenerbahceyi-konuk-edecek",
+        "https://www.ajans04.net/tv/video/canli-cppvhilkohg?from=headline"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLOAaKpo_J2UlSiNv2ZJbUuS1Z7ESOs4fFXaYWD_o_5uMMXS2di5VMX46vwro",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQWB3j1zBtAhk7m2dSDWYv_2sOojqar8avrrSiszNBqE2dwfVjaA8rBThZxnU",
+      "image_credit": "12punto",
       "news": [
         {
-          "url": "https://www.cbssports.com/college-football/news/money-conference-championship-games-killing/",
-          "title": "Money once gave birth to conference championship games -- now, it's killing them",
-          "publisher": "CBS Sports",
+          "url": "https://www.izmirdesondakika.com.tr/rams-basaksehir-sahasinda-fenerbahceyi-konuk-edecek",
+          "title": "RAMS Başakşehir sahasında Fenerbahçe'yi konuk edecek",
+          "publisher": "İzmir’de Son Dakika",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLOAaKpo_J2UlSiNv2ZJbUuS1Z7ESOs4fFXaYWD_o_5uMMXS2di5VMX46vwro"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQP70thU0qnzJ80BIgV-lzzRh7tcKbx7Mr-p_-fSUsok6n0rb3v9cTzwqV-hYw"
         },
         {
-          "url": "https://www.foxnews.com/outkick-sports/georgia-texas-get-secs-last-dance-indiana-ucla-have-most-lose-conference-title-finale",
-          "title": "Georgia-Texas get the SEC’s last dance, but Indiana and UCLA have the most to lose in conference title finale",
-          "publisher": "Fox News",
+          "url": "https://www.ajans04.net/tv/video/canli-cppvhilkohg?from=headline",
+          "title": "🔴 CANLI | BAŞAKŞEHİR - FENERBAHÇE | MAÇ ÖNÜ | ÜMİT ÖZAT & MELİH ŞENDİL & FATİH AKYEL – Canlı Yayın",
+          "publisher": "Ajans04",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYWvd-U9CTiOrB1BP0uzHVmLfGHEcR-IzrL5lRLKKwLBFnEDd61yfVVK3BFJM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVrdBkKQ5Psl0KJ1QTiOl1CbzhA1Oar5wu4Me7IjqQ-ptXAzpxB5UeAX8k9jw"
+        }
+      ]
+    },
+    {
+      "query": "data center",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T15:20:00Z",
+      "related_news_urls": [
+        "https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/",
+        "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+        "https://www.lieffcabraser.com/2026/12/lieff-cabraser-and-co-counsel-announce-federal-class-action-lawsuit-for-data-center-harms-against-microsoft-nebius-and-dataone/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhuHtXYd23IoKeeFZghpJbSbTTGOomBJ2qkBn31d4900jlKBcD7bA5g8gxpP8",
+      "image_credit": "WHYY",
+      "news": [
+        {
+          "url": "https://whyy.org/articles/vineland-new-jersey-data-center-lawsuit/",
+          "title": "Vineland residents sue Microsoft over data center noise, reduced property values",
+          "publisher": "WHYY",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhuHtXYd23IoKeeFZghpJbSbTTGOomBJ2qkBn31d4900jlKBcD7bA5g8gxpP8"
         },
         {
-          "url": "https://www.axios.com/2026/12/05/college-football-conference-championship-playoffs",
-          "title": "A farewell to college football as we know it",
-          "publisher": "Axios",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+          "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+          "publisher": "Ars Technica",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeitHVZ7FN5Wm7Po3mge9rBgGCS9ldjHlViwqORV7FJ1nZf4Vksv5I9gVNVwc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5ajgynAzLG88U_qkRXD_Z52XGDs_ainyJPK3CbIXu1n0I63-uSJY_JhFGl-Q"
+        },
+        {
+          "url": "https://www.lieffcabraser.com/2026/12/lieff-cabraser-and-co-counsel-announce-federal-class-action-lawsuit-for-data-center-harms-against-microsoft-nebius-and-dataone/",
+          "title": "Lieff Cabraser and Co-Counsel Announce Federal Class Action Lawsuit for Data Center Harms Against Microsoft, Nebius, and DataOne – Lieff Cabraser",
+          "publisher": "Lieff Cabraser",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIxr6typzObdvIE40E51ToSG5G87g8Fh8nVEoXAgBJJXHadxv2C-co2Sn3GSs"
+        }
+      ]
+    },
+    {
+      "query": "bank of america stadium",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T15:20:00Z",
+      "related_news_urls": [
+        "https://www.charlottefootballclub.com/news/know-before-you-go-charlotte-fc-vs-fc-cincinnati-sunday-december-6-12-00-pm-2026",
+        "https://www.wbtv.com/2026/12/04/historic-charlotte-fc-semifinal-match-sold-out-bank-america-stadium-team-says/",
+        "https://www.sportsline.com/insiders/charlotte-vs-fc-cincinnati-mls-cup-playoff-predictions-part-of-experts-best-bets-for-sundays-soccer-matches/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyz4YHUIwpzIUbab8aWiylZuBYToDU04CogereyIEJAfVf1SWiV26xJDqsEAQ",
+      "image_credit": "Charlotte FC",
+      "news": [
+        {
+          "url": "https://www.charlottefootballclub.com/news/know-before-you-go-charlotte-fc-vs-fc-cincinnati-sunday-december-6-12-00-pm-2026",
+          "title": "Know Before You Go: Charlotte FC vs FC Cincinnati | Sunday, December 6, 12:00 PM",
+          "publisher": "Charlotte FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyz4YHUIwpzIUbab8aWiylZuBYToDU04CogereyIEJAfVf1SWiV26xJDqsEAQ"
+        },
+        {
+          "url": "https://www.wbtv.com/2026/12/04/historic-charlotte-fc-semifinal-match-sold-out-bank-america-stadium-team-says/",
+          "title": "Historic Charlotte FC semifinal match sold out at Bank of America Stadium, team says",
+          "publisher": "WBTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ088MF3QWqO5I5jPBa2cvGPVRjWixz6GehO4qnVIhYnCsLOwKGBG0zXtW57rQ"
+        },
+        {
+          "url": "https://www.sportsline.com/insiders/charlotte-vs-fc-cincinnati-mls-cup-playoff-predictions-part-of-experts-best-bets-for-sundays-soccer-matches/",
+          "title": "Charlotte vs. FC Cincinnati MLS Cup Playoff predictions part of expert's best bets for Sunday's soccer matches",
+          "publisher": "SportsLine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhBCVH1K61-nuFeb86toOCBH4yxfROlrsbKuQuG9gfV1l3SWVfwZAx3pZFda4"
         }
       ]
     },
@@ -147,212 +209,142 @@
       ]
     },
     {
-      "query": "bob chesney",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T15:00:00Z",
-      "related_news_urls": [
-        "https://www.ncaa.com/news/football/article/2026-11-28/2026-big-ten-championship-game-date-time-tv-channel-history",
-        "https://247sports.com/college/indiana/article/indiana-iu-football-ucla-bruins-availability-injury-report-big-ten-championship-game-293855711/",
-        "https://www.nbcnews.com/sports/college-football/got-big-break-school-now-face-big-ten-title-rcna611904"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY4_X5eRKDZmBvCi3Kh3tawvI8k_pJlu_UBQthrbDjhCaRKVrKpIjhamQGmqM",
-      "image_credit": "NCAA.com",
-      "news": [
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-11-28/2026-big-ten-championship-game-date-time-tv-channel-history",
-          "title": "2026 Big Ten Championship Game: Date, time, TV channel, history",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY4_X5eRKDZmBvCi3Kh3tawvI8k_pJlu_UBQthrbDjhCaRKVrKpIjhamQGmqM"
-        },
-        {
-          "url": "https://247sports.com/college/indiana/article/indiana-iu-football-ucla-bruins-availability-injury-report-big-ten-championship-game-293855711/",
-          "title": "Indiana vs. UCLA availability report: Key defensive starters still doubtful for Hoosiers and Bruins",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlsW3MKMraj1Qq_IbQVVG4R_PyPlX_IE8iuzd-YjDkx-WQPpJatwdWecbf4Lw"
-        },
-        {
-          "url": "https://www.nbcnews.com/sports/college-football/got-big-break-school-now-face-big-ten-title-rcna611904",
-          "title": "They got their big break at the same school. Now they face off for a Big Ten title.",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdyiwR0zurHttW54t7qy2HO4e3SDC5593dM63WpHdPtCEXGMR0xzCkqZFm9Oo"
-        }
-      ]
-    },
-    {
-      "query": "nacional vs benfica",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T14:50:00Z",
-      "related_news_urls": [
-        "https://www.abola.pt/noticias/o-onze-do-benfica-na-choupana-marco-silva-consegue-proeza-2026120514205437078",
-        "https://www.tufutbolero.com/pt/noticias/jhon-duran-com-contusao-na-perna-e-fora-da-viagem-a-madeira-c826c7",
-        "https://www.correiodamanhacanada.com/i-liga-jogar-antes-do-fc-porto-nao-altera-desejo-de-vencer-do-benfica-marco-silva/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvTijgao8xT6nX2DND8JIEhAEVdeoNf6GWcnaCNf4afiUxQT8Q8p3bT97SrEE",
-      "image_credit": "A Bola",
-      "news": [
-        {
-          "url": "https://www.abola.pt/noticias/o-onze-do-benfica-na-choupana-marco-silva-consegue-proeza-2026120514205437078",
-          "title": "O onze do Benfica na Choupana: Marco Silva consegue 'proeza'",
-          "publisher": "A Bola",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvTijgao8xT6nX2DND8JIEhAEVdeoNf6GWcnaCNf4afiUxQT8Q8p3bT97SrEE"
-        },
-        {
-          "url": "https://www.tufutbolero.com/pt/noticias/jhon-duran-com-contusao-na-perna-e-fora-da-viagem-a-madeira-c826c7",
-          "title": "Jhon Durán com contusão na perna e fora da viagem à Madeira",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnHH4YkgXoAjIde4PSRZmGKiVBxAxo9bTlR_ww0qnDoHaWB9i6Dp6rjEeGd-M"
-        },
-        {
-          "url": "https://www.correiodamanhacanada.com/i-liga-jogar-antes-do-fc-porto-nao-altera-desejo-de-vencer-do-benfica-marco-silva/",
-          "title": "I Liga: Jogar antes do FC Porto não altera “desejo” de vencer do Benfica — Marco Silva",
-          "publisher": "Correio da Manhã Canadá",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqjPyBmgWu7lxFulcwRPVyaObHjTsr_XkOHwNOigRRnn3VreY41fdX5Xo-EZM"
-        }
-      ]
-    },
-    {
-      "query": "desean bishop",
+      "query": "irán",
       "approx_searches": "500+",
-      "published_at": "2026-12-05T14:50:00Z",
+      "published_at": "2026-12-05T15:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/three-tennessee-volunteers-crack-top-215926612.html",
-        "https://demokratis.co.id/en/tennessee-heisman-fan-vote",
-        "https://suaragarut.id/en/tennessee-heisman-fan-vote"
+        "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+        "https://cnnespanol.cnn.com/2026/12/04/eeuu/rescatan-piloto-caida-caza-estrecho-ormuz-trax",
+        "https://apnews.com/article/iran-eeuu-ormuz-estrecho-avion-combate-d34d591117e603c4abe6941c23e75165"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCbvfcvUbRxfqOgBNXe7gjYB3lmfackW6h01Zn83b5YyOTKnrQyNAM5gseyWI",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHnW2E7MUOCqiTjpedelNrH88tIcN3mABOXW4JSV5nzhfO3SH3ilRsYuyyZ1g",
+      "image_credit": "EL PAÍS",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/three-tennessee-volunteers-crack-top-215926612.html",
-          "title": "Three Tennessee Volunteers Crack Top 10 in Heisman Fan Vote",
-          "publisher": "Yahoo Sports",
+          "url": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+          "title": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
+          "publisher": "EL PAÍS",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCbvfcvUbRxfqOgBNXe7gjYB3lmfackW6h01Zn83b5YyOTKnrQyNAM5gseyWI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHnW2E7MUOCqiTjpedelNrH88tIcN3mABOXW4JSV5nzhfO3SH3ilRsYuyyZ1g"
         },
         {
-          "url": "https://demokratis.co.id/en/tennessee-heisman-fan-vote",
-          "title": "Three Tennessee Players Reach Top 10 in Heisman Fan Vote",
-          "publisher": "Demokratis.co.id",
+          "url": "https://cnnespanol.cnn.com/2026/12/04/eeuu/rescatan-piloto-caida-caza-estrecho-ormuz-trax",
+          "title": "Rescatan a un piloto tras la caída de un caza estadounidense cerca del estrecho de Ormuz, según fuentes",
+          "publisher": "CNN en Español",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVfQafZlKLPjkn7fFSfspMZBmUGZauggVR4TOoa40941gJaLzf-glo_dOLtAo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHt2N34vVXzv_EepEb8ZU3yhGc-oS5WbhkrAQJ8u216GeaWGF3Vbm1IgCX4F8"
         },
         {
-          "url": "https://suaragarut.id/en/tennessee-heisman-fan-vote",
-          "title": "Three Tennessee Players Reach Top 10 in Heisman Fan Vote",
-          "publisher": "SuaraGarut.ID",
+          "url": "https://apnews.com/article/iran-eeuu-ormuz-estrecho-avion-combate-d34d591117e603c4abe6941c23e75165",
+          "title": "Un caza F-16 de EEUU cae en el estrecho de Ormuz y un dron naval ayuda a rescatar al piloto",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWxSo1Lf9rFaRG6KT1GaPDtooAem2YnimBn04brwbM4kepaUQlAdVY9cypGvg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsPDERzPVaYk9o2Nqi1Nv3jW4Q6yzE3FJx7trIusv6NpzBhsZnaxxsLjUiSpM"
         }
       ]
     },
     {
-      "query": "abc secret savings today",
+      "query": "luigi mangione",
       "approx_searches": "200+",
-      "published_at": "2026-12-05T14:50:00Z",
+      "published_at": "2026-12-05T15:10:00Z",
       "related_news_urls": [
-        "https://www.goodmorningamerica.com/shop/story/abc-secret-savings-december-savings-special-138666090",
-        "https://www.yahoo.com/news/videos/gma-deals-steals-everyday-luxury-084501395.html",
-        "https://cwibc.co.id/en/tory-johnson-cyber-monday-deals"
+        "https://www.cnn.com/2026/12/05/us/luigi-mangione-court-sentence-letter",
+        "https://www.yahoo.com/news/us/articles/luigi-mangione-suggests-25-sentence-103319774.html",
+        "https://www.nbcnews.com/news/us-news/luigi-mangiones-lawyers-suggest-25-year-sentence-health-insurance-ceo-rcna612948"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfHVle6YzNFHEJWnxheIe-k-FYh4BMOGbLa5y8Qa1dMdIbIGdNcRs-TFgT9Hc",
-      "image_credit": "Good Morning America",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8cNbnv9ekPD1NOFvmvLtcgsHfPqJuSRkcZe9dyr8Wh7mvEhT9vMHfooqXqE4",
+      "image_credit": "CNN",
       "news": [
         {
-          "url": "https://www.goodmorningamerica.com/shop/story/abc-secret-savings-december-savings-special-138666090",
-          "title": "ABC Secret Savings: December Savings Special",
-          "publisher": "Good Morning America",
+          "url": "https://www.cnn.com/2026/12/05/us/luigi-mangione-court-sentence-letter",
+          "title": "Mangione apologizes, says he’s not a hero in letter asking judge for no more than 25-year sentence for CEO killing",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfHVle6YzNFHEJWnxheIe-k-FYh4BMOGbLa5y8Qa1dMdIbIGdNcRs-TFgT9Hc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8cNbnv9ekPD1NOFvmvLtcgsHfPqJuSRkcZe9dyr8Wh7mvEhT9vMHfooqXqE4"
         },
         {
-          "url": "https://www.yahoo.com/news/videos/gma-deals-steals-everyday-luxury-084501395.html",
-          "title": "'GMA' Deals & Steals: Everyday luxury gifts",
+          "url": "https://www.yahoo.com/news/us/articles/luigi-mangione-suggests-25-sentence-103319774.html",
+          "title": "Mangione asks US judge for no more than 25-year sentence for CEO killing",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4JNwwLo5aQaM0vWO8EM0Agox5OgBMdss4Av2N9xcCmRfWPe2XRe971eBUln0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6WorZz9k2lD6etTeNb_eDSOQ87TlLC6KvM-lDI1HIRhLaV3b4pJUx1ZAbOVI"
         },
         {
-          "url": "https://cwibc.co.id/en/tory-johnson-cyber-monday-deals",
-          "title": "Tory Johnson Unveils Cyber Monday Deals With Free Shipping",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.nbcnews.com/news/us-news/luigi-mangiones-lawyers-suggest-25-year-sentence-health-insurance-ceo-rcna612948",
+          "title": "Luigi Mangione’s lawyers suggest 25-year sentence for health insurance CEO killing",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsTDmu0EejkOAnA1TzJqTCsW9lOiD-ibK5BzTBJpNTRa9nchakriq7itKBIPQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGRtzrnb23jMZ8LP9NOz2UOGmqO7a8Kn2m9SXA7oz5IRlrPv57xcYXl9axLao"
         }
       ]
     },
     {
-      "query": "jessie bates",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T14:40:00Z",
+      "query": "boxing tonight",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T15:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
-        "https://bleacherreport.com/articles/25541596-jessie-bates-signs-new-jaguars-contract-latest-details-pay-raise-after-trade-falcons",
-        "https://www.jacksonville.com/story/sports/nfl/jaguars/2026/12/05/jacksonville-jaguars-jessie-bates-iii-contract-extension/93101563007/"
+        "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
+        "https://www.cnn.com/2026/12/05/uk/bare-knuckle-fighter-magdon-dies-intl",
+        "https://www.bbc.com/sport/articles/cmzx94w3wr1lo"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhyCXAqgnNrqkQU0yEoL1oiuxad3dFFNA9lbJN9pf9tbkhWtZF3mEQdZ3ZcKU",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
-          "title": "Jaguars sign safety Jessie Bates to 3-year, $66M extension",
+          "url": "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
+          "title": "Boxing's top 25 under 25: Fundora takes over No. 1 spot as 10 fighters debut",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhyCXAqgnNrqkQU0yEoL1oiuxad3dFFNA9lbJN9pf9tbkhWtZF3mEQdZ3ZcKU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8"
         },
         {
-          "url": "https://bleacherreport.com/articles/25541596-jessie-bates-signs-new-jaguars-contract-latest-details-pay-raise-after-trade-falcons",
-          "title": "Jessie Bates Signs New Jaguars Contract, Latest Details on Pay Raise After Trade from Falcons",
-          "publisher": "Bleacher Report",
+          "url": "https://www.cnn.com/2026/12/05/uk/bare-knuckle-fighter-magdon-dies-intl",
+          "title": "Polish bare-knuckle fighter dies after bout, say fight organizers",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzJGXoiUuszWpggrqtB3YY6YA1b-GtB4KO8XSUSAIBy6vFYoQkEHDvpOsKy5g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToRcyU22VXSo2bm78X_kKj8HV7tFORkBQNluoClAKKs_xTR0-vNVM6XPdKf64"
         },
         {
-          "url": "https://www.jacksonville.com/story/sports/nfl/jaguars/2026/12/05/jacksonville-jaguars-jessie-bates-iii-contract-extension/93101563007/",
-          "title": "Jaguars, Jessie Bates III agree to three-year contract extension",
-          "publisher": "The Florida Times-Union",
+          "url": "https://www.bbc.com/sport/articles/cmzx94w3wr1lo",
+          "title": "Janusz Magdon: Bare-knuckle boxer dies after collapsing in fight",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs0KS_JhisGqFFdYdANEnJdTgH2K8dc75A7kX0M2oNu20VMOOiY820nLyFWKc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwdAG5puQCzjifPlQXkq6MHohFk5XjJ9n2ptpeyrsIHXJb1SPKQsv9zQejCGQ"
         }
       ]
     },
     {
-      "query": "rayo vs levante",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T14:40:00Z",
+      "query": "manchester united standings",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T15:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7838074/2026/12/05/levante-vs-rayo-vallecano-stream-how-to-watch-la-liga-dec-5/",
-        "https://www.tufutbolero.com/en/news/rayo-vallecano-levante-saturday-levante-arrive-with-four-dc0e35",
-        "https://demokratis.co.id/en/rayo-levante-laliga-lineups"
+        "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+        "https://www.nytimes.com/athletic/7833878/2026/12/04/manchester-united-relegation-stats-premier-league/",
+        "https://www.si.com/soccer/supercomputer-predicts-man-utd-final-premier-league-standings-newcastle-bashing"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3BZ9z9lnZ_KpBxwrwK3rFYgHSpw6l_bsaHfe3VTyawq7XzCGQcFOJi5YFnxQ",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbtdy8KPwNT2Mq90A7q66rQTiDWg4Pbdud0OkVC4EeNtPjDLVZvNPCIfJrDOM",
+      "image_credit": "The Guardian",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7838074/2026/12/05/levante-vs-rayo-vallecano-stream-how-to-watch-la-liga-dec-5/",
-          "title": "How to watch Levante vs. Rayo Vallecano in the U.S.: TV channel and streaming options for December 5",
+          "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
+          "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbtdy8KPwNT2Mq90A7q66rQTiDWg4Pbdud0OkVC4EeNtPjDLVZvNPCIfJrDOM"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7833878/2026/12/04/manchester-united-relegation-stats-premier-league/",
+          "title": "The damned United? Six stats that show why relegation may be on its way to Old Trafford",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3BZ9z9lnZ_KpBxwrwK3rFYgHSpw6l_bsaHfe3VTyawq7XzCGQcFOJi5YFnxQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE-7asXVsZIGoXXKhl-20Hb2esN3CLp02L5qlkFp1__iJMDa-CKQfSl9pVDe8"
         },
         {
-          "url": "https://www.tufutbolero.com/en/news/rayo-vallecano-levante-saturday-levante-arrive-with-four-dc0e35",
-          "title": "Rayo Vallecano-Levante, Saturday: Levante arrive with four absences",
-          "publisher": "Tu Futbolero",
+          "url": "https://www.si.com/soccer/supercomputer-predicts-man-utd-final-premier-league-standings-newcastle-bashing",
+          "title": "Supercomputer Predicts Man Utd Final Premier League Standings After Newcastle Bashing",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmclGPLAzmIUQ7dVzoqjgus0zCSSscZer4Xr87KcXof_eY73DqpAEKcFpQU4A"
-        },
-        {
-          "url": "https://demokratis.co.id/en/rayo-levante-laliga-lineups",
-          "title": "Rayo Vallecano and Levante Confirm Lineups for LaLiga Clash",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkfZtvW_m94w5XVmmL4tIMhfTNMzGVHYgB136mI1bcA9mJiTTaI0Ji5XzkZ3Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbbc82We_ctMeZQ2eWIaO5eavr9WCc6KhbzI96U1t9IMNaOdBORCDZiaDkO1k"
         }
       ]
     }
