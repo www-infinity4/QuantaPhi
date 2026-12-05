@@ -3727,7 +3727,8 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
    if(!window.QuantAIPersonal)throw Error('Private Quant-AI client is unavailable');
    json=await window.QuantAIPersonal.chat(request);response={ok:true};
   }else{
-   response=await bubblesFetch(AI,{method:'POST',headers:{'content-type':'application/json','accept':'application/json',...(!embedded&&ownerReady&&ownerHeaders?.Authorization?{Authorization:ownerHeaders.Authorization}:{})},body:JSON.stringify(lookupPayload())},detailed?60000:38000);
+   response=await bubblesFetch(AI,{method:'POST',headers:{'content-type':'application/json','accept':'application/json',...(!embedded&&ownerReady&&ownerHeaders?.Authorization?{Authorization:ownerHeaders.Authorization}:{})},body:JSON.stringify(lookupPayload())},(!embedded&&ownerReady&&ownerHeaders?.Authorization)
+ ?110000:(detailed?60000:38000));
    json=await response.json();
   }
   if(!response.ok||json.ok===false)throw Error(String(json.output||json.error||'Oracle conversation failed'));

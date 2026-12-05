@@ -31,7 +31,7 @@ export async function runWriterInference(
    },
    body:JSON.stringify(options),
    redirect:'error',
-   signal:AbortSignal.timeout(45000)
+   signal:AbortSignal.timeout(90000)
   }
  );
 
@@ -44,6 +44,18 @@ export async function runWriterInference(
  }
 
  if(response.status===429){
+  const exhausted=Array.isArray(data.errors)
+   && data.errors.some(e=>
+    Number(e.code)===4006
+    && /daily free allocation|neurons/i.test(
+     String(e.message||'')
+    )
+   );
+
+  if(exhausted){
+   throw Error('provider_quota_exhausted');
+  }
+
   const error=Error('watson_writer_rate_limited');
   error.status=429;
   error.retryAfter=response.headers.get('Retry-After');

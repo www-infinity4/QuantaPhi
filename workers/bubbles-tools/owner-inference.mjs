@@ -39,7 +39,7 @@ export async function selectOwnerInference(request,env,send=fetch){
  }catch{return blockedInference(env);}
  const adapter={async run(model,options){
   if(!MODELS.has(model))return env.AI.run(model,options);
-  const response=await send(`https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}/ai/run/${model}`,{method:'POST',headers:{Authorization:'Bearer '+env.WATSON_OWNER_AI_TOKEN,'Content-Type':'application/json'},body:JSON.stringify(options),signal:AbortSignal.timeout(45000),redirect:'error'});
+  const response=await send(`https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}/ai/run/${model}`,{method:'POST',headers:{Authorization:'Bearer '+env.WATSON_OWNER_AI_TOKEN,'Content-Type':'application/json'},body:JSON.stringify(options),signal:AbortSignal.timeout(90000),redirect:'error'});
   let data;try{data=await response.json()}catch{throw Error('watson_ai_invalid_response');}
   if(!response.ok||data.success!==true||!data.result){const e=Error('watson_ai_request_failed');e.code=data.errors?.[0]?.code;throw e;}
   return data.result;

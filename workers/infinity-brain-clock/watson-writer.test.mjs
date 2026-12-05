@@ -82,3 +82,42 @@ test('unsupported Watson model rejected',async()=>{
   /watson_writer_model_unsupported/
  );
 });
+
+test('Watson permits longer inference',async(t)=>{
+ let timeout=0;
+
+ t.mock.method(AbortSignal,'timeout',ms=>{
+  timeout=ms;
+  return new AbortController().signal;
+ });
+
+ await runWriterInference({
+  WATSON_WRITER_PROVIDER:'watson',
+  WATSON_OWNER_AI_TOKEN:'test-only'
+ },model,{},async()=>{
+  return Response.json({
+   success:true,
+   result:{response:'READY'}
+  });
+ });
+
+ assert.equal(timeout,90000);
+});
+
+test('daily allocation enters existing recovery',async()=>{
+ await assert.rejects(
+  runWriterInference({
+   WATSON_WRITER_PROVIDER:'watson',
+   WATSON_OWNER_AI_TOKEN:'test-only'
+  },model,{},async()=>{
+   return Response.json({
+    success:false,
+    errors:[{
+     code:4006,
+     message:'Daily free allocation of neurons exceeded'
+    }]
+   },{status:429});
+  }),
+  /provider_quota_exhausted/
+ );
+});
