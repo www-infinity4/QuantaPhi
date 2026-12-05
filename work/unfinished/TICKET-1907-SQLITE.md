@@ -631,3 +631,14 @@ separate request; no claim of full conversation-wide backpressure is made.
 No billing, credentials, wallet, database, sign-in or approval settings changed.
 Next: exact-head CI and eligible merge, verify the tools-only deployment and
 binding equality, then record signed owner-chat/Android acceptance separately.
+
+Release continuation: first hosted head `ca66b6222494491ca167d522d49e25aa7761b303`
+passed 18 checks. The Android build compiled, then its real upgrade-safety check
+failed because source version 62 was already published (run `47510643218`, job
+`145644870862`). Advance only app version metadata to code 63 / `0.63.0`, retaining
+the same package and signing configuration; do not weaken the upgrade verifier.
+The compiled tools-only candidate `d89537c3-f952-4194-b4e4-d071ad71f223` remains
+at zero traffic, with all 14 existing bindings equal and production unchanged.
+Its 25 module bodies match the source repair; this metadata-only Android
+correction does not change the tools module graph. Recheck the new exact PR head
+before merge or tools promotion.
