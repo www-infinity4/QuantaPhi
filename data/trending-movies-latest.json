@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-05T15:32:41.771674Z",
+  "checked_at": "2026-12-05T16:04:02.652818Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -551,18 +551,6 @@
       "published_at": "2026-11-05T16:30:15Z",
       "source_url": "https://www.youtube.com/watch?v=3tjovYGO4w4",
       "poster": "https://i.ytimg.com/vi/3tjovYGO4w4/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "sUrsz6JiimI",
-      "title": "Bad Day",
-      "video_id": "sUrsz6JiimI",
-      "video_title": "Bad Day Trailer #1 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-05T15:34:18Z",
-      "source_url": "https://www.youtube.com/watch?v=sUrsz6JiimI",
-      "poster": "https://i.ytimg.com/vi/sUrsz6JiimI/hqdefault.jpg",
       "google_trending": false
     }
   ]
