@@ -3,340 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T20:01:11.572270Z",
+  "checked_at": "2026-12-05T20:30:56.068707Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "capitals vs flames",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T19:40:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/capitals/news/caps-bid-farewell-to-saddledome-on-saturday",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/washington-capitals-vs-calgary-flames-prediction-odds-2026-12-05/",
-        "https://www.nytimes.com/athletic/7838214/2026/12/05/capitals-vs-flames-stream-how-to-watch-dec-5/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2i8yusu9ykN4iK5Vq5WS7xW90cXMHVnX7Bmy1qfmWqtiV-6MIk5t_v3rtS6c",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/capitals/news/caps-bid-farewell-to-saddledome-on-saturday",
-          "title": "Caps Bid Farewell to Saddledome on Saturday",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2i8yusu9ykN4iK5Vq5WS7xW90cXMHVnX7Bmy1qfmWqtiV-6MIk5t_v3rtS6c"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/washington-capitals-vs-calgary-flames-prediction-odds-2026-12-05/",
-          "title": "Washington Capitals vs Calgary Flames Prediction, Picks & Odds | 05 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZhUmFn3KnVpp109WB-xjRfLGumPFX-7p9iquh9bdDwxDa6XwiP4MH0omLHlc"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7838214/2026/12/05/capitals-vs-flames-stream-how-to-watch-dec-5/",
-          "title": "How to watch Capitals vs. Flames: TV channel and streaming options for December 5 - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBrvL5wUKt-yaUJ3elFtRrVbNcLZBpeC94uaYXoM42sJwlMH2Im7uI6NIYmD0"
-        }
-      ]
-    },
-    {
-      "query": "estados unidos - méxico",
+      "query": "marlyne barrett",
       "approx_searches": "1000+",
-      "published_at": "2026-12-05T19:30:00Z",
+      "published_at": "2026-12-05T20:10:00Z",
       "related_news_urls": [
-        "https://www.latimes.com/espanol/mexico/articulo/2026-12-03/mexico-optimista-en-llegar-un-acuerdo-comercial-pronto-con-eeuu",
-        "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/04/el-acuerdo-de-aranceles-esperanza-pero-no-certeza/",
-        "https://www.eleconomista.com.mx/empresas/mexico-estados-unidos-nuevo-respiro-comercio-bilateral-20261204-847405.html"
+        "https://people.com/chicago-med-star-marlyne-barrett-dies-at-48-11817593",
+        "https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/",
+        "https://www.imdb.com/news/ni66142012/?ref_=ttnw_art_perm"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5me0SVtknhXrAT12RK-Dh_PAomuy8ktwSX1ncS_OEQUpMYVm3VVSeF8aoRTo",
-      "image_credit": "Los Angeles Times",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn7cmNNFMN0cLP388QD5uihDLZouAiUw5xV_84b34lBCgu8waFD4rnjBO-9OY",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.latimes.com/espanol/mexico/articulo/2026-12-03/mexico-optimista-en-llegar-un-acuerdo-comercial-pronto-con-eeuu",
-          "title": "México optimista en llegar a un acuerdo comercial pronto con EEUU",
-          "publisher": "Los Angeles Times",
+          "url": "https://people.com/chicago-med-star-marlyne-barrett-dies-at-48-11817593",
+          "title": "‘Chicago Med’s Marlyne Barrett Dies at 48 After a ‘Brief Illness,’ 2 Years After Entering Remission for Uterine, Ovarian Cancer",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5me0SVtknhXrAT12RK-Dh_PAomuy8ktwSX1ncS_OEQUpMYVm3VVSeF8aoRTo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn7cmNNFMN0cLP388QD5uihDLZouAiUw5xV_84b34lBCgu8waFD4rnjBO-9OY"
         },
         {
-          "url": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/04/el-acuerdo-de-aranceles-esperanza-pero-no-certeza/",
-          "title": "El acuerdo de aranceles: esperanza pero no certeza",
-          "publisher": "El Financiero",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3aSOeRsoiaD925_GO8Zq1opDE1MEAbxq9atrggsaduVIcxJf-fTNAtYqUbnw"
-        },
-        {
-          "url": "https://www.eleconomista.com.mx/empresas/mexico-estados-unidos-nuevo-respiro-comercio-bilateral-20261204-847405.html",
-          "title": "México y Estados Unidos: ¿un nuevo respiro para el comercio bilateral?",
-          "publisher": "El Economista",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7HHT84evXk-XFkyMesfHTTOwGvOkajnhu1iK3_mZvSncrQ7kjRaEheaGA9h0"
-        }
-      ]
-    },
-    {
-      "query": "playstation network",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T19:30:00Z",
-      "related_news_urls": [
-        "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRog_eVn1dQ-Hu07aWxWxceEEz6n6aeN-aE0ApLNCCeW2PYlDzQSDhyDqC1c4E",
-      "image_credit": "Engadget",
-      "news": [
-        {
-          "url": "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity/",
-          "title": "How To Check And Fix Your PlayStation Network Connectivity Issues",
-          "publisher": "Engadget",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRog_eVn1dQ-Hu07aWxWxceEEz6n6aeN-aE0ApLNCCeW2PYlDzQSDhyDqC1c4E"
-        }
-      ]
-    },
-    {
-      "query": "winter weather advisory",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T19:30:00Z",
-      "related_news_urls": [
-        "https://county17.com/2026/12/05/gillette-under-winter-weather-advisory-until-sunday/",
-        "https://county17.com/2026/12/03/warm-thursday-sunny-skies-expected-in-gillette-with-snow-coming-this-weekend/",
-        "https://county17.com/2026/11/30/gillettes-thanksgiving-weekend-snow-to-melt-as-warmth-arrives/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcRTxd8x8pIBawtrD3vh653Z9Kp7DlAX5wwkMQjhOJMQx4owTA1PeNLLplmGU",
-      "image_credit": "County 17",
-      "news": [
-        {
-          "url": "https://county17.com/2026/12/05/gillette-under-winter-weather-advisory-until-sunday/",
-          "title": "Gillette under Winter Weather Advisory until Sunday",
-          "publisher": "County 17",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcRTxd8x8pIBawtrD3vh653Z9Kp7DlAX5wwkMQjhOJMQx4owTA1PeNLLplmGU"
-        },
-        {
-          "url": "https://county17.com/2026/12/03/warm-thursday-sunny-skies-expected-in-gillette-with-snow-coming-this-weekend/",
-          "title": "Warm Thursday, sunny skies expected in Gillette; snow coming this weekend",
-          "publisher": "County 17",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ_wIGUVa_XHCCgZ8TnU69aRmsPNpqYXWFwTXvAjp4XxYJ9tuOzkn89glIcCg"
-        },
-        {
-          "url": "https://county17.com/2026/11/30/gillettes-thanksgiving-weekend-snow-to-melt-as-warmth-arrives/",
-          "title": "Gillette’s Thanksgiving weekend snow to melt as warmth arrives",
-          "publisher": "County 17",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtk-RAKKJlhcBQmGTLIomfGujCB9iOAebb57XHceqY9zawh974I-iQOXcgynM"
-        }
-      ]
-    },
-    {
-      "query": "dan hicks",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T19:30:00Z",
-      "related_news_urls": [
-        "https://golf.com/news/dan-hicks-intern-this-week-hicks-chair/",
-        "https://golfweek.usatoday.com/story/sports/golf/pga/2026/11/30/hero-world-challenge-2026-steve-sands-nbc-announcer/93020381007/",
-        "https://nypost.com/2026/12/01/sports/nbc-selects-steve-sands-as-play-by-play-man-for-first-golf-event-after-dan-hicks-death/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJZHYE6NlkLMz87kQzJgEfVQ-9u3UExcOEYmroD11rj0tzIsqoU60bKzXQEEo",
-      "image_credit": "GOLF.com",
-      "news": [
-        {
-          "url": "https://golf.com/news/dan-hicks-intern-this-week-hicks-chair/",
-          "title": "He was Dan Hicks’ intern. This week, he’ll be in Hicks’ chair",
-          "publisher": "GOLF.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJZHYE6NlkLMz87kQzJgEfVQ-9u3UExcOEYmroD11rj0tzIsqoU60bKzXQEEo"
-        },
-        {
-          "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/11/30/hero-world-challenge-2026-steve-sands-nbc-announcer/93020381007/",
-          "title": "NBC turns to familiar voice for Hero World Challenge coverage after Dan Hicks' passing",
-          "publisher": "Golfweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpqwvTOufdOFSaIL2uyFmMpxQ7KEF05CFX0motasuwNpoD0GpbNo3mkAZNkqw"
-        },
-        {
-          "url": "https://nypost.com/2026/12/01/sports/nbc-selects-steve-sands-as-play-by-play-man-for-first-golf-event-after-dan-hicks-death/",
-          "title": "NBC decides on play-by-play man for first golf event after Dan Hicks’ death",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJb6VszqCDn-m8rrQ9tCl1vdwTMxa1JGwa210Axw1-US82UuE8UupNQmUkCOw"
-        }
-      ]
-    },
-    {
-      "query": "matt guerrieri",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T19:30:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/florida-state/article/fsu-football-glenn-schumann-matt-guerrieri-293695750/",
-        "https://www.tallahassee.com/story/sports/college/fsu/football/2026/12/05/matt-guerrieri-florida-state-seminoles-football-defensive-coordinator-hire/93040983007/",
-        "https://seminoles.com/news/2026/12/5/football-matt-guerrieri-hired-as-defensive-coordinator"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRisLP_mCFr1ySPbFRFYy58O5ClqkgV0jCzuLWvwCnHpqgIgPxM6SEl-FR73Tg",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/florida-state/article/fsu-football-glenn-schumann-matt-guerrieri-293695750/",
-          "title": "Glenn Schumann hires Matt Guerrieri from Ohio State as defensive coordinator",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRisLP_mCFr1ySPbFRFYy58O5ClqkgV0jCzuLWvwCnHpqgIgPxM6SEl-FR73Tg"
-        },
-        {
-          "url": "https://www.tallahassee.com/story/sports/college/fsu/football/2026/12/05/matt-guerrieri-florida-state-seminoles-football-defensive-coordinator-hire/93040983007/",
-          "title": "FSU football lands Matt Guerrieri as next defensive coordinator",
-          "publisher": "Tallahassee Democrat",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjBeov3YtnER2CETlzU97iX5Y3yYKrdOElsZtnX0LxSykEVXpN7Ihyg9yYtps"
-        },
-        {
-          "url": "https://seminoles.com/news/2026/12/5/football-matt-guerrieri-hired-as-defensive-coordinator",
-          "title": "Matt Guerrieri Hired as Defensive Coordinator",
-          "publisher": "Seminoles.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmfR8iPGGiyfVsNTjbvwME6fI64g55M2YO-r_ac76I1J6GlWsxtxNK8dUbt8I"
-        }
-      ]
-    },
-    {
-      "query": "berkshire hathaway warren buffett",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T19:30:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
-        "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f",
-        "https://www.economist.com/by-invitation/2026/12/03/warren-buffetts-success-was-down-to-discipline-and-humility-but-also-to-a-special-operational-model"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfoBC8V2IZLqnjyYEJV8pG_3N30Rox6ZZN4dNsL1CKgXP95-pbh2eWqTM44Yw",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
-          "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfoBC8V2IZLqnjyYEJV8pG_3N30Rox6ZZN4dNsL1CKgXP95-pbh2eWqTM44Yw"
-        },
-        {
-          "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f",
-          "title": "Exclusive | Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQan-Wd29prI5zfcaslXmsJpEAei1y1hFN01-RN18bA118mdh384SpD_CIw9oA"
-        },
-        {
-          "url": "https://www.economist.com/by-invitation/2026/12/03/warren-buffetts-success-was-down-to-discipline-and-humility-but-also-to-a-special-operational-model",
-          "title": "Warren Buffett’s success was down to discipline and humility, but also to a special operational model",
-          "publisher": "The Economist",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfGq3_SwDCsJ2tPPQGqdsYf5saj07OXLw4QrXjFvL9LBFFn333fZhdDGHVt4E"
-        }
-      ]
-    },
-    {
-      "query": "mobland season 3 cast departures",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T19:30:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66141130/?ref_=nm_nwr_1",
-        "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/04/stanley-tucci-joins-mobland-season-3/93083882007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLmlkLxEIrFuWm-H4Js9Vu2duPlnXWvH9DvBU-4R92od1metpZcnZ9YIZaoI8",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66141130/?ref_=nm_nwr_1",
-          "title": "MobLand Season 3 Officially Loses Biggest Villain After Stanley Tucci Casting",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLmlkLxEIrFuWm-H4Js9Vu2duPlnXWvH9DvBU-4R92od1metpZcnZ9YIZaoI8"
-        },
-        {
-          "url": "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
-          "title": "‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast",
+          "url": "https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/",
+          "title": "Marlyne Barrett Dies: ‘Chicago Med’ Star Was 48",
           "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDa02xgGJN-yXTi8jzUflCa5ixwu1WNVJVnhCXVP6j8N0sY_YmE9zKQEwQ3RE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqZRz1XGL-HueDyBeiHrZ6VBW4jdRXK-uHX8SPeus4a2x2ZZjqvi__9vmnxB8"
         },
         {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/04/stanley-tucci-joins-mobland-season-3/93083882007/",
-          "title": "Who is Stanley Tucci playing in 'MobLand' Season 3? Villainous role revealed",
-          "publisher": "USA Today",
+          "url": "https://www.imdb.com/news/ni66142012/?ref_=ttnw_art_perm",
+          "title": "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO8d3fwqytDOzgjKdXGJtWZ4A48_jjQTostZu6CI6a38NdqBdVAVmPaKAu_v4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXDtoU14XJmgPTeLceKYG7bvqgXTWtS3ckAO7_llYFcPDFypvLy8fNEEO4H5g"
         }
       ]
     },
     {
-      "query": "tcu vs notre dame",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T19:30:00Z",
+      "query": "college football playoff bracket",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-05T20:10:00Z",
       "related_news_urls": [
-        "https://fightingirish.com/news/2026/12/04/11-saturday-showdown-with-tcu",
-        "https://irishsportsdaily.com/s/28724/game-thread-tcu-at-notre-dame",
-        "https://www.on3.com/teams/notre-dame-fighting-irish/news/why-saturdays-game-will-test-notre-dame-mens-basketball-to-do-what-it-hasnt-done-in-the-past/"
+        "https://www.espn.com/college-football/story/_/page/gamedayfinal120426/live-cfp-takeaways",
+        "https://bleacherreport.com/articles/25541303-2026-bowl-predictions-final-playoff-bracket-picture-projections-more-top-games",
+        "https://www.ncaa.com/news/football/article/2026-12-01/when-do-college-football-playoff-rankings-come-out"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkIb6mxMp4D1bicAqjSBH-zJ0s175nlmrcwj-J64AgNxzPl6UCjxuJtSih7CI",
-      "image_credit": "Notre Dame Fighting Irish",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQsrLc3Tnlcc3IwzRi9XH9pr6MRKm7pox4jelD7-ftEaixYVV_JoFnIcjNdMA",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://fightingirish.com/news/2026/12/04/11-saturday-showdown-with-tcu",
-          "title": "11. Saturday Showdown With TCU",
-          "publisher": "Notre Dame Fighting Irish",
+          "url": "https://www.espn.com/college-football/story/_/page/gamedayfinal120426/live-cfp-takeaways",
+          "title": "How each conference title game will affect the CFP field",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkIb6mxMp4D1bicAqjSBH-zJ0s175nlmrcwj-J64AgNxzPl6UCjxuJtSih7CI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQsrLc3Tnlcc3IwzRi9XH9pr6MRKm7pox4jelD7-ftEaixYVV_JoFnIcjNdMA"
         },
         {
-          "url": "https://irishsportsdaily.com/s/28724/game-thread-tcu-at-notre-dame",
-          "title": "Game Thread | TCU at Notre Dame",
-          "publisher": "Irish Sports Daily",
+          "url": "https://bleacherreport.com/articles/25541303-2026-bowl-predictions-final-playoff-bracket-picture-projections-more-top-games",
+          "title": "2026 Bowl Predictions, Final Playoff Bracket Picture, Projections for More Top Games",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2krAj8JMsBRGaEslYonluRwLD0UZyjmUD-d2Q2fPBjJ-Y5QK42xvd9vA4NS4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQkmyxGkqybY8upBb1E1SKexZ3u4_bGzzW0ndQdIQ2TEKTmRnftaFoTAqdnhU"
         },
         {
-          "url": "https://www.on3.com/teams/notre-dame-fighting-irish/news/why-saturdays-game-will-test-notre-dame-mens-basketball-to-do-what-it-hasnt-done-in-the-past/",
-          "title": "Why Saturday's game will test Notre Dame men's basketball to do what it hasn't done in the past",
-          "publisher": "On3",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-01/when-do-college-football-playoff-rankings-come-out",
+          "title": "College Football Playoff rankings schedule, release dates",
+          "publisher": "NCAA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR516EMYMfSu0rCcPIts3nJoAoSseWRDrXMGzApFpa4Hyvd2vWtAUBgV0G5PMI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbq-Ek8omSEsXGN2wN4XpHtDD29xiG4QDGYYj5KrZzeaTHR334yLEJ8jfcNe4"
         }
       ]
     },
     {
-      "query": "nm state vs new mexico",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T19:30:00Z",
+      "query": "jadarian price",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-05T20:00:00Z",
       "related_news_urls": [
-        "https://golobos.com/news/2026/12/04/rio-grande-rivalry-resumes-saturday-afternoon-at-the-pit",
-        "https://www.foxsports.com/articles/cbk/new-mexico-hosts-new-mexico-state-after-halls-40point-outing",
-        "https://www.elpasotimes.com/story/sports/college/2026/12/05/nmsu-mens-basketball-team-seeks-to-continue-win-streak-vs-unm/93086185007/"
+        "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+        "https://sports.yahoo.com/nfl/breaking-news/article/seahawks-rookie-rb-jadarian-price-reportedly-suffers-torn-acl-out-for-the-season-200700854.html",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/jadarian-price-cooper-kupp-downgrade-on-friday"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZDrBfPzwWZKDdtk109_ff-yr-h62OW18utKYnGA9nxf8dRCgGFJI_dGVE7xk",
-      "image_credit": "New Mexico Lobos",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5cobcT2eMNRoAfwp5TL5EVzs4cS4Di401bjNeRXu-vTSylTtoQ51CZq0zlu4",
+      "image_credit": "Seattle Seahawks",
       "news": [
         {
-          "url": "https://golobos.com/news/2026/12/04/rio-grande-rivalry-resumes-saturday-afternoon-at-the-pit",
-          "title": "Rio Grande Rivalry Resumes Saturday Afternoon at The Pit",
-          "publisher": "New Mexico Lobos",
+          "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
+          "title": "Week 13 Injury Report: Seahawks vs. Cowboys",
+          "publisher": "Seattle Seahawks",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZDrBfPzwWZKDdtk109_ff-yr-h62OW18utKYnGA9nxf8dRCgGFJI_dGVE7xk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5cobcT2eMNRoAfwp5TL5EVzs4cS4Di401bjNeRXu-vTSylTtoQ51CZq0zlu4"
         },
         {
-          "url": "https://www.foxsports.com/articles/cbk/new-mexico-hosts-new-mexico-state-after-halls-40point-outing",
-          "title": "New Mexico hosts New Mexico State after Hall's 40-point outing",
-          "publisher": "FOX Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/seahawks-rookie-rb-jadarian-price-reportedly-suffers-torn-acl-out-for-the-season-200700854.html",
+          "title": "Seahawks rookie RB Jadarian Price reportedly suffers torn ACL, out for the season",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj-SFBbicM-nbBPBf53fnG2TNrT-CPI9aOy6fNHkv8nV2bd2sQOIvy8Z4E0Ug"
         },
         {
-          "url": "https://www.elpasotimes.com/story/sports/college/2026/12/05/nmsu-mens-basketball-team-seeks-to-continue-win-streak-vs-unm/93086185007/",
-          "title": "UNM Lobos, NMSU Aggies meet up for 231st time in men's basketball",
-          "publisher": "El Paso Times",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/jadarian-price-cooper-kupp-downgrade-on-friday",
+          "title": "Jadarian Price, Cooper Kupp downgrade on Friday",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0It7yqMwlCYgQl0WbSAyVRPuzU967apYYoMeNV7WRYvSWQKqB8GS2nXhfNnE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDv0X28d7DztRvHmUBvRj-5IVPHpKQZ-mnfpqAJjx786mpHEg6jVtcRlEdDG0"
+        }
+      ]
+    },
+    {
+      "query": "lehigh football",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T20:00:00Z",
+      "related_news_urls": [
+        "https://www.mcall.com/2026/12/05/matt-kerr-is-saying-goodbye-after-30-seasons-as-the-voice-of-lehigh-football/",
+        "https://cwibc.co.id/en/matt-kerr-lehigh-broadcast-career",
+        "https://www.sportsbettingdime.com/news/college-football/lehigh-stephen-f-austin-prediction-spread-fcs-second-round-picks/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSdzAgJFveqpJTmPe4QOqgcvOXkM8IEdBjiq_AP0EKOCPPJREt4XkcrnBVr5A",
+      "image_credit": "The Morning Call",
+      "news": [
+        {
+          "url": "https://www.mcall.com/2026/12/05/matt-kerr-is-saying-goodbye-after-30-seasons-as-the-voice-of-lehigh-football/",
+          "title": "Matt Kerr is saying goodbye after 30 seasons as the voice of Lehigh football",
+          "publisher": "The Morning Call",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSdzAgJFveqpJTmPe4QOqgcvOXkM8IEdBjiq_AP0EKOCPPJREt4XkcrnBVr5A"
+        },
+        {
+          "url": "https://cwibc.co.id/en/matt-kerr-lehigh-broadcast-career",
+          "title": "Matt Kerr Ends 30-Year Run Calling Lehigh Football",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZazycNFqMBfFjp-jTKwkLcMBnsWuBDCq-KGjsoP12tdV7bKSLdCQ-JNGPPC8"
+        },
+        {
+          "url": "https://www.sportsbettingdime.com/news/college-football/lehigh-stephen-f-austin-prediction-spread-fcs-second-round-picks/",
+          "title": "Lehigh vs Stephen F. Austin Prediction, Spread & FCS Second-Round Picks",
+          "publisher": "Sports Betting Dime",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ49-4fXcrXdyLmIfjzeGTCC6nenLnH4B5SnWuiNf4ciDul9GtdZby7mDz7ios"
+        }
+      ]
+    },
+    {
+      "query": "boomer esiason",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T20:00:00Z",
+      "related_news_urls": [
+        "https://eyesonisles.com/boomer-esiason-reveals-wild-story-behind-matt-martin-s-trade-back-to-the-ny-islanders-01m9195s5rgk",
+        "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-micah-parsons-tom-brady-comparison/1985383/",
+        "https://sports.yahoo.com/nfl/articles/ex-cowboy-compares-49ers-qb-140005817.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSycPvP1--iSgMZ35UflBsLe6grT-VK0VfItR1zekS4kr02TbegXn8UK6ZbaZk",
+      "image_credit": "Eyes On Isles",
+      "news": [
+        {
+          "url": "https://eyesonisles.com/boomer-esiason-reveals-wild-story-behind-matt-martin-s-trade-back-to-the-ny-islanders-01m9195s5rgk",
+          "title": "Boomer Esiason reveals wild story behind Matt Martin's trade back to the NY Islanders",
+          "publisher": "Eyes On Isles",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSycPvP1--iSgMZ35UflBsLe6grT-VK0VfItR1zekS4kr02TbegXn8UK6ZbaZk"
+        },
+        {
+          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-micah-parsons-tom-brady-comparison/1985383/",
+          "title": "49ers QB Brock Purdy earns Tom Brady comparison from Packers star Micah Parsons",
+          "publisher": "NBC Sports Bay Area & California",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkjLyNzVcgm6-wHy3mmFQooR57YgmK4LINO23XM-UXzKNav7LP8wzk29qMSDQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/ex-cowboy-compares-49ers-qb-140005817.html",
+          "title": "Ex-Cowboy Compares 49ers QB Brock Purdy to Tom Brady",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7POgrjmBnsiYb31Axxlxq4Y_Yr4myt2ipt9N4-Oeu1jZldLpzDS7TL8qmLaw"
+        }
+      ]
+    },
+    {
+      "query": "carrie underwood pet cow ruby",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T20:00:00Z",
+      "related_news_urls": [
+        "https://www.eonline.com/news/1438637/carrie-underwood-adds-cow-to-her-family-farm-photo",
+        "https://www.yahoo.com/entertainment/celebrity/articles/carrie-underwood-welcomes-unexpected-family-194411131.html",
+        "https://949thebull.iheart.com/content/2026-12-04-carrie-underwood-shares-pics-of-early-christmas-gift-from-my-boys-something-ive-always-wanted/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVK7YE_1IxZusuO5NCJkFkRkfSzFLZTQNipFyMij49UV-ehKxxOfNQ3jD-MwM",
+      "image_credit": "E! News",
+      "news": [
+        {
+          "url": "https://www.eonline.com/news/1438637/carrie-underwood-adds-cow-to-her-family-farm-photo",
+          "title": "Carrie Underwood Introduces “Perfect” New Family Member",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVK7YE_1IxZusuO5NCJkFkRkfSzFLZTQNipFyMij49UV-ehKxxOfNQ3jD-MwM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/carrie-underwood-welcomes-unexpected-family-194411131.html",
+          "title": "Carrie Underwood Welcomes Unexpected New Family Member After Receiving Early Christmas Surprise",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4h32EG8LOhlw5T0rQDxml82iVvVh8dSm5jKnKOHZrZxmShV34st0Ybm6kpnA"
+        },
+        {
+          "url": "https://949thebull.iheart.com/content/2026-12-04-carrie-underwood-shares-pics-of-early-christmas-gift-from-my-boys-something-ive-always-wanted/",
+          "title": "Carrie Underwood Shares Pics Of Early Christmas Gift From 'My Boys,' Something 'I’ve Always Wanted'",
+          "publisher": "94.9 The Bull",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSly7SU7U_cm5fXaottcgo1zieKHvM5lZdzjekh-I5P7yF7i1VAeSFakU491es"
+        }
+      ]
+    },
+    {
+      "query": "nfl mock draft",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T20:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7808831/2026/12/02/nfl-mock-draft-2027-titans-jets-jeremiah-smith/",
+        "https://sports.yahoo.com/nfl/articles/2027-nfl-draft-5-takeaways-193052402.html",
+        "https://bleacherreport.com/articles/25540915-br-nfl-scouting-depts-updated-2027-nfl-draft-big-board-after-latest-mock-projections"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvniXlJKG-WpGy_y_KBnKlLt83ZfrMz1EA39KKGBJ9xNBO_5eJcl3pi-ly1Ls",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7808831/2026/12/02/nfl-mock-draft-2027-titans-jets-jeremiah-smith/",
+          "title": "NFL mock draft 2027: Jeremiah Smith goes No. 1 to Titans; Jets take CJ Carr - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvniXlJKG-WpGy_y_KBnKlLt83ZfrMz1EA39KKGBJ9xNBO_5eJcl3pi-ly1Ls"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/2027-nfl-draft-5-takeaways-193052402.html",
+          "title": "2027 NFL Draft: 5 takeaways from the new PFF mock draft",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbdprGtQSU05JvUOz8nHOhuXi2T65Q6cTKyRHv9ICqvyjBIefaoNAM9g2B2qw"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25540915-br-nfl-scouting-depts-updated-2027-nfl-draft-big-board-after-latest-mock-projections",
+          "title": "B/R NFL Scouting Dept.'s Updated 2027 NFL Draft Big Board After Latest Mock Projections",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWMxgUeBFxSP8bXV1SUPbIqPfbARNGwKHgzoccwBmSCopfn2piXU1RRvNUwr4"
+        }
+      ]
+    },
+    {
+      "query": "mónaco - angers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T20:00:00Z",
+      "related_news_urls": [
+        "https://www.lequipe.fr/Football/Actualites/Un-aller-retour-pour-rien-a-saint-nazaire-l-avant-match-d-angers-contrarie-en-amont-de-la-rencontre-a-monaco/1748629",
+        "https://asm-supporters.fr/actualites/67946-asm-sco-le-groupe-monegasque-4",
+        "https://www.vietnam.vn/fr/nhan-dinh-monaco-vs-angers-diem-nong-cuoc-dua-top-dau"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-WWG6IoNc3aitiHhdpadKxQtJJHu9r5ZjgEB91VZbO478jJYpzeKDI6etTL8",
+      "image_credit": "L'Équipe",
+      "news": [
+        {
+          "url": "https://www.lequipe.fr/Football/Actualites/Un-aller-retour-pour-rien-a-saint-nazaire-l-avant-match-d-angers-contrarie-en-amont-de-la-rencontre-a-monaco/1748629",
+          "title": "Un aller-retour pour rien à Saint-Nazaire : l'avant-match d'Angers contrarié en amont de la rencontre à Monaco",
+          "publisher": "L'Équipe",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-WWG6IoNc3aitiHhdpadKxQtJJHu9r5ZjgEB91VZbO478jJYpzeKDI6etTL8"
+        },
+        {
+          "url": "https://asm-supporters.fr/actualites/67946-asm-sco-le-groupe-monegasque-4",
+          "title": "ASM – SCO : le groupe monégasque",
+          "publisher": "ASM Supporters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxxpU7TPdMLdoY5YbpAATk-MJd0Yx9UC-zUSsuYBFl_Oksgme5RDoOF4sCwQg"
+        },
+        {
+          "url": "https://www.vietnam.vn/fr/nhan-dinh-monaco-vs-angers-diem-nong-cuoc-dua-top-dau",
+          "title": "Monaco - Angers : Pronostic : Un duel au sommet",
+          "publisher": "Vietnam.vn",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQggjKhXiW9IY1Wr6mIPqDqYwAl0Nc1_JqNiPo701gorMckBUTf_r4LUJGMIi0"
+        }
+      ]
+    },
+    {
+      "query": "napoli fc",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T19:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/manna-napoli-long-way-off-192200212.html",
+        "https://bsinews.id/en/manna-napoli-results-lang-backing",
+        "https://www.bbc.com/sport/football/live/c6qx5315z211t"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ0LWynaBgNHicnOSniXVOV60Gps6csY0Yaa2-iSRHybiD7O8VaIAW_VfZ8WI",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/manna-napoli-long-way-off-192200212.html",
+          "title": "Manna: ‘Napoli a long way off positions we want, Lang must concentrate’",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ0LWynaBgNHicnOSniXVOV60Gps6csY0Yaa2-iSRHybiD7O8VaIAW_VfZ8WI"
+        },
+        {
+          "url": "https://bsinews.id/en/manna-napoli-results-lang-backing",
+          "title": "Manna Demands Napoli Improve Results as Lang Gets Backing",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzQKXE4SdPaManbzJPnLwdXtp1ggQnfDOMkRSeJBcvr3cr2RQyawjgTVuVcx8"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/c6qx5315z211t",
+          "title": "Napoli vs Lecce: Italian Serie A stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+        }
+      ]
+    },
+    {
+      "query": "jesse eisenberg movies",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T19:50:00Z",
+      "related_news_urls": [
+        "https://www.interviewmagazine.com/film/jesse-eisenberg-emma-stone-julianne-moore-the-debut",
+        "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
+        "https://www.nytimes.com/video/podcasts/100000011323778/jesse-eisenberg-jewish-identity.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7RKdFOrAJamAulA_AEfuWmL2QL23PnCX3j9X0jHhiPHJxGS8zkBqbTOsQs58",
+      "image_credit": "Interview Magazine",
+      "news": [
+        {
+          "url": "https://www.interviewmagazine.com/film/jesse-eisenberg-emma-stone-julianne-moore-the-debut",
+          "title": "Jesse Eisenberg Shows Emma Stone Exactly How His Mind Works",
+          "publisher": "Interview Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7RKdFOrAJamAulA_AEfuWmL2QL23PnCX3j9X0jHhiPHJxGS8zkBqbTOsQs58"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
+          "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7EF5YF93GZ029zyg_wUNHD2u3LWVNFdCjvPIXV2Z2xBWm3ahm7edLE_Q_r9k"
+        },
+        {
+          "url": "https://www.nytimes.com/video/podcasts/100000011323778/jesse-eisenberg-jewish-identity.html",
+          "title": "Video: Jesse Eisenberg’s Complicated Feelings About His Jewish Identity",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4QUZvAgvjrNQReyUPQu0Liubeva8eaSWkY0p_guEUTIFbs_OxBgOq0CRrgv4"
         }
       ]
     }
