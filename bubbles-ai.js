@@ -3237,7 +3237,10 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  // model-written suggestions and unrelated old chat cannot trigger bot jobs.
  const continued=!embedded?brainTools?.resolveFollowupRequest?.(spoken,messages):'';
  const contextualRepair=!embedded?brainTools?.resolveRepairRequest?.(spoken,messages):'';
- const request=continued||contextualRepair||spoken;
+ const rawRequest=continued||contextualRepair||spoken;
+ const request=brainTools?.normalizeMemoryACommand
+  ?brainTools.normalizeMemoryACommand(rawRequest)
+  :rawRequest;
  if(contextualRepair&&!imageWorkEvidence){
   const lastImage=messages.at(-2),observation=messages.at(-1);
   if(lastImage?.role==='user'&&/^\[Images?: /.test(lastImage.text)&&observation?.role==='assistant')imageWorkEvidence=observation.text.slice(0,5000);

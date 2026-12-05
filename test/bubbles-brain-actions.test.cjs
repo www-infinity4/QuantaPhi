@@ -293,3 +293,37 @@ test('image repair resolves latest owner images without promoting filenames or a
  assert.equal(resolveRepairRequest('Fix it',[...history,{role:'user',text:'What is the weather?'}]),'');
  assert.equal(resolveRepairRequest('Fix it',[]),'');
 });
+
+test('Memory-A spoken repository aliases',()=>{
+ const {normalizeMemoryACommand,repositoryFor}=
+  require('../bubbles-brain-actions.js');
+
+ for(const phrase of [
+  'Build repo memory a',
+  'Build memory a repo',
+  'Build repo Memory-A',
+  'Build Memory-A repository',
+  'Create repository named Memory A'
+ ]){
+  assert.equal(
+   normalizeMemoryACommand(phrase),
+   'create private repository named Memory-A'
+  );
+  assert.equal(
+   repositoryFor(phrase),
+   'www-infinity4/Memory-A'
+  );
+ }
+
+ for(const phrase of [
+  "Don't build repo memory a",
+  'How do I build repo memory a?',
+  'Build repo Memory B',
+  'Explain Memory A',
+  'Build repo memory a and another repo'
+ ]){
+  assert.equal(
+   normalizeMemoryACommand(phrase),phrase
+  );
+ }
+});
