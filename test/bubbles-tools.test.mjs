@@ -596,3 +596,32 @@ test('Workers AI free daily quota reports 429 without repeating expensive infere
 });
 
 import './bubbles-owner-inference.test.mjs';
+
+test('QuantaPhi wallet capability questions require actual source, not invented SDK claims',async()=>{
+ const saved=globalThis.fetch;let aiCalls=0,sourceCalls=0;
+ const doc='Bubble Bits are internal operation credits. GITs are distinct. Live settlement is not established by source.';
+ globalThis.fetch=async url=>{
+  sourceCalls++;
+  assert.match(String(url),/api\.github\.com\/repos\/www-infinity4\/QuantaPhi\/contents\/docs\/BUBBLES-ITERATION-CREDIT\.md$/);
+  return Response.json({type:'file',path:'docs/BUBBLES-ITERATION-CREDIT.md',size:doc.length,encoding:'base64',content:btoa(doc)});
+ };
+ try{
+  const r=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'Explain QuantaPhi wallet settlement and existing blockchain features',mcp:true})}),{AI:{run:async()=>{aiCalls++;return {response:'QuantaPhi has deployed EthereumAdapter.ts at b4d2f3a.'}}}});
+  const body=await r.json();
+  assert.equal(sourceCalls,1);assert.equal(aiCalls,0);
+  assert.equal(body.receipt.sourceReadVerified,true);
+  assert.match(body.output,/internal operation credits/);
+  assert.doesNotMatch(body.output,/EthereumAdapter|b4d2f3a/);
+ }finally{globalThis.fetch=saved}
+});
+test('QuantaPhi wallet source failure cannot be replaced by invented model facts',async()=>{
+ const saved=globalThis.fetch;let aiCalls=0;
+ globalThis.fetch=async()=>new Response('',{status:404});
+ try{
+  const r=await worker.fetch(new Request('https://tools/v1/assist',{method:'POST',headers:{Origin:'https://quantaphi.org'},body:JSON.stringify({request:'What does QuantaPhi wallet settlement support?'})}),{AI:{run:async()=>{aiCalls++;return {response:'All blockchains are supported.'}}}});
+  const body=await r.json();
+  assert.equal(aiCalls,0);
+  assert.notEqual(body.receipt.status,'complete');
+  assert.doesNotMatch(body.output,/All blockchains/);
+ }finally{globalThis.fetch=saved}
+});
