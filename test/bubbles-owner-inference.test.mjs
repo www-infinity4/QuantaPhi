@@ -7,7 +7,11 @@ const secret='test-provider-secret';
 const make=(status=204)=>({AI:original,WATSON_OWNER_AI_TOKEN:secret,BRAIN:{fetch:async r=>{assert.equal(new URL(r.url).pathname,'/owner/inference-check');assert.equal(r.headers.get('Authorization'),'Bearer owner-test');return new Response(null,{status});}}});
 test('guest and rejected owner never access Watson inference',async()=>{
  const e=make(); assert.equal(await selectOwnerInference(req(),e),e);
- const denied=make(404); assert.equal(await selectOwnerInference(req('Bearer owner-test'),denied),denied);
+ const denied=make(404); await assert.rejects(
+  (await selectOwnerInference(req('Bearer owner-test'),denied))
+   .AI.run('@cf/openai/gpt-oss-20b',{}),
+  /owner_inference_unavailable/
+ );
 });
 test('verified owner uses Watson for GPT chat; owner bearer is never sent to provider',async()=>{
  const e=make();const selected=await selectOwnerInference(req('Bearer owner-test'),e,async(url,opts)=>{
@@ -25,7 +29,11 @@ test('provider quota is not silently retried on the original account',async()=>{
 });
 test('unavailable owner verifier fails closed for Watson',async()=>{
  const e=make();e.BRAIN.fetch=async()=>{throw Error('offline')};
- assert.equal(await selectOwnerInference(req('Bearer owner-test'),e),e);
+ await assert.rejects(
+  (await selectOwnerInference(req('Bearer owner-test'),e))
+   .AI.run('@cf/openai/gpt-oss-20b',{}),
+  /owner_inference_unavailable/
+ );
 });
 
 function legacyEnv(first,status,body){
@@ -71,8 +79,53 @@ test('legacy Brain rejects invalid owner proof',async()=>{
   legacyEnv(404,200,{ok:true}),
   legacyEnv(503,200,legacyProof)
  ]){
-  assert.equal(await selectOwnerInference(
-   req('Bearer owner-test'),e
-  ),e);
+  await assert.rejects(
+   (await selectOwnerInference(req('Bearer owner-test'),e))
+    .AI.run('@cf/openai/gpt-oss-20b',{}),
+   /owner_inference_unavailable/
+  );
  }
+});
+
+test('owner intent uses isolated Watson inference',async()=>{
+ const request=new Request(
+  'https://example.com/v1/intent',
+  {method:'POST',headers:{
+   Origin:'https://quantaphi.org',
+   Authorization:'Bearer owner-test'
+  }}
+ );
+ const selected=await selectOwnerInference(
+  request,make(),
+  async()=>Response.json({
+   success:true,result:{response:'READY'}
+  })
+ );
+ assert.equal((await selected.AI.run(
+  '@cf/openai/gpt-oss-120b',{}
+ )).response,'READY');
+});
+
+test('owner verification outage never uses shared inference',async()=>{
+ const e=make();
+ e.BRAIN.fetch=async()=>{throw Error('offline')};
+ const selected=await selectOwnerInference(
+  req('Bearer owner-test'),e
+ );
+ await assert.rejects(
+  selected.AI.run('@cf/openai/gpt-oss-20b',{}),
+  /owner_inference_unavailable/
+ );
+});
+
+test('missing Watson credential never uses shared inference',async()=>{
+ const e=make();
+ delete e.WATSON_OWNER_AI_TOKEN;
+ const selected=await selectOwnerInference(
+  req('Bearer owner-test'),e
+ );
+ await assert.rejects(
+  selected.AI.run('@cf/openai/gpt-oss-20b',{}),
+  /owner_inference_unavailable/
+ );
 });

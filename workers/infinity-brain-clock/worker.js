@@ -1,3 +1,4 @@
+import {runWriterInference} from './watson-writer.mjs';
 import {attachTechnicalHandoff} from './technical-handoff.mjs';
 import {ownerContinuitySnapshot} from './continuity-snapshot.mjs';
 import {COLOR_MODEL,colorCoreProfile,colorCoreSystemPrompt,validateColorThoughtRequest,colorInferenceReceipt} from './color-core.mjs';
@@ -393,7 +394,7 @@ export class BrainClock extends DurableObject{
   if(shared)throw providerQuotaError(shared);
   if(lease.providerQuota?.error==='provider_quota_exhausted'&&lease.providerQuota.retryAt>Date.now())
    throw providerQuotaError(lease.providerQuota);
-  try{return await this.env.WRITER_AI.run(model,options);}
+  try{return await runWriterInference(this.env,model,options);}
   catch(error){
    const quota=workersAiQuotaFailure(error);
    if(!quota)throw error;
@@ -1174,7 +1175,7 @@ export class BrainClock extends DurableObject{
   const current=await this.ctx.storage.get(leaseKey);
   if(current?.directRequestId!==body.requestId||!Number.isSafeInteger(current.leaseUntil)||current.leaseUntil<=Date.now())throw Error('writer_lease_rejected');
   let answer;
-  try{answer=await this.env.WRITER_AI.run(model,options);}
+  try{answer=await runWriterInference(this.env,model,options);}
   catch(error){
    const quota=workersAiQuotaFailure(error);
    if(!quota)throw error;

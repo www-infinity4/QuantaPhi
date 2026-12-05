@@ -810,13 +810,17 @@ async function runChatModel(env,model,options){
   const first=usable(await env.AI.run(model,options));
   return {...first,verifiedModel:model};
  }catch(error){
-  if(isAiQuotaError(error))throw error;
+  if(isAiQuotaError(error)||
+     error?.code==='owner_inference_unavailable')
+   throw error;
   try{
    const retry=usable(await env.AI.run(model,{...options,reasoning_effort:'low',
     max_tokens:Math.min(options.max_tokens||650,1600)}));
    return {...retry,verifiedModel:model};
   }catch(error){
-   if(isAiQuotaError(error))throw error;
+   if(isAiQuotaError(error)||
+     error?.code==='owner_inference_unavailable')
+   throw error;
    // Avoid a third attempt on the already-selected economical model.
    if(model==='@cf/openai/gpt-oss-20b')throw error;
    // Use the smaller, documented Cloudflare Workers AI model rather than
@@ -958,6 +962,12 @@ const assistantWorker = {async fetch(request,env){
   if(isAiQuotaError(error))return response(request,{ok:false,error:'ai_daily_limit',
    output:'Bubbles: the model provider reported a capacity limit. This reply was not generated. Wallet and owner sign-in are unchanged. Authenticated non-AI tools are separate.',
    receipt:{status:'failed',reason:'ai_capacity_unavailable',provider:'cloudflare-workers-ai'}},429);
+  if(error?.code==='owner_inference_unavailable')
+   return response(request,{
+    ok:false,error:'owner_inference_unavailable',
+    output:'Your isolated owner inference route is unavailable. Shared account inference was not used.',
+    receipt:{status:'failed',reason:'owner_inference_unavailable'}
+   },503);
   const invalid=error instanceof SyntaxError;
   return response(request,{ok:false,error:invalid?'invalid_request_json':'assistant_request_failed',output:invalid?'Bubbles could not read your message. Please resend it.':'Bubbles could not complete the AI reply. Your request was not completed; please try again.',receipt:{status:'failed'}},invalid?400:502);
  }
