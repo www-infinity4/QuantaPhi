@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T08:01:18.003969Z",
+  "checked_at": "2026-12-05T08:30:52.538913Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "nicki minaj",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T07:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html",
+        "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html",
+        "https://www.reuters.com/business/media-telecom/musk-says-every-child-us-will-get-two-spacex-shares-2026-11-26/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQko_OxgRHtwnMdvJYjRF-N3K2AkAiyh2Oiv05WyncBFNjazBrvC1-mnDuaqDg",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html",
+          "title": "Elon Musk is giving kids SpaceX shares. Here's how to get them.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQko_OxgRHtwnMdvJYjRF-N3K2AkAiyh2Oiv05WyncBFNjazBrvC1-mnDuaqDg"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html",
+          "title": "SpaceX, Musk pledge to donate a share each to active Trump Accounts",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSekuLZaDFTOe-h3vFt3OgtqitlAk72YuGYqT5mvc38JnphTB_YlJQoBTBP784"
+        },
+        {
+          "url": "https://www.reuters.com/business/media-telecom/musk-says-every-child-us-will-get-two-spacex-shares-2026-11-26/",
+          "title": "Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbqJ5XX39LaYFE22MLxzG3wt89qGY93gL9znN4J-PdlrJTEIeIp5BU-QGf1UE"
+        }
+      ]
+    },
+    {
+      "query": "panchayat season 5",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T07:50:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66140459/?ref_=int_nwr_1",
+        "https://www.brandinginasia.com/kevin-pietersen-turns-tourism-ambassador-for-prime-videos-panchayat-teaser/",
+        "https://www.indianlink.com.au/panchayat-why-the-diaspora-loves-indias-small-town-stories/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPCvPNdnL7PuBGwA9jxm5WC33NVk1wak5IZadI3dSEvMm6IDRUVGDtwt2ZVl8",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66140459/?ref_=int_nwr_1",
+          "title": "Panchayat Season 5 Ending Explained And Series Recap: Is This the End of Sachiv And Phulera’s Story?",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPCvPNdnL7PuBGwA9jxm5WC33NVk1wak5IZadI3dSEvMm6IDRUVGDtwt2ZVl8"
+        },
+        {
+          "url": "https://www.brandinginasia.com/kevin-pietersen-turns-tourism-ambassador-for-prime-videos-panchayat-teaser/",
+          "title": "Kevin Pietersen Turns Tourism Ambassador for Prime Video’s ‘Panchayat’ Teaser",
+          "publisher": "Branding in Asia",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM9mrd2hjMqHjgDsa5AmIhTlAhQHCuh7PhCVrrGvronN_ASQaQ2dudKsKlX2k"
+        },
+        {
+          "url": "https://www.indianlink.com.au/panchayat-why-the-diaspora-loves-indias-small-town-stories/",
+          "title": "Panchayat: Why the diaspora loves India’s small-town stories",
+          "publisher": "Indian Link",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwPggzlYude5LjTWgPHuM7tSCCXWeSWJg0jh8BBemM0LeZ3vWoHU5Q2opAWNA"
+        }
+      ]
+    },
+    {
+      "query": "robin williams",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T07:50:00Z",
+      "related_news_urls": [
+        "https://people.com/robin-williams-ex-wife-marsha-garces-reveals-the-painstaking-lengths-the-actor-took-to-transform-into-mrs-doubtfire-12337561",
+        "https://parade.com/news/mrs-doubtfire-director-honored-for-letting-robin-williams-improvise-one-more-take-boss",
+        "https://demokratis.co.id/en/garces-williams-praises-columbus"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfp0VpqLAl7u3TwiLxpf4Jz9HQlAUACNqWAQzO9UII7Van6jZpXZe5Nou9a_A",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/robin-williams-ex-wife-marsha-garces-reveals-the-painstaking-lengths-the-actor-took-to-transform-into-mrs-doubtfire-12337561",
+          "title": "Robin Williams’ Ex-Wife Marsha Garces Reveals Painstaking Lengths the Actor Took to Transform into Mrs. Doubtfire",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfp0VpqLAl7u3TwiLxpf4Jz9HQlAUACNqWAQzO9UII7Van6jZpXZe5Nou9a_A"
+        },
+        {
+          "url": "https://parade.com/news/mrs-doubtfire-director-honored-for-letting-robin-williams-improvise-one-more-take-boss",
+          "title": "‘Mrs. Doubtfire’ Director Honored for Letting Robin Williams Improvise: ‘One More Take, Boss’",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo8wiYvRoEJ2mZqFWMgUzi4c0Rvpb1araJf-UfMCbnF4AGuYrpOMivk6jVVic"
+        },
+        {
+          "url": "https://demokratis.co.id/en/garces-williams-praises-columbus",
+          "title": "Marsha Garces Williams Praises Chris Columbus for Supporting Robin Williams",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw0YA0jmmf9MHI_mEn6anIv7_M86JeS9-e1AcwYbW2Wr2Kx6RYO-TgIuKkvPc"
+        }
+      ]
+    },
+    {
+      "query": "elves brener",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T07:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mma/articles/elves-brener-vs-mateusz-rebecki-162237039.html",
+        "https://www.thestatszone.com/ufc-fight-night-mateusz-rebecki-vs-elves-brener-preview-prediction-244745",
+        "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-mateusz-rebecki-elves-brener-predictions-odds-bm05/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAk5pEWVYcLFB5gVUWorea5rXoNWWgtZbgPFAuU96oc2TsfkwzvOZ0m2eqgpQ",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mma/articles/elves-brener-vs-mateusz-rebecki-162237039.html",
+          "title": "Elves Brener vs. Mateusz Rebecki prediction, odds, pick for UFC Saudi Arabia",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAk5pEWVYcLFB5gVUWorea5rXoNWWgtZbgPFAuU96oc2TsfkwzvOZ0m2eqgpQ"
+        },
+        {
+          "url": "https://www.thestatszone.com/ufc-fight-night-mateusz-rebecki-vs-elves-brener-preview-prediction-244745",
+          "title": "UFC Fight Night: Mateusz Rebecki vs Elves Brener Preview & Prediction",
+          "publisher": "The Stats Zone",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-tysp4vwmSLng6jO5fR66V7sl-Hv24e9Au06WQeiZysTzV8zjElKOdcEHB1s"
+        },
+        {
+          "url": "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-mateusz-rebecki-elves-brener-predictions-odds-bm05/",
+          "title": "UFC Saudi Arabia: Mateusz Rebecki vs. Elves Brener Predictions & Odds",
+          "publisher": "sports.betmgm.com",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
     {
       "query": "brock purdy 49ers",
       "approx_searches": "2000+",
@@ -38,41 +178,6 @@
           "publisher": "San Francisco 49ers",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQAhbTfnQX2w7l23BSSwQ6wIMc60WrP2nsH6ZGZxZIeXwxff91uR489l9arpI"
-        }
-      ]
-    },
-    {
-      "query": "severe weather forecast",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T07:30:00Z",
-      "related_news_urls": [
-        "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
-        "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
-        "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50",
-      "image_credit": "FOX 4 News Dallas-Fort Worth",
-      "news": [
-        {
-          "url": "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
-          "title": "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail",
-          "publisher": "FOX 4 News Dallas-Fort Worth",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50"
-        },
-        {
-          "url": "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
-          "title": "Severe storms and heavy rain Saturday",
-          "publisher": "KOKH",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEv_QRdkG-NVtNQBQ9pROq9_iPuBRas8yre-5VwqaukTCYcqj8T2NMOLBybL4"
-        },
-        {
-          "url": "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400",
-          "title": "DFW Forecast: Severe thunderstorms possible Saturday",
-          "publisher": "WFAA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Bul9m9KCXoi0lCsWn4Vc2DjwPQjZFKT1871ulg75vCmeOrZ1OoNiPaOy_1s"
         }
       ]
     },
@@ -112,6 +217,41 @@
       ]
     },
     {
+      "query": "severe weather forecast",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T07:30:00Z",
+      "related_news_urls": [
+        "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+        "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
+        "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50",
+      "image_credit": "FOX 4 News Dallas-Fort Worth",
+      "news": [
+        {
+          "url": "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+          "title": "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50"
+        },
+        {
+          "url": "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
+          "title": "Severe storms and heavy rain Saturday",
+          "publisher": "KOKH",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEv_QRdkG-NVtNQBQ9pROq9_iPuBRas8yre-5VwqaukTCYcqj8T2NMOLBybL4"
+        },
+        {
+          "url": "https://weather.com/2026/12/04/storms/severe/severe-weather-forecast-south-texas-tornadoes",
+          "title": "Tornadoes, widespread damaging winds possible in South this weekend",
+          "publisher": "The Weather Channel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdF7vaplSav2ZrR8lMBAvD6PmdoNmyzf-HhM1cwqXOWVKiMnTJdntO8cyutXY"
+        }
+      ]
+    },
+    {
       "query": "real estate market",
       "approx_searches": "200+",
       "published_at": "2026-12-05T07:30:00Z",
@@ -147,37 +287,37 @@
       ]
     },
     {
-      "query": "avengers endgame",
+      "query": "jafel filho",
       "approx_searches": "200+",
-      "published_at": "2026-12-05T07:20:00Z",
+      "published_at": "2026-12-05T07:10:00Z",
       "related_news_urls": [
-        "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel",
-        "https://www.yahoo.com/entertainment/movies/articles/joe-russo-says-only-two-095248248.html",
-        "https://www.syfy.com/syfy-wire/exploring-biggest-avengers-doomsday-fan-theories"
+        "https://sports.yahoo.com/mma/articles/bruno-silva-vs-jafel-filho-162035291.html",
+        "https://www.yardbarker.com/mma/articles/ufc_fighter_reveals_family_tragedy_that_led_him_to_america_from_brazil/s1_17730_44666442",
+        "https://www.thestatszone.com/ufc-fight-night-bruno-gustavo-da-silva-vs-jafel-filho-preview-prediction-244797"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvx08_x9GCQeiYFhy93gFQulZvhhK7tVQ6ULNCStVacziaRx1U1g3EsgOIyLc",
-      "image_credit": "The Ringer",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfzshgjU6dmN2yZYZo7DMrjCWkRBX_4qpCgz1mtuXUXlUfTcxlqqXPb1cm_HM",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel",
-          "title": "The Real ‘Avengers: Doomsday’ Watch Guide",
-          "publisher": "The Ringer",
+          "url": "https://sports.yahoo.com/mma/articles/bruno-silva-vs-jafel-filho-162035291.html",
+          "title": "Bruno Silva vs. Jafel Filho prediction, odds, pick for UFC Saudi Arabia",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvx08_x9GCQeiYFhy93gFQulZvhhK7tVQ6ULNCStVacziaRx1U1g3EsgOIyLc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfzshgjU6dmN2yZYZo7DMrjCWkRBX_4qpCgz1mtuXUXlUfTcxlqqXPb1cm_HM"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/joe-russo-says-only-two-095248248.html",
-          "title": "Joe Russo says there are only two MCU projects you actually need to see before Avengers: Doomsday",
-          "publisher": "Yahoo",
+          "url": "https://www.yardbarker.com/mma/articles/ufc_fighter_reveals_family_tragedy_that_led_him_to_america_from_brazil/s1_17730_44666442",
+          "title": "UFC Fighter Reveals Family Tragedy That Led Him to America From Brazil",
+          "publisher": "Yardbarker",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ8Rfsrl0wZ4Bq_gJjZI0GyJvFAs0GphjIzgBM_tKbWgYqIt_FeT-5vztGX9U"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTX3C11pmE--s-msz4ufodvqnxZTNvf8X3u7w8z4O91sTsUw6oBZ321AACyVM"
         },
         {
-          "url": "https://www.syfy.com/syfy-wire/exploring-biggest-avengers-doomsday-fan-theories",
-          "title": "Avengers: Doomsday's Wildest Fan Theories, From Doctor Doom's True Identity to Who Really Survives",
-          "publisher": "SYFY",
+          "url": "https://www.thestatszone.com/ufc-fight-night-bruno-gustavo-da-silva-vs-jafel-filho-preview-prediction-244797",
+          "title": "UFC Fight Night: Bruno Gustavo da Silva vs Jafel Filho Preview & Prediction",
+          "publisher": "The Stats Zone",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR80n3BjBfavAVfu_WRXAP8IiMLB2X2RjKhP1liraoHjDNYYrmFL1JFlHDwHes"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIRH4w19J6WJguIXBHdjkRlEAF87sk1IBBaLgkbe41fO6L-keHbzN94DBbonI"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "The Stats Zone",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHBiK4bCBwVZV6GLbbrF-NOfgnmNSxaF23KQpFxPgWfy4cMQPypzmdpMwXAY"
-        }
-      ]
-    },
-    {
-      "query": "jafel filho",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T07:10:00Z",
-      "related_news_urls": [
-        "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-bruno-silva-jafel-filho-predictions-odds-bm05/",
-        "https://www.essentiallysports.com/ufc-mma-news-ufc-fighter-reveals-family-tragedy-that-led-him-to-america-from-brazil/",
-        "https://cwibc.co.id/en/filho-silva-ufc-saudi-arabia"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZZSgE8YU55pawmUUXIHtu7r34hIHJoJ6PNXLcZ3GmzA2CWyH-wE5FBOxFl30",
-      "image_credit": "sports.betmgm.com",
-      "news": [
-        {
-          "url": "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-bruno-silva-jafel-filho-predictions-odds-bm05/",
-          "title": "UFC Saudi Arabia: Bruno Silva vs. Jafel Filho Predictions & Odds",
-          "publisher": "sports.betmgm.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZZSgE8YU55pawmUUXIHtu7r34hIHJoJ6PNXLcZ3GmzA2CWyH-wE5FBOxFl30"
-        },
-        {
-          "url": "https://www.essentiallysports.com/ufc-mma-news-ufc-fighter-reveals-family-tragedy-that-led-him-to-america-from-brazil/",
-          "title": "UFC Fighter Reveals Family Tragedy That Led Him to America From Brazil",
-          "publisher": "EssentiallySports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTddSLUajJdN_Eumqqf7CKQobOX2-_YGyf1ze27pNuEzQUzZp5Fxoe6U1BO_ik"
-        },
-        {
-          "url": "https://cwibc.co.id/en/filho-silva-ufc-saudi-arabia",
-          "title": "Jafel Filho Targets Bruno Silva in UFC Saudi Arabia Flyweight Bout",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU_BxxR12B9m-mw589usNNVOgy4u8wrqo2ytrvQ0Mir2S2rUYcA_z4zscFuf8"
-        }
-      ]
-    },
-    {
-      "query": "riot",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T07:00:00Z",
-      "related_news_urls": [
-        "https://www.hellokpop.com/news/korea-on-the-global-stage-the-1893-and-1900-worlds-fairs-exhibition-opens-at-national-palace-museum-of-korea/",
-        "https://en.fnnews.com/news/202612042010598051",
-        "https://www.newsworks.co.kr/en/articleView.html?idxno=905643"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9M4FNkN8AaQMSMEF-uC3xRxGqp2UHRBwxCGPG-aMcnxJsjoyDWnZKVP4I02g",
-      "image_credit": "hellokpop",
-      "news": [
-        {
-          "url": "https://www.hellokpop.com/news/korea-on-the-global-stage-the-1893-and-1900-worlds-fairs-exhibition-opens-at-national-palace-museum-of-korea/",
-          "title": "\"Korea on the Global Stage: The 1893 and 1900 World’s Fairs\" Exhibition Opens at National Palace Museum of Korea",
-          "publisher": "hellokpop",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9M4FNkN8AaQMSMEF-uC3xRxGqp2UHRBwxCGPG-aMcnxJsjoyDWnZKVP4I02g"
-        },
-        {
-          "url": "https://en.fnnews.com/news/202612042010598051",
-          "title": "Joseon Goes to Chicago, the Korean Empire Stands in Paris... Palace Museum's 'Universal Exposition' [fn Art Snap]",
-          "publisher": "파이낸셜뉴스",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMBqAwiJw-_QSa66qgdaWmdMuwhvdb5Lwl5ANj-JSrnoHpLkpZof0kObTH9yE"
-        },
-        {
-          "url": "https://www.newsworks.co.kr/en/articleView.html?idxno=905643",
-          "title": "Riot reveals 5-point chair device supported by conservation treatment…Exhibited at the 1893 Chicago World's Fair",
-          "publisher": "뉴스웍스",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMSBp8Yn2uP4BMop0VjPF8LXzQ7qAmO-rqzyUr3yDV_GMT2p-ej-C3EBRsBaQ"
-        }
-      ]
-    },
-    {
-      "query": "theo james",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T07:00:00Z",
-      "related_news_urls": [
-        "https://www.dezeen.com/2026/11/27/us-space-academy-houston-texas/",
-        "https://www.kjas.com/news/local_news/article_1f570a79-41f4-4310-83a6-ee499d6b0ec7.html",
-        "https://www.washingtonexaminer.com/op-eds/4816604/ted-cruz-james-talarico-us-space-academy-houston/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM1xuh8Y0M7FoReYTEGmANJxTSK9iyIRm7oo0Mat5taREItt2cYtgbNjF27B4",
-      "image_credit": "Dezeen",
-      "news": [
-        {
-          "url": "https://www.dezeen.com/2026/11/27/us-space-academy-houston-texas/",
-          "title": "Texas reveals proposal for US Space Academy in Houston",
-          "publisher": "Dezeen",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM1xuh8Y0M7FoReYTEGmANJxTSK9iyIRm7oo0Mat5taREItt2cYtgbNjF27B4"
-        },
-        {
-          "url": "https://www.kjas.com/news/local_news/article_1f570a79-41f4-4310-83a6-ee499d6b0ec7.html",
-          "title": "JEDCO board earmarks funds for possible future grant writers for a possible local project affiliated with the proposed U.S. Space Academy",
-          "publisher": "KJAS.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQklm-YzFSOcmSjZJJo1VoCKFErHHz_z2hF6c_xiZkBz2x34VMoIovZR69T3ns"
-        },
-        {
-          "url": "https://www.washingtonexaminer.com/op-eds/4816604/ted-cruz-james-talarico-us-space-academy-houston/",
-          "title": "The one thing James Talarico and Ted Cruz agree on",
-          "publisher": "Washington Examiner",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4pIvK7OZn-RylLM5Tq616jAFsMLx_3wyfDzF4pkP_NvdI5ATDND3LOPXD8nY"
-        }
-      ]
-    },
-    {
-      "query": "magomed tuchalov",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T06:40:00Z",
-      "related_news_urls": [
-        "https://uk.sports.yahoo.com/news/magomed-tuchalov-vs-ion-cutelaba-030034094.html",
-        "https://cwibc.co.id/en/tuchalov-cutelaba-ufc-riyadh",
-        "https://www.thestatszone.com/ufc-fight-night-magomed-tuchalov-vs-ion-cutelaba-preview-prediction-244811"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBByoGSSBWXGNWWN7wRr69gIb0tfCAcCEHKZe83ii5q16tZNl6jFufYRKqEpU",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://uk.sports.yahoo.com/news/magomed-tuchalov-vs-ion-cutelaba-030034094.html",
-          "title": "Magomed Tuchalov vs. Ion Cutelaba prediction, pick, start time, odds for UFC Saudi Arabia",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBByoGSSBWXGNWWN7wRr69gIb0tfCAcCEHKZe83ii5q16tZNl6jFufYRKqEpU"
-        },
-        {
-          "url": "https://cwibc.co.id/en/tuchalov-cutelaba-ufc-riyadh",
-          "title": "Tuchalov Faces Cutelaba in UFC Riyadh Main Card Opener",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIuKe81WVwE4OQguI6h90mXHTyds9RivJap1zXszABVVZt7I-_3zekipdMXz8"
-        },
-        {
-          "url": "https://www.thestatszone.com/ufc-fight-night-magomed-tuchalov-vs-ion-cutelaba-preview-prediction-244811",
-          "title": "UFC Fight Night: Magomed Tuchalov vs Ion Cutelaba Preview & Prediction",
-          "publisher": "The Stats Zone",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNgP7ME2OFQlQnP4UGY88nWAWvQNc1XdCGnKyQu7AadiAUZSV7glPRmCmuCQc"
         }
       ]
     }
