@@ -586,3 +586,59 @@ fences. Next executable action: complete independent source review and exact-hea
 CI on this branch, then use the existing guarded source/staging process. Do not
 expand concurrency until the actual existing-ticket engineering cycle is read
 back; a dispatch or idle runner is not completion.
+
+## Owner conversation capacity checkpoint · 2026-12-05 UTC
+
+Continues #1907 and the merged owner inference work #2222/#2239/#2240.
+Baseline `f222dd0a4414ef07bff5e7f94ce047e7dc13c2bf`; isolated branch
+`fix/1907-owner-throttle-20261205`. No production runner lease, fence,
+task/session identity or grant was obtained or extended by this source repair.
+Overall ticket progress and remaining sessions remain unknown.
+
+Read-only production verification found the Watson credential binding already
+present on `bubbles-tools`, with authenticated owner routing in the downloaded
+bundle. Active tool version was `19e29456-a21c-485c-b9eb-c31602595876`, deployment
+`c629ce63-49fd-49e2-b0a1-46855d540147`. A separate direct API check on the Watson
+account returned a genuine `READY` from `@cf/openai/gpt-oss-20b`. This verifies
+provider availability through that API connection, not the stored Worker secret,
+an authenticated owner chat, or the physical Android session.
+
+Five regression-first failures reproduced temporary HTTP 429 being flattened
+into a generic failure (including non-JSON responses), unnecessary inference
+retries, and missed daily-allocation classification when code 4006 was not the
+first error. The owner adapter now preserves the HTTP throttle, distinguishes
+daily allocation from temporary throttling, and retains the provider retry hint.
+The `/v1/assist` model loop stops on a rate-limit response without another
+attempt or smaller-model fallback; the public response returns fixed safe text
+and a validated numeric `Retry-After`. Provider errors and credential values
+are not exposed. Authentication and account selection are unchanged.
+
+Local regression selection: 90/90 passing executions, Node v24.22.3. The existing
+tools suite imports the owner-inference suite. Independent source review approved
+the bounded `/v1/assist` repair, reran 74 earlier focused executions and checked
+nine retry-header boundary cases plus a throttle on a second attempt. The two
+additional regression cases cover the strong model's fallback suppression and
+HTTP-date retry normalization.
+
+```sh
+node --test test/bubbles-chat-model-capacity.test.mjs test/bubbles-tools.test.mjs test/bubbles-natural-tool-sweep.test.mjs test/bubbles-image-conversation.test.mjs test/bubbles-owner-native-work-routing.test.cjs
+```
+
+State: YELLOW, source tested / CI and release pending. This change does not
+remove provider quotas or the separate local speech limit. The pre-existing
+`/v1/intent` error mapping and frontend continuation may still produce a later
+separate request; no claim of full conversation-wide backpressure is made.
+No billing, credentials, wallet, database, sign-in or approval settings changed.
+Next: exact-head CI and eligible merge, verify the tools-only deployment and
+binding equality, then record signed owner-chat/Android acceptance separately.
+
+Release continuation: first hosted head `ca66b6222494491ca167d522d49e25aa7761b303`
+passed 18 checks. The Android build compiled, then its real upgrade-safety check
+failed because source version 62 was already published (run `47510643218`, job
+`145644870862`). Advance only app version metadata to code 63 / `0.63.0`, retaining
+the same package and signing configuration; do not weaken the upgrade verifier.
+The compiled tools-only candidate `d89537c3-f952-4194-b4e4-d071ad71f223` remains
+at zero traffic, with all 14 existing bindings equal and production unchanged.
+Its 25 module bodies match the source repair; this metadata-only Android
+correction does not change the tools module graph. Recheck the new exact PR head
+before merge or tools promotion.

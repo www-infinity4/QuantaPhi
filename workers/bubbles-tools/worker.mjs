@@ -39,7 +39,7 @@ export async function analyzePhoto(request,env,body){
 }
 
 function headers(request){return {'Content-Type':'application/json','Cache-Control':'no-store','Access-Control-Allow-Origin':ORIGINS.has(request.headers.get('Origin'))?request.headers.get('Origin'):'https://quantaphi.org','Vary':'Origin','Access-Control-Allow-Headers':'Authorization, Content-Type','Access-Control-Allow-Methods':'POST,GET,OPTIONS'};}
-function response(request,body,status=200){return new Response(JSON.stringify(body),{status,headers:headers(request)});}
+function response(request,body,status=200,extraHeaders={}){return new Response(JSON.stringify(body),{status,headers:{...headers(request),...extraHeaders}});}
 export function validateSpeechAudio(audio) {
  if(typeof audio!=='string'||audio.length>520000||!audio.length||!/^[A-Za-z0-9+/]*={0,2}$/.test(audio))throw Error('invalid_audio');
  let raw;try{raw=atob(audio)}catch{throw Error('invalid_audio')}
@@ -795,6 +795,20 @@ export function isAiQuotaError(error){
   /(?:daily|free).{0,70}(?:neuron|quota|allocation).{0,70}(?:exceeded|exhausted|limit)/i.test(message)||
   /(?:neuron|quota|allocation).{0,70}(?:daily|free).{0,70}(?:exceeded|exhausted|limit)/i.test(message);
 }
+function isAiRateLimitError(error){
+ return Number(error?.status)===429||Number(error?.statusCode)===429||
+  String(error?.code)==='429'||error?.code==='provider_rate_limited'||
+  /\b(?:rate[_ -]?limit(?:ed|ing)?|too_many_requests)\b/i.test(String(error?.message||'').slice(0,600));
+}
+function providerRetrySeconds(value){
+ if(typeof value!=='string'||value.length>80)return undefined;
+ const raw=value.trim();
+ let seconds;
+ if(/^\d{1,6}$/.test(raw))seconds=Number(raw);
+ else if(/^[A-Za-z]{3}, \d{2} [A-Za-z]{3} \d{4} \d{2}:\d{2}:\d{2} GMT$/.test(raw))
+  seconds=Math.ceil((Date.parse(raw)-Date.now())/1000);
+ return Number.isSafeInteger(seconds)&&seconds>=0&&seconds<=604800?seconds:undefined;
+}
 async function runChatModel(env,model,options){
  const usable=result=>{
   const text=result?.response??result?.choices?.[0]?.message?.content;
@@ -810,7 +824,7 @@ async function runChatModel(env,model,options){
   const first=usable(await env.AI.run(model,options));
   return {...first,verifiedModel:model};
  }catch(error){
-  if(isAiQuotaError(error)||
+  if(isAiQuotaError(error)||isAiRateLimitError(error)||
      error?.code==='owner_inference_unavailable')
    throw error;
   try{
@@ -818,7 +832,7 @@ async function runChatModel(env,model,options){
     max_tokens:Math.min(options.max_tokens||650,1600)}));
    return {...retry,verifiedModel:model};
   }catch(error){
-   if(isAiQuotaError(error)||
+   if(isAiQuotaError(error)||isAiRateLimitError(error)||
      error?.code==='owner_inference_unavailable')
    throw error;
    // Avoid a third attempt on the already-selected economical model.
@@ -962,6 +976,17 @@ const assistantWorker = {async fetch(request,env){
   if(isAiQuotaError(error))return response(request,{ok:false,error:'ai_daily_limit',
    output:'Bubbles: the model provider reported a capacity limit. This reply was not generated. Wallet and owner sign-in are unchanged. Authenticated non-AI tools are separate.',
    receipt:{status:'failed',reason:'ai_capacity_unavailable',provider:'cloudflare-workers-ai'}},429);
+  if(isAiRateLimitError(error)){
+   const retryAfterSeconds=providerRetrySeconds(error?.retryAfter);
+   return response(request,{
+    ok:false,error:'ai_rate_limited',
+    output:'The model provider is temporarily limiting requests. Bubbles stopped after the limit response'+
+     (retryAfterSeconds!==undefined?'; retry in '+retryAfterSeconds+' seconds.':'.')+
+     ' Your owner sign-in is unchanged.',
+    ...(retryAfterSeconds!==undefined?{retryAfterSeconds}:{}),
+    receipt:{status:'failed',reason:'provider_rate_limited',provider:'cloudflare-workers-ai'}
+   },429,retryAfterSeconds!==undefined?{'Retry-After':String(retryAfterSeconds)}:{});
+  }
   if(error?.code==='owner_inference_unavailable')
    return response(request,{
     ok:false,error:'owner_inference_unavailable',
