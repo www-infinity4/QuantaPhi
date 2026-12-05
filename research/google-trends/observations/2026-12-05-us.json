@@ -3,356 +3,330 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T13:01:15.652760Z",
+  "checked_at": "2026-12-05T13:31:00.939923Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "st jude marathon 2026",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T12:40:00Z",
-      "related_news_urls": [
-        "https://wreg.com/news/over-23000-to-run-in-st-judes-25th-anniversary-race/",
-        "https://dailymemphian.com/article/69053/st-jude-mata-memphis-police-detail-road-closures",
-        "https://www.fox13memphis.com/news/running-the-st-jude-marathon-what-to-know-about-the-weather-and-your-health/article_fb036cb6-03c6-4847-82d0-a5f1992db040.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6RsigjXaXJKoHKKzJpM2o0nmjgvOP3HttCjRDMG74INwt4IfAhY-kOmcjn7o",
-      "image_credit": "WREG.com",
-      "news": [
-        {
-          "url": "https://wreg.com/news/over-23000-to-run-in-st-judes-25th-anniversary-race/",
-          "title": "Over 23,000 to run in St. Jude’s 25th Memphis Marathon",
-          "publisher": "WREG.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6RsigjXaXJKoHKKzJpM2o0nmjgvOP3HttCjRDMG74INwt4IfAhY-kOmcjn7o"
-        },
-        {
-          "url": "https://dailymemphian.com/article/69053/st-jude-mata-memphis-police-detail-road-closures",
-          "title": "‘Treat the day almost like it’s a snow day’: Memphis braces for St. Jude marathon closures",
-          "publisher": "Daily Memphian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzOqQuAV15IiKuArS-k-R1yvr4kthZZnjkjLDTTWoknQbIcWrHtDiw8CvVB30"
-        },
-        {
-          "url": "https://www.fox13memphis.com/news/running-the-st-jude-marathon-what-to-know-about-the-weather-and-your-health/article_fb036cb6-03c6-4847-82d0-a5f1992db040.html",
-          "title": "Running the St. Jude Marathon? What to know about the weather and your health",
-          "publisher": "FOX13 Memphis",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM5LKndRWiboY0zfra3x8Se0QoxSKz7FgcrAbbUxqSp8AsAOUyTrowbPInQ2w"
-        }
-      ]
-    },
-    {
-      "query": "grand theft auto",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T12:30:00Z",
-      "related_news_urls": [
-        "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin?utm_source=facebook_feed&amp;utm_medium=o_social&amp;utm_campaign=00%3Aclr026-single-presave-20261204&amp;fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-m8fkpfeBrjxn8sUv7lrO5e9ltdeGFVzR5XSnj2POhSHPSPcTdFgcz7RtQlg_aem_fmx4WKhMaieFo6uJi5F_LQ",
-        "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
-        "https://www.theverge.com/games/1050391/rockstar-is-releasing-another-gta-album-and-larry-latenights-addicted-is-the-lead-single"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHx0poGJwVfHn1HI6cXArWKSpY-VIPpQefuv7yYdc9hEy1-DBuepwq4DfnKHQ",
-      "image_credit": "Rockstar Games",
-      "news": [
-        {
-          "url": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin?utm_source=facebook_feed&amp;utm_medium=o_social&amp;utm_campaign=00%3Aclr026-single-presave-20261204&amp;fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-m8fkpfeBrjxn8sUv7lrO5e9ltdeGFVzR5XSnj2POhSHPSPcTdFgcz7RtQlg_aem_fmx4WKhMaieFo6uJi5F_LQ",
-          "title": "CircoLoco Records Presents Vice City Dreamin’",
-          "publisher": "Rockstar Games",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHx0poGJwVfHn1HI6cXArWKSpY-VIPpQefuv7yYdc9hEy1-DBuepwq4DfnKHQ"
-        },
-        {
-          "url": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
-          "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF5-djeU5rD_NBYHzGLV7ibsVfbf6sYbHaKk-t7l3QvluQTlOhSyAaceiZvSw"
-        },
-        {
-          "url": "https://www.theverge.com/games/1050391/rockstar-is-releasing-another-gta-album-and-larry-latenights-addicted-is-the-lead-single",
-          "title": "Rockstar is releasing another GTA album, and Larry Latenight’s Addicted is the lead single.",
-          "publisher": "The Verge",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSs-tFgK_v_z6zyWqvJ4GiXzmcOCl2dosqjGkfBsK8jZz0C7MwiOfscR4beeiE"
-        }
-      ]
-    },
-    {
-      "query": "middlesbrough vs derby county",
+      "query": "marco palestra",
       "approx_searches": "200+",
-      "published_at": "2026-12-05T12:30:00Z",
+      "published_at": "2026-12-05T13:10:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
+    },
+    {
+      "query": "mark harmon",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T13:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cm0qjpyjlv1jt",
-        "https://www.tvguide.co.uk/schedule/3c213b60-2589-5f88-9cb0-fffa145b7ff2/live-efl",
-        "https://www.whoscored.com/articles/L738T_VsXkKr45imVvOsow/show/cng111-20261205-middlesbrough-vs-derby-prediction-1796445295"
+        "https://people.com/see-mark-harmon-wife-pam-dawber-photos-12319184",
+        "https://www.imdb.com/news/ni66140168/?ref_=nwc_art_perm",
+        "https://www.tvline.com/2332354/tom-selleck-mark-harmon-western-tv-movie-crossfire-trail/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3oglu9LF9qsc3VF_0BOBX6uyai11re9ZGgjiHC1n_z_-IVHsfVWPl8vos_RQ",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWv8IbQLekJyotPPiv8m50w3aEIg-040HInxo_y8rMxJ-_BglgASZAxiTy88",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cm0qjpyjlv1jt",
-          "title": "Middlesbrough v Derby County: Championship stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://people.com/see-mark-harmon-wife-pam-dawber-photos-12319184",
+          "title": "9 Times Mark Harmon and Wife Pam Dawber Put Their Decades-Long Love on Display",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3oglu9LF9qsc3VF_0BOBX6uyai11re9ZGgjiHC1n_z_-IVHsfVWPl8vos_RQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWv8IbQLekJyotPPiv8m50w3aEIg-040HInxo_y8rMxJ-_BglgASZAxiTy88"
         },
         {
-          "url": "https://www.tvguide.co.uk/schedule/3c213b60-2589-5f88-9cb0-fffa145b7ff2/live-efl",
-          "title": "Live EFL on Sky Sports + HD: full details and when it's on",
-          "publisher": "TVGuide.co.uk",
+          "url": "https://www.imdb.com/news/ni66140168/?ref_=nwc_art_perm",
+          "title": "Tom Selleck And Mark Harmon Starred In This Forgotten Western TV Movie",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd69slIjoxp8do4YInazSJ_h6X20p89MIKMfxxqm4UVCdi4vGfl0jKIdtAVB0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8J0qhtRqm8nDpZDRNBV_xDzXWlMrmnTcXe5_qRBC0P0V6ybeOBYoqa6Lzvls"
         },
         {
-          "url": "https://www.whoscored.com/articles/L738T_VsXkKr45imVvOsow/show/cng111-20261205-middlesbrough-vs-derby-prediction-1796445295",
-          "title": "Middlesbrough vs Derby: Lineups, Prediction, Odds & Bet Builder Tip",
-          "publisher": "WhoScored.com",
+          "url": "https://www.tvline.com/2332354/tom-selleck-mark-harmon-western-tv-movie-crossfire-trail/",
+          "title": "Tom Selleck And Mark Harmon Starred In This Forgotten Western TV Movie",
+          "publisher": "TVLine",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8z45tKvsaZwKpdDGCN3nMqANpmxGsKQRaFSuuoAG8DUIvL-eOtWqxDpzSQ0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaqUFmz27-uvwHqvr_POOP2F_5Xe36dWzKjhL8a3luL6x1yk9xEk7qeHuNIfA"
         }
       ]
     },
     {
-      "query": "russia ukraine war",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T12:30:00Z",
+      "query": "what college football games are on today",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T13:10:00Z",
       "related_news_urls": [
-        "https://news.sky.com/story/ukraine-war-latest-russia-not-serious-about-ending-conflict-rubio-tells-nato-allies-12541713",
-        "https://www.cnn.com/2026/12/04/europe/russia-likely-fake-phone-call-analysis-intl",
-        "https://www.bbc.com/news/articles/c6kgvyl8405jo"
+        "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
+        "https://www.cbssports.com/betting/news/college-football-odds-picks-miami-georgia-part-of-three-leg-parlay-for-saturdays-conference-title-games/",
+        "https://sports.yahoo.com/college-football/article/what-to-watch-with-cfp-spots-on-the-line-its-time-for-the-last-acc-big-12-big-ten-and-sec-title-games-141611232.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYVy4Yq1_xgRq8U9J2HrXAMTtSurmLYEIZR_Ie6OcmNF-iekyoUDZMAhtDYvg",
-      "image_credit": "Sky News",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdvwH5fUaAef-dIM-2WuMasUZ9H-E0eFtu81uS5lVw13H-G2Vr7Jk0vHN9FDQ",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://news.sky.com/story/ukraine-war-latest-russia-not-serious-about-ending-conflict-rubio-tells-nato-allies-12541713",
-          "title": "Ukraine war latest: Spy boss tallies Russian casualties - which show 'it's not working'",
-          "publisher": "Sky News",
+          "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
+          "title": "Connelly: Breaking down all 10 conference championship games",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYVy4Yq1_xgRq8U9J2HrXAMTtSurmLYEIZR_Ie6OcmNF-iekyoUDZMAhtDYvg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdvwH5fUaAef-dIM-2WuMasUZ9H-E0eFtu81uS5lVw13H-G2Vr7Jk0vHN9FDQ"
         },
         {
-          "url": "https://www.cnn.com/2026/12/04/europe/russia-likely-fake-phone-call-analysis-intl",
-          "title": "Russia is amplifying a phone call Britain and France say never happened. Here’s why",
-          "publisher": "CNN",
+          "url": "https://www.cbssports.com/betting/news/college-football-odds-picks-miami-georgia-part-of-three-leg-parlay-for-saturdays-conference-title-games/",
+          "title": "College football odds, picks: Miami, Georgia part of three-leg parlay for Saturday's conference title games",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsfg64ZhN0fwASdx6103-L3avwssg0iPABxSpmn1gTwEeXdvo_pUghWFP3VQE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKRWRzO7T7PPtLgOaS-i-23pOOKvfcpmsXvWfm8C9fvBMVXnSOO2AeWn8QLqM"
         },
         {
-          "url": "https://www.bbc.com/news/articles/c6kgvyl8405jo",
-          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRBRbMKXzv6Rwgr6tY_0vt46gGTCvf0MnTimD3Z0gA4EcPp4C3M0ZncyOOj5M"
-        }
-      ]
-    },
-    {
-      "query": "jazz chisholm jr.",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T12:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mlb/articles/yankees-learn-harsh-truth-jazz-002403092.html",
-        "https://www.mlb.com/news/jazz-chisholm-blue-jays-contract",
-        "https://www.nytimes.com/athletic/7826017/2026/11/30/blue-jays-pre-lockout-offseason-spending-spree/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Ah7F8oqlTsLPstaMF1SjtrE053jAkPvdlwTYzfMo2zmMbx225xMSBN81ayE",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/yankees-learn-harsh-truth-jazz-002403092.html",
-          "title": "Yankees Learn Harsh Truth After Jazz Chisholm Jr. Joins Blue Jays",
+          "url": "https://sports.yahoo.com/college-football/article/what-to-watch-with-cfp-spots-on-the-line-its-time-for-the-last-acc-big-12-big-ten-and-sec-title-games-141611232.html",
+          "title": "What to watch: With CFP spots on the line, it's time for the last ACC, Big 12, Big Ten and SEC title games",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Ah7F8oqlTsLPstaMF1SjtrE053jAkPvdlwTYzfMo2zmMbx225xMSBN81ayE"
-        },
-        {
-          "url": "https://www.mlb.com/news/jazz-chisholm-blue-jays-contract",
-          "title": "Jazz, Blue Jays agree to one-year deal with player option for '28",
-          "publisher": "MLB.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbnoHoUVssmEgJIwx-7PlYzaNv76WT0Odux8x-3clrQLJXihKNvzLlznHmwv8"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7826017/2026/11/30/blue-jays-pre-lockout-offseason-spending-spree/",
-          "title": "Blue Jays celebrate their $215 million spending spree ahead of baseball’s looming lockout",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMpgOj__L9WXxkkDswbU96ZA4a3Q2_e3uT0rWVFKWImD3bI8t1HZ-dKx7RqBc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9iQjhWP4JF4FXlTk5szqmY0XXySfszriKvt9cj8G0m8_7r4qsYn0j4BHB6Ag"
         }
       ]
     },
     {
-      "query": "new york yankees",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T12:30:00Z",
-      "related_news_urls": [
-        "https://nypost.com/2026/12/04/sports/yankees-hire-joe-espada-as-senior-director-of-player-development/",
-        "https://www.nytimes.com/athletic/7824165/2026/12/04/joe-espada-yankees-hire-baseball-development/",
-        "https://www.mlbtraderumors.com/2026/12/yankees-hire-joe-espada-player-development-senior-director.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1dyPaN42ax90RpNJVFcxAeEK3ZqL8FPxPI-5qMuqAsqXt_Js9mulZt3wFCi0",
-      "image_credit": "New York Post",
-      "news": [
-        {
-          "url": "https://nypost.com/2026/12/04/sports/yankees-hire-joe-espada-as-senior-director-of-player-development/",
-          "title": "Exclusive | Yankees hire ex-Astros manager Joe Espada for prominent player development role",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1dyPaN42ax90RpNJVFcxAeEK3ZqL8FPxPI-5qMuqAsqXt_Js9mulZt3wFCi0"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7824165/2026/12/04/joe-espada-yankees-hire-baseball-development/",
-          "title": "Yankees to hire Joe Espada as senior director of baseball development: Source - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIXnbVGjeKB8BLytQKiWnPZFK8xhUs4diR_gd0MXkK2iDV4oh-dvIj-Cs4DJ8"
-        },
-        {
-          "url": "https://www.mlbtraderumors.com/2026/12/yankees-hire-joe-espada-player-development-senior-director.html",
-          "title": "Yankees Add Joe Espada To Player Development Department",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa_orulksefX7FgqewbDdYCHZS9Ul6koQecDvslzLV0yhsVHCRd9bFqyXzsOs"
-        }
-      ]
-    },
-    {
-      "query": "fencing",
+      "query": "liga inglesa",
       "approx_searches": "100+",
-      "published_at": "2026-12-05T12:30:00Z",
+      "published_at": "2026-12-05T13:10:00Z",
       "related_news_urls": [
-        "https://thedig.howard.edu/all-stories/howard-university-add-varsity-fencing-becoming-first-hbcu-launch-ncaa-fencing-program",
-        "https://www.modbee.com/sports/college/article318361750.html",
-        "https://www.becauseofthemwecan.com/howard-university-makes-history-with-plans-to-launch-an-ncaa-varsity-fencing-program/"
+        "https://as.com/futbol/internacional/chelsea-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+        "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-chelsea-y-el-liverpool-5-12-2026",
+        "https://www.mundodeportivo.com/futbol/premier-league/20261204/1004259208/me-hubiese-gustado-xabi-alonso-iraola-sido-decision-correcta.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8qp-Q4kohbQX_BEEhPjocLZzEX5EO_SHc_TW68RRPOIIVJJLbQGjhZKgXxeE",
-      "image_credit": "The Dig at Howard University",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpiXJFcmkCUVxtvBCGQieXKSD9cfbG229NDyCKyBtIF4gmvrIBskKF_z03oOU",
+      "image_credit": "Diario AS",
       "news": [
         {
-          "url": "https://thedig.howard.edu/all-stories/howard-university-add-varsity-fencing-becoming-first-hbcu-launch-ncaa-fencing-program",
-          "title": "Howard University to Add Varsity Fencing, Becoming First HBCU to Launch an NCAA Fencing Program",
-          "publisher": "The Dig at Howard University",
+          "url": "https://as.com/futbol/internacional/chelsea-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/",
+          "title": "Chelsea - Liverpool, en directo: Premier League, en vivo hoy",
+          "publisher": "Diario AS",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8qp-Q4kohbQX_BEEhPjocLZzEX5EO_SHc_TW68RRPOIIVJJLbQGjhZKgXxeE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpiXJFcmkCUVxtvBCGQieXKSD9cfbG229NDyCKyBtIF4gmvrIBskKF_z03oOU"
         },
         {
-          "url": "https://www.modbee.com/sports/college/article318361750.html",
-          "title": "NCAA Fencing Returns to an HBCU After More Than 50 Years",
-          "publisher": "Modesto Bee",
+          "url": "https://www.si.com/es-us/las-posibles-alineaciones-titulares-del-partido-entre-el-chelsea-y-el-liverpool-5-12-2026",
+          "title": "Las posibles alineaciones titulares del partido entre el Chelsea y el Liverpool",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWPcysDpnqBIp-hJdVefV43Z3vun_4s0J3dvQFz9RWIhaGBLpGkBcYPgE-tzk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHxzmm63Khi4mVuZhEAewozVtCGQuSSTjrcww50OfrgYjz3UFIQ0L6Yjk4mJ4"
         },
         {
-          "url": "https://www.becauseofthemwecan.com/howard-university-makes-history-with-plans-to-launch-an-ncaa-varsity-fencing-program/",
-          "title": "Howard University Makes History With Plans To Launch An NCAA Varsity Fencing Program",
-          "publisher": "Because of Them We Can",
+          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261204/1004259208/me-hubiese-gustado-xabi-alonso-iraola-sido-decision-correcta.html",
+          "title": "“Me hubiese gustado Xabi Alonso, pero Iraola ha sido la decisión correcta”",
+          "publisher": "Mundo Deportivo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX98SUqvqLhMv0aHT15C-pmo6MhWmp9mg0Oc3lbRj34cDE-ge4oerZrroShDE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGaTOjchJewzl_lpVgpoStZZEkx14vhZUZ-G4MJi6Cjikuf0EIf55KyTKOJN8"
         }
       ]
     },
     {
-      "query": "illinois lottery",
+      "query": "bbc football",
       "approx_searches": "100+",
-      "published_at": "2026-12-05T12:30:00Z",
+      "published_at": "2026-12-05T13:10:00Z",
       "related_news_urls": [
-        "https://www.pjstar.com/story/news/local/2026/12/04/illinois-lottery-results-friday-december-4-2026/93098636007/",
-        "https://www.pjstar.com/story/news/local/2026/12/02/illinois-lottery-results-wednesday-december-2-2026/93063882007/",
-        "https://www.pjstar.com/story/news/local/2026/11/29/illinois-lottery-results-sunday-november-29-2026/93013691007/"
+        "https://www.bbc.com/sport/football/articles/c6742vpgy2jno",
+        "https://www.bbc.com/sport/football/articles/cmvg237j05l9o",
+        "https://www.bbc.co.uk/sport/football/articles/cq782e9rerm4o"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc",
-      "image_credit": "Peoria Journal Star",
-      "news": [
-        {
-          "url": "https://www.pjstar.com/story/news/local/2026/12/04/illinois-lottery-results-friday-december-4-2026/93098636007/",
-          "title": "Illinois Lottery Mega Millions, Pick 3 results for Dec. 4, 2026",
-          "publisher": "Peoria Journal Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc"
-        },
-        {
-          "url": "https://www.pjstar.com/story/news/local/2026/12/02/illinois-lottery-results-wednesday-december-2-2026/93063882007/",
-          "title": "Illinois Lottery Powerball, Pick 3 results for Dec. 2, 2026",
-          "publisher": "Peoria Journal Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc"
-        },
-        {
-          "url": "https://www.pjstar.com/story/news/local/2026/11/29/illinois-lottery-results-sunday-november-29-2026/93013691007/",
-          "title": "Illinois Lottery Pick 3, Pick 4 results for Nov. 29, 2026",
-          "publisher": "Peoria Journal Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc"
-        }
-      ]
-    },
-    {
-      "query": "college board",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T12:20:00Z",
-      "related_news_urls": [
-        "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-        "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline",
-        "https://www.yahoo.com/news/us/articles/college-board-says-basic-student-202936483.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryZ-z0two9Gf0HNQEnBE_ZaqhGvKejfXxoM6EeQJFouhxCArGtFDyS7Jl7dY",
-      "image_credit": "NPR",
-      "news": [
-        {
-          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-          "title": "College Board says hackers likely used AI to access student accounts",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryZ-z0two9Gf0HNQEnBE_ZaqhGvKejfXxoM6EeQJFouhxCArGtFDyS7Jl7dY"
-        },
-        {
-          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline",
-          "title": "Effects of College Board Hack Continue Into Dec. 1 Deadline",
-          "publisher": "Inside Higher Ed",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGpaTheeES8Ff3RxtBdmZuVQYfvM8iQacBj5zAZlfKtCs-hyxW8LEdc0JGUMo"
-        },
-        {
-          "url": "https://www.yahoo.com/news/us/articles/college-board-says-basic-student-202936483.html",
-          "title": "College Board breach keeps financial aid system down for Connecticut colleges",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdcrjNOJ7pUfAEm-YEei4FHpy2AwCqnjO73928dxE3QPi-hlt2E1mDCE701Uo"
-        }
-      ]
-    },
-    {
-      "query": "racing santander vs deportivo",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T12:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6rmgx0ge8vnt",
-        "https://www.tufutbolero.com/en/news/racing-deportivo-saturday-racing-have-won-all-five-recent-e1c2aa",
-        "https://www.foxsports.com/soccer/la-liga-racing-sant-vs-deportivo-dec-05-2026-game-boxscore-909097"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoGS2ZjeBB5piMnzybQWEamwGv2uzjaq9thU5Mc737UyiQIN8l_g2RPPgTrTg",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR4EAjV4T_9Ki8ed0pX0Rn72heetsC049fBo118Ge9NQheeXY5K3NStuNeT4c",
       "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/c6rmgx0ge8vnt",
-          "title": "Racing de Santander vs Deportivo de A Coruña: Spanish La Liga stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/articles/c6742vpgy2jno",
+          "title": "Brainteaser No 107: Will you get today's answer?",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoGS2ZjeBB5piMnzybQWEamwGv2uzjaq9thU5Mc737UyiQIN8l_g2RPPgTrTg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR4EAjV4T_9Ki8ed0pX0Rn72heetsC049fBo118Ge9NQheeXY5K3NStuNeT4c"
         },
         {
-          "url": "https://www.tufutbolero.com/en/news/racing-deportivo-saturday-racing-have-won-all-five-recent-e1c2aa",
-          "title": "Racing-Deportivo, Saturday: Racing have won all five recent meetings",
-          "publisher": "Tu Futbolero",
+          "url": "https://www.bbc.com/sport/football/articles/cmvg237j05l9o",
+          "title": "Brainteaser No 100: Will you get today's answer?",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGsbA4cYcR7rPqD4mnMcs7UtOh7Oabvzoey4QHhQDeyB_yUWdPrBgKCrvafuQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSR4EAjV4T_9Ki8ed0pX0Rn72heetsC049fBo118Ge9NQheeXY5K3NStuNeT4c"
         },
         {
-          "url": "https://www.foxsports.com/soccer/la-liga-racing-sant-vs-deportivo-dec-05-2026-game-boxscore-909097",
-          "title": "Racing Sant. vs. Deportivo - Live Score - December 05, 2026",
-          "publisher": "FOX Sports",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq782e9rerm4o",
+          "title": "Brainteaser No 106: Will you get today's answer?",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyx5-lAJU5j5OeKQlzRcf2r9QqcQL-g25_xUISMUSgM-z6tbl1Ew4d-xkNz-A"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjzwW1ftAjzLKE_RwViIyCNtpR084BWPMtC_VIBWANKJoaaiOuYJ6qHKbnzxs"
+        }
+      ]
+    },
+    {
+      "query": "abu dhabi grand prix",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T13:10:00Z",
+      "related_news_urls": [
+        "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
+        "https://www.theguardian.com/sport/live/2026/dec/05/f1-season-finale-abu-dhabi-grand-prix-qualifying-updates-live",
+        "https://www.espn.com/f1/story/_/id/50673272/lando-norris-final-practice-abu-dhabi-grand-prix-formula-1"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa7VyHIARTURA0Y5smnX5CnEmvqUcqsolVUjrqlA2x69HTWTtKkModzlqU7ow",
+      "image_credit": "Formula 1",
+      "news": [
+        {
+          "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
+          "title": "Norris beats Russell and Piastri in Abu Dhabi FP3",
+          "publisher": "Formula 1",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRa7VyHIARTURA0Y5smnX5CnEmvqUcqsolVUjrqlA2x69HTWTtKkModzlqU7ow"
+        },
+        {
+          "url": "https://www.theguardian.com/sport/live/2026/dec/05/f1-season-finale-abu-dhabi-grand-prix-qualifying-updates-live",
+          "title": "F1 season finale: Abu Dhabi Grand Prix qualifying updates – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiVloFyEIZ1al7QhFkN-u8n6eT8j4goCnV8HA-27rtEMx-DTJH0yJwBO1r6_I"
+        },
+        {
+          "url": "https://www.espn.com/f1/story/_/id/50673272/lando-norris-final-practice-abu-dhabi-grand-prix-formula-1",
+          "title": "Lando Norris quickest in final practice ahead of George Russell at Abu Dhabi GP",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3uQwtP32NI60U0yg_rwhD2sYMEu-5z1YCOp-aueDMgotzIPxFKFzNx-hsHVs"
+        }
+      ]
+    },
+    {
+      "query": "uk basketball schedule",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T13:10:00Z",
+      "related_news_urls": [
+        "https://ukathletics.com/news/2026/12/04/top-seeded-kentucky-sweeps-washington-to-book-sweet-16-ticket/",
+        "https://www.kentucky.com/sports/college/kentucky-sports/article318400315.html",
+        "https://www.seattletimes.com/sports/uw-huskies/washington-huskies-swept-by-kentucky-in-ncaa-volleyball-tournament/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCxmr53Oe59CHKodvKk3quf-Jdi999GMWMxYjOH7N2POzyZLyQ5U0RX4bmLQw",
+      "image_credit": "UKAthletics",
+      "news": [
+        {
+          "url": "https://ukathletics.com/news/2026/12/04/top-seeded-kentucky-sweeps-washington-to-book-sweet-16-ticket/",
+          "title": "Top-Seeded Kentucky Sweeps Washington to Book Sweet 16 Ticket",
+          "publisher": "UKAthletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCxmr53Oe59CHKodvKk3quf-Jdi999GMWMxYjOH7N2POzyZLyQ5U0RX4bmLQw"
+        },
+        {
+          "url": "https://www.kentucky.com/sports/college/kentucky-sports/article318400315.html",
+          "title": "UK volleyball advances to NCAA Tournament Sweet 16 with sweep of Washington",
+          "publisher": "Lexington Herald Leader",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-21SHDTkJGT3g-DUrx6yXTmIpTW6fXwQUhW7TFpSGleGgbb8nQI5omzCaHqo"
+        },
+        {
+          "url": "https://www.seattletimes.com/sports/uw-huskies/washington-huskies-swept-by-kentucky-in-ncaa-volleyball-tournament/",
+          "title": "UW volleyball's season ends with NCAA tournament loss to Kentucky",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEo7qc0cUQgk8ufI_XUyf9l4-_x5qe-b3lj_wNEa5AbRGjYBOMDZepdHT7i0E"
+        }
+      ]
+    },
+    {
+      "query": "sec championship 2026",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T13:00:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/college-football/news/money-conference-championship-games-killing/",
+        "https://sports.yahoo.com/college-football/articles/watch-no-1-georgia-vs-130000759.html",
+        "https://www.axios.com/2026/12/05/college-football-conference-championship-playoffs"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLOAaKpo_J2UlSiNv2ZJbUuS1Z7ESOs4fFXaYWD_o_5uMMXS2di5VMX46vwro",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/college-football/news/money-conference-championship-games-killing/",
+          "title": "Money once gave birth to conference championship games -- now, it's killing them",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLOAaKpo_J2UlSiNv2ZJbUuS1Z7ESOs4fFXaYWD_o_5uMMXS2di5VMX46vwro"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/watch-no-1-georgia-vs-130000759.html",
+          "title": "How to watch No. 1 Georgia vs. No. 3 Texas: Game time, TV, streaming, and more",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBhL_igqCPSTJ1MUS4Cv9hZM3uAxz4VtveP-kw78SBYdW8tqHH_KvoqTGTwQo"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/05/college-football-conference-championship-playoffs",
+          "title": "A farewell to college football as we know it",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeitHVZ7FN5Wm7Po3mge9rBgGCS9ldjHlViwqORV7FJ1nZf4Vksv5I9gVNVwc"
+        }
+      ]
+    },
+    {
+      "query": "bad bunny",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T13:00:00Z",
+      "related_news_urls": [
+        "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
+        "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola",
+        "https://www.oregonlive.com/washingtoncounty/2026/12/a-spotify-feature-that-went-viral-is-now-connecting-strangers-across-the-world-including-one-beaverton-resident.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiiVLYhZL2H0Cermbudo4CCq8_W35AgZoX3rAXuyYhWjUdyL4_6brLjahknoA",
+      "image_credit": "Spotify",
+      "news": [
+        {
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/",
+          "title": "The Top Artists, Songwriters, Producers, Songs, Albums, Podcasts, and Audiobooks of 2026",
+          "publisher": "Spotify",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiiVLYhZL2H0Cermbudo4CCq8_W35AgZoX3rAXuyYhWjUdyL4_6brLjahknoA"
+        },
+        {
+          "url": "https://www.marketingbrew.com/stories/wrapped-style-recaps-spotify-strava-embark-granola",
+          "title": "How Wrapped-style recaps became a brand phenomenon",
+          "publisher": "Marketing Brew",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTApTA484fPTpLzMJRBK_ssoJwWnHKMOkdA1phEXwj9vN8ntmN1_Ypd88o66d0"
+        },
+        {
+          "url": "https://www.oregonlive.com/washingtoncounty/2026/12/a-spotify-feature-that-went-viral-is-now-connecting-strangers-across-the-world-including-one-beaverton-resident.html",
+          "title": "Spotify's viral new 'audio twin' feature has a Swedish user scouring Reddit for their Beaverton match",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsVWlahsxtN3oLz0QnqX0dd5MDSzavzGE6xd2k3H9V3zGZ-667i3DqZi5XrU4"
+        }
+      ]
+    },
+    {
+      "query": "danny welbeck",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T12:50:00Z",
+      "related_news_urls": [
+        "https://talksport.com/football/4747369/danny-welbeck-chelsea-transfer-apology-man-united/",
+        "https://demokratis.co.id/en/chelsea-release-welbeck-man-utd",
+        "https://www.football365.com/news/chelsea-apologise-welbeck-clear-path-man-utd-transfer"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGigjw70dzlLNAZ74kU7PdS15nLFt1OmDR96omPdnsnhpIpYunaSS19pFgS3c",
+      "image_credit": "talkSPORT",
+      "news": [
+        {
+          "url": "https://talksport.com/football/4747369/danny-welbeck-chelsea-transfer-apology-man-united/",
+          "title": "Chelsea should apologise to Danny Welbeck and sanction perfect Premier League transfer in January",
+          "publisher": "talkSPORT",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGigjw70dzlLNAZ74kU7PdS15nLFt1OmDR96omPdnsnhpIpYunaSS19pFgS3c"
+        },
+        {
+          "url": "https://demokratis.co.id/en/chelsea-release-welbeck-man-utd",
+          "title": "Chelsea Urged to Release Welbeck for Man Utd Return",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQORGayUlE95kIvnMsn5aqLr3B1ry8PyNZ6zatoQnz4MPUSIZH4Qz6HAGxv7R8"
+        },
+        {
+          "url": "https://www.football365.com/news/chelsea-apologise-welbeck-clear-path-man-utd-transfer",
+          "title": "Chelsea told to apologise to Alonso signing and clear path for Man Utd transfer",
+          "publisher": "Football365",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkrLUCnJG5f0q_KpQ34ugpPFSBSXIu_mr9iMHk6ZmB1GuLW4R_O-jTNgiCFDM"
         }
       ]
     }
