@@ -1103,11 +1103,13 @@ export class BrainClock extends DurableObject{
   if(body.action==='receipt'){
    const saved=await this.ctx.storage.get(key);
    if(saved&&this.env.BUBBLE_BITS_ENABLED==='1'){
-    const {deliverBitCredit}=await import('./iteration-credit.mjs');
-    for(const item of (saved.receipts||[]).slice(0,12))if(item.bit?.status==='pending'&&item.bitCredit){
+    const {deliverBitCredit,retainBitProof}=await import('./iteration-credit.mjs');
+    for(const item of (saved.receipts||[]).slice(0,12))if((item.bit?.status==='pending'||item.bit?.gitsPending===true)&&item.bitCredit){
      const settled=await this.ctx.storage.get('bit-credit-proof:'+item.receipt.id);
-     const proof=settled||(saved.status==='working'?item.bit:await deliverBitCredit(this.env,{receipt:item.receipt,credit:item.bitCredit}));
-     if(proof.status==='credited'){item.bit=proof;await this.ctx.storage.put('bit-credit-proof:'+item.receipt.id,proof);}
+     const proof=settled?.status==='credited'&&settled.gitsPending!==true
+      ?settled
+      :(saved.status==='working'?item.bit:await deliverBitCredit(this.env,{receipt:item.receipt,credit:item.bitCredit}));
+     item.bit=await retainBitProof(this.ctx.storage,item.receipt.id,proof,item.bit);
     }
    }
    return saved||{ok:false,error:'receipt_not_found'};
@@ -1220,12 +1222,15 @@ export class BrainClock extends DurableObject{
     const retryKey='bit-credit-retry:0000000000000000:'+metadata.receipt.id;
     await this.ctx.storage.put({[key]:next,[retryKey]:{recordKey:key,receiptId:metadata.receipt.id,retryAfter:0}});
     record.receipts=next.receipts;
-    const {deliverBitCredit}=await import('./iteration-credit.mjs');
-    metadata.bit=await deliverBitCredit(this.env,{receipt:metadata.receipt,credit:metadata.bitCredit});
+    const {deliverBitCredit,retainBitProof}=await import('./iteration-credit.mjs');
+    metadata.bit=await retainBitProof(
+     this.ctx.storage,metadata.receipt.id,
+     await deliverBitCredit(this.env,{receipt:metadata.receipt,credit:metadata.bitCredit}),
+     metadata.bit);
     await this.ctx.storage.put(key,record);
     if(metadata.bit.status==='credited'){
-     await this.ctx.storage.put('bit-credit-proof:'+metadata.receipt.id,metadata.bit);
-     await this.ctx.storage.delete(retryKey);
+     if(metadata.bit.gitsPending!==true)
+      await this.ctx.storage.delete(retryKey);
     }
    }else{
     await this.ctx.storage.put(key,next);
