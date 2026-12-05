@@ -1,16 +1,17 @@
 // Reusable signed conversation transport. Executes public Bubbles tools on the
 // server; never impersonates an owner wallet or accesses phone/private history.
+import {bridgeFailure,bridgePhase} from './transport-diagnostics.mjs';
 const GATEWAY='https://bubbles-tools.marvaseater.workers.dev/v1/assist';
 const denied=(error,status)=>({ok:false,error,status});
 async function approved(store){return (await store.chatgptStatus()).enabled&&(await store.status()).enabled;}
 export async function serverAssist({claims,body,db,store,fetcher=fetch,now=Date.now()}){
- if(!await approved(store))return denied('existing_five_day_approval_required',403);
+ if(!await bridgePhase('consent',()=>approved(store)))return denied('existing_five_day_approval_required',403);
  if(!body||Object.keys(body).some(k=>!['operation','text','turn'].includes(k))||!['assist','result'].includes(body.operation))return denied('invalid_assist_request',400);
  const turn=body.turn??0;
  if(!Number.isInteger(turn)||turn<0||turn>9)return denied('invalid_assist_turn',400);
  const id='chatgpt_assist_'+claims.run_id+'_'+turn;
  if(body.operation==='result'){
-  const row=await db.prepare('SELECT status,result,expires_ms FROM bubbles_chatgpt_bridge WHERE id=?').bind(id).first();
+  const row=await bridgePhase('assist_result_read',()=>db.prepare('SELECT status,result,expires_ms FROM bubbles_chatgpt_bridge WHERE id=?').bind(id).first());
   if(!row)return {ok:true,jobId:id,state:'missing'};
   // The verified identity fixes the run; no arbitrary ID or archive selector.
   if(row.expires_ms<=now)return denied('assist_result_expired',410);
@@ -26,16 +27,14 @@ export async function serverAssist({claims,body,db,store,fetcher=fetch,now=Date.
  } catch(error) {
   // No executor starts without the original durable insert. Never expose raw
   // provider messages or retry an ambiguous write under another identity.
-  const message=typeof error?.message==='string'?error.message:'';
-  const capacity=/exceeded\s+maximum\s+(?:db|database)\s+size|maximum\s+(?:total\s+)?account\s+storage|account\s+storage\s+(?:limit|quota|capacity)(?:\s+(?:has been|is))?\s+(?:exceeded|reached|exhausted)/i.test(message);
-  return {...denied(capacity?'bridge_storage_capacity_exhausted':'bridge_transport_unavailable',503),phase:'assist_insert'};
+  return bridgeFailure(error,'assist_insert');
  }
- const row=await db.prepare('SELECT payload,status,expires_ms FROM bubbles_chatgpt_bridge WHERE id=?').bind(id).first();
+ const row=await bridgePhase('assist_read',()=>db.prepare('SELECT payload,status,expires_ms FROM bubbles_chatgpt_bridge WHERE id=?').bind(id).first());
  if(!row)return denied('assist_not_stored',503);
  if(row.payload!==payload)return denied('assist_turn_conflict',409);
  if(row.expires_ms<=now)return denied('assist_result_expired',410);
- if(row.status==='server_pending')await executeServerAssist({id,db,store,fetcher,now});
- const latest=await db.prepare('SELECT status FROM bubbles_chatgpt_bridge WHERE id=?').bind(id).first();
+ if(row.status==='server_pending')await bridgePhase('assist_execution',()=>executeServerAssist({id,db,store,fetcher,now}));
+ const latest=await bridgePhase('assist_read',()=>db.prepare('SELECT status FROM bubbles_chatgpt_bridge WHERE id=?').bind(id).first());
  return {ok:true,jobId:id,state:latest?.status||row.status,expiresAt:row.expires_ms,execution:'server',ownerToolsVerified:false};
 }
 
@@ -131,15 +130,16 @@ export async function executeServerAssist({id,db,store,fetcher=fetch,now=Date.no
    .bind('blocked',JSON.stringify({ok:false,error:'assist_result_expired'}),now,id).run();
   return;
  }
- const claimed=await db.prepare("UPDATE bubbles_chatgpt_bridge SET status='working' WHERE id=? AND action='server_assist' AND status='server_pending'").bind(id).run();
+ const claimed=await bridgePhase('assist_claim',()=>db.prepare("UPDATE bubbles_chatgpt_bridge SET status='working' WHERE id=? AND action='server_assist' AND status='server_pending'").bind(id).run());
  if(claimed.meta?.changes!==1)return;
  const {text}=JSON.parse(row.payload);
    let result={ok:false,error:'bubbles_server_unavailable'},state='blocked',phase='consent',gatewayStatus=0;
    try{
     if(!await approved(store))throw Error('consent_revoked');
-    phase='gateway_fetch';
-    const history=await precedingSignedTurns({id,db,now});
+    phase='assist_history_read';
+    const history=await bridgePhase('assist_history_read',()=>precedingSignedTurns({id,db,now}));
     const input=history?history+'Current user question: '+text:text;
+    phase='gateway_fetch';
     const response=await fetchPublicAssistantWithRetry(fetcher,GATEWAY,{method:'POST',headers:{Origin:'https://quantaphi.org','Content-Type':'application/json'},
       body:JSON.stringify({request:text,input,mcp:true}),redirect:'manual'});
     gatewayStatus=response.status;
@@ -171,6 +171,6 @@ export async function executeServerAssist({id,db,store,fetcher=fetch,now=Date.no
      ...(verifiedGithubSource?{sourceUrl:verifiedGithubSource}:{}),sources:toolSources.slice(0,8),
      scope:'public_bubbles_conversation',ownerToolsVerified:false,phoneVerified:false};
     state='complete';
-   }catch(error){result={ok:false,error:/^(?:consent_revoked|bubbles_tools_binding_missing|no_verified_bubbles_response|gateway_http_[1-5][0-9]{2})$/.test(error.message)?error.message:'bubbles_server_unavailable',phase,gatewayStatus};}
-   await db.prepare("UPDATE bubbles_chatgpt_bridge SET status=?,result=?,updated_ms=? WHERE id=? AND action='server_assist' AND status='working'").bind(state,JSON.stringify(result),Date.now(),id).run();
+   }catch(error){result=error?.bridgeCode?{...bridgeFailure(error,phase),gatewayStatus}:{ok:false,error:/^(?:consent_revoked|bubbles_tools_binding_missing|no_verified_bubbles_response|gateway_http_[1-5][0-9]{2})$/.test(error.message)?error.message:'bubbles_server_unavailable',phase,gatewayStatus};}
+   await bridgePhase('assist_result_write',()=>db.prepare("UPDATE bubbles_chatgpt_bridge SET status=?,result=?,updated_ms=? WHERE id=? AND action='server_assist' AND status='working'").bind(state,JSON.stringify(result),Date.now(),id).run());
 }

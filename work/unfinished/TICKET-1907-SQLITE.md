@@ -1,5 +1,48 @@
 # #1907 · Local Brain execution persistence
 
+## Signed transport continuation — 2026-12-05 UTC
+
+Owner assignment: BUBBLES TRANSPORT REPAIR; local Termux Brain is already restored
+and was not restarted or modified. Continue existing #1907 and PR #2174.
+Baseline main `39f80ed56eee20e9353a712298105c3ad32b825f`; existing PR head
+`5de9fbba4e7e23bfe2c3d10ed5b71a2dac98c31b` integrated with main without conflicts.
+Source-only session; production lease/fence/session identity/expiry all null.
+
+- Verified failed Moltnook run47464301403/job145497162400:0/10, every turn503
+  bridge_transport_unavailable; no signed assist rows for that run in original DB.
+- Native expired diagnostic insert failed HTTP400/code7500/Exceeded maximum DB
+  size (Ray a64f74311f65f370-MSP). Exact diagnostic row remained absent.
+  New D1 database creation was refused code7406/account database limit; no new
+  database, paid plan, secret or runtime credential was created.
+- Production browser version5127f39a-3f4f-49ab-908e-c26854725c54;
+  TOOLS/BRAIN/CONSENT/BRIDGE_DB all present. Original consent namespace
+  4740a57e855341cb9272e3ae6bd1e4a1 and bridge database
+  4aa6a463-02c6-48c3-854f-a87c0ca5f41c retained. Brain production remains
+  cfedca71-b704-429d-8c00-0f0075022454; its deliberate unsigned health404 is
+  not proof of missing Brain. No Brain or wallet source/deployment change here.
+- Regression-first native-storage test failed on old adapter; repaired source
+  passes102/102 browser/bridge tests, including real class+SQLite composition,
+  ten fixture turns, concurrent retry, ambiguous write, rollback fence,
+  revocation, SQL/wrong-run denial, and actual SQLite close/reopen. These model
+  responses are fixtures, not genuine signed production conversations.
+- Native new-run receipts use a separate table in the existing consent SQLite
+  object, protected by the same grants and permanent run-to-authority fence.
+  Safe diagnostics classify capacity/schema/consent/transport failures without
+  publishing exception material. No original rows or grants are removed/reset.
+
+Independent Pink review found no blocking source defect. Prior alternate-store audit
+found94 runs, all with original-store counterparts; latest alternate creation
+2026-11-10T16:46:41.822Z. Known failed47464301403 is absent in both stores.
+No active unexpired original server-assist work was observed.
+
+State: source_tested / ci_pending, yellow; scoped progress estimated40%
+(2/5 groups: cause, tested source). One additional documented transport session;
+remaining sessions estimate1–2, not guaranteed. Remaining groups: reviewed
+exact-head CI/merge, binding-preserving release, genuine10/10 signed acceptance.
+Next executable action: finish independent final-head review, publish to existing
+PR #2174, then verify exact-head hosted checks before an authorized release.
+Live acceptance and Android verification remain unverified.
+
 ## Signed conversation storage fence · 2026-12-03 UTC
 
 Continuation of [#1907](https://github.com/www-infinity4/QuantaPhi/issues/1907)
@@ -90,6 +133,89 @@ No source export, old-writer fence, real adapter configuration, phone installati
 
 The mesh remains optional staging/recovery under #2110's repository-first placement decision. This general Node host integration can run on a verified owner-approved non-phone host; it does not make the phone the required production server. New subprocess fixtures use the corrected bounded monotonic readiness window and stop-before-directory-removal order from #2157. Native cloud Workers AI bindings are not evidence of an existing local model adapter; its real configuration/inference still requires verification.
 
+## Continuation · fixed paid-account API staging, 2026-11-28 UTC
+
+One further source session on branch `feat/bubbles-paid-api-stage-1907-20261127`,
+baseline `a33425fec3ac7593f626f2b5b9f9065ff9f29bde`. Continues the same
+#1907/#2110/#1110; no new ticket, production lease, fence, task/session identity
+or grant is claimed. All lease fields remain null. Overall acceptance percentage
+and remaining sessions are unknown. State: source tested / live access blocked,
+🔵. Exact publication, CI and independent-review receipts follow in canonical
+#1907; this checkpoint does not claim a live database create or chat recovery.
+
+Owner reports paying for existing Cloudflare account
+`392a60022046dd9f6d11b1d4b511a2ad` (Watsonkris611) and authorizes Bubbles/Brain
+setup only. The earlier absolute-zero-budget interpretation is superseded by
+that specific owner-reported payment, not permission to add subscriptions.
+The matching invitation was accepted and memberships read back accepted, but
+a fresh `/accounts` check still exposes only the original account to the
+existing connector. GitHub/passkey login in the shared browser failed. Cookies
+were not cleared. Owner requests curl/Termux as the new access path.
+
+Implemented a standard-library operator targeting only that fixed account
+and `bubbles-brain-core`: default access check; explicit empty staging using
+native original `work_tickets`, `brain_experiences`, `bubbles_chatgpt_bridge`
+schemas and five indexes. Incompatible/unknown schema or any existing core
+record stops writes. Partial compatible empty staging can be explicitly
+resumed. No deletion, owner rekeying, fabricated jobs, model call, Worker,
+cron, DNS, billing or production traffic change exists in this path.
+
+Optional explicit `--connect-github` uses existing authenticated `gh`, stdin
+only, to store the private API token in the dedicated repository Actions secret
+`BUBBLES_CLOUDFLARE_API_TOKEN`, with sanitized metadata readback. Existing
+dedicated secrets are detected case-insensitively and left unchanged. GitHub
+has no atomic create-only secret update, so concurrent administration of this
+dedicated name is excluded. Original deployment secrets are never selected.
+The manual-only workflow may use this secret on this repository's main after
+review and an owner-approved security-sensitive merge; PR tests receive no
+Cloudflare secret. No automatic live operation or new continuous phone server.
+
+Regression-first suite failed on the absent operator; current 17 offline tests
+pass with real SQLite schemas/partial-stage/readback, private prompt failure,
+fixed HTTPS/account, redirect refusal, bounded API calls, no automatic retry,
+schema/data preservation, case-insensitive GitHub secret inventory, stdin-only
+token, readback and uncertain credential-write receipts. Independent Pink
+found the initial uncertain-secret receipt and inventory/case issues; corrected
+with regressions and explicit create-only limitation. Tests contain synthetic
+credentials only. [Operator guide](../../docs/BUBBLES-PAID-ACCOUNT-API.md).
+
+No private API token is available to this session, no new-account D1 or secret
+write was performed, and payment/model capacity is not independently verified.
+Next: publish/review/exact-head CI, have the owner enter an account-scoped token
+privately in Termux, read the sanitized live receipt, then continue original
+private state/fence/import and reviewed Bubbles Worker/model/transport release.
+Creating an empty schema must not activate an empty Brain or reset owner data.
+
+### Owner correction · use existing Termux credentials first
+
+Owner rejects another dashboard/token-creation handoff and explicitly requests
+building through the existing Termux installation. The prior manual credential
+entry command is optional, not a required first step. Same draft #2164 now
+adds `--existing-credentials`: existing dedicated/standard environment token,
+then an already installed Wrangler's captured `auth token --json`. No install,
+npm, login/browser launch, arbitrary credential-file scan or new API token.
+Missing/unauthorized auth stops with sanitized evidence; temporary OAuth is
+never exported as a durable GitHub secret. Fixed account/schema/write gates
+are unchanged. Normal optional private entry still works if Wrangler is
+unconfigured; existing-only mode never prompts.
+
+Fresh live tunnel metadata: `quantaphi-termux-brain-stage`
+(`63bdb3b3-9e47-47b0-8a39-583783e5d825`) reports `down`, zero connections,
+last inactive `2026-11-27T22:19:33.601628Z`. No tunnel token fetched or tunnel
+configuration changed. The public-health lookup could not retrieve a result;
+that lookup is not an origin-health failure receipt. Local root GitHub CLI
+is not authenticated, and the available GitHub connector exposes no workflow
+dispatch or secret reader. Neither read proves the phone lacks credentials
+or local processes; root cannot run commands on the phone through the offline
+bridge. No remote phone command has been executed.
+
+Regression-first additional tests failed before this mode existed. Current
+23 offline tests pass, including existing environment/Wrangler selection,
+stdin closure, telemetry/debug suppression, no interactive fallback, captured
+failure sanitization and temporary OAuth non-export. Independent follow-up
+review and new exact-head CI are recorded in the canonical issue. No live
+database create, credential copy or Bubbles recovery is claimed. Next: one
+existing-credentials Termux run and sanitized receipt, without dashboard work.
 ## Continuation · shared signed-runner inference cooldown
 
 Fifth source session in this checkpoint, branch `fix/brain-provider-cooldown-1907-20261127`, baseline `61f6f346f53bc978e84d6adeaa5bc40df8318668`. Lease/fence/task-session identity/expiry remain null. State: source tested, review/CI/promotion pending. Overall acceptance and remaining sessions remain unknown.
@@ -328,3 +454,135 @@ acceptance. No Worker version/traffic change, record deletion, index build,
 private export/drain, owner grant renewal, subscription, duplicate installation
 or recovery cart is part of this source repair. Preserve #2162/#2164, every
 existing job and the unresolved dependency/lease gates.
+
+## Continuation · durable result acknowledgement and D1 projection · 2026-11-29 UTC
+
+One continued source session on `fix/brain-result-receipts-1907-20261129`,
+based on merged idle-writer `c5fe86880a77d634e1c37401da459ee337934ae3`.
+Blue source milestone: tested locally; independent review, exact-head CI and
+release evidence are separate gates. Overall progress and remaining sessions
+remain unknown. No production engineering lease/fence/task-session identity or
+expiry was obtained; each remains null.
+
+The actual old signed Moltnook run45091582238/job137422113098 failed
+`IW-20261122-F0E68B20/TASK-1` on provider4006. Its unchanged Actions artifact
+14780694455 independently records `commitSha:null`, no publication, and a
+second `receiptError` reporting D1's maximum account storage limit. Downloaded
+ZIP SHA256 is
+`64e3f62e32188dadb0e8eec5a4718815db0e81c7be8c4ba9f2ca901b399b1416`.
+This explains that historical result failure; it does not identify the current
+Durable Object repository lease or establish current D1 write capacity.
+
+The current result handler saves the fenced canonical receipt and required
+Quant records before projecting D1, but used to throw on the later D1 error.
+It could therefore hide an already-saved result behind an unavailable response;
+an attempted replay then correctly failed the now-ended lease. Four actual
+BrainClock regressions first failed: rejected D1 projection, lost acknowledgement
+after a real SQLite commit, three exhausted CAS conflicts, and activity failure.
+The canonical-transaction/replaced-fence negative control passed before repair.
+
+After the required original result/Quant writes, the handler now acknowledges
+the saved result with only bounded `resultObservations` for unverified ticket
+projection, activity or history. A failed D1 projection defers the optional
+episodic-memory write instead of adding database work. It neither retries an
+uncertain write nor fabricates an updated D1 ticket. The existing owner/run/
+revision-guarded reconciliation reprojects the same receipt after recovery.
+Exhausted conditional projection writes now fail explicitly instead of silently
+claiming to have returned from a successful projection. Source-only Pink result
+acceptance keeps its existing strict projection path.
+
+Canonical receipt/Quant write failures and replaced/expired fences still fail;
+no arbitrary exception text enters the acknowledgement. Required client Quant
+readback remains mandatory. No endpoint, identity, grant, lock release rule,
+payment policy, provider, database schema, retry authority or publication gate
+was changed. This does not clear dependencies or restore inference.
+
+Local validation: seven real BrainClock result-boundary cases; actual existing
+autopilot workflow command167/167; portable runtime/host/import24/24; staging,
+binding and Pink source-review contracts19/19; Worker syntax passed. An extra
+standalone legacy `brain-runner-connection.test.mjs` invocation fails on its
+pre-existing missing `describe` global; that file is unchanged and is not part
+of the passing autopilot command. These are synthetic SQLite/transport fixtures,
+not live D1 writes, production repairs or job completion receipts.
+
+Next: independent source review and exact-head CI, then eligible source merge
+and immutable zero-traffic staging. Preserve the previously failed backend
+candidate's production hold and current original deployment. Actual current
+ticket/dependency recovery, native signed job, model answer, PR and Android
+acceptance require fresh receipts. Existing #2174 storage canary and #2175
+partial direct-tool receipt display remain separate owner-published work.
+
+
+## Continuation · source-only staging integration, 2026-12-03 UTC
+
+Resumed owner-authorized PR #2164 at original `1c0fe6759eb922d650903dfb375b9188e0450a6c`, integrating main `cb130a474eb5a0d32096d89df1d4a5cac7d5ed66`. Preserved both the existing-credentials staging evidence and every newer routing/quota/claim/result checkpoint; the index retains the current Brain roadmap and a distinct source-only staging row. Runtime operator, schemas, fixed account, manual-only live-job gate and credential behavior are unchanged.
+
+Independent source review found no material defect in the bounded D1 operator, existing-credential selection, secret sanitization or manual workflow boundary. The exact operator SHA-256 remains `c5376221b34c92699681febb6b4987b5ec31e888a2c3df8344104fa335aaae1c`. Current local offline SQLite/transport/credential tests pass 23/23; updated-head hosted CI must be checked separately after publication.
+
+One additional documented source integration session; overall production acceptance and remaining sessions are unknown. No production coordinator lease/fence/task-session identity was acquired and none is represented by this checkpoint. No phone command, real credential read/copy, API call, D1 write, migration, billing, model request, live flag or deployment was performed. Next executable action: review the integrated exact-head CI and guarded source merge; any actual account staging or Brain cutover retains its separately scoped owner authorization and readback requirements.
+
+## December 4 CT · BRAIN assignment: preserve selected work inside the scan budget
+
+Continues #1907/#1192; one documented source session on
+`fix/1907-brain-owner-selection-20261204`, baseline
+`a6f7770d2062f9432f74bf5cd832340da2655153`. No duplicate ticket or signed
+production claim was created. Coordinator lease/fence/session/expiry are null.
+Only the Brain selector, its existing tests and this checkpoint are changed;
+WALLET outbox/settlement and WATSON runtime files are outside this assignment.
+
+Step 6 trace: Moltnook `agents/repository-engine/runner.mjs` obtains its existing
+OIDC identity and posts to the single configured HTTPS authority. QuantaPhi
+`workers/infinity-brain-clock/worker.js` authenticates it, overwrites run identity
+from verified claims, and forwards to `CLOCK` / `infinity-main`. Its serialized
+claim handler reads the owner-partitioned `readRunnerQueue`, applies
+`filterActiveTickets`, adapter/dependency/retry checks, and durable repository
+and run fences before the conditional D1 ticket update. Claims are not inferred
+from connector sign-in or an isolated source branch.
+
+The actual failed run [47461629238](https://github.com/www-infinity4/Moltnook/actions/runs/47461629238),
+job `145488343375`, failed `claim / remote / HTTP 503`,
+`runner_operation_unavailable`, before an engineering model call. Cloudflare
+readback still shows deployment `0ced862b-7f99-4b57-80b5-bf847f8e6280` serving
+version `cfedca71-b704-429d-8c00-0f0075022454` at 100%, with the November 28 CT
+rollback annotation. Read-only D1 schema/aggregate checks succeeded; malformed
+JSON, duplicate job IDs and non-array dependencies were not found. Narrow
+telemetry queries returned no underlying claim exception. The precise live 503
+cause remains unconfirmed; do not reclassify it as an empty queue or a bad key.
+
+Steps 7–8: reproduced a separate source defect with three failing regressions
+(10 pass / 3 fail). Applying the 500-candidate cap before owner selection hid
+an explicitly selected old ticket, or its same-ticket/same-repository
+prerequisites, behind unrelated stages. Selection and its existing bounded
+prerequisite closure now precede that cap. The 500-stage maximum, age policy for
+unselected work, owner/security holds and all actual claim gates remain intact.
+No ticket status or approval timestamp is modified by the selector.
+
+Local Node v24.22.3 source suite: 164/164 passed. The actual BrainClock claim
+handler runs against an in-memory SQLite graph with 503 stages: it claims the
+selected prerequisite, retains its still-active repository lease, obtains a new
+fence only after expiry and the recent-receipt window, and rejects the old
+runner with HTTP 409. This is an offline fixture, not production OIDC, inference,
+source modification by Bubbles or a completed customer build. Existing adapter
+mismatch, failed/uncertain D1 acknowledgement and publication recovery controls
+also pass. Reproduce with:
+
+```sh
+node --test test/brain-clock.test.mjs test/brain-runner-candidate-page.test.mjs test/brain-ticket-selector.test.mjs test/brain-queue-order.test.mjs test/runner-claim-idle.test.mjs test/brain-pink-source-review.test.mjs test/brain-autopilot-writer.test.mjs
+```
+
+Independent Pink source review approved the selector blob
+`8b4da0059af875d343bff2555ae969575af3a98f`, reran 164/164 source tests and 80
+deterministic graph checks, with no introduced blocking finding. The existing
+16-stage closure bound remains; a custom scan limit smaller than that closure
+can still defer its leaf (production callers use the unchanged default 500).
+
+State: YELLOW, `source_tested / ci_pending`. Estimated slice progress 2/5
+acceptance groups: trace and source regression repair passed; exact-head
+CI/merge, guarded production adoption, and one genuine existing-ticket
+model/edit/test/PR cycle remain. Overall completion and remaining sessions are
+unknown. Steps 9–10 need separate exact-head GitHub and staging/deployment
+receipts. Preserve the failed backend candidate's production hold and original
+fences. Next executable action: complete independent source review and exact-head
+CI on this branch, then use the existing guarded source/staging process. Do not
+expand concurrency until the actual existing-ticket engineering cycle is read
+back; a dispatch or idle runner is not completion.

@@ -29,7 +29,7 @@ test('actual signed assist persists two same-run turns, replay and consent denia
   for(const selection of ['', '124']){
    const rollbackDb=selectSignedAssistDb({...env,SIGNED_ASSIST_CANARY_RUN:selection},{run_id:'123'});
    assert.equal((await serverAssist({...args,db:rollbackDb,body:{operation:'assist',turn:0,text:'first question'}})).status,503);
-   await assert.rejects(serverAssist({...args,db:rollbackDb,body:{operation:'result',turn:0}}),/signed_storage_unavailable/);
+   await assert.rejects(serverAssist({...args,db:rollbackDb,body:{operation:'result',turn:0}}),{message:'bridge_storage_unavailable',bridgePhase:'assist_result_read'});
   }
   assert.equal((await send({operation:'assist',turn:0,text:'first question'})).state,'complete');
   assert.equal((await send({operation:'assist',turn:0,text:'different question'})).status,409);

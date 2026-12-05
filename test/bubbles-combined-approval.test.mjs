@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const source=fs.readFileSync('workers/bubbles-cloud-browser/consent.mjs','utf8')
- .replace("import {DurableObject} from 'cloudflare:workers';","class DurableObject {constructor(ctx){this.ctx=ctx}}");
+ .replace("import {DurableObject} from 'cloudflare:workers';","class DurableObject {constructor(ctx){this.ctx=ctx}}")
+ .replace("'./signed-assist-statements.mjs'",JSON.stringify(new URL('../workers/bubbles-cloud-browser/signed-assist-statements.mjs',import.meta.url).href));
 const {BrowserConsentStore}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
 function fixture(){const rows=new Map(),writes=[];const store=new BrowserConsentStore({storage:{
  get:async key=>rows.get(key),put:async(key,value)=>{writes.push(key);if(typeof key==='string')rows.set(key,value);else for(const [k,v] of Object.entries(key))rows.set(k,v);}

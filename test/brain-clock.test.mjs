@@ -593,6 +593,149 @@ const continuityJob=(id,repository='www-infinity4/QuantaPhi')=>({
  id,repository,status:'queued',instructions:'Update the scoped file for '+id,dependencies:[],acceptance:['Verify the changed file'],
 });
 
+test('actual bounded claim reaches selected old prerequisites and recovers only an expired lease',async t=>{
+ let now=Date.now();
+ t.mock.method(Date,'now',()=>now);
+ const primary={...continuityJob('TASK-3'),dependencies:['TASK-2']};
+ const predecessor={...continuityJob('TASK-2'),dependencies:['TASK-1']};
+ const ancestor=continuityJob('TASK-1');
+ const fixture=continuityRunnerFixture(t,[primary]);
+ const fillers=Array.from({length:500},(_,i)=>({...continuityJob('UNRELATED-'+i),queue_priority:100}));
+ fixture.setGraph(0,[primary,...fillers,predecessor,ancestor]);
+ fixture.sqlite.prepare('UPDATE work_tickets SET created_at=? WHERE id=?')
+  .run(now-30*86400000,'ticket-0');
+ const selected={ticketId:'ticket-0',jobId:'TASK-3'};
+ fixture.memory.set('requested-next-job',selected);
+ const first=(await fixture.claim('selection-1')).lease;
+ assert.ok(first,'selected prerequisite must not disappear behind the 500-stage scan cap');
+ assert.equal(first.jobId,'TASK-1','dependencies remain authoritative');
+ assert.equal(fixture.job(0,502).status,'working');
+ assert.equal(fixture.job(0,501).status,'queued');
+ assert.equal(fixture.job(0,1).status,'queued','unselected old work remains aged out');
+ assert.equal((await fixture.claim('selection-2')).lease,null,'the active repository lease is retained');
+ assert.deepEqual(fixture.memory.get('requested-next-job'),selected,'claiming a prerequisite does not consume the selected parent');
+ // The recent-run receipt gate remains independent of the durable lease;
+ // advance beyond both windows (claimedAt uses an actual Date instance).
+ now=first.leaseUntil+60000;
+ const recovery=await fixture.claim('selection-3'),recovered=recovery.lease;
+ assert.ok(recovered,JSON.stringify(recovery));
+ assert.equal(recovered.jobId,'TASK-1');
+ assert.notEqual(recovered.leaseId,first.leaseId,'an expired claim requires a fresh fence');
+ const rejected=await fixture.send('/runner/event','selection-1',{
+  key:first.key,leaseId:first.leaseId,agent:'greenbeans',message:'stale runner'
+ });
+ assert.equal(rejected.status,409,'expired runner cannot act through the replacement lease');
+ assert.equal(fixture.memory.get(recovered.lockKey).leaseId,recovered.leaseId);
+ assert.equal(fixture.job(0,501).status,'queued','recovery never completes a dependency');
+});
+
+// A signed final result is durable before its D1 projection. Reproduce both
+// the failed write and a lost acknowledgement after the real SQLite commit.
+for(const committed of [false,true]){
+ test('durable result survives '+(committed?'an ambiguous committed':'a failed')+' D1 projection without replay',async t=>{
+  let fail=false,writes=0;
+  const fixture=continuityRunnerFixture(t,[continuityJob('RESULT')],{},(sql,sqlite,values)=>{
+   if(fail&&sql.startsWith('UPDATE work_tickets SET context_json=?,status=?,updated_at=?')){
+    writes++;
+    if(committed)sqlite.prepare(sql).run(...values);
+    throw Error('D1_ERROR: private account has exceeded maximum account storage limit');
+   }
+  });
+  const {lease}=await fixture.claim('900');assert.ok(lease);
+  const db=fixture.clock.env.WORK_DB,prepare=db.prepare.bind(db);let memoryWrites=0;
+  db.prepare=sql=>{if(sql.startsWith('INSERT OR IGNORE INTO brain_experiences'))memoryWrites++;return prepare(sql)};
+  fail=true;
+  const body={key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Inference stopped; preserve the original source.'};
+  const response=await fixture.send('/runner/result','900',body);
+  assert.equal(response.status,200);
+  const acknowledgement=await response.json();
+  assert.equal(acknowledgement.ok,true);
+  assert.equal(acknowledgement.resultObservations.ticketProjection,'unverified');
+  assert.equal(acknowledgement.resultObservations.memory,'deferred');
+  assert.doesNotMatch(JSON.stringify(acknowledgement),/D1_ERROR|private account|storage limit/);
+  assert.equal(writes,1,'an uncertain write is never replayed in the result request');
+  assert.equal(memoryWrites,0,'a failed ticket projection does not trigger more D1 outcome writes');
+  const receipt=structuredClone(fixture.memory.get(lease.key));
+  assert.equal(receipt.status,'blocked');assert.equal(receipt.leaseUntil,0);
+  assert.equal(receipt.runUrl,'https://github.com/www-infinity4/Moltnook/actions/runs/900');
+  const proof=await fixture.send('/runner/quant-receipt','900',{key:lease.key,leaseId:lease.leaseId});
+  assert.equal((await proof.json()).durableReadback,true);
+  assert.equal(fixture.job(0).status,committed?'blocked':'working','unconfirmed D1 state is not fabricated');
+  assert.equal((await fixture.send('/runner/result','900',body)).status,409,'no final-result mutation replay after releasing the lease');
+  fail=false;
+  await fixture.restart();
+  assert.equal(fixture.job(0).status,'blocked');
+  assert.equal(fixture.job(0).progress.receiptAt,receipt.when);
+  assert.deepEqual(fixture.memory.get(lease.key),receipt,'reconciliation only projects the original receipt');
+ });
+}
+
+test('result acknowledgement reports exhausted projection CAS conflicts and preserves concurrent owner edits',async t=>{
+ let conflict=false,writes=0;
+ const fixture=continuityRunnerFixture(t,[continuityJob('CONFLICT')],{},(sql,sqlite)=>{
+  if(conflict&&sql.startsWith('UPDATE work_tickets SET context_json=?,status=?,updated_at=?')){
+   const row=sqlite.prepare('SELECT context_json FROM work_tickets WHERE id=?').get('ticket-0');
+   const context=JSON.parse(row.context_json);context.ownerEdit=++writes;
+   sqlite.prepare('UPDATE work_tickets SET context_json=? WHERE id=?').run(JSON.stringify(context),'ticket-0');
+  }
+ });
+ const {lease}=await fixture.claim('901');conflict=true;
+ const response=await fixture.send('/runner/result','901',{key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'});
+ const ack=await response.json();
+ assert.equal(ack.ok,true);assert.equal(ack.resultObservations.ticketProjection,'unverified');
+ assert.equal(writes,3,'the existing three conditional attempts remain bounded');
+ assert.equal(fixture.job(0).status,'working');
+ assert.equal(JSON.parse(fixture.sqlite.prepare('SELECT context_json FROM work_tickets WHERE id=?').get('ticket-0').context_json).ownerEdit,3);
+ conflict=false;await fixture.restart();
+ assert.equal(fixture.job(0).status,'blocked');
+ assert.equal(JSON.parse(fixture.sqlite.prepare('SELECT context_json FROM work_tickets WHERE id=?').get('ticket-0').context_json).ownerEdit,3);
+});
+
+test('durable result acknowledgement survives an activity failure without disclosing its error',async t=>{
+ const fixture=continuityRunnerFixture(t,[continuityJob('ACTIVITY')]);
+ const {lease}=await fixture.claim('902');
+ fixture.clock.emit=async()=>{throw Error('private activity storage value')};
+ const response=await fixture.send('/runner/result','902',{key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'});
+ const ack=await response.json();
+ assert.equal(ack.ok,true);assert.equal(ack.resultObservations.activity,'unverified');
+ assert.equal(ack.resultObservations.ticketProjection,undefined);
+ assert.equal(fixture.job(0).status,'blocked');
+ assert.doesNotMatch(JSON.stringify(ack),/private activity/);
+});
+
+test('result acknowledgement never conceals a failed canonical receipt transaction or a replaced fence',async t=>{
+ const fixture=continuityRunnerFixture(t,[continuityJob('FENCE')]);
+ const {lease}=await fixture.claim('903'),body={key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'};
+ const original=structuredClone(fixture.memory.get(lease.key));
+ fixture.clock.ctx.storage.transaction=async()=>{throw Error('canonical receipt unavailable')};
+ await assert.rejects(fixture.send('/runner/result','903',body),/canonical receipt unavailable/);
+ assert.deepEqual(fixture.memory.get(lease.key),original);assert.equal(fixture.job(0).status,'working');
+ fixture.memory.set(lease.key,{...original,leaseId:'replacement-fence'});
+ const rejected=await fixture.send('/runner/result','903',body);
+ assert.equal(rejected.status,409);
+ assert.equal((await rejected.json()).error,'writer_lease_rejected');
+ assert.equal(fixture.memory.get(lease.key).leaseId,'replacement-fence');
+});
+
+test('durable result acknowledgement retains the mandatory Quant readback boundary',async t=>{
+ const fixture=continuityRunnerFixture(t,[continuityJob('QUANT')]);
+ const {lease}=await fixture.claim('904'),storage=fixture.clock.ctx.storage,put=storage.put.bind(storage);
+ storage.put=async(key,value)=>{if(key.startsWith('job-quant:'))throw Error('required Quant storage unavailable');return put(key,value)};
+ await assert.rejects(fixture.send('/runner/result','904',{key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'}),/required Quant storage unavailable/);
+ assert.equal(fixture.memory.get(lease.key).status,'blocked','the original signed receipt is preserved');
+ assert.equal(fixture.job(0).status,'working','no unsupported projection or readback claim');
+ await assert.rejects(fixture.send('/runner/quant-receipt','904',{key:lease.key,leaseId:lease.leaseId}),/durable_quant_readback_failed/);
+});
+
+test('durable result acknowledgement reports unavailable optional history after the saved result',async t=>{
+ const fixture=continuityRunnerFixture(t,[continuityJob('HISTORY')]);
+ const {lease}=await fixture.claim('905'),storage=fixture.clock.ctx.storage,put=storage.put.bind(storage);
+ storage.put=async(key,value)=>{if(key==='red-brain-event')throw Error('private history exception');return put(key,value)};
+ const response=await fixture.send('/runner/result','905',{key:lease.key,leaseId:lease.leaseId,status:'blocked',message:'Stopped safely'});
+ const ack=await response.json();assert.equal(ack.ok,true);assert.equal(ack.resultObservations.history,'unverified');
+ assert.equal(fixture.job(0).status,'blocked');assert.doesNotMatch(JSON.stringify(ack),/private history/);
+});
+
 // Inject a D1 acknowledgement failure on either side of the commit boundary.
 // These are synthetic SQLite fixtures, never production ticket or lease writes.
 for(const committed of [false,true]){

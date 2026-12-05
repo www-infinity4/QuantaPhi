@@ -125,7 +125,7 @@
     if(!merged.length)return;
     const added=merged.filter(track=>!before.has(track.url)).length;
     tracks=merged;
-    if(playbackRequested&&selected){
+    if((playbackRequested||audio.getAttribute('src'))&&selected){
       trackIndex=Math.max(0,tracks.findIndex(track=>track.url===selected));
       if(added)newArrivalWaiting=true;
     }else if(added){trackIndex=0;}
@@ -142,6 +142,7 @@
       if(!Array.isArray(json.tracks))throw Error('missing_catalog_tracks');
       let valid=mergeTracks(json.tracks,[]);
       if(!valid.length)throw Error('empty_catalog');
+      applyCatalog(valid,'live');
       if(valid.length<274){
         // A verified additive snapshot fills the gap while GitHub's moving
         // main branch and the edge JSON cache are still propagating.
@@ -171,6 +172,7 @@
     emitRadioState();
   }
   function setTrack() {
+    clearStall();
     audio.src = tracks[trackIndex].url;
     status.textContent = tracks[trackIndex].title+' · '+songCount();
   }
@@ -292,6 +294,44 @@
     window.InfinityRadioQuick = Object.freeze({toggle: toggleRadio, getState: getRadioState});
     emitRadioState();
   }
+
+  // INFINITY_STALL_RECOVERY_V1
+  let stallTimer=null;
+
+  function clearStall(){
+    clearTimeout(stallTimer);
+    stallTimer=null;
+  }
+
+  function recoverStall(){
+    if(stallTimer!==null)return;
+    if(!playbackRequested || !tracks.length)return;
+    const current=generation;
+    const position=audio.currentTime;
+
+    stallTimer=setTimeout(()=>{
+      stallTimer=null;
+
+      if(!playbackRequested ||
+         current!==generation ||
+         audio.ended ||
+         audio.currentTime>position)return;
+
+      console.warn('Infinity Radio: stalled source',trackIndex);
+
+      unavailableSources.add(tracks[trackIndex].url);
+      skippedSinceSuccess++;
+      advance('unavailable');
+    },15000);
+  }
+
+  audio.addEventListener('waiting',recoverStall);
+  audio.addEventListener('stalled',recoverStall);
+  audio.addEventListener('playing',clearStall);
+  audio.addEventListener('ended',clearStall);
+  audio.addEventListener('error',clearStall);
+  audio.addEventListener('pause',clearStall);
+
   play.addEventListener('click', toggleRadio);
   audio.addEventListener('ended',()=>advance('ended'));
   audio.addEventListener('error',() => {

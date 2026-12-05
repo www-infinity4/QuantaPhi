@@ -19,6 +19,20 @@ const humanReplies=()=>({
    return 'GitHub rejected the existing Brain credential while checking its account identity. Recheck the linked GitHub credential.';
   if(result.error==='github_repository_creation_http_403')
    return 'GitHub verified the linked account but denied repository creation. Check that credential’s repository creation permission.';
+  // A stopped direct request may already have written source. Display only
+  // bounded receipts tied to the same owner repository and exact commit.
+  if(result.ok===false&&(result.status==='tool_limit_reached'||result.error==='direct_engineer_tool_limit_reached')){
+   const repository=typeof result.repository==='string'&&/^www-infinity4\/[A-Za-z0-9_.-]{1,80}$/.test(result.repository)?result.repository:'';
+   const receipts=repository&&Array.isArray(result.receipts)?result.receipts.slice(0,8001).filter(r=>r?.ok===true&&r.repository===repository):[];
+   const commits=receipts.filter(r=>r.status==='committed_unverified'&&/^[a-f0-9]{40}$/.test(r.commitSha||'')&&r.url==='https://github.com/'+repository+'/commit/'+r.commitSha);
+   const commit=commits.at(-1);
+   const pr=commit&&receipts.find(r=>r.status==='pull_request_open'&&r.headSha===commit.commitSha&&Number.isSafeInteger(r.number)&&r.number>0&&r.url==='https://github.com/'+repository+'/pull/'+r.number);
+   return 'Bubbles reached its 8,000-step engineering limit. The requested build is unfinished.'+
+    (repository?'\nRepository: '+repository:'')+
+    (commit?'\nRecorded source commit: '+commit.url:'\nNo confirmed source commit in this receipt.')+
+    (pr?'\nRecorded pull request: '+pr.url:'\nNo matching pull request confirmed.')+
+    '\nReview saved work before continuing the same task. Tests, merge and deployment are not verified.';
+  }
   if(result.error||!result.ok)return 'GitHub work blocked or unverified: '+
    String(result.error||result.status||'No execution receipt returned').replace(/[\u0000-\u001f]/g,' ').slice(0,150)+
    '. This is the authenticated Brain result, not a successful build. No commit, tests or deployment is claimed.';
@@ -103,6 +117,9 @@ async function bubblesFetch(url,options={},timeoutMs=15000){
   reject(Error('Bubbles request timed out; server completion is unverified.'));
  },timeoutMs);});
  try{return await Promise.race([deadline,(async()=>{
+  if(typeof AI==='string'&&url===AI&&typeof options.body==='string'&&window.QuantaCloudConnection){
+   try{const body=JSON.parse(options.body);if(!body.image){if(!body.requestId)body.requestId=crypto.randomUUID();const walletToken=await Promise.race([Promise.resolve(window.QuantaCloudConnection.resolveDeviceToken?.()),new Promise(resolve=>setTimeout(resolve,500))]);if(walletToken)options={...options,body:JSON.stringify({...body,walletToken})};}}catch{}
+  }
   const response=await fetch(url,{...options,signal:controller.signal});
   // Browser Response supplies arrayBuffer(). Test transports may implement only json().
   if(typeof response.arrayBuffer!=='function')return response;
@@ -110,6 +127,7 @@ async function bubblesFetch(url,options={},timeoutMs=15000){
   // Headers alone do not complete a request: keep the deadline while reading
   // the body so the caller's json() cannot leave Bubbles waiting forever.
   const bytes=await response.arrayBuffer();
+  if(typeof AI==='string'&&url===AI&&response.ok){try{const data=JSON.parse(new TextDecoder().decode(bytes));if(data.bitVoucher)void window.QuantaCloudConnection?.queueBitVoucher?.(data.bitVoucher);}catch{}}
   return new Response([204,205,304].includes(response.status)?null:bytes,{
    status:response.status,statusText:response.statusText,headers:response.headers
   });
@@ -152,6 +170,13 @@ function startNativeTurn(value,fromVoice,id,evidence=''){
 let nativeGPTAvailable=false,nativeGPTSignInRequested=false,nativeGPTRequest=null;
 const nativeScreenRequests=[];
 const nativeCaptureRequests=[]; // FIFO: Android polls requests; never replace a subsequent stop/start command.
+// Only explicit local diagnostic requests can reach Android's owner-approval dialog.
+function nativeTermuxProbeKind(spoken){
+ const q=String(spoken||'').trim().replace(/^(?:(?:hey[, ]+)?bubbles[, ]+)?(?:please\s+)?/i,'');
+ if(/^(?:check|test|verify)(?:\s+the)?\s+(?:my\s+)?termux[.!?]*$/i.test(q))return 'shell';
+ if(/^(?:(?:test|check|verify)(?:\s+the)?\s+(?:python(?:\s+(?:in|with))?\s+termux|python|termux\s+python)|(?:run|start|try)(?:\s+a)?\s+python\s+(?:test|diagnostic)|(?:does\s+python\s+work|is\s+python\s+(?:working|ready))(?:\s+in\s+termux)?)[.!?]*$/i.test(q))return 'python';
+ return null;
+}
 const nativeTermuxProbeRequests=[]; // Fixed diagnostic only; no arbitrary code to Android.
 let lastNativeTermuxReceipt='';
 let nativeRecordingActive=false,nativeScreenStatus='';
@@ -407,16 +432,21 @@ function isWeatherTownReply(value){
  return /^(?:\d{5}(?:-\d{4})?|[a-z][a-z .’'-]*(?:,? +[a-z][a-z .’'-]*)?)$/i.test(text);
 }
 let currentBitContext=null;
+let currentSubmittedMessage=null;
 async function currentOwnerContext(query){
  currentBitContext=null;
  const empty={related:[],userInstructions:[],capabilities:[],state:'unavailable'};
  if(embedded||!ownerReady||!ownerHeaders)return empty;
  const headers=ownerHeaders,thread=activeThread;
  try{
-  const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:[],query,sessionId:thread,bitContext:true})},1300);
+  const submitted=typeof keepChat!=='undefined'&&keepChat?{id:crypto.randomUUID(),role:'user',text:String(query).slice(0,6000),at:Date.now(),sessionId:thread}:null;
+  currentSubmittedMessage=submitted;
+  let walletToken;
+  try{if(submitted)walletToken=await Promise.race([Promise.resolve(window.QuantaCloudConnection?.resolveDeviceToken?.()),new Promise(resolve=>setTimeout(resolve,500))]);}catch{}
+  const response=await bubblesFetch(BRAIN+'/owner/conversation',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({messages:submitted?[submitted]:[],submittedMessageId:submitted?.id,query,sessionId:thread,bitContext:!!submitted,...(walletToken?{walletToken}:{})})},6500);
   const result=await response.json();
   if(!response.ok||!result.ok||ownerHeaders!==headers||activeThread!==thread||!ownerReady)return empty;
-  currentBitContext=result.bitContext?.sessionId===thread?result.bitContext:null;
+  if(submitted&&currentSubmittedMessage?.id===submitted.id)currentBitContext=result.bitContext?.sessionId===thread?result.bitContext:null;
   return {related:Array.isArray(result.related)?result.related:[],userInstructions:Array.isArray(result.userInstructions)?result.userInstructions:[],capabilities:Array.isArray(result.capabilities)?result.capabilities:[],state:'retrieved'};
  }catch{return empty}
 }
@@ -468,7 +498,10 @@ function saveThread(){
  return save(THREAD_INDEX,threadIndex.slice(0,150));
 }
 function persistChat(){
- for(const m of messages){if(!m.id)m.id=crypto.randomUUID();if(!m.at)m.at=Date.now();m.sessionId=activeThread;}
+ for(const m of messages){
+  if(!m.id&&m.role==='user'&&currentSubmittedMessage?.sessionId===activeThread&&m.text===currentSubmittedMessage.text&&!currentSubmittedMessage.claimed){m.id=currentSubmittedMessage.id;m.at=currentSubmittedMessage.at;currentSubmittedMessage.claimed=true;}
+  if(!m.id)m.id=crypto.randomUUID();if(!m.at)m.at=Date.now();m.sessionId=activeThread;
+ }
  if(!embedded&&keepChat){
   for(const m of messages)if(!memoryAck.has(m.id))
    memoryPending.set(m.id,{id:m.id,at:m.at,role:m.role,text:m.text.slice(0,6000),sessionId:m.sessionId});
@@ -2710,11 +2743,12 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  }
  // Keep the existing Bubbles chat. A typed command on Android requests a
  // native confirmation dialog, not a second chat or remote Linux sandbox.
- if(nativeOverlay && /^(?:bubbles[, ]+)?(?:please\s+)?(?:(?:test|check|verify)(?:\s+the)?\s+(?:python(?:\s+(?:in|with))?\s+termux|python|termux(?:\s+python)?)|(?:run|start|try)(?:\s+a)?\s+python\s+(?:test|diagnostic)|(?:does\s+python\s+work|is\s+python\s+(?:working|ready))(?:\s+in\s+termux)?)[.!?]*$/i.test(spoken)){
+ const kind=nativeOverlay?nativeTermuxProbeKind(spoken):null;
+ if(kind){
   display(spoken,'you');clearSentComposer();
   messages.push({role:'user',text:spoken});
-  nativeTermuxProbeRequests.push({action:'probe'});
-  const answer='Python diagnostic requested on this phone. Approve the Android prompt; execution is not confirmed yet.';
+  nativeTermuxProbeRequests.push({action:'probe',kind});
+  const answer='Termux '+(kind==='shell'?'shell check':'Python test')+' requested on this phone. Approve the Android prompt; execution is not confirmed yet.';
   display(answer,'ai');messages.push({role:'assistant',text:answer});persistChat();
   if(fromVoice)nativeSpeechReply=answer;
   return;
@@ -4004,7 +4038,7 @@ async function directGithubOperation(operation,{quiet=false,showIteration=!quiet
  let result;
  try{
   const response=await bubblesFetch(BRAIN+'/work/github',{method:'POST',headers:{...headers,'Content-Type':'application/json'},
-   body:JSON.stringify({...operation,requestId,sessionId:receiptThread,...(typeof currentBitContext!=='undefined'&&currentBitContext?.sessionId===receiptThread?{bitContext:currentBitContext}:{})})},18000);
+   body:JSON.stringify({...operation,requestId,sessionId:receiptThread,...(typeof currentBitContext!=='undefined'&&currentBitContext?.sessionId===receiptThread?{bitContext:currentBitContext,submittedMessageId:typeof currentSubmittedMessage!=='undefined'?currentSubmittedMessage?.id:undefined}:{})})},18000);
   result=await response.json();
   if(showIteration&&typeof publishSavedGithubIterations==='function')publishSavedGithubIterations(result,receiptThread);
   if(!response.ok){
@@ -4896,18 +4930,19 @@ window.QuantaBubbles={
  syncNativeTermuxProbe:(receipt)=>{
   if(!nativeOverlay||!receipt||typeof receipt!=='object'||!receipt.state)return false;
   const state=String(receipt.state);
-  const key=String(receipt.id||0)+'|'+state+'|'+String(receipt.at||0);
+   const kind=receipt.kind==='shell'?'shell':'python';
+  const key=String(receipt.id||0)+'|'+kind+'|'+state+'|'+String(receipt.at||0);
   if(key===lastNativeTermuxReceipt)return true;
   lastNativeTermuxReceipt=key;
   const detail=String(receipt.detail||'').slice(0,1700);
-  const answer='Termux Python test — '+state.replaceAll('_',' ')+'. '+detail;
+  const answer='Termux '+(kind==='shell'?'shell check':'Python test')+' — '+state.replaceAll('_',' ')+'. '+detail;
   display(answer,'ai');messages.push({role:'assistant',text:answer});
   messages=messages.slice(-400);persistChat();
   if(state!=='queued'&&state!=='requested'){
    // Chat retains exit/error receipts, but speech is ordinary English.
    // Never read raw shell diagnostics, tokens or internal numbers aloud.
    const spoken=state==='passed'
-    ? 'Python works in Termux. Its temporary test files were cleaned up.'
+    ? (kind==='shell'?'The Termux shell check passed. Python was not required.':'Python works in Termux. Its temporary test files were cleaned up.')
     : state==='setup_required' ? 'Termux needs one-time external command permission before Bubbles can use it.'
     : state==='storage_low' ? 'Your phone needs more free storage before this Python test can run.'
     : state==='python_missing' ? 'Python is not available inside Termux yet.'

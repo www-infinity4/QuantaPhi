@@ -2,9 +2,10 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import vm from 'node:vm';
+import {executeConsentStatement} from '../workers/bubbles-cloud-browser/signed-assist-statements.mjs';
 const source=readFileSync('workers/bubbles-cloud-browser/consent.mjs','utf8');
-const transformed=source.replace("import {DurableObject} from 'cloudflare:workers';",'').replace('export class BrowserConsentStore','class BrowserConsentStore')+'\nthis.BrowserConsentStore=BrowserConsentStore;';
-const context={DurableObject:class{},Date:{now:()=>1000000},console};
+const transformed=source.replace(/^import .*;$/gm,'').replace('export class BrowserConsentStore','class BrowserConsentStore')+'\nthis.BrowserConsentStore=BrowserConsentStore;';
+const context={DurableObject:class{},executeConsentStatement,Date:{now:()=>1000000},console};
 vm.runInNewContext(transformed,context);
 function instance(){
  const records=new Map();

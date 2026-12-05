@@ -1,4 +1,6 @@
 import './bubbles-signed-storage-composition.test.mjs';
+import './bubbles-consent-storage.test.mjs';
+import './bubbles-transport-diagnostics.test.mjs';
 import './bubbles-assist-insert-failure.test.mjs';
 import './bubbles-signed-storage-canary.test.mjs';
 import test from 'node:test';

@@ -1,4 +1,5 @@
-// One opt-in signed PUBLIC conversation canary. Default remains the original
+import {validateConsentStatement} from './signed-assist-statements.mjs';
+// Opt-in signed PUBLIC conversation storage. Default remains the original
 // D1 binding. Never fail over an existing turn, export private state or retry
 // an ambiguous mutation. Activate only after reviewed original-run drain.
 const table='bubbles_chatgpt_bridge';
@@ -12,10 +13,13 @@ const fail=code=>{throw Error(code)};
 export function selectSignedAssistDb(env,claims,fetcher=fetch){
  const run=String(claims?.run_id??'');
  if(!/^\d{1,24}$/.test(run))fail('signed_storage_configuration_invalid');
- const selected=env.SIGNED_ASSIST_CANARY_RUN===run;
+ const native=env.SIGNED_ASSIST_STORAGE==='consent-sqlite-v1';
+ if(env.SIGNED_ASSIST_STORAGE&&!['original','consent-sqlite-v1'].includes(env.SIGNED_ASSIST_STORAGE))fail('signed_storage_configuration_invalid');
+ if(native&&env.SIGNED_ASSIST_CANARY_RUN)fail('signed_storage_configuration_invalid');
+ const selected=native||env.SIGNED_ASSIST_CANARY_RUN===run;
  const account=env.SIGNED_ASSIST_CANARY_ACCOUNT,db=env.SIGNED_ASSIST_CANARY_DATABASE,token=env.SIGNED_ASSIST_CANARY_TOKEN;
- if(selected&&(!/^([a-f0-9]{32})$/.test(account||'')||!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(db||'')||typeof token!=='string'||!/^[A-Za-z0-9._-]{1,512}$/.test(token)))fail('signed_storage_configuration_invalid');
- const authority=selected?`canary:${account}/${db}`:'original';
+ if(selected&&!native&&(!/^([a-f0-9]{32})$/.test(account||'')||!/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(db||'')||typeof token!=='string'||!/^[A-Za-z0-9._-]{1,512}$/.test(token)))fail('signed_storage_configuration_invalid');
+ const authority=native?'consent-sqlite-v1':selected?`canary:${account}/${db}`:'original';
  async function verifyAssignment(){
   try{
    const store=env.CONSENT.get(env.CONSENT.idFromName('single-verified-bubbles-owner-v1'));
@@ -28,8 +32,21 @@ export function selectSignedAssistDb(env,claims,fetcher=fetch){
     }else if(assigned!==authority)fail('signed_storage_assignment_conflict');
    }
    if(await store.assignSignedAssistStorage(run,authority)!==authority)fail('signed_storage_unavailable');
-  }catch{fail('signed_storage_unavailable');}
+ }catch{fail('signed_storage_unavailable');}
  }
+ if(native)return {prepare(sql){return {bind(...params){return {
+  async first(){
+   if(sql===readStatus&&params.length===1&&params[0]===`chatgpt_browser_${run}`){
+    await verifyAssignment();return env.BRIDGE_DB.prepare(sql).bind(params[0]).first();
+   }
+   validateConsentStatement(run,sql,params,'first');await verifyAssignment();
+   return env.CONSENT.get(env.CONSENT.idFromName('single-verified-bubbles-owner-v1')).signedAssistQuery(run,sql,params,'first');
+  },
+  async run(){
+   validateConsentStatement(run,sql,params,'run');await verifyAssignment();
+   return env.CONSENT.get(env.CONSENT.idFromName('single-verified-bubbles-owner-v1')).signedAssistQuery(run,sql,params,'run');
+  }
+ }}}}};
  if(!selected)return {prepare(sql){return {bind(...params){return {
   async first(){await verifyAssignment();return env.BRIDGE_DB.prepare(sql).bind(...params).first();},
   async run(){await verifyAssignment();return env.BRIDGE_DB.prepare(sql).bind(...params).run();}

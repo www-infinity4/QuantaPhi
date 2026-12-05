@@ -1,4 +1,5 @@
 import {DurableObject} from 'cloudflare:workers';
+import {executeConsentStatement} from './signed-assist-statements.mjs';
 // Owner-controlled permission for browser automation; no credentials are created.
 // Every automation call must still pass the existing Robot Brain owner verifier.
 const FIVE_DAYS_MS=5*24*60*60*1000;
@@ -8,13 +9,26 @@ export class BrowserConsentStore extends DurableObject {
   return (await this.ctx.storage.get('signed-assist-storage:'+run))??null;
  }
  async assignSignedAssistStorage(run,authority){
-  if(!/^\d{1,24}$/.test(run)||!(/^(original|canary:[a-f0-9]{32}\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12})$/.test(authority)))throw Error('signed_storage_assignment_invalid');
+  if(!/^\d{1,24}$/.test(run)||!(/^(original|consent-sqlite-v1|canary:[a-f0-9]{32}\/[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12})$/.test(authority)))throw Error('signed_storage_assignment_invalid');
   return this.ctx.storage.transaction(async txn=>{
    const key='signed-assist-storage:'+run;
    const assigned=await txn.get(key);
    if(assigned===undefined){await txn.put(key,authority);return authority;}
    if(assigned!==authority)throw Error('signed_storage_assignment_conflict');
    return assigned;
+  });
+ }
+ async signedAssistQuery(run,sql,params,method){
+  if(!/^\d{1,24}$/.test(run))throw Error('signed_storage_operation_denied');
+  // Durable Object storage transaction; never D1.transaction(callback).
+  // Consent, permanent assignment and the SQL statement commit together.
+  return this.ctx.storage.transaction(async txn=>{
+   const [chat,browser,assigned]=await Promise.all([
+    txn.get('owner-chatgpt-bridge-consent'),txn.get('owner-browser-consent'),txn.get('signed-assist-storage:'+run)]);
+   const now=Date.now();
+   if(chat?.enabled!==true||!(chat.expiresAt>now)||browser?.enabled!==true||!(browser.expiresAt>now))throw Error('consent_revoked');
+   if(assigned!=='consent-sqlite-v1')throw Error('signed_storage_assignment_conflict');
+   return executeConsentStatement(this.ctx.storage,run,sql,params,method);
   });
  }
  async consumerHeartbeat(state){
