@@ -94,23 +94,54 @@ export async function deliverBitCredit(env,iteration){
    body:JSON.stringify(iteration.credit),signal:AbortSignal.timeout(10000)});
   const proof=await r.json();
   if(!r.ok||!proof.ok||proof.asset!=='BUBBLE_BIT'||proof.receiptId!==iteration.receipt.id||proof.creditId!==iteration.receipt.id||proof.amount!==1)return pending;
-  return {status:'credited',asset:'BUBBLE_BIT',receiptId:proof.receiptId,creditId:proof.creditId,amount:1};
+  return {status:'credited',asset:'BUBBLE_BIT',receiptId:proof.receiptId,creditId:proof.creditId,amount:1,
+   ...(iteration.credit.tool==='github.commit'&&
+    (proof.gitsPending===true||
+     proof.gits?.ok!==true||
+     proof.gits?.asset!=='GITS')
+    ?{gitsPending:true}:{})};
  }catch{return pending}
 }
 
 // Per-receipt queue entries avoid a read/modify/write index race. The alarm
 // retries only saved credits, with a cooldown; it never reruns the source tool.
+// Preserve the strongest matching confirmation atomically.
+export async function retainBitProof(storage,id,candidate,fallback){
+ const key='bit-credit-proof:'+id;
+ const rank=p=>p?.status==='credited'&&
+  p.receiptId===id&&p.creditId===id&&p.amount===1
+  ?(p.gitsPending===true?1:2):0;
+ return storage.transaction(async tx=>{
+  const prior=await tx.get(key);
+  let best=prior;
+  for(const next of [fallback,candidate]){
+   if(rank(next)>rank(best))best=next;
+  }
+  if(rank(best)>0){
+   await tx.put(key,best);
+   return best;
+  }
+  return candidate;
+ });
+}
+
 export async function retryBitCredits(storage,env){
  if(env.BUBBLE_BITS_ENABLED!=='1')return;
  const queued=await storage.list({prefix:'bit-credit-retry:',limit:3});
  for(const [queueKey,next] of queued){
   if(next.retryAfter>Date.now())continue;
   const record=await storage.get(next.recordKey),item=record?.receipts?.find(x=>x.receipt?.id===next.receiptId);
-  if(!item?.bitCredit||item.bit?.status==='credited'){await storage.delete(queueKey);continue;}
-  const proof=await storage.get('bit-credit-proof:'+next.receiptId)||await deliverBitCredit(env,{receipt:item.receipt,credit:item.bitCredit});
-  if(proof.status==='credited'){
+  if(!item?.bitCredit||(item.bit?.status==='credited'&&item.bit.gitsPending!==true)){await storage.delete(queueKey);continue;}
+  const proofKey='bit-credit-proof:'+next.receiptId;
+  const cached=await storage.get(proofKey);
+  const complete=cached?.status==='credited'&&
+      cached.gitsPending!==true;
+  let proof=complete?cached:await deliverBitCredit(
+      env,{receipt:item.receipt,credit:item.bitCredit});
+  proof=await retainBitProof(
+   storage,next.receiptId,proof,item.bit);
+  if(proof.status==='credited'&&proof.gitsPending!==true){
    // A per-receipt proof cannot overwrite source steps appended concurrently.
-   await storage.put('bit-credit-proof:'+next.receiptId,proof);
    await storage.delete(queueKey);
   }else{
    // Rotate the key behind other queued receipts, so one failing destination

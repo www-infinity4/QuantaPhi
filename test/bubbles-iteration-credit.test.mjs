@@ -104,6 +104,7 @@ test('alarm retries retain pending work on an outage and save a per-receipt proo
  const recordKey='direct-github:'+requestId;
  await s.put(recordKey,{receipts:[{receipt:iteration.receipt,bit:iteration.bit,bitCredit:iteration.credit}]});
  await s.put('bit-credit-retry:0000000000000000:'+iteration.receipt.id,{recordKey,receiptId:iteration.receipt.id,retryAfter:0});
+ s.transaction=async callback=>callback(s);
  s.list=async({prefix,limit})=>new Map([...s.data].filter(([key])=>key.startsWith(prefix)).sort().slice(0,limit));
  await retryBitCredits(s,env);
  const queued=[...s.data].find(([key])=>key.startsWith('bit-credit-retry:'));
