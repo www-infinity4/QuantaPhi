@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-05T18:32:25.898270Z",
+  "checked_at": "2026-12-05T19:03:20.416709Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -515,18 +515,6 @@
       "published_at": "2026-11-05T19:36:19Z",
       "source_url": "https://www.youtube.com/watch?v=HIqwJ7kvNUo",
       "poster": "https://i.ytimg.com/vi/HIqwJ7kvNUo/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "CkLO19tB9Ys",
-      "title": "The 12 Dates of Christmas",
-      "video_id": "CkLO19tB9Ys",
-      "video_title": "The 12 Dates of Christmas Trailer #1 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-05T18:48:43Z",
-      "source_url": "https://www.youtube.com/watch?v=CkLO19tB9Ys",
-      "poster": "https://i.ytimg.com/vi/CkLO19tB9Ys/hqdefault.jpg",
       "google_trending": false
     }
   ]
