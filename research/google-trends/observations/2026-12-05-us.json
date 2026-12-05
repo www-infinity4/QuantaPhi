@@ -3,12 +3,187 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T07:31:00.878886Z",
+  "checked_at": "2026-12-05T08:01:18.003969Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "brock purdy 49ers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T07:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
+        "https://www.nfl.com/news/brock-purdy-not-traveling-with-49ers-questionable-to-play-sunday-vs-giants",
+        "https://www.49ers.com/news/brock-purdy-set-to-return-deebo-samuel-sr-out-vs-giants-practice-report-sfvsnyg"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqCZbDKQx5M7OHrkK4lVheLaAhjm2isvn7GRbYR-OjdQA8v_3bvjUe18mSRRU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
+          "title": "49ers QB Purdy (ankle) 'good to go' vs. Giants, says Shanahan",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqCZbDKQx5M7OHrkK4lVheLaAhjm2isvn7GRbYR-OjdQA8v_3bvjUe18mSRRU"
+        },
+        {
+          "url": "https://www.nfl.com/news/brock-purdy-not-traveling-with-49ers-questionable-to-play-sunday-vs-giants",
+          "title": "QB Brock Purdy (personal) not traveling with 49ers, questionable to play Sunday vs Giants",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkgcC0xjUsUZmYCadQ8IaGhQyJzi7SAgcrHSGz_na0K555_5Gd8EChelIqd2A"
+        },
+        {
+          "url": "https://www.49ers.com/news/brock-purdy-set-to-return-deebo-samuel-sr-out-vs-giants-practice-report-sfvsnyg",
+          "title": "Brock Purdy Set to Return, Deebo Samuel Sr. OUT vs. Giants | Practice Report #SFvsNYG",
+          "publisher": "San Francisco 49ers",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQAhbTfnQX2w7l23BSSwQ6wIMc60WrP2nsH6ZGZxZIeXwxff91uR489l9arpI"
+        }
+      ]
+    },
+    {
+      "query": "severe weather forecast",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T07:30:00Z",
+      "related_news_urls": [
+        "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+        "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
+        "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50",
+      "image_credit": "FOX 4 News Dallas-Fort Worth",
+      "news": [
+        {
+          "url": "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
+          "title": "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail",
+          "publisher": "FOX 4 News Dallas-Fort Worth",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50"
+        },
+        {
+          "url": "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
+          "title": "Severe storms and heavy rain Saturday",
+          "publisher": "KOKH",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEv_QRdkG-NVtNQBQ9pROq9_iPuBRas8yre-5VwqaukTCYcqj8T2NMOLBybL4"
+        },
+        {
+          "url": "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400",
+          "title": "DFW Forecast: Severe thunderstorms possible Saturday",
+          "publisher": "WFAA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Bul9m9KCXoi0lCsWn4Vc2DjwPQjZFKT1871ulg75vCmeOrZ1OoNiPaOy_1s"
+        }
+      ]
+    },
+    {
+      "query": "mega millions jackpot",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T07:30:00Z",
+      "related_news_urls": [
+        "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-700-million-jackpot-tuesday-december-1-ohio-lottery-winners/95-ee60843b-1dc4-416a-acff-153f0a1f84b5",
+        "https://www.almanacnews.com/news/2026/12/02/7m-lottery-ticket-sold-at-menlo-park-gas-station/",
+        "https://www.yahoo.com/news/us/articles/mega-millions-numbers-lucky-winner-041310869.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mZdNw6_9yuXwKL357bdgmA1SkVSbUjGd-XtnjObq_5IrxhATZg43bGGIC-I",
+      "image_credit": "WKYC",
+      "news": [
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-700-million-jackpot-tuesday-december-1-ohio-lottery-winners/95-ee60843b-1dc4-416a-acff-153f0a1f84b5",
+          "title": "Winning Mega Millions numbers for the $700 million jackpot on Tuesday, Dec. 1, 2026: See all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mZdNw6_9yuXwKL357bdgmA1SkVSbUjGd-XtnjObq_5IrxhATZg43bGGIC-I"
+        },
+        {
+          "url": "https://www.almanacnews.com/news/2026/12/02/7m-lottery-ticket-sold-at-menlo-park-gas-station/",
+          "title": "$7M lottery ticket sold at Menlo Park gas station",
+          "publisher": "The Almanac",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGzDOFpu3njSNASVP9ctgnNQnVOmBSk7a4ZNEMfciISfI3ZKZEVCJ0qr_53u0"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/mega-millions-numbers-lucky-winner-041310869.html",
+          "title": "Mega Millions numbers: Are you the lucky winner of Friday’s $734 million jackpot?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBidb9LBh_QHlx7nW9Ppl9LZpIzgktVLVSaZwoo7qjGhyWp2pTlQnDj6a_q5Y"
+        }
+      ]
+    },
+    {
+      "query": "real estate market",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T07:30:00Z",
+      "related_news_urls": [
+        "https://www.foxbusiness.com/economy/home-prices-expected-fall-11-major-markets-next-year",
+        "https://www.azfamily.com/2026/12/04/will-phoenix-homes-get-more-affordable-2027-heres-what-zillow-says/",
+        "https://www.realtor.com/research/2027-national-housing-forecast/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCMhYXF9fILIDOxWGzQ0UT7_GL5LsNyZJAxnIO1x48qIGsBLncXygpsMQ89h4",
+      "image_credit": "Fox Business",
+      "news": [
+        {
+          "url": "https://www.foxbusiness.com/economy/home-prices-expected-fall-11-major-markets-next-year",
+          "title": "Home prices are expected to fall in 11 major markets next year",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCMhYXF9fILIDOxWGzQ0UT7_GL5LsNyZJAxnIO1x48qIGsBLncXygpsMQ89h4"
+        },
+        {
+          "url": "https://www.azfamily.com/2026/12/04/will-phoenix-homes-get-more-affordable-2027-heres-what-zillow-says/",
+          "title": "Will Phoenix homes get more affordable in 2027? Here’s what Zillow says",
+          "publisher": "AZ Family",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW4d1---S_5is7r7RmYuu8kEP4C0TtH8rSp0UzDiCfTo7V6qvE5_ozAHf6z10"
+        },
+        {
+          "url": "https://www.realtor.com/research/2027-national-housing-forecast/",
+          "title": "Realtor.com 2027 Housing Forecast",
+          "publisher": "Realtor.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPRZFBGHEDeQoAC8twJYxUuSJ5RuK0hXu3_E1STE7n-LO2ibS6nQfke01cXvk"
+        }
+      ]
+    },
+    {
+      "query": "avengers endgame",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T07:20:00Z",
+      "related_news_urls": [
+        "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel",
+        "https://www.yahoo.com/entertainment/movies/articles/joe-russo-says-only-two-095248248.html",
+        "https://www.syfy.com/syfy-wire/exploring-biggest-avengers-doomsday-fan-theories"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvx08_x9GCQeiYFhy93gFQulZvhhK7tVQ6ULNCStVacziaRx1U1g3EsgOIyLc",
+      "image_credit": "The Ringer",
+      "news": [
+        {
+          "url": "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel",
+          "title": "The Real ‘Avengers: Doomsday’ Watch Guide",
+          "publisher": "The Ringer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvx08_x9GCQeiYFhy93gFQulZvhhK7tVQ6ULNCStVacziaRx1U1g3EsgOIyLc"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/joe-russo-says-only-two-095248248.html",
+          "title": "Joe Russo says there are only two MCU projects you actually need to see before Avengers: Doomsday",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ8Rfsrl0wZ4Bq_gJjZI0GyJvFAs0GphjIzgBM_tKbWgYqIt_FeT-5vztGX9U"
+        },
+        {
+          "url": "https://www.syfy.com/syfy-wire/exploring-biggest-avengers-doomsday-fan-theories",
+          "title": "Avengers: Doomsday's Wildest Fan Theories, From Doctor Doom's True Identity to Who Really Survives",
+          "publisher": "SYFY",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR80n3BjBfavAVfu_WRXAP8IiMLB2X2RjKhP1liraoHjDNYYrmFL1JFlHDwHes"
+        }
+      ]
+    },
+    {
       "query": "abdul hussein",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-05T07:10:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/mma/articles/abdul-hussein-vs-hecher-sosa-162326231.html",
@@ -46,68 +221,33 @@
       "approx_searches": "100+",
       "published_at": "2026-12-05T07:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/bruno-silva-vs-jafel-filho-162035291.html",
-        "https://www.thestatszone.com/ufc-fight-night-bruno-gustavo-da-silva-vs-jafel-filho-preview-prediction-244797",
-        "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-bruno-silva-jafel-filho-predictions-odds-bm05/"
+        "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-bruno-silva-jafel-filho-predictions-odds-bm05/",
+        "https://www.essentiallysports.com/ufc-mma-news-ufc-fighter-reveals-family-tragedy-that-led-him-to-america-from-brazil/",
+        "https://cwibc.co.id/en/filho-silva-ufc-saudi-arabia"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfzshgjU6dmN2yZYZo7DMrjCWkRBX_4qpCgz1mtuXUXlUfTcxlqqXPb1cm_HM",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZZSgE8YU55pawmUUXIHtu7r34hIHJoJ6PNXLcZ3GmzA2CWyH-wE5FBOxFl30",
+      "image_credit": "sports.betmgm.com",
       "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/bruno-silva-vs-jafel-filho-162035291.html",
-          "title": "Bruno Silva vs. Jafel Filho prediction, odds, pick for UFC Saudi Arabia",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfzshgjU6dmN2yZYZo7DMrjCWkRBX_4qpCgz1mtuXUXlUfTcxlqqXPb1cm_HM"
-        },
-        {
-          "url": "https://www.thestatszone.com/ufc-fight-night-bruno-gustavo-da-silva-vs-jafel-filho-preview-prediction-244797",
-          "title": "UFC Fight Night: Bruno Gustavo da Silva vs Jafel Filho Preview & Prediction",
-          "publisher": "The Stats Zone",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIRH4w19J6WJguIXBHdjkRlEAF87sk1IBBaLgkbe41fO6L-keHbzN94DBbonI"
-        },
         {
           "url": "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-bruno-silva-jafel-filho-predictions-odds-bm05/",
           "title": "UFC Saudi Arabia: Bruno Silva vs. Jafel Filho Predictions & Odds",
           "publisher": "sports.betmgm.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZZSgE8YU55pawmUUXIHtu7r34hIHJoJ6PNXLcZ3GmzA2CWyH-wE5FBOxFl30"
-        }
-      ]
-    },
-    {
-      "query": "theo james",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T07:00:00Z",
-      "related_news_urls": [
-        "https://www.unhcr.org/news/announcements/theo-james-dedicates-nobel-laureates-peace-summit-award-front-line-humanitarians",
-        "https://www.repubblica.it/en/news/2026/12/04/news/theo_james_s_speech_cutting_aid_to_refugees_is_a_moral_failure-425772655/",
-        "https://www.goshennews.com/news/national_news/italy-theo-james-award/image_b8c0a2a4-f122-54b2-9996-52a8792cfe16.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS4ao9ip1EIcm4Eh4e9mh7qp6Q0rpEwl_8CxgYIE9xInsdmFcf9FOGUbymLQI",
-      "image_credit": "UNHCR - The UN Refugee Agency",
-      "news": [
-        {
-          "url": "https://www.unhcr.org/news/announcements/theo-james-dedicates-nobel-laureates-peace-summit-award-front-line-humanitarians",
-          "title": "Theo James dedicates Nobel Laureates Peace Summit Award to front-line humanitarians",
-          "publisher": "UNHCR - The UN Refugee Agency",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS4ao9ip1EIcm4Eh4e9mh7qp6Q0rpEwl_8CxgYIE9xInsdmFcf9FOGUbymLQI"
         },
         {
-          "url": "https://www.repubblica.it/en/news/2026/12/04/news/theo_james_s_speech_cutting_aid_to_refugees_is_a_moral_failure-425772655/",
-          "title": "Theo James’s speech: “Cutting aid to refugees is a moral failure”",
-          "publisher": "la Repubblica",
+          "url": "https://www.essentiallysports.com/ufc-mma-news-ufc-fighter-reveals-family-tragedy-that-led-him-to-america-from-brazil/",
+          "title": "UFC Fighter Reveals Family Tragedy That Led Him to America From Brazil",
+          "publisher": "EssentiallySports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjvhydKi5gBgcWH4wnDYZQhu072ozL-IzgyGFPzfqFYsPo-LISbkkVh2U4SuY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTddSLUajJdN_Eumqqf7CKQobOX2-_YGyf1ze27pNuEzQUzZp5Fxoe6U1BO_ik"
         },
         {
-          "url": "https://www.goshennews.com/news/national_news/italy-theo-james-award/image_b8c0a2a4-f122-54b2-9996-52a8792cfe16.html",
-          "title": "Italy Theo James Award",
-          "publisher": "Goshen News",
+          "url": "https://cwibc.co.id/en/filho-silva-ufc-saudi-arabia",
+          "title": "Jafel Filho Targets Bruno Silva in UFC Saudi Arabia Flyweight Bout",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ16QEvNu_YzTRIXF_2IZ-hLfS5DHsKzG_uxY9fc5vbSqzgzq7Cnug6MsTcLOI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU_BxxR12B9m-mw589usNNVOgy4u8wrqo2ytrvQ0Mir2S2rUYcA_z4zscFuf8"
         }
       ]
     },
@@ -116,103 +256,68 @@
       "approx_searches": "100+",
       "published_at": "2026-12-05T07:00:00Z",
       "related_news_urls": [
-        "https://esportsadvocate.net/2026/12/cloud9-quits-valorant-open-circuit/",
-        "https://rg.org/news/esports/shopify-rebellion-black-beat-cloud9-vct-americas-kickoff-na-qualifier",
-        "https://pley.gg/valorant/cloud9-knocked-out-of-vct-americas-kickoff-qualifier/"
+        "https://www.hellokpop.com/news/korea-on-the-global-stage-the-1893-and-1900-worlds-fairs-exhibition-opens-at-national-palace-museum-of-korea/",
+        "https://en.fnnews.com/news/202612042010598051",
+        "https://www.newsworks.co.kr/en/articleView.html?idxno=905643"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRojR5klc80MJYG4Wvrc6zlBb6095cWlOKKko7WE0w8_iIQ5b2Cpj39p57H148",
-      "image_credit": "The Esports Advocate",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9M4FNkN8AaQMSMEF-uC3xRxGqp2UHRBwxCGPG-aMcnxJsjoyDWnZKVP4I02g",
+      "image_credit": "hellokpop",
       "news": [
         {
-          "url": "https://esportsadvocate.net/2026/12/cloud9-quits-valorant-open-circuit/",
-          "title": "Cloud9 Quits VALORANT Seven Weeks After Saying \"We Are Not Leaving\"",
-          "publisher": "The Esports Advocate",
+          "url": "https://www.hellokpop.com/news/korea-on-the-global-stage-the-1893-and-1900-worlds-fairs-exhibition-opens-at-national-palace-museum-of-korea/",
+          "title": "\"Korea on the Global Stage: The 1893 and 1900 World’s Fairs\" Exhibition Opens at National Palace Museum of Korea",
+          "publisher": "hellokpop",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRojR5klc80MJYG4Wvrc6zlBb6095cWlOKKko7WE0w8_iIQ5b2Cpj39p57H148"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9M4FNkN8AaQMSMEF-uC3xRxGqp2UHRBwxCGPG-aMcnxJsjoyDWnZKVP4I02g"
         },
         {
-          "url": "https://rg.org/news/esports/shopify-rebellion-black-beat-cloud9-vct-americas-kickoff-na-qualifier",
-          "title": "Shopify Rebellion Black Sweep Cloud9 2-0 in VCT NA Qualifier",
-          "publisher": "RG.org",
+          "url": "https://en.fnnews.com/news/202612042010598051",
+          "title": "Joseon Goes to Chicago, the Korean Empire Stands in Paris... Palace Museum's 'Universal Exposition' [fn Art Snap]",
+          "publisher": "파이낸셜뉴스",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaBSq2mZm_60OJ6FPOmYlbos4jbBfdH55ni8Zbp-r_0UB9glkpt62mZrBZwq8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMBqAwiJw-_QSa66qgdaWmdMuwhvdb5Lwl5ANj-JSrnoHpLkpZof0kObTH9yE"
         },
         {
-          "url": "https://pley.gg/valorant/cloud9-knocked-out-of-vct-americas-kickoff-qualifier/",
-          "title": "Cloud9 knocked out of VCT Americas Kickoff qualifier",
-          "publisher": "Pley.gg",
+          "url": "https://www.newsworks.co.kr/en/articleView.html?idxno=905643",
+          "title": "Riot reveals 5-point chair device supported by conservation treatment…Exhibited at the 1893 Chicago World's Fair",
+          "publisher": "뉴스웍스",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz0dxMcp3w-nMNykKgpcPxb8quH7ZCqkeZuCAbDgCrQhkMaKOvO3c1uGVK71c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMSBp8Yn2uP4BMop0VjPF8LXzQ7qAmO-rqzyUr3yDV_GMT2p-ej-C3EBRsBaQ"
         }
       ]
     },
     {
-      "query": "wow forever hotfixes",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-05T06:50:00Z",
+      "query": "theo james",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T07:00:00Z",
       "related_news_urls": [
-        "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot",
-        "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-        "https://www.tweaktown.com/news/115110/new-wow-forever-class-tuning-revealed-by-blizzard-rogues-shadow-priests-and-shamans-buffed/index.html"
+        "https://www.dezeen.com/2026/11/27/us-space-academy-houston-texas/",
+        "https://www.kjas.com/news/local_news/article_1f570a79-41f4-4310-83a6-ee499d6b0ec7.html",
+        "https://www.washingtonexaminer.com/op-eds/4816604/ted-cruz-james-talarico-us-space-academy-houston/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRb17ox5bK1a5G0Ic9IYVPkEnfDe15UNPGf18WBJs913VOPLa3aC39RFsAyiQg",
-      "image_credit": "IGN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM1xuh8Y0M7FoReYTEGmANJxTSK9iyIRm7oo0Mat5taREItt2cYtgbNjF27B4",
+      "image_credit": "Dezeen",
       "news": [
         {
-          "url": "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot",
-          "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
-          "publisher": "IGN",
+          "url": "https://www.dezeen.com/2026/11/27/us-space-academy-houston-texas/",
+          "title": "Texas reveals proposal for US Space Academy in Houston",
+          "publisher": "Dezeen",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRb17ox5bK1a5G0Ic9IYVPkEnfDe15UNPGf18WBJs913VOPLa3aC39RFsAyiQg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM1xuh8Y0M7FoReYTEGmANJxTSK9iyIRm7oo0Mat5taREItt2cYtgbNjF27B4"
         },
         {
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
-          "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-          "publisher": "PC Gamer",
+          "url": "https://www.kjas.com/news/local_news/article_1f570a79-41f4-4310-83a6-ee499d6b0ec7.html",
+          "title": "JEDCO board earmarks funds for possible future grant writers for a possible local project affiliated with the proposed U.S. Space Academy",
+          "publisher": "KJAS.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQklm-YzFSOcmSjZJJo1VoCKFErHHz_z2hF6c_xiZkBz2x34VMoIovZR69T3ns"
         },
         {
-          "url": "https://www.tweaktown.com/news/115110/new-wow-forever-class-tuning-revealed-by-blizzard-rogues-shadow-priests-and-shamans-buffed/index.html",
-          "title": "New WoW Forever class tuning revealed by Blizzard: Rogues, shadow priests, and shamans buffed",
-          "publisher": "TweakTown",
+          "url": "https://www.washingtonexaminer.com/op-eds/4816604/ted-cruz-james-talarico-us-space-academy-houston/",
+          "title": "The one thing James Talarico and Ted Cruz agree on",
+          "publisher": "Washington Examiner",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHuYhGaq0yAqiIqpIEhj_DgTKDdWLcIrzpBz4YAJm0iXJqNBLCsPTL1J3MWPs"
-        }
-      ]
-    },
-    {
-      "query": "dallas weather forecast",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T06:40:00Z",
-      "related_news_urls": [
-        "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
-        "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
-        "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50",
-      "image_credit": "FOX 4 News Dallas-Fort Worth",
-      "news": [
-        {
-          "url": "https://www.fox4news.com/news/dallas-weather-severe-storms-tornado-dec-4",
-          "title": "Dallas Weather: Severe storms Saturday could bring tornadoes, large hail",
-          "publisher": "FOX 4 News Dallas-Fort Worth",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiYmLxg9VzC81UyYlLKdc8ygNPZCaEnt3MQug4ErdmlqbvvbEge-r6vTP4V50"
-        },
-        {
-          "url": "https://okcfox.com/weather/the-next-weather-maker/severe-storms-and-heavy-rain-saturday",
-          "title": "Severe storms and heavy rain Saturday",
-          "publisher": "KOKH",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEv_QRdkG-NVtNQBQ9pROq9_iPuBRas8yre-5VwqaukTCYcqj8T2NMOLBybL4"
-        },
-        {
-          "url": "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400",
-          "title": "DFW Forecast: Severe thunderstorms possible Saturday",
-          "publisher": "WFAA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6Bul9m9KCXoi0lCsWn4Vc2DjwPQjZFKT1871ulg75vCmeOrZ1OoNiPaOy_1s"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4pIvK7OZn-RylLM5Tq616jAFsMLx_3wyfDzF4pkP_NvdI5ATDND3LOPXD8nY"
         }
       ]
     },
@@ -223,7 +328,7 @@
       "related_news_urls": [
         "https://uk.sports.yahoo.com/news/magomed-tuchalov-vs-ion-cutelaba-030034094.html",
         "https://cwibc.co.id/en/tuchalov-cutelaba-ufc-riyadh",
-        "https://www.docsports.com/free-picks/ufc/2026/magomed-tuchalov-vs-ion-cutelaba-pick-12-05-2026-predictions-ufc-saudi-arabia-odds.html"
+        "https://www.thestatszone.com/ufc-fight-night-magomed-tuchalov-vs-ion-cutelaba-preview-prediction-244811"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBByoGSSBWXGNWWN7wRr69gIb0tfCAcCEHKZe83ii5q16tZNl6jFufYRKqEpU",
       "image_credit": "Yahoo",
@@ -243,116 +348,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIuKe81WVwE4OQguI6h90mXHTyds9RivJap1zXszABVVZt7I-_3zekipdMXz8"
         },
         {
-          "url": "https://www.docsports.com/free-picks/ufc/2026/magomed-tuchalov-vs-ion-cutelaba-pick-12-05-2026-predictions-ufc-saudi-arabia-odds.html",
-          "title": "Magomed Tuchalov vs Ion Cutelaba Pick, 12/05/2026 Predictions UFC Saudi Arabia Odds",
-          "publisher": "Doc's Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpQMONu4wFC2Eo_WxkDQeTHA4E0Brmj3bEdDjvy1fudnwQArQegA9-z6PtrYc"
-        }
-      ]
-    },
-    {
-      "query": "chelsea vs liverpool",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T06:30:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/football/2026/dec/04/chelsea-coach-xabi-alonso-critics-liverpool-premier-league",
-        "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-liverpool-26-27",
-        "https://www.si.com/soccer/chelsea-vs-liverpool-combined-xi-reds-dominate-injury-ravaged-blues"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCmxkE8F0iftLuCnB7SXuD_Mz4nA2HC5Z6AAloUQdA4r7mrx3rwa1lkhvlgbs",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/football/2026/dec/04/chelsea-coach-xabi-alonso-critics-liverpool-premier-league",
-          "title": "Xabi Alonso struggles to silence critics before Chelsea’s key Liverpool test",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCmxkE8F0iftLuCnB7SXuD_Mz4nA2HC5Z6AAloUQdA4r7mrx3rwa1lkhvlgbs"
-        },
-        {
-          "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-liverpool-26-27",
-          "title": "Xabi Alonso confirms Chelsea team news for Liverpool | News | Official Site",
-          "publisher": "Chelsea Football Club",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy5Zob8jmakDMhszLnGcaN_3Zzfeb96LANC5lH3hKi-reuKbHj5I2RuG5LhLg"
-        },
-        {
-          "url": "https://www.si.com/soccer/chelsea-vs-liverpool-combined-xi-reds-dominate-injury-ravaged-blues",
-          "title": "Chelsea vs. Liverpool Combined XI: Reds Dominate Injury-Ravaged Blues",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQshlsnuiR2hurSLs5v0L_rUzTPi1Aqxf3UHmglaCQ8Ho4S6eDEIJt2mqWHUcE"
-        }
-      ]
-    },
-    {
-      "query": "jun yong park",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T06:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/jun-yong-park-vs-marco-161735076.html",
-        "https://www.starnewskorea.com/en/sports/2026/12/05/2026120510514458762",
-        "https://www.thestatszone.com/ufc-fight-night-marco-tulio-vs-park-jun-yong-preview-prediction-244775"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUygKzghGeEYKnuQBRRQ1yjiKtupJcldvJsH6VVkFnhUNUS1E03KqE6Crsb0A",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/jun-yong-park-vs-marco-161735076.html",
-          "title": "Jun Yong Park vs. Marco Tulio prediction, odds, pick for UFC Saudi Arabia",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUygKzghGeEYKnuQBRRQ1yjiKtupJcldvJsH6VVkFnhUNUS1E03KqE6Crsb0A"
-        },
-        {
-          "url": "https://www.starnewskorea.com/en/sports/2026/12/05/2026120510514458762",
-          "title": "'A record even Jung Chan-sung could not achieve' — Park Jun-yong aims for UFC 10th win following Kim Dong-hyun... Set to clash with Marcio Tullio in Saudi Arabia",
-          "publisher": "스타뉴스",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRixJhqlM6lNqoZhMCbDaw108cbodeVyxEjjqgfi-L1bOLqhjLELOvUUovlFiM"
-        },
-        {
-          "url": "https://www.thestatszone.com/ufc-fight-night-marco-tulio-vs-park-jun-yong-preview-prediction-244775",
-          "title": "UFC Fight Night: Marco Tulio vs Park Jun-yong Preview & Prediction",
+          "url": "https://www.thestatszone.com/ufc-fight-night-magomed-tuchalov-vs-ion-cutelaba-preview-prediction-244811",
+          "title": "UFC Fight Night: Magomed Tuchalov vs Ion Cutelaba Preview & Prediction",
           "publisher": "The Stats Zone",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUT2rIgHZt0ls3MBzWeFE1HxZyB8xib_pAKyQ3qw1whDfJ8iG0YXtRep4CFCM"
-        }
-      ]
-    },
-    {
-      "query": "christopher walken",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T06:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/christopher-walken-83-celebrates-57-170915876.html",
-        "https://www.inkl.com/news/christopher-walkens-wife-georgianne-helped-shape-the-sopranos-long-before-their-latest-red-carpet-appearance",
-        "https://graziamagazine.com/us/articles/in-1969-christopher-walken-married-the-dancer-he-met-on-a-west-side-story-tour-57-years-later-theyre-still-together-25497/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJnvwr9EkcpBqI7BDkRPxhSdiW-oQVJ67hOTDqK84q6W69fZW68UF7V4JQCf4",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/christopher-walken-83-celebrates-57-170915876.html",
-          "title": "Christopher Walken, 83, Celebrates 57 Years of Marriage With His Former 'West Side Story' Co-Star",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJnvwr9EkcpBqI7BDkRPxhSdiW-oQVJ67hOTDqK84q6W69fZW68UF7V4JQCf4"
-        },
-        {
-          "url": "https://www.inkl.com/news/christopher-walkens-wife-georgianne-helped-shape-the-sopranos-long-before-their-latest-red-carpet-appearance",
-          "title": "Christopher Walken's Wife Georgianne Helped Shape the Sopranos Long Before Their Latest Red-Carpet Appearance",
-          "publisher": "inkl",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrphXn7ztnpAPTpk4pEoqLKtUFDb4BKjwES3O4jJQ7c6aAkdhQRsFeFtqySY"
-        },
-        {
-          "url": "https://graziamagazine.com/us/articles/in-1969-christopher-walken-married-the-dancer-he-met-on-a-west-side-story-tour-57-years-later-theyre-still-together-25497/",
-          "title": "In 1969, Christopher Walken Married the Dancer He Met on a 'West Side Story' Tour. 57 Years Later, They're Still Together",
-          "publisher": "Grazia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTihlGdW-qc1o8JGMYyYPnGRXttP61mDDoh5xesk_uiU8JOwdmB470urQCWiqI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNgP7ME2OFQlQnP4UGY88nWAWvQNc1XdCGnKyQu7AadiAUZSV7glPRmCmuCQc"
         }
       ]
     }
