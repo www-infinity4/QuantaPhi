@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T09:31:10.609670Z",
+  "checked_at": "2026-12-05T10:01:25.108743Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "sabrina carpenter",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T09:40:00Z",
+      "related_news_urls": [
+        "https://www.whowhatwear.com/fashion/celebrity-style/sabrina-carpenter-dior-show-sweater-and-fishnets-outfit",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sabrina-carpenter-goes-pantsless-thigh-210208496.html",
+        "https://www.wmagazine.com/fashion/sabrina-carpenter-dior-show-no-pants-fishnet-stockings"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw6fZWDCOUpEDjAMn6lBXcIfPTIUZtae8tNk7AkhUc5USmgCySMNnqQATzyYw",
+      "image_credit": "Who What Wear",
+      "news": [
+        {
+          "url": "https://www.whowhatwear.com/fashion/celebrity-style/sabrina-carpenter-dior-show-sweater-and-fishnets-outfit",
+          "title": "Wait, Sabrina Carpenter's V-Neck Sweater Styling Trick Is Actually Genius",
+          "publisher": "Who What Wear",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw6fZWDCOUpEDjAMn6lBXcIfPTIUZtae8tNk7AkhUc5USmgCySMNnqQATzyYw"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sabrina-carpenter-goes-pantsless-thigh-210208496.html",
+          "title": "Sabrina Carpenter Goes Pantsless in Thigh-High Fishnet Heels With a Cozy Cable-Knit Sweater",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAuG7j4kLco7b4cEUHV2I6B4xUVuiU1Wy5OU_iqDJabGpxnG_APIe9UlGi20c"
+        },
+        {
+          "url": "https://www.wmagazine.com/fashion/sabrina-carpenter-dior-show-no-pants-fishnet-stockings",
+          "title": "Sabrina Carpenter Puts a Pantless Spin on Geek Chic at Dior",
+          "publisher": "W Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbXJceWOoegcNBlE3Y0_sw1RnVVAJSuNiKAee5gAggU6aE6eSrCgdBZARK1EY"
+        }
+      ]
+    },
+    {
+      "query": "bitcoin price elon musk",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-05T09:30:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html",
+        "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
+        "https://timesofindia.indiatimes.com/technology/tech-news/a-week-after-elon-musk-heard-ai-cracked-the-code-protecting-banks-the-us-government-confirmed-ai-found-security-flaws-now-musk-says-there-is-no-immediate-risk-to-your-bank-account-or-/articleshow/136453351.cms"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTOpMu9zSIRUBFvahr4jpfap7zu9Z-89kipdBR-7AmldIAkkxjvIDoTGAq1X8",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html",
+          "title": "Elon Musk just perfectly explained why bitcoin prices have plunged",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTOpMu9zSIRUBFvahr4jpfap7zu9Z-89kipdBR-7AmldIAkkxjvIDoTGAq1X8"
+        },
+        {
+          "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
+          "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
+          "publisher": "unchainedcrypto.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHUoBezDk1z3T5J0Fhxit94zve7pDLb4ZUd5F0BBj302kp7dwn3oyjvrd9dUw"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-week-after-elon-musk-heard-ai-cracked-the-code-protecting-banks-the-us-government-confirmed-ai-found-security-flaws-now-musk-says-there-is-no-immediate-risk-to-your-bank-account-or-/articleshow/136453351.cms",
+          "title": "A week after Elon Musk 'heard' AI cracked the code protecting banks, the US government confirmed AI found",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGfEkSr8Pb9u5TXsjEXLplwTvpbWbV69hRTJJZ9wFM4mxkkFyLLzqScPjltuU"
+        }
+      ]
+    },
     {
       "query": "denver weather snow forecast",
       "approx_searches": "1000+",
@@ -81,26 +151,26 @@
       "approx_searches": "100+",
       "published_at": "2026-12-05T08:50:00Z",
       "related_news_urls": [
-        "https://wwd.com/footwear-news/shoe-trends/gallery/best-shoes-2026-fnaas-red-carpet-photos-1239479085/",
         "https://people.com/jaden-smith-thanks-beautiful-parents-will-jada-footwear-news-achievement-awards-acceptance-speech-12337201",
+        "https://wwd.com/footwear-news/shoe-trends/gallery/best-shoes-2026-fnaas-red-carpet-photos-1239479085/",
         "https://www.eonline.com/news/1438577/will-smith-jada-pinkett-smith-step-out-for-jaden-smith-fashion-award"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx7paEAW4AfGIOS5wnBwO7F31Be2rqpffg_tZes73O4_Yz2NkefpnfW0sNHkU",
-      "image_credit": "WWD",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Z6UZZVs6DYW2vLcRcYujyaCqoznt5Pvb2jS8rW9ntXmAmRuoJDlc3_LFETI",
+      "image_credit": "People.com",
       "news": [
-        {
-          "url": "https://wwd.com/footwear-news/shoe-trends/gallery/best-shoes-2026-fnaas-red-carpet-photos-1239479085/",
-          "title": "The Best Shoes on the 2026 FNAAs Red Carpet [PHOTOS]",
-          "publisher": "WWD",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx7paEAW4AfGIOS5wnBwO7F31Be2rqpffg_tZes73O4_Yz2NkefpnfW0sNHkU"
-        },
         {
           "url": "https://people.com/jaden-smith-thanks-beautiful-parents-will-jada-footwear-news-achievement-awards-acceptance-speech-12337201",
           "title": "Jaden Smith Thanks ‘Beautiful Parents’ Will and Jada While Accepting Award for Christian Louboutin",
           "publisher": "People.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Z6UZZVs6DYW2vLcRcYujyaCqoznt5Pvb2jS8rW9ntXmAmRuoJDlc3_LFETI"
+        },
+        {
+          "url": "https://wwd.com/footwear-news/shoe-trends/gallery/best-shoes-2026-fnaas-red-carpet-photos-1239479085/",
+          "title": "The Best Shoes on the 2026 FNAAs Red Carpet [PHOTOS]",
+          "publisher": "WWD",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx7paEAW4AfGIOS5wnBwO7F31Be2rqpffg_tZes73O4_Yz2NkefpnfW0sNHkU"
         },
         {
           "url": "https://www.eonline.com/news/1438577/will-smith-jada-pinkett-smith-step-out-for-jaden-smith-fashion-award",
@@ -116,20 +186,13 @@
       "approx_searches": "100+",
       "published_at": "2026-12-05T08:50:00Z",
       "related_news_urls": [
-        "https://www.eventhubs.com/news/2026/dec/04/invincible-vs-agent-spider-moveset/",
         "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
-        "https://gamingbolt.com/invincible-vs-drops-hilarious-new-trailer-for-agent-spider-out-on-december-8th"
+        "https://gamingbolt.com/invincible-vs-drops-hilarious-new-trailer-for-agent-spider-out-on-december-8th",
+        "https://cwibc.co.id/en/invincible-vs-agent-spider-moveset"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZpJE_T5AP_tEszpBMPvhSD1vjRabsw_3XH_HGTYA-Z1K3ub3t378PWb-lhnw",
-      "image_credit": "EventHubs",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_tVE22-5l5Pg4dt5Yj-_-ExKUykCZ5sESFcSxrYUkim4MHJbWZ1DlOk1msn8",
+      "image_credit": "IGN",
       "news": [
-        {
-          "url": "https://www.eventhubs.com/news/2026/dec/04/invincible-vs-agent-spider-moveset/",
-          "title": "Agent Spider's entire moveset revealed for Invincible Vs",
-          "publisher": "EventHubs",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZpJE_T5AP_tEszpBMPvhSD1vjRabsw_3XH_HGTYA-Z1K3ub3t378PWb-lhnw"
-        },
         {
           "url": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
           "title": "Invincible VS Is Adding a Spider-Man Parody, Complete With a Riff on Gwen Stacy's Brutal Death Scene",
@@ -143,6 +206,13 @@
           "publisher": "GamingBolt",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS37575wGV-SiVDnSL1XlAClZ_11HQLzdRiYfYsER5NSeH0Hrvu_VrIz84CWI0"
+        },
+        {
+          "url": "https://cwibc.co.id/en/invincible-vs-agent-spider-moveset",
+          "title": "Invincible VS Reveals Agent Spider Moveset and Gwen Stacy Parody",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkepAKtXGdEzsEcTklXrW8bkm0AtlUiAaZ6BqVKG7Eh7VXql0u7Kr3oPhFZns"
         }
       ]
     },
@@ -186,33 +256,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-05T08:40:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-        "https://www.telegraph.co.uk/news/2026/12/05/harry-meghan-sussexes-how-to-get-free-police-protection/",
-        "https://www.bbc.com/news/articles/c63dg0793zyvo"
+        "https://thehill.com/opinion/international/6257769-royal-marriage-statistics-probability/",
+        "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-friend-casts-doubt-090000937.html",
+        "https://www.thenews.com.pk/latest/1426371-meghan-markle-harry-plan-last-desperate-attempt-to-save-their-marriage"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFvy3yLG05wQqfmqW4aOVOEWPSf3DOCNHwY1zLnMwHSnCQ0bwtwLzEWq63-s4",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBS-6FzvcR36wssh8dXjk_QZwQZcGr_pMVpub0QZfoY8uvGcIB83589JN5Lzs",
+      "image_credit": "The Hill",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-          "publisher": "The New York Times",
+          "url": "https://thehill.com/opinion/international/6257769-royal-marriage-statistics-probability/",
+          "title": "Harry has kept choosing Meghan up to now. So why is he moving back to Britain?",
+          "publisher": "The Hill",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFvy3yLG05wQqfmqW4aOVOEWPSf3DOCNHwY1zLnMwHSnCQ0bwtwLzEWq63-s4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBS-6FzvcR36wssh8dXjk_QZwQZcGr_pMVpub0QZfoY8uvGcIB83589JN5Lzs"
         },
         {
-          "url": "https://www.telegraph.co.uk/news/2026/12/05/harry-meghan-sussexes-how-to-get-free-police-protection/",
-          "title": "Great news, Harry and Meghan. I know how you can get free police protection",
-          "publisher": "The Telegraph",
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-friend-casts-doubt-090000937.html",
+          "title": "Meghan Markle’s Friend Casts Doubt On Sussexes’ Future In Britain As Duchess Is Said To Be ‘Not Good At Tolerating Misery Or Embarrassment’",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFOiqCouzDhTQH8pP8IAFnN-8gDWLAhzKqgeIdoeePhpvplRqnb7aZJ4H16TY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb2QmbTS666Cr31hJz9y760KVwMcLHQeCXC6SybThe8MnnyHfTqaIvGUxtkUI"
         },
         {
-          "url": "https://www.bbc.com/news/articles/c63dg0793zyvo",
-          "title": "Duke and Duchess of Sussex denied extra police protection",
-          "publisher": "BBC",
+          "url": "https://www.thenews.com.pk/latest/1426371-meghan-markle-harry-plan-last-desperate-attempt-to-save-their-marriage",
+          "title": "Meghan Markle, Harry plan last 'desperate attempt' to save their marriage?",
+          "publisher": "The News International",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGz2p3_u5EoWQ41FaCqxRO34Pzx55VLbG2OZsAeMULSQW1RIjevQ3fRxMvN08"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWp8kD9Tmk4D2p11t9Ji9Xu159KoetxJY_4L5zwHMknQA7bPmJ5voRHrl6Me0"
         }
       ]
     },
@@ -222,7 +292,7 @@
       "published_at": "2026-12-05T08:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/04/crosswords/wordle-review-1995.html",
-        "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-2-puzzle-1992/",
+        "https://parade.com/living/wordle-today-hint-answer-1995-saturday-december-5-2026",
         "https://ftw.usatoday.com/story/tech/gaming/2026/12/05/wordle-hint-today-clues-december-5-2026/93085414007/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSurMcjR4S3fTKTOVZ4zm7_vCUgG5xA-sQw3cYtbmrQXAYndP00jAK6BmQJ110",
@@ -236,11 +306,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSurMcjR4S3fTKTOVZ4zm7_vCUgG5xA-sQw3cYtbmrQXAYndP00jAK6BmQJ110"
         },
         {
-          "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-2-puzzle-1992/",
-          "title": "Today’s NYT Wordle Hints, Answer and Help for Wednesday, Dec. 2, #1992",
-          "publisher": "CNET",
+          "url": "https://parade.com/living/wordle-today-hint-answer-1995-saturday-december-5-2026",
+          "title": "NYT Wordle Today #1995: Hint and Answer for Saturday, December 5",
+          "publisher": "Parade Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEa5gGqbzlxCuoKeG_Swy0F8UbP2kaD6mieuiuEbz6lIybuNLvqvWJPLR8u40"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNbQe146EgR-FCDx_QTzKn-meG2r81C2DkHCjdXG6JSHH6Y0eyK7SO31mqRco"
         },
         {
           "url": "https://ftw.usatoday.com/story/tech/gaming/2026/12/05/wordle-hint-today-clues-december-5-2026/93085414007/",
@@ -252,107 +322,37 @@
       ]
     },
     {
-      "query": "matthew mayich",
+      "query": "mackenzie shirilla",
       "approx_searches": "100+",
       "published_at": "2026-12-05T08:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-sports/story/_/id/50679981/parents-arizona-state-hockey-player-collapsed-intend-sue-university",
-        "https://sports.yahoo.com/nhl/article/matthew-mayichs-parents-file-notice-to-sue-arizona-state-whose-hockey-teams-military-style-workout-left-him-on-life-support-013758122.html",
-        "https://www.abc15.com/news/local-news/family-of-asu-hockey-player-matthew-mayich-seeks-44-5m-over-team-workout-which-left-him-brain-injured"
+        "https://www.news.com.au/lifestyle/real-life/news-life/convicted-killer-mackenzie-shirilla-living-cushioned-prison-life-after-fatal-doublemurder-crash/news-story/c3e2d3918906f0aacff506d0f4db7a65",
+        "https://www.dailymail.com/news/article-16339375/Mackenzie-Shirilla-prison-lesbian-Ohio.html",
+        "https://www.newsbreak.com/ok-magazine-561398/5048037502213-convicted-killer-mackenzie-shirilla-has-a-girlfriend-in-ohio-prison-where-she-s-top-dog-fellow-inmate-reveals"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVfsuUcsMSGfuU8PveoZl8UKs0esiR5H2vYrV6CBBLF1AAWzI0enlP8gvXU8U",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHxUOUQ5L7OxvDeNuFQEbVSBKT9eKXzPwkbF7Wd_7H4wYQSlkfb-7edUYDaQI",
+      "image_credit": "News.com.au",
       "news": [
         {
-          "url": "https://www.espn.com/college-sports/story/_/id/50679981/parents-arizona-state-hockey-player-collapsed-intend-sue-university",
-          "title": "Parents of Arizona State hockey player who collapsed intend to sue university",
-          "publisher": "ESPN",
+          "url": "https://www.news.com.au/lifestyle/real-life/news-life/convicted-killer-mackenzie-shirilla-living-cushioned-prison-life-after-fatal-doublemurder-crash/news-story/c3e2d3918906f0aacff506d0f4db7a65",
+          "title": "22yo killer’s unexpected life behind bars",
+          "publisher": "News.com.au",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVfsuUcsMSGfuU8PveoZl8UKs0esiR5H2vYrV6CBBLF1AAWzI0enlP8gvXU8U"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHxUOUQ5L7OxvDeNuFQEbVSBKT9eKXzPwkbF7Wd_7H4wYQSlkfb-7edUYDaQI"
         },
         {
-          "url": "https://sports.yahoo.com/nhl/article/matthew-mayichs-parents-file-notice-to-sue-arizona-state-whose-hockey-teams-military-style-workout-left-him-on-life-support-013758122.html",
-          "title": "Matthew Mayich's parents file notice to sue Arizona State, whose hockey team's military-style workout left him on life support",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.dailymail.com/news/article-16339375/Mackenzie-Shirilla-prison-lesbian-Ohio.html",
+          "title": "Mackenzie Shirilla's wild lesbian catfights with prison lover",
+          "publisher": "Daily Mail",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu_sauuWUTuQtpB4tLdP4LRwKoP0lBGSUDk5qnBNxOQp8qyEh_o8aBJ-0rBNs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4KibvBKi17-CIth6sn_R9UZ9I6yntibhccPs5Wzf0r_teB-OxDqjZsyJrJwM"
         },
         {
-          "url": "https://www.abc15.com/news/local-news/family-of-asu-hockey-player-matthew-mayich-seeks-44-5m-over-team-workout-which-left-him-brain-injured",
-          "title": "Family of ASU hockey player Matthew Mayich seeks $44.5M over team workout which left him brain-injured",
-          "publisher": "ABC15 Arizona",
+          "url": "https://www.newsbreak.com/ok-magazine-561398/5048037502213-convicted-killer-mackenzie-shirilla-has-a-girlfriend-in-ohio-prison-where-she-s-top-dog-fellow-inmate-reveals",
+          "title": "Convicted Killer Mackenzie Shirilla Has a Girlfriend in Ohio Prison Where She’s ‘Top Dog,’ Fellow Inmate Reveals",
+          "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDv6epioiB_-iYACZjytYPkcSjbX_nrri7f4c0Okou-_8VMLNnGZL_VRXKlug"
-        }
-      ]
-    },
-    {
-      "query": "modestino rodrigues",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T08:30:00Z",
-      "related_news_urls": [
-        "https://www.ufc.com.br/news/conheca-modestino-rodrigues-antes-estreia-ufc-arabia-saudita",
-        "https://www.uol.com.br/esporte/ultimas-noticias/ag-fight/2026/12/04/do-amazonas-para-o-ufc-modestino-rodrigues-busca-seguir-os-passos-de-aldo-e-diego-lopes.htm",
-        "https://www.acritica.com/esportes/modestino-rodrigues-rebate-frances-antes-da-estreia-no-ufc-sabado-e-mais-um-dia-para-mostrar-que-o-ufc-e-o-meu-lugar/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6A28xDBs1TYupOnXEmsPq7iSDi7LxcYCNeVYLYnhIaXTesSK3C4FFLf0UhYQ",
-      "image_credit": "UFC.com.br",
-      "news": [
-        {
-          "url": "https://www.ufc.com.br/news/conheca-modestino-rodrigues-antes-estreia-ufc-arabia-saudita",
-          "title": "Conheça Modestino Rodrigues antes de sua estreia no UFC Arábia Saudita",
-          "publisher": "UFC.com.br",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6A28xDBs1TYupOnXEmsPq7iSDi7LxcYCNeVYLYnhIaXTesSK3C4FFLf0UhYQ"
-        },
-        {
-          "url": "https://www.uol.com.br/esporte/ultimas-noticias/ag-fight/2026/12/04/do-amazonas-para-o-ufc-modestino-rodrigues-busca-seguir-os-passos-de-aldo-e-diego-lopes.htm",
-          "title": "Do Amazonas para o UFC: Modestino Rodrigues busca seguir os passos de Aldo e Diego Lopes",
-          "publisher": "UOL",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSnlJlfDJ-xKwxBJglyOGar07zCOj8z8SqkzrMgsRpv1z4dDQZK1NdWEBAp4E"
-        },
-        {
-          "url": "https://www.acritica.com/esportes/modestino-rodrigues-rebate-frances-antes-da-estreia-no-ufc-sabado-e-mais-um-dia-para-mostrar-que-o-ufc-e-o-meu-lugar/",
-          "title": "Modestino Rodrigues rebate francês antes da estreia no UFC: “Sábado é mais um dia para mostrar que o UFC é o meu lugar”",
-          "publisher": "A Crítica",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStzieG5Kaso5PDofmoK4RG_MlfulccoBB2A05_OyNsUKwYtMUObGFnjXBU044"
-        }
-      ]
-    },
-    {
-      "query": "elves brener",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T07:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/elves-brener-vs-mateusz-rebecki-162237039.html",
-        "https://www.thestatszone.com/ufc-fight-night-mateusz-rebecki-vs-elves-brener-preview-prediction-244745",
-        "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-mateusz-rebecki-elves-brener-predictions-odds-bm05/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAk5pEWVYcLFB5gVUWorea5rXoNWWgtZbgPFAuU96oc2TsfkwzvOZ0m2eqgpQ",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/mma/articles/elves-brener-vs-mateusz-rebecki-162237039.html",
-          "title": "Elves Brener vs. Mateusz Rebecki prediction, odds, pick for UFC Saudi Arabia",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAk5pEWVYcLFB5gVUWorea5rXoNWWgtZbgPFAuU96oc2TsfkwzvOZ0m2eqgpQ"
-        },
-        {
-          "url": "https://www.thestatszone.com/ufc-fight-night-mateusz-rebecki-vs-elves-brener-preview-prediction-244745",
-          "title": "UFC Fight Night: Mateusz Rebecki vs Elves Brener Preview & Prediction",
-          "publisher": "The Stats Zone",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-tysp4vwmSLng6jO5fR66V7sl-Hv24e9Au06WQeiZysTzV8zjElKOdcEHB1s"
-        },
-        {
-          "url": "https://sports.betmgm.com/en/blog/ufc/saudi-arabia-mateusz-rebecki-elves-brener-predictions-odds-bm05/",
-          "title": "UFC Saudi Arabia: Mateusz Rebecki vs. Elves Brener Predictions & Odds",
-          "publisher": "sports.betmgm.com",
-          "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdcLssipBflyRqAWl3Bl6z2FVtCXwQeQX8zClwUPERQD34utjzecK1NtDm7o4"
         }
       ]
     }
