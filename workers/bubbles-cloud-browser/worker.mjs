@@ -3,6 +3,8 @@ import {routeEyeCapture} from './eye-capture.mjs';
 import {processChatGPTJob,completeChatGPTMessage} from './chatgpt-bridge.mjs';
 import {authenticateBridge,runnerMessage} from './runner-bridge.mjs';
 import {serverAssist} from './server-assist.mjs';
+import {bridgeFailure} from './transport-diagnostics.mjs';
+import {selectSignedAssistDb} from './signed-assist-storage.mjs';
 import {signedBrowserCheck,browserCheckPage,CHECK_PATH} from './browser-check.mjs';
 export {BrowserConsentStore} from './consent.mjs';
 const origins=new Set(['https://quantaphi.org','https://www.quantaphi.org','https://www-infinity4.github.io']);
@@ -27,7 +29,9 @@ export default {
   if(path===CHECK_PATH&&request.method==='GET')return browserCheckPage();
   if(path==='/v1/eye/capture')return routeEyeCapture(request,env);
   if(path==='/health')return Response.json({ok:true,service:'bubbles-cloud-browser',serverConversation:'signed-server-v2',toolsBound:!!env.TOOLS,
-   browserBound:!!env.BROWSER,ownerGate:!!env.BRAIN,consentBound:!!env.CONSENT,chatgptBridgeBound:!!env.BRIDGE_DB},
+   browserBound:!!env.BROWSER,ownerGate:!!env.BRAIN,consentBound:!!env.CONSENT,chatgptBridgeBound:!!env.BRIDGE_DB,
+   transportDiagnostics:'safe-classification-v1',signedAssistStorage:!env.SIGNED_ASSIST_STORAGE?'original':['original','consent-sqlite-v1'].includes(env.SIGNED_ASSIST_STORAGE)?env.SIGNED_ASSIST_STORAGE:'invalid',
+   sourceCommit:/^[a-f0-9]{40}$/.test(env.BUBBLES_SOURCE_SHA||'')?env.BUBBLES_SOURCE_SHA:null},
    {headers:{'Cache-Control':'no-store'}});
   const origin=request.headers.get('Origin')||'';
   if(path==='/v1/browser/chatgpt/runner'){
@@ -40,13 +44,17 @@ export default {
     const result=body.operation==='browser_check'
      ?await signedBrowserCheck({claims,body,db:env.BRIDGE_DB,store:consentStore(env),env})
      :['assist','result'].includes(body.operation)
-     ?await serverAssist({claims,body,db:env.BRIDGE_DB,store:consentStore(env),fetcher:(url,options)=>{
+     ?await serverAssist({claims,body,db:selectSignedAssistDb(env,claims),store:consentStore(env),fetcher:(url,options)=>{
        if(!env.TOOLS?.fetch)throw Error('bubbles_tools_binding_missing');
        return env.TOOLS.fetch(url,options);
       }})
      :await runnerMessage({claims,body,db:env.BRIDGE_DB,store:consentStore(env)});
     return reply(result,result.ok?200:result.status||403);
-   }catch{return reply({ok:false,error:'bridge_transport_unavailable'},503)}
+   }catch(error){
+    const failure=bridgeFailure(error);
+    console.warn('BUBBLES_BRIDGE_FAILURE',JSON.stringify(failure));
+    return reply(failure,failure.status);
+   }
   }
   if(!origins.has(origin))return respond('https://quantaphi.org',{ok:false,error:'origin_not_allowed'},403);
   if(request.method==='OPTIONS')return new Response(null,{status:204,headers:{

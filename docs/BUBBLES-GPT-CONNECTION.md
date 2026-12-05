@@ -72,6 +72,56 @@ verified candidate using `bubbles-approval-release.yml`, checking source pin,
 equality of all existing bindings, the exact added `TOOLS` service, and production readback. Rollback promotes the recorded prior
 version. Consent records remain in the existing Durable Object.
 
+## Transport storage repair — #1907 / #2174
+
+On 2026-12-05 UTC, a new isolated expired diagnostic insert against the original
+bridge database failed with provider code 7500, `Exceeded maximum DB size`.
+Its exact row count was zero before and after. Existing table/schema reads
+succeeded. This is a native storage refusal, not evidence of a missing TOOLS
+binding, failed local Brain recovery, or a model quota problem.
+
+`SIGNED_ASSIST_STORAGE=consent-sqlite-v1` stores **new signed public conversation
+runs** in a separate `signed_public_assist` SQL table inside the existing
+SQLite-backed `CONSENT` object. It adds no account, credential, binding or
+namespace. Original D1 data, consent KV records, browser sessions, owner/session
+keys, wallet identities and the BRAIN/TOOLS/BRIDGE_DB/CONSENT identities remain.
+The original database is checked read-only before assigning a new run. Any old
+turn in that database blocks a native assignment; no historical record moves.
+The native SQL allowlist accepts only the transport's fixed statements for that
+same run's ten turns. Both existing grants and the permanent storage assignment
+are checked in the same Durable Object transaction as each SQL operation.
+Model requests still use the existing TOOLS binding and unchanged public scope.
+
+Do not roll back to an unfenced old Worker after admitting a native run. Keep
+this fenced code and original CONSENT object; a configuration rollback blocks
+assigned native runs from execution in original storage. Never delete/reset
+assignments, clear completed/working turns, renew grants, or retry an ambiguous
+write against a different authority. Drain old in-flight requests and verify no
+active original signed execution before promotion. Verify the deployed source
+commit, all binding identities, unsigned denial, then rerun the existing failed
+signed acceptance job and inspect real assist/result receipts. Passing fixture
+tests and the public health marker are not live acceptance.
+
+Transport failures now return fixed diagnostic codes and phases; no exception
+text, stack, SQL payload, token, session key or wallet identity is emitted.
+
+For the separately staged legacy signed-storage canary in #2174, the existing consent Durable
+Object also permanently assigns each signed run to the original authority or
+the exact canary account/database. A missing, conflicting or unavailable
+assignment blocks both paths; changing or removing the selection retires an
+assigned canary run rather than falling back. Assignments must not be deleted
+or reset. Before any authorized activation, drain all old Worker versions and
+in-flight requests that do not enforce this fence, verify the original binding
+and consent object identities, and verify that the selected run has no prior
+turns in either store. Also verify that no unfenced canary run was ever admitted;
+otherwise this source alone cannot reconstruct its assignment and activation
+must remain blocked until an independently enforced retirement fence exists.
+A rollback to a Worker version that ignores the fence,
+or replacement/restoration of the consent object, can defeat it and is not
+safe without an independently enforced retirement fence. Configuration-only
+rollback must keep this fenced code and its original consent object active.
+The source change alone is not authorization or evidence of any release.
+
 The public `/health` marker is `serverConversation: signed-server-v2`.
 That marker alone is not a completed connection test. Require a real signed
 `assist` followed by a `result` containing a Bubbles answer.

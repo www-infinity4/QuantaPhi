@@ -1,5 +1,72 @@
 # #1907 · Local Brain execution persistence
 
+## Signed transport continuation — 2026-12-05 UTC
+
+Owner assignment: BUBBLES TRANSPORT REPAIR; local Termux Brain is already restored
+and was not restarted or modified. Continue existing #1907 and PR #2174.
+Baseline main `39f80ed56eee20e9353a712298105c3ad32b825f`; existing PR head
+`5de9fbba4e7e23bfe2c3d10ed5b71a2dac98c31b` integrated with main without conflicts.
+Source-only session; production lease/fence/session identity/expiry all null.
+
+- Verified failed Moltnook run47464301403/job145497162400:0/10, every turn503
+  bridge_transport_unavailable; no signed assist rows for that run in original DB.
+- Native expired diagnostic insert failed HTTP400/code7500/Exceeded maximum DB
+  size (Ray a64f74311f65f370-MSP). Exact diagnostic row remained absent.
+  New D1 database creation was refused code7406/account database limit; no new
+  database, paid plan, secret or runtime credential was created.
+- Production browser version5127f39a-3f4f-49ab-908e-c26854725c54;
+  TOOLS/BRAIN/CONSENT/BRIDGE_DB all present. Original consent namespace
+  4740a57e855341cb9272e3ae6bd1e4a1 and bridge database
+  4aa6a463-02c6-48c3-854f-a87c0ca5f41c retained. Brain production remains
+  cfedca71-b704-429d-8c00-0f0075022454; its deliberate unsigned health404 is
+  not proof of missing Brain. No Brain or wallet source/deployment change here.
+- Regression-first native-storage test failed on old adapter; repaired source
+  passes102/102 browser/bridge tests, including real class+SQLite composition,
+  ten fixture turns, concurrent retry, ambiguous write, rollback fence,
+  revocation, SQL/wrong-run denial, and actual SQLite close/reopen. These model
+  responses are fixtures, not genuine signed production conversations.
+- Native new-run receipts use a separate table in the existing consent SQLite
+  object, protected by the same grants and permanent run-to-authority fence.
+  Safe diagnostics classify capacity/schema/consent/transport failures without
+  publishing exception material. No original rows or grants are removed/reset.
+
+Independent Pink review found no blocking source defect. Prior alternate-store audit
+found94 runs, all with original-store counterparts; latest alternate creation
+2026-11-10T16:46:41.822Z. Known failed47464301403 is absent in both stores.
+No active unexpired original server-assist work was observed.
+
+State: source_tested / ci_pending, yellow; scoped progress estimated40%
+(2/5 groups: cause, tested source). One additional documented transport session;
+remaining sessions estimate1–2, not guaranteed. Remaining groups: reviewed
+exact-head CI/merge, binding-preserving release, genuine10/10 signed acceptance.
+Next executable action: finish independent final-head review, publish to existing
+PR #2174, then verify exact-head hosted checks before an authorized release.
+Live acceptance and Android verification remain unverified.
+
+## Signed conversation storage fence · 2026-12-03 UTC
+
+Continuation of [#1907](https://github.com/www-infinity4/QuantaPhi/issues/1907)
+and draft [#2174](https://github.com/www-infinity4/QuantaPhi/pull/2174),
+baseline `e38df56f2f82c1ba9e9cf8e84f4392791c7e6054`. One additional
+source session; overall acceptance percentage, sessions spent and sessions
+remaining are unknown. No production lease/fence/task-session identity or
+expiry was obtained. State: 🔵 source repair; live acceptance and release are
+blocked pending exact-head CI, independent security review, verified old
+writer drain, credential-scope decision and separate release authorization.
+Next action: review the fenced source and exact-head CI on #2174; do not activate.
+
+The existing consent object records immutable run-to-storage assignments before
+either signed assist authority is used. A configuration mismatch or unavailable
+assignment fails closed; all ten original turn IDs are checked before a canary
+insert. Tests exercise accepted and ambiguous inserts, rollback, replay, changed
+prompt, destination and cross-run denial. This is not a native storage or live
+inference receipt. The existing bridge CI command with these regressions passed
+locally, 106/106. Activation also requires proof that no unfenced canary run
+was previously admitted, or an independently enforced retirement fence.
+No credential, configuration, migration, production storage or deployment changed.
+Old Worker versions that ignore the fence must be drained and cannot safely be
+restored without an independently enforced retirement fence.
+
 - Canonical work: [Brain #1907](https://github.com/www-infinity4/QuantaPhi/issues/1907), migration coordinator [#2110](https://github.com/www-infinity4/QuantaPhi/issues/2110).
 - Owner request: preserve the existing Brain, credentials and jobs; remove critical Cloudflare queue/database dependency; restore actual engineering rather than produce recovery carts.
 - Source baseline: QuantaPhi `db79ac5` (main at checkout); Moltnook `1c01415` (main at checkout). Branches: `feat/brain-sqlite-runtime-1907-20261127`, companion `feat/brain-origin-1907-20261127`.
