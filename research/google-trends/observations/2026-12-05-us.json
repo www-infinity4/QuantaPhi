@@ -3,41 +3,216 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T09:01:11.013778Z",
+  "checked_at": "2026-12-05T09:31:10.609670Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "denver weather snow forecast",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T08:50:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/weather-news/coast-to-coast-storm-west-snow-storms-flooding-forecast",
+        "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-days-for-another-weekend-snowstorm/",
+        "https://www.cpr.org/2026/12/04/heavy-snow-colorado-tonight/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6uqr8zLvAfNr7hYDYn3mklUCWOodGqclQsalViZFt2TXgRwuVZWjbcE1ofSk",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/weather-news/coast-to-coast-storm-west-snow-storms-flooding-forecast",
+          "title": "Super El Niño-fueled cross-country storm dumps needed snow across Western mountains before eyeing eastern US",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6uqr8zLvAfNr7hYDYn3mklUCWOodGqclQsalViZFt2TXgRwuVZWjbcE1ofSk"
+        },
+        {
+          "url": "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-days-for-another-weekend-snowstorm/",
+          "title": "Denver weather: Pinpoint Weather Alert Days for another weekend snowstorm",
+          "publisher": "KDVR",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY"
+        },
+        {
+          "url": "https://www.cpr.org/2026/12/04/heavy-snow-colorado-tonight/",
+          "title": "Heavy snow is coming to Colorado tonight, bringing up to 10 inches across the mountains",
+          "publisher": "Colorado Public Radio",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbNol-UhS2mjwPkcy5vBgNSbHxcVPEDwwGQ8ToEEynkKLKeRh5kroYlMdyONw"
+        }
+      ]
+    },
+    {
+      "query": "beach hazards statement",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T08:50:00Z",
+      "related_news_urls": [
+        "https://www.nbcbayarea.com/news/local/bay-area-weather-hazardous-waves-strong-winds-rain/4183463/",
+        "https://www.dailynews.com/2026/12/04/beach-hazards-statement-for-los-angeles-county-beaches-until-saturday-afternoon/",
+        "https://hoodline.com/2026/12/sun-returns-to-san-diego-as-rough-surf-turns-beaches-risky/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgNzADH2QULmQSRAA0Kcxxffek81kvIT8plf6KLgQmrKKxaqQPhOU6_8KdQgs",
+      "image_credit": "NBC Bay Area",
+      "news": [
+        {
+          "url": "https://www.nbcbayarea.com/news/local/bay-area-weather-hazardous-waves-strong-winds-rain/4183463/",
+          "title": "Hazardous waves, strong winds and rain expected across the Bay Area this week",
+          "publisher": "NBC Bay Area",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgNzADH2QULmQSRAA0Kcxxffek81kvIT8plf6KLgQmrKKxaqQPhOU6_8KdQgs"
+        },
+        {
+          "url": "https://www.dailynews.com/2026/12/04/beach-hazards-statement-for-los-angeles-county-beaches-until-saturday-afternoon/",
+          "title": "Beach hazards statement for Los Angeles County beaches until Saturday afternoon",
+          "publisher": "Los Angeles Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTcsd7Bxh6olZLP0c9m3JCi9YMweURXP2c8mJYzn_vzBPJIAMqAsOcfqi0TAo"
+        },
+        {
+          "url": "https://hoodline.com/2026/12/sun-returns-to-san-diego-as-rough-surf-turns-beaches-risky/",
+          "title": "San Diego Weather Forecast Sunny Weekend Dangerous Surf",
+          "publisher": "Hoodline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD4Wnh1l-0Oa5IBiDHB077RnwkNQqNjfyEfXCpIAxedMJYDb-HZdWrAIQN01k"
+        }
+      ]
+    },
+    {
+      "query": "jaden smith",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T08:50:00Z",
+      "related_news_urls": [
+        "https://wwd.com/footwear-news/shoe-trends/gallery/best-shoes-2026-fnaas-red-carpet-photos-1239479085/",
+        "https://people.com/jaden-smith-thanks-beautiful-parents-will-jada-footwear-news-achievement-awards-acceptance-speech-12337201",
+        "https://www.eonline.com/news/1438577/will-smith-jada-pinkett-smith-step-out-for-jaden-smith-fashion-award"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx7paEAW4AfGIOS5wnBwO7F31Be2rqpffg_tZes73O4_Yz2NkefpnfW0sNHkU",
+      "image_credit": "WWD",
+      "news": [
+        {
+          "url": "https://wwd.com/footwear-news/shoe-trends/gallery/best-shoes-2026-fnaas-red-carpet-photos-1239479085/",
+          "title": "The Best Shoes on the 2026 FNAAs Red Carpet [PHOTOS]",
+          "publisher": "WWD",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx7paEAW4AfGIOS5wnBwO7F31Be2rqpffg_tZes73O4_Yz2NkefpnfW0sNHkU"
+        },
+        {
+          "url": "https://people.com/jaden-smith-thanks-beautiful-parents-will-jada-footwear-news-achievement-awards-acceptance-speech-12337201",
+          "title": "Jaden Smith Thanks ‘Beautiful Parents’ Will and Jada While Accepting Award for Christian Louboutin",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Z6UZZVs6DYW2vLcRcYujyaCqoznt5Pvb2jS8rW9ntXmAmRuoJDlc3_LFETI"
+        },
+        {
+          "url": "https://www.eonline.com/news/1438577/will-smith-jada-pinkett-smith-step-out-for-jaden-smith-fashion-award",
+          "title": "Will Smith, Jada Pinkett Smith Make Rare Red Carpet Appearance to Support Son Jaden Smith",
+          "publisher": "E! News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbaQAJR672_JcJoIH-2N6-smy6h-RZLKi_0_sTYouUZrfXxw8jWIhFOW7UPCs"
+        }
+      ]
+    },
+    {
+      "query": "invincible",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T08:50:00Z",
+      "related_news_urls": [
+        "https://www.eventhubs.com/news/2026/dec/04/invincible-vs-agent-spider-moveset/",
+        "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+        "https://gamingbolt.com/invincible-vs-drops-hilarious-new-trailer-for-agent-spider-out-on-december-8th"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZpJE_T5AP_tEszpBMPvhSD1vjRabsw_3XH_HGTYA-Z1K3ub3t378PWb-lhnw",
+      "image_credit": "EventHubs",
+      "news": [
+        {
+          "url": "https://www.eventhubs.com/news/2026/dec/04/invincible-vs-agent-spider-moveset/",
+          "title": "Agent Spider's entire moveset revealed for Invincible Vs",
+          "publisher": "EventHubs",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZpJE_T5AP_tEszpBMPvhSD1vjRabsw_3XH_HGTYA-Z1K3ub3t378PWb-lhnw"
+        },
+        {
+          "url": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+          "title": "Invincible VS Is Adding a Spider-Man Parody, Complete With a Riff on Gwen Stacy's Brutal Death Scene",
+          "publisher": "IGN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_tVE22-5l5Pg4dt5Yj-_-ExKUykCZ5sESFcSxrYUkim4MHJbWZ1DlOk1msn8"
+        },
+        {
+          "url": "https://gamingbolt.com/invincible-vs-drops-hilarious-new-trailer-for-agent-spider-out-on-december-8th",
+          "title": "Invincible VS Drops Hilarious New Trailer For Agent Spider, Out on December 8th",
+          "publisher": "GamingBolt",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS37575wGV-SiVDnSL1XlAClZ_11HQLzdRiYfYsER5NSeH0Hrvu_VrIz84CWI0"
+        }
+      ]
+    },
+    {
+      "query": "miles teller",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T08:50:00Z",
+      "related_news_urls": [
+        "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama",
+        "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
+        "https://www.ynetnews.com/culture/article/ski5czcyxg"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwa2GspZ_1ecAUikiwUBo-syXFUZG1fzRobaDn1EUfXtFAwwTBNuN1g3tMa5k",
+      "image_credit": "Jacobin",
+      "news": [
+        {
+          "url": "https://jacobin.com/2026/12/review-paper-tiger-gray-crime-drama",
+          "title": "Paper Tiger and the Mystery of James Gray’s Career",
+          "publisher": "Jacobin",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwa2GspZ_1ecAUikiwUBo-syXFUZG1fzRobaDn1EUfXtFAwwTBNuN1g3tMa5k"
+        },
+        {
+          "url": "https://www.indiewire.com/news/events/james-gray-most-beautiful-art-form-indiewire-honors-1235233041/",
+          "title": "James Gray Celebrates the ‘Most Beautiful Art Form the Human Race Has Ever Invented’ at IndieWire Honors",
+          "publisher": "IndieWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqMxH9JaoAZsnnR2aG_m8MeASVDuR1FPGP2lhpnfGdTBRQNZBwroo723Opy6k"
+        },
+        {
+          "url": "https://www.ynetnews.com/culture/article/ski5czcyxg",
+          "title": "Everyone is talking about Adam Driver, but Scarlett Johansson is the heart of ‘Paper Tiger’",
+          "publisher": "Ynetnews",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRy72uEQUm9w8z7IBKSI4TwCZitgbRS377y6Ml5zpe_Ylw-JaxW1kEUCkBKIlo"
+        }
+      ]
+    },
     {
       "query": "meghan markle",
       "approx_searches": "200+",
       "published_at": "2026-12-05T08:40:00Z",
       "related_news_urls": [
-        "https://people.com/meghan-markle-family-photo-displayed-fireplace-new-video-12324706",
-        "https://www.eonline.com/news/1438605/meghan-markle-has-fireplace-photo-with-prince-harry-in-u-k-home",
-        "https://whatmeghanwore.net/meghans-exciting-new-pinot-noir-joins-the-as-ever-wine-collection/"
+        "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+        "https://www.telegraph.co.uk/news/2026/12/05/harry-meghan-sussexes-how-to-get-free-police-protection/",
+        "https://www.bbc.com/news/articles/c63dg0793zyvo"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKfSvwvHUWWUO2o6bNAoN65nSG5FoAddfmXKXBZfYcZ2wEmGrA_n0Kv4TCR8",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFvy3yLG05wQqfmqW4aOVOEWPSf3DOCNHwY1zLnMwHSnCQ0bwtwLzEWq63-s4",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://people.com/meghan-markle-family-photo-displayed-fireplace-new-video-12324706",
-          "title": "Meghan Markle Reveals the Family Photo That’s Displayed on Her Fireplace in New Video",
-          "publisher": "People.com",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXKfSvwvHUWWUO2o6bNAoN65nSG5FoAddfmXKXBZfYcZ2wEmGrA_n0Kv4TCR8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFvy3yLG05wQqfmqW4aOVOEWPSf3DOCNHwY1zLnMwHSnCQ0bwtwLzEWq63-s4"
         },
         {
-          "url": "https://www.eonline.com/news/1438605/meghan-markle-has-fireplace-photo-with-prince-harry-in-u-k-home",
-          "title": "Meghan Markle Gives Peek Inside U.K. Home—Including Personal Photo She Keeps Above Fireplace",
-          "publisher": "E! News",
+          "url": "https://www.telegraph.co.uk/news/2026/12/05/harry-meghan-sussexes-how-to-get-free-police-protection/",
+          "title": "Great news, Harry and Meghan. I know how you can get free police protection",
+          "publisher": "The Telegraph",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSPOe4RKWg050WrkujQuTmE4sldRcR6NnkKk9f5q78ajahvfpF4ux6BPvbFnI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFOiqCouzDhTQH8pP8IAFnN-8gDWLAhzKqgeIdoeePhpvplRqnb7aZJ4H16TY"
         },
         {
-          "url": "https://whatmeghanwore.net/meghans-exciting-new-pinot-noir-joins-the-as-ever-wine-collection/",
-          "title": "Meghan’s Exciting New Pinot Noir Joins the As Ever Wine Collection",
-          "publisher": "What Meghan Wore",
+          "url": "https://www.bbc.com/news/articles/c63dg0793zyvo",
+          "title": "Duke and Duchess of Sussex denied extra police protection",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5oKQ-cVak9ETPVWeNRNes8pwJqhEkKGWgxLsfX7OqDRfRby9i47Gz9SherSY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGz2p3_u5EoWQ41FaCqxRO34Pzx55VLbG2OZsAeMULSQW1RIjevQ3fRxMvN08"
         }
       ]
     },
@@ -147,78 +322,8 @@
       ]
     },
     {
-      "query": "attack on titan 3",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T08:00:00Z",
-      "related_news_urls": [
-        "https://gameinformer.com/impressions/2026/12/03/attack-on-titan-3-review-in-progress-a-titan-sized-order-im-not-sure-it-can",
-        "https://www.dualshockers.com/aot-3-review/",
-        "https://pk.ign.com/attack-on-titan-3/264856/attack-on-titan-3-official-explorations-within-the-walls-gameplay"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4a1vk4D7pSbTPPIujYMDIj7w__7M_IXkU-_qN4n-5IE0tD5GHY99XBDl2CEQ",
-      "image_credit": "Game Informer",
-      "news": [
-        {
-          "url": "https://gameinformer.com/impressions/2026/12/03/attack-on-titan-3-review-in-progress-a-titan-sized-order-im-not-sure-it-can",
-          "title": "Attack On Titan 3 Review In Progress – A Titan-Sized Order I'm Not Sure It Can Live Up To",
-          "publisher": "Game Informer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4a1vk4D7pSbTPPIujYMDIj7w__7M_IXkU-_qN4n-5IE0tD5GHY99XBDl2CEQ"
-        },
-        {
-          "url": "https://www.dualshockers.com/aot-3-review/",
-          "title": "A.O.T. 3 Review: An Accurate Anime Adaptation",
-          "publisher": "DualShockers",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4Tu3S3SfHHE_WirLK_64Oj3DoMk2fClT7xx6jgIJLDpzZlqQvDOFbuTw1nVM"
-        },
-        {
-          "url": "https://pk.ign.com/attack-on-titan-3/264856/attack-on-titan-3-official-explorations-within-the-walls-gameplay",
-          "title": "Attack on Titan 3 - Official ‘Explorations Within the Walls’ Gameplay",
-          "publisher": "IGN Pakistan",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6_wQlM6snPytRTcdsg2lkfj8TeDh0tYYVu5BzlibHrxwE_N9HxcmmlmarJvc"
-        }
-      ]
-    },
-    {
-      "query": "nicki minaj",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T07:50:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html",
-        "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html",
-        "https://www.reuters.com/business/media-telecom/musk-says-every-child-us-will-get-two-spacex-shares-2026-11-26/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQko_OxgRHtwnMdvJYjRF-N3K2AkAiyh2Oiv05WyncBFNjazBrvC1-mnDuaqDg",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html",
-          "title": "Elon Musk is giving kids SpaceX shares. Here's how to get them.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQko_OxgRHtwnMdvJYjRF-N3K2AkAiyh2Oiv05WyncBFNjazBrvC1-mnDuaqDg"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html",
-          "title": "SpaceX, Musk pledge to donate a share each to active Trump Accounts",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSekuLZaDFTOe-h3vFt3OgtqitlAk72YuGYqT5mvc38JnphTB_YlJQoBTBP784"
-        },
-        {
-          "url": "https://www.reuters.com/business/media-telecom/musk-says-every-child-us-will-get-two-spacex-shares-2026-11-26/",
-          "title": "Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbqJ5XX39LaYFE22MLxzG3wt89qGY93gL9znN4J-PdlrJTEIeIp5BU-QGf1UE"
-        }
-      ]
-    },
-    {
       "query": "elves brener",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-05T07:50:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/mma/articles/elves-brener-vs-mateusz-rebecki-162237039.html",
@@ -248,111 +353,6 @@
           "publisher": "sports.betmgm.com",
           "description": "",
           "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "panchayat season 5",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T07:50:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66140459/?ref_=int_nwr_1",
-        "https://www.brandinginasia.com/kevin-pietersen-turns-tourism-ambassador-for-prime-videos-panchayat-teaser/",
-        "https://www.indianlink.com.au/panchayat-why-the-diaspora-loves-indias-small-town-stories/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPCvPNdnL7PuBGwA9jxm5WC33NVk1wak5IZadI3dSEvMm6IDRUVGDtwt2ZVl8",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66140459/?ref_=int_nwr_1",
-          "title": "Panchayat Season 5 Ending Explained And Series Recap: Is This the End of Sachiv And Phulera’s Story?",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPCvPNdnL7PuBGwA9jxm5WC33NVk1wak5IZadI3dSEvMm6IDRUVGDtwt2ZVl8"
-        },
-        {
-          "url": "https://www.brandinginasia.com/kevin-pietersen-turns-tourism-ambassador-for-prime-videos-panchayat-teaser/",
-          "title": "Kevin Pietersen Turns Tourism Ambassador for Prime Video’s ‘Panchayat’ Teaser",
-          "publisher": "Branding in Asia",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM9mrd2hjMqHjgDsa5AmIhTlAhQHCuh7PhCVrrGvronN_ASQaQ2dudKsKlX2k"
-        },
-        {
-          "url": "https://www.indianlink.com.au/panchayat-why-the-diaspora-loves-indias-small-town-stories/",
-          "title": "Panchayat: Why the diaspora loves India’s small-town stories",
-          "publisher": "Indian Link",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwPggzlYude5LjTWgPHuM7tSCCXWeSWJg0jh8BBemM0LeZ3vWoHU5Q2opAWNA"
-        }
-      ]
-    },
-    {
-      "query": "robin williams",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T07:50:00Z",
-      "related_news_urls": [
-        "https://people.com/robin-williams-ex-wife-marsha-garces-reveals-the-painstaking-lengths-the-actor-took-to-transform-into-mrs-doubtfire-12337561",
-        "https://parade.com/news/mrs-doubtfire-director-honored-for-letting-robin-williams-improvise-one-more-take-boss",
-        "https://demokratis.co.id/en/garces-williams-praises-columbus"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfp0VpqLAl7u3TwiLxpf4Jz9HQlAUACNqWAQzO9UII7Van6jZpXZe5Nou9a_A",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/robin-williams-ex-wife-marsha-garces-reveals-the-painstaking-lengths-the-actor-took-to-transform-into-mrs-doubtfire-12337561",
-          "title": "Robin Williams’ Ex-Wife Marsha Garces Reveals Painstaking Lengths the Actor Took to Transform into Mrs. Doubtfire",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfp0VpqLAl7u3TwiLxpf4Jz9HQlAUACNqWAQzO9UII7Van6jZpXZe5Nou9a_A"
-        },
-        {
-          "url": "https://parade.com/news/mrs-doubtfire-director-honored-for-letting-robin-williams-improvise-one-more-take-boss",
-          "title": "‘Mrs. Doubtfire’ Director Honored for Letting Robin Williams Improvise: ‘One More Take, Boss’",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo8wiYvRoEJ2mZqFWMgUzi4c0Rvpb1araJf-UfMCbnF4AGuYrpOMivk6jVVic"
-        },
-        {
-          "url": "https://demokratis.co.id/en/garces-williams-praises-columbus",
-          "title": "Marsha Garces Williams Praises Chris Columbus for Supporting Robin Williams",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw0YA0jmmf9MHI_mEn6anIv7_M86JeS9-e1AcwYbW2Wr2Kx6RYO-TgIuKkvPc"
-        }
-      ]
-    },
-    {
-      "query": "brock purdy 49ers",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T07:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-        "https://www.nfl.com/news/brock-purdy-not-traveling-with-49ers-questionable-to-play-sunday-vs-giants",
-        "https://www.49ers.com/news/brock-purdy-set-to-return-deebo-samuel-sr-out-vs-giants-practice-report-sfvsnyg"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqCZbDKQx5M7OHrkK4lVheLaAhjm2isvn7GRbYR-OjdQA8v_3bvjUe18mSRRU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-          "title": "49ers QB Purdy (ankle) 'good to go' vs. Giants, says Shanahan",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqCZbDKQx5M7OHrkK4lVheLaAhjm2isvn7GRbYR-OjdQA8v_3bvjUe18mSRRU"
-        },
-        {
-          "url": "https://www.nfl.com/news/brock-purdy-not-traveling-with-49ers-questionable-to-play-sunday-vs-giants",
-          "title": "QB Brock Purdy (personal) not traveling with 49ers, questionable to play Sunday vs Giants",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkgcC0xjUsUZmYCadQ8IaGhQyJzi7SAgcrHSGz_na0K555_5Gd8EChelIqd2A"
-        },
-        {
-          "url": "https://www.49ers.com/news/brock-purdy-set-to-return-deebo-samuel-sr-out-vs-giants-practice-report-sfvsnyg",
-          "title": "Brock Purdy Set to Return, Deebo Samuel Sr. OUT vs. Giants | Practice Report #SFvsNYG",
-          "publisher": "San Francisco 49ers",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQAhbTfnQX2w7l23BSSwQ6wIMc60WrP2nsH6ZGZxZIeXwxff91uR489l9arpI"
         }
       ]
     }
