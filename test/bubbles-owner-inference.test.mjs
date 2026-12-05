@@ -129,3 +129,21 @@ test('missing Watson credential never uses shared inference',async()=>{
   /owner_inference_unavailable/
  );
 });
+
+test('owner provider HTTP 429 preserves backpressure even without JSON',async()=>{
+ let calls=0;
+ const selected=await selectOwnerInference(req('Bearer owner-test'),make(),async()=>{
+  calls++;
+  return new Response('upstream busy',{status:429,headers:{'Retry-After':'37'}});
+ });
+ await assert.rejects(selected.AI.run('@cf/openai/gpt-oss-20b',{}),error=>
+  error.status===429&&error.code==='provider_rate_limited'&&error.retryAfter==='37');
+ assert.equal(calls,1);
+});
+
+test('owner daily allocation remains distinct from temporary throttling',async()=>{
+ const selected=await selectOwnerInference(req('Bearer owner-test'),make(),async()=>
+  Response.json({success:false,errors:[{code:1000},{code:4006}]},{status:429}));
+ await assert.rejects(selected.AI.run('@cf/openai/gpt-oss-120b',{}),error=>
+  error.status===429&&error.code===4006);
+});
