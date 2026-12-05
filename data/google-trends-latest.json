@@ -3,21 +3,343 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T02:31:14.350114Z",
+  "checked_at": "2026-12-05T03:01:10.766629Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "sabres",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T02:40:00Z",
+      "related_news_urls": [
+        "https://www.sportsnet.ca/nhl/article/sabres-samuelsson-out-at-least-a-month-with-lower-body-injury/",
+        "https://www.tsn.ca/nhl/article/sabres-d-samuelsson-to-miss-a-month-with-a-lower-body-injury/",
+        "https://www.prohockeyrumors.com/2026/12/mattias-samuelsson-to-miss-at-least-a-month.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaojohIIoE4-qXpoeg31-lRnuHUCvqN2-zIvTcG0Ch_9kUcjMKdzPsk_WIETY",
+      "image_credit": "Sportsnet.ca",
+      "news": [
+        {
+          "url": "https://www.sportsnet.ca/nhl/article/sabres-samuelsson-out-at-least-a-month-with-lower-body-injury/",
+          "title": "Sabres' Samuelsson out at least a month with lower-body injury",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaojohIIoE4-qXpoeg31-lRnuHUCvqN2-zIvTcG0Ch_9kUcjMKdzPsk_WIETY"
+        },
+        {
+          "url": "https://www.tsn.ca/nhl/article/sabres-d-samuelsson-to-miss-a-month-with-a-lower-body-injury/",
+          "title": "Buffalo Sabres D Mattias Samuelsson to miss a month with a lower-body injury",
+          "publisher": "TSN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg81BNLSFcwJ5UnPUef9UZNcLBI51gN3DVorfbZSB0N3pUDMdpEYf7ss1SpgY"
+        },
+        {
+          "url": "https://www.prohockeyrumors.com/2026/12/mattias-samuelsson-to-miss-at-least-a-month.html",
+          "title": "Mattias Samuelsson To Miss At Least A Month",
+          "publisher": "Pro Hockey Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkW6VkTb1sN74NKwzznqni5dHdcAuiZaa1K5W8OL-5Wsh72B1Yc_idPJxjvLo"
+        }
+      ]
+    },
+    {
+      "query": "haley stevens",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T02:40:00Z",
+      "related_news_urls": [
+        "https://thehill.com/homenews/senate/6257359-slotkin-stevens-senate-leadership-vote/",
+        "https://www.freep.com/story/news/politics/2026/12/04/stevens-slotkin-online-jabs-van-hollen-schumer-el-sayed/93083623007/",
+        "https://jewishinsider.com/2026/12/stevens-blasts-slotkin-israel-derangement-syndrome-van-hollen/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2gA5DZ1IrnCbLqQUv_SHAQ1e3i2EWrrqzU1iAiaiqEJrDRT5PGdfy1uiea8o",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/homenews/senate/6257359-slotkin-stevens-senate-leadership-vote/",
+          "title": "Slotkin spokesperson rebuts Stevens on Van Hollen vote: ‘This is false’",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2gA5DZ1IrnCbLqQUv_SHAQ1e3i2EWrrqzU1iAiaiqEJrDRT5PGdfy1uiea8o"
+        },
+        {
+          "url": "https://www.freep.com/story/news/politics/2026/12/04/stevens-slotkin-online-jabs-van-hollen-schumer-el-sayed/93083623007/",
+          "title": "Stevens, Slotkin camp trade jabs on X. What's being said",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZE4cx77mJ7kVSnkNRWO5-2UQ8R1KOSHER86fjLFdst9D85hISwHt9ulMBRxY"
+        },
+        {
+          "url": "https://jewishinsider.com/2026/12/stevens-blasts-slotkin-israel-derangement-syndrome-van-hollen/",
+          "title": "Haley Stevens blasts Elissa Slotkin for following Democrats’ anti-Israel turn",
+          "publisher": "Jewish Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRydEq465sam17eQY5YJBVKjswpBhsLdBiW98dduLsLVDIoESCBe7zmN_g8FAw"
+        }
+      ]
+    },
+    {
+      "query": "sj sharks",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T02:40:00Z",
+      "related_news_urls": [
+        "https://www.prohockeyrumors.com/2026/12/sharks-activate-kiefer-sherwood-reassign-eric-pohlkamp.html",
+        "https://www.mercurynews.com/2026/12/04/san-jose-sharks-kiefer-sherwood-new-york-islanders/",
+        "https://www.rotowire.com/hockey/headlines/kiefer-sherwood-injury-skating-in-regular-sweater-602080"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhj6oZ3kvu1o4L3cLTVj0gE4T3GwB7lzaSxJjWf-LnU3L3KJsXAjdwyYBOqqM",
+      "image_credit": "Pro Hockey Rumors",
+      "news": [
+        {
+          "url": "https://www.prohockeyrumors.com/2026/12/sharks-activate-kiefer-sherwood-reassign-eric-pohlkamp.html",
+          "title": "Sharks Activate Kiefer Sherwood; Reassign Eric Pohlkamp",
+          "publisher": "Pro Hockey Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhj6oZ3kvu1o4L3cLTVj0gE4T3GwB7lzaSxJjWf-LnU3L3KJsXAjdwyYBOqqM"
+        },
+        {
+          "url": "https://www.mercurynews.com/2026/12/04/san-jose-sharks-kiefer-sherwood-new-york-islanders/",
+          "title": "Sharks get hard-hitting forward back after blowout loss to New York Rangers",
+          "publisher": "The Mercury News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa48QodcqyzO24BzxtpNK7Djlf0-FHyBz8T3w-l_X9F-vChxDSZ9KWHQpfWT4"
+        },
+        {
+          "url": "https://www.rotowire.com/hockey/headlines/kiefer-sherwood-injury-skating-in-regular-sweater-602080",
+          "title": "Kiefer Sherwood Injury: Skating in regular sweater",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-vZHrdouxRRdz-LBAzLn-jbDD1VfSn_m7b2i2-C90L-dn9On7769Epl6BuMk"
+        }
+      ]
+    },
+    {
+      "query": "helen mirren",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T02:30:00Z",
+      "related_news_urls": [
+        "https://www.filmfocusonline.com/post/a-talent-for-murder-review",
+        "https://www.yahoo.com/entertainment/videos/helen-mirren-explores-dark-side-143200808.html",
+        "https://suaragarut.id/en/helen-mirren-talent-murder-thriller"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIbrqSs87Dbx7oYtsp6LG9bz8eKHRoB6FBybxM24PYAgZoX4mw1UE1MwfeiRo",
+      "image_credit": "Film Focus Online",
+      "news": [
+        {
+          "url": "https://www.filmfocusonline.com/post/a-talent-for-murder-review",
+          "title": "'A Talent for Murder' Review: Helen Mirren Elevates a Stylish Literary Thriller",
+          "publisher": "Film Focus Online",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIbrqSs87Dbx7oYtsp6LG9bz8eKHRoB6FBybxM24PYAgZoX4mw1UE1MwfeiRo"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/videos/helen-mirren-explores-dark-side-143200808.html",
+          "title": "Helen Mirren Explores the Dark Side of Crime in 'A Talent for Murder'",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRb17vPYZDZgxgfCMRLP14KuuVXRBHqtnH-Osz9aI_rJEwOLlNyJN9OJFce78E"
+        },
+        {
+          "url": "https://suaragarut.id/en/helen-mirren-talent-murder-thriller",
+          "title": "Helen Mirren Leads A Talent for Murder Thriller",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXChSZg5Szkd77m08kkNKCII5L1afbJuy-ke5AOMq-5xKD-MC46ljNnCfFBfg"
+        }
+      ]
+    },
+    {
+      "query": "moriah murray altercation",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T02:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+        "https://sports.yahoo.com/womens-college-basketball/breaking-news/article/kiyomi-mcmiller-jade-weathersby-dismissed-from-florida-womens-basketball-team-235027541.html",
+        "https://www.cbssports.com/womens-college-basketball/news/florida-womens-basketball-kiyomi-mcmiller-dismissed-from-program/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCbtubVZNEERUY27w9k1IdK4QtX_bG14b5WQQ-gXg1v8X0cFIGLFTnBGqwBrc",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+          "title": "In social media post, Florida's Murray confirms she was 'physically attacked'",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCbtubVZNEERUY27w9k1IdK4QtX_bG14b5WQQ-gXg1v8X0cFIGLFTnBGqwBrc"
+        },
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/breaking-news/article/kiyomi-mcmiller-jade-weathersby-dismissed-from-florida-womens-basketball-team-235027541.html",
+          "title": "Kiyomi McMiller, Jade Weathersby dismissed from Florida women's basketball team",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3ct42uWzppNkLm2dMOJf8FUZvWz8qChWpzFz5bpwKNgqDXgrARKi9e-RchT8"
+        },
+        {
+          "url": "https://www.cbssports.com/womens-college-basketball/news/florida-womens-basketball-kiyomi-mcmiller-dismissed-from-program/",
+          "title": "Florida coach defends dismissal of Kiyomi McMiller, two others after altercation: 'Character is everything'",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNrF82s4bLTJ5SU1dnXZXq-nV4H_7trgIseiN3xVxIQw3VRsAMa4t5SX31Aqo"
+        }
+      ]
+    },
+    {
+      "query": "jalen brown",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T02:30:00Z",
+      "related_news_urls": [
+        "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-update-status-jaylen-brown-stats-dean-wade-nick-nurse-roster-depth-chart-atl/",
+        "https://www.libertyballers.com/76ers-injury-report/103396/jaylen-brown-dean-wade-remain-out-for-sixers-cup-quarterfinal-vs-hawks",
+        "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/03/full-injury-report-for-jaylen-brown-sixers-vs-hawks-in-nba-cup/93068201007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu4MBM9DzOcMjNKnP3JOqwgqOHRV3ekkUtLAIkKpgxKFG5c_yWzJO_GLfOX0I",
+      "image_credit": "PhillyVoice",
+      "news": [
+        {
+          "url": "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-update-status-jaylen-brown-stats-dean-wade-nick-nurse-roster-depth-chart-atl/",
+          "title": "Sixers injury notes: Jaylen Brown and Dean Wade updates from Nick Nurse",
+          "publisher": "PhillyVoice",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu4MBM9DzOcMjNKnP3JOqwgqOHRV3ekkUtLAIkKpgxKFG5c_yWzJO_GLfOX0I"
+        },
+        {
+          "url": "https://www.libertyballers.com/76ers-injury-report/103396/jaylen-brown-dean-wade-remain-out-for-sixers-cup-quarterfinal-vs-hawks",
+          "title": "Jaylen Brown, Dean Wade remain out for Sixers Cup quarterfinal vs. Hawks",
+          "publisher": "Liberty Ballers",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2ERBR5Xw41nQv6g9sh0no1iRtsWhzxtDyFCStYrDcmMw2cj2-pLK9tN8WRZQ"
+        },
+        {
+          "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/03/full-injury-report-for-jaylen-brown-sixers-vs-hawks-in-nba-cup/93068201007/",
+          "title": "Full injury report for Jaylen Brown, Sixers vs. Hawks in NBA Cup",
+          "publisher": "Sixers Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-XE6uBaCBCvk2Xr9jONlnIv085puggjtxo3GhzM4_cz8ilXVsJNM7QhWhf6Q"
+        }
+      ]
+    },
+    {
+      "query": "ncaa volleyball tournament",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-05T02:20:00Z",
+      "related_news_urls": [
+        "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-tournament-live-updates-bracket-scores",
+        "https://huskers.com/news/2026/12/03/no-1-huskers-sweep-knights-in-ncaa-first-round",
+        "https://www.1011now.com/2026/12/04/nebraska-volleyball-team-wins-with-three-set-sweep-over-fairleigh-dickinson/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToyKaYnC8ncYTMZedMa9uebUu-iCbtOXvVfVNVTvwcolLLgJ1NqS9cn7gQPdM",
+      "image_credit": "NCAA.com",
+      "news": [
+        {
+          "url": "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-tournament-live-updates-bracket-scores",
+          "title": "NCAA women’s volleyball tournament: Live updates, bracket, scores",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToyKaYnC8ncYTMZedMa9uebUu-iCbtOXvVfVNVTvwcolLLgJ1NqS9cn7gQPdM"
+        },
+        {
+          "url": "https://huskers.com/news/2026/12/03/no-1-huskers-sweep-knights-in-ncaa-first-round",
+          "title": "No. 1 Huskers Sweep FDU in NCAA First Round - University of Nebraska - Official Athletics Website",
+          "publisher": "huskers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUpJqq3w5MAGhwTdgsK3BQCqpFXSj27JjvDb34on8GRGTI-vNgXuVmbU8ayJU"
+        },
+        {
+          "url": "https://www.1011now.com/2026/12/04/nebraska-volleyball-team-wins-with-three-set-sweep-over-fairleigh-dickinson/",
+          "title": "Nebraska volleyball team wins with a three-set sweep over Fairleigh Dickinson",
+          "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDvrjdd44_wIC2CWq3Pd-iWWi8rqWWBUR6_GdtXExbT59-MmobFeQGi7KgTvo"
+        }
+      ]
+    },
+    {
+      "query": "mavs vs spurs",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T02:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/spurs-vs-mavericks-injury-report-225638543.html",
+        "https://bleacherreport.com/liveblogs/25541376-san-antonio-spurs-vs-dallas-mavericks-live-nba-cup-updates-scores-and-highlights",
+        "https://www.dallasnews.com/sports/mavericks/article/mavericks-spurs-nba-cup-quarterfinal-preview-22562654.php"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVDBGl2oPRkWFo_EPhPpvQceSBm8fllSsWACgSSoW7hu7BY1hE6stu74ZxdHA",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/spurs-vs-mavericks-injury-report-225638543.html",
+          "title": "Spurs vs. Mavericks Injury Report: 5 Players Ruled Out",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVDBGl2oPRkWFo_EPhPpvQceSBm8fllSsWACgSSoW7hu7BY1hE6stu74ZxdHA"
+        },
+        {
+          "url": "https://bleacherreport.com/liveblogs/25541376-san-antonio-spurs-vs-dallas-mavericks-live-nba-cup-updates-scores-and-highlights",
+          "title": "San Antonio Spurs vs. Dallas Mavericks Live NBA Cup Updates, Scores and Highlights",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuexan4X8jer1BWHLhK8i094iAw7jfNPYSje6AHUE11WnflZkElBZ9zWw9vsc"
+        },
+        {
+          "url": "https://www.dallasnews.com/sports/mavericks/article/mavericks-spurs-nba-cup-quarterfinal-preview-22562654.php",
+          "title": "Young Mavericks team gets its first taste of postseason in NBA Cup showdown with Spurs",
+          "publisher": "Dallas News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRS-MY1rVWk8Ljaw_cTWtKC8S7oY3-eOVaxxWTk3xaHpZ3nuNsCKi2MbhBTD_k"
+        }
+      ]
+    },
+    {
+      "query": "social security 3.6 percent raise",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T02:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/economy/policy/articles/why-2027-social-security-raise-102455033.html",
+        "https://www.al.com/news/2026/12/when-does-social-securitys-new-benefit-increase-start-why-some-people-get-more-money-this-month.html",
+        "https://www.fool.com/retirement/2026/11/28/first-time-in-4-years-35-million-social-security-retirees-receive-rare-bonus-courtesy-of-donald-trump/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAaVVkaNz5EqNFH6Zz3zZS57vqchwi6VEMAVUouTPe8ZgjiUWw5_7vV1ggtGs",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/economy/policy/articles/why-2027-social-security-raise-102455033.html",
+          "title": "Why Your 2027 Social Security Raise Could Cost You More in Taxes Than You Think",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAaVVkaNz5EqNFH6Zz3zZS57vqchwi6VEMAVUouTPe8ZgjiUWw5_7vV1ggtGs"
+        },
+        {
+          "url": "https://www.al.com/news/2026/12/when-does-social-securitys-new-benefit-increase-start-why-some-people-get-more-money-this-month.html",
+          "title": "When does Social Security’s new benefit increase start? Why some people get more money this month",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeT6ibLAxIm0wUvdeiO4AimNQam2LsxM34xv3xcOdrCpLF_qjz5iuoHx5bgDA"
+        },
+        {
+          "url": "https://www.fool.com/retirement/2026/11/28/first-time-in-4-years-35-million-social-security-retirees-receive-rare-bonus-courtesy-of-donald-trump/",
+          "title": "For the First Time in 4 Years, Up to 35 Million Social Security Retirees Will Receive a Rare \"Bonus,\" Courtesy of President Donald Trump",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTs4G6naYfVh8cTqQv6N9IBFNZ3PZ-M9WhuqRUmV-azkpbQ8LzfsabqCzsvho"
+        }
+      ]
+    },
     {
       "query": "kraken vs ducks",
       "approx_searches": "2000+",
       "published_at": "2026-12-05T02:10:00Z",
       "related_news_urls": [
+        "https://www.prohockeyrumors.com/2026/12/ducks-activate-leo-carlsson-off-of-ir.html",
         "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-anaheim-ducks-prediction-odds-2026-12-04/",
-        "https://www.nytimes.com/athletic/7837220/2026/12/04/kraken-vs-ducks-stream-how-to-watch-dec-4/",
-        "https://ripcityradio.iheart.com/content/2026-12-04-brandon-montour-december-4-preview-vs-the-ducks/"
+        "https://www.nhl.com/ducks/news/preview-carlsson-returns-to-lineup-as-ducks-take-on-kraken"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRptRmJxCuTx8jPwORNOCmu0pvSL7nlI3tKoi06s100a3NkS7ULBmv0NDuddJ0",
-      "image_credit": "Sportsgambler",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrNNJj4MJEr3okuhHsv7PA44vKIEp72hoxY7mBxvRr-nLBP3maylnDkTtoolU",
+      "image_credit": "Pro Hockey Rumors",
       "news": [
+        {
+          "url": "https://www.prohockeyrumors.com/2026/12/ducks-activate-leo-carlsson-off-of-ir.html",
+          "title": "Ducks Activate Leo Carlsson Off Of IR",
+          "publisher": "Pro Hockey Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrNNJj4MJEr3okuhHsv7PA44vKIEp72hoxY7mBxvRr-nLBP3maylnDkTtoolU"
+        },
         {
           "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-anaheim-ducks-prediction-odds-2026-12-04/",
           "title": "Seattle Kraken vs Anaheim Ducks Prediction, Picks & Odds | 04 Dec 2026",
@@ -26,325 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRptRmJxCuTx8jPwORNOCmu0pvSL7nlI3tKoi06s100a3NkS7ULBmv0NDuddJ0"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7837220/2026/12/04/kraken-vs-ducks-stream-how-to-watch-dec-4/",
-          "title": "How to watch Kraken vs. Ducks: TV channel and streaming options for December 4",
-          "publisher": "The New York Times",
+          "url": "https://www.nhl.com/ducks/news/preview-carlsson-returns-to-lineup-as-ducks-take-on-kraken",
+          "title": "PREVIEW: Carlsson Returns to Lineup as Ducks Take On Kraken | Anaheim Ducks",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHx6AnuyPOo-6n1ldvtXhnVD994_GrN8gPCPPsy6Cf6btQ0-IPaphmIC4hK3Y"
-        },
-        {
-          "url": "https://ripcityradio.iheart.com/content/2026-12-04-brandon-montour-december-4-preview-vs-the-ducks/",
-          "title": "Brandon Montour December 4 Preview vs. the Ducks",
-          "publisher": "Rip City Radio 620 Portland",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIKzRsP-xjdGj_x2NfWdnOUen_0wgJVqrXYLWVhUXHgq7b1Pu94z7mszXWACg"
-        }
-      ]
-    },
-    {
-      "query": "adem bona",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T02:10:00Z",
-      "related_news_urls": [
-        "https://www.phillyvoice.com/sixers-news-76ers-draft-picks-analysis-adem-bona-nick-nurse-depth-chart-rotation-nba-trade-rumors/",
-        "https://sports.yahoo.com/nba/articles/joel-embiid-won-big-way-150003005.html",
-        "https://thesixersense.com/adem-bona-looked-finished-with-76ers-until-challenged-nikola-jokic"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjmgaEtepAydE4oM8jk8cE06TsQQjafFSeDTjlZNOLhAC6sp3DqbW5FK9LRLQ",
-      "image_credit": "PhillyVoice",
-      "news": [
-        {
-          "url": "https://www.phillyvoice.com/sixers-news-76ers-draft-picks-analysis-adem-bona-nick-nurse-depth-chart-rotation-nba-trade-rumors/",
-          "title": "Sixers mailbag: Adem Bona's ideal role and most valuable tradable draft picks",
-          "publisher": "PhillyVoice",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjmgaEtepAydE4oM8jk8cE06TsQQjafFSeDTjlZNOLhAC6sp3DqbW5FK9LRLQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/joel-embiid-won-big-way-150003005.html",
-          "title": "Joel Embiid Won in Big Way in 76ers' Last Game Without Even Playing",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKFgCqGDnPhIKx_uXZLJrpLM8mkUMW36gS4CaNvU6NJryYR7NOJ5K2B4MkJkU"
-        },
-        {
-          "url": "https://thesixersense.com/adem-bona-looked-finished-with-76ers-until-challenged-nikola-jokic",
-          "title": "Adem Bona looked finished with the 76ers until he challenged Nikola Jokic",
-          "publisher": "The Sixer Sense",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrJrsH8O6Pgp5sEFIvIL7z0fajb6eKrD0br3REp5x-VU8tSzfuWE6l_FBc8X0"
-        }
-      ]
-    },
-    {
-      "query": "tatum paxley",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T02:10:00Z",
-      "related_news_urls": [
-        "https://www.wwe.com/shows/smackdown/2026-12-04",
-        "https://bleacherreport.com/liveblogs/25541212-wwe-smackdown-live-updates-results-and-highlights-after-survivor-series-wargames-2026",
-        "https://www.cbssports.com/wwe/news/wwe-smackdown-results-live-updates-grades-for-december-4/live/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK9iJp7vophpLy7KsEYOGyPMoqSpn86942UABQiKlWwjTWr7L-LpDsWGnnc4w",
-      "image_credit": "WWE",
-      "news": [
-        {
-          "url": "https://www.wwe.com/shows/smackdown/2026-12-04",
-          "title": "SmackDown preview, Dec. 4, 2026: Cody Rhodes to address the turbulent events from Survivor Series",
-          "publisher": "WWE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK9iJp7vophpLy7KsEYOGyPMoqSpn86942UABQiKlWwjTWr7L-LpDsWGnnc4w"
-        },
-        {
-          "url": "https://bleacherreport.com/liveblogs/25541212-wwe-smackdown-live-updates-results-and-highlights-after-survivor-series-wargames-2026",
-          "title": "WWE SmackDown Live Updates, Results and Highlights After Survivor Series WarGames 2026",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkCKrl08tHCwg4ux4M5upSU75i6k0N-A7wqBc_7pbQUqQIpqGIzAYAGkmGGUY"
-        },
-        {
-          "url": "https://www.cbssports.com/wwe/news/wwe-smackdown-results-live-updates-grades-for-december-4/live/",
-          "title": "WWE SmackDown results, live updates and grades for Dec. 4 as Cody Rhodes addresses Survivor Series loss",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEnlf_DWRUGqh2OV-kK9l8qNbQ9yNi9CxDq_qWsb8uwc9KaZPEt6uB-8wI_pE"
-        }
-      ]
-    },
-    {
-      "query": "jude law",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T02:10:00Z",
-      "related_news_urls": [
-        "https://editorial.rottentomatoes.com/guide/michael-caine-movies-ranked/",
-        "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-        "https://www.hollywoodreporter.com/lists/michael-caine-top-12-performances/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQER1JWkcQ8vypmUz12vwmt-hTqJKvpJBkj5qNFT9tZpD8ecBPIYaNUQe8OeOY",
-      "image_credit": "Rotten Tomatoes",
-      "news": [
-        {
-          "url": "https://editorial.rottentomatoes.com/guide/michael-caine-movies-ranked/",
-          "title": "Michael Caine Movies Ranked by Tomatometer",
-          "publisher": "Rotten Tomatoes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQER1JWkcQ8vypmUz12vwmt-hTqJKvpJBkj5qNFT9tZpD8ecBPIYaNUQe8OeOY"
-        },
-        {
-          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
-          "title": "Michael Caine Dead: Oscar-Winning Actor Of 'Hannah And Her Sisters', 'Alfie' Was 93.",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGIiTxQJcIiRkUNewQcrMMRImAfvrnJNFok-BXO0-BERVvFU3yd5g09xUGhys"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/lists/michael-caine-top-12-performances/",
-          "title": "Michael Caine’s Top 12 Performances",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNgDiNPz6zPwkPF_Nqw-5vOeCYESX9w3vofo9vaLeG-hIG42wNJeFuf7_mjds"
-        }
-      ]
-    },
-    {
-      "query": "andrew wiggins",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T02:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/andrew-wiggins-decline-created-64-134204843.html",
-        "https://www.rotowire.com/basketball/headlines/andrew-wiggins-news-rough-season-continues-541989",
-        "https://allucanheat.com/andrew-wiggins-is-playing-his-way-out-of-the-rotation-and-off-the-heat"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-FLJLZixLsa0X201gU-gKbx9WvLUZE_R_wVrHBajnfPVevPSYFoLZ-g-vnws",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/andrew-wiggins-decline-created-64-134204843.html",
-          "title": "Andrew Wiggins’ Decline Has Created A $64 Million Problem For The Miami Heat",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-FLJLZixLsa0X201gU-gKbx9WvLUZE_R_wVrHBajnfPVevPSYFoLZ-g-vnws"
-        },
-        {
-          "url": "https://www.rotowire.com/basketball/headlines/andrew-wiggins-news-rough-season-continues-541989",
-          "title": "Andrew Wiggins News: Rough season continues",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAYXDi_3mNSeh7D6iOx4zIi_x3KCNTIh5Noy0Czr4Nnlwto2dNuT-BmMTUZ5Q"
-        },
-        {
-          "url": "https://allucanheat.com/andrew-wiggins-is-playing-his-way-out-of-the-rotation-and-off-the-heat",
-          "title": "Andrew Wiggins is playing his way out of the rotation (and off the Heat)",
-          "publisher": "All U Can Heat",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBT8bG1MgeMp94DDhnPvJhP_xOYuTcd9ow8mNY5aRpiYyfRyaQO9_EEhp_PUM"
-        }
-      ]
-    },
-    {
-      "query": "arnold schwarzenegger",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T02:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/arnold-schwarzenegger-thinks-alan-ritchson-190654264.html",
-        "https://cwibc.co.id/en/schwarzenegger-ritchson-mr-olympia",
-        "https://www.mensjournal.com/news/what-arnold-schwarzenegger-told-alan-ritchson"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRARrSuMbQMRpm9I8un5TEw3tbjyVqEjTdv0nve5hDShnMzgIUX5FPCTPDUwiM",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/arnold-schwarzenegger-thinks-alan-ritchson-190654264.html",
-          "title": "Arnold Schwarzenegger Thinks Alan Ritchson Could Beat Him at Bodybuilding",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRARrSuMbQMRpm9I8un5TEw3tbjyVqEjTdv0nve5hDShnMzgIUX5FPCTPDUwiM"
-        },
-        {
-          "url": "https://cwibc.co.id/en/schwarzenegger-ritchson-mr-olympia",
-          "title": "Schwarzenegger Says Ritchson Could Beat Him at Mr Olympia",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHPigDKWVTBFdBnIaVlqfbmPOwCAnDojYXUtDep6IvWPs2wnr7bA1Fj5cNTXc"
-        },
-        {
-          "url": "https://www.mensjournal.com/news/what-arnold-schwarzenegger-told-alan-ritchson",
-          "title": "What Arnold Schwarzenegger Told Alan Ritchson That Had ‘Reacher’ Star in Disbelief",
-          "publisher": "Men's Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoZKVZoSJ_OojMUWSs7kN6ZTcCvK7n83CC4VTQyIT2dJD8Hn1tyBemk64AH4E"
-        }
-      ]
-    },
-    {
-      "query": "the beekeeper 2 jason statham",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T02:00:00Z",
-      "related_news_urls": [
-        "https://collider.com/the-beekeeper-2-jason-statham-image/",
-        "https://movieweb.com/the-beekeeper-2-first-look-image/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoZNrwFpClO8QWzhsUCKD3aKhu8WdHq8GZK19UGqMzmRXO1iqm4zEOBBJtKl0",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/the-beekeeper-2-jason-statham-image/",
-          "title": "Jason Statham Officially Returns to the Hive in First Look at ‘The Beekeeper 2’",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoZNrwFpClO8QWzhsUCKD3aKhu8WdHq8GZK19UGqMzmRXO1iqm4zEOBBJtKl0"
-        },
-        {
-          "url": "https://movieweb.com/the-beekeeper-2-first-look-image/",
-          "title": "Jason Statham's 'John Wick Meets Taken' Action Thriller Sequel Unleashes New Look Ahead of 2027 Debut",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfRwZHvqIl_BLuVLJrQJySDleCKQ17WCIYkajmOTNzLihMfY4cUkosXSU3WEY"
-        }
-      ]
-    },
-    {
-      "query": "iona basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T02:00:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/quinnipiac-bobcats-vs-iona-gaels-prediction-odds-2026-12-04/",
-        "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/quinnipiac-bobcats-vs-iona-gaels-prediction-12-4-2026-college-basketball-picks-best-bets-odds.html",
-        "https://www.accuscore.com/game/cmx7wo3m9tucbnp01c26o1qsp"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/quinnipiac-bobcats-vs-iona-gaels-prediction-odds-2026-12-04/",
-          "title": "Quinnipiac vs Iona Prediction, Picks & Odds | 04 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hYvvU8Fdyaub-QnNAgEZZ9H540kcmu5JWauguvOqcRhcDKqJwPmT09FP62Q"
-        },
-        {
-          "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/quinnipiac-bobcats-vs-iona-gaels-prediction-12-4-2026-college-basketball-picks-best-bets-odds.html",
-          "title": "Quinnipiac Bobcats vs Iona Gaels Prediction, 12/4/2026 College Basketball Picks, Best Bets & Odds",
-          "publisher": "Doc's Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOa2YlGGasIWHzww2SmEjEB7u84fNydOTtLEiR74pe67Xq2-39Nu54X0TIzDA"
-        },
-        {
-          "url": "https://www.accuscore.com/game/cmx7wo3m9tucbnp01c26o1qsp",
-          "title": "Quinnipiac vs Iona Prediction (Dec 4): Iona 62% — Odds & Live Score",
-          "publisher": "AccuScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVmtI3zGib5jZUvjseqUuxjTgiMqQjVwvMIbJkuZ6iMzDw3q55hUVjcXYuYyE"
-        }
-      ]
-    },
-    {
-      "query": "louisiana high school football scores",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T02:00:00Z",
-      "related_news_urls": [
-        "https://www.nola.com/sports/high_schools/prep_scores/new-orleans-26-playoffs-semifinals-prep-football-scores/article_56cea096-22c1-4e25-a1bb-0511d7c8c097.html",
-        "https://crescentcitysports.com/2026-semifinals-coverage-louisiana-high-school-football-playoffs-scores-reports-live-games/",
-        "https://www.theadvocate.com/baton_rouge/sports/high_schools/scoreboard/preps-br-live-playoffs-semifinals-season/article_2358ee4c-8e27-4ba9-82a8-b9fae6b1470b.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9-hnUGYk-ZswxVMHTUeNxqjcBNujU17rmSFftHaAuPOTZL6Gy2_ha_oT8EQk",
-      "image_credit": "NOLA.com",
-      "news": [
-        {
-          "url": "https://www.nola.com/sports/high_schools/prep_scores/new-orleans-26-playoffs-semifinals-prep-football-scores/article_56cea096-22c1-4e25-a1bb-0511d7c8c097.html",
-          "title": "Live: High school football scores in the New Orleans area for the 2026 semifinals",
-          "publisher": "NOLA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9-hnUGYk-ZswxVMHTUeNxqjcBNujU17rmSFftHaAuPOTZL6Gy2_ha_oT8EQk"
-        },
-        {
-          "url": "https://crescentcitysports.com/2026-semifinals-coverage-louisiana-high-school-football-playoffs-scores-reports-live-games/",
-          "title": "Friday Night Live: Louisiana high school football playoffs (scores, reports, live games)",
-          "publisher": "Crescent City Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9SPSFSmXiK1DOVzQTbYfCKRjVqQBwEhqTiYXVZC_e10GUmQd-W6nOJsICCVc"
-        },
-        {
-          "url": "https://www.theadvocate.com/baton_rouge/sports/high_schools/scoreboard/preps-br-live-playoffs-semifinals-season/article_2358ee4c-8e27-4ba9-82a8-b9fae6b1470b.html",
-          "title": "Live: High school football scores in the Baton Rouge area for the 2026 semifinals",
-          "publisher": "The Advocate",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKPoithXY3GPcgWUEIll4Wvunygq7fi9zirvvrjabX7MfIXyNTcfCfDHupMQc"
-        }
-      ]
-    },
-    {
-      "query": "desoto football",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T02:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/high-school-sports/articles/desotos-dynamic-duo-sarod-baker-232034156.html",
-        "https://www.maxpreps.com/news/WpZmlEoLQkiz3-g12bNzkw/sarod-baker-game-report-vs-richland--how-to-watch.htm",
-        "https://www.usatoday.com/story/sports/high-school/football/2026/11/27/stream-desoto-richland-texas-playoffs/92961352007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYTjrBntKhgAUK3KovwAh82x2z7yvZzPmsC5fGp5Uhk2eTvXrT9gNiqAR_y5Y",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/high-school-sports/articles/desotos-dynamic-duo-sarod-baker-232034156.html",
-          "title": "DeSoto's dynamic duo of SaRod Baker, Wyatt Davis dominate in convincing win over Richland",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYTjrBntKhgAUK3KovwAh82x2z7yvZzPmsC5fGp5Uhk2eTvXrT9gNiqAR_y5Y"
-        },
-        {
-          "url": "https://www.maxpreps.com/news/WpZmlEoLQkiz3-g12bNzkw/sarod-baker-game-report-vs-richland--how-to-watch.htm",
-          "title": "SaRod Baker Game Report: vs Richland + How To Watch",
-          "publisher": "MaxPreps",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw3_RIG6koDG3bw-U3S2dZZ_01KQw4Hd90EcYkRq98EJapwWjRPKby4InA0rQ"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/11/27/stream-desoto-richland-texas-playoffs/92961352007/",
-          "title": "How to watch DeSoto vs Richland Texas football playoffs",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTU9T9tKjfiU40kDv4pySWrktj-m566twypJcFXNoOzoa5YTuqt8stYpW9stec"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIfnmEq4sZDcTgzO10JMTrMp1wPoPtIWEyDwYfU_YI44KNdjsAJNBX7bS73Hg"
         }
       ]
     }
