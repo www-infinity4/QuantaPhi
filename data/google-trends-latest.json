@@ -3,41 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T22:31:09.642255Z",
+  "checked_at": "2026-12-05T23:01:00.328705Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "fc barcelona vs rc celta de vigo standings",
-      "approx_searches": "20000+",
+      "query": "razorback basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T22:20:00Z",
+      "related_news_urls": [
+        "https://www.wholehogsports.com/news/2026/dec/04/arkansas-basketball-vs-oral-roberts-in-north-little-rock-how-to-watch-betting-line-what-to-know/",
+        "https://arkansasrazorbacks.com/mbb-preview-arkansas-vs-oral-roberts-at-north-little-rock/",
+        "https://247sports.com/college/arkansas/article/arkansas-basketball-oral-roberts-game-preview-notebook--293888778/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSShR-TdHjNSWiN5BSqNnpHmy-3GETx9cC_Nd26hTtgfnwL-MS2_5E3k_Egkcw",
+      "image_credit": "Whole Hog Sports",
+      "news": [
+        {
+          "url": "https://www.wholehogsports.com/news/2026/dec/04/arkansas-basketball-vs-oral-roberts-in-north-little-rock-how-to-watch-betting-line-what-to-know/",
+          "title": "Arkansas basketball vs. Oral Roberts in North Little Rock: How to watch, betting line, what to know",
+          "publisher": "Whole Hog Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSShR-TdHjNSWiN5BSqNnpHmy-3GETx9cC_Nd26hTtgfnwL-MS2_5E3k_Egkcw"
+        },
+        {
+          "url": "https://arkansasrazorbacks.com/mbb-preview-arkansas-vs-oral-roberts-at-north-little-rock/",
+          "title": "MBB Preview: Arkansas vs Oral Roberts at North Little Rock",
+          "publisher": "Arkansas Razorbacks",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFXB1BfuULJoIeEsSNL6o4Qz4OCFcLb03uJI0zTgThMaHuB-5zQOyT_r6Ar7s"
+        },
+        {
+          "url": "https://247sports.com/college/arkansas/article/arkansas-basketball-oral-roberts-game-preview-notebook--293888778/",
+          "title": "Hogs return to Central Arkansas for clash with undersized, scrappy Oral Roberts squad",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxfJ7OJ1eN0vX6cgCZLdk17MBKpoAtkZ0BYG-LX_Wq2hL4QK_J0jBWDz9bMUM"
+        }
+      ]
+    },
+    {
+      "query": "chris cole",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T22:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/surprising-miami-family-connection-revealed-221629168.html",
+        "https://frontofficesports.com/article/georgia-chris-cole-balancing-football-nil-and-pre-med/",
+        "https://dawgpost.com/s/8614/georgia-football-star-chris-cole-talks-arch-manning-and-texas-football"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREc5QohMqktPgP7Vnh-VWo4KJeBiN0Z4Ty6IzEBCwMRtQgiTV1suFT6PbrA58",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/surprising-miami-family-connection-revealed-221629168.html",
+          "title": "Surprising Miami Family Connection Revealed by Georgia Superstar LB Chris Cole",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREc5QohMqktPgP7Vnh-VWo4KJeBiN0Z4Ty6IzEBCwMRtQgiTV1suFT6PbrA58"
+        },
+        {
+          "url": "https://frontofficesports.com/article/georgia-chris-cole-balancing-football-nil-and-pre-med/",
+          "title": "Georgia’s Chris Cole on Stacking NIL Deals and Balancing Pre-Med",
+          "publisher": "Front Office Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6-fp4JdSTtht85PTQpJ9mBxHDuVFMuDpYwtjvuaG5pgP6Gxm9o-QT9G0hUCI"
+        },
+        {
+          "url": "https://dawgpost.com/s/8614/georgia-football-star-chris-cole-talks-arch-manning-and-texas-football",
+          "title": "Georgia Football Star Chris Cole Talks Arch Manning And Texas Football",
+          "publisher": "Dawg Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTG82Bv9RBKAiVGHnLKk9XcB-50wIhxC4yIKKWWLH4qOZ3Zw_viv69AaWtjkCg"
+        }
+      ]
+    },
+    {
+      "query": "jamaica vs canada",
+      "approx_searches": "500+",
       "published_at": "2026-12-05T22:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cwdr1z4162p2t",
-        "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
-        "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta"
+        "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock",
+        "https://sports.yahoo.com/womens-college-basketball/articles/2026-concacaf-w-championship-final-223000545.html",
+        "https://www.concacaf.com/competitions/w-championship/news/jamaica-to-face-canada-in-2026-concacaf-w-championship-final"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5_IMl_83562QEYxfLDSRfzVtCb7beBSUA6_f6rro5tVbP-uHTsJWyxdp8rnk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock",
+          "title": "Hayes stresses USWNT 'still in development' following Jamaica stunner",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5_IMl_83562QEYxfLDSRfzVtCb7beBSUA6_f6rro5tVbP-uHTsJWyxdp8rnk"
+        },
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/2026-concacaf-w-championship-final-223000545.html",
+          "title": "2026 Concacaf W Championship Final: Match thread and discussion",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT51KIKGctNlDFs-j78ixXOsjqaUHvHB0Me0yUIjGIRTNg7GgsD_ClQy-7EYtE"
+        },
+        {
+          "url": "https://www.concacaf.com/competitions/w-championship/news/jamaica-to-face-canada-in-2026-concacaf-w-championship-final",
+          "title": "Jamaica to Face Canada in 2026 Concacaf W Championship Final",
+          "publisher": "Concacaf | Official Website",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7CrQXwPrZZT3JKWUPioBv4PFTWbq_sEdEDs3Aqb93dmyeDMGyO1zAloOPDeI"
+        }
+      ]
+    },
+    {
+      "query": "la liga stats",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T22:10:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/c6rmgx0ge8vnt",
+        "https://www.espn.com/video/clip/_/id/50692195/racing-santander-vs-deportivo-la-coruna-game-highlights",
+        "https://www.reutersconnect.com/item/real-racing-club-de-santander-v-rc-deportivo-de-a-coruna-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFNIVEZBNQ"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
       "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/cwdr1z4162p2t",
-          "title": "Barcelona vs Celta Vigo: Spanish La Liga stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c6rmgx0ge8vnt",
+          "title": "Racing de Santander vs Deportivo de A Coruña: Spanish La Liga stats & head-to-head",
           "publisher": "BBC",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
         },
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50684948/raphinha-barcelona-100-goals-laliga-brazil",
-          "title": "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
+          "url": "https://www.espn.com/video/clip/_/id/50692195/racing-santander-vs-deportivo-la-coruna-game-highlights",
+          "title": "Racing Santander vs. Deportivo La Coruña - Game Highlights",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEZZGovapuXoCV0nOFav6KSpK0klKj4mV_jd7rt50TFdBUkfGJaiVQeuHiQsA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoCEPnh8KrGs8DXdvbcVvR0v8WBSFDBEKJdnfmXyUzTGW0w3AKTQAPubdVyww"
         },
         {
-          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta",
-          "title": "The squad to face Celta",
-          "publisher": "FC Barcelona",
+          "url": "https://www.reutersconnect.com/item/real-racing-club-de-santander-v-rc-deportivo-de-a-coruna-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFNIVEZBNQ",
+          "title": "Licensable picture: Real Racing Club de Santander v RC Deportivo de A Coruna - LaLiga EA Sports 2026/27",
+          "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT51TNz5zg5z55qqKQdrD99iuyh2HwY-Yfdz6Xgm2elDp_m4tXZm-JWxeuqYow"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGisWS3dbcz0MVOzQH8NoFucf6WN-Ffn2FDbpMp_xdWtO2n7BnDu9EGTfGzYE"
         }
       ]
     },
@@ -48,7 +153,7 @@
       "related_news_urls": [
         "https://www.floracing.com/articles/16508255-gateway-dirt-nationals-2026-day-3-saturday-schedule",
         "https://www.dirtondirt.com/story_14881.html",
-        "https://racingnews.co/2026/12/04/gateway-dirt-nationals-race-results-december-4-2026/"
+        "https://speedsport.com/short-track/dirt-late-models/its-thornton-on-night-two-at-the-dome/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8ncBG6Pto3VdL_MwIgjFnuBiWv1a3xcTGpLtrXwRCg_U3GlQsuqQb0tk_hHk",
       "image_credit": "FloRacing",
@@ -68,11 +173,46 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjt-0KP4So_CCIORMDqfO7g73XoKyQISIWYX5HpWTYnNanL8hk6-5ib3xF6Fs"
         },
         {
-          "url": "https://racingnews.co/2026/12/04/gateway-dirt-nationals-race-results-december-4-2026/",
-          "title": "Gateway Dirt Nationals Race Results: December 4, 2026",
-          "publisher": "RacingNews.co",
+          "url": "https://speedsport.com/short-track/dirt-late-models/its-thornton-on-night-two-at-the-dome/",
+          "title": "It’s Thornton On Night Two At The Dome",
+          "publisher": "speed sport",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaPxaUioSh4mnas6PXg1itTeM_uwInFMtSPvi_cKpxgU3CHJUxcbjxJvRXIA8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdrII63KjYUIsvH3nP71DzYW4t5YmInAE_pGykdht7VZ6ElC72lMRXyZJP0lg"
+        }
+      ]
+    },
+    {
+      "query": "boxing schedule",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T22:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
+        "https://sports.yahoo.com/boxing/live/david-benavidez-vs-michal-cieslak-live-results-round-by-round-updates-ring-walks-for-todays-title-fight-203000111.html",
+        "https://www.cbssports.com/boxing/news/david-benavidez-vs-michal-cieslak-fight-predictions-start-time-odds-undercard-where-to-watch/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
+          "title": "Boxing's top 25 under 25: Fundora takes over No. 1 spot as 10 fighters debut",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8"
+        },
+        {
+          "url": "https://sports.yahoo.com/boxing/live/david-benavidez-vs-michal-cieslak-live-results-round-by-round-updates-ring-walks-for-todays-title-fight-203000111.html",
+          "title": "David Benavidez vs. Michal Cieslak live results, round-by-round updates, ring walks for today's title fight",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuTx9XZJqMOrcaePlENvVPrMh2ssVLbE__wVZTSO65fLHUAWcVFufQZlozHBg"
+        },
+        {
+          "url": "https://www.cbssports.com/boxing/news/david-benavidez-vs-michal-cieslak-fight-predictions-start-time-odds-undercard-where-to-watch/",
+          "title": "David Benavidez vs. Michal Cieslak fight predictions, undercard, odds, start time for title showdown",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9iX_GSwiGATKENuMHZ-jR8J6TfZWSOaEGxtAMqc40-fTiElGtjnac3mGfV_8"
         }
       ]
     },
@@ -82,8 +222,8 @@
       "published_at": "2026-12-05T22:00:00Z",
       "related_news_urls": [
         "https://collider.com/frisco-king-taylor-sheridan-samuel-l-jackson-paramount-plus-december-18/",
-        "https://www.foxnews.com/outkick-culture/taylor-sheridan-dutton-ranch-star-natalie-alyn-lind-looks-unrecognizable-new-darker-hair",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-sheridan-dutton-ranch-bombshell-040558020.html"
+        "https://movieweb.com/marshals-taylor-sheridan-streaming-paramount-plus-hit-2026/",
+        "https://www.imdb.com/news/ni66141575/?ref_=nmnw_art_perm"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQokwuVlqRc96gRcx_JfgrQxDpIb3JjBvmABZQWzcpAoIIiaiv1V-70QcLjPXg",
       "image_credit": "Collider",
@@ -96,94 +236,94 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQokwuVlqRc96gRcx_JfgrQxDpIb3JjBvmABZQWzcpAoIIiaiv1V-70QcLjPXg"
         },
         {
-          "url": "https://www.foxnews.com/outkick-culture/taylor-sheridan-dutton-ranch-star-natalie-alyn-lind-looks-unrecognizable-new-darker-hair",
-          "title": "Taylor Sheridan's 'Dutton Ranch' star Natalie Alyn Lind looks unrecognizable with new darker hair",
-          "publisher": "Fox News",
+          "url": "https://movieweb.com/marshals-taylor-sheridan-streaming-paramount-plus-hit-2026/",
+          "title": "Taylor Sheridan's 2-Part Action Thriller Spin-Off Is One of the Greatest Streaming Hits of the Year",
+          "publisher": "MovieWeb",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHxp0P-VJmdF4p7AshdtzwmtqV_41PDYdCwmJhJsgWir08aw3Z9K8eTb-BUsM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFmXI_uvpN_XlFSjw2ouRR6J4PHBr2UKSB1Ugl2DM00aoiZwzMHAcuQZwVBms"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-sheridan-dutton-ranch-bombshell-040558020.html",
-          "title": "Taylor Sheridan’s ‘Dutton Ranch’ Bombshell Is Unrecognizable After Dramatic Transformation",
-          "publisher": "Yahoo",
+          "url": "https://www.imdb.com/news/ni66141575/?ref_=nmnw_art_perm",
+          "title": "Yellowstone Spinoff Climbs Streaming Charts Ahead of a Pivotal Season 2 Episode",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLJHWfBD26nyr8s6wIxwG-ZUQSha792BT7B_7LnCKiMx4j9HWO4RWpsofjlIg"
-        }
-      ]
-    },
-    {
-      "query": "anthony gordon",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T22:00:00Z",
-      "related_news_urls": [
-        "https://www.idahostatejournal.com/sports/national/spain-la-liga-soccer/image_9a907f91-2c70-5b62-aec8-e7c57bebdb08.html",
-        "https://www.corsicanadailysun.com/sports/national_sports/aptopix-spain-la-liga-soccer/image_797b3b49-3f7d-5717-882d-5ca3c44063c2.html",
-        "https://www.bdtonline.com/sports/national_sports/spain-soccer-la-liga/image_6b557690-7b62-5cfb-8c73-2dfa571ad8ab.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCYyCSGLFYvCKHPamL65d-i09-paCOtGN8M4XXSb_JCp7Gw2Kr2Rgaky6lNOo",
-      "image_credit": "Idaho State Journal",
-      "news": [
-        {
-          "url": "https://www.idahostatejournal.com/sports/national/spain-la-liga-soccer/image_9a907f91-2c70-5b62-aec8-e7c57bebdb08.html",
-          "title": "Spain La Liga Soccer",
-          "publisher": "Idaho State Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCYyCSGLFYvCKHPamL65d-i09-paCOtGN8M4XXSb_JCp7Gw2Kr2Rgaky6lNOo"
-        },
-        {
-          "url": "https://www.corsicanadailysun.com/sports/national_sports/aptopix-spain-la-liga-soccer/image_797b3b49-3f7d-5717-882d-5ca3c44063c2.html",
-          "title": "APTOPIX Spain La Liga Soccer",
-          "publisher": "Corsicana Daily Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNdVRtET_YIKei6qzk7JpDO-ei-6J8Jt7-SBB_WRC2obfMUi_ILje5XqJP7qk"
-        },
-        {
-          "url": "https://www.bdtonline.com/sports/national_sports/spain-soccer-la-liga/image_6b557690-7b62-5cfb-8c73-2dfa571ad8ab.html",
-          "title": "Spain Soccer La Liga",
-          "publisher": "Bluefield Daily Telegraph",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwWOrxja1z3G7OemqKYpO5z4DEyswpN0jGBtlYj74sUGDgk3VlEKV0yWEUKhQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSLkPsEFT73c3oY6FOdiJd1jL_gmfbvTryPHsH2r3McWdhoD3hAlaomihHiuY"
         }
       ]
     },
     {
       "query": "fawn weaver",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-05T22:00:00Z",
       "related_news_urls": [
-        "https://thejasminebrand.com/2026/12/05/uncle-nearest-founder-fawn-weaver-booked-into-texas-jail-reason-behind-detention-remains-unclear/",
-        "https://balleralert.com/fawn-weaver-texas-jail-courtesy-detention/",
-        "https://peradaban.id/en/fawn-weaver-texas-jail-detention"
+        "https://mcobserver.news/news/irving-police-confirm-fawn-weaver-being-held-at-fbis-request/",
+        "https://www.fingers.email/p/fawn-weaver-arrested-in-texas",
+        "https://demokratis.co.id/en/fawn-weaver-texas-jail-detention"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9K2LyLHMjCT3JBVEWKlvjuDf_qJs7-Tvo4OmzsrM4rUxkxxurqGCZrePNOMQ",
-      "image_credit": "theJasmineBRAND",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeG9WfIe5RkwXCfIjkdzohmTJwLgb4XEyaMuhfAyZCtlH_LTjD1yxPSYZUERk",
+      "image_credit": "Moore County Observer",
       "news": [
         {
-          "url": "https://thejasminebrand.com/2026/12/05/uncle-nearest-founder-fawn-weaver-booked-into-texas-jail-reason-behind-detention-remains-unclear/",
-          "title": "Uncle Nearest Founder Fawn Weaver Booked Into Texas Jail, Reason Behind Detention Remains Unclear",
-          "publisher": "theJasmineBRAND",
+          "url": "https://mcobserver.news/news/irving-police-confirm-fawn-weaver-being-held-at-fbis-request/",
+          "title": "Irving police confirm Fawn Weaver being held at FBI’s request",
+          "publisher": "Moore County Observer",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9K2LyLHMjCT3JBVEWKlvjuDf_qJs7-Tvo4OmzsrM4rUxkxxurqGCZrePNOMQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeG9WfIe5RkwXCfIjkdzohmTJwLgb4XEyaMuhfAyZCtlH_LTjD1yxPSYZUERk"
         },
         {
-          "url": "https://balleralert.com/fawn-weaver-texas-jail-courtesy-detention/",
-          "title": "Uncle Nearest Founder Fawn Weaver Booked Into Texas Jail on Courtesy Detention Hold",
-          "publisher": "Baller Alert",
+          "url": "https://www.fingers.email/p/fawn-weaver-arrested-in-texas",
+          "title": "Fawn Weaver arrested in Texas",
+          "publisher": "https://www.fingers.email/",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe17u8O1RSc8FpNiUbNWxpq3m7bLFsA7F-tEQBu1qOjKGR1Cwu34QDlEYWZKU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsAQZaGG0Vrht_GxYvHY7phSoPTD-k87aM0x7SmErFvlcz1nyhZsc0wlZ2-_k"
         },
         {
-          "url": "https://peradaban.id/en/fawn-weaver-texas-jail-detention",
-          "title": "Fawn Weaver Faces Texas Jail Detention Before Court Appeal",
-          "publisher": "Peradaban.id",
+          "url": "https://demokratis.co.id/en/fawn-weaver-texas-jail-detention",
+          "title": "Uncle Nearest Founder Faces Detention in Texas Jail",
+          "publisher": "Demokratis.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0s0ZBQeqb_8KTV6ewU88aFV7PRAtc3ggz-lAby4Ae0vsYCbplsJNYnwdxJf8"
         }
       ]
     },
     {
+      "query": "capitals",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T22:00:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25541758-watch-capitals-hcs-unusual-ejection-video-after-tom-wilsons-penalty-fighting",
+        "https://www.sportsnet.ca/nhl/article/capitals-head-coach-spencer-carbery-ejected-for-delay-of-game/",
+        "https://www.thescore.com/nhl/news/3676517/caps-coach-carbery-ejected-after-players-skate-to-wilson-in-box"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4Sxki27M0q5vmTHx8DawM4GVZ1dv7D7FRex5-3aLwy28PQOTih2Y3B3VY9Fk",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25541758-watch-capitals-hcs-unusual-ejection-video-after-tom-wilsons-penalty-fighting",
+          "title": "Watch Capitals HC's Unusual Ejection in Video After Tom Wilson's Penalty for Fighting",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4Sxki27M0q5vmTHx8DawM4GVZ1dv7D7FRex5-3aLwy28PQOTih2Y3B3VY9Fk"
+        },
+        {
+          "url": "https://www.sportsnet.ca/nhl/article/capitals-head-coach-spencer-carbery-ejected-for-delay-of-game/",
+          "title": "Capitals head coach Spencer Carbery ejected for delay of game",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwkyyAw049wstaRtyDdFkcCRnMXdYPNnzC-xRHqqAfdbCNjSZF4PrMLCQW8Rk"
+        },
+        {
+          "url": "https://www.thescore.com/nhl/news/3676517/caps-coach-carbery-ejected-after-players-skate-to-wilson-in-box",
+          "title": "Caps coach Carbery ejected after players skate to Wilson in box",
+          "publisher": "theScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMzzMHdq8Zs6MUxOl9ihNpMF8rX2hfcEyznMu4r8TtenvjMZvhdK6DBE53GJ8"
+        }
+      ]
+    },
+    {
       "query": "unlv vs san diego st",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-05T22:00:00Z",
       "related_news_urls": [
         "https://www.sandiegouniontribune.com/2026/12/05/scouting-report-aztecs-face-unlv-in-battle-of-former-mountain-west-rivals/",
@@ -213,146 +353,6 @@
           "publisher": "Las Vegas Review-Journal",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoi-36v66zVDTNcuwUlYEdY1Wi1b4MhD3_k4yJA0FwaEsJ6O2p3u5JxiYf5kw"
-        }
-      ]
-    },
-    {
-      "query": "erling haaland",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T21:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/among-greats-erling-haaland-enters-212900616.html",
-        "https://twaslnews1.twaslnews.com/8896131/",
-        "https://www.bbc.com/sport/football/videos/cx5y1qnnr916o"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7_4wDmiF9mGawVio7SPDDJF07S9JCLVYBah7B6UDA0EUT0ukto-QQrnC28iA",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/among-greats-erling-haaland-enters-212900616.html",
-          "title": "Among the greats 👑 Erling Haaland enters top 20 PL scorers of all time",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7_4wDmiF9mGawVio7SPDDJF07S9JCLVYBah7B6UDA0EUT0ukto-QQrnC28iA"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/8896131/",
-          "title": "Mohamed Salah in Haaland’s sights: historic record under threat!",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsYlytZV3chiuMvUAwX3N-NaT65_Y8Sjp3otBju4Ap03gYeXs585KrdXoS9tY"
-        },
-        {
-          "url": "https://www.bbc.com/sport/football/videos/cx5y1qnnr916o",
-          "title": "Match of the Day: Danny Murphy praises Erling Haaland's discipline and humility",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfVJdFTq4bhT9t-_7hK8-sCdQ-O2UsOfTuJ49RmWPYkxXQ6vJjFIXsAjcIltI"
-        }
-      ]
-    },
-    {
-      "query": "charles iii",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T21:50:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/royals/articles/king-charles-reveals-suddenly-realized-203447899.html",
-        "https://www.reuters.com/video/watch/idRW321904122026RP1/",
-        "https://wwd.com/pop-culture/celebrity-news/sabrina-elba-simkhai-dress-the-trust-red-carpet-premiere-1239479484/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo0r5kKTsMni4F3ki2VaDzqz2rWdTZKyDVMWLfn3-587CiGANvatl2yeahqTo",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/king-charles-reveals-suddenly-realized-203447899.html",
-          "title": "King Charles Reveals What He \"Suddenly\" Realized About His Grandchildren While Talking to Idris Elba",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo0r5kKTsMni4F3ki2VaDzqz2rWdTZKyDVMWLfn3-587CiGANvatl2yeahqTo"
-        },
-        {
-          "url": "https://www.reuters.com/video/watch/idRW321904122026RP1/",
-          "title": "King Charles and Idris Elba revisit shared history in new Netflix film",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTg-K5mQB_TYdl1THxJF-NgmAZQb9iJdkHVn_SRBL825PWM7uhR0EqisijjmWc"
-        },
-        {
-          "url": "https://wwd.com/pop-culture/celebrity-news/sabrina-elba-simkhai-dress-the-trust-red-carpet-premiere-1239479484/",
-          "title": "Sabrina Dhowre Elba Gives Red Carpet Date Night With Idris Elba a Fringed Flourish in Simkhai",
-          "publisher": "WWD",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNTUwYXt5gIuj-DPGf4N_U6pKkZuUTSwcL768CX6UKAsAXDoBEIAHqYRfcZx4"
-        }
-      ]
-    },
-    {
-      "query": "rockefeller center",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T21:50:00Z",
-      "related_news_urls": [
-        "https://www.nbcnews.com/news/us-news/rockefeller-center-christmas-tree-lighting-2026-watch-time-starts-know-rcna611874",
-        "https://www.nbcnewyork.com/holidays/live-updates-rockefeller-center-tree-lighting-watch-time-performers-host-schedule/6577817/",
-        "https://www.billboard.com/music/music-news/kelly-clarkson-ejae-nbc-all-star-rockefeller-center-special-1236393662/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzRXNfBdncwG2XAGcLaC2h54ALVdV4SjFBl5VznRb2icidPw5RzKkhf8x5SfE",
-      "image_credit": "NBC News",
-      "news": [
-        {
-          "url": "https://www.nbcnews.com/news/us-news/rockefeller-center-christmas-tree-lighting-2026-watch-time-starts-know-rcna611874",
-          "title": "The Rockefeller Center Christmas tree lighting: How to watch, what time it starts and what to know",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzRXNfBdncwG2XAGcLaC2h54ALVdV4SjFBl5VznRb2icidPw5RzKkhf8x5SfE"
-        },
-        {
-          "url": "https://www.nbcnewyork.com/holidays/live-updates-rockefeller-center-tree-lighting-watch-time-performers-host-schedule/6577817/",
-          "title": "Recap: NYC ushers in the holidays with Rockefeller Center Tree lighting",
-          "publisher": "NBC New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTRR1doboWj08xq1YfUd7yR_NFJi8f5WCFe6hr2uyLpdsifOSvABCeLZULUho"
-        },
-        {
-          "url": "https://www.billboard.com/music/music-news/kelly-clarkson-ejae-nbc-all-star-rockefeller-center-special-1236393662/",
-          "title": "Kelly Clarkson, Ejae Ring In NBC’s All-Star Rockefeller Center Special",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHk7nxaH0paw-ZsIHKH2sYvOb2IzBpKoPWnHS9P_iV60PcxEmf6dXtCc-2Txw"
-        }
-      ]
-    },
-    {
-      "query": "paris hilton",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T21:50:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/style/fashion/inside-paris-hiltons-high-tech-spa-for-her-new-luxury-hotels-d6fbab52",
-        "https://www.hospitalitynet.org/opinion/4135868/paris-hiltons-big-bet-on-ai-human-connection-and-hotel-profitability",
-        "https://www.realtor.com/news/celebrity-real-estate/paris-hilton-turning-los-angeles-home-into-hotel/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLnmA5tz7Jj8Stli6LD2e9Jf75KZmEqWDnMdLZ1Km9NPVcuFYn_zz-AAMKlzc",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/style/fashion/inside-paris-hiltons-high-tech-spa-for-her-new-luxury-hotels-d6fbab52",
-          "title": "Inside Paris Hilton’s High-Tech Spa for Her New Luxury Hotels",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLnmA5tz7Jj8Stli6LD2e9Jf75KZmEqWDnMdLZ1Km9NPVcuFYn_zz-AAMKlzc"
-        },
-        {
-          "url": "https://www.hospitalitynet.org/opinion/4135868/paris-hiltons-big-bet-on-ai-human-connection-and-hotel-profitability",
-          "title": "Paris Hilton's Big Bet on AI, Human Connection and Hotel Profitability",
-          "publisher": "Hospitality Net",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB3f2sy1nsE55tOyM9Hf_6XJHjihtx3AzKHYJXSXEYTZBvibjdx_W9kotgss8"
-        },
-        {
-          "url": "https://www.realtor.com/news/celebrity-real-estate/paris-hilton-turning-los-angeles-home-into-hotel/",
-          "title": "Paris Hilton Is Turning Her L.A. Mansion Into a Testing Ground for a Hotel Empire",
-          "publisher": "Realtor.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt4PJTzs8sbovFwpGjm1RXEV8yub5NC1lr5c-UKP6fsrwZoefkMJ2QiCZuLH8"
         }
       ]
     }
