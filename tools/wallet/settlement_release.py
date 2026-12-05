@@ -199,13 +199,21 @@ def health(name):
         # The actual Brain /health is owner-only. Do not make it public or
         # mistake an anonymous rejection for authenticated health.
         try:
-            with urllib.request.build_opener(deployment.NoRedirect).open(url,timeout=20) as r:
+            with urllib.request.build_opener(deployment.NoRedirect).open(urllib.request.Request(
+        url,headers={
+            "User-Agent":"QuantaPhi-Bubbles-Release-Smoke/1.0",
+            "Accept":"application/json"
+        }),timeout=20) as r:
                 raise RuntimeError("Unexpected anonymous Brain health response")
         except urllib.error.HTTPError as e:
             require(e.code==404,"Brain anonymous boundary mismatch")
         print("Brain anonymous owner boundary confirmed; authenticated health still pending.")
         return
-    with urllib.request.build_opener(deployment.NoRedirect).open(url,timeout=20) as r:
+    with urllib.request.build_opener(deployment.NoRedirect).open(urllib.request.Request(
+        url,headers={
+            "User-Agent":"QuantaPhi-Bubbles-Release-Smoke/1.0",
+            "Accept":"application/json"
+        }),timeout=20) as r:
         require(r.status==200,"Health request failed: "+name)
         result=json.loads(r.read(100000))
     require(isinstance(result,dict) and result.get("ok") is True and result.get("service")==name,"Public Worker health mismatch: "+name)
