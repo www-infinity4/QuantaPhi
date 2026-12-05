@@ -37,7 +37,8 @@ test('a large top-right X Hide remains outside the website and restores on wake'
 
 test('visible Start or resume control can restart a previously muted foreground voice session',()=>{
  assert.match(home,/connect\.setText\("Start or resume Bubbles voice"\)/);
- assert.match(home,/title, copy, connect, chat, stop, state/);
+ assert.match(home,/title, copy, connect, offlineStory, chat, stop, state/);
+ assert.match(home,/offlineStory\.setOnClickListener\(v ->\s*startActivity\(new Intent\(this, OfflineStoryActivity\.class\)\)\)/);
  assert.match(home,/if \(BubblesService\.isSessionRunning\(\)\)\s*intent\.setAction\(BubblesService\.ACTION_RESUME\)/);
  assert.match(service,/ACTION_RESUME\.equals\(intent\.getAction\(\)\) && connected/);
  assert.match(service,/private void resumeSession\(\)/);
