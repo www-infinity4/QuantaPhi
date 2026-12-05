@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T23:01:00.328705Z",
+  "checked_at": "2026-12-05T23:31:05.823869Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "razorback basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T22:20:00Z",
+      "query": "avalanche vs rangers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T23:10:00Z",
       "related_news_urls": [
-        "https://www.wholehogsports.com/news/2026/dec/04/arkansas-basketball-vs-oral-roberts-in-north-little-rock-how-to-watch-betting-line-what-to-know/",
-        "https://arkansasrazorbacks.com/mbb-preview-arkansas-vs-oral-roberts-at-north-little-rock/",
-        "https://247sports.com/college/arkansas/article/arkansas-basketball-oral-roberts-game-preview-notebook--293888778/"
+        "https://www.nhl.com/news/colorado-avalanche-new-york-rangers-game-preview-december-5-2026",
+        "https://sports.yahoo.com/nhl/articles/open-thread-colorado-avalanche-york-230000197.html",
+        "https://www.milehighhockey.com/colorado-avalanche-game-coverage/68318/the-avs-aim-to-take-a-big-bite-out-of-the-rangers-in-the-big-apple"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSShR-TdHjNSWiN5BSqNnpHmy-3GETx9cC_Nd26hTtgfnwL-MS2_5E3k_Egkcw",
-      "image_credit": "Whole Hog Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.wholehogsports.com/news/2026/dec/04/arkansas-basketball-vs-oral-roberts-in-north-little-rock-how-to-watch-betting-line-what-to-know/",
-          "title": "Arkansas basketball vs. Oral Roberts in North Little Rock: How to watch, betting line, what to know",
-          "publisher": "Whole Hog Sports",
+          "url": "https://www.nhl.com/news/colorado-avalanche-new-york-rangers-game-preview-december-5-2026",
+          "title": "Avalanche at Rangers projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSShR-TdHjNSWiN5BSqNnpHmy-3GETx9cC_Nd26hTtgfnwL-MS2_5E3k_Egkcw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://arkansasrazorbacks.com/mbb-preview-arkansas-vs-oral-roberts-at-north-little-rock/",
-          "title": "MBB Preview: Arkansas vs Oral Roberts at North Little Rock",
-          "publisher": "Arkansas Razorbacks",
+          "url": "https://sports.yahoo.com/nhl/articles/open-thread-colorado-avalanche-york-230000197.html",
+          "title": "Open Thread: Colorado Avalanche at New York Rangers (5:00 P.M. MST)",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFXB1BfuULJoIeEsSNL6o4Qz4OCFcLb03uJI0zTgThMaHuB-5zQOyT_r6Ar7s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDacoCnoOaU0iUNdf_wjodCJuFB4IpxhSfl76btEWM8U2gpqrdneIb_0pvDoE"
         },
         {
-          "url": "https://247sports.com/college/arkansas/article/arkansas-basketball-oral-roberts-game-preview-notebook--293888778/",
-          "title": "Hogs return to Central Arkansas for clash with undersized, scrappy Oral Roberts squad",
+          "url": "https://www.milehighhockey.com/colorado-avalanche-game-coverage/68318/the-avs-aim-to-take-a-big-bite-out-of-the-rangers-in-the-big-apple",
+          "title": "The Avs Aim to Take a Big Bite Out of the Rangers in the Big Apple!",
+          "publisher": "Mile High Hockey",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX8d4xqLCTEi_9ESv4l6trqLFlVvvbKrPLwbZvc--aIUzjVOSiLLpPC8VH3dM"
+        }
+      ]
+    },
+    {
+      "query": "lightning vs senators",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/tampa-bay-lightning-ottawa-senators-game-preview-december-5-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-ottawa-senators-prediction-odds-2026-12-05/",
+        "https://sports.yahoo.com/general/videos/senators-cant-afford-waste-golden-171138704.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/tampa-bay-lightning-ottawa-senators-game-preview-december-5-2026",
+          "title": "Lightning at Senators projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/tampa-bay-lightning-vs-ottawa-senators-prediction-odds-2026-12-05/",
+          "title": "Tampa Bay Lightning vs Ottawa Senators Prediction, Picks & Odds | 05 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxiM1MecEy6HnV3eyPkba-klQt4k2qGV10ESJGbdktrfT5uyrpVLc9b9ofsQU"
+        },
+        {
+          "url": "https://sports.yahoo.com/general/videos/senators-cant-afford-waste-golden-171138704.html",
+          "title": "Senators Can't Afford To Waste Golden Opportunity Against Injury-Ravaged Lightning",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLTkL1lsldalOPyNIZcIVrSgr1T2Xacv37YsbSdGNBoOGScyHBZaJR_JS_e7Y"
+        }
+      ]
+    },
+    {
+      "query": "weather radar",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T23:10:00Z",
+      "related_news_urls": [
+        "https://www.fox26houston.com/weather/houston-weather-weekend-showers-moving-in-heavier-chances-sunday",
+        "https://spacecityweather.com/after-warm-december-rains-this-weekend-comes-a-much-colder-airmass/",
+        "https://www.click2houston.com/weather/2026/12/04/thick-fog-for-houstons-morning-commute-another-round-of-storms-for-sunday/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSioxbMRAtJ7OvGrxnkjclOoeOF4tYf-9bZQjiri-Ok6kWuJGc9dQbwMAjg8sw",
+      "image_credit": "FOX 26 Houston",
+      "news": [
+        {
+          "url": "https://www.fox26houston.com/weather/houston-weather-weekend-showers-moving-in-heavier-chances-sunday",
+          "title": "Houston weather: Weekend showers moving in; heavier chances Sunday",
+          "publisher": "FOX 26 Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSioxbMRAtJ7OvGrxnkjclOoeOF4tYf-9bZQjiri-Ok6kWuJGc9dQbwMAjg8sw"
+        },
+        {
+          "url": "https://spacecityweather.com/after-warm-december-rains-this-weekend-comes-a-much-colder-airmass/",
+          "title": "After warm December rains this weekend comes a much colder airmass",
+          "publisher": "Space City Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeutJ4X3jwqFQR8eCeuIfqZJnXYxWLxqLFtDGHv5v4ETNDk2-Xw8LGL-vcSu4"
+        },
+        {
+          "url": "https://www.click2houston.com/weather/2026/12/04/thick-fog-for-houstons-morning-commute-another-round-of-storms-for-sunday/",
+          "title": "Record heat, dense fog and a powerful cold front: What Houston’s weather holds this weekend",
+          "publisher": "Click2Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgRK3iwSnff2vxgcecbrIEsqrDFGrLNVqpvL1fHeivPOeV2LvEW09x0b6Jbco"
+        }
+      ]
+    },
+    {
+      "query": "maple leafs vs hurricanes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/hurricanes/news/projected-lineup-december-5-vs-toronto",
+        "https://www.wral.com/news/local/hurricanes-maple-leafs-december-5-2026/",
+        "https://www.canescountry.com/carolina-hurricanes-game-day-previews/54810/saturday-night-in-raleighwood-hurricanes-host-toronto"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDWGfIMEbtj32xjJnxabj8w251wEjOQt4gWio0ETsBOs4ogcaKwwT3FQKNRsI",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-december-5-vs-toronto",
+          "title": "Projected Lineup: December 5 vs. Toronto",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDWGfIMEbtj32xjJnxabj8w251wEjOQt4gWio0ETsBOs4ogcaKwwT3FQKNRsI"
+        },
+        {
+          "url": "https://www.wral.com/news/local/hurricanes-maple-leafs-december-5-2026/",
+          "title": "Hurricanes host Maple Leafs for 'Saturday Night Hockey on WRAL'",
+          "publisher": "WRAL",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQz--nuQ1owEiUgbAc92qZjcQSdl1q_QIxwHZ7fDfepW__dX5lT0YKgtTY1Pw0"
+        },
+        {
+          "url": "https://www.canescountry.com/carolina-hurricanes-game-day-previews/54810/saturday-night-in-raleighwood-hurricanes-host-toronto",
+          "title": "Saturday Night in Raleighwood: Hurricanes host Toronto",
+          "publisher": "Canes Country",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ2PkOJ4Na4FKV1sQYmWbvMng9UEEoQR0WYZPu1onZJfTZry_wzo2HCtHKnkk"
+        }
+      ]
+    },
+    {
+      "query": "jets vs golden knights",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/winnipeg-jets-vegas-golden-knights-game-preview-december-5-2026",
+        "https://sports.yahoo.com/nhl/articles/jets-vs-golden-knights-prediction-163358444.html",
+        "https://www.nytimes.com/athletic/7838591/2026/12/05/jets-vs-golden-knights-stream-how-to-watch-dec-5/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/winnipeg-jets-vegas-golden-knights-game-preview-december-5-2026",
+          "title": "Jets at Golden Knights projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/jets-vs-golden-knights-prediction-163358444.html",
+          "title": "Jets vs Golden Knights Prediction, Picks, NHL Odds for Saturday, December 5",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRd2EzPH-iq481dfw4Zt9erff3FUVYUHSV3sFPsKCAHFn-PhIrz_k9lmKY-P5Q"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7838591/2026/12/05/jets-vs-golden-knights-stream-how-to-watch-dec-5/",
+          "title": "How to watch Jets vs. Golden Knights: TV channel and streaming options for December 5",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRm8-0qZmgXUb3GItUvTZTbVzW-hYPEvPyI2iTAE7IivFV3Edrr99rQw55EwA"
+        }
+      ]
+    },
+    {
+      "query": "iowa women's basketball",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T23:00:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/iowa/article/three-keys-and-a-pick-hawkeyes-host-huskers-in-top-25-matchup-293891267/",
+        "https://www.si.com/college/nebraska/basketball/how-to-watch-no-22-nebraska-women-s-basketball-at-no-8-iowa-with-preview-breakdown-tv-channel-2026",
+        "https://omaha.com/sports/huskers/womens-basketball/article_9b8197ae-e0b6-42a1-b540-783523000553.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSo_zsQIIHDOUDYjszvzsXgsmQ9-iy6C5sLhnIEiqlH8dzs6Ga7IcMuXRxmctM",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/iowa/article/three-keys-and-a-pick-hawkeyes-host-huskers-in-top-25-matchup-293891267/",
+          "title": "Three Keys And A Pick: Hawkeyes Host Huskers In Top-25 Matchup",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxfJ7OJ1eN0vX6cgCZLdk17MBKpoAtkZ0BYG-LX_Wq2hL4QK_J0jBWDz9bMUM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSo_zsQIIHDOUDYjszvzsXgsmQ9-iy6C5sLhnIEiqlH8dzs6Ga7IcMuXRxmctM"
+        },
+        {
+          "url": "https://www.si.com/college/nebraska/basketball/how-to-watch-no-22-nebraska-women-s-basketball-at-no-8-iowa-with-preview-breakdown-tv-channel-2026",
+          "title": "How to Watch No. 22 Nebraska Women’s Basketball at No. 8 Iowa with Preview, Breakdown, TV Channel",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_8kpCQ3h6ZZCDwoxLNr3JuRCsZNunMFkOer_xOcA_1IQNafvZUDuu5_5Gq_M"
+        },
+        {
+          "url": "https://omaha.com/sports/huskers/womens-basketball/article_9b8197ae-e0b6-42a1-b540-783523000553.html",
+          "title": "Nebraska women's improved defense set for Iowa test; Big Ten at-a-glance as league play starts",
+          "publisher": "Omaha World-Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXTnZvqgMTWy7pp6Q6ZYNmZbrYVf_gzeBiz2mMtQWHD8m0vic0d_q-ADLnXmA"
         }
       ]
     },
     {
-      "query": "chris cole",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T22:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/surprising-miami-family-connection-revealed-221629168.html",
-        "https://frontofficesports.com/article/georgia-chris-cole-balancing-football-nil-and-pre-med/",
-        "https://dawgpost.com/s/8614/georgia-football-star-chris-cole-talks-arch-manning-and-texas-football"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREc5QohMqktPgP7Vnh-VWo4KJeBiN0Z4Ty6IzEBCwMRtQgiTV1suFT6PbrA58",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/surprising-miami-family-connection-revealed-221629168.html",
-          "title": "Surprising Miami Family Connection Revealed by Georgia Superstar LB Chris Cole",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREc5QohMqktPgP7Vnh-VWo4KJeBiN0Z4Ty6IzEBCwMRtQgiTV1suFT6PbrA58"
-        },
-        {
-          "url": "https://frontofficesports.com/article/georgia-chris-cole-balancing-football-nil-and-pre-med/",
-          "title": "Georgia’s Chris Cole on Stacking NIL Deals and Balancing Pre-Med",
-          "publisher": "Front Office Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6-fp4JdSTtht85PTQpJ9mBxHDuVFMuDpYwtjvuaG5pgP6Gxm9o-QT9G0hUCI"
-        },
-        {
-          "url": "https://dawgpost.com/s/8614/georgia-football-star-chris-cole-talks-arch-manning-and-texas-football",
-          "title": "Georgia Football Star Chris Cole Talks Arch Manning And Texas Football",
-          "publisher": "Dawg Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTG82Bv9RBKAiVGHnLKk9XcB-50wIhxC4yIKKWWLH4qOZ3Zw_viv69AaWtjkCg"
-        }
-      ]
-    },
-    {
-      "query": "jamaica vs canada",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T22:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock",
-        "https://sports.yahoo.com/womens-college-basketball/articles/2026-concacaf-w-championship-final-223000545.html",
-        "https://www.concacaf.com/competitions/w-championship/news/jamaica-to-face-canada-in-2026-concacaf-w-championship-final"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5_IMl_83562QEYxfLDSRfzVtCb7beBSUA6_f6rro5tVbP-uHTsJWyxdp8rnk",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock",
-          "title": "Hayes stresses USWNT 'still in development' following Jamaica stunner",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5_IMl_83562QEYxfLDSRfzVtCb7beBSUA6_f6rro5tVbP-uHTsJWyxdp8rnk"
-        },
-        {
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/2026-concacaf-w-championship-final-223000545.html",
-          "title": "2026 Concacaf W Championship Final: Match thread and discussion",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT51KIKGctNlDFs-j78ixXOsjqaUHvHB0Me0yUIjGIRTNg7GgsD_ClQy-7EYtE"
-        },
-        {
-          "url": "https://www.concacaf.com/competitions/w-championship/news/jamaica-to-face-canada-in-2026-concacaf-w-championship-final",
-          "title": "Jamaica to Face Canada in 2026 Concacaf W Championship Final",
-          "publisher": "Concacaf | Official Website",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7CrQXwPrZZT3JKWUPioBv4PFTWbq_sEdEDs3Aqb93dmyeDMGyO1zAloOPDeI"
-        }
-      ]
-    },
-    {
-      "query": "la liga stats",
+      "query": "utsa football",
       "approx_searches": "2000+",
-      "published_at": "2026-12-05T22:10:00Z",
+      "published_at": "2026-12-05T23:00:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6rmgx0ge8vnt",
-        "https://www.espn.com/video/clip/_/id/50692195/racing-santander-vs-deportivo-la-coruna-game-highlights",
-        "https://www.reutersconnect.com/item/real-racing-club-de-santander-v-rc-deportivo-de-a-coruna-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFNIVEZBNQ"
+        "https://www.ksat.com/news/local/2026/12/03/watch-utsa-vs-unt-in-the-american-conference-football-championship-on-ksat-12/",
+        "https://sports.yahoo.com/college-football/articles/live-stream-2026-american-championship-225000707.html",
+        "https://dentonrc.com/sports/colleges/mean_green/unt-wants-to-change-equation-after-feeling-like-it-was-physically-dominated-by-utsa/article_54a7b558-3c7a-4698-a222-ef48057b0bab.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9jK-VFF-ZaOnfmU4vghjiPLWeRaU3S_yqGjZMUCM5rgYuNr0KlToy2cz-KXQ",
+      "image_credit": "KSAT",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/football/live/c6rmgx0ge8vnt",
-          "title": "Racing de Santander vs Deportivo de A Coruña: Spanish La Liga stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://www.ksat.com/news/local/2026/12/03/watch-utsa-vs-unt-in-the-american-conference-football-championship-on-ksat-12/",
+          "title": "Watch UTSA vs. UNT in the American Conference Football Championship on KSAT 12",
+          "publisher": "KSAT",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9jK-VFF-ZaOnfmU4vghjiPLWeRaU3S_yqGjZMUCM5rgYuNr0KlToy2cz-KXQ"
         },
         {
-          "url": "https://www.espn.com/video/clip/_/id/50692195/racing-santander-vs-deportivo-la-coruna-game-highlights",
-          "title": "Racing Santander vs. Deportivo La Coruña - Game Highlights",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoCEPnh8KrGs8DXdvbcVvR0v8WBSFDBEKJdnfmXyUzTGW0w3AKTQAPubdVyww"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/real-racing-club-de-santander-v-rc-deportivo-de-a-coruna-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFNIVEZBNQ",
-          "title": "Licensable picture: Real Racing Club de Santander v RC Deportivo de A Coruna - LaLiga EA Sports 2026/27",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGisWS3dbcz0MVOzQH8NoFucf6WN-Ffn2FDbpMp_xdWtO2n7BnDu9EGTfGzYE"
-        }
-      ]
-    },
-    {
-      "query": "cleetus mcfarland",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T22:10:00Z",
-      "related_news_urls": [
-        "https://www.floracing.com/articles/16508255-gateway-dirt-nationals-2026-day-3-saturday-schedule",
-        "https://www.dirtondirt.com/story_14881.html",
-        "https://speedsport.com/short-track/dirt-late-models/its-thornton-on-night-two-at-the-dome/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8ncBG6Pto3VdL_MwIgjFnuBiWv1a3xcTGpLtrXwRCg_U3GlQsuqQb0tk_hHk",
-      "image_credit": "FloRacing",
-      "news": [
-        {
-          "url": "https://www.floracing.com/articles/16508255-gateway-dirt-nationals-2026-day-3-saturday-schedule",
-          "title": "Gateway Dirt Nationals 2026 Saturday Schedule: Day 3 At The Dome",
-          "publisher": "FloRacing",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8ncBG6Pto3VdL_MwIgjFnuBiWv1a3xcTGpLtrXwRCg_U3GlQsuqQb0tk_hHk"
-        },
-        {
-          "url": "https://www.dirtondirt.com/story_14881.html",
-          "title": "Breakdown, analysis of RTJ's Friday Dome win",
-          "publisher": "Dirt on Dirt",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjt-0KP4So_CCIORMDqfO7g73XoKyQISIWYX5HpWTYnNanL8hk6-5ib3xF6Fs"
-        },
-        {
-          "url": "https://speedsport.com/short-track/dirt-late-models/its-thornton-on-night-two-at-the-dome/",
-          "title": "It’s Thornton On Night Two At The Dome",
-          "publisher": "speed sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdrII63KjYUIsvH3nP71DzYW4t5YmInAE_pGykdht7VZ6ElC72lMRXyZJP0lg"
-        }
-      ]
-    },
-    {
-      "query": "boxing schedule",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T22:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
-        "https://sports.yahoo.com/boxing/live/david-benavidez-vs-michal-cieslak-live-results-round-by-round-updates-ring-walks-for-todays-title-fight-203000111.html",
-        "https://www.cbssports.com/boxing/news/david-benavidez-vs-michal-cieslak-fight-predictions-start-time-odds-undercard-where-to-watch/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
-          "title": "Boxing's top 25 under 25: Fundora takes over No. 1 spot as 10 fighters debut",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8"
-        },
-        {
-          "url": "https://sports.yahoo.com/boxing/live/david-benavidez-vs-michal-cieslak-live-results-round-by-round-updates-ring-walks-for-todays-title-fight-203000111.html",
-          "title": "David Benavidez vs. Michal Cieslak live results, round-by-round updates, ring walks for today's title fight",
+          "url": "https://sports.yahoo.com/college-football/articles/live-stream-2026-american-championship-225000707.html",
+          "title": "How to live stream 2026 American Championship for free: UTSA vs North Texas, TV channel",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuTx9XZJqMOrcaePlENvVPrMh2ssVLbE__wVZTSO65fLHUAWcVFufQZlozHBg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-TlAj1Dg0SxoZNAAzKuE9S6E-UCKUuvoF64SGbU0edVBYw1rWPXfs7hz5fdQ"
         },
         {
-          "url": "https://www.cbssports.com/boxing/news/david-benavidez-vs-michal-cieslak-fight-predictions-start-time-odds-undercard-where-to-watch/",
-          "title": "David Benavidez vs. Michal Cieslak fight predictions, undercard, odds, start time for title showdown",
-          "publisher": "CBS Sports",
+          "url": "https://dentonrc.com/sports/colleges/mean_green/unt-wants-to-change-equation-after-feeling-like-it-was-physically-dominated-by-utsa/article_54a7b558-3c7a-4698-a222-ef48057b0bab.html",
+          "title": "UNT wants to change equation after feeling like it was physically dominated by UTSA",
+          "publisher": "Denton Record-Chronicle",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9iX_GSwiGATKENuMHZ-jR8J6TfZWSOaEGxtAMqc40-fTiElGtjnac3mGfV_8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQem5sn-_0bFXe5fvgoL5B3n_r04MIUT_rlxl7t9P2j4z4_aSRqB0yzgMOeWQ4"
         }
       ]
     },
     {
-      "query": "taylor sheridan",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T22:00:00Z",
-      "related_news_urls": [
-        "https://collider.com/frisco-king-taylor-sheridan-samuel-l-jackson-paramount-plus-december-18/",
-        "https://movieweb.com/marshals-taylor-sheridan-streaming-paramount-plus-hit-2026/",
-        "https://www.imdb.com/news/ni66141575/?ref_=nmnw_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQokwuVlqRc96gRcx_JfgrQxDpIb3JjBvmABZQWzcpAoIIiaiv1V-70QcLjPXg",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/frisco-king-taylor-sheridan-samuel-l-jackson-paramount-plus-december-18/",
-          "title": "Taylor Sheridan Officially Closes Out 2026 With One Last Show",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQokwuVlqRc96gRcx_JfgrQxDpIb3JjBvmABZQWzcpAoIIiaiv1V-70QcLjPXg"
-        },
-        {
-          "url": "https://movieweb.com/marshals-taylor-sheridan-streaming-paramount-plus-hit-2026/",
-          "title": "Taylor Sheridan's 2-Part Action Thriller Spin-Off Is One of the Greatest Streaming Hits of the Year",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFmXI_uvpN_XlFSjw2ouRR6J4PHBr2UKSB1Ugl2DM00aoiZwzMHAcuQZwVBms"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66141575/?ref_=nmnw_art_perm",
-          "title": "Yellowstone Spinoff Climbs Streaming Charts Ahead of a Pivotal Season 2 Episode",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSLkPsEFT73c3oY6FOdiJd1jL_gmfbvTryPHsH2r3McWdhoD3hAlaomihHiuY"
-        }
-      ]
-    },
-    {
-      "query": "fawn weaver",
+      "query": "chase daniel",
       "approx_searches": "500+",
-      "published_at": "2026-12-05T22:00:00Z",
+      "published_at": "2026-12-05T23:00:00Z",
       "related_news_urls": [
-        "https://mcobserver.news/news/irving-police-confirm-fawn-weaver-being-held-at-fbis-request/",
-        "https://www.fingers.email/p/fawn-weaver-arrested-in-texas",
-        "https://demokratis.co.id/en/fawn-weaver-texas-jail-detention"
+        "https://www.rockytopinsider.com/2026/12/05/former-nfl-quarterback-gives-his-one-reason-why-tennessee-will-and-wont-win-a-national-championship/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeG9WfIe5RkwXCfIjkdzohmTJwLgb4XEyaMuhfAyZCtlH_LTjD1yxPSYZUERk",
-      "image_credit": "Moore County Observer",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXwTestmsdiVRM6VT5_NrLu-JGEqUVCfzzyjSBsd7yWs-lAOLXsSvb0o-28WI",
+      "image_credit": "Rocky Top Insider",
       "news": [
         {
-          "url": "https://mcobserver.news/news/irving-police-confirm-fawn-weaver-being-held-at-fbis-request/",
-          "title": "Irving police confirm Fawn Weaver being held at FBI’s request",
-          "publisher": "Moore County Observer",
+          "url": "https://www.rockytopinsider.com/2026/12/05/former-nfl-quarterback-gives-his-one-reason-why-tennessee-will-and-wont-win-a-national-championship/",
+          "title": "Former NFL Quarterback Gives His One Reason Why Tennessee Will and Won't Win a National Championship",
+          "publisher": "Rocky Top Insider",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeG9WfIe5RkwXCfIjkdzohmTJwLgb4XEyaMuhfAyZCtlH_LTjD1yxPSYZUERk"
-        },
-        {
-          "url": "https://www.fingers.email/p/fawn-weaver-arrested-in-texas",
-          "title": "Fawn Weaver arrested in Texas",
-          "publisher": "https://www.fingers.email/",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsAQZaGG0Vrht_GxYvHY7phSoPTD-k87aM0x7SmErFvlcz1nyhZsc0wlZ2-_k"
-        },
-        {
-          "url": "https://demokratis.co.id/en/fawn-weaver-texas-jail-detention",
-          "title": "Uncle Nearest Founder Faces Detention in Texas Jail",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0s0ZBQeqb_8KTV6ewU88aFV7PRAtc3ggz-lAby4Ae0vsYCbplsJNYnwdxJf8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXwTestmsdiVRM6VT5_NrLu-JGEqUVCfzzyjSBsd7yWs-lAOLXsSvb0o-28WI"
         }
       ]
     },
     {
-      "query": "capitals",
+      "query": "news 9 live",
       "approx_searches": "500+",
-      "published_at": "2026-12-05T22:00:00Z",
+      "published_at": "2026-12-05T23:00:00Z",
       "related_news_urls": [
-        "https://bleacherreport.com/articles/25541758-watch-capitals-hcs-unusual-ejection-video-after-tom-wilsons-penalty-fighting",
-        "https://www.sportsnet.ca/nhl/article/capitals-head-coach-spencer-carbery-ejected-for-delay-of-game/",
-        "https://www.thescore.com/nhl/news/3676517/caps-coach-carbery-ejected-after-players-skate-to-wilson-in-box"
+        "https://www.news9.com/live/monitoring-severe-weather-dec-5-2026",
+        "https://www.wyff4.com/article/weekend-rain-severe-storms-holiday-events/74614252",
+        "https://www.wtnh.com/weather/record-warmth-after-a-damp-start/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4Sxki27M0q5vmTHx8DawM4GVZ1dv7D7FRex5-3aLwy28PQOTih2Y3B3VY9Fk",
-      "image_credit": "Bleacher Report",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0I_VVaxCoRghpfGhzyL03xrlLtpk3PQ26pkyfuUcI5QPK_S6WV11IAhnSPY8",
+      "image_credit": "News 9",
       "news": [
         {
-          "url": "https://bleacherreport.com/articles/25541758-watch-capitals-hcs-unusual-ejection-video-after-tom-wilsons-penalty-fighting",
-          "title": "Watch Capitals HC's Unusual Ejection in Video After Tom Wilson's Penalty for Fighting",
-          "publisher": "Bleacher Report",
+          "url": "https://www.news9.com/live/monitoring-severe-weather-dec-5-2026",
+          "title": "Monitoring Severe Weather | Dec. 5, 2026",
+          "publisher": "News 9",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4Sxki27M0q5vmTHx8DawM4GVZ1dv7D7FRex5-3aLwy28PQOTih2Y3B3VY9Fk"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0I_VVaxCoRghpfGhzyL03xrlLtpk3PQ26pkyfuUcI5QPK_S6WV11IAhnSPY8"
         },
         {
-          "url": "https://www.sportsnet.ca/nhl/article/capitals-head-coach-spencer-carbery-ejected-for-delay-of-game/",
-          "title": "Capitals head coach Spencer Carbery ejected for delay of game",
-          "publisher": "Sportsnet.ca",
+          "url": "https://www.wyff4.com/article/weekend-rain-severe-storms-holiday-events/74614252",
+          "title": "Weekend forecast: Rain, record heat and possible severe storms",
+          "publisher": "WYFF",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwkyyAw049wstaRtyDdFkcCRnMXdYPNnzC-xRHqqAfdbCNjSZF4PrMLCQW8Rk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQASw5TMw9tbPtWK_Jidg7AV5t2yWORvzlPvRphjJ__FvlXL-wYCDdId2skmgY"
         },
         {
-          "url": "https://www.thescore.com/nhl/news/3676517/caps-coach-carbery-ejected-after-players-skate-to-wilson-in-box",
-          "title": "Caps coach Carbery ejected after players skate to Wilson in box",
-          "publisher": "theScore",
+          "url": "https://www.wtnh.com/weather/record-warmth-after-a-damp-start/",
+          "title": "Record warmth today! Much cooler tomorrow",
+          "publisher": "WTNH.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMzzMHdq8Zs6MUxOl9ihNpMF8rX2hfcEyznMu4r8TtenvjMZvhdK6DBE53GJ8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS77BKkrI-y11PZDSRFtYcQvXTk_z-uzQDQc9xXbYb_nPacDu9HQohE1Ratpbc"
         }
       ]
     },
     {
-      "query": "unlv vs san diego st",
+      "query": "houston basketball",
       "approx_searches": "500+",
-      "published_at": "2026-12-05T22:00:00Z",
+      "published_at": "2026-12-05T23:00:00Z",
       "related_news_urls": [
-        "https://www.sandiegouniontribune.com/2026/12/05/scouting-report-aztecs-face-unlv-in-battle-of-former-mountain-west-rivals/",
-        "https://unlvrebels.com/news/2026/12/4/mens-basketball-runnin-rebels-take-three-game-winning-streak-to-san-diego-state-saturday",
-        "https://www.reviewjournal.com/sports/unlv/unlv-basketball/no-matter-the-conference-unlv-san-diego-state-remains-a-rivalry-3923088/"
+        "https://www.firstcoastnews.com/video/sports/locked-on/lo-national/pac-12-show/can-texas-state-shock-the-world-against-no-1-houston-the-battle-of-the-unbeatens/535-a8ecee5f-15ca-4c18-ad5d-f0ffd61c775e",
+        "https://uhcougars.com/news/2026/12/4/mens-basketball-preview-1-1-mens-basketball-wraps-up-homestand-on-saturday",
+        "https://bvmsports.com/2026/12/04/no-1-houston-hosts-undefeated-texas-state-in-homestand-finale/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHTzO_49k4IgmMcs4BBG3nRyVewLA4tawE6LNhCgYHLDg52jL-VzVmFJaHtgQ",
-      "image_credit": "San Diego Union-Tribune",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfQpoVPJUkuKPfGdJgX-H9wzSsJcZVcLDevqtx4Wpi7vWYbSwplI21GgJ9L_k",
+      "image_credit": "firstcoastnews.com",
       "news": [
         {
-          "url": "https://www.sandiegouniontribune.com/2026/12/05/scouting-report-aztecs-face-unlv-in-battle-of-former-mountain-west-rivals/",
-          "title": "Scouting Report: Aztecs face UNLV in battle of former Mountain West rivals",
-          "publisher": "San Diego Union-Tribune",
+          "url": "https://www.firstcoastnews.com/video/sports/locked-on/lo-national/pac-12-show/can-texas-state-shock-the-world-against-no-1-houston-the-battle-of-the-unbeatens/535-a8ecee5f-15ca-4c18-ad5d-f0ffd61c775e",
+          "title": "Can Texas State SHOCK THE WORLD Against No. 1 Houston?! The Battle of the Unbeatens!",
+          "publisher": "firstcoastnews.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHTzO_49k4IgmMcs4BBG3nRyVewLA4tawE6LNhCgYHLDg52jL-VzVmFJaHtgQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfQpoVPJUkuKPfGdJgX-H9wzSsJcZVcLDevqtx4Wpi7vWYbSwplI21GgJ9L_k"
         },
         {
-          "url": "https://unlvrebels.com/news/2026/12/4/mens-basketball-runnin-rebels-take-three-game-winning-streak-to-san-diego-state-saturday",
-          "title": "Runnin' Rebels Take Three-Game Winning Streak To San Diego State Saturday",
-          "publisher": "University of Nevada Las Vegas Athletics",
+          "url": "https://uhcougars.com/news/2026/12/4/mens-basketball-preview-1-1-mens-basketball-wraps-up-homestand-on-saturday",
+          "title": "PREVIEW: #1/1 Men’s Basketball Wraps up Homestand on Saturday",
+          "publisher": "University of Houston Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQwVKwF3VQWH8syq3HWiMmSUVVO6qviYZQ7Z05nh0LAFZ7BwJe0WBJIgEXl1c"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBaWnp3TklQPzn_TgVSWZFmvn1vLuRB8WE9ohECrGT8fxUYLzQl555bMWii5g"
         },
         {
-          "url": "https://www.reviewjournal.com/sports/unlv/unlv-basketball/no-matter-the-conference-unlv-san-diego-state-remains-a-rivalry-3923088/",
-          "title": "No matter the conference, UNLV-San Diego State remains a rivalry",
-          "publisher": "Las Vegas Review-Journal",
+          "url": "https://bvmsports.com/2026/12/04/no-1-houston-hosts-undefeated-texas-state-in-homestand-finale/",
+          "title": "No. 1 Houston Hosts Undefeated Texas State in Homestand Finale",
+          "publisher": "BVM Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRoi-36v66zVDTNcuwUlYEdY1Wi1b4MhD3_k4yJA0FwaEsJ6O2p3u5JxiYf5kw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnHCQJoHoSXDjUbr5utBbrlC7IzF6cD7j2S1PziCIotLlw3Y8tur_5QbHliug"
         }
       ]
     }
