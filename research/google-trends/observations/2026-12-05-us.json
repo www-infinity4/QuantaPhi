@@ -3,157 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T15:01:25.738352Z",
+  "checked_at": "2026-12-05T15:31:03.963142Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "kirby smart",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T14:40:00Z",
+      "query": "irán",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T15:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50685904/why-kirby-smart-loves-coaching-throwback-gunner-stockton",
-        "https://www.dawgnation.com/football/how-gunner-stocktons-heisman-hopes-compared-stetson-bennetts-2022/CCFOIGOVURHADAGMVXEZKRR7DI/",
-        "https://247sports.com/college/georgia/article/georgia-football-gunner-stockton-senior-day-georgia-tech-sanford-stadium-one-thought-293501484/"
+        "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+        "https://cnnespanol.cnn.com/2026/12/04/eeuu/rescatan-piloto-caida-caza-estrecho-ormuz-trax",
+        "https://apnews.com/article/iran-eeuu-ormuz-estrecho-avion-combate-d34d591117e603c4abe6941c23e75165"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc4RSj09wwSFKVTTjnHTfqwxfhiEm6Cwzce2EfNUrUvfht2fPZIDI_HN-nNbg",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHnW2E7MUOCqiTjpedelNrH88tIcN3mABOXW4JSV5nzhfO3SH3ilRsYuyyZ1g",
+      "image_credit": "EL PAÍS",
+      "news": [
+        {
+          "url": "https://elpais.com/internacional/2026-12-04/rescatado-un-piloto-de-ee-uu-cerca-del-estrecho-de-ormuz-tras-la-caida-de-su-avion-caza.html",
+          "title": "Rescatado un piloto de EE UU cerca del estrecho de Ormuz tras la caída de su avión caza",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHnW2E7MUOCqiTjpedelNrH88tIcN3mABOXW4JSV5nzhfO3SH3ilRsYuyyZ1g"
+        },
+        {
+          "url": "https://cnnespanol.cnn.com/2026/12/04/eeuu/rescatan-piloto-caida-caza-estrecho-ormuz-trax",
+          "title": "Rescatan a un piloto tras la caída de un caza estadounidense cerca del estrecho de Ormuz, según fuentes",
+          "publisher": "CNN en Español",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHt2N34vVXzv_EepEb8ZU3yhGc-oS5WbhkrAQJ8u216GeaWGF3Vbm1IgCX4F8"
+        },
+        {
+          "url": "https://apnews.com/article/iran-eeuu-ormuz-estrecho-avion-combate-d34d591117e603c4abe6941c23e75165",
+          "title": "Un caza F-16 de EEUU cae en el estrecho de Ormuz y un dron naval ayuda a rescatar al piloto",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsPDERzPVaYk9o2Nqi1Nv3jW4Q6yzE3FJx7trIusv6NpzBhsZnaxxsLjUiSpM"
+        }
+      ]
+    },
+    {
+      "query": "boxing tonight",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T15:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
+        "https://www.cnn.com/2026/12/05/uk/bare-knuckle-fighter-magdon-dies-intl",
+        "https://www.theguardian.com/sport/2026/dec/05/polish-bare-knuckle-fighter-janusz-magdon-dies-after-bout"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/video/clip/_/id/50685904/why-kirby-smart-loves-coaching-throwback-gunner-stockton",
-          "title": "Why Kirby Smart loves coaching 'throwback' Gunner Stockton",
+          "url": "https://www.espn.com/boxing/story/_/id/50627319/best-young-fighters-25",
+          "title": "Boxing's top 25 under 25: Fundora takes over No. 1 spot as 10 fighters debut",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc4RSj09wwSFKVTTjnHTfqwxfhiEm6Cwzce2EfNUrUvfht2fPZIDI_HN-nNbg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3kAN5w-3JT4BZkuo9sbhPP7fVyCQAxl6rYpjdTZPt5yzqc53y-ifPkiv1zU8"
         },
         {
-          "url": "https://www.dawgnation.com/football/how-gunner-stocktons-heisman-hopes-compared-stetson-bennetts-2022/CCFOIGOVURHADAGMVXEZKRR7DI/",
-          "title": "How Gunner Stockton’s Heisman hopes compared to Stetson Bennett’s in 2022",
-          "publisher": "DawgNation",
+          "url": "https://www.cnn.com/2026/12/05/uk/bare-knuckle-fighter-magdon-dies-intl",
+          "title": "Polish bare-knuckle fighter dies after bout, say fight organizers",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSECI_MnkvEt2ShdwuH0s3EDBHvxHWXfIlD59P35GacjLHplGLWXK92No5j25k"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToRcyU22VXSo2bm78X_kKj8HV7tFORkBQNluoClAKKs_xTR0-vNVM6XPdKf64"
         },
         {
-          "url": "https://247sports.com/college/georgia/article/georgia-football-gunner-stockton-senior-day-georgia-tech-sanford-stadium-one-thought-293501484/",
-          "title": "Gunner Stockton finds redemption against Georgia Tech in his Sanford farewell",
+          "url": "https://www.theguardian.com/sport/2026/dec/05/polish-bare-knuckle-fighter-janusz-magdon-dies-after-bout",
+          "title": "Polish bare-knuckle fighter Janusz Magdon dies after bout",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRarPQEzAXEe0gh1tbIpcOHGzr3yn8D0bkoRX9SG7iK4MJugyTY1xW8SSwey_U"
+        }
+      ]
+    },
+    {
+      "query": "why is this the last sec championship game",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T15:10:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/college-football/news/money-conference-championship-games-killing/",
+        "https://www.foxnews.com/outkick-sports/georgia-texas-get-secs-last-dance-indiana-ucla-have-most-lose-conference-title-finale",
+        "https://www.axios.com/2026/12/05/college-football-conference-championship-playoffs"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLOAaKpo_J2UlSiNv2ZJbUuS1Z7ESOs4fFXaYWD_o_5uMMXS2di5VMX46vwro",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/college-football/news/money-conference-championship-games-killing/",
+          "title": "Money once gave birth to conference championship games -- now, it's killing them",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLOAaKpo_J2UlSiNv2ZJbUuS1Z7ESOs4fFXaYWD_o_5uMMXS2di5VMX46vwro"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/georgia-texas-get-secs-last-dance-indiana-ucla-have-most-lose-conference-title-finale",
+          "title": "Georgia-Texas get the SEC’s last dance, but Indiana and UCLA have the most to lose in conference title finale",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYWvd-U9CTiOrB1BP0uzHVmLfGHEcR-IzrL5lRLKKwLBFnEDd61yfVVK3BFJM"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/05/college-football-conference-championship-playoffs",
+          "title": "A farewell to college football as we know it",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeitHVZ7FN5Wm7Po3mge9rBgGCS9ldjHlViwqORV7FJ1nZf4Vksv5I9gVNVwc"
+        }
+      ]
+    },
+    {
+      "query": "rachel maddow",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T15:10:00Z",
+      "related_news_urls": [
+        "https://www.huffpost.com/entry/rachel-maddow-reveals-correct-pronunciation-of-her-name_n_6b102cb6e4b0d2eeb434e454",
+        "https://www.imdb.com/news/ni66134307/?ref_=nwc_art_perm",
+        "https://people.com/rachel-maddow-reveals-correct-pronunciation-of-her-name-12289295"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaqyIGLUJ_4Fse_amluD-yUOwtgFgdeEyaL2WAW7jAFV1dETZZvhYnTK4vu2Y",
+      "image_credit": "HuffPost",
+      "news": [
+        {
+          "url": "https://www.huffpost.com/entry/rachel-maddow-reveals-correct-pronunciation-of-her-name_n_6b102cb6e4b0d2eeb434e454",
+          "title": "Rachel Maddow Reveals How She Really Feels About Everyone Mispronouncing Her Name For Years",
+          "publisher": "HuffPost",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaqyIGLUJ_4Fse_amluD-yUOwtgFgdeEyaL2WAW7jAFV1dETZZvhYnTK4vu2Y"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66134307/?ref_=nwc_art_perm",
+          "title": "Ms Now’s Rachel Maddow Reveals How to Correctly Pronounce Her Name",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRJIHgX7u9U6vls1Hn2uvXytSVg3-wd0l0MnktaKtIf4mzR4HOsqWCWuPoBaM"
+        },
+        {
+          "url": "https://people.com/rachel-maddow-reveals-correct-pronunciation-of-her-name-12289295",
+          "title": "Rachel Maddow Reveals Correct Pronunciation of Her Name",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTE0xXJ4U2p71LQ7v9bU3tId1Pmfw-zXCMtUAzz7IH1cpOznuBa4FQOHnI3Zpg"
+        }
+      ]
+    },
+    {
+      "query": "bob chesney",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T15:00:00Z",
+      "related_news_urls": [
+        "https://www.ncaa.com/news/football/article/2026-11-28/2026-big-ten-championship-game-date-time-tv-channel-history",
+        "https://247sports.com/college/indiana/article/indiana-iu-football-ucla-bruins-availability-injury-report-big-ten-championship-game-293855711/",
+        "https://www.nbcnews.com/sports/college-football/got-big-break-school-now-face-big-ten-title-rcna611904"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY4_X5eRKDZmBvCi3Kh3tawvI8k_pJlu_UBQthrbDjhCaRKVrKpIjhamQGmqM",
+      "image_credit": "NCAA.com",
+      "news": [
+        {
+          "url": "https://www.ncaa.com/news/football/article/2026-11-28/2026-big-ten-championship-game-date-time-tv-channel-history",
+          "title": "2026 Big Ten Championship Game: Date, time, TV channel, history",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY4_X5eRKDZmBvCi3Kh3tawvI8k_pJlu_UBQthrbDjhCaRKVrKpIjhamQGmqM"
+        },
+        {
+          "url": "https://247sports.com/college/indiana/article/indiana-iu-football-ucla-bruins-availability-injury-report-big-ten-championship-game-293855711/",
+          "title": "Indiana vs. UCLA availability report: Key defensive starters still doubtful for Hoosiers and Bruins",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnQK4t8vWaeu6JDdfWFfjgSA5nxPF0I5Cqe8LCzsnzt5lHaTDMoZdtV5X8-6o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlsW3MKMraj1Qq_IbQVVG4R_PyPlX_IE8iuzd-YjDkx-WQPpJatwdWecbf4Lw"
+        },
+        {
+          "url": "https://www.nbcnews.com/sports/college-football/got-big-break-school-now-face-big-ten-title-rcna611904",
+          "title": "They got their big break at the same school. Now they face off for a Big Ten title.",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdyiwR0zurHttW54t7qy2HO4e3SDC5593dM63WpHdPtCEXGMR0xzCkqZFm9Oo"
         }
       ]
     },
     {
-      "query": "steve sarkisian",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T14:40:00Z",
+      "query": "nacional vs benfica",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T14:50:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
-        "https://www.burntorangenation.com/texas-longhorns-football/108466/steve-sarkisian-notre-dame-texas-cfp",
-        "https://www.kxan.com/sports-general/horns-report/sarkisian-questions-impact-of-conference-championship-games-on-cfp-seeding/"
+        "https://www.abola.pt/noticias/o-onze-do-benfica-na-choupana-marco-silva-consegue-proeza-2026120514205437078",
+        "https://www.tufutbolero.com/pt/noticias/jhon-duran-com-contusao-na-perna-e-fora-da-viagem-a-madeira-c826c7",
+        "https://www.correiodamanhacanada.com/i-liga-jogar-antes-do-fc-porto-nao-altera-desejo-de-vencer-do-benfica-marco-silva/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc-J8lvmOb40Gg2YY_xD87lnzXHarp5_gTBvkNl_iV_26pU33CQMT_X5oBAJI",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvTijgao8xT6nX2DND8JIEhAEVdeoNf6GWcnaCNf4afiUxQT8Q8p3bT97SrEE",
+      "image_credit": "A Bola",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50678798/texas-coach-says-penalize-conference-title-game-losers",
-          "title": "Texas' Sarkisian says it'd be wrong to penalize losers of conference title games",
-          "publisher": "ESPN",
+          "url": "https://www.abola.pt/noticias/o-onze-do-benfica-na-choupana-marco-silva-consegue-proeza-2026120514205437078",
+          "title": "O onze do Benfica na Choupana: Marco Silva consegue 'proeza'",
+          "publisher": "A Bola",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc-J8lvmOb40Gg2YY_xD87lnzXHarp5_gTBvkNl_iV_26pU33CQMT_X5oBAJI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvTijgao8xT6nX2DND8JIEhAEVdeoNf6GWcnaCNf4afiUxQT8Q8p3bT97SrEE"
         },
         {
-          "url": "https://www.burntorangenation.com/texas-longhorns-football/108466/steve-sarkisian-notre-dame-texas-cfp",
-          "title": "Longhorns Daily News: Did Texas’ Steve Sarkisian take a shot at Notre Dame?",
-          "publisher": "Burnt Orange Nation",
+          "url": "https://www.tufutbolero.com/pt/noticias/jhon-duran-com-contusao-na-perna-e-fora-da-viagem-a-madeira-c826c7",
+          "title": "Jhon Durán com contusão na perna e fora da viagem à Madeira",
+          "publisher": "Tu Futbolero",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbfWOcWLQtWEHc3TLkFZs7eaBRZvv1kdTVB-hNfDwyKCLbzs8j7173LRRjKgs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnHH4YkgXoAjIde4PSRZmGKiVBxAxo9bTlR_ww0qnDoHaWB9i6Dp6rjEeGd-M"
         },
         {
-          "url": "https://www.kxan.com/sports-general/horns-report/sarkisian-questions-impact-of-conference-championship-games-on-cfp-seeding/",
-          "title": "Sarkisian questions impact of conference championship games on CFP seeding",
-          "publisher": "KXAN Austin",
+          "url": "https://www.correiodamanhacanada.com/i-liga-jogar-antes-do-fc-porto-nao-altera-desejo-de-vencer-do-benfica-marco-silva/",
+          "title": "I Liga: Jogar antes do FC Porto não altera “desejo” de vencer do Benfica — Marco Silva",
+          "publisher": "Correio da Manhã Canadá",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFuw1FRAV4vYwI94t8PnL5gwNyIowPDeL7hdiOfLEW3nAFLsQ3POOcZxK4Nlo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqjPyBmgWu7lxFulcwRPVyaObHjTsr_XkOHwNOigRRnn3VreY41fdX5Xo-EZM"
         }
       ]
     },
     {
-      "query": "bill belichick",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T14:40:00Z",
+      "query": "desean bishop",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T14:50:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/report-bill-belichick-receiving-interest-141318058.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/pelissero-teams-contact-belichick-for-27-return",
-        "https://www.foxnews.com/outkick-sports/cowboys-entertainment-organization-not-built-win-games-rob-gronkowski-says"
+        "https://sports.yahoo.com/college-football/articles/three-tennessee-volunteers-crack-top-215926612.html",
+        "https://demokratis.co.id/en/tennessee-heisman-fan-vote",
+        "https://suaragarut.id/en/tennessee-heisman-fan-vote"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4AvNo9ONEoBFJtDPuMN53MEl044oyBymkpcgh3u0bhP9wiQNbSZH7F_SvrtI",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCbvfcvUbRxfqOgBNXe7gjYB3lmfackW6h01Zn83b5YyOTKnrQyNAM5gseyWI",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/articles/report-bill-belichick-receiving-interest-141318058.html",
-          "title": "Report: Bill Belichick receiving interest from multiple teams about NFL return",
+          "url": "https://sports.yahoo.com/college-football/articles/three-tennessee-volunteers-crack-top-215926612.html",
+          "title": "Three Tennessee Volunteers Crack Top 10 in Heisman Fan Vote",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4AvNo9ONEoBFJtDPuMN53MEl044oyBymkpcgh3u0bhP9wiQNbSZH7F_SvrtI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCbvfcvUbRxfqOgBNXe7gjYB3lmfackW6h01Zn83b5YyOTKnrQyNAM5gseyWI"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-05/pelissero-teams-contact-belichick-for-27-return",
-          "title": "Pelissero: Teams contact Belichick for ’27 return",
-          "publisher": "NBC Sports",
+          "url": "https://demokratis.co.id/en/tennessee-heisman-fan-vote",
+          "title": "Three Tennessee Players Reach Top 10 in Heisman Fan Vote",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTb5c72RkJCj6AkyfqU6y-Gi1sngG0_7at_0nL1w2kGIKYo9o8ywqXMk9nreA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVfQafZlKLPjkn7fFSfspMZBmUGZauggVR4TOoa40941gJaLzf-glo_dOLtAo"
         },
         {
-          "url": "https://www.foxnews.com/outkick-sports/cowboys-entertainment-organization-not-built-win-games-rob-gronkowski-says",
-          "title": "Cowboys are 'an entertainment organization' not built to win games, Rob Gronkowski says | OutKick",
-          "publisher": "Fox News",
+          "url": "https://suaragarut.id/en/tennessee-heisman-fan-vote",
+          "title": "Three Tennessee Players Reach Top 10 in Heisman Fan Vote",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9_ghl7Px84momdMwyJHbkWKdASVaK_SRyPVc6scHoiwcEsD3rPkIkkOdCoS8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWxSo1Lf9rFaRG6KT1GaPDtooAem2YnimBn04brwbM4kepaUQlAdVY9cypGvg"
         }
       ]
     },
     {
-      "query": "shuai zhang",
+      "query": "abc secret savings today",
       "approx_searches": "200+",
-      "published_at": "2026-12-05T14:40:00Z",
+      "published_at": "2026-12-05T14:50:00Z",
       "related_news_urls": [
-        "https://decrypt.co/predict/angers-mina-hodzic-vs-shuai-zhang--pw64l",
-        "https://www.stevegtennis.com/head-to-head/women/Jessika_Ponchet/Teodora_Kostovic/",
-        "https://decrypt.co/predict/angers-aliona-falei-vs-elena-pridankina--pw7iw"
+        "https://www.goodmorningamerica.com/shop/story/abc-secret-savings-december-savings-special-138666090",
+        "https://www.yahoo.com/news/videos/gma-deals-steals-everyday-luxury-084501395.html",
+        "https://cwibc.co.id/en/tory-johnson-cyber-monday-deals"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYsfMYZUZb2ks7wCueZ8nVb0WFTkJpE8EtHFlHn7Tei_cG-K0R4KPkZUprE0",
-      "image_credit": "Decrypt",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfHVle6YzNFHEJWnxheIe-k-FYh4BMOGbLa5y8Qa1dMdIbIGdNcRs-TFgT9Hc",
+      "image_credit": "Good Morning America",
       "news": [
         {
-          "url": "https://decrypt.co/predict/angers-mina-hodzic-vs-shuai-zhang--pw64l",
-          "title": "Angers: Mina Hodzic vs Shuai Zhang",
-          "publisher": "Decrypt",
+          "url": "https://www.goodmorningamerica.com/shop/story/abc-secret-savings-december-savings-special-138666090",
+          "title": "ABC Secret Savings: December Savings Special",
+          "publisher": "Good Morning America",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYsfMYZUZb2ks7wCueZ8nVb0WFTkJpE8EtHFlHn7Tei_cG-K0R4KPkZUprE0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfHVle6YzNFHEJWnxheIe-k-FYh4BMOGbLa5y8Qa1dMdIbIGdNcRs-TFgT9Hc"
         },
         {
-          "url": "https://www.stevegtennis.com/head-to-head/women/Jessika_Ponchet/Teodora_Kostovic/",
-          "title": "Jessika Ponchet vs Teodora Kostovic: H2H & Match Analysis",
-          "publisher": "SteveGTennis",
+          "url": "https://www.yahoo.com/news/videos/gma-deals-steals-everyday-luxury-084501395.html",
+          "title": "'GMA' Deals & Steals: Everyday luxury gifts",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjmoWc8ocBzCJ69RDTir9Ckb-4dQhgxQSOhUDWsjlv2D4R0NYOFlYljULv28E"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4JNwwLo5aQaM0vWO8EM0Agox5OgBMdss4Av2N9xcCmRfWPe2XRe971eBUln0"
         },
         {
-          "url": "https://decrypt.co/predict/angers-aliona-falei-vs-elena-pridankina--pw7iw",
-          "title": "Angers: Aliona Falei vs Elena Pridankina",
-          "publisher": "Decrypt",
+          "url": "https://cwibc.co.id/en/tory-johnson-cyber-monday-deals",
+          "title": "Tory Johnson Unveils Cyber Monday Deals With Free Shipping",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYsfMYZUZb2ks7wCueZ8nVb0WFTkJpE8EtHFlHn7Tei_cG-K0R4KPkZUprE0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsTDmu0EejkOAnA1TzJqTCsW9lOiD-ibK5BzTBJpNTRa9nchakriq7itKBIPQ"
+        }
+      ]
+    },
+    {
+      "query": "jessie bates",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T14:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
+        "https://bleacherreport.com/articles/25541596-jessie-bates-signs-new-jaguars-contract-latest-details-pay-raise-after-trade-falcons",
+        "https://www.jacksonville.com/story/sports/nfl/jaguars/2026/12/05/jacksonville-jaguars-jessie-bates-iii-contract-extension/93101563007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhyCXAqgnNrqkQU0yEoL1oiuxad3dFFNA9lbJN9pf9tbkhWtZF3mEQdZ3ZcKU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
+          "title": "Jaguars sign safety Jessie Bates to 3-year, $66M extension",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhyCXAqgnNrqkQU0yEoL1oiuxad3dFFNA9lbJN9pf9tbkhWtZF3mEQdZ3ZcKU"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25541596-jessie-bates-signs-new-jaguars-contract-latest-details-pay-raise-after-trade-falcons",
+          "title": "Jessie Bates Signs New Jaguars Contract, Latest Details on Pay Raise After Trade from Falcons",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzJGXoiUuszWpggrqtB3YY6YA1b-GtB4KO8XSUSAIBy6vFYoQkEHDvpOsKy5g"
+        },
+        {
+          "url": "https://www.jacksonville.com/story/sports/nfl/jaguars/2026/12/05/jacksonville-jaguars-jessie-bates-iii-contract-extension/93101563007/",
+          "title": "Jaguars, Jessie Bates III agree to three-year contract extension",
+          "publisher": "The Florida Times-Union",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs0KS_JhisGqFFdYdANEnJdTgH2K8dc75A7kX0M2oNu20VMOOiY820nLyFWKc"
         }
       ]
     },
     {
       "query": "rayo vs levante",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-05T14:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/athletic/7838074/2026/12/05/levante-vs-rayo-vallecano-stream-how-to-watch-la-liga-dec-5/",
-        "https://www.dimers.com/la-liga/news/rayo-vallecano-vs-levante-prediction-12-05-2026-ac",
-        "https://www.tufutbolero.com/en/news/rayo-vallecano-levante-saturday-levante-arrive-with-four-dc0e35"
+        "https://www.tufutbolero.com/en/news/rayo-vallecano-levante-saturday-levante-arrive-with-four-dc0e35",
+        "https://demokratis.co.id/en/rayo-levante-laliga-lineups"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3BZ9z9lnZ_KpBxwrwK3rFYgHSpw6l_bsaHfe3VTyawq7XzCGQcFOJi5YFnxQ",
       "image_credit": "The New York Times",
@@ -166,193 +341,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3BZ9z9lnZ_KpBxwrwK3rFYgHSpw6l_bsaHfe3VTyawq7XzCGQcFOJi5YFnxQ"
         },
         {
-          "url": "https://www.dimers.com/la-liga/news/rayo-vallecano-vs-levante-prediction-12-05-2026-ac",
-          "title": "Rayo Vallecano vs. Levante prediction favors Rayo Vallecano on Dec. 5, 2026",
-          "publisher": "Dimers",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRperltlDBnW1o0qjZy5c3LIaJmne5jGreNqe3RiUzFghZzkL1kOO8OVz0ZNk"
-        },
-        {
           "url": "https://www.tufutbolero.com/en/news/rayo-vallecano-levante-saturday-levante-arrive-with-four-dc0e35",
           "title": "Rayo Vallecano-Levante, Saturday: Levante arrive with four absences",
           "publisher": "Tu Futbolero",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmclGPLAzmIUQ7dVzoqjgus0zCSSscZer4Xr87KcXof_eY73DqpAEKcFpQU4A"
-        }
-      ]
-    },
-    {
-      "query": "rb leipzig vs mainz",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T14:30:00Z",
-      "related_news_urls": [
-        "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-rb-leipzig-1-fsv-mainz-05-im-live-ticker-6b13e6885dd56e60f2c8e3a1",
-        "https://www.n-tv.de/sport/ergebnisse/fussball/bundesliga/ma12194014/rb-leipzig_1-fsv-mainz-05/liveticker/",
-        "https://www.mainz05.de/news/daten-und-fakten-zum-auswartsspiel-in-leipzig-heimmacht-mit-offensivpower"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQqbSbqx-7_aCjauuJXnTSJby-LxdZoIX45MSCee3LH--oJy7-TYcGDoDVhlE",
-      "image_credit": "Sport Bild",
-      "news": [
-        {
-          "url": "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-rb-leipzig-1-fsv-mainz-05-im-live-ticker-6b13e6885dd56e60f2c8e3a1",
-          "title": "Bundesliga heute: RB Leipzig – 1. FSV Mainz 05 im Live-Ticker",
-          "publisher": "Sport Bild",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQqbSbqx-7_aCjauuJXnTSJby-LxdZoIX45MSCee3LH--oJy7-TYcGDoDVhlE"
         },
         {
-          "url": "https://www.n-tv.de/sport/ergebnisse/fussball/bundesliga/ma12194014/rb-leipzig_1-fsv-mainz-05/liveticker/",
-          "title": "Fussball: Bundesliga",
-          "publisher": "n-tv.de",
+          "url": "https://demokratis.co.id/en/rayo-levante-laliga-lineups",
+          "title": "Rayo Vallecano and Levante Confirm Lineups for LaLiga Clash",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv7nQ1utus0OdJmCTNDdAAn0vz89n4He7FggZksgsYlh1bXleh-C2YeO_4KvQ"
-        },
-        {
-          "url": "https://www.mainz05.de/news/daten-und-fakten-zum-auswartsspiel-in-leipzig-heimmacht-mit-offensivpower",
-          "title": "Heimmacht mit Offensivpower",
-          "publisher": "1. FSV Mainz 05",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPfeSu999xAuZbnUZq_0Y-J86JZ-XtdvP_ME9HV2-L4SIHnFQZQY_p0MHUvhc"
-        }
-      ]
-    },
-    {
-      "query": "rayo vallecano - levante",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T14:30:00Z",
-      "related_news_urls": [
-        "https://as.com/futbol/primera/luis-castro-sobre-la-copa-ni-he-hablado-con-mis-jugadores-por-falta-de-tiempo-f202612-n/",
-        "https://hsbnoticias.com/noticias/esta-es-la-historia-patria-entre-rayo-vallecano-y-levante",
-        "https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/el-levante-a-salir-de-la-crisis-en-vallecas"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxw3XABvsRvUCefkJd8hppw7ODVOsf8BBlqUdhwQKRd0Gc0Qa6qf21xDvaFrU",
-      "image_credit": "Diario AS",
-      "news": [
-        {
-          "url": "https://as.com/futbol/primera/luis-castro-sobre-la-copa-ni-he-hablado-con-mis-jugadores-por-falta-de-tiempo-f202612-n/",
-          "title": "Luis Castro olvida la Copa: “No he hablado con mis jugadores por falta de tiempo”",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxw3XABvsRvUCefkJd8hppw7ODVOsf8BBlqUdhwQKRd0Gc0Qa6qf21xDvaFrU"
-        },
-        {
-          "url": "https://hsbnoticias.com/noticias/esta-es-la-historia-patria-entre-rayo-vallecano-y-levante",
-          "title": "Está es la historia patria entre rayo vallecano y levante",
-          "publisher": "HSB Noticias",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbRMgIBApKt8i3xdtI4LRAR0KVxX2g5di7cVdBh4ABBbQhYCw1b4nOX-7vKpY"
-        },
-        {
-          "url": "https://plazadeportiva.valenciaplaza.com/plazadeportiva/levanteud/el-levante-a-salir-de-la-crisis-en-vallecas",
-          "title": "El Levante, a salir de la crisis en Vallecas",
-          "publisher": "Plaza Deportiva",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzJDFe0OSvI7SL2PdH1PKOAzAnQct9s69MdKsE-EUey3Da0_YZaGLATTznuNI"
-        }
-      ]
-    },
-    {
-      "query": "rockstar gta vi",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T14:30:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-        "https://www.yahoo.com/news/politics/articles/rockstar-devs-reportedly-feared-gta-215355859.html",
-        "https://massivelyop.com/2026/12/03/anti-union-propaganda-and-a-threat-to-bonuses-from-gta-6-sales-reportedly-quashed-rockstar-union-efforts/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO9BAu4ZWly-H7mjHuQAB0hc36zC_92xDy2dES54Mx86K-keiS2lLKD8oXz10",
-      "image_credit": "Bloomberg.com",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/rockstar-employees-rejected-union-over-gta-vi-bonuses-tensions-bad-timing",
-          "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO9BAu4ZWly-H7mjHuQAB0hc36zC_92xDy2dES54Mx86K-keiS2lLKD8oXz10"
-        },
-        {
-          "url": "https://www.yahoo.com/news/politics/articles/rockstar-devs-reportedly-feared-gta-215355859.html",
-          "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWtr9dyvWLKaKd9bYtRaKw1nlDMhvnqhF-Iclz5DZX0dx6_z3loEawNXj2kqo"
-        },
-        {
-          "url": "https://massivelyop.com/2026/12/03/anti-union-propaganda-and-a-threat-to-bonuses-from-gta-6-sales-reportedly-quashed-rockstar-union-efforts/",
-          "title": "Anti-union propaganda and a threat to bonuses from GTA 6 sales reportedly quashed Rockstar union efforts",
-          "publisher": "Massively Overpowered",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCB_2g2598GNYnfAAuX6katkUzJ17N6xW-aGKmblZs4OV1i_ml77U_TWOSwnY"
-        }
-      ]
-    },
-    {
-      "query": "wolves vs southampton",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T14:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c804wgywqpqvt",
-        "https://www.southamptonfc.com/en/news/article/how-to-watch-wolves-vs-saints-2627",
-        "https://www.wolves.co.uk/news/mens-first-team/20261204-peixoto-we-re-going-to-be-ready-to-play-a-good-game/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG48mZ0-A7O2mxrLuEIYSoW_HXyRRsUk898pjwkFfy2dMapuI6UXD1lqshoRI",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c804wgywqpqvt",
-          "title": "Wolverhampton Wanderers v Southampton: Championship stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG48mZ0-A7O2mxrLuEIYSoW_HXyRRsUk898pjwkFfy2dMapuI6UXD1lqshoRI"
-        },
-        {
-          "url": "https://www.southamptonfc.com/en/news/article/how-to-watch-wolves-vs-saints-2627",
-          "title": "How to watch Wolves vs Saints",
-          "publisher": "Southampton FC Official Site",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgemxE7j2GkEw1N5-IMX_-XWVwfPSD4pOstl0iryNEeFwYv2jXWVWXn7-phNY"
-        },
-        {
-          "url": "https://www.wolves.co.uk/news/mens-first-team/20261204-peixoto-we-re-going-to-be-ready-to-play-a-good-game/",
-          "title": "Peixoto | 'We’re going to be ready to play a good game' | Men's First-Team | Latest News",
-          "publisher": "Wolverhampton Wanderers FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEDxjHN6QU_oTZ22ABGc_N76qSbBGejuJ7qVFcWRUfL6r1zhG4SZBJZtkG4ow"
-        }
-      ]
-    },
-    {
-      "query": "pl",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T14:30:00Z",
-      "related_news_urls": [
-        "https://defence24.pl/przemysl/polska-firma-rzuca-wyzwanie-gigantom-drony-o-zasiegu-1600-km-i-morski-harpun",
-        "https://www.carpatiabiznes.pl/inwestycja-firmy-ala-com-w-tarnobrzegu-produkcja-dronow-i-setki-miejsc-pracy/",
-        "https://tvl.tarnobrzeg.pl/2026/12/03/barborkowa-noc-muzealna-3/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXKW9HJNQK1NVOMkIJfbxQUNmrfIPFR1TpGto9hi9YUeswo2-Y_9Jov-7V_JU",
-      "image_credit": "Defence24",
-      "news": [
-        {
-          "url": "https://defence24.pl/przemysl/polska-firma-rzuca-wyzwanie-gigantom-drony-o-zasiegu-1600-km-i-morski-harpun",
-          "title": "Polska firma rzuca wyzwanie gigantom. Drony o zasięgu 1600 km i morski Harpun",
-          "publisher": "Defence24",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXKW9HJNQK1NVOMkIJfbxQUNmrfIPFR1TpGto9hi9YUeswo2-Y_9Jov-7V_JU"
-        },
-        {
-          "url": "https://www.carpatiabiznes.pl/inwestycja-firmy-ala-com-w-tarnobrzegu-produkcja-dronow-i-setki-miejsc-pracy/",
-          "title": "Inwestycja firmy ALA.COM w Tarnobrzegu. Produkcja dronów i setki miejsc pracy",
-          "publisher": "Carpatia Biznes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6q8yL-g-K4JNKSQU94yD8Xj0j8nDJU90ZsRd12W3wMyGtf_IxMaJ69TyhXBA"
-        },
-        {
-          "url": "https://tvl.tarnobrzeg.pl/2026/12/03/barborkowa-noc-muzealna-3/",
-          "title": "BARBÓRKOWA NOC MUZEALNA",
-          "publisher": "TVL Telewizja Lokalna Tarnobrzeg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRT7fho1PqHi2LKRQza4CaFng1V_MHdomZjEIdaMDo5OS6tHwADiV01ZGtNkF8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkfZtvW_m94w5XVmmL4tIMhfTNMzGVHYgB136mI1bcA9mJiTTaI0Ji5XzkZ3Q"
         }
       ]
     }
