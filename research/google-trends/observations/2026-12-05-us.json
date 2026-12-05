@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T01:00:58.053856Z",
+  "checked_at": "2026-12-05T01:31:24.554528Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "ncaa",
+      "query": "nd state vs new mexico",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T01:10:00Z",
+      "related_news_urls": [
+        "https://www.inforum.com/sports/bison-media-zone/mens-sports/live-at-6-30-p-m-bison-pregame-live",
+        "https://www.foxsports.com/stories/college-football/how-to-watch-north-dakota-st-vs-new-mexico-tv-channel-live-stream-time-dec-4-2026",
+        "https://www.koat.com/article/lobos-set-for-first-conference-title-fight-in-more-than-60-years/74610961"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqx6H6wZETqOq7ik1uivMu48ofQ7DG1qvG6dOnAMDLe2goPp3R9f3M4UqAvuA",
+      "image_credit": "InForum",
+      "news": [
+        {
+          "url": "https://www.inforum.com/sports/bison-media-zone/mens-sports/live-at-6-30-p-m-bison-pregame-live",
+          "title": "Live at 6:30 p.m.: Bison Pregame Live",
+          "publisher": "InForum",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqx6H6wZETqOq7ik1uivMu48ofQ7DG1qvG6dOnAMDLe2goPp3R9f3M4UqAvuA"
+        },
+        {
+          "url": "https://www.foxsports.com/stories/college-football/how-to-watch-north-dakota-st-vs-new-mexico-tv-channel-live-stream-time-dec-4-2026",
+          "title": "How to Watch North Dakota St vs. New Mexico: TV Channel, Live Stream, Time",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZ3fTqLpptSlH-P_1F7V-IrGy8Nv7HmMqZsLggNjWnM1vj_DkYTWw6JjEddgc"
+        },
+        {
+          "url": "https://www.koat.com/article/lobos-set-for-first-conference-title-fight-in-more-than-60-years/74610961",
+          "title": "Lobos set for first conference title fight in more than 60 years",
+          "publisher": "KOAT",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaaMACXgYpfuRSPsYai4kqqs8HmN7ejTMlpsmBXZqN3RZpb_VcT-nhEEsmO5o"
+        }
+      ]
+    },
+    {
+      "query": "sabres vs canucks",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T01:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-vancouver-canucks-lineup",
+        "https://www.diebytheblade.com/game-29-preview-open-thread-buffalo-sabres-vs-vancouver-canucks/",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/buffalo-sabres-vs-vancouver-canucks-prediction-odds-2026-12-04/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnlk6z3gGnOTXEwbkauxeazwmYkkrdohrPDj-dEQ7sjTsdhQNr3p4H5QNTR70",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-vancouver-canucks-lineup",
+          "title": "Sabres at Canucks | How to watch, lineup notes, and storylines",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnlk6z3gGnOTXEwbkauxeazwmYkkrdohrPDj-dEQ7sjTsdhQNr3p4H5QNTR70"
+        },
+        {
+          "url": "https://www.diebytheblade.com/game-29-preview-open-thread-buffalo-sabres-vs-vancouver-canucks/",
+          "title": "Game #29 Preview & Open Thread: Buffalo Sabres vs Vancouver Canucks",
+          "publisher": "Die by the Blade",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTheqElrfFCwmnP06EVteYadVB01FEpDzkrEviWBZ3-zh9FsjRKHb5LstMHLz0"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/buffalo-sabres-vs-vancouver-canucks-prediction-odds-2026-12-04/",
+          "title": "Buffalo Sabres vs Vancouver Canucks Prediction, Picks & Odds | 04 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbO5tBlrGPoWmZh1-aUANfUsU9u2DhMs45ADEcZH6yC1I6bdSxVOtYv45s44E"
+        }
+      ]
+    },
+    {
+      "query": "u of u football",
       "approx_searches": "500+",
-      "published_at": "2026-12-05T00:40:00Z",
+      "published_at": "2026-12-05T01:10:00Z",
       "related_news_urls": [
-        "https://uwbadgers.com/news/2026/12/3/volleyball-no-7-badgers-down-new-hampshire-in-first-round-of-ncaa-tournament",
-        "https://www.jsonline.com/story/sports/college/uw/2026/12/04/wisconsin-badgers-volleyball-vs-creighton-score-live-match-updates-ncaa-tournament-bracket-recap--live/93076673007/",
-        "https://www.wkow.com/sports/badgers/badgers-volleyball-sweeps-new-hampshire-in-ncaa-first-round/article_f6453ea9-ea3a-46c4-afb3-12bb77032e4e.html"
+        "https://247sports.com/college/utah/article/ronnie-gomiller-utah-utes-football-flip-four-star-commit-national-signing-day-2027-293776963/",
+        "https://www.sltrib.com/sports/utah-utes/2026/12/02/heres-who-has-signed-with-utah/",
+        "https://www.deseret.com/sports/2026/12/02/utah-utes-signing-day-analysis-2027-class/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlV9ygszni09HD6myE6_aqbJL59n9C6A1wS5HOMfXIger8y-kieu-jrFyNT0Q",
-      "image_credit": "Wisconsin Badgers",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUMX6HCsYTbJGe2RonqIt7Xh_o1UqJt_-vrrZ_4yTlVhz_fkjTPq96aIXT3eE",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://uwbadgers.com/news/2026/12/3/volleyball-no-7-badgers-down-new-hampshire-in-first-round-of-ncaa-tournament",
-          "title": "No. 7 Badgers down New Hampshire in First Round of NCAA Tournament",
-          "publisher": "Wisconsin Badgers",
+          "url": "https://247sports.com/college/utah/article/ronnie-gomiller-utah-utes-football-flip-four-star-commit-national-signing-day-2027-293776963/",
+          "title": "Four-Star Ronnie Gomiller Flips to Utah",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlV9ygszni09HD6myE6_aqbJL59n9C6A1wS5HOMfXIger8y-kieu-jrFyNT0Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUMX6HCsYTbJGe2RonqIt7Xh_o1UqJt_-vrrZ_4yTlVhz_fkjTPq96aIXT3eE"
         },
         {
-          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/04/wisconsin-badgers-volleyball-vs-creighton-score-live-match-updates-ncaa-tournament-bracket-recap--live/93076673007/",
-          "title": "Wisconsin vs Creighton live updates, highlights in NCAA volleyball tournament",
-          "publisher": "Milwaukee Journal Sentinel",
+          "url": "https://www.sltrib.com/sports/utah-utes/2026/12/02/heres-who-has-signed-with-utah/",
+          "title": "Utah football signing day tracker: Morgan Scalley flips a key 4-star in the Utes’ favor",
+          "publisher": "The Salt Lake Tribune",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFbz1bx16pEPUPwc6ckYtEymNzFguMkyWl0rpfxVr9c53MRnSX6v5EHrfGeDQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN9-6gBL9Ee1o0Zm_pjCg3jbua4EWg_BUwsHTC3ybGK6x-gfSIpMp7pvuli8I"
         },
         {
-          "url": "https://www.wkow.com/sports/badgers/badgers-volleyball-sweeps-new-hampshire-in-ncaa-first-round/article_f6453ea9-ea3a-46c4-afb3-12bb77032e4e.html",
-          "title": "Badgers volleyball sweeps New Hampshire in NCAA first round",
-          "publisher": "WKOW",
+          "url": "https://www.deseret.com/sports/2026/12/02/utah-utes-signing-day-analysis-2027-class/",
+          "title": "Utes land Big 12’s No. 3-ranked 2027 class days before conference championship game",
+          "publisher": "Deseret News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6vOnmIg--Gl06gpXXpxJv0uGZxT7XppIN3jSezF312rC7zsUjn00XqlyR0BA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8IHeSJtNNRM6cnjHvB3v16eFKAi1_N2drhv2mZ_t_8qqa-2vNDwLTWwMz_Ak"
         }
       ]
     },
     {
-      "query": "princeton high school football",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T00:40:00Z",
+      "query": "at&t stadium",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T01:10:00Z",
       "related_news_urls": [
-        "https://www.ohsaa.org/news-media/articles/2026-football-state-championships-preview",
-        "https://www.cincinnati.com/story/sports/high-school/football/2026/12/04/princeton-st-edward-ohsaa-di-football-state-final-live-updates--live/93086056007/",
-        "https://www.cleveland.com/highschoolsports/2026/12/st-edward-and-princeton-survived-tough-stretches-to-reach-canton-but-who-has-enough-left-to-win-the-division-i-state-title.html"
+        "https://fortworth.culturemap.com/news/society/folds-of-honor-2026-gala/",
+        "https://hoodline.com/2026/12/at-t-stadium-gala-raises-4m-for-military-families-honors-wwii-vet/",
+        "https://www.yahoo.com/news/us/articles/man-says-workers-2-t-153000557.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAenYPTV2UME8ynKNTl3jK2aBExVYpdbPTert6R7uDpnqWokRusJ5GWHHjhhA",
-      "image_credit": "OHSAA",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1RLDTYziCT1vPk6Cuu5WJZmTtwgWj-S4CvCl_7eqvlP6giRZOpfvPp91i_Q8",
+      "image_credit": "CultureMap Fort Worth",
       "news": [
         {
-          "url": "https://www.ohsaa.org/news-media/articles/2026-football-state-championships-preview",
-          "title": "2026 Football State Championships Preview",
-          "publisher": "OHSAA",
+          "url": "https://fortworth.culturemap.com/news/society/folds-of-honor-2026-gala/",
+          "title": "Folds of Honor Gala at AT&T Stadium raises $4 million to salute heroes",
+          "publisher": "CultureMap Fort Worth",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAenYPTV2UME8ynKNTl3jK2aBExVYpdbPTert6R7uDpnqWokRusJ5GWHHjhhA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1RLDTYziCT1vPk6Cuu5WJZmTtwgWj-S4CvCl_7eqvlP6giRZOpfvPp91i_Q8"
         },
         {
-          "url": "https://www.cincinnati.com/story/sports/high-school/football/2026/12/04/princeton-st-edward-ohsaa-di-football-state-final-live-updates--live/93086056007/",
-          "title": "Princeton-St. Edward in Ohio Division I football final | Live",
-          "publisher": "Cincinnati Enquirer",
+          "url": "https://hoodline.com/2026/12/at-t-stadium-gala-raises-4m-for-military-families-honors-wwii-vet/",
+          "title": "Folds of Honor Gala at AT&T Stadium Raises $4 Million",
+          "publisher": "Hoodline",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV_0R_RxXcqIlECnfWNo8qkFQvnc_u_zfun9pW-yz0XNrg7xCXvZYv2lpmQlU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUKygYfnJ9T0yCtl8TQcVF1-ecUA9TR4PTorKNG6QOhBHtHWWeIBwkFtu3esI"
         },
         {
-          "url": "https://www.cleveland.com/highschoolsports/2026/12/st-edward-and-princeton-survived-tough-stretches-to-reach-canton-but-who-has-enough-left-to-win-the-division-i-state-title.html",
-          "title": "St. Edward vs. Princeton: 2026 OHSAA football Division I state championship preview",
-          "publisher": "Cleveland.com",
+          "url": "https://www.yahoo.com/news/us/articles/man-says-workers-2-t-153000557.html",
+          "title": "Man says workers at 2 AT&T Stadium concession stands told him they don’t get the tips. Then the vendor explains where the money actually goes",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiw5X6WVQCKfzji7l6SLGJWNFBG260eIWgjZ-Fe6wUgL68twoSm6gq18s8dZU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjaRFWbyRg-TFCT8KiHbUo-rH5Stu08JBnd71Hiq0grZf7M-OMyVMcYRCaRMY"
         }
       ]
     },
     {
-      "query": "kurtis rourke",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T00:40:00Z",
+      "query": "universitario - sport huancayo",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T01:00:00Z",
       "related_news_urls": [
-        "https://www.si.com/nfl/49ers/onsi/49ers-should-start-kurtis-rourke-quarterback-against-giants",
-        "https://nypost.com/2026/12/03/sports/49ers-emergency-plan-qb-draws-brock-purdy-comparisons/",
-        "https://sg.news.yahoo.com/klay-kubiak-shares-brock-purdy-130000782.html"
+        "https://espndeportes.espn.com/futbol/peru/nota/_/id/17599114/como-le-fue-a-universitario-definiendo-en-el-monumental-unos-playoffs",
+        "https://rpp.pe/futbol/descentralizado/universitario-publico-su-lista-de-convocados-para-revancha-ante-sport-huancayo-jugaran-lapadula-inga-y-santamaria-noticia-1721180",
+        "https://www.facebook.com/Exitosanoticias/videos/exitosadeportes-el-panel-de-exitosa-deportes-se-refiri%C3%B3-sobre-erick-canales-quie/1942979863335073/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZK1MKN4Tcod-X8hS2hc8roFMlCovyDm-apo6yyQCG56nNso63pLT723_qz7Q",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY8LN4vtT8bk14chgtNNbLQ8Mb6R39xbmQZb7WIBqcKTObKsJRBMgkrV4tiDc",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/peru/nota/_/id/17599114/como-le-fue-a-universitario-definiendo-en-el-monumental-unos-playoffs",
+          "title": "Cómo le fue a Universitario definiendo en el Monumental unos playoffs de Primera División",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY8LN4vtT8bk14chgtNNbLQ8Mb6R39xbmQZb7WIBqcKTObKsJRBMgkrV4tiDc"
+        },
+        {
+          "url": "https://rpp.pe/futbol/descentralizado/universitario-publico-su-lista-de-convocados-para-revancha-ante-sport-huancayo-jugaran-lapadula-inga-y-santamaria-noticia-1721180",
+          "title": "Universitario publicó su lista de convocados para revancha ante Sport Huancayo: ¿jugarán Lapadula, Inga y Santamaría?",
+          "publisher": "RPP Noticias",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlFkzPDYGV838nPw3mF8zZkXwJEC_awszmfi1R3Cbc8nS9aA6E9xmzz7qDyEc"
+        },
+        {
+          "url": "https://www.facebook.com/Exitosanoticias/videos/exitosadeportes-el-panel-de-exitosa-deportes-se-refiri%C3%B3-sobre-erick-canales-quie/1942979863335073/",
+          "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ | El panel de Exitosa Deportes se refirió sobre Erick Canales quien será nuevo jugador de Sporting Cristal para la próxima temporada 2027.",
+          "publisher": "Facebook",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStd4ywo2thnSRApPHacPX8fWFSsq-Aiwmt5vD1fB1Sm6rq1wmLQhK3AYer_Rg"
+        }
+      ]
+    },
+    {
+      "query": "ella langley new hairstyle reactions",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T00:50:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/entertainment/ella-langleys-dramatic-hair-transformation-has-fans-raving-shes-still-knock-out",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/ella-langley-unveils-bold-hairstyle-040650292.html",
+        "https://www.newsbreak.com/total-pro-sports-313944020/5037138210246-country-star-ella-langley-breaks-the-internet-with-her-bedroom-selfie-in-revealing-green-bikini-photos"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0UTb0lrMTX-Vb8ClWooAMImLgJHlLPFM6fRCJcsDDDQAMS7cxbfEK0hs4-aI",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/entertainment/ella-langleys-dramatic-hair-transformation-has-fans-raving-shes-still-knock-out",
+          "title": "Ella Langley's dramatic hair transformation has fans raving she's 'still a knock out'",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0UTb0lrMTX-Vb8ClWooAMImLgJHlLPFM6fRCJcsDDDQAMS7cxbfEK0hs4-aI"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/ella-langley-unveils-bold-hairstyle-040650292.html",
+          "title": "Ella Langley Unveils Bold New Hairstyle",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1kf-sDyfnWMfb2WDXvYZt-EgCokkAGl15E6d2fSGAtIFCWVN5Bj8sNMUMg_c"
+        },
+        {
+          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5037138210246-country-star-ella-langley-breaks-the-internet-with-her-bedroom-selfie-in-revealing-green-bikini-photos",
+          "title": "Country Star Ella Langley Breaks The Internet With Her Bedroom Selfie In Revealing Green Bikini [PHOTOS]",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdiBc-XS-hqJcSj5djTjyP4z3X4bvf-X6-tnKykZL-PmfqshWA69xo6_J4MUw"
+        }
+      ]
+    },
+    {
+      "query": "luguentz dort",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T00:50:00Z",
+      "related_news_urls": [
+        "https://www.aol.com/articles/hawks-guard-lu-dort-injured-010440000.html",
+        "https://sixers.com/news/sixers-at-hawks-nba-cup-quarterfinals-preview-injury-report-and-how-to-watch-12-04-2026",
+        "https://hardwoodhoudini.com/celtics-fans-rooting-guide-for-friday-hawks-76ers-nba-cup-quarterfinal"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1EZXgBt4-1D3bcN3v7JJDcUPjgxojOlwPyyvzNdKMT15Px6mAdV4CJCrv4Ww",
+      "image_credit": "AOL.com",
+      "news": [
+        {
+          "url": "https://www.aol.com/articles/hawks-guard-lu-dort-injured-010440000.html",
+          "title": "Hawks guard Lu Dort injured during NBA Cup quarterfinal vs. 76ers",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1EZXgBt4-1D3bcN3v7JJDcUPjgxojOlwPyyvzNdKMT15Px6mAdV4CJCrv4Ww"
+        },
+        {
+          "url": "https://sixers.com/news/sixers-at-hawks-nba-cup-quarterfinals-preview-injury-report-and-how-to-watch-12-04-2026",
+          "title": "Sixers Face Hawks in NBA Cup Quarterfinals on Friday",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI2KV8-29pqClrC-sm0L17AaoRWaaiL52bDRQSq-VloZ01cSUPWHpTnwiBiqk"
+        },
+        {
+          "url": "https://hardwoodhoudini.com/celtics-fans-rooting-guide-for-friday-hawks-76ers-nba-cup-quarterfinal",
+          "title": "Celtics fans rooting guide for Friday's Hawks vs. 76ers NBA Cup quarterfinal",
+          "publisher": "Hardwood Houdini",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJ8dCqH8F6eexFy5CHfycT3iTfDaeYSHWj7YNUYak1cPJS5d2v9D6LDG7wu6A"
+        }
+      ]
+    },
+    {
+      "query": "katy vs bridgeland",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T00:50:00Z",
+      "related_news_urls": [
+        "https://www.si.com/high-school/texas/katy-vs-bridgeland-live-score-updates-of-texas-high-school-football-class-6a-division-1-quarterfinal-12-4-01m916mtzma0",
+        "https://www.click2houston.com/sports/2026/12/03/bridgeland-is-ready-for-an-old-school-battle-vs-katy/",
+        "https://blackpressusa.com/bridgeland-vs-katy-jordan-11-21-26/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTjGxVCnx5IMzkfHygQZJ1l_Sdr9eBZF6vGUk9pbTvrNNsNROnTdB08lo62bI",
       "image_credit": "Sports Illustrated",
       "news": [
         {
-          "url": "https://www.si.com/nfl/49ers/onsi/49ers-should-start-kurtis-rourke-quarterback-against-giants",
-          "title": "The 49ers Should Start Kurtis Rourke at Quarterback Against the Giants",
+          "url": "https://www.si.com/high-school/texas/katy-vs-bridgeland-live-score-updates-of-texas-high-school-football-class-6a-division-1-quarterfinal-12-4-01m916mtzma0",
+          "title": "Katy vs. Bridgeland: Live Score Updates of Texas High School Football Class 6A Division 1 Quarterfinal (12/4)",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZK1MKN4Tcod-X8hS2hc8roFMlCovyDm-apo6yyQCG56nNso63pLT723_qz7Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTjGxVCnx5IMzkfHygQZJ1l_Sdr9eBZF6vGUk9pbTvrNNsNROnTdB08lo62bI"
         },
         {
-          "url": "https://nypost.com/2026/12/03/sports/49ers-emergency-plan-qb-draws-brock-purdy-comparisons/",
-          "title": "49ers downplay fears with both QBs injured, emergency plan draws MVP frontrunner comp",
-          "publisher": "New York Post",
+          "url": "https://www.click2houston.com/sports/2026/12/03/bridgeland-is-ready-for-an-old-school-battle-vs-katy/",
+          "title": "Bridgeland is ready for an old school battle vs Katy",
+          "publisher": "Click2Houston",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxK51iXxyLppgj-Zw_fceMwqlNyrjjWumcX-opriyYfO2rlSW4VYD18MEhPas"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREb4simJ4N7VDfQ0Xilifp_GhK7FrVY2sJTTxGoHY9cYoEDxHlzQQecU3VCi8"
         },
         {
-          "url": "https://sg.news.yahoo.com/klay-kubiak-shares-brock-purdy-130000782.html",
-          "title": "Klay Kubiak shares the Brock Purdy similarity he has seen in Kurtis Rourke ahead of potential start vs Giants",
-          "publisher": "Yahoo News Singapore",
+          "url": "https://blackpressusa.com/bridgeland-vs-katy-jordan-11-21-26/",
+          "title": "Bridgeland vs. Katy Jordan (11-21-26)",
+          "publisher": "BlackPressUSA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKvDKK4EGqmrCOcsVQTYNRovWy91PB2CQUE_qqV_PYTA7b_u27HXBA5YrZgns"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4raxU5V_OWPYWw5KutrMACkm9hGEaAocuLHHuD5Zt2RpFyVp6djDuZgH8gZI"
         }
       ]
     },
     {
-      "query": "munford high school football",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T00:40:00Z",
+      "query": "dominick barlow",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T00:50:00Z",
       "related_news_urls": [
-        "https://www.knoxnews.com/story/sports/high-school/2026/12/04/tssaa-football-championship-scores-updates-knoxville-central-munford-class-5a-highlights--live/93076900007/",
-        "https://uk.sports.yahoo.com/news/watch-munford-vs-central-2026-125025797.html",
-        "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2187583"
+        "https://thesixersense.com/dominick-barlow-making-jaylen-brown-absence-positive-76ers",
+        "https://cwibc.co.id/en/barlow-76ers-nba-cup-quarterfinals",
+        "https://journalarta.com/en/2026/12/03/vj-edgecombe-dominick-barlow-sixers-comparison/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7A4BiKXW9wSLgOzhrQwDbqC5GmAMDS8pkOdC26UwToBi_vcHxXaxcNYOKjPM",
-      "image_credit": "Knoxville News Sentinel",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7s-b53a8dz4Gbo4cv-GWj7U_CEg_BD1B2cOQfQi86AfdniQBxWXSy7XOU144",
+      "image_credit": "The Sixer Sense",
       "news": [
         {
-          "url": "https://www.knoxnews.com/story/sports/high-school/2026/12/04/tssaa-football-championship-scores-updates-knoxville-central-munford-class-5a-highlights--live/93076900007/",
-          "title": "TSSAA football championship game live updates: Knoxville Central vs Munford in Class 5A game",
-          "publisher": "Knoxville News Sentinel",
+          "url": "https://thesixersense.com/dominick-barlow-making-jaylen-brown-absence-positive-76ers",
+          "title": "Dominick Barlow is making Jaylen Brown's absence a positive for the 76ers",
+          "publisher": "The Sixer Sense",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7A4BiKXW9wSLgOzhrQwDbqC5GmAMDS8pkOdC26UwToBi_vcHxXaxcNYOKjPM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7s-b53a8dz4Gbo4cv-GWj7U_CEg_BD1B2cOQfQi86AfdniQBxWXSy7XOU144"
         },
         {
-          "url": "https://uk.sports.yahoo.com/news/watch-munford-vs-central-2026-125025797.html",
-          "title": "How to watch Munford vs Central 2026 Blue Cross Bowl Football Championship",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8_eoLVunsN4-CGNBUhysoMPkqvSePvKss7k6vfKoOpR1BlCvchc5WU9mc-ak"
-        },
-        {
-          "url": "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2187583",
-          "title": "LIVE: Tennessee High School Football Playoffs Live : Munford vs Knoxville Central Live updates",
-          "publisher": "Cochrane Eagle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQT2pIabN4yttzVzaqkJmoX-WL46wYmTWqJnt_bd9cHN0-ndNGVRKq_dmXUYzA"
-        }
-      ]
-    },
-    {
-      "query": "joe pesci",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T00:40:00Z",
-      "related_news_urls": [
-        "https://pressofatlanticcity.com/news/state-regional/article_c4cbad4a-d238-4e22-bd06-102d62664d49.html",
-        "https://cwibc.co.id/en/new-jersey-hall-fame-nominees",
-        "https://www.njarts.net/clarence-clemons-lauryn-hill-joe-pesci-michael-b-jordan-are-among-nj-hall-of-fame-nominees/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1tdW5GpuD0f9KJJRFAPz9-tWe_Ps3kKCUmXkZ2Iw1yuYFHVfyG294B0SB_B8",
-      "image_credit": "Press of Atlantic City",
-      "news": [
-        {
-          "url": "https://pressofatlanticcity.com/news/state-regional/article_c4cbad4a-d238-4e22-bd06-102d62664d49.html",
-          "title": "Joe Pesci, Michael B. Jordan and Nathan Lane up for NJ Hall of Fame",
-          "publisher": "Press of Atlantic City",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1tdW5GpuD0f9KJJRFAPz9-tWe_Ps3kKCUmXkZ2Iw1yuYFHVfyG294B0SB_B8"
-        },
-        {
-          "url": "https://cwibc.co.id/en/new-jersey-hall-fame-nominees",
-          "title": "New Jersey Hall of Fame Names 2027 Induction Nominees",
+          "url": "https://cwibc.co.id/en/barlow-76ers-nba-cup-quarterfinals",
+          "title": "Dominick Barlow Starts for 76ers as NBA Cup Quarterfinals Begin",
           "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKs_cJGn6s4QQltSlD5kKnDbxoRPUihLXPY9PegPrT6LItX8decsM-r4kVKY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUSkRMzVizQKaxv4FFWFKtlLFvR9glC6CT04UlHQV_CcV0zv8OFmA-6JMEg_0"
         },
         {
-          "url": "https://www.njarts.net/clarence-clemons-lauryn-hill-joe-pesci-michael-b-jordan-are-among-nj-hall-of-fame-nominees/",
-          "title": "Clarence Clemons, Lauryn Hill, Joe Pesci, Michael B. Jordan are among NJ Hall of Fame nominees",
-          "publisher": "NJArts.net",
+          "url": "https://journalarta.com/en/2026/12/03/vj-edgecombe-dominick-barlow-sixers-comparison/",
+          "title": "Sixers star has unique comparison for Dominick Barlow, VJ Edgecombe",
+          "publisher": "JournalArta",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFpHhfZurIXhOjR4ZAFZjmfeqdnaSwGLsaVK3i5arT2-fQSbEvDsgNr3Mndxo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRECkuQavfrr5oVPfunqUuFvmvLmEmFLPpTvqCV6TRFVPYPzGFC1jsYgDRNTgU"
         }
       ]
     },
     {
-      "query": "braylon mullins",
+      "query": "kentavious caldwell-pope",
       "approx_searches": "200+",
-      "published_at": "2026-12-05T00:40:00Z",
+      "published_at": "2026-12-05T00:50:00Z",
       "related_news_urls": [
-        "https://www.si.com/college/illinois/basketball/brad-underwood-scouts-uconn-silas-demary-jr-braylon-mullins-more",
-        "https://www.fox.com/sports/basketball/mens-college-basketball/watch-uconn-huskies-vs-illinois-fighting-illini-cbb-dec-04-2026",
-        "https://www.cbssports.com/betting/news/illinois-vs-uconn-odds-college-basketball-picks-prediction-time-betting-preview-best-bets-friday/"
+        "https://www.cbssports.com/fantasy/basketball/news/76ers-kentavious-caldwell-pope-headed-to-bench-542381/",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/phi-starts-maxey-edgecombe-kcp-walker-bona",
+        "https://cwibc.co.id/en/caldwell-pope-starting-lineup-rockets"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh873bgTsqbLP5UbQbZPVlJIurQ_uPb4BxosPuy7Ee2vGrqweGGwAgV37fMGg",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiF7K9huH8chosXaReYv9frptVmhm4Jmh6EWQnGqDCddMXTSw-Sf9OfORR9e8",
+      "image_credit": "CBS Sports",
       "news": [
         {
-          "url": "https://www.si.com/college/illinois/basketball/brad-underwood-scouts-uconn-silas-demary-jr-braylon-mullins-more",
-          "title": "Brad Underwood Scouts UConn's Silas Demary Jr., Braylon Mullins, More",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh873bgTsqbLP5UbQbZPVlJIurQ_uPb4BxosPuy7Ee2vGrqweGGwAgV37fMGg"
-        },
-        {
-          "url": "https://www.fox.com/sports/basketball/mens-college-basketball/watch-uconn-huskies-vs-illinois-fighting-illini-cbb-dec-04-2026",
-          "title": "Watch UConn vs Illinois Live Today: Streaming, TV Channel & Start Time (Dec 4, 2026) - CBB",
-          "publisher": "FOX One",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTH4UGUQlrfqDuQoVspJj-p8l56-L02kPVSL0bws4kom8iJb68dqu_1-rP2iwo"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/illinois-vs-uconn-odds-college-basketball-picks-prediction-time-betting-preview-best-bets-friday/",
-          "title": "Illinois vs. UConn odds, college basketball picks, prediction, time: Betting preview, best bets for Friday",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/76ers-kentavious-caldwell-pope-headed-to-bench-542381/",
+          "title": "76ers' Kentavious Caldwell-Pope: Headed to bench",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAQwJam2IuN_oM09b09ODyFqD_b1Yq_BiKSEzmNfzt4FCeIlSsLD5HvFpehXc"
-        }
-      ]
-    },
-    {
-      "query": "jeopardy winner david juliano passes",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T00:30:00Z",
-      "related_news_urls": [
-        "https://people.com/jeopardy-and-who-wants-to-be-a-millionaire-winner-dies-at-69-12338037",
-        "https://ew.com/david-linton-juliano-dead-jeopardy-who-wants-to-be-a-millionaire-contestant-69-12338462",
-        "https://parade.com/news/jeopardy-and-greed-winner-david-juliano-dies-at-69"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbsv5EAM5yCVQrWs43WIJeSWEp2piQbemHVQS-772u-mBlRfMqgkI3_mXKOLE",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/jeopardy-and-who-wants-to-be-a-millionaire-winner-dies-at-69-12338037",
-          "title": "‘Jeopardy’ and ‘Who Wants to Be a Millionaire’ Winner Dies at 69",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbsv5EAM5yCVQrWs43WIJeSWEp2piQbemHVQS-772u-mBlRfMqgkI3_mXKOLE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiF7K9huH8chosXaReYv9frptVmhm4Jmh6EWQnGqDCddMXTSw-Sf9OfORR9e8"
         },
         {
-          "url": "https://ew.com/david-linton-juliano-dead-jeopardy-who-wants-to-be-a-millionaire-contestant-69-12338462",
-          "title": "‘Jeopardy’ and ‘Who Wants to Be a Millionaire’ contestant dies at 69: ‘A trivia machine’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbsv5EAM5yCVQrWs43WIJeSWEp2piQbemHVQS-772u-mBlRfMqgkI3_mXKOLE"
-        },
-        {
-          "url": "https://parade.com/news/jeopardy-and-greed-winner-david-juliano-dies-at-69",
-          "title": "‘Jeopardy!’ and ‘Greed’ Winner Dies at 69",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvnL73sHjE24QwRnbbfnxJgcK0XpMBjis3SQLPJfKDFj6tXngYEKesNUSVuJo"
-        }
-      ]
-    },
-    {
-      "query": "brock purdy wife",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T00:30:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-did-not-travel-with-team-friday-is-questionable-for-personal-reasons",
-        "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-        "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeLCNmIZqI_2SJ4S7onL1hsl91UQLuOyNvMF_wwHhhtXQUWDf5hWqFhr4Pros",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-did-not-travel-with-team-friday-is-questionable-for-personal-reasons",
-          "title": "Brock Purdy did not travel with team Friday, is questionable for personal reasons",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/phi-starts-maxey-edgecombe-kcp-walker-bona",
+          "title": "PHI starts Maxey, Edgecombe, KCP, Walker, Bona",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeLCNmIZqI_2SJ4S7onL1hsl91UQLuOyNvMF_wwHhhtXQUWDf5hWqFhr4Pros"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRuAhPm5pUA9yb5zZO31d2JLdfj4RcYiTM8ieLIdxjhirgTwcuSZThatdyDGU"
         },
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-          "title": "49ers QB Purdy (ankle) 'good to go' vs. Giants, says Shanahan",
-          "publisher": "ESPN",
+          "url": "https://cwibc.co.id/en/caldwell-pope-starting-lineup-rockets",
+          "title": "Caldwell-Pope Joins Philadelphia Starting Lineup Against Rockets",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqCZbDKQx5M7OHrkK4lVheLaAhjm2isvn7GRbYR-OjdQA8v_3bvjUe18mSRRU"
-        },
-        {
-          "url": "https://www.49ers.com/news/brock-purdy-out-mac-jones-to-start-vs-seahawks-practice-report-seavssf",
-          "title": "Brock Purdy OUT, Mac Jones to Start vs. Seahawks | Practice Report #SEAvsSF",
-          "publisher": "San Francisco 49ers",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdDajyUT7wt7SfArmZrfZ8_2WU8ew4yrjxsRy7Dj1BK0Zfr69vOen9HwPhU-8"
-        }
-      ]
-    },
-    {
-      "query": "goldie hawn",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T00:30:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/news/general-news/kurt-russell-luckiest-guy-on-earth-goldie-hawn-paley-gala-1236769360/",
-        "https://www.instyle.com/goldie-hawn-dazzles-glitter-suit-date-night-kurt-russell-paley-honors-gala-12338569",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/aaron-taylor-johnson-maya-jama-144620993.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3amnpEY2XG8gWhqxog8l1PVUiCJk_x029FB67E2NRHsWtfGhYECZLc88Gh7I",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/news/general-news/kurt-russell-luckiest-guy-on-earth-goldie-hawn-paley-gala-1236769360/",
-          "title": "Kurt Russell Declares Himself “the Luckiest Guy on Earth” While Honoring Goldie Hawn at Paley Gala",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3amnpEY2XG8gWhqxog8l1PVUiCJk_x029FB67E2NRHsWtfGhYECZLc88Gh7I"
-        },
-        {
-          "url": "https://www.instyle.com/goldie-hawn-dazzles-glitter-suit-date-night-kurt-russell-paley-honors-gala-12338569",
-          "title": "Goldie Hawn, 81, Dazzles in Head-to-Toe Glitter for a PDA-Filled Date Night With Kurt Russell, 75",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcIMLPODJRJ_c3nvKfAKkEpsdUZRibfXx-PB0-Ua20XHozt5RClR3XzFWemJQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/aaron-taylor-johnson-maya-jama-144620993.html",
-          "title": "Goldie Hawn and Kurt Russell prove their 43-year romance is stronger than ever in cute PDA moment – plus more celebrity photos",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXuzrRPJbTO7pekvZkVKz4ZWWyOjaKMkmN01qMZxsuBaTm0k0XNOlSIZdQnuE"
-        }
-      ]
-    },
-    {
-      "query": "harrison ford",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T00:30:00Z",
-      "related_news_urls": [
-        "https://people.com/harrison-ford-s-makes-rare-comments-about-nearly-25-year-relationship-with-calista-flockhart-12337645",
-        "https://www.hollywoodreporter.com/tv/tv-news/harrison-ford-shrinking-back-to-tv-changed-career-1236769653/",
-        "https://www.yahoo.com/entertainment/celebrity/articles/harrison-ford-earns-legendary-actor-155500133.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9VzdjDke5v5YQU22pLC3p9QGN3IAGjfedqFxVxJCUlcUiGIQQxUlIIygMZe0",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/harrison-ford-s-makes-rare-comments-about-nearly-25-year-relationship-with-calista-flockhart-12337645",
-          "title": "Harrison Ford Makes Rare Comments About 25-Year Relationship with Calista Flockhart",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9VzdjDke5v5YQU22pLC3p9QGN3IAGjfedqFxVxJCUlcUiGIQQxUlIIygMZe0"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/harrison-ford-shrinking-back-to-tv-changed-career-1236769653/",
-          "title": "Harrison Ford Opens Up About How ‘Shrinking’ and Going Back to TV Has Changed His Career",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTefIqZbnfmWedoNy4qPDFcE1QA1nXXk70DQ_ZdTV9ImSY6XyXmj-LvU4c21II"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/harrison-ford-earns-legendary-actor-155500133.html",
-          "title": "Harrison Ford earns Legendary Actor award at Paley Honors Fall Gala: ‘It was never my ambition to be an icon’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5th3KsqupI4jbIPjFb4sleA2BQ2WeujD19wduMne9TTICEfF6aqPsQiee1lc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRAEp5Eg_SZnqZXdXUMLwPhK7Ah-AgEONfrKyUXNdOQj6ES6TYba736QGWESg"
         }
       ]
     }
