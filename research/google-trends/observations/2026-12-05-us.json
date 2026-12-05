@@ -3,9 +3,44 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T10:01:25.108743Z",
+  "checked_at": "2026-12-05T10:30:58.902543Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "mac",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T09:50:00Z",
+      "related_news_urls": [
+        "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/",
+        "https://www.macobserver.com/news/applecare-for-mac-gets-a-price-increase-heres-what-each-plan-costs-now/",
+        "https://periskopi.com/en/2026/12/applecare-mac-monthly-costs-rise-plans-fall-cbea34"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB_2JoBIoaqLQbzAks285gE5kVxaezQR8lVQGGTq_vV-fSF43eBhhjhMJne5c",
+      "image_credit": "MacRumors",
+      "news": [
+        {
+          "url": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/",
+          "title": "Apple Raises AppleCare+ Prices for Several Macs",
+          "publisher": "MacRumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTB_2JoBIoaqLQbzAks285gE5kVxaezQR8lVQGGTq_vV-fSF43eBhhjhMJne5c"
+        },
+        {
+          "url": "https://www.macobserver.com/news/applecare-for-mac-gets-a-price-increase-heres-what-each-plan-costs-now/",
+          "title": "AppleCare+ for Mac Gets a Price Increase: Here’s What Each Plan Costs Now",
+          "publisher": "The Mac Observer",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQa1T_Yw_-NsK4XosGEbxDwZ1zMlRGm0L1Ilwowh1OQ34ZYGm4xNtheX8WZQGk"
+        },
+        {
+          "url": "https://periskopi.com/en/2026/12/applecare-mac-monthly-costs-rise-plans-fall-cbea34",
+          "title": "AppleCare+ for Mac: monthly costs rise, some plans fall",
+          "publisher": "Periskopi",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqioYUSTPZpG6coptYJSFa1XvO32HmiNsfPYZWG2wTwqAayV6c-SIJo31FR48"
+        }
+      ]
+    },
     {
       "query": "sabrina carpenter",
       "approx_searches": "100+",
@@ -46,19 +81,26 @@
       "approx_searches": "5000+",
       "published_at": "2026-12-05T09:30:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html",
-        "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
-        "https://timesofindia.indiatimes.com/technology/tech-news/a-week-after-elon-musk-heard-ai-cracked-the-code-protecting-banks-the-us-government-confirmed-ai-found-security-flaws-now-musk-says-there-is-no-immediate-risk-to-your-bank-account-or-/articleshow/136453351.cms"
+        "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
+        "https://www.businessinsider.com/ai-digital-encryption-cryptocurrency-bank-account-threat-nsa-elon-musk-2026-12",
+        "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTOpMu9zSIRUBFvahr4jpfap7zu9Z-89kipdBR-7AmldIAkkxjvIDoTGAq1X8",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMdDtQ4KGLm0A4cu-zoJTscHH3pnNdLShPMZ0k6SXwPp7aHyn1JfWLrDfSqI4",
       "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html",
-          "title": "Elon Musk just perfectly explained why bitcoin prices have plunged",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-agrees-bitcoin-recover-062837728.html",
+          "title": "Elon Musk agrees Bitcoin can recover from crash",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTOpMu9zSIRUBFvahr4jpfap7zu9Z-89kipdBR-7AmldIAkkxjvIDoTGAq1X8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMdDtQ4KGLm0A4cu-zoJTscHH3pnNdLShPMZ0k6SXwPp7aHyn1JfWLrDfSqI4"
+        },
+        {
+          "url": "https://www.businessinsider.com/ai-digital-encryption-cryptocurrency-bank-account-threat-nsa-elon-musk-2026-12",
+          "title": "Elon Musk says there's 'no immediate risk' to your bank account or crypto wallet from recent AI breakthroughs",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCW-Fa_TrdxyA6MYsNvszqUI-GIFEgBC1u_TyG2zzvw4EKmZxW7BQ31_2m_AA"
         },
         {
           "url": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/",
@@ -66,13 +108,6 @@
           "publisher": "unchainedcrypto.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHUoBezDk1z3T5J0Fhxit94zve7pDLb4ZUd5F0BBj302kp7dwn3oyjvrd9dUw"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-week-after-elon-musk-heard-ai-cracked-the-code-protecting-banks-the-us-government-confirmed-ai-found-security-flaws-now-musk-says-there-is-no-immediate-risk-to-your-bank-account-or-/articleshow/136453351.cms",
-          "title": "A week after Elon Musk 'heard' AI cracked the code protecting banks, the US government confirmed AI found",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGfEkSr8Pb9u5TXsjEXLplwTvpbWbV69hRTJJZ9wFM4mxkkFyLLzqScPjltuU"
         }
       ]
     },
@@ -135,7 +170,7 @@
           "title": "Beach hazards statement for Los Angeles County beaches until Saturday afternoon",
           "publisher": "Los Angeles Daily News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTcsd7Bxh6olZLP0c9m3JCi9YMweURXP2c8mJYzn_vzBPJIAMqAsOcfqi0TAo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhgWI0yVKToU5CEG8RpaHR7sBeI5SYwijkaHou9QR2Ls4IFBx-SrmMhIbU0Tk"
         },
         {
           "url": "https://hoodline.com/2026/12/sun-returns-to-san-diego-as-rough-surf-turns-beaches-risky/",
@@ -256,33 +291,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-05T08:40:00Z",
       "related_news_urls": [
-        "https://thehill.com/opinion/international/6257769-royal-marriage-statistics-probability/",
-        "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-friend-casts-doubt-090000937.html",
-        "https://www.thenews.com.pk/latest/1426371-meghan-markle-harry-plan-last-desperate-attempt-to-save-their-marriage"
+        "https://people.com/prince-harry-requested-king-charles-top-aide-not-take-part-security-decision-12322284",
+        "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+        "https://www.bbc.com/news/articles/c63dg0793zyvo"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBS-6FzvcR36wssh8dXjk_QZwQZcGr_pMVpub0QZfoY8uvGcIB83589JN5Lzs",
-      "image_credit": "The Hill",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOEWLA3al-jzqXh-Q0LCjY0IW-nwQhm3LiedZVzbAv3SV4-qCV8ucby55QzQ",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://thehill.com/opinion/international/6257769-royal-marriage-statistics-probability/",
-          "title": "Harry has kept choosing Meghan up to now. So why is he moving back to Britain?",
-          "publisher": "The Hill",
+          "url": "https://people.com/prince-harry-requested-king-charles-top-aide-not-take-part-security-decision-12322284",
+          "title": "Prince Harry Requested That King Charles’ Top Aide Not Take Part in Security Decision",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBS-6FzvcR36wssh8dXjk_QZwQZcGr_pMVpub0QZfoY8uvGcIB83589JN5Lzs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDOEWLA3al-jzqXh-Q0LCjY0IW-nwQhm3LiedZVzbAv3SV4-qCV8ucby55QzQ"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-friend-casts-doubt-090000937.html",
-          "title": "Meghan Markle’s Friend Casts Doubt On Sussexes’ Future In Britain As Duchess Is Said To Be ‘Not Good At Tolerating Misery Or Embarrassment’",
-          "publisher": "Yahoo",
+          "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
+          "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb2QmbTS666Cr31hJz9y760KVwMcLHQeCXC6SybThe8MnnyHfTqaIvGUxtkUI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFvy3yLG05wQqfmqW4aOVOEWPSf3DOCNHwY1zLnMwHSnCQ0bwtwLzEWq63-s4"
         },
         {
-          "url": "https://www.thenews.com.pk/latest/1426371-meghan-markle-harry-plan-last-desperate-attempt-to-save-their-marriage",
-          "title": "Meghan Markle, Harry plan last 'desperate attempt' to save their marriage?",
-          "publisher": "The News International",
+          "url": "https://www.bbc.com/news/articles/c63dg0793zyvo",
+          "title": "Duke and Duchess of Sussex denied extra police protection",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWp8kD9Tmk4D2p11t9Ji9Xu159KoetxJY_4L5zwHMknQA7bPmJ5voRHrl6Me0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGz2p3_u5EoWQ41FaCqxRO34Pzx55VLbG2OZsAeMULSQW1RIjevQ3fRxMvN08"
         }
       ]
     },
@@ -318,41 +353,6 @@
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiDvD2eq4CLG2A7b_lW99tBGJxFX6M6s-HvVSpVkhrbsB6HpDMhqL1-jlRVaE"
-        }
-      ]
-    },
-    {
-      "query": "mackenzie shirilla",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T08:30:00Z",
-      "related_news_urls": [
-        "https://www.news.com.au/lifestyle/real-life/news-life/convicted-killer-mackenzie-shirilla-living-cushioned-prison-life-after-fatal-doublemurder-crash/news-story/c3e2d3918906f0aacff506d0f4db7a65",
-        "https://www.dailymail.com/news/article-16339375/Mackenzie-Shirilla-prison-lesbian-Ohio.html",
-        "https://www.newsbreak.com/ok-magazine-561398/5048037502213-convicted-killer-mackenzie-shirilla-has-a-girlfriend-in-ohio-prison-where-she-s-top-dog-fellow-inmate-reveals"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHxUOUQ5L7OxvDeNuFQEbVSBKT9eKXzPwkbF7Wd_7H4wYQSlkfb-7edUYDaQI",
-      "image_credit": "News.com.au",
-      "news": [
-        {
-          "url": "https://www.news.com.au/lifestyle/real-life/news-life/convicted-killer-mackenzie-shirilla-living-cushioned-prison-life-after-fatal-doublemurder-crash/news-story/c3e2d3918906f0aacff506d0f4db7a65",
-          "title": "22yo killer’s unexpected life behind bars",
-          "publisher": "News.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHxUOUQ5L7OxvDeNuFQEbVSBKT9eKXzPwkbF7Wd_7H4wYQSlkfb-7edUYDaQI"
-        },
-        {
-          "url": "https://www.dailymail.com/news/article-16339375/Mackenzie-Shirilla-prison-lesbian-Ohio.html",
-          "title": "Mackenzie Shirilla's wild lesbian catfights with prison lover",
-          "publisher": "Daily Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4KibvBKi17-CIth6sn_R9UZ9I6yntibhccPs5Wzf0r_teB-OxDqjZsyJrJwM"
-        },
-        {
-          "url": "https://www.newsbreak.com/ok-magazine-561398/5048037502213-convicted-killer-mackenzie-shirilla-has-a-girlfriend-in-ohio-prison-where-she-s-top-dog-fellow-inmate-reveals",
-          "title": "Convicted Killer Mackenzie Shirilla Has a Girlfriend in Ohio Prison Where She’s ‘Top Dog,’ Fellow Inmate Reveals",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdcLssipBflyRqAWl3Bl6z2FVtCXwQeQX8zClwUPERQD34utjzecK1NtDm7o4"
         }
       ]
     }
