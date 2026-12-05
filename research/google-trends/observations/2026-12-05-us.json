@@ -3,12 +3,231 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T06:01:20.630565Z",
+  "checked_at": "2026-12-05T06:36:42.019462Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "the hunger games: sunrise on the reaping",
+      "query": "jenna ortega",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T06:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/03/movies/the-gallerist-review.html",
+        "https://www.rogerebert.com/reviews/the-gallerist-natalie-portman-jenna-ortega-film-review-2026",
+        "https://www.yahoo.com/entertainment/movies/articles/natalie-portman-talks-insane-impalement-013000465.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvAYkJbu-snx3-Uq9Uhb9JN8Lx99k3-hf6ecGC61J9wIS96j6M4EZPSmrIgMg",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/03/movies/the-gallerist-review.html",
+          "title": "‘The Gallerist’ Review: Sensing an Opportunity to Cash In",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvAYkJbu-snx3-Uq9Uhb9JN8Lx99k3-hf6ecGC61J9wIS96j6M4EZPSmrIgMg"
+        },
+        {
+          "url": "https://www.rogerebert.com/reviews/the-gallerist-natalie-portman-jenna-ortega-film-review-2026",
+          "title": "The Gallerist review: Natalie Portman and Jenna Ortega flail in art satire",
+          "publisher": "Roger Ebert",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl8tgWg_szvs4cO43gRhI-rBg-XJejPFpc8EyZztUE9icTZsUdfKoMZXjrz3w"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/natalie-portman-talks-insane-impalement-013000465.html",
+          "title": "Natalie Portman Talks About Insane Impalement Scene In The Gallerist And What She'd Do In Real Life",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFqUvY1LEeU53nqlDgLPTktFnOpUWlPFScVaAogXRU5VIWg53cAYtx3h6bAHA"
+        }
+      ]
+    },
+    {
+      "query": "anvarbek daniyalbekov",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T06:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mma/articles/anvarbek-daniyalbekov-vs-robert-bryczek-161646797.html",
+        "https://www.si.com/fannation/mma/news/ufc-newcomer-booked-to-fight-on-less-than-2-weeks-notice-ufc-saudi-arabia",
+        "https://www.centraloregondaily.com/sports/debuting-anvarbek-daniyalbekov-plans-to-let-fists-talk-at-ufc-saudi-arabia/article_a3bc7c06-76ba-58c0-98d7-064fb84022e6.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1w5ENAx71VLWWJr01o07JaPOuK8l3WzRdDm_b5GDLbuzlzZ8ODnis7o4Haaw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mma/articles/anvarbek-daniyalbekov-vs-robert-bryczek-161646797.html",
+          "title": "Anvarbek Daniyalbekov vs. Robert Bryczek prediction, odds, pick for UFC Saudi Arabia",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1w5ENAx71VLWWJr01o07JaPOuK8l3WzRdDm_b5GDLbuzlzZ8ODnis7o4Haaw"
+        },
+        {
+          "url": "https://www.si.com/fannation/mma/news/ufc-newcomer-booked-to-fight-on-less-than-2-weeks-notice-ufc-saudi-arabia",
+          "title": "UFC Newcomer Booked to Fight on Less Than 2 Weeks' Notice at UFC Saudi Arabia",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzFxYDX-d1GKxy_CGeM4xANGw1VKhvKIHaPgL0L9K072b_7Av0UKeJVT_htdA"
+        },
+        {
+          "url": "https://www.centraloregondaily.com/sports/debuting-anvarbek-daniyalbekov-plans-to-let-fists-talk-at-ufc-saudi-arabia/article_a3bc7c06-76ba-58c0-98d7-064fb84022e6.html",
+          "title": "Debuting Anvarbek Daniyalbekov plans to let fists talk at UFC Saudi Arabia",
+          "publisher": "Central Oregon Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhhKCPvasNj5AvwnStAVoDIdx4PCS3RM5yZV6bDdvxUuKldcrY6mRN4xqBXnw"
+        }
+      ]
+    },
+    {
+      "query": "jessica biel",
       "approx_searches": "500+",
+      "published_at": "2026-12-05T06:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/lifestyle/food-drink/articles/jessica-biel-stopped-doing-glute-180000816.html",
+        "https://www.womanandhome.com/health-wellbeing/health-wellbeing-news/jessica-biel-glute-exercise-upgrades/",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-jessica-biel-shocking-010000326.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa4h6q6becpTUxJ0doq7D9KFDKk9tDGVkdT_dizjM1ZmgSL23jYbwFnW8komM",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/jessica-biel-stopped-doing-glute-180000816.html",
+          "title": "Jessica Biel stopped doing glute exercises for strength alone - these are the smart upgrades her trainer swears by",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa4h6q6becpTUxJ0doq7D9KFDKk9tDGVkdT_dizjM1ZmgSL23jYbwFnW8komM"
+        },
+        {
+          "url": "https://www.womanandhome.com/health-wellbeing/health-wellbeing-news/jessica-biel-glute-exercise-upgrades/",
+          "title": "Jessica Biel stopped doing glute exercises for strength alone - these are the smart upgrades her trainer swears by",
+          "publisher": "Woman & Home",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpaJM_C52AgAnAUIKcTu2Or2DNsbcu2ngSjBCSgGPJagRKm2ph77nhJIhI8-E"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-jessica-biel-shocking-010000326.html",
+          "title": "Justin Timberlake And Jessica Biel’s ‘Shocking’ Documentary Could Leave Viewers Questioning Their Decision, Insider Claims",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4KtqdpdhLf2RVhyTse72VT3GJmEJFsMZ5dmNpkT9TOqEe9nxWtAZOfQb1F8Y"
+        }
+      ]
+    },
+    {
+      "query": "lamppost pizza",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T06:00:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/losangeles/video/8-people-injured-after-pickup-truck-crashes-into-torrance-pizza-shop/",
+        "https://ktla.com/news/local-news/driver-crashes-into-lamppost-pizza-torrance/",
+        "https://www.nbclosangeles.com/news/local/8-injured-including-2-children-after-vehicle-crashes-into-torrance-restaurant/3979013/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkowK9J1faxv7KGEwjLR8Rce52BoXJ8P-ZxsabVxL4LyoVzi749JQxh631LBA",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/losangeles/video/8-people-injured-after-pickup-truck-crashes-into-torrance-pizza-shop/",
+          "title": "8 people injured after pickup truck crashes into Torrance pizza shop",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkowK9J1faxv7KGEwjLR8Rce52BoXJ8P-ZxsabVxL4LyoVzi749JQxh631LBA"
+        },
+        {
+          "url": "https://ktla.com/news/local-news/driver-crashes-into-lamppost-pizza-torrance/",
+          "title": "6 hospitalized after driver crashes into Lamppost Pizza in Torrance",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXN-1H8y4I-9UONxBUYtzJCuWVjB4rsDv2exYzFwyTxKcyjX1XDAT6AkZWcqQ"
+        },
+        {
+          "url": "https://www.nbclosangeles.com/news/local/8-injured-including-2-children-after-vehicle-crashes-into-torrance-restaurant/3979013/",
+          "title": "8 injured, including 2 minors, after vehicle crashes into Torrance restaurant",
+          "publisher": "NBC Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiE0jdkDXGSYoG60o22Y4baGiAmF6H1aJLKua7RCx64C-BJVXE7pZTxGVh0jA"
+        }
+      ]
+    },
+    {
+      "query": "snowfall",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T05:50:00Z",
+      "related_news_urls": [
+        "https://www.dnronline.com/obituaries/raymond-e-carr-iii/article_2d995779-aa05-582a-ad89-d0649e0a784c.html",
+        "https://www.bignewsnetwork.com/news/279483641/tourists-enjoy-fresh-snowfall-at-sarthal-hill-station-in-kathua",
+        "https://www.hindustantimes.com/cities/chandigarh-news/fresh-snow-at-higher-reaches-of-kashmir-101796412903832.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSw5m_z3Yb_-do02P8kV_O0ZWBLqfXszEZ35_XkEOjvu7dIqut6snsTSNqRHpU",
+      "image_credit": "Daily News-Record",
+      "news": [
+        {
+          "url": "https://www.dnronline.com/obituaries/raymond-e-carr-iii/article_2d995779-aa05-582a-ad89-d0649e0a784c.html",
+          "title": "Raymond E Carr III",
+          "publisher": "Daily News-Record",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSw5m_z3Yb_-do02P8kV_O0ZWBLqfXszEZ35_XkEOjvu7dIqut6snsTSNqRHpU"
+        },
+        {
+          "url": "https://www.bignewsnetwork.com/news/279483641/tourists-enjoy-fresh-snowfall-at-sarthal-hill-station-in-kathua",
+          "title": "Tourists enjoy fresh snowfall at Sarthal hill station in Kathua",
+          "publisher": "Big News Network.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSD4hUGOEAsbJvQwBOlKQZkWtZxzn9dPvbSed0YAFxJcquCN-7BBqjKaZOKVaQ"
+        },
+        {
+          "url": "https://www.hindustantimes.com/cities/chandigarh-news/fresh-snow-at-higher-reaches-of-kashmir-101796412903832.html",
+          "title": "Fresh snow at higher reaches of Kashmir | Hindustan Times",
+          "publisher": "Hindustan Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZCGT9JWvHGN0ExyA_EFtDWnHbGYPzmzbnKqxHdytQwvp3CrDx4Lo923fkUeI"
+        }
+      ]
+    },
+    {
+      "query": "megamillions",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T05:50:00Z",
+      "related_news_urls": [
+        "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-700-million-jackpot-tuesday-december-1-ohio-lottery-winners/95-ee60843b-1dc4-416a-acff-153f0a1f84b5",
+        "https://www.yahoo.com/news/us/articles/mega-millions-numbers-lucky-winner-041310869.html",
+        "https://www.almanacnews.com/news/2026/12/02/7m-lottery-ticket-sold-at-menlo-park-gas-station/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mZdNw6_9yuXwKL357bdgmA1SkVSbUjGd-XtnjObq_5IrxhATZg43bGGIC-I",
+      "image_credit": "WKYC",
+      "news": [
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-mega-millions-numbers-700-million-jackpot-tuesday-december-1-ohio-lottery-winners/95-ee60843b-1dc4-416a-acff-153f0a1f84b5",
+          "title": "Winning Mega Millions numbers for the $700 million jackpot on Tuesday, Dec. 1, 2026: See all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7mZdNw6_9yuXwKL357bdgmA1SkVSbUjGd-XtnjObq_5IrxhATZg43bGGIC-I"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/mega-millions-numbers-lucky-winner-041310869.html",
+          "title": "Mega Millions numbers: Are you the lucky winner of Friday’s $734 million jackpot?",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBidb9LBh_QHlx7nW9Ppl9LZpIzgktVLVSaZwoo7qjGhyWp2pTlQnDj6a_q5Y"
+        },
+        {
+          "url": "https://www.almanacnews.com/news/2026/12/02/7m-lottery-ticket-sold-at-menlo-park-gas-station/",
+          "title": "$7M lottery ticket sold at Menlo Park gas station",
+          "publisher": "The Almanac",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGzDOFpu3njSNASVP9ctgnNQnVOmBSk7a4ZNEMfciISfI3ZKZEVCJ0qr_53u0"
+        }
+      ]
+    },
+    {
+      "query": "akbar abdullaev",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T05:40:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
+    },
+    {
+      "query": "the hunger games: sunrise on the reaping",
+      "approx_searches": "1000+",
       "published_at": "2026-12-05T05:30:00Z",
       "related_news_urls": [
         "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
@@ -42,100 +261,30 @@
       ]
     },
     {
-      "query": "conference championship games",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T05:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-        "https://www.ncaa.com/news/football/article/2026-12-03/how-conference-championships-will-impact-college-football-playoff-rankings",
-        "https://sports.yahoo.com/college-football/article/what-to-watch-with-cfp-spots-on-the-line-its-time-for-the-last-acc-big-12-big-ten-and-sec-title-games-141611232.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdvwH5fUaAef-dIM-2WuMasUZ9H-E0eFtu81uS5lVw13H-G2Vr7Jk0vHN9FDQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-          "title": "Connelly: Breaking down all 10 conference championship games",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdvwH5fUaAef-dIM-2WuMasUZ9H-E0eFtu81uS5lVw13H-G2Vr7Jk0vHN9FDQ"
-        },
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-03/how-conference-championships-will-impact-college-football-playoff-rankings",
-          "title": "How conference championships will impact the final College Football Playoff rankings",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFK9U-2Q6TVuYa93RSpes6F9azEJeC2G_0D-Z-_8WEq1GXOTyVXM7J7Yk21V0"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/article/what-to-watch-with-cfp-spots-on-the-line-its-time-for-the-last-acc-big-12-big-ten-and-sec-title-games-141611232.html",
-          "title": "What to watch: With CFP spots on the line, it's time for the last ACC, Big 12, Big Ten and SEC title games",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9iQjhWP4JF4FXlTk5szqmY0XXySfszriKvt9cj8G0m8_7r4qsYn0j4BHB6Ag"
-        }
-      ]
-    },
-    {
-      "query": "kraken",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T05:30:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/stars/news/game-day-guide-dallas-stars-at-seattle-kraken-12326",
-        "https://www.espn.com/nhl/recap/_/gameId/401892852",
-        "https://www.cbssports.com/fantasy/hockey/news/krakens-jagger-firkus-records-first-nhl-point/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8oTs5EJk8QhO9XZ37Xv_6_onPe4egHi8t0SAm7S4x4osoI3YYD5yB42FdS4M",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/stars/news/game-day-guide-dallas-stars-at-seattle-kraken-12326",
-          "title": "Game Day Guide: Stars at Kraken | Dallas Stars",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8oTs5EJk8QhO9XZ37Xv_6_onPe4egHi8t0SAm7S4x4osoI3YYD5yB42FdS4M"
-        },
-        {
-          "url": "https://www.espn.com/nhl/recap/_/gameId/401892852",
-          "title": "Kraken 4-3 Stars (Dec 3, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3jxcqFL3nczoGHfLx5D1rctVgMlRQR-TB0A6VjnGKSAHrZieHtjCqobQ7Ho8"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/hockey/news/krakens-jagger-firkus-records-first-nhl-point/",
-          "title": "Kraken's Jagger Firkus: Records first NHL point",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTN7pq2XLYuabSjR90V7baHXEwIphRh3Qwe5Mvx--6THGBxbSGdxAvx2PDIr4o"
-        }
-      ]
-    },
-    {
       "query": "gretchen walsh",
       "approx_searches": "200+",
       "published_at": "2026-12-05T05:30:00Z",
       "related_news_urls": [
-        "https://swimswam.com/2026-short-course-world-championships-day-5-prelims-live-recap/",
         "https://www.espn.com/olympics/swimming/story/_/id/50684462/us-sets-4x200m-mark-short-course-swimming-records-fall",
+        "https://swimswam.com/2026-short-course-world-championships-day-5-prelims-live-recap/",
         "https://www.nbcsports.com/olympics/news/kate-douglass-world-record-swimming-world-championships-short-course-2026"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbSvQU2OJgm5e90QXr5XFhnP3jHgvetmBAgPncfCo6tEe083sRzBEoXvpVLGc",
-      "image_credit": "SwimSwam",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG1MCXxF61NREt-XfLfEhzAOM5iXIhTfW0uTlt4l9WOgJywZLA23hamERY_Bo",
+      "image_credit": "ESPN",
       "news": [
-        {
-          "url": "https://swimswam.com/2026-short-course-world-championships-day-5-prelims-live-recap/",
-          "title": "2026 Short Course World Championships: Day 5 Prelims Live Recap",
-          "publisher": "SwimSwam",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbSvQU2OJgm5e90QXr5XFhnP3jHgvetmBAgPncfCo6tEe083sRzBEoXvpVLGc"
-        },
         {
           "url": "https://www.espn.com/olympics/swimming/story/_/id/50684462/us-sets-4x200m-mark-short-course-swimming-records-fall",
           "title": "U.S. sets 4 x 200m mark as more records fall at short-course swimming worlds",
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG1MCXxF61NREt-XfLfEhzAOM5iXIhTfW0uTlt4l9WOgJywZLA23hamERY_Bo"
+        },
+        {
+          "url": "https://swimswam.com/2026-short-course-world-championships-day-5-prelims-live-recap/",
+          "title": "2026 Short Course World Championships: Day 5 Prelims Live Recap",
+          "publisher": "SwimSwam",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbSvQU2OJgm5e90QXr5XFhnP3jHgvetmBAgPncfCo6tEe083sRzBEoXvpVLGc"
         },
         {
           "url": "https://www.nbcsports.com/olympics/news/kate-douglass-world-record-swimming-world-championships-short-course-2026",
@@ -153,7 +302,7 @@
       "related_news_urls": [
         "https://www.ufc.com/video/162383",
         "https://www.yardbarker.com/mma/articles/islam_dulatov_returns_in_riyadh_after_july_withdrawal_but_opponent_levan_chokheli_thinks_hes_overhyped/s1_17615_44663542",
-        "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov"
+        "https://www.vietnam.vn/de/chuyen-ve-chang-nguoi-mau-sap-thuong-dai-o-ufc-saudi-arabia"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcpJ-557TOt5tgYbhMXT3sGnsT9xHOb2EFlJg_KH4Zqh6uDgnvUo5iFwr5B8I",
       "image_credit": "UFC.com",
@@ -173,186 +322,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP_WIcYBfjiJc2ECksavDA3-alqTqakbrIrQeDxHdXobYLHvocdTIXYKU8Vww"
         },
         {
-          "url": "https://www.ufc.com/news/fight-fight-preview-ufc-saudi-arabia-adesanya-magomedov",
-          "title": "Fight By Fight Preview | UFC Saudi Arabia",
-          "publisher": "UFC.com",
+          "url": "https://www.vietnam.vn/de/chuyen-ve-chang-nguoi-mau-sap-thuong-dai-o-ufc-saudi-arabia",
+          "title": "Die Geschichte des Models, das demnächst in der UFC Saudi Arabia kämpfen wird.",
+          "publisher": "Vietnam.vn",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3EfTdhN8tHySGX9r2pdy2tWUm8P96RHgnvDWvIw0XTIDO6UyUuTiCdMfasdw"
-        }
-      ]
-    },
-    {
-      "query": "malachi toney",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T05:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/breaking-news/article/malachi-toney-to-return-from-ankle-surgery-to-play-in-acc-championship-for-no-4-miami-vs-no-7-wake-forest-212206066.html",
-        "https://www.espn.com/college-football/story/_/id/50638173/miami-star-wr-malachi-toney-return-acc-title-game",
-        "https://atozsports.com/college-football/miami-hurricanes-news/miami-football-news-nick-saban-pat-mcafee-show-discusses-malachi-toney-injury-status-before-hurricanes-wake-forest-acc-championship-game/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7IpWJ9oi3U6Gk9LuqSM3Uw2Kaef6H9D_kPt7QamQRATLOz-XuN_xxekREtb0",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/malachi-toney-to-return-from-ankle-surgery-to-play-in-acc-championship-for-no-4-miami-vs-no-7-wake-forest-212206066.html",
-          "title": "Malachi Toney to return from ankle surgery to play in ACC championship for No. 4 Miami vs. No. 7 Wake Forest",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7IpWJ9oi3U6Gk9LuqSM3Uw2Kaef6H9D_kPt7QamQRATLOz-XuN_xxekREtb0"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50638173/miami-star-wr-malachi-toney-return-acc-title-game",
-          "title": "Miami star WR Malachi Toney to return for ACC title game vs. Wake Forest",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbIHQkYVC53QOWT6ObASfm5jp1f6mwavjCZEn_JprhTv8izZJQD90TygHaC7E"
-        },
-        {
-          "url": "https://atozsports.com/college-football/miami-hurricanes-news/miami-football-news-nick-saban-pat-mcafee-show-discusses-malachi-toney-injury-status-before-hurricanes-wake-forest-acc-championship-game/",
-          "title": "'That'll be the question' — Nick Saban shares concern with Pat McAfee about Miami Hurricanes star WR Malachi Toney's injury",
-          "publisher": "A to Z Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTov3wwTNaY8H0I5nFDZbkElrzJPB0DcKFr3Id7nLdswT1CkwcYmoZVko9De7s"
-        }
-      ]
-    },
-    {
-      "query": "thomas lee",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T05:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/tom-lee-sees-incredible-upside-134500272.html",
-        "https://www.cnbc.com/video/2026/11/30/2027-could-be-one-of-the-best-years-for-a-20-percent-gain-in-the-sp-500-says-fundstrats-tom-lee.html",
-        "https://fundstratdirect.com/macro-strategy/macro-minute/2026/11/30/video-macro-minute-2027-year-ahead-recap-multiple-reasons-why-2027-will-be/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtGC2-eOEEO0Votrlk2kXrmzCojgIs9IZZ5beE5xGvHNb0oE4rShJXvf69aVU",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-sees-incredible-upside-134500272.html",
-          "title": "Tom Lee sees ‘incredible’ upside for stocks as history points to 20% gains — but 1 thing may ruin it all. Are you ready?",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtGC2-eOEEO0Votrlk2kXrmzCojgIs9IZZ5beE5xGvHNb0oE4rShJXvf69aVU"
-        },
-        {
-          "url": "https://www.cnbc.com/video/2026/11/30/2027-could-be-one-of-the-best-years-for-a-20-percent-gain-in-the-sp-500-says-fundstrats-tom-lee.html",
-          "title": "2027 could be one of the best years for a 20% gain in the S&P 500, says Fundstrat's Tom Lee",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYwmSnJJDP0xIz5gI0II3O2uK9kwoOOjyxZBvaH7hT6sK2mnLbTrjuYsgMxJ0"
-        },
-        {
-          "url": "https://fundstratdirect.com/macro-strategy/macro-minute/2026/11/30/video-macro-minute-2027-year-ahead-recap-multiple-reasons-why-2027-will-be/",
-          "title": "Video: Macro Minute: 2027 Year-ahead recap. Multiple reasons why 2027 will be an ‘easier year’ to make money",
-          "publisher": "Fundstrat Direct",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRV2x0I7qATOgDsZNJrLzXRFZKxZNphh-EyMz-KF8vTciIo0Q_NCGp_8fCkJFQ"
-        }
-      ]
-    },
-    {
-      "query": "aaron rodgers seahawks",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T05:20:00Z",
-      "related_news_urls": [
-        "https://www.si.com/nfl/video/albert-breer-on-steelers-without-rodgers-49ers-comeback-win-and-texans-stay-alive-01m8pnmsfcvwr3pzwcj9",
-        "https://fansided.com/nfl/nfl-playoff-picture-risers-and-fallers-steelers-left-in-limbo-seahawks-qb-issues-commanders-alive",
-        "https://www.profootballrumors.com/2026/11/nfl-mailbag-steelers-mccarthy-hcs-patriots-qbs-no-1-seeds"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw-2VpPKAWR-xZMcN7hWxuIOi7fROHGTTr34ZTKs8kDvLr1CRsv6et5TO8VRU",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/nfl/video/albert-breer-on-steelers-without-rodgers-49ers-comeback-win-and-texans-stay-alive-01m8pnmsfcvwr3pzwcj9",
-          "title": "Albert Breer on Steelers Without Rodgers, 49ers Comeback Win and Texans Stay Alive",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRw-2VpPKAWR-xZMcN7hWxuIOi7fROHGTTr34ZTKs8kDvLr1CRsv6et5TO8VRU"
-        },
-        {
-          "url": "https://fansided.com/nfl/nfl-playoff-picture-risers-and-fallers-steelers-left-in-limbo-seahawks-qb-issues-commanders-alive",
-          "title": "NFL Playoff picture risers and fallers: Steelers left in limbo, Seahawks' QB issues, Commanders alive",
-          "publisher": "FanSided",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbTFdoUPLqzqwR9NnO85krb2X5efTyvAWQaqisM3k2QZ0pS5kZwSPGEWwWWuo"
-        },
-        {
-          "url": "https://www.profootballrumors.com/2026/11/nfl-mailbag-steelers-mccarthy-hcs-patriots-qbs-no-1-seeds",
-          "title": "NFL Mailbag: Steelers, McCarthy, HCs, Patriots, QBs, No. 1 Seeds",
-          "publisher": "NFL Rumors - ProFootballRumors.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSP6_OhJBa9xbVx7IT7SQP2xjRyA2l2qmRYWDDhTP6CLN1WQiYHBDnJU7Un-2g"
-        }
-      ]
-    },
-    {
-      "query": "ucla vs indiana",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T05:20:00Z",
-      "related_news_urls": [
-        "https://www.bigten.org/news/2026/12/4/2026-discover-big-ten-football-championship-game-engages-indianapolis.aspx",
-        "https://247sports.com/college/indiana/article/indiana-iu-football-ucla-bruins-availability-injury-report-big-ten-championship-game-293855711/",
-        "https://www.nbcnews.com/sports/college-football/got-big-break-school-now-face-big-ten-title-rcna611904"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw7RMdKtzqndXRMvRGNlpaKzWKdiOniGwkhXlS3pzaI0TPjbeHq1mlpb3mNOc",
-      "image_credit": "Big Ten Conference",
-      "news": [
-        {
-          "url": "https://www.bigten.org/news/2026/12/4/2026-discover-big-ten-football-championship-game-engages-indianapolis.aspx",
-          "title": "2026 Discover Big Ten Football Championship Game Engages Indianapolis",
-          "publisher": "Big Ten Conference",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw7RMdKtzqndXRMvRGNlpaKzWKdiOniGwkhXlS3pzaI0TPjbeHq1mlpb3mNOc"
-        },
-        {
-          "url": "https://247sports.com/college/indiana/article/indiana-iu-football-ucla-bruins-availability-injury-report-big-ten-championship-game-293855711/",
-          "title": "Indiana vs. UCLA availability report: Key defensive starters still doubtful for Hoosiers and Bruins",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlsW3MKMraj1Qq_IbQVVG4R_PyPlX_IE8iuzd-YjDkx-WQPpJatwdWecbf4Lw"
-        },
-        {
-          "url": "https://www.nbcnews.com/sports/college-football/got-big-break-school-now-face-big-ten-title-rcna611904",
-          "title": "They got their big break at the same school. Now they face off for a Big Ten title.",
-          "publisher": "NBC News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdyiwR0zurHttW54t7qy2HO4e3SDC5593dM63WpHdPtCEXGMR0xzCkqZFm9Oo"
-        }
-      ]
-    },
-    {
-      "query": "martha stewart",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T05:20:00Z",
-      "related_news_urls": [
-        "https://demokratis.co.id/en/martha-stewart-lifestyle-friendship",
-        "https://www.women.com/2332919/quote-of-the-day-martha-stewart-closest-friends-20-years-younger/",
-        "https://cwibc.co.id/en/martha-stewart-lifestyle-influence"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvPtScPTxv3ux4c5Ooo7zMbIa_kcRpXCQNzIV-pU48Km_lZuwlSYCov66IltI",
-      "image_credit": "Demokratis.co.id",
-      "news": [
-        {
-          "url": "https://demokratis.co.id/en/martha-stewart-lifestyle-friendship",
-          "title": "Martha Stewart Shares Her Approach to Friendship and Everyday Living",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvPtScPTxv3ux4c5Ooo7zMbIa_kcRpXCQNzIV-pU48Km_lZuwlSYCov66IltI"
-        },
-        {
-          "url": "https://www.women.com/2332919/quote-of-the-day-martha-stewart-closest-friends-20-years-younger/",
-          "title": "Quote Of The Day By Martha Stewart: 'Most Of My Closest Friends Are At Least...'",
-          "publisher": "Women.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKGXplh-3ONC53QKwu3CuWjp3649aQi8n_ZUkWwghpjpID2flW3ZfXNLjsu9c"
-        },
-        {
-          "url": "https://cwibc.co.id/en/martha-stewart-lifestyle-influence",
-          "title": "Martha Stewart Connects Younger Generations Through Lifestyle Influence",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmKwVEkkaqFnx80ekSigkqv-WJ1XL17jdBROKDST8H5mE9PhHDnP8g1kR1fh0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJYLhKPp7nh4fxOp_j0nGjUrg3sqHsO5MZH5O5AE9LCm6dJx1_G4K-EdEp7dE"
         }
       ]
     }
