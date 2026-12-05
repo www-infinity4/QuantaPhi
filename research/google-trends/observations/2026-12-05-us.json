@@ -3,262 +3,262 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T03:01:10.766629Z",
+  "checked_at": "2026-12-05T03:31:12.148567Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "sabres",
+      "query": "wemby",
       "approx_searches": "1000+",
-      "published_at": "2026-12-05T02:40:00Z",
+      "published_at": "2026-12-05T03:10:00Z",
       "related_news_urls": [
-        "https://www.sportsnet.ca/nhl/article/sabres-samuelsson-out-at-least-a-month-with-lower-body-injury/",
-        "https://www.tsn.ca/nhl/article/sabres-d-samuelsson-to-miss-a-month-with-a-lower-body-injury/",
-        "https://www.prohockeyrumors.com/2026/12/mattias-samuelsson-to-miss-at-least-a-month.html"
+        "https://www.nytimes.com/athletic/7836538/2026/12/04/jalen-brunson-finals-victor-wembanyama-thunder-emotion/",
+        "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-honest-victor-033939117.html",
+        "https://ftw.usatoday.com/story/sports/nba/2026/12/03/jalen-brunson-wasnt-having-victor-wembanyama-spurs-playoff-criticism/93072758007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaojohIIoE4-qXpoeg31-lRnuHUCvqN2-zIvTcG0Ch_9kUcjMKdzPsk_WIETY",
-      "image_credit": "Sportsnet.ca",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfm_dmsjX_NhCCSWxiyLl7mInHEDHVeFF0P9F0qnqCQUfikhD0scyaf109na4",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.sportsnet.ca/nhl/article/sabres-samuelsson-out-at-least-a-month-with-lower-body-injury/",
-          "title": "Sabres' Samuelsson out at least a month with lower-body injury",
-          "publisher": "Sportsnet.ca",
+          "url": "https://www.nytimes.com/athletic/7836538/2026/12/04/jalen-brunson-finals-victor-wembanyama-thunder-emotion/",
+          "title": "Jalen Brunson defends Wemby, Spurs for ’emotional’ reaction to Game 7 West finals win over Thunder",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaojohIIoE4-qXpoeg31-lRnuHUCvqN2-zIvTcG0Ch_9kUcjMKdzPsk_WIETY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfm_dmsjX_NhCCSWxiyLl7mInHEDHVeFF0P9F0qnqCQUfikhD0scyaf109na4"
         },
         {
-          "url": "https://www.tsn.ca/nhl/article/sabres-d-samuelsson-to-miss-a-month-with-a-lower-body-injury/",
-          "title": "Buffalo Sabres D Mattias Samuelsson to miss a month with a lower-body injury",
-          "publisher": "TSN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg81BNLSFcwJ5UnPUef9UZNcLBI51gN3DVorfbZSB0N3pUDMdpEYf7ss1SpgY"
-        },
-        {
-          "url": "https://www.prohockeyrumors.com/2026/12/mattias-samuelsson-to-miss-at-least-a-month.html",
-          "title": "Mattias Samuelsson To Miss At Least A Month",
-          "publisher": "Pro Hockey Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkW6VkTb1sN74NKwzznqni5dHdcAuiZaa1K5W8OL-5Wsh72B1Yc_idPJxjvLo"
-        }
-      ]
-    },
-    {
-      "query": "haley stevens",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T02:40:00Z",
-      "related_news_urls": [
-        "https://thehill.com/homenews/senate/6257359-slotkin-stevens-senate-leadership-vote/",
-        "https://www.freep.com/story/news/politics/2026/12/04/stevens-slotkin-online-jabs-van-hollen-schumer-el-sayed/93083623007/",
-        "https://jewishinsider.com/2026/12/stevens-blasts-slotkin-israel-derangement-syndrome-van-hollen/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2gA5DZ1IrnCbLqQUv_SHAQ1e3i2EWrrqzU1iAiaiqEJrDRT5PGdfy1uiea8o",
-      "image_credit": "The Hill",
-      "news": [
-        {
-          "url": "https://thehill.com/homenews/senate/6257359-slotkin-stevens-senate-leadership-vote/",
-          "title": "Slotkin spokesperson rebuts Stevens on Van Hollen vote: ‘This is false’",
-          "publisher": "The Hill",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2gA5DZ1IrnCbLqQUv_SHAQ1e3i2EWrrqzU1iAiaiqEJrDRT5PGdfy1uiea8o"
-        },
-        {
-          "url": "https://www.freep.com/story/news/politics/2026/12/04/stevens-slotkin-online-jabs-van-hollen-schumer-el-sayed/93083623007/",
-          "title": "Stevens, Slotkin camp trade jabs on X. What's being said",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZE4cx77mJ7kVSnkNRWO5-2UQ8R1KOSHER86fjLFdst9D85hISwHt9ulMBRxY"
-        },
-        {
-          "url": "https://jewishinsider.com/2026/12/stevens-blasts-slotkin-israel-derangement-syndrome-van-hollen/",
-          "title": "Haley Stevens blasts Elissa Slotkin for following Democrats’ anti-Israel turn",
-          "publisher": "Jewish Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRydEq465sam17eQY5YJBVKjswpBhsLdBiW98dduLsLVDIoESCBe7zmN_g8FAw"
-        }
-      ]
-    },
-    {
-      "query": "sj sharks",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T02:40:00Z",
-      "related_news_urls": [
-        "https://www.prohockeyrumors.com/2026/12/sharks-activate-kiefer-sherwood-reassign-eric-pohlkamp.html",
-        "https://www.mercurynews.com/2026/12/04/san-jose-sharks-kiefer-sherwood-new-york-islanders/",
-        "https://www.rotowire.com/hockey/headlines/kiefer-sherwood-injury-skating-in-regular-sweater-602080"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhj6oZ3kvu1o4L3cLTVj0gE4T3GwB7lzaSxJjWf-LnU3L3KJsXAjdwyYBOqqM",
-      "image_credit": "Pro Hockey Rumors",
-      "news": [
-        {
-          "url": "https://www.prohockeyrumors.com/2026/12/sharks-activate-kiefer-sherwood-reassign-eric-pohlkamp.html",
-          "title": "Sharks Activate Kiefer Sherwood; Reassign Eric Pohlkamp",
-          "publisher": "Pro Hockey Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhj6oZ3kvu1o4L3cLTVj0gE4T3GwB7lzaSxJjWf-LnU3L3KJsXAjdwyYBOqqM"
-        },
-        {
-          "url": "https://www.mercurynews.com/2026/12/04/san-jose-sharks-kiefer-sherwood-new-york-islanders/",
-          "title": "Sharks get hard-hitting forward back after blowout loss to New York Rangers",
-          "publisher": "The Mercury News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa48QodcqyzO24BzxtpNK7Djlf0-FHyBz8T3w-l_X9F-vChxDSZ9KWHQpfWT4"
-        },
-        {
-          "url": "https://www.rotowire.com/hockey/headlines/kiefer-sherwood-injury-skating-in-regular-sweater-602080",
-          "title": "Kiefer Sherwood Injury: Skating in regular sweater",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-vZHrdouxRRdz-LBAzLn-jbDD1VfSn_m7b2i2-C90L-dn9On7769Epl6BuMk"
-        }
-      ]
-    },
-    {
-      "query": "helen mirren",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T02:30:00Z",
-      "related_news_urls": [
-        "https://www.filmfocusonline.com/post/a-talent-for-murder-review",
-        "https://www.yahoo.com/entertainment/videos/helen-mirren-explores-dark-side-143200808.html",
-        "https://suaragarut.id/en/helen-mirren-talent-murder-thriller"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIbrqSs87Dbx7oYtsp6LG9bz8eKHRoB6FBybxM24PYAgZoX4mw1UE1MwfeiRo",
-      "image_credit": "Film Focus Online",
-      "news": [
-        {
-          "url": "https://www.filmfocusonline.com/post/a-talent-for-murder-review",
-          "title": "'A Talent for Murder' Review: Helen Mirren Elevates a Stylish Literary Thriller",
-          "publisher": "Film Focus Online",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIbrqSs87Dbx7oYtsp6LG9bz8eKHRoB6FBybxM24PYAgZoX4mw1UE1MwfeiRo"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/videos/helen-mirren-explores-dark-side-143200808.html",
-          "title": "Helen Mirren Explores the Dark Side of Crime in 'A Talent for Murder'",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRb17vPYZDZgxgfCMRLP14KuuVXRBHqtnH-Osz9aI_rJEwOLlNyJN9OJFce78E"
-        },
-        {
-          "url": "https://suaragarut.id/en/helen-mirren-talent-murder-thriller",
-          "title": "Helen Mirren Leads A Talent for Murder Thriller",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXChSZg5Szkd77m08kkNKCII5L1afbJuy-ke5AOMq-5xKD-MC46ljNnCfFBfg"
-        }
-      ]
-    },
-    {
-      "query": "moriah murray altercation",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T02:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
-        "https://sports.yahoo.com/womens-college-basketball/breaking-news/article/kiyomi-mcmiller-jade-weathersby-dismissed-from-florida-womens-basketball-team-235027541.html",
-        "https://www.cbssports.com/womens-college-basketball/news/florida-womens-basketball-kiyomi-mcmiller-dismissed-from-program/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCbtubVZNEERUY27w9k1IdK4QtX_bG14b5WQQ-gXg1v8X0cFIGLFTnBGqwBrc",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
-          "title": "In social media post, Florida's Murray confirms she was 'physically attacked'",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCbtubVZNEERUY27w9k1IdK4QtX_bG14b5WQQ-gXg1v8X0cFIGLFTnBGqwBrc"
-        },
-        {
-          "url": "https://sports.yahoo.com/womens-college-basketball/breaking-news/article/kiyomi-mcmiller-jade-weathersby-dismissed-from-florida-womens-basketball-team-235027541.html",
-          "title": "Kiyomi McMiller, Jade Weathersby dismissed from Florida women's basketball team",
+          "url": "https://sports.yahoo.com/nba/articles/jalen-brunson-gets-honest-victor-033939117.html",
+          "title": "Jalen Brunson gets honest about Victor Wembanyama 'over-celebrating' against OKC",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3ct42uWzppNkLm2dMOJf8FUZvWz8qChWpzFz5bpwKNgqDXgrARKi9e-RchT8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjX90oai3XvAw3Xx1J3Hc-iiiu_u_Rb5k2n-22aq517BBCxJQGSjqnyS3ZUeI"
         },
         {
-          "url": "https://www.cbssports.com/womens-college-basketball/news/florida-womens-basketball-kiyomi-mcmiller-dismissed-from-program/",
-          "title": "Florida coach defends dismissal of Kiyomi McMiller, two others after altercation: 'Character is everything'",
+          "url": "https://ftw.usatoday.com/story/sports/nba/2026/12/03/jalen-brunson-wasnt-having-victor-wembanyama-spurs-playoff-criticism/93072758007/",
+          "title": "Jalen Brunson wasn’t having any of the Wemby, Spurs playoff criticism",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBZB4bbCt2F6UWtKbdftaWdprvRufPZKPrmxpUFtJAIxdJ_4GZGIK2llHugao"
+        }
+      ]
+    },
+    {
+      "query": "de'aaron fox",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T03:10:00Z",
+      "related_news_urls": [
+        "https://www.si.com/nba/spurs/onsi/why-san-antonio-spurs-deaaron-fox-preached-no-drastic-changes-during-recent-shooting-slump",
+        "https://airalamo.com/is-de-aaron-fox-turning-a-corner-or-was-the-toronto-game-just-a-teaser-for-spurs-fans",
+        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/you-want-to-replicate-the-same-shot-over-and-over/93070195007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRazXPRg8zIbocrunyj36FsUeng2NaUtMzWmG0o4z49NeREdgQZXb_erkvfSow",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/nba/spurs/onsi/why-san-antonio-spurs-deaaron-fox-preached-no-drastic-changes-during-recent-shooting-slump",
+          "title": "The Key to Ending a Shooting Slump? 'No Drastic Changes'",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRazXPRg8zIbocrunyj36FsUeng2NaUtMzWmG0o4z49NeREdgQZXb_erkvfSow"
+        },
+        {
+          "url": "https://airalamo.com/is-de-aaron-fox-turning-a-corner-or-was-the-toronto-game-just-a-teaser-for-spurs-fans",
+          "title": "Is De'Aaron Fox turning a corner or was the Toronto game just a teaser for Spurs fans?",
+          "publisher": "Air Alamo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjLA4RVHfwhnKpXX4HTbA3f9UDAsQ4cF1HvwMgivnIARLHtWbzYbVUyfSwncM"
+        },
+        {
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/you-want-to-replicate-the-same-shot-over-and-over/93070195007/",
+          "title": "\"You want to replicate the same shot over and over,\" …",
+          "publisher": "HoopsHype",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnMO5iar4fpQyORwrLJsr2Ut-TrDDvfs-yGS-117M-fQeNdxcWuRsAtlw7sLI"
+        }
+      ]
+    },
+    {
+      "query": "sylvester stallone movie theater reduction",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-05T03:00:00Z",
+      "related_news_urls": [
+        "https://www.wordonfire.org/articles/probing-the-soulful-in-i-play-rocky/",
+        "https://deadline.com/2026/12/i-play-rocky-christian-baha-underdog-sylvester-stallone-1237233268/",
+        "https://collider.com/i-play-rocky-sylvester-stallone-biopic-removed-from-177-theaters-box-office/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY0p7LaOTmgTSH2MZRT6VOq8RnKCX97OmCBm9vUDcA-lUFXmaHLSFhikCfZw8",
+      "image_credit": "Word on Fire",
+      "news": [
+        {
+          "url": "https://www.wordonfire.org/articles/probing-the-soulful-in-i-play-rocky/",
+          "title": "Probing the ‘Soulful’ in ‘I Play Rocky’",
+          "publisher": "Word on Fire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTY0p7LaOTmgTSH2MZRT6VOq8RnKCX97OmCBm9vUDcA-lUFXmaHLSFhikCfZw8"
+        },
+        {
+          "url": "https://deadline.com/2026/12/i-play-rocky-christian-baha-underdog-sylvester-stallone-1237233268/",
+          "title": "'I Play Rocky' Producer Christian Baha Talks Betting On The Underdog",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz0vApf14JrCXdGJLiaBGxeiQkUnMzj_f8HBOSaEA1xcUxFMpz_s3cixvWMXQ"
+        },
+        {
+          "url": "https://collider.com/i-play-rocky-sylvester-stallone-biopic-removed-from-177-theaters-box-office/",
+          "title": "New Rocky Movie Officially Removed From 100+ Theaters",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmYNAvnG5uSOOgq9PtRUdLvrLrduOSZfKBEO880MpFr23dHBcQ1-_vPh67Yqc"
+        }
+      ]
+    },
+    {
+      "query": "dylan harper",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T03:00:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/watch/video/game-recap-spurs-120-raptors-109-dec-2",
+        "https://www.nytimes.com/athletic/7833505/2026/12/03/dylan-harper-spurs-paint-scoring-win-raptors/",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/victor-wembanyama-posts-stellar-34-11-5-2-2-line"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7MWpQUXf9eaOKu-o5BWJf5sD2vIMFeGXVAb381c2KWmqReNvkiAEQazQ0PBc",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/watch/video/game-recap-spurs-120-raptors-109-dec-2",
+          "title": "Game Recap: Spurs 120, Raptors 109 (Dec. 2)",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7MWpQUXf9eaOKu-o5BWJf5sD2vIMFeGXVAb381c2KWmqReNvkiAEQazQ0PBc"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7833505/2026/12/03/dylan-harper-spurs-paint-scoring-win-raptors/",
+          "title": "Dylan Harper isn’t surprised he’s great in the paint, just disappointed he’s not the best - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBYyJQF3y3LqEOqB6t-cRNzQ90EQQgjS83KviiiZjFAkyCSGBp0W-9Vt_Rt2U"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/victor-wembanyama-posts-stellar-34-11-5-2-2-line",
+          "title": "Victor Wembanyama posts stellar 34/11/5/2/2 line",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLblSgBQVviYHo2zbsNleWUizMbwUfU2zPNDqhmLlo8BwyjmUK4AccuLZ2rKo"
+        }
+      ]
+    },
+    {
+      "query": "conor mcgregor",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T03:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mma/articles/conor-mcgregor-still-haunted-heartbreaking-030000740.html",
+        "https://www.mmafighting.com/ufc/524110/conor-mcgregor-calls-ufc-329-comeback-flop-something-im-still-dealing-with-traumatically",
+        "https://www.operationsports.com/conor-mcgregor-eyes-a-2027-return-but-admits-his-ufc-329-loss-to-max-holloway-still-troubles-him/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrxU8GZLz70pez_mxMLJ6yNSWPPfCXQd1yedqVWtabyfEG8Qk_DI-FbvK3r5k",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mma/articles/conor-mcgregor-still-haunted-heartbreaking-030000740.html",
+          "title": "Conor McGregor Still Haunted By ‘Heartbreaking’ UFC 329 Injury",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrxU8GZLz70pez_mxMLJ6yNSWPPfCXQd1yedqVWtabyfEG8Qk_DI-FbvK3r5k"
+        },
+        {
+          "url": "https://www.mmafighting.com/ufc/524110/conor-mcgregor-calls-ufc-329-comeback-flop-something-im-still-dealing-with-traumatically",
+          "title": "Conor McGregor calls UFC 329 comeback flop ‘something I’m still dealing with traumatically’",
+          "publisher": "MMA Fighting",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSq3MDOCKrnHQkTbsL6XIvWkwxnlp2wKmMxv_sURmUhirfqS5exnkWCgZft5fM"
+        },
+        {
+          "url": "https://www.operationsports.com/conor-mcgregor-eyes-a-2027-return-but-admits-his-ufc-329-loss-to-max-holloway-still-troubles-him/",
+          "title": "Conor McGregor eyes a 2027 return, but admits his UFC 329 loss to Max Holloway still troubles him",
+          "publisher": "Operation Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEbnA-Cad9hbvcnh_o3mRbdC0_aPxyjOKWzyEdwATX4rmLECP5C33mWkgWSS4"
+        }
+      ]
+    },
+    {
+      "query": "pj washington",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T03:00:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/mavs/videos/p-j-washington-jr-19-pts-8-reb-vs-orlando-magic-december-2-2026",
+        "https://www.fantasypros.com/nba/news/624236/pj-washington-jr-scores-19-points-wednesday.php",
+        "https://www.cbssports.com/fantasy/basketball/news/mavericks-p-j-washington-shifting-back-to-bench-monday/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkTTjxZg5mLhAPemsyKx6Dr2HiPrgelSX3bUKAmfw18cFpPiUO4Qkh8fuPmZM",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/mavs/videos/p-j-washington-jr-19-pts-8-reb-vs-orlando-magic-december-2-2026",
+          "title": "P.J. Washington Jr. (19 PTS & 8 REB) vs. Orlando Magic | December 2, 2026",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkTTjxZg5mLhAPemsyKx6Dr2HiPrgelSX3bUKAmfw18cFpPiUO4Qkh8fuPmZM"
+        },
+        {
+          "url": "https://www.fantasypros.com/nba/news/624236/pj-washington-jr-scores-19-points-wednesday.php",
+          "title": "P.J. Washington Jr. scores 19 points Wednesday",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkbIA3uqMphRtf9z75LyiFDUIIPvqU3f3K3GLvY6uRR4Nz3Xe6qY9by3VcaAY"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/basketball/news/mavericks-p-j-washington-shifting-back-to-bench-monday/",
+          "title": "Mavericks' P.J. Washington: Shifting back to bench Monday",
           "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNrF82s4bLTJ5SU1dnXZXq-nV4H_7trgIseiN3xVxIQw3VRsAMa4t5SX31Aqo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVjGck0sgX95QWKo8aDhGX6KT72_uwuA6mkBBHBBQy0lkZfmCM3E3tX0Wz-Zk"
         }
       ]
     },
     {
-      "query": "jalen brown",
+      "query": "tobey maguire",
       "approx_searches": "200+",
-      "published_at": "2026-12-05T02:30:00Z",
+      "published_at": "2026-12-05T03:00:00Z",
       "related_news_urls": [
-        "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-update-status-jaylen-brown-stats-dean-wade-nick-nurse-roster-depth-chart-atl/",
-        "https://www.libertyballers.com/76ers-injury-report/103396/jaylen-brown-dean-wade-remain-out-for-sixers-cup-quarterfinal-vs-hawks",
-        "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/03/full-injury-report-for-jaylen-brown-sixers-vs-hawks-in-nba-cup/93068201007/"
+        "https://collider.com/tobey-maguire-spider-man-sam-raimi-lego-2027-avengers-doomsday/",
+        "https://www.brickfanatics.com/lego-finally-giving-minifigure-ive-wanted-20-years",
+        "https://stonewars.com/news/lego-marvel-spider-man-january-2027/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu4MBM9DzOcMjNKnP3JOqwgqOHRV3ekkUtLAIkKpgxKFG5c_yWzJO_GLfOX0I",
-      "image_credit": "PhillyVoice",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0lgp7oQhLYnkEXWF81fOwDf6PommOG4b5yZAZiHsDwP5DYctPVAa0oHl9TCc",
+      "image_credit": "Collider",
       "news": [
         {
-          "url": "https://www.phillyvoice.com/sixers-news-analysis-76ers-injury-update-status-jaylen-brown-stats-dean-wade-nick-nurse-roster-depth-chart-atl/",
-          "title": "Sixers injury notes: Jaylen Brown and Dean Wade updates from Nick Nurse",
-          "publisher": "PhillyVoice",
+          "url": "https://collider.com/tobey-maguire-spider-man-sam-raimi-lego-2027-avengers-doomsday/",
+          "title": "Tobey Maguire’s Spider-Man Officially Sets Return Ahead of ‘Avengers: Doomsday’",
+          "publisher": "Collider",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu4MBM9DzOcMjNKnP3JOqwgqOHRV3ekkUtLAIkKpgxKFG5c_yWzJO_GLfOX0I"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0lgp7oQhLYnkEXWF81fOwDf6PommOG4b5yZAZiHsDwP5DYctPVAa0oHl9TCc"
         },
         {
-          "url": "https://www.libertyballers.com/76ers-injury-report/103396/jaylen-brown-dean-wade-remain-out-for-sixers-cup-quarterfinal-vs-hawks",
-          "title": "Jaylen Brown, Dean Wade remain out for Sixers Cup quarterfinal vs. Hawks",
-          "publisher": "Liberty Ballers",
+          "url": "https://www.brickfanatics.com/lego-finally-giving-minifigure-ive-wanted-20-years",
+          "title": "LEGO is finally giving us the minifigure I’ve wanted for 20 years – but not in the way I’d hoped",
+          "publisher": "Brick Fanatics",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2ERBR5Xw41nQv6g9sh0no1iRtsWhzxtDyFCStYrDcmMw2cj2-pLK9tN8WRZQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOASFE7_ifej6ng4DjlVbR_PCRXpOCdV5-7axD0xhKfdAOpwUIsr_zbV3MXmk"
         },
         {
-          "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/03/full-injury-report-for-jaylen-brown-sixers-vs-hawks-in-nba-cup/93068201007/",
-          "title": "Full injury report for Jaylen Brown, Sixers vs. Hawks in NBA Cup",
-          "publisher": "Sixers Wire",
+          "url": "https://stonewars.com/news/lego-marvel-spider-man-january-2027/",
+          "title": "LEGO Marvel Spider-Man Sets January 2027 With New Minifigures",
+          "publisher": "StoneWars.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-XE6uBaCBCvk2Xr9jONlnIv085puggjtxo3GhzM4_cz8ilXVsJNM7QhWhf6Q"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLZGJliUrTvpj-k7KLi2ZhUK6h3BYiIYtytZ-cdUdt5Bv5fmX6p5YyRh0Zy5E"
         }
       ]
     },
     {
-      "query": "ncaa volleyball tournament",
+      "query": "cooper flagg",
       "approx_searches": "20000+",
-      "published_at": "2026-12-05T02:20:00Z",
-      "related_news_urls": [
-        "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-tournament-live-updates-bracket-scores",
-        "https://huskers.com/news/2026/12/03/no-1-huskers-sweep-knights-in-ncaa-first-round",
-        "https://www.1011now.com/2026/12/04/nebraska-volleyball-team-wins-with-three-set-sweep-over-fairleigh-dickinson/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToyKaYnC8ncYTMZedMa9uebUu-iCbtOXvVfVNVTvwcolLLgJ1NqS9cn7gQPdM",
-      "image_credit": "NCAA.com",
-      "news": [
-        {
-          "url": "https://www.ncaa.com/live-updates/volleyball-women/d1/ncaa-womens-volleyball-tournament-live-updates-bracket-scores",
-          "title": "NCAA women’s volleyball tournament: Live updates, bracket, scores",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToyKaYnC8ncYTMZedMa9uebUu-iCbtOXvVfVNVTvwcolLLgJ1NqS9cn7gQPdM"
-        },
-        {
-          "url": "https://huskers.com/news/2026/12/03/no-1-huskers-sweep-knights-in-ncaa-first-round",
-          "title": "No. 1 Huskers Sweep FDU in NCAA First Round - University of Nebraska - Official Athletics Website",
-          "publisher": "huskers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUpJqq3w5MAGhwTdgsK3BQCqpFXSj27JjvDb34on8GRGTI-vNgXuVmbU8ayJU"
-        },
-        {
-          "url": "https://www.1011now.com/2026/12/04/nebraska-volleyball-team-wins-with-three-set-sweep-over-fairleigh-dickinson/",
-          "title": "Nebraska volleyball team wins with a three-set sweep over Fairleigh Dickinson",
-          "publisher": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDvrjdd44_wIC2CWq3Pd-iWWi8rqWWBUR6_GdtXExbT59-MmobFeQGi7KgTvo"
-        }
-      ]
-    },
-    {
-      "query": "mavs vs spurs",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-05T02:20:00Z",
+      "published_at": "2026-12-05T02:50:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/nba/articles/spurs-vs-mavericks-injury-report-225638543.html",
         "https://bleacherreport.com/liveblogs/25541376-san-antonio-spurs-vs-dallas-mavericks-live-nba-cup-updates-scores-and-highlights",
-        "https://www.dallasnews.com/sports/mavericks/article/mavericks-spurs-nba-cup-quarterfinal-preview-22562654.php"
+        "https://www.poundingtherock.com/spurs-discussion-threads/111393/its-time-for-nba-cup-basketball-san-antonio-spurs-vs-dallas-mavericks"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVDBGl2oPRkWFo_EPhPpvQceSBm8fllSsWACgSSoW7hu7BY1hE6stu74ZxdHA",
       "image_credit": "Yahoo Sports",
@@ -278,81 +278,81 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuexan4X8jer1BWHLhK8i094iAw7jfNPYSje6AHUE11WnflZkElBZ9zWw9vsc"
         },
         {
-          "url": "https://www.dallasnews.com/sports/mavericks/article/mavericks-spurs-nba-cup-quarterfinal-preview-22562654.php",
-          "title": "Young Mavericks team gets its first taste of postseason in NBA Cup showdown with Spurs",
-          "publisher": "Dallas News",
+          "url": "https://www.poundingtherock.com/spurs-discussion-threads/111393/its-time-for-nba-cup-basketball-san-antonio-spurs-vs-dallas-mavericks",
+          "title": "It’s time for NBA Cup Basketball: San Antonio Spurs vs Dallas Mavericks",
+          "publisher": "Pounding The Rock",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRS-MY1rVWk8Ljaw_cTWtKC8S7oY3-eOVaxxWTk3xaHpZ3nuNsCKi2MbhBTD_k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlVVc4FvLrXc8SdZdRL5U7kndTF5YVAPHgFfi55Y8MV8s6YaYQiqoeP77VGaI"
         }
       ]
     },
     {
-      "query": "social security 3.6 percent raise",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T02:20:00Z",
+      "query": "josh brolin",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T02:50:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/economy/policy/articles/why-2027-social-security-raise-102455033.html",
-        "https://www.al.com/news/2026/12/when-does-social-securitys-new-benefit-increase-start-why-some-people-get-more-money-this-month.html",
-        "https://www.fool.com/retirement/2026/11/28/first-time-in-4-years-35-million-social-security-retirees-receive-rare-bonus-courtesy-of-donald-trump/"
+        "https://collider.com/ww2-behind-enemy-lines-streaming-netflix-december-2026/",
+        "https://www.military.com/josh-brolin-narrates-netflixs-new-wwii-docuseries-on-the-armys-101st-airborne",
+        "https://filmmusicreporter.com/2026/12/04/world-war-ii-behind-enemy-lines-soundtrack-album-released/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAaVVkaNz5EqNFH6Zz3zZS57vqchwi6VEMAVUouTPe8ZgjiUWw5_7vV1ggtGs",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSnXRMi3N3sHMNwaDkLQ1lOVy6xx2c5fN_fr9tsSUoeU1uu8AwbyJXAVIhLE",
+      "image_credit": "Collider",
       "news": [
         {
-          "url": "https://finance.yahoo.com/economy/policy/articles/why-2027-social-security-raise-102455033.html",
-          "title": "Why Your 2027 Social Security Raise Could Cost You More in Taxes Than You Think",
-          "publisher": "Yahoo Finance",
+          "url": "https://collider.com/ww2-behind-enemy-lines-streaming-netflix-december-2026/",
+          "title": "Josh Brolin’s ‘Band of Brothers’ Replacement Officially Debuts Today on Netflix",
+          "publisher": "Collider",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAaVVkaNz5EqNFH6Zz3zZS57vqchwi6VEMAVUouTPe8ZgjiUWw5_7vV1ggtGs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSnXRMi3N3sHMNwaDkLQ1lOVy6xx2c5fN_fr9tsSUoeU1uu8AwbyJXAVIhLE"
         },
         {
-          "url": "https://www.al.com/news/2026/12/when-does-social-securitys-new-benefit-increase-start-why-some-people-get-more-money-this-month.html",
-          "title": "When does Social Security’s new benefit increase start? Why some people get more money this month",
-          "publisher": "AL.com",
+          "url": "https://www.military.com/josh-brolin-narrates-netflixs-new-wwii-docuseries-on-the-armys-101st-airborne",
+          "title": "Josh Brolin Narrates Netflix Docuseries on the Army’s 101st Airborne From D-Day to Bastogne",
+          "publisher": "Military.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeT6ibLAxIm0wUvdeiO4AimNQam2LsxM34xv3xcOdrCpLF_qjz5iuoHx5bgDA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbHzf2SC3T8PBolFLmG1TkdeD7pErKV6WVU-NsspWuu2WZ34XZ-0u-00C4h08"
         },
         {
-          "url": "https://www.fool.com/retirement/2026/11/28/first-time-in-4-years-35-million-social-security-retirees-receive-rare-bonus-courtesy-of-donald-trump/",
-          "title": "For the First Time in 4 Years, Up to 35 Million Social Security Retirees Will Receive a Rare \"Bonus,\" Courtesy of President Donald Trump",
-          "publisher": "The Motley Fool",
+          "url": "https://filmmusicreporter.com/2026/12/04/world-war-ii-behind-enemy-lines-soundtrack-album-released/",
+          "title": "‘World War II: Behind Enemy Lines’ Soundtrack Album Released",
+          "publisher": "Film Music Reporter",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTs4G6naYfVh8cTqQv6N9IBFNZ3PZ-M9WhuqRUmV-azkpbQ8LzfsabqCzsvho"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYDLY5vnxLsYLA8fChPVdoNCVTG4FnmkT5ZRgBMVx1-Kvurj2USPZv4Vp9S2I"
         }
       ]
     },
     {
-      "query": "kraken vs ducks",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T02:10:00Z",
+      "query": "new mexico state football",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T02:50:00Z",
       "related_news_urls": [
-        "https://www.prohockeyrumors.com/2026/12/ducks-activate-leo-carlsson-off-of-ir.html",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-anaheim-ducks-prediction-odds-2026-12-04/",
-        "https://www.nhl.com/ducks/news/preview-carlsson-returns-to-lineup-as-ducks-take-on-kraken"
+        "https://nmstatesports.com/news/2026/12/2/nm-state-names-philip-vigil-head-football-coach.aspx",
+        "https://www.denverpost.com/2026/12/04/vigil-leaving-csu-pueblo-new-mexico-state-football/",
+        "https://sports.yahoo.com/college-football/breaking-news/article/new-mexico-state-fires-tony-sanchez-after-five-game-losing-streak-to-end-2026-150625252.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrNNJj4MJEr3okuhHsv7PA44vKIEp72hoxY7mBxvRr-nLBP3maylnDkTtoolU",
-      "image_credit": "Pro Hockey Rumors",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwwcVk03mCRjiPZy_rKdF8Mvdx0xuEK5xO5ewocs4iS8zzlqv7zJfqdHj0TS0",
+      "image_credit": "New Mexico State University Athletics",
       "news": [
         {
-          "url": "https://www.prohockeyrumors.com/2026/12/ducks-activate-leo-carlsson-off-of-ir.html",
-          "title": "Ducks Activate Leo Carlsson Off Of IR",
-          "publisher": "Pro Hockey Rumors",
+          "url": "https://nmstatesports.com/news/2026/12/2/nm-state-names-philip-vigil-head-football-coach.aspx",
+          "title": "NM State Names Philip Vigil Head Football Coach",
+          "publisher": "New Mexico State University Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrNNJj4MJEr3okuhHsv7PA44vKIEp72hoxY7mBxvRr-nLBP3maylnDkTtoolU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwwcVk03mCRjiPZy_rKdF8Mvdx0xuEK5xO5ewocs4iS8zzlqv7zJfqdHj0TS0"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/seattle-kraken-vs-anaheim-ducks-prediction-odds-2026-12-04/",
-          "title": "Seattle Kraken vs Anaheim Ducks Prediction, Picks & Odds | 04 Dec 2026",
-          "publisher": "Sportsgambler",
+          "url": "https://www.denverpost.com/2026/12/04/vigil-leaving-csu-pueblo-new-mexico-state-football/",
+          "title": "Philip Vigil is leaving CSU Pueblo for New Mexico State, but not before a Division II national title push",
+          "publisher": "The Denver Post",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRptRmJxCuTx8jPwORNOCmu0pvSL7nlI3tKoi06s100a3NkS7ULBmv0NDuddJ0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSBAI2oUqBk7w7SrU8VKakOi7nPnbQrRFAP7wtpjC22mqwE9BXb6Seal4RZH4"
         },
         {
-          "url": "https://www.nhl.com/ducks/news/preview-carlsson-returns-to-lineup-as-ducks-take-on-kraken",
-          "title": "PREVIEW: Carlsson Returns to Lineup as Ducks Take On Kraken | Anaheim Ducks",
-          "publisher": "NHL.com",
+          "url": "https://sports.yahoo.com/college-football/breaking-news/article/new-mexico-state-fires-tony-sanchez-after-five-game-losing-streak-to-end-2026-150625252.html",
+          "title": "New Mexico State fires Tony Sanchez after five-game losing streak to end 2026",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIfnmEq4sZDcTgzO10JMTrMp1wPoPtIWEyDwYfU_YI44KNdjsAJNBX7bS73Hg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPgeTe3ZcfbpS31Te3PFqbINfMY19yh-tuYeXe6Za-nRcRbroBppVPGtwvcgs"
         }
       ]
     }
