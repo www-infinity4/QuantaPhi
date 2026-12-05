@@ -3,54 +3,264 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T20:30:56.068707Z",
+  "checked_at": "2026-12-05T21:01:22.833632Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "marlyne barrett",
+      "query": "gunner stockton",
       "approx_searches": "1000+",
-      "published_at": "2026-12-05T20:10:00Z",
+      "published_at": "2026-12-05T20:40:00Z",
       "related_news_urls": [
-        "https://people.com/chicago-med-star-marlyne-barrett-dies-at-48-11817593",
-        "https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/",
-        "https://www.imdb.com/news/ni66142012/?ref_=ttnw_art_perm"
+        "https://www.espn.com/video/clip/_/id/50693371/gunner-stockton-always-wanted-top-dawg",
+        "https://www.si.com/onsi/athlete-lifestyle/who-is-gunner-stockton-all-about-the-georgia-bulldogs-star-quarterback",
+        "https://www.secsports.com/videos/2026/12/gunner-stocktons-path-to-the-starting-role-at-georgia"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn7cmNNFMN0cLP388QD5uihDLZouAiUw5xV_84b34lBCgu8waFD4rnjBO-9OY",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThyIxHoQDPiy_wJSpJaoBn-pykJpVeRQoHSmc9rV6b-Wtnb5cMmafDG314LjQ",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://people.com/chicago-med-star-marlyne-barrett-dies-at-48-11817593",
-          "title": "‘Chicago Med’s Marlyne Barrett Dies at 48 After a ‘Brief Illness,’ 2 Years After Entering Remission for Uterine, Ovarian Cancer",
-          "publisher": "People.com",
+          "url": "https://www.espn.com/video/clip/_/id/50693371/gunner-stockton-always-wanted-top-dawg",
+          "title": "McGee Essay: Gunner Stockton's always wanted to be Top Dawg",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn7cmNNFMN0cLP388QD5uihDLZouAiUw5xV_84b34lBCgu8waFD4rnjBO-9OY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThyIxHoQDPiy_wJSpJaoBn-pykJpVeRQoHSmc9rV6b-Wtnb5cMmafDG314LjQ"
         },
         {
-          "url": "https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/",
-          "title": "Marlyne Barrett Dies: ‘Chicago Med’ Star Was 48",
-          "publisher": "Deadline",
+          "url": "https://www.si.com/onsi/athlete-lifestyle/who-is-gunner-stockton-all-about-the-georgia-bulldogs-star-quarterback",
+          "title": "Who Is Gunner Stockton? All About the Georgia Bulldogs' Star Quarterback",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqZRz1XGL-HueDyBeiHrZ6VBW4jdRXK-uHX8SPeus4a2x2ZZjqvi__9vmnxB8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgQEXuVer4ZHquIm39p6E0XBoonIGmavmmMrSZbQRwv1UW1EAMpu9UkdXVmAA"
         },
         {
-          "url": "https://www.imdb.com/news/ni66142012/?ref_=ttnw_art_perm",
-          "title": "Marlyne Barrett, ‘Chicago Med’ Actor, Dies at 48",
-          "publisher": "IMDb",
+          "url": "https://www.secsports.com/videos/2026/12/gunner-stocktons-path-to-the-starting-role-at-georgia",
+          "title": "Gunner Stockton's path to the starting role at Georgia",
+          "publisher": "Southeastern Conference",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXDtoU14XJmgPTeLceKYG7bvqgXTWtS3ckAO7_llYFcPDFypvLy8fNEEO4H5g"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeL13u2lSSCStb4jPoio1PH98zz4dEk1kUqO3phvldpfKn59hXTHP7aEfkL8A"
         }
       ]
     },
     {
-      "query": "college football playoff bracket",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-05T20:10:00Z",
+      "query": "barca game",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T20:40:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7836820/2026/12/05/barcelona-gta-champions-league-lamine-yamal/",
+        "https://www.espn.com/football/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+        "https://sports.yahoo.com/soccer/articles/endrick-rumours-warning-cholo-5-081500442.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfm01MyGb8XlmAD_Rfop6223a7AdQpwjwWn1QEvjrJk39ETrmW5XPttgnJEHs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7836820/2026/12/05/barcelona-gta-champions-league-lamine-yamal/",
+          "title": "Barcelona packed PlayStations for GTA VI downtime on a Champions League trip",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfm01MyGb8XlmAD_Rfop6223a7AdQpwjwWn1QEvjrJk39ETrmW5XPttgnJEHs"
+        },
+        {
+          "url": "https://www.espn.com/football/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+          "title": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHHyEBCXZlqsbqIwr4rnewzbQYQYVecxZ-mRpAbv8nkhm61qfthjtEB7aQhT0"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/endrick-rumours-warning-cholo-5-081500442.html",
+          "title": "🥐 Endrick rumours, a warning for Cholo: 5️⃣ stories for Friday",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1Sz9Jfg2rYtjdJzAiRHApSzhj5TqaTcrZcNfUCXsATzDnnebsZshnL9FNjf0"
+        }
+      ]
+    },
+    {
+      "query": "heather dinich",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T20:40:00Z",
+      "related_news_urls": [
+        "https://www.newsbreak.com/essentially-sports-363861119/5048656624828-never-celebrated-it-together-espn-s-heather-dinich-confesses-to-22-year-personal-sacrifice-for-college-football",
+        "https://www.audacy.com/wqam/video/does-acc-deserve-more-respect-joe-rose-blasts-sec-bias-in-cfp-wqam-xbz6ey6",
+        "https://www.foxnews.com/outkick-sports/college-football-playoff-selection-committee-opportunity-fix-mistakes"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49_Gya-YOgUTRCrVY_AfEUuFVI7AaiLol60acLlf-tOtUqJQSSbW2CMpfHeQ",
+      "image_credit": "NewsBreak: Local News & Alerts",
+      "news": [
+        {
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5048656624828-never-celebrated-it-together-espn-s-heather-dinich-confesses-to-22-year-personal-sacrifice-for-college-football",
+          "title": "\"Never Celebrated It Together\": ESPN's Heather Dinich Confesses to 22-Year Personal Sacrifice for College Football",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS49_Gya-YOgUTRCrVY_AfEUuFVI7AaiLol60acLlf-tOtUqJQSSbW2CMpfHeQ"
+        },
+        {
+          "url": "https://www.audacy.com/wqam/video/does-acc-deserve-more-respect-joe-rose-blasts-sec-bias-in-cfp-wqam-xbz6ey6",
+          "title": "Does ACC Deserve More Respect? Joe Rose BLASTS SEC Bias in CFP | WQAM",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCFpVi7Bfd4Vd_xX5_472IyA_xbyvodPmHHg9e4C21wZK8T6USytLq__peFGU"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/college-football-playoff-selection-committee-opportunity-fix-mistakes",
+          "title": "Once again, the College Football Playoff selection committee has an opportunity to fix their mistakes | OutKick",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdzfzFQOVmmx4PN4XmHNZRe-VsfucnlEcatRdkZTrpOn0rkq3stKcQAF3F97A"
+        }
+      ]
+    },
+    {
+      "query": "montana state football",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T20:30:00Z",
+      "related_news_urls": [
+        "https://www.kbzk.com/news/not-sold-out-bobcat-playoff-tickets-still-available-with-some-starting-at-25",
+        "https://www.montanasports.com/college/montana-state-bobcats/montana-state-prepared-for-physical-playoff-matchup-against-harvard",
+        "https://skylinesportsmt.com/big-sky-breakdown-jp-flynn-on-the-brawl-the-big-sky-awards-debate-montana-state-vs-harvard/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKkBlKMywXzC5p4iGC0KZVXrouqBIlQvKEX0mDZDodanNkLPpv68L1o-UQisY",
+      "image_credit": "KBZK News",
+      "news": [
+        {
+          "url": "https://www.kbzk.com/news/not-sold-out-bobcat-playoff-tickets-still-available-with-some-starting-at-25",
+          "title": "Not sold out: Bobcat playoff tickets still available, with some starting at $25",
+          "publisher": "KBZK News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKkBlKMywXzC5p4iGC0KZVXrouqBIlQvKEX0mDZDodanNkLPpv68L1o-UQisY"
+        },
+        {
+          "url": "https://www.montanasports.com/college/montana-state-bobcats/montana-state-prepared-for-physical-playoff-matchup-against-harvard",
+          "title": "Montana State prepared for physical playoff matchup against Harvard",
+          "publisher": "MontanaSports.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjHE9AFymBJan5jcFAzgyQuq01ksn4Z20owMj9vcOXdPfCrmWBCh6bllt5MdI"
+        },
+        {
+          "url": "https://skylinesportsmt.com/big-sky-breakdown-jp-flynn-on-the-brawl-the-big-sky-awards-debate-montana-state-vs-harvard/",
+          "title": "Big Sky Breakdown: JP Flynn on the Brawl, the Big Sky awards debate & Montana State vs. Harvard",
+          "publisher": "Skyline Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUp7ZOUOnCJJ6prGDVm811CkENy8f7ErykRlVzL7WD4elCNFjaaoiwgcWx9Xg"
+        }
+      ]
+    },
+    {
+      "query": "fcs playoff bracket",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T20:30:00Z",
+      "related_news_urls": [
+        "https://theanalyst.com/articles/fcs-playoffs-second-round-predictions-tarleton-state-half-of-the-bracket",
+        "https://fbschedules.com/fcs-playoffs-2026-second-round-games-schedule-tv-bracket/",
+        "https://www.flofootball.com/articles/16510489-fcs-football-playoff-scores-second-round-live-updates"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx4FWho8H88JlWvs86viPzRYjknK7FcANVZIv4ZMNrLxiPaSaZ2MATHw5CSLY",
+      "image_credit": "Opta Analyst",
+      "news": [
+        {
+          "url": "https://theanalyst.com/articles/fcs-playoffs-second-round-predictions-tarleton-state-half-of-the-bracket",
+          "title": "FCS Playoffs: Second-Round Predictions (Tarleton State Half of the Bracket)",
+          "publisher": "Opta Analyst",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx4FWho8H88JlWvs86viPzRYjknK7FcANVZIv4ZMNrLxiPaSaZ2MATHw5CSLY"
+        },
+        {
+          "url": "https://fbschedules.com/fcs-playoffs-2026-second-round-games-schedule-tv-bracket/",
+          "title": "FCS Playoffs 2026: Second-round games schedule, TV, bracket",
+          "publisher": "FBSchedules.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyCgUsi1iz6aCFAkmiLxMrrJq86DkGutdBtADpp9BB-vl8nBlG8uXOQxlLvBQ"
+        },
+        {
+          "url": "https://www.flofootball.com/articles/16510489-fcs-football-playoff-scores-second-round-live-updates",
+          "title": "FCS Football Playoff Scores And Live Updates From The Second Round",
+          "publisher": "FloFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRryT4zMZi9xABg627oddj-P3AEWYjIuBorEO-jcJ1xTwaeCnsB7PIZScUvfjE"
+        }
+      ]
+    },
+    {
+      "query": "washington vs utah",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7838230/2026/12/05/washington-vs-utah-stream-how-to-watch-dec-5/",
+        "https://utahutes.com/news/2026/12/3/mens-basketball-runnin-utes-and-huskies-square-off-in-matinee-match-up",
+        "https://lufkindailynews.com/news_reuters/sports/washington-utah-renew-rivalry-in-rescheduled-matchup/article_b3ad6b1d-e052-51dd-88c1-46b68aba0742.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnk7veZiL4kJL6Xj7QDn2UCIQETC9qt7HolDUF34pO5muKKj7SRhVpAPbDP24",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7838230/2026/12/05/washington-vs-utah-stream-how-to-watch-dec-5/",
+          "title": "How to watch Washington vs. Utah men’s basketball: TV channel and streaming options for December 5",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnk7veZiL4kJL6Xj7QDn2UCIQETC9qt7HolDUF34pO5muKKj7SRhVpAPbDP24"
+        },
+        {
+          "url": "https://utahutes.com/news/2026/12/3/mens-basketball-runnin-utes-and-huskies-square-off-in-matinee-match-up",
+          "title": "Runnin' Utes and Huskies Square Off in Matinee Match-Up",
+          "publisher": "University of Utah Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbHZhLGTf3XrU4h7L5LIA4XVBSPHiSOzQe7PUTFB-ay5ufb53f_KleXuo0LA8"
+        },
+        {
+          "url": "https://lufkindailynews.com/news_reuters/sports/washington-utah-renew-rivalry-in-rescheduled-matchup/article_b3ad6b1d-e052-51dd-88c1-46b68aba0742.html",
+          "title": "Washington, Utah renew rivalry in rescheduled matchup",
+          "publisher": "The Lufkin Daily News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRadnDZzT_9QSYCZrwa9KhOgX01kbtHPqXlzbwE81D3gKJ-UKQRqd9N-juhcYA"
+        }
+      ]
+    },
+    {
+      "query": "tornado watch",
+      "approx_searches": "100000+",
+      "published_at": "2026-12-05T20:20:00Z",
+      "related_news_urls": [
+        "https://www.wrbl.com/news/weather-aware-tornado-warnings-for-counties-across-the-chattahoochee-valley/",
+        "https://www.foxweather.com/weather-news/deadly-cross-country-storm-severe-rain-flood-east",
+        "https://www.atlantanewsfirst.com/2026/12/05/tornado-warning-ends-cobb-county/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlRA-N5fZU2EFektmGuPyQ0Q8lw0nhxoKXZfw6l0g0XzxpJ_G5iU_CBKy_KmA",
+      "image_credit": "WRBL",
+      "news": [
+        {
+          "url": "https://www.wrbl.com/news/weather-aware-tornado-warnings-for-counties-across-the-chattahoochee-valley/",
+          "title": "WEATHER AWARE: Tornado warnings for counties across the Chattahoochee Valley",
+          "publisher": "WRBL",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlRA-N5fZU2EFektmGuPyQ0Q8lw0nhxoKXZfw6l0g0XzxpJ_G5iU_CBKy_KmA"
+        },
+        {
+          "url": "https://www.foxweather.com/weather-news/deadly-cross-country-storm-severe-rain-flood-east",
+          "title": "Deadly cross-country storm fading away after destructive tornadoes batter Alabama, Georgia and Mississippi",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkl31MNFGDgGzybNHUQnOcomUhNxel9I9ZmaYlo3MjtyfowTzBxLL3YN0WaZg"
+        },
+        {
+          "url": "https://www.atlantanewsfirst.com/2026/12/05/tornado-warning-ends-cobb-county/",
+          "title": "Flood watch issued in north Georgia on Sunday; tornado warning expires in Cobb County",
+          "publisher": "Atlanta News First",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS92GW2qpZ9JMQI-92uQfoMtURjGyxnY8Tcnm2hOLS0-_Ohcl9Sa7SjUWclKmY"
+        }
+      ]
+    },
+    {
+      "query": "cfp bracket",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-05T20:20:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/page/gamedayfinal120426/live-cfp-takeaways",
-        "https://bleacherreport.com/articles/25541303-2026-bowl-predictions-final-playoff-bracket-picture-projections-more-top-games",
-        "https://www.ncaa.com/news/football/article/2026-12-01/when-do-college-football-playoff-rankings-come-out"
+        "https://collegefootballplayoff.com/news/2026/12/1/rankings",
+        "https://bleacherreport.com/articles/25541303-2026-bowl-predictions-final-playoff-bracket-picture-projections-more-top-games"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQsrLc3Tnlcc3IwzRi9XH9pr6MRKm7pox4jelD7-ftEaixYVV_JoFnIcjNdMA",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMszetTYUur4wvS7S_zqBnRH4YEJTc0bffZcVPvYueFCw9L-z2aLNyfdovrdA",
       "image_credit": "ESPN",
       "news": [
         {
@@ -58,7 +268,14 @@
           "title": "How each conference title game will affect the CFP field",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQsrLc3Tnlcc3IwzRi9XH9pr6MRKm7pox4jelD7-ftEaixYVV_JoFnIcjNdMA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMszetTYUur4wvS7S_zqBnRH4YEJTc0bffZcVPvYueFCw9L-z2aLNyfdovrdA"
+        },
+        {
+          "url": "https://collegefootballplayoff.com/news/2026/12/1/rankings",
+          "title": "CFP Selection Committee Reveals Penultimate Rankings of 2026",
+          "publisher": "College Football Playoff",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbWTdomi-rD44gZKZ_23vphcdG8cB94hjDwBwTuCoWcpr3_OVJy3X5KJ-L-Sw"
         },
         {
           "url": "https://bleacherreport.com/articles/25541303-2026-bowl-predictions-final-playoff-bracket-picture-projections-more-top-games",
@@ -66,293 +283,76 @@
           "publisher": "Bleacher Report",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQkmyxGkqybY8upBb1E1SKexZ3u4_bGzzW0ndQdIQ2TEKTmRnftaFoTAqdnhU"
-        },
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-01/when-do-college-football-playoff-rankings-come-out",
-          "title": "College Football Playoff rankings schedule, release dates",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbq-Ek8omSEsXGN2wN4XpHtDD29xiG4QDGYYj5KrZzeaTHR334yLEJ8jfcNe4"
         }
       ]
     },
     {
-      "query": "jadarian price",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-05T20:00:00Z",
-      "related_news_urls": [
-        "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
-        "https://sports.yahoo.com/nfl/breaking-news/article/seahawks-rookie-rb-jadarian-price-reportedly-suffers-torn-acl-out-for-the-season-200700854.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/jadarian-price-cooper-kupp-downgrade-on-friday"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5cobcT2eMNRoAfwp5TL5EVzs4cS4Di401bjNeRXu-vTSylTtoQ51CZq0zlu4",
-      "image_credit": "Seattle Seahawks",
-      "news": [
-        {
-          "url": "https://www.seahawks.com/news/week-13-injury-report-seahawks-vs-cowboys",
-          "title": "Week 13 Injury Report: Seahawks vs. Cowboys",
-          "publisher": "Seattle Seahawks",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5cobcT2eMNRoAfwp5TL5EVzs4cS4Di401bjNeRXu-vTSylTtoQ51CZq0zlu4"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/seahawks-rookie-rb-jadarian-price-reportedly-suffers-torn-acl-out-for-the-season-200700854.html",
-          "title": "Seahawks rookie RB Jadarian Price reportedly suffers torn ACL, out for the season",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj-SFBbicM-nbBPBf53fnG2TNrT-CPI9aOy6fNHkv8nV2bd2sQOIvy8Z4E0Ug"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/jadarian-price-cooper-kupp-downgrade-on-friday",
-          "title": "Jadarian Price, Cooper Kupp downgrade on Friday",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDv0X28d7DztRvHmUBvRj-5IVPHpKQZ-mnfpqAJjx786mpHEg6jVtcRlEdDG0"
-        }
-      ]
-    },
-    {
-      "query": "lehigh football",
+      "query": "nate frazier",
       "approx_searches": "1000+",
-      "published_at": "2026-12-05T20:00:00Z",
+      "published_at": "2026-12-05T20:20:00Z",
       "related_news_urls": [
-        "https://www.mcall.com/2026/12/05/matt-kerr-is-saying-goodbye-after-30-seasons-as-the-voice-of-lehigh-football/",
-        "https://cwibc.co.id/en/matt-kerr-lehigh-broadcast-career",
-        "https://www.sportsbettingdime.com/news/college-football/lehigh-stephen-f-austin-prediction-spread-fcs-second-round-picks/"
+        "https://sports.yahoo.com/college-football/articles/final-injury-report-texas-georgia-170000884.html",
+        "https://www.dawgnation.com/gameday/georgia-releases-final-update-nate-frazier-drew-bobo-ahead-sec-championship-game/SHYR4EHGKREPDFYWBIXLZTAZUY/",
+        "https://www.espn.com/college-football/story/_/id/50646053/georgia-rb-nate-frazier-try-practice-injured-ankle"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSdzAgJFveqpJTmPe4QOqgcvOXkM8IEdBjiq_AP0EKOCPPJREt4XkcrnBVr5A",
-      "image_credit": "The Morning Call",
-      "news": [
-        {
-          "url": "https://www.mcall.com/2026/12/05/matt-kerr-is-saying-goodbye-after-30-seasons-as-the-voice-of-lehigh-football/",
-          "title": "Matt Kerr is saying goodbye after 30 seasons as the voice of Lehigh football",
-          "publisher": "The Morning Call",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSdzAgJFveqpJTmPe4QOqgcvOXkM8IEdBjiq_AP0EKOCPPJREt4XkcrnBVr5A"
-        },
-        {
-          "url": "https://cwibc.co.id/en/matt-kerr-lehigh-broadcast-career",
-          "title": "Matt Kerr Ends 30-Year Run Calling Lehigh Football",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZazycNFqMBfFjp-jTKwkLcMBnsWuBDCq-KGjsoP12tdV7bKSLdCQ-JNGPPC8"
-        },
-        {
-          "url": "https://www.sportsbettingdime.com/news/college-football/lehigh-stephen-f-austin-prediction-spread-fcs-second-round-picks/",
-          "title": "Lehigh vs Stephen F. Austin Prediction, Spread & FCS Second-Round Picks",
-          "publisher": "Sports Betting Dime",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ49-4fXcrXdyLmIfjzeGTCC6nenLnH4B5SnWuiNf4ciDul9GtdZby7mDz7ios"
-        }
-      ]
-    },
-    {
-      "query": "boomer esiason",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T20:00:00Z",
-      "related_news_urls": [
-        "https://eyesonisles.com/boomer-esiason-reveals-wild-story-behind-matt-martin-s-trade-back-to-the-ny-islanders-01m9195s5rgk",
-        "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-micah-parsons-tom-brady-comparison/1985383/",
-        "https://sports.yahoo.com/nfl/articles/ex-cowboy-compares-49ers-qb-140005817.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSycPvP1--iSgMZ35UflBsLe6grT-VK0VfItR1zekS4kr02TbegXn8UK6ZbaZk",
-      "image_credit": "Eyes On Isles",
-      "news": [
-        {
-          "url": "https://eyesonisles.com/boomer-esiason-reveals-wild-story-behind-matt-martin-s-trade-back-to-the-ny-islanders-01m9195s5rgk",
-          "title": "Boomer Esiason reveals wild story behind Matt Martin's trade back to the NY Islanders",
-          "publisher": "Eyes On Isles",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSycPvP1--iSgMZ35UflBsLe6grT-VK0VfItR1zekS4kr02TbegXn8UK6ZbaZk"
-        },
-        {
-          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-micah-parsons-tom-brady-comparison/1985383/",
-          "title": "49ers QB Brock Purdy earns Tom Brady comparison from Packers star Micah Parsons",
-          "publisher": "NBC Sports Bay Area & California",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkjLyNzVcgm6-wHy3mmFQooR57YgmK4LINO23XM-UXzKNav7LP8wzk29qMSDQ"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/ex-cowboy-compares-49ers-qb-140005817.html",
-          "title": "Ex-Cowboy Compares 49ers QB Brock Purdy to Tom Brady",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7POgrjmBnsiYb31Axxlxq4Y_Yr4myt2ipt9N4-Oeu1jZldLpzDS7TL8qmLaw"
-        }
-      ]
-    },
-    {
-      "query": "carrie underwood pet cow ruby",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T20:00:00Z",
-      "related_news_urls": [
-        "https://www.eonline.com/news/1438637/carrie-underwood-adds-cow-to-her-family-farm-photo",
-        "https://www.yahoo.com/entertainment/celebrity/articles/carrie-underwood-welcomes-unexpected-family-194411131.html",
-        "https://949thebull.iheart.com/content/2026-12-04-carrie-underwood-shares-pics-of-early-christmas-gift-from-my-boys-something-ive-always-wanted/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVK7YE_1IxZusuO5NCJkFkRkfSzFLZTQNipFyMij49UV-ehKxxOfNQ3jD-MwM",
-      "image_credit": "E! News",
-      "news": [
-        {
-          "url": "https://www.eonline.com/news/1438637/carrie-underwood-adds-cow-to-her-family-farm-photo",
-          "title": "Carrie Underwood Introduces “Perfect” New Family Member",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVK7YE_1IxZusuO5NCJkFkRkfSzFLZTQNipFyMij49UV-ehKxxOfNQ3jD-MwM"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/carrie-underwood-welcomes-unexpected-family-194411131.html",
-          "title": "Carrie Underwood Welcomes Unexpected New Family Member After Receiving Early Christmas Surprise",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4h32EG8LOhlw5T0rQDxml82iVvVh8dSm5jKnKOHZrZxmShV34st0Ybm6kpnA"
-        },
-        {
-          "url": "https://949thebull.iheart.com/content/2026-12-04-carrie-underwood-shares-pics-of-early-christmas-gift-from-my-boys-something-ive-always-wanted/",
-          "title": "Carrie Underwood Shares Pics Of Early Christmas Gift From 'My Boys,' Something 'I’ve Always Wanted'",
-          "publisher": "94.9 The Bull",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSly7SU7U_cm5fXaottcgo1zieKHvM5lZdzjekh-I5P7yF7i1VAeSFakU491es"
-        }
-      ]
-    },
-    {
-      "query": "nfl mock draft",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T20:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7808831/2026/12/02/nfl-mock-draft-2027-titans-jets-jeremiah-smith/",
-        "https://sports.yahoo.com/nfl/articles/2027-nfl-draft-5-takeaways-193052402.html",
-        "https://bleacherreport.com/articles/25540915-br-nfl-scouting-depts-updated-2027-nfl-draft-big-board-after-latest-mock-projections"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvniXlJKG-WpGy_y_KBnKlLt83ZfrMz1EA39KKGBJ9xNBO_5eJcl3pi-ly1Ls",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7808831/2026/12/02/nfl-mock-draft-2027-titans-jets-jeremiah-smith/",
-          "title": "NFL mock draft 2027: Jeremiah Smith goes No. 1 to Titans; Jets take CJ Carr - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvniXlJKG-WpGy_y_KBnKlLt83ZfrMz1EA39KKGBJ9xNBO_5eJcl3pi-ly1Ls"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/2027-nfl-draft-5-takeaways-193052402.html",
-          "title": "2027 NFL Draft: 5 takeaways from the new PFF mock draft",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbdprGtQSU05JvUOz8nHOhuXi2T65Q6cTKyRHv9ICqvyjBIefaoNAM9g2B2qw"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25540915-br-nfl-scouting-depts-updated-2027-nfl-draft-big-board-after-latest-mock-projections",
-          "title": "B/R NFL Scouting Dept.'s Updated 2027 NFL Draft Big Board After Latest Mock Projections",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWMxgUeBFxSP8bXV1SUPbIqPfbARNGwKHgzoccwBmSCopfn2piXU1RRvNUwr4"
-        }
-      ]
-    },
-    {
-      "query": "mónaco - angers",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T20:00:00Z",
-      "related_news_urls": [
-        "https://www.lequipe.fr/Football/Actualites/Un-aller-retour-pour-rien-a-saint-nazaire-l-avant-match-d-angers-contrarie-en-amont-de-la-rencontre-a-monaco/1748629",
-        "https://asm-supporters.fr/actualites/67946-asm-sco-le-groupe-monegasque-4",
-        "https://www.vietnam.vn/fr/nhan-dinh-monaco-vs-angers-diem-nong-cuoc-dua-top-dau"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-WWG6IoNc3aitiHhdpadKxQtJJHu9r5ZjgEB91VZbO478jJYpzeKDI6etTL8",
-      "image_credit": "L'Équipe",
-      "news": [
-        {
-          "url": "https://www.lequipe.fr/Football/Actualites/Un-aller-retour-pour-rien-a-saint-nazaire-l-avant-match-d-angers-contrarie-en-amont-de-la-rencontre-a-monaco/1748629",
-          "title": "Un aller-retour pour rien à Saint-Nazaire : l'avant-match d'Angers contrarié en amont de la rencontre à Monaco",
-          "publisher": "L'Équipe",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-WWG6IoNc3aitiHhdpadKxQtJJHu9r5ZjgEB91VZbO478jJYpzeKDI6etTL8"
-        },
-        {
-          "url": "https://asm-supporters.fr/actualites/67946-asm-sco-le-groupe-monegasque-4",
-          "title": "ASM – SCO : le groupe monégasque",
-          "publisher": "ASM Supporters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxxpU7TPdMLdoY5YbpAATk-MJd0Yx9UC-zUSsuYBFl_Oksgme5RDoOF4sCwQg"
-        },
-        {
-          "url": "https://www.vietnam.vn/fr/nhan-dinh-monaco-vs-angers-diem-nong-cuoc-dua-top-dau",
-          "title": "Monaco - Angers : Pronostic : Un duel au sommet",
-          "publisher": "Vietnam.vn",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQggjKhXiW9IY1Wr6mIPqDqYwAl0Nc1_JqNiPo701gorMckBUTf_r4LUJGMIi0"
-        }
-      ]
-    },
-    {
-      "query": "napoli fc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T19:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/manna-napoli-long-way-off-192200212.html",
-        "https://bsinews.id/en/manna-napoli-results-lang-backing",
-        "https://www.bbc.com/sport/football/live/c6qx5315z211t"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ0LWynaBgNHicnOSniXVOV60Gps6csY0Yaa2-iSRHybiD7O8VaIAW_VfZ8WI",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkIUiJX6ZXzNV0XUrevRvy_EMxMUvoX-f-djZe7j3QFrYFHTIuLNpZTI7Gjf4",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/soccer/articles/manna-napoli-long-way-off-192200212.html",
-          "title": "Manna: ‘Napoli a long way off positions we want, Lang must concentrate’",
+          "url": "https://sports.yahoo.com/college-football/articles/final-injury-report-texas-georgia-170000884.html",
+          "title": "Final Injury Report for Texas-Georgia SEC Championship: Will Nate Frazier, Zina Umeozulu Play?",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ0LWynaBgNHicnOSniXVOV60Gps6csY0Yaa2-iSRHybiD7O8VaIAW_VfZ8WI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkIUiJX6ZXzNV0XUrevRvy_EMxMUvoX-f-djZe7j3QFrYFHTIuLNpZTI7Gjf4"
         },
         {
-          "url": "https://bsinews.id/en/manna-napoli-results-lang-backing",
-          "title": "Manna Demands Napoli Improve Results as Lang Gets Backing",
-          "publisher": "bsinews.id",
+          "url": "https://www.dawgnation.com/gameday/georgia-releases-final-update-nate-frazier-drew-bobo-ahead-sec-championship-game/SHYR4EHGKREPDFYWBIXLZTAZUY/",
+          "title": "Georgia releases final update on Nate Frazier, Drew Bobo ahead of SEC championship game",
+          "publisher": "DawgNation",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzQKXE4SdPaManbzJPnLwdXtp1ggQnfDOMkRSeJBcvr3cr2RQyawjgTVuVcx8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmkvogMRwMH8RRvKBMJR8HFCvCbQmeH4D0qayJRwGizU3uYzNauYJFethWtDg"
         },
         {
-          "url": "https://www.bbc.com/sport/football/live/c6qx5315z211t",
-          "title": "Napoli vs Lecce: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://www.espn.com/college-football/story/_/id/50646053/georgia-rb-nate-frazier-try-practice-injured-ankle",
+          "title": "Georgia RB Nate Frazier to try to practice on injured ankle",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGHvP9Rpf_xBi6fw3CfnDyb8UdVr0xgqITrFFKkDpD8GscKrH0YUqi2rmEIGQ"
         }
       ]
     },
     {
-      "query": "jesse eisenberg movies",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T19:50:00Z",
+      "query": "cfb games today",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-05T20:20:00Z",
       "related_news_urls": [
-        "https://www.interviewmagazine.com/film/jesse-eisenberg-emma-stone-julianne-moore-the-debut",
-        "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
-        "https://www.nytimes.com/video/podcasts/100000011323778/jesse-eisenberg-jewish-identity.html"
+        "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
+        "https://www.cbssports.com/college-football/news/draftkings-promo-code-get-150-bonus-for-georgia-texas-indiana-ucla-college-football-championship-week/",
+        "https://sports.yahoo.com/college-football/betting/article/college-football-championship-weekend-picks-odds-best-bets-for-texas-georgia-and-other-title-games-140206538.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7RKdFOrAJamAulA_AEfuWmL2QL23PnCX3j9X0jHhiPHJxGS8zkBqbTOsQs58",
-      "image_credit": "Interview Magazine",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV6wIBXiCr--LqvsLDhRM84YE4e8LtOWG5hgJdTnCYfTWy7ZLwO7R6xX9jpW4",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.interviewmagazine.com/film/jesse-eisenberg-emma-stone-julianne-moore-the-debut",
-          "title": "Jesse Eisenberg Shows Emma Stone Exactly How His Mind Works",
-          "publisher": "Interview Magazine",
+          "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
+          "title": "Connelly: Breaking down all 10 conference championship games",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7RKdFOrAJamAulA_AEfuWmL2QL23PnCX3j9X0jHhiPHJxGS8zkBqbTOsQs58"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV6wIBXiCr--LqvsLDhRM84YE4e8LtOWG5hgJdTnCYfTWy7ZLwO7R6xX9jpW4"
         },
         {
-          "url": "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
-          "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.",
-          "publisher": "The New York Times",
+          "url": "https://www.cbssports.com/college-football/news/draftkings-promo-code-get-150-bonus-for-georgia-texas-indiana-ucla-college-football-championship-week/",
+          "title": "DraftKings promo code: Get $150 bonus for Georgia-Texas, Indiana-UCLA, college football Championship Week",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7EF5YF93GZ029zyg_wUNHD2u3LWVNFdCjvPIXV2Z2xBWm3ahm7edLE_Q_r9k"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo-YPFNHGQseJHnY87tW9lQDSEOXXkt022b641fOm6xmemI5kmT0oiodLho_U"
         },
         {
-          "url": "https://www.nytimes.com/video/podcasts/100000011323778/jesse-eisenberg-jewish-identity.html",
-          "title": "Video: Jesse Eisenberg’s Complicated Feelings About His Jewish Identity",
-          "publisher": "The New York Times",
+          "url": "https://sports.yahoo.com/college-football/betting/article/college-football-championship-weekend-picks-odds-best-bets-for-texas-georgia-and-other-title-games-140206538.html",
+          "title": "College football championship weekend picks, odds: Best bets for Texas-Georgia and other title games",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4QUZvAgvjrNQReyUPQu0Liubeva8eaSWkY0p_guEUTIFbs_OxBgOq0CRrgv4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiB9QPXbswf4UXXpo-VoD-f9_UZQhKBLfvH8iRUNGuVgJiN9_JoxDMvYZ9XlE"
         }
       ]
     }
