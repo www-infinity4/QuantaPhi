@@ -2,7 +2,7 @@ const ACCOUNT='392a60022046dd9f6d11b1d4b511a2ad';
 const MODELS=new Set(['@cf/openai/gpt-oss-20b','@cf/openai/gpt-oss-120b']);
 const ORIGINS=new Set(['https://quantaphi.org','https://www.quantaphi.org','https://www-infinity4.github.io']);
 export async function selectOwnerInference(request,env,send=fetch){
- if(request.method!=='POST'||new URL(request.url).pathname!=='/v1/assist'||!ORIGINS.has(request.headers.get('Origin'))||!env.WATSON_OWNER_AI_TOKEN||!env.BRAIN)return env;
+ if(request.method!=='POST'||!['/v1/assist','/v1/intent'].includes(new URL(request.url).pathname)||!ORIGINS.has(request.headers.get('Origin'))||!env.WATSON_OWNER_AI_TOKEN||!env.BRAIN)return env;
  const auth=request.headers.get('Authorization')||'';
  if(!/^Bearer .{1,256}$/.test(auth))return env;
  try{

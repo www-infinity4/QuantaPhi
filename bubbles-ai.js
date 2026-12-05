@@ -2909,7 +2909,11 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
    const {module,workspace}=await chatCardWorkspace();
    const catalog=module.cards.map(c=>({id:c.id,title:c.title,aliases:c.aliases||[]}));
    const response=await bubblesFetch(AI.replace('/v1/assist','/v1/intent'),{
-    method:'POST',headers:{'Content-Type':'application/json'},
+    method:'POST',headers:{
+     'Content-Type':'application/json',
+     ...(!embedded&&ownerReady&&ownerHeaders?.Authorization
+      ?{Authorization:ownerHeaders.Authorization}:{})
+    },
     body:JSON.stringify({request:spoken,cards:catalog,activeCard:workspace.active?.card?.id||''})
    },11000);
    const plan=response.ok?await response.json():null;
@@ -3452,7 +3456,11 @@ async function sendMessage(text,fromVoice=false,androidScreenEvidence=''){
  if(neuralWorkCandidate){
   try{
    const typedPlan=await bubblesFetch(AI.replace('/v1/assist','/v1/intent'),{
-    method:'POST',headers:{'Content-Type':'application/json'},
+    method:'POST',headers:{
+     'Content-Type':'application/json',
+     ...(!embedded&&ownerReady&&ownerHeaders?.Authorization
+      ?{Authorization:ownerHeaders.Authorization}:{})
+    },
     body:JSON.stringify({mode:'owner_work',request})
    },12000);
    const planned=await typedPlan.json();

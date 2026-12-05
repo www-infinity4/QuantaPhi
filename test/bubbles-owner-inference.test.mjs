@@ -76,3 +76,22 @@ test('legacy Brain rejects invalid owner proof',async()=>{
   ),e);
  }
 });
+
+test('owner intent uses isolated Watson inference',async()=>{
+ const request=new Request(
+  'https://example.com/v1/intent',
+  {method:'POST',headers:{
+   Origin:'https://quantaphi.org',
+   Authorization:'Bearer owner-test'
+  }}
+ );
+ const selected=await selectOwnerInference(
+  request,make(),
+  async()=>Response.json({
+   success:true,result:{response:'READY'}
+  })
+ );
+ assert.equal((await selected.AI.run(
+  '@cf/openai/gpt-oss-120b',{}
+ )).response,'READY');
+});
