@@ -227,5 +227,21 @@ class SettlementReleaseTests(unittest.TestCase):
         self.assertIn("SETTLEMENT_ACTION: ${{ github.event_name == 'workflow_dispatch' && inputs.action == 'SETTLEMENT_ACTIVATE' && 'ACTIVATE' || 'PREFLIGHT' }}",workflow)
         self.assertIn("github.event_name == 'push' ||",workflow)
 
+
+    def test_health_identifies_release_client(self):
+        from unittest.mock import MagicMock
+        response=MagicMock()
+        response.status=200
+        response.read.return_value=b'{"ok":true,"service":"bubbles-tools"}'
+        with patch("urllib.request.build_opener") as opener:
+            opened=opener.return_value.open
+            opened.return_value.__enter__.return_value=response
+            release.health("bubbles-tools")
+            request=opened.call_args.args[0]
+            self.assertEqual(
+                request.get_header("User-agent"),
+                "QuantaPhi-Bubbles-Release-Smoke/1.0"
+            )
+
 if __name__=="__main__":
     unittest.main()
