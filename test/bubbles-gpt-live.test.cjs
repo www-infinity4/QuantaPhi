@@ -67,6 +67,54 @@ test('UI never stores owner token or promises free ChatGPT Live audio',()=>{
  assert.doesNotMatch(frontend.split('\n').filter(line=>!line.trim().startsWith('//')).join('\n'),/localStorage|sessionStorage/);
  assert.match(frontend,/secret\.value=""/);
 });
+
+test('wallet-derived Brain owner session can start Live only after independent Brain verification',async()=>{
+ const app=await load();
+ const previous=globalThis.fetch;
+ const bearer='rb_'+'a'.repeat(64);
+ let approved=0,provider=0;
+ const env={OPENAI_API_KEY:'NOT_A_REAL_KEY',BRAIN:{fetch:async(url,options)=>{
+   approved++;assert.equal(url,'https://brain.internal/health');
+   assert.equal(options.headers.Authorization,'Bearer '+bearer);
+   return new Response('owner verified',{status:200});
+ }}};
+ globalThis.fetch=async(url,options)=>{
+   provider++;assert.equal(url,'https://api.openai.com/v1/live/sessions');
+   assert.equal(options.headers.Authorization,'Bearer NOT_A_REAL_KEY');
+   return new Response(JSON.stringify({session:{id:'wallet_live_test'},
+    transport:{type:'webrtc',sdp:'v=0\\nanswer'}}),{status:201});
+ };
+ try{
+   const res=await app.fetch(request(undefined,bearer),env);
+   assert.equal(res.status,201);
+   assert.equal(approved,1);assert.equal(provider,1);
+   const json=await res.json();
+   assert.equal(json.session.id,'wallet_live_test');
+   assert.ok(!JSON.stringify(json).includes(bearer));
+ }finally{globalThis.fetch=previous}
+});
+test('wallet device token, rejected Brain proof and absent provider key never start paid sessions',async()=>{
+ const app=await load();
+ let brainReads=0,provider=0;
+ const previous=globalThis.fetch;
+ globalThis.fetch=async()=>{provider++;throw Error('provider must not be called')};
+ try{
+   const env={OPENAI_API_KEY:'NOT_A_REAL_KEY',BRAIN:{fetch:async()=>{brainReads++;return new Response('',{status:404})}}};
+   assert.equal((await app.fetch(request(undefined,'sq_'+'a'.repeat(40)),env)).status,401);
+   assert.equal((await app.fetch(request(undefined,'sq_'+'a'.repeat(40)),{...env,BUBBLES_LIVE_OWNER_TOKEN:'sq_'+'a'.repeat(40)})).status,401);
+   assert.equal(brainReads,0);
+   assert.equal((await app.fetch(request(undefined,'rb_'+'a'.repeat(64)),env)).status,401);
+   assert.equal(brainReads,1);
+   assert.equal((await app.fetch(request(undefined,'rb_'+'a'.repeat(64)),{BRAIN:env.BRAIN})).status,503);
+   assert.equal(provider,0);
+ }finally{globalThis.fetch=previous}
+});
+test('wallet source is never copied to GPT Live broker or browser storage',()=>{
+ assert.match(frontend,/QuantaBrainOwner\?\.ready/);
+ assert.match(frontend,/^.*Authorization.*/m);
+ assert.doesNotMatch(frontend,/resolveDeviceToken|InfinityCloudWallet|sq_[A-Za-z0-9_-]/);
+ assert.match(source,/r\[bd\]_/);
+});
 test('readiness is browser-readable only for trusted origin and rejects short owner secrets',async()=>{
  const app=await load();
  const health=origin=>new Request('https://bubbles-live.example/health',{headers:{Origin:origin}});
@@ -77,6 +125,10 @@ test('readiness is browser-readable only for trusted origin and rejects short ow
  assert.equal((await bad.json()).configured,false);
  const foreign=await app.fetch(health('https://evil.example'),configured);
  assert.equal(foreign.headers.get('Access-Control-Allow-Origin'),null);
+ const brain=await app.fetch(health('https://quantaphi.org'),{OPENAI_API_KEY:'NOT_A_REAL_KEY',BRAIN:{fetch(){}}});
+ assert.equal((await brain.json()).configured,true);
+ const invalid=await app.fetch(health('https://quantaphi.org'),{OPENAI_API_KEY:'NOT_A_REAL_KEY',BRAIN:{fetch:true}});
+ assert.equal((await invalid.json()).configured,false);
 });
 test('unconfigured gateway never opens microphone and cancellation cannot revive startup',async()=>{
  const vm=require('node:vm');
@@ -99,4 +151,23 @@ test('unconfigured gateway never opens microphone and cancellation cannot revive
   if(!cancel)assert.match(node('liveStatus').textContent,/not configured/);
  }
  await scenario(false);await scenario(true);await scenario(true,true);
+});
+test('cancelling or rejecting pending Brain verification cannot start Live',async()=>{
+ const vm=require('node:vm');
+ for(const cancel of [true,false]){
+  const nodes=new Map();
+  function node(id){if(!nodes.has(id))nodes.set(id,{value:'',handlers:{},addEventListener(k,fn){this.handlers[k]=fn},setAttribute(){},after(){}});return nodes.get(id)}
+  let resolveOwner,rejectOwner,requests=0;
+  const ready=new Promise((resolve,reject)=>{resolveOwner=resolve;rejectOwner=reject});
+  const context={document:{getElementById:node,createElement:()=>node('mute')},
+   window:{addEventListener(){},QuantaBrainOwner:{ready}},URL,AbortController,AbortSignal,setTimeout,clearTimeout,
+   fetch(){requests++;throw Error('must not fetch')},navigator:{},RTCPeerConnection:class{constructor(){throw Error('must not capture')}}};
+  vm.runInNewContext(frontend,context);
+  const pending=node('liveStart').handlers.click();
+  if(cancel){node('liveStop').handlers.click();resolveOwner({Authorization:'Bearer '+'rb_'+'a'.repeat(64)})}
+  else rejectOwner(Error('verification unavailable'));
+  await pending;
+  assert.equal(requests,0);
+  assert.equal(node('liveStart').disabled,false);
+ }
 });

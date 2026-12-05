@@ -87,13 +87,26 @@ function iceReady(peer){
 }
 start.addEventListener("click",async()=>{
  if(pc||requestController)return;
- const credential=secret.value.trim();
- if(credential.length<32){show("Owner authorization must be configured on the gateway.");return;}
  const generation=++attempt;
  requestController=new AbortController();
  const signal=requestController.signal;
  start.disabled=true;stop.disabled=false;cancel.disabled=false;show("Checking live voice connection…");
  try{
+ // The StarQuest wallet is converted to a short-lived owner session by the
+ // existing Brain bridge. Never send the raw sq_ wallet device credential.
+ const manual=secret.value.trim();
+ let authorization=manual.length>=32&&!manual.startsWith("sq_")?"Bearer "+manual:"";
+ if(!authorization&&window.QuantaBrainOwner?.ready){
+   let timeout;
+   try{
+     const verified=await Promise.race([window.QuantaBrainOwner.ready,
+       new Promise(resolve=>{timeout=setTimeout(()=>resolve(null),8000);})]);
+     const candidate=verified?.Authorization||"";
+     if(/^Bearer r[bd]_[a-f0-9]{64}$/.test(candidate))authorization=candidate;
+   }finally{clearTimeout(timeout)}
+ }
+ if(generation!==attempt)return;
+ if(!authorization)throw Error("Verify your StarQuest wallet in Robot Brain first, or use a separate owner authorization. No paid call started.");
    const health=await fetch(new URL('/health',gateway),{
      signal:AbortSignal.any([signal,AbortSignal.timeout(10000)]),cache:'no-store'
    });
@@ -136,7 +149,7 @@ start.addEventListener("click",async()=>{
    if(generation!==attempt)return;
    show("Establishing genuine GPT-Live session…");
    const response=await fetch(gateway,{
-     signal:AbortSignal.any([signal,AbortSignal.timeout(25000)]),method:"POST",headers:{"Content-Type":"application/json","Authorization":"Bearer "+credential},
+     signal:AbortSignal.any([signal,AbortSignal.timeout(25000)]),method:"POST",headers:{"Content-Type":"application/json","Authorization":authorization},
      body:JSON.stringify({sdp:pc.localDescription.sdp})
    });
    // Never store or log the secret, not even in localStorage.
