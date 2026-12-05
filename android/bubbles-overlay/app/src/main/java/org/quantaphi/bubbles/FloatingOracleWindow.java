@@ -76,9 +76,15 @@ final class FloatingOracleWindow {
     private static final class QueuedMessage {
         final String text;
         final String evidence;
+        final boolean screenEvidence;
+        final long consentGeneration;
         final String id = java.util.UUID.randomUUID().toString();
         QueuedMessage(String text) { this(text, ""); }
-        QueuedMessage(String text, String evidence) { this.text = text; this.evidence = evidence; }
+        QueuedMessage(String text, String evidence) { this(text, evidence, false); }
+        QueuedMessage(String text, String evidence, boolean screenEvidence) {
+            this.text = text; this.evidence = evidence; this.screenEvidence = screenEvidence;
+            this.consentGeneration = BrainLearningService.consentGeneration();
+        }
     }
     private int loadGeneration = 0;
     // Bound automatic recovery if Android kills the WebView renderer.
@@ -703,6 +709,7 @@ final class FloatingOracleWindow {
     }
 
     private void deliverQueuedSpeech() {
+        discardRevokedScreenEvidence(pendingSpeech);
         if (!websiteReady || website == null || pendingSpeech.isEmpty() || dispatchInFlight) return;
         final QueuedMessage item = pendingSpeech.peekFirst();
         final String spoken = item.text;
@@ -732,18 +739,23 @@ final class FloatingOracleWindow {
         return true;
     }
     boolean sendScreenEvidence(String question, String observation, boolean typed) {
-        if (root == null || question == null || question.trim().isEmpty()) return false;
+        if (root == null || question == null || question.trim().isEmpty() || !BrainLearningService.isConnected()) return false;
         java.util.ArrayDeque<QueuedMessage> queue = typed ? pendingTyped : pendingSpeech;
         if (queue.size() >= 24) return false;
         String evidence = observation == null || observation.trim().isEmpty()
             ? "Android returned no readable screen text." : observation;
         queue.addLast(new QueuedMessage(question.substring(0, Math.min(1800, question.length())),
-            evidence.substring(0, Math.min(ScreenAwareness.MAX_OBSERVATION, evidence.length()))));
+            evidence.substring(0, Math.min(ScreenAwareness.MAX_OBSERVATION, evidence.length())), true));
         if (typed) deliverQueuedText(); else deliverQueuedSpeech();
         return true;
     }
 
+    private void discardRevokedScreenEvidence(java.util.ArrayDeque<QueuedMessage> queue) {
+        queue.removeIf(item -> item.screenEvidence && !BrainLearningService.consentStillValid(item.consentGeneration));
+    }
+
     private void deliverQueuedText() {
+        discardRevokedScreenEvidence(pendingTyped);
         if (!websiteReady || website == null || pendingTyped.isEmpty() || typedDispatchInFlight) return;
         final QueuedMessage item = pendingTyped.peekFirst();
         final String message = item.text;
