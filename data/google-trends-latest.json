@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T11:31:02.716007Z",
+  "checked_at": "2026-12-05T12:01:27.473272Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "national weather service",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T11:10:00Z",
+      "query": "snow storm weather forecast colorado",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-05T11:40:00Z",
       "related_news_urls": [
-        "https://ktar.com/arizona-weather-news/weather-officials-confirm-ef-0-tornado-peoria",
-        "https://www.12news.com/article/weather/extreme-weather/thats-not-something-you-expect-in-arizona-tornado-leaves-peoria-west-valley-residents-shaken/75-43fe89b6-8a4b-4014-a5b9-3d446fcd7e09",
-        "https://www.azfamily.com/2026/12/03/small-tornado-briefly-touched-down-peoria-during-storm-nws-says/"
+        "https://www.foxweather.com/weather-news/coast-to-coast-storm-west-snow-storms-flooding-forecast",
+        "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-days-for-another-weekend-snowstorm/",
+        "https://www.fox21news.com/weather/weekend-snowstorm-expected-in-southern-colorado/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdDH8ruBcUvDq8s4YVwM6Tt63LTdxd_bnABWESFm5zGBryJy7YLMhTfuizTU0",
-      "image_credit": "KTAR News 92.3 FM",
-      "news": [
-        {
-          "url": "https://ktar.com/arizona-weather-news/weather-officials-confirm-ef-0-tornado-peoria",
-          "title": "EF-0 tornado confirmed to have touched down in Peoria, damaging roofs and uprooting trees",
-          "publisher": "KTAR News 92.3 FM",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdDH8ruBcUvDq8s4YVwM6Tt63LTdxd_bnABWESFm5zGBryJy7YLMhTfuizTU0"
-        },
-        {
-          "url": "https://www.12news.com/article/weather/extreme-weather/thats-not-something-you-expect-in-arizona-tornado-leaves-peoria-west-valley-residents-shaken/75-43fe89b6-8a4b-4014-a5b9-3d446fcd7e09",
-          "title": "‘That's not something you expect in Arizona’: Tornado leaves Peoria residents shaken",
-          "publisher": "12News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZE5mzj7776D2g391IzILUNCrwFf05tgysKSe4SIBstX4Y3a3igKSYgJxPCuc"
-        },
-        {
-          "url": "https://www.azfamily.com/2026/12/03/small-tornado-briefly-touched-down-peoria-during-storm-nws-says/",
-          "title": "Small tornado briefly touched down in Peoria during storm, NWS says",
-          "publisher": "AZ Family",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMxQEk7GR7mof9Yjvw2zW-vYSU2ogXmbbq7rqnJ443Za0w55lk81O2R1KVVWg"
-        }
-      ]
-    },
-    {
-      "query": "radar",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T11:10:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/deadly-cross-country-storm-severe-rain-flood-east",
-        "https://www.wkrg.com/top-stories/tornado-touches-down-in-baldwin-county/",
-        "https://www.fox10tv.com/2026/12/04/baldwin-emc-crews-face-extensive-repairs-after-storm-damage/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkl31MNFGDgGzybNHUQnOcomUhNxel9I9ZmaYlo3MjtyfowTzBxLL3YN0WaZg",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6uqr8zLvAfNr7hYDYn3mklUCWOodGqclQsalViZFt2TXgRwuVZWjbcE1ofSk",
       "image_credit": "FOX Weather",
       "news": [
         {
-          "url": "https://www.foxweather.com/weather-news/deadly-cross-country-storm-severe-rain-flood-east",
-          "title": "Deadly cross-country storms charge east after bringing radar confirmed tornadoes to Alabama, Mississippi",
+          "url": "https://www.foxweather.com/weather-news/coast-to-coast-storm-west-snow-storms-flooding-forecast",
+          "title": "Super El Niño-fueled cross-country storm dumps needed snow across Western mountains before eyeing eastern US",
           "publisher": "FOX Weather",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkl31MNFGDgGzybNHUQnOcomUhNxel9I9ZmaYlo3MjtyfowTzBxLL3YN0WaZg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6uqr8zLvAfNr7hYDYn3mklUCWOodGqclQsalViZFt2TXgRwuVZWjbcE1ofSk"
         },
         {
-          "url": "https://www.wkrg.com/top-stories/tornado-touches-down-in-baldwin-county/",
-          "title": "Tornado Touches Down in Baldwin County",
-          "publisher": "WKRG",
+          "url": "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-days-for-another-weekend-snowstorm/",
+          "title": "Denver weather: Pinpoint Weather Alert Days for another weekend snowstorm",
+          "publisher": "KDVR",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHEaDp698qbF-3_YAYYiKWhLoFwWMMw9zU9qqOogOJkh3gZKB8DObt-fOZQqA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY"
         },
         {
-          "url": "https://www.fox10tv.com/2026/12/04/baldwin-emc-crews-face-extensive-repairs-after-storm-damage/",
-          "title": "Baldwin EMC reports 16 broken poles, no timeline for full restoration",
-          "publisher": "Fox 10 News",
+          "url": "https://www.fox21news.com/weather/weekend-snowstorm-expected-in-southern-colorado/",
+          "title": "Weekend snowstorm expected in Southern Colorado",
+          "publisher": "FOX21 News Colorado",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQsrSvkP-w6SimeUPlzAfEZ2C6hbB91T9uuuKWrFd0X7mbw8nERwy3d5TwrXI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfRnYWxbVW8yqm9-Gftry_0DVVRugPv_T3iUZgFNtyyCKuO-lWW02vntmAURw"
         }
       ]
     },
     {
-      "query": "tornado warning near me",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T11:00:00Z",
+      "query": "태진아",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T11:40:00Z",
       "related_news_urls": [
-        "https://www.wapt.com/article/severe-threat-decreases-through-the-morning/74611011",
-        "https://www.wlbt.com/2026/12/04/first-alert-forecast-few-storms-linger-today-another-round-arrives-later-this-weekend/",
-        "https://www.breezynews.com/local/storms-possible-locally-today-and-again-sunday/"
+        "https://www.chosun.com/entertainments/broadcast/2026/12/03/MRRGIZLFGAYTCMLDMU2WMZBUGU/",
+        "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490193.html",
+        "https://www.theonetv.kr/news/articleView.html?idxno=256659"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt8WFkwHgUeSHnNVcVoS8WOaVCTPFo0r021yLpeNeyh0VML-VQFcYwDRC0ZkM",
-      "image_credit": "WAPT",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm1iA8cCy_7pB8BcbWfR1a7_o-xJ6g2LUwSiYeSjAOw5gEYz6o5JBYw46aEo4",
+      "image_credit": "조선일보",
       "news": [
         {
-          "url": "https://www.wapt.com/article/severe-threat-decreases-through-the-morning/74611011",
-          "title": "Severe threat decreases through the morning",
-          "publisher": "WAPT",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/03/MRRGIZLFGAYTCMLDMU2WMZBUGU/",
+          "title": "故최불암 영면 36일 됐는데..박근형·백일섭 사망 가짜뉴스, 도 넘었다 [Oh!쎈 이슈]",
+          "publisher": "조선일보",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRt8WFkwHgUeSHnNVcVoS8WOaVCTPFo0r021yLpeNeyh0VML-VQFcYwDRC0ZkM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm1iA8cCy_7pB8BcbWfR1a7_o-xJ6g2LUwSiYeSjAOw5gEYz6o5JBYw46aEo4"
         },
         {
-          "url": "https://www.wlbt.com/2026/12/04/first-alert-forecast-few-storms-linger-today-another-round-arrives-later-this-weekend/",
-          "title": "First Alert Forecast: A few storms linger today, but another round arrives later this weekend",
-          "publisher": "WLBT",
+          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/04/2026120490193.html",
+          "title": "\"가수 태진아 사망, 향년 73세\"…유튜브 추천영상에 무슨 일이",
+          "publisher": "TV조선뉴스",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShQGx0ObKVoS-B9W3uylYGV0GgDRAuuy1fwLsyTQ_xAFsV1VEOqo0bYJFWCuI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpJ6Ze5xN6plvQiIhEO4mZwwU2j-mOqiXGjTto6j5LdJIOzXpPj4wcYqp7-ek"
         },
         {
-          "url": "https://www.breezynews.com/local/storms-possible-locally-today-and-again-sunday/",
-          "title": "Storms Locally Today and Again Sunday",
-          "publisher": "BreezyNews.com - Kosciusko News 24/7",
+          "url": "https://www.theonetv.kr/news/articleView.html?idxno=256659",
+          "title": "연예인 허위 부고 33만 조회…‘슬로파간다’의 피해 현실",
+          "publisher": "OBC 뉴스",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwQyK1zlWVeVj3GAQGMLFhOV5MxGsKJ9QDeP1S4SgnemcIGPaPy5yTo5X8Qo4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJzbIy-uE8ri_TLezLltPM9HHRSp--13A68Gqsrm3gYcF1JQJyliLwXw8bpxg"
         }
       ]
     },
     {
-      "query": "tornado tracker",
+      "query": "estonia",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T11:40:00Z",
+      "related_news_urls": [
+        "https://www.cfr.org/articles/why-estonia-closed-its-border-with-russia-and-what-it-means-for-natos-eastern-flank",
+        "https://www.bloomberg.com/news/articles/2026-12-04/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time",
+        "https://www.rferl.org/a/russia-covert-war-estonia-nato-europe/33913067.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTms6FkFC2pVYJSVdqBfIEc_QvgGgf7tfHG4mT8VktfML8u2EyGLhDovhMHJPs",
+      "image_credit": "Council on Foreign Relations",
+      "news": [
+        {
+          "url": "https://www.cfr.org/articles/why-estonia-closed-its-border-with-russia-and-what-it-means-for-natos-eastern-flank",
+          "title": "Estonia Closed Its Border With Russia. Here’s What It Means for NATO.",
+          "publisher": "Council on Foreign Relations",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTms6FkFC2pVYJSVdqBfIEc_QvgGgf7tfHG4mT8VktfML8u2EyGLhDovhMHJPs"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time",
+          "title": "Estonia Warns Russia Risks Losing Baltic Sea Access in War Time",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpUbERaxQRtrZEK3I2AdMVPuLpy6MxAYDbOCD2iU-fVNzyEjyVu8W-anfNxYM"
+        },
+        {
+          "url": "https://www.rferl.org/a/russia-covert-war-estonia-nato-europe/33913067.html",
+          "title": "Russia Is Waging 'Covert War' Against the West, Top Estonian Lawmakers Tell RFE/RL",
+          "publisher": "Radio Free Europe/Radio Liberty",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyRiNXj_59HxtE2fQ_odKjugWGLdsw1gCOHZkQ0YrIypcFldSu-IWLjlqEQDo"
+        }
+      ]
+    },
+    {
+      "query": "va lottery",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T11:40:00Z",
+      "related_news_urls": [
+        "https://midmichigannow.com/news/local/lottery-warning-michiganders-to-be-wary-of-scams",
+        "https://www.wsls.com/news/2026/12/04/virginia-lottery-warns-people-to-watch-out-for-fake-lottery-prize-scams/",
+        "https://www.yahoo.com/news/articles/look-mega-millions-sweepstakes-scam-015519077.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGIuHuAWS-uXWPuoi5bjGatWDsKy27QGF1pYblYITJ1sueSB9aVhPtZtSe9cs",
+      "image_credit": "WSMH",
+      "news": [
+        {
+          "url": "https://midmichigannow.com/news/local/lottery-warning-michiganders-to-be-wary-of-scams",
+          "title": "Lottery warning Michiganders to be wary of scams",
+          "publisher": "WSMH",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGIuHuAWS-uXWPuoi5bjGatWDsKy27QGF1pYblYITJ1sueSB9aVhPtZtSe9cs"
+        },
+        {
+          "url": "https://www.wsls.com/news/2026/12/04/virginia-lottery-warns-people-to-watch-out-for-fake-lottery-prize-scams/",
+          "title": "Virginia Lottery warns people to watch out for fake lottery prize scams",
+          "publisher": "WSLS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIyjCgexZE042BArieK7yT8ryc-hRnY2GSyr4n2SCBrqeQtdzLiziZyk1F8U4"
+        },
+        {
+          "url": "https://www.yahoo.com/news/articles/look-mega-millions-sweepstakes-scam-015519077.html",
+          "title": "Look out for this ‘Mega Millions sweepstakes’ scam, Ohio Lottery warns",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWUY6YXiLBifmb-De7yuIm8BDIlHZd-ruJF-YcQUqVLnp6VIxptAQHC9S-Dx0"
+        }
+      ]
+    },
+    {
+      "query": "dc weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T11:40:00Z",
+      "related_news_urls": [
+        "https://www.fox5dc.com/weather/dc-weather-mostly-cloudy-friday-late-day-showers-ahead-weekend-warmup",
+        "https://wjla.com/weather/7weather-blog/a-december-day-that-feels-more-like-spring-dc-weekend-weather-saturday-warmth-lower-70s-above-average-sunday-clouds-rain-forecast",
+        "https://www.capitalweather.com/live/?live_target=dc-could-hit-70-twice-in-the-next-three-days-wheres-winter/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBlQVVoKTib_-EXQIa3JEFN7AOaF-x1gTZ-L8T2jERmhBLG7rdcrYo_rNOaqY",
+      "image_credit": "FOX 5 DC",
+      "news": [
+        {
+          "url": "https://www.fox5dc.com/weather/dc-weather-mostly-cloudy-friday-late-day-showers-ahead-weekend-warmup",
+          "title": "DC weather: Mostly cloudy Friday with late-day showers ahead of weekend warmup",
+          "publisher": "FOX 5 DC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBlQVVoKTib_-EXQIa3JEFN7AOaF-x1gTZ-L8T2jERmhBLG7rdcrYo_rNOaqY"
+        },
+        {
+          "url": "https://wjla.com/weather/7weather-blog/a-december-day-that-feels-more-like-spring-dc-weekend-weather-saturday-warmth-lower-70s-above-average-sunday-clouds-rain-forecast",
+          "title": "DC Weather: A December day that feels more like Spring",
+          "publisher": "WJLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC_6ReKWMPb12s8znMK-r8ZxwhCkI6XqUP6WlGV3XiNFqOT9q_dEFPqm5Ezxs"
+        },
+        {
+          "url": "https://www.capitalweather.com/live/?live_target=dc-could-hit-70-twice-in-the-next-three-days-wheres-winter/",
+          "title": "Capital Weather Live",
+          "publisher": "Capital Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYOY0pme3wknl_rAe2vY3UQtpSvGMCTq6kbTk2a5rb1BsJSjMoCyngQenbGxY"
+        }
+      ]
+    },
+    {
+      "query": "thời tiết",
       "approx_searches": "200+",
-      "published_at": "2026-12-05T11:00:00Z",
+      "published_at": "2026-12-05T11:40:00Z",
       "related_news_urls": [
-        "https://www.fox26houston.com/news/houston-weather-severe-storms-possible-thursday",
-        "https://spacecityweather.com/severe-weather-possible-today-along-with-warmer-temperatures-but-much-colder-conditions-next-week/",
-        "https://www.houstonchronicle.com/news/houston-texas/article/texas-emergency-resources-storms-houston-22562967.php"
+        "https://dienbientv.vn/ban-tin-du-bao-thoi-tiet-ngay-6-12-2026-3070239.html",
+        "https://baolaocai.vn/du-bao-thoi-tiet-ngay-512-post916197.html",
+        "https://nangluongsachvietnam.vn/d6/vi-VN/news/Nhieu-khu-vuc-tren-ca-nuoc-co-nang-6-179-37431"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxZ8drCIs9uPRMCRdM12rkRDu6iA-mxgfnn4Vr336Xg5l6wQogEDvPSllQKlo",
-      "image_credit": "FOX 26 Houston",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsieoYQ9w7DQCFxH8jJjz8BVTYSL6PadLgFXncyfwKCeq4hqjdUzRXjvw1oiY",
+      "image_credit": "Báo và Phát thanh, Truyền hình Điện Biên",
       "news": [
         {
-          "url": "https://www.fox26houston.com/news/houston-weather-severe-storms-possible-thursday",
-          "title": "Tornado watch issued with severe storms possible in Houston-area: Forecast",
-          "publisher": "FOX 26 Houston",
+          "url": "https://dienbientv.vn/ban-tin-du-bao-thoi-tiet-ngay-6-12-2026-3070239.html",
+          "title": "Bản tin Dự báo thời tiết ngày 6/12/2026",
+          "publisher": "Báo và Phát thanh, Truyền hình Điện Biên",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxZ8drCIs9uPRMCRdM12rkRDu6iA-mxgfnn4Vr336Xg5l6wQogEDvPSllQKlo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsieoYQ9w7DQCFxH8jJjz8BVTYSL6PadLgFXncyfwKCeq4hqjdUzRXjvw1oiY"
         },
         {
-          "url": "https://spacecityweather.com/severe-weather-possible-today-along-with-warmer-temperatures-but-much-colder-conditions-next-week/",
-          "title": "Severe weather possible today along with warmer temperatures; but much colder conditions next week",
-          "publisher": "Space City Weather",
+          "url": "https://baolaocai.vn/du-bao-thoi-tiet-ngay-512-post916197.html",
+          "title": "Dự báo thời tiết ngày 5/12",
+          "publisher": "Báo Lào Cai điện tử",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqDGM8XtyP21r_qW6S9Rl8KsRhzKIkybLhHxUGmt0yJBHnNGQMxquYqaT0Nuw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUwSyXZxvGvVCOv2LD2PrjJa9b9Ucwkq86vF14KE54-zHmKP9u7AUXzSrySd4"
         },
         {
-          "url": "https://www.houstonchronicle.com/news/houston-texas/article/texas-emergency-resources-storms-houston-22562967.php",
-          "title": "Severe storms threaten Houston as Texas readies emergency teams",
-          "publisher": "Houston Chronicle",
+          "url": "https://nangluongsachvietnam.vn/d6/vi-VN/news/Nhieu-khu-vuc-tren-ca-nuoc-co-nang-6-179-37431",
+          "title": "Nhiều khu vực trên cả nước có nắng",
+          "publisher": "Năng lượng sạch Việt Nam",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-CggFNo5OIdlUa7aDmmXL7U4hHMo_Y7afbnlUmEkCTbPw80DVgRlx3JNNHk0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfjl47qTjdrO7JVacCXfjMNi5NF0zi0gZ_GMxpVf2NBGPiMbKa8Wq9lEEeOVI"
         }
       ]
     },
     {
-      "query": "texas lottery",
+      "query": "weather philadelphia",
       "approx_searches": "100+",
-      "published_at": "2026-12-05T11:00:00Z",
+      "published_at": "2026-12-05T11:40:00Z",
       "related_news_urls": [
-        "https://www.fox7austin.com/news/texas-bills-would-end-lottery-ban-drawing-games-such-powerball",
-        "https://www.khou.com/article/news/local/texas/texas-lottery-abolish-powerball-mega-millions-bills/285-77a0bc41-2dff-499e-a611-8d7a99921066",
-        "https://www.expressnews.com/news/texas/article/texas-lottery-ban-powerball-mega-millions-bills-22562768.php"
+        "https://www.wtae.com/article/rain-chances-2-impact-days-for-western-pa/74609071",
+        "https://www.nbcphiladelphia.com/weather/stories-weather/rain-moves-in-friday-before-a-warmer-saturday-in-the-philly-region/4507209/",
+        "https://www.fox29.com/news/philadelphia-weather-showers-bookend-otherwise-pleasant-weekend"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSumI3B32V3JLZAQoD_Kri_UEaFwhS-MYa8Lw4T_xJ_VYOzEmCUQMEnruEPKqw",
-      "image_credit": "FOX 7 Austin",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgmZe1PSJhWVxy8QeVAUWf42mzzOpvGV33ieHT7uzYqd7ueA1TIwwstZKiBrA",
+      "image_credit": "WTAE",
       "news": [
         {
-          "url": "https://www.fox7austin.com/news/texas-bills-would-end-lottery-ban-drawing-games-such-powerball",
-          "title": "Texas bills would end the lottery or ban drawing games such as Powerball.",
-          "publisher": "FOX 7 Austin",
+          "url": "https://www.wtae.com/article/rain-chances-2-impact-days-for-western-pa/74609071",
+          "title": "Western PA: Heavy rain returns Sunday",
+          "publisher": "WTAE",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSumI3B32V3JLZAQoD_Kri_UEaFwhS-MYa8Lw4T_xJ_VYOzEmCUQMEnruEPKqw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgmZe1PSJhWVxy8QeVAUWf42mzzOpvGV33ieHT7uzYqd7ueA1TIwwstZKiBrA"
         },
         {
-          "url": "https://www.khou.com/article/news/local/texas/texas-lottery-abolish-powerball-mega-millions-bills/285-77a0bc41-2dff-499e-a611-8d7a99921066",
-          "title": "Powerball, Mega Millions and scratch-offs: What two Texas bills could change",
-          "publisher": "KHOU",
+          "url": "https://www.nbcphiladelphia.com/weather/stories-weather/rain-moves-in-friday-before-a-warmer-saturday-in-the-philly-region/4507209/",
+          "title": "Rain moves in Friday before a warmer Saturday in the Philly region",
+          "publisher": "NBC10 Philadelphia",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfsohY0j3vLMSx8vYnqxeOfaMVoIHwAu0K-mpyUgYq50obXGMyhuzim9ra97M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPfa5kMCfHcG8kwgKrQjxmHOmwfyW1fDCV7ESiqAz_2VcpXv4yWw2vM8zP1Lo"
         },
         {
-          "url": "https://www.expressnews.com/news/texas/article/texas-lottery-ban-powerball-mega-millions-bills-22562768.php",
-          "title": "Powerball, Mega Millions could be abolished in Texas under proposed legislation",
-          "publisher": "San Antonio Express-News",
+          "url": "https://www.fox29.com/news/philadelphia-weather-showers-bookend-otherwise-pleasant-weekend",
+          "title": "Philadelphia weather: Showers to bookend otherwise pleasant weekend",
+          "publisher": "FOX 29 Philadelphia",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGNpArNfaabkngVPRMjSkW25w2tTBGgXdEdVDaf3v8614LboC6F-f-kHdFpiY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2WnCeXY_drPVwWUe77OMcEP_YFzs3VWQVu6CxGHEZtD5LFnLCZsmnPpcz3W8"
         }
       ]
     },
     {
-      "query": "tiempo de hoy",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T11:00:00Z",
-      "related_news_urls": [
-        "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-5-de-diciembre-nid05122026/",
-        "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-el-fin-de-semana-nid04122026/",
-        "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-joliet-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-5-de-diciembre-nid05122026/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA",
-      "image_credit": "La Nación",
-      "news": [
-        {
-          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-5-de-diciembre-nid05122026/",
-          "title": "Clima en Syracuse, New York hoy: cuál es el pronóstico del tiempo para hoy 5 de diciembre",
-          "publisher": "La Nación",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA"
-        },
-        {
-          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-el-fin-de-semana-nid04122026/",
-          "title": "Clima en Syracuse, New York hoy: cuál es el pronóstico del tiempo para el fin de semana",
-          "publisher": "La Nación",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA"
-        },
-        {
-          "url": "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-joliet-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-5-de-diciembre-nid05122026/",
-          "title": "Clima en Joliet, Illinois hoy: cuál es el pronóstico del tiempo para hoy 5 de diciembre",
-          "publisher": "La Nación",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz2ZngnaZvfxCB4GWM90WGbSd6euxktWkfzRhpbnXiO9AeOdtIwCRMMSB8Vic"
-        }
-      ]
-    },
-    {
-      "query": "local weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T11:00:00Z",
-      "related_news_urls": [
-        "https://www.newschannel5.com/weather/december-4-2026-storms-today-severe-threat-sunday",
-        "https://justinweather.com/2026/12/04/december-4-rain-arrives-by-evening-warm-saturday-then-next-rain-sunday-night/",
-        "https://www.hometownstations.com/2026/12/04/chief-meteorologist-conner-princes-friday-evening-forecast-december-4-2026/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXyTI3Cr6tAc2D2GoSgTZMT9V2nkxcrlUMpBBiQ16MnpLK2JhgGCX1bH6gMv4",
-      "image_credit": "News Channel 5 Nashville",
-      "news": [
-        {
-          "url": "https://www.newschannel5.com/weather/december-4-2026-storms-today-severe-threat-sunday",
-          "title": "December 4, 2026: Quiet Tomorrow, Storm 5 Alert Sunday",
-          "publisher": "News Channel 5 Nashville",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXyTI3Cr6tAc2D2GoSgTZMT9V2nkxcrlUMpBBiQ16MnpLK2JhgGCX1bH6gMv4"
-        },
-        {
-          "url": "https://justinweather.com/2026/12/04/december-4-rain-arrives-by-evening-warm-saturday-then-next-rain-sunday-night/",
-          "title": "December 4 Rain Arrives By Evening Warm Saturday Then Next Rain Sunday Night",
-          "publisher": "Just In Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHu7DUB3443WHC1L4qyFSEoGW1ud8es9RSflbyges63v9u5pB5oi-SfCmr9N8"
-        },
-        {
-          "url": "https://www.hometownstations.com/2026/12/04/chief-meteorologist-conner-princes-friday-evening-forecast-december-4-2026/",
-          "title": "Chief Meteorologist Conner Prince’s Friday Evening Forecast: December 4, 2026",
-          "publisher": "WLIO",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRGR9QDKbFR41ISyNzsTVF-k2T3m_PA2yjmFPBUngOReqbz9p36VrGvH8aiEE"
-        }
-      ]
-    },
-    {
-      "query": "nedbank golf challenge",
+      "query": "perijove covid symptoms",
       "approx_searches": "500+",
-      "published_at": "2026-12-05T11:00:00Z",
+      "published_at": "2026-12-05T11:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/golf/story/_/id/50684964/bryson-dechambeau-8-shots-lead-second-straight-72",
-        "https://www.pgatour.com/article/news/latest/2026/12/04/round-2-nedbank-golf-challenge-in-honour-of-gary-player-2027-gary-player-country-club-scores-leaderboard-results-players",
-        "https://www.golfchannel.com/dp-world-tour/news/davis-bryant-takes-command-of-lead-in-south-africa-as-justin-rose-makes-move"
+        "https://www.cnn.com/2026/12/02/health/covid-19-variant-perijove",
+        "https://triblive.com/local/westmoreland/what-to-know-about-the-new-covid-variant-perijove/",
+        "https://www.washingtonpost.com/health/2026/12/04/new-coronavirus-variant-gaining-ground-us-canada/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUxF2p2yn402VApo82l9LlvHN6KTyUhyrkq50o9Pal7Gi7gfWU8LjXEmMKuKQ",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8DM5dzwdMh3MkXr_Biz1hY2MIn9ltF1EuxITAUyLcLfPNFrD8wOg-RxFd0jk",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/02/health/covid-19-variant-perijove",
+          "title": "A new Covid-19 variant is driving up cases in the US. Here’s what to know",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8DM5dzwdMh3MkXr_Biz1hY2MIn9ltF1EuxITAUyLcLfPNFrD8wOg-RxFd0jk"
+        },
+        {
+          "url": "https://triblive.com/local/westmoreland/what-to-know-about-the-new-covid-variant-perijove/",
+          "title": "What to know about the new covid variant: ‘Perijove’",
+          "publisher": "TribLIVE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3H4lWCnucNSgmoOJdK-u4B699MWhSvVOB7rMX7IHGftCE2ciK0jn1j5CBdJs"
+        },
+        {
+          "url": "https://www.washingtonpost.com/health/2026/12/04/new-coronavirus-variant-gaining-ground-us-canada/",
+          "title": "New coronavirus variant gaining ground in U.S. and Canada",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdn-cacYTMv2vhz-EAev5ABis4LISg6PwAo_fXqZ-4bVc0DCa8KQLwaRt-PMM"
+        }
+      ]
+    },
+    {
+      "query": "college football scores",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-05T11:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50679424/michigan-picks-derek-kerr-interim-athletic-director",
+        "https://247sports.com/college/michigan/article/michigan-football-sam-webb-cbs-sports-derek-kerr-hire-kyle-whittingham-future-293859439/",
+        "https://www.freep.com/story/sports/columnists/shawn-windsor/2026/12/04/michigan-president-kyle-whittingham-new-athletic-director/93078778007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0GOjr1C6yTSyQLOkbktYx-qoKA61LdRu0Q1q9EsQMk2JBUZkpEfiGzBUhIfY",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/golf/story/_/id/50684964/bryson-dechambeau-8-shots-lead-second-straight-72",
-          "title": "Bryson DeChambeau 8 shots off lead at halfway point of first post-LIV tournament",
+          "url": "https://www.espn.com/college-football/story/_/id/50679424/michigan-picks-derek-kerr-interim-athletic-director",
+          "title": "Michigan picks Derek Kerr as interim AD to assess Kyle Whittingham",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUxF2p2yn402VApo82l9LlvHN6KTyUhyrkq50o9Pal7Gi7gfWU8LjXEmMKuKQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0GOjr1C6yTSyQLOkbktYx-qoKA61LdRu0Q1q9EsQMk2JBUZkpEfiGzBUhIfY"
         },
         {
-          "url": "https://www.pgatour.com/article/news/latest/2026/12/04/round-2-nedbank-golf-challenge-in-honour-of-gary-player-2027-gary-player-country-club-scores-leaderboard-results-players",
-          "title": "Brian Harman three back at halfway mark of Nedbank Golf Challenge",
-          "publisher": "PGA Tour",
+          "url": "https://247sports.com/college/michigan/article/michigan-football-sam-webb-cbs-sports-derek-kerr-hire-kyle-whittingham-future-293859439/",
+          "title": "Sam Webb on CBS Sports: What Derek Kerr AD Hire Signals About Kyle Whittingham’s Future at Michigan",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReUgCfsAQxZXydJ7JbqSyI6QHpe0hJq5dnxuxuPzn10fr_9aUwVsGJElfHBRc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx7uwv8Rxa2koKlJngqWbb1aH6xr3aQ2JW6rskaQcgE7sE-Ram6xCkMtN9P1Y"
         },
         {
-          "url": "https://www.golfchannel.com/dp-world-tour/news/davis-bryant-takes-command-of-lead-in-south-africa-as-justin-rose-makes-move",
-          "title": "Davis Bryant takes three-shot lead in South Africa as Justin Rose makes move",
-          "publisher": "Golf Channel",
+          "url": "https://www.freep.com/story/sports/columnists/shawn-windsor/2026/12/04/michigan-president-kyle-whittingham-new-athletic-director/93078778007/",
+          "title": "Michigan president shows guts in hiring AD before Whittingham decision",
+          "publisher": "Detroit Free Press",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuQORMeCgMiGr61yRQ42vheBqQ9jxkqI9dN_aqUxabmi6GKDCUZFDd3Mez0Cg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6nDOEqurdq5hvi8Bltv46c0Co1z2LuNYAc1i9LjPgDS7uzDgQCn9tx0TL3bw"
         }
       ]
     },
     {
-      "query": "wsbtv",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-05T10:50:00Z",
+      "query": "clima de hoy",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T11:20:00Z",
       "related_news_urls": [
-        "https://www.11alive.com/article/traffic/flash-flooding-atlanta-road-impacts-i-75/85-78f07a12-efc8-4655-aa3b-5a2ee1949feb",
-        "https://www.ajc.com/news/2026/12/traffic-marta-weather-busy-atlanta-sports-weekend/",
-        "https://www.fox5atlanta.com/news/rain-returns-north-georgia-stronger-storms-possible-sunday"
+        "https://www.univision.com/noticias/clima-para-hoy-y-en-fin-de-semana-en-los-angeles-advertencia-por-viento-y-congeladas-en-algunas-zonas-video",
+        "https://www.univision.com/noticias/clima-hoy-y-para-el-fin-de-semana-en-los-angeles-noche-fria-y-dias-con-condiciones-agradables-video",
+        "https://www.univision.com/noticias/clima-para-manana-y-los-proximos-dias-en-los-angeles-sistema-nordico-traera-frio-y-lluvias-a-partir-del-domingo-video"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0aWAfWOqTIl6NEqR6WUM-En0DnU2zy8YO6RrnMSFs4Xchw9KMgeWMPNj1wpU",
-      "image_credit": "11Alive.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfL158HU3jUC4we_ZK8eLuejp9pGhhAbOnlq0YRSphtJA4s25YmLLRo7Eesn0",
+      "image_credit": "Univision",
       "news": [
         {
-          "url": "https://www.11alive.com/article/traffic/flash-flooding-atlanta-road-impacts-i-75/85-78f07a12-efc8-4655-aa3b-5a2ee1949feb",
-          "title": "Flash flooding in Atlanta impacting I-75, GA-400 other roadways",
-          "publisher": "11Alive.com",
+          "url": "https://www.univision.com/noticias/clima-para-hoy-y-en-fin-de-semana-en-los-angeles-advertencia-por-viento-y-congeladas-en-algunas-zonas-video",
+          "title": "Clima para hoy y en fin de semana en Los Ángeles: Advertencia por viento y congeladas en algunas zonas",
+          "publisher": "Univision",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0aWAfWOqTIl6NEqR6WUM-En0DnU2zy8YO6RrnMSFs4Xchw9KMgeWMPNj1wpU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfL158HU3jUC4we_ZK8eLuejp9pGhhAbOnlq0YRSphtJA4s25YmLLRo7Eesn0"
         },
         {
-          "url": "https://www.ajc.com/news/2026/12/traffic-marta-weather-busy-atlanta-sports-weekend/",
-          "title": "What to know about MARTA, weather, security for Atlanta’s busy sports weekend",
-          "publisher": "The Atlanta Journal-Constitution",
+          "url": "https://www.univision.com/noticias/clima-hoy-y-para-el-fin-de-semana-en-los-angeles-noche-fria-y-dias-con-condiciones-agradables-video",
+          "title": "Clima hoy y para el fin de semana en Los Ángeles: Noche fría y días con condiciones agradables",
+          "publisher": "Univision",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2wxOoqEWbgDWEQ-WAasPwSnM-nknOkyDF9Qzwcw_pi_QNnVU5kWHtZq5deAY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsaK3RSCLXubxvURbdxACDPNXIPNP9uB7IoOkGSGMrTjo8OZ5uC4ykjGUU33k"
         },
         {
-          "url": "https://www.fox5atlanta.com/news/rain-returns-north-georgia-stronger-storms-possible-sunday",
-          "title": "Strong Friday storms trigger flooding, water rescue, 1K flight delays",
-          "publisher": "FOX 5 Atlanta",
+          "url": "https://www.univision.com/noticias/clima-para-manana-y-los-proximos-dias-en-los-angeles-sistema-nordico-traera-frio-y-lluvias-a-partir-del-domingo-video",
+          "title": "Clima para mañana y los próximos días en Los Ángeles: Sistema nórdico traerá frío y lluvias a partir del domingo",
+          "publisher": "Univision",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQs_OBEJolEy019gpocb8b39qAOFYarYIAvfCBLOV6BLGvdPA4cVdtwj-qD6I"
-        }
-      ]
-    },
-    {
-      "query": "weather near me",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T10:50:00Z",
-      "related_news_urls": [
-        "https://www.thv11.com/article/weather/weather-impact/severe-weather-central-arkansas-saturday-night/91-65022479-c378-428f-99eb-2b7367defbb2",
-        "https://www.nwahomepage.com/weather/weather-blog-arkansas-faces-severe-storms-and-tornado-potential-saturday-night/",
-        "https://www.fox16.com/weather/arkansas-storm-team-alert-day-late-saturday/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFXecatqSHEZAaG005gN2Rvbcy4IcNd06419-VYf2dRVB7_wf9zLVBBWQNVrE",
-      "image_credit": "THV11",
-      "news": [
-        {
-          "url": "https://www.thv11.com/article/weather/weather-impact/severe-weather-central-arkansas-saturday-night/91-65022479-c378-428f-99eb-2b7367defbb2",
-          "title": "Severe weather expected to impact Central Arkansas on Saturday night",
-          "publisher": "THV11",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFXecatqSHEZAaG005gN2Rvbcy4IcNd06419-VYf2dRVB7_wf9zLVBBWQNVrE"
-        },
-        {
-          "url": "https://www.nwahomepage.com/weather/weather-blog-arkansas-faces-severe-storms-and-tornado-potential-saturday-night/",
-          "title": "WEATHER BLOG: Arkansas faces severe storms and tornado potential Saturday night",
-          "publisher": "KNWA FOX24",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZhlcukV9AjeTu84gfGNNQRO962NsqQ-JI7yidZk7AUT0BHyrsYQQZUn39hIk"
-        },
-        {
-          "url": "https://www.fox16.com/weather/arkansas-storm-team-alert-day-late-saturday/",
-          "title": "Arkansas Storm Team Alert Day Late Saturday",
-          "publisher": "FOX16.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTb5P_2-Ov5Uv3WDiEa7ht95kKUQEdzQYgHkH1Bnen2tMEKlGuMQrtO0c2AP5g"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0CM3zYS0984WSafgK9D3nPWdhRY4ZVQW__o78kyenz8E3sGnzpg_X8hEZX-k"
         }
       ]
     }
