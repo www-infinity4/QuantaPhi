@@ -18,13 +18,13 @@ BASELINES={
     "infinity-brain-clock":("0ced862b-7f99-4b57-80b5-bf847f8e6280",{"cfedca71-b704-429d-8c00-0f0075022454":100}),
     "bubbles-tools":("6bf1d707-2a67-4d22-947e-56962968ee47",{"4e60b74e-c69f-4fb9-9898-623d15adad35":100}),
 }
-TARGETS={"unified-wallet":"9888741d-2c80-47e8-9a75-b800abf2f90e","infinity-brain-clock":"af93e0fd-2c06-43a8-97c7-e9d3150c75dd"}
+TARGETS={"infinity-brain-clock":"ef2aefce-3068-486c-a300-a61b7133f150","unified-wallet":"64143743-6d5c-4d61-bcb5-6d5d5221d058"}
 SOURCE={
-    "unified-wallet":"3f0a1bcd8f9205059de94f23a9b70e75d1eca8ff",
-    "infinity-brain-clock":"79d6865d1f04bd3d7d19578f4c2ea265077429bc",
+    "unified-wallet":"bd18b88d05a0f9ab7996fc9460309c82c7635d0f",
+    "infinity-brain-clock":"bd18b88d05a0f9ab7996fc9460309c82c7635d0f",
     "bubbles-tools":"66010653752140ce3aaa6ef769092581756b5310",
 }
-STAGE_RUN=47253910966
+STAGE_RUN=47471580070
 GATEWAY_RUN=47264070510
 FLAG={"name":"BUBBLE_BITS_ENABLED","type":"plain_text","text":"1"}
 def require(condition,message):
@@ -76,9 +76,10 @@ def check_stage_receipt(receipt):
         "Exact verified Brain staging artifact missing or mismatched")
 def source_checks():
     for number,head,merge in [
-        (2201,SOURCE["unified-wallet"],"51abde18596f53137678de7e838c0aea0e2a3a82"),
+        (2201,"3f0a1bcd8f9205059de94f23a9b70e75d1eca8ff","51abde18596f53137678de7e838c0aea0e2a3a82"),
         (2210,"bafbca987e79a78edca619d56f313992d1ce5844","39f2f2b587024a307955298bb44fd123712cfb1f"),
-        (2222,"f2c248f375e60717ff30ad38844339697e985877",SOURCE["infinity-brain-clock"]),
+        (2222,"f2c248f375e60717ff30ad38844339697e985877","79d6865d1f04bd3d7d19578f4c2ea265077429bc"),
+        (2233,"136f94a6543077e6c29f8faa76f9d4dd46948a4c",SOURCE["infinity-brain-clock"]),
         (2223,"95e325503a041862c07b5215949585e5f344ab86",SOURCE["bubbles-tools"])
     ]:
         p=gh("pulls/"+str(number))
@@ -145,9 +146,12 @@ def preflight():
         check_baseline(name,state)
     w=version("unified-wallet",TARGETS["unified-wallet"])
     brain=version("infinity-brain-clock",TARGETS["infinity-brain-clock"])
-    require("3f0a1bcd" in w.get("annotations",{}).get("workers/message",""),"Wallet candidate provenance missing")
+    require(SOURCE["unified-wallet"] in w.get("annotations",{}).get("workers/message",""),"Wallet candidate provenance missing")
     require(SOURCE["infinity-brain-clock"] in brain.get("annotations",{}).get("workers/message",""),"Brain candidate provenance missing")
     wb=binding_map(w)
+    prior_wallet=version("unified-wallet","9888741d-2c80-47e8-9a75-b800abf2f90e")
+    require(binding_map(prior_wallet)==wb,"Wallet candidate binding drift")
+    check_runtime(prior_wallet,w)
     for oldid in before["unified-wallet"][1]:
         old=version("unified-wallet",oldid)
         ob=binding_map(old)
