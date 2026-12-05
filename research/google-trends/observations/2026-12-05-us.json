@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T19:30:43.526290Z",
+  "checked_at": "2026-12-05T20:01:11.572270Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "barcelona - celta de vigo",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T19:10:00Z",
+      "query": "capitals vs flames",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T19:40:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/espana/nota/_/id/17604314/barcelona-vs-celta-laliga-convocatoria-bajas",
-        "https://elpais.com/deportes/futbol/2026-12-05/barcelona-celta-en-directo-el-partido-de-laliga-en-vivo.html",
-        "https://es-us.noticias.yahoo.com/deportes/jugador-n-12-historia-juega-153800433.html"
+        "https://www.nhl.com/capitals/news/caps-bid-farewell-to-saddledome-on-saturday",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/washington-capitals-vs-calgary-flames-prediction-odds-2026-12-05/",
+        "https://www.nytimes.com/athletic/7838214/2026/12/05/capitals-vs-flames-stream-how-to-watch-dec-5/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSISvZpUebCeNcBZojkBjdq-FaX8aFoK3Deu4yZBehIwZ5j8-ZCPOh6VNgYBXA",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2i8yusu9ykN4iK5Vq5WS7xW90cXMHVnX7Bmy1qfmWqtiV-6MIk5t_v3rtS6c",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17604314/barcelona-vs-celta-laliga-convocatoria-bajas",
-          "title": "Barcelona, sin Lamine Yamal y con otras 5 bajas vs Celta",
-          "publisher": "ESPN Deportes",
+          "url": "https://www.nhl.com/capitals/news/caps-bid-farewell-to-saddledome-on-saturday",
+          "title": "Caps Bid Farewell to Saddledome on Saturday",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSISvZpUebCeNcBZojkBjdq-FaX8aFoK3Deu4yZBehIwZ5j8-ZCPOh6VNgYBXA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2i8yusu9ykN4iK5Vq5WS7xW90cXMHVnX7Bmy1qfmWqtiV-6MIk5t_v3rtS6c"
         },
         {
-          "url": "https://elpais.com/deportes/futbol/2026-12-05/barcelona-celta-en-directo-el-partido-de-laliga-en-vivo.html",
-          "title": "Barcelona - Celta, en directo, el partido de LaLiga en vivo",
-          "publisher": "EL PAÍS",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/washington-capitals-vs-calgary-flames-prediction-odds-2026-12-05/",
+          "title": "Washington Capitals vs Calgary Flames Prediction, Picks & Odds | 05 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWbVXzT76jDaC2czpDAYY_02i_kZZXDjzmtQzkM44EFOK_dQjgVzI5yLYmnyY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZhUmFn3KnVpp109WB-xjRfLGumPFX-7p9iquh9bdDwxDa6XwiP4MH0omLHlc"
         },
         {
-          "url": "https://es-us.noticias.yahoo.com/deportes/jugador-n-12-historia-juega-153800433.html",
-          "title": "Jugador nº 12: La historia juega a favor del Barça vs. Celta",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSyqDc0Nq7uoPeeaRe3sj5fMfPxOJySF9cJqlg1Hglj73KdNgrKGvCZbONADg"
-        }
-      ]
-    },
-    {
-      "query": "usa vs mexico",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T19:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock",
-        "https://www.ussoccer.com/stories/2026/12/uswnt-vs-mexico-starting-xi-lineup-notes-december-houston-tx",
-        "https://www.socceramerica.com/usmwt-faces-a-mexico-team-with-many-u-s-ties/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5_IMl_83562QEYxfLDSRfzVtCb7beBSUA6_f6rro5tVbP-uHTsJWyxdp8rnk",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50689315/hayes-says-developing-uswnt-ready-rebound-jamaica-shock",
-          "title": "Hayes stresses USWNT 'still in development' following Jamaica stunner",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5_IMl_83562QEYxfLDSRfzVtCb7beBSUA6_f6rro5tVbP-uHTsJWyxdp8rnk"
-        },
-        {
-          "url": "https://www.ussoccer.com/stories/2026/12/uswnt-vs-mexico-starting-xi-lineup-notes-december-houston-tx",
-          "title": "USWNT vs. Mexico: Starting XI & Lineup Notes on Saturday, Dec. 5 in Houston, Texas",
-          "publisher": "US Soccer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWKLOjRgv4FAt8KXMKKmHB_Mw6bYn2J8gc2DhigSVAKuVr_oZuaJ4MNsbyv48"
-        },
-        {
-          "url": "https://www.socceramerica.com/usmwt-faces-a-mexico-team-with-many-u-s-ties/",
-          "title": "USMWT faces a Mexico team with many U.S. ties",
-          "publisher": "Soccer America",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4wKsQZUt6P14E2Q-qikE5-EJB3EZJvxaO0udgCRLAvNJ7Re4YRKH11a01-uM"
-        }
-      ]
-    },
-    {
-      "query": "barcelona vs celta",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-05T19:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7838227/2026/12/05/celta-de-vigo-vs-barcelona-stream-how-to-watch-la-liga-dec-5/",
-        "https://sports.yahoo.com/soccer/articles/confirmed-barcelona-starting-lineup-face-185000025.html",
-        "https://www.si.com/soccer/barcelona-vs-celta-vigo-predictions-12-5-26"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp0FMIj9ExEWx-PD9lGQu9N87PDdGvneFb95Pet2vbRxE3cdOUhUh_eQR4ng4",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7838227/2026/12/05/celta-de-vigo-vs-barcelona-stream-how-to-watch-la-liga-dec-5/",
-          "title": "How to watch Celta de Vigo vs. Barcelona in the U.S.: TV channel and streaming options for December 5",
+          "url": "https://www.nytimes.com/athletic/7838214/2026/12/05/capitals-vs-flames-stream-how-to-watch-dec-5/",
+          "title": "How to watch Capitals vs. Flames: TV channel and streaming options for December 5 - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSp0FMIj9ExEWx-PD9lGQu9N87PDdGvneFb95Pet2vbRxE3cdOUhUh_eQR4ng4"
-        },
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/confirmed-barcelona-starting-lineup-face-185000025.html",
-          "title": "Confirmed: Barcelona starting lineup to face Celta Vigo | La Liga MD 15",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThPbF5BgF6kE0Ml7pA1RiBSD6l4VONgrnOEHDiWhxxvYU0FA-Gf6Er-UhLnO4"
-        },
-        {
-          "url": "https://www.si.com/soccer/barcelona-vs-celta-vigo-predictions-12-5-26",
-          "title": "Barcelona vs. Celta Vigo Predictions: Yamal Absence Unlikely to Affect Champions",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUtaQ5ynu13F-32YBmxSwR8JQUCrAacYU60udPFz4nVTbBRnyd6KDt6OSWXGY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBrvL5wUKt-yaUJ3elFtRrVbNcLZBpeC94uaYXoM42sJwlMH2Im7uI6NIYmD0"
         }
       ]
     },
     {
-      "query": "brentford vs man city",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T19:10:00Z",
+      "query": "estados unidos - méxico",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T19:30:00Z",
       "related_news_urls": [
-        "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
-        "https://www.skysports.com/football/live-blog/13619587/brentford-vs-man-city-live-premier-league-match-updates-news-and-score",
-        "https://www.bbc.com/sport/football/live/c69q8128neeet"
+        "https://www.latimes.com/espanol/mexico/articulo/2026-12-03/mexico-optimista-en-llegar-un-acuerdo-comercial-pronto-con-eeuu",
+        "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/04/el-acuerdo-de-aranceles-esperanza-pero-no-certeza/",
+        "https://www.eleconomista.com.mx/empresas/mexico-estados-unidos-nuevo-respiro-comercio-bilateral-20261204-847405.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI-Co7fqMmMHYWHEhqdvMzZCp4_ieddZL7fa3LPsCi1AQTjzpVo8skEwIzWzQ",
-      "image_credit": "The Guardian",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5me0SVtknhXrAT12RK-Dh_PAomuy8ktwSX1ncS_OEQUpMYVm3VVSeF8aoRTo",
+      "image_credit": "Los Angeles Times",
       "news": [
         {
-          "url": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
-          "title": "Brentford v Manchester City: Premier League – live",
-          "publisher": "The Guardian",
+          "url": "https://www.latimes.com/espanol/mexico/articulo/2026-12-03/mexico-optimista-en-llegar-un-acuerdo-comercial-pronto-con-eeuu",
+          "title": "México optimista en llegar a un acuerdo comercial pronto con EEUU",
+          "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRI-Co7fqMmMHYWHEhqdvMzZCp4_ieddZL7fa3LPsCi1AQTjzpVo8skEwIzWzQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5me0SVtknhXrAT12RK-Dh_PAomuy8ktwSX1ncS_OEQUpMYVm3VVSeF8aoRTo"
         },
         {
-          "url": "https://www.skysports.com/football/live-blog/13619587/brentford-vs-man-city-live-premier-league-match-updates-news-and-score",
-          "title": "Brentford vs Man City LIVE! Premier League match updates, news and score",
-          "publisher": "Sky Sports",
+          "url": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/04/el-acuerdo-de-aranceles-esperanza-pero-no-certeza/",
+          "title": "El acuerdo de aranceles: esperanza pero no certeza",
+          "publisher": "El Financiero",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjNZv29oZZLjvcNsUSu3Dygf1kRhFZPwqVg1COPavtInSy0T0fp7ttOTaQj0o"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3aSOeRsoiaD925_GO8Zq1opDE1MEAbxq9atrggsaduVIcxJf-fTNAtYqUbnw"
         },
         {
-          "url": "https://www.bbc.com/sport/football/live/c69q8128neeet",
-          "title": "Brentford vs Manchester City: Premier League preview, team news, stats & head-to-head",
-          "publisher": "BBC",
+          "url": "https://www.eleconomista.com.mx/empresas/mexico-estados-unidos-nuevo-respiro-comercio-bilateral-20261204-847405.html",
+          "title": "México y Estados Unidos: ¿un nuevo respiro para el comercio bilateral?",
+          "publisher": "El Economista",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQILlKhJPA5RrN67MnmcCXddoAmS7im4ia1OnhhCASuXusL9f6ytmSnRgfxOAU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7HHT84evXk-XFkyMesfHTTOwGvOkajnhu1iK3_mZvSncrQ7kjRaEheaGA9h0"
         }
       ]
     },
     {
-      "query": "weber state vs sd state",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T19:10:00Z",
+      "query": "playstation network",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T19:30:00Z",
       "related_news_urls": [
-        "https://www.keloland.com/news/local-news/sdsu-students-ready-to-support-jacks-on-saturday/",
-        "https://www.argusleader.com/story/sports/college/south-dakota-state-university/2026/12/05/south-dakota-state-vs-weber-state-time-tv-score-live-updates--live/93103167007/",
-        "https://www.siouxfallslive.com/sports/college/fcs-playoffs-what-im-watching-when-south-dakota-state-hosts-weber-state"
+        "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjinczJBWUYNhu8idBTp4Gddmr9NR7ASMTyiDJijx9DHnviOy2lsS2j7G0I-o",
-      "image_credit": "KELOLAND.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRog_eVn1dQ-Hu07aWxWxceEEz6n6aeN-aE0ApLNCCeW2PYlDzQSDhyDqC1c4E",
+      "image_credit": "Engadget",
       "news": [
         {
-          "url": "https://www.keloland.com/news/local-news/sdsu-students-ready-to-support-jacks-on-saturday/",
-          "title": "SDSU students ready to support Jacks on Saturday",
-          "publisher": "KELOLAND.com",
+          "url": "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity/",
+          "title": "How To Check And Fix Your PlayStation Network Connectivity Issues",
+          "publisher": "Engadget",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjinczJBWUYNhu8idBTp4Gddmr9NR7ASMTyiDJijx9DHnviOy2lsS2j7G0I-o"
-        },
-        {
-          "url": "https://www.argusleader.com/story/sports/college/south-dakota-state-university/2026/12/05/south-dakota-state-vs-weber-state-time-tv-score-live-updates--live/93103167007/",
-          "title": "South Dakota State vs Weber State live updates, score, highlights",
-          "publisher": "Argus Leader",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkICV6nDvtK67dGTpqCGoMlz1GgHaOBSDeIUUVDRS_2d7ns1tL6TorQ6cDEyw"
-        },
-        {
-          "url": "https://www.siouxfallslive.com/sports/college/fcs-playoffs-what-im-watching-when-south-dakota-state-hosts-weber-state",
-          "title": "FCS playoffs - What I'm watching when South Dakota State hosts Weber State",
-          "publisher": "Sioux Falls Live",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR--4Nru055iQsFrs-k8ucYs7TtM739edtNLHuz2-_LuziGNLGBL8LsBiSAPPs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRog_eVn1dQ-Hu07aWxWxceEEz6n6aeN-aE0ApLNCCeW2PYlDzQSDhyDqC1c4E"
         }
       ]
     },
     {
-      "query": "napoli vs lecce",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T19:10:00Z",
-      "related_news_urls": [
-        "https://video.gazzetta.it/calcio/serie-a/napoli-lecce-probabili-formazioni-il-bivio-di-allegri-con-il-lecce-rilancio-o-disastro/904c38f1-2959-436b-ba8a-0b93332ddxlk",
-        "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153057152/napoli-lecce_diretta_di_lorenzo_di_nuovo_titolare_allegri_chiede_una_vittoria",
-        "https://www.virgilio.it/sport/serie-a-napoli-lecce-formazioni-ufficiali-scelte-allegri-su-anguissa-giovane-lucca-983118"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA-C5f6vOJ-KyRCkuZ2C340OjvqdV38qSF2KoKZY0J7KR_cOw1KDEIxlh_fZQ",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://video.gazzetta.it/calcio/serie-a/napoli-lecce-probabili-formazioni-il-bivio-di-allegri-con-il-lecce-rilancio-o-disastro/904c38f1-2959-436b-ba8a-0b93332ddxlk",
-          "title": "Allegri si affida a Hojlund per scacciare i fantasmi: le probabili formazioni di Napoli-Lecce",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA-C5f6vOJ-KyRCkuZ2C340OjvqdV38qSF2KoKZY0J7KR_cOw1KDEIxlh_fZQ"
-        },
-        {
-          "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/05-153057152/napoli-lecce_diretta_di_lorenzo_di_nuovo_titolare_allegri_chiede_una_vittoria",
-          "title": "Napoli-Lecce diretta: Di Lorenzo di nuovo titolare, Allegri chiede una vittoria",
-          "publisher": "Corriere dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6PkIg4yjKjMU_lK1nGdI6LAHrAf83Y_NyJX72YlXTjBNq3vxKMLbCqWz-ZZc"
-        },
-        {
-          "url": "https://www.virgilio.it/sport/serie-a-napoli-lecce-formazioni-ufficiali-scelte-allegri-su-anguissa-giovane-lucca-983118",
-          "title": "Serie A, Napoli-Lecce, formazioni ufficiali: le scelte di Allegri su Anguissa, Giovane e Lucca",
-          "publisher": "Virgilio",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4TWBJGoC3Dv3ADIdg3BpwIbD4CmS3m11jk0ZLR4xuLYHu374f3ELx4w2826o"
-        }
-      ]
-    },
-    {
-      "query": "d3 football playoffs",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T19:10:00Z",
-      "related_news_urls": [
-        "https://www.flofootball.com/articles/16510206-d3-football-playoff-scores-third-round-live-updates",
-        "https://www.ncaa.com/news/football/article/2026-11-28/2026-diii-football-championship-bracket-schedule-scores",
-        "https://www.flofootball.com/articles/16465617-5-d3-football-playoff-games-to-watch-on-thanksgiving-weekend"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFL5Qlqxy4YHN5TYGMagdNAHVlHINn850lQYTSr_mO2gkNMgASkPYPIb_ej8g",
-      "image_credit": "FloFootball",
-      "news": [
-        {
-          "url": "https://www.flofootball.com/articles/16510206-d3-football-playoff-scores-third-round-live-updates",
-          "title": "D3 Football Playoff Scores And Live Updates From The Third Round",
-          "publisher": "FloFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFL5Qlqxy4YHN5TYGMagdNAHVlHINn850lQYTSr_mO2gkNMgASkPYPIb_ej8g"
-        },
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-11-28/2026-diii-football-championship-bracket-schedule-scores",
-          "title": "2026 DIII football championship: Bracket, schedule, scores",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAA8A5BIL6pR1V6mvDd39AY1ipMVd0EY-kbl8u9RvOYGLye1o5OduSyUWUsGM"
-        },
-        {
-          "url": "https://www.flofootball.com/articles/16465617-5-d3-football-playoff-games-to-watch-on-thanksgiving-weekend",
-          "title": "5 D3 Football Playoff Games To Watch On Thanksgiving Weekend",
-          "publisher": "FloFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgWMyvgNCsIvgxkDVb7f_nHIA1__fdCRrAW_J-r4wVzkFlKY7cvu8tXS0ZsLg"
-        }
-      ]
-    },
-    {
-      "query": "sfa football",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T19:10:00Z",
-      "related_news_urls": [
-        "https://astateredwolves.com/news/2026/12/3/a-state-names-carthel-head-football-coach.aspx",
-        "https://www.al.com/sports/2026/12/arkansas-state-apparently-not-hiring-hugh-freeze-or-bobby-petrino-after-all.html",
-        "https://coryhoguesports.substack.com/p/sfa-head-coach-search-names-to-watch"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWofcvTMhOclzTnCWuSx1hQhL31s-S2peDKd2GiHPffMuBRB2ZlqqNf8-E0pY",
-      "image_credit": "Arkansas State Red Wolves",
-      "news": [
-        {
-          "url": "https://astateredwolves.com/news/2026/12/3/a-state-names-carthel-head-football-coach.aspx",
-          "title": "A-State Names Carthel Head Football Coach - Arkansas State University",
-          "publisher": "Arkansas State Red Wolves",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWofcvTMhOclzTnCWuSx1hQhL31s-S2peDKd2GiHPffMuBRB2ZlqqNf8-E0pY"
-        },
-        {
-          "url": "https://www.al.com/sports/2026/12/arkansas-state-apparently-not-hiring-hugh-freeze-or-bobby-petrino-after-all.html",
-          "title": "Arkansas State not hiring Hugh Freeze or Bobby Petrino after all",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaigXI4KAm9hOSAgQqc6weIb3lAmxoVJvQxx6SMriEZkSzerUXdUGcLGRV1ac"
-        },
-        {
-          "url": "https://coryhoguesports.substack.com/p/sfa-head-coach-search-names-to-watch",
-          "title": "SFA Football: Six Head Coach Candidates",
-          "publisher": "Substack",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0yhYAzTjS7Q1v7VejJqFJ-HgMwUq6bWr1nYgB5WQLCWWzsZMm6m8q8BJX00M"
-        }
-      ]
-    },
-    {
-      "query": "wisconsin vs marquette",
+      "query": "winter weather advisory",
       "approx_searches": "2000+",
-      "published_at": "2026-12-05T19:00:00Z",
+      "published_at": "2026-12-05T19:30:00Z",
       "related_news_urls": [
-        "https://www.jsonline.com/story/sports/college/marquette/2026/12/04/marquette-wisconsin-rivalry-shaka-smart-greg-gard-ncaa-tournament-hopes/93067369007/",
-        "https://247sports.com/college/wisconsin/article/wisconsin-badgers-greg-gard-marquette-golden-eagles-shaka-smart-293883258/",
-        "https://www.anonymouseagle.com/marquette-mens-basketball/41379/golden-eagles-game-preview-wisconsin-badgers"
+        "https://county17.com/2026/12/05/gillette-under-winter-weather-advisory-until-sunday/",
+        "https://county17.com/2026/12/03/warm-thursday-sunny-skies-expected-in-gillette-with-snow-coming-this-weekend/",
+        "https://county17.com/2026/11/30/gillettes-thanksgiving-weekend-snow-to-melt-as-warmth-arrives/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4O5cEsm6teO97OjzDKmubzkzN9e_9J8MDu4KwQkThm6Vu_4rc-bwF32F9zbU",
-      "image_credit": "Milwaukee Journal Sentinel",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcRTxd8x8pIBawtrD3vh653Z9Kp7DlAX5wwkMQjhOJMQx4owTA1PeNLLplmGU",
+      "image_credit": "County 17",
       "news": [
         {
-          "url": "https://www.jsonline.com/story/sports/college/marquette/2026/12/04/marquette-wisconsin-rivalry-shaka-smart-greg-gard-ncaa-tournament-hopes/93067369007/",
-          "title": "Marquette-Wisconsin rivalry has added desperation this season",
-          "publisher": "Milwaukee Journal Sentinel",
+          "url": "https://county17.com/2026/12/05/gillette-under-winter-weather-advisory-until-sunday/",
+          "title": "Gillette under Winter Weather Advisory until Sunday",
+          "publisher": "County 17",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4O5cEsm6teO97OjzDKmubzkzN9e_9J8MDu4KwQkThm6Vu_4rc-bwF32F9zbU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcRTxd8x8pIBawtrD3vh653Z9Kp7DlAX5wwkMQjhOJMQx4owTA1PeNLLplmGU"
         },
         {
-          "url": "https://247sports.com/college/wisconsin/article/wisconsin-badgers-greg-gard-marquette-golden-eagles-shaka-smart-293883258/",
-          "title": "Preview: Wisconsin Badgers vs. Marquette Golden Eagles",
+          "url": "https://county17.com/2026/12/03/warm-thursday-sunny-skies-expected-in-gillette-with-snow-coming-this-weekend/",
+          "title": "Warm Thursday, sunny skies expected in Gillette; snow coming this weekend",
+          "publisher": "County 17",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ_wIGUVa_XHCCgZ8TnU69aRmsPNpqYXWFwTXvAjp4XxYJ9tuOzkn89glIcCg"
+        },
+        {
+          "url": "https://county17.com/2026/11/30/gillettes-thanksgiving-weekend-snow-to-melt-as-warmth-arrives/",
+          "title": "Gillette’s Thanksgiving weekend snow to melt as warmth arrives",
+          "publisher": "County 17",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtk-RAKKJlhcBQmGTLIomfGujCB9iOAebb57XHceqY9zawh974I-iQOXcgynM"
+        }
+      ]
+    },
+    {
+      "query": "dan hicks",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T19:30:00Z",
+      "related_news_urls": [
+        "https://golf.com/news/dan-hicks-intern-this-week-hicks-chair/",
+        "https://golfweek.usatoday.com/story/sports/golf/pga/2026/11/30/hero-world-challenge-2026-steve-sands-nbc-announcer/93020381007/",
+        "https://nypost.com/2026/12/01/sports/nbc-selects-steve-sands-as-play-by-play-man-for-first-golf-event-after-dan-hicks-death/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJZHYE6NlkLMz87kQzJgEfVQ-9u3UExcOEYmroD11rj0tzIsqoU60bKzXQEEo",
+      "image_credit": "GOLF.com",
+      "news": [
+        {
+          "url": "https://golf.com/news/dan-hicks-intern-this-week-hicks-chair/",
+          "title": "He was Dan Hicks’ intern. This week, he’ll be in Hicks’ chair",
+          "publisher": "GOLF.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJZHYE6NlkLMz87kQzJgEfVQ-9u3UExcOEYmroD11rj0tzIsqoU60bKzXQEEo"
+        },
+        {
+          "url": "https://golfweek.usatoday.com/story/sports/golf/pga/2026/11/30/hero-world-challenge-2026-steve-sands-nbc-announcer/93020381007/",
+          "title": "NBC turns to familiar voice for Hero World Challenge coverage after Dan Hicks' passing",
+          "publisher": "Golfweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpqwvTOufdOFSaIL2uyFmMpxQ7KEF05CFX0motasuwNpoD0GpbNo3mkAZNkqw"
+        },
+        {
+          "url": "https://nypost.com/2026/12/01/sports/nbc-selects-steve-sands-as-play-by-play-man-for-first-golf-event-after-dan-hicks-death/",
+          "title": "NBC decides on play-by-play man for first golf event after Dan Hicks’ death",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJb6VszqCDn-m8rrQ9tCl1vdwTMxa1JGwa210Axw1-US82UuE8UupNQmUkCOw"
+        }
+      ]
+    },
+    {
+      "query": "matt guerrieri",
+      "approx_searches": "500+",
+      "published_at": "2026-12-05T19:30:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/florida-state/article/fsu-football-glenn-schumann-matt-guerrieri-293695750/",
+        "https://www.tallahassee.com/story/sports/college/fsu/football/2026/12/05/matt-guerrieri-florida-state-seminoles-football-defensive-coordinator-hire/93040983007/",
+        "https://seminoles.com/news/2026/12/5/football-matt-guerrieri-hired-as-defensive-coordinator"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRisLP_mCFr1ySPbFRFYy58O5ClqkgV0jCzuLWvwCnHpqgIgPxM6SEl-FR73Tg",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/florida-state/article/fsu-football-glenn-schumann-matt-guerrieri-293695750/",
+          "title": "Glenn Schumann hires Matt Guerrieri from Ohio State as defensive coordinator",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjLE2aSeDkAhGQIBlubiT4RW18cUFTP5pbFeNLfsoMIyRtmzgZRkKiLOmepXE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRisLP_mCFr1ySPbFRFYy58O5ClqkgV0jCzuLWvwCnHpqgIgPxM6SEl-FR73Tg"
         },
         {
-          "url": "https://www.anonymouseagle.com/marquette-mens-basketball/41379/golden-eagles-game-preview-wisconsin-badgers",
-          "title": "Get To Know A Marquette Basketball Opponent: Wisconsin-Madison",
-          "publisher": "Anonymous Eagle",
+          "url": "https://www.tallahassee.com/story/sports/college/fsu/football/2026/12/05/matt-guerrieri-florida-state-seminoles-football-defensive-coordinator-hire/93040983007/",
+          "title": "FSU football lands Matt Guerrieri as next defensive coordinator",
+          "publisher": "Tallahassee Democrat",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR17r9q9JZIK26pMJIxGgULzhCOm220_j5fs4hKqEZMc8La-zFPJZAF2jTPQp0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjBeov3YtnER2CETlzU97iX5Y3yYKrdOElsZtnX0LxSykEVXpN7Ihyg9yYtps"
+        },
+        {
+          "url": "https://seminoles.com/news/2026/12/5/football-matt-guerrieri-hired-as-defensive-coordinator",
+          "title": "Matt Guerrieri Hired as Defensive Coordinator",
+          "publisher": "Seminoles.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmfR8iPGGiyfVsNTjbvwME6fI64g55M2YO-r_ac76I1J6GlWsxtxNK8dUbt8I"
         }
       ]
     },
     {
-      "query": "ufc events",
+      "query": "berkshire hathaway warren buffett",
       "approx_searches": "500+",
-      "published_at": "2026-12-05T19:00:00Z",
+      "published_at": "2026-12-05T19:30:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/mma/articles/dana-white-accidentally-leaks-ufc-142803723.html",
-        "https://www.si.com/fannation/mma/news/ufc-leaks-next-fights-sean-strickland-jorge-masvidal",
-        "https://www.mmamania.com/latest-news/489786/strickland-vs-imavov-2-masvidal-vs-perry-dana-white-accidentally-leaks-ufc-337-matchmaker-board-pic"
+        "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+        "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f",
+        "https://www.economist.com/by-invitation/2026/12/03/warren-buffetts-success-was-down-to-discipline-and-humility-but-also-to-a-special-operational-model"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFvBLlr8Fn9WAgl5tyEOT0ssSvVJBzzvL1hOoTynfHqNcN28FvNtJG-dKrMcQ",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfoBC8V2IZLqnjyYEJV8pG_3N30Rox6ZZN4dNsL1CKgXP95-pbh2eWqTM44Yw",
+      "image_credit": "CNBC",
       "news": [
         {
-          "url": "https://sports.yahoo.com/mma/articles/dana-white-accidentally-leaks-ufc-142803723.html",
-          "title": "Dana White accidentally leaks UFC 337 main and co-main events",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+          "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFvBLlr8Fn9WAgl5tyEOT0ssSvVJBzzvL1hOoTynfHqNcN28FvNtJG-dKrMcQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfoBC8V2IZLqnjyYEJV8pG_3N30Rox6ZZN4dNsL1CKgXP95-pbh2eWqTM44Yw"
         },
         {
-          "url": "https://www.si.com/fannation/mma/news/ufc-leaks-next-fights-sean-strickland-jorge-masvidal",
-          "title": "UFC Leaks Next Fights for Sean Strickland & Jorge Masvidal",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f",
+          "title": "Exclusive | Buffett Kept Activists at Bay. Now Berkshire’s Board Is Bracing for New Threats.",
+          "publisher": "WSJ",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRloZOR-PUXr35XKIdQVfKeErTIp0taGnpwRI-Oi8s7QCIhPwLWCkRxt7_gqGg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQan-Wd29prI5zfcaslXmsJpEAei1y1hFN01-RN18bA118mdh384SpD_CIw9oA"
         },
         {
-          "url": "https://www.mmamania.com/latest-news/489786/strickland-vs-imavov-2-masvidal-vs-perry-dana-white-accidentally-leaks-ufc-337-matchmaker-board-pic",
-          "title": "Strickland vs. Imavov 2? Masvidal vs. Perry? White Accidentally Leaks UFC 337 Matchups",
-          "publisher": "MMA Mania",
+          "url": "https://www.economist.com/by-invitation/2026/12/03/warren-buffetts-success-was-down-to-discipline-and-humility-but-also-to-a-special-operational-model",
+          "title": "Warren Buffett’s success was down to discipline and humility, but also to a special operational model",
+          "publisher": "The Economist",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1xHTz9HPxVD-WZO0JSDTW6fDvKm0CtVWCEbmYLZ2Iq8kgodk5_jxOSPqhhFw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfGq3_SwDCsJ2tPPQGqdsYf5saj07OXLw4QrXjFvL9LBFFn333fZhdDGHVt4E"
+        }
+      ]
+    },
+    {
+      "query": "mobland season 3 cast departures",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T19:30:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66141130/?ref_=nm_nwr_1",
+        "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/04/stanley-tucci-joins-mobland-season-3/93083882007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLmlkLxEIrFuWm-H4Js9Vu2duPlnXWvH9DvBU-4R92od1metpZcnZ9YIZaoI8",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66141130/?ref_=nm_nwr_1",
+          "title": "MobLand Season 3 Officially Loses Biggest Villain After Stanley Tucci Casting",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLmlkLxEIrFuWm-H4Js9Vu2duPlnXWvH9DvBU-4R92od1metpZcnZ9YIZaoI8"
+        },
+        {
+          "url": "https://deadline.com/2026/12/mobland-stanley-tucci-season-3-returning-cast-1237239345/",
+          "title": "‘MobLand’ Adds Stanley Tucci As Series Regular, Confirms Season 3 Returning Cast",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDa02xgGJN-yXTi8jzUflCa5ixwu1WNVJVnhCXVP6j8N0sY_YmE9zKQEwQ3RE"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/04/stanley-tucci-joins-mobland-season-3/93083882007/",
+          "title": "Who is Stanley Tucci playing in 'MobLand' Season 3? Villainous role revealed",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO8d3fwqytDOzgjKdXGJtWZ4A48_jjQTostZu6CI6a38NdqBdVAVmPaKAu_v4"
+        }
+      ]
+    },
+    {
+      "query": "tcu vs notre dame",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T19:30:00Z",
+      "related_news_urls": [
+        "https://fightingirish.com/news/2026/12/04/11-saturday-showdown-with-tcu",
+        "https://irishsportsdaily.com/s/28724/game-thread-tcu-at-notre-dame",
+        "https://www.on3.com/teams/notre-dame-fighting-irish/news/why-saturdays-game-will-test-notre-dame-mens-basketball-to-do-what-it-hasnt-done-in-the-past/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkIb6mxMp4D1bicAqjSBH-zJ0s175nlmrcwj-J64AgNxzPl6UCjxuJtSih7CI",
+      "image_credit": "Notre Dame Fighting Irish",
+      "news": [
+        {
+          "url": "https://fightingirish.com/news/2026/12/04/11-saturday-showdown-with-tcu",
+          "title": "11. Saturday Showdown With TCU",
+          "publisher": "Notre Dame Fighting Irish",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkIb6mxMp4D1bicAqjSBH-zJ0s175nlmrcwj-J64AgNxzPl6UCjxuJtSih7CI"
+        },
+        {
+          "url": "https://irishsportsdaily.com/s/28724/game-thread-tcu-at-notre-dame",
+          "title": "Game Thread | TCU at Notre Dame",
+          "publisher": "Irish Sports Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2krAj8JMsBRGaEslYonluRwLD0UZyjmUD-d2Q2fPBjJ-Y5QK42xvd9vA4NS4"
+        },
+        {
+          "url": "https://www.on3.com/teams/notre-dame-fighting-irish/news/why-saturdays-game-will-test-notre-dame-mens-basketball-to-do-what-it-hasnt-done-in-the-past/",
+          "title": "Why Saturday's game will test Notre Dame men's basketball to do what it hasn't done in the past",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR516EMYMfSu0rCcPIts3nJoAoSseWRDrXMGzApFpa4Hyvd2vWtAUBgV0G5PMI"
+        }
+      ]
+    },
+    {
+      "query": "nm state vs new mexico",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T19:30:00Z",
+      "related_news_urls": [
+        "https://golobos.com/news/2026/12/04/rio-grande-rivalry-resumes-saturday-afternoon-at-the-pit",
+        "https://www.foxsports.com/articles/cbk/new-mexico-hosts-new-mexico-state-after-halls-40point-outing",
+        "https://www.elpasotimes.com/story/sports/college/2026/12/05/nmsu-mens-basketball-team-seeks-to-continue-win-streak-vs-unm/93086185007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZDrBfPzwWZKDdtk109_ff-yr-h62OW18utKYnGA9nxf8dRCgGFJI_dGVE7xk",
+      "image_credit": "New Mexico Lobos",
+      "news": [
+        {
+          "url": "https://golobos.com/news/2026/12/04/rio-grande-rivalry-resumes-saturday-afternoon-at-the-pit",
+          "title": "Rio Grande Rivalry Resumes Saturday Afternoon at The Pit",
+          "publisher": "New Mexico Lobos",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZDrBfPzwWZKDdtk109_ff-yr-h62OW18utKYnGA9nxf8dRCgGFJI_dGVE7xk"
+        },
+        {
+          "url": "https://www.foxsports.com/articles/cbk/new-mexico-hosts-new-mexico-state-after-halls-40point-outing",
+          "title": "New Mexico hosts New Mexico State after Hall's 40-point outing",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZZbMDYyeJQpeciPrvCnbboR9O0J49FLr4Mwf6F2WyEgGvcuYLtPUOQwqclDs"
+        },
+        {
+          "url": "https://www.elpasotimes.com/story/sports/college/2026/12/05/nmsu-mens-basketball-team-seeks-to-continue-win-streak-vs-unm/93086185007/",
+          "title": "UNM Lobos, NMSU Aggies meet up for 231st time in men's basketball",
+          "publisher": "El Paso Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0It7yqMwlCYgQl0WbSAyVRPuzU967apYYoMeNV7WRYvSWQKqB8GS2nXhfNnE"
         }
       ]
     }
