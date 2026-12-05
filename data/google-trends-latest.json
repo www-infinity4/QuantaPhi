@@ -3,17 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-05T12:32:51.320135Z",
+  "checked_at": "2026-12-05T13:01:15.652760Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "racing santander vs deportivo",
+      "query": "st jude marathon 2026",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T12:40:00Z",
+      "related_news_urls": [
+        "https://wreg.com/news/over-23000-to-run-in-st-judes-25th-anniversary-race/",
+        "https://dailymemphian.com/article/69053/st-jude-mata-memphis-police-detail-road-closures",
+        "https://www.fox13memphis.com/news/running-the-st-jude-marathon-what-to-know-about-the-weather-and-your-health/article_fb036cb6-03c6-4847-82d0-a5f1992db040.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6RsigjXaXJKoHKKzJpM2o0nmjgvOP3HttCjRDMG74INwt4IfAhY-kOmcjn7o",
+      "image_credit": "WREG.com",
+      "news": [
+        {
+          "url": "https://wreg.com/news/over-23000-to-run-in-st-judes-25th-anniversary-race/",
+          "title": "Over 23,000 to run in St. Jude’s 25th Memphis Marathon",
+          "publisher": "WREG.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6RsigjXaXJKoHKKzJpM2o0nmjgvOP3HttCjRDMG74INwt4IfAhY-kOmcjn7o"
+        },
+        {
+          "url": "https://dailymemphian.com/article/69053/st-jude-mata-memphis-police-detail-road-closures",
+          "title": "‘Treat the day almost like it’s a snow day’: Memphis braces for St. Jude marathon closures",
+          "publisher": "Daily Memphian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzOqQuAV15IiKuArS-k-R1yvr4kthZZnjkjLDTTWoknQbIcWrHtDiw8CvVB30"
+        },
+        {
+          "url": "https://www.fox13memphis.com/news/running-the-st-jude-marathon-what-to-know-about-the-weather-and-your-health/article_fb036cb6-03c6-4847-82d0-a5f1992db040.html",
+          "title": "Running the St. Jude Marathon? What to know about the weather and your health",
+          "publisher": "FOX13 Memphis",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM5LKndRWiboY0zfra3x8Se0QoxSKz7FgcrAbbUxqSp8AsAOUyTrowbPInQ2w"
+        }
+      ]
+    },
+    {
+      "query": "grand theft auto",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T12:30:00Z",
+      "related_news_urls": [
+        "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin?utm_source=facebook_feed&amp;utm_medium=o_social&amp;utm_campaign=00%3Aclr026-single-presave-20261204&amp;fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-m8fkpfeBrjxn8sUv7lrO5e9ltdeGFVzR5XSnj2POhSHPSPcTdFgcz7RtQlg_aem_fmx4WKhMaieFo6uJi5F_LQ",
+        "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
+        "https://www.theverge.com/games/1050391/rockstar-is-releasing-another-gta-album-and-larry-latenights-addicted-is-the-lead-single"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHx0poGJwVfHn1HI6cXArWKSpY-VIPpQefuv7yYdc9hEy1-DBuepwq4DfnKHQ",
+      "image_credit": "Rockstar Games",
+      "news": [
+        {
+          "url": "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin?utm_source=facebook_feed&amp;utm_medium=o_social&amp;utm_campaign=00%3Aclr026-single-presave-20261204&amp;fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-m8fkpfeBrjxn8sUv7lrO5e9ltdeGFVzR5XSnj2POhSHPSPcTdFgcz7RtQlg_aem_fmx4WKhMaieFo6uJi5F_LQ",
+          "title": "CircoLoco Records Presents Vice City Dreamin’",
+          "publisher": "Rockstar Games",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHx0poGJwVfHn1HI6cXArWKSpY-VIPpQefuv7yYdc9hEy1-DBuepwq4DfnKHQ"
+        },
+        {
+          "url": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
+          "title": "GTA 6 Officially Gets a Brand New Release in March 2027",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF5-djeU5rD_NBYHzGLV7ibsVfbf6sYbHaKk-t7l3QvluQTlOhSyAaceiZvSw"
+        },
+        {
+          "url": "https://www.theverge.com/games/1050391/rockstar-is-releasing-another-gta-album-and-larry-latenights-addicted-is-the-lead-single",
+          "title": "Rockstar is releasing another GTA album, and Larry Latenight’s Addicted is the lead single.",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSs-tFgK_v_z6zyWqvJ4GiXzmcOCl2dosqjGkfBsK8jZz0C7MwiOfscR4beeiE"
+        }
+      ]
+    },
+    {
+      "query": "middlesbrough vs derby county",
       "approx_searches": "200+",
+      "published_at": "2026-12-05T12:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/live/cm0qjpyjlv1jt",
+        "https://www.tvguide.co.uk/schedule/3c213b60-2589-5f88-9cb0-fffa145b7ff2/live-efl",
+        "https://www.whoscored.com/articles/L738T_VsXkKr45imVvOsow/show/cng111-20261205-middlesbrough-vs-derby-prediction-1796445295"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3oglu9LF9qsc3VF_0BOBX6uyai11re9ZGgjiHC1n_z_-IVHsfVWPl8vos_RQ",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/live/cm0qjpyjlv1jt",
+          "title": "Middlesbrough v Derby County: Championship stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3oglu9LF9qsc3VF_0BOBX6uyai11re9ZGgjiHC1n_z_-IVHsfVWPl8vos_RQ"
+        },
+        {
+          "url": "https://www.tvguide.co.uk/schedule/3c213b60-2589-5f88-9cb0-fffa145b7ff2/live-efl",
+          "title": "Live EFL on Sky Sports + HD: full details and when it's on",
+          "publisher": "TVGuide.co.uk",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd69slIjoxp8do4YInazSJ_h6X20p89MIKMfxxqm4UVCdi4vGfl0jKIdtAVB0"
+        },
+        {
+          "url": "https://www.whoscored.com/articles/L738T_VsXkKr45imVvOsow/show/cng111-20261205-middlesbrough-vs-derby-prediction-1796445295",
+          "title": "Middlesbrough vs Derby: Lineups, Prediction, Odds & Bet Builder Tip",
+          "publisher": "WhoScored.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM8z45tKvsaZwKpdDGCN3nMqANpmxGsKQRaFSuuoAG8DUIvL-eOtWqxDpzSQ0"
+        }
+      ]
+    },
+    {
+      "query": "russia ukraine war",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T12:30:00Z",
+      "related_news_urls": [
+        "https://news.sky.com/story/ukraine-war-latest-russia-not-serious-about-ending-conflict-rubio-tells-nato-allies-12541713",
+        "https://www.cnn.com/2026/12/04/europe/russia-likely-fake-phone-call-analysis-intl",
+        "https://www.bbc.com/news/articles/c6kgvyl8405jo"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYVy4Yq1_xgRq8U9J2HrXAMTtSurmLYEIZR_Ie6OcmNF-iekyoUDZMAhtDYvg",
+      "image_credit": "Sky News",
+      "news": [
+        {
+          "url": "https://news.sky.com/story/ukraine-war-latest-russia-not-serious-about-ending-conflict-rubio-tells-nato-allies-12541713",
+          "title": "Ukraine war latest: Spy boss tallies Russian casualties - which show 'it's not working'",
+          "publisher": "Sky News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYVy4Yq1_xgRq8U9J2HrXAMTtSurmLYEIZR_Ie6OcmNF-iekyoUDZMAhtDYvg"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/04/europe/russia-likely-fake-phone-call-analysis-intl",
+          "title": "Russia is amplifying a phone call Britain and France say never happened. Here’s why",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsfg64ZhN0fwASdx6103-L3avwssg0iPABxSpmn1gTwEeXdvo_pUghWFP3VQE"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c6kgvyl8405jo",
+          "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRBRbMKXzv6Rwgr6tY_0vt46gGTCvf0MnTimD3Z0gA4EcPp4C3M0ZncyOOj5M"
+        }
+      ]
+    },
+    {
+      "query": "jazz chisholm jr.",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T12:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/mlb/articles/yankees-learn-harsh-truth-jazz-002403092.html",
+        "https://www.mlb.com/news/jazz-chisholm-blue-jays-contract",
+        "https://www.nytimes.com/athletic/7826017/2026/11/30/blue-jays-pre-lockout-offseason-spending-spree/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Ah7F8oqlTsLPstaMF1SjtrE053jAkPvdlwTYzfMo2zmMbx225xMSBN81ayE",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/yankees-learn-harsh-truth-jazz-002403092.html",
+          "title": "Yankees Learn Harsh Truth After Jazz Chisholm Jr. Joins Blue Jays",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Ah7F8oqlTsLPstaMF1SjtrE053jAkPvdlwTYzfMo2zmMbx225xMSBN81ayE"
+        },
+        {
+          "url": "https://www.mlb.com/news/jazz-chisholm-blue-jays-contract",
+          "title": "Jazz, Blue Jays agree to one-year deal with player option for '28",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbnoHoUVssmEgJIwx-7PlYzaNv76WT0Odux8x-3clrQLJXihKNvzLlznHmwv8"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7826017/2026/11/30/blue-jays-pre-lockout-offseason-spending-spree/",
+          "title": "Blue Jays celebrate their $215 million spending spree ahead of baseball’s looming lockout",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMpgOj__L9WXxkkDswbU96ZA4a3Q2_e3uT0rWVFKWImD3bI8t1HZ-dKx7RqBc"
+        }
+      ]
+    },
+    {
+      "query": "new york yankees",
+      "approx_searches": "200+",
+      "published_at": "2026-12-05T12:30:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/04/sports/yankees-hire-joe-espada-as-senior-director-of-player-development/",
+        "https://www.nytimes.com/athletic/7824165/2026/12/04/joe-espada-yankees-hire-baseball-development/",
+        "https://www.mlbtraderumors.com/2026/12/yankees-hire-joe-espada-player-development-senior-director.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1dyPaN42ax90RpNJVFcxAeEK3ZqL8FPxPI-5qMuqAsqXt_Js9mulZt3wFCi0",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/04/sports/yankees-hire-joe-espada-as-senior-director-of-player-development/",
+          "title": "Exclusive | Yankees hire ex-Astros manager Joe Espada for prominent player development role",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1dyPaN42ax90RpNJVFcxAeEK3ZqL8FPxPI-5qMuqAsqXt_Js9mulZt3wFCi0"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7824165/2026/12/04/joe-espada-yankees-hire-baseball-development/",
+          "title": "Yankees to hire Joe Espada as senior director of baseball development: Source - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIXnbVGjeKB8BLytQKiWnPZFK8xhUs4diR_gd0MXkK2iDV4oh-dvIj-Cs4DJ8"
+        },
+        {
+          "url": "https://www.mlbtraderumors.com/2026/12/yankees-hire-joe-espada-player-development-senior-director.html",
+          "title": "Yankees Add Joe Espada To Player Development Department",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa_orulksefX7FgqewbDdYCHZS9Ul6koQecDvslzLV0yhsVHCRd9bFqyXzsOs"
+        }
+      ]
+    },
+    {
+      "query": "fencing",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T12:30:00Z",
+      "related_news_urls": [
+        "https://thedig.howard.edu/all-stories/howard-university-add-varsity-fencing-becoming-first-hbcu-launch-ncaa-fencing-program",
+        "https://www.modbee.com/sports/college/article318361750.html",
+        "https://www.becauseofthemwecan.com/howard-university-makes-history-with-plans-to-launch-an-ncaa-varsity-fencing-program/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8qp-Q4kohbQX_BEEhPjocLZzEX5EO_SHc_TW68RRPOIIVJJLbQGjhZKgXxeE",
+      "image_credit": "The Dig at Howard University",
+      "news": [
+        {
+          "url": "https://thedig.howard.edu/all-stories/howard-university-add-varsity-fencing-becoming-first-hbcu-launch-ncaa-fencing-program",
+          "title": "Howard University to Add Varsity Fencing, Becoming First HBCU to Launch an NCAA Fencing Program",
+          "publisher": "The Dig at Howard University",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8qp-Q4kohbQX_BEEhPjocLZzEX5EO_SHc_TW68RRPOIIVJJLbQGjhZKgXxeE"
+        },
+        {
+          "url": "https://www.modbee.com/sports/college/article318361750.html",
+          "title": "NCAA Fencing Returns to an HBCU After More Than 50 Years",
+          "publisher": "Modesto Bee",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWPcysDpnqBIp-hJdVefV43Z3vun_4s0J3dvQFz9RWIhaGBLpGkBcYPgE-tzk"
+        },
+        {
+          "url": "https://www.becauseofthemwecan.com/howard-university-makes-history-with-plans-to-launch-an-ncaa-varsity-fencing-program/",
+          "title": "Howard University Makes History With Plans To Launch An NCAA Varsity Fencing Program",
+          "publisher": "Because of Them We Can",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX98SUqvqLhMv0aHT15C-pmo6MhWmp9mg0Oc3lbRj34cDE-ge4oerZrroShDE"
+        }
+      ]
+    },
+    {
+      "query": "illinois lottery",
+      "approx_searches": "100+",
+      "published_at": "2026-12-05T12:30:00Z",
+      "related_news_urls": [
+        "https://www.pjstar.com/story/news/local/2026/12/04/illinois-lottery-results-friday-december-4-2026/93098636007/",
+        "https://www.pjstar.com/story/news/local/2026/12/02/illinois-lottery-results-wednesday-december-2-2026/93063882007/",
+        "https://www.pjstar.com/story/news/local/2026/11/29/illinois-lottery-results-sunday-november-29-2026/93013691007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc",
+      "image_credit": "Peoria Journal Star",
+      "news": [
+        {
+          "url": "https://www.pjstar.com/story/news/local/2026/12/04/illinois-lottery-results-friday-december-4-2026/93098636007/",
+          "title": "Illinois Lottery Mega Millions, Pick 3 results for Dec. 4, 2026",
+          "publisher": "Peoria Journal Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc"
+        },
+        {
+          "url": "https://www.pjstar.com/story/news/local/2026/12/02/illinois-lottery-results-wednesday-december-2-2026/93063882007/",
+          "title": "Illinois Lottery Powerball, Pick 3 results for Dec. 2, 2026",
+          "publisher": "Peoria Journal Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc"
+        },
+        {
+          "url": "https://www.pjstar.com/story/news/local/2026/11/29/illinois-lottery-results-sunday-november-29-2026/93013691007/",
+          "title": "Illinois Lottery Pick 3, Pick 4 results for Nov. 29, 2026",
+          "publisher": "Peoria Journal Star",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0st-0ym5qaMhss_iCqbD63kMDbonumvwkExSHMJKk071y4TsMDE22o1eguUc"
+        }
+      ]
+    },
+    {
+      "query": "college board",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-05T12:20:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+        "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline",
+        "https://www.yahoo.com/news/us/articles/college-board-says-basic-student-202936483.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryZ-z0two9Gf0HNQEnBE_ZaqhGvKejfXxoM6EeQJFouhxCArGtFDyS7Jl7dY",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
+          "title": "College Board says hackers likely used AI to access student accounts",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTryZ-z0two9Gf0HNQEnBE_ZaqhGvKejfXxoM6EeQJFouhxCArGtFDyS7Jl7dY"
+        },
+        {
+          "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline",
+          "title": "Effects of College Board Hack Continue Into Dec. 1 Deadline",
+          "publisher": "Inside Higher Ed",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGpaTheeES8Ff3RxtBdmZuVQYfvM8iQacBj5zAZlfKtCs-hyxW8LEdc0JGUMo"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/college-board-says-basic-student-202936483.html",
+          "title": "College Board breach keeps financial aid system down for Connecticut colleges",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdcrjNOJ7pUfAEm-YEei4FHpy2AwCqnjO73928dxE3QPi-hlt2E1mDCE701Uo"
+        }
+      ]
+    },
+    {
+      "query": "racing santander vs deportivo",
+      "approx_searches": "500+",
       "published_at": "2026-12-05T12:20:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/c6rmgx0ge8vnt",
         "https://www.tufutbolero.com/en/news/racing-deportivo-saturday-racing-have-won-all-five-recent-e1c2aa",
-        "https://www.oddschecker.com/tips/football/spanish-primera-division/cng101-20261205-racing-santander-vs-deportivo-a-coruna-predictions-bet-builder-tips-lineups-odds"
+        "https://www.foxsports.com/soccer/la-liga-racing-sant-vs-deportivo-dec-05-2026-game-boxscore-909097"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoGS2ZjeBB5piMnzybQWEamwGv2uzjaq9thU5Mc737UyiQIN8l_g2RPPgTrTg",
       "image_credit": "BBC",
@@ -33,326 +348,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGsbA4cYcR7rPqD4mnMcs7UtOh7Oabvzoey4QHhQDeyB_yUWdPrBgKCrvafuQ"
         },
         {
-          "url": "https://www.oddschecker.com/tips/football/spanish-primera-division/cng101-20261205-racing-santander-vs-deportivo-a-coruna-predictions-bet-builder-tips-lineups-odds",
-          "title": "Racing Santander vs Deportivo A Coruna: Lineups, Prediction, Betting Tips & Odds",
-          "publisher": "Oddschecker",
+          "url": "https://www.foxsports.com/soccer/la-liga-racing-sant-vs-deportivo-dec-05-2026-game-boxscore-909097",
+          "title": "Racing Sant. vs. Deportivo - Live Score - December 05, 2026",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBWm9JCVD2GC-tI_phwVoLxvRGCzv65lBI4Bzk66W3XIP7dkNl9BRYZ9OwyAg"
-        }
-      ]
-    },
-    {
-      "query": "charlotte weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T12:20:00Z",
-      "related_news_urls": [
-        "https://www.islandpacket.com/news/weather-news/article318408617.html",
-        "https://www.newsbreak.com/first-coast-news-524566/5046784089691-fog-expected-to-impact-friday-morning-commute",
-        "https://hoodline.com/2026/12/foggy-morning-unseasonable-warmth-ahead-for-charleston/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwoSWcz7prawOIudYVVob0JZKuYUxdAQaFv1eEg2gHpatJ0iq-_73ECyTyayo",
-      "image_credit": "Hilton Head Island Packet",
-      "news": [
-        {
-          "url": "https://www.islandpacket.com/news/weather-news/article318408617.html",
-          "title": "Dense fog advisory issued for Tidal Berkeley and Charleston County until Saturday morning",
-          "publisher": "Hilton Head Island Packet",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwoSWcz7prawOIudYVVob0JZKuYUxdAQaFv1eEg2gHpatJ0iq-_73ECyTyayo"
-        },
-        {
-          "url": "https://www.newsbreak.com/first-coast-news-524566/5046784089691-fog-expected-to-impact-friday-morning-commute",
-          "title": "Fog expected to impact Friday morning commute",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKqqou8yWahioIlvjxEGFbgA8ORsCo_f-UAhZIDLUcMhvOEjca1DWIiuYk3o4"
-        },
-        {
-          "url": "https://hoodline.com/2026/12/foggy-morning-unseasonable-warmth-ahead-for-charleston/",
-          "title": "Charleston Weather Forecast: Fog, Warmth And Rising Rain Chances",
-          "publisher": "Hoodline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyhbSspLrtjsuOECEh5HbGn41J80iUt6KkLXixppTpkec0bMwl0ZcasmdLKVg"
-        }
-      ]
-    },
-    {
-      "query": "cbs renews ncis new york cupertino",
-      "approx_searches": "100+",
-      "published_at": "2026-12-05T12:20:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/ncis-new-york-cupertino-renewed-season-2-eternally-yours-1237239682/",
-        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/two-popular-cbs-shows-season-192459138.html",
-        "https://www.hollywoodreporter.com/tv/tv-news/ncis-new-york-cupertino-renewed-cbs-2027-28-1236768793/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpETh3gLm_deX3RPmd0H-NXTEkju6-MusHfpPGPU6kRYThkd1c_H47w9EDn5c",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/ncis-new-york-cupertino-renewed-season-2-eternally-yours-1237239682/",
-          "title": "‘NCIS: New York’ & ‘Cupertino’ Renewed For Season 2 By CBS",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpETh3gLm_deX3RPmd0H-NXTEkju6-MusHfpPGPU6kRYThkd1c_H47w9EDn5c"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/two-popular-cbs-shows-season-192459138.html",
-          "title": "Two Popular CBS Shows Get Season 2 Renewals, Release Date Windows",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj7KYFFDGenB-m_kGs_33vveZTxcgGXDpMS380tbf63zpKqNMxlDfHRD-sy1Y"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/ncis-new-york-cupertino-renewed-cbs-2027-28-1236768793/",
-          "title": "‘NCIS: New York’ and ‘Cupertino’ Renewed for Second Seasons at CBS",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo2_xGHcY6A-Ag_Kx6hZfqGKKCpijoK8GL4fsD7GZ4-g7nupKg7Ge10sVaM7o"
-        }
-      ]
-    },
-    {
-      "query": "racing de santander - deportivo",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T12:10:00Z",
-      "related_news_urls": [
-        "https://www.elmundo.es/deportes/futbol/laliga-ea-sports/racing-santander-deportivo/2026/12/05/01_0101_20261205_189_180-directo.html",
-        "https://as.com/futbol/primera/cualquier-tiempo-pasado-no-fue-mejor-f202612-n/",
-        "https://www.goal.com/es/noticias/villarreal-v-real-sociedad-canal-de-tv/blte0bfa106dd389b22"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQagIs9SaeC_BGWhku2WwEnEyCQLRODS7OkVjb-DvA_oomKxDy4pz7zsXx7iWM",
-      "image_credit": "El Mundo",
-      "news": [
-        {
-          "url": "https://www.elmundo.es/deportes/futbol/laliga-ea-sports/racing-santander-deportivo/2026/12/05/01_0101_20261205_189_180-directo.html",
-          "title": "Racing Santander - Deportivo en directo",
-          "publisher": "El Mundo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQagIs9SaeC_BGWhku2WwEnEyCQLRODS7OkVjb-DvA_oomKxDy4pz7zsXx7iWM"
-        },
-        {
-          "url": "https://as.com/futbol/primera/cualquier-tiempo-pasado-no-fue-mejor-f202612-n/",
-          "title": "Cualquier tiempo pasado no fue mejor",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZrjlfFb3gEMwkyJSbESd6-pLYF2YCQjEWvcy7nBlWspWNHShNVmkwKCijA4U"
-        },
-        {
-          "url": "https://www.goal.com/es/noticias/villarreal-v-real-sociedad-canal-de-tv/blte0bfa106dd389b22",
-          "title": "Horario y dónde ver el Villarreal vs Real Sociedad: canal de TV, dial y opciones para verlo online",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGf-QG6ApwUX5JEj0tujSztteiSzszF33leC3IqYDBtsWO_6a-u9zOEeD8rlA"
-        }
-      ]
-    },
-    {
-      "query": "mark cuban crypto market comments",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T12:10:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html",
-        "https://www.fastcompany.com/91653337/mark-cuban-speaks-out-amid-crypto-cryptocurrency-bitcoin-btc-price-crash-i-was-wrong",
-        "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/billionaire-mark-cuban-is-disappointed-with-crypto-CjLHf1WPO9FVJU5TauL7"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIrQERl6c-sXQzv2lQ-PDVdGzRmCxAQXGIVrRDdScG2qx3Q6fV0d10b6Ekjq4",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/crypto/article/mark-cuban-still-owns-millions-in-crypto-his-brutal-warning-should-worry-bitcoin-bulls-105228158.html",
-          "title": "Mark Cuban still owns millions in crypto. His brutal warning should worry bitcoin bulls",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIrQERl6c-sXQzv2lQ-PDVdGzRmCxAQXGIVrRDdScG2qx3Q6fV0d10b6Ekjq4"
-        },
-        {
-          "url": "https://www.fastcompany.com/91653337/mark-cuban-speaks-out-amid-crypto-cryptocurrency-bitcoin-btc-price-crash-i-was-wrong",
-          "title": "Mark Cuban speaks out amid cryptocurrency, Bitcoin price crash: ‘I was wrong’",
-          "publisher": "Fast Company",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8Z234c9VePeh_wdJnJgPZccRVYGMNqUwoNp1mLLbIK26xGBtQFy91PvuBSQQ"
-        },
-        {
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/billionaire-mark-cuban-is-disappointed-with-crypto-CjLHf1WPO9FVJU5TauL7",
-          "title": "Billionaire Mark Cuban Is Disappointed With Crypto",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_Oc9iI9kh9_HeKsajbXccXj-Dfxof-7UJcvWxrG51zrC4p4amUXmqpUlJ730"
-        }
-      ]
-    },
-    {
-      "query": "from",
-      "approx_searches": "500+",
-      "published_at": "2026-12-05T12:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-        "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
-        "https://www.politico.com/news/2026/12/04/white-house-lawyers-provided-guidance-to-huangs-team-ahead-of-hill-appearance-01194779"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPfVzcPlYTNEkAqama3fQkyIA_w9tm_p1ztSEjMNO4m27ZXcojeA8oQhFzSoE",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-          "title": "In Interview With Lawmakers, Nvidia’s C.E.O. Said ‘I Do Not Recall’ 138 Times",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPfVzcPlYTNEkAqama3fQkyIA_w9tm_p1ztSEjMNO4m27ZXcojeA8oQhFzSoE"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
-          "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP8Y8mD0wjn_qxZVjxO96svcC6RyZlnQvUQJSlsn8mfFkq8Ri7rqxERNvBSQA"
-        },
-        {
-          "url": "https://www.politico.com/news/2026/12/04/white-house-lawyers-provided-guidance-to-huangs-team-ahead-of-hill-appearance-01194779",
-          "title": "White House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQeT1pN4nzgd13Yj0A0YMCJbzNcf4Jb1I860Rb3wAKY7o57uoMAZRZS7IdvgU"
-        }
-      ]
-    },
-    {
-      "query": "jesse eisenberg",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T12:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
-        "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
-        "https://deadline.com/2026/12/the-debut-jesse-eisenberg-julianne-moore-interview-1237235019/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7EF5YF93GZ029zyg_wUNHD2u3LWVNFdCjvPIXV2Z2xBWm3ahm7edLE_Q_r9k",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
-          "title": "Jesse Eisenberg Is Trying to Be Good, but Fame Keeps Getting in the Way",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7EF5YF93GZ029zyg_wUNHD2u3LWVNFdCjvPIXV2Z2xBWm3ahm7edLE_Q_r9k"
-        },
-        {
-          "url": "https://www.newyorker.com/magazine/2026/12/14/the-debut-movie-review",
-          "title": "Julianne Moore Embraces Method Madness in “The Debut”",
-          "publisher": "The New Yorker",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ49QFuhbFkrPI0GbjzlzJ2dop-qgyo1wTXa_papA6slW_QYMfAaCs3uoY2LE0"
-        },
-        {
-          "url": "https://deadline.com/2026/12/the-debut-jesse-eisenberg-julianne-moore-interview-1237235019/",
-          "title": "The Partnership: Writer-Director Jesse Eisenberg, Makes Beautiful Music With His Muse Julianne Moore in ‘The Debut’: “She Can Do Anything”",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQe_zg_RV6VP6GCEa0XpCPHdfyFchMbon6H2VHlloqU1gagSxNtt3nqtOW1E_Y"
-        }
-      ]
-    },
-    {
-      "query": "погода",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T12:10:00Z",
-      "related_news_urls": [
-        "https://kub-inform.ru/news/attraktsiony-ostanovyat-iz-za-morozov-v-parkah-krasnodara/",
-        "https://bloknot-krasnodar.ru/news/karuseli-v-parkakh-krasnodara-vstali-iz-za-moroza-2032103",
-        "https://kuban24.tv/item/chast-attraktsionov-v-parkah-krasnodara-snova-zakroyut-iz-za-moroza"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcrWXH-RL_axj3W9rQAdGuDvWnximw9_inXBsfBkLckmCX5y1DjtXXjpimhUM",
-      "image_credit": "Кубань Информ",
-      "news": [
-        {
-          "url": "https://kub-inform.ru/news/attraktsiony-ostanovyat-iz-za-morozov-v-parkah-krasnodara/",
-          "title": "Аттракционы остановят из-за морозов в парках Краснодара",
-          "publisher": "Кубань Информ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcrWXH-RL_axj3W9rQAdGuDvWnximw9_inXBsfBkLckmCX5y1DjtXXjpimhUM"
-        },
-        {
-          "url": "https://bloknot-krasnodar.ru/news/karuseli-v-parkakh-krasnodara-vstali-iz-za-moroza-2032103",
-          "title": "Карусели в парках Краснодара встали из-за мороза",
-          "publisher": "Блокнот Краснодар",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpCqTtmABYHvzTs34xwMlW_C4MLy8rO06u2xCNMxK6ME15dgVUjBfqua3cSdo"
-        },
-        {
-          "url": "https://kuban24.tv/item/chast-attraktsionov-v-parkah-krasnodara-snova-zakroyut-iz-za-moroza",
-          "title": "Часть аттракционов в парках Краснодара снова закроют из-за мороза",
-          "publisher": "Кубань 24",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUEO-fAQ2AcLI0PteNCn7D1OtnPgZtPeKt_QvAGnl3_M2OnYvuVLYBnBV5diA"
-        }
-      ]
-    },
-    {
-      "query": "天气",
-      "approx_searches": "200+",
-      "published_at": "2026-12-05T12:10:00Z",
-      "related_news_urls": [
-        "https://finance.sina.cn/2026-12-05/detail-inkcaths4772688.d.html?vt=4&pos=108",
-        "https://feng.ifeng.com/c/8ybkaQEA0z6",
-        "https://news.online.sh.cn/news/gb/content/2026-12/04/content_10510212.htm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2NGjNBPQxGYlOtGgRXw1_sn5-Jbnvg9P-rfAq7f6I9A4Uo-47fm3szyT7rWw",
-      "image_credit": "新浪财经_金融信息服务商",
-      "news": [
-        {
-          "url": "https://finance.sina.cn/2026-12-05/detail-inkcaths4772688.d.html?vt=4&pos=108",
-          "title": "暴雨、暴雪、寒潮、大降温来了！",
-          "publisher": "新浪财经_金融信息服务商",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2NGjNBPQxGYlOtGgRXw1_sn5-Jbnvg9P-rfAq7f6I9A4Uo-47fm3szyT7rWw"
-        },
-        {
-          "url": "https://feng.ifeng.com/c/8ybkaQEA0z6",
-          "title": "河南雨雪大风降温进行中！明晚西部、北部高海拔山区率先转雪",
-          "publisher": "凤凰网",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3AUE7e182DshBxHhgODfkh7zbBtMCNfG0McUrm4mNkGLyo9K-bpXlbHwzFw"
-        },
-        {
-          "url": "https://news.online.sh.cn/news/gb/content/2026-12/04/content_10510212.htm",
-          "title": "警惕“大回暖”后“大降温” 南方多地下周迎来强降温",
-          "publisher": "上海热线",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxjwF2_t-3GOSscdqPlzWiLx9tJROTH7feYsxiDHb1GqLH3v5hHtO5Kp8Ftzg"
-        }
-      ]
-    },
-    {
-      "query": "weather",
-      "approx_searches": "100000+",
-      "published_at": "2026-12-05T12:00:00Z",
-      "related_news_urls": [
-        "https://fox17.com/weather/severe-weather-chances-increase-damaging-wind-and-tornadoes-possible-for-midstate",
-        "https://www.wkrn.com/weather-headlines/tn-forecast/december-4-2026/",
-        "https://www.wsmv.com/2026/12/05/first-alert-weather-day-damaging-winds-isolated-tornadoes-possible-middle-tn-sunday/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYgAHQfmKu50t0CcvDDBuG9IC2MPnSY9RGVeyCJQUyM28CxP6SXEf5YSgD1JQ",
-      "image_credit": "WZTV",
-      "news": [
-        {
-          "url": "https://fox17.com/weather/severe-weather-chances-increase-damaging-wind-and-tornadoes-possible-for-midstate",
-          "title": "Severe weather chances increase, damaging wind and tornadoes possible for Midstate",
-          "publisher": "WZTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYgAHQfmKu50t0CcvDDBuG9IC2MPnSY9RGVeyCJQUyM28CxP6SXEf5YSgD1JQ"
-        },
-        {
-          "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-4-2026/",
-          "title": "Strong storms Sunday",
-          "publisher": "WKRN News 2",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9wCh1qTT9qxnmJymP2HuUBsJW30P7WKCZeMjdWS8VayOrFAutgDTLMmfrbbU"
-        },
-        {
-          "url": "https://www.wsmv.com/2026/12/05/first-alert-weather-day-damaging-winds-isolated-tornadoes-possible-middle-tn-sunday/",
-          "title": "First Alert Weather Day: Damaging winds, isolated tornadoes possible in Middle TN on Sunday",
-          "publisher": "WSMV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAAjNuhZeT57m--7sPc9py1bY3ypZy5WiG62VywwOnlSXVnkr9UffEjpQEBvA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyx5-lAJU5j5OeKQlzRcf2r9QqcQL-g25_xUISMUSgM-z6tbl1Ew4d-xkNz-A"
         }
       ]
     }
