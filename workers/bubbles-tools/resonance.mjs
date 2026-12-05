@@ -114,20 +114,20 @@ export function calculateResonance(args={}){
  };
 }
 const NUM='(\\d+(?:\\.\\d+)?|\\.\\d+)(?:\\s*e([+-]?\\d+))?';
-function readQuantity(text,kind){
+function readQuantity(text,kind,requireUnique=false){
  const suffix=kind==='l'?'(microhenries|microhenrys|microhenry|millihenries|millihenry|henries|henry|uH|µH|mH|H)':'(picofarads?|nanofarads?|microfarads?|farads?|pF|nF|uF|µF|F)';
  const r=new RegExp(NUM+'\\s*'+suffix+'(?=\\b|\\s|$|[,.;!?])','ig');
  const m=r.exec(text);
- if(!m)return null;
+ if(!m||(requireUnique&&(/[\w.+\-−]/.test(text[m.index-1]||'')||r.exec(text))))return null;
  const value=Number(m[1])*(m[2]?10**Number(m[2]):1);
  const unit=m[3].toLowerCase();
  return {value,unit:kind==='l'?(unit.includes('micro')||unit==='uh'||unit==='µh'?'uH':unit.includes('milli')||unit==='mh'?'mH':'H'):(unit.includes('pico')||unit==='pf'?'pF':unit.includes('nano')||unit==='nf'?'nF':unit.includes('micro')||unit==='uf'||unit==='µf'?'uF':'F')};
 }
 // Deterministic extraction of two quantities from spoken or typed input.
 // Does not silently fill missing component values or synthesize readings.
-export function parseResonanceSpeech(text){
+export function parseResonanceSpeech(text,requireUnique=false){
  const request=String(text||'').slice(0,2000);
- const l=readQuantity(request,'l'),c=readQuantity(request,'c');
+ const l=readQuantity(request,'l',requireUnique),c=readQuantity(request,'c',requireUnique);
  if(!l||!c)return null;
  return {inductance:l.value,inductanceUnit:l.unit,capacitance:c.value,capacitanceUnit:c.unit};
 }
