@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-05T19:32:34.275315Z",
+  "checked_at": "2026-12-05T20:03:56.570295Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -503,18 +503,6 @@
       "published_at": "2026-11-06T14:23:57Z",
       "source_url": "https://www.youtube.com/watch?v=o9WWeKSbtAo",
       "poster": "https://i.ytimg.com/vi/o9WWeKSbtAo/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "HIqwJ7kvNUo",
-      "title": "Drag",
-      "video_id": "HIqwJ7kvNUo",
-      "video_title": "Drag Trailer #1 (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-05T19:36:19Z",
-      "source_url": "https://www.youtube.com/watch?v=HIqwJ7kvNUo",
-      "poster": "https://i.ytimg.com/vi/HIqwJ7kvNUo/hqdefault.jpg",
       "google_trending": false
     }
   ]
