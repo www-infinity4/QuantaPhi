@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-05T16:04:02.652818Z",
+  "checked_at": "2026-12-05T16:33:00.354135Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -539,18 +539,6 @@
       "published_at": "2026-11-05T17:41:47Z",
       "source_url": "https://www.youtube.com/watch?v=qoo1GTEXD1Y",
       "poster": "https://i.ytimg.com/vi/qoo1GTEXD1Y/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "3tjovYGO4w4",
-      "title": "Karōshi",
-      "video_id": "3tjovYGO4w4",
-      "video_title": "Karōshi Trailer #1 (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-05T16:30:15Z",
-      "source_url": "https://www.youtube.com/watch?v=3tjovYGO4w4",
-      "poster": "https://i.ytimg.com/vi/3tjovYGO4w4/hqdefault.jpg",
       "google_trending": false
     }
   ]
