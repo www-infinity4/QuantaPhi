@@ -7,9 +7,9 @@ import settlement_release as release
 
 class SettlementReleaseTests(unittest.TestCase):
     def test_exact_plan_and_order(self):
-        self.assertEqual(list(release.TARGETS), ["unified-wallet", "infinity-brain-clock"])
-        self.assertEqual(release.TARGETS["unified-wallet"], "9888741d-2c80-47e8-9a75-b800abf2f90e")
-        self.assertEqual(release.TARGETS["infinity-brain-clock"], "af93e0fd-2c06-43a8-97c7-e9d3150c75dd")
+        self.assertEqual(list(release.TARGETS), ["infinity-brain-clock", "unified-wallet"])
+        self.assertEqual(release.TARGETS["unified-wallet"], "64143743-6d5c-4d61-bcb5-6d5d5221d058")
+        self.assertEqual(release.TARGETS["infinity-brain-clock"], "ef2aefce-3068-486c-a300-a61b7133f150")
 
     def test_workflow_evidence_requires_exact_successful_main_push(self):
         good={"id":47253910935,"head_sha":"79d6865d1f04bd3d7d19578f4c2ea265077429bc",
@@ -23,13 +23,14 @@ class SettlementReleaseTests(unittest.TestCase):
                 release.check_workflow_run({**good,field:value},*args)
 
     def test_source_checks_accept_reviewed_current_pair_and_stage_artifact(self):
-        current="79d6865d1f04bd3d7d19578f4c2ea265077429bc"
+        current="bd18b88d05a0f9ab7996fc9460309c82c7635d0f"
         gateway="66010653752140ce3aaa6ef769092581756b5310"
         pulls={2201:("3f0a1bcd8f9205059de94f23a9b70e75d1eca8ff","51abde18596f53137678de7e838c0aea0e2a3a82"),
                2210:("bafbca987e79a78edca619d56f313992d1ce5844","39f2f2b587024a307955298bb44fd123712cfb1f"),
-               2222:("f2c248f375e60717ff30ad38844339697e985877",current),
+               2222:("f2c248f375e60717ff30ad38844339697e985877","79d6865d1f04bd3d7d19578f4c2ea265077429bc"),
+               2233:("136f94a6543077e6c29f8faa76f9d4dd46948a4c",current),
                2223:("95e325503a041862c07b5215949585e5f344ab86",gateway)}
-        paths={47253910966:".github/workflows/brain-clock-stage-verified.yml",
+        paths={47471580070:".github/workflows/brain-clock-stage-verified.yml",
                47264070510:".github/workflows/deploy-bubbles-semantic-tools.yml"}
         seen=[]
         def github(path):
@@ -42,14 +43,14 @@ class SettlementReleaseTests(unittest.TestCase):
                 head=path.split("/")[1]
                 return {"total_count":1,"check_runs":[{"head_sha":head,"status":"completed","conclusion":"success"}]}
             run=int(path.split("/")[-1])
-            return {"id":run,"head_sha":current if run==47253910966 else gateway,"head_branch":"main","event":"push",
+            return {"id":run,"head_sha":current if run==47471580070 else gateway,"head_branch":"main","event":"push",
                     "status":"completed","conclusion":"success","path":paths[run]}
         def command(args,**kwargs):
             if args[:3]==["gh","run","download"]:
-                self.assertEqual(args[3],"47253910966")
+                self.assertEqual(args[3],"47471580070")
                 directory=Path(args[args.index("--dir")+1])
                 receipt={"stageVersionVerified":True,"productionUnchanged":True,"stageUploadAttempted":True,
-                         "githubSha":current,"stagedVersionId":"af93e0fd-2c06-43a8-97c7-e9d3150c75dd",
+                         "githubSha":current,"stagedVersionId":"ef2aefce-3068-486c-a300-a61b7133f150",
                          "previousActiveVersionId":"cfedca71-b704-429d-8c00-0f0075022454",
                          "productionDeploymentId":"0ced862b-7f99-4b57-80b5-bf847f8e6280","canaryPromoted":False}
                 (directory/"brain-clock-staged-version.json").write_text(json.dumps(receipt))
@@ -57,6 +58,7 @@ class SettlementReleaseTests(unittest.TestCase):
              patch.object(release.deployment,"require_browser_release"),patch.object(release.deployment,"verify_public_asset"):
             release.source_checks()
         self.assertIn("pulls/2222",seen)
+        self.assertIn("pulls/2233",seen)
         self.assertIn("pulls/2223",seen)
         self.assertIn("actions/runs/47264070510",seen)
 
