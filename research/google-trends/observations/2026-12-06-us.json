@@ -3,156 +3,296 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T03:31:37.521930Z",
+  "checked_at": "2026-12-06T04:01:19.361683Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "john mulaney",
+      "query": "co state vs colorado",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T03:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+        "https://www.denverpost.com/2026/12/05/jim-mora-lawsuit-csu-rams-football-tony-frank/",
+        "https://kdvr.com/sports/jim-mora-sues-csu-over-firing/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU6US95IcN1yNpcPvfgdcpJU47RSmiPxbGu2ZEMOQavmbvRkL4hKn4FdX3xBc",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+          "title": "Jim Mora sues Colorado State, alleges school used false claims to fire him",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU6US95IcN1yNpcPvfgdcpJU47RSmiPxbGu2ZEMOQavmbvRkL4hKn4FdX3xBc"
+        },
+        {
+          "url": "https://www.denverpost.com/2026/12/05/jim-mora-lawsuit-csu-rams-football-tony-frank/",
+          "title": "Keeler: Jim Mora lawsuit makes CSU Rams football job look radioactive. Tony Frank explains why he blew it up.",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI1gskEden6N6xmM0opfPVtTeUVZEGnO28xOXnBMBGryqFXmCLhzVce9edO8M"
+        },
+        {
+          "url": "https://kdvr.com/sports/jim-mora-sues-csu-over-firing/",
+          "title": "‘Sham investigation’: Fired CSU coach Jim Mora accuses school of manufacturing narrative in lawsuit",
+          "publisher": "KDVR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJIMd45w30cxcRUhQl8vU2jwOYMr54vaSUCvmqEabX_rLqT2O51i5pAORELsU"
+        }
+      ]
+    },
+    {
+      "query": "donovan clingan",
       "approx_searches": "1000+",
-      "published_at": "2026-12-06T03:10:00Z",
+      "published_at": "2026-12-06T03:30:00Z",
       "related_news_urls": [
-        "https://www.today.com/health/breast-cancer/olivia-munn-breast-cancer-advice-survivors-risk-rcna612179",
-        "https://people.com/olivia-munn-shares-the-question-she-asks-doctors-amid-breast-cancer-treatment-12323663",
-        "https://parade.com/celebrities/john-mulaney-olivia-munn-elf-on-the-shelf-mistake"
+        "https://www.blazersedge.com/trail-blazers-discussion-game-threads/119200/portland-trail-blazers-trade-analysis-nba",
+        "https://ripcityproject.com/anthony-davis-headlines-3-trade-targets-fix-blazers-frontcourt",
+        "https://lindyssports.com/nba/portland-trail-blazers/opinion-trail-blazers-show-trade-interest-but-dundon-will-ruin-it"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPi4Vs26QxxJ8Bm63IRmkmcChY9IvVruy4-TncQWYA1_Lrg59cyc36Dlumho0",
-      "image_credit": "TODAY.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-rH4eeYTQkvtRq_JRqfnJ2PddS2at44dTjCSgU_Efuthfx9RTWgt0Ll1YdNs",
+      "image_credit": "Blazer's Edge",
       "news": [
         {
-          "url": "https://www.today.com/health/breast-cancer/olivia-munn-breast-cancer-advice-survivors-risk-rcna612179",
-          "title": "Olivia Munn Shares the 1 Question She Asked Every Doctor During Breast Cancer Treatment",
-          "publisher": "TODAY.com",
+          "url": "https://www.blazersedge.com/trail-blazers-discussion-game-threads/119200/portland-trail-blazers-trade-analysis-nba",
+          "title": "Put a Player in the Target for Trail Blazers Trade Analysis",
+          "publisher": "Blazer's Edge",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPi4Vs26QxxJ8Bm63IRmkmcChY9IvVruy4-TncQWYA1_Lrg59cyc36Dlumho0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-rH4eeYTQkvtRq_JRqfnJ2PddS2at44dTjCSgU_Efuthfx9RTWgt0Ll1YdNs"
         },
         {
-          "url": "https://people.com/olivia-munn-shares-the-question-she-asks-doctors-amid-breast-cancer-treatment-12323663",
-          "title": "Olivia Munn Shares the Crucial Question She Asks Doctors amid Her Breast Cancer Treatment Journey",
-          "publisher": "People.com",
+          "url": "https://ripcityproject.com/anthony-davis-headlines-3-trade-targets-fix-blazers-frontcourt",
+          "title": "Anthony Davis headlines 3 trade targets to fix Blazers' frontcourt",
+          "publisher": "Rip City Project",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtIP1Hdz5VjYuOpjzpgKH2Z1p5LRUZXlkg9U_QDfQgzGairv_I8WrzjK0qnc8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwRGN_G482gJgU00Q-y7-eNu3YUYlpv7YA-z0fwCpM_d3VJc5QA5NcyVXBmcY"
         },
         {
-          "url": "https://parade.com/celebrities/john-mulaney-olivia-munn-elf-on-the-shelf-mistake",
-          "title": "John Mulaney and Olivia Munn Made One Hilarious Elf on the Shelf Mistake—and Parents Are Warning Them",
-          "publisher": "Parade Magazine",
+          "url": "https://lindyssports.com/nba/portland-trail-blazers/opinion-trail-blazers-show-trade-interest-but-dundon-will-ruin-it",
+          "title": "Opinion: Trail Blazers show trade interest, but Dundon will ruin it",
+          "publisher": "Lyndy's Sports Annuals",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSGuU2qjVVyv213tsYbyu9QOs7TWzlBAUgFGiT-yTLUirdAHtyWZuOgH5nXw8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR312WOkTPlMQTs8zp-sPieHcSmHo1VFIIgkFbt3XQJn6oaEuogw5WI-nJhk9k"
         }
       ]
     },
     {
-      "query": "smu volleyball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T03:10:00Z",
+      "query": "scoot henderson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T03:30:00Z",
       "related_news_urls": [
-        "https://www.ksat.com/sports/2026/12/03/uiw-volleyball-set-for-first-ncaa-tournament-appearance-against-no-2-seed-smu/",
-        "https://www.on3.com/teams/smu-mustangs/news/the-hilltop-review-smu-vb-should-be-inspired-by-snub-soccers-epic-postseason-history/",
-        "https://sports.yahoo.com/college-sports/articles/smu-volleyball-opens-ncaa-tournament-163341781.html"
+        "https://ripcityproject.com/scoot-henderson-playing-way-blazers-future-shaedon-sharpe-expense",
+        "https://sports.yahoo.com/nba/articles/trail-blazers-see-scott-henderson-190047695.html",
+        "https://www.nba.com/watch/video/highlights-from-scoot-henderson-26-point-game?plsrc=nba&game-highlights=0022600340"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSERZodSCDhiBfD62w5BKQ7Ak8-mM8bn6gUo6vW21dX6kf2yDmcQVR8fV9X7kQ",
-      "image_credit": "KSAT",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvo-ZwZ6fIhaQgIK6Jgb9Ip3y3tnWAAQWL4t8utJ9VzqN4-vqloUQKWA4VQu4",
+      "image_credit": "Rip City Project",
       "news": [
         {
-          "url": "https://www.ksat.com/sports/2026/12/03/uiw-volleyball-set-for-first-ncaa-tournament-appearance-against-no-2-seed-smu/",
-          "title": "UIW volleyball set for first NCAA tournament appearance against No. 2 seed SMU",
-          "publisher": "KSAT",
+          "url": "https://ripcityproject.com/scoot-henderson-playing-way-blazers-future-shaedon-sharpe-expense",
+          "title": "Scoot Henderson is playing his way into Blazers' future at Shaedon Sharpe's expense",
+          "publisher": "Rip City Project",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSERZodSCDhiBfD62w5BKQ7Ak8-mM8bn6gUo6vW21dX6kf2yDmcQVR8fV9X7kQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvo-ZwZ6fIhaQgIK6Jgb9Ip3y3tnWAAQWL4t8utJ9VzqN4-vqloUQKWA4VQu4"
         },
         {
-          "url": "https://www.on3.com/teams/smu-mustangs/news/the-hilltop-review-smu-vb-should-be-inspired-by-snub-soccers-epic-postseason-history/",
-          "title": "The Hilltop Review: SMU VB should be inspired by snub; soccer’s epic postseason history",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-F-2gcaOXSeHtopiKTGPS1028dxanlYz14KHAu1iFkrkK86rKkDMJDzZz2Qg"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-sports/articles/smu-volleyball-opens-ncaa-tournament-163341781.html",
-          "title": "SMU Volleyball Opens NCAA Tournament With History Within Reach",
+          "url": "https://sports.yahoo.com/nba/articles/trail-blazers-see-scott-henderson-190047695.html",
+          "title": "Trail Blazers' See Scott Henderson Receive Condemning NBA-Wide Criticism",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl9g6nNbz9DWZdt_FpopMmau3CtKz-aOdFBMdLkFUqB629boTI3cgYA79O23Q"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHdn8aHd-8Qu0b1ZgUGBuyW21n9oHbU8H08MSC_CkwDsIOF6fpsFsPO_NCkOo"
+        },
+        {
+          "url": "https://www.nba.com/watch/video/highlights-from-scoot-henderson-26-point-game?plsrc=nba&game-highlights=0022600340",
+          "title": "Highlights From Scoot Henderson 26-Point Game",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJlJhNNKsXXMP-Gfz6f-AlBaSeGDUXsHJE9LW_YeHcLeaMbk1dNiZhc9VX0uY"
         }
       ]
     },
     {
-      "query": "brian mendoza",
+      "query": "cam spencer",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T03:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands",
+        "https://www.essentiallysports.com/nba-active-basketball-news-nba-roundup-grizzlies-star-hit-with-twenty-five-thousand-fine-nuggets-hc-in-hot-seat-luka-doncics-nsfw-clash-with-zion-more/",
+        "https://www.nba.com/news/grizzlies-cam-spencer-fined-25k"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZOUI5i5bmo8tCLerT585IRJVZmVWvsTRdd9K1qcR9E3ZWPrUwQuJZcJ1a8sg",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands",
+          "title": "Cam Spencer fined $25K for booting water bottle into stands after Grizzlies' loss",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZOUI5i5bmo8tCLerT585IRJVZmVWvsTRdd9K1qcR9E3ZWPrUwQuJZcJ1a8sg"
+        },
+        {
+          "url": "https://www.essentiallysports.com/nba-active-basketball-news-nba-roundup-grizzlies-star-hit-with-twenty-five-thousand-fine-nuggets-hc-in-hot-seat-luka-doncics-nsfw-clash-with-zion-more/",
+          "title": "NBA Roundup: Grizzlies Star Hit With $25K Fine, 76ers Star's Career High Night, Luka Doncic’s NSFW Clash With Zion & More",
+          "publisher": "EssentiallySports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdtnaeJtBnpP1KMZOdl4V4eI6TGH2e1NExWoWAJIrYX3ch2U_KL128zreAoN4"
+        },
+        {
+          "url": "https://www.nba.com/news/grizzlies-cam-spencer-fined-25k",
+          "title": "Grizzlies' Cam Spencer fined $25K for kicking water bottle into stands",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHYmxLu49x9cBYIeWCXGrLre9sR3yQhtSl7fRL_-FJZ315kgOMlI5R0z9Ve6w"
+        }
+      ]
+    },
+    {
+      "query": "trust",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T03:30:00Z",
+      "related_news_urls": [
+        "https://www.oregonlive.com/business/2026/12/liz-weston-how-can-i-help-my-survivors-avoid-long-waits-to-access-my-accounts.html",
+        "https://247wallst.com/personal-finance/2026/12/05/theyll-pay-a-lawyer-3000-for-a-living-trust-so-the-kids-can-skip-probate-if-the-deed-to-the-house-is-never-retitled-into-the-trust-the-house-can-still-end-up-in-probate/",
+        "https://www.thenorthwestern.com/story/special/contributor-content/2026/12/04/how-trust-can-be-earned-in-digital-spaces/93091203007/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf4xSgyPk6p-CFkZa_pyb0V1eeCam51SBao-UXdtK-WUsfLTAenHKpQB88eCI",
+      "image_credit": "OregonLive.com",
+      "news": [
+        {
+          "url": "https://www.oregonlive.com/business/2026/12/liz-weston-how-can-i-help-my-survivors-avoid-long-waits-to-access-my-accounts.html",
+          "title": "Liz Weston: How can I help my survivors avoid long waits to access my accounts?",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf4xSgyPk6p-CFkZa_pyb0V1eeCam51SBao-UXdtK-WUsfLTAenHKpQB88eCI"
+        },
+        {
+          "url": "https://247wallst.com/personal-finance/2026/12/05/theyll-pay-a-lawyer-3000-for-a-living-trust-so-the-kids-can-skip-probate-if-the-deed-to-the-house-is-never-retitled-into-the-trust-the-house-can-still-end-up-in-probate/",
+          "title": "They'll Pay a Lawyer $3,000 for a Living Trust So the Kids Can Skip Probate. If the Deed to the House Is Never Retitled Into the Trust, the House Can Still End Up in Probate",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC1bngIsZdjlJzgk3grW9Z3XZFp-5XuhFd39Q_cdYE0eDxVcg4Dh-FfpApbnY"
+        },
+        {
+          "url": "https://www.thenorthwestern.com/story/special/contributor-content/2026/12/04/how-trust-can-be-earned-in-digital-spaces/93091203007/",
+          "title": "How Trust Can Be Earned in Digital Spaces",
+          "publisher": "Oshkosh Northwestern",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROSzCrkGfWEIWwe-OZQTyPM8mTsgLk5_nwptfP4GtCHvJ_miMGF8cnn9hjjko"
+        }
+      ]
+    },
+    {
+      "query": "singer",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-06T03:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
+        "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+        "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWQIuOETQSXN_8IaXrs9CEnM5R7hCXfvNZLvCyC_LVs83zWShQEJH87_o5HZE",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
+          "title": "Billie Holiday Receives Posthumous Pardon From Trump",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWQIuOETQSXN_8IaXrs9CEnM5R7hCXfvNZLvCyC_LVs83zWShQEJH87_o5HZE"
+        },
+        {
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+          "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqpJiTghNwpNTh_Iv2PV9Nml8uWzpFmsBrcdtbqRDZlbU7OkiqHRbOV_N3TUI"
+        },
+        {
+          "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+          "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNwg2NV3Nbo9IzI4jWAjMBJLj1ausAjXlobcRh_nJkCU37CGccbGr1a1C0a5A"
+        }
+      ]
+    },
+    {
+      "query": "illinois volleyball",
       "approx_searches": "200+",
-      "published_at": "2026-12-06T03:00:00Z",
+      "published_at": "2026-12-06T03:20:00Z",
       "related_news_urls": [
-        "https://www.ringmagazine.com/news/ortiz-on-elusive-ennis-fight-i-really-dont-care-anymore-2ErATmBUFEGqA1RCgv1Gc0",
-        "https://www.boxingnews24.com/boxing-shorts/watch/pxzxa3uoovw/",
-        "https://www.krqe.com/news/community/new-mexico-boxer-brian-mendoza-is-looking-to-capitalize-on-a-short-notice-fight/"
+        "https://fightingillini.com/news/2026/12/4/volleyball-illinois-cruises-to-ncaa-tournament-first-round-sweep-over-colorado",
+        "https://www.arkansasonline.com/news/2026/dec/04/fayetteville-native-phelan-helps-illinois-reach/",
+        "https://www.news-gazette.com/sports/aguayo-helps-illinois-sweep-colorado-in-ncaa-tournament-opener/article_d8c91412-e552-4015-ab68-1a1a583ecd93.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe9CA_f29b34dCeFCOTFhSXLmmvLDsUK3tKNN2TPl-66vClgm3x5564JyTH-o",
-      "image_credit": "The Ring",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMGflvtRdXWjRA9M7Y_eLPk-lOJH5zqOSb0AZtorerq--7cbV3Rl6T4BeQUrc",
+      "image_credit": "University of Illinois Athletics",
       "news": [
         {
-          "url": "https://www.ringmagazine.com/news/ortiz-on-elusive-ennis-fight-i-really-dont-care-anymore-2ErATmBUFEGqA1RCgv1Gc0",
-          "title": "Ortiz On Elusive Ennis Fight: I Really Don’t Care Anymore",
-          "publisher": "The Ring",
+          "url": "https://fightingillini.com/news/2026/12/4/volleyball-illinois-cruises-to-ncaa-tournament-first-round-sweep-over-colorado",
+          "title": "Illinois Cruises to NCAA Tournament First-Round Sweep Over Colorado",
+          "publisher": "University of Illinois Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe9CA_f29b34dCeFCOTFhSXLmmvLDsUK3tKNN2TPl-66vClgm3x5564JyTH-o"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMGflvtRdXWjRA9M7Y_eLPk-lOJH5zqOSb0AZtorerq--7cbV3Rl6T4BeQUrc"
         },
         {
-          "url": "https://www.boxingnews24.com/boxing-shorts/watch/pxzxa3uoovw/",
-          "title": "ALL BUSINESS IN THE BUILDING! 🔥🥊",
-          "publisher": "Boxing News 24",
+          "url": "https://www.arkansasonline.com/news/2026/dec/04/fayetteville-native-phelan-helps-illinois-reach/",
+          "title": "Fayetteville native Phelan helps Illinois reach NCAA volleyball tournament",
+          "publisher": "The Arkansas Democrat-Gazette",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT90IYTxGSN9O3Gla1-rKVIFYC-er6TDCp4Fh_vLDJllbcii4ottviddlUpMy8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRAWk-XIHqZwxbVLHFa1ad4tI_eIF77hIIyLm0tegS_lwL7DmvkD59vtxNa-E"
         },
         {
-          "url": "https://www.krqe.com/news/community/new-mexico-boxer-brian-mendoza-is-looking-to-capitalize-on-a-short-notice-fight/",
-          "title": "New Mexico boxer Brian Mendoza is looking to capitalize on a short notice fight",
-          "publisher": "KRQE",
+          "url": "https://www.news-gazette.com/sports/aguayo-helps-illinois-sweep-colorado-in-ncaa-tournament-opener/article_d8c91412-e552-4015-ab68-1a1a583ecd93.html",
+          "title": "Aguayo helps Illinois sweep Colorado in NCAA tournament opener",
+          "publisher": "The News-Gazette",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfmslUBBL_4Y7_uZheivsZyE_2p41_AYA6ZIcak1E2coa6DXReJuWbwrsnOrY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQshhHrHX2M9d2Ck_NUPxYR3qZ8jKta-yYPrdGbYy_RvcCsZlTHoEDwW2qn8Ik"
         }
       ]
     },
     {
-      "query": "toluca vs palmeiras",
+      "query": "cherry creek football",
       "approx_searches": "500+",
-      "published_at": "2026-12-06T02:50:00Z",
+      "published_at": "2026-12-06T03:20:00Z",
       "related_news_urls": [
-        "https://www.soccerladuma.co.za/international/rest-of-world/brazilian-giants-palmeiras-bank-r17m-with-eye-on-potential-mamelodi-sundowns-clash",
-        "https://www.soyfutbol.com/en/leagues/toluca-sets-its-clock-for-palmeiras-showdown-in-the-intercontinental-cupready-for-the-challenge-20261205-0043.html",
-        "https://sports.yahoo.com/soccer/articles/helinho-paulinho-headline-tolucas-weapons-200400546.html"
+        "https://www.maxpreps.com/co/football/game/cherry-creek-greenwood-village-vs-valor-christian-highlands-ranch/12-5-2026/?c=6c58b559-3f35-473a-bb9e-e2c1c077fe4e",
+        "https://www.si.com/high-school/colorado/valor-christian-vs-cherry-creek-live-updates-colorado-high-school-football-01m94bnw9q3m",
+        "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2192690"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkMZmlvba1DHJenTjFUa4Gno3ejzlygw0Yzw5FrU5kwSKUAkEhY2eni8GLUkk",
-      "image_credit": "Soccer Laduma",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRp4Wepw7spT8_HqRMfeA_HfHTi36S23PF4hQ7PT92R-KJCYtaYIVsvPjCPDxw",
+      "image_credit": "MaxPreps",
       "news": [
         {
-          "url": "https://www.soccerladuma.co.za/international/rest-of-world/brazilian-giants-palmeiras-bank-r17m-with-eye-on-potential-mamelodi-sundowns-clash",
-          "title": "Brazilian Giants Bank R17m With Eye On Potential Sundowns Clash",
-          "publisher": "Soccer Laduma",
+          "url": "https://www.maxpreps.com/co/football/game/cherry-creek-greenwood-village-vs-valor-christian-highlands-ranch/12-5-2026/?c=6c58b559-3f35-473a-bb9e-e2c1c077fe4e",
+          "title": "Valor Christian Varsity Football vs. Cherry Creek",
+          "publisher": "MaxPreps",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkMZmlvba1DHJenTjFUa4Gno3ejzlygw0Yzw5FrU5kwSKUAkEhY2eni8GLUkk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRp4Wepw7spT8_HqRMfeA_HfHTi36S23PF4hQ7PT92R-KJCYtaYIVsvPjCPDxw"
         },
         {
-          "url": "https://www.soyfutbol.com/en/leagues/toluca-sets-its-clock-for-palmeiras-showdown-in-the-intercontinental-cupready-for-the-challenge-20261205-0043.html",
-          "title": "Toluca Sets Its Clock for Palmeiras Showdown in the Intercontinental Cup—Ready for the Challenge?",
-          "publisher": "Soy Futbol",
+          "url": "https://www.si.com/high-school/colorado/valor-christian-vs-cherry-creek-live-updates-colorado-high-school-football-01m94bnw9q3m",
+          "title": "Valor Christian vs. Cherry Creek Live Updates: Colorado High School Football",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2IdqXWFiyeTOpxcgmX3Bdwx2UURinjQJGjn3Iuj9jR-6bAc8CunoyrnEzZZg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZNWnqq6_B4hwi1K-nvRYnwdoxSxHgk1ldTWYs0jlDJjLSsvPR1cX-G7FTvVI"
         },
         {
-          "url": "https://sports.yahoo.com/soccer/articles/helinho-paulinho-headline-tolucas-weapons-200400546.html",
-          "title": "Helinho, Paulinho Headline Toluca's Weapons vs Palmeiras",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2192690",
+          "title": "Cherry Creek Bruins CHSAA Class 5A high school football state championship Live updates",
+          "publisher": "Cochrane Eagle",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU22AHRV4eqD8A3hfbNNSvc_Rnd75T-VK-s7WO18yksU52MaeJepn3HyXuG18"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRdQybB4YsddCr_AMph8ba-CaH47dzHp_kr26LkujiJ6TWh10IsmliJVxpYm4"
         }
       ]
     },
     {
-      "query": "vergil ortiz jr",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T02:50:00Z",
+      "query": "vergil ortiz",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T03:10:00Z",
       "related_news_urls": [
         "https://www.ringmagazine.com/news/vergil-ortiz-blames-jermell-charlo-for-fight-not-happening-6yS7I7cJoGoslJrZubV7Wg",
-        "https://www.dazn.com/en-CA/news/boxing/vergil-ortiz-jr-mulls-jermell-charlo-bout-after-brian-mendoza/3w0925k54w5j10cpiktnnextq",
+        "https://suaragarut.id/en/ortiz-charlo-fight-delay",
         "https://www.yardbarker.com/boxing/articles/vergil_ortiz_jr_on_potentially_facing_jermell_charlo_ive_been_trying_to_fight_him_forever/s1_17348_44668203"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-z-N8X6H_iHcO6CHx8vEj5EJ4dp4Oz2IiwlTN4Nxu7CFqBB2dvJie2He1rgk",
@@ -166,11 +306,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-z-N8X6H_iHcO6CHx8vEj5EJ4dp4Oz2IiwlTN4Nxu7CFqBB2dvJie2He1rgk"
         },
         {
-          "url": "https://www.dazn.com/en-CA/news/boxing/vergil-ortiz-jr-mulls-jermell-charlo-bout-after-brian-mendoza/3w0925k54w5j10cpiktnnextq",
-          "title": "Ortiz on all-Texan Charlo encounter: 'Trying to fight him forever!'",
-          "publisher": "DAZN",
+          "url": "https://suaragarut.id/en/ortiz-charlo-fight-delay",
+          "title": "Vergil Ortiz Blames Charlo for Fight Delay",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfo5pDQ18kjBmXys242-VXoeZ9s_QoqYfkXOo-6CMGzV38rjdYhsamDMhlwzw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsWubaEmYhxNoaXR57IHDRxkv14XPT2y90MNyvIVOCl2gsor8BRqxQViU5LoE"
         },
         {
           "url": "https://www.yardbarker.com/boxing/articles/vergil_ortiz_jr_on_potentially_facing_jermell_charlo_ive_been_trying_to_fight_him_forever/s1_17348_44668203",
@@ -182,177 +322,37 @@
       ]
     },
     {
-      "query": "brady quinn",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T02:40:00Z",
-      "related_news_urls": [
-        "https://www.deseret.com/sports/2026/12/04/brett-yormark-cfp-press-conference-big-12-championship-game/",
-        "https://www.foxsports.com/stories/college-football/brady-quinn-texas-tech-should-not-penalized-big-12-title-game-loss",
-        "https://wreckemred.com/utah-head-coach-morgan-scalley-gives-thoughts-on-whether-texas-tech-is-a-playoff-team"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNBI068bqgHJGaZipCl_ei43lIzhtDXvl0omUOj-OcxEKlCgkN25KeHgD-5gI",
-      "image_credit": "Deseret News",
-      "news": [
-        {
-          "url": "https://www.deseret.com/sports/2026/12/04/brett-yormark-cfp-press-conference-big-12-championship-game/",
-          "title": "‘25% of the CFP field should be Big 12 teams’: Brett Yormark stumps for Utah, BYU, Texas Tech ahead of championship game",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNBI068bqgHJGaZipCl_ei43lIzhtDXvl0omUOj-OcxEKlCgkN25KeHgD-5gI"
-        },
-        {
-          "url": "https://www.foxsports.com/stories/college-football/brady-quinn-texas-tech-should-not-penalized-big-12-title-game-loss",
-          "title": "Should 3 Big 12 Teams Make The College Football Playoff Field?",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMGYRnB4uft9eqCp5V-gEERylu5ucSEmMVVr6Mb0ktOWYoRzww6KTrKLrW8o"
-        },
-        {
-          "url": "https://wreckemred.com/utah-head-coach-morgan-scalley-gives-thoughts-on-whether-texas-tech-is-a-playoff-team",
-          "title": "Utah head coach Morgan Scalley gives thoughts on whether Texas Tech is a playoff team",
-          "publisher": "Wreck'Em Red",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy-GCQy3rvUMBNDNO07wBSnhOvKvRMm0YdFEyzj8RMqCUReLE0MDbvxh4AOEA"
-        }
-      ]
-    },
-    {
-      "query": "usc bowl game participation stance",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T02:40:00Z",
-      "related_news_urls": [
-        "https://bleacherreport.com/articles/25541794-usc-confirms-stance-bowl-game-after-ohio-state-opt-out-amid-slim-cfp-bracket-hopes",
-        "https://www.cbssports.com/college-football/news/usc-coach-lincoln-riley-still-stumping-for-college-football-playoff-spot/",
-        "https://www.si.com/college/usc/football/one-playoff-path-usc-trojans-monitor-conference-championship-games"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8k_h9DDvtyNAd1REWWQ-UYJ36JJwgSHGjgK8dJIqDx_No-EFDGRJ8IBA93Pk",
-      "image_credit": "Bleacher Report",
-      "news": [
-        {
-          "url": "https://bleacherreport.com/articles/25541794-usc-confirms-stance-bowl-game-after-ohio-state-opt-out-amid-slim-cfp-bracket-hopes",
-          "title": "USC Confirms Stance on Bowl Game After Ohio State Opt-Out Amid Slim CFP Bracket Hopes",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8k_h9DDvtyNAd1REWWQ-UYJ36JJwgSHGjgK8dJIqDx_No-EFDGRJ8IBA93Pk"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/usc-coach-lincoln-riley-still-stumping-for-college-football-playoff-spot/",
-          "title": "USC coach Lincoln Riley still stumping for College Football Playoff spot",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-vyo9ievtd4TKuxrZ9wxkRs75b82zBQxKdGTFmkCGp7LSTSv49D2GgUl-Ofk"
-        },
-        {
-          "url": "https://www.si.com/college/usc/football/one-playoff-path-usc-trojans-monitor-conference-championship-games",
-          "title": "One Playoff Path USC Trojans Should Monitor During Conference Championship Games",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe1lBsySeOaFF-P7ln0oVI5XZFi-c0WzcyZWgqWwzRuuEeu_1W1i-Is1LjHSE"
-        }
-      ]
-    },
-    {
-      "query": "jayson tatum",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T02:40:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
-        "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
-        "https://www.nytimes.com/athletic/7836728/2026/12/04/nba-boston-celtics-jayson-tatum-injury-recovery/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgT3OImAQuXmU5HNBMvaNqDQWPyCU4IjhjO573Aa4Zn_jafUUYzV6LdQWn7Q",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
-          "title": "Nine months after return, Jayson Tatum provides a progress report: ‘I just feel a little bit better every single day’",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgT3OImAQuXmU5HNBMvaNqDQWPyCU4IjhjO573Aa4Zn_jafUUYzV6LdQWn7Q"
-        },
-        {
-          "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
-          "title": "Celtics Notes: Tatum, Conley, NBA Cup, T. Murphy",
-          "publisher": "Hoops Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKA2HkSpPl546Z3-Rt7c4AFO3VyrjaOVf2bX-vj-6E2Ksjc4g2Pex--J2BUy8"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7836728/2026/12/04/nba-boston-celtics-jayson-tatum-injury-recovery/",
-          "title": "Jayson Tatum says feeling like his pre-injury self ‘takes a little time’ - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3nIduQ-TDEeirTuDYp7gGV4qysPy-aI1WxFedu1xrnY7FOgjpSxL5l-z7qrs"
-        }
-      ]
-    },
-    {
-      "query": "urban meyer",
+      "query": "john mulaney",
       "approx_searches": "1000+",
-      "published_at": "2026-12-06T02:40:00Z",
+      "published_at": "2026-12-06T03:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/bryce-underwoods-michigan-future-doubt-052422237.html",
-        "https://www.on3.com/news/urban-meyer-suggests-michigan-qb-bryce-underwood-transfer-to-restart/",
-        "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/11/28/michigan-wolverines-football-bryce-underwood-ohio-state-grade/92992606007/"
+        "https://people.com/olivia-munn-and-john-mulaney-share-a-peek-at-their-new-elf-and-the-shelf-tradition-so-begins-my-three-hours-of-unpaid-overtime-12299413",
+        "https://www.realtor.com/news/celebrity-real-estate/olivia-munn-inside-family-home-john-mulaney-christmas-celebrations/",
+        "https://demokratis.co.id/en/olivia-munn-family-cancer-advocacy"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkHIjuj2OkV6S5qQdiEXe4gIO89wwyIp-qQWpBo2Okj5JlYQnOrbhipo-5ehM",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9SclBobkVbtuy00l6msFms6jdwM3jqddxPiInRx9ox0_slGL4dYIc9DBb9Y",
+      "image_credit": "People.com",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/bryce-underwoods-michigan-future-doubt-052422237.html",
-          "title": "Bryce Underwood's Michigan future in doubt after latest ESPN report",
-          "publisher": "Yahoo Sports",
+          "url": "https://people.com/olivia-munn-and-john-mulaney-share-a-peek-at-their-new-elf-and-the-shelf-tradition-so-begins-my-three-hours-of-unpaid-overtime-12299413",
+          "title": "Olivia Munn and John Mulaney Share a Peek at Their First Elf on the Shelf Creation",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkHIjuj2OkV6S5qQdiEXe4gIO89wwyIp-qQWpBo2Okj5JlYQnOrbhipo-5ehM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9SclBobkVbtuy00l6msFms6jdwM3jqddxPiInRx9ox0_slGL4dYIc9DBb9Y"
         },
         {
-          "url": "https://www.on3.com/news/urban-meyer-suggests-michigan-qb-bryce-underwood-transfer-to-restart/",
-          "title": "Urban Meyer suggests Michigan QB Bryce Underwood transfer to 'restart'",
-          "publisher": "On3",
+          "url": "https://www.realtor.com/news/celebrity-real-estate/olivia-munn-inside-family-home-john-mulaney-christmas-celebrations/",
+          "title": "Olivia Munn Shares a Sweet Glimpse Inside Her Family Home",
+          "publisher": "Realtor.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi312WxPfTkqGgZV_rWeU-NMbNVMn1vYNQkqjJL8fs-naA7PJ6btynJYs0gQg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3HeNFJvUWFQyEWhofQKHL1qL09-v28h8gwajI8X4D_ErmTl4CD6BOETOTd_M"
         },
         {
-          "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/11/28/michigan-wolverines-football-bryce-underwood-ohio-state-grade/92992606007/",
-          "title": "Bryce Underwood grade vs Ohio State: Near failure for Michigan QB",
-          "publisher": "Detroit Free Press",
+          "url": "https://demokratis.co.id/en/olivia-munn-family-cancer-advocacy",
+          "title": "Olivia Munn Balances Family Life With Breast Cancer Advocacy",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvRHxYQj6rw9FdEFmmu1FsTR64FbQyTb2L-KcadgN5UFQEDcSetu5XC5ljmSk"
-        }
-      ]
-    },
-    {
-      "query": "mark ingram ii",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T02:40:00Z",
-      "related_news_urls": [
-        "https://awfulannouncing.com/college-basketball/wcc-renews-media-rights-agreements-espn-cbs.html/attachment/ncaa-basketball-west-coast-conference-tournament-championship-gonzaga-vs-santa-clara/",
-        "https://awfulannouncing.com/college-football/joel-klatt-goes-to-bat-24-team-college-football-playoff.html/attachment/aaklatt-3",
-        "https://awfulannouncing.com/college-football/paul-finebaum-cfp-hunter-yurachek.html/attachment/screen-shot-2026-12-03-at-12-22-09-pm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWTk4HfxaLF3v81g2ILtW3GIfVS3OAc_cggXozJA4HYUgk5qCP5VpnRMwCBs",
-      "image_credit": "Awful Announcing",
-      "news": [
-        {
-          "url": "https://awfulannouncing.com/college-basketball/wcc-renews-media-rights-agreements-espn-cbs.html/attachment/ncaa-basketball-west-coast-conference-tournament-championship-gonzaga-vs-santa-clara/",
-          "title": "NCAA Basketball: West Coast Conference Tournament Championship-Gonzaga vs Santa Clara",
-          "publisher": "Awful Announcing",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWTk4HfxaLF3v81g2ILtW3GIfVS3OAc_cggXozJA4HYUgk5qCP5VpnRMwCBs"
-        },
-        {
-          "url": "https://awfulannouncing.com/college-football/joel-klatt-goes-to-bat-24-team-college-football-playoff.html/attachment/aaklatt-3",
-          "title": "Joel Klatt",
-          "publisher": "Awful Announcing",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJnfHRpw5zDvETe-13tDcqIE7lq5evyhVwiXw0-_Jph_Nv2uIembRBBAa1w8Q"
-        },
-        {
-          "url": "https://awfulannouncing.com/college-football/paul-finebaum-cfp-hunter-yurachek.html/attachment/screen-shot-2026-12-03-at-12-22-09-pm",
-          "title": "Paul Finebaum",
-          "publisher": "Awful Announcing",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6PPc0xeMZPmZQgme9CPGglnOn0Lc8H1uS7XH3icsIwLFoxD-wV9wW4U7H368"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_qO5X9iX3Lu887F6d0y8KfcqFIr5OuJOB6Og34P33Lo84wy0_I2qUmiklu6Q"
         }
       ]
     }
