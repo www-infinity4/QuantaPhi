@@ -25,6 +25,34 @@ next_action: "After provider daily reset, remove only bounded expired ai_cache e
 
 # Canonical incident
 
+## Static delivery continuation — 2026-12-05 UTC
+
+Owner's local-first recovery continues this incident and #1907. One documented
+source session; no production coordinator lease/fence/session/expiry. Scoped
+state: source_tested / review_pending; overall completion and remaining sessions
+unknown. No site/DNS/billing/security or production storage change was made.
+
+Reproduced the missing build path with a failing import test, then implemented
+`scripts/build-site-static-assets.mjs`. It stages a bounded, curated public
+resource candidate from the exact local Git tree with no network or npm. Original
+and unfinished source is not overwritten. Symlink/private/auth/wallet/server
+paths and legacy query-pinned resources are excluded; all HTML remains routed
+through the current Worker. Existing read-only text-proxy CI now includes the
+builder's regression tests, with no deployment job or permission increase.
+
+Local tests: 6/6 on Node v24.22.3, including real-tree generation, current-main
+source invariants across existing cache versions, original-work preservation,
+dependency discovery, symlink/private denial and separate candidate metadata.
+Production invocations and before/after request savings are unmeasured; this is
+not a homepage or 10/10 Bubbles recovery receipt. Historical query pins prevent
+a semantics-preserving static homepage/JS/CSS migration; current safe assets are
+public images/fonts only.
+
+Next executable action: independently review the candidate manifest and current
+deployment configuration under the existing release gates. Preserve every route,
+binding and security header; verify query pins and canonical redirects before
+an authorized asset upload. See [candidate runbook](../../docs/QUANTAPHI-STATIC-ASSET-CANDIDATE.md).
+
 Continues [#1110](https://github.com/www-infinity4/QuantaPhi/issues/1110), identity [#1906](https://github.com/www-infinity4/QuantaPhi/issues/1906), and Brain [#1907](https://github.com/www-infinity4/QuantaPhi/issues/1907).
 Owner explicitly requested repair after the public count stopped and StarQuest sign-in reported a ledger failure. No signed coordinator lease or completed runner job is claimed.
 
