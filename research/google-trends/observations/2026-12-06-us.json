@@ -3,9 +3,149 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T07:01:18.005004Z",
+  "checked_at": "2026-12-06T07:30:53.619245Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "beach hazards statement",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T07:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/weather-news/articles/high-tides-20-foot-waves-184416323.html",
+        "https://www.sfgate.com/news/bayarea/article/regional-beach-hazards-statement-issued-as-22566624.php",
+        "https://www.sacbee.com/news/weather-news/article318397448.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqnCV1LLVtf1mhvzd5GUjJNoQsPQQnzMVbqYLvhn257UV8w1uIufDKgCAnt04",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/weather-news/articles/high-tides-20-foot-waves-184416323.html",
+          "title": "High tides, 20-foot waves threaten NorCal coast this weekend",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqnCV1LLVtf1mhvzd5GUjJNoQsPQQnzMVbqYLvhn257UV8w1uIufDKgCAnt04"
+        },
+        {
+          "url": "https://www.sfgate.com/news/bayarea/article/regional-beach-hazards-statement-issued-as-22566624.php",
+          "title": "Regional: Beach Hazards Statement Issued As Coastal Flooding, Freezing Temperatures Also Forecast",
+          "publisher": "SFGATE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLHfuMWGp4qxiPlsWG-e5qKWCHuNozGLFwTYTW__cajMv8yUOWDYo2a6jTqXA"
+        },
+        {
+          "url": "https://www.sacbee.com/news/weather-news/article318397448.html",
+          "title": "UPDATE: High surf advisory for Ventura County Beaches until Saturday afternoon",
+          "publisher": "Sacramento Bee",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYls7pdXWKS7yDtPaoyBSsjEe79CEsUUS96lr8tWyqVtaZrpHPY0pbUEefUY0"
+        }
+      ]
+    },
+    {
+      "query": "game awards 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T07:00:00Z",
+      "related_news_urls": [
+        "https://www.techpowerup.com/355515/geoff-keighley-teases-mysterious-soul-technology-for-the-game-awards-2026",
+        "https://tech.yahoo.com/gaming/articles/fan-claims-crack-game-awards-210534470.html",
+        "https://screenrant.com/game-awards-2026-new-premiere-soul-teaser/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOloiipsb6K8HXT803OOywjoE9tZTwRbyabFgzz5325ZUuimSiT-A_S5fvEug",
+      "image_credit": "TechPowerUp",
+      "news": [
+        {
+          "url": "https://www.techpowerup.com/355515/geoff-keighley-teases-mysterious-soul-technology-for-the-game-awards-2026",
+          "title": "Geoff Keighley Teases Mysterious \"Soul\" Technology for The Game Awards 2026",
+          "publisher": "TechPowerUp",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOloiipsb6K8HXT803OOywjoE9tZTwRbyabFgzz5325ZUuimSiT-A_S5fvEug"
+        },
+        {
+          "url": "https://tech.yahoo.com/gaming/articles/fan-claims-crack-game-awards-210534470.html",
+          "title": "Fan claims to crack The Game Awards’ cryptic ‘Soul’ teaser: it’s BioShock creator’s new shooter",
+          "publisher": "Yahoo Tech",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk4C1NBuEEA-Zbx47gRjVKHYYfefFlLJw6G4Tt-uPbc-OffnkWgUk7HxJrL7k"
+        },
+        {
+          "url": "https://screenrant.com/game-awards-2026-new-premiere-soul-teaser/",
+          "title": "The Game Awards 2026 Reveals Premiere That Will \"Change Your Future\"",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ6MtRJK6iWFkuxwiy1r6TXydtwb_-Xpn9g8ZymE8a7i4ZfP2axSMjad071K0"
+        }
+      ]
+    },
+    {
+      "query": "siloam springs",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T06:50:00Z",
+      "related_news_urls": [
+        "https://www.5newsonline.com/article/life/animals/siloam-springs-police-three-kangaroos-captured-escape-attempt/527-b2a09877-980b-4f39-8e81-3e71564c456b",
+        "https://www.nwaonline.com/news/2026/dec/04/kangaroo-capture-when-wildlife-tries-to-bounce/",
+        "https://hl.nwaonline.com/news/2026/dec/04/siloam-springs-police-department-assists-with/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLFYd6T20_cz9Ah2zw4xf1tszlzbWi8e7u2ngi6Hr1znbOJ1aZhzesZ2NlRBk",
+      "image_credit": "5newsonline.com",
+      "news": [
+        {
+          "url": "https://www.5newsonline.com/article/life/animals/siloam-springs-police-three-kangaroos-captured-escape-attempt/527-b2a09877-980b-4f39-8e81-3e71564c456b",
+          "title": "Siloam Springs police confirm three kangaroos captured after escape attempt",
+          "publisher": "5newsonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLFYd6T20_cz9Ah2zw4xf1tszlzbWi8e7u2ngi6Hr1znbOJ1aZhzesZ2NlRBk"
+        },
+        {
+          "url": "https://www.nwaonline.com/news/2026/dec/04/kangaroo-capture-when-wildlife-tries-to-bounce/",
+          "title": "Kangaroo capture: When wildlife tries to bounce, Siloam Springs police and Benton County deputies pounce",
+          "publisher": "Northwest Arkansas Democrat-Gazette",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi4EkE1fcc2iIgZ97F4BHOHeo1COOcevdFYBJ1f1RbfkxCIr4bSMJodcHd6bM"
+        },
+        {
+          "url": "https://hl.nwaonline.com/news/2026/dec/04/siloam-springs-police-department-assists-with/",
+          "title": "Siloam Springs Police Department assists with capture of three escaped kangaroos",
+          "publisher": "Northwest Arkansas Democrat-Gazette",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT116VqYWZUctbprJQ-pTtjykpEwrnNKz2VxhY3TkdlTwAyiH6v46rJsCae1FQ"
+        }
+      ]
+    },
+    {
+      "query": "ultra",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T06:50:00Z",
+      "related_news_urls": [
+        "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
+        "https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/",
+        "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvHtuouVikj-EQvcSp2uohqAUzWsSDuj8mJUxkm4LN2Yuwn4cB8_x0mn0Xe6k",
+      "image_credit": "Al Jazeera",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
+          "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvHtuouVikj-EQvcSp2uohqAUzWsSDuj8mJUxkm4LN2Yuwn4cB8_x0mn0Xe6k"
+        },
+        {
+          "url": "https://www.timesofisrael.com/eisenkot-reportedly-holding-intense-coalition-talks-as-mandate-to-form-govt-nears-expiry/",
+          "title": "Eisenkot holding ‘intense’ coalition talks as mandate to form gov’t nears expiry",
+          "publisher": "The Times of Israel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKp1l6402wSMvZxsyrVNMD2GxWUG8Gg_m8Ekt1-4DeCLAji8mC0JTUIhuqZb4"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+          "title": "Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9RVoJOiHogn7kaVBkykoUFkuyatFmIuvBD9qsNQ2LR_0xx03XapCpg8ix904"
+        }
+      ]
+    },
     {
       "query": "4029 weather",
       "approx_searches": "500+",
@@ -46,13 +186,20 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-06T06:30:00Z",
       "related_news_urls": [
+        "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne",
         "https://www.bbc.com/news/articles/c67423j09vwzo",
-        "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
-        "https://abc7.com/post/trump-make-rare-socal-visit-friday-speech-ronald-reagan-presidential-library-simi-valley/20117441/"
+        "https://www.sbsun.com/2026/12/05/renaming-of-san-bernardino-national-forest-santiago-peak-for-john-wayne-is-praised-criticized/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdqOGe4tdZeEoq7ravZMwlb7u9TXHzWEjqDMx7HuU7Wm4_PRwDfsPeGEtRBc",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4VVnbDSbYNqiN295fB8RQdesgZ7hIF3rjxiRyXMLBBpfEuAMHaRK2Ja7isHI",
+      "image_credit": "Los Angeles Times",
       "news": [
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-04/president-trump-renames-san-bernardino-national-forest-after-john-wayne",
+          "title": "President Trump renames San Bernardino National Forest after John Wayne",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4VVnbDSbYNqiN295fB8RQdesgZ7hIF3rjxiRyXMLBBpfEuAMHaRK2Ja7isHI"
+        },
         {
           "url": "https://www.bbc.com/news/articles/c67423j09vwzo",
           "title": "Trump renames California forest for John Wayne days after airport name change",
@@ -61,18 +208,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdqOGe4tdZeEoq7ravZMwlb7u9TXHzWEjqDMx7HuU7Wm4_PRwDfsPeGEtRBc"
         },
         {
-          "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
-          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
-          "publisher": "Los Angeles Times",
+          "url": "https://www.sbsun.com/2026/12/05/renaming-of-san-bernardino-national-forest-santiago-peak-for-john-wayne-is-praised-criticized/",
+          "title": "Renaming of San Bernardino National Forest, Santiago Peak for John Wayne is praised, criticized",
+          "publisher": "San Bernardino Sun",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStx9MzOKJVVziv_sUvlIlcYxtd9QC0pTXWXyXc_FbV2IcSK3MgkofQKb6I4MM"
-        },
-        {
-          "url": "https://abc7.com/post/trump-make-rare-socal-visit-friday-speech-ronald-reagan-presidential-library-simi-valley/20117441/",
-          "title": "Trump's rare visit to SoCal for Ronald Reagan Presidential Library speech draws crowd of supporters and protesters in Simi Valley",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK4fAl5qWaFzWsYG5r0_1zEzyin3bGrPgohgAMa8gaxjjAtGHsi6rJO4hnta4"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8kFsvYLBKA_ofIuILM1BCccHxUtBHY5Lcdj2z5KGb3BuC9_nPSkv-6WAa_YU"
         }
       ]
     },
@@ -81,26 +221,26 @@
       "approx_searches": "200+",
       "published_at": "2026-12-06T06:30:00Z",
       "related_news_urls": [
-        "https://collider.com/austin-abrams-whalefall-removed-from-theaters-box-office/",
         "https://decider.com/2026/12/01/whalefall-streaming-on-prime-video-review/",
+        "https://collider.com/austin-abrams-whalefall-removed-from-theaters-box-office/",
         "https://movieweb.com/whalefall-josh-brolin-theater-exit/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyzqYhblggknvB3xgWyWKGoLjZPezzljKvOV0PdNyLmUJbCHcSEiE40dPRUZg",
-      "image_credit": "Collider",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwqVxHWfdZXWQIGgPxKlVmeuMqWlZmL1rKpNdKJkRvg-gZeGhhd6Q8pS5uzKY",
+      "image_credit": "Decider",
       "news": [
-        {
-          "url": "https://collider.com/austin-abrams-whalefall-removed-from-theaters-box-office/",
-          "title": "‘Resident Evil’ Star’s New Survival Thriller Officially Nears End of Theatrical Run",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyzqYhblggknvB3xgWyWKGoLjZPezzljKvOV0PdNyLmUJbCHcSEiE40dPRUZg"
-        },
         {
           "url": "https://decider.com/2026/12/01/whalefall-streaming-on-prime-video-review/",
           "title": "‘Whalefall’ Streaming on Prime Video review: Stream It or Skip It?",
           "publisher": "Decider",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwqVxHWfdZXWQIGgPxKlVmeuMqWlZmL1rKpNdKJkRvg-gZeGhhd6Q8pS5uzKY"
+        },
+        {
+          "url": "https://collider.com/austin-abrams-whalefall-removed-from-theaters-box-office/",
+          "title": "‘Resident Evil’ Star’s New Survival Thriller Officially Nears End of Theatrical Run",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyzqYhblggknvB3xgWyWKGoLjZPezzljKvOV0PdNyLmUJbCHcSEiE40dPRUZg"
         },
         {
           "url": "https://movieweb.com/whalefall-josh-brolin-theater-exit/",
@@ -186,173 +326,33 @@
       "approx_searches": "200+",
       "published_at": "2026-12-06T06:10:00Z",
       "related_news_urls": [
-        "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
-        "https://www.timesofisrael.com/liveblog_entry/eisenkot-expected-to-declare-today-that-he-can-form-government-even-without-answer-from-utj/",
-        "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel"
+        "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+        "https://www.timesofisrael.com/liveblog_entry/commander-of-hamass-military-wing-targeted-in-overnight-gaza-strike/",
+        "https://www.haaretz.com/gaza/2026-12-06/ty-article/.premium/netanyahu-katz-say-israel-struck-hamas-chief-in-gaza-amid-shaky-cease-fire/000001a2-49d1-deb1-adee-ffdf096f0000"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdIVDp1zy6p7W5Yb1uo3a4FKkqsqocwnLDKCop9mcDCUBQeMrZvedWw75TiZ0",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQATs2g3ARCh99S9kXlcYrlE78RPTcHvkiagyfGCWfsXr17qBTr7oIl1d7aQwc",
       "image_credit": "Al Jazeera",
       "news": [
         {
-          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
-          "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+          "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
           "publisher": "Al Jazeera",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdIVDp1zy6p7W5Yb1uo3a4FKkqsqocwnLDKCop9mcDCUBQeMrZvedWw75TiZ0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQATs2g3ARCh99S9kXlcYrlE78RPTcHvkiagyfGCWfsXr17qBTr7oIl1d7aQwc"
         },
         {
-          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-expected-to-declare-today-that-he-can-form-government-even-without-answer-from-utj/",
-          "title": "Eisenkot expected to declare today that he can form government, even without answer from UTJ",
+          "url": "https://www.timesofisrael.com/liveblog_entry/commander-of-hamass-military-wing-targeted-in-overnight-gaza-strike/",
+          "title": "Commander of Hamas military wing targeted in overnight Gaza strike",
           "publisher": "The Times of Israel",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2RrqOyNxl2O--vvLF04B-1JvQT93T7V5vnqLeMv6IC0BczYaSPRSHjIlQuV0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_EI9XhYIlIlGZxpUOrk1zDbD3qOxiWy-qW0eOR3bfxCvRXeJLoS348ZL3mPY"
         },
         {
-          "url": "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel",
-          "title": "Gadi Eisenkot’s Path to Power in Israel",
-          "publisher": "The New Yorker",
+          "url": "https://www.haaretz.com/gaza/2026-12-06/ty-article/.premium/netanyahu-katz-say-israel-struck-hamas-chief-in-gaza-amid-shaky-cease-fire/000001a2-49d1-deb1-adee-ffdf096f0000",
+          "title": "Netanyahu Says IDF Struck Hamas Chief as Gaza Strike Reportedly Kills Four",
+          "publisher": "Haaretz",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJXdFHqAelxRGZS1JQjydX0m_UC_BUDSWwhq_6drTGOIz9GMAFu-FNISmbsWU"
-        }
-      ]
-    },
-    {
-      "query": "margot robbie",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T06:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/pedro-pascal-recalls-margot-robbie-035634196.html",
-        "https://deadline.com/2026/12/pedro-pascal-margot-robbie-insulted-behemoth-cello-practice-1237240255/",
-        "https://ew.com/pedro-pascal-margot-robbie-roasted-cello-playing-skills-12323568"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZMjl2BpPgFejyZMMz7BFgf98MVfRI4A8kexorJ6g4ywR267mgZhu2F2ILsoc",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/pedro-pascal-recalls-margot-robbie-035634196.html",
-          "title": "Pedro Pascal Recalls Margot Robbie Telling Him She’d Overheard an ‘Awful’ Cello Player Practice — Not Knowing It Was Him",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZMjl2BpPgFejyZMMz7BFgf98MVfRI4A8kexorJ6g4ywR267mgZhu2F2ILsoc"
-        },
-        {
-          "url": "https://deadline.com/2026/12/pedro-pascal-margot-robbie-insulted-behemoth-cello-practice-1237240255/",
-          "title": "Pedro Pascal Says Margot Robbie Accidentally Insulted His ‘Behemoth!’ Cello Practice: “It Sounds So Awful!”",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQslyw5o_QnFN-cyLgizJ8fGLH7UqGtoi7nvcL21vOxixyRpYl_AZzkwoJAWRI"
-        },
-        {
-          "url": "https://ew.com/pedro-pascal-margot-robbie-roasted-cello-playing-skills-12323568",
-          "title": "Pedro Pascal says Margot Robbie accidentally roasted his cello-playing skills: ‘It’s so funny’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMWpachLyf0MaT5Gr_OIokUSYxk0oi_apmFKgX_DewP7Wd6Bhsqe_4A-iFZxY"
-        }
-      ]
-    },
-    {
-      "query": "xaivian lee",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T05:30:00Z",
-      "related_news_urls": [
-        "https://www.slipperstillfits.com/gonzaga-mens-basketball/31798/gonzaga-eventually-pulls-away-from-eastern-oregon-in-tune-up-game-before-ucla",
-        "https://www.spokesman.com/stories/2026/dec/03/nathan-de-sousa-gets-glowing-reviews-after-gonzaga/",
-        "https://www.gonzagabulletin.com/sports/gu-gets-back-in-win-column-with-113-70-victory-over-eastern-oregon/article_984162aa-c7f3-449a-870e-1fc918ee1c39.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW4lahNZjVaCTt3SIOJ9E3pCLrNLDTweZFuSvGU0BDTKOo0GoL7D2Z4R0QxjY",
-      "image_credit": "The Slipper Still Fits",
-      "news": [
-        {
-          "url": "https://www.slipperstillfits.com/gonzaga-mens-basketball/31798/gonzaga-eventually-pulls-away-from-eastern-oregon-in-tune-up-game-before-ucla",
-          "title": "Gonzaga eventually pulls away from Eastern Oregon in tune-up game before UCLA",
-          "publisher": "The Slipper Still Fits",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW4lahNZjVaCTt3SIOJ9E3pCLrNLDTweZFuSvGU0BDTKOo0GoL7D2Z4R0QxjY"
-        },
-        {
-          "url": "https://www.spokesman.com/stories/2026/dec/03/nathan-de-sousa-gets-glowing-reviews-after-gonzaga/",
-          "title": "Nathan De Sousa gets glowing reviews after Gonzaga's latest home win: 'He's really stepped up' | Rewind",
-          "publisher": "The Spokesman-Review",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkuWprk4MgDM2VeiAX2caNaasbOCxBWCkJvkobNEbibzjIpDICbe6KMEPY-gI"
-        },
-        {
-          "url": "https://www.gonzagabulletin.com/sports/gu-gets-back-in-win-column-with-113-70-victory-over-eastern-oregon/article_984162aa-c7f3-449a-870e-1fc918ee1c39.html",
-          "title": "GU gets back in win column with 113-70 victory over Eastern Oregon",
-          "publisher": "The Gonzaga Bulletin",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLCcYX-9rBoy9EY09nrvdVjz_bS46YnXkrzc2nOojrngR9-kT5iy8jmtkusu4"
-        }
-      ]
-    },
-    {
-      "query": "the dropout",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T05:30:00Z",
-      "related_news_urls": [
-        "https://edition.cnn.com/2026/12/04/entertainment/amanda-seyfried-you-can-see-everything-holmes",
-        "https://www.rollingstone.co.uk/film/features/you-can-see-everything-interview-nathan-fielder-lance-oppenheim-amanda-seyfried-66511/",
-        "https://www.yahoo.com/news/videos/best-kept-secret-reveals-she-214649388.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxUjCYWtOBiIO1C7RY5XDIOPJFXEyMbkVbCETlSeSFaQijnTsmRRB-5DtpieA",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://edition.cnn.com/2026/12/04/entertainment/amanda-seyfried-you-can-see-everything-holmes",
-          "title": "Amanda Seyfried cringed too in THAT ‘You Can See Everything’ dinner",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxUjCYWtOBiIO1C7RY5XDIOPJFXEyMbkVbCETlSeSFaQijnTsmRRB-5DtpieA"
-        },
-        {
-          "url": "https://www.rollingstone.co.uk/film/features/you-can-see-everything-interview-nathan-fielder-lance-oppenheim-amanda-seyfried-66511/",
-          "title": "The ‘You Can See Everything’ Interview You’ve Been Waiting For",
-          "publisher": "Rolling Stone UK",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCajdlL7fFY9UwHI8clH3h2F_QFGCZulzrkZPChP6ZEbmEP9UOmzI5LlTV7qY"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/best-kept-secret-reveals-she-214649388.html",
-          "title": "The Year’s Best-Kept Secret Reveals She’s Terrible at Keeping Secrets",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBhf6qUliJk1RSPBKMfrx4v_m5mzLV07IW6ovQNhAsmZCmSaDXN6WL3Q_AtPA"
-        }
-      ]
-    },
-    {
-      "query": "bears vs jaguars",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T05:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/where-watch-bears-vs-jaguars-060001509.html",
-        "https://www.nytimes.com/athletic/7828156/2026/12/06/jaguars-bears-takeaways-result-score/",
-        "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcY_8x6jTBNuX27QLGyM9LzBO6w-93WcTyx120woC-87eFcCN3hwbAP96Ug5M",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/where-watch-bears-vs-jaguars-060001509.html",
-          "title": "Where to watch Bears vs. Jaguars today: Channel, live stream, time, TV schedule for Week 13 NFL game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcY_8x6jTBNuX27QLGyM9LzBO6w-93WcTyx120woC-87eFcCN3hwbAP96Ug5M"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7828156/2026/12/06/jaguars-bears-takeaways-result-score/",
-          "title": "Jaguars-Bears score predictions: Why we like Chicago in sloppy, rainy conditions",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR24T6DK8C-RFJ0jJI079hnRx6qrXFLDnGa8S0tYtMo3VJtz4EmTXshWr3S0XE"
-        },
-        {
-          "url": "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13",
-          "title": "Game Preview: Jaguars vs. Bears | 2026 Week 13",
-          "publisher": "Chicago Bears",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7Wehg0GzqXK-FotXGlrJT36LfC3kiiU3v08toRrbk6VmjVRVDB0yMU0z1jzk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdGvO4X1YbRc5WG3s8ievazUcPKRyt6aLRHPCHoqpN2kdLQ-p7c9JkBFzJMUY"
         }
       ]
     }
