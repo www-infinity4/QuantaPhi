@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T02:32:27.829074Z",
+  "checked_at": "2026-12-06T03:01:28.972081Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "stars vs canucks",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T02:10:00Z",
+      "query": "brady quinn",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T02:40:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/dallas-stars-vancouver-canucks-game-preview-december-5-2026",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/dallas-stars-vs-vancouver-canucks-prediction-odds-2026-12-05/",
-        "https://www.nytimes.com/athletic/7838960/2026/12/05/stars-vs-canucks-stream-how-to-watch-dec-5/"
+        "https://www.foxsports.com/stories/college-football/brady-quinn-texas-tech-should-not-penalized-big-12-title-game-loss",
+        "https://www.deseret.com/sports/2026/12/04/brett-yormark-cfp-press-conference-big-12-championship-game/",
+        "https://kstatecollegian.com/2026/12/03/the-big-12-shouldnt-have-to-beg/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMGYRnB4uft9eqCp5V-gEERylu5ucSEmMVVr6Mb0ktOWYoRzww6KTrKLrW8o",
+      "image_credit": "FOX Sports",
+      "news": [
+        {
+          "url": "https://www.foxsports.com/stories/college-football/brady-quinn-texas-tech-should-not-penalized-big-12-title-game-loss",
+          "title": "Should 3 Big 12 Teams Make The College Football Playoff Field?",
+          "publisher": "FOX Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMGYRnB4uft9eqCp5V-gEERylu5ucSEmMVVr6Mb0ktOWYoRzww6KTrKLrW8o"
+        },
+        {
+          "url": "https://www.deseret.com/sports/2026/12/04/brett-yormark-cfp-press-conference-big-12-championship-game/",
+          "title": "‘25% of the CFP field should be Big 12 teams’: Brett Yormark stumps for Utah, BYU, Texas Tech ahead of championship game",
+          "publisher": "Deseret News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNBI068bqgHJGaZipCl_ei43lIzhtDXvl0omUOj-OcxEKlCgkN25KeHgD-5gI"
+        },
+        {
+          "url": "https://kstatecollegian.com/2026/12/03/the-big-12-shouldnt-have-to-beg/",
+          "title": "The Big 12 shouldn’t have to beg",
+          "publisher": "Kansas State Collegian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9mg5n7PzriqLOydCJ1X-s2lvmvG1vGMSZlIuVElqA4-rhHps64ewUjDFpQvs"
+        }
+      ]
+    },
+    {
+      "query": "jayson tatum",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T02:40:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
+        "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
+        "https://www.nytimes.com/athletic/7836728/2026/12/04/nba-boston-celtics-jayson-tatum-injury-recovery/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgT3OImAQuXmU5HNBMvaNqDQWPyCU4IjhjO573Aa4Zn_jafUUYzV6LdQWn7Q",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
+          "title": "Nine months after return, Jayson Tatum provides a progress report: ‘I just feel a little bit better every single day’",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgT3OImAQuXmU5HNBMvaNqDQWPyCU4IjhjO573Aa4Zn_jafUUYzV6LdQWn7Q"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
+          "title": "Celtics Notes: Tatum, Conley, NBA Cup, T. Murphy",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKA2HkSpPl546Z3-Rt7c4AFO3VyrjaOVf2bX-vj-6E2Ksjc4g2Pex--J2BUy8"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7836728/2026/12/04/nba-boston-celtics-jayson-tatum-injury-recovery/",
+          "title": "Jayson Tatum says feeling like his pre-injury self ‘takes a little time’ - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3nIduQ-TDEeirTuDYp7gGV4qysPy-aI1WxFedu1xrnY7FOgjpSxL5l-z7qrs"
+        }
+      ]
+    },
+    {
+      "query": "usc bowl game participation stance",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T02:40:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25541794-usc-confirms-stance-bowl-game-after-ohio-state-opt-out-amid-slim-cfp-bracket-hopes",
+        "https://www.cbssports.com/college-football/news/usc-coach-lincoln-riley-still-stumping-for-college-football-playoff-spot/",
+        "https://www.si.com/college/usc/football/one-playoff-path-usc-trojans-monitor-conference-championship-games"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8k_h9DDvtyNAd1REWWQ-UYJ36JJwgSHGjgK8dJIqDx_No-EFDGRJ8IBA93Pk",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25541794-usc-confirms-stance-bowl-game-after-ohio-state-opt-out-amid-slim-cfp-bracket-hopes",
+          "title": "USC Confirms Stance on Bowl Game After Ohio State Opt-Out Amid Slim CFP Bracket Hopes",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8k_h9DDvtyNAd1REWWQ-UYJ36JJwgSHGjgK8dJIqDx_No-EFDGRJ8IBA93Pk"
+        },
+        {
+          "url": "https://www.cbssports.com/college-football/news/usc-coach-lincoln-riley-still-stumping-for-college-football-playoff-spot/",
+          "title": "USC coach Lincoln Riley still stumping for College Football Playoff spot",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-vyo9ievtd4TKuxrZ9wxkRs75b82zBQxKdGTFmkCGp7LSTSv49D2GgUl-Ofk"
+        },
+        {
+          "url": "https://www.si.com/college/usc/football/one-playoff-path-usc-trojans-monitor-conference-championship-games",
+          "title": "One Playoff Path USC Trojans Should Monitor During Conference Championship Games",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe1lBsySeOaFF-P7ln0oVI5XZFi-c0WzcyZWgqWwzRuuEeu_1W1i-Is1LjHSE"
+        }
+      ]
+    },
+    {
+      "query": "urban meyer",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T02:40:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/college-football/articles/bryce-underwoods-michigan-future-doubt-052422237.html",
+        "https://www.on3.com/news/urban-meyer-suggests-michigan-qb-bryce-underwood-transfer-to-restart/",
+        "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/11/28/michigan-wolverines-football-bryce-underwood-ohio-state-grade/92992606007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkHIjuj2OkV6S5qQdiEXe4gIO89wwyIp-qQWpBo2Okj5JlYQnOrbhipo-5ehM",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/bryce-underwoods-michigan-future-doubt-052422237.html",
+          "title": "Bryce Underwood's Michigan future in doubt after latest ESPN report",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkHIjuj2OkV6S5qQdiEXe4gIO89wwyIp-qQWpBo2Okj5JlYQnOrbhipo-5ehM"
+        },
+        {
+          "url": "https://www.on3.com/news/urban-meyer-suggests-michigan-qb-bryce-underwood-transfer-to-restart/",
+          "title": "Urban Meyer suggests Michigan QB Bryce Underwood transfer to 'restart'",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi312WxPfTkqGgZV_rWeU-NMbNVMn1vYNQkqjJL8fs-naA7PJ6btynJYs0gQg"
+        },
+        {
+          "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/11/28/michigan-wolverines-football-bryce-underwood-ohio-state-grade/92992606007/",
+          "title": "Bryce Underwood grade vs Ohio State: Near failure for Michigan QB",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvRHxYQj6rw9FdEFmmu1FsTR64FbQyTb2L-KcadgN5UFQEDcSetu5XC5ljmSk"
+        }
+      ]
+    },
+    {
+      "query": "rangers",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T02:40:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/vladimir-tarasenko-signs-one-year-contract-with-new-york-rangers",
+        "https://www.nytimes.com/athletic/7837424/2026/12/04/new-york-rangers-vladimir-tarasenko-nhl-contract/",
+        "https://www.prohockeyrumors.com/2026/12/rangers-sign-vladimir-tarasenko.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIlu-g7MCVYjJl09GpD2VhXYUl7AZzYf9A8vHfU-hfluIvk4wpgAAWxRtGIpU",
       "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/news/dallas-stars-vancouver-canucks-game-preview-december-5-2026",
-          "title": "Stars at Canucks projected lineups",
+          "url": "https://www.nhl.com/news/vladimir-tarasenko-signs-one-year-contract-with-new-york-rangers",
+          "title": "Tarasenko signs one-year contract with Rangers",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIlu-g7MCVYjJl09GpD2VhXYUl7AZzYf9A8vHfU-hfluIvk4wpgAAWxRtGIpU"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/dallas-stars-vs-vancouver-canucks-prediction-odds-2026-12-05/",
-          "title": "Dallas Stars vs Vancouver Canucks Prediction, Picks & Odds | 05 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS03SY_7FCIT7kaZmjv3bbHyyjclWUAIVtPecJV9Wq0ZQ83Cji447_pOEilSb0"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7838960/2026/12/05/stars-vs-canucks-stream-how-to-watch-dec-5/",
-          "title": "How to watch Stars vs. Canucks: TV channel and streaming options for December 5",
+          "url": "https://www.nytimes.com/athletic/7837424/2026/12/04/new-york-rangers-vladimir-tarasenko-nhl-contract/",
+          "title": "Rangers to sign free agent Vladimir Tarasenko to 1-year deal amid team’s injuries: Source - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKr7mq6MK4HPivQaTrpJXl5CQM636Im-0kkBvbbGetY_A_7wulPH4KwVj33Pc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuJrI0hln6J87YJqvyQn50sYPnlT2PmLLPuHNkJ2dHSjVnGUPGEcqB9OO1s1g"
+        },
+        {
+          "url": "https://www.prohockeyrumors.com/2026/12/rangers-sign-vladimir-tarasenko.html",
+          "title": "Rangers Sign Vladimir Tarasenko",
+          "publisher": "Pro Hockey Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOwG9OHEtkOAmjX8vKwihKk4p9SU6zEO9gYmLRdpRWXiLeWAE4CQRWOsqweX4"
         }
       ]
     },
     {
-      "query": "michigan hockey",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T02:10:00Z",
-      "related_news_urls": [
-        "https://uwbadgers.com/news/2026/12/4/mens-hockey-no-1-wisconsin-takes-down-no-2-michigan",
-        "https://mgoblue.com/news/2026/12/4/ice-hockey-michigan-offense-stymied-by-no-1-wisconsin-in-top-two-showdown-at-yost",
-        "https://www.mlive.com/wolverines/2026/12/michigans-top-ranked-offense-stymied-in-no-1-vs-no-2-matchup.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4kXzCPAVaeHV20mvjqbk3WWG5hfsaiFrxGSi8WD71lXmN7VWiUjcGr-Al0jI",
-      "image_credit": "Wisconsin Badgers",
-      "news": [
-        {
-          "url": "https://uwbadgers.com/news/2026/12/4/mens-hockey-no-1-wisconsin-takes-down-no-2-michigan",
-          "title": "No. 1 Wisconsin takes down No. 2 Michigan",
-          "publisher": "Wisconsin Badgers",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4kXzCPAVaeHV20mvjqbk3WWG5hfsaiFrxGSi8WD71lXmN7VWiUjcGr-Al0jI"
-        },
-        {
-          "url": "https://mgoblue.com/news/2026/12/4/ice-hockey-michigan-offense-stymied-by-no-1-wisconsin-in-top-two-showdown-at-yost",
-          "title": "U-M Offense Stymied by No. 1 Wisconsin in Top-Two Showdown",
-          "publisher": "University of Michigan Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThaTHK8tOY5izOee_UiqIqsgqdFWabNm_33CnO2HJytKHKTGRu633cqBtQ81o"
-        },
-        {
-          "url": "https://www.mlive.com/wolverines/2026/12/michigans-top-ranked-offense-stymied-in-no-1-vs-no-2-matchup.html",
-          "title": "Michigan’s top-ranked offense stymied in No. 1 vs. No. 2 matchup",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQo8AhGcRcIDdzhJoRWsNv4H6bhjlqAaRWxs6IUTozMkGEYeqsdv6LYDkHDjnU"
-        }
-      ]
-    },
-    {
-      "query": "northern az vs south dakota",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T02:10:00Z",
-      "related_news_urls": [
-        "https://www.keloland.com/news/local-news/usd-dubbing-playoff-game-dome-after-dark/",
-        "https://www.argusleader.com/picture-gallery/sports/college/south-dakota-state-university/2026/12/05/see-best-moments-south-dakota-state-football-weber-state-fcs-playoffs/93076241007/",
-        "https://goyotes.com/news/2026/12/3/football-promotional-items-for-saturdays-fcs-second-round-contest.aspx"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlbcKlImkBPOkegr6LAdVc7vjTB8btNHhENgWn0l0UeAGflFYKmdiY_sb4GkA",
-      "image_credit": "KELOLAND.com",
-      "news": [
-        {
-          "url": "https://www.keloland.com/news/local-news/usd-dubbing-playoff-game-dome-after-dark/",
-          "title": "USD dubbing playoff game ‘Dome After Dark’",
-          "publisher": "KELOLAND.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlbcKlImkBPOkegr6LAdVc7vjTB8btNHhENgWn0l0UeAGflFYKmdiY_sb4GkA"
-        },
-        {
-          "url": "https://www.argusleader.com/picture-gallery/sports/college/south-dakota-state-university/2026/12/05/see-best-moments-south-dakota-state-football-weber-state-fcs-playoffs/93076241007/",
-          "title": "South Dakota State vs Weber State, FCS college football playoffs second round",
-          "publisher": "Argus Leader",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRmN4U7bA3vVz6iZZgwLwoK2vh_wCbcbGWl5fggg5Wh-kbbMa94pM4ZrmsgSQ"
-        },
-        {
-          "url": "https://goyotes.com/news/2026/12/3/football-promotional-items-for-saturdays-fcs-second-round-contest.aspx",
-          "title": "Promotional Items for Saturday's FCS Second Round Contest",
-          "publisher": "University of South Dakota Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuPhmYsUkAbGR8D_gywwMEYh06YRNbUMomwsQ8xKHpuzl1DiQOLRq5z_kPS6k"
-        }
-      ]
-    },
-    {
-      "query": "ozempic",
+      "query": "lubbock weather",
       "approx_searches": "200+",
-      "published_at": "2026-12-06T02:10:00Z",
+      "published_at": "2026-12-06T02:40:00Z",
       "related_news_urls": [
-        "https://www.wsj.com/health/pharma/novo-nordisk-gets-u-s-approval-for-higher-dose-ozempic-pill-to-treat-diabetes-ba966da8",
-        "https://www.ajmc.com/view/fda-approves-25-mg-dose-of-oral-semaglutide-for-type-2-diabetes",
-        "https://finance.yahoo.com/healthcare/articles/novo-nordisk-stock-72-below-172240448.html"
+        "https://www.everythinglubbock.com/news/local-news/person-seriously-injured-after-falling-from-pickup-bed/",
+        "https://www.kcbd.com/2026/12/05/1-person-seriously-injured-after-falling-truck-bed/",
+        "https://www.everythinglubbock.com/news/local-news/three-injured-in-east-lubbock-after-alleged-shooting/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSapXdnlRHMUpGuBP8NIArta2RfeNElEpsFa9Zu5yCdHP9Ma8b0wXfgo4rlhc0",
-      "image_credit": "WSJ",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOoXrTxebhhbkAw-EOor0b6p75jI_LKQFxSFX_iJgxNZqFXdlf-jDnF70F2c",
+      "image_credit": "EverythingLubbock.com",
       "news": [
         {
-          "url": "https://www.wsj.com/health/pharma/novo-nordisk-gets-u-s-approval-for-higher-dose-ozempic-pill-to-treat-diabetes-ba966da8",
-          "title": "Novo Nordisk Gets U.S. Approval For Higher Dose Ozempic Pill to Treat Diabetes",
-          "publisher": "WSJ",
+          "url": "https://www.everythinglubbock.com/news/local-news/person-seriously-injured-after-falling-from-pickup-bed/",
+          "title": "Person seriously injured after falling from pickup bed",
+          "publisher": "EverythingLubbock.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSapXdnlRHMUpGuBP8NIArta2RfeNElEpsFa9Zu5yCdHP9Ma8b0wXfgo4rlhc0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOoXrTxebhhbkAw-EOor0b6p75jI_LKQFxSFX_iJgxNZqFXdlf-jDnF70F2c"
         },
         {
-          "url": "https://www.ajmc.com/view/fda-approves-25-mg-dose-of-oral-semaglutide-for-type-2-diabetes",
-          "title": "FDA Approves 25 mg Dose of Oral Semaglutide for Type 2 Diabetes",
-          "publisher": "AJMC",
+          "url": "https://www.kcbd.com/2026/12/05/1-person-seriously-injured-after-falling-truck-bed/",
+          "title": "1 person seriously injured after falling from truck bed",
+          "publisher": "KCBD",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMr1LLlmnwf0r7AHHahsc5rSrifLB0LdMVwk1mJnzqSZpzHqiqrgkbCEPlCH8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkjX-p2aCwalWmSzYfz4bmnH60AiGk_pilb1b1fJL3c42kaeVruTfy5si3QnY"
         },
         {
-          "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-stock-72-below-172240448.html",
-          "title": "Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy?",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.everythinglubbock.com/news/local-news/three-injured-in-east-lubbock-after-alleged-shooting/",
+          "title": "Three injured in East Lubbock after alleged shooting",
+          "publisher": "EverythingLubbock.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmAxyYz-G9DYJ4SFg2J1JXFqU_Z80bGin4cGwcHt4LXDPsZYuq-_cFZkF4sFs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVIE_QohOc2y3F20t-sfk2_FXH6SuUMwVQ1KdbKlRfyhxMzQjMZAzQ0tDPOvE"
         }
       ]
     },
     {
-      "query": "andrew marsh",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T02:10:00Z",
+      "query": "mark ingram",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T02:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
-        "https://sports.yahoo.com/college-football/articles/disturbing-details-emerge-another-delivery-202237986.html",
-        "https://www.detroitnews.com/story/sports/college/university-michigan/2026/12/04/another-driver-claims-indecent-exposure-in-andrew-marshs-neighborhood/93079832007/"
+        "https://sports.yahoo.com/college-football/articles/got-dead-body-not-turn-154347176.html",
+        "https://www.aol.com/articles/mark-ingram-defends-behavior-during-194413000.html",
+        "https://bvmsports.com/2026/12/03/mark-ingram-defends-jeremiah-smiths-heisman-celebration/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfI1uugLcOkVw3GEvkFFNkYpmhAGt5vL6iMbBvwhU15eyLVVVzaaQfDxxfj5Y",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8tdmXIecthZ-iRcTRbWwWp-KkI4mWB-ZJdQOxLvP4pjAzIVQ7Nux8S_w-M40",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50685858/source-michigan-wr-andrew-marsh-enter-transfer-portal",
-          "title": "Source: Michigan's Marsh set to enter portal as WR's court case plays out",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfI1uugLcOkVw3GEvkFFNkYpmhAGt5vL6iMbBvwhU15eyLVVVzaaQfDxxfj5Y"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/disturbing-details-emerge-another-delivery-202237986.html",
-          "title": "Disturbing details emerge as another delivery driver accuses Michigan football star of exposing himself",
+          "url": "https://sports.yahoo.com/college-football/articles/got-dead-body-not-turn-154347176.html",
+          "title": "‘You got to be a dead body not to turn up with that young man’: Mark Ingram defends Jeremiah Smith Heisman celebration",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbEtTc75W4OAMMig-1NxhXAYDv-4QNCPkQiU89C-YQuOOGoEeUh8qP_b9bgN8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8tdmXIecthZ-iRcTRbWwWp-KkI4mWB-ZJdQOxLvP4pjAzIVQ7Nux8S_w-M40"
         },
         {
-          "url": "https://www.detroitnews.com/story/sports/college/university-michigan/2026/12/04/another-driver-claims-indecent-exposure-in-andrew-marshs-neighborhood/93079832007/",
-          "title": "Another driver claims indecent exposure in Andrew Marsh's neighborhood",
-          "publisher": "The Detroit News",
+          "url": "https://www.aol.com/articles/mark-ingram-defends-behavior-during-194413000.html",
+          "title": "Mark Ingram Defends His Behavior During The Ohio State vs. Michigan Game",
+          "publisher": "AOL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA-DaQg6KzQdKI0CTTHT2QVzV6w3F_ooBJsqJr4aiQbRj3eJ8J7vlkQ9x2wUQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgsq2vGlts41wbJmHfUSFdODrpdLYsgjuenkYP1IVE2ouMg7iI1FG6HxiEelQ"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/03/mark-ingram-defends-jeremiah-smiths-heisman-celebration/",
+          "title": "Mark Ingram Defends Jeremiah Smith’s Heisman Celebration",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOb8p9NeAbH4NdyYTZb1BB6s3uZgD9pUOg67K3Blwz1G_vLqYqwww7Szig_5I"
         }
       ]
     },
     {
-      "query": "sonni pacheco",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T02:10:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
-        "https://www.tvinsider.com/swooon/1316278/selling-sunset-sonni-pacheco-jeremy-renner-ex-wife-kids-split/",
-        "https://www.cosmopolitan.com/entertainment/tv/a74614608/selling-sunset-new-cast-members-season-10/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
-          "title": "Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98"
-        },
-        {
-          "url": "https://www.tvinsider.com/swooon/1316278/selling-sunset-sonni-pacheco-jeremy-renner-ex-wife-kids-split/",
-          "title": "‘Selling Sunset’: All About Sonni Pacheco’s Jeremy Renner Split, Her Kids & More",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRF-W5KLtgvpLNWr9WYstYPdXRYlEiNrv1L7eYHIhH88kieqAUgFZXO7UUIhig"
-        },
-        {
-          "url": "https://www.cosmopolitan.com/entertainment/tv/a74614608/selling-sunset-new-cast-members-season-10/",
-          "title": "Meet the 4 Agents in ‘Selling Sunset’ Season 10, Including a ‘Selling the City’ Alum and Jeremy Renner’s Ex",
-          "publisher": "Cosmopolitan",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStt4A9W9FOlcQjGe--Sq3qky3LqTyigpO_Ri3FJUG1ORfEjiRgxUOOpIJIFCI"
-        }
-      ]
-    },
-    {
-      "query": "grizzlies vs trail blazers",
+      "query": "cruz azul",
       "approx_searches": "5000+",
-      "published_at": "2026-12-06T02:00:00Z",
+      "published_at": "2026-12-06T02:30:00Z",
       "related_news_urls": [
-        "https://www.oregonlive.com/blazers/2026/12/trail-blazers-will-be-without-2-all-stars-in-nba-cup-game-vs-memphis.html",
-        "https://www.cbssports.com/betting/news/grizzlies-blazers-prediction-odds-time-spread-2026-nba-cup-quarterfinal-picks-friday-december-5-2026/",
-        "https://www.blazersedge.com/gameday-threads-2/119379/portland-trail-blazers-memphis-grizzlies-nba-cup-discussion-time-tv-streaming-injury-report"
+        "https://bolavip.com/en/soccer/lineups-for-cruz-azul-vs-toluca-today-in-2026-liga-mx-apertura-on-december-5",
+        "https://www.reutersconnect.com/item/liga-mx-semi-final-first-leg-toluca-v-cruz-azul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjIwUEExUFozUQ",
+        "https://www.soyfutbol.com/en/news/antonio-mohamed-the-semifinals-king-of-liga-mx--can-he-keep-his-unbelievable-streak-alive-20261205-0008.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAC5ITd7x9RE5_e1JnaCOXeRUeqwqnHHxV8BAJXOFxUzVY33rGA6ZyImduVtM",
-      "image_credit": "OregonLive.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyeleMZ6yUeFkW6VKhA38yi9OTAY7fSCWBdQJ1MtH8I8NVecwDXL81FKCOJKU",
+      "image_credit": "Bolavip US",
       "news": [
         {
-          "url": "https://www.oregonlive.com/blazers/2026/12/trail-blazers-will-be-without-2-all-stars-in-nba-cup-game-vs-memphis.html",
-          "title": "Trail Blazers will be without 2 All-Stars in NBA Cup game vs. Memphis",
-          "publisher": "OregonLive.com",
+          "url": "https://bolavip.com/en/soccer/lineups-for-cruz-azul-vs-toluca-today-in-2026-liga-mx-apertura-on-december-5",
+          "title": "Predicted lineups for Cruz Azul vs Toluca today in 2026 Liga MX Apertura on December 5",
+          "publisher": "Bolavip US",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAC5ITd7x9RE5_e1JnaCOXeRUeqwqnHHxV8BAJXOFxUzVY33rGA6ZyImduVtM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyeleMZ6yUeFkW6VKhA38yi9OTAY7fSCWBdQJ1MtH8I8NVecwDXL81FKCOJKU"
         },
         {
-          "url": "https://www.cbssports.com/betting/news/grizzlies-blazers-prediction-odds-time-spread-2026-nba-cup-quarterfinal-picks-friday-december-5-2026/",
-          "title": "Grizzlies vs. Blazers prediction, odds, time: 2026 NBA Cup quarterfinal picks for Dec. 5 from advanced model",
-          "publisher": "CBS Sports",
+          "url": "https://www.reutersconnect.com/item/liga-mx-semi-final-first-leg-toluca-v-cruz-azul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjIwUEExUFozUQ",
+          "title": "Licensable picture: Liga MX - Semi Final - First Leg - Toluca v Cruz Azul",
+          "publisher": "Reuters Connect",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk8zZJWUG6OwQlD3DN1huB8rDQDrCRTxoE0jkVg7sMoi6aWAvaT62dCj1pF3Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcYEVtG6Oh0K4z8VG-2pvHIolceUAbXpUECt6R0PQkYYy9JrZCeMSe2Oo-Z1E"
         },
         {
-          "url": "https://www.blazersedge.com/gameday-threads-2/119379/portland-trail-blazers-memphis-grizzlies-nba-cup-discussion-time-tv-streaming-injury-report",
-          "title": "Find Portland Trail Blazers-Memphis Grizzlies NBA Cup Discussion Here!",
-          "publisher": "Blazer's Edge",
+          "url": "https://www.soyfutbol.com/en/news/antonio-mohamed-the-semifinals-king-of-liga-mx--can-he-keep-his-unbelievable-streak-alive-20261205-0008.html",
+          "title": "Antonio Mohamed: The Semifinals King of Liga MX – Can He Keep His Unbelievable Streak Alive?",
+          "publisher": "Soy Futbol",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY6STaecC_b49gOMEK9-w8Ua3EApfjKDdr7AY2O1zksPsREMENvSsfyNu7iN0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuc2b4YmvYfDFplAdkUKOxdAd5VxRIHj-XI0lL2U1qqdFIfXh5TQ48jICAREo"
         }
       ]
     },
     {
-      "query": "marshall soccer",
+      "query": "carles gil",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T02:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7832840/2026/12/02/son-lafc-eliminated-revolution-union-mls-playoffs-score-final/",
+        "https://www.theblazingmusket.com/where-does-carles-gils-free-kick-goal-rank-in-revolution-playoff-history/",
+        "https://www.livescore.com/en/news/football/mls/usmnt-mls-recap-december-2-revs-survive-unions-upset-bid-mcguires-dynamo-fall-short-against-san-jose-the-american-pitch/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQBJBxkzzkvmm5FpigQSwsf5i9Yn_ZWfX4yVFTGFJy2CKhkvjOfwpE4m6Rr2k",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7832840/2026/12/02/son-lafc-eliminated-revolution-union-mls-playoffs-score-final/",
+          "title": "MLS playoffs: LAFC crashes out; Gil stunner sends Revs past Union; Judd double lifts San Jose",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQBJBxkzzkvmm5FpigQSwsf5i9Yn_ZWfX4yVFTGFJy2CKhkvjOfwpE4m6Rr2k"
+        },
+        {
+          "url": "https://www.theblazingmusket.com/where-does-carles-gils-free-kick-goal-rank-in-revolution-playoff-history/",
+          "title": "Where Does Carles Gil's Free-Kick Goal Rank in Revolution Playoff History?",
+          "publisher": "The Blazing Musket",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRooZffdBjUZK1fn1Kn99psaPjRXjPq-_c5Yj9P2cnsBvyk-E86YDDnWEZwf44"
+        },
+        {
+          "url": "https://www.livescore.com/en/news/football/mls/usmnt-mls-recap-december-2-revs-survive-unions-upset-bid-mcguires-dynamo-fall-short-against-san-jose-the-american-pitch/",
+          "title": "USMNT MLS Recap (December 2): Revs survive Union's upset bid, McGuire's Dynamo fall short against San Jose",
+          "publisher": "LiveScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4gEetkEembZVdC_GtSk3mVt3R6lsIwjtiELkNbNea8LWTQc12OcyQH6A2u00"
+        }
+      ]
+    },
+    {
+      "query": "elizabeth smart",
       "approx_searches": "200+",
-      "published_at": "2026-12-06T02:00:00Z",
+      "published_at": "2026-12-06T02:30:00Z",
       "related_news_urls": [
-        "https://wvmetronews.com/2026/12/04/marshall-faces-kansas-city-with-spot-in-college-cup-at-stake/",
-        "https://thesummitleague.org/news/2026/12/3/mens-soccer-summitmsoc-ncaa-tournament-notes-qf-edition.aspx",
-        "https://wchstv.com/sports/huntington-sees-off-the-herd-as-marshall-mens-soccer-hits-the-road-for-kansas-city"
+        "https://www.britannica.com/biography/Elizabeth-Smart-American-activist",
+        "https://www.eonline.com/news/1438597/elizabeth-smart-saw-abductor-brian-david-mitchell-a-year-before-kidnapping",
+        "https://www.abc4.com/news/local-news/elizabeth-smart-speaks-joins-utah-advocacy-nonprofit/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGvdRaVCiu8_oQP4ymx31BxuLFSt0_OJXNK640JQpezml5DmKHqlRMWW2uRaM",
-      "image_credit": "WV MetroNews",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjUpqMSPA2mKA5T7v2g2ohUz7VEQSuL0Cchiv0SMnyn1AjMNHHNUKSryNLvHM",
+      "image_credit": "Britannica",
       "news": [
         {
-          "url": "https://wvmetronews.com/2026/12/04/marshall-faces-kansas-city-with-spot-in-college-cup-at-stake/",
-          "title": "Marshall meets Kansas City with spot in College Cup at stake",
-          "publisher": "WV MetroNews",
+          "url": "https://www.britannica.com/biography/Elizabeth-Smart-American-activist",
+          "title": "Elizabeth Smart | Kidnapping, Documentary, Bodybuilding, Husband, & Facts",
+          "publisher": "Britannica",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGvdRaVCiu8_oQP4ymx31BxuLFSt0_OJXNK640JQpezml5DmKHqlRMWW2uRaM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjUpqMSPA2mKA5T7v2g2ohUz7VEQSuL0Cchiv0SMnyn1AjMNHHNUKSryNLvHM"
         },
         {
-          "url": "https://thesummitleague.org/news/2026/12/3/mens-soccer-summitmsoc-ncaa-tournament-notes-qf-edition.aspx",
-          "title": "#SummitMSOC NCAA Tournament Notes QF Edition",
-          "publisher": "The Summit League",
+          "url": "https://www.eonline.com/news/1438597/elizabeth-smart-saw-abductor-brian-david-mitchell-a-year-before-kidnapping",
+          "title": "Elizabeth Smart Details First Crossing Paths With Abductor One Year Before Kidnapping",
+          "publisher": "E! News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsqWxnm6exPrtf40WfwWn8UZjGgoqCHHjszcqdnbf2ZqPq9WZceidkuotzttU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSznS28Quf5Ijygl4eFeTTr7XWAk1gBEdQqaUxqKOkGlX07bmbVbBbsIZFkydg"
         },
         {
-          "url": "https://wchstv.com/sports/huntington-sees-off-the-herd-as-marshall-mens-soccer-hits-the-road-for-kansas-city",
-          "title": "Huntington sees off the Herd as Marshall men's soccer hits the road for Kansas City",
-          "publisher": "WCHS",
+          "url": "https://www.abc4.com/news/local-news/elizabeth-smart-speaks-joins-utah-advocacy-nonprofit/",
+          "title": "Elizabeth Smart tells her story of survival after joining Utah nonprofit for advocacy, policy change",
+          "publisher": "ABC4 Utah",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhsZIuEs-sSbXYvhdk0TBJaJy5buLA24ZSnHDbns0xVC9tjO8A8HCCd7lbI2Q"
-        }
-      ]
-    },
-    {
-      "query": "fitness",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T02:00:00Z",
-      "related_news_urls": [
-        "https://www.voice-tribune.com/post/the-people-behind-fitness-holiday-fitness-tips-from-the-baptist-health-milestone-team",
-        "https://who13.com/hello-iowa/twelve-moves-of-christmas-to-stay-active-this-season/",
-        "https://capitolcitynow.com/podcasts/you-can-still-meet-exercise-goals-over-the-holidays/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqkPYjhKE7JhSIbKcEYq7cSwIXK9HqPhLdnmREh8JDDH9gmDuONk3CHhLI7pg",
-      "image_credit": "Voice-Tribune",
-      "news": [
-        {
-          "url": "https://www.voice-tribune.com/post/the-people-behind-fitness-holiday-fitness-tips-from-the-baptist-health-milestone-team",
-          "title": "The People Behind Fitness: Holiday Fitness Tips from the Baptist Health Milestone Team",
-          "publisher": "Voice-Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqkPYjhKE7JhSIbKcEYq7cSwIXK9HqPhLdnmREh8JDDH9gmDuONk3CHhLI7pg"
-        },
-        {
-          "url": "https://who13.com/hello-iowa/twelve-moves-of-christmas-to-stay-active-this-season/",
-          "title": "Twelve moves of Christmas to stay active this season",
-          "publisher": "WHO13.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5C7vlIucHLjBWoT1s7hwzvLH5j-Xh2sjnr2_Km2Dl5b4iRMzp7NakdSLWJwE"
-        },
-        {
-          "url": "https://capitolcitynow.com/podcasts/you-can-still-meet-exercise-goals-over-the-holidays/",
-          "title": "You can still meet exercise goals over the holidays",
-          "publisher": "Capitol City Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTibE8DMkwuJNIqQyCvy5r_TjI0fo22SmoVNg7fvsnTudmro5obGVSQs6a0ZgU"
-        }
-      ]
-    },
-    {
-      "query": "purdue basketball",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-06T01:50:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/iowa-state/article/iowa-state-basketball-preview-vs-purdue-predicition-293891890/",
-        "https://www.hammerandrails.com/purdue-mens-basketball/62721/purdue-mens-basketball-how-to-watch-purdue-4-5-0-1-at-iowa-state-5-3-0-0-fan-discussion",
-        "https://cyclonefanatic.com/2026/12/iowa-state-seeks-to-dominate-proud-but-reeling-purdue-saturday-at-hilton/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmwSD-hv5Mn8TjyMTqt5wU8xmpHfQuebknT-lNI1enxBBlgJHqYRXp_XvPFqs",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/iowa-state/article/iowa-state-basketball-preview-vs-purdue-predicition-293891890/",
-          "title": "Pick and Preview: Iowa State hosting Purdue in crucial contest for each team",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmwSD-hv5Mn8TjyMTqt5wU8xmpHfQuebknT-lNI1enxBBlgJHqYRXp_XvPFqs"
-        },
-        {
-          "url": "https://www.hammerandrails.com/purdue-mens-basketball/62721/purdue-mens-basketball-how-to-watch-purdue-4-5-0-1-at-iowa-state-5-3-0-0-fan-discussion",
-          "title": "Purdue Men’s Basketball: How to Watch Purdue (4-5, 0-1) at Iowa State (5-3, 0-0) & Fan Discussion",
-          "publisher": "Hammer and Rails",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYSn2O6sBiEZ3sGhK6NjrAx_PS-U2e_phugwOjXJmehWFhl3mZOwHJN29znr4"
-        },
-        {
-          "url": "https://cyclonefanatic.com/2026/12/iowa-state-seeks-to-dominate-proud-but-reeling-purdue-saturday-at-hilton/",
-          "title": "Iowa State seeks to \"dominate\" proud but reeling Purdue Saturday at Hilton",
-          "publisher": "Cyclone Fanatic",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkGlVvi_LLO2ZRPbyajWVVmXBOX_BMnjNpK0ql6ZD43eM_WaxwjfTqO6vY45g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0ToBrsJmGmwCqCq68knKyhyhLmko5yZu5gyfyDQ8At2QJhlTCK2eP1WtU2hw"
         }
       ]
     }
