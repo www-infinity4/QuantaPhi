@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T23:01:14.119272Z",
+  "checked_at": "2026-12-06T23:31:06.436517Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "natalie portman",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T22:40:00Z",
+      "query": "lakers vs thunder",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-06T23:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/03/movies/the-gallerist-review.html",
-        "https://pagesix.com/2026/12/05/entertainment/natalie-portman-on-the-gallerist-her-film-that-skewers-influencers-and-the-art-world-equally/",
-        "https://www.rogerebert.com/reviews/the-gallerist-natalie-portman-jenna-ortega-film-review-2026"
+        "https://www.espn.com/nba/preview/_/gameId/401937101",
+        "https://sports.yahoo.com/nba/articles/channel-thunder-vs-lakers-tv-132613242.html",
+        "https://www.si.com/nba/thunder/onsi/3-critical-storylines-in-okc-thunder-vs-los-angeles-lakers-01m96pc71a6x"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvAYkJbu-snx3-Uq9Uhb9JN8Lx99k3-hf6ecGC61J9wIS96j6M4EZPSmrIgMg",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgbhwZnEV599Z0E37bFO-F3-GSS1bSrRwS3GbSgP9t8O0vte4df6xfq0At1EQ",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/03/movies/the-gallerist-review.html",
-          "title": "‘The Gallerist’ Review: Sensing an Opportunity to Cash In",
-          "publisher": "The New York Times",
+          "url": "https://www.espn.com/nba/preview/_/gameId/401937101",
+          "title": "Lakers vs. Thunder (Dec 6, 2026) Pregame",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvAYkJbu-snx3-Uq9Uhb9JN8Lx99k3-hf6ecGC61J9wIS96j6M4EZPSmrIgMg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgbhwZnEV599Z0E37bFO-F3-GSS1bSrRwS3GbSgP9t8O0vte4df6xfq0At1EQ"
         },
         {
-          "url": "https://pagesix.com/2026/12/05/entertainment/natalie-portman-on-the-gallerist-her-film-that-skewers-influencers-and-the-art-world-equally/",
-          "title": "Exclusive | Natalie Portman on how her new film ‘The Gallerist’ skewers influencers and the art world equally",
-          "publisher": "Page Six",
+          "url": "https://sports.yahoo.com/nba/articles/channel-thunder-vs-lakers-tv-132613242.html",
+          "title": "What channel is Thunder vs Lakers on TV tonight? Time, NBA schedule, injury report",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaT2g60WCjcwyjGdlPd6Z-9o-2kj8sUvJN4wJqsWcFS9Xy9bZ4MMfEyEmOivY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRuq8TglpMRB6H3zlwTEMiYgMiUAW8wTRhpfb0LeBDOBy_RRisKNFGoBNGNQ8"
         },
         {
-          "url": "https://www.rogerebert.com/reviews/the-gallerist-natalie-portman-jenna-ortega-film-review-2026",
-          "title": "The Gallerist review: Natalie Portman and Jenna Ortega flail in art satire",
-          "publisher": "Roger Ebert",
+          "url": "https://www.si.com/nba/thunder/onsi/3-critical-storylines-in-okc-thunder-vs-los-angeles-lakers-01m96pc71a6x",
+          "title": "3 Critical Storylines in OKC Thunder vs. Los Angeles Lakers",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl8tgWg_szvs4cO43gRhI-rBg-XJejPFpc8EyZztUE9icTZsUdfKoMZXjrz3w"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgu93vhgaUD-6I15cp9wvAgIACC0l5ZPIo5pE9vLGQtOmbgisQRu4gIbcBBvc"
         }
       ]
     },
     {
-      "query": "sony playstation",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T22:40:00Z",
-      "related_news_urls": [
-        "https://en.gamegpu.com/news/zhelezo/sony-ne-smozhet-uderzhat-tsenu-playstation-6-na-urovne-600usd-bez-sobstvennogo-proizvodstva-dram",
-        "https://screenrant.com/playstation-6-release-date-update-2027-fiscal-year/",
-        "https://theoptimist.news/ps6-release-date-specs-price-controller-leaks/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUVB8nflf8sviO8u1bpXnZqIiG_Ub9RqihOKyHQq_Mr_nSCB8g-xmYPq9k2F8",
-      "image_credit": "GameGPU",
-      "news": [
-        {
-          "url": "https://en.gamegpu.com/news/zhelezo/sony-ne-smozhet-uderzhat-tsenu-playstation-6-na-urovne-600usd-bez-sobstvennogo-proizvodstva-dram",
-          "title": "Sony won't be able to keep the PlayStation 6 price at $600 without its own DRAM production.",
-          "publisher": "GameGPU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUVB8nflf8sviO8u1bpXnZqIiG_Ub9RqihOKyHQq_Mr_nSCB8g-xmYPq9k2F8"
-        },
-        {
-          "url": "https://screenrant.com/playstation-6-release-date-update-2027-fiscal-year/",
-          "title": "PlayStation 6 Release Date Gets Official Update For 2027",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr4sxyCm-r4KH0spfmfJ5AJHb5LTkooZvthZbmsHWrBmxd3U6h5StIJGb1pPU"
-        },
-        {
-          "url": "https://theoptimist.news/ps6-release-date-specs-price-controller-leaks/",
-          "title": "PS6 Release Date, Leaked Specs, Price & Controller Patents: When Is the PlayStation 6 Coming Out?",
-          "publisher": "theoptimist.news",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNDQE8TwZtsxsE8qpJF4QJ69o8gpaBLTs3PO1WQhKqeeiakWhDmNoJHmB7aRs"
-        }
-      ]
-    },
-    {
-      "query": "sidney crosby",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T22:40:00Z",
-      "related_news_urls": [
-        "https://www.sportsnet.ca/nhl/article/penguins-crosby-malkin-letang-set-record-for-most-games-as-trio/",
-        "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-5-2026",
-        "https://www.cbsnews.com/pittsburgh/news/crosby-malkin-letang-games-played-record/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMqggOaXbSpZ9pHEiZo1N3R-19ewQNuzm7e8OGVpWLESEWxsYTgqkqXnYnJkU",
-      "image_credit": "Sportsnet.ca",
-      "news": [
-        {
-          "url": "https://www.sportsnet.ca/nhl/article/penguins-crosby-malkin-letang-set-record-for-most-games-as-trio/",
-          "title": "Penguins' Crosby, Malkin, Letang set record for most games as trio",
-          "publisher": "Sportsnet.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMqggOaXbSpZ9pHEiZo1N3R-19ewQNuzm7e8OGVpWLESEWxsYTgqkqXnYnJkU"
-        },
-        {
-          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-5-2026",
-          "title": "NHL On Tap: Crosby, Malkin, Letang set to become longest-tenured trio",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcf5GYAizUCjni8Uo4-U8mYxlH_rLUd8MYrN0GSgKP2yu2h297BVqO6KExs3M"
-        },
-        {
-          "url": "https://www.cbsnews.com/pittsburgh/news/crosby-malkin-letang-games-played-record/",
-          "title": "Penguins' Sidney Crosby, Evgeni Malkin, and Kris Letang set to make NHL history this weekend",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqib-Sfw0rdTJtJgXfM42k2azfGK4BSsMCYLhG17AAnkX1y9AoleXjyE7_QrU"
-        }
-      ]
-    },
-    {
-      "query": "arnold schwarzenegger",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-06T22:30:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/reacher-star-alan-ritchson-cracked-vertebra-filming-action-scenes-new-movie-arnold-schwarzenegger",
-        "https://www.wwbl.com/2026/12/05/reacher-star-alan-ritchson-cracked-a-vertebra-filming-action-scenes-in-new-movie-with-arnold-schwarzenegger/",
-        "https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTd34g7_MPhl0cMKH5i6tEgtoBy2XSsP0i62mpID5tcYNyEJSs2rzMoAx2QCQ",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/reacher-star-alan-ritchson-cracked-vertebra-filming-action-scenes-new-movie-arnold-schwarzenegger",
-          "title": "'Reacher' star Alan Ritchson cracked a vertebra filming action scenes in new movie with Arnold Schwarzenegger",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTd34g7_MPhl0cMKH5i6tEgtoBy2XSsP0i62mpID5tcYNyEJSs2rzMoAx2QCQ"
-        },
-        {
-          "url": "https://www.wwbl.com/2026/12/05/reacher-star-alan-ritchson-cracked-a-vertebra-filming-action-scenes-in-new-movie-with-arnold-schwarzenegger/",
-          "title": "‘Reacher’ star Alan Ritchson cracked a vertebra filming action scenes in new movie with Arnold Schwarzenegger",
-          "publisher": "WWBL",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqJDNERib3ant15p5Ma7HlnUwMDGGflmhM3_Z5S7E54JETmZJsODVZIA_ZggY"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/02/movies/schwarzenegger-ritchson-the-man-with-the-bag.html",
-          "title": "Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQ3Cdbi4QKikIbUICDszlyc4n8MCMivkJEnJE2uICWOXWRe8aqv0B-utXUbc"
-        }
-      ]
-    },
-    {
-      "query": "pittsburgh penguins",
+      "query": "oilers vs blackhawks",
       "approx_searches": "1000+",
-      "published_at": "2026-12-06T22:30:00Z",
+      "published_at": "2026-12-06T23:10:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/penguins/news/game-preview-12-06-26-vs-san-jose-sharks",
-        "https://www.mercurynews.com/2026/12/06/san-jose-sharks-pittsburgh-penguins-mackllin-celebrini/",
-        "https://sports.yahoo.com/nhl/articles/penguins-sharks-recap-crosby-scores-224657323.html"
+        "https://www.nhl.com/blackhawks/news/preview-blackhawks-host-oilers-in-sunday-night-showdown",
+        "https://sports.yahoo.com/nhl/articles/blackhawks-vs-oilers-still-shorthanded-205714078.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/edmonton-oilers-vs-chicago-blackhawks-prediction-odds-2026-12-06/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr3f7MQLYfrhGzgXdgVxJDT4smmMIQPP5Tx-vPF0sX0LLiUlDhkKO1S9O7jVs",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfbvUDVyn6nqfTiQdeNJgCHKCelm1FlTe6WhtW1yTKWqLeutGJmhzenONO7A",
       "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/penguins/news/game-preview-12-06-26-vs-san-jose-sharks",
-          "title": "Game Preview: 12.06.26 vs. San Jose Sharks",
+          "url": "https://www.nhl.com/blackhawks/news/preview-blackhawks-host-oilers-in-sunday-night-showdown",
+          "title": "PREVIEW: Blackhawks Host Oilers in Sunday Night Showdown",
           "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr3f7MQLYfrhGzgXdgVxJDT4smmMIQPP5Tx-vPF0sX0LLiUlDhkKO1S9O7jVs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfbvUDVyn6nqfTiQdeNJgCHKCelm1FlTe6WhtW1yTKWqLeutGJmhzenONO7A"
         },
         {
-          "url": "https://www.mercurynews.com/2026/12/06/san-jose-sharks-pittsburgh-penguins-mackllin-celebrini/",
-          "title": "Sharks give up third period lead, allow overtime goal in loss to Penguins",
-          "publisher": "The Mercury News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxKVUaWHuV01LxAXx8Uap0xCywfaFlnR2HQWSaZMJnQGCD3sX68S_hXbPGYc4"
-        },
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/penguins-sharks-recap-crosby-scores-224657323.html",
-          "title": "Penguins/Sharks Recap: Crosby scores twice in Pens’ overtime win",
+          "url": "https://sports.yahoo.com/nhl/articles/blackhawks-vs-oilers-still-shorthanded-205714078.html",
+          "title": "Blackhawks vs. Oilers: Still Shorthanded, Familiar Faces, Lineups, & Watch Game 31",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShByyQOnUXj3pnyWmqcx0Lb3CEYDFhYs1neX3bErAWGuDxoH4XNoi27JTwjXw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREp9QnbmNGhd6eJh0NecLZoRyfFMXIVqmob3TaxQ8Q84yMOExfHnYBPHDjnqk"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/edmonton-oilers-vs-chicago-blackhawks-prediction-odds-2026-12-06/",
+          "title": "Edmonton Oilers vs Chicago Blackhawks Prediction, Picks & Odds | 06 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTW9a9m_sCi0zpldn5R-DuslHHer3DOaF9nA0worSuPsYHAybnNzi3Yr9eqw"
         }
       ]
     },
     {
-      "query": "marcus jones",
+      "query": "kurt warner",
       "approx_searches": "500+",
-      "published_at": "2026-12-06T22:30:00Z",
+      "published_at": "2026-12-06T23:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
-        "https://atozsports.com/nashville/volunteers/josh-heupel-football-tennessee-vols-some-unnecessary-drama-their-fault/",
-        "https://www.on3.com/rivals/news/four-star-safety-marcus-jones-skipped-signing-day-still-plans-to-enroll-early-to-college/"
+        "https://sports.yahoo.com/nfl/articles/terrible-pathetic-fans-blast-nfl-012329155.html",
+        "https://www.profootballnetwork.com/super-bowl-champion-challenges-kurt-warner-brock-purdy-take/",
+        "https://www.hitc.com/kurt-warner-explains-why-brock-purdy-is-not-elite-like-matthew-stafford/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-rjKMuGWkFNnKzqbTEgTdDgRUyvBCvGewykLT42cZMhEJCGdQHK57RJl1USY",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgJ1aR3AK-Hdqg1IHrGv0qafqTHbqxIXrBJdVPEg-4w6zHON6S6UsJ6ZopXFA",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://247sports.com/article/marcus-jones-not-sign-tennessee-signing-period-remains-committed-vols-293921799/",
-          "title": "Top247 safety Marcus Jones does not sign with Tennessee during signing period but remains committed to Vols",
-          "publisher": "247Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/terrible-pathetic-fans-blast-nfl-012329155.html",
+          "title": "‘What a Terrible Take,’ ‘Pathetic’ — Fans Blast NFL Legend Kurt Warner for Claiming 49ers QB Brock Purdy Isn’t ‘Elite’ Yet Despite MVP Hype",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-rjKMuGWkFNnKzqbTEgTdDgRUyvBCvGewykLT42cZMhEJCGdQHK57RJl1USY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgJ1aR3AK-Hdqg1IHrGv0qafqTHbqxIXrBJdVPEg-4w6zHON6S6UsJ6ZopXFA"
         },
         {
-          "url": "https://atozsports.com/nashville/volunteers/josh-heupel-football-tennessee-vols-some-unnecessary-drama-their-fault/",
-          "title": "Josh Heupel and the Tennessee Vols are suddenly dealing with some unnecessary drama, but it's not their fault",
-          "publisher": "A to Z Sports",
+          "url": "https://www.profootballnetwork.com/super-bowl-champion-challenges-kurt-warner-brock-purdy-take/",
+          "title": "Kurt Warner Explains What He Wants From Brock Purdy After Asante Samuel Questions Elite Ranking",
+          "publisher": "Pro Football Network",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq7f5sjnY0BBPZeWZJNaQ95snZR8esu8z-VohqJFEHXe6nD6_9ObJY1oGTv6A"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSO1IqT0pBUt0VozPIlCU0sx-1IekW-Qeu9R4ccfjQhUTCL-iggDKpxrNtA0jI"
         },
         {
-          "url": "https://www.on3.com/rivals/news/four-star-safety-marcus-jones-skipped-signing-day-still-plans-to-enroll-early-to-college/",
-          "title": "4-star safety Marcus Jones skipped signing day, still plans to enroll early to college",
-          "publisher": "On3",
+          "url": "https://www.hitc.com/kurt-warner-explains-why-brock-purdy-is-not-elite-like-matthew-stafford/",
+          "title": "Kurt Warner explains why Brock Purdy is not ‘elite’ like Matthew Stafford",
+          "publisher": "HITC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2GJKdIzZ3UHw4aoXsmxZ2CMP8Ufl2vSh7OtPyRjyuv4Jcpbua9HpO7vlj55M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAZjwBTOeeClECRvk-sh78dxtEFXZfoJqXlH7ndj8SiURd9Vi0WGra1Tr8He0"
         }
       ]
     },
     {
-      "query": "ncis season 24",
+      "query": "clippers vs timberwolves",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-06T23:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/preview/_/gameId/401937100",
+        "https://www.minnpost.com/sports/timberwolves/2026/12/we-free-kings-bones-hyland-hits-the-high-notes-minnesota-timberwolves-wolves/",
+        "https://www.canishoopus.com/timberwolves-game-previews/72872/nba-preview-thread-los-angeles-clippers-bones-hyland"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0fqqkGVDDFukQXz_7uJIq3ZIOii6WoF_XeER1i1LtEqq7bypjSn_hhn-aI4M",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/preview/_/gameId/401937100",
+          "title": "Clippers vs. Timberwolves (Dec 6, 2026) Pregame",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0fqqkGVDDFukQXz_7uJIq3ZIOii6WoF_XeER1i1LtEqq7bypjSn_hhn-aI4M"
+        },
+        {
+          "url": "https://www.minnpost.com/sports/timberwolves/2026/12/we-free-kings-bones-hyland-hits-the-high-notes-minnesota-timberwolves-wolves/",
+          "title": "We Free Kings: Bones Hyland hits the high notes",
+          "publisher": "MinnPost",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg0YY3wa1fp-CmII07Fo1htA7IAlZ3WB-7z12E3gQH8Y2p0ulyaregkfWB44Q"
+        },
+        {
+          "url": "https://www.canishoopus.com/timberwolves-game-previews/72872/nba-preview-thread-los-angeles-clippers-bones-hyland",
+          "title": "Game Preview #24: Wolves vs. Clippers Game Thread",
+          "publisher": "Canis Hoopus",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4NjwhyUyxDq7VD5X57_DTxml-Lk4C6MPbUM21EH3dvBquONJScoC-IfPcsdM"
+        }
+      ]
+    },
+    {
+      "query": "joaquin niemann dp world tour suspension",
       "approx_searches": "1000+",
-      "published_at": "2026-12-06T22:20:00Z",
+      "published_at": "2026-12-06T23:00:00Z",
       "related_news_urls": [
-        "https://collider.com/ncis-season-24-fall-finale-mindy-cohn-facts-of-life/",
-        "https://cwibc.co.id/en/ncis-mindy-cohn-season-24-finale",
-        "https://fangirlish.com/2026/12/05/ncis-season-24-episode-8-preview-the-chair/"
+        "https://golfweek.usatoday.com/story/sports/golf/dpworldtour/2026/12/06/dp-world-tour-suspends-joaquin-niemann/93119934007/",
+        "https://www.espn.com/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff",
+        "https://www.golfdigest.com/story/here-is-the-prize-money-payout-for-each-golfer-at-the-2026-australian-open"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaobySer8vs14A-wdMHIX8kT7Fz04N34_b_9NSh0_UBrZbE_B_2TBdEmyj-og",
-      "image_credit": "Collider",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0ll4vI7Yt5bw9MZSDEc3HNmCWAszWUVBRUT268ES2idz4540Ehq7L5YXIuKE",
+      "image_credit": "Golfweek",
       "news": [
         {
-          "url": "https://collider.com/ncis-season-24-fall-finale-mindy-cohn-facts-of-life/",
-          "title": "‘NCIS’ Officially Recruits a Beloved ’80s Sitcom Star for Its Fall Finale",
-          "publisher": "Collider",
+          "url": "https://golfweek.usatoday.com/story/sports/golf/dpworldtour/2026/12/06/dp-world-tour-suspends-joaquin-niemann/93119934007/",
+          "title": "Australian Open winner Joaquin Niemann immediately suspended by DP World Tour",
+          "publisher": "Golfweek",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaobySer8vs14A-wdMHIX8kT7Fz04N34_b_9NSh0_UBrZbE_B_2TBdEmyj-og"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0ll4vI7Yt5bw9MZSDEc3HNmCWAszWUVBRUT268ES2idz4540Ehq7L5YXIuKE"
         },
         {
-          "url": "https://cwibc.co.id/en/ncis-mindy-cohn-season-24-finale",
-          "title": "NCIS Casts Mindy Cohn as Nun for Season 24 Finale",
-          "publisher": "cwibc.co.id",
+          "url": "https://www.espn.com/golf/story/_/id/50700672/joaquin-niemann-wins-second-australian-open-title-playoff",
+          "title": "Joaquin Niemann holds off Ryo Hisatsune in playoff for 2nd Australian Open title",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXzYS1EJWNYAX7oKK9CVwh2ZeU8a1dUmFsqzfW6EZCsmNa5oanVaNEOkNCJ3s"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5LTYhO6j-g-Si6FWasTcd1VaGaU4HLaxdAAwoGKn60PXUuGxNKc8WcyONqJU"
         },
         {
-          "url": "https://fangirlish.com/2026/12/05/ncis-season-24-episode-8-preview-the-chair/",
-          "title": "NCIS Season 24, Episode 8 Preview: ‘The Chair’",
-          "publisher": "Fangirlish",
+          "url": "https://www.golfdigest.com/story/here-is-the-prize-money-payout-for-each-golfer-at-the-2026-australian-open",
+          "title": "Here's the prize money payout for each golfer at the 2026 Capital.com Australian Open",
+          "publisher": "Golf Digest",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpRMEnq49VJLPZpne5oFh4RtBvK-kzxkRaB9IWqqx7g8BYX_tATyi1d59DwLI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLIBPN0uH6LbMKRUG9WJ9PtF3ggaMlQad4OVpcOrpCO7Xb5Yj-Ycy5In6DCTg"
         }
       ]
     },
     {
-      "query": "china",
+      "query": "aj dillon",
       "approx_searches": "1000+",
-      "published_at": "2026-12-06T22:20:00Z",
+      "published_at": "2026-12-06T23:00:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test",
-        "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
-        "https://www.reuters.com/business/aerospace-defense/chinas-brazen-weapon-test-lifts-veil-space-warfare-us-admiral-says-2026-12-05/"
+        "https://www.philadelphiaeagles.com/news/eagles-elevate-aj-dillon-mason-reiger-for-cardinals-game-2026-nfl-week-13",
+        "https://www.jsonline.com/story/sports/nfl/packers/2026/12/03/aj-dillon-signing-philadelphia-eagles-practice-squad/93064621007/",
+        "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/11/30/panthers-roster-moves-rb-aj-dillon-waived/93023888007/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLB8lW0zmQ2F-ziE6ICqNuo5zqt7TMfULthToGiJu5aUC9M_kybmdTyn2xXrQ",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkMHatlvYUa61tH24QmXPW8jd1GG8gMzhb-gVs4LCissch_zks7s9ZG_7__E0",
+      "image_credit": "Philadelphia Eagles",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test",
-          "title": "Chinese space weapon intercepted a missile in test, US admiral says",
-          "publisher": "CNN",
+          "url": "https://www.philadelphiaeagles.com/news/eagles-elevate-aj-dillon-mason-reiger-for-cardinals-game-2026-nfl-week-13",
+          "title": "Eagles elevate A.J. Dillon, Mason Reiger for Sunday’s game",
+          "publisher": "Philadelphia Eagles",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLB8lW0zmQ2F-ziE6ICqNuo5zqt7TMfULthToGiJu5aUC9M_kybmdTyn2xXrQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkMHatlvYUa61tH24QmXPW8jd1GG8gMzhb-gVs4LCissch_zks7s9ZG_7__E0"
         },
         {
-          "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
-          "title": "China Tested a Space-Based Weapon, U.S. Official Says",
-          "publisher": "The New York Times",
+          "url": "https://www.jsonline.com/story/sports/nfl/packers/2026/12/03/aj-dillon-signing-philadelphia-eagles-practice-squad/93064621007/",
+          "title": "AJ Dillon returns to his former team’s practice squad",
+          "publisher": "Milwaukee Journal Sentinel",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUoYGlb_Ar_G15TXaMEBYNf1njjR1sGB2L3MCDjWcExKg9Ijdj8Cfc2WES6q4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKvOb1fkRtyRUImeyZYOy83gL3jY4H8g_z_UoJDeisZC5qPhH37Vy0abBbR1s"
         },
         {
-          "url": "https://www.reuters.com/business/aerospace-defense/chinas-brazen-weapon-test-lifts-veil-space-warfare-us-admiral-says-2026-12-05/",
-          "title": "China's 'brazen' weapon test lifts veil on space warfare, US admiral says",
-          "publisher": "Reuters",
+          "url": "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/11/30/panthers-roster-moves-rb-aj-dillon-waived/93023888007/",
+          "title": "Panthers part ways with RB hours before MNF kickoff vs. Bucs",
+          "publisher": "Panthers Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJYhiNaHaAsD5cX-tM3vX7k7syv_FgkY1tincf8Ynutd_qUsiZHio_QOdTHPI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYXiK4J0T9lqXKhpa4I4BdYnljDjFfFArru9yWeI2tP0D0qPm8WCd9U3Shjw8"
         }
       ]
     },
     {
-      "query": "courtland sutton",
+      "query": "milwaukee bucks",
       "approx_searches": "500+",
-      "published_at": "2026-12-06T22:20:00Z",
+      "published_at": "2026-12-06T23:00:00Z",
       "related_news_urls": [
-        "https://denversports.com/nfl/denver-broncos/nfl-draft-2027-mock-qb-bo-nix",
-        "https://heavy.com/sports/nfl/denver-broncos/broncos-treydez-green-draft-prediction/",
-        "https://athlonsports.com/nfl/broncos-trinidad-chambliss-mock-draft-2027"
+        "https://utahjazz.com/news/preview-utah-jazz-host-milwaukee-bucks",
+        "https://www.si.com/betting/bucks-vs-jazz-prediction-odds-and-best-nba-prop-bets-for-sunday-dec-6-2026",
+        "https://www.brewhoop.com/bucks-game-previews/83475/milwaukee-vs-utah-jazz-game-preview-discussion-start-time-tv-schedule-injury-report"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPD4wrGhp-yYqPcxFd9it3zDYfwYKnJ0_5W0ZnLNRhp714EuViiI2EHPryjTs",
-      "image_credit": "Denver Sports 104.3 The Fan",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM3Q2ZoE-vLGsDA6jxJk8SSyrDrxMq_EXLy1IrNl02KTx7GWDRRQ9rS-j25Mk",
+      "image_credit": "NBA.com",
       "news": [
         {
-          "url": "https://denversports.com/nfl/denver-broncos/nfl-draft-2027-mock-qb-bo-nix",
-          "title": "NFL Draft mock projects Broncos to take QB in 2027 – Denver Sports",
-          "publisher": "Denver Sports 104.3 The Fan",
+          "url": "https://utahjazz.com/news/preview-utah-jazz-host-milwaukee-bucks",
+          "title": "Preview: Utah Jazz Host Milwaukee Bucks",
+          "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPD4wrGhp-yYqPcxFd9it3zDYfwYKnJ0_5W0ZnLNRhp714EuViiI2EHPryjTs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM3Q2ZoE-vLGsDA6jxJk8SSyrDrxMq_EXLy1IrNl02KTx7GWDRRQ9rS-j25Mk"
         },
         {
-          "url": "https://heavy.com/sports/nfl/denver-broncos/broncos-treydez-green-draft-prediction/",
-          "title": "Broncos Predicted to Land 6-Foot-7 Matchup Nightmare for Bo Nix",
-          "publisher": "Heavy.com",
+          "url": "https://www.si.com/betting/bucks-vs-jazz-prediction-odds-and-best-nba-prop-bets-for-sunday-dec-6-2026",
+          "title": "Bucks vs. Jazz Prediction, Odds and Best NBA Prop Bets for Sunday, Dec. 6",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg0h65EUhYy0odTNOHL0922eLhYZBq8StMfWiejtU3_yNwlesYaAb2xp4gnVA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPYt5fGvz_miDc08M_UXZ2IouOQO44Hy7oqmgwkPULfk_waK4keCcZkoKkBOc"
         },
         {
-          "url": "https://athlonsports.com/nfl/broncos-trinidad-chambliss-mock-draft-2027",
-          "title": "Broncos Land a 7,000-Yard SEC Quarterback in New Mock Draft as Bo Nix's Slump Deepens",
-          "publisher": "Athlon Sports",
+          "url": "https://www.brewhoop.com/bucks-game-previews/83475/milwaukee-vs-utah-jazz-game-preview-discussion-start-time-tv-schedule-injury-report",
+          "title": "Milwaukee Bucks vs. Utah Jazz Preview & Game Thread: A quick trip out west",
+          "publisher": "Brew Hoop",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCuivpjYZZJd0ploQXWXkDf_dM94g1yszGGRHUEHz2BcCmKCwphDP3Zj__AN0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTzbziOAv9vgDUzJwa31Dku8dO6PAm5kaW1JTq4ixD8GA5Y2U-2oWMKpU0hWc"
         }
       ]
     },
     {
-      "query": "mack hollins",
+      "query": "kyle kuzma",
       "approx_searches": "500+",
-      "published_at": "2026-12-06T22:20:00Z",
+      "published_at": "2026-12-06T23:00:00Z",
       "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/01/sports/patriots-chargers-snap-counts/",
-        "https://www.masslive.com/patriots/2026/11/patriots-lose-another-veteran-wide-receiver-in-chargers-blowout.html",
-        "https://www.thefantasyfootballers.com/news/651397/mack-hollins-avoids-injury-tag/"
+        "https://www.complex.com/sports/a/treyalston/kyle-kuzma-strip-clubs-human-trafficking-katarina-szulc",
+        "https://www.talkbasket.net/232219-kyle-kuzma-vows-to-avoid-strip-clubs",
+        "https://sports.ndtv.com/us/nba/i-m-never-going-back-again-kyle-kuzma-s-reaction-to-human-trafficking-revelation-12424791"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcbLtUiRapdq6y3HgTiWTcNUH7o2LvkANbHF_sHKKNGMriHzFxRNFfpD6aIWE",
-      "image_credit": "The Boston Globe",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHzZLZEVjuN7Hko1aOcUniB87CYTNRCqCeOoYG-SLjhqqNcdDihOE6G4x5GOg",
+      "image_credit": "Complex",
       "news": [
         {
-          "url": "https://www.bostonglobe.com/2026/12/01/sports/patriots-chargers-snap-counts/",
-          "title": "Mack Hollins would be a big loss, and other snap count observations from Patriots-Chargers",
+          "url": "https://www.complex.com/sports/a/treyalston/kyle-kuzma-strip-clubs-human-trafficking-katarina-szulc",
+          "title": "Kyle Kuzma Swears Off Strip Clubs After Learning of Alleged Sex Trafficking",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHzZLZEVjuN7Hko1aOcUniB87CYTNRCqCeOoYG-SLjhqqNcdDihOE6G4x5GOg"
+        },
+        {
+          "url": "https://www.talkbasket.net/232219-kyle-kuzma-vows-to-avoid-strip-clubs",
+          "title": "Kyle Kuzma vows to avoid strip clubs",
+          "publisher": "TalkBasket.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7w-403U4MiiQDrCpIcypneTlwRwCMRbTjktDFP-WjIEu8yKmhQl-9y49zWP8"
+        },
+        {
+          "url": "https://sports.ndtv.com/us/nba/i-m-never-going-back-again-kyle-kuzma-s-reaction-to-human-trafficking-revelation-12424791",
+          "title": "\"I’m Never Going Back Again\": Kyle Kuzma’s Reaction To Human Trafficking Revelation",
+          "publisher": "NDTV Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmfT_LSP_vvv2nDmsJxZzJtT_CNK3fODdGI9s2NnIOVjZ_3YnrJueQllxjo2Y"
+        }
+      ]
+    },
+    {
+      "query": "josh mcdaniels",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T23:00:00Z",
+      "related_news_urls": [
+        "https://www.bostonsportsjournal.com/2026/12/04/giardi-nfl-notebook-in-stevenson-the-patriots-trust-plus-qbs-under-pressure",
+        "https://www.bostonglobe.com/2026/12/03/sports/rhamondre-stevenson-patriots-bills/",
+        "https://www.nytimes.com/athletic/7823875/2026/11/30/fantasy-football-week-12-trade-stream/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEaVBSiTizcJdQjdtpGG0FuohjRK5PlLXSbT5Tx6a48GXObaOjshTxA3dQBkc",
+      "image_credit": "Boston Sports Journal",
+      "news": [
+        {
+          "url": "https://www.bostonsportsjournal.com/2026/12/04/giardi-nfl-notebook-in-stevenson-the-patriots-trust-plus-qbs-under-pressure",
+          "title": "Giardi: NFL Notebook - In Stevenson, the Patriots trust; plus, QBs under pressure",
+          "publisher": "Boston Sports Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEaVBSiTizcJdQjdtpGG0FuohjRK5PlLXSbT5Tx6a48GXObaOjshTxA3dQBkc"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/03/sports/rhamondre-stevenson-patriots-bills/",
+          "title": "Rhamondre Stevenson might be the MVP of this Patriots roster, and they’ll need him Sunday vs. the Bills",
           "publisher": "The Boston Globe",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcbLtUiRapdq6y3HgTiWTcNUH7o2LvkANbHF_sHKKNGMriHzFxRNFfpD6aIWE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4_k1c5-iMX6L3FdLzs2vBlsj-yWxWCe4qMgDjyZGTKSo3LLZ7KM8D72rtLCI"
         },
         {
-          "url": "https://www.masslive.com/patriots/2026/11/patriots-lose-another-veteran-wide-receiver-in-chargers-blowout.html",
-          "title": "Patriots lose another veteran wide receiver in blowout win over Chargers",
-          "publisher": "MassLive.com",
+          "url": "https://www.nytimes.com/athletic/7823875/2026/11/30/fantasy-football-week-12-trade-stream/",
+          "title": "A running back to sell, quarterback to stream and breakout receiver in fantasy football - The Athletic",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT_LqIGc7AxMHW0hXva1fUMoJjicP54bU-jVXdQtiA4tmR53m83hqffvUfcHw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_RVJ-k2kZXwtJjWfMB-plMh5zkiDCBS6ad_LptD7zVTs18nLgWqUhu3Ta_7Y"
+        }
+      ]
+    },
+    {
+      "query": "demario douglas",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T23:00:00Z",
+      "related_news_urls": [
+        "https://www.rotoballer.com/player-news/demario-douglas-a-risky-play-after-back-to-back-duds/2013027",
+        "https://www.fantasypros.com/nfl/news/623590/demario-douglas-quiet-blowout-win-sunday.php",
+        "https://sports.yahoo.com/nfl/articles/watch-patriots-demario-douglas-jukes-153922478.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjbwV7ibcL1ZyIBDzA33ZFa-tFDsHqU7GtmXnLDqO5COak4yLMiuvn5oD-I8c",
+      "image_credit": "RotoBaller",
+      "news": [
+        {
+          "url": "https://www.rotoballer.com/player-news/demario-douglas-a-risky-play-after-back-to-back-duds/2013027",
+          "title": "DeMario Douglas Week 13 Outlook for Fantasy Football (2026)",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjbwV7ibcL1ZyIBDzA33ZFa-tFDsHqU7GtmXnLDqO5COak4yLMiuvn5oD-I8c"
         },
         {
-          "url": "https://www.thefantasyfootballers.com/news/651397/mack-hollins-avoids-injury-tag/",
-          "title": "Mack Hollins Avoids injury tag",
-          "publisher": "Fantasy Footballers Podcast",
+          "url": "https://www.fantasypros.com/nfl/news/623590/demario-douglas-quiet-blowout-win-sunday.php",
+          "title": "DeMario Douglas quiet in blowout win Sunday",
+          "publisher": "FantasyPros",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCN7i1R1B1grVugbXpOSueHxUAohAuUWb7P4WdHdY9s-0X8NNlvrB5y-TSmCY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfMKs5pbSC-GkREcQQle9UMQcGdx_jPQwwCZnOfmPWpBEiSaxgFWlt5TGG51c"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/watch-patriots-demario-douglas-jukes-153922478.html",
+          "title": "Watch: Patriots' DeMario Douglas jukes Chargers DB badly in highlight",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Ik6pYCpma1veypOHskNUBpaZtqTO5nUDgn6ckrjBXxpZd6qdvWQcAcQS_cM"
         }
       ]
     }
