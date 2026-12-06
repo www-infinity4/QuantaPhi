@@ -84,20 +84,62 @@ test('a read receipt cannot satisfy an owner-requested write or workflow dispatc
  }
 });
 
-test('exhausting 8000 real GitHub reads returns partial receipts, never successful completion',async()=>{
+test('authenticated owner work can finish beyond 8000 steps without a lifetime allowance',async()=>{
  let modelCalls=0;
- const env={GITHUB_TOKEN:'fixture-token',WRITER_AI:{run:async()=>{modelCalls++;return tool('read_repository')}}};
+ const env={GITHUB_TOKEN:'fixture-token',WRITER_AI:{run:async()=>{
+  modelCalls++;
+  return modelCalls<=8001?tool('read_run',{runId:modelCalls}):tool('finish',{summary:'Inspected the requested runs.'});
+ }}};
  const result=await directGithubAgent(env,{repository,request:'Inspect repository and finish the source audit',mode:'read'},async url=>{
-  if(url.endsWith('/git/ref/heads/main'))return Response.json({object:{sha}});
   if(url==='https://api.github.com/repos/'+repository)return Response.json({default_branch:'main',permissions:{push:true}});
+  if(url.includes('/jobs?'))return Response.json({jobs:[],total_count:0});
+  const id=Number(url.split('/').at(-1));
+  if(Number.isSafeInteger(id)&&id>0)return Response.json({id,repository:{full_name:repository},head_sha:sha,run_attempt:1,status:'completed',conclusion:'success'});
   throw Error('unexpected request: '+url);
  });
- assert.equal(modelCalls,8000);
- assert.equal(result.receipts.length,8000);
- assert.ok(result.receipts.every(r=>r.ok&&r.headSha===sha));
- assert.equal(result.ok,false);
- assert.equal(result.status,'tool_limit_reached');
- assert.equal(result.error,'direct_engineer_tool_limit_reached');
+ assert.equal(modelCalls,8002);
+ assert.equal(result.receipts.length,8001);
+ assert.ok(result.receipts.every((r,i)=>r.ok&&r.run.id===i+1));
+ assert.equal(result.ok,true);
+ assert.equal(result.status,'inspected');
  assert.equal(result.testsVerified,false);
  assert.equal(result.deploymentVerified,false);
+});
+
+test('repeated identical reads stop as no progress rather than spending an owner allowance',async()=>{
+ let models=0,reads=0;
+ const env={GITHUB_TOKEN:'fixture-token',WRITER_AI:{run:async()=>{
+  if(++models>6)throw Error('fixture stopped a runaway repeated-read loop');
+  return tool('list_runs',{ignored:models});
+ }}};
+ const result=await directGithubAgent(env,{repository,request:'Inspect workflow runs',mode:'read'},async url=>{
+  if(url.includes('/actions/runs')){reads++;return Response.json({workflow_runs:[]});}
+  return Response.json({default_branch:'main'});
+ });
+ assert.equal(result.ok,false);
+ assert.equal(result.status,'blocked');
+ assert.equal(result.error,'direct_engineer_no_progress');
+ assert.equal(models,4);
+ assert.equal(reads,3);
+ assert.equal(result.receipts.length,3);
+ assert.equal(result.testsVerified,false);
+ assert.equal(result.deploymentVerified,false);
+});
+
+test('a real authorized dispatch resets the repeated-read guard',async()=>{
+ let reads=0,dispatches=0;
+ const steps=[...Array.from({length:3},()=>tool('list_runs')),
+  tool('dispatch_workflow',{workflow:'fixture.yml',ref:'main'}),
+  ...Array.from({length:3},()=>tool('list_runs')),tool('finish',{summary:'Dispatch accepted; run not verified.'})];
+ const result=await directGithubAgent({GITHUB_TOKEN:'fixture-token',WRITER_AI:{run:async()=>steps.shift()}},
+  {repository,request:'Dispatch the existing fixture workflow and inspect run metadata',mode:'actions'},async(url,options={})=>{
+   if(url.endsWith('/dispatches')){dispatches++;return new Response(null,{status:204});}
+   if(url.includes('/actions/runs')){reads++;return Response.json({workflow_runs:[]});}
+   if(url.endsWith('/fixture.yml'))return Response.json({state:'active'});
+   return Response.json({default_branch:'main'});
+  });
+ assert.equal(result.ok,true);
+ assert.equal(result.status,'dispatch_accepted');
+ assert.equal(reads,6);assert.equal(dispatches,1);
+ assert.equal(result.testsVerified,false);assert.equal(result.deploymentVerified,false);
 });

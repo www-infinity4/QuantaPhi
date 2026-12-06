@@ -1,0 +1,85 @@
+---
+issue: 1907
+project: "Bubbles Brain owner iteration policy"
+state: source_tested
+dot: "🟡"
+progress_percent: 40
+progress_basis: "Estimated scoped milestone count: source change and local regression checks complete; target CI/review, release and live owner acceptance remain"
+sessions_spent: 1
+sessions_remaining_estimate: unknown
+agent: ChatGPT
+lease_id: null
+lease_expires_at: null
+task_session_id: null
+fence: null
+repo: www-infinity4/QuantaPhi
+branch: fix/1907-owner-unlimited-iterations-20261206
+base_sha: 4783a6b5b47ddeac995d2e6030558624d4d0eafa
+head_sha: null
+merged: false
+deployed: false
+live_verified: false
+next_action: "Review the scoped owner-iteration diff and inspect exact-head target CI before the existing guarded Brain release path"
+blocker: "Source review, target CI, deployment and real signed owner acceptance have not yet been verified for this change"
+---
+
+# Canonical issue
+
+https://github.com/www-infinity4/QuantaPhi/issues/1907
+
+## Owner request and scope
+
+Owner instruction: "Owner brain wallet has unlimited use and iterations please".
+Earlier instruction: avoid consuming capacity on irrelevant reads and Monitor-Phi.
+Continue the existing Brain execution issue and preserve the current phone login,
+matching Cloudflare bindings and signed approvals. No coordinator lease was
+claimed by this source-editing session; the lease/fence fields remain null.
+
+The owner-authenticated direct GitHub agent had a hard-coded 8,000-step ceiling.
+Remove that ceiling and its model instruction. The scheduled owner runner's
+`eligibleForRetry` policy already has no cumulative attempt-count cutoff.
+This change does not create an infinite-duration request or add automatic resume:
+each inference still passes the existing live repository lease and provider
+cooldown checks. Existing durable operation receipts remain the recovery evidence.
+Runtime, model-context and storage limits still apply; crossing them is a blocker,
+not proof that a job completed. A fresh owner request does not replay an ambiguous
+mutation or revive an expired lease.
+
+Stop a stuck direct model before a fourth identical consecutive read operation,
+returning `blocked / direct_engineer_no_progress` with the existing real receipts.
+Compare only arguments used by the actual adapter, so ignored model fields do
+not evade the guard. A different read or a real authorized mutation resets it.
+The guard is independent of the owner's total iteration count. A staged commit
+still receives its normal PR publication before this no-progress outcome.
+
+## Preserved boundaries
+
+- `/work/github` still requires the current verified owner session; a client
+  wallet label or supplied unlimited flag grants nothing.
+- Keep task modes, owner repository scope, pinned source, reviewed commits,
+  exact-head CI, branch policy, signed grants and revocation.
+- Keep provider 429/quota backoff, failure classification and original account
+  selection. No paid quota, account rollover, billing or credential changes.
+- No wallet balance edits, invented credits, transfers or payment enablement.
+  A real tool receipt, a wallet credit, CI and a deployed build remain distinct.
+- Existing per-call size/time constraints, bounded background batches and browser
+  spend controls remain resource controls rather than an owner lifetime allowance.
+
+## Local evidence
+
+- Regression-first: the new mocked 8,001-operation owner case failed on old source
+  with `8000 !== 8002` model calls (the final call requests finish).
+- The repeated-read case first exposed an ignored-argument escape; bounded fixture
+  failure reproduced it before the comparison was changed to actual adapter inputs.
+- Updated direct GitHub/code-search suites: 36/36 local tests passed, including
+  8,001 distinct synthetic operations, valid finish, no-progress stop, mutation
+  reset, guest rejection, mode isolation and checkpoint-failure no-replay.
+- Existing Brain/owner/provider regression pass: 162/162 local tests passed,
+  including expired/replaced lease denial, durable provider cooldown, no fallback
+  after 429, wallet identity isolation and submitted-operation no-replay.
+- All model, GitHub and wallet providers in those tests were fixtures. No real
+  inference, D1 SQL, Monitor-Phi, credential reset or production write was used.
+
+Exact source commit, PR, CI, merge, stage and live receipts must be appended to
+the same issue as observed. This checkpoint does not mark the wider #1907 repair
+complete or prove that a genuine signed Bubbles conversation has succeeded.
