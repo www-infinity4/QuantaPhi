@@ -98,6 +98,20 @@ export async function handleMcp(request,env,invoke){
   return rpc(id,'result',{content:[{type:'text',text:'Tool execution failed; no write or deployment occurred.'}],isError:true});
  }
 }
+/** Parse one model-emitted structured read-tool call. Prose/JSON is never executable. */
+export function parseMcpFunctionCall(result){
+ const calls=result?.choices?.[0]?.message?.tool_calls||result?.tool_calls||
+  result?.output?.filter?.(item=>item.type==='function_call')||[];
+ if(!Array.isArray(calls)||calls.length!==1)return null;
+ const call=calls[0],name=call?.function?.name||call?.name,raw=call?.function?.arguments??call?.arguments;
+ let parsed;
+ try{parsed=typeof raw==='string'?JSON.parse(raw):raw}catch{return null}
+ let args;
+ try{args=validateCall(name,parsed)}catch{return null}
+ if((args.name==='web_search'&&!args.query)||(args.name==='weather_current'&&!args.location))return null;
+ return args;
+}
+
 // Optional single-step model selection. Treat only structured function_call envelopes
 // as a call; raw LLM prose/JSON cannot initiate tool execution.
 // Single-step Grammar Phi semantic choice: model selects among already registered,
@@ -116,22 +130,18 @@ export async function selectMcpTool(env,question,invoke,context={}){
   try{result=await env.AI.run('@cf/openai/gpt-oss-20b',{...options,reasoning_effort:'low',max_tokens:260})}
   catch{return null}
  }
- const calls=result?.choices?.[0]?.message?.tool_calls||result?.tool_calls||
-  result?.output?.filter?.(item=>item.type==='function_call')||[];
- if(!Array.isArray(calls)||calls.length!==1)return null;
- const call=calls[0],name=call?.function?.name||call?.name,raw=call?.function?.arguments??call?.arguments;
- let parsed;try{parsed=typeof raw==='string'?JSON.parse(raw):raw}catch{return null}
- let args;try{args=validateCall(name,parsed)}catch{return null}
- if(name==='web_search'&&!args.query)return null;
- if(name==='weather_current'){
-  const place=args.location.trim().toLowerCase();
-  const contextPlace=clean(typeof context.location==='string'?context.location:context.location?.city,150).toLowerCase();
-  const city=place.split(',')[0].trim();
-  const words=question.toLowerCase().split(/[^a-z]+/).filter(Boolean);
-  const cityWords=city.split(/[^a-z]+/).filter(Boolean);
-  const mentioned=cityWords.length>0&&cityWords.every(word=>word.length>=3&&words.includes(word));
-  const contextual=contextPlace===place||(city.length>=3&&contextPlace.startsWith(city+','));
-  if(!place||!city||(!mentioned&&!contextual)){
+ const args=parseMcpFunctionCall(result);
+ if(!args)return null;
+ if(args.name==='weather_current'){
+  const normalize=value=>clean(value,2500).normalize('NFKC').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim().replace(/\s+/g,' ');
+  const place=normalize(args.location),source=normalize(question);
+  const supplied=typeof context.location==='string'?context.location:
+   [context.location?.city,context.location?.state].filter(Boolean).join(', ');
+  const contextPlace=normalize(supplied);
+  const mentioned=place&&(' '+source+' ').includes(' '+place+' ');
+  const namedPlace=/\b(?:in|at|near|around)\s+(?!(?:the|a|an|my|your|our|this|that|here|home)\b)[a-z]/i.test(question);
+  const contextual=place&&contextPlace===place&&!namedPlace;
+  if(!place||(!mentioned&&!contextual)){
    return {ok:true,output:'Which town and state should I use for your weather?',
     receipt:{tool:'weather.current',status:'needs_input',provider:'Open-Meteo',repositoryActionsVerified:false}};
   }

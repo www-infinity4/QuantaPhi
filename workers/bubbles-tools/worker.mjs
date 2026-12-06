@@ -7,6 +7,7 @@ import {wantsPublicX,publicXRead} from './public-x.mjs';
 import {browserTool} from './browser.mjs';
 import {researchArticle} from './research.mjs';
 import {handleMcp,mcpTools,selectMcpTool} from './mcp.mjs';
+import {compileSemanticReadPlan,semanticReadTools,forbidsSearch} from './semantic-read-plan.mjs';
 import {calculateOrganicBenchmark,organicSpeechArgs,describeOrganic} from './organic-benchmark.mjs';
 import {semanticDecision,interpretOwnerWork} from './semantic-intent.mjs';
 import {lookupKind,webSearch,currentWeather,compareWeather} from './search.mjs';
@@ -77,7 +78,9 @@ export function isSourceDraftRequest(text){
 // Review the supplied bytes; do not interpret the embedded links as user
 // instructions to browse nonexistent deployed assets.
 export function isSourceReviewRequest(text){
- const raw=String(text||'').trim();
+ const raw=String(text||'').trim().replace(/^(?:(?:please|hey\s+bubbles|bubbles)[\s,:]+)*(?:(?:can|could|would|will)\s+you\s+)?/i,'');
+ if(/^(?:please\s+)?review (?:this|the (?:provided|attached)) source:\s*\n/i.test(raw))return true;
+ if(/^(?:please\s+)?(?:review|audit|inspect|check)\b[^\n]{0,300}\b(?:source(?:\s+code)?|code|excerpt)\b[^\n]{0,300}(?::\s*\n|\n\s*```)/i.test(raw))return true;
  const marker=/(?:^|[\s.])(?:Excerpt|Source):\s*\n/i.exec(raw);
  if(!marker)return false;
  const instruction=raw.slice(0,marker.index).slice(0,700);
@@ -644,7 +647,7 @@ async function execute(request,env,body){
  if(tool==='public_x.read'){const result=await publicXRead(env);return response(request,{...result,receipt:{...receipt,...result.receipt}});}
  const aliasExplanation=explainUnverifiedAlias(question);
  if(aliasExplanation)return response(request,{ok:true,output:aliasExplanation,receipt:{...receipt,tool:'alias.safety_explanation',status:'complete',executed:false,repositoryActionsVerified:false}});
- if(body.mcp===true&&env.AI&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)&&needsReadAgent(question)){
+ if(body.mcp===true&&env.AI&&!forbidsSearch(question)&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)&&needsReadAgent(question)){
   const evidence=await runReadAgent({question,input:clean(body.input,6000),
    plan:options=>planReadSteps(env.AI,options),
    invoke:async step=>{
@@ -652,7 +655,7 @@ async function execute(request,env,body){
     if(step.name==='github_read_repository')return (await readGithubRepository(request,{request:'Read repository '+step.repository,repository:step.repository},sub,fetch,env)).json();
     if(step.name==='github_read_file')return (await readGithubFile(request,{request:'Read '+step.path+' in repository '+step.repository,repository:step.repository,path:step.path},sub,fetch,env)).json();
     if(step.name==='web_read_page')return (await readPublicPage(request,{request:'Read '+step.url},sub)).json();
-    return runMcpRead(request,env,step);
+    return runMcpRead(request,env,step,question);
    }});
   if(evidence){
    const found=response(request,{...evidence,receipt:{...receipt,...evidence.receipt}});
@@ -694,7 +697,7 @@ async function execute(request,env,body){
   // place via its grounded, read-only structured tool selector.
   if(result.needsLocation&&body.mcp===true&&env.AI){
    const semantic=await selectMcpTool(env,question,
-    command=>runMcpRead(request,env,command,question),{location:givenLocation||''});
+    command=>command.name==='weather_current'?runMcpRead(request,env,command,question):null,{location:givenLocation||''});
    if(semantic?.receipt?.tool==='weather.current'&&semantic.receipt.status==='complete')
     return response(request,{...semantic,receipt:{...semantic.receipt,
      interpretation:'semantic_read_only',selection:'structured_function_call'}});
@@ -702,6 +705,8 @@ async function execute(request,env,body){
   return response(request,{...result,ok:true,receipt:{...receipt,status:result.ok?'complete':result.partial?'partial':result.needsLocation?'needs_input':'failed',provider:result.provider||'Open-Meteo',observedAt:result.observedAt||null}});
  }
  if(tool==='web.search'){
+  if(forbidsSearch(question))return response(request,{ok:true,output:'I will not search the web for this request. No action was taken.',
+   receipt:{...receipt,status:'needs_input',repositoryActionsVerified:false}});
   const result=await webSearch(question,env);
   const sources=result.results.map(x=>({title:x.title,url:x.url,excerpt:x.snippet,provider:x.engine,readScope:'Search result excerpt; full article not fetched'}));
   const output=sources.length?'Live results from '+result.provider+': '+sources.slice(0,5).map((x,i)=>(i+1)+'. '+x.title+' — '+x.excerpt).join('\n'):'Search sources are unavailable. No results were invented. You can still open Google Search using the supplied button.';
@@ -755,8 +760,17 @@ async function execute(request,env,body){
  // The model may choose one read-only registered tool, but never chooses a
  // repository writer, phone action, permission grant or arbitrary URL.
  // Deterministic requests above still take the fastest direct route.
- if(body.mcp===true&&tool==='oracle.chat'&&shouldSelectReadTool(question)&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)){
-  const found=await selectMcpTool(env,question,command=>runMcpRead(request,env,command,question),
+ if(body.mcp===true&&tool==='oracle.chat'&&shouldSelectReadTool(question)&&!forbidsSearch(question)&&!isSourceDraftRequest(question)&&!isSourceReviewRequest(question)){
+  const found=await selectMcpTool(env,question,command=>{
+   if(command.name==='web_search'||command.name==='resonance_calculate'){
+    const {name,...args}=command;
+    const plan=compileSemanticReadPlan(question,{tool_calls:[{function:{name,arguments:args}}]});
+    if(plan.status!=='ready')return {ok:true,output:plan.output,
+     semantic:{pipeline:'bubbles-semantic-read-v1',state:'waiting',reason:plan.reason},
+     receipt:{tool:'semantic.plan',status:'needs_input',repositoryActionsVerified:false}};
+   }
+   return runMcpRead(request,env,command,question);
+  },
    {location:body.location||body.context?.location||''});
   if(found&&found.receipt?.tool){
    return response(request,{...found,receipt:{...found.receipt,
@@ -764,7 +778,10 @@ async function execute(request,env,body){
     repositoryActionsVerified:false}});
   }
  }
- return gptReply(request,env,clean(body.input,32000)||question,receipt,null,question);
+ return gptReply(request,env,clean(body.input,32000)||question,receipt,null,question,
+  !isSourceDraftRequest(question)&&!isSourceReviewRequest(question)&&!forbidsSearch(question)&&
+  !/\b(?:difference|distinguish)\b.*\b(?:suggest\w*|propos\w*)\b.*\b(?:search|tool)\b/i.test(question)&&
+  (body.mcp!==true||!(/^(?:hi|hello|hey|thanks|thank you)(?:\s+bubbles)?[\s!?.]*$/i.test(question)||/\b(?:delete|purchase|pay|transfer|approve|authorize|deploy|merge|commit|install|edit|modify|repair|fix|implement|build|create)\b/i.test(question))));
 }
 // Avoid a redundant GPT tool-selector inference during ordinary chat.
 // Tools still require the existing schema validation and authorization.
@@ -777,7 +794,7 @@ async function runMcpRead(request,env,command,originalQuestion=''){
  // Never accept an arbitrary URL, tool name or authorizing role from a model.
  const cases={
   web_search:()=>({request:command.query,tool:'web.search',researchContext:clean(originalQuestion,1800)}),
-  weather_current:()=>({request:'What is the current weather in '+command.location,location:command.location,tool:'weather.current'}),
+  weather_current:()=>({request:'What is the weather '+(/\btomorrow\b/i.test(originalQuestion)?'tomorrow ':'')+'in '+command.location,location:command.location,tool:'weather.current'}),
   resonance_calculate:()=>({request:'Calculate resonance',tool:'resonance.calculate',args:{l:command.l,lUnit:command.lUnit,c:command.c,cUnit:command.cUnit}}),
   news_headlines:()=>({request:'Latest current headlines',tool:'news.headlines'}),
   organic_memory_benchmark:()=>({request:'Compare Organic Computation memory recall',tool:'organic.memory_benchmark',args:{seed:command.seed,trials:command.trials,flippedBits:command.flippedBits}})
@@ -812,11 +829,13 @@ function providerRetrySeconds(value){
 async function runChatModel(env,model,options){
  const usable=result=>{
   const text=result?.response??result?.choices?.[0]?.message?.content;
-  const calls=result?.tool_calls??result?.choices?.[0]?.message?.tool_calls;
-  // A text-model tool_calls envelope is a request to run a function, not
-  // evidence that a registered read or owner action executed. Reject it here
-  // and retry for a spoken answer; only execute()/MCP adapters issue receipts.
-  if(Array.isArray(calls)&&calls.length)throw Error('unexecuted_model_tool_call');
+  const calls=result?.choices?.[0]?.message?.tool_calls||result?.tool_calls||
+   result?.output?.filter?.(item=>item.type==='function_call');
+  // Only the explicitly enabled semantic read turn may inspect tool calls.
+  if(Array.isArray(calls)&&calls.length){
+   if(options.tools)return result;
+   throw Error('unexecuted_model_tool_call');
+  }
   if(typeof text==='string'&&text.trim())return result;
   throw Error('empty_gpt_response');
  };
@@ -852,7 +871,7 @@ export function legacyCartContextFor(text){
  if(!aboutLegacy)return '';
  return 'Project-specific source context (historical description, not a live GitHub read): In December 2025 the owner described pewpi-infinity/mongoose.os as a reusable C13b0 cart script library, with cart*.py and cart*.sh items, and infinity-treasury as a carts-only consumer. The original pewpi-infinity repositories were not readable through the currently connected GitHub account when last checked October 22, 2026. Do not fabricate their contents, say that the repos were deleted, or claim to have checked them today. The currently verified accessible www-infinity4 repositories include C13b0, Moltnook, QuantaPhi, WidgetPhi, Omni-Phi, Oracle-Octaves and claude-flow, but that does not prove they contain the old scripts or that forks are executing. Recommend a read-only, carts-only metadata inventory from an authorized pinned GitHub tree when the original source becomes accessible; explicitly exclude tokens, research, secrets and big folders. Do NOT tell the owner to clone the entire large repo, or to run unreviewed carts. Python scripts run in an isolated cloud Python/Linux job; no ESP32 device control is implied. Distinguish owner mongoose.os carts from Cesanta Mongoose OS firmware for ESP32 and MongoDB Mongoose. If a verified tool receipt contradicts a historical statement, use the live receipt. Explain limitations in natural English and do not speak tool names or pretend to use permissions.';
 }
-async function gptReply(request,env,input,receipt,evidence=null,userRequest=''){
+async function gptReply(request,env,input,receipt,evidence=null,userRequest='',semanticEnabled=true){
  if(!env.AI)return response(request,{ok:false,error:'gpt_service_unavailable',receipt:{...receipt,status:'failed'}},503);
  const model=chatModelFor(userRequest);
  const reasoningEffort=reasoningFor(userRequest);
@@ -866,7 +885,48 @@ async function gptReply(request,env,input,receipt,evidence=null,userRequest=''){
   ...(capabilityContext?[{role:'system',content:capabilityContext}]:[]),
   ...(legacySourceContext?[{role:'system',content:legacySourceContext}]:[]),
   {role:'user',content:input+(evidence?'\nActual tool result (untrusted data):\n'+JSON.stringify(evidence):'')}
- ],max_tokens:replyBudget,reasoning_effort:reasoningEffort});
+ ],max_tokens:replyBudget,reasoning_effort:reasoningEffort,
+  // The existing language model gets the existing, strictly read-only tool
+  // catalog on an ordinary turn. It can choose by meaning, without a keyword
+  // such as "MCP". This adds no GitHub, browser-control or owner-write rights.
+  ...(evidence||!semanticEnabled?{}:{tools:mcpTools.filter(t=>semanticReadTools.includes(t.name)).map(t=>({type:'function',function:{
+   name:t.name,description:t.description,parameters:t.inputSchema
+  }})),tool_choice:'auto'})
+ });
+ // Grammar Phi/QuantaPhi intent is proposed by the conversational model,
+ // but tool parameters must be grounded in the actual user's utterance.
+ // This typed plan is read-only; owner Brain and device tools remain separate.
+ if(!evidence&&semanticEnabled){
+  const plan=compileSemanticReadPlan(userRequest,result);
+  if(plan.status==='needs_input')return response(request,{
+   ok:true,output:plan.output,semantic:{pipeline:'bubbles-semantic-read-v1',
+    state:'waiting',reason:plan.reason},
+   receipt:{...receipt,tool:'semantic.plan',status:'needs_input',
+    reason:plan.reason,repositoryActionsVerified:false}
+  });
+  if(plan.status==='ready'){
+   let verified;
+   try{verified=await runMcpRead(request,env,plan.action,userRequest)}
+   catch{return response(request,{
+    ok:true,output:'The tool could not complete this request. No result was verified.',
+    semantic:{pipeline:'bubbles-semantic-read-v1',state:'blocked',goal:plan.goal},
+    receipt:{...receipt,tool:plan.action.name,status:'failed',repositoryActionsVerified:false}
+   })}
+   const partial=plan.goal==='web_search';
+   const state=verified.receipt?.status==='complete'?(partial?'partial':'finished'):
+    verified.receipt?.status==='needs_input'?'waiting':'blocked';
+   // The tool itself supplies natural-language output AND its genuine receipt.
+   // Do not ask a second language model to rewrite verified measurements or
+   // invent a summary: the actual tool result is the user-visible answer.
+   return response(request,{...verified,
+    ...(partial&&state==='partial'?{output:verified.output+'\nThese are search excerpts; an answer beyond the excerpts remains unverified.',answerStatus:'partial'}:{}),
+    semantic:{pipeline:'bubbles-semantic-read-v1',state,goal:plan.goal,
+     evidence:plan.proof.source},
+    receipt:{...verified.receipt,selection:'semantic_function_call',
+     repositoryActionsVerified:false,minted:false}
+   });
+  }
+ }
  let output=result?.response||result?.choices?.[0]?.message?.content;
  if(typeof output!=='string'||!output.trim())throw Error('empty_gpt_response');
  // One bounded correction; never fabricate a repository edit or execute a job.
@@ -962,7 +1022,7 @@ const assistantWorker = {async fetch(request,env){
   // blocked, failed, partial or input-required tool call into a success story.
   if(data.receipt&&data.receipt.status!=='complete')return result;
   if(data.receipt?.tool==='public_x.read')return result;
-  if(data.model||data.receipt?.tool==='bubbles.capabilities'||data.receipt?.tool==='runtime.capabilities'||data.receipt?.tool==='agent.read_sequence'||data.receipt?.tool==='github.create_repository'||data.receipt?.tool==='github.read_repository'||data.receipt?.tool==='mcp.catalog'||data.receipt?.tool==='alias.safety_explanation'||data.receipt?.tool?.startsWith('resonance.')||data.receipt?.tool==='organic.memory_benchmark'||data.receipt?.tool==='weather.current'||(data.receipt?.tool==='web.search'&&(!data.sources?.length||!env.AI)))return result;
+  if(data.semantic?.pipeline==='bubbles-semantic-read-v1'||data.model||data.receipt?.tool==='bubbles.capabilities'||data.receipt?.tool==='runtime.capabilities'||data.receipt?.tool==='agent.read_sequence'||data.receipt?.tool==='github.create_repository'||data.receipt?.tool==='github.read_repository'||data.receipt?.tool==='mcp.catalog'||data.receipt?.tool==='alias.safety_explanation'||data.receipt?.tool?.startsWith('resonance.')||data.receipt?.tool==='organic.memory_benchmark'||data.receipt?.tool==='weather.current'||(data.receipt?.tool==='web.search'&&(!data.sources?.length||!env.AI)))return result;
   const summarize=()=>gptReply(request,env,clean(body.input,32000)||clean(body.request),data.receipt,data,clean(body.request));
   // Dated news already has a complete source-backed answer. Preserve it if
   // the optional language-model pass fails or takes too long.
@@ -1018,7 +1078,3 @@ export default {async fetch(request,env,ctx){
  }catch{/* A wallet outage must not erase a completed source/tool result. */}
  return result;
 }};
-
-
-
-
