@@ -3,17 +3,122 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T09:30:39.637086Z",
+  "checked_at": "2026-12-06T10:01:24.453320Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "gta 6 chapter 4 completion stats",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T09:40:00Z",
+      "related_news_urls": [
+        "https://sg.news.yahoo.com/gta-6-2-weeks-almost-025737634.html",
+        "https://www.forbes.com/sites/paultassi/2026/12/02/how-long-is-gta-6-here-are-its-story-completion-rates-so-far/",
+        "https://tech4gamers.com/1-5-million-ps5-players-completed-gta-6/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShDLacs4Ehfzji4wC0XO-0s6Xt8Y_bCkWL9TruI2Evk7LIHhi39adSVFOE820",
+      "image_credit": "Yahoo News Singapore",
+      "news": [
+        {
+          "url": "https://sg.news.yahoo.com/gta-6-2-weeks-almost-025737634.html",
+          "title": "‘GTA 6’ Has Been Out For 2 Weeks, And Almost 90 Percent Of Tracked Players Still Haven’t Made It Past The Same Point",
+          "publisher": "Yahoo News Singapore",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShDLacs4Ehfzji4wC0XO-0s6Xt8Y_bCkWL9TruI2Evk7LIHhi39adSVFOE820"
+        },
+        {
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/02/how-long-is-gta-6-here-are-its-story-completion-rates-so-far/",
+          "title": "How Long Is ‘GTA 6’? Here Are Its Story Completion Rates So Far",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJb6c1gJyty_OaonKrpv76cgxRFtK6F6BQLHhJ3ui6qiXFs8V4AtYzA5HkNYM"
+        },
+        {
+          "url": "https://tech4gamers.com/1-5-million-ps5-players-completed-gta-6/",
+          "title": "Nearly 1.5 Million PS5 Players Have Already Completed GTA 6’s Over 50 Hours Story",
+          "publisher": "Tech4Gamers",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFdm9jV6i1kVMS6qNLYrPoSHIyvguUXoQ4fVk5U_5su9VYLNjthEYBI0vQ0Po"
+        }
+      ]
+    },
+    {
+      "query": "nfl weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T09:40:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/",
+        "https://www.thefantasyfootballers.com/analysis/nfl-week-13-weather-conditions-fantasy-football-6/",
+        "https://www.sportsline.com/insiders/nfl-week-13-best-bets-five-top-picks-for-against-the-spread-pools-and-contests-eye-potential-weather-impact/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOlRkckik6MD12W5cJSH0iWba_qDww8QxIhl1Vxai0rvxu-Iiiri-HXsKKEj0",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/",
+          "title": "NFL Week 13 games that could be impacted due to weather: Snow, rain, flooding expected",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOlRkckik6MD12W5cJSH0iWba_qDww8QxIhl1Vxai0rvxu-Iiiri-HXsKKEj0"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/analysis/nfl-week-13-weather-conditions-fantasy-football-6/",
+          "title": "NFL Week 13 Weather Conditions (Fantasy Football)",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlXQPPIl5bxYUV6meKhdbl8wTvPHhsOHyK2QBsWACchQJTaVK-AOB4K9-EkTY"
+        },
+        {
+          "url": "https://www.sportsline.com/insiders/nfl-week-13-best-bets-five-top-picks-for-against-the-spread-pools-and-contests-eye-potential-weather-impact/",
+          "title": "NFL Week 13 best bets: Five top picks for against the spread pools and contests eye potential weather impact",
+          "publisher": "SportsLine",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1cRoUHxwKUoDouUOIRNS1f6MmX3LCKlcIO6IBpjME8wEzvwlhYSgaNfknLX8"
+        }
+      ]
+    },
+    {
+      "query": "valencia marathon 2026",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T09:30:00Z",
+      "related_news_urls": [
+        "https://www.olympics.com/en/news/valencia-marathon-2026-all-results",
+        "https://worldathletics.org/videos/playlist/latest-videos/6b1492e1bd578ffc994789eb",
+        "https://www.letsrun.com/news/2026/12/2026-valencia-marathon-how-will-kenenisa-bekele-yaseen-abdalla-ethan-shuley-fare/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6SftnU1wFoBe8YBfgYjYiD9BKpw3e7Q39lvfJSO_eiuhRwTLeHHo7XTrOeCY",
+      "image_credit": "Olympics",
+      "news": [
+        {
+          "url": "https://www.olympics.com/en/news/valencia-marathon-2026-all-results",
+          "title": "Valencia Marathon 2026: All results from 42km road race",
+          "publisher": "Olympics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6SftnU1wFoBe8YBfgYjYiD9BKpw3e7Q39lvfJSO_eiuhRwTLeHHo7XTrOeCY"
+        },
+        {
+          "url": "https://worldathletics.org/videos/playlist/latest-videos/6b1492e1bd578ffc994789eb",
+          "title": "Livestream coming soon | Valencia Marathon",
+          "publisher": "worldathletics.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5G_YBpWJMxcPxf00m5Z4UfSfHKm2nWlzQLfR56HuHjY94ND_s5G6k1EsPaaA"
+        },
+        {
+          "url": "https://www.letsrun.com/news/2026/12/2026-valencia-marathon-how-will-kenenisa-bekele-yaseen-abdalla-ethan-shuley-fare/",
+          "title": "2026 Valencia Marathon: How will Kenenisa Bekele, Yaseen Abdalla, & Ethan Shuley fare?",
+          "publisher": "LetsRun.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUukZS5wOZpu8uCZ__LgJXVaNNeyoZifRJIKFDYzx95bJLDguslvGso-kwF3c"
+        }
+      ]
+    },
     {
       "query": "malik nabers",
       "approx_searches": "100+",
       "published_at": "2026-12-06T09:10:00Z",
       "related_news_urls": [
         "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl",
-        "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
-        "https://www.si.com/nfl/giants/onsi/what-the-giants-week-13-elevations-reveal-01m942kt4btf"
+        "https://sports.yahoo.com/nfl/articles/giants-practice-squad-elevations-hints-084346985.html",
+        "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Yc2GCtqxYIPY66ouGIj6zKUtGCKWaPFe2uibMnafpW-dWeXDUFZd425Bo6o",
       "image_credit": "Giants.com",
@@ -26,18 +131,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Yc2GCtqxYIPY66ouGIj6zKUtGCKWaPFe2uibMnafpW-dWeXDUFZd425Bo6o"
         },
         {
+          "url": "https://sports.yahoo.com/nfl/articles/giants-practice-squad-elevations-hints-084346985.html",
+          "title": "Giants Practice Squad Elevations Hints at Malik Nabers Status vs. 49ers",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwOF1JWYsWHTgPYfKkvht8hOJUU9yUW0TlogEXAhCVEFElcFP0Q3iiWUVeN58"
+        },
+        {
           "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
           "title": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJWA3itoUHN3T-l-fUfiqkx2ysnb3bysDOihhoApTVwJnFLlT3MfqJmNA1C6k"
-        },
-        {
-          "url": "https://www.si.com/nfl/giants/onsi/what-the-giants-week-13-elevations-reveal-01m942kt4btf",
-          "title": "What the Giants' Week 13 Elevations Reveal About Malik Nabers and Jordan Stout",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRcMxFuf6m8R24Exhhf3n9FhzNRu2h5L-AItrEjPJX2uJAJukQD8yZcx0DjQI"
         }
       ]
     },
@@ -117,8 +222,8 @@
       "published_at": "2026-12-06T08:40:00Z",
       "related_news_urls": [
         "https://kdvr.com/weather/wx-news/what-to-expect-for-weekend-snowstorms/",
-        "https://www.denverpost.com/2026/12/05/colorado-weather-snow-denver-castle-rock/",
-        "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945"
+        "https://www.cbsnews.com/colorado/news/heavy-snow-50-mph-wind-gusts-whiteout-conditions-colorado-overnight/",
+        "https://www.denverpost.com/2026/12/05/colorado-weather-snow-denver-castle-rock/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ_hxLaGqYEVATPsRxOKiv0PD34bjPqe2XI5IMvjXZSvg-SylqikQnP4UKrCs",
       "image_credit": "KDVR",
@@ -131,18 +236,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ_hxLaGqYEVATPsRxOKiv0PD34bjPqe2XI5IMvjXZSvg-SylqikQnP4UKrCs"
         },
         {
+          "url": "https://www.cbsnews.com/colorado/news/heavy-snow-50-mph-wind-gusts-whiteout-conditions-colorado-overnight/",
+          "title": "Heavy snow, 50 mph wind gusts could create whiteout conditions across parts of Colorado overnight",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8Le-4jPhOY6c-Nmyqkl2gFkR7sD1goT43ZCPgFx0IMcQgSQq2jpH4QGIcAtI"
+        },
+        {
           "url": "https://www.denverpost.com/2026/12/05/colorado-weather-snow-denver-castle-rock/",
           "title": "Colorado weather: 7 inches of snow possible in Denver metro",
           "publisher": "The Denver Post",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ4dGhN8g78Dj6vBHR8bMmWFElucYUZ39dg7GhXFHuTUoieRp8zwU9fmNas2w"
-        },
-        {
-          "url": "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
-          "title": "Winter Storm Watch issued for heavy snow, gusty winds – possibly good news for Colorado's snowpack",
-          "publisher": "9News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-Z6Tz-oz8WV5goFwL7KtvjVilXzchTwYmCS3Iq7UQc09bAGQegKUzPWOlOLw"
         }
       ]
     },
@@ -153,7 +258,7 @@
       "related_news_urls": [
         "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
         "https://www.the-independent.com/arts-entertainment/tv/news/the-body-netflix-season-2-renewed-b3095882.html",
-        "https://www.wmagazine.com/culture/quinn-shephard-the-body-netflix-finale-season-2-interview"
+        "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXgZXLJy0VUrTzozqMwi07cnklAofUaLyUESLq8o2OxUsyy5gw-YfrzbShTU",
       "image_credit": "Netflix",
@@ -170,14 +275,14 @@
           "title": "Netflix renews controversial show for season 2 despite petition for its cancelation",
           "publisher": "The Independent",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS34OQ2eb1ihMI9zcC6ru1iM3VYzcBdJ6G-9AkwSLx2rA0bXX5S6pzGI9J6sow"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGzCVuKPpKFpVAUpZntQEXBn3eII36u9fjhb69KKWEbie0kbDlFoSjKJO5p7I"
         },
         {
-          "url": "https://www.wmagazine.com/culture/quinn-shephard-the-body-netflix-finale-season-2-interview",
-          "title": "Quinn Shephard Talks 'The Body' Easter Eggs and Season 2",
-          "publisher": "W Magazine",
+          "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
+          "title": "‘The Body’ Renewed For Season 2 At Netflix",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpLkoIpPGAYJAqadPLIDuIyxIKN1GnMW1SWk7bprS5nW1ppqoK9nw-gTzZhyI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTltEG0sugQwlixVLQo3_5UL7bQ62BsiITUmwDEivTq7h4qheeijUdMtjLKwNM"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "WFAA",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOs14SGPPv-LRnPR15VeX0R8SSMx3Q2HYFlWliAD6Kq2LIVVkd0MN1hb2jXmI"
-        }
-      ]
-    },
-    {
-      "query": "孟庆丰",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T08:30:00Z",
-      "related_news_urls": [
-        "https://news.ifeng.com/c/8ydWVLQZI5b",
-        "https://www.jiemian.com/article/15413692.html",
-        "https://m.sohu.com/a/1111087596_162758?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsjTTEBk5kUFYs0ilPYVASAeO3rwjjh2MT41GD6uGA-ggSpquUjbJQK_tdFP0",
-      "image_credit": "凤凰网",
-      "news": [
-        {
-          "url": "https://news.ifeng.com/c/8ydWVLQZI5b",
-          "title": "公安部原副部长孟庆丰被查",
-          "publisher": "凤凰网",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsjTTEBk5kUFYs0ilPYVASAeO3rwjjh2MT41GD6uGA-ggSpquUjbJQK_tdFP0"
-        },
-        {
-          "url": "https://www.jiemian.com/article/15413692.html",
-          "title": "周末打虎！公安部原副部长孟庆丰被查，曾领导“猎狐行动”",
-          "publisher": "Jiemian.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjZkntDYnjZcj6-ByaOtuHJ1fxDbuVOIpxbdzvjF6_qr746I_fDthWDRFv8lE"
-        },
-        {
-          "url": "https://m.sohu.com/a/1111087596_162758?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-          "title": "公安部原党委委员、副部长孟庆丰接受中央纪委国家监委纪律审查和监察调查",
-          "publisher": "Sohu",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk5Zs3MR-aShKzglRuOUc-94Tx7c-GTj4wIutbaWczQrnRdU0C1gCiV-QLxYs"
-        }
-      ]
-    },
-    {
-      "query": "cruise",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T08:30:00Z",
-      "related_news_urls": [
-        "https://www.wjcl.com/article/savannah-firefighter-leo-conlon-family-statement/74614812",
-        "https://www.wtoc.com/2026/12/04/is-there-killer-ship-passenger-recalls-crew-search-leo-conlon/",
-        "https://people.com/wife-demands-answers-after-georgia-firefighter-goes-overboard-on-thanksgiving-cruise-12325470"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpurrj96fqaSp1SM1UPUjiLnQxRNkVy4x9cM2LNaRhEpdgOSuKT-lAm8Ej2GU",
-      "image_credit": "WJCL",
-      "news": [
-        {
-          "url": "https://www.wjcl.com/article/savannah-firefighter-leo-conlon-family-statement/74614812",
-          "title": "'Our sweet Leo': Family of Savannah firefighter releases statement after cruise trip disappearance",
-          "publisher": "WJCL",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpurrj96fqaSp1SM1UPUjiLnQxRNkVy4x9cM2LNaRhEpdgOSuKT-lAm8Ej2GU"
-        },
-        {
-          "url": "https://www.wtoc.com/2026/12/04/is-there-killer-ship-passenger-recalls-crew-search-leo-conlon/",
-          "title": "‘Is there a killer on the ship?’: Passenger recalls crew search for Savannah firefighter who went overboard",
-          "publisher": "WTOC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoSDSb-Mmj4UmzROZE3kmJ9xIesijnF3vLFKXgnjru0eLgEirYnKSbJ28Vv24"
-        },
-        {
-          "url": "https://people.com/wife-demands-answers-after-georgia-firefighter-goes-overboard-on-thanksgiving-cruise-12325470",
-          "title": "A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFTEclR_sI9srsz5oECsZ8Ha-7jPWpKh2semXzStz-LB9hZRuagI9ljr49CKA"
-        }
-      ]
-    },
-    {
-      "query": "black panther",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T08:20:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/michael-b-jordan-black-panther-killmonger-thanos-villain-victory/",
-        "https://suaragarut.id/en/killmonger-wakanda-ideological-change",
-        "https://bsinews.id/en/killmonger-reshapes-wakanda-ideology"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTABwtY4lu676JFD_oTyUSfHZ3-IHDYIBM-y3qcyBo_rulIoQ1GCHKNNxmiDGY",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/michael-b-jordan-black-panther-killmonger-thanos-villain-victory/",
-          "title": "Michael B. Jordan's Black Panther Villain Achieved Something Thanos Never Could",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTABwtY4lu676JFD_oTyUSfHZ3-IHDYIBM-y3qcyBo_rulIoQ1GCHKNNxmiDGY"
-        },
-        {
-          "url": "https://suaragarut.id/en/killmonger-wakanda-ideological-change",
-          "title": "Killmonger Changed Wakanda in Ways Thanos Never Could",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNI5IOuu4KXM6n5jJdwTKSmi1eH_td6gkoxjRqfKjayRnVe2nJDpzeBqh8Vg"
-        },
-        {
-          "url": "https://bsinews.id/en/killmonger-reshapes-wakanda-ideology",
-          "title": "Killmonger Reshaped Wakanda More Than Thanos Changed the MCU",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNI5IOuu4KXM6n5jJdwTKSmi1eH_td6gkoxjRqfKjayRnVe2nJDpzeBqh8Vg"
         }
       ]
     }
