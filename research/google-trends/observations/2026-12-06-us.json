@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T19:00:47.444125Z",
+  "checked_at": "2026-12-06T19:31:00.491735Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "samaje perine",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T18:40:00Z",
+      "query": "atlético madrid - real betis",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-06T19:10:00Z",
       "related_news_urls": [
-        "https://www.nfl.com/videos/dylan-sampson-s-17-yard-td-run-comes-on-browns-first-play-from-scrimmage-vs-bengals",
-        "https://www.clevelandbrowns.com/video/quincy-williams-forces-samaje-perine-to-fumble-inside-bengals-20-yard-line-for-browns-takeaway",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-score-td-after-bengals-fumble-lead-7-0"
+        "https://www.si.com/es-us/atletico-de-madrid-vs-betis-previa-predicciones-y-alineaciones-6-12-2026",
+        "https://www.marca.com/futbol/primera-division/2026/12/05/atletico-betis-empieza-liga.html",
+        "https://as.com/futbol/atletico-resaca-sin-reproches-f202612-n/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7wx4vFlTvVZFVuCLHC-O0ZE51KrubErz2LsGG6gbTWJdC02pteFB86j2vtrU",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShKjcJg57vz4rvrKUbFL13Zv0FYZFP9500KP4T0SgEu8fuOWfbyQGe1OpVQ-s",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/es-us/atletico-de-madrid-vs-betis-previa-predicciones-y-alineaciones-6-12-2026",
+          "title": "Atlético de Madrid vs Betis: previa, predicciones y alineaciones",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShKjcJg57vz4rvrKUbFL13Zv0FYZFP9500KP4T0SgEu8fuOWfbyQGe1OpVQ-s"
+        },
+        {
+          "url": "https://www.marca.com/futbol/primera-division/2026/12/05/atletico-betis-empieza-liga.html",
+          "title": "Atlético - Betis | Empieza otra 'Liga'",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpQJqKODGI_TRG5Ax76z2JU7J_6i7f_fhV95VkTDzHQVADYTbjRRfhqX2RXYE"
+        },
+        {
+          "url": "https://as.com/futbol/atletico-resaca-sin-reproches-f202612-n/",
+          "title": "Atlético: resaca sin reproches",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrtfYbVkh9gh789ZUwB7zN1nhZWCnPsnY_l3D-_1Oqufr7DNn0IbjWNER6ZW8"
+        }
+      ]
+    },
+    {
+      "query": "sharks vs penguins",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-06T19:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/penguins/news/game-preview-12-06-26-vs-san-jose-sharks",
+        "https://sports.yahoo.com/nhl/articles/preview-lines-33-smith-fighting-182720504.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-pittsburgh-penguins-prediction-odds-2026-12-06/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr3f7MQLYfrhGzgXdgVxJDT4smmMIQPP5Tx-vPF0sX0LLiUlDhkKO1S9O7jVs",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/penguins/news/game-preview-12-06-26-vs-san-jose-sharks",
+          "title": "Game Preview: 12.06.26 vs. San Jose Sharks",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr3f7MQLYfrhGzgXdgVxJDT4smmMIQPP5Tx-vPF0sX0LLiUlDhkKO1S9O7jVs"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/preview-lines-33-smith-fighting-182720504.html",
+          "title": "Preview/Lines #33: Smith “Fighting It”, Game-Time Decisions Vs. Penguins",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmD0wG_T-1BJDWycHBXLterxOTkHEFNPzezdUVWTiL5hFcBupyxEWKjMlDSII"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-pittsburgh-penguins-prediction-odds-2026-12-06/",
+          "title": "San Jose Sharks vs Pittsburgh Penguins Prediction, Picks & Odds | 06 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT90XOCBhkKlev94Cnmr9qi7xRvtTO2AYKrUK1cYSHS64yToccvHCJhOw0IeYc"
+        }
+      ]
+    },
+    {
+      "query": "ja'marr chase",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T19:10:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/joe-burrow-s-cross-field-rainbow-to-ja-marr-chase-goes-for-28-yard-gain-vs-browns",
+        "https://sports.yahoo.com/nfl/articles/jamarr-chase-becomes-fourth-player-184724068.html",
+        "https://stripehype.com/bengals-star-wr-ja-marr-chase-on-the-verge-of-setting-nfl-history-01m8yck3fer0"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvvnzq0trMy40mciM6ekXgt1CCatx07ByZcuF8SL-s15OonIvASG26RxapnlA",
       "image_credit": "NFL.com",
       "news": [
         {
-          "url": "https://www.nfl.com/videos/dylan-sampson-s-17-yard-td-run-comes-on-browns-first-play-from-scrimmage-vs-bengals",
-          "title": "Dylan Sampson's 17-yard TD run comes on Browns' first play from scrimmage vs. Bengals",
+          "url": "https://www.nfl.com/videos/joe-burrow-s-cross-field-rainbow-to-ja-marr-chase-goes-for-28-yard-gain-vs-browns",
+          "title": "Joe Burrow's cross-field rainbow to Ja'Marr Chase goes for 28-yard gain vs. Browns",
           "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7wx4vFlTvVZFVuCLHC-O0ZE51KrubErz2LsGG6gbTWJdC02pteFB86j2vtrU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvvnzq0trMy40mciM6ekXgt1CCatx07ByZcuF8SL-s15OonIvASG26RxapnlA"
         },
         {
-          "url": "https://www.clevelandbrowns.com/video/quincy-williams-forces-samaje-perine-to-fumble-inside-bengals-20-yard-line-for-browns-takeaway",
-          "title": "Quincy Williams forces Samaje Perine to fumble inside Bengals' 20-yard line for Browns' takeaway",
-          "publisher": "Cleveland Browns",
+          "url": "https://sports.yahoo.com/nfl/articles/jamarr-chase-becomes-fourth-player-184724068.html",
+          "title": "Ja'Marr Chase becomes fourth player ever to have 1,000 receiving yards in first six seasons",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSk-3G5cWAzKhjGa406KgNiScp6MPwprpcKJkAm97DfPmCIvdrKpuYHUHFvb1I"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLe9xFzpJYgG2AzFiCsHc0OFdWTl58B_k_8_aQOYzAgbpgpsXiTEG4I_lItO8"
         },
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-score-td-after-bengals-fumble-lead-7-0",
-          "title": "Browns score TD after Bengals fumble, lead 7-0",
-          "publisher": "NBC Sports",
+          "url": "https://stripehype.com/bengals-star-wr-ja-marr-chase-on-the-verge-of-setting-nfl-history-01m8yck3fer0",
+          "title": "Ja’Marr Chase is on the verge of accomplishing something no NFL receiver ever has",
+          "publisher": "stripehype.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCvPW-DESPaut3wK9MO4504xzO8zAjmn5ghoGKKeP_R7yvpWSVJGms4qtG3qI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxr2jd2P7yRWffb2bPIPrdsu8DKfswocG5lpxTPbkmmnkXvgcEKwCLTYihfwk"
         }
       ]
     },
     {
-      "query": "jaxson dart",
+      "query": "mls playoff bracket",
       "approx_searches": "500+",
-      "published_at": "2026-12-06T18:40:00Z",
+      "published_at": "2026-12-06T19:10:00Z",
       "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/dart-knee-getting-back-to-normalish",
-        "https://www.foxnews.com/outkick-sports/jaxson-dart-model-girlfriend-made-him-dance-video-recovery-going-well",
-        "https://nypost.com/2026/12/04/sports/jaxson-dart-already-ramping-up-for-giants-two-months-after-acl-surgery/"
+        "https://www.mlssoccer.com/playoffs/2026/news/conference-semifinal-predictions-which-teams-have-the-edge",
+        "https://www.espn.com/soccer/story/_/id/50676731/mls-playoff-conference-semifinals-predictions",
+        "https://www.theguardian.com/football/2026/dec/03/the-big-boys-are-out-of-the-mls-playoffs-and-its-all-strangely-comforting"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSNwlDQ2JWlbjFDdkif73OGYCs-K6EaGLVyzIvT-gRkM8yHxO3nbiN41Egohc",
-      "image_credit": "NBC Sports",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO_T7Jj06R8fqgmo7A9Q8PxkZeWX-715Yi4QxJTsEMAplLbUbF_RtKSVp0G_Q",
+      "image_credit": "MLSsoccer.com",
       "news": [
         {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/dart-knee-getting-back-to-normalish",
-          "title": "Dart (knee) getting ‘back to normalish’",
-          "publisher": "NBC Sports",
+          "url": "https://www.mlssoccer.com/playoffs/2026/news/conference-semifinal-predictions-which-teams-have-the-edge",
+          "title": "Conference Semifinal predictions: Which teams have the edge?",
+          "publisher": "MLSsoccer.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSNwlDQ2JWlbjFDdkif73OGYCs-K6EaGLVyzIvT-gRkM8yHxO3nbiN41Egohc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO_T7Jj06R8fqgmo7A9Q8PxkZeWX-715Yi4QxJTsEMAplLbUbF_RtKSVp0G_Q"
         },
         {
-          "url": "https://www.foxnews.com/outkick-sports/jaxson-dart-model-girlfriend-made-him-dance-video-recovery-going-well",
-          "title": "If this video Jaxson Dart's model girlfriend made him dance in is any indication, his recovery is going well",
-          "publisher": "Fox News",
+          "url": "https://www.espn.com/soccer/story/_/id/50676731/mls-playoff-conference-semifinals-predictions",
+          "title": "MLS conference semifinals predictions: Who will make the playoffs' final four?",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRup2bUhK9igs7QIZf5JZxLCb0ivy5rwnhZ8THaRBMTcHdIE6WRLdPBAB0_O-0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwcEfL2uuG21GSGnJ6cFuLgN8ZUx1CIcxYZLlBKVT5gBOLw76XgMDF-V7KYJc"
         },
         {
-          "url": "https://nypost.com/2026/12/04/sports/jaxson-dart-already-ramping-up-for-giants-two-months-after-acl-surgery/",
-          "title": "Jaxson Dart already ramping up for Giants — two months removed from MCL surgery",
-          "publisher": "New York Post",
+          "url": "https://www.theguardian.com/football/2026/dec/03/the-big-boys-are-out-of-the-mls-playoffs-and-its-all-strangely-comforting",
+          "title": "The big boys are out of the MLS playoffs – and it’s all strangely comforting",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSovUpytH-799Vu4cpSwGpxUMzyUOXNHvuyFCQ-GPQFctBlzP6nSiUw054dIO0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0BeNZRO5fAwCvO0dkxzmCPnSxF6AltQf_XJDz4p5WC85LmNej3geFic_ZRCA"
         }
       ]
     },
     {
-      "query": "wsfa weather",
-      "approx_searches": "200000+",
-      "published_at": "2026-12-06T18:40:00Z",
+      "query": "jared verse",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T19:10:00Z",
       "related_news_urls": [
-        "https://www.waff.com/2026/12/06/live-updates-latest-warnings-watches-damage-across-north-alabama/",
-        "https://abc3340.com/news/local/tornado-watch-issued-as-strong-tornadoes-damaging-winds-threaten-alabama-sunday",
-        "https://www.local3news.com/local-news/tracking-sundays-storm-alert-weather-day/article_3c558c9a-00e4-4a61-be46-6d2d8a1596cf.html"
+        "https://nfltraderumors.co/afc-notes-jared-verse-tommy-devito-browns-jets-patriots/",
+        "https://www.fantasypros.com/nfl/news/623652/browns-dst-logs-six-sacks-loss-sunday.php",
+        "https://www.brownszone.com/2026/12/01/notes-jared-verse-breaks-through-with-1st-sack-ready-to-get-some/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyjHLgmIQcHp3CHoPwMidgH8drTZxxIR1GODoOLy5GMcDMVh1VXJ9dtZTqPTo",
-      "image_credit": "WAFF",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOT5QRoDMHJhayAufRxmMEGHpTA1yKeWEI6QXXq0_QCAP58KyzRRbPnw9iYek",
+      "image_credit": "NFLTradeRumors.co",
       "news": [
         {
-          "url": "https://www.waff.com/2026/12/06/live-updates-latest-warnings-watches-damage-across-north-alabama/",
-          "title": "LIVE UPDATES 🔴: Latest warnings, watches, and damage across North Alabama",
-          "publisher": "WAFF",
+          "url": "https://nfltraderumors.co/afc-notes-jared-verse-tommy-devito-browns-jets-patriots/",
+          "title": "AFC Notes: Jared Verse, Tommy DeVito, Browns, Jets, Patriots",
+          "publisher": "NFLTradeRumors.co",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyjHLgmIQcHp3CHoPwMidgH8drTZxxIR1GODoOLy5GMcDMVh1VXJ9dtZTqPTo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOT5QRoDMHJhayAufRxmMEGHpTA1yKeWEI6QXXq0_QCAP58KyzRRbPnw9iYek"
         },
         {
-          "url": "https://abc3340.com/news/local/tornado-watch-issued-as-strong-tornadoes-damaging-winds-threaten-alabama-sunday",
-          "title": "LIVE NOW: Tornado watch issued as strong tornadoes, damaging winds threaten Alabama",
-          "publisher": "WBMA",
+          "url": "https://www.fantasypros.com/nfl/news/623652/browns-dst-logs-six-sacks-loss-sunday.php",
+          "title": "Browns D/ST logs six sacks in loss Sunday",
+          "publisher": "FantasyPros",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6DN3u6JGzVZudQSONi5NrfrDFilHOASCnXWPjJwwwyVMThAUbDwAZg2P9-ig"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfdqYrDBIxJX8h86HBrvOAB37laBNSW97BcYANz3JdWLxOFN2ZvxA5VgaJgZY"
         },
         {
-          "url": "https://www.local3news.com/local-news/tracking-sundays-storm-alert-weather-day/article_3c558c9a-00e4-4a61-be46-6d2d8a1596cf.html",
-          "title": "Tracking Sunday's Storm Alert Weather Day",
-          "publisher": "Local 3 News",
+          "url": "https://www.brownszone.com/2026/12/01/notes-jared-verse-breaks-through-with-1st-sack-ready-to-get-some/",
+          "title": "Notes: Jared Verse breaks through with 1st sack, ‘ready to get some’",
+          "publisher": "BrownsZone with Scott Petrak -",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuimq9EEXvQMHPIqv_Cr0TtThV_8s6GBRzNHNj6Q_OqtyAsMSid3noCDrPUA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlFPidXfVUs5U-PyYMua2HRsLDQSrHh1pxee-v7yT0EcMNjs54FgnY3LwDm9g"
         }
       ]
     },
     {
-      "query": "kalani sitake",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T18:40:00Z",
-      "related_news_urls": [
-        "https://sports.ksl.com/ncaa/byu-football/college-football-playoff-prediction/579417",
-        "https://kutv.com/sports/college/utah-earns-first-round-bye-byu-secures-home-game-in-college-football-playoff",
-        "https://www.si.com/college/byu/football/projecting-byu-s-final-cfp-seed-after-championship-saturday"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCHRzIMDAFznUW-48_zoQ2DoRzuZmvw6L2rhvfjCaZCyyc_oTd4b0V8hd_e5w",
-      "image_credit": "KSL Sports",
-      "news": [
-        {
-          "url": "https://sports.ksl.com/ncaa/byu-football/college-football-playoff-prediction/579417",
-          "title": "Where will BYU land? Final College Football Playoff prediction",
-          "publisher": "KSL Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCHRzIMDAFznUW-48_zoQ2DoRzuZmvw6L2rhvfjCaZCyyc_oTd4b0V8hd_e5w"
-        },
-        {
-          "url": "https://kutv.com/sports/college/utah-earns-first-round-bye-byu-secures-home-game-in-college-football-playoff",
-          "title": "Utah earns first-round bye, BYU secures home game in College Football Playoff",
-          "publisher": "KUTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLJr2MFkhoXnK8Q1d3XNpuGzCzoKSIs9grFtNdRpEp01BjODwHwzqpRgXTGzs"
-        },
-        {
-          "url": "https://www.si.com/college/byu/football/projecting-byu-s-final-cfp-seed-after-championship-saturday",
-          "title": "Projecting BYU's Final CFP Seed After Championship Saturday",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSTcLWLfG8BWynICQKJW40Sqi0eNesuzl301_t9GfqcopYtzT0uo4VssIx1aI"
-        }
-      ]
-    },
-    {
-      "query": "corliss waitman",
+      "query": "poinsettia bowl",
       "approx_searches": "200+",
-      "published_at": "2026-12-06T18:40:00Z",
+      "published_at": "2026-12-06T19:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/athletic/7837703/2026/12/05/corliss-waitman-49ers-punter-nfl/",
-        "https://ninernoise.com/49ers-wisely-avoided-reunion-signing-punter-corliss-waitman-paid-off",
-        "https://www.ninersnation.com/san-francisco-49ers-analysis/166520/holding-back-the-tide-corliss-waitman-is-the-49ers-seawall"
+        "https://osubeavers.com/news/2026/12/6/football-oregon-state-headed-to-sdccu-poinsettia-bowl",
+        "https://www.sandiegouniontribune.com/2026/12/06/sdccu-poinsettia-bowl-will-pair-two-former-pac-12-foes-against-each-other/",
+        "https://www.oregonlive.com/ducks/2026/12/where-are-the-oregon-ducks-headed-in-latest-bowl-projections.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTahur850ZW0wqsHNHa9METSRhArY6J9qir7IXZT26GB6UsIzeJiOJkTfC4NOg",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmjCl84nWc51SchZim_vEdykDLz3frMY8A01TykaX02S8jnaTA0zP0Y93K__0",
+      "image_credit": "Oregon State University Athletics",
+      "news": [
+        {
+          "url": "https://osubeavers.com/news/2026/12/6/football-oregon-state-headed-to-sdccu-poinsettia-bowl",
+          "title": "Oregon State Headed To SDCCU Poinsettia Bowl",
+          "publisher": "Oregon State University Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmjCl84nWc51SchZim_vEdykDLz3frMY8A01TykaX02S8jnaTA0zP0Y93K__0"
+        },
+        {
+          "url": "https://www.sandiegouniontribune.com/2026/12/06/sdccu-poinsettia-bowl-will-pair-two-former-pac-12-foes-against-each-other/",
+          "title": "SDCCU Poinsettia Bowl will pair two former Pac-12 foes against each other",
+          "publisher": "San Diego Union-Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe0ByhBiHBxM1F1MxaU_p6ujzoGD__7rC6TtGT4jqsRWb3XKbouhtfl9F5lQk"
+        },
+        {
+          "url": "https://www.oregonlive.com/ducks/2026/12/where-are-the-oregon-ducks-headed-in-latest-bowl-projections.html",
+          "title": "Where are the Oregon Ducks headed for their bowl game?",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtMBMwmbKDsEZtpzp04S6s3zZV1JJxGZD3YMz8DWbKGEwEWN40DfD9yt7CfdE"
+        }
+      ]
+    },
+    {
+      "query": "holiday bowl 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T19:10:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7838433/2026/12/05/the-onion-holiday-bowl-sponsor/",
+        "https://www.espn.com/college-football/story/_/id/50675614/2026-holiday-bowl-onion",
+        "https://www.allelitewrestling.com/news/aew-joins-the-onion-holiday-bowl-on-december-28"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY9rp3uTn6U3LTtfhBDlZbRs0zsT2739XRY9pq2gDe4_iXUS8rX8UcyPrRKlQ",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/athletic/7837703/2026/12/05/corliss-waitman-49ers-punter-nfl/",
-          "title": "From 9 NFL stops to steadying the 49ers, punter Corliss Waitman has found his footing - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7838433/2026/12/05/the-onion-holiday-bowl-sponsor/",
+          "title": "The Onion will save college football, or at least the bowls, or at least one San Diego afternoon - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTahur850ZW0wqsHNHa9METSRhArY6J9qir7IXZT26GB6UsIzeJiOJkTfC4NOg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRY9rp3uTn6U3LTtfhBDlZbRs0zsT2739XRY9pq2gDe4_iXUS8rX8UcyPrRKlQ"
         },
         {
-          "url": "https://ninernoise.com/49ers-wisely-avoided-reunion-signing-punter-corliss-waitman-paid-off",
-          "title": "49ers (wisely) avoided a reunion by signing punter Corliss Waitman and it has paid off",
-          "publisher": "Niner Noise",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwCpxX1o1KfABzGlG1hJXVb3bIJ8HlYgWr-tKJ7j43XEm1WwsJRFsal3ACIRs"
-        },
-        {
-          "url": "https://www.ninersnation.com/san-francisco-49ers-analysis/166520/holding-back-the-tide-corliss-waitman-is-the-49ers-seawall",
-          "title": "How Corliss Waitman has become the 49ers’ secret weapon",
-          "publisher": "Niners Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1jFx9NOhoLDFbhPSMXw4W5cg-DYdX27ytuCLuP-HdprUGti8WJhM3XHwrnx0"
-        }
-      ]
-    },
-    {
-      "query": "fenway bowl",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T18:40:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/north-carolina/article/breaking-unc-placed-in-dukes-mayo-bowl-on-dec-26-293998187/",
-        "https://www.tarheelblog.com/unc-football/64259/unc-football-bowl-game-possibilities",
-        "https://www.on3.com/teams/north-carolina-tar-heels/news/north-carolina-headed-to-dukes-mayo-bowl/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHpfuZVwSUzfD3Hto_uBsqx58S3xDsyFKDEdlyPrEwHn8AfM522FCcE2S6s7c",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/north-carolina/article/breaking-unc-placed-in-dukes-mayo-bowl-on-dec-26-293998187/",
-          "title": "BREAKING: UNC Placed in Duke’s Mayo Bowl on Dec. 26",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHpfuZVwSUzfD3Hto_uBsqx58S3xDsyFKDEdlyPrEwHn8AfM522FCcE2S6s7c"
-        },
-        {
-          "url": "https://www.tarheelblog.com/unc-football/64259/unc-football-bowl-game-possibilities",
-          "title": "UNC Football: Bowl game possibilities",
-          "publisher": "Tar Heel Blog",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSvk9LNIQzSs-OZERw_tRTULibTHeKcwIAQpZQ-RIR15CkZbrj0yC1_lHxGgc"
-        },
-        {
-          "url": "https://www.on3.com/teams/north-carolina-tar-heels/news/north-carolina-headed-to-dukes-mayo-bowl/",
-          "title": "North Carolina Headed to Duke's Mayo Bowl",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReglGPK5TcPZi_1pYJPJUyC4Qk4RK7DMZCJXusKpY0w6gwmtct1zvLcc65JUI"
-        }
-      ]
-    },
-    {
-      "query": "malik mustapha",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T18:40:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/fantasy/football/news/49ers-malik-mustapha-exits-game-with-forearm-injury/",
-        "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/06/malik-mustapha-injury-49ers-starting-db-exits-early-vs-giants/93116230007/",
-        "https://www.rotowire.com/football/headlines/malik-mustapha-injury-exits-game-with-forearm-injury-651704"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/49ers-malik-mustapha-exits-game-with-forearm-injury/",
-          "title": "49ers' Malik Mustapha: Exits game with forearm injury",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg"
-        },
-        {
-          "url": "https://ninerswire.usatoday.com/story/sports/nfl/niners/2026/12/06/malik-mustapha-injury-49ers-starting-db-exits-early-vs-giants/93116230007/",
-          "title": "49ers starting safety suffers injury on first drive vs. Giants",
-          "publisher": "Niners Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQuXxU6RvWn9fAavj1fUDKufcUGlZjjKFj73fecw4UTbmx5wiND_-sl2hiNP0"
-        },
-        {
-          "url": "https://www.rotowire.com/football/headlines/malik-mustapha-injury-exits-game-with-forearm-injury-651704",
-          "title": "Malik Mustapha Injury: Exits game with forearm injury",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMmGUaEq_OyjSCPvNqd0qMbfoulNcs9ucy4cVTHNwWxOCd5_zoEG2I3MGS1L0"
-        }
-      ]
-    },
-    {
-      "query": "matt nagy",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T18:40:00Z",
-      "related_news_urls": [
-        "https://nypost.com/2026/12/05/sports/giants-want-to-get-isaiah-likely-more-involved-as-defenses-adjust/",
-        "https://www.si.com/nfl/giants/onsi/giants-matt-nagy-malik-nabers-isaiah-likely-targets-01m8yykbwd5g",
-        "https://www.rotoballer.com/player-news/isaiah-likely-trending-down-after-another-lackluster-outing/2011235"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzwIWc5_y8QIB1Mbz29EcupKnihvqSUmftTbPrBMOOUh3213MwLA-xYmjN01k",
-      "image_credit": "New York Post",
-      "news": [
-        {
-          "url": "https://nypost.com/2026/12/05/sports/giants-want-to-get-isaiah-likely-more-involved-as-defenses-adjust/",
-          "title": "Giants want to get Isaiah Likely more involved as defenses adjust",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzwIWc5_y8QIB1Mbz29EcupKnihvqSUmftTbPrBMOOUh3213MwLA-xYmjN01k"
-        },
-        {
-          "url": "https://www.si.com/nfl/giants/onsi/giants-matt-nagy-malik-nabers-isaiah-likely-targets-01m8yykbwd5g",
-          "title": "Matt Nagy: Malik Nabers, Isaiah Likely Still the Heart of Giants' Offense",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQphhicLL7Yd7Cx4wJwro5_TrO33peLtICqk9iuLTDpZWUflTvvNq2TAdP6fiY"
-        },
-        {
-          "url": "https://www.rotoballer.com/player-news/isaiah-likely-trending-down-after-another-lackluster-outing/2011235",
-          "title": "Isaiah Likely - Fantasy Football Fallers, Bust Candidates for Week 13 (2026)? - NFL News",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIhCfj-UyVgDDeZel7GgVAcnrbNy5aaGliibpGg6kEmzqLfJU_016iZTQb08k"
-        }
-      ]
-    },
-    {
-      "query": "drake london",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-06T18:30:00Z",
-      "related_news_urls": [
-        "https://www.thefalcoholic.com/atlanta-falcons-injuries/99135/drake-london-injury-update-falcons-vs-lions-week-13-jahan-dotson",
-        "https://www.thebiglead.com/drake-london-injury-update-news-falcons-status-week-13-game/",
-        "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTEypRCGm_k0qr-Pv1JqRCZNgMplBWCQtEGD4J3yGrheUW-QqcuMZo1QHCvYQ",
-      "image_credit": "The Falcoholic",
-      "news": [
-        {
-          "url": "https://www.thefalcoholic.com/atlanta-falcons-injuries/99135/drake-london-injury-update-falcons-vs-lions-week-13-jahan-dotson",
-          "title": "Drake London evaluated for injury in first quarter of Falcons vs. Lions",
-          "publisher": "The Falcoholic",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTEypRCGm_k0qr-Pv1JqRCZNgMplBWCQtEGD4J3yGrheUW-QqcuMZo1QHCvYQ"
-        },
-        {
-          "url": "https://www.thebiglead.com/drake-london-injury-update-news-falcons-status-week-13-game/",
-          "title": "Drake London injury update: Latest news on Falcons WR’s status in Week 13 game",
-          "publisher": "The Big Lead",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQITBraqkWejrfUUUEnMSMk55xwQKtmcdJZ8NS-q-3TypiixLHQ_545nJCV-J8"
-        },
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-          "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
+          "url": "https://www.espn.com/college-football/story/_/id/50675614/2026-holiday-bowl-onion",
+          "title": "'Controlled chaos' -- The Onion will sponsor the 2026 Holiday Bowl",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfPuqvg4xT_rQqoZyND3C91ne69pJS6xPc_5eqqQeS0yXQJKs9Uk1LypKDXgY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdzeAuGUfSV_BObE-tyx332QCIX3GUCNaFMHetV53C5OKturUQK-0a6PTqBtY"
+        },
+        {
+          "url": "https://www.allelitewrestling.com/news/aew-joins-the-onion-holiday-bowl-on-december-28",
+          "title": "AEW Joins The Onion Holiday Bowl on December 28!",
+          "publisher": "All Elite Wrestling",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcARW20uGDgp8BdOArLwRyRqm86BncfSUN7P9OvAThXHWCYoBhMaQTfcYPjYQ"
         }
       ]
     },
     {
-      "query": "jameis winston",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T18:30:00Z",
+      "query": "mls schedule",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T19:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nfl/article/who-let-jameis-out-how-winston-became-giants-designated-sneaker--and-why-hes-kept-that-job-from-jj-mccarthy-131500742.html",
-        "https://www.yardbarker.com/nfl/articles/john_harbaugh_explains_why_giants_keep_going_for_it_on_fourth_down/s1_17615_44646543",
-        "https://giantswire.usatoday.com/story/sports/nfl/giants/2026/12/03/new-york-giants-rising-to-occasion-fourth-down-this-season/93048247007/"
+        "https://www.espn.com/soccer/story/_/id/50677120/mls-new-format-lineup-five-divisions-2027-28-season",
+        "https://www.nytimes.com/athletic/7834528/2026/12/03/mls-season-format-playoffs-divisions-2027-2028-calendar/",
+        "https://www.mlssoccer.com/news/mls-new-competition-format-divisions-playoffs-structure-2027-28"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF1X8_woe4gXx4OomYu1tfQ9IGvaVPmAr5yFh-QOBArD29FYvMWNVfggKouhk",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnD63oHx8hfKxnj72khtu5fMRzIjz6M_Ee66A9OZk21m85WT6tDshbdmJ5nV8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50677120/mls-new-format-lineup-five-divisions-2027-28-season",
+          "title": "MLS reveals new format, five-division lineup for 2027-28 season",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnD63oHx8hfKxnj72khtu5fMRzIjz6M_Ee66A9OZk21m85WT6tDshbdmJ5nV8"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7834528/2026/12/03/mls-season-format-playoffs-divisions-2027-2028-calendar/",
+          "title": "MLS confirms new divisions, playoff format to launch with league’s calendar flip - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSneA_r8SgVHw-EvFzbJE7HQIuCP6te-MuawjqfkM9oYsGb63v4OdWUgwIOK10"
+        },
+        {
+          "url": "https://www.mlssoccer.com/news/mls-new-competition-format-divisions-playoffs-structure-2027-28",
+          "title": "MLS unveils new competition & playoffs format for 2027-28 season",
+          "publisher": "MLSsoccer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfZvoW0IZIF5BZh492j-A5S22MsrkAUvKt70B6FmlwQxi-mAwTJtFP2yf6N6I"
+        }
+      ]
+    },
+    {
+      "query": "phil mafah",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-06T19:00:00Z",
+      "related_news_urls": [
+        "https://www.giants.com/news/inactives-week-13-san-francisco-49ers-malik-nabers-abdul-carter-francis-mauigoa-cam-skattebo-nfl",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-out-for-giants-malik-nabers-will-play",
+        "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-expected-play-152838106.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmwN9gzCJLdNjCf6zRQ-q9DMk2qo9Q939zm45nPljbRci31NHfs1JF9TOzwBQ",
+      "image_credit": "Giants.com",
+      "news": [
+        {
+          "url": "https://www.giants.com/news/inactives-week-13-san-francisco-49ers-malik-nabers-abdul-carter-francis-mauigoa-cam-skattebo-nfl",
+          "title": "Inactives: Who's in, who's out for Giants vs. 49ers",
+          "publisher": "Giants.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmwN9gzCJLdNjCf6zRQ-q9DMk2qo9Q939zm45nPljbRci31NHfs1JF9TOzwBQ"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-out-for-giants-malik-nabers-will-play",
+          "title": "Abdul Carter out for Giants, Malik Nabers will play",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHtjM-kt69kFGCY-HZqyPzarB-rA6odnY7flT96JKGIIgDM_ZBSsq-vojWmKs"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-expected-play-152838106.html",
+          "title": "Giants' Malik Nabers Expected to Play vs. 49ers Despite Heel Injury",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSstxbNIgX2xnyfvQoJp7sHPxH8CQIw_1S8XR04O4ec7m5c8Y6pthFGSTPAUsg"
+        }
+      ]
+    },
+    {
+      "query": "carson schwesinger",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T19:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/cbs-shows-browns-lb-carson-190804977.html",
+        "https://uk.sports.yahoo.com/news/carson-schwesinger-plays-multiple-snaps-with-blood-gushing-down-his-face-after-getting-hit-with-helmet-191344194.html",
+        "https://www.vcstar.com/story/sports/nfl/bengals/2026/12/06/carson-schwesinger-bloody-face-browns-bengals-nfl-week-13/85967915007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgvc6FA0mO60y4BY80CQo5-Go3egv_k1_7cwC8y5JKf1bVxX5NmvO3QbbgF2Y",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nfl/article/who-let-jameis-out-how-winston-became-giants-designated-sneaker--and-why-hes-kept-that-job-from-jj-mccarthy-131500742.html",
-          "title": "Who let Jameis out? How Winston became Giants' designated sneaker — and why he's kept that job from J.J. McCarthy",
+          "url": "https://sports.yahoo.com/nfl/articles/cbs-shows-browns-lb-carson-190804977.html",
+          "title": "CBS shows Browns LB Carson Schwesinger's bloody face vs Bengals",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSF1X8_woe4gXx4OomYu1tfQ9IGvaVPmAr5yFh-QOBArD29FYvMWNVfggKouhk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgvc6FA0mO60y4BY80CQo5-Go3egv_k1_7cwC8y5JKf1bVxX5NmvO3QbbgF2Y"
         },
         {
-          "url": "https://www.yardbarker.com/nfl/articles/john_harbaugh_explains_why_giants_keep_going_for_it_on_fourth_down/s1_17615_44646543",
-          "title": "John Harbaugh Explains Why Giants Keep Going for It on Fourth Down",
-          "publisher": "Yardbarker",
+          "url": "https://uk.sports.yahoo.com/news/carson-schwesinger-plays-multiple-snaps-with-blood-gushing-down-his-face-after-getting-hit-with-helmet-191344194.html",
+          "title": "Carson Schwesinger plays multiple snaps with blood gushing down his face after getting hit with helmet",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQd8BX5BndiisSWfS11sWefErnBCyVmY3J0kAiytOY1sw5TTbTjXQlUwL8_Jq4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-mBWKRIpOfKrBEwnPXsXKwUtjKGEwxmeKZ7N3VCFocJMassjXCaYDFJJYIO4"
         },
         {
-          "url": "https://giantswire.usatoday.com/story/sports/nfl/giants/2026/12/03/new-york-giants-rising-to-occasion-fourth-down-this-season/93048247007/",
-          "title": "New York Giants rising to the occasion on fourth down this season",
-          "publisher": "Giants Wire",
+          "url": "https://www.vcstar.com/story/sports/nfl/bengals/2026/12/06/carson-schwesinger-bloody-face-browns-bengals-nfl-week-13/85967915007/",
+          "title": "CBS shows Browns LB Carson Schwesinger's bloody face vs Bengals",
+          "publisher": "Ventura County Star",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRMriBeEcboeOaUp9f41BOd66Xgdg42efukF4B9q0nhEmPnQ5NFEwXf3Gr6A8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9Hv9GvUsH-6CkSjHJEtKCjtEuV9zubGnUQB5-kNFuNehVAwSiOZjdOwmboSk"
         }
       ]
     }
