@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T20:30:46.987568Z",
+  "checked_at": "2026-12-06T21:01:07.394248Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "brian branch",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T20:10:00Z",
-      "related_news_urls": [
-        "https://www.detroitlions.com/news/inactives-lions-at-falcons-moore-wonnum-clark",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-put-malcolm-rodriguez-on-injured-reserve",
-        "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/06/detroit-lions-derrick-moore-injury-update-atlanta-falcons-michael-penix-jr/93115174007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpF7b0r8KO4xL3L70DNIjG4n99XI6BH0Rinrl3O61UXfzPzqh-UufQFEu9WSI",
-      "image_credit": "Detroit Lions",
-      "news": [
-        {
-          "url": "https://www.detroitlions.com/news/inactives-lions-at-falcons-moore-wonnum-clark",
-          "title": "INACTIVES: Lions at Falcons",
-          "publisher": "Detroit Lions",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpF7b0r8KO4xL3L70DNIjG4n99XI6BH0Rinrl3O61UXfzPzqh-UufQFEu9WSI"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-put-malcolm-rodriguez-on-injured-reserve",
-          "title": "Lions put Malcolm Rodriguez on injured reserve",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZVDPq73mMOm0ibH-3Lb7KBIGhnywLpNOmbVBVHWDUZi0M_HvVfiMjddvfRcE"
-        },
-        {
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/06/detroit-lions-derrick-moore-injury-update-atlanta-falcons-michael-penix-jr/93115174007/",
-          "title": "Lions rule out rookie defender for game vs. Falcons; see inactives",
-          "publisher": "The Detroit News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUwkb6_AMaVYJTM5xaZCN2XSBJsxGq2QJdlSEtiKXu253NATStDGUqyAg8VjI"
-        }
-      ]
-    },
-    {
-      "query": "butler vs unc",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T20:00:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/north-carolina/article/north-carolina-tar-heels-basketball-coach-michael-malone-293856603/",
-        "https://sports.yahoo.com/mens-college-basketball/articles/unc-vs-butler-live-discussion-193000523.html",
-        "https://www.tarheelblog.com/unc-basketball/64273/unc-basketball-tar-heels-butler-bulldogs-game-preview"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBdcodqxkG3clSaVXbhIlTc2zB3mX3ZuWGhK85SCiKnsrHHmuWjQyrT4hR7pw",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/north-carolina/article/north-carolina-tar-heels-basketball-coach-michael-malone-293856603/",
-          "title": "Staff Pix: Butler at UNC",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBdcodqxkG3clSaVXbhIlTc2zB3mX3ZuWGhK85SCiKnsrHHmuWjQyrT4hR7pw"
-        },
-        {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/unc-vs-butler-live-discussion-193000523.html",
-          "title": "UNC vs. Butler Live Discussion",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKj2DnbqnhMUOZdSpxAkt6h2dKaF2pNJYBSPzV7_tjN1XVOJ6Q-hnRHLNGo1A"
-        },
-        {
-          "url": "https://www.tarheelblog.com/unc-basketball/64273/unc-basketball-tar-heels-butler-bulldogs-game-preview",
-          "title": "Butler’s style of play on offense will present a challenge for the Tar Heels",
-          "publisher": "Tar Heel Blog",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSl27c0l1UePSlBzbTB-AjDCKqG-4ttUEkzF2GJpby_HwojFcf4HGYt8yR720"
-        }
-      ]
-    },
-    {
-      "query": "keon coleman",
+      "query": "isaiah likely",
       "approx_searches": "1000+",
-      "published_at": "2026-12-06T20:00:00Z",
+      "published_at": "2026-12-06T20:40:00Z",
       "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/keon-coleman-is-inactive-for-bills-due-to-coaching-decision",
-        "https://www.syracuse.com/buffalo-bills/2026/12/keon-coleman-surprisingly-inactive-for-buffalo-bills-new-england-patriots-game-despite-being-healthy.html",
-        "https://www.audacy.com/wgr550/video/jeremy-and-nate-react-to-the-news-of-keon-coleman-being-inactive-for-todays-game-against-the-new-england-patriots-xc2zi4i"
+        "https://nypost.com/2026/12/05/sports/giants-want-to-get-isaiah-likely-more-involved-as-defenses-adjust/",
+        "https://www.si.com/nfl/giants/onsi/giants-matt-nagy-malik-nabers-isaiah-likely-targets-01m8yykbwd5g",
+        "https://www.rotoballer.com/player-news/isaiah-likely-trending-down-after-another-lackluster-outing/2011235"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT6JqJm04M7aoUu-XdWWIxnFkg8u-HhbWs09yDq2TX0eLsrxEluf-I3x126RA",
-      "image_credit": "NBC Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzwIWc5_y8QIB1Mbz29EcupKnihvqSUmftTbPrBMOOUh3213MwLA-xYmjN01k",
+      "image_credit": "New York Post",
       "news": [
         {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/keon-coleman-is-inactive-for-bills-due-to-coaching-decision",
-          "title": "Keon Coleman is inactive for Bills due to \"coaching decision\"",
-          "publisher": "NBC Sports",
+          "url": "https://nypost.com/2026/12/05/sports/giants-want-to-get-isaiah-likely-more-involved-as-defenses-adjust/",
+          "title": "Giants want to get Isaiah Likely more involved as defenses adjust",
+          "publisher": "New York Post",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT6JqJm04M7aoUu-XdWWIxnFkg8u-HhbWs09yDq2TX0eLsrxEluf-I3x126RA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzwIWc5_y8QIB1Mbz29EcupKnihvqSUmftTbPrBMOOUh3213MwLA-xYmjN01k"
         },
         {
-          "url": "https://www.syracuse.com/buffalo-bills/2026/12/keon-coleman-surprisingly-inactive-for-buffalo-bills-new-england-patriots-game-despite-being-healthy.html",
-          "title": "Bills leave Keon Coleman out of lineup for pivotal Patriots rematch",
-          "publisher": "Syracuse.com",
+          "url": "https://www.si.com/nfl/giants/onsi/giants-matt-nagy-malik-nabers-isaiah-likely-targets-01m8yykbwd5g",
+          "title": "Matt Nagy: Malik Nabers, Isaiah Likely Still the Heart of Giants' Offense",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpKkRCv5W8F_lA7vRroQVrpx9Y1DFzLrNG4RVS5oX4tJBFqTPlFo5S1MTlRcc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQphhicLL7Yd7Cx4wJwro5_TrO33peLtICqk9iuLTDpZWUflTvvNq2TAdP6fiY"
         },
         {
-          "url": "https://www.audacy.com/wgr550/video/jeremy-and-nate-react-to-the-news-of-keon-coleman-being-inactive-for-todays-game-against-the-new-england-patriots-xc2zi4i",
-          "title": "Jeremy and Nate react to the news of Keon Coleman being inactive for todays game against the New England Patriots",
-          "publisher": "Audacy",
+          "url": "https://www.rotoballer.com/player-news/isaiah-likely-trending-down-after-another-lackluster-outing/2011235",
+          "title": "Isaiah Likely - Fantasy Football Fallers, Bust Candidates for Week 13 (2026)? - NFL News",
+          "publisher": "RotoBaller",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTB6Q06GbfYkFCfvh5P9oizgZVopet2tjXyeLckSuHQppGYLRsO_92_rDrp0xU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIhCfj-UyVgDDeZel7GgVAcnrbNy5aaGliibpGg6kEmzqLfJU_016iZTQb08k"
         }
       ]
     },
     {
-      "query": "atletico madrid",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T20:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/soccer/articles/atl-tico-madrid-name-squad-144032185.html",
-        "https://news.bet365.com/en-gb/article/football-atletico-madrid-real-betis-bet-builder-tips/2026120516022156690",
-        "https://onefootball.com/en/news/dani-martinez-and-jonathan-david-start-official-xi-vs-betis-43910576"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX37Jvd_lE0xz9U5iChu3X06_sRH9hRGkU8RchJJ7VE1GT76yYxzERwWuW7-o",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/soccer/articles/atl-tico-madrid-name-squad-144032185.html",
-          "title": "Atlético Madrid name squad to face Real Betis in LaLiga",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX37Jvd_lE0xz9U5iChu3X06_sRH9hRGkU8RchJJ7VE1GT76yYxzERwWuW7-o"
-        },
-        {
-          "url": "https://news.bet365.com/en-gb/article/football-atletico-madrid-real-betis-bet-builder-tips/2026120516022156690",
-          "title": "Atletico Madrid v Real Betis Bet Builder: 50/1 treble for top-four clash",
-          "publisher": "news.bet365.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFGAZH8v2yV-X9zklzM2czwlBHWJG08Wbi0vamfQeCP34Ns9t0bcWuEAzreVA"
-        },
-        {
-          "url": "https://onefootball.com/en/news/dani-martinez-and-jonathan-david-start-official-xi-vs-betis-43910576",
-          "title": "Dani Martínez and Jonathan David start: official XI vs Betis",
-          "publisher": "OneFootball",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqHW01NqxViYbBGX7j61z6y0MEmgeHeIQCThxNlmVMLvc9ausTNOcacx6IMNk"
-        }
-      ]
-    },
-    {
-      "query": "frisco bowl",
+      "query": "gibbs lions",
       "approx_searches": "500+",
-      "published_at": "2026-12-06T20:00:00Z",
+      "published_at": "2026-12-06T20:40:00Z",
       "related_news_urls": [
-        "https://www.aseaofred.com/final-liberty-bowl-projection-roundup-on-selection-sunday/",
-        "https://libertyflames.com/news/2026/12/6/football-liberty-to-face-new-mexico-in-frisco-bowl-on-december-23",
-        "https://newsadvance.com/sports/college/football/liberty-university/article_e888ac38-ea45-43d9-ae38-031398e6a5a6.html"
+        "https://www.nfl.com/videos/jahmyr-gibbs-takes-a-short-pass-a-long-way-on-20-yard-reception",
+        "https://www.detroitlions.com/news/lions-at-falcons-how-to-watch-listen-and-follow-2026",
+        "https://www.nfl.com/videos/jahmyr-gibbs-19th-td-of-2026-season-boosts-lions-lead-to-13-2-in-atlanta"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZIG71nhr58Zp3n00gEkXy2I-Lbm7EIsGb5zF7L0Li9K-O5NDmkx271Spl1zg",
-      "image_credit": "A Sea of Red |",
-      "news": [
-        {
-          "url": "https://www.aseaofred.com/final-liberty-bowl-projection-roundup-on-selection-sunday/",
-          "title": "Final Liberty Bowl Projection Roundup on Selection Sunday",
-          "publisher": "A Sea of Red |",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZIG71nhr58Zp3n00gEkXy2I-Lbm7EIsGb5zF7L0Li9K-O5NDmkx271Spl1zg"
-        },
-        {
-          "url": "https://libertyflames.com/news/2026/12/6/football-liberty-to-face-new-mexico-in-frisco-bowl-on-december-23",
-          "title": "Liberty to Face New Mexico in Frisco Bowl on December 23",
-          "publisher": "libertyflames.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRa38W7Nd4Fd8q-c4uMH9QknoLfBiA8DYDkW11rOaI6woYYTyBb5vNxeaEZ1E"
-        },
-        {
-          "url": "https://newsadvance.com/sports/college/football/liberty-university/article_e888ac38-ea45-43d9-ae38-031398e6a5a6.html",
-          "title": "Liberty football selected to Frisco Bowl against CFP snub New Mexico",
-          "publisher": "Lynchburg News and Advance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOMNAFo_r6-xM0RTiB30GWSUPf5nUX4SCwKuVmm6LF8IhCVBTYHgwXTvuwNc8"
-        }
-      ]
-    },
-    {
-      "query": "armed forces bowl",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T20:00:00Z",
-      "related_news_urls": [
-        "https://goutsa.com/news/2026/12/06/utsa-to-face-air-force-in-lockheed-martin-armed-forces-bowl",
-        "https://gazette.com/2026/12/06/air-force-headed-back-to-the-armed-forces-bowl-will-face-aac-champ-utsa/",
-        "https://www.expressnews.com/sports/colleges/utsa/article/utsa-set-first-time-matchup-air-force-armed-22567583.php"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwRZKh__5dH9X5G-oKRB57fwsy2BAmilNh4U6jUtsXs2KKHbfKiO2q9RIpF0w",
-      "image_credit": "UTSA Athletics",
-      "news": [
-        {
-          "url": "https://goutsa.com/news/2026/12/06/utsa-to-face-air-force-in-lockheed-martin-armed-forces-bowl",
-          "title": "UTSA to face Air Force in Lockheed Martin Armed Forces Bowl",
-          "publisher": "UTSA Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwRZKh__5dH9X5G-oKRB57fwsy2BAmilNh4U6jUtsXs2KKHbfKiO2q9RIpF0w"
-        },
-        {
-          "url": "https://gazette.com/2026/12/06/air-force-headed-back-to-the-armed-forces-bowl-will-face-aac-champ-utsa/",
-          "title": "Air Force returning to the Armed Forces Bowl, will face AAC champ UTSA",
-          "publisher": "Colorado Springs Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQWqg411RFH0fhX-kvi1NQALH0Zrd7XfcJFwycsz5ffVr-owYpbGBG9QuBkuY"
-        },
-        {
-          "url": "https://www.expressnews.com/sports/colleges/utsa/article/utsa-set-first-time-matchup-air-force-armed-22567583.php",
-          "title": "UTSA set for first-time matchup against Air Force in Armed Forces Bowl",
-          "publisher": "San Antonio Express-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkfNtyvgVEnnB-M4KexfUHI_H4KAaedOS-0lEJi_J80EVtwJUSXpzOuyp3vc"
-        }
-      ]
-    },
-    {
-      "query": "illinois bowl game",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T20:00:00Z",
-      "related_news_urls": [
-        "https://www.thechampaignroom.com/illinois-fighting-illini-football-news/59423/final-big-ten-bowl-game-predictions-where-will-illinois-football-land-fighting-illini-ncaa-pinstripe-bowl",
-        "https://sports.yahoo.com/college-football/articles/illinois-football-2026-college-football-225830473.html",
-        "https://247sports.com/college/illinois/longformarticle/fighting-illini-football-position-grades-illini-inquirer-illinois-head-coach-bret-bielema-katin-houser-matthew-bailey-293675029/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzMp2ZpJ9CSR6d4SPdDfkg5QqPGbS5PtJopQpO_ExYh6_zRAfrXE5mhaYUviA",
-      "image_credit": "The Champaign Room",
-      "news": [
-        {
-          "url": "https://www.thechampaignroom.com/illinois-fighting-illini-football-news/59423/final-big-ten-bowl-game-predictions-where-will-illinois-football-land-fighting-illini-ncaa-pinstripe-bowl",
-          "title": "Final Big Ten Bowl Game Predictions: Where will Illinois football land?",
-          "publisher": "The Champaign Room",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzMp2ZpJ9CSR6d4SPdDfkg5QqPGbS5PtJopQpO_ExYh6_zRAfrXE5mhaYUviA"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/illinois-football-2026-college-football-225830473.html",
-          "title": "Illinois football’s 2026 college football resume & bowl game projection",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiNhXQPK_FZzeEiCvV1tOHOtJVRcdzE56LsRzqmXPvyPAo5NyIH65E0VtjMOg"
-        },
-        {
-          "url": "https://247sports.com/college/illinois/longformarticle/fighting-illini-football-position-grades-illini-inquirer-illinois-head-coach-bret-bielema-katin-houser-matthew-bailey-293675029/",
-          "title": "Illinois football: End-of-regular-season position grades for Illini",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVCw8JUZnQ7YrR_isCwz-JTrhcEKt5F0gF5YaU9BCzu_pSwjQW93gvnuk8xzo"
-        }
-      ]
-    },
-    {
-      "query": "zavion thomas",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-06T19:50:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/videos/quinshon-judkins-23-yard-burst-puts-browns-in-bengals-territory",
-        "https://www.panthers.com/video/coordinators-press-conference-week-13-vs-minnesota-vikings",
-        "https://www.nfl.com/videos/mccarthy-locates-wide-open-malachi-fields-for-18-yard-connection"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsU6jTd29ggZ8vYMQ9AdMuUS3ewGPhTDLsQOrrbwSvPHzCLSlfKkmSJme9_5s",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsYbBtH2oWrs6Ey3v4aWPeRgxQJxtPNAwR-MuJXKdHYi9xu2md1bCFqvNGj5o",
       "image_credit": "NFL.com",
       "news": [
         {
-          "url": "https://www.nfl.com/videos/quinshon-judkins-23-yard-burst-puts-browns-in-bengals-territory",
-          "title": "Cleveland Browns running back Quinshon Judkins' 23-yard burst puts Browns in Bengals' territory",
+          "url": "https://www.nfl.com/videos/jahmyr-gibbs-takes-a-short-pass-a-long-way-on-20-yard-reception",
+          "title": "Detroit Lions running back Jahmyr Gibbs takes a short pass a long way on 20-yard reception",
           "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsU6jTd29ggZ8vYMQ9AdMuUS3ewGPhTDLsQOrrbwSvPHzCLSlfKkmSJme9_5s"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsYbBtH2oWrs6Ey3v4aWPeRgxQJxtPNAwR-MuJXKdHYi9xu2md1bCFqvNGj5o"
         },
         {
-          "url": "https://www.panthers.com/video/coordinators-press-conference-week-13-vs-minnesota-vikings",
-          "title": "Coordinators Press Conference | Week 13 vs. Minnesota Vikings",
-          "publisher": "Carolina Panthers",
+          "url": "https://www.detroitlions.com/news/lions-at-falcons-how-to-watch-listen-and-follow-2026",
+          "title": "Lions at Falcons: How to watch, listen and follow",
+          "publisher": "Detroit Lions",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZAf5bCAQjSxt7XF_KvKXP9I1k4JrnHXWIkOupMLy8GsaMClnY1qKSwySD4Dk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0FtnmjVkCydxgYD_RVF-DlU0Ra6SRRw2wPycLRjy3_1g3a7ScFexy1-Ra76A"
         },
         {
-          "url": "https://www.nfl.com/videos/mccarthy-locates-wide-open-malachi-fields-for-18-yard-connection",
-          "title": "New York Giants quarterback J.J. McCarthy locates wide-open wide receiver Malachi Fields for 18-yard connection",
+          "url": "https://www.nfl.com/videos/jahmyr-gibbs-19th-td-of-2026-season-boosts-lions-lead-to-13-2-in-atlanta",
+          "title": "Jahmyr Gibbs' 19th TD of 2026 season boosts Lions' lead to 13-2 in Atlanta",
           "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL2D_PgzFlTOAJBkjiwrBtc9KgP4RuCq39lCAAylVQ30X0yTKNUlsrR-y8Rz0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyzaxPiCpqG5o-LzF7GTO__zfgDWXbBEyv4xsFpDK_d3i331l0v64VqvhAQhM"
         }
       ]
     },
     {
-      "query": "xavier restrepo",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T19:50:00Z",
+      "query": "how old is tiger woods",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-06T20:40:00Z",
       "related_news_urls": [
-        "https://www.tennesseetitans.com/news/quick-hits-on-the-titans-from-friday-of-commanders-week-x9586",
-        "https://www.espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/dike-shoulder-to-have-season-ending-surgery"
+        "https://www.pgatour.com/article/news/latest/2026/12/05/tiger-woods-round-3-recap-hero-world-challenge-albany-golf-course-the-bahamas",
+        "https://sports.yahoo.com/golf/article/i-still-have-a-fastball-tiger-woods-return-to-golf-remains-very-much-a-work-in-progress-193543573.html",
+        "https://www.espn.com/golf/story/_/id/50687277/tiger-improves-slightly-last-place-bahamas"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxgtOVZ5AfYwZXEMbG3fghU5Gqd8usyscd7TWlgy00dxzwN2hnrxZiKebXbM4",
-      "image_credit": "Tennessee Titans",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFqpsXJtrn1-Giqv70L2qVRDvlOsjOP4QYwKr32Qs26lHo6iAQYTWHGfsOXuo",
+      "image_credit": "PGA Tour",
       "news": [
         {
-          "url": "https://www.tennesseetitans.com/news/quick-hits-on-the-titans-from-friday-of-commanders-week-x9586",
-          "title": "Quick Hits on the Titans From Friday of Commanders Week",
-          "publisher": "Tennessee Titans",
+          "url": "https://www.pgatour.com/article/news/latest/2026/12/05/tiger-woods-round-3-recap-hero-world-challenge-albany-golf-course-the-bahamas",
+          "title": "Tiger Woods’ biggest struggle at the Hero World Challenge is a surprising one",
+          "publisher": "PGA Tour",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxgtOVZ5AfYwZXEMbG3fghU5Gqd8usyscd7TWlgy00dxzwN2hnrxZiKebXbM4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFqpsXJtrn1-Giqv70L2qVRDvlOsjOP4QYwKr32Qs26lHo6iAQYTWHGfsOXuo"
         },
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50685450/titans-wr-chimere-dike-season-shoulder-injury",
-          "title": "Titans shut down Chimere Dike, say WR to have shoulder surgery",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyLOQkYB9z498RkOKdZB2ZYKZWBmxy-z4ZqL4yLfrjE9oefI9JQBPBABIbk34"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/dike-shoulder-to-have-season-ending-surgery",
-          "title": "Dike (shoulder) to have season-ending surgery",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsIePKd-Iu1VUkZGJ4rhOwt7itPAMK0CIU9EvTA7u83G1rHMwN31I7jwJoEYs"
-        }
-      ]
-    },
-    {
-      "query": "birmingham bowl",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T19:50:00Z",
-      "related_news_urls": [
-        "https://www.thestate.com/sports/college/university-of-south-carolina/usc-football/article318380641.html",
-        "https://sports.yahoo.com/college-football/articles/south-carolina-football-play-birmingham-193838338.html",
-        "https://247sports.com/college/south-carolina/article/south-carolina-gamecocks-football-final-bowl-projections-2026-season-293988527/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBYUPVDfw4MYunBmi7ERMuaECGVVJxsoEMRsRrevD7fp9TpTLRpYPUi1PLrqM",
-      "image_credit": "The State",
-      "news": [
-        {
-          "url": "https://www.thestate.com/sports/college/university-of-south-carolina/usc-football/article318380641.html",
-          "title": "South Carolina locks in bowl destination. Here are the details",
-          "publisher": "The State",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBYUPVDfw4MYunBmi7ERMuaECGVVJxsoEMRsRrevD7fp9TpTLRpYPUi1PLrqM"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/south-carolina-football-play-birmingham-193838338.html",
-          "title": "South Carolina football to play in Birmingham Bowl: Schedule, date, TV info",
+          "url": "https://sports.yahoo.com/golf/article/i-still-have-a-fastball-tiger-woods-return-to-golf-remains-very-much-a-work-in-progress-193543573.html",
+          "title": "\"I still have a fastball\": Tiger Woods' return to golf remains very much a work in progress",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx9G1K5YGCAStvjMmNtTuB_nEJdo-OE608UWVnx9RI71D6ua8ZSyUsJ1BaDYE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3wBh2DrJE8YfHIwMuX4tQtVOe77z0spetQA4ph9uZAnCwqEPJqs1JrGk0Bxw"
         },
         {
-          "url": "https://247sports.com/college/south-carolina/article/south-carolina-gamecocks-football-final-bowl-projections-2026-season-293988527/",
-          "title": "Final bowl projections for South Carolina",
-          "publisher": "247Sports",
+          "url": "https://www.espn.com/golf/story/_/id/50687277/tiger-improves-slightly-last-place-bahamas",
+          "title": "Tiger Woods improves slightly with 3-over 75, still in last place in Bahamas",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsFof1a5JWc8TIjxHKyp7M0kUrQF34DUFcF9hWLVNCvCkgBqIFwfrp26_kXVc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9NpjTitunA_HHNXmSXrc_zL7kfz8jmT12HQfw2aKtp4D7ZVNWGnG2jX2bc5E"
+        }
+      ]
+    },
+    {
+      "query": "gibbs injury",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-06T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-carted-to-locker-room-with-ankle-injury",
+        "https://www.freep.com/story/sports/nfl/lions/2026/12/06/jahmyr-gibbs-injury-update-as-detroit-lions-rb-exits-in-4th-quarter/91579476007/",
+        "https://www.usatoday.com/story/sports/nfl/lions/2026/12/06/jahmyr-gibbs-injury-update-lions-rb-leg/93118433007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4luF5czCW1bTGm9XuCknKWAUvYpmxVnRs4oqjdESC8vSv0ofe8r3pIzN7Dbs",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-carted-to-locker-room-with-ankle-injury",
+          "title": "Jahmyr Gibbs carted to locker room with ankle injury",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4luF5czCW1bTGm9XuCknKWAUvYpmxVnRs4oqjdESC8vSv0ofe8r3pIzN7Dbs"
+        },
+        {
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/06/jahmyr-gibbs-injury-update-as-detroit-lions-rb-exits-in-4th-quarter/91579476007/",
+          "title": "Jahmyr Gibbs exits with injury vs Atlanta Falcons: What we know",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5PqHGZhix-cAYl1FiigqcN3urRNlAuENunViFjop5bEjRHt434ySdmIrL418"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/nfl/lions/2026/12/06/jahmyr-gibbs-injury-update-lions-rb-leg/93118433007/",
+          "title": "Jahmyr Gibbs injury update as Lions RB visits medical tent with leg issue",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0RQE4naUW8BoAqyt5r6w02bzdmuRgLLsfAtItNm45MvDmrO-8Ekq6uiFo0rA"
+        }
+      ]
+    },
+    {
+      "query": "jahmyr gibbs",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-06T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-can-be-the-first-player-ever-with-2-000-scrimmage-yards-through-12-games",
+        "https://thelistwire.usatoday.com/story/sports/2026/12/01/nfl-rushing-leaders-12-weeks/93028909007/",
+        "https://sg.news.yahoo.com/thing-gone-jamaal-williams-makes-060000937.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVr4RcC0MjqJtoe5e_4wtfrS5kgdnYC-LGgQgsnbkgKkYpPVaJv193wU6FOhM",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-can-be-the-first-player-ever-with-2-000-scrimmage-yards-through-12-games",
+          "title": "Jahmyr Gibbs can be the first player ever with 2,000 scrimmage yards through 12 games",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVr4RcC0MjqJtoe5e_4wtfrS5kgdnYC-LGgQgsnbkgKkYpPVaJv193wU6FOhM"
+        },
+        {
+          "url": "https://thelistwire.usatoday.com/story/sports/2026/12/01/nfl-rushing-leaders-12-weeks/93028909007/",
+          "title": "Jahmyr Gibbs builds lead in NFL rushing race",
+          "publisher": "List Wire",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrHJIoFlKqP0-T4tfAQyEqU0kOLuV9kNwN9MxSy3hjSblHUQN2OBfVKUMmELg"
+        },
+        {
+          "url": "https://sg.news.yahoo.com/thing-gone-jamaal-williams-makes-060000937.html",
+          "title": "‘That thing is gone’: Jamaal Williams makes his feelings clear on Jahmyr Gibbs potentially breaking his record",
+          "publisher": "Yahoo News Singapore",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb6_tVX3JF6vxi57pHrWWaV9Nexo4UO6fHYUYcZJhIVzlWg6qEy73z53biRUM"
+        }
+      ]
+    },
+    {
+      "query": "gibbs",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-06T20:30:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/jerry-jeudy-s-td-catch-exemplifies-terrific-field-awareness-during-scramble-drill",
+        "https://www.nfl.com/videos/bo-melton-s-high-point-td-snag-caps-off-packers-95-yard-drive",
+        "https://www.nfl.com/videos/rattler-s-scrambling-td-pass-to-devaughn-vele-trims-packers-lead-to-27-19"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRNLrq7G3gd15m61NZ6YgdNagMJcsZ4_dG6jcMKxY79F-IWSjxI_7NkuEYcsI",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/videos/jerry-jeudy-s-td-catch-exemplifies-terrific-field-awareness-during-scramble-drill",
+          "title": "Jerry Jeudy's TD catch exemplifies terrific field awareness during scramble drill",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRNLrq7G3gd15m61NZ6YgdNagMJcsZ4_dG6jcMKxY79F-IWSjxI_7NkuEYcsI"
+        },
+        {
+          "url": "https://www.nfl.com/videos/bo-melton-s-high-point-td-snag-caps-off-packers-95-yard-drive",
+          "title": "Bo Melton's high-point TD snag caps off Packers' 95-yard drive",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCKlteKbvo2q3demEbXCAtT7S1rtIep21QcZIlY2vgRe9MEz9TagyEiNLZv_s"
+        },
+        {
+          "url": "https://www.nfl.com/videos/rattler-s-scrambling-td-pass-to-devaughn-vele-trims-packers-lead-to-27-19",
+          "title": "Rattler's scrambling TD pass to Devaughn Vele trims Packers' lead to 27-19",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCKlteKbvo2q3demEbXCAtT7S1rtIep21QcZIlY2vgRe9MEz9TagyEiNLZv_s"
+        }
+      ]
+    },
+    {
+      "query": "macaulay culkin",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T20:30:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/macaulay-culkin-tears-thanking-home-235038245.html",
+        "https://abcnews.com/GMA/News/emma-watson-honors-director-chris-columbus-walk-fame/story?id=138660629"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp2blWzIUf2VgQEQGLdw-fAlC3xS3XZU5Gu2ENjImzcZDPZ7TGbXDQX5IjTvk",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/",
+          "title": "Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp2blWzIUf2VgQEQGLdw-fAlC3xS3XZU5Gu2ENjImzcZDPZ7TGbXDQX5IjTvk"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/macaulay-culkin-tears-thanking-home-235038245.html",
+          "title": "Macaulay Culkin tears up thanking “Home Alone” director for treating him with ‘respect’ as a kid: ‘I know how rare it is’",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxghRrU_0ny4cFGDtPvlT90uGrtCBPCvT1yjX4zc7wKdC3eLz2WJpe21z3uK8"
+        },
+        {
+          "url": "https://abcnews.com/GMA/News/emma-watson-honors-director-chris-columbus-walk-fame/story?id=138660629",
+          "title": "Emma Watson honors director Chris Columbus at Walk of Fame ceremony",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-2v_pg4C3BOwZf1VTttE_PeXi1aio7M-pBJ8_MLmOcLHZW_1xpkEcAY-NlRA"
+        }
+      ]
+    },
+    {
+      "query": "cj west",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T20:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/nfl-announces-punishment-49ers-player-004539058.html",
+        "https://www.fieldgulls.com/seattle-seahawks-news/181540/nfl-fines-2-seahawks-for-somehow-uncalled-personal-foul-penalties-loss-49ers",
+        "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/cj-west-fine-kyle-juszczyk-nick-emmanwori/1985786/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUK6HdrSlYN-5WLggqOP5sbvH2i3DwzPktZ2x9JJsrcmzYoy59pmLffQjK0dQ",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-announces-punishment-49ers-player-004539058.html",
+          "title": "NFL Announces Punishment for 49ers Player After Beating Seahawks",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUK6HdrSlYN-5WLggqOP5sbvH2i3DwzPktZ2x9JJsrcmzYoy59pmLffQjK0dQ"
+        },
+        {
+          "url": "https://www.fieldgulls.com/seattle-seahawks-news/181540/nfl-fines-2-seahawks-for-somehow-uncalled-personal-foul-penalties-loss-49ers",
+          "title": "NFL fines 2 Seahawks for (somehow) uncalled personal foul penalties in loss to 49ers",
+          "publisher": "Field Gulls",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmuDbWuCt-lBcGU4z9Vt66M0VN8NOgU0LJOWOKj6ouSh2grC5OQQ7sWRHT-lc"
+        },
+        {
+          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/cj-west-fine-kyle-juszczyk-nick-emmanwori/1985786/",
+          "title": "NFL fines CJ West for late hit, two Seahawks players for uncalled penalties",
+          "publisher": "NBC Sports Bay Area & California",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfB5M6wZF4OLQNX1M3xUtBzerXSx_lyrH_fa3EvPNGZv2XlC7MKF1oP67fN1c"
+        }
+      ]
+    },
+    {
+      "query": "jordan davis",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T20:30:00Z",
+      "related_news_urls": [
+        "https://www.inquirer.com/sports/eagles-howie-roseman-aj-brown-jordan-davis-20261203.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw2hOujRorIFQnggsAcOnaJDT5lgvlm1C1z9oURJf0yWKllAbRRIe6XD0X0iA",
+      "image_credit": "Inquirer.com",
+      "news": [
+        {
+          "url": "https://www.inquirer.com/sports/eagles-howie-roseman-aj-brown-jordan-davis-20261203.html",
+          "title": "First Carson Wentz, then A.J. Brown, now Jordan Davis: Howie Roseman wins big again | Opinion",
+          "publisher": "Inquirer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw2hOujRorIFQnggsAcOnaJDT5lgvlm1C1z9oURJf0yWKllAbRRIe6XD0X0iA"
+        }
+      ]
+    },
+    {
+      "query": "jerry jeudy",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T20:20:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/browns-injury-jerry-jeudy-playing-175724341.html",
+        "https://www.usatoday.com/videos/sports/pro/browns/2026/12/06/jerry-jeudy-akron-childrens-hospital-browns-bengals-game/93115404007/",
+        "https://www.fantasypros.com/nfl/news/624162/jerry-jeudy-hip-listed-limited-wednesday.php"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThAsxSqZf0q1f2AB8Fpbd_WnX4p8jqjz9sq-5FyZLhW0DSL2_jjeBpKgTcLlg",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/browns-injury-jerry-jeudy-playing-175724341.html",
+          "title": "Browns injury update: Is Jerry Jeudy playing in Week 13?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThAsxSqZf0q1f2AB8Fpbd_WnX4p8jqjz9sq-5FyZLhW0DSL2_jjeBpKgTcLlg"
+        },
+        {
+          "url": "https://www.usatoday.com/videos/sports/pro/browns/2026/12/06/jerry-jeudy-akron-childrens-hospital-browns-bengals-game/93115404007/",
+          "title": "Jerry Jeudy reps Akron Children's Hospital gear before Bengals game",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbPP127XMhl7gr_12vob9BhgGtgGsGxbHO_DfYuoR17hDQdirY08QDhD_C27I"
+        },
+        {
+          "url": "https://www.fantasypros.com/nfl/news/624162/jerry-jeudy-hip-listed-limited-wednesday.php",
+          "title": "Jerry Jeudy (hip) listed as limited Wednesday",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOkndVrIPuyvkkt1HtxHCXBU3_XyARjmUkih6fM7Dcq40j1b7x-WJyaPqxVwM"
         }
       ]
     }
