@@ -3,17 +3,227 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T14:01:09.383145Z",
+  "checked_at": "2026-12-06T14:30:35.877119Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "schalke vs dortmund",
+      "query": "troyes vs ol",
       "approx_searches": "500+",
+      "published_at": "2026-12-06T14:00:00Z",
+      "related_news_urls": [
+        "https://www.lequipe.fr/Football/Actualites/L-attaquant-alejandro-gomes-rodriguez-titulaire-pour-la-premiere-fois-avec-l-ol-a-troyes/1748833",
+        "https://www.sport.fr/football/ol-le-nouveau-nuno-mendes-offert-a-lyon-1505230.shtm",
+        "https://www.dazn.com/fr-FR/news/football/estac-olympique-lyonnais-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-match-de-ligue-1-mcdonalds/6rm9ws1k81qa1polspuxirdd0"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXaqfqj5BqXZwhBSvFn_5-q1RoSwm228haymEkClBGcooJTIMnFm26NrIusns",
+      "image_credit": "L'Équipe",
+      "news": [
+        {
+          "url": "https://www.lequipe.fr/Football/Actualites/L-attaquant-alejandro-gomes-rodriguez-titulaire-pour-la-premiere-fois-avec-l-ol-a-troyes/1748833",
+          "title": "L'attaquant Alejandro Gomes Rodriguez titulaire pour la première fois avec l'OL à Troyes",
+          "publisher": "L'Équipe",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXaqfqj5BqXZwhBSvFn_5-q1RoSwm228haymEkClBGcooJTIMnFm26NrIusns"
+        },
+        {
+          "url": "https://www.sport.fr/football/ol-le-nouveau-nuno-mendes-offert-a-lyon-1505230.shtm",
+          "title": "OL – Le nouveau Nuno Mendes offert à Lyon",
+          "publisher": "Sport.fr",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXNmm1-6gaNiNwhkyz0askHIB3Jhnnnh16r7THrLP8X-V36kVsgTKsmHJ1ijM"
+        },
+        {
+          "url": "https://www.dazn.com/fr-FR/news/football/estac-olympique-lyonnais-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-match-de-ligue-1-mcdonalds/6rm9ws1k81qa1polspuxirdd0",
+          "title": "ESTAC - Olympique lyonnais : à quelle heure et sur quelle chaîne TV voir le match de Ligue 1 McDonald's",
+          "publisher": "DAZN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwRyBd-bfaGlDkPNyD7N0IqkrjYHYAoEdiu8vtrAdSbRaFlUoxdqNdKm6tZkE"
+        }
+      ]
+    },
+    {
+      "query": "what time do the eagles play today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T14:00:00Z",
+      "related_news_urls": [
+        "https://www.azcardinals.com/news/trey-mcbride-feeling-100-and-friday-before-the-eagles",
+        "https://www.cbssports.com/betting/news/eagles-vs-cardinals-odds-picks-prediction-spread-nfl-week-13-betting-preview-best-bets/",
+        "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-cardinals-matchups-to-watch-in-week-13/771652/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3ejF4guo1FWuoVqJBpRZvX4S3a2HuoNrzbMliwBis8eGKjGoczhW1j1wfawQ",
+      "image_credit": "Arizona Cardinals",
+      "news": [
+        {
+          "url": "https://www.azcardinals.com/news/trey-mcbride-feeling-100-and-friday-before-the-eagles",
+          "title": "Trey McBride Feeling 100, And Friday Before The Eagles",
+          "publisher": "Arizona Cardinals",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3ejF4guo1FWuoVqJBpRZvX4S3a2HuoNrzbMliwBis8eGKjGoczhW1j1wfawQ"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/eagles-vs-cardinals-odds-picks-prediction-spread-nfl-week-13-betting-preview-best-bets/",
+          "title": "Eagles vs. Cardinals odds, picks, prediction, spread: NFL Week 13 betting preview, best bets",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr9jhEj65UQdGn8ud-wSqi10CkdxNMaZkHknKHgtfl-5TDymRaxHx90uHr7aE"
+        },
+        {
+          "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-cardinals-matchups-to-watch-in-week-13/771652/",
+          "title": "Eagles-Cardinals matchups to watch in Week 13",
+          "publisher": "NBC Sports Philadelphia",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBYLnC73JsHHdKXVPGbdHu2Mw8F9MwXq2Gi-j4q8PGR3CSFpp1gk6u_eTzcaI"
+        }
+      ]
+    },
+    {
+      "query": "arsenal vs tottenham",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T14:00:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+        "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league",
+        "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_KUcGBDyXXojli-P1xYHbYYnuLScjiSHNgRbR8wBSx76jWJRQAmr8YsV1j9g",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/football/live/2026/dec/06/north-london-derby-awaits-and-sunderland-v-newcastle-buildup-matchday-live",
+          "title": "North London derby awaits and Newcastle v Sunderland buildup – matchday live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_KUcGBDyXXojli-P1xYHbYYnuLScjiSHNgRbR8wBSx76jWJRQAmr8YsV1j9g"
+        },
+        {
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league",
+          "title": "Tottenham Hotspur vs Arsenal – Premier League",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu7ojzlkS7adDhy8ol2Qrw7QxJq1xK9Ij5eY8P00vSXOWMW-HrrNw-xZp94no"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal",
+          "title": "Tottenham's Antonín Kinsky on Arsenal: 'I don't care if they are champions'",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1W7BrF5ccg0eXFhaGInuS3ILEH4qCzBaTlzHjKssSX5USs_nhq_u2UTYJF64"
+        }
+      ]
+    },
+    {
+      "query": "caitlin clark",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T13:50:00Z",
+      "related_news_urls": [
+        "https://bleacherreport.com/articles/25541094-caitlin-clark-angel-reese-contract-endorsement-breakdowns-amid-sporticos-top-paid-athletes-list",
+        "https://sports.yahoo.com/wnba/articles/caitlin-clark-just-seventh-highest-114029240.html",
+        "https://www.sportico.com/personalities/athletes/2026/caitlin-clark-salary-wnba-sponsors-earnings-1234959965/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb-lRFx9Zlkvfo7rEhu1kcjBjoAkpzLbZ-pPceqcxTCcP2QXTwEcLMvuDbEY0",
+      "image_credit": "Bleacher Report",
+      "news": [
+        {
+          "url": "https://bleacherreport.com/articles/25541094-caitlin-clark-angel-reese-contract-endorsement-breakdowns-amid-sporticos-top-paid-athletes-list",
+          "title": "Caitlin Clark, Angel Reese Contract & Endorsement Breakdowns Amid Sportico's Top-Paid Athletes List",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb-lRFx9Zlkvfo7rEhu1kcjBjoAkpzLbZ-pPceqcxTCcP2QXTwEcLMvuDbEY0"
+        },
+        {
+          "url": "https://sports.yahoo.com/wnba/articles/caitlin-clark-just-seventh-highest-114029240.html",
+          "title": "Caitlin Clark is just the seventh highest-paid female athlete",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHvRMVsjYnUNJJsLJ3yjS20VU5EfnPrLEg8mDkWdKUikc8yeCrPL20Tz0LayA"
+        },
+        {
+          "url": "https://www.sportico.com/personalities/athletes/2026/caitlin-clark-salary-wnba-sponsors-earnings-1234959965/",
+          "title": "Where Caitlin Clark’s $19.6 Million in 2026 Earnings Came From",
+          "publisher": "Sportico.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwfUjg2AUSK1LzGE-21fSOrWFHNoaeMJ1VzL9Xtsikslg47Q3HULwBI1Cq5So"
+        }
+      ]
+    },
+    {
+      "query": "cheryl hines",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T13:50:00Z",
+      "related_news_urls": [
+        "https://www.ms.now/news/maha-action-inc-tax-filings-rfk-jr",
+        "https://www.the-independent.com/news/world/americas/us-politics/maha-spending-rfk-dinners-vaccines-b3094715.html",
+        "https://newrepublic.com/post/218414/rfk-jr-wife-cheryl-hines-maha-action"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5Z6gN0LWB3b-P03qGUZjgXuATwnyaSEWYkuTfXbdJAZn8h57ZHJ90YgdE0DA",
+      "image_credit": "MS NOW",
+      "news": [
+        {
+          "url": "https://www.ms.now/news/maha-action-inc-tax-filings-rfk-jr",
+          "title": "Cheryl Hines, a Substack, private parties with RFK Jr.: How MAHA’s nonprofit spent millions",
+          "publisher": "MS NOW",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5Z6gN0LWB3b-P03qGUZjgXuATwnyaSEWYkuTfXbdJAZn8h57ZHJ90YgdE0DA"
+        },
+        {
+          "url": "https://www.the-independent.com/news/world/americas/us-politics/maha-spending-rfk-dinners-vaccines-b3094715.html",
+          "title": "How MAHA is spending its millions from anti-vax dinners to RFK Jr access: report",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2OMjDJzcgwV8iyiLOBUtZDxFeea4n_AnNJ0LYMvZZHHOb3oGjuBPTy8wLGEc"
+        },
+        {
+          "url": "https://newrepublic.com/post/218414/rfk-jr-wife-cheryl-hines-maha-action",
+          "title": "RFK Jr.’s Wife Cheryl Hines Makes Bank From MAHA Action",
+          "publisher": "The New Republic",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz6GxVgndyVJCjX2axIMMtt4NAaZQrnLNk8m2D8oB2fBCVCJMJSxzet6eu3AE"
+        }
+      ]
+    },
+    {
+      "query": "yankees",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T13:50:00Z",
+      "related_news_urls": [
+        "https://www.si.com/mlb/yankees/onsi/biggest-mistakes-yankees-rivals-made-so-far-this-offseason-01m9108ahm83",
+        "https://sports.yahoo.com/mlb/articles/ranking-yankees-offseason-failures-small-193647023.html",
+        "https://www.mlbtraderumors.com/2026/12/yankees-have-shown-interest-in-casey-schmitt.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAmyc2r9pGPHfWwOo91Nz0eTmKa5_ywVzYG7Oj2TMCBijIIocJtoH6pqhjjmc",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/mlb/yankees/onsi/biggest-mistakes-yankees-rivals-made-so-far-this-offseason-01m9108ahm83",
+          "title": "Biggest Mistakes Yankees' Rivals Made So Far This Offseason",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAmyc2r9pGPHfWwOo91Nz0eTmKa5_ywVzYG7Oj2TMCBijIIocJtoH6pqhjjmc"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/articles/ranking-yankees-offseason-failures-small-193647023.html",
+          "title": "Ranking all the Yankees offseason failures that small-market fans will love",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEp9mBCW1fVNSCfNKXhrTJUJXh1lMVMgK2jVT7_VaaICktPaKk7qQWoBq8rAM"
+        },
+        {
+          "url": "https://www.mlbtraderumors.com/2026/12/yankees-have-shown-interest-in-casey-schmitt.html",
+          "title": "Yankees Have Shown Interest In Casey Schmitt",
+          "publisher": "MLB Trade Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTla_Oxids4ns1GnSmicl4OqfvAhrXtb_6DO84S6kRKNyHut73XtnI_aTKDjwI"
+        }
+      ]
+    },
+    {
+      "query": "schalke vs dortmund",
+      "approx_searches": "1000+",
       "published_at": "2026-12-06T13:40:00Z",
       "related_news_urls": [
         "https://www.bild.de/sport/fussball/schalke-ultras-marschieren-vor-dem-derby-gegen-bvb-beim-training-auf-6b14182e957a99ce123edd6a",
-        "https://www.kicker.ch/ein-brisanter-seitenwechsel-und-immer-wieder-lehmann-sieben-besondere-revierderbys-1277195/artikel",
-        "https://ran.joyn.de/sports/fussball/bundesliga/borussia-dortmund-starspieler-fehlt-wohl-im-revierderby-news-und-geruechte-im-ticker-85783"
+        "https://www.dazn.com/de-AT/news/fussball/dazn-angebot-zum-revierderby-s04-vs-bvb-geld-sparen-mit-dem-2-jahres-abo/1o6mzt5y97eu51c7fl6d6c0pa8",
+        "https://www.tipico.de/wett-tipps/sportwetten-news/fc-schalke-04-vs-borussia-dortmund-die-offiziellen-aufstellungen-sind-da"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRve2xbFN5lbIKphIcE0c8kstjCeTfDyYrL8ocsV91-zgc5e_I_RY-hsMfqKTY",
       "image_credit": "BILD",
@@ -26,18 +236,88 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRve2xbFN5lbIKphIcE0c8kstjCeTfDyYrL8ocsV91-zgc5e_I_RY-hsMfqKTY"
         },
         {
-          "url": "https://www.kicker.ch/ein-brisanter-seitenwechsel-und-immer-wieder-lehmann-sieben-besondere-revierderbys-1277195/artikel",
-          "title": "(k+) Ein brisanter Seitenwechsel und immer wieder Lehmann: Sieben besondere Revierderbys",
-          "publisher": "https://www.kicker.ch/",
+          "url": "https://www.dazn.com/de-AT/news/fussball/dazn-angebot-zum-revierderby-s04-vs-bvb-geld-sparen-mit-dem-2-jahres-abo/1o6mzt5y97eu51c7fl6d6c0pa8",
+          "title": "DAZN-Angebot zum Revierderby (S04 vs. BVB): Geld sparen mit dem 2-Jahres-Abo",
+          "publisher": "DAZN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRdZ4CZddoLBLDYlM-zw7lPrs7J-DRWjJyPUDUSclshQQX13DmDQSH67PZRnY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQLjxYlTTgvAniu5voMyIzPkDOHPEPRiLV7upmDY7cvUZt8JSmSeO3AgOAgSM"
         },
         {
-          "url": "https://ran.joyn.de/sports/fussball/bundesliga/borussia-dortmund-starspieler-fehlt-wohl-im-revierderby-news-und-geruechte-im-ticker-85783",
-          "title": "BVB-Schock! Starspieler fehlt wohl im Revierderby",
-          "publisher": "Joyn",
+          "url": "https://www.tipico.de/wett-tipps/sportwetten-news/fc-schalke-04-vs-borussia-dortmund-die-offiziellen-aufstellungen-sind-da",
+          "title": "FC Schalke 04 vs. Borussia Dortmund: Die offiziellen Aufstellungen sind da!",
+          "publisher": "Tipico",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDosW1aoELZF_VIUkOzK1m-baZRDAB_rdjQzPD9B6657ydNyklXHco4C1h3A"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk096cIKZtpIrQW3ta8Fa3vMllKzKJ_Z0H6a0ug8wJx4bKEbi0gGphW50dtbY"
+        }
+      ]
+    },
+    {
+      "query": "us mortgage rates housing freeze",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T13:40:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/money/personal-finance/2026/12/06/low-mortgage-rates-homeowners-stuck-housing-market/93084589007/",
+        "https://www.thestreet.com/real-estate/fidelity-low-mortgage-rate-homeowners-advantage",
+        "https://cwibc.co.id/en/low-mortgage-rates-homeowners-moving"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYykxP0pkIHaeN5aR2qmtWFxb6kuP8xhPHazrUC2k-1L29d-w_qVq2CVrA-gA",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/06/low-mortgage-rates-homeowners-stuck-housing-market/93084589007/",
+          "title": "They'll do anything to keep their 3% mortgage",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYykxP0pkIHaeN5aR2qmtWFxb6kuP8xhPHazrUC2k-1L29d-w_qVq2CVrA-gA"
+        },
+        {
+          "url": "https://www.thestreet.com/real-estate/fidelity-low-mortgage-rate-homeowners-advantage",
+          "title": "Fidelity flags an overlooked advantage for millions of homeowners",
+          "publisher": "TheStreet",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4xPTXohCQbjIq8x1jRXszh8EmO2MaJfH3lv49DiHkvbF7TQ_Sae8_RFF95pY"
+        },
+        {
+          "url": "https://cwibc.co.id/en/low-mortgage-rates-homeowners-moving",
+          "title": "Low Mortgage Rates Keep Homeowners From Moving",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0RyZiDQaLcv0xjjDJ0zl4gcZw3ovQnSdTtlq3twMyxm30hJo6tJZ_FZHFA9g"
+        }
+      ]
+    },
+    {
+      "query": "lazio - atalanta",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T13:40:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/Calcio/Serie-A/Lazio/06-12-2026/lazio-atalanta-live-risultato-e-gol-in-diretta-serie-a.shtml",
+        "https://www.dazn.com/it-IT/news/calcio/gattuso-lazio-multa-giocatori-derby-roma-intervista-atalanta/1e6qptv36vgwg1pg4ey7ccnyn0",
+        "https://www.bergamonews.it/2026/12/06/lazio-atalanta-le-formazioni-ufficiali-titolare-kristensen-ederson-ancora-fuori/942772/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnskn07fPVrX4hHkjADYBrcMm3WF8g-AA9UwrMNixKPDF_JIlN0mmWf3KaffU",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/06-12-2026/lazio-atalanta-live-risultato-e-gol-in-diretta-serie-a.shtml",
+          "title": "LIVE Alle 15.00 Lazio-Atalanta, le ufficiali: Gattuso con Isaksen-Noslin-Zaccagni. Sarri sceglie Pasalic",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnskn07fPVrX4hHkjADYBrcMm3WF8g-AA9UwrMNixKPDF_JIlN0mmWf3KaffU"
+        },
+        {
+          "url": "https://www.dazn.com/it-IT/news/calcio/gattuso-lazio-multa-giocatori-derby-roma-intervista-atalanta/1e6qptv36vgwg1pg4ey7ccnyn0",
+          "title": "Gattuso e la multa di 3mila euro ai giocatori della Lazio",
+          "publisher": "DAZN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS4BFO7KAbtZSfL1R0z_gAkL1s__WYDySvJPKaags8oV-VU8j6sr3ZpLrhTQ8"
+        },
+        {
+          "url": "https://www.bergamonews.it/2026/12/06/lazio-atalanta-le-formazioni-ufficiali-titolare-kristensen-ederson-ancora-fuori/942772/",
+          "title": "Lazio-Atalanta, le formazioni ufficiali: titolare Kristensen, Ederson ancora fuori",
+          "publisher": "BergamoNews",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSA2Ac1UW2Xg8FMPSVZS7U3O58zO0JR8XZ1MekradUW7XF0aJ3KujOBbcjN9qA"
         }
       ]
     },
@@ -73,270 +353,6 @@
           "publisher": "El Diario NY",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHuHXDPVBrkvcSWei7f18wiXmOdF-1jt0Qle2XETNMo6NJKxegtgmlhLaV4SI"
-        }
-      ]
-    },
-    {
-      "query": "lazio - atalanta",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T13:40:00Z",
-      "related_news_urls": [
-        "https://www.gazzetta.it/Calcio/Serie-A/Lazio/05-12-2026/gattuso-in-conferenza-prima-di-lazio-atalanta-le-parole.shtml",
-        "https://www.ecodibergamo.it/live/sport/detail/lazio_atalanta_3105_12/",
-        "https://www.corrieredellosport.it/news/scommesse/2026/12/06-153060956/lazio-atalanta_da_quattro_gol_newcastle_e_marsiglia_completano_la_terzina_da_8_17"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZHgEMqduLSJMWTQuo-vP95wgQpHytL3TFcU6Mvn9fyu1ZpxSCUDmcxDPbnXU",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/05-12-2026/gattuso-in-conferenza-prima-di-lazio-atalanta-le-parole.shtml",
-          "title": "Gattuso: \"Sarri? All'inizio ho fatto tanti copia-e-incolla da lui, poi sono maturato e ho cercato altro...\"",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZHgEMqduLSJMWTQuo-vP95wgQpHytL3TFcU6Mvn9fyu1ZpxSCUDmcxDPbnXU"
-        },
-        {
-          "url": "https://www.ecodibergamo.it/live/sport/detail/lazio_atalanta_3105_12/",
-          "title": "In campo alle 15 - Segui la diretta qui",
-          "publisher": "L'Eco di Bergamo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQw8mp3U_mQh9blL6BPoLbpYhaoT8So457ZqLaSzqrecVo85vywa-7wgkbx4MU"
-        },
-        {
-          "url": "https://www.corrieredellosport.it/news/scommesse/2026/12/06-153060956/lazio-atalanta_da_quattro_gol_newcastle_e_marsiglia_completano_la_terzina_da_8_17",
-          "title": "Lazio-Atalanta da quattro gol, Newcastle e Marsiglia completano la terzina da 8,17",
-          "publisher": "Corriere dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqHlKB7aYntHLY21q69fK5CQooqw0wax8shWp1fo9aQD_HOfDJLFIz5uadhiM"
-        }
-      ]
-    },
-    {
-      "query": "cbs news sunday morning cbs news sunday morning",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T13:40:00Z",
-      "related_news_urls": [
-        "https://www.paramountpressexpress.com/cbs-news-and-stations/shows/cbs-news-sunday-morning/releases/?view=113669-cbs-sunday-morning-listings-for-dec-6-2026-900-1030-am-et",
-        "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
-        "https://www.imdb.com/news/ni66139460/?ref_=nmnw_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv4nSmIGlGvPn1tJV8Gw8nXERnqNuRjudZ14Fr1j4Jjg6uzZNUyDwQr7p3aYo",
-      "image_credit": "Paramount Press Express",
-      "news": [
-        {
-          "url": "https://www.paramountpressexpress.com/cbs-news-and-stations/shows/cbs-news-sunday-morning/releases/?view=113669-cbs-sunday-morning-listings-for-dec-6-2026-900-1030-am-et",
-          "title": "“CBS SUNDAY MORNING” LISTINGS FOR DEC. 6, 2026 (9:00-10:30 AM, ET)",
-          "publisher": "Paramount Press Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv4nSmIGlGvPn1tJV8Gw8nXERnqNuRjudZ14Fr1j4Jjg6uzZNUyDwQr7p3aYo"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-6-2026/",
-          "title": "This week on \"Sunday Morning\" (Dec. 6)",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQi8ADNdyRNj5_anp13UaGZ2qDXjND8aCN93eqOOoeP-Nsts2f8XD18AnfYER4"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66139460/?ref_=nmnw_art_perm",
-          "title": "CBS Sunday Morning Sunday, December 6: Ella Langley, Julianne Moore",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDecAGRJZGWdn1ZaEc-S-JPLoLmXT2eKqOhO4FiSLGsp50pNrzvvPOBoioIIk"
-        }
-      ]
-    },
-    {
-      "query": "ryan cornelius",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T13:40:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-        "https://www.bbc.com/news/articles/c6x208vg39yvo",
-        "https://apnews.com/article/britain-uae-businessmen-prison-cornelius-ae893a4e8ac4e4e5c42ec3eca4016b28"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsJs9-lhivWqD_YeLsb9Q5febig9f_WeU5dMsMi3azRLhiNnt7lRanOxXN6jU",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-          "title": "British businessman released after 18 years’ imprisonment in Dubai",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsJs9-lhivWqD_YeLsb9Q5febig9f_WeU5dMsMi3azRLhiNnt7lRanOxXN6jU"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/c6x208vg39yvo",
-          "title": "UK businessmen Ryan Cornelius and Charles Ridley freed after 18 year in Dubai prison",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIgPfUskvDb92-Uidc7MUMIhPBPQZFDykGYdBNuKOQrDV3gCsMcFgOYb10cXQ"
-        },
-        {
-          "url": "https://apnews.com/article/britain-uae-businessmen-prison-cornelius-ae893a4e8ac4e4e5c42ec3eca4016b28",
-          "title": "2 British men detained in the UAE for 18 years released and returned home",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb-6ayn6zC0qoq0ZtUxbIXm30MdiroYPFZk4IEyKtLuRY6blPOXoj3VM7nLaE"
-        }
-      ]
-    },
-    {
-      "query": "lazio vs atalanta",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T13:30:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/ckjwjynnlx83t",
-        "https://www.squawka.com/en/news/previews/lazio-vs-atalanta-predictions-sunday-06-12-2026/",
-        "https://thelaziali.com/2026/12/05/five-key-battles-in-lazio-vs-atalanta-african-powerhouses-collide/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/ckjwjynnlx83t",
-          "title": "Lazio vs Atalanta: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.squawka.com/en/news/previews/lazio-vs-atalanta-predictions-sunday-06-12-2026/",
-          "title": "Lazio vs Atalanta predictions for Sunday (2pm KO): Leaders Lazio to see off Atalanta",
-          "publisher": "Squawka",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnlp4YoR02x8ZJsbAKm0Fo_RPeF1Nirt-fkP0rj0Q045densYtpms08-vO5T0"
-        },
-        {
-          "url": "https://thelaziali.com/2026/12/05/five-key-battles-in-lazio-vs-atalanta-african-powerhouses-collide/",
-          "title": "Five Key Battles in Lazio vs Atalanta: African Powerhouses Collide",
-          "publisher": "The Laziali",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ0OE-Qu4CGKH2L0QRqIw8gSaU6chmMLKYLWf_Cf1N8O-u-n2AvRwyPW8MNsk"
-        }
-      ]
-    },
-    {
-      "query": "is christian watson playing this week",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T13:30:00Z",
-      "related_news_urls": [
-        "https://www.packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report",
-        "https://sports.yahoo.com/nfl/articles/josh-jacobs-playing-today-packers-132711892.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/purdy-rejoins-the-49ers-no-longer-questionable"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM9SFgpq271AqUuIecAFWxxo9WV54p8YQiH-GfTf2t5PxQ84rAIAIUAPf4vkM",
-      "image_credit": "Green Bay Packers – packers.com",
-      "news": [
-        {
-          "url": "https://www.packers.com/news/packers-list-10-players-questionable-vs-saints-week-13-injury-report",
-          "title": "Packers list 10 players questionable vs. Saints | Week 13 Injury Report",
-          "publisher": "Green Bay Packers – packers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM9SFgpq271AqUuIecAFWxxo9WV54p8YQiH-GfTf2t5PxQ84rAIAIUAPf4vkM"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/josh-jacobs-playing-today-packers-132711892.html",
-          "title": "Is Josh Jacobs playing today for Packers?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa00q2zLp8iHjQ6I80LzisNS3GEio3J2qgUsctm4PIhUR9i1FaqUgL8397lQo"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/purdy-rejoins-the-49ers-no-longer-questionable",
-          "title": "Purdy rejoins the 49ers, no longer questionable",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHS82HKlS2qbdasxdwvm3MC1ugkVD02GiJyi5g9ODf6E9DmNa4gAVzrPTIISw"
-        }
-      ]
-    },
-    {
-      "query": "snl jensen huang skit",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T13:30:00Z",
-      "related_news_urls": [
-        "https://www.imdb.com/news/ni66111922/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4sv_5a2NC-2Ma01tmpJVn3aFY7RRPZ8CaP9IgUXZzpb3pyY0X3TIrxZjJPS0",
-      "image_credit": "IMDb",
-      "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66111922/",
-          "title": "‘SNL’ Cold Open: Jensen Huang, Tech CEOs Get a Crash Course in Female Spies",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4sv_5a2NC-2Ma01tmpJVn3aFY7RRPZ8CaP9IgUXZzpb3pyY0X3TIrxZjJPS0"
-        }
-      ]
-    },
-    {
-      "query": "nancy pelosi",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T13:30:00Z",
-      "related_news_urls": [
-        "https://www.baltimoresun.com/2026/12/04/pelosi-farewell-speech-baltimore/",
-        "https://www.reutersconnect.com/item/us-rep-pelosi-walks-in-the-rayburn-house-office-building-on-capitol-hill-in-washington-dc/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjlaT0EyVUNSNQ",
-        "https://blog.outtakeonline.com/2026/12/speaker-emerita-nancy-pelosi-honored.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5C9NpwWW2XJAXUfxKZBCdUOPlpYHqSLY21NtCh_CcBEsgWCgkQs5mFhoX10s",
-      "image_credit": "Baltimore Sun",
-      "news": [
-        {
-          "url": "https://www.baltimoresun.com/2026/12/04/pelosi-farewell-speech-baltimore/",
-          "title": "Nancy Pelosi, Baltimore’s own, to deliver farewell speech in Congress",
-          "publisher": "Baltimore Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5C9NpwWW2XJAXUfxKZBCdUOPlpYHqSLY21NtCh_CcBEsgWCgkQs5mFhoX10s"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/us-rep-pelosi-walks-in-the-rayburn-house-office-building-on-capitol-hill-in-washington-dc/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjlaT0EyVUNSNQ",
-          "title": "Licensable picture: US Rep. Pelosi walks in the Rayburn House Office Building on Capitol Hill in Washington, DC",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYtY0-QoiMfR4m4i6KYA3kgwWkB4CG7f4Mh6lYEwkWxQ9FfccR52ouIZvPU8A"
-        },
-        {
-          "url": "https://blog.outtakeonline.com/2026/12/speaker-emerita-nancy-pelosi-honored.html",
-          "title": "Speaker Emerita Nancy Pelosi Honored",
-          "publisher": "OUTTAKE VOICES",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3NXRZPEwz_T6ygKBJQoOAMfE4zwT9Y3HV55Myw9w2JGq8FoIg8UX9BNNmd6s"
-        }
-      ]
-    },
-    {
-      "query": "beşiktaş vs samsunspor",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T13:20:00Z",
-      "related_news_urls": [
-        "https://www.haberturk.com/spor/besiktas-samsunspor-maci-canli-anlatim-bjk-samsun-super-lig-maci-kac-kac-mac-skoru-ve-onemli-3932683",
-        "https://www.ntvspor.net/futbol/vincenzo-italianodan-galatasaray-derbisine-gore-ilk-11de-3-degisiklik-434293",
-        "https://spor.haber7.com/besiktas/haber/3682708-dusan-vlahovic-atmadan-duramiyor"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKG7F6ejhWcP6O10IW-pYq5e_uDgSXJZd18hbZajf3L-j2xtN3lY13ec36vxs",
-      "image_credit": "Habertürk",
-      "news": [
-        {
-          "url": "https://www.haberturk.com/spor/besiktas-samsunspor-maci-canli-anlatim-bjk-samsun-super-lig-maci-kac-kac-mac-skoru-ve-onemli-3932683",
-          "title": "Beşiktaş - Samsunspor maçı canlı anlatım: BJK Samsun Süper Lig maçı kaç kaç, maç skoru ve önemli pozisyonlar",
-          "publisher": "Habertürk",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKG7F6ejhWcP6O10IW-pYq5e_uDgSXJZd18hbZajf3L-j2xtN3lY13ec36vxs"
-        },
-        {
-          "url": "https://www.ntvspor.net/futbol/vincenzo-italianodan-galatasaray-derbisine-gore-ilk-11de-3-degisiklik-434293",
-          "title": "Vincenzo Italiano'dan Galatasaray derbisine göre ilk 11'de 3 değişiklik",
-          "publisher": "NTVSpor",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxImeiEl9BlSiqhmcrKQpoprpmvp4YaTMWbjoLvrKP-Hkt-u6TpEb_NG0WOaE"
-        },
-        {
-          "url": "https://spor.haber7.com/besiktas/haber/3682708-dusan-vlahovic-atmadan-duramiyor",
-          "title": "Dusan Vlahovic atmadan duramıyor!",
-          "publisher": "Haber 7",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLFxAELkdKW8m4IYOBKMkYu-I47zPKONk2kWVEz-RsXpd-Hcna8cIsLfTmHwc"
         }
       ]
     }
