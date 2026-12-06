@@ -3,41 +3,181 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T12:01:08.797201Z",
+  "checked_at": "2026-12-06T12:32:14.095928Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "national weather service",
-      "approx_searches": "200000+",
-      "published_at": "2026-12-06T11:40:00Z",
+      "query": "f1 race today",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T12:10:00Z",
       "related_news_urls": [
-        "https://www.actionnews5.com/2026/12/04/first-alert-rain-exits-friday-severe-threat-returns-sunday/",
-        "https://whnt.com/weather/impact-days-in-effect-for-friday-and-sunday/",
-        "https://www.wvtm13.com/article/alabama-weather-forecast-severe-storms-tornadoes/74614394"
+        "https://www.formula1.com/en/latest/article/mclaren-share-latest-on-how-lambiase-will-fit-into-team-structure-as-they-dismiss-fake-news.2ENxXYpByrRQWNg8UTDSqr",
+        "https://www.espn.com/f1/story/_/id/50675225/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-grand-prix",
+        "https://www.autoracing1.com/pl/512013/formula-1-news-brown-confirms-mclaren-deal-with-red-bull-for-lambiase-switch/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR80Jxg8ibTvXTJmbgZmTIS1wFEZQvDAaaTsxZxMZ6Rh_MYdSjMdR1Oz_r1MoU",
-      "image_credit": "Action News 5",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFiVZujBk2oRDd4zDYm5pwFaIm87WKE7SUNLZWnWCa9lu1A01ZVid4B0yxBto",
+      "image_credit": "Formula 1",
       "news": [
         {
-          "url": "https://www.actionnews5.com/2026/12/04/first-alert-rain-exits-friday-severe-threat-returns-sunday/",
-          "title": "Sunday is a First Alert Weather Day",
-          "publisher": "Action News 5",
+          "url": "https://www.formula1.com/en/latest/article/mclaren-share-latest-on-how-lambiase-will-fit-into-team-structure-as-they-dismiss-fake-news.2ENxXYpByrRQWNg8UTDSqr",
+          "title": "McLaren share latest on how Lambiase will fit into team structure as they dismiss ‘fake news’",
+          "publisher": "Formula 1",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR80Jxg8ibTvXTJmbgZmTIS1wFEZQvDAaaTsxZxMZ6Rh_MYdSjMdR1Oz_r1MoU"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFiVZujBk2oRDd4zDYm5pwFaIm87WKE7SUNLZWnWCa9lu1A01ZVid4B0yxBto"
         },
         {
-          "url": "https://whnt.com/weather/impact-days-in-effect-for-friday-and-sunday/",
-          "title": "Impact Day in effect for Sunday as severe storms appear likely",
-          "publisher": "WHNT.com",
+          "url": "https://www.espn.com/f1/story/_/id/50675225/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-grand-prix",
+          "title": "Max Verstappen and Gianpiero Lambiase: F1 says farewell to one of its iconic driver-engineer duos",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsqzBLgmUr5sgiwn5lXrfo8KjCmv5iF539-eYKkadXxWvkZSTEsrpE3REcAVU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHOXc5k4yscZ8N46feFGNR64CvQQDurBZpvJuPGtw4vtxkIWoQYmsJ114w53M"
         },
         {
-          "url": "https://www.wvtm13.com/article/alabama-weather-forecast-severe-storms-tornadoes/74614394",
-          "title": "Severe storms Sunday with tornadoes and damaging winds",
-          "publisher": "WVTM",
+          "url": "https://www.autoracing1.com/pl/512013/formula-1-news-brown-confirms-mclaren-deal-with-red-bull-for-lambiase-switch/",
+          "title": "Formula 1 News: Brown confirms McLaren deal with Red Bull for Lambiase switch",
+          "publisher": "AutoRacing1.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJIBRbsoYdTjockO-EGw9FbNVzyCl59BJHkNvjgpInyJPQdecfk9lku1S9J-o"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzzGaHvW7Rvmw6dd2OSOfsdYA8kHX7bqczWnORjdOtaQqhMygaupdxc7Nvki0"
+        }
+      ]
+    },
+    {
+      "query": "powerball drawing dec 5 2026",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T12:00:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/news/lottery/2026/12/05/powerball-numbers-saturday-december-5-2026-results/92882149007/",
+        "https://www.usatoday.com/story/money/lottery/2026/12/05/powerball-winning-numbers-december-5/93050627007/",
+        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-76-million-jackpot-wednesday-december-2-ohio-lottery-winners/95-2a80493e-6c3d-481e-870a-cd24923b17aa"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqPPpabSxlTtMMR_P8BjtPOdlK2mZsN7e3qrJXyWTGa9YbVf3nYBmYKh2t7Q",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/news/lottery/2026/12/05/powerball-numbers-saturday-december-5-2026-results/92882149007/",
+          "title": "Powerball winning numbers, results for Saturday, Dec. 5, 2026",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqPPpabSxlTtMMR_P8BjtPOdlK2mZsN7e3qrJXyWTGa9YbVf3nYBmYKh2t7Q"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/lottery/2026/12/05/powerball-winning-numbers-december-5/93050627007/",
+          "title": "Powerball winning numbers for Saturday's $95M jackpot",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMhHsSoZ36s49u1G-Oja7xZR6xS4_-CqmTg5CKoQ8Th_SiN7zELUNdQ5VZWeE"
+        },
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-76-million-jackpot-wednesday-december-2-ohio-lottery-winners/95-2a80493e-6c3d-481e-870a-cd24923b17aa",
+          "title": "Winning Powerball numbers for the $76 million jackpot on Dec. 2, 2026: See all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGLdUDv5gexZeDImgkfZ5cVrr2RtRIVkcgtgig82UUe3AvHEYFpEum03kzwfI"
+        }
+      ]
+    },
+    {
+      "query": "погода",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T11:50:00Z",
+      "related_news_urls": [
+        "https://www.bfm.ru/news/626067",
+        "https://ura.news/news/1053150107",
+        "https://www.oka.fm/new/read/social/Meteozavisimym-stoit-prigotovit-lekarstva-v-eti-dni/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQoP-IMoJeMhEqjhi4CevM2ZAS7hgRCYgKN0kUfFgwiiRKrYCAvjCa9ow47OY",
+      "image_credit": "BFM.ru",
+      "news": [
+        {
+          "url": "https://www.bfm.ru/news/626067",
+          "title": "До середины следующей недели в Московском регионе ожидается потепление до нуля градусов",
+          "publisher": "BFM.ru",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQoP-IMoJeMhEqjhi4CevM2ZAS7hgRCYgKN0kUfFgwiiRKrYCAvjCa9ow47OY"
+        },
+        {
+          "url": "https://ura.news/news/1053150107",
+          "title": "Российскому региону пообещали оттепель в декабре",
+          "publisher": "URA.RU",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeW0xZTZh_7e8GMCwn44YDis6plewgk5Q4vvpGS3tgg0UwjN8cq3bza33N3bM"
+        },
+        {
+          "url": "https://www.oka.fm/new/read/social/Meteozavisimym-stoit-prigotovit-lekarstva-v-eti-dni/",
+          "title": "Метеозависимым стоит приготовить лекарства — в эти дни ожидаются скачки давления",
+          "publisher": "OKA.FM",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrcZX3cPpZvyxFHdDSE5OH-V8jWdXmT-L47DGnPdz02MaLWPchfpu89m8OsgU"
+        }
+      ]
+    },
+    {
+      "query": "lauren boebert",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T11:50:00Z",
+      "related_news_urls": [
+        "https://sg.news.yahoo.com/dem-loser-says-she-teaming-220417862.html",
+        "https://newrepublic.com/post/218677/haley-stevens-claims-twitch-stream-lauren-boebert",
+        "https://www.washingtonexaminer.com/news/entertainment/4824241/goated-podcast-haley-stevens-lauren-boebert-twitch-show/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQY1vVPj0ToLwk1p6uTAxcNWM6KtJ5WE68nSvwHpMz34ts3BXL5S5bsGP10ug",
+      "image_credit": "Yahoo News Singapore",
+      "news": [
+        {
+          "url": "https://sg.news.yahoo.com/dem-loser-says-she-teaming-220417862.html",
+          "title": "Dem Loser Says She’s Teaming Up With MAGA Loser",
+          "publisher": "Yahoo News Singapore",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQY1vVPj0ToLwk1p6uTAxcNWM6KtJ5WE68nSvwHpMz34ts3BXL5S5bsGP10ug"
+        },
+        {
+          "url": "https://newrepublic.com/post/218677/haley-stevens-claims-twitch-stream-lauren-boebert",
+          "title": "Haley Stevens Claims She’s Starting Twitch Stream With Lauren Boebert",
+          "publisher": "The New Republic",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKFkBWFZznxoEaIZ5auXk9GsGpTyjcjoGGUCCrbaqZe1CVuv8R0Yc9SMG5_-A"
+        },
+        {
+          "url": "https://www.washingtonexaminer.com/news/entertainment/4824241/goated-podcast-haley-stevens-lauren-boebert-twitch-show/",
+          "title": "A GOATed podcast? Haley Stevens and Lauren Boebert announce supposed Twitch show",
+          "publisher": "Washington Examiner",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBxXTPXqL0q6wj4cKwpKnfKbh0vpidLsInm8z1t5_HE-hSC34SrMDYRtp7rLM"
+        }
+      ]
+    },
+    {
+      "query": "robbie avila",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T11:40:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/tcu/article/avila-edmonds-leads-frogs-to-record-setting-win-over-notre-dame-76-73-293956655/",
+        "https://fightingirish.com/news/2026/12/04/11-saturday-showdown-with-tcu",
+        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401919051"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4g4xIiU137fb6quQnyvp1v2TnbmUUZ7SH8SEpfoc83tUqZW5nu0phb5o2Wv0",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/tcu/article/avila-edmonds-leads-frogs-to-record-setting-win-over-notre-dame-76-73-293956655/",
+          "title": "Avila, Edmonds Leads Frogs to Record-Setting Win Over Notre Dame, 76-73",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4g4xIiU137fb6quQnyvp1v2TnbmUUZ7SH8SEpfoc83tUqZW5nu0phb5o2Wv0"
+        },
+        {
+          "url": "https://fightingirish.com/news/2026/12/04/11-saturday-showdown-with-tcu",
+          "title": "11. Saturday Showdown With TCU",
+          "publisher": "Notre Dame Fighting Irish",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkIb6mxMp4D1bicAqjSBH-zJ0s175nlmrcwj-J64AgNxzPl6UCjxuJtSih7CI"
+        },
+        {
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401919051",
+          "title": "TCU 76-73 Notre Dame (Dec 5, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_e_AVAtkXq5hvLHfHYAmODdJ9A54Ibo5kQTPzhGeQ5yEwcauHqc3wX1s8HA"
         }
       ]
     },
@@ -112,43 +252,43 @@
       ]
     },
     {
-      "query": "ny lottery",
-      "approx_searches": "200+",
+      "query": "ella langley new haircut style",
+      "approx_searches": "5000+",
       "published_at": "2026-12-06T11:30:00Z",
       "related_news_urls": [
-        "https://www.lohud.com/story/news/local/2026/12/04/new-york-lottery-results-friday-december-4-2026/93098194007/",
-        "https://www.usatoday.com/story/money/lottery/2026/12/01/mega-millions-jackpot-december-1/93036316007/",
-        "https://www.syracuse.com/news/2026/12/mega-millions-ticket-worth-2m-sold-in-new-york-for-fridays-drawing.html"
+        "https://www.eonline.com/news/1438635/ella-langley-debuts-long-bob-hair-transformation",
+        "https://www.usatoday.com/story/entertainment/style/2026/12/05/ella-langley-new-haircut-photo-reactions/93099399007/",
+        "https://www.instyle.com/ella-langley-ditches-signature-mermaid-hair-shortest-look-12341715"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZRqg5O4VF3fL_KyQjcg1BJRshqGi3ItQyK7m6DPpwW6oAnEPJWWH153L6dg",
-      "image_credit": "The Journal News | lohud.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTs1GEdOuUNcNtlo0B4dPHGSgpH9TyIF0VkQCa4V-t4B6EbgsYtGysTSOutLGY",
+      "image_credit": "E! News",
       "news": [
         {
-          "url": "https://www.lohud.com/story/news/local/2026/12/04/new-york-lottery-results-friday-december-4-2026/93098194007/",
-          "title": "NY Lottery Win 4, Take 5, Numbers winning numbers for Friday, Dec. 4",
-          "publisher": "The Journal News | lohud.com",
+          "url": "https://www.eonline.com/news/1438635/ella-langley-debuts-long-bob-hair-transformation",
+          "title": "Ella Langley’s Bob Hair Transformation Will Have You Loving Life Again",
+          "publisher": "E! News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZRqg5O4VF3fL_KyQjcg1BJRshqGi3ItQyK7m6DPpwW6oAnEPJWWH153L6dg"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTs1GEdOuUNcNtlo0B4dPHGSgpH9TyIF0VkQCa4V-t4B6EbgsYtGysTSOutLGY"
         },
         {
-          "url": "https://www.usatoday.com/story/money/lottery/2026/12/01/mega-millions-jackpot-december-1/93036316007/",
-          "title": "Mega Millions numbers are in for $700 million jackpot",
+          "url": "https://www.usatoday.com/story/entertainment/style/2026/12/05/ella-langley-new-haircut-photo-reactions/93099399007/",
+          "title": "Ella Langley reveals dramatic new haircut – and it's giving '00s Ashlee Simpson",
           "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzm5-cm7G5eRvvm_Ch4kKFesgEKVfKHHf9tD_-thM1P63Or4HmPl7fUYxlH5U"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnDwrGKSBM0KdmCWTZBH1jcR7r8kmvanN2nNBwHMACCFkI3Cs5rZh-E02NAYs"
         },
         {
-          "url": "https://www.syracuse.com/news/2026/12/mega-millions-ticket-worth-2m-sold-in-new-york-for-fridays-drawing.html",
-          "title": "Mega Millions ticket worth $2M sold in New York for Friday’s drawing",
-          "publisher": "Syracuse.com",
+          "url": "https://www.instyle.com/ella-langley-ditches-signature-mermaid-hair-shortest-look-12341715",
+          "title": "Ella Langley Ditches Her Signature Mermaid Hair for Her Shortest Look Yet",
+          "publisher": "InStyle",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9vGoROG5c7xVDqUPqpZH_4EjxyvuMY1d3YoborN9vaSjKkBQKBIOxjCr_LiM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1aqq_UX8JoP_5X1IhKKuRqyR8Q_rqDvm1YgMycaXyD_YhZYXUg2UoieCrPWw"
         }
       ]
     },
     {
       "query": "chicago cubs",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-06T11:30:00Z",
       "related_news_urls": [
         "https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html",
@@ -182,177 +322,37 @@
       ]
     },
     {
-      "query": "covid symptoms 2026",
-      "approx_searches": "100+",
+      "query": "ny lottery",
+      "approx_searches": "200+",
       "published_at": "2026-12-06T11:30:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/02/health/covid-19-variant-perijove",
-        "https://www.washingtonpost.com/health/2026/12/04/new-coronavirus-variant-gaining-ground-us-canada/",
-        "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know/"
+        "https://suaragarut.id/en/new-york-lottery-draw-results",
+        "https://www.lohud.com/story/news/local/2026/12/04/new-york-lottery-results-friday-december-4-2026/93098194007/",
+        "https://cwibc.co.id/en/new-york-draw-results-saturday"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8DM5dzwdMh3MkXr_Biz1hY2MIn9ltF1EuxITAUyLcLfPNFrD8wOg-RxFd0jk",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4qZMxXDvEeqV-SsVGRIgkGylLLPBId-0TOfK1Ez3JptKhpOTd0iIkXYboNTk",
+      "image_credit": "SuaraGarut.ID",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/02/health/covid-19-variant-perijove",
-          "title": "A new Covid-19 variant is driving up cases in the US. Here’s what to know",
-          "publisher": "CNN",
+          "url": "https://suaragarut.id/en/new-york-lottery-draw-results",
+          "title": "New York Lottery Publishes December 5 Draw Results",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8DM5dzwdMh3MkXr_Biz1hY2MIn9ltF1EuxITAUyLcLfPNFrD8wOg-RxFd0jk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4qZMxXDvEeqV-SsVGRIgkGylLLPBId-0TOfK1Ez3JptKhpOTd0iIkXYboNTk"
         },
         {
-          "url": "https://www.washingtonpost.com/health/2026/12/04/new-coronavirus-variant-gaining-ground-us-canada/",
-          "title": "New coronavirus variant gaining ground in U.S. and Canada",
-          "publisher": "The Washington Post",
+          "url": "https://www.lohud.com/story/news/local/2026/12/04/new-york-lottery-results-friday-december-4-2026/93098194007/",
+          "title": "NY Lottery Win 4, Take 5, Numbers winning numbers for Friday, Dec. 4",
+          "publisher": "The Journal News | lohud.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_ZrwaOud5Vf5GeGyAPf3r3k8_ijCbOhLySddIq2lJiuaq1GaOIDKnkVOKtEc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZRqg5O4VF3fL_KyQjcg1BJRshqGi3ItQyK7m6DPpwW6oAnEPJWWH153L6dg"
         },
         {
-          "url": "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know/",
-          "title": "New COVID-19 variant Perijove is spreading in US: What to know",
-          "publisher": "The Hill",
+          "url": "https://cwibc.co.id/en/new-york-draw-results-saturday",
+          "title": "New York Lottery Releases Saturday Draw Results",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSwWTs5BYB-zsbp5BdjC8pAsW8X3KecE9hv8EW0S_mMrXUTx_rnb4muoFK17E"
-        }
-      ]
-    },
-    {
-      "query": "genoa vs torino",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T11:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c94gn488jmm4t",
-        "https://www.tufutbolero.com/en/news/de-rossi-doubts-messias-as-penalty-taker-backs-puczka-4299ad",
-        "https://sportsbook.fanduel.com/soccer/italian-serie-a/genoa-v-torino-36352764"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c94gn488jmm4t",
-          "title": "Genoa vs Torino: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/de-rossi-doubts-messias-as-penalty-taker-backs-puczka-4299ad",
-          "title": "De Rossi doubts Messias as penalty taker, backs Puczka",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEdyhGmeG7e6p5bITOLmYzkYLKZ4nB_n-nwd1yfrg6TruP8kfO2YQJZixVpIg"
-        },
-        {
-          "url": "https://sportsbook.fanduel.com/soccer/italian-serie-a/genoa-v-torino-36352764",
-          "title": "Genoa v Torino Odds",
-          "publisher": "FanDuel Sportsbook",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmoNqDF8139oVSYVAtyMWVV-YiKuRo2xWL83avnwkbNOHWPPRT8OoRymoA--M"
-        }
-      ]
-    },
-    {
-      "query": "atlanta weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T11:20:00Z",
-      "related_news_urls": [
-        "https://www.wsbtv.com/news/local/severe-weather-risk-across-north-georgia-this-weekend/SSIM56WZJFEU5ORW4TYZOTGHBU/",
-        "https://www.fox5atlanta.com/news/timeline-heres-when-sunday-storms-intensify-flood-risk",
-        "https://www.ajc.com/news/2026/12/traffic-marta-weather-busy-atlanta-sports-weekend/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXINat7Q85PmjC0VcR9w_eYIV9TQhBsGcGacc4MbdodjaTIDvvvWOk7wh2zgM",
-      "image_credit": "WSB-TV",
-      "news": [
-        {
-          "url": "https://www.wsbtv.com/news/local/severe-weather-risk-across-north-georgia-this-weekend/SSIM56WZJFEU5ORW4TYZOTGHBU/",
-          "title": "Significant severe weather threat Sunday with risk for damaging wind gusts, tornadoes",
-          "publisher": "WSB-TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXINat7Q85PmjC0VcR9w_eYIV9TQhBsGcGacc4MbdodjaTIDvvvWOk7wh2zgM"
-        },
-        {
-          "url": "https://www.fox5atlanta.com/news/timeline-heres-when-sunday-storms-intensify-flood-risk",
-          "title": "Timeline: Here's when Sunday storms intensify, flood risk",
-          "publisher": "FOX 5 Atlanta",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS41K1F32XoR0fd_aZMwNOcBeInfVKU6Ythg8VaDTrke9GO4Yv1Vi0Y_YfvLzM"
-        },
-        {
-          "url": "https://www.ajc.com/news/2026/12/traffic-marta-weather-busy-atlanta-sports-weekend/",
-          "title": "What to know about MARTA, weather, security for Atlanta’s busy sports weekend",
-          "publisher": "The Atlanta Journal-Constitution",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2wxOoqEWbgDWEQ-WAasPwSnM-nknOkyDF9Qzwcw_pi_QNnVU5kWHtZq5deAY"
-        }
-      ]
-    },
-    {
-      "query": "today's weather",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T11:20:00Z",
-      "related_news_urls": [
-        "https://rocktownnow.com/news/218812-todays-weather-increasing-clouds-today-wind-and-heavy-rain-tonight/",
-        "https://rocktownnow.com/news/218812-your-weekend-forecast-mild-with-sun-today-and-clouds-sunday/",
-        "https://rocktownnow.com/news/218812-auto-draft-29/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Jwwea3-LjzgguN8oPfjsPsJjhXnEbgByLC_GqFe1-axb3RfFm0ZSv35lJVg",
-      "image_credit": "Rocktown Now",
-      "news": [
-        {
-          "url": "https://rocktownnow.com/news/218812-todays-weather-increasing-clouds-today-wind-and-heavy-rain-tonight/",
-          "title": "Today’s Weather: Increasing clouds today, wind and heavy rain tonight",
-          "publisher": "Rocktown Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Jwwea3-LjzgguN8oPfjsPsJjhXnEbgByLC_GqFe1-axb3RfFm0ZSv35lJVg"
-        },
-        {
-          "url": "https://rocktownnow.com/news/218812-your-weekend-forecast-mild-with-sun-today-and-clouds-sunday/",
-          "title": "Your weekend forecast: Increasing clouds, heavy rain possible Sunday night",
-          "publisher": "Rocktown Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaGpc6xokLAFwkfhWW2UtabTNT3ZrXMVW4R1yUdhCa2M58yAUVxkOBFEbBiiA"
-        },
-        {
-          "url": "https://rocktownnow.com/news/218812-auto-draft-29/",
-          "title": "Your Friday forecast: Clouds and a little rain",
-          "publisher": "Rocktown Now",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQV5prcbUGwyqbDyy9bjjNFHdBXpuMmL6Px_WSJfQDPHxtxjZtcAlhgitkM8NU"
-        }
-      ]
-    },
-    {
-      "query": "aoc",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T11:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/politics/article/2028-election-whos-lining-up-to-run-for-president--and-how-do-they-rank-in-the-polls-182009878.html",
-        "https://www.latimes.com/politics/story/2026-12-05/after-midterms-progressive-democrats-have-high-hopes-for-2028",
-        "https://www.usatoday.com/story/news/politics/2026/12/02/potential-presidential-front-runners-lead-new-primary-poll/93055872007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKglwXiGVJlS3F1k39fqcjSyAbVL2viU9Ar-WwmdIH7dPtZHs98QXJs1YtqPw",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/politics/article/2028-election-whos-lining-up-to-run-for-president--and-how-do-they-rank-in-the-polls-182009878.html",
-          "title": "2028 election: Who's lining up to run for president — and how do they rank in the polls?",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKglwXiGVJlS3F1k39fqcjSyAbVL2viU9Ar-WwmdIH7dPtZHs98QXJs1YtqPw"
-        },
-        {
-          "url": "https://www.latimes.com/politics/story/2026-12-05/after-midterms-progressive-democrats-have-high-hopes-for-2028",
-          "title": "After midterms, progressive Democrats have high hopes for 2028",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqJ9VK-yz06b4w5jB739FuO3LIAK0h4bLmx9w8mj9wFewxYMXTQXY6pcJSZyE"
-        },
-        {
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/02/potential-presidential-front-runners-lead-new-primary-poll/93055872007/",
-          "title": "Potential 2028 presidential front-runners lead in new primary poll",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMDVXsbzCwEjI9EdzYB_GAI2NGUIpFKJhGXPKqwk7AtPCDWgPaId70aYrk6Kk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDgtdiALPkL9TDaI54IKatFhOja8h03105aQ1hBWRrvI7lq1eZUo4-FPHwsqA"
         }
       ]
     }
