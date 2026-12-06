@@ -3,272 +3,61 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T18:01:11.100968Z",
+  "checked_at": "2026-12-06T18:30:37.096220Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "byu",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T17:40:00Z",
+      "query": "jayden daniels injury",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-06T18:10:00Z",
       "related_news_urls": [
-        "https://sports.ksl.com/ncaa/byu-football/college-football-playoff-prediction/579417",
-        "https://www.si.com/college/byu/football/projecting-byu-s-final-cfp-seed-after-championship-saturday",
-        "https://www.sltrib.com/sports/byu-cougars/2026/12/06/how-get-tickets-byus-first-college/"
+        "https://sports.yahoo.com/nfl/articles/why-jayden-daniels-contract-extension-170430644.html",
+        "https://athlonsports.com/nfl/jayden-daniels-commanders-extension-injury-history"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCHRzIMDAFznUW-48_zoQ2DoRzuZmvw6L2rhvfjCaZCyyc_oTd4b0V8hd_e5w",
-      "image_credit": "KSL Sports",
-      "news": [
-        {
-          "url": "https://sports.ksl.com/ncaa/byu-football/college-football-playoff-prediction/579417",
-          "title": "Where will BYU land? Final College Football Playoff prediction",
-          "publisher": "KSL Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCHRzIMDAFznUW-48_zoQ2DoRzuZmvw6L2rhvfjCaZCyyc_oTd4b0V8hd_e5w"
-        },
-        {
-          "url": "https://www.si.com/college/byu/football/projecting-byu-s-final-cfp-seed-after-championship-saturday",
-          "title": "Projecting BYU's Final CFP Seed After Championship Saturday",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSTcLWLfG8BWynICQKJW40Sqi0eNesuzl301_t9GfqcopYtzT0uo4VssIx1aI"
-        },
-        {
-          "url": "https://www.sltrib.com/sports/byu-cougars/2026/12/06/how-get-tickets-byus-first-college/",
-          "title": "BYU is hosting a College Football Playoff game. Here’s how to get tickets.",
-          "publisher": "The Salt Lake Tribune",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfm5_xjiuLndv52MpBzYnnASDQq6YOibR_2TPBJrKR8MzfF1imTdP0cMSAr3k"
-        }
-      ]
-    },
-    {
-      "query": "montez sweat",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T17:40:00Z",
-      "related_news_urls": [
-        "https://beargoggleson.com/6-long-term-montez-sweat-replacements-bears-could-pick-in-2027-nfl-draft",
-        "https://ca.sports.yahoo.com/news/top-players-being-selected-bears-233000170.html",
-        "https://www.si.com/nfl/bears/onsi/bears-5-round-2027-nfl-mock-draft-chicago-replaces-multiple-key-defenders"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0t_BCs6m8R99akOqhHRusUH-S0SAPXUpwLSzq2i-FfBgEDhcDgVNCzDJUSO4",
-      "image_credit": "Bear Goggles On",
-      "news": [
-        {
-          "url": "https://beargoggleson.com/6-long-term-montez-sweat-replacements-bears-could-pick-in-2027-nfl-draft",
-          "title": "6 long-term Montez Sweat replacements Bears could pick in 2027 NFL Draft",
-          "publisher": "Bear Goggles On",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0t_BCs6m8R99akOqhHRusUH-S0SAPXUpwLSzq2i-FfBgEDhcDgVNCzDJUSO4"
-        },
-        {
-          "url": "https://ca.sports.yahoo.com/news/top-players-being-selected-bears-233000170.html",
-          "title": "The Top Players Being Selected for Bears by Mock Drafts: Think D-Line",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsbzg_L1CQwFtz1SQhZlPYsSYg4mWr2XcYk18fdCmfOcAGSoEuWKGXRuQAu_0"
-        },
-        {
-          "url": "https://www.si.com/nfl/bears/onsi/bears-5-round-2027-nfl-mock-draft-chicago-replaces-multiple-key-defenders",
-          "title": "Bears 5-Round 2027 NFL Mock Draft: Chicago Replaces Multiple Key Defenders",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRGFiX7JiJxIcsrmVflvbepvy7foo_oXgcsJNBVh3Ff2IkA9k5EuN4bex7rXs"
-        }
-      ]
-    },
-    {
-      "query": "kirk herbstreit",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T17:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/espn-kirk-herbstreit-gets-roasted-025050979.html",
-        "https://www.newsbreak.com/total-pro-sports-313944020/5050844357140-kirk-herbstreit-gets-roasted-after-fans-instantly-notice-something-unusual-about-his-appearance-during-sec-championship-game-photo",
-        "https://www.themirror.com/sport/american-football/kirk-herbstreit-tan-trump-sec-2129666"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2WRhPFihYNrQS4XT3RIV17Br8c9hmfAaGsg0AKYThXAfjst57c4Vj7z63R88",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/espn-kirk-herbstreit-gets-roasted-025050979.html",
-          "title": "ESPN’s Kirk Herbstreit Gets Roasted Over Bizarre Appearance During SEC Championship Game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2WRhPFihYNrQS4XT3RIV17Br8c9hmfAaGsg0AKYThXAfjst57c4Vj7z63R88"
-        },
-        {
-          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5050844357140-kirk-herbstreit-gets-roasted-after-fans-instantly-notice-something-unusual-about-his-appearance-during-sec-championship-game-photo",
-          "title": "Kirk Herbstreit Gets Roasted After Fans Instantly Notice Something Unusual About His Appearance During SEC Championship Game [PHOTO]",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWLExIo6nBjNp2QYoZ46Yc5I2JjFXsxZceoZISsIV5HALTS6UXWlCxoxtk_Fs"
-        },
-        {
-          "url": "https://www.themirror.com/sport/american-football/kirk-herbstreit-tan-trump-sec-2129666",
-          "title": "Kirk Herbstreit mocked by ESPN viewers as new look compared to Donald Trump",
-          "publisher": "The Mirror US - News, Sports, Celebrities and Showbiz",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaNMnLc24gMhC1RSeYK_vq2_9sUFRwYRBXla1u_PuVlDXyciam2IGP0LLZ_Og"
-        }
-      ]
-    },
-    {
-      "query": "boise state",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T17:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50689784/boise-state-secures-pac-12-championship-likely-cfp-berth",
-        "https://247sports.com/college/boise-state/article/boise-state-spencer-danielson-pac-12-championship-293915649/",
-        "https://pac-12.com/news/2026/12/5/football-boise-state-claims-pac-12-crown-punctuates-cfp-case.aspx"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsDglLVkgVy95zRNxY73ysZjT-e7ejupHucMuNGZ4DntmjAXf5bGrhgB9WGOc",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyca4HiJ7cPC_41Z07WZBS0lDyi3m0GE-l3dPVLjkIvDaj8fLZEIny5AjP8EE",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50689784/boise-state-secures-pac-12-championship-likely-cfp-berth",
-          "title": "Boise State secures Pac-12 championship, eyes 'huge opportunity' in CFP",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsDglLVkgVy95zRNxY73ysZjT-e7ejupHucMuNGZ4DntmjAXf5bGrhgB9WGOc"
-        },
-        {
-          "url": "https://247sports.com/college/boise-state/article/boise-state-spencer-danielson-pac-12-championship-293915649/",
-          "title": "Spencer Danielson talks after a 28-17 win in the Pac-12 Championship Game",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcE9pRqKqxT_i0ORo72fCBb9S20HPwdM6fwvscEBRYDNOo50337KEiP8H3i7Q"
-        },
-        {
-          "url": "https://pac-12.com/news/2026/12/5/football-boise-state-claims-pac-12-crown-punctuates-cfp-case.aspx",
-          "title": "Boise State Claims Pac-12 Crown, Punctuates CFP Case",
-          "publisher": "Pac-12 Conference",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYbirrxF1ayTAL4iV75PpIXhBQ2dic_kQQDTtqClZ8SZrBd3NdST220g5rlW8"
-        }
-      ]
-    },
-    {
-      "query": "college football playoffs schedule",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-06T17:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/betting/article/college-football-championship-weekend-picks-odds-best-bets-for-texas-georgia-and-other-title-games-140206538.html",
-        "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-        "https://www.ncaa.com/news/football/article/2026-12-03/how-conference-championships-will-impact-college-football-playoff-rankings"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTs7za8GcDzWezfBrhTwgDpAclsgXvBMMXpT0zaZJC9fG1joXFppVj74jAPVaI",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/betting/article/college-football-championship-weekend-picks-odds-best-bets-for-texas-georgia-and-other-title-games-140206538.html",
-          "title": "College football championship weekend picks, odds: Best bets for Texas-Georgia and other title games",
+          "url": "https://sports.yahoo.com/nfl/articles/why-jayden-daniels-contract-extension-170430644.html",
+          "title": "Why a Jayden Daniels contract extension with Commanders might get complicated",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTs7za8GcDzWezfBrhTwgDpAclsgXvBMMXpT0zaZJC9fG1joXFppVj74jAPVaI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShWryCigS15_6P40djKAhYvr42zz4TiYZNnlS84eE5vEm6gzcGX0TjJ7PH1kE"
         },
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-          "title": "Connelly: Breaking down all 10 conference championship games",
-          "publisher": "ESPN",
+          "url": "https://athlonsports.com/nfl/jayden-daniels-commanders-extension-injury-history",
+          "title": "Jayden Daniels' Injury History Could Complicate Commanders' Extension Talks, ESPN Insider Says",
+          "publisher": "Athlon Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV6wIBXiCr--LqvsLDhRM84YE4e8LtOWG5hgJdTnCYfTWy7ZLwO7R6xX9jpW4"
-        },
-        {
-          "url": "https://www.ncaa.com/news/football/article/2026-12-03/how-conference-championships-will-impact-college-football-playoff-rankings",
-          "title": "How conference championships will impact the final College Football Playoff rankings",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFK9U-2Q6TVuYa93RSpes6F9azEJeC2G_0D-Z-_8WEq1GXOTyVXM7J7Yk21V0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmBsOvZ4tFSkNjsG9ydfM_sKkwzfCEn9pnJRHyze0rhyJ6MRuJ8yKZYntAXfo"
         }
       ]
     },
     {
-      "query": "auburn bowl game",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T17:40:00Z",
+      "query": "iowa football",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-06T18:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/auburn/article/auburn-tigers-football-bowl-game-projections-293960219/",
-        "https://www.al.com/auburnfootball/2026/12/final-auburn-bowl-projections-where-the-tigers-stand-on-selection-day.html",
-        "https://www.auburnobserver.com/p/auburn-football-bowl-projections-2026-byrum-brown-waiver-signing-day"
+        "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/06/tennessee-football-cfp-rankings-live-updates-playoff-bracket--live/92959696007/",
+        "https://247sports.com/college/iowa/article/iowa-football-makes-first-college-football-playoff-in-school-history-293953554/",
+        "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/12/06/iowa-hawkeyes-cfp-college-football-playoff-opponent-seeding-selection-sunday--live/93102002007/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg5BXZU2gPA2YShHKSUQmT-128VU-V2LpgtmzvtRbNX2gq6UVZaP1pVAR_p7M",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJz-lb1kKPqfDCTXF_UqQMEdBC_dTMS-FO05u8ZU7MidyqdaCVLtuSbsyBS0g",
+      "image_credit": "Knoxville News Sentinel",
       "news": [
         {
-          "url": "https://247sports.com/college/auburn/article/auburn-tigers-football-bowl-game-projections-293960219/",
-          "title": "Final Auburn bowl projections ahead of selection Sunday",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg5BXZU2gPA2YShHKSUQmT-128VU-V2LpgtmzvtRbNX2gq6UVZaP1pVAR_p7M"
-        },
-        {
-          "url": "https://www.al.com/auburnfootball/2026/12/final-auburn-bowl-projections-where-the-tigers-stand-on-selection-day.html",
-          "title": "Final Auburn bowl projections: Where the Tigers stand on selection day",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSthB0gYEzJ4ClJvIqI3y2MYDMsPKswpFD9slEEqekAlt-CIorFyNJjo26fwCs"
-        },
-        {
-          "url": "https://www.auburnobserver.com/p/auburn-football-bowl-projections-2026-byrum-brown-waiver-signing-day",
-          "title": "Mailbag: Where could Auburn football be headed this bowl season?",
-          "publisher": "The Auburn Observer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLNTZsj_jV484F6Be5lZKv-dLeREtV5EyYzqwGuHWgHZ1HggewqmWXncPr-54"
-        }
-      ]
-    },
-    {
-      "query": "iowa vs tennessee",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T17:30:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/iowa/article/tennessee-volunters-iowa-football-college-football-playoff-opponent-scouting-report-293994666/",
-        "https://www.usatoday.com/story/shopping/sports/tickets/2026/12/06/how-to-buy-tennessee-vs-iowa-college-football-playoff-tickets/93115122007/",
-        "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/05/tennessee-cfp-game-time-college-gameday-espn-neyland-stadium/93102604007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7n-AwZ8JMAXRxu_PngF3x8zrV6yAF-0Jv8rsHRisH6Dv_4EbqQ53J30DUTfs",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/iowa/article/tennessee-volunters-iowa-football-college-football-playoff-opponent-scouting-report-293994666/",
-          "title": "An Early Look At The Tennessee Volunteers - Iowa's First Round College Football Playoff Opponent",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7n-AwZ8JMAXRxu_PngF3x8zrV6yAF-0Jv8rsHRisH6Dv_4EbqQ53J30DUTfs"
-        },
-        {
-          "url": "https://www.usatoday.com/story/shopping/sports/tickets/2026/12/06/how-to-buy-tennessee-vs-iowa-college-football-playoff-tickets/93115122007/",
-          "title": "How to buy Tennessee vs Iowa first round CFP tickets",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqO0LRQXTChQTUpxdknsnk2BPV_LgTBGzrlBqb92oWaQAW-duAkzt1KesqRbM"
-        },
-        {
-          "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/05/tennessee-cfp-game-time-college-gameday-espn-neyland-stadium/93102604007/",
-          "title": "Explaining Tennessee CFP game time, 'College Gameday' selection by ESPN",
+          "url": "https://www.knoxnews.com/story/sports/college/university-of-tennessee/football/2026/12/06/tennessee-football-cfp-rankings-live-updates-playoff-bracket--live/92959696007/",
+          "title": "Tennessee vs Iowa in CFP game at Neyland Stadium. See full bracket",
           "publisher": "Knoxville News Sentinel",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2XDMxA0LcNcRVXrKd-F6iNrFTFnrxPqzuPFeLatC9yhfYBtlne3xGF7qErbg"
-        }
-      ]
-    },
-    {
-      "query": "iowa vs tennessee football",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T17:30:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/iowa/longformarticle/iowa-football-college-football-playoff-selection-sunday-kirk-ferentz-293986551/",
-        "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/12/06/iowa-hawkeyes-cfp-college-football-playoff-opponent-seeding-selection-sunday--live/93102002007/",
-        "https://www.nytimes.com/athletic/7826197/2026/12/01/college-football-rankings-bracket-prediction-alabama/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXZOYieXDH--e6SLanMalBxg6ITmaFzfmSN6mclYR2E8VtJvl7ICLRo11p63o",
-      "image_credit": "247Sports",
-      "news": [
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJz-lb1kKPqfDCTXF_UqQMEdBC_dTMS-FO05u8ZU7MidyqdaCVLtuSbsyBS0g"
+        },
         {
-          "url": "https://247sports.com/college/iowa/longformarticle/iowa-football-college-football-playoff-selection-sunday-kirk-ferentz-293986551/",
-          "title": "Where Iowa Football Is Projected To Land In The College Football Playoff Entering Selection Sunday",
+          "url": "https://247sports.com/college/iowa/article/iowa-football-makes-first-college-football-playoff-in-school-history-293953554/",
+          "title": "Iowa Football Makes First College Football Playoff In School History",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXZOYieXDH--e6SLanMalBxg6ITmaFzfmSN6mclYR2E8VtJvl7ICLRo11p63o"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0m-e8VPbZDzsIcqVsz4DFqBMzIr1yhFWtMmjVleLwsZXUsv7e1aIjhQnkwVA"
         },
         {
           "url": "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/12/06/iowa-hawkeyes-cfp-college-football-playoff-opponent-seeding-selection-sunday--live/93102002007/",
@@ -276,83 +65,270 @@
           "publisher": "Hawk Central",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhtuNbm2AgfdiRK0SYAoup4Yq0k89gXM283zHBuB58F_YZ55zHDM1e11SmWgc"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7826197/2026/12/01/college-football-rankings-bracket-prediction-alabama/",
-          "title": "College Football Playoff rankings: Iowa moves into bracket, with USC and Alabama out - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWl1o5Z31OvDvjG47d0nr4bzuX_2CsX1ZmqgeOjNUkA4Jn58g5hmwac4DelVk"
         }
       ]
     },
     {
-      "query": "notre dame football schedule",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T17:30:00Z",
+      "query": "andy dalton",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T18:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/notre-dame-play-next-updated-161129302.html",
-        "https://www.southbendtribune.com/story/sports/college/football/2026/12/06/final-cfp-2026-bracket-reveal-live-updates-notre-dame-full-field-set/93090917007/",
-        "https://www.si.com/college/notredame/football/wake-forest-upset-miami-cfp-impact-notre-dame"
+        "https://www.espn.com/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions",
+        "https://www.atlantafalcons.com/news/atlanta-falcons-week-13-inactives-vs-detroit-lions",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-is-expected-to-play-for-falcons-on-sunday"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUOSkiIG_7Q6GrYAjdMGQZloAxcNMnt4bgxo9TaYFYuAnHavNMMKhOjpoPlIE",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp5ArKxVOfkyqFwOVPk_Ov8pmx3O83OB_xouCp-pph-V7m7t6IEGZgbN419dY",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions",
+          "title": "Falcons QB Michael Penix Jr. expected to start vs. Lions, sources say",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp5ArKxVOfkyqFwOVPk_Ov8pmx3O83OB_xouCp-pph-V7m7t6IEGZgbN419dY"
+        },
+        {
+          "url": "https://www.atlantafalcons.com/news/atlanta-falcons-week-13-inactives-vs-detroit-lions",
+          "title": "Atlanta Falcons Week 13 inactives vs. Detroit Lions",
+          "publisher": "Atlanta Falcons",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiYMYTnLR7Xb6CkB5YwDGM4Qwlo5gRJ1DjwmOzlVlwegP5Uv4vhBsyepNBCtk"
+        },
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-is-expected-to-play-for-falcons-on-sunday",
+          "title": "Michael Penix is expected to play for Falcons on Sunday",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ67ly2UdkpUIIFSi3KTibDG_iCdnbh4L5fohso_DW2f7r55niCNaAMyngn8Zk"
+        }
+      ]
+    },
+    {
+      "query": "grêmio vs palmeiras",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T18:10:00Z",
+      "related_news_urls": [
+        "https://ge.globo.com/rs/futebol/copa-do-brasil/noticia/2026/12/06/final-da-copa-do-brasil-gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+        "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/05/renato-gaucho-ou-cr7-abel-responde-quem-foi-melhor-eu-vi-o-dvd.ghtm",
+        "https://www.abola.pt/noticias/uma-semana-apos-a-libertadores-hoje-ha-nova-final-para-abel-ferreira-atacar-o-seu-13o-titulo-2026120609121933956"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEx2IIPo09-lhWzDWZCp2c5PCQmT5SeqRv4mrn_wGTK6GsPSnZiuT8_88ZNKU",
+      "image_credit": "ge",
+      "news": [
+        {
+          "url": "https://ge.globo.com/rs/futebol/copa-do-brasil/noticia/2026/12/06/final-da-copa-do-brasil-gremio-x-palmeiras-onde-assistir-ao-vivo-horario-e-escalacoes.ghtml",
+          "title": "Grêmio x Palmeiras: onde assistir ao vivo, horário e escalações para final da Copa do Brasil",
+          "publisher": "ge",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEx2IIPo09-lhWzDWZCp2c5PCQmT5SeqRv4mrn_wGTK6GsPSnZiuT8_88ZNKU"
+        },
+        {
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/05/renato-gaucho-ou-cr7-abel-responde-quem-foi-melhor-eu-vi-o-dvd.ghtm",
+          "title": "Renato Gaúcho ou CR7? Abel responde quem foi melhor: 'Eu vi o DVD'",
+          "publisher": "UOL",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuW99KsePdQA8vkEu4ET5XWBHKy_jDsqF-LMn6ZUF_Buf9HpSS4Kymd7XZsfg"
+        },
+        {
+          "url": "https://www.abola.pt/noticias/uma-semana-apos-a-libertadores-hoje-ha-nova-final-para-abel-ferreira-atacar-o-seu-13o-titulo-2026120609121933956",
+          "title": "Uma semana após a Libertadores, hoje há nova final para Abel Ferreira atacar o seu 13.º título",
+          "publisher": "A Bola",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_5HMccY47STqkZ2nsGc62p3ZKCnP4_zGq8U4nupZI_rVtd4_471dihIOmyGo"
+        }
+      ]
+    },
+    {
+      "query": "ohio lottery",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T18:10:00Z",
+      "related_news_urls": [
+        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-99-million-jackpot-dec-5-2026-see-all-prizes-hit-ohio-lottery-results/95-921df4cf-5768-4599-9982-15146b461998",
+        "https://www.freep.com/story/news/lottery/2026/12/05/powerball-numbers-saturday-december-5-2026-results/92882149007/",
+        "https://www.usatoday.com/story/money/lottery/2026/12/05/powerball-winning-numbers-december-5/93050627007/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4",
+      "image_credit": "WKYC",
+      "news": [
+        {
+          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-99-million-jackpot-dec-5-2026-see-all-prizes-hit-ohio-lottery-results/95-921df4cf-5768-4599-9982-15146b461998",
+          "title": "Winning Powerball numbers for the $99 million jackpot on Dec. 5, 2026: See all the prizes hit in Ohio",
+          "publisher": "WKYC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQF-BY4XE7bj5x7nuCJgzWIQduoQMaHfUOv2WheYjijZDHNZGVIJ61t0OOA4"
+        },
+        {
+          "url": "https://www.freep.com/story/news/lottery/2026/12/05/powerball-numbers-saturday-december-5-2026-results/92882149007/",
+          "title": "Powerball winning numbers, results for Saturday, Dec. 5, 2026: No jackpot winner",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqPPpabSxlTtMMR_P8BjtPOdlK2mZsN7e3qrJXyWTGa9YbVf3nYBmYKh2t7Q"
+        },
+        {
+          "url": "https://www.usatoday.com/story/money/lottery/2026/12/05/powerball-winning-numbers-december-5/93050627007/",
+          "title": "Powerball hits $110 million for Monday, Dec. 7",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMhHsSoZ36s49u1G-Oja7xZR6xS4_-CqmTg5CKoQ8Th_SiN7zELUNdQ5VZWeE"
+        }
+      ]
+    },
+    {
+      "query": "denzel ward",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T18:10:00Z",
+      "related_news_urls": [
+        "https://www.clevelandbrowns.com/news/browns-defense-aims-to-contain-bengals-passing-attack-in-week-13",
+        "https://thelandondemand.com/grossi/joe-burrow-denzel-wards-been-the-best-in-the-league-for-5-years-now/",
+        "https://www.cleveland.com/sports/2026/12/why-jamarr-chase-appreciates-praise-from-browns-kc-concepcion-but-says-it-makes-him-feel-old.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKav9pXZT-mMmRkuJQHWZ1i-cYk6T5kG1AzMwGrMcxjwZo7woigdX7eZtiMBA",
+      "image_credit": "Cleveland Browns",
+      "news": [
+        {
+          "url": "https://www.clevelandbrowns.com/news/browns-defense-aims-to-contain-bengals-passing-attack-in-week-13",
+          "title": "Browns’ defense aims to contain Bengals’ passing attack in Week 13",
+          "publisher": "Cleveland Browns",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKav9pXZT-mMmRkuJQHWZ1i-cYk6T5kG1AzMwGrMcxjwZo7woigdX7eZtiMBA"
+        },
+        {
+          "url": "https://thelandondemand.com/grossi/joe-burrow-denzel-wards-been-the-best-in-the-league-for-5-years-now/",
+          "title": "Joe Burrow: ‘Denzel Ward’s been the best in the league for 5+ years now’",
+          "publisher": "The Land On Demand",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdI5P-Hs-chtWoSbKBDWWur-49dFa-RG7eXBQ2ofiQaF8029s6wUMHd2A4FVI"
+        },
+        {
+          "url": "https://www.cleveland.com/sports/2026/12/why-jamarr-chase-appreciates-praise-from-browns-kc-concepcion-but-says-it-makes-him-feel-old.html",
+          "title": "Ja'Marr Chase's reaction to Browns rookie's high praise",
+          "publisher": "Cleveland.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQbenRXoSunNmMQHy2Is58ielpv2Ah_CC79ShmjJMC1NIHXuHjTXATZFvvIHk"
+        }
+      ]
+    },
+    {
+      "query": "iowa state bowl game",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T18:10:00Z",
+      "related_news_urls": [
+        "https://www.desmoinesregister.com/story/sports/college/iowa-state/football/2026/12/06/iowa-state-cyclones-bowl-prediction-where-are-cyclones-headed/93114155007/",
+        "https://cyclones.com/news/2026/12/4/athletics-the-benko-briefing",
+        "https://cyclonefanatic.com/2026/11/monday-musings-cyclones-bowl-a-strike-over-the-farmageddon-grave/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjipvpM_V3J7UvpWVCOfn5HWlDXitUym5nXNf6vdowbaYsd9sN4sOc89-xVUY",
+      "image_credit": "The Des Moines Register",
+      "news": [
+        {
+          "url": "https://www.desmoinesregister.com/story/sports/college/iowa-state/football/2026/12/06/iowa-state-cyclones-bowl-prediction-where-are-cyclones-headed/93114155007/",
+          "title": "Iowa State football bowl projections, where will Cyclones play?",
+          "publisher": "The Des Moines Register",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjipvpM_V3J7UvpWVCOfn5HWlDXitUym5nXNf6vdowbaYsd9sN4sOc89-xVUY"
+        },
+        {
+          "url": "https://cyclones.com/news/2026/12/4/athletics-the-benko-briefing",
+          "title": "The Benko Briefing",
+          "publisher": "Iowa State Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSluux3mw4u4bW-KW3kbUcSxvJa3LttALwWzzloSWmqABryr04t_JfQLXukcn0"
+        },
+        {
+          "url": "https://cyclonefanatic.com/2026/11/monday-musings-cyclones-bowl-a-strike-over-the-farmageddon-grave/",
+          "title": "Monday Musings: Cyclones bowl a strike over the Farmageddon grave",
+          "publisher": "Cyclone Fanatic",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUbhRSXcx72vi2TzC1ImhwF1nI6a2UuMkIX3wJsJ8sLdgdqizUdTle2sMWvEc"
+        }
+      ]
+    },
+    {
+      "query": "carnell tate",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T18:00:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/football/news/titans-carnell-tate-looks-ready-to-go-sunday/",
+        "https://sports.yahoo.com/nfl/articles/carnell-tate-vs-commanders-week-141400230.html",
+        "https://www.thefantasyfootballers.com/news/651642/carnell-tate-looks-ready-to-go-sunday/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/titans-carnell-tate-looks-ready-to-go-sunday/",
+          "title": "Titans' Carnell Tate: Looks ready to go Sunday",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/carnell-tate-vs-commanders-week-141400230.html",
+          "title": "Carnell Tate vs. Commanders Week 13: Four Expectations for Titans WR With Chimere Dike Out",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC-Hz-2__N4ZReSM-LXfRdCmE1m7rnY2AQsdj52aylYFoe8SDw47CLS_iUItg"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/651642/carnell-tate-looks-ready-to-go-sunday/",
+          "title": "Carnell Tate Looks ready to go Sunday",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTH4XiAMlH3hJyCR-AH1ILNmHc_jssfoQGEcbHMgRWICmvvTYO3XhepvN4Tn7I"
+        }
+      ]
+    },
+    {
+      "query": "dylan sampson",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T18:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/stefon-diggs-closing-another-250k-223323048.html",
+        "https://www.thefantasyfootballers.com/news/650613/stefon-diggs-hauls-in-all-seven-targets/",
+        "https://commanderswire.usatoday.com/story/sports/nfl/commanders/2026/12/05/commanders-titans-stefon-diggs-pass-defense/93095105007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTQRrVvcyK_aRvPyM_pYKTbNqKaDoDauotd9NemYyZUs66iG3FteEQEhvExSA",
       "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://sports.yahoo.com/college-football/articles/notre-dame-play-next-updated-161129302.html",
-          "title": "Who will Notre Dame play next? Updated schedule, opponent for 2026 College Football Playoff bracket",
+          "url": "https://sports.yahoo.com/nfl/articles/stefon-diggs-closing-another-250k-223323048.html",
+          "title": "Stefon Diggs Closing In on Another $250K Payday From Commanders",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUOSkiIG_7Q6GrYAjdMGQZloAxcNMnt4bgxo9TaYFYuAnHavNMMKhOjpoPlIE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTQRrVvcyK_aRvPyM_pYKTbNqKaDoDauotd9NemYyZUs66iG3FteEQEhvExSA"
         },
         {
-          "url": "https://www.southbendtribune.com/story/sports/college/football/2026/12/06/final-cfp-2026-bracket-reveal-live-updates-notre-dame-full-field-set/93090917007/",
-          "title": "Final CFP 2026 bracket reveal live updates | See where Notre Dame lands",
-          "publisher": "South Bend Tribune",
+          "url": "https://www.thefantasyfootballers.com/news/650613/stefon-diggs-hauls-in-all-seven-targets/",
+          "title": "Stefon Diggs Hauls in all seven targets",
+          "publisher": "Fantasy Footballers Podcast",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUhSTDJGqWVFw2boXpw-2rhWw45gnpzJtBF4a37SoeDarHlhEld55Cm8iJYwU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCoLpU84LzyY09sz_BgkEbeWgtkn6_Uh8wOc86P33RDbrma9oPKx5aeQlnRRI"
         },
         {
-          "url": "https://www.si.com/college/notredame/football/wake-forest-upset-miami-cfp-impact-notre-dame",
-          "title": "Miami Falls to Wake Forest: What Happens to Notre Dame's CFP Seed?",
-          "publisher": "Sports Illustrated",
+          "url": "https://commanderswire.usatoday.com/story/sports/nfl/commanders/2026/12/05/commanders-titans-stefon-diggs-pass-defense/93095105007/",
+          "title": "Commanders' WR Stefon Diggs on facing Titans pass defense on Sunday",
+          "publisher": "Commanders Wire",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_1TfUptW-YcNYvq0AqoRe95N8tv7wBfhta7KcovVKqJr4M9FtMT15oIHJLV4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROjZ4U8aCt881RRJR6uBECgcbB02XsRyPctmBaVhVbziSGng8CDz8wE_KAVJo"
         }
       ]
     },
     {
-      "query": "fiesta bowl",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T17:30:00Z",
+      "query": "darnell mooney",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T18:00:00Z",
       "related_news_urls": [
-        "https://www.sltrib.com/sports/utah-utes/2026/12/05/rose-bowl-or-fiesta-bowl-utahs/",
-        "https://sports.yahoo.com/college-football/articles/utah-play-next-updated-schedule-164515550.html",
-        "https://www.deseret.com/sports/2026/12/05/utah-utes-college-football-playoff-quarterfinal-site/"
+        "https://gmenhq.com/new-york-giants-darnell-mooney-contract-is-looking-cheaper-for-wrong-reasons"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKl3-gPU8PGdhZkWNxVPv-ARghw4B5esEXNOeeawapBkvTXCU4_VUa17Nrjyo",
-      "image_credit": "The Salt Lake Tribune",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw_ii59z_9kHCux7aTAjJpdQrcRgrCw49354KyIwNgiffm6PbYv7yN_gxfkBU",
+      "image_credit": "GMEN HQ",
       "news": [
         {
-          "url": "https://www.sltrib.com/sports/utah-utes/2026/12/05/rose-bowl-or-fiesta-bowl-utahs/",
-          "title": "Rose Bowl or Fiesta Bowl? Here’s where Devon Dampier wants Utah to open the College Football Playoff.",
-          "publisher": "The Salt Lake Tribune",
+          "url": "https://gmenhq.com/new-york-giants-darnell-mooney-contract-is-looking-cheaper-for-wrong-reasons",
+          "title": "Giants' Darnell Mooney contract is looking cheaper for all the wrong reasons",
+          "publisher": "GMEN HQ",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKl3-gPU8PGdhZkWNxVPv-ARghw4B5esEXNOeeawapBkvTXCU4_VUa17Nrjyo"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/utah-play-next-updated-schedule-164515550.html",
-          "title": "Who will Utah play next? Updated schedule, opponent for 2026 College Football Playoff bracket",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvLgdyR-GT-Aa3dmo8H9F7zCcyEInVX8iGzWm9aPYOvblIXqQ8S-qp2r9lwaY"
-        },
-        {
-          "url": "https://www.deseret.com/sports/2026/12/05/utah-utes-college-football-playoff-quarterfinal-site/",
-          "title": "Big 12 champion Utes can kick back on Sunday as they pick CFP quarterfinal spot",
-          "publisher": "Deseret News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKzrRqiQyk2uZjfHu0k9cBW-cxvyTwiA6zPCTHqaAmg29WgxxLKwKrim4c7EY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw_ii59z_9kHCux7aTAjJpdQrcRgrCw49354KyIwNgiffm6PbYv7yN_gxfkBU"
         }
       ]
     }
