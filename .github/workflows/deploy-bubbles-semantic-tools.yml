@@ -40,6 +40,9 @@ jobs:
       - name: Test registered semantic tools and explicit receipts
         run: |
           node --check workers/bubbles-tools/worker.mjs
+          node --check workers/bubbles-tools/entrypoint.mjs
+          node --check workers/bubbles-tools/writer-inference.mjs
+          node --test test/brain-watson-writer-service.test.mjs workers/infinity-brain-clock/watson-writer.test.mjs
           node --check workers/bubbles-tools/browser-controls.mjs
           node --check bubbles-cloud-browser.mjs
           node --check workers/bubbles-tools/mcp.mjs

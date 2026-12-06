@@ -54,6 +54,8 @@ jobs:
           node --test test/brain-stage-source-receipt.test.mjs
           node --test test/brain-clock-stage.test.mjs \
             test/brain-clock-binding-parity.test.mjs
+          node --test test/brain-watson-writer-service.test.mjs \
+            workers/infinity-brain-clock/watson-writer.test.mjs
           node --test \
             test/brain-ticket-selector.test.mjs \
             test/brain-runner-candidate-page.test.mjs \
