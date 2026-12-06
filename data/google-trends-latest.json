@@ -3,41 +3,216 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T08:31:05.378970Z",
+  "checked_at": "2026-12-06T09:01:23.467038Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "millennials",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T08:10:00Z",
+      "query": "cold weather advisory",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T08:40:00Z",
       "related_news_urls": [
-        "https://www.buzzfeed.com/jake_farrington/things-gen-z-does-better-than-millennials-reddit",
-        "https://www.yahoo.com/lifestyle/articles/millennials-share-gen-z-doing-110000607.html",
-        "https://finance.yahoo.com/economy/articles/morgan-stanley-senior-economist-millennials-123000426.html"
+        "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-day-as-snow-returns-overnight/",
+        "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
+        "https://www.cpr.org/2026/12/04/heavy-snow-colorado-tonight/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXLqa7y_9UaQfLk5pBeZOzvS4E3za2Rnf6WRf5mBre0YXE71o85AhU9eL8GnM",
-      "image_credit": "BuzzFeed",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY",
+      "image_credit": "KDVR",
       "news": [
         {
-          "url": "https://www.buzzfeed.com/jake_farrington/things-gen-z-does-better-than-millennials-reddit",
-          "title": "\"I Don't Hate Anything About Gen Z\": 32 Things The Younger Generation Does Way, Waaaaaaay Better Than Millennials, And I Hate To Say That I Can't Disagree",
-          "publisher": "BuzzFeed",
+          "url": "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-day-as-snow-returns-overnight/",
+          "title": "Denver weather: Pinpoint Weather Alert Day as snow returns overnight",
+          "publisher": "KDVR",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXLqa7y_9UaQfLk5pBeZOzvS4E3za2Rnf6WRf5mBre0YXE71o85AhU9eL8GnM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY"
         },
         {
-          "url": "https://www.yahoo.com/lifestyle/articles/millennials-share-gen-z-doing-110000607.html",
-          "title": "Millennials Share What Gen Z Is Doing Better Than Them",
-          "publisher": "Yahoo",
+          "url": "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
+          "title": "Winter Storm Watch issued for heavy snow, gusty winds – possibly good news for Colorado's snowpack",
+          "publisher": "9News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZh9Td9P3G19r6lDnG-kZecpDIJHLdg7W_ewxpGRc0UDRb9Gw_JLWFqHrPcd0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-Z6Tz-oz8WV5goFwL7KtvjVilXzchTwYmCS3Iq7UQc09bAGQegKUzPWOlOLw"
         },
         {
-          "url": "https://finance.yahoo.com/economy/articles/morgan-stanley-senior-economist-millennials-123000426.html",
-          "title": "Morgan Stanley senior economist: are millennials wealthier than you think?",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.cpr.org/2026/12/04/heavy-snow-colorado-tonight/",
+          "title": "Heavy snow is coming to Colorado tonight, bringing up to 10 inches across the mountains",
+          "publisher": "Colorado Public Radio",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3wCjSssAx5VMufWLem5_zdYBsNeBP2PJjeSjO1Rl26BlXTarbATLX_6pgwbc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbNol-UhS2mjwPkcy5vBgNSbHxcVPEDwwGQ8ToEEynkKLKeRh5kroYlMdyONw"
+        }
+      ]
+    },
+    {
+      "query": "the body tv series netflix",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T08:40:00Z",
+      "related_news_urls": [
+        "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
+        "https://www.the-independent.com/arts-entertainment/tv/news/the-body-netflix-season-2-renewed-b3095882.html",
+        "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXgZXLJy0VUrTzozqMwi07cnklAofUaLyUESLq8o2OxUsyy5gw-YfrzbShTU",
+      "image_credit": "Netflix",
+      "news": [
+        {
+          "url": "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
+          "title": "The Body Has Been Renewed for Season 2",
+          "publisher": "Netflix",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXgZXLJy0VUrTzozqMwi07cnklAofUaLyUESLq8o2OxUsyy5gw-YfrzbShTU"
+        },
+        {
+          "url": "https://www.the-independent.com/arts-entertainment/tv/news/the-body-netflix-season-2-renewed-b3095882.html",
+          "title": "Netflix renews controversial show for season 2 despite petition for its cancelation",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS34OQ2eb1ihMI9zcC6ru1iM3VYzcBdJ6G-9AkwSLx2rA0bXX5S6pzGI9J6sow"
+        },
+        {
+          "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
+          "title": "‘The Body’ Renewed For Season 2 At Netflix",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTltEG0sugQwlixVLQo3_5UL7bQ62BsiITUmwDEivTq7h4qheeijUdMtjLKwNM"
+        }
+      ]
+    },
+    {
+      "query": "pluto",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T08:40:00Z",
+      "related_news_urls": [
+        "https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/",
+        "https://www.hollywoodreporter.com/business/business-news/skydance-pluto-tv-head-says-streaming-ad-will-top-tv-ads-1236764738/",
+        "https://www.videoageinternational.net/2026/12/03/watercooler/fast-channels-and-the-global-tv-marketplace/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFM_Yvhe8gbl4jy2z4XPSX414W0E8USFjLLmjGiJDNi0aIn5XslHIiyb-zHZY",
+      "image_credit": "Polygon.com",
+      "news": [
+        {
+          "url": "https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/",
+          "title": "One of the Best Cartoons Ever Made Is Now Streaming for Free on Pluto TV",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFM_Yvhe8gbl4jy2z4XPSX414W0E8USFjLLmjGiJDNi0aIn5XslHIiyb-zHZY"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/business/business-news/skydance-pluto-tv-head-says-streaming-ad-will-top-tv-ads-1236764738/",
+          "title": "Pluto TV’s Chief Thinks There’s Too Many FAST Channels",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4yaCxwrPoborVAuIyUgvB9BJ_rB0yXlm0cd6mfGfZugszay75qAfjJZEPH6E"
+        },
+        {
+          "url": "https://www.videoageinternational.net/2026/12/03/watercooler/fast-channels-and-the-global-tv-marketplace/",
+          "title": "FAST Channels and the Global TV Marketplace",
+          "publisher": "VideoAge International",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJfxonG6wjCZRmhx1-osG5l2QsLpEYku2ADUnGA-X3My3zNscjHsdB0QmZxU0"
+        }
+      ]
+    },
+    {
+      "query": "孟庆丰",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T08:30:00Z",
+      "related_news_urls": [
+        "https://news.ifeng.com/c/8ydWVLQZI5b",
+        "https://www.jiemian.com/article/15413692.html",
+        "https://m.sohu.com/a/1111091013_121347613?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsjTTEBk5kUFYs0ilPYVASAeO3rwjjh2MT41GD6uGA-ggSpquUjbJQK_tdFP0",
+      "image_credit": "凤凰网",
+      "news": [
+        {
+          "url": "https://news.ifeng.com/c/8ydWVLQZI5b",
+          "title": "公安部原副部长孟庆丰被查",
+          "publisher": "凤凰网",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsjTTEBk5kUFYs0ilPYVASAeO3rwjjh2MT41GD6uGA-ggSpquUjbJQK_tdFP0"
+        },
+        {
+          "url": "https://www.jiemian.com/article/15413692.html",
+          "title": "周末打虎！公安部原副部长孟庆丰被查，曾领导“猎狐行动”",
+          "publisher": "Jiemian.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjZkntDYnjZcj6-ByaOtuHJ1fxDbuVOIpxbdzvjF6_qr746I_fDthWDRFv8lE"
+        },
+        {
+          "url": "https://m.sohu.com/a/1111091013_121347613?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "公安部原副部长孟庆丰，退休6年后被查；曾带队调查2015年“股灾”",
+          "publisher": "Sohu",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeFp3Ms_1ZsxklF5HIJI_djtL17Jd5y6PRFbsAICwIq0GIR9DaedqAz0hcaLw"
+        }
+      ]
+    },
+    {
+      "query": "cruise",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T08:30:00Z",
+      "related_news_urls": [
+        "https://www.wjcl.com/article/savannah-firefighter-leo-conlon-family-statement/74614812",
+        "https://www.wtoc.com/2026/12/04/is-there-killer-ship-passenger-recalls-crew-search-leo-conlon/",
+        "https://people.com/wife-demands-answers-after-georgia-firefighter-goes-overboard-on-thanksgiving-cruise-12325470"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpurrj96fqaSp1SM1UPUjiLnQxRNkVy4x9cM2LNaRhEpdgOSuKT-lAm8Ej2GU",
+      "image_credit": "WJCL",
+      "news": [
+        {
+          "url": "https://www.wjcl.com/article/savannah-firefighter-leo-conlon-family-statement/74614812",
+          "title": "'Our sweet Leo': Family of Savannah firefighter releases statement after cruise trip disappearance",
+          "publisher": "WJCL",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpurrj96fqaSp1SM1UPUjiLnQxRNkVy4x9cM2LNaRhEpdgOSuKT-lAm8Ej2GU"
+        },
+        {
+          "url": "https://www.wtoc.com/2026/12/04/is-there-killer-ship-passenger-recalls-crew-search-leo-conlon/",
+          "title": "‘Is there a killer on the ship?’: Passenger recalls crew search for Savannah firefighter who went overboard",
+          "publisher": "WTOC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoSDSb-Mmj4UmzROZE3kmJ9xIesijnF3vLFKXgnjru0eLgEirYnKSbJ28Vv24"
+        },
+        {
+          "url": "https://people.com/wife-demands-answers-after-georgia-firefighter-goes-overboard-on-thanksgiving-cruise-12325470",
+          "title": "A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFTEclR_sI9srsz5oECsZ8Ha-7jPWpKh2semXzStz-LB9hZRuagI9ljr49CKA"
+        }
+      ]
+    },
+    {
+      "query": "black panther",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T08:20:00Z",
+      "related_news_urls": [
+        "https://screenrant.com/michael-b-jordan-black-panther-killmonger-thanos-villain-victory/",
+        "https://suaragarut.id/en/killmonger-wakanda-ideological-change",
+        "https://bsinews.id/en/killmonger-reshapes-wakanda-ideology"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTABwtY4lu676JFD_oTyUSfHZ3-IHDYIBM-y3qcyBo_rulIoQ1GCHKNNxmiDGY",
+      "image_credit": "ScreenRant",
+      "news": [
+        {
+          "url": "https://screenrant.com/michael-b-jordan-black-panther-killmonger-thanos-villain-victory/",
+          "title": "Michael B. Jordan's Black Panther Villain Achieved Something Thanos Never Could",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTABwtY4lu676JFD_oTyUSfHZ3-IHDYIBM-y3qcyBo_rulIoQ1GCHKNNxmiDGY"
+        },
+        {
+          "url": "https://suaragarut.id/en/killmonger-wakanda-ideological-change",
+          "title": "Killmonger Changed Wakanda in Ways Thanos Never Could",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNI5IOuu4KXM6n5jJdwTKSmi1eH_td6gkoxjRqfKjayRnVe2nJDpzeBqh8Vg"
+        },
+        {
+          "url": "https://bsinews.id/en/killmonger-reshapes-wakanda-ideology",
+          "title": "Killmonger Reshaped Wakanda More Than Thanos Changed the MCU",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNI5IOuu4KXM6n5jJdwTKSmi1eH_td6gkoxjRqfKjayRnVe2nJDpzeBqh8Vg"
         }
       ]
     },
@@ -77,37 +252,37 @@
       ]
     },
     {
-      "query": "lawsuit",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T08:00:00Z",
+      "query": "millennials",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T08:10:00Z",
       "related_news_urls": [
-        "https://www.sbsun.com/2026/12/05/man-awarded-21-million-in-disability-lawsuit-against-in-n-out-burger/",
-        "https://ktla.com/news/california/socal-man-disability-lawsuit-in-n-out/",
-        "https://mynewsla.com/orange-county/2026/12/05/jury-awards-21-1-million-in-disability-discrimination-suit-against-in-n-out/"
+        "https://www.buzzfeed.com/jake_farrington/things-gen-z-does-better-than-millennials-reddit",
+        "https://demokratis.co.id/en/millennials-praise-genz-values",
+        "https://www.yahoo.com/lifestyle/articles/millennials-share-gen-z-doing-110000607.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3UBarDrlmRr3lFOqXQreHdWnfoeBQRypbMAAAtagiuS-QO4d177bBqQTK7AE",
-      "image_credit": "San Bernardino Sun",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXLqa7y_9UaQfLk5pBeZOzvS4E3za2Rnf6WRf5mBre0YXE71o85AhU9eL8GnM",
+      "image_credit": "BuzzFeed",
       "news": [
         {
-          "url": "https://www.sbsun.com/2026/12/05/man-awarded-21-million-in-disability-lawsuit-against-in-n-out-burger/",
-          "title": "Man awarded $21 million in disability lawsuit against In-N-Out Burger",
-          "publisher": "San Bernardino Sun",
+          "url": "https://www.buzzfeed.com/jake_farrington/things-gen-z-does-better-than-millennials-reddit",
+          "title": "\"I Don't Hate Anything About Gen Z\": 32 Things The Younger Generation Does Way, Waaaaaaay Better Than Millennials, And I Hate To Say That I Can't Disagree",
+          "publisher": "BuzzFeed",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3UBarDrlmRr3lFOqXQreHdWnfoeBQRypbMAAAtagiuS-QO4d177bBqQTK7AE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXLqa7y_9UaQfLk5pBeZOzvS4E3za2Rnf6WRf5mBre0YXE71o85AhU9eL8GnM"
         },
         {
-          "url": "https://ktla.com/news/california/socal-man-disability-lawsuit-in-n-out/",
-          "title": "Southern California man awarded $21 million in disability lawsuit against In-N-Out Burger",
-          "publisher": "KTLA",
+          "url": "https://demokratis.co.id/en/millennials-praise-genz-values",
+          "title": "Millennials Praise Gen Z Work Habits and Social Values",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjGSvOuCL1nNyMA9dECMMEy3AlwTbMZgeAFJ3Ydm81fLQ-LFjkcIedlO4GOYo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSReiWckCWFAbhIpC8R32Nvcc7LnAwXKk9azFZHN0IQ3k7DYv2ji1uRopHsj20"
         },
         {
-          "url": "https://mynewsla.com/orange-county/2026/12/05/jury-awards-21-1-million-in-disability-discrimination-suit-against-in-n-out/",
-          "title": "Jury Awards $21.1 Million in Disability Discrimination Suit Against In-N-Out",
-          "publisher": "MyNewsLA.com",
+          "url": "https://www.yahoo.com/lifestyle/articles/millennials-share-gen-z-doing-110000607.html",
+          "title": "Millennials Share What Gen Z Is Doing Better Than Them",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ62dLIARPkyum6CIukFFF2IWTs3rVhZQbFCD8sHt1TR40eQw0GXZytJkEbFPI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZh9Td9P3G19r6lDnG-kZecpDIJHLdg7W_ewxpGRc0UDRb9Gw_JLWFqHrPcd0"
         }
       ]
     },
@@ -178,181 +353,6 @@
           "publisher": "A 90s Kid",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRlrbRldSETr4LWSGkWdpxtDhPCp4MzoOshs29MDhIkaQc1bdI_YdD5uCWKx4"
-        }
-      ]
-    },
-    {
-      "query": "jennifer aniston",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T07:40:00Z",
-      "related_news_urls": [
-        "https://people.com/jim-curtis-reacts-being-called-hypnotist-headlines-12337486",
-        "https://www.usmagazine.com/celebrity-news/news/jennifer-anistons-bf-jim-curtis-reacts-to-hypnotist-label/",
-        "https://www.newsbreak.com/daily-mail-560402/5047543996789-jennifer-aniston-s-boyfriend-talks-about-love"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTQbbtAy6WdFuuKpJwcONrFgMfRZliCOtu1ZlfnfTi7K96X51GajytDUUj_iI",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/jim-curtis-reacts-being-called-hypnotist-headlines-12337486",
-          "title": "Jim Curtis Reacts to Being Called a ‘Hypnotist’ in Headlines and Reveals What He Prefers",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTQbbtAy6WdFuuKpJwcONrFgMfRZliCOtu1ZlfnfTi7K96X51GajytDUUj_iI"
-        },
-        {
-          "url": "https://www.usmagazine.com/celebrity-news/news/jennifer-anistons-bf-jim-curtis-reacts-to-hypnotist-label/",
-          "title": "Jim Curtis Sounds Off on Being Called a ‘Hypnotist’ Amid Jennifer Aniston Romance: ‘I’m Good at It’",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1Y9It8-5y-r9vT2b0uqovBUZJcEQz2JkwLYhETBSAjxZZ9xYt1wOsXyD2yqw"
-        },
-        {
-          "url": "https://www.newsbreak.com/daily-mail-560402/5047543996789-jennifer-aniston-s-boyfriend-talks-about-love",
-          "title": "Jennifer Aniston's boyfriend talks about love",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6qSEXyHq14E7_j6_7Wv1rFekkinWjf0fcnmac9BX5vxm6Oi9ejPvA27wLLtI"
-        }
-      ]
-    },
-    {
-      "query": "sandra bullock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T07:40:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/",
-        "https://www.cbr.com/abc-premonition-supernatural-thriller-tv-series/",
-        "https://cwibc.co.id/en/abc-develops-premonition-tv-series"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2hX50U-YqF6wdkv4Fsz2gMr3Wt1sgHqDoW1s12q2vSzA6p7ppB_Tw8xdRUe0",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/premonition-tv-series-abc-elizabeth-klaviter-1237240739/",
-          "title": "‘Premonition’ TV Series Based On Sandra Bullock Film In Works At ABC From ‘Clarice’ Showrunner Elizabeth Klaviter",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2hX50U-YqF6wdkv4Fsz2gMr3Wt1sgHqDoW1s12q2vSzA6p7ppB_Tw8xdRUe0"
-        },
-        {
-          "url": "https://www.cbr.com/abc-premonition-supernatural-thriller-tv-series/",
-          "title": "ABC Is Turning Sandra Bullock's 20-Year-Old Time-Bending Supernatural Thriller Into a TV Series",
-          "publisher": "Comic Book Resources",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHSvAGx9ij3EMC8pXhQ3eufMQs3cP7RlZORoaPqXvwLDM8aNp1ljlaIUU4YwI"
-        },
-        {
-          "url": "https://cwibc.co.id/en/abc-develops-premonition-tv-series",
-          "title": "ABC Develops Sandra Bullock Thriller Premonition Into TV Series",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcOqP0TgidlQbPBKnbgM3aSslByqCIrxn0T5-bNfpQiiB5VryBSio1Asi2ALA"
-        }
-      ]
-    },
-    {
-      "query": "swimming",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T07:40:00Z",
-      "related_news_urls": [
-        "https://cwibc.co.id/en/akron-zippy-invitational-records-2026",
-        "https://kuseahawks.com/news/2026/12/5/no-4-mens-swimming-diving-no-4-mens-swimming-and-diving-remain-in-fourth-heading-into-zippy-invite-final-day.aspx",
-        "https://ballstatesports.com/news/2026/12/5/womens-swimming-and-diving-womens-s-d-maintains-second-place-at-zippy-invite"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7Kd8Ow7sOPvluXW1nJj_N-GE6IROeNQSjnXjOzFe8lopuxB5oBXQ02zityqY",
-      "image_credit": "cwibc.co.id",
-      "news": [
-        {
-          "url": "https://cwibc.co.id/en/akron-zippy-invitational-records-2026",
-          "title": "Akron Sets Three Meet Records at Zippy Invitational",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7Kd8Ow7sOPvluXW1nJj_N-GE6IROeNQSjnXjOzFe8lopuxB5oBXQ02zityqY"
-        },
-        {
-          "url": "https://kuseahawks.com/news/2026/12/5/no-4-mens-swimming-diving-no-4-mens-swimming-and-diving-remain-in-fourth-heading-into-zippy-invite-final-day.aspx",
-          "title": "No. 4 Men's Swimming and Diving Remain in Fourth Heading into Zippy Invite Final Day",
-          "publisher": "Keiser University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTurhcDfr749fADg8-Eawwr1v0t4DcvwWQtNQdBSMmbxC0MARmkwrEcAm5SWRI"
-        },
-        {
-          "url": "https://ballstatesports.com/news/2026/12/5/womens-swimming-and-diving-womens-s-d-maintains-second-place-at-zippy-invite",
-          "title": "Women's S&D Maintains Second Place at Zippy Invite",
-          "publisher": "Ball State University Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV7KHHw1czcgvwehrUixMUFnUUjr245FDMrkx3PQBo_s9tCYCw72fmvorTdDU"
-        }
-      ]
-    },
-    {
-      "query": "polar vortex 2026",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T07:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/news/weather-news/articles/white-christmas-el-ni-o-110213518.html",
-        "https://www.foxweather.com/weather-news/early-christmas-outlook-super-el-nino-forecast",
-        "https://www.newsweek.com/old-farmers-almanac-predicts-december-weather-across-the-us-12774416"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSLD_UgHkZfgMR33_FWsaU4Fw_EOHbiOlMHMCkbjFcjCjogQzzSubVQB2mo0k",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/news/weather-news/articles/white-christmas-el-ni-o-110213518.html",
-          "title": "White Christmas? El Niño, polar vortex shape early forecast",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSLD_UgHkZfgMR33_FWsaU4Fw_EOHbiOlMHMCkbjFcjCjogQzzSubVQB2mo0k"
-        },
-        {
-          "url": "https://www.foxweather.com/weather-news/early-christmas-outlook-super-el-nino-forecast",
-          "title": "Early Christmas outlook: How Super El Niño could shape this year’s holiday",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk4X9vrzXBD4wCvGnixKUbNqJ43f8kYl7cfdE-5jrv18BM-Y8PKGBgYOS_Bnw"
-        },
-        {
-          "url": "https://www.newsweek.com/old-farmers-almanac-predicts-december-weather-across-the-us-12774416",
-          "title": "Old Farmer’s Almanac predicts December weather across the U.S.",
-          "publisher": "Newsweek",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqJeA8Gqsw6zwgPCJA9mPOpeYabowsxGNM7Bk_H5LwDPO6BK0PEADzFCLCcz0"
-        }
-      ]
-    },
-    {
-      "query": "siloam springs arkansas",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T07:10:00Z",
-      "related_news_urls": [
-        "https://www.wholehogsports.com/news/2026/dec/05/john-calipari-press-conference-arkansas-basketball-coach-recaps-80-69-win-over-oral-roberts/",
-        "https://www.arkansasonline.com/news/2026/dec/06/tornado-hits-siloam-springs-damage-reported/",
-        "https://www.nwaonline.com/news/2026/dec/06/tornado-hits-siloam-springs-damage-reported/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfemn06yA5Ma6u5npCGNqLmEaZePMRu3-5JzAs7SSQmczzoZvFdgQxvejs85E",
-      "image_credit": "Whole Hog Sports",
-      "news": [
-        {
-          "url": "https://www.wholehogsports.com/news/2026/dec/05/john-calipari-press-conference-arkansas-basketball-coach-recaps-80-69-win-over-oral-roberts/",
-          "title": "John Calipari press conference: Arkansas basketball coach recaps 80-69 win over Oral Roberts",
-          "publisher": "Whole Hog Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQfemn06yA5Ma6u5npCGNqLmEaZePMRu3-5JzAs7SSQmczzoZvFdgQxvejs85E"
-        },
-        {
-          "url": "https://www.arkansasonline.com/news/2026/dec/06/tornado-hits-siloam-springs-damage-reported/",
-          "title": "Tornado hits Siloam Springs, damage reported",
-          "publisher": "The Arkansas Democrat-Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBaAYpiWMYwabIsM05qQcYo3_xWC6y5JrfTtxMOMsYiQRaevUwQNmYBdS94ZE"
-        },
-        {
-          "url": "https://www.nwaonline.com/news/2026/dec/06/tornado-hits-siloam-springs-damage-reported/",
-          "title": "Tornado hits Siloam Springs, damage reported",
-          "publisher": "Northwest Arkansas Democrat-Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBaAYpiWMYwabIsM05qQcYo3_xWC6y5JrfTtxMOMsYiQRaevUwQNmYBdS94ZE"
         }
       ]
     }
