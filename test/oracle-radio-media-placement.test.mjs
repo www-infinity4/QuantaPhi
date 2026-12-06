@@ -76,3 +76,27 @@ test('one Oracle deck directly follows the compact radio region and the Identity
  assert.equal((html.match(/id="identityShieldQuickCard"/g)||[]).length,1);
  assert.ok(deck.includes("id!=='identityShieldQuickCard'"),'pinned shield must never be reparented into rotating deck');
 });
+
+
+test('Jenny joins the single entrance playlist only for saved music interests',()=>{
+ const html=read('index.html');
+ const script=html.match(/<script id="quantaEntrancePreference">([\s\S]*?)<\/script>/)?.[1];
+ assert.ok(script,'entrance preference script must be present');
+ const run=(raw,deny=false)=>{
+  const original='https://www.youtube.com/embed/g7jey7YKYp0?autoplay=1&controls=1&playsinline=1&playlist=vabnZ9-ex7o&loop=1';
+  const player={src:original,title:'QuantaPhi entrance music — two-video playlist'};
+  const store={getItem(key){assert.equal(key,'quanta:discovery:anonymous:v1');if(deny)throw Error('blocked');return raw;}};
+  new Function('document','localStorage','URL',script)({getElementById:id=>id==='quantaEntranceVideo'?player:null},store,URL);
+  return new URL(player.src);
+ };
+ for(const raw of [null,'bad','[]','{"interests":["sports"]}','{"following":["news-phi"]}'])assert.equal(run(raw).searchParams.get('playlist'),'vabnZ9-ex7o');
+ assert.equal(run(null,true).searchParams.get('playlist'),'vabnZ9-ex7o');
+ for(const raw of ['{"interests":["radio"]}','{"following":["classic-rock-official-music"]}']){
+  const url=run(raw);
+  assert.equal(url.searchParams.get('playlist'),'vabnZ9-ex7o,I7ar0wdK4vc');
+  assert.equal(url.pathname,'/embed/g7jey7YKYp0');
+  for(const key of ['autoplay','controls','playsinline','loop'])assert.equal(url.searchParams.get(key),'1');
+ }
+ assert.match(html,/https:\/\/www\.youtube\.com\/watch\?v=I7ar0wdK4vc/);
+ assert.equal((html.match(/<iframe id="quantaEntranceVideo"[^>]*>/g)||[]).length,1);
+});
