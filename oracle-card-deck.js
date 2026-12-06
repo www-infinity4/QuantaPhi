@@ -338,7 +338,7 @@ function commitOraclePreference(kind,id=''){
 function adultAllowed(entry){
  if(selectedDepartment==='adult')return agePolicy?.isPreference(entry)||
   Boolean(agePolicy?.read().browsingThisVisit&&agePolicy?.isAdult(entry));
- return agePolicy?agePolicy.canAutoShow(entry):!/21\+|adult|dispensary|cannabis/i.test(entry.category);
+ return agePolicy?agePolicy.canAutoShow(entry):!/21\+|\b18\+|\bmature[\s-]+rated\b|adult|dispensary|cannabis|tobacco|nicotine/i.test(String(entry?.category||''))&&!/^(?:21\+|18\+)(?:$|[\s·:-])|^mature[\s-]+rated\b/i.test(String(entry?.title||''));
 }
 function eligible(){
  const cards=entries.filter(available).filter(adultAllowed).filter(e=>!(feedState?.hidden||[]).includes(e.feedId)).filter(e=>
