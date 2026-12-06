@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T04:01:19.361683Z",
+  "checked_at": "2026-12-06T04:30:44.216778Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "co state vs colorado",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T03:40:00Z",
+      "query": "russell wilson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T04:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
-        "https://www.denverpost.com/2026/12/05/jim-mora-lawsuit-csu-rams-football-tony-frank/",
-        "https://kdvr.com/sports/jim-mora-sues-csu-over-firing/"
+        "https://www.denverpost.com/2026/12/03/bo-nix-aaron-rodgers-broncos-dolphins-renck/",
+        "https://www.si.com/nfl/broncos/onsi/russell-wilson-admitted-something-about-bo-nix-that-everybody-missed",
+        "https://sports.yahoo.com/nfl/articles/dianna-russini-spills-truth-aaron-230738661.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU6US95IcN1yNpcPvfgdcpJU47RSmiPxbGu2ZEMOQavmbvRkL4hKn4FdX3xBc",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTUH_oPllEmhrprosz0Hn8aiTzf2UbVaXiCiUrKEdRHYxAnuuC1hjlzFf1rqk",
+      "image_credit": "The Denver Post",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
-          "title": "Jim Mora sues Colorado State, alleges school used false claims to fire him",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU6US95IcN1yNpcPvfgdcpJU47RSmiPxbGu2ZEMOQavmbvRkL4hKn4FdX3xBc"
-        },
-        {
-          "url": "https://www.denverpost.com/2026/12/05/jim-mora-lawsuit-csu-rams-football-tony-frank/",
-          "title": "Keeler: Jim Mora lawsuit makes CSU Rams football job look radioactive. Tony Frank explains why he blew it up.",
+          "url": "https://www.denverpost.com/2026/12/03/bo-nix-aaron-rodgers-broncos-dolphins-renck/",
+          "title": "Renck: Sign Aaron Rodgers? Stop. But Broncos must end Bo Nix’s regression or exit early in postseason.",
           "publisher": "The Denver Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI1gskEden6N6xmM0opfPVtTeUVZEGnO28xOXnBMBGryqFXmCLhzVce9edO8M"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTUH_oPllEmhrprosz0Hn8aiTzf2UbVaXiCiUrKEdRHYxAnuuC1hjlzFf1rqk"
         },
         {
-          "url": "https://kdvr.com/sports/jim-mora-sues-csu-over-firing/",
-          "title": "‘Sham investigation’: Fired CSU coach Jim Mora accuses school of manufacturing narrative in lawsuit",
-          "publisher": "KDVR",
+          "url": "https://www.si.com/nfl/broncos/onsi/russell-wilson-admitted-something-about-bo-nix-that-everybody-missed",
+          "title": "Russell Wilson Admitted Something About Bo Nix That Everybody Missed",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJIMd45w30cxcRUhQl8vU2jwOYMr54vaSUCvmqEabX_rLqT2O51i5pAORELsU"
-        }
-      ]
-    },
-    {
-      "query": "donovan clingan",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T03:30:00Z",
-      "related_news_urls": [
-        "https://www.blazersedge.com/trail-blazers-discussion-game-threads/119200/portland-trail-blazers-trade-analysis-nba",
-        "https://ripcityproject.com/anthony-davis-headlines-3-trade-targets-fix-blazers-frontcourt",
-        "https://lindyssports.com/nba/portland-trail-blazers/opinion-trail-blazers-show-trade-interest-but-dundon-will-ruin-it"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-rH4eeYTQkvtRq_JRqfnJ2PddS2at44dTjCSgU_Efuthfx9RTWgt0Ll1YdNs",
-      "image_credit": "Blazer's Edge",
-      "news": [
-        {
-          "url": "https://www.blazersedge.com/trail-blazers-discussion-game-threads/119200/portland-trail-blazers-trade-analysis-nba",
-          "title": "Put a Player in the Target for Trail Blazers Trade Analysis",
-          "publisher": "Blazer's Edge",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-rH4eeYTQkvtRq_JRqfnJ2PddS2at44dTjCSgU_Efuthfx9RTWgt0Ll1YdNs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMxzZpKZT3KlX9ccgpSEjOuhWZHt59P6qBKQ3Rf2wFSAapG5lWXPazbR-uS9s"
         },
         {
-          "url": "https://ripcityproject.com/anthony-davis-headlines-3-trade-targets-fix-blazers-frontcourt",
-          "title": "Anthony Davis headlines 3 trade targets to fix Blazers' frontcourt",
-          "publisher": "Rip City Project",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwRGN_G482gJgU00Q-y7-eNu3YUYlpv7YA-z0fwCpM_d3VJc5QA5NcyVXBmcY"
-        },
-        {
-          "url": "https://lindyssports.com/nba/portland-trail-blazers/opinion-trail-blazers-show-trade-interest-but-dundon-will-ruin-it",
-          "title": "Opinion: Trail Blazers show trade interest, but Dundon will ruin it",
-          "publisher": "Lyndy's Sports Annuals",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR312WOkTPlMQTs8zp-sPieHcSmHo1VFIIgkFbt3XQJn6oaEuogw5WI-nJhk9k"
-        }
-      ]
-    },
-    {
-      "query": "scoot henderson",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T03:30:00Z",
-      "related_news_urls": [
-        "https://ripcityproject.com/scoot-henderson-playing-way-blazers-future-shaedon-sharpe-expense",
-        "https://sports.yahoo.com/nba/articles/trail-blazers-see-scott-henderson-190047695.html",
-        "https://www.nba.com/watch/video/highlights-from-scoot-henderson-26-point-game?plsrc=nba&game-highlights=0022600340"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvo-ZwZ6fIhaQgIK6Jgb9Ip3y3tnWAAQWL4t8utJ9VzqN4-vqloUQKWA4VQu4",
-      "image_credit": "Rip City Project",
-      "news": [
-        {
-          "url": "https://ripcityproject.com/scoot-henderson-playing-way-blazers-future-shaedon-sharpe-expense",
-          "title": "Scoot Henderson is playing his way into Blazers' future at Shaedon Sharpe's expense",
-          "publisher": "Rip City Project",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvo-ZwZ6fIhaQgIK6Jgb9Ip3y3tnWAAQWL4t8utJ9VzqN4-vqloUQKWA4VQu4"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/trail-blazers-see-scott-henderson-190047695.html",
-          "title": "Trail Blazers' See Scott Henderson Receive Condemning NBA-Wide Criticism",
+          "url": "https://sports.yahoo.com/nfl/articles/dianna-russini-spills-truth-aaron-230738661.html",
+          "title": "Dianna Russini Spills the Truth About Aaron Rodgers Joining the Denver Broncos",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHdn8aHd-8Qu0b1ZgUGBuyW21n9oHbU8H08MSC_CkwDsIOF6fpsFsPO_NCkOo"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/highlights-from-scoot-henderson-26-point-game?plsrc=nba&game-highlights=0022600340",
-          "title": "Highlights From Scoot Henderson 26-Point Game",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJlJhNNKsXXMP-Gfz6f-AlBaSeGDUXsHJE9LW_YeHcLeaMbk1dNiZhc9VX0uY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQB9WwNmiucXN-MFqpLkZfLX__WiJLaItlANVMovZc_0YPN1IOqiGAUsmT7N3w"
         }
       ]
     },
     {
-      "query": "cam spencer",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T03:30:00Z",
+      "query": "gonzaga vs ucla prediction",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T04:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands",
-        "https://www.essentiallysports.com/nba-active-basketball-news-nba-roundup-grizzlies-star-hit-with-twenty-five-thousand-fine-nuggets-hc-in-hot-seat-luka-doncics-nsfw-clash-with-zion-more/",
-        "https://www.nba.com/news/grizzlies-cam-spencer-fined-25k"
+        "https://247sports.com/college/ucla/article/ucla-mens-basketball-gonzaga-preview-293900059/",
+        "https://www.spokesman.com/stories/2026/dec/04/gonzaga-goes-way-back-with-emerging-ucla-point-gua/",
+        "https://sports.yahoo.com/mens-college-basketball/articles/watch-gonzaga-vs-ucla-live-030000439.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZOUI5i5bmo8tCLerT585IRJVZmVWvsTRdd9K1qcR9E3ZWPrUwQuJZcJ1a8sg",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRftcPpRvWGtfVx8Fa4ZpFnx2_sF60LlUV-Qv8ypwzrR_VxM4ZUKs6Tb5nER_o",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/ucla/article/ucla-mens-basketball-gonzaga-preview-293900059/",
+          "title": "UCLA Men's Basketball: Gonzaga Preview",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRftcPpRvWGtfVx8Fa4ZpFnx2_sF60LlUV-Qv8ypwzrR_VxM4ZUKs6Tb5nER_o"
+        },
+        {
+          "url": "https://www.spokesman.com/stories/2026/dec/04/gonzaga-goes-way-back-with-emerging-ucla-point-gua/",
+          "title": "Gonzaga goes way back with emerging UCLA point guard Trent Perry | Key matchup",
+          "publisher": "The Spokesman-Review",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ9Tg-OzSemLjQIuv9Mb9INRCnGlHEbvKaL6YPM685gxsgR6aCVDtR0Z63Iik"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-gonzaga-vs-ucla-live-030000439.html",
+          "title": "How to watch Gonzaga vs UCLA: Live stream NCAA Men’s College Basketball, TV channel",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGXtKxCw-9PoiTl_RXtBqI2hipExxzRYBsxsR0kT1ONG-T0xDYLuL9qOn_mKk"
+        }
+      ]
+    },
+    {
+      "query": "delisted games",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T04:00:00Z",
+      "related_news_urls": [
+        "https://www.purexbox.com/news/2026/12/nine-xbox-delistings-and-server-closures-are-planned-for-december-2026",
+        "https://www.purexbox.com/news/2026/11/eight-xbox-delistings-and-server-closures-are-planned-for-december-2026",
+        "https://www.pushsquare.com/news/2026/12/these-15plus-ps5-games-will-be-delisted-in-december-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBOIHkY6RVpPMKN0WRqGuGuCsOXelvQ5kXt_DujFWD5y2njNtjPj-teJlt__s",
+      "image_credit": "Pure Xbox",
+      "news": [
+        {
+          "url": "https://www.purexbox.com/news/2026/12/nine-xbox-delistings-and-server-closures-are-planned-for-december-2026",
+          "title": "Nine Xbox Delistings & Server Closures Are Planned For December 2026",
+          "publisher": "Pure Xbox",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBOIHkY6RVpPMKN0WRqGuGuCsOXelvQ5kXt_DujFWD5y2njNtjPj-teJlt__s"
+        },
+        {
+          "url": "https://www.purexbox.com/news/2026/11/eight-xbox-delistings-and-server-closures-are-planned-for-december-2026",
+          "title": "Eight Xbox Delistings & Server Closures Are Planned For December 2026",
+          "publisher": "Pure Xbox",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKxJD7bTEXJ3rQjrHoJjruGjuKVI_UeG-OpZDIwv6kB2QoSS0X7T5XqQsqgvs"
+        },
+        {
+          "url": "https://www.pushsquare.com/news/2026/12/these-15plus-ps5-games-will-be-delisted-in-december-2026",
+          "title": "These 15+ PS5 Games Will Be Delisted in December 2026",
+          "publisher": "Push Square",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHMssQGCQpJZ6gPjiT_8oNKIosG93TEn_PdhXApRm3ihr5plorVyQ7_XEC7ds"
+        }
+      ]
+    },
+    {
+      "query": "la kings",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T04:00:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/utah-mammoth-los-angeles-kings-game-preview-december-5-2026",
+        "https://lakingsinsider.com/2026/12/05/12-5-preview-kings-straddling-the-comeback-line-speed-attitude-turcotte-forsberg-in-31-on-first-win/",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/utah-mammoth-vs-los-angeles-kings-prediction-odds-2026-12-05/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/utah-mammoth-los-angeles-kings-game-preview-december-5-2026",
+          "title": "Mammoth at Kings projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://lakingsinsider.com/2026/12/05/12-5-preview-kings-straddling-the-comeback-line-speed-attitude-turcotte-forsberg-in-31-on-first-win/",
+          "title": "12/5 Preview - Kings Straddling The Comeback Line + \"Speed & Attitude\", Turcotte & Forsberg In, 31 On First Win",
+          "publisher": "LA Kings Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKA_5428v2SeVmVLl24bK3LFY7zqRT0wL0Y81ghZRX5c1Uq4HNSsyzsCQy-eo"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/utah-mammoth-vs-los-angeles-kings-prediction-odds-2026-12-05/",
+          "title": "Utah Mammoth vs Los Angeles Kings Prediction, Picks & Odds | 05 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJUiNzhGf6q9U4u__xDi-yhniiIN271MuLo1YdYhE9Y89w0o7bXvLuXTQek6w"
+        }
+      ]
+    },
+    {
+      "query": "isaiah stewart",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T04:00:00Z",
+      "related_news_urls": [
+        "https://www.freep.com/story/sports/nba/pistons/2026/12/03/isaiah-stewart-detroit-pistons-memphis-grizzlies/93064511007/",
+        "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/02/pistons-spoil-isaiah-stewarts-return-in-victory-vs-grizzlies/93060454007/",
+        "https://pistonpowered.com/jalen-duren-will-have-wait-his-chance-fight-isaiah-stewart-detroit-pistons"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWYheBzJFy2OTIIJHXAlXvMvCKN2curdoRaTD8ohrvmNIzFh8kVqOsFXhisCQ",
+      "image_credit": "Detroit Free Press",
+      "news": [
+        {
+          "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/03/isaiah-stewart-detroit-pistons-memphis-grizzlies/93064511007/",
+          "title": "Isaiah Stewart's return to face Detroit Pistons highlights the imprint he left",
+          "publisher": "Detroit Free Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWYheBzJFy2OTIIJHXAlXvMvCKN2curdoRaTD8ohrvmNIzFh8kVqOsFXhisCQ"
+        },
+        {
+          "url": "https://www.detroitnews.com/story/sports/nba/pistons/2026/12/02/pistons-spoil-isaiah-stewarts-return-in-victory-vs-grizzlies/93060454007/",
+          "title": "Pistons spoil Isaiah Stewart’s emotional return in win vs. Grizzlies",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzlFyYaVv97_fM19ACFdHVF76DQ2Yziib63B_H1smWvcLnUQZ7ErOgTOf3Gf4"
+        },
+        {
+          "url": "https://pistonpowered.com/jalen-duren-will-have-wait-his-chance-fight-isaiah-stewart-detroit-pistons",
+          "title": "Jalen Duren will have to wait for his chance to fight Isaiah Stewart",
+          "publisher": "PistonPowered",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3OozsX6yPTEucyLXnqVmnbDC7yWKR1hT_GiHzsA8b8zaKAPNzG0oDIzIDfEU"
+        }
+      ]
+    },
+    {
+      "query": "micah potter",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T04:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/recap/_/gameId/401910089",
+        "https://www.nba.com/watch/video/game-recap-trailblazers-118-jazz-109-dec-3",
+        "https://www.oregonlive.com/blazers/2026/12/joe-freemans-3-takeaways-from-trail-blazers-win-over-jazz.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2OUC94S7yOaZM_W9-hUkbrbtBbm1Wlk7zFsIhSsIXUC-bcD2_OTDu3mkt-Vc",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nba/story/_/id/50668839/grizzlies-cam-spencer-fined-25k-kicking-bottle-stands",
-          "title": "Cam Spencer fined $25K for booting water bottle into stands after Grizzlies' loss",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910089",
+          "title": "Trail Blazers 118-109 Jazz (Dec 3, 2026) Game Recap",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZOUI5i5bmo8tCLerT585IRJVZmVWvsTRdd9K1qcR9E3ZWPrUwQuJZcJ1a8sg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2OUC94S7yOaZM_W9-hUkbrbtBbm1Wlk7zFsIhSsIXUC-bcD2_OTDu3mkt-Vc"
         },
         {
-          "url": "https://www.essentiallysports.com/nba-active-basketball-news-nba-roundup-grizzlies-star-hit-with-twenty-five-thousand-fine-nuggets-hc-in-hot-seat-luka-doncics-nsfw-clash-with-zion-more/",
-          "title": "NBA Roundup: Grizzlies Star Hit With $25K Fine, 76ers Star's Career High Night, Luka Doncic’s NSFW Clash With Zion & More",
-          "publisher": "EssentiallySports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdtnaeJtBnpP1KMZOdl4V4eI6TGH2e1NExWoWAJIrYX3ch2U_KL128zreAoN4"
-        },
-        {
-          "url": "https://www.nba.com/news/grizzlies-cam-spencer-fined-25k",
-          "title": "Grizzlies' Cam Spencer fined $25K for kicking water bottle into stands",
+          "url": "https://www.nba.com/watch/video/game-recap-trailblazers-118-jazz-109-dec-3",
+          "title": "Game Recap: Trail Blazers 118, Jazz 109 (Dec. 3)",
           "publisher": "NBA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHYmxLu49x9cBYIeWCXGrLre9sR3yQhtSl7fRL_-FJZ315kgOMlI5R0z9Ve6w"
-        }
-      ]
-    },
-    {
-      "query": "trust",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T03:30:00Z",
-      "related_news_urls": [
-        "https://www.oregonlive.com/business/2026/12/liz-weston-how-can-i-help-my-survivors-avoid-long-waits-to-access-my-accounts.html",
-        "https://247wallst.com/personal-finance/2026/12/05/theyll-pay-a-lawyer-3000-for-a-living-trust-so-the-kids-can-skip-probate-if-the-deed-to-the-house-is-never-retitled-into-the-trust-the-house-can-still-end-up-in-probate/",
-        "https://www.thenorthwestern.com/story/special/contributor-content/2026/12/04/how-trust-can-be-earned-in-digital-spaces/93091203007/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf4xSgyPk6p-CFkZa_pyb0V1eeCam51SBao-UXdtK-WUsfLTAenHKpQB88eCI",
-      "image_credit": "OregonLive.com",
-      "news": [
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEimy5nicb6lDGyJ8PFJYGOpM1VeDOEqoNhq_sy-woCeREz_nJhtCe3Iv5OMk"
+        },
         {
-          "url": "https://www.oregonlive.com/business/2026/12/liz-weston-how-can-i-help-my-survivors-avoid-long-waits-to-access-my-accounts.html",
-          "title": "Liz Weston: How can I help my survivors avoid long waits to access my accounts?",
+          "url": "https://www.oregonlive.com/blazers/2026/12/joe-freemans-3-takeaways-from-trail-blazers-win-over-jazz.html",
+          "title": "The 3 big takeaways from the Blazers' absurd win over the Jazz",
           "publisher": "OregonLive.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRf4xSgyPk6p-CFkZa_pyb0V1eeCam51SBao-UXdtK-WUsfLTAenHKpQB88eCI"
-        },
-        {
-          "url": "https://247wallst.com/personal-finance/2026/12/05/theyll-pay-a-lawyer-3000-for-a-living-trust-so-the-kids-can-skip-probate-if-the-deed-to-the-house-is-never-retitled-into-the-trust-the-house-can-still-end-up-in-probate/",
-          "title": "They'll Pay a Lawyer $3,000 for a Living Trust So the Kids Can Skip Probate. If the Deed to the House Is Never Retitled Into the Trust, the House Can Still End Up in Probate",
-          "publisher": "24/7 Wall St.",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC1bngIsZdjlJzgk3grW9Z3XZFp-5XuhFd39Q_cdYE0eDxVcg4Dh-FfpApbnY"
-        },
-        {
-          "url": "https://www.thenorthwestern.com/story/special/contributor-content/2026/12/04/how-trust-can-be-earned-in-digital-spaces/93091203007/",
-          "title": "How Trust Can Be Earned in Digital Spaces",
-          "publisher": "Oshkosh Northwestern",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROSzCrkGfWEIWwe-OZQTyPM8mTsgLk5_nwptfP4GtCHvJ_miMGF8cnn9hjjko"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNikand5n7O8wCeFnWRqal0crh8qQg81kl5ZSaA-oHT4Lv6amWaQadcD5b7IA"
         }
       ]
     },
     {
-      "query": "singer",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-06T03:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
-        "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-        "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWQIuOETQSXN_8IaXrs9CEnM5R7hCXfvNZLvCyC_LVs83zWShQEJH87_o5HZE",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/04/us/politics/trump-billie-holiday-posthumous-pardon.html",
-          "title": "Billie Holiday Receives Posthumous Pardon From Trump",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWQIuOETQSXN_8IaXrs9CEnM5R7hCXfvNZLvCyC_LVs83zWShQEJH87_o5HZE"
-        },
-        {
-          "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-          "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-          "publisher": "NPR",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqpJiTghNwpNTh_Iv2PV9Nml8uWzpFmsBrcdtbqRDZlbU7OkiqHRbOV_N3TUI"
-        },
-        {
-          "url": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
-          "title": "Donald Trump posthumously pardons jazz great Billie Holiday",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNwg2NV3Nbo9IzI4jWAjMBJLj1ausAjXlobcRh_nJkCU37CGccbGr1a1C0a5A"
-        }
-      ]
-    },
-    {
-      "query": "illinois volleyball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T03:20:00Z",
-      "related_news_urls": [
-        "https://fightingillini.com/news/2026/12/4/volleyball-illinois-cruises-to-ncaa-tournament-first-round-sweep-over-colorado",
-        "https://www.arkansasonline.com/news/2026/dec/04/fayetteville-native-phelan-helps-illinois-reach/",
-        "https://www.news-gazette.com/sports/aguayo-helps-illinois-sweep-colorado-in-ncaa-tournament-opener/article_d8c91412-e552-4015-ab68-1a1a583ecd93.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMGflvtRdXWjRA9M7Y_eLPk-lOJH5zqOSb0AZtorerq--7cbV3Rl6T4BeQUrc",
-      "image_credit": "University of Illinois Athletics",
-      "news": [
-        {
-          "url": "https://fightingillini.com/news/2026/12/4/volleyball-illinois-cruises-to-ncaa-tournament-first-round-sweep-over-colorado",
-          "title": "Illinois Cruises to NCAA Tournament First-Round Sweep Over Colorado",
-          "publisher": "University of Illinois Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMGflvtRdXWjRA9M7Y_eLPk-lOJH5zqOSb0AZtorerq--7cbV3Rl6T4BeQUrc"
-        },
-        {
-          "url": "https://www.arkansasonline.com/news/2026/dec/04/fayetteville-native-phelan-helps-illinois-reach/",
-          "title": "Fayetteville native Phelan helps Illinois reach NCAA volleyball tournament",
-          "publisher": "The Arkansas Democrat-Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRAWk-XIHqZwxbVLHFa1ad4tI_eIF77hIIyLm0tegS_lwL7DmvkD59vtxNa-E"
-        },
-        {
-          "url": "https://www.news-gazette.com/sports/aguayo-helps-illinois-sweep-colorado-in-ncaa-tournament-opener/article_d8c91412-e552-4015-ab68-1a1a583ecd93.html",
-          "title": "Aguayo helps Illinois sweep Colorado in NCAA tournament opener",
-          "publisher": "The News-Gazette",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQshhHrHX2M9d2Ck_NUPxYR3qZ8jKta-yYPrdGbYy_RvcCsZlTHoEDwW2qn8Ik"
-        }
-      ]
-    },
-    {
-      "query": "cherry creek football",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T03:20:00Z",
-      "related_news_urls": [
-        "https://www.maxpreps.com/co/football/game/cherry-creek-greenwood-village-vs-valor-christian-highlands-ranch/12-5-2026/?c=6c58b559-3f35-473a-bb9e-e2c1c077fe4e",
-        "https://www.si.com/high-school/colorado/valor-christian-vs-cherry-creek-live-updates-colorado-high-school-football-01m94bnw9q3m",
-        "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2192690"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRp4Wepw7spT8_HqRMfeA_HfHTi36S23PF4hQ7PT92R-KJCYtaYIVsvPjCPDxw",
-      "image_credit": "MaxPreps",
-      "news": [
-        {
-          "url": "https://www.maxpreps.com/co/football/game/cherry-creek-greenwood-village-vs-valor-christian-highlands-ranch/12-5-2026/?c=6c58b559-3f35-473a-bb9e-e2c1c077fe4e",
-          "title": "Valor Christian Varsity Football vs. Cherry Creek",
-          "publisher": "MaxPreps",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRp4Wepw7spT8_HqRMfeA_HfHTi36S23PF4hQ7PT92R-KJCYtaYIVsvPjCPDxw"
-        },
-        {
-          "url": "https://www.si.com/high-school/colorado/valor-christian-vs-cherry-creek-live-updates-colorado-high-school-football-01m94bnw9q3m",
-          "title": "Valor Christian vs. Cherry Creek Live Updates: Colorado High School Football",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZNWnqq6_B4hwi1K-nvRYnwdoxSxHgk1ldTWYs0jlDJjLSsvPR1cX-G7FTvVI"
-        },
-        {
-          "url": "https://www.cochraneeagle.ca/classifieds/homes-rentals-and-real-estate/cochrane-open-houses/2192690",
-          "title": "Cherry Creek Bruins CHSAA Class 5A high school football state championship Live updates",
-          "publisher": "Cochrane Eagle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRdQybB4YsddCr_AMph8ba-CaH47dzHp_kr26LkujiJ6TWh10IsmliJVxpYm4"
-        }
-      ]
-    },
-    {
-      "query": "vergil ortiz",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T03:10:00Z",
-      "related_news_urls": [
-        "https://www.ringmagazine.com/news/vergil-ortiz-blames-jermell-charlo-for-fight-not-happening-6yS7I7cJoGoslJrZubV7Wg",
-        "https://suaragarut.id/en/ortiz-charlo-fight-delay",
-        "https://www.yardbarker.com/boxing/articles/vergil_ortiz_jr_on_potentially_facing_jermell_charlo_ive_been_trying_to_fight_him_forever/s1_17348_44668203"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-z-N8X6H_iHcO6CHx8vEj5EJ4dp4Oz2IiwlTN4Nxu7CFqBB2dvJie2He1rgk",
-      "image_credit": "www.ringmagazine.com",
-      "news": [
-        {
-          "url": "https://www.ringmagazine.com/news/vergil-ortiz-blames-jermell-charlo-for-fight-not-happening-6yS7I7cJoGoslJrZubV7Wg",
-          "title": "Vergil Ortiz blames Jermell Charlo for fight not happening",
-          "publisher": "www.ringmagazine.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-z-N8X6H_iHcO6CHx8vEj5EJ4dp4Oz2IiwlTN4Nxu7CFqBB2dvJie2He1rgk"
-        },
-        {
-          "url": "https://suaragarut.id/en/ortiz-charlo-fight-delay",
-          "title": "Vergil Ortiz Blames Charlo for Fight Delay",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsWubaEmYhxNoaXR57IHDRxkv14XPT2y90MNyvIVOCl2gsor8BRqxQViU5LoE"
-        },
-        {
-          "url": "https://www.yardbarker.com/boxing/articles/vergil_ortiz_jr_on_potentially_facing_jermell_charlo_ive_been_trying_to_fight_him_forever/s1_17348_44668203",
-          "title": "Vergil Ortiz Jr on Potentially Facing Jermell Charlo: ‘Ive been Trying to Fight Him Forever’",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLf6QrLTorum4YV5es6mm5QgllyoxNf40xbbVG5h2iqWAZLxhMt0A0BeMXuUs"
-        }
-      ]
-    },
-    {
-      "query": "john mulaney",
+      "query": "la mansion vip tabla",
       "approx_searches": "1000+",
-      "published_at": "2026-12-06T03:10:00Z",
+      "published_at": "2026-12-06T03:50:00Z",
       "related_news_urls": [
-        "https://people.com/olivia-munn-and-john-mulaney-share-a-peek-at-their-new-elf-and-the-shelf-tradition-so-begins-my-three-hours-of-unpaid-overtime-12299413",
-        "https://www.realtor.com/news/celebrity-real-estate/olivia-munn-inside-family-home-john-mulaney-christmas-celebrations/",
-        "https://demokratis.co.id/en/olivia-munn-family-cancer-advocacy"
+        "https://www.infobae.com/mexico/2026/12/03/la-mansion-vip-2-asi-va-la-tabla-de-posiciones-y-quien-esta-en-el-fondo-hoy-miercoles-2-de-diciembre/",
+        "https://www.razon.com.mx/entretenimiento/2026/12/04/como-van-las-votaciones-de-la-mansion-vip-hoy-4-de-diciembre-2026/",
+        "https://abcnoticias.mx/show/2026/12/5/filtran-al-posible-cuarto-eliminado-de-la-mansion-vip-2-quien-saldria-297638.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9SclBobkVbtuy00l6msFms6jdwM3jqddxPiInRx9ox0_slGL4dYIc9DBb9Y",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiUfzz2qVp5vwZZrT--KemcoXBQDu7N-iTvQv4WJbClXWe9jM1W3WKpA8JNbY",
+      "image_credit": "Infobae",
       "news": [
         {
-          "url": "https://people.com/olivia-munn-and-john-mulaney-share-a-peek-at-their-new-elf-and-the-shelf-tradition-so-begins-my-three-hours-of-unpaid-overtime-12299413",
-          "title": "Olivia Munn and John Mulaney Share a Peek at Their First Elf on the Shelf Creation",
-          "publisher": "People.com",
+          "url": "https://www.infobae.com/mexico/2026/12/03/la-mansion-vip-2-asi-va-la-tabla-de-posiciones-y-quien-esta-en-el-fondo-hoy-miercoles-2-de-diciembre/",
+          "title": "La Mansión VIP 2: así va la tabla de posiciones y quién está en el fondo hoy miércoles 2 de diciembre",
+          "publisher": "Infobae",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9SclBobkVbtuy00l6msFms6jdwM3jqddxPiInRx9ox0_slGL4dYIc9DBb9Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiUfzz2qVp5vwZZrT--KemcoXBQDu7N-iTvQv4WJbClXWe9jM1W3WKpA8JNbY"
         },
         {
-          "url": "https://www.realtor.com/news/celebrity-real-estate/olivia-munn-inside-family-home-john-mulaney-christmas-celebrations/",
-          "title": "Olivia Munn Shares a Sweet Glimpse Inside Her Family Home",
-          "publisher": "Realtor.com",
+          "url": "https://www.razon.com.mx/entretenimiento/2026/12/04/como-van-las-votaciones-de-la-mansion-vip-hoy-4-de-diciembre-2026/",
+          "title": "¿Cómo van las votaciones de La Mansión VIP hoy 4 de diciembre 2026?",
+          "publisher": "La Razón de México",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3HeNFJvUWFQyEWhofQKHL1qL09-v28h8gwajI8X4D_ErmTl4CD6BOETOTd_M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT10uohXf2h0QNP-Y8_dcoZjsVZFC81P2GGP-SFAb3ucb7h6b-otE5WtVOHCR4"
         },
         {
-          "url": "https://demokratis.co.id/en/olivia-munn-family-cancer-advocacy",
-          "title": "Olivia Munn Balances Family Life With Breast Cancer Advocacy",
-          "publisher": "Demokratis.co.id",
+          "url": "https://abcnoticias.mx/show/2026/12/5/filtran-al-posible-cuarto-eliminado-de-la-mansion-vip-2-quien-saldria-297638.html",
+          "title": "Filtran al posible cuarto eliminado de La Mansión VIP 2; ¿quién saldría?",
+          "publisher": "ABC Noticias",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_qO5X9iX3Lu887F6d0y8KfcqFIr5OuJOB6Og34P33Lo84wy0_I2qUmiklu6Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEMZ71qYSLgaZ489YE_Lmv-FCf0VVoHkdiF2PGGRCeZW_RrbuUHuCMzBlE_-c"
+        }
+      ]
+    },
+    {
+      "query": "memphis grizzlies vs portland trail blazers match player stats",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-06T03:50:00Z",
+      "related_news_urls": [
+        "https://www.nba.com/game/bos-vs-det-0022601201/box-score",
+        "https://www.nba.com/game/0022601201",
+        "https://www.nba.com/game/mem-vs-por-0022601204"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwwSaZOqGo66NX9YEADFD7-2tUJFr3hjag5lpjMnZ1eWBKEvllj2fBCUslL_0",
+      "image_credit": "NBA.com",
+      "news": [
+        {
+          "url": "https://www.nba.com/game/bos-vs-det-0022601201/box-score",
+          "title": "Boston Celtics vs Detroit Pistons Dec 5, 2026 Box Scores",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwwSaZOqGo66NX9YEADFD7-2tUJFr3hjag5lpjMnZ1eWBKEvllj2fBCUslL_0"
+        },
+        {
+          "url": "https://www.nba.com/game/0022601201",
+          "title": "LIVE | Celtics 4, Pistons 0",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDMRsvglT4Yr2sbj1pdS2WOT-N_Y-d3A9UBVGK-RqGxeA0n8-pWKqnUfTWr4E"
+        },
+        {
+          "url": "https://www.nba.com/game/mem-vs-por-0022601204",
+          "title": "LIVE | Grizzlies 29, Trail Blazers 28",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvwps-0DEaKC-dYO6eQHA1Z24sqDxeyEkYxdzWMCU1J_6wSjU5Pfd36c1Bfgs"
+        }
+      ]
+    },
+    {
+      "query": "tornado watch arkansas",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T03:50:00Z",
+      "related_news_urls": [
+        "https://www.kark.com/weather/arkansas-storm-team-alert-day-late-today-overnight/",
+        "https://www.ksla.com/2026/12/04/strong-storms-possible-parts-arklatex-saturday-night/",
+        "https://www.4029tv.com/article/severe-storms-possible-evening-overnight/74620790"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSkxYDsLnU7yRUCTmBxztnFRh3aTUu0Ycg0QxvIOrBHhASl7xq66fy_kZbibo",
+      "image_credit": "KARK",
+      "news": [
+        {
+          "url": "https://www.kark.com/weather/arkansas-storm-team-alert-day-late-today-overnight/",
+          "title": "Arkansas Storm Team Alert Day Late Today & Overnight",
+          "publisher": "KARK",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSkxYDsLnU7yRUCTmBxztnFRh3aTUu0Ycg0QxvIOrBHhASl7xq66fy_kZbibo"
+        },
+        {
+          "url": "https://www.ksla.com/2026/12/04/strong-storms-possible-parts-arklatex-saturday-night/",
+          "title": "SEVERE STORMS possible for parts of the ArkLaTex Saturday night",
+          "publisher": "KSLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ-kAhO_c_CmxItq4sH-ebPurfDcZkrdkUXtgA5b57QnDnRdMDdb9TNZukSyk"
+        },
+        {
+          "url": "https://www.4029tv.com/article/severe-storms-possible-evening-overnight/74620790",
+          "title": "Severe storms possible this evening and overnight - KHBS",
+          "publisher": "khbs",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIvSHYpWdgwj_GWKifwlYbm4dNjqaDw9SMQhXVIrIf-VJX-DZUX7voXDuhOLY"
+        }
+      ]
+    },
+    {
+      "query": "anya taylor-joy",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T03:50:00Z",
+      "related_news_urls": [
+        "https://www.elle.com/culture/celebrities/a74569018/zendaya-dune-part-three-premiere-looks/",
+        "https://deadline.com/gallery/dune-part-three-berlin-photos-zendaya-timothee/",
+        "https://www.instyle.com/zendaya-ditches-pants-thigh-high-black-leather-boots-dune-part-3-berlin-12342515"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAvfxR6uwdgvJjd_P9IQLYb-OT-OuzPuBA_jsHcfRTzsylznPWbW1-40XpiqI",
+      "image_credit": "ELLE",
+      "news": [
+        {
+          "url": "https://www.elle.com/culture/celebrities/a74569018/zendaya-dune-part-three-premiere-looks/",
+          "title": "Zendaya Wore 2 Custom Looks at the ‘Dune: Part Three’ L.A. Premiere",
+          "publisher": "ELLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAvfxR6uwdgvJjd_P9IQLYb-OT-OuzPuBA_jsHcfRTzsylznPWbW1-40XpiqI"
+        },
+        {
+          "url": "https://deadline.com/gallery/dune-part-three-berlin-photos-zendaya-timothee/",
+          "title": "‘Dune: Part Three’ Berlin Premiere Photos: Zendaya, Anya Taylor-Joy, Timothée Chalamet, Florence Pugh & More",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8Yrz6pFKbkIrULJV-DI2pGR1u4Af0akvAQXa1LjVVvsk_KjWqf6PtLmCHCXs"
+        },
+        {
+          "url": "https://www.instyle.com/zendaya-ditches-pants-thigh-high-black-leather-boots-dune-part-3-berlin-12342515",
+          "title": "Zendaya Ditches Her Pants While Posing in Nothing but Thigh-High Leather Boots and Edgy Black Jacket",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoTeJwTdX9BSLvmhWAeYsKnvATLFkmO8qalREp2uX3WggTHTsdDOGluCOXY4g"
         }
       ]
     }
