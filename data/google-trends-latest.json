@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T06:01:17.275564Z",
+  "checked_at": "2026-12-06T06:36:30.456733Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "bucks vs jazz",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-06T06:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nba/articles/bucks-vs-jazz-injury-report-000928993.html",
+        "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/22ecc766-16e9-44b7-8a48-2f0cd1aead2a/",
+        "https://utahjazz.com/news/preview-utah-jazz-host-milwaukee-bucks"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6n3dxcAt0uJ6DGJmFKHzcVGlNSjCgN_x8WwjUNLOwa2wPBKChaxUpo2MJIBg",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nba/articles/bucks-vs-jazz-injury-report-000928993.html",
+          "title": "Bucks vs. Jazz Injury Report: 5 Players Ruled Out",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6n3dxcAt0uJ6DGJmFKHzcVGlNSjCgN_x8WwjUNLOwa2wPBKChaxUpo2MJIBg"
+        },
+        {
+          "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/22ecc766-16e9-44b7-8a48-2f0cd1aead2a/",
+          "title": "December 12, 2026: Philadelphia vs Orlando: 1st Half Men's Pro Basketball Prediction Market",
+          "publisher": "Robinhood",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXMIKcO2n3dWJB490cmqDVmWzU5ytVbbtUI69VJN9b34OokkycpbGU4S4ilr4"
+        },
+        {
+          "url": "https://utahjazz.com/news/preview-utah-jazz-host-milwaukee-bucks",
+          "title": "Preview: Utah Jazz Host Milwaukee Bucks",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSM3Q2ZoE-vLGsDA6jxJk8SSyrDrxMq_EXLy1IrNl02KTx7GWDRRQ9rS-j25Mk"
+        }
+      ]
+    },
+    {
+      "query": "netanyahu",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T06:10:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
+        "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+        "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG936sNXZ0mV-TViey8ipuSZMnBJEpNVSujJILVwlGW-0sLqJSK1YKBn-eJ3s",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
+          "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG936sNXZ0mV-TViey8ipuSZMnBJEpNVSujJILVwlGW-0sLqJSK1YKBn-eJ3s"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+          "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdIVDp1zy6p7W5Yb1uo3a4FKkqsqocwnLDKCop9mcDCUBQeMrZvedWw75TiZ0"
+        },
+        {
+          "url": "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel",
+          "title": "Gadi Eisenkot’s Path to Power in Israel",
+          "publisher": "The New Yorker",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJXdFHqAelxRGZS1JQjydX0m_UC_BUDSWwhq_6drTGOIz9GMAFu-FNISmbsWU"
+        }
+      ]
+    },
+    {
+      "query": "margot robbie",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T06:10:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/pedro-pascal-recalls-margot-robbie-035634196.html",
+        "https://deadline.com/2026/12/pedro-pascal-margot-robbie-insulted-behemoth-cello-practice-1237240255/",
+        "https://ew.com/pedro-pascal-margot-robbie-roasted-cello-playing-skills-12323568"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZMjl2BpPgFejyZMMz7BFgf98MVfRI4A8kexorJ6g4ywR267mgZhu2F2ILsoc",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/pedro-pascal-recalls-margot-robbie-035634196.html",
+          "title": "Pedro Pascal Recalls Margot Robbie Telling Him She’d Overheard an ‘Awful’ Cello Player Practice — Not Knowing It Was Him",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZMjl2BpPgFejyZMMz7BFgf98MVfRI4A8kexorJ6g4ywR267mgZhu2F2ILsoc"
+        },
+        {
+          "url": "https://deadline.com/2026/12/pedro-pascal-margot-robbie-insulted-behemoth-cello-practice-1237240255/",
+          "title": "Pedro Pascal Says Margot Robbie Accidentally Insulted His ‘Behemoth!’ Cello Practice: “It Sounds So Awful!”",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQslyw5o_QnFN-cyLgizJ8fGLH7UqGtoi7nvcL21vOxixyRpYl_AZzkwoJAWRI"
+        },
+        {
+          "url": "https://ew.com/pedro-pascal-margot-robbie-roasted-cello-playing-skills-12323568",
+          "title": "Pedro Pascal says Margot Robbie accidentally roasted his cello-playing skills: ‘It’s so funny’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMWpachLyf0MaT5Gr_OIokUSYxk0oi_apmFKgX_DewP7Wd6Bhsqe_4A-iFZxY"
+        }
+      ]
+    },
     {
       "query": "xaivian lee",
       "approx_searches": "200+",
@@ -77,72 +182,72 @@
       ]
     },
     {
-      "query": "puyallup high school football",
+      "query": "bears vs jaguars",
       "approx_searches": "200+",
       "published_at": "2026-12-06T05:20:00Z",
       "related_news_urls": [
-        "https://www.heraldnet.com/2026/12/04/stars-align-for-lake-stevens-football-heading-into-title-game/",
-        "https://www.oregonlive.com/tv/2026/12/puyallup-vs-lake-stevens-watch-washington-high-school-football-state-title-game-showdown-live-from-seattle.html",
-        "https://www.thejournal425.com/p/the-long-road-to-montlake-inside"
+        "https://sports.yahoo.com/nfl/articles/where-watch-bears-vs-jaguars-060001509.html",
+        "https://www.nytimes.com/athletic/7828156/2026/12/06/jaguars-bears-takeaways-result-score/",
+        "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQytH1BXbgL1iXla4Y3lQaIg8hlm3m0lhgCbbZcB2br70NqvxYjjTdKOhcjiyY",
-      "image_credit": "HeraldNet.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq1cjfHgK8lQoVYbV_6KEg7nrckaxWi53E4rtFHwoGhBgXnhiNtmDV2bv5HNU",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.heraldnet.com/2026/12/04/stars-align-for-lake-stevens-football-heading-into-title-game/",
-          "title": "Stars align for Lake Stevens football heading into title game",
-          "publisher": "HeraldNet.com",
+          "url": "https://sports.yahoo.com/nfl/articles/where-watch-bears-vs-jaguars-060001509.html",
+          "title": "Where to watch Bears vs. Jaguars today: Channel, live stream, time, TV schedule for Week 13 NFL game",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQytH1BXbgL1iXla4Y3lQaIg8hlm3m0lhgCbbZcB2br70NqvxYjjTdKOhcjiyY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq1cjfHgK8lQoVYbV_6KEg7nrckaxWi53E4rtFHwoGhBgXnhiNtmDV2bv5HNU"
         },
         {
-          "url": "https://www.oregonlive.com/tv/2026/12/puyallup-vs-lake-stevens-watch-washington-high-school-football-state-title-game-showdown-live-from-seattle.html",
-          "title": "Puyallup vs. Lake Stevens: Watch Washington high school football state title game showdown live from Seattle",
-          "publisher": "OregonLive.com",
+          "url": "https://www.nytimes.com/athletic/7828156/2026/12/06/jaguars-bears-takeaways-result-score/",
+          "title": "Jaguars-Bears score predictions: Why we like Chicago in sloppy, rainy conditions",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt8lLrckKL3HI5z5yA1k0OsgJTPcXVfoab3JmXcqCe9tkrs6YkcTu-IwhJSq8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR24T6DK8C-RFJ0jJI079hnRx6qrXFLDnGa8S0tYtMo3VJtz4EmTXshWr3S0XE"
         },
         {
-          "url": "https://www.thejournal425.com/p/the-long-road-to-montlake-inside",
-          "title": "The Long Road to Montlake: Inside Lake Stevens Football’s Dual Quest for Revenge and Redemption (4A Title Preview)",
-          "publisher": "The Journal 425",
+          "url": "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13",
+          "title": "Game Preview: Jaguars vs. Bears | 2026 Week 13",
+          "publisher": "Chicago Bears",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQo7dr2nGfNH2REIRQvVxLks0P1lfJzqRR8_AbSpSC7HgwBsP5FfZRjWTzhino"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7Wehg0GzqXK-FotXGlrJT36LfC3kiiU3v08toRrbk6VmjVRVDB0yMU0z1jzk"
         }
       ]
     },
     {
-      "query": "snl cast",
-      "approx_searches": "500+",
+      "query": "northern arizona vs south dakota",
+      "approx_searches": "2000+",
       "published_at": "2026-12-06T05:10:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html",
-        "https://www.reutersconnect.com/item/ny-2026-american-museum-of-natural-history-museum-gala-arrivals/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwNUZRNkc",
-        "https://wwd.com/eye/parties/american-museum-of-natural-history-gala-2026-1239480539/"
+        "https://www.ncaa.com/live-updates/football/fcs/2026-fcs-playoffs-live-updates-schedule-scores-second-round",
+        "https://www.keloland.com/news/local-news/usd-dubbing-playoff-game-dome-after-dark/",
+        "https://www.argusleader.com/picture-gallery/sports/college/south-dakota-state-university/2026/12/05/see-best-moments-south-dakota-state-football-weber-state-fcs-playoffs/93076241007/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9VSvTAyOdh38MT5Enbl_Gf8_b5hjvNBevd9Sl2jA6Vcl6f_opcn1T69SDP7U",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYL9KCTprqAi-6gvVp2evmyyQ2Z2RbnAQKcB3JLl5VWnp0WLGhSWe75xecvME",
+      "image_credit": "NCAA.com",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/04/style/museum-natural-history-gala-snl.html",
-          "title": "At the American Museum of Natural History’s Annual Gala, Jack White Rocks Out With the S.N.L. Cast",
-          "publisher": "The New York Times",
+          "url": "https://www.ncaa.com/live-updates/football/fcs/2026-fcs-playoffs-live-updates-schedule-scores-second-round",
+          "title": "2026 FCS playoffs: Live updates, schedule, scores for the second round",
+          "publisher": "NCAA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9VSvTAyOdh38MT5Enbl_Gf8_b5hjvNBevd9Sl2jA6Vcl6f_opcn1T69SDP7U"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYL9KCTprqAi-6gvVp2evmyyQ2Z2RbnAQKcB3JLl5VWnp0WLGhSWe75xecvME"
         },
         {
-          "url": "https://www.reutersconnect.com/item/ny-2026-american-museum-of-natural-history-museum-gala-arrivals/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAwNUZRNkc",
-          "title": "Licensable picture: NY: 2026 American Museum of Natural History Museum Gala - Arrivals",
-          "publisher": "Reuters Connect",
+          "url": "https://www.keloland.com/news/local-news/usd-dubbing-playoff-game-dome-after-dark/",
+          "title": "USD dubbing playoff game ‘Dome After Dark’",
+          "publisher": "KELOLAND.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV2Qz-iPYOCgGyF_UfLudSEHfdPbsdDSFl5ZN6jUnZCEgj4kM29tZubAg1fzk"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlbcKlImkBPOkegr6LAdVc7vjTB8btNHhENgWn0l0UeAGflFYKmdiY_sb4GkA"
         },
         {
-          "url": "https://wwd.com/eye/parties/american-museum-of-natural-history-gala-2026-1239480539/",
-          "title": "The ‘SNL’ Cast Has a Night Out at the American Museum of Natural History",
-          "publisher": "WWD",
+          "url": "https://www.argusleader.com/picture-gallery/sports/college/south-dakota-state-university/2026/12/05/see-best-moments-south-dakota-state-football-weber-state-fcs-playoffs/93076241007/",
+          "title": "South Dakota State vs Weber State, FCS college football playoffs second round",
+          "publisher": "Argus Leader",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSxM4FlsBNzBELiSncYakXX9jJT_JcuXUlq8Bd6uQwGPA6x1UjXiTH12hJHlM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRmN4U7bA3vVz6iZZgwLwoK2vh_wCbcbGWl5fggg5Wh-kbbMa94pM4ZrmsgSQ"
         }
       ]
     },
@@ -182,6 +287,41 @@
       ]
     },
     {
+      "query": "jo bachay hain sang samait lo",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T05:00:00Z",
+      "related_news_urls": [
+        "https://images.dawn.com/news/1196249",
+        "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/01/jo-bachay-hain-sang-samait-lo-review-netflix-pakistan/",
+        "https://www.imdb.com/news/ni66136597/?ref_=int_nwr_1"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRX3-7NBIysXj0OufBV-caeT6H3I5j4NEYcAPlNpGQl0TOhsAsLS3Y0XO8A-Q",
+      "image_credit": "Dawn",
+      "news": [
+        {
+          "url": "https://images.dawn.com/news/1196249",
+          "title": "Netizens show mixed reception for Pakistan's first Netflix original Jo Bachay Hain Sang Samait Lo",
+          "publisher": "Dawn",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRX3-7NBIysXj0OufBV-caeT6H3I5j4NEYcAPlNpGQl0TOhsAsLS3Y0XO8A-Q"
+        },
+        {
+          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/01/jo-bachay-hain-sang-samait-lo-review-netflix-pakistan/",
+          "title": "Review: Netflix’s first Pakistani drama brings global intrigue to a family saga",
+          "publisher": "The National",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE7mwFythzjLRnZ4MgiaeMHl2xqczDz2vKxh3VVpZrRVd8ACetuYpPHKH0WFE"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66136597/?ref_=int_nwr_1",
+          "title": "Echoes: 5 Reasons Jo Bachay Hain Sang Samait Lo Has Our Attention",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFP92jFvmZCVjXsSRstU4jsI4F4ewKJOCbgh7hRu41dECuHa8uhIX_YBSoGBk"
+        }
+      ]
+    },
+    {
       "query": "utsa coach",
       "approx_searches": "1000+",
       "published_at": "2026-12-06T05:00:00Z",
@@ -212,147 +352,7 @@
           "title": "UTSA to name FAU’s Zach Kittley next head football coach: Source - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS044TaSeRokxIY06_DkibPCbjJ6-S9lQ7Rvs2NxiOYPIy3lLiAxzTJRaD0l4"
-        }
-      ]
-    },
-    {
-      "query": "jo bachay hain sang samait lo",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T05:00:00Z",
-      "related_news_urls": [
-        "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/01/jo-bachay-hain-sang-samait-lo-review-netflix-pakistan/",
-        "https://www.imdb.com/news/ni66136597/?ref_=int_nwr_1",
-        "https://www.ndtv.com/entertainment/jo-bache-hain-sang-samait-lo-internet-compares-fawad-khan-mahira-khans-pakistani-series-to-karan-johars-2000s-films-12420945"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE7mwFythzjLRnZ4MgiaeMHl2xqczDz2vKxh3VVpZrRVd8ACetuYpPHKH0WFE",
-      "image_credit": "The National",
-      "news": [
-        {
-          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/01/jo-bachay-hain-sang-samait-lo-review-netflix-pakistan/",
-          "title": "Review: Netflix’s first Pakistani drama brings global intrigue to a family saga",
-          "publisher": "The National",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE7mwFythzjLRnZ4MgiaeMHl2xqczDz2vKxh3VVpZrRVd8ACetuYpPHKH0WFE"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66136597/?ref_=int_nwr_1",
-          "title": "Echoes: 5 Reasons Jo Bachay Hain Sang Samait Lo Has Our Attention",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFP92jFvmZCVjXsSRstU4jsI4F4ewKJOCbgh7hRu41dECuHa8uhIX_YBSoGBk"
-        },
-        {
-          "url": "https://www.ndtv.com/entertainment/jo-bache-hain-sang-samait-lo-internet-compares-fawad-khan-mahira-khans-pakistani-series-to-karan-johars-2000s-films-12420945",
-          "title": "Jo Bache Hain Sang Samait Lo: Internet Compares Fawad Khan-Mahira Khan's Pakistani Series To Karan Johar's 2000s Films",
-          "publisher": "NDTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDkMfL401WMZA642119y7cPOwVzSyMF1RanDBd39m4Y-5Jdm_VGcBh0dlo4M0"
-        }
-      ]
-    },
-    {
-      "query": "robert de niro",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T04:50:00Z",
-      "related_news_urls": [
-        "https://lithub.com/when-robert-de-niro-met-martin-scorsese/",
-        "https://bookandfilmglobe.com/film/stop-hating-the-fockers/",
-        "https://www.escalontimes.com/209-living/ariana-grande-gives-a-moribund-franchise-a-pair-of-shock-paddles/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRzzQoesfjoVOF_7uzWEt74rIKWjJ6U1fyW9tQ-YMtsXmtr69C91ACh1ggKZw",
-      "image_credit": "Literary Hub",
-      "news": [
-        {
-          "url": "https://lithub.com/when-robert-de-niro-met-martin-scorsese/",
-          "title": "When Robert De Niro Met Martin Scorsese",
-          "publisher": "Literary Hub",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRzzQoesfjoVOF_7uzWEt74rIKWjJ6U1fyW9tQ-YMtsXmtr69C91ACh1ggKZw"
-        },
-        {
-          "url": "https://bookandfilmglobe.com/film/stop-hating-the-fockers/",
-          "title": "Stop Hating ‘The Fockers’",
-          "publisher": "Book and Film Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_A9tN_IfOM261MrMkj46YVA7qtDm--8mX-KdDw0YXp3b0KdyJc1_IbcdTlwM"
-        },
-        {
-          "url": "https://www.escalontimes.com/209-living/ariana-grande-gives-a-moribund-franchise-a-pair-of-shock-paddles/",
-          "title": "Ariana Grande gives a moribund franchise a pair of shock paddles",
-          "publisher": "Escalon Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxxY_s_wYI5bRBqvFnpkpOZXTmcktDUexhh_DYiUr_tGnpj3O9ML33Kz9eHjc"
-        }
-      ]
-    },
-    {
-      "query": "liga mx final",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T04:50:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17593926/liga-mx-final-apertura-2026-horarios-bracket",
-        "https://es-us.noticias.yahoo.com/deportes/cu%C3%A1ndo-juega-cruz-azul-final-045618398.html",
-        "https://mexico.as.com/videos/christian-martinoli-arremete-contra-la-liga-mx-el-calendario-es-una-porqueria-f202612-v/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRIrazjTibToalZDmXqXMCq2lG58hCGIbwm3-fvuFX3uBDy2BFmyN8I2m9US8",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17593926/liga-mx-final-apertura-2026-horarios-bracket",
-          "title": "Liga MX: Así se ve la Final del Apertura 2026, al momento",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRIrazjTibToalZDmXqXMCq2lG58hCGIbwm3-fvuFX3uBDy2BFmyN8I2m9US8"
-        },
-        {
-          "url": "https://es-us.noticias.yahoo.com/deportes/cu%C3%A1ndo-juega-cruz-azul-final-045618398.html",
-          "title": "Cuándo y contra quién juega Cruz Azul la final de la Liguilla del Apertura 2026",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNPggyMrrMxxrtQQDrVNTPyMBmXcmLlJU7KmaUjRa-bDWAyEGLs7qH0KP0Kdo"
-        },
-        {
-          "url": "https://mexico.as.com/videos/christian-martinoli-arremete-contra-la-liga-mx-el-calendario-es-una-porqueria-f202612-v/",
-          "title": "Christian Martinoli arremete contra la Liga MX: “El calendario es una porquería”",
-          "publisher": "AS México",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLrjqKXq_UoQ8zIw9BQWViSGEbIUgOjQJefpP0E5FVqAu5zNNTJe3Mlt7IgaM"
-        }
-      ]
-    },
-    {
-      "query": "usyk",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T04:50:00Z",
-      "related_news_urls": [
-        "https://www.thetimes.com/sport/boxing/article/oleksandr-usyk-fight-tyson-fury-again-anthony-joshua-pclbc8n6v",
-        "https://www.boxingscene.com/articles/oleksandr-usyk-open-to-third-tyson-fury-fight-but-rules-out-anthony-joshua",
-        "https://www.thesun.co.uk/sport/41264961/oleksandr-usyk-anthony-joshua-tyson-fury-fight-brain/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_LajwsX4Je8JN7VPMMKZmCkO5RDzoexOD1i8jM4Sz1QGGqhPCdeV3S8NESE",
-      "image_credit": "The Times",
-      "news": [
-        {
-          "url": "https://www.thetimes.com/sport/boxing/article/oleksandr-usyk-fight-tyson-fury-again-anthony-joshua-pclbc8n6v",
-          "title": "Oleksandr Usyk: Fight greedy Fury again? No problem — but never my friend AJ",
-          "publisher": "The Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD_LajwsX4Je8JN7VPMMKZmCkO5RDzoexOD1i8jM4Sz1QGGqhPCdeV3S8NESE"
-        },
-        {
-          "url": "https://www.boxingscene.com/articles/oleksandr-usyk-open-to-third-tyson-fury-fight-but-rules-out-anthony-joshua",
-          "title": "Oleksandr Usyk open to third Tyson Fury fight but rules out Anthony Joshua",
-          "publisher": "BoxingScene",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvR6sMP63IhqQqmFskIqyBPnoEXuzDuckPqcsHPRJtfPrrWDTyt-x4CKsGzTA"
-        },
-        {
-          "url": "https://www.thesun.co.uk/sport/41264961/oleksandr-usyk-anthony-joshua-tyson-fury-fight-brain/",
-          "title": "Oleksandr Usyk makes worrying Anthony Joshua admission ahead of Tyson Fury fight as he reveals vital advice",
-          "publisher": "The Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1tQbAR_xYXEZyr7cwsZzx-cHZ-iDyC2Ayh9GPbbl4VxV0q50X4McYqxUIUwI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKbi0WWsY78C3ebSWnMsEP9OXopcXzgWaskJxrqnIC22KPho2uXsVs4BQy_6c"
         }
       ]
     }
