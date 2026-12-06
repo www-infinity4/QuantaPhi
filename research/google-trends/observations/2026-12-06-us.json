@@ -3,27 +3,139 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T09:01:23.467038Z",
+  "checked_at": "2026-12-06T09:30:39.637086Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "malik nabers",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T09:10:00Z",
+      "related_news_urls": [
+        "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl",
+        "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
+        "https://www.si.com/nfl/giants/onsi/what-the-giants-week-13-elevations-reveal-01m942kt4btf"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Yc2GCtqxYIPY66ouGIj6zKUtGCKWaPFe2uibMnafpW-dWeXDUFZd425Bo6o",
+      "image_credit": "Giants.com",
+      "news": [
+        {
+          "url": "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl",
+          "title": "Injury Report: Statuses for Giants vs. 49ers",
+          "publisher": "Giants.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Yc2GCtqxYIPY66ouGIj6zKUtGCKWaPFe2uibMnafpW-dWeXDUFZd425Bo6o"
+        },
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
+          "title": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJWA3itoUHN3T-l-fUfiqkx2ysnb3bysDOihhoApTVwJnFLlT3MfqJmNA1C6k"
+        },
+        {
+          "url": "https://www.si.com/nfl/giants/onsi/what-the-giants-week-13-elevations-reveal-01m942kt4btf",
+          "title": "What the Giants' Week 13 Elevations Reveal About Malik Nabers and Jordan Stout",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRcMxFuf6m8R24Exhhf3n9FhzNRu2h5L-AItrEjPJX2uJAJukQD8yZcx0DjQI"
+        }
+      ]
+    },
+    {
+      "query": "charlie kirk",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T09:00:00Z",
+      "related_news_urls": [
+        "https://www.washingtonpost.com/politics/2026/12/05/turning-point-usa-build-event-site-expand-campus-with-charlie-kirk-memorial/",
+        "https://www.azfamily.com/2026/12/05/turning-point-usa-announces-major-expansion-phoenix-headquarters/",
+        "https://www.azcentral.com/story/news/politics/arizona/2026/12/05/turning-point-usa-phoenix-headquarters-expansion/93103085007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM6M0k0xT7rMPSogac_Hv2y-qEI3hA1Wm6_VvB5bRzEB-gwimrhjkbzmLpri0",
+      "image_credit": "The Washington Post",
+      "news": [
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/05/turning-point-usa-build-event-site-expand-campus-with-charlie-kirk-memorial/",
+          "title": "Turning Point USA to build event site, expand campus with Charlie Kirk memorial",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM6M0k0xT7rMPSogac_Hv2y-qEI3hA1Wm6_VvB5bRzEB-gwimrhjkbzmLpri0"
+        },
+        {
+          "url": "https://www.azfamily.com/2026/12/05/turning-point-usa-announces-major-expansion-phoenix-headquarters/",
+          "title": "Turning Point USA announces major expansion of Phoenix headquarters",
+          "publisher": "AZ Family",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr6VzzYrIR9TkZjsYPwaYDLy-CkpMTGDPtRzf72pUD1R-ooYSeVtppsUCKxCo"
+        },
+        {
+          "url": "https://www.azcentral.com/story/news/politics/arizona/2026/12/05/turning-point-usa-phoenix-headquarters-expansion/93103085007/",
+          "title": "Turning Point USA plans Phoenix expansion",
+          "publisher": "azcentral.com and The Arizona Republic",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTetTMaGyM2TC_oKjxs_PQnH5lURXuhrXFrnyt8FwP15i1RShF0I7fUqngxfJg"
+        }
+      ]
+    },
+    {
+      "query": "andrew garfield",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T08:50:00Z",
+      "related_news_urls": [
+        "https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/",
+        "https://apnews.com/video/andrew-garfield-ai-takes-the-joy-out-of-the-journey-7a5d8bcb360f4e7dadc1024574e0446b",
+        "https://www.imdb.com/news/ni66138777/?ref_=ttnw_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTBynztTEyQcRksMqjo9A58Wi79HjtVZuA_iWzh-rg86wpJWLaL-xt-arudhM",
+      "image_credit": "IndieWire",
+      "news": [
+        {
+          "url": "https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/",
+          "title": "The ‘Artificial’ Cast Is Already So Sick of Talking About AI, Ike Barinholtz Is Ready to Vomit",
+          "publisher": "IndieWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTBynztTEyQcRksMqjo9A58Wi79HjtVZuA_iWzh-rg86wpJWLaL-xt-arudhM"
+        },
+        {
+          "url": "https://apnews.com/video/andrew-garfield-ai-takes-the-joy-out-of-the-journey-7a5d8bcb360f4e7dadc1024574e0446b",
+          "title": "Andrew Garfield: AI ‘takes the joy out of the journey’",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6uxFL9tZjkzCKrB0EUSPwvCkQxTbIlctjZ_Z6p0Bj_sf_UAa822gATEvVphM"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66138777/?ref_=ttnw_art_perm",
+          "title": "Andrew Garfield, Yura Borisov, Monica Barbaro, and Ike Barinholtz ‘Go Go Go’ in Depth on ‘Artificial’",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStjjHu6d9WbGsm5r1NZDgpYymJSEl_aOZ17kZGqoG_6ocs05L1cx4U_y2KerA"
+        }
+      ]
+    },
     {
       "query": "cold weather advisory",
       "approx_searches": "2000+",
       "published_at": "2026-12-06T08:40:00Z",
       "related_news_urls": [
-        "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-day-as-snow-returns-overnight/",
-        "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
-        "https://www.cpr.org/2026/12/04/heavy-snow-colorado-tonight/"
+        "https://kdvr.com/weather/wx-news/what-to-expect-for-weekend-snowstorms/",
+        "https://www.denverpost.com/2026/12/05/colorado-weather-snow-denver-castle-rock/",
+        "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ_hxLaGqYEVATPsRxOKiv0PD34bjPqe2XI5IMvjXZSvg-SylqikQnP4UKrCs",
       "image_credit": "KDVR",
       "news": [
         {
-          "url": "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-day-as-snow-returns-overnight/",
-          "title": "Denver weather: Pinpoint Weather Alert Day as snow returns overnight",
+          "url": "https://kdvr.com/weather/wx-news/what-to-expect-for-weekend-snowstorms/",
+          "title": "What to expect for weekend snowstorms",
           "publisher": "KDVR",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdujf7AVE_2EEkg4RjPAnAxb9lWwWLS8t-KfkflVSSBHC-BHePomCgkNgkkiY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ_hxLaGqYEVATPsRxOKiv0PD34bjPqe2XI5IMvjXZSvg-SylqikQnP4UKrCs"
+        },
+        {
+          "url": "https://www.denverpost.com/2026/12/05/colorado-weather-snow-denver-castle-rock/",
+          "title": "Colorado weather: 7 inches of snow possible in Denver metro",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ4dGhN8g78Dj6vBHR8bMmWFElucYUZ39dg7GhXFHuTUoieRp8zwU9fmNas2w"
         },
         {
           "url": "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
@@ -31,13 +143,6 @@
           "publisher": "9News",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-Z6Tz-oz8WV5goFwL7KtvjVilXzchTwYmCS3Iq7UQc09bAGQegKUzPWOlOLw"
-        },
-        {
-          "url": "https://www.cpr.org/2026/12/04/heavy-snow-colorado-tonight/",
-          "title": "Heavy snow is coming to Colorado tonight, bringing up to 10 inches across the mountains",
-          "publisher": "Colorado Public Radio",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbNol-UhS2mjwPkcy5vBgNSbHxcVPEDwwGQ8ToEEynkKLKeRh5kroYlMdyONw"
         }
       ]
     },
@@ -48,7 +153,7 @@
       "related_news_urls": [
         "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
         "https://www.the-independent.com/arts-entertainment/tv/news/the-body-netflix-season-2-renewed-b3095882.html",
-        "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/"
+        "https://www.wmagazine.com/culture/quinn-shephard-the-body-netflix-finale-season-2-interview"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXgZXLJy0VUrTzozqMwi07cnklAofUaLyUESLq8o2OxUsyy5gw-YfrzbShTU",
       "image_credit": "Netflix",
@@ -68,11 +173,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS34OQ2eb1ihMI9zcC6ru1iM3VYzcBdJ6G-9AkwSLx2rA0bXX5S6pzGI9J6sow"
         },
         {
-          "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
-          "title": "‘The Body’ Renewed For Season 2 At Netflix",
-          "publisher": "Deadline",
+          "url": "https://www.wmagazine.com/culture/quinn-shephard-the-body-netflix-finale-season-2-interview",
+          "title": "Quinn Shephard Talks 'The Body' Easter Eggs and Season 2",
+          "publisher": "W Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTltEG0sugQwlixVLQo3_5UL7bQ62BsiITUmwDEivTq7h4qheeijUdMtjLKwNM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpLkoIpPGAYJAqadPLIDuIyxIKN1GnMW1SWk7bprS5nW1ppqoK9nw-gTzZhyI"
         }
       ]
     },
@@ -82,8 +187,8 @@
       "published_at": "2026-12-06T08:40:00Z",
       "related_news_urls": [
         "https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/",
-        "https://www.hollywoodreporter.com/business/business-news/skydance-pluto-tv-head-says-streaming-ad-will-top-tv-ads-1236764738/",
-        "https://www.videoageinternational.net/2026/12/03/watercooler/fast-channels-and-the-global-tv-marketplace/"
+        "https://suaragarut.id/en/pluto-tv-samurai-jack-streaming",
+        "https://cwibc.co.id/en/samurai-jack-pluto-tv-streaming"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFM_Yvhe8gbl4jy2z4XPSX414W0E8USFjLLmjGiJDNi0aIn5XslHIiyb-zHZY",
       "image_credit": "Polygon.com",
@@ -96,18 +201,53 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFM_Yvhe8gbl4jy2z4XPSX414W0E8USFjLLmjGiJDNi0aIn5XslHIiyb-zHZY"
         },
         {
-          "url": "https://www.hollywoodreporter.com/business/business-news/skydance-pluto-tv-head-says-streaming-ad-will-top-tv-ads-1236764738/",
-          "title": "Pluto TV’s Chief Thinks There’s Too Many FAST Channels",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://suaragarut.id/en/pluto-tv-samurai-jack-streaming",
+          "title": "Pluto TV Adds Samurai Jack After HBO Max Removal",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4yaCxwrPoborVAuIyUgvB9BJ_rB0yXlm0cd6mfGfZugszay75qAfjJZEPH6E"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBbZXRueZ7Oq8096tdDlDjVWhR5Zlh5-YDrRW01brLOaGK-RZqN-8J9aV11iY"
         },
         {
-          "url": "https://www.videoageinternational.net/2026/12/03/watercooler/fast-channels-and-the-global-tv-marketplace/",
-          "title": "FAST Channels and the Global TV Marketplace",
-          "publisher": "VideoAge International",
+          "url": "https://cwibc.co.id/en/samurai-jack-pluto-tv-streaming",
+          "title": "Samurai Jack Returns to Free Streaming on Pluto TV",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJfxonG6wjCZRmhx1-osG5l2QsLpEYku2ADUnGA-X3My3zNscjHsdB0QmZxU0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBbZXRueZ7Oq8096tdDlDjVWhR5Zlh5-YDrRW01brLOaGK-RZqN-8J9aV11iY"
+        }
+      ]
+    },
+    {
+      "query": "weather forecast",
+      "approx_searches": "200000+",
+      "published_at": "2026-12-06T08:30:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/US/parts-south-bracing-severe-weather-cross-country-storm/story?id=138693801",
+        "https://www.foxweather.com/weather-news/cross-country-storm-threatens-texas-south-rare-winter-severe-weather-threat-strong-tornadoes-weekend",
+        "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoJecgMDL1HTiotc6cbTDXlfzURlWq0TgRKCTwwihdBN56By4FcS06uKBu5qk",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/US/parts-south-bracing-severe-weather-cross-country-storm/story?id=138693801",
+          "title": "Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoJecgMDL1HTiotc6cbTDXlfzURlWq0TgRKCTwwihdBN56By4FcS06uKBu5qk"
+        },
+        {
+          "url": "https://www.foxweather.com/weather-news/cross-country-storm-threatens-texas-south-rare-winter-severe-weather-threat-strong-tornadoes-weekend",
+          "title": "Cross-country storm fuels tornado outbreak, leaving destruction in the South as 20+ million face threats",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuR8uFI4CupBDzRErSLVSD0H0yXl4YQHK0xUhSYVrEMTC8uuTBTUhB6pGnOL4"
+        },
+        {
+          "url": "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400",
+          "title": "DFW Forecast: Severe thunderstorms possible Saturday",
+          "publisher": "WFAA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOs14SGPPv-LRnPR15VeX0R8SSMx3Q2HYFlWliAD6Kq2LIVVkd0MN1hb2jXmI"
         }
       ]
     },
@@ -118,7 +258,7 @@
       "related_news_urls": [
         "https://news.ifeng.com/c/8ydWVLQZI5b",
         "https://www.jiemian.com/article/15413692.html",
-        "https://m.sohu.com/a/1111091013_121347613?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
+        "https://m.sohu.com/a/1111087596_162758?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsjTTEBk5kUFYs0ilPYVASAeO3rwjjh2MT41GD6uGA-ggSpquUjbJQK_tdFP0",
       "image_credit": "凤凰网",
@@ -138,11 +278,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjZkntDYnjZcj6-ByaOtuHJ1fxDbuVOIpxbdzvjF6_qr746I_fDthWDRFv8lE"
         },
         {
-          "url": "https://m.sohu.com/a/1111091013_121347613?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-          "title": "公安部原副部长孟庆丰，退休6年后被查；曾带队调查2015年“股灾”",
+          "url": "https://m.sohu.com/a/1111087596_162758?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "公安部原党委委员、副部长孟庆丰接受中央纪委国家监委纪律审查和监察调查",
           "publisher": "Sohu",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeFp3Ms_1ZsxklF5HIJI_djtL17Jd5y6PRFbsAICwIq0GIR9DaedqAz0hcaLw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk5Zs3MR-aShKzglRuOUc-94Tx7c-GTj4wIutbaWczQrnRdU0C1gCiV-QLxYs"
         }
       ]
     },
@@ -213,146 +353,6 @@
           "publisher": "bsinews.id",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNI5IOuu4KXM6n5jJdwTKSmi1eH_td6gkoxjRqfKjayRnVe2nJDpzeBqh8Vg"
-        }
-      ]
-    },
-    {
-      "query": "lions vs falcons",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T08:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
-        "https://www.detroitlions.com/news/lions-at-falcons-how-to-watch-listen-and-follow-2026",
-        "https://www.atlantafalcons.com/news/bijan-robinson-jahmyr-gibbs-falcons-lions-nfl-running-backs"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNX62GGWfVobsBnwSYd-77Z5vpVdUB-YN_SdSgxXve_C97zD9g3brw4M5Zz9U",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50687174/gibbs-robinson-barry-sanders-emmitt-smith-rb-rivalry",
-          "title": "Like Barry and Emmitt, Jahmyr Gibbs and Bijan Robinson push each other to the top",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNX62GGWfVobsBnwSYd-77Z5vpVdUB-YN_SdSgxXve_C97zD9g3brw4M5Zz9U"
-        },
-        {
-          "url": "https://www.detroitlions.com/news/lions-at-falcons-how-to-watch-listen-and-follow-2026",
-          "title": "Lions at Falcons: How to watch, listen and follow",
-          "publisher": "Detroit Lions",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0FtnmjVkCydxgYD_RVF-DlU0Ra6SRRw2wPycLRjy3_1g3a7ScFexy1-Ra76A"
-        },
-        {
-          "url": "https://www.atlantafalcons.com/news/bijan-robinson-jahmyr-gibbs-falcons-lions-nfl-running-backs",
-          "title": "Bijan Robinson, Jahmyr Gibbs share the stage on Sunday—Who will steal the show?",
-          "publisher": "Atlanta Falcons",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuNmPis-QgmPw_ff2COWXWHz5pkA3ivLuHibgCc5-XlNPGrtP18l2WkR53SGk"
-        }
-      ]
-    },
-    {
-      "query": "millennials",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T08:10:00Z",
-      "related_news_urls": [
-        "https://www.buzzfeed.com/jake_farrington/things-gen-z-does-better-than-millennials-reddit",
-        "https://demokratis.co.id/en/millennials-praise-genz-values",
-        "https://www.yahoo.com/lifestyle/articles/millennials-share-gen-z-doing-110000607.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXLqa7y_9UaQfLk5pBeZOzvS4E3za2Rnf6WRf5mBre0YXE71o85AhU9eL8GnM",
-      "image_credit": "BuzzFeed",
-      "news": [
-        {
-          "url": "https://www.buzzfeed.com/jake_farrington/things-gen-z-does-better-than-millennials-reddit",
-          "title": "\"I Don't Hate Anything About Gen Z\": 32 Things The Younger Generation Does Way, Waaaaaaay Better Than Millennials, And I Hate To Say That I Can't Disagree",
-          "publisher": "BuzzFeed",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXLqa7y_9UaQfLk5pBeZOzvS4E3za2Rnf6WRf5mBre0YXE71o85AhU9eL8GnM"
-        },
-        {
-          "url": "https://demokratis.co.id/en/millennials-praise-genz-values",
-          "title": "Millennials Praise Gen Z Work Habits and Social Values",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSReiWckCWFAbhIpC8R32Nvcc7LnAwXKk9azFZHN0IQ3k7DYv2ji1uRopHsj20"
-        },
-        {
-          "url": "https://www.yahoo.com/lifestyle/articles/millennials-share-gen-z-doing-110000607.html",
-          "title": "Millennials Share What Gen Z Is Doing Better Than Them",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZh9Td9P3G19r6lDnG-kZecpDIJHLdg7W_ewxpGRc0UDRb9Gw_JLWFqHrPcd0"
-        }
-      ]
-    },
-    {
-      "query": "jensen ackles",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T08:00:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285/",
-        "https://www.hollywoodreporter.com/tv/tv-news/vought-rising-premiere-date-trailer-the-boys-spinoff-1236770109/",
-        "https://ew.com/vought-rising-trailer-frederick-vought-casting-premiere-date-12289699"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR04PmdU3-BQIU0XIR-kmsDd6CT0Ba6MHoNOGK6lIut13pQuEOWXJFg9TiiQ2k",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285/",
-          "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR04PmdU3-BQIU0XIR-kmsDd6CT0Ba6MHoNOGK6lIut13pQuEOWXJFg9TiiQ2k"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/vought-rising-premiere-date-trailer-the-boys-spinoff-1236770109/",
-          "title": "‘Vought Rising’ Reveals Premiere Date and Trailer for ‘The Boys’ Spinoff",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyMRztzfn9Xhg2ZlQkLmVm_absMK_3QMpC2rn4AqPj4HpqZVCUAcvXZqgNfZw"
-        },
-        {
-          "url": "https://ew.com/vought-rising-trailer-frederick-vought-casting-premiere-date-12289699",
-          "title": "‘Vought Rising’ trailer reveals Fredrick Vought casting, premiere date",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN2zPiAaB9ncf4_cI6vMPxHXH8ALnKqPp8bBrBT2bPzYl6g80YCXihlG4QuCk"
-        }
-      ]
-    },
-    {
-      "query": "sebastian stan",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T08:00:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/news/sebastian-stan-batman-2-the-hardest-job-1236966713/",
-        "https://www.yahoo.com/entertainment/movies/articles/sebastian-stan-talks-difference-filming-050003295.html",
-        "https://www.a90skid.com/sebastian-stan-tests-prosthetics-for-the-batman-part-2-with-mike-marino/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBb80qa7Ki-1mreJBeZ8p7EplufiEs8F7XWYg2TRPOvD69g_fKGXjONEep3w4",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/news/sebastian-stan-batman-2-the-hardest-job-1236966713/",
-          "title": "Sebastian Stan Calls ‘Batman 2’ the ‘Hardest Job’ of His Career: It’s Something ‘I’ve Never Done Before’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBb80qa7Ki-1mreJBeZ8p7EplufiEs8F7XWYg2TRPOvD69g_fKGXjONEep3w4"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/sebastian-stan-talks-difference-filming-050003295.html",
-          "title": "Sebastian Stan Talks Difference of Filming ‘The Batman Part II’ Versus Marvel Movies, Says It’s the ‘Hardest Job I’ve Ever Had’",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbY7c2Wc2PdUkNQRLv9MXKKJHJTaLCLw5bb4EUcfIlkBMYPpEyv-04PJJ5jrE"
-        },
-        {
-          "url": "https://www.a90skid.com/sebastian-stan-tests-prosthetics-for-the-batman-part-2-with-mike-marino/",
-          "title": "Sebastian Stan Tests Prosthetics for The Batman Part 2 with Mike Marino",
-          "publisher": "A 90s Kid",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRlrbRldSETr4LWSGkWdpxtDhPCp4MzoOshs29MDhIkaQc1bdI_YdD5uCWKx4"
         }
       ]
     }
