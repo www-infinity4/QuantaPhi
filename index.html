@@ -285,7 +285,24 @@ body.oracle-quanta .qcp-builder-shortcut{display:none!important}
 <section id="quantaEntranceMusic" aria-label="QuantaPhi entrance music" style="margin:8px 0 12px;padding:8px;border:1px solid #d9d3cc;border-radius:14px;background:#fff;color:#302b29">
  <p style="margin:0 0 6px;font:750 14px/1.4 system-ui,sans-serif">QuantaPhi · Entrance music rotation</p>
  <iframe id="quantaEntranceVideo" title="QuantaPhi entrance music — two-video playlist" src="https://www.youtube.com/embed/g7jey7YKYp0?autoplay=1&amp;controls=1&amp;playsinline=1&amp;playlist=vabnZ9-ex7o&amp;loop=1" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" style="display:block;width:100%;height:clamp(200px,45vw,260px);border:0;border-radius:9px"></iframe>
- <p style="margin:6px 0 0;font:500 12px/1.4 system-ui,sans-serif">Use the video’s play/pause control. If your browser blocks autoplay with sound, tap Play. <a href="https://www.youtube.com/watch?v=g7jey7YKYp0" target="_blank" rel="noopener noreferrer">New video ↗</a> · <a href="https://www.youtube.com/watch?v=vabnZ9-ex7o" target="_blank" rel="noopener noreferrer">Nirvana · Come As You Are ↗</a></p>
+ <p style="margin:6px 0 0;font:500 12px/1.4 system-ui,sans-serif">Use the video’s play/pause control. If your browser blocks autoplay with sound, tap Play. <a href="https://www.youtube.com/watch?v=g7jey7YKYp0" target="_blank" rel="noopener noreferrer">New video ↗</a> · <a href="https://www.youtube.com/watch?v=vabnZ9-ex7o" target="_blank" rel="noopener noreferrer">Nirvana · Come As You Are ↗</a> · <a href="https://www.youtube.com/watch?v=I7ar0wdK4vc" target="_blank" rel="noopener noreferrer">WALK THE MOON · Jenny ↗</a></p>
+ <script id="quantaEntrancePreference">
+(function(){
+ try{
+  const state=JSON.parse(localStorage.getItem('quanta:discovery:anonymous:v1')||'{}');
+  if(!state||typeof state!=='object'||Array.isArray(state))return;
+  const follows=Array.isArray(state.following)?state.following:[];
+  const interests=Array.isArray(state.interests)?state.interests:[];
+  if(!interests.includes('radio')&&!follows.includes('classic-rock-official-music'))return;
+  const player=document.getElementById('quantaEntranceVideo');
+  const original='https://www.youtube.com/embed/g7jey7YKYp0?autoplay=1&controls=1&playsinline=1&playlist=vabnZ9-ex7o&loop=1';
+  if(!player||player.src!==original)return;
+  player.title='QuantaPhi entrance music — three-video playlist';
+  player.src=original.replace('playlist=vabnZ9-ex7o','playlist=vabnZ9-ex7o,I7ar0wdK4vc');
+ }catch(_){/* Preserve the original playlist when local preferences are unavailable. */}
+})();
+</script>
+
 </section>
 <section aria-label="News Phi articles and latest headlines" style="margin:10px 0 14px;background:#fff;border:1px solid #d9e1e9;border-radius:14px;padding:15px 17px;color:#283849;line-height:1.55">
  <p style="margin:0 0 4px;font-size:.75rem;letter-spacing:.08em;font-weight:800;color:#50677d">NEWS PHI · ORIGINAL REPORTING</p>
