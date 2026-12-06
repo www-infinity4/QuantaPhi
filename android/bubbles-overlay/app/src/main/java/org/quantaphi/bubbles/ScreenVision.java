@@ -11,7 +11,7 @@ import org.json.JSONObject;
 
 /** A fresh, owner-requested frame. No frame bytes or remote result are persisted. */
 final class ScreenVision {
-    static String describe(Bitmap original, String question) {
+    static String describe(Bitmap original, String question, java.util.function.BooleanSupplier permitted) {
         HttpURLConnection connection = null;
         Bitmap scaled = null;
         try {
@@ -35,6 +35,7 @@ final class ScreenVision {
             connection.setDoOutput(true);
             byte[] payload = body.toString().getBytes(StandardCharsets.UTF_8);
             connection.setFixedLengthStreamingMode(payload.length);
+            if (!permitted.getAsBoolean()) return "[Screen access disabled]";
             try (java.io.OutputStream output = connection.getOutputStream()) { output.write(payload); }
             if (connection.getResponseCode() != 200) return "[Visual reader unavailable; current text follows]";
             try (InputStream input = connection.getInputStream(); ByteArrayOutputStream output = new ByteArrayOutputStream()) {
