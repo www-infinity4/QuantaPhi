@@ -3,12 +3,152 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T06:36:30.456733Z",
+  "checked_at": "2026-12-06T07:01:18.005004Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "4029 weather",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T06:30:00Z",
+      "related_news_urls": [
+        "https://www.nwahomepage.com/northwest-arkansas-news/local-business-clarifies-location-of-fatal-springdale-shooting/",
+        "https://www.4029tv.com/article/man-25-dies-after-shooting-in-springdale-police-investigating-as-homicide/74620079",
+        "https://www.nwaonline.com/news/2026/dec/05/man-found-shot-saturday-in-springdale-dies-at/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRStFlhqpTCipKFBeWMWxGEKS-sNmSXnEk5X5wy1FVwW_YGRayd2AUYz9W2oFU",
+      "image_credit": "KNWA FOX24",
+      "news": [
+        {
+          "url": "https://www.nwahomepage.com/northwest-arkansas-news/local-business-clarifies-location-of-fatal-springdale-shooting/",
+          "title": "Local business clarifies location of fatal Springdale shooting",
+          "publisher": "KNWA FOX24",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRStFlhqpTCipKFBeWMWxGEKS-sNmSXnEk5X5wy1FVwW_YGRayd2AUYz9W2oFU"
+        },
+        {
+          "url": "https://www.4029tv.com/article/man-25-dies-after-shooting-in-springdale-police-investigating-as-homicide/74620079",
+          "title": "Suspect facing murder charge following deadly shooting in Springdale",
+          "publisher": "khbs",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5UWBVV3BOkUbPAGYiuk-xVmcQ3C7ltxPQspkZH7W4PlBMeM9xA2si2Gbf3rA"
+        },
+        {
+          "url": "https://www.nwaonline.com/news/2026/dec/05/man-found-shot-saturday-in-springdale-dies-at/",
+          "title": "Man found shot Saturday in Springdale dies at hospital",
+          "publisher": "Northwest Arkansas Democrat-Gazette",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLmzzaYIyePVgbxDLi8TFLuD2-ACFpjbR4fOXzOmBHbEjqvZQCyKAnDVHmlNA"
+        }
+      ]
+    },
+    {
+      "query": "usa",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T06:30:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/c67423j09vwzo",
+        "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
+        "https://abc7.com/post/trump-make-rare-socal-visit-friday-speech-ronald-reagan-presidential-library-simi-valley/20117441/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdqOGe4tdZeEoq7ravZMwlb7u9TXHzWEjqDMx7HuU7Wm4_PRwDfsPeGEtRBc",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c67423j09vwzo",
+          "title": "Trump renames California forest for John Wayne days after airport name change",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdqOGe4tdZeEoq7ravZMwlb7u9TXHzWEjqDMx7HuU7Wm4_PRwDfsPeGEtRBc"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-05/la-me-john-wayne-airport-trump",
+          "title": "Trump renames SoCal landmarks after John Wayne in political battle with Orange County",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStx9MzOKJVVziv_sUvlIlcYxtd9QC0pTXWXyXc_FbV2IcSK3MgkofQKb6I4MM"
+        },
+        {
+          "url": "https://abc7.com/post/trump-make-rare-socal-visit-friday-speech-ronald-reagan-presidential-library-simi-valley/20117441/",
+          "title": "Trump's rare visit to SoCal for Ronald Reagan Presidential Library speech draws crowd of supporters and protesters in Simi Valley",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK4fAl5qWaFzWsYG5r0_1zEzyin3bGrPgohgAMa8gaxjjAtGHsi6rJO4hnta4"
+        }
+      ]
+    },
+    {
+      "query": "austin abrams",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T06:30:00Z",
+      "related_news_urls": [
+        "https://collider.com/austin-abrams-whalefall-removed-from-theaters-box-office/",
+        "https://decider.com/2026/12/01/whalefall-streaming-on-prime-video-review/",
+        "https://movieweb.com/whalefall-josh-brolin-theater-exit/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyzqYhblggknvB3xgWyWKGoLjZPezzljKvOV0PdNyLmUJbCHcSEiE40dPRUZg",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/austin-abrams-whalefall-removed-from-theaters-box-office/",
+          "title": "‘Resident Evil’ Star’s New Survival Thriller Officially Nears End of Theatrical Run",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyzqYhblggknvB3xgWyWKGoLjZPezzljKvOV0PdNyLmUJbCHcSEiE40dPRUZg"
+        },
+        {
+          "url": "https://decider.com/2026/12/01/whalefall-streaming-on-prime-video-review/",
+          "title": "‘Whalefall’ Streaming on Prime Video review: Stream It or Skip It?",
+          "publisher": "Decider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwqVxHWfdZXWQIGgPxKlVmeuMqWlZmL1rKpNdKJkRvg-gZeGhhd6Q8pS5uzKY"
+        },
+        {
+          "url": "https://movieweb.com/whalefall-josh-brolin-theater-exit/",
+          "title": "Josh Brolin's \"Jaw-Dropping\" 106-Minute Thriller Exits 3,000+ Theaters After Scoring Big With Audiences",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3l2EvzagNjUnby9Sl7qwxuK97_HlLdPUXFqSmiFOsvxYEGnUZp7jpTbU6C6w"
+        }
+      ]
+    },
+    {
+      "query": "bruce lee",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T06:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+        "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3",
+        "https://www.politico.com/news/2026/12/04/white-house-lawyers-provided-guidance-to-huangs-team-ahead-of-hill-appearance-01194779"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPfVzcPlYTNEkAqama3fQkyIA_w9tm_p1ztSEjMNO4m27ZXcojeA8oQhFzSoE",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+          "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPfVzcPlYTNEkAqama3fQkyIA_w9tm_p1ztSEjMNO4m27ZXcojeA8oQhFzSoE"
+        },
+        {
+          "url": "https://www.wsj.com/politics/policy/eight-new-things-we-learned-from-the-jensen-huang-testimony-transcript-972cf0d3",
+          "title": "Eight New Things We Learned From the Jensen Huang Testimony Transcript",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSK-bUZ6AkXOGoBy88rm4FmedmEdsNYUuGoZQrcrY3CqR-XJQGkuY3zpAz3Yhs"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/04/white-house-lawyers-provided-guidance-to-huangs-team-ahead-of-hill-appearance-01194779",
+          "title": "White House lawyers provided ‘guidance’ to Huang’s team ahead of Hill appearance",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQeT1pN4nzgd13Yj0A0YMCJbzNcf4Jb1I860Rb3wAKY7o57uoMAZRZS7IdvgU"
+        }
+      ]
+    },
+    {
       "query": "bucks vs jazz",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-06T06:10:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/nba/articles/bucks-vs-jazz-injury-report-000928993.html",
@@ -27,7 +167,7 @@
         },
         {
           "url": "https://robinhood.com/us/en/prediction-markets/mens-pro-basketball/events/22ecc766-16e9-44b7-8a48-2f0cd1aead2a/",
-          "title": "December 12, 2026: Philadelphia vs Orlando: 1st Half Men's Pro Basketball Prediction Market",
+          "title": "December 12, 2026: Philadelphia vs Orlando: 1st Half Prediction Market",
           "publisher": "Robinhood",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXMIKcO2n3dWJB490cmqDVmWzU5ytVbbtUI69VJN9b34OokkycpbGU4S4ilr4"
@@ -46,26 +186,26 @@
       "approx_searches": "200+",
       "published_at": "2026-12-06T06:10:00Z",
       "related_news_urls": [
-        "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
         "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
+        "https://www.timesofisrael.com/liveblog_entry/eisenkot-expected-to-declare-today-that-he-can-form-government-even-without-answer-from-utj/",
         "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG936sNXZ0mV-TViey8ipuSZMnBJEpNVSujJILVwlGW-0sLqJSK1YKBn-eJ3s",
-      "image_credit": "Reuters",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdIVDp1zy6p7W5Yb1uo3a4FKkqsqocwnLDKCop9mcDCUBQeMrZvedWw75TiZ0",
+      "image_credit": "Al Jazeera",
       "news": [
-        {
-          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
-          "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG936sNXZ0mV-TViey8ipuSZMnBJEpNVSujJILVwlGW-0sLqJSK1YKBn-eJ3s"
-        },
         {
           "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
           "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
           "publisher": "Al Jazeera",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdIVDp1zy6p7W5Yb1uo3a4FKkqsqocwnLDKCop9mcDCUBQeMrZvedWw75TiZ0"
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-expected-to-declare-today-that-he-can-form-government-even-without-answer-from-utj/",
+          "title": "Eisenkot expected to declare today that he can form government, even without answer from UTJ",
+          "publisher": "The Times of Israel",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2RrqOyNxl2O--vvLF04B-1JvQT93T7V5vnqLeMv6IC0BczYaSPRSHjIlQuV0"
         },
         {
           "url": "https://www.newyorker.com/news/the-lede/the-path-to-power-in-israel",
@@ -113,7 +253,7 @@
     },
     {
       "query": "xaivian lee",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-06T05:30:00Z",
       "related_news_urls": [
         "https://www.slipperstillfits.com/gonzaga-mens-basketball/31798/gonzaga-eventually-pulls-away-from-eastern-oregon-in-tune-up-game-before-ucla",
@@ -190,7 +330,7 @@
         "https://www.nytimes.com/athletic/7828156/2026/12/06/jaguars-bears-takeaways-result-score/",
         "https://www.chicagobears.com/news/game-preview-jaguars-vs-bears-2026-week-13"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq1cjfHgK8lQoVYbV_6KEg7nrckaxWi53E4rtFHwoGhBgXnhiNtmDV2bv5HNU",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcY_8x6jTBNuX27QLGyM9LzBO6w-93WcTyx120woC-87eFcCN3hwbAP96Ug5M",
       "image_credit": "Yahoo Sports",
       "news": [
         {
@@ -198,7 +338,7 @@
           "title": "Where to watch Bears vs. Jaguars today: Channel, live stream, time, TV schedule for Week 13 NFL game",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq1cjfHgK8lQoVYbV_6KEg7nrckaxWi53E4rtFHwoGhBgXnhiNtmDV2bv5HNU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcY_8x6jTBNuX27QLGyM9LzBO6w-93WcTyx120woC-87eFcCN3hwbAP96Ug5M"
         },
         {
           "url": "https://www.nytimes.com/athletic/7828156/2026/12/06/jaguars-bears-takeaways-result-score/",
@@ -213,146 +353,6 @@
           "publisher": "Chicago Bears",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7Wehg0GzqXK-FotXGlrJT36LfC3kiiU3v08toRrbk6VmjVRVDB0yMU0z1jzk"
-        }
-      ]
-    },
-    {
-      "query": "northern arizona vs south dakota",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T05:10:00Z",
-      "related_news_urls": [
-        "https://www.ncaa.com/live-updates/football/fcs/2026-fcs-playoffs-live-updates-schedule-scores-second-round",
-        "https://www.keloland.com/news/local-news/usd-dubbing-playoff-game-dome-after-dark/",
-        "https://www.argusleader.com/picture-gallery/sports/college/south-dakota-state-university/2026/12/05/see-best-moments-south-dakota-state-football-weber-state-fcs-playoffs/93076241007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYL9KCTprqAi-6gvVp2evmyyQ2Z2RbnAQKcB3JLl5VWnp0WLGhSWe75xecvME",
-      "image_credit": "NCAA.com",
-      "news": [
-        {
-          "url": "https://www.ncaa.com/live-updates/football/fcs/2026-fcs-playoffs-live-updates-schedule-scores-second-round",
-          "title": "2026 FCS playoffs: Live updates, schedule, scores for the second round",
-          "publisher": "NCAA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYL9KCTprqAi-6gvVp2evmyyQ2Z2RbnAQKcB3JLl5VWnp0WLGhSWe75xecvME"
-        },
-        {
-          "url": "https://www.keloland.com/news/local-news/usd-dubbing-playoff-game-dome-after-dark/",
-          "title": "USD dubbing playoff game ‘Dome After Dark’",
-          "publisher": "KELOLAND.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlbcKlImkBPOkegr6LAdVc7vjTB8btNHhENgWn0l0UeAGflFYKmdiY_sb4GkA"
-        },
-        {
-          "url": "https://www.argusleader.com/picture-gallery/sports/college/south-dakota-state-university/2026/12/05/see-best-moments-south-dakota-state-football-weber-state-fcs-playoffs/93076241007/",
-          "title": "South Dakota State vs Weber State, FCS college football playoffs second round",
-          "publisher": "Argus Leader",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRmN4U7bA3vVz6iZZgwLwoK2vh_wCbcbGWl5fggg5Wh-kbbMa94pM4ZrmsgSQ"
-        }
-      ]
-    },
-    {
-      "query": "jeff traylor",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T05:00:00Z",
-      "related_news_urls": [
-        "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day",
-        "https://baylorbears.com/news/2026/11/29/jeff-traylor-named-baylor-football-head-coach",
-        "https://www.espn.com/college-football/story/_/id/50617811/baylor-expected-hire-utsa-coach-jeff-traylor"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK-JfmV-diUezquT7zEx018FVgs5pXs8s9KPd-ZUx64YiA9n6c03ut7wOGdiY",
-      "image_credit": "WOAI",
-      "news": [
-        {
-          "url": "https://news4sanantonio.com/sports/utsa/traylor-flips-seven-utsa-recruits-to-baylor-as-roadrunners-zero-in-on-next-head-coach-college-football-high-school-signing-day",
-          "title": "Traylor flips seven UTSA recruits to Baylor as Roadrunners zero in on next head coach",
-          "publisher": "WOAI",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK-JfmV-diUezquT7zEx018FVgs5pXs8s9KPd-ZUx64YiA9n6c03ut7wOGdiY"
-        },
-        {
-          "url": "https://baylorbears.com/news/2026/11/29/jeff-traylor-named-baylor-football-head-coach",
-          "title": "Jeff Traylor Named Baylor Football Head Coach",
-          "publisher": "BaylorBears.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4nihZXUT1oEvPg-A_92uEGj8hym7PVRZrLXawxLoYnFD2CBeO3gGoFiaQ1Ew"
-        },
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50617811/baylor-expected-hire-utsa-coach-jeff-traylor",
-          "title": "Baylor expected to hire UTSA's Jeff Traylor as Bears' next coach, sources say",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvsMslYYYX3CrAuCiUndi7La-KWglbgE7Ya3-lqmuLCrRlOKDhsT3xX9EiW90"
-        }
-      ]
-    },
-    {
-      "query": "jo bachay hain sang samait lo",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T05:00:00Z",
-      "related_news_urls": [
-        "https://images.dawn.com/news/1196249",
-        "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/01/jo-bachay-hain-sang-samait-lo-review-netflix-pakistan/",
-        "https://www.imdb.com/news/ni66136597/?ref_=int_nwr_1"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRX3-7NBIysXj0OufBV-caeT6H3I5j4NEYcAPlNpGQl0TOhsAsLS3Y0XO8A-Q",
-      "image_credit": "Dawn",
-      "news": [
-        {
-          "url": "https://images.dawn.com/news/1196249",
-          "title": "Netizens show mixed reception for Pakistan's first Netflix original Jo Bachay Hain Sang Samait Lo",
-          "publisher": "Dawn",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRX3-7NBIysXj0OufBV-caeT6H3I5j4NEYcAPlNpGQl0TOhsAsLS3Y0XO8A-Q"
-        },
-        {
-          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/01/jo-bachay-hain-sang-samait-lo-review-netflix-pakistan/",
-          "title": "Review: Netflix’s first Pakistani drama brings global intrigue to a family saga",
-          "publisher": "The National",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE7mwFythzjLRnZ4MgiaeMHl2xqczDz2vKxh3VVpZrRVd8ACetuYpPHKH0WFE"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66136597/?ref_=int_nwr_1",
-          "title": "Echoes: 5 Reasons Jo Bachay Hain Sang Samait Lo Has Our Attention",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFP92jFvmZCVjXsSRstU4jsI4F4ewKJOCbgh7hRu41dECuHa8uhIX_YBSoGBk"
-        }
-      ]
-    },
-    {
-      "query": "utsa coach",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T05:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/breaking-news/article/utsa-reportedly-moving-to-hire-florida-atlantics-zach-kittley-204403111.html",
-        "https://www.expressnews.com/sports/colleges/utsa/article/utsa-finalizes-five-year-deal-hire-zach-kittley-22565488.php",
-        "https://www.nytimes.com/athletic/7834371/2026/12/03/zach-kittley-utsa-fau-head-coach/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo8ogBxUSjjR1_K44or9Ep5HqaTo3LJsOUVwAMfu2-bxai3mziriuBUHmKjOI",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/utsa-reportedly-moving-to-hire-florida-atlantics-zach-kittley-204403111.html",
-          "title": "UTSA reportedly moving to hire Florida Atlantic's Zach Kittley",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo8ogBxUSjjR1_K44or9Ep5HqaTo3LJsOUVwAMfu2-bxai3mziriuBUHmKjOI"
-        },
-        {
-          "url": "https://www.expressnews.com/sports/colleges/utsa/article/utsa-finalizes-five-year-deal-hire-zach-kittley-22565488.php",
-          "title": "UTSA finalizes five-year deal to hire Zach Kittley as head coach",
-          "publisher": "San Antonio Express-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-eDvtcV3qr85R06srmO3xlDH4zxAe9_LJUAKfaXvhQ1FvFTw5Mc8heRY-6dE"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7834371/2026/12/03/zach-kittley-utsa-fau-head-coach/",
-          "title": "UTSA to name FAU’s Zach Kittley next head football coach: Source - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKbi0WWsY78C3ebSWnMsEP9OXopcXzgWaskJxrqnIC22KPho2uXsVs4BQy_6c"
         }
       ]
     }
