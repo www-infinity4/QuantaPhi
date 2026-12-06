@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T12:32:14.095928Z",
+  "checked_at": "2026-12-06T13:01:25.871017Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "f1 race today",
+      "query": "crypto bitcoin",
       "approx_searches": "200+",
-      "published_at": "2026-12-06T12:10:00Z",
+      "published_at": "2026-12-06T12:40:00Z",
       "related_news_urls": [
-        "https://www.formula1.com/en/latest/article/mclaren-share-latest-on-how-lambiase-will-fit-into-team-structure-as-they-dismiss-fake-news.2ENxXYpByrRQWNg8UTDSqr",
-        "https://www.espn.com/f1/story/_/id/50675225/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-grand-prix",
-        "https://www.autoracing1.com/pl/512013/formula-1-news-brown-confirms-mclaren-deal-with-red-bull-for-lambiase-switch/"
+        "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+        "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
+        "https://apnews.com/article/bitcoin-cryptocurrencies-cryptography-anthropic-nsa-openai-1e6abba3256a98cad39f81ef2f42677d"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFiVZujBk2oRDd4zDYm5pwFaIm87WKE7SUNLZWnWCa9lu1A01ZVid4B0yxBto",
-      "image_credit": "Formula 1",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSahkD1Ic65VGRiH2pa_IMCtOxWd5qIMX3J1NxKjsQS2hbWALnwa_mgA6wEZJ8",
+      "image_credit": "CNBC",
       "news": [
         {
-          "url": "https://www.formula1.com/en/latest/article/mclaren-share-latest-on-how-lambiase-will-fit-into-team-structure-as-they-dismiss-fake-news.2ENxXYpByrRQWNg8UTDSqr",
-          "title": "McLaren share latest on how Lambiase will fit into team structure as they dismiss ‘fake news’",
-          "publisher": "Formula 1",
+          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFiVZujBk2oRDd4zDYm5pwFaIm87WKE7SUNLZWnWCa9lu1A01ZVid4B0yxBto"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSahkD1Ic65VGRiH2pa_IMCtOxWd5qIMX3J1NxKjsQS2hbWALnwa_mgA6wEZJ8"
         },
         {
-          "url": "https://www.espn.com/f1/story/_/id/50675225/max-verstappen-gianpiero-lambiase-red-bull-abu-dhabi-grand-prix",
-          "title": "Max Verstappen and Gianpiero Lambiase: F1 says farewell to one of its iconic driver-engineer duos",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6064065/bloomberg-news-david-pan-on-bitcoins-crash-and-ai-threats-to-crypto-security",
+          "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": null
+        },
+        {
+          "url": "https://apnews.com/article/bitcoin-cryptocurrencies-cryptography-anthropic-nsa-openai-1e6abba3256a98cad39f81ef2f42677d",
+          "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvWupzriI1KfeFek_s7kMcl1qBGXKNbCKUlLjFJ18kkumdn4xSOKmgKJwpBPE"
+        }
+      ]
+    },
+    {
+      "query": "tomorrows-top 25 today",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-06T12:40:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-cfp-selection-sunday-2026/",
+        "https://www.espn.com/college-football/story/_/id/50628042/2026-power-rankings-top-25-rivalry-week",
+        "https://sports.yahoo.com/college-football/articles/coaches-poll-prediction-final-2026-073529136.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx2N4CvaAqmJ8XgJsgUIq5AwOwkrcqXb5HreWCSjsqOOPelflOebRmunXLZBA",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-cfp-selection-sunday-2026/",
+          "title": "Tomorrow's Top 25 Today: UCLA, Texas Tech fall in college football rankings after crushing championship losses",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQx2N4CvaAqmJ8XgJsgUIq5AwOwkrcqXb5HreWCSjsqOOPelflOebRmunXLZBA"
+        },
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50628042/2026-power-rankings-top-25-rivalry-week",
+          "title": "College football Power Rankings: Top 25 changes following Rivalry Week",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHOXc5k4yscZ8N46feFGNR64CvQQDurBZpvJuPGtw4vtxkIWoQYmsJ114w53M"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3Cx_Z64XqtI5_3vedSOGLLu9Q8e7Omo6d1ZQfpRas-9Oln7Wt5iSZgqBwc9Y"
         },
         {
-          "url": "https://www.autoracing1.com/pl/512013/formula-1-news-brown-confirms-mclaren-deal-with-red-bull-for-lambiase-switch/",
-          "title": "Formula 1 News: Brown confirms McLaren deal with Red Bull for Lambiase switch",
-          "publisher": "AutoRacing1.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzzGaHvW7Rvmw6dd2OSOfsdYA8kHX7bqczWnORjdOtaQqhMygaupdxc7Nvki0"
-        }
-      ]
-    },
-    {
-      "query": "powerball drawing dec 5 2026",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T12:00:00Z",
-      "related_news_urls": [
-        "https://www.freep.com/story/news/lottery/2026/12/05/powerball-numbers-saturday-december-5-2026-results/92882149007/",
-        "https://www.usatoday.com/story/money/lottery/2026/12/05/powerball-winning-numbers-december-5/93050627007/",
-        "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-76-million-jackpot-wednesday-december-2-ohio-lottery-winners/95-2a80493e-6c3d-481e-870a-cd24923b17aa"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqPPpabSxlTtMMR_P8BjtPOdlK2mZsN7e3qrJXyWTGa9YbVf3nYBmYKh2t7Q",
-      "image_credit": "Detroit Free Press",
-      "news": [
-        {
-          "url": "https://www.freep.com/story/news/lottery/2026/12/05/powerball-numbers-saturday-december-5-2026-results/92882149007/",
-          "title": "Powerball winning numbers, results for Saturday, Dec. 5, 2026",
-          "publisher": "Detroit Free Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsqPPpabSxlTtMMR_P8BjtPOdlK2mZsN7e3qrJXyWTGa9YbVf3nYBmYKh2t7Q"
-        },
-        {
-          "url": "https://www.usatoday.com/story/money/lottery/2026/12/05/powerball-winning-numbers-december-5/93050627007/",
-          "title": "Powerball winning numbers for Saturday's $95M jackpot",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMhHsSoZ36s49u1G-Oja7xZR6xS4_-CqmTg5CKoQ8Th_SiN7zELUNdQ5VZWeE"
-        },
-        {
-          "url": "https://www.wkyc.com/article/news/lottery/winning-powerball-numbers-76-million-jackpot-wednesday-december-2-ohio-lottery-winners/95-2a80493e-6c3d-481e-870a-cd24923b17aa",
-          "title": "Winning Powerball numbers for the $76 million jackpot on Dec. 2, 2026: See all the prizes hit in Ohio",
-          "publisher": "WKYC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGLdUDv5gexZeDImgkfZ5cVrr2RtRIVkcgtgig82UUe3AvHEYFpEum03kzwfI"
-        }
-      ]
-    },
-    {
-      "query": "погода",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T11:50:00Z",
-      "related_news_urls": [
-        "https://www.bfm.ru/news/626067",
-        "https://ura.news/news/1053150107",
-        "https://www.oka.fm/new/read/social/Meteozavisimym-stoit-prigotovit-lekarstva-v-eti-dni/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQoP-IMoJeMhEqjhi4CevM2ZAS7hgRCYgKN0kUfFgwiiRKrYCAvjCa9ow47OY",
-      "image_credit": "BFM.ru",
-      "news": [
-        {
-          "url": "https://www.bfm.ru/news/626067",
-          "title": "До середины следующей недели в Московском регионе ожидается потепление до нуля градусов",
-          "publisher": "BFM.ru",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQoP-IMoJeMhEqjhi4CevM2ZAS7hgRCYgKN0kUfFgwiiRKrYCAvjCa9ow47OY"
-        },
-        {
-          "url": "https://ura.news/news/1053150107",
-          "title": "Российскому региону пообещали оттепель в декабре",
-          "publisher": "URA.RU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeW0xZTZh_7e8GMCwn44YDis6plewgk5Q4vvpGS3tgg0UwjN8cq3bza33N3bM"
-        },
-        {
-          "url": "https://www.oka.fm/new/read/social/Meteozavisimym-stoit-prigotovit-lekarstva-v-eti-dni/",
-          "title": "Метеозависимым стоит приготовить лекарства — в эти дни ожидаются скачки давления",
-          "publisher": "OKA.FM",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrcZX3cPpZvyxFHdDSE5OH-V8jWdXmT-L47DGnPdz02MaLWPchfpu89m8OsgU"
-        }
-      ]
-    },
-    {
-      "query": "lauren boebert",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T11:50:00Z",
-      "related_news_urls": [
-        "https://sg.news.yahoo.com/dem-loser-says-she-teaming-220417862.html",
-        "https://newrepublic.com/post/218677/haley-stevens-claims-twitch-stream-lauren-boebert",
-        "https://www.washingtonexaminer.com/news/entertainment/4824241/goated-podcast-haley-stevens-lauren-boebert-twitch-show/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQY1vVPj0ToLwk1p6uTAxcNWM6KtJ5WE68nSvwHpMz34ts3BXL5S5bsGP10ug",
-      "image_credit": "Yahoo News Singapore",
-      "news": [
-        {
-          "url": "https://sg.news.yahoo.com/dem-loser-says-she-teaming-220417862.html",
-          "title": "Dem Loser Says She’s Teaming Up With MAGA Loser",
-          "publisher": "Yahoo News Singapore",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQY1vVPj0ToLwk1p6uTAxcNWM6KtJ5WE68nSvwHpMz34ts3BXL5S5bsGP10ug"
-        },
-        {
-          "url": "https://newrepublic.com/post/218677/haley-stevens-claims-twitch-stream-lauren-boebert",
-          "title": "Haley Stevens Claims She’s Starting Twitch Stream With Lauren Boebert",
-          "publisher": "The New Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKFkBWFZznxoEaIZ5auXk9GsGpTyjcjoGGUCCrbaqZe1CVuv8R0Yc9SMG5_-A"
-        },
-        {
-          "url": "https://www.washingtonexaminer.com/news/entertainment/4824241/goated-podcast-haley-stevens-lauren-boebert-twitch-show/",
-          "title": "A GOATed podcast? Haley Stevens and Lauren Boebert announce supposed Twitch show",
-          "publisher": "Washington Examiner",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBxXTPXqL0q6wj4cKwpKnfKbh0vpidLsInm8z1t5_HE-hSC34SrMDYRtp7rLM"
-        }
-      ]
-    },
-    {
-      "query": "robbie avila",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T11:40:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/tcu/article/avila-edmonds-leads-frogs-to-record-setting-win-over-notre-dame-76-73-293956655/",
-        "https://fightingirish.com/news/2026/12/04/11-saturday-showdown-with-tcu",
-        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401919051"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4g4xIiU137fb6quQnyvp1v2TnbmUUZ7SH8SEpfoc83tUqZW5nu0phb5o2Wv0",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/tcu/article/avila-edmonds-leads-frogs-to-record-setting-win-over-notre-dame-76-73-293956655/",
-          "title": "Avila, Edmonds Leads Frogs to Record-Setting Win Over Notre Dame, 76-73",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4g4xIiU137fb6quQnyvp1v2TnbmUUZ7SH8SEpfoc83tUqZW5nu0phb5o2Wv0"
-        },
-        {
-          "url": "https://fightingirish.com/news/2026/12/04/11-saturday-showdown-with-tcu",
-          "title": "11. Saturday Showdown With TCU",
-          "publisher": "Notre Dame Fighting Irish",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkIb6mxMp4D1bicAqjSBH-zJ0s175nlmrcwj-J64AgNxzPl6UCjxuJtSih7CI"
-        },
-        {
-          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401919051",
-          "title": "TCU 76-73 Notre Dame (Dec 5, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd_e_AVAtkXq5hvLHfHYAmODdJ9A54Ibo5kQTPzhGeQ5yEwcauHqc3wX1s8HA"
-        }
-      ]
-    },
-    {
-      "query": "nyt connections hints today",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T11:40:00Z",
-      "related_news_urls": [
-        "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-6-2026",
-        "https://lifehacker.com/entertainment/nyt-connections-answer-today-december-5-2026",
-        "https://www.forbes.com/sites/erikkain/2026/12/05/nyt-connections-1274-hints-and-answers-for-sunday-december-6/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY",
-      "image_credit": "Mashable",
-      "news": [
-        {
-          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-6-2026",
-          "title": "NYT Connections hints today: Meanings for each word for Dec. 6, 2026",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY"
-        },
-        {
-          "url": "https://lifehacker.com/entertainment/nyt-connections-answer-today-december-5-2026",
-          "title": "Today's NYT Connections Hints (and Answer) for Saturday, December 5, 2026",
-          "publisher": "Lifehacker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtMvhmL2ZzaUZfeVvrmhGGor3SQMiVVcZ4PhRypr2FT7Q17eI57jNF9gwR9s"
-        },
-        {
-          "url": "https://www.forbes.com/sites/erikkain/2026/12/05/nyt-connections-1274-hints-and-answers-for-sunday-december-6/",
-          "title": "NYT ‘Connections’ #1274 Hints And Answers For Sunday, December 6",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5O6OnN6QsGBYVy-Jmo-30LQQJfv1psFJumdTAXV7_Bd1B6SOgGNU5FIYUErM"
-        }
-      ]
-    },
-    {
-      "query": "nedbank golf challenge",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T11:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/golf/story/_/id/50684964/bryson-dechambeau-8-shots-lead-second-straight-72",
-        "https://www.si.com/golf/bryson-dechambeau-wildest-interview-of-the-year-baboon-deadly-snake",
-        "https://www.compleatgolfer.com/news/ngc-course-exceeded-expectations-clark/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUxF2p2yn402VApo82l9LlvHN6KTyUhyrkq50o9Pal7Gi7gfWU8LjXEmMKuKQ",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/golf/story/_/id/50684964/bryson-dechambeau-8-shots-lead-second-straight-72",
-          "title": "Bryson DeChambeau 8 shots off lead at halfway point of first post-LIV tournament",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUxF2p2yn402VApo82l9LlvHN6KTyUhyrkq50o9Pal7Gi7gfWU8LjXEmMKuKQ"
-        },
-        {
-          "url": "https://www.si.com/golf/bryson-dechambeau-wildest-interview-of-the-year-baboon-deadly-snake",
-          "title": "Bryson DeChambeau Just Had the Wildest Interview of the Year, Thanks to a Baboon and a Deadly Snake",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRryLLn87ppMMBTfAWa0jTeJ222qVjUeAXaDdTv5hzlbNFasJ8ZFSCy35x_8j0"
-        },
-        {
-          "url": "https://www.compleatgolfer.com/news/ngc-course-exceeded-expectations-clark/",
-          "title": "NGC course “exceeded expectations” – Clark",
-          "publisher": "Compleat Golfer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKLj1RChd4OGzImO6oW4m35APqGamF3Gxta9Sx1Q8lUWX9vvY3mgcEH6gcPtU"
-        }
-      ]
-    },
-    {
-      "query": "ella langley new haircut style",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-06T11:30:00Z",
-      "related_news_urls": [
-        "https://www.eonline.com/news/1438635/ella-langley-debuts-long-bob-hair-transformation",
-        "https://www.usatoday.com/story/entertainment/style/2026/12/05/ella-langley-new-haircut-photo-reactions/93099399007/",
-        "https://www.instyle.com/ella-langley-ditches-signature-mermaid-hair-shortest-look-12341715"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTs1GEdOuUNcNtlo0B4dPHGSgpH9TyIF0VkQCa4V-t4B6EbgsYtGysTSOutLGY",
-      "image_credit": "E! News",
-      "news": [
-        {
-          "url": "https://www.eonline.com/news/1438635/ella-langley-debuts-long-bob-hair-transformation",
-          "title": "Ella Langley’s Bob Hair Transformation Will Have You Loving Life Again",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTs1GEdOuUNcNtlo0B4dPHGSgpH9TyIF0VkQCa4V-t4B6EbgsYtGysTSOutLGY"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/style/2026/12/05/ella-langley-new-haircut-photo-reactions/93099399007/",
-          "title": "Ella Langley reveals dramatic new haircut – and it's giving '00s Ashlee Simpson",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnDwrGKSBM0KdmCWTZBH1jcR7r8kmvanN2nNBwHMACCFkI3Cs5rZh-E02NAYs"
-        },
-        {
-          "url": "https://www.instyle.com/ella-langley-ditches-signature-mermaid-hair-shortest-look-12341715",
-          "title": "Ella Langley Ditches Her Signature Mermaid Hair for Her Shortest Look Yet",
-          "publisher": "InStyle",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1aqq_UX8JoP_5X1IhKKuRqyR8Q_rqDvm1YgMycaXyD_YhZYXUg2UoieCrPWw"
-        }
-      ]
-    },
-    {
-      "query": "chicago cubs",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T11:30:00Z",
-      "related_news_urls": [
-        "https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html",
-        "https://sports.yahoo.com/mlb/articles/former-philadelphia-phillies-player-suddenly-054343421.html",
-        "https://cubbiescrib.com/cubs-sign-low-risk-flier-while-stockpiling-arms-during-lockout"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPltAt-MS0hi7QoTmaNYnc8pvXgCrki1uWASFfRkzRCywnXulZ6SzMGL5gytU",
-      "image_credit": "MLB Trade Rumors",
-      "news": [
-        {
-          "url": "https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html",
-          "title": "Cubs Sign Four Players To Minor League Deals",
-          "publisher": "MLB Trade Rumors",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPltAt-MS0hi7QoTmaNYnc8pvXgCrki1uWASFfRkzRCywnXulZ6SzMGL5gytU"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/articles/former-philadelphia-phillies-player-suddenly-054343421.html",
-          "title": "Former Philadelphia Phillies Player Suddenly Signs With Chicago Cubs",
+          "url": "https://sports.yahoo.com/college-football/articles/coaches-poll-prediction-final-2026-073529136.html",
+          "title": "Coaches Poll Prediction: Final 2026 Regular Season Top 25",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9YEwRiS1LtCFMdtvy5McORNgn5D8pVqoGg3S84KSOzVdzvNBVpyz3BE5eZYo"
-        },
-        {
-          "url": "https://cubbiescrib.com/cubs-sign-low-risk-flier-while-stockpiling-arms-during-lockout",
-          "title": "Cubs sign low-risk flier while stockpiling arms during lockout",
-          "publisher": "Cubbies Crib",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkOTcMCTt3I-R92_Lvb-ECE8Fszf7npUWraNpSmeBAUMDXpJxMMwJCJyUr1AQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCYzcf6DqdOOdCCEg5T26GmvEq0SBRbtYLWQOMie0Q6oW7vJizLf86P8U_JA0"
         }
       ]
     },
     {
-      "query": "ny lottery",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T11:30:00Z",
+      "query": "san antonio marathon",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T12:40:00Z",
       "related_news_urls": [
-        "https://suaragarut.id/en/new-york-lottery-draw-results",
-        "https://www.lohud.com/story/news/local/2026/12/04/new-york-lottery-results-friday-december-4-2026/93098194007/",
-        "https://cwibc.co.id/en/new-york-draw-results-saturday"
+        "https://www.ksat.com/news/2026/12/06/san-antonio-marathon-takes-over-downtown-streets/",
+        "https://www.mysanantonio.com/news/local/traffic/article/san-antonio-marathon-traffic-22490690.php",
+        "https://foxsanantonio.com/lifestyle-newsletter/we-spoke-with-jenny-carnes-to-learn-more-about-this-years-race"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4qZMxXDvEeqV-SsVGRIgkGylLLPBId-0TOfK1Ez3JptKhpOTd0iIkXYboNTk",
-      "image_credit": "SuaraGarut.ID",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5w7cDpfECxUL3Sfpuofq7Q5K0XEKlrXo-hNzz-TaN3KUyhQuRb_G3IjCKWL8",
+      "image_credit": "KSAT",
       "news": [
         {
-          "url": "https://suaragarut.id/en/new-york-lottery-draw-results",
-          "title": "New York Lottery Publishes December 5 Draw Results",
-          "publisher": "SuaraGarut.ID",
+          "url": "https://www.ksat.com/news/2026/12/06/san-antonio-marathon-takes-over-downtown-streets/",
+          "title": "San Antonio Marathon: Livestream and how to track runners",
+          "publisher": "KSAT",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4qZMxXDvEeqV-SsVGRIgkGylLLPBId-0TOfK1Ez3JptKhpOTd0iIkXYboNTk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5w7cDpfECxUL3Sfpuofq7Q5K0XEKlrXo-hNzz-TaN3KUyhQuRb_G3IjCKWL8"
         },
         {
-          "url": "https://www.lohud.com/story/news/local/2026/12/04/new-york-lottery-results-friday-december-4-2026/93098194007/",
-          "title": "NY Lottery Win 4, Take 5, Numbers winning numbers for Friday, Dec. 4",
-          "publisher": "The Journal News | lohud.com",
+          "url": "https://www.mysanantonio.com/news/local/traffic/article/san-antonio-marathon-traffic-22490690.php",
+          "title": "What you need to know about San Antonio Marathon traffic closures",
+          "publisher": "MySA",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUZRqg5O4VF3fL_KyQjcg1BJRshqGi3ItQyK7m6DPpwW6oAnEPJWWH153L6dg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJAsu8LegnP7Pib8buAkD4srIbW50ogY0scVt01QKQYan0r_0-FEPFpNh3N1E"
         },
         {
-          "url": "https://cwibc.co.id/en/new-york-draw-results-saturday",
-          "title": "New York Lottery Releases Saturday Draw Results",
-          "publisher": "cwibc.co.id",
+          "url": "https://foxsanantonio.com/lifestyle-newsletter/we-spoke-with-jenny-carnes-to-learn-more-about-this-years-race",
+          "title": "We spoke with Jenny Carnes to learn more about this year's race",
+          "publisher": "KABB",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDgtdiALPkL9TDaI54IKatFhOja8h03105aQ1hBWRrvI7lq1eZUo4-FPHwsqA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZEXD5Pc1oY6q2Ne1kuPosYG1jxrXknf-qboQPpIA_gMsZFGGu8ZI5LuccogU"
+        }
+      ]
+    },
+    {
+      "query": "gta vi game",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T12:40:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/brianmazique/2026/12/04/a-gta-6-auto-shop-is-flying-one-flag-chinas-state-media-wants-taken-down/",
+        "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868926"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgI-Upwr5g0sX5loRJQ42nx4_5eL6izyjkRdufhwP1RfgO7O-NdsLeReMVmaE",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/brianmazique/2026/12/04/a-gta-6-auto-shop-is-flying-one-flag-chinas-state-media-wants-taken-down/",
+          "title": "‘GTA VI’ Taiwan Flag Sparks Backlash in China",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgI-Upwr5g0sX5loRJQ42nx4_5eL6izyjkRdufhwP1RfgO7O-NdsLeReMVmaE"
+        },
+        {
+          "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+          "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers — state media outlet Global Times criticizes a game that's illegal to purchase or play in China",
+          "publisher": "Tom's Hardware",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv9ccZrwXPM7flj3yulB2U6zfOO9QXg8hr8Zsa1XfIMQ9Xrdu-ym6LqJTqTG4"
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868926",
+          "title": "GTA VI sparks China backlash over Taiwanese flag",
+          "publisher": "Taipei Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaYdHlFdRGQoGNCaGcpSTazS02nY6QfnGaMSVtk4K0ubIZ7KcfPu60IKPfEDo"
+        }
+      ]
+    },
+    {
+      "query": "the gilded age episode 6",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T12:40:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/",
+        "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-5-hbo.html",
+        "https://deadline.com/2026/11/the-gilded-age-presidents-dinner-carrie-coon-interview-1237233799/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU1lE75CGt121DLWSk4va1vRApgzsXCR4M6EXp2DTev1101k0ep7i39W-KzmE",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/",
+          "title": "‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU1lE75CGt121DLWSk4va1vRApgzsXCR4M6EXp2DTev1101k0ep7i39W-KzmE"
+        },
+        {
+          "url": "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-5-hbo.html",
+          "title": "The Gilded Age Recap: Guess Who’s Coming to Dinner?",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIwRUrB57oRcS1d3-R7DJaZ0FNsF1gzEX0j1VcQh8zUx3g9UqN6BksTDiYHUg"
+        },
+        {
+          "url": "https://deadline.com/2026/11/the-gilded-age-presidents-dinner-carrie-coon-interview-1237233799/",
+          "title": "'The Gilded Age' Star Carrie Coon Breaks Down President's Dinner Defeat",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRgUEgBghYcjJGuZYRkrheuTIh6BrUbk3Euo4Zn63OrT-8PaPBTq1qEzQQPAo"
+        }
+      ]
+    },
+    {
+      "query": "osasuna vs elche",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T12:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/athletic/7839718/2026/12/06/elche-cf-vs-osasuna-stream-how-to-watch-la-liga-dec-6/",
+        "https://www.tufutbolero.com/en/news/osasuna-elche-sunday-in-laliga-osasuna-without-three-players-a345c0",
+        "https://www.bbc.com/sport/football/live/cjvg21ww96edt"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMu8xo_IfQ4otw_GbYwEMjGJAb7sByYojJA5_FX3bboNz5S5c1CRP1-HplbtU",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/athletic/7839718/2026/12/06/elche-cf-vs-osasuna-stream-how-to-watch-la-liga-dec-6/",
+          "title": "How to watch Elche CF vs. Osasuna in the U.S.: TV channel and streaming options for December 6",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMu8xo_IfQ4otw_GbYwEMjGJAb7sByYojJA5_FX3bboNz5S5c1CRP1-HplbtU"
+        },
+        {
+          "url": "https://www.tufutbolero.com/en/news/osasuna-elche-sunday-in-laliga-osasuna-without-three-players-a345c0",
+          "title": "Osasuna-Elche, Sunday in LaLiga: Osasuna without three players",
+          "publisher": "Tu Futbolero",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDrSO-4G08XgdSB1nzjqCo_RSbvWDLMSjcVUtPj6YDMn4u3ZJmxzvs1tp_Brg"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cjvg21ww96edt",
+          "title": "Osasuna vs Elche: Spanish La Liga stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbFfsNd6tmni7DMcHG37w08lHDknZPxc0Xpv_-zFae2PbQuD8B_HnS__5A_-s"
+        }
+      ]
+    },
+    {
+      "query": "usher & chris brown",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T12:30:00Z",
+      "related_news_urls": [
+        "https://www.complex.com/music/a/jaelaniturnerwilliams/chris-brown-tank-mario-eric-bellinger-usher-goat",
+        "https://www.instagram.com/p/DgktSDdmJlE/",
+        "https://www.power106.com/2026/12/06/usher-and-chris-brown-welcome-star-studded-guests-on-their-rb-tour/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRsTfKW0xjWSp-F5CCAweHAVb8Uo4b4X6zKt-AD-fG6GYp9jqO2JaS8RodZ3s",
+      "image_credit": "Complex",
+      "news": [
+        {
+          "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/chris-brown-tank-mario-eric-bellinger-usher-goat",
+          "title": "Chris Brown Calls Usher 'The GOAT,' Thanks Tank, Mario, and Eric Bellinger as R&B Tour Nears Close",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRsTfKW0xjWSp-F5CCAweHAVb8Uo4b4X6zKt-AD-fG6GYp9jqO2JaS8RodZ3s"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgktSDdmJlE/",
+          "title": "#ChrisBrown is giving his fellow R&B heavyweights their flowers! _____________________________________ Breezy took to his Instagram Story to express his gratitude for sharing the s",
+          "publisher": "Instagram",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSf9tZWvo9nJtG7qoxJphKwlIEIEU1tJ3slhFm8_tE4KfQTO668AKrC3V0Sry4"
+        },
+        {
+          "url": "https://www.power106.com/2026/12/06/usher-and-chris-brown-welcome-star-studded-guests-on-their-rb-tour/",
+          "title": "Usher and Chris Brown Welcome Star-Studded Guests on Their R&B Tour",
+          "publisher": "Power 106",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmgbbQIkqWNmH6SmUorAUNDjYCZXgCMlwRqJDmvX2tiv--2lajF9839LgmiQI"
+        }
+      ]
+    },
+    {
+      "query": "the walking dead",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T12:30:00Z",
+      "related_news_urls": [
+        "https://undeadwalking.com/the-walking-dead-officially-set-first-time-decade",
+        "https://www.cbr.com/the-walking-dead-dead-city-amc-streaming-success-november-2026/",
+        "https://demokratis.co.id/en/walking-dead-2027-series"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt3qZJeayYezdObDz8bBD9xWyaS2rtafJKX-pBVtktQjNHXxJRzqBdC9yyhdw",
+      "image_credit": "Undead Walking",
+      "news": [
+        {
+          "url": "https://undeadwalking.com/the-walking-dead-officially-set-first-time-decade",
+          "title": "The Walking Dead officially set to do something for the first time in over a decade",
+          "publisher": "Undead Walking",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt3qZJeayYezdObDz8bBD9xWyaS2rtafJKX-pBVtktQjNHXxJRzqBdC9yyhdw"
+        },
+        {
+          "url": "https://www.cbr.com/the-walking-dead-dead-city-amc-streaming-success-november-2026/",
+          "title": "The Walking Dead's Controversial 3-Season Spinoff Returns to the Charts Amid Uncertain Future",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiq9nXlqDq2QIBz69sgaUQdOtJOLye0eVRtM9lyv1z-yrzZmgLkf30ALfY7uA"
+        },
+        {
+          "url": "https://demokratis.co.id/en/walking-dead-2027-series",
+          "title": "The Walking Dead Enters 2027 With One Confirmed Series",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLFk1Qw3eCtmCVkrROAQ1lkBTv0yPYOCi78YlNugurUe_avVVTL_REgNn0II"
+        }
+      ]
+    },
+    {
+      "query": "denver weather",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T12:30:00Z",
+      "related_news_urls": [
+        "https://kdvr.com/weather/wx-news/what-to-expect-for-weekend-snowstorms/",
+        "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
+        "https://www.denverpost.com/2026/12/05/colorado-weather-snow-denver-castle-rock/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ_hxLaGqYEVATPsRxOKiv0PD34bjPqe2XI5IMvjXZSvg-SylqikQnP4UKrCs",
+      "image_credit": "KDVR",
+      "news": [
+        {
+          "url": "https://kdvr.com/weather/wx-news/what-to-expect-for-weekend-snowstorms/",
+          "title": "What to expect for weekend snowstorms",
+          "publisher": "KDVR",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ_hxLaGqYEVATPsRxOKiv0PD34bjPqe2XI5IMvjXZSvg-SylqikQnP4UKrCs"
+        },
+        {
+          "url": "https://www.9news.com/article/weather/weather-impact/winter-storm-watch-i-colorado-weather-impact-alert/73-4e2b046e-0202-44e5-a575-7047cba39945",
+          "title": "Winter Storm Watch issued for heavy snow, gusty winds – possibly good news for Colorado's snowpack",
+          "publisher": "9News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-Z6Tz-oz8WV5goFwL7KtvjVilXzchTwYmCS3Iq7UQc09bAGQegKUzPWOlOLw"
+        },
+        {
+          "url": "https://www.denverpost.com/2026/12/05/colorado-weather-snow-denver-castle-rock/",
+          "title": "Colorado weather: 7 inches of snow possible in Denver metro",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ4dGhN8g78Dj6vBHR8bMmWFElucYUZ39dg7GhXFHuTUoieRp8zwU9fmNas2w"
+        }
+      ]
+    },
+    {
+      "query": "osasuna - elche c. f.",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T12:20:00Z",
+      "related_news_urls": [
+        "https://www.dazn.com/es-ES/news/futbol/osasuna-vs-elche-horario-donde-ver-hoy-tv-online-partido-laliga-2026-2027/1jk62je6igrf6105cdzapgmm61",
+        "https://www.infobae.com/america/agencias/2026/12/05/previa-el-sadar-y-el-coliseum-viven-duelos-directos-por-la-permanencia/",
+        "https://as.com/futbol/arrasate-si-ganamos-va-a-ser-una-semana-muy-buena-f202612-n/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTasPGFi_DgJtX9BPi7ERTWm9qfNpB1qOhTnxn6NFvRfKIelexLj_0quruGKE",
+      "image_credit": "DAZN",
+      "news": [
+        {
+          "url": "https://www.dazn.com/es-ES/news/futbol/osasuna-vs-elche-horario-donde-ver-hoy-tv-online-partido-laliga-2026-2027/1jk62je6igrf6105cdzapgmm61",
+          "title": "Osasuna vs Elche: horario y dónde ver hoy por TV y online el partido de LaLiga 2026/27",
+          "publisher": "DAZN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTasPGFi_DgJtX9BPi7ERTWm9qfNpB1qOhTnxn6NFvRfKIelexLj_0quruGKE"
+        },
+        {
+          "url": "https://www.infobae.com/america/agencias/2026/12/05/previa-el-sadar-y-el-coliseum-viven-duelos-directos-por-la-permanencia/",
+          "title": "(Previa) El Sadar y el Coliseum viven duelos directos por la permanencia",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAAgpQd-FbfJljDih0jROJcUAZOrN1GjaTUe9wSbAclqtlD4z6RwtrR3JKc_E"
+        },
+        {
+          "url": "https://as.com/futbol/arrasate-si-ganamos-va-a-ser-una-semana-muy-buena-f202612-n/",
+          "title": "Arrasate: “Si ganamos va a ser una semana muy buena”",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlKDj6cxnX6iVuMTIwwGgA1w5JL5lKFFkiVSPH6oaxis-QRdG8cXGqsZpsWb0"
         }
       ]
     }
