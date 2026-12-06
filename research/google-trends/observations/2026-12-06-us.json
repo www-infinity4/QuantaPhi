@@ -3,9 +3,254 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T15:30:51.749629Z",
+  "checked_at": "2026-12-06T16:01:05.293800Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "joe buck troy aikman prediction market",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T15:40:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gamblers-have-decreasing-confidence-in-joe-buck-and-troy-aikman-making-it-to-super-bowl-lxi",
+        "https://www.bloomberg.com/news/articles/2026-12-03/troy-aikman-to-leave-espn-after-current-football-season",
+        "https://sports.yahoo.com/nfl/articles/high-maintenance-fires-producers-whim-095041479.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuSfuoUkqtW5M_bcYGK_DwlkC6plbt0EPJXAvvfcnS67W-z4HbAMAR3ccYgwQ",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gamblers-have-decreasing-confidence-in-joe-buck-and-troy-aikman-making-it-to-super-bowl-lxi",
+          "title": "Gamblers have decreasing confidence in Joe Buck and Troy Aikman making it to Super Bowl LXI",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuSfuoUkqtW5M_bcYGK_DwlkC6plbt0EPJXAvvfcnS67W-z4HbAMAR3ccYgwQ"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/troy-aikman-to-leave-espn-after-current-football-season",
+          "title": "Troy Aikman to Leave ESPN After Current Football Season",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQb4GOPxqNjCD1EG29zcYlbkmvR0H-MTAcQMt2WwC5zviQcRVfTc-TK5eGez1E"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/high-maintenance-fires-producers-whim-095041479.html",
+          "title": "‘He’s High-Maintenance,’ ‘Fires Producers on a Whim’ — Radio Host Digs Into ESPN’s Decision to Move On From Troy Aikman",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6csZQt9y3dBouYJ16VJxdNzTU9EzNHWxO_heyV8OiuAaE0e5S0xD7WXoXs6g"
+        }
+      ]
+    },
+    {
+      "query": "spurs vs arsenal",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-06T15:30:00Z",
+      "related_news_urls": [
+        "https://www.arsenal.com/news/team-news-rice-havertz-and-eze-start-the-derby-a26SR1O39zJQ",
+        "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live",
+        "https://www.bbc.com/sport/football/live/c820qgwwkp40t"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6uGCt5xwRvkVe2H6mC5ZfweJcnNMyitLep5RIslGYliOw6bS8VG7GVb6GRuA",
+      "image_credit": "Arsenal.com",
+      "news": [
+        {
+          "url": "https://www.arsenal.com/news/team-news-rice-havertz-and-eze-start-the-derby-a26SR1O39zJQ",
+          "title": "Team news: Rice, Havertz and Eze start the derby",
+          "publisher": "Arsenal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6uGCt5xwRvkVe2H6mC5ZfweJcnNMyitLep5RIslGYliOw6bS8VG7GVb6GRuA"
+        },
+        {
+          "url": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live",
+          "title": "Tottenham v Arsenal: Premier League – live",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcLM44dxcJSBXJVGS2_Nm-5YLpeaAdYGrzjZu3dsjdvY_dxn-3iirvOigrm9k"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/c820qgwwkp40t",
+          "title": "Tottenham Hotspur vs Arsenal: Premier League preview, team news, stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe0n661dDpQ34crTJ46zPuVuGeAVO_-2UB3QIHNKkBmPlgQlnDY-fdY3Wh93A"
+        }
+      ]
+    },
+    {
+      "query": "is carnell tate playing this week",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T15:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/titans-carnell-tate-john-franklin-100849705.html",
+        "https://www.fantasypros.com/2026/12/is-carnell-tate-playing-today-fantasy-football-injury-update-week-13-outlook-2026/",
+        "https://www.si.com/betting/carnell-tate-injury-update-betting-impact-for-commanders-vs-titans-in-nfl-week-13-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJnsjMG9LzSo_tQO-F1x_Y2JYTSvXAd8oR1NhdnMS6DnUN5fhKv_tN0C3I9Jw",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/titans-carnell-tate-john-franklin-100849705.html",
+          "title": "Will Titans' Carnell Tate, John Franklin-Myers play against Commanders",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJnsjMG9LzSo_tQO-F1x_Y2JYTSvXAd8oR1NhdnMS6DnUN5fhKv_tN0C3I9Jw"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/12/is-carnell-tate-playing-today-fantasy-football-injury-update-week-13-outlook-2026/",
+          "title": "Is Carnell Tate Playing Today? Fantasy Football Injury Update & Week 13 Outlook (2026)",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwh9DBF0oY_GbttWiHsiC0ish9D4iueMV4B_fx2IMO0N25EW6hgStcbqtY9WU"
+        },
+        {
+          "url": "https://www.si.com/betting/carnell-tate-injury-update-betting-impact-for-commanders-vs-titans-in-nfl-week-13-2026",
+          "title": "Is Carnell Tate Playing Today? (Injury Update, Betting Impact for Commanders vs. Titans in NFL Week 13)",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs2CWr6mJAwNFm_KxiIO0QRpdABQgRKjrTz_Os-yC3Yj_SZDmrIGBTzqk_GN8"
+        }
+      ]
+    },
+    {
+      "query": "trabzonspor vs çorum",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T15:20:00Z",
+      "related_news_urls": [
+        "https://www.ntvspor.net/futbol/galeri-super-lig-trabzonspor-corum-fk-maci-ne-zaman-saat-kacta-hangi-kanalda-ilk-11ler-434257",
+        "https://www.cnnturk.com/spor/futbol/live-trabzonspor-corum-fk-maci-canli-anlatim-karadenizde-3-puan-mucadelesi-3502468",
+        "https://www.haber61.net/trabzonspor/thomas-reis-ten-surpriz-karar-ilk-kez-11-de/651708"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4xHW09OWqG29ztyJzpMYMj_YJGnmiKPCUUSFuQ92jFkl-GdB7L5sb3z7J46I",
+      "image_credit": "NTVSpor",
+      "news": [
+        {
+          "url": "https://www.ntvspor.net/futbol/galeri-super-lig-trabzonspor-corum-fk-maci-ne-zaman-saat-kacta-hangi-kanalda-ilk-11ler-434257",
+          "title": "SÜPER LİG | Trabzonspor - Çorum FK maçı ne zaman, saat kaçta, hangi kanalda? (İlk 11'ler)",
+          "publisher": "NTVSpor",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4xHW09OWqG29ztyJzpMYMj_YJGnmiKPCUUSFuQ92jFkl-GdB7L5sb3z7J46I"
+        },
+        {
+          "url": "https://www.cnnturk.com/spor/futbol/live-trabzonspor-corum-fk-maci-canli-anlatim-karadenizde-3-puan-mucadelesi-3502468",
+          "title": "Trabzonspor - Çorum FK Maçı Canlı Anlatım | Karadeniz'de 3 puan mücadelesi",
+          "publisher": "CNN Türk",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnnbscN5MuTo2VPxqzXuClva0F4o0jnlpHoloiwAU0kEtod4mIvw1up8g6KsI"
+        },
+        {
+          "url": "https://www.haber61.net/trabzonspor/thomas-reis-ten-surpriz-karar-ilk-kez-11-de/651708",
+          "title": "Thomas Reis'ten sürpriz karar! İlk kez 11'de",
+          "publisher": "Haber61",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvuV9rgAluHNaEK25aHrGMUmGKazbPzdTOgp6_dTvY48PMn0K-Z9Mr31zoU7Q"
+        }
+      ]
+    },
+    {
+      "query": "nico williams",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T15:20:00Z",
+      "related_news_urls": [
+        "https://as.com/futbol/primera/canales-no-busco-acercarme-al-peio-del-racing-quiero-crear-el-peio-del-athletic-f202612-n/",
+        "https://www.futbolfantasy.com/laliga/noticias/156544-peio-canales-habla-de-terzic-el-racing-su-adaptacion-el-real-madrid-nico-williams-guruzeta-ro",
+        "https://elpais.com/deportes/futbol/2026-11-28/el-athletic-denuncia-canticos-racistas-en-la-rosaleda-hacia-inaki-y-nico-williams.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOUVow547WG9slHOP-jiMKV6WTfj2qXYk8UXEwavwkGgNjitcR5IMJ0RC8dKg",
+      "image_credit": "Diario AS",
+      "news": [
+        {
+          "url": "https://as.com/futbol/primera/canales-no-busco-acercarme-al-peio-del-racing-quiero-crear-el-peio-del-athletic-f202612-n/",
+          "title": "Canales: “No busco acercarme al Peio del Racing, quiero crear el Peio del Athletic”",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOUVow547WG9slHOP-jiMKV6WTfj2qXYk8UXEwavwkGgNjitcR5IMJ0RC8dKg"
+        },
+        {
+          "url": "https://www.futbolfantasy.com/laliga/noticias/156544-peio-canales-habla-de-terzic-el-racing-su-adaptacion-el-real-madrid-nico-williams-guruzeta-ro",
+          "title": "Peio Canales habla de Terzić, Nico Williams, Guruzeta, Navarro y Sancet",
+          "publisher": "FútbolFantasy",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdFgLG6yao49Bov6cA2f2vPFTMLUYOghpdsduGEtdxZrRXWFcQA-3hqCOncsc"
+        },
+        {
+          "url": "https://elpais.com/deportes/futbol/2026-11-28/el-athletic-denuncia-canticos-racistas-en-la-rosaleda-hacia-inaki-y-nico-williams.html",
+          "title": "El Athletic denuncia insultos racistas en La Rosaleda hacia Iñaki y Nico Williams",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQPNn8FfbI645NckkbC4ttGJBn6nxSpP7t3sx1X149_pMWsLXtPvufpJ6Rbxw"
+        }
+      ]
+    },
+    {
+      "query": "barrio 18",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T15:20:00Z",
+      "related_news_urls": [
+        "https://www.laprensagrafica.com/elsalvador/barrio-18-ordeno-aumentar-desapariciones-para-bajar-cifras-de-homicidios-20261204-0047.html",
+        "https://www.americateve.com/el-salvador-suman-mas-delitos-presuntos-lideres-y-miembros-pandilla-que-encaran-juicio-masivo-n5468477",
+        "https://www.diariolasamericas.com/america-latina/macrojuicio-el-salvador-procesa-563-integrantes-acusados-terrorismo-n5406130"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_Jj4IdUOCT0wVxQYbnO0Rmtu5zuD4cxdrna5Ri-pmFxna2NgoFeeTkEtb8J4",
+      "image_credit": "La Prensa Gráfica",
+      "news": [
+        {
+          "url": "https://www.laprensagrafica.com/elsalvador/barrio-18-ordeno-aumentar-desapariciones-para-bajar-cifras-de-homicidios-20261204-0047.html",
+          "title": "Pandilla ordenó aumentar desapariciones para bajar cifras de homicidios",
+          "publisher": "La Prensa Gráfica",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_Jj4IdUOCT0wVxQYbnO0Rmtu5zuD4cxdrna5Ri-pmFxna2NgoFeeTkEtb8J4"
+        },
+        {
+          "url": "https://www.americateve.com/el-salvador-suman-mas-delitos-presuntos-lideres-y-miembros-pandilla-que-encaran-juicio-masivo-n5468477",
+          "title": "El Salvador: suman más delitos a presuntos líderes y miembros de pandilla que encaran juicio masivo",
+          "publisher": "América TeVé",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqRFdoZmJqinINE82rrIUHa2ZLSP2Jk_TiyJi6s6vxA-WcA155jtM4y4t0j98"
+        },
+        {
+          "url": "https://www.diariolasamericas.com/america-latina/macrojuicio-el-salvador-procesa-563-integrantes-acusados-terrorismo-n5406130",
+          "title": "El Salvador: procesan en macrojuicio a 563 integrantes acusados de terrorismo",
+          "publisher": "Diario Las Américas",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT23N-buEKdlXnZ8_YIbWWXIZkQ6-eJfiJPLuEmGRRDRK5g1ZUHScsRdUgqNTQ"
+        }
+      ]
+    },
+    {
+      "query": "manchester city premier league verdict",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T15:20:00Z",
+      "related_news_urls": [
+        "https://www.mancity.com/news/club/manchester-city-statement-63932161",
+        "https://sports.yahoo.com/sports-business/articles/man-city-executives-found-lied-153331540.html",
+        "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNu3GC80sJ2LTaqCvGpnxCq2PBTNuwv_lnvZz28F81xF-sgpIUJq_4pEy8iVk",
+      "image_credit": "Manchester City FC",
+      "news": [
+        {
+          "url": "https://www.mancity.com/news/club/manchester-city-statement-63932161",
+          "title": "Club Statement",
+          "publisher": "Manchester City FC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNu3GC80sJ2LTaqCvGpnxCq2PBTNuwv_lnvZz28F81xF-sgpIUJq_4pEy8iVk"
+        },
+        {
+          "url": "https://sports.yahoo.com/sports-business/articles/man-city-executives-found-lied-153331540.html",
+          "title": "Man City executives found to have lied to independent commission",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx5dpBKh5WpSk3srptKqR3GIC0b1Ludg7mWi34HCLYovbNNMfXtJvQXMjYsUk"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50701853/premier-league-man-city-guilty-verdict-breaches",
+          "title": "Premier League publishes full written reasons behind Man City guilty verdict",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfWWHashqUizVUCE5-oaoCSc0ty_lyTTm3y9qNfHj8uA4ER9z9ngAolM8AeGo"
+        }
+      ]
+    },
     {
       "query": "charlotte fc",
       "approx_searches": "500+",
@@ -13,7 +258,7 @@
       "related_news_urls": [
         "https://www.charlottefootballclub.com/news/charlotte-fc-vs-fc-cincinnati-in-the-eastern-conference-semifinals-is-sold-out",
         "https://www.wbtv.com/2026/12/04/historic-charlotte-fc-semifinal-match-sold-out-bank-america-stadium-team-says/",
-        "https://www.charlotteobserver.com/sports/charlotte-fc/article318399761.html"
+        "https://www.cincinnati.com/story/sports/soccer/fc-cincinnati/2026/12/05/fc-cincinnati-at-charlotte-fc-mls-eastern-conference-semifinals/93097211007/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkpAKvZyHYuk3eD1mh3m_vJMDjbFxvXnvR8Zu9TPvbxlQes-NdrBcWXdsNdUI",
       "image_credit": "Charlotte FC",
@@ -33,11 +278,46 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXN7Qx0CVoUQsiWsCPpe-pTQx_io_hAqp1YngTt9HuwvM6PnD7aC_NM20qozE"
         },
         {
-          "url": "https://www.charlotteobserver.com/sports/charlotte-fc/article318399761.html",
-          "title": "Charlotte FC's MLS journey from expansion bid to playoff glory. What to know",
-          "publisher": "Charlotte Observer",
+          "url": "https://www.cincinnati.com/story/sports/soccer/fc-cincinnati/2026/12/05/fc-cincinnati-at-charlotte-fc-mls-eastern-conference-semifinals/93097211007/",
+          "title": "FC Cincinnati players talk Charlotte FC playoff game",
+          "publisher": "Cincinnati Enquirer",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr97jXAADGz6vNmwtuNCT0WjYtnEmdaBF_c8ucRQI1eN7hB5B5mJ52wFMbyyo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRarELt6rWFv447tzDAXxUYY5NrDqpYaukLnv2mmcg3leXRbzTRusMVBklGJY"
+        }
+      ]
+    },
+    {
+      "query": "is matthew golden playing this week",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T15:10:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/fantasy/football/news/packers-matthew-golden-good-to-go-for-week-13/",
+        "https://www.fantasypros.com/nfl/news/624467/matthew-golden-ankle-questionable-sunday.php",
+        "https://www.pff.com/news/fantasy-football-green-bays-matthew-golden-vs-christian-watson-paradox/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/packers-matthew-golden-good-to-go-for-week-13/",
+          "title": "Packers' Matthew Golden: 'Good to go' for Week 13",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9wkwfTHU_KqWwGap5R4hEqCWhvaY5zmXTUYLQhMeV6PZVcM5g-gdoIWDgDhg"
+        },
+        {
+          "url": "https://www.fantasypros.com/nfl/news/624467/matthew-golden-ankle-questionable-sunday.php",
+          "title": "Matthew Golden (ankle) questionable for Sunday",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvoLVuhN9XUETt7pwOso1y4qeie9RbB7KcS7_pNIsPVXwgqRpBbl-KQSgomHo"
+        },
+        {
+          "url": "https://www.pff.com/news/fantasy-football-green-bays-matthew-golden-vs-christian-watson-paradox/",
+          "title": "Fantasy Football: Green Bay's Matthew Golden vs. Christian Watson paradox",
+          "publisher": "PFF",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcOUGom03-Eohn7IxyBrrx-ftn05PfWgmXAoItlW83QsmFUoucIm-zpInWb88"
         }
       ]
     },
@@ -47,8 +327,8 @@
       "published_at": "2026-12-06T15:00:00Z",
       "related_news_urls": [
         "https://www.fox26houston.com/weather/houston-weather-heavy-showers-small-hail-gusty-winds-hit-houston-sunday-morning",
-        "https://www.click2houston.com/weather/2026/12/05/houston-weather-fog-record-warmth-and-scattered-showers-ahead-of-a-powerful-weekend-cold-front/",
-        "https://spacecityweather.com/after-warm-december-rains-this-weekend-comes-a-much-colder-airmass/"
+        "https://www.houstonchronicle.com/news/houston-weather/forecast/article/cold-front-houston-weather-sunday-rain-22566111.php",
+        "https://www.click2houston.com/weather/2026/12/05/houston-weather-fog-record-warmth-and-scattered-showers-ahead-of-a-powerful-weekend-cold-front/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUHCJobWjZNh6UkNqZfo25zg9LQm3BG4kbYYTb9eWHT3wZrlFpvVx_-J3rs98",
       "image_credit": "FOX 26 Houston",
@@ -61,298 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUHCJobWjZNh6UkNqZfo25zg9LQm3BG4kbYYTb9eWHT3wZrlFpvVx_-J3rs98"
         },
         {
+          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/cold-front-houston-weather-sunday-rain-22566111.php",
+          "title": "Cold front, storms, heading to Houston. Here’s when it arrives",
+          "publisher": "Houston Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgQoJ6d0UjxdjLShhB0PFEcZ2jH20EMbsJ61XQSRjnOO6ek_b6A-N8yWmMt2Y"
+        },
+        {
           "url": "https://www.click2houston.com/weather/2026/12/05/houston-weather-fog-record-warmth-and-scattered-showers-ahead-of-a-powerful-weekend-cold-front/",
           "title": "Houston rain timeline: Cold front arrives Sunday morning, temperature drops to the 40s behind it",
           "publisher": "Click2Houston",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNkPd_9iFYkviGQmoVjUiJYfImx7NCLBqFyFqqitz62M8j19DlGV472-3SldY"
-        },
-        {
-          "url": "https://spacecityweather.com/after-warm-december-rains-this-weekend-comes-a-much-colder-airmass/",
-          "title": "After warm December rains this weekend comes a much colder airmass",
-          "publisher": "Space City Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeutJ4X3jwqFQR8eCeuIfqZJnXYxWLxqLFtDGHv5v4ETNDk2-Xw8LGL-vcSu4"
-        }
-      ]
-    },
-    {
-      "query": "jack nicklaus",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T15:00:00Z",
-      "related_news_urls": [
-        "https://www.mk.co.kr/en/stock/12227059",
-        "https://www.sfchronicle.com/sports/article/steph-curry-meets-pebble-beach-video-promoting-22563015.php",
-        "https://sports.yahoo.com/golf/articles/steph-curry-jack-nicklaus-tribute-033423166.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxQG-5NwoZGal2RGJdpnoJlau8Pl7Aji8xkcPYdUZOXRMWlUMIX6R5u9r9kkY",
-      "image_credit": "매일경제",
-      "news": [
-        {
-          "url": "https://www.mk.co.kr/en/stock/12227059",
-          "title": "[Exclusive] Centroid Seeks to Buy Jack Nicklaus Golf Club in South Korea",
-          "publisher": "매일경제",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxQG-5NwoZGal2RGJdpnoJlau8Pl7Aji8xkcPYdUZOXRMWlUMIX6R5u9r9kkY"
-        },
-        {
-          "url": "https://www.sfchronicle.com/sports/article/steph-curry-meets-pebble-beach-video-promoting-22563015.php",
-          "title": "Steph Curry meets Pebble Beach in video promoting golf’s 2027 U.S. Open",
-          "publisher": "San Francisco Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGRMCFE4ROUEvy_4eO092J1mZ7MUXYCeLu333XOYmwzP__bZ8KeUsLvpEGdRg"
-        },
-        {
-          "url": "https://sports.yahoo.com/golf/articles/steph-curry-jack-nicklaus-tribute-033423166.html",
-          "title": "Steph Curry’s Jack Nicklaus Tribute Draws Reactions From LeBron James, Draymond Green",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQT4B8SHkISR_Macvgc0yGe07NjUCmGN2j-B22rfFL1vBi0nwb5T3eL8X5ejeo"
-        }
-      ]
-    },
-    {
-      "query": "luke grimes paleyfest marshals panel",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T15:00:00Z",
-      "related_news_urls": [
-        "https://people.com/luke-grimes-marshals-without-kelsey-asbille-very-daunting-didnt-want-brush-off-monica-death-12297741",
-        "https://demokratis.co.id/en/grimes-kayce-life-after-monica",
-        "https://cwibc.co.id/en/grimes-marshals-monica-absence"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_UH2ggvOpIX0yBmHL4cCnL99o3MOX7DWjNiyTnCTh1WDRqNVU-EmXaQF3i3Y",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/luke-grimes-marshals-without-kelsey-asbille-very-daunting-didnt-want-brush-off-monica-death-12297741",
-          "title": "Luke Grimes Says Doing Marshals Without Kelsey Asbille Was ‘Very Daunting,’ Didn’t Want to ‘Brush Off’ Monica’s Death",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_UH2ggvOpIX0yBmHL4cCnL99o3MOX7DWjNiyTnCTh1WDRqNVU-EmXaQF3i3Y"
-        },
-        {
-          "url": "https://demokratis.co.id/en/grimes-kayce-life-after-monica",
-          "title": "Luke Grimes Explains Kayce's Life After Monica's Death",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs_tJEB2jL8PO-j5mMz_HCXO4uyPHpeLZWLj9iVmkVntddL2J96ybnI1tngr8"
-        },
-        {
-          "url": "https://cwibc.co.id/en/grimes-marshals-monica-absence",
-          "title": "Luke Grimes Explains Marshals Without Monica Dutton",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs_tJEB2jL8PO-j5mMz_HCXO4uyPHpeLZWLj9iVmkVntddL2J96ybnI1tngr8"
-        }
-      ]
-    },
-    {
-      "query": "dan lanning",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T15:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator",
-        "https://goducks.com/news/2026/12/4/football-chip-kelly-returns-to-oregon-as-offensive-coordinator",
-        "https://247sports.com/longformarticle/chip-kelly-hire-oregon-ducks-football-recruiting-293902435/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnvUpjZ5RZ-72qe8BUUKYXb4iQL4B6xehiWaEiwVgXIEOuTlF8ccqJKdEI0o8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50687731/chip-kelly-returning-oregon-ducks-offensive-coordinator",
-          "title": "Chip Kelly returning to Oregon as offensive coordinator",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnvUpjZ5RZ-72qe8BUUKYXb4iQL4B6xehiWaEiwVgXIEOuTlF8ccqJKdEI0o8"
-        },
-        {
-          "url": "https://goducks.com/news/2026/12/4/football-chip-kelly-returns-to-oregon-as-offensive-coordinator",
-          "title": "Chip Kelly Returns To Oregon As Offensive Coordinator",
-          "publisher": "University of Oregon Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOzfnQbPMnwJtPKD0Ecy4DCa4uB_1LbbcBQhQ4lvi03lLFn47t5qple6Mihyw"
-        },
-        {
-          "url": "https://247sports.com/longformarticle/chip-kelly-hire-oregon-ducks-football-recruiting-293902435/",
-          "title": "Chip Kelly effect: Oregon's top offensive targets excited about Ducks' future",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3B5c8zlo6Awb0EOWuMv4HrN-hvIpCCLVcRpQfxMvJlmWHthpBoUkvBZI08Rs"
-        }
-      ]
-    },
-    {
-      "query": "clemson tigers bowl game projections",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T15:00:00Z",
-      "related_news_urls": [
-        "https://www.theclemsoninsider.com/2026/12/06/clemsons-bowl-destination-becomes-clearer/",
-        "https://sports.yahoo.com/college-football/articles/clemson-football-bowl-projections-where-100137127.html",
-        "https://pistolsfiringblog.com/bowl-projections-pop-tarts-fever-intensifies-clemson-the-popular-opponent/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSusqC4e8cH7Tcm3FW9ufiSnURreQUNn0ojPP6H7DF255o5qqYZXhDji23mdzs",
-      "image_credit": "The Clemson Insider",
-      "news": [
-        {
-          "url": "https://www.theclemsoninsider.com/2026/12/06/clemsons-bowl-destination-becomes-clearer/",
-          "title": "Clemson’s Bowl Destination Becomes Clearer",
-          "publisher": "The Clemson Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSusqC4e8cH7Tcm3FW9ufiSnURreQUNn0ojPP6H7DF255o5qqYZXhDji23mdzs"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/clemson-football-bowl-projections-where-100137127.html",
-          "title": "Clemson football bowl projections, where Tigers could land after CFP bracket reveal",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD6Jp9iUx2-ebEUdMuzI95yOyl0cwPO2myPI2QUjmyhxnfJeytsPazmcVjzQU"
-        },
-        {
-          "url": "https://pistolsfiringblog.com/bowl-projections-pop-tarts-fever-intensifies-clemson-the-popular-opponent/",
-          "title": "Bowl Projections: Pop-Tarts Fever Intensifies, Clemson the Popular Opponent",
-          "publisher": "Pistols Firing",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSVEu11vjhVZn7I0VnTxQ2elRdWLkbp9aaY8-L2Kpdk6itTjV2CjAXvZUiNcc"
-        }
-      ]
-    },
-    {
-      "query": "f1 2027 schedule",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T15:00:00Z",
-      "related_news_urls": [
-        "https://www.skysports.com/f1/news/13618431/f1-2027-calendar-race-schedule-highlights-results-sprint-venues-driver-line-ups-regulation-changes-live-sky-sports-coverage",
-        "https://www.independent.co.uk/f1/when-does-2027-f1-season-start-date-race-calendar-b3097554.html",
-        "https://scuderiafans.com/when-does-the-2027-f1-season-start-first-grand-prix-pre-season-testing-and-full-calendar/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTu7Cma74zXXip3Y34jAI3Lb4TE2qfrCBQ6iD6_glAjasnHoSEOJOlkfLmIIRE",
-      "image_credit": "Sky Sports",
-      "news": [
-        {
-          "url": "https://www.skysports.com/f1/news/13618431/f1-2027-calendar-race-schedule-highlights-results-sprint-venues-driver-line-ups-regulation-changes-live-sky-sports-coverage",
-          "title": "F1 2027 calendar: Race schedule, highlights, results, Sprint venues, driver line-ups, regulation changes, live Sky Sports coverage",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTu7Cma74zXXip3Y34jAI3Lb4TE2qfrCBQ6iD6_glAjasnHoSEOJOlkfLmIIRE"
-        },
-        {
-          "url": "https://www.independent.co.uk/f1/when-does-2027-f1-season-start-date-race-calendar-b3097554.html",
-          "title": "When does 2027 F1 season start?",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPRqVExbqatqDjtDrX2M4lgSZ10sNteCR3doGaTl_l0ofRgN2YrWmmIgr36oE"
-        },
-        {
-          "url": "https://scuderiafans.com/when-does-the-2027-f1-season-start-first-grand-prix-pre-season-testing-and-full-calendar/",
-          "title": "When does the 2027 F1 season start? First Grand Prix, pre-season testing and full calendar",
-          "publisher": "Scuderia Fans",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO1OCUWUvVmElFuIJ0lH0SrnVb8B5uOhLKjOsJLR1Z7LhZp99d0OCnN8MG9qc"
-        }
-      ]
-    },
-    {
-      "query": "cleveland browns schedule",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T15:00:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/2027-pro-bowl-voting-open-142007758.html",
-        "https://bvmsports.com/2026/12/06/vote-your-favorite-bears-to-the-2027-pro-bowl/",
-        "https://www.buccaneers.com/news/vote-your-favorite-bucs-to-2027-pro-bowl"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdb1kq7AN1Y6_qdY7qmexrb13ZV080-3GUAmQI516zD4QonvgZxeT8eHu6ceg",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/2027-pro-bowl-voting-open-142007758.html",
-          "title": "2027 Pro Bowl voting is open: Here's how to vote for Rams players",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdb1kq7AN1Y6_qdY7qmexrb13ZV080-3GUAmQI516zD4QonvgZxeT8eHu6ceg"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/06/vote-your-favorite-bears-to-the-2027-pro-bowl/",
-          "title": "Vote your favorite Bears to the 2027 Pro Bowl",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb-myHhNcJ3XB9xnaDeVDa76S54J8mSky36axZOD67kkBor9QfEdhGko7zbfI"
-        },
-        {
-          "url": "https://www.buccaneers.com/news/vote-your-favorite-bucs-to-2027-pro-bowl",
-          "title": "Vote Your Favorite Bucs to the 2027 Pro Bowl",
-          "publisher": "Tampa Bay Buccaneers",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1U5aW7BrIL1CwqUt50JW8yJVrF-5X8xsqF9YIs_c9SgIKkRt3v97OTYPLPPM"
-        }
-      ]
-    },
-    {
-      "query": "deboer",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T14:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50678419/kalen-deboer-alabama-crimson-tide-michigan-wolverines",
-        "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/12/06/michigan-football-coaching-candidates-kalen-deboer-jake-dickert-jedd-fisch/93066977007/",
-        "https://247sports.com/college/alabama/longformarticle/greg-byrne-of-course-kalen-deboer-will-be-tides-coach-in-2027-but-declines-to-speculate-on-michigan-293821565/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3ZdyKaCSRmKCdq1i9E0iqALAxqmCEvI083cCM_kepE0dw9IC1Dz1QMNWFRI8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50678419/kalen-deboer-alabama-crimson-tide-michigan-wolverines",
-          "title": "Would Kalen DeBoer take the Michigan job? Alabama has seen this before",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3ZdyKaCSRmKCdq1i9E0iqALAxqmCEvI083cCM_kepE0dw9IC1Dz1QMNWFRI8"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/ncaaf/bigten/2026/12/06/michigan-football-coaching-candidates-kalen-deboer-jake-dickert-jedd-fisch/93066977007/",
-          "title": "Michigan coaching candidates: The obvious first call could shake up college football",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTfi5vecdCMrqqpGy01bMlHtQI6gbaldxiq2iYAtXKiDvuGTfMgW0ocfNdvhQ"
-        },
-        {
-          "url": "https://247sports.com/college/alabama/longformarticle/greg-byrne-of-course-kalen-deboer-will-be-tides-coach-in-2027-but-declines-to-speculate-on-michigan-293821565/",
-          "title": "Greg Byrne: 'Of course' Kalen DeBoer will be Tide's coach in 2027, but declines to speculate on Michigan",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMkp2LotK9Kxehvv-aRiBXeJdrN5iBOgG12DDZlUI2ZO0Q8ZVVD677lfCIIo8"
-        }
-      ]
-    },
-    {
-      "query": "goldman sachs nvidia stock rating",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T14:50:00Z",
-      "related_news_urls": [
-        "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock",
-        "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-worth-much-102002523.html",
-        "https://seekingalpha.com/article/4974826-nvidia-the-huang-handicap-is-now-9-2x"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPuTuTFgdYNbiTXeUqlYLoVQQEwunfpGMkzqiKajLDxpMQEGmrZjeGq9of2JQ",
-      "image_credit": "Axios",
-      "news": [
-        {
-          "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scrutiny-stock",
-          "title": "Jensen Huang scrutiny lingers as Nvidia stock plunges",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPuTuTFgdYNbiTXeUqlYLoVQQEwunfpGMkzqiKajLDxpMQEGmrZjeGq9of2JQ"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-worth-much-102002523.html",
-          "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2026",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRI_sMpDdGKHGdHTYgvGU9xi_WFSh_3Rh_aVCDRXfTiCeeE4PshvJw-yBxtLmQ"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4974826-nvidia-the-huang-handicap-is-now-9-2x",
-          "title": "Nvidia: The Huang Handicap Is Now 9.2x",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwiOz8KcItAlLzIW0GunrLerWXRC-B56D2r38MollIviNGJ5hariHFJqmNF9o"
         }
       ]
     }
