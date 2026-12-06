@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T00:47:44.715297Z",
+  "checked_at": "2026-12-06T01:01:08.290511Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "holidaze movie",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T00:40:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/film/2026/dec/02/in-a-holidaze-review-netflix-christmas-romcom",
+        "https://www.bustle.com/entertainment/maddie-ziegler-in-a-holidaze-career-interview",
+        "https://people.com/in-a-holidaze-cast-real-life-loves-12326736"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2kZdMpCUPhXrPYlAF29cNG-eX_cez2aKcDN1f3iHQe2yFe8IfzUdb2wwW8X0",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/film/2026/dec/02/in-a-holidaze-review-netflix-christmas-romcom",
+          "title": "In a Holidaze review – Netflix’s time-loop Christmas romcom is a surprise winner",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2kZdMpCUPhXrPYlAF29cNG-eX_cez2aKcDN1f3iHQe2yFe8IfzUdb2wwW8X0"
+        },
+        {
+          "url": "https://www.bustle.com/entertainment/maddie-ziegler-in-a-holidaze-career-interview",
+          "title": "Exclusive: Maddie Ziegler Is No Longer Fazed By People Criticizing Her Teeth",
+          "publisher": "Bustle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSduSFu4y_ARtRRbUL_lnsw8btvacd_41_CQH4bIpwtgqIo71co0_MTs27yHlQ"
+        },
+        {
+          "url": "https://people.com/in-a-holidaze-cast-real-life-loves-12326736",
+          "title": "Meet the Real-Life Loves of the ‘In a Holidaze’ Cast",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmE9vM-STT2qENLSU4FP1KoWpQY35O9BV4qglI3VKBfXjFsMZQ5FUGWY9uZPs"
+        }
+      ]
+    },
+    {
+      "query": "fusilamiento",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T00:40:00Z",
+      "related_news_urls": [
+        "https://www.univision.com/noticias/justicia/sentado-inmovil-y-sin-decir-una-palabra-asi-fue-la-ejecucion-de-nidal-hasan-17-anos-despues-de-la-masacre-que-conmociono-a-eeeuu",
+        "https://www.bbc.com/mundo/articles/cmgrez1dkq4po",
+        "https://www.telemundo.com/noticias/noticias-telemundo/justicia/ejecucion-nidal-hasan-peloton-fusilamiento-fort-hood-sabado-texas-rcna612954"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFzPdz6yhQRJlB6TR6h_ll_bxcRcv0LwSoES18FUYcKfjzrw-d8Nn_4RmEoQM",
+      "image_credit": "Univision",
+      "news": [
+        {
+          "url": "https://www.univision.com/noticias/justicia/sentado-inmovil-y-sin-decir-una-palabra-asi-fue-la-ejecucion-de-nidal-hasan-17-anos-despues-de-la-masacre-que-conmociono-a-eeeuu",
+          "title": "Sentado, inmóvil y sin decir una palabra: así fue la ejecución de Nidal Hasan, 17 años después de la masacre que conmocionó a EEEUU",
+          "publisher": "Univision",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFzPdz6yhQRJlB6TR6h_ll_bxcRcv0LwSoES18FUYcKfjzrw-d8Nn_4RmEoQM"
+        },
+        {
+          "url": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po",
+          "title": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6kWz5x7z2julz1tyAXb7u2Cc1ZpHbBrkUU2k1vA3aMAZ0aXWZN3tWL6wf0SM"
+        },
+        {
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo/justicia/ejecucion-nidal-hasan-peloton-fusilamiento-fort-hood-sabado-texas-rcna612954",
+          "title": "El Ejército ejecuta a Nidal Hasan con un pelotón de fusilamiento en Fort Hood por la masacre que perpetró en esa base en 2009",
+          "publisher": "Telemundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp7ZV358KogUZB0Rgvq6qLvFLAbv2MfbddMZMnvFaS-lrbi8B0NyczFxOx8hA"
+        }
+      ]
+    },
+    {
+      "query": "doomsday cast",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T00:40:00Z",
+      "related_news_urls": [
+        "https://abcnews.com/video/138660209/",
+        "https://www.goodmorningamerica.com/culture/story/avengers-doomsday-cast-talks-highly-anticipated-marvel-film-138653756",
+        "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFStHuK2nWeSN0c-sPMrQpj9RzqpGHtUT7V4mG5u4eAkaQJKnlUFbHcwmO3sw",
+      "image_credit": "ABC News - Breaking News, Latest News and Videos",
+      "news": [
+        {
+          "url": "https://abcnews.com/video/138660209/",
+          "title": "Video Exclusive 1st look at ‘Avengers: Doomsday’",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFStHuK2nWeSN0c-sPMrQpj9RzqpGHtUT7V4mG5u4eAkaQJKnlUFbHcwmO3sw"
+        },
+        {
+          "url": "https://www.goodmorningamerica.com/culture/story/avengers-doomsday-cast-talks-highly-anticipated-marvel-film-138653756",
+          "title": "'Avengers: Doomsday' cast talks highly anticipated Marvel film",
+          "publisher": "Good Morning America",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9wBIyXHVXoWtSdPCkoJ5pAscw1HNxcCQCTIAYfYvUwnMtX2eOvS770rYml5o"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
+          "title": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc6xsKggFahPBvFPYIFZJDFAiUNTJYakCudxmwlwy2gYjXvKBHnfjNi0f-zhw"
+        }
+      ]
+    },
     {
       "query": "macaulay culkin",
       "approx_searches": "10000+",
@@ -112,48 +217,13 @@
       ]
     },
     {
-      "query": "jennifer garner",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T00:20:00Z",
-      "related_news_urls": [
-        "https://ew.com/jennifer-garner-paparazzi-alias-fame-connect-with-people-12281034",
-        "https://parade.com/entertainment/jennifer-garner-says-constant-paparazzi-attention-made-difficult-connect-with-people-after-alias-fame",
-        "https://people.com/jennifer-garner-turtleneck-sweaters-december-2026-12266238"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR147b9topyYJGXrc6ijxrB05zV2YSJur6LNzuXKwGcYzEAV8pcJRj38LMQyr4",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/jennifer-garner-paparazzi-alias-fame-connect-with-people-12281034",
-          "title": "Jennifer Garner opens up about paparazzi frenzy and the challenges of sudden fame that came with ‘Alias’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR147b9topyYJGXrc6ijxrB05zV2YSJur6LNzuXKwGcYzEAV8pcJRj38LMQyr4"
-        },
-        {
-          "url": "https://parade.com/entertainment/jennifer-garner-says-constant-paparazzi-attention-made-difficult-connect-with-people-after-alias-fame",
-          "title": "Jennifer Garner Says Constant Paparazzi Attention Made It Difficult to Connect with People After 'Alias' Fame",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmONDEDzuz8PHTg6nLd6jvsXK8WBS7e0UXGxtKiolTEHVqidq-_JtMNzb_znU"
-        },
-        {
-          "url": "https://people.com/jennifer-garner-turtleneck-sweaters-december-2026-12266238",
-          "title": "Jennifer Garner Showed Just How Many Sleek (and Cozy!) Outfits You Can Create with This One Winter Top",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEJexVI3mYwhZux4eZs_GXSHY_6qYCr9ZkcplNYDzg1P6dAvRJRa3hmdFDc3U"
-        }
-      ]
-    },
-    {
       "query": "ncaa football today",
       "approx_searches": "20000+",
       "published_at": "2026-12-06T00:20:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/id/50676748/connelly-conference-championship-games-georgia-texas",
-        "https://www.ncaa.com/news/football/article/2026-12-03/how-conference-championships-will-impact-college-football-playoff-rankings",
-        "https://www.cbssports.com/college-football/news/college-football-picks-predictions-betting-lines-odds-top-25-conference-championship-game-picks/"
+        "https://www.cbssports.com/betting/news/polymarket-promo-code-cbssports-claim-25-bonus-indiana-ucla-college-football-expert-predictions/",
+        "https://www.ncaa.com/news/football/article/2026-12-03/how-conference-championships-will-impact-college-football-playoff-rankings"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV6wIBXiCr--LqvsLDhRM84YE4e8LtOWG5hgJdTnCYfTWy7ZLwO7R6xX9jpW4",
       "image_credit": "ESPN",
@@ -166,53 +236,53 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV6wIBXiCr--LqvsLDhRM84YE4e8LtOWG5hgJdTnCYfTWy7ZLwO7R6xX9jpW4"
         },
         {
+          "url": "https://www.cbssports.com/betting/news/polymarket-promo-code-cbssports-claim-25-bonus-indiana-ucla-college-football-expert-predictions/",
+          "title": "Polymarket promo code CBSSPORTS: Claim $25 bonus for Indiana vs. UCLA, college football expert predictions",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc1N3pgRbYNrAxfLu_5nWNnQ17Nx5Il6KQaAs6Fd1CL3L19uUvkkZZtbUzlpg"
+        },
+        {
           "url": "https://www.ncaa.com/news/football/article/2026-12-03/how-conference-championships-will-impact-college-football-playoff-rankings",
           "title": "How conference championships will impact the final College Football Playoff rankings",
           "publisher": "NCAA.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFK9U-2Q6TVuYa93RSpes6F9azEJeC2G_0D-Z-_8WEq1GXOTyVXM7J7Yk21V0"
-        },
-        {
-          "url": "https://www.cbssports.com/college-football/news/college-football-picks-predictions-betting-lines-odds-top-25-conference-championship-game-picks/",
-          "title": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtGpxy-aqW7_S5a-T1hYoT24rtjN0V-OVUG9GJblQk_zV4OAFaAeLrmJjnn94"
         }
       ]
     },
     {
-      "query": "football playoffs",
-      "approx_searches": "5000+",
+      "query": "jennifer garner",
+      "approx_searches": "1000+",
       "published_at": "2026-12-06T00:20:00Z",
       "related_news_urls": [
-        "https://www.houstonchronicle.com/sports/high-school/football/article/uil-football-texas-playoff-scores-friday-22564213.php",
-        "https://www.dallasnews.com/high-school-sports/football/article/top-performers-texas-playoff-games-regional-finals-22553190.php",
-        "https://www.davecampbells.com/articles/2026/12/02/watch-these-regional-finals-for-free"
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jennifer-garner-reflects-paparazzi-affected-214526629.html",
+        "https://ew.com/jennifer-garner-paparazzi-alias-fame-connect-with-people-12281034",
+        "https://people.com/jennifer-garner-turtleneck-sweaters-december-2026-12266238"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShZkeIplJp8t3dnKQgk14uKjKUvzDe_hBtXx-z8ARHZoxchfGpRTE-Oe7WFsA",
-      "image_credit": "Houston Chronicle",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjHtui7uej9TqXqPJ8JLu17Dfff519jVQRhh8b_wKB9ix-mJnkGQT8KWBdyc0",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.houstonchronicle.com/sports/high-school/football/article/uil-football-texas-playoff-scores-friday-22564213.php",
-          "title": "Texas high school football playoffs: Friday's regional final scores",
-          "publisher": "Houston Chronicle",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jennifer-garner-reflects-paparazzi-affected-214526629.html",
+          "title": "Jennifer Garner Reflects on How Paparazzi Affected Her Ability to Connect After 'Alias'",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShZkeIplJp8t3dnKQgk14uKjKUvzDe_hBtXx-z8ARHZoxchfGpRTE-Oe7WFsA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjHtui7uej9TqXqPJ8JLu17Dfff519jVQRhh8b_wKB9ix-mJnkGQT8KWBdyc0"
         },
         {
-          "url": "https://www.dallasnews.com/high-school-sports/football/article/top-performers-texas-playoff-games-regional-finals-22553190.php",
-          "title": "Top Dallas-area performers in the regional finals of the 2026 Texas high school football playoffs",
-          "publisher": "Dallas News",
+          "url": "https://ew.com/jennifer-garner-paparazzi-alias-fame-connect-with-people-12281034",
+          "title": "Jennifer Garner opens up about paparazzi frenzy and the challenges of sudden fame that came with ‘Alias’",
+          "publisher": "Entertainment Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhpT2wwigOTlbri9UYBE9EWflrgWTQYan4v_GA_93MEU8Gytfyye4DIzLtbsw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR147b9topyYJGXrc6ijxrB05zV2YSJur6LNzuXKwGcYzEAV8pcJRj38LMQyr4"
         },
         {
-          "url": "https://www.davecampbells.com/articles/2026/12/02/watch-these-regional-finals-for-free",
-          "title": "Watch These Regional Finals for FREE!",
-          "publisher": "Dave Campbell's",
+          "url": "https://people.com/jennifer-garner-turtleneck-sweaters-december-2026-12266238",
+          "title": "Jennifer Garner Showed Just How Many Sleek (and Cozy!) Outfits You Can Create with This One Winter Top",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSr9sh3V799PpSM0o-Z6JVtz6E_OQWf3A_xuRm6wbaGaIkWDobNGwjVo2oxuQg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEJexVI3mYwhZux4eZs_GXSHY_6qYCr9ZkcplNYDzg1P6dAvRJRa3hmdFDc3U"
         }
       ]
     },
@@ -221,26 +291,26 @@
       "approx_searches": "500+",
       "published_at": "2026-12-06T00:20:00Z",
       "related_news_urls": [
-        "https://www.slashfilm.com/2328354/robin-williams-good-will-hunting-line-most-powerful-movie-quote/",
         "https://people.com/see-the-good-will-hunting-cast-then-now-12291933",
+        "https://www.slashfilm.com/2328354/robin-williams-good-will-hunting-line-most-powerful-movie-quote/",
         "https://www.yahoo.com/entertainment/movies/articles/1997-robin-williams-film-originally-141138080.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0KR-T_qoWj8h9vNQIrYaYSQRZ67v73F0ldrFl7550Z7RYxEaewVwoKdWktCw",
-      "image_credit": "SlashFilm",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtVP1pdksfj1jEHjP_I4ElTJhPH_WSbSJX3YVp4gDXhkMdFF4xKAcJ96B7yLs",
+      "image_credit": "People.com",
       "news": [
-        {
-          "url": "https://www.slashfilm.com/2328354/robin-williams-good-will-hunting-line-most-powerful-movie-quote/",
-          "title": "29 Years Later, Robin Williams' Good Will Hunting Line Remains The Most Powerful Movie Quote",
-          "publisher": "SlashFilm",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0KR-T_qoWj8h9vNQIrYaYSQRZ67v73F0ldrFl7550Z7RYxEaewVwoKdWktCw"
-        },
         {
           "url": "https://people.com/see-the-good-will-hunting-cast-then-now-12291933",
           "title": "See the Cast of Good Will Hunting Then and Now, 29 Years After the Oscar-Winning Film Debuted",
           "publisher": "People.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtVP1pdksfj1jEHjP_I4ElTJhPH_WSbSJX3YVp4gDXhkMdFF4xKAcJ96B7yLs"
+        },
+        {
+          "url": "https://www.slashfilm.com/2328354/robin-williams-good-will-hunting-line-most-powerful-movie-quote/",
+          "title": "29 Years Later, Robin Williams' Good Will Hunting Line Remains The Most Powerful Movie Quote",
+          "publisher": "SlashFilm",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0KR-T_qoWj8h9vNQIrYaYSQRZ67v73F0ldrFl7550Z7RYxEaewVwoKdWktCw"
         },
         {
           "url": "https://www.yahoo.com/entertainment/movies/articles/1997-robin-williams-film-originally-141138080.html",
@@ -252,99 +322,37 @@
       ]
     },
     {
-      "query": "flyers vs wild",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T00:10:00Z",
+      "query": "samford basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T00:20:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/wild/news/projected-lineup-wild-vs-flyers-120626",
-        "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-minnesota-wild-prediction-odds-2026-12-05/",
-        "https://www.nytimes.com/athletic/7838753/2026/12/05/flyers-vs-wild-stream-how-to-watch-dec-5/"
+        "https://www.al.com/sports/2026/12/samford-basketball-stuns-uab-in-first-meeting-since-2009.html",
+        "https://uabsports.com/news/2026/12/2/mens-basketball-fernandezs-season-high-not-enough-to-lift-blazers-over-bulldogs",
+        "https://sports.betmgm.com/en/blog/ncaab/samford-uab-prediction-odds-picks-dec-2-college-basketball-jaa/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2XskpWDTOu29wF3ztTL5NHhvBJu4LvI5sU9r7UOfIoR1QncwsvQ5uR55zwmQ",
-      "image_credit": "NHL.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7aADJG_8_rP7aQ6v0SRmVfkaJyNAVUFP2jvlKXoPj_w4c7Al9OlIaLbbmDno",
+      "image_credit": "AL.com",
       "news": [
         {
-          "url": "https://www.nhl.com/wild/news/projected-lineup-wild-vs-flyers-120626",
-          "title": "Projected Lineup: Wild vs Flyers",
-          "publisher": "NHL.com",
+          "url": "https://www.al.com/sports/2026/12/samford-basketball-stuns-uab-in-first-meeting-since-2009.html",
+          "title": "Samford basketball stuns UAB in first meeting since 2009",
+          "publisher": "AL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2XskpWDTOu29wF3ztTL5NHhvBJu4LvI5sU9r7UOfIoR1QncwsvQ5uR55zwmQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7aADJG_8_rP7aQ6v0SRmVfkaJyNAVUFP2jvlKXoPj_w4c7Al9OlIaLbbmDno"
         },
         {
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-minnesota-wild-prediction-odds-2026-12-05/",
-          "title": "Philadelphia Flyers vs Minnesota Wild Prediction, Picks & Odds | 05 Dec 2026",
-          "publisher": "Sportsgambler",
+          "url": "https://uabsports.com/news/2026/12/2/mens-basketball-fernandezs-season-high-not-enough-to-lift-blazers-over-bulldogs",
+          "title": "Fernandez’s Season High Not Enough to Lift Blazers Over Bulldogs",
+          "publisher": "UAB Athletics",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6mc1zC7Rr65U43oXLH6WyeEAU1sd_Pw-swdPRjYQqgkpVH_bwkweAe_bvkv4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVSGcp3mGr1sQW2jhzPe7qOtHNVmgozBL_pRKFfCqR39D4VA20TcdgbPtJqsY"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7838753/2026/12/05/flyers-vs-wild-stream-how-to-watch-dec-5/",
-          "title": "How to watch Flyers vs. Wild: TV channel and streaming options for December 5",
-          "publisher": "The New York Times",
+          "url": "https://sports.betmgm.com/en/blog/ncaab/samford-uab-prediction-odds-picks-dec-2-college-basketball-jaa/",
+          "title": "Samford vs UAB Prediction, Odds & Best Bets Today – NCAAB, Dec. 2",
+          "publisher": "sports.betmgm.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSf6fASlNUXTFd0aApViTL9joTCqj_sNHKwIV-rkfAYngzA0DivC19MmQM4ThE"
-        }
-      ]
-    },
-    {
-      "query": "lee corso",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T00:10:00Z",
-      "related_news_urls": [
-        "https://www.on3.com/news/lee-corso-picks-texas-to-win-2026-national-championship-per-kirk-herbstreit/",
-        "https://www.si.com/fannation/college/cfb-hq/picks/lee-corso-picks-college-football-powerhouse-win-national-championship-texas",
-        "https://www.saturdaydownsouth.com/news/college-football/kirk-herbstreit-reveals-lee-corsos-pick-to-win-2026-national-championship/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOafTgeSlYLp0sNvequv9NuYsp0CSDBFDxUMucwD5VYwCG7zrL0QpuhwNDJpA",
-      "image_credit": "On3",
-      "news": [
-        {
-          "url": "https://www.on3.com/news/lee-corso-picks-texas-to-win-2026-national-championship-per-kirk-herbstreit/",
-          "title": "Lee Corso picks Texas to win 2026 national championship, per Kirk Herbstreit",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOafTgeSlYLp0sNvequv9NuYsp0CSDBFDxUMucwD5VYwCG7zrL0QpuhwNDJpA"
-        },
-        {
-          "url": "https://www.si.com/fannation/college/cfb-hq/picks/lee-corso-picks-college-football-powerhouse-win-national-championship-texas",
-          "title": "Lee Corso Picks College Football Powerhouse to Win the National Championship",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8aGKVC6W4I-m3bX3nvH5DNR-fDOPUy153vNknqT-E6UogDb0DVFaW-4-PfH8"
-        },
-        {
-          "url": "https://www.saturdaydownsouth.com/news/college-football/kirk-herbstreit-reveals-lee-corsos-pick-to-win-2026-national-championship/",
-          "title": "Kirk Herbstreit reveals Lee Corso’s pick to win 2026 national championship",
-          "publisher": "Saturday Down South",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXXNq148LA5P-N94Avz8H5uomZ1MvoNczRqIOf5vCBWErc7FuYquuaYoOgfGk"
-        }
-      ]
-    },
-    {
-      "query": "talyn taylor uga",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T00:10:00Z",
-      "related_news_urls": [
-        "https://georgiadogs.com/news/2026/12/4/football-hard-work-paying-off-for-taylor",
-        "https://www.dailyherald.com/2026/11/29/talyn-taylor-heads-college-achievers/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-cd0MOeOAJ0Jd7yvkVXlP4hHSWA7aSzdgYV7U4ba2eTsYZIGsHbv0VFk39b4",
-      "image_credit": "University of Georgia Athletics",
-      "news": [
-        {
-          "url": "https://georgiadogs.com/news/2026/12/4/football-hard-work-paying-off-for-taylor",
-          "title": "Hard Work Paying Off For Taylor - University of Georgia Athletics",
-          "publisher": "University of Georgia Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-cd0MOeOAJ0Jd7yvkVXlP4hHSWA7aSzdgYV7U4ba2eTsYZIGsHbv0VFk39b4"
-        },
-        {
-          "url": "https://www.dailyherald.com/2026/11/29/talyn-taylor-heads-college-achievers/",
-          "title": "Geneva’s Talyn Taylor making big plays at receiver for No. 1 Georgia",
-          "publisher": "Daily Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT40khaaBuuTO6rlwlPrxt55Gs6oCTvHPCLqwi6FjR-jS6G6NvUtnnnjd5mW04"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWNbDJpVAGEouB_Gx416W98HNYv73Fpryzse4qUgpR6QHrUPmevUm89dHohiI"
         }
       ]
     }
