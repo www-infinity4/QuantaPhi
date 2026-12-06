@@ -106,3 +106,19 @@ test('even an explicit visit to the adult area does not silently retarget Public
  p.noteSkipped();
  assert.equal(p.canAutoShow(adult),false);
 });
+
+test('explicit 18+ or mature-rated labels cannot enter ordinary automatic discovery',()=>{
+ const {p,data}=policy();
+ const restricted=[
+  {id:'rating-example',title:'18+ rated sample',category:'Movies'},
+  {id:'rating-example-2',title:'Rated sample',category:'18+ Media'},
+  {id:'rating-example-3',title:'Rated sample',category:'Mature-rated'},
+  {id:'rating-example-4',title:'Mature-rated sample',category:'Movies'}
+ ];
+ for(const card of restricted)assert.equal(p.canAutoShow(card),false);
+ p.acknowledgeBrowse();
+ for(const card of restricted)assert.equal(p.canAutoShow(card),false);
+ assert.equal(p.canAutoShow(ordinary),true);
+ assert.equal(p.read().ageVerified,undefined);
+ assert.equal([...data.keys()].some(k=>/interest|history|profile/i.test(k)),false);
+});
