@@ -55,12 +55,21 @@ function bindings(version){
 function compareBindings(a,b){
  const names=Object.keys(a);
  const added=Object.keys(b).filter(name=>!Object.hasOwn(a,name));
- // #1296 / #2201: the ONLY admitted additive binding is the explicitly
- // approved Bubble Bits enablement. This is still zero-traffic staging.
- if(names.some(name=>!Object.hasOwn(b,name))||added.some(name=>
-  name!=='BUBBLE_BITS_ENABLED'||b[name]?.name!==name||
-  b[name]?.type!=='plain_text'||b[name]?.text!=='1'||
-  Object.keys(b[name]).some(key=>!['name','type','text'].includes(key))))
+ // Candidate-only additions: the existing Bubble Bits flag, or the exact
+ // private Watson pair for #1907. This permits zero-traffic staging only;
+ // independent source review and production release approval remain required.
+ const expected={
+  BUBBLE_BITS_ENABLED:{name:'BUBBLE_BITS_ENABLED',type:'plain_text',text:'1'},
+  WATSON_WRITER_PROVIDER:{name:'WATSON_WRITER_PROVIDER',type:'plain_text',text:'watson-service'},
+  WATSON_WRITER_SERVICE:{name:'WATSON_WRITER_SERVICE',type:'service',
+   service:'bubbles-tools',environment:'production',entrypoint:'WatsonWriter'}
+ };
+ const matches=(actual,wanted)=>actual&&wanted&&Object.keys(actual).length===Object.keys(wanted).length&&
+  Object.entries(wanted).every(([key,value])=>actual[key]===value);
+ if(names.some(name=>!Object.hasOwn(b,name))||added.some(name=>!matches(b[name],expected[name]))||
+  added.some(name=>name.startsWith('WATSON_WRITER_'))&&
+   (!matches(b.WATSON_WRITER_PROVIDER,expected.WATSON_WRITER_PROVIDER)||
+    !matches(b.WATSON_WRITER_SERVICE,expected.WATSON_WRITER_SERVICE)))
   throw Error('candidate_binding_names_changed');
  for(const name of names){
   const prior=a[name],candidate=b[name];

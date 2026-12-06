@@ -91,6 +91,8 @@ jobs:
             test/brain-clock-stage.test.mjs \
             test/brain-stage-source-receipt.test.mjs \
             test/brain-clock-binding-parity.test.mjs \
+            test/brain-watson-writer-service.test.mjs \
+            workers/infinity-brain-clock/watson-writer.test.mjs \
             test/brain-pink-source-review.test.mjs \
             test/brain-source-review-identity-guard.test.mjs \
             test/brain-writer.test.mjs \

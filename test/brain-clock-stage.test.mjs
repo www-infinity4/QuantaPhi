@@ -59,3 +59,27 @@ test('staging admits only the owner-approved additive Bubble Bits flag, keeping 
  assert.throws(()=>compare(before,{WORK_DB:before.WORK_DB,BUBBLE_BITS_ENABLED:flag}),/candidate_binding/);
  assert.throws(()=>compare({...before,BUBBLE_BITS_ENABLED:flag},{...before,BUBBLE_BITS_ENABLED:{...flag,text:'0'}}),/candidate_binding/);
 });
+
+test('Watson staging permits only the complete private service pair and preserves every original binding',()=>{
+ const start=script.indexOf('function compareBindings(');
+ const end=script.indexOf("\nif(mode==='before')",start);
+ const compare=new Function(script.slice(start,end)+'\nreturn compareBindings;')();
+ const before={WORK_DB:{name:'WORK_DB',type:'d1',id:'original'},
+  BOT_WORK_SECRET:{name:'BOT_WORK_SECRET',type:'secret_text'}};
+ const pair={
+  WATSON_WRITER_PROVIDER:{name:'WATSON_WRITER_PROVIDER',type:'plain_text',text:'watson-service'},
+  WATSON_WRITER_SERVICE:{name:'WATSON_WRITER_SERVICE',type:'service',service:'bubbles-tools',
+   environment:'production',entrypoint:'WatsonWriter'}
+ };
+ assert.deepEqual(compare(before,{...before,...pair}),Object.keys(pair));
+ for(const bad of [
+  {WATSON_WRITER_PROVIDER:pair.WATSON_WRITER_PROVIDER},
+  {WATSON_WRITER_SERVICE:pair.WATSON_WRITER_SERVICE},
+  {...pair,WATSON_WRITER_PROVIDER:{...pair.WATSON_WRITER_PROVIDER,text:'watson'}},
+  {...pair,WATSON_WRITER_SERVICE:{...pair.WATSON_WRITER_SERVICE,service:'other-worker'}},
+  {...pair,WATSON_WRITER_SERVICE:{...pair.WATSON_WRITER_SERVICE,entrypoint:'default'}},
+  {...pair,WATSON_WRITER_SERVICE:{...pair.WATSON_WRITER_SERVICE,environment:'staging'}},
+  {...pair,WATSON_OWNER_AI_TOKEN:{name:'WATSON_OWNER_AI_TOKEN',type:'secret_text'}}
+ ])assert.throws(()=>compare(before,{...before,...bad}),/candidate_binding/);
+ assert.throws(()=>compare(before,{...before,...pair,WORK_DB:{...before.WORK_DB,id:'replacement'}}),/candidate_binding_identity/);
+});
