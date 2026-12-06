@@ -3,28 +3,196 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T03:01:28.972081Z",
+  "checked_at": "2026-12-06T03:31:37.521930Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "brady quinn",
+      "query": "john mulaney",
       "approx_searches": "1000+",
-      "published_at": "2026-12-06T02:40:00Z",
+      "published_at": "2026-12-06T03:10:00Z",
       "related_news_urls": [
-        "https://www.foxsports.com/stories/college-football/brady-quinn-texas-tech-should-not-penalized-big-12-title-game-loss",
-        "https://www.deseret.com/sports/2026/12/04/brett-yormark-cfp-press-conference-big-12-championship-game/",
-        "https://kstatecollegian.com/2026/12/03/the-big-12-shouldnt-have-to-beg/"
+        "https://www.today.com/health/breast-cancer/olivia-munn-breast-cancer-advice-survivors-risk-rcna612179",
+        "https://people.com/olivia-munn-shares-the-question-she-asks-doctors-amid-breast-cancer-treatment-12323663",
+        "https://parade.com/celebrities/john-mulaney-olivia-munn-elf-on-the-shelf-mistake"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMGYRnB4uft9eqCp5V-gEERylu5ucSEmMVVr6Mb0ktOWYoRzww6KTrKLrW8o",
-      "image_credit": "FOX Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPi4Vs26QxxJ8Bm63IRmkmcChY9IvVruy4-TncQWYA1_Lrg59cyc36Dlumho0",
+      "image_credit": "TODAY.com",
       "news": [
         {
-          "url": "https://www.foxsports.com/stories/college-football/brady-quinn-texas-tech-should-not-penalized-big-12-title-game-loss",
-          "title": "Should 3 Big 12 Teams Make The College Football Playoff Field?",
-          "publisher": "FOX Sports",
+          "url": "https://www.today.com/health/breast-cancer/olivia-munn-breast-cancer-advice-survivors-risk-rcna612179",
+          "title": "Olivia Munn Shares the 1 Question She Asked Every Doctor During Breast Cancer Treatment",
+          "publisher": "TODAY.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMGYRnB4uft9eqCp5V-gEERylu5ucSEmMVVr6Mb0ktOWYoRzww6KTrKLrW8o"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPi4Vs26QxxJ8Bm63IRmkmcChY9IvVruy4-TncQWYA1_Lrg59cyc36Dlumho0"
         },
+        {
+          "url": "https://people.com/olivia-munn-shares-the-question-she-asks-doctors-amid-breast-cancer-treatment-12323663",
+          "title": "Olivia Munn Shares the Crucial Question She Asks Doctors amid Her Breast Cancer Treatment Journey",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtIP1Hdz5VjYuOpjzpgKH2Z1p5LRUZXlkg9U_QDfQgzGairv_I8WrzjK0qnc8"
+        },
+        {
+          "url": "https://parade.com/celebrities/john-mulaney-olivia-munn-elf-on-the-shelf-mistake",
+          "title": "John Mulaney and Olivia Munn Made One Hilarious Elf on the Shelf Mistake—and Parents Are Warning Them",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSGuU2qjVVyv213tsYbyu9QOs7TWzlBAUgFGiT-yTLUirdAHtyWZuOgH5nXw8"
+        }
+      ]
+    },
+    {
+      "query": "smu volleyball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T03:10:00Z",
+      "related_news_urls": [
+        "https://www.ksat.com/sports/2026/12/03/uiw-volleyball-set-for-first-ncaa-tournament-appearance-against-no-2-seed-smu/",
+        "https://www.on3.com/teams/smu-mustangs/news/the-hilltop-review-smu-vb-should-be-inspired-by-snub-soccers-epic-postseason-history/",
+        "https://sports.yahoo.com/college-sports/articles/smu-volleyball-opens-ncaa-tournament-163341781.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSERZodSCDhiBfD62w5BKQ7Ak8-mM8bn6gUo6vW21dX6kf2yDmcQVR8fV9X7kQ",
+      "image_credit": "KSAT",
+      "news": [
+        {
+          "url": "https://www.ksat.com/sports/2026/12/03/uiw-volleyball-set-for-first-ncaa-tournament-appearance-against-no-2-seed-smu/",
+          "title": "UIW volleyball set for first NCAA tournament appearance against No. 2 seed SMU",
+          "publisher": "KSAT",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSERZodSCDhiBfD62w5BKQ7Ak8-mM8bn6gUo6vW21dX6kf2yDmcQVR8fV9X7kQ"
+        },
+        {
+          "url": "https://www.on3.com/teams/smu-mustangs/news/the-hilltop-review-smu-vb-should-be-inspired-by-snub-soccers-epic-postseason-history/",
+          "title": "The Hilltop Review: SMU VB should be inspired by snub; soccer’s epic postseason history",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-F-2gcaOXSeHtopiKTGPS1028dxanlYz14KHAu1iFkrkK86rKkDMJDzZz2Qg"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-sports/articles/smu-volleyball-opens-ncaa-tournament-163341781.html",
+          "title": "SMU Volleyball Opens NCAA Tournament With History Within Reach",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl9g6nNbz9DWZdt_FpopMmau3CtKz-aOdFBMdLkFUqB629boTI3cgYA79O23Q"
+        }
+      ]
+    },
+    {
+      "query": "brian mendoza",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T03:00:00Z",
+      "related_news_urls": [
+        "https://www.ringmagazine.com/news/ortiz-on-elusive-ennis-fight-i-really-dont-care-anymore-2ErATmBUFEGqA1RCgv1Gc0",
+        "https://www.boxingnews24.com/boxing-shorts/watch/pxzxa3uoovw/",
+        "https://www.krqe.com/news/community/new-mexico-boxer-brian-mendoza-is-looking-to-capitalize-on-a-short-notice-fight/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe9CA_f29b34dCeFCOTFhSXLmmvLDsUK3tKNN2TPl-66vClgm3x5564JyTH-o",
+      "image_credit": "The Ring",
+      "news": [
+        {
+          "url": "https://www.ringmagazine.com/news/ortiz-on-elusive-ennis-fight-i-really-dont-care-anymore-2ErATmBUFEGqA1RCgv1Gc0",
+          "title": "Ortiz On Elusive Ennis Fight: I Really Don’t Care Anymore",
+          "publisher": "The Ring",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe9CA_f29b34dCeFCOTFhSXLmmvLDsUK3tKNN2TPl-66vClgm3x5564JyTH-o"
+        },
+        {
+          "url": "https://www.boxingnews24.com/boxing-shorts/watch/pxzxa3uoovw/",
+          "title": "ALL BUSINESS IN THE BUILDING! 🔥🥊",
+          "publisher": "Boxing News 24",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT90IYTxGSN9O3Gla1-rKVIFYC-er6TDCp4Fh_vLDJllbcii4ottviddlUpMy8"
+        },
+        {
+          "url": "https://www.krqe.com/news/community/new-mexico-boxer-brian-mendoza-is-looking-to-capitalize-on-a-short-notice-fight/",
+          "title": "New Mexico boxer Brian Mendoza is looking to capitalize on a short notice fight",
+          "publisher": "KRQE",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfmslUBBL_4Y7_uZheivsZyE_2p41_AYA6ZIcak1E2coa6DXReJuWbwrsnOrY"
+        }
+      ]
+    },
+    {
+      "query": "toluca vs palmeiras",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T02:50:00Z",
+      "related_news_urls": [
+        "https://www.soccerladuma.co.za/international/rest-of-world/brazilian-giants-palmeiras-bank-r17m-with-eye-on-potential-mamelodi-sundowns-clash",
+        "https://www.soyfutbol.com/en/leagues/toluca-sets-its-clock-for-palmeiras-showdown-in-the-intercontinental-cupready-for-the-challenge-20261205-0043.html",
+        "https://sports.yahoo.com/soccer/articles/helinho-paulinho-headline-tolucas-weapons-200400546.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkMZmlvba1DHJenTjFUa4Gno3ejzlygw0Yzw5FrU5kwSKUAkEhY2eni8GLUkk",
+      "image_credit": "Soccer Laduma",
+      "news": [
+        {
+          "url": "https://www.soccerladuma.co.za/international/rest-of-world/brazilian-giants-palmeiras-bank-r17m-with-eye-on-potential-mamelodi-sundowns-clash",
+          "title": "Brazilian Giants Bank R17m With Eye On Potential Sundowns Clash",
+          "publisher": "Soccer Laduma",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkMZmlvba1DHJenTjFUa4Gno3ejzlygw0Yzw5FrU5kwSKUAkEhY2eni8GLUkk"
+        },
+        {
+          "url": "https://www.soyfutbol.com/en/leagues/toluca-sets-its-clock-for-palmeiras-showdown-in-the-intercontinental-cupready-for-the-challenge-20261205-0043.html",
+          "title": "Toluca Sets Its Clock for Palmeiras Showdown in the Intercontinental Cup—Ready for the Challenge?",
+          "publisher": "Soy Futbol",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2IdqXWFiyeTOpxcgmX3Bdwx2UURinjQJGjn3Iuj9jR-6bAc8CunoyrnEzZZg"
+        },
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/helinho-paulinho-headline-tolucas-weapons-200400546.html",
+          "title": "Helinho, Paulinho Headline Toluca's Weapons vs Palmeiras",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU22AHRV4eqD8A3hfbNNSvc_Rnd75T-VK-s7WO18yksU52MaeJepn3HyXuG18"
+        }
+      ]
+    },
+    {
+      "query": "vergil ortiz jr",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T02:50:00Z",
+      "related_news_urls": [
+        "https://www.ringmagazine.com/news/vergil-ortiz-blames-jermell-charlo-for-fight-not-happening-6yS7I7cJoGoslJrZubV7Wg",
+        "https://www.dazn.com/en-CA/news/boxing/vergil-ortiz-jr-mulls-jermell-charlo-bout-after-brian-mendoza/3w0925k54w5j10cpiktnnextq",
+        "https://www.yardbarker.com/boxing/articles/vergil_ortiz_jr_on_potentially_facing_jermell_charlo_ive_been_trying_to_fight_him_forever/s1_17348_44668203"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-z-N8X6H_iHcO6CHx8vEj5EJ4dp4Oz2IiwlTN4Nxu7CFqBB2dvJie2He1rgk",
+      "image_credit": "www.ringmagazine.com",
+      "news": [
+        {
+          "url": "https://www.ringmagazine.com/news/vergil-ortiz-blames-jermell-charlo-for-fight-not-happening-6yS7I7cJoGoslJrZubV7Wg",
+          "title": "Vergil Ortiz blames Jermell Charlo for fight not happening",
+          "publisher": "www.ringmagazine.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-z-N8X6H_iHcO6CHx8vEj5EJ4dp4Oz2IiwlTN4Nxu7CFqBB2dvJie2He1rgk"
+        },
+        {
+          "url": "https://www.dazn.com/en-CA/news/boxing/vergil-ortiz-jr-mulls-jermell-charlo-bout-after-brian-mendoza/3w0925k54w5j10cpiktnnextq",
+          "title": "Ortiz on all-Texan Charlo encounter: 'Trying to fight him forever!'",
+          "publisher": "DAZN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfo5pDQ18kjBmXys242-VXoeZ9s_QoqYfkXOo-6CMGzV38rjdYhsamDMhlwzw"
+        },
+        {
+          "url": "https://www.yardbarker.com/boxing/articles/vergil_ortiz_jr_on_potentially_facing_jermell_charlo_ive_been_trying_to_fight_him_forever/s1_17348_44668203",
+          "title": "Vergil Ortiz Jr on Potentially Facing Jermell Charlo: ‘Ive been Trying to Fight Him Forever’",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLf6QrLTorum4YV5es6mm5QgllyoxNf40xbbVG5h2iqWAZLxhMt0A0BeMXuUs"
+        }
+      ]
+    },
+    {
+      "query": "brady quinn",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T02:40:00Z",
+      "related_news_urls": [
+        "https://www.deseret.com/sports/2026/12/04/brett-yormark-cfp-press-conference-big-12-championship-game/",
+        "https://www.foxsports.com/stories/college-football/brady-quinn-texas-tech-should-not-penalized-big-12-title-game-loss",
+        "https://wreckemred.com/utah-head-coach-morgan-scalley-gives-thoughts-on-whether-texas-tech-is-a-playoff-team"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNBI068bqgHJGaZipCl_ei43lIzhtDXvl0omUOj-OcxEKlCgkN25KeHgD-5gI",
+      "image_credit": "Deseret News",
+      "news": [
         {
           "url": "https://www.deseret.com/sports/2026/12/04/brett-yormark-cfp-press-conference-big-12-championship-game/",
           "title": "‘25% of the CFP field should be Big 12 teams’: Brett Yormark stumps for Utah, BYU, Texas Tech ahead of championship game",
@@ -33,52 +201,24 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNBI068bqgHJGaZipCl_ei43lIzhtDXvl0omUOj-OcxEKlCgkN25KeHgD-5gI"
         },
         {
-          "url": "https://kstatecollegian.com/2026/12/03/the-big-12-shouldnt-have-to-beg/",
-          "title": "The Big 12 shouldn’t have to beg",
-          "publisher": "Kansas State Collegian",
+          "url": "https://www.foxsports.com/stories/college-football/brady-quinn-texas-tech-should-not-penalized-big-12-title-game-loss",
+          "title": "Should 3 Big 12 Teams Make The College Football Playoff Field?",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9mg5n7PzriqLOydCJ1X-s2lvmvG1vGMSZlIuVElqA4-rhHps64ewUjDFpQvs"
-        }
-      ]
-    },
-    {
-      "query": "jayson tatum",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-06T02:40:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
-        "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
-        "https://www.nytimes.com/athletic/7836728/2026/12/04/nba-boston-celtics-jayson-tatum-injury-recovery/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgT3OImAQuXmU5HNBMvaNqDQWPyCU4IjhjO573Aa4Zn_jafUUYzV6LdQWn7Q",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
-          "title": "Nine months after return, Jayson Tatum provides a progress report: ‘I just feel a little bit better every single day’",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgT3OImAQuXmU5HNBMvaNqDQWPyCU4IjhjO573Aa4Zn_jafUUYzV6LdQWn7Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMGYRnB4uft9eqCp5V-gEERylu5ucSEmMVVr6Mb0ktOWYoRzww6KTrKLrW8o"
         },
         {
-          "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
-          "title": "Celtics Notes: Tatum, Conley, NBA Cup, T. Murphy",
-          "publisher": "Hoops Rumors",
+          "url": "https://wreckemred.com/utah-head-coach-morgan-scalley-gives-thoughts-on-whether-texas-tech-is-a-playoff-team",
+          "title": "Utah head coach Morgan Scalley gives thoughts on whether Texas Tech is a playoff team",
+          "publisher": "Wreck'Em Red",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKA2HkSpPl546Z3-Rt7c4AFO3VyrjaOVf2bX-vj-6E2Ksjc4g2Pex--J2BUy8"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7836728/2026/12/04/nba-boston-celtics-jayson-tatum-injury-recovery/",
-          "title": "Jayson Tatum says feeling like his pre-injury self ‘takes a little time’ - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3nIduQ-TDEeirTuDYp7gGV4qysPy-aI1WxFedu1xrnY7FOgjpSxL5l-z7qrs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy-GCQy3rvUMBNDNO07wBSnhOvKvRMm0YdFEyzj8RMqCUReLE0MDbvxh4AOEA"
         }
       ]
     },
     {
       "query": "usc bowl game participation stance",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-06T02:40:00Z",
       "related_news_urls": [
         "https://bleacherreport.com/articles/25541794-usc-confirms-stance-bowl-game-after-ohio-state-opt-out-amid-slim-cfp-bracket-hopes",
@@ -112,8 +252,43 @@
       ]
     },
     {
+      "query": "jayson tatum",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T02:40:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
+        "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
+        "https://www.nytimes.com/athletic/7836728/2026/12/04/nba-boston-celtics-jayson-tatum-injury-recovery/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgT3OImAQuXmU5HNBMvaNqDQWPyCU4IjhjO573Aa4Zn_jafUUYzV6LdQWn7Q",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/04/sports/jayson-tatum-celtics/",
+          "title": "Nine months after return, Jayson Tatum provides a progress report: ‘I just feel a little bit better every single day’",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqgT3OImAQuXmU5HNBMvaNqDQWPyCU4IjhjO573Aa4Zn_jafUUYzV6LdQWn7Q"
+        },
+        {
+          "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-tatum-conley-nba-cup-t-murphy.html",
+          "title": "Celtics Notes: Tatum, Conley, NBA Cup, T. Murphy",
+          "publisher": "Hoops Rumors",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKA2HkSpPl546Z3-Rt7c4AFO3VyrjaOVf2bX-vj-6E2Ksjc4g2Pex--J2BUy8"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7836728/2026/12/04/nba-boston-celtics-jayson-tatum-injury-recovery/",
+          "title": "Jayson Tatum says feeling like his pre-injury self ‘takes a little time’ - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3nIduQ-TDEeirTuDYp7gGV4qysPy-aI1WxFedu1xrnY7FOgjpSxL5l-z7qrs"
+        }
+      ]
+    },
+    {
       "query": "urban meyer",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-06T02:40:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/college-football/articles/bryce-underwoods-michigan-future-doubt-052422237.html",
@@ -147,212 +322,37 @@
       ]
     },
     {
-      "query": "rangers",
+      "query": "mark ingram ii",
       "approx_searches": "500+",
       "published_at": "2026-12-06T02:40:00Z",
       "related_news_urls": [
-        "https://www.nhl.com/news/vladimir-tarasenko-signs-one-year-contract-with-new-york-rangers",
-        "https://www.nytimes.com/athletic/7837424/2026/12/04/new-york-rangers-vladimir-tarasenko-nhl-contract/",
-        "https://www.prohockeyrumors.com/2026/12/rangers-sign-vladimir-tarasenko.html"
+        "https://awfulannouncing.com/college-basketball/wcc-renews-media-rights-agreements-espn-cbs.html/attachment/ncaa-basketball-west-coast-conference-tournament-championship-gonzaga-vs-santa-clara/",
+        "https://awfulannouncing.com/college-football/joel-klatt-goes-to-bat-24-team-college-football-playoff.html/attachment/aaklatt-3",
+        "https://awfulannouncing.com/college-football/paul-finebaum-cfp-hunter-yurachek.html/attachment/screen-shot-2026-12-03-at-12-22-09-pm"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIlu-g7MCVYjJl09GpD2VhXYUl7AZzYf9A8vHfU-hfluIvk4wpgAAWxRtGIpU",
-      "image_credit": "NHL.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWTk4HfxaLF3v81g2ILtW3GIfVS3OAc_cggXozJA4HYUgk5qCP5VpnRMwCBs",
+      "image_credit": "Awful Announcing",
       "news": [
         {
-          "url": "https://www.nhl.com/news/vladimir-tarasenko-signs-one-year-contract-with-new-york-rangers",
-          "title": "Tarasenko signs one-year contract with Rangers",
-          "publisher": "NHL.com",
+          "url": "https://awfulannouncing.com/college-basketball/wcc-renews-media-rights-agreements-espn-cbs.html/attachment/ncaa-basketball-west-coast-conference-tournament-championship-gonzaga-vs-santa-clara/",
+          "title": "NCAA Basketball: West Coast Conference Tournament Championship-Gonzaga vs Santa Clara",
+          "publisher": "Awful Announcing",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIlu-g7MCVYjJl09GpD2VhXYUl7AZzYf9A8vHfU-hfluIvk4wpgAAWxRtGIpU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIWTk4HfxaLF3v81g2ILtW3GIfVS3OAc_cggXozJA4HYUgk5qCP5VpnRMwCBs"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7837424/2026/12/04/new-york-rangers-vladimir-tarasenko-nhl-contract/",
-          "title": "Rangers to sign free agent Vladimir Tarasenko to 1-year deal amid team’s injuries: Source - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://awfulannouncing.com/college-football/joel-klatt-goes-to-bat-24-team-college-football-playoff.html/attachment/aaklatt-3",
+          "title": "Joel Klatt",
+          "publisher": "Awful Announcing",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuJrI0hln6J87YJqvyQn50sYPnlT2PmLLPuHNkJ2dHSjVnGUPGEcqB9OO1s1g"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJnfHRpw5zDvETe-13tDcqIE7lq5evyhVwiXw0-_Jph_Nv2uIembRBBAa1w8Q"
         },
         {
-          "url": "https://www.prohockeyrumors.com/2026/12/rangers-sign-vladimir-tarasenko.html",
-          "title": "Rangers Sign Vladimir Tarasenko",
-          "publisher": "Pro Hockey Rumors",
+          "url": "https://awfulannouncing.com/college-football/paul-finebaum-cfp-hunter-yurachek.html/attachment/screen-shot-2026-12-03-at-12-22-09-pm",
+          "title": "Paul Finebaum",
+          "publisher": "Awful Announcing",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOwG9OHEtkOAmjX8vKwihKk4p9SU6zEO9gYmLRdpRWXiLeWAE4CQRWOsqweX4"
-        }
-      ]
-    },
-    {
-      "query": "lubbock weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T02:40:00Z",
-      "related_news_urls": [
-        "https://www.everythinglubbock.com/news/local-news/person-seriously-injured-after-falling-from-pickup-bed/",
-        "https://www.kcbd.com/2026/12/05/1-person-seriously-injured-after-falling-truck-bed/",
-        "https://www.everythinglubbock.com/news/local-news/three-injured-in-east-lubbock-after-alleged-shooting/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOoXrTxebhhbkAw-EOor0b6p75jI_LKQFxSFX_iJgxNZqFXdlf-jDnF70F2c",
-      "image_credit": "EverythingLubbock.com",
-      "news": [
-        {
-          "url": "https://www.everythinglubbock.com/news/local-news/person-seriously-injured-after-falling-from-pickup-bed/",
-          "title": "Person seriously injured after falling from pickup bed",
-          "publisher": "EverythingLubbock.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOoXrTxebhhbkAw-EOor0b6p75jI_LKQFxSFX_iJgxNZqFXdlf-jDnF70F2c"
-        },
-        {
-          "url": "https://www.kcbd.com/2026/12/05/1-person-seriously-injured-after-falling-truck-bed/",
-          "title": "1 person seriously injured after falling from truck bed",
-          "publisher": "KCBD",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkjX-p2aCwalWmSzYfz4bmnH60AiGk_pilb1b1fJL3c42kaeVruTfy5si3QnY"
-        },
-        {
-          "url": "https://www.everythinglubbock.com/news/local-news/three-injured-in-east-lubbock-after-alleged-shooting/",
-          "title": "Three injured in East Lubbock after alleged shooting",
-          "publisher": "EverythingLubbock.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVIE_QohOc2y3F20t-sfk2_FXH6SuUMwVQ1KdbKlRfyhxMzQjMZAzQ0tDPOvE"
-        }
-      ]
-    },
-    {
-      "query": "mark ingram",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T02:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/got-dead-body-not-turn-154347176.html",
-        "https://www.aol.com/articles/mark-ingram-defends-behavior-during-194413000.html",
-        "https://bvmsports.com/2026/12/03/mark-ingram-defends-jeremiah-smiths-heisman-celebration/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8tdmXIecthZ-iRcTRbWwWp-KkI4mWB-ZJdQOxLvP4pjAzIVQ7Nux8S_w-M40",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/got-dead-body-not-turn-154347176.html",
-          "title": "‘You got to be a dead body not to turn up with that young man’: Mark Ingram defends Jeremiah Smith Heisman celebration",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8tdmXIecthZ-iRcTRbWwWp-KkI4mWB-ZJdQOxLvP4pjAzIVQ7Nux8S_w-M40"
-        },
-        {
-          "url": "https://www.aol.com/articles/mark-ingram-defends-behavior-during-194413000.html",
-          "title": "Mark Ingram Defends His Behavior During The Ohio State vs. Michigan Game",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgsq2vGlts41wbJmHfUSFdODrpdLYsgjuenkYP1IVE2ouMg7iI1FG6HxiEelQ"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/03/mark-ingram-defends-jeremiah-smiths-heisman-celebration/",
-          "title": "Mark Ingram Defends Jeremiah Smith’s Heisman Celebration",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOb8p9NeAbH4NdyYTZb1BB6s3uZgD9pUOg67K3Blwz1G_vLqYqwww7Szig_5I"
-        }
-      ]
-    },
-    {
-      "query": "cruz azul",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-06T02:30:00Z",
-      "related_news_urls": [
-        "https://bolavip.com/en/soccer/lineups-for-cruz-azul-vs-toluca-today-in-2026-liga-mx-apertura-on-december-5",
-        "https://www.reutersconnect.com/item/liga-mx-semi-final-first-leg-toluca-v-cruz-azul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjIwUEExUFozUQ",
-        "https://www.soyfutbol.com/en/news/antonio-mohamed-the-semifinals-king-of-liga-mx--can-he-keep-his-unbelievable-streak-alive-20261205-0008.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyeleMZ6yUeFkW6VKhA38yi9OTAY7fSCWBdQJ1MtH8I8NVecwDXL81FKCOJKU",
-      "image_credit": "Bolavip US",
-      "news": [
-        {
-          "url": "https://bolavip.com/en/soccer/lineups-for-cruz-azul-vs-toluca-today-in-2026-liga-mx-apertura-on-december-5",
-          "title": "Predicted lineups for Cruz Azul vs Toluca today in 2026 Liga MX Apertura on December 5",
-          "publisher": "Bolavip US",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyeleMZ6yUeFkW6VKhA38yi9OTAY7fSCWBdQJ1MtH8I8NVecwDXL81FKCOJKU"
-        },
-        {
-          "url": "https://www.reutersconnect.com/item/liga-mx-semi-final-first-leg-toluca-v-cruz-azul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjIwUEExUFozUQ",
-          "title": "Licensable picture: Liga MX - Semi Final - First Leg - Toluca v Cruz Azul",
-          "publisher": "Reuters Connect",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcYEVtG6Oh0K4z8VG-2pvHIolceUAbXpUECt6R0PQkYYy9JrZCeMSe2Oo-Z1E"
-        },
-        {
-          "url": "https://www.soyfutbol.com/en/news/antonio-mohamed-the-semifinals-king-of-liga-mx--can-he-keep-his-unbelievable-streak-alive-20261205-0008.html",
-          "title": "Antonio Mohamed: The Semifinals King of Liga MX – Can He Keep His Unbelievable Streak Alive?",
-          "publisher": "Soy Futbol",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuc2b4YmvYfDFplAdkUKOxdAd5VxRIHj-XI0lL2U1qqdFIfXh5TQ48jICAREo"
-        }
-      ]
-    },
-    {
-      "query": "carles gil",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T02:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/athletic/7832840/2026/12/02/son-lafc-eliminated-revolution-union-mls-playoffs-score-final/",
-        "https://www.theblazingmusket.com/where-does-carles-gils-free-kick-goal-rank-in-revolution-playoff-history/",
-        "https://www.livescore.com/en/news/football/mls/usmnt-mls-recap-december-2-revs-survive-unions-upset-bid-mcguires-dynamo-fall-short-against-san-jose-the-american-pitch/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQBJBxkzzkvmm5FpigQSwsf5i9Yn_ZWfX4yVFTGFJy2CKhkvjOfwpE4m6Rr2k",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/athletic/7832840/2026/12/02/son-lafc-eliminated-revolution-union-mls-playoffs-score-final/",
-          "title": "MLS playoffs: LAFC crashes out; Gil stunner sends Revs past Union; Judd double lifts San Jose",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQBJBxkzzkvmm5FpigQSwsf5i9Yn_ZWfX4yVFTGFJy2CKhkvjOfwpE4m6Rr2k"
-        },
-        {
-          "url": "https://www.theblazingmusket.com/where-does-carles-gils-free-kick-goal-rank-in-revolution-playoff-history/",
-          "title": "Where Does Carles Gil's Free-Kick Goal Rank in Revolution Playoff History?",
-          "publisher": "The Blazing Musket",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRooZffdBjUZK1fn1Kn99psaPjRXjPq-_c5Yj9P2cnsBvyk-E86YDDnWEZwf44"
-        },
-        {
-          "url": "https://www.livescore.com/en/news/football/mls/usmnt-mls-recap-december-2-revs-survive-unions-upset-bid-mcguires-dynamo-fall-short-against-san-jose-the-american-pitch/",
-          "title": "USMNT MLS Recap (December 2): Revs survive Union's upset bid, McGuire's Dynamo fall short against San Jose",
-          "publisher": "LiveScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4gEetkEembZVdC_GtSk3mVt3R6lsIwjtiELkNbNea8LWTQc12OcyQH6A2u00"
-        }
-      ]
-    },
-    {
-      "query": "elizabeth smart",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T02:30:00Z",
-      "related_news_urls": [
-        "https://www.britannica.com/biography/Elizabeth-Smart-American-activist",
-        "https://www.eonline.com/news/1438597/elizabeth-smart-saw-abductor-brian-david-mitchell-a-year-before-kidnapping",
-        "https://www.abc4.com/news/local-news/elizabeth-smart-speaks-joins-utah-advocacy-nonprofit/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjUpqMSPA2mKA5T7v2g2ohUz7VEQSuL0Cchiv0SMnyn1AjMNHHNUKSryNLvHM",
-      "image_credit": "Britannica",
-      "news": [
-        {
-          "url": "https://www.britannica.com/biography/Elizabeth-Smart-American-activist",
-          "title": "Elizabeth Smart | Kidnapping, Documentary, Bodybuilding, Husband, & Facts",
-          "publisher": "Britannica",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjUpqMSPA2mKA5T7v2g2ohUz7VEQSuL0Cchiv0SMnyn1AjMNHHNUKSryNLvHM"
-        },
-        {
-          "url": "https://www.eonline.com/news/1438597/elizabeth-smart-saw-abductor-brian-david-mitchell-a-year-before-kidnapping",
-          "title": "Elizabeth Smart Details First Crossing Paths With Abductor One Year Before Kidnapping",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSznS28Quf5Ijygl4eFeTTr7XWAk1gBEdQqaUxqKOkGlX07bmbVbBbsIZFkydg"
-        },
-        {
-          "url": "https://www.abc4.com/news/local-news/elizabeth-smart-speaks-joins-utah-advocacy-nonprofit/",
-          "title": "Elizabeth Smart tells her story of survival after joining Utah nonprofit for advocacy, policy change",
-          "publisher": "ABC4 Utah",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0ToBrsJmGmwCqCq68knKyhyhLmko5yZu5gyfyDQ8At2QJhlTCK2eP1WtU2hw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6PPc0xeMZPmZQgme9CPGglnOn0Lc8H1uS7XH3icsIwLFoxD-wV9wW4U7H368"
         }
       ]
     }
