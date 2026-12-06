@@ -3,17 +3,87 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T10:01:24.453320Z",
+  "checked_at": "2026-12-06T10:30:48.841411Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "cold opening snl tonight",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T10:00:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/",
+        "https://variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991/",
+        "https://www.thedailybeast.com/obsessed/colin-jost-draws-groans-with-shocking-jokee"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkUkSjqjUX-avcvwkItIZFoHfB2p2gAr--r1BP6vo_s4quX8GO1zz5uj3f_cI",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/",
+          "title": "'Saturday Night Live' Skewer Jensen Huang Senate Hearing",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkUkSjqjUX-avcvwkItIZFoHfB2p2gAr--r1BP6vo_s4quX8GO1zz5uj3f_cI"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991/",
+          "title": "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCtAbi7Kdeq0EzqRP7Fqa-L29eafn8Qf6BCwHd24fFwR54kmNhTq3v2NHncw4"
+        },
+        {
+          "url": "https://www.thedailybeast.com/obsessed/colin-jost-draws-groans-with-shocking-jokee",
+          "title": "Colin Jost Draws Groans With Shocking Sex Joke",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNpwtRLLM2xmVAq5-p0MoQm3OFLoCXWREIurtADPeTSAeyZW8Rx-2CjhQJDek"
+        }
+      ]
+    },
+    {
+      "query": "as",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T10:00:00Z",
+      "related_news_urls": [
+        "https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud",
+        "https://www.yahoo.com/news/politics/articles/maga-loser-turns-mar-lago-190315291.html",
+        "https://www.ap.org/news-highlights/best-of-the-week/honorable-mention/2026/boebert-and-rhodes-exclusives-expose-fractures-in-trumps-movement-after-midterm-losses/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKR8Z_oa5e2SSRJiKSU9Wm-H9Xtp-wAUH_QsznRD_QXiuZW6tFpbRzUDgNn4Y",
+      "image_credit": "Fox News",
+      "news": [
+        {
+          "url": "https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud",
+          "title": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKR8Z_oa5e2SSRJiKSU9Wm-H9Xtp-wAUH_QsznRD_QXiuZW6tFpbRzUDgNn4Y"
+        },
+        {
+          "url": "https://www.yahoo.com/news/politics/articles/maga-loser-turns-mar-lago-190315291.html",
+          "title": "MAGA Loser Turns Up at Mar-a-Lago After Trashing Trump",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQzQEfSYcv_yB7DT5d9Zzfz57KDEBVv_A8_iZFGsf0ULpLn1nnkP6Oq_W4WR4"
+        },
+        {
+          "url": "https://www.ap.org/news-highlights/best-of-the-week/honorable-mention/2026/boebert-and-rhodes-exclusives-expose-fractures-in-trumps-movement-after-midterm-losses/",
+          "title": "Boebert and Rhodes exclusives expose fractures in Trump’s movement after midterm losses",
+          "publisher": "www.ap.org",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk3NLiibHr3wbnAcDYa0d_LoS1OPbxqvzeAwJF1CZRpMSQ1rgRh0VEPtZAHMI"
+        }
+      ]
+    },
     {
       "query": "gta 6 chapter 4 completion stats",
       "approx_searches": "200+",
       "published_at": "2026-12-06T09:40:00Z",
       "related_news_urls": [
         "https://sg.news.yahoo.com/gta-6-2-weeks-almost-025737634.html",
-        "https://www.forbes.com/sites/paultassi/2026/12/02/how-long-is-gta-6-here-are-its-story-completion-rates-so-far/",
-        "https://tech4gamers.com/1-5-million-ps5-players-completed-gta-6/"
+        "https://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/",
+        "https://cogconnected.com/2026/12/how-long-is-gta-6-story-length-and-how-to-plan-your-playthrough/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShDLacs4Ehfzji4wC0XO-0s6Xt8Y_bCkWL9TruI2Evk7LIHhi39adSVFOE820",
       "image_credit": "Yahoo News Singapore",
@@ -26,59 +96,94 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShDLacs4Ehfzji4wC0XO-0s6Xt8Y_bCkWL9TruI2Evk7LIHhi39adSVFOE820"
         },
         {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/02/how-long-is-gta-6-here-are-its-story-completion-rates-so-far/",
-          "title": "How Long Is ‘GTA 6’? Here Are Its Story Completion Rates So Far",
+          "url": "https://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/",
+          "title": "'GTA 6' Chapter 4 Is Still Unfinished for Most Tracked Players",
           "publisher": "Forbes",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJb6c1gJyty_OaonKrpv76cgxRFtK6F6BQLHhJ3ui6qiXFs8V4AtYzA5HkNYM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfmga11NlfVPCJ4RrwEWLzJH79mvB-W9nlhER8m6Jld0kfjjSBgYDdNJHztbo"
         },
         {
-          "url": "https://tech4gamers.com/1-5-million-ps5-players-completed-gta-6/",
-          "title": "Nearly 1.5 Million PS5 Players Have Already Completed GTA 6’s Over 50 Hours Story",
-          "publisher": "Tech4Gamers",
+          "url": "https://cogconnected.com/2026/12/how-long-is-gta-6-story-length-and-how-to-plan-your-playthrough/",
+          "title": "How Long Is GTA 6? Story Length and How to Plan Your Playthrough",
+          "publisher": "COGconnected",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFdm9jV6i1kVMS6qNLYrPoSHIyvguUXoQ4fVk5U_5su9VYLNjthEYBI0vQ0Po"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMf81pLKSw4q96ZUDcAkFNSNaPyMiqYHQmOupVBCi97rWJiLI8KQqZib1bZZs"
         }
       ]
     },
     {
       "query": "nfl weather",
-      "approx_searches": "200+",
+      "approx_searches": "100+",
       "published_at": "2026-12-06T09:40:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/",
-        "https://www.thefantasyfootballers.com/analysis/nfl-week-13-weather-conditions-fantasy-football-6/",
-        "https://www.sportsline.com/insiders/nfl-week-13-best-bets-five-top-picks-for-against-the-spread-pools-and-contests-eye-potential-weather-impact/"
+        "https://sports.yahoo.com/nfl/articles/weather-could-major-impact-commanders-120418947.html",
+        "https://www.si.com/nfl/commanders/onsi/commanders-titans-weather-forecast-week-13",
+        "https://www.musiccitymiracles.com/tennessee-titans-odds/68196/titans-vs-commanders-predictions-week-13-picks"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOlRkckik6MD12W5cJSH0iWba_qDww8QxIhl1Vxai0rvxu-Iiiri-HXsKKEj0",
-      "image_credit": "CBS Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4MBBhyUkB7XTQA56KYMNqZZaD8ZaKhgxuI_q0fLjgBOOMBwFl_ls5A4YZQ38",
+      "image_credit": "Yahoo Sports",
       "news": [
         {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/",
-          "title": "NFL Week 13 games that could be impacted due to weather: Snow, rain, flooding expected",
-          "publisher": "CBS Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/weather-could-major-impact-commanders-120418947.html",
+          "title": "Weather could have major impact on Commanders’ Week 13 game vs Titans",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOlRkckik6MD12W5cJSH0iWba_qDww8QxIhl1Vxai0rvxu-Iiiri-HXsKKEj0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4MBBhyUkB7XTQA56KYMNqZZaD8ZaKhgxuI_q0fLjgBOOMBwFl_ls5A4YZQ38"
         },
         {
-          "url": "https://www.thefantasyfootballers.com/analysis/nfl-week-13-weather-conditions-fantasy-football-6/",
-          "title": "NFL Week 13 Weather Conditions (Fantasy Football)",
-          "publisher": "Fantasy Footballers Podcast",
+          "url": "https://www.si.com/nfl/commanders/onsi/commanders-titans-weather-forecast-week-13",
+          "title": "Commanders-Titans Weather Forecast: Could Storms Delay Sunday’s Game?",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlXQPPIl5bxYUV6meKhdbl8wTvPHhsOHyK2QBsWACchQJTaVK-AOB4K9-EkTY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1EXrwF7v57YH3d-2Gw6MKJdwRQDCTQvKVfyHRGJ-vmPBY2RgyaFSzEyJQ7Vs"
         },
         {
-          "url": "https://www.sportsline.com/insiders/nfl-week-13-best-bets-five-top-picks-for-against-the-spread-pools-and-contests-eye-potential-weather-impact/",
-          "title": "NFL Week 13 best bets: Five top picks for against the spread pools and contests eye potential weather impact",
-          "publisher": "SportsLine",
+          "url": "https://www.musiccitymiracles.com/tennessee-titans-odds/68196/titans-vs-commanders-predictions-week-13-picks",
+          "title": "NFL predictions: Weather could make Titans-Redskins matchup messy",
+          "publisher": "Music City Miracles",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1cRoUHxwKUoDouUOIRNS1f6MmX3LCKlcIO6IBpjME8wEzvwlhYSgaNfknLX8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTChlVyn39vvL0d2kzdifKlpnwTQZx0ahPSIqYrNrc6gpbA-TlnKcEddFZ_zvI"
+        }
+      ]
+    },
+    {
+      "query": "arkansas tornado warning",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T09:30:00Z",
+      "related_news_urls": [
+        "https://www.kark.com/weather/arkansas-storm-team-alert-day-late-today-overnight/",
+        "https://www.kait8.com/2026/12/04/first-alert-severe-weather-chances-sunday-morning/",
+        "https://www.4029tv.com/article/several-rounds-storms-thursday-weekend/74600977"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSkxYDsLnU7yRUCTmBxztnFRh3aTUu0Ycg0QxvIOrBHhASl7xq66fy_kZbibo",
+      "image_credit": "KARK",
+      "news": [
+        {
+          "url": "https://www.kark.com/weather/arkansas-storm-team-alert-day-late-today-overnight/",
+          "title": "Arkansas Storm Team Alert Day Late Today & Overnight",
+          "publisher": "KARK",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSkxYDsLnU7yRUCTmBxztnFRh3aTUu0Ycg0QxvIOrBHhASl7xq66fy_kZbibo"
+        },
+        {
+          "url": "https://www.kait8.com/2026/12/04/first-alert-severe-weather-chances-sunday-morning/",
+          "title": "First Alert LIVE Coverage: Severe Weather Chances Sunday Morning",
+          "publisher": "K8 News | Jonesboro, Arkansas",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdF5B7jis2x7P9s98tP5NIyI8fnNmQOBUcZQ2FISsLPVhFH3u7fGDPtVCLQTw"
+        },
+        {
+          "url": "https://www.4029tv.com/article/several-rounds-storms-thursday-weekend/74600977",
+          "title": "Tornado Watch in effect - KHBS",
+          "publisher": "khbs",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdsmSbWkUe3nK_0Sw2CUsu3BkXeWJFCoEjTgI4EfnGIUrCMmzhDuVV01_ku68"
         }
       ]
     },
     {
       "query": "valencia marathon 2026",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-06T09:30:00Z",
       "related_news_urls": [
         "https://www.olympics.com/en/news/valencia-marathon-2026-all-results",
@@ -218,7 +323,7 @@
     },
     {
       "query": "cold weather advisory",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-06T08:40:00Z",
       "related_news_urls": [
         "https://kdvr.com/weather/wx-news/what-to-expect-for-weekend-snowstorms/",
@@ -248,111 +353,6 @@
           "publisher": "The Denver Post",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ4dGhN8g78Dj6vBHR8bMmWFElucYUZ39dg7GhXFHuTUoieRp8zwU9fmNas2w"
-        }
-      ]
-    },
-    {
-      "query": "the body tv series netflix",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T08:40:00Z",
-      "related_news_urls": [
-        "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
-        "https://www.the-independent.com/arts-entertainment/tv/news/the-body-netflix-season-2-renewed-b3095882.html",
-        "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXgZXLJy0VUrTzozqMwi07cnklAofUaLyUESLq8o2OxUsyy5gw-YfrzbShTU",
-      "image_credit": "Netflix",
-      "news": [
-        {
-          "url": "https://www.netflix.com/tudum/articles/the-body-season-2-plot-release-date-news",
-          "title": "The Body Has Been Renewed for Season 2",
-          "publisher": "Netflix",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEXgZXLJy0VUrTzozqMwi07cnklAofUaLyUESLq8o2OxUsyy5gw-YfrzbShTU"
-        },
-        {
-          "url": "https://www.the-independent.com/arts-entertainment/tv/news/the-body-netflix-season-2-renewed-b3095882.html",
-          "title": "Netflix renews controversial show for season 2 despite petition for its cancelation",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGzCVuKPpKFpVAUpZntQEXBn3eII36u9fjhb69KKWEbie0kbDlFoSjKJO5p7I"
-        },
-        {
-          "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
-          "title": "‘The Body’ Renewed For Season 2 At Netflix",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTltEG0sugQwlixVLQo3_5UL7bQ62BsiITUmwDEivTq7h4qheeijUdMtjLKwNM"
-        }
-      ]
-    },
-    {
-      "query": "pluto",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T08:40:00Z",
-      "related_news_urls": [
-        "https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/",
-        "https://suaragarut.id/en/pluto-tv-samurai-jack-streaming",
-        "https://cwibc.co.id/en/samurai-jack-pluto-tv-streaming"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFM_Yvhe8gbl4jy2z4XPSX414W0E8USFjLLmjGiJDNi0aIn5XslHIiyb-zHZY",
-      "image_credit": "Polygon.com",
-      "news": [
-        {
-          "url": "https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/",
-          "title": "One of the Best Cartoons Ever Made Is Now Streaming for Free on Pluto TV",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFM_Yvhe8gbl4jy2z4XPSX414W0E8USFjLLmjGiJDNi0aIn5XslHIiyb-zHZY"
-        },
-        {
-          "url": "https://suaragarut.id/en/pluto-tv-samurai-jack-streaming",
-          "title": "Pluto TV Adds Samurai Jack After HBO Max Removal",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBbZXRueZ7Oq8096tdDlDjVWhR5Zlh5-YDrRW01brLOaGK-RZqN-8J9aV11iY"
-        },
-        {
-          "url": "https://cwibc.co.id/en/samurai-jack-pluto-tv-streaming",
-          "title": "Samurai Jack Returns to Free Streaming on Pluto TV",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBbZXRueZ7Oq8096tdDlDjVWhR5Zlh5-YDrRW01brLOaGK-RZqN-8J9aV11iY"
-        }
-      ]
-    },
-    {
-      "query": "weather forecast",
-      "approx_searches": "200000+",
-      "published_at": "2026-12-06T08:30:00Z",
-      "related_news_urls": [
-        "https://abcnews.com/US/parts-south-bracing-severe-weather-cross-country-storm/story?id=138693801",
-        "https://www.foxweather.com/weather-news/cross-country-storm-threatens-texas-south-rare-winter-severe-weather-threat-strong-tornadoes-weekend",
-        "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoJecgMDL1HTiotc6cbTDXlfzURlWq0TgRKCTwwihdBN56By4FcS06uKBu5qk",
-      "image_credit": "ABC News - Breaking News, Latest News and Videos",
-      "news": [
-        {
-          "url": "https://abcnews.com/US/parts-south-bracing-severe-weather-cross-country-storm/story?id=138693801",
-          "title": "Multiple reported tornadoes in Texas, Oklahoma as cross-country storm sweeps east",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoJecgMDL1HTiotc6cbTDXlfzURlWq0TgRKCTwwihdBN56By4FcS06uKBu5qk"
-        },
-        {
-          "url": "https://www.foxweather.com/weather-news/cross-country-storm-threatens-texas-south-rare-winter-severe-weather-threat-strong-tornadoes-weekend",
-          "title": "Cross-country storm fuels tornado outbreak, leaving destruction in the South as 20+ million face threats",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuR8uFI4CupBDzRErSLVSD0H0yXl4YQHK0xUhSYVrEMTC8uuTBTUhB6pGnOL4"
-        },
-        {
-          "url": "https://www.wfaa.com/article/weather/forecast/dfw-forecast-severe-thunderstorms-possible-saturday/287-a650b45f-a735-4769-9e46-a89e36a90400",
-          "title": "DFW Forecast: Severe thunderstorms possible Saturday",
-          "publisher": "WFAA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOs14SGPPv-LRnPR15VeX0R8SSMx3Q2HYFlWliAD6Kq2LIVVkd0MN1hb2jXmI"
         }
       ]
     }
