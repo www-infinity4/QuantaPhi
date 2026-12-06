@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T11:01:15.202270Z",
+  "checked_at": "2026-12-06T11:31:04.184383Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "benjamin netanyahu",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T10:00:00Z",
-      "related_news_urls": [
-        "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
-        "https://www.10tv.com/article/syndication/associatedpress/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/616-237fb704-1c0c-498a-9a2d-404ca342ff3d",
-        "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdIVDp1zy6p7W5Yb1uo3a4FKkqsqocwnLDKCop9mcDCUBQeMrZvedWw75TiZ0",
-      "image_credit": "Al Jazeera",
-      "news": [
-        {
-          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand",
-          "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
-          "publisher": "Al Jazeera",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdIVDp1zy6p7W5Yb1uo3a4FKkqsqocwnLDKCop9mcDCUBQeMrZvedWw75TiZ0"
-        },
-        {
-          "url": "https://www.10tv.com/article/syndication/associatedpress/eisenkot-has-until-midnight-to-form-a-new-israeli-government-and-unseat-netanyahu/616-237fb704-1c0c-498a-9a2d-404ca342ff3d",
-          "title": "Eisenkot has until midnight to form a new Israeli government and unseat Netanyahu",
-          "publisher": "10TV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR13GzopfmZ-1SAK8ci4CEagDU_N_l0k5SSiVApKXZj7WRPsP2uWdFOk2VJ4Rw"
-        },
-        {
-          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-faces-deadline-bid-end-netanyahu-era-2026-12-06/",
-          "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG936sNXZ0mV-TViey8ipuSZMnBJEpNVSujJILVwlGW-0sLqJSK1YKBn-eJ3s"
-        }
-      ]
-    },
-    {
-      "query": "as",
+      "query": "cleveland weather",
       "approx_searches": "100+",
-      "published_at": "2026-12-06T10:00:00Z",
+      "published_at": "2026-12-06T11:10:00Z",
       "related_news_urls": [
-        "https://therealwv.com/2026/12/06/united-way-of-the-greenbrier-valley-announces-terra-skaggs-cole-as-executive-director/",
-        "https://woay.com/united-way-of-the-greenbrier-valley-has-new-executive-director/",
-        "https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud"
+        "https://www.wkyc.com/article/weather/weather-impact/weather-impact-alert-day-sunday-widespread-rain-rumbles-strong-winds-northeast-ohio-cleveland/95-a693c8eb-5516-4693-a822-8be7f3c32ab6",
+        "https://fox8.com/news/storms-coming-on-sunday-bring-an-umbrella-to-the-browns-game/",
+        "https://www.cleveland.com/open/2026/12/calm-warm-saturday-but-rain-wind-gusts-expected-sunday-in-cleveland.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcCUgXNeedCzFgLJUeQSRBV2-yHX7WLyLwknib57Xs8jRGe7GBC9LhNSX8q8k",
-      "image_credit": "The Real WV",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdR3Ad61LOxuiLF1zTG9Tk5aysbE2Tj7DzLp2YzugtovJogAm6y4d8jAsfS5c",
+      "image_credit": "WKYC",
       "news": [
         {
-          "url": "https://therealwv.com/2026/12/06/united-way-of-the-greenbrier-valley-announces-terra-skaggs-cole-as-executive-director/",
-          "title": "United Way of the Greenbrier Valley announces Terra Skaggs Cole as executive director",
-          "publisher": "The Real WV",
+          "url": "https://www.wkyc.com/article/weather/weather-impact/weather-impact-alert-day-sunday-widespread-rain-rumbles-strong-winds-northeast-ohio-cleveland/95-a693c8eb-5516-4693-a822-8be7f3c32ab6",
+          "title": "Weather Impact Alert Day Sunday: Widespread rain, rumbles and strong winds",
+          "publisher": "WKYC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcCUgXNeedCzFgLJUeQSRBV2-yHX7WLyLwknib57Xs8jRGe7GBC9LhNSX8q8k"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdR3Ad61LOxuiLF1zTG9Tk5aysbE2Tj7DzLp2YzugtovJogAm6y4d8jAsfS5c"
         },
         {
-          "url": "https://woay.com/united-way-of-the-greenbrier-valley-has-new-executive-director/",
-          "title": "United Way of the Greenbrier Valley has new executive director",
-          "publisher": "WOAY-TV",
+          "url": "https://fox8.com/news/storms-coming-on-sunday-bring-an-umbrella-to-the-browns-game/",
+          "title": "Storms coming on Sunday, bring an umbrella to the Browns game",
+          "publisher": "FOX 8 News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-AQJsLr72VLAp7d0h5cnofhEPjYazNQTGpNYLD1Y_R95CF7m0WKP4gbiEaSM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwchnb6-Yve5vvGYt6GVXZegxh7rkgP_jMCFNrnzE7KZEnTPBXO_8MdQFDGHA"
         },
         {
-          "url": "https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud",
-          "title": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
-          "publisher": "Fox News",
+          "url": "https://www.cleveland.com/open/2026/12/calm-warm-saturday-but-rain-wind-gusts-expected-sunday-in-cleveland.html",
+          "title": "Calm, warm Saturday but rain, wind gusts expected Sunday in Cleveland",
+          "publisher": "Cleveland.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQr3kLe5xZNLcJdTKOlRQk-tmLm4_hVfIjmA9uoWdeKNi3CIBu4Ja48vPFYqx8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPnSruo-4SdWJ1SVN6nuHvD2DNhk_qvpVsllRri5DGRY6kCV-SQ3bKyrTkFl0"
         }
       ]
     },
     {
-      "query": "gta 6 chapter 4 completion stats",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T09:40:00Z",
+      "query": "and",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T11:10:00Z",
       "related_news_urls": [
-        "https://sg.news.yahoo.com/gta-6-2-weeks-almost-025737634.html",
-        "https://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/",
-        "https://cogconnected.com/2026/12/how-long-is-gta-6-story-length-and-how-to-plan-your-playthrough/"
+        "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+        "https://www.cnn.com/2026/12/05/business/ai-companies-doomsday-forecasts-blind-spot"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShDLacs4Ehfzji4wC0XO-0s6Xt8Y_bCkWL9TruI2Evk7LIHhi39adSVFOE820",
-      "image_credit": "Yahoo News Singapore",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQW3q_Ft0sDtrVF8mByDDvKA4DVW3Y8EbatM55kUA6bnLLVfoh9dWV5brV9wrs",
+      "image_credit": "OpenAI",
       "news": [
         {
-          "url": "https://sg.news.yahoo.com/gta-6-2-weeks-almost-025737634.html",
-          "title": "‘GTA 6’ Has Been Out For 2 Weeks, And Almost 90 Percent Of Tracked Players Still Haven’t Made It Past The Same Point",
-          "publisher": "Yahoo News Singapore",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "publisher": "OpenAI",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShDLacs4Ehfzji4wC0XO-0s6Xt8Y_bCkWL9TruI2Evk7LIHhi39adSVFOE820"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQW3q_Ft0sDtrVF8mByDDvKA4DVW3Y8EbatM55kUA6bnLLVfoh9dWV5brV9wrs"
         },
         {
-          "url": "https://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/",
-          "title": "'GTA 6' Chapter 4 Is Still Unfinished for Most Tracked Players",
-          "publisher": "Forbes",
+          "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfmga11NlfVPCJ4RrwEWLzJH79mvB-W9nlhER8m6Jld0kfjjSBgYDdNJHztbo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfh8niUkxm86CEyw1_un8ZyDnS1mkw2OvjajKFlVKbcVHCiVWss1eTZF58Ur4"
         },
         {
-          "url": "https://cogconnected.com/2026/12/how-long-is-gta-6-story-length-and-how-to-plan-your-playthrough/",
-          "title": "How Long Is GTA 6? Story Length and How to Plan Your Playthrough",
-          "publisher": "COGconnected",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMf81pLKSw4q96ZUDcAkFNSNaPyMiqYHQmOupVBCi97rWJiLI8KQqZib1bZZs"
-        }
-      ]
-    },
-    {
-      "query": "jeff bezos",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T09:40:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/miami/news/jeff-bezos-lauren-sanchez-miami-dade-homeless-trust-5-million-grant/",
-        "https://www.bizjournals.com/stlouis/news/2026/12/04/jeff-bezos-gives-millions-homelessness-st-louis.html",
-        "https://www.orlandosentinel.com/2026/12/06/editorial-homeless-services-see-one-5m-bright-spot/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI5wJ3nLJry0dz_NQBdwsGwofiD2XxZwSPjI-fxwoykrJzAd9MnozRHgdNBqo",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/miami/news/jeff-bezos-lauren-sanchez-miami-dade-homeless-trust-5-million-grant/",
-          "title": "Jeff Bezos and Lauren Sánchez Bezos give $5 million to help Miami-Dade's homeless families",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI5wJ3nLJry0dz_NQBdwsGwofiD2XxZwSPjI-fxwoykrJzAd9MnozRHgdNBqo"
-        },
-        {
-          "url": "https://www.bizjournals.com/stlouis/news/2026/12/04/jeff-bezos-gives-millions-homelessness-st-louis.html",
-          "title": "Jeff Bezos' family gives millions to 2 St. Louis-area nonprofits to fight homelessness",
-          "publisher": "The Business Journals",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_-9Gx_bES8k5BkHDQ74b-k-mgnaoZRwrOnffXNJN7q7J4XtiMMeF078KkyMw"
-        },
-        {
-          "url": "https://www.orlandosentinel.com/2026/12/06/editorial-homeless-services-see-one-5m-bright-spot/",
-          "title": "Editorial: Homeless services see one $5M bright spot",
-          "publisher": "Orlando Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtU6ImY27zewBtKPIu50IG76KD65NFc2BxYOh62_KFqG97NWYwhNCrzRIsvCg"
-        }
-      ]
-    },
-    {
-      "query": "valencia marathon 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T09:30:00Z",
-      "related_news_urls": [
-        "https://www.olympics.com/en/news/valencia-marathon-2026-all-results",
-        "https://worldathletics.org/videos/playlist/latest-videos/6b1492e1bd578ffc994789eb",
-        "https://www.letsrun.com/news/2026/12/2026-valencia-marathon-how-will-kenenisa-bekele-yaseen-abdalla-ethan-shuley-fare/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6SftnU1wFoBe8YBfgYjYiD9BKpw3e7Q39lvfJSO_eiuhRwTLeHHo7XTrOeCY",
-      "image_credit": "Olympics",
-      "news": [
-        {
-          "url": "https://www.olympics.com/en/news/valencia-marathon-2026-all-results",
-          "title": "Valencia Marathon 2026: All results from 42km road race",
-          "publisher": "Olympics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6SftnU1wFoBe8YBfgYjYiD9BKpw3e7Q39lvfJSO_eiuhRwTLeHHo7XTrOeCY"
-        },
-        {
-          "url": "https://worldathletics.org/videos/playlist/latest-videos/6b1492e1bd578ffc994789eb",
-          "title": "Livestream coming soon | Valencia Marathon",
-          "publisher": "worldathletics.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5G_YBpWJMxcPxf00m5Z4UfSfHKm2nWlzQLfR56HuHjY94ND_s5G6k1EsPaaA"
-        },
-        {
-          "url": "https://www.letsrun.com/news/2026/12/2026-valencia-marathon-how-will-kenenisa-bekele-yaseen-abdalla-ethan-shuley-fare/",
-          "title": "2026 Valencia Marathon: How will Kenenisa Bekele, Yaseen Abdalla, & Ethan Shuley fare?",
-          "publisher": "LetsRun.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUukZS5wOZpu8uCZ__LgJXVaNNeyoZifRJIKFDYzx95bJLDguslvGso-kwF3c"
-        }
-      ]
-    },
-    {
-      "query": "jobs",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T09:20:00Z",
-      "related_news_urls": [
-        "https://www.cnn.com/2026/12/04/economy/what-novembers-shocking-jobs-report-means-for-you",
-        "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns",
-        "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0UeVMokbpWSGbPpSkgSAIVaFZ7CtIEvX5P0I7LFq63fWp37h7eXnttGoxutg",
-      "image_credit": "CNN",
-      "news": [
-        {
-          "url": "https://www.cnn.com/2026/12/04/economy/what-novembers-shocking-jobs-report-means-for-you",
-          "title": "What November’s shockingly weak jobs data means for you",
+          "url": "https://www.cnn.com/2026/12/05/business/ai-companies-doomsday-forecasts-blind-spot",
+          "title": "Inside the ‘horrible game of telephone’ that set off panic on AI and encryption",
           "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0UeVMokbpWSGbPpSkgSAIVaFZ7CtIEvX5P0I7LFq63fWp37h7eXnttGoxutg"
-        },
-        {
-          "url": "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns",
-          "title": "Economy 'closer to 1920s' than we should be comfortable with, economist warns",
-          "publisher": "PBS",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpp5EKl2XmLoR-GSe_R0mgJpdHwz-mOUCpRPzXwB9J2dxj1Ump_zSg7xD_Yyc"
-        },
-        {
-          "url": "https://www.reuters.com/world/us/us-economy-unexpectedly-shed-jobs-november-unemployment-rate-falls-40-2026-12-04/",
-          "title": "US suffers surprise job losses in November, but labor market not unraveling",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyAtzTkctLArknml3NavFs80OhLxBh8cGiF_ZdQbTLVQTr74G3MpF5QOHQSwA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8Fh8dhpBlacoiPU4tqSH45pyBK6YuymslkgotoUP6UiMYUAWRXTSZKlV1FIw"
         }
       ]
     },
     {
-      "query": "malik nabers",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T09:10:00Z",
+      "query": "moriah murray florida",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T11:10:00Z",
       "related_news_urls": [
-        "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl",
-        "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
-        "https://sports.yahoo.com/nfl/articles/giants-practice-squad-elevations-hints-084346985.html"
+        "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+        "https://www.nbcnews.com/news/us-news/university-of-florida-player-addresses-viral-video-rcna612974",
+        "https://sports.yahoo.com/womens-college-basketball/breaking-news/article/floridas-moriah-murray-speaks-out-after-video-emerges-of-altercation-that-got-3-teammates-dismissed-from-team-i-was-physically-attacked-010112941.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Yc2GCtqxYIPY66ouGIj6zKUtGCKWaPFe2uibMnafpW-dWeXDUFZd425Bo6o",
-      "image_credit": "Giants.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCbtubVZNEERUY27w9k1IdK4QtX_bG14b5WQQ-gXg1v8X0cFIGLFTnBGqwBrc",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.giants.com/news/injury-report-statuses-new-york-giants-san-francisco-49ers-week-13-metlife-stadium-nfl",
-          "title": "Injury Report: Statuses for Giants vs. 49ers",
-          "publisher": "Giants.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Yc2GCtqxYIPY66ouGIj6zKUtGCKWaPFe2uibMnafpW-dWeXDUFZd425Bo6o"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
-          "title": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
+          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50688522/florida-guard-murray-confirms-was-physically-attacked",
+          "title": "Florida's Moriah Murray says she was 'physically attacked' in social media post",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJWA3itoUHN3T-l-fUfiqkx2ysnb3bysDOihhoApTVwJnFLlT3MfqJmNA1C6k"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCbtubVZNEERUY27w9k1IdK4QtX_bG14b5WQQ-gXg1v8X0cFIGLFTnBGqwBrc"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/giants-practice-squad-elevations-hints-084346985.html",
-          "title": "Giants Practice Squad Elevations Hints at Malik Nabers Status vs. 49ers",
+          "url": "https://www.nbcnews.com/news/us-news/university-of-florida-player-addresses-viral-video-rcna612974",
+          "title": "‘I was physically attacked’: UF basketball player addresses viral video involving dismissed teammates",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKb-1EhAaOqnRuaMvSfbXp-p5FM0vHFjOI_bxWbL7DdKmby7YUbQdoGGFa7BE"
+        },
+        {
+          "url": "https://sports.yahoo.com/womens-college-basketball/breaking-news/article/floridas-moriah-murray-speaks-out-after-video-emerges-of-altercation-that-got-3-teammates-dismissed-from-team-i-was-physically-attacked-010112941.html",
+          "title": "Florida's Moriah Murray speaks out after video emerges of altercation that got 3 teammates dismissed from team: 'I was physically attacked'",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwOF1JWYsWHTgPYfKkvht8hOJUU9yUW0TlogEXAhCVEFElcFP0Q3iiWUVeN58"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVkauSkhTuKzvPbzE4G-sgfMN9fE8FKM-_qfG4uq6SM_1VaC0lI4v4m4Ef-oo"
         }
       ]
     },
     {
-      "query": "justine bateman",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T09:10:00Z",
+      "query": "chicago weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T11:00:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/family-ties-star-justine-bateman-074437570.html",
-        "https://www.chosun.com/english/kpop-culture-en/2026/12/06/Q3K7ZG2DH5AYFJETQDZWL4IDG4/",
-        "https://pagesix.com/2026/12/05/entertainment/actress-justine-bateman-slams-taylor-swifts-utter-bullst-hollywood-sexism-claims/"
+        "https://wgntv.com/weather/chicago-weather-sunday-12062026/",
+        "https://news.wttw.com/2026/12/03/forecasters-predict-unseasonably-warm-winter-chicago-super-el-ni-o-continues",
+        "https://www.cbsnews.com/chicago/video/chicago-weather-rain-tonight-into-friday-morning/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB4I7MIvUbk9ks0Rfz6CWusOdX-SriQmdTY8oXTkr2iuMNLl184odHuRSFe44",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2i_J37zmiqKRz1poUNZht4QeqilHBDilPy6Bz1jHTIpRyFfo5AoOF9C_5SGc",
+      "image_credit": "WGN-TV",
       "news": [
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/family-ties-star-justine-bateman-074437570.html",
-          "title": "‘Family Ties’ Star Justine Bateman Tears Into Taylor Swift Over ‘Demeaning’ Hollywood Sexism Claims",
-          "publisher": "Yahoo",
+          "url": "https://wgntv.com/weather/chicago-weather-sunday-12062026/",
+          "title": "Sunday forecast: Rainy, breezy and mild",
+          "publisher": "WGN-TV",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB4I7MIvUbk9ks0Rfz6CWusOdX-SriQmdTY8oXTkr2iuMNLl184odHuRSFe44"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2i_J37zmiqKRz1poUNZht4QeqilHBDilPy6Bz1jHTIpRyFfo5AoOF9C_5SGc"
         },
         {
-          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/06/Q3K7ZG2DH5AYFJETQDZWL4IDG4/",
-          "title": "Taylor Swift Faces Pregnancy Rumors and Criticism From Justin Bateman",
-          "publisher": "조선일보",
+          "url": "https://news.wttw.com/2026/12/03/forecasters-predict-unseasonably-warm-winter-chicago-super-el-ni-o-continues",
+          "title": "Forecasters Predict Unseasonably Warm Winter in Chicago as ‘Super El Niño’ Continues",
+          "publisher": "WTTW News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThG2OZlPoTtVJjAM8wbkVBQP8x2lywK_Z5-6slZ3Hm_DncAfy0cVGRxkbtS6k"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSprchGSPs6XfiC_foA8_oI2g02P7e6TRtm5HGx2PvUC8DZZ_bgNzWmWTANMVw"
         },
         {
-          "url": "https://pagesix.com/2026/12/05/entertainment/actress-justine-bateman-slams-taylor-swifts-utter-bullst-hollywood-sexism-claims/",
-          "title": "Actress Justine Bateman slams Taylor Swift’s ‘utter bulls—t’ Hollywood sexism claims",
-          "publisher": "Page Six",
+          "url": "https://www.cbsnews.com/chicago/video/chicago-weather-rain-tonight-into-friday-morning/",
+          "title": "Chicago weather: Rain tonight into Friday morning",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlY3Lp99L7rifvHCvs-gXWzWAiADxK0W9HTnLc0RPf7QtMaKgi0Q5bCyCztHc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0StEOswiDwRbt4pBRHywyFREMG2xyxf_PCcESY-zF1C5M-mX3--pe-A5y9XU"
         }
       ]
     },
     {
-      "query": "nfl weather week 13",
+      "query": "irs federal scholarship tax credit 2027",
       "approx_searches": "100+",
-      "published_at": "2026-12-06T09:10:00Z",
+      "published_at": "2026-12-06T11:00:00Z",
       "related_news_urls": [
-        "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/",
-        "https://www.thefantasyfootballers.com/analysis/nfl-week-13-weather-conditions-fantasy-football-6/",
-        "https://www.sportsline.com/insiders/nfl-week-13-best-bets-five-top-picks-for-against-the-spread-pools-and-contests-eye-potential-weather-impact/"
+        "https://www.washingtonpost.com/opinions/2026/12/04/muriel-bowser-makes-right-call-school-choice-tax-credits/",
+        "https://wtop.com/dc/2026/12/why-dc-is-participating-in-the-new-federal-scholarship-tax-credit-program/",
+        "https://www.fastcompany.com/91652304/the-irs-just-announced-new-details-about-a-3400-tax-break-coming-in-2027"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOlRkckik6MD12W5cJSH0iWba_qDww8QxIhl1Vxai0rvxu-Iiiri-HXsKKEj0",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-games-impacted-by-weather-snow-rain-updates/",
-          "title": "NFL Week 13 games that could be impacted due to weather: Snow, rain, flooding expected",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOlRkckik6MD12W5cJSH0iWba_qDww8QxIhl1Vxai0rvxu-Iiiri-HXsKKEj0"
-        },
-        {
-          "url": "https://www.thefantasyfootballers.com/analysis/nfl-week-13-weather-conditions-fantasy-football-6/",
-          "title": "NFL Week 13 Weather Conditions (Fantasy Football)",
-          "publisher": "Fantasy Footballers Podcast",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlXQPPIl5bxYUV6meKhdbl8wTvPHhsOHyK2QBsWACchQJTaVK-AOB4K9-EkTY"
-        },
-        {
-          "url": "https://www.sportsline.com/insiders/nfl-week-13-best-bets-five-top-picks-for-against-the-spread-pools-and-contests-eye-potential-weather-impact/",
-          "title": "NFL Week 13 best bets: Five top picks for against the spread pools and contests eye potential weather impact",
-          "publisher": "SportsLine",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1cRoUHxwKUoDouUOIRNS1f6MmX3LCKlcIO6IBpjME8wEzvwlhYSgaNfknLX8"
-        }
-      ]
-    },
-    {
-      "query": "charlie kirk",
-      "approx_searches": "100+",
-      "published_at": "2026-12-06T09:00:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/politics/2026/12/05/turning-point-usa-build-event-site-expand-campus-with-charlie-kirk-memorial/",
-        "https://www.azfamily.com/2026/12/05/turning-point-usa-announces-major-expansion-phoenix-headquarters/",
-        "https://www.azcentral.com/story/news/politics/arizona/2026/12/05/turning-point-usa-phoenix-headquarters-expansion/93103085007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM6M0k0xT7rMPSogac_Hv2y-qEI3hA1Wm6_VvB5bRzEB-gwimrhjkbzmLpri0",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvjKzZwcoKKuDR_yDrrBfvFbiEHlAsZrABQC-tDkU32n_0M_kJb1JdPr928Mg",
       "image_credit": "The Washington Post",
       "news": [
         {
-          "url": "https://www.washingtonpost.com/politics/2026/12/05/turning-point-usa-build-event-site-expand-campus-with-charlie-kirk-memorial/",
-          "title": "Turning Point USA to build event site, expand campus with Charlie Kirk memorial",
+          "url": "https://www.washingtonpost.com/opinions/2026/12/04/muriel-bowser-makes-right-call-school-choice-tax-credits/",
+          "title": "Opinion | Muriel Bowser’s parting gift to D.C. families",
           "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM6M0k0xT7rMPSogac_Hv2y-qEI3hA1Wm6_VvB5bRzEB-gwimrhjkbzmLpri0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvjKzZwcoKKuDR_yDrrBfvFbiEHlAsZrABQC-tDkU32n_0M_kJb1JdPr928Mg"
         },
         {
-          "url": "https://www.azfamily.com/2026/12/05/turning-point-usa-announces-major-expansion-phoenix-headquarters/",
-          "title": "Turning Point USA announces major expansion of Phoenix headquarters",
-          "publisher": "AZ Family",
+          "url": "https://wtop.com/dc/2026/12/why-dc-is-participating-in-the-new-federal-scholarship-tax-credit-program/",
+          "title": "DC opts into scholarship tax credit program, critics call move ‘disastrous’",
+          "publisher": "WTOP News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr6VzzYrIR9TkZjsYPwaYDLy-CkpMTGDPtRzf72pUD1R-ooYSeVtppsUCKxCo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRDcJhmelOPKAwS8jVdXvnVAzutshp5aittOizMfAA2KRoszyz8vdrFTFxrNg"
         },
         {
-          "url": "https://www.azcentral.com/story/news/politics/arizona/2026/12/05/turning-point-usa-phoenix-headquarters-expansion/93103085007/",
-          "title": "Turning Point USA plans Phoenix expansion",
-          "publisher": "azcentral.com and The Arizona Republic",
+          "url": "https://www.fastcompany.com/91652304/the-irs-just-announced-new-details-about-a-3400-tax-break-coming-in-2027",
+          "title": "The IRS just announced new details about a $3,400 tax break coming in 2027",
+          "publisher": "Fast Company",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTetTMaGyM2TC_oKjxs_PQnH5lURXuhrXFrnyt8FwP15i1RShF0I7fUqngxfJg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgi1VIegqfVpuNlAaIqh0qgQfl5TQojIRoqyGxIojjH3plmCaGO6t4brYy8s"
+        }
+      ]
+    },
+    {
+      "query": "chuck schumer",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T10:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+        "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
+        "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjV9sCJoyY9Wp7VNANO3vs01h0CifR1NiuG4v9AOqKl1kShkgMpkbgaCbokqg",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+          "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjV9sCJoyY9Wp7VNANO3vs01h0CifR1NiuG4v9AOqKl1kShkgMpkbgaCbokqg"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
+          "title": "Chuck Schumer says he will not seek re-election in 2028",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ773f1EUsrVlNiH4mO0Grrh5mJRl3n47AKFaknbg5flBOiQ47cv1wu5_PaK_I"
+        },
+        {
+          "url": "https://apnews.com/article/schumer-retires-senate-4c278b5c35b94bc4aa6da82a6e9b6201",
+          "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9l_Ew7iYld1NRAPDNd280N4fdHI03UJiSiEzCCRYig3tHHv2-WGvgo0rdQbk"
+        }
+      ]
+    },
+    {
+      "query": "rally",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T10:50:00Z",
+      "related_news_urls": [
+        "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+        "https://www.nytimes.com/video/nyregion/100000011328255/subway-attack-death-rally.html",
+        "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRZU-nKmXsMPYdqLqgxbe4vgx-4U_eJx_QWx6V7AngRjeaazXjtxLFnA-8J04",
+      "image_credit": "ABC7 New York",
+      "news": [
+        {
+          "url": "https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/",
+          "title": "Brooklyn chef Jacky Jie Cai Liang dies after vicious subway attack, DA's office says",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRZU-nKmXsMPYdqLqgxbe4vgx-4U_eJx_QWx6V7AngRjeaazXjtxLFnA-8J04"
+        },
+        {
+          "url": "https://www.nytimes.com/video/nyregion/100000011328255/subway-attack-death-rally.html",
+          "title": "Video: Large Crowd Marches Across Brooklyn Bridge to Honor Subway Attack Victim",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIG-yfdgwECSfh_OV1DaSbSWuclb-JUXERN_xEglPTYEEqotnfkklKMDM0lB4"
+        },
+        {
+          "url": "https://www.foxnews.com/us/lost-star-daniel-dae-kim-rips-mamdani-brutal-subway-beating-turned-deadly",
+          "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNVz6CaBkAEoBD_jbZtKhOQHs2fIgYC9tqoSdM11dRd4jD88N2CqJWHQad1Ns"
+        }
+      ]
+    },
+    {
+      "query": "austin weather",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T10:50:00Z",
+      "related_news_urls": [
+        "https://www.fox7austin.com/weather/austin-weather-some-storms-possible-saturday-before-much-colder-weather-arrives",
+        "https://www.kxan.com/weather/forecast/warm-humid-with-showers-ahead-of-tonights-storms/",
+        "https://www.mysanantonio.com/news/weather/article/cold-front-freeze-texas-22560559.php"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRahbDHTRiQ9F2dkQjXFMazQPr_UZlc6cJY0Wai3U4vqYI6oj7fB8xphaqulvs",
+      "image_credit": "FOX 7 Austin",
+      "news": [
+        {
+          "url": "https://www.fox7austin.com/weather/austin-weather-some-storms-possible-saturday-before-much-colder-weather-arrives",
+          "title": "Austin weather: Some storms possible Saturday before much colder weather arrives",
+          "publisher": "FOX 7 Austin",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRahbDHTRiQ9F2dkQjXFMazQPr_UZlc6cJY0Wai3U4vqYI6oj7fB8xphaqulvs"
+        },
+        {
+          "url": "https://www.kxan.com/weather/forecast/warm-humid-with-showers-ahead-of-tonights-storms/",
+          "title": "Showers overnight as a front arrives at sunrise",
+          "publisher": "KXAN Austin",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTA6Y3pAIua3nk2vZWOqesDRAj5wVBTuKqSlMNXRlXcg3MG-Wk3X2KKG3PSEGI"
+        },
+        {
+          "url": "https://www.mysanantonio.com/news/weather/article/cold-front-freeze-texas-22560559.php",
+          "title": "Cold front could bring near-freezing temps to Texas. Here's when",
+          "publisher": "MySA",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS1LiwIn8sOWl_r8hBNdxZLwOmXwPlSbgv2cp9oM0ZOiK7mccZ_1mt9oIv5TM"
+        }
+      ]
+    },
+    {
+      "query": "sc lottery",
+      "approx_searches": "100+",
+      "published_at": "2026-12-06T10:40:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/news/articles/south-carolina-lottery-mega-millions-043011602.html",
+        "https://suaragarut.id/en/south-carolina-lottery-december-four-results",
+        "https://cwibc.co.id/en/south-carolina-december-four-results"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQY0-2c27VCO-hKsOLpAo0af8CNm-bjLhIjalJn8NXY23Z7Rki4Cd0Nscd4dsA",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/news/articles/south-carolina-lottery-mega-millions-043011602.html",
+          "title": "South Carolina Lottery Mega Millions, Pick 3 results for Dec. 4, 2026",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQY0-2c27VCO-hKsOLpAo0af8CNm-bjLhIjalJn8NXY23Z7Rki4Cd0Nscd4dsA"
+        },
+        {
+          "url": "https://suaragarut.id/en/south-carolina-lottery-december-four-results",
+          "title": "South Carolina Lottery Releases December 4 Drawing Results",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR-1I-gj6ARPgfIkBqCTq5hkNgpeL3u81pSECxYvtvKCrnP7fRVb1_Smnkjpg"
+        },
+        {
+          "url": "https://cwibc.co.id/en/south-carolina-december-four-results",
+          "title": "South Carolina Reports December 4 Draw Results",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR-1I-gj6ARPgfIkBqCTq5hkNgpeL3u81pSECxYvtvKCrnP7fRVb1_Smnkjpg"
+        }
+      ]
+    },
+    {
+      "query": "cold opening snl tonight",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T10:00:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/",
+        "https://variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991/",
+        "https://www.thedailybeast.com/obsessed/colin-jost-draws-groans-with-shocking-jokee"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkUkSjqjUX-avcvwkItIZFoHfB2p2gAr--r1BP6vo_s4quX8GO1zz5uj3f_cI",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/saturday-night-live-open-jensen-huang-senate-hearing-1237241804/",
+          "title": "'Saturday Night Live' Skewer Jensen Huang Senate Hearing",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkUkSjqjUX-avcvwkItIZFoHfB2p2gAr--r1BP6vo_s4quX8GO1zz5uj3f_cI"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991/",
+          "title": "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCtAbi7Kdeq0EzqRP7Fqa-L29eafn8Qf6BCwHd24fFwR54kmNhTq3v2NHncw4"
+        },
+        {
+          "url": "https://www.thedailybeast.com/obsessed/colin-jost-draws-groans-with-shocking-jokee",
+          "title": "Colin Jost Draws Groans With Shocking Sex Joke",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNpwtRLLM2xmVAq5-p0MoQm3OFLoCXWREIurtADPeTSAeyZW8Rx-2CjhQJDek"
         }
       ]
     }
