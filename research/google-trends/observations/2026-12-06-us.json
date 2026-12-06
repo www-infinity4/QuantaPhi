@@ -3,203 +3,180 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-06T22:01:20.268515Z",
+  "checked_at": "2026-12-06T22:31:04.367702Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "nfc east",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T21:40:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/where-cowboys-stand-nfc-east-211354098.html",
-        "https://www.dallascowboys.com/news/spagnola-no-other-choice-but-to-run-the-table",
-        "https://www.cbssports.com/prediction/news/where-cowboys-playoff-chances-stand-entering-nfl-week-13-kalshi/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPk9WfvxEq6XHbu-qQV4d4SXR7d9ebiLz-buMJamjg65lDS6rbyuLWlc0dnaM",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/where-cowboys-stand-nfc-east-211354098.html",
-          "title": "Where the Cowboys stand in the NFC East and playoff picture right now",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPk9WfvxEq6XHbu-qQV4d4SXR7d9ebiLz-buMJamjg65lDS6rbyuLWlc0dnaM"
-        },
-        {
-          "url": "https://www.dallascowboys.com/news/spagnola-no-other-choice-but-to-run-the-table",
-          "title": "Spagnola: No other choice but to run the table",
-          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTX6ZgYPIYF9oCrCXWdXjJnkC5jkv6kQLFbt0hBA2mgiCM5DEAiZt8DFhDZhQk"
-        },
-        {
-          "url": "https://www.cbssports.com/prediction/news/where-cowboys-playoff-chances-stand-entering-nfl-week-13-kalshi/",
-          "title": "Where Cowboys playoff chances stand entering NFL Week 13, according to Kalshi",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrbuBJsvzeOPpiZiq5q4MxHXRHEFddsG8D9_D640oO-77kE9MsgtHqd7tPrWA"
-        }
-      ]
-    },
-    {
-      "query": "super bowl 2027",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-06T21:40:00Z",
-      "related_news_urls": [
-        "https://www.latimes.com/sports/story/2026-12-04/super-bowl-in-l-a-everything-you-need-to-know-about-nfls-plans",
-        "https://www.nfl.com/news/nfl-unveils-official-lineup-of-super-bowl-lxi-events-across-los-angeles",
-        "https://espnpressroom.com/press-release/espn-beach-brings-together-espn-abc-and-disney-for-an-unprecedented-super-bowl-week-destination/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoDmTOEsdHlaWQ8pAD3_5ZkfTI22_0ArrQSwFfxGhiYYZoA6Sz2QwDGECp6ps",
-      "image_credit": "Los Angeles Times",
-      "news": [
-        {
-          "url": "https://www.latimes.com/sports/story/2026-12-04/super-bowl-in-l-a-everything-you-need-to-know-about-nfls-plans",
-          "title": "NFL reveals its L.A. Super Bowl plans: Here’s everything you need to know",
-          "publisher": "Los Angeles Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoDmTOEsdHlaWQ8pAD3_5ZkfTI22_0ArrQSwFfxGhiYYZoA6Sz2QwDGECp6ps"
-        },
-        {
-          "url": "https://www.nfl.com/news/nfl-unveils-official-lineup-of-super-bowl-lxi-events-across-los-angeles",
-          "title": "NFL unveils official lineup of Super Bowl LXI events across Los Angeles",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvEKn70M4q3eeIuX41hQYKk6Z5mpBN_5y_OyZap9zEkx4ZPZ4QNN7WSg0gMM8"
-        },
-        {
-          "url": "https://espnpressroom.com/press-release/espn-beach-brings-together-espn-abc-and-disney-for-an-unprecedented-super-bowl-week-destination/",
-          "title": "ESPN Beach brings together ESPN, ABC and Disney for an unprecedented Super Bowl week destination",
-          "publisher": "ESPN Press Room",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4MPsoEcoUnoOjAgqsM9Cy60UYn_1XWJaJn9R0c6Vd6Tn1DuzzHpEYgQekY8c"
-        }
-      ]
-    },
-    {
-      "query": "ollie gordon",
+      "query": "the motley fool",
       "approx_searches": "500+",
-      "published_at": "2026-12-06T21:40:00Z",
+      "published_at": "2026-12-06T22:10:00Z",
       "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-03/ollie-gordon-ankle-practices-in-full-on-thursday",
-        "https://clutchpoints.com/nfl/nfl-stories/dolphins-news-ollie-gordon-ii-injury-upgrade-broncos-game",
-        "https://www.fantasypros.com/nfl/news/623353/ollie-gordon-ii-knee-questionable-to-return-sunday.php"
+        "https://finance.yahoo.com/markets/stocks/articles/prediction-2-stocks-worth-more-140502196.html",
+        "https://banyanhill.com/the-91-trillion-clue-to-finding-the-next-nvidia/",
+        "https://pluang.com/en/news-feed/apple-tesla-diprediksi-lampaui-nvidia-pada-2036"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuetS6HetOtmlAtFcwW2jVF6ObiOH-P27rMVvkzSEFe_QyvdjNkYhz0-11SLI",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-03/ollie-gordon-ankle-practices-in-full-on-thursday",
-          "title": "Ollie Gordon (ankle) practices in full on Thursday",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuetS6HetOtmlAtFcwW2jVF6ObiOH-P27rMVvkzSEFe_QyvdjNkYhz0-11SLI"
-        },
-        {
-          "url": "https://clutchpoints.com/nfl/nfl-stories/dolphins-news-ollie-gordon-ii-injury-upgrade-broncos-game",
-          "title": "Dolphins’ Ollie Gordon II gets notable injury upgrade for Broncos game",
-          "publisher": "ClutchPoints",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJ1ShvPb09RLgEt5bX0LIaa4rAupjjYIIm7GYWUKdS0dun2qe4TGicJPX9jdY"
-        },
-        {
-          "url": "https://www.fantasypros.com/nfl/news/623353/ollie-gordon-ii-knee-questionable-to-return-sunday.php",
-          "title": "Ollie Gordon II (knee) questionable to return Sunday",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS88eE-dlvbS6MrY7thLhtcyPq7biVnX8wSX7m7i4gG-GvwGSdtFc6mdBEdwkc"
-        }
-      ]
-    },
-    {
-      "query": "khalil shakir",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T21:40:00Z",
-      "related_news_urls": [
-        "https://www.si.com/nfl/bills/onsi/fantasy-football-start-or-sit-week-13-dalton-kincaid-dj-moore-khalil-shakir",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/kincaid-thumb-ankle-limited-in-wed-practice",
-        "https://www.fantasypros.com/nfl/notes/511248/dalton-kincaid-2026-week-13-outlook.php"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRinqf7lf4YkilNN-oYGSgAOL3HVw4M8rdXgvINGhRkpQ8m7D4d2abHMC160U0",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/nfl/bills/onsi/fantasy-football-start-or-sit-week-13-dalton-kincaid-dj-moore-khalil-shakir",
-          "title": "Fantasy Football Start or Sit Week 13: Dalton Kincaid, DJ Moore, Khalil Shakir",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRinqf7lf4YkilNN-oYGSgAOL3HVw4M8rdXgvINGhRkpQ8m7D4d2abHMC160U0"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-02/kincaid-thumb-ankle-limited-in-wed-practice",
-          "title": "Kincaid (thumb/ankle) limited in Wed. practice",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtcqg7fxjJ5N0JWwM4gL6AWFWTyMsse2b5kxcSfLrUkZ3U7niqWAwTVR_1lB8"
-        },
-        {
-          "url": "https://www.fantasypros.com/nfl/notes/511248/dalton-kincaid-2026-week-13-outlook.php",
-          "title": "Dalton Kincaid Week 13 Outlook - Bills at Patriots",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyNCKa5T0mYJti-i5FH4sIHCmnKnj_JWTkCvckaRjjQYRzn4dW-W28zyytLUs"
-        }
-      ]
-    },
-    {
-      "query": "s&p 500 weekly drop history",
-      "approx_searches": "500+",
-      "published_at": "2026-12-06T21:40:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/stock-market-dropped-correction-territory-102702889.html",
-        "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-        "https://www.reuters.com/legal/transactional/ai-trades-wild-november-ride-batters-nasdaq-2026-11-30/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYFwSfnXDvNtOdiWQQ8mBtnlShvmGi0gVCIPEEOd1jCMqReyZCYEc7xWXTOFE",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiZmCexd6w7A7Y7aicPQXPiti2R0S7Rs1p445a1H2Bq6G2EU79kSrIf4WNHsQ",
       "image_credit": "Yahoo Finance",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-dropped-correction-territory-102702889.html",
-          "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-2-stocks-worth-more-140502196.html",
+          "title": "Prediction: 2 Stocks That Will Be Worth More Than Nvidia 10 Years From Now",
           "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYFwSfnXDvNtOdiWQQ8mBtnlShvmGi0gVCIPEEOd1jCMqReyZCYEc7xWXTOFE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiZmCexd6w7A7Y7aicPQXPiti2R0S7Rs1p445a1H2Bq6G2EU79kSrIf4WNHsQ"
         },
         {
-          "url": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-          "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
-          "publisher": "The New York Times",
+          "url": "https://banyanhill.com/the-91-trillion-clue-to-finding-the-next-nvidia/",
+          "title": "The $91 Trillion Clue to Finding the Next Nvidia",
+          "publisher": "Banyan Hill Publishing",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRu-66iTonv3rU-JBLdiWjFyqvO_wWO0NOftoiJuMQNIE5eCRG9mCxZTxF_-X4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgrbGKPPCHWKpn8-bLAmMuZk0aeRDpGuIg5_SI9fObA5p4Bcpa_kXRWV5jSco"
         },
         {
-          "url": "https://www.reuters.com/legal/transactional/ai-trades-wild-november-ride-batters-nasdaq-2026-11-30/",
-          "title": "AI trade's wild November ride batters Nasdaq",
-          "publisher": "Reuters",
+          "url": "https://pluang.com/en/news-feed/apple-tesla-diprediksi-lampaui-nvidia-pada-2036",
+          "title": "The author says Apple and SpaceX could be worth more than Nvidia by 2036, citing their AI growth prospects.",
+          "publisher": "Pluang",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfl_famHdV-4n8x3N7qjHkkLnaSu_gPMCmwaANkoMn0wiynZCn-KXp4NVamuQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQB9Cs_GBEWlEx7ajuf-83v9uuhMMEcW0STDBfIxTvExjKixEhN0MWwSUSV8XE"
         }
       ]
     },
     {
-      "query": "mizzou basketball",
+      "query": "jacob rodriguez",
       "approx_searches": "500+",
-      "published_at": "2026-12-06T21:40:00Z",
+      "published_at": "2026-12-06T22:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/missouri/article/mizzou-kansas-basketball-tiger-tip-off-preview-border-war-293965147/",
-        "https://www.kansascity.com/sports/college/big-12/university-of-kansas/article318415456.html",
-        "https://sports.yahoo.com/mens-college-basketball/articles/live-thread-mizzou-men-basketball-210000960.html"
+        "https://phinphanatic.com/jacob-rodriguez-s-emergence-could-complicate-jordyn-brooks-future-with-dolphins-01m91d0fr0wy",
+        "https://www.espn.com/video/clip/_/id/50645206/jacob-rodriguez-reaches-100-tackles-historic-rookie-season",
+        "https://www.miamiherald.com/sports/nfl/miami-dolphins/article318363621.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_cfrd0N25Yf6PCqkKt24IEmKqLXQ2SLvyIjrd8yKzK5IWJktX9yn52xX_S7M",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsvUrZZQ08ZNkd5k_rExcTWnxWmkKOI-3LU-U3cgI8z1u8sz_ApOAerb5_O-o",
+      "image_credit": "Phin Phanatic",
       "news": [
         {
-          "url": "https://247sports.com/college/missouri/article/mizzou-kansas-basketball-tiger-tip-off-preview-border-war-293965147/",
-          "title": "Tiger Tip-Off Preview: Border War",
-          "publisher": "247Sports",
+          "url": "https://phinphanatic.com/jacob-rodriguez-s-emergence-could-complicate-jordyn-brooks-future-with-dolphins-01m91d0fr0wy",
+          "title": "Jacob Rodriguez's emergence could complicate Jordyn Brooks' future with Dolphins",
+          "publisher": "Phin Phanatic",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_cfrd0N25Yf6PCqkKt24IEmKqLXQ2SLvyIjrd8yKzK5IWJktX9yn52xX_S7M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsvUrZZQ08ZNkd5k_rExcTWnxWmkKOI-3LU-U3cgI8z1u8sz_ApOAerb5_O-o"
         },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50645206/jacob-rodriguez-reaches-100-tackles-historic-rookie-season",
+          "title": "Jacob Rodriguez reaches 100 tackles in historic rookie season",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvp2Q8xrNfxWZbZzsi_vr7QB2XeuMJHMHdzmlfk0eTCWxjTsg1KBsub-PnlZM"
+        },
+        {
+          "url": "https://www.miamiherald.com/sports/nfl/miami-dolphins/article318363621.html",
+          "title": "The Dolphins’ Rookie Report: Which rookies shined against the Jets?",
+          "publisher": "Miami Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAbx0HiE0amlQk0YSriGcMB6XLrgxTEHvJyKmg1Zy4J-sD_7wJdoqRPhCvyDM"
+        }
+      ]
+    },
+    {
+      "query": "eli stowers",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T22:10:00Z",
+      "related_news_urls": [
+        "https://www.nj.com/eagles/2026/12/eagles-rookie-feeling-confident-more-free-after-being-shell-of-himself-to-start-year.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAc68ZiCQGSYbVgnb-y3E6SIYNrBN7yS9F6oPr4jaix7CqoTLu6Ers_E40FuQ",
+      "image_credit": "NJ.com",
+      "news": [
+        {
+          "url": "https://www.nj.com/eagles/2026/12/eagles-rookie-feeling-confident-more-free-after-being-shell-of-himself-to-start-year.html",
+          "title": "Eagles rookie gaining confidence, playing ‘more free’ after feeling like a ‘shell of [himself]’",
+          "publisher": "NJ.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAc68ZiCQGSYbVgnb-y3E6SIYNrBN7yS9F6oPr4jaix7CqoTLu6Ers_E40FuQ"
+        }
+      ]
+    },
+    {
+      "query": "wizards vs knicks",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-06T22:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/preview/_/gameId/401937099",
+        "https://sports.yahoo.com/nba/articles/washington-wizards-rule-deandre-ayton-202233989.html",
+        "https://www.si.com/nba/wizards/onsi/five-numbers-for-wizards-fans-to-bear-in-mind-with-impending-knicks-nearing-01m93khqw8vx"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6v1XhfuCrJoiy8M0tyTfrW4pvh6jvDVDbe30OyHpD9zTZXHjDEt6WMimmLZc",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/preview/_/gameId/401937099",
+          "title": "Wizards vs. Knicks (Dec 6, 2026) Pregame",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6v1XhfuCrJoiy8M0tyTfrW4pvh6jvDVDbe30OyHpD9zTZXHjDEt6WMimmLZc"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/washington-wizards-rule-deandre-ayton-202233989.html",
+          "title": "Washington Wizards Rule Out Deandre Ayton vs. New York Knicks",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvfOEB-rH8iUC8PMcwV9ivPOHxgtjcPtQqlpWgDODeP92upZj0q8Q2ftvamS4"
+        },
+        {
+          "url": "https://www.si.com/nba/wizards/onsi/five-numbers-for-wizards-fans-to-bear-in-mind-with-impending-knicks-nearing-01m93khqw8vx",
+          "title": "Five Numbers for Wizards Fans to Bear in Mind with Impending Knicks Nearing",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6a7haJdPhnTtAY6HTP4DhPIvvEpu_xL8iuk5ZJ9DrhuJ_TJPpD0aXMwlXzis"
+        }
+      ]
+    },
+    {
+      "query": "magic vs cavaliers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T22:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/preview/_/gameId/401937098",
+        "https://www.nba.com/cavaliers/photos/photogallery-orlcle-261206",
+        "https://www.fearthesword.com/cavs-injury-report/55161/cavs-vs-magic-preview-how-to-watch-odds-and-injury-report"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeGL72kxSeiaC-VoispdSqjewsRZr62JpnwSvugj9AAuAY3pTqaKz-sqUzKnk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/preview/_/gameId/401937098",
+          "title": "Magic vs. Cavaliers (Dec 6, 2026) Pregame",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeGL72kxSeiaC-VoispdSqjewsRZr62JpnwSvugj9AAuAY3pTqaKz-sqUzKnk"
+        },
+        {
+          "url": "https://www.nba.com/cavaliers/photos/photogallery-orlcle-261206",
+          "title": "Cavs vs Magic Through the Lens",
+          "publisher": "NBA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuGo9k2o13pbdu5MekWRYS9bkpqgEtYfKRCzknNhya2pK5NBNTyz-X9oEPbX8"
+        },
+        {
+          "url": "https://www.fearthesword.com/cavs-injury-report/55161/cavs-vs-magic-preview-how-to-watch-odds-and-injury-report",
+          "title": "Cavs vs. Magic: Preview, how to watch, odds, and injury report",
+          "publisher": "Fear The Sword",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFUdD5dMAofu-w2R14Qbr1Gy6PGql2JjPVbPB1PADPgmlaIS4da2fqueRstU0"
+        }
+      ]
+    },
+    {
+      "query": "kansas vs missouri",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T22:00:00Z",
+      "related_news_urls": [
+        "https://www.kansascity.com/sports/college/big-12/university-of-kansas/article318415456.html",
+        "https://247sports.com/college/missouri/article/mizzou-kansas-basketball-tiger-tip-off-preview-border-war-293965147/",
+        "https://www2.kusports.com/sports/college/basketball-men/2026/dec/04/preview-ku-mizzou-to-meet-in-last-border-war-in-current-series/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwQLoujrlB0yBHDDhTRaRicc93kjMfog8zjNA8634ZdUcekWrDkXIiLmC-I1g",
+      "image_credit": "Kansas City Star",
+      "news": [
         {
           "url": "https://www.kansascity.com/sports/college/big-12/university-of-kansas/article318415456.html",
           "title": "Border War basketball, KU vs. MU: Probable starters, tipoff, TV, notes",
@@ -208,135 +185,158 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwQLoujrlB0yBHDDhTRaRicc93kjMfog8zjNA8634ZdUcekWrDkXIiLmC-I1g"
         },
         {
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/live-thread-mizzou-men-basketball-210000960.html",
-          "title": "Live Thread: Mizzou men’s basketball battles Kansas in KC",
-          "publisher": "Yahoo Sports",
+          "url": "https://247sports.com/college/missouri/article/mizzou-kansas-basketball-tiger-tip-off-preview-border-war-293965147/",
+          "title": "Tiger Tip-Off Preview: Border War",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2EHzUxMPecmbbiaYO1GaJVsyvoqF0kNSiuZWdDoZn8kDnOEXfM1MYnQH3fFE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_cfrd0N25Yf6PCqkKt24IEmKqLXQ2SLvyIjrd8yKzK5IWJktX9yn52xX_S7M"
+        },
+        {
+          "url": "https://www2.kusports.com/sports/college/basketball-men/2026/dec/04/preview-ku-mizzou-to-meet-in-last-border-war-in-current-series/",
+          "title": "Preview: KU, Mizzou to meet in last Border War in current series",
+          "publisher": "KU Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOqtBSaKWEm_cCTnCrdPfFvNjYHt12IJ4yfRo1E59V-0B7Mj9hRlsoUYrVk_M"
         }
       ]
     },
     {
-      "query": "kevin harlan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T21:40:00Z",
+      "query": "hunter henry",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T22:00:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/kind-floating-kevin-harlan-made-233200112.html"
+        "https://www.bostonsportsjournal.com/2026/12/04/giardi-nfl-notebook-in-stevenson-the-patriots-trust-plus-qbs-under-pressure",
+        "https://www.bostonglobe.com/2026/12/03/sports/rhamondre-stevenson-patriots-bills/",
+        "https://www.nytimes.com/athletic/7823875/2026/11/30/fantasy-football-week-12-trade-stream/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXu71d7u9yvNz9XthoznLCKZdqlT6IWOETx8_50sd8xbZoe5MHz4jNJU0GjSw",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEaVBSiTizcJdQjdtpGG0FuohjRK5PlLXSbT5Tx6a48GXObaOjshTxA3dQBkc",
+      "image_credit": "Boston Sports Journal",
       "news": [
         {
-          "url": "https://sports.yahoo.com/nba/articles/kind-floating-kevin-harlan-made-233200112.html",
-          "title": "\"It was kind of like he was floating\" – Kevin Harlan on what made Michael Jordan so different",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.bostonsportsjournal.com/2026/12/04/giardi-nfl-notebook-in-stevenson-the-patriots-trust-plus-qbs-under-pressure",
+          "title": "Giardi: NFL Notebook - In Stevenson, the Patriots trust; plus, QBs under pressure",
+          "publisher": "Boston Sports Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXu71d7u9yvNz9XthoznLCKZdqlT6IWOETx8_50sd8xbZoe5MHz4jNJU0GjSw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEaVBSiTizcJdQjdtpGG0FuohjRK5PlLXSbT5Tx6a48GXObaOjshTxA3dQBkc"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/03/sports/rhamondre-stevenson-patriots-bills/",
+          "title": "Rhamondre Stevenson might be the MVP of this Patriots roster, and they’ll need him Sunday vs. the Bills",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4_k1c5-iMX6L3FdLzs2vBlsj-yWxWCe4qMgDjyZGTKSo3LLZ7KM8D72rtLCI"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7823875/2026/11/30/fantasy-football-week-12-trade-stream/",
+          "title": "A running back to sell, quarterback to stream and breakout receiver in fantasy football - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_RVJ-k2kZXwtJjWfMB-plMh5zkiDCBS6ad_LptD7zVTs18nLgWqUhu3Ta_7Y"
         }
       ]
     },
     {
-      "query": "pittsburgh steelers schedule",
-      "approx_searches": "200+",
-      "published_at": "2026-12-06T21:40:00Z",
+      "query": "bill self",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T22:00:00Z",
       "related_news_urls": [
-        "https://www.steelers.com/news/steelers-make-roster-moves-ahead-of-texans-game",
-        "https://triblive.com/sports/steelers-activate-rookie-guard-gennings-dunker-from-injured-reserve/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-activate-og-gennings-dunker-off-ir"
+        "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri",
+        "https://www2.ljworld.com/sports/ku-mens-basketball/2026/dec/05/self-to-miss-missouri-game-after-heart-procedure/",
+        "https://www.al.com/sports/2026/12/hall-of-fame-coach-to-miss-rivalry-game-on-sunday.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW08J6ld-A2Rly77kpiv0aVPHH4dTLq6XZ42gzLicDqsMbErBQ7y8VMlIYqyY",
-      "image_credit": "Steelers.com",
-      "news": [
-        {
-          "url": "https://www.steelers.com/news/steelers-make-roster-moves-ahead-of-texans-game",
-          "title": "Steelers make roster moves ahead of Texans game",
-          "publisher": "Steelers.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW08J6ld-A2Rly77kpiv0aVPHH4dTLq6XZ42gzLicDqsMbErBQ7y8VMlIYqyY"
-        },
-        {
-          "url": "https://triblive.com/sports/steelers-activate-rookie-guard-gennings-dunker-from-injured-reserve/",
-          "title": "Steelers activate rookie guard Gennings Dunker from injured reserve",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbLggipdXaZHv2K0e4OZGAHMDm2O0el-jG94InxxRs4OUabQWJfHHv89Ifh0M"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-activate-og-gennings-dunker-off-ir",
-          "title": "Steelers activate OG Gennings Dunker off IR",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIlNVpz4OW3BqXhqpn3yzlEZGqxJxqZ747jE7zKidTgVSrSlQTOkyZjeAFX04"
-        }
-      ]
-    },
-    {
-      "query": "bears nfl standings",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-06T21:30:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/nfl-week-13-inactives-players-ruled-out-sunday-2026-season",
-        "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-        "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-malik-nabers-heel-brock-purdy-ankle-questionable-justin-herbert-concussion-clears-protocol-174242783.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc261jIS5978dpG4g6i6O9FXNT44geQm62i5q-_uNmPS9NFgcq2EhByHjmaM0",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/nfl-week-13-inactives-players-ruled-out-sunday-2026-season",
-          "title": "NFL Week 13 inactives: Players ruled out for Sunday's 12 games",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc261jIS5978dpG4g6i6O9FXNT44geQm62i5q-_uNmPS9NFgcq2EhByHjmaM0"
-        },
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-          "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcvIqAxX3K_rbg2H_PRm2huTqfx0IAlNYQyUHBiNrUHOnaYTxYiiSPp7skkiw"
-        },
-        {
-          "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-malik-nabers-heel-brock-purdy-ankle-questionable-justin-herbert-concussion-clears-protocol-174242783.html",
-          "title": "NFL injury tracker Week 13: Latest news, fantasy implications as Cam Skattebo ruled out; Malik Nabers (heel), Brock Purdy (ankle) questionable; Justin Herbert (concussion) clears p",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsgGL5JlyFXa-1u5JfovlCULT8l0Ji9tdzCCW24EU_RHx7KV8oht5UHM8s4ec"
-        }
-      ]
-    },
-    {
-      "query": "eli raridon",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-06T21:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging",
-        "https://dynastyleaguefootball.com/2026/12/05/dynasty-rookie-report-card-eli-raridon-and-sam-roush/",
-        "https://nesn.com/new-england-patriots/news/patriots-rookies-made-their-presence-felt-chargers-win/dee757fced312bb4313a2912"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIX9MM8rheNgEBqRYNGV0Q2vc1sqp3cZwCUJWh_W_IEqG0LFhkVlis8hrNd0Q",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5UOj_yYxkC5Yd1LhK3UqhTgIooWjjGZMLDCBIaFRoMSu-6Gy80e2v3xMKdI4",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50687893/patriots-notebook-eli-raridon-rookie-emerging",
-          "title": "Weekly Patriots notes: Rookie tight end Eli Raridon emerging as solid contributor",
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50696640/kansas-coach-bill-self-miss-sunday-game-vs-missouri",
+          "title": "Kansas coach Bill Self has heart procedure, will miss Sunday's game vs. Missouri",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIX9MM8rheNgEBqRYNGV0Q2vc1sqp3cZwCUJWh_W_IEqG0LFhkVlis8hrNd0Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5UOj_yYxkC5Yd1LhK3UqhTgIooWjjGZMLDCBIaFRoMSu-6Gy80e2v3xMKdI4"
         },
         {
-          "url": "https://dynastyleaguefootball.com/2026/12/05/dynasty-rookie-report-card-eli-raridon-and-sam-roush/",
-          "title": "Dynasty Rookie Report Card: Eli Raridon and Sam Roush",
-          "publisher": "Dynasty League Football",
+          "url": "https://www2.ljworld.com/sports/ku-mens-basketball/2026/dec/05/self-to-miss-missouri-game-after-heart-procedure/",
+          "title": "Self to miss Missouri game after heart procedure; looks forward to coaching later in the week",
+          "publisher": "Lawrence Journal-World",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmxHAZvsm_8FNSyjYnfIjl0QTZZOvsVb7_Ah6F7X7EDdefFpWY-4duJbOU9f0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSleThExuVQtnVkBjR7Xn27gxP2arbq-pohXMPcTfJrIWI5MWO_MK9nOc4kvU8"
         },
         {
-          "url": "https://nesn.com/new-england-patriots/news/patriots-rookies-made-their-presence-felt-chargers-win/dee757fced312bb4313a2912",
-          "title": "Patriots Rookies Made Their Presence Felt in Chargers Win",
-          "publisher": "NESN",
+          "url": "https://www.al.com/sports/2026/12/hall-of-fame-coach-to-miss-rivalry-game-on-sunday.html",
+          "title": "KU head coach Bill Self to miss Sunday's game with a medical issue",
+          "publisher": "AL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGcHcF70ancS8IubPWIPh6HMQlVonvBeRAZddxnKf-qnz4JrM08tz3bl5jIzU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTP_XYpTHvejL7AZpxHC6k70aLbEQqHC0ywJacQyVwokWXhutdhftVLaaUazhs"
+        }
+      ]
+    },
+    {
+      "query": "mike vrabel",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T22:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/unserious-bills-30-nfl-fans-130912006.html",
+        "https://www.si.com/onsi/athlete-lifestyle/news/mike-vrabel-photo-at-boston-bar-before-patriots-bills-game",
+        "https://www.mensjournal.com/news/mike-vrabel-called-out-after-bar-photo-surfaces-before-patriots-bills-game"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOKn8sVGpzKIqkkzJAl_ebmBFjvyY2GhShcsn5UVruyYi-ERh4THP1XntSN30",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/unserious-bills-30-nfl-fans-130912006.html",
+          "title": "“He’s So Unserious,” “Bills by 30”: NFL Fans React to Spotting Mike Vrabel at Boston Bar Ahead of Patriots’ Week 13 Divisional Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOKn8sVGpzKIqkkzJAl_ebmBFjvyY2GhShcsn5UVruyYi-ERh4THP1XntSN30"
+        },
+        {
+          "url": "https://www.si.com/onsi/athlete-lifestyle/news/mike-vrabel-photo-at-boston-bar-before-patriots-bills-game",
+          "title": "The Truth Behind Mike Vrabel Photo at Boston Bar Days Before Patriots-Bills Game",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLeJzghUms5h-k6ugx4tyrjlh5CVSqEqiFKv5kZZrUsJjGjKKYDbAAMXPffi4"
+        },
+        {
+          "url": "https://www.mensjournal.com/news/mike-vrabel-called-out-after-bar-photo-surfaces-before-patriots-bills-game",
+          "title": "Mike Vrabel Called Out After Bar Photo Surfaces Before Patriots-Bills Game",
+          "publisher": "Men's Journal",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiNBOrL8lYWreaiIDC8m31FjqKZXVy3aI10zmwCcVw26LCVVhLi9Zd1FTzTqg"
+        }
+      ]
+    },
+    {
+      "query": "tornado watch atlanta",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T22:00:00Z",
+      "related_news_urls": [
+        "https://www.fox5atlanta.com/news/timeline-heres-when-sunday-storms-intensify-flood-risk",
+        "https://www.11alive.com/article/weather/weather-impact/weather-impact-alert-atlanta-north-georgia-sunday-december-6-storms/85-ee99342b-d28d-461e-aaa1-cb4e3a3d48a9",
+        "https://www.ajc.com/news/2026/12/traffic-marta-weather-busy-atlanta-sports-weekend/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS41K1F32XoR0fd_aZMwNOcBeInfVKU6Ythg8VaDTrke9GO4Yv1Vi0Y_YfvLzM",
+      "image_credit": "FOX 5 Atlanta",
+      "news": [
+        {
+          "url": "https://www.fox5atlanta.com/news/timeline-heres-when-sunday-storms-intensify-flood-risk",
+          "title": "Timeline: Here's when Sunday storms intensify, flood risk",
+          "publisher": "FOX 5 Atlanta",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS41K1F32XoR0fd_aZMwNOcBeInfVKU6Ythg8VaDTrke9GO4Yv1Vi0Y_YfvLzM"
+        },
+        {
+          "url": "https://www.11alive.com/article/weather/weather-impact/weather-impact-alert-atlanta-north-georgia-sunday-december-6-storms/85-ee99342b-d28d-461e-aaa1-cb4e3a3d48a9",
+          "title": "Weather Impact Alert | Tornado Watch ahead of strong storms Sunday",
+          "publisher": "11Alive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSklZoeB2r2LeIgT00GoTBIEE0KInFEClXT7O1baMuVsB7itzvxaqjeiUczOzQ"
+        },
+        {
+          "url": "https://www.ajc.com/news/2026/12/traffic-marta-weather-busy-atlanta-sports-weekend/",
+          "title": "Tornado warnings, flood watch as storms move into Georgia, metro Atlanta",
+          "publisher": "The Atlanta Journal-Constitution",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2wxOoqEWbgDWEQ-WAasPwSnM-nknOkyDF9Qzwcw_pi_QNnVU5kWHtZq5deAY"
         }
       ]
     }
