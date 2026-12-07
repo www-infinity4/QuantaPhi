@@ -3,9 +3,324 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T12:35:14.928701Z",
+  "checked_at": "2026-12-07T13:01:24.088583Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "ayesha curry",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T12:40:00Z",
+      "related_news_urls": [
+        "https://www.si.com/onsi/athlete-lifestyle/stephen-curry-entrepreneur-wife-ayesha-teases-new-beauty-collection-release-of-feature-film",
+        "https://www.yahoo.com/entertainment/celebrity/articles/stephen-currys-entrepreneur-wife-ayesha-191801489.html",
+        "https://bleacherreport.com/articles/25541817-stephen-curry-reveals-surprising-artists-topped-his-2026-spotify-wrapped"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjcXXODtRYvNknG3zk1VD5GMd4lZuGArbYiSehg_ti6QnharJs7w3z9F33kk",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/onsi/athlete-lifestyle/stephen-curry-entrepreneur-wife-ayesha-teases-new-beauty-collection-release-of-feature-film",
+          "title": "Stephen Curry's Entrepreneur Wife Ayesha Teases New Beauty Collection After Release of Feature Film",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjcXXODtRYvNknG3zk1VD5GMd4lZuGArbYiSehg_ti6QnharJs7w3z9F33kk"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/stephen-currys-entrepreneur-wife-ayesha-191801489.html",
+          "title": "Stephen Curry's Entrepreneur Wife Ayesha Teases New Beauty Collection After Release of Feature Film",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvOAqivoAWt_71KGbBAEgnJe4HzGtIjMl6EwrI4ilo46YLOq4Jg2dzSLAw50Q"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25541817-stephen-curry-reveals-surprising-artists-topped-his-2026-spotify-wrapped",
+          "title": "Stephen Curry Reveals Surprising Artists That Topped His 2026 'Spotify Wrapped'",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfNn1PW4eXghgdbH-bw8HOMiH_2B43gRih2SrCB9k3N8-HKQy2CY-7NsQy_Qk"
+        }
+      ]
+    },
+    {
+      "query": "from",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T12:40:00Z",
+      "related_news_urls": [
+        "https://www.axios.com/2026/12/07/nvidia-huang-accounting-congress",
+        "https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3",
+        "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCdFDw-9SFnj6FjXvEtM-icoXmzJWoVFFduxI8gYt-Hm9r0FuITFZWdxFTdOg",
+      "image_credit": "Axios",
+      "news": [
+        {
+          "url": "https://www.axios.com/2026/12/07/nvidia-huang-accounting-congress",
+          "title": "Nvidia to face more pressure from lawmakers, investors",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCdFDw-9SFnj6FjXvEtM-icoXmzJWoVFFduxI8gYt-Hm9r0FuITFZWdxFTdOg"
+        },
+        {
+          "url": "https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3",
+          "title": "Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZEsIlyUtvLQF2qW0C_bxJIcNAcxMnjNQ_KM2ThV-8-Eq6B-IykVBKuhKLT0k"
+        },
+        {
+          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+          "title": "Nvidia CFO says export curbs, leadership turmoil have not dented growth plans",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2uIEAKzDzGHiyDR2EscC6AgmCWOeZB0QdaJjtcEBabKVy5_caSgdeJVtSgy4"
+        }
+      ]
+    },
+    {
+      "query": "wall street federal reserve data critique",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T12:40:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
+        "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+        "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY8M7j1H--FzljV3pKXcnJ1MmdneLi9YOOPTl_5aHddI646QAw7Vms_3fPBcE",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
+          "title": "The Fed is set to raise rates this week. Its next move is less clear.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY8M7j1H--FzljV3pKXcnJ1MmdneLi9YOOPTl_5aHddI646QAw7Vms_3fPBcE"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+          "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThPVFumZhVRc2kDN3CYssBoiQAGvv4S6kmGWyr0d1HE_jDCf6xEsMuP3z6Gg0"
+        },
+        {
+          "url": "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/",
+          "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaK3Pp8cJXr41Ab1h5IeF49I0LsMJPcWW_6cXo32_q5pHzwJXjMJPPjaLMe7Y"
+        }
+      ]
+    },
+    {
+      "query": "lly stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T12:40:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/everyone-watching-eli-lilly-weight-151750279.html",
+        "https://247wallst.com/investing/2026/12/04/if-you-invest-10000-in-eli-lilly-today-heres-what-it-could-be-worth-by-2030/",
+        "https://ca.investing.com/news/stock-market-news/eli-lilly-stock-initiated-at-outperform-by-william-blair-on-obesity-alzheimers-outlook-93CH-4998717"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS30o3v_1poW5ZE2cJZNKdcD3UjeCUCOf0dwqp8SyYCSI3g4QAE0dBm-9YD5rY",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/everyone-watching-eli-lilly-weight-151750279.html",
+          "title": "Everyone Is Watching Eli Lilly’s Weight-Loss Drugs. Few Are Watching Its Dividend",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS30o3v_1poW5ZE2cJZNKdcD3UjeCUCOf0dwqp8SyYCSI3g4QAE0dBm-9YD5rY"
+        },
+        {
+          "url": "https://247wallst.com/investing/2026/12/04/if-you-invest-10000-in-eli-lilly-today-heres-what-it-could-be-worth-by-2030/",
+          "title": "If You Invest $10,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0FrxdWEIk4x_YGTJqE0lqi_vfTWWOWu7haPkYxMu5CD5iNfhM3_gs28v4Wf8"
+        },
+        {
+          "url": "https://ca.investing.com/news/stock-market-news/eli-lilly-stock-initiated-at-outperform-by-william-blair-on-obesity-alzheimers-outlook-93CH-4998717",
+          "title": "Eli Lilly stock initiated at Outperform by William Blair on obesity, Alzheimer’s outlook",
+          "publisher": "Investing.com Canada",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSQnXQJyaCuRW24vH6KSI8zzBOcz1IF-J7WGC91mHN68kaOz6H7nBS0pYS57A"
+        }
+      ]
+    },
+    {
+      "query": "josephine movie",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T12:30:00Z",
+      "related_news_urls": [
+        "https://www.sfgate.com/sf-culture/article/josephine-review-22563369.php",
+        "https://www.hollywoodreporter.com/movies/movie-features/channing-tatum-gemma-chan-josephine-feature-1236767910/",
+        "https://www.usatoday.com/story/entertainment/movies/2026/12/04/gemma-chan-interview-josephine-sexual-assault/93017593007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe3f5MQtW6Q0hGcHLwScnY3DoElXE4IAsbAUVkoExaGhbQS0meWcWy3h4VwK4",
+      "image_credit": "SFGATE",
+      "news": [
+        {
+          "url": "https://www.sfgate.com/sf-culture/article/josephine-review-22563369.php",
+          "title": "'Josephine' is a San Francisco-set 'masterpiece' that's making film critics swoon",
+          "publisher": "SFGATE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe3f5MQtW6Q0hGcHLwScnY3DoElXE4IAsbAUVkoExaGhbQS0meWcWy3h4VwK4"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/channing-tatum-gemma-chan-josephine-feature-1236767910/",
+          "title": "Channing Tatum and Gemma Chan Had Never Made a Movie Like ‘Josephine.’ They Had to Fight For It",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ3Jm-4guUGv-OgKCWOylfsT3lGKETzxD_CGucRRu36G0C9VFNgrVTuDrkTno"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/04/gemma-chan-interview-josephine-sexual-assault/93017593007/",
+          "title": "Gemma Chan reveals why her harrowing film 'Josephine' struck a nerve",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5BmLFluO1YqUaCf5R1MQlLw_x744LnKDrQrZ2wHdJvabpxXxlP29yWRZlpd4"
+        }
+      ]
+    },
+    {
+      "query": "kennedy center honors 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T12:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+        "https://www.today.com/video/2026-kennedy-center-honors-to-take-place-at-different-venue-274764357573",
+        "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQUjUSIKkYP24keB-_QG9LhIrwjEEKaUSwUY-9hHK4urtTaq9I8OXaE47sXo",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+          "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQUjUSIKkYP24keB-_QG9LhIrwjEEKaUSwUY-9hHK4urtTaq9I8OXaE47sXo"
+        },
+        {
+          "url": "https://www.today.com/video/2026-kennedy-center-honors-to-take-place-at-different-venue-274764357573",
+          "title": "2026 Kennedy Center Honors to Take Place at Different Venue",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6aXJ-rt-SKHcWBvRPhUFEuL6hrZ0_Eh68pH0GEZ4Y82qq1EEykTIXph22h24"
+        },
+        {
+          "url": "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/",
+          "title": "Trump shares rendering of transformed, neoclassical Kennedy Center",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI5ZNFyGIjQ84GBk1HdyG1KgWsihHtTSUXDbrhekxpUwPvSeWBdHVea3LbwI8"
+        }
+      ]
+    },
+    {
+      "query": "alexandria ocasio-cortez",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T12:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
+        "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement",
+        "https://www.politico.com/news/2026/12/06/schumer-to-retire-01195030"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZY-yphpr4C3CbRGPDlVXo9B94o4EWS8zYSy8008W8oaaCffgVoGMzfpkjG-M",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
+          "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZY-yphpr4C3CbRGPDlVXo9B94o4EWS8zYSy8008W8oaaCffgVoGMzfpkjG-M"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement",
+          "title": "Schumer's audacious last act",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNfU-yp8m6XmKdMd0OaQw58CyfsNbwwKzDsnJ372PsZe4t2qGuQQcc2zgL06E"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/06/schumer-to-retire-01195030",
+          "title": "Chuck Schumer to retire",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb03DqMRsoHXrLketRC8L_pIPNFXvz7KCiHmT1_Z9j6ROEwE3-mo-Yx5a2-1Q"
+        }
+      ]
+    },
+    {
+      "query": "wordle dec 7",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T12:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/07/crosswords/wordle-review-1998.html",
+        "https://www.limapagi.id/en/wordle-smoky-puzzle-december-eight",
+        "https://www.forbes.com/sites/erikkain/2026/12/06/wordle-hints-clues-answer-monday-december-7/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOe9N_lIDT62Ktc0xiD8fdP339fhOqB_4CI-iR9TjblOIw8S8SmqA-dXibowc",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/07/crosswords/wordle-review-1998.html",
+          "title": "Today’s Wordle Hints for December 8, 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOe9N_lIDT62Ktc0xiD8fdP339fhOqB_4CI-iR9TjblOIw8S8SmqA-dXibowc"
+        },
+        {
+          "url": "https://www.limapagi.id/en/wordle-smoky-puzzle-december-eight",
+          "title": "Wordle Puzzle SMOKY Challenges Players on December 8",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtOiGBOTQiwEb93q60noFU8aTB1RLUPtBE9t0dOETcgfDs7oloBhZhP33j2BM"
+        },
+        {
+          "url": "https://www.forbes.com/sites/erikkain/2026/12/06/wordle-hints-clues-answer-monday-december-7/",
+          "title": "Today’s Wordle #1997 Hints, Clues And Answer For Monday, December 7",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROh6VwHVMCGgMeuZmdVI3qHN6COTca6AocJqEKCUzCHb_dId7DY5wELNIgm1Q"
+        }
+      ]
+    },
+    {
+      "query": "spcx stock",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T12:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
+        "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/",
+        "https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
+          "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/",
+          "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFhlhsUDwVXlsP3HDWE3qiCdbjEXT_-mR6RIDD8s7FF90viDqGzb3j6221uGI"
+        },
+        {
+          "url": "https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as",
+          "title": "US Stock Market Update | SpaceX (SPCX.US) Falls Over 5% as Merger with Tesla Enters Evaluation Stage Without Agreement Reached",
+          "publisher": "Moomoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST2Z4xmER-thyiZBdRsJ_PrUQ5lm3bJGxRgab2ZFDKjEIVMgpaOe4YVTqU3ag"
+        }
+      ]
+    },
     {
       "query": "julian sayin ohio state future",
       "approx_searches": "200+",
@@ -38,321 +353,6 @@
           "publisher": "NewsBreak: Local News & Alerts",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3ZWdIJ-VOQVNkKKD1ve3k4j8K31-hYzEh_EHEapbedcmH7TuZov9jBONa6FU"
-        }
-      ]
-    },
-    {
-      "query": "mike turner",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T12:20:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/face-the-nation-guests-12-06-2026/",
-        "https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
-        "https://www.cbsnews.com/video/120626-face-the-nation/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4s6PbrVe8KHOCGvD2P7U1oDxCXezHZNE8TYa0Xhpmx_GNtfLwtaGcOtGxoTo",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/face-the-nation-guests-12-06-2026/",
-          "title": "\"Face the Nation with Margaret Brennan\" guests for Dec. 6, 2026",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4s6PbrVe8KHOCGvD2P7U1oDxCXezHZNE8TYa0Xhpmx_GNtfLwtaGcOtGxoTo"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/brian-fitzpatrick-michael-mccaul-don-bacon-mike-turner-face-the-nation-transcript/",
-          "title": "Transcript: Reps. Brian Fitzpatrick, Michael McCaul, Don Bacon and Mike Turner on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzqMG6tVHVV2do9zF5qQJaYPkF29kLNCsuVx-gWRy4MNriolrop2U4nEHkdew"
-        },
-        {
-          "url": "https://www.cbsnews.com/video/120626-face-the-nation/",
-          "title": "12/6: Face The Nation",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTky5LLPLSJ6IqieXGoM9vUqldC-wThTg0eYXFMLNf9gECSNQhBVGg6d59AtYQ"
-        }
-      ]
-    },
-    {
-      "query": "polar vortex",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T12:20:00Z",
-      "related_news_urls": [
-        "https://www.foxweather.com/weather-news/10-cities-often-see-snow-christmas-us",
-        "https://www.usatoday.com/story/news/weather/2026/12/05/early-white-christmas-forecast/93057921007/",
-        "https://www.cleveland.com/news/2026/12/will-you-get-a-white-christmas-this-year-what-forecasters-and-a-new-faa-rule-mean-for-you.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYHOFXvmjgUWXOp0_sfnZYCaGxPOZFThBISLR6BTAzsD0OQC2vSpAyQPOXV4E",
-      "image_credit": "FOX Weather",
-      "news": [
-        {
-          "url": "https://www.foxweather.com/weather-news/10-cities-often-see-snow-christmas-us",
-          "title": "Here are 10 cities in America that almost always see snow on Christmas",
-          "publisher": "FOX Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYHOFXvmjgUWXOp0_sfnZYCaGxPOZFThBISLR6BTAzsD0OQC2vSpAyQPOXV4E"
-        },
-        {
-          "url": "https://www.usatoday.com/story/news/weather/2026/12/05/early-white-christmas-forecast/93057921007/",
-          "title": "White Christmas? El Niño, polar vortex shape early forecast",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQn9IXzHIIcl7pWQz0CHxTC4BtuVVxT3qQa-JkdkPJRilnbOzhfZYc8721R608"
-        },
-        {
-          "url": "https://www.cleveland.com/news/2026/12/will-you-get-a-white-christmas-this-year-what-forecasters-and-a-new-faa-rule-mean-for-you.html",
-          "title": "Will you get a white Christmas this year? What forecasters and a new FAA rule mean for you",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ78FIy6xq2AOZrUlToLkzh7lVbOawE60s033Icri1-cLsZyz0uTMHeadpWbcY"
-        }
-      ]
-    },
-    {
-      "query": "kelsey mitchell",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T12:20:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/video/6409271473112",
-        "https://www.aol.com/articles/why-keep-going-back-don-064317000.html",
-        "https://www.newsbreak.com/essentially-sports-363861119/5050615627452-wnba-analyst-points-to-major-indiana-fever-concern-that-could-hurt-their-free-agency-plans"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyWDgjqOpoWTU_ogAa_bgxdjUtyi5euu62ILy8PuGk_CLStVLmmeKxwt3jv4g",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/video/6409271473112",
-          "title": "Dan Reacts To Kelsey Mitchell Bashes Indiana Fever Fans | Don't @ Me w/ Dan Dakich",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyWDgjqOpoWTU_ogAa_bgxdjUtyi5euu62ILy8PuGk_CLStVLmmeKxwt3jv4g"
-        },
-        {
-          "url": "https://www.aol.com/articles/why-keep-going-back-don-064317000.html",
-          "title": "‘Why Do You Keep Going Back to This?’ ‘I Don’t Get It’ — Linda Cohn Challenges Kelsey Mitchell on Controversial Fever Remarks",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRh0eI6EllHPXq_nobu_x_aMhbVehpO91cXjwQl3C6sDB5v68j8Q4XXqOV6es0"
-        },
-        {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5050615627452-wnba-analyst-points-to-major-indiana-fever-concern-that-could-hurt-their-free-agency-plans",
-          "title": "WNBA Analyst Points to Major Indiana Fever Concern That Could Hurt Their Free Agency Plans",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlyG7Llim4VlGNx5MPA6gz9s4sFSzxcE42pQKDBcr2OLnyPl6D3K9COSKiEjI"
-        }
-      ]
-    },
-    {
-      "query": "larry bird",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T12:20:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/06/sports/celtics-larry-bird-magic-johnson/",
-        "https://sports.yahoo.com/nba/articles/today-boston-celtics-history-larry-100141954.html",
-        "https://www.basketballnetwork.net/old-school/how-the-celtics-snubbed-larry-bird-over-rick-pitino"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47Jf7ilxOswrgMpnq6kaGnQlXp8SFKvnUDqtSD9gKomsleh-Yt_24Ywun-sA",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/06/sports/celtics-larry-bird-magic-johnson/",
-          "title": "Another helping of Larry Bird stories and other thoughts on the Celtics",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47Jf7ilxOswrgMpnq6kaGnQlXp8SFKvnUDqtSD9gKomsleh-Yt_24Ywun-sA"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/articles/today-boston-celtics-history-larry-100141954.html",
-          "title": "Today in Boston Celtics history: Larry Bird, Gary Phillips born",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdZprtAItyZZnGbejsSdPHpvy4gMWu5tWLb8KLJZNXKXhFVR_7p_snKKSX3zM"
-        },
-        {
-          "url": "https://www.basketballnetwork.net/old-school/how-the-celtics-snubbed-larry-bird-over-rick-pitino",
-          "title": "\"He was the Hick From French Lick all over again” – How the Celtics snubbed Larry Bird over Rick Pitino",
-          "publisher": "Basketball Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6Fnq1wYzCyt1lHqsq8dAuxCFBcDcFDpM91hpQ4L4xbpPoCR-WInfGdNg30UI"
-        }
-      ]
-    },
-    {
-      "query": "kennedy center",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T12:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-        "https://www.nbcwashington.com/news/local/trump-posts-pictures-that-appear-to-show-kennedy-center-post-renovation/4192238/",
-        "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQUjUSIKkYP24keB-_QG9LhIrwjEEKaUSwUY-9hHK4urtTaq9I8OXaE47sXo",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-          "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQUjUSIKkYP24keB-_QG9LhIrwjEEKaUSwUY-9hHK4urtTaq9I8OXaE47sXo"
-        },
-        {
-          "url": "https://www.nbcwashington.com/news/local/trump-posts-pictures-that-appear-to-show-kennedy-center-post-renovation/4192238/",
-          "title": "Trump posts pictures that appear to show Kennedy Center post-renovation",
-          "publisher": "NBC4 Washington",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5iQB_b1WqQ7mGz51slBhFEeKvVgPXc2FsdoIsVqrgZi44D7gn3qTFKgZv9nY"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/",
-          "title": "Trump shares rendering of transformed, neoclassical Kennedy Center",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI5ZNFyGIjQ84GBk1HdyG1KgWsihHtTSUXDbrhekxpUwPvSeWBdHVea3LbwI8"
-        }
-      ]
-    },
-    {
-      "query": "steam free games december 7",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T12:20:00Z",
-      "related_news_urls": [
-        "https://screenrant.com/steam-free-games-play-weekend-december-7/",
-        "https://www.polygon.com/steam-free-single-player-game-december-2026/",
-        "https://www.pcgames.de/Steam-Software-69900/News/Try-games-worth-130-euros-for-free-1561802/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlNdloQTPi5KJ2CPM42BA4MzcivHTzWo2cViFE6v8nBkYf5jlp639ZoQhBeFo",
-      "image_credit": "ScreenRant",
-      "news": [
-        {
-          "url": "https://screenrant.com/steam-free-games-play-weekend-december-7/",
-          "title": "Steam Drops 3 Free Games To Kickstart Your Monday (December 7)",
-          "publisher": "ScreenRant",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlNdloQTPi5KJ2CPM42BA4MzcivHTzWo2cViFE6v8nBkYf5jlp639ZoQhBeFo"
-        },
-        {
-          "url": "https://www.polygon.com/steam-free-single-player-game-december-2026/",
-          "title": "Steam Officially Makes a 10/10 Single-Player Game Free Forever",
-          "publisher": "Polygon.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgpWSQBG6yXTql2LvAB0ysTnNyaDmJRgGVx7dgEsZBlVzK401-rfbJlRx7ZFc"
-        },
-        {
-          "url": "https://www.pcgames.de/Steam-Software-69900/News/Try-games-worth-130-euros-for-free-1561802/",
-          "title": "Steam makes four games worth 130 euros free to play – but it all ends on Monday",
-          "publisher": "PC Games (DE)",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQFXu0bmCGR9l3aIHAm5pwKIp8xCN6A47aiPMYZP1m0QCv2rPcii0Q3v99Q38"
-        }
-      ]
-    },
-    {
-      "query": "luxottica",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T12:10:00Z",
-      "related_news_urls": [
-        "https://www.ilnordest.it/editoriali/tabu-infranzione-risposta-giovani-luxottica-n8nhxqzg",
-        "https://www.ilsole24ore.com/art/essilux-fabbrica-settimana-lavoro-corta-8mila-operai-parita-stipendio-AJiP5zYC",
-        "https://www.ildiariodellavoro.it/settimana-corta-piras-uiltec-con-lintegrativo-essilorluxottica-abbiamo-messo-al-centro-le-persone/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR2FKdiB8q7kgAPVV7x2_l-Gl-m7QiMykfqpsdto1rFBBmSlE4PNf4NS0NPtM",
-      "image_credit": "il Nord Est",
-      "news": [
-        {
-          "url": "https://www.ilnordest.it/editoriali/tabu-infranzione-risposta-giovani-luxottica-n8nhxqzg",
-          "title": "Il tabù da infrangere per dare una risposta ai giovani",
-          "publisher": "il Nord Est",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR2FKdiB8q7kgAPVV7x2_l-Gl-m7QiMykfqpsdto1rFBBmSlE4PNf4NS0NPtM"
-        },
-        {
-          "url": "https://www.ilsole24ore.com/art/essilux-fabbrica-settimana-lavoro-corta-8mila-operai-parita-stipendio-AJiP5zYC",
-          "title": "Essilux, in fabbrica settimana di lavoro corta per 8mila operai, a parità di stipendio",
-          "publisher": "Il Sole 24 ORE",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqwMoKBH-Xhkss9coLal61T8uuYH4-F-GAPMqnOfzofzcP6H2e-Bq_-aT1HFo"
-        },
-        {
-          "url": "https://www.ildiariodellavoro.it/settimana-corta-piras-uiltec-con-lintegrativo-essilorluxottica-abbiamo-messo-al-centro-le-persone/",
-          "title": "Settimana corta, Piras (Uiltec): con l’integrativo EssilorLuxottica abbiamo messo al centro le persone",
-          "publisher": "Il Diario del Lavoro",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStIOFq4y3CKEnne5e6e7DKZPBy8zPczGeQNuTS_25qyXT_k7uNanc3LwWv_Ow"
-        }
-      ]
-    },
-    {
-      "query": "gayle king son in law",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T12:00:00Z",
-      "related_news_urls": [
-        "https://www.tvinsider.com/1306063/gayle-king-cbs-mornings-leave-absence-son-in-law-virgil-miller-death/",
-        "https://people.com/gayle-king-son-in-law-virgil-miller-dead-45-12283443",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/01/gayle-king-family-son-in-law-cbs-mornings-absence/93023520007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYGVSG8uGBuN8JWNNA9-pioY-eP3ahXL9IJCc20HYMiz2TWSq_3p6WUfOmqis",
-      "image_credit": "TV Insider",
-      "news": [
-        {
-          "url": "https://www.tvinsider.com/1306063/gayle-king-cbs-mornings-leave-absence-son-in-law-virgil-miller-death/",
-          "title": "Gayle King Taking ‘CBS Mornings’ Leave of Absence After Son-in Law Virgil Miller’s Death",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYGVSG8uGBuN8JWNNA9-pioY-eP3ahXL9IJCc20HYMiz2TWSq_3p6WUfOmqis"
-        },
-        {
-          "url": "https://people.com/gayle-king-son-in-law-virgil-miller-dead-45-12283443",
-          "title": "Gayle King’s Son-in-Law Virgil Miller Dies from Cancer at 45",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlgvHn8MoRWGwLfsEfpus2waw-ac20Fxe8L7duwg9t7ekXrQwJdaSqB0qqcyo"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/01/gayle-king-family-son-in-law-cbs-mornings-absence/93023520007/",
-          "title": "What happened to Gayle King? 'CBS Mornings' anchor steps away as family grieves",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0OFPMDAGso8GLq-Wdx6sSCevh-AjTN02pAUxleKu38ynFeLE00nkUzFPqYfU"
-        }
-      ]
-    },
-    {
-      "query": "retatrutide",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T12:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-        "https://www.reuters.com/legal/litigation/lillys-next-generation-obesity-drug-tops-its-current-best-seller-head-to-head-2026-12-07/",
-        "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdKXurSHtRwAat5iJKYw-Ww3sXmnOMls9Wm8amvEPaA3KFZgsoFWv99qDwhT8",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-          "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdKXurSHtRwAat5iJKYw-Ww3sXmnOMls9Wm8amvEPaA3KFZgsoFWv99qDwhT8"
-        },
-        {
-          "url": "https://www.reuters.com/legal/litigation/lillys-next-generation-obesity-drug-tops-its-current-best-seller-head-to-head-2026-12-07/",
-          "title": "Lilly's next-generation obesity drug tops its current best seller in head-to-head trial",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRok4UsV3cskoz0j3UUpxQUTsC7M4GboEuOHfW8swt1S3mdWQ4Qq1hZUgXrqAQ"
-        },
-        {
-          "url": "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
-          "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
-          "publisher": "Eli Lilly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4CY56F-UEfo2GFa_v9EvYyw29CnKoXHsYCRZn7LJCb9i7dNGJLCsSQiOMPuo"
         }
       ]
     }
