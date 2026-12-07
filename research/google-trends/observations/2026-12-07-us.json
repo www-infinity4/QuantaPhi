@@ -3,9 +3,289 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T07:03:29.592373Z",
+  "checked_at": "2026-12-07T07:33:06.439562Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "john wick",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T07:20:00Z",
+      "related_news_urls": [
+        "https://collider.com/denzel-washington-the-equalizer-streaming-netflix-december-2026/",
+        "https://movieweb.com/training-day-denzel-washington-stream-starz-december-2026/",
+        "https://screenrant.com/denzel-washington-training-day-movie-leave-tubi-november-2026/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLsJeTlFGHp7pMVqn2Y1HPbJiAVNr2ZpF3FbQUmfFqo8HTWcGDLcOIwTrTwo",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/denzel-washington-the-equalizer-streaming-netflix-december-2026/",
+          "title": "‘Reacher’ Meets ‘John Wick’ in Denzel Washington’s 132-Minute Action Hit on Netflix",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLsJeTlFGHp7pMVqn2Y1HPbJiAVNr2ZpF3FbQUmfFqo8HTWcGDLcOIwTrTwo"
+        },
+        {
+          "url": "https://movieweb.com/training-day-denzel-washington-stream-starz-december-2026/",
+          "title": "Denzel Washington Crime Thriller That Roger Ebert Hailed as Near-Perfect Hits New Streaming Home",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFmZxDy8tpE-t6Tu59VABZ-lb4fx9yULkQ7wciM2kKz5Fim1uP0knzinhHLb0"
+        },
+        {
+          "url": "https://screenrant.com/denzel-washington-training-day-movie-leave-tubi-november-2026/",
+          "title": "Denzel Washington's 122-Minute Thriller Masterpiece Is Officially Being Cut From Free Streaming",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLNGX2GX-7yFa5g-LTND9ThpPcyh8B0yemMSf1nOaBNQBpU7DfIsPR1gq_b-E"
+        }
+      ]
+    },
+    {
+      "query": "nvidia stock market",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T07:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+        "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
+        "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPKvUluxlygKhewM6koku-382i-_CxT3_JlSV-yNMT0xDEfto9eJnwf3Rlu-E",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPKvUluxlygKhewM6koku-382i-_CxT3_JlSV-yNMT0xDEfto9eJnwf3Rlu-E"
+        },
+        {
+          "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
+          "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ98t2tNyM1aUb3k0REFFEQlfT9ZNWe7TFexJ4TsGQ8jd586LC4VqhfAArJD7o"
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007",
+          "title": "Taiwan mulling tighter export controls for chips",
+          "publisher": "Taipei Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS54TFufIvBzjLp61coQ_-rOGwHPJjcIZkL5WYd8K7sHVQ6Lg259cLIwKoVzwM"
+        }
+      ]
+    },
+    {
+      "query": "final fantasy vii 2027 midgar return",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T07:20:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66141395/?ref_=ttnw_art_perm",
+        "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
+        "https://opencritic.com/news/40615/final-fantasy-7-remake-traces-of-two-pasts-releases-march-2027"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSni_itzhpIAEMvGbLA5MlwK2LcYkEGK1Vk53GMNw_4f0YjwuBS6bP0YxADKzY",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66141395/?ref_=ttnw_art_perm",
+          "title": "New Final Fantasy 7 Prequel Confirmed For March 2027",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSni_itzhpIAEMvGbLA5MlwK2LcYkEGK1Vk53GMNw_4f0YjwuBS6bP0YxADKzY"
+        },
+        {
+          "url": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
+          "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROFCO5Lo9lArqACAr2r9dqtjTXpNgmtFfErfuI5jSGux0QpB-bS5B9v805xV8"
+        },
+        {
+          "url": "https://opencritic.com/news/40615/final-fantasy-7-remake-traces-of-two-pasts-releases-march-2027",
+          "title": "Final Fantasy 7 Remake: Traces Of Two Pasts Releases March 2027",
+          "publisher": "OpenCritic",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaN2g05SZDeDfJe--Ypv40egCwUoyQ68IwO8eZd3HBGakv5BHG1yjHvuS17KA"
+        }
+      ]
+    },
+    {
+      "query": "vladimir putin",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T07:20:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-urges-us-change-tactics-russia-2026-12-06/",
+        "https://www.barrons.com/news/putin-set-to-skip-trump-hosted-g20-summit-in-florida-e75319c3",
+        "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ88V3GrOBz7fLRIgKokl2cyMa71yi4KdFvE49bMpp1lX0DisrQfC5C1lHirSA",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-urges-us-change-tactics-russia-2026-12-06/",
+          "title": "Ukraine's Zelenskiy urges US to change tactics on Russia",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ88V3GrOBz7fLRIgKokl2cyMa71yi4KdFvE49bMpp1lX0DisrQfC5C1lHirSA"
+        },
+        {
+          "url": "https://www.barrons.com/news/putin-set-to-skip-trump-hosted-g20-summit-in-florida-e75319c3",
+          "title": "Putin Set To Skip Trump-hosted G20 Summit In Florida",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAf9mhjtlNmBK1h6mvgdE2V-tJFBmDawksZW7nY-h9vvhWPokALnNYyyveGy0"
+        },
+        {
+          "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+          "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbFAPhL3pagi3G-3vDTvuPg-RRed9w-jNmH_Q03OxX0FRpTE4xGGhtktWwdg4"
+        }
+      ]
+    },
+    {
+      "query": "gta 6 chapter 4 mission list",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T07:20:00Z",
+      "related_news_urls": [
+        "https://www.svg.com/2335259/gta-6-best-missions-ranked/",
+        "https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order/",
+        "https://www.geo.tv/latest/694063-rockstar-puts-gta-6-players-through-new-test-amid-major-success"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzkUTe_heZQBOpQunTf2GZZZWIOhx0wwAbNctCCr7WOtgy5l4XC6wWofymtvM",
+      "image_credit": "SVG",
+      "news": [
+        {
+          "url": "https://www.svg.com/2335259/gta-6-best-missions-ranked/",
+          "title": "5 Best GTA 6 Missions, Ranked",
+          "publisher": "SVG",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzkUTe_heZQBOpQunTf2GZZZWIOhx0wwAbNctCCr7WOtgy5l4XC6wWofymtvM"
+        },
+        {
+          "url": "https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order/",
+          "title": "GTA 6 Chapter 5 Mission List - Every Mission in GTA 6 Chapter 5 in Order",
+          "publisher": "Insider Gaming",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLLqB-xkB6LCJ0s60ePKdyclUs2IxLZH-3UAZiK_WhDL4wmrsBGnBro5zktNc"
+        },
+        {
+          "url": "https://www.geo.tv/latest/694063-rockstar-puts-gta-6-players-through-new-test-amid-major-success",
+          "title": "'Rockstar' puts 'GTA 6' players through new test amid major success",
+          "publisher": "Geo News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu8CL3VkswE71QSPmzbiCxGA_K1F6jRDvkhLFoeW2teOIOJEBThBEHTHICL8c"
+        }
+      ]
+    },
+    {
+      "query": "waymo",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T07:10:00Z",
+      "related_news_urls": [
+        "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809",
+        "https://www.gurufocus.com/news/9241551/waymo-setbacks-test-alphabets-growth-story-what-goog-investors-should-know",
+        "https://www.limapagi.id/en/waymo-robotaxi-safety-recalls"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGSK511h3osxeO2LZxf5CZd7q_lTaHSlI1WKrz7OYeEO5CJaYAov1zxk5DUqs",
+      "image_credit": "WSJ",
+      "news": [
+        {
+          "url": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809",
+          "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGSK511h3osxeO2LZxf5CZd7q_lTaHSlI1WKrz7OYeEO5CJaYAov1zxk5DUqs"
+        },
+        {
+          "url": "https://www.gurufocus.com/news/9241551/waymo-setbacks-test-alphabets-growth-story-what-goog-investors-should-know",
+          "title": "Waymo Setbacks Test Alphabet's Growth Story: What GOOG Investors Should Know",
+          "publisher": "GuruFocus",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNrK0RScL6u8AWONYc_zkEQUOPbeA_y7p0s0Lj6TX6SyyPDmucJE7BJ8MjJBE"
+        },
+        {
+          "url": "https://www.limapagi.id/en/waymo-robotaxi-safety-recalls",
+          "title": "Waymo Recalls 4488 Robotaxis Over Freeway Safety Risks",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGfAUhmZnkosyAgTZxKpCX5mVdY0WUbv5fpa3oALYfX_jEh2C-LKFi801n4I8"
+        }
+      ]
+    },
+    {
+      "query": "nasa roman space telescope first images",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T07:10:00Z",
+      "related_news_urls": [
+        "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+        "https://whnt.com/news/huntsville/nasa-roman-space-telescope-first-images-space-rocket-center/",
+        "https://www.nature.com/articles/s41550-026-03043-w"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUv5g9YDkJv8ETreF5KrCtIAPaTQu6dgAqXLxk8CvsDph3Ks6nOfYw1Mn3eS4",
+      "image_credit": "NASA Science (.gov)",
+      "news": [
+        {
+          "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+          "title": "Roman’s First Images to be Revealed at AGU26 on 7 December 2026",
+          "publisher": "NASA Science (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUv5g9YDkJv8ETreF5KrCtIAPaTQu6dgAqXLxk8CvsDph3Ks6nOfYw1Mn3eS4"
+        },
+        {
+          "url": "https://whnt.com/news/huntsville/nasa-roman-space-telescope-first-images-space-rocket-center/",
+          "title": "Space & Rocket Center showcasing photos from NASA’s latest telescope",
+          "publisher": "WHNT.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3OCiGE5txFpHhIfFOsV4GvpN9BnVIJvt89AOw_7DNJZ20JBhQEg_LEcmJvYA"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41550-026-03043-w",
+          "title": "Catching the reflected light of distant Jupiters",
+          "publisher": "Nature",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7VEPstU6GuoDTYL-tpme3xW8YqNoIRFLQg0cHPtEq39GHPIKBOgw-QYxVm10"
+        }
+      ]
+    },
+    {
+      "query": "kj biermann",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T07:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/articles/kim-zolciak-accuses-kroy-biermann-171426383.html",
+        "https://www.dailymail.com/tvshowbiz/article-16320043/Kim-Zolciak-breaks-silence-daughter-Brielle-wedding.html",
+        "https://www.yahoo.com/entertainment/celebrity/articles/kim-zolciak-breaks-silence-daughter-204414296.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGa0cMosurwWPzIQWRQT56xLKFWcCIR8bsV97taW7vbRWf9vEcmLWVikSn4HM",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kim-zolciak-accuses-kroy-biermann-171426383.html",
+          "title": "Kim Zolciak accuses Kroy Biermann of denying court-ordered time with children",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGa0cMosurwWPzIQWRQT56xLKFWcCIR8bsV97taW7vbRWf9vEcmLWVikSn4HM"
+        },
+        {
+          "url": "https://www.dailymail.com/tvshowbiz/article-16320043/Kim-Zolciak-breaks-silence-daughter-Brielle-wedding.html",
+          "title": "Kim Zolciak breaks silence on daughter's wedding amid son's legal woes",
+          "publisher": "Daily Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9UX3ViKZQZr5W1JAL5pvORDHFyDHDCVrkdrPdYK9R0Py7KQIDikIsIPXTqNQ"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kim-zolciak-breaks-silence-daughter-204414296.html",
+          "title": "Kim Zolciak breaks silence on daughter Brielle’s ‘perfect’ wedding — after son KJ Biermann missed event amid incest allegations",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSowUSx0liddXmTZqpxtucUMjRMcMaECZoku7kpoCIhyKdVO9eFgxXyWeBbwpk"
+        }
+      ]
+    },
     {
       "query": "fire emblem fortunes weave dlc",
       "approx_searches": "200+",
@@ -13,7 +293,7 @@
       "related_news_urls": [
         "https://nintendoeverything.com/fire-emblem-fortunes-weave-getting-wave-2-dlc-and-free-update-next-week/",
         "https://digg.com/gaming/jb42icmp",
-        "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16"
+        "https://noisypixel.net/fire-emblem-fortunes-weave-godly-aid-dlc-aurora-smyrnos-jurah-costumes/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRgp1TYC_LKTruYX5y9N9Y8wx6i3z5RHcvuJEkkLvG4Uea_tY0kWC3mr0jI40",
       "image_credit": "Nintendo Everything",
@@ -33,11 +313,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb2Ts0tUDRNU-x-SQg2ALSB3EVl7_wRHblzXH_h6OVOpX4us8GFRHlcfJran8"
         },
         {
-          "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16",
-          "title": "Fire Emblem: Fortune’s Weave DLC ‘Expansion Pass Wave 2: Godly Aid’ launches December 16",
-          "publisher": "Gematsu",
+          "url": "https://noisypixel.net/fire-emblem-fortunes-weave-godly-aid-dlc-aurora-smyrnos-jurah-costumes/",
+          "title": "Fire Emblem: Fortune’s Weave Godly Aid DLC Adds Aurora, Smyrnos, Jurah, and New Costumes on December 16",
+          "publisher": "Noisy Pixel",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJSyxwu5gy-cPkgyV5A1tXMXGbH8mjzE30VoS0zIUiXuo43sOUVXUZR42mA14"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhrQonSh7tAVojGtHuRM2iRTMzfZoGy2hfmibrzpgR0wkjlLpDqnnup6jH6yw"
         }
       ]
     },
@@ -47,8 +327,8 @@
       "published_at": "2026-12-07T06:20:00Z",
       "related_news_urls": [
         "https://people.com/taylor-swift-wears-black-dress-at-toy-story-5-la-event-12348813",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-alaia-high-low-055940428.html",
-        "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/"
+        "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/",
+        "https://www.imdb.com/news/ni66143442/?ref_=int_nwr_1"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg",
       "image_credit": "People.com",
@@ -61,298 +341,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-alaia-high-low-055940428.html",
-          "title": "Taylor Swift’s Alaia High-Low Micro Minidress Goes Heavy on Ruffles at Q&A",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAu-qe-IlyDW4P7iRHMzhtucvhHTupCyOJYWhilGzQrCj6-cdbZNiJSIjG4Yc"
-        },
-        {
           "url": "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/",
           "title": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos",
           "publisher": "USA Today",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT38BfMvxTXNdgJd3_CgnC6FMlapYnMAeWWFnGD_MgHVLy4AvT7woPDU7JdutM"
-        }
-      ]
-    },
-    {
-      "query": "new cyberpunk game 2027 launch",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T06:10:00Z",
-      "related_news_urls": [
-        "https://collider.com/cyberpunk-2077-tabletop-board-game-release-window-2027/",
-        "https://suaragarut.id/en/cyberpunk-final-fantasy-2027-releases",
-        "https://www.nacionale.com/en/articles/is-new-cyberpunk-game-coming-2027-board-game-not-cyberpunk-2-release-date"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQB-0Io5jxbuCBdZ4F9oc6wX-7LJK9ftVjkqzSeDKp4MqsO9Y6_lFJy1M6UxoA",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/cyberpunk-2077-tabletop-board-game-release-window-2027/",
-          "title": "New ‘Cyberpunk 2077’ Game Officially Confirmed for 2027",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQB-0Io5jxbuCBdZ4F9oc6wX-7LJK9ftVjkqzSeDKp4MqsO9Y6_lFJy1M6UxoA"
         },
         {
-          "url": "https://suaragarut.id/en/cyberpunk-final-fantasy-2027-releases",
-          "title": "Cyberpunk and Final Fantasy Set Major Releases for 2027",
-          "publisher": "SuaraGarut.ID",
+          "url": "https://www.imdb.com/news/ni66143442/?ref_=int_nwr_1",
+          "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGxOxj0YB53lv9doiXVROLOV9ZEmajV5p12JTFhTIDuhkoL5WnI4a5otk4sow"
-        },
-        {
-          "url": "https://www.nacionale.com/en/articles/is-new-cyberpunk-game-coming-2027-board-game-not-cyberpunk-2-release-date",
-          "title": "Is a new Cyberpunk game coming in 2027? Yes, but it's a board game, not Cyberpunk 2",
-          "publisher": "Nacionale",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQp6sEji3t2DkXo0Is5Ce08_k96A74jGkKEpeDuhcJBCJcEQTdvdmHFP0s9uwA"
-        }
-      ]
-    },
-    {
-      "query": "penelope cruz",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T06:10:00Z",
-      "related_news_urls": [
-        "https://collider.com/olivia-wilde-the-invite-30-day-streaming-hit-hbo-max-november-2026/",
-        "https://elementsofmadness.com/2026/12/05/theinvite-hv/",
-        "https://news.sbs.co.kr/english/article.do?news_id=N1008875977"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzVHjKmoJeVizsKGSLMzGsgg_m5x5iFTMiILoRX2tSFKSMBN0pu2fy2EY8s4g",
-      "image_credit": "Collider",
-      "news": [
-        {
-          "url": "https://collider.com/olivia-wilde-the-invite-30-day-streaming-hit-hbo-max-november-2026/",
-          "title": "Olivia Wilde’s Acclaimed New Film Is Officially a 30-Day Streaming Sensation",
-          "publisher": "Collider",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzVHjKmoJeVizsKGSLMzGsgg_m5x5iFTMiILoRX2tSFKSMBN0pu2fy2EY8s4g"
-        },
-        {
-          "url": "https://elementsofmadness.com/2026/12/05/theinvite-hv/",
-          "title": "A24 releases an exclusive of “The Invite” on physical formats.",
-          "publisher": "Elements of Madness",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQy-jgyh4X-Qvme6DeIOXltTxIMW6oEQg6jNAMB74trCOcUeoLagddqB_dYvRU"
-        },
-        {
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008875977",
-          "title": "Masterful Performances by Hollywood Stars... 'Perfect Invitation' Hits Theaters",
-          "publisher": "SBS 뉴스",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT70ttH-gzYZGBSAlb6XoYGG_Ei0sdkUqv4qE1z9VoEslWOBLzMwMZDjSJiB5s"
-        }
-      ]
-    },
-    {
-      "query": "nvidia stocks",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T05:50:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-        "https://finance.yahoo.com/markets/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html",
-        "https://www.forbes.com/sites/mattdurot/2026/12/03/quantum-threat-warning-mints-new-cybersecurity-billionaire/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsffzWIXuRlZ-ZkSbD6FCOzT3VPa5hQhwPdrNiYJWdSiowrQegh7xss8KS24s",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-          "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsffzWIXuRlZ-ZkSbD6FCOzT3VPa5hQhwPdrNiYJWdSiowrQegh7xss8KS24s"
-        },
-        {
-          "url": "https://finance.yahoo.com/markets/article/quantum-stocks-surge-as-encryption-risk-fears-grip-crypto-market-133048139.html",
-          "title": "Quantum stocks surge as encryption risk fears grip crypto market",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyQ8zI0bhBBzbVUIPDeHetWre-pMH3Aj3ELm5sg_d2WyDFoH8AO8e3gsQPco0"
-        },
-        {
-          "url": "https://www.forbes.com/sites/mattdurot/2026/12/03/quantum-threat-warning-mints-new-cybersecurity-billionaire/",
-          "title": "AI Encryption Scare Sends Cybersecurity Stocks Soaring, Mints Billionaire",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5IF9IYfzzqkmTdOJjKw-jc-lCBGcub3FynIs7p6Sr6CXsI9fIuQM_r9dS2yY"
-        }
-      ]
-    },
-    {
-      "query": "dusty may",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T05:50:00Z",
-      "related_news_urls": [
-        "https://thesmokingcuban.com/mavericks-learning-hard-way-how-valuable-caleb-martin-is",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/josh-hart-calf-upgraded-to-probable-wednesday",
-        "https://www.si.com/nba/mavericks/onsi/former-11-time-nba-all-star-chris-bosh-praises-dusty-may-first-year-dallas-mavericks-coach-"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDRwHeH2CyOBinE7WJnzwTLd5FVe_ytI8hyupStYLZqDeXWEmP6KdQRVu8kUc",
-      "image_credit": "The Smoking Cuban",
-      "news": [
-        {
-          "url": "https://thesmokingcuban.com/mavericks-learning-hard-way-how-valuable-caleb-martin-is",
-          "title": "Mavericks are learning the hard way how valuable Caleb Martin is",
-          "publisher": "The Smoking Cuban",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDRwHeH2CyOBinE7WJnzwTLd5FVe_ytI8hyupStYLZqDeXWEmP6KdQRVu8kUc"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/josh-hart-calf-upgraded-to-probable-wednesday",
-          "title": "Josh Hart (calf) upgraded to probable Wednesday",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkE1_PCuVd2yzLYqm-00qqfALztScQKJZcjPnbFlP1TzcULz92UagQQb2lOCU"
-        },
-        {
-          "url": "https://www.si.com/nba/mavericks/onsi/former-11-time-nba-all-star-chris-bosh-praises-dusty-may-first-year-dallas-mavericks-coach-",
-          "title": "Former 11-Time NBA All-Star Praises Dusty May in First Year as Mavericks Coach",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_7NEWW0xPzIXWcesBZQaIiyHV5_tIwz7XUb5Nl9-15HpLvFpZyg5djNAu9NQ"
-        }
-      ]
-    },
-    {
-      "query": "ion",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T05:20:00Z",
-      "related_news_urls": [
-        "https://bioengineer.org/crosslinking-ions-and-simulated-saliva-shape-in-vitro-alendronate-film-release/",
-        "https://casrai.org/news/nature-nanotechnology-dual-cation-solvation-electrolyte-low-temperature-lithium-ion-batteries-2026",
-        "https://karlobag.eu/en/technology/new-electrolyte-keeps-lithium-ion-batteries-stable-in-extreme-cold-down-to-minus-72bny/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjA4HcNi2XwMCBEjICym6h8SdBdsQkodzXlFLQRAzh5ZHqNv5DynJL_36gkII",
-      "image_credit": "Bioengineer.org",
-      "news": [
-        {
-          "url": "https://bioengineer.org/crosslinking-ions-and-simulated-saliva-shape-in-vitro-alendronate-film-release/",
-          "title": "Crosslinking Ions and Simulated Saliva Shape In Vitro Alendronate Film Release",
-          "publisher": "Bioengineer.org",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjA4HcNi2XwMCBEjICym6h8SdBdsQkodzXlFLQRAzh5ZHqNv5DynJL_36gkII"
-        },
-        {
-          "url": "https://casrai.org/news/nature-nanotechnology-dual-cation-solvation-electrolyte-low-temperature-lithium-ion-batteries-2026",
-          "title": "Nature Nanotechnology Study Develops Dual-Cation Solvation Electrolytes for Low-Temperature Batteries",
-          "publisher": "CASRAI",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIV6bV8P5U-Hryy-Eh5xHRPEbyq2-ADmfz4BDzlB7m2Z2pyHjm7rycDVhWO_s"
-        },
-        {
-          "url": "https://karlobag.eu/en/technology/new-electrolyte-keeps-lithium-ion-batteries-stable-in-extreme-cold-down-to-minus-72bny/",
-          "title": "New electrolyte for lithium-ion batteries in extreme cold",
-          "publisher": "KarloBag.eu",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAWhA19RzSG_XRZSS8KzJGvgZmQSt3ncTccPb7NKSR5LTZC7G-Fddud0NZ9w"
-        }
-      ]
-    },
-    {
-      "query": "uv",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T05:20:00Z",
-      "related_news_urls": [
-        "https://cwibc.co.id/en/uv-protection-photonic-chip-advances",
-        "https://www.earth.com/plants/rainforest-leaves-may-hold-clues-to-better-sun-protection/",
-        "https://demokratis.co.id/en/uv-protection-photonic-chip-breakthroughs"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUslgDuoshW4oXynrtLcRyUpl0rz7zTl50zGW_9OMwHKx24CufA66UHcoEZhA",
-      "image_credit": "cwibc.co.id",
-      "news": [
-        {
-          "url": "https://cwibc.co.id/en/uv-protection-photonic-chip-advances",
-          "title": "Researchers Advance UV Protection and Chip Based Light Technology",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUslgDuoshW4oXynrtLcRyUpl0rz7zTl50zGW_9OMwHKx24CufA66UHcoEZhA"
-        },
-        {
-          "url": "https://www.earth.com/plants/rainforest-leaves-may-hold-clues-to-better-sun-protection/",
-          "title": "Rainforest leaves may hold clues to better sun protection",
-          "publisher": "Earth.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnzLeWqK-gxG_ng47P12tZDXjU1pDnhcrRGDXQO-bysQaBKgaPKN908r3BXkc"
-        },
-        {
-          "url": "https://demokratis.co.id/en/uv-protection-photonic-chip-breakthroughs",
-          "title": "Researchers Advance UV Protection With Plant Compounds and Photonic Chips",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUslgDuoshW4oXynrtLcRyUpl0rz7zTl50zGW_9OMwHKx24CufA66UHcoEZhA"
-        }
-      ]
-    },
-    {
-      "query": "shane winnings",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T05:10:00Z",
-      "related_news_urls": [
-        "https://churchleaders.com/news/2226462-shane-winnings-promise-keepers-adultery.html",
-        "https://cwibc.co.id/en/shane-winnings-promise-keepers-resignation",
-        "https://www.jubileecast.com/articles/41635/20261206/former-promise-keepers-ceo-shane-winnings-admits-adultery-and-pornography-use.htm"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTK6ldKmUlOg8JuwQkXN-7oXj7oHPq4VrE0o4S1HltOHvqRMX11m8VORA5Cx4g",
-      "image_credit": "ChurchLeaders",
-      "news": [
-        {
-          "url": "https://churchleaders.com/news/2226462-shane-winnings-promise-keepers-adultery.html",
-          "title": "‘This Failure Is Mine Alone’—Former Promise Keepers CEO, TPUSA Contributor Shane Winnings Confesses to Adultery and Pornography Use",
-          "publisher": "ChurchLeaders",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTK6ldKmUlOg8JuwQkXN-7oXj7oHPq4VrE0o4S1HltOHvqRMX11m8VORA5Cx4g"
-        },
-        {
-          "url": "https://cwibc.co.id/en/shane-winnings-promise-keepers-resignation",
-          "title": "Shane Winnings Resigns From Promise Keepers After Admitting Infidelity",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwV7Y1_-mL2-gDr5ADFhp0x0Lh0hHyTCNTVc27kxiHdwmMRTEpYdtnvloTA1s"
-        },
-        {
-          "url": "https://www.jubileecast.com/articles/41635/20261206/former-promise-keepers-ceo-shane-winnings-admits-adultery-and-pornography-use.htm",
-          "title": "Former Promise Keepers CEO Shane Winnings Admits Adultery and Pornography Use",
-          "publisher": "JubileeCast",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZqkBpZZrwYDcP6uHp3Afr_NOwa6bkGcX39LdpnZniJy10cnrUWoMn3dSKHgc"
-        }
-      ]
-    },
-    {
-      "query": "scarlett johansson ray gunn netflix",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T05:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/arts-culture/film/ray-gunn-review-brad-birds-retrofuturist-film-noir-c2af0c86",
-        "https://www.animationmagazine.net/2026/12/watch-ray-gunns-first-7-minutes-new-featurettes-from-netflix/",
-        "https://movieweb.com/ray-gunn-rotten-dec-6-tomatoes-score/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqb1Mksbzc9JxvhKng3skabi-XAHMVpxkY_ilaYDDag2QrgChlSqtVjbcEYys",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/arts-culture/film/ray-gunn-review-brad-birds-retrofuturist-film-noir-c2af0c86",
-          "title": "‘Ray Gunn’ Review: Brad Bird’s Retrofuturist Film Noir",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqb1Mksbzc9JxvhKng3skabi-XAHMVpxkY_ilaYDDag2QrgChlSqtVjbcEYys"
-        },
-        {
-          "url": "https://www.animationmagazine.net/2026/12/watch-ray-gunns-first-7-minutes-new-featurettes-from-netflix/",
-          "title": "Watch ‘Ray Gunn’s First 7 Minutes & New Featurettes from Netflix",
-          "publisher": "Animation Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjD4jvI4vJoce-Dt1BuwKYfTagnf2kPdxQo-P9oGVY9RYuFe_PXK7A-3ZnHJk"
-        },
-        {
-          "url": "https://movieweb.com/ray-gunn-rotten-dec-6-tomatoes-score/",
-          "title": "Scarlett Johansson's New 119-Minute Netflix Sci-Fi Movie Gets Audience Verdict on Rotten Tomatoes",
-          "publisher": "MovieWeb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo6ysV6DyAr3nU0pOb6YG-EDrhF84FSqoMbNLK58NE9GC_ChVmVUPgTvIWfoQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTumSL8QfCBDzt4I5gF0VwVUm28Ns8UufajF6BZswmcAIeksBEj1Sn6yk93pTw"
         }
       ]
     }
