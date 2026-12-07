@@ -3,188 +3,13 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T23:01:15.429507Z",
+  "checked_at": "2026-12-07T23:30:50.217006Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "emmy rossum",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T22:40:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/emmy-rossum-couldnt-bear-physical-082400737.html",
-        "https://www.hollywoodreporter.com/tv/tv-features/emmy-rossum-furious-liz-meriwether-conversation-1236766714/",
-        "https://people.com/emmy-rossum-filming-furious-process-unlearining-touched-12352294"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zxqW_Gaug9PRimmR8eP5aoMua_6sbR4vqQdI7hauzIT3gPGIOHc9J20Vny8",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/emmy-rossum-couldnt-bear-physical-082400737.html",
-          "title": "Emmy Rossum couldn't bear physical touch 'for months' after filming Furious",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zxqW_Gaug9PRimmR8eP5aoMua_6sbR4vqQdI7hauzIT3gPGIOHc9J20Vny8"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/tv/tv-features/emmy-rossum-furious-liz-meriwether-conversation-1236766714/",
-          "title": "Emmy Rossum Struggled to Shake Her ‘Furious’ Character: “I Almost Could Not Be Physically Touched For Months”",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQus4HiAJ6XjvgW3QCDCxclp7KbKB8FTiZS3Opj4yCUvyCWgKMdgvCuXYNH-UY"
-        },
-        {
-          "url": "https://people.com/emmy-rossum-filming-furious-process-unlearining-touched-12352294",
-          "title": "Emmy Rossum Says She ‘Almost Could Not Be Physically Touched for Months’ After Filming Furious",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTd--2IutOPjPc0_axeFKzERfUu_Wy2kswDktJn0CAnW2839tfcHTefZa6udKI"
-        }
-      ]
-    },
-    {
-      "query": "minneapolis ice undercover surveillance recording",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T22:30:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/us-news/2026/dec/07/ice-infiltrated-activist-group-alex-pretti-audio",
-        "https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group",
-        "https://davisvanguard.org/2026/12/minnesota-15-federal-surveillance/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8Ia3zTnXKXGJEKR4Lsx99rQqDXoMDOZZeOH9Z_X8XiT0xfz0aEZ-x1Auqbd8",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/us-news/2026/dec/07/ice-infiltrated-activist-group-alex-pretti-audio",
-          "title": "ICE agent pretended to be outraged over killing of Alex Pretti to join activist group, audio reveals",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8Ia3zTnXKXGJEKR4Lsx99rQqDXoMDOZZeOH9Z_X8XiT0xfz0aEZ-x1Auqbd8"
-        },
-        {
-          "url": "https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group",
-          "title": "Undercover agent faked grief over Pretti killing to infiltrate protest group",
-          "publisher": "MPR News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR90THV4hT_Fv4QdDrv_gHUh3ULWTEPCQNNqSpc9RWX3j4qcV6CSXt500-ct9U"
-        },
-        {
-          "url": "https://davisvanguard.org/2026/12/minnesota-15-federal-surveillance/",
-          "title": "Federal Agents Infiltrated Community Groups and Labor Unions in Expansive Anti-ICE Investigation",
-          "publisher": "Davis Vanguard",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSr8BgQs0SrI3GQ0u23ELKBpAlXNYVxnFk8KqEsT-fPrix4F2_YIpLy3Oro8jI"
-        }
-      ]
-    },
-    {
-      "query": "seahawks schedule",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T22:30:00Z",
-      "related_news_urls": [
-        "https://www.seahawks.com/news/seahawks-elevate-ls-jacob-bobenmoyer-from-practice-squad",
-        "https://www.fieldgulls.com/seattle-seahawks-roster/181646/seahawks-elevate-long-snapper-jacob-bobenmoyer-vs-cowboys-nfl-news",
-        "https://sports.yahoo.com/nfl/articles/seahawks-elevate-long-snapper-jacob-220713023.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTDEPwdMMcipEvetTLfdSKr2iIq_2q3dOLJC77l2MakYfo2il_uso7iSg4FI4",
-      "image_credit": "Seattle Seahawks",
-      "news": [
-        {
-          "url": "https://www.seahawks.com/news/seahawks-elevate-ls-jacob-bobenmoyer-from-practice-squad",
-          "title": "Seahawks Elevate LS Jacob Bobenmoyer From Practice Squad",
-          "publisher": "Seattle Seahawks",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTDEPwdMMcipEvetTLfdSKr2iIq_2q3dOLJC77l2MakYfo2il_uso7iSg4FI4"
-        },
-        {
-          "url": "https://www.fieldgulls.com/seattle-seahawks-roster/181646/seahawks-elevate-long-snapper-jacob-bobenmoyer-vs-cowboys-nfl-news",
-          "title": "Seahawks elevate one practice squad player ahead of game vs. Cowboys",
-          "publisher": "Field Gulls",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdsqqj89D5j9F6p2xK39s9F5D7kGz9VHKSt3NR4QrqOqmFKMFehlLra1zYSwk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/seahawks-elevate-long-snapper-jacob-220713023.html",
-          "title": "Seahawks elevate long snapper Jacob Bobenmoyer for Week 13 vs. Cowboys",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPQpE52lOS3DgqT9XmcwskyMZDIXCYqUTwnauWfPuB-6e2za2NlV2VuQ-7hCc"
-        }
-      ]
-    },
-    {
-      "query": "chris murphy",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T22:30:00Z",
-      "related_news_urls": [
-        "https://www.washingtonpost.com/politics/2026/12/07/sen-chris-murphy-returning-home-after-rehabilitation-stroke/",
-        "https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html",
-        "https://www.ctinsider.com/politics/article/ct-murphy-stroke-senate-vacancy-replacement-22560132.php"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcy0N2syorbNntXcb018Yh0Zl2eTUfzMCBANhzeJiRsxMkHZizPbupyaYNJQY",
-      "image_credit": "The Washington Post",
-      "news": [
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/07/sen-chris-murphy-returning-home-after-rehabilitation-stroke/",
-          "title": "Sen. Chris Murphy returning home after rehabilitation from stroke",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcy0N2syorbNntXcb018Yh0Zl2eTUfzMCBANhzeJiRsxMkHZizPbupyaYNJQY"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/07/us/politics/senator-chris-murphy-stroke-recovery.html",
-          "title": "Chris Murphy Says in Video He’s Recovering From Stroke",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRubmjBtGRY3bmY3HMIFDoD-Celd2YgXL6G3Dm1UGYdtjgYtvyvr1XNfLydgfs"
-        },
-        {
-          "url": "https://www.ctinsider.com/politics/article/ct-murphy-stroke-senate-vacancy-replacement-22560132.php",
-          "title": "Connecticut Sen. Chris Murphy's absence raises a question: What happens if a lawmaker can't serve?",
-          "publisher": "CT Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZ1NjvFahxSgzx4P5IwVOdh86Ogz77fThOALB70EZO9a3NUSl3vSnWgcWuD9c"
-        }
-      ]
-    },
-    {
-      "query": "cboe volatility index",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T22:30:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-        "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/",
-        "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA92wb6KuX-ajDAFc7gFInBKErhkXoRSMJw2p-DxbrpNxrZ1s11dGkBf8YgZQ",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-          "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA92wb6KuX-ajDAFc7gFInBKErhkXoRSMJw2p-DxbrpNxrZ1s11dGkBf8YgZQ"
-        },
-        {
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/",
-          "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-          "publisher": "Investor's Business Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh8KFfRehytdJPdtFBKf2Kr1xX533IPJq-B3aIsIyT-zZp7x2nuEBQoMBu9Wg"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-          "title": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ59bpoW1vJ2X3R0KU-tyYhHFP7GIruEC4XgwSGELzQ53n6OLAFUQE_k3yCTwY"
-        }
-      ]
-    },
-    {
-      "query": "is giannis playing today",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T22:20:00Z",
+      "query": "heat vs pacers",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-07T23:10:00Z",
       "related_news_urls": [
         "https://www.espn.com/nba/preview/_/gameId/401937103",
         "https://www.cbssports.com/betting/news/heat-pacers-prediction-odds-time-2026-nba-picks-best-bets-monday-december-7/",
@@ -217,142 +42,317 @@
       ]
     },
     {
-      "query": "ea iron man game ai disclosure",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T22:20:00Z",
+      "query": "devils vs rangers",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T23:10:00Z",
       "related_news_urls": [
-        "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-        "https://kotaku.com/iron-mans-steam-page-has-nuked-its-gen-ai-disclosure-2001005584",
-        "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/"
+        "https://www.nhl.com/devils/news/topic/game-day/njd-at-nyr/12-07-2026/2026020484/preview",
+        "https://sports.yahoo.com/nhl/articles/mike-sullivan-speaks-highly-jack-222707806.html",
+        "https://vsin.com/nhl/nhl-predictions-expert-picks-on-monday-december-7/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSttIeTR2IQgJ9DvCVtXVaLDYP1LwRz46fdblhCpBPvFnNVAiIRzlxUmd9e7LY",
-      "image_credit": "PC Gamer",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTfXEUs4jrLfDr5PgTdW8_BwCHl0tL30jV4J6YwMmvGxt_vbRr11qmRLhDH_k",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/",
-          "title": "Iron Man AI disclosure appears on Steam listing, is removed just a couple hours later",
-          "publisher": "PC Gamer",
+          "url": "https://www.nhl.com/devils/news/topic/game-day/njd-at-nyr/12-07-2026/2026020484/preview",
+          "title": "Game Preview: Devils at Rangers • Dec 7, 2026 | New Jersey Devils",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSttIeTR2IQgJ9DvCVtXVaLDYP1LwRz46fdblhCpBPvFnNVAiIRzlxUmd9e7LY"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTfXEUs4jrLfDr5PgTdW8_BwCHl0tL30jV4J6YwMmvGxt_vbRr11qmRLhDH_k"
         },
         {
-          "url": "https://kotaku.com/iron-mans-steam-page-has-nuked-its-gen-ai-disclosure-2001005584",
-          "title": "Iron Man’s Steam Page Has Nuked Its Gen-AI Disclosure",
-          "publisher": "Kotaku",
+          "url": "https://sports.yahoo.com/nhl/articles/mike-sullivan-speaks-highly-jack-222707806.html",
+          "title": "Mike Sullivan Speaks Highly Of Jack Hughes, Connor Hellebuyck Ahead Of Devils-Rangers Matchup",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVXodxtYY9HAq_--SlCeWYI-3XPVt43RoxQgdmh4ERfGgWPVOFieCpr0c5mAY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToyufYmPSM1K8U-slTIXim54phQnMrmaXVkHNW-K9-gUhCCXA8OtsD8pnqsn4"
         },
         {
-          "url": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
-          "title": "EA’s Iron Man “May Have” Used Generative AI",
-          "publisher": "GameSpot",
+          "url": "https://vsin.com/nhl/nhl-predictions-expert-picks-on-monday-december-7/",
+          "title": "NHL Predictions: Expert Picks on Monday, December 7",
+          "publisher": "VSiN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSE6ZELv5DNZZ5wHFnGajPi5KzSicQ-5p5cTtrrh6reOaUiqTp_h3JNYyvp9dM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD9psQpg_ePgmZL-4jHdlqOk78KUlOL7p4c22ndaloS0gdk-CCpu9hZTdN1Us"
         }
       ]
     },
     {
-      "query": "pryce tracy",
+      "query": "dak prescott stats",
       "approx_searches": "2000+",
-      "published_at": "2026-12-07T22:10:00Z",
+      "published_at": "2026-12-07T23:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/nebraska/article/nebraska-huskers-football-pryce-tracy-hired-as-offensive-coordinator-matt-rhule-294069733/",
-        "https://omaha.com/sports/huskers/football/article_954d9eb9-b875-46f3-92c6-aef5a473c98e.html",
-        "https://www.si.com/college/nebraska/football/carriker-chronicles-nebraska-s-oc-search-and-bowl-game-updates-01m8qcy46w0m"
+        "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props",
+        "https://www.cbssports.com/betting/news/cowboys-seahawks-prediction-odds-betting-line-time-2026-nfl-week-13-monday-night-football-picks/",
+        "https://www.dallascowboys.com/news/just-8-winning-8-streak-mnf-road-games"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJKKyHvDiP4qAj5MxBloAoR8YJxXuon3Lw80DpI_AKh1VNRge8PGMVt1wOGso",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-l-A6DJF_NfAJf_L9ahhqYcRP89Is7iZb4dQJ-s0l9uirOSyNd2xBsGYkdmA",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props",
+          "title": "Cowboys-Seahawks betting preview: Analysis and the best props to play",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-l-A6DJF_NfAJf_L9ahhqYcRP89Is7iZb4dQJ-s0l9uirOSyNd2xBsGYkdmA"
+        },
+        {
+          "url": "https://www.cbssports.com/betting/news/cowboys-seahawks-prediction-odds-betting-line-time-2026-nfl-week-13-monday-night-football-picks/",
+          "title": "Cowboys vs. Seahawks prediction, odds, time: NFL 'Monday Night Football' matchup by proven model",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQftjPeAv5milJ-K67VMbNKSscg4hzlASMRn85u37ub5xOgCMLAKo6mLmuQUV0"
+        },
+        {
+          "url": "https://www.dallascowboys.com/news/just-8-winning-8-streak-mnf-road-games",
+          "title": "Just 8: Recapping this 8-game MNF road streak",
+          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQARJSEuYZcr5NZff4LzHm46fR8OikU_CUn-ubIdUdIO4EG6xfrxOCpkDRL1oU"
+        }
+      ]
+    },
+    {
+      "query": "blue jackets vs lightning",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/lightning/news/nuts-bolts-opening-a-three-game-homestand-dec-7-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/columbus-blue-jackets-vs-tampa-bay-lightning-prediction-odds-2026-12-07/",
+        "https://sports.yahoo.com/nhl/articles/blue-jackets-vs-lightning-prediction-164803892.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-haJBeYIVAm3RxXJc_m3tPlG2C9XG56QmIoBHtP5_YUJq-bBC3Y9Wk-QCc60",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/lightning/news/nuts-bolts-opening-a-three-game-homestand-dec-7-2026",
+          "title": "Nuts & Bolts: Opening a three-game homestand",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-haJBeYIVAm3RxXJc_m3tPlG2C9XG56QmIoBHtP5_YUJq-bBC3Y9Wk-QCc60"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/columbus-blue-jackets-vs-tampa-bay-lightning-prediction-odds-2026-12-07/",
+          "title": "Columbus Blue Jackets vs Tampa Bay Lightning Prediction, Picks & Odds | 07 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxiM1MecEy6HnV3eyPkba-klQt4k2qGV10ESJGbdktrfT5uyrpVLc9b9ofsQU"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/blue-jackets-vs-lightning-prediction-164803892.html",
+          "title": "Blue Jackets vs Lightning Prediction, Picks, NHL Odds for Monday, December 7",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFVwqN0jTMEJ9M83GKhbFqats8Kbc8cq5IoISkxyjqR1eHOvVCZwPMAXUyQBM"
+        }
+      ]
+    },
+    {
+      "query": "iowa basketball",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T23:10:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/basketball/article/the-breakfast-buffet-indianaiowa-kansas-xavier-booker-294039191/",
+        "https://www.cbssports.com/betting/news/indiana-iowa-prediction-odds-time-2026-college-basketball-picks-best-bets-monday-december-7/",
+        "https://www.insidethehall.com/2026/12/06/game-11-iu-basketball-at-iowa-preview/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaKY5eEsdaaXflhciAlYeCiG5Jm-uhzXB0m3XyydP2Eg4zSMMJmEIAezoMlEk",
       "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://247sports.com/college/nebraska/article/nebraska-huskers-football-pryce-tracy-hired-as-offensive-coordinator-matt-rhule-294069733/",
-          "title": "Nebraska to hire Pryce Tracy as offensive coordinator",
+          "url": "https://247sports.com/college/basketball/article/the-breakfast-buffet-indianaiowa-kansas-xavier-booker-294039191/",
+          "title": "The Breakfast Buffet: Indiana/Iowa, Kansas, Xavier Booker",
           "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJKKyHvDiP4qAj5MxBloAoR8YJxXuon3Lw80DpI_AKh1VNRge8PGMVt1wOGso"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaKY5eEsdaaXflhciAlYeCiG5Jm-uhzXB0m3XyydP2Eg4zSMMJmEIAezoMlEk"
         },
         {
-          "url": "https://omaha.com/sports/huskers/football/article_954d9eb9-b875-46f3-92c6-aef5a473c98e.html",
-          "title": "Nebraska hiring Colorado State offensive coordinator Pryce Tracy as new playcaller",
-          "publisher": "Omaha World-Herald",
+          "url": "https://www.cbssports.com/betting/news/indiana-iowa-prediction-odds-time-2026-college-basketball-picks-best-bets-monday-december-7/",
+          "title": "Indiana vs. Iowa prediction, odds, time: 2026 college basketball picks for Monday, Dec. 7 from advanced model",
+          "publisher": "CBS Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR19khEzBrgmi2UCMZMDArBJLiWu08GK1hKxmAr5wkgu77eAINKyEgihfTXen8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQud2TwzBpHYRzaFSYWXpsib5zFeEeDxClMz3sRUuWdiKwF6R4UX2W_JsbCc-s"
         },
         {
-          "url": "https://www.si.com/college/nebraska/football/carriker-chronicles-nebraska-s-oc-search-and-bowl-game-updates-01m8qcy46w0m",
-          "title": "Carriker Chronicles: Nebraska's OC Search and Bowl Game Updates",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.insidethehall.com/2026/12/06/game-11-iu-basketball-at-iowa-preview/",
+          "title": "Game 11: IU basketball at Iowa preview",
+          "publisher": "Inside the Hall",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6-HPzaZ7V3CYgqCPsMk7LY3cClhHjXXhvlG-K_sWi-v5STMypDyB4GNQ95SM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsVgUd8KZPXhcoj-qs6aEUuzljNnx8YqQqk7rEljsTVbJnDZNYjfOs_mK_rXk"
         }
       ]
     },
     {
-      "query": "sevilla fc vs málaga cf standings",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T22:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cxvg212md2g8t",
-        "https://www.malagacf.com/en/news/sesion-en-el-estadio-antes-del-sevillamalaga",
-        "https://www.goal.com/en-za/news/sevilla-beat-malaga-6-1-in-andalusian-derby-as-fofana-scores-again/blt89e05cf620e515ab"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cxvg212md2g8t",
-          "title": "Sevilla vs Málaga: Spanish La Liga stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.malagacf.com/en/news/sesion-en-el-estadio-antes-del-sevillamalaga",
-          "title": "Training session at the stadium ahead of #SevillaMálaga",
-          "publisher": "Málaga CF",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdy_aD_mQW96u7DZLASufX-tAIwfR3oHlMr5ptLCdOnvDDfScwdIk2HUxq05g"
-        },
-        {
-          "url": "https://www.goal.com/en-za/news/sevilla-beat-malaga-6-1-in-andalusian-derby-as-fofana-scores-again/blt89e05cf620e515ab",
-          "title": "Sevilla beat Malaga 6-1 in Andalusian derby as Fofana scores again",
-          "publisher": "Goal.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsUCU2uB_rbblr8th7l3TNlhq9G2x1Vsd8QOtPNADfXXtgqnTJA88DmLtgFRs"
-        }
-      ]
-    },
-    {
-      "query": "ed sardella",
+      "query": "trump dc golf course injunction battle",
       "approx_searches": "500+",
-      "published_at": "2026-12-07T22:10:00Z",
+      "published_at": "2026-12-07T23:10:00Z",
       "related_news_urls": [
-        "https://www.9news.com/article/life/people/9news-anchor-ed-sardella-dies/73-47d79a95-6f6a-4194-9b99-29efa192dcd7",
-        "https://www.denvergazette.com/2026/12/07/longtime-9news-anchor-ed-sardella-dies/",
-        "https://www.9news.com/video/life/people/remembering-ed-sardella-life-after-retirement/73-06842fc6-6d04-4994-bfa0-f3ac6643b4c1"
+        "https://www.nbcnews.com/politics/trump-administration/trump-doj-permitting-law-east-potomac-golf-course-rcna613301",
+        "https://www.washingtonpost.com/sports/2026/12/07/trump-officials-invoke-new-permitting-reform-law-effort-close-golf-course/",
+        "https://www.wusa9.com/article/sports/golf/national-capital-planning-commission-votes-8-4-to-advance-renovation-plans-east-potomac-golf-links/65-d9e208c8-b98e-44ec-84d6-24aafbb81c75"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX6soz9HEgmS4cR3ckYMJDgvpV7pFdXObqQoyJKd_yGO6lQsPYMtbkY7SOomw",
-      "image_credit": "9News",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-3Er8fsuYMhmVFB_-DOMH_b0QqdO7uhl4SWsrbJomUeXSxbGCY7V7eBRnAUA",
+      "image_credit": "NBC News",
       "news": [
         {
-          "url": "https://www.9news.com/article/life/people/9news-anchor-ed-sardella-dies/73-47d79a95-6f6a-4194-9b99-29efa192dcd7",
-          "title": "Longtime 9NEWS anchor Ed Sardella dies",
-          "publisher": "9News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-doj-permitting-law-east-potomac-golf-course-rcna613301",
+          "title": "DOJ seeks to close East Potomac golf course with new law despite judge’s temporary block",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX6soz9HEgmS4cR3ckYMJDgvpV7pFdXObqQoyJKd_yGO6lQsPYMtbkY7SOomw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-3Er8fsuYMhmVFB_-DOMH_b0QqdO7uhl4SWsrbJomUeXSxbGCY7V7eBRnAUA"
         },
         {
-          "url": "https://www.denvergazette.com/2026/12/07/longtime-9news-anchor-ed-sardella-dies/",
-          "title": "Longtime 9NEWS anchor Ed Sardella dies",
-          "publisher": "Denver Gazette",
+          "url": "https://www.washingtonpost.com/sports/2026/12/07/trump-officials-invoke-new-permitting-reform-law-effort-close-golf-course/",
+          "title": "Trump officials invoke new permitting-reform law in effort to close golf course",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDWI0VF8mFIT7A4L4F__Qsfex_BG2EwKLbE0t6W_BJ_yOdLCeEMt2G4D-BWTE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_IH7_TvIcNgi-29ffKjtZi2AtPpxp796N_fYTLfqIucRqeEB4FZQKB6b5Q9I"
         },
         {
-          "url": "https://www.9news.com/video/life/people/remembering-ed-sardella-life-after-retirement/73-06842fc6-6d04-4994-bfa0-f3ac6643b4c1",
-          "title": "Remembering Ed Sardella | Life after retirement",
-          "publisher": "9News",
+          "url": "https://www.wusa9.com/article/sports/golf/national-capital-planning-commission-votes-8-4-to-advance-renovation-plans-east-potomac-golf-links/65-d9e208c8-b98e-44ec-84d6-24aafbb81c75",
+          "title": "National Capital Planning Commission votes 8-4 to advance renovation plans for East Potomac Golf Links",
+          "publisher": "WUSA9",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIQuMqNpqDNuBwonFgGpceJDHghmGf7cZVVQmMY8DlzzTt1OyZKqG2RGJHHYI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU7e557x9iuvYjXbjD0OijjemsAi_XOrgJhdqP6ymOiLNZ2PMCa1eVe5KMIRE"
+        }
+      ]
+    },
+    {
+      "query": "post cereal recall",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T23:10:00Z",
+      "related_news_urls": [
+        "https://www.prnewswire.com/news-releases/post-consumer-brands-recalls-select-cereal-products-due-to-potential-health-risk-302958357.html",
+        "https://www.10tv.com/article/news/nation-world/post-cereal-recall-choking-dental-injuries/507-e1c301f1-1b3c-495c-a019-5e0ed6c0a91b",
+        "https://www.health.com/cereal-recall-december-2026-12353315"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxvedXKkNKjyU2ijuZ0TeJUcZySFEFmvqTE6qXy5pxbyAoI6g1L9GTjTgdRw",
+      "image_credit": "PR Newswire",
+      "news": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/post-consumer-brands-recalls-select-cereal-products-due-to-potential-health-risk-302958357.html",
+          "title": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk",
+          "publisher": "PR Newswire",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxvedXKkNKjyU2ijuZ0TeJUcZySFEFmvqTE6qXy5pxbyAoI6g1L9GTjTgdRw"
+        },
+        {
+          "url": "https://www.10tv.com/article/news/nation-world/post-cereal-recall-choking-dental-injuries/507-e1c301f1-1b3c-495c-a019-5e0ed6c0a91b",
+          "title": "Post Consumer Brands issues cereal recall after reports of choking and dental injuries",
+          "publisher": "10TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu5egjqU1F6Wg73rbilf6Q_6tsRcvniFV0lWJk3EfV2f-cu7iA8FwilI6YGnA"
+        },
+        {
+          "url": "https://www.health.com/cereal-recall-december-2026-12353315",
+          "title": "FDA Announces Nationwide Cereal Recall After Reports of Choking and Dental Injuries",
+          "publisher": "Health.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdqCr91IhX7Uf4RPTfwUmrK7rZUn6TZreS8vne7HejlTGkuVmianMpv3SpYVw"
+        }
+      ]
+    },
+    {
+      "query": "earthquake now near los angeles, ca",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T23:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html",
+        "https://www.yahoo.com/news/weather-news/articles/another-earthquake-shakes-socal-hotspot-202655431.html",
+        "https://www.dailybulletin.com/2026/12/07/update-dec-7-3-1-magnitude-earthquake-reported-close-to-lucerne-valley-in-san-bernardino-county/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYkkphDenE34jjdz_foixT2vkdZNvwQJVh8VztCfrhDKfQ0CoK0KHURkcuSEA",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html",
+          "title": "Map: 3.1-Magnitude Earthquake Shakes Southern California",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYkkphDenE34jjdz_foixT2vkdZNvwQJVh8VztCfrhDKfQ0CoK0KHURkcuSEA"
+        },
+        {
+          "url": "https://www.yahoo.com/news/weather-news/articles/another-earthquake-shakes-socal-hotspot-202655431.html",
+          "title": "Another earthquake shakes SoCal hotspot miles from massive beach cluster",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJyTbYxC-sjjVhmYEf2tYxvfqb4rR1SNivwy8bFkRqLXRW61u_UXgWMifaP-Q"
+        },
+        {
+          "url": "https://www.dailybulletin.com/2026/12/07/update-dec-7-3-1-magnitude-earthquake-reported-close-to-lucerne-valley-in-san-bernardino-county/",
+          "title": "Update: Dec. 7 – 3.1 magnitude earthquake reported close to Lucerne Valley in San Bernardino County",
+          "publisher": "Daily Bulletin",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf3ZF_IyaibiwoI9n_dUWkP0jmswKYOr2RDWcRp9Rn8lK0PDrAdCbAvZyfodc"
+        }
+      ]
+    },
+    {
+      "query": "la earthquake now",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T23:00:00Z",
+      "related_news_urls": [
+        "https://ktla.com/news/earthquakes/3-2-magnitude-earthquake-strikes-off-the-coast-of-los-angeles/",
+        "https://abc7.com/post/32-magnitude-earthquake-strikes-off-manhattan-beach-usgs-says-latest-string-aftershocks/20126765/",
+        "https://www.latimes.com/california/story/2026-12-06/magnitude-3-2-aftershock-rumbles-off-south-bay-coast"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVCuY89xm3vQaH1yaNVYFunrhHnrhbn8cV8G2PQNSjxF51sQq2-V83gwiQDU4",
+      "image_credit": "KTLA",
+      "news": [
+        {
+          "url": "https://ktla.com/news/earthquakes/3-2-magnitude-earthquake-strikes-off-the-coast-of-los-angeles/",
+          "title": "3.2-magnitude earthquake strikes off the coast of Los Angeles",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVCuY89xm3vQaH1yaNVYFunrhHnrhbn8cV8G2PQNSjxF51sQq2-V83gwiQDU4"
+        },
+        {
+          "url": "https://abc7.com/post/32-magnitude-earthquake-strikes-off-manhattan-beach-usgs-says-latest-string-aftershocks/20126765/",
+          "title": "3.2 magnitude earthquake strikes off Manhattan Beach, USGS says, latest in string of aftershocks",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6VcRDktmlGvXWMqClE4q_j-NSUJgXoL1M5ElUIWIyrMaEjx2CLAOhmVsbjh8"
+        },
+        {
+          "url": "https://www.latimes.com/california/story/2026-12-06/magnitude-3-2-aftershock-rumbles-off-south-bay-coast",
+          "title": "Magnitude 3.2 aftershock rumbles off the South Bay coast",
+          "publisher": "Los Angeles Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfT2WCKi134N7S04OWi4GHB9a8d4h3Ytl76yl4zV-pe43VFIumzMge0B3NolA"
+        }
+      ]
+    },
+    {
+      "query": "katie britt",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T23:00:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/videos/sen-katie-britts-husband-spills-201354181.html",
+        "https://www.tmz.com/2026/12/07/katie-britt-and-nfl-husband-wesley-talk-about-relationship/",
+        "https://yellowhammernews.com/alabama-farmers-federation-honors-katie-britt-and-jimmy-rane-for-service-to-agriculture/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS04QpZiSzXiQjgtxzZRvDia00ly-Ooiah1F3wBNuXfJBggdAmi6djSlEyDz08",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/videos/sen-katie-britts-husband-spills-201354181.html",
+          "title": "Sen. Katie Britt's Husband Spills the Details on How He Landed Her",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS04QpZiSzXiQjgtxzZRvDia00ly-Ooiah1F3wBNuXfJBggdAmi6djSlEyDz08"
+        },
+        {
+          "url": "https://www.tmz.com/2026/12/07/katie-britt-and-nfl-husband-wesley-talk-about-relationship/",
+          "title": "Sen. Katie Britt Blushes as NFL Alum Husband Reveals How He Won Her Over",
+          "publisher": "TMZ",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToivOOv25-AbdUBJ8kAhXZr_AvYxOT3Djq8N8K45md2IcXyJTXK6g2KM7dERA"
+        },
+        {
+          "url": "https://yellowhammernews.com/alabama-farmers-federation-honors-katie-britt-and-jimmy-rane-for-service-to-agriculture/",
+          "title": "Alabama Farmers Federation honors Katie Britt and Jimmy Rane for service to agriculture",
+          "publisher": "Yellowhammer News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbsvCjApLjv2TBN6zNFSMDPc0qZgUNOSDH7RIW0ZqqAKaBTh9y_czyxYxLUGI"
         }
       ]
     }
