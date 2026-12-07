@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-07T14:32:41.272914Z",
+  "checked_at": "2026-12-07T15:04:17.282620Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -52,6 +52,30 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "dHP_SOhVazc",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "video_id": "dHP_SOhVazc",
+      "video_title": "NEW TRAILER for 'Spider-Man: Beyond the Spider-Verse' (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-07T14:26:18Z",
+      "source_url": "https://www.youtube.com/watch?v=dHP_SOhVazc",
+      "poster": "https://i.ytimg.com/vi/dHP_SOhVazc/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "BUbRaMWUe9k",
+      "title": "Road House 2",
+      "video_id": "BUbRaMWUe9k",
+      "video_title": "Road House 2 Teaser Trailer (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-07T14:24:33Z",
+      "source_url": "https://www.youtube.com/watch?v=BUbRaMWUe9k",
+      "poster": "https://i.ytimg.com/vi/BUbRaMWUe9k/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "aP4XFvfiUT4",
