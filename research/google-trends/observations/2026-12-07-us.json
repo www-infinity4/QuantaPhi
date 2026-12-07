@@ -3,17 +3,166 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T13:01:24.088583Z",
+  "checked_at": "2026-12-07T13:31:05.179735Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "mindy kaling",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T13:10:00Z",
+      "related_news_urls": [
+        "https://www.vogue.com/slideshow/ralph-lauren-holiday-market-experience-los-angeles-2026",
+        "https://variety.com/gallery/kacey-musgraves-ralph-lauren-holiday-pop-up-celeb-photos/",
+        "https://esquire.com.au/ralph-lauren-christmas-2/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSp4eEBYWvGk13e8RqrXHyQIgLvtxusoLJcYCa02oHhanp4d6mxHpjlvRLVFVA",
+      "image_credit": "Vogue",
+      "news": [
+        {
+          "url": "https://www.vogue.com/slideshow/ralph-lauren-holiday-market-experience-los-angeles-2026",
+          "title": "Ralph Lauren and Kacey Musgraves Ring In the Holiday Season on the West Coast",
+          "publisher": "Vogue",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSp4eEBYWvGk13e8RqrXHyQIgLvtxusoLJcYCa02oHhanp4d6mxHpjlvRLVFVA"
+        },
+        {
+          "url": "https://variety.com/gallery/kacey-musgraves-ralph-lauren-holiday-pop-up-celeb-photos/",
+          "title": "Kacey Musgraves On Stage and More Celeb Photos From the Ralph Lauren Holiday Pop-Up Opening",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuNYv8hH4i0GZRu8Ub0p0wVNDK-l1HHrY9qgTKhrtDP_v35fqosVfcAKOrik0"
+        },
+        {
+          "url": "https://esquire.com.au/ralph-lauren-christmas-2/",
+          "title": "The ultimate Christmas gift guide, Ralph Lauren style",
+          "publisher": "Esquire Australia",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkiU0YFBOVl5BvU1L52xOD_ruj-SqJi315Eqxe6Jy8mMXlk--4JZIklfxcFEQ"
+        }
+      ]
+    },
+    {
+      "query": "inheritance",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T13:10:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
+        "https://www.legal500.com/intelligence/united-kingdom/tax/a-premature-sigh-of-relief",
+        "https://www.actuarialpost.co.uk/article/10-pension-changes-coming-by-2030-28515.htm"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvwtBYSifxIAQEi1_2QlriIgLh_t6K6vo7KzSdXskSUjRCTZ2AQEy6C2GXRy0",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
+          "title": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvwtBYSifxIAQEi1_2QlriIgLh_t6K6vo7KzSdXskSUjRCTZ2AQEy6C2GXRy0"
+        },
+        {
+          "url": "https://www.legal500.com/intelligence/united-kingdom/tax/a-premature-sigh-of-relief",
+          "title": "A Premature Sigh Of Relief…",
+          "publisher": "Legal 500",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRT-kVxNSh910YtsHait7VAJYPt2e1XJukQowZIsAkZfI4LXbjwCIzFagLo-MM"
+        },
+        {
+          "url": "https://www.actuarialpost.co.uk/article/10-pension-changes-coming-by-2030-28515.htm",
+          "title": "10 pension changes coming by 2030",
+          "publisher": "Actuarial Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQJukl0fWiuT0Jk0B_eTiArpEg_hqKwyOgofbHYNJk-dwpWpsYOncmIipjxP0"
+        }
+      ]
+    },
+    {
+      "query": "gta vi",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T13:00:00Z",
+      "related_news_urls": [
+        "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+        "https://www.globaltimes.cn/page/202612/1375599.shtml",
+        "https://www.straitstimes.com/asia/east-asia/grand-theft-auto-vi-sparks-china-backlash-over-depiction-of-taiwan-flag"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv9ccZrwXPM7flj3yulB2U6zfOO9QXg8hr8Zsa1XfIMQ9Xrdu-ym6LqJTqTG4",
+      "image_credit": "Tom's Hardware",
+      "news": [
+        {
+          "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+          "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers — state media outlet Global Times criticizes a game that's illegal to purchase or play in China",
+          "publisher": "Tom's Hardware",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv9ccZrwXPM7flj3yulB2U6zfOO9QXg8hr8Zsa1XfIMQ9Xrdu-ym6LqJTqTG4"
+        },
+        {
+          "url": "https://www.globaltimes.cn/page/202612/1375599.shtml",
+          "title": "GTA6 sparks controversy in China over erroneous flag concerning Taiwan region, with players calling for correction",
+          "publisher": "Global Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD9eib0sdMlmchRQYxQUGprjbND6CI7XDbr8S-CsAU0Rjoxm5DGFgH0rsQjtY"
+        },
+        {
+          "url": "https://www.straitstimes.com/asia/east-asia/grand-theft-auto-vi-sparks-china-backlash-over-depiction-of-taiwan-flag",
+          "title": "Grand Theft Auto VI sparks China backlash over depiction of Taiwan flag",
+          "publisher": "The Straits Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSo8HIzROv6kQGIMB4WSRlKrhRrjXwFl-5wkezutHMBiC6fP_q_GYQLrjwlIJo"
+        }
+      ]
+    },
+    {
+      "query": "japan u-17 vs france u-17",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T13:00:00Z",
+      "related_news_urls": [
+        "https://bolavip.com/en/soccer/japan-u17-vs-france-u17-how-to-watch-live-stream-tv-channel-and-time-for-a-u-17-world-cup-game-on-december-7-2026",
+        "https://www.thestatszone.com/japan-vs-france-preview-prediction-2026-fifa-u-17-world-cup-quarter-final-248788",
+        "https://www.vietnam.vn/en/lich-dau-tu-ket-u-17-world-cup-moi-nhat-nhat-ban-gay-soc-truoc-nguoi-phap"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsrJBpRmhm71-dny8J3pXmGPD8pZ0fLSDwWyRm6KoXcimHuuRsQwFgPXA_qY0",
+      "image_credit": "Bolavip US",
+      "news": [
+        {
+          "url": "https://bolavip.com/en/soccer/japan-u17-vs-france-u17-how-to-watch-live-stream-tv-channel-and-time-for-a-u-17-world-cup-game-on-december-7-2026",
+          "title": "Japan U17 vs France U17: How to watch, Live Stream, TV Channel and Time for a U-17 World Cup game on Decemb...",
+          "publisher": "Bolavip US",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsrJBpRmhm71-dny8J3pXmGPD8pZ0fLSDwWyRm6KoXcimHuuRsQwFgPXA_qY0"
+        },
+        {
+          "url": "https://www.thestatszone.com/japan-vs-france-preview-prediction-2026-fifa-u-17-world-cup-quarter-final-248788",
+          "title": "Japan vs France Preview & Prediction | 2026 FIFA U-17 World Cup | Quarter-Final",
+          "publisher": "The Stats Zone",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLZRTWTChjkVSWeHrm82Kw4_1xmn1ZhfYEHS8RC1QUABiuOOWeCEVicRE-NYg"
+        },
+        {
+          "url": "https://www.vietnam.vn/en/lich-dau-tu-ket-u-17-world-cup-moi-nhat-nhat-ban-gay-soc-truoc-nguoi-phap",
+          "title": "Latest U.17 World Cup quarter-final schedule: Will Japan cause an upset against France?",
+          "publisher": "Vietnam.vn",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoQE1zpaFwTEJs5jbvNJ67jzYQumkCQ9l2fHMchJy8ENspBUaxAM7crV9X9nE"
+        }
+      ]
+    },
+    {
+      "query": "norovirus",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T13:00:00Z",
+      "related_news_urls": [],
+      "image_url": null,
+      "image_credit": "",
+      "news": []
+    },
     {
       "query": "ayesha curry",
       "approx_searches": "500+",
       "published_at": "2026-12-07T12:40:00Z",
       "related_news_urls": [
         "https://www.si.com/onsi/athlete-lifestyle/stephen-curry-entrepreneur-wife-ayesha-teases-new-beauty-collection-release-of-feature-film",
-        "https://www.yahoo.com/entertainment/celebrity/articles/stephen-currys-entrepreneur-wife-ayesha-191801489.html",
-        "https://bleacherreport.com/articles/25541817-stephen-curry-reveals-surprising-artists-topped-his-2026-spotify-wrapped"
+        "https://bsinews.id/en/ayesha-curry-beauty-launch-family-updates",
+        "https://www.yahoo.com/entertainment/celebrity/articles/stephen-currys-entrepreneur-wife-ayesha-191801489.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjcXXODtRYvNknG3zk1VD5GMd4lZuGArbYiSehg_ti6QnharJs7w3z9F33kk",
       "image_credit": "Sports Illustrated",
@@ -26,18 +175,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjcXXODtRYvNknG3zk1VD5GMd4lZuGArbYiSehg_ti6QnharJs7w3z9F33kk"
         },
         {
+          "url": "https://bsinews.id/en/ayesha-curry-beauty-launch-family-updates",
+          "title": "Ayesha Curry Teases Beauty Launch as Stephen Shares Family Updates",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKHztRCEzKjZCj73DsQP-Cz_jpWWtH0Ehg646U8M8YwyV079T3Rk90bRz88oY"
+        },
+        {
           "url": "https://www.yahoo.com/entertainment/celebrity/articles/stephen-currys-entrepreneur-wife-ayesha-191801489.html",
           "title": "Stephen Curry's Entrepreneur Wife Ayesha Teases New Beauty Collection After Release of Feature Film",
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvOAqivoAWt_71KGbBAEgnJe4HzGtIjMl6EwrI4ilo46YLOq4Jg2dzSLAw50Q"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25541817-stephen-curry-reveals-surprising-artists-topped-his-2026-spotify-wrapped",
-          "title": "Stephen Curry Reveals Surprising Artists That Topped His 2026 'Spotify Wrapped'",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfNn1PW4eXghgdbH-bw8HOMiH_2B43gRih2SrCB9k3N8-HKQy2CY-7NsQy_Qk"
         }
       ]
     },
@@ -46,68 +195,103 @@
       "approx_searches": "500+",
       "published_at": "2026-12-07T12:40:00Z",
       "related_news_urls": [
-        "https://www.axios.com/2026/12/07/nvidia-huang-accounting-congress",
-        "https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3",
-        "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+        "https://www.hodinkee.com/articles/a-new-book-from-roger-w-smith-published-by-us-at-hodinkee",
+        "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
+        "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCdFDw-9SFnj6FjXvEtM-icoXmzJWoVFFduxI8gYt-Hm9r0FuITFZWdxFTdOg",
-      "image_credit": "Axios",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU7wzk5GVjEKD3Q4X2gyXNFQ6XIp3lwmU6Gymqsf_6H9fxK0Tc-jDmP1u0tnI",
+      "image_credit": "Hodinkee",
       "news": [
         {
-          "url": "https://www.axios.com/2026/12/07/nvidia-huang-accounting-congress",
-          "title": "Nvidia to face more pressure from lawmakers, investors",
+          "url": "https://www.hodinkee.com/articles/a-new-book-from-roger-w-smith-published-by-us-at-hodinkee",
+          "title": "Introducing \"The Pursuit Of Time,\" A New Book From Roger W. Smith OBE, Published By Hodinkee",
+          "publisher": "Hodinkee",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU7wzk5GVjEKD3Q4X2gyXNFQ6XIp3lwmU6Gymqsf_6H9fxK0Tc-jDmP1u0tnI"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
+          "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZY-yphpr4C3CbRGPDlVXo9B94o4EWS8zYSy8008W8oaaCffgVoGMzfpkjG-M"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement",
+          "title": "Schumer's audacious last act",
           "publisher": "Axios",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCdFDw-9SFnj6FjXvEtM-icoXmzJWoVFFduxI8gYt-Hm9r0FuITFZWdxFTdOg"
-        },
-        {
-          "url": "https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3",
-          "title": "Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZEsIlyUtvLQF2qW0C_bxJIcNAcxMnjNQ_KM2ThV-8-Eq6B-IykVBKuhKLT0k"
-        },
-        {
-          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
-          "title": "Nvidia CFO says export curbs, leadership turmoil have not dented growth plans",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2uIEAKzDzGHiyDR2EscC6AgmCWOeZB0QdaJjtcEBabKVy5_caSgdeJVtSgy4"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNfU-yp8m6XmKdMd0OaQw58CyfsNbwwKzDsnJ372PsZe4t2qGuQQcc2zgL06E"
         }
       ]
     },
     {
-      "query": "wall street federal reserve data critique",
-      "approx_searches": "100+",
+      "query": "december 7th",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T12:40:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
-        "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-        "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/"
+        "https://flxweather.com/2026/12/06/weather-planner-monday-december-7-2026/",
+        "https://www.yahoo.com/news/videos/monday-morning-forecast-cool-weather-113036683.html",
+        "https://www.newschannel5.com/weather/december-7-2026-clearing-skies-and-a-quiet-week-ahead"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY8M7j1H--FzljV3pKXcnJ1MmdneLi9YOOPTl_5aHddI646QAw7Vms_3fPBcE",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrsSXkzWSC5sVcQv6eNqHMrJ2pAKtp9SHx3J5M5vk55mG9exHfHPNFKwEMFY",
+      "image_credit": "Finger Lakes Weather",
       "news": [
         {
-          "url": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
-          "title": "The Fed is set to raise rates this week. Its next move is less clear.",
-          "publisher": "Yahoo Finance",
+          "url": "https://flxweather.com/2026/12/06/weather-planner-monday-december-7-2026/",
+          "title": "Weather Planner: Monday, December 7, 2026",
+          "publisher": "Finger Lakes Weather",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY8M7j1H--FzljV3pKXcnJ1MmdneLi9YOOPTl_5aHddI646QAw7Vms_3fPBcE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrsSXkzWSC5sVcQv6eNqHMrJ2pAKtp9SHx3J5M5vk55mG9exHfHPNFKwEMFY"
         },
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-          "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-          "publisher": "Bloomberg",
+          "url": "https://www.yahoo.com/news/videos/monday-morning-forecast-cool-weather-113036683.html",
+          "title": "Monday Morning Forecast: Cool Weather Returns; Midweek Rain Chances",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThPVFumZhVRc2kDN3CYssBoiQAGvv4S6kmGWyr0d1HE_jDCf6xEsMuP3z6Gg0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyt4Orr-vfCtcqXvTxPVtLoZnrk6sHtS0lpWuDg8J1XG1YqgwqVirq06FUG-k"
         },
         {
-          "url": "https://www.reuters.com/business/jobs-report-may-resurface-fed-debate-over-health-us-labor-market-wont-stop-rate-2026-12-07/",
-          "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
-          "publisher": "Reuters",
+          "url": "https://www.newschannel5.com/weather/december-7-2026-clearing-skies-and-a-quiet-week-ahead",
+          "title": "December 7, 2026: Clearing Skies and a Quiet Week Ahead",
+          "publisher": "News Channel 5 Nashville",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaK3Pp8cJXr41Ab1h5IeF49I0LsMJPcWW_6cXo32_q5pHzwJXjMJPPjaLMe7Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl4hnAw-qSTLVytZXwH6mb3K3U7pMVJ4Y7dBsjNydCpWOve805cO7Pr3UuLFI"
+        }
+      ]
+    },
+    {
+      "query": "marlyne barrett chicago med tribute",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T12:40:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/c6vg2j2x92dno",
+        "https://abc7chicago.com/story/marlyne-barrett-dies-48-chicago-med-stars-pay-tribute/20127779/",
+        "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWSpjmRE3H4UYVUDC_jn0gFZ--xA1HQBgKQrZ6qsxdqZYWnsM0S3d0pliLeaY",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/c6vg2j2x92dno",
+          "title": "Chicago Med star Marlyne Barrett dies aged 48",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWSpjmRE3H4UYVUDC_jn0gFZ--xA1HQBgKQrZ6qsxdqZYWnsM0S3d0pliLeaY"
+        },
+        {
+          "url": "https://abc7chicago.com/story/marlyne-barrett-dies-48-chicago-med-stars-pay-tribute/20127779/",
+          "title": "Marlyne Barrett dies at 48: 'Chicago Med' stars pay tribute",
+          "publisher": "ABC7 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSIfGqbLgN9wsgWLblipn5YRe1WBe_Z8VRv8wJMDCEm4G-aDak23ual-huRq0"
+        },
+        {
+          "url": "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079",
+          "title": "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNsyVk4iDR4mjk1zVilIbwt7DYEpKhk09uvWBj3NOmV99RmGpsiTR55c7Sw-8"
         }
       ]
     },
@@ -118,7 +302,7 @@
       "related_news_urls": [
         "https://finance.yahoo.com/markets/stocks/articles/everyone-watching-eli-lilly-weight-151750279.html",
         "https://247wallst.com/investing/2026/12/04/if-you-invest-10000-in-eli-lilly-today-heres-what-it-could-be-worth-by-2030/",
-        "https://ca.investing.com/news/stock-market-news/eli-lilly-stock-initiated-at-outperform-by-william-blair-on-obesity-alzheimers-outlook-93CH-4998717"
+        "https://uk.investing.com/news/stock-market-news/eli-lilly-stock-initiated-at-outperform-by-william-blair-on-obesity-alzheimers-outlook-93CH-5021770"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS30o3v_1poW5ZE2cJZNKdcD3UjeCUCOf0dwqp8SyYCSI3g4QAE0dBm-9YD5rY",
       "image_credit": "Yahoo Finance",
@@ -138,221 +322,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0FrxdWEIk4x_YGTJqE0lqi_vfTWWOWu7haPkYxMu5CD5iNfhM3_gs28v4Wf8"
         },
         {
-          "url": "https://ca.investing.com/news/stock-market-news/eli-lilly-stock-initiated-at-outperform-by-william-blair-on-obesity-alzheimers-outlook-93CH-4998717",
+          "url": "https://uk.investing.com/news/stock-market-news/eli-lilly-stock-initiated-at-outperform-by-william-blair-on-obesity-alzheimers-outlook-93CH-5021770",
           "title": "Eli Lilly stock initiated at Outperform by William Blair on obesity, Alzheimer’s outlook",
-          "publisher": "Investing.com Canada",
+          "publisher": "Investing.com UK",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSQnXQJyaCuRW24vH6KSI8zzBOcz1IF-J7WGC91mHN68kaOz6H7nBS0pYS57A"
-        }
-      ]
-    },
-    {
-      "query": "josephine movie",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T12:30:00Z",
-      "related_news_urls": [
-        "https://www.sfgate.com/sf-culture/article/josephine-review-22563369.php",
-        "https://www.hollywoodreporter.com/movies/movie-features/channing-tatum-gemma-chan-josephine-feature-1236767910/",
-        "https://www.usatoday.com/story/entertainment/movies/2026/12/04/gemma-chan-interview-josephine-sexual-assault/93017593007/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe3f5MQtW6Q0hGcHLwScnY3DoElXE4IAsbAUVkoExaGhbQS0meWcWy3h4VwK4",
-      "image_credit": "SFGATE",
-      "news": [
-        {
-          "url": "https://www.sfgate.com/sf-culture/article/josephine-review-22563369.php",
-          "title": "'Josephine' is a San Francisco-set 'masterpiece' that's making film critics swoon",
-          "publisher": "SFGATE",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe3f5MQtW6Q0hGcHLwScnY3DoElXE4IAsbAUVkoExaGhbQS0meWcWy3h4VwK4"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/channing-tatum-gemma-chan-josephine-feature-1236767910/",
-          "title": "Channing Tatum and Gemma Chan Had Never Made a Movie Like ‘Josephine.’ They Had to Fight For It",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ3Jm-4guUGv-OgKCWOylfsT3lGKETzxD_CGucRRu36G0C9VFNgrVTuDrkTno"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/04/gemma-chan-interview-josephine-sexual-assault/93017593007/",
-          "title": "Gemma Chan reveals why her harrowing film 'Josephine' struck a nerve",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5BmLFluO1YqUaCf5R1MQlLw_x744LnKDrQrZ2wHdJvabpxXxlP29yWRZlpd4"
-        }
-      ]
-    },
-    {
-      "query": "kennedy center honors 2026",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T12:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-        "https://www.today.com/video/2026-kennedy-center-honors-to-take-place-at-different-venue-274764357573",
-        "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQUjUSIKkYP24keB-_QG9LhIrwjEEKaUSwUY-9hHK4urtTaq9I8OXaE47sXo",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-          "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQUjUSIKkYP24keB-_QG9LhIrwjEEKaUSwUY-9hHK4urtTaq9I8OXaE47sXo"
-        },
-        {
-          "url": "https://www.today.com/video/2026-kennedy-center-honors-to-take-place-at-different-venue-274764357573",
-          "title": "2026 Kennedy Center Honors to Take Place at Different Venue",
-          "publisher": "TODAY.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6aXJ-rt-SKHcWBvRPhUFEuL6hrZ0_Eh68pH0GEZ4Y82qq1EEykTIXph22h24"
-        },
-        {
-          "url": "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/",
-          "title": "Trump shares rendering of transformed, neoclassical Kennedy Center",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSI5ZNFyGIjQ84GBk1HdyG1KgWsihHtTSUXDbrhekxpUwPvSeWBdHVea3LbwI8"
-        }
-      ]
-    },
-    {
-      "query": "alexandria ocasio-cortez",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T12:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
-        "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement",
-        "https://www.politico.com/news/2026/12/06/schumer-to-retire-01195030"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZY-yphpr4C3CbRGPDlVXo9B94o4EWS8zYSy8008W8oaaCffgVoGMzfpkjG-M",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
-          "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZY-yphpr4C3CbRGPDlVXo9B94o4EWS8zYSy8008W8oaaCffgVoGMzfpkjG-M"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement",
-          "title": "Schumer's audacious last act",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNfU-yp8m6XmKdMd0OaQw58CyfsNbwwKzDsnJ372PsZe4t2qGuQQcc2zgL06E"
-        },
-        {
-          "url": "https://www.politico.com/news/2026/12/06/schumer-to-retire-01195030",
-          "title": "Chuck Schumer to retire",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb03DqMRsoHXrLketRC8L_pIPNFXvz7KCiHmT1_Z9j6ROEwE3-mo-Yx5a2-1Q"
-        }
-      ]
-    },
-    {
-      "query": "wordle dec 7",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T12:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/07/crosswords/wordle-review-1998.html",
-        "https://www.limapagi.id/en/wordle-smoky-puzzle-december-eight",
-        "https://www.forbes.com/sites/erikkain/2026/12/06/wordle-hints-clues-answer-monday-december-7/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOe9N_lIDT62Ktc0xiD8fdP339fhOqB_4CI-iR9TjblOIw8S8SmqA-dXibowc",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/07/crosswords/wordle-review-1998.html",
-          "title": "Today’s Wordle Hints for December 8, 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOe9N_lIDT62Ktc0xiD8fdP339fhOqB_4CI-iR9TjblOIw8S8SmqA-dXibowc"
-        },
-        {
-          "url": "https://www.limapagi.id/en/wordle-smoky-puzzle-december-eight",
-          "title": "Wordle Puzzle SMOKY Challenges Players on December 8",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtOiGBOTQiwEb93q60noFU8aTB1RLUPtBE9t0dOETcgfDs7oloBhZhP33j2BM"
-        },
-        {
-          "url": "https://www.forbes.com/sites/erikkain/2026/12/06/wordle-hints-clues-answer-monday-december-7/",
-          "title": "Today’s Wordle #1997 Hints, Clues And Answer For Monday, December 7",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROh6VwHVMCGgMeuZmdVI3qHN6COTca6AocJqEKCUzCHb_dId7DY5wELNIgm1Q"
-        }
-      ]
-    },
-    {
-      "query": "spcx stock",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T12:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
-        "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/",
-        "https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
-          "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/",
-          "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFhlhsUDwVXlsP3HDWE3qiCdbjEXT_-mR6RIDD8s7FF90viDqGzb3j6221uGI"
-        },
-        {
-          "url": "https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as",
-          "title": "US Stock Market Update | SpaceX (SPCX.US) Falls Over 5% as Merger with Tesla Enters Evaluation Stage Without Agreement Reached",
-          "publisher": "Moomoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST2Z4xmER-thyiZBdRsJ_PrUQ5lm3bJGxRgab2ZFDKjEIVMgpaOe4YVTqU3ag"
-        }
-      ]
-    },
-    {
-      "query": "julian sayin ohio state future",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T12:20:00Z",
-      "related_news_urls": [
-        "https://www.cleveland.com/buckeye-talk-podcast/2026/12/julian-sayins-future-at-ohio-state-is-less-certain-than-you-thought.html",
-        "https://www.dispatch.com/story/sports/college/football/2026/12/02/julian-sayin-ohio-state-football-nfl-draft-decision/93052767007/",
-        "https://www.newsbreak.com/essentially-sports-363861119/5045839801280-osu-legend-sends-luke-fahey-message-to-ryan-day-as-hc-awaits-julian-sayin-s-decision"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9lzLL7M0NlLbvsXDwY-kkiSuFT-2-O0UKfe1kRkpC0gika89QuSsi5qGDrFU",
-      "image_credit": "Cleveland.com",
-      "news": [
-        {
-          "url": "https://www.cleveland.com/buckeye-talk-podcast/2026/12/julian-sayins-future-at-ohio-state-is-less-certain-than-you-thought.html",
-          "title": "Julian Sayin’s future at Ohio State is less certain than you thought",
-          "publisher": "Cleveland.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9lzLL7M0NlLbvsXDwY-kkiSuFT-2-O0UKfe1kRkpC0gika89QuSsi5qGDrFU"
-        },
-        {
-          "url": "https://www.dispatch.com/story/sports/college/football/2026/12/02/julian-sayin-ohio-state-football-nfl-draft-decision/93052767007/",
-          "title": "Ryan Day says Ohio State football QB Julian Sayin nearing decision on future",
-          "publisher": "The Columbus Dispatch",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSprT2h6wL3Z0egUPx0lYNy0qr7jvr4GLrPIdjO5XPYduHK1OXK_aAMh6c5bLM"
-        },
-        {
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5045839801280-osu-legend-sends-luke-fahey-message-to-ryan-day-as-hc-awaits-julian-sayin-s-decision",
-          "title": "OSU Legend Sends Luke Fahey Message to Ryan Day As HC Awaits Julian Sayin's Decision",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3ZWdIJ-VOQVNkKKD1ve3k4j8K31-hYzEh_EHEapbedcmH7TuZov9jBONa6FU"
         }
       ]
     }
