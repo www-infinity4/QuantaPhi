@@ -38,6 +38,7 @@ jobs:
       - name: Test signed Google Gemini and existing card behavior
         run: |
           node --check workers/infinity-rogers/worker.js
+          node --test test/rogers-watson-text.test.mjs
           node --check workers/infinity-rogers/gemini-card.mjs
           node --check workers/infinity-rogers/claude-steward.mjs
           node --check claude-card.js
