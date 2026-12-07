@@ -6,6 +6,8 @@
 name = "infinity-rogers"
 main = "worker.js"
 compatibility_date = "2026-08-23"
+# Live Watson canary requires public cross-account fetch and redirect rejection.
+compatibility_flags = ["global_fetch_strictly_public", "fetch_redirect_error"]
 keep_vars = true
 
 [ai]
