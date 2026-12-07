@@ -2,9 +2,25 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-07T05:34:19.480926Z",
+  "checked_at": "2026-12-07T06:10:05.735454Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
+    {
+      "id": "WH-fYFfrt7A",
+      "title": "Ray Gunn",
+      "video_id": "WH-fYFfrt7A",
+      "video_title": "Ray Gunn Trailer #2 (2026)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-11-12T15:01:11Z",
+      "source_url": "https://www.youtube.com/watch?v=WH-fYFfrt7A",
+      "poster": "https://i.ytimg.com/vi/WH-fYFfrt7A/hqdefault.jpg",
+      "google_trending": true,
+      "trend_query": "scarlett johansson ray gunn netflix",
+      "trend_checked_at": "2026-12-07T06:01:29.093717Z",
+      "trend_published_at": "2026-12-07T05:10:00Z",
+      "approx_searches": "200+"
+    },
     {
       "id": "gKiWSvAjNG0",
       "title": "Clashing Through the Snow",
@@ -419,18 +435,6 @@
       "published_at": "2026-11-12T17:50:37Z",
       "source_url": "https://www.youtube.com/watch?v=Ivhrckwuag0",
       "poster": "https://i.ytimg.com/vi/Ivhrckwuag0/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "WH-fYFfrt7A",
-      "title": "Ray Gunn",
-      "video_id": "WH-fYFfrt7A",
-      "video_title": "Ray Gunn Trailer #2 (2026)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-12T15:01:11Z",
-      "source_url": "https://www.youtube.com/watch?v=WH-fYFfrt7A",
-      "poster": "https://i.ytimg.com/vi/WH-fYFfrt7A/hqdefault.jpg",
       "google_trending": false
     },
     {
