@@ -3,356 +3,340 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T01:01:37.387090Z",
+  "checked_at": "2026-12-07T01:31:44.144595Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "vikings nfl standings",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-07T00:40:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026",
-        "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-        "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026",
-          "title": "Notable injuries, news from Sunday's Week 13 games: Lions' Penei Sewell believed to have MCL sprain",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s"
-        },
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-          "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcvIqAxX3K_rbg2H_PRm2huTqfx0IAlNYQyUHBiNrUHOnaYTxYiiSPp7skkiw"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
-          "title": "Week 13 NFL injury news, live updates: Jahmyr Gibbs carted to locker room with ankle injury; Jayden Daniels, Michael Penix Jr., Carson Schwesinger ruled out with injuries",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuLxvfXfv9bMVJc1N8TfAQEVG00L3miKdKV9iEfY1NlUGZ983aXfyEb9mRB_0"
-        }
-      ]
-    },
-    {
-      "query": "panthers nfl standings",
+      "query": "kings vs nuggets",
       "approx_searches": "5000+",
-      "published_at": "2026-12-07T00:40:00Z",
+      "published_at": "2026-12-07T01:00:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch",
-        "https://www.panthers.com/news/four-takeaways-from-friday-including-chuba-hubbard-s-importance-and-the-health-of-the-offensive-tackles",
-        "https://www.rotoballer.com/player-news/chuba-hubbard-should-be-confidently-started-in-week-13-versus-tough-vikings-defense/2012843"
+        "https://www.espn.com/nba/preview/_/gameId/401937102",
+        "https://www.denverstiffs.com/preview-denver-nuggets-come-home-to-take-on-hapless-sacramento-kings/",
+        "https://www.sportsgambler.com/betting-tips/basketball/sacramento-kings-vs-denver-nuggets-prediction-odds-6831981/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG3sGthI47wtiNaSUdOMSwur1Rk_VvBK7bRLkVP8HhxcyiMWpd3_SfuXIdy5M",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ79w_OfHvCUiblKcZAykI-NdJ8Abn51SozIlh0l5kQvzkhcnO_Jy_0v2jm_A",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch",
-          "title": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "url": "https://www.espn.com/nba/preview/_/gameId/401937102",
+          "title": "Kings vs. Nuggets (Dec 6, 2026) Pregame",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG3sGthI47wtiNaSUdOMSwur1Rk_VvBK7bRLkVP8HhxcyiMWpd3_SfuXIdy5M"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ79w_OfHvCUiblKcZAykI-NdJ8Abn51SozIlh0l5kQvzkhcnO_Jy_0v2jm_A"
         },
         {
-          "url": "https://www.panthers.com/news/four-takeaways-from-friday-including-chuba-hubbard-s-importance-and-the-health-of-the-offensive-tackles",
-          "title": "Four takeaways from Friday, including Chuba Hubbard's importance, and the health of the offensive tackles",
-          "publisher": "Carolina Panthers",
+          "url": "https://www.denverstiffs.com/preview-denver-nuggets-come-home-to-take-on-hapless-sacramento-kings/",
+          "title": "Preview: Denver Nuggets come home to take on hapless Sacramento Kings",
+          "publisher": "Denver Stiffs",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmGBXW4vwuPEg9cQWXAHmo_I6EHZ4061Ppmb82zKI9IHnvOZeqrwr_we70raY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEBVxJwdFiawlyNxT5TPg9OVCByJoTpOTZUKrCwMhVGIsr6XSI0n0vQXDjcBo"
         },
         {
-          "url": "https://www.rotoballer.com/player-news/chuba-hubbard-should-be-confidently-started-in-week-13-versus-tough-vikings-defense/2012843",
-          "title": "Chuba Hubbard Week 13 Outlook for Fantasy Football (2026)",
-          "publisher": "RotoBaller",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/sacramento-kings-vs-denver-nuggets-prediction-odds-6831981/",
+          "title": "Sacramento Kings vs Denver Nuggets Prediction, Picks & Odds | NBA Sunday",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHB3Bi3ob21qm71fCHmb1gdTqyZD3sy9EGr9XAQKcajY46cTJp05qU5MTv2Rg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Iq8AHhZvo-PWHfexHj_azAOq9pNt__daHgKOhtxx8G0qx7geQ7OJWcBJYrI"
         }
       ]
     },
     {
-      "query": "rosario central - boca juniors",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T00:40:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17610916/rosario-central-vs-boca-semifinal-torneo-clausura-equipo-fecha-hora-tv-en-vivo",
-        "https://www.infobae.com/deportes/2026/12/06/boca-juniors-jugara-con-rosario-central-por-la-otra-semifinal-del-torneo-clausura-hora-tv-y-formaciones/",
-        "https://www.eluniverso.com/deportes/futbol/boca-juniors-de-enner-valencia-vs-rosario-central-hora-en-ecuador-y-donde-ver-la-semifinal-del-clausura-de-argentina-nota/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJ0pIOhmlHhsH_pAkz7PU7_0PWRAKlugOpr09HB99qa1RyFR7zAi64IS_iOQA",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17610916/rosario-central-vs-boca-semifinal-torneo-clausura-equipo-fecha-hora-tv-en-vivo",
-          "title": "EN VIVO: Boca visita a Rosario Central en las semifinales del Torneo Clausura",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJ0pIOhmlHhsH_pAkz7PU7_0PWRAKlugOpr09HB99qa1RyFR7zAi64IS_iOQA"
-        },
-        {
-          "url": "https://www.infobae.com/deportes/2026/12/06/boca-juniors-jugara-con-rosario-central-por-la-otra-semifinal-del-torneo-clausura-hora-tv-y-formaciones/",
-          "title": "Boca Juniors enfrenta a Rosario Central por la otra semifinal del Torneo Clausura",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8VIy8oZcUYIor7PbUL0NrMbJO1u_bkBu9rgRKN1HAqOeZ-5mHVqAuvMsiYSg"
-        },
-        {
-          "url": "https://www.eluniverso.com/deportes/futbol/boca-juniors-de-enner-valencia-vs-rosario-central-hora-en-ecuador-y-donde-ver-la-semifinal-del-clausura-de-argentina-nota/",
-          "title": "Boca Juniors, de Enner Valencia, vs. Rosario Central: hora en Ecuador y dónde ver la semifinal del Clausura de Argentina",
-          "publisher": "El Universo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuCq35fUJNtP1OAAIQYFeMMeJ1hqr4pU5AaYtFbRmf_4FK6elOVBZyCxah6Kk"
-        }
-      ]
-    },
-    {
-      "query": "dalton schultz",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T00:40:00Z",
-      "related_news_urls": [
-        "https://www.pff.com/news/bet-nfl-week-12-data-backed-bet-ravens-texans",
-        "https://www.houstontexans.com/news/can-the-ravens-block-will-anderson-jr-texans-roundup-houston-vs-baltimore",
-        "https://www.couriernews.com/sports/nebraska-creighton-basketball/image_98aa4446-4a54-5465-9f2e-290afc128df3.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQx0Imepkl3ZI39jQSDd8xo5BQwJUUMSHXQzTJmAUYPelumRlT6Hwwg2tXVc3Q",
-      "image_credit": "PFF",
-      "news": [
-        {
-          "url": "https://www.pff.com/news/bet-nfl-week-12-data-backed-bet-ravens-texans",
-          "title": "Ravens vs. Texans Betting Picks and Analysis",
-          "publisher": "PFF",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQx0Imepkl3ZI39jQSDd8xo5BQwJUUMSHXQzTJmAUYPelumRlT6Hwwg2tXVc3Q"
-        },
-        {
-          "url": "https://www.houstontexans.com/news/can-the-ravens-block-will-anderson-jr-texans-roundup-houston-vs-baltimore",
-          "title": "Can the Ravens Block Will Anderson Jr.? Texans Roundup: Houston vs. Baltimore",
-          "publisher": "Houston Texans",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCUd5ra2z2Pq6EtXPFb_sBEBFRg4ecGnUOXCMTbLugTKTAsY06P1-dkd5TcuQ"
-        },
-        {
-          "url": "https://www.couriernews.com/sports/nebraska-creighton-basketball/image_98aa4446-4a54-5465-9f2e-290afc128df3.html",
-          "title": "Nebraska Creighton Basketball",
-          "publisher": "couriernews.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxbm9Z2XXDrddcuCXGQ-zusgVqTGpKk0EbYkzcVkgo0mfNurSLQ7OHUJlMR9U"
-        }
-      ]
-    },
-    {
-      "query": "patriots schedule",
+      "query": "flash flood warning",
       "approx_searches": "5000+",
-      "published_at": "2026-12-07T00:30:00Z",
+      "published_at": "2026-12-07T01:00:00Z",
       "related_news_urls": [
-        "https://www.patspulpit.com/new-england-patriots-opinion/146071/patriots-rooting-guide-nfl-week-13",
-        "https://sports.yahoo.com/nfl/articles/where-patriots-stand-afc-playoff-212632164.html",
-        "https://nesn.com/new-england-patriots/news/ranking-patriots-four-december-games-degree-difficulty/6e23360687cd6f20d2f0a884"
+        "https://www.wsmv.com/2026/12/05/first-alert-weather-day-damaging-winds-isolated-tornadoes-possible-middle-tn-sunday/",
+        "https://www.actionnews5.com/2026/12/04/first-alert-rain-exits-friday-severe-threat-returns-sunday/",
+        "https://fox17.com/weather/tracking-code-red-days/severe-weather-likely-sunday-damaging-winds-tornadoes-and-flash-flooding-all-possible-middle-tennessee-kentucky-wx-breaking-news-foreacst"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkz29d0j8FeSirqgHltpH45QgWJ6NO_4AkDESUL35yQRaBhSEnnf1rVYVeL4A",
-      "image_credit": "Pats Pulpit",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNSaHmOdayWh7koVRXwxPzbavF8EucqCLrnr6CcCEiknMtq2lBSnSm5hF4NGI",
+      "image_credit": "WSMV",
       "news": [
         {
-          "url": "https://www.patspulpit.com/new-england-patriots-opinion/146071/patriots-rooting-guide-nfl-week-13",
-          "title": "Patriots rooting guide for Week 13",
-          "publisher": "Pats Pulpit",
+          "url": "https://www.wsmv.com/2026/12/05/first-alert-weather-day-damaging-winds-isolated-tornadoes-possible-middle-tn-sunday/",
+          "title": "First Alert Weather Day: Damaging winds, isolated tornadoes possible in Middle Tennessee Sunday",
+          "publisher": "WSMV",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkz29d0j8FeSirqgHltpH45QgWJ6NO_4AkDESUL35yQRaBhSEnnf1rVYVeL4A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNSaHmOdayWh7koVRXwxPzbavF8EucqCLrnr6CcCEiknMtq2lBSnSm5hF4NGI"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/where-patriots-stand-afc-playoff-212632164.html",
-          "title": "Where the Patriots stand in the AFC playoff picture right now",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.actionnews5.com/2026/12/04/first-alert-rain-exits-friday-severe-threat-returns-sunday/",
+          "title": "Sunday is a First Alert Weather Day",
+          "publisher": "Action News 5",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_6-Chu9FpAzs-grhb2NHddwPbhrrXEUh6-Utu4oVnQ-6gpN9ZxCHX7hCIZl8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQSJ0oXHmR5aZ9LkA1KhvEnX-p1Ya_UW97HUOUYRepsDVma_ReIEx9CbNCl5c"
         },
         {
-          "url": "https://nesn.com/new-england-patriots/news/ranking-patriots-four-december-games-degree-difficulty/6e23360687cd6f20d2f0a884",
-          "title": "Ranking Patriots' Four December Games By Degree Of Difficulty",
-          "publisher": "NESN",
+          "url": "https://fox17.com/weather/tracking-code-red-days/severe-weather-likely-sunday-damaging-winds-tornadoes-and-flash-flooding-all-possible-middle-tennessee-kentucky-wx-breaking-news-foreacst",
+          "title": "Severe storms roll through Middle Tennessee, leaving several counties in a flood watch",
+          "publisher": "WZTV",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQTmkVk_HAfvj0wBoeYMz-Riy_D-o2KUW3gw7MSmj1QpH1pjbCf3ygtbh0tBQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgZAl9Kpn0xEOv-l_HFcZdeOeu-D4a82v6VKvNQuGg24hC9KrdRCjrb3IpkN4"
         }
       ]
     },
     {
-      "query": "bills schedule",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T00:30:00Z",
-      "related_news_urls": [
-        "https://www.nfl.com/news/super-bowl-lxi-s-true-contenders-one-of-these-five-teams-will-hoist-the-lombardi-trophy-in-february",
-        "https://www.nytimes.com/athletic/7828347/2026/12/01/super-bowl-odds-bills-49ers/",
-        "https://www.skysports.com/nfl/news/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTclD5qkE392syMmlgW0CH8TGP0b7YiBKTzEg78kaiSFmQOCgjq4u7A-FOUiOc",
-      "image_credit": "NFL.com",
-      "news": [
-        {
-          "url": "https://www.nfl.com/news/super-bowl-lxi-s-true-contenders-one-of-these-five-teams-will-hoist-the-lombardi-trophy-in-february",
-          "title": "Super Bowl LXI's true contenders: One of these five teams will hoist the Lombardi Trophy in February",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTclD5qkE392syMmlgW0CH8TGP0b7YiBKTzEg78kaiSFmQOCgjq4u7A-FOUiOc"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7828347/2026/12/01/super-bowl-odds-bills-49ers/",
-          "title": "Super Bowl odds: 49ers, Bills pulling away from chasing pack - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnhQTn38jtil2GYSysAMI0ZXmTej8ed-7inGVLp4VjjY73v_w_QyzQtiiwQ_U"
-        },
-        {
-          "url": "https://www.skysports.com/nfl/news/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles",
-          "title": "NFL Super Bowl contenders and pretenders: Breaking down which teams could lift the Lombardi Trophy in Los Angeles",
-          "publisher": "Sky Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb0AaRJX31pm0q9NZXyjLcz0l8XXyTLJj3q3cjEZHo4sRBAlc5Z_gygHiDIlw"
-        }
-      ]
-    },
-    {
-      "query": "jaylen warren",
+      "query": "michael porter jr",
       "approx_searches": "1000+",
-      "published_at": "2026-12-07T00:30:00Z",
+      "published_at": "2026-12-07T01:00:00Z",
       "related_news_urls": [
-        "https://www.post-gazette.com/sports/steelers/steelers-film-study-jaylen-warren-24YUJGQCC5AK3NP4Q4UPK7CA5U/",
-        "https://sports.yahoo.com/nfl/articles/mike-mccarthys-rb-strategy-could-120006511.html",
-        "https://steelersdepot.com/2026/12/ray-fittipaldo-on-board-if-steelers-want-to-do-the-load-management-things-with-struggling-jaylen-warren/"
+        "https://www.basketballnetwork.net/off-the-court/michael-porter-jr-on-why-he-refuses-to-date-women-who-have-been-involved-with-other-nba-players",
+        "https://www.si.com/nba/nets/onsi/brooklyn-nets-shouldn-t-rush-into-michael-porter-jr-decision",
+        "https://bleacherreport.com/articles/25538950-3-team-trade-idea-send-nbas-top-target-spurs"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Qa4HCAmIlmHCnJ7gLEShZD2cZmTrGmRCNJ-BfaZrTtSFKjPysDOKFGJeyPI",
-      "image_credit": "Pittsburgh Post-Gazette",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj4GXnaiAI2-oYIPXjM-AyZ9_v8UiGV2PxIb-YxJ-4b3o7F7-Ymjo3glWCZTo",
+      "image_credit": "Basketball Network",
       "news": [
         {
-          "url": "https://www.post-gazette.com/sports/steelers/steelers-film-study-jaylen-warren-24YUJGQCC5AK3NP4Q4UPK7CA5U/",
-          "title": "Steelers film study: What might Mike McCarthy do to get Jaylen Warren back on track?",
-          "publisher": "Pittsburgh Post-Gazette",
+          "url": "https://www.basketballnetwork.net/off-the-court/michael-porter-jr-on-why-he-refuses-to-date-women-who-have-been-involved-with-other-nba-players",
+          "title": "\"I hit your girl\" – Michael Porter Jr. on why he refuses to date women who have been involved with other NBA players",
+          "publisher": "Basketball Network",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Qa4HCAmIlmHCnJ7gLEShZD2cZmTrGmRCNJ-BfaZrTtSFKjPysDOKFGJeyPI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj4GXnaiAI2-oYIPXjM-AyZ9_v8UiGV2PxIb-YxJ-4b3o7F7-Ymjo3glWCZTo"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthys-rb-strategy-could-120006511.html",
-          "title": "Mike McCarthy's new RB strategy could carry the Steelers offense",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.si.com/nba/nets/onsi/brooklyn-nets-shouldn-t-rush-into-michael-porter-jr-decision",
+          "title": "Brooklyn Nets Shouldn't Rush Into Michael Porter Jr. Decision",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7JLALs6U1Z0nLjsIRq83495_G871wQ_RJeSixuV6GRmrp5TsiOY7Z4OHynh4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRBngiFv4dmP0ZWvjuc_nPsUZbOG95HuI1WVOQ2r1V4H_S4rU5vmx3yKH5Ddg"
         },
         {
-          "url": "https://steelersdepot.com/2026/12/ray-fittipaldo-on-board-if-steelers-want-to-do-the-load-management-things-with-struggling-jaylen-warren/",
-          "title": "Ray Fittipaldo On Board If Steelers Want To 'Do The Load Management Things' With Struggling Jaylen Warren",
-          "publisher": "Steelers Depot",
+          "url": "https://bleacherreport.com/articles/25538950-3-team-trade-idea-send-nbas-top-target-spurs",
+          "title": "3-Team Trade Idea To Send NBA's Top Target To Spurs",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMzl8vx0mPqjYSPzuTKhOBGX0Aideev2od7l606PsA5rxhWU6qLFSRoZyim_Y"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU4vGxb9N9kdViWdoAMrpabGNkHnskkvgBhXTu3KfjXwmI0hQhNvqt6TkwKfc"
         }
       ]
     },
     {
-      "query": "afc west",
+      "query": "ziaire williams",
       "approx_searches": "1000+",
-      "published_at": "2026-12-07T00:30:00Z",
+      "published_at": "2026-12-07T01:00:00Z",
       "related_news_urls": [
-        "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/218537/chiefs-playoff-picture-afc-west-standings-week-13",
-        "https://www.denverpost.com/2026/12/05/broncos-chiefs-afc-west-offense-not-super-bowl-caliber-renck/",
-        "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-2026-nfl-playoff-picture-week-13-rams-win-afc-west-odds-over-50-percent/"
+        "https://lakersnation.com/jj-redick-details-offseason-workout-meeting-with-ziaire-williams-that-led-to-lakers-signing/",
+        "https://www.hoopsrumors.com/2026/12/lakers-notes-williams-sexton-trade-idea-thiero.html",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/ziaire-williams-scores-20-in-24-minutes-in-win"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpU30zvvujD8S-NFF0tn2VehSyVany7ZRNtWlCtQtamQ4WNQ1mPHuJ36ebka8",
-      "image_credit": "Arrowhead Pride",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9kMsSAiGRBNXQnPeJRA-OMW2eP5Ya1pxX3-j_wMHSYjQO38hbdC6Zk2bCseQ",
+      "image_credit": "Lakers Nation",
       "news": [
         {
-          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/218537/chiefs-playoff-picture-afc-west-standings-week-13",
-          "title": "Here’s where the Chiefs sit in the AFC playoff standings after Sunday",
-          "publisher": "Arrowhead Pride",
+          "url": "https://lakersnation.com/jj-redick-details-offseason-workout-meeting-with-ziaire-williams-that-led-to-lakers-signing/",
+          "title": "JJ Redick Details Offseason Workout & Meeting With Ziaire Williams That Led To Lakers Signing",
+          "publisher": "Lakers Nation",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpU30zvvujD8S-NFF0tn2VehSyVany7ZRNtWlCtQtamQ4WNQ1mPHuJ36ebka8"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9kMsSAiGRBNXQnPeJRA-OMW2eP5Ya1pxX3-j_wMHSYjQO38hbdC6Zk2bCseQ"
         },
         {
-          "url": "https://www.denverpost.com/2026/12/05/broncos-chiefs-afc-west-offense-not-super-bowl-caliber-renck/",
-          "title": "Renck: Chiefs got better at deadline. Broncos got bitter. Denver has ground to cover in race for AFC West.",
-          "publisher": "The Denver Post",
+          "url": "https://www.hoopsrumors.com/2026/12/lakers-notes-williams-sexton-trade-idea-thiero.html",
+          "title": "Lakers Notes: Williams, Sexton, Trade Idea, Thiero",
+          "publisher": "Hoops Rumors",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA16ZIniuzc3ujuTNeKjfr3e-sYCfv9QCo8d1p3kRl7uR1koQjGtdGE1Cb5hE"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxf4V4B0rOtQw9Ko6vk1DU_e964r4GEB_yULpnJr098d66jONqCKlMCIDgvz0"
         },
         {
-          "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-2026-nfl-playoff-picture-week-13-rams-win-afc-west-odds-over-50-percent/",
-          "title": "Kansas City Chiefs 2026 NFL Playoff Picture: Week 13 win in Los Angeles vaults Kansas City above 50 percent odds in AFC West race",
-          "publisher": "A to Z Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/ziaire-williams-scores-20-in-24-minutes-in-win",
+          "title": "Ziaire Williams scores 20 in 24 minutes in win",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwoXyY6fH87DQWedc9-TpQ_ZE7ipB7_SRQik7mHLvJpL-mRCESqokyDQqN8TQ"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSS-nJuQbOKO2CXAF6VgRoVFwP-1DRuZV5LuinhHzU9ObEBJxWg2_0HwQH_xQs"
         }
       ]
     },
     {
-      "query": "rhamondre stevenson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T00:30:00Z",
+      "query": "texans injury report",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T01:00:00Z",
       "related_news_urls": [
-        "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow",
-        "https://www.nfl.com/news/nfl-week-13-bold-predictions-patriots-sweep-bills-titans-disrupt-commanders-playoff-push",
-        "https://www.sportsline.com/insiders/nfl-dfs-week-13-2026-sunday-main-slate-optimal-fanduel-draftkings-lineups-from-a-daily-fantasy-pro/"
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-michael-pittman-marvin-harrison-jr-both-active-for-steelers-texans",
+        "https://www.steelers.com/news/steelers-inactives-for-week-13-vs-houston",
+        "https://www.dkpittsburghsports.com/team/steelers/feed/topic/120626-steelers-vs-texans-score-news-coverage-nfl-football-dk"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhgyOaQqb7Z-QrMKyGw2uWM_9LwWhuakQNDCu1g_MXhGxq9lRTXFqHuF68xlA",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9WnvPSu6ff9sI2mlnrjPKzaneUc2SSwB3FoJjNgSAx93WcA9MstkXvUGg3vM",
+      "image_credit": "NBC Sports",
       "news": [
         {
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow",
-          "title": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
-          "publisher": "ESPN",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-michael-pittman-marvin-harrison-jr-both-active-for-steelers-texans",
+          "title": "Sunday Night Football: Michael Pittman, Marvin Harrison Jr. both active for Steelers-Texans",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhgyOaQqb7Z-QrMKyGw2uWM_9LwWhuakQNDCu1g_MXhGxq9lRTXFqHuF68xlA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9WnvPSu6ff9sI2mlnrjPKzaneUc2SSwB3FoJjNgSAx93WcA9MstkXvUGg3vM"
         },
         {
-          "url": "https://www.nfl.com/news/nfl-week-13-bold-predictions-patriots-sweep-bills-titans-disrupt-commanders-playoff-push",
-          "title": "NFL Week 13 bold predictions: Patriots sweep Bills! Titans disrupt Commanders' playoff push",
-          "publisher": "NFL.com",
+          "url": "https://www.steelers.com/news/steelers-inactives-for-week-13-vs-houston",
+          "title": "Steelers inactives for Week 13 vs. Houston",
+          "publisher": "Steelers.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQybx8R9q2IDUdsaAalAoEUGyNYIk4QTHexCsO2Gesvc-6h05eJyHrptumqKss"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrzGPK-21tF5UIMS_-Q6D0oPZYEyCxlptXh8gDKNQh_PvCTyIHOpHYoV9lmaE"
         },
         {
-          "url": "https://www.sportsline.com/insiders/nfl-dfs-week-13-2026-sunday-main-slate-optimal-fanduel-draftkings-lineups-from-a-daily-fantasy-pro/",
-          "title": "NFL DFS, Week 13, 2026: Sunday main slate optimal FanDuel, DraftKings lineups from a daily Fantasy pro",
-          "publisher": "SportsLine",
+          "url": "https://www.dkpittsburghsports.com/team/steelers/feed/topic/120626-steelers-vs-texans-score-news-coverage-nfl-football-dk",
+          "title": "Inactives: Steelers vs. Texans, 8:20 p.m.",
+          "publisher": "DK Pittsburgh Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTINDaG4azEYbiHn7GJDwf0Qw99JupAMx8CXVXne8-JRM9ENvFYU7WhLjUQEac"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRV-4LbfJu4S3zifDVSApvWRwDbjgkqPt-yE_mGXAgEeyt5GzNZlOevbwocHQ8"
         }
       ]
     },
     {
-      "query": "woody marks",
+      "query": "singapore",
       "approx_searches": "500+",
-      "published_at": "2026-12-07T00:30:00Z",
+      "published_at": "2026-12-07T01:00:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/fantasy/articles/start-woody-marks-against-steelers-151900702.html",
-        "https://www.fantasypros.com/nfl/news/623445/woody-marks-hauls-four-passes-week-12-win.php",
-        "https://www.thefantasyfootballers.com/news/650607/woody-marks-modest-numbers-in-ot-win/"
+        "https://www.koreajoongangdaily.com/korea/interior-minister-nominee-under-fire-for-calling-singaporeans-filthiest-people-in-interview/13006866",
+        "https://timesofindia.indiatimes.com/world/rest-of-world/dirtiest-races-south-korea-nominee-faces-backlash-over-racist-remarks-about-indians-chinese-in-singapore/articleshow/136492587.cms",
+        "https://www.chosun.com/english/national-en/2026/12/07/MNXNL4EPP5EQPN5WVBNJJQM7CY/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY91QE7C2aSlT0il8hgZh8PdST1pcm9syJx4t38lV-7QNCIRNNz1o75sdR0W8",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHV9UQkLlaWT0PESau8AcRziaTUFMdTJIJ2TM6wskNYPE2CS-NrTqdVNFWd2k",
+      "image_credit": "Korea JoongAng Daily",
       "news": [
         {
-          "url": "https://sports.yahoo.com/fantasy/articles/start-woody-marks-against-steelers-151900702.html",
-          "title": "Should You Start Woody Marks Against the Steelers in Week 13?",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.koreajoongangdaily.com/korea/interior-minister-nominee-under-fire-for-calling-singaporeans-filthiest-people-in-interview/13006866",
+          "title": "Interior minister nominee under fire for calling Singaporeans ‘filthiest people’ in interview",
+          "publisher": "Korea JoongAng Daily",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQY91QE7C2aSlT0il8hgZh8PdST1pcm9syJx4t38lV-7QNCIRNNz1o75sdR0W8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHV9UQkLlaWT0PESau8AcRziaTUFMdTJIJ2TM6wskNYPE2CS-NrTqdVNFWd2k"
         },
         {
-          "url": "https://www.fantasypros.com/nfl/news/623445/woody-marks-hauls-four-passes-week-12-win.php",
-          "title": "Woody Marks hauls in four passes in Week 12 win",
-          "publisher": "FantasyPros",
+          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/dirtiest-races-south-korea-nominee-faces-backlash-over-racist-remarks-about-indians-chinese-in-singapore/articleshow/136492587.cms",
+          "title": "‘Dirtiest races’: South Korea nominee faces backlash over racist remarks about Indians, Chinese in Singap",
+          "publisher": "The Times of India",
           "description": "",
-          "image_url": null
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyXFGmEuafMA1gQRLCXJYDY5Z7zjRBGw66cATy9mcxOsKopmtUfKVIXLkHXVk"
         },
         {
-          "url": "https://www.thefantasyfootballers.com/news/650607/woody-marks-modest-numbers-in-ot-win/",
-          "title": "Woody Marks Modest numbers in OT win",
-          "publisher": "Fantasy Footballers Podcast",
+          "url": "https://www.chosun.com/english/national-en/2026/12/07/MNXNL4EPP5EQPN5WVBNJJQM7CY/",
+          "title": "Breaking: Han Jun-ho Apologizes for Education Omissions and Racist Remarks",
+          "publisher": "조선일보",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTygYTj9Qv7r95wZIzN6pcOnLoXhUgOGLo_mdUwpDAJL9fAoDxGpT2G3x95L0o"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQwY3R5McGJXsmLiUoUwvbQbmmWQhbZ_KHsP4sG8Rb0eflzO0OrRrMlxcYMmM"
+        }
+      ]
+    },
+    {
+      "query": "detroit clutch",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T01:00:00Z",
+      "related_news_urls": [
+        "https://www.detroitnews.com/story/sports/pwhl/clutch/2026/12/06/how-to-watch-the-detroit-clutch-pwhl-season-opener/93098343007/",
+        "https://www.sportsnet.ca/pwhl/article/the-most-iconic-what-hockey-legend-hilary-knight-brings-to-clutch/",
+        "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/04/detroit-clutch-announce-inaugural-2026-27-roster"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAux2pjTYUus5hukujLpoCfDotloqLl-buSxeMxj9QgdhMDmKG3jB8lbaxlsc",
+      "image_credit": "The Detroit News",
+      "news": [
+        {
+          "url": "https://www.detroitnews.com/story/sports/pwhl/clutch/2026/12/06/how-to-watch-the-detroit-clutch-pwhl-season-opener/93098343007/",
+          "title": "What channel is the Detroit Clutch's first game on today? Time, TV, streaming",
+          "publisher": "The Detroit News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAux2pjTYUus5hukujLpoCfDotloqLl-buSxeMxj9QgdhMDmKG3jB8lbaxlsc"
+        },
+        {
+          "url": "https://www.sportsnet.ca/pwhl/article/the-most-iconic-what-hockey-legend-hilary-knight-brings-to-clutch/",
+          "title": "'The most iconic': What hockey legend Hilary Knight brings to Clutch",
+          "publisher": "Sportsnet.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOdAqZQVgPTUZUP0dUq_j3yCXJdd7yqnXX0x1U2bD_JLDzzs3veeYubAYaLJY"
+        },
+        {
+          "url": "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/04/detroit-clutch-announce-inaugural-2026-27-roster",
+          "title": "DETROIT CLUTCH ANNOUNCE INAUGURAL 2026-27 ROSTER",
+          "publisher": "Professional Women's Hockey League (PWHL)",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3oYgTBzIIPEHGl33SSyU-DySHMO4JtMnuTa9xWL2sIsf5eZ7C9YE79tORNQ0"
+        }
+      ]
+    },
+    {
+      "query": "sj earthquakes",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T01:00:00Z",
+      "related_news_urls": [
+        "https://us.marca.com/soccer/mls/vancouver-sj-earthquakes/2026/12/07/01_0164_20261206_1708_1131-directo.html",
+        "https://www.betfair.es/blog/futbol/pronosticos/us-major-league-soccer/vancouver-whitecaps---sj-earthquakes/495ihhp8mt7e6qm1cptodedw/",
+        "https://unanimodeportes.com/deportes/futbol/mls/vancouver-rival-y-donde-ver/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2DqPLNLTishJmM9iP_mC7A8oSrxsfI_ImPnFQ478RHqyR0QjmNxVhLVk6NUE",
+      "image_credit": "marca usa",
+      "news": [
+        {
+          "url": "https://us.marca.com/soccer/mls/vancouver-sj-earthquakes/2026/12/07/01_0164_20261206_1708_1131-directo.html",
+          "title": "Vancouver - SJ Earthquakes EN VIVO. Últimas actualizaciones de MLS en directo",
+          "publisher": "marca usa",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2DqPLNLTishJmM9iP_mC7A8oSrxsfI_ImPnFQ478RHqyR0QjmNxVhLVk6NUE"
+        },
+        {
+          "url": "https://www.betfair.es/blog/futbol/pronosticos/us-major-league-soccer/vancouver-whitecaps---sj-earthquakes/495ihhp8mt7e6qm1cptodedw/",
+          "title": "Whitecaps vs Earthquakes Pronóstico",
+          "publisher": "Betfair",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8ZueLLVv0uzVSNtG-JzDLmEiGlGXbsYKKmbN7GYHqVsmunLrLlhRY-tFfUEc"
+        },
+        {
+          "url": "https://unanimodeportes.com/deportes/futbol/mls/vancouver-rival-y-donde-ver/",
+          "title": "Vancouver: rival y dónde ver la semifinal del Oeste en EE. UU.",
+          "publisher": "UNANIMO Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxpk6FMo6qg7v7_OfBGYLVuQGAfSGQuPTFq5DR7-xLi9GA-2do3Mb7XKohCMs"
+        }
+      ]
+    },
+    {
+      "query": "roman wilson",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T00:50:00Z",
+      "related_news_urls": [
+        "https://www.yardbarker.com/nfl/articles/steelers_roman_wilson_reveals_his_route_running_has_taken_a_leap/s1_17101_44660281"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkuRkGD44g-5BEvkt7t-rfNeTBb5ZLFmMYmJOr9N531gqmRnUKtnczwJ2fLUE",
+      "image_credit": "Yardbarker",
+      "news": [
+        {
+          "url": "https://www.yardbarker.com/nfl/articles/steelers_roman_wilson_reveals_his_route_running_has_taken_a_leap/s1_17101_44660281",
+          "title": "Steelers' Roman Wilson Reveals His Route Running Has Taken A Leap",
+          "publisher": "Yardbarker",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkuRkGD44g-5BEvkt7t-rfNeTBb5ZLFmMYmJOr9N531gqmRnUKtnczwJ2fLUE"
+        }
+      ]
+    },
+    {
+      "query": "airlive.net",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T00:50:00Z",
+      "related_news_urls": [
+        "https://www.fim-europe.com/14-15-11-2026-2/screenshot-7/",
+        "https://airlive.net/incident/2026/12/04/manchester-airport-halted-departures-this-morning-following-ryanair-rejected-takeoff-near-v1-speed/attachment/screenshot-2274/",
+        "https://airlive.net/stories/2026/12/05/a-boeing-737-to-tampa-urgently-diverted-to-wilmington-after-a-flight-attendant-was-very-unwell/attachment/screenshot-2269/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGKVxGecoaqvj_jXvwEcULsGgvV-0fS1P275IJIn79hzV5b2swzCFgSZWHxAI",
+      "image_credit": "Fim Europe",
+      "news": [
+        {
+          "url": "https://www.fim-europe.com/14-15-11-2026-2/screenshot-7/",
+          "title": "Screenshot",
+          "publisher": "Fim Europe",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGKVxGecoaqvj_jXvwEcULsGgvV-0fS1P275IJIn79hzV5b2swzCFgSZWHxAI"
+        },
+        {
+          "url": "https://airlive.net/incident/2026/12/04/manchester-airport-halted-departures-this-morning-following-ryanair-rejected-takeoff-near-v1-speed/attachment/screenshot-2274/",
+          "title": "Screenshot",
+          "publisher": "airlive",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1lcwxmA6wG5wWYT1vsRJHWFMxhFqte8e2qFn4P_mlfa-cfWp_81kzZzvv6Jg"
+        },
+        {
+          "url": "https://airlive.net/stories/2026/12/05/a-boeing-737-to-tampa-urgently-diverted-to-wilmington-after-a-flight-attendant-was-very-unwell/attachment/screenshot-2269/",
+          "title": "Screenshot",
+          "publisher": "airlive",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8OrCy1ZYoxuMkdto3GgVzUxs9tR8HID1Obq_UMDx9UdfsVOy70nGZNb6XmJE"
         }
       ]
     }
