@@ -1972,3 +1972,60 @@ test('C13B0 malformed queue is never reported as empty',async t=>{
  assert.equal((await response.json()).ok,false);
  assert.equal(fixture.job(0),null);
 });
+
+
+test('D1 read exhaustion is explicit, durable and retries only after the UTC reset window',async t=>{
+ let now=Date.parse('2026-12-07T04:05:00Z'),reads=0;
+ t.mock.method(Date,'now',()=>now);
+ const memory=new Map(),storage=testStorage(memory);
+ const db={prepare(){reads++;return {bind(){return this},async all(){
+  if(now<Date.parse('2026-12-08T00:01:00Z'))throw Error("D1_ERROR: Your account has exceeded D1's free tier daily row read limit. private-provider-detail");
+  return {results:[]};
+ }}}};
+ const create=()=>new BrainClock({storage,blockConcurrencyWhile:fn=>fn()},{WORK_DB:db,WRITER_OWNER_HASH:'owner'});
+ const send=(clock,runId)=>clock.fetch(new Request('https://clock.internal/runner/claim',{method:'POST',body:JSON.stringify({runId,runnerRepository:'www-infinity4/Moltnook'})}));
+ const first=await send(create(),'910');
+ assert.equal(first.status,429);
+ const receipt=await first.json();
+ assert.equal(receipt.error,'runner_database_read_quota_exhausted');
+ assert.equal(receipt.provider,'cloudflare-d1');
+ assert.equal(receipt.retryAt,Date.parse('2026-12-08T00:01:00Z'));
+ assert.equal(receipt.recoveryVerified,false);
+ assert.ok(Number(first.headers.get('Retry-After'))>0);
+ assert.doesNotMatch(JSON.stringify(receipt),/private-provider-detail/);
+ const next=await send(create(),'911');assert.equal(next.status,429);
+ assert.deepEqual(await next.json(),receipt);assert.equal(reads,1);
+ assert.ok(![...memory.keys()].some(k=>k.startsWith('runner-claim:')||k.startsWith('repository-lease:')));
+ const {readBrainRunnerResponse}=await import('../scripts/brain-runner-response.mjs');
+ await assert.rejects(readBrainRunnerResponse(await send(create(),'912'),'claim'),/runner_database_read_quota_exhausted/);
+ assert.equal(reads,1);
+ now=receipt.retryAt;
+ const recovered=await send(create(),'913');
+ assert.equal(recovered.status,200);
+ assert.equal((await recovered.json()).lease,null);
+ assert.equal(reads,2);
+});
+
+test('Brain queue alarm shares the D1 hold without changing saved leases or querying the database again',async()=>{
+ const memory=new Map(),storage=testStorage(memory,{setAlarm:async()=>{}});
+ let reads=0;
+ const env={WRITER_OWNER_HASH:'owner',WORK_DB:{prepare(){reads++;throw Error("D1_ERROR: Your account has exceeded D1's free tier daily row read limit. private-provider-detail");}}};
+ const clock=new BrainClock({storage},env);
+ await clock.alarm();
+ assert.equal(memory.get('state').error,'runner_database_read_quota_exhausted');
+ const before=reads;assert.ok(before>0);
+ await clock.alarm();assert.equal(reads,before);
+ assert.ok(![...memory.keys()].some(k=>k.startsWith('repository-lease:')));
+ assert.doesNotMatch(JSON.stringify(memory.get('state')),/private-provider-detail/);
+});
+
+test('background queue reconciliation runs at most once per five minutes without limiting direct signed claims',async t=>{
+ let now=Date.now(),calls=0;
+ t.mock.method(Date,'now',()=>now);
+ const memory=new Map([['alarm-global-next-at',now+60*60*1000]]);
+ const clock=new BrainClock({storage:testStorage(memory)},{});
+ clock.reconcilePendingWork=async()=>{calls++;};
+ await clock.retryPendingWork();await clock.retryPendingWork();
+ assert.equal(calls,1);
+ now+=5*60*1000;await clock.retryPendingWork();assert.equal(calls,2);
+});

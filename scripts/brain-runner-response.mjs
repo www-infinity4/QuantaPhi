@@ -1,6 +1,6 @@
 // Treat a gateway error as a failed operation, never an empty queue or a
 // successful receipt. Do not log upstream HTML, raw JSON or redirect URLs.
-const safeErrors=new Set(['runner_operation_unavailable','provider_quota_exhausted','runner_identity_required','runner_identity_rejected','runner_signature_rejected','runner_keys_unavailable','runner_key_unknown','runner_lease_expired','runner_lease_required','runner_lease_mismatch']);
+const safeErrors=new Set(['runner_operation_unavailable','provider_quota_exhausted','runner_database_read_quota_exhausted','runner_identity_required','runner_identity_rejected','runner_signature_rejected','runner_keys_unavailable','runner_key_unknown','runner_lease_expired','runner_lease_required','runner_lease_mismatch']);
 const record=value=>!!value&&typeof value==='object'&&!Array.isArray(value);
 const nonempty=value=>typeof value==='string'&&value.trim().length>0;
 function validClaimObservations(value){
