@@ -2,57 +2,9 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-07T20:04:11.783131Z",
+  "checked_at": "2026-12-07T20:33:02.213405Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
-    {
-      "id": "7-H5jiGZeTM",
-      "title": "Godzilla x Kong: Supernova",
-      "video_id": "7-H5jiGZeTM",
-      "video_title": "Godzilla x Kong: Supernova | Teaser Trailer Countdown",
-      "kind": "trailer",
-      "publisher": "Warner Bros. Pictures",
-      "published_at": "2026-12-07T15:04:05Z",
-      "source_url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
-      "poster": "https://i.ytimg.com/vi/7-H5jiGZeTM/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "godzilla x kong supernova",
-      "trend_checked_at": "2026-12-07T20:01:05.306660Z",
-      "trend_published_at": "2026-12-07T18:30:00Z",
-      "approx_searches": "500+"
-    },
-    {
-      "id": "OHL_fhyJGQk",
-      "title": "Godzilla x Kong: Supernova",
-      "video_id": "OHL_fhyJGQk",
-      "video_title": "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
-      "kind": "trailer",
-      "publisher": "Warner Bros. Pictures",
-      "published_at": "2026-12-07T18:00:20Z",
-      "source_url": "https://www.youtube.com/watch?v=OHL_fhyJGQk",
-      "poster": "https://i.ytimg.com/vi/OHL_fhyJGQk/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "godzilla x kong supernova",
-      "trend_checked_at": "2026-12-07T20:01:05.306660Z",
-      "trend_published_at": "2026-12-07T18:30:00Z",
-      "approx_searches": "500+"
-    },
-    {
-      "id": "HerfG_h0FzE",
-      "title": "Godzilla x Kong: Supernova",
-      "video_id": "HerfG_h0FzE",
-      "video_title": "Godzilla x Kong: Supernova Teaser (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-12-07T18:46:34Z",
-      "source_url": "https://www.youtube.com/watch?v=HerfG_h0FzE",
-      "poster": "https://i.ytimg.com/vi/HerfG_h0FzE/hqdefault.jpg",
-      "google_trending": true,
-      "trend_query": "godzilla x kong supernova",
-      "trend_checked_at": "2026-12-07T20:01:05.306660Z",
-      "trend_published_at": "2026-12-07T18:30:00Z",
-      "approx_searches": "500+"
-    },
     {
       "id": "WH-fYFfrt7A",
       "title": "Ray Gunn",
@@ -102,6 +54,30 @@
       "approx_searches": "5000+"
     },
     {
+      "id": "HerfG_h0FzE",
+      "title": "Godzilla x Kong: Supernova",
+      "video_id": "HerfG_h0FzE",
+      "video_title": "Godzilla x Kong: Supernova Teaser (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-07T18:46:34Z",
+      "source_url": "https://www.youtube.com/watch?v=HerfG_h0FzE",
+      "poster": "https://i.ytimg.com/vi/HerfG_h0FzE/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "OHL_fhyJGQk",
+      "title": "Godzilla x Kong: Supernova",
+      "video_id": "OHL_fhyJGQk",
+      "video_title": "\"Godzilla x Kong: Supernova | Teaser Trailer Tomorrow \"",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-07T18:00:20Z",
+      "source_url": "https://www.youtube.com/watch?v=OHL_fhyJGQk",
+      "poster": "https://i.ytimg.com/vi/OHL_fhyJGQk/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
       "id": "D2igRWS_eCA",
       "title": "The Simpsons vs The Future: The Movie",
       "video_id": "D2igRWS_eCA",
@@ -111,6 +87,18 @@
       "published_at": "2026-12-07T17:33:28Z",
       "source_url": "https://www.youtube.com/watch?v=D2igRWS_eCA",
       "poster": "https://i.ytimg.com/vi/D2igRWS_eCA/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "7-H5jiGZeTM",
+      "title": "Godzilla x Kong: Supernova",
+      "video_id": "7-H5jiGZeTM",
+      "video_title": "Godzilla x Kong: Supernova | Teaser Trailer Countdown",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-07T15:04:05Z",
+      "source_url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
+      "poster": "https://i.ytimg.com/vi/7-H5jiGZeTM/hqdefault.jpg",
       "google_trending": false
     },
     {
