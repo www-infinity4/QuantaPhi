@@ -121,10 +121,29 @@ function taskFrom(body) {
   };
 }
 
+// Only the existing metered text routes opt in. No automatic provider failover.
+const WATSON_TEXT_MODELS=new Set(["@cf/meta/llama-3.1-8b-instruct-fast","@cf/openai/gpt-oss-20b","@cf/openai/gpt-oss-120b"]);
+async function runWatsonText(env,model,system,task,maxTokens,send=fetch){
+  if(!WATSON_TEXT_MODELS.has(model))throw Error("watson_text_model_unsupported");
+  if(!/^[a-f0-9]{64}$/.test(env.WATSON_READER_KEY||""))throw Error("watson_reader_not_configured");
+  const options={messages:[{role:"system",content:system},{role:"user",content:task}],max_tokens:maxTokens};
+  if(model===CARD_MANAGER_MODEL){options.reasoning_effort="low";options.temperature=.2;}
+  const r=await send("https://watson-intelligence.watsonkris611.workers.dev/v1/infer",{
+    method:"POST",headers:{Authorization:"Bearer "+env.WATSON_READER_KEY,"Content-Type":"application/json"},
+    body:JSON.stringify({model,options}),redirect:"error",signal:AbortSignal.timeout(90000)
+  });
+  if(!r.ok){const e=Error("watson_reader_http_"+r.status);e.status=r.status;throw e;}
+  const j=await r.json();
+  if(j.ok!==true||j.provider!=="watson"||j.model!==model||!j.result)throw Error("watson_reader_invalid_result");
+  const output=extractWorkersAI(j.result);
+  if(!output)throw Error("empty_watson_response");
+  return output;
+}
 async function runGatewayModel(env, system, task, maxOutputTokens = 1400, model = "") {
   const selectedModel=model||env.CF_AI_MODEL||DEFAULT_CF_MODEL;
   return {
-    output: await workersAI(env, system, task, maxOutputTokens, selectedModel),
+    output: env.WATSON_TEXT_PROVIDER==="watson" ? await runWatsonText(env,selectedModel,system,task,maxOutputTokens) : await workersAI(env, system, task, maxOutputTokens, selectedModel),
+    inferenceAccount:env.WATSON_TEXT_PROVIDER==="watson"?"watson":"original",
     provider: "cloudflare-workers-ai",
     model: selectedModel,
   };
@@ -145,11 +164,12 @@ async function runGPT(request, env, body) {
       output_text: result.output,
       answer: result.output,
       provider: result.provider,
+      inferenceAccount: result.inferenceAccount,
       assistant: "rogers",
       model: result.model,
     });
   } catch (error) {
-    return json(request, { ok: false, error: String(error?.message || error) }, 502);
+    return json(request, { ok: false, error: String(error?.message || error) }, error?.status===429?429:502);
   }
 }
 
@@ -186,11 +206,12 @@ async function runReason(request, env, body) {
       output_text: result.output,
       answer: result.output,
       provider: result.provider,
+      inferenceAccount: result.inferenceAccount,
       assistant: "cosmo",
       model: result.model,
     });
   } catch (error) {
-    return json(request, { ok: false, error: String(error?.message || error) }, 502);
+    return json(request, { ok: false, error: String(error?.message || error) }, error?.status===429?429:502);
   }
 }
 
@@ -831,7 +852,7 @@ async function runMetered(request,env,body,mode){
  const userId=await aiUser(request,body),state=await usageState(env,userId),promptTokens=tokenEstimate(raw+JSON.stringify(body?.context||{}));
  // Every Reads & Realms/Asteroid request must reach the model, not a ten-minute cached story.
  const freshStory=body?.context?.task==="infinite-book-deep-story";
- const key=freshStory?"":await cacheKey(mode+"|"+raw+"|"+JSON.stringify(body?.context||{}));
+ const key=freshStory?"":await cacheKey((env.WATSON_TEXT_PROVIDER==="watson"?"watson-v1|"+userId+"|":"")+mode+"|"+raw+"|"+JSON.stringify(body?.context||{}));
  if(key&&env.METER_DB){
   // One bounded indexed pass on this existing request, including cache hits.
   // Cleanup failure must not suppress a usable cached answer or run a model
