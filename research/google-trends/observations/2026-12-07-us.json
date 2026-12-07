@@ -3,12 +3,117 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T20:01:05.306660Z",
+  "checked_at": "2026-12-07T20:31:10.991162Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "gukesh vs sindarov",
+      "query": "masontown pa",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T19:50:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/pittsburgh/news/masontown-police-chief-reverses-decision-to-resign/",
+        "https://www.wtae.com/article/masontown-police-chief-budget-vote-questions/74606625",
+        "https://www.yahoo.com/news/us/articles/police-chief-called-council-members-151900526.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXvEnMxkzBBx64bAxTnlL0axxtRQUJ1cqGXisBy4Fxz3hOmOEisOtyQzG8KfY",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/pittsburgh/news/masontown-police-chief-reverses-decision-to-resign/",
+          "title": "Masontown police chief reverses decision to resign: \"Now I'm in for a fight.\"",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXvEnMxkzBBx64bAxTnlL0axxtRQUJ1cqGXisBy4Fxz3hOmOEisOtyQzG8KfY"
+        },
+        {
+          "url": "https://www.wtae.com/article/masontown-police-chief-budget-vote-questions/74606625",
+          "title": "Masontown police chief reverses resignation plan as questions emerge over budget vote",
+          "publisher": "WTAE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7tC643aGMtxlIp6QfJMFbNAi3KzvRnmvNitRlsh4qYSJpF40gAbgE8TERdsA"
+        },
+        {
+          "url": "https://www.yahoo.com/news/us/articles/police-chief-called-council-members-151900526.html",
+          "title": "Police Chief Who Called Council Members 'Dumb People' Refuses to Quit",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoU7kBS0b0d7t8HfspAhBRvesF0gDIGW93r6hTWXnnBngkI7uuVBzKd4NXPOM"
+        }
+      ]
+    },
+    {
+      "query": "man overboard",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T19:40:00Z",
+      "related_news_urls": [
+        "https://people.com/cruise-ship-circled-for-over-18-hours-after-georgia-firefighter-went-overboard-passengers-claim-12352370",
+        "https://www.wsbtv.com/news/local/they-waited-like-eight-hours-wife-questions-cruise-line-after-georgia-firefighter-goes-overboard/SF7GS5PHCNCL3KM7JDDTDKMH6Y/",
+        "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKBHxfrIAdc2Th3A2S52Nh5-grbssh_ZMjNzVAyNNl6IzA2gvEGKnL7v6jM0M",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/cruise-ship-circled-for-over-18-hours-after-georgia-firefighter-went-overboard-passengers-claim-12352370",
+          "title": "Cruise Ship Circled for Over 18 Hours After Georgia Firefighter Leo Conlon Went Overboard, Passengers Claim",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKBHxfrIAdc2Th3A2S52Nh5-grbssh_ZMjNzVAyNNl6IzA2gvEGKnL7v6jM0M"
+        },
+        {
+          "url": "https://www.wsbtv.com/news/local/they-waited-like-eight-hours-wife-questions-cruise-line-after-georgia-firefighter-goes-overboard/SF7GS5PHCNCL3KM7JDDTDKMH6Y/",
+          "title": "‘They waited like eight hours’: Wife questions cruise line after Georgia firefighter goes overboard",
+          "publisher": "WSB-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWL2rECrKMSr-JDTh9MnC65yULH1ngCOblaVGyT0h0vKH80_7xvIu1wI0VD90"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard/",
+          "title": "Wife of firefighter who went overboard on Caribbean cruise says she wants details about his final hours",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUfNk9yvwxnHPKvf8iu6u0lVtUiZUOqT0w_4EoTxMduL68F301HE83erFTCJA"
+        }
+      ]
+    },
+    {
+      "query": "james dolan",
       "approx_searches": "1000+",
+      "published_at": "2026-12-07T19:40:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/07/sports/trump-gifted-knicks-jersey-nba-championship-ring-after-players-skip-white-house-visit/",
+        "https://www.foxnews.com/outkick-sports/stephen-a-smith-claims-white-house-snub-may-have-cost-karl-anthony-towns-millions-contract-talks",
+        "https://apnews.com/article/knicks-white-house-trump-c45535314b5210f284c7dd821f7c3fe3"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSufEzULo8AfHAQIxDTDQ27zSK6u8Ci3iMeuQKJrGJUaSy5sN_c_Pb65VH4Jjo",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/07/sports/trump-gifted-knicks-jersey-nba-championship-ring-after-players-skip-white-house-visit/",
+          "title": "Exclusive | Trump gifted Knicks jersey, first NBA championship ring during White House visit",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSufEzULo8AfHAQIxDTDQ27zSK6u8Ci3iMeuQKJrGJUaSy5sN_c_Pb65VH4Jjo"
+        },
+        {
+          "url": "https://www.foxnews.com/outkick-sports/stephen-a-smith-claims-white-house-snub-may-have-cost-karl-anthony-towns-millions-contract-talks",
+          "title": "Stephen A Smith claims White House snub may have cost Karl-Anthony Towns millions during contract talks",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7ScYz62HIGJbLmNHkRyYgVBZZUj2I8FdUJkRltY92iWKa54MwwYtUl436J2g"
+        },
+        {
+          "url": "https://apnews.com/article/knicks-white-house-trump-c45535314b5210f284c7dd821f7c3fe3",
+          "title": "Brown declines to shed light on Knicks’ reported decision to pass on White House visit",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSs8yx0j5saGb89VkPZuiLzxgoTAzGHd2kUt7r8jZdJZQ4LbvW-QxvgNRomRlc"
+        }
+      ]
+    },
+    {
+      "query": "gukesh vs sindarov",
+      "approx_searches": "2000+",
       "published_at": "2026-12-07T19:20:00Z",
       "related_news_urls": [
         "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11",
@@ -43,22 +148,22 @@
     },
     {
       "query": "fiorentina - cagliari",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T19:20:00Z",
       "related_news_urls": [
-        "https://www.gazzetta.it/calcio/fantanews/07-12-2026/fiorentina-cagliari-formazioni-ufficiali-titolari.shtml",
+        "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/07-12-2026/fiorentina-cagliari-live-risultato-e-gol-in-diretta-serie-a.shtml",
         "https://www.dazn.com/it-IT/news/calcio/fiorentina-vanoli-svela-il-retroscena-prepartita-il-videomessaggio-di-joseph-commisso-e-della-madre-catherine/17e39seism0wu10b81h6oe3zdo",
         "https://www.firenzeviolasupersportlive.it/fiorentina/notizie-viola/calcio-serie-a-14a-giornata-live-fiorentina-cagliari-0-0/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdd67oYFhdA_3Bx46InP_N17KsjpGe2d4rBraAsxQ5mS222H4CHDPMCwSs6L0",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUB7e8V2WgmHRo5kzJiqtmB6tUpBgh_RHjuqfKNT1gAMWkENTAmoYTPzEW4Pw",
       "image_credit": "La Gazzetta dello Sport",
       "news": [
         {
-          "url": "https://www.gazzetta.it/calcio/fantanews/07-12-2026/fiorentina-cagliari-formazioni-ufficiali-titolari.shtml",
-          "title": "Fiorentina-Cagliari, le formazioni ufficiali: Vanoli con Gonçalves. Pisacane dà fiducia a Fazzini",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/07-12-2026/fiorentina-cagliari-live-risultato-e-gol-in-diretta-serie-a.shtml",
+          "title": "LIVE Alle 20.45 Fiorentina-Cagliari, le ufficiali: De Gea recupera dall'infortunio. Pisacane con Maldini e Mendy",
           "publisher": "La Gazzetta dello Sport",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdd67oYFhdA_3Bx46InP_N17KsjpGe2d4rBraAsxQ5mS222H4CHDPMCwSs6L0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUB7e8V2WgmHRo5kzJiqtmB6tUpBgh_RHjuqfKNT1gAMWkENTAmoYTPzEW4Pw"
         },
         {
           "url": "https://www.dazn.com/it-IT/news/calcio/fiorentina-vanoli-svela-il-retroscena-prepartita-il-videomessaggio-di-joseph-commisso-e-della-madre-catherine/17e39seism0wu10b81h6oe3zdo",
@@ -78,12 +183,12 @@
     },
     {
       "query": "sevilla vs málaga",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-07T19:10:00Z",
       "related_news_urls": [
         "https://www.marca.com/futbol/laliga-ea-sports/sevilla-malaga/2026/12/07/01_0101_20261207_179_182-directo.html",
         "https://as.com/futbol/primera/asi-es-el-milagro-de-luis-garcia-f202612-n/",
-        "https://www.diariosur.es/malagacf/directo-sigue-sevillamalaga-20261207175958-di.html"
+        "https://www.elcorreoweb.es/sevilla-fc/2026/12/07/alineaciones-confirmadas-sevilla-malaga-liga-137270476.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaDpUxZRT_jFUeqEWO16vsFaM7PVJkFKVc9Zf5TVcooPTpudI8VWzc8eHCqPo",
       "image_credit": "MARCA",
@@ -103,11 +208,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR27hyKWwRbJe-jl4ptQjjWDyARLkWnLPCgytwaaC_H9Rc7fOdngrKqY8bQuRc"
         },
         {
-          "url": "https://www.diariosur.es/malagacf/directo-sigue-sevillamalaga-20261207175958-di.html",
-          "title": "Directo | Sevilla-Málaga: Atrevida apuesta de Funes, con Larrubia y Joaquín como 'carrileros'",
-          "publisher": "Diario Sur",
+          "url": "https://www.elcorreoweb.es/sevilla-fc/2026/12/07/alineaciones-confirmadas-sevilla-malaga-liga-137270476.html",
+          "title": "Alineaciones confirmadas en el Sevilla-Málaga: Kochorashvili entra en el once de García Plaza por Guridi, que se queda fuera de la lista",
+          "publisher": "El Correo de Andalucía",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTypR4agz3rzYi9k4c9n1gghaD3aLoaYarPop8V8ah5IH10fPDu1YpjCkjQxQI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA2pGPMo_f_geOOmzquBO7DFWMvEaD7ZRv3w4qW6IVdVYqSeAEVV0hoD0p0PY"
         }
       ]
     },
@@ -116,19 +221,19 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-07T19:00:00Z",
       "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
+        "https://www.bbc.com/sport/football/live/c893rnr2zezpt",
         "https://www.arsenal.com/news/arsenal-to-play-bradford-city-in-fa-cup-third-round-anL624x6gJcm",
-        "https://www.bbc.com/sport/football/live/c893rnr2zezpt"
+        "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSbmDMCvhZCzzBT5hKHYv0xH7HJn4ES6-6ADsCr2wqgnAH2chgxlaFU5wQDKU",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9o0owfLOjimb03oQ8-CBdtNZ3YVf5JlwPCUmzauB-ggvpTiH1ccHpx-H2h0Q",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
-          "title": "FA Cup draw: Man United to face Chelsea, Liverpool travel to Nottingham Forest",
-          "publisher": "ESPN",
+          "url": "https://www.bbc.com/sport/football/live/c893rnr2zezpt",
+          "title": "FA Cup third round draw: Chelsea to host Man Utd; Arsenal travel to Bradford; Exeter play Man City",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSbmDMCvhZCzzBT5hKHYv0xH7HJn4ES6-6ADsCr2wqgnAH2chgxlaFU5wQDKU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9o0owfLOjimb03oQ8-CBdtNZ3YVf5JlwPCUmzauB-ggvpTiH1ccHpx-H2h0Q"
         },
         {
           "url": "https://www.arsenal.com/news/arsenal-to-play-bradford-city-in-fa-cup-third-round-anL624x6gJcm",
@@ -138,17 +243,17 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0lDsDhVc0Y3FFEvtKPm7COHHMvVUxLsTmpxH0Rh0uEqMAMNo22RuFxh1xi_A"
         },
         {
-          "url": "https://www.bbc.com/sport/football/live/c893rnr2zezpt",
-          "title": "FA Cup third round draw: Chelsea to host Man Utd; Arsenal travel to Bradford; Exeter play Man City",
-          "publisher": "BBC",
+          "url": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
+          "title": "FA Cup draw: Man United to face Chelsea, Liverpool travel to Nottingham Forest",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9o0owfLOjimb03oQ8-CBdtNZ3YVf5JlwPCUmzauB-ggvpTiH1ccHpx-H2h0Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSbmDMCvhZCzzBT5hKHYv0xH7HJn4ES6-6ADsCr2wqgnAH2chgxlaFU5wQDKU"
         }
       ]
     },
     {
       "query": "fiorentina vs cagliari",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-07T19:00:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/soccer/articles/fiorentina-vs-cagliari-lineups-watch-185625793.html",
@@ -182,6 +287,41 @@
       ]
     },
     {
+      "query": "avalanche",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T19:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nhl/articles/avalanches-winning-streak-reveals-something-153001237.html",
+        "https://www.denverpost.com/2026/12/04/avalanche-sakic-mackinnon-lehkonen-hughes/",
+        "https://coloradohockeynow.com/colorado-avalanche-scoring-depth-without-mackinnon-tj-hughes/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9lb16gj-oBA0YJxgBDT6qG2utvdDnHHIZzyKXOjTQi0N-FDN4691YpZ_C9No",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/avalanches-winning-streak-reveals-something-153001237.html",
+          "title": "Avalanche's Winning Streak Reveals Something About Their Championship Potential",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9lb16gj-oBA0YJxgBDT6qG2utvdDnHHIZzyKXOjTQi0N-FDN4691YpZ_C9No"
+        },
+        {
+          "url": "https://www.denverpost.com/2026/12/04/avalanche-sakic-mackinnon-lehkonen-hughes/",
+          "title": "Avalanche GM Joe Sakic on life without Nathan MacKinnon and Artturi Lehkonen’s contract situation",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR_xJ9xIMwt7uEiqJVSNSP8moEbkTgl0-oJr00EFNibn1W_bQLDD8LW7cFiaE"
+        },
+        {
+          "url": "https://coloradohockeynow.com/colorado-avalanche-scoring-depth-without-mackinnon-tj-hughes/",
+          "title": "10 Takeaways: Avalanche’s Scoring Depth Is Starting to Look a Little Ridiculous",
+          "publisher": "Colorado Hockey Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2WR7YC-HmtsdcW5J-ek3meZMVq8TxNsFV5Zp-nIYdRJPz8oUO3MZ5phNiLsA"
+        }
+      ]
+    },
+    {
       "query": "tesla fsd 15.0.3 release notes",
       "approx_searches": "500+",
       "published_at": "2026-12-07T18:40:00Z",
@@ -210,149 +350,9 @@
         {
           "url": "https://www.basenor.com/blogs/news/tesla-begins-rolling-out-fsd-v15-0-3-to-ai4-vehicles",
           "title": "Tesla Begins Rolling Out FSD v15.0.3 to AI4 Vehicles",
-          "publisher": "BASENOR - Tesla Accessories",
+          "publisher": "BASENOR",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQylATj6sEWDFPLjOplIzQ9Nv2WYVnopDxaeK3flL_oQB1uJsO1c5lkZTkxYCs"
-        }
-      ]
-    },
-    {
-      "query": "blake baker",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T18:40:00Z",
-      "related_news_urls": [
-        "https://www.footballscoop.com/2026/12/07/sources-lsu-defensive-coordinator-blake-baker-evaluating-offers-not-returning",
-        "https://247sports.com/college/lsu/article/lsu-tigers-football-coaching-carousel-blake-baker-charlie-weis-drawing-interest-florida-atlantic-293985480/",
-        "https://www.on3.com/teams/smu-mustangs/news/buzz-around-smu-staff-changes-lsu-dc-blake-baker/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRnU31FZ5brDxdtTiEXk5os-ot3_Z9qZQffwKVAa3ihKyRyx0akwCHDgeDZPA",
-      "image_credit": "FootballScoop.com",
-      "news": [
-        {
-          "url": "https://www.footballscoop.com/2026/12/07/sources-lsu-defensive-coordinator-blake-baker-evaluating-offers-not-returning",
-          "title": "Sources: LSU defensive coordinator Blake Baker evaluating multiple offers, not planning to return to LSU",
-          "publisher": "FootballScoop.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRnU31FZ5brDxdtTiEXk5os-ot3_Z9qZQffwKVAa3ihKyRyx0akwCHDgeDZPA"
-        },
-        {
-          "url": "https://247sports.com/college/lsu/article/lsu-tigers-football-coaching-carousel-blake-baker-charlie-weis-drawing-interest-florida-atlantic-293985480/",
-          "title": "Coaching Carousel: LSU’s Blake Baker, Charlie Weis Jr. drawing interest — latest buzz to know",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKegSM7BIzcqNasD6aWUp5jMviYk0LjWJoT5Oj0RFe7mWWotCMHhAcWbJmxgc"
-        },
-        {
-          "url": "https://www.on3.com/teams/smu-mustangs/news/buzz-around-smu-staff-changes-lsu-dc-blake-baker/",
-          "title": "Buzz around SMU staff changes, LSU DC Blake Baker",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqZzV1Auf5mX8w0rawLeWsVtRuz5HpPRGTt2Thrs7LfwIEoCvhsI3ZhhM_RGA"
-        }
-      ]
-    },
-    {
-      "query": "today wordle hints",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T18:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html",
-        "https://www.pcguide.com/news/todays-wordle-answer-hints-and-clues-for-december-7-puzzle-1997/",
-        "https://parade.com/living/wordle-today-hint-answer-1997-monday-december-7-2026"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Fk_1DGwQm1AzAFiuA2sGb7riEEe8kKcHupTOsyqQIpk7D55zRGIkmF-toIs",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html",
-          "title": "Today’s Wordle Hints for December 7, 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Fk_1DGwQm1AzAFiuA2sGb7riEEe8kKcHupTOsyqQIpk7D55zRGIkmF-toIs"
-        },
-        {
-          "url": "https://www.pcguide.com/news/todays-wordle-answer-hints-and-clues-for-december-7-puzzle-1997/",
-          "title": "Today’s Wordle answer, hints, and clues for December 7 (puzzle #1997)",
-          "publisher": "PC Guide",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmap5-JfstepweHTTkXDjsqVJn8f-BrQekPBVZcHSG3OgT8zL6viksPfgD0To"
-        },
-        {
-          "url": "https://parade.com/living/wordle-today-hint-answer-1997-monday-december-7-2026",
-          "title": "NYT Wordle Today #1997: Hint and Answer for Monday, December 7",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0HaggOfhPX6NKCfEpbwX51jdC4-vcqNuVc49Vh6Ob4leQaj09LfS-opKW_BE"
-        }
-      ]
-    },
-    {
-      "query": "godzilla x kong supernova",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T18:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/movies/trailers/articles/watch-godzilla-x-kong-supernova-192152823.html",
-        "https://www.slashfilm.com/2338397/godzilla-x-kong-supernova-teaser-spacegodzilla-confirmation/",
-        "https://bloody-disgusting.com/movie/3977686/brace-for-impact-godzilla-x-kong-supernova-teaser-arrives-tomorrow/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx9KBQzrN8a9Gh_BMoxsU70L49ccz5Imagm212QbvV-Qn5eQwnYWf02TjWxBg",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/watch-godzilla-x-kong-supernova-192152823.html",
-          "title": "Watch: 'Godzilla x Kong: Supernova' teaser warns to 'brace for impact'",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx9KBQzrN8a9Gh_BMoxsU70L49ccz5Imagm212QbvV-Qn5eQwnYWf02TjWxBg"
-        },
-        {
-          "url": "https://www.slashfilm.com/2338397/godzilla-x-kong-supernova-teaser-spacegodzilla-confirmation/",
-          "title": "First Godzilla X Kong: Supernova Teaser Officially Confirms SpaceGodzilla",
-          "publisher": "SlashFilm",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY4u7-gavVaKK-mhjv4f12I7A6-w93zMDLGFwCz3Tm5ireuUzbhYrGFCle6Xg"
-        },
-        {
-          "url": "https://bloody-disgusting.com/movie/3977686/brace-for-impact-godzilla-x-kong-supernova-teaser-arrives-tomorrow/",
-          "title": "‘Godzilla x Kong: Supernova’ Teaser Countdown Begins With First Look at MonsterVerse Sequel",
-          "publisher": "Bloody Disgusting",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBfCySWnbwMO9WhQXYAOkchPa65TO15KK4Xag2xnld5V4sT-ul2IU1NQqwciw"
-        }
-      ]
-    },
-    {
-      "query": "ap top 25 basketball",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T18:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/story/_/id/50715391/illinois-jumps-no-2-houston-ap-top-25",
-        "https://247sports.com/college/michigan/article/louisville-basketball-falls-to-no-18-in-latest-ap-top-25-poll-294063846/",
-        "https://www.cbssports.com/college-basketball/news/ncaa-rankings-prediction-ap-top-25-today-texas-illinois-duke-louisville/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKWctKQcvqYD5Z3gXA3YlPebeoVclqEszZ-1EzX3cGifX5fzQDXRyuyLlI8n0",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50715391/illinois-jumps-no-2-houston-ap-top-25",
-          "title": "Illinois jumps to No. 2 behind Houston in AP Top 25",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKWctKQcvqYD5Z3gXA3YlPebeoVclqEszZ-1EzX3cGifX5fzQDXRyuyLlI8n0"
-        },
-        {
-          "url": "https://247sports.com/college/michigan/article/louisville-basketball-falls-to-no-18-in-latest-ap-top-25-poll-294063846/",
-          "title": "Louisville basketball falls to No. 18 in latest AP Top 25 poll",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBUg_jQ6NoGAnVbvNeDLasf_iBnOgwjGANWvB29GsBLrhCN9ultGaQHqimlUg"
-        },
-        {
-          "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-prediction-ap-top-25-today-texas-illinois-duke-louisville/",
-          "title": "Tomorrow's Top 25 Today: Texas, Illinois, Duke move up; Tennessee plummets in rankings prediction",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVvxrIZqqa3WMQQaZd6tMMpxy_EfiHecS6YHATl1Svk_03O1_zQG0uVjkXpjA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMV0dcYb_dTrcmVMRItrn0_Hl6G48PeABZiCUUg1HM03M3A5N7Axbc25p7CxU"
         }
       ]
     }
