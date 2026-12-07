@@ -3,20 +3,238 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T15:30:37.666613Z",
+  "checked_at": "2026-12-07T16:01:16.944741Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "gary hall jr.",
+      "query": "schd stock",
       "approx_searches": "200+",
+      "published_at": "2026-12-07T15:40:00Z",
+      "related_news_urls": [
+        "https://www.fool.com/investing/2026/12/07/the-1-dividend-etf-i-m-buying-in-2027-and-holding-for-decades/",
+        "https://seekingalpha.com/article/4974177-dhs-vs-schd-both-beat-the-s-and-p-500-but-only-one-could-do-it-again-in-2027",
+        "https://247wallst.com/personal-finance/2026/12/02/schds-yield-has-fallen-below-3-5-heres-how-much-more-you-now-need-invested-to-collect-5000-a-month/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGwHnTVXcqm3CLm4OJ7i1CzcTmx4Fo5Q8lh64MUTGHIhvJFS_QeEfbO9njRgI",
+      "image_credit": "The Motley Fool",
+      "news": [
+        {
+          "url": "https://www.fool.com/investing/2026/12/07/the-1-dividend-etf-i-m-buying-in-2027-and-holding-for-decades/",
+          "title": "The 1 Dividend ETF I'm Buying in 2027 and Holding for Decades",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGwHnTVXcqm3CLm4OJ7i1CzcTmx4Fo5Q8lh64MUTGHIhvJFS_QeEfbO9njRgI"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4974177-dhs-vs-schd-both-beat-the-s-and-p-500-but-only-one-could-do-it-again-in-2027",
+          "title": "DHS Vs. SCHD: Both Beat The S&P 500, But Only One Could Do It Again In 2027 (NYSEARCA:DHS)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSRgijvY_AZqWgHn-xUCQ98tHxGZD3CD_nf_doD8-nPj3CFJRIsRAkFzsymec"
+        },
+        {
+          "url": "https://247wallst.com/personal-finance/2026/12/02/schds-yield-has-fallen-below-3-5-heres-how-much-more-you-now-need-invested-to-collect-5000-a-month/",
+          "title": "SCHD's Yield Has Fallen Below 3.5%. Here's How Much More You Now Need Invested to Collect $5,000 a Month",
+          "publisher": "24/7 Wall St.",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5fo2US0LF0cstOoOMsiR7y_tPmhm2ombtVPZbIN0bUCXVkcTyD6FNG6AEM2A"
+        }
+      ]
+    },
+    {
+      "query": "tax",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T15:20:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/07/opinion/gov-hochul-why-im-raising-taxes-on-businesses-and-the-wealthy-to-expand-free-childcare/",
+        "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
+        "https://www.politico.com/news/2026/12/07/hochul-proposes-tax-hikes-on-rich-new-yorkers-and-corporations-to-fund-child-care-01195699"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbV30S7p06tZzKKI1Qsq6i3MrrGyMrDdiWw82AVOhFHvjRS6vHRJ3gYmvRLzE",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/07/opinion/gov-hochul-why-im-raising-taxes-on-businesses-and-the-wealthy-to-expand-free-childcare/",
+          "title": "Gov. Hochul: Why I’m asking New York’s wealthiest to pay more for child care",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbV30S7p06tZzKKI1Qsq6i3MrrGyMrDdiWw82AVOhFHvjRS6vHRJ3gYmvRLzE"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
+          "title": "Hochul Seeks to Raise Taxes on Big Companies and the Rich for Child Care",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/07/hochul-proposes-tax-hikes-on-rich-new-yorkers-and-corporations-to-fund-child-care-01195699",
+          "title": "Hochul proposes tax hikes on rich New Yorkers and corporations to fund child care",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMY36O_AguP6cuJeqT_YI2kVVQU7wM5PbkO387VdWig9gtOo5g869qXpp78ac"
+        }
+      ]
+    },
+    {
+      "query": "al qadsiah vs al-shamal",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T15:20:00Z",
+      "related_news_urls": [
+        "https://m.dongqiudi.com/en/live/4621452",
+        "https://www.coinbase.com/predictions/event/KXLALIGA2HSPREAD-26DEC07SEVMCF",
+        "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-al-qadsiah-v-al-shamal/bltc0192946db936242"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSD6oqbCRinfibPLJ6GTGjDn5p1j_2_ATTGiNoLFK2fYEmjDgs44ngOY-hz0ME",
+      "image_credit": "懂球帝",
+      "news": [
+        {
+          "url": "https://m.dongqiudi.com/en/live/4621452",
+          "title": "Al-Qadsiah – Al-North SC – live · stream · lineups | AFC Champions League Elite | All Football",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSD6oqbCRinfibPLJ6GTGjDn5p1j_2_ATTGiNoLFK2fYEmjDgs44ngOY-hz0ME"
+        },
+        {
+          "url": "https://www.coinbase.com/predictions/event/KXLALIGA2HSPREAD-26DEC07SEVMCF",
+          "title": "Sevilla vs Malaga: Second Half Spread",
+          "publisher": "Coinbase",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtlv4wEEHi8uXNCTHBBIdZ2rUZtVp8OMhJgUFnLMqb2UJJQ1_wRphySbCj_fc"
+        },
+        {
+          "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-al-qadsiah-v-al-shamal/bltc0192946db936242",
+          "title": "Al Qadsiah vs Al-Shamal: Where to Watch, TV Channel, Live Stream and Kick-off Time",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeugPi3zaWDix8OWrAtrHIzXTfXYFpeXzSL1dOdNOaHMH2xVUHyyZxA-YAEiM"
+        }
+      ]
+    },
+    {
+      "query": "common",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T15:20:00Z",
+      "related_news_urls": [
+        "https://www.scrippsnews.com/life/holidays-and-celebrations/think-your-office-holiday-party-is-all-fun-think-again",
+        "https://www.hrmagazine.co.uk/content/news/six-in-10-fear-career-impacts-of-shunning-the-work-christmas-party",
+        "https://www.mk.co.kr/en/society/12220850"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqw_Z-V_CRu3atir36U1LR2X1lMpW-ZsnzgPmF088V3Q6_z3XukJa2zVIUlds",
+      "image_credit": "Scripps News",
+      "news": [
+        {
+          "url": "https://www.scrippsnews.com/life/holidays-and-celebrations/think-your-office-holiday-party-is-all-fun-think-again",
+          "title": "Think your office holiday party is all fun? Think again",
+          "publisher": "Scripps News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqw_Z-V_CRu3atir36U1LR2X1lMpW-ZsnzgPmF088V3Q6_z3XukJa2zVIUlds"
+        },
+        {
+          "url": "https://www.hrmagazine.co.uk/content/news/six-in-10-fear-career-impacts-of-shunning-the-work-christmas-party",
+          "title": "Six in 10 fear career impacts of shunning the work Christmas party",
+          "publisher": "HR Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx6MkAjA1bHuIVtQAymd-49MNoiAFQluOrFenWGPzhpA97sYvjx_lyvZ_Tkyo"
+        },
+        {
+          "url": "https://www.mk.co.kr/en/society/12220850",
+          "title": "Three out of four U.S. office workers said they would opt for cash bonuses instead of the company's",
+          "publisher": "매일경제",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROWt5GOy_niBAPLOUd_1QXFIhuO-bximL_bKSyXAI6IwYr_R9jKUc0ScUVKgY"
+        }
+      ]
+    },
+    {
+      "query": "spain u-17 vs argentina u-17",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T15:20:00Z",
+      "related_news_urls": [
+        "https://m.dongqiudi.com/en/prediction-markets/match/54664041",
+        "https://bolavip.com/en/soccer/spain-u17-vs-argentina-u17-how-to-watch-live-stream-tv-channel-and-time-for-a-u-17-world-cup-game-on-december-7-2026",
+        "https://sportstar.thehindu.com/football/spain-vs-argentina-fifa-u17-world-cup-2026-live-streaming-info-esp-v-arg-tv-channel-where-to-watch/article71786396.ece"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc",
+      "image_credit": "懂球帝",
+      "news": [
+        {
+          "url": "https://m.dongqiudi.com/en/prediction-markets/match/54664041",
+          "title": "Italy U17 vs Brazil U17 Prediction Market Odds – Yes/No Contract Fair Value & Strategy | All Football",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
+        },
+        {
+          "url": "https://bolavip.com/en/soccer/spain-u17-vs-argentina-u17-how-to-watch-live-stream-tv-channel-and-time-for-a-u-17-world-cup-game-on-december-7-2026",
+          "title": "Spain U17 vs Argentina U17: How to watch, Live Stream, TV Channel and Time for a U-17 World Cup game on Dec...",
+          "publisher": "Bolavip US",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYwN4wQGP3oxwkN66xrgyit7CWdEJQs9PPGwihEk6FNcDgqoOhZVP30qvAnho"
+        },
+        {
+          "url": "https://sportstar.thehindu.com/football/spain-vs-argentina-fifa-u17-world-cup-2026-live-streaming-info-esp-v-arg-tv-channel-where-to-watch/article71786396.ece",
+          "title": "Spain vs Argentina FIFA U-17 World Cup 2026 LIVE Streaming info — When, where to watch ESP v ARG quarterfinal?",
+          "publisher": "Sportstar",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwCdiIjvRXqvrPVxs07rw-lUOK1aLFEKudBudDQJfklj16o6gBWDWZ7poJHqk"
+        }
+      ]
+    },
+    {
+      "query": "country singer jeanne pruett passes",
+      "approx_searches": "20000+",
       "published_at": "2026-12-07T15:10:00Z",
       "related_news_urls": [
-        "https://www.foxnews.com/outkick-sports/olympic-legend-gary-hall-jr-speaks-out-against-gavin-newsom-karen-bass-after-losing-home-la-fires",
-        "https://sports.yahoo.com/olympics/articles/disaster-olympic-legend-rips-gavin-143428612.html"
+        "https://fox17.com/news/local/country-singer-and-songwriter-jeanne-pruett-passes-away-at-91",
+        "https://www.pennlive.com/entertainment/2026/12/country-music-legend-dies-at-91-was-country-to-the-core.html",
+        "https://www.wgal.com/article/country-singer-songwriter-jeanne-pruett-dies/74627382"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO1MoX2K6MFNXaVRNJ2tiE8FyzkYIMZgZiEUAy8JMz_u8Y6g0b7RE-op2SZJg",
-      "image_credit": "Fox News",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTN_CMSbL0-0D7zh570vJvwzMr0A2iGvIDK9y0G3kk9KIDO87XqCdA0G1Ywq0",
+      "image_credit": "WZTV",
       "news": [
+        {
+          "url": "https://fox17.com/news/local/country-singer-and-songwriter-jeanne-pruett-passes-away-at-91",
+          "title": "Country singer and songwriter Jeanne Pruett passes away at 91",
+          "publisher": "WZTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTN_CMSbL0-0D7zh570vJvwzMr0A2iGvIDK9y0G3kk9KIDO87XqCdA0G1Ywq0"
+        },
+        {
+          "url": "https://www.pennlive.com/entertainment/2026/12/country-music-legend-dies-at-91-was-country-to-the-core.html",
+          "title": "Country music legend dies at 91: ‘Was country to the core’",
+          "publisher": "PennLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDbXTgqXjOMk8nEP3TGr4r75pwtjZiRBYJCBjPOGIM89E5LkJBsK038UwIpxU"
+        },
+        {
+          "url": "https://www.wgal.com/article/country-singer-songwriter-jeanne-pruett-dies/74627382",
+          "title": "Singer-songwriter and longtime Grand Ole Opry member dies at 91",
+          "publisher": "WGAL",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLr2Q8TifAc0ekEFHVPL2rXyyaGP6YvenvDuG8sAqlWd4xl7siohvikfQKgiE"
+        }
+      ]
+    },
+    {
+      "query": "gary hall jr.",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T15:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/olympics/articles/disaster-olympic-legend-rips-gavin-143428612.html",
+        "https://www.foxnews.com/outkick-sports/olympic-legend-gary-hall-jr-speaks-out-against-gavin-newsom-karen-bass-after-losing-home-la-fires",
+        "https://suaragarut.id/en/gary-hall-california-fire-criticism"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQXgcdSJMPkm3qh7lajm3FuKAW--tiOi8PACWS7uz4xBej25nUwiwJC7k__yg",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/olympics/articles/disaster-olympic-legend-rips-gavin-143428612.html",
+          "title": "‘This has been a disaster’: Olympic legend rips Gavin Newsom after losing home in LA fires",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQXgcdSJMPkm3qh7lajm3FuKAW--tiOi8PACWS7uz4xBej25nUwiwJC7k__yg"
+        },
         {
           "url": "https://www.foxnews.com/outkick-sports/olympic-legend-gary-hall-jr-speaks-out-against-gavin-newsom-karen-bass-after-losing-home-la-fires",
           "title": "Olympic legend Gary Hall Jr speaks out against Gavin Newsom, Karen Bass after losing home to LA fires",
@@ -25,46 +243,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO1MoX2K6MFNXaVRNJ2tiE8FyzkYIMZgZiEUAy8JMz_u8Y6g0b7RE-op2SZJg"
         },
         {
-          "url": "https://sports.yahoo.com/olympics/articles/disaster-olympic-legend-rips-gavin-143428612.html",
-          "title": "‘This has been a disaster’: Olympic legend rips Gavin Newsom after losing home in LA fires",
-          "publisher": "Yahoo Sports",
+          "url": "https://suaragarut.id/en/gary-hall-california-fire-criticism",
+          "title": "Gary Hall Jr Blames Newsom for California Wildfire Failures",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQXgcdSJMPkm3qh7lajm3FuKAW--tiOi8PACWS7uz4xBej25nUwiwJC7k__yg"
-        }
-      ]
-    },
-    {
-      "query": "nasdaq index",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T15:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-        "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-        "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRqK2VpiBAEZc5fdEwijHgdZCcUoU6UdncCph5Y-3dDlQPBD2epJU2HGRRQM4",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
-          "title": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRqK2VpiBAEZc5fdEwijHgdZCcUoU6UdncCph5Y-3dDlQPBD2epJU2HGRRQM4"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-          "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWtGsXP_i5evkFMlICx9TD8fM1XZGAnGwiQQ26UP-cwVsd0NcW60fsdVQMiT0"
-        },
-        {
-          "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012",
-          "title": "Markets News, Dec. 4, 2026: US Indexes End Lower as AI Sell-Off Continues, Jobs Report Arrives Weak",
-          "publisher": "Investopedia",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjNH08HvGQ12ekK-ztvPshkADiGAw88j62eRTeNpf-63eOarRKC2Rrk48V1_8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrNX03-KH6ULcMLJyKGStYcG4Sev83E5FfigSyH2KqLtKgG9_dyTs5ej5ZowI"
         }
       ]
     },
@@ -139,212 +322,37 @@
       ]
     },
     {
-      "query": "jonathan roumie",
-      "approx_searches": "5000+",
+      "query": "rock musician",
+      "approx_searches": "10000+",
       "published_at": "2026-12-07T14:40:00Z",
       "related_news_urls": [
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/06/the-chosen-jonathan-roumie-jesus-season-6-crucifixion/92808678007/",
-        "https://www.goldderby.com/tv/2026/the-chosen-season-6-finale-explained-jonathan-roumie-crucifixion-interview/",
-        "https://www.forbes.com/sites/erikkain/2026/12/05/the-chosen-season-6-episode-6-release-time-prime-video-finale/"
+        "https://www.pennlive.com/entertainment/2026/12/iconic-rock-musician-artist-and-songwriter-dead-at-87-one-of-the-greatest.html",
+        "https://news.artnet.com/art-world/ron-nagle-cermacist-died-obit-2844926",
+        "https://www.kqed.org/arts/13996257/ron-nagle-bay-area-ceramic-artist-dies-at-87"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlRcpId6dNNETR6Yfck14JP1xepwc6QA96Veh2nNXnylDlb7FWAm0sQkFEgXo",
-      "image_credit": "USA Today",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHNbcsgf0kw9WCvV5ZUWRxAjX1q9bfIzF6UBlTR3lAFRNX3m_eE4BpS5nR0j8",
+      "image_credit": "PennLive.com",
       "news": [
         {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/06/the-chosen-jonathan-roumie-jesus-season-6-crucifixion/92808678007/",
-          "title": "'The Chosen' star Jonathan Roumie says Season 6 injuries were an answered prayer",
-          "publisher": "USA Today",
+          "url": "https://www.pennlive.com/entertainment/2026/12/iconic-rock-musician-artist-and-songwriter-dead-at-87-one-of-the-greatest.html",
+          "title": "Iconic rock musician, artist and songwriter dead at 87: ‘One of the greatest’",
+          "publisher": "PennLive.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlRcpId6dNNETR6Yfck14JP1xepwc6QA96Veh2nNXnylDlb7FWAm0sQkFEgXo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHNbcsgf0kw9WCvV5ZUWRxAjX1q9bfIzF6UBlTR3lAFRNX3m_eE4BpS5nR0j8"
         },
         {
-          "url": "https://www.goldderby.com/tv/2026/the-chosen-season-6-finale-explained-jonathan-roumie-crucifixion-interview/",
-          "title": "‘The Chosen’: Jonathan Roumie reflects on the ‘dreaded inevitably’ of the Season 6 finale, and what it means for the ‘Crucifixion’ feature film",
-          "publisher": "Gold Derby",
+          "url": "https://news.artnet.com/art-world/ron-nagle-cermacist-died-obit-2844926",
+          "title": "Ron Nagle, Whose Tiny Ceramics Had a Large Impact, Dies at 87",
+          "publisher": "Artnet News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRO-ilJ3JJuhcGxznqEawAVLfMHhkPLVyVENw3w9tMttORLJaIYoLQimKjjwH4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRawzf6eaOYXlwdZF_kBAR8iyoSE9ntZ-rvSZneJe0qw4QZPN1TPYRBXmFhXFQ"
         },
         {
-          "url": "https://www.forbes.com/sites/erikkain/2026/12/05/the-chosen-season-6-episode-6-release-time-prime-video-finale/",
-          "title": "‘The Chosen’ Season 6, Episode 6 Release Date: Here’s When The Streaming Finale Comes To Prime Video",
-          "publisher": "Forbes",
+          "url": "https://www.kqed.org/arts/13996257/ron-nagle-bay-area-ceramic-artist-dies-at-87",
+          "title": "Ron Nagle, Bay Area Ceramic Artist, Dies at 87",
+          "publisher": "KQED",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlywGPBnSmcpcRAdVcREeMF2Zjwc6hpEmPYNOJl7cjTU4wgFp1uP4pKQcXpQQ"
-        }
-      ]
-    },
-    {
-      "query": "fortnite infinite ai skins backlash",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T14:40:00Z",
-      "related_news_urls": [
-        "https://www.forbes.com/sites/paultassi/2026/12/07/fortnites-tim-sweeney-doubles-down-on-ai-amid-player-backlash/",
-        "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
-        "https://opencritic.com/news/40949/-that-s-gemini-and-claude-fortnite-s-new-skins-roasted-for-looking-ai-generated"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9RY-wg_MgaCb55VekaWod-6ACdCwfCxGyf_Q1p3Z6fHrLK1H_UY9AjIDR6KM",
-      "image_credit": "Forbes",
-      "news": [
-        {
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/07/fortnites-tim-sweeney-doubles-down-on-ai-amid-player-backlash/",
-          "title": "Fortnite’s Tim Sweeney Doubles Down On AI Amid Player Backlash",
-          "publisher": "Forbes",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9RY-wg_MgaCb55VekaWod-6ACdCwfCxGyf_Q1p3Z6fHrLK1H_UY9AjIDR6KM"
-        },
-        {
-          "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
-          "title": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
-          "publisher": "GameSpot",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbvpb2bMtXyJ0Z8eu54odYZjzuhc1f-JX4HPWewzla19-kzh5W9C8qL9Xoft8"
-        },
-        {
-          "url": "https://opencritic.com/news/40949/-that-s-gemini-and-claude-fortnite-s-new-skins-roasted-for-looking-ai-generated",
-          "title": "“That’s Gemini And Claude”: Fortnite’s New Skins Roasted For Looking AI-Generated",
-          "publisher": "OpenCritic",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVccqJQe_KqgGgTzT0gaPAIEf7c8HjILIMMSbUzKPNNu1EBB8mDGcHdj7IsYM"
-        }
-      ]
-    },
-    {
-      "query": "khan",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T14:40:00Z",
-      "related_news_urls": [
-        "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/maatrubhumi-may-war-rest-in-peace/movie-review/136445655.cms",
-        "https://www.rediff.com/movies/review/maatrubhumi-movie-review-salman-khans-war-drama-is-absurd/20261204.htm",
-        "https://www.ndtv.com/entertainment/maatrubhumi-box-office-collection-day-3-after-salman-khans-lowest-solo-opening-film-earns-rs-21-crore-in-india-12427212"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjdo1DSFicUmxfytn_Lyr2425VJdiiwj9IFbTg3AgLV1_OQttegzw45bvh5EY",
-      "image_credit": "The Times of India",
-      "news": [
-        {
-          "url": "https://timesofindia.indiatimes.com/entertainment/hindi/movie-reviews/maatrubhumi-may-war-rest-in-peace/movie-review/136445655.cms",
-          "title": "Maatrubhumi: May War Rest In Peace Movie Review: Salman Khan's war film preaches peace but lacks punch",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjdo1DSFicUmxfytn_Lyr2425VJdiiwj9IFbTg3AgLV1_OQttegzw45bvh5EY"
-        },
-        {
-          "url": "https://www.rediff.com/movies/review/maatrubhumi-movie-review-salman-khans-war-drama-is-absurd/20261204.htm",
-          "title": "Maatrubhumi Review: Salman Khan, It's Done, Bro!",
-          "publisher": "Rediff.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQPhDk6okJjagJrzfFtjUEpXRJ8fM2PSBKg33mmJ3vp3ZK6C5Nte6FTTNXIDw"
-        },
-        {
-          "url": "https://www.ndtv.com/entertainment/maatrubhumi-box-office-collection-day-3-after-salman-khans-lowest-solo-opening-film-earns-rs-21-crore-in-india-12427212",
-          "title": "Maatrubhumi Box Office Collection Day 3: After Salman Khan's Lowest Solo Opening, Film Earns Rs 21 Crore In India",
-          "publisher": "NDTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWA8sOX6i8u4JfvzKX1OAl4qSljFOBbWdwCk6wKoT_5bhBWMiMgTgO1N_MQ3w"
-        }
-      ]
-    },
-    {
-      "query": "virgil a miller",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T14:30:00Z",
-      "related_news_urls": [
-        "https://people.com/gayle-king-returns-cbs-mornings-after-death-son-in-law-12283546",
-        "https://www.cbsnews.com/news/gayle-king-son-in-law-virgil-a-miller-obituary/",
-        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/07/gayle-king-cbs-mornings-return-virgil-miller-death/93056735007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy9-a0PbgRcpCxZdM9tAHeYtZqBekCAskU1rP1RlgCw5iqQefHtFahlGzDn5k",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/gayle-king-returns-cbs-mornings-after-death-son-in-law-12283546",
-          "title": "Gayle King Returns to CBS Mornings After Death of Son-in-Law Virgil Miller: ‘It’s Been a Tough Week’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy9-a0PbgRcpCxZdM9tAHeYtZqBekCAskU1rP1RlgCw5iqQefHtFahlGzDn5k"
-        },
-        {
-          "url": "https://www.cbsnews.com/news/gayle-king-son-in-law-virgil-a-miller-obituary/",
-          "title": "Gayle King and family mourn the loss of her son-in-law, Virgil A. Miller",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj5fwC3eponPPSY1YYCY3UTKLsNZ4AIRn-FdcPRDoVMnf0krBz3csxfaRlLbA"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/07/gayle-king-cbs-mornings-return-virgil-miller-death/93056735007/",
-          "title": "Gayle King returns to 'CBS Mornings' after son-in-law Virgil Miller's death",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0OFPMDAGso8GLq-Wdx6sSCevh-AjTN02pAUxleKu38ynFeLE00nkUzFPqYfU"
-        }
-      ]
-    },
-    {
-      "query": "nicola coughlan",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T14:30:00Z",
-      "related_news_urls": [
-        "https://cwibc.co.id/en/nicola-coughlan-netflix-hulu-projects",
-        "https://www.whats-on-netflix.com/news/tales-of-the-unexpected-netflix-wrap-filming/",
-        "https://www.limapagi.id/en/nicola-coughlan-netflix-filming-wrap"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRruzj0FeusYXPNQ0QVw_z0Tp0E1mwhRneZJRvTbOdcpcR-ZMBR4qyO1sohbF8",
-      "image_credit": "cwibc.co.id",
-      "news": [
-        {
-          "url": "https://cwibc.co.id/en/nicola-coughlan-netflix-hulu-projects",
-          "title": "Nicola Coughlan Wraps Netflix Drama as Hulu Reveals London Roles",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRruzj0FeusYXPNQ0QVw_z0Tp0E1mwhRneZJRvTbOdcpcR-ZMBR4qyO1sohbF8"
-        },
-        {
-          "url": "https://www.whats-on-netflix.com/news/tales-of-the-unexpected-netflix-wrap-filming/",
-          "title": "Roald Dahl's 'Tales of the Unexpected' Series with Nicola Coughlan Officially Wraps Filming for Netflix",
-          "publisher": "What's on Netflix",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA-uRTCAvXjQaowurCGw0SfSaqF2rpoC_cIaYdb-hmqOEj9xMF_o1O162XXdA"
-        },
-        {
-          "url": "https://www.limapagi.id/en/nicola-coughlan-netflix-filming-wrap",
-          "title": "Nicola Coughlan Wraps Netflix Drama and Joins GMA3",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxlD8I5WGJzJpKv5VplKt9dV_oOhtoDuRjnaVg8yZ_81dRInskAvolyPJH8VI"
-        }
-      ]
-    },
-    {
-      "query": "taxes",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T14:20:00Z",
-      "related_news_urls": [
-        "https://www.politico.com/news/2026/12/07/hochul-proposes-tax-hikes-on-rich-new-yorkers-and-corporations-to-fund-child-care-01195699",
-        "https://gothamist.com/news/hochul-says-shell-raise-taxes-on-new-york-businesses-and-the-wealthy-to-fund-free-child-care",
-        "https://www.bloomberg.com/news/articles/2026-12-07/ny-governor-hochul-proposes-tax-hikes-on-large-firms-and-wealthy"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMY36O_AguP6cuJeqT_YI2kVVQU7wM5PbkO387VdWig9gtOo5g869qXpp78ac",
-      "image_credit": "Politico",
-      "news": [
-        {
-          "url": "https://www.politico.com/news/2026/12/07/hochul-proposes-tax-hikes-on-rich-new-yorkers-and-corporations-to-fund-child-care-01195699",
-          "title": "Hochul proposes tax hikes on rich New Yorkers and corporations to fund child care",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMY36O_AguP6cuJeqT_YI2kVVQU7wM5PbkO387VdWig9gtOo5g869qXpp78ac"
-        },
-        {
-          "url": "https://gothamist.com/news/hochul-says-shell-raise-taxes-on-new-york-businesses-and-the-wealthy-to-fund-free-child-care",
-          "title": "Hochul says she’ll raise taxes on New York businesses and the wealthy to fund free child care",
-          "publisher": "Gothamist",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDskPKlXH7sw7EQLG8CsH6n653Vclv0nQ1YB4jsz9-PEsGbqQIAXRNpUXhc5o"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/ny-governor-hochul-proposes-tax-hikes-on-large-firms-and-wealthy",
-          "title": "NY Governor Hochul Proposes Tax Hikes on Large Firms and Wealthy",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl9J-np-y1Q_pfv_AXbhahp4jstK6ZiALCHtZfK3pBm66kSyhMFqcYbPLjA0A"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvBxvke11W-fWoGFNWQmRWAaCaJPLbLyWyS_R4a2boJThRTScpXUZ7TzThK74"
         }
       ]
     }
