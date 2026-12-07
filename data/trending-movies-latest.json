@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-07T17:03:58.305938Z",
+  "checked_at": "2026-12-07T17:32:59.024179Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -52,6 +52,18 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "7-H5jiGZeTM",
+      "title": "Godzilla x Kong: Supernova",
+      "video_id": "7-H5jiGZeTM",
+      "video_title": "Godzilla x Kong: Supernova | Teaser Trailer Countdown",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-07T15:04:05Z",
+      "source_url": "https://www.youtube.com/watch?v=7-H5jiGZeTM",
+      "poster": "https://i.ytimg.com/vi/7-H5jiGZeTM/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "dHP_SOhVazc",
