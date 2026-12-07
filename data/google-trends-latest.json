@@ -3,9 +3,79 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T21:01:03.747265Z",
+  "checked_at": "2026-12-07T21:31:14.079372Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "reddit age verification",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T20:50:00Z",
+      "related_news_urls": [
+        "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+        "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+        "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDWJ19gCEf4JABZYZaUHkZ4OOW7Sma37HxqtvyFImzu-rGIM7tSdVJ1SGIb2w",
+      "image_credit": "Reddit Inc Homepage",
+      "news": [
+        {
+          "url": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit",
+          "title": "Expanding Safeguards for Teens on Reddit",
+          "publisher": "Reddit Inc Homepage",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDWJ19gCEf4JABZYZaUHkZ4OOW7Sma37HxqtvyFImzu-rGIM7tSdVJ1SGIb2w"
+        },
+        {
+          "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
+          "title": "Reddit is now using age prediction globally",
+          "publisher": "The Verge",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWqkSM72uCYri1HXA2mOd0KndLXGWLzgBoiivTl-8NaC2--DDIVfd6HoLh7kE"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
+          "title": "Reddit tightens teens’ access to chat, mature content, and more",
+          "publisher": "TechCrunch",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpCI149yDuXAuUrg_ENN3QLIyfusdM4UhxMT162I18cKqmvfoBE_1ESlEh7Zs"
+        }
+      ]
+    },
+    {
+      "query": "payroll",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T20:50:00Z",
+      "related_news_urls": [
+        "https://www.si.com/mlb/twins/onsi/twins-salary-floor-debate-depends-on-which-payroll-number-you-use",
+        "https://www.tradingview.com/news/macenews:88a337b95094b:0-us-conference-board-employment-trends-index-jumps-0-9-in-nov-from-oct-up-3-9-from-nov-2025-suggests-better-outlook-for-payroll-growth-ahead/",
+        "https://www.wsj.com/economy/jobs/u-s-employment-trends-index-rose-in-november-conference-board-says-43a60adb"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRubKLQcnLoi_tq3is17PtCR2GiX2GnefAep-hvzYTwBPRtNrh9taup9V3-98w",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/mlb/twins/onsi/twins-salary-floor-debate-depends-on-which-payroll-number-you-use",
+          "title": "Twins' Salary Floor Debate Depends on Which Payroll Number You Use",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRubKLQcnLoi_tq3is17PtCR2GiX2GnefAep-hvzYTwBPRtNrh9taup9V3-98w"
+        },
+        {
+          "url": "https://www.tradingview.com/news/macenews:88a337b95094b:0-us-conference-board-employment-trends-index-jumps-0-9-in-nov-from-oct-up-3-9-from-nov-2025-suggests-better-outlook-for-payroll-growth-ahead/",
+          "title": "US CONFERENCE BOARD EMPLOYMENT TRENDS INDEX JUMPS 0.9% IN NOV. FROM OCT., UP 3.9% FROM NOV. 2025; SUGGESTS BETTER OUTLOOK FOR PAYROLL GROWTH AHEAD",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://www.wsj.com/economy/jobs/u-s-employment-trends-index-rose-in-november-conference-board-says-43a60adb",
+          "title": "U.S. Employment Trends Index Rose in November, Conference Board Says",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHf-Ddnn4_3rH9NZS1jlj57DPNvnQtvZwlekQfEGKPmiYczLF-8MJBGqwgNFE"
+        }
+      ]
+    },
     {
       "query": "will smith",
       "approx_searches": "500+",
@@ -20,7 +90,7 @@
       "news": [
         {
           "url": "https://people.com/will-smith-praises-son-jaden-after-receiving-fashion-award-12352018",
-          "title": "Will Smith Says He’s a ‘Proud Dad’ After Son Jaden Wins Fashion Award",
+          "title": "Will Smith Praises Son Jaden, 28, for Receiving Prestigious Fashion Award After 1 Year of Working at Christian Louboutin",
           "publisher": "People.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOhdaQR664l-v5iWcnCLmeT0H7y9bip05xnC7QnhKVIvn4G6lM0Phdna10gWc"
@@ -43,12 +113,12 @@
     },
     {
       "query": "farm bill snap funding delay",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T20:30:00Z",
       "related_news_urls": [
         "https://www.agriculture.senate.gov/newsroom/rep/press/release/senate-and-house-ag-committee-leaders-release-negotiated-farm-bill-call-on-congress-to-act",
-        "https://www.reuters.com/legal/government/us-farm-bill-includes-delay-costly-food-aid-provision-win-democrats-2026-12-07/",
-        "https://subscriber.politicopro.com/article/2026/12/agriculture-committee-leaders-release-farm-bill-text-01195575"
+        "https://krcgtv.com/news/local/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance",
+        "https://www.reuters.com/legal/government/us-farm-bill-includes-delay-costly-food-aid-provision-win-democrats-2026-12-07/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYyjZinmy2BWX5kqB5KhEgcyCGgCVBOP3L9zlVUSylZruycF9kgHDeVwsom9g",
       "image_credit": "Senate Committee On Agriculture, Nutrition & Forestry (.gov)",
@@ -61,53 +131,88 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYyjZinmy2BWX5kqB5KhEgcyCGgCVBOP3L9zlVUSylZruycF9kgHDeVwsom9g"
         },
         {
+          "url": "https://krcgtv.com/news/local/farm-bill-deal-would-delay-increased-state-cost-share-for-nutrition-assistance",
+          "title": "Farm bill deal would delay increased state cost-share for nutrition assistance",
+          "publisher": "KRCG",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS158EslO_CqdlteNoKJHJ-npgwOUVyWM5PgJFWiiNtnTHv3Dr4n3uWPTqBMZE"
+        },
+        {
           "url": "https://www.reuters.com/legal/government/us-farm-bill-includes-delay-costly-food-aid-provision-win-democrats-2026-12-07/",
           "title": "US farm bill includes delay on costly food aid provision, a win for Democrats",
           "publisher": "Reuters",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYgDx0nm2R5A2ElMnm1IEim5mySJVyBwlZeFwCK8XEvVuIac6sdh0Vrwkw9Uo"
-        },
-        {
-          "url": "https://subscriber.politicopro.com/article/2026/12/agriculture-committee-leaders-release-farm-bill-text-01195575",
-          "title": "Article | Agriculture Committee leaders release text of farm bill deal",
-          "publisher": "POLITICO Pro",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBOp8gCMOpTp-BDi9ThejPmaU3HpK7FOlzg2VQoUUEBE4hpqodkMbs8f5QibU"
         }
       ]
     },
     {
       "query": "prisoner",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-07T20:30:00Z",
       "related_news_urls": [
-        "https://calmatters.org/investigation/2026/12/california-prison-prosecutions/",
-        "https://www.sfgate.com/news/bayarea/article/calmatters-were-never-gonna-go-home-how-22569367.php",
-        "https://calmatters.org/investigation/2026/12/takeaways-prison-prosecutions/"
+        "https://www.app.com/story/news/history/erik-larsen/2026/12/06/asbury-park-press-nj-archives-for-december-6/92700734007/",
+        "https://www.chicagotribune.com/2026/12/07/today-in-history-notre-dame-cathedral-reopened/",
+        "https://www.upi.com/Top_News/2026/12/07/UPI-Almanac-for-Monday-Dec-7-2026/7021796621354/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwZnr_1ldfgTwI3dy9MYSfR69V0aixAVxWMCSmwKqQgIo0ea9-9IBHyuDQnRA",
-      "image_credit": "CalMatters",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLgU17yJeYvl-I3a539OdZJW67UoM1bOc2uyF4LWDOfzCaLH0dn9cp08Mw-0I",
+      "image_credit": "Asbury Park Press",
       "news": [
         {
-          "url": "https://calmatters.org/investigation/2026/12/california-prison-prosecutions/",
-          "title": "‘We’re never gonna go home:’ How prosecuting prisoners became a moneymaker for California DAs",
-          "publisher": "CalMatters",
+          "url": "https://www.app.com/story/news/history/erik-larsen/2026/12/06/asbury-park-press-nj-archives-for-december-6/92700734007/",
+          "title": "December 6, 1941; the day before infamy: From Asbury Park Press archives",
+          "publisher": "Asbury Park Press",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwZnr_1ldfgTwI3dy9MYSfR69V0aixAVxWMCSmwKqQgIo0ea9-9IBHyuDQnRA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLgU17yJeYvl-I3a539OdZJW67UoM1bOc2uyF4LWDOfzCaLH0dn9cp08Mw-0I"
         },
         {
-          "url": "https://www.sfgate.com/news/bayarea/article/calmatters-were-never-gonna-go-home-how-22569367.php",
-          "title": "Calmatters: Were Never Gonna Go Home: How Prosecuting Prisoners Became A Moneymaker For California Das",
-          "publisher": "SFGATE",
+          "url": "https://www.chicagotribune.com/2026/12/07/today-in-history-notre-dame-cathedral-reopened/",
+          "title": "Today in History: Notre Dame Cathedral reopened",
+          "publisher": "Chicago Tribune",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWSc6r0Z5L9vSR7EXih4OJ1hXCpHUVksICQSh1NrY_sraM12S_M6na1RGlp0Q"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY7Xh_djXi5SaEZsNrgac9lRQwcgFkseZjku-eqdpm1u0ggBqg5zB6mHWf1JU"
         },
         {
-          "url": "https://calmatters.org/investigation/2026/12/takeaways-prison-prosecutions/",
-          "title": "9 takeaways from our investigation into prison prosecutions",
-          "publisher": "CalMatters",
+          "url": "https://www.upi.com/Top_News/2026/12/07/UPI-Almanac-for-Monday-Dec-7-2026/7021796621354/",
+          "title": "UPI Almanac for Monday, Dec. 7, 2026",
+          "publisher": "upi",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtK02Xtq_ElWyI4pmUGsuCbfeFEqBbNClCXj7-RBu0EE_0H0EqXD0bZiWKzCs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRx3HB4q7XNvJJko4aD3vGVSiL6Elvi8Zn3ei882CIdXQN1Ip0Dlpsu0g3NHyU"
+        }
+      ]
+    },
+    {
+      "query": "c n n news",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-07T20:20:00Z",
+      "related_news_urls": [
+        "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+        "https://www.cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images",
+        "https://www.theatlantic.com/science/2026/12/roman-telescope-images/689696/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX_Wi0gw4Rwn_YgaVrcuv26kTqnBgYJLke2XMc-6oClnN_T2t_mXPgVYE1e0I",
+      "image_credit": "NASA Science (.gov)",
+      "news": [
+        {
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+          "title": "Roman's First Images",
+          "publisher": "NASA Science (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX_Wi0gw4Rwn_YgaVrcuv26kTqnBgYJLke2XMc-6oClnN_T2t_mXPgVYE1e0I"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/07/science/nasa-roman-space-telescope-first-images",
+          "title": "NASA releases Roman telescope’s first images of the ‘invisible universe’",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSN5v7iHe1WQW_0wU0lYrfKAPiHDj6X5vK-zFWsk90K5E2pXA687q3KQLxFCE4"
+        },
+        {
+          "url": "https://www.theatlantic.com/science/2026/12/roman-telescope-images/689696/",
+          "title": "The First Images of an Entirely New View of the Cosmos",
+          "publisher": "The Atlantic",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSknUvvG-Z0fyMWVf0EWgbJsX1rfqFaB8n6PemW5ufy2t0-XNaZeKIK_aroVnQ"
         }
       ]
     },
@@ -147,58 +252,23 @@
       ]
     },
     {
-      "query": "austin mack",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T20:20:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/alabama/article/alabama-quarterback-austin-mack-to-enter-transfer-portal-294068347/",
-        "https://www.al.com/alabamafootball/2026/12/alabama-qb-entering-transfer-portal-per-espn.html",
-        "https://sports.yahoo.com/college-football/articles/alabama-football-qb-austin-mack-202718800.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9d8_tOOlxmz9E8aQRjXuZ9RYiIc27M_h-VID5bYUWhYikEIPd3aWOT002XsE",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/alabama/article/alabama-quarterback-austin-mack-to-enter-transfer-portal-294068347/",
-          "title": "Alabama quarterback Austin Mack to enter transfer portal",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9d8_tOOlxmz9E8aQRjXuZ9RYiIc27M_h-VID5bYUWhYikEIPd3aWOT002XsE"
-        },
-        {
-          "url": "https://www.al.com/alabamafootball/2026/12/alabama-qb-entering-transfer-portal-per-espn.html",
-          "title": "Alabama QB entering transfer portal, per ESPN",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu3Nc4kAKzpZK8zMZUDPOYhGJqmicrMqVY_29O-GsOduf9SRjnsWeZPQ3yklA"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/alabama-football-qb-austin-mack-202718800.html",
-          "title": "Alabama football QB Austin Mack to enter NCAA transfer portal | Reports",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnzHWlq8ZfnfiOEcYTqezLvTapNO7RbV_fWXKFnCF61QeuI65NvjcUlG8Fxa4"
-        }
-      ]
-    },
-    {
       "query": "dow chemical",
       "approx_searches": "1000+",
       "published_at": "2026-12-07T20:20:00Z",
       "related_news_urls": [
-        "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
+        "https://www.motherjones.com/environment/2026/12/dow-dumped-40-tons-carcinogen-cancer-causing-chemical-air-mississippi-river/",
         "https://thehill.com/policy/energy-environment/6264088-dow-chemical-mississippi-river-pollution/",
         "https://www.quiverquant.com/news/Press+Release%3A+Troy+Carter+Responds+to+Reported+Dow+Chemical+Release+into+Mississippi+River+and+Air"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB9Xnc-fQPtCFkiU3qpGgW86S5R7AFwTRRDnB0QZYvfzQHm3ysA_N3wI6txzI",
-      "image_credit": "The Guardian",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbQNEXswbj968wr0c5O2tNLxyDY0oX7OVWKM4P9XtIAsKXKcsL_hR9FeXnRRw",
+      "image_credit": "Mother Jones",
       "news": [
         {
-          "url": "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana",
-          "title": "Dow dumped record amount of likely cancer-causing toxin into air and Mississippi River",
-          "publisher": "The Guardian",
+          "url": "https://www.motherjones.com/environment/2026/12/dow-dumped-40-tons-carcinogen-cancer-causing-chemical-air-mississippi-river/",
+          "title": "\"This is huge\": Dow released 40 tons of a nasty toxin into the air and Mississippi River in 2024",
+          "publisher": "Mother Jones",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB9Xnc-fQPtCFkiU3qpGgW86S5R7AFwTRRDnB0QZYvfzQHm3ysA_N3wI6txzI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbQNEXswbj968wr0c5O2tNLxyDY0oX7OVWKM4P9XtIAsKXKcsL_hR9FeXnRRw"
         },
         {
           "url": "https://thehill.com/policy/energy-environment/6264088-dow-chemical-mississippi-river-pollution/",
@@ -217,12 +287,47 @@
       ]
     },
     {
+      "query": "austin mack",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T20:20:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/alabama/article/alabama-quarterback-austin-mack-enter-transfer-portal-294068347/",
+        "https://www.al.com/alabamafootball/2026/12/alabama-qb-entering-transfer-portal-per-espn.html",
+        "https://bleacherreport.com/articles/25542668-alabama-qb-austin-mack-reportedly-transfer-portal-amid-deboer-michigan-rumors-top-landing-spots"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9d8_tOOlxmz9E8aQRjXuZ9RYiIc27M_h-VID5bYUWhYikEIPd3aWOT002XsE",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/alabama/article/alabama-quarterback-austin-mack-enter-transfer-portal-294068347/",
+          "title": "Alabama quarterback Austin Mack to enter transfer portal",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9d8_tOOlxmz9E8aQRjXuZ9RYiIc27M_h-VID5bYUWhYikEIPd3aWOT002XsE"
+        },
+        {
+          "url": "https://www.al.com/alabamafootball/2026/12/alabama-qb-entering-transfer-portal-per-espn.html",
+          "title": "Alabama QB entering transfer portal, per ESPN",
+          "publisher": "AL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu3Nc4kAKzpZK8zMZUDPOYhGJqmicrMqVY_29O-GsOduf9SRjnsWeZPQ3yklA"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25542668-alabama-qb-austin-mack-reportedly-transfer-portal-amid-deboer-michigan-rumors-top-landing-spots",
+          "title": "Alabama QB Austin Mack Reportedly to Transfer Portal Amid DeBoer-Michigan Rumors, Top Landing Spots",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ231iJkksGJhCfRMa2uHV1Nxm_TOS3XfeZrh070jqcyojIp9oP3Po4siVfq3E"
+        }
+      ]
+    },
+    {
       "query": "federal government shutdown",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T20:20:00Z",
       "related_news_urls": [
         "https://www.politico.com/live-updates/2026/12/07/congress/house-gop-cr-plan-01195859",
-        "https://www.washingtonpost.com/politics/2026/12/07/get-ready-more-shutdown-battles/",
+        "https://www.washingtonpost.com/business/2026/12/07/government-shutdown-starts-saturday-if-congress-does-not-reach-deal/",
         "https://travel.yahoo.com/advice/article/how-a-government-shutdown-could-affect-holiday-travel-033310915.html"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSe0Zu61_FgWlEzm5vEJydpCNnXW4MGWcyMbY61TFBTlc4cEIuXmA4gcGx1wyw",
@@ -236,11 +341,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSe0Zu61_FgWlEzm5vEJydpCNnXW4MGWcyMbY61TFBTlc4cEIuXmA4gcGx1wyw"
         },
         {
-          "url": "https://www.washingtonpost.com/politics/2026/12/07/get-ready-more-shutdown-battles/",
-          "title": "Analysis | Get ready for more shutdown battles",
+          "url": "https://www.washingtonpost.com/business/2026/12/07/government-shutdown-starts-saturday-if-congress-does-not-reach-deal/",
+          "title": "Congress is running out of time for a deal to avoid a government shutdown",
           "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSswu-NnPslNnAeZWQujpxeIJPvgh7UivvlerYTaSgpXw4O9unkAfju-aQc6nc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRd2EekZB4dFIxUznpvXcsZDhLUkNIIuLzbQ5r0998Nj5zN-LVyHRHSGPHW8ZY"
         },
         {
           "url": "https://travel.yahoo.com/advice/article/how-a-government-shutdown-could-affect-holiday-travel-033310915.html",
@@ -248,111 +353,6 @@
           "publisher": "Yahoo",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJSee8flS143GkTFtRus6bHwrGQNSPBE63F2MBQIsS_e_IUBJLajALb0m5uyI"
-        }
-      ]
-    },
-    {
-      "query": "luis miguel",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T20:10:00Z",
-      "related_news_urls": [
-        "https://www.milenio.com/espectaculos/musica/luis-miguel-tour-2027-lista-completa-fechas-ciudades-boletos",
-        "https://elpais.com/mexico/gente/2026-12-07/luis-miguel-publica-la-lista-de-conciertos-para-2027.html",
-        "https://es-us.vida-estilo.yahoo.com/luis-miguel-regresa-argentina-tour-195245484.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpFT6yCcfYoWZmAH19fuICXPAOiuSoPNnQV2PZxjJdFcHJBsOROwPKiWgaITY",
-      "image_credit": "MILENIO",
-      "news": [
-        {
-          "url": "https://www.milenio.com/espectaculos/musica/luis-miguel-tour-2027-lista-completa-fechas-ciudades-boletos",
-          "title": "¡Luis Miguel anuncia GIRA mundial 2027! Lista COMPLETA de fechas y ciudades donde El Sol dará conciertos",
-          "publisher": "MILENIO",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpFT6yCcfYoWZmAH19fuICXPAOiuSoPNnQV2PZxjJdFcHJBsOROwPKiWgaITY"
-        },
-        {
-          "url": "https://elpais.com/mexico/gente/2026-12-07/luis-miguel-publica-la-lista-de-conciertos-para-2027.html",
-          "title": "Luis Miguel publica la lista de conciertos para 2027",
-          "publisher": "EL PAÍS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc-VBJK_e2rYUdK1lO8jT6nL2XpfDdiYu-NpBMN_ktyMh7uc29pjgOyUKDl7o"
-        },
-        {
-          "url": "https://es-us.vida-estilo.yahoo.com/luis-miguel-regresa-argentina-tour-195245484.html",
-          "title": "Luis Miguel regresa a la Argentina con su nuevo tour: cuándo y dónde serán sus shows y cómo conseguir las entradas",
-          "publisher": "Yahoo en Español Vida y Estilo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqlmKI_FLJomKx3uJ3TOUt-ijVcPw7dE5c4Ds3pVkbdOCep86arToOam7irxI"
-        }
-      ]
-    },
-    {
-      "query": "devin duvernay",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T20:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/ravens-adding-devin-duvernay-practice-200634373.html",
-        "https://bleacherreport.com/articles/25542654-ravens-sign-all-pro-wr-contract-amid-7-game-losing-streak-new-nfl-rumors-reveal",
-        "https://www.baltimoresun.com/2026/12/07/ravens-reunite-with-former-all-pro-return-specialist-devin-duvernay/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8JIqZfzt9gyqxFU4_idKeH2_cYb8KqEDP6chM6VYNcwdHzu-iSlCm7aEmqBk",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/ravens-adding-devin-duvernay-practice-200634373.html",
-          "title": "Ravens adding Devin Duvernay to practice squad",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8JIqZfzt9gyqxFU4_idKeH2_cYb8KqEDP6chM6VYNcwdHzu-iSlCm7aEmqBk"
-        },
-        {
-          "url": "https://bleacherreport.com/articles/25542654-ravens-sign-all-pro-wr-contract-amid-7-game-losing-streak-new-nfl-rumors-reveal",
-          "title": "Ravens Sign All-Pro WR to Contract amid 7-Game Losing Streak, New NFL Rumors Reveal",
-          "publisher": "Bleacher Report",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0XRONIF3cg12y-EfZEi4JfmzkqKmGFWI47mBbo-IDMe1K5w3x-EunYg5nXQg"
-        },
-        {
-          "url": "https://www.baltimoresun.com/2026/12/07/ravens-reunite-with-former-all-pro-return-specialist-devin-duvernay/",
-          "title": "Ravens reunite with former All-Pro return specialist Devin Duvernay",
-          "publisher": "Baltimore Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSCLqzi1FQL_5I2VNwzUxHHzP-E1UXJBdZS7SFs06AgSCY2rpDr4E8OCPdbYg"
-        }
-      ]
-    },
-    {
-      "query": "cindy crawford",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T20:00:00Z",
-      "related_news_urls": [
-        "https://people.com/cindy-crawford-brutal-grief-following-son-presley-death-12134713",
-        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/cindy-crawford-shares-heartbreaking-post-195219912.html",
-        "https://www.hollywoodreporter.com/news/general-news/cindy-crawford-son-presley-gerber-death-overdose-instagram-1236771099/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8JrueARHW8nBnEy-mqZbsWYu-VVNWYV1aW5-g7-h5qud2APVRdh1qKwV7sVA",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/cindy-crawford-brutal-grief-following-son-presley-death-12134713",
-          "title": "Cindy Crawford Shares Her ‘Brutal’ Grief 2 Months After Son Presley’s Death, Pleads Not to Be Asked ‘How I’m Doing’",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8JrueARHW8nBnEy-mqZbsWYu-VVNWYV1aW5-g7-h5qud2APVRdh1qKwV7sVA"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/cindy-crawford-shares-heartbreaking-post-195219912.html",
-          "title": "Cindy Crawford shares heartbreaking post about son Presley Gerber's death",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbduNDPW6qKTonk0n-eN9_5_NRgOHwWGcn5-iQZe8HpRiYOc-KqVVzQaHnypo"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/news/general-news/cindy-crawford-son-presley-gerber-death-overdose-instagram-1236771099/",
-          "title": "Cindy Crawford “Shattered” Over Death of Son Presley Gerber, Reveals She’ll “Never Be the Same”",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDss20aytZOsH8PPxFiAAIzihKiH_tttGjXpw2UIi2GlYZpDvS8SOPDrSy3MM"
         }
       ]
     }
