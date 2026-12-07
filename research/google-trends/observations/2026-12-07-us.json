@@ -3,9 +3,114 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T08:01:21.131082Z",
+  "checked_at": "2026-12-07T08:34:26.458074Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "fitness",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T08:20:00Z",
+      "related_news_urls": [
+        "https://www.womenshealthmag.com/uk/fitness/a74611175/angela-rippon-gym-free-exercise-routine/",
+        "https://nypost.com/2026/12/04/world-news/naked-body-of-missing-influencer-jacques-lu-eilertsen-found-dead/",
+        "https://www.bangkokpost.com/thailand/general/3365814/missing-danish-man-found-dead-in-hua-hin-scrubland"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiHgICsb0LS_lfi1zjgOH5saVda8KN_9et8D-kzjGD6B5mXNroE-KUzAsrlx4",
+      "image_credit": "Women's Health",
+      "news": [
+        {
+          "url": "https://www.womenshealthmag.com/uk/fitness/a74611175/angela-rippon-gym-free-exercise-routine/",
+          "title": "Angela Rippon’s gym-free fitness routine at 82 – ‘There’s no need for bulky weights or special tools’",
+          "publisher": "Women's Health",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiHgICsb0LS_lfi1zjgOH5saVda8KN_9et8D-kzjGD6B5mXNroE-KUzAsrlx4"
+        },
+        {
+          "url": "https://nypost.com/2026/12/04/world-news/naked-body-of-missing-influencer-jacques-lu-eilertsen-found-dead/",
+          "title": "Naked body of missing influencer found days after he told mom about mysterious threats",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1kjkjpebRalm3JyPbaPWa6DTywHjOhjk4m7SQWact6ASibkF-9PLWrrkGvNw"
+        },
+        {
+          "url": "https://www.bangkokpost.com/thailand/general/3365814/missing-danish-man-found-dead-in-hua-hin-scrubland",
+          "title": "Missing Danish man found dead in Hua Hin scrubland",
+          "publisher": "Bangkok Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIdSFuZJkgS-7WYp2jh22Wz-ghblhWkTR0dbKSwBVKcRu5IAMrrMdZ-HBsrFs"
+        }
+      ]
+    },
+    {
+      "query": "balun",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T07:50:00Z",
+      "related_news_urls": [
+        "https://www.soleretriever.com/news/articles/where-to-buy-ishowspeed-balun-spd-01-shoe-release-date-december-2026",
+        "https://www.teenvogue.com/story/i-show-speed-cover-2026",
+        "https://www.businessoffashion.com/briefings/sports/can-virality-create-a-sportswear-empire/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnaKsb437mjgDuzG9cSYZnEER_BNcsPbxQVpLbPCvGL-Fwm6xYFeH1sguva2c",
+      "image_credit": "Sole Retriever",
+      "news": [
+        {
+          "url": "https://www.soleretriever.com/news/articles/where-to-buy-ishowspeed-balun-spd-01-shoe-release-date-december-2026",
+          "title": "Where to Buy IShowSpeed’s Balun SPD-01 Shoe",
+          "publisher": "Sole Retriever",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnaKsb437mjgDuzG9cSYZnEER_BNcsPbxQVpLbPCvGL-Fwm6xYFeH1sguva2c"
+        },
+        {
+          "url": "https://www.teenvogue.com/story/i-show-speed-cover-2026",
+          "title": "iShowSpeed’s Next Arena? His Own Sneaker Brand—and a Run at the 2028 Olympics",
+          "publisher": "Teen Vogue",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWgprpca3-W51pri_aiOl2buS-CmRMFC8hHNh4tLJkzBktUe5K7TDCxliUo9g"
+        },
+        {
+          "url": "https://www.businessoffashion.com/briefings/sports/can-virality-create-a-sportswear-empire/",
+          "title": "Can Virality Create a Sportswear Empire?",
+          "publisher": "The Business of Fashion",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVVVK0_tJh8-y_QbOJONvoJh6nXrZQfX6vIUk51g7lyur_-xRe1WfDwmodIDk"
+        }
+      ]
+    },
+    {
+      "query": "jo bachay hain sang samait lo",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T07:50:00Z",
+      "related_news_urls": [
+        "https://tribune.com.pk/story/2643877/mann-mayal-in-a-parallel-universe-maya-ali-hamza-abbasi-reunite-after-a-decade-for-netflix-debut",
+        "https://cwibc.co.id/en/fawad-mahira-netflix-top-ten",
+        "https://www.urdupoint.com/showbiz/en/weekly-roundup/weekly-roundup-december-1-6-2026-netflix-pakistani-series-avengers-queues.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr-IllaMZrduIt4Co4eA0hEqRBZovwsD7C8XxFusDoUqfXkXPs2KRRnr0F3nU",
+      "image_credit": "The Express Tribune",
+      "news": [
+        {
+          "url": "https://tribune.com.pk/story/2643877/mann-mayal-in-a-parallel-universe-maya-ali-hamza-abbasi-reunite-after-a-decade-for-netflix-debut",
+          "title": "'Mann Mayal in a parallel universe': Maya Ali, Hamza Abbasi reunite after a decade for Netflix debut",
+          "publisher": "The Express Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr-IllaMZrduIt4Co4eA0hEqRBZovwsD7C8XxFusDoUqfXkXPs2KRRnr0F3nU"
+        },
+        {
+          "url": "https://cwibc.co.id/en/fawad-mahira-netflix-top-ten",
+          "title": "Fawad Khan and Mahira Khan Bring Pakistan Into Netflix Top 10",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ40lmkDj_AIRn3Td2xCFZaxgLlGwdz3p20O78hSU7PwZRiZzKmUmv4hOXBgck"
+        },
+        {
+          "url": "https://www.urdupoint.com/showbiz/en/weekly-roundup/weekly-roundup-december-1-6-2026-netflix-pakistani-series-avengers-queues.html",
+          "title": "Weekly Roundup: Netflix's Pakistani Series to Avengers Queues",
+          "publisher": "UrduPoint",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD6l5hk63_3tXbOfUQJD1e8bjBaUYDXOj7nDEjvO5ITyJuajtL7b1t_sn1BCM"
+        }
+      ]
+    },
     {
       "query": "snl skit jensen huang",
       "approx_searches": "10000+",
@@ -13,7 +118,7 @@
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-amanda-seyfried.html",
         "https://www.theatlantic.com/culture/2026/12/snl-jensen-huang-senate-cold-open/689691/",
-        "https://www.imdb.com/news/ni66143038/?ref_=ttnw_art_perm"
+        "https://www.theguardian.com/tv-and-radio/2026/dec/06/snl-amanda-seyfried"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9AuP_wL4ttDhyAeZwh8I_duUqVEnZKQSisJ_QPZ6iq15K9btQCDPw-1nSZ9o",
       "image_credit": "The New York Times",
@@ -33,11 +138,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRU6W_JbGYZrL4VcZlT9XWNzGU92xM6dwVx5GEqROlPxi0Uw0W989zPD1Q3seI"
         },
         {
-          "url": "https://www.imdb.com/news/ni66143038/?ref_=ttnw_art_perm",
-          "title": "Kate McKinnon Breaks All-Time Saturday Night Live Record In Surprise Cameo",
-          "publisher": "IMDb",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/snl-amanda-seyfried",
+          "title": "Saturday Night Live: Amanda Seyfried tries to rise above season’s worst episode",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSetoyVM5d9QrTXFUj3yaGVkH0-VqOC2lheylbHz6eiH42NY7lNKkBJwFP5mpc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsNFhTnDpu0FyFwEOoo0b7IhmFfjLcmCv-Xm3_FWcYFY4-JWRRAj_C7nhordI"
         }
       ]
     },
@@ -113,22 +218,22 @@
     },
     {
       "query": "nvidia stock market",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-07T07:20:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+        "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
         "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
         "https://www.taipeitimes.com/News/front/archives/2026/12/07/2003869007"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPKvUluxlygKhewM6koku-382i-_CxT3_JlSV-yNMT0xDEfto9eJnwf3Rlu-E",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1sg1jdxtyxRq3QnvD4LCBAOzrR5NL73NxvrOJ630I1h-zBP9zd-vcd66_cXo",
+      "image_credit": "Bloomberg.com",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments",
           "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-          "publisher": "Yahoo Finance",
+          "publisher": "Bloomberg.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPKvUluxlygKhewM6koku-382i-_CxT3_JlSV-yNMT0xDEfto9eJnwf3Rlu-E"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1sg1jdxtyxRq3QnvD4LCBAOzrR5NL73NxvrOJ630I1h-zBP9zd-vcd66_cXo"
         },
         {
           "url": "https://www.reuters.com/world/china/taiwan-working-with-us-investigate-transshipment-ai-servers-china-2026-12-06/",
@@ -148,36 +253,71 @@
     },
     {
       "query": "john wick",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-07T07:20:00Z",
       "related_news_urls": [
-        "https://collider.com/denzel-washington-the-equalizer-streaming-netflix-december-2026/",
-        "https://www.cbr.com/nicolas-cage-score-to-setttle-revenge-thriller-hits-no-2-worldwide-streaming/",
-        "https://movieweb.com/mutiny-jason-statham-starz-stream-december-2026/"
+        "https://www.yahoo.com/entertainment/movies/articles/4-keanu-reeves-blockbuster-john-003700299.html",
+        "https://collider.com/caine-next-john-wick-movie-no-keanu-reeves/",
+        "https://www.imdb.com/news/ni66136932/?ref_=nmnw_art_perm"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLsJeTlFGHp7pMVqn2Y1HPbJiAVNr2ZpF3FbQUmfFqo8HTWcGDLcOIwTrTwo",
-      "image_credit": "Collider",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IhwPZKThqrNbZjonWrTl_L-AYR6VJb_uRK_V0Ior4JsXn8QOgQpDhsxY8xc",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://collider.com/denzel-washington-the-equalizer-streaming-netflix-december-2026/",
-          "title": "‘Reacher’ Meets ‘John Wick’ in Denzel Washington’s 132-Minute Action Hit on Netflix",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/4-keanu-reeves-blockbuster-john-003700299.html",
+          "title": "All 4 of Keanu Reeves’ Blockbuster 'John Wick' Movies Are Now Streaming for Free",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6IhwPZKThqrNbZjonWrTl_L-AYR6VJb_uRK_V0Ior4JsXn8QOgQpDhsxY8xc"
+        },
+        {
+          "url": "https://collider.com/caine-next-john-wick-movie-no-keanu-reeves/",
+          "title": "John Wick Officially Leaves Keanu Reeves Behind With New Movie",
           "publisher": "Collider",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLsJeTlFGHp7pMVqn2Y1HPbJiAVNr2ZpF3FbQUmfFqo8HTWcGDLcOIwTrTwo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSW7DGBFqSIzQCUsRA9hyCE7Q9Ba2Gsq_UdB9BDfv2blK-NT-JTzovWhge5jRY"
         },
         {
-          "url": "https://www.cbr.com/nicolas-cage-score-to-setttle-revenge-thriller-hits-no-2-worldwide-streaming/",
-          "title": "Nicolas Cage's John Wick Meets The Punisher Revenge Thriller Hits No. 2 Worldwide 7 Years Later",
-          "publisher": "Comic Book Resources",
+          "url": "https://www.imdb.com/news/ni66136932/?ref_=nmnw_art_perm",
+          "title": "Keanu Reeves’ Original ‘John Wick’ Movie Is Officially Streaming for Free",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTk51_rD8a0rNLmUJRbk4TCINk1q-XdFEJjEU2J0VmXfvVUa14DiWsS2Q9EHM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuxsouv_XXe0zk_58err90IGf_jx9Z2PGYyF9myAf8bZdsKGoiyAOmZYX4lts"
+        }
+      ]
+    },
+    {
+      "query": "vladimir putin",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T07:20:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/06/europe/putin-misled-cia-director-says-intl",
+        "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-6-2026/",
+        "https://www.reuters.com/world/europe/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-2026-12-06/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7xOacHtpqCwCoL8ZJt9hxs_jUa6QwpIo4jsTQcWvFikU5tEQR1DxNqORdalY",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/06/europe/putin-misled-cia-director-says-intl",
+          "title": "Putin misled about battlefield situation, says CIA director",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7xOacHtpqCwCoL8ZJt9hxs_jUa6QwpIo4jsTQcWvFikU5tEQR1DxNqORdalY"
         },
         {
-          "url": "https://movieweb.com/mutiny-jason-statham-starz-stream-december-2026/",
-          "title": "Jason Statham's New 95-Minute Action Thriller Flop Finds Redemption as It Shoots to No. 1 on Streaming",
-          "publisher": "MovieWeb",
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-6-2026/",
+          "title": "Russian Offensive Campaign Assessment, December 6, 2026",
+          "publisher": "Institute for the Study of War",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuWIhAb0L2cQUD0ZmENxIGPJ0J_JnDaWplGWZ6_rKX2C0mxpKDpR1Zq12IWWc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5COWLI725goPVF-T7VYgiTJCoFYvTScV4FPtlT0VR62MygpfhO9ZSPh41cUI"
+        },
+        {
+          "url": "https://www.reuters.com/world/europe/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-2026-12-06/",
+          "title": "Russia unlikely to weigh deal to end Ukraine war until spring, CIA chief says",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2gWJOs3k7IKT-fSxSbthIgozqZzZqBHtTmJqLVFL2n3m2Q-TBHN-eGMhQgkg"
         }
       ]
     },
@@ -187,8 +327,8 @@
       "published_at": "2026-12-07T07:20:00Z",
       "related_news_urls": [
         "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
-        "https://opencritic.com/news/40615/final-fantasy-7-remake-traces-of-two-pasts-releases-march-2027",
-        "https://demokratis.co.id/en/final-fantasy-seven-novel-release"
+        "https://demokratis.co.id/en/final-fantasy-seven-novel-paperback",
+        "https://screenrant.com/final-fantasy-7-prequel-book-march-2027/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROFCO5Lo9lArqACAr2r9dqtjTXpNgmtFfErfuI5jSGux0QpB-bS5B9v805xV8",
       "image_credit": "Polygon.com",
@@ -201,158 +341,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROFCO5Lo9lArqACAr2r9dqtjTXpNgmtFfErfuI5jSGux0QpB-bS5B9v805xV8"
         },
         {
-          "url": "https://opencritic.com/news/40615/final-fantasy-7-remake-traces-of-two-pasts-releases-march-2027",
-          "title": "Final Fantasy 7 Remake: Traces Of Two Pasts Releases March 2027",
-          "publisher": "OpenCritic",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaN2g05SZDeDfJe--Ypv40egCwUoyQ68IwO8eZd3HBGakv5BHG1yjHvuS17KA"
-        },
-        {
-          "url": "https://demokratis.co.id/en/final-fantasy-seven-novel-release",
-          "title": "Square Enix Sets Final Fantasy 7 Novel for March 2027",
+          "url": "https://demokratis.co.id/en/final-fantasy-seven-novel-paperback",
+          "title": "Square Enix Reissues Final Fantasy 7 Novel in Paperback",
           "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3q38CxR4ChbyDOkjQmGrvA6bcPTodzyJeZc6wjplnSs4fdU92g5NOSNLjTI"
-        }
-      ]
-    },
-    {
-      "query": "vladimir putin",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T07:20:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-urges-us-change-tactics-russia-2026-12-06/",
-        "https://www.barrons.com/news/putin-set-to-skip-trump-hosted-g20-summit-in-florida-e75319c3",
-        "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ88V3GrOBz7fLRIgKokl2cyMa71yi4KdFvE49bMpp1lX0DisrQfC5C1lHirSA",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-urges-us-change-tactics-russia-2026-12-06/",
-          "title": "Ukraine's Zelenskiy urges US to change tactics on Russia",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ88V3GrOBz7fLRIgKokl2cyMa71yi4KdFvE49bMpp1lX0DisrQfC5C1lHirSA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqKpBniF-G3_jayx-dybZbwZOLrZwdbPu70hSXT53gV2ia1gF84dOd03ZWWII"
         },
         {
-          "url": "https://www.barrons.com/news/putin-set-to-skip-trump-hosted-g20-summit-in-florida-e75319c3",
-          "title": "Putin Set To Skip Trump-hosted G20 Summit In Florida",
-          "publisher": "Barron's",
+          "url": "https://screenrant.com/final-fantasy-7-prequel-book-march-2027/",
+          "title": "New Final Fantasy 7 Prequel Confirmed For March 2027",
+          "publisher": "ScreenRant",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAf9mhjtlNmBK1h6mvgdE2V-tJFBmDawksZW7nY-h9vvhWPokALnNYyyveGy0"
-        },
-        {
-          "url": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
-          "title": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbFAPhL3pagi3G-3vDTvuPg-RRed9w-jNmH_Q03OxX0FRpTE4xGGhtktWwdg4"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 chapter 4 mission list",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T07:20:00Z",
-      "related_news_urls": [
-        "https://www.svg.com/2335259/gta-6-best-missions-ranked/",
-        "https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order/",
-        "https://bsinews.id/en/gta-6-campaign-save-cheats"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzkUTe_heZQBOpQunTf2GZZZWIOhx0wwAbNctCCr7WOtgy5l4XC6wWofymtvM",
-      "image_credit": "SVG",
-      "news": [
-        {
-          "url": "https://www.svg.com/2335259/gta-6-best-missions-ranked/",
-          "title": "5 Best GTA 6 Missions, Ranked",
-          "publisher": "SVG",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzkUTe_heZQBOpQunTf2GZZZWIOhx0wwAbNctCCr7WOtgy5l4XC6wWofymtvM"
-        },
-        {
-          "url": "https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order/",
-          "title": "GTA 6 Chapter 5 Mission List - Every Mission in GTA 6 Chapter 5 in Order",
-          "publisher": "Insider Gaming",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLLqB-xkB6LCJ0s60ePKdyclUs2IxLZH-3UAZiK_WhDL4wmrsBGnBro5zktNc"
-        },
-        {
-          "url": "https://bsinews.id/en/gta-6-campaign-save-cheats",
-          "title": "GTA 6 Locks Cheats Until Players Finish the Campaign",
-          "publisher": "bsinews.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI-S0B4tgH2hdpaPffSVjnJMo9Z-u0FSXJaIBZQ--W3l6JoYG8rDJaoEBUA-A"
-        }
-      ]
-    },
-    {
-      "query": "waymo",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T07:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809",
-        "https://cwibc.co.id/en/california-waymo-freeway-restrictions",
-        "https://www.uscannenbergmedia.com/2026/12/01/waymo-suspends-its-vehicles-from-operating-on-us-freeways/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGSK511h3osxeO2LZxf5CZd7q_lTaHSlI1WKrz7OYeEO5CJaYAov1zxk5DUqs",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809",
-          "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGSK511h3osxeO2LZxf5CZd7q_lTaHSlI1WKrz7OYeEO5CJaYAov1zxk5DUqs"
-        },
-        {
-          "url": "https://cwibc.co.id/en/california-waymo-freeway-restrictions",
-          "title": "California Restricts Waymo Freeway Operations Over Safety Risks",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGfAUhmZnkosyAgTZxKpCX5mVdY0WUbv5fpa3oALYfX_jEh2C-LKFi801n4I8"
-        },
-        {
-          "url": "https://www.uscannenbergmedia.com/2026/12/01/waymo-suspends-its-vehicles-from-operating-on-us-freeways/",
-          "title": "Waymo suspends its vehicles from operating on U.S. freeways",
-          "publisher": "Annenberg Media",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe0KVFMPtFOaRgth8FKGrbhYQ7ourMimCZlBRwNiTpLnBxHZoKlsfod3z2VWI"
-        }
-      ]
-    },
-    {
-      "query": "nasa roman space telescope first images",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T07:10:00Z",
-      "related_news_urls": [
-        "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
-        "https://whnt.com/news/huntsville/nasa-roman-space-telescope-first-images-space-rocket-center/",
-        "https://www.nature.com/articles/s41550-026-03043-w"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUv5g9YDkJv8ETreF5KrCtIAPaTQu6dgAqXLxk8CvsDph3Ks6nOfYw1Mn3eS4",
-      "image_credit": "NASA Science (.gov)",
-      "news": [
-        {
-          "url": "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
-          "title": "Roman’s First Images to be Revealed at AGU26 on 7 December 2026",
-          "publisher": "NASA Science (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUv5g9YDkJv8ETreF5KrCtIAPaTQu6dgAqXLxk8CvsDph3Ks6nOfYw1Mn3eS4"
-        },
-        {
-          "url": "https://whnt.com/news/huntsville/nasa-roman-space-telescope-first-images-space-rocket-center/",
-          "title": "Space & Rocket Center showcasing photos from NASA’s latest telescope",
-          "publisher": "WHNT.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3OCiGE5txFpHhIfFOsV4GvpN9BnVIJvt89AOw_7DNJZ20JBhQEg_LEcmJvYA"
-        },
-        {
-          "url": "https://www.nature.com/articles/s41550-026-03043-w",
-          "title": "Catching the reflected light of distant Jupiters",
-          "publisher": "Nature",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7VEPstU6GuoDTYL-tpme3xW8YqNoIRFLQg0cHPtEq39GHPIKBOgw-QYxVm10"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9XJzIaX2m8vdvf8QxMvMp7qdek_MjK4slqifH1JJbI30tEkM4G6bGhd72ZZE"
         }
       ]
     }
