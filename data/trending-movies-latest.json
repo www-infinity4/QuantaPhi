@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-07T17:32:59.024179Z",
+  "checked_at": "2026-12-07T18:05:38.848725Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -52,6 +52,18 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "D2igRWS_eCA",
+      "title": "The Simpsons vs The Future: The Movie",
+      "video_id": "D2igRWS_eCA",
+      "video_title": "The Simpsons vs The Future: The Movie Teaser #1 (2027",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-07T17:33:28Z",
+      "source_url": "https://www.youtube.com/watch?v=D2igRWS_eCA",
+      "poster": "https://i.ytimg.com/vi/D2igRWS_eCA/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "7-H5jiGZeTM",
