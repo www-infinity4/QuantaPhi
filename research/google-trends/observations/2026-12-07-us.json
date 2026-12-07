@@ -3,17 +3,332 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T03:01:17.387312Z",
+  "checked_at": "2026-12-07T03:34:15.729319Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "chris boswell",
+      "query": "gilded age season 4",
       "approx_searches": "5000+",
+      "published_at": "2026-12-07T03:10:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66138720/?ref_=int_nwr_1",
+        "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-6-hbo.html",
+        "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGHhqMCRJ7wKqwKFgauzjGWXgfVWJfMEuaIHzIG7DGUdOYg36_1IKtmOTvgic",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66138720/?ref_=int_nwr_1",
+          "title": "‘The Gilded Age’ Season 4, Episode 6 Images, Plot Shared By HBO",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGHhqMCRJ7wKqwKFgauzjGWXgfVWJfMEuaIHzIG7DGUdOYg36_1IKtmOTvgic"
+        },
+        {
+          "url": "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-6-hbo.html",
+          "title": "‘The Gilded Age’ Episode-6 Recap: A Woman on the Rise",
+          "publisher": "Vulture",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT0CNB4aVQ6yAQsM4g5U_vftTajEodS9YkeriNSu3wK8e7dVNu5jjIz_O6Od0"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/the-gilded-age-episode-5-ratings-1236964703/",
+          "title": "‘The Gilded Age’ Hits Series High of 5.2 Million Viewers in Three Days",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU1lE75CGt121DLWSk4va1vRApgzsXCR4M6EXp2DTev1101k0ep7i39W-KzmE"
+        }
+      ]
+    },
+    {
+      "query": "clowney",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T03:10:00Z",
+      "related_news_urls": [
+        "https://nypost.com/2026/12/03/sports/noah-clowneys-hot-shooting-for-nets-continues/",
+        "https://sports.yahoo.com/nba/articles/nets-clowney-bouncing-back-contract-034811929.html",
+        "https://www.rotowire.com/basketball/headlines/noah-clowney-news-drains-four-triples-in-defeat-541858"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZMuPlHSv_T3AGyRdaCCReSqafP13_L1-oMfT0kubum-Em1U7asEi-qRYwII4",
+      "image_credit": "New York Post",
+      "news": [
+        {
+          "url": "https://nypost.com/2026/12/03/sports/noah-clowneys-hot-shooting-for-nets-continues/",
+          "title": "Noah Clowney’s hot shooting for Nets continues even with move inside",
+          "publisher": "New York Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZMuPlHSv_T3AGyRdaCCReSqafP13_L1-oMfT0kubum-Em1U7asEi-qRYwII4"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/nets-clowney-bouncing-back-contract-034811929.html",
+          "title": "Nets’ Clowney Bouncing Back in Contract Year",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR_2ADryilLlzMThp8db5PIdcN2r56uT9rtFYdAy2SpUi9jwhXPe3sYRT2NB4"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/noah-clowney-news-drains-four-triples-in-defeat-541858",
+          "title": "Noah Clowney News: Drains four triples in defeat",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSdwatjUTKouXLtqw1O9ZoXgB_yRTxaCvZqpIXYLRgpJrhE5eELNBKg5ng98M"
+        }
+      ]
+    },
+    {
+      "query": "sonni pacheco",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T03:10:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
+        "https://www.yahoo.com/entertainment/celebrity/articles/every-time-selling-sunset-mentioned-230044101.html",
+        "https://www.cosmopolitan.com/entertainment/tv/a74614608/selling-sunset-new-cast-members-season-10/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
+          "title": "Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/every-time-selling-sunset-mentioned-230044101.html",
+          "title": "Every Time ‘Selling Sunset’ Mentioned Jeremy Renner After His Ex-Wife Sonni Pacheco Joined the Show",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO-vg85M1X6ML6cdr7hik1cyAil6pWzEAqkG-83iLN5ga9HoVuRZ8OkGxy_yo"
+        },
+        {
+          "url": "https://www.cosmopolitan.com/entertainment/tv/a74614608/selling-sunset-new-cast-members-season-10/",
+          "title": "Meet the 4 Agents in ‘Selling Sunset’ Season 10, Including a ‘Selling the City’ Alum and Jeremy Renner’s Ex",
+          "publisher": "Cosmopolitan",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStt4A9W9FOlcQjGe--Sq3qky3LqTyigpO_Ri3FJUG1ORfEjiRgxUOOpIJIFCI"
+        }
+      ]
+    },
+    {
+      "query": "vanderbilt vs california",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T03:00:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/video/clip/_/id/50710718/game-highlights",
+        "https://vucommodores.com/news/2026/12/05/california-clash",
+        "https://sports.yahoo.com/mens-college-basketball/articles/game-10-vanderbilt-commodores-california-005110818.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfDQ_kuEMDgZoOu19M8E6gUQWoUtbGu9bPTJQSxwUK7je9ACUow_djmdbEjg",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50710718/game-highlights",
+          "title": "Vanderbilt Commodores vs. California Golden Bears: Game Highlights",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfDQ_kuEMDgZoOu19M8E6gUQWoUtbGu9bPTJQSxwUK7je9ACUow_djmdbEjg"
+        },
+        {
+          "url": "https://vucommodores.com/news/2026/12/05/california-clash",
+          "title": "Vanderbilt Men's Basketball | California Clash",
+          "publisher": "Vanderbilt Commodores",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfC18GtE4i5kyIsU_Ad8rzbL0gQ91bicjP4W1MBvCpZqAghHKq5fjJmfNpjTw"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-10-vanderbilt-commodores-california-005110818.html",
+          "title": "Game 10: Vanderbilt Commodores at California Golden Bears",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT03DYH6_nDnNywRrbZ_IoNlNExqg8e67pCYVVroljH6k9kwrm_zuNlZNyvBRE"
+        }
+      ]
+    },
+    {
+      "query": "argentine primera división",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T03:00:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/soccer/articles/why-clausura-semi-final-schedule-021100522.html",
+        "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-rosario-central-v-boca-juniors/blt1d4beb2d5c113791",
+        "https://onefootball.com/en/video/pitchside-el-camino-de-river-plate-hacia-las-semifinales-del-clausura-43875002"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOblM6Ri96l7oxhT1f4FlTROGGTWGLDBblciAfMA-ffqkXlXrUVzZZxieECFk",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/soccer/articles/why-clausura-semi-final-schedule-021100522.html",
+          "title": "👀Why was the Clausura semi-final schedule delayed?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOblM6Ri96l7oxhT1f4FlTROGGTWGLDBblciAfMA-ffqkXlXrUVzZZxieECFk"
+        },
+        {
+          "url": "https://www.goal.com/en-us/news/live-stream-online-tv-where-to-watch-rosario-central-v-boca-juniors/blt1d4beb2d5c113791",
+          "title": "Watch Rosario Central vs Boca Juniors live today: Who is broadcasting the match on TV and via live stream?",
+          "publisher": "Goal.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkT1n-WIx40RqrqsEzfadeSR_hMtU1lHdssfYDfIu8QmV6xL6WvtLuvkLZlTk"
+        },
+        {
+          "url": "https://onefootball.com/en/video/pitchside-el-camino-de-river-plate-hacia-las-semifinales-del-clausura-43875002",
+          "title": "Pitchside: El camino de River Plate hacia las semifinales del Clausura",
+          "publisher": "OneFootball",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSeXZq5lzE4Dl_ncIN5fQgYUYxlOiGXR2Q1YtaLjS_9dTkTpuL7bJZ0G2Cw8o"
+        }
+      ]
+    },
+    {
+      "query": "spacex ipo lockup expiration date",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T03:00:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
+        "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/",
+        "https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-180-day-ipo-lockup-235802771.html",
+          "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT60h7lBgubZTvUhkl5RjPunrmddNhO9PzOLyZoKjvYOZ3yRhgO_6FiGo9dK44"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/05/is-it-too-late-for-spacex-stock-to-make-you-a-millionaire/",
+          "title": "Is It Too Late for SpaceX Stock to Make You a Millionaire?",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFhlhsUDwVXlsP3HDWE3qiCdbjEXT_-mR6RIDD8s7FF90viDqGzb3j6221uGI"
+        },
+        {
+          "url": "https://www.moomoo.com/news/post/1006722471/us-stock-market-update-spacex-spcxus-falls-over-5-as",
+          "title": "US Stock Market Update | SpaceX (SPCX.US) Falls Over 5% as Merger with Tesla Enters Evaluation Stage Without Agreement Reached",
+          "publisher": "Moomoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST2Z4xmER-thyiZBdRsJ_PrUQ5lm3bJGxRgab2ZFDKjEIVMgpaOe4YVTqU3ag"
+        }
+      ]
+    },
+    {
+      "query": "lee ho-jae",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T02:50:00Z",
+      "related_news_urls": [
+        "https://www.koreatimes.co.kr/lifestyle/arts-theater/20261206/veteran-actor-lee-ho-jae-dies-at-85",
+        "https://www.sportschosun.com/en/celebrity/2026-12-06/202612060100036630002631",
+        "https://www.mk.co.kr/en/hot-issues/12227405"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1TOT_oXbKr9zpRBPK8v3uIhvxDOEqvIEGevUnUwqlyx9MzEFYZcjGPVQ_8eE",
+      "image_credit": "The Korea Times",
+      "news": [
+        {
+          "url": "https://www.koreatimes.co.kr/lifestyle/arts-theater/20261206/veteran-actor-lee-ho-jae-dies-at-85",
+          "title": "Veteran actor Lee Ho-jae dies at 85",
+          "publisher": "The Korea Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1TOT_oXbKr9zpRBPK8v3uIhvxDOEqvIEGevUnUwqlyx9MzEFYZcjGPVQ_8eE"
+        },
+        {
+          "url": "https://www.sportschosun.com/en/celebrity/2026-12-06/202612060100036630002631",
+          "title": "He Was on Stage Until the Day Before His Death... Tributes Pour In for the Late Lee Ho-jae From Moon Hee-kyung, Nam Myeong-ryeol and the National Theater Company of Korea",
+          "publisher": "스포츠조선",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtw5FxziLENr5J-xF7_jTR7pRCAWpKFJB1fFx4u1E0Ts_pD_9bIygz07nbZug"
+        },
+        {
+          "url": "https://www.mk.co.kr/en/hot-issues/12227405",
+          "title": "Kim Tae-ri Visits Funeral for South Korean Theater Great Lee Ho-jae",
+          "publisher": "매일경제",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrv57X2O7gq6dOSjhWNUGzuGxrH7Yse1An2APdjrpJEGDpYupgk0OAdrcuD6g"
+        }
+      ]
+    },
+    {
+      "query": "ben roethlisberger",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T02:50:00Z",
+      "related_news_urls": [
+        "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-once-considered-patrick-mahomes",
+        "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/we-chose-not-do-it-patrick-mahomes-was-almost-ben-roethlisbergers-replacement/6R57K5WNQREEBJJKMJLILIW55U/",
+        "https://steelersdepot.com/2026/12/everybody-loved-him-todd-haley-explains-how-close-steelers-came-to-drafting-patrick-mahomes/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdCH-c-WXCsYK8N6cP7k5BIrAiZ-S738pXXQwQcHPAnQDlbcxFqroEoBhVpXc",
+      "image_credit": "Sports Illustrated",
+      "news": [
+        {
+          "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-once-considered-patrick-mahomes",
+          "title": "Steelers Once Considered Patrick Mahomes",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdCH-c-WXCsYK8N6cP7k5BIrAiZ-S738pXXQwQcHPAnQDlbcxFqroEoBhVpXc"
+        },
+        {
+          "url": "https://www.wpxi.com/sports/nfl/pittsburgh-steelers/we-chose-not-do-it-patrick-mahomes-was-almost-ben-roethlisbergers-replacement/6R57K5WNQREEBJJKMJLILIW55U/",
+          "title": "‘We chose not to do it’: Patrick Mahomes was almost Ben Roethlisberger’s replacement",
+          "publisher": "WPXI",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnQG7mtuc1l7aFLlPRAHUa-LNnSndSyF4EWGPHWqvFiUY0ANzlxCSLk7dcWK4"
+        },
+        {
+          "url": "https://steelersdepot.com/2026/12/everybody-loved-him-todd-haley-explains-how-close-steelers-came-to-drafting-patrick-mahomes/",
+          "title": "'Everybody Loved Him': Todd Haley Explains How Close Steelers Came To Drafting Patrick Mahomes",
+          "publisher": "Steelers Depot",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQenC9zqcCnm-Gidcknbi62ICpRTerx9cnYjWzHYFnnr3ai_ab8I-QIGgL9vwc"
+        }
+      ]
+    },
+    {
+      "query": "texans coach",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T02:50:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/eagles-lose-coach-texas-m-222306100.html",
+        "https://www.goodbullhunting.com/texas-am-aggie-football/41595/jerrod-johnson-returning-to-aggieland-as-qb-coach",
+        "https://www.bleedinggreennation.com/news/192506/eagles-assistant-coach-reportedly-leaving-philly"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwhx-lHQxPQuRe07mhaGP3RMmD-e1T_bFEBnym6reBZyeJH8aNtF7ZoO1-ESY",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/eagles-lose-coach-texas-m-222306100.html",
+          "title": "Eagles Lose Coach to Texas A&M Before Cardinals Game",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwhx-lHQxPQuRe07mhaGP3RMmD-e1T_bFEBnym6reBZyeJH8aNtF7ZoO1-ESY"
+        },
+        {
+          "url": "https://www.goodbullhunting.com/texas-am-aggie-football/41595/jerrod-johnson-returning-to-aggieland-as-qb-coach",
+          "title": "Jerrod Johnson returning to Aggieland as QB Coach",
+          "publisher": "Good Bull Hunting",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnr6hf4FzKqRmS15N-7p6dag8rVRNlVS4qw51J-ZZpiclYDD64smE4BtGmvUs"
+        },
+        {
+          "url": "https://www.bleedinggreennation.com/news/192506/eagles-assistant-coach-reportedly-leaving-philly",
+          "title": "Eagles assistant coach reportedly leaving Philly",
+          "publisher": "Bleeding Green Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXrXZuI9gApXO43_Ae4GkpymqJPE2KWT98EHK-B9N3FeEuxQQ4_hBVw_cBkog"
+        }
+      ]
+    },
+    {
+      "query": "chris boswell",
+      "approx_searches": "10000+",
       "published_at": "2026-12-07T02:40:00Z",
       "related_news_urls": [
         "https://www.steelers.com/news/boswell-breaks-steelers-all-time-scoring-record",
-        "https://sports.yahoo.com/nfl/articles/chris-boswell-one-point-steelers-161159103.html",
-        "https://www.thefantasyfootballers.com/news/650353/chris-boswell-knocks-in-both-fg-attempts-friday/"
+        "https://sports.yahoo.com/nfl/articles/chris-boswell-breaks-steelers-franchise-024429264.html",
+        "https://www.fantasypros.com/nfl/news/623586/chris-boswell-makes-all-five-kicks-week-12.php"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Snkk3fv6Mu6sYL-N-ycBPYtN0-aeGt_vJoqRPbRR6pb5GMLxgZWvD4SOrY8",
       "image_credit": "Steelers.com",
@@ -26,333 +341,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8Snkk3fv6Mu6sYL-N-ycBPYtN0-aeGt_vJoqRPbRR6pb5GMLxgZWvD4SOrY8"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/chris-boswell-one-point-steelers-161159103.html",
-          "title": "Chris Boswell Is One Point From a Steelers Record: 6 Texans-Steelers Things to Know",
+          "url": "https://sports.yahoo.com/nfl/articles/chris-boswell-breaks-steelers-franchise-024429264.html",
+          "title": "Chris Boswell Breaks Steelers Franchise Record",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgbhGfLVYD_FTGp6hvaWkjT6-Me9Kfj6DFtPcr44Tu3cSaGGW8RmeUa40xAKA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS37fbq-ZWTynzkDdXInOgN09HqhusvXE5DqhKS5GUY5rqYv6XE5ByP7hokI24"
         },
         {
-          "url": "https://www.thefantasyfootballers.com/news/650353/chris-boswell-knocks-in-both-fg-attempts-friday/",
-          "title": "Chris Boswell Knocks in both FG attempts Friday",
-          "publisher": "Fantasy Footballers Podcast",
+          "url": "https://www.fantasypros.com/nfl/news/623586/chris-boswell-makes-all-five-kicks-week-12.php",
+          "title": "Chris Boswell makes all five kicks in Week 12",
+          "publisher": "FantasyPros",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTSIaQDOBHM0HPR6WpCh9DGrfC_ZX__lC5-jNl3V5bFS7vXHAl-JOQvmVOx6w"
-        }
-      ]
-    },
-    {
-      "query": "germie bernard",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T02:40:00Z",
-      "related_news_urls": [
-        "https://steelersdepot.com/2026/12/cool-seeing-their-growth-germie-bernard-offers-assessment-of-steelers-young-qbs/",
-        "https://www.cbssports.com/fantasy/football/news/steelers-germie-bernard-posts-58-yard-catch-in-fridays-win/",
-        "https://www.rotoballer.com/player-news/germie-bernard-cant-be-trusted-for-fantasy-against-houston/2013540"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCwQPXBdToIYGL-d1OoZDjBoT5tiFGqwerqQkTvt1WryYf9S8T0jdtUeFmVqQ",
-      "image_credit": "Steelers Depot",
-      "news": [
-        {
-          "url": "https://steelersdepot.com/2026/12/cool-seeing-their-growth-germie-bernard-offers-assessment-of-steelers-young-qbs/",
-          "title": "‘Cool Seeing Their Growth’: Germie Bernard Offers Assessment of Steelers’ Young QBs",
-          "publisher": "Steelers Depot",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCwQPXBdToIYGL-d1OoZDjBoT5tiFGqwerqQkTvt1WryYf9S8T0jdtUeFmVqQ"
-        },
-        {
-          "url": "https://www.cbssports.com/fantasy/football/news/steelers-germie-bernard-posts-58-yard-catch-in-fridays-win/",
-          "title": "Steelers' Germie Bernard: Posts 58-yard catch in Friday's win",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS34LTh5Ksa6DFZxq5xdCqYZ_uPLWfFvJVVU7HvLvdGo0xRQnj6I_qAogiKhHg"
-        },
-        {
-          "url": "https://www.rotoballer.com/player-news/germie-bernard-cant-be-trusted-for-fantasy-against-houston/2013540",
-          "title": "Germie Bernard Week 13 Outlook for Fantasy Football (2026)",
-          "publisher": "RotoBaller",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0lkdXd-jhyTW1kZNxVOM2lE3IAJLlmLaxxbjmTLwR35s8qZA4quj1d5PMhhI"
-        }
-      ]
-    },
-    {
-      "query": "hurleman steelers",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T02:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/steelers-wr-jokes-joint-custody-155540053.html",
-        "https://steelersdepot.com/2026/12/i-owe-so-much-to-aaron-max-hurleman-doesnt-think-he-would-have-ever-gotten-a-shot-without-rodgers/",
-        "https://www.steelernation.com/2026/12/03/steelers-max-hurleman-aaron-rodgers-crazy"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrBphjlIdZrnpWi7JMgmITucACOtj1jYZMRpspCJ2KETlXTASoukqlfgU_xyo",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/steelers-wr-jokes-joint-custody-155540053.html",
-          "title": "Steelers WR jokes about joint custody of Aaron Rodgers’ final TD ball",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrBphjlIdZrnpWi7JMgmITucACOtj1jYZMRpspCJ2KETlXTASoukqlfgU_xyo"
-        },
-        {
-          "url": "https://steelersdepot.com/2026/12/i-owe-so-much-to-aaron-max-hurleman-doesnt-think-he-would-have-ever-gotten-a-shot-without-rodgers/",
-          "title": "'I Owe So Much To Aaron': Max Hurleman Doesn't Think He Would Have Ever Gotten A Shot Without Rodgers",
-          "publisher": "Steelers Depot",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmildVyuRNT_5AfQryipowJTihTPs7G9T3KUmfkyvLToMNEXzy2pZbZbGrHSw"
-        },
-        {
-          "url": "https://www.steelernation.com/2026/12/03/steelers-max-hurleman-aaron-rodgers-crazy",
-          "title": "Steelers' Max Hurleman Shows Love For Aaron Rodgers After Crazy Week",
-          "publisher": "Steeler Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSmmsRDl4-Ak-jSZG3OZJBmzUdpZUv7RuBy0KfA9XBOxiw3ZYPJX3a0zhJQZc"
-        }
-      ]
-    },
-    {
-      "query": "servicio de control de inmigración y aduanas",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T02:30:00Z",
-      "related_news_urls": [
-        "https://www.univision.com/noticias/inmigracion/jose-marcos-fue-baleado-por-agentes-de-ice-cuando-se-dirigia-a-pintar-un-gimnasio-su-hermano-y-su-prima-tambien-fueron-detenidos",
-        "https://www.telemundo.com/noticias/edicion-noticias-telemundo/inmigracion/video/un-congresista-denuncia-que-ice-impide-la-comunicacion-con-un-inmigrante-en-estado-critico-tmvo13251846",
-        "https://www.telemundo52.com/noticias/inmigracion/hombre-baleado-ice-san-antonio/2923737/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwD5RLklw0OfA1H8wz68EDVS5KLpl0JbOX1x3SmxMjtNYHprjcQ4I8YntSnjU",
-      "image_credit": "Univision",
-      "news": [
-        {
-          "url": "https://www.univision.com/noticias/inmigracion/jose-marcos-fue-baleado-por-agentes-de-ice-cuando-se-dirigia-a-pintar-un-gimnasio-su-hermano-y-su-prima-tambien-fueron-detenidos",
-          "title": "José Marcos fue baleado por agentes de ICE cuando se dirigía a pintar un gimnasio; su hermano y su prima también fueron detenidos",
-          "publisher": "Univision",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwD5RLklw0OfA1H8wz68EDVS5KLpl0JbOX1x3SmxMjtNYHprjcQ4I8YntSnjU"
-        },
-        {
-          "url": "https://www.telemundo.com/noticias/edicion-noticias-telemundo/inmigracion/video/un-congresista-denuncia-que-ice-impide-la-comunicacion-con-un-inmigrante-en-estado-critico-tmvo13251846",
-          "title": "Un congresista denuncia que ICE impide la comunicación con un inmigrante en estado crítico",
-          "publisher": "Telemundo",
-          "description": "",
-          "image_url": null
-        },
-        {
-          "url": "https://www.telemundo52.com/noticias/inmigracion/hombre-baleado-ice-san-antonio/2923737/",
-          "title": "Hombre baleado en operativo de ICE en San Antonio se encuentra grave pero estable",
-          "publisher": "Telemundo 52",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrJOkfInBEDOlj-_YxubQMg-2ZbLQNpnNbsWNc6OBwQNiR1geMd3IIXYlweuU"
-        }
-      ]
-    },
-    {
-      "query": "jonathan kuminga",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T02:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50710343/jonathan-kuminga-skies-big-slam-dunk",
-        "https://www.espn.com/video/clip/_/id/50710338/jonathan-kuminga-rocks-rim-flush",
-        "https://www.nba.com/watch/video/jonathan-kuminga-ascends-for-the-slam-13"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR90QMYbE1niGLF3K5ynaViT268fmjfRCBpBz1MgAWJbijNFNtE3BoyLvggn-U",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50710343/jonathan-kuminga-skies-big-slam-dunk",
-          "title": "Jonathan Kuminga skies for big slam dunk",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR90QMYbE1niGLF3K5ynaViT268fmjfRCBpBz1MgAWJbijNFNtE3BoyLvggn-U"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50710338/jonathan-kuminga-rocks-rim-flush",
-          "title": "Jonathan Kuminga rocks the rim with flush",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR90QMYbE1niGLF3K5ynaViT268fmjfRCBpBz1MgAWJbijNFNtE3BoyLvggn-U"
-        },
-        {
-          "url": "https://www.nba.com/watch/video/jonathan-kuminga-ascends-for-the-slam-13",
-          "title": "Jonathan Kuminga ascends for the slam!",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM3yjbjLpTNRR-zHJ72QfgYTpXtuox8TL6zIF3lTxEGNDfmpxERqRr6FozLFU"
-        }
-      ]
-    },
-    {
-      "query": "austin reaves",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T02:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/lakers-second-forward-battling-knee-030939723.html",
-        "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/thiero-told-melissa-rohlin-of-the-post-that-his-injury/93100497007/",
-        "https://www.si.com/nba/lakers/onsi/lakers-austin-reaves-reveals-adou-thiero-repeated-question"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbNvMMyTuh0ZOcGRXTqdagg2u1v-4YjFiQXqNtgLTT8eBfgc_-znXXfqCuM7w",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/lakers-second-forward-battling-knee-030939723.html",
-          "title": "Lakers’ second year forward, battling knee injuries, makes one thing clear: Cameron Carr is the rookie now",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbNvMMyTuh0ZOcGRXTqdagg2u1v-4YjFiQXqNtgLTT8eBfgc_-znXXfqCuM7w"
-        },
-        {
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/thiero-told-melissa-rohlin-of-the-post-that-his-injury/93100497007/",
-          "title": "Thiero told Melissa Rohlin of The Post that his injury …",
-          "publisher": "HoopsHype",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtSDVOQqlMqikG9UYmUVoTcwPmv57CTuvzPUO0DdlLLi8JeDop5ncxzEgdSHU"
-        },
-        {
-          "url": "https://www.si.com/nba/lakers/onsi/lakers-austin-reaves-reveals-adou-thiero-repeated-question",
-          "title": "Lakers’ Austin Reaves Reveals Adou Thiero’s Repeated Question",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDf5bLM3iIP7MS3piwiZsuuQy6kLaufAzxl1sUXNX38Tob4RT4DE2Xxh_ut6Q"
-        }
-      ]
-    },
-    {
-      "query": "bills chiefs week 12 nfl fines",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T02:30:00Z",
-      "related_news_urls": [
-        "https://www.wgrz.com/article/sports/nfl/bills/nfl-fines-two-chiefs-players-after-loss-to-bills/71-69d4e15c-37bc-4974-9ac2-b4223acd4309",
-        "https://www.arrowheadpride.com/kansas-city-chiefs-news/218515/chiefs-news-2-chiefs-players-fined-week-12-loss",
-        "https://www.buffalorumblings.com/buffalo-bills-news/147038/two-chiefs-players-fined-for-unnecessary-roughness-against-buffalo-bills"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ_azSxiDHIml2i2YdMiy7jNkOyzqYMvVyQh0A01FGBwvWw5bhfMrZBMjnJSo",
-      "image_credit": "WGRZ",
-      "news": [
-        {
-          "url": "https://www.wgrz.com/article/sports/nfl/bills/nfl-fines-two-chiefs-players-after-loss-to-bills/71-69d4e15c-37bc-4974-9ac2-b4223acd4309",
-          "title": "NFL announces 2 fines following the Bills' victory vs. Chiefs",
-          "publisher": "WGRZ",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ_azSxiDHIml2i2YdMiy7jNkOyzqYMvVyQh0A01FGBwvWw5bhfMrZBMjnJSo"
-        },
-        {
-          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-news/218515/chiefs-news-2-chiefs-players-fined-week-12-loss",
-          "title": "Chiefs News: 2 Chiefs players fined from Week 12 loss",
-          "publisher": "Arrowhead Pride",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqW5hAH9g9H4J4Qfk9RatDCl8o9aXr4kA-Vd8M6rURTRPEoKInk5vkH513tKo"
-        },
-        {
-          "url": "https://www.buffalorumblings.com/buffalo-bills-news/147038/two-chiefs-players-fined-for-unnecessary-roughness-against-buffalo-bills",
-          "title": "Two Chiefs players fined for unnecessary roughness vs. Bills",
-          "publisher": "Buffalo Rumblings",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTP3dR4WiGufBEPOyKb8BX4K9wBFAM4O3Pmu7VSk79T35w4-T_hHLWFhSy1j4"
-        }
-      ]
-    },
-    {
-      "query": "la clippers",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T02:30:00Z",
-      "related_news_urls": [
-        "https://www.si.com/nba/draft/nba-rookies/nba-rookies-keaton-wagler-gaining-steam-for-clippers",
-        "https://clipperholics.com/ty-lue-wont-play-keaton-wagler-minutes-deserves-career-night",
-        "https://www.nba.com/clippers/videos/keaton-wagler-29-pts-3-reb-4-ast-vs-minnesota-timberwolves-12-2-26"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWRxFDYJByVUGEpuP0PoJudHI5F6cGFaevy0EaPi5kJBbxAwTp6wQl_VC3Iog",
-      "image_credit": "Sports Illustrated",
-      "news": [
-        {
-          "url": "https://www.si.com/nba/draft/nba-rookies/nba-rookies-keaton-wagler-gaining-steam-for-clippers",
-          "title": "NBA Rookies: Keaton Wagler Gaining Steam for Clippers",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWRxFDYJByVUGEpuP0PoJudHI5F6cGFaevy0EaPi5kJBbxAwTp6wQl_VC3Iog"
-        },
-        {
-          "url": "https://clipperholics.com/ty-lue-wont-play-keaton-wagler-minutes-deserves-career-night",
-          "title": "Ty Lue still won’t play Keaton Wagler the minutes he deserves after his career night",
-          "publisher": "Clipperholics",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyVMtvrlVa_fZEoVk9oTQa1zgl5q3EIAeRLV3LyG_v23vx_-0FKy29iDSSfB4"
-        },
-        {
-          "url": "https://www.nba.com/clippers/videos/keaton-wagler-29-pts-3-reb-4-ast-vs-minnesota-timberwolves-12-2-26",
-          "title": "Keaton Wagler 29 Pts, 3 Reb, 4 Ast vs. Minnesota Timberwolves (12.2.26)",
-          "publisher": "NBA.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_abJktRN6Np8JLQCgSk4ee425UwSvawcKT1Lk_gibSKWJsPYagjD6Z95NkS8"
-        }
-      ]
-    },
-    {
-      "query": "santiago sandoval",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T02:30:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17603390/liga-mx-chivas-vs-rayados-fotografia-sandoval-almeyda",
-        "https://www.informador.mx/deportes/chivas-vs-monterrey-santiago-sandoval-y-su-admiracion-por-matias-almeyda-de-verlo-como-idolo-a-enfrentarlo-en-la-cancha-20261201-0151.html",
-        "https://www.mural.com.mx/santi-sandoval-de-pedirle-una-foto-a-almeyda-a-enfrentarlo/ar3326781"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLkI7nrTyrHsA4wlsGoNUsPkzQsbU961ZV4os87wRpAsfCqtT5BPF1imBhsg",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17603390/liga-mx-chivas-vs-rayados-fotografia-sandoval-almeyda",
-          "title": "Santiago Sandoval y la foto que lo une a Matías Almeyda",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLkI7nrTyrHsA4wlsGoNUsPkzQsbU961ZV4os87wRpAsfCqtT5BPF1imBhsg"
-        },
-        {
-          "url": "https://www.informador.mx/deportes/chivas-vs-monterrey-santiago-sandoval-y-su-admiracion-por-matias-almeyda-de-verlo-como-idolo-a-enfrentarlo-en-la-cancha-20261201-0151.html",
-          "title": "Santiago Sandoval y su admiración por Almeyda, de verlo como ídolo a enfrentarlo en la cancha",
-          "publisher": "El Informador",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9NCfu0SEyBcHKuGIlyI3-94IHqJnqduPR8B7cAXazhN_xmwS3_9r7qtl0zdw"
-        },
-        {
-          "url": "https://www.mural.com.mx/santi-sandoval-de-pedirle-una-foto-a-almeyda-a-enfrentarlo/ar3326781",
-          "title": "Santi Sandoval: de pedirle una foto a Almeyda a enfrentarlo",
-          "publisher": "MURAL | Periodismo independiente",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaxvOh2SYdJroHE-p_wzrSBUXQ8VnwNJT7aU7dEf-v29wmBP2AW_PL1zaoEXg"
-        }
-      ]
-    },
-    {
-      "query": "patrick mahomes",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-07T02:20:00Z",
-      "related_news_urls": [
-        "https://www.eonline.com/news/1438654/pregnant-brittany-mahomes-patrick-mahomes-have-red-carpet-date-night",
-        "https://sports.yahoo.com/general/articles/m-proud-randi-mahomes-sends-211339750.html",
-        "https://parade.com/news/brittany-mahomes-stuns-in-all-red-outfit-during-patrick-mahomes-foundation-gala"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFbC9mIPvEH1tNmzY0U2TGzHftj_F6OYrywe7H2nt9QcHoPcKXjE3LxdmQXSg",
-      "image_credit": "E! News",
-      "news": [
-        {
-          "url": "https://www.eonline.com/news/1438654/pregnant-brittany-mahomes-patrick-mahomes-have-red-carpet-date-night",
-          "title": "Pregnant Brittany Mahomes and Patrick Mahomes Step Out in Style for Red Carpet Date Night",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFbC9mIPvEH1tNmzY0U2TGzHftj_F6OYrywe7H2nt9QcHoPcKXjE3LxdmQXSg"
-        },
-        {
-          "url": "https://sports.yahoo.com/general/articles/m-proud-randi-mahomes-sends-211339750.html",
-          "title": "“I’m So Proud”: Randi Mahomes Sends Heartfelt Message to Patrick and Brittany Over Major Initiative",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrbZJyRk4QtxSVL8txmEwgv6-saOGVUaZ13PDvocOkUVWI3qXL8Vrq4ekkYfM"
-        },
-        {
-          "url": "https://parade.com/news/brittany-mahomes-stuns-in-all-red-outfit-during-patrick-mahomes-foundation-gala",
-          "title": "Brittany Mahomes Stuns in All-Red Outfit During Patrick Mahomes’ Foundation Gala",
-          "publisher": "Parade Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxJtw2tOPRFJYMmAJI98w8CdKrHYUnt7k1JF1JYfG5V0-tfMTkY9s2aIuLsrM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ6YDObfBfFGn92zZcrzLd3bnphwIvNueYKgUzpq6aZMpvhzW4ICG75mVaIiM"
         }
       ]
     }
