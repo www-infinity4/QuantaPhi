@@ -3,21 +3,133 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T16:01:16.944741Z",
+  "checked_at": "2026-12-07T16:30:37.425106Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "big head todd bassist retiring",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T16:00:00Z",
+      "related_news_urls": [
+        "https://www.pennlive.com/entertainment/2026/12/beloved-rock-musician-founder-of-iconic-band-retiring-after-40-years-its-time.html",
+        "https://cwibc.co.id/en/squires-retires-gabriel-music-legacy",
+        "https://www.wideopencountry.com/rock-band-founder-tells-fans-its-time-to-retire-after-40-years/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhvd7vTPLcA_incfvzRHeTwFkyieKWeslVe1EMlujEyHpmrUmwGDcd9v_WgtI",
+      "image_credit": "PennLive.com",
+      "news": [
+        {
+          "url": "https://www.pennlive.com/entertainment/2026/12/beloved-rock-musician-founder-of-iconic-band-retiring-after-40-years-its-time.html",
+          "title": "Beloved rock musician, founder of iconic band, retiring after 40 years: ‘It’s time’",
+          "publisher": "PennLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhvd7vTPLcA_incfvzRHeTwFkyieKWeslVe1EMlujEyHpmrUmwGDcd9v_WgtI"
+        },
+        {
+          "url": "https://cwibc.co.id/en/squires-retires-gabriel-music-legacy",
+          "title": "Rob Squires Retires as Peter Gabriel Highlights Music Legacy",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWYkcE2YoqKmcKuYY9bCIIMXV3O49zfHOuTuofLEZqyv7ZJuNUGNp0ga_5s74"
+        },
+        {
+          "url": "https://www.wideopencountry.com/rock-band-founder-tells-fans-its-time-to-retire-after-40-years/",
+          "title": "Rock Band Founder Tells Fans \"It’s Time\" to Retire After 40 Years",
+          "publisher": "Wide Open Country",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjQ1FyDbQsfexzCsK05bfgjJ-FcGqFBucQvqa_9jhGmwg8W2KL3eBCdqbeg1M"
+        }
+      ]
+    },
+    {
+      "query": "aterrizaje de emergencia",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T16:00:00Z",
+      "related_news_urls": [
+        "https://elpais.com/us/2026-12-07/el-piloto-que-volo-sobre-cuba-esta-desaparecido-tras-estrellarse-en-florida.html",
+        "https://www.elmundo.es/internacional/2026/12/07/6b160f5ce9cf4a62288b4593.html",
+        "https://www.local10.com/espanol/2026/12/06/piloto-canadiense-que-lanzo-panfletos-sobre-la-habana-parece-haber-retomado-el-vuelo-mientras-aumentan-las-interrogantes/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbAVLcAbpIORVhUno01jZfTIBsLVBR0B-aICJOTjEMETT7a9ik7D_HLRnyfew",
+      "image_credit": "EL PAÍS",
+      "news": [
+        {
+          "url": "https://elpais.com/us/2026-12-07/el-piloto-que-volo-sobre-cuba-esta-desaparecido-tras-estrellarse-en-florida.html",
+          "title": "El piloto que voló sobre Cuba está desaparecido tras estrellarse en Florida",
+          "publisher": "EL PAÍS",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbAVLcAbpIORVhUno01jZfTIBsLVBR0B-aICJOTjEMETT7a9ik7D_HLRnyfew"
+        },
+        {
+          "url": "https://www.elmundo.es/internacional/2026/12/07/6b160f5ce9cf4a62288b4593.html",
+          "title": "El capitán Steven y su perro Mexicali reaparecen tras ser dados como desaparecidos tras sufrir un accidente en los Everglades de Florida: \"Estamos vivos y bien\"",
+          "publisher": "El Mundo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4zdzbinlZJmtvn5S_tFyTjQZWpHJuUX1IvfsLOvE8ORjgLOg9K_xTnUZRfr0"
+        },
+        {
+          "url": "https://www.local10.com/espanol/2026/12/06/piloto-canadiense-que-lanzo-panfletos-sobre-la-habana-parece-haber-retomado-el-vuelo-mientras-aumentan-las-interrogantes/",
+          "title": "Piloto canadiense que lanzó panfletos sobre La Habana parece haber retomado el vuelo mientras aumentan las interrogantes",
+          "publisher": "WPLG Local 10",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNurqUGsRL1P28bLXXZkSgx6EqLmPiZ2XeY0bxhCKuVEWUW-CQnkQ779NRQhM"
+        }
+      ]
+    },
+    {
+      "query": "npr best albums 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T15:50:00Z",
+      "related_news_urls": [
+        "https://www.npr.org/2026/12/07/nx-s1-6060297/npr-music-26-best-albums-2026",
+        "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+        "https://theneedledrop.com/the-tnd-writers-top-20-songs-of-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-A7pp_BXnFqI3lTwRMC1ogq1z0BLya0zlBxK9sxBPqIOAGzXjjjcAYT4k8iM",
+      "image_credit": "NPR",
+      "news": [
+        {
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6060297/npr-music-26-best-albums-2026",
+          "title": "NPR Music's 26 best albums of 2026",
+          "publisher": "NPR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-A7pp_BXnFqI3lTwRMC1ogq1z0BLya0zlBxK9sxBPqIOAGzXjjjcAYT4k8iM"
+        },
+        {
+          "url": "https://www.theguardian.com/music/ng-interactive/2026/dec/07/50-best-albums-of-2026",
+          "title": "The 50 best albums of 2026: 50-41",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXSUzZr_HHZM0TBziZTz1MtziWVRJ7-421RwE2ieY041215h2CQl6o82LJrUs"
+        },
+        {
+          "url": "https://theneedledrop.com/the-tnd-writers-top-20-songs-of-2026/",
+          "title": "The TND Writers' Top 20 Songs of 2026",
+          "publisher": "The Needle Drop",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYEelkij0asFm3W-pqwGXPxW3tdwGuBYZpIK7QKZ2dJWUYCn3vQCuCgO5eIHs"
+        }
+      ]
+    },
     {
       "query": "schd stock",
       "approx_searches": "200+",
       "published_at": "2026-12-07T15:40:00Z",
       "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/skip-stock-picking-90-000-144448392.html",
         "https://www.fool.com/investing/2026/12/07/the-1-dividend-etf-i-m-buying-in-2027-and-holding-for-decades/",
-        "https://seekingalpha.com/article/4974177-dhs-vs-schd-both-beat-the-s-and-p-500-but-only-one-could-do-it-again-in-2027",
-        "https://247wallst.com/personal-finance/2026/12/02/schds-yield-has-fallen-below-3-5-heres-how-much-more-you-now-need-invested-to-collect-5000-a-month/"
+        "https://seekingalpha.com/article/4974177-dhs-vs-schd-both-beat-the-s-and-p-500-but-only-one-could-do-it-again-in-2027"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGwHnTVXcqm3CLm4OJ7i1CzcTmx4Fo5Q8lh64MUTGHIhvJFS_QeEfbO9njRgI",
-      "image_credit": "The Motley Fool",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWLo2FnAX_-vM9StANx9tgJeIujCP5lepuKFU_SptD38g8N88N56j2AvE-YuU",
+      "image_credit": "Yahoo Finance",
       "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/skip-stock-picking-90-000-144448392.html",
+          "title": "Skip the Stock Picking: $90,000 Across These 3 Dividend ETFs Pays More Than $2,500 a Year",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWLo2FnAX_-vM9StANx9tgJeIujCP5lepuKFU_SptD38g8N88N56j2AvE-YuU"
+        },
         {
           "url": "https://www.fool.com/investing/2026/12/07/the-1-dividend-etf-i-m-buying-in-2027-and-holding-for-decades/",
           "title": "The 1 Dividend ETF I'm Buying in 2027 and Holding for Decades",
@@ -31,13 +143,41 @@
           "publisher": "Seeking Alpha",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSRgijvY_AZqWgHn-xUCQ98tHxGZD3CD_nf_doD8-nPj3CFJRIsRAkFzsymec"
+        }
+      ]
+    },
+    {
+      "query": "al qadisiya - al-shamal",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T15:30:00Z",
+      "related_news_urls": [
+        "https://vodacomsoccer.com/video-embed/play/3578",
+        "https://m.dongqiudi.com/en/live/4621452",
+        "https://www.coinbase.com/predictions/event/KXLALIGA2HSPREAD-26DEC07SEVMCF"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMZyALguVPcxxew6qDe1Jun4Cjd6VEaNo_jGayDjTt0b1Xpu3hs-qXZbaA_OE",
+      "image_credit": "Vodacom Soccer",
+      "news": [
+        {
+          "url": "https://vodacomsoccer.com/video-embed/play/3578",
+          "title": "EPL Highlights | Newcastle v Sunderland",
+          "publisher": "Vodacom Soccer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMZyALguVPcxxew6qDe1Jun4Cjd6VEaNo_jGayDjTt0b1Xpu3hs-qXZbaA_OE"
         },
         {
-          "url": "https://247wallst.com/personal-finance/2026/12/02/schds-yield-has-fallen-below-3-5-heres-how-much-more-you-now-need-invested-to-collect-5000-a-month/",
-          "title": "SCHD's Yield Has Fallen Below 3.5%. Here's How Much More You Now Need Invested to Collect $5,000 a Month",
-          "publisher": "24/7 Wall St.",
+          "url": "https://m.dongqiudi.com/en/live/4621452",
+          "title": "Al-Qadsiah – Al-North SC – live · stream · lineups | AFC Champions League Elite | All Football",
+          "publisher": "懂球帝",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5fo2US0LF0cstOoOMsiR7y_tPmhm2ombtVPZbIN0bUCXVkcTyD6FNG6AEM2A"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSD6oqbCRinfibPLJ6GTGjDn5p1j_2_ATTGiNoLFK2fYEmjDgs44ngOY-hz0ME"
+        },
+        {
+          "url": "https://www.coinbase.com/predictions/event/KXLALIGA2HSPREAD-26DEC07SEVMCF",
+          "title": "Sevilla vs Malaga: Second Half Spread",
+          "publisher": "Coinbase",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtlv4wEEHi8uXNCTHBBIdZ2rUZtVp8OMhJgUFnLMqb2UJJQ1_wRphySbCj_fc"
         }
       ]
     },
@@ -48,7 +188,7 @@
       "related_news_urls": [
         "https://nypost.com/2026/12/07/opinion/gov-hochul-why-im-raising-taxes-on-businesses-and-the-wealthy-to-expand-free-childcare/",
         "https://www.nytimes.com/2026/12/07/nyregion/hochul-corporate-tax-universal-child-care.html",
-        "https://www.politico.com/news/2026/12/07/hochul-proposes-tax-hikes-on-rich-new-yorkers-and-corporations-to-fund-child-care-01195699"
+        "https://www.foxnews.com/politics/hochul-defends-new-york-tax-hike-raise-billions-free-childcare-citing-trump-law-justification"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbV30S7p06tZzKKI1Qsq6i3MrrGyMrDdiWw82AVOhFHvjRS6vHRJ3gYmvRLzE",
       "image_credit": "New York Post",
@@ -68,17 +208,17 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSvJP-EmHztcYKQGHOTZrcsY79Ejrf4fAXexLMdf4ghmn6yTwE7BiHJKA2NCc"
         },
         {
-          "url": "https://www.politico.com/news/2026/12/07/hochul-proposes-tax-hikes-on-rich-new-yorkers-and-corporations-to-fund-child-care-01195699",
-          "title": "Hochul proposes tax hikes on rich New Yorkers and corporations to fund child care",
-          "publisher": "Politico",
+          "url": "https://www.foxnews.com/politics/hochul-defends-new-york-tax-hike-raise-billions-free-childcare-citing-trump-law-justification",
+          "title": "Hochul defends New York tax hike to raise billions for free childcare, citing Trump law as justification",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMY36O_AguP6cuJeqT_YI2kVVQU7wM5PbkO387VdWig9gtOo5g869qXpp78ac"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFRIb1GYrmqYrTiHDfEI2Z_-_8w2VSDtQVb5omu_OkzyqVPq1C0aPXknr4IpQ"
         }
       ]
     },
     {
       "query": "al qadsiah vs al-shamal",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T15:20:00Z",
       "related_news_urls": [
         "https://m.dongqiudi.com/en/live/4621452",
@@ -108,41 +248,6 @@
           "publisher": "Goal.com",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeugPi3zaWDix8OWrAtrHIzXTfXYFpeXzSL1dOdNOaHMH2xVUHyyZxA-YAEiM"
-        }
-      ]
-    },
-    {
-      "query": "common",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T15:20:00Z",
-      "related_news_urls": [
-        "https://www.scrippsnews.com/life/holidays-and-celebrations/think-your-office-holiday-party-is-all-fun-think-again",
-        "https://www.hrmagazine.co.uk/content/news/six-in-10-fear-career-impacts-of-shunning-the-work-christmas-party",
-        "https://www.mk.co.kr/en/society/12220850"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqw_Z-V_CRu3atir36U1LR2X1lMpW-ZsnzgPmF088V3Q6_z3XukJa2zVIUlds",
-      "image_credit": "Scripps News",
-      "news": [
-        {
-          "url": "https://www.scrippsnews.com/life/holidays-and-celebrations/think-your-office-holiday-party-is-all-fun-think-again",
-          "title": "Think your office holiday party is all fun? Think again",
-          "publisher": "Scripps News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqw_Z-V_CRu3atir36U1LR2X1lMpW-ZsnzgPmF088V3Q6_z3XukJa2zVIUlds"
-        },
-        {
-          "url": "https://www.hrmagazine.co.uk/content/news/six-in-10-fear-career-impacts-of-shunning-the-work-christmas-party",
-          "title": "Six in 10 fear career impacts of shunning the work Christmas party",
-          "publisher": "HR Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQx6MkAjA1bHuIVtQAymd-49MNoiAFQluOrFenWGPzhpA97sYvjx_lyvZ_Tkyo"
-        },
-        {
-          "url": "https://www.mk.co.kr/en/society/12220850",
-          "title": "Three out of four U.S. office workers said they would opt for cash bonuses instead of the company's",
-          "publisher": "매일경제",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROWt5GOy_niBAPLOUd_1QXFIhuO-bximL_bKSyXAI6IwYr_R9jKUc0ScUVKgY"
         }
       ]
     },
@@ -182,17 +287,59 @@
       ]
     },
     {
+      "query": "common",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T15:20:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/crypto/articles/microstrategy-buys-bitcoin-lowest-price-130553634.html",
+        "https://www.tradingview.com/news/seekingalpha:f83ba16ab094b:0-strategy-sells-320m-of-common-stock-buys-293m-of-preferred-and-buys-24m-of-bitcoin/",
+        "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/crypto/articles/microstrategy-buys-bitcoin-lowest-price-130553634.html",
+          "title": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6MH5lZ2F1ojOqFVnH7nxpVcBoZ8ELQZWMJqZoIuEN5Wz0uRY7KLt8mziyaW8"
+        },
+        {
+          "url": "https://www.tradingview.com/news/seekingalpha:f83ba16ab094b:0-strategy-sells-320m-of-common-stock-buys-293m-of-preferred-and-buys-24m-of-bitcoin/",
+          "title": "Strategy sells $320M of common stock, buys $293M of preferred, and buys $24M of bitcoin",
+          "publisher": "TradingView",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZGqEdEXbiza7u5Jaebz1GVjk6gT-GC9ABy2KygtfJbALDZWXOqJCG1--8OtY"
+        },
+        {
+          "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+          "title": "Strategy’s (MSTR) exit from MSCI equity indexes may weigh on bitcoin’s price: Crypto Daily",
+          "publisher": "CoinDesk",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnv6uwPxdQHBd3l2aAyiu1huQXB63sasdpX-2KmKqVSquDNgHtC-Wh-ML6zc0"
+        }
+      ]
+    },
+    {
       "query": "country singer jeanne pruett passes",
       "approx_searches": "20000+",
       "published_at": "2026-12-07T15:10:00Z",
       "related_news_urls": [
+        "https://www.wkrn.com/news/local-news/nashville/jeanne-pruett/",
         "https://fox17.com/news/local/country-singer-and-songwriter-jeanne-pruett-passes-away-at-91",
-        "https://www.pennlive.com/entertainment/2026/12/country-music-legend-dies-at-91-was-country-to-the-core.html",
-        "https://www.wgal.com/article/country-singer-songwriter-jeanne-pruett-dies/74627382"
+        "https://www.pennlive.com/entertainment/2026/12/country-music-legend-dies-at-91-was-country-to-the-core.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTN_CMSbL0-0D7zh570vJvwzMr0A2iGvIDK9y0G3kk9KIDO87XqCdA0G1Ywq0",
-      "image_credit": "WZTV",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXwvU1yXqx5qr0eLWIDTiqe04tYDqAHNlVkLyTYkf4u2M-JwA_wqNckj9FoEY",
+      "image_credit": "WKRN News 2",
       "news": [
+        {
+          "url": "https://www.wkrn.com/news/local-news/nashville/jeanne-pruett/",
+          "title": "Country star Jeanne Pruett dies at 91",
+          "publisher": "WKRN News 2",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXwvU1yXqx5qr0eLWIDTiqe04tYDqAHNlVkLyTYkf4u2M-JwA_wqNckj9FoEY"
+        },
         {
           "url": "https://fox17.com/news/local/country-singer-and-songwriter-jeanne-pruett-passes-away-at-91",
           "title": "Country singer and songwriter Jeanne Pruett passes away at 91",
@@ -206,153 +353,6 @@
           "publisher": "PennLive.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDbXTgqXjOMk8nEP3TGr4r75pwtjZiRBYJCBjPOGIM89E5LkJBsK038UwIpxU"
-        },
-        {
-          "url": "https://www.wgal.com/article/country-singer-songwriter-jeanne-pruett-dies/74627382",
-          "title": "Singer-songwriter and longtime Grand Ole Opry member dies at 91",
-          "publisher": "WGAL",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLr2Q8TifAc0ekEFHVPL2rXyyaGP6YvenvDuG8sAqlWd4xl7siohvikfQKgiE"
-        }
-      ]
-    },
-    {
-      "query": "gary hall jr.",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T15:10:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/olympics/articles/disaster-olympic-legend-rips-gavin-143428612.html",
-        "https://www.foxnews.com/outkick-sports/olympic-legend-gary-hall-jr-speaks-out-against-gavin-newsom-karen-bass-after-losing-home-la-fires",
-        "https://suaragarut.id/en/gary-hall-california-fire-criticism"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQXgcdSJMPkm3qh7lajm3FuKAW--tiOi8PACWS7uz4xBej25nUwiwJC7k__yg",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/olympics/articles/disaster-olympic-legend-rips-gavin-143428612.html",
-          "title": "‘This has been a disaster’: Olympic legend rips Gavin Newsom after losing home in LA fires",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQXgcdSJMPkm3qh7lajm3FuKAW--tiOi8PACWS7uz4xBej25nUwiwJC7k__yg"
-        },
-        {
-          "url": "https://www.foxnews.com/outkick-sports/olympic-legend-gary-hall-jr-speaks-out-against-gavin-newsom-karen-bass-after-losing-home-la-fires",
-          "title": "Olympic legend Gary Hall Jr speaks out against Gavin Newsom, Karen Bass after losing home to LA fires",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO1MoX2K6MFNXaVRNJ2tiE8FyzkYIMZgZiEUAy8JMz_u8Y6g0b7RE-op2SZJg"
-        },
-        {
-          "url": "https://suaragarut.id/en/gary-hall-california-fire-criticism",
-          "title": "Gary Hall Jr Blames Newsom for California Wildfire Failures",
-          "publisher": "SuaraGarut.ID",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrNX03-KH6ULcMLJyKGStYcG4Sev83E5FfigSyH2KqLtKgG9_dyTs5ej5ZowI"
-        }
-      ]
-    },
-    {
-      "query": "netflix stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T15:10:00Z",
-      "related_news_urls": [
-        "https://www.foreignpolicyjournal.com/2026/12/05/aws-surge-positions-amazon-nasdaq-amzn-as-safer-bet-than-netflix-nasdaq-nflx-amid-streaming-deceleration/",
-        "https://www.fool.com/investing/2026/12/05/netflix-vs-amazon-which-stock-holds-up-better-if-streaming-growth-keeps-slowing/",
-        "https://pluang.com/en/news-feed/netflix-vs-amazon-saham-mana-lebih-kuat-saat-streaming-melambat"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiaZcxCogfoOu5FL9buTxaNf9bIqolJx8IjoSeCSkTRrQWk_QNXv2nBAQIYX4",
-      "image_credit": "Foreign Policy Journal",
-      "news": [
-        {
-          "url": "https://www.foreignpolicyjournal.com/2026/12/05/aws-surge-positions-amazon-nasdaq-amzn-as-safer-bet-than-netflix-nasdaq-nflx-amid-streaming-deceleration/",
-          "title": "AWS Surge Positions Amazon (NASDAQ: AMZN) As Safer Bet Than Netflix (NASDAQ: NFLX) Amid Streaming Deceleration",
-          "publisher": "Foreign Policy Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiaZcxCogfoOu5FL9buTxaNf9bIqolJx8IjoSeCSkTRrQWk_QNXv2nBAQIYX4"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/05/netflix-vs-amazon-which-stock-holds-up-better-if-streaming-growth-keeps-slowing/",
-          "title": "Netflix vs. Amazon: Which Stock Holds Up Better If Streaming Growth Keeps Slowing?",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8i-T3hO5175tQ9GC1c4uFXip0u7X82dUN3qqnDZQJoEWnCBohXlRY4NSXQw4"
-        },
-        {
-          "url": "https://pluang.com/en/news-feed/netflix-vs-amazon-saham-mana-lebih-kuat-saat-streaming-melambat",
-          "title": "Amazon is the author’s preferred stock in a str...",
-          "publisher": "Pluang",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2OBYA1hMoepNwXXDgjomDci3r0rD4Twoc4eQZQhG4jcYd05mHEilNdrCvS9M"
-        }
-      ]
-    },
-    {
-      "query": "orcl",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T14:50:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/orcl-dips-over-3-low-022349140.html",
-        "https://www.benzinga.com/markets/equities/26/12/63902342/oracle-stock-edges-toward-a-death-cross-will-earnings-help-to-turn-the-tide",
-        "https://seekingalpha.com/article/4975149-oracle-the-openai-panic-is-a-huge-opportunity"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHMVoR-KJ9vv-eIWLpQYEjLemZpXeWug7BcYk4d1zIa-Itzqwjr8k1yVOizg0",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-dips-over-3-low-022349140.html",
-          "title": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHMVoR-KJ9vv-eIWLpQYEjLemZpXeWug7BcYk4d1zIa-Itzqwjr8k1yVOizg0"
-        },
-        {
-          "url": "https://www.benzinga.com/markets/equities/26/12/63902342/oracle-stock-edges-toward-a-death-cross-will-earnings-help-to-turn-the-tide",
-          "title": "Oracle Stock Edges Toward a Death Cross: Will Earnings Help to Turn the Tide?",
-          "publisher": "Benzinga",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfufI47XTd1MmGXSovZS8G1hkv4va5-C_GkHBAGkJ8lW6qoXYlVOBPpDILUG8"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4975149-oracle-the-openai-panic-is-a-huge-opportunity",
-          "title": "Oracle: The OpenAI Panic Is A Huge Opportunity",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMMHTsxgfPBnFTv6YkxDEimDbX3brBMn5LNwM6szyUvLudvdDMFDiRATXPBe8"
-        }
-      ]
-    },
-    {
-      "query": "rock musician",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-07T14:40:00Z",
-      "related_news_urls": [
-        "https://www.pennlive.com/entertainment/2026/12/iconic-rock-musician-artist-and-songwriter-dead-at-87-one-of-the-greatest.html",
-        "https://news.artnet.com/art-world/ron-nagle-cermacist-died-obit-2844926",
-        "https://www.kqed.org/arts/13996257/ron-nagle-bay-area-ceramic-artist-dies-at-87"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHNbcsgf0kw9WCvV5ZUWRxAjX1q9bfIzF6UBlTR3lAFRNX3m_eE4BpS5nR0j8",
-      "image_credit": "PennLive.com",
-      "news": [
-        {
-          "url": "https://www.pennlive.com/entertainment/2026/12/iconic-rock-musician-artist-and-songwriter-dead-at-87-one-of-the-greatest.html",
-          "title": "Iconic rock musician, artist and songwriter dead at 87: ‘One of the greatest’",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHNbcsgf0kw9WCvV5ZUWRxAjX1q9bfIzF6UBlTR3lAFRNX3m_eE4BpS5nR0j8"
-        },
-        {
-          "url": "https://news.artnet.com/art-world/ron-nagle-cermacist-died-obit-2844926",
-          "title": "Ron Nagle, Whose Tiny Ceramics Had a Large Impact, Dies at 87",
-          "publisher": "Artnet News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRawzf6eaOYXlwdZF_kBAR8iyoSE9ntZ-rvSZneJe0qw4QZPN1TPYRBXmFhXFQ"
-        },
-        {
-          "url": "https://www.kqed.org/arts/13996257/ron-nagle-bay-area-ceramic-artist-dies-at-87",
-          "title": "Ron Nagle, Bay Area Ceramic Artist, Dies at 87",
-          "publisher": "KQED",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvBxvke11W-fWoGFNWQmRWAaCaJPLbLyWyS_R4a2boJThRTScpXUZ7TzThK74"
         }
       ]
     }
