@@ -3,41 +3,111 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T07:33:06.439562Z",
+  "checked_at": "2026-12-07T08:01:21.131082Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "john wick",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T07:20:00Z",
+      "query": "snl skit jensen huang",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-07T07:40:00Z",
       "related_news_urls": [
-        "https://collider.com/denzel-washington-the-equalizer-streaming-netflix-december-2026/",
-        "https://movieweb.com/training-day-denzel-washington-stream-starz-december-2026/",
-        "https://screenrant.com/denzel-washington-training-day-movie-leave-tubi-november-2026/"
+        "https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-amanda-seyfried.html",
+        "https://www.theatlantic.com/culture/2026/12/snl-jensen-huang-senate-cold-open/689691/",
+        "https://www.imdb.com/news/ni66143038/?ref_=ttnw_art_perm"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLsJeTlFGHp7pMVqn2Y1HPbJiAVNr2ZpF3FbQUmfFqo8HTWcGDLcOIwTrTwo",
-      "image_credit": "Collider",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9AuP_wL4ttDhyAeZwh8I_duUqVEnZKQSisJ_QPZ6iq15K9btQCDPw-1nSZ9o",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://collider.com/denzel-washington-the-equalizer-streaming-netflix-december-2026/",
-          "title": "‘Reacher’ Meets ‘John Wick’ in Denzel Washington’s 132-Minute Action Hit on Netflix",
-          "publisher": "Collider",
+          "url": "https://www.nytimes.com/2026/12/06/arts/television/snl-bowen-yang-kate-mckinnon-amanda-seyfried.html",
+          "title": "On ‘S.N.L.’: Bowen Yang, Kate McKinnon Return, Joining Amanda Seyfried",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLsJeTlFGHp7pMVqn2Y1HPbJiAVNr2ZpF3FbQUmfFqo8HTWcGDLcOIwTrTwo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9AuP_wL4ttDhyAeZwh8I_duUqVEnZKQSisJ_QPZ6iq15K9btQCDPw-1nSZ9o"
         },
         {
-          "url": "https://movieweb.com/training-day-denzel-washington-stream-starz-december-2026/",
-          "title": "Denzel Washington Crime Thriller That Roger Ebert Hailed as Near-Perfect Hits New Streaming Home",
-          "publisher": "MovieWeb",
+          "url": "https://www.theatlantic.com/culture/2026/12/snl-jensen-huang-senate-cold-open/689691/",
+          "title": "SNL Gets Why the Jensen Huang Scandal Is So Addictive",
+          "publisher": "The Atlantic",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFmZxDy8tpE-t6Tu59VABZ-lb4fx9yULkQ7wciM2kKz5Fim1uP0knzinhHLb0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRU6W_JbGYZrL4VcZlT9XWNzGU92xM6dwVx5GEqROlPxi0Uw0W989zPD1Q3seI"
         },
         {
-          "url": "https://screenrant.com/denzel-washington-training-day-movie-leave-tubi-november-2026/",
-          "title": "Denzel Washington's 122-Minute Thriller Masterpiece Is Officially Being Cut From Free Streaming",
-          "publisher": "ScreenRant",
+          "url": "https://www.imdb.com/news/ni66143038/?ref_=ttnw_art_perm",
+          "title": "Kate McKinnon Breaks All-Time Saturday Night Live Record In Surprise Cameo",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLNGX2GX-7yFa5g-LTND9ThpPcyh8B0yemMSf1nOaBNQBpU7DfIsPR1gq_b-E"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSetoyVM5d9QrTXFUj3yaGVkH0-VqOC2lheylbHz6eiH42NY7lNKkBJwFP5mpc"
+        }
+      ]
+    },
+    {
+      "query": "game awards",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T07:40:00Z",
+      "related_news_urls": [
+        "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
+        "https://en.gamegpu.com/news/igry/resident-evil-veronica-perenesli-na-konets-2027-iz-za-kritiki-igrokov-resident-evil-requiem",
+        "https://virus.hr/en/news/geoff-keighley-invites-us-to-rockfort-island"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrieLi2IaDzDDB6cOjUPImJaGySAycHuq_NbZYTo54RNxCX2cJVJaM-gKNQsI",
+      "image_credit": "Nintendo Life",
+      "news": [
+        {
+          "url": "https://www.nintendolife.com/news/2026/12/resident-evil-veronica-teased-for-the-game-awards",
+          "title": "Resident Evil Veronica Teased For The Game Awards",
+          "publisher": "Nintendo Life",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrieLi2IaDzDDB6cOjUPImJaGySAycHuq_NbZYTo54RNxCX2cJVJaM-gKNQsI"
+        },
+        {
+          "url": "https://en.gamegpu.com/news/igry/resident-evil-veronica-perenesli-na-konets-2027-iz-za-kritiki-igrokov-resident-evil-requiem",
+          "title": "Resident Evil Veronica could be released in the fall of 2027 due to problems Resident Evil Requiem",
+          "publisher": "GameGPU",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXrP8GVhE16aJFFnrbtR0HEqhqsaqOZhPCiFr1HadesU0nYdvKqQL7xXwn9MA"
+        },
+        {
+          "url": "https://virus.hr/en/news/geoff-keighley-invites-us-to-rockfort-island",
+          "title": "Geoff Keighley invites to Rockfort Island for Resident Evil",
+          "publisher": "virus.hr",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "sam altman",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T07:40:00Z",
+      "related_news_urls": [
+        "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
+        "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12",
+        "https://digg.com/ai/7kuzs2ma"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmzxu8E6Zb_S6v0TSX9BnFI4ZPrDESCVJURgdtHXULGVzDYtrLJvSIoRzxa9w",
+      "image_credit": "Al Jazeera",
+      "news": [
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
+          "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmzxu8E6Zb_S6v0TSX9BnFI4ZPrDESCVJURgdtHXULGVzDYtrLJvSIoRzxa9w"
+        },
+        {
+          "url": "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12",
+          "title": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy",
+          "publisher": "Business Insider",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFVdQoPgHOIbFlnRjgOJyuntW74uQOqPHUQTsMZJLWwJZJVFZqmX0S7Gr-lao"
+        },
+        {
+          "url": "https://digg.com/ai/7kuzs2ma",
+          "title": "Sam Altman says the singularity is near. Good luck forecasting the economy.",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPn0AzdoG5BruVR0IJ6jsbfovqaLyn5QWfmD6gTlf_g50qdfldQhd4YKnoVLM"
         }
       ]
     },
@@ -77,24 +147,52 @@
       ]
     },
     {
+      "query": "john wick",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T07:20:00Z",
+      "related_news_urls": [
+        "https://collider.com/denzel-washington-the-equalizer-streaming-netflix-december-2026/",
+        "https://www.cbr.com/nicolas-cage-score-to-setttle-revenge-thriller-hits-no-2-worldwide-streaming/",
+        "https://movieweb.com/mutiny-jason-statham-starz-stream-december-2026/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLsJeTlFGHp7pMVqn2Y1HPbJiAVNr2ZpF3FbQUmfFqo8HTWcGDLcOIwTrTwo",
+      "image_credit": "Collider",
+      "news": [
+        {
+          "url": "https://collider.com/denzel-washington-the-equalizer-streaming-netflix-december-2026/",
+          "title": "‘Reacher’ Meets ‘John Wick’ in Denzel Washington’s 132-Minute Action Hit on Netflix",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeLsJeTlFGHp7pMVqn2Y1HPbJiAVNr2ZpF3FbQUmfFqo8HTWcGDLcOIwTrTwo"
+        },
+        {
+          "url": "https://www.cbr.com/nicolas-cage-score-to-setttle-revenge-thriller-hits-no-2-worldwide-streaming/",
+          "title": "Nicolas Cage's John Wick Meets The Punisher Revenge Thriller Hits No. 2 Worldwide 7 Years Later",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTk51_rD8a0rNLmUJRbk4TCINk1q-XdFEJjEU2J0VmXfvVUa14DiWsS2Q9EHM"
+        },
+        {
+          "url": "https://movieweb.com/mutiny-jason-statham-starz-stream-december-2026/",
+          "title": "Jason Statham's New 95-Minute Action Thriller Flop Finds Redemption as It Shoots to No. 1 on Streaming",
+          "publisher": "MovieWeb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuWIhAb0L2cQUD0ZmENxIGPJ0J_JnDaWplGWZ6_rKX2C0mxpKDpR1Zq12IWWc"
+        }
+      ]
+    },
+    {
       "query": "final fantasy vii 2027 midgar return",
       "approx_searches": "200+",
       "published_at": "2026-12-07T07:20:00Z",
       "related_news_urls": [
-        "https://www.imdb.com/news/ni66141395/?ref_=ttnw_art_perm",
         "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
-        "https://opencritic.com/news/40615/final-fantasy-7-remake-traces-of-two-pasts-releases-march-2027"
+        "https://opencritic.com/news/40615/final-fantasy-7-remake-traces-of-two-pasts-releases-march-2027",
+        "https://demokratis.co.id/en/final-fantasy-seven-novel-release"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSni_itzhpIAEMvGbLA5MlwK2LcYkEGK1Vk53GMNw_4f0YjwuBS6bP0YxADKzY",
-      "image_credit": "IMDb",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROFCO5Lo9lArqACAr2r9dqtjTXpNgmtFfErfuI5jSGux0QpB-bS5B9v805xV8",
+      "image_credit": "Polygon.com",
       "news": [
-        {
-          "url": "https://www.imdb.com/news/ni66141395/?ref_=ttnw_art_perm",
-          "title": "New Final Fantasy 7 Prequel Confirmed For March 2027",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSni_itzhpIAEMvGbLA5MlwK2LcYkEGK1Vk53GMNw_4f0YjwuBS6bP0YxADKzY"
-        },
         {
           "url": "https://www.polygon.com/final-fantasy-7-revelation-midgar-2027/",
           "title": "Final Fantasy Officially Returns to Midgar in New 2027 Release",
@@ -108,12 +206,19 @@
           "publisher": "OpenCritic",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaN2g05SZDeDfJe--Ypv40egCwUoyQ68IwO8eZd3HBGakv5BHG1yjHvuS17KA"
+        },
+        {
+          "url": "https://demokratis.co.id/en/final-fantasy-seven-novel-release",
+          "title": "Square Enix Sets Final Fantasy 7 Novel for March 2027",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQi3q38CxR4ChbyDOkjQmGrvA6bcPTodzyJeZc6wjplnSs4fdU92g5NOSNLjTI"
         }
       ]
     },
     {
       "query": "vladimir putin",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-07T07:20:00Z",
       "related_news_urls": [
         "https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-urges-us-change-tactics-russia-2026-12-06/",
@@ -153,7 +258,7 @@
       "related_news_urls": [
         "https://www.svg.com/2335259/gta-6-best-missions-ranked/",
         "https://insider-gaming.com/gta-6-chapter-5-mission-list-every-mission-in-gta-6-chapter-5-in-order/",
-        "https://www.geo.tv/latest/694063-rockstar-puts-gta-6-players-through-new-test-amid-major-success"
+        "https://bsinews.id/en/gta-6-campaign-save-cheats"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzkUTe_heZQBOpQunTf2GZZZWIOhx0wwAbNctCCr7WOtgy5l4XC6wWofymtvM",
       "image_credit": "SVG",
@@ -173,11 +278,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLLqB-xkB6LCJ0s60ePKdyclUs2IxLZH-3UAZiK_WhDL4wmrsBGnBro5zktNc"
         },
         {
-          "url": "https://www.geo.tv/latest/694063-rockstar-puts-gta-6-players-through-new-test-amid-major-success",
-          "title": "'Rockstar' puts 'GTA 6' players through new test amid major success",
-          "publisher": "Geo News",
+          "url": "https://bsinews.id/en/gta-6-campaign-save-cheats",
+          "title": "GTA 6 Locks Cheats Until Players Finish the Campaign",
+          "publisher": "bsinews.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu8CL3VkswE71QSPmzbiCxGA_K1F6jRDvkhLFoeW2teOIOJEBThBEHTHICL8c"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI-S0B4tgH2hdpaPffSVjnJMo9Z-u0FSXJaIBZQ--W3l6JoYG8rDJaoEBUA-A"
         }
       ]
     },
@@ -187,8 +292,8 @@
       "published_at": "2026-12-07T07:10:00Z",
       "related_news_urls": [
         "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809",
-        "https://www.gurufocus.com/news/9241551/waymo-setbacks-test-alphabets-growth-story-what-goog-investors-should-know",
-        "https://www.limapagi.id/en/waymo-robotaxi-safety-recalls"
+        "https://cwibc.co.id/en/california-waymo-freeway-restrictions",
+        "https://www.uscannenbergmedia.com/2026/12/01/waymo-suspends-its-vehicles-from-operating-on-us-freeways/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGSK511h3osxeO2LZxf5CZd7q_lTaHSlI1WKrz7OYeEO5CJaYAov1zxk5DUqs",
       "image_credit": "WSJ",
@@ -201,18 +306,18 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGSK511h3osxeO2LZxf5CZd7q_lTaHSlI1WKrz7OYeEO5CJaYAov1zxk5DUqs"
         },
         {
-          "url": "https://www.gurufocus.com/news/9241551/waymo-setbacks-test-alphabets-growth-story-what-goog-investors-should-know",
-          "title": "Waymo Setbacks Test Alphabet's Growth Story: What GOOG Investors Should Know",
-          "publisher": "GuruFocus",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNrK0RScL6u8AWONYc_zkEQUOPbeA_y7p0s0Lj6TX6SyyPDmucJE7BJ8MjJBE"
-        },
-        {
-          "url": "https://www.limapagi.id/en/waymo-robotaxi-safety-recalls",
-          "title": "Waymo Recalls 4488 Robotaxis Over Freeway Safety Risks",
-          "publisher": "Limapagi",
+          "url": "https://cwibc.co.id/en/california-waymo-freeway-restrictions",
+          "title": "California Restricts Waymo Freeway Operations Over Safety Risks",
+          "publisher": "cwibc.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGfAUhmZnkosyAgTZxKpCX5mVdY0WUbv5fpa3oALYfX_jEh2C-LKFi801n4I8"
+        },
+        {
+          "url": "https://www.uscannenbergmedia.com/2026/12/01/waymo-suspends-its-vehicles-from-operating-on-us-freeways/",
+          "title": "Waymo suspends its vehicles from operating on U.S. freeways",
+          "publisher": "Annenberg Media",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe0KVFMPtFOaRgth8FKGrbhYQ7ourMimCZlBRwNiTpLnBxHZoKlsfod3z2VWI"
         }
       ]
     },
@@ -248,111 +353,6 @@
           "publisher": "Nature",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7VEPstU6GuoDTYL-tpme3xW8YqNoIRFLQg0cHPtEq39GHPIKBOgw-QYxVm10"
-        }
-      ]
-    },
-    {
-      "query": "kj biermann",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T07:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/articles/kim-zolciak-accuses-kroy-biermann-171426383.html",
-        "https://www.dailymail.com/tvshowbiz/article-16320043/Kim-Zolciak-breaks-silence-daughter-Brielle-wedding.html",
-        "https://www.yahoo.com/entertainment/celebrity/articles/kim-zolciak-breaks-silence-daughter-204414296.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGa0cMosurwWPzIQWRQT56xLKFWcCIR8bsV97taW7vbRWf9vEcmLWVikSn4HM",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kim-zolciak-accuses-kroy-biermann-171426383.html",
-          "title": "Kim Zolciak accuses Kroy Biermann of denying court-ordered time with children",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGa0cMosurwWPzIQWRQT56xLKFWcCIR8bsV97taW7vbRWf9vEcmLWVikSn4HM"
-        },
-        {
-          "url": "https://www.dailymail.com/tvshowbiz/article-16320043/Kim-Zolciak-breaks-silence-daughter-Brielle-wedding.html",
-          "title": "Kim Zolciak breaks silence on daughter's wedding amid son's legal woes",
-          "publisher": "Daily Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9UX3ViKZQZr5W1JAL5pvORDHFyDHDCVrkdrPdYK9R0Py7KQIDikIsIPXTqNQ"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kim-zolciak-breaks-silence-daughter-204414296.html",
-          "title": "Kim Zolciak breaks silence on daughter Brielle’s ‘perfect’ wedding — after son KJ Biermann missed event amid incest allegations",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSowUSx0liddXmTZqpxtucUMjRMcMaECZoku7kpoCIhyKdVO9eFgxXyWeBbwpk"
-        }
-      ]
-    },
-    {
-      "query": "fire emblem fortunes weave dlc",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T06:50:00Z",
-      "related_news_urls": [
-        "https://nintendoeverything.com/fire-emblem-fortunes-weave-getting-wave-2-dlc-and-free-update-next-week/",
-        "https://digg.com/gaming/jb42icmp",
-        "https://noisypixel.net/fire-emblem-fortunes-weave-godly-aid-dlc-aurora-smyrnos-jurah-costumes/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRgp1TYC_LKTruYX5y9N9Y8wx6i3z5RHcvuJEkkLvG4Uea_tY0kWC3mr0jI40",
-      "image_credit": "Nintendo Everything",
-      "news": [
-        {
-          "url": "https://nintendoeverything.com/fire-emblem-fortunes-weave-getting-wave-2-dlc-and-free-update-next-week/",
-          "title": "Fire Emblem: Fortune’s Weave getting Wave 2 DLC and free update next week",
-          "publisher": "Nintendo Everything",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRgp1TYC_LKTruYX5y9N9Y8wx6i3z5RHcvuJEkkLvG4Uea_tY0kWC3mr0jI40"
-        },
-        {
-          "url": "https://digg.com/gaming/jb42icmp",
-          "title": "Pokémon’s 30th gets the Famitsu cover treatment, Genki_JPN says",
-          "publisher": "Digg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb2Ts0tUDRNU-x-SQg2ALSB3EVl7_wRHblzXH_h6OVOpX4us8GFRHlcfJran8"
-        },
-        {
-          "url": "https://noisypixel.net/fire-emblem-fortunes-weave-godly-aid-dlc-aurora-smyrnos-jurah-costumes/",
-          "title": "Fire Emblem: Fortune’s Weave Godly Aid DLC Adds Aurora, Smyrnos, Jurah, and New Costumes on December 16",
-          "publisher": "Noisy Pixel",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhrQonSh7tAVojGtHuRM2iRTMzfZoGy2hfmibrzpgR0wkjlLpDqnnup6jH6yw"
-        }
-      ]
-    },
-    {
-      "query": "taylor swift black alaia dress",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T06:20:00Z",
-      "related_news_urls": [
-        "https://people.com/taylor-swift-wears-black-dress-at-toy-story-5-la-event-12348813",
-        "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/",
-        "https://www.imdb.com/news/ni66143442/?ref_=int_nwr_1"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/taylor-swift-wears-black-dress-at-toy-story-5-la-event-12348813",
-          "title": "Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/",
-          "title": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT38BfMvxTXNdgJd3_CgnC6FMlapYnMAeWWFnGD_MgHVLy4AvT7woPDU7JdutM"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66143442/?ref_=int_nwr_1",
-          "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTumSL8QfCBDzt4I5gF0VwVUm28Ns8UufajF6BZswmcAIeksBEj1Sn6yk93pTw"
         }
       ]
     }
