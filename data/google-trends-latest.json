@@ -3,118 +3,48 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T10:31:01.219809Z",
+  "checked_at": "2026-12-07T11:01:27.010416Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "wind advisory",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T10:10:00Z",
-      "related_news_urls": [
-        "https://cnycentral.com/news/local/high-wind-gusts-will-continue-overnight-with-tree-damage-likely-and-some-power-outages",
-        "https://www.syracuse.com/weather/2026/12/winds-gusting-to-50-mph-expected-to-hit-central-ny.html",
-        "https://www.whec.com/top-news/first-alert-weather-tracking-mild-weather-thursday-and-timing-some-rain-for-friday-3/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMhu2qORG6qEU4hz04crOCQXc7s0sD23Sr2a97YPVtqrHjQDj-2c2vZVu00co",
-      "image_credit": "WSTM",
-      "news": [
-        {
-          "url": "https://cnycentral.com/news/local/high-wind-gusts-will-continue-overnight-with-tree-damage-likely-and-some-power-outages",
-          "title": "High wind gusts will continue overnight with tree damage likely and some power outages",
-          "publisher": "WSTM",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMhu2qORG6qEU4hz04crOCQXc7s0sD23Sr2a97YPVtqrHjQDj-2c2vZVu00co"
-        },
-        {
-          "url": "https://www.syracuse.com/weather/2026/12/winds-gusting-to-50-mph-expected-to-hit-central-ny.html",
-          "title": "Winds gusting to 50 mph expected to hit Central NY",
-          "publisher": "Syracuse.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcBeDASe0t_MkJlgSHg0KPn81X-x_Zg1CLadB-sd1zJcJJ2SpBj9iRv85gG_M"
-        },
-        {
-          "url": "https://www.whec.com/top-news/first-alert-weather-tracking-mild-weather-thursday-and-timing-some-rain-for-friday-3/",
-          "title": "First Alert Weather: Yellow Alert up for the rest of Sunday night and Monday as gusty winds continue",
-          "publisher": "WHEC.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZtA4Hnm5a_a7EY2b8LS4B-PDeiasNLhWr783CWEflR01Dp_2chD7g50_ywmU"
-        }
-      ]
-    },
-    {
-      "query": "school closings",
+      "query": "what is the latest news on the us naval blockade of iran?",
       "approx_searches": "100+",
-      "published_at": "2026-12-07T10:10:00Z",
+      "published_at": "2026-12-07T10:40:00Z",
       "related_news_urls": [
-        "https://www.beaconjournal.com/story/news/education/2026/12/04/akron-school-district-considers-closing-east-clc-portage-path-mason-windemere-mcebright-schools/93057703007/",
-        "https://signalakron.org/akron-public-schools-proposes-closing-six-schools-2027-2028/",
-        "https://www.yahoo.com/news/us/articles/akron-families-push-back-against-062147420.html"
+        "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50",
+        "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+        "https://www.arabnews.com/middle-east/commercial-tanker-in-gulf-of-oman-disabled-by-us-military-3015481"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRisALRZCd1bmpONlbxCHGZ-Du8VPESeAC-zCbuo5soIPRhlVciVfdtfAdfMdI",
-      "image_credit": "Akron Beacon Journal",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyJxu5T4iQf0MC8bR4bcrdfEwgk5tZtcima2So3UMG28Kqw9oszcYV0ddLenk",
+      "image_credit": "AP News",
       "news": [
         {
-          "url": "https://www.beaconjournal.com/story/news/education/2026/12/04/akron-school-district-considers-closing-east-clc-portage-path-mason-windemere-mcebright-schools/93057703007/",
-          "title": "Akron Public Schools may eliminate 5 schools, seeks feedback",
-          "publisher": "Akron Beacon Journal",
+          "url": "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50",
+          "title": "US military hits tanker trying to evade its blockade of Iranian ports, and other Mideast news",
+          "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRisALRZCd1bmpONlbxCHGZ-Du8VPESeAC-zCbuo5soIPRhlVciVfdtfAdfMdI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyJxu5T4iQf0MC8bR4bcrdfEwgk5tZtcima2So3UMG28Kqw9oszcYV0ddLenk"
         },
         {
-          "url": "https://signalakron.org/akron-public-schools-proposes-closing-six-schools-2027-2028/",
-          "title": "Akron Public Schools proposes closing six schools, warns more cuts may follow",
-          "publisher": "Signal Akron",
+          "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+          "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+          "publisher": "CNBC",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpzKpl1Zw-kfB4de__GEMR9K9P6NddAHevRGoQLxUn8k1Enm4G3Txspyj5DG8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaVeRU_tzHZx5Yq6blBwTjI8WyAwOJttIdneMQ9zQfXEzqnAc49zqVnW6N7qU"
         },
         {
-          "url": "https://www.yahoo.com/news/us/articles/akron-families-push-back-against-062147420.html",
-          "title": "Akron families push back against proposed school consolidations amid major budget deficit",
-          "publisher": "Yahoo",
+          "url": "https://www.arabnews.com/middle-east/commercial-tanker-in-gulf-of-oman-disabled-by-us-military-3015481",
+          "title": "Commercial tanker in Gulf of Oman disabled by US military",
+          "publisher": "Arab News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTNhrEe4qs4lGw-d8J3TIfYe5p1T7wB6-oaAEttkpnl4Tt4Ba63H2nGxlxLnw"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6jFZ9pKTWm1Y-1jf4Nltzo51U0COYHPRNQDuiO8zoT6RCVV0M_NnGRziQqXI"
         }
       ]
     },
     {
-      "query": "agape gospel band",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T10:10:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cme87jz06jyeo",
-        "https://nation.africa/kenya/news/africa/eight-killed-in-head-on-collision-in-kilimanjaro-11241752",
-        "https://www.pulse.co.ke/story/agape-gospel-band-jp-dies-tanzania-accident-2026120703330282896"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhxtucLUNtu10GOjy2OPE9G4sSMEKcLq83_1WSJkaRPwiiyCAbuzr0OtYeyl0",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cme87jz06jyeo",
-          "title": "Tanzania road crash: Nine Agape gospel band members die in car accident",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhxtucLUNtu10GOjy2OPE9G4sSMEKcLq83_1WSJkaRPwiiyCAbuzr0OtYeyl0"
-        },
-        {
-          "url": "https://nation.africa/kenya/news/africa/eight-killed-in-head-on-collision-in-kilimanjaro-11241752",
-          "title": "Eight killed in head-on collision in Kilimanjaro",
-          "publisher": "Daily Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ10gglvzc8RxaLM4HZNqZKznF6yJgHPm1jXvBPgpU4plnPcfjIXwftwKToe4Q"
-        },
-        {
-          "url": "https://www.pulse.co.ke/story/agape-gospel-band-jp-dies-tanzania-accident-2026120703330282896",
-          "title": "Agape Gospel Band Founder JP Married in August, Graduated Days Before Tanzania Road Accident that Killed 8",
-          "publisher": "Pulse Kenya",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTO9MLQmyW0x0vfEtJSs6Go1ZQfw-apFBCZn8WH-7ythgHTEkA2jCOiOHa5O8A"
-        }
-      ]
-    },
-    {
-      "query": "fawn weaver arrested",
+      "query": "uncle nearest",
       "approx_searches": "1000+",
-      "published_at": "2026-12-07T10:00:00Z",
+      "published_at": "2026-12-07T10:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html",
         "https://mcobserver.news/news/irving-police-confirm-fawn-weaver-being-held-at-fbis-request/",
@@ -147,196 +77,282 @@
       ]
     },
     {
-      "query": "john malkovich",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T10:00:00Z",
-      "related_news_urls": [
-        "https://variety.com/2026/film/features/glenn-close-john-malkovich-hunger-games-vile-characters-1236965255/",
-        "https://sg.news.yahoo.com/glenn-close-says-she-peed-203907545.html",
-        "https://www.the-independent.com/arts-entertainment/films/news/glenn-close-john-malkovich-actors-b3097659.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRybmu1-Pqc8Xuxy2xpfOgfRY6PjPqfxif2hSNZmG3XwogjFeOJdsoWS9cghqg",
-      "image_credit": "Variety",
-      "news": [
-        {
-          "url": "https://variety.com/2026/film/features/glenn-close-john-malkovich-hunger-games-vile-characters-1236965255/",
-          "title": "‘I Love Being Vile’: Glenn Close and John Malkovich Reunite to Discuss Shocking ‘Dangerous Liaisons’ Set Stories, ‘The Hunger Games’ and More",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRybmu1-Pqc8Xuxy2xpfOgfRY6PjPqfxif2hSNZmG3XwogjFeOJdsoWS9cghqg"
-        },
-        {
-          "url": "https://sg.news.yahoo.com/glenn-close-says-she-peed-203907545.html",
-          "title": "Glenn Close Says She ‘Peed All Over’ Herself While Filming “Dangerous Liaisons ”Weeks After Giving Birth",
-          "publisher": "Yahoo News Singapore",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdDDkHxKAzvG0Uc4VqLpmSw4VrrkYUAacIyBxXCcYDdLUTBxB56EBMeZX4dC4"
-        },
-        {
-          "url": "https://www.the-independent.com/arts-entertainment/films/news/glenn-close-john-malkovich-actors-b3097659.html",
-          "title": "Glenn Close recalls accident she hid from John Malkovich on 1988 film set",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIv-CYr42Ci5QCj5OXIlFR4WwuMTzBYwTp6wMPlJlmdUkBWClUW1kI-Xwe5Jo"
-        }
-      ]
-    },
-    {
-      "query": "gale warning",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T09:50:00Z",
-      "related_news_urls": [
-        "https://www.coasttv.com/weather/strong-winds-follow-monday-morning-across-delmarva/article_09082838-f825-4e13-afe6-4cf13570a604.html",
-        "https://www.wfxg.com/news/timing-of-the-showers-sunday-night-monday-morning/video_9de092d7-addb-528a-aafd-3c56a6d24424.html",
-        "https://www.coasttv.com/morning-fog-gives-way-to-mild-friday-and-overnight-rain/article_e27db656-dc85-4245-966d-5cff4bcc17be.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdn96pOC9bRSXHhaoZ0o1ubkLfk4c9YXVB8FbU40q78OpQDkkfGlWDor-3XxM",
-      "image_credit": "CoastTV",
-      "news": [
-        {
-          "url": "https://www.coasttv.com/weather/strong-winds-follow-monday-morning-across-delmarva/article_09082838-f825-4e13-afe6-4cf13570a604.html",
-          "title": "Strong winds follow Monday morning across Delmarva",
-          "publisher": "CoastTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdn96pOC9bRSXHhaoZ0o1ubkLfk4c9YXVB8FbU40q78OpQDkkfGlWDor-3XxM"
-        },
-        {
-          "url": "https://www.wfxg.com/news/timing-of-the-showers-sunday-night-monday-morning/video_9de092d7-addb-528a-aafd-3c56a6d24424.html",
-          "title": "Timing of the showers Sunday night-Monday morning",
-          "publisher": "WFXG",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx_FI3MU_o_REOooljBZYo797L55i0PIFuhae3E2CyGPY4c4b5tuCqC-VXqD0"
-        },
-        {
-          "url": "https://www.coasttv.com/morning-fog-gives-way-to-mild-friday-and-overnight-rain/article_e27db656-dc85-4245-966d-5cff4bcc17be.html",
-          "title": "Morning Fog Gives Way to Mild Friday and Overnight Rain",
-          "publisher": "CoastTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwJ_YY00V8qE7pta6Zw2EkBOhju0EfMAvrBKuiESnL3r4J5GE4NemESwYqRp0"
-        }
-      ]
-    },
-    {
-      "query": "tiempo de hoy",
+      "query": "wral",
       "approx_searches": "100+",
-      "published_at": "2026-12-07T09:40:00Z",
+      "published_at": "2026-12-07T10:40:00Z",
       "related_news_urls": [
-        "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-7-de-diciembre-nid07122026/",
-        "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-la-semana-del-7-de-diciembre-al-nid06122026/",
-        "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-rockford-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-7-de-diciembre-nid07122026/"
+        "https://www.wral.com/news/investigates/hazardous-home-sampson-county-reported-abuse-december-2026/",
+        "https://finance.yahoo.com/small-business/articles/migoo-helps-small-marketing-teams-082000517.html",
+        "https://startupfortune.com/lowest-cost-ai-video-generator-what-a-finished-video-really-costs-and-where-goviral-comes-in/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA",
-      "image_credit": "La Nación",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQutGWQoF4Thygo-SKiFOga8q21b2nGS5N41IBLINICil_VOvm8FzvyQvgovjQ",
+      "image_credit": "WRAL",
       "news": [
         {
-          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-7-de-diciembre-nid07122026/",
-          "title": "Clima en Syracuse, New York hoy: cuál es el pronóstico del tiempo para hoy 7 de diciembre",
-          "publisher": "La Nación",
+          "url": "https://www.wral.com/news/investigates/hazardous-home-sampson-county-reported-abuse-december-2026/",
+          "title": "A hazardous household: Why a P.I. wants accountability for reported abuse at Sampson County home",
+          "publisher": "WRAL",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQutGWQoF4Thygo-SKiFOga8q21b2nGS5N41IBLINICil_VOvm8FzvyQvgovjQ"
         },
         {
-          "url": "https://www.lanacion.com.ar/estados-unidos/nueva-york/clima-en-syracuse-new-york-hoy-cual-es-el-pronostico-del-tiempo-para-la-semana-del-7-de-diciembre-al-nid06122026/",
-          "title": "Clima en Syracuse, New York hoy: cuál es el pronóstico del tiempo para la semana del 7 de diciembre al 7 de diciembre",
-          "publisher": "La Nación",
+          "url": "https://finance.yahoo.com/small-business/articles/migoo-helps-small-marketing-teams-082000517.html",
+          "title": "Migoo Helps Small Marketing Teams Create AI Video Ads Without a Dedicated Video Editor",
+          "publisher": "Yahoo Finance",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_9Hz0wKXaY2_IVgG3TCgNryQj93q_4qi63VwtHP0-_-Z6xq0svsLTTKS8XA"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNghLTeUko9glRv92ePPqCZU0fX0tb5VD3kkJJh221oiSrY_Yxyw6_xcVG-ZU"
         },
         {
-          "url": "https://www.lanacion.com.ar/estados-unidos/illinois/clima-en-rockford-illinois-hoy-cual-es-el-pronostico-del-tiempo-para-hoy-7-de-diciembre-nid07122026/",
-          "title": "Clima en Rockford, Illinois hoy: cuál es el pronóstico del tiempo para hoy 7 de diciembre",
-          "publisher": "La Nación",
+          "url": "https://startupfortune.com/lowest-cost-ai-video-generator-what-a-finished-video-really-costs-and-where-goviral-comes-in/",
+          "title": "Lowest Cost AI Video Generator? What a Finished Video Really Costs, and Where GoViral Comes In",
+          "publisher": "Startup Fortune",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSz2ZngnaZvfxCB4GWM90WGbSd6euxktWkfzRhpbnXiO9AeOdtIwCRMMSB8Vic"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmo4ZCQJ50P656yp6XEPJILA1JJaNBl9vwhJrg19btyU5bM2u0A1c1vVRw5FE"
         }
       ]
     },
     {
-      "query": "india",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T09:40:00Z",
+      "query": "college basketball rankings",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T10:30:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/news/articles/c54gn3mwgx8no",
-        "https://www.dqindia.com/semiconductors/last-mile-of-the-chip-why-osat-could-be-indias-fastest-route-into-semiconductors-12865270",
-        "https://www.communicationstoday.co.in/tata-electronics-in-talks-to-raise-2b-for-expansion/"
+        "https://www.cbssports.com/college-basketball/news/ncaa-rankings-prediction-ap-top-25-today-texas-illinois-duke-louisville/",
+        "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4",
+        "https://www.usatoday.com/story/sports/ncaab/2026/12/07/college-basketball-rankings-prediction-top-25-poll-projection/93117571007/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpSo22zTZyvnHJFa-uDDjF6LXDZ-zmislPp659UOJqJa4f4ULWaFwh-DrdFPM",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVvxrIZqqa3WMQQaZd6tMMpxy_EfiHecS6YHATl1Svk_03O1_zQG0uVjkXpjA",
+      "image_credit": "CBS Sports",
       "news": [
         {
-          "url": "https://www.bbc.com/news/articles/c54gn3mwgx8no",
-          "title": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead",
+          "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-prediction-ap-top-25-today-texas-illinois-duke-louisville/",
+          "title": "Tomorrow's Top 25 Today: Texas, Illinois, Duke move up; Tennessee plummets in rankings prediction",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVvxrIZqqa3WMQQaZd6tMMpxy_EfiHecS6YHATl1Svk_03O1_zQG0uVjkXpjA"
+        },
+        {
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4",
+          "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 4",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw9Ho46JYX1-YfyodnnLIy3px9va4wA3XbPnaQxAaj4x7nCU3I7SWen7ivvuo"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/ncaab/2026/12/07/college-basketball-rankings-prediction-top-25-poll-projection/93117571007/",
+          "title": "College basketball rankings predictions: Duke surges; UConn, Louisville plunge",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJCi374AcmeifCCPNgBPM9uynATxMTLdBKMvTjugbP00shKWSCRKdZGR40Ke8"
+        }
+      ]
+    },
+    {
+      "query": "weather philadelphia",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T10:30:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/philadelphia/news/weather-in-philadelphia-rain-dec-6-2026/",
+        "https://patch.com/pennsylvania/across-pa/big-weather-shift-2-weekend-storms-target-philly-region",
+        "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDRwHDkMZBaXk3zVjgaAjQjaNuC69UCPS48ZaR5wrldjE1F6Amx39KBltN05A",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/philadelphia/news/weather-in-philadelphia-rain-dec-6-2026/",
+          "title": "Heavy rain in Philadelphia region Sunday night into Monday, wind advisory issued. Here's the weather forecast.",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDRwHDkMZBaXk3zVjgaAjQjaNuC69UCPS48ZaR5wrldjE1F6Amx39KBltN05A"
+        },
+        {
+          "url": "https://patch.com/pennsylvania/across-pa/big-weather-shift-2-weekend-storms-target-philly-region",
+          "title": "Big Weather Shift As 2 Weekend Storms Target Philly Region",
+          "publisher": "Patch",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc0xaRV3NvrmNooQf0jOvOg8rQ9IcdVngBbFrL-HJzQ4uKiHsberc8PROkHiI"
+        },
+        {
+          "url": "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html",
+          "title": "Philly may see record-high temperatures in the coming days",
+          "publisher": "Inquirer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN44_M1zfhpCGaxhBNNifl-LY1wDqcz18f3Pc4fG_p1h3239j0uHanKBrhjPI"
+        }
+      ]
+    },
+    {
+      "query": "golf",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T10:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/golf/story/_/id/50706758/tiger-woods-finishes-last-return-hero-world-challenge",
+        "https://www.bbc.com/sport/golf/videos/cmvg2ld05l7wo",
+        "https://sports.yahoo.com/golf/article/tiger-woods-return-to-golf-remains-very-much-a-work-in-progress-i-still-have-a-fastball-222552499.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjRX-TEe-r-gTuu9KHX4cjgnttIk60byk6ReF9Hr7XRme5dMQ0d7ieD29B1LU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/golf/story/_/id/50706758/tiger-woods-finishes-last-return-hero-world-challenge",
+          "title": "Tiger Woods closes with 75, finishes in last at Hero but still optimistic",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjRX-TEe-r-gTuu9KHX4cjgnttIk60byk6ReF9Hr7XRme5dMQ0d7ieD29B1LU"
+        },
+        {
+          "url": "https://www.bbc.com/sport/golf/videos/cmvg2ld05l7wo",
+          "title": "'It's still there' - Tiger Woods after finishing last on comeback",
           "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpSo22zTZyvnHJFa-uDDjF6LXDZ-zmislPp659UOJqJa4f4ULWaFwh-DrdFPM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1NJalvv6ESTWe_TDA9u5VeRZpmnISIW2eg3rSpqJpYRaoeIawvKx041lI6MA"
         },
         {
-          "url": "https://www.dqindia.com/semiconductors/last-mile-of-the-chip-why-osat-could-be-indias-fastest-route-into-semiconductors-12865270",
-          "title": "Last mile of the chip: Why OSAT could be India’s fastest route into semiconductors?",
-          "publisher": "DQ",
+          "url": "https://sports.yahoo.com/golf/article/tiger-woods-return-to-golf-remains-very-much-a-work-in-progress-i-still-have-a-fastball-222552499.html",
+          "title": "Tiger Woods' return to golf remains very much a work in progress: 'I still have a fastball'",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj0drE3e1efiS-Vn85hArzPeJcS6wtIz-OVdTK0LGiqEPDHZ0klMktXycFnWg"
-        },
-        {
-          "url": "https://www.communicationstoday.co.in/tata-electronics-in-talks-to-raise-2b-for-expansion/",
-          "title": "Tata Electronics in talks to raise $2B for expansion",
-          "publisher": "Communications Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsQNliWaqxKdj7YRy7lbPLyOuU_0_DmQ3F6JH8GBaY6TtiSUz-p52RIpUW_iQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3wBh2DrJE8YfHIwMuX4tQtVOe77z0spetQA4ph9uZAnCwqEPJqs1JrGk0Bxw"
         }
       ]
     },
     {
-      "query": "bill skarsgård",
+      "query": "lyndon b johnson",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T10:30:00Z",
+      "related_news_urls": [
+        "https://abc7.com/story/orange-county-begins-removing-john-wayne-signage-federal-officials-reject-airport-name-change/20119482/",
+        "https://www.bbc.com/news/articles/c67423j09vwzo",
+        "https://www.sbsun.com/2026/12/05/renaming-of-san-bernardino-national-forest-santiago-peak-for-john-wayne-is-praised-criticized/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIW51NuFhF7HVtzJEI5wJFXry9-uWOsWKm7mQvrDgJax3BLxsWuY69LwBKWMA",
+      "image_credit": "ABC7 Los Angeles",
+      "news": [
+        {
+          "url": "https://abc7.com/story/orange-county-begins-removing-john-wayne-signage-federal-officials-reject-airport-name-change/20119482/",
+          "title": "Orange County begins removing John Wayne signage as federal officials reject airport name change",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIW51NuFhF7HVtzJEI5wJFXry9-uWOsWKm7mQvrDgJax3BLxsWuY69LwBKWMA"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c67423j09vwzo",
+          "title": "Trump renames California forest for John Wayne days after airport name change",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdqOGe4tdZeEoq7ravZMwlb7u9TXHzWEjqDMx7HuU7Wm4_PRwDfsPeGEtRBc"
+        },
+        {
+          "url": "https://www.sbsun.com/2026/12/05/renaming-of-san-bernardino-national-forest-santiago-peak-for-john-wayne-is-praised-criticized/",
+          "title": "Renaming of San Bernardino National Forest, Santiago Peak for John Wayne is praised, criticized",
+          "publisher": "San Bernardino Sun",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8kFsvYLBKA_ofIuILM1BCccHxUtBHY5Lcdj2z5KGb3BuC9_nPSkv-6WAa_YU"
+        }
+      ]
+    },
+    {
+      "query": "trump-xi summit",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T10:20:00Z",
+      "related_news_urls": [
+        "https://beyondparallel.csis.org/why-kim-jong-un-could-come-running-back-to-trump/",
+        "https://toda.org/global-outlooks/a-bombshell-idea/",
+        "https://www.koreaherald.com/article/10960462"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqi1rp7i0Aa8AsPa6D3f5exxc9gPmfjFwUd8BEvqCYiRexgzwtXWFzs3OBI2Q",
+      "image_credit": "Beyond Parallel",
+      "news": [
+        {
+          "url": "https://beyondparallel.csis.org/why-kim-jong-un-could-come-running-back-to-trump/",
+          "title": "Why Kim Jong Un could come running back to Trump",
+          "publisher": "Beyond Parallel",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqi1rp7i0Aa8AsPa6D3f5exxc9gPmfjFwUd8BEvqCYiRexgzwtXWFzs3OBI2Q"
+        },
+        {
+          "url": "https://toda.org/global-outlooks/a-bombshell-idea/",
+          "title": "A Bombshell Idea",
+          "publisher": "Toda Peace Institute",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF2xptdjQFSGlueCpLqU_a3EGAEBHQ26V0M2vmaSR7mKzaxtLVDSTlRwxnx2U"
+        },
+        {
+          "url": "https://www.koreaherald.com/article/10960462",
+          "title": "Trump again hints at possibility of meeting N. Korean leader",
+          "publisher": "The Korea Herald",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTy2BMydrzIC2qHhvW3wKlXu5wMRHxV2kAgPVDl3eQLIisINdhl0808ERlEy5M"
+        }
+      ]
+    },
+    {
+      "query": "bloomberg",
       "approx_searches": "100+",
-      "published_at": "2026-12-07T09:40:00Z",
+      "published_at": "2026-12-07T10:20:00Z",
       "related_news_urls": [
-        "https://faroutmagazine.co.uk/in-2016-bill-skarsgard-couldnt-sleep-after-hateful-comments/"
+        "https://www.tikr.com/blog/microsoft-trades-at-18x-and-apple-at-33x-bloomberg-intelligence-says-the-delta-is-just-too-wide",
+        "https://www.limapagi.id/en/microsoft-apple-valuation-gap",
+        "https://peradaban.id/en/microsoft-apple-valuation-gap"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5s4bGT9JzuF13lCntDtst4aRNK81WJgTM9qMmv1NmQUFHKcvVgQ1x37IMOjw",
-      "image_credit": "Far Out Magazine",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQ_U8WYBrpZNHwRHzmu2RJrPVwXhioFhDbBC_E9ST_XnK7snR5N6jKGu3pMI",
+      "image_credit": "TIKR.com",
       "news": [
         {
-          "url": "https://faroutmagazine.co.uk/in-2016-bill-skarsgard-couldnt-sleep-after-hateful-comments/",
-          "title": "In 2016, Bill Skarsgård couldn’t sleep after being subjected to “hateful” comments. He was set up to fail",
-          "publisher": "Far Out Magazine",
+          "url": "https://www.tikr.com/blog/microsoft-trades-at-18x-and-apple-at-33x-bloomberg-intelligence-says-the-delta-is-just-too-wide",
+          "title": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
+          "publisher": "TIKR.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5s4bGT9JzuF13lCntDtst4aRNK81WJgTM9qMmv1NmQUFHKcvVgQ1x37IMOjw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQ_U8WYBrpZNHwRHzmu2RJrPVwXhioFhDbBC_E9ST_XnK7snR5N6jKGu3pMI"
+        },
+        {
+          "url": "https://www.limapagi.id/en/microsoft-apple-valuation-gap",
+          "title": "Microsoft Shares Trade Below Apple Despite Faster Growth",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4BCo2h7V8R3EO8Nx0wN3pEbe3EaHw-Y5E3HuGihfEDaG9oz6Cx1POC1N84C8"
+        },
+        {
+          "url": "https://peradaban.id/en/microsoft-apple-valuation-gap",
+          "title": "Microsoft Shares Trade at a Discount to Apple Despite Faster Growth",
+          "publisher": "Peradaban.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkZlQ5ZVlVb7p3gyCmgZxMDiO9lMsubZ5xHRXUI_1CcOKx_ZeDN-MhSqyPNMU"
         }
       ]
     },
     {
-      "query": "ruby franke",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T09:40:00Z",
+      "query": "manchester city f.c.",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T10:20:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/ruby-franke-hildebrandt-parole-utah-child-abuse-70942f9fc6747d5ec57982cc8b51fca7",
-        "https://kutv.com/news/local/ruby-franke-jodi-hildebrandt-to-appear-before-parole-board-three-years-after-guilty-pleas",
-        "https://www.newsweek.com/how-ruby-frankes-children-feel-about-moms-upcoming-parole-hearing-12776815"
+        "https://www.mancity.com/news/club/manchester-city-statement-63932161",
+        "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league",
+        "https://www.nytimes.com/athletic/7842441/2026/12/07/manchester-city-innocent-premier-league-charges/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqGn3YpDje7c0wv9C2BKPd6LOXuISRjZ5PcvfXThXMbEffmJKo8V3-59dSjKE",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNu3GC80sJ2LTaqCvGpnxCq2PBTNuwv_lnvZz28F81xF-sgpIUJq_4pEy8iVk",
+      "image_credit": "Manchester City FC",
       "news": [
         {
-          "url": "https://apnews.com/article/ruby-franke-hildebrandt-parole-utah-child-abuse-70942f9fc6747d5ec57982cc8b51fca7",
-          "title": "Utah board to consider parole for YouTuber Ruby Franke after child abuse conviction",
-          "publisher": "AP News",
+          "url": "https://www.mancity.com/news/club/manchester-city-statement-63932161",
+          "title": "Club Statement",
+          "publisher": "Manchester City FC",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqGn3YpDje7c0wv9C2BKPd6LOXuISRjZ5PcvfXThXMbEffmJKo8V3-59dSjKE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNu3GC80sJ2LTaqCvGpnxCq2PBTNuwv_lnvZz28F81xF-sgpIUJq_4pEy8iVk"
         },
         {
-          "url": "https://kutv.com/news/local/ruby-franke-jodi-hildebrandt-to-appear-before-parole-board-three-years-after-guilty-pleas",
-          "title": "Ruby Franke, Jodi Hildebrandt to appear before parole board three years after guilty pleas",
-          "publisher": "KUTV",
+          "url": "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league",
+          "title": "Roberto Mancini: 'Not my problem, it's Man City's problem' after 958-page report",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_81w5TaTQFKWyqVKzObSKjQib7cujBR6bEJxgzPVrewSE5o4vF3yDQ7bdJMU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz9w8rh5QRKQwOQFI_V8UwUaw0LS8qwxP4kMvr6QGncpY6jt93FShcAWVA_4g"
         },
         {
-          "url": "https://www.newsweek.com/how-ruby-frankes-children-feel-about-moms-upcoming-parole-hearing-12776815",
-          "title": "How Ruby Franke’s Children Feel About Mom’s Upcoming Parole Hearing",
-          "publisher": "Newsweek",
+          "url": "https://www.nytimes.com/athletic/7842441/2026/12/07/manchester-city-innocent-premier-league-charges/",
+          "title": "Man City insist they will win their Premier League charges appeal. What do they do if they lose?",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuNX3_XOqHUXwVTLKGZ8YubpISun8HwMpcIjAts8fBm3v9-7q05sigRFgICFM"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6esnM7lcxiE8PwMaWvAbrRIfHslXx1fSg4O8QHBavx0NlZI8CkhQhtOLb6Ek"
         }
       ]
     }
