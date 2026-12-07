@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-07T13:05:17.228252Z",
+  "checked_at": "2026-12-07T13:33:09.843357Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -52,6 +52,18 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "aP4XFvfiUT4",
+      "title": "Spider-Man: Beyond the Spider-Verse",
+      "video_id": "aP4XFvfiUT4",
+      "video_title": "Spider-Man: Beyond the Spider-Verse Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-07T13:05:34Z",
+      "source_url": "https://www.youtube.com/watch?v=aP4XFvfiUT4",
+      "poster": "https://i.ytimg.com/vi/aP4XFvfiUT4/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "Zbsk9cROa4o",
