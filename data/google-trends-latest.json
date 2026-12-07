@@ -3,16 +3,86 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T06:48:40.747662Z",
+  "checked_at": "2026-12-07T07:03:29.592373Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "new cyberpunk game 2027 launch",
+      "query": "fire emblem fortunes weave dlc",
       "approx_searches": "200+",
+      "published_at": "2026-12-07T06:50:00Z",
+      "related_news_urls": [
+        "https://nintendoeverything.com/fire-emblem-fortunes-weave-getting-wave-2-dlc-and-free-update-next-week/",
+        "https://digg.com/gaming/jb42icmp",
+        "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRgp1TYC_LKTruYX5y9N9Y8wx6i3z5RHcvuJEkkLvG4Uea_tY0kWC3mr0jI40",
+      "image_credit": "Nintendo Everything",
+      "news": [
+        {
+          "url": "https://nintendoeverything.com/fire-emblem-fortunes-weave-getting-wave-2-dlc-and-free-update-next-week/",
+          "title": "Fire Emblem: Fortune’s Weave getting Wave 2 DLC and free update next week",
+          "publisher": "Nintendo Everything",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRgp1TYC_LKTruYX5y9N9Y8wx6i3z5RHcvuJEkkLvG4Uea_tY0kWC3mr0jI40"
+        },
+        {
+          "url": "https://digg.com/gaming/jb42icmp",
+          "title": "Pokémon’s 30th gets the Famitsu cover treatment, Genki_JPN says",
+          "publisher": "Digg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb2Ts0tUDRNU-x-SQg2ALSB3EVl7_wRHblzXH_h6OVOpX4us8GFRHlcfJran8"
+        },
+        {
+          "url": "https://www.gematsu.com/2026/12/fire-emblem-fortunes-weave-dlc-expansion-pass-wave-2-godly-aid-launches-december-16",
+          "title": "Fire Emblem: Fortune’s Weave DLC ‘Expansion Pass Wave 2: Godly Aid’ launches December 16",
+          "publisher": "Gematsu",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJSyxwu5gy-cPkgyV5A1tXMXGbH8mjzE30VoS0zIUiXuo43sOUVXUZR42mA14"
+        }
+      ]
+    },
+    {
+      "query": "taylor swift black alaia dress",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T06:20:00Z",
+      "related_news_urls": [
+        "https://people.com/taylor-swift-wears-black-dress-at-toy-story-5-la-event-12348813",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-alaia-high-low-055940428.html",
+        "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/taylor-swift-wears-black-dress-at-toy-story-5-la-event-12348813",
+          "title": "Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-alaia-high-low-055940428.html",
+          "title": "Taylor Swift’s Alaia High-Low Micro Minidress Goes Heavy on Ruffles at Q&A",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAu-qe-IlyDW4P7iRHMzhtucvhHTupCyOJYWhilGzQrCj6-cdbZNiJSIjG4Yc"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/",
+          "title": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT38BfMvxTXNdgJd3_CgnC6FMlapYnMAeWWFnGD_MgHVLy4AvT7woPDU7JdutM"
+        }
+      ]
+    },
+    {
+      "query": "new cyberpunk game 2027 launch",
+      "approx_searches": "500+",
       "published_at": "2026-12-07T06:10:00Z",
       "related_news_urls": [
         "https://collider.com/cyberpunk-2077-tabletop-board-game-release-window-2027/",
-        "https://peradaban.id/en/cyberpunk-final-fantasy-2027-releases",
+        "https://suaragarut.id/en/cyberpunk-final-fantasy-2027-releases",
         "https://www.nacionale.com/en/articles/is-new-cyberpunk-game-coming-2027-board-game-not-cyberpunk-2-release-date"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQB-0Io5jxbuCBdZ4F9oc6wX-7LJK9ftVjkqzSeDKp4MqsO9Y6_lFJy1M6UxoA",
@@ -26,11 +96,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQB-0Io5jxbuCBdZ4F9oc6wX-7LJK9ftVjkqzSeDKp4MqsO9Y6_lFJy1M6UxoA"
         },
         {
-          "url": "https://peradaban.id/en/cyberpunk-final-fantasy-2027-releases",
-          "title": "Cyberpunk and Final Fantasy Announce Major 2027 Releases",
-          "publisher": "Peradaban.id",
+          "url": "https://suaragarut.id/en/cyberpunk-final-fantasy-2027-releases",
+          "title": "Cyberpunk and Final Fantasy Set Major Releases for 2027",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKHr_q4t5aAGnxdAYlVTrbRSNK_pFrXg05tShNcZYomG5IupcTcdlhiAT68NY"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGxOxj0YB53lv9doiXVROLOV9ZEmajV5p12JTFhTIDuhkoL5WnI4a5otk4sow"
         },
         {
           "url": "https://www.nacionale.com/en/articles/is-new-cyberpunk-game-coming-2027-board-game-not-cyberpunk-2-release-date",
@@ -78,7 +148,7 @@
     },
     {
       "query": "nvidia stocks",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-07T05:50:00Z",
       "related_news_urls": [
         "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
@@ -147,43 +217,8 @@
       ]
     },
     {
-      "query": "taylor swift toy story 5 black dress",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T05:20:00Z",
-      "related_news_urls": [
-        "https://people.com/taylor-swift-wears-black-dress-at-toy-story-5-la-event-12348813",
-        "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/",
-        "https://www.imdb.com/fr/news/ni66143442/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/taylor-swift-wears-black-dress-at-toy-story-5-la-event-12348813",
-          "title": "Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR25UtAJg0_n568iB7XVg1QUpwj8XM_tcKffQGqg5MTQ-xVu6TFXHnXWDVdtCg"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/music/2026/12/06/taylor-swift-black-dress-toy-story-5-qa-los-angeles-photos/93110531007/",
-          "title": "Taylor Swift stuns in sleek black dress at 'Toy Story 5' Q&A – See photos",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT38BfMvxTXNdgJd3_CgnC6FMlapYnMAeWWFnGD_MgHVLy4AvT7woPDU7JdutM"
-        },
-        {
-          "url": "https://www.imdb.com/fr/news/ni66143442/",
-          "title": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTumSL8QfCBDzt4I5gF0VwVUm28Ns8UufajF6BZswmcAIeksBEj1Sn6yk93pTw"
-        }
-      ]
-    },
-    {
       "query": "ion",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T05:20:00Z",
       "related_news_urls": [
         "https://bioengineer.org/crosslinking-ions-and-simulated-saliva-shape-in-vitro-alendronate-film-release/",
@@ -318,41 +353,6 @@
           "publisher": "MovieWeb",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo6ysV6DyAr3nU0pOb6YG-EDrhF84FSqoMbNLK58NE9GC_ChVmVUPgTvIWfoQ"
-        }
-      ]
-    },
-    {
-      "query": "cai",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T05:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
-        "https://abc7ny.com/post/mamdani-says-visas-approved-son-chef-killed-brooklyn-families-building-collapse/20126809/",
-        "https://www.nbcnewyork.com/brooklyn/subway-rider-dies-brooklyn-subway-attack/6579776/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL5Qzr_XL3OrEAnY5TFJRbiyV81odS3IHa9BFrRQhf6U4uJeJZksbW8HxsMIs",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
-          "title": "Man Dies After Brooklyn Subway Attack: What We Know",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL5Qzr_XL3OrEAnY5TFJRbiyV81odS3IHa9BFrRQhf6U4uJeJZksbW8HxsMIs"
-        },
-        {
-          "url": "https://abc7ny.com/post/mamdani-says-visas-approved-son-chef-killed-brooklyn-families-building-collapse/20126809/",
-          "title": "Mamdani says visas approved for son of chef killed in Brooklyn, families of building collapse",
-          "publisher": "ABC7 New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSC4odmSBt3uERPcMheRV0-x7_QIbkV0Z3m_RgngZWvXSFeOLudZlJGWVvjgVM"
-        },
-        {
-          "url": "https://www.nbcnewyork.com/brooklyn/subway-rider-dies-brooklyn-subway-attack/6579776/",
-          "title": "Subway rider dies week after brutal Brooklyn subway attack allegedly by 3 youths: Sources",
-          "publisher": "NBC New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSye3GvhHD_HVTMI3p44qtAEMqjmJ7CU0n1k2wknZ2CpIZ8wbwGhmfNYcDKmt8"
         }
       ]
     }
