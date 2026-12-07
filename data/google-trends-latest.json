@@ -3,270 +3,86 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T13:31:05.179735Z",
+  "checked_at": "2026-12-07T14:01:18.686005Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "mindy kaling",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T13:10:00Z",
-      "related_news_urls": [
-        "https://www.vogue.com/slideshow/ralph-lauren-holiday-market-experience-los-angeles-2026",
-        "https://variety.com/gallery/kacey-musgraves-ralph-lauren-holiday-pop-up-celeb-photos/",
-        "https://esquire.com.au/ralph-lauren-christmas-2/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSp4eEBYWvGk13e8RqrXHyQIgLvtxusoLJcYCa02oHhanp4d6mxHpjlvRLVFVA",
-      "image_credit": "Vogue",
-      "news": [
-        {
-          "url": "https://www.vogue.com/slideshow/ralph-lauren-holiday-market-experience-los-angeles-2026",
-          "title": "Ralph Lauren and Kacey Musgraves Ring In the Holiday Season on the West Coast",
-          "publisher": "Vogue",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSp4eEBYWvGk13e8RqrXHyQIgLvtxusoLJcYCa02oHhanp4d6mxHpjlvRLVFVA"
-        },
-        {
-          "url": "https://variety.com/gallery/kacey-musgraves-ralph-lauren-holiday-pop-up-celeb-photos/",
-          "title": "Kacey Musgraves On Stage and More Celeb Photos From the Ralph Lauren Holiday Pop-Up Opening",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuNYv8hH4i0GZRu8Ub0p0wVNDK-l1HHrY9qgTKhrtDP_v35fqosVfcAKOrik0"
-        },
-        {
-          "url": "https://esquire.com.au/ralph-lauren-christmas-2/",
-          "title": "The ultimate Christmas gift guide, Ralph Lauren style",
-          "publisher": "Esquire Australia",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkiU0YFBOVl5BvU1L52xOD_ruj-SqJi315Eqxe6Jy8mMXlk--4JZIklfxcFEQ"
-        }
-      ]
-    },
-    {
-      "query": "inheritance",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T13:10:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
-        "https://www.legal500.com/intelligence/united-kingdom/tax/a-premature-sigh-of-relief",
-        "https://www.actuarialpost.co.uk/article/10-pension-changes-coming-by-2030-28515.htm"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvwtBYSifxIAQEi1_2QlriIgLh_t6K6vo7KzSdXskSUjRCTZ2AQEy6C2GXRy0",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/money/2026/dec/05/inheritance-tax-changes-fuel-boom-in-family-holidays-and-pensions-for-grandchildren",
-          "title": "UK inheritance tax changes fuel boom in family holidays and pensions for grandchildren",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvwtBYSifxIAQEi1_2QlriIgLh_t6K6vo7KzSdXskSUjRCTZ2AQEy6C2GXRy0"
-        },
-        {
-          "url": "https://www.legal500.com/intelligence/united-kingdom/tax/a-premature-sigh-of-relief",
-          "title": "A Premature Sigh Of Relief…",
-          "publisher": "Legal 500",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRT-kVxNSh910YtsHait7VAJYPt2e1XJukQowZIsAkZfI4LXbjwCIzFagLo-MM"
-        },
-        {
-          "url": "https://www.actuarialpost.co.uk/article/10-pension-changes-coming-by-2030-28515.htm",
-          "title": "10 pension changes coming by 2030",
-          "publisher": "Actuarial Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQJukl0fWiuT0Jk0B_eTiArpEg_hqKwyOgofbHYNJk-dwpWpsYOncmIipjxP0"
-        }
-      ]
-    },
-    {
-      "query": "gta vi",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T13:00:00Z",
-      "related_news_urls": [
-        "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
-        "https://www.globaltimes.cn/page/202612/1375599.shtml",
-        "https://www.straitstimes.com/asia/east-asia/grand-theft-auto-vi-sparks-china-backlash-over-depiction-of-taiwan-flag"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv9ccZrwXPM7flj3yulB2U6zfOO9QXg8hr8Zsa1XfIMQ9Xrdu-ym6LqJTqTG4",
-      "image_credit": "Tom's Hardware",
-      "news": [
-        {
-          "url": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
-          "title": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers — state media outlet Global Times criticizes a game that's illegal to purchase or play in China",
-          "publisher": "Tom's Hardware",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv9ccZrwXPM7flj3yulB2U6zfOO9QXg8hr8Zsa1XfIMQ9Xrdu-ym6LqJTqTG4"
-        },
-        {
-          "url": "https://www.globaltimes.cn/page/202612/1375599.shtml",
-          "title": "GTA6 sparks controversy in China over erroneous flag concerning Taiwan region, with players calling for correction",
-          "publisher": "Global Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD9eib0sdMlmchRQYxQUGprjbND6CI7XDbr8S-CsAU0Rjoxm5DGFgH0rsQjtY"
-        },
-        {
-          "url": "https://www.straitstimes.com/asia/east-asia/grand-theft-auto-vi-sparks-china-backlash-over-depiction-of-taiwan-flag",
-          "title": "Grand Theft Auto VI sparks China backlash over depiction of Taiwan flag",
-          "publisher": "The Straits Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSo8HIzROv6kQGIMB4WSRlKrhRrjXwFl-5wkezutHMBiC6fP_q_GYQLrjwlIJo"
-        }
-      ]
-    },
-    {
-      "query": "japan u-17 vs france u-17",
+      "query": "italy u-17 vs brazil u-17",
       "approx_searches": "200+",
-      "published_at": "2026-12-07T13:00:00Z",
+      "published_at": "2026-12-07T13:40:00Z",
       "related_news_urls": [
-        "https://bolavip.com/en/soccer/japan-u17-vs-france-u17-how-to-watch-live-stream-tv-channel-and-time-for-a-u-17-world-cup-game-on-december-7-2026",
-        "https://www.thestatszone.com/japan-vs-france-preview-prediction-2026-fifa-u-17-world-cup-quarter-final-248788",
-        "https://www.vietnam.vn/en/lich-dau-tu-ket-u-17-world-cup-moi-nhat-nhat-ban-gay-soc-truoc-nguoi-phap"
+        "https://www.gazzetta.it/en/football/national-team/07-12-2026/italy-v-brazil-under-17-world-cup-azzurrini-play-for-semi-final-spot.shtml",
+        "https://www.dazn.com/en-US/news/soccer/watch-fifa-u-17-world-cup-quarter-final-brazil-spain-argentina-free/1calvzwsj6ew101v8l48gtp42",
+        "https://sports.yahoo.com/college-sports/articles/breno-sales-looks-ahead-italy-161200594.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsrJBpRmhm71-dny8J3pXmGPD8pZ0fLSDwWyRm6KoXcimHuuRsQwFgPXA_qY0",
-      "image_credit": "Bolavip US",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgWK36nE0dOFDKTfJJcfhXapckt_EfjDEQ6ZFRsurffQNowV9XPDxeeu-y3u4",
+      "image_credit": "La Gazzetta dello Sport",
       "news": [
         {
-          "url": "https://bolavip.com/en/soccer/japan-u17-vs-france-u17-how-to-watch-live-stream-tv-channel-and-time-for-a-u-17-world-cup-game-on-december-7-2026",
-          "title": "Japan U17 vs France U17: How to watch, Live Stream, TV Channel and Time for a U-17 World Cup game on Decemb...",
-          "publisher": "Bolavip US",
+          "url": "https://www.gazzetta.it/en/football/national-team/07-12-2026/italy-v-brazil-under-17-world-cup-azzurrini-play-for-semi-final-spot.shtml",
+          "title": "Italy v Brazil, World Cup spectacle! At 15:00 the Under-17s face the Seleção for a place in the semi-finals",
+          "publisher": "La Gazzetta dello Sport",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsrJBpRmhm71-dny8J3pXmGPD8pZ0fLSDwWyRm6KoXcimHuuRsQwFgPXA_qY0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgWK36nE0dOFDKTfJJcfhXapckt_EfjDEQ6ZFRsurffQNowV9XPDxeeu-y3u4"
         },
         {
-          "url": "https://www.thestatszone.com/japan-vs-france-preview-prediction-2026-fifa-u-17-world-cup-quarter-final-248788",
-          "title": "Japan vs France Preview & Prediction | 2026 FIFA U-17 World Cup | Quarter-Final",
-          "publisher": "The Stats Zone",
+          "url": "https://www.dazn.com/en-US/news/soccer/watch-fifa-u-17-world-cup-quarter-final-brazil-spain-argentina-free/1calvzwsj6ew101v8l48gtp42",
+          "title": "Watch the FIFA U-17 World Cup: Brazil, Spain and Argentina in quarter-final action today",
+          "publisher": "DAZN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLZRTWTChjkVSWeHrm82Kw4_1xmn1ZhfYEHS8RC1QUABiuOOWeCEVicRE-NYg"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9ITxS1tsgzb-PoCh1KwyTCStPQIJnfBubDPinG8uQlpzpjazVDjm24BHP5QY"
         },
         {
-          "url": "https://www.vietnam.vn/en/lich-dau-tu-ket-u-17-world-cup-moi-nhat-nhat-ban-gay-soc-truoc-nguoi-phap",
-          "title": "Latest U.17 World Cup quarter-final schedule: Will Japan cause an upset against France?",
-          "publisher": "Vietnam.vn",
+          "url": "https://sports.yahoo.com/college-sports/articles/breno-sales-looks-ahead-italy-161200594.html",
+          "title": "Breno Sales looks ahead to Italy clash: “We’re ready”",
+          "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoQE1zpaFwTEJs5jbvNJ67jzYQumkCQ9l2fHMchJy8ENspBUaxAM7crV9X9nE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6W08ElRCsFpdh-deDSDzJd_kwCb-cagndmFyvY3DNS3SBEDZT3dpi9NBiUdo"
         }
       ]
     },
     {
-      "query": "norovirus",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T13:00:00Z",
-      "related_news_urls": [],
-      "image_url": null,
-      "image_credit": "",
-      "news": []
-    },
-    {
-      "query": "ayesha curry",
+      "query": "nebraska cornhuskers women's volleyball",
       "approx_searches": "500+",
-      "published_at": "2026-12-07T12:40:00Z",
+      "published_at": "2026-12-07T13:40:00Z",
       "related_news_urls": [
-        "https://www.si.com/onsi/athlete-lifestyle/stephen-curry-entrepreneur-wife-ayesha-teases-new-beauty-collection-release-of-feature-film",
-        "https://bsinews.id/en/ayesha-curry-beauty-launch-family-updates",
-        "https://www.yahoo.com/entertainment/celebrity/articles/stephen-currys-entrepreneur-wife-ayesha-191801489.html"
+        "https://www.ncaa.com/news/volleyball-women/article/2026-12-05/2026-di-womens-volleyball-championship-bracket-schedule-scores",
+        "https://huskers.com/news/2026/12/04/no-1-huskers-sweep-miami-to-advance-to-ncaa-regional",
+        "https://www.usatoday.com/story/sports/college/volleyball/2026/12/04/ncaa-volleyball-tournament-regional-teams-bracket-schedule/93094639007/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjcXXODtRYvNknG3zk1VD5GMd4lZuGArbYiSehg_ti6QnharJs7w3z9F33kk",
-      "image_credit": "Sports Illustrated",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgKy2Scmc2T1U92r7Twk-dEb2UIVVdVUUmxPpe1lIwWgyfPkDFkvcGihqR2CE",
+      "image_credit": "NCAA.com",
       "news": [
         {
-          "url": "https://www.si.com/onsi/athlete-lifestyle/stephen-curry-entrepreneur-wife-ayesha-teases-new-beauty-collection-release-of-feature-film",
-          "title": "Stephen Curry's Entrepreneur Wife Ayesha Teases New Beauty Collection After Release of Feature Film",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.ncaa.com/news/volleyball-women/article/2026-12-05/2026-di-womens-volleyball-championship-bracket-schedule-scores",
+          "title": "2026 DI women’s volleyball championship: Bracket, schedule, scores",
+          "publisher": "NCAA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxjcXXODtRYvNknG3zk1VD5GMd4lZuGArbYiSehg_ti6QnharJs7w3z9F33kk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgKy2Scmc2T1U92r7Twk-dEb2UIVVdVUUmxPpe1lIwWgyfPkDFkvcGihqR2CE"
         },
         {
-          "url": "https://bsinews.id/en/ayesha-curry-beauty-launch-family-updates",
-          "title": "Ayesha Curry Teases Beauty Launch as Stephen Shares Family Updates",
-          "publisher": "bsinews.id",
+          "url": "https://huskers.com/news/2026/12/04/no-1-huskers-sweep-miami-to-advance-to-ncaa-regional",
+          "title": "No. 1 Huskers Sweep Miami to Advance to NCAA Regional - University of Nebraska - Official Athletics Website",
+          "publisher": "huskers.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKHztRCEzKjZCj73DsQP-Cz_jpWWtH0Ehg646U8M8YwyV079T3Rk90bRz88oY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1th5y7JHguvsc_xn9d3M7JPmf6YLr82Er6gEOOXVy2Zd6ZTTs24HTyUvJ-P4"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/stephen-currys-entrepreneur-wife-ayesha-191801489.html",
-          "title": "Stephen Curry's Entrepreneur Wife Ayesha Teases New Beauty Collection After Release of Feature Film",
-          "publisher": "Yahoo",
+          "url": "https://www.usatoday.com/story/sports/college/volleyball/2026/12/04/ncaa-volleyball-tournament-regional-teams-bracket-schedule/93094639007/",
+          "title": "Who's in NCAA volleyball regionals? Updated tournament bracket, schedule",
+          "publisher": "USA Today",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvOAqivoAWt_71KGbBAEgnJe4HzGtIjMl6EwrI4ilo46YLOq4Jg2dzSLAw50Q"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvBF0ZAC-GFmDnpwD-u3f56nRjc4Go81BwA-Dn0HOj6UWoJGkXgjUIt1Kgvs"
         }
       ]
     },
     {
-      "query": "from",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T12:40:00Z",
-      "related_news_urls": [
-        "https://www.hodinkee.com/articles/a-new-book-from-roger-w-smith-published-by-us-at-hodinkee",
-        "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
-        "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU7wzk5GVjEKD3Q4X2gyXNFQ6XIp3lwmU6Gymqsf_6H9fxK0Tc-jDmP1u0tnI",
-      "image_credit": "Hodinkee",
-      "news": [
-        {
-          "url": "https://www.hodinkee.com/articles/a-new-book-from-roger-w-smith-published-by-us-at-hodinkee",
-          "title": "Introducing \"The Pursuit Of Time,\" A New Book From Roger W. Smith OBE, Published By Hodinkee",
-          "publisher": "Hodinkee",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU7wzk5GVjEKD3Q4X2gyXNFQ6XIp3lwmU6Gymqsf_6H9fxK0Tc-jDmP1u0tnI"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
-          "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZY-yphpr4C3CbRGPDlVXo9B94o4EWS8zYSy8008W8oaaCffgVoGMzfpkjG-M"
-        },
-        {
-          "url": "https://www.axios.com/2026/12/07/chuck-schumer-senate-trump-retirement",
-          "title": "Schumer's audacious last act",
-          "publisher": "Axios",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNfU-yp8m6XmKdMd0OaQw58CyfsNbwwKzDsnJ372PsZe4t2qGuQQcc2zgL06E"
-        }
-      ]
-    },
-    {
-      "query": "december 7th",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T12:40:00Z",
-      "related_news_urls": [
-        "https://flxweather.com/2026/12/06/weather-planner-monday-december-7-2026/",
-        "https://www.yahoo.com/news/videos/monday-morning-forecast-cool-weather-113036683.html",
-        "https://www.newschannel5.com/weather/december-7-2026-clearing-skies-and-a-quiet-week-ahead"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrsSXkzWSC5sVcQv6eNqHMrJ2pAKtp9SHx3J5M5vk55mG9exHfHPNFKwEMFY",
-      "image_credit": "Finger Lakes Weather",
-      "news": [
-        {
-          "url": "https://flxweather.com/2026/12/06/weather-planner-monday-december-7-2026/",
-          "title": "Weather Planner: Monday, December 7, 2026",
-          "publisher": "Finger Lakes Weather",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrsSXkzWSC5sVcQv6eNqHMrJ2pAKtp9SHx3J5M5vk55mG9exHfHPNFKwEMFY"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/monday-morning-forecast-cool-weather-113036683.html",
-          "title": "Monday Morning Forecast: Cool Weather Returns; Midweek Rain Chances",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyt4Orr-vfCtcqXvTxPVtLoZnrk6sHtS0lpWuDg8J1XG1YqgwqVirq06FUG-k"
-        },
-        {
-          "url": "https://www.newschannel5.com/weather/december-7-2026-clearing-skies-and-a-quiet-week-ahead",
-          "title": "December 7, 2026: Clearing Skies and a Quiet Week Ahead",
-          "publisher": "News Channel 5 Nashville",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTl4hnAw-qSTLVytZXwH6mb3K3U7pMVJ4Y7dBsjNydCpWOve805cO7Pr3UuLFI"
-        }
-      ]
-    },
-    {
-      "query": "marlyne barrett chicago med tribute",
+      "query": "maggie lockwood",
       "approx_searches": "5000+",
-      "published_at": "2026-12-07T12:40:00Z",
+      "published_at": "2026-12-07T13:40:00Z",
       "related_news_urls": [
         "https://www.bbc.com/news/articles/c6vg2j2x92dno",
-        "https://abc7chicago.com/story/marlyne-barrett-dies-48-chicago-med-stars-pay-tribute/20127779/",
+        "https://abcnews.com/GMA/Culture/marlyne-barrett-dies-48-chicago-med-stars-pay/story?id=138707445",
         "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWSpjmRE3H4UYVUDC_jn0gFZ--xA1HQBgKQrZ6qsxdqZYWnsM0S3d0pliLeaY",
@@ -280,11 +96,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWSpjmRE3H4UYVUDC_jn0gFZ--xA1HQBgKQrZ6qsxdqZYWnsM0S3d0pliLeaY"
         },
         {
-          "url": "https://abc7chicago.com/story/marlyne-barrett-dies-48-chicago-med-stars-pay-tribute/20127779/",
+          "url": "https://abcnews.com/GMA/Culture/marlyne-barrett-dies-48-chicago-med-stars-pay/story?id=138707445",
           "title": "Marlyne Barrett dies at 48: 'Chicago Med' stars pay tribute",
-          "publisher": "ABC7 Chicago",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSIfGqbLgN9wsgWLblipn5YRe1WBe_Z8VRv8wJMDCEm4G-aDak23ual-huRq0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcHno8nb02w7Qow1F43_kmGqwtwNqrHXC8co3_jFwobi3GUj6MuUd-oio0L0w"
         },
         {
           "url": "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079",
@@ -296,37 +112,247 @@
       ]
     },
     {
-      "query": "lly stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T12:40:00Z",
+      "query": "columbus flight",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T13:40:00Z",
       "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/everyone-watching-eli-lilly-weight-151750279.html",
-        "https://247wallst.com/investing/2026/12/04/if-you-invest-10000-in-eli-lilly-today-heres-what-it-could-be-worth-by-2030/",
-        "https://uk.investing.com/news/stock-market-news/eli-lilly-stock-initiated-at-outperform-by-william-blair-on-obesity-alzheimers-outlook-93CH-5021770"
+        "https://www.10tv.com/article/news/local/columbus-flight-new-nwsl-team-name-crest-colors-honoring/530-d756e6b2-4bbb-4aac-b7b8-3b79589ea270",
+        "https://www.nytimes.com/athletic/7843148/2026/12/07/columbus-flight-nwsl-expansion-team-name-crest/",
+        "https://www.espn.com/soccer/story/_/id/50706232/nwsl-expansion-team-columbus-franchise-name"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS30o3v_1poW5ZE2cJZNKdcD3UjeCUCOf0dwqp8SyYCSI3g4QAE0dBm-9YD5rY",
-      "image_credit": "Yahoo Finance",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBk2JUO3GgRnnjupfKDC0jpa_vI2Dj3hinHZMGCkugeYav7tGCjqPn5k_TJ9I",
+      "image_credit": "10TV",
       "news": [
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/everyone-watching-eli-lilly-weight-151750279.html",
-          "title": "Everyone Is Watching Eli Lilly’s Weight-Loss Drugs. Few Are Watching Its Dividend",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.10tv.com/article/news/local/columbus-flight-new-nwsl-team-name-crest-colors-honoring/530-d756e6b2-4bbb-4aac-b7b8-3b79589ea270",
+          "title": "Columbus' new NWSL team announces name, crest and colors honoring Ohio's history",
+          "publisher": "10TV",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS30o3v_1poW5ZE2cJZNKdcD3UjeCUCOf0dwqp8SyYCSI3g4QAE0dBm-9YD5rY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBk2JUO3GgRnnjupfKDC0jpa_vI2Dj3hinHZMGCkugeYav7tGCjqPn5k_TJ9I"
         },
         {
-          "url": "https://247wallst.com/investing/2026/12/04/if-you-invest-10000-in-eli-lilly-today-heres-what-it-could-be-worth-by-2030/",
-          "title": "If You Invest $10,000 in Eli Lilly Today, Here’s What It Could Be Worth by 2030",
-          "publisher": "24/7 Wall St.",
+          "url": "https://www.nytimes.com/athletic/7843148/2026/12/07/columbus-flight-nwsl-expansion-team-name-crest/",
+          "title": "Columbus NWSL franchise reveals name and crest ahead of 2028 inaugural season",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0FrxdWEIk4x_YGTJqE0lqi_vfTWWOWu7haPkYxMu5CD5iNfhM3_gs28v4Wf8"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZsot59M7xSmcqOqZk1hQaAE-nyXGjpDMduNBXtgllDiuEajaprCryPIlErHk"
         },
         {
-          "url": "https://uk.investing.com/news/stock-market-news/eli-lilly-stock-initiated-at-outperform-by-william-blair-on-obesity-alzheimers-outlook-93CH-5021770",
-          "title": "Eli Lilly stock initiated at Outperform by William Blair on obesity, Alzheimer’s outlook",
-          "publisher": "Investing.com UK",
+          "url": "https://www.espn.com/soccer/story/_/id/50706232/nwsl-expansion-team-columbus-franchise-name",
+          "title": "Taking Flight: NWSL expansion team in Columbus drops franchise name, logo",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSQnXQJyaCuRW24vH6KSI8zzBOcz1IF-J7WGC91mHN68kaOz6H7nBS0pYS57A"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJuPWu9FLKHxcsnPys-uaMCWmq2A3x45hzV0fP-Xm969SVj97fo3fgTLLJcMo"
+        }
+      ]
+    },
+    {
+      "query": "cameron diaz",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T13:30:00Z",
+      "related_news_urls": [
+        "https://people.com/drew-barrymore-reveals-she-accidentally-sent-nsfw-video-meant-for-cameron-diaz-to-some-guy-named-matthew-12351213",
+        "https://www.instyle.com/drew-barrymore-accidentally-sent-risque-video-to-wrong-person-12337767",
+        "https://www.nine.com.au/entertainment/celebrity/drew-barrymore-cameron-diaz-accidental-towel-video-20261205-p61k11.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWQ0JE99Cvn14dQxXHeWG1n82uxig1LrY9FcvPTTEm1dkm5dOkTdj09t2BCC0",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/drew-barrymore-reveals-she-accidentally-sent-nsfw-video-meant-for-cameron-diaz-to-some-guy-named-matthew-12351213",
+          "title": "Drew Barrymore Reveals She Accidentally Sent a NSFW Video Meant for Cameron Diaz to ‘Some Guy Named Matthew’",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWQ0JE99Cvn14dQxXHeWG1n82uxig1LrY9FcvPTTEm1dkm5dOkTdj09t2BCC0"
+        },
+        {
+          "url": "https://www.instyle.com/drew-barrymore-accidentally-sent-risque-video-to-wrong-person-12337767",
+          "title": "Drew Barrymore Admits She Accidentally Sent a Risqué Video Meant for This Celebrity to the Wrong Person",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgL6SfiPSQznUuP5QjEwrYAdkRbMEqjB-zqZE0RZiZFIeGKx0CQezeEXI6tRc"
+        },
+        {
+          "url": "https://www.nine.com.au/entertainment/celebrity/drew-barrymore-cameron-diaz-accidental-towel-video-20261205-p61k11.html",
+          "title": "Drew Barrymore reveals she accidentally sent an X-rated video meant for Cameron Diaz to a random man",
+          "publisher": "Nine.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQgu0n72BLSZ6HkzJ46lyFPns6z-hVW0dbvwEFsBM1m9LuxdqlKMgG2NpDhgc"
+        }
+      ]
+    },
+    {
+      "query": "jane elliott against the world",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T13:30:00Z",
+      "related_news_urls": [
+        "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026",
+        "https://pen.org/event/jane-elliott-against-the-world-film-screening/",
+        "https://nohoartsdistrict.com/laemmle-jane-elliot/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5ugZredHWUbf9EIXL3utaWavQ7iJxZJNIzpnM_Y1w5kCBjTUYFDU1LoDb51M",
+      "image_credit": "Roger Ebert",
+      "news": [
+        {
+          "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026",
+          "title": "Jane Elliott Against the World movie review",
+          "publisher": "Roger Ebert",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5ugZredHWUbf9EIXL3utaWavQ7iJxZJNIzpnM_Y1w5kCBjTUYFDU1LoDb51M"
+        },
+        {
+          "url": "https://pen.org/event/jane-elliott-against-the-world-film-screening/",
+          "title": "Jane Elliott Against the World | Film Screening",
+          "publisher": "PEN America",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR23LQX1IldF0DEUkaKQ8ovXEsS55VQeqSOcqGE_I4SJrnw78y-uFGoaR-Ziew"
+        },
+        {
+          "url": "https://nohoartsdistrict.com/laemmle-jane-elliot/",
+          "title": "Laemmle Theatre – Jane Elliot Against the World",
+          "publisher": "NoHo Arts District",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwjfFpekbxf8jl6fWv1NHbnDkMg152h5KBcFhuPD5IDujvATVP7tDUi0PtWCU"
+        }
+      ]
+    },
+    {
+      "query": "boston police department",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T13:30:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/06/metro/dorchester-fatal-stabbing/",
+        "https://www.nbcboston.com/news/local/dorchester-man-dies-stabbing-early-sunday/4059886/",
+        "https://whdh.com/news/suspect-arrested-in-connection-with-fatal-dorchester-stabbing/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQISazv5j4xOXSyHMr5OjnBS5NCCX3yNUP2aEV_5s4HwwhVVt8vnCdnkzuVWSk",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/06/metro/dorchester-fatal-stabbing/",
+          "title": "Suspect arrested in connection with fatal stabbing in Dorchester, police say",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQISazv5j4xOXSyHMr5OjnBS5NCCX3yNUP2aEV_5s4HwwhVVt8vnCdnkzuVWSk"
+        },
+        {
+          "url": "https://www.nbcboston.com/news/local/dorchester-man-dies-stabbing-early-sunday/4059886/",
+          "title": "Man dies after stabbing in Dorchester early Sunday",
+          "publisher": "NBC Boston",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF86oRh4bqHXi0eTN3FLoSaFfmYEctsMKPb5t04RHP6vWpxuW7PpN-5z9me0M"
+        },
+        {
+          "url": "https://whdh.com/news/suspect-arrested-in-connection-with-fatal-dorchester-stabbing/",
+          "title": "Suspect arrested in connection with fatal Dorchester stabbing",
+          "publisher": "WHDH",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2Oky_69b8dY8ldcIvPLpDKRZEg-pBNy6yuiau7gr8LTunQejg7hsQ2GN_SpA"
+        }
+      ]
+    },
+    {
+      "query": "chris evans",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T13:30:00Z",
+      "related_news_urls": [
+        "https://www.chosun.com/english/kpop-culture-en/2026/12/03/T7OIXYDQXVFCPLRUSUMZMJTYTM/",
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008881777",
+        "https://www.mk.co.kr/en/photos/12227598"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyukdSaESXGxFg5odRwEVcFQphCwnQoW-P69m0lTPsDKl3lIq7I36qMajWdTI",
+      "image_credit": "조선일보",
+      "news": [
+        {
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/03/T7OIXYDQXVFCPLRUSUMZMJTYTM/",
+          "title": "Chris Hemsworth Teases Meeting With K-Pop Artist in Korea",
+          "publisher": "조선일보",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyukdSaESXGxFg5odRwEVcFQphCwnQoW-P69m0lTPsDKl3lIq7I36qMajWdTI"
+        },
+        {
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881777",
+          "title": "A Combined Production Budget of 800 Billion Won... 'Dunesday' Sets the Stage for the Ultimate Box Office Showdown",
+          "publisher": "SBS 뉴스",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA--gaX6UUnLmElYhY9RgOQT9loKkYm2FpUl6n8xPDOAKSeZz0q3Kop_pHWF0"
+        },
+        {
+          "url": "https://www.mk.co.kr/en/photos/12227598",
+          "title": "[Photo] Kevin Feige and the Expanding Marvel Universe",
+          "publisher": "매일경제",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRomnhIIxXXp5wHy0pGB1QMcaq2YAmBdVzB1be5vt1Jgb6laEarCeBM8cZoSl4"
+        }
+      ]
+    },
+    {
+      "query": "crwv",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T13:30:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+        "https://www.marketscreener.com/news/coreweave-files-to-offer-7-million-class-a-shares-93-million-warrants-ce7851d3da8ef520",
+        "https://www.quiverquant.com/news/CoreWeave+Plans+%243+Billion+Stock+and+Warrant+Offering"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo",
+      "image_credit": "Bloomberg.com",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+          "title": "Jane Street Invests an Additional $3 Billion in CoreWeave",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo"
+        },
+        {
+          "url": "https://www.marketscreener.com/news/coreweave-files-to-offer-7-million-class-a-shares-93-million-warrants-ce7851d3da8ef520",
+          "title": "CoreWeave Files to Offer 7 Million Class A Shares, 93 Million Warrants",
+          "publisher": "marketscreener.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgPyx_QzoepUQ1YCuHHmUMMI71tsIm6kKryXGIy5mvJ5GqK7clzvb33U78a_o"
+        },
+        {
+          "url": "https://www.quiverquant.com/news/CoreWeave+Plans+%243+Billion+Stock+and+Warrant+Offering",
+          "title": "CoreWeave Plans $3 Billion Stock and Warrant Offering",
+          "publisher": "Quiver Quantitative",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7-J7RQc_N5oX15BEdK-YqnCNPMu8RhGEuYmHitVCPVimumpL2ZWCxiWh47g"
+        }
+      ]
+    },
+    {
+      "query": "exchange zero day",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T13:20:00Z",
+      "related_news_urls": [
+        "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+        "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+        "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXgygWgdsHpFYY8KZVw0PDhYhoY-aWSjf0OeVLPiJyiCN7_NnjdMCfK6OaglM",
+      "image_credit": "The Hacker News",
+      "news": [
+        {
+          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+          "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+          "publisher": "The Hacker News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXgygWgdsHpFYY8KZVw0PDhYhoY-aWSjf0OeVLPiJyiCN7_NnjdMCfK6OaglM"
+        },
+        {
+          "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+          "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+          "publisher": "SecurityWeek",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuL37rwLDECqGRT4e_JIItzb9x2uQIVYZALSfykOlVjjdI4qx1nyd6vxawfEw"
+        },
+        {
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+          "publisher": "BleepingComputer",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS62B-HNiFyzljtvfR06fYCV4rJC7y0DnuVbUZB6yGJdFS-xC3FXWYkeUTuXrQ"
         }
       ]
     }
