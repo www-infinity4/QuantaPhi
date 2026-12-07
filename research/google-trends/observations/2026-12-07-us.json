@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "source": "Google Trends Trending Now RSS",
+  "source_url": "https://trends.google.com/trending/rss?geo=US",
+  "region": "US",
+  "checked_at": "2026-12-07T00:01:35.900984Z",
+  "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
+  "topics": [
+    {
+      "query": "chris bell",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T23:40:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/videos/broncos-absolutely-engulf-chris-bell-upon-wr-s-retrieval-of-pitch-in-backfield"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu6M9r-mpTOp3SOZt32tgKkf5lWmX2dloZz0EH9ps8ptdhlV_XqqbSkGSja-s",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/videos/broncos-absolutely-engulf-chris-bell-upon-wr-s-retrieval-of-pitch-in-backfield",
+          "title": "Broncos absolutely engulf Chris Bell upon WR's retrieval of pitch in backfield",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu6M9r-mpTOp3SOZt32tgKkf5lWmX2dloZz0EH9ps8ptdhlV_XqqbSkGSja-s"
+        }
+      ]
+    },
+    {
+      "query": "weather in pittsburgh",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T23:40:00Z",
+      "related_news_urls": [
+        "https://www.wtae.com/article/impact-day-late-day-rain-and-wind-for-western-pa/74622058",
+        "https://patch.com/pennsylvania/across-pa/big-weather-shift-2-weekend-storms-target-philly-region",
+        "https://www.fox29.com/news/philadelphia-weather-showers-bookend-otherwise-pleasant-weekend"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7LkNqeiRusiwakohNteq0UZ6--eJ4OxSj-UlHP2YBihTb7hxku3YkP8yejp4",
+      "image_credit": "WTAE",
+      "news": [
+        {
+          "url": "https://www.wtae.com/article/impact-day-late-day-rain-and-wind-for-western-pa/74622058",
+          "title": "Impact Day: Late-day rain and wind for western PA",
+          "publisher": "WTAE",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7LkNqeiRusiwakohNteq0UZ6--eJ4OxSj-UlHP2YBihTb7hxku3YkP8yejp4"
+        },
+        {
+          "url": "https://patch.com/pennsylvania/across-pa/big-weather-shift-2-weekend-storms-target-philly-region",
+          "title": "Big Weather Shift As 2 Weekend Storms Target Philly Region",
+          "publisher": "Patch",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc0xaRV3NvrmNooQf0jOvOg8rQ9IcdVngBbFrL-HJzQ4uKiHsberc8PROkHiI"
+        },
+        {
+          "url": "https://www.fox29.com/news/philadelphia-weather-showers-bookend-otherwise-pleasant-weekend",
+          "title": "Philadelphia weather: Showers to bookend otherwise pleasant weekend",
+          "publisher": "FOX 29 Philadelphia",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReLXXBGFQpoCImAk-Pqb4iHhg8tGN93n6mV6kRdcWW3x2QGDjEGkS-w4QjawA"
+        }
+      ]
+    },
+    {
+      "query": "medellín - atlético nacional",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-06T23:20:00Z",
+      "related_news_urls": [
+        "https://www.fubo.tv/welcome/matches/EP016205795854",
+        "https://www.winsports.co/futbol-colombiano/noticias/en-vivo-medellin-vs-nacional-minuto-a-minuto-y-goles-fecha-5-483862",
+        "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17602646/medellin-vs-nacional-liga-betplay-equipo-fecha-hora-tv-en-vivo"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-utKNNL2k__WZGP3vpU9TnyU_N0puVPjB7kAtZ5mzOLIhtMYWgseMpXsF67U",
+      "image_credit": "Fubo",
+      "news": [
+        {
+          "url": "https://www.fubo.tv/welcome/matches/EP016205795854",
+          "title": "Watch Independiente Santa Fe vs Independiente Medellín",
+          "publisher": "Fubo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-utKNNL2k__WZGP3vpU9TnyU_N0puVPjB7kAtZ5mzOLIhtMYWgseMpXsF67U"
+        },
+        {
+          "url": "https://www.winsports.co/futbol-colombiano/noticias/en-vivo-medellin-vs-nacional-minuto-a-minuto-y-goles-fecha-5-483862",
+          "title": "🔴 EN VIVO: Medellín vs. Nacional - minuto a minuto y goles (fecha 5)",
+          "publisher": "Win Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ97qabZvkGVG71LKBYQ3CYrF5A1P4JZy0aJDqT_BIStIq9vhClydz0C1SkESM"
+        },
+        {
+          "url": "https://espndeportes.espn.com/futbol/colombia/nota/_/id/17602646/medellin-vs-nacional-liga-betplay-equipo-fecha-hora-tv-en-vivo",
+          "title": "Cuándo juegan Medellín vs. Nacional por LigaBetPlay: equipo, fecha, hora y TV en vivo",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDfSEo2LA7GVaqGlXasaM30wLD32lAhnv7w0DiL6xVWtWVMTNUAp-EFj030QQ"
+        }
+      ]
+    },
+    {
+      "query": "apricot kernel poisoning",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-06T23:20:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
+        "https://www.bbc.com/news/articles/cm2d9rnkn2wlo",
+        "https://www.forbes.com/sites/victoriaforster/2026/12/06/apricot-kernels-can-kill-you-heres-what-you-need-to-know/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYak726tf12Baj4xprzo5dMWZcUnkUFvjc_HGMOSk4UgM1XMPCsjtwk6_hsjA",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
+          "title": "Father of man who died from apricot kernel poisoning calls for ban in UK",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYak726tf12Baj4xprzo5dMWZcUnkUFvjc_HGMOSk4UgM1XMPCsjtwk6_hsjA"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cm2d9rnkn2wlo",
+          "title": "Man's death prompts apricot kernel poison warning",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoj9KwIkTZMbuuO82OZ70nAhmISnM0i1TTJ8_yNHI9tTxk2jfvxrIlzSn-9b4"
+        },
+        {
+          "url": "https://www.forbes.com/sites/victoriaforster/2026/12/06/apricot-kernels-can-kill-you-heres-what-you-need-to-know/",
+          "title": "Apricot Kernels Can Kill You, Here’s What You Need To Know",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdPVqJARjas08ctOI4UL28eTqg6lMsYLFojxbxuDt-P1dbia5iLhJXs8KRsvA"
+        }
+      ]
+    },
+    {
+      "query": "harrison wallace",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T23:20:00Z",
+      "related_news_urls": [
+        "https://bsinews.id/en/wallace-cardinals-receiving-emergence",
+        "https://www.thefantasyfootballers.com/news/651411/harrison-wallace-iii-cleared-for-sunday/",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/harrison-wallace-quad-cleared-off-report"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLx0J1dcAUKceIuuO-U5wIO7oHSZMPoXN6ra-scJ2GHRu9sGZ6k01iFv-LqPM",
+      "image_credit": "bsinews.id",
+      "news": [
+        {
+          "url": "https://bsinews.id/en/wallace-cardinals-receiving-emergence",
+          "title": "Harrison Wallace III Emerges as Cardinals Receiving Option",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLx0J1dcAUKceIuuO-U5wIO7oHSZMPoXN6ra-scJ2GHRu9sGZ6k01iFv-LqPM"
+        },
+        {
+          "url": "https://www.thefantasyfootballers.com/news/651411/harrison-wallace-iii-cleared-for-sunday/",
+          "title": "Harrison Wallace III Cleared for Sunday",
+          "publisher": "Fantasy Footballers Podcast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHSGlKYtQ16EXlqEAygSWe_2m7K5GiCvFOYqWRh3HvIeHOlRJt9FQfSmVxscI"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/harrison-wallace-quad-cleared-off-report",
+          "title": "Harrison Wallace (quad) cleared off report",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7BZ8Rq1HhiWGYKWYDzhzU-S9PORKKmbqSmaFk0Q17skfXmqXuJJnrEgHmtFs"
+        }
+      ]
+    },
+    {
+      "query": "ar-pine bluff vs texas a&m",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T23:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/video/clip/_/id/50708491/game-highlights",
+        "https://www.sportsgambler.com/betting-tips/basketball/arkansas-pine-bluff-golden-lions-vs-texas-a-m-aggies-prediction-odds-2026-12-06/",
+        "https://www.nytimes.com/athletic/7840716/2026/12/06/uapb-vs-texas-a-m-stream-how-to-watch-dec-6/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRePVgA3KckmcIIJRr5dUdchUVk_DwTBG3pPJ3GmHxSASBg1T1CcMCLc9BtKqM",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50708491/game-highlights",
+          "title": "Arkansas-Pine Bluff Golden Lions vs. Texas A&M Aggies: Game Highlights",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRePVgA3KckmcIIJRr5dUdchUVk_DwTBG3pPJ3GmHxSASBg1T1CcMCLc9BtKqM"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/arkansas-pine-bluff-golden-lions-vs-texas-a-m-aggies-prediction-odds-2026-12-06/",
+          "title": "Arkansas-Pine Bluff vs Texas A&M Prediction, Picks & Odds | 06 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3HsG4nPZOqpqvmqrcKY1_Prf8QEvmWaBClym6xB6YFfyB4MnECxe3a0un0eU"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7840716/2026/12/06/uapb-vs-texas-a-m-stream-how-to-watch-dec-6/",
+          "title": "How to watch UAPB vs. Texas A&M men’s basketball: TV channel and streaming options for December 6",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSur-cK-XH8SISTGHk2b2Mou1gNzFnUhXcs9fEGGvza1z0GZNWZ4CYMauunbMI"
+        }
+      ]
+    },
+    {
+      "query": "lakers vs thunder",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-06T23:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nba/preview/_/gameId/401937101",
+        "https://sports.yahoo.com/nba/articles/channel-thunder-vs-lakers-tv-132613242.html",
+        "https://www.silverscreenandroll.com/lakers-game-previews/129754/lakers-vs-thunder-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-shai-gilgeous-alexander"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgbhwZnEV599Z0E37bFO-F3-GSS1bSrRwS3GbSgP9t8O0vte4df6xfq0At1EQ",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nba/preview/_/gameId/401937101",
+          "title": "Lakers vs. Thunder (Dec 6, 2026) Pregame",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgbhwZnEV599Z0E37bFO-F3-GSS1bSrRwS3GbSgP9t8O0vte4df6xfq0At1EQ"
+        },
+        {
+          "url": "https://sports.yahoo.com/nba/articles/channel-thunder-vs-lakers-tv-132613242.html",
+          "title": "What channel is Thunder vs Lakers on TV tonight? Time, NBA schedule, injury report",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRuq8TglpMRB6H3zlwTEMiYgMiUAW8wTRhpfb0LeBDOBy_RRisKNFGoBNGNQ8"
+        },
+        {
+          "url": "https://www.silverscreenandroll.com/lakers-game-previews/129754/lakers-vs-thunder-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic-shai-gilgeous-alexander",
+          "title": "Lakers vs. Thunder Preview: First playdate",
+          "publisher": "Silver Screen and Roll",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNwPSaXFZZhXoo6SayN5TI3T5CyFUcGOuUHB10Sp77lo_UE9ox7UigruSs_WY"
+        }
+      ]
+    },
+    {
+      "query": "oilers vs blackhawks",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-06T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/blackhawks/news/preview-blackhawks-host-oilers-in-sunday-night-showdown",
+        "https://sports.yahoo.com/nhl/articles/blackhawks-vs-oilers-still-shorthanded-205714078.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/edmonton-oilers-vs-chicago-blackhawks-prediction-odds-2026-12-06/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfbvUDVyn6nqfTiQdeNJgCHKCelm1FlTe6WhtW1yTKWqLeutGJmhzenONO7A",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/blackhawks/news/preview-blackhawks-host-oilers-in-sunday-night-showdown",
+          "title": "PREVIEW: Blackhawks Host Oilers in Sunday Night Showdown",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlfbvUDVyn6nqfTiQdeNJgCHKCelm1FlTe6WhtW1yTKWqLeutGJmhzenONO7A"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/blackhawks-vs-oilers-still-shorthanded-205714078.html",
+          "title": "Blackhawks vs. Oilers: Still Shorthanded, Familiar Faces, Lineups, & Watch Game 31",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREp9QnbmNGhd6eJh0NecLZoRyfFMXIVqmob3TaxQ8Q84yMOExfHnYBPHDjnqk"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/edmonton-oilers-vs-chicago-blackhawks-prediction-odds-2026-12-06/",
+          "title": "Edmonton Oilers vs Chicago Blackhawks Prediction, Picks & Odds | 06 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTW9a9m_sCi0zpldn5R-DuslHHer3DOaF9nA0worSuPsYHAybnNzi3Yr9eqw"
+        }
+      ]
+    },
+    {
+      "query": "kurt warner",
+      "approx_searches": "500+",
+      "published_at": "2026-12-06T23:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/terrible-pathetic-fans-blast-nfl-012329155.html",
+        "https://cwibc.co.id/en/warner-questions-purdy-elite-status",
+        "https://thespun.com/nfl/kurt-warner-the-nfl-only-has-5-elite-quarterbacks-right-now"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgJ1aR3AK-Hdqg1IHrGv0qafqTHbqxIXrBJdVPEg-4w6zHON6S6UsJ6ZopXFA",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/terrible-pathetic-fans-blast-nfl-012329155.html",
+          "title": "‘What a Terrible Take,’ ‘Pathetic’ — Fans Blast NFL Legend Kurt Warner for Claiming 49ers QB Brock Purdy Isn’t ‘Elite’ Yet Despite MVP Hype",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgJ1aR3AK-Hdqg1IHrGv0qafqTHbqxIXrBJdVPEg-4w6zHON6S6UsJ6ZopXFA"
+        },
+        {
+          "url": "https://cwibc.co.id/en/warner-questions-purdy-elite-status",
+          "title": "Kurt Warner Questions Brock Purdy Elite Quarterback Status",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGjHIP02pJGlCqnlOXkCEvtO00Ijz1FDhZRLP_XpzzhJBHJd3x9Z-vpaOkWT4"
+        },
+        {
+          "url": "https://thespun.com/nfl/kurt-warner-the-nfl-only-has-5-elite-quarterbacks-right-now",
+          "title": "Kurt Warner: The NFL Only Has 5 ‘Elite’ Quarterbacks Right Now",
+          "publisher": "The Spun",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRk8SGDC3VdVkEM9gTkypTNSIDOD8yaFqAL8MbvIvSdyXK9YguQVwWM-rWzLTw"
+        }
+      ]
+    },
+    {
+      "query": "quentin tarantino once upon hollywood sequel",
+      "approx_searches": "200+",
+      "published_at": "2026-12-06T23:10:00Z",
+      "related_news_urls": [
+        "https://thedispatch.com/article/tarantino-fincher-cliff-booth-editing/",
+        "https://collider.com/quentin-tarantino-the-further-mis-adventures-of-cliff-booth-box-office-5-million/",
+        "https://www.filmcomment.com/article/the-man-without-qualities-the-further-mis-adventures-of-cliff-booth/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDbACPISTSoh0-lrR2FnaCCJHztQopSdsb0DfrwHNsUT4cBCziDXoe5yNv-W8",
+      "image_credit": "The Dispatch",
+      "news": [
+        {
+          "url": "https://thedispatch.com/article/tarantino-fincher-cliff-booth-editing/",
+          "title": "‘The Further Mis-Adventures of Cliff Booth’ Needed a Big Edit",
+          "publisher": "The Dispatch",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDbACPISTSoh0-lrR2FnaCCJHztQopSdsb0DfrwHNsUT4cBCziDXoe5yNv-W8"
+        },
+        {
+          "url": "https://collider.com/quentin-tarantino-the-further-mis-adventures-of-cliff-booth-box-office-5-million/",
+          "title": "Quentin Tarantino’s Netflix Sequel Officially Closes the Book on Its Box Office Run",
+          "publisher": "Collider",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPr5l685fUEEIqKAryN92AGmBPHPxX4czLOh4LWc2lhUUemp-zhAZ57xOnCCQ"
+        },
+        {
+          "url": "https://www.filmcomment.com/article/the-man-without-qualities-the-further-mis-adventures-of-cliff-booth/",
+          "title": "The Man Without Qualities",
+          "publisher": "Film Comment",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeX-xye0MGeaR14NHNyhbtcQADFIO64D4s6IEOyUmXRBAWnn39pfGt2t0GHsM"
+        }
+      ]
+    }
+  ]
+}
