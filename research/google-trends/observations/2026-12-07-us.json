@@ -3,27 +3,342 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T11:31:08.078550Z",
+  "checked_at": "2026-12-07T12:01:07.990275Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "golden globe nominations 2027",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T11:10:00Z",
+      "query": "погода",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T11:40:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/07/entertainment/video/golden-globes-nominations-monday-segun-oduolowu120712aseg2-cnni-entertainment-fast",
-        "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/",
-        "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/"
+        "https://www.interfax.ru/moscow/1133808",
+        "https://www.oka.fm/new/read/social/Silnye-snegopady-nakroyut-Moskvu-i-Podmoskove-na-budushej/",
+        "https://www.rosbalt.ru/news/2026-12-07/pogoda-v-rossii-gde-ozhidayutsya-ottepel-snegopady-i-poholodanie-5751237"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhIfmBg6Rayx0txW3Evw5alczNWfLq9gfFEowm3-DBu56AmmzFzRynY-2FUm0",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRV_kLQYpU7PDx2OXUxWoLOEmQxjBqtO5WzcPDwuaFwnpK07g5PVum9o17_6ko",
+      "image_credit": "Интерфакс",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/07/entertainment/video/golden-globes-nominations-monday-segun-oduolowu120712aseg2-cnni-entertainment-fast",
-          "title": "Golden Globes nominations to be announced in coming hours",
-          "publisher": "CNN",
+          "url": "https://www.interfax.ru/moscow/1133808",
+          "title": "Неделя в Москве начнется с оттепели и закончится \"январскими морозами\"",
+          "publisher": "Интерфакс",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhIfmBg6Rayx0txW3Evw5alczNWfLq9gfFEowm3-DBu56AmmzFzRynY-2FUm0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRV_kLQYpU7PDx2OXUxWoLOEmQxjBqtO5WzcPDwuaFwnpK07g5PVum9o17_6ko"
+        },
+        {
+          "url": "https://www.oka.fm/new/read/social/Silnye-snegopady-nakroyut-Moskvu-i-Podmoskove-na-budushej/",
+          "title": "Сильные снегопады накроют Москву и Подмосковье на будущей неделе",
+          "publisher": "OKA.FM",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpPJZJuKci_Qi9gQOiU93Wri73jt0Ld9NjhmlsteDgT-z9q97hLaqKMTdS0wU"
+        },
+        {
+          "url": "https://www.rosbalt.ru/news/2026-12-07/pogoda-v-rossii-gde-ozhidayutsya-ottepel-snegopady-i-poholodanie-5751237",
+          "title": "Погода в России: где ожидаются оттепель, снегопады и похолодание",
+          "publisher": "rosbalt.ru",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQP8ALB-996rHrM9La2MKPB8r0xlp5iCCl6dewtFp2U5MwYmYdlXIswuIlrdAo"
+        }
+      ]
+    },
+    {
+      "query": "jakarta",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T11:40:00Z",
+      "related_news_urls": [
+        "https://www.chronicleonline.com/news/world/indonesia-defense-ministers/image_37ad2eb1-91f8-5382-85b7-efb7b9078984.html",
+        "https://www.reutersconnect.com/item/indonesias-defence-minister-sjafrie-sjamsoeddin-with-papua-new-guineas-defence-minister-elias-kapavore-inspect-the-honour-guards-during-a-welcome-ceremony-in-jakarta/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlQyUEFSS0ZUSg",
+        "https://jakartaglobe.id/news/indonesia-says-its-not-forming-military-alliance-with-australia-png"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS03AbIQfSjkd1o4FG4Bk6AIehdInQBxRsrVOjcvx31zo-jPK5pJHsOS5XQbUU",
+      "image_credit": "chronicleonline.com",
+      "news": [
+        {
+          "url": "https://www.chronicleonline.com/news/world/indonesia-defense-ministers/image_37ad2eb1-91f8-5382-85b7-efb7b9078984.html",
+          "title": "Indonesia Defense Ministers",
+          "publisher": "chronicleonline.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS03AbIQfSjkd1o4FG4Bk6AIehdInQBxRsrVOjcvx31zo-jPK5pJHsOS5XQbUU"
+        },
+        {
+          "url": "https://www.reutersconnect.com/item/indonesias-defence-minister-sjafrie-sjamsoeddin-with-papua-new-guineas-defence-minister-elias-kapavore-inspect-the-honour-guards-during-a-welcome-ceremony-in-jakarta/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlQyUEFSS0ZUSg",
+          "title": "Licensable picture: Indonesia's Defence Minister Sjafrie Sjamsoeddin with Papua New Guinea's Defence Minister Elias Kapavore inspect the honour guards during a welcome ceremony in ",
+          "publisher": "Reuters Connect",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-6G7FoQ4vHzk_nJG65CrgUx-1qGiAgb0Uvw9QnMyr4yg3zgEXBbQqreylmvM"
+        },
+        {
+          "url": "https://jakartaglobe.id/news/indonesia-says-its-not-forming-military-alliance-with-australia-png",
+          "title": "Indonesia Says It’s Not Forming Military Alliance with Australia, PNG",
+          "publisher": "Jakarta Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQg8rMNF4NYLcGodbvBHvwjZ9afWidjvNcUFmcuJn3nGX8_LpjY1Y4s84eIi2U"
+        }
+      ]
+    },
+    {
+      "query": "weather houston",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T11:40:00Z",
+      "related_news_urls": [
+        "https://www.fox26houston.com/weather/houston-weather-heavy-showers-small-hail-gusty-winds-hit-houston-sunday-morning",
+        "https://www.khou.com/article/weather/forecast/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+        "https://www.click2houston.com/weather/2026/12/06/houston-weather-sundays-cold-front-sparks-rain-and-cools-off-southeast-texas/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYjMuR9Q5t2hYfoiy8HwMuOxqTqjvO-88Y7oLsBq_e0DAhbfWNQWabMZDlPD8",
+      "image_credit": "FOX 26 Houston",
+      "news": [
+        {
+          "url": "https://www.fox26houston.com/weather/houston-weather-heavy-showers-small-hail-gusty-winds-hit-houston-sunday-morning",
+          "title": "Houston weather: Heavy showers, small hail and gusty winds hit Houston Sunday morning",
+          "publisher": "FOX 26 Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYjMuR9Q5t2hYfoiy8HwMuOxqTqjvO-88Y7oLsBq_e0DAhbfWNQWabMZDlPD8"
+        },
+        {
+          "url": "https://www.khou.com/article/weather/forecast/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+          "title": "Houston weather: Cooler weather returns with rain chances midweek",
+          "publisher": "KHOU",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKlnwnY921kdo3eHb0n3cZp5c2AxQY6fKx5_IPsJIeWzYc2UXeWzKHavuj4ZM"
+        },
+        {
+          "url": "https://www.click2houston.com/weather/2026/12/06/houston-weather-sundays-cold-front-sparks-rain-and-cools-off-southeast-texas/",
+          "title": "Houston weather: Seasonably cool temperatures settle across Houston Monday morning",
+          "publisher": "Click2Houston",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPksF5Ou_vwjRVdIiO3G-3ne2kxVsebDuB-aw6SAryRIkmWN7-ZpuaeM-gZC0"
+        }
+      ]
+    },
+    {
+      "query": "december 7",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T11:30:00Z",
+      "related_news_urls": [
+        "https://flxweather.com/2026/12/06/weather-planner-monday-december-7-2026/",
+        "https://www.wcax.com/video/2026/12/07/your-first-alert-forecast-mon-morning-dec-7-2026/",
+        "https://rs.usembassy.gov/weather-alert-icy-conditions-december-7-2026/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrsSXkzWSC5sVcQv6eNqHMrJ2pAKtp9SHx3J5M5vk55mG9exHfHPNFKwEMFY",
+      "image_credit": "Finger Lakes Weather",
+      "news": [
+        {
+          "url": "https://flxweather.com/2026/12/06/weather-planner-monday-december-7-2026/",
+          "title": "Weather Planner: Monday, December 7, 2026",
+          "publisher": "Finger Lakes Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmrsSXkzWSC5sVcQv6eNqHMrJ2pAKtp9SHx3J5M5vk55mG9exHfHPNFKwEMFY"
+        },
+        {
+          "url": "https://www.wcax.com/video/2026/12/07/your-first-alert-forecast-mon-morning-dec-7-2026/",
+          "title": "Your First Alert Forecast from Mon. morning, Dec. 7, 2026",
+          "publisher": "WCAX",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR9GoZLitQGUqGjW7WqoCnals-aAfWtaTlnWBwRYC_F_K437dps1YZuRPff-gY"
+        },
+        {
+          "url": "https://rs.usembassy.gov/weather-alert-icy-conditions-december-7-2026/",
+          "title": "Weather Alert: Icy Conditions, December 7, 2026",
+          "publisher": "U.S. Embassy in Serbia (.gov)",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC7OP4rfxIJO22QAxu02TyvOXvB7hLAFkggyW9OLzjFoItCTNaVrx89mMbqmM"
+        }
+      ]
+    },
+    {
+      "query": "bahrain",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T11:30:00Z",
+      "related_news_urls": [
+        "https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters",
+        "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/",
+        "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMpOqxQaoKM35qV7k_pIlrQ7xtxXq3sc7n7VI9kolA8c9igEKRPk0zbEYpLwI",
+      "image_credit": "Human Rights Watch",
+      "news": [
+        {
+          "url": "https://www.hrw.org/news/2026/12/07/sudan-uae-trained-instructed-colombian-and-rsf-fighters",
+          "title": "Sudan: UAE Trained, Instructed Colombian and RSF Fighters",
+          "publisher": "Human Rights Watch",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMpOqxQaoKM35qV7k_pIlrQ7xtxXq3sc7n7VI9kolA8c9igEKRPk0zbEYpLwI"
+        },
+        {
+          "url": "https://www.reuters.com/world/americas/uae-trained-colombian-mercenaries-rsf-fighters-sudan-war-human-rights-watch-says-2026-12-07/",
+          "title": "UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1QcdvgvPrwkEcgIGhpzGy2eSUTAwXYmrpFGVKAir3J5X_Z9jofgY8epXU7wQ"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know",
+          "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
+          "publisher": "Al Jazeera",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXS4UtJgGZkyf9S23EdxnsDFa3vMY_ikZyCL-Zqy9zsFX4A49bh0vV2pRa3dQ"
+        }
+      ]
+    },
+    {
+      "query": "guatemala",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T11:30:00Z",
+      "related_news_urls": [
+        "https://www.foxweather.com/lifestyle/ancient-maya-tombs-skeletons-artifacts-guatemala",
+        "https://abcnews.com/GMA/News/national-geographic-explorers-unearth-2-ancient-mayan-tombs/story?id=138629297",
+        "https://www.dw.com/en/guatemala-unveils-discovery-of-rare-intact-maya-royal-tombs/a-80137286"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5V3aGMEXimvyO-sAvBQFPUsFlaGj07jhkXC9tayhI-BkWLg4W0uclcFOAvmc",
+      "image_credit": "FOX Weather",
+      "news": [
+        {
+          "url": "https://www.foxweather.com/lifestyle/ancient-maya-tombs-skeletons-artifacts-guatemala",
+          "title": "Photos: Ancient Maya tombs unearthed in Guatemala reveal more than 90 skeletons, preserved artifacts",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5V3aGMEXimvyO-sAvBQFPUsFlaGj07jhkXC9tayhI-BkWLg4W0uclcFOAvmc"
+        },
+        {
+          "url": "https://abcnews.com/GMA/News/national-geographic-explorers-unearth-2-ancient-mayan-tombs/story?id=138629297",
+          "title": "National Geographic explorers unearth 2 ancient Mayan tombs",
+          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwDc0rq997wp5s9ovLJC_w35Yp2cfHljRQAhrBAyzh5hkHUAVMrXCo6SNwLYc"
+        },
+        {
+          "url": "https://www.dw.com/en/guatemala-unveils-discovery-of-rare-intact-maya-royal-tombs/a-80137286",
+          "title": "Maya discoveries in Guatemala shed light on royal burials and ancient ties to central Mexico",
+          "publisher": "DW.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRV7bxw_61A5Tox_X_UykpvWeE4oDsWOh11xW8PS7YpnFG7xr5Ca4rkne5LpEU"
+        }
+      ]
+    },
+    {
+      "query": "weather today",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T11:20:00Z",
+      "related_news_urls": [
+        "https://www.whec.com/local/yellow-alert-thousands-remain-without-power-utility-poles-and-trees-down-after-strong-winds/",
+        "https://cnycentral.com/news/local/high-wind-gusts-will-continue-overnight-with-tree-damage-likely-and-some-power-outages",
+        "https://www.syracuse.com/weather/2026/12/winds-gusting-to-50-mph-expected-to-hit-central-ny.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwt7Tt7NVVy-CPxrlLvNX48u4NLuiqFgQiee8Akm6Q3GWxDLEdG0xJTIzKcl4",
+      "image_credit": "WHEC.com",
+      "news": [
+        {
+          "url": "https://www.whec.com/local/yellow-alert-thousands-remain-without-power-utility-poles-and-trees-down-after-strong-winds/",
+          "title": "Yellow Alert: Thousands remain without power; Utility poles and trees down after strong winds",
+          "publisher": "WHEC.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwt7Tt7NVVy-CPxrlLvNX48u4NLuiqFgQiee8Akm6Q3GWxDLEdG0xJTIzKcl4"
+        },
+        {
+          "url": "https://cnycentral.com/news/local/high-wind-gusts-will-continue-overnight-with-tree-damage-likely-and-some-power-outages",
+          "title": "High wind gusts will continue overnight with tree damage likely and some power outages",
+          "publisher": "WSTM",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMhu2qORG6qEU4hz04crOCQXc7s0sD23Sr2a97YPVtqrHjQDj-2c2vZVu00co"
+        },
+        {
+          "url": "https://www.syracuse.com/weather/2026/12/winds-gusting-to-50-mph-expected-to-hit-central-ny.html",
+          "title": "Winds gusting to 50 mph expected to hit Central NY",
+          "publisher": "Syracuse.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcBeDASe0t_MkJlgSHg0KPn81X-x_Zg1CLadB-sd1zJcJJ2SpBj9iRv85gG_M"
+        }
+      ]
+    },
+    {
+      "query": "why are flags at half mast today",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T11:20:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/pearl-harbor-85th-anniversary-5d76732a2a4998344be81eea35ab8a3a",
+        "https://www.12news.com/article/news/local/arizona/why-are-flags-at-half-staff-arizona-national-pearl-harbor-remembrance-day-85-years-later/75-9e583e07-ad87-4287-a454-9aa9a2c09c88",
+        "https://www.whas11.com/article/news/kentucky/kentucky-governor-andy-beshear-orders-flags-lowered-half-staff-monday-pearl-harbor/417-b44861f2-6afe-42f7-9d73-d98900e29836"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbMh1834WKezqqkkKRmSTwIg_AAPdphIMnG9btbl61htA0gXKzGclFpo2Yqro",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/pearl-harbor-85th-anniversary-5d76732a2a4998344be81eea35ab8a3a",
+          "title": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbMh1834WKezqqkkKRmSTwIg_AAPdphIMnG9btbl61htA0gXKzGclFpo2Yqro"
+        },
+        {
+          "url": "https://www.12news.com/article/news/local/arizona/why-are-flags-at-half-staff-arizona-national-pearl-harbor-remembrance-day-85-years-later/75-9e583e07-ad87-4287-a454-9aa9a2c09c88",
+          "title": "Why are flags at half-staff?",
+          "publisher": "12News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGaiHiZCT-_ivyEILVEosllmDQ5IdYeKmt3jadaaNn3nLMYai1I98Zl3XwyVw"
+        },
+        {
+          "url": "https://www.whas11.com/article/news/kentucky/kentucky-governor-andy-beshear-orders-flags-lowered-half-staff-monday-pearl-harbor/417-b44861f2-6afe-42f7-9d73-d98900e29836",
+          "title": "Kentucky Gov. Andy Beshear orders flags lowered to half-staff on Monday",
+          "publisher": "WHAS11",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFM89DXTG2jgqDi7Mk8JRM8WB2q3q3d0s-wTvVRrC_Tfdl0UsGsTNZgs3sA5A"
+        }
+      ]
+    },
+    {
+      "query": "usher yung miami goyard bag performance",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T11:20:00Z",
+      "related_news_urls": [
+        "https://www.complex.com/music/a/jaelaniturnerwilliams/usher-yung-miami-goyard-bag-spend-dat-rb-tour",
+        "https://theshaderoom.com/usher-surprises-yung-miami-gift-goyard-bag-tour-stop-video-the-shade-room/",
+        "https://demokratis.co.id/en/usher-yung-miami-stage-gift"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3g19g8fRxQ0wCi3HXAcog4LoZeKFIZk7kzz6EjcFg38wBOEiAa42mBRqYYNU",
+      "image_credit": "Complex",
+      "news": [
+        {
+          "url": "https://www.complex.com/music/a/jaelaniturnerwilliams/usher-yung-miami-goyard-bag-spend-dat-rb-tour",
+          "title": "Usher Gifts Yung Miami a Goyard, Throws Cash During \"Spend Dat\" Performance",
+          "publisher": "Complex",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3g19g8fRxQ0wCi3HXAcog4LoZeKFIZk7kzz6EjcFg38wBOEiAa42mBRqYYNU"
+        },
+        {
+          "url": "https://theshaderoom.com/usher-surprises-yung-miami-gift-goyard-bag-tour-stop-video-the-shade-room/",
+          "title": "Spent Dat! Usher Turns Yung Miami's Hit Song Into Reality With Surprise Gift During 'R&B Tour' Stop (VIDEOS)",
+          "publisher": "The Shade Room",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTam6MFn9y-1Q686kLOVdU-95YAbOYuSgHMV0U2cZKpt9cM6rU0iQSCInoGUok"
+        },
+        {
+          "url": "https://demokratis.co.id/en/usher-yung-miami-stage-gift",
+          "title": "Usher Gifts Yung Miami a Goyard Bag During Miami Performance",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3eJJI1MXUDNcY3YbRCbAChcjTKVL9jHWTITdGPM0nWVafh5GxvaQy7enFKQw"
+        }
+      ]
+    },
+    {
+      "query": "golden globe nominations 2027",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T11:10:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/",
+        "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/",
+        "https://www.nbcnews.com/pop-culture/pop-culture-news/golden-globes-nominations-2027-list-movies-tv-shows-rcna612262"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnEyfPDpucW-DD-gagf8lSq2YWfLlRdK1H3y65GgP7zQA9CBOrTsAUUbzeCmo",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/",
+          "title": "Golden Globes Nominations 2027 (Updating Live)",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnEyfPDpucW-DD-gagf8lSq2YWfLlRdK1H3y65GgP7zQA9CBOrTsAUUbzeCmo"
         },
         {
           "url": "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/",
@@ -33,326 +348,11 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMtjWpuoB3lBv5FQWr16EOo03ladqnoiUFl9X2iPhWuWmTp_4rHe7bTmysESA"
         },
         {
-          "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/",
-          "title": "Golden Globes Nominations 2027 (Updating Live)",
-          "publisher": "Variety",
+          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/golden-globes-nominations-2027-list-movies-tv-shows-rcna612262",
+          "title": "Golden Globes nomination 2027 hopefuls include ‘The Odyssey,’ ‘Dune: Part Three’",
+          "publisher": "NBC News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnEyfPDpucW-DD-gagf8lSq2YWfLlRdK1H3y65GgP7zQA9CBOrTsAUUbzeCmo"
-        }
-      ]
-    },
-    {
-      "query": "sa vs ban",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T11:00:00Z",
-      "related_news_urls": [
-        "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview",
-        "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-jersey-vs-uganda--pwh1s",
-        "https://www.newagebd.net/post/cricket/325732/tigers-seek-consolation-win"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-gwGWlkooTKDyMzzcsp5VTsn79n8jZForEmwaC-mEhlQoWES-rSDKEAbRWgA",
-      "image_credit": "Cricinfo",
-      "news": [
-        {
-          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview",
-          "title": "SA vs BAN 2026/27, SA vs BAN 3rd ODI Match Preview - Deflated Bangladesh desperate to get on the board",
-          "publisher": "Cricinfo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-gwGWlkooTKDyMzzcsp5VTsn79n8jZForEmwaC-mEhlQoWES-rSDKEAbRWgA"
-        },
-        {
-          "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-jersey-vs-uganda--pwh1s",
-          "title": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
-          "publisher": "Decrypt",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7l-LvCSUYCyzStLe0lRGVufxEiXsHAmVJcD7PKzfC6lOk24RA1CyTFbKri0"
-        },
-        {
-          "url": "https://www.newagebd.net/post/cricket/325732/tigers-seek-consolation-win",
-          "title": "Tigers seek consolation win",
-          "publisher": "New Age BD",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJHpsZKAhE0O2Gy4CIpISSf6wExvCaOulaUlJy91c8-G3KvKf-UJAg7cIdrzI"
-        }
-      ]
-    },
-    {
-      "query": "pilot",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-07T11:00:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
-        "https://abc7.com/videoClip/20126412/",
-        "https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh8eLr1ettKlZf52mtcKSSJqwwWdLnvnnFavqyy_oO0FbuXjmlZZcFJyRjLcU",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
-          "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh8eLr1ettKlZf52mtcKSSJqwwWdLnvnnFavqyy_oO0FbuXjmlZZcFJyRjLcU"
-        },
-        {
-          "url": "https://abc7.com/videoClip/20126412/",
-          "title": "US military says F-16 went down in the Mideast after 'incorrect targeting' by another US aircraft",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXI-6MB36cTuBci6oL2idCBcHGOdSS5owBCDKWtF91134UEkwFsHZoaRkusuU"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire",
-          "title": "US military says friendly fire likely downed fighter jet near Strait of Hormuz",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFf3OCISP5XXkWbqVs4qRLSjuy25jKYVyhGswjMnQMugJt4RoAUBNKVSUa6D0"
-        }
-      ]
-    },
-    {
-      "query": "today's weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T11:00:00Z",
-      "related_news_urls": [
-        "https://www.guelphtoday.com/good-morning/good-morning-guelph-heres-todays-weather-13086099",
-        "https://www.cambridgetoday.ca/good-morning/good-morning-cambridge-heres-todays-weather-13088798",
-        "https://www.elorafergustoday.com/good-morning/good-morning-elora-fergus-heres-todays-weather-13088373"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNpgqhd8EELxCeXh_coPKW8gXw3h-79B9N2vYX1oeoVf4_TKPqKGVdmza15rc",
-      "image_credit": "Guelph News",
-      "news": [
-        {
-          "url": "https://www.guelphtoday.com/good-morning/good-morning-guelph-heres-todays-weather-13086099",
-          "title": "Good morning, Guelph! Here's today's weather!",
-          "publisher": "Guelph News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNpgqhd8EELxCeXh_coPKW8gXw3h-79B9N2vYX1oeoVf4_TKPqKGVdmza15rc"
-        },
-        {
-          "url": "https://www.cambridgetoday.ca/good-morning/good-morning-cambridge-heres-todays-weather-13088798",
-          "title": "Good morning, Cambridge! Here's today's weather!",
-          "publisher": "CambridgeToday.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGou77wVN8e5C8MELGU5f3GLAmrXnF7ZHGK2TottQt9tPzB9vHRRJz2ZrnNcw"
-        },
-        {
-          "url": "https://www.elorafergustoday.com/good-morning/good-morning-elora-fergus-heres-todays-weather-13088373",
-          "title": "Good morning, Elora & Fergus! Here's today's weather!",
-          "publisher": "EloraFergusToday.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0saIaZZuKaJIJ3_zm8fUNeEb-cMFxJ00gqOEW5sekZ9ab7aif94PkC64qccY"
-        }
-      ]
-    },
-    {
-      "query": "north carolina",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-07T10:50:00Z",
-      "related_news_urls": [
-        "https://goheels.com/news/2026/12/6/mens-basketball-lucas-butler-rapid-reactions",
-        "https://chapelboro.com/sports/youre-not-working-hard-enough-michael-malones-challenge-to-terrence-brown-inspires-season-best-performance",
-        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401902284"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhFotkKUJXnMkzhl9KnqeNRd-aNs7-a2OepI7PYPd30XQNIIY4c2lgWbcKDMY",
-      "image_credit": "University of North Carolina Athletics",
-      "news": [
-        {
-          "url": "https://goheels.com/news/2026/12/6/mens-basketball-lucas-butler-rapid-reactions",
-          "title": "Lucas: Butler Rapid Reactions - University of North Carolina Athletics",
-          "publisher": "University of North Carolina Athletics",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhFotkKUJXnMkzhl9KnqeNRd-aNs7-a2OepI7PYPd30XQNIIY4c2lgWbcKDMY"
-        },
-        {
-          "url": "https://chapelboro.com/sports/youre-not-working-hard-enough-michael-malones-challenge-to-terrence-brown-inspires-season-best-performance",
-          "title": "'You're Not Working Hard Enough': Michael Malone's Challenge to Terrence Brown Inspires Season-Best Performance",
-          "publisher": "Chapelboro.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxpGBZPeX1BT5ei-7kA9w2MP3VK77dXynr-88Q6HZDAmukN4Sp7dg6O3k2NGA"
-        },
-        {
-          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401902284",
-          "title": "North Carolina 84-80 Butler (Dec 6, 2026) Game Recap",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-e1bnJ-upCV5io-6nufI0Vn0__PG2qP9dK9U4fzDkFyL-Wv2QIOPFO7e4ZeQ"
-        }
-      ]
-    },
-    {
-      "query": "boston weather",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T10:50:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/06/metro/massachusetts-monday-forecast-rain-storm/",
-        "https://www.wcvb.com/article/video-monday-morning-rain-and-wind-1796638910/74627508",
-        "https://turnto10.com/weather/weather-blog/heavy-rain-and-gusty-winds-to-impact-monday-mornings-commute"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSakpLfX6vpND0sowAs4xzAFa7VZzmYnPGv1b1KfjsHYghMt-MoIic6yGoFTFc",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/06/metro/massachusetts-monday-forecast-rain-storm/",
-          "title": "Storm bringing some soaking rain, gusty winds Monday morning amid spring-like temperatures",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSakpLfX6vpND0sowAs4xzAFa7VZzmYnPGv1b1KfjsHYghMt-MoIic6yGoFTFc"
-        },
-        {
-          "url": "https://www.wcvb.com/article/video-monday-morning-rain-and-wind-1796638910/74627508",
-          "title": "Video: Monday morning rain and wind",
-          "publisher": "WCVB",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzlxE_9jD6yu56JqbgaRlBArJfu5tpOMICz1jo7dpZHJ-lJol4M3g1ykDklkY"
-        },
-        {
-          "url": "https://turnto10.com/weather/weather-blog/heavy-rain-and-gusty-winds-to-impact-monday-mornings-commute",
-          "title": "Weather Alert: Heavy rain and gusty winds to impact Monday morning's commute",
-          "publisher": "WJAR",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQinngFf3xWaiQaarEmPpTMz34O6rDsp7jSN8h1ixDriYCB_BY84-_WXNTWZrI"
-        }
-      ]
-    },
-    {
-      "query": "costco stock",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T10:50:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/costco-stock-could-reach-price-210502632.html",
-        "https://www.barchart.com/story/news/9162515/the-microsoft-outage-just-gave-costco-stock-a-major-boost-heres-why-cost-bulls-are-excited",
-        "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Cr2Ei28JRYTeBXGIGYxgxjeEzyP2yd1mt9f2bME2CMWwuZGXOupC6WpXOTY",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-could-reach-price-210502632.html",
-          "title": "Costco Stock Could Reach This Price by December 2027. But That's Not the Whole Story.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Cr2Ei28JRYTeBXGIGYxgxjeEzyP2yd1mt9f2bME2CMWwuZGXOupC6WpXOTY"
-        },
-        {
-          "url": "https://www.barchart.com/story/news/9162515/the-microsoft-outage-just-gave-costco-stock-a-major-boost-heres-why-cost-bulls-are-excited",
-          "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here’s Why COST Bulls Are Excited.",
-          "publisher": "Barchart.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTN1q_ckLEuK6_6txw_0cNwJ4ndG0SyFnC3n-a3OLpvt1D7Gm1njUen4I_u7Ns"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/",
-          "title": "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYSGrtSH0cFqWmkYwJycIgKO1DKFKp1ClsKEIx-djA--54pwD0ZJ9-IRsOWH8"
-        }
-      ]
-    },
-    {
-      "query": "nyt connections hints today",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T10:50:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/crosswords/connections-companion-1275.html",
-        "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-7-2026",
-        "https://lifehacker.com/entertainment/nyt-connections-answer-today-december-6-2026"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbA3YGMt-bkCacghORfcvljx46wScgK0bRweDGvJ8x1fY77pjPJetqIra1Ftg",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/crosswords/connections-companion-1275.html",
-          "title": "NYT Connections Answers for December 7, 2026",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbA3YGMt-bkCacghORfcvljx46wScgK0bRweDGvJ8x1fY77pjPJetqIra1Ftg"
-        },
-        {
-          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-7-2026",
-          "title": "NYT Connections hints today: Meanings for each word for Dec. 7, 2026",
-          "publisher": "Mashable",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY"
-        },
-        {
-          "url": "https://lifehacker.com/entertainment/nyt-connections-answer-today-december-6-2026",
-          "title": "Today's NYT Connections Hints (and Answer) for Sunday, December 6, 2026",
-          "publisher": "Lifehacker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7DoKwRYShFdD4dpuf-7w0ZHPE-k7PrDe6gnMoa-QpAsgHDehllAf5JLh7NVs"
-        }
-      ]
-    },
-    {
-      "query": "uncle nearest",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T10:40:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html",
-        "https://www.dallasnews.com/news/crime/article/uncle-nearest-whiskey-founder-fawn-weaver-held-22567238.php",
-        "https://people.com/fawn-weaver-ex-ceo-of-uncle-nearest-once-estimated-to-be-worth-over-usd1b-detained-texas-12347473"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmTBuxqWGEcjkFZaZDPyLWocxzfuM2Tro2dozsNDvPonESu3ENaAod0CvIKnE",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html",
-          "title": "Founder of Uncle Nearest, an Embattled Whiskey Company, Is Arrested",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmTBuxqWGEcjkFZaZDPyLWocxzfuM2Tro2dozsNDvPonESu3ENaAod0CvIKnE"
-        },
-        {
-          "url": "https://www.dallasnews.com/news/crime/article/uncle-nearest-whiskey-founder-fawn-weaver-held-22567238.php",
-          "title": "Uncle Nearest whiskey founder Fawn Weaver held in Irving jail",
-          "publisher": "Dallas News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp2_0PTrz4jsGFDnqxhmGqJRC9IiwbD8sTGPqhm91ca7yztawgpduVSndZxgw"
-        },
-        {
-          "url": "https://people.com/fawn-weaver-ex-ceo-of-uncle-nearest-once-estimated-to-be-worth-over-usd1b-detained-texas-12347473",
-          "title": "Ex-CEO of Uncle Nearest, the Whiskey Empire Once Estimated to Be Worth $1.1B, Detained in Texas",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR-3KV_3fig4gVXbvsHZFJXyYlRqLXbAOugHimmOTZXjppjatNQFmqqGXnCmw"
-        }
-      ]
-    },
-    {
-      "query": "wral",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T10:40:00Z",
-      "related_news_urls": [
-        "https://www.wral.com/news/local/morrisville-apartment-complex-scene-chapel-hill-road-december-2026/",
-        "https://finance.yahoo.com/small-business/articles/migoo-helps-small-marketing-teams-082000517.html",
-        "https://startupfortune.com/lowest-cost-ai-video-generator-what-a-finished-video-really-costs-and-where-goviral-comes-in/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSPwJcT3mACVIYJqMZQvFyY7E8907cBua_JhkUR1ZRUpP0kBubNHv2a0aeDvw",
-      "image_credit": "WRAL",
-      "news": [
-        {
-          "url": "https://www.wral.com/news/local/morrisville-apartment-complex-scene-chapel-hill-road-december-2026/",
-          "title": "Morrisville and Cary police respond to neighborhood off Chapel Hill Road",
-          "publisher": "WRAL",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSPwJcT3mACVIYJqMZQvFyY7E8907cBua_JhkUR1ZRUpP0kBubNHv2a0aeDvw"
-        },
-        {
-          "url": "https://finance.yahoo.com/small-business/articles/migoo-helps-small-marketing-teams-082000517.html",
-          "title": "Migoo Helps Small Marketing Teams Create AI Video Ads Without a Dedicated Video Editor",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNghLTeUko9glRv92ePPqCZU0fX0tb5VD3kkJJh221oiSrY_Yxyw6_xcVG-ZU"
-        },
-        {
-          "url": "https://startupfortune.com/lowest-cost-ai-video-generator-what-a-finished-video-really-costs-and-where-goviral-comes-in/",
-          "title": "Lowest Cost AI Video Generator? What a Finished Video Really Costs, and Where GoViral Comes In",
-          "publisher": "Startup Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmo4ZCQJ50P656yp6XEPJILA1JJaNBl9vwhJrg19btyU5bM2u0A1c1vVRw5FE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYPyST4MSKHPRAAvqil7VIBcslqC1uOKPz7HCKc_j8Gw9wKLQ2KGzzqHBiN_0"
         }
       ]
     }
