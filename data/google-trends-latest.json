@@ -3,41 +3,286 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T11:01:27.010416Z",
+  "checked_at": "2026-12-07T11:31:08.078550Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "what is the latest news on the us naval blockade of iran?",
+      "query": "golden globe nominations 2027",
       "approx_searches": "100+",
-      "published_at": "2026-12-07T10:40:00Z",
+      "published_at": "2026-12-07T11:10:00Z",
       "related_news_urls": [
-        "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50",
-        "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-        "https://www.arabnews.com/middle-east/commercial-tanker-in-gulf-of-oman-disabled-by-us-military-3015481"
+        "https://www.cnn.com/2026/12/07/entertainment/video/golden-globes-nominations-monday-segun-oduolowu120712aseg2-cnni-entertainment-fast",
+        "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/",
+        "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyJxu5T4iQf0MC8bR4bcrdfEwgk5tZtcima2So3UMG28Kqw9oszcYV0ddLenk",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhIfmBg6Rayx0txW3Evw5alczNWfLq9gfFEowm3-DBu56AmmzFzRynY-2FUm0",
+      "image_credit": "CNN",
       "news": [
         {
-          "url": "https://apnews.com/article/israel-gaza-iran-houthis-december-6-2026-a6899749279cb2e7559f0537c5798c50",
-          "title": "US military hits tanker trying to evade its blockade of Iranian ports, and other Mideast news",
-          "publisher": "AP News",
+          "url": "https://www.cnn.com/2026/12/07/entertainment/video/golden-globes-nominations-monday-segun-oduolowu120712aseg2-cnni-entertainment-fast",
+          "title": "Golden Globes nominations to be announced in coming hours",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyJxu5T4iQf0MC8bR4bcrdfEwgk5tZtcima2So3UMG28Kqw9oszcYV0ddLenk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhIfmBg6Rayx0txW3Evw5alczNWfLq9gfFEowm3-DBu56AmmzFzRynY-2FUm0"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-          "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-          "publisher": "CNBC",
+          "url": "https://goldenglobes.com/articles/cara-delevingne-and-mike-colter-to-present-nominees-in-all-categories-for-the-84th-annual-golden-globes/",
+          "title": "Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes",
+          "publisher": "Golden Globes",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaVeRU_tzHZx5Yq6blBwTjI8WyAwOJttIdneMQ9zQfXEzqnAc49zqVnW6N7qU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMtjWpuoB3lBv5FQWr16EOo03ladqnoiUFl9X2iPhWuWmTp_4rHe7bTmysESA"
         },
         {
-          "url": "https://www.arabnews.com/middle-east/commercial-tanker-in-gulf-of-oman-disabled-by-us-military-3015481",
-          "title": "Commercial tanker in Gulf of Oman disabled by US military",
-          "publisher": "Arab News",
+          "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/",
+          "title": "Golden Globes Nominations 2027 (Updating Live)",
+          "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6jFZ9pKTWm1Y-1jf4Nltzo51U0COYHPRNQDuiO8zoT6RCVV0M_NnGRziQqXI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnEyfPDpucW-DD-gagf8lSq2YWfLlRdK1H3y65GgP7zQA9CBOrTsAUUbzeCmo"
+        }
+      ]
+    },
+    {
+      "query": "sa vs ban",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T11:00:00Z",
+      "related_news_urls": [
+        "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview",
+        "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-jersey-vs-uganda--pwh1s",
+        "https://www.newagebd.net/post/cricket/325732/tigers-seek-consolation-win"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-gwGWlkooTKDyMzzcsp5VTsn79n8jZForEmwaC-mEhlQoWES-rSDKEAbRWgA",
+      "image_credit": "Cricinfo",
+      "news": [
+        {
+          "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview",
+          "title": "SA vs BAN 2026/27, SA vs BAN 3rd ODI Match Preview - Deflated Bangladesh desperate to get on the board",
+          "publisher": "Cricinfo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-gwGWlkooTKDyMzzcsp5VTsn79n8jZForEmwaC-mEhlQoWES-rSDKEAbRWgA"
+        },
+        {
+          "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-jersey-vs-uganda--pwh1s",
+          "title": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
+          "publisher": "Decrypt",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7l-LvCSUYCyzStLe0lRGVufxEiXsHAmVJcD7PKzfC6lOk24RA1CyTFbKri0"
+        },
+        {
+          "url": "https://www.newagebd.net/post/cricket/325732/tigers-seek-consolation-win",
+          "title": "Tigers seek consolation win",
+          "publisher": "New Age BD",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJHpsZKAhE0O2Gy4CIpISSf6wExvCaOulaUlJy91c8-G3KvKf-UJAg7cIdrzI"
+        }
+      ]
+    },
+    {
+      "query": "pilot",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-07T11:00:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
+        "https://abc7.com/videoClip/20126412/",
+        "https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh8eLr1ettKlZf52mtcKSSJqwwWdLnvnnFavqyy_oO0FbuXjmlZZcFJyRjLcU",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
+          "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh8eLr1ettKlZf52mtcKSSJqwwWdLnvnnFavqyy_oO0FbuXjmlZZcFJyRjLcU"
+        },
+        {
+          "url": "https://abc7.com/videoClip/20126412/",
+          "title": "US military says F-16 went down in the Mideast after 'incorrect targeting' by another US aircraft",
+          "publisher": "ABC7 Los Angeles",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXI-6MB36cTuBci6oL2idCBcHGOdSS5owBCDKWtF91134UEkwFsHZoaRkusuU"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire",
+          "title": "US military says friendly fire likely downed fighter jet near Strait of Hormuz",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFf3OCISP5XXkWbqVs4qRLSjuy25jKYVyhGswjMnQMugJt4RoAUBNKVSUa6D0"
+        }
+      ]
+    },
+    {
+      "query": "today's weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T11:00:00Z",
+      "related_news_urls": [
+        "https://www.guelphtoday.com/good-morning/good-morning-guelph-heres-todays-weather-13086099",
+        "https://www.cambridgetoday.ca/good-morning/good-morning-cambridge-heres-todays-weather-13088798",
+        "https://www.elorafergustoday.com/good-morning/good-morning-elora-fergus-heres-todays-weather-13088373"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNpgqhd8EELxCeXh_coPKW8gXw3h-79B9N2vYX1oeoVf4_TKPqKGVdmza15rc",
+      "image_credit": "Guelph News",
+      "news": [
+        {
+          "url": "https://www.guelphtoday.com/good-morning/good-morning-guelph-heres-todays-weather-13086099",
+          "title": "Good morning, Guelph! Here's today's weather!",
+          "publisher": "Guelph News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNpgqhd8EELxCeXh_coPKW8gXw3h-79B9N2vYX1oeoVf4_TKPqKGVdmza15rc"
+        },
+        {
+          "url": "https://www.cambridgetoday.ca/good-morning/good-morning-cambridge-heres-todays-weather-13088798",
+          "title": "Good morning, Cambridge! Here's today's weather!",
+          "publisher": "CambridgeToday.ca",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGou77wVN8e5C8MELGU5f3GLAmrXnF7ZHGK2TottQt9tPzB9vHRRJz2ZrnNcw"
+        },
+        {
+          "url": "https://www.elorafergustoday.com/good-morning/good-morning-elora-fergus-heres-todays-weather-13088373",
+          "title": "Good morning, Elora & Fergus! Here's today's weather!",
+          "publisher": "EloraFergusToday.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0saIaZZuKaJIJ3_zm8fUNeEb-cMFxJ00gqOEW5sekZ9ab7aif94PkC64qccY"
+        }
+      ]
+    },
+    {
+      "query": "north carolina",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-07T10:50:00Z",
+      "related_news_urls": [
+        "https://goheels.com/news/2026/12/6/mens-basketball-lucas-butler-rapid-reactions",
+        "https://chapelboro.com/sports/youre-not-working-hard-enough-michael-malones-challenge-to-terrence-brown-inspires-season-best-performance",
+        "https://www.espn.com/mens-college-basketball/recap/_/gameId/401902284"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhFotkKUJXnMkzhl9KnqeNRd-aNs7-a2OepI7PYPd30XQNIIY4c2lgWbcKDMY",
+      "image_credit": "University of North Carolina Athletics",
+      "news": [
+        {
+          "url": "https://goheels.com/news/2026/12/6/mens-basketball-lucas-butler-rapid-reactions",
+          "title": "Lucas: Butler Rapid Reactions - University of North Carolina Athletics",
+          "publisher": "University of North Carolina Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhFotkKUJXnMkzhl9KnqeNRd-aNs7-a2OepI7PYPd30XQNIIY4c2lgWbcKDMY"
+        },
+        {
+          "url": "https://chapelboro.com/sports/youre-not-working-hard-enough-michael-malones-challenge-to-terrence-brown-inspires-season-best-performance",
+          "title": "'You're Not Working Hard Enough': Michael Malone's Challenge to Terrence Brown Inspires Season-Best Performance",
+          "publisher": "Chapelboro.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxpGBZPeX1BT5ei-7kA9w2MP3VK77dXynr-88Q6HZDAmukN4Sp7dg6O3k2NGA"
+        },
+        {
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401902284",
+          "title": "North Carolina 84-80 Butler (Dec 6, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-e1bnJ-upCV5io-6nufI0Vn0__PG2qP9dK9U4fzDkFyL-Wv2QIOPFO7e4ZeQ"
+        }
+      ]
+    },
+    {
+      "query": "boston weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T10:50:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/06/metro/massachusetts-monday-forecast-rain-storm/",
+        "https://www.wcvb.com/article/video-monday-morning-rain-and-wind-1796638910/74627508",
+        "https://turnto10.com/weather/weather-blog/heavy-rain-and-gusty-winds-to-impact-monday-mornings-commute"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSakpLfX6vpND0sowAs4xzAFa7VZzmYnPGv1b1KfjsHYghMt-MoIic6yGoFTFc",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/06/metro/massachusetts-monday-forecast-rain-storm/",
+          "title": "Storm bringing some soaking rain, gusty winds Monday morning amid spring-like temperatures",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSakpLfX6vpND0sowAs4xzAFa7VZzmYnPGv1b1KfjsHYghMt-MoIic6yGoFTFc"
+        },
+        {
+          "url": "https://www.wcvb.com/article/video-monday-morning-rain-and-wind-1796638910/74627508",
+          "title": "Video: Monday morning rain and wind",
+          "publisher": "WCVB",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzlxE_9jD6yu56JqbgaRlBArJfu5tpOMICz1jo7dpZHJ-lJol4M3g1ykDklkY"
+        },
+        {
+          "url": "https://turnto10.com/weather/weather-blog/heavy-rain-and-gusty-winds-to-impact-monday-mornings-commute",
+          "title": "Weather Alert: Heavy rain and gusty winds to impact Monday morning's commute",
+          "publisher": "WJAR",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQinngFf3xWaiQaarEmPpTMz34O6rDsp7jSN8h1ixDriYCB_BY84-_WXNTWZrI"
+        }
+      ]
+    },
+    {
+      "query": "costco stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-07T10:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/costco-stock-could-reach-price-210502632.html",
+        "https://www.barchart.com/story/news/9162515/the-microsoft-outage-just-gave-costco-stock-a-major-boost-heres-why-cost-bulls-are-excited",
+        "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Cr2Ei28JRYTeBXGIGYxgxjeEzyP2yd1mt9f2bME2CMWwuZGXOupC6WpXOTY",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-could-reach-price-210502632.html",
+          "title": "Costco Stock Could Reach This Price by December 2027. But That's Not the Whole Story.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Cr2Ei28JRYTeBXGIGYxgxjeEzyP2yd1mt9f2bME2CMWwuZGXOupC6WpXOTY"
+        },
+        {
+          "url": "https://www.barchart.com/story/news/9162515/the-microsoft-outage-just-gave-costco-stock-a-major-boost-heres-why-cost-bulls-are-excited",
+          "title": "The Microsoft Outage Just Gave Costco Stock a Major Boost. Here’s Why COST Bulls Are Excited.",
+          "publisher": "Barchart.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTN1q_ckLEuK6_6txw_0cNwJ4ndG0SyFnC3n-a3OLpvt1D7Gm1njUen4I_u7Ns"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/",
+          "title": "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYSGrtSH0cFqWmkYwJycIgKO1DKFKp1ClsKEIx-djA--54pwD0ZJ9-IRsOWH8"
+        }
+      ]
+    },
+    {
+      "query": "nyt connections hints today",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T10:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/06/crosswords/connections-companion-1275.html",
+        "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-7-2026",
+        "https://lifehacker.com/entertainment/nyt-connections-answer-today-december-6-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbA3YGMt-bkCacghORfcvljx46wScgK0bRweDGvJ8x1fY77pjPJetqIra1Ftg",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/06/crosswords/connections-companion-1275.html",
+          "title": "NYT Connections Answers for December 7, 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbA3YGMt-bkCacghORfcvljx46wScgK0bRweDGvJ8x1fY77pjPJetqIra1Ftg"
+        },
+        {
+          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-7-2026",
+          "title": "NYT Connections hints today: Meanings for each word for Dec. 7, 2026",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY"
+        },
+        {
+          "url": "https://lifehacker.com/entertainment/nyt-connections-answer-today-december-6-2026",
+          "title": "Today's NYT Connections Hints (and Answer) for Sunday, December 6, 2026",
+          "publisher": "Lifehacker",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7DoKwRYShFdD4dpuf-7w0ZHPE-k7PrDe6gnMoa-QpAsgHDehllAf5JLh7NVs"
         }
       ]
     },
@@ -47,8 +292,8 @@
       "published_at": "2026-12-07T10:40:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/06/dining/drinks/uncle-nearest-fawn-weaver-arrested.html",
-        "https://mcobserver.news/news/irving-police-confirm-fawn-weaver-being-held-at-fbis-request/",
-        "https://www.kentucky.com/lexgoeat/bourbon/article318415911.html"
+        "https://www.dallasnews.com/news/crime/article/uncle-nearest-whiskey-founder-fawn-weaver-held-22567238.php",
+        "https://people.com/fawn-weaver-ex-ceo-of-uncle-nearest-once-estimated-to-be-worth-over-usd1b-detained-texas-12347473"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmTBuxqWGEcjkFZaZDPyLWocxzfuM2Tro2dozsNDvPonESu3ENaAod0CvIKnE",
       "image_credit": "The New York Times",
@@ -61,18 +306,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmTBuxqWGEcjkFZaZDPyLWocxzfuM2Tro2dozsNDvPonESu3ENaAod0CvIKnE"
         },
         {
-          "url": "https://mcobserver.news/news/irving-police-confirm-fawn-weaver-being-held-at-fbis-request/",
-          "title": "Irving police confirm Fawn Weaver being held at FBI’s request",
-          "publisher": "Moore County Observer",
+          "url": "https://www.dallasnews.com/news/crime/article/uncle-nearest-whiskey-founder-fawn-weaver-held-22567238.php",
+          "title": "Uncle Nearest whiskey founder Fawn Weaver held in Irving jail",
+          "publisher": "Dallas News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxKt28ySk7RG0M92yIMizR-37ghji6AmdoySIomBA0uhUd_5knLacJ65JC4mM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp2_0PTrz4jsGFDnqxhmGqJRC9IiwbD8sTGPqhm91ca7yztawgpduVSndZxgw"
         },
         {
-          "url": "https://www.kentucky.com/lexgoeat/bourbon/article318415911.html",
-          "title": "Founder of troubled whiskey brand arrested, held in Texas jail for FBI",
-          "publisher": "Lexington Herald Leader",
+          "url": "https://people.com/fawn-weaver-ex-ceo-of-uncle-nearest-once-estimated-to-be-worth-over-usd1b-detained-texas-12347473",
+          "title": "Ex-CEO of Uncle Nearest, the Whiskey Empire Once Estimated to Be Worth $1.1B, Detained in Texas",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwemmPOBKg52j-GO72b22T72D44bo5Q17uJ5-9BRGHaLdcqZrjqDJeAakZOYI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR-3KV_3fig4gVXbvsHZFJXyYlRqLXbAOugHimmOTZXjppjatNQFmqqGXnCmw"
         }
       ]
     },
@@ -81,19 +326,19 @@
       "approx_searches": "100+",
       "published_at": "2026-12-07T10:40:00Z",
       "related_news_urls": [
-        "https://www.wral.com/news/investigates/hazardous-home-sampson-county-reported-abuse-december-2026/",
+        "https://www.wral.com/news/local/morrisville-apartment-complex-scene-chapel-hill-road-december-2026/",
         "https://finance.yahoo.com/small-business/articles/migoo-helps-small-marketing-teams-082000517.html",
         "https://startupfortune.com/lowest-cost-ai-video-generator-what-a-finished-video-really-costs-and-where-goviral-comes-in/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQutGWQoF4Thygo-SKiFOga8q21b2nGS5N41IBLINICil_VOvm8FzvyQvgovjQ",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSPwJcT3mACVIYJqMZQvFyY7E8907cBua_JhkUR1ZRUpP0kBubNHv2a0aeDvw",
       "image_credit": "WRAL",
       "news": [
         {
-          "url": "https://www.wral.com/news/investigates/hazardous-home-sampson-county-reported-abuse-december-2026/",
-          "title": "A hazardous household: Why a P.I. wants accountability for reported abuse at Sampson County home",
+          "url": "https://www.wral.com/news/local/morrisville-apartment-complex-scene-chapel-hill-road-december-2026/",
+          "title": "Morrisville and Cary police respond to neighborhood off Chapel Hill Road",
           "publisher": "WRAL",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQutGWQoF4Thygo-SKiFOga8q21b2nGS5N41IBLINICil_VOvm8FzvyQvgovjQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSPwJcT3mACVIYJqMZQvFyY7E8907cBua_JhkUR1ZRUpP0kBubNHv2a0aeDvw"
         },
         {
           "url": "https://finance.yahoo.com/small-business/articles/migoo-helps-small-marketing-teams-082000517.html",
@@ -108,251 +353,6 @@
           "publisher": "Startup Fortune",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmo4ZCQJ50P656yp6XEPJILA1JJaNBl9vwhJrg19btyU5bM2u0A1c1vVRw5FE"
-        }
-      ]
-    },
-    {
-      "query": "college basketball rankings",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T10:30:00Z",
-      "related_news_urls": [
-        "https://www.cbssports.com/college-basketball/news/ncaa-rankings-prediction-ap-top-25-today-texas-illinois-duke-louisville/",
-        "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4",
-        "https://www.usatoday.com/story/sports/ncaab/2026/12/07/college-basketball-rankings-prediction-top-25-poll-projection/93117571007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVvxrIZqqa3WMQQaZd6tMMpxy_EfiHecS6YHATl1Svk_03O1_zQG0uVjkXpjA",
-      "image_credit": "CBS Sports",
-      "news": [
-        {
-          "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-prediction-ap-top-25-today-texas-illinois-duke-louisville/",
-          "title": "Tomorrow's Top 25 Today: Texas, Illinois, Duke move up; Tennessee plummets in rankings prediction",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVvxrIZqqa3WMQQaZd6tMMpxy_EfiHecS6YHATl1Svk_03O1_zQG0uVjkXpjA"
-        },
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50639322/ap-mens-top-25-poll-reaction-week-4",
-          "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 4",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQw9Ho46JYX1-YfyodnnLIy3px9va4wA3XbPnaQxAaj4x7nCU3I7SWen7ivvuo"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/ncaab/2026/12/07/college-basketball-rankings-prediction-top-25-poll-projection/93117571007/",
-          "title": "College basketball rankings predictions: Duke surges; UConn, Louisville plunge",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJCi374AcmeifCCPNgBPM9uynATxMTLdBKMvTjugbP00shKWSCRKdZGR40Ke8"
-        }
-      ]
-    },
-    {
-      "query": "weather philadelphia",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T10:30:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/philadelphia/news/weather-in-philadelphia-rain-dec-6-2026/",
-        "https://patch.com/pennsylvania/across-pa/big-weather-shift-2-weekend-storms-target-philly-region",
-        "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDRwHDkMZBaXk3zVjgaAjQjaNuC69UCPS48ZaR5wrldjE1F6Amx39KBltN05A",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/philadelphia/news/weather-in-philadelphia-rain-dec-6-2026/",
-          "title": "Heavy rain in Philadelphia region Sunday night into Monday, wind advisory issued. Here's the weather forecast.",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDRwHDkMZBaXk3zVjgaAjQjaNuC69UCPS48ZaR5wrldjE1F6Amx39KBltN05A"
-        },
-        {
-          "url": "https://patch.com/pennsylvania/across-pa/big-weather-shift-2-weekend-storms-target-philly-region",
-          "title": "Big Weather Shift As 2 Weekend Storms Target Philly Region",
-          "publisher": "Patch",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc0xaRV3NvrmNooQf0jOvOg8rQ9IcdVngBbFrL-HJzQ4uKiHsberc8PROkHiI"
-        },
-        {
-          "url": "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html",
-          "title": "Philly may see record-high temperatures in the coming days",
-          "publisher": "Inquirer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN44_M1zfhpCGaxhBNNifl-LY1wDqcz18f3Pc4fG_p1h3239j0uHanKBrhjPI"
-        }
-      ]
-    },
-    {
-      "query": "golf",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T10:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/golf/story/_/id/50706758/tiger-woods-finishes-last-return-hero-world-challenge",
-        "https://www.bbc.com/sport/golf/videos/cmvg2ld05l7wo",
-        "https://sports.yahoo.com/golf/article/tiger-woods-return-to-golf-remains-very-much-a-work-in-progress-i-still-have-a-fastball-222552499.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjRX-TEe-r-gTuu9KHX4cjgnttIk60byk6ReF9Hr7XRme5dMQ0d7ieD29B1LU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/golf/story/_/id/50706758/tiger-woods-finishes-last-return-hero-world-challenge",
-          "title": "Tiger Woods closes with 75, finishes in last at Hero but still optimistic",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjRX-TEe-r-gTuu9KHX4cjgnttIk60byk6ReF9Hr7XRme5dMQ0d7ieD29B1LU"
-        },
-        {
-          "url": "https://www.bbc.com/sport/golf/videos/cmvg2ld05l7wo",
-          "title": "'It's still there' - Tiger Woods after finishing last on comeback",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1NJalvv6ESTWe_TDA9u5VeRZpmnISIW2eg3rSpqJpYRaoeIawvKx041lI6MA"
-        },
-        {
-          "url": "https://sports.yahoo.com/golf/article/tiger-woods-return-to-golf-remains-very-much-a-work-in-progress-i-still-have-a-fastball-222552499.html",
-          "title": "Tiger Woods' return to golf remains very much a work in progress: 'I still have a fastball'",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3wBh2DrJE8YfHIwMuX4tQtVOe77z0spetQA4ph9uZAnCwqEPJqs1JrGk0Bxw"
-        }
-      ]
-    },
-    {
-      "query": "lyndon b johnson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T10:30:00Z",
-      "related_news_urls": [
-        "https://abc7.com/story/orange-county-begins-removing-john-wayne-signage-federal-officials-reject-airport-name-change/20119482/",
-        "https://www.bbc.com/news/articles/c67423j09vwzo",
-        "https://www.sbsun.com/2026/12/05/renaming-of-san-bernardino-national-forest-santiago-peak-for-john-wayne-is-praised-criticized/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIW51NuFhF7HVtzJEI5wJFXry9-uWOsWKm7mQvrDgJax3BLxsWuY69LwBKWMA",
-      "image_credit": "ABC7 Los Angeles",
-      "news": [
-        {
-          "url": "https://abc7.com/story/orange-county-begins-removing-john-wayne-signage-federal-officials-reject-airport-name-change/20119482/",
-          "title": "Orange County begins removing John Wayne signage as federal officials reject airport name change",
-          "publisher": "ABC7 Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIW51NuFhF7HVtzJEI5wJFXry9-uWOsWKm7mQvrDgJax3BLxsWuY69LwBKWMA"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/c67423j09vwzo",
-          "title": "Trump renames California forest for John Wayne days after airport name change",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVdqOGe4tdZeEoq7ravZMwlb7u9TXHzWEjqDMx7HuU7Wm4_PRwDfsPeGEtRBc"
-        },
-        {
-          "url": "https://www.sbsun.com/2026/12/05/renaming-of-san-bernardino-national-forest-santiago-peak-for-john-wayne-is-praised-criticized/",
-          "title": "Renaming of San Bernardino National Forest, Santiago Peak for John Wayne is praised, criticized",
-          "publisher": "San Bernardino Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8kFsvYLBKA_ofIuILM1BCccHxUtBHY5Lcdj2z5KGb3BuC9_nPSkv-6WAa_YU"
-        }
-      ]
-    },
-    {
-      "query": "trump-xi summit",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T10:20:00Z",
-      "related_news_urls": [
-        "https://beyondparallel.csis.org/why-kim-jong-un-could-come-running-back-to-trump/",
-        "https://toda.org/global-outlooks/a-bombshell-idea/",
-        "https://www.koreaherald.com/article/10960462"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqi1rp7i0Aa8AsPa6D3f5exxc9gPmfjFwUd8BEvqCYiRexgzwtXWFzs3OBI2Q",
-      "image_credit": "Beyond Parallel",
-      "news": [
-        {
-          "url": "https://beyondparallel.csis.org/why-kim-jong-un-could-come-running-back-to-trump/",
-          "title": "Why Kim Jong Un could come running back to Trump",
-          "publisher": "Beyond Parallel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqi1rp7i0Aa8AsPa6D3f5exxc9gPmfjFwUd8BEvqCYiRexgzwtXWFzs3OBI2Q"
-        },
-        {
-          "url": "https://toda.org/global-outlooks/a-bombshell-idea/",
-          "title": "A Bombshell Idea",
-          "publisher": "Toda Peace Institute",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF2xptdjQFSGlueCpLqU_a3EGAEBHQ26V0M2vmaSR7mKzaxtLVDSTlRwxnx2U"
-        },
-        {
-          "url": "https://www.koreaherald.com/article/10960462",
-          "title": "Trump again hints at possibility of meeting N. Korean leader",
-          "publisher": "The Korea Herald",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTy2BMydrzIC2qHhvW3wKlXu5wMRHxV2kAgPVDl3eQLIisINdhl0808ERlEy5M"
-        }
-      ]
-    },
-    {
-      "query": "bloomberg",
-      "approx_searches": "100+",
-      "published_at": "2026-12-07T10:20:00Z",
-      "related_news_urls": [
-        "https://www.tikr.com/blog/microsoft-trades-at-18x-and-apple-at-33x-bloomberg-intelligence-says-the-delta-is-just-too-wide",
-        "https://www.limapagi.id/en/microsoft-apple-valuation-gap",
-        "https://peradaban.id/en/microsoft-apple-valuation-gap"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQ_U8WYBrpZNHwRHzmu2RJrPVwXhioFhDbBC_E9ST_XnK7snR5N6jKGu3pMI",
-      "image_credit": "TIKR.com",
-      "news": [
-        {
-          "url": "https://www.tikr.com/blog/microsoft-trades-at-18x-and-apple-at-33x-bloomberg-intelligence-says-the-delta-is-just-too-wide",
-          "title": "Microsoft Trades at 18x and Apple at 33x. Bloomberg Intelligence Says “the Delta Is Just Too Wide”",
-          "publisher": "TIKR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGQ_U8WYBrpZNHwRHzmu2RJrPVwXhioFhDbBC_E9ST_XnK7snR5N6jKGu3pMI"
-        },
-        {
-          "url": "https://www.limapagi.id/en/microsoft-apple-valuation-gap",
-          "title": "Microsoft Shares Trade Below Apple Despite Faster Growth",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4BCo2h7V8R3EO8Nx0wN3pEbe3EaHw-Y5E3HuGihfEDaG9oz6Cx1POC1N84C8"
-        },
-        {
-          "url": "https://peradaban.id/en/microsoft-apple-valuation-gap",
-          "title": "Microsoft Shares Trade at a Discount to Apple Despite Faster Growth",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkZlQ5ZVlVb7p3gyCmgZxMDiO9lMsubZ5xHRXUI_1CcOKx_ZeDN-MhSqyPNMU"
-        }
-      ]
-    },
-    {
-      "query": "manchester city f.c.",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T10:20:00Z",
-      "related_news_urls": [
-        "https://www.mancity.com/news/club/manchester-city-statement-63932161",
-        "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league",
-        "https://www.nytimes.com/athletic/7842441/2026/12/07/manchester-city-innocent-premier-league-charges/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNu3GC80sJ2LTaqCvGpnxCq2PBTNuwv_lnvZz28F81xF-sgpIUJq_4pEy8iVk",
-      "image_credit": "Manchester City FC",
-      "news": [
-        {
-          "url": "https://www.mancity.com/news/club/manchester-city-statement-63932161",
-          "title": "Club Statement",
-          "publisher": "Manchester City FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNu3GC80sJ2LTaqCvGpnxCq2PBTNuwv_lnvZz28F81xF-sgpIUJq_4pEy8iVk"
-        },
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league",
-          "title": "Roberto Mancini: 'Not my problem, it's Man City's problem' after 958-page report",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz9w8rh5QRKQwOQFI_V8UwUaw0LS8qwxP4kMvr6QGncpY6jt93FShcAWVA_4g"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7842441/2026/12/07/manchester-city-innocent-premier-league-charges/",
-          "title": "Man City insist they will win their Premier League charges appeal. What do they do if they lose?",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6esnM7lcxiE8PwMaWvAbrRIfHslXx1fSg4O8QHBavx0NlZI8CkhQhtOLb6Ek"
         }
       ]
     }
