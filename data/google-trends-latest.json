@@ -3,34 +3,139 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T18:32:58.047708Z",
+  "checked_at": "2026-12-07T19:01:08.997444Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "godzilla x kong supernova",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T18:30:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/movies/trailers/articles/first-godzilla-x-kong-supernova-123000178.html",
+        "https://cosmicbook.news/supernova-plot-leak",
+        "https://comicbook.com/movies/news/first-godzilla-x-kong-supernova-footage-teases-that-kaiju-villain-we-all-know-is-coming/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjC_HDumrfPcL0lZ6t8UAxcV_voFd2npM4xPHPIv0aEjqJG4WoXXxBQQpJ-vg",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/first-godzilla-x-kong-supernova-123000178.html",
+          "title": "First Godzilla x Kong: Supernova Photos Mark the Return of Two Titans Ahead of Trailer",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjC_HDumrfPcL0lZ6t8UAxcV_voFd2npM4xPHPIv0aEjqJG4WoXXxBQQpJ-vg"
+        },
+        {
+          "url": "https://cosmicbook.news/supernova-plot-leak",
+          "title": "Godzilla x Kong: Supernova Leak Claims SpaceGodzilla Infection Twist",
+          "publisher": "Cosmic Book News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8oY_l63jESgPWvyAB0VdGScsbggF4CMBDMzWMF56LV7ZnEkM9XZyNGwmp-CA"
+        },
+        {
+          "url": "https://comicbook.com/movies/news/first-godzilla-x-kong-supernova-footage-teases-that-kaiju-villain-we-all-know-is-coming/",
+          "title": "First Godzilla x Kong: Supernova Footage Teases THAT Kaiju Villain We All Know Is Coming",
+          "publisher": "ComicBook.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfJEMaUm0StC_KBXqqN5Ty9RsvdaqRRIW9_Kg6vMOO-QWZ4Ml5KoyNVHbTWEA"
+        }
+      ]
+    },
+    {
+      "query": "today wordle hints",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T18:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html",
+        "https://www.limapagi.id/en/wordle-smoky-puzzle-december-eight",
+        "https://demokratis.co.id/en/wordle-smoky-december-puzzle-answer"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Fk_1DGwQm1AzAFiuA2sGb7riEEe8kKcHupTOsyqQIpk7D55zRGIkmF-toIs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html",
+          "title": "Today’s Wordle Hints for December 7, 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Fk_1DGwQm1AzAFiuA2sGb7riEEe8kKcHupTOsyqQIpk7D55zRGIkmF-toIs"
+        },
+        {
+          "url": "https://www.limapagi.id/en/wordle-smoky-puzzle-december-eight",
+          "title": "Wordle Puzzle SMOKY Challenges Players on December 8",
+          "publisher": "Limapagi",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtOiGBOTQiwEb93q60noFU8aTB1RLUPtBE9t0dOETcgfDs7oloBhZhP33j2BM"
+        },
+        {
+          "url": "https://demokratis.co.id/en/wordle-smoky-december-puzzle-answer",
+          "title": "Wordle Review Reveals Smoky as December 8 Answer",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtOiGBOTQiwEb93q60noFU8aTB1RLUPtBE9t0dOETcgfDs7oloBhZhP33j2BM"
+        }
+      ]
+    },
+    {
+      "query": "ap top 25 basketball",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T18:20:00Z",
+      "related_news_urls": [
+        "https://www.cbssports.com/college-basketball/news/ncaa-rankings-illinois-texas-ap-top-25-poll-louisville-texas-illinois-tennessee/",
+        "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-louisville-tumbles-after-las-vegas-title-while-houston-holds-no-1-again-180717990.html",
+        "https://www.ncaa.com/news/basketball-men/article/2026-12-07/illinois-jumps-houston-takes-no-1-andy-katzs-latest-power-44"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQERzEtwQ6TJIaIMxrg7amd6JzOaQXAYMDDbSRo8TBHLo1ionPxH2iNLhqcjrk",
+      "image_credit": "CBS Sports",
+      "news": [
+        {
+          "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-illinois-texas-ap-top-25-poll-louisville-texas-illinois-tennessee/",
+          "title": "College basketball rankings: Illinois, Texas move up in AP Top 25; Louisville, Tennessee drop in latest poll",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQERzEtwQ6TJIaIMxrg7amd6JzOaQXAYMDDbSRo8TBHLo1ionPxH2iNLhqcjrk"
+        },
+        {
+          "url": "https://sports.yahoo.com/mens-college-basketball/breaking-news/article/mens-basketball-ap-poll-louisville-tumbles-after-las-vegas-title-while-houston-holds-no-1-again-180717990.html",
+          "title": "Men's basketball AP poll: Louisville tumbles after Las Vegas title while Houston holds No. 1 again",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo_PFpfE6UddodG77rpMP2R-11L1lGBQGmDAcw2_bpykE8GbLtTTg40vlTemY"
+        },
+        {
+          "url": "https://www.ncaa.com/news/basketball-men/article/2026-12-07/illinois-jumps-houston-takes-no-1-andy-katzs-latest-power-44",
+          "title": "Illinois jumps Houston, takes No. 1 in Andy Katz's latest Power 44",
+          "publisher": "NCAA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRHa8NVB7NlhyQDe-HWsSD45sFEZLGhLFxoTnFPImBAQpv3LkVgDp1__DLC_A"
+        }
+      ]
+    },
     {
       "query": "ilya nabokov",
       "approx_searches": "500+",
       "published_at": "2026-12-07T18:10:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nhl/articles/ilya-nabokov-nhl-debut-avalanche-163831416.html",
         "https://www.denverpost.com/2026/12/07/avalanche-nabokov-nhl-debut-islanders-prospect/",
+        "https://sports.yahoo.com/nhl/articles/ilya-nabokov-nhl-debut-avalanche-163831416.html",
         "https://coloradohockeynow.com/deens-daily-seven-wins-in-a-row-nabokov-called-up-tarasenko-deal-official/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUwVJIROz9peEbmb9WqWI7rqA25QKTVLCwt0oiDCnhTo2_tGoPyX76gZhL35s",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwzlDuXFn2LamMgXX7nZtiGt4tuaA9sB-2yqdu70acRQEJNL-q18LtOX64HOs",
+      "image_credit": "The Denver Post",
       "news": [
-        {
-          "url": "https://sports.yahoo.com/nhl/articles/ilya-nabokov-nhl-debut-avalanche-163831416.html",
-          "title": "Ilya Nabokov to Make NHL Debut With Avalanche on Monday",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUwVJIROz9peEbmb9WqWI7rqA25QKTVLCwt0oiDCnhTo2_tGoPyX76gZhL35s"
-        },
         {
           "url": "https://www.denverpost.com/2026/12/07/avalanche-nabokov-nhl-debut-islanders-prospect/",
           "title": "Avalanche top prospect Ilya Nabokov set for NHL debut against Islanders",
           "publisher": "The Denver Post",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwzlDuXFn2LamMgXX7nZtiGt4tuaA9sB-2yqdu70acRQEJNL-q18LtOX64HOs"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/ilya-nabokov-nhl-debut-avalanche-163831416.html",
+          "title": "Ilya Nabokov to Make NHL Debut With Avalanche on Monday",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUwVJIROz9peEbmb9WqWI7rqA25QKTVLCwt0oiDCnhTo2_tGoPyX76gZhL35s"
         },
         {
           "url": "https://coloradohockeynow.com/deens-daily-seven-wins-in-a-row-nabokov-called-up-tarasenko-deal-official/",
@@ -43,12 +148,12 @@
     },
     {
       "query": "prison escape",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-07T18:00:00Z",
       "related_news_urls": [
         "https://apnews.com/article/belgium-prison-break-mom-daughter-0abb1fa60ff142c7d568dd88dcd77774",
-        "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/",
-        "https://people.com/mom-serving-murder-sentence-allegedly-escapes-prison-by-swapping-places-with-15-year-old-daughter-12351860"
+        "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+        "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_1rvklS0tP2IZDS4fYBiPeuVuEVDRGh50OIyP8n4nAQ0MtuHeYpFC2CrBzNk",
       "image_credit": "AP News",
@@ -61,18 +166,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_1rvklS0tP2IZDS4fYBiPeuVuEVDRGh50OIyP8n4nAQ0MtuHeYpFC2CrBzNk"
         },
         {
+          "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8RqI6cX3xVocdImhsbMvb1NXU9EwE13dOha-1Wrcme2HNE7SK63qykg8wrmI"
+        },
+        {
           "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/",
           "title": "Convicted murderer escapes prison by swapping clothes with her teen daughter in Belgium",
           "publisher": "CBS News",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvGlZuQCatHro2xjM-r3UbO-HaAvtuuD3cSzO3J4dUx51qdd5mPPwY6urdVhk"
+        }
+      ]
+    },
+    {
+      "query": "u17 world cup",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T18:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/sport/football/articles/ckvg2p71njwyo",
+        "https://onefootball.com/en/news/arsenal-join-race-to-sign-granada-teenage-forward-owen-emeka-as-long-term-prospect-43900842",
+        "https://roundtable.io/sports/soccer/premier-league/arsenal/transfers/arsenal-interested-in-granada-and-spain-teenage-attacker-owen-emeka"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMWjoNgsY5BLyo8WcyBshL-oNrlS1YcdJ2SWmnulg3pg5lQHj08UjLwyB3-mQ",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/sport/football/articles/ckvg2p71njwyo",
+          "title": "Arsenal transfer news: Gunners interest in Granada's Owen Emeka",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMWjoNgsY5BLyo8WcyBshL-oNrlS1YcdJ2SWmnulg3pg5lQHj08UjLwyB3-mQ"
         },
         {
-          "url": "https://people.com/mom-serving-murder-sentence-allegedly-escapes-prison-by-swapping-places-with-15-year-old-daughter-12351860",
-          "title": "Mom Serving 30-Year Murder Sentence Allegedly Escapes Prison by Swapping Places with 15-Year-Old Daughter",
-          "publisher": "People.com",
+          "url": "https://onefootball.com/en/news/arsenal-join-race-to-sign-granada-teenage-forward-owen-emeka-as-long-term-prospect-43900842",
+          "title": "Arsenal join race to sign Granada teenage forward Owen Emeka as long-term prospect",
+          "publisher": "OneFootball",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU1OFQl9B0OdVvNq0Cm_-1xNPHSeuDioW_AbzwPg6spoN2p_lRw6wiFzKLmWM"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvGSiqsl0N3JsYU91Ph42YV1EN-QwnSflmaP_sC7KAngmbltSuGrSeqayckUg"
+        },
+        {
+          "url": "https://roundtable.io/sports/soccer/premier-league/arsenal/transfers/arsenal-interested-in-granada-and-spain-teenage-attacker-owen-emeka",
+          "title": "Arsenal Interested In Granada And Spain Teenage Attacker Owen Emeka",
+          "publisher": "roundtable.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEcWEWag5rARrH32WX_LnyllF3DWN5ZyUdpSg3ophl8gBq2NatN8BqWkgpRCk"
         }
       ]
     },
@@ -83,7 +223,7 @@
       "related_news_urls": [
         "https://www.cnn.com/2026/12/07/style/michael-jackson-thriller-jacket-auction-intl-scli",
         "https://www.bostonglobe.com/2026/12/03/opinion/afterlife-of-stuff-loved-ones/",
-        "https://www.multivu.com/juliens-auctions/9364651-en-juliens-auctions-final-week-abu-dhabi-celebrity-pop-culture-experience"
+        "https://www.prnewswire.com/news-releases/juliens-auctions-enters-final-week-before-abu-dhabi-celebrity--pop-culture-experience-302956293.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTazrNnWqc_eDCEvelI7w0BIzHUCvKWtL-vPFh_WcM8okCRFvkGlJG2MwNYoAM",
       "image_credit": "CNN",
@@ -103,22 +243,22 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtLcfo8E5xNYLA9hOcFuyZ1f0xpepNLjdr-hZ9nY_s8OWiVIRzNJEmWUIq-eM"
         },
         {
-          "url": "https://www.multivu.com/juliens-auctions/9364651-en-juliens-auctions-final-week-abu-dhabi-celebrity-pop-culture-experience",
-          "title": "Julien’s Auctions Enters Final Week Before Abu Dhabi Celebrity & Pop Culture Experience",
-          "publisher": "MultiVu",
+          "url": "https://www.prnewswire.com/news-releases/juliens-auctions-enters-final-week-before-abu-dhabi-celebrity--pop-culture-experience-302956293.html",
+          "title": "Julien's Auctions Enters Final Week Before Abu Dhabi Celebrity & Pop Culture Experience",
+          "publisher": "PR Newswire",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS8q9GqaYXaevZ_14t7CXuNKVm1Gc5WoSNy8TS0k1TPSRzJE_SSJSV9_USPw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlf3_6quKg_CFpG6Wmh1TKn1pujjYNFT_PGYIXqb6BA58HTPk2m091C3zSDzw"
         }
       ]
     },
     {
       "query": "playstation portal model release news",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T17:50:00Z",
       "related_news_urls": [
         "https://www.cbr.com/playstation-new-hardware-reveal-december-10/",
         "https://screenrant.com/playstation-new-hardware-december-10-2026/",
-        "https://www.thenews.com.pk/latest/1426713-sony-set-to-release-upgraded-playstation-portal-on-december-10-games-more"
+        "https://cwibc.co.id/en/sony-midnight-black-playstation-portal"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6wmMeb2GfAmQ1XqgaQTisJ8l1cth-XzdXXgm4w6yLOBBVtcYMABO0Se7upKg",
       "image_credit": "Comic Book Resources",
@@ -138,11 +278,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-jJPO02NT6e8gsidRgVsXS89uB9ZBK9FeZRQDrrGn7fXnpBtihDlqywYlKdQ"
         },
         {
-          "url": "https://www.thenews.com.pk/latest/1426713-sony-set-to-release-upgraded-playstation-portal-on-december-10-games-more",
-          "title": "Sony set to release upgraded PlayStation Portal on December 10: Games, more",
-          "publisher": "The News International",
+          "url": "https://cwibc.co.id/en/sony-midnight-black-playstation-portal",
+          "title": "Sony Unveils Midnight Black PlayStation Portal for Japan",
+          "publisher": "cwibc.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyBuV5x-xamirSZDpLBOfl6TLsu94yiMXurXEL5QVZQ8etDWIecMHI4qV-HzE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiNHgfryP8vlaNV2k7annk1QyF8Bf_JE-87zuYtSB650IwvyukU5xXwzifazM"
         }
       ]
     },
@@ -152,8 +292,8 @@
       "published_at": "2026-12-07T17:50:00Z",
       "related_news_urls": [
         "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
-        "https://komonews.com/news/nation-world/12-year-old-suspect-in-killing-of-brooklyn-chef-liang-jie-cai-jacky-due-in-court-president-trump-approves-family-visas-custody-status-thanksgiving-eve-attack-beating-new-york-homicide-blunt-force-injuries-second-degree-murder-protests-mayor-mamdani?teaserSource=trending",
-        "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html"
+        "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+        "https://www.yahoo.com/news/us/article/mamdani-says-trump-agrees-to-give-visas-to-family-of-chef-jacky-jie-cai-liang-who-died-after-nyc-subway-attack-150835131.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRZU-nKmXsMPYdqLqgxbe4vgx-4U_eJx_QWx6V7AngRjeaazXjtxLFnA-8J04",
       "image_credit": "ABC7 New York",
@@ -166,24 +306,24 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRZU-nKmXsMPYdqLqgxbe4vgx-4U_eJx_QWx6V7AngRjeaazXjtxLFnA-8J04"
         },
         {
-          "url": "https://komonews.com/news/nation-world/12-year-old-suspect-in-killing-of-brooklyn-chef-liang-jie-cai-jacky-due-in-court-president-trump-approves-family-visas-custody-status-thanksgiving-eve-attack-beating-new-york-homicide-blunt-force-injuries-second-degree-murder-protests-mayor-mamdani?teaserSource=trending",
-          "title": "12-year-old suspect in killing of Brooklyn chef due in court; Trump approves family visas",
-          "publisher": "KOMO",
+          "url": "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+          "title": "Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know",
+          "publisher": "CNN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQr-8CdmWgs1q6UuV6RBmf9JYJ9smaiQnzra9tNOuInrSZsbtTIxi6rfiYsT00"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVmko8BbuDSZURFD2yGn5MAwt3fwHgsjgPVxbWZXjGN3NN5XFGPc4OxuIbhHQ"
         },
         {
-          "url": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
-          "title": "Fatal Beating of Chef on Subway Platform Rekindles Passengers’ Fears",
-          "publisher": "The New York Times",
+          "url": "https://www.yahoo.com/news/us/article/mamdani-says-trump-agrees-to-give-visas-to-family-of-chef-jacky-jie-cai-liang-who-died-after-nyc-subway-attack-150835131.html",
+          "title": "Mamdani says Trump agrees to give visas to family of chef Jacky Jie Cai Liang who died after NYC subway attack",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtR95zTiTW7EEubvSrL2-BZqimtb2n-Zmp6dqCoUjPnx-V9JmGUXUKvB20Djk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVTWUITPUy8nFtRcVZo-XjwRci5NZQsDrZ-KCDv-i-WNorc73BHFVJZ5iCjaE"
         }
       ]
     },
     {
       "query": "al-hilal vs al ain",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T17:40:00Z",
       "related_news_urls": [
         "https://heavy.com/sports/soccer/al-hilal-vs-al-ain-free-start-time-live-streaming-online-tv-channels/",
@@ -213,146 +353,6 @@
           "publisher": "الموقع الرسمي لنادي الهلال السعودي",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbV63-uE6mINRFRBQI1sk3a1hdUbbs5637Dilax1HbQabPkrUqq95GovwqpUg"
-        }
-      ]
-    },
-    {
-      "query": "electric forest",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T17:40:00Z",
-      "related_news_urls": [
-        "https://www.mlive.com/life/2026/12/electric-forest-just-added-a-new-ticket-tier-and-it-comes-with-some-serious-perks.html",
-        "https://themusicuniverse.com/ellie-goulding-martin-garrix-among-electric-forest-2027-lineup/",
-        "https://cwibc.co.id/en/electric-forest-2027-lineup-tickets"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcNnyrcKXA4fyH51l5mPI8ZzwqfGAUmtSM1tjZaAnegWBxwPOdT_fB6zIT7wg",
-      "image_credit": "MLive.com",
-      "news": [
-        {
-          "url": "https://www.mlive.com/life/2026/12/electric-forest-just-added-a-new-ticket-tier-and-it-comes-with-some-serious-perks.html",
-          "title": "Electric Forest just added a new ticket tier — and it comes with some serious perks",
-          "publisher": "MLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcNnyrcKXA4fyH51l5mPI8ZzwqfGAUmtSM1tjZaAnegWBxwPOdT_fB6zIT7wg"
-        },
-        {
-          "url": "https://themusicuniverse.com/ellie-goulding-martin-garrix-among-electric-forest-2027-lineup/",
-          "title": "Ellie Goulding, Martin Garrix among Electric Forest 2027 lineup",
-          "publisher": "The Music Universe",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-7W66q7jEcrUHE8Urt1mR5nrysAMNuKjHLdOa44lKVj7FtEsFPw41uPGSbZs"
-        },
-        {
-          "url": "https://cwibc.co.id/en/electric-forest-2027-lineup-tickets",
-          "title": "Electric Forest Reveals 2027 Lineup and New Ticket Tier",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsHnBaZkEbou6eeRBS2owlWZs8po2EbEXVYpHXT_Cp2_vEEX3sqPwYcSFqrBM"
-        }
-      ]
-    },
-    {
-      "query": "mike macdonald",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T17:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50677994/cardinals-rb-love-practices-play-bye",
-        "https://www.azcardinals.com/news/with-more-evaluation-to-come-cardinals-open-practice-window-for-jeremiyah-love",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-03/cards-designate-jeremiyah-love-ankle-to-return"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPEoPIO8UjKW7ub2ErQnC2mhlswaJiGHiR66BO1bcQGcGj8NybgMyFWisV2l4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50677994/cardinals-rb-love-practices-play-bye",
-          "title": "Cardinals RB Jeremiyah Love (ankle) practices, won't play until after bye",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPEoPIO8UjKW7ub2ErQnC2mhlswaJiGHiR66BO1bcQGcGj8NybgMyFWisV2l4"
-        },
-        {
-          "url": "https://www.azcardinals.com/news/with-more-evaluation-to-come-cardinals-open-practice-window-for-jeremiyah-love",
-          "title": "With More Evaluation To Come, Cardinals Open Practice Window For Jeremiyah Love",
-          "publisher": "Arizona Cardinals",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx2CpFoO2wpw-ZalkQ-o7KDDRWaV4Zi-msC0opHRsvGLPXkCw0u8Wk3nIR7II"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-03/cards-designate-jeremiyah-love-ankle-to-return",
-          "title": "Cards designate Jeremiyah Love (ankle) to return",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9EFlyI44ljoErSY801b2uIEvLx4TnTlQ18Zz5DlJKmVs8GhYYHW5Wew4KqnA"
-        }
-      ]
-    },
-    {
-      "query": "emmanuel clase",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T17:30:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html",
-        "https://sports.yahoo.com/mlb/breaking-news/article/guardians-pitchers-convicted-in-pitch-rigging-scheme-emmanuel-clase-guilty-on-all-counts-luis-ortiz-guilty-on-1-174030835.html",
-        "https://apnews.com/article/mlb-baseball-gambling-ortiz-clase-b6a5a5054e9e48fdbaa3c2ae6346f3d0"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbRXbzX47NAMVx-EuWlGzGgoV8JohF1COeyHBWsOvmnZmW-ANkr4UWFOfNSg",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html",
-          "title": "M.L.B. Pitcher Found Guilty in Sports Betting Case",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbRXbzX47NAMVx-EuWlGzGgoV8JohF1COeyHBWsOvmnZmW-ANkr4UWFOfNSg"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/breaking-news/article/guardians-pitchers-convicted-in-pitch-rigging-scheme-emmanuel-clase-guilty-on-all-counts-luis-ortiz-guilty-on-1-174030835.html",
-          "title": "Guardians pitchers convicted in pitch-rigging scheme: Emmanuel Clase guilty on all counts, Luis Ortiz guilty on 1",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvXbFrO8_7surpAVgCIbnvMpOo8IM-O1qdXhTSAt-hJLmJeZDm99CV7283qtc"
-        },
-        {
-          "url": "https://apnews.com/article/mlb-baseball-gambling-ortiz-clase-b6a5a5054e9e48fdbaa3c2ae6346f3d0",
-          "title": "Prosecutor: Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz made so-so bettors seem lucky",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF0qJU_zz7QjLgqoIztgLAQtwdcOQE-p-y949T--VV1z6EyjRrmSKhP6wx_VE"
-        }
-      ]
-    },
-    {
-      "query": "nvidia secret china agreement 2020",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T17:20:00Z",
-      "related_news_urls": [
-        "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
-        "https://www.politico.com/news/2026/12/06/elizabeth-warrens-nvidia-moment-rattles-washington-wall-street-01194618",
-        "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTR3z-xBrVULlldG7kjyCSkI16Gn_300A0M5LuCnwI5BTU6JbtyQYEXOhnw6HU",
-      "image_credit": "CBS News",
-      "news": [
-        {
-          "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
-          "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
-          "publisher": "CBS News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTR3z-xBrVULlldG7kjyCSkI16Gn_300A0M5LuCnwI5BTU6JbtyQYEXOhnw6HU"
-        },
-        {
-          "url": "https://www.politico.com/news/2026/12/06/elizabeth-warrens-nvidia-moment-rattles-washington-wall-street-01194618",
-          "title": "Elizabeth Warren’s Nvidia moment rattles Washington, Wall Street",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRb0BCR0-5QNAmpMRBUdwpLvPi-NXrvj3N0J80W46p6SMOHDRXbZXdwg4BcXuw"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-          "title": "Nvidia’s Huang to Confront More Questions as Crisis Worsens",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwGycnCgpyhIdU7VwGaWpFBuQ4JnX-aIgGvxXh3sgdu5_JaWUUMXZz6eKIBTQ"
         }
       ]
     }
