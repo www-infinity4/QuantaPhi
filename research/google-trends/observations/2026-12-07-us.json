@@ -3,12 +3,117 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T17:31:02.136330Z",
+  "checked_at": "2026-12-07T18:01:21.873073Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "avalanche vs islanders",
+      "query": "emmanuel clase",
       "approx_searches": "1000+",
+      "published_at": "2026-12-07T17:30:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html",
+        "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/",
+        "https://sports.yahoo.com/mlb/breaking-news/article/ex-guardians-pitchers-emmanuel-clase-found-guilty-on-all-counts-luis-ortiz-guilty-on-1-in-pitch-rigging-scheme-173038631.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbRXbzX47NAMVx-EuWlGzGgoV8JohF1COeyHBWsOvmnZmW-ANkr4UWFOfNSg",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html",
+          "title": "M.L.B. Pitcher Found Guilty in Sports Betting Case",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbRXbzX47NAMVx-EuWlGzGgoV8JohF1COeyHBWsOvmnZmW-ANkr4UWFOfNSg"
+        },
+        {
+          "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/",
+          "title": "Emmanuel Clase found guilty on all counts in pitch-rigging case; Luis L. Ortiz cleared on all but one count",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfpIImXiV4VyBFFaObQnTjNTaefBUV5lncGFACTM-Ae-U4dW28s8q62W4VS3w"
+        },
+        {
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/ex-guardians-pitchers-emmanuel-clase-found-guilty-on-all-counts-luis-ortiz-guilty-on-1-in-pitch-rigging-scheme-173038631.html",
+          "title": "Ex-Guardians pitchers Emmanuel Clase found guilty on all counts, Luis Ortiz guilty on 1 in pitch-rigging scheme",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvXbFrO8_7surpAVgCIbnvMpOo8IM-O1qdXhTSAt-hJLmJeZDm99CV7283qtc"
+        }
+      ]
+    },
+    {
+      "query": "nvidia secret china agreement 2020",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T17:20:00Z",
+      "related_news_urls": [
+        "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+        "https://www.politico.com/news/2026/12/06/elizabeth-warrens-nvidia-moment-rattles-washington-wall-street-01194618",
+        "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTR3z-xBrVULlldG7kjyCSkI16Gn_300A0M5LuCnwI5BTU6JbtyQYEXOhnw6HU",
+      "image_credit": "CBS News",
+      "news": [
+        {
+          "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+          "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTR3z-xBrVULlldG7kjyCSkI16Gn_300A0M5LuCnwI5BTU6JbtyQYEXOhnw6HU"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/06/elizabeth-warrens-nvidia-moment-rattles-washington-wall-street-01194618",
+          "title": "Elizabeth Warren’s Nvidia moment rattles Washington, Wall Street",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRb0BCR0-5QNAmpMRBUdwpLvPi-NXrvj3N0J80W46p6SMOHDRXbZXdwg4BcXuw"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
+          "title": "Nvidia’s Huang to Confront More Questions as Crisis Worsens",
+          "publisher": "Bloomberg",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwGycnCgpyhIdU7VwGaWpFBuQ4JnX-aIgGvxXh3sgdu5_JaWUUMXZz6eKIBTQ"
+        }
+      ]
+    },
+    {
+      "query": "stumptown music hall",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T17:20:00Z",
+      "related_news_urls": [
+        "https://www.wweek.com/music/2026/12/07/new-concert-venue-at-lloyd-center-will-be-named-stumptown-music-hall-and-open-in-april/",
+        "https://www.oregonlive.com/entertainment/2026/12/portlands-new-major-music-venue-has-a-name-and-an-opening-lineup.html",
+        "https://www.portlandmercury.com/music-news/new-venue-alert-stumptown-music-hall-to-open-in-the-lloyd-district/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH_X9uV2Z95-ew5T0OMAT5iwOe7Ngpfo4qTxPAa2wlpis4amncslb0KNrlv2c",
+      "image_credit": "Willamette Week",
+      "news": [
+        {
+          "url": "https://www.wweek.com/music/2026/12/07/new-concert-venue-at-lloyd-center-will-be-named-stumptown-music-hall-and-open-in-april/",
+          "title": "New Concert Venue at Lloyd Center Will Be Named Stumptown Music Hall and Open in April",
+          "publisher": "Willamette Week",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH_X9uV2Z95-ew5T0OMAT5iwOe7Ngpfo4qTxPAa2wlpis4amncslb0KNrlv2c"
+        },
+        {
+          "url": "https://www.oregonlive.com/entertainment/2026/12/portlands-new-major-music-venue-has-a-name-and-an-opening-lineup.html",
+          "title": "Portland's new music hall has a name and an opening date",
+          "publisher": "OregonLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTcIHv4uJ3iiBJu7EtKUMpQx0F1uar6E0aXkqhXJfP_9wZOVtziEHExTsyqFs"
+        },
+        {
+          "url": "https://www.portlandmercury.com/music-news/new-venue-alert-stumptown-music-hall-to-open-in-the-lloyd-district/",
+          "title": "New Venue Alert: Stumptown Music Hall To Open in the Lloyd District",
+          "publisher": "Portland Mercury",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXRqrE3eJMBcIVhrTHQ2q8cz1sZh6VMjWIVDs53Yv9cONN2IqeDaCP3tGQivo"
+        }
+      ]
+    },
+    {
+      "query": "avalanche vs islanders",
+      "approx_searches": "5000+",
       "published_at": "2026-12-07T17:10:00Z",
       "related_news_urls": [
         "https://www.nhl.com/islanders/news/game-preview-islanders-vs-avalanche-dec-6-2026",
@@ -42,30 +147,135 @@
       ]
     },
     {
-      "query": "mike mcdaniel",
+      "query": "cj stroud third down explanation",
       "approx_searches": "10000+",
+      "published_at": "2026-12-07T17:10:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/key-play-in-texans-steelers-had-three-missed-fouls",
+        "https://www.espn.com/fantasy/football/story/_/id/50678526/fantasy-football-start-sit-sleepers-breakouts-nfl-week-13",
+        "https://www.nfl.com/videos/can-t-miss-play-stroud-s-45-yard-deep-ball-to-xavier-hutchinson-gets-texans-into-steelers-territory"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7NY25SrIOU-1S01y_eK0AGiI0MnDWt2eX1ohKo6TRjnPoc0WuouRTA6OWVKw",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/key-play-in-texans-steelers-had-three-missed-fouls",
+          "title": "Key play in Texans-Steelers had three missed fouls",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7NY25SrIOU-1S01y_eK0AGiI0MnDWt2eX1ohKo6TRjnPoc0WuouRTA6OWVKw"
+        },
+        {
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50678526/fantasy-football-start-sit-sleepers-breakouts-nfl-week-13",
+          "title": "Don't be surprised if Stroud finishes as QB 2, Cousins leads two teams in TD passes",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7AVAMv-fas5FlTPEwwgBsPBBtSxKCHf8UZ-XUQ_ZBfoVilQ8Yo_3A8l7Zx4"
+        },
+        {
+          "url": "https://www.nfl.com/videos/can-t-miss-play-stroud-s-45-yard-deep-ball-to-xavier-hutchinson-gets-texans-into-steelers-territory",
+          "title": "Can't-Miss Play: Stroud's 45-yard deep ball to Xavier Hutchinson gets Texans into Steelers' territory",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmLWwM9fLirMEIcSgGxIfwvbhLUqarFeJ399Wo13lO_3fdbyPTQFLRldzn6E"
+        }
+      ]
+    },
+    {
+      "query": "venezia - sassuolo",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T17:10:00Z",
+      "related_news_urls": [
+        "https://www.gazzetta.it/calcio/fantanews/07-12-2026/venezia-sassuolo-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+        "https://sport.sky.it/calcio/serie-a/2026/12/07/partite-serie-a-oggi-lunedi",
+        "https://www.sassuolocalcio.it/prima-squadra/serie-a-enilive-segui-il-live-di-venezia-sassuolo/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXg345lUQ_AE3vFJK-ZEE8T4DE-YSnKwo43ul8IX7hBOGh3JwiH3EfjLsLsmI",
+      "image_credit": "La Gazzetta dello Sport",
+      "news": [
+        {
+          "url": "https://www.gazzetta.it/calcio/fantanews/07-12-2026/venezia-sassuolo-le-formazioni-ufficiali-tutti-i-titolari.shtml",
+          "title": "Venezia-Sassuolo, le formazioni ufficiali: Nicola con Adams, D'Aversa punta su Berardi",
+          "publisher": "La Gazzetta dello Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXg345lUQ_AE3vFJK-ZEE8T4DE-YSnKwo43ul8IX7hBOGh3JwiH3EfjLsLsmI"
+        },
+        {
+          "url": "https://sport.sky.it/calcio/serie-a/2026/12/07/partite-serie-a-oggi-lunedi",
+          "title": "Le partite di Serie A di oggi, il calendario e gli orari della 14^ giornata",
+          "publisher": "Sky Sport",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr44QzosdYkTUXuXcBsN9tPT4MdrTcQ3kLKrrfS6ipUb8UrWRNiQe4cwtFGXc"
+        },
+        {
+          "url": "https://www.sassuolocalcio.it/prima-squadra/serie-a-enilive-segui-il-live-di-venezia-sassuolo/",
+          "title": "Serie A Enilive | Venezia-Sassuolo live",
+          "publisher": "U.S. Sassuolo Calcio",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAB57-VlzpBPOlBlpN6UW15thCm2VMR5J6wD7EIHE5KkgSZ0sVAGyw9wvJpz8"
+        }
+      ]
+    },
+    {
+      "query": "anjali",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T17:10:00Z",
+      "related_news_urls": [
+        "https://www.ndtv.com/india-news/4-imported-pistols-pak-number-fake-aadhar-card-actor-anjali-verma-arrested-in-mumbai-12427932",
+        "https://www.rediff.com/news/report/aspiring-actor-held-with-weapons-mumbai-cops-probe-cross-border-links/20261207.htm",
+        "https://timesofindia.indiatimes.com/top-news-now/top-news-audio-briefing-07-dec-2026-12-pm/videoshow/136517477.cms"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOEEovFpqeD9XaZqbVfTYDH-6P1AWdE_qHvnVYB0QUS-BzPWWuOJ5HkW4D0eM",
+      "image_credit": "NDTV",
+      "news": [
+        {
+          "url": "https://www.ndtv.com/india-news/4-imported-pistols-pak-number-fake-aadhar-card-actor-anjali-verma-arrested-in-mumbai-12427932",
+          "title": "4 Imported Pistols, Pak Number, Fake Aadhaar Card: Actor Arrested In Mumbai",
+          "publisher": "NDTV",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOEEovFpqeD9XaZqbVfTYDH-6P1AWdE_qHvnVYB0QUS-BzPWWuOJ5HkW4D0eM"
+        },
+        {
+          "url": "https://www.rediff.com/news/report/aspiring-actor-held-with-weapons-mumbai-cops-probe-cross-border-links/20261207.htm",
+          "title": "Aspiring actor held with 4 foreign pistols in Mumbai, police probe Pak links",
+          "publisher": "Rediff.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFma84zTgKAQ4ojXkWZbXaac-VQdiDCj-nE8JGM1S6BTmdw8YuoQKfv5F3ad4"
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/top-news-now/top-news-audio-briefing-07-dec-2026-12-pm/videoshow/136517477.cms",
+          "title": "Top News Audio Briefing - 07 Dec 2026, 12 PM",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiL2YY72qR8bl06LhSzfX_eSGij-lsWLaWJ-vW9sIX4V3-rIsWgCoEA1Pmv2M"
+        }
+      ]
+    },
+    {
+      "query": "mike mcdaniel",
+      "approx_searches": "20000+",
       "published_at": "2026-12-07T17:00:00Z",
       "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel",
         "https://sports.yahoo.com/nfl/breaking-news/article/chargers-fire-oc-mike-mcdaniel-after-failed-pairing-with-jim-harbaugh-justin-herbert-170947913.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-07/chargers-fire-mike-mcdaniel-after-12-games",
         "https://www.nfl.com/news/mike-mcdaniel-chargers-fire-offensive-coordinator"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTuUb_9kOWVvPE142U5VktEyamLs4dWaseb258p3xUaq_3JLYI4azuE8SetBA",
-      "image_credit": "Yahoo Sports",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSet9n_9SoHo7VJwtZA0KdmE-x_Eba5CG4-PgINbn--g7xgKldFITSbAiqOcrk",
+      "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel",
+          "title": "Woeful Chargers fire OC Mike McDaniel amid first season with team",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSet9n_9SoHo7VJwtZA0KdmE-x_Eba5CG4-PgINbn--g7xgKldFITSbAiqOcrk"
+        },
         {
           "url": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-fire-oc-mike-mcdaniel-after-failed-pairing-with-jim-harbaugh-justin-herbert-170947913.html",
           "title": "Chargers fire OC Mike McDaniel after failed pairing with Jim Harbaugh, Justin Herbert",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTuUb_9kOWVvPE142U5VktEyamLs4dWaseb258p3xUaq_3JLYI4azuE8SetBA"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-07/chargers-fire-mike-mcdaniel-after-12-games",
-          "title": "Chargers fire Mike McDaniel after 12 games",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZj-on0aKXuehJYvjlP2Y-zY4jGaOIx7vWlekaaDfCD5PfcCsw_oykEV0WGJA"
         },
         {
           "url": "https://www.nfl.com/news/mike-mcdaniel-chargers-fire-offensive-coordinator",
@@ -78,7 +288,7 @@
     },
     {
       "query": "ryan phillippe",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T17:00:00Z",
       "related_news_urls": [
         "https://people.com/ryan-phillippe-shares-very-rare-photo-of-daughter-kai-15-12351670",
@@ -113,11 +323,11 @@
     },
     {
       "query": "venezia vs sassuolo",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-07T16:40:00Z",
       "related_news_urls": [
         "https://www.bbc.com/sport/football/live/c6y4979ex28nt",
-        "https://www.tufutbolero.com/en/news/venezia-sassuolo-berardi-returns-lauberbach-yeboah-up-for-40127c",
+        "https://www.tufutbolero.com/en/news/venezia-sassuolo-monday-sassuolo-arrive-with-five-absences-3552bd",
         "https://www.sportsmole.co.uk/football/fiorentina/serie-a-predictions/feature/fiorentina-to-avoid-a-third-straight-defeat-mondays-serie-a-predictions_610626.html"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
@@ -131,11 +341,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
         },
         {
-          "url": "https://www.tufutbolero.com/en/news/venezia-sassuolo-berardi-returns-lauberbach-yeboah-up-for-40127c",
-          "title": "Venezia-Sassuolo: Berardi returns, Lauberbach-Yeboah up for grabs",
+          "url": "https://www.tufutbolero.com/en/news/venezia-sassuolo-monday-sassuolo-arrive-with-five-absences-3552bd",
+          "title": "Venezia-Sassuolo, Monday: Sassuolo arrive with five absences",
           "publisher": "Tu Futbolero",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOaqPuk7bgxX0WR5Li_K3Si91zUAGOYe0mOdLSZLFAfuM8kSv3bHW63qhKH3s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnqI7TgZNDZroFNAG5oytvcjVxoip50bJH7GLDbhVYwOsTZzWvii7bX_BWHPk"
         },
         {
           "url": "https://www.sportsmole.co.uk/football/fiorentina/serie-a-predictions/feature/fiorentina-to-avoid-a-third-straight-defeat-mondays-serie-a-predictions_610626.html",
@@ -143,216 +353,6 @@
           "publisher": "Sports Mole",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7ZDT_BnJOwSjr5aqAJ9qkRRNkfnXAW_E8Q3KKKBYkj0j3gNFrY9kr95V-woA"
-        }
-      ]
-    },
-    {
-      "query": "gta 6 pc port",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T16:30:00Z",
-      "related_news_urls": [
-        "https://www.xda-developers.com/someone-got-gta6-working-on-a-lenovo-legion-go-s-and-its-already-looking-quite-promising/",
-        "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-poluchila-neofitsialnyj-pk-port-vertex-v2-na-sobstvennom-dvizhke",
-        "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFa6q-my47lUUMQ1xcCiCFxTpwC4FCKYLt3klv9OuhOWOt-xOE717V4mdpS9w",
-      "image_credit": "XDA",
-      "news": [
-        {
-          "url": "https://www.xda-developers.com/someone-got-gta6-working-on-a-lenovo-legion-go-s-and-its-already-looking-quite-promising/",
-          "title": "Someone got GTA 6 working on a Lenovo Legion Go S, and it’s already looking quite promising",
-          "publisher": "XDA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFa6q-my47lUUMQ1xcCiCFxTpwC4FCKYLt3klv9OuhOWOt-xOE717V4mdpS9w"
-        },
-        {
-          "url": "https://en.gamegpu.com/news/igry/grand-theft-auto-vi-poluchila-neofitsialnyj-pk-port-vertex-v2-na-sobstvennom-dvizhke",
-          "title": "Grand Theft Auto VI has received an unofficial PC port, Vertex V2, powered by its own engine.",
-          "publisher": "GameGPU",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhv0eolY90kCBGFOzgRzlAORGykw8QnOD1_1-avX1m2tGyYClazI2N3gLlIvc"
-        },
-        {
-          "url": "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release",
-          "title": "Take-Two's GitHub Takedown of Leaked 'GTA VI' PC Ports Confirms a PC Version Is Coming",
-          "publisher": "Hypebeast",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMGR4qWt2icv7rEyuYq6OVU5f76yDxYqVgBzpIoxykFG5uOuS6X2qWsy-4rJE"
-        }
-      ]
-    },
-    {
-      "query": "ryan williams",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-07T16:30:00Z",
-      "related_news_urls": [
-        "https://247sports.com/college/alabama/article/report-alabama-wr-ryan-coleman-williams-opting-out-of-bowl-game-preparing-for-nfl-draft-294053165/",
-        "https://sports.yahoo.com/nfl/articles/ryan-coleman-williams-2027-nfl-164133018.html",
-        "https://tdalabamamag.com/2026/12/07/alabama-star-wide-receiver-to-sit-out-gasparilla-bowl/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD31EnJm6-thHu2gQvMdnBeE4VbdejpataOfTYmlqOb5fnJtYs9ZnoeSswgIg",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/alabama/article/report-alabama-wr-ryan-coleman-williams-opting-out-of-bowl-game-preparing-for-nfl-draft-294053165/",
-          "title": "Report: Alabama WR Ryan Coleman-Williams opting out of bowl game, preparing for NFL draft",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD31EnJm6-thHu2gQvMdnBeE4VbdejpataOfTYmlqOb5fnJtYs9ZnoeSswgIg"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/ryan-coleman-williams-2027-nfl-164133018.html",
-          "title": "Ryan Coleman-Williams to 2027 NFL draft, opts out of Alabama football Gasparilla Bowl | Report",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz-Wq6Wo3clXyYilKpt9wMeqRRqIQFq_mI6-1UXuuIYWhe1rZ2hIOYFNdRs9c"
-        },
-        {
-          "url": "https://tdalabamamag.com/2026/12/07/alabama-star-wide-receiver-to-sit-out-gasparilla-bowl/",
-          "title": "Alabama star wide receiver to sit out Gasparilla Bowl",
-          "publisher": "Touchdown Alabama",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdshF9tfzaNJfxYkH02r0DOK4UFmjf4wKPtitt6nECUh0xIqZ1yNtoA_wVeg0"
-        }
-      ]
-    },
-    {
-      "query": "discrimination",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T16:30:00Z",
-      "related_news_urls": [
-        "https://ktla.com/news/california/socal-man-disability-lawsuit-in-n-out/",
-        "https://www.nbclosangeles.com/news/local/in-n-out-disability-lawsuit/3979461/",
-        "https://www.the-independent.com/news/world/americas/in-n-out-burger-disability-lawsuit-21-million-b3097625.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjGSvOuCL1nNyMA9dECMMEy3AlwTbMZgeAFJ3Ydm81fLQ-LFjkcIedlO4GOYo",
-      "image_credit": "KTLA",
-      "news": [
-        {
-          "url": "https://ktla.com/news/california/socal-man-disability-lawsuit-in-n-out/",
-          "title": "Southern California man awarded $21 million in disability lawsuit against In-N-Out Burger",
-          "publisher": "KTLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjGSvOuCL1nNyMA9dECMMEy3AlwTbMZgeAFJ3Ydm81fLQ-LFjkcIedlO4GOYo"
-        },
-        {
-          "url": "https://www.nbclosangeles.com/news/local/in-n-out-disability-lawsuit/3979461/",
-          "title": "Jury awards $21.1 million in disability discrimination suit against In-N-Out",
-          "publisher": "NBC Los Angeles",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRvl8IecpPQ1NI6xSyQp0g4C6dB20cVvmaOgVCS3AXT01Db_SjBHluaa52kuU"
-        },
-        {
-          "url": "https://www.the-independent.com/news/world/americas/in-n-out-burger-disability-lawsuit-21-million-b3097625.html",
-          "title": "California man awarded $21M in lawsuit against In-N-Out",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStEf1YmW4dbr8yvB6GpPrBDEalvI4FgvbiLYPyZX6zNdMr-SYdQPeRb2pPwls"
-        }
-      ]
-    },
-    {
-      "query": "jk dobbins",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T16:30:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
-        "https://www.cbssports.com/nfl/news/j-k-dobbins-signs-jaguars-jacksonville-broncos-rb-bhayshul-tuten-ailing-report/",
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-agrees-to-sign-with-jaguars"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUO4i0xQkJ36SOAKjLC1yYxA9AT_pwy3vHaKtH-qg-GXE_qklGqfFBruikjKw",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50714612/agents-rb-jk-dobbins-signing-one-year-deal-jaguars",
-          "title": "RB J.K. Dobbins signing one-year deal with Jaguars, his agents say",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUO4i0xQkJ36SOAKjLC1yYxA9AT_pwy3vHaKtH-qg-GXE_qklGqfFBruikjKw"
-        },
-        {
-          "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-signs-jaguars-jacksonville-broncos-rb-bhayshul-tuten-ailing-report/",
-          "title": "J.K. Dobbins signs with Jaguars: Jacksonville adds former Broncos RB with Bhayshul Tuten ailing, per report",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr4r7jGvm3QbUHDCdpVdyK6JjBmU_PXI4qwSSksutlmHOYMYSRUp-alKMGlGk"
-        },
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-agrees-to-sign-with-jaguars",
-          "title": "J.K. Dobbins agrees to sign with Jaguars",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSx1OL2rHPaoAm1PeF2fNEkQwq5N9GdLoOEN6-ta299Ptw_XiIoUHzNUucNiU"
-        }
-      ]
-    },
-    {
-      "query": "elder scrolls vi sentinel playtest reaction",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T16:20:00Z",
-      "related_news_urls": [
-        "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
-        "https://wccftech.com/the-elder-scrolls-vi-sentinel-going-to-be-what-the-fans-want/",
-        "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSppXEIzfVG5uK6fdFCZCukMTRPQWjtlT_H44cwj40eKg6RIOEFR7Sx7I8KzIg",
-      "image_credit": "PC Gamer",
-      "news": [
-        {
-          "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
-          "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSppXEIzfVG5uK6fdFCZCukMTRPQWjtlT_H44cwj40eKg6RIOEFR7Sx7I8KzIg"
-        },
-        {
-          "url": "https://wccftech.com/the-elder-scrolls-vi-sentinel-going-to-be-what-the-fans-want/",
-          "title": "The Elder Scrolls VI: Sentinel Early Playtester Says It’s ‘Going to Be What the Fans Want’ After 1 Hour 40 Minutes of Play",
-          "publisher": "Wccftech",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9d-LWI7ey3YPVLvTnkZk32XnEzdusdourNe93H8s-dNzCkffcwGZjs0S3pMo"
-        },
-        {
-          "url": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
-          "title": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf_zHBP0XzWhIute-fuTBcUtgQUI-Ej6X3GvIA2K7LjnrJQ1s8SaYvwpb2Eoo"
-        }
-      ]
-    },
-    {
-      "query": "big head todd bassist retiring",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T16:00:00Z",
-      "related_news_urls": [
-        "https://www.pennlive.com/entertainment/2026/12/beloved-rock-musician-founder-of-iconic-band-retiring-after-40-years-its-time.html",
-        "https://cwibc.co.id/en/squires-retires-gabriel-music-legacy",
-        "https://demokratis.co.id/en/rob-squires-retires-after-40-years"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhvd7vTPLcA_incfvzRHeTwFkyieKWeslVe1EMlujEyHpmrUmwGDcd9v_WgtI",
-      "image_credit": "PennLive.com",
-      "news": [
-        {
-          "url": "https://www.pennlive.com/entertainment/2026/12/beloved-rock-musician-founder-of-iconic-band-retiring-after-40-years-its-time.html",
-          "title": "Beloved rock musician, founder of iconic band, retiring after 40 years: ‘It’s time’",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhvd7vTPLcA_incfvzRHeTwFkyieKWeslVe1EMlujEyHpmrUmwGDcd9v_WgtI"
-        },
-        {
-          "url": "https://cwibc.co.id/en/squires-retires-gabriel-music-legacy",
-          "title": "Rob Squires Retires as Peter Gabriel Highlights Music Legacy",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWYkcE2YoqKmcKuYY9bCIIMXV3O49zfHOuTuofLEZqyv7ZJuNUGNp0ga_5s74"
-        },
-        {
-          "url": "https://demokratis.co.id/en/rob-squires-retires-after-40-years",
-          "title": "Big Head Todd Bassist Rob Squires Retires After 40 Years",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ8bJza1Pkhh1N9wbEE5RSBAK3U23PxMGvkQbQ1z1wmE-Q8wAtS_6iIRclcvU"
         }
       ]
     }
