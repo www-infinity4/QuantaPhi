@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T14:01:18.686005Z",
+  "checked_at": "2026-12-07T14:31:17.454419Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "net rankings",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T14:00:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/iowa/longformarticle/iowa-basketball-eight-thoughts-on-the-hawkeyes-after-eight-games-293921448/",
+        "https://www.hawkcentral.com/story/sports/college/iowa/basketball-men/2026/12/07/iowa-mens-basketball-indiana-iowa-state-crowd-carver-hawkeye-arena/93076289007/",
+        "https://roundtable.io/sports/ncaa/iowa/mbb/iowa-basketball-is-2-0-on-the-road-thats-a-very-good-sign"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZNjbxCdREAZq5qvdt95Vn1RO33lq11ulPFkoh3YWUhAvySikYFPRAkKbRL6g",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/iowa/longformarticle/iowa-basketball-eight-thoughts-on-the-hawkeyes-after-eight-games-293921448/",
+          "title": "Iowa Basketball: Eight Weekend Thoughts On The Hawkeyes After Eight Games",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZNjbxCdREAZq5qvdt95Vn1RO33lq11ulPFkoh3YWUhAvySikYFPRAkKbRL6g"
+        },
+        {
+          "url": "https://www.hawkcentral.com/story/sports/college/iowa/basketball-men/2026/12/07/iowa-mens-basketball-indiana-iowa-state-crowd-carver-hawkeye-arena/93076289007/",
+          "title": "How impactful can home crowd be in Iowa basketball's big week?",
+          "publisher": "Hawk Central",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6zV1txRN6B0n2q3SmKD1wErNRVj9yeD9PtRGD3OZZDuYbv5D6hOc_eFZG8I8"
+        },
+        {
+          "url": "https://roundtable.io/sports/ncaa/iowa/mbb/iowa-basketball-is-2-0-on-the-road-thats-a-very-good-sign",
+          "title": "Iowa Basketball Is 2-0 On The Road. That's A Very Good Sign",
+          "publisher": "roundtable.io",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSPJUL1vhUkWIrdv-O3h3M1m56STA1phDpsS5dktsbVL1jPvMHQhvPBUMXl_E"
+        }
+      ]
+    },
+    {
+      "query": "emily blunt",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T14:00:00Z",
+      "related_news_urls": [
+        "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
+        "https://editorial.rottentomatoes.com/article/critics-choice-nominations-2026/",
+        "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
+          "title": "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk"
+        },
+        {
+          "url": "https://editorial.rottentomatoes.com/article/critics-choice-nominations-2026/",
+          "title": "The Odyssey Breaks Critics Choice All-Time Nominations Record",
+          "publisher": "Rotten Tomatoes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRolZnged5sJiHMkkVN6EQAfSoldhvzrX6opHZ7YC_oIsve6SYmccHYJVFTeME"
+        },
+        {
+          "url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-nominations-full-list-1236965818/",
+          "title": "Critics Choice Awards 2027 Nominations: ‘The Odyssey’ Breaks All-Time Record With 19 Nods; ‘East of Eden’ and ‘The Diplomat’ Lead TV",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfXopuBAelVl9YtlUj3OsuTHj-fmYX0bjaAYmc-oofnHys9VWLHjwKjKaAe7c"
+        }
+      ]
+    },
+    {
+      "query": "college basketball top 25",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-07T13:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/mens-college-basketball/story/_/id/50667422/mens-college-basketball-power-rankings-feast-week",
+        "https://www.cbssports.com/college-basketball/news/ncaa-rankings-prediction-ap-top-25-today-texas-illinois-duke-louisville/",
+        "https://www.on3.com/news/college-basketball-rankings-predicting-the-ap-poll-top-25-after-week-5-marquee-matchups/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCLjX9FjhepBVacJEnXwhY6-bPSuGYOoOsLAPEcR6TmZm8f0Ab6XvF0DmhG_8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50667422/mens-college-basketball-power-rankings-feast-week",
+          "title": "Men's Power Rankings: Everything looks different after Feast Week shake-ups",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCLjX9FjhepBVacJEnXwhY6-bPSuGYOoOsLAPEcR6TmZm8f0Ab6XvF0DmhG_8"
+        },
+        {
+          "url": "https://www.cbssports.com/college-basketball/news/ncaa-rankings-prediction-ap-top-25-today-texas-illinois-duke-louisville/",
+          "title": "Tomorrow's Top 25 Today: Texas, Illinois, Duke move up; Tennessee plummets in rankings prediction",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVvxrIZqqa3WMQQaZd6tMMpxy_EfiHecS6YHATl1Svk_03O1_zQG0uVjkXpjA"
+        },
+        {
+          "url": "https://www.on3.com/news/college-basketball-rankings-predicting-the-ap-poll-top-25-after-week-5-marquee-matchups/",
+          "title": "College Basketball Rankings: Predicting the AP Poll Top 25 after Week 5, marquee matchups",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKCEsLRYF4MEQ2cfn-FZzdxHOuihQL7iVcCkbWwYwTB__5_ZqxR1Q4PJvmBvg"
+        }
+      ]
+    },
+    {
+      "query": "renaissance",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T13:50:00Z",
+      "related_news_urls": [
+        "https://ephemeralnewyork.wordpress.com/tag/most-beautiful-subway-station-bronx/",
+        "https://www.wsj.com/arts-culture/fine-art/giulio-romanos-hall-of-the-giants-a-thrilling-renaissance-spectacle-95c350b3",
+        "https://www.globaltimes.cn/page/202612/1375419.shtml"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDNFcTd8NjxSYEIOPz60YSb9Fte6dy4uBFh1E0X0JE1xtb0a5YTsSc0IDm3YQ",
+      "image_credit": "Ephemeral New York",
+      "news": [
+        {
+          "url": "https://ephemeralnewyork.wordpress.com/tag/most-beautiful-subway-station-bronx/",
+          "title": "Most beautiful subway station Bronx",
+          "publisher": "Ephemeral New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDNFcTd8NjxSYEIOPz60YSb9Fte6dy4uBFh1E0X0JE1xtb0a5YTsSc0IDm3YQ"
+        },
+        {
+          "url": "https://www.wsj.com/arts-culture/fine-art/giulio-romanos-hall-of-the-giants-a-thrilling-renaissance-spectacle-95c350b3",
+          "title": "Giulio Romano’s Hall of the Giants: A Thrilling Renaissance Spectacle",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDK3og0ZURIhTi6WgXUq4uDvI56MwW47Qfg3U2MnmmIoPodbkcgqP6HFYqiPQ"
+        },
+        {
+          "url": "https://www.globaltimes.cn/page/202612/1375419.shtml",
+          "title": "Former Sichuan vice governor Ye Hanbing sentenced to death with reprieve for bribery",
+          "publisher": "Global Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGg1w4bv7uoy83K8pSKWkcccLI0o9ly8eMj00XuQsB7o_tmKxUHC4Xk4J04J8"
+        }
+      ]
+    },
     {
       "query": "italy u-17 vs brazil u-17",
       "approx_searches": "200+",
       "published_at": "2026-12-07T13:40:00Z",
       "related_news_urls": [
         "https://www.gazzetta.it/en/football/national-team/07-12-2026/italy-v-brazil-under-17-world-cup-azzurrini-play-for-semi-final-spot.shtml",
-        "https://www.dazn.com/en-US/news/soccer/watch-fifa-u-17-world-cup-quarter-final-brazil-spain-argentina-free/1calvzwsj6ew101v8l48gtp42",
-        "https://sports.yahoo.com/college-sports/articles/breno-sales-looks-ahead-italy-161200594.html"
+        "https://m.dongqiudi.com/en/live/4675582",
+        "https://www.dazn.com/en-US/news/soccer/watch-fifa-u-17-world-cup-quarter-final-brazil-spain-argentina-free/1calvzwsj6ew101v8l48gtp42"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgWK36nE0dOFDKTfJJcfhXapckt_EfjDEQ6ZFRsurffQNowV9XPDxeeu-y3u4",
       "image_credit": "La Gazzetta dello Sport",
@@ -26,18 +166,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgWK36nE0dOFDKTfJJcfhXapckt_EfjDEQ6ZFRsurffQNowV9XPDxeeu-y3u4"
         },
         {
+          "url": "https://m.dongqiudi.com/en/live/4675582",
+          "title": "Italy U17 – Brazil U17 – live · stream · lineups | FIFA U-17 World Cup | All Football",
+          "publisher": "懂球帝",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmJpc1Drcs1MnwUnCgg4JQpn74hGfSG5dPCK848ZKZkgvPHh2kv-WQetNYymQ"
+        },
+        {
           "url": "https://www.dazn.com/en-US/news/soccer/watch-fifa-u-17-world-cup-quarter-final-brazil-spain-argentina-free/1calvzwsj6ew101v8l48gtp42",
           "title": "Watch the FIFA U-17 World Cup: Brazil, Spain and Argentina in quarter-final action today",
           "publisher": "DAZN",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9ITxS1tsgzb-PoCh1KwyTCStPQIJnfBubDPinG8uQlpzpjazVDjm24BHP5QY"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-sports/articles/breno-sales-looks-ahead-italy-161200594.html",
-          "title": "Breno Sales looks ahead to Italy clash: “We’re ready”",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6W08ElRCsFpdh-deDSDzJd_kwCb-cagndmFyvY3DNS3SBEDZT3dpi9NBiUdo"
         }
       ]
     },
@@ -82,8 +222,8 @@
       "published_at": "2026-12-07T13:40:00Z",
       "related_news_urls": [
         "https://www.bbc.com/news/articles/c6vg2j2x92dno",
-        "https://abcnews.com/GMA/Culture/marlyne-barrett-dies-48-chicago-med-stars-pay/story?id=138707445",
-        "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079"
+        "https://abc7chicago.com/story/marlyne-barrett-dies-48-chicago-med-stars-pay-tribute/20127779/",
+        "https://fox8.com/news/chicago-med-actress-marlyne-barrett-dead-at-48/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWSpjmRE3H4UYVUDC_jn0gFZ--xA1HQBgKQrZ6qsxdqZYWnsM0S3d0pliLeaY",
       "image_credit": "BBC",
@@ -96,18 +236,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWSpjmRE3H4UYVUDC_jn0gFZ--xA1HQBgKQrZ6qsxdqZYWnsM0S3d0pliLeaY"
         },
         {
-          "url": "https://abcnews.com/GMA/Culture/marlyne-barrett-dies-48-chicago-med-stars-pay/story?id=138707445",
+          "url": "https://abc7chicago.com/story/marlyne-barrett-dies-48-chicago-med-stars-pay-tribute/20127779/",
           "title": "Marlyne Barrett dies at 48: 'Chicago Med' stars pay tribute",
-          "publisher": "ABC News - Breaking News, Latest News and Videos",
+          "publisher": "ABC7 Chicago",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcHno8nb02w7Qow1F43_kmGqwtwNqrHXC8co3_jFwobi3GUj6MuUd-oio0L0w"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSIfGqbLgN9wsgWLblipn5YRe1WBe_Z8VRv8wJMDCEm4G-aDak23ual-huRq0"
         },
         {
-          "url": "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079",
-          "title": "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
-          "publisher": "NBC News",
+          "url": "https://fox8.com/news/chicago-med-actress-marlyne-barrett-dead-at-48/",
+          "title": "‘Chicago Med’ actress Marlyne Barrett dead at 48",
+          "publisher": "FOX 8 News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNsyVk4iDR4mjk1zVilIbwt7DYEpKhk09uvWBj3NOmV99RmGpsiTR55c7Sw-8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWThYf1rSgwDAawMwwOJrw9viHkUJKAihw4giPyyQdKDwYQmwsOysQj0qWYao"
         }
       ]
     },
@@ -117,8 +257,8 @@
       "published_at": "2026-12-07T13:40:00Z",
       "related_news_urls": [
         "https://www.10tv.com/article/news/local/columbus-flight-new-nwsl-team-name-crest-colors-honoring/530-d756e6b2-4bbb-4aac-b7b8-3b79589ea270",
-        "https://www.nytimes.com/athletic/7843148/2026/12/07/columbus-flight-nwsl-expansion-team-name-crest/",
-        "https://www.espn.com/soccer/story/_/id/50706232/nwsl-expansion-team-columbus-franchise-name"
+        "https://www.espn.com/soccer/story/_/id/50706232/nwsl-expansion-team-columbus-franchise-name",
+        "https://www.nbc4i.com/sports/columbus-nwsl-team-name-logos-to-be-revealed/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBk2JUO3GgRnnjupfKDC0jpa_vI2Dj3hinHZMGCkugeYav7tGCjqPn5k_TJ9I",
       "image_credit": "10TV",
@@ -131,18 +271,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBk2JUO3GgRnnjupfKDC0jpa_vI2Dj3hinHZMGCkugeYav7tGCjqPn5k_TJ9I"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7843148/2026/12/07/columbus-flight-nwsl-expansion-team-name-crest/",
-          "title": "Columbus NWSL franchise reveals name and crest ahead of 2028 inaugural season",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZsot59M7xSmcqOqZk1hQaAE-nyXGjpDMduNBXtgllDiuEajaprCryPIlErHk"
-        },
-        {
           "url": "https://www.espn.com/soccer/story/_/id/50706232/nwsl-expansion-team-columbus-franchise-name",
           "title": "Taking Flight: NWSL expansion team in Columbus drops franchise name, logo",
           "publisher": "ESPN",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJuPWu9FLKHxcsnPys-uaMCWmq2A3x45hzV0fP-Xm969SVj97fo3fgTLLJcMo"
+        },
+        {
+          "url": "https://www.nbc4i.com/sports/columbus-nwsl-team-name-logos-to-be-revealed/",
+          "title": "TAKING FLIGHT: Team name, logo unveiled for Columbus’ NWSL franchise",
+          "publisher": "NBC4 WCMH-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7SMo59TsCU-q_VWX8_mJ6cnxh3HjQKhq2DAj-lcup3W20jTfnvdkYWaMGQKg"
         }
       ]
     },
@@ -153,7 +293,7 @@
       "related_news_urls": [
         "https://people.com/drew-barrymore-reveals-she-accidentally-sent-nsfw-video-meant-for-cameron-diaz-to-some-guy-named-matthew-12351213",
         "https://www.instyle.com/drew-barrymore-accidentally-sent-risque-video-to-wrong-person-12337767",
-        "https://www.nine.com.au/entertainment/celebrity/drew-barrymore-cameron-diaz-accidental-towel-video-20261205-p61k11.html"
+        "https://www.dailymail.com/tvshowbiz/article-16350003/drew-barrymore-cameron-diaz-sexy-video.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWQ0JE99Cvn14dQxXHeWG1n82uxig1LrY9FcvPTTEm1dkm5dOkTdj09t2BCC0",
       "image_credit": "People.com",
@@ -173,186 +313,46 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgL6SfiPSQznUuP5QjEwrYAdkRbMEqjB-zqZE0RZiZFIeGKx0CQezeEXI6tRc"
         },
         {
-          "url": "https://www.nine.com.au/entertainment/celebrity/drew-barrymore-cameron-diaz-accidental-towel-video-20261205-p61k11.html",
-          "title": "Drew Barrymore reveals she accidentally sent an X-rated video meant for Cameron Diaz to a random man",
-          "publisher": "Nine.com.au",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16350003/drew-barrymore-cameron-diaz-sexy-video.html",
+          "title": "Drew Barrymore reveals embarrassing time she filmed sexy video for pal Cameron Diaz but sent it to wrong person",
+          "publisher": "Daily Mail",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQgu0n72BLSZ6HkzJ46lyFPns6z-hVW0dbvwEFsBM1m9LuxdqlKMgG2NpDhgc"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTyJ_Oi9ZQGivBXxMC4XkJQ_Y8nVBp6vDyd62viyQ6U4Mw0lvysFkA0Fdy2zs"
         }
       ]
     },
     {
-      "query": "jane elliott against the world",
+      "query": "fjord",
       "approx_searches": "500+",
       "published_at": "2026-12-07T13:30:00Z",
       "related_news_urls": [
-        "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026",
-        "https://pen.org/event/jane-elliott-against-the-world-film-screening/",
-        "https://nohoartsdistrict.com/laemmle-jane-elliot/"
+        "https://www.vanityfair.com/story/fjord-director-cristian-mungiu-screening-room",
+        "https://www.christianitytoday.com/2026/12/fjord-movie-review/",
+        "https://rapidcityjournal.com/life-entertainment/local/article_d48cd2bf-d771-4bb3-bc9d-1225c4d6b3a6.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5ugZredHWUbf9EIXL3utaWavQ7iJxZJNIzpnM_Y1w5kCBjTUYFDU1LoDb51M",
-      "image_credit": "Roger Ebert",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8NBWt7bgM2xqZyXlKhDuV9cnt8NZH1E83AdH5M7Pit1bqH0fcx0kXKOWH668",
+      "image_credit": "Vanity Fair",
       "news": [
         {
-          "url": "https://www.rogerebert.com/reviews/jane-elliott-against-the-world-documentary-movie-review-2026",
-          "title": "Jane Elliott Against the World movie review",
-          "publisher": "Roger Ebert",
+          "url": "https://www.vanityfair.com/story/fjord-director-cristian-mungiu-screening-room",
+          "title": "Fjord Director Cristian Mungiu Cries Out For Dialogue At All Costs",
+          "publisher": "Vanity Fair",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5ugZredHWUbf9EIXL3utaWavQ7iJxZJNIzpnM_Y1w5kCBjTUYFDU1LoDb51M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8NBWt7bgM2xqZyXlKhDuV9cnt8NZH1E83AdH5M7Pit1bqH0fcx0kXKOWH668"
         },
         {
-          "url": "https://pen.org/event/jane-elliott-against-the-world-film-screening/",
-          "title": "Jane Elliott Against the World | Film Screening",
-          "publisher": "PEN America",
+          "url": "https://www.christianitytoday.com/2026/12/fjord-movie-review/",
+          "title": "Review: ‘Fjord’",
+          "publisher": "Christianity Today",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR23LQX1IldF0DEUkaKQ8ovXEsS55VQeqSOcqGE_I4SJrnw78y-uFGoaR-Ziew"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNGA6VuhoLkS4WovjV11q9H8tL4RAWjODJbGE7DOmYVCGD1JGYsjjoTxp5mrg"
         },
         {
-          "url": "https://nohoartsdistrict.com/laemmle-jane-elliot/",
-          "title": "Laemmle Theatre – Jane Elliot Against the World",
-          "publisher": "NoHo Arts District",
+          "url": "https://rapidcityjournal.com/life-entertainment/local/article_d48cd2bf-d771-4bb3-bc9d-1225c4d6b3a6.html",
+          "title": "Hills Happenings: Concerts, Ginger Festival, Nativity display and more holiday festivities",
+          "publisher": "Rapid City Journal",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwjfFpekbxf8jl6fWv1NHbnDkMg152h5KBcFhuPD5IDujvATVP7tDUi0PtWCU"
-        }
-      ]
-    },
-    {
-      "query": "boston police department",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T13:30:00Z",
-      "related_news_urls": [
-        "https://www.bostonglobe.com/2026/12/06/metro/dorchester-fatal-stabbing/",
-        "https://www.nbcboston.com/news/local/dorchester-man-dies-stabbing-early-sunday/4059886/",
-        "https://whdh.com/news/suspect-arrested-in-connection-with-fatal-dorchester-stabbing/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQISazv5j4xOXSyHMr5OjnBS5NCCX3yNUP2aEV_5s4HwwhVVt8vnCdnkzuVWSk",
-      "image_credit": "The Boston Globe",
-      "news": [
-        {
-          "url": "https://www.bostonglobe.com/2026/12/06/metro/dorchester-fatal-stabbing/",
-          "title": "Suspect arrested in connection with fatal stabbing in Dorchester, police say",
-          "publisher": "The Boston Globe",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQISazv5j4xOXSyHMr5OjnBS5NCCX3yNUP2aEV_5s4HwwhVVt8vnCdnkzuVWSk"
-        },
-        {
-          "url": "https://www.nbcboston.com/news/local/dorchester-man-dies-stabbing-early-sunday/4059886/",
-          "title": "Man dies after stabbing in Dorchester early Sunday",
-          "publisher": "NBC Boston",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRF86oRh4bqHXi0eTN3FLoSaFfmYEctsMKPb5t04RHP6vWpxuW7PpN-5z9me0M"
-        },
-        {
-          "url": "https://whdh.com/news/suspect-arrested-in-connection-with-fatal-dorchester-stabbing/",
-          "title": "Suspect arrested in connection with fatal Dorchester stabbing",
-          "publisher": "WHDH",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2Oky_69b8dY8ldcIvPLpDKRZEg-pBNy6yuiau7gr8LTunQejg7hsQ2GN_SpA"
-        }
-      ]
-    },
-    {
-      "query": "chris evans",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T13:30:00Z",
-      "related_news_urls": [
-        "https://www.chosun.com/english/kpop-culture-en/2026/12/03/T7OIXYDQXVFCPLRUSUMZMJTYTM/",
-        "https://news.sbs.co.kr/english/article.do?news_id=N1008881777",
-        "https://www.mk.co.kr/en/photos/12227598"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyukdSaESXGxFg5odRwEVcFQphCwnQoW-P69m0lTPsDKl3lIq7I36qMajWdTI",
-      "image_credit": "조선일보",
-      "news": [
-        {
-          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/03/T7OIXYDQXVFCPLRUSUMZMJTYTM/",
-          "title": "Chris Hemsworth Teases Meeting With K-Pop Artist in Korea",
-          "publisher": "조선일보",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyukdSaESXGxFg5odRwEVcFQphCwnQoW-P69m0lTPsDKl3lIq7I36qMajWdTI"
-        },
-        {
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008881777",
-          "title": "A Combined Production Budget of 800 Billion Won... 'Dunesday' Sets the Stage for the Ultimate Box Office Showdown",
-          "publisher": "SBS 뉴스",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA--gaX6UUnLmElYhY9RgOQT9loKkYm2FpUl6n8xPDOAKSeZz0q3Kop_pHWF0"
-        },
-        {
-          "url": "https://www.mk.co.kr/en/photos/12227598",
-          "title": "[Photo] Kevin Feige and the Expanding Marvel Universe",
-          "publisher": "매일경제",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRomnhIIxXXp5wHy0pGB1QMcaq2YAmBdVzB1be5vt1Jgb6laEarCeBM8cZoSl4"
-        }
-      ]
-    },
-    {
-      "query": "crwv",
-      "approx_searches": "200+",
-      "published_at": "2026-12-07T13:30:00Z",
-      "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
-        "https://www.marketscreener.com/news/coreweave-files-to-offer-7-million-class-a-shares-93-million-warrants-ce7851d3da8ef520",
-        "https://www.quiverquant.com/news/CoreWeave+Plans+%243+Billion+Stock+and+Warrant+Offering"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo",
-      "image_credit": "Bloomberg.com",
-      "news": [
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
-          "title": "Jane Street Invests an Additional $3 Billion in CoreWeave",
-          "publisher": "Bloomberg.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo"
-        },
-        {
-          "url": "https://www.marketscreener.com/news/coreweave-files-to-offer-7-million-class-a-shares-93-million-warrants-ce7851d3da8ef520",
-          "title": "CoreWeave Files to Offer 7 Million Class A Shares, 93 Million Warrants",
-          "publisher": "marketscreener.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgPyx_QzoepUQ1YCuHHmUMMI71tsIm6kKryXGIy5mvJ5GqK7clzvb33U78a_o"
-        },
-        {
-          "url": "https://www.quiverquant.com/news/CoreWeave+Plans+%243+Billion+Stock+and+Warrant+Offering",
-          "title": "CoreWeave Plans $3 Billion Stock and Warrant Offering",
-          "publisher": "Quiver Quantitative",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7-J7RQc_N5oX15BEdK-YqnCNPMu8RhGEuYmHitVCPVimumpL2ZWCxiWh47g"
-        }
-      ]
-    },
-    {
-      "query": "exchange zero day",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T13:20:00Z",
-      "related_news_urls": [
-        "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-        "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-        "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXgygWgdsHpFYY8KZVw0PDhYhoY-aWSjf0OeVLPiJyiCN7_NnjdMCfK6OaglM",
-      "image_credit": "The Hacker News",
-      "news": [
-        {
-          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-          "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-          "publisher": "The Hacker News",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXgygWgdsHpFYY8KZVw0PDhYhoY-aWSjf0OeVLPiJyiCN7_NnjdMCfK6OaglM"
-        },
-        {
-          "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-          "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-          "publisher": "SecurityWeek",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuL37rwLDECqGRT4e_JIItzb9x2uQIVYZALSfykOlVjjdI4qx1nyd6vxawfEw"
-        },
-        {
-          "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-          "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-          "publisher": "BleepingComputer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS62B-HNiFyzljtvfR06fYCV4rJC7y0DnuVbUZB6yGJdFS-xC3FXWYkeUTuXrQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMqrbsUHpK34XvyJdeqC2c2FxMR3WZPbZk799txUHXmW97x4ZOxL9xsZFK9MU"
         }
       ]
     }
