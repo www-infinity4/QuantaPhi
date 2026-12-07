@@ -3,9 +3,184 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T00:47:40.857000Z",
+  "checked_at": "2026-12-07T01:01:37.387090Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "vikings nfl standings",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-07T00:40:00Z",
+      "related_news_urls": [
+        "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026",
+        "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
+        "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s",
+      "image_credit": "NFL.com",
+      "news": [
+        {
+          "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026",
+          "title": "Notable injuries, news from Sunday's Week 13 games: Lions' Penei Sewell believed to have MCL sprain",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s"
+        },
+        {
+          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
+          "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcvIqAxX3K_rbg2H_PRm2huTqfx0IAlNYQyUHBiNrUHOnaYTxYiiSPp7skkiw"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html",
+          "title": "Week 13 NFL injury news, live updates: Jahmyr Gibbs carted to locker room with ankle injury; Jayden Daniels, Michael Penix Jr., Carson Schwesinger ruled out with injuries",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuLxvfXfv9bMVJc1N8TfAQEVG00L3miKdKV9iEfY1NlUGZ983aXfyEb9mRB_0"
+        }
+      ]
+    },
+    {
+      "query": "panthers nfl standings",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T00:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch",
+        "https://www.panthers.com/news/four-takeaways-from-friday-including-chuba-hubbard-s-importance-and-the-health-of-the-offensive-tackles",
+        "https://www.rotoballer.com/player-news/chuba-hubbard-should-be-confidently-started-in-week-13-versus-tough-vikings-defense/2012843"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG3sGthI47wtiNaSUdOMSwur1Rk_VvBK7bRLkVP8HhxcyiMWpd3_SfuXIdy5M",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch",
+          "title": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSG3sGthI47wtiNaSUdOMSwur1Rk_VvBK7bRLkVP8HhxcyiMWpd3_SfuXIdy5M"
+        },
+        {
+          "url": "https://www.panthers.com/news/four-takeaways-from-friday-including-chuba-hubbard-s-importance-and-the-health-of-the-offensive-tackles",
+          "title": "Four takeaways from Friday, including Chuba Hubbard's importance, and the health of the offensive tackles",
+          "publisher": "Carolina Panthers",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmGBXW4vwuPEg9cQWXAHmo_I6EHZ4061Ppmb82zKI9IHnvOZeqrwr_we70raY"
+        },
+        {
+          "url": "https://www.rotoballer.com/player-news/chuba-hubbard-should-be-confidently-started-in-week-13-versus-tough-vikings-defense/2012843",
+          "title": "Chuba Hubbard Week 13 Outlook for Fantasy Football (2026)",
+          "publisher": "RotoBaller",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHB3Bi3ob21qm71fCHmb1gdTqyZD3sy9EGr9XAQKcajY46cTJp05qU5MTv2Rg"
+        }
+      ]
+    },
+    {
+      "query": "rosario central - boca juniors",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T00:40:00Z",
+      "related_news_urls": [
+        "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17610916/rosario-central-vs-boca-semifinal-torneo-clausura-equipo-fecha-hora-tv-en-vivo",
+        "https://www.infobae.com/deportes/2026/12/06/boca-juniors-jugara-con-rosario-central-por-la-otra-semifinal-del-torneo-clausura-hora-tv-y-formaciones/",
+        "https://www.eluniverso.com/deportes/futbol/boca-juniors-de-enner-valencia-vs-rosario-central-hora-en-ecuador-y-donde-ver-la-semifinal-del-clausura-de-argentina-nota/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJ0pIOhmlHhsH_pAkz7PU7_0PWRAKlugOpr09HB99qa1RyFR7zAi64IS_iOQA",
+      "image_credit": "ESPN Deportes",
+      "news": [
+        {
+          "url": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17610916/rosario-central-vs-boca-semifinal-torneo-clausura-equipo-fecha-hora-tv-en-vivo",
+          "title": "EN VIVO: Boca visita a Rosario Central en las semifinales del Torneo Clausura",
+          "publisher": "ESPN Deportes",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJ0pIOhmlHhsH_pAkz7PU7_0PWRAKlugOpr09HB99qa1RyFR7zAi64IS_iOQA"
+        },
+        {
+          "url": "https://www.infobae.com/deportes/2026/12/06/boca-juniors-jugara-con-rosario-central-por-la-otra-semifinal-del-torneo-clausura-hora-tv-y-formaciones/",
+          "title": "Boca Juniors enfrenta a Rosario Central por la otra semifinal del Torneo Clausura",
+          "publisher": "Infobae",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8VIy8oZcUYIor7PbUL0NrMbJO1u_bkBu9rgRKN1HAqOeZ-5mHVqAuvMsiYSg"
+        },
+        {
+          "url": "https://www.eluniverso.com/deportes/futbol/boca-juniors-de-enner-valencia-vs-rosario-central-hora-en-ecuador-y-donde-ver-la-semifinal-del-clausura-de-argentina-nota/",
+          "title": "Boca Juniors, de Enner Valencia, vs. Rosario Central: hora en Ecuador y dónde ver la semifinal del Clausura de Argentina",
+          "publisher": "El Universo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuCq35fUJNtP1OAAIQYFeMMeJ1hqr4pU5AaYtFbRmf_4FK6elOVBZyCxah6Kk"
+        }
+      ]
+    },
+    {
+      "query": "dalton schultz",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T00:40:00Z",
+      "related_news_urls": [
+        "https://www.pff.com/news/bet-nfl-week-12-data-backed-bet-ravens-texans",
+        "https://www.houstontexans.com/news/can-the-ravens-block-will-anderson-jr-texans-roundup-houston-vs-baltimore",
+        "https://www.couriernews.com/sports/nebraska-creighton-basketball/image_98aa4446-4a54-5465-9f2e-290afc128df3.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQx0Imepkl3ZI39jQSDd8xo5BQwJUUMSHXQzTJmAUYPelumRlT6Hwwg2tXVc3Q",
+      "image_credit": "PFF",
+      "news": [
+        {
+          "url": "https://www.pff.com/news/bet-nfl-week-12-data-backed-bet-ravens-texans",
+          "title": "Ravens vs. Texans Betting Picks and Analysis",
+          "publisher": "PFF",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQx0Imepkl3ZI39jQSDd8xo5BQwJUUMSHXQzTJmAUYPelumRlT6Hwwg2tXVc3Q"
+        },
+        {
+          "url": "https://www.houstontexans.com/news/can-the-ravens-block-will-anderson-jr-texans-roundup-houston-vs-baltimore",
+          "title": "Can the Ravens Block Will Anderson Jr.? Texans Roundup: Houston vs. Baltimore",
+          "publisher": "Houston Texans",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCUd5ra2z2Pq6EtXPFb_sBEBFRg4ecGnUOXCMTbLugTKTAsY06P1-dkd5TcuQ"
+        },
+        {
+          "url": "https://www.couriernews.com/sports/nebraska-creighton-basketball/image_98aa4446-4a54-5465-9f2e-290afc128df3.html",
+          "title": "Nebraska Creighton Basketball",
+          "publisher": "couriernews.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxbm9Z2XXDrddcuCXGQ-zusgVqTGpKk0EbYkzcVkgo0mfNurSLQ7OHUJlMR9U"
+        }
+      ]
+    },
+    {
+      "query": "patriots schedule",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-07T00:30:00Z",
+      "related_news_urls": [
+        "https://www.patspulpit.com/new-england-patriots-opinion/146071/patriots-rooting-guide-nfl-week-13",
+        "https://sports.yahoo.com/nfl/articles/where-patriots-stand-afc-playoff-212632164.html",
+        "https://nesn.com/new-england-patriots/news/ranking-patriots-four-december-games-degree-difficulty/6e23360687cd6f20d2f0a884"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkz29d0j8FeSirqgHltpH45QgWJ6NO_4AkDESUL35yQRaBhSEnnf1rVYVeL4A",
+      "image_credit": "Pats Pulpit",
+      "news": [
+        {
+          "url": "https://www.patspulpit.com/new-england-patriots-opinion/146071/patriots-rooting-guide-nfl-week-13",
+          "title": "Patriots rooting guide for Week 13",
+          "publisher": "Pats Pulpit",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkz29d0j8FeSirqgHltpH45QgWJ6NO_4AkDESUL35yQRaBhSEnnf1rVYVeL4A"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/where-patriots-stand-afc-playoff-212632164.html",
+          "title": "Where the Patriots stand in the AFC playoff picture right now",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_6-Chu9FpAzs-grhb2NHddwPbhrrXEUh6-Utu4oVnQ-6gpN9ZxCHX7hCIZl8"
+        },
+        {
+          "url": "https://nesn.com/new-england-patriots/news/ranking-patriots-four-december-games-degree-difficulty/6e23360687cd6f20d2f0a884",
+          "title": "Ranking Patriots' Four December Games By Degree Of Difficulty",
+          "publisher": "NESN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQTmkVk_HAfvj0wBoeYMz-Riy_D-o2KUW3gw7MSmj1QpH1pjbCf3ygtbh0tBQ"
+        }
+      ]
+    },
     {
       "query": "bills schedule",
       "approx_searches": "5000+",
@@ -38,76 +213,6 @@
           "publisher": "Sky Sports",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb0AaRJX31pm0q9NZXyjLcz0l8XXyTLJj3q3cjEZHo4sRBAlc5Z_gygHiDIlw"
-        }
-      ]
-    },
-    {
-      "query": "patriots schedule",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T00:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/where-patriots-stand-afc-playoff-212632164.html",
-        "https://www.patspulpit.com/new-england-patriots-opinion/146071/patriots-rooting-guide-nfl-week-13",
-        "https://nesn.com/new-england-patriots/news/ranking-patriots-four-december-games-degree-difficulty/6e23360687cd6f20d2f0a884"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_6-Chu9FpAzs-grhb2NHddwPbhrrXEUh6-Utu4oVnQ-6gpN9ZxCHX7hCIZl8",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/where-patriots-stand-afc-playoff-212632164.html",
-          "title": "Where the Patriots stand in the AFC playoff picture right now",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_6-Chu9FpAzs-grhb2NHddwPbhrrXEUh6-Utu4oVnQ-6gpN9ZxCHX7hCIZl8"
-        },
-        {
-          "url": "https://www.patspulpit.com/new-england-patriots-opinion/146071/patriots-rooting-guide-nfl-week-13",
-          "title": "Patriots rooting guide for Week 13",
-          "publisher": "Pats Pulpit",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkz29d0j8FeSirqgHltpH45QgWJ6NO_4AkDESUL35yQRaBhSEnnf1rVYVeL4A"
-        },
-        {
-          "url": "https://nesn.com/new-england-patriots/news/ranking-patriots-four-december-games-degree-difficulty/6e23360687cd6f20d2f0a884",
-          "title": "Ranking Patriots' Four December Games By Degree Of Difficulty",
-          "publisher": "NESN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQTmkVk_HAfvj0wBoeYMz-Riy_D-o2KUW3gw7MSmj1QpH1pjbCf3ygtbh0tBQ"
-        }
-      ]
-    },
-    {
-      "query": "afc west",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T00:30:00Z",
-      "related_news_urls": [
-        "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/218537/chiefs-playoff-picture-afc-west-standings-week-13",
-        "https://www.denverpost.com/2026/12/05/broncos-chiefs-afc-west-offense-not-super-bowl-caliber-renck/",
-        "https://milehighsports.com/good-morning-broncos-denver-broncos-afc-west-race-is-heating-up/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTflFl2HgZcRLLAKWO1LN2Z38T5V9xXTSjZAnHQDHohSuXQ0aHFO-Rvamfo0dc",
-      "image_credit": "Arrowhead Pride",
-      "news": [
-        {
-          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/218537/chiefs-playoff-picture-afc-west-standings-week-13",
-          "title": "Here’s where the Chiefs sit in the AFC playoff standings after Sunday",
-          "publisher": "Arrowhead Pride",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTflFl2HgZcRLLAKWO1LN2Z38T5V9xXTSjZAnHQDHohSuXQ0aHFO-Rvamfo0dc"
-        },
-        {
-          "url": "https://www.denverpost.com/2026/12/05/broncos-chiefs-afc-west-offense-not-super-bowl-caliber-renck/",
-          "title": "Renck: Chiefs got better at deadline. Broncos got bitter. Denver has ground to cover in race for AFC West.",
-          "publisher": "The Denver Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA16ZIniuzc3ujuTNeKjfr3e-sYCfv9QCo8d1p3kRl7uR1koQjGtdGE1Cb5hE"
-        },
-        {
-          "url": "https://milehighsports.com/good-morning-broncos-denver-broncos-afc-west-race-is-heating-up/",
-          "title": "Good Morning Broncos: Denver Broncos, AFC West Race is Heating Up!",
-          "publisher": "Mile High Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNBbfn2_L6VMsw9pYduW1z_fjiDtLb-PH6lo_kpUVbfVxzOs3xX771JsnVkqc"
         }
       ]
     },
@@ -147,13 +252,48 @@
       ]
     },
     {
+      "query": "afc west",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-07T00:30:00Z",
+      "related_news_urls": [
+        "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/218537/chiefs-playoff-picture-afc-west-standings-week-13",
+        "https://www.denverpost.com/2026/12/05/broncos-chiefs-afc-west-offense-not-super-bowl-caliber-renck/",
+        "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-2026-nfl-playoff-picture-week-13-rams-win-afc-west-odds-over-50-percent/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpU30zvvujD8S-NFF0tn2VehSyVany7ZRNtWlCtQtamQ4WNQ1mPHuJ36ebka8",
+      "image_credit": "Arrowhead Pride",
+      "news": [
+        {
+          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/218537/chiefs-playoff-picture-afc-west-standings-week-13",
+          "title": "Here’s where the Chiefs sit in the AFC playoff standings after Sunday",
+          "publisher": "Arrowhead Pride",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpU30zvvujD8S-NFF0tn2VehSyVany7ZRNtWlCtQtamQ4WNQ1mPHuJ36ebka8"
+        },
+        {
+          "url": "https://www.denverpost.com/2026/12/05/broncos-chiefs-afc-west-offense-not-super-bowl-caliber-renck/",
+          "title": "Renck: Chiefs got better at deadline. Broncos got bitter. Denver has ground to cover in race for AFC West.",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA16ZIniuzc3ujuTNeKjfr3e-sYCfv9QCo8d1p3kRl7uR1koQjGtdGE1Cb5hE"
+        },
+        {
+          "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/chiefs-2026-nfl-playoff-picture-week-13-rams-win-afc-west-odds-over-50-percent/",
+          "title": "Kansas City Chiefs 2026 NFL Playoff Picture: Week 13 win in Los Angeles vaults Kansas City above 50 percent odds in AFC West race",
+          "publisher": "A to Z Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwoXyY6fH87DQWedc9-TpQ_ZE7ipB7_SRQik7mHLvJpL-mRCESqokyDQqN8TQ"
+        }
+      ]
+    },
+    {
       "query": "rhamondre stevenson",
       "approx_searches": "2000+",
       "published_at": "2026-12-07T00:30:00Z",
       "related_news_urls": [
         "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow",
         "https://www.nfl.com/news/nfl-week-13-bold-predictions-patriots-sweep-bills-titans-disrupt-commanders-playoff-push",
-        "https://www.cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers/"
+        "https://www.sportsline.com/insiders/nfl-dfs-week-13-2026-sunday-main-slate-optimal-fanduel-draftkings-lineups-from-a-daily-fantasy-pro/"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhgyOaQqb7Z-QrMKyGw2uWM_9LwWhuakQNDCu1g_MXhGxq9lRTXFqHuF68xlA",
       "image_credit": "ESPN",
@@ -173,17 +313,17 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQybx8R9q2IDUdsaAalAoEUGyNYIk4QTHexCsO2Gesvc-6h05eJyHrptumqKss"
         },
         {
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-expert-picks-predictions-best-bets-spreads-teasers/",
-          "title": "NFL Week 13 expert picks, best bets, odds: Can Bengals outlast Browns? Who takes Giants-49ers matchup?",
-          "publisher": "CBS Sports",
+          "url": "https://www.sportsline.com/insiders/nfl-dfs-week-13-2026-sunday-main-slate-optimal-fanduel-draftkings-lineups-from-a-daily-fantasy-pro/",
+          "title": "NFL DFS, Week 13, 2026: Sunday main slate optimal FanDuel, DraftKings lineups from a daily Fantasy pro",
+          "publisher": "SportsLine",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQohvZ2REGCv40t8Zckb45C_u04gAkXP6bOgtotnqoqLvkVm8IQvno5I5x8aGM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTINDaG4azEYbiHn7GJDwf0Qw99JupAMx8CXVXne8-JRM9ENvFYU7WhLjUQEac"
         }
       ]
     },
     {
       "query": "woody marks",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-07T00:30:00Z",
       "related_news_urls": [
         "https://sports.yahoo.com/fantasy/articles/start-woody-marks-against-steelers-151900702.html",
@@ -213,146 +353,6 @@
           "publisher": "Fantasy Footballers Podcast",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTygYTj9Qv7r95wZIzN6pcOnLoXhUgOGLo_mdUwpDAJL9fAoDxGpT2G3x95L0o"
-        }
-      ]
-    },
-    {
-      "query": "nfl standings eagles",
-      "approx_searches": "100000+",
-      "published_at": "2026-12-07T00:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
-        "https://www.nytimes.com/athletic/7840630/2026/12/06/nfl-takeaways-week-13-results-scores/",
-        "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxplafjw8pI-c16w5cV7Cu5UpOYJ5YtrFmqJGt4ybnOtnJRAn5PYMW2mY7DEo",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50703785/week-13-sunday-games-takeaways-questions-2026",
-          "title": "NFL Week 13: Big takeaways, questions and fantasy spin from Sunday's games",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxplafjw8pI-c16w5cV7Cu5UpOYJ5YtrFmqJGt4ybnOtnJRAn5PYMW2mY7DEo"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7840630/2026/12/06/nfl-takeaways-week-13-results-scores/",
-          "title": "NFL experts’ Week 13 takeaways: Can Shedeur Sanders reach playoffs? Are Jags pretenders? - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMz9DAAs5p2XnrJvdSaAyInHkxfDU9fGmQfaWGeB2OtYGFvLlNCDBhn7Iplec"
-        },
-        {
-          "url": "https://www.theguardian.com/sport/live/2026/dec/06/nfl-week-13-bengals-v-browns-49ers-v-giants-and-more-live",
-          "title": "NFL week 13: Bills v Patriots, Panthers v Vikings and more – live",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRitnvVPdkjPH1LSkBcHXDPEhSrH8XmPv_42D6MKBGoYaQRhjGyl-pwwK90hd8"
-        }
-      ]
-    },
-    {
-      "query": "nfl standings miami dolphins",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-07T00:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/miamis-focus-now-protect-willis-001215488.html",
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/omarion-hampton-held-to-49-scoreless-yards",
-        "https://nfltraderumors.co/afc-notes-tommy-devito-malik-willis-dolphins-jets-patriots/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYyVTDiIrL4na_ZPQFXuwmyWPeqOXGBwbkhRsq-IUyVsRb2Q6cb6-xiHjxrs4",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/miamis-focus-now-protect-willis-001215488.html",
-          "title": "Miami's focus now: Protect Willis, evaluate the roster",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYyVTDiIrL4na_ZPQFXuwmyWPeqOXGBwbkhRsq-IUyVsRb2Q6cb6-xiHjxrs4"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/omarion-hampton-held-to-49-scoreless-yards",
-          "title": "Omarion Hampton held to 49 scoreless yards",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtI0ZtlWVkMlLNXqoZlNuWMtRdAKWnBDkDcxe8Y5YfydysF-b2bIRZpZrLEhw"
-        },
-        {
-          "url": "https://nfltraderumors.co/afc-notes-tommy-devito-malik-willis-dolphins-jets-patriots/",
-          "title": "AFC Notes: Tommy DeVito, Malik Willis, Dolphins, Jets, Patriots",
-          "publisher": "NFLTradeRumors.co",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4VOtPXm4wSmfWoko9pHh1N2BvMWDIOPMBowRO_d9KPfE9Li9m4021gZ1tV7k"
-        }
-      ]
-    },
-    {
-      "query": "patriots game today",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T00:20:00Z",
-      "related_news_urls": [
-        "https://www.patriots.com/news/patriots-activate-wr-romeo-doubs-to-the-53-man-roster-announce-additional-roster-moves",
-        "https://sports.yahoo.com/nfl/articles/patriots-announce-final-romeo-doubs-231823573.html",
-        "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8tRNz9eh2m2tjLolFBYF1y6UMH042F-J_0ySPSmQMlgl5rk4RRZdwMl5xfBw",
-      "image_credit": "New England Patriots",
-      "news": [
-        {
-          "url": "https://www.patriots.com/news/patriots-activate-wr-romeo-doubs-to-the-53-man-roster-announce-additional-roster-moves",
-          "title": "Patriots Activate WR Romeo Doubs to the 53-Man Roster; Announce Additional Roster Moves",
-          "publisher": "New England Patriots",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8tRNz9eh2m2tjLolFBYF1y6UMH042F-J_0ySPSmQMlgl5rk4RRZdwMl5xfBw"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/patriots-announce-final-romeo-doubs-231823573.html",
-          "title": "Patriots Announce Final Romeo Doubs Decision Hours Before Crucial Bills Game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTL8jGqoCPUqF3qvdkwOy1DTCIO_KQOVyXuiBmiWXM4WuEZGSdGXqtUbm_pXrY"
-        },
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50693720/patriots-activate-wr-romeo-doubs-scapula-source-says",
-          "title": "Patriots activate WR Romeo Doubs (scapula) from IR",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRo8Z8oWfu25wIG6TteugiBHgrrVBgR1zg-yzdq_egLSMIisQsgmRuSSSyuWtQ"
-        }
-      ]
-    },
-    {
-      "query": "drake maye wife",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T00:20:00Z",
-      "related_news_urls": [
-        "https://people.com/drake-maye-wife-ann-michael-reveals-9th-grade-gift-she-wore-until-their-wedding-exclusive-12280809",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/why-drake-maye-wife-cried-130000768.html",
-        "https://www.dailymail.com/sport/nfl/article-16334181/drake-maye-ann-michael-patriots-date.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRgFqcB2zFiEwcH2AcTVEPnl9Jw93QxMU5GXnj1-pYgJ0J4b0SGetdyhbXAo",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/drake-maye-wife-ann-michael-reveals-9th-grade-gift-she-wore-until-their-wedding-exclusive-12280809",
-          "title": "Drake Maye’s Wife Ann Michael Reveals His 9th-Grade Gift to Her That She Wore Until Their Wedding (Exclusive)",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWRgFqcB2zFiEwcH2AcTVEPnl9Jw93QxMU5GXnj1-pYgJ0J4b0SGetdyhbXAo"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/why-drake-maye-wife-cried-130000768.html",
-          "title": "Why Drake Maye’s wife cried before their first date in seventh grade",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNfXC32inaU3R4jptP0h4FhgSkGuhVCkT_kLzdO07O03SWArNVZcsZH67AhWs"
-        },
-        {
-          "url": "https://www.dailymail.com/sport/nfl/article-16334181/drake-maye-ann-michael-patriots-date.html",
-          "title": "NFL WAG broke down in tears before first date with future husband",
-          "publisher": "Daily Mail",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjjvNDZb-aPFrBAcCi4hPj8MYNygqQcoQJRLVHNAze2LTXlXiB6LpxvkXmMwQ"
         }
       ]
     }
