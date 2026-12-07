@@ -81,6 +81,23 @@ function activeRunnerProviderQuota(value,now=Date.now()){
  return {error:'provider_quota_exhausted',provider:'cloudflare-workers-ai',retryAt:value.retryAt,
   retryScheduled:true,recoveryVerified:false};
 }
+// D1 row-read exhaustion is independent of Workers AI inference. Only the
+// provider's explicit read-allowance refusal can set this shared queue hold.
+const RUNNER_DB_READ_QUOTA='runner-database-read-quota:d1';
+function runnerDatabaseQuotaFailure(error,now=Date.now()){
+ const message=String(error?.message||'');
+ if(!/exceeded\s+D1(?:'s|’s)?\s+free tier daily row read limit/i.test(message))return null;
+ const next=new Date(now);next.setUTCHours(24,1,0,0);
+ return {error:'runner_database_read_quota_exhausted',provider:'cloudflare-d1',retryAt:next.getTime(),retryScheduled:true,recoveryVerified:false};
+}
+function activeRunnerDatabaseQuota(value,now=Date.now()){
+ const next=new Date(now);next.setUTCHours(24,1,0,0);
+ if(value?.error!=='runner_database_read_quota_exhausted'||value.provider!=='cloudflare-d1'||
+    !Number.isSafeInteger(value.retryAt)||value.retryAt<=now||value.retryAt>next.getTime())return null;
+ return {error:'runner_database_read_quota_exhausted',provider:'cloudflare-d1',retryAt:value.retryAt,retryScheduled:true,recoveryVerified:false};
+}
+const runnerDatabaseQuotaResponse=quota=>Response.json({ok:false,...quota},{status:429,
+ headers:{'Cache-Control':'no-store','Retry-After':String(Math.max(1,Math.ceil((quota.retryAt-Date.now())/1000)))}});
 function malformedRunnerCredential(request){
  const token=(request.headers.get('Authorization')||'').replace(/^Bearer /,''),parts=token.split('.');
  if(token.length>16000||parts.length!==3||parts.some(part=>!/^[A-Za-z0-9_-]+$/.test(part)))return true;
@@ -503,6 +520,8 @@ export class BrainClock extends DurableObject{
   if(path==='/runner/claim'){
    const storage=this.ctx.storage,runKey='runner-claim:'+body.runnerRepository+':'+runId+':'+runAttempt;
    if(await storage.get(runKey))return Response.json({ok:true,lease:null,idle:{code:'runner_attempt_already_claimed'}});
+   const dbQuota=activeRunnerDatabaseQuota(await storage.get(RUNNER_DB_READ_QUOTA));
+   if(dbQuota)return runnerDatabaseQuotaResponse(dbQuota);
    const requested=await this.ctx.storage.get('requested-next-job');
    // Read older owner work through bounded keyset pages; security, source
    // claim, dependencies, lease and age policy are checked below as before.
@@ -1055,7 +1074,13 @@ export class BrainClock extends DurableObject{
   return outcome;
  }
  async retryPendingWork(){
-  await this.reconcilePendingWork();
+  // Receipt reconciliation reads the whole active queue; it need not run on
+  // every 30-second passive clock tick. Explicit signed claims are unaffected.
+  const reconcileAt=Date.now();
+  if((await this.ctx.storage.get('queue-reconciliation-next-at')||0)<=reconcileAt){
+   await this.reconcilePendingWork();
+   await this.ctx.storage.put('queue-reconciliation-next-at',reconcileAt+5*60*1000);
+  }
   // A Durable Object alarm can wake the repository dispatch without the Android
   // process running. The GitHub runner still owns authenticated code writes.
   const now=Date.now();
@@ -1448,6 +1473,8 @@ export class BrainClock extends DurableObject{
     // exception can reset the Durable Object, disrupting unrelated work.
     // Preserve every durable fence and the existing sanitized HTTP contract.
     const quota=workersAiQuotaFailure(error);if(quota)return providerQuotaResponse(quota);
+    const dbQuota=runnerDatabaseQuotaFailure(error);
+    if(dbQuota){await this.ctx.storage.put(RUNNER_DB_READ_QUOTA,dbQuota);return runnerDatabaseQuotaResponse(dbQuota);}
     console.warn('brain_claim_operation_unavailable');
     return Response.json({ok:false,error:'runner_operation_unavailable'},{status:503,headers:{'Cache-Control':'no-store'}});
    }
@@ -1494,7 +1521,8 @@ export class BrainClock extends DurableObject{
     try{const {retryBitCredits}=await import('./iteration-credit.mjs');await retryBitCredits(this.ctx.storage,this.env);}
     catch{/* Saved pending receipts survive the next alarm. */}
    }
-   try{await this.recoverDeferredWork()}catch(error){await this.ctx.storage.put('deferred-recovery-status',{at:Date.now(),state:'recovery_error',reason:String(error.message||error).slice(0,160)});}
+   if(activeRunnerDatabaseQuota(await this.ctx.storage.get(RUNNER_DB_READ_QUOTA)))return;
+   try{await this.recoverDeferredWork()}catch(error){if(runnerDatabaseQuotaFailure(error))throw error;await this.ctx.storage.put('deferred-recovery-status',{at:Date.now(),state:'recovery_error',reason:String(error.message||error).slice(0,160)});}
    // Owner-defined clock entries use this SAME alarm and existing signed runner.
    // An alarm authorizes no new source write or ticket; it requests only a
    // previously owner-approved ticket job, with a five-minute dispatch cap.
@@ -1510,12 +1538,12 @@ export class BrainClock extends DurableObject{
    })}catch(error){await this.ctx.storage.put('owner-task-clock-error',{at:Date.now(),error:String(error.message||error).slice(0,140)})}
    // Stage large legacy backlogs instead of feeding hundreds of jobs into one
    // model context. The triage is owner-scoped, read-only and capped at 15
-   // tickets per minute. Real builds still pass the existing signed runner,
+   // tickets per five minutes. Real builds still pass the existing signed runner,
    // queue admission, lease and global five-minute dispatch cooldown.
    try{
     const scanAt=Date.now();
     if((await this.ctx.storage.get('autopilot-triage-next-at')||0)<=scanAt){
-     await this.ctx.storage.put('autopilot-triage-next-at',scanAt+60*1000);
+     await this.ctx.storage.put('autopilot-triage-next-at',scanAt+5*60*1000);
      const stage=await triageBacklog(this.env.WORK_DB,this.ctx.storage,this.env.WRITER_OWNER_HASH,
       {now:scanAt,batchSize:15});
      if(stage.ok&&stage.cycleComplete&&stage.completedCycle?.tickets){
@@ -1528,9 +1556,9 @@ export class BrainClock extends DurableObject{
        'Existing signed GitHub runner and one-dispatch-per-five-minutes gate remain responsible for actual builds. Blocked security and owner decisions remain blocked.');
      }
     }
-   }catch(error){await this.ctx.storage.put('autopilot-triage-error',
+   }catch(error){if(runnerDatabaseQuotaFailure(error))throw error;await this.ctx.storage.put('autopilot-triage-error',
      {when:Date.now(),reason:String(error.message||error).slice(0,160)});}
-   try{await this.retryPendingWork()}catch(error){await this.ctx.storage.put('alarm-dispatch-error',{when:Date.now(),reason:String(error.message||error).slice(0,160)});}
+   try{await this.retryPendingWork()}catch(error){if(runnerDatabaseQuotaFailure(error))throw error;await this.ctx.storage.put('alarm-dispatch-error',{when:Date.now(),reason:String(error.message||error).slice(0,160)});}
    const page=await read('https://quantaphi.org/',150000);
    const rows=await this.env.WORK_DB.prepare("SELECT id,context_json,request FROM work_tickets WHERE owner_hash=? AND status IN ('ready','working','blocked') AND (CASE WHEN json_valid(context_json) THEN json_extract(context_json,'$.kind')='robot-directions' ELSE 0 END) ORDER BY created_at ASC,id ASC LIMIT 100").bind(this.env.WRITER_OWNER_HASH).all();
    let selected=null;
@@ -1607,6 +1635,13 @@ export class BrainClock extends DurableObject{
      provider:plan.provider,model:plan.model,monitor:'live HTML and source reads; no rendered-browser telemetry'});
    }else await this.ctx.storage.put('state',{...state,status:'idle',lastTick:Date.now(),failures:0});
   }catch(e){
+   const dbQuota=runnerDatabaseQuotaFailure(e);
+   if(dbQuota){
+    await this.ctx.storage.put(RUNNER_DB_READ_QUOTA,dbQuota);
+    const prior=await this.ctx.storage.get('state')||{};
+    await this.ctx.storage.put('state',{...prior,status:'blocked',error:dbQuota.error,retryAt:dbQuota.retryAt,lastTick:Date.now()});
+    return;
+   }
    const previous=await this.ctx.storage.get('state')||{},failures=Math.min(8,(previous.failures||0)+1);
    delay=Math.min(30*60*1000,PERIOD*2**failures);
    if(previous.error!==e.message)await this.emit('pink-panther','purple-pearl','blocked','Loop caught '+e.message+'. Work is retained; next attempt backs off. No completion is claimed.');
@@ -2262,6 +2297,8 @@ export default{
    }catch(error){
     const quota=workersAiQuotaFailure(error);
     if(quota)return providerQuotaResponse(quota);
+    const dbQuota=runnerDatabaseQuotaFailure(error);
+    if(dbQuota)return runnerDatabaseQuotaResponse(dbQuota);
     return Response.json({ok:false,error:'runner_operation_unavailable'},{status:503,headers:{'Cache-Control':'no-store'}});
    }
   }
