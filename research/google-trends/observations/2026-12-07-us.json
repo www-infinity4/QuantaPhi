@@ -3,17 +3,297 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-07T18:01:21.873073Z",
+  "checked_at": "2026-12-07T18:32:58.047708Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "ilya nabokov",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T18:10:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nhl/articles/ilya-nabokov-nhl-debut-avalanche-163831416.html",
+        "https://www.denverpost.com/2026/12/07/avalanche-nabokov-nhl-debut-islanders-prospect/",
+        "https://coloradohockeynow.com/deens-daily-seven-wins-in-a-row-nabokov-called-up-tarasenko-deal-official/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUwVJIROz9peEbmb9WqWI7rqA25QKTVLCwt0oiDCnhTo2_tGoPyX76gZhL35s",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/ilya-nabokov-nhl-debut-avalanche-163831416.html",
+          "title": "Ilya Nabokov to Make NHL Debut With Avalanche on Monday",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUwVJIROz9peEbmb9WqWI7rqA25QKTVLCwt0oiDCnhTo2_tGoPyX76gZhL35s"
+        },
+        {
+          "url": "https://www.denverpost.com/2026/12/07/avalanche-nabokov-nhl-debut-islanders-prospect/",
+          "title": "Avalanche top prospect Ilya Nabokov set for NHL debut against Islanders",
+          "publisher": "The Denver Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwzlDuXFn2LamMgXX7nZtiGt4tuaA9sB-2yqdu70acRQEJNL-q18LtOX64HOs"
+        },
+        {
+          "url": "https://coloradohockeynow.com/deens-daily-seven-wins-in-a-row-nabokov-called-up-tarasenko-deal-official/",
+          "title": "Deen’s Daily: Seven Wins in a Row; Nabokov Called Up; Tarasenko Deal Official",
+          "publisher": "Colorado Hockey Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0aatJ5tfYlA-N9tKAbWNotjSdvn1xDnzsU1D9pQ60ETF3EmmJBVyRaX5943E"
+        }
+      ]
+    },
+    {
+      "query": "prison escape",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T18:00:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/belgium-prison-break-mom-daughter-0abb1fa60ff142c7d568dd88dcd77774",
+        "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/",
+        "https://people.com/mom-serving-murder-sentence-allegedly-escapes-prison-by-swapping-places-with-15-year-old-daughter-12351860"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_1rvklS0tP2IZDS4fYBiPeuVuEVDRGh50OIyP8n4nAQ0MtuHeYpFC2CrBzNk",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/belgium-prison-break-mom-daughter-0abb1fa60ff142c7d568dd88dcd77774",
+          "title": "Convicted murderer swaps places with daughter to escape Belgian prison",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_1rvklS0tP2IZDS4fYBiPeuVuEVDRGh50OIyP8n4nAQ0MtuHeYpFC2CrBzNk"
+        },
+        {
+          "url": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/",
+          "title": "Convicted murderer escapes prison by swapping clothes with her teen daughter in Belgium",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvGlZuQCatHro2xjM-r3UbO-HaAvtuuD3cSzO3J4dUx51qdd5mPPwY6urdVhk"
+        },
+        {
+          "url": "https://people.com/mom-serving-murder-sentence-allegedly-escapes-prison-by-swapping-places-with-15-year-old-daughter-12351860",
+          "title": "Mom Serving 30-Year Murder Sentence Allegedly Escapes Prison by Swapping Places with 15-Year-Old Daughter",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU1OFQl9B0OdVvNq0Cm_-1xNPHSeuDioW_AbzwPg6spoN2p_lRw6wiFzKLmWM"
+        }
+      ]
+    },
+    {
+      "query": "michael jackson thriller' jacket auction",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T18:00:00Z",
+      "related_news_urls": [
+        "https://www.cnn.com/2026/12/07/style/michael-jackson-thriller-jacket-auction-intl-scli",
+        "https://www.bostonglobe.com/2026/12/03/opinion/afterlife-of-stuff-loved-ones/",
+        "https://www.multivu.com/juliens-auctions/9364651-en-juliens-auctions-final-week-abu-dhabi-celebrity-pop-culture-experience"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTazrNnWqc_eDCEvelI7w0BIzHUCvKWtL-vPFh_WcM8okCRFvkGlJG2MwNYoAM",
+      "image_credit": "CNN",
+      "news": [
+        {
+          "url": "https://www.cnn.com/2026/12/07/style/michael-jackson-thriller-jacket-auction-intl-scli",
+          "title": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTazrNnWqc_eDCEvelI7w0BIzHUCvKWtL-vPFh_WcM8okCRFvkGlJG2MwNYoAM"
+        },
+        {
+          "url": "https://www.bostonglobe.com/2026/12/03/opinion/afterlife-of-stuff-loved-ones/",
+          "title": "An afterlife of stuff",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtLcfo8E5xNYLA9hOcFuyZ1f0xpepNLjdr-hZ9nY_s8OWiVIRzNJEmWUIq-eM"
+        },
+        {
+          "url": "https://www.multivu.com/juliens-auctions/9364651-en-juliens-auctions-final-week-abu-dhabi-celebrity-pop-culture-experience",
+          "title": "Julien’s Auctions Enters Final Week Before Abu Dhabi Celebrity & Pop Culture Experience",
+          "publisher": "MultiVu",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQS8q9GqaYXaevZ_14t7CXuNKVm1Gc5WoSNy8TS0k1TPSRzJE_SSJSV9_USPw"
+        }
+      ]
+    },
+    {
+      "query": "playstation portal model release news",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T17:50:00Z",
+      "related_news_urls": [
+        "https://www.cbr.com/playstation-new-hardware-reveal-december-10/",
+        "https://screenrant.com/playstation-new-hardware-december-10-2026/",
+        "https://www.thenews.com.pk/latest/1426713-sony-set-to-release-upgraded-playstation-portal-on-december-10-games-more"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6wmMeb2GfAmQ1XqgaQTisJ8l1cth-XzdXXgm4w6yLOBBVtcYMABO0Se7upKg",
+      "image_credit": "Comic Book Resources",
+      "news": [
+        {
+          "url": "https://www.cbr.com/playstation-new-hardware-reveal-december-10/",
+          "title": "PlayStation Reveals New Hardware Coming December 10",
+          "publisher": "Comic Book Resources",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6wmMeb2GfAmQ1XqgaQTisJ8l1cth-XzdXXgm4w6yLOBBVtcYMABO0Se7upKg"
+        },
+        {
+          "url": "https://screenrant.com/playstation-new-hardware-december-10-2026/",
+          "title": "New PlayStation Console Unveiled Alongside Release Date",
+          "publisher": "ScreenRant",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-jJPO02NT6e8gsidRgVsXS89uB9ZBK9FeZRQDrrGn7fXnpBtihDlqywYlKdQ"
+        },
+        {
+          "url": "https://www.thenews.com.pk/latest/1426713-sony-set-to-release-upgraded-playstation-portal-on-december-10-games-more",
+          "title": "Sony set to release upgraded PlayStation Portal on December 10: Games, more",
+          "publisher": "The News International",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyBuV5x-xamirSZDpLBOfl6TLsu94yiMXurXEL5QVZQ8etDWIecMHI4qV-HzE"
+        }
+      ]
+    },
+    {
+      "query": "liang jie cai subway attack",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-07T17:50:00Z",
+      "related_news_urls": [
+        "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+        "https://komonews.com/news/nation-world/12-year-old-suspect-in-killing-of-brooklyn-chef-liang-jie-cai-jacky-due-in-court-president-trump-approves-family-visas-custody-status-thanksgiving-eve-attack-beating-new-york-homicide-blunt-force-injuries-second-degree-murder-protests-mayor-mamdani?teaserSource=trending",
+        "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRZU-nKmXsMPYdqLqgxbe4vgx-4U_eJx_QWx6V7AngRjeaazXjtxLFnA-8J04",
+      "image_credit": "ABC7 New York",
+      "news": [
+        {
+          "url": "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+          "title": "Jacky Liang killing: Youngest suspect set to face murder charge in Brooklyn chef's killing",
+          "publisher": "ABC7 New York",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRZU-nKmXsMPYdqLqgxbe4vgx-4U_eJx_QWx6V7AngRjeaazXjtxLFnA-8J04"
+        },
+        {
+          "url": "https://komonews.com/news/nation-world/12-year-old-suspect-in-killing-of-brooklyn-chef-liang-jie-cai-jacky-due-in-court-president-trump-approves-family-visas-custody-status-thanksgiving-eve-attack-beating-new-york-homicide-blunt-force-injuries-second-degree-murder-protests-mayor-mamdani?teaserSource=trending",
+          "title": "12-year-old suspect in killing of Brooklyn chef due in court; Trump approves family visas",
+          "publisher": "KOMO",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQr-8CdmWgs1q6UuV6RBmf9JYJ9smaiQnzra9tNOuInrSZsbtTIxi6rfiYsT00"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
+          "title": "Fatal Beating of Chef on Subway Platform Rekindles Passengers’ Fears",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtR95zTiTW7EEubvSrL2-BZqimtb2n-Zmp6dqCoUjPnx-V9JmGUXUKvB20Djk"
+        }
+      ]
+    },
+    {
+      "query": "al-hilal vs al ain",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T17:40:00Z",
+      "related_news_urls": [
+        "https://heavy.com/sports/soccer/al-hilal-vs-al-ain-free-start-time-live-streaming-online-tv-channels/",
+        "https://aktualita.co/en/sports/tonights-football-schedule-december-7-2026",
+        "https://alhilal.com/en/news/simone-inzaghi-and-gabriel-martinelli-speak-ahead-of-al-ain"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQedf6KLEgUJUxXjR0jhRgvuYYI7aVmCyKoBu5v4gPCSMwblrUPJ3hJTGtKt1c",
+      "image_credit": "Heavy.com",
+      "news": [
+        {
+          "url": "https://heavy.com/sports/soccer/al-hilal-vs-al-ain-free-start-time-live-streaming-online-tv-channels/",
+          "title": "How to Watch Al Hilal vs. Al Ain for Free? Start Time, Live Streaming Online, TV Channels",
+          "publisher": "Heavy.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQedf6KLEgUJUxXjR0jhRgvuYYI7aVmCyKoBu5v4gPCSMwblrUPJ3hJTGtKt1c"
+        },
+        {
+          "url": "https://aktualita.co/en/sports/tonights-football-schedule-december-7-2026",
+          "title": "Tonight's Football Schedule: Al Ittihad and Al Hilal in Action, Plus Serie A and the Andalusia Derby",
+          "publisher": "Aktualita.co",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9giMLwcOf9d6UAiIhA0tG_sqVToNOmZGXV_cV0xdMfVSmJh1HR0Y9qzq0oAo"
+        },
+        {
+          "url": "https://alhilal.com/en/news/simone-inzaghi-and-gabriel-martinelli-speak-ahead-of-al-ain",
+          "title": "Simone Inzaghi and Gabriel Martinelli Speak Ahead of Al-Ain",
+          "publisher": "الموقع الرسمي لنادي الهلال السعودي",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbV63-uE6mINRFRBQI1sk3a1hdUbbs5637Dilax1HbQabPkrUqq95GovwqpUg"
+        }
+      ]
+    },
+    {
+      "query": "electric forest",
+      "approx_searches": "500+",
+      "published_at": "2026-12-07T17:40:00Z",
+      "related_news_urls": [
+        "https://www.mlive.com/life/2026/12/electric-forest-just-added-a-new-ticket-tier-and-it-comes-with-some-serious-perks.html",
+        "https://themusicuniverse.com/ellie-goulding-martin-garrix-among-electric-forest-2027-lineup/",
+        "https://cwibc.co.id/en/electric-forest-2027-lineup-tickets"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcNnyrcKXA4fyH51l5mPI8ZzwqfGAUmtSM1tjZaAnegWBxwPOdT_fB6zIT7wg",
+      "image_credit": "MLive.com",
+      "news": [
+        {
+          "url": "https://www.mlive.com/life/2026/12/electric-forest-just-added-a-new-ticket-tier-and-it-comes-with-some-serious-perks.html",
+          "title": "Electric Forest just added a new ticket tier — and it comes with some serious perks",
+          "publisher": "MLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcNnyrcKXA4fyH51l5mPI8ZzwqfGAUmtSM1tjZaAnegWBxwPOdT_fB6zIT7wg"
+        },
+        {
+          "url": "https://themusicuniverse.com/ellie-goulding-martin-garrix-among-electric-forest-2027-lineup/",
+          "title": "Ellie Goulding, Martin Garrix among Electric Forest 2027 lineup",
+          "publisher": "The Music Universe",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-7W66q7jEcrUHE8Urt1mR5nrysAMNuKjHLdOa44lKVj7FtEsFPw41uPGSbZs"
+        },
+        {
+          "url": "https://cwibc.co.id/en/electric-forest-2027-lineup-tickets",
+          "title": "Electric Forest Reveals 2027 Lineup and New Ticket Tier",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsHnBaZkEbou6eeRBS2owlWZs8po2EbEXVYpHXT_Cp2_vEEX3sqPwYcSFqrBM"
+        }
+      ]
+    },
+    {
+      "query": "mike macdonald",
+      "approx_searches": "200+",
+      "published_at": "2026-12-07T17:40:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50677994/cardinals-rb-love-practices-play-bye",
+        "https://www.azcardinals.com/news/with-more-evaluation-to-come-cardinals-open-practice-window-for-jeremiyah-love",
+        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-03/cards-designate-jeremiyah-love-ankle-to-return"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPEoPIO8UjKW7ub2ErQnC2mhlswaJiGHiR66BO1bcQGcGj8NybgMyFWisV2l4",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50677994/cardinals-rb-love-practices-play-bye",
+          "title": "Cardinals RB Jeremiyah Love (ankle) practices, won't play until after bye",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPEoPIO8UjKW7ub2ErQnC2mhlswaJiGHiR66BO1bcQGcGj8NybgMyFWisV2l4"
+        },
+        {
+          "url": "https://www.azcardinals.com/news/with-more-evaluation-to-come-cardinals-open-practice-window-for-jeremiyah-love",
+          "title": "With More Evaluation To Come, Cardinals Open Practice Window For Jeremiyah Love",
+          "publisher": "Arizona Cardinals",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTx2CpFoO2wpw-ZalkQ-o7KDDRWaV4Zi-msC0opHRsvGLPXkCw0u8Wk3nIR7II"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-03/cards-designate-jeremiyah-love-ankle-to-return",
+          "title": "Cards designate Jeremiyah Love (ankle) to return",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9EFlyI44ljoErSY801b2uIEvLx4TnTlQ18Zz5DlJKmVs8GhYYHW5Wew4KqnA"
+        }
+      ]
+    },
+    {
       "query": "emmanuel clase",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-07T17:30:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/07/nyregion/emmanuel-clase-luis-ortiz-guardians-gambling-fraud.html",
-        "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/",
-        "https://sports.yahoo.com/mlb/breaking-news/article/ex-guardians-pitchers-emmanuel-clase-found-guilty-on-all-counts-luis-ortiz-guilty-on-1-in-pitch-rigging-scheme-173038631.html"
+        "https://sports.yahoo.com/mlb/breaking-news/article/guardians-pitchers-convicted-in-pitch-rigging-scheme-emmanuel-clase-guilty-on-all-counts-luis-ortiz-guilty-on-1-174030835.html",
+        "https://apnews.com/article/mlb-baseball-gambling-ortiz-clase-b6a5a5054e9e48fdbaa3c2ae6346f3d0"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbRXbzX47NAMVx-EuWlGzGgoV8JohF1COeyHBWsOvmnZmW-ANkr4UWFOfNSg",
       "image_credit": "The New York Times",
@@ -26,18 +306,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnbRXbzX47NAMVx-EuWlGzGgoV8JohF1COeyHBWsOvmnZmW-ANkr4UWFOfNSg"
         },
         {
-          "url": "https://www.cbssports.com/mlb/news/emmanuel-clase-luis-l-ortiz-pitch-rigging-gambling-verdict/",
-          "title": "Emmanuel Clase found guilty on all counts in pitch-rigging case; Luis L. Ortiz cleared on all but one count",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfpIImXiV4VyBFFaObQnTjNTaefBUV5lncGFACTM-Ae-U4dW28s8q62W4VS3w"
-        },
-        {
-          "url": "https://sports.yahoo.com/mlb/breaking-news/article/ex-guardians-pitchers-emmanuel-clase-found-guilty-on-all-counts-luis-ortiz-guilty-on-1-in-pitch-rigging-scheme-173038631.html",
-          "title": "Ex-Guardians pitchers Emmanuel Clase found guilty on all counts, Luis Ortiz guilty on 1 in pitch-rigging scheme",
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/guardians-pitchers-convicted-in-pitch-rigging-scheme-emmanuel-clase-guilty-on-all-counts-luis-ortiz-guilty-on-1-174030835.html",
+          "title": "Guardians pitchers convicted in pitch-rigging scheme: Emmanuel Clase guilty on all counts, Luis Ortiz guilty on 1",
           "publisher": "Yahoo Sports",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvXbFrO8_7surpAVgCIbnvMpOo8IM-O1qdXhTSAt-hJLmJeZDm99CV7283qtc"
+        },
+        {
+          "url": "https://apnews.com/article/mlb-baseball-gambling-ortiz-clase-b6a5a5054e9e48fdbaa3c2ae6346f3d0",
+          "title": "Prosecutor: Cleveland Guardians pitchers Emmanuel Clase and Luis Ortiz made so-so bettors seem lucky",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF0qJU_zz7QjLgqoIztgLAQtwdcOQE-p-y949T--VV1z6EyjRrmSKhP6wx_VE"
         }
       ]
     },
@@ -73,286 +353,6 @@
           "publisher": "Bloomberg",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwGycnCgpyhIdU7VwGaWpFBuQ4JnX-aIgGvxXh3sgdu5_JaWUUMXZz6eKIBTQ"
-        }
-      ]
-    },
-    {
-      "query": "stumptown music hall",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T17:20:00Z",
-      "related_news_urls": [
-        "https://www.wweek.com/music/2026/12/07/new-concert-venue-at-lloyd-center-will-be-named-stumptown-music-hall-and-open-in-april/",
-        "https://www.oregonlive.com/entertainment/2026/12/portlands-new-major-music-venue-has-a-name-and-an-opening-lineup.html",
-        "https://www.portlandmercury.com/music-news/new-venue-alert-stumptown-music-hall-to-open-in-the-lloyd-district/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH_X9uV2Z95-ew5T0OMAT5iwOe7Ngpfo4qTxPAa2wlpis4amncslb0KNrlv2c",
-      "image_credit": "Willamette Week",
-      "news": [
-        {
-          "url": "https://www.wweek.com/music/2026/12/07/new-concert-venue-at-lloyd-center-will-be-named-stumptown-music-hall-and-open-in-april/",
-          "title": "New Concert Venue at Lloyd Center Will Be Named Stumptown Music Hall and Open in April",
-          "publisher": "Willamette Week",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRH_X9uV2Z95-ew5T0OMAT5iwOe7Ngpfo4qTxPAa2wlpis4amncslb0KNrlv2c"
-        },
-        {
-          "url": "https://www.oregonlive.com/entertainment/2026/12/portlands-new-major-music-venue-has-a-name-and-an-opening-lineup.html",
-          "title": "Portland's new music hall has a name and an opening date",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTcIHv4uJ3iiBJu7EtKUMpQx0F1uar6E0aXkqhXJfP_9wZOVtziEHExTsyqFs"
-        },
-        {
-          "url": "https://www.portlandmercury.com/music-news/new-venue-alert-stumptown-music-hall-to-open-in-the-lloyd-district/",
-          "title": "New Venue Alert: Stumptown Music Hall To Open in the Lloyd District",
-          "publisher": "Portland Mercury",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXRqrE3eJMBcIVhrTHQ2q8cz1sZh6VMjWIVDs53Yv9cONN2IqeDaCP3tGQivo"
-        }
-      ]
-    },
-    {
-      "query": "avalanche vs islanders",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-07T17:10:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/islanders/news/game-preview-islanders-vs-avalanche-dec-6-2026",
-        "https://www.lighthousehockey.com/islanders-news-headlines/45652/islanders-gameday-news-an-afternoon-test-with-the-avs",
-        "https://www.cbssports.com/betting/news/avalanche-vs-islanders-nhl-odds-parlay-back-to-the-successful-monday-matinee-hockey-well-we-go/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq06MBZQH97km8PoiaQ3l5HjReQogIDRU_r_Thc9CfteAb-Z_JGs1QU8gYKRw",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/islanders/news/game-preview-islanders-vs-avalanche-dec-6-2026",
-          "title": "Game Preview: Islanders vs Avalanche",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq06MBZQH97km8PoiaQ3l5HjReQogIDRU_r_Thc9CfteAb-Z_JGs1QU8gYKRw"
-        },
-        {
-          "url": "https://www.lighthousehockey.com/islanders-news-headlines/45652/islanders-gameday-news-an-afternoon-test-with-the-avs",
-          "title": "Islanders Gameday News: An afternoon test with the Avs",
-          "publisher": "Lighthouse Hockey",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRxjjdFOpqQGrFaJLU5JjuCQo-dKT786KmSLugHZ8OHH-wkCYzba22ee8RAtQ"
-        },
-        {
-          "url": "https://www.cbssports.com/betting/news/avalanche-vs-islanders-nhl-odds-parlay-back-to-the-successful-monday-matinee-hockey-well-we-go/",
-          "title": "Avalanche vs. Islanders NHL odds, parlay: Back to the successful Monday matinee hockey well we go",
-          "publisher": "CBS Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZuzRvor9KkIKTsTU8sEduSIx-S-K4wvfjaarSJmCe0W2DmACc_Y_Ijudr1Ag"
-        }
-      ]
-    },
-    {
-      "query": "cj stroud third down explanation",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-07T17:10:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/key-play-in-texans-steelers-had-three-missed-fouls",
-        "https://www.espn.com/fantasy/football/story/_/id/50678526/fantasy-football-start-sit-sleepers-breakouts-nfl-week-13",
-        "https://www.nfl.com/videos/can-t-miss-play-stroud-s-45-yard-deep-ball-to-xavier-hutchinson-gets-texans-into-steelers-territory"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7NY25SrIOU-1S01y_eK0AGiI0MnDWt2eX1ohKo6TRjnPoc0WuouRTA6OWVKw",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/key-play-in-texans-steelers-had-three-missed-fouls",
-          "title": "Key play in Texans-Steelers had three missed fouls",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7NY25SrIOU-1S01y_eK0AGiI0MnDWt2eX1ohKo6TRjnPoc0WuouRTA6OWVKw"
-        },
-        {
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50678526/fantasy-football-start-sit-sleepers-breakouts-nfl-week-13",
-          "title": "Don't be surprised if Stroud finishes as QB 2, Cousins leads two teams in TD passes",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRA7AVAMv-fas5FlTPEwwgBsPBBtSxKCHf8UZ-XUQ_ZBfoVilQ8Yo_3A8l7Zx4"
-        },
-        {
-          "url": "https://www.nfl.com/videos/can-t-miss-play-stroud-s-45-yard-deep-ball-to-xavier-hutchinson-gets-texans-into-steelers-territory",
-          "title": "Can't-Miss Play: Stroud's 45-yard deep ball to Xavier Hutchinson gets Texans into Steelers' territory",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPmLWwM9fLirMEIcSgGxIfwvbhLUqarFeJ399Wo13lO_3fdbyPTQFLRldzn6E"
-        }
-      ]
-    },
-    {
-      "query": "venezia - sassuolo",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T17:10:00Z",
-      "related_news_urls": [
-        "https://www.gazzetta.it/calcio/fantanews/07-12-2026/venezia-sassuolo-le-formazioni-ufficiali-tutti-i-titolari.shtml",
-        "https://sport.sky.it/calcio/serie-a/2026/12/07/partite-serie-a-oggi-lunedi",
-        "https://www.sassuolocalcio.it/prima-squadra/serie-a-enilive-segui-il-live-di-venezia-sassuolo/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXg345lUQ_AE3vFJK-ZEE8T4DE-YSnKwo43ul8IX7hBOGh3JwiH3EfjLsLsmI",
-      "image_credit": "La Gazzetta dello Sport",
-      "news": [
-        {
-          "url": "https://www.gazzetta.it/calcio/fantanews/07-12-2026/venezia-sassuolo-le-formazioni-ufficiali-tutti-i-titolari.shtml",
-          "title": "Venezia-Sassuolo, le formazioni ufficiali: Nicola con Adams, D'Aversa punta su Berardi",
-          "publisher": "La Gazzetta dello Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXg345lUQ_AE3vFJK-ZEE8T4DE-YSnKwo43ul8IX7hBOGh3JwiH3EfjLsLsmI"
-        },
-        {
-          "url": "https://sport.sky.it/calcio/serie-a/2026/12/07/partite-serie-a-oggi-lunedi",
-          "title": "Le partite di Serie A di oggi, il calendario e gli orari della 14^ giornata",
-          "publisher": "Sky Sport",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr44QzosdYkTUXuXcBsN9tPT4MdrTcQ3kLKrrfS6ipUb8UrWRNiQe4cwtFGXc"
-        },
-        {
-          "url": "https://www.sassuolocalcio.it/prima-squadra/serie-a-enilive-segui-il-live-di-venezia-sassuolo/",
-          "title": "Serie A Enilive | Venezia-Sassuolo live",
-          "publisher": "U.S. Sassuolo Calcio",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAB57-VlzpBPOlBlpN6UW15thCm2VMR5J6wD7EIHE5KkgSZ0sVAGyw9wvJpz8"
-        }
-      ]
-    },
-    {
-      "query": "anjali",
-      "approx_searches": "500+",
-      "published_at": "2026-12-07T17:10:00Z",
-      "related_news_urls": [
-        "https://www.ndtv.com/india-news/4-imported-pistols-pak-number-fake-aadhar-card-actor-anjali-verma-arrested-in-mumbai-12427932",
-        "https://www.rediff.com/news/report/aspiring-actor-held-with-weapons-mumbai-cops-probe-cross-border-links/20261207.htm",
-        "https://timesofindia.indiatimes.com/top-news-now/top-news-audio-briefing-07-dec-2026-12-pm/videoshow/136517477.cms"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOEEovFpqeD9XaZqbVfTYDH-6P1AWdE_qHvnVYB0QUS-BzPWWuOJ5HkW4D0eM",
-      "image_credit": "NDTV",
-      "news": [
-        {
-          "url": "https://www.ndtv.com/india-news/4-imported-pistols-pak-number-fake-aadhar-card-actor-anjali-verma-arrested-in-mumbai-12427932",
-          "title": "4 Imported Pistols, Pak Number, Fake Aadhaar Card: Actor Arrested In Mumbai",
-          "publisher": "NDTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOEEovFpqeD9XaZqbVfTYDH-6P1AWdE_qHvnVYB0QUS-BzPWWuOJ5HkW4D0eM"
-        },
-        {
-          "url": "https://www.rediff.com/news/report/aspiring-actor-held-with-weapons-mumbai-cops-probe-cross-border-links/20261207.htm",
-          "title": "Aspiring actor held with 4 foreign pistols in Mumbai, police probe Pak links",
-          "publisher": "Rediff.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFma84zTgKAQ4ojXkWZbXaac-VQdiDCj-nE8JGM1S6BTmdw8YuoQKfv5F3ad4"
-        },
-        {
-          "url": "https://timesofindia.indiatimes.com/top-news-now/top-news-audio-briefing-07-dec-2026-12-pm/videoshow/136517477.cms",
-          "title": "Top News Audio Briefing - 07 Dec 2026, 12 PM",
-          "publisher": "The Times of India",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiL2YY72qR8bl06LhSzfX_eSGij-lsWLaWJ-vW9sIX4V3-rIsWgCoEA1Pmv2M"
-        }
-      ]
-    },
-    {
-      "query": "mike mcdaniel",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-07T17:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel",
-        "https://sports.yahoo.com/nfl/breaking-news/article/chargers-fire-oc-mike-mcdaniel-after-failed-pairing-with-jim-harbaugh-justin-herbert-170947913.html",
-        "https://www.nfl.com/news/mike-mcdaniel-chargers-fire-offensive-coordinator"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSet9n_9SoHo7VJwtZA0KdmE-x_Eba5CG4-PgINbn--g7xgKldFITSbAiqOcrk",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50714954/woeful-chargers-fire-oc-mike-mcdaniel",
-          "title": "Woeful Chargers fire OC Mike McDaniel amid first season with team",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSet9n_9SoHo7VJwtZA0KdmE-x_Eba5CG4-PgINbn--g7xgKldFITSbAiqOcrk"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-fire-oc-mike-mcdaniel-after-failed-pairing-with-jim-harbaugh-justin-herbert-170947913.html",
-          "title": "Chargers fire OC Mike McDaniel after failed pairing with Jim Harbaugh, Justin Herbert",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTuUb_9kOWVvPE142U5VktEyamLs4dWaseb258p3xUaq_3JLYI4azuE8SetBA"
-        },
-        {
-          "url": "https://www.nfl.com/news/mike-mcdaniel-chargers-fire-offensive-coordinator",
-          "title": "Chargers fire offensive coordinator Mike McDaniel after L.A. eliminated from playoff contention",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTe4T6PhCwXephhjEFvx-drCaKYx0AbVcqEBKOTKYa5SrC2DD-7i6pZhVjSJcM"
-        }
-      ]
-    },
-    {
-      "query": "ryan phillippe",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T17:00:00Z",
-      "related_news_urls": [
-        "https://people.com/ryan-phillippe-shares-very-rare-photo-of-daughter-kai-15-12351670",
-        "https://www.eonline.com/news/1438657/ryan-phillippe-shares-photo-of-his-alexis-knapps-15-year-old-kai-knapp",
-        "https://ew.com/ryan-phillippe-shares-rare-photo-of-15-year-old-daughter-12351769"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJlyuUVLZ2rAcHcwIyz9W8wdFA3nVyXNMlgxrIzc-Qns07qNyTvfNDAkJ2a-w",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/ryan-phillippe-shares-very-rare-photo-of-daughter-kai-15-12351670",
-          "title": "Ryan Phillippe Shares Very Rare Photo of Daughter Kai, 15, as He Rounds Up His November",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJlyuUVLZ2rAcHcwIyz9W8wdFA3nVyXNMlgxrIzc-Qns07qNyTvfNDAkJ2a-w"
-        },
-        {
-          "url": "https://www.eonline.com/news/1438657/ryan-phillippe-shares-photo-of-his-alexis-knapps-15-year-old-kai-knapp",
-          "title": "Ryan Phillippe Shares Ultra Rare Photo of 15-Year-Old Daughter Kai Knapp",
-          "publisher": "E! News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0QuZuoAd4l7UOD6S49R4sj1xEbZ50wbvcoZv0JcyuV7mt7KAsaLE5CKlvg0M"
-        },
-        {
-          "url": "https://ew.com/ryan-phillippe-shares-rare-photo-of-15-year-old-daughter-12351769",
-          "title": "Ryan Phillippe shares rare photo of 15-year-old daughter",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLlYPxbIXN3xmGpPt5SFgO7h6ZaoTc09c8eU9daC0RI8ce8oDPB4ks6EG-ctU"
-        }
-      ]
-    },
-    {
-      "query": "venezia vs sassuolo",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-07T16:40:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/c6y4979ex28nt",
-        "https://www.tufutbolero.com/en/news/venezia-sassuolo-monday-sassuolo-arrive-with-five-absences-3552bd",
-        "https://www.sportsmole.co.uk/football/fiorentina/serie-a-predictions/feature/fiorentina-to-avoid-a-third-straight-defeat-mondays-serie-a-predictions_610626.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/c6y4979ex28nt",
-          "title": "Venezia vs Sassuolo: Italian Serie A stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
-        },
-        {
-          "url": "https://www.tufutbolero.com/en/news/venezia-sassuolo-monday-sassuolo-arrive-with-five-absences-3552bd",
-          "title": "Venezia-Sassuolo, Monday: Sassuolo arrive with five absences",
-          "publisher": "Tu Futbolero",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnqI7TgZNDZroFNAG5oytvcjVxoip50bJH7GLDbhVYwOsTZzWvii7bX_BWHPk"
-        },
-        {
-          "url": "https://www.sportsmole.co.uk/football/fiorentina/serie-a-predictions/feature/fiorentina-to-avoid-a-third-straight-defeat-mondays-serie-a-predictions_610626.html",
-          "title": "Monday's Serie A predictions including Venezia vs Sassuolo and Fiorentina vs Cagliari",
-          "publisher": "Sports Mole",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7ZDT_BnJOwSjr5aqAJ9qkRRNkfnXAW_E8Q3KKKBYkj0j3gNFrY9kr95V-woA"
         }
       ]
     }
