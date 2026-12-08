@@ -3,17 +3,211 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T16:01:32.916189Z",
+  "checked_at": "2026-12-08T16:31:19.318863Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "arkheron xbox game pass closure",
+      "query": "barcelona - espanyol",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T16:10:00Z",
+      "related_news_urls": [
+        "https://pericos.es/2026/12/08/el-espanyol-busca-dar-la-campanada-en-el-derbi-ante-el-barca-con-la-ilusion-de-su-gran-temporada/",
+        "https://www.rcdespanyol.com/es/noticia/tenemos-que-ser-valientes-y-luchar-por-nuestras-opciones/21149",
+        "https://www.betfair.es/blog/futbol/futbol-espanol/liga-f/fc-barcelona---rcd-espanyol-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-071226-1377.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQqPznJ-8MXysNlwPAj7TdQLD1RE8Yv8Ve7V-wh1Lu9W4FMGNfScP_gcSSZ88",
+      "image_credit": "Pericos.es",
+      "news": [
+        {
+          "url": "https://pericos.es/2026/12/08/el-espanyol-busca-dar-la-campanada-en-el-derbi-ante-el-barca-con-la-ilusion-de-su-gran-temporada/",
+          "title": "El Espanyol busca dar la campanada en el derbi ante el Barça con la ilusión de su gran temporada",
+          "publisher": "Pericos.es",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQqPznJ-8MXysNlwPAj7TdQLD1RE8Yv8Ve7V-wh1Lu9W4FMGNfScP_gcSSZ88"
+        },
+        {
+          "url": "https://www.rcdespanyol.com/es/noticia/tenemos-que-ser-valientes-y-luchar-por-nuestras-opciones/21149",
+          "title": "\"Tenemos que ser valientes y luchar por nuestras opciones\"",
+          "publisher": "RCD Espanyol",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNMOM5uncO_YOqhTzPNOUzO6k0Wg8pG3DAhmhQhF4BKeTmXWWdU8nlKDOmrl4"
+        },
+        {
+          "url": "https://www.betfair.es/blog/futbol/futbol-espanol/liga-f/fc-barcelona---rcd-espanyol-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-071226-1377.html",
+          "title": "FC Barcelona - RCD Espanyol: alineaciones, horario, dónde ver, pronósticos y estadísticas",
+          "publisher": "Betfair",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpWuozN3qrbkEWX79YR9cRAfId685YJ25TPPiNN9mnQNj9tIrJvEYG5Q6HAg8"
+        }
+      ]
+    },
+    {
+      "query": "2026 college football underperforming teams",
       "approx_searches": "200+",
+      "published_at": "2026-12-08T16:10:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
+        "https://www.cornnation.com/college-football-national/106918/are-you-happy-with-college-football-a-look-back-at-2026",
+        "https://superwestsports.com/2026-week-14-fbs-game-summaries-for-teams-in-west/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTa1dGn1A_HaOPiKgT5kMMCJZC2wbRhmWEXYIwlwAs2lcIPLZ8E5JlxIcmdrUU",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
+          "title": "Ranking the 9 most disappointing teams of the 2026 college football season",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTa1dGn1A_HaOPiKgT5kMMCJZC2wbRhmWEXYIwlwAs2lcIPLZ8E5JlxIcmdrUU"
+        },
+        {
+          "url": "https://www.cornnation.com/college-football-national/106918/are-you-happy-with-college-football-a-look-back-at-2026",
+          "title": "Are You Happy With College Football? A Look Back at 2026",
+          "publisher": "Corn Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNIItTJ4b9_GzHLLdxIBWsJjQKXZjzvdWAmnLZ7-WVKL0Jlaxi85mBknEFBMI"
+        },
+        {
+          "url": "https://superwestsports.com/2026-week-14-fbs-game-summaries-for-teams-in-west/",
+          "title": "2026 Championship Game Summaries for Teams in the West",
+          "publisher": "SuperWest Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpeRZbuhG98twR33uEyxKk4SgjqSL9WaMcWK5XmbWWw5UCRmAsCA_w-PzTNM0"
+        }
+      ]
+    },
+    {
+      "query": "frank miller",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-08T16:00:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdu5FfR0SG1sCJTsecianl1vXHQ-NYrUNB5B-1o1vprBpPb9BSSUuynlkro9A",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+          "title": "Frank Miller, Comic Book Titan Behind ‘Batman: Dark Knight Returns,’ ‘Sin City’ and ‘300,’ Dies at 69",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdu5FfR0SG1sCJTsecianl1vXHQ-NYrUNB5B-1o1vprBpPb9BSSUuynlkro9A"
+        }
+      ]
+    },
+    {
+      "query": "carey hart",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T16:00:00Z",
+      "related_news_urls": [
+        "https://people.com/pink-files-for-divorce-from-carey-hart-11915575",
+        "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
+        "https://www.yahoo.com/entertainment/celebrity/article/pink-files-for-divorce-from-carey-hart-after-20-years-of-marriage-152711062.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLyTLO9zVxcsKwYtlqQKRCJZ1MMZmK7s7wbe0EwPHIQWr84G2NlT5LI7Z1uXk",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/pink-files-for-divorce-from-carey-hart-11915575",
+          "title": "Pink Files for Divorce from Carey Hart After Nearly 21 Years of Marriage",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLyTLO9zVxcsKwYtlqQKRCJZ1MMZmK7s7wbe0EwPHIQWr84G2NlT5LI7Z1uXk"
+        },
+        {
+          "url": "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
+          "title": "Exclusive | Pink’s husband Carey Hart spotted on private, members-only dating app months after divorce rumors",
+          "publisher": "Page Six",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF42dqOfjAp6Ck7QVHtxW1jcGlWEGvjW9abkBS6y9p6UzN0aAAcadpobnH0zg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/article/pink-files-for-divorce-from-carey-hart-after-20-years-of-marriage-152711062.html",
+          "title": "Pink files for divorce from Carey Hart after 20 years of marriage",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVnz2dUZH-KduLtfiitUFAmrtIQkGFwTAZzRGsyjNkCWVVBeEKDC_H2rIvsi0"
+        }
+      ]
+    },
+    {
+      "query": "andrew van ginkel",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T15:50:00Z",
+      "related_news_urls": [
+        "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season",
+        "https://www.startribune.com/minnesota-vikings-new-england-patriots-injury-report-nfl-week-14-andrew-van-ginkel-blake-cashman/601938855",
+        "https://www.cbssports.com/fantasy/football/news/vikings-andrew-van-ginkel-dnp-for-monday-estimation/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIpc5ny1CFGPf5NFsqteQjMHB7uMZZcWOvEyjUadrXRAqrFldRVFr0Q_x8P1k",
+      "image_credit": "Vikings.com",
+      "news": [
+        {
+          "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season",
+          "title": "Initial Vikings at Patriots Injury Report for Week 14 of 2026",
+          "publisher": "Vikings.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIpc5ny1CFGPf5NFsqteQjMHB7uMZZcWOvEyjUadrXRAqrFldRVFr0Q_x8P1k"
+        },
+        {
+          "url": "https://www.startribune.com/minnesota-vikings-new-england-patriots-injury-report-nfl-week-14-andrew-van-ginkel-blake-cashman/601938855",
+          "title": "Vikings-Patriots injury updates: Who could return for ‘Thursday Night Football’?",
+          "publisher": "Star Tribune",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxzrftyyNWgD9Xl2ue7TGanfVrKp1A8HMQt2TcZA4yACEV62gL7fAC-J3saAI"
+        },
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/vikings-andrew-van-ginkel-dnp-for-monday-estimation/",
+          "title": "Vikings' Andrew Van Ginkel: DNP for Monday estimation",
+          "publisher": "CBS Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp7Sc5M9OC93Qd4rsxEK2l99CHCg_mOJJZcoqyi3BjGF-HH5wsxMa98TzQEXc"
+        }
+      ]
+    },
+    {
+      "query": "aircraft pilot",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T15:50:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html",
+        "https://www.foxnews.com/us/pilot-dropped-pro-democracy-leaflets-cuba-survives-crash-landing-florida-everglades",
+        "https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKbnLjkdzHjJG5gyrmR9qtsnKzQIAnTc927pJFvyWZOw7DQdONq4fDyWD6J-c",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html",
+          "title": "Pilot Who Dropped Leaflets Over Cuba Is Hiding in the Everglades",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKbnLjkdzHjJG5gyrmR9qtsnKzQIAnTc927pJFvyWZOw7DQdONq4fDyWD6J-c"
+        },
+        {
+          "url": "https://www.foxnews.com/us/pilot-dropped-pro-democracy-leaflets-cuba-survives-crash-landing-florida-everglades",
+          "title": "Pilot who dropped pro-democracy leaflets on Cuba survives crash landing in Florida Everglades",
+          "publisher": "Fox News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-j4u_yE_DztUEJonKSb5JMDlukDMc3JSN_zQp9xOu8bcTHl4B_bNQGuN0N7M"
+        },
+        {
+          "url": "https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/",
+          "title": "Plane carrying man and dog lands in Florida Keys after dropping leaflets over Cuba, deputies say",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhrr77X4IBGHBFe0C8OSfaHCyCv9I1eq3Bk4KD_jUkBDlOPEBCbrF3aPGenh0"
+        }
+      ]
+    },
+    {
+      "query": "arkheron xbox game pass closure",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T15:40:00Z",
       "related_news_urls": [
         "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
-        "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
-        "https://massivelyop.com/2026/12/08/battle-royale-tower-crawler-arkheron-and-developer-bonfire-studios-will-both-shutter-at-the-end-of-december/"
+        "https://gameinformer.com/2026/12/08/11-days-after-the-early-access-launch-of-its-first-game-arkheron-bonfire-studios-is",
+        "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzOa3V5Dua6eA8aDMnPZ2Z6l7fYVk7-3L-d78AljoPCQBv4BELB4GrN-C57ac",
       "image_credit": "GamesIndustry.biz",
@@ -26,29 +220,99 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzOa3V5Dua6eA8aDMnPZ2Z6l7fYVk7-3L-d78AljoPCQBv4BELB4GrN-C57ac"
         },
         {
+          "url": "https://gameinformer.com/2026/12/08/11-days-after-the-early-access-launch-of-its-first-game-arkheron-bonfire-studios-is",
+          "title": "11 Days After The Early Access Launch Of Its First Game, Arkheron, Bonfire Studios Is Shutting Down",
+          "publisher": "Game Informer",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLnSGmLsepfM48NdqKOBKozFgzJ0Y5jDt1vVRuj1vnDrCf6hNd8EqFjuQuxy8"
+        },
+        {
           "url": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
           "title": "Ex-Blizzard Veteran's Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
           "publisher": "Kotaku",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNm01vsJWi4m2DsFze_q4W1jMk2s-Z9qHKHk9O0GBSEbnFaE7LxeuSayca77U"
+        }
+      ]
+    },
+    {
+      "query": "bomber",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T15:30:00Z",
+      "related_news_urls": [
+        "https://migflug.com/afterburner/es/aichi-d3a-val-dive-bomber-pearl-harbor-hms-hermes-type-99/",
+        "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
+        "https://www.autonocion.com/us/lancer-bomber-dyess-four-ship/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjda7NRzThOY7qHe3RoSDHRaT9ozlOeIEIaxtrgwrIysP9H7Whe1HHmOkd6kI",
+      "image_credit": "MiGFlug",
+      "news": [
+        {
+          "url": "https://migflug.com/afterburner/es/aichi-d3a-val-dive-bomber-pearl-harbor-hms-hermes-type-99/",
+          "title": "Aichi D3A Val: Japan’s Fixed-Gear Dive Bomber of Pearl Harbor",
+          "publisher": "MiGFlug",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjda7NRzThOY7qHe3RoSDHRaT9ozlOeIEIaxtrgwrIysP9H7Whe1HHmOkd6kI"
         },
         {
-          "url": "https://massivelyop.com/2026/12/08/battle-royale-tower-crawler-arkheron-and-developer-bonfire-studios-will-both-shutter-at-the-end-of-december/",
-          "title": "Battle royale tower crawler Arkheron and developer Bonfire Studios will both shutter at the end of December",
-          "publisher": "Massively Overpowered",
+          "url": "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
+          "title": "Total Force Lethality: Dyess Reservists and Active-Duty Airmen Execute First B-1B Combat Four-Ship in over a Decade",
+          "publisher": "DVIDS",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn63YEt3Fj4dfv12IEzHY-REuaeju8QSHeCVtQxObPDKR-ke-lknHrrg24cX8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSePuyrZfCqr8LVsDhpRAKhadfKIRDGYlKtMC3AnJoYd5-O1-FRKB1_MaojTlE"
+        },
+        {
+          "url": "https://www.autonocion.com/us/lancer-bomber-dyess-four-ship/",
+          "title": "A fourth 146-foot-long Lancer bomber was fueled and waiting for engine start at Dyess when a three-ship mission grew by one, and the squadron commander says that made it the first ",
+          "publisher": "Autonocion.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh6PeQxMGHHPZOri_6JdFLkB84arnOikWg41hvEmR56bKn60nZHPCJoDuGFvk"
+        }
+      ]
+    },
+    {
+      "query": "bob huggins",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T15:30:00Z",
+      "related_news_urls": [
+        "https://wvmetronews.com/2026/12/08/wvu-athletics-huggins-family-issue-joint-statement-with-hall-of-fame-coach-to-be-honored-later-this-season/",
+        "https://triblive.com/sports/west-virginia-to-honor-former-basketball-coach-hall-of-famer-bob-huggins-in-february/",
+        "https://www.si.com/college/westvirginia/basketball/west-virginia-set-to-honor-bob-huggins-in-long-awaited-tribute"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNixC4xc9QWqDSTSXRyH8p-kG0b5cF22cWBntrrE3ETvcbMljjUi0vDds7PFA",
+      "image_credit": "WV MetroNews",
+      "news": [
+        {
+          "url": "https://wvmetronews.com/2026/12/08/wvu-athletics-huggins-family-issue-joint-statement-with-hall-of-fame-coach-to-be-honored-later-this-season/",
+          "title": "WVU athletics, Huggins' family issue joint statement with Hall of Fame coach to be honored later this season",
+          "publisher": "WV MetroNews",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNixC4xc9QWqDSTSXRyH8p-kG0b5cF22cWBntrrE3ETvcbMljjUi0vDds7PFA"
+        },
+        {
+          "url": "https://triblive.com/sports/west-virginia-to-honor-former-basketball-coach-hall-of-famer-bob-huggins-in-february/",
+          "title": "West Virginia to honor former basketball coach, Hall of Famer Bob Huggins in February",
+          "publisher": "TribLIVE.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaxAP6YCpBB9cLauQKUpUx36Lu2lXD4bJqWTcaZnf2P2iKZQ364O9OL3Q1U0c"
+        },
+        {
+          "url": "https://www.si.com/college/westvirginia/basketball/west-virginia-set-to-honor-bob-huggins-in-long-awaited-tribute",
+          "title": "West Virginia Set to Honor Bob Huggins in Long-Awaited Tribute",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSFYkLtLezcsUuRODSAzqXRp6ZFpZ53HIjX_hFR3wftZ1GRgEfws9pQS5IHK0"
         }
       ]
     },
     {
       "query": "al-gharafa vs al-nassr",
-      "approx_searches": "5000+",
+      "approx_searches": "10000+",
       "published_at": "2026-12-08T15:20:00Z",
       "related_news_urls": [
         "https://athlonsports.com/soccer/how-to-watch-al-gharafa-vs-al-nassr-online-for-free-start-time-live-streaming-tv-channels-in-usa-and-other-countries",
-        "https://www.yardbarker.com/soccer/articles/is_cristiano_ronaldo_playing_today/s1_17615_44682248",
-        "https://www.thechronicle.com.au/sport/al-nassr-boss-postecoglou-on-facing-al-gharafa-in-afc-champions-league/video/cc069408714c56a6bc647a921fde9a99"
+        "https://www.thechronicle.com.au/sport/al-nassr-boss-postecoglou-on-facing-al-gharafa-in-afc-champions-league/video/cc069408714c56a6bc647a921fde9a99",
+        "https://menafn.com/1112081278/Ronaldo-Arrives-In-Doha-As-Al-Nassr-Gear-Up-For-Al-Gharafa-Clash"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvJNLv1oMFmNZG0gG-iIam3-QebaUnGGdnt11yvkyZtOSp_XOUqifWQaZGxSg",
       "image_credit": "Athlon Sports",
@@ -61,298 +325,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvJNLv1oMFmNZG0gG-iIam3-QebaUnGGdnt11yvkyZtOSp_XOUqifWQaZGxSg"
         },
         {
-          "url": "https://www.yardbarker.com/soccer/articles/is_cristiano_ronaldo_playing_today/s1_17615_44682248",
-          "title": "Is Cristiano Ronaldo Playing Today?",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkyhsHa8vig-1JnINsdkEHqHbhL1pmU4YZ_fTXkiTFdY8zb7poSsT-qb5JWa0"
-        },
-        {
           "url": "https://www.thechronicle.com.au/sport/al-nassr-boss-postecoglou-on-facing-al-gharafa-in-afc-champions-league/video/cc069408714c56a6bc647a921fde9a99",
           "title": "Al Nassr boss Postecoglou on facing Al Gharafa in AFC Champions League",
           "publisher": "Toowoomba Chronicle",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCHdJZUqEcuz_vssUKbpz-V_pgylkrpWh6VZuJxdcbGgtw22d07HP6oCYv4cI"
-        }
-      ]
-    },
-    {
-      "query": "twitch recap",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T15:10:00Z",
-      "related_news_urls": [
-        "https://blog.twitch.tv/en/2026/12/08/your-2026-twitch-recap-is-here/",
-        "https://www.digitalmusicnews.com/2026/12/08/twitch-2026-recap-dj-sponsorships/",
-        "https://www.tubefilter.com/2026/12/08/twitchs-2026-recap-has-arrived-and-gta-vi-is-front-and-center/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1qSBSl9gUf7sumiolR83ecFyJnKc4B57wGTp0uBmantopHcEafkQWVZ6Xc7A",
-      "image_credit": "Twitch Blog",
-      "news": [
-        {
-          "url": "https://blog.twitch.tv/en/2026/12/08/your-2026-twitch-recap-is-here/",
-          "title": "Your 2026 Twitch Recap Is Here",
-          "publisher": "Twitch Blog",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1qSBSl9gUf7sumiolR83ecFyJnKc4B57wGTp0uBmantopHcEafkQWVZ6Xc7A"
         },
         {
-          "url": "https://www.digitalmusicnews.com/2026/12/08/twitch-2026-recap-dj-sponsorships/",
-          "title": "Twitch Unveils 2026 Recap, Now Offers Paid Sponsorships for DJs",
-          "publisher": "Digital Music News",
+          "url": "https://menafn.com/1112081278/Ronaldo-Arrives-In-Doha-As-Al-Nassr-Gear-Up-For-Al-Gharafa-Clash",
+          "title": "Ronaldo Arrives In Doha As Al Nassr Gear Up For Al Gharafa Clash",
+          "publisher": "MENAFN.com",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPLRnklcb-F2nV5LtY0T-fMweP9v9FrfJhapTarubnmPvFHBl2J_CFyIkeEiw"
-        },
-        {
-          "url": "https://www.tubefilter.com/2026/12/08/twitchs-2026-recap-has-arrived-and-gta-vi-is-front-and-center/",
-          "title": "Twitch’s 2026 Recap has arrived—and GTA VI is front and center",
-          "publisher": "Tubefilter",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe6XJZIwOhHCIKa6EcW10jZDQyVXnlEdegGTqczQSqr5YEpyojRKVPaFsukgM"
-        }
-      ]
-    },
-    {
-      "query": "nvidia gtx 970 resistor mod",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T15:10:00Z",
-      "related_news_urls": [
-        "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
-        "https://www.tweaktown.com/news/115155/enthusiast-mods-gtx-970-from-4gb-to-8gb-using-a-clothing-iron-for-the-preheating-process/index.html",
-        "https://www.notebookcheck.net/Nvidia-left-an-8-GB-memory-profile-in-the-GTX-970-s-VBIOS-and-a-modder-just-used-it.1470772.0.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2Ob3SbequSxlqODL6usNgS8tpk6EnOwmKA4LifCVLwxh_1Ycq_KIEbaV1ntg",
-      "image_credit": "Tom's Hardware",
-      "news": [
-        {
-          "url": "https://www.tomshardware.com/video-games/retro-gaming/redditor-doubles-a-usd30-geforce-gtx-970-to-8gb-of-vram-with-a-philips-clothes-iron-soldering-a-single-resistor-unlocks-nvidias-built-in-vbios-profile",
-          "title": "Redditor doubles a $30 GeForce GTX 970 to 8GB of VRAM with a Philips clothes iron — soldering a single resistor unlocks Nvidia's built-in VBIOS profile",
-          "publisher": "Tom's Hardware",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2Ob3SbequSxlqODL6usNgS8tpk6EnOwmKA4LifCVLwxh_1Ycq_KIEbaV1ntg"
-        },
-        {
-          "url": "https://www.tweaktown.com/news/115155/enthusiast-mods-gtx-970-from-4gb-to-8gb-using-a-clothing-iron-for-the-preheating-process/index.html",
-          "title": "Enthusiast mods GTX 970 from 4GB to 8GB using a clothing iron for the preheating process",
-          "publisher": "TweakTown",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUE44yRUD5KG28NMImpTsFHb9btN5nOOsNunMxIDWmQ_8SK2CF5GJMgHT2oMA"
-        },
-        {
-          "url": "https://www.notebookcheck.net/Nvidia-left-an-8-GB-memory-profile-in-the-GTX-970-s-VBIOS-and-a-modder-just-used-it.1470772.0.html",
-          "title": "Nvidia left an 8 GB memory profile in the GTX 970's VBIOS, and a modder just used it",
-          "publisher": "Notebookcheck",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHmUzOcIwZvCr5SeoWpC9Jm5xNmsoI1LjJ6eZPRw2OcZ3oAQbp8RN1BSCaQuE"
-        }
-      ]
-    },
-    {
-      "query": "star wars: knights of the old republic remake",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T15:00:00Z",
-      "related_news_urls": [
-        "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-        "https://fanboydestroy.com/games/game-awards-2026-star-wars-jedi-3-final-fantasy-17-bioshock/",
-        "https://wccftech.com/star-wars-knights-of-the-old-republic-remake-screenshots-leak-hk-47-tatooine/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3hVeDc3suNp5hXqTnxKv6Ss3R5pMvaF6iUk-AnG5M0qG7yhJjuGc9arsvNtM",
-      "image_credit": "PC Gamer",
-      "news": [
-        {
-          "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-          "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-          "publisher": "PC Gamer",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3hVeDc3suNp5hXqTnxKv6Ss3R5pMvaF6iUk-AnG5M0qG7yhJjuGc9arsvNtM"
-        },
-        {
-          "url": "https://fanboydestroy.com/games/game-awards-2026-star-wars-jedi-3-final-fantasy-17-bioshock/",
-          "title": "Game Awards 2026: Star Wars Jedi 3, Final Fantasy 17, BioShock",
-          "publisher": "destroy all fanboys!",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf9rlkMy5u8DKUm-RHGPtSY92eHj8XGmHhLIoYRybX3K5qu_EL6E-vCm1yUtg"
-        },
-        {
-          "url": "https://wccftech.com/star-wars-knights-of-the-old-republic-remake-screenshots-leak-hk-47-tatooine/",
-          "title": "Star Wars: Knights of the Old Republic Remake Screenshots Leak From Aspyr’s Canceled Version, Showing Off Recreated Tatooine and Iconic Droid HK-47",
-          "publisher": "Wccftech",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDpmbyuFjbscys4cuFi84SYTYoMX9fmpfdH6IAFCGpKgrzd0t9r80CGzKWEUo"
-        }
-      ]
-    },
-    {
-      "query": "micah parsons packers snf plea",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T15:00:00Z",
-      "related_news_urls": [
-        "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/07/buffalo-bills-green-bay-packers-preview-nfl-week-14/93128555007/",
-        "https://sports.yahoo.com/nfl/articles/packers-bills-fatal-flaw-verdict-150148685.html",
-        "https://www.jsonline.com/story/sports/nfl/packers/2026/12/08/micah-parsons-request-packers-fans-game-vs-bills-lambeau-field/93140150007/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLvWWafkJgODYZiUu-awIaMn556k8itlsDOYLuAS6tu3xiJlSiQy33syoMPG0",
-      "image_credit": "Democrat and Chronicle",
-      "news": [
-        {
-          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/07/buffalo-bills-green-bay-packers-preview-nfl-week-14/93128555007/",
-          "title": "Bills face Packers with AFC's top seed suddenly less secure",
-          "publisher": "Democrat and Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLvWWafkJgODYZiUu-awIaMn556k8itlsDOYLuAS6tu3xiJlSiQy33syoMPG0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/packers-bills-fatal-flaw-verdict-150148685.html",
-          "title": "Packers Get Bills ‘Fatal Flaw’ Verdict From Parsons’ Brother",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTR0cFRbS5NwnCZmrInE8ZIExlJpo-fPJEjbZ8VW5YOjaZswui-YlpBeDR6Uj0"
-        },
-        {
-          "url": "https://www.jsonline.com/story/sports/nfl/packers/2026/12/08/micah-parsons-request-packers-fans-game-vs-bills-lambeau-field/93140150007/",
-          "title": "Micah Parsons has urgent message for Packers fans coming to Sunday night game",
-          "publisher": "Milwaukee Journal Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBX5o40pZ3bWZswGd2Bkuj_8ARQXYGoVU48SD-ExfFSQ--VxQmX0MEhT7ERg0"
-        }
-      ]
-    },
-    {
-      "query": "slide",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T15:00:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html",
-        "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-        "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ72W86xb0mMi3rKtEEzumGPykU4o7o0zzhqOnt8ENDySJcNonhSE1KTXVkbEw",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-traders-struggle-recover-031250372.html",
-          "title": "AI worries pull down stocks again ahead of Fed meeting",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ72W86xb0mMi3rKtEEzumGPykU4o7o0zzhqOnt8ENDySJcNonhSE1KTXVkbEw"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-          "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA92wb6KuX-ajDAFc7gFInBKErhkXoRSMJw2p-DxbrpNxrZ1s11dGkBf8YgZQ"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-          "title": "Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ59bpoW1vJ2X3R0KU-tyYhHFP7GIruEC4XgwSGELzQ53n6OLAFUQE_k3yCTwY"
-        }
-      ]
-    },
-    {
-      "query": "riley green las vegas show",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T14:50:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/entertainment/country-star-riley-green-calls-out-rowdy-fan-after-pausing-las-vegas-concert",
-        "https://www.yahoo.com/entertainment/music/concerts/articles/country-singer-stops-vegas-show-130752205.html",
-        "https://www.the-sun.com/tv/17411034/riley-green-kicks-out-fan-vegas-concert-voice/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREF1KJzJTrTEDQHNRjRbqrKCqi76C9RX-CtmfWtHZZQzRC5iPe-g3JF-QX8ok",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/entertainment/country-star-riley-green-calls-out-rowdy-fan-after-pausing-las-vegas-concert",
-          "title": "Country star Riley Green calls out rowdy fan after pausing Las Vegas concert",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREF1KJzJTrTEDQHNRjRbqrKCqi76C9RX-CtmfWtHZZQzRC5iPe-g3JF-QX8ok"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/country-singer-stops-vegas-show-130752205.html",
-          "title": "Country singer stops Vegas show, makes fan ‘solemnly swear’ to stop pushing people",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBBRsIvvQ4OqEwHBT4_kI-2gcUavJT65-9DZlLgE2mDqqImEbnJqM9rVJMqhA"
-        },
-        {
-          "url": "https://www.the-sun.com/tv/17411034/riley-green-kicks-out-fan-vegas-concert-voice/",
-          "title": "The Voice coach Riley Green abruptly halts Vegas concert to kick out ‘distracting’ fan and demands ‘stop pushing!’",
-          "publisher": "The Sun",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlhzqX8hccMwaIfT8OabPiJtxtHEzbmH11fhC1nWJXSk8lz8gYugFtbQ3MEa0"
-        }
-      ]
-    },
-    {
-      "query": "france",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T14:50:00Z",
-      "related_news_urls": [
-        "https://www.bebasket.fr/ncaa-la-france-est-le-troisieme-pays-etranger-le-plus-represente-en-temps-de-jeu",
-        "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-04/le-froid-s-installe-en-france-lundi-et-mardi-seront-les-journees-les-plus-froides-94901",
-        "https://meteofrance.com/actualites/meteo-une-fin-de-semaine-calme-mais-plus-fraiche-et-souvent-grise"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfOvBi5B1UsM0CmhQm6JYFDosuEo3T4PL_tnjuHRJF9N2Bui3AUYLkvg8RGFo",
-      "image_credit": "BeBasket",
-      "news": [
-        {
-          "url": "https://www.bebasket.fr/ncaa-la-france-est-le-troisieme-pays-etranger-le-plus-represente-en-temps-de-jeu",
-          "title": "France : 3e nation étrangère en temps de jeu en NCAA",
-          "publisher": "BeBasket",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfOvBi5B1UsM0CmhQm6JYFDosuEo3T4PL_tnjuHRJF9N2Bui3AUYLkvg8RGFo"
-        },
-        {
-          "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-04/le-froid-s-installe-en-france-lundi-et-mardi-seront-les-journees-les-plus-froides-94901",
-          "title": "Le froid s'est installé en France : lundi et mardi, journées les plus hivernales de la semaine",
-          "publisher": "La Chaîne Météo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNXAlGRdErgWPjvkLS780dTtTpI7cKiI-mIW3bmQvvms52zhX90O8vFD6ghnk"
-        },
-        {
-          "url": "https://meteofrance.com/actualites/meteo-une-fin-de-semaine-calme-mais-plus-fraiche-et-souvent-grise",
-          "title": "Météo : une fin de semaine calme, mais plus fraîche et souvent grise",
-          "publisher": "METEO France",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAaWQ4GhlwqCehCfLImpFMNSiv5VL64jAZew6EahJGc2JBrhxBMR3Q0sqCV-c"
-        }
-      ]
-    },
-    {
-      "query": "ny giants news",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T14:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/john-harbaugh-giants-more-run-125518251.html",
-        "https://www.bigblueview.com/new-york-giants-analysis/183220/giants-still-searching-for-solutions-to-underwhelming-run-game",
-        "https://nypost.com/2026/12/07/sports/giants-offense-is-sliding-into-a-dangerous-place-with-no-easy-fix/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-evxGHBuXMRwJhvLWAYNgQ6F61sJr-7Rg0kCvFWfrp5b4QiotqQZ0ZSqWj_o",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/john-harbaugh-giants-more-run-125518251.html",
-          "title": "John Harbaugh: Giants need more from run game down the stretch",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-evxGHBuXMRwJhvLWAYNgQ6F61sJr-7Rg0kCvFWfrp5b4QiotqQZ0ZSqWj_o"
-        },
-        {
-          "url": "https://www.bigblueview.com/new-york-giants-analysis/183220/giants-still-searching-for-solutions-to-underwhelming-run-game",
-          "title": "NY Giants still searching for solutions to underwhelming run game",
-          "publisher": "Big Blue View",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHFiyT4kjooy9tUsP4kNfRG_R9echCqmV-14uGtdKsb8NpRGjD0jAMcgqIi2U"
-        },
-        {
-          "url": "https://nypost.com/2026/12/07/sports/giants-offense-is-sliding-into-a-dangerous-place-with-no-easy-fix/",
-          "title": "Giants offense is sliding into a dangerous place with no easy fix",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpzEcPzofS2ygMxJlD_wz69T_TCJ65UzHB9EYBmk8iaPdFsqUCJ-8jYW2B1ZM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRse6Om3Bymwt3sW0g-prQWN4vPFZ6GVWA3DqsJOMakdVOy-lFyYEiKf4Gnnq8"
         }
       ]
     }
