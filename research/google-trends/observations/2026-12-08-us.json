@@ -3,17 +3,122 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T08:32:04.113498Z",
+  "checked_at": "2026-12-08T09:01:22.657974Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "miles teller",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:40:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161/",
+        "https://www.yahoo.com/entertainment/movies/articles/zac-efron-replaces-miles-teller-223712519.html",
+        "https://www.whats-on-netflix.com/news/zac-efron-michelle-randolph-winter-games-netflix-cast/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTme-I3QAI1FR4MXQMY5p4x6G2XY6KTFCeID5E3CkBAhCPM46fbLMEZ8EX39oM",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161/",
+          "title": "Zac Efron And ‘Landman’s Michelle Randolph To Star In Olympic Rom-Com ‘Winter Games’ For Netflix",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTme-I3QAI1FR4MXQMY5p4x6G2XY6KTFCeID5E3CkBAhCPM46fbLMEZ8EX39oM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/movies/articles/zac-efron-replaces-miles-teller-223712519.html",
+          "title": "Zac Efron Replaces Miles Teller in Netflix’s New Olympics Movie, Michelle Randolph Also Cast",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkpjuUUARuoXSVtpOqrjB_vxr2y3EtCDbIPKsJloq6lzH4Hp1EZd9QQzves3I"
+        },
+        {
+          "url": "https://www.whats-on-netflix.com/news/zac-efron-michelle-randolph-winter-games-netflix-cast/",
+          "title": "Zac Efron and Michelle Randolph to Lead Netflix Rom-Com ‘Winter Games’",
+          "publisher": "What's on Netflix",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoTNDawpshFwCCWHjhyvtP3P1sQ5C6SIMqip5pO1tkbKJTwN9tzQvaBCx5O38"
+        }
+      ]
+    },
+    {
+      "query": "baltimore weather",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T08:40:00Z",
+      "related_news_urls": [
+        "https://www.wbaltv.com/article/windy-falling-temperatures-monday-baltimore-weather/74628236",
+        "https://www.wgal.com/article/strong-winds-monday-more-seasonable-tuesday-in-south-central-pennsylvania/74630707",
+        "https://www.thebanner.com/community/climate-environment/weather/wind-advisory-maryland-weather-PGIN2BCOSFESDJ2P6RYGUW6KKY/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnmtVylED5VSiAymp3CGuCMuuwaLuc2wQfjvsxDep49G8qYGY_SSHhV5Ii4Xs",
+      "image_credit": "WBAL-TV",
+      "news": [
+        {
+          "url": "https://www.wbaltv.com/article/windy-falling-temperatures-monday-baltimore-weather/74628236",
+          "title": "Windy with falling temperatures Monday in Baltimore",
+          "publisher": "WBAL-TV",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnmtVylED5VSiAymp3CGuCMuuwaLuc2wQfjvsxDep49G8qYGY_SSHhV5Ii4Xs"
+        },
+        {
+          "url": "https://www.wgal.com/article/strong-winds-monday-more-seasonable-tuesday-in-south-central-pennsylvania/74630707",
+          "title": "Strong winds Monday; more seasonable Tuesday in south central Pennsylvania",
+          "publisher": "WGAL",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuFQiASAbWSqHnLNqp2b9e3pvIr3DT8je4aVd9_vA-ARD26yEwr0P26l29de4"
+        },
+        {
+          "url": "https://www.thebanner.com/community/climate-environment/weather/wind-advisory-maryland-weather-PGIN2BCOSFESDJ2P6RYGUW6KKY/",
+          "title": "Blustery Monday ahead as temperatures fall, with wind gusts up to 50 mph",
+          "publisher": "The Baltimore Banner",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbBJn5gMJU8ec2K9yddh08pigcuPsWK42IGztODvCBLPLhasoPtMXVHsNb_jE"
+        }
+      ]
+    },
+    {
+      "query": "cyber attack",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T08:20:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/media-telecom/australias-woolworths-says-customer-data-sample-published-online-after-cyber-2026-12-07/",
+        "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+        "https://www.news.com.au/finance/business/technology/woolworths-website-and-app-down-days-after-major-cyber-breach/news-story/876ff7323ddfc8b5f79ce97eebb2595d"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3oqEJcdnQv7ksOcdSE-y8flPHWEbrZBSeSFAuHfniedUf5i6iDgOyOX2y0CQ",
+      "image_credit": "Reuters",
+      "news": [
+        {
+          "url": "https://www.reuters.com/business/media-telecom/australias-woolworths-says-customer-data-sample-published-online-after-cyber-2026-12-07/",
+          "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+          "publisher": "Reuters",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3oqEJcdnQv7ksOcdSE-y8flPHWEbrZBSeSFAuHfniedUf5i6iDgOyOX2y0CQ"
+        },
+        {
+          "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+          "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToL9-JdAnZw7B3tHiz6D0UKAFIhUX-hUMiU_I8rJa8oDOD0ycBRvRPjPor_Mk"
+        },
+        {
+          "url": "https://www.news.com.au/finance/business/technology/woolworths-website-and-app-down-days-after-major-cyber-breach/news-story/876ff7323ddfc8b5f79ce97eebb2595d",
+          "title": "Shopper chaos as Woolies goes dark",
+          "publisher": "News.com.au",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh9weY5WmgjR9FlcsOk9XFD6tqRQO3emeIBxSBWwTKXbAmQHapu3_vMWeW-hI"
+        }
+      ]
+    },
     {
       "query": "swimming",
       "approx_searches": "100+",
       "published_at": "2026-12-08T08:20:00Z",
       "related_news_urls": [
         "https://www.lockhaven.com/sports/local-sports/2026/12/central-mountain-looks-to-remain-successful-in-the-pool-this-season/",
-        "https://carrollspaper.com/sports/carroll-swimming-impresses-in-busy-week/article_bbd39ecf-688d-42ae-9da8-8725bfd67962.html",
-        "https://www.messengernews.net/sports/local-sports/2026/12/fort-dodge-swimmers-win-five-events/"
+        "https://demokratis.co.id/en/central-mountain-carroll-swimming-season",
+        "https://carrollspaper.com/sports/carroll-swimming-impresses-in-busy-week/article_bbd39ecf-688d-42ae-9da8-8725bfd67962.html"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4EP2EzMBChiTOl8cAu9_tgJyh-4g5l2ab7ihnrpOaALQBiXPmwMp54m1q0zs",
       "image_credit": "Lock Haven Express",
@@ -26,18 +131,53 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4EP2EzMBChiTOl8cAu9_tgJyh-4g5l2ab7ihnrpOaALQBiXPmwMp54m1q0zs"
         },
         {
+          "url": "https://demokratis.co.id/en/central-mountain-carroll-swimming-season",
+          "title": "Central Mountain and Carroll Build Momentum in Swim Season",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTdAgyVYLUyKY19P5lqMFJ-5X8gNJ_hbcnvhHbMfjYk9R6DTFpY1kmOieEmgM"
+        },
+        {
           "url": "https://carrollspaper.com/sports/carroll-swimming-impresses-in-busy-week/article_bbd39ecf-688d-42ae-9da8-8725bfd67962.html",
           "title": "Carroll swimming impresses in busy week",
           "publisher": "carrollspaper.com",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXdRVyPhnV5yJndOv2_OTNtn_8ASUtzeBW3MYbB3KZ_NRlOcNGEKZf9uc2C84"
+        }
+      ]
+    },
+    {
+      "query": "jeff bezos",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:20:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
+        "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals",
+        "https://www.nytimes.com/athletic/7844496/2026/12/07/liverpool-takeover-bhatia-bezos-fsg/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk9JprIxxs6Gs0fZk8N4_rAAWJ39HbmqMWUV5vNCJsfiK87obo0wfWkiFOnj8",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
+          "title": "Liverpool confirm Jeff Bezos-backed consortium to buy 38% of club",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk9JprIxxs6Gs0fZk8N4_rAAWJ39HbmqMWUV5vNCJsfiK87obo0wfWkiFOnj8"
         },
         {
-          "url": "https://www.messengernews.net/sports/local-sports/2026/12/fort-dodge-swimmers-win-five-events/",
-          "title": "Fort Dodge swimmers win five events",
-          "publisher": "Messenger News",
+          "url": "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals",
+          "title": "Strategic minority investment in Liverpool FC receives regulatory approvals",
+          "publisher": "Liverpool FC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTakxU090DB9FJPkZGecQwZ6UAkwJI3zMxKTLapbHVHVXcwUYagyRh0cuUymXs"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNKCKWZRAH4HjvZeozTL7CfxpaT3C7NVYFXQIl1RBip7vVPhkCtRqKYUrAYwk"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7844496/2026/12/07/liverpool-takeover-bhatia-bezos-fsg/",
+          "title": "Liverpool confirm regulator has approved Amit Bhatia consortium’s purchase of 38% stake in club - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwDVO7-HmPefGvowQgBxB8lS5iU7AuF7bdsyedxd0LW4u-0Rji60D6pWHgwyQ"
         }
       ]
     },
@@ -46,33 +186,33 @@
       "approx_searches": "100+",
       "published_at": "2026-12-08T08:10:00Z",
       "related_news_urls": [
-        "https://www.prnewswire.com/news-releases/inaugural-planet-fitness-check-in-recaps-how-america-moved-in-2026-and-charts-whats-next-for-2027-302958266.html",
-        "https://athletechnews.com/planet-fitness-data-shows-night-owls-treadmill-loyalists/",
-        "https://www.bizjournals.com/phoenix/news/2026/12/07/mountainside-fitness-plans-major-expansion.html"
+        "https://www.yahoo.com/lifestyle/family-relationships/articles/local-fitness-center-joins-global-002204830.html",
+        "https://demokratis.co.id/en/panama-city-cancer-challenge",
+        "https://www.limapagi.id/en/panama-city-cancer-fitness-challenge"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjyYPWh4s6edB-zI4vkeIlqAtAuzfOQ0hgyPcN4dpeusIxxaV3v3pKTvf393s",
-      "image_credit": "PR Newswire",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqDQTYUA_8eC0NIOQYWFu2sLC1N7iVcoaYYqQsOShyHR9GV_PbiZfS6OGn7Eo",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://www.prnewswire.com/news-releases/inaugural-planet-fitness-check-in-recaps-how-america-moved-in-2026-and-charts-whats-next-for-2027-302958266.html",
-          "title": "INAUGURAL PLANET FITNESS CHECK-IN RECAPS HOW AMERICA MOVED IN 2026 AND CHARTS WHAT'S NEXT FOR 2027",
-          "publisher": "PR Newswire",
+          "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/local-fitness-center-joins-global-002204830.html",
+          "title": "Local fitness center joins global challenge to crush cancer",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjyYPWh4s6edB-zI4vkeIlqAtAuzfOQ0hgyPcN4dpeusIxxaV3v3pKTvf393s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqDQTYUA_8eC0NIOQYWFu2sLC1N7iVcoaYYqQsOShyHR9GV_PbiZfS6OGn7Eo"
         },
         {
-          "url": "https://athletechnews.com/planet-fitness-data-shows-night-owls-treadmill-loyalists/",
-          "title": "Planet Fitness Data Shows Night Owls, Treadmill Loyalists Heading Into 2027",
-          "publisher": "Athletech News",
+          "url": "https://demokratis.co.id/en/panama-city-cancer-challenge",
+          "title": "Panama City Fitness Center Joins Global Cancer Fundraising Challenge",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn0YOfBLT62pvDmzMZDxi5YpuWp696BLIQtQ-WXlvYUy5K4-mNJJkOLanXhBY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyoMH2r5vhxnYIPxf7GSoX75hBQ8NJYLU_FeXgaC_9AefATBZqDBf5M9xT0XU"
         },
         {
-          "url": "https://www.bizjournals.com/phoenix/news/2026/12/07/mountainside-fitness-plans-major-expansion.html",
-          "title": "Mountainside Fitness to add 6 centers with wellness amenities in 2027",
-          "publisher": "The Business Journals",
+          "url": "https://www.limapagi.id/en/panama-city-cancer-fitness-challenge",
+          "title": "Panama City Fitness Center Joins Global Cancer Fundraising Challenge",
+          "publisher": "Limapagi",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQz5PrT-O-zRwhd2rjZ2A-j3kW0R_3jujHWCKBMRVa7TwkxJTQmR3YPctGvoJ4"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyoMH2r5vhxnYIPxf7GSoX75hBQ8NJYLU_FeXgaC_9AefATBZqDBf5M9xT0XU"
         }
       ]
     },
@@ -112,6 +252,41 @@
       ]
     },
     {
+      "query": "india",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:00:00Z",
+      "related_news_urls": [
+        "https://www.bbc.com/news/articles/cmqx5l2q3r3do",
+        "https://www.barrons.com/articles/india-stock-market-hot-again-f117a53a",
+        "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNskskXxic9weL0mDSmLca0ICpqra7MthQqVHWbtlVSCI5CACKEtrZXg5Z_o",
+      "image_credit": "BBC",
+      "news": [
+        {
+          "url": "https://www.bbc.com/news/articles/cmqx5l2q3r3do",
+          "title": "Foreign investors return to India but its economy faces fresh challenges",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNskskXxic9weL0mDSmLca0ICpqra7MthQqVHWbtlVSCI5CACKEtrZXg5Z_o"
+        },
+        {
+          "url": "https://www.barrons.com/articles/india-stock-market-hot-again-f117a53a",
+          "title": "The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPRPURxzlRbl0WtPQQXXUq-ZhpWzWkaTLSU8sRhbpGX0YHhrtgKp6y9dSQY4Y"
+        },
+        {
+          "url": "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece",
+          "title": "The case for a better bargain on AI investments in India",
+          "publisher": "The Hindu",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1xqgKNEeLhnq2HmAmuIju7qJy09Q_yLdfkexi0tXPf9nj9LN2be6bc5IHr9Q"
+        }
+      ]
+    },
+    {
       "query": "sndk",
       "approx_searches": "100+",
       "published_at": "2026-12-08T08:00:00Z",
@@ -147,111 +322,6 @@
       ]
     },
     {
-      "query": "india",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/c54gn3mwgx8no",
-        "https://www.indiatoday.in/education-today/jobs-and-careers/story/indias-semiconductor-boom-what-class-9-12-students-must-study-to-get-chip-engineering-jobs-3056095-2026-12-08",
-        "https://www.businesstoday.in/bt-tv/whats-hot/video/i-told-45-global-ceos-teach-us-ashwini-vaishnaw-reveals-how-india-cracked-semiconductors-571692-2026-12-08"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpSo22zTZyvnHJFa-uDDjF6LXDZ-zmislPp659UOJqJa4f4ULWaFwh-DrdFPM",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/c54gn3mwgx8no",
-          "title": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpSo22zTZyvnHJFa-uDDjF6LXDZ-zmislPp659UOJqJa4f4ULWaFwh-DrdFPM"
-        },
-        {
-          "url": "https://www.indiatoday.in/education-today/jobs-and-careers/story/indias-semiconductor-boom-what-class-9-12-students-must-study-to-get-chip-engineering-jobs-3056095-2026-12-08",
-          "title": "JEE aspirants, here's an engineering career option you may not have considered",
-          "publisher": "India Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmn7lP0-ZxIRjTiuaX-O8_cDh15xW-FxE0DKOWCde8ShsGae1doT5SPyzYqXk"
-        },
-        {
-          "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/i-told-45-global-ceos-teach-us-ashwini-vaishnaw-reveals-how-india-cracked-semiconductors-571692-2026-12-08",
-          "title": "‘I Told 45 Global CEOs: Teach Us’ - Ashwini Vaishnaw Reveals How India Cracked Semiconductors",
-          "publisher": "Business Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTUQTF6w_3vYpK4GibhqFJCNnbMUsub1MxS69bXY8YB8lhBNJ5k1geh8OyD-U"
-        }
-      ]
-    },
-    {
-      "query": "price of gold today",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T07:50:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
-        "https://www.forex.com/en-us/news-and-analysis/gold-forecast-fed-decision-and-cpi-could-expose-limits-to-dollar-strength/",
-        "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqhu2jFvJuCsCS_B8LBjTZwcIUlzzeTakwulX1_NL53QelGV8_CnMlc_XF6uI",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/",
-          "title": "Gold subdued as markets await Fed decision",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqhu2jFvJuCsCS_B8LBjTZwcIUlzzeTakwulX1_NL53QelGV8_CnMlc_XF6uI"
-        },
-        {
-          "url": "https://www.forex.com/en-us/news-and-analysis/gold-forecast-fed-decision-and-cpi-could-expose-limits-to-dollar-strength/",
-          "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength",
-          "publisher": "FOREX.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2jbp1K6XfIztCv5qejUkhhKgyTcgAbpsK01ThIa39Ia6V3g9Ze6SmW0PihQ"
-        },
-        {
-          "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
-          "title": "Gold retreats below $3,800, silver slides as Wall Street selloff deepens - Kitco PM Report",
-          "publisher": "Kitco",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbVgeVLLjsFGsSUsB--vrCWw5S94wGGcEe6id4oe9XEq7s-GwDKLhl528Lvug"
-        }
-      ]
-    },
-    {
-      "query": "tennis",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T07:50:00Z",
-      "related_news_urls": [
-        "https://www.olympics.com/en/news/alexandra-eala-homecoming-philippines-tennis-with-president-marcos",
-        "https://sports.inquirer.net/710402/eala-tjen-optimistic-their-match-will-open-doors-for-young-talents",
-        "https://www.thedailystar.net/sports/more-sports/tennis/news/south-asian-star-ealas-seasters-clash-poised-break-federer-nadal-attendance-record-51954-4354736"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBaAvyLufPo8onKeaQGKjpVyj2bdbZx_eHsKXqzfKkGSSoHBBUk7IuNJ-LpKk",
-      "image_credit": "Olympics",
-      "news": [
-        {
-          "url": "https://www.olympics.com/en/news/alexandra-eala-homecoming-philippines-tennis-with-president-marcos",
-          "title": "Alexandra Eala's homecoming to the Philippines includes tennis with President Marcos and encouragement from pole vault great EJ Obiena",
-          "publisher": "Olympics",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBaAvyLufPo8onKeaQGKjpVyj2bdbZx_eHsKXqzfKkGSSoHBBUk7IuNJ-LpKk"
-        },
-        {
-          "url": "https://sports.inquirer.net/710402/eala-tjen-optimistic-their-match-will-open-doors-for-young-talents",
-          "title": "Alex Eala, Janice Tjen hope match opens doors for young talents",
-          "publisher": "Inquirer.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPhW5cz7WU_nzvpWz9hVLmmCmTzEKy2IypzUlwtJCvddETviMiZLdWiOAxs_g"
-        },
-        {
-          "url": "https://www.thedailystar.net/sports/more-sports/tennis/news/south-asian-star-ealas-seasters-clash-poised-break-federer-nadal-attendance-record-51954-4354736",
-          "title": "‘SEAsters’ duel poised to break Federer-Nadal attendance record of 51,954",
-          "publisher": "The Daily Star",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxfWlo_BsArOXSVWGgrnL2vYiUqKEI5ieknczDTcPA4Eqiad4DHDyUJHT0UyI"
-        }
-      ]
-    },
-    {
       "query": "kon knueppel injury",
       "approx_searches": "100+",
       "published_at": "2026-12-08T07:50:00Z",
@@ -283,76 +353,6 @@
           "publisher": "Swarm and Sting",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLWnDJqyvUBpPet7M6Rwyw7fxIqvI6mhPW2HBNqGYsqlEfLRGLOnx0_eqEkaw"
-        }
-      ]
-    },
-    {
-      "query": "steve sarkisian",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T07:40:00Z",
-      "related_news_urls": [
-        "https://www.burntorangenation.com/texas-longhorns-football/108638/mike-mcdaniel-steve-sarkisian-texas-consultant",
-        "https://demokratis.co.id/en/texas-offense-playoff-boise-state",
-        "https://www.limapagi.id/en/mcdaniel-texas-playoff-consultant"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRALJe3X4yH9lQRljjAaNHmhoGGLtPIcdh6dSeFiTNMpU5ajQYLPmrA-VfONfM",
-      "image_credit": "Burnt Orange Nation",
-      "news": [
-        {
-          "url": "https://www.burntorangenation.com/texas-longhorns-football/108638/mike-mcdaniel-steve-sarkisian-texas-consultant",
-          "title": "Steve Sarkisian should bring in Mike McDaniel as a consultant",
-          "publisher": "Burnt Orange Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRALJe3X4yH9lQRljjAaNHmhoGGLtPIcdh6dSeFiTNMpU5ajQYLPmrA-VfONfM"
-        },
-        {
-          "url": "https://demokratis.co.id/en/texas-offense-playoff-boise-state",
-          "title": "Texas Weighs Offensive Changes Ahead of Boise State Playoff",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBFPJKCihT6P6TJJTTkTAX1ZiJ6YDGsiEKrJmF71GJoVDFmX6PX1JuQY9_PDk"
-        },
-        {
-          "url": "https://www.limapagi.id/en/mcdaniel-texas-playoff-consultant",
-          "title": "McDaniel Emerges as Potential Texas Consultant Before CFP",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBFPJKCihT6P6TJJTTkTAX1ZiJ6YDGsiEKrJmF71GJoVDFmX6PX1JuQY9_PDk"
-        }
-      ]
-    },
-    {
-      "query": "tracker season 4",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T07:30:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/tracker-fans-sit-down-news-120100211.html",
-        "https://www.imdb.com/news/ni66143094/",
-        "https://www.tvinsider.com/1307342/tracker-season-4-episode-9-recap-colter-jenna-reenie-sister/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/tracker-fans-sit-down-news-120100211.html",
-          "title": "’Tracker’ Fans, You Need to Sit Down for This News About Future Episodes",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNFwXwVOUVoAAwsvudH9ZmtGewc1NTAEbDaZhVqrA263zBY5jKC-yfbv4nbrs"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66143094/",
-          "title": "Tracker Season 4 Episode 9 Photos: “The Retreat” A Retreat Turns Dangerous as Colter Reunites With Roger",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWMx0U_ZgCDFrpgmp3ijz_Sc4kY6ylNKAXNkJjxIrbBJ057L1fpwe7BNcGbs"
-        },
-        {
-          "url": "https://www.tvinsider.com/1307342/tracker-season-4-episode-9-recap-colter-jenna-reenie-sister/",
-          "title": "‘Tracker’ Boss Reveals How Midseason Finale Sets Up ‘Very Dark’ 2-Parter in 2027",
-          "publisher": "TV Insider",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjgSfUHNF3_THtvxNhDSl3nL4PrCkVnRZ0vzObnHZsCZi5DTSnO0iYb4QZqos"
         }
       ]
     }
