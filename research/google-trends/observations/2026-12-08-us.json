@@ -3,47 +3,327 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T09:01:22.657974Z",
+  "checked_at": "2026-12-08T09:31:01.553041Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "miles teller",
+      "query": "iren stock",
       "approx_searches": "100+",
-      "published_at": "2026-12-08T08:40:00Z",
+      "published_at": "2026-12-08T09:10:00Z",
       "related_news_urls": [
-        "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161/",
-        "https://www.yahoo.com/entertainment/movies/articles/zac-efron-replaces-miles-teller-223712519.html",
-        "https://www.whats-on-netflix.com/news/zac-efron-michelle-randolph-winter-games-netflix-cast/"
+        "https://www.tipranks.com/news/iren-stock-sinks-but-still-offers-281-upside-heres-why",
+        "https://www.benzinga.com/markets/tech/26/12/63919352/why-is-iren-stock-sinking-monday",
+        "https://seekingalpha.com/article/4975267-iren-is-signaling-the-top-of-the-ai-spend-cycle"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTme-I3QAI1FR4MXQMY5p4x6G2XY6KTFCeID5E3CkBAhCPM46fbLMEZ8EX39oM",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ77AiQzCqScuWCBUzw9_mG-RuMT2XZM-TmODLpJth7ewWfOiginP2nl71hOrM",
+      "image_credit": "TipRanks",
+      "news": [
+        {
+          "url": "https://www.tipranks.com/news/iren-stock-sinks-but-still-offers-281-upside-heres-why",
+          "title": "IREN Stock Sinks, but Still Offers 281% Upside — Here’s Why",
+          "publisher": "TipRanks",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ77AiQzCqScuWCBUzw9_mG-RuMT2XZM-TmODLpJth7ewWfOiginP2nl71hOrM"
+        },
+        {
+          "url": "https://www.benzinga.com/markets/tech/26/12/63919352/why-is-iren-stock-sinking-monday",
+          "title": "Why Is IREN Stock Sinking Monday?",
+          "publisher": "Benzinga",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQo0ZOdbOs2eJbcpPZp_OZP1e869VNcYK5zRnLphAgaPLHZ1LhOFDO3zNVEsec"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4975267-iren-is-signaling-the-top-of-the-ai-spend-cycle",
+          "title": "IREN Is Signaling The Top Of The AI Spend Cycle (NASDAQ:IREN)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8nSw9PcqK0LXYSuj2R6atTAZlw-sBznO8ozVlDKg6N9UNZrlx1J8p2Nlvs68"
+        }
+      ]
+    },
+    {
+      "query": "schd",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T09:10:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/schd-yields-2-95-payout-202002816.html",
+        "https://www.fool.com/investing/2026/12/07/the-1-dividend-etf-i-m-buying-in-2027-and-holding-for-decades/",
+        "https://seekingalpha.com/article/4974177-dhs-vs-schd-both-beat-the-s-and-p-500-but-only-one-could-do-it-again-in-2027"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg2E3sfDmoa8oOj9nnEc53VFDLEsir5wYbe4q51pzO49kPQKzEqT_dj7oAZzM",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/schd-yields-2-95-payout-202002816.html",
+          "title": "SCHD Yields 2.95%, but Its Payout Grew Just 2% Over the Past Year",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg2E3sfDmoa8oOj9nnEc53VFDLEsir5wYbe4q51pzO49kPQKzEqT_dj7oAZzM"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/07/the-1-dividend-etf-i-m-buying-in-2027-and-holding-for-decades/",
+          "title": "The 1 Dividend ETF I'm Buying in 2027 and Holding for Decades",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGwHnTVXcqm3CLm4OJ7i1CzcTmx4Fo5Q8lh64MUTGHIhvJFS_QeEfbO9njRgI"
+        },
+        {
+          "url": "https://seekingalpha.com/article/4974177-dhs-vs-schd-both-beat-the-s-and-p-500-but-only-one-could-do-it-again-in-2027",
+          "title": "DHS Vs. SCHD: Both Beat The S&P 500, But Only One Could Do It Again In 2027 (NYSEARCA:DHS)",
+          "publisher": "Seeking Alpha",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSRgijvY_AZqWgHn-xUCQ98tHxGZD3CD_nf_doD8-nPj3CFJRIsRAkFzsymec"
+        }
+      ]
+    },
+    {
+      "query": "caitlin clark indiana fever contract",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T09:00:00Z",
+      "related_news_urls": [
+        "https://www.aol.com/articles/better-way-build-around-caitlin-185020000.html",
+        "https://www.newsbreak.com/global-videos-318401734/5045076668329-yes-i-m-moving-to-europe-caitlin-clark-confirms-she-is-out-of-the-wnba-today-to-europe",
+        "https://www.chicitysports.com/caitlin-clark-fever-offseason-update/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFWYE4_qbqvA0In5YGYFDQ0BGVH8E6lQonDxfykAQ-f3KG5wKtKQsFGJua_ug",
+      "image_credit": "AOL.com",
+      "news": [
+        {
+          "url": "https://www.aol.com/articles/better-way-build-around-caitlin-185020000.html",
+          "title": "‘A Better Way to Build Around Caitlin (Clark)’ — WNBA Commentator Lays Out Blueprint for Fever To Strengthen Roster Around Star Guard",
+          "publisher": "AOL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFWYE4_qbqvA0In5YGYFDQ0BGVH8E6lQonDxfykAQ-f3KG5wKtKQsFGJua_ug"
+        },
+        {
+          "url": "https://www.newsbreak.com/global-videos-318401734/5045076668329-yes-i-m-moving-to-europe-caitlin-clark-confirms-she-is-out-of-the-wnba-today-to-europe",
+          "title": "YES,I'M MOVING TO EUROPE! Caitlin Clark Confirms She Is OUT Of The WNBA Today TO Europe!",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2AnDMBDg0htRmf3YK6YJHglac_Bl__vU6Fb64fHbMjffcg0AXSJWf4R8o1fA"
+        },
+        {
+          "url": "https://www.chicitysports.com/caitlin-clark-fever-offseason-update/",
+          "title": "Caitlin Clark shares Fever offseason update",
+          "publisher": "ChiCitySports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbgrezL3xxBPvxWx0gF4rIw52HTM7LEYnx5mlneXZKGZDrSirahS-O-L8J394"
+        }
+      ]
+    },
+    {
+      "query": "aaron taylor johnson",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T09:00:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/love-story-sarah-pidgeon-enigma-variations-1237242855/",
+        "https://www.yahoo.com/entertainment/celebrity/articles/love-story-sarah-pidgeon-reacts-202844374.html",
+        "https://www.imdb.com/news/ni66144518/?ref_=ttnw_art_perm"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgNFr4eY7O9v8mOtsUWcxCTLqsYYKaNEsOyBDC5FIZzSpr8hBOe7DT9ReFdJI",
       "image_credit": "Deadline",
       "news": [
         {
-          "url": "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161/",
-          "title": "Zac Efron And ‘Landman’s Michelle Randolph To Star In Olympic Rom-Com ‘Winter Games’ For Netflix",
+          "url": "https://deadline.com/2026/12/love-story-sarah-pidgeon-enigma-variations-1237242855/",
+          "title": "'Love Story's Sarah Pidgeon On 'Enigma Variations'",
           "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTme-I3QAI1FR4MXQMY5p4x6G2XY6KTFCeID5E3CkBAhCPM46fbLMEZ8EX39oM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgNFr4eY7O9v8mOtsUWcxCTLqsYYKaNEsOyBDC5FIZzSpr8hBOe7DT9ReFdJI"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/movies/articles/zac-efron-replaces-miles-teller-223712519.html",
-          "title": "Zac Efron Replaces Miles Teller in Netflix’s New Olympics Movie, Michelle Randolph Also Cast",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/love-story-sarah-pidgeon-reacts-202844374.html",
+          "title": "Love Story’s Sarah Pidgeon Reacts to Co-Star’s Golden Globes Snub",
           "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkpjuUUARuoXSVtpOqrjB_vxr2y3EtCDbIPKsJloq6lzH4Hp1EZd9QQzves3I"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFXZf3XSg5e8nPh4EK9DLR-zW7_Dl17lfjMjxWyM5d7y0ugbtnEPkP2Qawqfk"
         },
         {
-          "url": "https://www.whats-on-netflix.com/news/zac-efron-michelle-randolph-winter-games-netflix-cast/",
-          "title": "Zac Efron and Michelle Randolph to Lead Netflix Rom-Com ‘Winter Games’",
-          "publisher": "What's on Netflix",
+          "url": "https://www.imdb.com/news/ni66144518/?ref_=ttnw_art_perm",
+          "title": "‘Love Story’s Sarah Pidgeon Talks Globe Nomination & Why New Show ‘Enigma Variations’ Starring Aaron Taylor-Johnson Is “A Strong Departure”",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoTNDawpshFwCCWHjhyvtP3P1sQ5C6SIMqip5pO1tkbKJTwN9tzQvaBCx5O38"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZsjX6uY99rwwRs9A304-KO9ijkyHiadiyw-46ZZfY-fi1FQ6SC9zWyYCJW7M"
+        }
+      ]
+    },
+    {
+      "query": "radio",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T09:00:00Z",
+      "related_news_urls": [
+        "https://www.theguardian.com/tv-and-radio/2026/dec/07/royal-radio-meghans-perfect-christmas-playlist-warmed-the-airwaves-with-mostly-good-tunes",
+        "https://people.com/prince-archie-princess-lilibet-record-holiday-message-for-meghan-markle-radio-show-with-american-accents-12337824",
+        "https://www.washingtonpost.com/world/2026/12/07/prince-harry-meghans-children-have-christmas-message-britons/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1bGkcjxtVWUqYhl-dRMXncoYEzagov9GnZZnNECy2RiLNVxqhW-Bi_nInjW8",
+      "image_credit": "The Guardian",
+      "news": [
+        {
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/07/royal-radio-meghans-perfect-christmas-playlist-warmed-the-airwaves-with-mostly-good-tunes",
+          "title": "Royal radio: Meghan’s Perfect Christmas Playlist warmed the airwaves with (mostly) good tunes",
+          "publisher": "The Guardian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1bGkcjxtVWUqYhl-dRMXncoYEzagov9GnZZnNECy2RiLNVxqhW-Bi_nInjW8"
+        },
+        {
+          "url": "https://people.com/prince-archie-princess-lilibet-record-holiday-message-for-meghan-markle-radio-show-with-american-accents-12337824",
+          "title": "Prince Archie and Princess Lilibet Reveal American Accents in Holiday Message for Meghan Markle’s Radio Show",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZtPqOKD8Dp0REXXFsHBPHt0YoCArJLSUKl9C8bxpoWiD7we_ollSl8WhxF4I"
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/12/07/prince-harry-meghans-children-have-christmas-message-britons/",
+          "title": "Prince Harry and Meghan’s children have a Christmas message for Britons",
+          "publisher": "The Washington Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW380h4ZADfLgdsC_UCtfEkIGXItX8QcGf-pszJLcCZhxeZE3qD1Q-iIWzvj4"
+        }
+      ]
+    },
+    {
+      "query": "motorcycle",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:50:00Z",
+      "related_news_urls": [
+        "https://mauinow.com/2026/12/07/traffic-fatality-maui-teen-struck-by-motorcycle-in-kahului-crosswalk/",
+        "https://www.khon2.com/traffic/hawaii-girl-killed-kahului-crosswalk/",
+        "https://www.hawaiinewsnow.com/2026/12/07/teen-girl-dies-after-motorcycle-strikes-her-kahului-crosswalk/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmbFMxX08_SKPZLABenmCt9kyXqBhm4I3iOW_HBvBTgB1KLGflSU94eoYIanI",
+      "image_credit": "Maui Now",
+      "news": [
+        {
+          "url": "https://mauinow.com/2026/12/07/traffic-fatality-maui-teen-struck-by-motorcycle-in-kahului-crosswalk/",
+          "title": "Traffic fatality: Maui teen struck by motorcycle in Kahului crosswalk",
+          "publisher": "Maui Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmbFMxX08_SKPZLABenmCt9kyXqBhm4I3iOW_HBvBTgB1KLGflSU94eoYIanI"
+        },
+        {
+          "url": "https://www.khon2.com/traffic/hawaii-girl-killed-kahului-crosswalk/",
+          "title": "13-year-old girl killed in Kahului crosswalk motorcycle crash",
+          "publisher": "KHON2",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQELYzR0JGJY-lSauBD8o4tiqGg4Jd6Q6noSdIIWuMW6B7vRxrhfc5Gia6oTZA"
+        },
+        {
+          "url": "https://www.hawaiinewsnow.com/2026/12/07/teen-girl-dies-after-motorcycle-strikes-her-kahului-crosswalk/",
+          "title": "Teen girl dies after motorcycle strikes her in Kahului crosswalk",
+          "publisher": "Hawaii News Now",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSELNAlF2ESzS_8FWnCdZ04rIng5ZHD2Fk6EYtV3OI4kHzcRSA8sy2dSLBVHE4"
+        }
+      ]
+    },
+    {
+      "query": "loans",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:50:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
+        "https://www.forbes.com/sites/adamminsky/2026/12/01/major-changes-to-student-loans-will-begin-to-hit-borrowers-in-4-weeks/",
+        "https://pbn.com/graduate-students-turn-to-private-lenders/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqmmjAmTnwhskSC2xGhm7Ts-k8zS-Z2UosJ-Oibc1q1MUQiriHUP2UJ1RtVss",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/05/student-loan-limits-physician-assistants.html",
+          "title": "How new student loan limits could upend a growing healthcare profession",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqmmjAmTnwhskSC2xGhm7Ts-k8zS-Z2UosJ-Oibc1q1MUQiriHUP2UJ1RtVss"
+        },
+        {
+          "url": "https://www.forbes.com/sites/adamminsky/2026/12/01/major-changes-to-student-loans-will-begin-to-hit-borrowers-in-4-weeks/",
+          "title": "Major Changes To Student Loans Will Begin To Hit Borrowers In 4 Weeks",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaI1_CXA1yW7oduNvr68RU4XHb1UpkoseLYfB4LbDTIYvEgLLfTslAuTci-tM"
+        },
+        {
+          "url": "https://pbn.com/graduate-students-turn-to-private-lenders/",
+          "title": "Graduate students turn to private lenders",
+          "publisher": "Providence Business News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtvCsWdXu50yENuHB5mHNzJigYaL1XTDedj-Yc7sXAz4s8S4XcISCCKuDrs9k"
+        }
+      ]
+    },
+    {
+      "query": "broadcom stock",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T08:50:00Z",
+      "related_news_urls": [
+        "https://www.barrons.com/articles/nvidia-without-drama-broadcom-bbf7cca1",
+        "https://www.morningstar.com/stocks/what-watch-broadcom-earnings-ai-jitters-pressure-shares",
+        "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW81ESRoe-hYy-fzkQ7xJy6lvyXswhKIivLpj3YbzrNrn8kVBIr8xypGYb7WY",
+      "image_credit": "Barron's",
+      "news": [
+        {
+          "url": "https://www.barrons.com/articles/nvidia-without-drama-broadcom-bbf7cca1",
+          "title": "Want Nvidia Without the Drama? Consider Broadcom.",
+          "publisher": "Barron's",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW81ESRoe-hYy-fzkQ7xJy6lvyXswhKIivLpj3YbzrNrn8kVBIr8xypGYb7WY"
+        },
+        {
+          "url": "https://www.morningstar.com/stocks/what-watch-broadcom-earnings-ai-jitters-pressure-shares",
+          "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares",
+          "publisher": "Morningstar",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqF6lDl00DREHr6sdz6kRG8xjQgNse9-U2jMGKtnjhdI_BFGhl5HaPXV2X2Fo"
+        },
+        {
+          "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html",
+          "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": null
+        }
+      ]
+    },
+    {
+      "query": "costco stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T08:50:00Z",
+      "related_news_urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/costco-stock-could-reach-price-210502632.html",
+        "https://www.fool.com/investing/2026/12/08/prediction-costco-will-beat-the-s-and-p-500-again-in-2027/",
+        "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Cr2Ei28JRYTeBXGIGYxgxjeEzyP2yd1mt9f2bME2CMWwuZGXOupC6WpXOTY",
+      "image_credit": "Yahoo Finance",
+      "news": [
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/costco-stock-could-reach-price-210502632.html",
+          "title": "Costco Stock Could Reach This Price by December 2027. But That's Not the Whole Story.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4Cr2Ei28JRYTeBXGIGYxgxjeEzyP2yd1mt9f2bME2CMWwuZGXOupC6WpXOTY"
+        },
+        {
+          "url": "https://www.fool.com/investing/2026/12/08/prediction-costco-will-beat-the-s-and-p-500-again-in-2027/",
+          "title": "Prediction: Costco Will Beat the S&P 500 Again in 2027",
+          "publisher": "The Motley Fool",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8qzyTBkf24G19jurS_pvorz7eHZjmjp9cjiJ8U-_ln_V5MI0eYflLoulfkiw"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+          "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEYYIS2OBjSQOHp0O2FysLe31Pd_66AbnAunTxH1BAegnU2Flc4EsUl3zW18U"
         }
       ]
     },
     {
       "query": "baltimore weather",
-      "approx_searches": "200+",
+      "approx_searches": "100+",
       "published_at": "2026-12-08T08:40:00Z",
       "related_news_urls": [
         "https://www.wbaltv.com/article/windy-falling-temperatures-monday-baltimore-weather/74628236",
@@ -73,286 +353,6 @@
           "publisher": "The Baltimore Banner",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbBJn5gMJU8ec2K9yddh08pigcuPsWK42IGztODvCBLPLhasoPtMXVHsNb_jE"
-        }
-      ]
-    },
-    {
-      "query": "cyber attack",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T08:20:00Z",
-      "related_news_urls": [
-        "https://www.reuters.com/business/media-telecom/australias-woolworths-says-customer-data-sample-published-online-after-cyber-2026-12-07/",
-        "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-        "https://www.news.com.au/finance/business/technology/woolworths-website-and-app-down-days-after-major-cyber-breach/news-story/876ff7323ddfc8b5f79ce97eebb2595d"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3oqEJcdnQv7ksOcdSE-y8flPHWEbrZBSeSFAuHfniedUf5i6iDgOyOX2y0CQ",
-      "image_credit": "Reuters",
-      "news": [
-        {
-          "url": "https://www.reuters.com/business/media-telecom/australias-woolworths-says-customer-data-sample-published-online-after-cyber-2026-12-07/",
-          "title": "Australia's Woolworths says customer data sample published online after cyber attack",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3oqEJcdnQv7ksOcdSE-y8flPHWEbrZBSeSFAuHfniedUf5i6iDgOyOX2y0CQ"
-        },
-        {
-          "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
-          "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToL9-JdAnZw7B3tHiz6D0UKAFIhUX-hUMiU_I8rJa8oDOD0ycBRvRPjPor_Mk"
-        },
-        {
-          "url": "https://www.news.com.au/finance/business/technology/woolworths-website-and-app-down-days-after-major-cyber-breach/news-story/876ff7323ddfc8b5f79ce97eebb2595d",
-          "title": "Shopper chaos as Woolies goes dark",
-          "publisher": "News.com.au",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQh9weY5WmgjR9FlcsOk9XFD6tqRQO3emeIBxSBWwTKXbAmQHapu3_vMWeW-hI"
-        }
-      ]
-    },
-    {
-      "query": "swimming",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:20:00Z",
-      "related_news_urls": [
-        "https://www.lockhaven.com/sports/local-sports/2026/12/central-mountain-looks-to-remain-successful-in-the-pool-this-season/",
-        "https://demokratis.co.id/en/central-mountain-carroll-swimming-season",
-        "https://carrollspaper.com/sports/carroll-swimming-impresses-in-busy-week/article_bbd39ecf-688d-42ae-9da8-8725bfd67962.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4EP2EzMBChiTOl8cAu9_tgJyh-4g5l2ab7ihnrpOaALQBiXPmwMp54m1q0zs",
-      "image_credit": "Lock Haven Express",
-      "news": [
-        {
-          "url": "https://www.lockhaven.com/sports/local-sports/2026/12/central-mountain-looks-to-remain-successful-in-the-pool-this-season/",
-          "title": "Central Mountain looks to remain successful in the pool this season",
-          "publisher": "Lock Haven Express",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4EP2EzMBChiTOl8cAu9_tgJyh-4g5l2ab7ihnrpOaALQBiXPmwMp54m1q0zs"
-        },
-        {
-          "url": "https://demokratis.co.id/en/central-mountain-carroll-swimming-season",
-          "title": "Central Mountain and Carroll Build Momentum in Swim Season",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTdAgyVYLUyKY19P5lqMFJ-5X8gNJ_hbcnvhHbMfjYk9R6DTFpY1kmOieEmgM"
-        },
-        {
-          "url": "https://carrollspaper.com/sports/carroll-swimming-impresses-in-busy-week/article_bbd39ecf-688d-42ae-9da8-8725bfd67962.html",
-          "title": "Carroll swimming impresses in busy week",
-          "publisher": "carrollspaper.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXdRVyPhnV5yJndOv2_OTNtn_8ASUtzeBW3MYbB3KZ_NRlOcNGEKZf9uc2C84"
-        }
-      ]
-    },
-    {
-      "query": "jeff bezos",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
-        "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals",
-        "https://www.nytimes.com/athletic/7844496/2026/12/07/liverpool-takeover-bhatia-bezos-fsg/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk9JprIxxs6Gs0fZk8N4_rAAWJ39HbmqMWUV5vNCJsfiK87obo0wfWkiFOnj8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
-          "title": "Liverpool confirm Jeff Bezos-backed consortium to buy 38% of club",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk9JprIxxs6Gs0fZk8N4_rAAWJ39HbmqMWUV5vNCJsfiK87obo0wfWkiFOnj8"
-        },
-        {
-          "url": "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals",
-          "title": "Strategic minority investment in Liverpool FC receives regulatory approvals",
-          "publisher": "Liverpool FC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNKCKWZRAH4HjvZeozTL7CfxpaT3C7NVYFXQIl1RBip7vVPhkCtRqKYUrAYwk"
-        },
-        {
-          "url": "https://www.nytimes.com/athletic/7844496/2026/12/07/liverpool-takeover-bhatia-bezos-fsg/",
-          "title": "Liverpool confirm regulator has approved Amit Bhatia consortium’s purchase of 38% stake in club - The Athletic",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwDVO7-HmPefGvowQgBxB8lS5iU7AuF7bdsyedxd0LW4u-0Rji60D6pWHgwyQ"
-        }
-      ]
-    },
-    {
-      "query": "fitness",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:10:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/lifestyle/family-relationships/articles/local-fitness-center-joins-global-002204830.html",
-        "https://demokratis.co.id/en/panama-city-cancer-challenge",
-        "https://www.limapagi.id/en/panama-city-cancer-fitness-challenge"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqDQTYUA_8eC0NIOQYWFu2sLC1N7iVcoaYYqQsOShyHR9GV_PbiZfS6OGn7Eo",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/local-fitness-center-joins-global-002204830.html",
-          "title": "Local fitness center joins global challenge to crush cancer",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqDQTYUA_8eC0NIOQYWFu2sLC1N7iVcoaYYqQsOShyHR9GV_PbiZfS6OGn7Eo"
-        },
-        {
-          "url": "https://demokratis.co.id/en/panama-city-cancer-challenge",
-          "title": "Panama City Fitness Center Joins Global Cancer Fundraising Challenge",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyoMH2r5vhxnYIPxf7GSoX75hBQ8NJYLU_FeXgaC_9AefATBZqDBf5M9xT0XU"
-        },
-        {
-          "url": "https://www.limapagi.id/en/panama-city-cancer-fitness-challenge",
-          "title": "Panama City Fitness Center Joins Global Cancer Fundraising Challenge",
-          "publisher": "Limapagi",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyoMH2r5vhxnYIPxf7GSoX75hBQ8NJYLU_FeXgaC_9AefATBZqDBf5M9xT0XU"
-        }
-      ]
-    },
-    {
-      "query": "price of oil",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:10:00Z",
-      "related_news_urls": [
-        "https://fortune.com/article/price-of-oil-12-07-2026/",
-        "https://www.agbull.com/ag-squawk-am-12-7-2026-with-jed-sidwell-the-ice-is-trading-livestock/",
-        "https://www.litefinance.org/blog/analysts-opinions/oil-price-prediction-forecast/brent-stuck-in-tug-of-war-forecast-as-of-02122026/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFYxUZMESMbtQegmHxtAmf_3La3UC0hkC3D8jgEnU36QJzjl15og4V9KCE5YE",
-      "image_credit": "Fortune",
-      "news": [
-        {
-          "url": "https://fortune.com/article/price-of-oil-12-07-2026/",
-          "title": "Current price of oil as of December 7, 2026",
-          "publisher": "Fortune",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFYxUZMESMbtQegmHxtAmf_3La3UC0hkC3D8jgEnU36QJzjl15og4V9KCE5YE"
-        },
-        {
-          "url": "https://www.agbull.com/ag-squawk-am-12-7-2026-with-jed-sidwell-the-ice-is-trading-livestock/",
-          "title": "AG Squawk AM 12/7/2026 with Jed Sidwell | The ICE is Trading LIVESTOCK",
-          "publisher": "Ag Bull Trading",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5tQr6HbFmzlcLDkhkcDFWqZm7wsGujbokf6Hrqfsj9gvx1FTivjLvgvJf-fI"
-        },
-        {
-          "url": "https://www.litefinance.org/blog/analysts-opinions/oil-price-prediction-forecast/brent-stuck-in-tug-of-war-forecast-as-of-02122026/",
-          "title": "Brent Stuck in Tug of War. Forecast as of 02.12.2026",
-          "publisher": "LiteFinance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjP8ArbXnWtsTFBnkhX-Mk7BoElwA6GAWDVYr-E8fopIODBQEVRT4w5AQRMmg"
-        }
-      ]
-    },
-    {
-      "query": "india",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cmqx5l2q3r3do",
-        "https://www.barrons.com/articles/india-stock-market-hot-again-f117a53a",
-        "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNskskXxic9weL0mDSmLca0ICpqra7MthQqVHWbtlVSCI5CACKEtrZXg5Z_o",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cmqx5l2q3r3do",
-          "title": "Foreign investors return to India but its economy faces fresh challenges",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHNskskXxic9weL0mDSmLca0ICpqra7MthQqVHWbtlVSCI5CACKEtrZXg5Z_o"
-        },
-        {
-          "url": "https://www.barrons.com/articles/india-stock-market-hot-again-f117a53a",
-          "title": "The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.",
-          "publisher": "Barron's",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPRPURxzlRbl0WtPQQXXUq-ZhpWzWkaTLSU8sRhbpGX0YHhrtgKp6y9dSQY4Y"
-        },
-        {
-          "url": "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece",
-          "title": "The case for a better bargain on AI investments in India",
-          "publisher": "The Hindu",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1xqgKNEeLhnq2HmAmuIju7qJy09Q_yLdfkexi0tXPf9nj9LN2be6bc5IHr9Q"
-        }
-      ]
-    },
-    {
-      "query": "sndk",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T08:00:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-lost-steam-expect-033215433.html",
-        "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/",
-        "https://seekingalpha.com/article/4974486-sandisk-a-94-billion-ai-reckoning-is-coming"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnlN-9TcvVTfbnSbQo0Zv7ShFBsocgzd2GTSsF9An1H3H_iF4dwBbaYEoeznk",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-lost-steam-expect-033215433.html",
-          "title": "SanDisk (SNDK) Lost its Steam. Here’s What to Expect in The Next Few Months",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnlN-9TcvVTfbnSbQo0Zv7ShFBsocgzd2GTSsF9An1H3H_iF4dwBbaYEoeznk"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/",
-          "title": "Is Sandisk Stock a Buy Right Now?",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTrU0dYG7QoNTUpW-AKtLwPY66jYYyk7nvCyx66HUD-YrAHcerSL42b-uPXDw"
-        },
-        {
-          "url": "https://seekingalpha.com/article/4974486-sandisk-a-94-billion-ai-reckoning-is-coming",
-          "title": "Sandisk: A $94 Billion AI Reckoning Is Coming (NASDAQ:SNDK)",
-          "publisher": "Seeking Alpha",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkgQmFkj98evmPUYl9V4uttVKWJRJ8rg8U6ewerz1MZ-q7canBEXXkrfHcap4"
-        }
-      ]
-    },
-    {
-      "query": "kon knueppel injury",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T07:50:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/hornets-vs-celtics-injury-report-160136781.html",
-        "https://www.talkbasket.net/232695-hornets-to-provide-injury-update-on-kon-knueppel",
-        "https://swarmandsting.com/kon-knueppel-s-injury-complicating-hornets-season-evaluation"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5GcA8RU9oZrNnKYuz-JSrZXhmA9PsprJzfYh9yNnGS4hTgVtp2z5fXKpztjc",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/hornets-vs-celtics-injury-report-160136781.html",
-          "title": "Hornets vs. Celtics Injury Report: 2 Players Ruled Out",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5GcA8RU9oZrNnKYuz-JSrZXhmA9PsprJzfYh9yNnGS4hTgVtp2z5fXKpztjc"
-        },
-        {
-          "url": "https://www.talkbasket.net/232695-hornets-to-provide-injury-update-on-kon-knueppel",
-          "title": "Hornets to provide injury update on Kon Knueppel",
-          "publisher": "TalkBasket.net",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTGceTnVgRP7yDwxabDdpoWvtdmKpML2OIDhrpR9yBcXS1fzbJTdQARL3pug8"
-        },
-        {
-          "url": "https://swarmandsting.com/kon-knueppel-s-injury-complicating-hornets-season-evaluation",
-          "title": "Kon Knueppel's injury is complicating the Hornets' season evaluation",
-          "publisher": "Swarm and Sting",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLWnDJqyvUBpPet7M6Rwyw7fxIqvI6mhPW2HBNqGYsqlEfLRGLOnx0_eqEkaw"
         }
       ]
     }
