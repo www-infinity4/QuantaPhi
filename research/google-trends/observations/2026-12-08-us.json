@@ -3,47 +3,222 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T04:31:18.868512Z",
+  "checked_at": "2026-12-08T05:01:05.678745Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "nfc playoff picture",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T04:10:00Z",
+      "query": "blake lively",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T04:40:00Z",
       "related_news_urls": [
-        "https://bleacherreport.com/articles/25541925-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-13-snf",
-        "https://www.si.com/nfl/2026-nfl-playoff-picture-week-13-whos-in-whos-out",
-        "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/team-forecast-projections/"
+        "https://www.homesandgardens.com/celebrity-homes/blake-lively-ryan-reynolds-anti-minimalist-pendants",
+        "https://shopping.yahoo.com/home-garden/home-decor/articles/blake-lively-ryan-reynolds-anti-210000600.html",
+        "https://www.hollywoodreporter.com/business/business-news/ryan-reynolds-signs-kelly-bush-novak-idpr-blake-lively-1236763140/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl-DzmdCSsE_nZr7Rs9i1klVSnUX4gZUBiz5vaAxG-2LvpLlVlZT-Ba7rNi5c",
-      "image_credit": "Bleacher Report",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRev1cicgIF5IAizIf39PV1ZckgRugCvGQ4RAINzWX7RtfSlz392SJp697xlik",
+      "image_credit": "Homes and Gardens",
       "news": [
         {
-          "url": "https://bleacherreport.com/articles/25541925-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-13-snf",
-          "title": "NFL Playoff Bracket Picture 2026-27 and AFC, NFC Standings After Week 13 SNF",
-          "publisher": "Bleacher Report",
+          "url": "https://www.homesandgardens.com/celebrity-homes/blake-lively-ryan-reynolds-anti-minimalist-pendants",
+          "title": "Blake Lively and Ryan Reynolds’ Anti-Minimalist Pendants Are a Lesson in Using Sculptural Glass to Warm a Dining Space",
+          "publisher": "Homes and Gardens",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl-DzmdCSsE_nZr7Rs9i1klVSnUX4gZUBiz5vaAxG-2LvpLlVlZT-Ba7rNi5c"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRev1cicgIF5IAizIf39PV1ZckgRugCvGQ4RAINzWX7RtfSlz392SJp697xlik"
         },
         {
-          "url": "https://www.si.com/nfl/2026-nfl-playoff-picture-week-13-whos-in-whos-out",
-          "title": "2026 NFL Playoff Picture, Week 13: Steelers Take Over First Place in AFC North",
-          "publisher": "Sports Illustrated",
+          "url": "https://shopping.yahoo.com/home-garden/home-decor/articles/blake-lively-ryan-reynolds-anti-210000600.html",
+          "title": "Blake Lively and Ryan Reynolds’ Anti-Minimalist Pendants Are a Lesson in Warming a Traditional Room",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_ZdlkHJZ_8pNozGp8aFsvMa465zrm47YgG69hReb6YJL8vdN9K3U-bkMYDY0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROqi0kUy6RzYn38vvPMJj6LpwXRYS-H0ct0UaWqvhQIqELIEnTy3k65Y6YVeU"
         },
         {
-          "url": "https://www.nytimes.com/athletic/interactive/nfl-playoff-picture-simulator-2026/team-forecast-projections/",
-          "title": "2026 NFL playoff forecast for every team: Latest odds and updates - The Athletic",
-          "publisher": "The New York Times",
+          "url": "https://www.hollywoodreporter.com/business/business-news/ryan-reynolds-signs-kelly-bush-novak-idpr-blake-lively-1236763140/",
+          "title": "Ryan Reynolds Signs With Power Publicist Kelly Bush Novak, Joining Blake Lively",
+          "publisher": "The Hollywood Reporter",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw_afZHJOvouPIc5n00izMpUHbTb-6pW_ofRxlHjAPR8BA0l8Ejd-O0vIgNuE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgTKxdgqKamnt3VNil_sSTiWGVS8kgRDxD8o4qHJKctbbTVUsGZpRr_ar1-YQ"
+        }
+      ]
+    },
+    {
+      "query": "nfl standings cowboys",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-08T04:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
+        "https://www.nfl.com/videos/every-touchdown-of-week-13-2026-nfl-season",
+        "https://sports.yahoo.com/fantasy/article/week-13-fantasy-football-takeaways-carnell-tate-goes-off-shedeur-sanders-weathers-storm-and-kedon-slovis-rises-in-arizona-032453087.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmwfQrZjZ_rWhYPr4zAvUkB3SciwrZEfbF07Ysv2e52ESA5cghBUXQRcENpAk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
+          "title": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars?",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmwfQrZjZ_rWhYPr4zAvUkB3SciwrZEfbF07Ysv2e52ESA5cghBUXQRcENpAk"
+        },
+        {
+          "url": "https://www.nfl.com/videos/every-touchdown-of-week-13-2026-nfl-season",
+          "title": "Every Touchdown of Week 13 | 2026 NFL Season",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZkcOS1jNLKQC6BDGN7GQkbwWDW5Kab3Hz0Zr_vqQIDWB6zV4r4ZJ7o6DOfDA"
+        },
+        {
+          "url": "https://sports.yahoo.com/fantasy/article/week-13-fantasy-football-takeaways-carnell-tate-goes-off-shedeur-sanders-weathers-storm-and-kedon-slovis-rises-in-arizona-032453087.html",
+          "title": "Week 13 Fantasy Football Takeaways: Carnell Tate goes off, Shedeur Sanders weathers storm and Kedon Slovis rises in Arizona",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdnUisFpCgz-lH3M5Z93NG61TI7RmtNZ-yhSRhWvMFIHrjCdi0RfN0S9580_0"
+        }
+      ]
+    },
+    {
+      "query": "wow forever hotfixes",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T04:30:00Z",
+      "related_news_urls": [
+        "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026",
+        "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
+        "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo",
+      "image_credit": "Blizzard News",
+      "news": [
+        {
+          "url": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026",
+          "title": "WoW: Forever Hotfixes - December 7, 2026 — World of Warcraft",
+          "publisher": "Blizzard News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTI9oVvNDhwKc5XM4lTV5pK7afwkXqxo_46I79vM2Z9FA5mUPJ8Ii0rwhEDLo"
+        },
+        {
+          "url": "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/",
+          "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
+          "publisher": "Polygon.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1NWbIYvmr0xHJtpa0Kp9WQFBT0NFUnqYx1W4i5sE40riopg4qwm5JNE6GF00"
+        },
+        {
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/",
+          "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
+          "publisher": "PC Gamer",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
+        }
+      ]
+    },
+    {
+      "query": "larry david",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T04:20:00Z",
+      "related_news_urls": [
+        "https://ew.com/larry-david-daughter-expects-horrid-reaction-from-dad-over-playboy-interview-12352786",
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/larry-david-daughter-cazzie-predicts-223355916.html",
+        "https://www.thedailybeast.com/obsessed/larry-davids-daughter-predicts-dads-reaction-to-her-posing-for-playboy"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZtkFjyrUVys2pAejTOHpoi_kJ-eXt4XGJBs7CgyD_LNZ5eI0O6f64LH9hANM",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/larry-david-daughter-expects-horrid-reaction-from-dad-over-playboy-interview-12352786",
+          "title": "Larry David’s daughter expects dad won’t be thrilled that she posed for Playboy",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZtkFjyrUVys2pAejTOHpoi_kJ-eXt4XGJBs7CgyD_LNZ5eI0O6f64LH9hANM"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/larry-david-daughter-cazzie-predicts-223355916.html",
+          "title": "Larry David’s Daughter Cazzie Predicts Her Dad’s 1 Word Reaction to NSFW Playboy Photo Shoot",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKEGo36G3cihHNc-azPX_UPz1GWP43_guAOm-bNctxYhtj0aUFxYUX48UIjnI"
+        },
+        {
+          "url": "https://www.thedailybeast.com/obsessed/larry-davids-daughter-predicts-dads-reaction-to-her-posing-for-playboy",
+          "title": "Larry David’s Daughter Predicts Dad’s Reaction to Her Posing for Playboy",
+          "publisher": "The Daily Beast",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIG16vcs8Zu5TIQaiEsO-SZTjHPz14JPyNe_rh8eFl7aWNYI5l4Q5DiVmRWM0"
+        }
+      ]
+    },
+    {
+      "query": "dermot mulroney",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T04:20:00Z",
+      "related_news_urls": [
+        "https://www.yahoo.com/entertainment/tv/articles/dermot-mulroney-says-hunting-wives-161525555.html",
+        "https://www.newsbreak.com/just-jared-291401107/5054348189860-is-dermot-mulroney-returning-for-the-hunting-wives-season-3-actor-addresses-his-casting-status",
+        "https://www.usmagazine.com/entertainment/news/hunting-wives-dermot-mulroney-addresses-season-3-exit-concerns/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3FGiBNBoT6GMgloE2eEBVI07pSb8vDIUB2OdG-WJ9FpfBPvd3t_Rw_uHyLIs",
+      "image_credit": "Yahoo",
+      "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/tv/articles/dermot-mulroney-says-hunting-wives-161525555.html",
+          "title": "Dermot Mulroney Says ‘The Hunting Wives’ Viewers Are ‘Missing the Point’ If They Don’t Pick Up on Its Political Message",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3FGiBNBoT6GMgloE2eEBVI07pSb8vDIUB2OdG-WJ9FpfBPvd3t_Rw_uHyLIs"
+        },
+        {
+          "url": "https://www.newsbreak.com/just-jared-291401107/5054348189860-is-dermot-mulroney-returning-for-the-hunting-wives-season-3-actor-addresses-his-casting-status",
+          "title": "Is Dermot Mulroney Returning for ‘The Hunting Wives’ Season 3? Actor Addresses His Casting Status",
+          "publisher": "NewsBreak: Local News & Alerts",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSALIvIHFhykyPrls-FR_5N537Bt_GcTTDwLwfZwb0mBvA-RS5uvHeJuSh719A"
+        },
+        {
+          "url": "https://www.usmagazine.com/entertainment/news/hunting-wives-dermot-mulroney-addresses-season-3-exit-concerns/",
+          "title": "Dermot Mulroney Addresses Concern He Isn’t Returning for ‘Hunting Wives’ Season 3 After Deaths",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRL7Y4ErZfDFlSim9-ZfV-oPK-A_dyVbSVtPmIti4dkCYs0t9i1ov1s8fBrRPI"
+        }
+      ]
+    },
+    {
+      "query": "nissan skyline",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T04:20:00Z",
+      "related_news_urls": [
+        "https://www.caranddriver.com/news/a74629663/nissan-skyline-sedan-prototype-teased/",
+        "https://www.motortrend.com/news/nissan-skyline-prototype-at-nismo-fest-infiniti-q50",
+        "https://www.motor1.com/news/818013/nissan-skyline-rocket-league-confirmed/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5drk-NCkeUBwpjUFTcXj4o-sALt2cDuAQJfAIqwRJlH0rPb869rmeWj3GR_E",
+      "image_credit": "Car and Driver",
+      "news": [
+        {
+          "url": "https://www.caranddriver.com/news/a74629663/nissan-skyline-sedan-prototype-teased/",
+          "title": "Camo’d Next-Gen Nissan Skyline Prototype Teased at NISMO Fest Ahead of December 14 Reveal",
+          "publisher": "Car and Driver",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5drk-NCkeUBwpjUFTcXj4o-sALt2cDuAQJfAIqwRJlH0rPb869rmeWj3GR_E"
+        },
+        {
+          "url": "https://www.motortrend.com/news/nissan-skyline-prototype-at-nismo-fest-infiniti-q50",
+          "title": "New Nissan Skyline Teased at NISMO Festival, Previewing Infiniti’s Q50 Revival",
+          "publisher": "MotorTrend",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK2wTRUffbjtAaH_7kjQB25meH-Vw3FIs2ivnm-inPBZW7IXMYndlsvAQgRF4"
+        },
+        {
+          "url": "https://www.motor1.com/news/818013/nissan-skyline-rocket-league-confirmed/",
+          "title": "New Nissan Skyline Coming To Rocket League, Of All Places",
+          "publisher": "Motor1.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTc5MsrOv73d-SzIXmefoMcl2VDy-QDs4kcPQARric2JJxRhSCjIt1G9IxLG8"
         }
       ]
     },
     {
       "query": "nfr round 5 results",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T04:10:00Z",
       "related_news_urls": [
         "https://teamropingjournal.com/nfr-team-roping/",
@@ -81,19 +256,26 @@
       "approx_searches": "200+",
       "published_at": "2026-12-08T04:10:00Z",
       "related_news_urls": [
+        "https://ktla.com/news/nationworld/31-foreign-nationals-charged-in-730-million-healthcare-scam-feds-say/",
         "https://apnews.com/article/vance-fraud-aca-obamacare-venezuela-horses-de18c736000bb3b1baf8ed9c96ee4ba0",
-        "https://www.kmbc.com/article/kansas-city-730-million-health-insurance-fraud-indictment/74634103",
-        "https://www.c-span.org/program/news-conference/vice-president-vance-announces-new-fraud-elimination-actions/688674"
+        "https://www.kmbc.com/article/kansas-city-730-million-health-insurance-fraud-indictment/74634103"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3SERCHqgsLvWS1WT5VfVjc-ol1iXkF7kFBQnjrnvrChD2MU4yIa-sDur5JnA",
-      "image_credit": "AP News",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViC3Qb1ESwkYsgksxnTYudfIVrt-wh86gKGVz22f6BD3_v-qVEmlbJwoVbeU",
+      "image_credit": "KTLA",
       "news": [
+        {
+          "url": "https://ktla.com/news/nationworld/31-foreign-nationals-charged-in-730-million-healthcare-scam-feds-say/",
+          "title": "31 foreign nationals charged in $730 million healthcare scam, feds say",
+          "publisher": "KTLA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViC3Qb1ESwkYsgksxnTYudfIVrt-wh86gKGVz22f6BD3_v-qVEmlbJwoVbeU"
+        },
         {
           "url": "https://apnews.com/article/vance-fraud-aca-obamacare-venezuela-horses-de18c736000bb3b1baf8ed9c96ee4ba0",
           "title": "Obamacare fraud scheme helped some foreign nationals buy Ferraris and racehorses, Vance says",
           "publisher": "AP News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3SERCHqgsLvWS1WT5VfVjc-ol1iXkF7kFBQnjrnvrChD2MU4yIa-sDur5JnA"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJOtE9MJ_H0ZxwShYlM4lsSBH2lQL8iwhmcmaEppWQuOI-U62OQwyWAZAcoy0"
         },
         {
           "url": "https://www.kmbc.com/article/kansas-city-730-million-health-insurance-fraud-indictment/74634103",
@@ -101,250 +283,76 @@
           "publisher": "KMBC",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaFU8MKuUUTQy1tAro5YRT3f0uo1rU3FT4fch_EnjgBcaYYl0IbheZ9XBejkk"
-        },
-        {
-          "url": "https://www.c-span.org/program/news-conference/vice-president-vance-announces-new-fraud-elimination-actions/688674",
-          "title": "Vice President Vance Announces New Fraud Elimination Actions",
-          "publisher": "C-SPAN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsaBWVotyfQsY_Tf5mWzxvtDOs8NF8CfJdMgdHwjEZk1tr2E_lUYyvM37JoZ4"
         }
       ]
     },
     {
-      "query": "nfc west",
+      "query": "nfl week 14",
       "approx_searches": "200+",
       "published_at": "2026-12-08T04:10:00Z",
       "related_news_urls": [
-        "https://www.bbc.com/sport/american-football/articles/c6kgd9ey7j0xo",
-        "https://fantasyindex.com/2026/12/06/fantasy-news/a-day-of-football",
-        "https://www.usatoday.com/story/sports/nfl/2026/12/06/nfl-playoff-picture-week-13-nfc-afc-seeds-clinching-scenarios-49ers-cowboys-seahawks/93114593007/"
+        "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks",
+        "https://www.nfl.com/news/nfl-power-rankings-week-13-2026-nfl-season",
+        "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-13-2026"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9DuorO9IzB40wVKojxvBwoO_TlBkMadfCbSw6eNnEx8J3B-ErjFHatt7lL6I",
-      "image_credit": "BBC",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJAvf8mv3RtLgnQfHs1y4rvKc-wqj1S_d8d6spaLN5U2vvbQ8aVjZA5jCjiQI",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.bbc.com/sport/american-football/articles/c6kgd9ey7j0xo",
-          "title": "NFL results: New England Patriots sweep Buffalo Bills as San Francisco 49ers win again",
-          "publisher": "BBC",
+          "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks",
+          "title": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9DuorO9IzB40wVKojxvBwoO_TlBkMadfCbSw6eNnEx8J3B-ErjFHatt7lL6I"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJAvf8mv3RtLgnQfHs1y4rvKc-wqj1S_d8d6spaLN5U2vvbQ8aVjZA5jCjiQI"
         },
         {
-          "url": "https://fantasyindex.com/2026/12/06/fantasy-news/a-day-of-football",
-          "title": "A Day of Football - AFC Playoff Picture Tightens, NFC Sees 49ers, Bears Keep Winning",
-          "publisher": "Fantasy Football Index",
+          "url": "https://www.nfl.com/news/nfl-power-rankings-week-13-2026-nfl-season",
+          "title": "NFL Power Rankings, Week 13: Steelers rise after dumping Aaron Rodgers; Broncos, Cowboys plummet",
+          "publisher": "NFL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqVdNZfsu1N-X9yDTntOdUimezyGbsW6_asdOVhUbyLXKao48TISXksh94ONM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW45Q8ziftKkUVHxBg-PWADQvHxpVWQuJfXGNGC0X62Rk2Cybozk-bj-8UlFU"
         },
         {
-          "url": "https://www.usatoday.com/story/sports/nfl/2026/12/06/nfl-playoff-picture-week-13-nfc-afc-seeds-clinching-scenarios-49ers-cowboys-seahawks/93114593007/",
-          "title": "NFL playoff picture Week 13: Steelers retake AFC North lead, deal Texans major blow",
-          "publisher": "USA Today",
+          "url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-13-2026",
+          "title": "Monday Morning NFL Top 10 Rankings: Bears Break Into Top 2; AFC North Pair Moves In",
+          "publisher": "FOX Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEa2oVV2z9Q-wetLlllrH7bmIDrJ2frPXVzNZ9PnFDgtMSle7XqGsQ3cquKdk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu2dsUNVxStsJj-BwsRCq_qHT7D6mozOfmUuvMoYWZkfzGllOt-uHDKYzKeh4"
         }
       ]
     },
     {
       "query": "oklahoma basketball",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T04:10:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/oklahoma/article/roger-denny-oklahoma-basketball-porter-moser-slow-start-294027795/",
-        "https://tulsaworld.com/sports/college/ou/article_72c22de9-1beb-47c5-b453-86555b5cfea1.html",
-        "https://bvmsports.com/2026/12/06/oklahoma-ad-roger-denny-bowl-presser-citrus-bowl-nil-contracts-schedules-porter-moser-more/"
+        "https://www.espn.com/video/clip/_/id/50719499/game-highlights",
+        "https://247sports.com/college/oklahoma/article/oklahoma-basketball-alabama-state-win-takeaways-kai-rogers-294093531/",
+        "https://www.sportsgambler.com/betting-tips/basketball/alabama-state-hornets-vs-oklahoma-sooners-prediction-odds-2026-12-07/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM6DKQcfZJ_lGETxrqCnvkJSWxsfmXeUVr1p_BOwmwYGvk4MnNbpSN8bGVt-0",
-      "image_credit": "247Sports",
-      "news": [
-        {
-          "url": "https://247sports.com/college/oklahoma/article/roger-denny-oklahoma-basketball-porter-moser-slow-start-294027795/",
-          "title": "Roger Denny addresses Oklahoma basketball’s slow start under Porter Moser",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM6DKQcfZJ_lGETxrqCnvkJSWxsfmXeUVr1p_BOwmwYGvk4MnNbpSN8bGVt-0"
-        },
-        {
-          "url": "https://tulsaworld.com/sports/college/ou/article_72c22de9-1beb-47c5-b453-86555b5cfea1.html",
-          "title": "Roger Denny says there's 'no hiding' from OU men's basketball's rough start to 2026-27 season",
-          "publisher": "Tulsa World",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtjC96ucYr4AFS0Hj4w2Lg_bV1SjZxmsEQT1q8JqhV7z9QcUT9oMM95FRpXZU"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/06/oklahoma-ad-roger-denny-bowl-presser-citrus-bowl-nil-contracts-schedules-porter-moser-more/",
-          "title": "Oklahoma AD Roger Denny Bowl Presser: Citrus Bowl, NIL Contracts, Schedules, Porter Moser & More",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSudS50427Mh1PEshc0ztH4GeRKMLoKccOEHMwl2P7Wt1J_wMhRkz_9puTMe9o"
-        }
-      ]
-    },
-    {
-      "query": "george pickens",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T04:00:00Z",
-      "related_news_urls": [
-        "https://dallassportsjournal.com/bryan-broaddus-cowboys-penalty-warning-brad-rogers-seahawks/",
-        "https://twaslnews1.twaslnews.com/9081753/",
-        "https://thelandryhat.com/cowboys-cant-afford-to-keep-playing-the-waiting-game-with-george-pickens"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTn5GpOsXy1qFiyK1lmDe1X1JL1oQnKkmZ882cX4_IfDc8Aq_k-gVHNMfspWk",
-      "image_credit": "Dallas Hoops Journal",
-      "news": [
-        {
-          "url": "https://dallassportsjournal.com/bryan-broaddus-cowboys-penalty-warning-brad-rogers-seahawks/",
-          "title": "Rogers Crew OPI Trend Flagged for Cowboys’ Lamb, Pickens",
-          "publisher": "Dallas Hoops Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTn5GpOsXy1qFiyK1lmDe1X1JL1oQnKkmZ882cX4_IfDc8Aq_k-gVHNMfspWk"
-        },
-        {
-          "url": "https://twaslnews1.twaslnews.com/9081753/",
-          "title": "Dak Prescott Reacts Angrily After NFL Officials Miss Apparent Penalty on George Pickens During Seahawks Clash",
-          "publisher": "شبكة تواصل الإخبارية",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQylj-kTgXnBSQ7zcoTU9xar2fdt1zaSJiDfoVg8V-alsXWgDKGB1i6zmidL2E"
-        },
-        {
-          "url": "https://thelandryhat.com/cowboys-cant-afford-to-keep-playing-the-waiting-game-with-george-pickens",
-          "title": "Cowboys can't afford to keep playing the waiting game with George Pickens",
-          "publisher": "The Landry Hat",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaBlVpdRUO65bN_ZmayPdA913aQOu4en5PJKP2Nc9d1ArVw0XCBuH9uhVnB0g"
-        }
-      ]
-    },
-    {
-      "query": "trezher jennings",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T04:00:00Z",
-      "related_news_urls": [
-        "https://abc7ny.com/post/lower-east-side-nail-salon-owner-says-attack-followed-anti-chinese-slurs/20128737/",
-        "https://nypost.com/2026/12/07/us-news/nyc-salon-owner-violently-attacked-by-woman-yelling-anti-asian-slurs-ranting-about-rally-for-slain-chef-jacky-liang/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThs6RhlCWWArD3hdthOwORj2-yM47ZyAaMg3Ozy27jXFfY_y-ZtdITiA57fQU",
-      "image_credit": "ABC7 New York",
-      "news": [
-        {
-          "url": "https://abc7ny.com/post/lower-east-side-nail-salon-owner-says-attack-followed-anti-chinese-slurs/20128737/",
-          "title": "Lower East Side salon owner: Attack followed anti-Asian rant",
-          "publisher": "ABC7 New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThs6RhlCWWArD3hdthOwORj2-yM47ZyAaMg3Ozy27jXFfY_y-ZtdITiA57fQU"
-        },
-        {
-          "url": "https://nypost.com/2026/12/07/us-news/nyc-salon-owner-violently-attacked-by-woman-yelling-anti-asian-slurs-ranting-about-rally-for-slain-chef-jacky-liang/",
-          "title": "NYC salon owner violently attacked by bigot yelling anti-Asian slurs, ranting about rally for slain chef Jacky Liang",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": null
-        }
-      ]
-    },
-    {
-      "query": "jennifer garner",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T03:50:00Z",
-      "related_news_urls": [
-        "https://ew.com/jennifer-garner-paparazzi-alias-fame-connect-with-people-12281034",
-        "https://demokratis.co.id/en/garner-paparazzi-impact-alias-fame",
-        "https://cwibc.co.id/en/garner-paparazzi-impact-alias"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR147b9topyYJGXrc6ijxrB05zV2YSJur6LNzuXKwGcYzEAV8pcJRj38LMQyr4",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/jennifer-garner-paparazzi-alias-fame-connect-with-people-12281034",
-          "title": "Jennifer Garner opens up about paparazzi frenzy and the challenges of sudden fame that came with ‘Alias’",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR147b9topyYJGXrc6ijxrB05zV2YSJur6LNzuXKwGcYzEAV8pcJRj38LMQyr4"
-        },
-        {
-          "url": "https://demokratis.co.id/en/garner-paparazzi-impact-alias-fame",
-          "title": "Jennifer Garner Describes Paparazzi Impact After Alias Fame",
-          "publisher": "Demokratis.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD-XR7ok5xRTQDcWJVAJZE-zO8hfte84GZHymXlZJnNyz8IJEnTrWLc2vfNsc"
-        },
-        {
-          "url": "https://cwibc.co.id/en/garner-paparazzi-impact-alias",
-          "title": "Jennifer Garner Details Paparazzi Impact After Alias Breakthrough",
-          "publisher": "cwibc.co.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRD-XR7ok5xRTQDcWJVAJZE-zO8hfte84GZHymXlZJnNyz8IJEnTrWLc2vfNsc"
-        }
-      ]
-    },
-    {
-      "query": "drew lock injury",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T03:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
-        "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4",
-        "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-jalen-milroe-qb-situation-behind-sam-darnold"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDzRZyG3UpJmoTEneyjcNanlT14UpgpGd5bWyvolqyKJRjoJtkJL5pNu5R9NI",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVW83Luo_4y19Eaf1lU-qTRGP84zfUIm5Tfn52pdWwev0tClQtzHXnCBpkI4",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
-          "title": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026",
+          "url": "https://www.espn.com/video/clip/_/id/50719499/game-highlights",
+          "title": "Alabama State Hornets vs. Oklahoma Sooners: Game Highlights",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDzRZyG3UpJmoTEneyjcNanlT14UpgpGd5bWyvolqyKJRjoJtkJL5pNu5R9NI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVW83Luo_4y19Eaf1lU-qTRGP84zfUIm5Tfn52pdWwev0tClQtzHXnCBpkI4"
         },
         {
-          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4",
-          "title": "NFL news roundup: Seahawks QB Drew Lock to have season-ending elbow surgery",
-          "publisher": "NFL.com",
+          "url": "https://247sports.com/college/oklahoma/article/oklahoma-basketball-alabama-state-win-takeaways-kai-rogers-294093531/",
+          "title": "Oklahoma takeaways as Kai Rogers’ career night helps Sooners roll past Alabama State",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXPjcIo1NvWDHe6mqO45zZQLl4ezBPC1eY0pE4VlfRvr_nqVo3_SpB0DWj2xI"
         },
         {
-          "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-jalen-milroe-qb-situation-behind-sam-darnold",
-          "title": "Who’s the backup? Seahawks coach details QB situation behind Sam Darnold",
-          "publisher": "Seattle Sports",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/alabama-state-hornets-vs-oklahoma-sooners-prediction-odds-2026-12-07/",
+          "title": "Alabama State vs Oklahoma Prediction, Picks & Odds | 07 Dec 2026",
+          "publisher": "Sportsgambler",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6RiAAHR-VNW2jGWN0xZgK0nsUdsPe3HqXxMeAEY9S_2ngC1pjWU6AHyr_JwE"
-        }
-      ]
-    },
-    {
-      "query": "oregon zoo fire",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T03:50:00Z",
-      "related_news_urls": [
-        "https://www.kptv.com/2026/12/08/fire-sparks-oregon-zoo-during-zoolights-no-injuries-reported/",
-        "https://katu.com/news/local/electrical-fire-at-oregon-zoo-entrance-plaza-quickly-contained-guests-and-animals-safe-portland-fire-and-rescue",
-        "https://www.oregonlive.com/portland/2026/12/electrical-fire-briefly-disrupts-oregon-zoo-lights-display.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU9M4MYkko6H4bDKO6hJrP7fVZXWu_jIeitAb-W60gZGscx47JBJv9_JHXkjo",
-      "image_credit": "KPTV",
-      "news": [
-        {
-          "url": "https://www.kptv.com/2026/12/08/fire-sparks-oregon-zoo-during-zoolights-no-injuries-reported/",
-          "title": "Fire sparks at Oregon Zoo during ZooLights; no injuries reported",
-          "publisher": "KPTV",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU9M4MYkko6H4bDKO6hJrP7fVZXWu_jIeitAb-W60gZGscx47JBJv9_JHXkjo"
-        },
-        {
-          "url": "https://katu.com/news/local/electrical-fire-at-oregon-zoo-entrance-plaza-quickly-contained-guests-and-animals-safe-portland-fire-and-rescue",
-          "title": "Electrical fire at Oregon Zoo entrance plaza quickly contained; guests and animals safe",
-          "publisher": "KATU",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDtJWvXgHJ2IBiSsJLCHkonmP6r3mtInOLfSw5S0E61n8PEefBeculeZBkOEY"
-        },
-        {
-          "url": "https://www.oregonlive.com/portland/2026/12/electrical-fire-briefly-disrupts-oregon-zoo-lights-display.html",
-          "title": "Electrical fire briefly disrupts Oregon Zoo lights display",
-          "publisher": "OregonLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu1GM4lsW6dB4O4fpvuaxgbmGcgwStAeN4SpF-B13GPArjxz853D0YGwN9V7o"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
         }
       ]
     }
