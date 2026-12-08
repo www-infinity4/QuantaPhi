@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-08T02:05:46.231037Z",
+  "checked_at": "2026-12-08T02:34:11.298415Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -16,10 +16,10 @@
       "source_url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
       "poster": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
       "google_trending": true,
-      "trend_query": "avengers doomsday release date",
-      "trend_checked_at": "2026-12-08T02:01:10.911484Z",
-      "trend_published_at": "2026-12-08T01:40:00Z",
-      "approx_searches": "500+"
+      "trend_query": "avengers doomsday",
+      "trend_checked_at": "2026-12-08T02:32:13.778337Z",
+      "trend_published_at": "2026-12-08T02:00:00Z",
+      "approx_searches": "10000+"
     },
     {
       "id": "WH-fYFfrt7A",
