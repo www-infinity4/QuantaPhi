@@ -3,21 +3,133 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T00:44:11.639751Z",
+  "checked_at": "2026-12-08T01:01:42.644406Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "tyrese haliburton",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T00:40:00Z",
+      "related_news_urls": [
+        "https://www.forbes.com/sites/tonyeast/2026/12/07/tyrese-haliburton-ramp-up-will-come-as-pacers-play-busy-odd-schedule/",
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/stephen-curry-oblique-available-monday-vs-pels",
+        "https://www.espn.com/nba/recap/_/gameId/401910068"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjCRzyEYSwJ8KyHm9XTtcW3VGDXVXCgcsD1LQuwcIrJ6tHaVtECUJq_LLsOZM",
+      "image_credit": "Forbes",
+      "news": [
+        {
+          "url": "https://www.forbes.com/sites/tonyeast/2026/12/07/tyrese-haliburton-ramp-up-will-come-as-pacers-play-busy-odd-schedule/",
+          "title": "Tyrese Haliburton Ramp Up Will Come As Pacers Play Busy, Odd Schedule",
+          "publisher": "Forbes",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjCRzyEYSwJ8KyHm9XTtcW3VGDXVXCgcsD1LQuwcIrJ6tHaVtECUJq_LLsOZM"
+        },
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/stephen-curry-oblique-available-monday-vs-pels",
+          "title": "Stephen Curry (oblique) available Monday vs. Pels",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ6tBPdWWvDkR9_jn1ME3IxdeXjCtTH13fIXUQj1mEVhoXe1pfrVYqzpO6yeQ"
+        },
+        {
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910068",
+          "title": "Pacers 124-107 Cavaliers (Dec 1, 2026) Game Recap",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0UIJhjMfdKuZggIdCZxbk0wBXkrDePPXXOstp4YaNrUKVBQ1n2foEekF8-4k"
+        }
+      ]
+    },
+    {
+      "query": "pro bowl voting",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T00:40:00Z",
+      "related_news_urls": [
+        "https://www.steelers.com/news/2027-pro-bowl-voting-is-open",
+        "https://www.nfl.com/videos/voting-is-now-open-for-the-2026-pro-bowl-the-nfl-report",
+        "https://www.49ers.com/news/2027-pro-bowl-voting-is-open-vote-for-your-favorite-49ers"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR02bX2McS_uYRIgAr11PqHMgkadWs5dMvszf7yoQQTMp1c8t92Jl9idQ3v77s",
+      "image_credit": "Steelers.com",
+      "news": [
+        {
+          "url": "https://www.steelers.com/news/2027-pro-bowl-voting-is-open",
+          "title": "2027 Pro Bowl voting is open",
+          "publisher": "Steelers.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR02bX2McS_uYRIgAr11PqHMgkadWs5dMvszf7yoQQTMp1c8t92Jl9idQ3v77s"
+        },
+        {
+          "url": "https://www.nfl.com/videos/voting-is-now-open-for-the-2026-pro-bowl-the-nfl-report",
+          "title": "Voting is now open for the 2026 Pro Bowl | 'The NFL Report'",
+          "publisher": "NFL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmIdG-nkSChwOUWuQ2E5ta6Y7bFNiJInFdiMr7lt74Cfytiefxa6YOfqKj_v0"
+        },
+        {
+          "url": "https://www.49ers.com/news/2027-pro-bowl-voting-is-open-vote-for-your-favorite-49ers",
+          "title": "2027 Pro Bowl Voting Is Open: Vote for Your Favorite 49ers",
+          "publisher": "San Francisco 49ers",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUZX23AhAIm-PYt-Od-FuG0kOr-KzDQKq85IErUUDR2SjswnHzXP4vrt6UFZ4"
+        }
+      ]
+    },
+    {
+      "query": "new york mets",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T00:40:00Z",
+      "related_news_urls": [
+        "https://www.amazinavenue.com/new-york-mets-news/103535/mets-morning-news-mlb-lockout-hall-fame-bochy-baker-alderson-new-york",
+        "https://www.mlb.com/news/sandy-alderson-baseball-hall-of-fame-case",
+        "https://blogs.fangraphs.com/2027-contemporary-baseball-era-committee-candidate-sandy-alderson/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0PLeKkfEP1isCiqiJmqFkRV8Qj58TYkeO0g3IeTkNAhntNkugv9gFJ9hug30",
+      "image_credit": "Amazin' Avenue",
+      "news": [
+        {
+          "url": "https://www.amazinavenue.com/new-york-mets-news/103535/mets-morning-news-mlb-lockout-hall-fame-bochy-baker-alderson-new-york",
+          "title": "Mets Morning News: League Locked, Hall Open",
+          "publisher": "Amazin' Avenue",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0PLeKkfEP1isCiqiJmqFkRV8Qj58TYkeO0g3IeTkNAhntNkugv9gFJ9hug30"
+        },
+        {
+          "url": "https://www.mlb.com/news/sandy-alderson-baseball-hall-of-fame-case",
+          "title": "Groundbreaking exec Alderson a worthy Hall of Fame candidate",
+          "publisher": "MLB.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0rvYBghpDb5PtrgUf4Lbhnravx-AO6aZ89HQZQSjAxD9eMDy1OiNR4w3eU4w"
+        },
+        {
+          "url": "https://blogs.fangraphs.com/2027-contemporary-baseball-era-committee-candidate-sandy-alderson/",
+          "title": "2027 Contemporary Baseball Era Committee Candidate: Sandy Alderson",
+          "publisher": "FanGraphs",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxQ2QZyegfwHcZywI02D9GY4SP9WdlNDRKJOjKXXUVxDB6cFo3wi8svt-Wf_w"
+        }
+      ]
+    },
     {
       "query": "gio lopez",
       "approx_searches": "10000+",
       "published_at": "2026-12-08T00:30:00Z",
       "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50717795/heisman-finalists-jeremiah-smith-dampier-lopez-mensah",
         "https://www.nytimes.com/athletic/7845968/2026/12/07/heisman-finalists-jeremiah-smith-ohio-state-devon-dampier-darian-mensah-gio-lopez/",
-        "https://www.heisman.com/articles/dampier-lopez-mensah-smith-named-2026-heisman-finalists/",
-        "https://247sports.com/college/ohio-state/article/ohio-state-football-jeremiah-smith-named-a-2026-heisman-trophy-finalist-294079965/"
+        "https://www.heisman.com/articles/dampier-lopez-mensah-smith-named-2026-heisman-finalists/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWZ4BmuWABoUOIxzjLzEnktYya5EZhYsG3Lha_c_096h6LhLuHG-6OCzKfC5s",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPwtFiCzk0rr_djNMOwIImaCg1l-AsHfeSkPkbB_UY4bGF-PJf3CPnYTfU3Gs",
+      "image_credit": "ESPN",
       "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50717795/heisman-finalists-jeremiah-smith-dampier-lopez-mensah",
+          "title": "Jeremiah Smith joined by QBs Dampier, Lopez and Mensah as Heisman finalists",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPwtFiCzk0rr_djNMOwIImaCg1l-AsHfeSkPkbB_UY4bGF-PJf3CPnYTfU3Gs"
+        },
         {
           "url": "https://www.nytimes.com/athletic/7845968/2026/12/07/heisman-finalists-jeremiah-smith-ohio-state-devon-dampier-darian-mensah-gio-lopez/",
           "title": "Ohio State WR Jeremiah Smith, trio of quarterbacks revealed as Heisman Trophy finalists",
@@ -31,19 +143,47 @@
           "publisher": "Heisman",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdEEiSTkln4WYPEe9OuDM-Z-Q89GHSdZvpObDTcVJYfBn8yLIqbjBScKqWd6E"
+        }
+      ]
+    },
+    {
+      "query": "caleb williams liam coen postgame response",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T00:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-trolls-liam-coen-after-the-bears-win-over-the-jaguars",
+        "https://www.foxnews.com/outkick-sports/bears-quarterback-caleb-williams-masterfully-trolls-liam-coen-after-bears-beat-coach-jacksonville-jaguars",
+        "https://chicago.suntimes.com/bears/2026/12/07/bears-qb-caleb-williams-replies-to-jaguars-coach-liam-coens-complaint-after-beating-his-team-27-9"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQJfHwsOk3oi6Vhp-7iGfLMzSbDLaFl-mhTAdSmq0ocI8x6BJOHJxwe8SrKSA",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-trolls-liam-coen-after-the-bears-win-over-the-jaguars",
+          "title": "Caleb Williams trolls Liam Coen after the Bears’ win over the Jaguars",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQJfHwsOk3oi6Vhp-7iGfLMzSbDLaFl-mhTAdSmq0ocI8x6BJOHJxwe8SrKSA"
         },
         {
-          "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-jeremiah-smith-named-a-2026-heisman-trophy-finalist-294079965/",
-          "title": "Ohio State's Jeremiah Smith named a 2026 Heisman Trophy finalist",
-          "publisher": "247Sports",
+          "url": "https://www.foxnews.com/outkick-sports/bears-quarterback-caleb-williams-masterfully-trolls-liam-coen-after-bears-beat-coach-jacksonville-jaguars",
+          "title": "Bears quarterback Caleb Williams masterfully trolls Liam Coen after Bears beat coach's Jacksonville Jaguars",
+          "publisher": "Fox News",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-zsUbbuk5xlTcULzb5ZUVwxaPvTSHggDVFPm8JYk_SWIPOnJFMLTNK_ufFd8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTczLMPlQwdYZBzrF-xuUqQJtITmWoW0Q1heNTmkXkF2Y8zjqRy7xaK4C0rL8A"
+        },
+        {
+          "url": "https://chicago.suntimes.com/bears/2026/12/07/bears-qb-caleb-williams-replies-to-jaguars-coach-liam-coens-complaint-after-beating-his-team-27-9",
+          "title": "Bears QB Caleb Williams replies to Jaguars coach Liam Coen's complaint after beating his team 27-9",
+          "publisher": "Chicago Sun-Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1hKQhSMXEEWr7fz2Byx6H_LIwFHhNsaacGE22-Bz7YLU3dQH4MDIVhFknotc"
         }
       ]
     },
     {
       "query": "nicolás maduro",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T00:30:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html",
@@ -112,37 +252,37 @@
       ]
     },
     {
-      "query": "will stein",
+      "query": "columbus blue jackets",
       "approx_searches": "200+",
       "published_at": "2026-12-08T00:30:00Z",
       "related_news_urls": [
-        "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl",
-        "https://247sports.com/college/penn-state/article/penn-state-kentucky-betting-line-music-city-bowl-underdog-favorite-point-spread-total-big-ten-sec-nittany-lions-wildcats-294070538/",
-        "https://www.statecollege.com/articles/penn-state-football/penn-states-2026-bowl-destination-opponent-announced/"
+        "https://www.nhl.com/bluejackets/news/blue-jackets-sign-owen-griffin",
+        "https://www.prohockeyrumors.com/2026/12/blue-jackets-sign-owen-griffin-to-entry-level-contract.html",
+        "https://thehockeynews.com/ohl/latest-news/guelph-storm-star-owen-griffin-signs-nhl-elc-with-columbus-blue-jackets"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwdVdkX8CmWbSl0DiaB5IYTi0Q0i-3WivnHQ4dFDrc1gmr_8tF8FjtUu758Ys",
-      "image_credit": "gopsusports.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg7oUx-j0IoHnFsFHUDcamV-AXtsTwLYo2JOGoUjRr_RVXRsKqeX_OuI_1NVI",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl",
-          "title": "Penn State to Meet Kentucky in Liberty Mutual Music City Bowl",
-          "publisher": "gopsusports.com",
+          "url": "https://www.nhl.com/bluejackets/news/blue-jackets-sign-owen-griffin",
+          "title": "Blue Jackets sign forward Owen Griffin to three-year entry level contract",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwdVdkX8CmWbSl0DiaB5IYTi0Q0i-3WivnHQ4dFDrc1gmr_8tF8FjtUu758Ys"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg7oUx-j0IoHnFsFHUDcamV-AXtsTwLYo2JOGoUjRr_RVXRsKqeX_OuI_1NVI"
         },
         {
-          "url": "https://247sports.com/college/penn-state/article/penn-state-kentucky-betting-line-music-city-bowl-underdog-favorite-point-spread-total-big-ten-sec-nittany-lions-wildcats-294070538/",
-          "title": "Penn State vs Kentucky betting line: Lions are a slight underdog for Big Ten-SEC battle in Music City Bowl",
-          "publisher": "247Sports",
+          "url": "https://www.prohockeyrumors.com/2026/12/blue-jackets-sign-owen-griffin-to-entry-level-contract.html",
+          "title": "Blue Jackets Sign Owen Griffin To Entry-Level Contract",
+          "publisher": "Pro Hockey Rumors",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1uYh9pzvMfXlX5HaO1SBXPrwKvUDePZL7xRl4vuTvnSjJ3TrtiodLHi_iNlM"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2fGhSDyeRcD0NMNQ-6jfiD3AajGK_1y1WDyDcFTQsguer4_oZOUV2Tzl5kJw"
         },
         {
-          "url": "https://www.statecollege.com/articles/penn-state-football/penn-states-2026-bowl-destination-opponent-announced/",
-          "title": "Penn State’s 2026 Bowl Destination & Opponent Announced",
-          "publisher": "StateCollege.com",
+          "url": "https://thehockeynews.com/ohl/latest-news/guelph-storm-star-owen-griffin-signs-nhl-elc-with-columbus-blue-jackets",
+          "title": "Guelph Storm Star Owen Griffin Signs NHL ELC With Columbus Blue Jackets",
+          "publisher": "The Hockey News",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBmJJujT5KD1YaC2XqSUxcl-Odx-CksYv8aEN99SpzwxiMsrsud1aG3gd83c8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkO0E44r3IaTcp7GvH597RoPl6dM10N1JnZq3AB7R5dX9PPXlcj1L5lyB9JvQ"
         }
       ]
     },
@@ -182,177 +322,37 @@
       ]
     },
     {
-      "query": "jaxon smith njigba",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T00:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50695748/seattle-seahawks-makes-jaxon-smith-njigba-good",
-        "https://www.dallascowboys.com/news/mailbag-will-porter-jr-shadow-smith-njigba",
-        "https://sports.mynorthwest.com/nfl/seattle-seahawks/jsn-ceedee-lamb-headline-pivotal-seattle-seahawks-dallas-cowboys-matchup"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1AHGbVvKw3s49cY3aUsm54Aw_NI7Ron9Lor8wxozG1B2C3IG8apcE50QNylU",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50695748/seattle-seahawks-makes-jaxon-smith-njigba-good",
-          "title": "What makes Seahawks star Jaxon Smith-Njigba the best receiver in the NFL?",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1AHGbVvKw3s49cY3aUsm54Aw_NI7Ron9Lor8wxozG1B2C3IG8apcE50QNylU"
-        },
-        {
-          "url": "https://www.dallascowboys.com/news/mailbag-will-porter-jr-shadow-smith-njigba",
-          "title": "Mailbag: Will Porter Jr. shadow Smith-Njigba?",
-          "publisher": "Dallas Cowboys | Official Site of the Dallas Cowboys",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLEepra1uP2EI2Ov_NJbtur7E2FjVNw6eqxt2HRu0GnfCakUqsMUEjn5MzUz0"
-        },
-        {
-          "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/jsn-ceedee-lamb-headline-pivotal-seattle-seahawks-dallas-cowboys-matchup",
-          "title": "JSN, CeeDee Lamb headline pivotal Seahawks-Cowboys matchup",
-          "publisher": "Seattle Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5hUenMvpz5Fb0ksEoqutGVMZhvvCpTJx-nVi5RlXk3p2OQ67Uqly1-Wbj7qc"
-        }
-      ]
-    },
-    {
-      "query": "houston christian basketball",
+      "query": "will stein",
       "approx_searches": "200+",
-      "published_at": "2026-12-08T00:20:00Z",
+      "published_at": "2026-12-08T00:30:00Z",
       "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/houston-christian-huskies-vs-southeastern-louisiana-lions-prediction-odds-2026-12-07/",
-        "https://hcuhuskies.com/news/2026/12/6/mens-basketball-mbb-fourth-game-in-eight-days-sees-huskies-looking-to-tame-lions.aspx",
-        "https://www.theadvocate.com/acadiana/sports/ul_lafayette/cajuns-late-comeback-attempt-falls-short-in-loss-to-houston-christian/article_d6162830-ebab-467e-a8e0-49ebf93894c3.html"
+        "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl",
+        "https://247sports.com/college/penn-state/article/penn-state-kentucky-betting-line-music-city-bowl-underdog-favorite-point-spread-total-big-ten-sec-nittany-lions-wildcats-294070538/",
+        "https://www.statecollege.com/articles/penn-state-football/penn-states-2026-bowl-destination-opponent-announced/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo",
-      "image_credit": "Sportsgambler",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwdVdkX8CmWbSl0DiaB5IYTi0Q0i-3WivnHQ4dFDrc1gmr_8tF8FjtUu758Ys",
+      "image_credit": "gopsusports.com",
       "news": [
         {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/houston-christian-huskies-vs-southeastern-louisiana-lions-prediction-odds-2026-12-07/",
-          "title": "Houston Christian vs Southeastern Louisiana Prediction, Picks & Odds | 07 Dec 2026",
-          "publisher": "Sportsgambler",
+          "url": "https://gopsusports.com/news/2026/12/06/penn-state-to-meet-kentucky-in-liberty-mutual-music-city-bowl",
+          "title": "Penn State to Meet Kentucky in Liberty Mutual Music City Bowl",
+          "publisher": "gopsusports.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwdVdkX8CmWbSl0DiaB5IYTi0Q0i-3WivnHQ4dFDrc1gmr_8tF8FjtUu758Ys"
         },
         {
-          "url": "https://hcuhuskies.com/news/2026/12/6/mens-basketball-mbb-fourth-game-in-eight-days-sees-huskies-looking-to-tame-lions.aspx",
-          "title": "MBB: Fourth game in eight days sees Huskies looking to tame Lions",
-          "publisher": "Houston Christian University Athletics",
+          "url": "https://247sports.com/college/penn-state/article/penn-state-kentucky-betting-line-music-city-bowl-underdog-favorite-point-spread-total-big-ten-sec-nittany-lions-wildcats-294070538/",
+          "title": "Penn State vs Kentucky betting line: Lions are a slight underdog for Big Ten-SEC battle in Music City Bowl",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT91xwLgfMKvn3JhbN3eJxYgeOyFEMGC7UFkJnGt4HQPvkGJIPdO2uLtnaE-R0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1uYh9pzvMfXlX5HaO1SBXPrwKvUDePZL7xRl4vuTvnSjJ3TrtiodLHi_iNlM"
         },
         {
-          "url": "https://www.theadvocate.com/acadiana/sports/ul_lafayette/cajuns-late-comeback-attempt-falls-short-in-loss-to-houston-christian/article_d6162830-ebab-467e-a8e0-49ebf93894c3.html",
-          "title": "Cajuns' late comeback attempt falls short in loss to Houston Christian",
-          "publisher": "The Advocate",
+          "url": "https://www.statecollege.com/articles/penn-state-football/penn-states-2026-bowl-destination-opponent-announced/",
+          "title": "Penn State’s 2026 Bowl Destination & Opponent Announced",
+          "publisher": "StateCollege.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4ckOMfRladXpIyXD5fs3n8EnZy_6cIJ8KOXAp1kn3fOgbBFnGwq25P4xYI6o"
-        }
-      ]
-    },
-    {
-      "query": "pacers game",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T00:20:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/pelle-larsson-ankle-sprain-now-224955867.html",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/giannis-antetokounmpo-toe-now-doubtful-monday",
-        "https://www.sun-sentinel.com/2026/12/05/heats-larsson-definitely-very-relieved-as-he-returns-to-court-work-after-ankle-sprain/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6USqCceq3k__QZEdFUn1i2VYuIfIjVNmIqo6_JK1vghqVFkBD3V7FuKAY6yo",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/pelle-larsson-ankle-sprain-now-224955867.html",
-          "title": "Pelle Larsson (ankle sprain) is now AVAILABLE for …",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6USqCceq3k__QZEdFUn1i2VYuIfIjVNmIqo6_JK1vghqVFkBD3V7FuKAY6yo"
-        },
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/giannis-antetokounmpo-toe-now-doubtful-monday",
-          "title": "Giannis Antetokounmpo (toe) now doubtful Monday",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ47YmOC-9SmgjMsECSfTdI3ZsGMvW6wHB7qWDarn0oicDj4Prm-jgLvnpCBvk"
-        },
-        {
-          "url": "https://www.sun-sentinel.com/2026/12/05/heats-larsson-definitely-very-relieved-as-he-returns-to-court-work-after-ankle-sprain/",
-          "title": "Heat’s Larsson ‘definitely very relieved’ as he returns to court work after ankle sprain",
-          "publisher": "Sun Sentinel",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7SNIHEkfqKxFGj0-u_UfH0qVkjxzhODiJzWV1QOb7BvifpQxkydSLW-hs_Sw"
-        }
-      ]
-    },
-    {
-      "query": "washington dc",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T00:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
-        "https://www.msn.com/en-us/news/other/ar-AA2iYIgS",
-        "https://www.bbc.com/news/articles/cwj05vd72g18o"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ98wJ-Zdu6KyCdLlGuXOc79gNQsmNVhnHuRG1nMZcoa51wfSEbRQF5-ROqyg",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
-          "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ98wJ-Zdu6KyCdLlGuXOc79gNQsmNVhnHuRG1nMZcoa51wfSEbRQF5-ROqyg"
-        },
-        {
-          "url": "https://www.msn.com/en-us/news/other/ar-AA2iYIgS",
-          "title": "Officials plan to tap $300M TikTok settlement to pay for Trump's arch",
-          "publisher": "MSN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYYFkoLAXvz8nSMJzEnXEOtqE31W68k-_DZXNqZA_wX2bCcvn0rgwJlxYoris"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cwj05vd72g18o",
-          "title": "White House uses $300m in settlement funds for Trump's DC projects",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHA8nCte-ZRHFi0C-8mnXCq3LLbL26e3MwwHdsDvWtk-C6LXSbFmHd-ZSVo3Y"
-        }
-      ]
-    },
-    {
-      "query": "principal outage",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T00:10:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-        "https://www.scworld.com/brief/principal-financial-group-addresses-security-incident",
-        "https://www.kcci.com/article/principal-financial-reports-technology-disruption-in-des-moines/74624871"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToZMeeZTnnXBXSxIVVtA6joF3MhLwYjySvHd5uKiXvRGShsIblJXXG317fyy4",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-          "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToZMeeZTnnXBXSxIVVtA6joF3MhLwYjySvHd5uKiXvRGShsIblJXXG317fyy4"
-        },
-        {
-          "url": "https://www.scworld.com/brief/principal-financial-group-addresses-security-incident",
-          "title": "Principal Financial Group addresses security incident",
-          "publisher": "SC Media",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToyyvi5gILzLAhRQXCQXCnjUSlZDaw6veHW-1BAB5pb47n0ebuFnUg5Ub2EUc"
-        },
-        {
-          "url": "https://www.kcci.com/article/principal-financial-reports-technology-disruption-in-des-moines/74624871",
-          "title": "Principal Financial reports technology disruption in Des Moines",
-          "publisher": "KCCI",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTK2qtImqUQxXw5iV9zlCvQrSPbPugM8COXvQsz4dIRenK95djCeYcaEKPSZs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBmJJujT5KD1YaC2XqSUxcl-Odx-CksYv8aEN99SpzwxiMsrsud1aG3gd83c8"
         }
       ]
     }
