@@ -3,340 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T20:31:10.521455Z",
+  "checked_at": "2026-12-08T21:01:09.686415Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "law",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-08T20:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
-        "https://www.politico.com/news/2026/12/08/supreme-court-looks-set-to-expand-states-ability-to-purge-voter-rolls",
-        "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz9rYlANQt1zzI9rF0eQ9vnnOGbxXDu2EHDgQXcattQiEFOeS0xXQs1fKxoBs",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
-          "title": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz9rYlANQt1zzI9rF0eQ9vnnOGbxXDu2EHDgQXcattQiEFOeS0xXQs1fKxoBs"
-        },
-        {
-          "url": "https://www.politico.com/news/2026/12/08/supreme-court-looks-set-to-expand-states-ability-to-purge-voter-rolls",
-          "title": "Supreme Court looks set to expand states’ ability to purge voter rolls",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToP4w7HFrhdVjSwh0QGZh47r3DaCNmUcA5XQQTtSpMHud-Y0itNzVmYofn1Z4"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona",
-          "title": "Supreme Court torn on allowing last-minute purges of suspected noncitizens registered to vote",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd_vdoU5xU9A5c_8ZG-wn6gH2d-EiCdSVm28l4cQgEcWuUuie_aMDtsiUymCA"
-        }
-      ]
-    },
-    {
-      "query": "vix",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T20:00:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-        "https://finance.yahoo.com/personal-finance/investing/article/what-is-the-vix-193748465.html",
-        "https://www.foxbusiness.com/video/6409289629112"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-          "title": "The 'VIX' just did something it hasn't done in 40 years",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo"
-        },
-        {
-          "url": "https://finance.yahoo.com/personal-finance/investing/article/what-is-the-vix-193748465.html",
-          "title": "What is the VIX? The fear index explained.",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh-NzEuWF2udIvkDGXGsB5zIWZP885faC1Ddp3jTD4yVL9UY_0uwDLUpKCYhw"
-        },
-        {
-          "url": "https://www.foxbusiness.com/video/6409289629112",
-          "title": "Into the inferno: Can stocks break out of purgatory?",
-          "publisher": "Fox Business",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTix6cLvibTdzw46pSdPPeaS32Am6cE04vflc5jnj8Ne7W0W3tBMtJX3eEX_hQ"
-        }
-      ]
-    },
-    {
-      "query": "cfp 2026 easiest hardest paths",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T19:50:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
-        "https://sports.yahoo.com/college-football/live/college-football-playoff-bracket-live-updates-rankings-reveal-who-will-make-12-team-field-170420082.html",
-        "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
-          "title": "College Football Playoff 2026 - First round first look",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-football/live/college-football-playoff-bracket-live-updates-rankings-reveal-who-will-make-12-team-field-170420082.html",
-          "title": "College Football Playoff: Georgia and Utah lead the bracket as 3-loss USC and Alabama miss out",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDcPi4mh5uY-WacWhr1yvziy9G3bwVcy5RZT8XmZrpgt5py-NCW5_qD_vyXtA"
-        },
-        {
-          "url": "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
-          "title": "CFP highlights: Georgia, Utah, Notre Dame and Wake Forest top the playoff bracket",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztB0vidQV0dCQhfhZ2lGWidj1EmMcXO_vEFarey6vyn0w2x1gDUrlPl8zT2s"
-        }
-      ]
-    },
-    {
-      "query": "brent pry",
+      "query": "lamine yamal",
       "approx_searches": "2000+",
-      "published_at": "2026-12-08T19:40:00Z",
+      "published_at": "2026-12-08T20:40:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/virginia-tech/article/virginia-tech-hokies-dismiss-dc-brent-pry-294116556/",
-        "https://www.on3.com/news/virginia-tech-expected-to-dismiss-defensive-coordinator-brent-pry-after-one-season/",
-        "https://www.si.com/college/virginiatech/football/virginia-tech-football-expected-to-dismiss-dc-brent-pry-01m9bkkn5skm"
+        "https://www.si.com/soccer/why-lamine-yamal-isnt-playing-barcelona-vs-man-city-12-8-26",
+        "https://www.usatoday.com/story/sports/soccer/ucl/2026/12/08/lamine-yamal-not-playing-barcelona-man-city-injury/93139070007/",
+        "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFCxCYpsfF2putFKJAiUvx5cIQrUX4YCQhvwtt3oaSKZdKenLBJ-Y2lWsArPw",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3WjMEr8xaOFg6t4omgvpwJvQePARMDXhUUAhHevRky8Hn2w4MA4LK8HDS_uo",
+      "image_credit": "Sports Illustrated",
       "news": [
         {
-          "url": "https://247sports.com/college/virginia-tech/article/virginia-tech-hokies-dismiss-dc-brent-pry-294116556/",
-          "title": "Virginia Tech expected to dismiss DC Brent Pry",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFCxCYpsfF2putFKJAiUvx5cIQrUX4YCQhvwtt3oaSKZdKenLBJ-Y2lWsArPw"
-        },
-        {
-          "url": "https://www.on3.com/news/virginia-tech-expected-to-dismiss-defensive-coordinator-brent-pry-after-one-season/",
-          "title": "Virginia Tech defensive coordinator Brent Pry not expected to return",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGsS3spW3MFQZpUg11yvf1LifUACl5Qreo-eyflIZKo0eMfQLbfkB3FainsfI"
-        },
-        {
-          "url": "https://www.si.com/college/virginiatech/football/virginia-tech-football-expected-to-dismiss-dc-brent-pry-01m9bkkn5skm",
-          "title": "Virginia Tech Football Expected To Dismiss DC Brent Pry",
+          "url": "https://www.si.com/soccer/why-lamine-yamal-isnt-playing-barcelona-vs-man-city-12-8-26",
+          "title": "Why Lamine Yamal Isn’t Playing for Barcelona vs. Man City",
           "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVyLGwCi3uAGyFt3AtbvunKGAaES_v6RYbZBHir5ly4V4x8kt_u9weeS9t2IU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3WjMEr8xaOFg6t4omgvpwJvQePARMDXhUUAhHevRky8Hn2w4MA4LK8HDS_uo"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/soccer/ucl/2026/12/08/lamine-yamal-not-playing-barcelona-man-city-injury/93139070007/",
+          "title": "Why isn't Lamine Yamal playing for Barcelona vs. Manchester City?",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSXwG9G2Txv-c6UoBexEX-FFX5B6K7ewq4oNUmJqlPoKpfvwwZxkTrpF9x7_s"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50674952/lamine-yamal-hamstring-barcelona-january",
+          "title": "Yamal (hamstring) out for LaLiga leaders Barcelona until January",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHHyEBCXZlqsbqIwr4rnewzbQYQYVecxZ-mRpAbv8nkhm61qfthjtEB7aQhT0"
         }
       ]
     },
     {
-      "query": "walter camp award",
+      "query": "aurora outlet mall",
       "approx_searches": "500+",
-      "published_at": "2026-12-08T19:40:00Z",
+      "published_at": "2026-12-08T20:40:00Z",
       "related_news_urls": [
-        "https://247sports.com/college/ohio-state/article/ohio-state-football-six-players-receive-all-big-ten-defensive-honors-but-no-first-teamers-294103796/",
-        "https://apnews.com/article/all-big-ten-football-2dde6bd297d90f039422f4b86a9dd5ac",
-        "https://sports.yahoo.com/college-football/articles/ohio-state-football-awards-2026-171940921.html"
+        "https://www.nbcchicago.com/news/local/shoppers-hide-as-police-with-guns-seen-at-chicago-premium-outlets-mall-in-aurora/4026375/",
+        "https://wgntv.com/news/aurora/aurora-police-ask-public-to-avoid-chicago-premium-outlets-amid-investigation/",
+        "https://www.cbsnews.com/chicago/news/aurora-police-chicago-premium-outlets/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYLuYtWZcDGjcracFLFfo_faeeFVTpS2gGIQKdbyFMg8T7a3Mk-LinUenHs4Q",
-      "image_credit": "247Sports",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFfE85Yeluuj-Xz7r3KlXuT-XtGMTWzt4z-cMiFi_yScXoio3OhZkuv9dOKPk",
+      "image_credit": "NBC 5 Chicago",
       "news": [
         {
-          "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-six-players-receive-all-big-ten-defensive-honors-but-no-first-teamers-294103796/",
-          "title": "Six Ohio State players receive All-Big Ten defensive honors, but no first-teamers",
-          "publisher": "247Sports",
+          "url": "https://www.nbcchicago.com/news/local/shoppers-hide-as-police-with-guns-seen-at-chicago-premium-outlets-mall-in-aurora/4026375/",
+          "title": "Shoppers hide as police with guns seen at Chicago Premium Outlets mall in Aurora",
+          "publisher": "NBC 5 Chicago",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYLuYtWZcDGjcracFLFfo_faeeFVTpS2gGIQKdbyFMg8T7a3Mk-LinUenHs4Q"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFfE85Yeluuj-Xz7r3KlXuT-XtGMTWzt4z-cMiFi_yScXoio3OhZkuv9dOKPk"
         },
         {
-          "url": "https://apnews.com/article/all-big-ten-football-2dde6bd297d90f039422f4b86a9dd5ac",
-          "title": "Ohio State star Jeremiah Smith is unanimous pick for AP Big Ten offensive player of year",
-          "publisher": "AP News",
+          "url": "https://wgntv.com/news/aurora/aurora-police-ask-public-to-avoid-chicago-premium-outlets-amid-investigation/",
+          "title": "Aurora police ask public to avoid Chicago Premium Outlets amid investigation",
+          "publisher": "WGN-TV",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0QPUvi-ioUaDztplFvcdiKhg_slI0fZ3VxEBuEjNAwyp_XrzfWb5CVTLGRuI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOjJ7SVxgPvG__rF72Gv3zjZ4Enq8nv76uNGGwLXUhEvDRiIK3oQ3VLzlpJOY"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/ohio-state-football-awards-2026-171940921.html",
-          "title": "Ohio State football awards 2026: Which Buckeyes have been recognized?",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.cbsnews.com/chicago/news/aurora-police-chicago-premium-outlets/",
+          "title": "Aurora police ask public to stay clear of Chicago Premium Outlets for investigation",
+          "publisher": "CBS News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR11xzNMbSuxM88vCoZ3gyM_cJkDxXnMoG_kF24dZpnqKA4fHsbnaJ_Y29QjGo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSENmPxFa_X0Fm81UewbToX2p9RMSwEsPpuoL7aq1NNDSAKAnFxMjXziPVsBHQ"
         }
       ]
     },
     {
-      "query": "steven cheung",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-08T19:30:00Z",
+      "query": "bayern munich",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-08T20:30:00Z",
       "related_news_urls": [
-        "https://www.cnn.com/2026/12/08/politics/steven-cheung-white-house-departure",
-        "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
-        "https://www.wbaltv.com/article/steven-cheung-to-leave-white-house/74642638"
+        "https://www.bbc.com/sport/football/live/cm1dvkzg93vqt",
+        "https://www.bavarianfootballworks.com/bayern-munich-champions-league/291280/vincent-kompany-gives-injury-update-ahead-of-slavia-prague",
+        "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-fc-bayern-vs.-slavia-prague-cl-md-6"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzXypvtcjavRpJ6XDTbPNvn2l13syjCNKGqOOqQcbE1Xdy4wpwmGbbPWtC8xs",
-      "image_credit": "CNN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
+      "image_credit": "BBC",
       "news": [
         {
-          "url": "https://www.cnn.com/2026/12/08/politics/steven-cheung-white-house-departure",
-          "title": "Trump’s combative communications director plans to depart the White House",
-          "publisher": "CNN",
+          "url": "https://www.bbc.com/sport/football/live/cm1dvkzg93vqt",
+          "title": "Bayern Munich vs Slavia Prague: UEFA Champions League stats & head-to-head",
+          "publisher": "BBC",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzXypvtcjavRpJ6XDTbPNvn2l13syjCNKGqOOqQcbE1Xdy4wpwmGbbPWtC8xs"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA"
         },
         {
-          "url": "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
-          "title": "Trump's communications director to leave White House in new year",
-          "publisher": "Axios",
+          "url": "https://www.bavarianfootballworks.com/bayern-munich-champions-league/291280/vincent-kompany-gives-injury-update-ahead-of-slavia-prague",
+          "title": "Vincent Kompany gives injury update ahead of Slavia Prague",
+          "publisher": "Bavarian Football Works",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa6Nt3UngCAkqKrYQQVpj3PdeDJUTaZs6tSUJ4KRlI_30ekpFXJTe6lbtVMH0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSvEcbKR1MaFNDsVPlvvOy-fyMxzoEAUxLYFLZUqj3uqUTRZUZ1VIWn1_6rcw"
         },
         {
-          "url": "https://www.wbaltv.com/article/steven-cheung-to-leave-white-house/74642638",
-          "title": "Trump’s communications director plans to depart the White House",
-          "publisher": "WBAL-TV",
+          "url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-fc-bayern-vs.-slavia-prague-cl-md-6",
+          "title": "Champions League preview: FC Bayern vs. Slavia Prague",
+          "publisher": "FC Bayern",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgoFVqp7F-nOgxwws3Gcs8udVzovmi8bcpWaycL-_0M6ZdjlAimRgezK_M7V0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR75rLCj_iYIVkQzbFHbpcbwNP2QESBPuKkKZOWu_McQFbNUb24M0--kYi3H9A"
         }
       ]
     },
     {
-      "query": "becky bonner",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T19:30:00Z",
+      "query": "psg",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-08T20:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/wnba/story/_/id/50724174/fever-hiring-magic-executive-becky-bonner-gm-sources-say",
-        "https://sports.yahoo.com/wnba/breaking-news/article/fever-reportedly-hire-magic-executive-becky-bonner-as-teams-next-general-manager-193953422.html",
-        "https://www.nytimes.com/athletic/7846241/2026/12/08/indiana-fever-becky-bonner-general-manager/"
+        "https://www.lemonde.fr/sport/live/2026/12/08/en-direct-aston-villa-psg-suivez-le-match-de-ligue-des-champions_6819536_3242.html",
+        "https://www.lefigaro.fr/sports/football/live/ligue-des-champions/2026/2685466/aston-villa-paris-sg",
+        "https://www.france24.com/fr/info-en-continu/20261208-ligue-des-champions-test-pour-l-attaque-du-psg-lille-pour-confirmer-lens-au-rattrapage"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdZ4aEkVfTJO-z6H3PQKkwXaBd-9FYPagUG7LxPuGYtKxyDbfEsasD8PZsd9g",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBtprHsYElu-JVuLAPC9jLyw3ZoW7JY34eJJljkw40tKElHDbiwv7Dd5WJYqA",
+      "image_credit": "Le Monde.fr",
+      "news": [
+        {
+          "url": "https://www.lemonde.fr/sport/live/2026/12/08/en-direct-aston-villa-psg-suivez-le-match-de-ligue-des-champions_6819536_3242.html",
+          "title": "EN DIRECT, Aston Villa-PSG : les Parisiens menés à la pause grâce à un but de Goretzka",
+          "publisher": "Le Monde.fr",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBtprHsYElu-JVuLAPC9jLyw3ZoW7JY34eJJljkw40tKElHDbiwv7Dd5WJYqA"
+        },
+        {
+          "url": "https://www.lefigaro.fr/sports/football/live/ligue-des-champions/2026/2685466/aston-villa-paris-sg",
+          "title": "EN DIRECT - Aston Villa-PSG : Paris se réveille après une entame inquiétante, le prince William en tribunes",
+          "publisher": "Le Figaro",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH89jewEyyvcvXvp_tlMbAxv42mWa4ZXF0sCnCdEP2xZX8Ba3mK0SaeiWmjac"
+        },
+        {
+          "url": "https://www.france24.com/fr/info-en-continu/20261208-ligue-des-champions-test-pour-l-attaque-du-psg-lille-pour-confirmer-lens-au-rattrapage",
+          "title": "Ligue des champions : test pour l'attaque du PSG, Lille pour confirmer, Lens au rattrapage",
+          "publisher": "France 24",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDV6gncI5qtl9q089fglao11QhA_qJaTvj-duTsZHPpJ6yRzCvMZ-X-oRtrGo"
+        }
+      ]
+    },
+    {
+      "query": "pep guardiola",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T20:30:00Z",
+      "related_news_urls": [
+        "https://www.sport.es/es/noticias/barca/metamorfosis-nuevo-manchester-city-137160606",
+        "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260337/herencia-city.html",
+        "https://www.sport.es/es/noticias/barca/carles-planchart-exayudante-pep-guardiola-137198908"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT86ZXSzWWYwrqJ1Nk5xuKPN2uP0HMu08yveDtWdy_tfQuOmsASxgnlMYKT320",
+      "image_credit": "SPORT",
+      "news": [
+        {
+          "url": "https://www.sport.es/es/noticias/barca/metamorfosis-nuevo-manchester-city-137160606",
+          "title": "La metamorfosis del nuevo Manchester City",
+          "publisher": "SPORT",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT86ZXSzWWYwrqJ1Nk5xuKPN2uP0HMu08yveDtWdy_tfQuOmsASxgnlMYKT320"
+        },
+        {
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260337/herencia-city.html",
+          "title": "La herencia del City",
+          "publisher": "Mundo Deportivo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_kLy-VyLslN2ZU9kCNEL4dG_tJTx2Q7B4UEVq1XMNCAAYHFsrkWoiohFoIH8"
+        },
+        {
+          "url": "https://www.sport.es/es/noticias/barca/carles-planchart-exayudante-pep-guardiola-137198908",
+          "title": "Carles Planchart, exayudante de Pep Guardiola: “Nos sentíamos obligados a ganar\"",
+          "publisher": "SPORT",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVgwojBPHAyxJMOMlWfp-QDj5W81f-G--3ztzyoyFIDGZ3u_Cev7Q5fZ0UT1Q"
+        }
+      ]
+    },
+    {
+      "query": "bill belichick",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T20:30:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50723743/ex-unc-staffer-files-lawsuit-claiming-racial-discrimination",
+        "https://www.wcvb.com/article/unc-football-staffer-racial-discrimination-lawsuit/74643049",
+        "https://www.nytimes.com/athletic/7847390/2026/12/08/unc-football-lawsuit-fired-bill-belichick/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjvZX2BQ-A28BJTjmieAsUMuc7tA4QHD7x0kF-KkNr5SvMoh99e-lUIyuxyiA",
       "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.espn.com/wnba/story/_/id/50724174/fever-hiring-magic-executive-becky-bonner-gm-sources-say",
-          "title": "Fever hiring Magic executive Becky Bonner as GM, sources say",
+          "url": "https://www.espn.com/college-football/story/_/id/50723743/ex-unc-staffer-files-lawsuit-claiming-racial-discrimination",
+          "title": "Ex-North Carolina staffer files lawsuit, claiming racial discrimination",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdZ4aEkVfTJO-z6H3PQKkwXaBd-9FYPagUG7LxPuGYtKxyDbfEsasD8PZsd9g"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjvZX2BQ-A28BJTjmieAsUMuc7tA4QHD7x0kF-KkNr5SvMoh99e-lUIyuxyiA"
         },
         {
-          "url": "https://sports.yahoo.com/wnba/breaking-news/article/fever-reportedly-hire-magic-executive-becky-bonner-as-teams-next-general-manager-193953422.html",
-          "title": "Fever reportedly hire Magic executive Becky Bonner as team's next general manager",
-          "publisher": "Yahoo Sports",
+          "url": "https://www.wcvb.com/article/unc-football-staffer-racial-discrimination-lawsuit/74643049",
+          "title": "Former UNC football staffer files federal lawsuit tied to racial discrimination within program",
+          "publisher": "WCVB",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaNW2rqYXM7MpuuapO2ZbmNJEQe04_-qivoIoBGwFK1DcRTD-3MLolLwDQ29o"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpAxXH9bv2teUeRqnacH5LBFVp523ceBaTo5o3Kh1mlHNXH_zFTv8Kz5vPN-E"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7846241/2026/12/08/indiana-fever-becky-bonner-general-manager/",
-          "title": "Indiana Fever to hire Orlando Magic exec Becky Bonner as GM: Sources",
+          "url": "https://www.nytimes.com/athletic/7847390/2026/12/08/unc-football-lawsuit-fired-bill-belichick/",
+          "title": "Fired UNC staffer alleges racial discrimination by former GM Michael Lombardi in lawsuit - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJD87ZmXOwWm7Mx_QWwC7zfjE_-knxO5X9-H5PBT6orWl2k49mh1418KoyI1Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStxsiMhN5jxdUmm6FwLTz_HjFvmVM1WO3xQhhdyObsDbq_ec_UIXNs1TYmk9w"
         }
       ]
     },
     {
-      "query": "aek - galatasaray",
+      "query": "fcb",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T20:30:00Z",
+      "related_news_urls": [
+        "https://www.fcbarcelona.com/en/football/womens-football/news/4620650/barca-4-1-espanyol-home-derby-win",
+        "https://en.ara.cat/sports/sara-monforte-we-can-stand-up-to-barca-and-spring-surprise_25_5935868.html",
+        "https://aktualita.co/en/sports/fc-barcelona-femeni-vs-rcd-espanyol-live-score"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREDRDQbYlVC0wW8pDvIIxiGiKUwcuN6SSdBkT_wLhWf-SseN7qN0AZNhCjHN0",
+      "image_credit": "FC Barcelona Website",
+      "news": [
+        {
+          "url": "https://www.fcbarcelona.com/en/football/womens-football/news/4620650/barca-4-1-espanyol-home-derby-win",
+          "title": "Barça 4-1 Espanyol: Home derby win",
+          "publisher": "FC Barcelona Website",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREDRDQbYlVC0wW8pDvIIxiGiKUwcuN6SSdBkT_wLhWf-SseN7qN0AZNhCjHN0"
+        },
+        {
+          "url": "https://en.ara.cat/sports/sara-monforte-we-can-stand-up-to-barca-and-spring-surprise_25_5935868.html",
+          "title": "Sara Monforte: “We can stand up to Barça and spring a surprise”",
+          "publisher": "Diari ARA",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjzspBL9oLib7FX9gm08QeD2W-Pe9VJXnXal7vHsHS7kaMhkgZkwgkLogQU00"
+        },
+        {
+          "url": "https://aktualita.co/en/sports/fc-barcelona-femeni-vs-rcd-espanyol-live-score",
+          "title": "FC Barcelona Femení vs RCD Espanyol: Live Score, Where to Watch and Liga F Catalan Derby Updates",
+          "publisher": "Aktualita.co",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcST2QbQhHN34_MOrhdJTgdoGWsYDy98ZCGTaFZnTQhwOfypRVlRoPpsS6Sm3WE"
+        }
+      ]
+    },
+    {
+      "query": "bayern",
       "approx_searches": "2000+",
-      "published_at": "2026-12-08T19:30:00Z",
+      "published_at": "2026-12-08T20:20:00Z",
       "related_news_urls": [
-        "https://www.hurriyet.com.tr/sporarena/abdulkerim-bardakcidan-osimhen-ovgusu-beni-bile-rahatlatiyor-43405479",
-        "https://www.sozcu.com.tr/okan-buruk-bu-maci-kazandigimiz-takdirde-ust-tur-biletini-aliyoruz-p387618",
-        "https://m.dongqiudi.com/tr/article/100079728/comments"
+        "https://www.br.de/nachrichten/sport/champions-league-fc-bayern-slavia-prag-bammel-vor-den-kleinen-wird-prag-zum-stolperstein,Vd6kEeg",
+        "https://www.bild.de/sport/fussball/champions-league-fc-bayern-spielt-ohne-stuermer-6b183832b5206dfde8616279",
+        "https://www.kicker.de/was-bei-bayern-gegner-slavia-prag-wirklich-ganz-verrueckt-ist-1279069/artikel"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvW41RwOd54uxswWP2Q8bDmPww-x2QEX9iVxQF1NJBZr4gRWftFaWK8JY5puE",
-      "image_credit": "Hürriyet",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNoUnyoEgimJQtIJ4YsdjByI-oClfGbX-ywS4uBk-PwESEeRnCPNmgI4Xl1U0",
+      "image_credit": "BR",
       "news": [
         {
-          "url": "https://www.hurriyet.com.tr/sporarena/abdulkerim-bardakcidan-osimhen-ovgusu-beni-bile-rahatlatiyor-43405479",
-          "title": "Abdülkerim Bardakcı'dan Osimhen övgüsü: 'Beni bile rahatlatıyor!'",
-          "publisher": "Hürriyet",
+          "url": "https://www.br.de/nachrichten/sport/champions-league-fc-bayern-slavia-prag-bammel-vor-den-kleinen-wird-prag-zum-stolperstein,Vd6kEeg",
+          "title": "Bammel vor den Kleinen: Prag ist für FC Bayern kein Selbstläufer | BR24",
+          "publisher": "BR",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvW41RwOd54uxswWP2Q8bDmPww-x2QEX9iVxQF1NJBZr4gRWftFaWK8JY5puE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNoUnyoEgimJQtIJ4YsdjByI-oClfGbX-ywS4uBk-PwESEeRnCPNmgI4Xl1U0"
         },
         {
-          "url": "https://www.sozcu.com.tr/okan-buruk-bu-maci-kazandigimiz-takdirde-ust-tur-biletini-aliyoruz-p387618",
-          "title": "Okan Buruk: Bu maçı kazandığımız takdirde üst tur biletini alıyoruz",
-          "publisher": "Sözcü Gazetesi",
+          "url": "https://www.bild.de/sport/fussball/champions-league-fc-bayern-spielt-ohne-stuermer-6b183832b5206dfde8616279",
+          "title": "Champions League: FC Bayern spielt ohne Stürmer",
+          "publisher": "BILD",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrTsKY-G79-xvXAvcfU8khm72s4qfgO2iquRA1sQ1TzGgmWpC_2r1ISrgLfR8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4hZQkFmCy44CjFqlIESPdiBz23mDTeS2PO5mIYthp-boY_x7G-VIHl5cX05k"
         },
         {
-          "url": "https://m.dongqiudi.com/tr/article/100079728/comments",
-          "title": "Taraftar Yorumları: Türk basını: Galatasaray, AEK Atina deplasmanı için Şampiyonlar Ligi kadrosunu açıkladı",
-          "publisher": "懂球帝",
+          "url": "https://www.kicker.de/was-bei-bayern-gegner-slavia-prag-wirklich-ganz-verrueckt-ist-1279069/artikel",
+          "title": "Was bei Bayern-Gegner Slavia Prag wirklich \"ganz verrückt\" ist",
+          "publisher": "Kicker",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-RL0nssyxvsclHo4k291IyPIAPOax8SU6otqBIW2CIkEXryk03-yf9wNox1I"
         }
       ]
     },
     {
-      "query": "spider",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T19:30:00Z",
+      "query": "meghan, duchess of sussex",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T20:20:00Z",
       "related_news_urls": [
-        "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-        "https://www.hollywoodreporter.com/movies/movie-news/spiderman-beyond-the-spiderverse-trailer-1236770543/",
-        "https://www.indiewire.com/news/trailers/spider-man-beyond-the-spider-verse-trailer-1235233551/"
+        "https://www.today.com/popculture/royals/meghan-markle-kids-american-accents-christmas-message-radio-rcna613256",
+        "https://www.news24.com.au/lifestyle/celebrity-life/a-regular-slot-real-motive-behind-meghan-markles-magic-radio-christmas-special-according-to-a-body-language-expert/news-story/c00213619bb14c069a909abdf4bb4b2c",
+        "https://www.washingtonpost.com/world/2026/12/07/prince-harry-meghans-children-have-christmas-message-britons/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUrT-PrvldLgnRsDgwzaE0Wq_3TSNJhkCAFHDyLI6m0fGNwWfEzOys_GkLCJI",
-      "image_credit": "Ars Technica",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRg0txfsHeoMywm92a0QbvvpDbnwT8CcIaHGvHccqDh3YuPEZUKfgR3wqAlR4",
+      "image_credit": "TODAY.com",
       "news": [
         {
-          "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-          "title": "It’s been a long wait, but here’s the Beyond the Spider-Verse trailer",
-          "publisher": "Ars Technica",
+          "url": "https://www.today.com/popculture/royals/meghan-markle-kids-american-accents-christmas-message-radio-rcna613256",
+          "title": "Meghan Markle Shares Her Kids’ Christmas Messages — And They Have American Accents",
+          "publisher": "TODAY.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUrT-PrvldLgnRsDgwzaE0Wq_3TSNJhkCAFHDyLI6m0fGNwWfEzOys_GkLCJI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRg0txfsHeoMywm92a0QbvvpDbnwT8CcIaHGvHccqDh3YuPEZUKfgR3wqAlR4"
         },
         {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/spiderman-beyond-the-spiderverse-trailer-1236770543/",
-          "title": "‘Spider-Man: Beyond the Spider-Verse’ Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father",
-          "publisher": "The Hollywood Reporter",
+          "url": "https://www.news24.com.au/lifestyle/celebrity-life/a-regular-slot-real-motive-behind-meghan-markles-magic-radio-christmas-special-according-to-a-body-language-expert/news-story/c00213619bb14c069a909abdf4bb4b2c",
+          "title": "Body language expert reveals real motive behind Meghan’s radio special",
+          "publisher": "News24",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbtssJvBtHk-y6KwTaQOWifrguyd2meAtmNBJFirzmyX9v_O6mMTlzUr7Nb3Y"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRo0KZZCLjWvkaoN7XqPSnYoffuU6i5b-AyISp8fy9JLsVUJxdfghQYhAGPpYo"
         },
         {
-          "url": "https://www.indiewire.com/news/trailers/spider-man-beyond-the-spider-verse-trailer-1235233551/",
-          "title": "‘Spider-Man: Beyond the Spider-Verse’ Trailer: It’s Miles Morales vs. Miles Morales in Sony Trilogy’s Finale",
-          "publisher": "IndieWire",
+          "url": "https://www.washingtonpost.com/world/2026/12/07/prince-harry-meghans-children-have-christmas-message-britons/",
+          "title": "Prince Harry and Meghan’s children have a Christmas message for Britons",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2Hq-U-5fcFrtGwKyqvFsn6n4EaEIP9xve-3melzFeXEunniGHITgaz4vqwUg"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW380h4ZADfLgdsC_UCtfEkIGXItX8QcGf-pszJLcCZhxeZE3qD1Q-iIWzvj4"
         }
       ]
     },
     {
-      "query": "dylan rourke",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T19:20:00Z",
+      "query": "enzo fernández",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T20:20:00Z",
       "related_news_urls": [
-        "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/"
+        "https://www.infobae.com/deportes/2026/12/08/una-gloria-del-manchester-city-apunto-contra-enzo-fernandez-como-el-hijo-del-entrenador-y-lanzo-un-acido-analisis-sobre-el-argentino/",
+        "https://www.marca.com/futbol/premier-league/2026/12/07/nasri-cherki-compite-hijo-maresca.html",
+        "https://www.losandes.com.ar/deportes/enzo-fernandez-fue-duramente-criticado-inglaterra-hay-mucha-mas-magia-rayan-cherki-n6017165"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyg8OitvjV7NaVKGgvqV76imFdgFi2hto4OVcH74MtK6nrUWqRbsmvPWZ7738",
-      "image_credit": "Variety",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn5MQmzRMrgeK3vWJOOggEgctpZaTDINoREIVnUKDmz7MU13UeiT6Pg_G8QCA",
+      "image_credit": "Infobae",
       "news": [
         {
-          "url": "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/",
-          "title": "‘GTA 6’: Jason and Lucia Actors Manni Perez, Dylan Rourke Sign With UTA (EXCLUSIVE)",
-          "publisher": "Variety",
+          "url": "https://www.infobae.com/deportes/2026/12/08/una-gloria-del-manchester-city-apunto-contra-enzo-fernandez-como-el-hijo-del-entrenador-y-lanzo-un-acido-analisis-sobre-el-argentino/",
+          "title": "Una gloria del Manchester City apuntó contra Enzo Fernández como el “hijo del entrenador” y lanzó un ácido análisis sobre el argentino",
+          "publisher": "Infobae",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyg8OitvjV7NaVKGgvqV76imFdgFi2hto4OVcH74MtK6nrUWqRbsmvPWZ7738"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn5MQmzRMrgeK3vWJOOggEgctpZaTDINoREIVnUKDmz7MU13UeiT6Pg_G8QCA"
+        },
+        {
+          "url": "https://www.marca.com/futbol/premier-league/2026/12/07/nasri-cherki-compite-hijo-maresca.html",
+          "title": "Nasri: \"Cherki compite contra el 'hijo' de Maresca\"",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSH8IPIehK9RevOq6j1O4vyVdt6Qvjnsjxugd_r_rFr00K2K_wkNHMb8C2WknI"
+        },
+        {
+          "url": "https://www.losandes.com.ar/deportes/enzo-fernandez-fue-duramente-criticado-inglaterra-hay-mucha-mas-magia-rayan-cherki-n6017165",
+          "title": "Enzo Fernández fue duramente criticado en Inglaterra: Hay mucha más magia en Rayan Cherki",
+          "publisher": "Los Andes",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc_Vt1Phc6-5AnligwzZpVQZItBhcuSbh1IueM057nJjYasRs0QO-5k6cB7Qk"
         }
       ]
     }
