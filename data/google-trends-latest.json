@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T02:32:13.778337Z",
+  "checked_at": "2026-12-08T03:01:07.083917Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "klay thompson",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T02:10:00Z",
+      "query": "seahawks coach",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T02:40:00Z",
       "related_news_urls": [
-        "https://bleacherreport.com/articles/25542839-klay-thompson-injured-latest-heat-stars-ankle-after-exiting-vs-pacers-amid-giannis-absence",
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/gsw-starts-curry-podz-lendeborg-santos-green",
-        "https://www.sportsnet.ca/nba/article/heats-klay-thompson-exits-vs-pacers-with-ankle-injury/"
+        "https://www.coloradoan.com/story/sports/csu/2026/12/05/fired-colorado-state-football-coach-jim-mora-accused-of-similar-conduct-at-uconn-ucla/93094708007/",
+        "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+        "https://www.denverpost.com/2026/12/05/jim-mora-lawsuit-csu-rams-football-tony-frank/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIRNnMPrXKeJVZdK7Kr66DSD7JCU1n0ahfxUtDqdgWkMYeDVg4nTskFhduruE",
-      "image_credit": "Bleacher Report",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53jHUv-XpzBpNEju4Nx_jHZjbq4teWrVgKlVwAQEQc4kSCuRSypR1tjctj5M",
+      "image_credit": "The Coloradoan",
       "news": [
         {
-          "url": "https://bleacherreport.com/articles/25542839-klay-thompson-injured-latest-heat-stars-ankle-after-exiting-vs-pacers-amid-giannis-absence",
-          "title": "Klay Thompson Injured, Latest on Heat Star's Ankle After Exiting vs. Pacers Amid Giannis Absence",
-          "publisher": "Bleacher Report",
+          "url": "https://www.coloradoan.com/story/sports/csu/2026/12/05/fired-colorado-state-football-coach-jim-mora-accused-of-similar-conduct-at-uconn-ucla/93094708007/",
+          "title": "Claims cited by CSU in Jim Mora's firing were alleged at UConn, UCLA",
+          "publisher": "The Coloradoan",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIRNnMPrXKeJVZdK7Kr66DSD7JCU1n0ahfxUtDqdgWkMYeDVg4nTskFhduruE"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53jHUv-XpzBpNEju4Nx_jHZjbq4teWrVgKlVwAQEQc4kSCuRSypR1tjctj5M"
         },
         {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/gsw-starts-curry-podz-lendeborg-santos-green",
-          "title": "GSW starts Curry, Podz, Lendeborg, Santos, Green",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShH2I1tIPRSReTFo0GlGk5hKJ6FCx1UeSYXdb5hrKbLmjbVdAZmI29PDalaM8"
-        },
-        {
-          "url": "https://www.sportsnet.ca/nba/article/heats-klay-thompson-exits-vs-pacers-with-ankle-injury/",
-          "title": "Heat's Klay Thompson exits vs. Pacers with ankle injury",
-          "publisher": "Sportsnet.ca",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlygJahYjKqwY1sTc1pDE3x-iquTfdw-z1u7zqJOhkh9ZxPj2IW3G_1FZdiLs"
-        }
-      ]
-    },
-    {
-      "query": "hegseth",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-08T02:10:00Z",
-      "related_news_urls": [
-        "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70",
-        "https://www.yahoo.com/news/articles/pentagon-readies-ukraine-aid-halt-015423289.html",
-        "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRajJ9o2kIyesOCFSJo62wOLPOZl1txRNd5sEKrUvCWF5vKCJ9P69OfD6IInPQ",
-      "image_credit": "WSJ",
-      "news": [
-        {
-          "url": "https://www.wsj.com/politics/policy/trump-government-shutdown-military-foreign-aid-35ef9d70",
-          "title": "Exclusive | Hegseth Drafts Order to Halt Ukraine Aid, Pull Troops From Europe in Event of Shutdown",
-          "publisher": "WSJ",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRajJ9o2kIyesOCFSJo62wOLPOZl1txRNd5sEKrUvCWF5vKCJ9P69OfD6IInPQ"
-        },
-        {
-          "url": "https://www.yahoo.com/news/articles/pentagon-readies-ukraine-aid-halt-015423289.html",
-          "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcxNL3T57f4UlaPXSna82s5lHPjCndeQGEKgKkgIRweEQTGII-E6v_TfrPri0"
-        },
-        {
-          "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
-          "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk3UmOjshcDsQvk-Tk3lCIBZtC0edpbG1lRwXLXlHLuiP42_8OakeqRfX5ti0"
-        }
-      ]
-    },
-    {
-      "query": "avengers doomsday",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-08T02:00:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/news/articles/cqy4j193jz18o",
-        "https://people.com/robert-downey-jr-and-wife-susan-are-all-smiles-at-avengers-event-12353091",
-        "https://pagesix.com/2026/12/07/photos/avengers-doomsday-london-premiere-see-red-carpet-pics-of-florence-pugh-robert-downey-jr-and-more/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2UGy5tkxMM5L5QmD1q03r1U3zlrx1vRP6j0b9G3QBWsyX6OUK4vlkJU0WFDA",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/news/articles/cqy4j193jz18o",
-          "title": "Stars of Avengers: Doomsday keep it spoiler-free at UK fan event",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2UGy5tkxMM5L5QmD1q03r1U3zlrx1vRP6j0b9G3QBWsyX6OUK4vlkJU0WFDA"
-        },
-        {
-          "url": "https://people.com/robert-downey-jr-and-wife-susan-are-all-smiles-at-avengers-event-12353091",
-          "title": "Robert Downey Jr. and Wife Susan Are All Smiles at Avengers: Doomsday Fan Event in London",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_vMyy8F3C_b9yEqp4DBT7BkAC53OhP2TIefG67fTmP7fDlTkmUiXv68INfOQ"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/07/photos/avengers-doomsday-london-premiere-see-red-carpet-pics-of-florence-pugh-robert-downey-jr-and-more/",
-          "title": "‘Avengers: Doomsday’ London premiere: See pics of Florence Pugh, Robert Downey Jr. and more on the red carpet",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_d4Xf6Y2FybFgZ4aA5ERBjvme2McR9dn3XWXKETd1pd9mVKL9_o6dcM0NFos"
-        }
-      ]
-    },
-    {
-      "query": "cooper kupp",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T02:00:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/jadarian-price-cooper-kupp-downgrade-on-friday",
-        "https://dknetwork.draftkings.com/2026/12/07/cooper-kupp-receiving-yards-pick-for-seahawks-vs-cowboys/",
-        "https://sports.yahoo.com/nfl/articles/seahawks-coach-mike-macdonald-clears-084824680.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDv0X28d7DztRvHmUBvRj-5IVPHpKQZ-mnfpqAJjx786mpHEg6jVtcRlEdDG0",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-04/jadarian-price-cooper-kupp-downgrade-on-friday",
-          "title": "Jadarian Price, Cooper Kupp downgrade on Friday",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDv0X28d7DztRvHmUBvRj-5IVPHpKQZ-mnfpqAJjx786mpHEg6jVtcRlEdDG0"
-        },
-        {
-          "url": "https://dknetwork.draftkings.com/2026/12/07/cooper-kupp-receiving-yards-pick-for-seahawks-vs-cowboys/",
-          "title": "Cooper Kupp Receiving Yards Pick for Seahawks vs. Cowboys",
-          "publisher": "DraftKings Network",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWqXFu0P2Z1ZZyVgoHAUDykaq7G-LqHDTobAsH601mCnQiW88DmsOZmXAWBHU"
-        },
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/seahawks-coach-mike-macdonald-clears-084824680.html",
-          "title": "Seahawks Coach Mike Macdonald Clears Up Cooper Kupp’s Status Before Cowboys Game",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEm6yOwA3x2_jWxBirYu58gOqoigCcVs8nm20aV1HOMqH6D-iF45HVcVXG048"
-        }
-      ]
-    },
-    {
-      "query": "drew lock",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T02:00:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
-        "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4",
-        "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-jalen-milroe-qb-situation-behind-sam-darnold"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDzRZyG3UpJmoTEneyjcNanlT14UpgpGd5bWyvolqyKJRjoJtkJL5pNu5R9NI",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
-          "title": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026",
+          "url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
+          "title": "Jim Mora sues Colorado State, alleges school used false claims to fire him",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDzRZyG3UpJmoTEneyjcNanlT14UpgpGd5bWyvolqyKJRjoJtkJL5pNu5R9NI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU6US95IcN1yNpcPvfgdcpJU47RSmiPxbGu2ZEMOQavmbvRkL4hKn4FdX3xBc"
         },
         {
-          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-4",
-          "title": "NFL news roundup: Seahawks QB Drew Lock to have season-ending elbow surgery",
-          "publisher": "NFL.com",
+          "url": "https://www.denverpost.com/2026/12/05/jim-mora-lawsuit-csu-rams-football-tony-frank/",
+          "title": "Keeler: Jim Mora lawsuit makes CSU Rams football job look radioactive. Tony Frank explains why he blew it up.",
+          "publisher": "The Denver Post",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6v-iv6QUTx1ICdMYzw1ULFOTWyhKWRWRvhwTTvPBbIBZXdKvBkyfcHn3g13s"
-        },
-        {
-          "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-jalen-milroe-qb-situation-behind-sam-darnold",
-          "title": "Who’s the backup? Seahawks coach details QB situation behind Sam Darnold",
-          "publisher": "Seattle Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6RiAAHR-VNW2jGWN0xZgK0nsUdsPe3HqXxMeAEY9S_2ngC1pjWU6AHyr_JwE"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI1gskEden6N6xmM0opfPVtTeUVZEGnO28xOXnBMBGryqFXmCLhzVce9edO8M"
         }
       ]
     },
     {
-      "query": "lamar odom",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T02:00:00Z",
-      "related_news_urls": [
-        "https://www.usmagazine.com/entertainment/news/lamar-odom-makes-rare-comment-about-his-kids-after-documentary/",
-        "https://www.yahoo.com/entertainment/tv/articles/brandi-glanville-lamar-odom-join-161127228.html",
-        "https://www.aol.com/articles/lamar-odom-brandi-glanville-goat-201049000.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBvkhpayrIR7FagMF9mOx3noXjMegPwlQ0rzGSR7EyHLrJ5HD-vcSynONR-Z4",
-      "image_credit": "Us Weekly",
-      "news": [
-        {
-          "url": "https://www.usmagazine.com/entertainment/news/lamar-odom-makes-rare-comment-about-his-kids-after-documentary/",
-          "title": "Lamar Odom Makes Rare Comment About His Kids After Their Appearance in His Documentary",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBvkhpayrIR7FagMF9mOx3noXjMegPwlQ0rzGSR7EyHLrJ5HD-vcSynONR-Z4"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/brandi-glanville-lamar-odom-join-161127228.html",
-          "title": "Brandi Glanville & Lamar Odom Join Forces in Questionable TV Venture",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSObFkCO5nPslvReSBmtIa0f4yrlWRdgpqxmJifR8eOBKKAe_bU-LH3e4ZZuWc"
-        },
-        {
-          "url": "https://www.aol.com/articles/lamar-odom-brandi-glanville-goat-201049000.html",
-          "title": "Lamar Odom and Brandi Glanville Do Goat Yoga in New Show",
-          "publisher": "AOL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrvpKXGV_BPa-EFSsB4AubYy5env9H5DjLlyRV5VC_FKrMssLJ8MOmmy3epCw"
-        }
-      ]
-    },
-    {
-      "query": "brandon miller",
+      "query": "adam lambert",
       "approx_searches": "1000+",
-      "published_at": "2026-12-08T02:00:00Z",
+      "published_at": "2026-12-08T02:40:00Z",
       "related_news_urls": [
-        "https://sports.yahoo.com/nba/articles/hornets-brandon-miller-really-struggling-171302333.html",
-        "https://sports.ndtv.com/us/nba/brandon-miller-fires-back-at-hornets-fan-over-209m-contract-12402848",
-        "https://www.si.com/nba/hornets/onsi/the-charlotte-hornets-have-a-major-brandon-miller-problem-for-now"
+        "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
+        "https://www.theatermania.com/news/review-raul-esparza-brings-sexy-back-to-broadway-in-galileo_1861356/",
+        "https://newyorktheater.me/2026/12/06/galileo-broadway-review/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8YNZWOMvaa3Q343iJ8m0MjqkwNkowgG808677tOVLyPaMFlJ2OfQFW-VulCQ",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nba/articles/hornets-brandon-miller-really-struggling-171302333.html",
-          "title": "Hornets' Brandon Miller Really Struggling With Jumper This Season",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8YNZWOMvaa3Q343iJ8m0MjqkwNkowgG808677tOVLyPaMFlJ2OfQFW-VulCQ"
-        },
-        {
-          "url": "https://sports.ndtv.com/us/nba/brandon-miller-fires-back-at-hornets-fan-over-209m-contract-12402848",
-          "title": "Brandon Miller Fires Back At Hornets Fan Over $209M Contract",
-          "publisher": "NDTV Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3hCFceZ86XsqqppoKsEhdlOcHfIeFXpHf4T9hcw7kRJMWKF7u0NH5S6P1ltQ"
-        },
-        {
-          "url": "https://www.si.com/nba/hornets/onsi/the-charlotte-hornets-have-a-major-brandon-miller-problem-for-now",
-          "title": "The Charlotte Hornets Have a Major Brandon Miller Problem... For Now",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7A6GaHlLNAVdnLQ1pCmwbs77OxeYhmOkJ2LozdxweYssp_H4mwEigpTSOsRM"
-        }
-      ]
-    },
-    {
-      "query": "caleb downs",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T02:00:00Z",
-      "related_news_urls": [
-        "https://cowboyswire.usatoday.com/story/sports/nfl/cowboys/2026/12/07/cowboys-joey-porter-caleb-downs-talk-practice-rituals/93125795007/",
-        "https://www.si.com/nfl/cowboys/onsi/cowboys-cb-joey-porter-jr-rips-steelers-facilities-while-comparing-to-dallas",
-        "https://www.pennlive.com/steelers/2026/12/former-pittsburgh-steelers-star-rips-teams-facility-its-just-terrible.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFpsztxyjcqtXChmjwiPL3dhj-yXk4PB77zmERT9Uxj7B0sUkio2T8-MJvu6g",
-      "image_credit": "Cowboys Wire",
-      "news": [
-        {
-          "url": "https://cowboyswire.usatoday.com/story/sports/nfl/cowboys/2026/12/07/cowboys-joey-porter-caleb-downs-talk-practice-rituals/93125795007/",
-          "title": "Joey Porter schools Caleb Downs on how a physical NFL team practices",
-          "publisher": "Cowboys Wire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFpsztxyjcqtXChmjwiPL3dhj-yXk4PB77zmERT9Uxj7B0sUkio2T8-MJvu6g"
-        },
-        {
-          "url": "https://www.si.com/nfl/cowboys/onsi/cowboys-cb-joey-porter-jr-rips-steelers-facilities-while-comparing-to-dallas",
-          "title": "Cowboys CB Joey Porter Jr. Rips Steelers Facilities While Comparing to Dallas",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmWKDORbZOHts1Ad5YEbm8xLmHpn-XU4qZqla6NxNW97D3spwfnD8-sSnCp_k"
-        },
-        {
-          "url": "https://www.pennlive.com/steelers/2026/12/former-pittsburgh-steelers-star-rips-teams-facility-its-just-terrible.html",
-          "title": "Former Pittsburgh Steelers star rips team’s facility: ‘It’s just terrible’",
-          "publisher": "PennLive.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTDCKv480M5ZWo32FlHzZ7NiVKeGwHDb3GtKdS7MVl87fSWOYNhZuiysCXERw"
-        }
-      ]
-    },
-    {
-      "query": "is cooper kupp playing today",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T02:00:00Z",
-      "related_news_urls": [
-        "https://www.seahawks.com/news/seahawks-vs-cowboys-week-13-inactives",
-        "https://www.seattletimes.com/sports/seahawks/quenton-nelson-ready-to-play-on-seahawks-ever-changing-offensive-line/",
-        "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-rule-out-4-players-vs-cowboys"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUPBIa53V9I3x9gjgTnJ64dLof2GYXxp5fHvN7-AAbOqXkmmg5NDs76pp5kw",
-      "image_credit": "Seattle Seahawks",
-      "news": [
-        {
-          "url": "https://www.seahawks.com/news/seahawks-vs-cowboys-week-13-inactives",
-          "title": "Seahawks vs. Cowboys Week 13 Inactives",
-          "publisher": "Seattle Seahawks",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUPBIa53V9I3x9gjgTnJ64dLof2GYXxp5fHvN7-AAbOqXkmmg5NDs76pp5kw"
-        },
-        {
-          "url": "https://www.seattletimes.com/sports/seahawks/quenton-nelson-ready-to-play-on-seahawks-ever-changing-offensive-line/",
-          "title": "Quenton Nelson ‘ready to play’ on Seahawks’ ever-changing offensive line",
-          "publisher": "The Seattle Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTS96iT4riqRqj8vN6Aasvd_H40yVpRv4Snu0vVa7zuT_9Bx_0AjUk8rOzsOHA"
-        },
-        {
-          "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/injury-report-seattle-seahawks-rule-out-4-players-vs-cowboys",
-          "title": "Injury Report: Seahawks rule out 4 players vs Cowboys",
-          "publisher": "Seattle Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjFwHmIHmkRazQgu0cE5l9vwdUYF5beVUKtubmtlwppnPACkEqN4PrucVta8E"
-        }
-      ]
-    },
-    {
-      "query": "us canada military exercise exclusion",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T02:00:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-        "https://www.newsweek.com/pentagon-accuses-canada-military-neglect-billion-defense-plans-12786145",
-        "https://www.thestar.com/opinion/contributors/is-canada-safer-keeping-its-distance-from-washington/article_fdf9d80b-42dd-4b65-a2a2-0e315b243545.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRto8nBgHr4F5Ywu7F6HYM-7PIcm7YcqOVMZvIfl80HHgbxju31pB-qvGu7rZo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRAK0KvJ8rywPyEd-q-6Zpc1mq-3fVLsQneFyOsE4qwrJthcP2AG4mXPq14Y8",
       "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-          "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+          "url": "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
+          "title": "‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRto8nBgHr4F5Ywu7F6HYM-7PIcm7YcqOVMZvIfl80HHgbxju31pB-qvGu7rZo"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRAK0KvJ8rywPyEd-q-6Zpc1mq-3fVLsQneFyOsE4qwrJthcP2AG4mXPq14Y8"
         },
         {
-          "url": "https://www.newsweek.com/pentagon-accuses-canada-military-neglect-billion-defense-plans-12786145",
-          "title": "Pentagon Accuses Canada of Military Neglect Amid $28 Billion Defense Plans",
-          "publisher": "Newsweek",
+          "url": "https://www.theatermania.com/news/review-raul-esparza-brings-sexy-back-to-broadway-in-galileo_1861356/",
+          "title": "Review: Raúl Esparza Brings Sexy Back to Broadway in Galileo",
+          "publisher": "TheaterMania",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTq9vbY8LudCDTSJBv891_TYyuLtZs8JYUU2SRntkyTdmK52vaDSSKgetX_-iI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVajyvD453hL8v1t0mMLJ2MJd5S3ifwdN4C6lxVHkjbx3QjjpzL0L-0muq9XY"
         },
         {
-          "url": "https://www.thestar.com/opinion/contributors/is-canada-safer-keeping-its-distance-from-washington/article_fdf9d80b-42dd-4b65-a2a2-0e315b243545.html",
-          "title": "Katharine Lake Berz: Is Canada safer keeping its distance from Washington?",
-          "publisher": "Toronto Star",
+          "url": "https://newyorktheater.me/2026/12/06/galileo-broadway-review/",
+          "title": "Galileo Broadway Review",
+          "publisher": "newyorktheater.me",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJhOubpb45Uo5KYl2eYVjL-uUuafN_dElYuFspCKgGlbysrzTFLGvp568wKBU"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTDpM3ZAc8K_AgIuET_DXG6aqkUZZNzZaHr2t_RrfWW6-Pcjg-wXrjZGhHzG8"
+        }
+      ]
+    },
+    {
+      "query": "macaulay culkin",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T02:30:00Z",
+      "related_news_urls": [
+        "https://people.com/home-alone-behind-the-scenes-facts-you-didnt-know-12238648",
+        "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
+        "https://sports.yahoo.com/nfl/articles/little-steven-just-realized-bengals-140458893.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9t_Cps91yWs4UGc10oDI2uaJgxB82xvhpFU7jsj2mSMGHqs_wWaAarFmqSY0",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/home-alone-behind-the-scenes-facts-you-didnt-know-12238648",
+          "title": "23 ‘Home Alone’ Behind-The-Scenes Facts You Didn’t Know That Make the Movie Even Better",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9t_Cps91yWs4UGc10oDI2uaJgxB82xvhpFU7jsj2mSMGHqs_wWaAarFmqSY0"
+        },
+        {
+          "url": "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
+          "title": "\"I Was Today Years Old\": Fans Notice Hidden Clue In ‘Home Alone' That Reveals Why Kevin Got Left Behind",
+          "publisher": "Yahoo Lifestyle Canada",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbJXzrJD7jqoNZqxhSNSYeEQqlDgF-zttly7rpzOk1wyYWUhSukAAT7JFf5gY"
+        },
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/little-steven-just-realized-bengals-140458893.html",
+          "title": "Little Steven just realized Bengals’ Joe Burrow and Macaulay Culkin look alike",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzP2WQ1x-PqX7OzKga240cqDFQ2N1dQ35wsLkyEqg1KHUjOhLlNvBYH2T9vps"
+        }
+      ]
+    },
+    {
+      "query": "boomer esiason",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T02:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/kayvon-thibodeaux-horrendous-doesn-t-001342814.html",
+        "https://www.audacy.com/wfan/video/boomer-went-off-on-kayvon-thibodeaux-xc37mr2",
+        "https://www.hitc.com/invisible-new-york-giants-fans-rage-at-struggling-defensive-star-who-was-outplayed-by-von-miller/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3ZtiLJWr2Yn37sAVfHBmsMln_1d2z_nhQ9XpJ6_sHA-LGbYG9cAN92QlPLFM",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/kayvon-thibodeaux-horrendous-doesn-t-001342814.html",
+          "title": "‘Kayvon Thibodeaux Is Horrendous,’ ‘He Doesn’t Do Anything’ — Ex-NFL MVP Doesn’t Hold Back on Giants’ Defense After Week 13 Loss vs. 49ers",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3ZtiLJWr2Yn37sAVfHBmsMln_1d2z_nhQ9XpJ6_sHA-LGbYG9cAN92QlPLFM"
+        },
+        {
+          "url": "https://www.audacy.com/wfan/video/boomer-went-off-on-kayvon-thibodeaux-xc37mr2",
+          "title": "Boomer WENT OFF on Kayvon Thibodeaux",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgj-zRw5oRhbCfEZwUlnvNeoVALCh6gEVl4_wf17Asu2Rgm6VdWy8_xlyPgS4"
+        },
+        {
+          "url": "https://www.hitc.com/invisible-new-york-giants-fans-rage-at-struggling-defensive-star-who-was-outplayed-by-von-miller/",
+          "title": "'Invisible' - New York Giants fans rage at struggling defensive star who was outplayed by Von Miller",
+          "publisher": "HITC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFs5K-eMhjU5VnKrYfRLRC2KxLDdGLXuP3pMMhFCjEBDbEtzinVNoq9McXCLw"
+        }
+      ]
+    },
+    {
+      "query": "skip bayless",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T02:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gio-lopezs-transfer-to-wake-forest-from-bill-belichicks-unc-pays-off",
+        "https://www.usatoday.com/story/sports/high-school/football/2026/12/05/gio-lopez-acc-champion-wake-forest-qb-played-high-school-football/93104911007/",
+        "https://www.wxii12.com/article/wake-forest-gio-lopez-interview-acc-championship/74618072"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5Y3NYFgfxp9LO7cw9uBtKmuuN-pLUtnzk1tcHUzJtZg01zO58um1orySD600",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gio-lopezs-transfer-to-wake-forest-from-bill-belichicks-unc-pays-off",
+          "title": "Gio Lopez’s transfer to Wake Forest from Bill Belichick’s UNC pays off",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5Y3NYFgfxp9LO7cw9uBtKmuuN-pLUtnzk1tcHUzJtZg01zO58um1orySD600"
+        },
+        {
+          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/05/gio-lopez-acc-champion-wake-forest-qb-played-high-school-football/93104911007/",
+          "title": "Gio Lopez high school: Where ACC champion Wake Forest QB played high school football",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx_tATe3sfRE65eaIlizCSzeKbcVRqhf0CcpyS0smRIx970SEg31hZMkPqdYo"
+        },
+        {
+          "url": "https://www.wxii12.com/article/wake-forest-gio-lopez-interview-acc-championship/74618072",
+          "title": "Wake Forest star QB Gio Lopez opens up about what shaped him as an athlete",
+          "publisher": "WXII",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5ea4V9sPkLZY0AsZyBnfP7pHsQaJg5xG8tZgWcz-8HDdO9IZWUhDnecn6fnM"
+        }
+      ]
+    },
+    {
+      "query": "brian fleury",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T02:30:00Z",
+      "related_news_urls": [
+        "https://sports.yahoo.com/nfl/articles/seattle-seahawks-mike-mcdaniel-brian-214927914.html",
+        "https://www.profootballrumors.com/2026/12/seahawks-oc-brian-fleury-on-hot-seat",
+        "https://www.fieldgulls.com/seattle-seahawks-discussion/181372/seahawks-reporter-andrew-destin-weighs-in-brian-fleury-future-inflection-point"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl6h_wPPN31mM3EKD0iJfQKuKZSTKh6xILJXl2Jg8aJgEJOY5X_-THDxA7i7I",
+      "image_credit": "Yahoo Sports",
+      "news": [
+        {
+          "url": "https://sports.yahoo.com/nfl/articles/seattle-seahawks-mike-mcdaniel-brian-214927914.html",
+          "title": "Seattle Seahawks: Mike McDaniel or Brian Fleury for Offensive Coordinator?",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl6h_wPPN31mM3EKD0iJfQKuKZSTKh6xILJXl2Jg8aJgEJOY5X_-THDxA7i7I"
+        },
+        {
+          "url": "https://www.profootballrumors.com/2026/12/seahawks-oc-brian-fleury-on-hot-seat",
+          "title": "Seahawks OC Brian Fleury On Hot Seat?",
+          "publisher": "ProFootballRumors.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStlDsrkZXJNPY6lIn-mbG_YQ0EZ88OchJq2HYw-t3_uwzmBSN_h8hF4MW-Meo"
+        },
+        {
+          "url": "https://www.fieldgulls.com/seattle-seahawks-discussion/181372/seahawks-reporter-andrew-destin-weighs-in-brian-fleury-future-inflection-point",
+          "title": "Seahawks beat reporter: ‘I just don’t see’ how Brian Fleury comes back next year",
+          "publisher": "Field Gulls",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSssijac983SlhzsKSR3KeQkZa_aEzKr2NbrvEw0seNa7a0dm9Xa31C4KNXGEs"
+        }
+      ]
+    },
+    {
+      "query": "coby white",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T02:30:00Z",
+      "related_news_urls": [
+        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/mia-starts-mitchell-klay-larsson-portis-bam",
+        "https://www.livescore.com/en/news/football/mls/finally-back-dennis-schrder-set-for-charlotte-hornets-comeback-goal/",
+        "https://www.rotowire.com/basketball/headlines/coby-white-injury-might-not-play-monday-542547"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCH6Xs9O8ZcIEU49RRuTllskVgeQcY5_6t0KKUnqSBbRGRIMc-WTPMaaQle_8",
+      "image_credit": "NBC Sports",
+      "news": [
+        {
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/mia-starts-mitchell-klay-larsson-portis-bam",
+          "title": "MIA starts Mitchell, Klay, Larsson, Portis, Bam",
+          "publisher": "NBC Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCH6Xs9O8ZcIEU49RRuTllskVgeQcY5_6t0KKUnqSBbRGRIMc-WTPMaaQle_8"
+        },
+        {
+          "url": "https://www.livescore.com/en/news/football/mls/finally-back-dennis-schrder-set-for-charlotte-hornets-comeback-goal/",
+          "title": "\"Finally back\": Dennis Schröder set for Charlotte Hornets comeback",
+          "publisher": "LiveScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHw9IyT0aK7_pPJDUM4lXu2msDkp4MWkAsAElSsnc0Icl0HtGJVI6TK29FhMo"
+        },
+        {
+          "url": "https://www.rotowire.com/basketball/headlines/coby-white-injury-might-not-play-monday-542547",
+          "title": "Coby White Injury: Might not play Monday",
+          "publisher": "RotoWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEAY_7Rk_ZZreANgtRlFse59cEVw6EU-HNOI2IMTC-A-CH-Jcxj48X_5Avtxk"
+        }
+      ]
+    },
+    {
+      "query": "luke evangelista",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T02:30:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/devils/video/evangelista-post-raw-12-3-26-6409245256112",
+        "https://www.fantasypros.com/nhl/news/625034/luke-evangelista-scores-two-goals-saturdays-win-over-penguins.php",
+        "https://www.espn.com/video/clip/_/id/50696432/luke-evangelista-lights-lamp-devils"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgzkU6N6fhq0rp-n0c9bFyA5c5XQlzbuM0Te0b6rUTOp7om4xm-hBg0EtXIr4",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/devils/video/evangelista-post-raw-12-3-26-6409245256112",
+          "title": "Evangelista | POST-RAW 12.3.26",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgzkU6N6fhq0rp-n0c9bFyA5c5XQlzbuM0Te0b6rUTOp7om4xm-hBg0EtXIr4"
+        },
+        {
+          "url": "https://www.fantasypros.com/nhl/news/625034/luke-evangelista-scores-two-goals-saturdays-win-over-penguins.php",
+          "title": "Luke Evangelista scores two goals in Saturday's win over Penguins",
+          "publisher": "FantasyPros",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtYS_oUyLPojOx7Vaz4YC1hMI1WDkUwB-nVFm3j9qC1DWjV5NArLcbLocKOv4"
+        },
+        {
+          "url": "https://www.espn.com/video/clip/_/id/50696432/luke-evangelista-lights-lamp-devils",
+          "title": "Luke Evangelista lights the lamp for Devils",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYZpGjDBU9LeT-uJWCWriYA4dFZ82bGBPnA0Wvo-TnfmighM8MhkFyRXpCy6s"
+        }
+      ]
+    },
+    {
+      "query": "alabama state basketball",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T02:30:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/basketball/alabama-state-hornets-vs-oklahoma-sooners-prediction-odds-2026-12-07/",
+        "https://www.bleachernation.com/picks/2026/12/07/swac-basketball-predictions-computer-picks-and-best-bets-december-8/",
+        "https://bvmsports.com/2026/12/06/sooners-return-to-action-monday-against-alabama-state/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/alabama-state-hornets-vs-oklahoma-sooners-prediction-odds-2026-12-07/",
+          "title": "Alabama State vs Oklahoma Prediction, Picks & Odds | 07 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
+        },
+        {
+          "url": "https://www.bleachernation.com/picks/2026/12/07/swac-basketball-predictions-computer-picks-and-best-bets-december-8/",
+          "title": "SWAC Basketball Predictions, Computer Picks and Best Bets | December 8",
+          "publisher": "Bleacher Nation",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp7KQtZmbabYna2kjo1o4ZEX_LAiFWaEqHDkEYt1twqCEYr4Wz-kESJ0A3E1I"
+        },
+        {
+          "url": "https://bvmsports.com/2026/12/06/sooners-return-to-action-monday-against-alabama-state/",
+          "title": "Sooners Return to Action Monday Against Alabama State",
+          "publisher": "BVM Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOM-cJnoEfvSY5zZM8Ce10S1Xn3PKTm5DxAT9r4rcvfHYn71TWrxn0tLFYr3s"
+        }
+      ]
+    },
+    {
+      "query": "christine selling sunset",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T02:30:00Z",
+      "related_news_urls": [
+        "https://www.realtor.com/news/reality-tv/selling-sunset-christine-quinn-opens-up-engagement-thomas-mcgarrity/",
+        "https://www.scmp.com/magazines/style/people/celebrities/article/3377135/meet-christine-quinns-fiance-thomas-mcgarrity-who-proposed-selling-sunset",
+        "https://www.usmagazine.com/celebrity-news/news/selling-sunsets-christine-quinn-breaks-silence-on-tommy-engagement/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGyQK1zKCueqnYtqUu6xjCvRq8riQ_kNi_Ua0AgLYjkK9gUhD6qNozazsXcrQ",
+      "image_credit": "Realtor.com",
+      "news": [
+        {
+          "url": "https://www.realtor.com/news/reality-tv/selling-sunset-christine-quinn-opens-up-engagement-thomas-mcgarrity/",
+          "title": "‘Selling Sunset’ Star Christine Quinn Shares Sweet Details of Thomas McGarrity’s Proposal—and Reveals Why Her Ongoing Divorce Gave Her Pause",
+          "publisher": "Realtor.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGyQK1zKCueqnYtqUu6xjCvRq8riQ_kNi_Ua0AgLYjkK9gUhD6qNozazsXcrQ"
+        },
+        {
+          "url": "https://www.scmp.com/magazines/style/people/celebrities/article/3377135/meet-christine-quinns-fiance-thomas-mcgarrity-who-proposed-selling-sunset",
+          "title": "Meet Selling Sunset Christine Quinn’s fiancé, Thomas McGarrity",
+          "publisher": "South China Morning Post",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT60bz7NNFcOtU_PHhjRKkZrq5vLsEizoqFRLBmb4949fgBQYpQH7k_kEMC6pY"
+        },
+        {
+          "url": "https://www.usmagazine.com/celebrity-news/news/selling-sunsets-christine-quinn-breaks-silence-on-tommy-engagement/",
+          "title": "Selling Sunset’s Christine Quinn Breaks Silence on Thomas McGarrity Engagement: ‘Wasn’t Expecting It’",
+          "publisher": "Us Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9FtRk7OrhL56zK--5OJD6cLihltHwL0_G3aBNvRw0wdFy1SoLE863PsgQyGs"
         }
       ]
     }
