@@ -2,9 +2,25 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-08T22:32:55.624239Z",
+  "checked_at": "2026-12-08T23:03:58.897747Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
+    {
+      "id": "dszTk9fUmYA",
+      "title": "Star Wars: Starfighter",
+      "video_id": "dszTk9fUmYA",
+      "video_title": "Star Wars: Starfighter Teaser Trailer (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-11-30T17:44:07Z",
+      "source_url": "https://www.youtube.com/watch?v=dszTk9fUmYA",
+      "poster": "https://i.ytimg.com/vi/dszTk9fUmYA/hqdefault.jpg",
+      "google_trending": true,
+      "trend_query": "star wars: starfighter",
+      "trend_checked_at": "2026-12-08T23:01:20.692010Z",
+      "trend_published_at": "2026-12-08T22:40:00Z",
+      "approx_searches": "200+"
+    },
     {
       "id": "EVpDHKCbmlQ",
       "title": "Avengers: Doomsday",
@@ -403,18 +419,6 @@
       "published_at": "2026-11-30T20:03:15Z",
       "source_url": "https://www.youtube.com/watch?v=CEtSYZC37Eg",
       "poster": "https://i.ytimg.com/vi/CEtSYZC37Eg/hqdefault.jpg",
-      "google_trending": false
-    },
-    {
-      "id": "dszTk9fUmYA",
-      "title": "Star Wars: Starfighter",
-      "video_id": "dszTk9fUmYA",
-      "video_title": "Star Wars: Starfighter Teaser Trailer (2027)",
-      "kind": "trailer",
-      "publisher": "Rotten Tomatoes Trailers",
-      "published_at": "2026-11-30T17:44:07Z",
-      "source_url": "https://www.youtube.com/watch?v=dszTk9fUmYA",
-      "poster": "https://i.ytimg.com/vi/dszTk9fUmYA/hqdefault.jpg",
       "google_trending": false
     },
     {
