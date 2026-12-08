@@ -3,348 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T23:01:20.692010Z",
+  "checked_at": "2026-12-08T23:30:36.354571Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "tax",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T22:40:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/economy/policy/articles/mamdani-seeks-8-billion-tax-090000871.html",
-        "https://www.politico.com/news/2026/12/07/hochul-wants-to-raise-taxes-mamdanis-allies-say-she-isnt-going-far-enough-01196742",
-        "https://abc7ny.com/post/mayor-zohran-mamdani-proposes-tax-increase-wealthy-new-yorkers/20130996/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9-eKLN_mM630Uhn6QJpAsshU7ns_cW2ro3cGJT-7coHJ_MGGWgRyL-L1u30o",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/economy/policy/articles/mamdani-seeks-8-billion-tax-090000871.html",
-          "title": "Mamdani Seeks $8 Billion Tax Hike on Wall Street and NY’s Rich",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9-eKLN_mM630Uhn6QJpAsshU7ns_cW2ro3cGJT-7coHJ_MGGWgRyL-L1u30o"
-        },
-        {
-          "url": "https://www.politico.com/news/2026/12/07/hochul-wants-to-raise-taxes-mamdanis-allies-say-she-isnt-going-far-enough-01196742",
-          "title": "Hochul wants to raise taxes. Mamdani’s allies say she isn’t going far enough.",
-          "publisher": "Politico",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3ajll01JZB7SECIVmMeIYTNcEPsS-1q5pLyW42jLNFhR_ei3wjY8OV6-VCAA"
-        },
-        {
-          "url": "https://abc7ny.com/post/mayor-zohran-mamdani-proposes-tax-increase-wealthy-new-yorkers/20130996/",
-          "title": "Mayor Zohran Mamdani proposes tax increase on wealthy New Yorkers",
-          "publisher": "ABC7 New York",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIH4HkuSWjXI0zfkxhZzh977DW8msEPF2kdr3eWtPAkU_Z_QEvAlVi0Zy15pM"
-        }
-      ]
-    },
-    {
-      "query": "star wars: starfighter",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T22:40:00Z",
-      "related_news_urls": [
-        "https://www.starwars.com/news/star-wars-starfighter-trailer",
-        "https://www.hollywoodreporter.com/movies/movie-news/star-wars-starfighter-trailer-ryan-gosling-1236766648/",
-        "https://variety.com/2026/film/news/shawn-levy-ryan-gosling-improvisation-star-wars-starfighter-1236965848/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjwHIJc0On3UHlSkZEBbZMfXxOTrM5I8YOEW90r7KULrdFtLUh0EqiA5q-1Wc",
-      "image_credit": "StarWars.com",
-      "news": [
-        {
-          "url": "https://www.starwars.com/news/star-wars-starfighter-trailer",
-          "title": "Star Wars: Starfighter Teaser Trailer and Poster Art",
-          "publisher": "StarWars.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjwHIJc0On3UHlSkZEBbZMfXxOTrM5I8YOEW90r7KULrdFtLUh0EqiA5q-1Wc"
-        },
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/star-wars-starfighter-trailer-ryan-gosling-1236766648/",
-          "title": "‘Star Wars: Starfighter’ Trailer Becomes Most Viewed Lucasfilm Trailer of All Time (Exclusive)",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR6m_WFo0sbnTbOamB_8saC09BxIT0Ah5evyF4ZkYmhVMuKLW8Vy1mX4Bil1s"
-        },
-        {
-          "url": "https://variety.com/2026/film/news/shawn-levy-ryan-gosling-improvisation-star-wars-starfighter-1236965848/",
-          "title": "Shawn Levy on Breaking ‘Star Wars’ ‘Rules’ With ‘Starfighter’ and How Ryan Gosling’s On-Set Improv Shaped His ‘Audacious’ Character",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnbTVQmD29cVp9uFanqRiLOMmooQ8HzpGddXi-0IvoKfQocDxOplXhA4TyGo4"
-        }
-      ]
-    },
-    {
-      "query": "houston basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T22:40:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
-        "https://espnpressroom.com/press-release/jimmy-v-classic-louisville-kentucky-and-marquee-ranked-matchups-headline-espn-mens-college-basketball-programming-dec-8-13/",
-        "https://www.houstonchronicle.com/sports/college/cougars/article/uh-basketball-madison-square-garden-alabama-22568245.php"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ0UTfV8kLqdHIXLidonHmMrBDwt9OSguCuAVaTWWPyzNsGKzkP-GQUCMO8o8",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50714899/jimmy-v-classic-houston-alabama-duke-georgia",
-          "title": "Jimmy V Classic: Analyzing Houston-Alabama, Georgia-Duke",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ0UTfV8kLqdHIXLidonHmMrBDwt9OSguCuAVaTWWPyzNsGKzkP-GQUCMO8o8"
-        },
-        {
-          "url": "https://espnpressroom.com/press-release/jimmy-v-classic-louisville-kentucky-and-marquee-ranked-matchups-headline-espn-mens-college-basketball-programming-dec-8-13/",
-          "title": "‘Jimmy V Classic,' Louisville-Kentucky and marquee ranked matchups headline ESPN men’s college basketball programming, Dec. 8-13",
-          "publisher": "ESPN Press Room",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeQml0aMZQ6BmswUHeU3JKdC2VCjL2zLBNzGdzXpSfLoliYrZTl7fBzjOS0ok"
-        },
-        {
-          "url": "https://www.houstonchronicle.com/sports/college/cougars/article/uh-basketball-madison-square-garden-alabama-22568245.php",
-          "title": "No. 1 UH returning to basketball's mecca after nearly 50 years. 'Magical place'",
-          "publisher": "Houston Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0bVNmpvDYUHWaPkgQQeOArFBdySyZhxDBP-zVVvWMvDEyoq-VTg6Cybes86s"
-        }
-      ]
-    },
-    {
-      "query": "universitario - alianza lima",
+      "query": "rangers vs hurricanes",
       "approx_searches": "2000+",
-      "published_at": "2026-12-08T22:30:00Z",
+      "published_at": "2026-12-08T23:10:00Z",
       "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/peru/nota/_/id/17614353/alianza-lima-universitario-final-liga1-de-peru-quien-tiene-mas-presion",
-        "https://rpp.pe/futbol/descentralizado/alianza-lima-convocados-ante-universitario-con-paolo-guerrero-por-final-ida-liga1-2026-oficial-noticia-1721795",
-        "https://www.infobae.com/peru/deportes/2026/12/08/diego-rebagliati-senalo-el-reto-de-universitario-si-campeona-ante-alianza-lima-en-matute-solo-lo-superaria-poder-ganar-la-copa-libertadores/"
+        "https://www.nhl.com/hurricanes/news/projected-lineup-december-8-vs-ny-rangers",
+        "https://www.canescountry.com/general/54834/rangers-hurricanes-preview-and-game-thread",
+        "https://sports.yahoo.com/nhl/articles/hurricanes-look-extend-division-lead-200000666.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIYwVjfV6-ri3BZXyvNOfSUgKxlvti92tLotdkf7-aHmHYS67BUfu2j3aUSKQ",
-      "image_credit": "ESPN Deportes",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThZagoFvpc2ycG7LY4PKtRv85IOkIUDElFrOA5cuJbAbLGm_jXjylPTEqPIws",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://espndeportes.espn.com/futbol/peru/nota/_/id/17614353/alianza-lima-universitario-final-liga1-de-peru-quien-tiene-mas-presion",
-          "title": "Universitario vs. Alianza Lima: ¿Quién tiene más presión en la final de la Liga1 2026?",
-          "publisher": "ESPN Deportes",
+          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-december-8-vs-ny-rangers",
+          "title": "Projected Lineup: December 8 vs. NY Rangers",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIYwVjfV6-ri3BZXyvNOfSUgKxlvti92tLotdkf7-aHmHYS67BUfu2j3aUSKQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThZagoFvpc2ycG7LY4PKtRv85IOkIUDElFrOA5cuJbAbLGm_jXjylPTEqPIws"
         },
         {
-          "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-convocados-ante-universitario-con-paolo-guerrero-por-final-ida-liga1-2026-oficial-noticia-1721795",
-          "title": "Sin bajas: Alianza Lima presentó su lista de convocados de cara a la final ida en el Monumental",
-          "publisher": "RPP Noticias",
+          "url": "https://www.canescountry.com/general/54834/rangers-hurricanes-preview-and-game-thread",
+          "title": "Rangers @ Hurricanes - Preview and Game Thread",
+          "publisher": "Canes Country",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSheyxJ8sWypyL1jCjd-JNZoigLqsM5lyR_zgmUQjZXsMlaxF0Xncim74pIU8s"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8PgkwcrbfE5FzrhNvkBh-JmaF2K90sVd6t7P1bEfaswgr8ckecfqE4fAqJMQ"
         },
         {
-          "url": "https://www.infobae.com/peru/deportes/2026/12/08/diego-rebagliati-senalo-el-reto-de-universitario-si-campeona-ante-alianza-lima-en-matute-solo-lo-superaria-poder-ganar-la-copa-libertadores/",
-          "title": "Diego Rebagliati señaló el reto de Universitario si campeona ante Alianza Lima en Matute: “Solo lo superaría poder ganar la Copa Libertadores”",
-          "publisher": "Infobae",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIK4bQA1C4TLOdErMLD59PjGM4W13_vtU6nl0tzXEYGOJDhxrT5l4kw3URcu0"
-        }
-      ]
-    },
-    {
-      "query": "wwe star bronson reed passes",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T22:30:00Z",
-      "related_news_urls": [
-        "https://people.com/wwe-star-bronson-reed-cause-of-death-revealed-after-dies-at-38-12357854",
-        "https://www.al.com/sports/2026/12/wwe-star-dead-at-38-cause-of-death-revealed.html",
-        "https://pagesix.com/2026/12/08/celebrity-news/wwe-star-bronson-reeds-cause-of-death-at-38-revealed-after-suffering-brutal-injuries-in-overseas-wrestling-event/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQSs_NT4TH2gUI1W_IRV0mgnmY9S_CJ9lwB_YqeowdiIxsBjfHw33xraMnVLc",
-      "image_credit": "People.com",
-      "news": [
-        {
-          "url": "https://people.com/wwe-star-bronson-reed-cause-of-death-revealed-after-dies-at-38-12357854",
-          "title": "WWE Star Bronson Reed’s Cause of Death Revealed After the Wrestler Dies at 38: Reports",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQSs_NT4TH2gUI1W_IRV0mgnmY9S_CJ9lwB_YqeowdiIxsBjfHw33xraMnVLc"
-        },
-        {
-          "url": "https://www.al.com/sports/2026/12/wwe-star-dead-at-38-cause-of-death-revealed.html",
-          "title": "WWE star dead at 38; Cause of death revealed",
-          "publisher": "AL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSreTneoCUa25wth5hlIjLp9er1lQyTcoBG-a3xfiiAm7od8Kq03lx1v4LWgKQ"
-        },
-        {
-          "url": "https://pagesix.com/2026/12/08/celebrity-news/wwe-star-bronson-reeds-cause-of-death-at-38-revealed-after-suffering-brutal-injuries-in-overseas-wrestling-event/",
-          "title": "WWE star Bronson Reed’s cause of death at 38 revealed after suffering brutal injuries in overseas wrestling event",
-          "publisher": "Page Six",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv11jDTY-7hzjQTCAO7OhauEgZoSv9GLv9cjp81ejsijWhKTzK0ka2ZyDCTbQ"
-        }
-      ]
-    },
-    {
-      "query": "tony stewart racing jegs partnership",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T22:30:00Z",
-      "related_news_urls": [
-        "https://www.nhra.com/news/2026/tony-stewart-racing-nitro-announces-strategic-partnership-jegs-performance",
-        "https://www.nhra.com/news/2026/jhg-extends-partnership-elite-motorsports-adds-adair-family-wines"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJQjQZeuVfCyKYfYyHSATSjtpzsiGZXeixvY81NQKxM0FINnUsHvP8whbPypM",
-      "image_credit": "NHRA",
-      "news": [
-        {
-          "url": "https://www.nhra.com/news/2026/tony-stewart-racing-nitro-announces-strategic-partnership-jegs-performance",
-          "title": "Tony Stewart Racing Nitro announces strategic partnership with JEGS",
-          "publisher": "NHRA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJQjQZeuVfCyKYfYyHSATSjtpzsiGZXeixvY81NQKxM0FINnUsHvP8whbPypM"
-        },
-        {
-          "url": "https://www.nhra.com/news/2026/jhg-extends-partnership-elite-motorsports-adds-adair-family-wines",
-          "title": "JHG extends partnership with Elite Motorsports, adds Adair Family Wines",
-          "publisher": "NHRA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJdywskOgxQuFjvJQx9rghl51rl7duOB9wBjSEwhK8uUTV1GVCDXebBT1QA7o"
-        }
-      ]
-    },
-    {
-      "query": "kenny dillingham",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T22:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/college-football/articles/dark-horse-candidate-emerges-michigan-015745782.html",
-        "https://www.azcentral.com/story/sports/college/asu/2026/12/08/asu-football-kenny-dillingham-michigan-wolverines-coach-candidates-report/93149469007/",
-        "https://www.on3.com/news/kenny-dillingham-declines-comment-whether-michigan-reached-out-kyle-whittingham-firing/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqRrp0t-nOPLFDL4RCBEvQuHvHfLyJfau3aGPTZjeSjAVSctArzD33qYQr00U",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/college-football/articles/dark-horse-candidate-emerges-michigan-015745782.html",
-          "title": "Dark-Horse Candidate Emerges for Michigan Job Amid Kalen DeBoer Uncertainty",
+          "url": "https://sports.yahoo.com/nhl/articles/hurricanes-look-extend-division-lead-200000666.html",
+          "title": "Hurricanes Look to Extend Division Lead Against Reeling Rangers",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqRrp0t-nOPLFDL4RCBEvQuHvHfLyJfau3aGPTZjeSjAVSctArzD33qYQr00U"
-        },
-        {
-          "url": "https://www.azcentral.com/story/sports/college/asu/2026/12/08/asu-football-kenny-dillingham-michigan-wolverines-coach-candidates-report/93149469007/",
-          "title": "Kenny Dillingham Michigan speculation resurfaces amid candidates report",
-          "publisher": "azcentral.com and The Arizona Republic",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4LEKoOPRf-Qf_kcpp_4dgTtxD5lDWMzCU7pJGGM3hSGUhUEo_UoqKDJ_pw78"
-        },
-        {
-          "url": "https://www.on3.com/news/kenny-dillingham-declines-comment-whether-michigan-reached-out-kyle-whittingham-firing/",
-          "title": "Kenny Dillingham declines comment on whether Michigan reached out after Kyle Whittingham firing",
-          "publisher": "On3",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpMaGebvqjTHuBOORZC4Blqp6NoDVkCbzE0xLonKXPIhfnyEmuRfF-ONKhlXQ"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwnHeC20XwRjZzNZPSlQ_YYekOWFEOmgIqO4AmHEPKD8WwfW1rRgLKR7zYMFs"
         }
       ]
     },
     {
-      "query": "spurs vs grizzlies",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T22:20:00Z",
+      "query": "golden knights vs canadiens",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T23:10:00Z",
       "related_news_urls": [
-        "https://www.nba.com/game/sas-vs-mem-0022601230",
-        "https://www.foxnews.com/outkick-betting/celtics-face-hawks-atlanta-nba-cup-championship-game-line",
-        "https://sports.yahoo.com/nba/article/nba-cup-semifinals-2026-who-will-advance-from-celtics-hawks-spurs-grizzlies-145115059.html"
+        "https://www.nhl.com/news/vegas-golden-knights-at-montreal-canadiens-game-preview-december-8-2026",
+        "https://sports.yahoo.com/betting/articles/tst-best-bets-december-8-183000300.html",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/vegas-golden-knights-vs-montreal-canadiens-prediction-odds-2026-12-08/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1FifaY5CdDViiP5HW6FgT_8qKa6tpICKJN6hj8cG63wdSlbiK6SxaWi67AaI",
-      "image_credit": "NBA.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.nba.com/game/sas-vs-mem-0022601230",
-          "title": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Game Summary",
-          "publisher": "NBA.com",
+          "url": "https://www.nhl.com/news/vegas-golden-knights-at-montreal-canadiens-game-preview-december-8-2026",
+          "title": "Golden Knights at Canadiens projected lineups",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1FifaY5CdDViiP5HW6FgT_8qKa6tpICKJN6hj8cG63wdSlbiK6SxaWi67AaI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
         },
         {
-          "url": "https://www.foxnews.com/outkick-betting/celtics-face-hawks-atlanta-nba-cup-championship-game-line",
-          "title": "Celtics face Hawks in Atlanta with a trip to the NBA Cup Championship game on the line",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpvqynyV9b9UvlaIXa0vXEsw3lGaVw6ZIo1CirvLSC2rZK8q6SeFwbHJEHcp0"
-        },
-        {
-          "url": "https://sports.yahoo.com/nba/article/nba-cup-semifinals-2026-who-will-advance-from-celtics-hawks-spurs-grizzlies-145115059.html",
-          "title": "NBA Cup semifinals 2026: Who will advance from Celtics-Hawks, Spurs-Grizzlies?",
+          "url": "https://sports.yahoo.com/betting/articles/tst-best-bets-december-8-183000300.html",
+          "title": "TST Best Bets: December 8, 2026",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlDBN8RE9nyqj5T_0Pr1aa3eUHgWVhWxbY4mKpaNDHpzL_OdWPD-3iYroi0Gc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBSxxy8wBorlfmVHnJNMKepaAEWgbbF8aTnY1myEZuJm_uVcgr4y3K1TYGM6o"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/vegas-golden-knights-vs-montreal-canadiens-prediction-odds-2026-12-08/",
+          "title": "Vegas Golden Knights vs Montreal Canadiens Prediction, Picks & Odds | 08 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3psawmgXs0IgLPqzFlmVTLAciNiDSbZCDPapDta3MjCvUbGeG8EA0CrNCfws"
         }
       ]
     },
     {
-      "query": "como 1907",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T22:20:00Z",
-      "related_news_urls": [
-        "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17617554/cesc-fabregas-elogios-pellegrini-betis-vs-como-champions",
-        "https://www.sport.es/es/noticias/barca/pellegrini-pronuncia-futuro-abde-clausula-137286861",
-        "https://as.com/futbol/champions/betis-como-tv-a-que-hora-es-como-y-donde-ver-hoy-la-champions-league-online-f202612-n/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-297cSQkVYDC77sQFdNOiM8R8C1cNONmrZlmxXHCC1E7ZOdurth8RMfflAGU",
-      "image_credit": "ESPN Deportes",
-      "news": [
-        {
-          "url": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17617554/cesc-fabregas-elogios-pellegrini-betis-vs-como-champions",
-          "title": "Cesc Fàbregas elogia a Pellegrini: \"Es espectacular todo lo que ha conseguido\"",
-          "publisher": "ESPN Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-297cSQkVYDC77sQFdNOiM8R8C1cNONmrZlmxXHCC1E7ZOdurth8RMfflAGU"
-        },
-        {
-          "url": "https://www.sport.es/es/noticias/barca/pellegrini-pronuncia-futuro-abde-clausula-137286861",
-          "title": "Pellegrini se pronuncia sobre el futuro de Abde: “La cláusula es la única solución”",
-          "publisher": "SPORT",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT30Z4Is1X8sDFsYNnLG0AvLWJ-tWkU904LKWvALT9WDIVWGI1jhh02Y4YjLhY"
-        },
-        {
-          "url": "https://as.com/futbol/champions/betis-como-tv-a-que-hora-es-como-y-donde-ver-hoy-la-champions-league-online-f202612-n/",
-          "title": "Betis - Como: TV, a qué hora es, cómo y dónde ver hoy la Champions League online",
-          "publisher": "Diario AS",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBhI7_R-NVAzlJ_4vTMoo-iQYbpEJl6JxntL42wxYV2XkbYpcrfB4qI8WMA4Y"
-        }
-      ]
-    },
-    {
-      "query": "will stein",
+      "query": "flyers vs jets",
       "approx_searches": "1000+",
-      "published_at": "2026-12-08T22:10:00Z",
+      "published_at": "2026-12-08T23:10:00Z",
       "related_news_urls": [
-        "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
-        "https://www.nytimes.com/athletic/7847911/2026/12/08/michigan-football-jake-dickert-meeting-coach-job/",
-        "https://www.on3.com/teams/michigan-wolverines/news/michigan-coaching-search-one-has-emerged-as-a-very-serious-target/"
+        "https://www.nhl.com/flyers/news/rav4-things-flyers-jets-x3657",
+        "https://sports.yahoo.com/betting/articles/flyers-vs-jets-prediction-picks-162913271.html",
+        "https://illegalcurve.com/game-33-winnipeg-jets-vs-philadelphia-flyers-pre-game-report/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-lBYopsHJgGLKS_Pd_Uq3vM8LhjAE2oB4UQhLhtHjz162RGkx6sYwwy8GtvE",
+      "image_credit": "NHL.com",
       "news": [
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50725447/sources-michigan-initial-conversation-wake-dickert",
-          "title": "Sources -- Michigan has initial conversation with Wake's Dickert",
-          "publisher": "ESPN",
+          "url": "https://www.nhl.com/flyers/news/rav4-things-flyers-jets-x3657",
+          "title": "RAV4 Things: Flyers @ Jets",
+          "publisher": "NHL.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsoqWN1ixi-wm0iIOPwtth_mVQp0rNpg3LHCqlk_hVJAxofim1xcrssih_1ag"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-lBYopsHJgGLKS_Pd_Uq3vM8LhjAE2oB4UQhLhtHjz162RGkx6sYwwy8GtvE"
         },
         {
-          "url": "https://www.nytimes.com/athletic/7847911/2026/12/08/michigan-football-jake-dickert-meeting-coach-job/",
-          "title": "Michigan, Wake Forest coach Jake Dickert have had initial meeting about job: Source",
+          "url": "https://sports.yahoo.com/betting/articles/flyers-vs-jets-prediction-picks-162913271.html",
+          "title": "Flyers vs Jets Prediction, Picks, NHL Odds for Tuesday, December 8",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS78R8JaWCbR_qsT5iXZQYBZw1RfL-hFR2Xj3h2YEB09N9kGKxYcYqtwMZT4Vs"
+        },
+        {
+          "url": "https://illegalcurve.com/game-33-winnipeg-jets-vs-philadelphia-flyers-pre-game-report/",
+          "title": "Game 33: Winnipeg Jets vs Philadelphia Flyers pre-game report",
+          "publisher": "Illegal Curve Hockey",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBj5FwS7gHTt2UQuJGePAQoPvnkPvrcuKIzB7YwYHrLRv831O8O9iJ4ohTE-M"
+        }
+      ]
+    },
+    {
+      "query": "ducks vs senators",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T23:10:00Z",
+      "related_news_urls": [
+        "https://www.nhl.com/news/anaheim-ducks-ottawa-senators-game-preview-december-8-2026",
+        "https://www.sportsgambler.com/betting-tips/ice-hockey/anaheim-ducks-vs-ottawa-senators-prediction-odds-2026-12-08/",
+        "https://www.nytimes.com/athletic/7847739/2026/12/08/ducks-vs-senators-stream-how-to-watch-dec-8/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
+      "image_credit": "NHL.com",
+      "news": [
+        {
+          "url": "https://www.nhl.com/news/anaheim-ducks-ottawa-senators-game-preview-december-8-2026",
+          "title": "Ducks at Senators projected lineups",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc"
+        },
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/anaheim-ducks-vs-ottawa-senators-prediction-odds-2026-12-08/",
+          "title": "Anaheim Ducks vs Ottawa Senators Prediction, Picks & Odds | 08 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSL1rRx95plrYwDavpAqVjkei-FYr7e_HbAwf7u7C0ZHy3BA1ap3hNyZRgb_6U"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7847739/2026/12/08/ducks-vs-senators-stream-how-to-watch-dec-8/",
+          "title": "How to watch Ducks vs. Senators: TV channel and streaming options for December 8 - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJq7uZmjhsq0lP-abzVnyKiBi8v05zNBSC_hUDqdn_GC6llPYVEX0iXAup-yw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzNJ0TmpcQx18I1HuoECtY2cO4maejY_uR-lBdlub0xlutI3xMBj5i8ivW_tA"
+        }
+      ]
+    },
+    {
+      "query": "bear hunting",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T23:10:00Z",
+      "related_news_urls": [
+        "https://www.wral.com/news/state/black-bear-hunting-poaching-north-carolina-paws-gallbladders-december-2026/",
+        "https://www.wxii12.com/article/winston-salem-man-charged-in-nc-black-bear-hunting-investigation/74615626",
+        "https://www.nytimes.com/2026/12/03/us/bear-torture-nc-asheville-indictment.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQGHTBrWmFung8jwvqApCU5YzHYtrwst-_HzK_RtMdr6RR0yED9EKWyAwQSk",
+      "image_credit": "WRAL",
+      "news": [
+        {
+          "url": "https://www.wral.com/news/state/black-bear-hunting-poaching-north-carolina-paws-gallbladders-december-2026/",
+          "title": "In Depth: Bear paws, gallbladders seized in undercover NC bear poaching investigation",
+          "publisher": "WRAL",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQGHTBrWmFung8jwvqApCU5YzHYtrwst-_HzK_RtMdr6RR0yED9EKWyAwQSk"
         },
         {
-          "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-coaching-search-one-has-emerged-as-a-very-serious-target/",
-          "title": "Michigan coaching search: One has emerged as ‘a very serious’ target",
-          "publisher": "On3",
+          "url": "https://www.wxii12.com/article/winston-salem-man-charged-in-nc-black-bear-hunting-investigation/74615626",
+          "title": "Winston-Salem man among 30 charged in sweeping black bear hunting investigation",
+          "publisher": "WXII",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKh53ViukCdy89mpoLBNEmFM0YLCaw6ZLmVE-HzvsolKLHDqa6Of-fe8s-IBg"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6-QSl6zeNSvgEU_d03QFAZ9uYUhGWaGID8WVTCGl2F6P5FKChYHSTCmXvGrw"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/03/us/bear-torture-nc-asheville-indictment.html",
+          "title": "3 North Carolina Men Are Charged With Abusing and Killing Dozens of Bears",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbSieFM5icw40Op4HAK2MXh6mz2Zap37_P39IDkiCvj3uAeLKvK_qrA4ozw20"
+        }
+      ]
+    },
+    {
+      "query": "bruins vs panthers",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T23:00:00Z",
+      "related_news_urls": [
+        "https://www.bostonglobe.com/2026/12/08/sports/nikita-zadorov-bruins-panthers/",
+        "https://sports.yahoo.com/nhl/articles/public-skate-bruins-vs-panthers-220000474.html",
+        "https://www.nhl.com/bruins/news/practice-report-b-s-prepare-for-florida-start-dads-trip"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2SYgI4CaoCyyu6Fz80MWfu0qnJkFCvMwQ8N3O_5bpGF8k0kBWqeWexBPN0oc",
+      "image_credit": "The Boston Globe",
+      "news": [
+        {
+          "url": "https://www.bostonglobe.com/2026/12/08/sports/nikita-zadorov-bruins-panthers/",
+          "title": "Bruins defenseman Nikita Zadorov has toned it down lately, but he still has his teammates’ backs",
+          "publisher": "The Boston Globe",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2SYgI4CaoCyyu6Fz80MWfu0qnJkFCvMwQ8N3O_5bpGF8k0kBWqeWexBPN0oc"
+        },
+        {
+          "url": "https://sports.yahoo.com/nhl/articles/public-skate-bruins-vs-panthers-220000474.html",
+          "title": "Public Skate: Bruins vs. Panthers",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTH7vwO_qoF-ul0WpLv1IKj5ajLW25Vh0rZO1M8bhn2VA6qZs0b1tALI6Ae1ac"
+        },
+        {
+          "url": "https://www.nhl.com/bruins/news/practice-report-b-s-prepare-for-florida-start-dads-trip",
+          "title": "Practice Report: B's Prepare for Florida, Start Dads’ Trip | Boston Bruins",
+          "publisher": "NHL.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWzo4RAXeEW0dRNmxADUYPZu_GRgAhb17ia0IkrI6UK3lcnBoS6d8jnXlO_wE"
+        }
+      ]
+    },
+    {
+      "query": "tell me about kate middleton's new haircut and surprise hospital visit in london",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-08T23:00:00Z",
+      "related_news_urls": [
+        "https://www.instyle.com/kate-middleton-subtle-hair-transformation-ever-after-garden-12356205",
+        "https://www.bbc.com/news/articles/cj7529w523p7o",
+        "https://www.goodhousekeeping.com/uk/lifestyle/a74638035/kate-princess-wales-cream-knit/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF48hH7VL0Fp3nTPl9IzioSCp_6Tqt2F9K1t7CJmpwmdW4ExqHBEw7GCQbRJo",
+      "image_credit": "InStyle",
+      "news": [
+        {
+          "url": "https://www.instyle.com/kate-middleton-subtle-hair-transformation-ever-after-garden-12356205",
+          "title": "Kate Middleton Debuts New Haircut at Surprise Outing Ahead of One of Her Biggest Nights of the Year",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF48hH7VL0Fp3nTPl9IzioSCp_6Tqt2F9K1t7CJmpwmdW4ExqHBEw7GCQbRJo"
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cj7529w523p7o",
+          "title": "Princess of Wales dedicates rose at London cancer memorial garden",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJNSOTIsgR4oE8NeOnCzJr1feYPOQdxeK_NCG-yws5USGOnBs8hhAlono1NSg"
+        },
+        {
+          "url": "https://www.goodhousekeeping.com/uk/lifestyle/a74638035/kate-princess-wales-cream-knit/",
+          "title": "Princess of Wales ‘warm vanilla’ knit is a cosy staple – & Primark’s £20 cream jumper is a double",
+          "publisher": "Good Housekeeping",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb-rdVR8mrP8NwHxSA-EDC9OMNnIO5ehKO3jZMjgvK0vdwHeB-PSJk0qFqQXQ"
+        }
+      ]
+    },
+    {
+      "query": "winter storm",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T23:00:00Z",
+      "related_news_urls": [
+        "https://komonews.com/weather/western-washington-weather-forecast-gusty-wind-mountain-snow-rain-wind-advisory-puget-sound-strait-of-juan-de-fuca-ocean-beaches-winter-weather-advisory",
+        "https://www.foxweather.com/weather-news/atmospheric-rivers-northwest-flooding-snow-strong-winds",
+        "https://www.koin.com/weather/winter-storm-watch-on-its-way-to-the-cascades-what-to-know/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUMIMwBqVd3beB3F2H6B0sKs7NGJLyaS9ku8iS60RlpTPWNPwCzs9leetpFI0",
+      "image_credit": "KOMO",
+      "news": [
+        {
+          "url": "https://komonews.com/weather/western-washington-weather-forecast-gusty-wind-mountain-snow-rain-wind-advisory-puget-sound-strait-of-juan-de-fuca-ocean-beaches-winter-weather-advisory",
+          "title": "Wind advisory in effect with second, stronger system arriving Wednesday night",
+          "publisher": "KOMO",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUMIMwBqVd3beB3F2H6B0sKs7NGJLyaS9ku8iS60RlpTPWNPwCzs9leetpFI0"
+        },
+        {
+          "url": "https://www.foxweather.com/weather-news/atmospheric-rivers-northwest-flooding-snow-strong-winds",
+          "title": "Relentless atmospheric river storms target Pacific Northwest with flooding rain, heavy snow and strong winds",
+          "publisher": "FOX Weather",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjQh8yLjlMlQGQmpSppbwUbe2-StrhBjFLFyyuIrWGPmd5imnSbIDPV5NOPqg"
+        },
+        {
+          "url": "https://www.koin.com/weather/winter-storm-watch-on-its-way-to-the-cascades-what-to-know/",
+          "title": "Winter Storm Watch on its way to the Cascades: What to know",
+          "publisher": "KOIN.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmPCEXwFKj8XDsvhNeT8zvQ-ICZSR8fzvnZoMniRVRHTrYgWMUU-LAIRRnB9s"
+        }
+      ]
+    },
+    {
+      "query": "pakistan vs west indies",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T22:50:00Z",
+      "related_news_urls": [
+        "https://www.cricbuzz.com/live-cricket-scores/179424/wiw-vs-pakw-1st-t20i-pakistan-women-tour-of-west-indies-2026",
+        "https://www.icc-cricket.com/news/sana-looks-to-end-wait-for-a-series-win-against-windies",
+        "https://www.windiescricket.com/news/nou-dewo-dominica-wi-lighting-up-the-nature-isle-this-christmas/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTffFfh88mvTo-AEg1hFDaPauRh691sHQVfYev2eg4RI0mc46mnyIgjWWaymBE",
+      "image_credit": "Cricbuzz",
+      "news": [
+        {
+          "url": "https://www.cricbuzz.com/live-cricket-scores/179424/wiw-vs-pakw-1st-t20i-pakistan-women-tour-of-west-indies-2026",
+          "title": "WIW vs PAKW, 1st T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
+          "publisher": "Cricbuzz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTffFfh88mvTo-AEg1hFDaPauRh691sHQVfYev2eg4RI0mc46mnyIgjWWaymBE"
+        },
+        {
+          "url": "https://www.icc-cricket.com/news/sana-looks-to-end-wait-for-a-series-win-against-windies",
+          "title": "Sana looks to end wait for a series win against Windies",
+          "publisher": "ICC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE2THG8cQ8x4tD0EeR9Q1jz7pwh8WxTJJJi0rKD16uGx8TxtpOawYhcn0G1Pw"
+        },
+        {
+          "url": "https://www.windiescricket.com/news/nou-dewo-dominica-wi-lighting-up-the-nature-isle-this-christmas/",
+          "title": "NOU DEWO! DOMINICA, WI LIGHTING UP THE NATURE ISLE THIS CHRISTMAS!",
+          "publisher": "Windies",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHpOB7KhwnB1dF_atcXCBeuk85Q9AMDIjS6Ii_tJwblKOtQgHhx_tsXJrIgIg"
+        }
+      ]
+    },
+    {
+      "query": "umbc basketball",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T22:50:00Z",
+      "related_news_urls": [
+        "https://www.sportsgambler.com/betting-tips/basketball/bucknell-bison-vs-umbc-retrievers-prediction-odds-2026-12-08/",
+        "https://bucknellbison.com/news/2026/12/7/mens-basketball-wraps-up-first-semester-tuesday-at-umbc",
+        "https://www.accuscore.com/game/cmxe3k9uibdgop901c0os1ttz"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo",
+      "image_credit": "Sportsgambler",
+      "news": [
+        {
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/bucknell-bison-vs-umbc-retrievers-prediction-odds-2026-12-08/",
+          "title": "Bucknell vs UMBC Prediction, Picks & Odds | 08 Dec 2026",
+          "publisher": "Sportsgambler",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6UDqjKXIbW7x9dQN8Ss3-Y6v-vrwu1qj2_Q5yqnYAK2950VubtMmtj6A4Mzo"
+        },
+        {
+          "url": "https://bucknellbison.com/news/2026/12/7/mens-basketball-wraps-up-first-semester-tuesday-at-umbc",
+          "title": "Men's Basketball Wraps up First Semester Tuesday at UMBC",
+          "publisher": "Bucknell University Athletics",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4F9strk2lJNLqspfr1UZ4_jnSye-RnG33gtQyyLk-zTC9eTqzSUYSreKAS_I"
+        },
+        {
+          "url": "https://www.accuscore.com/game/cmxe3k9uibdgop901c0os1ttz",
+          "title": "Bucknell vs UMBC Prediction (Dec 8): UMBC 67% — Odds & Live Score",
+          "publisher": "AccuScore",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnC2z2lZsr9hA9rWoTzQJb7TK1KbLyY-RlQGcco9M6--wamOb_G0KxKkrQPKI"
         }
       ]
     }
