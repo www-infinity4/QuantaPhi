@@ -3,12 +3,101 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T14:30:56.687720Z",
+  "checked_at": "2026-12-08T15:01:17.483726Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "jon ossoff",
+      "query": "tom blyth",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T14:30:00Z",
+      "related_news_urls": [
+        "https://www.theaustralian.com.au/culture/david-jonsson-and-tom-blyth-shine-in-cal-mcmaus-violent-prison-drama-wasteman/news-story/aa77e880a4776c52de85cde2014c38f7"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZmuftxS3O5RAurli1Jz5d166VkQH8Cb9C76KMML-hUhRBJIvHgfV2xtgMNjY",
+      "image_credit": "The Australian",
+      "news": [
+        {
+          "url": "https://www.theaustralian.com.au/culture/david-jonsson-and-tom-blyth-shine-in-cal-mcmaus-violent-prison-drama-wasteman/news-story/aa77e880a4776c52de85cde2014c38f7",
+          "title": "Wasteman review: Tom Blyth is ‘frighteningly good’ in brutal British prison thriller",
+          "publisher": "The Australian",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZmuftxS3O5RAurli1Jz5d166VkQH8Cb9C76KMML-hUhRBJIvHgfV2xtgMNjY"
+        }
+      ]
+    },
+    {
+      "query": "paul newman",
       "approx_searches": "200+",
+      "published_at": "2026-12-08T14:30:00Z",
+      "related_news_urls": [
+        "https://people.com/paul-newman-joanne-woodward-kids-family-photos-12352873",
+        "https://twaslnews1.twaslnews.com/9122010/",
+        "https://ca.news.yahoo.com/paul-newman-joanne-woodward-6-103000051.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA7Nbe_ATJktvMuXkhFGuBMwRWtMkDDYsqFxGFMaG-eZXKB0GWqwzhHKm_PWI",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/paul-newman-joanne-woodward-kids-family-photos-12352873",
+          "title": "12 Family Photos of Paul Newman with His Wife, Joanne Woodward, and 6 Kids",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA7Nbe_ATJktvMuXkhFGuBMwRWtMkDDYsqFxGFMaG-eZXKB0GWqwzhHKm_PWI"
+        },
+        {
+          "url": "https://twaslnews1.twaslnews.com/9122010/",
+          "title": "Paul Newman: six children and family timeline from Scott to Susan",
+          "publisher": "شبكة تواصل الإخبارية",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFqJR-4JRHAdo0R-xh2Qc0JjYNkayu_OEw5Qh84pPB1osgtqa_zDY93lEdDOo"
+        },
+        {
+          "url": "https://ca.news.yahoo.com/paul-newman-joanne-woodward-6-103000051.html",
+          "title": "All About Paul Newman and Joanne Woodward’s 6 Children",
+          "publisher": "Yahoo News Canada",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuHTUWNSdn0XhfAlebC5beabU-KIDKAjkJ5URKFEN94KYaATrSZg3e00RjfOE"
+        }
+      ]
+    },
+    {
+      "query": "catherine, princess of wales",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T14:20:00Z",
+      "related_news_urls": [
+        "https://people.com/kate-middleton-steps-out-for-appearance-at-remembrance-garden-days-after-emotional-revelations-12353863",
+        "https://www.goodhousekeeping.com/uk/lifestyle/a74638035/kate-princess-wales-cream-knit/",
+        "https://www.instyle.com/kate-middleton-rewears-custom-coat-meaningful-occasion-related-cancer-treatment-12354435"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfQsAvI130OwTweWSe93_LB7ykf11MIiMlGRjVp-LA3Zvc_cU3Wli_fCjEMJ8",
+      "image_credit": "People.com",
+      "news": [
+        {
+          "url": "https://people.com/kate-middleton-steps-out-for-appearance-at-remembrance-garden-days-after-emotional-revelations-12353863",
+          "title": "Kate Middleton Steps Out for Rare Late Night Appearance at Remembrance Garden Days After Emotional Revelations",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfQsAvI130OwTweWSe93_LB7ykf11MIiMlGRjVp-LA3Zvc_cU3Wli_fCjEMJ8"
+        },
+        {
+          "url": "https://www.goodhousekeeping.com/uk/lifestyle/a74638035/kate-princess-wales-cream-knit/",
+          "title": "Princess of Wales ‘warm vanilla’ knit is a cosy staple – & Primark’s £20 cream jumper is a double",
+          "publisher": "Good Housekeeping",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSb-rdVR8mrP8NwHxSA-EDC9OMNnIO5ehKO3jZMjgvK0vdwHeB-PSJk0qFqQXQ"
+        },
+        {
+          "url": "https://www.instyle.com/kate-middleton-rewears-custom-coat-meaningful-occasion-related-cancer-treatment-12354435",
+          "title": "Kate Middleton Rewears Custom Coat for a Meaningful Occasion Related to Her Cancer Treatment",
+          "publisher": "InStyle",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRILN-er7r7--yEA7tcrIQeVgYH-4O7m89Aab0te0OwxSlu6_U4-dZD5YYVysw"
+        }
+      ]
+    },
+    {
+      "query": "jon ossoff",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T14:10:00Z",
       "related_news_urls": [
         "https://www.nbcnews.com/politics/2026-elections/new-york-governor-results",
@@ -78,7 +167,7 @@
     },
     {
       "query": "lake powell reservoir rise storms",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T14:00:00Z",
       "related_news_urls": [
         "https://www.usatoday.com/story/news/nation/2026/12/08/lake-powell-levels-fall-rain-climate-change/93129194007/",
@@ -112,120 +201,58 @@
       ]
     },
     {
-      "query": "chicago marathon",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T14:00:00Z",
-      "related_news_urls": [
-        "https://www.the-independent.com/travel/north-america/usa/illinois/chicago-marathon-city-break-guide-b3087385.html",
-        "https://www.nbcchicago.com/news/sports/chicago-marathon/chicago-marathon-lottery-runners-to-find-out-if-they-were-picked-for-2027-race/4026009/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-XoThtAWe6aVXHWG1jVADE243Q_8Ft6-egFekYMdLmrhga24RJ3HhZbnOsVk",
-      "image_credit": "The Independent",
-      "news": [
-        {
-          "url": "https://www.the-independent.com/travel/north-america/usa/illinois/chicago-marathon-city-break-guide-b3087385.html",
-          "title": "How running the Chicago marathon made me fall in love with this Midwest city",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-XoThtAWe6aVXHWG1jVADE243Q_8Ft6-egFekYMdLmrhga24RJ3HhZbnOsVk"
-        },
-        {
-          "url": "https://www.nbcchicago.com/news/sports/chicago-marathon/chicago-marathon-lottery-runners-to-find-out-if-they-were-picked-for-2027-race/4026009/",
-          "title": "Chicago Marathon lottery: Runners to find out if they were picked for 2027 race",
-          "publisher": "NBC 5 Chicago",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDdVZmMX-oHYqx8-SO87jqZHZIXd9VMWBj-CWMQKz1XrL8bzZTIXqLCYIeax4"
-        }
-      ]
-    },
-    {
-      "query": "the hacker news",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T14:00:00Z",
-      "related_news_urls": [
-        "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-        "https://www.technology.org/2026/12/08/linux-kernel-cve-2026-143532-unprivileged-tcp-port-hijack-so-reuseport/",
-        "https://appdevelopermagazine.com/linux-tcp-port-hijack-flaw/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx_4VTVJgxqk9bMR42KJUHXl_wjBuKMWU6lmw8pbFnFmyR8bGBaB7rUjIkz8g",
-      "image_credit": "The Hacker News",
-      "news": [
-        {
-          "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-          "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-          "publisher": "The Hacker News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx_4VTVJgxqk9bMR42KJUHXl_wjBuKMWU6lmw8pbFnFmyR8bGBaB7rUjIkz8g"
-        },
-        {
-          "url": "https://www.technology.org/2026/12/08/linux-kernel-cve-2026-143532-unprivileged-tcp-port-hijack-so-reuseport/",
-          "title": "Linux Kernel Bug From 2017 Lets Unprivileged Users Hijack TCP Ports",
-          "publisher": "Technology Org",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4ZnQhuiX-RPJsJJ6wlMOnbHILDQu6Paw3YFemVj8WIqW9Yb49_jpdzRJQhsw"
-        },
-        {
-          "url": "https://appdevelopermagazine.com/linux-tcp-port-hijack-flaw/",
-          "title": "Linux TCP Port Hijack Flaw",
-          "publisher": "App Developer Magazine",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO67yVc4Sq2B6vxSXk_Tznm2qrH29V50-aEEnqumeRjq62duwxDXOJNwHkbSI"
-        }
-      ]
-    },
-    {
       "query": "musician",
       "approx_searches": "10000+",
       "published_at": "2026-12-08T13:50:00Z",
       "related_news_urls": [
-        "https://www.pennlive.com/entertainment/2026/12/beloved-rock-musician-founder-of-iconic-band-retiring-after-40-years-its-time.html",
-        "https://www.nacionale.com/en/articles/is-big-head-todd-bassist-retiring-rob-squires-leaves-band-after-40-years",
-        "https://cwibc.co.id/en/squires-retires-gabriel-music-legacy"
+        "https://www.kcra.com/article/metal-guitarist-record-producer-david-zaffiro-dies/74639237",
+        "https://www.austinandbell.com/m/obituaries/david-zafirro/",
+        "https://m.economictimes.com/entertainment/hollywood/david-zaffiro-left-bloodgood-to-focus-on-one-important-thing-in-his-life-the-lesser-known-story-behind-the-late-guitarists-career-move/articleshow/136537613.cms"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhvd7vTPLcA_incfvzRHeTwFkyieKWeslVe1EMlujEyHpmrUmwGDcd9v_WgtI",
-      "image_credit": "PennLive.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1w787zxoSgsNyCYFizXKAP1ISQkcH5FNlxzWP3YZGBm-8yj1JeFRLjPJsQ8U",
+      "image_credit": "KCRA",
       "news": [
         {
-          "url": "https://www.pennlive.com/entertainment/2026/12/beloved-rock-musician-founder-of-iconic-band-retiring-after-40-years-its-time.html",
-          "title": "Beloved rock musician, founder of iconic band, retiring after 40 years: ‘It’s time’",
-          "publisher": "PennLive.com",
+          "url": "https://www.kcra.com/article/metal-guitarist-record-producer-david-zaffiro-dies/74639237",
+          "title": "'He is now at peace': Christian metal guitarist and record producer David Zaffiro dies at 67",
+          "publisher": "KCRA",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhvd7vTPLcA_incfvzRHeTwFkyieKWeslVe1EMlujEyHpmrUmwGDcd9v_WgtI"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1w787zxoSgsNyCYFizXKAP1ISQkcH5FNlxzWP3YZGBm-8yj1JeFRLjPJsQ8U"
         },
         {
-          "url": "https://www.nacionale.com/en/articles/is-big-head-todd-bassist-retiring-rob-squires-leaves-band-after-40-years",
-          "title": "Is Big Head Todd's bassist retiring? Yes, Rob Squires is leaving the band after 40 years",
-          "publisher": "Nacionale",
+          "url": "https://www.austinandbell.com/m/obituaries/david-zafirro/",
+          "title": "David Vincent Zafirro Obituary - Visitation & Funeral Information",
+          "publisher": "Austin & Bell Funeral Home",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz4jGPxq1OKysUw0yCWf28xQMdSFxypbBZFO7k16KekHF2cl-4iui5rRdDptM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4c3iHGvtJfcdkfLWGh9sxtoZ61Hlat8tgN3F4cBQT9w2ciEaZJhcgIPhPO6o"
         },
         {
-          "url": "https://cwibc.co.id/en/squires-retires-gabriel-music-legacy",
-          "title": "Rob Squires Retires as Peter Gabriel Highlights Music Legacy",
-          "publisher": "cwibc.co.id",
+          "url": "https://m.economictimes.com/entertainment/hollywood/david-zaffiro-left-bloodgood-to-focus-on-one-important-thing-in-his-life-the-lesser-known-story-behind-the-late-guitarists-career-move/articleshow/136537613.cms",
+          "title": "David Zaffiro left Bloodgood to focus on one important thing in his life; the lesser-known story behind th",
+          "publisher": "The Economic Times",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWYkcE2YoqKmcKuYY9bCIIMXV3O49zfHOuTuofLEZqyv7ZJuNUGNp0ga_5s74"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvc4SUgGluvRuhuDRXBTe8LFrNcj0ymqDZBLz-EdsaDfFe7dU1kC3q4GL4dq0"
         }
       ]
     },
     {
       "query": "nicky hilton",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T13:40:00Z",
       "related_news_urls": [
-        "https://people.com/nicky-hilton-defends-herself-after-calling-out-her-former-nanny-for-ordering-a-lobster-salad-at-lunch-12355423",
+        "https://www.usmagazine.com/celebrity-news/news/nicky-hilton-claps-back-after-calling-out-nannys-manners/",
         "https://www.buzzfeed.com/ellendurney/nicky-hilton-rothschild-slammed-nanny-lobster-salad-story",
         "https://www.yahoo.com/entertainment/celebrity/articles/nicky-hilton-rothschild-faces-criticism-023559440.html"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-VpQblNZ9nQ4yJAnmf9KmFzzGAcBzcqyrrFdy9lI5XuIGSscS0U1tvU8AHmU",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzAgliDQu1oqTA4gSXh-VavllY201GTYNYHrHSmnjyk6Zfb2yNoTvDHrW9p3I",
+      "image_credit": "Us Weekly",
       "news": [
         {
-          "url": "https://people.com/nicky-hilton-defends-herself-after-calling-out-her-former-nanny-for-ordering-a-lobster-salad-at-lunch-12355423",
-          "title": "Nicky Hilton Defends Herself After Calling Out Her Former Nanny for Ordering a Lobster Salad at Lunch",
-          "publisher": "People.com",
+          "url": "https://www.usmagazine.com/celebrity-news/news/nicky-hilton-claps-back-after-calling-out-nannys-manners/",
+          "title": "Nicky Hilton Claps Back After Calling Out Former Nanny’s ‘Manners’ for Ordering Lobster Salad",
+          "publisher": "Us Weekly",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-VpQblNZ9nQ4yJAnmf9KmFzzGAcBzcqyrrFdy9lI5XuIGSscS0U1tvU8AHmU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzAgliDQu1oqTA4gSXh-VavllY201GTYNYHrHSmnjyk6Zfb2yNoTvDHrW9p3I"
         },
         {
           "url": "https://www.buzzfeed.com/ellendurney/nicky-hilton-rothschild-slammed-nanny-lobster-salad-story",
@@ -245,23 +272,16 @@
     },
     {
       "query": "broc feeney",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T13:30:00Z",
       "related_news_urls": [
-        "https://www.jayski.com/2026/12/08/reigning-supercars-champion-broc-feeney-to-drive-rfk-racings-no-99-car-in-2027/",
         "https://www.nascar.com/news-media/2026/12/08/supercars-champion-broc-feeney-joins-rfk-racing-under-multiyear-agreement/",
-        "https://www.supercars.com/news/supercars-news-2026-broc-feeney-nascar-deal-full-time-contract-explained-2028-future-triple-eight-driver"
+        "https://www.jayski.com/2026/12/08/reigning-supercars-champion-broc-feeney-to-drive-rfk-racings-no-99-car-in-2027/",
+        "https://sports.yahoo.com/nascar/articles/supercars-champion-broc-feeney-race-142712574.html"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIM2xpnZ3XH5bw-gK2Y2UXA7dtfFYqq_L6dXDPPB2-y4EYd-XKLuYWxaEu4s",
-      "image_credit": "Jayski",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4GZzbQRvnP7tSBEjnDcV7WO-Z9_LZJM0LjS6Z1_ty1G_PUP117RPJu-PzTqw",
+      "image_credit": "NASCAR.com",
       "news": [
-        {
-          "url": "https://www.jayski.com/2026/12/08/reigning-supercars-champion-broc-feeney-to-drive-rfk-racings-no-99-car-in-2027/",
-          "title": "Reigning Supercars Champion Broc Feeney to drive RFK Racing’s No. 99 car in 2027",
-          "publisher": "Jayski",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIM2xpnZ3XH5bw-gK2Y2UXA7dtfFYqq_L6dXDPPB2-y4EYd-XKLuYWxaEu4s"
-        },
         {
           "url": "https://www.nascar.com/news-media/2026/12/08/supercars-champion-broc-feeney-joins-rfk-racing-under-multiyear-agreement/",
           "title": "Supercars champion Broc Feeney joins RFK Racing under multiyear agreement",
@@ -270,33 +290,33 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4GZzbQRvnP7tSBEjnDcV7WO-Z9_LZJM0LjS6Z1_ty1G_PUP117RPJu-PzTqw"
         },
         {
-          "url": "https://www.supercars.com/news/supercars-news-2026-broc-feeney-nascar-deal-full-time-contract-explained-2028-future-triple-eight-driver",
-          "title": "Feeney signs NASCAR deal, goes full-time in 2028",
-          "publisher": "Supercars",
+          "url": "https://www.jayski.com/2026/12/08/reigning-supercars-champion-broc-feeney-to-drive-rfk-racings-no-99-car-in-2027/",
+          "title": "Reigning Supercars Champion Broc Feeney to drive RFK Racing’s No. 99 car in 2027",
+          "publisher": "Jayski",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlAUN-U3Lw3opTqZPFyRMNdsmAosRnuMWupMn4ekdnbws81vYyFtAq1VaX-cE"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIM2xpnZ3XH5bw-gK2Y2UXA7dtfFYqq_L6dXDPPB2-y4EYd-XKLuYWxaEu4s"
+        },
+        {
+          "url": "https://sports.yahoo.com/nascar/articles/supercars-champion-broc-feeney-race-142712574.html",
+          "title": "Supercars champion Broc Feeney to race NASCAR Cup in multi-year deal",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPEzdqZPX7ed5gik2FY0PHfa0ApG0yg7HgzyeXGmLFgE8QnWoe9G5u-zY9OyI"
         }
       ]
     },
     {
       "query": "alan ritchson new hulu film 2026",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T13:20:00Z",
       "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-reveals-arnold-schwarzenegger-053244196.html",
         "https://collider.com/alan-ritchson-runner-action-thriller-reacher-hulu-streaming-december-2026/",
-        "https://beritajejaring.co.id/en/runner-swapped-streaming-hits-2026"
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-makes-case-hollywood-072734957.html",
+        "https://suaragarut.id/en/runner-hulu-top-five-streaming-films"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMTCP6_G1dd9wT6zOrEznnjMTEjhOIH3Pa0XeBQX2OxBKi8CXnTnOJvtnibIw",
-      "image_credit": "Yahoo",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4c2PZYWNDT-dTSiXZmLWDOUYTlYGgd4ucw_qx_Q6jlr93jFEtYxSsWY2owJM",
+      "image_credit": "Collider",
       "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-reveals-arnold-schwarzenegger-053244196.html",
-          "title": "Alan Ritchson Reveals How Arnold Schwarzenegger Proves an Old Mantra of Heroes Wrong",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMTCP6_G1dd9wT6zOrEznnjMTEjhOIH3Pa0XeBQX2OxBKi8CXnTnOJvtnibIw"
-        },
         {
           "url": "https://collider.com/alan-ritchson-runner-action-thriller-reacher-hulu-streaming-december-2026/",
           "title": "Alan Ritchson’s ‘Reacher’ Replacement Is Officially Hulu’s Action Masterclass",
@@ -305,46 +325,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4c2PZYWNDT-dTSiXZmLWDOUYTlYGgd4ucw_qx_Q6jlr93jFEtYxSsWY2owJM"
         },
         {
-          "url": "https://beritajejaring.co.id/en/runner-swapped-streaming-hits-2026",
-          "title": "Runner Hits Hulu Top Five as Swapped Leads Netflix 2026",
-          "publisher": "BeritaJejaring.co.id",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-makes-case-hollywood-072734957.html",
+          "title": "Alan Ritchson makes the case as Hollywood’s next Arnold Schwarzenegger after Reacher and comedy",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3zGrUjO3Ntrz7NYcMIcULDsc5XZeUuVKdHyFv4tyhLE4J-1r-aDKjfNBV6ZY"
-        }
-      ]
-    },
-    {
-      "query": "vanessa kirby",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T13:20:00Z",
-      "related_news_urls": [
-        "https://www.redcarpet-fashionawards.com/2026/12/07/vanessa-kirby-goes-big-on-embellishment-for-her-avengers-doomsday-red-carpet-return/",
-        "https://www.imdb.com/news/ni66145296/?ref_=int_nwr_6",
-        "https://tbreak.com/vanessa-kirby-sue-storm-fearless-avengers-doomsday/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6K1eWzCAkyD2ijtI-ZT6rdfPlD66ZrZjWkJ0sQ8_GLtpYQgrrP78hb4obFxU",
-      "image_credit": "Red Carpet Fashion Awards",
-      "news": [
-        {
-          "url": "https://www.redcarpet-fashionawards.com/2026/12/07/vanessa-kirby-goes-big-on-embellishment-for-her-avengers-doomsday-red-carpet-return/",
-          "title": "Vanessa Kirby in McQueen for ‘Avengers: Doomsday’ Fan Event",
-          "publisher": "Red Carpet Fashion Awards",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6K1eWzCAkyD2ijtI-ZT6rdfPlD66ZrZjWkJ0sQ8_GLtpYQgrrP78hb4obFxU"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1qLj_K12_SZ78_YCjO-nYMpebi63ElL_eY-4X2Pli6tfNkqeM_NZAHDOImD4"
         },
         {
-          "url": "https://www.imdb.com/news/ni66145296/?ref_=int_nwr_6",
-          "title": "Vanessa Kirby Picks Invisible Woman Over the Scarlet Witch in a Hypothetical Fight",
-          "publisher": "IMDb",
+          "url": "https://suaragarut.id/en/runner-hulu-top-five-streaming-films",
+          "title": "Runner Joins Hulu Top Five Streaming Films in 2026",
+          "publisher": "SuaraGarut.ID",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZoVbxwKO0kmzJyqeNFFNd5qspHH-N9eAGMVLDz9Ak2mBkMDs-SGI_3esAo8U"
-        },
-        {
-          "url": "https://tbreak.com/vanessa-kirby-sue-storm-fearless-avengers-doomsday/",
-          "title": "Avengers: Doomsday has a “fearless” Sue Storm, says Kirby",
-          "publisher": "tbreak.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEc2KK8E-sBNqwYudQ9Og5NuMW_E3XK7-HZJfRuKS0S_j9X1XvfiW4K9wAdwo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW0uWkx9wG0Ic7-2y45C6UeHw5deZroexE3NlhhgU4ru5VeU6UIQ9BaHnFibI"
         }
       ]
     }
