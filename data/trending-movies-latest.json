@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-08T17:32:48.528918Z",
+  "checked_at": "2026-12-08T18:05:30.948042Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -68,6 +68,30 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "CVxuMYuRXzQ",
+      "title": "Painter",
+      "video_id": "CVxuMYuRXzQ",
+      "video_title": "Painter Trailer #1 (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-08T17:42:35Z",
+      "source_url": "https://www.youtube.com/watch?v=CVxuMYuRXzQ",
+      "poster": "https://i.ytimg.com/vi/CVxuMYuRXzQ/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "wIAKhdqclIo",
+      "title": "Godzilla x Kong: Supernova",
+      "video_id": "wIAKhdqclIo",
+      "video_title": "Godzilla x Kong: Supernova Teaser Trailer (2027)",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-08T17:22:37Z",
+      "source_url": "https://www.youtube.com/watch?v=wIAKhdqclIo",
+      "poster": "https://i.ytimg.com/vi/wIAKhdqclIo/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "7-H5jiGZeTM",
