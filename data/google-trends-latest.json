@@ -3,76 +3,146 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T06:38:24.723496Z",
+  "checked_at": "2026-12-08T07:01:08.172076Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "sam altman",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T06:10:00Z",
+      "query": "gta 6 playstation 5 neural rendering",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T06:40:00Z",
       "related_news_urls": [
-        "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-        "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
-        "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12"
+        "https://en.gamegpu.com/news/zhelezo/playstation-6-poluchit-analog-nvidia-dlss-5-na-baze-arkhitektury-neural-arrays",
+        "https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works",
+        "https://mixed-news.com/en/amd-jack-huynh-fsr-backport-existing-radeon-neural-rendering/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYNtKjG9gjJXvqne0wq0KzPIDTF8kdLQQuyKib49pgA85Z8gYARt-8c4tmlo0",
-      "image_credit": "MIT Technology Review",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkRvce79Xg3t2ql21pvPd54IiOswJl6SrbocXO7dEIr8NN5BqXOgmI2sGEeU8",
+      "image_credit": "GameGPU",
       "news": [
         {
-          "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
-          "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-          "publisher": "MIT Technology Review",
+          "url": "https://en.gamegpu.com/news/zhelezo/playstation-6-poluchit-analog-nvidia-dlss-5-na-baze-arkhitektury-neural-arrays",
+          "title": "PlayStation 6 will receive an analogue of NVIDIA DLSS 5 based on the Neural Arrays architecture.",
+          "publisher": "GameGPU",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYNtKjG9gjJXvqne0wq0KzPIDTF8kdLQQuyKib49pgA85Z8gYARt-8c4tmlo0"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkRvce79Xg3t2ql21pvPd54IiOswJl6SrbocXO7dEIr8NN5BqXOgmI2sGEeU8"
         },
         {
-          "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity",
-          "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
-          "publisher": "Al Jazeera",
+          "url": "https://www.techpowerup.com/355497/amd-plans-to-bring-fsr-to-more-radeon-generations-neural-rendering-in-the-works",
+          "title": "AMD Plans to Bring FSR to More Radeon Generations, Neural Rendering in the Works",
+          "publisher": "TechPowerUp",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmzxu8E6Zb_S6v0TSX9BnFI4ZPrDESCVJURgdtHXULGVzDYtrLJvSIoRzxa9w"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPHO90HXrhhg-TZFqWKfRa2pSYq8IqfRENIiS6ptqNQPxUUJxXtbyiKd-Em2A"
         },
         {
-          "url": "https://www.businessinsider.com/sam-altman-openai-agents-startups-future-economy-business-2026-12",
-          "title": "Sam Altman says startups with '3 founders and a fleet of AI agents' offer a glimpse of the future economy",
-          "publisher": "Business Insider",
+          "url": "https://mixed-news.com/en/amd-jack-huynh-fsr-backport-existing-radeon-neural-rendering/",
+          "title": "“And we did it for love,” says AMD’s graphics chief on bringing FSR back to Radeon cards people already owned",
+          "publisher": "MIXED News",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFVdQoPgHOIbFlnRjgOJyuntW74uQOqPHUQTsMZJLWwJZJVFZqmX0S7Gr-lao"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8nzl2qOzcK2YY3DaF-bggiB4ubCIHQ9Mgd2C0_9T0eVzfsJOVnDpk53H2J6s"
         }
       ]
     },
     {
-      "query": "matt damon",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T06:00:00Z",
+      "query": "lily collins",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T06:30:00Z",
       "related_news_urls": [
-        "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
-        "https://ew.com/emily-blunt-matt-damon-agree-jimmy-kimmel-has-terrible-herpes-12353568",
-        "https://www.aol.com/articles/emily-blunt-crowns-christopher-nolan-163219000.html"
+        "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
+        "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
+        "https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRloAe11LlO99QJGHx9ZjJy7AMgTA-TLF_SJPJ7vYRho-sf10wGFEpjmKOOtvA",
       "image_credit": "Variety",
       "news": [
         {
-          "url": "https://variety.com/2026/film/features/matt-damon-emily-blunt-odyssey-nolan-devil-wears-prada-3-1236965990/",
-          "title": "Does Odysseus Love Prada? Matt Damon and Emily Blunt ‘Fangirl’ Over Christopher Nolan, Steven Spielberg, Anne Hathaway — And Each Other",
+          "url": "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
+          "title": "Gia Coppola to Direct Lily Collins as Audrey Hepburn in ‘Breakfast at Tiffany’s’ Making-of Movie ‘Golightly’",
           "publisher": "Variety",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbERnkIVmBDTtm7E1Kj0ihPFh23HxbfBkdbmjT9usjxTUXmgoeb-xrEFV91Lk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRloAe11LlO99QJGHx9ZjJy7AMgTA-TLF_SJPJ7vYRho-sf10wGFEpjmKOOtvA"
         },
         {
-          "url": "https://ew.com/emily-blunt-matt-damon-agree-jimmy-kimmel-has-terrible-herpes-12353568",
-          "title": "Emily Blunt and Matt Damon break down in laughter after agreeing Jimmy Kimmel has ‘terrible herpes’",
-          "publisher": "Entertainment Weekly",
+          "url": "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
+          "title": "Gia Coppola To Direct Lily Collins In ‘Golightly’ Film About Making Of ‘Breakfast At Tiffany’s’",
+          "publisher": "Deadline",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQl-OPCgTlcES2Wj6QcA9jeBvgd8BdhcT57C8h8cNVdGXbnC57akPemsiNYOmc"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI-73ZyL0699TjvvfXgo5mU2bM97lW-voanrr3pGu26_-K6eq7X3RXUmDwdLc"
         },
         {
-          "url": "https://www.aol.com/articles/emily-blunt-crowns-christopher-nolan-163219000.html",
-          "title": "Emily Blunt Crowns Christopher Nolan as Certified Gossip King",
-          "publisher": "AOL.com",
+          "url": "https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/",
+          "title": "Gia Coppola to Direct Lily Collins Film About 'Breakfast at Tiffany's'",
+          "publisher": "IndieWire",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo7bK3TGUURQClLOifssUKqobbqKRsxIOzve-HR5JRG5t6fHvXsAVOPwdE5qQ"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwvsg-MDuMgADFJj-PXrbEpp0FH_EHMhUC7qb1ccuu4MZQt0nCrHxgee9ChHI"
+        }
+      ]
+    },
+    {
+      "query": "ron perlman",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T06:30:00Z",
+      "related_news_urls": [
+        "https://consequence.net/2026/12/ron-perlman-male-lead-actors-timothee-chalamet/",
+        "https://www.barstoolsports.com/blog/3582297/ron-perlman-says-hes-losing-parts-to-timothee-chalamet-is-sick-and-tired-of",
+        "https://www.fashiontimes.co.uk/ron-perlman-losing-roles-timothee-chalamet-hollywood-1769236"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Q3gA_G2Zl6ke1IMqYU8iTMXi4eNXRGbwGTfLxgojlnwdleKkkjZRXkSL1wc",
+      "image_credit": "Consequence of Sound",
+      "news": [
+        {
+          "url": "https://consequence.net/2026/12/ron-perlman-male-lead-actors-timothee-chalamet/",
+          "title": "Ron Perlman Thinks Modern Male Lead Actors Are Too \"Ephemeral\": \"Now I'm Losing Parts to Timothée Chalamet\"",
+          "publisher": "Consequence of Sound",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Q3gA_G2Zl6ke1IMqYU8iTMXi4eNXRGbwGTfLxgojlnwdleKkkjZRXkSL1wc"
+        },
+        {
+          "url": "https://www.barstoolsports.com/blog/3582297/ron-perlman-says-hes-losing-parts-to-timothee-chalamet-is-sick-and-tired-of",
+          "title": "Ron Perlman Says He's Losing Parts to Timothée Chalamet, Is Sick and Tired of Hollywood's Obsession with \"Ephemeral\" Men",
+          "publisher": "Barstool Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4ABNOCpNOPgi9Olf23IWl0JBJVlCAw6No6vttesUsPYNQfOytcHZfUBJ87ZI"
+        },
+        {
+          "url": "https://www.fashiontimes.co.uk/ron-perlman-losing-roles-timothee-chalamet-hollywood-1769236",
+          "title": "'He Must Mean Effem': Ron Perlman's 'Ephemeral' Comment Divides Fans Behind Meaning As Hellboy Actor Said He Is Losing Roles To Timothée Chalamet",
+          "publisher": "Fashion Times UK",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq4B4HHLB5KN4gUpSlHHCF_llhwPWiRf8e_jYxaokmnS2-j7Tq2YUtNnWgJ4o"
+        }
+      ]
+    },
+    {
+      "query": "perijove",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T06:20:00Z",
+      "related_news_urls": [
+        "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
+        "https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick",
+        "https://www.cbc.ca/news/health/pj-2-1-canadian-covid-new-variant-9.7447238"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms",
+      "image_credit": "TODAY.com",
+      "news": [
+        {
+          "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620",
+          "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Is Spreading in 30 States. What Are the Symptoms?",
+          "publisher": "TODAY.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwOQ_E6oC8iv5ueB-kNwn7Lv8M3Wj3UIwnFyJaBddpCBpYZOoxlYmK3pMVmms"
+        },
+        {
+          "url": "https://www.axios.com/2026/12/07/covid-perijove-variant-flu-wave-sick",
+          "title": "New COVID variant? Mystery cold? Here's why you're sick right now",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAsxKDuCbeQD1AlnuMVW8x75J1bIxKtzKua9E8zpRsDgCrpJLN8lVF-JnCr1k"
+        },
+        {
+          "url": "https://www.cbc.ca/news/health/pj-2-1-canadian-covid-new-variant-9.7447238",
+          "title": "What to know about PJ.2.1, the variant some media outlets call 'Canadian COVID'",
+          "publisher": "CBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe6lnl54gZ5liotN2-FI9U7qeT4vFl0HjVLjMA6Xa3TO1fuBn1tMdKZCLRU1c"
         }
       ]
     },
@@ -117,7 +187,7 @@
       "published_at": "2026-12-08T05:50:00Z",
       "related_news_urls": [
         "https://www.today.com/parents/teachers/teacher-gentle-parenting-ruining-kids-instagram-video-rcna613268",
-        "https://www.limapagi.id/en/teacher-permissive-parenting-classroom-behavior",
+        "https://demokratis.co.id/en/teachers-gentle-parenting-classroom-behavior",
         "https://www.buzzfeed.com/jennifer_mcphee/teachers-share-honest-thoughts-gentle-parenting"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2rsXI3YEeyOb_s0PmmlDNqyh5Bc1QibGoqwWO9tN5Fw65aDDHtAqeHzlEVwM",
@@ -131,9 +201,9 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2rsXI3YEeyOb_s0PmmlDNqyh5Bc1QibGoqwWO9tN5Fw65aDDHtAqeHzlEVwM"
         },
         {
-          "url": "https://www.limapagi.id/en/teacher-permissive-parenting-classroom-behavior",
-          "title": "Teacher Criticizes Permissive Parenting Over Classroom Behavior",
-          "publisher": "Limapagi",
+          "url": "https://demokratis.co.id/en/teachers-gentle-parenting-classroom-behavior",
+          "title": "Teachers Challenge Gentle Parenting Over Classroom Behavior",
+          "publisher": "Demokratis.co.id",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_fe12FerMONW9cYhuB6FoymZchd6uSlyiLjbEbvObieYoIvhoulClTmoa-j0"
         },
@@ -148,20 +218,20 @@
     },
     {
       "query": "rockstar games",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T05:40:00Z",
       "related_news_urls": [
-        "https://demokratis.co.id/en/rockstar-rejects-unlimited-gta6-budget",
+        "https://www.limapagi.id/en/rockstar-gta-six-budget-limits",
         "https://www.gtaboom.com/gta-6-boss-says-rockstar-never-had-unlimited-money-7350",
-        "https://beebom.com/rockstar-rob-nelson-shuts-down-gta-6-unlimited-budget-claims/"
+        "https://demokratis.co.id/en/rockstar-rejects-unlimited-gta6-budget"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJWYVJ9dE0sW_01Cp6ElxeiDrKsUapuQCYQOVV68hG5VFdvJWIF9mVTVMkWQ",
-      "image_credit": "Demokratis.co.id",
+      "image_credit": "Limapagi",
       "news": [
         {
-          "url": "https://demokratis.co.id/en/rockstar-rejects-unlimited-gta6-budget",
-          "title": "Rockstar Rejects Claims of Unlimited GTA 6 Budget",
-          "publisher": "Demokratis.co.id",
+          "url": "https://www.limapagi.id/en/rockstar-gta-six-budget-limits",
+          "title": "Rockstar Rejects Claims of Unlimited GTA 6 Development Budget",
+          "publisher": "Limapagi",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJWYVJ9dE0sW_01Cp6ElxeiDrKsUapuQCYQOVV68hG5VFdvJWIF9mVTVMkWQ"
         },
@@ -173,11 +243,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8K5svh0Sb9oOSAh_hqrL8e8X-voGNbTAQ_mLi4LifvWFg5zlRZSzOaPYV-DU"
         },
         {
-          "url": "https://beebom.com/rockstar-rob-nelson-shuts-down-gta-6-unlimited-budget-claims/",
-          "title": "Rockstar’s Rob Nelson Shuts down GTA 6 Unlimited Budget Claims: “There Is No Such Thing as That”",
-          "publisher": "Beebom",
+          "url": "https://demokratis.co.id/en/rockstar-rejects-unlimited-gta6-budget",
+          "title": "Rockstar Rejects Claims of Unlimited GTA 6 Budget",
+          "publisher": "Demokratis.co.id",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbPWdFiZENfqQzFI8D1J69bQOKUTofW4OTxDtfpURGdPcGFhSHidUij3Qo2LI"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJJWYVJ9dE0sW_01Cp6ElxeiDrKsUapuQCYQOVV68hG5VFdvJWIF9mVTVMkWQ"
         }
       ]
     },
@@ -202,12 +272,12 @@
     },
     {
       "query": "newjeans",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T05:30:00Z",
       "related_news_urls": [
         "https://www.hollywoodreporter.com/music/music-news/k-pop-girl-group-newjeans-duo-new-album-members-update-1236771720/",
-        "https://www.koreajoongangdaily.com/entertainment/from-newjeans-to-twojeans-only-two-members-will-be-on-new-album/13011997",
-        "https://biz.chosun.com/en/en-entertainment/2026/12/08/GW3ON3LF2RGOJI254OIM3RIGB4/"
+        "https://www.yahoo.com/entertainment/music/new-albums/articles/ador-releases-newjeans-future-plans-062915857.html",
+        "https://www.channelnewsasia.com/lifestyle/entertainment/newjeans-update-new-album-acting-solo-6629521"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRcAcscmYBvnhs-3g_6DerUK6zh-tj5lcTVNCDe8vEf4xYHk_PtdXhsYz5Z3o",
       "image_credit": "The Hollywood Reporter",
@@ -220,18 +290,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRcAcscmYBvnhs-3g_6DerUK6zh-tj5lcTVNCDe8vEf4xYHk_PtdXhsYz5Z3o"
         },
         {
-          "url": "https://www.koreajoongangdaily.com/entertainment/from-newjeans-to-twojeans-only-two-members-will-be-on-new-album/13011997",
-          "title": "From NewJeans to TwoJeans: Only two members will be on new album",
-          "publisher": "Korea JoongAng Daily",
+          "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/ador-releases-newjeans-future-plans-062915857.html",
+          "title": "ADOR Releases Update On NewJeans’ Future Plans",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRT3GJCzddPCuHx0LDDrINbzxujeRkO8arcvuNmFET3FGf5cFxI-_4-yW5tDk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR0kzsZWhnxkzsbyceQ0NN2UW6r4kDBc3hJFrsshsE3P_0FOT8ZAGArntMvE"
         },
         {
-          "url": "https://biz.chosun.com/en/en-entertainment/2026/12/08/GW3ON3LF2RGOJI254OIM3RIGB4/",
-          "title": "NewJeans members plan separate careers as duo prepares album",
-          "publisher": "Chosunbiz",
+          "url": "https://www.channelnewsasia.com/lifestyle/entertainment/newjeans-update-new-album-acting-solo-6629521",
+          "title": "NewJeans shakeup: Haerin and Hyein to release new album in 2027, Minji to pursue acting, Hanni to go solo",
+          "publisher": "CNA",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0-xFzyg9vrNiMVomYGZbFYA5gOxNQXbQvgrqbibeZ-4PpxZaI0X3P4ZdxlAo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWNmEDcYzhshV460RV3__K7f-PPpd4szm7hlaVRdmazCdJoAsxB6VeTBYd8IQ"
         }
       ]
     },
@@ -267,76 +337,6 @@
           "publisher": "Geo News",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvhNiy4NrnIeWLVj83WMCFDdrIT847POpsvDIXXZ_scrPfqXJxZhSqYJPh6Co"
-        }
-      ]
-    },
-    {
-      "query": "turkish airlines",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T05:10:00Z",
-      "related_news_urls": [
-        "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9",
-        "https://www.turkiyetoday.com/region/zagreb-airport-shuts-down-after-bomb-threat-on-turkish-airlines-flight-from-istanbul-3234012",
-        "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiXrkvBAZC1C17GNkkI3oaRhFjhdJ21X_GiH_GLA8t5mRExQA40E1W3_0JSRs",
-      "image_credit": "AP News",
-      "news": [
-        {
-          "url": "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9",
-          "title": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiXrkvBAZC1C17GNkkI3oaRhFjhdJ21X_GiH_GLA8t5mRExQA40E1W3_0JSRs"
-        },
-        {
-          "url": "https://www.turkiyetoday.com/region/zagreb-airport-shuts-down-after-bomb-threat-on-turkish-airlines-flight-from-istanbul-3234012",
-          "title": "Zagreb airport shuts down after bomb threat on Turkish Airlines flight from Istanbul",
-          "publisher": "Türkiye Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqkbtC3lEXkXA1Z8hE-qqq4ttDNfiXEHkKeJGsvqMJK7mpzY-B5L_zh7XNzgo"
-        },
-        {
-          "url": "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html",
-          "title": "Zagreb Airport reopens after several hours",
-          "publisher": "EX-YU Aviation News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv1YtMsgtkyiIFtzwMlpgqN9ohfkkO1gavBJRZh21ly366ihijT0vy0DABHMc"
-        }
-      ]
-    },
-    {
-      "query": "jon stewart",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T05:10:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/culture/2026/dec/01/jon-stewart-ai-arms-race",
-        "https://variety.com/2026/tv/news/jon-stewart-jensen-huangs-nvidia-reinstatement-1236961641/",
-        "https://www.yahoo.com/news/videos/jon-stewart-revels-maga-shark-161403845.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuDjcap1jPpIIQvTVAQmHzw2GeRJUARfV5CfAFkrh6qVar_aIVkh19zarG6lo",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/culture/2026/dec/01/jon-stewart-ai-arms-race",
-          "title": "Jon Stewart on the AI arms race: ‘Political and societal malpractice’",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuDjcap1jPpIIQvTVAQmHzw2GeRJUARfV5CfAFkrh6qVar_aIVkh19zarG6lo"
-        },
-        {
-          "url": "https://variety.com/2026/tv/news/jon-stewart-jensen-huangs-nvidia-reinstatement-1236961641/",
-          "title": "Jon Stewart Slams Jensen Huang’s Return to Nvidia: ‘Has the Fate of So Many Ever Rested on the Dicks of So Few?’",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSNfcfAXOsJ99cH-2TplVF1RgibKqY4WmJ9Dje0tnJEqZ3NLA73jrzpkGKBTU"
-        },
-        {
-          "url": "https://www.yahoo.com/news/videos/jon-stewart-revels-maga-shark-161403845.html",
-          "title": "Jon Stewart Revels in MAGA ‘Shark Tank’ Star’s On-Air Humiliation",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkIKoFOeYIq1NLV7no5JFKhDwGi2HpiTt-1UCF03ntaGq6OnMba0hA39oY7NQ"
         }
       ]
     }
