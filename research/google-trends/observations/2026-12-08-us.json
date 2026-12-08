@@ -3,17 +3,157 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T16:31:19.318863Z",
+  "checked_at": "2026-12-08T17:01:11.825065Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
+      "query": "keisha lance",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T16:30:00Z",
+      "related_news_urls": [
+        "https://www.fox5atlanta.com/news/bottoms-calls-bipartisan-georgia-medicaid-expansion",
+        "https://www.ajc.com/politics/2026/12/data-center-crackdown-emerges-as-keisha-lance-bottoms-first-big-test/",
+        "https://www.axios.com/local/atlanta/2026/12/07/keisha-lance-bottoms-faces-tighter-georgia-budget-than-expected"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgoGG4BhyvAm5tBpp1tgjvDy6nK70l99hxiQ0NhDpOfdsK0QEwIDf-ZaRvA8I",
+      "image_credit": "FOX 5 Atlanta",
+      "news": [
+        {
+          "url": "https://www.fox5atlanta.com/news/bottoms-calls-bipartisan-georgia-medicaid-expansion",
+          "title": "Bottoms calls for bipartisan Georgia Medicaid expansion",
+          "publisher": "FOX 5 Atlanta",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgoGG4BhyvAm5tBpp1tgjvDy6nK70l99hxiQ0NhDpOfdsK0QEwIDf-ZaRvA8I"
+        },
+        {
+          "url": "https://www.ajc.com/politics/2026/12/data-center-crackdown-emerges-as-keisha-lance-bottoms-first-big-test/",
+          "title": "Data center crackdown emerges as Keisha Lance Bottoms’ first big test",
+          "publisher": "The Atlanta Journal-Constitution",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQY-4ZeQsqJh4drfYwJOCC-OqW1WOsHk23K4THxn20oVO9hlj6w1nTiBOMXKNw"
+        },
+        {
+          "url": "https://www.axios.com/local/atlanta/2026/12/07/keisha-lance-bottoms-faces-tighter-georgia-budget-than-expected",
+          "title": "Bottoms says Georgia has far less money to spend than expected",
+          "publisher": "Axios",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5ngFCGQPHoDc4_bXPndr5yvyJBnDuv4ryIzUDAcNiAypj0IBvk6CYaopv_jo"
+        }
+      ]
+    },
+    {
+      "query": "dark energy",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T16:20:00Z",
+      "related_news_urls": [
+        "https://www.sciencealert.com/the-secret-to-dark-energy-may-have-been-hiding-under-our-noses-all-along",
+        "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+        "https://demokratis.co.id/en/dark-energy-quantum-physics"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiZw59hFEPiFizizBUr8lg17GVSX_LGwoXCi8_Ng88b9DTN6H9Lq66SQm0ITA",
+      "image_credit": "ScienceAlert",
+      "news": [
+        {
+          "url": "https://www.sciencealert.com/the-secret-to-dark-energy-may-have-been-hiding-under-our-noses-all-along",
+          "title": "The Secret to Dark Energy May Have Been Hiding Under Our Noses All Along",
+          "publisher": "ScienceAlert",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiZw59hFEPiFizizBUr8lg17GVSX_LGwoXCi8_Ng88b9DTN6H9Lq66SQm0ITA"
+        },
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261201005902.htm",
+          "title": "The same physics that holds matter together could be driving the universe apart",
+          "publisher": "Science Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTiXCcd5HhcvzvNf8mKPCqL1pkzGnPaebI8RxySngsQAyToKQzimg0OxC6tbrQ"
+        },
+        {
+          "url": "https://demokratis.co.id/en/dark-energy-quantum-physics",
+          "title": "Researchers Link Dark Energy to Quantum Physics of Empty Space",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKB4EO8s6nRR6Sc9qR87BPsX5ODPCn4mLk1Ksv4haZKsNOv6kojDlzecNVwAM"
+        }
+      ]
+    },
+    {
+      "query": "melania trump kennedy center honors outfit",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T16:20:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html",
+        "https://www.imdb.com/news/ni66145205/?ref_=nmnw_art_perm",
+        "https://www.telegraph.co.uk/fashion/people/melania-trump-gold-suit/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWIoBszVeMMiHwN00zWGKea3o--youf8rRb3xL82mIz3E6DdIs3HO-0TNtJlo",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html",
+          "title": "Melania Trump Goes for Gold at the Kennedy Center Honors",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWIoBszVeMMiHwN00zWGKea3o--youf8rRb3xL82mIz3E6DdIs3HO-0TNtJlo"
+        },
+        {
+          "url": "https://www.imdb.com/news/ni66145205/?ref_=nmnw_art_perm",
+          "title": "Kennedy Center Honors Photo Gallery: Billionaires, Country Stars, A Fox News Host & Melania Trump In A Gold Lamé Suit",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDjDjU0zp-os7Y6d4dclHdIDc4evbxhH2ezqxdT0BjQk5LByCg6QrhU-WKSk0"
+        },
+        {
+          "url": "https://www.telegraph.co.uk/fashion/people/melania-trump-gold-suit/",
+          "title": "Melania Trump has found a gold suit to match the Oval Office",
+          "publisher": "The Telegraph",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmT2g-2Sxd4x42VvcqNlj119KX4P_cuuDH0d_K5ae_f55cZ3AY8zBg3fjRMAM"
+        }
+      ]
+    },
+    {
       "query": "barcelona - espanyol",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-08T16:10:00Z",
+      "related_news_urls": [
+        "https://pericos.es/2026/12/07/susana-guasch-en-the-objective-en-casa-no-tuve-eleccion-o-del-espanyol-o-me-desheredaban/",
+        "https://www.sport.es/es/noticias/futbol/susana-guasch-apoyo-barca-real-madrid-comparacion-futbol-aficion-periodismo-137282541",
+        "https://www.elnacional.cat/enblau/es/television/susana-guasch-socia-espanyol-en-barcelona-todos-medios-son-barca-en-madrid-no_1737258_102.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV7xf2YZZ44gTreV0Kai-0hVxdN06fyjFoNigzD7h8M90rNLe2FYYNTEFSfYc",
+      "image_credit": "Pericos.es",
+      "news": [
+        {
+          "url": "https://pericos.es/2026/12/07/susana-guasch-en-the-objective-en-casa-no-tuve-eleccion-o-del-espanyol-o-me-desheredaban/",
+          "title": "Susana Guasch: «En casa no tuve elección. O del Espanyol o me desheredaban»",
+          "publisher": "Pericos.es",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV7xf2YZZ44gTreV0Kai-0hVxdN06fyjFoNigzD7h8M90rNLe2FYYNTEFSfYc"
+        },
+        {
+          "url": "https://www.sport.es/es/noticias/futbol/susana-guasch-apoyo-barca-real-madrid-comparacion-futbol-aficion-periodismo-137282541",
+          "title": "Susana Guasch: \"Vivo en Barcelona la mitad de la temporada porque los programas los hacemos en Mediapro. No tiene absolutamente nada que ver con Madrid, no es comparable\"",
+          "publisher": "SPORT",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYDiTc4yjF1JyTs1W14FDX2AUxyG3wXD5iMTcNRNb41BBAySJAnInJ1Z8O8P8"
+        },
+        {
+          "url": "https://www.elnacional.cat/enblau/es/television/susana-guasch-socia-espanyol-en-barcelona-todos-medios-son-barca-en-madrid-no_1737258_102.html",
+          "title": "Susana Guasch, socia del Espanyol: \"En Barcelona todos los medios son del Barça y en Madrid no\"",
+          "publisher": "El Nacional.cat",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXp-G0m8XCKz__2-TuLvnInZBKFSOTvDxij42vdHUKZTKZvqU4bi7xALYGOoo"
+        }
+      ]
+    },
+    {
+      "query": "barcelona vs espanyol",
       "approx_searches": "2000+",
       "published_at": "2026-12-08T16:10:00Z",
       "related_news_urls": [
         "https://pericos.es/2026/12/08/el-espanyol-busca-dar-la-campanada-en-el-derbi-ante-el-barca-con-la-ilusion-de-su-gran-temporada/",
-        "https://www.rcdespanyol.com/es/noticia/tenemos-que-ser-valientes-y-luchar-por-nuestras-opciones/21149",
-        "https://www.betfair.es/blog/futbol/futbol-espanol/liga-f/fc-barcelona---rcd-espanyol-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-071226-1377.html"
+        "https://as.com/futbol/femenino/paula-gutierrez-la-cabeza-para-mi-es-muy-importante-en-este-partido-f202612-n/",
+        "https://www.rcdespanyol.com/es/noticia/tenemos-que-ser-valientes-y-luchar-por-nuestras-opciones/21149"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQqPznJ-8MXysNlwPAj7TdQLD1RE8Yv8Ve7V-wh1Lu9W4FMGNfScP_gcSSZ88",
       "image_credit": "Pericos.es",
@@ -26,29 +166,29 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQqPznJ-8MXysNlwPAj7TdQLD1RE8Yv8Ve7V-wh1Lu9W4FMGNfScP_gcSSZ88"
         },
         {
+          "url": "https://as.com/futbol/femenino/paula-gutierrez-la-cabeza-para-mi-es-muy-importante-en-este-partido-f202612-n/",
+          "title": "Paula Gutiérrez: “La cabeza para mí es muy importante en este partido”",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUF47ERzxQbSI5kfHpH0gAAWySLFSH9XFI4FHbZbQfoxz5TA82HO0MXeR16pA"
+        },
+        {
           "url": "https://www.rcdespanyol.com/es/noticia/tenemos-que-ser-valientes-y-luchar-por-nuestras-opciones/21149",
           "title": "\"Tenemos que ser valientes y luchar por nuestras opciones\"",
           "publisher": "RCD Espanyol",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNMOM5uncO_YOqhTzPNOUzO6k0Wg8pG3DAhmhQhF4BKeTmXWWdU8nlKDOmrl4"
-        },
-        {
-          "url": "https://www.betfair.es/blog/futbol/futbol-espanol/liga-f/fc-barcelona---rcd-espanyol-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-071226-1377.html",
-          "title": "FC Barcelona - RCD Espanyol: alineaciones, horario, dónde ver, pronósticos y estadísticas",
-          "publisher": "Betfair",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpWuozN3qrbkEWX79YR9cRAfId685YJ25TPPiNN9mnQNj9tIrJvEYG5Q6HAg8"
         }
       ]
     },
     {
       "query": "2026 college football underperforming teams",
-      "approx_searches": "200+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T16:10:00Z",
       "related_news_urls": [
         "https://www.espn.com/college-football/story/_/id/50677459/2026-college-football-top-disappointing-teams",
-        "https://www.cornnation.com/college-football-national/106918/are-you-happy-with-college-football-a-look-back-at-2026",
-        "https://superwestsports.com/2026-week-14-fbs-game-summaries-for-teams-in-west/"
+        "https://bleacherreport.com/articles/25542640-winners-and-losers-2026-cfb-regular-season",
+        "https://www.ncaa.com/news/football/article/2026-12-06/tracking-undefeated-fbs-college-football-teams-2026-season"
       ],
       "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTa1dGn1A_HaOPiKgT5kMMCJZC2wbRhmWEXYIwlwAs2lcIPLZ8E5JlxIcmdrUU",
       "image_credit": "ESPN",
@@ -61,27 +201,29 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTa1dGn1A_HaOPiKgT5kMMCJZC2wbRhmWEXYIwlwAs2lcIPLZ8E5JlxIcmdrUU"
         },
         {
-          "url": "https://www.cornnation.com/college-football-national/106918/are-you-happy-with-college-football-a-look-back-at-2026",
-          "title": "Are You Happy With College Football? A Look Back at 2026",
-          "publisher": "Corn Nation",
+          "url": "https://bleacherreport.com/articles/25542640-winners-and-losers-2026-cfb-regular-season",
+          "title": "Winners and Losers from the 2026 CFB Regular Season",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNIItTJ4b9_GzHLLdxIBWsJjQKXZjzvdWAmnLZ7-WVKL0Jlaxi85mBknEFBMI"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcxFfUmtmc5KDR6cvnfzzNc8p7PfXEUPUTRTfcTP8utT3yjafHXWGP7a9Mx4Y"
         },
         {
-          "url": "https://superwestsports.com/2026-week-14-fbs-game-summaries-for-teams-in-west/",
-          "title": "2026 Championship Game Summaries for Teams in the West",
-          "publisher": "SuperWest Sports",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-06/tracking-undefeated-fbs-college-football-teams-2026-season",
+          "title": "Tracking undefeated FBS college football teams in the 2026 season",
+          "publisher": "NCAA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpeRZbuhG98twR33uEyxKk4SgjqSL9WaMcWK5XmbWWw5UCRmAsCA_w-PzTNM0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgYTcng47Hss_gwXPuIrncWL7C-qf97MVSUkHyhigDNjsYO85PALBt6Dno5OQ"
         }
       ]
     },
     {
       "query": "frank miller",
-      "approx_searches": "5000+",
+      "approx_searches": "20000+",
       "published_at": "2026-12-08T16:00:00Z",
       "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
+        "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+        "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
+        "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frank-miller-batman-daredevil-comic-161736465.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdu5FfR0SG1sCJTsecianl1vXHQ-NYrUNB5B-1o1vprBpPb9BSSUuynlkro9A",
       "image_credit": "The Hollywood Reporter",
@@ -92,6 +234,20 @@
           "publisher": "The Hollywood Reporter",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdu5FfR0SG1sCJTsecianl1vXHQ-NYrUNB5B-1o1vprBpPb9BSSUuynlkro9A"
+        },
+        {
+          "url": "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
+          "title": "Frank Miller Dies at 69: Comic Book Icon Was Behind ‘Dark Knight Returns,’ ‘Sin City,’ ‘300’ and More",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPRHlR19RnPX2J29CNkFrKLNvfCB5SfWjwrzCiYwLXW2WaU19Gddo3En9q2kg"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frank-miller-batman-daredevil-comic-161736465.html",
+          "title": "Frank Miller, Batman and Daredevil Comic Book Legend, Dies at 69",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZsvj6ioBdy2uCyOMd4ywLtBWbFF4ROJ11SMQ1OWLomQoM4pSNJp-2IzuCPmc"
         }
       ]
     },
@@ -100,19 +256,19 @@
       "approx_searches": "500+",
       "published_at": "2026-12-08T16:00:00Z",
       "related_news_urls": [
-        "https://people.com/pink-files-for-divorce-from-carey-hart-11915575",
+        "https://www.yahoo.com/entertainment/celebrity/article/pink-files-for-divorce-from-carey-hart-after-20-years-of-marriage-152711062.html",
         "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
-        "https://www.yahoo.com/entertainment/celebrity/article/pink-files-for-divorce-from-carey-hart-after-20-years-of-marriage-152711062.html"
+        "https://people.com/pink-carey-hart-marriage-done-months-after-separation-source-exclusive-12295245"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLyTLO9zVxcsKwYtlqQKRCJZ1MMZmK7s7wbe0EwPHIQWr84G2NlT5LI7Z1uXk",
-      "image_credit": "People.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVnz2dUZH-KduLtfiitUFAmrtIQkGFwTAZzRGsyjNkCWVVBeEKDC_H2rIvsi0",
+      "image_credit": "Yahoo",
       "news": [
         {
-          "url": "https://people.com/pink-files-for-divorce-from-carey-hart-11915575",
-          "title": "Pink Files for Divorce from Carey Hart After Nearly 21 Years of Marriage",
-          "publisher": "People.com",
+          "url": "https://www.yahoo.com/entertainment/celebrity/article/pink-files-for-divorce-from-carey-hart-after-20-years-of-marriage-152711062.html",
+          "title": "Pink files for divorce from Carey Hart after 20 years of marriage",
+          "publisher": "Yahoo",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLyTLO9zVxcsKwYtlqQKRCJZ1MMZmK7s7wbe0EwPHIQWr84G2NlT5LI7Z1uXk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVnz2dUZH-KduLtfiitUFAmrtIQkGFwTAZzRGsyjNkCWVVBeEKDC_H2rIvsi0"
         },
         {
           "url": "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
@@ -122,46 +278,46 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF42dqOfjAp6Ck7QVHtxW1jcGlWEGvjW9abkBS6y9p6UzN0aAAcadpobnH0zg"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/article/pink-files-for-divorce-from-carey-hart-after-20-years-of-marriage-152711062.html",
-          "title": "Pink files for divorce from Carey Hart after 20 years of marriage",
-          "publisher": "Yahoo",
+          "url": "https://people.com/pink-carey-hart-marriage-done-months-after-separation-source-exclusive-12295245",
+          "title": "Pink and Carey Hart’s Marriage Is ‘Done’ 9 Months After Separation: Source (Exclusive)",
+          "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVnz2dUZH-KduLtfiitUFAmrtIQkGFwTAZzRGsyjNkCWVVBeEKDC_H2rIvsi0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNNrxWiCsHCnGXrrW2cYoltpy11uAYBPJgZUE-6PKPtThiU09-D9VpOA6N-RQ"
         }
       ]
     },
     {
       "query": "andrew van ginkel",
-      "approx_searches": "2000+",
+      "approx_searches": "5000+",
       "published_at": "2026-12-08T15:50:00Z",
       "related_news_urls": [
-        "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season",
-        "https://www.startribune.com/minnesota-vikings-new-england-patriots-injury-report-nfl-week-14-andrew-van-ginkel-blake-cashman/601938855",
-        "https://www.cbssports.com/fantasy/football/news/vikings-andrew-van-ginkel-dnp-for-monday-estimation/"
+        "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
+        "https://www.nytimes.com/athletic/7847346/2026/12/08/vikings-andrew-van-ginkel-out-for-season/",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-andrew-van-ginkel-to-have-season-ending-shoulder-surgery"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIpc5ny1CFGPf5NFsqteQjMHB7uMZZcWOvEyjUadrXRAqrFldRVFr0Q_x8P1k",
-      "image_credit": "Vikings.com",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCOpVdrancsAYbIbwl3pDW1LUy8m6gxTlI_A51pdJkCN0AO03c2THmpMmWMNs",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://www.vikings.com/news/patriots-injury-report-week-14-2026-nfl-season",
-          "title": "Initial Vikings at Patriots Injury Report for Week 14 of 2026",
-          "publisher": "Vikings.com",
+          "url": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
+          "title": "Sources: Vikings LB Andrew Van Ginkel (shoulder) out for season",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIpc5ny1CFGPf5NFsqteQjMHB7uMZZcWOvEyjUadrXRAqrFldRVFr0Q_x8P1k"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCOpVdrancsAYbIbwl3pDW1LUy8m6gxTlI_A51pdJkCN0AO03c2THmpMmWMNs"
         },
         {
-          "url": "https://www.startribune.com/minnesota-vikings-new-england-patriots-injury-report-nfl-week-14-andrew-van-ginkel-blake-cashman/601938855",
-          "title": "Vikings-Patriots injury updates: Who could return for ‘Thursday Night Football’?",
-          "publisher": "Star Tribune",
+          "url": "https://www.nytimes.com/athletic/7847346/2026/12/08/vikings-andrew-van-ginkel-out-for-season/",
+          "title": "Vikings’ Andrew Van Ginkel out for season with shoulder injury: Source",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxzrftyyNWgD9Xl2ue7TGanfVrKp1A8HMQt2TcZA4yACEV62gL7fAC-J3saAI"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_EGjgjHufCM5C4X1nuICZ6IaMxhpac0EPmVANWqkLDJK5ZdDVJ_zkk-ECBZg"
         },
         {
-          "url": "https://www.cbssports.com/fantasy/football/news/vikings-andrew-van-ginkel-dnp-for-monday-estimation/",
-          "title": "Vikings' Andrew Van Ginkel: DNP for Monday estimation",
-          "publisher": "CBS Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-andrew-van-ginkel-to-have-season-ending-shoulder-surgery",
+          "title": "Report: Andrew Van Ginkel to have season-ending shoulder surgery",
+          "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp7Sc5M9OC93Qd4rsxEK2l99CHCg_mOJJZcoqyi3BjGF-HH5wsxMa98TzQEXc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0RCUElwm5oqlUGwdhnN2AOlCI3Psa_03kLTLsfa2PiBdz0lZNfE3vv-Dg_kg"
         }
       ]
     },
@@ -171,7 +327,7 @@
       "published_at": "2026-12-08T15:50:00Z",
       "related_news_urls": [
         "https://www.nytimes.com/2026/12/07/us/cuba-operation-meat-stick-pilot-everglades.html",
-        "https://www.foxnews.com/us/pilot-dropped-pro-democracy-leaflets-cuba-survives-crash-landing-florida-everglades",
+        "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
         "https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKbnLjkdzHjJG5gyrmR9qtsnKzQIAnTc927pJFvyWZOw7DQdONq4fDyWD6J-c",
@@ -185,11 +341,11 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKbnLjkdzHjJG5gyrmR9qtsnKzQIAnTc927pJFvyWZOw7DQdONq4fDyWD6J-c"
         },
         {
-          "url": "https://www.foxnews.com/us/pilot-dropped-pro-democracy-leaflets-cuba-survives-crash-landing-florida-everglades",
-          "title": "Pilot who dropped pro-democracy leaflets on Cuba survives crash landing in Florida Everglades",
-          "publisher": "Fox News",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+          "title": "Pilot who dropped leaflets over Cuba reportedly missing after crash in Florida",
+          "publisher": "The Guardian",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-j4u_yE_DztUEJonKSb5JMDlukDMc3JSN_zQp9xOu8bcTHl4B_bNQGuN0N7M"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGMzaWGJF3MJTab3K1VBf6d9RtVjEIW9X8tVR92EZKC-UDGhsXGZkgAvGxNZ0"
         },
         {
           "url": "https://www.cbsnews.com/miami/news/plane-cuba-havana-leaflets-florida-keys-summerland-key/",
@@ -197,146 +353,6 @@
           "publisher": "CBS News",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhrr77X4IBGHBFe0C8OSfaHCyCv9I1eq3Bk4KD_jUkBDlOPEBCbrF3aPGenh0"
-        }
-      ]
-    },
-    {
-      "query": "arkheron xbox game pass closure",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T15:40:00Z",
-      "related_news_urls": [
-        "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
-        "https://gameinformer.com/2026/12/08/11-days-after-the-early-access-launch-of-its-first-game-arkheron-bonfire-studios-is",
-        "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzOa3V5Dua6eA8aDMnPZ2Z6l7fYVk7-3L-d78AljoPCQBv4BELB4GrN-C57ac",
-      "image_credit": "GamesIndustry.biz",
-      "news": [
-        {
-          "url": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
-          "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
-          "publisher": "GamesIndustry.biz",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzOa3V5Dua6eA8aDMnPZ2Z6l7fYVk7-3L-d78AljoPCQBv4BELB4GrN-C57ac"
-        },
-        {
-          "url": "https://gameinformer.com/2026/12/08/11-days-after-the-early-access-launch-of-its-first-game-arkheron-bonfire-studios-is",
-          "title": "11 Days After The Early Access Launch Of Its First Game, Arkheron, Bonfire Studios Is Shutting Down",
-          "publisher": "Game Informer",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLnSGmLsepfM48NdqKOBKozFgzJ0Y5jDt1vVRuj1vnDrCf6hNd8EqFjuQuxy8"
-        },
-        {
-          "url": "https://kotaku.com/ex-blizzard-veterans-isometric-battle-royale-game-will-shut-down-just-35-days-after-launch-following-80-million-raised-and-six-years-in-development-2001005709",
-          "title": "Ex-Blizzard Veteran's Isometric Battle Royale Game Will Shut Down Just 35 Days After Launch, Following $80 Million Raised And Six Years In Development",
-          "publisher": "Kotaku",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNm01vsJWi4m2DsFze_q4W1jMk2s-Z9qHKHk9O0GBSEbnFaE7LxeuSayca77U"
-        }
-      ]
-    },
-    {
-      "query": "bomber",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T15:30:00Z",
-      "related_news_urls": [
-        "https://migflug.com/afterburner/es/aichi-d3a-val-dive-bomber-pearl-harbor-hms-hermes-type-99/",
-        "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
-        "https://www.autonocion.com/us/lancer-bomber-dyess-four-ship/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjda7NRzThOY7qHe3RoSDHRaT9ozlOeIEIaxtrgwrIysP9H7Whe1HHmOkd6kI",
-      "image_credit": "MiGFlug",
-      "news": [
-        {
-          "url": "https://migflug.com/afterburner/es/aichi-d3a-val-dive-bomber-pearl-harbor-hms-hermes-type-99/",
-          "title": "Aichi D3A Val: Japan’s Fixed-Gear Dive Bomber of Pearl Harbor",
-          "publisher": "MiGFlug",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjda7NRzThOY7qHe3RoSDHRaT9ozlOeIEIaxtrgwrIysP9H7Whe1HHmOkd6kI"
-        },
-        {
-          "url": "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
-          "title": "Total Force Lethality: Dyess Reservists and Active-Duty Airmen Execute First B-1B Combat Four-Ship in over a Decade",
-          "publisher": "DVIDS",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSePuyrZfCqr8LVsDhpRAKhadfKIRDGYlKtMC3AnJoYd5-O1-FRKB1_MaojTlE"
-        },
-        {
-          "url": "https://www.autonocion.com/us/lancer-bomber-dyess-four-ship/",
-          "title": "A fourth 146-foot-long Lancer bomber was fueled and waiting for engine start at Dyess when a three-ship mission grew by one, and the squadron commander says that made it the first ",
-          "publisher": "Autonocion.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQh6PeQxMGHHPZOri_6JdFLkB84arnOikWg41hvEmR56bKn60nZHPCJoDuGFvk"
-        }
-      ]
-    },
-    {
-      "query": "bob huggins",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T15:30:00Z",
-      "related_news_urls": [
-        "https://wvmetronews.com/2026/12/08/wvu-athletics-huggins-family-issue-joint-statement-with-hall-of-fame-coach-to-be-honored-later-this-season/",
-        "https://triblive.com/sports/west-virginia-to-honor-former-basketball-coach-hall-of-famer-bob-huggins-in-february/",
-        "https://www.si.com/college/westvirginia/basketball/west-virginia-set-to-honor-bob-huggins-in-long-awaited-tribute"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNixC4xc9QWqDSTSXRyH8p-kG0b5cF22cWBntrrE3ETvcbMljjUi0vDds7PFA",
-      "image_credit": "WV MetroNews",
-      "news": [
-        {
-          "url": "https://wvmetronews.com/2026/12/08/wvu-athletics-huggins-family-issue-joint-statement-with-hall-of-fame-coach-to-be-honored-later-this-season/",
-          "title": "WVU athletics, Huggins' family issue joint statement with Hall of Fame coach to be honored later this season",
-          "publisher": "WV MetroNews",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNixC4xc9QWqDSTSXRyH8p-kG0b5cF22cWBntrrE3ETvcbMljjUi0vDds7PFA"
-        },
-        {
-          "url": "https://triblive.com/sports/west-virginia-to-honor-former-basketball-coach-hall-of-famer-bob-huggins-in-february/",
-          "title": "West Virginia to honor former basketball coach, Hall of Famer Bob Huggins in February",
-          "publisher": "TribLIVE.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaxAP6YCpBB9cLauQKUpUx36Lu2lXD4bJqWTcaZnf2P2iKZQ364O9OL3Q1U0c"
-        },
-        {
-          "url": "https://www.si.com/college/westvirginia/basketball/west-virginia-set-to-honor-bob-huggins-in-long-awaited-tribute",
-          "title": "West Virginia Set to Honor Bob Huggins in Long-Awaited Tribute",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSFYkLtLezcsUuRODSAzqXRp6ZFpZ53HIjX_hFR3wftZ1GRgEfws9pQS5IHK0"
-        }
-      ]
-    },
-    {
-      "query": "al-gharafa vs al-nassr",
-      "approx_searches": "10000+",
-      "published_at": "2026-12-08T15:20:00Z",
-      "related_news_urls": [
-        "https://athlonsports.com/soccer/how-to-watch-al-gharafa-vs-al-nassr-online-for-free-start-time-live-streaming-tv-channels-in-usa-and-other-countries",
-        "https://www.thechronicle.com.au/sport/al-nassr-boss-postecoglou-on-facing-al-gharafa-in-afc-champions-league/video/cc069408714c56a6bc647a921fde9a99",
-        "https://menafn.com/1112081278/Ronaldo-Arrives-In-Doha-As-Al-Nassr-Gear-Up-For-Al-Gharafa-Clash"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvJNLv1oMFmNZG0gG-iIam3-QebaUnGGdnt11yvkyZtOSp_XOUqifWQaZGxSg",
-      "image_credit": "Athlon Sports",
-      "news": [
-        {
-          "url": "https://athlonsports.com/soccer/how-to-watch-al-gharafa-vs-al-nassr-online-for-free-start-time-live-streaming-tv-channels-in-usa-and-other-countries",
-          "title": "How to Watch Al Gharafa vs. Al Nassr Online for Free? Start Time, Live Streaming & TV Channels in USA and Other Countries",
-          "publisher": "Athlon Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvJNLv1oMFmNZG0gG-iIam3-QebaUnGGdnt11yvkyZtOSp_XOUqifWQaZGxSg"
-        },
-        {
-          "url": "https://www.thechronicle.com.au/sport/al-nassr-boss-postecoglou-on-facing-al-gharafa-in-afc-champions-league/video/cc069408714c56a6bc647a921fde9a99",
-          "title": "Al Nassr boss Postecoglou on facing Al Gharafa in AFC Champions League",
-          "publisher": "Toowoomba Chronicle",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCHdJZUqEcuz_vssUKbpz-V_pgylkrpWh6VZuJxdcbGgtw22d07HP6oCYv4cI"
-        },
-        {
-          "url": "https://menafn.com/1112081278/Ronaldo-Arrives-In-Doha-As-Al-Nassr-Gear-Up-For-Al-Gharafa-Clash",
-          "title": "Ronaldo Arrives In Doha As Al Nassr Gear Up For Al Gharafa Clash",
-          "publisher": "MENAFN.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRse6Om3Bymwt3sW0g-prQWN4vPFZ6GVWA3DqsJOMakdVOy-lFyYEiKf4Gnnq8"
         }
       ]
     }
