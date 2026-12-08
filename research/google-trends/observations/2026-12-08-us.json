@@ -3,63 +3,336 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T18:01:25.696007Z",
+  "checked_at": "2026-12-08T18:31:45.195695Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "congress government shutdown",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T17:40:00Z",
+      "query": "champions league",
+      "approx_searches": "20000+",
+      "published_at": "2026-12-08T18:10:00Z",
       "related_news_urls": [
-        "https://www.reuters.com/legal/government/shutdown-approaches-us-house-senate-split-over-how-keep-federal-agencies-afloat-2026-12-07/",
-        "https://www.politico.com/live-updates/2026/12/08/congress/thune-seeks-time-house-eyes-stopgap-01197757",
-        "https://www.ms.now/news/one-step-forward-two-steps-back-congress-struggles-year-end-funding-deal"
+        "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
+        "https://www.nytimes.com/athletic/live-blogs/barcelona-vs-manchester-city-live-updates-champions-league-score-result/QxGV9svKDJoe/",
+        "https://www.bbc.com/sport/football/live/cm4gn4ex71v4t"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzWDcFJq7P3d7VwG61Togj4uuvg-k9V1vIBo1pGiq7gQIfwDPnu80QAb9RNDY",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJP-KshPF4FsI6oAxGjKDogwjDJjEAK8Kq4KymeTiBNeAMHKoSP4Hp9bDki4I",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
+          "title": "Champions League live updates: Barcelona host Manchester City in huge clash",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJP-KshPF4FsI6oAxGjKDogwjDJjEAK8Kq4KymeTiBNeAMHKoSP4Hp9bDki4I"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/live-blogs/barcelona-vs-manchester-city-live-updates-champions-league-score-result/QxGV9svKDJoe/",
+          "title": "Barcelona vs Manchester City live updates: Champions League match team news, predictions and more - The Athletic",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvhCDzS4_lox2Yg5GgvsGit6mMSK-5qzWViV3K8wunxfd71Sr4gt7jUr5Dzh8"
+        },
+        {
+          "url": "https://www.bbc.com/sport/football/live/cm4gn4ex71v4t",
+          "title": "Barcelona vs Manchester City: UEFA Champions League stats & head-to-head",
+          "publisher": "BBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCJJYotf2eAgskXcusROuKmYCSRrGyRny9wZlnAAySnOAp0NdOoFn-TEtMMzg"
+        }
+      ]
+    },
+    {
+      "query": "amy coney barrett",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T18:10:00Z",
+      "related_news_urls": [
+        "https://thehill.com/opinion/judiciary/supreme-court/6263715-supreme-court-ar15-ban/",
+        "https://slate.com/news-and-politics/2026/12/supreme-court-news-clarence-thomas-ar-15-racist.html",
+        "https://www.seattletimes.com/opinion/editorials/supreme-court-has-chance-to-prevent-gun-deaths-still-protect-rights/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR59wx4RuSQT4M5xlMVXDTrNmIFVUhfNyE_PHeq3BcNB2aaARgh3kACEMvefdA",
+      "image_credit": "The Hill",
+      "news": [
+        {
+          "url": "https://thehill.com/opinion/judiciary/supreme-court/6263715-supreme-court-ar15-ban/",
+          "title": "Barrett’s call to ‘regulate the heck out of’ AR-15s could break a constitutional stalemate",
+          "publisher": "The Hill",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR59wx4RuSQT4M5xlMVXDTrNmIFVUhfNyE_PHeq3BcNB2aaARgh3kACEMvefdA"
+        },
+        {
+          "url": "https://slate.com/news-and-politics/2026/12/supreme-court-news-clarence-thomas-ar-15-racist.html",
+          "title": "Conservatives Really Want the Supreme Court to Say AR-15 Bans Are Racist",
+          "publisher": "Slate",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhZkhl1Qj0E1hcbH4jQhck5eGoGPmQqkAKuKIyvO4CRyhbl9FQ4WCH31hJ2l0"
+        },
+        {
+          "url": "https://www.seattletimes.com/opinion/editorials/supreme-court-has-chance-to-prevent-gun-deaths-still-protect-rights/",
+          "title": "U.S. Supreme Court has chance to prevent gun deaths, still protect rights | Editorial",
+          "publisher": "The Seattle Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHTFYpQW0wGd3_GdcIN7F-ZtPas1pzdjch2H-juMssayXC-395NMpatyZ0obk"
+        }
+      ]
+    },
+    {
+      "query": "al-ahli vs shabab alahli",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T18:10:00Z",
+      "related_news_urls": [
+        "https://www.thestatszone.com/al-ahli-vs-shabab-al-ahli-preview-prediction-2026-27-afc-champions-league-elite-league-stage-247263",
+        "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-ahli-saudi-fc-ksa-v-shabab-al-ahli-uae-1",
+        "https://www.vietnam.vn/en/nhan-dinh-al-ahli-jeddah-vs-shabab-al-ahli-dubai-diem-nong-cuoc-dua-top-dau"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzW7Z1RRYwd1b1qEdw56t4fBVfQp_zdZ0_nsDYMoxm8jc9kqn4N2iJYnyQUA8",
+      "image_credit": "The Stats Zone",
+      "news": [
+        {
+          "url": "https://www.thestatszone.com/al-ahli-vs-shabab-al-ahli-preview-prediction-2026-27-afc-champions-league-elite-league-stage-247263",
+          "title": "Al Ahli vs Shabab Al Ahli Preview & Prediction | 2026-27 AFC Champions League Elite | League Stage",
+          "publisher": "The Stats Zone",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzW7Z1RRYwd1b1qEdw56t4fBVfQp_zdZ0_nsDYMoxm8jc9kqn4N2iJYnyQUA8"
+        },
+        {
+          "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-ahli-saudi-fc-ksa-v-shabab-al-ahli-uae-1",
+          "title": "ACLE - Preview: Al Ahli Saudi FC (KSA) v Shabab Al Ahli (UAE)",
+          "publisher": "The AFC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkN6qyTUdcht0Z8S5HR9mKNboBeZbGH9Hqrkt6Xxiyj3h78rN-ttwYtNMaubs"
+        },
+        {
+          "url": "https://www.vietnam.vn/en/nhan-dinh-al-ahli-jeddah-vs-shabab-al-ahli-dubai-diem-nong-cuoc-dua-top-dau",
+          "title": "Al-Ahli Jeddah vs Shabab Al Ahli Dubai Prediction: A Hot Spot in the Top Race",
+          "publisher": "Vietnam.vn",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2AZgFF7Pgj9fPrpxqDZmeX6VfjF3YcIL_9DZkDDOt_1_-4ibHlfZ7PixcNa8"
+        }
+      ]
+    },
+    {
+      "query": "champions league schedule",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T18:00:00Z",
+      "related_news_urls": [
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-/",
+        "https://sports.yahoo.com/fantasy/articles/rate-ucl-fantasy-team-matchday-130123184.html",
+        "https://www.fantasyfootballscout.co.uk/2026/12/08/ucl-fantasy-matchday-6-best-captains-2/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2wq0vLnWq_NnaGm2gbIj5VFTDSxkJpGysHCKCHsf0yjf7Iq6HSGEcNOJIhw",
+      "image_credit": "UEFA.com",
+      "news": [
+        {
+          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-/",
+          "title": "Champions League starting and predicted line-ups: Matchday 6 team news, injuries, suspensions",
+          "publisher": "UEFA.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2wq0vLnWq_NnaGm2gbIj5VFTDSxkJpGysHCKCHsf0yjf7Iq6HSGEcNOJIhw"
+        },
+        {
+          "url": "https://sports.yahoo.com/fantasy/articles/rate-ucl-fantasy-team-matchday-130123184.html",
+          "title": "Rate My UCL Fantasy Team: Matchday 6",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOCtC3RQYzdA56PELR3b_oy63_Q4Hlq3KD9O6oJjC5OzLxKvPJmAK4fy4WrvA"
+        },
+        {
+          "url": "https://www.fantasyfootballscout.co.uk/2026/12/08/ucl-fantasy-matchday-6-best-captains-2/",
+          "title": "UCL Fantasy: Matchday 6 best captains",
+          "publisher": "Fantasy Football Scout",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRd1o21IzCUfHa-efXUtc1vNtV0Na0CplPquCalv1-Dah7io2s2ACeRsTWfzuQ"
+        }
+      ]
+    },
+    {
+      "query": "morrisville",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T17:50:00Z",
+      "related_news_urls": [
+        "https://abc11.com/post/jazzie-mayo-nc-woman-shot-killed-police-officer-during-stabbing-investigation-morrisville-family-looking-answers/20129299/",
+        "https://www.cbs17.com/news/local-news/police-ems-respond-to-incident-at-morrisville-apartment-complex/",
+        "https://www.wral.com/news/local/morrisville-apartment-complex-scene-chapel-hill-road-december-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkNLxTN0PUVKbpB_Hu_m0laEPjysOdrzxd7v09o06OgPKSa9JIlFFAlVJUatM",
+      "image_credit": "ABC11 News",
+      "news": [
+        {
+          "url": "https://abc11.com/post/jazzie-mayo-nc-woman-shot-killed-police-officer-during-stabbing-investigation-morrisville-family-looking-answers/20129299/",
+          "title": "Jazzy Mayo | NC woman shot, killed by police officer during stabbing investigation in Morrisville, family looking for answers",
+          "publisher": "ABC11 News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkNLxTN0PUVKbpB_Hu_m0laEPjysOdrzxd7v09o06OgPKSa9JIlFFAlVJUatM"
+        },
+        {
+          "url": "https://www.cbs17.com/news/local-news/police-ems-respond-to-incident-at-morrisville-apartment-complex/",
+          "title": "1 dead, officer on admin leave after shooting at Morrisville apartment complex, police say",
+          "publisher": "CBS17.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv8RpD7wVkQuU0UINP18xAz5t4LuUzecFZTm8gKvYCcvZX_cUbbWLFf-P7Vzk"
+        },
+        {
+          "url": "https://www.wral.com/news/local/morrisville-apartment-complex-scene-chapel-hill-road-december-2026/",
+          "title": "Morrisville officer fatally shoots woman armed with knife during stabbing investigation",
+          "publisher": "WRAL",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAc8ONHQzp8xxP4jgAmqfarSLyq57goBC7V22VU0HQjDPnWrtwSxYl7pDyk6U"
+        }
+      ]
+    },
+    {
+      "query": "villarreal",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T17:50:00Z",
+      "related_news_urls": [
+        "https://www.marca.com/futbol/champions-league/villarreal-sabah/2026/12/08/01_0103_20261208_449_13645-directo.html",
+        "https://www.tudn.com/futbol/uefa-champions-league/doblete-ayoze-vuelve-a-marcar-en-minutos-video",
+        "https://www.europapress.es/deportes/partidos-en-directo/noticia-villareal-sabah-directo-hoy-estadisticas-previas-alineaciones-probables-20261208174423.html"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbUB8oVGX6gDPj1s5XPnbQ-CGHcTcQQePSdCiBLqeXc_QFX0lzpS9NkCtmYng",
+      "image_credit": "MARCA",
+      "news": [
+        {
+          "url": "https://www.marca.com/futbol/champions-league/villarreal-sabah/2026/12/08/01_0103_20261208_449_13645-directo.html",
+          "title": "Villarreal - Sabah en directo | Última hora de Champions League en vivo hoy",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbUB8oVGX6gDPj1s5XPnbQ-CGHcTcQQePSdCiBLqeXc_QFX0lzpS9NkCtmYng"
+        },
+        {
+          "url": "https://www.tudn.com/futbol/uefa-champions-league/doblete-ayoze-vuelve-a-marcar-en-minutos-video",
+          "title": "¡DOBLETE! Ayoze vuelve a marcar en minutos",
+          "publisher": "TUDN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0b-LfzKCMILtoTL7AMZPsMzg6rJPdAtuyrPU5xM0deZj3wkRU8XPOD8ATGS4"
+        },
+        {
+          "url": "https://www.europapress.es/deportes/partidos-en-directo/noticia-villareal-sabah-directo-hoy-estadisticas-previas-alineaciones-probables-20261208174423.html",
+          "title": "Villareal - Sabah, en directo hoy: estadísticas previas y alineaciones probables",
+          "publisher": "Europa Press",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKUWSOB2yYWxRfjMkYYfVBfkyzqUTtcf8DcqJ92e7qhd4VZs5yp57O6hUIlqA"
+        }
+      ]
+    },
+    {
+      "query": "real madrid vs madrid cff",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T17:50:00Z",
+      "related_news_urls": [
+        "https://as.com/futbol/femenino/real-madrid-madrid-cff-en-directo-liga-f-moeve-hoy-en-vivo-f202612-d/",
+        "https://www.betfair.es/blog/futbol/futbol-espanol/liga-f/real-madrid-cf---madrid-cff-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-081226-1377.html",
+        "https://lasfutbolistas.com/real-madrid-madrid-cff-horario-donde-ver-previa-liga-f/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlXFQwlhQb5CQ6UAILWMPo-6vmZFMY-m9HDa9XGSr-1yLrICS9-QRGFtlAMM0",
+      "image_credit": "Diario AS",
+      "news": [
+        {
+          "url": "https://as.com/futbol/femenino/real-madrid-madrid-cff-en-directo-liga-f-moeve-hoy-en-vivo-f202612-d/",
+          "title": "Real Madrid - Madrid CFF, en directo: Liga F Moeve, hoy en vivo",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlXFQwlhQb5CQ6UAILWMPo-6vmZFMY-m9HDa9XGSr-1yLrICS9-QRGFtlAMM0"
+        },
+        {
+          "url": "https://www.betfair.es/blog/futbol/futbol-espanol/liga-f/real-madrid-cf---madrid-cff-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-081226-1377.html",
+          "title": "Real Madrid CF - Madrid CFF: alineaciones, horario, dónde ver, pronósticos y estadísticas",
+          "publisher": "Betfair",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwC5UXItzSyc0rDtwiOGDY5Z-q-e3xBd5o4Ul8bW61-gUiB4Sv3SculVPI8mo"
+        },
+        {
+          "url": "https://lasfutbolistas.com/real-madrid-madrid-cff-horario-donde-ver-previa-liga-f/",
+          "title": "Real Madrid vs Madrid CFF: horario, dónde ver y claves del derbi por los puestos europeos",
+          "publisher": "Las Futbolistas",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkOi8sZQ57hGtWNPVMQvMLxy4N1y-jQank8cnAYE6RHbWCh02BD4N9yqNVSZ8"
+        }
+      ]
+    },
+    {
+      "query": "us government plane russia flight",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T17:50:00Z",
+      "related_news_urls": [
+        "https://www.reuters.com/business/aerospace-defense/us-government-plane-lands-moscow-second-time-three-days-data-shows-2026-12-08/",
+        "https://www.newsweek.com/mystery-trump-administration-plane-moscow-12802931",
+        "https://www.themoscowtimes.com/2026/12/08/u-s-government-plane-makes-second-unannounced-trip-to-moscow-a812471"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROOGj4Ow0-A1D_gCQKNpeIeWG3v8hsa1U9rPMnq_6K5dG3jUQzUwaVEYGwdc0",
       "image_credit": "Reuters",
       "news": [
         {
-          "url": "https://www.reuters.com/legal/government/shutdown-approaches-us-house-senate-split-over-how-keep-federal-agencies-afloat-2026-12-07/",
-          "title": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
+          "url": "https://www.reuters.com/business/aerospace-defense/us-government-plane-lands-moscow-second-time-three-days-data-shows-2026-12-08/",
+          "title": "US government plane returns to London after second Russia trip in three days",
           "publisher": "Reuters",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzWDcFJq7P3d7VwG61Togj4uuvg-k9V1vIBo1pGiq7gQIfwDPnu80QAb9RNDY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROOGj4Ow0-A1D_gCQKNpeIeWG3v8hsa1U9rPMnq_6K5dG3jUQzUwaVEYGwdc0"
         },
         {
-          "url": "https://www.politico.com/live-updates/2026/12/08/congress/thune-seeks-time-house-eyes-stopgap-01197757",
-          "title": "Capitol agenda: Thune seeks time as House eyes skinny stopgap",
-          "publisher": "Politico",
+          "url": "https://www.newsweek.com/mystery-trump-administration-plane-moscow-12802931",
+          "title": "Mystery As Trump Admin Plane Lands Twice In Moscow In Three Days",
+          "publisher": "Newsweek",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvPCrP_MtB9xmYxuw88dCD-iVAb97PlcPAWgUqjHT8sCKlnQRnp78-s-DgNuY"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx6r8-dwFB617gEnDQB-CmbfOARYgTPctbmRBq9nuI1Uwlc-8J8d0F-sNRups"
         },
         {
-          "url": "https://www.ms.now/news/one-step-forward-two-steps-back-congress-struggles-year-end-funding-deal",
-          "title": "‘1 step forward and 2 steps back’: Congress struggles with year-end funding deal",
-          "publisher": "MS NOW",
+          "url": "https://www.themoscowtimes.com/2026/12/08/u-s-government-plane-makes-second-unannounced-trip-to-moscow-a812471",
+          "title": "U.S. Government Plane Makes Second Unannounced Trip to Moscow",
+          "publisher": "The Moscow Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScJ5HY0OXfY0Oe_GTiAVLNd_3FYsbAdVNI5nbYi89_2QzpchfKjOiViJvhkzM"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQm33w7Dreo0l-GRzNQlNFO7Nffcjd-qVDV-vUjHTkQHqTgEOPavlg44QfAFH4"
+        }
+      ]
+    },
+    {
+      "query": "real madrid - madrid",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T17:40:00Z",
+      "related_news_urls": [
+        "https://as.com/baloncesto/acb/coruna-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/",
+        "https://www.marca.com/baloncesto/liga-endesa/leyma-coruna-real-madrid/2026/12/08/02_0201_20261208_7553_6210-directo.html",
+        "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/cronicas/cronica-leyma-coruna-real-madrid-08-12-2026"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKnfsdLyUOKgC-UP8NMI6WzgNLwPYRZ9tM6MBaYEe_5rCG1yxxKgU_gunlZ0Y",
+      "image_credit": "Diario AS",
+      "news": [
+        {
+          "url": "https://as.com/baloncesto/acb/coruna-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/",
+          "title": "Coruña - Real Madrid: resumen y resultado, ACB (83-104)",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKnfsdLyUOKgC-UP8NMI6WzgNLwPYRZ9tM6MBaYEe_5rCG1yxxKgU_gunlZ0Y"
+        },
+        {
+          "url": "https://www.marca.com/baloncesto/liga-endesa/leyma-coruna-real-madrid/2026/12/08/02_0201_20261208_7553_6210-directo.html",
+          "title": "Leyma Coruña - Real Madrid en directo | Última hora de Liga Endesa en vivo hoy",
+          "publisher": "MARCA",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZh0lfS7GeNrhT0CuG2wVT3-YxxBPpFZ9iD8JnRUdqIViUpXCAod14Gsaw09k"
+        },
+        {
+          "url": "https://www.realmadrid.com/es-ES/noticias/baloncesto/primer-equipo/cronicas/cronica-leyma-coruna-real-madrid-08-12-2026",
+          "title": "El líder gana en Coruña y suma su 11ª victoria seguida en Liga",
+          "publisher": "Real Madrid",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT17uct_4bbAIGBeal0EvqheLNpOJQ_RZZojBmwMlGfYAWJ5HL_NMBWRGyWK0U"
         }
       ]
     },
     {
       "query": "vevo",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T17:40:00Z",
       "related_news_urls": [
-        "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/",
         "https://www.hollywoodreporter.com/music/music-industry-news/vevo-to-shut-down-operations-1236771988/",
+        "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/",
         "https://www.billboard.com/pro/music-video-company-vevo-shutting-down/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzOy3ny4E7Kbro2_zlbe9R69sUhWmh3JY7eZ5ft-fhuDhZ7LQYLcrL7wh8NA",
-      "image_credit": "Music Business Worldwide",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTocJTnz8741U3Bw8aL-z-gWq-c2FeQiLIMfxP78yYgw4amzUTNbeINemG3G6M",
+      "image_credit": "The Hollywood Reporter",
       "news": [
-        {
-          "url": "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/",
-          "title": "Vevo shock: Video service to shut down in early 2027",
-          "publisher": "Music Business Worldwide",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzOy3ny4E7Kbro2_zlbe9R69sUhWmh3JY7eZ5ft-fhuDhZ7LQYLcrL7wh8NA"
-        },
         {
           "url": "https://www.hollywoodreporter.com/music/music-industry-news/vevo-to-shut-down-operations-1236771988/",
           "title": "Vevo to Shut Down Operations",
@@ -68,291 +341,18 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTocJTnz8741U3Bw8aL-z-gWq-c2FeQiLIMfxP78yYgw4amzUTNbeINemG3G6M"
         },
         {
+          "url": "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/",
+          "title": "Vevo shock: Video service to shut down in early 2027",
+          "publisher": "Music Business Worldwide",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzOy3ny4E7Kbro2_zlbe9R69sUhWmh3JY7eZ5ft-fhuDhZ7LQYLcrL7wh8NA"
+        },
+        {
           "url": "https://www.billboard.com/pro/music-video-company-vevo-shutting-down/",
           "title": "Music Video Company VEVO to Shut Down",
           "publisher": "Billboard",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKx4Qk0JfCAbkxSost_8v9BFGxTxx78jaP39oGAcxFYt3afOCBcLIIgwGFals"
-        }
-      ]
-    },
-    {
-      "query": "real madrid - madrid",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T17:40:00Z",
-      "related_news_urls": [
-        "https://www.marca.com/baloncesto/acb/2026/12/08/real-madrid-todopoderoso.html",
-        "https://www.relevo.com/baloncesto/un-madrid-de-record-y-un-barca-en-caida-libre-la-liga-endesa-de-los-dos-extremos.html",
-        "https://www.madridactual.es/deportes/baloncesto-espana/baloncesto-de-madrid/liga-endesa-el-real-madrid-lidera-invicto-y-visita-al-barca-el-27-de-diciembre-20261208-8132564.html"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMvBXVJMQO1Ai_FJGLahuWmqhcUGc_Izq-dDSKcDgjulWsyZ0ylHD9Hk2Laww",
-      "image_credit": "MARCA",
-      "news": [
-        {
-          "url": "https://www.marca.com/baloncesto/acb/2026/12/08/real-madrid-todopoderoso.html",
-          "title": "Un Real Madrid todopoderoso",
-          "publisher": "MARCA",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMvBXVJMQO1Ai_FJGLahuWmqhcUGc_Izq-dDSKcDgjulWsyZ0ylHD9Hk2Laww"
-        },
-        {
-          "url": "https://www.relevo.com/baloncesto/un-madrid-de-record-y-un-barca-en-caida-libre-la-liga-endesa-de-los-dos-extremos.html",
-          "title": "Liga Endesa: el Madrid, 10-0, y el Barça suma seis derrotas",
-          "publisher": "Relevo Deportes",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTb_SLiLzOOHxUMbDxZl2sy-Kiq74IdbJY2IN1u_eT5HpKCdw0zao_StHZeCI"
-        },
-        {
-          "url": "https://www.madridactual.es/deportes/baloncesto-espana/baloncesto-de-madrid/liga-endesa-el-real-madrid-lidera-invicto-y-visita-al-barca-el-27-de-diciembre-20261208-8132564.html",
-          "title": "Clasificación Liga Endesa: Real Madrid líder y calendario",
-          "publisher": "Madrid Actual",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8WSvE3-Cmvp8rHvUcg697yyV4PqZ2wHpSvFyGcxli4_bGUWH2d5XQU5Fj7v8"
-        }
-      ]
-    },
-    {
-      "query": "megaspeed",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T17:20:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-        "https://www.bbc.com/news/articles/cm3wg2131z7yo",
-        "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyIx5q9GlFGMEYkRTG7HMX-37crap2avIm2M2HfJ0ccMwC0aXKLOdELZZozdE",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-          "title": "U.S. Accuses Megaspeed of Illegally Diverting Technology to China",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyIx5q9GlFGMEYkRTG7HMX-37crap2avIm2M2HfJ0ccMwC0aXKLOdELZZozdE"
-        },
-        {
-          "url": "https://www.bbc.com/news/articles/cm3wg2131z7yo",
-          "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLeCcWzkHmW5VyJnSERsBi6LBULytafSnxwgIxW_Ha6fs-g3OBIfeNq9r8ZZA"
-        },
-        {
-          "url": "https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-          "title": "Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China",
-          "publisher": "Department of Justice (.gov)",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgJ4oNsFaAngSoukLSabFm5gRhIWU_K9R9Os9Dkac2RZt3rlkv06ZeMb2HXZ4"
-        }
-      ]
-    },
-    {
-      "query": "elon musk spacex stock sale",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T17:20:00Z",
-      "related_news_urls": [
-        "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-        "https://www.investors.com/news/elon-musk-comments-spacex-telsa-merger-snuffed-ussf-mission/",
-        "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1AD1AFXJDhzgK68WGuzJDVQD6IzEKbrmeEQPVWhBkqgNNPI8T7bRWtYsRnw8",
-      "image_credit": "CNBC",
-      "news": [
-        {
-          "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
-          "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
-          "publisher": "CNBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1AD1AFXJDhzgK68WGuzJDVQD6IzEKbrmeEQPVWhBkqgNNPI8T7bRWtYsRnw8"
-        },
-        {
-          "url": "https://www.investors.com/news/elon-musk-comments-spacex-telsa-merger-snuffed-ussf-mission/",
-          "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-          "publisher": "Investor's Business Daily",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNW7NmUvEqHIhbRjt0yf-Fq3HhqPzzg3hjqC3gNCdK8-ZP9tGawbi4_OXLDQA"
-        },
-        {
-          "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/",
-          "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
-          "publisher": "Reuters",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXAJbrKnKSxXUjW2s7zGPs5OE40CR_9hazbucb0eaPKu5sNKyC4TiS-wggCkU"
-        }
-      ]
-    },
-    {
-      "query": "mtg star wars",
-      "approx_searches": "5000+",
-      "published_at": "2026-12-08T17:10:00Z",
-      "related_news_urls": [
-        "https://www.starwars.com/news/star-wars-magic-the-gathering",
-        "https://kotaku.com/magic-the-gathering-is-finally-going-to-a-galaxy-far-far-away-2001006213",
-        "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNZATMj952phRehlf7TXqbYsBNzBsz3Vt1XcrSGuY4rzlOveXNfFhnjRGOazc",
-      "image_credit": "StarWars.com",
-      "news": [
-        {
-          "url": "https://www.starwars.com/news/star-wars-magic-the-gathering",
-          "title": "Star Wars and Magic: The Gathering Unite Fandoms with Upcoming Trading Card Game Set Collaboration",
-          "publisher": "StarWars.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNZATMj952phRehlf7TXqbYsBNzBsz3Vt1XcrSGuY4rzlOveXNfFhnjRGOazc"
-        },
-        {
-          "url": "https://kotaku.com/magic-the-gathering-is-finally-going-to-a-galaxy-far-far-away-2001006213",
-          "title": "Magic: The Gathering Is Finally Teaming Up With Star Wars And Going To A Galaxy Far, Far Away",
-          "publisher": "Kotaku",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSODHMDKkHzpMr2CKrulx3j8NADUd-i2HxxuzPNBRhG3DJnVjmajCORpsNvp48"
-        },
-        {
-          "url": "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027",
-          "title": "Magic the Gathering is Going to a Galaxy Far Away as Wizards of the Coast Announces Star Wars Partnership",
-          "publisher": "IGN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj-c8AGpozHW33EXtQmczy1slo3jFxO5rl4eeylJm_sZWbyFwFmS4tRAyfb_g"
-        }
-      ]
-    },
-    {
-      "query": "discord checkpoint 2026",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T17:10:00Z",
-      "related_news_urls": [
-        "https://insider-gaming.com/discord-checkpoint-2026-date/",
-        "https://www.russh.com/when-will-discord-checkpoint-2026-drop/",
-        "https://speaks.co.in/technology/internet/discord-checkpoint-2026-release-date-how-to-find/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzpF8DT-b7gL-bJAuxDOuM_8SRyr2ljqWl7gUMYWBpFoW3o_TcztS-5HugbqU",
-      "image_credit": "Insider Gaming",
-      "news": [
-        {
-          "url": "https://insider-gaming.com/discord-checkpoint-2026-date/",
-          "title": "When is Discord Checkpoint 2026 Coming Out? Discord Wrapped 2026 Expected Release Date",
-          "publisher": "Insider Gaming",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzpF8DT-b7gL-bJAuxDOuM_8SRyr2ljqWl7gUMYWBpFoW3o_TcztS-5HugbqU"
-        },
-        {
-          "url": "https://www.russh.com/when-will-discord-checkpoint-2026-drop/",
-          "title": "When will Discord Checkpoint 2026 drop? Here's what we know",
-          "publisher": "RUSSH",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLoT-NveaM_a9NTqaFOrLXOqLpSIZCCf9ILnF2JnG2t3-e5ouFdxHUzkoS8SE"
-        },
-        {
-          "url": "https://speaks.co.in/technology/internet/discord-checkpoint-2026-release-date-how-to-find/",
-          "title": "Discord Checkpoint 2026: How to Find Your Year-in-Review and Why Your Recap May Be Missing",
-          "publisher": "Speaks Media",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSal8z7gOsae1P_hUbiDfsISm9gbWan5J4tP32H5LtwJrubcY6ydeFJ4rzR6xQ"
-        }
-      ]
-    },
-    {
-      "query": "nano banana 3",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T17:10:00Z",
-      "related_news_urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-        "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-        "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4ngHMFUhlE1lTD9Cbpn6PYye5F0ifexIPXCofjT4LRyDdL-JYJ888nQJYUg",
-      "image_credit": "blog.google",
-      "news": [
-        {
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "title": "Nano Banana 3 brings precise creative control to your images",
-          "publisher": "blog.google",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4ngHMFUhlE1lTD9Cbpn6PYye5F0ifexIPXCofjT4LRyDdL-JYJ888nQJYUg"
-        },
-        {
-          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-          "publisher": "Ars Technica",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZk5vuM1WqwjPlxhJFsQ9YfaalvYOELUgOCS4bWKZotwj9_ydWKkkZODckkBE"
-        },
-        {
-          "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-          "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-          "publisher": "WIRED",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1VQh9ubiwhbrW8IBFYLvhFhEuuwFmZHaTqX_VQbpAhxfBdm7CScqFuOQAbo4"
-        }
-      ]
-    },
-    {
-      "query": "viking - feyenoord",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T17:10:00Z",
-      "related_news_urls": [
-        "https://www.nu.nl/voetbal/6419217/champions-league-zwalkend-feyenoord-met-schaken-17-in-noorwegen.html",
-        "https://nos.nl/artikel/2642772-van-bronckhorst-is-voor-eigen-prijzenkast-gaan-staan-geeft-mij-kracht-door-te-gaan",
-        "https://www.telegraaf.nl/sport/voetbal/live-champions-league-kan-kwakkelend-feyenoord-de-negatieve-reeks-bij-noorse-viking-doorbreken/165702359.html"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHMYnM4S0IgLNzVrk_sxW7sswuwT_Jo26e7Ss_yueRnnj5uZmSvroEylTlogg",
-      "image_credit": "NU",
-      "news": [
-        {
-          "url": "https://www.nu.nl/voetbal/6419217/champions-league-zwalkend-feyenoord-met-schaken-17-in-noorwegen.html",
-          "title": "Champions League | Zwalkend Feyenoord met Schaken (17) in Noorwegen",
-          "publisher": "NU",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHMYnM4S0IgLNzVrk_sxW7sswuwT_Jo26e7Ss_yueRnnj5uZmSvroEylTlogg"
-        },
-        {
-          "url": "https://nos.nl/artikel/2642772-van-bronckhorst-is-voor-eigen-prijzenkast-gaan-staan-geeft-mij-kracht-door-te-gaan",
-          "title": "Van Bronckhorst is voor eigen prijzenkast gaan staan: 'Geeft mij kracht door te gaan'",
-          "publisher": "NOS",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBcw_MBzlGeTZq61Ps6gOmHI3VBV74FquCA9mK5qMs3MuIX9zhOaq-9ZB7hSI"
-        },
-        {
-          "url": "https://www.telegraaf.nl/sport/voetbal/live-champions-league-kan-kwakkelend-feyenoord-de-negatieve-reeks-bij-noorse-viking-doorbreken/165702359.html",
-          "title": "LIVE Champions League | Kan kwakkelend Feyenoord de negatieve reeks bij Noorse Viking doorbreken?",
-          "publisher": "De Telegraaf",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrBQpkv-VL4gWtpUyRfFZhwHTqgX48wJcTOpQKdGFwnT7DwemJBk4X1vUarZ8"
-        }
-      ]
-    },
-    {
-      "query": "wsl",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T17:10:00Z",
-      "related_news_urls": [
-        "https://www.yardbarker.com/surfing/articles/watch_bells_beach_reignites_longboard_tours_proven_thrive_in_high_stakes_i_stone_wood_post_show_day_2/s1_15176_44661583",
-        "https://www.yardbarker.com/surfing/articles/watch_jensen_tilly_claim_the_iconic_bell_in_unbelievable_finals_day_i_stone_wood_post_show_finals_day/s1_15176_44670615",
-        "https://www.yardbarker.com/surfing/articles/watch_macking_bells_beach_provides_all_time_lt_performances_finals_day_set_i_stone_wood_post_show_day_3/s1_15176_44666438"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrMtS0eeTwJYatku560an5wZcDbOsWI8wNFZMrqL-m1IdjrJoERdeZvdT_a5Y",
-      "image_credit": "Yardbarker",
-      "news": [
-        {
-          "url": "https://www.yardbarker.com/surfing/articles/watch_bells_beach_reignites_longboard_tours_proven_thrive_in_high_stakes_i_stone_wood_post_show_day_2/s1_15176_44661583",
-          "title": "Watch: Bells Beach reignites, Longboard Tour’s proven thrive in high stakes I Stone & Wood Post Show Day 2",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrMtS0eeTwJYatku560an5wZcDbOsWI8wNFZMrqL-m1IdjrJoERdeZvdT_a5Y"
-        },
-        {
-          "url": "https://www.yardbarker.com/surfing/articles/watch_jensen_tilly_claim_the_iconic_bell_in_unbelievable_finals_day_i_stone_wood_post_show_finals_day/s1_15176_44670615",
-          "title": "Watch: Jensen, Tilly claim the iconic Bell in unbelievable Finals Day I Stone & Wood Post Show Finals Day",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdY-kORSqMlNHF715TkhQ5juPrD0ifR5dIk_onZvKzmHAlZXTDXVyV1s66wvA"
-        },
-        {
-          "url": "https://www.yardbarker.com/surfing/articles/watch_macking_bells_beach_provides_all_time_lt_performances_finals_day_set_i_stone_wood_post_show_day_3/s1_15176_44666438",
-          "title": "Watch: Macking Bells Beach provides all-time LT performances, Finals Day set I Stone & Wood Post Show Day 3",
-          "publisher": "Yardbarker",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTywP0-bidN9-HsmsRs5wU8ykwvTQVSu8a0VMYsv9tqROKyvhDEBg-tsFjeC3E"
         }
       ]
     }
