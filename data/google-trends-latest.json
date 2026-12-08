@@ -3,9 +3,254 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T05:01:05.678745Z",
+  "checked_at": "2026-12-08T05:31:08.225000Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "jon stewart",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T05:10:00Z",
+      "related_news_urls": [
+        "https://latenighter.com/news/the-daily-show-reveals-season-31-finale-week-plans/",
+        "https://www.broadwayworld.com/bwwtv/article/Jon-Stewart-to-Host-THE-DAILY-SHOW-With-Ava-DuVernay-as-Guest-20261201",
+        "https://latenighter.com/news/daily-show-four-hosts-season-finale-2026/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1oPsLqkOFRpxmZVadi4pBx_jv9WV-lXlUPTEvELfeyUOH3C7Rp7GgiIfs-ys",
+      "image_credit": "LateNighter",
+      "news": [
+        {
+          "url": "https://latenighter.com/news/the-daily-show-reveals-season-31-finale-week-plans/",
+          "title": "The Daily Show Reveals Season 31 Finale Week Plans",
+          "publisher": "LateNighter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1oPsLqkOFRpxmZVadi4pBx_jv9WV-lXlUPTEvELfeyUOH3C7Rp7GgiIfs-ys"
+        },
+        {
+          "url": "https://www.broadwayworld.com/bwwtv/article/Jon-Stewart-to-Host-THE-DAILY-SHOW-With-Ava-DuVernay-as-Guest-20261201",
+          "title": "Jon Stewart to Host THE DAILY SHOW With Ava DuVernay as Guest",
+          "publisher": "BroadwayWorld",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7ZH4VXUwbmYFlqVL34-1uArOL3OfE81LFGycpNopAnL6FrRAdDDTSsnwvX5I"
+        },
+        {
+          "url": "https://latenighter.com/news/daily-show-four-hosts-season-finale-2026/",
+          "title": "'The Daily Show' Sets Four-Host Lineup as Season Winds Down",
+          "publisher": "LateNighter",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkEKIsXYLbGSmIxsAUv6qeL1Dy0LrT6sP1K0L8WimIfXO0_kXIdI5Liedzxwo"
+        }
+      ]
+    },
+    {
+      "query": "turkish airlines",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T05:10:00Z",
+      "related_news_urls": [
+        "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9",
+        "https://www.turkiyetoday.com/region/zagreb-airport-shuts-down-after-bomb-threat-on-turkish-airlines-flight-from-istanbul-3234012",
+        "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiXrkvBAZC1C17GNkkI3oaRhFjhdJ21X_GiH_GLA8t5mRExQA40E1W3_0JSRs",
+      "image_credit": "AP News",
+      "news": [
+        {
+          "url": "https://apnews.com/article/croatia-bomb-threat-plane-turkish-airlines-2ea345c8df212220953973effaf984e9",
+          "title": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiXrkvBAZC1C17GNkkI3oaRhFjhdJ21X_GiH_GLA8t5mRExQA40E1W3_0JSRs"
+        },
+        {
+          "url": "https://www.turkiyetoday.com/region/zagreb-airport-shuts-down-after-bomb-threat-on-turkish-airlines-flight-from-istanbul-3234012",
+          "title": "Zagreb airport shuts down after bomb threat on Turkish Airlines flight from Istanbul",
+          "publisher": "Türkiye Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqkbtC3lEXkXA1Z8hE-qqq4ttDNfiXEHkKeJGsvqMJK7mpzY-B5L_zh7XNzgo"
+        },
+        {
+          "url": "https://www.exyuaviation.com/2026/12/zagreb-airport-closed-amid-bomb-threat.html",
+          "title": "Zagreb Airport reopens after several hours",
+          "publisher": "EX-YU Aviation News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv1YtMsgtkyiIFtzwMlpgqN9ohfkkO1gavBJRZh21ly366ihijT0vy0DABHMc"
+        }
+      ]
+    },
+    {
+      "query": "dylan sprouse",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T05:00:00Z",
+      "related_news_urls": [
+        "https://ew.com/dylan-sprouse-weirdest-fallout-incest-headlines-12324887",
+        "https://people.com/dylan-sprouse-reveals-weirdest-response-he-s-received-since-sharing-that-he-and-brother-cole-are-children-of-incest-12355138",
+        "https://www.comingsoon.net/movies/news/2237451-dylan-sprouse-incest-revelation-bizarre-messages"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa44txPpSQPqQDYjjx1itHIQ9jHAkoDh4V1-_0u7Nh7c1_AEIwOdvBdr4-nb4",
+      "image_credit": "Entertainment Weekly",
+      "news": [
+        {
+          "url": "https://ew.com/dylan-sprouse-weirdest-fallout-incest-headlines-12324887",
+          "title": "Dylan Sprouse breaks down the ‘weirdest fallout’ from incest headlines: ‘I’m not your guy’",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa44txPpSQPqQDYjjx1itHIQ9jHAkoDh4V1-_0u7Nh7c1_AEIwOdvBdr4-nb4"
+        },
+        {
+          "url": "https://people.com/dylan-sprouse-reveals-weirdest-response-he-s-received-since-sharing-that-he-and-brother-cole-are-children-of-incest-12355138",
+          "title": "Dylan Sprouse Shares ‘Weirdest’ Reply After ‘Children of Incest’ Comments",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL8kO0lEbwPYbJi_w-Yvk9UkxKwCAXAZsWMmNZVpOuuLFX77JwzxY_ULlV244"
+        },
+        {
+          "url": "https://www.comingsoon.net/movies/news/2237451-dylan-sprouse-incest-revelation-bizarre-messages",
+          "title": "‘I’m Not Your Guy’: Dylan Sprouse Slams Bizarre Messages After Incest Revelation",
+          "publisher": "ComingSoon.net",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsXpa01R8AnrgaD0-P_ldShruQvhN-SpueSuvyr1X3mHMkSM65WVy0C6a1Qh4"
+        }
+      ]
+    },
+    {
+      "query": "wordle hint dec 7",
+      "approx_searches": "50000+",
+      "published_at": "2026-12-08T05:00:00Z",
+      "related_news_urls": [
+        "https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html",
+        "https://mashable.com/entertainment/wordle-today-answer-december-7-2026",
+        "https://parade.com/living/wordle-today-hint-answer-1997-monday-december-7-2026"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Fk_1DGwQm1AzAFiuA2sGb7riEEe8kKcHupTOsyqQIpk7D55zRGIkmF-toIs",
+      "image_credit": "The New York Times",
+      "news": [
+        {
+          "url": "https://www.nytimes.com/2026/12/06/crosswords/wordle-review-1997.html",
+          "title": "Today’s Wordle Hints for December 7, 2026",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_Fk_1DGwQm1AzAFiuA2sGb7riEEe8kKcHupTOsyqQIpk7D55zRGIkmF-toIs"
+        },
+        {
+          "url": "https://mashable.com/entertainment/wordle-today-answer-december-7-2026",
+          "title": "Wordle today: The answer and hints for December 7, 2026",
+          "publisher": "Mashable",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbWTFs9otYzqS9eHZbldTpbyCOcgKyIP3yZhB7Iqfex58sxKAVg4MeUQhBwOY"
+        },
+        {
+          "url": "https://parade.com/living/wordle-today-hint-answer-1997-monday-december-7-2026",
+          "title": "NYT Wordle Today #1997: Hint and Answer for Monday, December 7",
+          "publisher": "Parade Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0HaggOfhPX6NKCfEpbwX51jdC4-vcqNuVc49Vh6Ob4leQaj09LfS-opKW_BE"
+        }
+      ]
+    },
+    {
+      "query": "anya taylor-joy",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T05:00:00Z",
+      "related_news_urls": [
+        "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
+        "https://www.elle.com/culture/celebrities/a74631996/zendaya-photos-dune-part-three-paris-premiere/",
+        "https://deadline.com/gallery/dune-part-three-paris-premiere-photos-zendaya-timothee-chalamet/"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRD_dzD-0OEG8v2nvclJOH3ywXqpPiAf6xNtkQBxNen3PlHTxibF5kGx3iTZc",
+      "image_credit": "Variety",
+      "news": [
+        {
+          "url": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
+          "title": "Best Celebrity Red Carpet Photos of December 2026",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRD_dzD-0OEG8v2nvclJOH3ywXqpPiAf6xNtkQBxNen3PlHTxibF5kGx3iTZc"
+        },
+        {
+          "url": "https://www.elle.com/culture/celebrities/a74631996/zendaya-photos-dune-part-three-paris-premiere/",
+          "title": "Zendaya Wore 3 Dune Looks in 1 Day, Ending With a Dramatic Schiaparelli Gown at the Paris Premiere",
+          "publisher": "ELLE",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgenZ2tYAXIUqnUFwHu5EivPf6OvSv7ea8Y7ZQTQCteDiZK9dEhCrj1pKG_5c"
+        },
+        {
+          "url": "https://deadline.com/gallery/dune-part-three-paris-premiere-photos-zendaya-timothee-chalamet/",
+          "title": "‘Dune: Part Three’ Paris Premiere Photos: Zendaya, Timothée Chalamet & Anya Taylor-Joy",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVO6Pj6-9AoxZwcFGWVep-us15DJi2ORYom8Co6ZNQKMwvLJ2xCJcPGyDNHxI"
+        }
+      ]
+    },
+    {
+      "query": "frehiwot gesese",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T04:50:00Z",
+      "related_news_urls": [
+        "https://www.olympics.com/en/news/ethiopian-steeplechase-star-frehiwot-gesese-dies-aged-20",
+        "https://www.nytimes.com/athletic/7844751/2026/12/07/frehiwot-gesese-ethiopia-athletics-death-police-investigation/",
+        "https://people.com/track-star-frehiwot-gesese-found-dead-at-20-police-name-her-husband-as-a-suspect-12354206"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6EDu80fjrC_K5EFQfdzWwRS5BdVx6s542h-zJhzfmJIzQjeJheHarGyh80z8",
+      "image_credit": "Olympics",
+      "news": [
+        {
+          "url": "https://www.olympics.com/en/news/ethiopian-steeplechase-star-frehiwot-gesese-dies-aged-20",
+          "title": "Ethiopian steeplechase star Frehiwot Gesese dies aged 20",
+          "publisher": "Olympics",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6EDu80fjrC_K5EFQfdzWwRS5BdVx6s542h-zJhzfmJIzQjeJheHarGyh80z8"
+        },
+        {
+          "url": "https://www.nytimes.com/athletic/7844751/2026/12/07/frehiwot-gesese-ethiopia-athletics-death-police-investigation/",
+          "title": "Ethiopian Athletics’ ‘great hope’ Frehiwot Gesese found dead at 20, police investigating",
+          "publisher": "The New York Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThTxajtLQ-WArcNuMwEK7ZdNK_EEsWwaMX3PS1Gf3UOjYvb_CKfIxCWvS3y-o"
+        },
+        {
+          "url": "https://people.com/track-star-frehiwot-gesese-found-dead-at-20-police-name-her-husband-as-a-suspect-12354206",
+          "title": "Track Star Frehiwot Gesese Found Dead at 20, Police Name Her Husband as a Suspect",
+          "publisher": "People.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT82Ov9rnWpM3KD4Vj3qL3TnxSHn8XcGFwFZr_CFaLAQMpMj2Wq3AI5HbG1CXA"
+        }
+      ]
+    },
+    {
+      "query": "new moon december 2026",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T04:50:00Z",
+      "related_news_urls": [
+        "https://www.theglobeandmail.com/life/horoscopes/article-your-daily-horoscope-december-8-2026/",
+        "https://www.yahoo.com/lifestyle/horoscope/articles/leo-horoscope-december-8-2026-000000949.html",
+        "https://biz.chosun.com/en/en-culture/2026/12/08/SUY34PBWW5EQLLWNCAGMXQXI74/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrEhpuQ8QA_4HxM-JBRoKIIxdz7T0wh0HJ5GfijSYlVe5C3B25eWx2DF_I3Ic",
+      "image_credit": "The Globe and Mail",
+      "news": [
+        {
+          "url": "https://www.theglobeandmail.com/life/horoscopes/article-your-daily-horoscope-december-8-2026/",
+          "title": "Your daily horoscope: December 8, 2026",
+          "publisher": "The Globe and Mail",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrEhpuQ8QA_4HxM-JBRoKIIxdz7T0wh0HJ5GfijSYlVe5C3B25eWx2DF_I3Ic"
+        },
+        {
+          "url": "https://www.yahoo.com/lifestyle/horoscope/articles/leo-horoscope-december-8-2026-000000949.html",
+          "title": "Leo Horoscope for December 8, 2026",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTVlJeV1gT-MWKq6aUA_spqBTw_B5Disidx0z7ksWV-isGcfnMOMK0WnkdgTg"
+        },
+        {
+          "url": "https://biz.chosun.com/en/en-culture/2026/12/08/SUY34PBWW5EQLLWNCAGMXQXI74/",
+          "title": "Today’s Horoscope — December 8, Tuesday",
+          "publisher": "Chosunbiz",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLsCX7s4Tz90gdrx4nnh2cMoUjRjm90yfeY37PU5aIywG9pSCS2DAHJhCjgRA"
+        }
+      ]
+    },
     {
       "query": "blake lively",
       "approx_searches": "200+",
@@ -46,39 +291,39 @@
       "approx_searches": "20000+",
       "published_at": "2026-12-08T04:30:00Z",
       "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
-        "https://www.nfl.com/videos/every-touchdown-of-week-13-2026-nfl-season",
-        "https://sports.yahoo.com/fantasy/article/week-13-fantasy-football-takeaways-carnell-tate-goes-off-shedeur-sanders-weathers-storm-and-kedon-slovis-rises-in-arizona-032453087.html"
+        "https://bleacherreport.com/articles/25542722-nfl-playoff-bracket-scenarios-2026-27-week-14-after-cowboys-loss-vs-seahawks",
+        "https://www.dallasnews.com/sports/cowboys/article/dallas-cowboys-nfl-playoffs-chances-22568766.php",
+        "https://sports.yahoo.com/nfl/articles/nfc-east-playoff-picture-dallas-034821829.html"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmwfQrZjZ_rWhYPr4zAvUkB3SciwrZEfbF07Ysv2e52ESA5cghBUXQRcENpAk",
-      "image_credit": "ESPN",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDRpAFGA-5ta0CbSGSN7vItpWHCR9TQMW44JQe6Ofad7lUbDnkAzzbON8zx5o",
+      "image_credit": "Bleacher Report",
       "news": [
         {
-          "url": "https://www.espn.com/nfl/story/_/id/50704266/week-13-afc-top-seed-race-bills-bengals-jaguars-losses",
-          "title": "Week 13 losses for AFC 1-seed contenders: What now for Bills, Bengals, Jaguars?",
-          "publisher": "ESPN",
+          "url": "https://bleacherreport.com/articles/25542722-nfl-playoff-bracket-scenarios-2026-27-week-14-after-cowboys-loss-vs-seahawks",
+          "title": "NFL Playoff Bracket Scenarios 2026-27 Week 14 After Cowboys' Loss vs. Seahawks",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmwfQrZjZ_rWhYPr4zAvUkB3SciwrZEfbF07Ysv2e52ESA5cghBUXQRcENpAk"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDRpAFGA-5ta0CbSGSN7vItpWHCR9TQMW44JQe6Ofad7lUbDnkAzzbON8zx5o"
         },
         {
-          "url": "https://www.nfl.com/videos/every-touchdown-of-week-13-2026-nfl-season",
-          "title": "Every Touchdown of Week 13 | 2026 NFL Season",
-          "publisher": "NFL.com",
+          "url": "https://www.dallasnews.com/sports/cowboys/article/dallas-cowboys-nfl-playoffs-chances-22568766.php",
+          "title": "Where do Cowboys stand in NFC East race heading into Monday Night Football vs. Seattle?",
+          "publisher": "Dallas News",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZkcOS1jNLKQC6BDGN7GQkbwWDW5Kab3Hz0Zr_vqQIDWB6zV4r4ZJ7o6DOfDA"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0UKiPSX5BLNlJxUjmTF_ZHUyJ2nFm86TUrVRZGyCgYwrDOqrrZtEQtymZFqk"
         },
         {
-          "url": "https://sports.yahoo.com/fantasy/article/week-13-fantasy-football-takeaways-carnell-tate-goes-off-shedeur-sanders-weathers-storm-and-kedon-slovis-rises-in-arizona-032453087.html",
-          "title": "Week 13 Fantasy Football Takeaways: Carnell Tate goes off, Shedeur Sanders weathers storm and Kedon Slovis rises in Arizona",
+          "url": "https://sports.yahoo.com/nfl/articles/nfc-east-playoff-picture-dallas-034821829.html",
+          "title": "NFC East Playoff Picture: How Dallas’ Loss in Week 13 Changes the Standings",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdnUisFpCgz-lH3M5Z93NG61TI7RmtNZ-yhSRhWvMFIHrjCdi0RfN0S9580_0"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDAXeRzgiHnZuBaoZCj0VHCvF3l0tTHkTkbxieKuhsD9Yc5_HrGOOoDWCI2ME"
         }
       ]
     },
     {
       "query": "wow forever hotfixes",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T04:30:00Z",
       "related_news_urls": [
         "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026",
@@ -108,251 +353,6 @@
           "publisher": "PC Gamer",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2l-OLFtcyCZbk3OWC_sG6ROOtcOpavG7sJp--GqrG1Oz5G_fHl5Z9n4RC0TM"
-        }
-      ]
-    },
-    {
-      "query": "larry david",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T04:20:00Z",
-      "related_news_urls": [
-        "https://ew.com/larry-david-daughter-expects-horrid-reaction-from-dad-over-playboy-interview-12352786",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/larry-david-daughter-cazzie-predicts-223355916.html",
-        "https://www.thedailybeast.com/obsessed/larry-davids-daughter-predicts-dads-reaction-to-her-posing-for-playboy"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZtkFjyrUVys2pAejTOHpoi_kJ-eXt4XGJBs7CgyD_LNZ5eI0O6f64LH9hANM",
-      "image_credit": "Entertainment Weekly",
-      "news": [
-        {
-          "url": "https://ew.com/larry-david-daughter-expects-horrid-reaction-from-dad-over-playboy-interview-12352786",
-          "title": "Larry David’s daughter expects dad won’t be thrilled that she posed for Playboy",
-          "publisher": "Entertainment Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZtkFjyrUVys2pAejTOHpoi_kJ-eXt4XGJBs7CgyD_LNZ5eI0O6f64LH9hANM"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/larry-david-daughter-cazzie-predicts-223355916.html",
-          "title": "Larry David’s Daughter Cazzie Predicts Her Dad’s 1 Word Reaction to NSFW Playboy Photo Shoot",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKEGo36G3cihHNc-azPX_UPz1GWP43_guAOm-bNctxYhtj0aUFxYUX48UIjnI"
-        },
-        {
-          "url": "https://www.thedailybeast.com/obsessed/larry-davids-daughter-predicts-dads-reaction-to-her-posing-for-playboy",
-          "title": "Larry David’s Daughter Predicts Dad’s Reaction to Her Posing for Playboy",
-          "publisher": "The Daily Beast",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIG16vcs8Zu5TIQaiEsO-SZTjHPz14JPyNe_rh8eFl7aWNYI5l4Q5DiVmRWM0"
-        }
-      ]
-    },
-    {
-      "query": "dermot mulroney",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T04:20:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/tv/articles/dermot-mulroney-says-hunting-wives-161525555.html",
-        "https://www.newsbreak.com/just-jared-291401107/5054348189860-is-dermot-mulroney-returning-for-the-hunting-wives-season-3-actor-addresses-his-casting-status",
-        "https://www.usmagazine.com/entertainment/news/hunting-wives-dermot-mulroney-addresses-season-3-exit-concerns/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3FGiBNBoT6GMgloE2eEBVI07pSb8vDIUB2OdG-WJ9FpfBPvd3t_Rw_uHyLIs",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/tv/articles/dermot-mulroney-says-hunting-wives-161525555.html",
-          "title": "Dermot Mulroney Says ‘The Hunting Wives’ Viewers Are ‘Missing the Point’ If They Don’t Pick Up on Its Political Message",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3FGiBNBoT6GMgloE2eEBVI07pSb8vDIUB2OdG-WJ9FpfBPvd3t_Rw_uHyLIs"
-        },
-        {
-          "url": "https://www.newsbreak.com/just-jared-291401107/5054348189860-is-dermot-mulroney-returning-for-the-hunting-wives-season-3-actor-addresses-his-casting-status",
-          "title": "Is Dermot Mulroney Returning for ‘The Hunting Wives’ Season 3? Actor Addresses His Casting Status",
-          "publisher": "NewsBreak: Local News & Alerts",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSALIvIHFhykyPrls-FR_5N537Bt_GcTTDwLwfZwb0mBvA-RS5uvHeJuSh719A"
-        },
-        {
-          "url": "https://www.usmagazine.com/entertainment/news/hunting-wives-dermot-mulroney-addresses-season-3-exit-concerns/",
-          "title": "Dermot Mulroney Addresses Concern He Isn’t Returning for ‘Hunting Wives’ Season 3 After Deaths",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRL7Y4ErZfDFlSim9-ZfV-oPK-A_dyVbSVtPmIti4dkCYs0t9i1ov1s8fBrRPI"
-        }
-      ]
-    },
-    {
-      "query": "nissan skyline",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T04:20:00Z",
-      "related_news_urls": [
-        "https://www.caranddriver.com/news/a74629663/nissan-skyline-sedan-prototype-teased/",
-        "https://www.motortrend.com/news/nissan-skyline-prototype-at-nismo-fest-infiniti-q50",
-        "https://www.motor1.com/news/818013/nissan-skyline-rocket-league-confirmed/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5drk-NCkeUBwpjUFTcXj4o-sALt2cDuAQJfAIqwRJlH0rPb869rmeWj3GR_E",
-      "image_credit": "Car and Driver",
-      "news": [
-        {
-          "url": "https://www.caranddriver.com/news/a74629663/nissan-skyline-sedan-prototype-teased/",
-          "title": "Camo’d Next-Gen Nissan Skyline Prototype Teased at NISMO Fest Ahead of December 14 Reveal",
-          "publisher": "Car and Driver",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5drk-NCkeUBwpjUFTcXj4o-sALt2cDuAQJfAIqwRJlH0rPb869rmeWj3GR_E"
-        },
-        {
-          "url": "https://www.motortrend.com/news/nissan-skyline-prototype-at-nismo-fest-infiniti-q50",
-          "title": "New Nissan Skyline Teased at NISMO Festival, Previewing Infiniti’s Q50 Revival",
-          "publisher": "MotorTrend",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK2wTRUffbjtAaH_7kjQB25meH-Vw3FIs2ivnm-inPBZW7IXMYndlsvAQgRF4"
-        },
-        {
-          "url": "https://www.motor1.com/news/818013/nissan-skyline-rocket-league-confirmed/",
-          "title": "New Nissan Skyline Coming To Rocket League, Of All Places",
-          "publisher": "Motor1.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTc5MsrOv73d-SzIXmefoMcl2VDy-QDs4kcPQARric2JJxRhSCjIt1G9IxLG8"
-        }
-      ]
-    },
-    {
-      "query": "nfr round 5 results",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T04:10:00Z",
-      "related_news_urls": [
-        "https://teamropingjournal.com/nfr-team-roping/",
-        "https://peradaban.id/en/2026-nfr-round-four-roping-draws",
-        "https://teamropingjournal.com/news/the-big-set-round-1-nfr-roping-steer-report/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSld5yrRjePmKyrY_hbI7Cy88v3X0t-abin8PhzGH7HzaE7SOx_-xWoswGCluo",
-      "image_credit": "The Team Roping Journal",
-      "news": [
-        {
-          "url": "https://teamropingjournal.com/nfr-team-roping/",
-          "title": "2026 NFR Team Roping Results, Steer Reports, Standings",
-          "publisher": "The Team Roping Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSld5yrRjePmKyrY_hbI7Cy88v3X0t-abin8PhzGH7HzaE7SOx_-xWoswGCluo"
-        },
-        {
-          "url": "https://peradaban.id/en/2026-nfr-round-four-roping-draws",
-          "title": "2026 NFR Round 4 Sets Calf and Team Roping Draws",
-          "publisher": "Peradaban.id",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_nffETxPIvfoRhNtTqV6e1xpSZM5bj_RVDqi95wM7_3rCKJaaabTW0nEHFlM"
-        },
-        {
-          "url": "https://teamropingjournal.com/news/the-big-set-round-1-nfr-roping-steer-report/",
-          "title": "The Big Set: Round 1 NFR Roping Steer Report",
-          "publisher": "The Team Roping Journal",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIeq8U9kxq5rWCnQJvfFtEIOdfoVVGhxXSHhGpQpsWGvtM9UFDK72s4tpTEKQ"
-        }
-      ]
-    },
-    {
-      "query": "health care fraud",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T04:10:00Z",
-      "related_news_urls": [
-        "https://ktla.com/news/nationworld/31-foreign-nationals-charged-in-730-million-healthcare-scam-feds-say/",
-        "https://apnews.com/article/vance-fraud-aca-obamacare-venezuela-horses-de18c736000bb3b1baf8ed9c96ee4ba0",
-        "https://www.kmbc.com/article/kansas-city-730-million-health-insurance-fraud-indictment/74634103"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViC3Qb1ESwkYsgksxnTYudfIVrt-wh86gKGVz22f6BD3_v-qVEmlbJwoVbeU",
-      "image_credit": "KTLA",
-      "news": [
-        {
-          "url": "https://ktla.com/news/nationworld/31-foreign-nationals-charged-in-730-million-healthcare-scam-feds-say/",
-          "title": "31 foreign nationals charged in $730 million healthcare scam, feds say",
-          "publisher": "KTLA",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRViC3Qb1ESwkYsgksxnTYudfIVrt-wh86gKGVz22f6BD3_v-qVEmlbJwoVbeU"
-        },
-        {
-          "url": "https://apnews.com/article/vance-fraud-aca-obamacare-venezuela-horses-de18c736000bb3b1baf8ed9c96ee4ba0",
-          "title": "Obamacare fraud scheme helped some foreign nationals buy Ferraris and racehorses, Vance says",
-          "publisher": "AP News",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJOtE9MJ_H0ZxwShYlM4lsSBH2lQL8iwhmcmaEppWQuOI-U62OQwyWAZAcoy0"
-        },
-        {
-          "url": "https://www.kmbc.com/article/kansas-city-730-million-health-insurance-fraud-indictment/74634103",
-          "title": "31 foreign nationals indicted in Kansas City in alleged $730 million fraud scheme involving Missouri insurance licenses",
-          "publisher": "KMBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaFU8MKuUUTQy1tAro5YRT3f0uo1rU3FT4fch_EnjgBcaYYl0IbheZ9XBejkk"
-        }
-      ]
-    },
-    {
-      "query": "nfl week 14",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T04:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks",
-        "https://www.nfl.com/news/nfl-power-rankings-week-13-2026-nfl-season",
-        "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-13-2026"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJAvf8mv3RtLgnQfHs1y4rvKc-wqj1S_d8d6spaLN5U2vvbQ8aVjZA5jCjiQI",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks",
-          "title": "NFL Power Rankings: Stacking all 32 teams for Week 13, plus early draft nuggets",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJAvf8mv3RtLgnQfHs1y4rvKc-wqj1S_d8d6spaLN5U2vvbQ8aVjZA5jCjiQI"
-        },
-        {
-          "url": "https://www.nfl.com/news/nfl-power-rankings-week-13-2026-nfl-season",
-          "title": "NFL Power Rankings, Week 13: Steelers rise after dumping Aaron Rodgers; Broncos, Cowboys plummet",
-          "publisher": "NFL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW45Q8ziftKkUVHxBg-PWADQvHxpVWQuJfXGNGC0X62Rk2Cybozk-bj-8UlFU"
-        },
-        {
-          "url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-13-2026",
-          "title": "Monday Morning NFL Top 10 Rankings: Bears Break Into Top 2; AFC North Pair Moves In",
-          "publisher": "FOX Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu2dsUNVxStsJj-BwsRCq_qHT7D6mozOfmUuvMoYWZkfzGllOt-uHDKYzKeh4"
-        }
-      ]
-    },
-    {
-      "query": "oklahoma basketball",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T04:10:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/video/clip/_/id/50719499/game-highlights",
-        "https://247sports.com/college/oklahoma/article/oklahoma-basketball-alabama-state-win-takeaways-kai-rogers-294093531/",
-        "https://www.sportsgambler.com/betting-tips/basketball/alabama-state-hornets-vs-oklahoma-sooners-prediction-odds-2026-12-07/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVW83Luo_4y19Eaf1lU-qTRGP84zfUIm5Tfn52pdWwev0tClQtzHXnCBpkI4",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50719499/game-highlights",
-          "title": "Alabama State Hornets vs. Oklahoma Sooners: Game Highlights",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVW83Luo_4y19Eaf1lU-qTRGP84zfUIm5Tfn52pdWwev0tClQtzHXnCBpkI4"
-        },
-        {
-          "url": "https://247sports.com/college/oklahoma/article/oklahoma-basketball-alabama-state-win-takeaways-kai-rogers-294093531/",
-          "title": "Oklahoma takeaways as Kai Rogers’ career night helps Sooners roll past Alabama State",
-          "publisher": "247Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXPjcIo1NvWDHe6mqO45zZQLl4ezBPC1eY0pE4VlfRvr_nqVo3_SpB0DWj2xI"
-        },
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/alabama-state-hornets-vs-oklahoma-sooners-prediction-odds-2026-12-07/",
-          "title": "Alabama State vs Oklahoma Prediction, Picks & Odds | 07 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
         }
       ]
     }
