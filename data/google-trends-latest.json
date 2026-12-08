@@ -3,41 +3,41 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T10:01:25.427229Z",
+  "checked_at": "2026-12-08T10:31:11.020633Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "crwv",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T09:30:00Z",
+      "query": "terremoto",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T10:00:00Z",
       "related_news_urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
-        "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41",
-        "https://finance.yahoo.com/markets/stocks/articles/coreweave-cfo-nitin-agrawal-says-155823162.html"
+        "https://www.nytimes.com/interactive/2026/12/07/espanol/terremoto-los-angeles.html",
+        "https://www.latimes.com/espanol/california/story/2026-12-07/magnitude-3-7-jars-south-bay-as-aftershocks-continue-to-pile-up",
+        "https://www.telemundo52.com/noticias/local/temblor-de-magnitud-preliminar-de-3-7-sacude-nuevamente-a-manhattan-beach/2924634/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo",
-      "image_credit": "Bloomberg.com",
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ4rD-4F6emX_7xnJUrN6oxGjLucArYjzs8h2g21nRiyTo-FPHhcH-lVJ94BE",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
-          "title": "Jane Street Invests an Additional $3 Billion in CoreWeave",
-          "publisher": "Bloomberg.com",
+          "url": "https://www.nytimes.com/interactive/2026/12/07/espanol/terremoto-los-angeles.html",
+          "title": "Mapa: un terremoto de magnitud 3,7 sacude Los Ángeles",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ4rD-4F6emX_7xnJUrN6oxGjLucArYjzs8h2g21nRiyTo-FPHhcH-lVJ94BE"
         },
         {
-          "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41",
-          "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
-          "publisher": "WSJ",
+          "url": "https://www.latimes.com/espanol/california/story/2026-12-07/magnitude-3-7-jars-south-bay-as-aftershocks-continue-to-pile-up",
+          "title": "Temblores de magnitud 3.7 y 3.1 sacuden South Bay mientras siguen acumulándose las réplicas",
+          "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2hZEFXZlTYQeCTrzhDNDzCAW7xg40ilVAnFJETjGs3ULOGMT3ufN7TjbojAQ"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSctdorOoc5BGiGjk52roPJY2VDu1Sc8EXSLYmiDt50Jw7J-AL_K4d61XXl-SM"
         },
         {
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-cfo-nitin-agrawal-says-155823162.html",
-          "title": "CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
-          "publisher": "Yahoo Finance",
+          "url": "https://www.telemundo52.com/noticias/local/temblor-de-magnitud-preliminar-de-3-7-sacude-nuevamente-a-manhattan-beach/2924634/",
+          "title": "Temblor de magnitud preliminar de 3.7 sacude nuevamente a Manhattan Beach",
+          "publisher": "Telemundo 52",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeGb7xSi3hABlxI703e7PGJqH1aYkSzyhuG0TI6QCBoalTiGez5-N9Axg88mc"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROvO8FEn2ShGVmqqjf9oSRKSdCqXsyxed2UTsUy6sQ-c-WkJoZ4nyVZrZOzIs"
         }
       ]
     },
@@ -77,13 +77,153 @@
       ]
     },
     {
+      "query": "wwe raw results",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T09:20:00Z",
+      "related_news_urls": [
+        "https://www.wwe.com/shows/raw/2026-12-07",
+        "https://bleacherreport.com/articles/25542678-wwe-raw-winners-live-grades-reaction-and-highlights-wrestlepalooza-2026",
+        "https://www.fightful.com/wrestling/wwe-raw-results-12-7-2026-sol-ruca-vs-lyra-valkyria-bayley-stephanie-vaquer-vs-judgment-day-more/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5X8WkbiXPckWvlmT8Bazqfz6N2vS8LsKubQetAEiLaG32pCXbzfO8LqIGV-4",
+      "image_credit": "WWE",
+      "news": [
+        {
+          "url": "https://www.wwe.com/shows/raw/2026-12-07",
+          "title": "Raw results, Dec. 7, 2026: The 946 defeat Team Mexico and Je'Von Evans in takeover of Raw",
+          "publisher": "WWE",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5X8WkbiXPckWvlmT8Bazqfz6N2vS8LsKubQetAEiLaG32pCXbzfO8LqIGV-4"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25542678-wwe-raw-winners-live-grades-reaction-and-highlights-wrestlepalooza-2026",
+          "title": "WWE Raw Winners, Live Grades, Reaction and Highlights Before Wrestlepalooza 2026",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwcYpVXB4OlyWyqkI6VZ4Lze9aoccHTKAAXTGd7N7_vcWHl5zshoWBSieQ8SQ"
+        },
+        {
+          "url": "https://www.fightful.com/wrestling/wwe-raw-results-12-7-2026-sol-ruca-vs-lyra-valkyria-bayley-stephanie-vaquer-vs-judgment-day-more/",
+          "title": "WWE Raw Results (12/7/2026): Sol Ruca vs. Lyra Valkyria, Bayley & Stephanie Vaquer vs. Judgment Day, More",
+          "publisher": "Fightful",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4c8iqmS61PxeqbKsXdeNksfef8YzHKDg1USxashvJwW8Sz5XJ1Wn9p3xXo7Q"
+        }
+      ]
+    },
+    {
+      "query": "weather philadelphia",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T09:20:00Z",
+      "related_news_urls": [
+        "https://www.fox29.com/news/strong-winds-colder-air-move-after-monday-morning-rain",
+        "https://www.cbsnews.com/philadelphia/news/weather-in-philadelphia-rain-dec-6-2026/",
+        "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5q-uS3whtnQHQIaXP0AKYjeSjEcv1M4aN-2kK2YnW-FfZAT07riZIo1e1UbM",
+      "image_credit": "FOX 29 Philadelphia",
+      "news": [
+        {
+          "url": "https://www.fox29.com/news/strong-winds-colder-air-move-after-monday-morning-rain",
+          "title": "Strong winds, colder air to move in after Monday morning rain",
+          "publisher": "FOX 29 Philadelphia",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5q-uS3whtnQHQIaXP0AKYjeSjEcv1M4aN-2kK2YnW-FfZAT07riZIo1e1UbM"
+        },
+        {
+          "url": "https://www.cbsnews.com/philadelphia/news/weather-in-philadelphia-rain-dec-6-2026/",
+          "title": "Heavy rain in Philadelphia region Sunday night into Monday, wind advisory issued. Here's the weather forecast.",
+          "publisher": "CBS News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDRwHDkMZBaXk3zVjgaAjQjaNuC69UCPS48ZaR5wrldjE1F6Amx39KBltN05A"
+        },
+        {
+          "url": "https://www.inquirer.com/weather/el-nino-philadelphia-weather-forecast-record-warmth-20261204.html",
+          "title": "Philly may see record-high temperatures in the coming days",
+          "publisher": "Inquirer.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN44_M1zfhpCGaxhBNNifl-LY1wDqcz18f3Pc4fG_p1h3239j0uHanKBrhjPI"
+        }
+      ]
+    },
+    {
+      "query": "coreweave stock",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T09:20:00Z",
+      "related_news_urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+        "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41",
+        "https://finance.yahoo.com/markets/stocks/articles/coreweave-cfo-nitin-agrawal-says-155823162.html"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo",
+      "image_credit": "Bloomberg.com",
+      "news": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+          "title": "Jane Street Invests an Additional $3 Billion in CoreWeave",
+          "publisher": "Bloomberg.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOxpeA8O0iI_YYpgzvBxYaI3ices9uDH_0DXlWQsUNP1WA82u52R5ZuQmwJdo"
+        },
+        {
+          "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41",
+          "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
+          "publisher": "WSJ",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2hZEFXZlTYQeCTrzhDNDzCAW7xg40ilVAnFJETjGs3ULOGMT3ufN7TjbojAQ"
+        },
+        {
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-cfo-nitin-agrawal-says-155823162.html",
+          "title": "CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeGb7xSi3hABlxI703e7PGJqH1aYkSzyhuG0TI6QCBoalTiGez5-N9Axg88mc"
+        }
+      ]
+    },
+    {
+      "query": "sc lottery",
+      "approx_searches": "100+",
+      "published_at": "2026-12-08T09:10:00Z",
+      "related_news_urls": [
+        "https://suaragarut.id/en/south-carolina-prize-claim-rules",
+        "https://demokratis.co.id/en/south-carolina-lottery-december-results",
+        "https://bsinews.id/en/south-carolina-lottery-december-four-results"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQal1t53W6pV5nxM7-i586Kv1yod9n99jwHtJMOCnISlXrEpGkeKjYVey7Znh4",
+      "image_credit": "SuaraGarut.ID",
+      "news": [
+        {
+          "url": "https://suaragarut.id/en/south-carolina-prize-claim-rules",
+          "title": "South Carolina Details Prize Claims After December 6 Draws",
+          "publisher": "SuaraGarut.ID",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQal1t53W6pV5nxM7-i586Kv1yod9n99jwHtJMOCnISlXrEpGkeKjYVey7Znh4"
+        },
+        {
+          "url": "https://demokratis.co.id/en/south-carolina-lottery-december-results",
+          "title": "South Carolina Lottery Releases December 6 Draw Results",
+          "publisher": "Demokratis.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmCR7QhM1zkM9GOLGUeibJ0wg2gj1i6erRWUVSVyDOS_KDfe10KR2yfODiysc"
+        },
+        {
+          "url": "https://bsinews.id/en/south-carolina-lottery-december-four-results",
+          "title": "South Carolina Lottery Reports December 4 Winning Numbers",
+          "publisher": "bsinews.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBdw-fUmVCADqxhbIteoY4tDeA0qfYqr4QTcJZwzIOjukNlpn-SkQkbwru18w"
+        }
+      ]
+    },
+    {
       "query": "iren stock",
       "approx_searches": "100+",
       "published_at": "2026-12-08T09:10:00Z",
       "related_news_urls": [
         "https://www.tipranks.com/news/iren-stock-sinks-but-still-offers-281-upside-heres-why",
         "https://www.benzinga.com/markets/tech/26/12/63919352/why-is-iren-stock-sinking-monday",
-        "https://seekingalpha.com/article/4975267-iren-is-signaling-the-top-of-the-ai-spend-cycle"
+        "https://247wallst.com/investing/2026/12/04/iren-just-plunged-10-as-openais-revenue-report-hits-ai-cloud-stocks-heres-what-it-means-for-a-66-year-old-with-100000-in-iren/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ77AiQzCqScuWCBUzw9_mG-RuMT2XZM-TmODLpJth7ewWfOiginP2nl71hOrM",
       "image_credit": "TipRanks",
@@ -103,46 +243,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQo0ZOdbOs2eJbcpPZp_OZP1e869VNcYK5zRnLphAgaPLHZ1LhOFDO3zNVEsec"
         },
         {
-          "url": "https://seekingalpha.com/article/4975267-iren-is-signaling-the-top-of-the-ai-spend-cycle",
-          "title": "IREN Is Signaling The Top Of The AI Spend Cycle (NASDAQ:IREN)",
-          "publisher": "Seeking Alpha",
+          "url": "https://247wallst.com/investing/2026/12/04/iren-just-plunged-10-as-openais-revenue-report-hits-ai-cloud-stocks-heres-what-it-means-for-a-66-year-old-with-100000-in-iren/",
+          "title": "IREN Just Plunged 10% as OpenAI's Revenue Report Hits AI Cloud Stocks. Here's What It Means for a 66-Year-Old With $100,000 in IREN",
+          "publisher": "24/7 Wall St.",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8nSw9PcqK0LXYSuj2R6atTAZlw-sBznO8ozVlDKg6N9UNZrlx1J8p2Nlvs68"
-        }
-      ]
-    },
-    {
-      "query": "sc lottery",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T09:10:00Z",
-      "related_news_urls": [
-        "https://www.wric.com/news/virginia-news/vcpg-warns-of-risks-in-gifting-lottery-tickets-to-children/",
-        "https://www.channel3000.com/video/wisconsin-lottery-lottery-tickets-not-appropriate-gifts-for-kids/video_539f414a-a861-5a31-b8ac-5cd6c9b86799.html",
-        "https://www.njlottery.com/en-us/newsandevents/newsinput/2026/press-releases/NJL_Gift_Responsibly_120126.html.html"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLLi-n3ZMLZFb3ltFbpqUDwx9soSLkfwXVgS80GmkMuXLCgpUT8ztMjTc8kss",
-      "image_credit": "WRIC ABC 8News",
-      "news": [
-        {
-          "url": "https://www.wric.com/news/virginia-news/vcpg-warns-of-risks-in-gifting-lottery-tickets-to-children/",
-          "title": "VCPG warns of risks in gifting lottery tickets to children",
-          "publisher": "WRIC ABC 8News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLLi-n3ZMLZFb3ltFbpqUDwx9soSLkfwXVgS80GmkMuXLCgpUT8ztMjTc8kss"
-        },
-        {
-          "url": "https://www.channel3000.com/video/wisconsin-lottery-lottery-tickets-not-appropriate-gifts-for-kids/video_539f414a-a861-5a31-b8ac-5cd6c9b86799.html",
-          "title": "Wisconsin Lottery: Lottery tickets not appropriate gifts for kids",
-          "publisher": "Channel 3000",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOHZ8uu9zdYCGwSHWwaXWwoiOO3tAslYtr_OGTS4oO4PMP9pqvVY32NVJJ4D4"
-        },
-        {
-          "url": "https://www.njlottery.com/en-us/newsandevents/newsinput/2026/press-releases/NJL_Gift_Responsibly_120126.html.html",
-          "title": "No, No, No Gifting Lottery Tickets to Minors This Season Children Should Not Play Scratch-Offs",
-          "publisher": "NJ Lottery",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOrf9oie3bIDoUkQez_CqgLh3LKuwTz2IWCdpOW-Z2RbclqZ3w8ZvAKFyZ1uA"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGDoyE0rQ9qBLvJH9yCzo4L_xprwY9_US-Tcoy2ilET45FDbGT4xdCZeIGXx8"
         }
       ]
     },
@@ -153,7 +258,7 @@
       "related_news_urls": [
         "https://finance.yahoo.com/markets/stocks/articles/schd-yields-2-95-payout-202002816.html",
         "https://www.fool.com/investing/2026/12/07/the-1-dividend-etf-i-m-buying-in-2027-and-holding-for-decades/",
-        "https://seekingalpha.com/article/4974177-dhs-vs-schd-both-beat-the-s-and-p-500-but-only-one-could-do-it-again-in-2027"
+        "https://247wallst.com/investing/etf/2026/12/07/the-dividend-aristocrats-demand-25-straight-years-of-raises-schd-charges-0-06-and-returned-66-74-over-five-years-to-the-aristocrats-45-1/"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg2E3sfDmoa8oOj9nnEc53VFDLEsir5wYbe4q51pzO49kPQKzEqT_dj7oAZzM",
       "image_credit": "Yahoo Finance",
@@ -173,26 +278,33 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGwHnTVXcqm3CLm4OJ7i1CzcTmx4Fo5Q8lh64MUTGHIhvJFS_QeEfbO9njRgI"
         },
         {
-          "url": "https://seekingalpha.com/article/4974177-dhs-vs-schd-both-beat-the-s-and-p-500-but-only-one-could-do-it-again-in-2027",
-          "title": "DHS Vs. SCHD: Both Beat The S&P 500, But Only One Could Do It Again In 2027 (NYSEARCA:DHS)",
-          "publisher": "Seeking Alpha",
+          "url": "https://247wallst.com/investing/etf/2026/12/07/the-dividend-aristocrats-demand-25-straight-years-of-raises-schd-charges-0-06-and-returned-66-74-over-five-years-to-the-aristocrats-45-1/",
+          "title": "The Dividend Aristocrats Demand 25 Straight Years of Raises. SCHD Charges 0.06% and Returned 66.74% Over Five Years to the Aristocrats' 45.1%",
+          "publisher": "24/7 Wall St.",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSRgijvY_AZqWgHn-xUCQ98tHxGZD3CD_nf_doD8-nPj3CFJRIsRAkFzsymec"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiiXkupPBgpw2g9z0EXI3prcHDag8Ousc04O05j0hFEA9EFs5ZHkkFgEB60Sw"
         }
       ]
     },
     {
       "query": "caitlin clark indiana fever contract",
-      "approx_searches": "100+",
+      "approx_searches": "200+",
       "published_at": "2026-12-08T09:00:00Z",
       "related_news_urls": [
+        "https://timesofindia.indiatimes.com/sports/international-sports/a-5-million-offer-a-historic-opportunity-and-a-surprising-rejection-caitlin-clarks-road-to-the-wnba-could-have-looked-very-different/articleshow/136526444.cms",
         "https://www.aol.com/articles/better-way-build-around-caitlin-185020000.html",
-        "https://www.newsbreak.com/global-videos-318401734/5045076668329-yes-i-m-moving-to-europe-caitlin-clark-confirms-she-is-out-of-the-wnba-today-to-europe",
-        "https://www.chicitysports.com/caitlin-clark-fever-offseason-update/"
+        "https://www.si.com/wnba/fever/caitlin-clark-s-next-contract-must-factor-indiana-fever-s-roster-plans"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFWYE4_qbqvA0In5YGYFDQ0BGVH8E6lQonDxfykAQ-f3KG5wKtKQsFGJua_ug",
-      "image_credit": "AOL.com",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRITk4nUzfgGQjNKjiDkGYJOVUPhjnjKjpAOaVMZZnYV1-x11Ail3dc80Tphzk",
+      "image_credit": "The Times of India",
       "news": [
+        {
+          "url": "https://timesofindia.indiatimes.com/sports/international-sports/a-5-million-offer-a-historic-opportunity-and-a-surprising-rejection-caitlin-clarks-road-to-the-wnba-could-have-looked-very-different/articleshow/136526444.cms",
+          "title": "A $5 million offer, a historic opportunity and a surprising rejection: Caitlin Clark's road to the WNBA c",
+          "publisher": "The Times of India",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRITk4nUzfgGQjNKjiDkGYJOVUPhjnjKjpAOaVMZZnYV1-x11Ail3dc80Tphzk"
+        },
         {
           "url": "https://www.aol.com/articles/better-way-build-around-caitlin-185020000.html",
           "title": "‘A Better Way to Build Around Caitlin (Clark)’ — WNBA Commentator Lays Out Blueprint for Fever To Strengthen Roster Around Star Guard",
@@ -201,18 +313,11 @@
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFWYE4_qbqvA0In5YGYFDQ0BGVH8E6lQonDxfykAQ-f3KG5wKtKQsFGJua_ug"
         },
         {
-          "url": "https://www.newsbreak.com/global-videos-318401734/5045076668329-yes-i-m-moving-to-europe-caitlin-clark-confirms-she-is-out-of-the-wnba-today-to-europe",
-          "title": "YES,I'M MOVING TO EUROPE! Caitlin Clark Confirms She Is OUT Of The WNBA Today TO Europe!",
-          "publisher": "NewsBreak: Local News & Alerts",
+          "url": "https://www.si.com/wnba/fever/caitlin-clark-s-next-contract-must-factor-indiana-fever-s-roster-plans",
+          "title": "Caitlin Clark's Next Contract Must Factor Into Indiana Fever's Roster Plans",
+          "publisher": "Sports Illustrated",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2AnDMBDg0htRmf3YK6YJHglac_Bl__vU6Fb64fHbMjffcg0AXSJWf4R8o1fA"
-        },
-        {
-          "url": "https://www.chicitysports.com/caitlin-clark-fever-offseason-update/",
-          "title": "Caitlin Clark shares Fever offseason update",
-          "publisher": "ChiCitySports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbgrezL3xxBPvxWx0gF4rIw52HTM7LEYnx5mlneXZKGZDrSirahS-O-L8J394"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqM9Mas4Rb69GKb_4AB3GE_vi9Vv8BxjpxG-JjTFl6fY6lW0l_A5-A8_xzSL0"
         }
       ]
     },
@@ -222,8 +327,8 @@
       "published_at": "2026-12-08T09:00:00Z",
       "related_news_urls": [
         "https://www.berkshireeagle.com/breaking/structure-fire-leaves-home-on-james-taylors-berkshire-property-a-total-loss/5693421",
-        "https://www.westernmassnews.com/page/singer-james-taylors-western-mass-home-engulfed-in-flames",
-        "https://www.dailymail.com/tvshowbiz/article-16352957/james-taylor-fire-massachusetts-estate.html"
+        "https://www.dailymail.com/tvshowbiz/article-16352957/james-taylor-fire-massachusetts-estate.html",
+        "https://www.thedailybeast.com/home-on-james-taylors-estate-goes-up-in-flames"
       ],
       "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvQagmKqmUcjCfp19hPla2gurNKZtVSaz7AWAPTUWD_PXLYRlyWCIjtb28WDY",
       "image_credit": "Berkshire Eagle",
@@ -236,123 +341,18 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvQagmKqmUcjCfp19hPla2gurNKZtVSaz7AWAPTUWD_PXLYRlyWCIjtb28WDY"
         },
         {
-          "url": "https://www.westernmassnews.com/page/singer-james-taylors-western-mass-home-engulfed-in-flames",
-          "title": "Singer James Taylor’s Western Mass. home engulfed in flames",
-          "publisher": "Western Mass News",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjkKjex3NECUPlDn7cWzBvUSkaYYndOmGSdYhg-9eXD8Udm9EO_NbjQw8cCcM"
-        },
-        {
           "url": "https://www.dailymail.com/tvshowbiz/article-16352957/james-taylor-fire-massachusetts-estate.html",
           "title": "Legendary singer James Taylor's Massachusetts estate ravaged by massive fire",
           "publisher": "Daily Mail",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfcP2a-6CjdxuNFORwvbvlRdeBnA8AM5gkUJf3P-vgH3zMrn2FrlA-N4CUby0"
-        }
-      ]
-    },
-    {
-      "query": "aaron taylor johnson",
-      "approx_searches": "100+",
-      "published_at": "2026-12-08T09:00:00Z",
-      "related_news_urls": [
-        "https://deadline.com/2026/12/love-story-sarah-pidgeon-enigma-variations-1237242855/",
-        "https://www.yahoo.com/entertainment/celebrity/articles/love-story-sarah-pidgeon-reacts-202844374.html",
-        "https://www.imdb.com/news/ni66144518/?ref_=ttnw_art_perm"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgNFr4eY7O9v8mOtsUWcxCTLqsYYKaNEsOyBDC5FIZzSpr8hBOe7DT9ReFdJI",
-      "image_credit": "Deadline",
-      "news": [
-        {
-          "url": "https://deadline.com/2026/12/love-story-sarah-pidgeon-enigma-variations-1237242855/",
-          "title": "'Love Story's Sarah Pidgeon On 'Enigma Variations'",
-          "publisher": "Deadline",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgNFr4eY7O9v8mOtsUWcxCTLqsYYKaNEsOyBDC5FIZzSpr8hBOe7DT9ReFdJI"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/love-story-sarah-pidgeon-reacts-202844374.html",
-          "title": "Love Story’s Sarah Pidgeon Reacts to Co-Star’s Golden Globes Snub",
-          "publisher": "Yahoo",
+          "url": "https://www.thedailybeast.com/home-on-james-taylors-estate-goes-up-in-flames",
+          "title": "Home on ’70s Rock Legend’s Estate Goes Up in Flames",
+          "publisher": "The Daily Beast",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFXZf3XSg5e8nPh4EK9DLR-zW7_Dl17lfjMjxWyM5d7y0ugbtnEPkP2Qawqfk"
-        },
-        {
-          "url": "https://www.imdb.com/news/ni66144518/?ref_=ttnw_art_perm",
-          "title": "‘Love Story’s Sarah Pidgeon Talks Globe Nomination & Why New Show ‘Enigma Variations’ Starring Aaron Taylor-Johnson Is “A Strong Departure”",
-          "publisher": "IMDb",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZsjX6uY99rwwRs9A304-KO9ijkyHiadiyw-46ZZfY-fi1FQ6SC9zWyYCJW7M"
-        }
-      ]
-    },
-    {
-      "query": "radio",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T09:00:00Z",
-      "related_news_urls": [
-        "https://www.theguardian.com/tv-and-radio/2026/dec/07/royal-radio-meghans-perfect-christmas-playlist-warmed-the-airwaves-with-mostly-good-tunes",
-        "https://people.com/prince-archie-princess-lilibet-record-holiday-message-for-meghan-markle-radio-show-with-american-accents-12337824",
-        "https://www.washingtonpost.com/world/2026/12/07/prince-harry-meghans-children-have-christmas-message-britons/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1bGkcjxtVWUqYhl-dRMXncoYEzagov9GnZZnNECy2RiLNVxqhW-Bi_nInjW8",
-      "image_credit": "The Guardian",
-      "news": [
-        {
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/07/royal-radio-meghans-perfect-christmas-playlist-warmed-the-airwaves-with-mostly-good-tunes",
-          "title": "Royal radio: Meghan’s Perfect Christmas Playlist warmed the airwaves with (mostly) good tunes",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1bGkcjxtVWUqYhl-dRMXncoYEzagov9GnZZnNECy2RiLNVxqhW-Bi_nInjW8"
-        },
-        {
-          "url": "https://people.com/prince-archie-princess-lilibet-record-holiday-message-for-meghan-markle-radio-show-with-american-accents-12337824",
-          "title": "Prince Archie and Princess Lilibet Reveal American Accents in Holiday Message for Meghan Markle’s Radio Show",
-          "publisher": "People.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZtPqOKD8Dp0REXXFsHBPHt0YoCArJLSUKl9C8bxpoWiD7we_ollSl8WhxF4I"
-        },
-        {
-          "url": "https://www.washingtonpost.com/world/2026/12/07/prince-harry-meghans-children-have-christmas-message-britons/",
-          "title": "Prince Harry and Meghan’s children have a Christmas message for Britons",
-          "publisher": "The Washington Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSW380h4ZADfLgdsC_UCtfEkIGXItX8QcGf-pszJLcCZhxeZE3qD1Q-iIWzvj4"
-        }
-      ]
-    },
-    {
-      "query": "amc stock",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T09:00:00Z",
-      "related_news_urls": [
-        "https://en.cryptonomist.ch/2026/12/07/amc-entertainment-stock-analysis-above-3-21-pivot/",
-        "https://kalkine.com/news/consumer/inside-amc-entertainments-nyseamc-friday-climb-while-big-tech-buckled",
-        "https://www.fool.com/investing/2026/12/02/sequels-superheroes-and-sandworms-can-amc-stock-keep-its-winning-streak-going/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDOd-GOERIxj1vFcmjEGWE1VjEMMRtDCU3JcErW8PkIHDehU2t2Z6eWuQYpL4",
-      "image_credit": "The Cryptonomist",
-      "news": [
-        {
-          "url": "https://en.cryptonomist.ch/2026/12/07/amc-entertainment-stock-analysis-above-3-21-pivot/",
-          "title": "AMC Entertainment stock Analysis at $3.28, down 0.3%",
-          "publisher": "The Cryptonomist",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDOd-GOERIxj1vFcmjEGWE1VjEMMRtDCU3JcErW8PkIHDehU2t2Z6eWuQYpL4"
-        },
-        {
-          "url": "https://kalkine.com/news/consumer/inside-amc-entertainments-nyseamc-friday-climb-while-big-tech-buckled",
-          "title": "Inside AMC Entertainment’s (NYSE:AMC) Friday Climb While Big Tech Buckled",
-          "publisher": "kalkine.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ3z9bFm6TYHNY8aOkugNjq9l_Y0_5P5Cr6wGGfoz00_upJK4vis_NAT2BBvo"
-        },
-        {
-          "url": "https://www.fool.com/investing/2026/12/02/sequels-superheroes-and-sandworms-can-amc-stock-keep-its-winning-streak-going/",
-          "title": "Sequels, Superheroes, and Sandworms: Can AMC Stock Keep Its Winning Streak Going?",
-          "publisher": "The Motley Fool",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqJhMXu7qW-ins0fEw1a01rWb__3VNobHwG1gHANS2OLV_qen3vndrs7xNGZs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaCE41r-ydyODXpTJzadt-Hti_WwgVV80GtGwC-Mx-Onpa3RrPkUX8dZAcvY4"
         }
       ]
     }
