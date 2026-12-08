@@ -3,71 +3,192 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T20:01:16.541984Z",
+  "checked_at": "2026-12-08T20:31:10.521455Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "brent pry",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T19:40:00Z",
+      "query": "law",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-08T20:10:00Z",
       "related_news_urls": [
-        "https://fightinggobbler.com/virginia-tech-football-roster-mismanagement-under-brent-pry-exposed-in-wake-forest-win"
+        "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+        "https://www.politico.com/news/2026/12/08/supreme-court-looks-set-to-expand-states-ability-to-purge-voter-rolls",
+        "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiqyz631amfvg_dqyJS_KrODmsQYRpUDfZgBOeiIw7BZC20JLFEXTZDHaM6N4",
-      "image_credit": "Fighting Gobbler",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz9rYlANQt1zzI9rF0eQ9vnnOGbxXDu2EHDgQXcattQiEFOeS0xXQs1fKxoBs",
+      "image_credit": "The New York Times",
       "news": [
         {
-          "url": "https://fightinggobbler.com/virginia-tech-football-roster-mismanagement-under-brent-pry-exposed-in-wake-forest-win",
-          "title": "Virginia Tech football's roster mismanagement under Brent Pry exposed in Wake Forest win",
-          "publisher": "Fighting Gobbler",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+          "title": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiqyz631amfvg_dqyJS_KrODmsQYRpUDfZgBOeiIw7BZC20JLFEXTZDHaM6N4"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz9rYlANQt1zzI9rF0eQ9vnnOGbxXDu2EHDgQXcattQiEFOeS0xXQs1fKxoBs"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/08/supreme-court-looks-set-to-expand-states-ability-to-purge-voter-rolls",
+          "title": "Supreme Court looks set to expand states’ ability to purge voter rolls",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToP4w7HFrhdVjSwh0QGZh47r3DaCNmUcA5XQQTtSpMHud-Y0itNzVmYofn1Z4"
+        },
+        {
+          "url": "https://www.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona",
+          "title": "Supreme Court torn on allowing last-minute purges of suspected noncitizens registered to vote",
+          "publisher": "CNN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTd_vdoU5xU9A5c_8ZG-wn6gH2d-EiCdSVm28l4cQgEcWuUuie_aMDtsiUymCA"
+        }
+      ]
+    },
+    {
+      "query": "vix",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T20:00:00Z",
+      "related_news_urls": [
+        "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+        "https://finance.yahoo.com/personal-finance/investing/article/what-is-the-vix-193748465.html",
+        "https://www.foxbusiness.com/video/6409289629112"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo",
+      "image_credit": "CNBC",
+      "news": [
+        {
+          "url": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+          "title": "The 'VIX' just did something it hasn't done in 40 years",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzgPjg2Gt88sQLmWN_063QM0ia5RsAseUjCBm4Yv_24nS8MgPvLkDdI7jIiAo"
+        },
+        {
+          "url": "https://finance.yahoo.com/personal-finance/investing/article/what-is-the-vix-193748465.html",
+          "title": "What is the VIX? The fear index explained.",
+          "publisher": "Yahoo Finance",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh-NzEuWF2udIvkDGXGsB5zIWZP885faC1Ddp3jTD4yVL9UY_0uwDLUpKCYhw"
+        },
+        {
+          "url": "https://www.foxbusiness.com/video/6409289629112",
+          "title": "Into the inferno: Can stocks break out of purgatory?",
+          "publisher": "Fox Business",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTix6cLvibTdzw46pSdPPeaS32Am6cE04vflc5jnj8Ne7W0W3tBMtJX3eEX_hQ"
+        }
+      ]
+    },
+    {
+      "query": "cfp 2026 easiest hardest paths",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T19:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
+        "https://sports.yahoo.com/college-football/live/college-football-playoff-bracket-live-updates-rankings-reveal-who-will-make-12-team-field-170420082.html",
+        "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/college-football/story/_/id/50697026/college-football-playoff-2026-first-round-first-look",
+          "title": "College Football Playoff 2026 - First round first look",
+          "publisher": "ESPN",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrR94xr-_mdbFkOPWK99dGHePneJaAWbSgF2anVHqz4E6mbnQIgpOgH2hCH2U"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/live/college-football-playoff-bracket-live-updates-rankings-reveal-who-will-make-12-team-field-170420082.html",
+          "title": "College Football Playoff: Georgia and Utah lead the bracket as 3-loss USC and Alabama miss out",
+          "publisher": "Yahoo Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDcPi4mh5uY-WacWhr1yvziy9G3bwVcy5RZT8XmZrpgt5py-NCW5_qD_vyXtA"
+        },
+        {
+          "url": "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
+          "title": "CFP highlights: Georgia, Utah, Notre Dame and Wake Forest top the playoff bracket",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSztB0vidQV0dCQhfhZ2lGWidj1EmMcXO_vEFarey6vyn0w2x1gDUrlPl8zT2s"
+        }
+      ]
+    },
+    {
+      "query": "brent pry",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T19:40:00Z",
+      "related_news_urls": [
+        "https://247sports.com/college/virginia-tech/article/virginia-tech-hokies-dismiss-dc-brent-pry-294116556/",
+        "https://www.on3.com/news/virginia-tech-expected-to-dismiss-defensive-coordinator-brent-pry-after-one-season/",
+        "https://www.si.com/college/virginiatech/football/virginia-tech-football-expected-to-dismiss-dc-brent-pry-01m9bkkn5skm"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFCxCYpsfF2putFKJAiUvx5cIQrUX4YCQhvwtt3oaSKZdKenLBJ-Y2lWsArPw",
+      "image_credit": "247Sports",
+      "news": [
+        {
+          "url": "https://247sports.com/college/virginia-tech/article/virginia-tech-hokies-dismiss-dc-brent-pry-294116556/",
+          "title": "Virginia Tech expected to dismiss DC Brent Pry",
+          "publisher": "247Sports",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFCxCYpsfF2putFKJAiUvx5cIQrUX4YCQhvwtt3oaSKZdKenLBJ-Y2lWsArPw"
+        },
+        {
+          "url": "https://www.on3.com/news/virginia-tech-expected-to-dismiss-defensive-coordinator-brent-pry-after-one-season/",
+          "title": "Virginia Tech defensive coordinator Brent Pry not expected to return",
+          "publisher": "On3",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGsS3spW3MFQZpUg11yvf1LifUACl5Qreo-eyflIZKo0eMfQLbfkB3FainsfI"
+        },
+        {
+          "url": "https://www.si.com/college/virginiatech/football/virginia-tech-football-expected-to-dismiss-dc-brent-pry-01m9bkkn5skm",
+          "title": "Virginia Tech Football Expected To Dismiss DC Brent Pry",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVyLGwCi3uAGyFt3AtbvunKGAaES_v6RYbZBHir5ly4V4x8kt_u9weeS9t2IU"
         }
       ]
     },
     {
       "query": "walter camp award",
-      "approx_searches": "200+",
+      "approx_searches": "500+",
       "published_at": "2026-12-08T19:40:00Z",
       "related_news_urls": [
-        "https://www.elevenwarriors.com/ohio-state-football/2026/12/166170/jeremiah-smith-becomes-ohio-state-s-fourth-walter-camp-player-of-the-year",
-        "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-colin-160535977.html",
-        "https://waltercamp.org/news/2026-walter-camp-player-of-year-finalists-announced"
+        "https://247sports.com/college/ohio-state/article/ohio-state-football-six-players-receive-all-big-ten-defensive-honors-but-no-first-teamers-294103796/",
+        "https://apnews.com/article/all-big-ten-football-2dde6bd297d90f039422f4b86a9dd5ac",
+        "https://sports.yahoo.com/college-football/articles/ohio-state-football-awards-2026-171940921.html"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT18Uz_ysK1wQZhkMkS6rCgkTGKyD4FBamGaFGN8tsc6o9qj6VGXtFq27ajybU",
-      "image_credit": "Eleven Warriors",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYLuYtWZcDGjcracFLFfo_faeeFVTpS2gGIQKdbyFMg8T7a3Mk-LinUenHs4Q",
+      "image_credit": "247Sports",
       "news": [
         {
-          "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166170/jeremiah-smith-becomes-ohio-state-s-fourth-walter-camp-player-of-the-year",
-          "title": "Jeremiah Smith Becomes Ohio State’s Fourth Walter Camp Player of the Year",
-          "publisher": "Eleven Warriors",
+          "url": "https://247sports.com/college/ohio-state/article/ohio-state-football-six-players-receive-all-big-ten-defensive-honors-but-no-first-teamers-294103796/",
+          "title": "Six Ohio State players receive All-Big Ten defensive honors, but no first-teamers",
+          "publisher": "247Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT18Uz_ysK1wQZhkMkS6rCgkTGKyD4FBamGaFGN8tsc6o9qj6VGXtFq27ajybU"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYLuYtWZcDGjcracFLFfo_faeeFVTpS2gGIQKdbyFMg8T7a3Mk-LinUenHs4Q"
         },
         {
-          "url": "https://sports.yahoo.com/college-football/articles/longhorns-daily-news-texas-colin-160535977.html",
-          "title": "Longhorns Daily News: Texas’ Colin Simmons named among finalist for the Walter Camp Player of the Year finalists",
+          "url": "https://apnews.com/article/all-big-ten-football-2dde6bd297d90f039422f4b86a9dd5ac",
+          "title": "Ohio State star Jeremiah Smith is unanimous pick for AP Big Ten offensive player of year",
+          "publisher": "AP News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0QPUvi-ioUaDztplFvcdiKhg_slI0fZ3VxEBuEjNAwyp_XrzfWb5CVTLGRuI"
+        },
+        {
+          "url": "https://sports.yahoo.com/college-football/articles/ohio-state-football-awards-2026-171940921.html",
+          "title": "Ohio State football awards 2026: Which Buckeyes have been recognized?",
           "publisher": "Yahoo Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr3jK8zN_F5WT69gW1xPpAnPHAFgZ0kfYka57U--0KOj-lZ8vX-lhkxAhtF3Q"
-        },
-        {
-          "url": "https://waltercamp.org/news/2026-walter-camp-player-of-year-finalists-announced",
-          "title": "Home of the All-America Team",
-          "publisher": "Walter Camp Football Foundation",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRf8z9ZIxDSy1qATQiDb30x6lbfifTlCA772yX8c9YltAz1AZs9WKllaksImyk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR11xzNMbSuxM88vCoZ3gyM_cJkDxXnMoG_kF24dZpnqKA4fHsbnaJ_Y29QjGo"
         }
       ]
     },
     {
       "query": "steven cheung",
-      "approx_searches": "10000+",
+      "approx_searches": "20000+",
       "published_at": "2026-12-08T19:30:00Z",
       "related_news_urls": [
         "https://www.cnn.com/2026/12/08/politics/steven-cheung-white-house-departure",
         "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
-        "https://www.yahoo.com/news/politics/article/white-house-communications-director-steven-cheung-announces-hes-leaving-the-trump-administration-193457649.html"
+        "https://www.wbaltv.com/article/steven-cheung-to-leave-white-house/74642638"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzXypvtcjavRpJ6XDTbPNvn2l13syjCNKGqOOqQcbE1Xdy4wpwmGbbPWtC8xs",
       "image_credit": "CNN",
@@ -87,32 +208,32 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa6Nt3UngCAkqKrYQQVpj3PdeDJUTaZs6tSUJ4KRlI_30ekpFXJTe6lbtVMH0"
         },
         {
-          "url": "https://www.yahoo.com/news/politics/article/white-house-communications-director-steven-cheung-announces-hes-leaving-the-trump-administration-193457649.html",
-          "title": "White House communications director Steven Cheung announces he's leaving the Trump administration",
-          "publisher": "Yahoo",
+          "url": "https://www.wbaltv.com/article/steven-cheung-to-leave-white-house/74642638",
+          "title": "Trump’s communications director plans to depart the White House",
+          "publisher": "WBAL-TV",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzs6udgYToBHTZRuiO-r9c-0RwJgxHiH_hcvnzCxI7cxyS5PO3PLDDJr40GFw"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgoFVqp7F-nOgxwws3Gcs8udVzovmi8bcpWaycL-_0M6ZdjlAimRgezK_M7V0"
         }
       ]
     },
     {
       "query": "becky bonner",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-08T19:30:00Z",
       "related_news_urls": [
-        "https://bleacherreport.com/articles/25543124-caitlin-clarks-fever-reportedly-hire-magic-exec-becky-bonner-new-gm-ahead-wnba-free-agency",
+        "https://www.espn.com/wnba/story/_/id/50724174/fever-hiring-magic-executive-becky-bonner-gm-sources-say",
         "https://sports.yahoo.com/wnba/breaking-news/article/fever-reportedly-hire-magic-executive-becky-bonner-as-teams-next-general-manager-193953422.html",
-        "https://www.si.com/wnba/fever/indiana-fever-in-holding-pattern-with-general-manager-hire-looming-01m9awr1x9q8"
+        "https://www.nytimes.com/athletic/7846241/2026/12/08/indiana-fever-becky-bonner-general-manager/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSY2SAf24O-v1gcXWLKi_J70ROnsxcc6W8Co64b4uZs13QOBEZEtS5-tnJX4_k",
-      "image_credit": "Bleacher Report",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdZ4aEkVfTJO-z6H3PQKkwXaBd-9FYPagUG7LxPuGYtKxyDbfEsasD8PZsd9g",
+      "image_credit": "ESPN",
       "news": [
         {
-          "url": "https://bleacherreport.com/articles/25543124-caitlin-clarks-fever-reportedly-hire-magic-exec-becky-bonner-new-gm-ahead-wnba-free-agency",
-          "title": "Caitlin Clark's Fever Reportedly Hire Magic Exec Becky Bonner as New GM Ahead of WNBA Free Agency",
-          "publisher": "Bleacher Report",
+          "url": "https://www.espn.com/wnba/story/_/id/50724174/fever-hiring-magic-executive-becky-bonner-gm-sources-say",
+          "title": "Fever hiring Magic executive Becky Bonner as GM, sources say",
+          "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSY2SAf24O-v1gcXWLKi_J70ROnsxcc6W8Co64b4uZs13QOBEZEtS5-tnJX4_k"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdZ4aEkVfTJO-z6H3PQKkwXaBd-9FYPagUG7LxPuGYtKxyDbfEsasD8PZsd9g"
         },
         {
           "url": "https://sports.yahoo.com/wnba/breaking-news/article/fever-reportedly-hire-magic-executive-becky-bonner-as-teams-next-general-manager-193953422.html",
@@ -122,57 +243,22 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaNW2rqYXM7MpuuapO2ZbmNJEQe04_-qivoIoBGwFK1DcRTD-3MLolLwDQ29o"
         },
         {
-          "url": "https://www.si.com/wnba/fever/indiana-fever-in-holding-pattern-with-general-manager-hire-looming-01m9awr1x9q8",
-          "title": "Indiana Fever in Holding Pattern With General Manager Hire Looming",
-          "publisher": "Sports Illustrated",
+          "url": "https://www.nytimes.com/athletic/7846241/2026/12/08/indiana-fever-becky-bonner-general-manager/",
+          "title": "Indiana Fever to hire Orlando Magic exec Becky Bonner as GM: Sources",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQPVxxhYda9QoXa-dKaldtCNcJaF94U0PxTtmiSOXNhIGgbLviTAxw65SfXFY"
-        }
-      ]
-    },
-    {
-      "query": "spider",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T19:30:00Z",
-      "related_news_urls": [
-        "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-        "https://www.yahoo.com/entertainment/movies/article/spider-man-beyond-the-spider-verse-1st-trailer-teases-an-emotional-end-to-the-trilogy-090508163.html",
-        "https://reactormag.com/beyond-the-spider-verse-writers-final-film-changes/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUrT-PrvldLgnRsDgwzaE0Wq_3TSNJhkCAFHDyLI6m0fGNwWfEzOys_GkLCJI",
-      "image_credit": "Ars Technica",
-      "news": [
-        {
-          "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
-          "title": "It’s been a long wait, but here’s the Beyond the Spider-Verse trailer",
-          "publisher": "Ars Technica",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUrT-PrvldLgnRsDgwzaE0Wq_3TSNJhkCAFHDyLI6m0fGNwWfEzOys_GkLCJI"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/movies/article/spider-man-beyond-the-spider-verse-1st-trailer-teases-an-emotional-end-to-the-trilogy-090508163.html",
-          "title": "'Spider-Man: Beyond the Spider-Verse' 1st trailer teases an emotional end to the trilogy",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYGQWvG3q5L0y3DDf-dPOIB-8RFrqNNgSIs55jUqkMnR9TAtJV8y8YekmLrUA"
-        },
-        {
-          "url": "https://reactormag.com/beyond-the-spider-verse-writers-final-film-changes/",
-          "title": "Beyond the Spider-Verse Writers Say the Trilogy’s Final Movie Hasn’t Changed Much Despite the Delay",
-          "publisher": "reactormag.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcnPxwA4e_vnDyIKE-qe6OcPz34H4NRLo3W9YgBqiODQ0YQssEcIhMLMkrgjo"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJD87ZmXOwWm7Mx_QWwC7zfjE_-knxO5X9-H5PBT6orWl2k49mh1418KoyI1Y"
         }
       ]
     },
     {
       "query": "aek - galatasaray",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-08T19:30:00Z",
       "related_news_urls": [
         "https://www.hurriyet.com.tr/sporarena/abdulkerim-bardakcidan-osimhen-ovgusu-beni-bile-rahatlatiyor-43405479",
         "https://www.sozcu.com.tr/okan-buruk-bu-maci-kazandigimiz-takdirde-ust-tur-biletini-aliyoruz-p387618",
-        "https://www.cumhuriyet.com.tr/spor/galatasaray-in-uefa-sampiyonlar-ligi-ndeki-rakibi-aek-okan-buruk-ilk-11-icin-kararini-verdi-2563021"
+        "https://m.dongqiudi.com/tr/article/100079728/comments"
       ],
       "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvW41RwOd54uxswWP2Q8bDmPww-x2QEX9iVxQF1NJBZr4gRWftFaWK8JY5puE",
       "image_credit": "Hürriyet",
@@ -192,11 +278,46 @@
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrTsKY-G79-xvXAvcfU8khm72s4qfgO2iquRA1sQ1TzGgmWpC_2r1ISrgLfR8"
         },
         {
-          "url": "https://www.cumhuriyet.com.tr/spor/galatasaray-in-uefa-sampiyonlar-ligi-ndeki-rakibi-aek-okan-buruk-ilk-11-icin-kararini-verdi-2563021",
-          "title": "Galatasaray'ın UEFA Şampiyonlar Ligi'ndeki rakibi AEK: Okan Buruk ilk 11 için kararını verdi",
-          "publisher": "Cumhuriyet",
+          "url": "https://m.dongqiudi.com/tr/article/100079728/comments",
+          "title": "Taraftar Yorumları: Türk basını: Galatasaray, AEK Atina deplasmanı için Şampiyonlar Ligi kadrosunu açıkladı",
+          "publisher": "懂球帝",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfc1zI2P-wLV4kuvXuznYhgLipz7_e6N5wRSm6kfvRetMEIfuQRsaFnXv5gFw"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
+        }
+      ]
+    },
+    {
+      "query": "spider",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T19:30:00Z",
+      "related_news_urls": [
+        "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+        "https://www.hollywoodreporter.com/movies/movie-news/spiderman-beyond-the-spiderverse-trailer-1236770543/",
+        "https://www.indiewire.com/news/trailers/spider-man-beyond-the-spider-verse-trailer-1235233551/"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUrT-PrvldLgnRsDgwzaE0Wq_3TSNJhkCAFHDyLI6m0fGNwWfEzOys_GkLCJI",
+      "image_credit": "Ars Technica",
+      "news": [
+        {
+          "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+          "title": "It’s been a long wait, but here’s the Beyond the Spider-Verse trailer",
+          "publisher": "Ars Technica",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUrT-PrvldLgnRsDgwzaE0Wq_3TSNJhkCAFHDyLI6m0fGNwWfEzOys_GkLCJI"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/spiderman-beyond-the-spiderverse-trailer-1236770543/",
+          "title": "‘Spider-Man: Beyond the Spider-Verse’ Trailer Sees Miles Morales In the Wrong Universe Trying to Save His Father",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbtssJvBtHk-y6KwTaQOWifrguyd2meAtmNBJFirzmyX9v_O6mMTlzUr7Nb3Y"
+        },
+        {
+          "url": "https://www.indiewire.com/news/trailers/spider-man-beyond-the-spider-verse-trailer-1235233551/",
+          "title": "‘Spider-Man: Beyond the Spider-Verse’ Trailer: It’s Miles Morales vs. Miles Morales in Sony Trilogy’s Finale",
+          "publisher": "IndieWire",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2Hq-U-5fcFrtGwKyqvFsn6n4EaEIP9xve-3melzFeXEunniGHITgaz4vqwUg"
         }
       ]
     },
@@ -216,111 +337,6 @@
           "publisher": "Variety",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyg8OitvjV7NaVKGgvqV76imFdgFi2hto4OVcH74MtK6nrUWqRbsmvPWZ7738"
-        }
-      ]
-    },
-    {
-      "query": "west ham vs middlesbrough",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T19:20:00Z",
-      "related_news_urls": [
-        "https://www.bbc.com/sport/football/live/cv1j6e9gk3y5t",
-        "https://www.whufc.com/en/news/talking-ppints-or-parker-on-creating-leaders-soucek-alvarez-and-middlesbrough",
-        "https://www.squawka.com/en/news/west-ham-vs-middlesbrough-bet-builder-tips-this-evening-08-12-2026/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3oglu9LF9qsc3VF_0BOBX6uyai11re9ZGgjiHC1n_z_-IVHsfVWPl8vos_RQ",
-      "image_credit": "BBC",
-      "news": [
-        {
-          "url": "https://www.bbc.com/sport/football/live/cv1j6e9gk3y5t",
-          "title": "West Ham United v Middlesbrough: Championship stats & head-to-head",
-          "publisher": "BBC",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3oglu9LF9qsc3VF_0BOBX6uyai11re9ZGgjiHC1n_z_-IVHsfVWPl8vos_RQ"
-        },
-        {
-          "url": "https://www.whufc.com/en/news/talking-ppints-or-parker-on-creating-leaders-soucek-alvarez-and-middlesbrough",
-          "title": "Talking Points | Parker on creating leaders, Souček, Álvarez and Middlesbrough",
-          "publisher": "West Ham United",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfj3JolmxMx_xsYo10nKse52KonM_GhXo_IQyHDJvi23-gFPTXllkMxOnjDLs"
-        },
-        {
-          "url": "https://www.squawka.com/en/news/west-ham-vs-middlesbrough-bet-builder-tips-this-evening-08-12-2026/",
-          "title": "West Ham vs Middlesbrough Bet Builder Tips This Evening (8pm KO): Lankshear lands a punch at 7/1",
-          "publisher": "Squawka",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmi6XaVXH9VYBhStOEHUotoHRQsAlRW8wziqsO8B2ax640A8lZulPHmhSicuk"
-        }
-      ]
-    },
-    {
-      "query": "aj williams",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T19:20:00Z",
-      "related_news_urls": [
-        "https://www.espn.com/mens-college-basketball/story/_/id/50724051/top-five-senior-aj-williams-commits-mike-white-georgia",
-        "https://www.usatoday.com/story/sports/high-school/boys-basketball/2026/12/08/aj-williams-commitment-georgia-bulldogs-basketball-mike-white/93142627007/",
-        "https://sports.yahoo.com/college-sports/articles/5-star-sf-aj-williams-192228515.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0jV_L1q_nOGn6OYnEprIHIiLN2QxMfTsZMMMjUuw_iIXbJtwO21vQiy_PHK0",
-      "image_credit": "ESPN",
-      "news": [
-        {
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50724051/top-five-senior-aj-williams-commits-mike-white-georgia",
-          "title": "A.J. Williams, No. 5 recruit in '27 class, commits to Georgia",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0jV_L1q_nOGn6OYnEprIHIiLN2QxMfTsZMMMjUuw_iIXbJtwO21vQiy_PHK0"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/high-school/boys-basketball/2026/12/08/aj-williams-commitment-georgia-bulldogs-basketball-mike-white/93142627007/",
-          "title": "Five-star forward AJ Williams commits to Georgia basketball, giving UGA third in-state commit",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwzT_vePKXcLvZkWYt7jvAngD6BWVFybuX_up8zOfCEU5KXVFQNi08qYxTvCM"
-        },
-        {
-          "url": "https://sports.yahoo.com/college-sports/articles/5-star-sf-aj-williams-192228515.html",
-          "title": "5-star SF AJ Williams commits to Georgia, Bulldogs’ highest-ranked recruit since Anthony Edwards",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwNOMdq3frNP-sGDvY56NX7og8KH8ZInvfgPRjSLHIpV36_oXjQOtlGeEY6MI"
-        }
-      ]
-    },
-    {
-      "query": "barcelona - manchester city",
-      "approx_searches": "20000+",
-      "published_at": "2026-12-08T19:10:00Z",
-      "related_news_urls": [
-        "https://www.tudn.com/futbol/uefa-champions-league/barcelona-vs-manchester-city-a-que-hora-y-donde-ver-el-partido-de-la-uefa-champions-league",
-        "https://www.expressnews.com/sports/article/champions-barcelona-city-es-el-duelo-estelar-22570299.php",
-        "https://www.si.com/es-us/de-rodri-a-aguero-los-futbolistas-que-jugaron-en-el-barcelona-y-en-el-manchester-city-08-12-2026"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUxPCjgSF8x0acPjaT_M02R3ydPhNJVnuq0tiarS3gXztf3f8hI0uf88QO95M",
-      "image_credit": "TUDN",
-      "news": [
-        {
-          "url": "https://www.tudn.com/futbol/uefa-champions-league/barcelona-vs-manchester-city-a-que-hora-y-donde-ver-el-partido-de-la-uefa-champions-league",
-          "title": "A qué hora y dónde ver el Barça vs. Man City de Champions",
-          "publisher": "TUDN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUxPCjgSF8x0acPjaT_M02R3ydPhNJVnuq0tiarS3gXztf3f8hI0uf88QO95M"
-        },
-        {
-          "url": "https://www.expressnews.com/sports/article/champions-barcelona-city-es-el-duelo-estelar-22570299.php",
-          "title": "Champions: Barcelona-City es el duelo estelar. Man United y Bayern buscan repuntar",
-          "publisher": "San Antonio Express-News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRl6W8zoyClmdvesbwVZrLmtl8iWE33E-5olq588LMv9h64s2Es17tpoySRCNM"
-        },
-        {
-          "url": "https://www.si.com/es-us/de-rodri-a-aguero-los-futbolistas-que-jugaron-en-el-barcelona-y-en-el-manchester-city-08-12-2026",
-          "title": "De Rodri a Agüero: los futbolistas que jugaron en el Barcelona y en el Manchester City",
-          "publisher": "Sports Illustrated",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMHW7QjzlDbfAt-lc13gST3jljhOlVui1x_qUrwLDaYRw3tdpHLJ5lV1rV48E"
         }
       ]
     }
