@@ -3,356 +3,356 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T03:01:07.083917Z",
+  "checked_at": "2026-12-08T03:31:24.131242Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
-      "query": "seahawks coach",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T02:40:00Z",
+      "query": "pelicans",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T03:10:00Z",
       "related_news_urls": [
-        "https://www.coloradoan.com/story/sports/csu/2026/12/05/fired-colorado-state-football-coach-jim-mora-accused-of-similar-conduct-at-uconn-ucla/93094708007/",
-        "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
-        "https://www.denverpost.com/2026/12/05/jim-mora-lawsuit-csu-rams-football-tony-frank/"
+        "https://bleacherreport.com/game/golden-state-warriors-vs-new-orleans-pelicans-2026-12-7-19-00",
+        "https://www.theadvocate.com/no-pelicanswarriors-120726-04-jpg/image_2ee61bf1-f6aa-5c41-9713-aac5493b5345.html",
+        "https://www.si.com/betting/warriors-vs-pelicans-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53jHUv-XpzBpNEju4Nx_jHZjbq4teWrVgKlVwAQEQc4kSCuRSypR1tjctj5M",
-      "image_credit": "The Coloradoan",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7QhW-G2FCKaAOn7PiONMwkw8bRR59hqCYpOxle_V0fveNUAnRXZKpvqksB3A",
+      "image_credit": "Bleacher Report",
       "news": [
         {
-          "url": "https://www.coloradoan.com/story/sports/csu/2026/12/05/fired-colorado-state-football-coach-jim-mora-accused-of-similar-conduct-at-uconn-ucla/93094708007/",
-          "title": "Claims cited by CSU in Jim Mora's firing were alleged at UConn, UCLA",
-          "publisher": "The Coloradoan",
+          "url": "https://bleacherreport.com/game/golden-state-warriors-vs-new-orleans-pelicans-2026-12-7-19-00",
+          "title": "New Orleans Pelicans vs. Golden State Warriors - December 07, 2026",
+          "publisher": "Bleacher Report",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53jHUv-XpzBpNEju4Nx_jHZjbq4teWrVgKlVwAQEQc4kSCuRSypR1tjctj5M"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7QhW-G2FCKaAOn7PiONMwkw8bRR59hqCYpOxle_V0fveNUAnRXZKpvqksB3A"
         },
         {
-          "url": "https://www.espn.com/college-football/story/_/id/50687642/jim-mora-sues-colorado-state-alleges-firing-avoid-buyout",
-          "title": "Jim Mora sues Colorado State, alleges school used false claims to fire him",
+          "url": "https://www.theadvocate.com/no-pelicanswarriors-120726-04-jpg/image_2ee61bf1-f6aa-5c41-9713-aac5493b5345.html",
+          "title": "NO.pelicanswarriors.120726.04.JPG",
+          "publisher": "The Advocate",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMshe98WB7YStMkBOEUa7pLviV1zvv9XNgcATt8SMUAiFAbDjxe1yGGZoBMkw"
+        },
+        {
+          "url": "https://www.si.com/betting/warriors-vs-pelicans-prediction-odds-and-best-nba-prop-bets-for-monday-dec-7-2026",
+          "title": "Warriors vs. Pelicans Prediction, Odds and Best NBA Prop Bets for Monday, Dec. 7",
+          "publisher": "Sports Illustrated",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTZChlQCvgtOAI3R6DZNV5iU8Wc5s5_FBhxMTp6LV5ftDzgyqMLMWRZNuBdII"
+        }
+      ]
+    },
+    {
+      "query": "shaq",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T03:10:00Z",
+      "related_news_urls": [
+        "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
+        "https://www.stltoday.com/news/local/government-politics/article_63d5e607-6f5b-43a9-80e4-11b49be9c1b8.html",
+        "https://www.medicaldaily.com/missouri-steadyiq-medicaid-work-rules-contract-482098"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM9R1kA_lbX1JMTMg9eGnEq66FQWBy535EWvBmZgQz-F1U8XrGo-cnvY75e3k",
+      "image_credit": "KFF Health News",
+      "news": [
+        {
+          "url": "https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/",
+          "title": "How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract",
+          "publisher": "KFF Health News",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM9R1kA_lbX1JMTMg9eGnEq66FQWBy535EWvBmZgQz-F1U8XrGo-cnvY75e3k"
+        },
+        {
+          "url": "https://www.stltoday.com/news/local/government-politics/article_63d5e607-6f5b-43a9-80e4-11b49be9c1b8.html",
+          "title": "How Shaq’s company piggybacked onto a $16M Missouri Medicaid contract",
+          "publisher": "STLtoday.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBnuY8x3YLveEC_FQajYhpijtOn4d55dNL5C9qTrqnoqNoecoa0wHkC8R1wVY"
+        },
+        {
+          "url": "https://www.medicaldaily.com/missouri-steadyiq-medicaid-work-rules-contract-482098",
+          "title": "Missouri Gave Shaquille O'Neal-Backed SteadyIQ a $15.7 Million Medicaid Work Rules Deal Without Its Own Bid",
+          "publisher": "Medical Daily",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8heKdm8aGn1aWs9pJn08D17JDKldCUsz9GlGlH5XSyfU_D-Pz2KFmAPf2Byg"
+        }
+      ]
+    },
+    {
+      "query": "fire country",
+      "approx_searches": "1000+",
+      "published_at": "2026-12-08T03:00:00Z",
+      "related_news_urls": [
+        "https://deadline.com/2026/12/edgewater-medical-noah-reid-strike-force-jesse-lee-soffer-cbs-1237242894/",
+        "https://www.hollywoodreporter.com/tv/tv-news/sheriff-country-spinoff-dea-drama-strike-force-cbs-1236770958/",
+        "https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrjCDQ0_7iScTQWn7mCLe2Q8pr574qIPNj8aJbnBwZWx5_SH38zebSBI3u0VM",
+      "image_credit": "Deadline",
+      "news": [
+        {
+          "url": "https://deadline.com/2026/12/edgewater-medical-noah-reid-strike-force-jesse-lee-soffer-cbs-1237242894/",
+          "title": "CBS Orders 'Edgewater Medical' & 'Strike Force' Series For 2027-28",
+          "publisher": "Deadline",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrjCDQ0_7iScTQWn7mCLe2Q8pr574qIPNj8aJbnBwZWx5_SH38zebSBI3u0VM"
+        },
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/sheriff-country-spinoff-dea-drama-strike-force-cbs-1236770958/",
+          "title": "‘Sheriff Country’ Spinoff ‘Edgewater Medical,’ Crime Drama ‘Strike Force’ Grab CBS Series Pickups",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9pf2X8lFkPhUsIdSv5EFzShHzwInHwvjSsoBpYCiX595Wpy9Ws3mnachnBzs"
+        },
+        {
+          "url": "https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850/",
+          "title": "‘Sheriff Country’ Spinoff Starring Noah Reid, DEA Drama Starring Jesse Lee Soffer Ordered at CBS",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVp-GZqVMRKxNwfEdtqhIR-7Sw2zjQY9s9SDBXSBtbbRQj6ol36o2qGYpkBJE"
+        }
+      ]
+    },
+    {
+      "query": "united states department of state",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T03:00:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305",
+        "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+        "https://www.politico.com/news/2026/12/07/state-investigating-unclassified-system-breach-01197325"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSSa-SVYBryh_L8mVV_7OhSoObD06msvcuwD6IuZmq84eeM_HFrhyIvxdVpSg",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305",
+          "title": "State Department payment tool shuts down after hack, sources say",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSSa-SVYBryh_L8mVV_7OhSoObD06msvcuwD6IuZmq84eeM_HFrhyIvxdVpSg"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+          "title": "U.S. State Department payment system hacked, shut down: NBC",
+          "publisher": "CNBC",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj9d0numCJ8lOav73wIQ50nKoZhwPlHxHX3alMz2j3Yr8TpvXFI3XSohy6460"
+        },
+        {
+          "url": "https://www.politico.com/news/2026/12/07/state-investigating-unclassified-system-breach-01197325",
+          "title": "State Department investigating breach of unclassified system",
+          "publisher": "Politico",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkSLVxm_lLa3ESTmOApQTD2-kJdGvQ9r4B_OkFG2a2mKp0RXlJZB3EGmgl5eg"
+        }
+      ]
+    },
+    {
+      "query": "marshals show",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T03:00:00Z",
+      "related_news_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-features/marshals-midseason-finale-kayce-dutton-romance-interview-1236770461/",
+        "https://www.the-independent.com/arts-entertainment/tv/news/yellowstone-spinoff-marshals-midseason-finale-b3098229.html",
+        "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/06/marshals-kayce-dutton-luke-kiss-since-monica-death/93115807007/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyynJh7iSSn7GGorbCtk-MeKai8F3I_TPMvMD9CN_jfd0Pez88iDGnt4wyipM",
+      "image_credit": "The Hollywood Reporter",
+      "news": [
+        {
+          "url": "https://www.hollywoodreporter.com/tv/tv-features/marshals-midseason-finale-kayce-dutton-romance-interview-1236770461/",
+          "title": "‘Marshals’ Boss on Kayce Dutton’s Demons and Midseason Romance: “People Are Rooting for Him”",
+          "publisher": "The Hollywood Reporter",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyynJh7iSSn7GGorbCtk-MeKai8F3I_TPMvMD9CN_jfd0Pez88iDGnt4wyipM"
+        },
+        {
+          "url": "https://www.the-independent.com/arts-entertainment/tv/news/yellowstone-spinoff-marshals-midseason-finale-b3098229.html",
+          "title": "Yellowstone spinoff Marshals ends mid-season with shocking finale",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeBxiCZXo3ofgZ8W-a7FuwtbKfhhfpucijDK4Cmrungan_R3IeZ-bVVGuppUM"
+        },
+        {
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/06/marshals-kayce-dutton-luke-kiss-since-monica-death/93115807007/",
+          "title": "'Marshals' Kayce Dutton (Luke Grimes) first kiss since Monica's death",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVXHmq6TmLyKx8dAqlBe2SZJ84ImCjaJctZu7VuGtCJaMhzeaY99Sf0EiQ4kU"
+        }
+      ]
+    },
+    {
+      "query": "jeremy renner ex wife",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T03:00:00Z",
+      "related_news_urls": [
+        "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
+        "https://www.yahoo.com/entertainment/celebrity/articles/every-time-selling-sunset-mentioned-230044101.html",
+        "https://ew.com/sonni-pacheco-update-relationship-ex-husband-jeremy-renner-selling-sunset-12352155"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1",
+          "title": "Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4jl4kCcg6E_AEPbuXC9KjxhQ6meM2k2zTMOiy3NMtQKlCLa8rquKCgurpm98"
+        },
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/every-time-selling-sunset-mentioned-230044101.html",
+          "title": "Every Time ‘Selling Sunset’ Mentioned Jeremy Renner After His Ex-Wife Sonni Pacheco Joined the Show",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO-vg85M1X6ML6cdr7hik1cyAil6pWzEAqkG-83iLN5ga9HoVuRZ8OkGxy_yo"
+        },
+        {
+          "url": "https://ew.com/sonni-pacheco-update-relationship-ex-husband-jeremy-renner-selling-sunset-12352155",
+          "title": "Selling Sunset star Sonni Pacheco shares rare update on relationship with ex-husband Jeremy Renner",
+          "publisher": "Entertainment Weekly",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI7-CanlX3cu-FDhX8K_guZM5QM16NJ9mB5DQDaQd7cxLSCtGhdjYFR5y7suY"
+        }
+      ]
+    },
+    {
+      "query": "super bowl halftime show 2027",
+      "approx_searches": "5000+",
+      "published_at": "2026-12-08T02:50:00Z",
+      "related_news_urls": [
+        "https://www.espn.com/nfl/story/_/id/50718972/super-bowl-lxi-adds-mariah-carey-john-legend-lainey-wilson",
+        "https://www.latimes.com/entertainment-arts/music/story/2026-12-07/mariah-carey-national-anthem-super-bowl-sofi-stadium",
+        "https://bleacherreport.com/articles/25542853-mariah-carey-john-legend-lainey-wilson-perform-nfl-super-bowl-61-full-details-revealed"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDjJVU_ak0NuDryMQ33xA_YQOQPjHgsSTzXf5g-wqUbGZtzchLhKmqucW7fRk",
+      "image_credit": "ESPN",
+      "news": [
+        {
+          "url": "https://www.espn.com/nfl/story/_/id/50718972/super-bowl-lxi-adds-mariah-carey-john-legend-lainey-wilson",
+          "title": "Mariah Carey, John Legend, Lainey Wilson added to Super Bowl LXI lineup",
           "publisher": "ESPN",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU6US95IcN1yNpcPvfgdcpJU47RSmiPxbGu2ZEMOQavmbvRkL4hKn4FdX3xBc"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDjJVU_ak0NuDryMQ33xA_YQOQPjHgsSTzXf5g-wqUbGZtzchLhKmqucW7fRk"
         },
         {
-          "url": "https://www.denverpost.com/2026/12/05/jim-mora-lawsuit-csu-rams-football-tony-frank/",
-          "title": "Keeler: Jim Mora lawsuit makes CSU Rams football job look radioactive. Tony Frank explains why he blew it up.",
-          "publisher": "The Denver Post",
+          "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-07/mariah-carey-national-anthem-super-bowl-sofi-stadium",
+          "title": "Mariah Carey will sing the national anthem at Super Bowl LXI",
+          "publisher": "Los Angeles Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQI1gskEden6N6xmM0opfPVtTeUVZEGnO28xOXnBMBGryqFXmCLhzVce9edO8M"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjJPff8aImOa_d1FZE-dLs03vw-rv0tyl61QKN14q3kWQYKoOXlMw-QFCDRSY"
+        },
+        {
+          "url": "https://bleacherreport.com/articles/25542853-mariah-carey-john-legend-lainey-wilson-perform-nfl-super-bowl-61-full-details-revealed",
+          "title": "Mariah Carey, John Legend, Lainey Wilson to Perform at NFL Super Bowl 61, Full Details Revealed",
+          "publisher": "Bleacher Report",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3UYjA0fUSAdkrP5e-qPioasMFlFWEr2V0_bNjPPCdYWV-Ebc31cd_Q7cI-_Y"
         }
       ]
     },
     {
-      "query": "adam lambert",
-      "approx_searches": "1000+",
-      "published_at": "2026-12-08T02:40:00Z",
+      "query": "super bowl halftime show",
+      "approx_searches": "2000+",
+      "published_at": "2026-12-08T02:50:00Z",
       "related_news_urls": [
-        "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
-        "https://www.theatermania.com/news/review-raul-esparza-brings-sexy-back-to-broadway-in-galileo_1861356/",
-        "https://newyorktheater.me/2026/12/06/galileo-broadway-review/"
+        "https://www.34st.com/article/2026/12/jay-z-super-bowl-superbowl-beyonce-oldhead-rap-halftime-show-danielle-jason",
+        "https://everything-pr.com/roc-nation-super-bowl-halftime",
+        "https://www.hercampus.com/school/ucf/jay-z-set-to-headline-super-bowl-halftime/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRAK0KvJ8rywPyEd-q-6Zpc1mq-3fVLsQneFyOsE4qwrJthcP2AG4mXPq14Y8",
-      "image_credit": "The New York Times",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkyFgx0nqxmsDC_-Ox-mWWPubBzOeL3XWymXdMccHUmE8GTrxMGaemwDb8mMc",
+      "image_credit": "34th Street Magazine",
       "news": [
         {
-          "url": "https://www.nytimes.com/2026/12/06/theater/galileo-review-raul-esparza.html",
-          "title": "‘Galileo’ Review: Frontman of the Universe, Heretic, or Both?",
-          "publisher": "The New York Times",
+          "url": "https://www.34st.com/article/2026/12/jay-z-super-bowl-superbowl-beyonce-oldhead-rap-halftime-show-danielle-jason",
+          "title": "Allow Him to Reintroduce Himself",
+          "publisher": "34th Street Magazine",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRAK0KvJ8rywPyEd-q-6Zpc1mq-3fVLsQneFyOsE4qwrJthcP2AG4mXPq14Y8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkyFgx0nqxmsDC_-Ox-mWWPubBzOeL3XWymXdMccHUmE8GTrxMGaemwDb8mMc"
         },
         {
-          "url": "https://www.theatermania.com/news/review-raul-esparza-brings-sexy-back-to-broadway-in-galileo_1861356/",
-          "title": "Review: Raúl Esparza Brings Sexy Back to Broadway in Galileo",
-          "publisher": "TheaterMania",
+          "url": "https://everything-pr.com/roc-nation-super-bowl-halftime",
+          "title": "Roc Nation Super Bowl Halftime PR: Jay-Z Headlines Feb. 14",
+          "publisher": "Everything-PR",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVajyvD453hL8v1t0mMLJ2MJd5S3ifwdN4C6lxVHkjbx3QjjpzL0L-0muq9XY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0P2khazwdBGOxMh2UucRakIxKq5-6aLIQxPO0qJOTQxLsba4O81of9pDrCIE"
         },
         {
-          "url": "https://newyorktheater.me/2026/12/06/galileo-broadway-review/",
-          "title": "Galileo Broadway Review",
-          "publisher": "newyorktheater.me",
+          "url": "https://www.hercampus.com/school/ucf/jay-z-set-to-headline-super-bowl-halftime/",
+          "title": "Jay-Z Set to Headline Super Bowl Halftime Show",
+          "publisher": "Her Campus",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTDpM3ZAc8K_AgIuET_DXG6aqkUZZNzZaHr2t_RrfWW6-Pcjg-wXrjZGhHzG8"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLCFTqhzeuf8XRok0xLdzygdPaWccQ6p4PrvWyX_vOnuXDxeb01wAUPEn5fKA"
         }
       ]
     },
     {
-      "query": "macaulay culkin",
+      "query": "doomsday tickets",
       "approx_searches": "2000+",
-      "published_at": "2026-12-08T02:30:00Z",
+      "published_at": "2026-12-08T02:50:00Z",
       "related_news_urls": [
-        "https://people.com/home-alone-behind-the-scenes-facts-you-didnt-know-12238648",
-        "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
-        "https://sports.yahoo.com/nfl/articles/little-steven-just-realized-bengals-140458893.html"
+        "https://www.imdb.com/title/tt21357150/mediaviewer/rm168356098/",
+        "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel",
+        "https://gizmodo.com/just-do-your-own-avengers-doomsday-prep-2000849362"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9t_Cps91yWs4UGc10oDI2uaJgxB82xvhpFU7jsj2mSMGHqs_wWaAarFmqSY0",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8oZ5p0qS098xYk6LOeX7NIofIbHbuUehWYBjWCb3KgwNNNU5gw7aeNOgzawU",
+      "image_credit": "IMDb",
+      "news": [
+        {
+          "url": "https://www.imdb.com/title/tt21357150/mediaviewer/rm168356098/",
+          "title": "Avengers: Doomsday (2026)",
+          "publisher": "IMDb",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8oZ5p0qS098xYk6LOeX7NIofIbHbuUehWYBjWCb3KgwNNNU5gw7aeNOgzawU"
+        },
+        {
+          "url": "https://www.theringer.com/2026/12/04/marvel/the-real-avengers-doomsday-watch-guide-mcu-marvel",
+          "title": "The Real ‘Avengers: Doomsday’ Watch Guide",
+          "publisher": "The Ringer",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvx08_x9GCQeiYFhy93gFQulZvhhK7tVQ6ULNCStVacziaRx1U1g3EsgOIyLc"
+        },
+        {
+          "url": "https://gizmodo.com/just-do-your-own-avengers-doomsday-prep-2000849362",
+          "title": "Your 'Avengers: Doomsday' Prep is Whatever You Want It to Be",
+          "publisher": "Gizmodo",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXZto4mZw0GPuUCOJnc5bV1hnTnNY8b4Gfdzd3aEGnlYum-FF21rccrAQwlS0"
+        }
+      ]
+    },
+    {
+      "query": "jason kelce",
+      "approx_searches": "500+",
+      "published_at": "2026-12-08T02:50:00Z",
+      "related_news_urls": [
+        "https://people.com/jason-kelce-goes-on-explicit-rant-slamming-nfl-thanksgiving-eve-games-12324369",
+        "https://www.imdb.com/news/ni66139497/?ref_=nwc_art_perm",
+        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jason-kelce-is-boycotting-the-thanksgiving-eve-label-for-the-new-wednesday-night-nfl-window"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQrzCNL4Umy0A8IsAf06LuWb4WmY4b8yDTBHuF8InaF3LFXsc8MxTvRnJlwXI",
       "image_credit": "People.com",
       "news": [
         {
-          "url": "https://people.com/home-alone-behind-the-scenes-facts-you-didnt-know-12238648",
-          "title": "23 ‘Home Alone’ Behind-The-Scenes Facts You Didn’t Know That Make the Movie Even Better",
+          "url": "https://people.com/jason-kelce-goes-on-explicit-rant-slamming-nfl-thanksgiving-eve-games-12324369",
+          "title": "Jason Kelce Goes on Explicit Rant Slamming Thanksgiving Eve After NFL Game",
           "publisher": "People.com",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9t_Cps91yWs4UGc10oDI2uaJgxB82xvhpFU7jsj2mSMGHqs_wWaAarFmqSY0"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQrzCNL4Umy0A8IsAf06LuWb4WmY4b8yDTBHuF8InaF3LFXsc8MxTvRnJlwXI"
         },
         {
-          "url": "https://ca.style.yahoo.com/today-years-old-fans-notice-213154321.html",
-          "title": "\"I Was Today Years Old\": Fans Notice Hidden Clue In ‘Home Alone' That Reveals Why Kevin Got Left Behind",
-          "publisher": "Yahoo Lifestyle Canada",
+          "url": "https://www.imdb.com/news/ni66139497/?ref_=nwc_art_perm",
+          "title": "Jason Kelce Slams NFL & Netflix in Expletive-Filled Rant About Thanksgiving Eve",
+          "publisher": "IMDb",
           "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbJXzrJD7jqoNZqxhSNSYeEQqlDgF-zttly7rpzOk1wyYWUhSukAAT7JFf5gY"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRAmrWl8Ia1nr5Ta6AfCrh321Os2pE65IL41xhxiv1a3IiWYhdM0jab8s9eUYI"
         },
         {
-          "url": "https://sports.yahoo.com/nfl/articles/little-steven-just-realized-bengals-140458893.html",
-          "title": "Little Steven just realized Bengals’ Joe Burrow and Macaulay Culkin look alike",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzP2WQ1x-PqX7OzKga240cqDFQ2N1dQ35wsLkyEqg1KHUjOhLlNvBYH2T9vps"
-        }
-      ]
-    },
-    {
-      "query": "boomer esiason",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T02:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/kayvon-thibodeaux-horrendous-doesn-t-001342814.html",
-        "https://www.audacy.com/wfan/video/boomer-went-off-on-kayvon-thibodeaux-xc37mr2",
-        "https://www.hitc.com/invisible-new-york-giants-fans-rage-at-struggling-defensive-star-who-was-outplayed-by-von-miller/"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3ZtiLJWr2Yn37sAVfHBmsMln_1d2z_nhQ9XpJ6_sHA-LGbYG9cAN92QlPLFM",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/kayvon-thibodeaux-horrendous-doesn-t-001342814.html",
-          "title": "‘Kayvon Thibodeaux Is Horrendous,’ ‘He Doesn’t Do Anything’ — Ex-NFL MVP Doesn’t Hold Back on Giants’ Defense After Week 13 Loss vs. 49ers",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3ZtiLJWr2Yn37sAVfHBmsMln_1d2z_nhQ9XpJ6_sHA-LGbYG9cAN92QlPLFM"
-        },
-        {
-          "url": "https://www.audacy.com/wfan/video/boomer-went-off-on-kayvon-thibodeaux-xc37mr2",
-          "title": "Boomer WENT OFF on Kayvon Thibodeaux",
-          "publisher": "Audacy",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgj-zRw5oRhbCfEZwUlnvNeoVALCh6gEVl4_wf17Asu2Rgm6VdWy8_xlyPgS4"
-        },
-        {
-          "url": "https://www.hitc.com/invisible-new-york-giants-fans-rage-at-struggling-defensive-star-who-was-outplayed-by-von-miller/",
-          "title": "'Invisible' - New York Giants fans rage at struggling defensive star who was outplayed by Von Miller",
-          "publisher": "HITC",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFs5K-eMhjU5VnKrYfRLRC2KxLDdGLXuP3pMMhFCjEBDbEtzinVNoq9McXCLw"
-        }
-      ]
-    },
-    {
-      "query": "skip bayless",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T02:30:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gio-lopezs-transfer-to-wake-forest-from-bill-belichicks-unc-pays-off",
-        "https://www.usatoday.com/story/sports/high-school/football/2026/12/05/gio-lopez-acc-champion-wake-forest-qb-played-high-school-football/93104911007/",
-        "https://www.wxii12.com/article/wake-forest-gio-lopez-interview-acc-championship/74618072"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5Y3NYFgfxp9LO7cw9uBtKmuuN-pLUtnzk1tcHUzJtZg01zO58um1orySD600",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gio-lopezs-transfer-to-wake-forest-from-bill-belichicks-unc-pays-off",
-          "title": "Gio Lopez’s transfer to Wake Forest from Bill Belichick’s UNC pays off",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jason-kelce-is-boycotting-the-thanksgiving-eve-label-for-the-new-wednesday-night-nfl-window",
+          "title": "Jason Kelce is boycotting the \"Thanksgiving Eve\" label for the new Wednesday night NFL window",
           "publisher": "NBC Sports",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5Y3NYFgfxp9LO7cw9uBtKmuuN-pLUtnzk1tcHUzJtZg01zO58um1orySD600"
-        },
-        {
-          "url": "https://www.usatoday.com/story/sports/high-school/football/2026/12/05/gio-lopez-acc-champion-wake-forest-qb-played-high-school-football/93104911007/",
-          "title": "Gio Lopez high school: Where ACC champion Wake Forest QB played high school football",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx_tATe3sfRE65eaIlizCSzeKbcVRqhf0CcpyS0smRIx970SEg31hZMkPqdYo"
-        },
-        {
-          "url": "https://www.wxii12.com/article/wake-forest-gio-lopez-interview-acc-championship/74618072",
-          "title": "Wake Forest star QB Gio Lopez opens up about what shaped him as an athlete",
-          "publisher": "WXII",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5ea4V9sPkLZY0AsZyBnfP7pHsQaJg5xG8tZgWcz-8HDdO9IZWUhDnecn6fnM"
-        }
-      ]
-    },
-    {
-      "query": "brian fleury",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T02:30:00Z",
-      "related_news_urls": [
-        "https://sports.yahoo.com/nfl/articles/seattle-seahawks-mike-mcdaniel-brian-214927914.html",
-        "https://www.profootballrumors.com/2026/12/seahawks-oc-brian-fleury-on-hot-seat",
-        "https://www.fieldgulls.com/seattle-seahawks-discussion/181372/seahawks-reporter-andrew-destin-weighs-in-brian-fleury-future-inflection-point"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl6h_wPPN31mM3EKD0iJfQKuKZSTKh6xILJXl2Jg8aJgEJOY5X_-THDxA7i7I",
-      "image_credit": "Yahoo Sports",
-      "news": [
-        {
-          "url": "https://sports.yahoo.com/nfl/articles/seattle-seahawks-mike-mcdaniel-brian-214927914.html",
-          "title": "Seattle Seahawks: Mike McDaniel or Brian Fleury for Offensive Coordinator?",
-          "publisher": "Yahoo Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl6h_wPPN31mM3EKD0iJfQKuKZSTKh6xILJXl2Jg8aJgEJOY5X_-THDxA7i7I"
-        },
-        {
-          "url": "https://www.profootballrumors.com/2026/12/seahawks-oc-brian-fleury-on-hot-seat",
-          "title": "Seahawks OC Brian Fleury On Hot Seat?",
-          "publisher": "ProFootballRumors.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStlDsrkZXJNPY6lIn-mbG_YQ0EZ88OchJq2HYw-t3_uwzmBSN_h8hF4MW-Meo"
-        },
-        {
-          "url": "https://www.fieldgulls.com/seattle-seahawks-discussion/181372/seahawks-reporter-andrew-destin-weighs-in-brian-fleury-future-inflection-point",
-          "title": "Seahawks beat reporter: ‘I just don’t see’ how Brian Fleury comes back next year",
-          "publisher": "Field Gulls",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSssijac983SlhzsKSR3KeQkZa_aEzKr2NbrvEw0seNa7a0dm9Xa31C4KNXGEs"
-        }
-      ]
-    },
-    {
-      "query": "coby white",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T02:30:00Z",
-      "related_news_urls": [
-        "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/mia-starts-mitchell-klay-larsson-portis-bam",
-        "https://www.livescore.com/en/news/football/mls/finally-back-dennis-schrder-set-for-charlotte-hornets-comeback-goal/",
-        "https://www.rotowire.com/basketball/headlines/coby-white-injury-might-not-play-monday-542547"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCH6Xs9O8ZcIEU49RRuTllskVgeQcY5_6t0KKUnqSBbRGRIMc-WTPMaaQle_8",
-      "image_credit": "NBC Sports",
-      "news": [
-        {
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/mia-starts-mitchell-klay-larsson-portis-bam",
-          "title": "MIA starts Mitchell, Klay, Larsson, Portis, Bam",
-          "publisher": "NBC Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCH6Xs9O8ZcIEU49RRuTllskVgeQcY5_6t0KKUnqSBbRGRIMc-WTPMaaQle_8"
-        },
-        {
-          "url": "https://www.livescore.com/en/news/football/mls/finally-back-dennis-schrder-set-for-charlotte-hornets-comeback-goal/",
-          "title": "\"Finally back\": Dennis Schröder set for Charlotte Hornets comeback",
-          "publisher": "LiveScore",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHw9IyT0aK7_pPJDUM4lXu2msDkp4MWkAsAElSsnc0Icl0HtGJVI6TK29FhMo"
-        },
-        {
-          "url": "https://www.rotowire.com/basketball/headlines/coby-white-injury-might-not-play-monday-542547",
-          "title": "Coby White Injury: Might not play Monday",
-          "publisher": "RotoWire",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEAY_7Rk_ZZreANgtRlFse59cEVw6EU-HNOI2IMTC-A-CH-Jcxj48X_5Avtxk"
-        }
-      ]
-    },
-    {
-      "query": "luke evangelista",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T02:30:00Z",
-      "related_news_urls": [
-        "https://www.nhl.com/devils/video/evangelista-post-raw-12-3-26-6409245256112",
-        "https://www.fantasypros.com/nhl/news/625034/luke-evangelista-scores-two-goals-saturdays-win-over-penguins.php",
-        "https://www.espn.com/video/clip/_/id/50696432/luke-evangelista-lights-lamp-devils"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgzkU6N6fhq0rp-n0c9bFyA5c5XQlzbuM0Te0b6rUTOp7om4xm-hBg0EtXIr4",
-      "image_credit": "NHL.com",
-      "news": [
-        {
-          "url": "https://www.nhl.com/devils/video/evangelista-post-raw-12-3-26-6409245256112",
-          "title": "Evangelista | POST-RAW 12.3.26",
-          "publisher": "NHL.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgzkU6N6fhq0rp-n0c9bFyA5c5XQlzbuM0Te0b6rUTOp7om4xm-hBg0EtXIr4"
-        },
-        {
-          "url": "https://www.fantasypros.com/nhl/news/625034/luke-evangelista-scores-two-goals-saturdays-win-over-penguins.php",
-          "title": "Luke Evangelista scores two goals in Saturday's win over Penguins",
-          "publisher": "FantasyPros",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtYS_oUyLPojOx7Vaz4YC1hMI1WDkUwB-nVFm3j9qC1DWjV5NArLcbLocKOv4"
-        },
-        {
-          "url": "https://www.espn.com/video/clip/_/id/50696432/luke-evangelista-lights-lamp-devils",
-          "title": "Luke Evangelista lights the lamp for Devils",
-          "publisher": "ESPN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYZpGjDBU9LeT-uJWCWriYA4dFZ82bGBPnA0Wvo-TnfmighM8MhkFyRXpCy6s"
-        }
-      ]
-    },
-    {
-      "query": "alabama state basketball",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T02:30:00Z",
-      "related_news_urls": [
-        "https://www.sportsgambler.com/betting-tips/basketball/alabama-state-hornets-vs-oklahoma-sooners-prediction-odds-2026-12-07/",
-        "https://www.bleachernation.com/picks/2026/12/07/swac-basketball-predictions-computer-picks-and-best-bets-december-8/",
-        "https://bvmsports.com/2026/12/06/sooners-return-to-action-monday-against-alabama-state/"
-      ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w",
-      "image_credit": "Sportsgambler",
-      "news": [
-        {
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/alabama-state-hornets-vs-oklahoma-sooners-prediction-odds-2026-12-07/",
-          "title": "Alabama State vs Oklahoma Prediction, Picks & Odds | 07 Dec 2026",
-          "publisher": "Sportsgambler",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoFIzuwYVdIUp8rPuEEdXTpoKrvUh2FfH4Ugs0vagYDF51P3fqfy4vAQs1_w"
-        },
-        {
-          "url": "https://www.bleachernation.com/picks/2026/12/07/swac-basketball-predictions-computer-picks-and-best-bets-december-8/",
-          "title": "SWAC Basketball Predictions, Computer Picks and Best Bets | December 8",
-          "publisher": "Bleacher Nation",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp7KQtZmbabYna2kjo1o4ZEX_LAiFWaEqHDkEYt1twqCEYr4Wz-kESJ0A3E1I"
-        },
-        {
-          "url": "https://bvmsports.com/2026/12/06/sooners-return-to-action-monday-against-alabama-state/",
-          "title": "Sooners Return to Action Monday Against Alabama State",
-          "publisher": "BVM Sports",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOM-cJnoEfvSY5zZM8Ce10S1Xn3PKTm5DxAT9r4rcvfHYn71TWrxn0tLFYr3s"
-        }
-      ]
-    },
-    {
-      "query": "christine selling sunset",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T02:30:00Z",
-      "related_news_urls": [
-        "https://www.realtor.com/news/reality-tv/selling-sunset-christine-quinn-opens-up-engagement-thomas-mcgarrity/",
-        "https://www.scmp.com/magazines/style/people/celebrities/article/3377135/meet-christine-quinns-fiance-thomas-mcgarrity-who-proposed-selling-sunset",
-        "https://www.usmagazine.com/celebrity-news/news/selling-sunsets-christine-quinn-breaks-silence-on-tommy-engagement/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGyQK1zKCueqnYtqUu6xjCvRq8riQ_kNi_Ua0AgLYjkK9gUhD6qNozazsXcrQ",
-      "image_credit": "Realtor.com",
-      "news": [
-        {
-          "url": "https://www.realtor.com/news/reality-tv/selling-sunset-christine-quinn-opens-up-engagement-thomas-mcgarrity/",
-          "title": "‘Selling Sunset’ Star Christine Quinn Shares Sweet Details of Thomas McGarrity’s Proposal—and Reveals Why Her Ongoing Divorce Gave Her Pause",
-          "publisher": "Realtor.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGyQK1zKCueqnYtqUu6xjCvRq8riQ_kNi_Ua0AgLYjkK9gUhD6qNozazsXcrQ"
-        },
-        {
-          "url": "https://www.scmp.com/magazines/style/people/celebrities/article/3377135/meet-christine-quinns-fiance-thomas-mcgarrity-who-proposed-selling-sunset",
-          "title": "Meet Selling Sunset Christine Quinn’s fiancé, Thomas McGarrity",
-          "publisher": "South China Morning Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT60bz7NNFcOtU_PHhjRKkZrq5vLsEizoqFRLBmb4949fgBQYpQH7k_kEMC6pY"
-        },
-        {
-          "url": "https://www.usmagazine.com/celebrity-news/news/selling-sunsets-christine-quinn-breaks-silence-on-tommy-engagement/",
-          "title": "Selling Sunset’s Christine Quinn Breaks Silence on Thomas McGarrity Engagement: ‘Wasn’t Expecting It’",
-          "publisher": "Us Weekly",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9FtRk7OrhL56zK--5OJD6cLihltHwL0_G3aBNvRw0wdFy1SoLE863PsgQyGs"
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlWDau2RRUTl86rhRlDM4B9B6YjimTVr6N9PEOc7qTUw1fIDJ0OQT_MEkfbZE"
         }
       ]
     }
