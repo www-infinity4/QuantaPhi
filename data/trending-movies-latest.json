@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Google Trends RSS + publisher trailer RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
-  "checked_at": "2026-12-08T19:03:36.468066Z",
+  "checked_at": "2026-12-08T19:32:47.373266Z",
   "source_note": "Google trending titles are independently matched to source-backed trailer uploads. Other cards are labelled NEW TRAILER, not Google-trending. These are previews, not full movies.",
   "items": [
     {
@@ -68,6 +68,30 @@
       "trend_checked_at": "2026-11-26T22:31:16.309606Z",
       "trend_published_at": "2026-11-26T22:00:00Z",
       "approx_searches": "5000+"
+    },
+    {
+      "id": "9Cw2CDgLW0k",
+      "title": "Avengers: Doomsday",
+      "video_id": "9Cw2CDgLW0k",
+      "video_title": "Avengers: Doomsday Teaser - In Theaters December 18",
+      "kind": "trailer",
+      "publisher": "Rotten Tomatoes Trailers",
+      "published_at": "2026-12-08T19:14:44Z",
+      "source_url": "https://www.youtube.com/watch?v=9Cw2CDgLW0k",
+      "poster": "https://i.ytimg.com/vi/9Cw2CDgLW0k/hqdefault.jpg",
+      "google_trending": false
+    },
+    {
+      "id": "DC8LYmFn3TY",
+      "title": "THE SPIRAL",
+      "video_id": "DC8LYmFn3TY",
+      "video_title": "THE SPIRAL | Official Trailer",
+      "kind": "trailer",
+      "publisher": "Warner Bros. Pictures",
+      "published_at": "2026-12-08T19:12:52Z",
+      "source_url": "https://www.youtube.com/watch?v=DC8LYmFn3TY",
+      "poster": "https://i.ytimg.com/vi/DC8LYmFn3TY/hqdefault.jpg",
+      "google_trending": false
     },
     {
       "id": "CVxuMYuRXzQ",
