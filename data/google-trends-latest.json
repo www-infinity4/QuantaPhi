@@ -3,9 +3,211 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T14:01:15.317452Z",
+  "checked_at": "2026-12-08T14:30:56.687720Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
+    {
+      "query": "jon ossoff",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T14:10:00Z",
+      "related_news_urls": [
+        "https://www.nbcnews.com/politics/2026-elections/new-york-governor-results",
+        "https://www.nbcnews.com/politics/2026-elections/los-angeles-mayor-results",
+        "https://www.nbcnews.com/politics/2026-elections/illinois-senate-results"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWb8H6X0FhNk8uJkEx7OxW47bgT7_Gplmw6_1vPaKK5zq8VE_6m3dT6qS6cDM",
+      "image_credit": "NBC News",
+      "news": [
+        {
+          "url": "https://www.nbcnews.com/politics/2026-elections/new-york-governor-results",
+          "title": "New York Governor Midterm Election 2026: Live Results",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWb8H6X0FhNk8uJkEx7OxW47bgT7_Gplmw6_1vPaKK5zq8VE_6m3dT6qS6cDM"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/2026-elections/los-angeles-mayor-results",
+          "title": "Los Angeles Mayor Election 2026 Live Results: Nithya Raman Wins",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpACeNlIDZqn8FjNEOqFc4lODNkXX-l4d4sluefv1HQUujuvBYchVkvWEGlJA"
+        },
+        {
+          "url": "https://www.nbcnews.com/politics/2026-elections/illinois-senate-results",
+          "title": "Illinois U.S. Senate Midterm Election 2026: Live Results",
+          "publisher": "NBC News",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk8d5dFxNuYzeU94IwS1tN2ChqR1FIFC7rQkGPPICuTRriaIU3a6mz_Ptjkzo"
+        }
+      ]
+    },
+    {
+      "query": "renaissance",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T14:10:00Z",
+      "related_news_urls": [
+        "https://www.houstonchronicle.com/news/houston-texas/trending/article/renfest-dead-bats-sold-22566392.php",
+        "https://www.kcentv.com/article/news/local/texas/dead-bats-sale-texas-renaissance-festival-vendor/500-f5ab78da-dd08-4e5c-be43-6f6cd7d4c445",
+        "https://www.audacy.com/jackontheweb/latest/texas-game-warden-seize-dead-bats-being-sold-at-the-texas-renaissance-festival"
+      ],
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSplj1mhWndZNns7aKsgd07CLwN007WZWZXJSZqzhZWqymy3HnaUlGhqW_qnPM",
+      "image_credit": "Houston Chronicle",
+      "news": [
+        {
+          "url": "https://www.houstonchronicle.com/news/houston-texas/trending/article/renfest-dead-bats-sold-22566392.php",
+          "title": "Game wardens seized dead bats being sold at Texas Renaissance Festival",
+          "publisher": "Houston Chronicle",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSplj1mhWndZNns7aKsgd07CLwN007WZWZXJSZqzhZWqymy3HnaUlGhqW_qnPM"
+        },
+        {
+          "url": "https://www.kcentv.com/article/news/local/texas/dead-bats-sale-texas-renaissance-festival-vendor/500-f5ab78da-dd08-4e5c-be43-6f6cd7d4c445",
+          "title": "Dead bats? That's what game wardens said was being sold by a vendor at the Texas Renaissance Festival",
+          "publisher": "kcentv.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJ_DyJgMOovr3RLfw1KnMiWDgQy6W-ssIo4ZNYJM2TU3nbjIZkCpnrJyHHdtg"
+        },
+        {
+          "url": "https://www.audacy.com/jackontheweb/latest/texas-game-warden-seize-dead-bats-being-sold-at-the-texas-renaissance-festival",
+          "title": "Texas Game Warden seize dead bats being sold at the Texas Renaissance Festival",
+          "publisher": "Audacy",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHQYFHqQeBcPaGwA3x7XchpHs4063rrilBF3hZVpxTxsd95Zm_weEJIuWmSoQ"
+        }
+      ]
+    },
+    {
+      "query": "lake powell reservoir rise storms",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T14:00:00Z",
+      "related_news_urls": [
+        "https://www.usatoday.com/story/news/nation/2026/12/08/lake-powell-levels-fall-rain-climate-change/93129194007/",
+        "https://www.newsweek.com/lake-powell-jumps-in-record-surgebut-drought-crisis-isnt-over-12795461",
+        "https://goldrushcam.com/sierrasuntimes/index.php/news/local-news/84046-noaa-a-remarkable-autumn-for-lake-powell-but-recovery-remains-a-long-way-off"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROPkSizrOiXwVznBjvEYY_7wJRnM-dP-haQLulPngVBt11kWVfzoyb5aaFNIM",
+      "image_credit": "USA Today",
+      "news": [
+        {
+          "url": "https://www.usatoday.com/story/news/nation/2026/12/08/lake-powell-levels-fall-rain-climate-change/93129194007/",
+          "title": "Lake Powell gets much-needed boost from fall rains. But there's a catch",
+          "publisher": "USA Today",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROPkSizrOiXwVznBjvEYY_7wJRnM-dP-haQLulPngVBt11kWVfzoyb5aaFNIM"
+        },
+        {
+          "url": "https://www.newsweek.com/lake-powell-jumps-in-record-surgebut-drought-crisis-isnt-over-12795461",
+          "title": "Lake Powell Jumps in Record Surge—But Drought Crisis Isn’t Over",
+          "publisher": "Newsweek",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQVAzDXEEQSFSHvNtTzEVZHHQrxDs0PuEv8GRvf96O8t67kN-fT5fw9C09hpZc"
+        },
+        {
+          "url": "https://goldrushcam.com/sierrasuntimes/index.php/news/local-news/84046-noaa-a-remarkable-autumn-for-lake-powell-but-recovery-remains-a-long-way-off",
+          "title": "NOAA: A Remarkable Autumn for Lake Powell, But Recovery Remains a Long Way Off",
+          "publisher": "Sierra Sun Times",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZpa6rnb4W7Idqv3a7INlZtlkFSvtrX8zuY1S1bJS0v1G7V88AOhHtcfV0OSg"
+        }
+      ]
+    },
+    {
+      "query": "chicago marathon",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T14:00:00Z",
+      "related_news_urls": [
+        "https://www.the-independent.com/travel/north-america/usa/illinois/chicago-marathon-city-break-guide-b3087385.html",
+        "https://www.nbcchicago.com/news/sports/chicago-marathon/chicago-marathon-lottery-runners-to-find-out-if-they-were-picked-for-2027-race/4026009/"
+      ],
+      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-XoThtAWe6aVXHWG1jVADE243Q_8Ft6-egFekYMdLmrhga24RJ3HhZbnOsVk",
+      "image_credit": "The Independent",
+      "news": [
+        {
+          "url": "https://www.the-independent.com/travel/north-america/usa/illinois/chicago-marathon-city-break-guide-b3087385.html",
+          "title": "How running the Chicago marathon made me fall in love with this Midwest city",
+          "publisher": "The Independent",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-XoThtAWe6aVXHWG1jVADE243Q_8Ft6-egFekYMdLmrhga24RJ3HhZbnOsVk"
+        },
+        {
+          "url": "https://www.nbcchicago.com/news/sports/chicago-marathon/chicago-marathon-lottery-runners-to-find-out-if-they-were-picked-for-2027-race/4026009/",
+          "title": "Chicago Marathon lottery: Runners to find out if they were picked for 2027 race",
+          "publisher": "NBC 5 Chicago",
+          "description": "",
+          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDdVZmMX-oHYqx8-SO87jqZHZIXd9VMWBj-CWMQKz1XrL8bzZTIXqLCYIeax4"
+        }
+      ]
+    },
+    {
+      "query": "the hacker news",
+      "approx_searches": "200+",
+      "published_at": "2026-12-08T14:00:00Z",
+      "related_news_urls": [
+        "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "https://www.technology.org/2026/12/08/linux-kernel-cve-2026-143532-unprivileged-tcp-port-hijack-so-reuseport/",
+        "https://appdevelopermagazine.com/linux-tcp-port-hijack-flaw/"
+      ],
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx_4VTVJgxqk9bMR42KJUHXl_wjBuKMWU6lmw8pbFnFmyR8bGBaB7rUjIkz8g",
+      "image_credit": "The Hacker News",
+      "news": [
+        {
+          "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+          "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+          "publisher": "The Hacker News",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx_4VTVJgxqk9bMR42KJUHXl_wjBuKMWU6lmw8pbFnFmyR8bGBaB7rUjIkz8g"
+        },
+        {
+          "url": "https://www.technology.org/2026/12/08/linux-kernel-cve-2026-143532-unprivileged-tcp-port-hijack-so-reuseport/",
+          "title": "Linux Kernel Bug From 2017 Lets Unprivileged Users Hijack TCP Ports",
+          "publisher": "Technology Org",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4ZnQhuiX-RPJsJJ6wlMOnbHILDQu6Paw3YFemVj8WIqW9Yb49_jpdzRJQhsw"
+        },
+        {
+          "url": "https://appdevelopermagazine.com/linux-tcp-port-hijack-flaw/",
+          "title": "Linux TCP Port Hijack Flaw",
+          "publisher": "App Developer Magazine",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO67yVc4Sq2B6vxSXk_Tznm2qrH29V50-aEEnqumeRjq62duwxDXOJNwHkbSI"
+        }
+      ]
+    },
+    {
+      "query": "musician",
+      "approx_searches": "10000+",
+      "published_at": "2026-12-08T13:50:00Z",
+      "related_news_urls": [
+        "https://www.pennlive.com/entertainment/2026/12/beloved-rock-musician-founder-of-iconic-band-retiring-after-40-years-its-time.html",
+        "https://www.nacionale.com/en/articles/is-big-head-todd-bassist-retiring-rob-squires-leaves-band-after-40-years",
+        "https://cwibc.co.id/en/squires-retires-gabriel-music-legacy"
+      ],
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhvd7vTPLcA_incfvzRHeTwFkyieKWeslVe1EMlujEyHpmrUmwGDcd9v_WgtI",
+      "image_credit": "PennLive.com",
+      "news": [
+        {
+          "url": "https://www.pennlive.com/entertainment/2026/12/beloved-rock-musician-founder-of-iconic-band-retiring-after-40-years-its-time.html",
+          "title": "Beloved rock musician, founder of iconic band, retiring after 40 years: ‘It’s time’",
+          "publisher": "PennLive.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhvd7vTPLcA_incfvzRHeTwFkyieKWeslVe1EMlujEyHpmrUmwGDcd9v_WgtI"
+        },
+        {
+          "url": "https://www.nacionale.com/en/articles/is-big-head-todd-bassist-retiring-rob-squires-leaves-band-after-40-years",
+          "title": "Is Big Head Todd's bassist retiring? Yes, Rob Squires is leaving the band after 40 years",
+          "publisher": "Nacionale",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRz4jGPxq1OKysUw0yCWf28xQMdSFxypbBZFO7k16KekHF2cl-4iui5rRdDptM"
+        },
+        {
+          "url": "https://cwibc.co.id/en/squires-retires-gabriel-music-legacy",
+          "title": "Rob Squires Retires as Peter Gabriel Highlights Music Legacy",
+          "publisher": "cwibc.co.id",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWYkcE2YoqKmcKuYY9bCIIMXV3O49zfHOuTuofLEZqyv7ZJuNUGNp0ga_5s74"
+        }
+      ]
+    },
     {
       "query": "nicky hilton",
       "approx_searches": "200+",
@@ -46,26 +248,26 @@
       "approx_searches": "200+",
       "published_at": "2026-12-08T13:30:00Z",
       "related_news_urls": [
-        "https://www.nascar.com/news-media/2026/12/08/supercars-champion-broc-feeney-joins-rfk-racing-under-multiyear-agreement/",
         "https://www.jayski.com/2026/12/08/reigning-supercars-champion-broc-feeney-to-drive-rfk-racings-no-99-car-in-2027/",
+        "https://www.nascar.com/news-media/2026/12/08/supercars-champion-broc-feeney-joins-rfk-racing-under-multiyear-agreement/",
         "https://www.supercars.com/news/supercars-news-2026-broc-feeney-nascar-deal-full-time-contract-explained-2028-future-triple-eight-driver"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4GZzbQRvnP7tSBEjnDcV7WO-Z9_LZJM0LjS6Z1_ty1G_PUP117RPJu-PzTqw",
-      "image_credit": "NASCAR.com",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIM2xpnZ3XH5bw-gK2Y2UXA7dtfFYqq_L6dXDPPB2-y4EYd-XKLuYWxaEu4s",
+      "image_credit": "Jayski",
       "news": [
-        {
-          "url": "https://www.nascar.com/news-media/2026/12/08/supercars-champion-broc-feeney-joins-rfk-racing-under-multiyear-agreement/",
-          "title": "Supercars champion Broc Feeney joins RFK Racing under multiyear agreement",
-          "publisher": "NASCAR.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4GZzbQRvnP7tSBEjnDcV7WO-Z9_LZJM0LjS6Z1_ty1G_PUP117RPJu-PzTqw"
-        },
         {
           "url": "https://www.jayski.com/2026/12/08/reigning-supercars-champion-broc-feeney-to-drive-rfk-racings-no-99-car-in-2027/",
           "title": "Reigning Supercars Champion Broc Feeney to drive RFK Racing’s No. 99 car in 2027",
           "publisher": "Jayski",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxIM2xpnZ3XH5bw-gK2Y2UXA7dtfFYqq_L6dXDPPB2-y4EYd-XKLuYWxaEu4s"
+        },
+        {
+          "url": "https://www.nascar.com/news-media/2026/12/08/supercars-champion-broc-feeney-joins-rfk-racing-under-multiyear-agreement/",
+          "title": "Supercars champion Broc Feeney joins RFK Racing under multiyear agreement",
+          "publisher": "NASCAR.com",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4GZzbQRvnP7tSBEjnDcV7WO-Z9_LZJM0LjS6Z1_ty1G_PUP117RPJu-PzTqw"
         },
         {
           "url": "https://www.supercars.com/news/supercars-news-2026-broc-feeney-nascar-deal-full-time-contract-explained-2028-future-triple-eight-driver",
@@ -81,26 +283,26 @@
       "approx_searches": "500+",
       "published_at": "2026-12-08T13:20:00Z",
       "related_news_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-reveals-arnold-schwarzenegger-053244196.html",
         "https://collider.com/alan-ritchson-runner-action-thriller-reacher-hulu-streaming-december-2026/",
-        "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-makes-case-hollywood-072734957.html",
         "https://beritajejaring.co.id/en/runner-swapped-streaming-hits-2026"
       ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4c2PZYWNDT-dTSiXZmLWDOUYTlYGgd4ucw_qx_Q6jlr93jFEtYxSsWY2owJM",
-      "image_credit": "Collider",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMTCP6_G1dd9wT6zOrEznnjMTEjhOIH3Pa0XeBQX2OxBKi8CXnTnOJvtnibIw",
+      "image_credit": "Yahoo",
       "news": [
+        {
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-reveals-arnold-schwarzenegger-053244196.html",
+          "title": "Alan Ritchson Reveals How Arnold Schwarzenegger Proves an Old Mantra of Heroes Wrong",
+          "publisher": "Yahoo",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMTCP6_G1dd9wT6zOrEznnjMTEjhOIH3Pa0XeBQX2OxBKi8CXnTnOJvtnibIw"
+        },
         {
           "url": "https://collider.com/alan-ritchson-runner-action-thriller-reacher-hulu-streaming-december-2026/",
           "title": "Alan Ritchson’s ‘Reacher’ Replacement Is Officially Hulu’s Action Masterclass",
           "publisher": "Collider",
           "description": "",
           "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4c2PZYWNDT-dTSiXZmLWDOUYTlYGgd4ucw_qx_Q6jlr93jFEtYxSsWY2owJM"
-        },
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-makes-case-hollywood-072734957.html",
-          "title": "Alan Ritchson makes the case as Hollywood’s next Arnold Schwarzenegger after Reacher and comedy",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1qLj_K12_SZ78_YCjO-nYMpebi63ElL_eY-4X2Pli6tfNkqeM_NZAHDOImD4"
         },
         {
           "url": "https://beritajejaring.co.id/en/runner-swapped-streaming-hits-2026",
@@ -116,13 +318,20 @@
       "approx_searches": "200+",
       "published_at": "2026-12-08T13:20:00Z",
       "related_news_urls": [
+        "https://www.redcarpet-fashionawards.com/2026/12/07/vanessa-kirby-goes-big-on-embellishment-for-her-avengers-doomsday-red-carpet-return/",
         "https://www.imdb.com/news/ni66145296/?ref_=int_nwr_6",
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/vanessa-kirby-goes-big-embellishment-185637637.html",
         "https://tbreak.com/vanessa-kirby-sue-storm-fearless-avengers-doomsday/"
       ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZoVbxwKO0kmzJyqeNFFNd5qspHH-N9eAGMVLDz9Ak2mBkMDs-SGI_3esAo8U",
-      "image_credit": "IMDb",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6K1eWzCAkyD2ijtI-ZT6rdfPlD66ZrZjWkJ0sQ8_GLtpYQgrrP78hb4obFxU",
+      "image_credit": "Red Carpet Fashion Awards",
       "news": [
+        {
+          "url": "https://www.redcarpet-fashionawards.com/2026/12/07/vanessa-kirby-goes-big-on-embellishment-for-her-avengers-doomsday-red-carpet-return/",
+          "title": "Vanessa Kirby in McQueen for ‘Avengers: Doomsday’ Fan Event",
+          "publisher": "Red Carpet Fashion Awards",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6K1eWzCAkyD2ijtI-ZT6rdfPlD66ZrZjWkJ0sQ8_GLtpYQgrrP78hb4obFxU"
+        },
         {
           "url": "https://www.imdb.com/news/ni66145296/?ref_=int_nwr_6",
           "title": "Vanessa Kirby Picks Invisible Woman Over the Scarlet Witch in a Hypothetical Fight",
@@ -131,228 +340,11 @@
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZoVbxwKO0kmzJyqeNFFNd5qspHH-N9eAGMVLDz9Ak2mBkMDs-SGI_3esAo8U"
         },
         {
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/vanessa-kirby-goes-big-embellishment-185637637.html",
-          "title": "Vanessa Kirby Goes Big on Embellishment for Her ‘Avengers: Doomsday’ Red Carpet Return",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJoXDjAJuwM2zuQwIkkYNExu7zox0vdcCNn7Medp8FITzmHPG0ATAJW4ZvJXE"
-        },
-        {
           "url": "https://tbreak.com/vanessa-kirby-sue-storm-fearless-avengers-doomsday/",
           "title": "Avengers: Doomsday has a “fearless” Sue Storm, says Kirby",
           "publisher": "tbreak.com",
           "description": "",
           "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEc2KK8E-sBNqwYudQ9Og5NuMW_E3XK7-HZJfRuKS0S_j9X1XvfiW4K9wAdwo"
-        }
-      ]
-    },
-    {
-      "query": "stock market forecast 2027",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T13:20:00Z",
-      "related_news_urls": [
-        "https://finance.yahoo.com/video/ai-capex-slowdown-could-drag-222829012.html",
-        "https://www.morningstar.com/markets/2027-stock-market-outlook-how-position-your-portfolio-stock-selection-gets-trickier",
-        "https://www.bloomberg.com/news/articles/2026-12-02/us-economy-to-grow-at-solid-but-slower-pace-in-2027-as-ai-boom-fades"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv2sEgXFA62mDf9ziNvR8AKL2D9zmperlv_kI5AsPhg29SRM439uZCRndEhuU",
-      "image_credit": "Yahoo Finance",
-      "news": [
-        {
-          "url": "https://finance.yahoo.com/video/ai-capex-slowdown-could-drag-222829012.html",
-          "title": "AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley's Caron",
-          "publisher": "Yahoo Finance",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv2sEgXFA62mDf9ziNvR8AKL2D9zmperlv_kI5AsPhg29SRM439uZCRndEhuU"
-        },
-        {
-          "url": "https://www.morningstar.com/markets/2027-stock-market-outlook-how-position-your-portfolio-stock-selection-gets-trickier",
-          "title": "2027 Stock Market Outlook: The Year AI Makes It or Breaks It",
-          "publisher": "Morningstar",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSpXa1oxNLbDN6B1iz-dZcUWIpMqe6e85aG09dqTZphAvnaKA_9vM0Mk-sSd1o"
-        },
-        {
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/us-economy-to-grow-at-solid-but-slower-pace-in-2027-as-ai-boom-fades",
-          "title": "Wall Street Sees US Growth Slowing in 2027 as AI Boom Fades",
-          "publisher": "Bloomberg",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbHYenyexRr_XiA4AFSsRUHNdMHG6qM63I4l0UoskPd8K5tMc-OhoCibNYepw"
-        }
-      ]
-    },
-    {
-      "query": "alexandria ocasio-cortez",
-      "approx_searches": "2000+",
-      "published_at": "2026-12-08T13:10:00Z",
-      "related_news_urls": [
-        "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president",
-        "https://www.cnn.com/2026/12/08/politics/alexandria-ocascio-cortez-2028-senate-race",
-        "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStqjO0HxCU4_ZyhiBa8D_pMBZwMCMMIox8r6xj_7iad20ZV-YPDmNPv6Ilvc8",
-      "image_credit": "The New York Times",
-      "news": [
-        {
-          "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president",
-          "title": "Live Updates: AOC Will Run for Senate in 2028, Forgoing a Presidential Bid",
-          "publisher": "The New York Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStqjO0HxCU4_ZyhiBa8D_pMBZwMCMMIox8r6xj_7iad20ZV-YPDmNPv6Ilvc8"
-        },
-        {
-          "url": "https://www.cnn.com/2026/12/08/politics/alexandria-ocascio-cortez-2028-senate-race",
-          "title": "Ocasio-Cortez announces 2028 Senate run to replace Schumer",
-          "publisher": "CNN",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS459bPJhEdzSmSetg6H-7EqmfuzcjNOXthyZgitO0c098lPSEPcBGjK3QMWXs"
-        },
-        {
-          "url": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate",
-          "title": "Alexandria Ocasio-Cortez announces run for US Senate in 2028",
-          "publisher": "The Guardian",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTicKktOcgm8Aj0m5shgp4e3R5d6xYNGebAW9OUm-Oyb7zymlQ5-sp8VgKEOP0"
-        }
-      ]
-    },
-    {
-      "query": "tina fey",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T13:10:00Z",
-      "related_news_urls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/anthony-ippolito-golden-globes-nomination-i-play-rocky-1236770894/",
-        "https://www.inquirer.com/arts/golden-globes-2027-nominations-philadelphia-rocky-abbott-elementary-20261207.html",
-        "https://www.usatoday.com/story/entertainment/movies/awards/2026/12/07/anthony-ippolito-golden-globe-nominations-2027/93130815007/"
-      ],
-      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuURFVj6XpePPaO4dU2zdI4oPOvV3zXsJxnrkqqzM0xWjfnA3qS6aZ5oIB8WM",
-      "image_credit": "The Hollywood Reporter",
-      "news": [
-        {
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/anthony-ippolito-golden-globes-nomination-i-play-rocky-1236770894/",
-          "title": "Anthony Ippolito Receives First Golden Globe Nomination for ‘I Play Rocky’ 50 Years After Sylvester Stallone Was Nominated for ‘Rocky’",
-          "publisher": "The Hollywood Reporter",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuURFVj6XpePPaO4dU2zdI4oPOvV3zXsJxnrkqqzM0xWjfnA3qS6aZ5oIB8WM"
-        },
-        {
-          "url": "https://www.inquirer.com/arts/golden-globes-2027-nominations-philadelphia-rocky-abbott-elementary-20261207.html",
-          "title": "‘I Play Rocky’ earns two Golden Globe nominations, while ‘Abbott Elementary’ is shut out",
-          "publisher": "Inquirer.com",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLhmvX7WNIUx1Hzhimxvb-90KC-FfTYdWyNa8Ht0SL2l5wZua_N0J4a6Snl4E"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/movies/awards/2026/12/07/anthony-ippolito-golden-globe-nominations-2027/93130815007/",
-          "title": "'I Play Rocky' star got the news of his Golden Globe nod from his mom",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStbYTsN7OUx1eKP9DszybAMjk0Pm7AceHUzzcOK4tMmwT76Xte6dq5OyRx-_E"
-        }
-      ]
-    },
-    {
-      "query": "christmas music",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T13:10:00Z",
-      "related_news_urls": [
-        "https://www.billboard.com/lists/mariah-carey-hot-100-christmas-number-one-23-weeks/",
-        "https://variety.com/2026/music/news/mariah-carey-all-i-want-for-christmas-returns-no-1-chart-1236967908/",
-        "https://ratingsgamemusic.com/2026/12/07/top-5-singles-billboard-hot-100-december-7-2026-mariah-carey/"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStdZ54ZBNGi-VxQFraLT8tIwbFXW9GNBZbqGmMfGcInnEm1sQYUpw2JJpyHSQ",
-      "image_credit": "Billboard",
-      "news": [
-        {
-          "url": "https://www.billboard.com/lists/mariah-carey-hot-100-christmas-number-one-23-weeks/",
-          "title": "Mariah Carey’s ‘All I Want for Christmas Is You’ Back at No. 1 on Hot 100 for 23rd Week",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStdZ54ZBNGi-VxQFraLT8tIwbFXW9GNBZbqGmMfGcInnEm1sQYUpw2JJpyHSQ"
-        },
-        {
-          "url": "https://variety.com/2026/music/news/mariah-carey-all-i-want-for-christmas-returns-no-1-chart-1236967908/",
-          "title": "Mariah Carey’s ‘All I Want for Christmas Is You’ Returns to Top of Singles Chart With 23rd Week at No. 1",
-          "publisher": "Variety",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRkZEtr4DTRi_Cb5tF-kvJfaIwBYyXNen4TG2ZCGyEYLHyVqapI05iAsciF4k"
-        },
-        {
-          "url": "https://ratingsgamemusic.com/2026/12/07/top-5-singles-billboard-hot-100-december-7-2026-mariah-carey/",
-          "title": "Top 5 Singles on the Billboard Hot 100 This Week (12/07): Mariah Carey Leads a Christmas Sweep",
-          "publisher": "Ratings Game Music",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrJVjdaw350M3wdtXq22m8d649DZBf18QzrIPM0HYevCLhcpsUy4PpxEXFVOI"
-        }
-      ]
-    },
-    {
-      "query": "prince harry royal family reconciliation",
-      "approx_searches": "500+",
-      "published_at": "2026-12-08T13:00:00Z",
-      "related_news_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/article/prince-harry-says-he-wants-peace-with-his-family--and-he-doesnt-want-it-to-take-10-years-103929916.html",
-        "https://www.usatoday.com/story/entertainment/royals/2026/12/08/prince-harry-royal-family-reconciliation/93140913007/",
-        "https://www.thetimes.com/uk/royal-family/article/harry-reconcile-king-10-years-j23ds2w20"
-      ],
-      "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzDljZwQ7pBcz1BqB5rKqsWWNufqKa1cVqqyblHCAu9ZwLEgTPX69wdHfEJXA",
-      "image_credit": "Yahoo",
-      "news": [
-        {
-          "url": "https://www.yahoo.com/entertainment/celebrity/article/prince-harry-says-he-wants-peace-with-his-family--and-he-doesnt-want-it-to-take-10-years-103929916.html",
-          "title": "Prince Harry says he wants 'peace' with his family — and he doesn't want it to take 10 years",
-          "publisher": "Yahoo",
-          "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzDljZwQ7pBcz1BqB5rKqsWWNufqKa1cVqqyblHCAu9ZwLEgTPX69wdHfEJXA"
-        },
-        {
-          "url": "https://www.usatoday.com/story/entertainment/royals/2026/12/08/prince-harry-royal-family-reconciliation/93140913007/",
-          "title": "Prince Harry wants to fix royal family rift with Prince William, King Charles",
-          "publisher": "USA Today",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6XO4xVnqlCqKqso21Di_DWCxwf-lgzRO54WCxWjXwm5Z7Eu6UJVGymDyAV5s"
-        },
-        {
-          "url": "https://www.thetimes.com/uk/royal-family/article/harry-reconcile-king-10-years-j23ds2w20",
-          "title": "Prince Harry: ‘Hopefully it’s not going to take 10 years to reconcile’",
-          "publisher": "The Times",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRN70CmSUhIVClaCya8X9zE0FnD1zEmz_WZV11VICErNgojnmN1M0F-1V0_3J4"
-        }
-      ]
-    },
-    {
-      "query": "magnolia cove north carolina",
-      "approx_searches": "200+",
-      "published_at": "2026-12-08T12:40:00Z",
-      "related_news_urls": [
-        "https://www.foxnews.com/us/north-carolina-hoa-nightmare-could-happen-anybody-homeowners-hammered-2500-fees-family-warns",
-        "https://nypost.com/2026/12/07/real-estate/north-carolina-hoa-jacks-up-fees-to-2500-a-month-as-fed-up-homeowners-fear-losing-their-houses/",
-        "https://www.the-independent.com/news/world/americas/north-carolina-magnolia-cove-hoa-costs-b3098178.html"
-      ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYg58lMmgm7JrmGIbV1xDQSiIm0cAWc7XumsZdPNN_pRRWpVe4P5haryfIySg",
-      "image_credit": "Fox News",
-      "news": [
-        {
-          "url": "https://www.foxnews.com/us/north-carolina-hoa-nightmare-could-happen-anybody-homeowners-hammered-2500-fees-family-warns",
-          "title": "North Carolina HOA nightmare ‘could happen to anybody’ as homeowners hammered with $2,500 fees, family warns",
-          "publisher": "Fox News",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYg58lMmgm7JrmGIbV1xDQSiIm0cAWc7XumsZdPNN_pRRWpVe4P5haryfIySg"
-        },
-        {
-          "url": "https://nypost.com/2026/12/07/real-estate/north-carolina-hoa-jacks-up-fees-to-2500-a-month-as-fed-up-homeowners-fear-losing-their-houses/",
-          "title": "HOA hikes fees to $2,500 a month as homeowners fear losing their houses",
-          "publisher": "New York Post",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJkxeuNYe0BSRurN9HfloWHxH2QNa_7U7xYxDmoyAgRWGykFKVl3juNS6nYDw"
-        },
-        {
-          "url": "https://www.the-independent.com/news/world/americas/north-carolina-magnolia-cove-hoa-costs-b3098178.html",
-          "title": "Property owners in North Carolina fear losing their homes after HOA fees increased to $2,500 per month",
-          "publisher": "The Independent",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs5NFn_eMozeh2arcut_ur941IWX1YNUiyeVbmHDqem_RdYHZ4YjpgzU4AKAM"
         }
       ]
     }
