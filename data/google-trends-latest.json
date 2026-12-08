@@ -3,7 +3,7 @@
   "source": "Google Trends Trending Now RSS",
   "source_url": "https://trends.google.com/trending/rss?geo=US",
   "region": "US",
-  "checked_at": "2026-12-08T18:31:45.195695Z",
+  "checked_at": "2026-12-08T19:01:02.619417Z",
   "search_volume_meaning": "Google's approximate search buckets, not exact counts or site visits",
   "topics": [
     {
@@ -30,7 +30,7 @@
           "title": "Barcelona vs Manchester City live updates: Champions League match team news, predictions and more - The Athletic",
           "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvhCDzS4_lox2Yg5GgvsGit6mMSK-5qzWViV3K8wunxfd71Sr4gt7jUr5Dzh8"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg9O7wj0PSn5bW-0Mqzu0qbvwsgWhzrlDzfAqumKvcE038PRWKrx5jnOcSO-w"
         },
         {
           "url": "https://www.bbc.com/sport/football/live/cm4gn4ex71v4t",
@@ -43,12 +43,12 @@
     },
     {
       "query": "amy coney barrett",
-      "approx_searches": "500+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-08T18:10:00Z",
       "related_news_urls": [
         "https://thehill.com/opinion/judiciary/supreme-court/6263715-supreme-court-ar15-ban/",
-        "https://slate.com/news-and-politics/2026/12/supreme-court-news-clarence-thomas-ar-15-racist.html",
-        "https://www.seattletimes.com/opinion/editorials/supreme-court-has-chance-to-prevent-gun-deaths-still-protect-rights/"
+        "https://www.washingtonpost.com/opinions/2026/12/08/second-amendment-is-before-court-so-is-reality-modern-firepower/",
+        "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR59wx4RuSQT4M5xlMVXDTrNmIFVUhfNyE_PHeq3BcNB2aaARgh3kACEMvefdA",
       "image_credit": "The Hill",
@@ -61,18 +61,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR59wx4RuSQT4M5xlMVXDTrNmIFVUhfNyE_PHeq3BcNB2aaARgh3kACEMvefdA"
         },
         {
-          "url": "https://slate.com/news-and-politics/2026/12/supreme-court-news-clarence-thomas-ar-15-racist.html",
-          "title": "Conservatives Really Want the Supreme Court to Say AR-15 Bans Are Racist",
-          "publisher": "Slate",
+          "url": "https://www.washingtonpost.com/opinions/2026/12/08/second-amendment-is-before-court-so-is-reality-modern-firepower/",
+          "title": "Opinion | The Supreme Court is weighing gun rights. History is only part of the story.",
+          "publisher": "The Washington Post",
           "description": "",
-          "image_url": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhZkhl1Qj0E1hcbH4jQhck5eGoGPmQqkAKuKIyvO4CRyhbl9FQ4WCH31hJ2l0"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2OwJsVg7pu4QtozVTwOVMM_8vgXAnTEjOA51Jyyr8cOyEgorH7MdxE-z7GQg"
         },
         {
-          "url": "https://www.seattletimes.com/opinion/editorials/supreme-court-has-chance-to-prevent-gun-deaths-still-protect-rights/",
-          "title": "U.S. Supreme Court has chance to prevent gun deaths, still protect rights | Editorial",
-          "publisher": "The Seattle Times",
+          "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+          "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+          "publisher": "The New York Times",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHTFYpQW0wGd3_GdcIN7F-ZtPas1pzdjch2H-juMssayXC-395NMpatyZ0obk"
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmY7WKYBT_AYMDebR9C20Vg2lG4pI_icq8X_BLmBVgnCpO9smIw3QfPPumXu8"
         }
       ]
     },
@@ -81,26 +81,19 @@
       "approx_searches": "200+",
       "published_at": "2026-12-08T18:10:00Z",
       "related_news_urls": [
-        "https://www.thestatszone.com/al-ahli-vs-shabab-al-ahli-preview-prediction-2026-27-afc-champions-league-elite-league-stage-247263",
-        "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-ahli-saudi-fc-ksa-v-shabab-al-ahli-uae-1",
-        "https://www.vietnam.vn/en/nhan-dinh-al-ahli-jeddah-vs-shabab-al-ahli-dubai-diem-nong-cuoc-dua-top-dau"
+        "https://www.magzter.com/stories/newspaper/Gulf-Today/SHABAB-AL-AHLI-LOOK-TO-HALT-SLIDE-IN-CRUCIAL-CLASH-AGAINST-TITLEHOLDERS-AL-AHLI-IN-JEDDAH",
+        "https://www.vietnam.vn/en/nhan-dinh-al-ahli-jeddah-vs-shabab-al-ahli-dubai-diem-nong-cuoc-dua-top-dau",
+        "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-ahli-saudi-fc-ksa-v-shabab-al-ahli-uae-1"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzW7Z1RRYwd1b1qEdw56t4fBVfQp_zdZ0_nsDYMoxm8jc9kqn4N2iJYnyQUA8",
-      "image_credit": "The Stats Zone",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5IlBKI0j8NTxDArjb-BgHuNtBhiFxRCcnDdINRlSXrhGc8Poj5yMgKo05Pac",
+      "image_credit": "Magzter",
       "news": [
         {
-          "url": "https://www.thestatszone.com/al-ahli-vs-shabab-al-ahli-preview-prediction-2026-27-afc-champions-league-elite-league-stage-247263",
-          "title": "Al Ahli vs Shabab Al Ahli Preview & Prediction | 2026-27 AFC Champions League Elite | League Stage",
-          "publisher": "The Stats Zone",
+          "url": "https://www.magzter.com/stories/newspaper/Gulf-Today/SHABAB-AL-AHLI-LOOK-TO-HALT-SLIDE-IN-CRUCIAL-CLASH-AGAINST-TITLEHOLDERS-AL-AHLI-IN-JEDDAH",
+          "title": "Shabab Al Ahli look to halt slide in crucial clash against titleholders Al Ahli in Jeddah | Gulf Today - newspaper",
+          "publisher": "Magzter",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzW7Z1RRYwd1b1qEdw56t4fBVfQp_zdZ0_nsDYMoxm8jc9kqn4N2iJYnyQUA8"
-        },
-        {
-          "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-ahli-saudi-fc-ksa-v-shabab-al-ahli-uae-1",
-          "title": "ACLE - Preview: Al Ahli Saudi FC (KSA) v Shabab Al Ahli (UAE)",
-          "publisher": "The AFC",
-          "description": "",
-          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkN6qyTUdcht0Z8S5HR9mKNboBeZbGH9Hqrkt6Xxiyj3h78rN-ttwYtNMaubs"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5IlBKI0j8NTxDArjb-BgHuNtBhiFxRCcnDdINRlSXrhGc8Poj5yMgKo05Pac"
         },
         {
           "url": "https://www.vietnam.vn/en/nhan-dinh-al-ahli-jeddah-vs-shabab-al-ahli-dubai-diem-nong-cuoc-dua-top-dau",
@@ -108,6 +101,13 @@
           "publisher": "Vietnam.vn",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2AZgFF7Pgj9fPrpxqDZmeX6VfjF3YcIL_9DZkDDOt_1_-4ibHlfZ7PixcNa8"
+        },
+        {
+          "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-ahli-saudi-fc-ksa-v-shabab-al-ahli-uae-1",
+          "title": "ACLE - Preview: Al Ahli Saudi FC (KSA) v Shabab Al Ahli (UAE)",
+          "publisher": "The AFC",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkN6qyTUdcht0Z8S5HR9mKNboBeZbGH9Hqrkt6Xxiyj3h78rN-ttwYtNMaubs"
         }
       ]
     },
@@ -116,19 +116,19 @@
       "approx_searches": "2000+",
       "published_at": "2026-12-08T18:00:00Z",
       "related_news_urls": [
-        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-/",
+        "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
         "https://sports.yahoo.com/fantasy/articles/rate-ucl-fantasy-team-matchday-130123184.html",
         "https://www.fantasyfootballscout.co.uk/2026/12/08/ucl-fantasy-matchday-6-best-captains-2/"
       ],
-      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2wq0vLnWq_NnaGm2gbIj5VFTDSxkJpGysHCKCHsf0yjf7Iq6HSGEcNOJIhw",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt9Fcr02JYF5B-V-dvLI2rZKU-SItK4SYP6Fu0eakaSDy3P_o3P4GZwDKBIw",
       "image_credit": "UEFA.com",
       "news": [
         {
-          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-starting-and-predicted-line-ups-matchday-6-/",
-          "title": "Champions League starting and predicted line-ups: Matchday 6 team news, injuries, suspensions",
+          "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/",
+          "title": "Champions League predicted line-ups: Matchday 6 team news, injuries, suspensions",
           "publisher": "UEFA.com",
           "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2wq0vLnWq_NnaGm2gbIj5VFTDSxkJpGysHCKCHsf0yjf7Iq6HSGEcNOJIhw"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt9Fcr02JYF5B-V-dvLI2rZKU-SItK4SYP6Fu0eakaSDy3P_o3P4GZwDKBIw"
         },
         {
           "url": "https://sports.yahoo.com/fantasy/articles/rate-ucl-fantasy-team-matchday-130123184.html",
@@ -183,22 +183,29 @@
     },
     {
       "query": "villarreal",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-08T17:50:00Z",
       "related_news_urls": [
+        "https://as.com/futbol/villarreal-sabah-hoy-en-directo-ultima-hora-de-la-champions-league-en-vivo-f202612-d/",
         "https://www.marca.com/futbol/champions-league/villarreal-sabah/2026/12/08/01_0103_20261208_449_13645-directo.html",
-        "https://www.tudn.com/futbol/uefa-champions-league/doblete-ayoze-vuelve-a-marcar-en-minutos-video",
-        "https://www.europapress.es/deportes/partidos-en-directo/noticia-villareal-sabah-directo-hoy-estadisticas-previas-alineaciones-probables-20261208174423.html"
+        "https://www.tudn.com/futbol/uefa-champions-league/doblete-ayoze-vuelve-a-marcar-en-minutos-video"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbUB8oVGX6gDPj1s5XPnbQ-CGHcTcQQePSdCiBLqeXc_QFX0lzpS9NkCtmYng",
-      "image_credit": "MARCA",
+      "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR6HcfiQWj_QYGSDmuew1679jtGKBc3E2PYfgAQv1omlEEQhMczdJE6wplRLI",
+      "image_credit": "Diario AS",
       "news": [
+        {
+          "url": "https://as.com/futbol/villarreal-sabah-hoy-en-directo-ultima-hora-de-la-champions-league-en-vivo-f202612-d/",
+          "title": "Villarreal - Sabah, hoy en directo: última hora de la Champions League en vivo",
+          "publisher": "Diario AS",
+          "description": "",
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR6HcfiQWj_QYGSDmuew1679jtGKBc3E2PYfgAQv1omlEEQhMczdJE6wplRLI"
+        },
         {
           "url": "https://www.marca.com/futbol/champions-league/villarreal-sabah/2026/12/08/01_0103_20261208_449_13645-directo.html",
           "title": "Villarreal - Sabah en directo | Última hora de Champions League en vivo hoy",
           "publisher": "MARCA",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbUB8oVGX6gDPj1s5XPnbQ-CGHcTcQQePSdCiBLqeXc_QFX0lzpS9NkCtmYng"
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvLKEU0qXfz3sUzYTbolshutZUI5vxFlGSsp2ORtK-Owdh5DCetdPj0yGYJ_8"
         },
         {
           "url": "https://www.tudn.com/futbol/uefa-champions-league/doblete-ayoze-vuelve-a-marcar-en-minutos-video",
@@ -206,24 +213,17 @@
           "publisher": "TUDN",
           "description": "",
           "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0b-LfzKCMILtoTL7AMZPsMzg6rJPdAtuyrPU5xM0deZj3wkRU8XPOD8ATGS4"
-        },
-        {
-          "url": "https://www.europapress.es/deportes/partidos-en-directo/noticia-villareal-sabah-directo-hoy-estadisticas-previas-alineaciones-probables-20261208174423.html",
-          "title": "Villareal - Sabah, en directo hoy: estadísticas previas y alineaciones probables",
-          "publisher": "Europa Press",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKUWSOB2yYWxRfjMkYYfVBfkyzqUTtcf8DcqJ92e7qhd4VZs5yp57O6hUIlqA"
         }
       ]
     },
     {
       "query": "real madrid vs madrid cff",
-      "approx_searches": "500+",
+      "approx_searches": "1000+",
       "published_at": "2026-12-08T17:50:00Z",
       "related_news_urls": [
         "https://as.com/futbol/femenino/real-madrid-madrid-cff-en-directo-liga-f-moeve-hoy-en-vivo-f202612-d/",
-        "https://www.betfair.es/blog/futbol/futbol-espanol/liga-f/real-madrid-cf---madrid-cff-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-081226-1377.html",
-        "https://lasfutbolistas.com/real-madrid-madrid-cff-horario-donde-ver-previa-liga-f/"
+        "https://www.dazn.com/es-ES/news/futbol/real-madrid-madrid-cff-horario-donde-ver-tv-online-liga-f-202627-dazn/1kqig2pyiet301l8arxdwpstr6",
+        "https://www.betfair.es/blog/futbol/futbol-espanol/liga-f/real-madrid-cf---madrid-cff-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-081226-1377.html"
       ],
       "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlXFQwlhQb5CQ6UAILWMPo-6vmZFMY-m9HDa9XGSr-1yLrICS9-QRGFtlAMM0",
       "image_credit": "Diario AS",
@@ -236,18 +236,18 @@
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlXFQwlhQb5CQ6UAILWMPo-6vmZFMY-m9HDa9XGSr-1yLrICS9-QRGFtlAMM0"
         },
         {
+          "url": "https://www.dazn.com/es-ES/news/futbol/real-madrid-madrid-cff-horario-donde-ver-tv-online-liga-f-202627-dazn/1kqig2pyiet301l8arxdwpstr6",
+          "title": "Real Madrid vs Madrid CFF: horario y dónde ver hoy por TV y online Liga F 2026/27 a través de DAZN",
+          "publisher": "DAZN",
+          "description": "",
+          "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1jvQ5um4lefAO42NitqS7T_VDwPbzcOfvEodRbldD13JQcbnuyipscqXlUMg"
+        },
+        {
           "url": "https://www.betfair.es/blog/futbol/futbol-espanol/liga-f/real-madrid-cf---madrid-cff-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-081226-1377.html",
           "title": "Real Madrid CF - Madrid CFF: alineaciones, horario, dónde ver, pronósticos y estadísticas",
           "publisher": "Betfair",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwC5UXItzSyc0rDtwiOGDY5Z-q-e3xBd5o4Ul8bW61-gUiB4Sv3SculVPI8mo"
-        },
-        {
-          "url": "https://lasfutbolistas.com/real-madrid-madrid-cff-horario-donde-ver-previa-liga-f/",
-          "title": "Real Madrid vs Madrid CFF: horario, dónde ver y claves del derbi por los puestos europeos",
-          "publisher": "Las Futbolistas",
-          "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkOi8sZQ57hGtWNPVMQvMLxy4N1y-jQank8cnAYE6RHbWCh02BD4N9yqNVSZ8"
         }
       ]
     },
@@ -288,7 +288,7 @@
     },
     {
       "query": "real madrid - madrid",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-08T17:40:00Z",
       "related_news_urls": [
         "https://as.com/baloncesto/acb/coruna-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/",
@@ -317,22 +317,29 @@
           "title": "El líder gana en Coruña y suma su 11ª victoria seguida en Liga",
           "publisher": "Real Madrid",
           "description": "",
-          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT17uct_4bbAIGBeal0EvqheLNpOJQ_RZZojBmwMlGfYAWJ5HL_NMBWRGyWK0U"
+          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjihPjG9S-B_FINXIkGTooJBylo2gSpglyBJiJA3_OGc8VSxvmVUmP2zRx-3Q"
         }
       ]
     },
     {
       "query": "vevo",
-      "approx_searches": "1000+",
+      "approx_searches": "2000+",
       "published_at": "2026-12-08T17:40:00Z",
       "related_news_urls": [
+        "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/",
         "https://www.hollywoodreporter.com/music/music-industry-news/vevo-to-shut-down-operations-1236771988/",
-        "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/",
-        "https://www.billboard.com/pro/music-video-company-vevo-shutting-down/"
+        "https://www.musicbusinessworldwide.com/vevo-shock-video-service-to-shut-down-in-early-2027/"
       ],
-      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTocJTnz8741U3Bw8aL-z-gWq-c2FeQiLIMfxP78yYgw4amzUTNbeINemG3G6M",
-      "image_credit": "The Hollywood Reporter",
+      "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMSz3uvPJGSG3GyVLtWhXfqJWuZhAl3VNdCAqNOx2MSQycbx-61UEwiTNNcKo",
+      "image_credit": "Variety",
       "news": [
+        {
+          "url": "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/",
+          "title": "Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years",
+          "publisher": "Variety",
+          "description": "",
+          "image_url": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMSz3uvPJGSG3GyVLtWhXfqJWuZhAl3VNdCAqNOx2MSQycbx-61UEwiTNNcKo"
+        },
         {
           "url": "https://www.hollywoodreporter.com/music/music-industry-news/vevo-to-shut-down-operations-1236771988/",
           "title": "Vevo to Shut Down Operations",
@@ -346,13 +353,6 @@
           "publisher": "Music Business Worldwide",
           "description": "",
           "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzOy3ny4E7Kbro2_zlbe9R69sUhWmh3JY7eZ5ft-fhuDhZ7LQYLcrL7wh8NA"
-        },
-        {
-          "url": "https://www.billboard.com/pro/music-video-company-vevo-shutting-down/",
-          "title": "Music Video Company VEVO to Shut Down",
-          "publisher": "Billboard",
-          "description": "",
-          "image_url": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKx4Qk0JfCAbkxSost_8v9BFGxTxx78jaP39oGAcxFYt3afOCBcLIIgwGFals"
         }
       ]
     }
